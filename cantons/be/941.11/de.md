@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202016/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
-vom 16.08.2000 (Stand 01.04.2021)
+vom 16.08.2000 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 16 Absatz 1, Artikel 17 und Artikel 24 Absatz 1
@@ -120,7 +120,7 @@ Gegen Verfügungen der Eichmeisterinnen und Eichmeister sowie des AWI
 kann innert 30 Tagen seit der Eröffnung bei der Wirtschafts-, Energie- und Umweltdirektion Beschwerde geführt werden. *
 2
 
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1). *
 
 5 Schlussbestimmungen
 Art. 10
@@ -138,7 +138,8 @@ Art. A1-1 * Eichamt BE+2
 Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg,
 Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Konolfingen, Landiswil, Langnau im
 Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rüschegg, Schangnau,
-Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
+Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald (BE),
+Walkringen, Wichtrach, Worb, Zäziwil. *
 
 1)
 
@@ -151,18 +152,18 @@ BSG 155.21
 A2 Anhang 2: Eichamt BE+3 (zu Art. 3 Bst. c) *
 Art. A2-1 * Eichamt BE+3
 1
-Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Clavaleyres, Dürrenroth,
-Ferenbalm, Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach,
-Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen,
-Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen
-b. Bern, Zollikofen. *
+Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Dürrenroth, Ferenbalm,
+Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz,
+Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen, Rüegsau,
+Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen b. Bern,
+Zollikofen. *
 
 A3 Anhang 3: Eichamt BE+4 (zu Art. 3 Bst. d) *
 Art. A3-1 * Eichamt BE+4
 1
-Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
-Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti
-b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee, Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank,
+Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach,
+Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Bern, 16. August 2000
 
@@ -408,6 +409,7 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+20.10.2021
 
 6
 Inkrafttreten
@@ -420,6 +422,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
 
 Element
 Art. A1-1 Abs. 1
@@ -431,8 +434,10 @@ Art. 5 Abs. 1
 Art. 8 Abs. 2
 Art. 9 Abs. 1
 Art. 9 Abs. 2
+Art. A2-1 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -453,6 +458,7 @@ BAG-Fundstelle
 21-017
 21-017
 21-017
+21-089
 
 7
 
@@ -684,6 +690,7 @@ Element
 Titel A2
 Art. A2-1
 Art. A2-1 Abs. 1
+Art. A2-1 Abs. 1
 Titel A3
 Art. A3-1
 Art. A3-1 Abs. 1
@@ -696,6 +703,7 @@ Beschluss
 16.09.2009
 16.09.2009
 28.11.2018
+20.10.2021
 16.09.2009
 16.09.2009
 06.11.2013
@@ -707,6 +715,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2019
+01.01.2022
 01.01.2010
 01.01.2010
 01.01.2014
@@ -717,6 +726,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -729,6 +739,7 @@ BAG-Fundstelle
 09-106
 09-106
 18-101
+21-089
 09-106
 09-106
 13-98
