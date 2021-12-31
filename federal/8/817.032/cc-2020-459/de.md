@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV)"
 short: "MNKPV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20200701-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
 817.032
 
-Verordnung<br>über den mehrjährigen nationalen Kontrollplan <br>für die Lebensmittelkette und die Gebrauchsgegenstände
+Verordnung <br>über den mehrjährigen nationalen Kontrollplan <br>für die Lebensmittelkette und die Gebrauchsgegenstände
 
 (MNKPV)
 
-vom 27. Mai 2020 (Stand am 1. Juli 2020)
+vom 27. Mai 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 32 Absatz 2<sup>bis</sup> des Tierschutzgesetzes vom 16. Dezember 2005[^1] (TSchG),<br>auf Artikel 82 des Heilmittelgesetzes vom 15. Dezember 2000[^2] (HMG),<br>auf Artikel 30 Absatz 5 Buchstabe a und 42 Absatz 2 des Lebensmittelgesetzes vom 20. Juni 2014[^3] (LMG),<br>auf Artikel 181 Absatz 1<sup>bis</sup> des Landwirtschaftsgesetzes vom 29. April 1998[^4] (LwG),<br>auf Artikel 53 Absatz 3 des Tierseuchengesetzes vom 1. Juli 1966[^5] (TSG),
+gestützt auf Artikel 32 Absatz 2<sup>bis</sup> des Tierschutzgesetzes vom 16. Dezember 2005[^1] (TSchG), <br>auf Artikel 82 des Heilmittelgesetzes vom 15. Dezember 2000[^2] (HMG), <br>auf Artikel 30 Absatz 5 Buchstabe a und 42 Absatz 2 des Lebensmittelgesetzes vom 20. Juni 2014[^3] (LMG), <br>auf Artikel 181 Absatz 1<sup>bis</sup> des Landwirtschaftsgesetzes vom 29. April 1998[^4] (LwG), <br>auf Artikel 53 Absatz 3 des Tierseuchengesetzes vom 1. Juli 1966[^5] (TSG),
 
 verordnet:
 
@@ -116,7 +116,7 @@ Der MNKP enthält allgemeine Angaben zur Struktur und zur Organisation des Kontr
 
 ###### Art. 6 Erarbeitung, Genehmigung und Änderung des mehrjährigen nationalen Kontrollplans
 
-<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) und das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) erarbeiten den MNKP gemeinsam mit den zuständigen kantonalen Vollzugsbehörden und mit der Eidgenössischen Zollverwaltung (EZV) und bei Bedarf mit anderen Bundesämtern.
+<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) und das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) erarbeiten den MNKP gemeinsam mit den zuständigen kantonalen Vollzugsbehörden und mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^8] und bei Bedarf mit anderen Bundesämtern.
 
 <sup>2</sup> Das BLW und das BLV berücksichtigen dabei die internationalen Normen und Empfehlungen sowie die Berichte nach den Artikeln 19 und 20.
 
@@ -135,7 +135,7 @@ Der MNKP wird regelmässig an die in Artikel 2 genannten Bereiche angepasst und 
 - e. allfällige Ergebnisse der von ausländischen Behörden durchgeführten Kontrollen; und
 - f. wissenschaftliche Erkenntnisse.
 
-<sup>6</sup> Das BLW und das BLV konsultieren die zuständigen kantonalen Behörden und die EZV vor einer Revision des MNKP, falls die Anpassungen einen erheblichen Einfluss auf deren Ressourcen haben.
+<sup>6</sup> Das BLW und das BLV konsultieren die zuständigen kantonalen Behörden und das BAZG vor einer Revision des MNKP, falls die Anpassungen einen erheblichen Einfluss auf deren Ressourcen haben.
 
 <sup>7</sup> Die Änderungen werden dem WBF und dem EDI zur Genehmigung vorgelegt.
 
@@ -149,7 +149,7 @@ Folgende Betriebe müssen mindestens einmal innerhalb der maximalen Zeitspanne, 
 
 - a. Betriebe der Primärproduktion;
 - b. Betriebe, deren Tätigkeitsbereich der Primärproduktion vor- oder direkt nachgelagert ist; und
-- c. Betriebe, die der Meldepflicht nach den Artikeln 20 und 62 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^8] unterstehen und in Anhang 1 erwähnt sind.
+- c. Betriebe, die der Meldepflicht nach den Artikeln 20 und 62 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^9] unterstehen und in Anhang 1 erwähnt sind.
 
 <sup>2</sup> Die übrigen Betriebe werden gemäss den Kriterien der zuständigen Vollzugsbehörden der Kantone und des Bundes kontrolliert.
 
@@ -179,7 +179,7 @@ Nebst den Grundkontrollen können zusätzliche Kontrollen vorgenommen werden, in
 
 <sup>1</sup> Führt eine andere öffentliche-rechtliche Stelle als die zuständige kantonale Vollzugsbehörde oder eine privatrechtliche Stelle die Kontrollen durch, so wird die Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde in einem schriftlichen Vertrag geregelt. Die kantonale Vollzugsbehörde überwacht die Einhaltung der Vertrags-bestimmungen und stellt sicher, dass die Vorgaben des Bundes zur Durchführung der Kontrollen eingehalten werden.
 
-<sup>2</sup> Privatrechtliche Stellen müssen gestützt auf die Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996<sup>[^9]</sup> nach der Norm «SN EN ISO/IEC 17020, 2012, Konformitätsbewertung − Anforderungen an den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»<sup>[^10]</sup> akkreditiert sein.
+<sup>2</sup> Privatrechtliche Stellen müssen gestützt auf die Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996<sup>[^10]</sup> nach der Norm «SN EN ISO/IEC 17020, 2012, Konformitätsbewertung − Anforderungen an den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»<sup>[^11]</sup> akkreditiert sein.
 
 # 4. Abschnitt: Spezifische Bestimmungen für die Primärproduktion
 
@@ -189,18 +189,18 @@ Nebst den Grundkontrollen können zusätzliche Kontrollen vorgenommen werden, in
 
 Die Bestimmungen des 3. und 4. Abschnitts gelten für die Kontrollen in der Primärproduktion nach den folgenden Verordnungen:
 
-- a. Tierschutzverordnung vom 23. April 2008[^11];
-- b. Tierarzneimittelverordnung vom 18. August 2004[^12];
-- c. Verordnung vom 23. November 2005[^13] über die Primärproduktion;
-- d. Milchprüfungsverordnung vom 20. Oktober 2010[^14]
-- e. Tierseuchenverordnung vom 27. Juni 1995[^15];
-- f. TVD-Verordnung vom 26. Oktober 2011[^16].
+- a. Tierschutzverordnung vom 23. April 2008[^12];
+- b. Tierarzneimittelverordnung vom 18. August 2004[^13];
+- c. Verordnung vom 23. November 2005[^14] über die Primärproduktion;
+- d. Milchprüfungsverordnung vom 20. Oktober 2010[^15]
+- e. Tierseuchenverordnung vom 27. Juni 1995[^16];
+- f.[^17] Verordnung vom 3. November 2021[^18] über die Identitas AG und die Tierverkehrsdatenbank.
 
 <sup>2</sup> Die Kontrollbereiche für die Primärproduktion sind im Anhang 2 aufgeführt.
 
 ###### Art. 11 Koordination der Kontrollen
 
-<sup>1</sup> Die kantonalen Kontrollkoordinationsstellen nach Artikel 8 der Verordnung vom 31. Oktober 2018[^17] über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL) achten bei der Organisation der Grundkontrollen darauf, dass die Betriebe grundsätzlich nicht mehr als einer Grundkontrolle pro Kalenderjahr unterzogen werden.
+<sup>1</sup> Die kantonalen Kontrollkoordinationsstellen nach Artikel 8 der Verordnung vom 31. Oktober 2018[^19] über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL) achten bei der Organisation der Grundkontrollen darauf, dass die Betriebe grundsätzlich nicht mehr als einer Grundkontrolle pro Kalenderjahr unterzogen werden.
 
 <sup>2</sup> Sie koordinieren die Grundkontrollen, die auf den in Artikel 10 Absatz 1 genannten Verordnungen basieren, mit den Grundkontrollen nach Artikel 1 Absatz 2 VKKL. Verwaltungskontrollen nach Artikel 3 Buchstabe g sind von der Koordination ausgenommen.
 
@@ -227,15 +227,15 @@ Im Bereich Tierschutz sind mindestens folgende Anteile der jährlichen Kontrolle
 
 ###### Art. 14 Erfassung der Kontrolldaten
 
-<sup>1</sup> Die kantonalen Behörden, die mit den Kontrollen der Primärproduktion betraut sind, die auf den in Artikel 10 Absatz 1 genannten Verordnungen basieren, sorgen dafür, dass die Ergebnisse der Kontrollen nach den Artikeln 7 und 8 im Informationssystem für Kontrolldaten (Acontrol) nach Artikel 6 der Verordnung vom 23. Oktober 2013[^18] über Informationssysteme im Bereich der Landwirtschaft erfasst oder dahin übermittelt werden.
+<sup>1</sup> Die kantonalen Behörden, die mit den Kontrollen der Primärproduktion betraut sind, die auf den in Artikel 10 Absatz 1 genannten Verordnungen basieren, sorgen dafür, dass die Ergebnisse der Kontrollen nach den Artikeln 7 und 8 im Informationssystem für Kontrolldaten (Acontrol) nach Artikel 6 der Verordnung vom 23. Oktober 2013[^20] über Informationssysteme im Bereich der Landwirtschaft erfasst oder dahin übermittelt werden.
 
-<sup>2</sup> Die Nachbearbeitung der Kontrollen in der tierischen Primärproduktion erfolgt im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach Artikel 5 der Verordnung vom 6. Juni 2014[^19] über die Informationssysteme für den öffentlichen Veterinärdienst.
+<sup>2</sup> Die Nachbearbeitung der Kontrollen in der tierischen Primärproduktion erfolgt im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach Artikel 5 der Verordnung vom 6. Juni 2014[^21] über die Informationssysteme für den öffentlichen Veterinärdienst.
 
 <sup>3</sup> Das BLW und das BLV legen fest, welche Daten in welchem Umfang in jedem Informationssystem zu erfassen sind.
 
 ###### Art. 15 Nichteinhaltung von Bestimmungen anderer Verordnungen
 
-Stellt eine Kontrollperson einen offensichtlichen Verstoss gegen eine Bestimmung einer Verordnung nach Artikel 10 Absatz 1 dieser Verordnung oder nach Artikel 1 Absatz 2 VKKL[^20] fest, so ist der Verstoss den dafür zuständigen Vollzugsbehörden zu melden, selbst wenn die Kontrollperson nicht den Auftrag hatte, die Einhaltung der betreffenden Bestimmungen zu kontrollieren.
+Stellt eine Kontrollperson einen offensichtlichen Verstoss gegen eine Bestimmung einer Verordnung nach Artikel 10 Absatz 1 dieser Verordnung oder nach Artikel 1 Absatz 2 VKKL[^22] fest, so ist der Verstoss den dafür zuständigen Vollzugsbehörden zu melden, selbst wenn die Kontrollperson nicht den Auftrag hatte, die Einhaltung der betreffenden Bestimmungen zu kontrollieren.
 
 ###### Art. 16 Schwerpunktprogramm im Bereich Tierschutz
 
@@ -295,7 +295,7 @@ Das BLW und das BLV legen in ihren jeweiligen Kompetenzbereichen auf der Grundla
 
 ###### Art. 22 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 16. Dezember 2016[^21] über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände wird aufgehoben.
+Die Verordnung vom 16. Dezember 2016[^23] über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände wird aufgehoben.
 
 ###### Art. 23 Änderung anderer Erlasse
 
@@ -337,15 +337,15 @@ Anhang 1
 | 2.7 | Besamungs- und Deckstation für andere Huftiere als Pferde | 0.5 |
 | 2.8 | Sammelstelle für lose Agrarerzeugnisse | 8 |
 | 2.9 | Milchsammelstelle | 4 |
-| 2.10 | Schlachtbetrieb, ausser Geflügelschlachtbetrieb, und Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m der Verordnung vom 16. Dezember 2016[^22] über das Schlachten und die Fleischkontrolle (VSFK) | 1 |
+| 2.10 | Schlachtbetrieb, ausser Geflügelschlachtbetrieb, und Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m der Verordnung vom 16. Dezember 2016[^24] über das Schlachten und die Fleischkontrolle (VSFK) | 1 |
 | 2.11 | Geflügelschlachtbetrieb; Schlachtbetrieb, in dem Geflügel geschlachtet, zugerichtet und verpackt wird | 1 |
-| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der Verordnung vom 25. Mai 2011[^23] über tierische Nebenprodukte (VTNP)verarbeitet | 1 |
+| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der Verordnung vom 25. Mai 2011[^25] über tierische Nebenprodukte (VTNP)verarbeitet | 1 |
 | 2.13 | Verarbeitungsbetrieb im Bereich tierische Nebenprodukte nach Artikel 6 VTNP | 1 |
 | 2.14 | Sammelstelle von tierischen Nebenprodukten; Zwischenlagerung | 2 |
 | 2.15 | Detailhandelsbetrieb oder tierärztliche Privatapotheke, der <br>oder die Arzneimittel für Nutztiere führt | 5 |
 | 2.16 | Detailhandelsbetrieb oder tierärztliche Privatapotheke von Heimtierarztpraxen, der oder die keine Arzneimittel für Nutztiere führt | 10 |
 
-## Liste 3:<br>Betriebe, die der Meldepflicht nach den Artikeln 20 und 62 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^24] unterstehen
+## Liste 3:<br>Betriebe, die der Meldepflicht nach den Artikeln 20 und 62 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^26] unterstehen
 
 | Code | Betriebskategorie | Zeitspanne zwischen zwei Kontrollen<br>(max. Anzahl Jahre) |
 |---|---|---|
@@ -467,13 +467,13 @@ Anhang 2
 
 | Bereich | Verordnung |
 |---|---|
-| 1.1 Hygiene in der pflanzlichen Primärproduktion | Verordnung vom 23. November 2005[^25] über die Primärproduktion |
+| 1.1 Hygiene in der pflanzlichen Primärproduktion | Verordnung vom 23. November 2005[^27] über die Primärproduktion |
 | 1.2 Hygiene in der tierischen Primärproduktion (ohne Milchproduktion) | Verordnung vom 23. November 2005 über die Primärproduktion |
-| 1.3 Hygiene in der Milchproduktion | Verordnung vom 23. November 2005 über die Primärproduktion Milchprüfungsverordnung vom 20. Oktober 2010[^26] |
-| 1.4 Tierarzneimittel | Tierarzneimittelverordnung vom 18. August 2004[^27] |
-| 1.5 Tiergesundheit und Tierseuchen | Tierseuchenverordnung vom 27. Juni 1995[^28] |
-| 1.6 Tierverkehr | TVD-Verordnung vom 26. Oktober 2011[^29] |
-| 1.7 Tierschutz<br>(auch als Teil des ökologischen Leistungsnach-<br>weises und als Bedingung für Beiträge zur <br>Erhaltung der Freibergerrasse) | Tierschutzverordnung vom 23. April 2008[^30] |
+| 1.3 Hygiene in der Milchproduktion | Verordnung vom 23. November 2005 über die Primärproduktion Milchprüfungsverordnung vom 20. Oktober 2010[^28] |
+| 1.4 Tierarzneimittel | Tierarzneimittelverordnung vom 18. August 2004[^29] |
+| 1.5 Tiergesundheit und Tierseuchen | Tierseuchenverordnung vom 27. Juni 1995[^30] |
+| 1.6 Tierverkehr | TVD-Verordnung vom 26. Oktober 2011[^31] |
+| 1.7 Tierschutz <br>(auch als Teil des ökologischen Leistungsnach-<br>weises und als Bedingung für Beiträge zur <br>Erhaltung der Freibergerrasse) | Tierschutzverordnung vom 23. April 2008[^32] |
 
 Anhang 3
 
@@ -495,7 +495,7 @@ Anhang 4
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^31]
+…[^33]
 
 [^1]: SR 455
 [^2]: SR 812.21
@@ -504,27 +504,29 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: SR 916.40
 [^6]: SR 916.20
 [^7]: SR 916.140
-[^8]: SR 817.02
-[^9]: SR 946.512
-[^10]: Die genannten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^11]: SR 455.1
-[^12]: SR 812.212.27
-[^13]: SR 916.020
-[^14]: SR 916.351.0
-[^15]: SR 916.401
-[^16]: SR 916.404.1
-[^17]: SR 910.15
-[^18]: SR 919.117.71
-[^19]: SR 916.408
-[^20]: SR 910.15
-[^21]: [AS 2017 339, 2018 4171 Anhang 2 Ziff. 2 4209 Anhang 8 Ziff. 5]
-[^22]: SR 817.190
-[^23]: SR 916.441.22
-[^24]: SR 817.02
-[^25]: SR 916.020
-[^26]: SR 916.351.0
-[^27]: SR 812.212.27
-[^28]: SR 916.401
-[^29]: SR 916.404.1
-[^30]: SR 455.1
-[^31]: Die Änderungen können unter AS 2020 2441 konsultiert werden.
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^9]: SR 817.02
+[^10]: SR 946.512
+[^11]: Die genannten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^12]: SR 455.1
+[^13]: SR 812.212.27
+[^14]: SR 916.020
+[^15]: SR 916.351.0
+[^16]: SR 916.401
+[^17]: Fassung gemäss Anhang 3 Ziff. II 5 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^18]: SR 916.404.1
+[^19]: SR 910.15
+[^20]: SR 919.117.71
+[^21]: SR 916.408
+[^22]: SR 910.15
+[^23]: [AS 2017 339; 2018 4171 Anhang 2 Ziff. 2, 4209 Anhang 8 Ziff. 5]
+[^24]: SR 817.190
+[^25]: SR 916.441.22
+[^26]: SR 817.02
+[^27]: SR 916.020
+[^28]: SR 916.351.0
+[^29]: SR 812.212.27
+[^30]: SR 916.401
+[^31]: SR 916.404.1
+[^32]: SR 455.1
+[^33]: Die Änderungen können unter AS 2020 2441 konsultiert werden.
