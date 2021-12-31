@@ -4,24 +4,26 @@ sr: "0.631.256.934.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/207_207_204"
 title: "Übereinkunft vom 31. Januar 1938 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen (mit Schlussprotokoll und Notenaustausch)"
 lang: "de"
-version: "1963-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/19631017/de/xml/fedlex-data-admin-ch-eli-cc-54-207_207_204-19631017-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/20220101/de/xml/fedlex-data-admin-ch-eli-cc-54-207_207_204-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
-0.631.256.934.99Nicht löschen bitte "[^1] " !! (Stand am 5. November 1999)
-
 0.631.256.934.99
 
-Übersetzung*[^2]*
+BS **12** 679; BBl **1938** 1164
 
-Übereinkunft<br>zwischen der Schweiz und Frankreich<br>betreffend die grenznachbarlichen Verhältnisse<br>und die Beaufsichtigung der Grenzwaldungen
+*Übersetzung*
 
-Abgeschlossen am 31. Januar 1938<br>Von der Bundesversammlung genehmigt am 1. April 1938[^3]<br>Ratifikationsurkunden ausgetauscht am 1. Mai 1938<br>In Kraft getreten am 1. Juni 1938
+Übereinkunft <br>zwischen der Schweiz und Frankreich <br>betreffend die grenznachbarlichen Verhältnisse <br>und die Beaufsichtigung der Grenzwaldungen
 
-Der Schweizerische Bundesrat<br>und<br>der Präsident der Französischen Republik,
+Abgeschlossen am 31. Januar 1938 <br>Von der Bundesversammlung genehmigt am 1. April 1938[^1] <br>Ratifikationsurkunden ausgetauscht am 1. Mai 1938 <br>In Kraft getreten am 1. Juni 1938
 
-von dem Wunsche geleitet, an den Bestimmungen der Übereinkunft vom 23. Februar 1882[^4] diejenigen Änderungen vorzunehmen, die als nützlich betrachtet wurden, um zwischen der Schweiz und Frankreich die grenznachbarlichen Beziehungen und die Beaufsichtigung der Grenzwaldungen besser zu sichern und zu regeln, ohne jedoch die besondere für die Freizonen Hochsavoyens und die Landschaft Gex geltende Ordnung anzutasten, haben beschlossen, eine neue Übereinkunft einzugehen und zu ihren Bevollmächtigten ernannt, nämlich:
+(Stand am 1. Januar 2022)
+
+Der Schweizerische Bundesrat <br>und <br>der Präsident der Französischen Republik,
+
+von dem Wunsche geleitet, an den Bestimmungen der Übereinkunft vom 23. Februar 1882[^2] diejenigen Änderungen vorzunehmen, die als nützlich betrachtet wurden, um zwischen der Schweiz und Frankreich die grenznachbarlichen Beziehungen und die Beaufsichtigung der Grenzwaldungen besser zu sichern und zu regeln, ohne jedoch die besondere für die Freizonen Hochsavoyens und die Landschaft Gex geltende Ordnung anzutasten, haben beschlossen, eine neue Übereinkunft einzugehen und zu ihren Bevollmächtigten ernannt, nämlich:
 
 (Es folgen die Namen der Bevollmächtigten)
 
@@ -35,25 +37,25 @@ Die Verzeichnisse der schweizerischen und der französischen Gemeinden, die in d
 
 Als Grenzverkehr im Sinne der vorliegenden Übereinkunft ist die Ein‑ und Ausfuhr von und nach den genannten Zonen zu verstehen, wobei sich dieser Verkehr für jede Zone mit dem anstossenden Gebiet der andern Zone abwickeln muss.
 
-Die nachstehenden Bestimmungen sind jedoch nicht anwendbar für die Grenzzone des Departements Ain und für den Teil der Grenzzone von Hochsavoyen, der sich von der Rhone bis zur Velanspitze, genannt Dent du Lan, südlich von St‑Gingolph, erstreckt, wofür eine besondere Regelung getroffen werden soll.[^5]
+Die nachstehenden Bestimmungen sind jedoch nicht anwendbar für die Grenzzone des Departements Ain und für den Teil der Grenzzone von Hochsavoyen, der sich von der Rhone bis zur Velanspitze, genannt Dent du Lan, südlich von St‑Gingolph, erstreckt, wofür eine besondere Regelung getroffen werden soll.[^3]
 
-###### Art. 2[^6] Landwirtschaftlicher Bewirtschaftungsverkehr
+###### Art. 2[^4] Landwirtschaftlicher Bewirtschaftungsverkehr
 
-Im die Bewirtschaftung der in einer der Grenzzonen liegenden Grundstücke, die von der andern Zone wohnenden Eigentümern, Nutzniessern oder Pächtern bebaut werden, zu erleichtern, werden von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^7] befreit:
+Im die Bewirtschaftung der in einer der Grenzzonen liegenden Grundstücke, die von der andern Zone wohnenden Eigentümern, Nutzniessern oder Pächtern bebaut werden, zu erleichtern, werden von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^5] befreit:
 
 - 1. Düngmittel jeder Art, Pflanzenschutzmittel, Sämereien und Saatgut, Pflanzensetzlinge (ausgenommen solche von Obstbäumen und Zierpflanzen, aber einschliesslich derjenigen von Nadelhölzern), hölzerne Baumstützen und Rebstecken, die zur Bewirtschaftung dieser Grundstücke bestimmt sind;
 - 2. Tiere, landwirtschaftliche Maschinen, Traktoren, Fahrzeuge, Werkzeuge und andere zur Bebauung dieser Grundstücke eingeführte Gegenstände, unter dem Vorbehalt der Wiederausfuhr; Motorentreibstoffe und Schmieröle in der für die Verwendung dieser Maschinen, Traktoren und Fahrzeuge täglich unbedingt notwendigen Menge;
 - 3. die aus diesen Grundstücken stammenden, rohen Bodenerzeugnisse (mit Ausnahme der Produkte des Rebbaues), welche vom Bewirtschafter selbst oder auf seine Rechnung eingeführt werden und keine weitere als die zu ihrer Gewinnung und zu ihrem Abtransport notwendige Bearbeitung erfahren haben. Erzeugnisse jeder Art, die eingelagert oder irgendwie bearbeitet wurden, geniessen keine Abgabenbefreiung;
 - 4. sämtliche Erzeugnisse der landwirtschaftlichen Produktion, einschliesslich jener des Obst‑ und Rebbaues sowie der Viehzucht, welche aus dem in der einen Grenzzone liegenden Teil eines von der Zollgrenze durchschnittenen Grundstückes zu den in der andern Zone gelegenen Wohn‑ und Wirtschaftsgebäuden verbracht werden;
-- 5. Tiere, die zum Beschlagen, Belegen, Kastrieren oder zur tierärztlichen Behandlung aus der einen Grenzzone in die andere geführt werden, unter dem Vorbehalt der unmittelbaren Wiederausfuhr und unter der Bedingung, dass die örtlichen Verhältnisse[^8] diese Erleichterungen erfordern. Bei der Wiedereinfuhr der zum Beschlagen in die andere Zone geführten Tiere in die Herkunftszone werden für die Hufeisen keine Abgaben und keinerlei Gebühren erhoben. Für das Vieh, das von einer Grenzzone in die andere auf Weideplätze geführt und am gleichen Tage wieder zurückgebracht wird, bleiben die Bestimmungen der Vereinbarung vom 23. Oktober 1912[^9] über den Weidegang zu beiden Seiten der Grenze anwendbar;
+- 5. Tiere, die zum Beschlagen, Belegen, Kastrieren oder zur tierärztlichen Behandlung aus der einen Grenzzone in die andere geführt werden, unter dem Vorbehalt der unmittelbaren Wiederausfuhr und unter der Bedingung, dass die örtlichen Verhältnisse[^6] diese Erleichterungen erfordern. Bei der Wiedereinfuhr der zum Beschlagen in die andere Zone geführten Tiere in die Herkunftszone werden für die Hufeisen keine Abgaben und keinerlei Gebühren erhoben. Für das Vieh, das von einer Grenzzone in die andere auf Weideplätze geführt und am gleichen Tage wieder zurückgebracht wird, bleiben die Bestimmungen der Vereinbarung vom 23. Oktober 1912[^7] über den Weidegang zu beiden Seiten der Grenze anwendbar;
 - 6. Milchprodukte des aus einer Grenzzone stammenden, aber in der andern Zone sömmernden oder winternden Viehs, die vom Pächter oder Eigentümer des Viehs eingeführt werden. Die Abgabenbefreiung wird auf folgende Tagesmengen beschränkt:
 
-|  | Käse: | je Kuh | 0,3 kg |
-|---|---|---|---|
-|  |  | je Ziege | 0,06 kg |
-|  |  | je Schaf | 0,03 kg |
-|  | Butter: | je Kuh | 0,2 kg |
-|  |  | je Ziege | 0,04 kg |
+| Käse: | je Kuh | 0,3 kg |
+|---|---|---|
+|  | je Ziege | 0,06 kg |
+|  | je Schaf | 0,03 kg |
+| Butter: | je Kuh | 0,2 kg |
+|  | je Ziege | 0,04 kg |
 
 - Diese Mengen können auch noch eingeführt werden, nachdem das Vieh schon zurückgebracht worden ist, immerhin spätestens innerhalb 4 Wochen nach der Alpentladung.
 
@@ -61,7 +63,7 @@ Die im vorliegenden Artikel vorgesehenen Erleichterungen werden in gleicher Weis
 
 ###### Art. 3 Forstliche Bewirtschaftung
 
-<sup>1.</sup> Um die Bewirtschaftung der in den Grenzzonen gelegenen Waldungen zu erleichtern, werden gegenseitig von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^10] befreit: die aus diesen Waldungen stammenden rohen Erzeugnisse (Rohholz[^11], Rinden, Äste, Zweige, Reisig, Streue, frisches Moos, kleine Waldfrüchte und Waldblumen, frische Schwämme, Holzkohle, Holzasche) sowie das Material, das aus den zum forstlichen Betriebe einer Grenzzone gehörenden Steinbrüchen, Kies‑ oder Sandgruben gewonnen wird und ausschliesslich für den Unterhalt der Waldstrassen und ‑wege in der andern Zone bestimmt ist.
+<sup>1.</sup> Um die Bewirtschaftung der in den Grenzzonen gelegenen Waldungen zu erleichtern, werden gegenseitig von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^8] befreit: die aus diesen Waldungen stammenden rohen Erzeugnisse (Rohholz[^9], Rinden, Äste, Zweige, Reisig, Streue, frisches Moos, kleine Waldfrüchte und Waldblumen, frische Schwämme, Holzkohle, Holzasche) sowie das Material, das aus den zum forstlichen Betriebe einer Grenzzone gehörenden Steinbrüchen, Kies‑ oder Sandgruben gewonnen wird und ausschliesslich für den Unterhalt der Waldstrassen und ‑wege in der andern Zone bestimmt ist.
 
 Das aus landwirtschaftlichen Grundstücken (Gärten, Hecken, Obstgärten usw.) der Grenzzonen stammende Rohholz wird ebenso behandelt.
 
@@ -77,7 +79,7 @@ Ist der Herkunftsort von der Durchgangsstelle in das andere Zollgebiet durch ein
 
 <sup>4.</sup> Die französischen Eigentümer in der Schweiz und die schweizerischen Eigentümer in Frankreich geniessen in bezug auf die Bewirtschaftung ihrer Waldungen die nämlichen Vorteile wie die Landesangehörigen des gleichen Ortes, unter der Bedingung, dass sie sich den für die Landesangehörigen geltenden Gesetzen und Verordnungen unterziehen.
 
-5.[^12] Die zur Bewirtschaftung der Waldungen der beiden Grenzzonen eingeführten Tiere, Geräte, Werkzeuge, Maschinen, Traktoren und Fahrzeuge sind unter dem Vorbehalt der Wiederausfuhr von allen Abgaben, Gebühren und andern Lasten[^13] befreit. Die Abgabenbefreiung ist auch für die Motorentreibstoffe und Schmieröle in der für die Verwendung der Maschinen, Traktoren und Fahrzeuge täglich unbedingt notwendigen Menge zu gewähren.
+5.[^10] Die zur Bewirtschaftung der Waldungen der beiden Grenzzonen eingeführten Tiere, Geräte, Werkzeuge, Maschinen, Traktoren und Fahrzeuge sind unter dem Vorbehalt der Wiederausfuhr von allen Abgaben, Gebühren und andern Lasten[^11] befreit. Die Abgabenbefreiung ist auch für die Motorentreibstoffe und Schmieröle in der für die Verwendung der Maschinen, Traktoren und Fahrzeuge täglich unbedingt notwendigen Menge zu gewähren.
 
 <sup>6.</sup> Wenn eine dem Staat, einer Gemeinde, einer öffentlichen Anstalt oder einem französischen Privatmann gehörende Waldung in der schweizerischen Grenzzone gelegen ist oder umgekehrt, so können von den Eigentümern Waldhüter zur Beaufsichtigung bestellt werden.
 
@@ -89,7 +91,7 @@ Die durch die Ernennung der Waldhüter und durch die Ausübung ihrer Funktionen 
 
 <sup>7.</sup> Um den Vergehen und Übertretungen, welche in den Waldungen der Grenzzonen begangen werden, wirksamer entgegenzutreten, verpflichtet sich jeder der beiden hohen vertragschliessenden Teile, die seiner Gerichtsbarkeit unterstehenden Personen, welche solche Vergehen oder Übertretungen auf dem Gebiete des andern Teiles begangen haben, in gleicher Weise und unter Anwendung der nämlichen Gesetze zu verfolgen, wie wenn sich diese Personen der Tat in den Waldungen des eigenen Gebietes schuldig gemacht hätten.
 
-Die Durchführung des Strafverfahrens erfolgt, sofern die Tat nicht bereits in dem Lande, wo sie begangen wurde, beurteilt worden ist, nach amtlicher Mitteilung des Tatbestandsprotokolls im unmittelbaren Verkehr der zuständigen Behörde dieses Landes mit derjenigen des andern Landes.[^14]
+Die Durchführung des Strafverfahrens erfolgt, sofern die Tat nicht bereits in dem Lande, wo sie begangen wurde, beurteilt worden ist, nach amtlicher Mitteilung des Tatbestandsprotokolls im unmittelbaren Verkehr der zuständigen Behörde dieses Landes mit derjenigen des andern Landes.[^12]
 
 Der Betrag der Bussen und Kosten verfällt demjenigen Staat, in welchem das Urteil ausgesprochen wurde; die Entschädigungen sind an die Kassen desjenigen Staates einzuzahlen, wo die Tat begangen wurde.
 
@@ -97,29 +99,29 @@ Die von den vereidigten Waldhütern in einem der beiden Länder vorschriftsgemä
 
 <sup>8.</sup> Das Forstpersonal, welches in dem ihm zur Beaufsichtigung zugewiesenen Revier der Grenzzone ein Vergehen oder eine Übertretung feststellt, kann die Unterstützung der zuständigen Behörden des Nachbarstaates verlangen, um entwendeten Gegenständen, die über die Grenze geschafft worden sind, nachzugehen und die Beschlagnahme zu veranlassen.
 
-Die zuständigen, mit der Ortspolizei betrauten Behörden sind verpflichtet, dieses Personal in seinen Nachforschungen zu unterstützen, ohne dass die Erlaubnis eines obern Beamten eingeholt werden muss.[^15]
+Die zuständigen, mit der Ortspolizei betrauten Behörden sind verpflichtet, dieses Personal in seinen Nachforschungen zu unterstützen, ohne dass die Erlaubnis eines obern Beamten eingeholt werden muss.[^13]
 
 In Häusern, Gebäuden, Hofräumen und Einfriedungen dürfen Durchsuchungen nur gemäss den Gesetzen des Landes, in welchem diese Durchsuchungen stattfinden sollen, vorgenommen werden.
 
 Die zuständigen Verwaltungen eines jeden der beiden Staaten werden einander die Namensverzeichnisse des in den Grenzzonen mit der Beaufsichtigung der Waldungen beauftragten Forstpersonals mitteilen.
 
-<sup>9.</sup> Rohes, aus den Waldungen einer Grenzzone stammendes, zum Sägen in die andere Grenzzone verbrachtes Holz wird frei von allen Abgaben, Gebühren oder andern Lasten[^16] zugelassen; bei der Rückkehr in die Herkunftszone ist dieses gesägte Holz ebenfalls frei von allen Abgaben, Gebühren oder andern Lasten[^17], wenn es durch die Person oder auf Rechnung der Person, die es in die Zone verbracht hat, wo es gesägt wurde, wieder eingeführt wird.
+<sup>9.</sup> Rohes, aus den Waldungen einer Grenzzone stammendes, zum Sägen in die andere Grenzzone verbrachtes Holz wird frei von allen Abgaben, Gebühren oder andern Lasten[^14] zugelassen; bei der Rückkehr in die Herkunftszone ist dieses gesägte Holz ebenfalls frei von allen Abgaben, Gebühren oder andern Lasten[^15], wenn es durch die Person oder auf Rechnung der Person, die es in die Zone verbracht hat, wo es gesägt wurde, wieder eingeführt wird.
 
-10.[^18] Das aus einem der vertragschliessenden Staaten stammende und in den in der Grenzzone dieses Staates gelegenen Sägereien gesägte Holz kann gegen Entrichtung eines Zolles, der der Hälfte des niedrigsten in Betracht fallenden Ansatzes entspricht, bis zu 12 500 Tonnen jährlich in den andern Staat eingeführt werden.
+10.[^16] Das aus einem der vertragschliessenden Staaten stammende und in den in der Grenzzone dieses Staates gelegenen Sägereien gesägte Holz kann gegen Entrichtung eines Zolles, der der Hälfte des niedrigsten in Betracht fallenden Ansatzes entspricht, bis zu 12 500 Tonnen jährlich in den andern Staat eingeführt werden.
 
 Für das von Langholzsägern im Walde gesägte Holz werden im Rahmen des vorgenannten Kontingentes die nämlichen Erleichterungen zugestanden.
 
 Um die Begünstigung des halben Zolles zu erhalten, darf das gesägte Holz vom Sägen bis zur Einfuhr die Grenzzone, in der es gesägt wurde, ausser in dem im Absatz 3 unter Ziffer 2 des vorliegenden Artikels vorgesehenen Falle, nicht verlassen.
 
-###### Art. 4[^19] Marktverkehr
+###### Art. 4[^17] Marktverkehr
 
-<sup>1.</sup> Frisches Gemüse, einschliesslich Kartoffeln und Melonen (Nummern 0701.10, 0701.22/30, 0701.42, 0701.50/90 und 0809.10 des schweizerischen Gebrauchszolltarifs[^20], das aus der französischen Grenzzone stammt und von den Erzeugern selbst oder durch Vermittlung ihrer Angehörigen oder Angestellten eingeführt wird, kann an allen Werktagen mitgebracht und auf Märkten an Bewohner der schweizerischen Grenzzone für deren eigenen Bedarf verkauft werden.[^21]
+<sup>1.</sup> Frisches Gemüse, einschliesslich Kartoffeln und Melonen (Nummern 0701.10, 0701.22/30, 0701.42, 0701.50/90 und 0809.10 des schweizerischen Gebrauchszolltarifs[^18], das aus der französischen Grenzzone stammt und von den Erzeugern selbst oder durch Vermittlung ihrer Angehörigen oder Angestellten eingeführt wird, kann an allen Werktagen mitgebracht und auf Märkten an Bewohner der schweizerischen Grenzzone für deren eigenen Bedarf verkauft werden.[^19]
 
 Die an Markttagen zum eigenen Bedarf an die Bewohner des Marktortes erfolgenden Hauslieferungen werden dem Marktverkauf gleichgestellt.
 
 Diese Erleichterungen beschränken sich auf die Einfuhr, welche über die Zollämter der Kantone Basel‑Stadt, Basel‑Land und Solothurn stattfindet.
 
-<sup>2.</sup> Im Rahmen der hiernach festgelegten jährlichen Kontingente sind die in Ziffer 1 des vorliegenden Artikels genannten Erzeugnisse von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^22] befreit; desgleichen sind auf sie die Massnahmen betreffend die Einfuhrbeschränkung nicht anwendbar. Die Jahreskontingente betragen:
+<sup>2.</sup> Im Rahmen der hiernach festgelegten jährlichen Kontingente sind die in Ziffer 1 des vorliegenden Artikels genannten Erzeugnisse von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^20] befreit; desgleichen sind auf sie die Massnahmen betreffend die Einfuhrbeschränkung nicht anwendbar. Die Jahreskontingente betragen:
 
 Frisches Gemüse: 40 000 q brutto Kartoffeln: 15 000 q brutto.
 
@@ -140,11 +142,11 @@ Die abgabenfrei zugelassenen und bei Marktschluss oder Tagesende unverkauften Me
 
 <sup>4.</sup> Der Verkauf der hievor aufgeführten Erzeugnisse auf Märkten und die Hauslieferungen unterliegen den Vorschriften der kantonalen Arbeits‑ und Gewerbegesetzgebung.
 
-Für die im Genusse der im gegenwärtigen Artikel vorgesehenen Erleichterungen stehenden Personen sind, mit Bezug auf den Verkauf dieser Erzeugnisse, die Bestirmnungen von Artikel 1 des Niederlassungsvertrages vom 23. Februar 1882[^23] anwendbar.[^24]
+Für die im Genusse der im gegenwärtigen Artikel vorgesehenen Erleichterungen stehenden Personen sind, mit Bezug auf den Verkauf dieser Erzeugnisse, die Bestirmnungen von Artikel 1 des Niederlassungsvertrages vom 23. Februar 1882[^21] anwendbar.[^22]
 
-###### Art. 5[^25] Zollerleichterungen bei der Einfuhr nach Frankreich
+###### Art. 5[^23] Zollerleichterungen bei der Einfuhr nach Frankreich
 
-<sup>1.</sup> Die Bewohner der französischen Grenzzone, die sich in die gegenüberliegende schweizerische Grenzzone begeben, dürfen bei ihrer Rückkehr Brot in täglichen Mengen von nicht mehr als 500 Gramm zum persönlichen Verbrauch frei von allen Abgaben, Gebühren und andern Lasten[^26] nach Frankreich mitbringen.
+<sup>1.</sup> Die Bewohner der französischen Grenzzone, die sich in die gegenüberliegende schweizerische Grenzzone begeben, dürfen bei ihrer Rückkehr Brot in täglichen Mengen von nicht mehr als 500 Gramm zum persönlichen Verbrauch frei von allen Abgaben, Gebühren und andern Lasten[^24] nach Frankreich mitbringen.
 
 <sup>2.</sup> Die Bewohner der französischen Grenzzone, die gewöhnlich in der gegenüberliegenden schweizerischen Grenzzone arbeiten, sowie die im Artikel 4 der vorliegenden Übereinkunft erwähnten Erzeuger der französischen Grenzzone erhalten auf Ansuchen einen Zollbefreiungsschein.
 
@@ -170,17 +172,17 @@ Unter Vorweisung dieses Scheins dürfen sie bei ihrer Rückkehr nach Frankreich 
 
 Der Gesamtbetrag der auf Grund des vorliegenden Artikels durch Frankreich zugestandenen Abgabenbefreiungen darf jedoch jährlich die Summe von 4 Millionen französischen Franken nicht übersteigen.
 
-<sup>3.</sup> Bei ihrer Rückkehr vom Markte dürfen die Erzeuger der französischen Grenzzone, welche Gemüse in die schweizerische Grenzzone ausführen, für ihren eigenen Bedarf bestimmte Blumen‑ und Gemüsesamen, sowie Saatgut von Hülsenfrüchten bis zu 3 kg für jede Einfuhr frei von allen Abgaben, Gebühren und andern Lasten[^27] mitbringen.
+<sup>3.</sup> Bei ihrer Rückkehr vom Markte dürfen die Erzeuger der französischen Grenzzone, welche Gemüse in die schweizerische Grenzzone ausführen, für ihren eigenen Bedarf bestimmte Blumen‑ und Gemüsesamen, sowie Saatgut von Hülsenfrüchten bis zu 3 kg für jede Einfuhr frei von allen Abgaben, Gebühren und andern Lasten[^25] mitbringen.
 
 ###### Art. 6 Kleiner Grenzverkehr
 
-<sup>1.</sup> In einer der Grenzzonen wohnhafte Ärzte, Hebammen und Tierärzte, die in der Ausübung ihres Berufes, wie sie in der Übereinkunft vom 29. Mai 1889[^28] geordnet ist, mit Fahrzeugen die Grenze überschreiten, sind von der Hinterlegung einer Zollsicherheit für das Fahrzeug und für die zur Ausübung ihres Berufes erforderlichen Instrumente befreit. Die von diesen praktizierenden Personen zum unmittelbaren Gebrauch mitgeführten pharmazeutischen Präparate und Verbandmittel sind unter dem Vorbehalt, dass die gesundheitspolizeilichen Vorschriften der beiden Länder beobachtet werden, von allen Abgaben, Gebühren und andern Lasten[^29] befreit.
+<sup>1.</sup> In einer der Grenzzonen wohnhafte Ärzte, Hebammen und Tierärzte, die in der Ausübung ihres Berufes, wie sie in der Übereinkunft vom 29. Mai 1889[^26] geordnet ist, mit Fahrzeugen die Grenze überschreiten, sind von der Hinterlegung einer Zollsicherheit für das Fahrzeug und für die zur Ausübung ihres Berufes erforderlichen Instrumente befreit. Die von diesen praktizierenden Personen zum unmittelbaren Gebrauch mitgeführten pharmazeutischen Präparate und Verbandmittel sind unter dem Vorbehalt, dass die gesundheitspolizeilichen Vorschriften der beiden Länder beobachtet werden, von allen Abgaben, Gebühren und andern Lasten[^27] befreit.
 
-2.[^30] Arzneiwaren, die auf, Rezept der zur Ausübung der Praxis berechtigten Ärzte, Hebammen oder Tierärzte zubereitet werden, sowie Verbandmittel werden in der unbedingt notwendigen Menge ebenfalls frei von Abgaben, Gebühren und andern Lasten[^31] zugelassen, wenn die Bewohner durch die örtlichen Verhältnisse[^32] auf Apotheker in der andern Grenzzone angewiesen sind. Beim Grenzübergang muss das Rezept dem Zollamt vorgewiesen werden; es wird von ihm visiert. Zum Zwecke der abgabenfreien Einfuhr kann es weiter nur verwendet werden, wenn es erneuert worden ist.
+2.[^28] Arzneiwaren, die auf, Rezept der zur Ausübung der Praxis berechtigten Ärzte, Hebammen oder Tierärzte zubereitet werden, sowie Verbandmittel werden in der unbedingt notwendigen Menge ebenfalls frei von Abgaben, Gebühren und andern Lasten[^29] zugelassen, wenn die Bewohner durch die örtlichen Verhältnisse[^30] auf Apotheker in der andern Grenzzone angewiesen sind. Beim Grenzübergang muss das Rezept dem Zollamt vorgewiesen werden; es wird von ihm visiert. Zum Zwecke der abgabenfreien Einfuhr kann es weiter nur verwendet werden, wenn es erneuert worden ist.
 
 <sup>3.</sup>
 
-Überdies werden im kleinen Grenzverkehr frei von allen Abgaben, Gebühren und andern Lasten[^33] zugelassen:
+Überdies werden im kleinen Grenzverkehr frei von allen Abgaben, Gebühren und andern Lasten[^31] zugelassen:
 
 - a. Nahrungsmittel, gewöhnlicher Wein, Most, Bier und nichtalkoholische Getränke, wenn sie zum Verbrauch durch diejenigen Bewohner einer Grenzzone, die in der andern Grenzzone vorübergehend Arbeiten verrichten, bestimmt sind, unter der Bedingung, dass der Tagesbedarf nicht überschritten wird;
 - b. Futtermittel zur täglichen Verpflegung der Tiere, die für diese Arbeiten verwendet werden;
@@ -189,13 +191,13 @@ Der Gesamtbetrag der auf Grund des vorliegenden Artikels durch Frankreich zugest
 - e. Trauerkränze, frische Blumensträusse und Blumen in Töpfen, die von Bewohnern einer Grenzzone zu einer Beerdigung oder zum Schmücken von Grabstätten in die andere Grenzzone verbracht werden, sofern sie nicht zum Verkauf bestimmt sind;
 - f. Särge mit Leichen und Urnen mit der Asche verbrannter Leichen;
 - g. bei religiösen Feiern zur Verwendung gelangende Kultusgegenstände und Gebetbücher, unter dem Vorbehalt der Wiederausfuhr;
-- h.[^34] von männlichen Bewohnern im Alter von mehr als sechzehn Jahren der einen Grenzzone zum persönlichen Verbrauch in die andere Grenzzone mitgebrachte Tabakwaren, sofern es sich ausschliesslich um eine Menge handelt, deren ein Raucher für höchstens einen Tagesverbrauch bedarf.
+- h.[^32] von männlichen Bewohnern im Alter von mehr als sechzehn Jahren der einen Grenzzone zum persönlichen Verbrauch in die andere Grenzzone mitgebrachte Tabakwaren, sofern es sich ausschliesslich um eine Menge handelt, deren ein Raucher für höchstens einen Tagesverbrauch bedarf.
 
-<sup>4.</sup> Im Falle der Not dürfen die Mannschaften von Feuerwehren und andern Hilfsorganisationen der einen oder andern Grenzzone an allen Stellen und zu jeder Zeit die Grenze ohne Pass und ohne Grenzkarte überschreiten. Geräte, Fahrzeuge, Gespanne, Pferdefutter, Motorentreibstoffe und Schmieröle für die Fahrzeuge werden ohne jede Zollförmlichkeit frei von allen Abgaben, Gebühren und andern Lasten[^35] zugelassen; sie müssen wieder ausgeführt werden, mit Ausnahme des an Ort und Stelle verbrauchten Futters und der verbrauchten Schmieröle und Motorentreibstoffe.
+<sup>4.</sup> Im Falle der Not dürfen die Mannschaften von Feuerwehren und andern Hilfsorganisationen der einen oder andern Grenzzone an allen Stellen und zu jeder Zeit die Grenze ohne Pass und ohne Grenzkarte überschreiten. Geräte, Fahrzeuge, Gespanne, Pferdefutter, Motorentreibstoffe und Schmieröle für die Fahrzeuge werden ohne jede Zollförmlichkeit frei von allen Abgaben, Gebühren und andern Lasten[^33] zugelassen; sie müssen wieder ausgeführt werden, mit Ausnahme des an Ort und Stelle verbrauchten Futters und der verbrauchten Schmieröle und Motorentreibstoffe.
 
 ###### Art. 7 Kleiner Veredlungsverkehr
 
-Sofern die örtlichen Verhältnisse[^36] diesen Verkehr erfordern, sind die hiernach genannten, aus einer der Grenzzonen stammenden Erzeugnisse unter der Bedingung der Wiederausfuhr in die Herkunftszone von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren oder andern Lasten[^37] befreit:
+Sofern die örtlichen Verhältnisse[^34] diesen Verkehr erfordern, sind die hiernach genannten, aus einer der Grenzzonen stammenden Erzeugnisse unter der Bedingung der Wiederausfuhr in die Herkunftszone von allen anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren oder andern Lasten[^35] befreit:
 
 - a. rohe Garne und Leinwand zum Bleichen, sofern sie aus den Erzeugnissen der in den Grenzzonen bebauten Grundstücke hergestellt sind;
 - b. Gerberrinde zum Schneiden oder Mahlen;
@@ -211,15 +213,15 @@ Die äusserste Frist für die abgabenfreie Rückkehr in die Herkunftszone wird u
 
 ###### Art. 8 Ungewisser Verkauf
 
-Mit Ausnahme von Lebensmitteln und Getränken unterliegen von den selbstverfertigten Erzeugnissen von Handwerkern der einen Grenzzone, die von diesen Handwerkern selbst zum Verkauf auf Märkten und Messen in die andere Grenzzone gebracht werden, nur die Mengen, welche endgültig in dieser letzteren Zone verblieben sind, den anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten.[^38]
+Mit Ausnahme von Lebensmitteln und Getränken unterliegen von den selbstverfertigten Erzeugnissen von Handwerkern der einen Grenzzone, die von diesen Handwerkern selbst zum Verkauf auf Märkten und Messen in die andere Grenzzone gebracht werden, nur die Mengen, welche endgültig in dieser letzteren Zone verblieben sind, den anlässlich der Ein‑ oder Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten.[^36]
 
 Die Anwendung dieser Regelung wird an die Bedingung geknüpft, dass die Zollförmlichkeiten, einschliesslich der Zollhinterlage, erfüllt und die im Gebiet eines jeden der hohen vertragschliessenden Teile geltenden Einfuhrverbote und ‑beschränkungen beobachtet werden.
 
-Innerhalb 24 Stunden nach Markt‑ oder Messeschluss müssen die unverkauften Erzeugnisse wieder ausgeführt und die Abgaben, Gebühren und andern Lasten[^39] für die verkauften Gegenstände bezahlt werden.
+Innerhalb 24 Stunden nach Markt‑ oder Messeschluss müssen die unverkauften Erzeugnisse wieder ausgeführt und die Abgaben, Gebühren und andern Lasten[^37] für die verkauften Gegenstände bezahlt werden.
 
 ###### Art. 9 Vorübergehende Einfuhr
 
-Unter Vorbehalt von Kontrollmassnahmen[^40] und unter der Bedingung der Wiederausfuhr innert der Frist von höchstens 6 Monaten in die Herkunftszone werden von allen anlässlich der Ein‑ und Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^41] befreit:
+Unter Vorbehalt von Kontrollmassnahmen[^38] und unter der Bedingung der Wiederausfuhr innert der Frist von höchstens 6 Monaten in die Herkunftszone werden von allen anlässlich der Ein‑ und Ausfuhr auferlegten Abgaben, Gebühren und andern Lasten[^39] befreit:
 
 - 1. Pianos und Klaviere, die zum Vermieten von einer Grenzzone in die andere verbracht werden;
 - 2. gebrauchtes Handwerkszeug, gebrauchte Arbeitsinstrumente und Geräte, welche Handwerker der einen Grenzzone zur Ausübung ihres Berufes oder Handwerkes in die andere Zone mit sich führen, sowie zu wissenschaftlichen Forschungen oder künstlerischen Arbeiten bestimmte Instrumente;
@@ -236,7 +238,7 @@ Bei Verdacht auf Zollhinterziehung sollen sich die Verwaltungen der beiden Länd
 
 <sup>3.</sup> Um örtlichen Verhältnissen Rechnung zu tragen, können die Zollbehörden der hohen vertragschliessenden Teile in den in Artikel 2 Ziffer 1, 2 und 3, Artikel 3 Ziffer 5 und Artikel 6, Ziffer 1 und 3 Buchstaben a, b und c vorgesehenen Fällen den Grenzübertritt an andern Durchgangsstellen als auf den Zollstrassen und auch ausserhalb der Zollstunden bewilligen, ohne dass diese Bewilligungen notwendigerweise Veranlassungen zur Erhebung von besondern Gebühren oder Entschädigungen geben.
 
-Mit Bezug auf die Beförderung von Waren von einem Ort an den andern des nämlichen Gebietes, wobei eine das Nachbarland kreuzende Strasse benützt werden muss, bleiben für die aneinander angrenzenden Gebiete des Departementes Haut‑Rhin und der schweizerischen Grenzkantone die Erleichterungen und besondern Bedingungen, die in den am 8. Januar 1825 und 5. Februar 1825 unterzeichneten Zusatzabkommen zu den Verbalen über die Grenzberichtigung zwischen Frankreich und den Kantonen Solothurn und Basel vom 20. und 24. Dezember 1818 festgesetzt worden sind, weiter anwendbar.[^42]
+Mit Bezug auf die Beförderung von Waren von einem Ort an den andern des nämlichen Gebietes, wobei eine das Nachbarland kreuzende Strasse benützt werden muss, bleiben für die aneinander angrenzenden Gebiete des Departementes Haut‑Rhin und der schweizerischen Grenzkantone die Erleichterungen und besondern Bedingungen, die in den am 8. Januar 1825 und 5. Februar 1825 unterzeichneten Zusatzabkommen zu den Verbalen über die Grenzberichtigung zwischen Frankreich und den Kantonen Solothurn und Basel vom 20. und 24. Dezember 1818 festgesetzt worden sind, weiter anwendbar.[^40]
 
 <sup>4.</sup> Die aus wirtschaftlichen Gründen erlassenen Ein‑ und Ausfuhrbeschränkungen finden auf die in den Artikeln 2, 3, 5, 6, 7 und 9 hiervor erwähnten Waren keine Anwendung.
 
@@ -248,7 +250,7 @@ Das gleiche gilt für die Bestimmungen betreffend die Erzeugnisse, welche auf de
 
 Ebenso sollen durch die in den vorstehenden Bestimmungen für den Grenzverkehr getroffene Regelung die im Gebiet eines jeden der hohen vertragschliessenden Teile geltenden Vorschriften über die Zollüberwachung und die polizeilichen Massnahmen betreffend den Grenzübertritt nicht berührt werden.
 
-###### Art. 11[^43] Ständige Kommission
+###### Art. 11[^41] Ständige Kommission
 
 <sup>1.</sup> Sobald die vorliegende Übereinkunft in Kraft tritt, wird eine ständige Kommission bestellt.
 
@@ -260,7 +262,7 @@ Sie stellt ihre Geschäftsordnung selber auf.
 
 <sup>3.</sup> Jede Schwierigkeit, welche über die Auslegung oder Anwendung der vorliegenden Übereinkunft, einschliesslich des Schlussprotokolls und der Beilagen, entsteht, wird der ständigen Kommission unterbreitet, woraufhin diese den zuständigen Verwaltungen die zur Lösung geeigneten Massnahmen vorschlägt.
 
-<sup>4.</sup> Wenn eine solche Schwierigkeit weder durch das vorgenannte Verfahren noch auf diplomatischem Wege beseitigt werden kann, so sind die Bestimmungen des Vergleichs‑ und Schiedsvertrages vom 6. April 1925[^44] anwendbar.
+<sup>4.</sup> Wenn eine solche Schwierigkeit weder durch das vorgenannte Verfahren noch auf diplomatischem Wege beseitigt werden kann, so sind die Bestimmungen des Vergleichs‑ und Schiedsvertrages vom 6. April 1925[^42] anwendbar.
 
 ###### Art. 12 Schlussbestimmungen
 
@@ -268,17 +270,16 @@ Die vorliegende Übereinkunft soll ratifliziert und die Ratifikationsurkunden so
 
 Falls die Übereinkunft nicht sechs Monate vor Ablauf dieser Frist gekündigt wird, so gilt sie stillschweigend auf unbestimmte Zeit verlängert. Die Übereinkunft kann dann unter Beobachtung einer sechsmonatigen Frist auf den 1. Januar oder 1. Juli jedes Jahres gekündigt werden.
 
-Mit dem Zeitpunkt ihres Inkrafttretens tritt die vorliegende Übereinkunft an Stelle der Übereinkunft vom 23. Februar 1882[^45] betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen, sowie des Zusatzartikels zu derselben, vom 25. Juni 1895.[^46]
+Mit dem Zeitpunkt ihres Inkrafttretens tritt die vorliegende Übereinkunft an Stelle der Übereinkunft vom 23. Februar 1882[^43] betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen, sowie des Zusatzartikels zu derselben, vom 25. Juni 1895.[^44]
 
-Die Übereinkunft vom 31. Oktober 1884[^47] zur Bekämpfung des Jagdfrevels bleibt solange wie die vorliegende Übereinkunft in Kraft und kann nur gleichzeitig mit dieser und in gleicher Weise gekündigt werden.
+Die Übereinkunft vom 31. Oktober 1884[^45] zur Bekämpfung des Jagdfrevels bleibt solange wie die vorliegende Übereinkunft in Kraft und kann nur gleichzeitig mit dieser und in gleicher Weise gekündigt werden.
 
 *Zu Urkund dessen* haben die beiderseitigen Bevollmächtigten die vorliegende Übereinkunft unterzeichnet und mit ihren Siegeln versehen.
 
 Ausgefertigt in doppelter Urschrift in Bern, am 31. Januar 1938.
 
-| Motta | Alphand |
+| Motta <br>Gassmann | Alphand<br>René Thierry |
 |---|---|
-| Gassmann | René Thierry |
 
 Schlussprotokoll
 
@@ -306,7 +307,7 @@ Immerhin wird die in Artikel 11 der Übereinkunft genannte ständige Kommission 
 
 Zu Artikel 2
 
-Die Bestimmungen des Bundesgesetzes vom 7. Juli 1932[^48] über die Getreideversorgung des Landes (Getreidegesetz), sowie die zur Zeit geltenden Vollziehungsverordnungen[^49] hierzu bleiben vorbehalten.
+Die Bestimmungen des Bundesgesetzes vom 7. Juli 1932[^46] über die Getreideversorgung des Landes (Getreidegesetz), sowie die zur Zeit geltenden Vollziehungsverordnungen[^47] hierzu bleiben vorbehalten.
 
 Das gleiche gilt für die Bestimmungen des französischen Gesetzes vom 15. August 1936 sowie für die entsprechenden Vollziehungsverordnungen.
 
@@ -347,7 +348,7 @@ schweizerischerseits:
 
 Zu Artikel 3 Ziffer 10
 
-Als gesägtes Holz, im Sinne der Bestimmungen des Artikels 3 Ziffer 10 gilt: bei der Einfuhr in die Schweiz das unter den Nummern 4405.10/22, 4406.01, 4407.10/12,4408.10/20,4.409.20 und 4428.30/32 des schweizerischen Gebrauchszolltarifs[^50] eingereihte gesägte Holz; bei der Einfuhr nach Frankreich das unter den Nummern 4405, 4406, 4407, 4408, 4409.A, 4409.B, 4428.B.II.e des französischen Zolltarifs eingereihte gesägte Holz.[^51]
+Als gesägtes Holz, im Sinne der Bestimmungen des Artikels 3 Ziffer 10 gilt: bei der Einfuhr in die Schweiz das unter den Nummern 4405.10/22, 4406.01, 4407.10/12,4408.10/20,4.409.20 und 4428.30/32 des schweizerischen Gebrauchszolltarifs[^48] eingereihte gesägte Holz; bei der Einfuhr nach Frankreich das unter den Nummern 4405, 4406, 4407, 4408, 4409.A, 4409.B, 4428.B.II.e des französischen Zolltarifs eingereihte gesägte Holz.[^49]
 
 Gehobeltes Holz, Bretter und Brettchen mit aufgebrannten oder aufgemalten Zeichen sind von der Zulassung zum halben Zollansatz ausgeschlossen.
 
@@ -422,9 +423,8 @@ Die Mitglieder der ständigen Kommission können sich von Sachverständigen und 
 
 Ausgefertigt in doppelter Urschrift in Bern, am 31. Januar 1938.
 
-| Motta | Alphand |
+| Motta<br>Gassmann | Alphand<br>René Thierry |
 |---|---|
-| Gassmann | René Thierry |
 
 # Notenaustausch
 
@@ -442,7 +442,7 @@ Die Zollbehörden jedes der hohen vertragschliessenden Teile können, gegebenenf
 
 Marktverkehr
 
-Zum Zwecke der Einfuhrkontrolle der von der französischen Grenzzone des Departementes Haut‑Rhin herkommenden frischen Gemüse und der Kartoffeln erhält jeder französische Erzeuger ein Kontrollbüchlein, das ihm von der schweizerischen Zollverwaltung nach Angaben der zuständigen französischen Behörden ausgehändigt wird.
+Zum Zwecke der Einfuhrkontrolle der von der französischen Grenzzone des Departementes Haut‑Rhin herkommenden frischen Gemüse und der Kartoffeln erhält jeder französische Erzeuger ein Kontrollbüchlein, das ihm von der schweizerischen Zollverwaltung[^50] nach Angaben der zuständigen französischen Behörden ausgehändigt wird.
 
 Dieses Büchlein enthält für jedes der vorgenannten Erzeugnisse die Angabe der vierteljährlichen Gesamtkontingente, auf welche der Inhaber Anrecht hat (abgabefreies Kontingent und abgabepflichtiges Kontingent).
 
@@ -452,11 +452,11 @@ Die Waren werden im Rahmen der täglichen, in der Übereinkunft festgesetzten Me
 
 Sie werden im Rahmen der wöchentlichen, in der Übereinkunft festgesetzten Mengen und solange der Inhaber des Büchleins sein vierteljährliches Kontingent nicht erreicht hat, gegen Entrichtung der Abgaben zugelassen.
 
-Wiederausgeführte Waren werden ebenfalls im Büchlein vermerkt (Artikel 4 Ziffer 3 letzter Absatz der Übereinkunft).
+Wiederausgeführte Waren werden ebenfalls im Büchlein vermerkt (Art. 4 Ziff. 3 letzter Absatz der Übereinkunft).
 
 Holz
 
-Der Ursprungsnachweis für rohe Erzeugnisse wird geleistet: in Frankreich, durch ein von der Präfekturbehörde (Präfekt oder Unterpräfekt) unter allfälliger Mitwirkung der Zollverwaltung oder des Forstamtes ausgestelltes Attest; in der Schweiz, durch ein von den kantonalen Forstämtern ausgestelltes Attest.
+Der Ursprungsnachweis für rohe Erzeugnisse wird geleistet: in Frankreich, durch ein von der Präfekturbehörde (Präfekt oder Unterpräfekt) unter allfälliger Mitwirkung der Zollverwaltung[^51] oder des Forstamtes ausgestelltes Attest; in der Schweiz, durch ein von den kantonalen Forstämtern ausgestelltes Attest.
 
 Für gesägtes Holz, das den halben Zollansatz geniesst, ist der Nachweis über den Ort, wo das Sägen stattgefunden hat, in gleicher Weise zu leisten; die Zulassung zum halben Zollansatz wird gegen Vorweisung der sogenannten «Bons de crédit» durch das nämliche Zollamt gewährt.
 
@@ -465,19 +465,17 @@ Gemäss Artikel 5 abgabenfrei eingeführte Erzeugnisse
 Die in Artikel 5 der Übereinkunft vorgesehene abgabenfreie Einfuhr hat unter den hiernach umschriebenen allgemeinen Bedingungen zu erfolgen:
 
 - a. die begünstigten Importeure erhalten von der Präfekturbehörde eine Zollbefreiungskarte;
-- b. die auf den Namen ausgestellte Karte enthält besonders die Angabe:
-
-|  | – | der Art und Menge der Waren, die abgabenfrei eingeführt werden können; |
-|---|---|---|
-|  | – | des Einfuhrzollamtes; |
-|  | – | des Einfuhrtages; |
-
+- b.
+  die auf den Namen ausgestellte Karte enthält besonders die Angabe:
+  - – der Art und Menge der Waren, die abgabenfrei eingeführt werden können;
+  - – des Einfuhrzollamtes;
+  - – des Einfuhrtages;
 - c. der Importberechtigte meldet sich beim Einfuhrzollamt, weist diese Karte der Zolldienststelle vor und übergibt ihr eine unterzeichnete besondere Deklaration, auf welcher Art, Beschaffenheit und Gewicht der einzuführenden Waren vermerkt sind;
 - d. um diese Verfahren zu erleichtern, legt die französische Präfekturverwaltung bei den Bürgermeisterämtern und den in Betracht fallenden Zollämtern Deklarationsformulare auf, damit die Inhaber der Zollbefreiungskarten sich diese jederzeit beschaffen können.
 
 ## 2. Vorübergehend ein‑ oder ausgeführte Erzeugnisse und Gegenstände
 
-ie Zollbehörden jedes der hohen vertragschliessenden Teile können diese Erzeugnisse oder Gegenstände der Zwischenabfertigung unterstellen (Freipässe, Geleitscheine usw.), unter Sicherstellung oder Hinterlage allfällig geschuldeter Abgaben und Gebühren, sowie gegebenenfalls an diesen Erzeugnissen und Gegenständen diejenigen Erkennungszeichen (Plomben, Stempel, Vignetten usw.) anbringen lassen, die sie als unbedingt notwendig erachten.
+Die Zollbehörden jedes der hohen vertragschliessenden Teile können diese Erzeugnisse oder Gegenstände der Zwischenabfertigung unterstellen (Freipässe, Geleitscheine usw.), unter Sicherstellung oder Hinterlage allfällig geschuldeter Abgaben und Gebühren, sowie gegebenenfalls an diesen Erzeugnissen und Gegenständen diejenigen Erkennungszeichen (Plomben, Stempel, Vignetten usw.) anbringen lassen, die sie als unbedingt notwendig erachten.
 
 Beilage 2
 
@@ -544,58 +542,58 @@ Den Erzeugern und Händlern der französischen Grenzzone werden von den schweize
 
 Die so eingeführten Mengen werden bei den durch die Handelsübereinkunft vom 31. März 1937[^55] Frankreich zugestandenen Gesamtkontingenten in Abzug gebracht.
 
-[^1]: BS 12 679; BBl 1938 1164
-[^2]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^3]: Art. 1 des BB vom 1. April 1938 (AS 54 206)
-[^4]: [AS 6 468, 15 218. SR 0.631.256.934.99 Art. 12 Abs. 3]
-[^5]: Siehe Beilage 3 hiernach.
-[^6]: Siehe auch das Schlussprotokoll hiernach.
-[^7]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^8]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 2).
-[^9]: SR 0.916.443.934.91
-[^10]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^11]: Für die Auslegung siehe das Schlussprotokoll hiernach.
+[^1]: Art. 1 des BB vom 1. April 1938 (AS 54 206)
+[^2]: [AS 6 468; 15 218. BS 12 679Art. 12 Abs. 3]
+[^3]: Siehe Beilage 3 hiernach.
+[^4]: Siehe auch das Schlussprotokoll hiernach.
+[^5]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^6]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 2).
+[^7]: [BS 14 181. AS 1997 802]
+[^8]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^9]: Für die Auslegung siehe das Schlussprotokoll hiernach.
+[^10]: Siehe auch das Schlussprotokoll hiernach.
+[^11]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
 [^12]: Siehe auch das Schlussprotokoll hiernach.
-[^13]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^14]: Siehe auch das Schlussprotokoll hiernach.
-[^15]: Siehe auch das Schlussprotokoll hiernach.
-[^16]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^17]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^18]: Siehe auch das Schlussprotokoll hiernach.
-[^19]: Siehe auch das Schlussprotokoll hiernach.
-[^20]: SR 632.10 Anhang
-[^21]: Fassung gemäss Ziff. 1 des Notenaustausches vom 28. Mai/28. Aug. 1963 (AS 1963 1070).
-[^22]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^23]: SR 0.142.113.491
-[^24]: Siehe auch die Beilagen 3 und 4 hiernach.
-[^25]: Siehe Beilage 1 Ziff. 1 hiernach.
-[^26]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^13]: Siehe auch das Schlussprotokoll hiernach.
+[^14]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^15]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^16]: Siehe auch das Schlussprotokoll hiernach.
+[^17]: Siehe auch das Schlussprotokoll hiernach.
+[^18]: SR 632.10 Anhang
+[^19]: Fassung gemäss Ziff. 1 des Notenaustausches vom 28. Mai/28. Aug. 1963 (AS 1963 1070).
+[^20]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^21]: SR 0.142.113.491
+[^22]: Siehe auch die Beilagen 3 und 4 hiernach.
+[^23]: Siehe Beilage 1 Ziff. 1 hiernach.
+[^24]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^25]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^26]: SR 0.811.119.349
 [^27]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^28]: SR 0.811.119.349
+[^28]: Siehe auch das Schlussprotokoll hiernach.
 [^29]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^30]: Siehe auch das Schlussprotokoll hiernach.
+[^30]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 2).
 [^31]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^32]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 2).
+[^32]: Siehe auch das Schlussprotokoll hiernach.
 [^33]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^34]: Siehe auch das Schlussprotokoll hiernach.
+[^34]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 2).
 [^35]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^36]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 2).
+[^36]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
 [^37]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^38]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
+[^38]: Siehe Beilage 1 Ziff. 2 hiernach.
 [^39]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^40]: Siehe Beilage 1 Ziff. 2 hiernach.
-[^41]: Für die Auslegung siehe das Schlussprotokoll hiernach (Allgemeine Begriffsbestimmungen, Ziff. 1).
-[^42]: Siehe das Zusatzabk. vom 8. Jan. 1825 zwischen dem Kanton Solothurn und Frankreich in Bd. 11, S. 494 der Offiziellen Sammlung der das Schweizerische Staatsrecht betreffenden Aktenstücke und das Zusatzabkommen vom 5. Febr. 1825 zwischen dem Kanton Basel und Frankreich auf S. 538 desselben Bandes.
-[^43]: Siehe auch das Schlussprotokoll hiernach.
-[^44]: SR 0.193.413.49
-[^45]: [AS 6 468, 15 218]
-[^46]: [AS 15 218]
-[^47]: SR 0.922.934.9
-[^48]: [BS 9 439; AS 1953 1245 Art. 45, 1958 395. SR 916.111.0 Art. 68 Abs. 3]. Heute gelten die Bestimmungen des Getreidegesetzes vom 20. März 1959 (SR 916.111.0).
-[^49]: [BS 9 452; AS 1953 1257 Art. 19, 1954 648, 1956 1188, 1957 694, 1958 397 467 669; SR 172.011.1 Art. 6. AS 1959 1019 Art. 74 Abs. 2 Bst. a]. Heute gelten die Allgemeine Verordnung vom 16. Juni 1986 zum Getreidegesetz (SR 916.111.01) und V (Zusatzvorrat an Brotgetreide) vom 10. Nov. 1959 (SR 916.111.121).
-[^50]: SR 632.10 Anhang
-[^51]: Fassung gemäss Ziff. 2 des Notenaustausches vom 28. Mai/28. Aug. 1963 (AS 1963 1070).
-[^52]: [AS 6 468, 15 218. SR 0.631.256.934.99 Art. 12. Abs. 3]
+[^40]: Siehe das Zusatzabk. vom 8. Jan. 1825 zwischen dem Kanton Solothurn und Frankreich in Bd. 11, S. 494 der Offiziellen Sammlung der das Schweizerische Staatsrecht betreffenden Aktenstücke und das Zusatzabkommen vom 5. Febr. 1825 zwischen dem Kanton Basel und Frankreich auf S. 538 desselben Bandes.
+[^41]: Siehe auch das Schlussprotokoll hiernach.
+[^42]: SR 0.193.413.49
+[^43]: [AS 6 468, 15 218]
+[^44]: [AS 15 218]
+[^45]: SR 0.922.934.9
+[^46]: [BS 9 439; AS 1953 1245 Art. 45; 1958 395. AS 1959 995 Art. 68 Abs. 3]
+[^47]: [BS 9 452; AS 1951 968 Art. 6; 1953 1257 Art. 19; 1954 648; 1956 1188; 1957 694; 1958 397, 467, 669. AS 1959 1019 Art. 74 Abs. 2 Bst. a]
+[^48]: SR 632.10 Anhang
+[^49]: Fassung gemäss Ziff. 2 des Notenaustausches vom 28. Mai/28. Aug. 1963 (AS 1963 1070).
+[^50]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^51]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^52]: [AS 6 468; 15 218. BS 12 679 Art. 12 Abs. 3]
 [^53]: SR 632.10 Anhang
 [^54]: Fassung gemäss Ziff. 3 des Notenaustausches vom 28. Mai/28. Aug. 1963 (AS 1963 1070).
 [^55]: SR 0.946.293.491
