@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale<br>sur l’aménagement des cours d’eau
 
-du 21 juin 1991 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 juin 1991 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -94,7 +94,7 @@ Elle accorde des indemnités notamment pour:
 
 ###### Art. 10[^9] Mise à disposition des fonds
 
-<sup>1</sup> L’Assemblée fédérale vote tous les quatre ans, par voie d’arrêté fédéral simple, un crédit-cadre destiné aux mesures d’encouragement ordinaires.
+<sup>1</sup> L’Assemblée fédérale vote tous les quatre ans, par voie d’arrêté fédéral simple, un crédit d’engagement[^10] destiné aux mesures d’encouragement ordinaires.
 
 <sup>2</sup> Les fonds correspondant aux contributions pour les mesures extraordinaires de protection contre les crues qui s’imposent après un phénomène naturel sont mis à disposition par le biais d’arrêtés de crédit spéciaux.
 
@@ -141,11 +141,11 @@ Les cantons effectuent les autres relevés nécessaires à l’exécution de la 
 
 ###### Art. 15 Répartition des frais
 
-Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^10] (département) tranche lorsque les intéressés ne parviennent pas à s’entendre.
+Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^11] (département) tranche lorsque les intéressés ne parviennent pas à s’entendre.
 
 # Section 6 Procédure
 
-###### Art. 16[^11] Voies de droit
+###### Art. 16[^12] Voies de droit
 
 Les voies de droit sont régies par les dispositions générales de la procédure fédérale.
 
@@ -153,7 +153,7 @@ Les voies de droit sont régies par les dispositions générales de la procédur
 
 <sup>1</sup> Si l’exécution de la présente loi l’exige, les cantons peuvent exercer le droit d’expropriation ou le conférer à des tiers.
 
-<sup>2</sup> Les cantons peuvent, dans leurs dispositions d’exécution, déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^12]. Ils prévoient que le gouvernement cantonal statue sur les oppositions non réglées.[^13]
+<sup>2</sup> Les cantons peuvent, dans leurs dispositions d’exécution, déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^13]. Ils prévoient que le gouvernement cantonal statue sur les oppositions non réglées.[^14]
 
 <sup>3</sup> La législation fédérale sur l’expropriation est applicable aux ouvrages qui ont été entrepris par plusieurs cantons et qui se situent sur le territoire de plusieurs d’entre eux. Le département statue sur les expropriations.
 
@@ -161,9 +161,9 @@ Les voies de droit sont régies par les dispositions générales de la procédur
 
 ###### Art. 18 Abrogation et modification du droit en vigueur
 
-…[^14]
+…[^15]
 
-###### Art. 19[^15]
+###### Art. 19[^16]
 
 ###### Art. 20 Référendum et entrée en vigueur
 
@@ -171,7 +171,7 @@ Les voies de droit sont régies par les dispositions générales de la procédur
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1993[^16]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1993[^17]
 
 [^1]: [RS 1 3; RO 1976 715]. Aux disp. mentionnées correspond actuellement l’art. 76 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: FF 1988 II 1293
@@ -182,10 +182,11 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1993[^16]
 [^7]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
 [^8]: Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^9]: Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^11]: Nouvelle teneur selon le ch. 66 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^12]: RS 711
-[^13]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^14]: Les mod. peuvent être consultées au RO 1993 234.
-[^15]: Abrogé par le ch. II 29 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^16]: ACF du 13 janv. 1993
+[^10]: Nouvelle expression selon l’annexe ch. 4 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^11]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^12]: Nouvelle teneur selon le ch. 66 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^13]: RS 711
+[^14]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^15]: Les mod. peuvent être consultées au RO 1993 234.
+[^16]: Abrogé par le ch. II 29 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^17]: ACF du 13 janv. 1993
