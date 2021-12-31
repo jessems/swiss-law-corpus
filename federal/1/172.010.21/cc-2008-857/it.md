@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordinanza del 5 dicembre 2008 sulla gestione immobiliare e la logistica della Confederazione (OILC)"
 short: "OILC"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla gestione immobiliare e<br>la logistica della Confederazione
 
 (OILC)
 
-del 5 dicembre 2008 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 5 dicembre 2008 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -460,12 +460,12 @@ Il DFF emana, su proposta della KBOB, istruzioni nell’ambito della gestione im
 
 <sup>1</sup>
 
-Per tutti i progetti di investimento del suo OCI nel campo della gestione immobiliare, il dipartimento di cui fa parte l’OCI chiede ogni anno un credito complessivo con i seguenti ambiti di attribuzione:
+Per tutti i progetti di investimento del suo OCI nel campo della gestione immobiliare, il dipartimento di cui fa parte l’OCI chiede ogni anno un credito d’impegno con i seguenti ambiti di attribuzione:[^34]
 
 - a. un credito d’impegno per tutti i progetti che richiedono spese per oltre 10 milioni di franchi ciascuno, con spiegazioni per ogni singolo progetto;
-- b. un credito quadro opportunamente articolato per tutti gli altri progetti di costruzione.
+- b.[^35] un credito d’impegno opportunamente articolato per tutti gli altri progetti di costruzione.
 
-<sup>2</sup> Il credito complessivo è chiesto in un messaggio separato relativo agli immobili. Il credito per il settore dei PF è chiesto mediante il messaggio sul preventivo.
+<sup>2</sup> Il credito d’impegno è chiesto in un messaggio separato relativo agli immobili. Il credito per il settore dei PF è chiesto mediante il messaggio sul preventivo.[^36]
 
 <sup>3</sup> Il dipartimento di cui fa parte l’OCI chiede nel corrispondente preventivo i crediti a preventivo necessari per la realizzazione dei progetti pianificati, nonché per l’esercizio degli immobili.
 
@@ -485,28 +485,28 @@ Gli OCI allestiscono, ogni anno in modo continuo per la loro sfera di competenze
 
 # Capitolo 3: Logistica
 
-###### Art. 30[^34] Campo di applicazione
+###### Art. 30[^37] Campo di applicazione
 
-<sup>1</sup> Il presente capitolo si applica all’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^35].
+<sup>1</sup> Il presente capitolo si applica all’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^38].
 
 <sup>2</sup>
 
 I seguenti destinatari di prestazioni e servizi richiedenti non inclusi nel capoverso 1 possono, sulla base di convenzioni contrattuali e a prezzi che coprono i costi, ricevere dall’UFCL forniture dai suoi assortimenti nonché prestazioni editoriali:
 
 - a. le unità amministrative dell’Amministrazione federale ai sensi dell’articolo 7*a* capoverso 1 lettere c e d OLOGA;
-- b.[^36] i Tribunali della Confederazione e il Ministero pubblico della Confederazione;
+- b.[^39] i Tribunali della Confederazione e il Ministero pubblico della Confederazione;
 - c. gli enti esterni incaricati di compiti amministrativi ai sensi dell’articolo 6 capoverso 3 primo periodo OLOGA;
 - d. altre amministrazioni pubbliche.
 
 ###### Art. 31 Compiti e competenze dell’UFCL
 
-<sup>1</sup> L’UFCL costituisce per l’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^37] il fornitore esclusivo di prestazioni in tutte le fasi del processo logistico.[^38]
+<sup>1</sup> L’UFCL costituisce per l’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^40] il fornitore esclusivo di prestazioni in tutte le fasi del processo logistico.[^41]
 
 <sup>2</sup> Decide in merito alla produzione propria o agli acquisti, incluse le cooperazioni negli acquisti.
 
-<sup>3</sup> È un servizio centrale d’acquisto della Confederazione conformemente all’articolo 3 dell’ordinanza del 22 novembre 2006[^39] concernente l’organizzazione degli acquisti pubblici della Confederazione (Org–OAPub).
+<sup>3</sup> È un servizio centrale d’acquisto della Confederazione conformemente all’articolo 3 dell’ordinanza del 22 novembre 2006[^42] concernente l’organizzazione degli acquisti pubblici della Confederazione (Org–OAPub).
 
-<sup>4</sup> Mette a disposizione gli strumenti necessari al controllo gestionale degli acquisti.[^40]
+<sup>4</sup> Mette a disposizione gli strumenti necessari al controllo gestionale degli acquisti.[^43]
 
 <sup>5</sup> È un servizio specializzato e un organo di normalizzazione per l’equipaggiamento d’ufficio e l’arredamento dei locali nonché le pubblicazioni della Confederazione.
 
@@ -564,7 +564,7 @@ Le divergenze di opinione nel settore del portafoglio immobiliare dell’UFCL de
 
 ###### Art. 35 Gestione commerciale d’immobili (computo delle prestazioni)
 
-Nei casi di divergenze d’opinione nel settore della gestione commerciale d’immobili (computo delle prestazioni) sono applicate procedure secondo livelli gerarchici progressivi conformemente alle direttive e istruzioni relative alla gestione finanziaria e alla tenuta dei conti dell’Amministrazione federale delle finanze[^41].
+Nei casi di divergenze d’opinione nel settore della gestione commerciale d’immobili (computo delle prestazioni) sono applicate procedure secondo livelli gerarchici progressivi conformemente alle direttive e istruzioni relative alla gestione finanziaria e alla tenuta dei conti dell’Amministrazione federale delle finanze[^44].
 
 ###### Art. 36 Esercizio d’immobili
 
@@ -584,7 +584,7 @@ Per l’eliminazione di divergenze d’opinione nel settore della logistica sono
 
 - a. il capo della Divisione distribuzione, per i processi relativi all’equipaggiamento d’ufficio e alle pubblicazioni;
 - b. il capo della Divisione acquisti, per i processi relativi agli acquisti su mandato;
-- c.[^42] il capo della Divisione produzione, per i processi relativi alla produzione su mandato.
+- c.[^45] il capo della Divisione produzione, per i processi relativi alla produzione su mandato.
 
 <sup>2</sup> Nel secondo livello è competente in tutti i casi il capo del settore Logistica.
 
@@ -612,12 +612,12 @@ Rimangono salve le procedure derogatorie di conciliazione e d’arbitrato in cas
 
 L’UFCL emana istruzioni per il settore della logistica. Sono fatte salve:
 
-- a. l’ordinanza del 25 novembre 2020[^43] sulla trasformazione digitale e l’informatica;
-- b. l’ordinanza del 27 maggio 2020[^44] sui ciber-rischi.[^45]
+- a. l’ordinanza del 25 novembre 2020[^46] sulla trasformazione digitale e l’informatica;
+- b. l’ordinanza del 27 maggio 2020[^47] sui ciber-rischi.[^48]
 
 ###### Art. 42 Diritto previgente: abrogazione
 
-L’ordinanza del 14 dicembre 1998[^46] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
+L’ordinanza del 14 dicembre 1998[^49] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
 
 ###### Art. 43 Entrata in vigore
 
@@ -661,7 +661,7 @@ Legenda:
 | 4.1 Diritti di superficie concessi a terzi per utilizzi che esulano dal mandato di prestazioni PF | secondo i bisogni |  |  |  | A |  | E/D/P |
 | 4.2 Modelli di investitori per utilizzi a complemento del mandato di prestazioni, p. es. alloggi studenteschi, alberghi ecc. (nessun fabbisogno proprio dei PF, esercizio e manutenzione da parte di terzi) | secondo i bisogni |  |  |  | A |  | E/D/P |
 | 4.3 Operazioni *leasing* e PPP (copertura fabbisogno proprio in adempimento del mandato di prestazioni dei PF, mediante rilocazione e/o ammortamento); anche senza cessione di diritti di superficie |  |  |  |  |  |  |  |
-| 4.3.1 Rilocazione/*leasing* operativo (ai sensi della LF del 7 ott. 2005[^47] sulle finanze della Confederazione) | secondo i bisogni |  |  | D2 | D2 | i | E/D1/P |
+| 4.3.1 Rilocazione/*leasing* operativo (ai sensi della LF del 7 ott. 2005[^50] sulle finanze della Confederazione) | secondo i bisogni |  |  | D2 | D2 | i | E/D1/P |
 | 4.3.2 *Leasing* di finanziamento (parte integrante del programma edilizio) | secondo i bisogni | A | D4 | C | D2 | D3 | E/D1/P |
 | 4.4 Indennizzo dei relativi costi e incasso dei ricavi | continua |  |  |  |  |  | E |
 | 5. Comproprietà/proprietà globale | secondo i bisogni |  |  | i | D2 | D2 | E/D1/P |
@@ -714,7 +714,7 @@ RE = responsabile dell’edificio
 | Progetti immobiliari – Progetti di costruzione <br>– Locazione di immobili | CP Committente della costruzione Gestore d’immobili | CP Utenti<br> CP Utenti |
 | Gestione commerciale degli edifici – Computo delle prestazioni | Key Account Manager | AL-OU |
 | Esercizio d’immobili |  |  |
-| *– Permanenza telefonica* | *Centro di chiamata* | *tutti<br>(utenti di spazi)* |
+| *– Permanenza telefonica* | *Centro di chiamata* | *tutti**<br>(utenti di spazi)* |
 | – Misure di piccola portata | RE | AL-OU |
 | – Manutenzione | RE | AL-OU o AL-U |
 | – Esercizio d’immobili e pulizia | Centro delle prestazioni di servizi | AL-OU o AL-U |
@@ -778,7 +778,7 @@ Compiti del rappresentante dell’OU nei progetti di costruzione (in caso di pro
 [^1]: RS 172.010
 [^2]: RS 414.110
 [^3]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^4]: Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^4]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^5]: RS 172.010.1
 [^6]: RS 725.111
 [^7]: RS 725.11
@@ -787,7 +787,7 @@ Compiti del rappresentante dell’OU nei progetti di costruzione (in caso di pro
 [^10]: RS 173.110
 [^11]: RS 173.71
 [^12]: RS 173.32
-[^13]: Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^13]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^14]: RS 172.010.1
 [^15]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
 [^16]: RS 611.01
@@ -801,24 +801,27 @@ Compiti del rappresentante dell’OU nei progetti di costruzione (in caso di pro
 [^24]: RS 611.01
 [^25]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^26]: RS 172.010.1
-[^27]: Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^28]: Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^27]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^28]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^29]: www.accounting.admin.ch
 [^30]: RS 172.058.41
 [^31]: RS 172.220.111.3
 [^32]: Introdotta dal n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
 [^33]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^34]: Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^35]: RS 172.010.1
-[^36]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
-[^37]: RS 172.010.1
-[^38]: Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^39]: [RU 2006 5613, 2007 2547, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012 5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
-[^40]: Nuovo testo giusta il n. III 1 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
-[^41]: http://intranet.accounting.admin.ch (Intranet dell’Amministrazione federale)
-[^42]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^43]: RS 172.010.58
-[^44]: RS 120.73
-[^45]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^46]: [RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. 2 n. 1 5047 all. II 1, 2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1]
-[^47]: RS 611.0
+[^34]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^35]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^36]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^37]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^38]: RS 172.010.1
+[^39]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
+[^40]: RS 172.010.1
+[^41]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^42]: [RU 2006 5613, 2007 2547, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012 5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
+[^43]: Nuovo testo giusta il n. III 1 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+[^44]: http://intranet.accounting.admin.ch (Intranet dell’Amministrazione federale)
+[^45]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^46]: RS 172.010.58
+[^47]: RS 120.73
+[^48]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^49]: [RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. 2 n. 1 5047 all. II 1, 2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1]
+[^50]: RS 611.0
