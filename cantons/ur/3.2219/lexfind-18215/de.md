@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2219"
 title: "REGLEMENT über den allgemeinen Steuerbezug und das Abrechnungsverfahren"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193465/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18215"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über den allgemeinen Steuerbezug und das Abrechnungsverfahren
 (Steuerbezugsreglement; BezR)
-(vom 4. Dezember 20181; Stand am 1. Januar 2021)
+(vom 4. Dezember 20181; Stand am 1. Januar 2022)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 224 und Artikel 270 des Gesetzes vom
@@ -236,6 +236,7 @@ Ausgleichs- und Vergütungszins
 
 Verzugszins
 
+2022
 2021
 2020
 2019
@@ -244,6 +245,7 @@ Verzugszins
 2016
 2015
 
+0,25 %
 0,25 %
 0,25 %
 0,5 %
@@ -258,10 +260,11 @@ Verzugszins
 4,0 %
 4,0 %
 4,0 %
+4,0 %
 4,5 %
 
-Fassung gemäss RRB vom 17. November 2020, in Kraft gesetzt auf den 1. Januar 2021
-(AB vom 27. November 2020).
+Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 1. Januar 2022
+(AB vom 19. November 2021).
 5
 
 5
