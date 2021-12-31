@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2021-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210818/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210818-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (Etat le 18 août 2021)
+du 11 novembre 2015 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -200,7 +200,7 @@ Il est interdit d’honorer les créances des personnes physiques, entreprises e
 
 <sup>1</sup> Le SECO exécute les art. 2 à 9 et 11.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^20].
 
 <sup>3</sup> Le SEM exécute l’art. 10.
 
@@ -214,19 +214,19 @@ Il est interdit d’honorer les créances des personnes physiques, entreprises e
 
 <sup>3</sup> Le SECO poursuit et juge les infractions aux art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 7 Reprise automatique de listes, publication et dispositions finales[^20]
+# Section 7 Reprise automatique de listes, publication et dispositions finales[^21]
 
-###### Art. 14[^21] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
+###### Art. 14[^22] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies a établies ou actualisées (annexe 5) sont reprises automatiquement.
 
-###### Art. 14a[^22] Publication
+###### Art. 14a[^23] Publication
 
 Les inscriptions figurant aux annexes 5 à 7 ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^23] est abrogée.
+L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^24] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -241,8 +241,8 @@ Annexe 1
 ## Biens, technologies et logiciel
 
 - 1. Les systèmes complets de fusées et de véhicules aériens sans pilote, y compris leurs sous-systèmes complets.
-- 2 Les biens visés à l’annexe 2, partie 2, OCB[^24] avec numéros de liste portant les codes du régime de contrôle 101 à 199.
-- 3. Tous les autres biens pouvant être utilisés en relation avec des systèmes de fusées et de véhicules aériens sans pilote et qui sont visés à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^25].
+- 2 Les biens visés à l’annexe 2, partie 2, OCB[^25] avec numéros de liste portant les codes du régime de contrôle 101 à 199.
+- 3. Tous les autres biens pouvant être utilisés en relation avec des systèmes de fusées et de véhicules aériens sans pilote et qui sont visés à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^26].
 
 Annexe 2
 
@@ -252,8 +252,8 @@ Annexe 2
 
 ## A. Biens, technologies et logiciels
 
-- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^26].
-- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^27].
+- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^27].
+- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^28].
 - 3. Biens, technologies et logiciels visés à l’annexe 2 OCB avec numéros de liste portant les codes du régime de contrôle 201 à 299.
 
 ## B. Autres biens
@@ -373,7 +373,7 @@ Annexe 3
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^28] et dans l’annexe 3 OCB[^29].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^29] et dans l’annexe 3 OCB[^30].
 - 2
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
   - 2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
@@ -480,21 +480,21 @@ Annexe 5
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies*[^30]*.
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^31].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies*[^31]*.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^32].
 
 Annexe 6
 
 (art. 7, al. 1, 10, al. 1 et 3, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^32]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^33]
 
 Annexe 7
 
 (art. 7, al. 1, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières[^33]
+# Personnes physiques visées par les sanctions financières[^34]
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
@@ -515,17 +515,18 @@ Annexe 7
 [^17]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. Les textes des résolutions du Conseil de sécurité sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 [^18]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697; 2015 1369, 2727, 2843]
 [^19]: [RO 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^20]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^20]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^21]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^22]: Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^23]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^24]: RS 946.202.1
-[^25]: RS 514.511
-[^26]: RS 732.11
-[^27]: RS 946.202.1
-[^28]: RS 514.511
-[^29]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^30]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
-[^31]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^32]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
-[^33]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^22]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^23]: Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^24]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^25]: RS 946.202.1
+[^26]: RS 514.511
+[^27]: RS 732.11
+[^28]: RS 946.202.1
+[^29]: RS 514.511
+[^30]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^31]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
+[^32]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^33]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^34]: Cette annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
