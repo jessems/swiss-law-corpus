@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/496"
 title: "Ordinanza del 27 agosto 2014 sui prodotti da costruzione (OProdC)"
 short: "OProdC"
 lang: "it"
-version: "2014-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20141209/it/xml/fedlex-data-admin-ch-eli-cc-2014-496-20141209-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-496-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,21 +16,21 @@ Ordinanza<br>sui prodotti da costruzione
 
 (OProdC)
 
-del 27 agosto 2014 (Stato 9 dicembre 2014)
+del 27 agosto 2014 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 35 capoverso 1 della legge federale del 21 marzo 2014[^1] sui prodotti da costruzione (LProdC);<br>in esecuzione dell’Accordo del 21 giugno 1999[^2] tra la Confederazione Svizzera e<br>la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità (ARR[^3]);<br>in esecuzione dell’Allegato I della Convenzione del 4 gennaio 1960[^4] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS),
+visto l’articolo 35 capoverso 1 della legge federale del 21 marzo 2014[^1] <br>sui prodotti da costruzione (LProdC);<br>in esecuzione dell’Accordo del 21 giugno 1999[^2] tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità (ARR[^3]);<br>in esecuzione dell’Allegato I della Convenzione del 4 gennaio 1960[^4] <br>istitutiva dell’Associazione europea di libero scambio (Convenzione AELS),
 
 ordina:
 
-# Sezione 1: Condizioni per l’immissione in commercio e la messa a disposizione <br>sul mercato di prodotti da costruzione
+# Sezione 1: Condizioni per l’immissione in commercio e la messa a disposizione sul mercato di prodotti da costruzione
 
 ###### Art. 1 Requisiti di base delle opere di costruzione (art. 3 cpv. 2 e 3 LProdC)
 
 I requisiti di base delle opere di costruzione vengono concretizzati nell’allegato 1.
 
-###### Art. 2 Designazione degli atti normativi rilevanti per redigere <br>le dichiarazioni di prestazione (art. 3 cpv. 4 e art. 8 cpv. 3 LProdC)
+###### Art. 2 Designazione degli atti normativi rilevanti per redigere le dichiarazioni di prestazione (art. 3 cpv. 4 e art. 8 cpv. 3 LProdC)
 
 <sup>1</sup>
 
@@ -43,7 +43,7 @@ Previa consultazione della Segreteria di Stato dell’economia (SECO) e della Co
 
 <sup>3</sup> Previa consultazione della SECO e della Commissione federale dei prodotti da costruzione (art. 30 LProdC) e facendo riferimento alle specifiche tecniche armonizzate, l’UFCL designa i livelli di soglia, i livelli e le classi di prestazione che il fabbricante deve rispettare in relazione alle caratteristiche essenziali per la sicurezza di un prodotto da costruzione. Esso pubblica a tale scopo nel Foglio federale un elenco, aggiornandolo regolarmente.
 
-###### Art. 3 Designazione di atti normativi per la definizione di classi <br>di prestazione e per la classificazione di prodotti da costruzione in livelli o classi di prestazione (Art. 7 cpv. 1 LProdC)
+###### Art. 3 Designazione di atti normativi per la definizione di classi di prestazione e per la classificazione di prodotti da costruzione in livelli o classi di prestazione (Art. 7 cpv. 1 LProdC)
 
 Previa consultazione della SECO e della Commissione federale dei prodotti da costruzione (art. 30 LProdC), l’UFCL designa gli atti normativi dell’UE che stabiliscono:
 
@@ -360,7 +360,7 @@ Una valutazione tecnica europea contiene:
 
 <sup>3</sup> Previa consultazione della SECO e della Commissione federale dei prodotti da costruzione, l’UFCL designa gli atti normativi dell’UE che possono adeguare la procedura prevista secondo l’articolo 13 LProdC per l’elaborazione di una valutazione tecnica europea sulla base di un documento per la valutazione europea.
 
-# Sezione 4: Organismi designati, organismi di valutazione tecnica e<br>punti di contatto di prodotti
+# Sezione 4: Organismi designati, organismi di valutazione tecnica e punti di contatto di prodotti
 
 ###### Art. 21 Requisiti per gli organismi designati con compiti di parte terza indipendente (art. 15 cpv. 3 lett. a LProdC)
 
@@ -561,11 +561,11 @@ Su richiesta di un’autorità competente di uno Stato membro dell’UE o dell�
 
 <sup>2</sup> Gli organi di esecuzione notificano all’UFCL e agli organi di vigilanza del mercato di cui all’articolo 37 capoverso 1 i prodotti che presentano o si presuppone presentino carenze in materia di sicurezza.
 
-<sup>3</sup> Gli organi di vigilanza del mercato possono chiedere all’Amministrazione federale delle dogane, per un periodo limitato, informazioni sull’importazione di prodotti designati con precisione.
+<sup>3</sup> Gli organi di vigilanza del mercato possono chiedere all’Ufficio federale della dogana e della sicurezza dei confini[^14], per un periodo limitato, informazioni sull’importazione di prodotti designati con precisione.
 
 ###### Art. 39 Procedura degli organi di vigilanza del mercato (art. 34 cpv. 1 LProdC)
 
-La legge federale del 20 dicembre 1968[^14] sulla procedura amministrativa si applica parimenti agli organi di vigilanza del mercato non sottoposti al diritto pubblico.
+La legge federale del 20 dicembre 1968[^15] sulla procedura amministrativa si applica parimenti agli organi di vigilanza del mercato non sottoposti al diritto pubblico.
 
 ###### Art. 40 Coordinamento e informazione degli organi di vigilanza del mercato (art. 29 LProdC)
 
@@ -629,7 +629,7 @@ Per i compiti di vigilanza del mercato svolti da autorità e organizzazioni priv
 
 ###### Art. 45 Applicabilità dell’ordinanza generale sugli emolumenti (art. 33 LProdC)
 
-<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^15] sugli emolumenti (OgeEm).
+<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti (OgeEm).
 
 <sup>2</sup> Per i controlli e le decisioni degli organi di vigilanza del mercato secondo l’articolo 37 capoverso 1 si applicano per analogia gli articoli 2 e 6–14 OgeEm.
 
@@ -637,7 +637,7 @@ Per i compiti di vigilanza del mercato svolti da autorità e organizzazioni priv
 
 ###### Art. 46 Abrogazione di un altro atto normativo
 
-L’ordinanza del 27 novembre 2000[^16] sui prodotti da costruzione è abrogata.
+L’ordinanza del 27 novembre 2000[^17] sui prodotti da costruzione è abrogata.
 
 ###### Art. 47 Entrata in vigore
 
@@ -672,7 +672,7 @@ Le opere di costruzione devono essere concepite e realizzate in modo che, in cas
 
 ## 3. Igiene, salute e ambiente
 
-Le opere di costruzione devono essere concepite e realizzate in modo da non rappresentare, durante il loro intero ciclo di vita[^17], una minaccia per l’igiene o la salute e la sicurezza dei lavoratori, degli occupanti o dei vicini e da non esercitare un impatto eccessivo, per tutto il loro ciclo di vita, sulla qualità dell’ambiente o sul clima, durante la loro costruzione, uso e demolizione, in particolare a causa di uno dei seguenti eventi:
+Le opere di costruzione devono essere concepite e realizzate in modo da non rappresentare, durante il loro intero ciclo di vita[^18], una minaccia per l’igiene o la salute e la sicurezza dei lavoratori, degli occupanti o dei vicini e da non esercitare un impatto eccessivo, per tutto il loro ciclo di vita, sulla qualità dell’ambiente o sul clima, durante la loro costruzione, uso e demolizione, in particolare a causa di uno dei seguenti eventi:
 
 - a. sviluppo di gas tossici;
 - b. emissione di sostanze pericolose, composti organici volatili, gas a effetto serra o particolato pericoloso nell’aria interna o esterna;
@@ -708,7 +708,7 @@ Allegato 2
 
 (art. 4 cpv. 1)
 
-# Sistemi di valutazione e verifica della costanza <br>della prestazione e organismi coinvolti
+# Sistemi di valutazione e verifica della costanza della prestazione e organismi coinvolti
 
 ## 1. Sistemi di valutazione e verifica della costanza della prestazione
 
@@ -871,7 +871,7 @@ Allegato 5
 
 (art. 31 cpv. 2 e 32 cpv. 1)
 
-# Aree di prodotto dell’attività degli organismi <br>di valutazione tecnica
+# Aree di prodotto dell’attività degli organismi di valutazione tecnica
 
 | Codice dell’area | Area di prodotto |
 |---|---|
@@ -890,13 +890,17 @@ Allegato 5
 | 13 | Prodotti/elementi e accessori in legno per strutture |
 | 14 | Pannelli ed elementi a base di legno |
 | 15 | Cementi, calci e altri leganti idraulici |
-| 16 | Acciaio per calcestruzzo armato e precompresso (e accessori) <br>sistemi per la post-tensione del calcestruzzo |
-| 17 | Muratura e prodotti connessi<br>blocchi in muratura, malte e accessori |
+| 16 | Acciaio per calcestruzzo armato e precompresso (e accessori) |
+|  | Sistemi per la post-tensione del calcestruzzo |
+| 17 | Muratura e prodotti connessi |
+|  | Blocchi in muratura, malte e accessori |
 | 18 | Prodotti per reti fognarie |
 | 19 | Pavimentazioni |
 | 20 | Prodotti e accessori per strutture metalliche |
-| 21 | Finiture interne ed esterne di pareti e soffitti<br>kit divisori interni |
-| 22 | Coperture, lucernari, finestre per tetti e accessori<br>kit per coperture |
+| 21 | Finiture interne ed esterne di pareti e soffitti |
+|  | Kit divisori interni |
+| 22 | Coperture, lucernari, finestre per tetti e accessori |
+|  | Kit per coperture |
 | 23 | Prodotti per la costruzione di strade |
 | 24 | Aggregati |
 | 25 | Adesivi per costruzione |
@@ -909,7 +913,8 @@ Allegato 5
 | 32 | Mastici per giunti |
 | 33 | Fissaggi |
 | 34 | Kit per edifici, unità, elementi prefabbricati |
-| 35 | Dispositivi tagliafuoco, sigillanti e prodotti protettivi dal fuoco<br>prodotti ignifughi |
+| 35 | Dispositivi tagliafuoco, sigillanti e prodotti protettivi dal fuoco |
+|  | Prodotti ignifughi |
 | 36 | Ulteriori/altri |
 
 Allegato 6
@@ -918,14 +923,14 @@ Allegato 6
 
 # Requisiti degli organismi di valutazione tecnica
 
-| Competenza |  | Descrizione della competenza |  | Requisiti |
-|---|---|---|---|---|
-| 1. Analisi dei rischi |  | Individuare possibili rischi e benefici dell’uso di prodotti da costruzione innovativi in mancanza di informazioni tecniche confermate / consolidate riguardo alle loro prestazioni una volta installati nelle opere di costruzione. |  | Un organismo di valutazione tecnica ha personalità giuridica. Esso è indipendente dalle parti interessate e da ogni tipo di interesse particolare. Un organismo di valutazione tecnica dispone inoltre di personale con le seguenti caratteristiche: a) obiettività e solida capacità di giudizio tecnico; b) conoscenza approfondita della normativa vigente e degli altri requisiti in vigore nello Stato membro in cui è designato, riguardo alle aree di prodotto per le quali deve essere designato; c) comprensione generale della pratica costruttiva e conoscenza tecnica dettagliata nelle aree di prodotto per le quali deve essere designato; d) conoscenza approfondita degli aspetti tecnici del processo di costruzione e dei rischi specifici a esso connessi; e) conoscenza approfondita delle norme armonizzate designate e dei metodi di prova nelle aree di prodotto per le quali deve essere designato; f) adeguate competenze linguistiche. La retribuzione del personale dell’organismo di valutazione tecnica non dipende dal numero di valutazioni effettuate né dai risultanti di tali valutazioni. |
-| 2. Determinazione dei criteri tecnici |  | Tradurre il risultato di analisi dei rischi in criteri tecnici per valutare il comportamento e la prestazione dei prodotti da costruzione rispetto al soddisfacimento delle normative applicabili; fornire l’informazione tecnica necessaria a coloro che partecipano al processo di costruzione come potenziali utilizzatori dei prodotti da costruzione (fabbricanti, progettisti, contraenti, installatori). |  |  |
-| 3. Definizione dei metodi di valutazione |  | Concepire e convalidare metodi (prove o calcoli) atti a valutare la prestazione dei prodotti da costruzione in relazione alle caratteristiche essenziali, tenendo conto dell’attuale stato della tecnica. |  |  |
-| 4. Determinazione del controllo specifico della produzione in fabbrica |  | Comprendere e valutare il processo di fabbricazione del prodotto specifico per individuare misure atte a garantire la costanza del prodotto durante il processo di fabbricazione. |  | Riguardo al controllo della produzione in fabbrica, un organismo di valutazione tecnica dispone di personale con adeguate conoscenze della relazione tra processi produttivi e caratteristiche del prodotto. |
-| 5. Valutazione del prodotto |  | Riguardo alle caratteristiche essenziali dei prodotti da costruzione, valutarne le prestazioni in base a metodi e a criteri armonizzati. |  | Oltre ai requisiti di cui ai punti 1, 2 e 3, un organismo di valutazione tecnica dispone dei mezzi necessari e dell’attrezzatura per valutare le prestazioni in relazione alle caratteristiche essenziali dei prodotti da costruzione nell’ambito delle aree di prodotto per le quali deve essere designato. |
-| 6. Gestione generale |  | Garantire coerenza, affidabilità, obiettività e tracciabilità applicando costantemente adeguati metodi gestionali. |  | Un organismo di valutazione tecnica:a) ha dato prova di rispettare i comportamenti amministrativi corretti;b) dispone di una politica e procedure di sostegno ai fini della riservatezza delle informazioni sensibili nell’ambito dell’organismo di valutazione tecnica e di tutti i suoi partner;c) dispone di un sistema di controllo dei documenti che garantisca registrazione, tracciabilità, manutenzione e archiviazione di tutti i documenti pertinenti;d) dispone di un meccanismo di audit interno e di analisi gestionale per il regolare controllo della conformità ad appropriati metodi di gestione;e) dispone di una procedura per trattare obiettivamente ricorsi e reclami. |
+| Competenza | Descrizione della competenza |  | Requisiti |
+|---|---|---|---|
+| 1. Analisi dei rischi | Individuare possibili rischi e benefici dell’uso di prodotti da costruzione innovativi in mancanza di informazioni tecniche confermate/consolidate riguardo alle loro prestazioni una volta installati nelle opere di costruzione. |  | Un organismo di valutazione tecnica ha personalità giuridica. Esso è indipendente dalle parti interessate e da ogni tipo di interesse particolare. Un organismo di valutazione tecnica dispone inoltre di personale con le seguenti caratteristiche: a) obiettività e solida capacità di giudizio tecnico; b) conoscenza approfondita della normativa vigente e degli altri requisiti in vigore nello Stato membro in cui è designato, riguardo alle aree di prodotto per le quali deve essere designato; c) comprensione generale della pratica costruttiva e conoscenza tecnica dettagliata nelle aree di prodotto per le quali deve essere designato; d) conoscenza approfondita degli aspetti tecnici del processo di costruzione e dei rischi specifici a esso connessi; e) conoscenza approfondita delle norme armonizzate designate e dei metodi di prova nelle aree di prodotto per le quali deve essere designato; f) adeguate competenze linguistiche. La retribuzione del personale dell’organismo di valutazione tecnica non dipende dal numero di valutazioni effettuate né dai risultanti di tali valutazioni. |
+| 2. Determinazione dei criteri tecnici | Tradurre il risultato di analisi dei rischi in criteri tecnici per valutare il comportamento e la prestazione dei prodotti da costruzione rispetto al soddisfacimento delle normative applicabili; fornire l’informazione tecnica necessaria a coloro che partecipano al processo di costruzione come potenziali utilizzatori dei prodotti da costruzione (fabbricanti, progettisti, contraenti, installatori). |  |  |
+| 3. Definizione dei metodi di valutazione | Concepire e convalidare metodi (prove o calcoli) atti a valutare la prestazione dei prodotti da costruzione in relazione alle caratteristiche essenziali, tenendo conto dell’attuale stato della tecnica. |  |  |
+| 4. Determinazione del controllo specifico della produzione in fabbrica | Comprendere e valutare il processo di fabbricazione del prodotto specifico per individuare misure atte a garantire la costanza del prodotto durante il processo di fabbricazione. |  | Riguardo al controllo della produzione in fabbrica, un organismo di valutazione tecnica dispone di personale con adeguate conoscenze della relazione tra processi produttivi e caratteristiche del prodotto. |
+| 5. Valutazione del prodotto | Riguardo alle caratteristiche essenziali dei prodotti da costruzione, valutarne le prestazioni in base a metodi e a criteri armonizzati. |  | Oltre ai requisiti di cui ai punti 1, 2 e 3, un organismo di valutazione tecnica dispone dei mezzi necessari e dell’attrezzatura per valutare le prestazioni in relazione alle caratteristiche essenziali dei prodotti da costruzione nell’ambito delle aree di prodotto per le quali deve essere designato. |
+| 6. Gestione generale | Garantire coerenza, affidabilità, obiettività e tracciabilità applicando costantemente adeguati metodi gestionali. |  | Un organismo di valutazione tecnica:a) ha dato prova di rispettare i comportamenti amministrativi corretti;b) dispone di una politica e procedure di sostegno ai fini della riservatezza delle informazioni sensibili nell’ambito dell’organismo di valutazione tecnica e di tutti i suoi partner;c) dispone di un sistema di controllo dei documenti che garantisca registrazione, tracciabilità, manutenzione e archiviazione di tutti i documenti pertinenti;d) dispone di un meccanismo di audit interno e di analisi gestionale per il regolare controllo della conformità ad appropriati metodi di gestione;e) dispone di una procedura per trattare obiettivamente ricorsi e reclami. |
 
 [^1]: RS 933.0
 [^2]: RS 0.946.526.81
@@ -940,7 +945,8 @@ Allegato 6
 [^11]: RS 946.512
 [^12]: RS 946.512
 [^13]: RS 822.11
-[^14]: RS 172.021
-[^15]: RS 172.041.1
-[^16]: [RU 2001 100, 2006 4291 IV, 2010 2631 all. n. 4]
-[^17]: Secondo l’art. 2 n. 28 del Regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, del 9 marzo 2011, che fissa condizioni armonizzate per la commercializzazione dei prodotti da costruzione e che abroga la direttiva 89/106/CEE del Consiglio, versione della GU L 88 del 4.4.2011, pag. 5, per «ciclo di vita» s’intendono le fasi consecutive e collegate della vita di un prodotto da costruzione, dall’acquisizione della materia prima o dalla generazione a partire da risorse naturali allo smaltimento finale.
+[^14]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^15]: RS 172.021
+[^16]: RS 172.041.1
+[^17]: [RU 2001 100; 2006 4291 IV; 2010 2631 all. n. 4]
+[^18]: Secondo l’art. 2 n. 28 del Regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, del 9 marzo 2011, che fissa condizioni armonizzate per la commercializzazione dei prodotti da costruzione e che abroga la direttiva 89/106/CEE del Consiglio, versione della GU L 88 del 4.4.2011, pag. 5, per «ciclo di vita» s’intendono le fasi consecutive e collegate della vita di un prodotto da costruzione, dall’acquisizione della materia prima o dalla generazione a partire da risorse naturali allo smaltimento finale.

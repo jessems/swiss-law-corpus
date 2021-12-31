@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/496"
 title: "Verordnung vom 27. August 2014 über Bauprodukte (Bauprodukteverordnung, BauPV)"
 short: "BauPV"
 lang: "de"
-version: "2014-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20141209/de/xml/fedlex-data-admin-ch-eli-cc-2014-496-20141209-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-496-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Bauprodukte
 
 (Bauprodukteverordnung, BauPV)
 
-vom 27. August 2014 (Stand am 9. Dezember 2014)
+vom 27. August 2014 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -24,13 +24,13 @@ gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 21. März 2014[^1] <br>
 
 verordnet:
 
-# 1. Abschnitt: Voraussetzungen für das Inverkehrbringen und das Bereitstellen <br>von Bauprodukten auf dem Markt
+# 1. Abschnitt: Voraussetzungen für das Inverkehrbringen und das Bereitstellen von Bauprodukten auf dem Markt
 
 ###### Art. 1 Grundanforderungen an Bauwerke (Art. 3 Abs. 2 und 3 BauPG)
 
 Die Grundanforderungen an Bauwerke werden in Anhang 1 konkretisiert.
 
-###### Art. 2 Bezeichnung der für die Erstellung von Leistungserklärungen <br>relevanten Rechtsakte (Art. 3 Abs. 4 und 8 Abs. 3 BauPG)
+###### Art. 2 Bezeichnung der für die Erstellung von Leistungserklärungen relevanten Rechtsakte (Art. 3 Abs. 4 und 8 Abs. 3 BauPG)
 
 <sup>1</sup>
 
@@ -43,14 +43,14 @@ Das Bundesamt für Bauten und Logistik (BBL) bezeichnet nach Anhörung des Staat
 
 <sup>3</sup> Es bezeichnet nach Anhörung des SECO und der Eidgenössischen Kommission für Bauprodukte (Art. 30 BauPG) unter Bezugnahme auf die harmonisierten technischen Spezifikationen diejenigen Schwellenwerte, Leistungsstufen und Leistungsklassen, welche die Herstellerin mit Bezug auf die wesentlichen Merkmale im Hinblick auf die Sicherheit eines Bauprodukts einzuhalten hat. Es publiziert dazu ein Verzeichnis im Bundesblatt und aktualisiert dieses Verzeichnis regelmässig.
 
-###### Art. 3 Bezeichnung von Rechtsakten zur Festlegung <br>von Leistungsklassen und zur Einordnung von Bauprodukten <br>in Leistungssstufen oder -klassen (Art. 7 Abs. 1 BauPG)
+###### Art. 3 Bezeichnung von Rechtsakten zur Festlegung von Leistungsklassen und zur Einordnung von Bauprodukten in Leistungssstufen oder -klassen (Art. 7 Abs. 1 BauPG)
 
 Das BBL bezeichnet nach Anhörung des SECO und der Eidgenössischen Kommission für Bauprodukte (Art. 30 BauPG) diejenigen Rechtsakte der EU, die:
 
 - a. Leistungsklassen in Bezug auf die wesentlichen Merkmale eines Bauprodukts festlegen;
 - b. Voraussetzungen festlegen, unter denen anzunehmen ist, dass ein Bauprodukt ohne Prüfungen oder ohne weitere Prüfungen einer bestimmten Leistungsstufe oder -klasse angehört.
 
-###### Art. 4 Verfahren zur Bewertung und Überprüfung <br>der Leistungsbeständigkeit (Art. 6 BauPG)
+###### Art. 4 Verfahren zur Bewertung und Überprüfung der Leistungsbeständigkeit (Art. 6 BauPG)
 
 <sup>1</sup> Die Bewertung und die Überprüfung der Leistungsbeständigkeit von Bauprodukten in Bezug auf ihre wesentlichen Merkmale werden nach einem der in Anhang 2 Ziffer 1 enthaltenen Systeme durchgeführt.
 
@@ -129,7 +129,7 @@ Die Leistungserklärung enthält Folgendes:
 - b. eine Liste der wesentlichen Merkmale, die in diesen harmonisierten technischen Spezifikationen für die erklärten Verwendungszwecke festgelegt wurden;
 - c. die Leistung mindestens eines der wesentlichen Merkmale des Bauprodukts, die für die erklärten Verwendungszwecke relevant sind;
 - d. soweit zutreffend, die Leistung des Bauprodukts nach Stufen oder Klassen oder in einer Beschreibung und, falls erforderlich, aufgrund einer Berechnung in Bezug auf diejenigen wesentlichen Merkmale, die gemäss Artikel 2 Absatz 1 festgelegt worden sind; und
-- e. die Angabe der Buchstaben «NPD» (No Performance Determined/keine Leistung festgestellt) für die aufgelisteten wesentlichen Merkmale, für die keine Leistung erklärt wird.
+- e. die Angabe der Buchstaben «NPD» (No Performance Determined / keine Leistung festgestellt) für die aufgelisteten wesentlichen Merkmale, für die keine Leistung erklärt wird.
 
 <sup>3</sup> Überdies nennt die Leistungserklärung die Leistung derjenigen wesentlichen Merkmale des Bauprodukts, die sich auf die Verwendungszwecke beziehen, für die die Bestimmungen der zuständigen Organe des Bundes, der Kantone oder der Vertragspartner des MRA und des EFTA-Übereinkommens an dem Ort zu berücksichtigen sind, wo die Herstellerin eine Bereitstellung des Bauprodukts auf dem Markt beabsichtigt.
 
@@ -317,7 +317,7 @@ In den Fällen von Absatz 3 Buchstabe c schliessen die Herstellerin und die vera
 
 <sup>10</sup> Hat die verantwortliche TBS die erste ETB auf der Grundlage eines EBD erstellt, so kann dieses EBD soweit erforderlich angepasst werden. Artikel 13 Absatz 2 BauPG gilt sinngemäss.
 
-###### Art. 18 Anforderungen an den Inhalt des Europäischen <br>Bewertungsdokuments (Art. 14 Abs. 2 BauPG)
+###### Art. 18 Anforderungen an den Inhalt des Europäischen Bewertungsdokuments (Art. 14 Abs. 2 BauPG)
 
 <sup>1</sup>
 
@@ -364,7 +364,7 @@ Eine ETB enthält:
 
 # 4. Abschnitt: Bezeichnete Stellen, Technische Bewertungsstellen und Produktinformationsstelle
 
-###### Art. 21 Anforderungen an bezeichnete Stellen mit Aufgaben <br>eines unabhängigen Dritten (Art. 15 Abs. 3 Bst. a BauPG)
+###### Art. 21 Anforderungen an bezeichnete Stellen mit Aufgaben eines unabhängigen Dritten (Art. 15 Abs. 3 Bst. a BauPG)
 
 <sup>1</sup> Eine Stelle muss, damit sie bezeichnet und notifiziert werden kann, die Anforderungen von Anhang 4 erfüllen.
 
@@ -446,7 +446,7 @@ Im Fall eines Widerrufs, einer Einschränkung oder einer Suspendierung der Bezei
 
 <sup>4</sup> Die bezeichnete Stelle hält die einschlägigen Unterlagen über die Begutachtung der Qualifikationen jedes Unterauftragnehmers oder der Geschäftsstelle und die von diesen gemäss Anhang 2 ausgeführten Aufgaben für das BBL bereit.
 
-###### Art. 28 Verwendung von Einrichtungen ausserhalb des Prüflabors<br>der bezeichneten Stelle (Art. 15 Abs. 3 Bst. c BauPG)
+###### Art. 28 Verwendung von Einrichtungen ausserhalb des Prüflabors der bezeichneten Stelle (Art. 15 Abs. 3 Bst. c BauPG)
 
 <sup>1</sup>
 
@@ -504,7 +504,7 @@ Das BBL stellt sicher, dass:
 
 ###### Art. 33 Benennung Technischer Bewertungsstellen (Art. 17 Abs. 7 BauPG)
 
-<sup>1</sup> Das Verfahren für die Benennung weiterer TBS richtet sich sinngemäss nach den Bezeichnungsvorschriften der Artikel 26-37 AkkBV[^12].
+<sup>1</sup> Das Verfahren für die Benennung weiterer TBS richtet sich sinngemäss nach den Bezeichnungsvorschriften der Artikel 26–37 AkkBV[^12].
 
 <sup>2</sup> Das BBL teilt dem SECO im Hinblick auf die Notifizierung den Namen und die Anschrift sowie die Produktebereiche mit, für welche die TBS benannt wurde.
 
@@ -563,11 +563,11 @@ Die Produktinformationsstelle für das Bauwesen stellt auf Anfrage einer zustän
 
 <sup>2</sup> Sie melden dem BBL und den Marktüberwachungsorganen nach Artikel 37 Absatz 1 jene Produkte, bei denen ein Mangel erkannt oder vermutet wird.
 
-<sup>3</sup> Die Marktüberwachungsorgane können von der Eidgenössischen Zollverwaltung für eine beschränkte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
+<sup>3</sup> Die Marktüberwachungsorgane können vom Bundesamt für Zoll und Grenzsicherheit[^14] für eine beschränkte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
 
 ###### Art. 39 Verfahren der Marktüberwachungsorgane (Art. 34 Abs. 1 BauPG)
 
-Das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^14] ist auch für Marktüberwachungsorgane, die nicht dem öffentlichen Recht unterstehen, anwendbar.
+Das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^15] ist auch für Marktüberwachungsorgane, die nicht dem öffentlichen Recht unterstehen, anwendbar.
 
 ###### Art. 40 Koordination und Information der Marktüberwachungsorgane (Art. 29 BauPG)
 
@@ -631,7 +631,7 @@ Mit Marktüberwachungsaufgaben betrauten Behörden und privaten Organisationen w
 
 ###### Art. 45 Anwendbarkeit der Allgemeinen Gebührenverordnung (Art. 33 BauPG)
 
-<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^15] (Allg-GebV).
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^16] (Allg-GebV).
 
 <sup>2</sup> Für die Kontrollen und die Verfügungen der Marktüberwachungsorgane nach Artikel 37 Absatz 1 gelten die Artikel 2 und 6–14 AllgGebV sinngemäss.
 
@@ -639,7 +639,7 @@ Mit Marktüberwachungsaufgaben betrauten Behörden und privaten Organisationen w
 
 ###### Art. 46 Aufhebung eines anderen Erlasses
 
-Die Bauprodukteverordnung vom 27. November 2000[^16] wird aufgehoben.
+Die Bauprodukteverordnung vom 27. November 2000[^17] wird aufgehoben.
 
 ###### Art. 47 Inkrafttreten
 
@@ -674,7 +674,7 @@ Das Bauwerk muss derart entworfen und ausgeführt sein, dass bei einem Brand:
 
 ## 3. Hygiene, Gesundheit und Umweltschutz
 
-Das Bauwerk muss derart entworfen und ausgeführt sein, dass es während seines gesamten Lebenszyklus[^17] weder die Hygiene noch die Gesundheit und Sicherheit von Arbeitnehmerinnen und Arbeitnehmern, Bewohnerinnen und Bewohnern oder Anwohnerinnen und Anwohnern gefährdet und sich über seine gesamte Lebensdauer hinweg weder bei Errichtung noch bei Nutzung oder Abriss insbesondere folgende Einflüsse übermässig stark auf die Umweltqualität oder das Klima auswirken:
+Das Bauwerk muss derart entworfen und ausgeführt sein, dass es während seines gesamten Lebenszyklus[^18] weder die Hygiene noch die Gesundheit und Sicherheit von Arbeitnehmerinnen und Arbeitnehmern, Bewohnerinnen und Bewohnern oder Anwohnerinnen und Anwohnern gefährdet und sich über seine gesamte Lebensdauer hinweg weder bei Errichtung noch bei Nutzung oder Abriss insbesondere folgende Einflüsse übermässig stark auf die Umweltqualität oder das Klima auswirken:
 
 - a. Freisetzung giftiger Gase;
 - b. Emission von gefährlichen Stoffen, flüchtigen organischen Verbindungen, Treibhausgasen oder gefährlichen Partikeln in die Innen- oder Aussenluft;
@@ -710,7 +710,7 @@ Anhang 2
 
 (Art. 4 Abs. 1)
 
-# Systeme zur Bewertung und Überprüfung <br>der Leistungsbeständigkeit und beteiligte Stellen
+# Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit und beteiligte Stellen
 
 ## 1. Systeme zur Bewertung und Überprüfung der Leistungsbeständigkeit
 
@@ -766,7 +766,7 @@ Die Herstellerin erstellt die Leistungserklärung und bestimmt den Produkttyp au
   - ii. werkseigene Produktionskontrolle.
 - b. Es fallen keine Aufgaben für eine bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stelle an.
 
-### 1.6. Bauprodukte, für die eine Europäische Technische Bewertung <br>ausgestellt wurde
+### 1.6. Bauprodukte, für die eine Europäische Technische Bewertung ausgestellt wurde
 
 Bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stellen, die im Rahmen der Systeme 1+, 1 und 3 Aufgaben wahrnehmen, sowie Herstellerinnen, die im Rahmen der Systeme 2+ und 4 Aufgaben wahrnehmen, betrachten die für das betroffene Bauprodukt ausgestellte Europäische Technische Bewertung als Bewertung der Leistung dieses Produkts. Bezeichnete oder gemäss Artikel 6 Absatz 2 Buchstabe b BauPG anerkannte Stellen und Herstellerinnen nehmen daher die unter 1.1 b) i), 1.2 b) i), 1.3 a) i), 1.4 b) bzw. 1.5 a) i) aufgeführten Aufgaben nicht wahr.
 
@@ -810,7 +810,7 @@ Nr.
 - 8. Angemessene Dokumentation für die Zwecke der Artikel 5–7:
 -
 
-Die Leistung des vorstehenden Produkts entspricht der erklärten Leistung/den erklärten Leistungen. Für die Erstellung der Leistungserklärung im Einklang mit den einschlägigen Rechtsvorschriften ist alleine die obengenannte Herstellerin verantwortlich.
+Die Leistung des vorstehenden Produkts entspricht der erklärten Leistung / den erklärten Leistungen. Für die Erstellung der Leistungserklärung im Einklang mit den einschlägigen Rechtsvorschriften ist alleine die obengenannte Herstellerin verantwortlich.
 
 Unterzeichnet für die Herstellerin und im Namen der Herstellerin von:
 
@@ -838,7 +838,7 @@ Eine Stelle, die einem Wirtschaftsverband oder einem Fachverband angehört und d
 
 5. Eine bezeichnete Stelle muss gewährleisten, dass Tätigkeiten ihrer Geschäftsstellen oder Unterauftragnehmer die Vertraulichkeit, Objektivität und Unparteilichkeit ihrer Bewertungs- und/oder Überprüfungsarbeit nicht beeinträchtigen.
 
-6. Eine bezeichnete Stelle und ihre Mitarbeitenden haben die Aufgaben eines unabhängigen Dritten zur Bewertung und Überprüfung der Leistungsbeständigkeit mit der grösstmöglichen professionellen Integrität und der erforderlichen fachlichen Kompetenz in dem betreffenden Bereich auszuführen; sie dürfen keinerlei Einflussnahme, insbesondere finanzieller Art, ausgesetzt sein, die sich auf ihre Beurteilung oder die Ergebnisse ihrer Bewertungs- und/ oder Überprüfungsarbeit auswirken könnte und speziell von Personen oder Personengruppen ausgeht, die ein Interesse am Ergebnis dieser Tätigkeiten haben.
+6. Eine bezeichnete Stelle und ihre Mitarbeitenden haben die Aufgaben eines unabhängigen Dritten zur Bewertung und Überprüfung der Leistungsbeständigkeit mit der grösstmöglichen professionellen Integrität und der erforderlichen fachlichen Kompetenz in dem betreffenden Bereich auszuführen; sie dürfen keinerlei Einflussnahme, insbesondere finanzieller Art, ausgesetzt sein, die sich auf ihre Beurteilung oder die Ergebnisse ihrer Bewertungs- und/oder Überprüfungsarbeit auswirken könnte und speziell von Personen oder Personengruppen ausgeht, die ein Interesse am Ergebnis dieser Tätigkeiten haben.
 
 7. Eine bezeichnete Stelle muss in der Lage sein, alle Aufgaben eines unabhängigen Dritten zur Bewertung und Überprüfung der Leistungsbeständigkeit auszuführen, die ihr gemäss Anhang 2 übertragen werden und für die sie bezeichnet wurde, gleichgültig, ob diese Aufgaben von der bezeichneten Stelle selbst, in ihrem Auftrag oder unter ihrer Verantwortung ausgeführt werden.
 
@@ -926,14 +926,14 @@ Anhang 6
 
 # Anforderungen an die Technischen Bewertungsstellen (TBS)
 
-| Kompetenz |  | Beschreibung der Kompetenz |  | Anforderung |
-|---|---|---|---|---|
-| 1. Analyse der Risiken |  | Erkennen möglicher Risiken und Vorteile der Verwendung innovativer Bauprodukte bei Fehlen gesicherter/ konsolidierter technischer Informationen über ihre Leistung im Fall eines Einbaus in Bauwerke. |  | Eine TBS muss mit Rechtspersönlichkeit ausgestattet sein. Sie muss von Interessengruppen unabhängig und von Sonderinteressen frei sein. Zusätzlich müssen die Mitarbeitenden der TBS über Folgendes verfügen:a) Objektivität und soliden technischen Sachverstand;b) genaue Kenntnis der rechtlichen Bestimmungen und sonstigen Anforderungen, die für die Produktbereiche gelten, für die sie benannt werden soll;c) generelles Verständnis der Baupraxis und eingehende technische Sachkenntnis betreffend die Produktbereiche, für die die Stelle benannt werden soll;d) genaue Kenntnis der spezifischen Risiken und der technischen Aspekte des Bauprozesses;e) genaue Kenntnis der bezeichneten harmonisierten Normen und Prüfverfahren für die Produktbereiche, für die die Stelle benannt werden soll;f) geeignete Sprachkenntnisse. Die Vergütung des Personals der TBS darf sich nicht nach der Anzahl der durchgeführten Bewertungen oder deren Ergebnissen richten. |
-| 2. Festlegung <br>der technischen Kriterien |  | Umsetzung des Ergebnisses der Risikoanalyse in technische Kriterien für die Bewertung des Verhaltens und der Leistung von Bauprodukten in Bezug auf die Einhaltung der geltenden Vorschriften. Bereitstellen der technischen Informationen, die von den Beteiligten des Bauprozesses als potenzielle Verwendende von Bauprodukten (Herstellerin, Konstrukteure, Auftragnehmer, Installationsbetriebe) benötigt werden. |  |  |
-| 3. Festlegung <br>der Bewertungsverfahren |  | Entwicklung und Validierung geeigneter (Prüf- oder Berechnungs-) Verfahren zur Bewertung der Leistung in Bezug auf die wesentlichen Merkmale der Bauprodukte unter Berücksichtigung des Stands der Technik |  |  |
-| 4. Bestimmung der spezifischen werkseigenen Produktionskontrolle |  | Verstehen und Evaluieren des Herstellungsprozesses eines konkreten Produkts zwecks Ermittlung geeigneter Massnahmen zur Gewährleistung der Produktbeständigkeit im Verlauf des betreffenden Herstellungsprozesses. |  | Mitarbeitende der TBS müssen über das entsprechende Wissen über den Zusammenhang zwischen Herstellungsprozessen und Produktmerkmalen in Bezug auf die werkseigene Produktionskontrolle verfügen. |
-| 5. Bewertung des Produkts |  | Anhand harmonisierter Kriterien Bewertung der Leistung in Bezug auf die wesentlichen Merkmale von Bauprodukten <br>auf der Grundlage harmonisierter Verfahren. |  | Neben den Anforderungen der Punkte 1, 2 und 3 muss eine TBS Zugang zur erforderlichen Infrastruktur für die Bewertung der Leistung in Bezug auf die wesentlichen Merkmale von Bauprodukten in den Produktbereichen verfügen, für die die Stelle benannt werden soll. |
-| 6. Allgemeine Verwaltung |  | Gewährleistung von Einheitlichkeit, Zuverlässigkeit, Objektivität und Rückverfolgbarkeit durch die dauerhafte Anwendung zweckmässiger Verwaltungsverfahren |  | Die TBS muss Folgendes vorweisen beziehungsweise über Folgendes verfügen:a) nachweisliche Befolgung der guten Verwaltungspraxis;b) eine Strategie und einschlägige Verfahren für die Wahrung der Vertraulichkeit sensibler Informationen in der TBS und bei allen ihren Partnern;c) ein Dokumentenverwaltungssystem, das die Registrierung, Rückverfolgbarkeit, Pflege und Archivierung aller relevanten Dokumente sicherstellt;d) einen Mechanismus für interne Betriebsprüfung und Bewertung durch das Leitungspersonal zwecks regelmässiger Überwachung der Einhaltung zweckmässiger Verwaltungsverfahren;e) ein Verfahren für die objektive Bearbeitung von Beschwerden und Einsprüchen. |
+| Kompetenz | Beschreibung der Kompetenz |  | Anforderung |
+|---|---|---|---|
+| 1. Analyse der Risiken | Erkennen möglicher Risiken und Vorteile der Verwendung innovativer Bauprodukte bei Fehlen gesicherter/konsolidierter technischer Informationen über ihre Leistung im Fall eines Einbaus in Bauwerke. |  | Eine TBS muss mit Rechtspersönlichkeit ausgestattet sein. Sie muss von Interessengruppen unabhängig und von Sonderinteressen frei sein. Zusätzlich müssen die Mitarbeitenden der TBS über Folgendes verfügen:a) Objektivität und soliden technischen Sachverstand;b) genaue Kenntnis der rechtlichen Bestimmungen und sonstigen Anforderungen, die für die Produktbereiche gelten, für die sie benannt werden soll;c) generelles Verständnis der Baupraxis und eingehende technische Sachkenntnis betreffend die Produktbereiche, für die die Stelle benannt werden soll;d) genaue Kenntnis der spezifischen Risiken und der technischen Aspekte des Bauprozesses;e) genaue Kenntnis der bezeichneten harmonisierten Normen und Prüfverfahren für die Produktbereiche, für die die Stelle benannt werden soll;f) geeignete Sprachkenntnisse. Die Vergütung des Personals der TBS darf sich nicht nach der Anzahl der durchgeführten Bewertungen oder deren Ergebnissen richten. |
+| 2. Festlegung der technischen Kriterien | Umsetzung des Ergebnisses der Risikoanalyse in technische Kriterien für die Bewertung des Verhaltens und der Leistung von Bauprodukten in Bezug auf die Einhaltung der geltenden Vorschriften. Bereitstellen der technischen Informationen, die von den Beteiligten des Bauprozesses als potenzielle Verwendende von Bauprodukten (Herstellerin, Konstrukteure, Auftragnehmer, Installationsbetriebe) benötigt werden. |  |  |
+| 3. Festlegung der Bewertungsverfahren | Entwicklung und Validierung geeigneter (Prüf- oder Berechnungs-) Verfahren zur Bewertung der Leistung in Bezug auf die wesentlichen Merkmale der Bauprodukte unter Berücksichtigung des Stands der Technik |  |  |
+| 4. Bestimmung der spezifischen werkseigenen Produktionskontrolle | Verstehen und Evaluieren des Herstellungsprozesses eines konkreten Produkts zwecks Ermittlung geeigneter Massnahmen zur Gewährleistung der Produktbeständigkeit im Verlauf des betreffenden Herstellungsprozesses. |  | Mitarbeitende der TBS müssen über das entsprechende Wissen über den Zusammenhang zwischen Herstellungsprozessen und Produktmerkmalen in Bezug auf die werkseigene Produktionskontrolle verfügen. |
+| 5. Bewertung des Produkts | Anhand harmonisierter Kriterien Bewertung der Leistung in Bezug auf die wesentlichen Merkmale von Bauprodukten auf der Grundlage harmonisierter Verfahren. |  | Neben den Anforderungen der Punkte 1, 2 und 3 muss eine TBS Zugang zur erforderlichen Infrastruktur für die Bewertung der Leistung in Bezug auf die wesentlichen Merkmale von Bauprodukten in den Produktbereichen verfügen, für die die Stelle benannt werden soll. |
+| 6. Allgemeine Verwaltung | Gewährleistung von Einheitlichkeit, Zuverlässigkeit, Objektivität und Rückverfolgbarkeit durch die dauerhafte Anwendung zweck mässiger Verwaltungsverfahren |  | Die TBS muss Folgendes vorweisen beziehungsweise über Folgendes verfügen:a) nachweisliche Befolgung der guten Verwaltungspraxis;b) eine Strategie und einschlägige Verfahren für die Wahrung der Vertraulichkeit sensibler Informationen in der TBS und bei allen ihren Partnern;c) ein Dokumentenverwaltungssystem, das die Registrierung, Rückverfolgbarkeit, Pflege und Archivierung aller relevanten Dokumente sicherstellt;d) einen Mechanismus für interne Betriebsprüfung und Bewertung durch das Leitungspersonal zwecks regelmässiger Überwachung der Einhaltung zweckmässiger Verwaltungsverfahren;e) ein Verfahren für die objektive Bearbeitung von Beschwerden und Einsprüchen. |
 
 [^1]: SR 933.0
 [^2]: SR 0.946.526.81
@@ -948,7 +948,8 @@ Anhang 6
 [^11]: SR 946.512
 [^12]: SR 946.512
 [^13]: SR 822.11
-[^14]: SR 172.021
-[^15]: SR 172.041.1
-[^16]: [AS 2001 100, 2006 4291 Ziff. IV, 2010 2631 Anhang Ziff. 4]
-[^17]: Gemäss Art. 2 Nr. 28 der Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments und des Rates vom 9. März 2011 zur Festlegung harmonisierter Bedingungen für die Vermarktung von Bauprodukten und zur Aufhebung der Richtlinie 89/106/EWG des Rates, Fassung gemäss ABl. L 88 vom 4.4.2011, S. 5, sind unter Lebenszyklus zu verstehen: die aufeinanderfolgenden und untereinander verbundenen Phasen eines Bauproduktelebens von der Beschaffung der Rohstoffe oder der Gewinnung aus natürlichen Ressourcen bis zur Entsorgung.
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^15]: SR 172.021
+[^16]: SR 172.041.1
+[^17]: [AS 2001 100; 2006 4291 Ziff. IV; 2010 2631 Anhang Ziff. 4]
+[^18]: Gemäss Art. 2 Nr. 28 der Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments und des Rates vom 9. März 2011 zur Festlegung harmonisierter Bedingungen für die Vermarktung von Bauprodukten und zur Aufhebung der Richtlinie 89/106/EWG des Rates, Fassung gemäss ABl. L 88 vom 4.4.2011, S. 5, sind unter Lebenszyklus zu verstehen: die aufeinanderfolgenden und untereinander verbundenen Phasen eines Bauproduktelebens von der Beschaffung der Rohstoffe oder der Gewinnung aus natürlichen Ressourcen bis zur Entsorgung.
