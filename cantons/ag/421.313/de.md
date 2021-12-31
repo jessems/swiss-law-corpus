@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207850/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. August 2021)
+Vom 27. Juni 2012 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -24,23 +24,19 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 Meldung
-1
-Die für die Einwohnerkontrolle zuständige Behörde meldet bis Ende Januar den
+1 Die für die Einwohnerkontrolle zuständige Behörde meldet bis Ende Januar den
 Schulleitungen die Personalien der Kinder, die im laufenden Jahr schulpflichtig werden, sowie laufend die Zu- und Wegzüge von schulpflichtigen Kindern und deren
 Personalien.
-2
-Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder am Wohn- beziehungsweise Aufenthaltsort bei der Schulpflege einschreiben zu lassen.
-3
-Eintritte in eine Privatschule und Austritte sowie Aufnahme und Beendigung einer
-privaten Schulung vor Beendigung der Schulpflicht sind der Schulpflege mindestens
-14 Tage im Voraus zu melden.
-4
-Die Schulpflege hat dem Departement Bildung, Kultur und Sport (BKS) im Zeitpunkt der Aufnahme und der Beendigung der privaten Schulung Meldung zu erstatten. *
+2 Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder am Wohn- beziehungsweise Aufenthaltsort bei der Schulleitung einschreiben zu lassen. *
+3 Eintritte in eine Privatschule und Austritte sowie Aufnahme und Beendigung einer
+privaten Schulung vor Beendigung der Schulpflicht sind der Schulleitung mindestens
+14 Tage im Voraus zu melden. *
+4 Die Schulleitung hat dem Departement Bildung, Kultur und Sport (BKS) im Zeitpunkt der Aufnahme und der Beendigung der privaten Schulung Meldung zu erstatten. *
 § 2
 Hinausschieben der Schulpflicht
-1
-Spätere Eintritte in den Kindergarten sind in der Regel auf den Beginn eines neuen
+1 Spätere Eintritte in den Kindergarten sind in der Regel auf den Beginn eines neuen
 Schuljahrs zu legen.
+
 1)
 
 SAR 401.100
@@ -53,87 +49,66 @@ SAR 401.100
 421.313
 § 3
 Schulortswechsel
-1
-Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die Schulen
+1 Bei einem Schulortswechsel sind der Schulleitung des neuen Schulorts die Unterlagen der Schülerin beziehungsweise des Schülers zuzustellen, für welche die Schulen
 zur Führung und Aufbewahrung verpflichtet sind.
-2
-Mit dem Aufnahmeentscheid der Schulpflege am neuen Schulort gehen alle Laufbahnentscheidkompetenzen auf diese über. Vorbehalten bleiben die besonderen Regelungen der Sonderschulgesetzgebung.
-3
-Schülerinnen und Schüler dürfen nach disziplinarischen Umteilungen nur dann
-wieder ihrer angestammten Schule zugeteilt werden, wenn die beteiligten Schulpflegen dazu vorgängig eine schriftliche Vereinbarung abgeschlossen haben.
+2 Mit dem Aufnahmeentscheid des Gemeinderats am neuen Schulort gehen alle Laufbahnentscheidkompetenzen auf diesen über. Vorbehalten bleiben die besonderen Regelungen der Sonderschulgesetzgebung. *
+3 Schülerinnen und Schüler dürfen nach disziplinarischen Umteilungen nur dann wieder ihrer angestammten Schule zugeteilt werden, wenn die beteiligten Gemeinderäte
+dazu vorgängig eine schriftliche Vereinbarung abgeschlossen haben. *
 § 4
 Lehrplan und Lehrmittel *
-1
-Der Aargauer Lehrplan der Volksschule ist in Anhang 3a geregelt. *
+1 Der Aargauer Lehrplan der Volksschule ist in Anhang 3a geregelt. *
 a) * …
 b) * …
-2
-…*
-3
-Die obligatorischen und die alternativ-obligatorischen Lehrmittel sind in Anhang 5
+2…*
+3 Die obligatorischen und die alternativ-obligatorischen Lehrmittel sind in Anhang 5
 geregelt. *
 § 4a * Abweichen von der Stundentafel des Lehrplans
-1
-Der Fremdsprachenunterricht in Lerngruppen mit weniger als sechs Schülerinnen
+1 Der Fremdsprachenunterricht in Lerngruppen mit weniger als sechs Schülerinnen
 und Schülern darf um eine Wochenlektion reduziert werden.
 § 5
 Schülerinnen- und Schülerausweis
-1
-Die Schulleitung stellt den Schülerinnen und Schülern nach Bedarf den vom öf fentlichen Verkehr anerkannten Schülerinnen- und Schülerausweis aus.
+1 Die Schulleitung stellt den Schülerinnen und Schülern nach Bedarf den vom öffentlichen Verkehr anerkannten Schülerinnen- und Schülerausweis aus.
 
 2. Öffentliche Schulen
 2.1. Organisatorische Bestimmungen
 § 6
 Unterrichtszeiten
-1
-Der Unterricht beginnt in der Regel frühestens um 07.30 Uhr und endet spätestens
-um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um
-19.00 Uhr. Ausnahmsweise kann die Schulpflege zur Abstimmung auf die Fahrpläne
-des öffentlichen Verkehrs eine Abweichung von diesen Zeiten um bis zu 20 Minuten
-beschliessen.
-2
-Lektionen dauern 45 Minuten. Sie können zu Unterrichtseinheiten zusammengelegt
+1 Der Unterricht beginnt in der Regel frühestens um 07.30 Uhr und endet spätestens
+um 18.00 Uhr, beim freiwilligen Schulsport ausnahmsweise spätestens um 19.00 Uhr.
+Ausnahmsweise kann der Gemeinderat zur Abstimmung auf die Fahrpläne des öffentlichen Verkehrs eine Abweichung von diesen Zeiten um bis zu 20 Minuten beschliessen. *
+2 Lektionen dauern 45 Minuten. Sie können zu Unterrichtseinheiten zusammengelegt
 oder in kürzere Sequenzen aufgeteilt werden.
+
 2
 
 421.313
-3
+3 Die Schulleitung legt Lektionen, Pausen und Mittagspausen innerhalb dieser Unter-
 
-Die Schulleitung legt Lektionen, Pausen und Mittagspausen innerhalb dieser Unterrichtszeiten so fest, dass dem Bildungsauftrag und den Bedürfnissen der Schülerinnen, Schüler, Eltern und Lehrpersonen angemessen Rechnung getragen wird.
-4
-Den Schülerinnen und Schülern aller Stufen und Typen ist mindestens ein schul freier Nachmittag zu gewähren. Vorbehalten sind der Besuch von Freifächern und
-der freiwillige Schulsport.
+richtszeiten so fest, dass dem Bildungsauftrag und den Bedürfnissen der Schülerinnen,
+Schüler, Eltern und Lehrpersonen angemessen Rechnung getragen wird.
+4 Den Schülerinnen und Schülern aller Stufen und Typen ist mindestens ein schulfreier Nachmittag zu gewähren. Vorbehalten sind der Besuch von Freifächern und der
+freiwillige Schulsport.
 § 7
 Schulanlässe
-1
-Schulreisen und Lagerwochen, Jugendfeste, Sport- und Exkursionstage, Projektwochen und weitere Schulanlässe gelten als Schultage. Ihre Durchführung ist von der
-Schulpflege oder Schulleitung zu bewilligen und gegenüber den Schülerinnen, Schülern und Eltern rechtzeitig zu kommunizieren.
-2
-Schulanlässe können an Samstagen durchgeführt werden, insbesondere wenn die
-Eltern oder die Öffentlichkeit mit einbezogen werden oder zur Durchführung von
-Projektwochen und Klassenlagern.
+1 Schulreisen und Lagerwochen, Jugendfeste, Sport- und Exkursionstage, Projektwochen und weitere Schulanlässe gelten als Schultage. Ihre Durchführung ist vom Gemeinderat zu bewilligen und gegenüber den Schülerinnen, Schülern und Eltern rechtzeitig zu kommunizieren. *
+2 Schulanlässe können an Samstagen durchgeführt werden, insbesondere wenn die Eltern oder die Öffentlichkeit mit einbezogen werden oder zur Durchführung von Projektwochen und Klassenlagern.
 § 8
 Schulferien
-1
-Die Schulleitungen orientieren Schülerinnen, Schüler und Eltern mindestens zwei
+1 Die Schulleitungen orientieren Schülerinnen, Schüler und Eltern mindestens zwei
 Jahre im Voraus über die Ferienpläne.
 § 9
 Schulfreie Tage
-1
-Die gemäss Bundesgesetzgebung und kantonaler Ausführungsgesetzgebung zum
+1 Die gemäss Bundesgesetzgebung und kantonaler Ausführungsgesetzgebung zum
 Arbeitsgesetz festgelegten Feiertage sind am betreffenden Schulort schulfrei.
-2
-Darüber hinaus können die Schulpflegen maximal drei einzelne Tage pro Schuljahr
-an lokalen Feiertagen, zum Semesterwechsel oder an Brückentagen für schulfrei erklären. Die Tage dürfen entsprechend auf Halbtage aufgeteilt werden.
-3
-Das BKS kann gestützt auf die Verordnung über die Weiterbildung der Lehrpersonen (Weiterbildungsverordnung Lehrpersonen) vom 15. November 2006 1) schulfreie
+2 Darüber hinaus kann der Gemeinderat maximal drei einzelne Tage pro Schuljahr für
+schulfrei erklären. Die Tage dürfen entsprechend auf Halbtage aufgeteilt werden. *
+3 Das BKS kann gestützt auf die Verordnung über die Weiterbildung der Lehrpersonen (Weiterbildungsverordnung Lehrpersonen) vom 15. November 2006 1) schulfreie
 Weiterbildungstage bewilligen. *
 
 2.2. Schülerinnen und Schüler
 § 10
 Anhörung und Mitsprache
-1
-Schülerinnen und Schüler haben das Recht, in schulischen Sachfragen, vor schulischen Entscheidungen, die sie persönlich betreffen, sowie in persönlichen Anliegen
+1 Schülerinnen und Schüler haben das Recht, in schulischen Sachfragen, vor schulischen Entscheidungen, die sie persönlich betreffen, sowie in persönlichen Anliegen
 und Problemen angehört zu werden. Sie werden auf ihr Recht aufmerksam gemacht
 und eingeladen, ihre Meinung frei zu äussern.
 
@@ -144,46 +119,36 @@ SAR 411.215
 3
 
 421.313
-2
+2 Sie erhalten die Möglichkeit, gegenüber den zuständigen Personen, Behörden und
 
-Sie erhalten die Möglichkeit, gegenüber den zuständigen Personen, Behörden und
 Instanzen stufengerechte und konstruktive Rückmeldungen zum Schulbetrieb abzugeben und an den Evaluationen über die Qualität ihrer Schulen teilzunehmen. Die
 entsprechenden Beiträge sind angemessen zu berücksichtigen.
 § 11
 Schulbesuch
-1
-Schülerinnen und Schüler sind zu pünktlichem und regelmässigem Schulbesuch
-verpflichtet.
-2
-Die Anmeldung zum Besuch eines freiwilligen Schuljahrs, von Freifächern oder
-von fakultativen Kursen ist für das Schulhalbjahr beziehungsweise die Kursdauer
-verpflichtend.
+1 Schülerinnen und Schüler sind zu pünktlichem und regelmässigem Schulbesuch verpflichtet.
+2 Die Anmeldung zum Besuch eines freiwilligen Schuljahrs, von Freifächern oder von
+fakultativen Kursen ist für das Schulhalbjahr beziehungsweise die Kursdauer verpflichtend.
 § 12
 Verhalten und Schulordnung
-1
-Die Schülerinnen und Schüler begegnen den Lehrpersonen und übrigen an der
+1 Die Schülerinnen und Schüler begegnen den Lehrpersonen und übrigen an der
 Schule tätigen Personen mit Achtung. Sie haben die Weisungen der Lehrpersonen zu
 befolgen und alles zu unterlassen, was sie selber oder andere Personen gefährden
 könnte. Sie gehen sorgsam mit Ausstattung und Material um.
-2
-Schülerinnen und Schülern ist es untersagt,
+2 Schülerinnen und Schülern ist es untersagt,
 a)
 Alkohol, Raucherwaren und andere Suchtmittel in die Schulanlagen und an
 schulische Anlässe mitzubringen und dort zu konsumieren,
 b)
 Waffen und Waffenattrappen in die Schulanlagen oder an schulische Anlässe
 mitzubringen.
-3
-Die Schulpflege kann eine Schulordnung erlassen, die weitere allgemeine Weisungen zum Verhalten im Schulhaus, auf dem Schulareal und bei schulischen Anlässen
-auch ausserhalb der Schule enthält.
+3 Der Gemeinderat kann eine Schulordnung erlassen, die weitere allgemeine Weisungen zum Verhalten im Schulhaus, auf dem Schulareal und bei schulischen Anlässen
+auch ausserhalb der Schule enthält. *
 § 13
 Urlaub *
-1
-Die Schulpflege beurlaubt auf entsprechendes Gesuch hin Schülerinnen und Schüler vom Unterrichtsbesuch. Sie berücksichtigt dabei einerseits den Grundsatz der
+1 Der Gemeinderat beurlaubt auf entsprechendes Gesuch hin Schülerinnen und Schüler vom Unterrichtsbesuch. Er berücksichtigt dabei einerseits den Grundsatz der
 Schulpflicht und den ordnungsgemässen Schulbetrieb, andererseits die persönlichen,
 familiären und schulischen Bedürfnisse der Gesuchstellenden. *
-2
-Urlaubsgründe sind im Wesentlichen *
+2 Urlaubsgründe sind im Wesentlichen *
 a) * …
 b)
 besondere Anlässe im persönlichen Umfeld der Schülerinnen und Schüler,
@@ -194,67 +159,56 @@ Vorbereitung und aktive Teilnahme an bedeutenden wissenschaftlichen, kulturellen
 e) * aussergewöhnlicher Förderbedarf von besonderen Begabungen,
 f)
 Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
-3
-Die Schulpflege kann die Urlaubskompetenz an die Schulleitung oder Lehrperson
-delegieren. Bei Uneinigkeit im Einzelfall fällt die Schulpflege einen formellen Entscheid. *
+3…*
+
 4
 
 421.313
-4
+4 Auf Gesuche, mit denen ein Urlaub von mehr als 30 Unterrichtstagen beantragt wird,
 
-Auf Gesuche, mit denen ein Urlaub von mehr als 30 Unterrichtstagen beantragt
-wird, darf nur eingetreten werden, wenn die gesetzlichen Voraussetzungen der privaten Schulung vollumfänglich nachgewiesen sind. *
+darf nur eingetreten werden, wenn vorab für die betreffende Zeit eine Unterrichtsplanung mit Lerninhalten gemäss dem geltenden Lehrplan vorgelegt wird. *
 § 14
 Dispensation *
-1
-Die Schulpflege kann Schülerinnen und Schüler dauerhaft von einzelnen Lektionen
-dispensieren, wenn deren überdurchschnittliche Sachkompetenz im betreffenden
-Fach anderweitig ausgewiesen ist oder andere wichtige Gründe vorliegen. *
-2
-Sie kann auf Gesuch der Eltern deren Kind während des ersten Kindergartenjahrs
-für maximal einen Unterrichtshalbtag pro Woche dispensieren. *
-3
-Sie dispensiert Schülerinnen und Schüler, wenn polizeiliche beziehungsweise gesundheitspolizeiliche Gründe es erfordern und Gefahr in Verzug ist. Dispensationen
+1 Der Gemeinderat kann Schülerinnen und Schüler dauerhaft von einzelnen Lektionen
+dispensieren, wenn deren überdurchschnittliche Sachkompetenz im betreffenden Fach
+anderweitig ausgewiesen ist oder andere wichtige Gründe vorliegen. *
+2 Er kann auf Gesuch der Eltern deren Kind während des ersten Kindergartenjahrs für
+maximal einen Unterrichtshalbtag pro Woche dispensieren. *
+3 Er dispensiert Schülerinnen und Schüler, wenn polizeiliche beziehungsweise gesundheitspolizeiliche Gründe es erfordern und Gefahr in Verzug ist. Dispensationen
 aus disziplinarischen Gründen gemäss Schulgesetz bleiben vorbehalten. *
 § 14a * Modalitäten bei Urlaub und Dispensation
-1
-Die Modalitäten bei Urlaub und Dispensation, namentlich die Aufarbeitung des
-versäumten Lernstoffs oder die anderweitige Erreichung des Lernziels, sind schriftlich zu vereinbaren.
+1 Die Modalitäten bei Urlaub und Dispensation, namentlich die Aufarbeitung des versäumten Lernstoffs oder die anderweitige Erreichung des Lernziels, sind schriftlich
+zu vereinbaren.
 § 15
 Absenzen
-1
-Bleibt eine Schülerin oder ein Schüler wegen Krankheit oder aus anderen unvorhersehbaren Gründen dem Unterricht fern, benachrichtigen die Eltern unverzüglich
-die Schule.
-2
-Die Klassenlehrperson führt ein Verzeichnis über entschuldigte und unentschuldigte Absenzen und Dispensationen. Unentschuldigte sowie entschuldigte Absenzen
-ohne hinreichende Gründe sind der Schulleitung zu melden.
-3
-Auf Verlangen der Schule haben die Eltern ein ärztliches Zeugnis vorzulegen,
-wenn die Abwesenheit des Kinds infolge Krankheit mindestens zwei Wochen dauert
-oder begründete Zweifel an der Krankheit des Kinds bestehen.
+1 Bleibt eine Schülerin oder ein Schüler wegen Krankheit oder aus anderen unvorhersehbaren Gründen dem Unterricht fern, benachrichtigen die Eltern unverzüglich die
+Schule.
+2 Die Klassenlehrperson führt ein Verzeichnis über entschuldigte und unentschuldigte
+Absenzen und Dispensationen. Unentschuldigte sowie entschuldigte Absenzen ohne
+hinreichende Gründe sind der Schulleitung zu melden.
+3 Auf Verlangen der Schule haben die Eltern ein ärztliches Zeugnis vorzulegen, wenn
+die Abwesenheit des Kinds infolge Krankheit mindestens zwei Wochen dauert oder
+begründete Zweifel an der Krankheit des Kinds bestehen.
 § 16
 Freier Schulhalbtag
-1
-Die Schulpflege kann bestimmen, dass
+1 Der Gemeinderat kann bestimmen, dass *
 a)
 die pro Schuljahr anfallenden freien Schulhalbtage gemäss § 38 Abs. 1 des
 Schulgesetzes zusammengefasst bezogen werden dürfen,
 b)
 bei besonderen Schulanlässen oder an Prüfungstagen keine freien Schulhalbtage bezogen werden dürfen.
-2
-Die Eltern teilen den Bezug mindestens zwei Schultage davor der Schulleitung mit.
-
+2 Die Eltern teilen den Bezug mindestens zwei Schultage davor der Schulleitung mit.
+§ 17
+Schulausschluss
+1 Der Gemeinderat hat dem BKS im Zeitpunkt eines geplanten Schulausschlusses
+Meldung zu erstatten und demselben die Akten über die Schülerin beziehungsweise
+den Schüler zur Einsichtnahme zur Verfügung zu stellen. *
 5
 
 421.313
-§ 17
-Schulausschluss
-1
-Die Schulpflege hat dem Departement Bildung, Kultur und Sport im Zeitpunkt eines geplanten Schulausschlusses Meldung zu erstatten und demselben die Akten
-über die Schülerin beziehungsweise den Schüler zur Einsichtnahme zur Verfügung
-zu stellen. *
-2
-Der Entscheid über den Schulausschluss muss zusätzlich zu den sich aus der Verwaltungsverfahrensgesetzgebung ergebenden Vorgaben folgende Angaben enthalten:
+2 Der Entscheid über den Schulausschluss muss zusätzlich zu den sich aus der Ver-
+
+waltungsverfahrensgesetzgebung ergebenden Vorgaben folgende Angaben enthalten:
 a)
 Vorkommnisse,
 b)
@@ -265,186 +219,161 @@ d)
 Regelung hinsichtlich des Lernens.
 § 18
 Statistische Erhebungen
-1
-Statistik Aargau kann im Rahmen der als Individualerhebung konzipierten Schulstatistik sowie darüber hinaus im Auftrag des BKS Befragungen in den Schulen
-durchführen, namentlich bei jährlichen Schulabgängerbefragungen mit dem Zweck,
-zeitgerecht über die nötigen Grundlagen für die Beantwortung wichtiger bildungspolitischer Fragen im Übergang von der Sekundarstufe I in die Sekundarstufe II zu verfügen.
-2
-Die Schulen sind verpflichtet, Statistik Aargau die verlangten Angaben zu machen.
-3
-Statistik Aargau trifft die geeigneten und notwendigen Sicherungsmassnahmen zur
+1 Statistik Aargau kann im Rahmen der als Individualerhebung konzipierten Schulstatistik sowie darüber hinaus im Auftrag des BKS Befragungen in den Schulen durchführen, namentlich bei jährlichen Schulabgängerbefragungen mit dem Zweck, zeitgerecht über die nötigen Grundlagen für die Beantwortung wichtiger bildungspolitischer
+Fragen im Übergang von der Sekundarstufe I in die Sekundarstufe II zu verfügen.
+2 Die Schulen sind verpflichtet, Statistik Aargau die verlangten Angaben zu machen.
+3 Statistik Aargau trifft die geeigneten und notwendigen Sicherungsmassnahmen zur
 Vermeidung eines unbefugten Zugriffs auf Daten durch Dritte.
 
 2.3. Lehrpersonen
 § 19
 Haltung
-1
-Die Haltung der Lehrpersonen gegenüber den Schülerinnen und Schülern ist durch
+1 Die Haltung der Lehrpersonen gegenüber den Schülerinnen und Schülern ist durch
 Anerkennung, Verständnis, Konsequenz und Achtung geprägt.
-2
-Schwierigkeiten sind in erster Linie im persönlichen Gespräch zu lösen.
+2 Schwierigkeiten sind in erster Linie im persönlichen Gespräch zu lösen.
 § 20
 Hausaufgaben und Prüfungen
-1
-Hausaufgaben sind massvoll zu erteilen. Schülerinnen und Schüler sollen das Aufgabenziel selbstständig erreichen können.
-2
-Prüfungen sind sinnvoll über das ganze Schuljahr zu verteilen.
-3
-Klassenlehrpersonen und Fachlehrpersonen haben sich über Umfang und Verteilung der Hausaufgaben und Prüfungen zu verständigen.
+1 Hausaufgaben sind massvoll zu erteilen. Schülerinnen und Schüler sollen das Aufgabenziel selbstständig erreichen können.
+2 Prüfungen sind sinnvoll über das ganze Schuljahr zu verteilen.
+3 Klassenlehrpersonen und Fachlehrpersonen haben sich über Umfang und Verteilung
+der Hausaufgaben und Prüfungen zu verständigen.
+§ 20a * Konferenz der Lehrpersonen
+1 Die Lehrpersonen bringen ihre Anliegen und Anträge zu organisatorischen, pädagogischen und didaktischen Fragestellungen in der Konferenz vor. Ein Mitglied der
+Schulleitung hat in der Regel den Vorsitz.
 
 6
 
 421.313
+2 Die Konferenz der Lehrpersonen ist bei der Ausarbeitung der Massnahmen gemäss
+
+§ 2 Abs. 1 der Verordnung über die Qualitätssicherung der Volksschule (V QS) vom
+7. April 2021 1) beteiligt, bespricht zusammen mit der Schulleitung alle weiteren Geschäfte, die für die gesamte Schule von Bedeutung sind und hat ein Antragsrecht an
+Schulleitung und Gemeinderat.
+3 Die Schulleitung unterbreitet dem Gemeinderat regelmässig die Anliegen der Konferenz der Lehrpersonen. Bei Meinungsdifferenzen zwischen Schulleitung und der
+Konferenz der Lehrpersonen hat diese das Recht, ihre Anliegen direkt durch eine Vertretung in der Sitzung des Gemeinderats einbringen zu lassen.
+
 2.4. Eltern
 § 21
 Orientierung und Information
-1
-Die Schulleitung orientiert die Eltern rechtzeitig über die Schulorganisation, insbesondere über die Zuteilung zu einer Schule und Abteilung sowie über den Stundenplan, das Verhalten in der Schule sowie auf dem Schulweg und die Versicherungsbestimmungen.
-2
-Lehrpersonen und Eltern informieren sich gegenseitig bei erkannten Schwierigkeiten einer Schülerin oder eines Schülers, bei besonderen Ereignissen oder aussergewöhnlichen Entwicklungen von Leistungen und Verhalten, insbesondere wenn eine
+1 Die Schulleitung orientiert die Eltern rechtzeitig über die Schulorganisation, insbesondere über die Zuteilung zu einer Schule und Abteilung sowie über den Stundenplan, das Verhalten in der Schule sowie auf dem Schulweg und die Versicherungsbestimmungen.
+2 Lehrpersonen und Eltern informieren sich gegenseitig bei erkannten Schwierigkeiten einer Schülerin oder eines Schülers, bei besonderen Ereignissen oder aussergewöhnlichen Entwicklungen von Leistungen und Verhalten, insbesondere wenn eine
 wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
 § 22
 Anhörung, Begründung und Akteneinsicht
-1
-Die Eltern haben das Recht, Schulprobleme ihrer Kinder mit den Lehrpersonen zu
+1 Die Eltern haben das Recht, Schulprobleme ihrer Kinder mit den Lehrpersonen zu
 besprechen. Kommt keine Verständigung zustande, können sie sich an die Schulleitung wenden.
-2
-Sie haben Anspruch auf eine sachliche Begründung der Entscheide, die ihr Kind
+2 Sie haben Anspruch auf eine sachliche Begründung der Entscheide, die ihr Kind
 betreffen, sowie das Recht auf Einsichtnahme in die betreffenden Akten.
 § 23
 Bundesrecht
-1
-In Bezug auf die Information und Auskunft gegenüber Eltern ohne elterliche Sorge
+1 In Bezug auf die Information und Auskunft gegenüber Eltern ohne elterliche Sorge
 gelten die einschlägigen Bestimmung des Schweizerischen Zivilgesetzbuchs (ZGB)
-vom 10. Dezember 1907 1), insbesondere Art. 275a ZGB.
-§ 24
-Verantwortlichkeiten und Pflichten
-1
-Die Eltern tragen die Verantwortung dafür, dass ihre Kinder
-a)
-den obligatorischen und fakultativen Unterricht regelmässig besuchen,
-b)
-für den Unterricht und für Anlässe wie Schulreisen und Exkursionen ausgeruht, anständig bekleidet und zweckmässig ausgerüstet sind,
-c)
-unter geeigneten Bedingungen die Hausaufgaben erledigen können.
-2
-Sie unterstützen und verstärken die Bildungs- und Erziehungsbestrebungen der
-Schule, arbeiten mit den Lehrpersonen, der Schulleitung und der Schulpflege zusammen und verhalten sich kooperativ.
-§ 25
-Absenzen der Lehrperson
-1
-Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
+vom 10. Dezember 1907 2), insbesondere Art. 275a ZGB.
 
 1)
+2)
 
+SAR 401.116
 SR 210
 
 7
 
 421.313
+§ 24
+Verantwortlichkeiten und Pflichten
+1 Die Eltern tragen die Verantwortung dafür, dass ihre Kinder
+a)
+den obligatorischen und fakultativen Unterricht regelmässig besuchen,
+b)
+für den Unterricht und für Anlässe wie Schulreisen und Exkursionen ausgeruht,
+anständig bekleidet und zweckmässig ausgerüstet sind,
+c)
+unter geeigneten Bedingungen die Hausaufgaben erledigen können.
+2 Sie unterstützen und verstärken die Bildungs- und Erziehungsbestrebungen der
+Schule, arbeiten mit den Lehrpersonen, der Schulleitung und dem Gemeinderat zusammen und verhalten sich kooperativ. *
+§ 25
+Absenzen der Lehrperson
+1 Bei Absenzen von Lehrpersonen dürfen Schülerinnen und Schüler nur unter vorgehender Information der Eltern vorzeitig nach Hause geschickt werden.
+
 2.5. Kantonale Leistungstests
 § 26
 Durchführung und Verwendungszweck
-1
-Es werden kantonale Leistungstests in der Primarschule und der Oberstufe durchgeführt. Das BKS legt die Durchführungszeitpunkte fest. *
-2
-Die Ergebnisse von Leistungstests dienen
+1 Es werden kantonale Leistungstests in der Primarschule und der Oberstufe durchgeführt. Das BKS legt die Durchführungszeitpunkte fest. *
+2 Die Ergebnisse von Leistungstests dienen
 a)
 der individuellen Förderung der Schülerinnen und Schüler,
 b) * der Unterrichts- und Schulentwicklung,
-c) * zur Standortbestimmung im Hinblick auf die weitere schulische oder berufliche Laufbahn,
+c) * zur Standortbestimmung im Hinblick auf die weitere schulische oder berufliche
+Laufbahn,
 d) * …
 e)
 als Information über die Wirksamkeit des kantonalen Bildungssystems.
 § 27
 
 Information der Lehrperson, der Schülerin oder des Schülers und der Eltern
-1
-Die Lehrperson erhält die individuellen Testergebnisse der einzelnen Schülerinnen
+1 Die Lehrperson erhält die individuellen Testergebnisse der einzelnen Schülerinnen
 und Schüler ihrer Klasse, die Testergebnisse ihrer Klasse sowie die anonymisierten
 Testergebnisse aller anderen teilnehmenden Klassen desselben Schuljahrs.
-2
-Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individuellen Testergebnisse in geeigneter Form mit.
+2 Die Lehrperson teilt den Schülerinnen und Schülern und deren Eltern die individuellen Testergebnisse in geeigneter Form mit.
 § 28
 Information der Schulleitung
-1
-Die Schulleitung erhält die Testergebnisse der Klassen ihrer Schule, das Gesamtergebnis ihrer Schule und die anonymisierten Testergebnisse der anderen teilnehmenden Schulen.
-2
-Sie kann Einsicht in die individuellen Testergebnisse einzelner Schülerinnen und
+1 Die Schulleitung erhält die Testergebnisse der Klassen ihrer Schule, das Gesamtergebnis ihrer Schule und die anonymisierten Testergebnisse der anderen teilnehmenden Schulen.
+2 Sie kann Einsicht in die individuellen Testergebnisse einzelner Schülerinnen und
 Schüler ihrer Schule nehmen, soweit es für die Aufgabenerfüllung erforderlich ist.
-§ 29
-Information der Schulpflege *
-1
-Die Schulpflege erhält das Gesamtergebnis ihrer Schule und die anonymisierten
-Gesamtergebnisse aller teilnehmenden Schulen.
-2
-…*
-§ 30
-Information des zuständigen Departements
-1
-Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener
-Weise.
-
 8
 
 421.313
+§ 29
+Information des Gemeinderats *
+1 Der Gemeinderat erhält Einsicht in das Gesamtergebnis seiner Schule und die anonymisierten Gesamtergebnisse aller teilnehmenden Schulen. *
+2…*
+§ 30
+Information des zuständigen Departements
+1 Das BKS erhält die anonymisierten Testergebnisse aller teilnehmenden Klassen sowie aller teilnehmenden Schulen und informiert die Öffentlichkeit in angemessener
+Weise.
 § 31
 Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
-1
-Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests anfallen.
-2
-Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
+1 Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungstests
+anfallen.
+2 Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
 § 31a * Rechtsstreitigkeiten
-1
-Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
+1 Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
 § 32
 Erhebung der sozioökonomischen Herkunft
-1
-Über einen Schülerfragebogen können Daten erhoben werden, die der Darstellung
-der Testergebnisse nach der sozioökonomischen Herkunft der Schülerinnen und
-Schüler dienen. Die Daten werden ausschliesslich anonymisiert ausgewertet.
+1 Über einen Schülerfragebogen können Daten erhoben werden, die der Darstellung
+der Testergebnisse nach der sozioökonomischen Herkunft der Schülerinnen und Schüler dienen. Die Daten werden ausschliesslich anonymisiert ausgewertet.
 
 2.6. Abschlusszertifikat *
 § 32a * Zweck
-1
-Das Abschlusszertifikat dokumentiert unabhängig vom besuchten Oberstufentyp
+1 Das Abschlusszertifikat dokumentiert unabhängig vom besuchten Oberstufentyp
 den Leistungsstand der betreffenden Schülerin beziehungsweise des betreffenden
 Schülers in ausgewählten Bereichen. Es dient nicht als Selektionsinstrument für die
 Aufnahme in weiterführende schulische Ausbildungsgänge.
-2
-Es wird den Schülerinnen und Schülern am Ende der obligatorischen Schulzeit abgegeben.
-3
-Bei Schülerinnen und Schülern mit besonderen schulischen Bedürfnissen oder einer Behinderung entscheidet die Schulpflege in Berücksichtigung der spezifischen
-Ausgangslage und der konkreten Umstände über die Ausstellung des Abschlusszertifikats.
-§ 32b * Inhalt
-1
-Das Abschlusszertifikat umfasst in der Regel die Ergebnisse der Leistungstests des
-10. und 11. Schuljahrs, die Zeugnisnoten der Fächer Deutsch, Mathematik, Fremdsprachen, Natur und Technik im letzten Schuljahr sowie das Ergebnis einer Projektarbeit im letzten Jahr.
+2 Es wird den Schülerinnen und Schülern am Ende der obligatorischen Schulzeit abgegeben.
+3…*
 
 9
 
 421.313
+§ 32b * Inhalt
+1 Das Abschlusszertifikat umfasst in der Regel die Ergebnisse der Leistungstests des
+10. und 11. Schuljahrs, die Zeugnisnoten der Fächer Deutsch, Mathematik, Fremdsprachen, Natur und Technik im letzten Schuljahr sowie das Ergebnis einer Projektarbeit im letzten Jahr.
 § 32c * Projektarbeit
-1
-Mit der Projektarbeit wird ausgewiesen, wie gut die Schülerinnen und Schüler über
-eine längere Zeit hinweg ein Thema vertieft und eigenständig erarbeiten können.
-Dokumentiert und beurteilt werden damit insbesondere die Schlüsselqualifikationen
+1 Mit der Projektarbeit wird ausgewiesen, wie gut die Schülerinnen und Schüler über
+eine längere Zeit hinweg ein Thema vertieft und eigenständig erarbeiten können. Dokumentiert und beurteilt werden damit insbesondere die Schlüsselqualifikationen
 Selbständigkeit, Kooperation, Planung und Problemlösefähigkeit.
 2
 Für die Beurteilung der Projektarbeit stellt das BKS ein geeignetes Instrument zur
 Verfügung.
-3
-In Bezug auf den Umgang mit der Projektarbeit gelten sinngemäss die Regelungen
+3 In Bezug auf den Umgang mit der Projektarbeit gelten sinngemäss die Regelungen
 der §§ 26–31a dieser Verordnung zu den kantonalen Leistungstests.
 § 32d * Form
-1
-Das BKS macht verbindliche Vorgaben zur Form des Abschlusszertifikats.
+1 Das BKS macht verbindliche Vorgaben zur Form des Abschlusszertifikats.
 
 3. Privatschulen und private Schulung
 § 33
 Privatkindergarten und Privatschulen
-1
-Die Bewilligung zur Errichtung und Führung eines Privatkindergartens beziehungsweise einer Privatschule wird unter folgenden Voraussetzungen erteilt:
+1 Die Bewilligung zur Errichtung und Führung eines Privatkindergartens beziehungsweise einer Privatschule wird unter folgenden Voraussetzungen erteilt:
 a)
 Der Privatkindergarten beziehungsweise die Privatschule entspricht in Bezug
 auf Bildungsziele, Lehrplan, Qualifikation der Lehrpersonen und räumliche
@@ -455,12 +384,15 @@ Schülerinnen und Schüler mindestens einmal jährlich eine Gesamtbeurteilung
 über die Leistungsentwicklung sowie über die Stärken und Schwächen in der
 Selbst- und Sozialkompetenz des Kinds ab. Bei Aus- oder Übertritt hat dies in
 schriftlicher Form zu erfolgen.
-2
-Der Erziehungsrat kann internationalen Privatschulen Abweichungen vom Lehrplan gestatten.
+2 Der Erziehungsrat kann internationalen Privatschulen Abweichungen vom Lehrplan
+gestatten.
+
+10
+
+421.313
 § 34
 Private Schulung
-1
-Der Nachweis des genügenden Unterrichts gegenüber der Schulpflege gilt als erbracht, wenn
+1 Der Nachweis des genügenden Unterrichts gegenüber dem Gemeinderat gilt als erbracht, wenn *
 a)
 die Bildungsziele jenen der öffentlichen Schule entsprechen,
 abis) * eine Unterrichtsplanung mit Unterrichtszeiten, Lehrmitteln und Lerninhalten
@@ -469,54 +401,45 @@ ater) * der Unterricht dokumentiert wird,
 b)
 nicht mehr als fünf Kinder im selben Semester unterrichtet werden, ausser sie
 stammen aus derselben Familie,
-
-10
-
-421.313
-c) * auf der Kindergartenstufe und in der 1. und 2. Klasse der Primarstufe höchstens zwei Kinder mindestens zwei Stunden oder eine Gruppe von drei bis fünf
-Kindern mindestens drei Stunden täglich fünf Mal pro Woche vorwiegend
-tagsüber strukturierten Unterricht erhalten,
+c) * auf der Kindergartenstufe und in der 1. und 2. Klasse der Primarstufe höchstens
+zwei Kinder mindestens zwei Stunden oder eine Gruppe von drei bis fünf Kindern mindestens drei Stunden täglich fünf Mal pro Woche vorwiegend tagsüber
+strukturierten Unterricht erhalten,
 cbis) * in der 3.–6. Klasse der Primarstufe höchstens zwei Kinder mindestens drei
 Stunden oder eine Gruppe von drei bis fünf Kindern mindestens vier Stunden
 täglich fünf Mal pro Woche vorwiegend tagsüber strukturierten Unterricht erhalten,
 d) * auf der Oberstufe höchstens zwei Kinder mindestens vier Stunden oder eine
-Gruppe von drei bis fünf Kindern mindestens fünf Stunden täglich fünf Mal
-pro Woche vorwiegend tagsüber strukturierten Unterricht erhalten,
+Gruppe von drei bis fünf Kindern mindestens fünf Stunden täglich fünf Mal pro
+Woche vorwiegend tagsüber strukturierten Unterricht erhalten,
 e) * die auf der Kindergarten- oder Primarstufe unterrichtende Person mindestens
 über einen Abschluss der Sekundarstufe II verfügt und sich über ausreichende
 Fähigkeiten für das Erteilen des Unterrichts gemäss Lehrplan ausweisen kann,
 insbesondere für den Fremdsprachenunterricht der 3.–6. Klasse,
-f) * die auf der Oberstufe unterrichtende Person mindestens über einen gymnasialen Maturitäts-, Berufsmaturitäts- oder Fachmaturitätsabschluss oder eine abgeschlossene Ausbildung der höheren Berufsbildung verfügt und sich über
-ausreichende Fähigkeiten für das Erteilen des Unterrichts gemäss Lehrplan
-ausweisen kann.
-2
-Für den Fremdsprachenunterricht kann ausnahmsweise auf die Voraussetzungen
+f) * die auf der Oberstufe unterrichtende Person mindestens über einen gymnasialen
+Maturitäts-, Berufsmaturitäts- oder Fachmaturitätsabschluss oder eine abgeschlossene Ausbildung der höheren Berufsbildung verfügt und sich über ausreichende Fähigkeiten für das Erteilen des Unterrichts gemäss Lehrplan ausweisen kann.
+2 Für den Fremdsprachenunterricht kann ausnahmsweise auf die Voraussetzungen
 von Absatz 1 lit. e und f verzichtet werden, wenn der Unterricht mittels geeignetem
 Fernstudium erfolgt, wobei ein entsprechender Vertragsabschluss vorzulegen ist. *
-3
-Eine durch das BKS beauftragte Person überprüft die Planung und Umsetzung des
-Unterrichts regelmässig und gibt jeweils eine Einschätzung zum Lernstand jedes
-Kindes ab, das unterrichtet wird. Erweist sich der Unterricht als ungenügend, beantragt es der Schulpflege die Zuweisung des Kinds oder Jugendlichen in die öffentli che Schule. *
-4
-Das BKS und die Schulpflege können mit den Eltern die einzelnen Modalitäten der
+3 Eine durch das BKS beauftragte Person überprüft die Planung und Umsetzung des
+Unterrichts regelmässig und gibt jeweils eine Einschätzung zum Lernstand jedes Kindes ab, das unterrichtet wird. Erweist sich der Unterricht als ungenügend, beantragt es
+dem Gemeinderat die Zuweisung des Kinds oder Jugendlichen in die öffentliche
+Schule. *
+4 Das BKS und der Gemeinderat können mit den Eltern die einzelnen Modalitäten der
 privaten Schulung in einer schriftlichen Vereinbarung festlegen. *
 
 4. … *
 § 35 *
 
 …
-
-5. Ausserschulische Jugendarbeit
-§ 36
-Beitragsberechtigte Strukturen
-1
-Als beitragsberechtigte Strukturen der ausserschulischen Jugendarbeit gemäss
-§ 67b des Schulgesetzes gelten folgende Bereiche:
-a)
-Leitbilder und Konzepte,
 11
 
 421.313
+5. Ausserschulische Jugendarbeit
+§ 36
+Beitragsberechtigte Strukturen
+1 Als beitragsberechtigte Strukturen der ausserschulischen Jugendarbeit gemäss § 67b
+des Schulgesetzes gelten folgende Bereiche:
+a)
+Leitbilder und Konzepte,
 b)
 Infrastruktur von Jugendeinrichtungen,
 c)
@@ -525,65 +448,53 @@ d)
 Netzwerke,
 e)
 kommunale und regionale Kurse und Veranstaltungen.
-2
-Die subventionsberechtigten Ausgaben und die Förderkriterien sind in Anhang 1
-geregelt.
+2 Die subventionsberechtigten Ausgaben und die Förderkriterien sind in Anhang 1 geregelt.
 § 37
 Beitragsgesuche
-1
-Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch einreichen.
-2
-Nach der Beitragszusicherung kann ein neuerliches Beitragsgesuch für dasselbe
-Leitbild frühestens nach acht Jahren, für dasselbe Konzept oder dieselbe Infrastruktur einer Jugendeinrichtung frühestens nach vier Jahren eingereicht werden.
-3
-Beitragsgesuche sind mittels offiziellem Antragsformular jeweils bis Ende Juli des
+1 Gemeinden und Kirchgemeinden können pro Kalenderjahr ein Beitragsgesuch einreichen.
+2 Nach der Beitragszusicherung kann ein neuerliches Beitragsgesuch für dasselbe
+Leitbild frühestens nach acht Jahren, für dasselbe Konzept oder dieselbe Infrastruktur
+einer Jugendeinrichtung frühestens nach vier Jahren eingereicht werden.
+3 Beitragsgesuche sind mittels offiziellem Antragsformular jeweils bis Ende Juli des
 Vorjahrs beim BKS einzureichen.
 § 38
 Zusicherung und Bemessung der Beiträge
-1
-Beiträge können nur im Rahmen der vom Grossen Rat bewilligten Mittel gewährt
+1 Beiträge können nur im Rahmen der vom Grossen Rat bewilligten Mittel gewährt
 werden. Ein Anspruch auf Beiträge des Kantons besteht nicht.
-2
-Beitragszusicherungen gelten für die Dauer von drei Jahren und verfallen, wenn
+2 Beitragszusicherungen gelten für die Dauer von drei Jahren und verfallen, wenn
 nicht innert dieser Frist mit dem Vorhaben begonnen wird.
-3
-Die Beiträge betragen für
+3 Die Beiträge betragen für
 a)
-Leitbilder und Konzepte, Infrastruktur von Jugendeinrichtungen, Angebote
-und Projekte für Jugendliche sowie Netzwerke bis 40 % der ausgewiesenen
-Kosten der subventionsberechtigten Ausgaben,
+Leitbilder und Konzepte, Infrastruktur von Jugendeinrichtungen, Angebote und
+Projekte für Jugendliche sowie Netzwerke bis 40 % der ausgewiesenen Kosten
+der subventionsberechtigten Ausgaben,
 b)
 kommunale und regionale Kurse und Veranstaltungen bis 20 % der ausgewiesenen Kosten der subventionsberechtigten Ausgaben.
-4
-Beiträge können mit Auflagen und Bedingungen versehen werden.
-5
-Bei grösseren Vorhaben können Beiträge über mehrere Jahre verteilt zugesichert
+4 Beiträge können mit Auflagen und Bedingungen versehen werden.
+5 Bei grösseren Vorhaben können Beiträge über mehrere Jahre verteilt zugesichert
 werden.
 § 39
 Auszahlung
-1
-Die Auszahlung der zugesicherten Beiträge erfolgt in der Regel in einer einmaligen
+1 Die Auszahlung der zugesicherten Beiträge erfolgt in der Regel in einer einmaligen
 Zahlung nach Vorlage der Abrechnung (auf Basis des eingereichten Kostenvoranschlags) und der Quittungsbelege.
-2
-Bei ausgewiesenem Bedarf können Akontozahlungen geleistet werden.
 
 12
 
 421.313
+2 Bei ausgewiesenem Bedarf können Akontozahlungen geleistet werden.
+
 6. Übergangs- und Schlussbestimmungen *
 § 39a * Übergangsbestimmung
-1
-Für Schülerinnen und Schüler, die vor Beginn des Schuljahrs 2019/20 im Kanton
-Aargau bereits auf der Oberstufe privat geschult wurden, gelten für den Nachweis
-des genügenden Unterrichts die Voraussetzungen des bisherigen Rechts.
+1 Für Schülerinnen und Schüler, die vor Beginn des Schuljahrs 2019/20 im Kanton
+Aargau bereits auf der Oberstufe privat geschult wurden, gelten für den Nachweis des
+genügenden Unterrichts die Voraussetzungen des bisherigen Rechts.
 § 39b * Lehrplan Oberstufe
 1
-Für Schülerinnen und Schüler der Real-, Sekundar- und Bezirksschule, die im
-Schuljahr 2020/21 die 2. oder 3. Klasse und im Schuljahr 2021/22 die 3. Klasse besuchen, gilt der bisherige Lehrplan gemäss Anhang 3.
+Für Schülerinnen und Schüler der Real-, Sekundar- und Bezirksschule, die im Schuljahr 2020/21 die 2. oder 3. Klasse und im Schuljahr 2021/22 die 3. Klasse besuchen,
+gilt der bisherige Lehrplan gemäss Anhang 3.
 § 40
 Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 2013 in Kraft.
+1 Diese Verordnung tritt am 1. August 2013 in Kraft.
 
 Aarau, 27. Juni 2012
 
@@ -596,7 +507,6 @@ GRÜNENFELDER
 13
 
 421.313
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.03.2014
@@ -655,6 +565,9 @@ Beschluss
 27.06.2018
 27.06.2018
 27.06.2018
+07.11.2018
+07.11.2018
+07.11.2018
 07.11.2018
 07.11.2018
 07.11.2018
@@ -725,6 +638,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Element
 §4
@@ -788,6 +704,9 @@ Anhang 4
 § 26 Abs. 2, lit. b)
 § 26 Abs. 2, lit. c)
 § 26 Abs. 2, lit. d)
+§ 34 Abs. 1, lit. abis)
+§ 34 Abs. 1, lit. ater)
+§ 34 Abs. 1, lit. c)
 
 Änderung
 Titel geändert
@@ -851,6 +770,9 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 2014/3-13
@@ -914,12 +836,12 @@ AGS Fundstelle
 2018/7-17
 2018/7-17
 2018/7-17
+2018/7-18
+2018/7-18
+2018/7-18
 
 421.313
 Beschluss
-07.11.2018
-07.11.2018
-07.11.2018
 07.11.2018
 07.11.2018
 07.11.2018
@@ -934,11 +856,34 @@ Beschluss
 11.12.2019
 18.03.2020
 16.12.2020
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
 
 Inkrafttreten
-01.08.2019
-01.08.2019
-01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -953,11 +898,34 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
-§ 34 Abs. 1, lit. abis)
-§ 34 Abs. 1, lit. ater)
-§ 34 Abs. 1, lit. c)
 § 34 Abs. 1, lit. cbis)
 § 34 Abs. 1, lit. d)
 § 34 Abs. 1, lit. e)
@@ -972,12 +940,35 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
+§ 1 Abs. 2
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 9 Abs. 2
+§ 12 Abs. 3
+§ 13 Abs. 1
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 16 Abs. 1
+§ 17 Abs. 1
+§ 20a
+§ 24 Abs. 2
+§ 29
+§ 29 Abs. 1
+§ 32a Abs. 3
+§ 34 Abs. 1
+§ 34 Abs. 3
+§ 34 Abs. 4
+Anhang 5
 
 Änderung
 eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -990,12 +981,35 @@ Inhalt geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 Inhalt geändert
 
 AGS Fundstelle
-2018/7-18
-2018/7-18
-2018/7-18
 2018/7-18
 2018/7-18
 2018/7-18
@@ -1010,14 +1024,44 @@ AGS Fundstelle
 2020/5-04
 2020/9-05
 2021/04-05
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
 
 15
 
 421.313
-
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 2
+§ 1 Abs. 3
 § 1 Abs. 4
+§ 1 Abs. 4
+§ 3 Abs. 2
+§ 3 Abs. 3
 §4
 §4
 § 4 Abs. 1
@@ -1027,43 +1071,332 @@ Element
 § 4 Abs. 2
 § 4 Abs. 3
 § 4a
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 9 Abs. 2
 § 9 Abs. 3
+§ 12 Abs. 3
 § 13
+§ 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 2
 § 13 Abs. 2, lit. a)
 § 13 Abs. 2, lit. e)
 § 13 Abs. 3
+§ 13 Abs. 3
+§ 13 Abs. 4
 § 13 Abs. 4
 § 14
 § 14 Abs. 1
+§ 14 Abs. 1
+§ 14 Abs. 2
 § 14 Abs. 2
 § 14 Abs. 3
+§ 14 Abs. 3
 § 14a
+§ 16 Abs. 1
 § 17 Abs. 1
+§ 17 Abs. 1
+§ 20a
+§ 24 Abs. 2
 § 26 Abs. 1
 § 26 Abs. 1
 § 26 Abs. 2, lit. b)
 § 26 Abs. 2, lit. c)
 § 26 Abs. 2, lit. d)
 § 29
+§ 29
+§ 29 Abs. 1
 § 29 Abs. 2
 § 31a
 Titel 2.6.
 § 32a
+§ 32a Abs. 3
 § 32b
 § 32c
 § 32d
+§ 34 Abs. 1
 § 34 Abs. 1, lit. abis)
 § 34 Abs. 1, lit. ater)
 § 34 Abs. 1, lit. c)
 § 34 Abs. 1, lit. cbis)
+
+16
+
+Beschluss
+07.04.2021
+07.04.2021
+07.11.2018
+07.04.2021
+07.04.2021
+07.04.2021
+26.03.2014
+27.06.2018
+26.03.2014
+27.06.2018
+26.03.2014
+26.03.2014
+26.03.2014
+27.06.2018
+20.03.2019
+07.04.2021
+07.04.2021
+07.04.2021
+14.09.2016
+07.04.2021
+26.10.2016
+26.10.2016
+07.04.2021
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+07.04.2021
+26.10.2016
+07.04.2021
+26.10.2016
+26.10.2016
+07.04.2021
+26.10.2016
+07.04.2021
+26.10.2016
+07.04.2021
+26.10.2016
+07.04.2021
+26.10.2016
+07.04.2021
+07.04.2021
+07.04.2021
+26.03.2014
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+26.10.2016
+07.04.2021
+07.04.2021
+26.10.2016
+02.07.2014
+02.07.2014
+02.07.2014
+07.04.2021
+02.07.2014
+02.07.2014
+02.07.2014
+07.04.2021
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.08.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2014
+01.08.2020
+01.08.2014
+01.08.2020
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2020
+01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2017
+01.01.2022
+01.01.2017
+01.01.2017
+01.01.2022
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2022
+01.01.2017
+01.01.2022
+01.01.2017
+01.01.2017
+01.01.2022
+01.01.2017
+01.01.2022
+01.01.2017
+01.01.2022
+01.01.2017
+01.01.2022
+01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2017
+01.01.2022
+01.01.2022
+01.01.2017
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2022
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2022
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+2021/12-18
+2021/12-18
+2018/7-18
+2021/12-18
+2021/12-18
+2021/12-18
+2014/3-13
+2020/5-01
+2014/3-13
+2020/5-01
+2014/3-13
+2014/3-13
+2014/3-13
+2020/5-01
+2019/6-01
+2021/12-18
+2021/12-18
+2021/12-18
+2017/5-09
+2021/12-18
+2016/7-30
+2016/7-30
+2021/12-18
+2016/7-30
+2016/7-30
+2016/7-30
+2016/7-30
+2021/12-18
+2016/7-30
+2021/12-18
+2016/7-30
+2016/7-30
+2021/12-18
+2016/7-30
+2021/12-18
+2016/7-30
+2021/12-18
+2016/7-30
+2021/12-18
+2016/7-30
+2021/12-18
+2021/12-18
+2021/12-18
+2014/3-13
+2018/7-17
+2018/7-17
+2018/7-17
+2018/7-17
+2016/7-30
+2021/12-18
+2021/12-18
+2016/7-30
+2015/3-03
+2015/3-03
+2015/3-03
+2021/12-18
+2015/3-03
+2015/3-03
+2015/3-03
+2021/12-18
+2018/7-18
+2018/7-18
+2018/7-18
+2018/7-18
+
+421.313
+Element
 § 34 Abs. 1, lit. d)
 § 34 Abs. 1, lit. e)
 § 34 Abs. 1, lit. f)
 § 34 Abs. 2
 § 34 Abs. 3
 § 34 Abs. 3
+§ 34 Abs. 3
+§ 34 Abs. 4
 § 34 Abs. 4
 § 34 Abs. 4
 Titel 4.
@@ -1078,263 +1411,6 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 3
-
-16
-
-Beschluss
-07.11.2018
-26.03.2014
-27.06.2018
-26.03.2014
-27.06.2018
-26.03.2014
-26.03.2014
-26.03.2014
-27.06.2018
-20.03.2019
-14.09.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.10.2016
-26.03.2014
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-26.10.2016
-26.10.2016
-02.07.2014
-02.07.2014
-02.07.2014
-02.07.2014
-02.07.2014
-02.07.2014
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-07.11.2018
-26.10.2016
-07.11.2018
-26.10.2016
-07.11.2018
-03.05.2017
-03.05.2017
-26.03.2014
-26.03.2014
-07.11.2018
-07.11.2018
-27.06.2018
-26.03.2014
-25.06.2014
-08.06.2016
-27.06.2018
-26.03.2014
-
-Inkrafttreten
-01.08.2019
-01.08.2014
-01.08.2020
-01.08.2014
-01.08.2020
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2020
-01.01.2020
-01.08.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.08.2014
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2017
-01.01.2017
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.01.2017
-01.08.2019
-01.01.2017
-01.08.2019
-01.01.2018
-01.01.2018
-01.08.2014
-01.08.2014
-01.08.2019
-01.08.2019
-01.08.2020
-01.08.2014
-01.09.2014
-01.08.2016
-01.08.2020
-01.08.2014
-
-Änderung
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-eingefügt
-
-AGS Fundstelle
-2018/7-18
-2014/3-13
-2020/5-01
-2014/3-13
-2020/5-01
-2014/3-13
-2014/3-13
-2014/3-13
-2020/5-01
-2019/6-01
-2017/5-09
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2016/7-30
-2014/3-13
-2018/7-17
-2018/7-17
-2018/7-17
-2018/7-17
-2016/7-30
-2016/7-30
-2015/3-03
-2015/3-03
-2015/3-03
-2015/3-03
-2015/3-03
-2015/3-03
-2018/7-18
-2018/7-18
-2018/7-18
-2018/7-18
-2018/7-18
-2018/7-18
-2018/7-18
-2018/7-18
-2016/7-30
-2018/7-18
-2016/7-30
-2018/7-18
-2017/8-03
-2017/8-03
-2014/3-13
-2014/3-13
-2018/7-18
-2018/7-18
-2020/5-01
-2014/3-13
-2014/4-09
-2016/3-25
-2020/5-01
-2014/3-13
-
-421.313
-Element
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1352,8 +1428,31 @@ Anhang 5
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 5
 
 Beschluss
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+26.10.2016
+07.11.2018
+07.04.2021
+26.10.2016
+07.11.2018
+07.04.2021
+03.05.2017
+03.05.2017
+26.03.2014
+26.03.2014
+07.11.2018
+07.11.2018
+27.06.2018
+26.03.2014
+25.06.2014
+08.06.2016
+27.06.2018
+26.03.2014
 21.01.2015
 09.12.2015
 08.06.2016
@@ -1371,8 +1470,31 @@ Beschluss
 11.12.2019
 18.03.2020
 16.12.2020
+07.04.2021
 
 Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.01.2017
+01.08.2019
+01.01.2022
+01.01.2017
+01.08.2019
+01.01.2022
+01.01.2018
+01.01.2018
+01.08.2014
+01.08.2014
+01.08.2019
+01.08.2019
+01.08.2020
+01.08.2014
+01.09.2014
+01.08.2016
+01.08.2020
+01.08.2014
 01.08.2015
 01.08.2016
 01.08.2016
@@ -1390,8 +1512,31 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2021
+01.01.2022
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1409,8 +1554,31 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2018/7-18
+2018/7-18
+2018/7-18
+2018/7-18
+2016/7-30
+2018/7-18
+2021/12-18
+2016/7-30
+2018/7-18
+2021/12-18
+2017/8-03
+2017/8-03
+2014/3-13
+2014/3-13
+2018/7-18
+2018/7-18
+2020/5-01
+2014/3-13
+2014/4-09
+2016/3-25
+2020/5-01
+2014/3-13
 2015/2-03
 2016/3-10
 2016/3-25
@@ -1428,6 +1596,7 @@ AGS Fundstelle
 2020/5-04
 2020/9-05
 2021/04-05
+2021/12-18
 
 17
 
@@ -65167,7 +65336,7 @@ PB
 Powered by TCPDF (www.tcpdf.org)
 
 421.313
-Anhang 5 1 (Stand 1. August 2021)
+Anhang 5 1 (Stand 1. Januar 2022)
 
 Lehrmittel Volksschule
 Verzeichnis über die obligatorischen und alternativ-obligatorischen
@@ -65253,8 +65422,11 @@ Anhang 5 zur Verordnung über die Volksschule vom 27. Juni 2012 (SAR 421.313)
 421.313
 Double Decker 2
 Double Decker 3
+Top Deck 2
+bis Ende Schuljahr
+2021/22
 Double Decker 4
-
+ab Schuljahr 2022/23
 Französisch
 Dis donc! 5
 Dis donc! 6
@@ -65280,112 +65452,119 @@ Primarstufe
 Mathwelt 1
 Mathwelt 2
 
-Nicole Taylor,
-Michael Watts
-Nicole Taylor,
-Michael Watts
-Nicole Taylor,
-Michael Watts
-
-Macmillan
-Education
-Macmillan
-Education
-Macmillan
-Education
-
-o
-
-Autorenteam
-Autorenteam
-
-LMV Zürich
-LMV Zürich
-
-o
-o
-
-Autorenteam
-Autorenteam
-Autorenteam
-Autorenteam
-Autorenteam
-Autorenteam
-Autorenteam
-
-Klett und Balmer
-Klett und Balmer
-Klett und Balmer
-Klett und Balmer
-Klett und Balmer
-Klett und Balmer
-LMV Zürich
-
-a
-a
-a
-a
-a
-a
-a
-
-Autorenteam
-
-LMV Zürich
-
-a
-
-Autorenteam
-
-LMV Zürich
-
-a
-
-Autorenteam
-
-LMV Zürich
-
-a
-
-Autorenteam
-
-LMV Zürich
-
-a
-
-Autorenteam
-
-LMV Zürich
-
-a
-
-Autorenteam
-Autorenteam
-
-Schulverlag Plus
-Schulverlag Plus
-
-a
-a
-
-Schulverlag plus
-
-o
-
-Natur, Mensch, Gesellschaft
-Schülerkarte des Kantons
-Aargau, gefalzt
-
 2
+
+Nicole Taylor,
+Michael Watts
+Nicole Taylor,
+Michael Watts
+Maria José, Pepita
+Subirà
+
+Macmillan
+Education
+Macmillan
+Education
+Macmillan
+Education
+
+o
+
+Nicole Taylor,
+Michael Watts
+
+Macmillan
+Education
+
+o
+
+Autorenteam
+Autorenteam
+
+LMV Zürich
+LMV Zürich
+
+o
+o
+
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+Autorenteam
+
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+Klett und Balmer
+LMV Zürich
+
+a
+a
+a
+a
+a
+a
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+a
+
+Autorenteam
+Autorenteam
+
+Schulverlag Plus
+Schulverlag Plus
+
+a
+a
 
 o
 o
 
 421.313
+Natur, Mensch, Gesellschaft
+Schülerkarte des Kantons
+Aargau, gefalzt
 Leben im Aargau
-
+Beat Guthauser,
+Andrea John, Felix
+Boller
 Die Gemeindewappen
+Max Schibli,
 des Kantons Aargau
+Wilfried Hochuli
 Schülerkarte der Schweiz
 Schulkarte Schweiz
 
@@ -65408,15 +65587,10 @@ bis Ende Schuljahr
 Envol 8
 bis Ende Schuljahr
 2023/24
-Dis donc! 7
-bis Ende Schuljahr
-2021/22
 
-Beat Guthauser,
-Andrea John, Felix
-Boller
-Max Schibli,
-Wilfried Hochuli
+Schulverlag plus
+
+o
 
 Schulverlag plus
 
@@ -65476,26 +65650,26 @@ LMV Zürich / ilz
 a
 
 Autorenteam
-
-LMV Zürich
-
-Autorenteam
 Thomas Lindauer,
 Werner Senn (Hrsg.)
 Thomas Lindauer,
 Werner Senn (Hrsg.)
 Thomas Lindauer,
 Werner Senn (Hrsg.)
-
-a
 
 a
 
 3
 
 421.313
+Dis donc! 7
+bis Ende Schuljahr
+2021/22
 ab Anfang Schuljahr
 2022/23
+
+Autorenteam
+
 Dis donc! 8
 bis Ende Schuljahr
 2022/23
@@ -65506,11 +65680,18 @@ bis Ende Schuljahr
 2023/24
 ab Anfang Schuljahr
 2024/25
+
+Autorenteam
+
 Italienisch
 Buongiorno!
 Espresso 1
 
-Autorenteam
+4
+
+LMV Zürich
+a
+o
 
 LMV Zürich
 a
@@ -65576,33 +65757,15 @@ LMV Zürich / ilz
 
 a
 
-Autorenteam
-
-Schulverlag plus /
-LMV Zürich / ilz
-Klett und Balmer
-
+a
+a
 a
 
+421.313
 Sekundarschule
 Deutsch
 Sprachwelt Deutsch
 Die Sprachstarken 7
-
-4
-
-o
-
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-
-a
-a
-a
-
-a
-
-421.313
 Die Sprachstarken 8
 Die Sprachstarken 9
 
@@ -65628,6 +65791,74 @@ bis Ende Schuljahr
 2022/23
 ab Anfang Schuljahr
 2023/24
+
+Autorenteam
+
+Schulverlag plus /
+LMV Zürich / ilz
+Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+Judy GartonSprenger, Philip
+Prowse
+Judy GartonSprenger, Philip
+Prowse
+
+Macmillan
+Education
+
+o
+
+Macmillan
+Education
+
+o
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+
+LMV Zürich
+
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+Thomas Lindauer,
+Werner Senn (Hrsg.)
+
+a
+
+a
+o
+Autorenteam
+
+LMV Zürich
+a
+o
+
+5
+
+421.313
 Dis donc! 9
 bis Ende Schuljahr
 2023/24
@@ -65636,60 +65867,6 @@ ab Anfang Schuljahr
 Italienisch
 Buongiorno!
 Espresso 1
-
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-Thomas Lindauer,
-Werner Senn (Hrsg.)
-
-Klett und Balmer
-
-a
-
-Klett und Balmer
-
-a
-
-Judy GartonSprenger, Philip
-Prowse
-Judy GartonSprenger, Philip
-Prowse
-
-Macmillan
-Education
-
-o
-
-Macmillan
-Education
-
-o
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-LMV Zürich
-a
-o
-
-Autorenteam
-
-LMV Zürich
-a
-o
-
-Autorenteam
 
 LMV Zürich
 a
@@ -65705,14 +65882,12 @@ Max Hueber
 a
 a
 
-5
-
-421.313
-
 Mathematik
 Mathbu.ch 7
 
 Autorenteam
+
+a
 
 Mathbu.ch 8
 
@@ -65728,6 +65903,48 @@ Mathematik
 Sekundarstufe I Band 2
 Mathematik
 Sekundarstufe I Band 3
+
+Autorenteam
+
+Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+LMV Zürich / ilz
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Autorenteam
+
+Schulverlag plus /
+LMV Zürich / ilz
+Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+Klett und Balmer
+
+a
+
+LMV Zürich / ilz
+
+a
 
 Bezirksschule
 Deutsch
@@ -65736,77 +65953,10 @@ Die Sprachstarken 7
 Die Sprachstarken 8
 Die Sprachstarken 9
 Welt der Wörter 1
-Welt der Wörter 2
-Welt der Wörter 3
-
-Englisch
-New Inspiration 2
-
-New Inspiration 3
 
 6
 
-a
-
 Autorenteam
-
-Schulverlag plus /
-Klett und Balmer
-Schulverlag plus /
-Klett und Balmer
-Schulverlag plus /
-Klett und Balmer
-LMV Zürich / ilz
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-LMV Zürich / ilz
-
-a
-
-Autorenteam
-
-Schulverlag plus /
-LMV Zürich / ilz
-Klett und Balmer
-
-a
-
-Klett und Balmer
-
-a
-
-Klett und Balmer
-
-a
-
-LMV Zürich / ilz
-
-a
-
-LMV Zürich / ilz
-
-a
-
-LMV Zürich / ilz
-
-a
-
-Macmillan
-Education
-
-o
-
-Macmillan
-Education
-
-o
 
 Thomas Lindauer,
 Werner Senn (Hrsg.)
@@ -65816,15 +65966,6 @@ Thomas Lindauer,
 Werner Senn (Hrsg.)
 Walter Flückiger,
 Max Huwyler
-Walter Flückiger,
-Max Huwyler
-Walter Flückiger,
-Max Huwyler
-
-Judy GartonSprenger, Philip
-Prowse
-Judy GartonSprenger, Philip
-Prowse
 
 a
 a
@@ -65833,6 +65974,13 @@ a
 a
 
 421.313
+Welt der Wörter 2
+Welt der Wörter 3
+
+Englisch
+New Inspiration 2
+
+New Inspiration 3
 
 Französisch
 Envol 7
@@ -65859,6 +66007,34 @@ ab Anfang Schuljahr
 Italienisch
 Buongiorno!
 Espresso 1
+
+Walter Flückiger,
+Max Huwyler
+Walter Flückiger,
+Max Huwyler
+
+LMV Zürich / ilz
+
+a
+
+LMV Zürich / ilz
+
+a
+
+Judy GartonSprenger, Philip
+Prowse
+Judy GartonSprenger, Philip
+Prowse
+
+Macmillan
+Education
+
+o
+
+Macmillan
+Education
+
+o
 
 Autorenteam
 
@@ -65899,6 +66075,15 @@ Max Hueber
 
 a
 a
+
+7
+
+421.313
+
+Latein
+prima.nova
+
+8
 
 Hrsg. Clement Utz,
 Andrea Kammerer
@@ -65921,31 +66106,11 @@ Mathbu.ch 8
 
 Autorenteam
 
-Schulverlag plus /
-Klett und Balmer
-
 a
-
-Latein
-prima.nova
-
-7
-
-421.313
-
-8
 
 Mathbu.ch 9
 
 Autorenteam
-
-a
-
-Autorenteam
-
-Schulverlag plus /
-Klett und Balmer
-LMV Zürich / ilz
 
 Mathematik
 Sekundarstufe I Band 1
@@ -65956,6 +66121,14 @@ Sekundarstufe I Band 3
 
 Autorenteam
 
+Schulverlag plus /
+Klett und Balmer
+Schulverlag plus /
+Klett und Balmer
+LMV Zürich / ilz
+
+Autorenteam
+
 LMV Zürich / ilz
 
 a
@@ -65966,4 +66139,5 @@ LMV Zürich / ilz
 
 a
 
+a
 a
