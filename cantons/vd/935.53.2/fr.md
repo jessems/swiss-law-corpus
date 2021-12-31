@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "935.53.2"
 title: "RÈGLEMENT sur la répartition du bénéfice net résiduel des loteries et paris sportifs de grande envergure"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/211274/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/219212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24232"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 31.12.2021
+Entrée en vigueur dès le 01.01.2022 (Actuelle)
+Document généré le : 17.06.2022
 
 RÈGLEMENT
 935.53.2
@@ -491,13 +491,14 @@ résiduel des loteries et paris sportifs de grande envergure attribuée au Canto
 
 Art. 29
 
-Gestion du Fonds
+Gestion du Fonds 1
 
 1 Dans les comptes de l'Etat, le Fonds est géré séparément et possède sa propre fortune qui figure au
 
 bilan. L'article 17, alinéa 5 de la loi[F] est réservé.
 
 2 La gestion du Fonds est assurée par le département en charge de la Police cantonale du commerce.
+3 Les frais de gestion du Fonds sont financés par un prélèvement sur le Fonds.
 
 [F]
 
@@ -514,7 +515,7 @@ Acteurs
 
 Art. 30
 
-Bénéficiaires du Fonds
+Bénéficiaires du Fonds 1
 
 1 Peuvent bénéficier d'une contribution du Fonds, toute personne morale dont le projet remplit les
 
@@ -524,41 +525,42 @@ part, de même que les fonds culturels institués par la loi sur la vie culturel
 2 A titre exceptionnel, des contributions peuvent également être versées à des personnes physiques,
 
 notamment dans le domaine sportif, y compris le sport-handicap. De même, des contributions peuvent
-exceptionnellement être attribuées à des sociétés ou organisations à but lucratif pour des projets
-spécifiques qui ne poursuivent pas de but lucratif. L'octroi de la contribution peut être assorti de
-charges et de conditions.
+exceptionnellement être attribuées à des sociétés ou organisations à but lucratif ou à des entités
+étatiques dotées d'une indépendance organisationnelle pour des projets spécifiques qui ne poursuivent
+pas de but lucratif. L'octroi de la contribution peut être assorti de charges et de conditions.
 [E] Convention du 25.11.2019 romande sur les jeux d’argent (BLV 935.98)
 [L] Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
 
 Art. 31
 
-Services métier
+Services métier 1
 
 1 Les services de l'administration cantonale vaudoise (ci-après : services métier) sélectionnent, dans
 
 leur domaine de compétence respectif les projets éligibles pour une contribution du Fonds.
-2 Chaque service métier a notamment pour missions :
+2 ...
 
-a.
+1
 
-de transmettre deux fois par année au Secrétariat du Fonds la liste des projets éligibles,
-accompagnée d'un argumentaire à l'attention du Conseil d'Etat ;
+Modifié par le règlement du 08.06.2022 entré en vigueur le 01.01.2022
 
 8
 
+a.
+
+...
+
 b.
 
-d'établir la proposition au Conseil d'Etat pour chaque projet retenu par le Conseil d'Etat en vue de
-l'attribution d'une contribution du Fonds ;
+...
 
 c.
 
-d'assurer le contrôle de l'utilisation des contributions, conformément aux dispositions de l'article 39
-du présent règlement et aux conditions fixées par le Conseil d'Etat dans sa décision d'octroi.
+...
 
 Art. 32
 
-Secrétariat du Fonds
+Secrétariat du Fonds 1
 
 1 Le Département en charge de la Police cantonale du commerce désigne le Secrétariat du Fonds.
 2 Le Secrétariat a notamment pour missions de :
@@ -570,13 +572,12 @@ services métier ;
 
 b.
 
-soumettre deux fois par année au Conseil d'Etat la liste consolidée des différents projets
-susceptibles d'obtenir une contribution ;
+soumettre au Conseil d'Etat la liste consolidée des différents projets susceptibles d'obtenir une
+contribution ;
 
 c.
 
-assurer le versement de la contribution au projet ou au fonds concerné une fois la décision d'octroi
-du Conseil d'Etat rendue ;
+...
 
 d.
 
@@ -618,8 +619,12 @@ l'utilisation de la contribution accordée.
 
 a.
 
+1
+
 servir à garantir ou à couvrir un déficit ni à assurer la charge de fonctionnement ordinaire du
 requérant ;
+
+Modifié par le règlement du 08.06.2022 entré en vigueur le 01.01.2022
 
 9
 
@@ -657,67 +662,84 @@ organisme privé ou public.
 
 projets qu'ils ont soutenus.
 
+Art. 35a
+
+Restrictions aux contributions 1
+
+1 Les contributions ne revêtent généralement pas un caractère pérenne, mais peuvent cependant,
+
+lorsque les circonstances du projet le justifient, être attribuées pour une durée de trois ans au
+maximum.
+
+2 A titre exceptionnel et en présence de motifs particuliers, des contributions peuvent être accordées à
+
+des projets pour une durée allant jusqu'à cinq ans.
+
+3 Suite à l'octroi de contributions sur plusieurs années à un même projet , un délai de carence, d'une
+
+durée équivalente à celle des contributions, devra être respecté.
+
+4 Les contributions du Fonds ne peuvent en principe pas être utilisées pour compenser le
+
+désengagement de l'Etat d'une subvention qu'il a accordée de manière régulière jusqu'alors. Dans un tel
+cas, une contribution exceptionnelle du Fonds pourra toutefois être octroyée pour une période
+transitoire n'excédant pas 2 ans.
+
 Sous-Section III
 Art. 36
 
 Procédure
 
-Procédure
+Procédure 1
 
-1 Les différents services métier adressent deux fois par an au Secrétariat du Fonds une liste des projets
+1 Le Conseil d'Etat précise la procédure applicable aux demandes de contribution du Fonds dans une
 
-susceptibles d'obtenir une contribution, accompagnée d'un descriptif sommaire de chaque projet.
-2 Le Secrétariat du Fonds examine si chaque projet est éligible à l'octroi d'une contribution.
+directive.
+2 ...
+3 ...
 
-3 Il transmet deux fois par an au Conseil d'Etat la liste consolidée de tous les projets sélectionnés par
+1
 
-les services métier.
-
-4 Le Conseil d'Etat établit la liste des projets retenus, qu'il communique ensuite au Secrétariat du Fonds
-
-et aux services métier.
-
-5 Chaque service métier :
-
-a.
-
-invite alors chaque bénéficiaire retenu à lui soumettre un dossier complet de demande de
-contribution ;
-
-b.
-
-établit à l'attention du Conseil d'Etat la proposition formelle d'attribution d'une contribution du Fonds.
-
-6 Le Conseil d'Etat statue alors sur les demandes en accordant ou en refusant la contribution du Fonds.
-
-Il en informe directement chaque service métier.
-
-Art. 37
-
-Contenu de la demande de contribution au Fonds
-
-1 La demande comprend :
+Modifié par le règlement du 08.06.2022 entré en vigueur le 01.01.2022
 
 10
 
+4 ...
+5 ...
+
 a.
 
-une description précise du projet détaillant notamment les objectifs poursuivis et les impacts
-attendus ;
+...
 
 b.
 
-un budget détaillé et un plan de financement ;
+...
+
+6 ...
+
+Art. 37
+
+... 1
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
 
 c.
 
-les derniers comptes et bilans révisés de l'organisation demanderesse ;
+...
 
 d.
 
-cas échéant les statuts de la personne morale soumettant la demande de contribution.
+...
 
-2 Le Secrétariat du Fonds peut demander des informations et des documents complémentaires.
+2 ...
 
 Art. 38
 
@@ -760,6 +782,8 @@ destination du Conseil d'Etat.
 
 2 En particulier, il assure pour chaque projet le contrôle :
 
+1
+
 a.
 
 de l'affectation des contributions au projet ;
@@ -767,6 +791,10 @@ de l'affectation des contributions au projet ;
 b.
 
 du début et de la fin du projet ;
+
+Modifié par le règlement du 08.06.2022 entré en vigueur le 01.01.2022
+
+11
 
 c.
 
@@ -785,8 +813,6 @@ Dispositions transitoires
 1 Les membres des Commissions de répartition et leur président en fonction poursuivent leurs mandats
 
 en cours jusqu'à l'échéance prévue en application de l'ancien cadre légal.
-
-11
 
 2 La première nomination des membres des Commissions qui adviendra en application du présent
 
