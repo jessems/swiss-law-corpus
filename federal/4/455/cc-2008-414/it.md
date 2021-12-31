@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20170501/it/xml/fedlex-data-admin-ch-eli-cc-2008-414-20170501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-414-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione degli animali
 
 (LPAn)
 
-del 16 dicembre 2005 (Stato 1° maggio 2017)
+del 16 dicembre 2005 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -338,7 +338,7 @@ L’autorità competente può vietare, a tempo determinato o indeterminato, la d
 
 ###### Art. 27[^35] Infrazioni in materia di circolazione di animali e prodotti animali
 
-<sup>1</sup> ... [^36]
+<sup>1</sup> ...[^36]
 
 <sup>2</sup> È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente, viola le condizioni, le restrizioni o i divieti in materia di circolazione di animali e di prodotti animali di cui all’articolo 14. Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per negligenza, la pena è della multa.
 
@@ -374,11 +374,11 @@ L’articolo 6 della legge federale del 22 marzo 1974[^42] sul diritto penale am
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^44] sulle dogane o alla legge del 12 giugno 2009[^45] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
+<sup>2</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^44] sulle dogane o alla legge del 12 giugno 2009[^45] sull’IVA, le infrazioni sono perseguite e giudicate dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC).[^46]
 
-<sup>3</sup> Se in caso di importazione, transito ed esportazione di animali e di prodotti animali al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
+<sup>3</sup> Se in caso di importazione, transito ed esportazione di animali e di prodotti animali al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’UDSC.[^47]
 
-<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1, 2 o 3 e un’infrazione alla legge federale del 16 marzo 2012[^46] sulla circolazione delle specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^47] sulle derrate alimentari, alla legge del 1° luglio 1966[^48] sulle epizoozie, alla legge del 20 giugno 1986[^49] sulla caccia o alla legge federale del 21 giugno 1991[^50] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la pena può essere adeguatamente aumentata.[^51]
+<sup>4</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1, 2 o 3 e un’infrazione alla legge federale del 16 marzo 2012[^48] sulla circolazione delle specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^49] sulle derrate alimentari, alla legge del 1° luglio 1966[^50] sulle epizoozie, alla legge del 20 giugno 1986[^51] sulla caccia o alla legge federale del 21 giugno 1991[^52] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la pena può essere adeguatamente aumentata.[^53]
 
 # Capitolo 6: Disposizioni finali
 
@@ -386,23 +386,23 @@ L’articolo 6 della legge federale del 22 marzo 1974[^42] sul diritto penale am
 
 ###### Art. 32 Esecuzione da parte di Confederazione e Cantoni
 
-<sup>1</sup> Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’USAV a emanare prescrizioni esecutive di natura tecnica.[^52]
+<sup>1</sup> Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’USAV a emanare prescrizioni esecutive di natura tecnica.[^54]
 
 <sup>2</sup> L’esecuzione spetta ai Cantoni, se la presente legge non prevede altrimenti. I Cantoni possono prevedere un’esecuzione a livello regionale.
 
-<sup>2bis</sup> Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.[^53]
+<sup>2bis</sup> Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.[^55]
 
 <sup>3</sup> Il Consiglio federale determina in qual misura i centri di detenzione di animali devono essere controllati e secondo quali modalità dev’essere sorvegliato lo svolgimento degli esperimenti sugli animali. Il controllo delle aziende di detenzione degli animali e i relativi rilevamenti di dati devono essere coordinati con i controlli richiesti dalla legislazione sull’agricoltura, sulle epizoozie e sulle derrate alimentari.
 
-<sup>4</sup> Il Consiglio federale disciplina la formazione e la formazione continua delle persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.[^54]
+<sup>4</sup> Il Consiglio federale disciplina la formazione e la formazione continua delle persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.[^56]
 
-<sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.[^55]
+<sup>5</sup> L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.[^57]
 
-###### Art. 32a[^56] Cooperazione internazionale
+###### Art. 32a[^58] Cooperazione internazionale
 
 Il Consiglio federale può concludere trattati internazionali sulla formazione, lo svolgimento di controlli e lo scambio di informazioni nell’ambito della protezione degli animali.
 
-###### Art. 32b[^57] Opposizione
+###### Art. 32b[^59] Opposizione
 
 <sup>1</sup> Le decisioni dell’USAV possono essere impugnate con opposizione.
 
@@ -422,11 +422,11 @@ Ogni Cantone istituisce un servizio specializzato sotto la responsabilità del v
 
 ###### Art. 35 Commissione federale per gli esperimenti sugli animali
 
-<sup>1</sup> Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali composta di specialisti. La commissione presta consulenza all’USAV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.[^58]
+<sup>1</sup> Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali composta di specialisti. La commissione presta consulenza all’USAV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.[^60]
 
 <sup>2</sup> La Commissione federale per gli esperimenti sugli animali collabora con la Commissione federale d’etica per la biotecnologia nel settore non umano.
 
-###### Art. 35a[^59] Commissioni d’esame
+###### Art. 35a[^61] Commissioni d’esame
 
 <sup>1</sup> Il Consiglio federale può nominare commissioni d’esame incaricate di far sostenere gli esami alle persone che esercitano funzioni nell’ambito dell’esecuzione della presente legge.
 
@@ -436,7 +436,7 @@ Ogni Cantone istituisce un servizio specializzato sotto la responsabilità del v
 
 ###### Art. 36 Statistica degli esperimenti sugli animali
 
-L’USAV pubblica annualmente una statistica su tutti gli esperimenti sugli animali eseguiti in Svizzera.[^60] Informa il pubblico in merito alle questioni concernenti gli esperimenti sugli animali e alle modificazioni genetiche sugli animali.
+L’USAV pubblica annualmente una statistica su tutti gli esperimenti sugli animali eseguiti in Svizzera.[^62] Informa il pubblico in merito alle questioni concernenti gli esperimenti sugli animali e alle modificazioni genetiche sugli animali.
 
 ###### Art. 37 Convenzioni sugli obiettivi
 
@@ -456,7 +456,7 @@ Le autorità incaricate dell’esecuzione della presente legge hanno accesso ai 
 
 ###### Art. 40 Alta vigilanza della Confederazione
 
-L’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte dei Cantoni è esercitata dal Dipartimento federale dell’interno[^61].
+L’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte dei Cantoni è esercitata dal Dipartimento federale dell’interno[^63].
 
 ###### Art. 41 Emolumenti
 
@@ -482,7 +482,7 @@ I Cantoni sono autorizzati a riscuotere emolumenti per:
 
 ###### Art. 43 Diritto previgente: abrogazione
 
-La legge del 9 marzo 1978[^62] sulla protezione degli animali è abrogata.
+La legge del 9 marzo 1978[^64] sulla protezione degli animali è abrogata.
 
 ###### Art. 44 Disposizione transitoria dell’articolo 16
 
@@ -490,13 +490,13 @@ A partire dal 1° gennaio 2009 la castrazione chirurgica di porcellini è vietat
 
 ###### Art. 45 Disposizione transitoria concernente la protezione giuridica
 
-Fino all’entrata in vigore della legge del 17 giugno 2005[^63] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’USAV.
+Fino all’entrata in vigore della legge del 17 giugno 2005[^65] sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle disposizioni generali della procedura federale: la Commissione di ricorso DFE giudica i ricorsi contro le decisioni dell’USAV.
 
-###### Art. 45a[^64] Disposizione di coordinamento
+###### Art. 45a[^66] Disposizione di coordinamento
 
-Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo 2012[^65] sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31 e 32 capoverso 5 LPAn saranno modificati come segue:
+Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo 2012[^67] sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31 e 32 capoverso 5 LPAn saranno modificati come segue:
 
-...[^66]
+...[^68]
 
 ## Sezione 3: Referendum ed entrata in vigore
 
@@ -504,11 +504,11 @@ Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 m
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Questa verrà pubblica nel Foglio federale qualora l’iniziativa popolare «Per una protezione degli animali al passo con i tempi (Sì alla protezione degli animali!)» sarà stata ritirata, oppure respinta in votazione popolare[^67].
+<sup>2</sup> Questa verrà pubblica nel Foglio federale qualora l’iniziativa popolare «Per una protezione degli animali al passo con i tempi (Sì alla protezione degli animali!)» sarà stata ritirata, oppure respinta in votazione popolare[^69].
 
 <sup>3</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 2008[^68]
+Data dell’entrata in vigore: 1° settembre 2008[^70]
 
 [^1]: RS 101
 [^2]: FF 2003 580
@@ -555,26 +555,28 @@ Data dell’entrata in vigore: 1° settembre 2008[^68]
 [^43]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
 [^44]: RS 631.0
 [^45]: RS 641.20
-[^46]: RS 453
-[^47]: RS 817.0
-[^48]: RS 916.40
-[^49]: RS 922.0
-[^50]: RS 923.0
-[^51]: Nuovo testo giusta il n. II 2 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^52]: Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^53]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^54]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^55]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
-[^56]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^57]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^58]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^46]: Nuovo testo giusta il n. I 11 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^47]: Nuovo testo giusta il n. I 11 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^48]: RS 453
+[^49]: RS 817.0
+[^50]: RS 916.40
+[^51]: RS 922.0
+[^52]: RS 923.0
+[^53]: Nuovo testo giusta il n. II 2 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^54]: Nuovo testo del per. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^55]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^56]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^57]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
+[^58]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
 [^59]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
 [^60]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^61]: Nuova espr. giusta il n. I 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
-[^62]: [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006 2197 all. n. 45]
-[^63]: RS 173.32. La L è entrata in vigore il 1° gen. 2007.
-[^64]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
-[^65]: FF 2012 3081
-[^66]: Le mod. possono essere consultate alla RU 2012 6279.
-[^67]: L’iniziativa popolare è stata ritirata (FF 2006 341).
-[^68]: DCF del 23 apr. 2008
+[^61]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^62]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^63]: Nuova espr. giusta il n. I 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^64]: [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006 2197 all. n. 45]
+[^65]: RS 173.32. La L è entrata in vigore il 1° gen. 2007.
+[^66]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279; FF 2011 6287).
+[^67]: FF 2012 3081
+[^68]: Le mod. possono essere consultate alla RU 2012 6279.
+[^69]: L’iniziativa popolare è stata ritirata (FF 2006 341).
+[^70]: DCF del 23 apr. 2008.
