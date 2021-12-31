@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.300"
 title: "Reglement über die Ergänzungsleistungen zur AHV/IV"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.300/versions/2893/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.300/versions/2894/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur les prestations complémentaires à l'AVS/AI
 
 (RPC)
 
-du 09.12.1998 (état 01.01.2021)
+du 09.12.1998 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -77,7 +77,7 @@ arrête:
 
 ###### Art. 9 \* Bénéficiaires de rentes dans les homes et les hôpitaux
 
-<sup>1</sup> La quote-part de fortune prise en considération comme revenu pour les personnes vivant dans les homes et les hôpitaux est de 1/10. Elle est de 1/5 pour les personnes en âge AVS et les bénéficiaires de rentes de vieillesse de l'AVS. \*
+<sup>1</sup> La quote-part de fortune prise en considération comme revenu pour les personnes vivant dans les homes et les hôpitaux est de 1/10. \*
 
 # 4 Devoirs et obligations en matière PC
 
@@ -197,6 +197,7 @@ RCV RO/AGS 1998 f 292 | d 320
 | 27.02.2008 | 01.01.2008 | Art. 23 al. 2 | modifié | BO/Abl. 15/2008 |
 | 17.09.2014 | 01.01.2015 | Art. 9 | révisé totalement | BO/Abl. 39/2014 |
 | 28.04.2021 | 01.01.2021 | Art. 12 al. 1 | modifié | RO/AGS 2021-059 |
+| 28.04.2021 | 01.01.2022 | Art. 9 al. 1 | modifié | RO/AGS 2021-060 |
 
 # Tableau des modifications par disposition
 
@@ -215,6 +216,7 @@ RCV RO/AGS 1998 f 292 | d 320
 | Art. 8 al. 2 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
 | Art. 9 | 17.09.2014 | 01.01.2015 | révisé totalement | BO/Abl. 39/2014 |
 | Art. 9 al. 1 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
+| Art. 9 al. 1 | 28.04.2021 | 01.01.2022 | modifié | RO/AGS 2021-060 |
 | Art. 12 al. 1 | 28.04.2021 | 01.01.2021 | modifié | RO/AGS 2021-059 |
 | Art. 15 al. 1 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
 | Art. 17 al. 1 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
