@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2780/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les organisations de soins à domicile et les infirmières et infirmiers indépendants
 
-du 02.12.2020 (état 01.01.2021)
+du 01.12.2021 (état 01.01.2022)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -38,7 +38,7 @@ arrête:
 - a) les coûts facturables pour les prestations de soins au sens de l’article 21 alinéa 2 de l’ordonnance sur la planification et le financement des soins de longue durée, et
 - b) les contributions résiduelles des pouvoirs publics aux coûts des soins pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3 et 4 de l’ordonnance sur la planification et le financement des soins de longue durée.
 
-###### Art. 2 Coûts facturables 2021
+###### Art. 2 Coûts facturables 2022
 
 <sup>1</sup> Les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
@@ -46,7 +46,7 @@ arrête:
 - b) 96 francs pour les prestations d’examens et de traitements;
 - c) 74 francs pour les prestations de soins de base.
 
-###### Art. 3 Contributions résiduelles 2021
+###### Art. 3 Contributions résiduelles 2022
 
 <sup>1</sup> Les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par heure, à:
 
@@ -64,16 +64,16 @@ arrête:
 
 <sup>1</sup> Le département en charge de la santé est chargé de l’exécution du présent arrêté.
 
-RCV RO/AGS 2020-123
+RCV RO/AGS 2021-165
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 02.12.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-123 |
+| 01.12.2021 | 01.01.2022 | Acte législatif | première version | RO/AGS 2021-165 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 02.12.2020 | 01.01.2021 | première version | RO/AGS 2020-123 |
+| Acte législatif | 01.12.2021 | 01.01.2022 | première version | RO/AGS 2021-165 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2780/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen
 
-vom 02.12.2020 (Stand 01.01.2021)
+vom 01.12.2021 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,7 +38,7 @@ beschliesst:
 - a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege, und
 - b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
-###### Art. 2 Fakturierbare Kosten 2021
+###### Art. 2 Fakturierbare Kosten 2022
 
 <sup>1</sup> Die fakturierbaren Kosten für die Pflegeleistungen pro Stunde:
 
@@ -46,7 +46,7 @@ beschliesst:
 - b) 96 Franken für die Leistungen der Untersuchung und Behandlung;
 - c) 74 Franken für die Leistungen der Grundpflege.
 
-###### Art. 3 Restbeitrag 2021
+###### Art. 3 Restbeitrag 2022
 
 <sup>1</sup> Die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Stunde:
 
@@ -64,16 +64,16 @@ beschliesst:
 
 <sup>1</sup> Das für die Gesundheit zuständige Departement wird mit der Ausführung dieses Beschlusses beauftragt.
 
-CSW RO/AGS 2020-123
+CSW RO/AGS 2021-165
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 02.12.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-123 |
+| 01.12.2021 | 01.01.2022 | Erlass | Erstfassung | RO/AGS 2021-165 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 02.12.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-123 |
+| Erlass | 01.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-165 |
