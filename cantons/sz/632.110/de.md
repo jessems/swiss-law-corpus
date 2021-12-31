@@ -1,41 +1,39 @@
 ---
 jurisdiction: "SZ"
 number: "632.110"
-title: "Kantonsratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung"
+title: "Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) und über den Austritt aus der bisherigen Vereinbarung"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/84589/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/219130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17141"
 format: "pdf"
 ---
 
 632.110
-Kantonsratsbeschluss über den Beitritt zur Interkantonalen Universitäts1
-vereinbarung
-(Vom 4. Februar 1998)
+Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die
+Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale
+Universitätsvereinbarung, IUV) und über den Austritt aus der bisherigen Vereinbarung 1
+
+(Vom 27. Mai 2020)
 
 Der Kantonsrat des Kantons Schwyz,
-2
-
-gestützt auf die §§ 42 und 40 Buchstabe e der Kantonsverfassung, nach Einsicht in Bericht und Vorlage des Regierungsrates sowie in den Text der Vereinbarung,
-
+gestützt auf § 49 Abs. 1 Bst. c der Kantonsverfassung2, nach Einsicht in Bericht
+und Vorlage des Regierungsrates sowie in den Text der Vereinbarung,
 beschliesst:
-1. Der Kanton Schwyz tritt der Interkantonalen Universitätsvereinbarung bei, wie
-sie an der Konferenz der kantonalen Erziehungsdirektorenkonferenz vom
-20. Februar 1997 - im Einvernehmen mit der kantonalen Finanzdirektorenkonferenz - beschlossen wurde.
-2. Der Regierungsrat wird mit dem Vollzug beauftragt.
-3. Dieser Beschluss wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt. Er wird mit dem Vereinbarungstext im Amtsblatt
-3
-veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-1
+1. Der Kanton Schwyz tritt der Interkantonalen Vereinbarung über die Beiträge
+an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) vom 27. Juni 2019 bei.
+2. Der Kanton Schwyz erklärt rückwirkend per 31. Dezember 2019 den Austritt
+aus der Interkantonalen Universitätsvereinbarung (IUV) vom 20. Februar
+1997. Der Austritt erfolgt mit Wirkung auf den Zeitpunkt des Inkrafttretens
+der Interkantonalen Universitätsvereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (IUV) vom 27. Juni 2019.
+3. Der Regierungsrat wird mit dem Vollzug beauftragt.
+4. Dieser Beschluss untersteht dem Referendum gemäss § 34 und § 35 der Kantonsverfassung. Er wird mit dem Vereinbarungstext im Amtsblatt veröffentlicht
+und nach Inkrafttreten in die Gesetzsammlung aufgenommen.3
 
-Abl 1998 222.
-SRSZ 100.000.
-3
-1. Januar 1999 (Abl 1998 442).
-2
+1 GS 26-12.
+2 SRSZ 100.100.
+3 1. September 2020 (Abl 2020 2147).
 
-SRSZ 1.1.2015
+SRSZ 1.2.2022
 
 1
