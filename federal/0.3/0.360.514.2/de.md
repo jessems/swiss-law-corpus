@@ -4,8 +4,8 @@ sr: "0.360.514.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/151"
 title: "Rahmenvertrag vom 3. Dezember 2008 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Bereich des Visumverfahrens, der Einreise und des Aufenthalts sowie über die polizeiliche Zusammenarbeit im Grenzraum"
 lang: "de"
-version: "2011-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/151/20111219/de/xml/fedlex-data-admin-ch-eli-cc-2009-151-20111219-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/151/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-151-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ab Inkraftsetzung des Schengen-Besitzstands für die Schweiz am 12. Dezember 200
 
 In Kraft getreten am 19. Dezember 2011[^3]
 
-(Stand am 19. Dezember 2011)
+(Stand am 1. Januar 2022)
 
 Die Schweizerische Eidgenossenschaft
 
@@ -142,7 +142,7 @@ Die Einzelheiten im Bereich des Aufenthalts werden in einer Vereinbarung gemäss
 
 ###### Art. 13 Grundsatz
 
-<sup>1.</sup> Liechtenstein überträgt der aufgrund des Zollvertrages auf seinem Staatsgebiet zuständigen Eidgenössischen Zollverwaltung nach Massgabe dieses Abschnitts polizeiliche Aufgaben und Befugnisse an der liechtensteinisch-österreichischen Binnengrenze und im Grenzraum.
+<sup>1.</sup> Liechtenstein überträgt der aufgrund des Zollvertrages auf seinem Staatsgebiet zuständigen Eidgenössischen Zollverwaltung[^11] nach Massgabe dieses Abschnitts polizeiliche Aufgaben und Befugnisse an der liechtensteinisch-österreichischen Binnengrenze und im Grenzraum.
 
 <sup>2.</sup> Als Grenzraum gilt ein Geländestreifen entlang der Zollgrenze. Dieser umfasst im Talgebiet das Territorium der Gemeinden mit einer Grenze zu Österreich (Mauren, Schellenberg und Ruggell) sowie die über das Staatsgebiet Liechtensteins führende Bahnlinie.
 
@@ -150,13 +150,13 @@ Die Einzelheiten im Bereich des Aufenthalts werden in einer Vereinbarung gemäss
 
 ###### Art. 14 Polizeiliche Befugnisse und Massnahmen
 
-<sup>1.</sup> Die Aufgaben und Befugnisse der Eidgenössischen Zollverwaltung beschränken sich auf die unaufschiebbaren polizeilichen Massnahmen bis zur ehestmöglichen Übergabe des Falles an die liechtensteinischen Behörden (Gefahrenabwehr, Fahndungs-, Feststellungs-, Anhaltungs- und Sicherungskompetenzen). In einfachen Fällen kann auch die Ermittlungs- und Enderledigungskompetenz delegiert werden, sofern keine gerichtliche Rapportierung erforderlich ist.
+<sup>1.</sup> Die Aufgaben und Befugnisse der Eidgenössischen Zollverwaltung[^12] beschränken sich auf die unaufschiebbaren polizeilichen Massnahmen bis zur ehestmöglichen Übergabe des Falles an die liechtensteinischen Behörden (Gefahrenabwehr, Fahndungs-, Feststellungs-, Anhaltungs- und Sicherungskompetenzen). In einfachen Fällen kann auch die Ermittlungs- und Enderledigungskompetenz delegiert werden, sofern keine gerichtliche Rapportierung erforderlich ist.
 
 <sup>2.</sup> Absatz 1 gilt auch bei Vorliegen eines Anfangsverdachtes im Rahmen der Zollkontrolle an der liechtensteinisch-österreichischen Binnengrenze.
 
-<sup>3.</sup> Im Berggebiet kann die Eidgenössische Zollverwaltung die notwendigen Abklärungen zur polizeilichen Lagebeurteilung und zur Entwicklung von diesbezüglichen Lagebildern durchführen. Präventive polizeiliche Einsätze, welche sich nicht auf das Gebiet an der Grenze zu Österreich beschränken, erfolgen nach Massgabe des Absatzes 4.
+<sup>3.</sup> Im Berggebiet kann die Eidgenössische Zollverwaltung[^13] die notwendigen Abklärungen zur polizeilichen Lagebeurteilung und zur Entwicklung von diesbezüglichen Lagebildern durchführen. Präventive polizeiliche Einsätze, welche sich nicht auf das Gebiet an der Grenze zu Österreich beschränken, erfolgen nach Massgabe des Absatzes 4.
 
-<sup>4.</sup> Die liechtensteinischen Polizeibehörden und die Eidgenössische Zollverwaltung führen ausserdem gemeinsame Kontrollen innerhalb oder ausserhalb des Grenzraumes durch, welche unter der Einsatzleitung der liechtensteinischen Landespolizei stehen.
+<sup>4.</sup> Die liechtensteinischen Polizeibehörden und die Eidgenössische Zollverwaltung[^14] führen ausserdem gemeinsame Kontrollen innerhalb oder ausserhalb des Grenzraumes durch, welche unter der Einsatzleitung der liechtensteinischen Landespolizei stehen.
 
 <sup>5.</sup> Die Durchführung gemeinsamer Kontrollen erfolgt lagebezogen und nach Massgabe der vorhandenen Ressourcen. Die schweizerischen Interessen werden dabei berücksichtigt.
 
@@ -197,13 +197,13 @@ Die Einzelheiten im Bereich der polizeilichen Zusammenarbeit werden in einer Ver
 
 Mit diesem Rahmenvertrag werden aufgehoben:
 
-- 1. Vereinbarung vom 6. November 1963[^11] zwischen der Schweiz und dem Fürstentum Liechtenstein über die fremdenpolizeiliche Rechtsstellung der beiderseitigen Staatsangehörigen im anderen Vertragsstaat;
-- 2. Vereinbarung vom 6. November 1963[^12] zwischen der Schweiz und dem Fürstentum Liechtenstein über die Handhabung der Fremdenpolizei für Drittausländer im Fürstentum Liechtenstein und über die fremdenpolizeiliche Zusammenarbeit;
-- 3. Vereinbarung vom 2. November 1994[^13] zwischen der Schweiz und dem Fürstentum Liechtenstein betreffend die Ergänzung der Vereinbarung vom 6. November 1963 über die fremdenpolizeiliche Rechtsstellung der beiderseitigen Staatsangehörigen im anderen Vertragsstaat;
-- 4. Vereinbarung vom 2. November 1994[^14] zwischen der Schweiz und dem Fürstentum Liechtenstein betreffend die Ergänzung der Vereinbarung vom 6. November 1963 über die Handhabung der Fremdenpolizei für Drittausländer im Fürstentum Liechtenstein und über die fremdenpolizeiliche Zusammenarbeit;
-- 5. Notenaustausch vom 1./8. Februar 2000[^15] zwischen der Schweiz und dem Fürstentum Liechtenstein betreffend die Gleichbehandlung in den Bereichen Zugang zum Treuhänderberuf und Förderung des Wohnbaus;
-- 6. Notenaustausch vom 30. Mai 2003[^16] zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Umsetzung des Protokolls über den Personenverkehr im Rahmen der Änderung des EFTA-Übereinkommens;
-- 7. Zweiter Notenaustausch vom 21. Dezember 2004[^17] zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Umsetzung des Protokolls über den Personenverkehr im Rahmen der Änderung des EFTA-Übereinkommens.
+- 1. Vereinbarung vom 6. November 1963[^15] zwischen der Schweiz und dem Fürstentum Liechtenstein über die fremdenpolizeiliche Rechtsstellung der beiderseitigen Staatsangehörigen im anderen Vertragsstaat;
+- 2. Vereinbarung vom 6. November 1963[^16] zwischen der Schweiz und dem Fürstentum Liechtenstein über die Handhabung der Fremdenpolizei für Drittausländer im Fürstentum Liechtenstein und über die fremdenpolizeiliche Zusammenarbeit;
+- 3. Vereinbarung vom 2. November 1994[^17] zwischen der Schweiz und dem Fürstentum Liechtenstein betreffend die Ergänzung der Vereinbarung vom 6. November 1963 über die fremdenpolizeiliche Rechtsstellung der beiderseitigen Staatsangehörigen im anderen Vertragsstaat;
+- 4. Vereinbarung vom 2. November 1994[^18] zwischen der Schweiz und dem Fürstentum Liechtenstein betreffend die Ergänzung der Vereinbarung vom 6. November 1963 über die Handhabung der Fremdenpolizei für Drittausländer im Fürstentum Liechtenstein und über die fremdenpolizeiliche Zusammenarbeit;
+- 5. Notenaustausch vom 1./8. Februar 2000[^19] zwischen der Schweiz und dem Fürstentum Liechtenstein betreffend die Gleichbehandlung in den Bereichen Zugang zum Treuhänderberuf und Förderung des Wohnbaus;
+- 6. Notenaustausch vom 30. Mai 2003[^20] zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Umsetzung des Protokolls über den Personenverkehr im Rahmen der Änderung des EFTA-Übereinkommens;
+- 7. Zweiter Notenaustausch vom 21. Dezember 2004[^21] zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Umsetzung des Protokolls über den Personenverkehr im Rahmen der Änderung des EFTA-Übereinkommens.
 
 ###### Art. 20 Vorbehalt anderer staatsvertraglicher Verpflichtungen
 
@@ -232,9 +232,8 @@ Staatsvertragliche Verpflichtungen, welche die Vertragsparteien mit anderen Staa
 
 Geschehen in Bern, in doppelter Ausfertigung in deutscher Sprache am 3. Dezember 2008.
 
-| Für die <br>Schweizerische Eidgenossenschaft: | Für das <br>Fürstentum Liechtenstein: |
+| Für die <br>Schweizerische Eidgenossenschaft: Eveline Widmer-Schlumpf | Für das <br>Fürstentum Liechtenstein: Otmar Hasler |
 |---|---|
-| Eveline Widmer-Schlumpf | Otmar Hasler |
 
 [^1]: AS 2012 511
 [^2]: AS 2009 977
@@ -246,10 +245,14 @@ Geschehen in Bern, in doppelter Ausfertigung in deutscher Sprache am 3. Dezember
 [^8]: SR 0.632.31
 [^9]: AS 2003 2685 Anhang XX
 [^10]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands; (SR 0.362.31), und Prot. vom 28. Febr. 2008 zwischen der Europäischen Union, der Schweizerischen Eidgenossenschaft und des Fürstentums Liechtenstein über die Anbindung des Fürstentums Liechtenstein an das Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.311).
-[^11]: [AS 1964 1, 1995 3815, 1998 2315, 2003 900, 2005 327]
-[^12]: [AS 1964 5, 1995 3818, 1998 2594]
-[^13]: [AS 1995 3815]
-[^14]: [AS 1995 3818]
-[^15]: [AS 2003 900]
-[^16]: [AS 2004 1287]
-[^17]: [AS 2005 327]
+[^11]: Heute: Bundesamt für Zoll und Grenzsicherheit (BAZG) (siehe AS 2021 589).
+[^12]: Heute: Bundesamt für Zoll und Grenzsicherheit (BAZG) (siehe AS 2021 589).
+[^13]: Heute: Bundesamt für Zoll und Grenzsicherheit (BAZG) (siehe AS 2021 589).
+[^14]: Heute: Bundesamt für Zoll und Grenzsicherheit (BAZG) (siehe AS 2021 589).
+[^15]: [AS 1964 1; 1995 3815; 1998 2315; 2003 900; 2005 327]
+[^16]: [AS 1964 5; 1995 3818; 1998 2594]
+[^17]: [AS 1995 3815]
+[^18]: [AS 1995 3818]
+[^19]: [AS 2003 900]
+[^20]: [AS 2004 1287]
+[^21]: [AS 2005 327]
