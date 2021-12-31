@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Lescha federala dals 29 d'avrigl 1998 davart l'agricultura (Lescha d'agricultura, LAgr)"
 short: "LAgr"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20210101-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20220101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart l’agricultura
 
 (Lescha d’agricultura, LAgr)
 
-dals 29 d’avrigl 1998 (versiun dal 1. da schaner 2021)
+dals 29 d’avrigl 1998 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1770,6 +1770,8 @@ Per ils sistems d’infurmaziun tenor ils artitgels 165*c*–165*f* regla il Cus
 
 <sup>1</sup> Las datas da la banca da datas davart il traffic d’animals tenor l’artitgel 45*b* da la Lescha dal 1. da fanadur 1966[^212] davart epidemias d’animals (LFE) pon vegnir elavuradas per l’execuziun da mesiras da la politica agrara. Il Cussegl federal regla, tge datas che pon vegnir elavuradas.
 
+<sup>2</sup> Il Cussegl federal po delegar a la Identitas SA (art. 7*a* LFE) incumbensas che concernan l’execuziun da mesiras da la politica agrara. El regla la delegaziun da las incumbensas, la surpigliada dals custs e l’elavuraziun da las datas.
+
 ## 4. chapitel Proprietad intellectuala
 
 ###### Art 165h
@@ -1915,7 +1917,7 @@ Sch’il malfatg vegn commess d’ina persuna giuridica u d’ina cuminanza da p
 
 <sup>2</sup> Tgi che violescha las prescripziuns davart l’import, davart l’export u davart il transport tras la Svizra, vegn persequità e chastià tenor la legislaziun da duana. En cas da cuntravenziun spezialmain levs en il sectur da l’administraziun da contingents d’import per products agriculs poi vegnir renunzià ad ina procedura penala.[^243]
 
-<sup>3</sup> Sch’ina acziun ademplescha il medem mument il causal d’ina cuntravenziun tenor l’alinea 2 e d’ina autra cuntravenziun ch’è da persequitar da l’Administraziun federala da duana, vegn pronunzià il chasti per la cuntravenziun pli greva; il chasti po vegnir augmentà commensuradamain.[^244]
+<sup>3</sup> Sch’ina acziun ademplescha il medem mument il causal d’ina cuntravenziun tenor l’alinea 2 e d’ina autra cuntravenziun ch’è da persequitar da l’Uffizi federal da la duana e da la segirezza dals cunfins, vegn pronunzià il chasti per la cuntravenziun pli greva; il chasti po vegnir augmentà commensuradamain.[^244]
 
 ###### Art. 176 Exclusiun dals artitgels 37–39 da la Lescha da subvenziuns
 
@@ -1929,9 +1931,9 @@ Ils artitgels 37–39 da la Lescha da subvenziuns dals 5 d’october 1990[^245] 
 
 <sup>1</sup> Il Cussegl federal decretescha las disposiziuns executivas necessarias, uschenavant che la lescha na regla betg autramain questa cumpetenza.
 
-<sup>2</sup> El po surdar al DEFR u a ses servetschs sco er ad uffizis federals subordinads l’incumbensa da decretar prescripziuns da natira principalmain tecnica u administrativa.
+<sup>2</sup> El po delegar l’incumbensa da decretar prescripziuns da natira principalmain tecnica u administrativa al DEFR ed – en il sectur da l’admissiun da products fitosanitars – al Departament federal da l’intern u a lur posts da servetsch sco er ad uffizis federals subordinads.[^246]
 
-###### Art. 177a[^246] Cunvegnas internaziunalas
+###### Art. 177a[^247] Cunvegnas internaziunalas
 
 <sup>1</sup> En il sectur agrar po il Cussegl federal far en atgna cumpetenza cunvegnas internaziunalas; exceptà da quai èn cunvegnas davart il commerzi agrar.
 
@@ -1947,7 +1949,7 @@ En enclegientscha cun ils auters uffizis e servetschs federals interessads po il
 - f. pajaments directs, mesiras da sustegn per il martgà e contribuziuns d’utilisaziun en enclavas ed en il Principadi da Liechtenstein che stattan en connex cun l’applicaziun da questa lescha e da prescripziuns ch’èn relevantas per l’agricultura en il sectur da la legislaziun davart epidemias d’animals, davart la protecziun dals animals, davart la protecziun da las auas, davart la protecziun da l’ambient e davart la protecziun da la natira e da la patria;
 - g. projects en il rom da la perscrutaziun agrara internaziunala.
 
-###### Art. 177b[^247] Prestaziuns commerzialas
+###### Art. 177b[^248] Prestaziuns commerzialas
 
 <sup>1</sup>
 
@@ -1969,7 +1971,7 @@ Il UFAG, ses instituts d’experiment e da retschertga (art. 114) sco er la Trat
 
 <sup>4</sup> Sch’in chantun na decretescha betg a temp las disposiziuns executivas, las decretescha provisoricamain il Cussegl federal.
 
-<sup>5</sup> Per exequir las mesiras en il sectur dals pajaments directs utiliseschan ils chantuns datas da basa definidas, registreschan las surfatschas necessarias e lur utilisaziun sco er ils ulteriurs objects necessaris en il sistem d’infurmaziun geografica tenor l’artitgel 165*e* e calculeschan las contribuziuns per mintga manaschi a maun da questas datas.[^248]
+<sup>5</sup> Per exequir las mesiras en il sectur dals pajaments directs utiliseschan ils chantuns datas da basa definidas, registreschan las surfatschas necessarias e lur utilisaziun sco er ils ulteriurs objects necessaris en il sistem d’infurmaziun geografica tenor l’artitgel 165*e* e calculeschan las contribuziuns per mintga manaschi a maun da questas datas.[^249]
 
 ###### Art. 179 Surveglianza suprema da la Confederaziun
 
@@ -1987,9 +1989,9 @@ Il UFAG, ses instituts d’experiment e da retschertga (art. 114) sco er la Trat
 
 ###### Art. 181 Controlla
 
-<sup>1</sup> Uschenavant che l’execuziun da questa lescha, da las disposiziuns executivas u da las disposiziuns ch’èn vegnidas decretadas sin basa da talas pretenda quai, ordineschan ils organs executivs las mesiras da controlla e las retschertgas necessarias.[^249]
+<sup>1</sup> Uschenavant che l’execuziun da questa lescha, da las disposiziuns executivas u da las disposiziuns ch’èn vegnidas decretadas sin basa da talas pretenda quai, ordineschan ils organs executivs las mesiras da controlla e las retschertgas necessarias.[^250]
 
-<sup>1bis</sup> Il Cussegl federal po decretar prescripziuns per garantir in’activitad da controlla unitara, cuminaivla ed accordada sco er il barat d’infurmaziuns necessari tranter ils organs da controlla responsabels cun exequir questa lescha e las ulteriuras leschas che pertutgan l’agricultura.[^250]
+<sup>1bis</sup> Il Cussegl federal po decretar prescripziuns per garantir in’activitad da controlla unitara, cuminaivla ed accordada sco er il barat d’infurmaziuns necessari tranter ils organs da controlla responsabels cun exequir questa lescha e las ulteriuras leschas che pertutgan l’agricultura.[^251]
 
 <sup>2</sup> Persunas, firmas ed organisaziuns che chaschunan, engrevgeschan u impedeschan controllas tras lur cumportament illegal, èn obligadas da cuvrir ils custs che resultan tras quest cumportament.
 
@@ -2002,15 +2004,15 @@ Per controllas che na chaschunan naginas reclamaziuns po el fixar taxas, particu
 - a. controllas fitosanitaras;
 - b. controllas da semenza e da plantas;
 - c. analisas da controlla;
-- d. controllas dals pavels.[^251]
+- d. controllas dals pavels.[^252]
 
-<sup>5</sup> El po prevair che l’importader sto pajar tar l’import ina taxa per controllas spezialas che ston vegnir fatgas pervia da ristgas enconuschentas u pervia da ristgas che sa mussan da nov en connex cun tscherts meds da producziun agriculs u cun tschertas plantas.[^252]
+<sup>5</sup> El po prevair che l’importader sto pajar tar l’import ina taxa per controllas spezialas che ston vegnir fatgas pervia da ristgas enconuschentas u pervia da ristgas che sa mussan da nov en connex cun tscherts meds da producziun agriculs u cun tschertas plantas.[^253]
 
-<sup>6</sup> El po prevair autras taxas, uschenavant che la Svizra è s’obligada en in contract internaziunal d’incassar talas.[^253]
+<sup>6</sup> El po prevair autras taxas, uschenavant che la Svizra è s’obligada en in contract internaziunal d’incassar talas.[^254]
 
-###### Art. 182[^254] Persecuziun da cuntravenziuns
+###### Art. 182[^255] Persecuziun da cuntravenziuns
 
-<sup>1</sup> Il Cussegl federal coordinescha l’execuziun da la Lescha da victualias dals 9 d’october 1992[^255], da la Lescha da duana dals 18 da mars 2005[^256] e da la lescha qua avant maun; ultra da quai po el obligar l’Administraziun federala da taglia da dar infurmaziuns.[^257]
+<sup>1</sup> Il Cussegl federal coordinescha l’execuziun da la Lescha da victualias dals 9 d’october 1992[^256], da la Lescha da duana dals 18 da mars 2005[^257] e da la lescha qua avant maun; ultra da quai po el obligar l’Administraziun federala da taglia da dar infurmaziuns.[^258]
 
 <sup>2</sup>
 
@@ -2020,15 +2022,15 @@ Il Cussegl federal nominescha in servetsch central per eruir cuntravenziuns en i
 - b. import, transport tras la Svizra ed export da products agriculs;
 - c. decleraziun da la derivanza e da la metoda da producziun.
 
-###### Art. 183[^258] Obligaziun d’infurmar
+###### Art. 183[^259] Obligaziun d’infurmar
 
 Uschenavant che l’execuziun da questa lescha, da las disposiziuns executivas u da las disposiziuns ch’èn vegnidas decretadas sin basa da talas pretenda quai, sto mintga persuna dar oravant tut las infurmaziuns pretendidas als organs cumpetents sco er preschentar ils mussaments e surdar tals temporarmain per la controlla; ultra da quai sto mintga persuna permetter l’access al manaschi ed als locals da fatschenta e da deposit e conceder invista dals cudeschs e da las correspundenzas sco er tolerar ch’i vegnian prendidas emprovas.
 
-###### Art. 184[^259] Agid uffizial d’autras autoritads
+###### Art. 184[^260] Agid uffizial d’autras autoritads
 
 Il UFAG e las autoritads da la Confederaziun, dals chantuns e da las vischnancas sa sustegnan vicendaivlamain e barattan las infurmaziuns ch’èn necessarias per ademplir lur incumbensas.
 
-###### Art. 185 Datas d’execuziun, monitoring ed evaluaziun[^260]
+###### Art. 185 Datas d’execuziun, monitoring ed evaluaziun[^261]
 
 <sup>1</sup>
 
@@ -2039,9 +2041,9 @@ Per sa procurar las basas ch’èn indispensablas per exequir questa lescha e pe
 - c. per observar la situaziun dal martgà;
 - d. sco contribuziun per giuditgar las consequenzas da l’agricultura sin las basas da viver natiralas e sin la tgira da la cuntrada cultivada.
 
-<sup>1bis</sup> Ella fa in monitoring concernent la situaziun economica, ecologica e sociala da l’agricultura sco er da las prestaziuns d’utilitad publica che vegnan furnidas da l’agricultura.[^261]
+<sup>1bis</sup> Ella fa in monitoring concernent la situaziun economica, ecologica e sociala da l’agricultura sco er da las prestaziuns d’utilitad publica che vegnan furnidas da l’agricultura.[^262]
 
-<sup>1ter</sup> Ella evaluescha l’efficacitad da las mesiras da questa lescha.[^262]
+<sup>1ter</sup> Ella evaluescha l’efficacitad da las mesiras da questa lescha.[^263]
 
 <sup>2</sup> Per armonisar la retschertga e la registraziun da las datas ed en il senn d’ina statistica agricula unitara po il Cussegl federal prender disposiziuns.
 
@@ -2049,7 +2051,7 @@ Per sa procurar las basas ch’èn indispensablas per exequir questa lescha e pe
 
 <sup>4</sup> L’organ federal responsabel po elavurar las datas retschertgadas per intents statistics.
 
-<sup>5</sup> e <sup>6</sup> ...[^263]
+<sup>5</sup> e <sup>6</sup> ...[^264]
 
 ###### Art. 186 Cumissiun consultativa
 
@@ -2057,41 +2059,41 @@ Il Cussegl federal nominescha ina cumissiun consultativa permanenta da maximalma
 
 ## 2. chapitel Disposiziuns transitoricas
 
-###### Art. 187 Disposiziuns transitoricas da la Lescha d’agricultura[^264]
+###### Art. 187 Disposiziuns transitoricas da la Lescha d’agricultura[^265]
 
 <sup>1</sup> Las disposiziuns abolidas restan applitgablas per tut ils fatgs ch’èn capitads durant il temp ch’ellas eran en vigur, cun excepziun da las prescripziuns da procedura.
 
-<sup>2–9</sup> ...[^265]
+<sup>2–9</sup> ...[^266]
 
 <sup>10</sup> La premissa d’ina cumprova da prestaziun ecologica tenor l’artitgel 70 alinea 2 entra en vigur il pli tard 5 onns suenter l’entrada en vigur da questa lescha.
 
-<sup>11–13</sup> ...[^266]
+<sup>11–13</sup> ...[^267]
 
-<sup>14</sup> Il Cussegl federal decretescha prescripziuns davart la revocaziun da l’emprest concedì a l’organisaziun cuminaivla tenor l’artitgel 1 alinea 2 da l’Urden dal martgà da chaschiel dals 27 da zercladur 1969[^267]. Ils departaments ed ils uffizis designads dal Cussegl federal han il dretg da dar instrucziuns a l’organisaziun cuminaivla davart l’utilisaziun da las activas e davart l’adempliment da las obligaziuns; prestaziuns da la Confederaziun vegnan concedidas mo, sche questas instrucziuns vegnan observadas. L’elecziun dals liquidaturs che vegnan designads da l’organisaziun cuminaivla sto vegnir approvada dal departament designà dal Cussegl federal. Ils custs che resultan tras la liquidaziun da l’organisaziun cuminaivla porta la Confederaziun. Il Cussegl federal guarda ch’ils purtaders da l’organisaziun cuminaivla na retirian nagin profit da la liquidaziun; el decida er, quant enavant ch’il chapital d’aczias vegn restituì.
+<sup>14</sup> Il Cussegl federal decretescha prescripziuns davart la revocaziun da l’emprest concedì a l’organisaziun cuminaivla tenor l’artitgel 1 alinea 2 da l’Urden dal martgà da chaschiel dals 27 da zercladur 1969[^268]. Ils departaments ed ils uffizis designads dal Cussegl federal han il dretg da dar instrucziuns a l’organisaziun cuminaivla davart l’utilisaziun da las activas e davart l’adempliment da las obligaziuns; prestaziuns da la Confederaziun vegnan concedidas mo, sche questas instrucziuns vegnan observadas. L’elecziun dals liquidaturs che vegnan designads da l’organisaziun cuminaivla sto vegnir approvada dal departament designà dal Cussegl federal. Ils custs che resultan tras la liquidaziun da l’organisaziun cuminaivla porta la Confederaziun. Il Cussegl federal guarda ch’ils purtaders da l’organisaziun cuminaivla na retirian nagin profit da la liquidaziun; el decida er, quant enavant ch’il chapital d’aczias vegn restituì.
 
-<sup>15</sup> L’artitgel 55 entra pir en vigur cur che la Lescha dals 20 da mars 1959[^268] davart il graun è abolida.
+<sup>15</sup> L’artitgel 55 entra pir en vigur cur che la Lescha dals 20 da mars 1959[^269] davart il graun è abolida.
 
-###### Art. 187a[^269]
+###### Art. 187a[^270]
 
-###### Art. 187b[^270] Disposiziuns transitoricas da la midada dals 20 da zercladur 2003
+###### Art. 187b[^271] Disposiziuns transitoricas da la midada dals 20 da zercladur 2003
 
-<sup>1–4</sup> ...[^271]
+<sup>1–4</sup> ...[^272]
 
-<sup>5</sup> L’artitgel 138 entra pir en vigur cur che la nova Lescha dals 13 da december 2002[^272] davart la furmaziun professiunala è entrada en vigur.
+<sup>5</sup> L’artitgel 138 entra pir en vigur cur che la nova Lescha dals 13 da december 2002[^273] davart la furmaziun professiunala è entrada en vigur.
 
-<sup>6</sup> e <sup>7</sup> ...[^273]
+<sup>6</sup> e <sup>7</sup> ...[^274]
 
-<sup>8</sup> ...[^274]
+<sup>8</sup> ...[^275]
 
-###### Art. 187c[^275] Disposiziun transitorica da la midada dals 22 da zercladur 2007
+###### Art. 187c[^276] Disposiziun transitorica da la midada dals 22 da zercladur 2007
 
 <sup>1</sup> Vins da l’annada 2007 e d’annadas pli veglias pon vegnir elavurads e designads tenor il dretg vertent. Els dastgan vegnir vendids als consuments fin che las reservas èn exaustas.
 
-<sup>2</sup> ...[^276]
+<sup>2</sup> ...[^277]
 
-###### Art. 187d[^277] Disposiziuns transitoricas da la midada dals 22 da mars 2013
+###### Art. 187d[^278] Disposiziuns transitoricas da la midada dals 22 da mars 2013
 
-<sup>1</sup> Fin ils 30 da zercladur 2016 preschenta il Cussegl federal in rapport cun ina metodica per evaluar il niz da plantas modifitgadas geneticamain. En quest connex duai vegnir giuditgà, sche las plantas modifitgadas geneticamain han – cumpareglià cun ils products agriculs e cun ils meds da producziun tradiziunals – avantatgs per la producziun, per ils consuments sco er per l’ambient. Sin basa da la metodica elavurada fa il Cussegl federal per la Svizra ina bilantscha dals custs e dal niz da las plantas modifitgadas geneticamain ch’existan il mument che la midada dals 22 da mars 2013[^278] da questa lescha entra en vigur.
+<sup>1</sup> Fin ils 30 da zercladur 2016 preschenta il Cussegl federal in rapport cun ina metodica per evaluar il niz da plantas modifitgadas geneticamain. En quest connex duai vegnir giuditgà, sche las plantas modifitgadas geneticamain han – cumpareglià cun ils products agriculs e cun ils meds da producziun tradiziunals – avantatgs per la producziun, per ils consuments sco er per l’ambient. Sin basa da la metodica elavurada fa il Cussegl federal per la Svizra ina bilantscha dals custs e dal niz da las plantas modifitgadas geneticamain ch’existan il mument che la midada dals 22 da mars 2013[^279] da questa lescha entra en vigur.
 
 <sup>2</sup> En collavuraziun cun ils chantuns e las branschas fixescha il Cussegl federal fin la fin da l’onn 2014 las finamiras e las strategias per diagnostitgar e per survegliar la resistenza cunter l’antibiotica e per reducir l’applicaziun d’antibiotica.
 
@@ -2113,9 +2115,9 @@ Cun formular las finamiras e las strategias tenor l’alinea 2 ston vegnir resgu
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-<sup>3</sup> Ils artitgels 40–42 valan fin ils 31 da december 2008.[^279]
+<sup>3</sup> Ils artitgels 40–42 valan fin ils 31 da december 2008.[^280]
 
-Data da l’entrada en vigur:[^280] 1. da schaner 1999 <br>Art. 28–45 ed agiunta lit. l–n: 1. da matg 1999 <br>Art. 160 al. 7 ed agiunta cifra 7: 1. d’avust 1999
+Data da l’entrada en vigur:[^281] 1. da schaner 1999 <br>Art. 28–45 ed agiunta lit. l–n: 1. da matg 1999 <br>Art. 160 al. 7 ed agiunta cifra 7: 1. d’avust 1999
 
 Agiunta
 
@@ -2125,24 +2127,24 @@ Agiunta
 
 Ils suandants decrets vegnan abolids:
 
-- a. il Conclus federal dals 20 da zercladur 1939[^281] davart la garanzia d’ina contribuziun federala als chantuns Sviz e Glaruna per construir la Pragelstrasse tranter Hinterthal e Vorauen;
-- b. il Conclus federal dals 25 da settember 1941[^282] davart la garanzia d’ina contribuziun federala al chantuns Son Gagl per meglierar la planira dal Rain;
-- c. la Lescha d’agricultura dals 3 d’october 1951[^283]; resalvà resta l’artitgel 187 alinea 7 da la lescha qua avant maun;
-- d. la Lescha federala dals 14 da december 1979[^284] davart contribuziuns da cultivaziun a l’agricultura cun cundiziuns da producziun pli difficilas;
-- e. il Conclus federal dals 28 da mars 1952[^285] davart las contribuziuns federalas a las meglieraziuns daventadas necessarias pervia d’eveniments da la natira;
-- f. la Lescha federala dals 23 da mars 1962[^286] davart credits agriculs d’investiziun ed agids a manaschis agriculs;
-- g. il Conclus dals 23 da zercladur 1989[^287] davart il zutger;
-- h. il Conclus federal dals 19 da zercladur 1992[^288] davart la viticultura;
-- i. la Lescha dals 15 da zercladur 1962[^289] davart la vendita da muvel; resalvà resta l’artitgel 187 alinea 9 da la lescha qua avant maun;
-- k. la Lescha federala dals 28 da zercladur 1974[^290] davart las contribuziuns a possessurs da muaglia en la regiun da muntogna ed en la zona da collinas prealpina;
-- l. il Conclus da latg dals 29 da settember 1953[^291];
-- m. il Conclus dals 16 da december 1988[^292] davart l’economia da latg;
-- n. l’Urden dal martgà da chaschiel dals 27 da zercladur 1969[^293];
-- o. la Lescha federala dals 21 da december 1960[^294] davart ils pretschs da rauba protegids e la cassa da cumpensaziun dals pretschs dals ovs e dals products dad ovs.
+- a. il Conclus federal dals 20 da zercladur 1939[^282] davart la garanzia d’ina contribuziun federala als chantuns Sviz e Glaruna per construir la Pragelstrasse tranter Hinterthal e Vorauen;
+- b. il Conclus federal dals 25 da settember 1941[^283] davart la garanzia d’ina contribuziun federala al chantuns Son Gagl per meglierar la planira dal Rain;
+- c. la Lescha d’agricultura dals 3 d’october 1951[^284]; resalvà resta l’artitgel 187 alinea 7 da la lescha qua avant maun;
+- d. la Lescha federala dals 14 da december 1979[^285] davart contribuziuns da cultivaziun a l’agricultura cun cundiziuns da producziun pli difficilas;
+- e. il Conclus federal dals 28 da mars 1952[^286] davart las contribuziuns federalas a las meglieraziuns daventadas necessarias pervia d’eveniments da la natira;
+- f. la Lescha federala dals 23 da mars 1962[^287] davart credits agriculs d’investiziun ed agids a manaschis agriculs;
+- g. il Conclus dals 23 da zercladur 1989[^288] davart il zutger;
+- h. il Conclus federal dals 19 da zercladur 1992[^289] davart la viticultura;
+- i. la Lescha dals 15 da zercladur 1962[^290] davart la vendita da muvel; resalvà resta l’artitgel 187 alinea 9 da la lescha qua avant maun;
+- k. la Lescha federala dals 28 da zercladur 1974[^291] davart las contribuziuns a possessurs da muaglia en la regiun da muntogna ed en la zona da collinas prealpina;
+- l. il Conclus da latg dals 29 da settember 1953[^292];
+- m. il Conclus dals 16 da december 1988[^293] davart l’economia da latg;
+- n. l’Urden dal martgà da chaschiel dals 27 da zercladur 1969[^294];
+- o. la Lescha federala dals 21 da december 1960[^295] davart ils pretschs da rauba protegids e la cassa da cumpensaziun dals pretschs dals ovs e dals products dad ovs.
 
 ## Midada dal dretg vertent
 
-...[^295]
+...[^296]
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra II 6 da l’agiunta da la Lescha da victualias dals 20 da zer. 2014, en vigur dapi il 1. da matg 2017 (AS 2017 249; BBl 2011 5571).
@@ -2354,7 +2356,7 @@ Ils suandants decrets vegnan abolids:
 [^208]: Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada en il USAV per il 1. da schan. 2014.
 [^209]: Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada en il USAV per il 1. da schan. 2014.
 [^210]: SR 510.62
-[^211]: Integrà tras la cifra II da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021, l’al. 2 entra en vigur pli tard (AS 2020 5749; BBl 2019 4175).
+[^211]: Integrà tras la cifra II da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021, al. 2 en vigur dapi il 1. da schan. 2022 (AS 2020 5749; 2021 680; BBl 2019 4175).
 [^212]: SR 916.40
 [^213]: SR 172.220.1
 [^214]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
@@ -2387,55 +2389,56 @@ Ils suandants decrets vegnan abolids:
 [^241]: Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
 [^242]: SR 313.0
 [^243]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-[^244]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^244]: Integrà tras la cifra I da la LF dals 22 da mars 2013 (AS 2013 3463; BBl 2012 2075). Versiun tenor la cifra I 33 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
 [^245]: SR 616.1
-[^246]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-[^247]: Integrà tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
-[^248]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^249]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
-[^250]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
-[^251]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^246]: Versiun tenor la cifra I da l’O dals 17 da nov. 2021 davart l’adattaziun da la Lescha d’agricultura en consequenza da la reorganisaziun da la procedura d’admissiun da products fitosanitars, en vigur dapi il 1. da schan. 2022 (AS 2021 759).
+[^247]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
+[^248]: Integrà tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
+[^249]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^250]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
+[^251]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
 [^252]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
 [^253]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^254]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-[^255]: [AS 1995 1469, 1996 1725 agiunta cifra 3, 1998 3033 agiunta cifra 5, 2001 2790 agiunta cifra 5, 2002 775, 2003 4803 agiunta cifra 6, 2005 971, 2006 2197 agiunta cifra 94 2363 cifra II, 2008 785, 2011 5227 cifra I 2.8, 2013 3095 agiunta 1 cifra 3. AS 2017 249 agiunta cifra I]. Guardar oz: LF dals 20 da zer. 2014 (SR 817.0).
-[^256]: SR 631.0
-[^257]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
-[^258]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^254]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^255]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
+[^256]: [AS 1995 1469; 1996 1725 agiunta cifra 3; 1998 3033 agiunta cifra 5; 2001 2790 agiunta cifra 5; 2002 775; 2003 4803 agiunta cifra 6; 2005 971; 2006 2197 agiunta cifra 94, 2363 cifra II; 2008 785; 2011 5227 cifra I 2.8; 2013 3095 agiunta 1 cifra 3. AS 2017 249 agiunta cifra I]. Guardar oz: LF dals 20 da zer. 2014 (SR 817.0).
+[^257]: SR 631.0
+[^258]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
 [^259]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
 [^260]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^261]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^261]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
 [^262]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^263]: Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337). Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^264]: Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la LF davart il graun, en vigur dapi il 1. da fan. 2001 (AS 2001 1539; BBl 1999 9261).
-[^265]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^263]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^264]: Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337). Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^265]: Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la LF davart il graun, en vigur dapi il 1. da fan. 2001 (AS 2001 1539; BBl 1999 9261).
 [^266]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^267]: [AS 1969 1046, 1991 857 agiunta cifra 32, 1993 901 agiunta cifra 28, 1998 3033 agiunta lit. n].
-[^268]: Questa lescha è vegnida messa ord vigur il 1. da fan. 2001.
-[^269]: Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la LF davart il graun (AS 2001 1539; BBl 1999 9261). Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^270]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-[^271]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^272]: SR 412.10
-[^273]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^274]: Integrà tras la cifra I 15 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003 (AS 2004 1633; BBl 2003 5615). Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2008 (AS 2007 6095 6107; BBl 2006 6337).
-[^275]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
-[^276]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^277]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^278]: AS 2013 3463
-[^279]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
-[^280]: COCF dals 7 da dec. 1998.
-[^281]: [BS 4 1056]
-[^282]: [BS 4 1002]
-[^283]: [AS 1953 1073, 1962 1144 art. 14, 1967 722, 1968 92, 1971 1465disposiziuns finalas e transitoricas dal X. titel art. 6 cifra 7, 1974 763, 1977 2249 cifra I 921 942 931, 942, 1979 2058, 1982 1676 agiunta cifra 6, 1988 640, 1989 504 art. 33 lit. c, 1991 362 cifra II 51 857 agiunta cifra 25 2611, 1992 1860 art. 75 cifra 5 1986 art. 36 al. 1, 1993 1410 art. 92 cifra 4 1571 2080 agiunta cifra 11, 1994 28, 1995 1469 art. 59 1837 3517 cifra I 2, 1996 2588 agiunta cifra 2, 1997 1187 1190, 1998 1822 art. 15 cifra 3]
-[^284]: [AS 1980 679, 1991 857 agiunta cifra 26, 1992 2104 cifra II 1, 1997 1190 cifra II 1]
-[^285]: [AS 1952 561]
-[^286]: [AS 1962 1273, 1972 2699, 1977 2249, 1991 362 cifra II 52 857 agiunta cifra 27, 1992 288 agiunta cifra 47 2104]
-[^287]: [AS 1989 1904, 1992 288 agiunta cifra 50, 1995 1988]
-[^288]: [AS 1992 1986, 1997 1216]
-[^289]: [AS 1962 1144, 1977 2249 cifra I 941, 1978 1407, 1991 857 agiunta cifra 29, 1992 288 agiunta cifra 52, 1993 325 cifra 13]
-[^290]: [AS 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 agiunta cifra 30, 1992 2104 cifra II 2, 1997 1190 cifra II 3]
-[^291]: [AS 1953 1109, 1957 571 cifra II al. 2, 1969 1052, 1971 1597, 1974 1857 agiunta cifra 29, 1979 1414, 1989 504 art. 33 lit. c, 1992 288 agiunta cifra 54, 1994 1648, 1995 2075]
-[^292]: [AS 1989 504, 1991 857 agiunta cifra 31, 1992 288 agiunta cifra 55, 1993 325 cifra I 14, 1994 1634 cifra I 4, 1995 2077]
-[^293]: [AS 1969 1046; 1991 857 agiunta cifra 32, 1993 901 agiunta cifra 28]
-[^294]: [AS 1961 263, 1987 2324, 1993 901 agiunta cifra 30, 1995 2097]
-[^295]: Las midadas pon vegnir consultadas en la AS 1998 3033.
+[^267]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^268]: [AS 1969 1046, 1991 857 agiunta cifra 32, 1993 901 agiunta cifra 28, 1998 3033 agiunta lit. n].
+[^269]: Questa lescha è vegnida messa ord vigur il 1. da fan. 2001.
+[^270]: Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la LF davart il graun (AS 2001 1539; BBl 1999 9261). Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^271]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
+[^272]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^273]: SR 412.10
+[^274]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^275]: Integrà tras la cifra I 15 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003 (AS 2004 1633; BBl 2003 5615). Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2008 (AS 2007 6095 6107; BBl 2006 6337).
+[^276]: Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
+[^277]: Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^278]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^279]: AS 2013 3463
+[^280]: Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6095; BBl 2006 6337).
+[^281]: COCF dals 7 da dec. 1998.
+[^282]: [BS 4 1056]
+[^283]: [BS 4 1002]
+[^284]: [AS 1953 1073; 1962 1144 art. 14; 1967 722; 1968 92; 1971 1465 disp. fin. e trans. dal X. tit. art. 6 cifra 7; 1974 763; 1977 2249 cifra I, 921, 942, 931, 942; 1979 2058; 1982 1676 agiunta cifra 6; 1988 640; 1989 504 art. 33 lit. c; 1991 362 cifra II 51, 857 agiunta cifra 25, 2611; 1992 1860 art. 75 cifra 5, 1986 art. 36 al. 1; 1993 1410 art. 92 cifra 4, 1571, 2080 agiunta cifra 11; 1994 28; 1995 1469 art. 59, 1837, 3517 cifra I 2; 1996 2588 agiunta cifra 2; 1997 1187, 1190; 1998 1822 art. 15 cifra 3]
+[^285]: [AS 1980 679; 1991 857 agiunta cifra 26; 1992 2104 cifra II 1; 1997 1190 cifra II 1]
+[^286]: [AS 1952 561]
+[^287]: [AS 1962 1273; 1972 2699; 1977 2249; 1991 362 cifra II 52, 857 agiunta cifra 27; 1992 288 agiunta cifra 47, 2104]
+[^288]: [AS 1989 1904; 1992 288 agiunta cifra 50; 1995 1988]
+[^289]: [AS 1992 1986; 1997 1216]
+[^290]: [AS 1962 1144; 1977 2249 cifra I, 941; 1978 1407; 1991 857 agiunta cifra 29; 1992 288 agiunta cifra 52; 1993 325 cifra 13]
+[^291]: [AS 1974 2063; 1980 679 art. 12; 1983 488; 1991 857 agiunta cifra 30; 1992 2104 cifra II 2; 1997 1190 cifra II 3]
+[^292]: [AS 1953 1109; 1957 571 cifra II al. 2; 1969 1052; 1971 1597; 1974 1857 agiunta cifra 29; 1979 1414; 1989 504 art. 33 lit. c; 1992 288 agiunta cifra 54; 1994 1648; 1995 2075]
+[^293]: [AS 1989 504; 1991 857 agiunta cifra 31; 1992 288 agiunta cifra 55; 1993 325 cifra I 14; 1994 1634 cifra I 4; 1995 2077]
+[^294]: [AS 1969 1046; 1991 857 agiunta cifra 32; 1993 901 agiunta cifra 28]
+[^295]: [AS 1961 263; 1987 2324; 1993 901 agiunta cifra 30; 1995 2097]
+[^296]: Las midadas pon vegnir consultadas en la AS 1998 3033.

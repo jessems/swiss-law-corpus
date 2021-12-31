@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr)"
 short: "LAgr"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’agricoltura
 
 (Legge sull’agricoltura, LAgr)
 
-del 29 aprile 1998 (Stato 1° gennaio 2021)
+del 29 aprile 1998 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -206,7 +206,7 @@ Il Consiglio federale può, nell’interesse dell’affidabilità e allo scopo d
 
 <sup>5</sup> L’impiego di tali simboli è obbligatorio nelle campagne di promozione dello smercio condotte con provvedimenti secondo l’articolo 12.[^31]
 
-###### Art. 15 Procedimenti di fabbricazione, caratteristiche specifiche<br>dei prodotti
+###### Art. 15 Procedimenti di fabbricazione, caratteristiche specifiche dei prodotti
 
 <sup>1</sup>
 
@@ -266,7 +266,7 @@ Le denominazioni d’origine e le indicazioni geografiche registrate sono protet
 
 <sup>2</sup> Le indicazioni devono, segnatamente, essere conformi alle prescrizioni sulla protezione dagli inganni nel settore delle derrate alimentari.
 
-###### Art. 16b[^40] Difesa delle denominazioni d’origine e delle indicazioni <br>geografiche sul piano internazionale
+###### Art. 16b[^40] Difesa delle denominazioni d’origine e delle indicazioni geografiche sul piano internazionale
 
 <sup>1</sup> La Confederazione sostiene le organizzazioni di categoria e le organizzazioni di produttori o di trasformatori nella difesa, sul piano internazionale, delle denominazioni d’origine e delle indicazioni geografiche svizzere.
 
@@ -386,7 +386,7 @@ Il capoverso 2 non si applica riguardo alle clausole di salvaguardia previste da
 
 <sup>2</sup> Se l’importo massimo dei contributi viene ridotto in virtù di accordi internazionali, la riduzione avviene nella stessa proporzione dei dazi. In casi giustificati, sono ammesse deroghe a tale norma.
 
-### Sezione 4: …
+### Sezione 4: ...
 
 ###### Art. 26[^53]
 
@@ -418,7 +418,7 @@ Il capoverso 2 non si applica riguardo alle clausole di salvaguardia previste da
 
 ### Sezione 1: Campo d’applicazione[^59]
 
-###### Art. 28 …[^60]
+###### Art. 28 ...[^60]
 
 <sup>1</sup> Il presente capitolo si applica al latte di mucca.
 
@@ -1053,7 +1053,7 @@ Nell’ambito dei crediti stanziati la Confederazione accorda contributi per:
 - d.[^129] costruzioni di piccole aziende commerciali nella regione di montagna che trasformano e commercializzano prodotti agricoli con conseguente creazione di valore aggiunto; le aziende devono comprendere almeno il primo livello di trasformazione;
 - e.[^130] iniziative collettive di produttori volte a ridurre i costi di produzione.
 
-<sup>2</sup> …[^131]
+<sup>2</sup> ...[^131]
 
 <sup>3</sup> L’assegnazione di un contributo federale presuppone un contributo adeguato del Cantone, incluso quello dei suoi enti locali di diritto pubblico.
 
@@ -1279,7 +1279,7 @@ Le perdite derivanti dalla concessione di crediti d’investimento, comprese eve
 
 Le spese amministrative sono a carico dei Cantoni.
 
-# Titolo sesto: Ricerca e consulenza, promozione della coltivazione delle piante<br>e dell’allevamento di animali[^161]
+# Titolo sesto: Ricerca e consulenza, promozione della coltivazione delle piante e dell’allevamento di animali[^161]
 
 ## Capitolo 1:[^162] Principio
 
@@ -1326,7 +1326,7 @@ Le stazioni di ricerca agronomica hanno segnatamente i seguenti compiti:[^166]
 
 <sup>2</sup> Il Consiglio della ricerca agronomica fornisce all’UFAG raccomandazioni concernenti la ricerca agronomica, segnatamente in merito alla pianificazione a lungo termine.
 
-## Capitolo 2: …
+## Capitolo 2: ...
 
 ###### Art. 118 a 135[^171]
 
@@ -1404,7 +1404,7 @@ La Confederazione può versare contributi a organizzazioni riconosciute, segnata
 
 I contributi sono accordati se:
 
-- a.[^181] …
+- a.[^181] ...
 - b. gli allevatori prendono le misure di solidarietà che si possono ragionevolmente esigere da loro e partecipano finanziariamente ai provvedimenti di promozione; e
 - c. i provvedimenti promossi corrispondono alle norme internazionali.
 
@@ -1766,7 +1766,7 @@ Per i sistemi d’informazione di cui agli articoli 165*c*–165*f*, il Consigli
 
 <sup>1</sup> I dati della banca dati sul traffico di animali di cui all’articolo 45*b* della legge del 1° luglio 1966[^210] sulle epizoozie (LFE) possono essere trattati ai fini dell’esecuzione di misure di politica agricola. Il Consiglio federale disciplina quali dati possono essere trattati.
 
-<sup>2</sup> ...
+<sup>2</sup> Il Consiglio federale può delegare a Identitas SA (art. 7*a* LFE) compiti riguardanti l’esecuzione di misure di politica agricola. Esso disciplina la delega di compiti, l’assunzione dei costi e il trattamento dei dati.
 
 ## Capitolo 4: Proprietà intellettuale
 
@@ -1896,7 +1896,7 @@ Per quanto un’altra disposizione non commini una pena più severa, è punito c
 
 Per quanto un’altra disposizione non commini una pena più severa, è punito con la multa sino a 5000 franchi chiunque intenzionalmente:
 
-- a.[^239] …
+- a.[^239] ...
 - b. viola una disposizione d’esecuzione, la cui infrazione è stata dichiarata passibile di pena.
 
 <sup>4</sup> Il tentativo e la complicità sono punibili.
@@ -1913,7 +1913,7 @@ Se l’infrazione è commessa da una persona giuridica o da una comunità di per
 
 <sup>2</sup> Chi viola le prescrizioni concernenti le importazioni, le esportazioni o il transito è perseguito e punito in base alla legislazione in materia doganale. Nei casi di infrazione di esigua gravità nella gestione dei contingenti d’importazione di prodotti agricoli si può prescindere dal perseguimento penale.[^241]
 
-<sup>3</sup> Se un atto costituisce contemporaneamente un’infrazione ai sensi del capoverso 2 e un’infrazione il cui perseguimento incombe all’Amministrazione federale delle dogane, si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^242]
+<sup>3</sup> Se un atto costituisce contemporaneamente un’infrazione ai sensi del capoverso 2 e un’infrazione il cui perseguimento incombe all’Ufficio federale della dogana e della sicurezza dei confini, si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^242]
 
 ###### Art. 176 Esclusione degli articoli 37 a 39 della legge sui sussidi
 
@@ -1927,9 +1927,9 @@ Gli articoli 37 a 39 della legge sui sussidi del 5 ottobre 1990[^243] concernent
 
 <sup>1</sup> Il Consiglio federale emana le necessarie disposizioni d’esecuzione, a meno che la legge non disciplini altrimenti la competenza.
 
-<sup>2</sup> Può delegare al DEFR oppure ai servizi o uffici federali a esso subordinati il compito di emanare prescrizioni di natura prevalentemente tecnica o amministrativa.
+<sup>2</sup> Può delegare lʼemanazione di prescrizioni di natura prevalentemente tecnica o amministrativa al DEFR e, nel settore dell’omologazione di prodotti fitosanitari, al Dipartimento federale dellʼinterno o ai suoi servizi, nonché a uffici federali subordinati.[^244]
 
-###### Art. 177a[^244] Accordi internazionali
+###### Art. 177a[^245] Accordi internazionali
 
 <sup>1</sup> Il Consiglio federale ha la facoltà di concludere accordi internazionali in ambito agricolo; sono fatti salvi gli accordi sul commercio di prodotti agricoli.
 
@@ -1945,7 +1945,7 @@ L’UFAG può, d’intesa con gli altri uffici e servizi federali interessati, c
 - f. i pagamenti diretti, i provvedimenti di sostegno del mercato e i contributi di valorizzazione nelle enclave e nel Principato del Liechtenstein che sono in relazione con l’applicazione della presente legge e delle prescrizioni rilevanti per l’agricoltura della legislazione sulle epizoozie, sulla protezione degli animali, sulla protezione delle acque, sulla protezione dell’ambiente o sulla protezione della natura e del paesaggio;
 - g. i progetti nell’ambito della ricerca agraria internazionale.
 
-###### Art. 177b[^245] Prestazioni commerciali
+###### Art. 177b[^246] Prestazioni commerciali
 
 <sup>1</sup>
 
@@ -1967,7 +1967,7 @@ L’UFAG, le sue stazioni federali sperimentali e di ricerca (art. 114) come pur
 
 <sup>4</sup> Se un Cantone non emana in tempo utile le disposizioni d’esecuzione, il Consiglio federale le emana provvisoriamente.
 
-<sup>5</sup> Per l’esecuzione dei provvedimenti nell’ambito dei pagamenti diretti, i Cantoni utilizzano dati di base definiti, registrano nel sistema d’informazione geografica di cui all’articolo 165*e* le superfici necessarie e i rispettivi utilizzi, nonché gli altri oggetti necessari, e calcolano i contributi per ogni azienda sulla scorta di tali dati.[^246]
+<sup>5</sup> Per l’esecuzione dei provvedimenti nell’ambito dei pagamenti diretti, i Cantoni utilizzano dati di base definiti, registrano nel sistema d’informazione geografica di cui all’articolo 165*e* le superfici necessarie e i rispettivi utilizzi, nonché gli altri oggetti necessari, e calcolano i contributi per ogni azienda sulla scorta di tali dati.[^247]
 
 ###### Art. 179 Alta vigilanza della Confederazione
 
@@ -1985,9 +1985,9 @@ L’UFAG, le sue stazioni federali sperimentali e di ricerca (art. 114) come pur
 
 ###### Art. 181 Controllo
 
-<sup>1</sup> Gli organi d’esecuzione ordinano le misure di controllo e i rilevamenti necessari all’esecuzione della presente legge, delle relative disposizioni d’esecuzione o delle decisioni fondate su di esse.[^247]
+<sup>1</sup> Gli organi d’esecuzione ordinano le misure di controllo e i rilevamenti necessari all’esecuzione della presente legge, delle relative disposizioni d’esecuzione o delle decisioni fondate su di esse.[^248]
 
-<sup>1bis</sup> Il Consiglio federale può emanare prescrizioni affinché nell’esecuzione della presente legge e di altre leggi attinenti all’agricoltura siano garantiti un’attività di controllo uniforme, comune e concertata, nonché il necessario scambio d’informazioni tra gli organi di controllo competenti.[^248]
+<sup>1bis</sup> Il Consiglio federale può emanare prescrizioni affinché nell’esecuzione della presente legge e di altre leggi attinenti all’agricoltura siano garantiti un’attività di controllo uniforme, comune e concertata, nonché il necessario scambio d’informazioni tra gli organi di controllo competenti.[^249]
 
 <sup>2</sup> Le persone, ditte o organizzazioni il cui comportamento scorretto dà adito a controlli, li ostacola o li impedisce sono tenute a coprire i costi che ne risultano.
 
@@ -2000,15 +2000,15 @@ Può fissare emolumenti per i controlli che non danno adito a contestazioni, in 
 - a. i controlli fitosanitari;
 - b. i controlli di sementi e di materiale vegetale;
 - c. le analisi di controllo;
-- d. i controlli degli alimenti per animali.[^249]
+- d. i controlli degli alimenti per animali.[^250]
 
-<sup>5</sup> Può prevedere che all’atto dell’importazione l’importatore sia tenuto a pagare un emolumento per controlli speciali resi necessari da rischi conosciuti o emergenti in relazione a determinati mezzi di produzione agricoli o vegetali.[^250]
+<sup>5</sup> Può prevedere che all’atto dell’importazione l’importatore sia tenuto a pagare un emolumento per controlli speciali resi necessari da rischi conosciuti o emergenti in relazione a determinati mezzi di produzione agricoli o vegetali.[^251]
 
-<sup>6</sup> Può prevedere altri emolumenti, per quanto la Svizzera si sia impegnata a riscuoterli in virtù di un trattato internazionale.[^251]
+<sup>6</sup> Può prevedere altri emolumenti, per quanto la Svizzera si sia impegnata a riscuoterli in virtù di un trattato internazionale.[^252]
 
-###### Art. 182[^252] Perseguimento di infrazioni
+###### Art. 182[^253] Perseguimento di infrazioni
 
-<sup>1</sup> Il Consiglio federale coordina l’esecuzione della legge del 9 ottobre 1992[^253] sulle derrate alimentari, della legge del 18 marzo 2005[^254] sulle dogane e della presente legge; può inoltre obbligare l’Amministrazione federale delle contribuzioni a fornire informazioni.[^255]
+<sup>1</sup> Il Consiglio federale coordina l’esecuzione della legge del 9 ottobre 1992[^254] sulle derrate alimentari, della legge del 18 marzo 2005[^255] sulle dogane e della presente legge; può inoltre obbligare l’Amministrazione federale delle contribuzioni a fornire informazioni.[^256]
 
 <sup>2</sup>
 
@@ -2018,15 +2018,15 @@ Il Consiglio federale istituisce un servizio centrale per l’accertamento di in
 - b. importazione, transito ed esportazione di prodotti agricoli;
 - c. dichiarazione della provenienza e dei metodi di produzione.
 
-###### Art. 183[^256] Obbligo di informare
+###### Art. 183[^257] Obbligo di informare
 
 Nella misura necessaria all’esecuzione della presente legge, delle relative disposizioni d’esecuzione o delle decisioni su di esse fondate, ogni persona è tenuta a fornire agli organi competenti in particolare le informazioni richieste, nonché a presentare e consegnare provvisoriamente i documenti giustificativi per permetterne la verifica; inoltre, ogni persona è tenuta a consentire l’accesso all’azienda, ai locali amministrativi e ai magazzini e a permettere l’esame dei libri contabili e della corrispondenza nonché il prelievo di campioni
 
-###### Art. 184[^257] Assistenza amministrativa fra le autorità
+###### Art. 184[^258] Assistenza amministrativa fra le autorità
 
 L’UFAG e le autorità della Confederazione, dei Cantoni e dei Comuni si prestano reciproca assistenza e si scambiano tutte le informazioni necessarie all’adempimento dei loro compiti.
 
-###### Art. 185 Dati per l’esecuzione, monitoraggio e valutazione[^258]
+###### Art. 185 Dati per l’esecuzione, monitoraggio e valutazione[^259]
 
 <sup>1</sup>
 
@@ -2037,9 +2037,9 @@ Al fine di disporre delle basi necessarie all’esecuzione della legge e al cont
 - c. per l’osservazione della situazione di mercato;
 - d. quale contributo per la valutazione delle ripercussioni dell’agricoltura sulle basi esistenziali naturali e sulla cura del paesaggio rurale.
 
-<sup>1bis</sup> La Confederazione effettua un monitoraggio sulla situazione economica, ecologica e sociale dell’agricoltura e sulle prestazioni d’interesse generale fornite dall’agricoltura.[^259]
+<sup>1bis</sup> La Confederazione effettua un monitoraggio sulla situazione economica, ecologica e sociale dell’agricoltura e sulle prestazioni d’interesse generale fornite dall’agricoltura.[^260]
 
-<sup>1ter</sup> Valuta l’efficacia dei provvedimenti presi in virtù della presente legge.[^260]
+<sup>1ter</sup> Valuta l’efficacia dei provvedimenti presi in virtù della presente legge.[^261]
 
 <sup>2</sup> Il Consiglio federale può adottare disposizioni allo scopo di armonizzare il rilevamento e la registrazione di dati e per ottenere una statistica agricola uniforme.
 
@@ -2047,7 +2047,7 @@ Al fine di disporre delle basi necessarie all’esecuzione della legge e al cont
 
 <sup>4</sup> L’organo federale responsabile può elaborare a scopi statistici i dati rilevati.
 
-<sup>5</sup> e <sup>6</sup> ...[^261]
+<sup>5</sup> e <sup>6</sup> ...[^262]
 
 ###### Art. 186 Commissione consultiva
 
@@ -2055,41 +2055,41 @@ Il Consiglio federale istituisce una commissione consultiva permanente di 15 mem
 
 ## Capitolo 2: Disposizioni transitorie
 
-###### Art. 187 Disposizioni transitorie concernenti la legge sull’agricoltura[^262]
+###### Art. 187 Disposizioni transitorie concernenti la legge sull’agricoltura[^263]
 
 <sup>1</sup> Le disposizioni abrogate nell’allegato alla presente legge rimangono applicabili a tutte le fattispecie intervenute durante la loro validità ad eccezione delle prescrizioni procedurali.
 
-<sup>2</sup> a <sup>9</sup> ...[^263]
+<sup>2</sup> a <sup>9</sup> ...[^264]
 
 <sup>10</sup> La prova che le esigenze ecologiche sono rispettate (art. 70 cpv. 2) è applicabile al più tardi cinque anni dopo l’entrata in vigore della presente legge.
 
-<sup>11</sup> a <sup>13</sup>... [^264]
+<sup>11</sup> a <sup>13</sup>... [^265]
 
-<sup>14</sup> Il Consiglio federale emana prescrizioni sul ritiro degli anticipi concessi all’organismo comune secondo l’articolo 1 capoverso 2 della legge federale del 27 giugno 1969[^265] sulla commercializzazione del formaggio. I dipartimenti e gli uffici designati a tal fine dal Consiglio federale sono abilitati a dare istruzioni all’organismo comune sulla realizzazione degli attivi e sull’adempimento degli obblighi; le prestazioni della Confederazione presuppongono il rispetto di tali istruzioni. La scelta dei liquidatori che l’organismo comune deve nominare è subordinata all’approvazione del dipartimento designato a tale scopo dal Consiglio federale. La Confederazione copre i costi di liquidazione dell’organismo comune. Il Consiglio federale vigila affinché i responsabili di quest’ultimo non traggano profitto dalla liquidazione; parimenti, decide in quale misura il capitale azionario debba essere rimborsato.
+<sup>14</sup> Il Consiglio federale emana prescrizioni sul ritiro degli anticipi concessi all’organismo comune secondo l’articolo 1 capoverso 2 della legge federale del 27 giugno 1969[^266] sulla commercializzazione del formaggio. I dipartimenti e gli uffici designati a tal fine dal Consiglio federale sono abilitati a dare istruzioni all’organismo comune sulla realizzazione degli attivi e sull’adempimento degli obblighi; le prestazioni della Confederazione presuppongono il rispetto di tali istruzioni. La scelta dei liquidatori che l’organismo comune deve nominare è subordinata all’approvazione del dipartimento designato a tale scopo dal Consiglio federale. La Confederazione copre i costi di liquidazione dell’organismo comune. Il Consiglio federale vigila affinché i responsabili di quest’ultimo non traggano profitto dalla liquidazione; parimenti, decide in quale misura il capitale azionario debba essere rimborsato.
 
-<sup>15</sup> L’articolo 55 entrerà in vigore soltanto dopo l’abrogazione della legge del 20 marzo 1959[^266] sui cereali.
+<sup>15</sup> L’articolo 55 entrerà in vigore soltanto dopo l’abrogazione della legge del 20 marzo 1959[^267] sui cereali.
 
-###### Art. 187a[^267]
+###### Art. 187a[^268]
 
-###### Art. 187b[^268] Disposizioni transitorie relative alla modifica del 20 giugno 2003
+###### Art. 187b[^269] Disposizioni transitorie relative alla modifica del 20 giugno 2003
 
-<sup>1</sup> a <sup>4</sup>...[^269]
+<sup>1</sup> a <sup>4</sup>...[^270]
 
-<sup>5</sup> L’articolo 138 entra in vigore soltanto con l’entrata in vigore della legge del 13 dicembre 2002[^270] sulla formazione professionale.
+<sup>5</sup> L’articolo 138 entra in vigore soltanto con l’entrata in vigore della legge del 13 dicembre 2002[^271] sulla formazione professionale.
 
-<sup>6</sup> e <sup>7</sup>...[^271]
+<sup>6</sup> e <sup>7</sup>...[^272]
 
-<sup>8</sup> …[^272]
+<sup>8</sup> ...[^273]
 
-###### Art. 187c[^273] Disposizioni transitorie relative alla modifica del 22 giugno 2007
+###### Art. 187c[^274] Disposizioni transitorie relative alla modifica del 22 giugno 2007
 
 <sup>1</sup> I vini dell’annata 2007 e anteriori possono essere prodotti ed etichettati secondo il diritto anteriore. Possono essere distribuiti ai consumatori fino a esaurimento delle scorte.
 
-<sup>2</sup> ... [^274]
+<sup>2</sup> ... [^275]
 
-###### Art. 187d[^275] Disposizioni transitorie della modifica del 22 marzo 2013
+###### Art. 187d[^276] Disposizioni transitorie della modifica del 22 marzo 2013
 
-<sup>1</sup> Entro il 30 giugno 2016 il Consiglio federale presenta un rapporto in cui definisce una metodica per valutare l’utilità delle piante geneticamente modificate. Tale metodica dovrà permettere di valutare se, rispetto ai prodotti agricoli e ai mezzi di produzione tradizionali, le piante geneticamente modificate sono vantaggiose per la produzione, i consumatori e l’ambiente. Sulla base della metodica elaborata, il Consiglio federale presenta un bilancio costi-benefici delle piante geneticamente modificate esistenti in Svizzera al momento dell’entrata in vigore della modifica del 22 marzo 2013*[^276]* della presente legge.
+<sup>1</sup> Entro il 30 giugno 2016 il Consiglio federale presenta un rapporto in cui definisce una metodica per valutare l’utilità delle piante geneticamente modificate. Tale metodica dovrà permettere di valutare se, rispetto ai prodotti agricoli e ai mezzi di produzione tradizionali, le piante geneticamente modificate sono vantaggiose per la produzione, i consumatori e l’ambiente. Sulla base della metodica elaborata, il Consiglio federale presenta un bilancio costi-benefici delle piante geneticamente modificate esistenti in Svizzera al momento dell’entrata in vigore della modifica del 22 marzo 2013*[^277]* della presente legge.
 
 <sup>2</sup> Entro la fine del 2014 il Consiglio federale definisce, d’intesa con i Cantoni e le categorie, gli obiettivi e le strategie relativi alla diagnosi e alla sorveglianza della resistenza agli antibiotici, nonché alla riduzione del loro impiego.
 
@@ -2111,9 +2111,9 @@ Nel formulare gli obiettivi e le strategie conformemente al capoverso 2, occorre
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> Gli articoli 40–42 si applicano fino al 31 dicembre 2008.[^277]
+<sup>3</sup> Gli articoli 40–42 si applicano fino al 31 dicembre 2008.[^278]
 
-Data dell’entrata in vigore: [^278] 1° gennaio 1999<br>Articoli 28 a 45 e lettere l a n dell’allegato: 1° maggio 1999<br>Articolo 160 capoverso 7 e numero 7 dell’allegato: 1° agosto 1999
+Data dell’entrata in vigore: [^279] 1° gennaio 1999<br>Articoli 28 a 45 e lettere l a n dell’allegato: 1° maggio 1999<br>Articolo 160 capoverso 7 e numero 7 dell’allegato: 1° agosto 1999
 
 Allegato
 
@@ -2123,24 +2123,24 @@ Allegato
 
 Sono abrogati:
 
-- a. il decreto federale del 20 giugno 1939[^279] che accorda un sussidio ai Cantoni di Svitto e di Glarona per la costruzione della strada del Pragel tra Hintertal e Vorauen;
-- b. il decreto federale del 25 settembre 1941[^280] che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
-- c. la legge sull’agricoltura del 3 ottobre 1951[^281]; è fatto salvo l’articolo 187 capoverso 7 della presente legge;
-- d. la legge federale del 14 dicembre 1979[^282] istituente contributi per la gestione del suolo agricolo in condizioni difficili;
-- e. il decreto federale del 28 marzo 1952[^283] che assegna sussidi per i lavori di bonifica fondiaria resi necessari dalle devastazioni cagionate dalle forze della natura;
-- f. la legge federale del 23 marzo 1962[^284] sui crediti agricoli di investimento e gli aiuti per la conduzione aziendale agricola;
-- g. il decreto sullo zucchero del 23 giugno 1989[^285];
-- h. il decreto federale del 19 giugno 1992[^286] sulla viticoltura;
-- i. la legge federale del 15 giugno 1962[^287] sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
-- k. la legge federale del 28 giugno 1974[^288] sui contributi ai tenutari di bestiame nella regione di montagna e nella zona prealpina collinare;
-- l. il decreto del 29 settembre 1953[^289] sullo statuto del latte;
-- m. il decreto federale del 16 dicembre 1988[^290] sull’economia lattiera;
-- n. il disciplinamento del mercato caseario del 27 giugno 1969[^291];
-- o. la legge federale del 21 dicembre 1960[^292] sui prezzi delle merci protette e la cassa di compensazione dei prezzi delle uova e dei prodotti di uova.
+- a. il decreto federale del 20 giugno 1939[^280] che accorda un sussidio ai Cantoni di Svitto e di Glarona per la costruzione della strada del Pragel tra Hintertal e Vorauen;
+- b. il decreto federale del 25 settembre 1941[^281] che accorda un sussidio al Cantone di San Gallo per la bonifica della pianura del Reno;
+- c. la legge sull’agricoltura del 3 ottobre 1951[^282]; è fatto salvo l’articolo 187 capoverso 7 della presente legge;
+- d. la legge federale del 14 dicembre 1979[^283] istituente contributi per la gestione del suolo agricolo in condizioni difficili;
+- e. il decreto federale del 28 marzo 1952[^284] che assegna sussidi per i lavori di bonifica fondiaria resi necessari dalle devastazioni cagionate dalle forze della natura;
+- f. la legge federale del 23 marzo 1962[^285] sui crediti agricoli di investimento e gli aiuti per la conduzione aziendale agricola;
+- g. il decreto sullo zucchero del 23 giugno 1989[^286];
+- h. il decreto federale del 19 giugno 1992[^287] sulla viticoltura;
+- i. la legge federale del 15 giugno 1962[^288] sulla vendita di bestiame; è fatto salvo l’articolo 187 capoverso 9 della presente legge;
+- k. la legge federale del 28 giugno 1974[^289] sui contributi ai tenutari di bestiame nella regione di montagna e nella zona prealpina collinare;
+- l. il decreto del 29 settembre 1953[^290] sullo statuto del latte;
+- m. il decreto federale del 16 dicembre 1988[^291] sull’economia lattiera;
+- n. il disciplinamento del mercato caseario del 27 giugno 1969[^292];
+- o. la legge federale del 21 dicembre 1960[^293] sui prezzi delle merci protette e la cassa di compensazione dei prezzi delle uova e dei prodotti di uova.
 
 ## Modifica del diritto vigente
 
-...[^293]
+...[^294]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. II 6 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
@@ -2174,9 +2174,9 @@ Sono abrogati:
 [^30]: Introdotto dal n. I della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^31]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
 [^32]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^33]: Introdotto dell’all. n. 7 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^33]: Introdotto dall’all. n. 7 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^34]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
-[^35]: Introdotto dell’all. n. 7 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^35]: Introdotto dall’all. n. 7 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^36]: RS 232.11
 [^37]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
 [^38]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
@@ -2312,7 +2312,7 @@ Sono abrogati:
 [^168]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^169]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^170]: Nuovo testo giusta il n. I 6.5 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^171]: Abrogati dall’all. n. II 5 della alla LF del 13 dic. 2002 sulla formazione professionale, con effetto dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
+[^171]: Abrogati dall’all. n. II 5 della LF del 13 dic. 2002 sulla formazione professionale, con effetto dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
 [^172]: Originaria sez. 4 del cap. 2. Nuovo testo giusta l’all. n. II 5 della LF del 13 dic. 2002 sulla formazione professionale, in vigore dal 1° gen. 2004 (RU 2003 4557; FF 2000 4957).
 [^173]: Nuovo testo giusta il n. II 29 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^174]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
@@ -2328,7 +2328,7 @@ Sono abrogati:
 [^184]: Introdotto dall’all. n. 8 della L sull’ingegneria genetica del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 [^185]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^186]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^187]: Introdotto dal n. I della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Abrogato dell’all. n. 5 della LF del 18 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^187]: Introdotto dal n. I della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Abrogato dall’all. n. 5 della LF del 18 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
 [^188]: Introdotta dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^189]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
 [^190]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
@@ -2350,7 +2350,7 @@ Sono abrogati:
 [^206]: Concerne la divisione Sicurezza delle derrate alimentari dell’UFSP, dal 1° gen. 2014 integrata nell’USAV.
 [^207]: Concerne la divisione Sicurezza delle derrate alimentari dell’UFSP, dal 1° gen. 2014 integrata nell’USAV.
 [^208]: RS 510.62
-[^209]: Introdotto dal n. II della LF del 19 giu. 2020, in vigore dal 1° gen. 2021, il cpv. 2 entra in vigore in un secondo tempo (RU 2020 5749; FF 2019 3451).
+[^209]: Introdotto dal n. II della LF del 19 giu. 2020, in vigore dal 1° gen. 2021, cpv. 2 dal 1° gen. 2022 (RU 2020 5749; 2021 680; FF 2019 3451).
 [^210]: RS 916.40
 [^211]: RS 172.220.1
 [^212]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
@@ -2383,55 +2383,56 @@ Sono abrogati:
 [^239]: Abrogata dal n. I della LF del 22 giu. 2007, con effetto dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
 [^240]: RS 313.0
 [^241]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
-[^242]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^242]: Introdotto dal n. I della LF del 22 mar. 2013 (RU 2013 3463; FF 2012 1757). Nuovo testo giusta il n. I 33 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^243]: RS 616.1
-[^244]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
-[^245]: Introdotto dell’all. n. 5 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^246]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^247]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^248]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^249]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^244]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 759).
+[^245]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
+[^246]: Introdotto dall’all. n. 5 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^247]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^248]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
+[^249]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
 [^250]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^251]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^252]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
-[^253]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
-[^254]: RS 631.0
-[^255]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^256]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^252]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^253]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
+[^254]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
+[^255]: RS 631.0
+[^256]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
 [^257]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^258]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^259]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^259]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^260]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^261]: Introdotti dal n. I della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^262]: Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
-[^263]: Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^261]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^262]: Introdotti dal n. I della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^263]: Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali, in vigore dal 1° lug. 2001 (RU 2001 1539; FF 1999 8173).
 [^264]: Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^265]: [RU 1969 1067,1991 857 all. n. 32, 1993 901 all. n. 28]
-[^266]: Questa L è abrogata dal 1° lug. 2001.
-[^267]: Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali (RU 2001 1539; FF 1999 8173). Abrogato dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^268]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
-[^269]: Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^270]: RS 412.10
-[^271]: Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^272]: Introdotto dal n. I 15 della LF del 19 dic. 2003 sul programma di sgravio 2003 (RU 2004 1633; FF 2003 4857). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^273]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^274]: Abrogato dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^275]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^276]: RU 2013 3463
-[^277]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^278]: DCF del 7 dic. 1998
-[^279]: [CS 4 1068]
-[^280]: [CS 4 1017]
-[^281]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1971 1461 in fine, disp. fin. e trans. tit. X art. 6 n. 7, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 2611 857 all. n. 25, 1992 1860 art. 75 n. 5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15]
-[^282]: [RU 1980 679, 1991 857 all. n. 26, 1992 2104 II 1, 1997 1190 II 1]
-[^283]: [RU 1952 585]
-[^284]: [RU 1962 1323, 1967 806, 1972 2532, 1977 2249, 1991 362 II 52 857 all. n. 27, 1992 288 all. n. 47 2104]
-[^285]: [RU 1989 1904, 1992 288 all. n. 50, 1995 1988]
-[^286]: [RU 1992 1986, 1997 1216]
-[^287]: [RU 1962 1191, 1977 2249 I 941, 1978 1407, 1991 857 all. n. 29, 1992 288 all. n. 52, 1993 325 I 13]
-[^288]: [RU 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 all. n. 30, 1992 2104 II 2, 1997 1190 II 3]
-[^289]: [RU 1953 1172, 1957 591 II 2, 1969 1074, 1971 1597, 1979 1414 1857 all. n. 29, 1989 504 art. 33 lett. c, 1992 288 all. n. 54, 1994 1648, 1995 2075]
-[^290]: [RU 1989 504, 1991 857 all. n. 31, 1992 288 all. n. 55, 1993 325 n. 14, 1994 1634 I 4, 1995 2077]
-[^291]: [RU 1969 1067,1991 325 all. n. 32,1993 901 all. n. 28]
-[^292]: [RU 1961 273, 1987 2324, 1993 901 all. n. 30, 1995 2097]
-[^293]: Le mod. possono essere consultate alla RU 1998 3033.
+[^265]: Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^266]: [RU 1969 1067,1991 857 all. n. 32, 1993 901 all. n. 28]
+[^267]: Questa L è abrogata dal 1° lug. 2001.
+[^268]: Introdotto dal n. III della LF del 24 mar. 2000 concernente l’abrogazione della L sui cereali (RU 2001 1539; FF 1999 8173). Abrogato dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^269]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4217; FF 2002 4208 6458).
+[^270]: Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^271]: RS 412.10
+[^272]: Abrogati dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^273]: Introdotto dal n. I 15 della LF del 19 dic. 2003 sul programma di sgravio 2003 (RU 2004 1633; FF 2003 4857). Abrogato dal n. I della LF del 22 giu. 2007, con effetto dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
+[^274]: Introdotto dal n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
+[^275]: Abrogato dal n. I della LF del 22 mar. 2013, con effetto dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^276]: Introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^277]: RU 2013 3463
+[^278]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
+[^279]: DCF del 7 dic. 1998
+[^280]: [CS 4 1068]
+[^281]: [CS 4 1017]
+[^282]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1971 1461 in fine, disp. fin. e trans. tit. X art. 6 n. 7, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 2611 857 all. n. 25, 1992 1860 art. 75 n. 5 1986 art. 36 cpv. 1, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15]
+[^283]: [RU 1980 679, 1991 857 all. n. 26, 1992 2104 II 1, 1997 1190 II 1]
+[^284]: [RU 1952 585]
+[^285]: [RU 1962 1323, 1967 806, 1972 2532, 1977 2249, 1991 362 II 52 857 all. n. 27, 1992 288 all. n. 47 2104]
+[^286]: [RU 1989 1904, 1992 288 all. n. 50, 1995 1988]
+[^287]: [RU 1992 1986, 1997 1216]
+[^288]: [RU 1962 1191, 1977 2249 I 941, 1978 1407, 1991 857 all. n. 29, 1992 288 all. n. 52, 1993 325 I 13]
+[^289]: [RU 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 all. n. 30, 1992 2104 II 2, 1997 1190 II 3]
+[^290]: [RU 1953 1172, 1957 591 II 2, 1969 1074, 1971 1597, 1979 1414 1857 all. n. 29, 1989 504 art. 33 lett. c, 1992 288 all. n. 54, 1994 1648, 1995 2075]
+[^291]: [RU 1989 504, 1991 857 all. n. 31, 1992 288 all. n. 55, 1993 325 n. 14, 1994 1634 I 4, 1995 2077]
+[^292]: [RU 1969 1067,1991 325 all. n. 32,1993 901 all. n. 28]
+[^293]: [RU 1961 273, 1987 2324, 1993 901 all. n. 30, 1995 2097]
+[^294]: Le mod. possono essere consultate alla RU 1998 3033.
