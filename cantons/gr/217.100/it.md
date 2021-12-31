@@ -3,17 +3,17 @@ jurisdiction: "GR"
 number: "217.100"
 title: "Verordnung über das Grundbuch im Kanton Graubünden"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48966/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242147/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9239"
 format: "pdf"
 ---
 
 217.100
 
-Ordinanza concernente il registro fondiario nel Cantone dei
-Grigioni (OCRF)
-del 20 ottobre 2014 (stato 1 gennaio 2015)
+Ordinanza concernente il registro fondiario nel Cantone
+dei Grigioni (OCRF)
+del 20 ottobre 2014 (stato 1 gennaio 2022)
 
 emanata dal Governo il 20 ottobre 2014
 visto l'art. 45 della Costituzione cantonale1)
@@ -32,7 +32,7 @@ La domanda di unione di più comuni in un circondario del registro fondiario va
 presentata al servizio specializzato.
 2
 Il servizio specializzato coordina la corrispondente decisione con l'approvazione
-dello statuto secondo la legge sui comuni 2).
+dello statuto secondo la legge sui comuni2).
 Art. 3
 Comunicazione della nomina
 1
@@ -57,7 +57,7 @@ CSC 175.050
 217.100
 2
 
-Il circondario del registro fondiario deve presentare la domanda di eccezione al ser vizio specializzato prima di nominare la persona.
+Il circondario del registro fondiario deve presentare la domanda di eccezione al servizio specializzato prima di nominare la persona.
 Art. 5
 Riconoscimento di certificati equivalenti
 1
@@ -84,17 +84,17 @@ l'ufficio del registro fondiario può richiedere una traduzione a spese della pa
 Art. 8
 Titoli ipotecari annullati
 1
-Se dopo l'annullamento, l'avente diritto non chiede la consegna del titolo ipotecario, quest'ultimo viene conservato insieme al giustificativo della cancellazione del ti tolo ipotecario.
+Se dopo l'annullamento, l'avente diritto non chiede la consegna del titolo ipoteca rio, quest'ultimo viene conservato insieme al giustificativo della cancellazione del titolo ipotecario.
 2
 I titoli ipotecari annullati possono essere distrutti una volta trascorsi dieci anni
 dall'annullamento.
 Art. 9
 Restrizioni della proprietà fondate sul diritto pubblico
 1
-Il servizio specializzato stabilisce un elenco dei casi di specie da menzionare di di ritto cantonale e comunale secondo l'articolo 962 del Codice civile svizzero (CC)1) e
+Il servizio specializzato stabilisce un elenco dei casi di specie da menzionare di diritto cantonale e comunale secondo l'articolo 962 del Codice civile svizzero (CC)3) e
 lo comunica alla Confederazione.
 
-1)
+3)
 
 2
 
@@ -109,6 +109,17 @@ registro fondiario. I costi d'assicurazione vengono addebitati proporzionalmente
 circondari del registro fondiario.
 
 3. Registro fondiario informatizzato
+Art. 10a *
+Accesso pubblico per via elettronica
+1
+L'accesso pubblico per via elettronica ai dati del libro mastro ottenibili senza far
+valere un interesse avviene esclusivamente tramite il centro di geodati cantonale.
+2
+La protezione da interrogazioni in serie viene garantita in generale mediante una
+domanda di sicurezza nonché un limite di dieci interrogazioni riferite a fondi per
+giorno.
+3
+Se le interrogazioni vengono effettuate dopo un'autenticazione, vale un limite massimo di 50 interrogazioni riferite a fondi per giorno.
 Art. 11
 Comunicazione elettronica
 1
@@ -133,6 +144,10 @@ significato
 devono essere invitate a notificare ciò per iscritto all'ufficio del registro fondiario.
 3
 Il termine di notifica è di almeno due mesi a contare dalla prima pubblicazione.
+
+3
+
+217.100
 Art. 13
 Notifiche
 1
@@ -145,12 +160,7 @@ Epurazione
 1
 L'ufficio del registro fondiario evade le notifiche pervenute insieme agli interessati
 al rapporto giuridico.
-
-3
-
-217.100
 2
-
 Se vi sono iscrizioni che necessitano di un rinnovo, di una modifica o di un'aggiunta, l'ufficio del registro fondiario invita all'epurazione gli interessati al rapporto giuridico.
 Art. 15
 2. Trascrizione
@@ -188,7 +198,12 @@ che propone la modifica di un'iscrizione;
 b)
 alla persona che contesta del tutto o in parte un diritto eseguito nel registro
 fondiario.
+
+4
+
+217.100
 3
+
 Assieme all'assegnazione del ruolo di parte attrice, l'organo di vigilanza fissa un
 termine adeguato per promuovere la causa dinanzi al tribunale competente.
 4
@@ -197,10 +212,6 @@ ruolo di parte attrice.
 5
 Nella determinazione del termine si deve, per il caso di proposizione dell'azione, richiamare l'attenzione sulla possibilità di sicurezza mediante un'iscrizione provvisoria
 ai sensi dell'articolo 961 CC.
-
-4
-
-217.100
 Art. 18
 Pubblicazione dell'ultimazione
 1
@@ -219,7 +230,7 @@ Opposizione
 1
 Per le opposizioni fa stato per analogia la procedura secondo gli articoli 14 – 17.
 2
-L'ufficio del registro fondiario non entra nel merito di istanze già trattate nella procedura di epurazione ed emana una decisione impugnabile.
+L'ufficio del registro fondiario non entra nel merito di istanze già trattate nella pro cedura di epurazione ed emana una decisione impugnabile.
 
 5. Elenchi dei diritti a quota
 Art. 20
@@ -238,7 +249,12 @@ Esame
 1
 Il certificato di abilitazione per ufficiali del registro fondiario e per i loro supplenti
 viene conseguito sostenendo e superando un esame.
+
+5
+
+217.100
 2
+
 Dall'esame deve risultare che il candidato possiede le cognizioni e le capacità ne cessarie a esercitare la professione di ufficiale del registro fondiario.
 3
 Lo svolgimento dell'esame viene delegato a una commissione d'esame.
@@ -249,12 +265,7 @@ L'organo di vigilanza nomina il presidente, due membri e tre supplenti.
 2
 L'organo di vigilanza può nominare in aggiunta un segretario della commissione
 d'esame.
-
-5
-
-217.100
 3
-
 I membri della commissione d'esame sono indennizzati secondo il dispendio di
 tempo conformemente all'ordinanza sulle tasse degli uffici del registro fondiario.
 Art. 23
@@ -294,23 +305,26 @@ a)
 concetti giuridici generali;
 b)
 diritto delle persone, diritto di famiglia, diritto successorio e diritti reali, compreso il diritto concernente il registro fondiario e il notariato;
+
+6
+
+217.100
 c)
+
+d)
+
 disposizioni generali del Codice delle obbligazioni, singoli rapporti contrattuali, diritto delle società, diritto del registro di commercio, diritto fiscale,
 nonché diritto delle esecuzioni e dei fallimenti, se importanti per la tenuta e il
 notariato del registro fondiario;
-d)
 atti normativi federali, cantonali e comunali concernenti la tenuta e il notariato
 del registro fondiario.
+
 Art. 27
 Svolgimento degli esami
 1
 L'esame scritto dura complessivamente almeno otto ore e consiste nell'elaborazione
 di diversi casi pratici.
-6
-
-217.100
 2
-
 La commissione d'esame disciplina lo svolgimento e definisce i mezzi ausiliari ammessi.
 3
 Vengono messi a disposizione mezzi ausiliari elettronici. Un loro utilizzo abusivo
@@ -346,66 +360,77 @@ ulteriore esame.
 Art. 29
 Rimedi giuridici
 1
-Contro le decisioni della commissione d'esame è data facoltà di ricorso al Tribunale
-amministrativo entro 30 giorni.
+Contro le decisioni della commissione d'esame è data facoltà di ricorso al Tribunale amministrativo entro 30 giorni.
 
+7
+
+217.100
 7. Disposizioni finali
 Art. 30
 Abrogazione del diritto previgente
 1
 L'ordinanza sull'abilitazione degli ufficiali del registro fondiario del 3 settembre
-1990 è abrogata1).
+1990 è abrogata4).
 2
 L'ordinanza sull'impianto e la tenuta di elenchi dei diritti a quota delle corporazioni
-del 20 maggio 1997 è abrogata2).
+del 20 maggio 1997 è abrogata5).
 Art. 31
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2015.
-1)
-2)
+
+4)
+5)
+
+8
 
 AGS 1990, 2367
 AGS 1997, 3876
-
-7
 
 217.100
 
 Tabella modifiche - Secondo decisione
 Decisione
 20.10.2014
-
-8
+30.11.2021
 
 Entrata in vigore
 01.01.2015
+01.01.2022
 
 Elemento
 atto normativo
+Art. 10a
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
--
+2021-043
+
+9
 
 217.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 10a
+
+10
 
 Decisione
 20.10.2014
+30.11.2021
 
 Entrata in vigore
 01.01.2015
+01.01.2022
 
 Cambiamento
 prima versione
+introduzione
 
 Rimando AGS
--
-
-9
+2021-043
