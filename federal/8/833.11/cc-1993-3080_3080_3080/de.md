@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärversicherung
 
 (MVV)
 
-vom 10. November 1993 (Stand am 1. Januar 2021)
+vom 10. November 1993 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -336,7 +336,7 @@ Der Barwert der Rente wird auf der Basis des Jahresrentenansatzes berechnet, der
 
 ###### Art. 28a Prämie für Leistungen bei Krankheit
 
-<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 355 Franken.[^74]
+<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 365 Franken.[^74]
 
 <sup>2</sup>
 
@@ -352,7 +352,7 @@ Bei beruflich Versicherten, deren Lohn in einer der folgenden Bandbreiten liegt,
 
 ###### Art. 28b[^76] Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten
 
-Der Zuschlag zur Prämie für Leistungen bei Krankheit, der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten (freiwillig Versicherte) vorgesehen ist, beträgt 40 Franken pro Monat.
+Der Zuschlag zur Prämie für Leistungen bei Krankheit, der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten (freiwillig Versicherte) vorgesehen ist, beträgt 46 Franken pro Monat.
 
 ###### Art. 28c Prämienerhebung bei beruflich Versicherten
 
@@ -572,9 +572,9 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 [^71]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^72]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^73]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6345).
-[^74]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5303).
+[^74]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 655).
 [^75]: SR 172.220.111.3
-[^76]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5303).
+[^76]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 655).
 [^77]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
 [^78]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^79]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3937).
@@ -598,7 +598,7 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 [^97]: SR 510.10
 [^98]: Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005 (AS 2005 2885).
 [^99]: Ursprünglich 5. Abschn.
-[^100]: [AS 1964 265, 1971 994, 1983 1826, 1992 2100]
-[^101]: [AS 1968 606, 1979 14]
+[^100]: [AS 1964 265; 1971 994; 1983 1826; 1992 2100]
+[^101]: [AS 1968 606; 1979 14]
 [^102]: Aufgehoben durch Ziff. IV 54 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [^103]: Aufgehoben durch Ziff. I der V vom 19. Nov. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1997 2751).
