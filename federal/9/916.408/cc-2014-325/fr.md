@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Ordonnance du 6 juin 2014 concernant les systèmes d'information du service vétérinaire public (OSIVét)"
 short: "OSIVét"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-325-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-325-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant les systèmes d’information <br>du service vétérin
 
 (OSIVét)
 
-du 6 juin 2014 (Etat le 1<sup>er</sup> avril 2021)
+du 6 juin 2014 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -62,7 +62,7 @@ Au sens de la présente ordonnance, on entend par:
 - f. *tiers mandatés:* personnes ou organisations auxquelles l’autorité compétente recourt pour accomplir sous contrat certaines tâches d’exécution prescrites par les législations en matière de santé animale, de protection des animaux et d’hygiène des denrées alimentaires;
 - g. *production primaire:* production de denrées alimentaires et d’aliments pour animaux non transformés.
 
-###### Art. 3[^7] Tâches de l’OSAV et de l’OFAG
+###### Art. 3[^7] Tâches de l’OSAV[^8]
 
 <sup>1</sup>
 
@@ -73,23 +73,23 @@ L’OSAV:
 - c. édicte les directives techniques visées à l’art. 30;
 - d. conclut des conventions d’utilisation avec les cantons;
 - e. établit le budget et les comptes annuels pour ASAN et ALIS;
-- f. conclut pour ASAN et ALIS des conventions avec les fournisseurs de prestations qui mettent à disposition l’infrastructure et les prestations informatiques.
+- f.[^9] conclut pour ASAN, ALIS et Fleko des conventions avec les fournisseurs de prestations qui mettent à disposition l’infrastructure et les prestations informatiques.
 
-<sup>2</sup> L’OFAG conclut une convention avec le prestataire de services pour Fleko, qui fournit l’infrastructure et les services informatiques.
+<sup>2</sup> …[^10]
 
 ###### Art. 4 Services ayant un droit d’accès
 
-Les services et les personnes mentionnés ci-dessous peuvent traiter en ligne les données d’ASAN, d’ALIS et de Fleko dans les limites de leurs tâches légales:[^8]
+Les services et les personnes mentionnés ci-dessous peuvent traiter en ligne les données d’ASAN, d’ALIS et de Fleko dans les limites de leurs tâches légales:[^11]
 
 - a. l’OSAV: afin de garantir la sécurité et l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et la qualité de la production primaire;
 - b. l’OFAG: afin de garantir la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et la qualité de la production primaire;
 - c. l’Administration fédérale des douanes (AFD): afin de garantir la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et la qualité de la production primaire eu égard aux marchandises transportées dans le territoire douanier suisse ou hors de celui-ci;
 - d. l’Office fédéral de l’environnement (OFEV): afin de garantir la santé et la protection des animaux sauvages;
 - e. l’Unité fédérale pour la filière alimentaire (UFAL): afin de garantir la surveillance de l’exécution de la législation phytosanitaire et des législations relatives aux aliments pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires;
-- f.[^9] les autorités d’exécution cantonales: d’une part afin de remplir leurs tâches d’exécution concernant la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et la qualité de la production primaire, et afin de remplir leurs tâches dans ce domaine, d’autre part afin de corriger les données;
+- f.[^12] les autorités d’exécution cantonales: d’une part afin de remplir leurs tâches d’exécution concernant la sécurité et l’hygiène des denrées alimentaires, la protection contre la tromperie, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et la qualité de la production primaire, et afin de remplir leurs tâches dans ce domaine, d’autre part afin de corriger les données;
 - g. les tiers mandatés: afin d’exécuter les tâches pour lesquelles ils sont mandatés, dans la mesure où les conditions de l’art. 11 sont remplies;
-- h.[^10] les laboratoires agréés: afin de remplir leur devoir d’annonce, de rectifier des données erronées et d’informer sur les prélèvements effectués par les autorités d’exécution;
-- i.[^11] les collaborateurs du service technique et les administrateurs d’ASAN, d’ALIS et de Fleko: afin de garantir le bon fonctionnement des systèmes, de remédier aux pannes, d’attribuer les droits d’accès et d’apporter un soutien aux utilisateurs.
+- h.[^13] les laboratoires agréés: afin de remplir leur devoir d’annonce, de rectifier des données erronées et d’informer sur les prélèvements effectués par les autorités d’exécution;
+- i.[^14] les collaborateurs du service technique et les administrateurs d’ASAN, d’ALIS et de Fleko: afin de garantir le bon fonctionnement des systèmes, de remédier aux pannes, d’attribuer les droits d’accès et d’apporter un soutien aux utilisateurs.
 
 # Section 2 Système d’information pour les données d’exécution du service vétérinaire public
 
@@ -125,7 +125,7 @@ ASAN contient les types de données suivants:
 
 <sup>2</sup> Dans les cas urgents mentionnés à l’art. 57, al. 2, LFE, l’OSAV peut exiger la saisie de données supplémentaires dans ASAN.
 
-<sup>3</sup> Les autorités cantonales d’exécution et les tiers mandatés saisissent les données de contrôle dans le système d’information pour les données de contrôle (Acontrol) visé aux art. 6 à 9 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture (OSIAgr)[^12] soit directement soit en les téléchargeant à partir des systèmes d’information du canton.
+<sup>3</sup> Les autorités cantonales d’exécution et les tiers mandatés saisissent les données de contrôle dans le système d’information pour les données de contrôle (Acontrol) visé aux art. 6 à 9 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture (OSIAgr)[^15] soit directement soit en les téléchargeant à partir des systèmes d’information du canton.
 
 ###### Art. 8 Accès aux données fixes
 
@@ -159,16 +159,16 @@ L’accès en ligne aux données fixes et aux données d’exécution ne peut ê
 
 Les données d’ASAN peuvent être tirées des systèmes d’information suivants:
 
-- a. le système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) visé aux art. 2 à 5 OSIAgr[^13];
+- a. le système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) visé aux art. 2 à 5 OSIAgr[^16];
 - b. Acontrol;
-- c. la banque de données sur le trafic des animaux (BDTA) visée dans l’ordonnance du 26 octobre 2011 sur la BDTA[^14];
+- c.[^17] la banque de données sur le trafic des animaux (BDTA) visée dans l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux (OId-BDTA)[^18];
 - d. le portail Internet Agate visé aux art. 20 à 22 OSIAgr;
-- e. le Registre des entreprises et des établissements (REE), conformément à l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^15];
+- e. le Registre des entreprises et des établissements (REE), conformément à l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^19];
 - f. le système d’information géographique (SIG) visé aux art. 10 à 13 OSIAgr;
 - g. la Banque de données centrale visée à l’art. 30, al. 2, LFE (banque de données sur les chiens);
 - h. ALIS;
-- i.[^16] le système d’information sur les antibiotiques en médecine vétérinaire ( visé dans l’ordonnance du 31 octobre 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire[^17];
-- j.[^18] Fleko.
+- i.[^20] le système d’information sur les antibiotiques en médecine vétérinaire ( visé dans l’ordonnance du 31 octobre 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire[^21];
+- j.[^22] Fleko.
 
 ###### Art. 13 Service technique
 
@@ -204,7 +204,7 @@ Le comité mixte:
 
 <sup>5</sup> Il peut faire appel à des experts externes pour traiter des questions spécifiques.
 
-###### Art. 15[^19]
+###### Art. 15[^23]
 
 # Section 3 Système d’information pour les données des laboratoires
 
@@ -225,7 +225,7 @@ ALIS contient les données suivantes:
 
 ###### Art. 18 Saisie des données
 
-Les laboratoires agréés saisissent régulièrement les données dans ALIS conformément aux art. 312, al. 4, de l’ordonnance du 27 juin 1995 sur les épizooties[^20] et 6, al. 3, de l’ordonnance du 20 octobre 2010 sur le contrôle du lait[^21].
+Les laboratoires agréés saisissent régulièrement les données dans ALIS conformément aux art. 312, al. 4, de l’ordonnance du 27 juin 1995 sur les épizooties[^24] et 6, al. 3, de l’ordonnance du 20 octobre 2010 sur le contrôle du lait[^25].
 
 ###### Art. 19 Accès aux données d’analyses et aux données standard
 
@@ -240,15 +240,15 @@ Dans la mesure où leurs tâches le requièrent selon l’art. 4, les personnes 
 
 Les données d’ALIS peuvent être tirées des systèmes d’information suivants:
 
-- a. la banque de données sur le trafic des animaux (BDTA) visée dans l’ordonnance du 26 octobre 2011 sur la BDTA[^22];
-- b. le portail Internet Agate visé aux art. 20 à 22 OSIAgr[^23];
+- a.[^26] la BDTA visée dans l’OId-BDTA[^27];
+- b. le portail Internet Agate visé aux art. 20 à 22 OSIAgr[^28];
 - c. ASAN.
 
-# Section 3a[^24] Système d’information pour les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes
+# Section 3a[^29] Système d’information pour les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes
 
 ###### Art. 20a But
 
-Le système d’information Fleko sert à la saisie et à l’évaluation des résultats du contrôle des animaux avant l’abattage et du contrôle des viandes, visés à l’art. 57, al. 2 de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^25].
+Le système d’information Fleko sert à la saisie et à l’évaluation des résultats du contrôle des animaux avant l’abattage et du contrôle des viandes, visés à l’art. 57, al. 2 de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^30].
 
 ###### Art. 20b Contenu
 
@@ -291,9 +291,9 @@ Dans la mesure où leurs tâches visées à l’art. 4 le requièrent, les admin
 
 Dans la mesure où leurs tâches le requièrent selon l’art. 4, les administrateurs de Fleko ont accès en ligne aux données utilisateurs.
 
-###### Art. 20f<sup>bis</sup>[^26] Accès aux données accordé aux abattoirs, aux autres détenteurs d’animaux et aux autres ayants droit
+###### Art. 20f<sup>bis</sup>[^31] Accès aux données accordé aux abattoirs, aux autres détenteurs d’animaux et aux autres ayants droit
 
-Les abattoirs, les autres détenteurs d’animaux et les autres ayants droit peuvent consulter les données relatives aux résultats du contrôle des animaux avant l’abattage et du contrôle des viandes qui concernent la salubrité de la viande, dans la banque de données sur le trafic des animaux (BDTA) visée dans l’ordonnance du 26 octobre 2011 sur la BDTA[^27]. Les droits d’accès sont définis à l’art. 16 de l’ordonnance sur la BDTA.
+L’accès aux données accordé aux abattoirs, aux autres détenteurs d’animaux et aux autres ayants droit se fonde sur l’OId-BDTA[^32].
 
 ###### Art. 20g Couplage avec d’autres systèmes d’information
 
@@ -339,9 +339,9 @@ Le service technique a les compétences suivantes:
 
 <sup>1</sup> Si l’OSAV est tenu d’établir des rapports en application du droit suisse ou du droit international, il communique les données nécessaires sous forme anonyme.
 
-<sup>2</sup> Il respecte à cet égard les conditions fixées par la loi du 9 octobre 1992 sur la statistique fédérale[^28].
+<sup>2</sup> Il respecte à cet égard les conditions fixées par la loi du 9 octobre 1992 sur la statistique fédérale[^33].
 
-###### Art. 24[^29] Communication des données à d’autres personnes ou organisations
+###### Art. 24[^34] Communication des données à d’autres personnes ou organisations
 
 Les autres personnes ou organisations peuvent adresser une demande à l’OSAV, à l’UFAL ou aux autorités d’exécution cantonales pour pouvoir consulter les données contenues dans ASAN, ALIS et Fleko. Elles peuvent consulter les données si elles ont obtenu préalablement le consentement des personnes visées.
 
@@ -349,33 +349,33 @@ Les autres personnes ou organisations peuvent adresser une demande à l’OSAV, 
 
 <sup>1</sup> L’OSAV et les autorités cantonales d’exécution veillent au respect des dispositions sur la protection des données. L’OSAV fixe les mesures organisationnelles et techniques nécessaires dans un règlement de traitement des données.
 
-<sup>2</sup> Les cantons et les laboratoires agréés sont responsables dans leur domaine respectif des mesures à prendre pour assurer la protection et la sécurité des données. Ils assurent un accès sécurisé à ASAN, à ALIS et à Fleko, notamment au moyen de mesures techniques et organisationnelles.[^30]
+<sup>2</sup> Les cantons et les laboratoires agréés sont responsables dans leur domaine respectif des mesures à prendre pour assurer la protection et la sécurité des données. Ils assurent un accès sécurisé à ASAN, à ALIS et à Fleko, notamment au moyen de mesures techniques et organisationnelles.[^35]
 
 ###### Art. 26 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans ASAN, ALIS et Fleko, notamment les droits d’accès, de rectification et de destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^31].[^32]
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans ASAN, ALIS et Fleko, notamment les droits d’accès, de rectification et de destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^36].[^37]
 
 <sup>2</sup> Si une personne veut faire valoir ses droits, elle doit prouver son identité et déposer une demande écrite à l’autorité d’exécution de son canton de domicile ou à l’OSAV.
 
-###### Art. 27[^33] Rectification des données
+###### Art. 27[^38] Rectification des données
 
 Les autorités ou les laboratoires agréés qui ont saisi des données dans ASAN, ALIS ou Fleko ou les leur ont transmises veillent à leur rectification si elles sont erronées.
 
 ###### Art. 28 Sécurité informatique
 
-<sup>1</sup> Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^34].[^35]
+<sup>1</sup> Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^39].[^40]
 
-<sup>2</sup> Les dispositions régissant la sécurité informatique du système doivent être intégrées dans les contrats de maintenance d’ASAN, d’ALIS et de Fleko conclues avec des tiers et dans les conventions d’utilisation passées avec les cantons.[^36]
+<sup>2</sup> Les dispositions régissant la sécurité informatique du système doivent être intégrées dans les contrats de maintenance d’ASAN, d’ALIS et de Fleko conclues avec des tiers et dans les conventions d’utilisation passées avec les cantons.[^41]
 
 <sup>3</sup> Les cantons et les laboratoires agréés veillent à la sécurité informatique dans leur domaine d’activité.
 
 ###### Art. 29 Archivage et effacement des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^37].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^42].
 
 <sup>2</sup> Les données sont effacées au plus tard 30 ans après leur saisie.
 
-###### Art. 29a[^38] Financement d’ASAN et d’ALIS
+###### Art. 29a[^43] Financement d’ASAN et d’ALIS
 
 <sup>1</sup> Les coûts d’exploitation d’ASAN et d’ALIS sont supportés à raison d’un tiers par la Confédération et de deux tiers par les cantons. Les cantons participent à hauteur de 250 000 francs par année à la prise en charge des coûts du service technique.
 
@@ -396,10 +396,10 @@ L’OSAV édicte des directives techniques concernant notamment:
 - a. la spécification des interfaces et des mécanismes de transfert des données à d’autres sous-systèmes, aux systèmes d’information des cantons ou aux tiers mandatés;
 - b. la fréquence à laquelle les données doivent être transférées;
 - c. la standardisation du contenu des données et des listes de référence;
-- d.[^39] les exigences techniques et organisationnelles pour l’utilisation d’ASAN, d’ALIS et de Fleko;
+- d.[^44] les exigences techniques et organisationnelles pour l’utilisation d’ASAN, d’ALIS et de Fleko;
 - e. la forme et l’application de la liste des données contenues dans ASAN;
 - f. la forme et la structure des données d’analyses et des données standard d’ALIS;
-- g.[^40] la forme et l’application de la liste des données contenues dans Fleko.
+- g.[^45] la forme et l’application de la liste des données contenues dans Fleko.
 
 ###### Art. 31 Abrogation et modification d’autres actes
 
@@ -570,13 +570,13 @@ Annexe 3
 
 I
 
-L’ordonnance du 29 octobre 2008 concernant le Système d’information du Service vétérinaire public[^41] est abrogée.
+L’ordonnance du 29 octobre 2008 concernant le Système d’information du Service vétérinaire public[^46] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^42]
+…[^47]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -585,38 +585,43 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^5]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^8]: Nouvelle teneur selon l’annexe 3 ch. II 11 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^9]: Nouvelle teneur selon l’annexe 3 ch. II 11 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^10]: Abrogé par l’annexe 3 ch. II 11 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, avec effet au 1er janv. 2022 (RO 2021 751).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^12]: RS 919.117.71
-[^13]: RS 919.117.71
-[^14]: RS 916.404.1
-[^15]: RS 431.903
-[^16]: Introduite par l’art. 20 ch. 3 de l’O du 31 oct. 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire, en vigueur depuis le 1er janv. 2019 (RO 2018 4353).
-[^17]: RS 812.214.4
-[^18]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^19]: Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4543).
-[^20]: RS 916.401
-[^21]: RS 916.351.0
-[^22]: RS 916.404.1
-[^23]: RS 919.117.71
-[^24]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^25]: RS 817.190
-[^26]: Introduit par le ch. II 2 de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^15]: RS 919.117.71
+[^16]: RS 919.117.71
+[^17]: Nouvelle teneur selon l’annexe 3 ch. II 11 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^18]: RS 916.404.1
+[^19]: RS 431.903
+[^20]: Introduite par l’art. 20 ch. 3 de l’O du 31 oct. 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire, en vigueur depuis le 1er janv. 2019 (RO 2018 4353).
+[^21]: RS 812.214.4
+[^22]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^23]: Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4543).
+[^24]: RS 916.401
+[^25]: RS 916.351.0
+[^26]: Nouvelle teneur selon l’annexe 3 ch. II 11 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
 [^27]: RS 916.404.1
-[^28]: RS 431.01
-[^29]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^31]: RS 235.1
-[^32]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^34]: RS 120.73
-[^35]: Nouvelle teneur selon l’annexe ch. 34 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^37]: RS 152.1
-[^38]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^40]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^41]: RO 2008 5589, 2013 3041 ch. I 14
-[^42]: Les mod. peuvent être consultées au RO 2014 1691.
+[^28]: RS 919.117.71
+[^29]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^30]: RS 817.190
+[^31]: Introduit par le ch. II 2 de l’O du 27 mai 2020 (RO 2020 2521). Nouvelle teneur selon l’annexe 3 ch. II 11 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^32]: RS 916.404.1
+[^33]: RS 431.01
+[^34]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^36]: RS 235.1
+[^37]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^39]: RS 120.73
+[^40]: Nouvelle teneur selon l’annexe ch. 34 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^42]: RS 152.1
+[^43]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^45]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^46]: RO 2008 5589, 2013 3041 ch. I 14
+[^47]: Les mod. peuvent être consultées au RO 2014 1691.
