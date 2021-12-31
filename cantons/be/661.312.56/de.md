@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.56"
 title: "Verordnung über die Berufskosten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/109598/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20565"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berufskosten * (Berufskostenverordnung, BKV)
-vom 18.10.2000 (Stand 01.01.2016)
+vom 18.10.2000 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 74 Buchstabe c des Steuergesetzes vom 21. Mai 2000
@@ -98,9 +98,9 @@ Abziehbar sind die im Folgenden umschriebenen nachgewiesenen tatsächlichen Kost
 Die Teilpauschalen bestimmen sich nach den vom Eidgenössischen Finanzdepartement für die Veranlagung der direkten Bundessteuer festgesetzten Ansätzen.
 3
 
-Die Teilpauschalen sind entsprechend zu kürzen, wenn die unselbstständige
+Die Teilpauschalen sind angemessen zu kürzen, wenn die unselbstständige
 Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit
-ausgeübt wird.
+ausgeübt wird. *
 Art. 7
 Fahrkosten
 1
@@ -110,16 +110,15 @@ Auslagen abgezogen werden.
 2
 
 Bei Benützung privater Fahrzeuge sind als notwendige Kosten nur die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
+3
+
+Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs
+gemäss den Teilpauschalen nach Artikel 6 Absatz 2 abgezogen werden. *
 
 3
 
 661.312.56
 
-3
-
-Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs
-gemäss den Teilpauschalen nach Artikel 6 Absatz 2 abgezogen werden. Der
-Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten.
 4
 
 Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Höhe
@@ -128,6 +127,20 @@ des vollen Abzugs für auswärtige Verpflegung beschränkt.
 
 Als Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können maximal
 6700 Franken geltend gemacht werden. *
+Art. 7a *
+Private Nutzung von Geschäftsfahrzeugen
+1
+Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für
+Fahrten zwischen Wohn- und Arbeitsstätte sowie für weitere private Zwecke,
+a
+
+gilt pauschal 0,9 Prozent des Fahrzeugpreises als monatliches Einkommen,
+b
+ist ein Abzug von Fahrkosten nach Artikel 7 ausgeschlossen.
+2
+Ein Abzug der Fahrkosten ist hingegen zulässig, wenn anstelle der Pauschale
+nach Absatz 1 der effektive Wert der privaten Nutzung des Geschäftsfahrzeugs
+als Einkommen deklariert und im Bordbuch nachgewiesen wird.
 Art. 8
 Mehrkosten für Verpflegung
 1
@@ -149,20 +162,20 @@ Gaststätte der Arbeitgeberin oder des Arbeitgebers eingenommen werden
 kann. *
 4
 
-Kein Abzug ist mangels Mehrkosten zulässig, wenn die Arbeitgeberin bzw. der
-Arbeitgeber bei der Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich die steuerpflichtige
+Kein Abzug ist mangels Mehrkosten zulässig, wenn die Arbeitgeberin bzw.
+der Arbeitgeber bei der Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich die steuerpflichtige
 Person zu Preisen verpflegen kann, die unter diesen Bewertungsansätzen liegen.
 5
 
 Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
-6
-
-Die Arbeitgeberin oder der Arbeitgeber muss die Anzahl Tage mit Schichtoder Nachtarbeit sowie den Arbeitsort auf Verlangen bescheinigen. *
 
 661.312.56
 
 4
 
+6
+
+Die Arbeitgeberin oder der Arbeitgeber muss die Anzahl Tage mit Schichtoder Nachtarbeit sowie den Arbeitsort auf Verlangen bescheinigen. *
 Art. 9
 Übrige Berufskosten
 1
@@ -266,6 +279,9 @@ Beschluss
 16.09.2015
 16.09.2015
 16.09.2015
+08.09.2021
+08.09.2021
+08.09.2021
 
 Inkrafttreten
 01.01.2001
@@ -284,6 +300,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -302,6 +321,9 @@ Art. 2 Abs. 3, c
 Art. 7 Abs. 5
 Art. 11
 Art. 12 Abs. 4
+Art. 6 Abs. 3
+Art. 7 Abs. 3
+Art. 7a
 
 Änderung
 Erstfassung
@@ -320,6 +342,9 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 00-96
@@ -338,6 +363,9 @@ BAG-Fundstelle
 15-67
 15-67
 15-67
+21-073
+21-073
+21-073
 
 7
 
@@ -356,7 +384,10 @@ Art. 4
 Titel 3.
 Art. 5
 Titel 4
+Art. 6 Abs. 3
+Art. 7 Abs. 3
 Art. 7 Abs. 5
+Art. 7a
 Art. 8 Abs. 3
 Art. 8 Abs. 6
 Art. 11
@@ -374,7 +405,10 @@ Beschluss
 04.12.2013
 04.12.2013
 04.12.2013
+08.09.2021
+08.09.2021
 16.09.2015
+08.09.2021
 17.10.2007
 17.10.2007
 16.09.2015
@@ -392,7 +426,10 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2022
+01.01.2022
 01.01.2016
+01.01.2022
 01.01.2008
 01.01.2008
 01.01.2016
@@ -410,6 +447,9 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -428,7 +468,10 @@ BAG-Fundstelle
 14-7
 14-7
 14-7
+21-073
+21-073
 15-67
+21-073
 07-111
 07-111
 15-67
