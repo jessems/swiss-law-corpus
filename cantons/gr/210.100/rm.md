@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207358/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242140/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer1) * (LItCCS)
-dals 12-06-1994 (versiun dals 01-07-2021)
+dals 12-06-1994 (versiun dals 01-01-2022)
 
 acceptada dal pievel ils 12 da zercladur 19942)
 
@@ -29,7 +29,7 @@ Art. 2 *
 Object
 1
 Questa lescha cuntegna il dretg civil chantunal e regla las cumpetenzas civilas da
-las autoritads administrativas sin il champ dal cudesch civil svizzer 3).
+las autoritads administrativas sin il champ dal cudesch civil svizzer3).
 2
 La cumpetenza da las autoritads da mediaziun e da las dretgiras sco er la procedura
 sin il champ da la giurisdicziun civila sa drizzan tenor il cudesch da procedura
@@ -107,7 +107,7 @@ d'annunzia;
 2.
 ordinar l'ingiant tenor l'artitgel 721;
 3.
-retschaiver l'annunzia davart in uffant chattà tenor l'artitgel 38 OSC1); el dat a
+retschaiver l'annunzia davart in uffant chattà tenor l'artitgel 38 OSC6); el dat a
 l'uffant il num da famiglia ed il prenum e fa l'annunzia a l'uffizi da stadi civil.
 Art. 14
 2. la suprastanza communala
@@ -118,12 +118,12 @@ scumonds po vegnir fatg recurs tar la dretgira administrativa. *
 2
 La suprastanza communala dal lieu da domicil u dal lieu d'origin è cumpetenta per:
 1. * l'artitgel 106 alinea 1, plant sin nunvalaivladad da la lètg;
-2. * l'artitgel 9 alinea 2 LPart2), plant sin nunvalaivladad dal partenadi registrà;
+2. * l'artitgel 9 alinea 2 LPart7), plant sin nunvalaivladad dal partenadi registrà;
 3.
 l'artitgel 259 alinea 2 cifra 3, l'artitgel 260a alinea 1, contestaziun d'ina
 renconuschientscha;
-1)
-2)
+6)
+7)
 
 2
 
@@ -144,7 +144,7 @@ persuna cun dretg da mantegniment è cumpetenta per l'agid d'incasso tenor ils
 artitgels 131 alinea 1 e 290. *
 5
 La suprastanza communala u l'uffizi ch'ella ha designà è cumpetent per conservar
-disposiziuns testamentaras e contracts d'ierta (art. 504, 505).1) *
+disposiziuns testamentaras e contracts d'ierta (art. 504, 505).8) *
 6
 La suprastanza communala u l'uffizi ch'ella ha designà retschaiva l'annunzia davart
 mortoris da persunas ch'èn mortas en lur lieu da domicil e la communitgescha
@@ -154,18 +154,18 @@ La suprastanza communala da l'ultim lieu da domicil d'ina persuna u l'uffizi ch'
 ha designà fa immediatamain a savair a l'administraziun chantunala da taglia ils
 mortoris ch'èn vegnids annunziads ad ella u ad el. Disposiziuns testamentaras e
 contracts d'ierta che vegnan conservads tar la vischnanca ston vegnir tramess
-vinavant a la dretgira regiunala.2) *
+vinavant a la dretgira regiunala.9) *
 Art. 15
 3. la regenza
 1
 La regenza è cumpetenta per ils suandants cas:
 1.
-artitgel 30 alinea 1, permissiun da midadas da nums3);
+artitgel 30 alinea 1, permissiun da midadas da nums10);
 2.
 artitgel 57 alinea 3, artitgel 78 ed artitgel 89 alinea 1, plant da dissoluziun
 d'ina persuna giuridica;
-3. * artitgel 106 alinea 1, plant sin nunvalaivladad da la lètg4);
-4. * artitgel 9 alinea 2 LPart5), plant sin nunvalaivladad dal partenadi registrà6);
+3. * artitgel 106 alinea 1, plant sin nunvalaivladad da la lètg11);
+4. * artitgel 9 alinea 2 LPart12), plant sin nunvalaivladad dal partenadi registrà13);
 5.
 artitgel 882, surveglianza, sch'i vegn tratg la sort tar brevs da rendita;
 6.
@@ -173,63 +173,60 @@ artitgel 885, autorisaziun da constituir impegnaziuns da muvel;
 7.
 artitgel 907, permissiun per exequir la professiun d'emprestar daners cunter
 pegn;
-1)
-2)
-3)
-
-4)
-
-5)
-6)
+8)
 
 cf. art. 69 ss. da questa lescha
 cf. art. 72 al. 1 da questa lescha
+10)
 Tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als
 departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da permetter
 midadas da num delegada a l'uffizi da fatgs da polizia e da dretg civil. Entrà en vigur il 1. da
 schaner 2009.
+11)
 Tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als
 departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da purtar plant sin
 nunvalaivladad da la lètg delegada a l'uffizi da fatgs da polizia e da dretg civil. Entrà en
 vigur il 1. da schaner 2009.
+12)
 CS 211.231
+13)
 Tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als
 departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da purtar plant sin
 nunvalaivladad dal partenadi registrà delegada a l'uffizi da fatgs da polizia e da dretg civil.
 Entrà en vigur il 1. da schaner 2009.
+9)
 
 3
 
 210.100
 8.
-artitgel 43 alinea 2 e 3 LDIP1), permissiun da maridar per persunas estras2).
+artitgel 43 alinea 2 e 3 LDIP14), permissiun da maridar per persunas estras15).
 2
 La regenza è autorisada d'attribuir la liquidaziun da fatschentas dal gener menziunà
-a singuls departaments u a singuls uffizis.3) *
+a singuls departaments u a singuls uffizis.16) *
 3
 Cunter decisiuns da la regenza tenor l'alinea 1 cifras 1 e 5 fin 8 po vegnir appellà
-tar la dretgira chantunala tenor il cudesch da procedura civila 4). Il medem vala per
+tar la dretgira chantunala tenor il cudesch da procedura civila 17). Il medem vala per
 decisiuns dals departaments, uschenavant ch'il dretg federal na prevesa betg in'autra
 instanza. *
 Art. 15a *
 4. l'administraziun chantunala
 1
 Per l'expulsiun immediata tenor l'artitgel 28b alinea 4 è cumpetenta la polizia
-chantunala. La procedura sa drizza tenor la lescha da polizia 5).
+chantunala. La procedura sa drizza tenor la lescha da polizia18).
 2
-La regenza po installar in post da cussegliaziun per persunas violentas e
-designescha il post cumpetent.
+…*
 Art. 16
 II. Procedura
 1
 La procedura sa drizza tenor las disposiziuns da la lescha davart la giurisdicziun
-administrativa6). *
+administrativa19). *
 2
 …*
 3
 Cunter conclus da la regenza, dals departaments chantunals e d'autras instanzas
 chantunalas sin il champ dal dretg civil po vegnir recurrì cun appellaziun tar la
-dretgira chantunala tenor il cudesch da procedura civila 7), sch'in giudicament en
+dretgira chantunala tenor il cudesch da procedura civila 20), sch'in giudicament en
 ultima instanza tenor il dretg surordinà è necessari tras ina dretgira chantunala
 superiura. *
 
@@ -237,16 +234,7 @@ superiura. *
 1.2.1. Documentaziun publica
 Art. 17 *
 
-1)
-2)
-
-3)
-4)
-5)
-6)
-7)
-
-4
+14)
 
 …
 
@@ -255,11 +243,19 @@ Tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza 
 departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da permetter
 maridaglias da persunas estras delegada a l'uffizi da fatgs da polizia e da dretg civil. Entrà
 en vigur il 1. da schaner 2009.
+16)
 cf. ordinaziun, DG 170.340
+17)
 CS 272
+18)
 DG 613.000
+19)
 DG 370.100
+20)
 CS 272
+15)
+
+4
 
 210.100
 1.2.2. Publicaziuns
@@ -267,7 +263,7 @@ Art. 18
 I. Meds da publicaziun
 1
 Las publicaziuns, las communicaziuns publicas, ils appels ed ils cloms publics
-ch'èn prescrits dal CCS2) e da questa lescha succedan en il fegl uffizial dal chantun,
+ch'èn prescrits dal CCS21) e da questa lescha succedan en il fegl uffizial dal chantun,
 uschenavant ch'i n'è betg prescrit insatge auter tras ina lescha u tras in'ordinaziun dal
 cussegl grond.
 2
@@ -311,7 +307,7 @@ federal e suenter avair consultà las regiuns pertutgadas. *
 2
 La regenza designescha definitivamain la sedia ed il num dals uffizis da stadi civil
 suenter avair consultà las regiuns pertutgadas. *
-2)
+21)
 
 CS 210
 
@@ -353,7 +349,7 @@ Il departament decida sco autoritad da surveglianza davart:
 1.
 mesiras disciplinaras tenor l'artitgel 47;
 2.
-l'ordinaziun d'inspecziuns tenor l'artitgel 85 alinea 1 OSC1);
+l'ordinaziun d'inspecziuns tenor l'artitgel 85 alinea 1 OSC22);
 3.
 intervenziuns cunter in'administraziun irregulara da l'uffizi tenor
 l'artitgel 86 alinea 1 OSC;
@@ -373,7 +369,7 @@ V. Meds legals
 Cunter decisiuns e cunter disposiziuns da l'uffizi po vegnir fatg recurs tar il
 departament.
 
-1)
+22)
 
 6
 
@@ -383,7 +379,7 @@ CS 211.112.2
 2
 
 Cunter decisiuns e cunter disposiziuns dal departament po vegnir fatg recurs tar la
-dretgira chantunala cun appellaziun tenor il cudesch da procedura civila 2). *
+dretgira chantunala cun appellaziun tenor il cudesch da procedura civila23). *
 
 2.1.2. Fundaziuns
 Art. 21
@@ -405,16 +401,16 @@ porta plant sin dissoluziun d'ina fundaziun, sche l'intent da la fundaziun è
 daventà illegal u immoral.
 3
 La regenza relascha in'ordinaziun davart la surveglianza da las fundaziuns dal dretg
-privat e public2). *
+privat e public24). *
 4
 …*
 Art. 21a *
 II. Surveglianza da las fundaziuns per il provediment dal persunal
 1
 Per fundaziuns per il provediment dal persunal valan la cunvegna interchantunala
-davart la surveglianza da la LPP e da las fundaziuns da la Svizra orientala 3) e la
+davart la surveglianza da la LPP e da las fundaziuns da la Svizra orientala 25) e la
 lescha federala davart la prevenziun professiunala per vegls, survivents ed
-invaliditad (LPP)4).
+invaliditad (LPP)26).
 Art. 22
 III. Surveglianza da las fundaziuns da las baselgias chantunalas *
 1
@@ -424,17 +420,17 @@ exequida dals organs da las baselgias chantunalas.
 La surveglianza suprema è chaussa da la regenza.
 Art. 23 *
 
-2)
-2)
-3)
-4)
-
 …
+
+23)
 
 CS 272
 DG 219.100
+25)
 DG 219.160
+26)
 CS 831.40
+24)
 
 7
 
@@ -467,10 +463,10 @@ VI. Meds legals *
 1
 Cunter disposiziuns da l'autoritad da surveglianza e da modificaziun po vegnir
 recurrì tar il departament superiur sin basa da la lescha davart la giurisdicziun
-administrativa1). *
+administrativa27). *
 2
 Cunter decisiuns dal departament po vegnir recurrì tar la dretgira chantunala cun
-appellaziun tenor il cudesch da procedura civila 2). *
+appellaziun tenor il cudesch da procedura civila28). *
 
 2.1.3. Associaziuns da pastgira communabla e corporaziuns
 sumegliantas
@@ -488,8 +484,8 @@ resalva da las disposiziuns, da las qualas l'applicaziun è prescritta tras lesc
 Uschenavant ch'ils statuts na cuntegnan naginas prescripziuns, valan las suandantas
 disposiziuns.
 
-1)
-2)
+27)
+28)
 
 8
 
@@ -567,7 +563,7 @@ sco er da vias. Il departament po colliar la permissiun cun l'observaziun d'in p
 d'amortisaziun. *
 4
 L'indriz e la gestiun da registers spezials da dretgs parzials ch'èn ina part dal
-register funsil vegnan reglads tras in'ordinaziun da la regenza 1).
+register funsil vegnan reglads tras in'ordinaziun da la regenza29).
 5
 En cas da dispita decida il departament sco autoritad da surveglianza dal register
 funsil, sch'ina associaziun suttastat a quest artitgel. *
@@ -583,7 +579,7 @@ parzials.
 Art. 34
 IX. Dretg subsidiar
 1
-Las disposiziuns dal CCS2) e dal DO3) èn applitgablas subsidiarmain per las
+Las disposiziuns dal CCS30) e dal DO31) èn applitgablas subsidiarmain per las
 associaziuns dal dretg chantunal.
 Art. 35
 X. Resalva dal dretg public
@@ -599,15 +595,15 @@ Art. 36
 L'autoritad per la protecziun d'uffants e da creschids decida davart l'adopziun.
 2
 Ella po incaricar posts adattads da far scleriments.
-1)
-2)
-3)
-
-10
+29)
 
 DG 217.550
 CS 210
+31)
 CS 220
+30)
+
+10
 
 210.100
 3
@@ -616,14 +612,17 @@ Las autoritads communalas, regiunalas e chantunalas sco er terzas persunas èn
 obligadas da dar las infurmaziuns ch'èn necessarias per decider davart l'adopziun. Il
 secret professiunal resta resalvà.
 4
-La procedura ed il recurs sa drizzan tenor las disposiziuns generalas da questa
-lescha.
+Dal rest sa drizzan la procedura ed il recurs tenor las disposiziuns dal dretg da la
+protecziun d'uffants e da creschids, uschenavant ch'il dretg surordinà u questa lescha
+na prevesa nagut auter. *
 Art. 36a
 2. Enconuschientscha da la derivanza
 1
-La regenza designescha l'autoritad che coordinescha la procedura concernent las
-infurmaziuns davart las persunalias dals geniturs biologics e che sustegna e cusseglia
-l'uffant, sch'el giavischa quai (art. 268c).
+L'Autoritad per la protecziun d'uffants e da creschids coordinescha la procedura
+concernent las infurmaziuns davart las persunalias dals geniturs biologics (art. 268c)
+e sustegna e cusseglia sin giavisch l'uffant, ils geniturs biologics sco er lur
+descendents (art. 268d). Per quest intent maina l'Autoritad per la protecziun d'uffants
+e da creschids in post d'infurmaziun e da cussegliaziun per la tschertga da l'origin. *
 2
 Questa autoritad po en spezial incaricar posts adattads da far ulteriurs scleriments,
 da cussegliar l'uffant sco er d'entrar en contact e d'intermediar il contact cun ils
@@ -641,73 +640,103 @@ da mantegniment (art. 293 al. 2).
 Art. 38
 
 I. Autoritad per la protecziun d'uffants e da creschids
-1. organisaziun e cumpetenza geografica
+1. en general *
 1
-I existan las suandantas autoritads per la protecziun d'uffants e da creschids:
-a) * Engiadina/vals dal sid (regiuns Bernina, Engiadina bassa/Val Müstair e
-Malögia);
-b) * Grischun central/Moesa (regiuns Alvra, Moesa e Viamala);
-c) * Grischun dal nord (regiuns Landquart, Plessur e Plaun);
-d) * Partenz/Tavau (regiun Partenz/Tavau);
-e) * Surselva (regiun Surselva).
+L'Autoritad per la protecziun d'uffants e da creschids è in'autoritad chantunala
+spezialisada ch'è independenta en l'applicaziun dal dretg. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
 2
-Ils commembers da las autoritads èn autorisads ed obligads da far substituziuns en
-autras autoritads per la protecziun d'uffants e da creschids.
+…*
 3
-Las autoritads per la protecziun d'uffants e da creschids èn suttamessas
-administrativamain al departament che vegn designà da la regenza.
-Art. 39
-2. posiziun ed incumbensas
-1
-Las autoritads per la protecziun d'uffants e da creschids èn autoritads chantunalas
-ch'èn independentas en l'applicaziun dal dretg.
+…*
+4
+L'Autoritad per la protecziun d'uffants e da creschids dispona d'ina direcziun e
+d'almain tschintg filialas regiunalas. *
+
 11
 
 210.100
-2
-
-Ellas adempleschan las incumbensas da la protecziun d'uffants e da creschids che
-vegnan attribuidas ad ellas tras il cudesch civil svizzer 1) e tras l'ulteriur dretg federal,
-nun ch'il dretg chantunal delegheschia questas cumpetenzas ad in'autra autoritad.
-Art. 40
-3. direcziun
+Art. 39
+2. incumbensas *
 1
-Ils manaders da las autoritads per la protecziun d'uffants e da creschids furman la
-direcziun.
+…*
 2
-Cun resalva da las cumpetenzas da l'autoritad da surveglianza ha la direcziun en
-spezial las suandantas incumbensas:
+L'Autoritad per la protecziun d'uffants e da creschids ademplescha las incumbensas
+da la protecziun d'uffants e da creschids che vegnan attribuidas ad ella tras il
+Cudesch civil svizzer e tras l'ulteriur dretg federal, nun ch'il dretg chantunal
+delegheschia questas incumbensas ad in'autra autoritad. *
+3
+L'Autoritad per la protecziun d'uffants e da creschids ha en spezial las suandantas
+ulteriuras incumbensas: *
+a)
+cussegliar ils geniturs tar l'elavuraziun da contracts da mantegniment;
+b)
+deponer e tegnair en salv mandats preventivs (art. 361);
+c)
+ademplir las incumbensas da l'autoritad chantunala centrala per las
+convenziuns internaziunalas en ils secturs da la protecziun d'uffants e da
+creschids sco er da l'autoritad d'execuziun per repatriaziuns d'uffants;
+d)
+incumbensas ch'èn vegnidas attribuidas ad ella tras il dretg chantunal u tras la
+Regenza.
+4
+L'Autoritad per la protecziun d'uffants e da creschids po incaricar posts adattads
+d'ademplir las incumbensas tenor l'alinea 3 litera d, en spezial da sclerir la situaziun
+da l'uffant e da la famiglia a l'exteriur, da realisar proceduras da mediaziun
+giudizialas ed extragiudizialas a l'exteriur sco er da repatriar in uffant. *
+Art. 40
+3. direcziun *
+1
+La manadra u il manader maina l'Autoritad per la protecziun d'uffants e da
+creschids en quai che reguarda il persunal, il manaschi e l'organisaziun e surveglia
+sia gestiun. *
+2
+La manadra u il manader ha en spezial las suandantas incumbensas: *
 a)
 coordinaziun e collavuraziun;
-b)
-svilup d'ina pratica unitara;
-c)
-regulaziun da la substituziun tranter las autoritads;
+b) * garanzia d'ina pratica unitara en l'applicaziun dal dretg sco er d'in andament
+unitar da las proceduras;
+c) * …
 d)
 barat d'infurmaziuns e d'experientschas;
 e)
 conclusiun da la cunvegna da prestaziun cun il departament e realisaziun da
 questa cunvegna;
-f)
-controlla dal preventiv;
-g)
-garanzia d'ina scolaziun e furmaziun supplementara professiunala dals
-commembers da las autoritads, dals procuraturs professiunals e dals
-procuraturs privats.
+f) * elavuraziun e controlla dal preventiv;
+g) * garanzia d'ina scolaziun e d'ina furmaziun supplementara professiunala da las
+commembras e dals commembers da l'autoritad, da las procuraturas
+professiunalas e dals procuraturs professiunals sco er da las procuraturas
+privatas e dals procuraturs privats;
+h) * garanzia da la qualitad en il rom da l'adempliment da las incumbensas da
+l'Autoritad per la protecziun d'uffants e da creschids;
+i) * represchentaziun da l'Autoritad per la protecziun d'uffants e da creschids vers
+anora.
 3
-Ella fa il preventiv per mauns da la regenza e suttametta al departament propostas
-per fixar standards sco er per sviluppar e per garantir la qualitad.
+…*
 4
-La direcziun sa constituescha sezza. Il parsura la represchenta envers il
-departament.
+…*
+12
+
+210.100
+5
+
+La manadra u il manader po ademplir las incumbensas d'ina commembra u d'in
+commember da l'autoritad. *
 Art. 41
 4. surveglianza
 1
-Las autoritads per la protecziun d'uffants e da creschids vegnan survegliadas da la
-regenza.
+L'Autoritad per la protecziun d'uffants e da creschids vegn survegliada da la
+Regenza. *
 2
-En il rom da las cumpetenzas da surveglianza po ella dar directivas a las autoritads
-per la protecziun d'uffants e da creschids.
+En il rom da las cumpetenzas da surveglianza po la Regenza dar directivas a
+l'Autoritad per la protecziun d'uffants e da creschids. *
+3
+L'Autoritad per la protecziun d'uffants e da creschids è suttamessa
+administrativamain al departament che vegn designà da la Regenza. *
 Art. 42
 5. sedia
 1
@@ -720,60 +749,37 @@ curatella cumplessiva vegn constituida; u
 b)
 en la quala ella transferescha ses domicil suenter la constituziun da l'avugadia
 u da la curatella cumplessiva.
-
-1)
-
-12
-
-CS 210
-
-210.100
 Art. 43
 6. cumposiziun
 1
-Las autoritads per la protecziun d'uffants e da creschids sa cumponan mintgamai:
-a)
-d'in manader en uffizi cumplain;
-b)
-d'almain dus ulteriurs commembers da l'autoritad en uffizi cumplain u
-principal;
-c)
-da referendaris qualifitgads e d'ulteriurs collavuraturs dal secretariat.
+Las filialas da l'Autoritad per la protecziun d'uffants e da creschids sa cumponan
+mintgamai: *
+a) * d'ina manadra u d'in manader da la filiala sco commembra u commember da
+l'autoritad;
+b) * d'almain duas ulteriuras commembras u dus ulteriurs commembers da
+l'autoritad;
+c) * d'ulteriuras collavuraturas ed ulteriurs collavuraturs dal secretariat sco er dals
+servetschs da sustegn.
 2
-Ils commembers da las autoritads han la qualificaziun persunala e professiunala
-necessaria.
+Las commembras ed ils commembers da l'autoritad han la qualificaziun persunala e
+professiunala necessaria. *
 3
-Sche las relaziuns pretendan quai, pon persunas cun enconuschientschas spezialas
-vegnir engaschadas sco commembras da las autoritads en uffizi accessoric.
-Art. 44
-7. engaschament e prevenziun professiunala
-1
-La regenza elegia mintgamai il manader sco er ils ulteriurs commembers da
-l'autoritad.
-2
-La cumpetenza per engaschar e per relaschar ils ulteriurs collavuraturs sa drizza
-tenor la lescha dal persunal1).
-3
-Las relaziuns d'engaschament e la prevenziun professiunala dals commembers da
-l'autoritad, dals referendaris qualifitgads e dals ulteriurs collavuraturs sa drizzan
-tenor il dretg chantunal da persunal respectivamain da prevenziun.
-Art. 45
-8. gestiun
-1
-Il manader maina l'autoritad per la protecziun d'uffants e da creschids en quai che
-reguarda il persunal, il manaschi e l'organisaziun. El surveglia l'entira activitad e
-represchenta l'autoritad vers anora.
-Art. 45a
-9. cunvegnas internaziunalas
-1
-La regenza designescha l'autoritad centrala per las convenziuns internaziunalas en
-ils secturs da la protecziun d'uffants e da creschids sco er l'autoritad d'execuziun per
-repatriaziuns d'uffants.
-2
-Questa autoritad po incaricar posts adattads d'ademplir tschertas incumbensas, en
-spezial da sclerir la situaziun da l'uffant e da la famiglia a l'exteriur, da realisar
-proceduras da mediaziun giudizialas ed extragiudizialas a l'exteriur sco er da
-repatriar in uffant.
+…*
+Art. 44 *
+
+…
+
+Art. 45 *
+
+…
+
+Art. 45a *
+
+…
+
+13
+
+210.100
 Art. 46
 
 II. Curatellas professiunalas
@@ -781,78 +787,72 @@ II. Curatellas professiunalas
 1
 Manar la curatella professiunala è ina incumbensa regiunala. Las regiuns pon
 ademplir sulettas u cuminaivlamain questa incumbensa.
-
-1)
-
-DG 170.400
-
-13
-
-210.100
 2
-
-Per incumbensa da las autoritads per la protecziun d'uffants e da creschids mainan
-las curatellas professiunalas las mesiras ch'èn vegnidas ordinadas en la protecziun
-d'uffants e da creschids.
+Per incumbensa da l'Autoritad per la protecziun d'uffants e da creschids mainan las
+curatellas professiunalas las mesiras ch'èn vegnidas ordinadas en la protecziun
+d'uffants e da creschids. *
 3
-Ellas èn cumpetentas per cussegliar e per sustegnair ils avugads e procuraturs
-privats.
+Ellas èn cumpetentas per cussegliar e per sustegnair las avugadas privatas ed ils
+avugads privats sco er las procuraturas privatas ed ils procuraturs privats. *
 Art. 47
 2. cumposiziun
 1
-Las curatellas professiunalas sa cumponan per regla mintgamai d'in manader, dals
-procuraturs professiunals e dals collavuraturs dal secretariat.
+Las curatellas professiunalas sa cumponan per regla mintgamai d'ina manadra u
+d'in manader, da las procuraturas professiunalas e dals procuraturs professiunals sco
+er da las collavuraturas e dals collavuraturs dal secretariat. *
 2
 Las regiuns ston procurar ch'i vegnian creadas ed occupadas las plazzas ch'èn
 necessarias per pudair ademplir las incumbensas en moda adequata ed a temp.
 3
 En cas che la regiun è negligenta, po l'autoritad da surveglianza nominar – sin
-dumonda da l'autoritad per la protecziun d'uffants e da creschids – in procuratur
-professiunal sin custs da la regiun.
+dumonda da l'Autoritad per la protecziun d'uffants e da creschids – ina procuratura
+professiunala u in procuratur professiunal sin custs da la regiun. *
 Art. 48
 3. premissas d'engaschament
 1
-Sco procuratur professiunal po vegnir engaschà, tgi che ha la qualificaziun
-persunala necessaria ed in diplom renconuschì, per regla en ils secturs lavur sociala,
-pedagogia/psicologia u dretg.
+Sco procuratura professiunala u procuratur professiunal po vegnir engaschà, tgi che
+ha la qualificaziun persunala necessaria ed in diplom renconuschì, per regla en ils
+secturs lavur sociala, pedagogia/psicologia u dretg. *
 2
-En cas excepziunals motivads e cun il consentiment da l'autoritad per la protecziun
-d'uffants e da creschids cumpetenta poi vegnir desistì da la premissa d'in diplom
-renconuschì.
+En cas excepziunals motivads e cun il consentiment da l'Autoritad per la protecziun
+d'uffants e da creschids poi vegnir desistì da la premissa d'in diplom renconuschì. *
 3
-Per engaschar ils procuraturs professiunals po vegnir clamà il sustegn consultativ
-da l'autoritad per la protecziun d'uffants e da creschids.
+Per engaschar las procuraturas professiunalas ed ils procuraturs professiunals sto
+vegnir clamà il sustegn consultativ da l'Autoritad per la protecziun d'uffants e da
+creschids. *
 Art. 49
 4. gestiun
 1
-Il manader maina la curatella professiunala en quai che reguarda il persunal, il
-manaschi e l'organisaziun. El surveglia l'entira activitad e represchenta la curatella
-professiunala vers anora.
+La manadra u il manader maina la curatella professiunala en quai che reguarda il
+persunal, il manaschi e l'organisaziun, surveglia l'entira gestiun da la curatella
+professiunala e represchenta quella vers anora. *
 Art. 50
 
 III. Gestiun da las curatellas
 1. en general
 1
-Ils procuraturs professiunals mainan las curatellas che l'autoritad per la protecziun
-d'uffants e da creschids na deleghescha betg ad ina terza persuna.
+Las procuraturas professiunalas ed ils procuraturs professiunals mainan las
+curatellas che l'Autoritad per la protecziun d'uffants e da creschids na deleghescha
+betg ad ina terza persuna. *
+
+14
+
+210.100
 2
+
 Las disposiziuns davart la gestiun da las curatellas valan confurm al senn per il
 sectur da la protecziun d'uffants.
 Art. 50a
 2. surveglianza
 1
-Ils procuraturs èn suttamess a la surveglianza professiunala da l'autoritad per la
-protecziun d'uffants e da creschids; quella als po dar instrucziuns.
-
-14
-
-210.100
+Las procuraturas ed ils procuraturs èn suttamess a la surveglianza professiunala da
+l'Autoritad per la protecziun d'uffants e da creschids; quella als po dar instrucziuns. *
 Art. 50b
 3. execuziun d'uffizi
 1
-L'autoritad per la protecziun d'uffants e da creschids po adossar ils custs da
-l'execuziun d'uffizi a procuraturs che n'adempleschan culpaivlamain betg lur
-obligaziuns legalas.
+L'Autoritad per la protecziun d'uffants e da creschids po adossar ils custs da
+l'execuziun d'uffizi a procuraturas ed a procuraturs che n'adempleschan
+culpaivlamain betg lur obligaziuns legalas. *
 Art. 50c *
 4. contribuziuns
 1
@@ -861,34 +861,36 @@ contribuziuns a las assicuranzas socialas per manar curatellas.
 Art. 51
 
 IV. Plazzament per motivs d'assistenza
-1. plazzament tras il medi
-a) ordinaziun
+1. plazzament tras la media u il medi
+a) ordinaziun *
 1
 L'autorisaziun d'ordinar in plazzament per motivs d'assistenza ha:
-a)
-mintga medi che ha la permissiun da pratitgar independentamain la professiun
-en il chantun, numnadamain:
-1.
-medis dal provediment medicinal da basa;
-2.
-medis cun in titel da spezialist da psichiatria e da psicoterapia;
-3.
-medis cun in titel da spezialist da psichiatria e da psicoterapia d'uffants
-e da giuvenils;
-b) * mintga medi uffizial;
-c)
-il medi responsabel da l'instituziun plazzanta.
+a) * mintga media e mintga medi che ha la permissiun da pratitgar
+independentamain la professiun en il chantun, numnadamain:
+1. * medias e medis dal provediment medicinal da basa;
+2. * medias e medis cun in titel da spezialista u spezialist da psichiatria e da
+psicoterapia;
+3. * medias e medis cun in titel da spezialista u spezialist da psichiatria e da
+psicoterapia d'uffants e da giuvenils;
+b) * mintga media uffiziala e mintga medi uffizial;
+c) * la media responsabla u il medi responsabel da l'instituziun plazzanta.
 2
 Per l'execuziun po vegnir clamà l'agid da la polizia.
 3
-La decisiun da plazzament dal medi sto vegnir communitgada immediatamain a
-l'autoritad per la protecziun d'uffants e da creschids sco er al represchentant legal.
+La decisiun da plazzament da la media u dal medi sto vegnir communitgada
+immediatamain a l'Autoritad per la protecziun d'uffants e da creschids sco er a la
+represchentanza legala. *
 Art. 51a
 b) prolungaziun
 1
-Sch'il plazzament tras il medi dura pli ditg che 6 emnas, sto l'instituziun inoltrar a
-l'autoritad per la protecziun d'uffants e da creschids ina dumonda motivada per
-cuntinuar cun la mesira, e quai il pli tard 10 dis da lavur avant la fin da quest termin.
+Sch'il plazzament tras la media u il medi dura pli ditg che 6 emnas, sto l'instituziun
+inoltrar a l'Autoritad per la protecziun d'uffants e da creschids ina dumonda
+motivada per cuntinuar cun la mesira, e quai il pli tard 10 dis da lavur avant la fin da
+quest termin. *
+
+15
+
+210.100
 Art. 52
 2. dischlocaziun en in'autra instituziun
 1
@@ -899,15 +901,10 @@ La cumpetenza sa drizza tenor la cumpetenza per la relaschada.
 Art. 53
 3. relaschada
 1
-L'instituziun decida davart la relaschada en cas d'in plazzament tras il medi fin a 6
-emnas sco er en cas singuls, sche l'autoritad per la protecziun d'uffants e da creschids
-l'ha surdada la cumpetenza da relaschar la persuna pertutgada.
-
-15
-
-210.100
+L'instituziun decida davart la relaschada en cas d'in plazzament tras la media u il
+medi fin a 6 emnas sco er en cas singuls, sche l'Autoritad per la protecziun d'uffants
+e da creschids l'ha surdada la cumpetenza da relaschar la persuna pertutgada. *
 2
-
 Sche l'autoritad per la protecziun d'uffants e da creschids è cumpetenta per la
 relaschada, sto l'instituziun far ina dumonda motivada, uschespert che las premissas
 per il plazzament n'èn betg pli ademplidas.
@@ -916,12 +913,13 @@ Art. 54
 4. assistenza posteriura
 a) ordinaziun
 1
-En cas da basegn po il medi responsabel – avant la relaschada – sa cunvegnir cun
-la persuna plazzada ad in'assistenza posteriura adequata.
+En cas da basegn po la media responsabla u il medi responsabel sa cunvegnir cun
+la persuna plazzada – avant la relaschada – ad in'assistenza posteriura adequata. *
 2
 Sch'ina tala cunvegna na reussescha betg e sch'igl è avant maun in privel da
-recidiva, po l'autoritad per la protecziun d'uffants e da creschids ordinar in'assistenza
-posteriura adequata per maximalmain 12 mais sin dumonda dal medi responsabel.
+recidiva, po l'Autoritad per la protecziun d'uffants e da creschids ordinar
+in'assistenza posteriura adequata per maximalmain 12 mais sin dumonda da la media
+responsabla u dal medi responsabel u d'uffizi. *
 Art. 54a
 b) surveglianza
 1
@@ -945,6 +943,10 @@ vegnir cuntanschì e sch'in plazzament per motivs d'assistenza è necessari.
 L'assistenza posteriura scada il pli tard a la fin da la durada fixada, nun ch'i saja
 avant maun ina nova ordinaziun da l'autoritad per la protecziun d'uffants e da
 creschids.
+
+16
+
+210.100
 Art. 55
 
 5. mesiras ambulantas
@@ -963,9 +965,6 @@ da sa suttametter ad ina terapia u ad in tractament inditgà ord vista medicinal
 c)
 da desister d'alcohol e d'autras drogas e da sa suttametter als tests d'alcohol e
 d'autras drogas ch'èn colliads cun quai;
-16
-
-210.100
 d)
 d'observar ulteriuras ordinaziuns da cumportament.
 3
@@ -985,12 +984,12 @@ Dal rest èn applitgablas las disposiziuns davart l'assistenza posteriura ordina
 Art. 56
 
 V. Procedura
-1. dretg applitgabel
+1. princip *
 1
-Cun resalva da disposiziuns divergentas da questa lescha e dal cudesch civil
-svizzer1) sa drizza la procedura davant l'autoritad per la protecziun d'uffants e da
-creschids tenor il cudesch da procedura civila 2) e tenor la legislaziun introductiva
-chantunala.
+Per la procedura davant l'Autoritad per la protecziun d'uffants e da creschids valan
+las disposiziuns generalas dal Cudesch da procedura civila e sias regulaziuns
+concernent la procedura summarica confurm al senn, uschenavant ch'il dretg
+surordinà e questa lescha na prevesan nagut auter. *
 2
 Las proceduras en il sectur da la protecziun d'uffants e da creschids n'èn betg
 publicas.
@@ -1007,31 +1006,24 @@ nunmotivada;
 b)
 sch'igl èn avant maun indizis concrets ch'in uffant u ina persuna maiorenna
 saja basegnus e basegnia protecziun; u
+
+17
+
+210.100
 c)
-sche l'autoritad vegn appellada en ils cas previs dal cudesch civil svizzer 3).
+sche l'autoritad vegn appellada en ils cas previs dal cudesch civil svizzer32).
 3
-L'avertura d'ina procedura sto vegnir communitgada a la persuna pertutgada ed a
-ses represchentants legals.
+L'avertura d'ina procedura sto vegnir communitgada a la persuna pertutgada sco er
+a sia represchentanza legala. *
 Art. 58
 
 3. direcziun da la procedura ed instrucziun
 a) en general
 1
-Il manader da l'autoritad per la protecziun d'uffants e da creschids u in commember
-da l'autoritad ch'el ha designà maina ed instruescha la procedura.
-1)
-2)
-3)
-
-CS 210
-CS 272
-CS 210
-
-17
-
-210.100
+La manadra u il manader da l'Autoritad per la protecziun d'uffants e da creschids
+ubain ina commembra u in commember da l'autoritad ch'ella u el ha designà, maina
+ed instruescha la procedura. *
 2
-
 La direcziun da la procedura è en spezial cumpetenta per il suandant:
 a)
 ordinar mesiras preventivas en cas d'ina urgenza speziala (art. 445 al. 2);
@@ -1040,31 +1032,31 @@ ordinar ina represchentanza per la procedura da protecziun d'uffants e da
 creschids (art. 314abis e 449a);
 c)
 conceder la giurisdicziun gratuita;
-d)
-relaschar disposiziuns da stritgada e disposiziuns da betg entrar en chaussa.
+d) * decretar disposiziuns da stritgada e disposiziuns da betg entrar en chaussa;
+e) * ordinar u retrair l'effect suspensiv en la procedura da meds legals (art. 450c ed
+art. 450e);
+f) * decretar disposiziuns d'execuziun (art. 450g).
 Art. 58a
 b) audiziun
 1
-L'audiziun persunala da la persuna pertutgada vegn per regla fatga d'in
+L'audiziun persunala da la persuna pertutgada vegn fatga d'ina commembra u d'in
 commember da l'autoritad. En cas da relaziuns spezialas po ina persuna spezialisada
-adattada vegnir incumbensada cun l'audiziun.
+adattada vegnir incumbensada cun l'audiziun. *
 2
-Sin dumonda da la persuna pertutgada u en cas d'ina greva intervenziun en ils
-dretgs persunals vegn l'audiziun fatga da l'autoritad colleghiala, nun che quai paria
-dad esser sproporziunà.
+En cas d'ina greva intervenziun en ils dretgs persunals vegn l'audiziun fatga da
+l'autoritad colleghiala. *
 3
 Il cuntegn ch'è essenzial per la decisiun sto vegnir protocollà.
 Art. 58b
 c) execuziun da l'obligaziun da cooperar
 1
 Sche las persunas ch'èn participadas a la procedura u terzas persunas refusan
-nungiustifitgadamain la cooperaziun, po il commember da l'autoritad che instruescha
-la procedura ordinar che l'obligaziun da cooperar vegnia exequida sfurzadamain.
-Admissibel è en spezial il suandant:
+nungiustifitgadamain la cooperaziun, po la commembra u il commember da
+l'autoritad che instruescha la procedura ordinar che l'obligaziun da cooperar vegnia
+exequida sfurzadamain. Admissibel è en spezial il suandant: *
 a)
 la preschentaziun persunala;
-b)
-la controlla tras in medi;
+b) * la controlla tras ina media u in medi;
 c)
 la consegna u la sequestraziun da documents, d'objects e da valurs da facultad.
 2
@@ -1072,6 +1064,14 @@ Per l'execuziun sfurzada po vegnir clamà l'agid da la polizia.
 3
 Persunas che violeschan nungiustifitgadamain l'obligaziun da cooperar, ston
 surpigliar ils custs che vegnan chaschunads tras l'execuziun sfurzada.
+
+32)
+
+18
+
+CS 210
+
+210.100
 Art. 59
 
 4. decisiun
@@ -1080,97 +1080,104 @@ a) autoritad colleghiala
 Sch'i n'è betg previsa ina cumpetenza singula, decida l'autoritad per la protecziun
 d'uffants e da creschids en in gremi da trais.
 Art. 59a
-b) cumpetenza singula dal manader
+b) cumpetenza singula en la protecziun d'uffants e da creschids *
 1
-La cumpetenza singula dal manader u da ses substitut cumpiglia il suandant:
-a)
-ordinar u retrair l'effect suspensiv en la procedura d'appellaziun (art. 450c e
-450e);
-b)
-relaschar disposiziuns d'execuziun (art. 450g).
-
-18
-
-210.100
+La cumpetenza singula da la commembra u dal commember da l'autoritad che
+instruescha la procedura cumpiglia il suandant: *
+a) * nominar la procuratura u il procuratur (art. 306 al. 2, art. 400, art. 401, art. 402
+ed art. 403), decider davart ina midada da la procuratura u dal procuratur,
+perquai che la relaziun da lavur sco procuratura u procuratur va a fin
+(art. 421 cifra 3) u sin dumonda da la procuratura u dal procuratur (art. 422);
+b) * permetter e decider davart l'investiziun e davart il deposit da la facultad
+(art. 408 al. 3);
+c) * approvar il quint final ed il rapport final sco er liberar la procuratura u il
+procuratur da l'obligaziun da far in rapport final ed in quint final, sche sia
+relaziun da lavur va a fin (art. 425);
+d) * surpigliar ina mesira existenta pronunziada da l'autoritad da l'anteriur domicil
+(art. 442 al. 5 ed art. 444);
+e) * fixar l'indemnisaziun da la procuratura u dal procuratur (art. 404 al. 2) sco er
+da la mandataria u dal mandatari (art. 366, art. 392 cifra 2 ed art. 307);
+f) * decider davart l'autezza dals custs da procedura e davart l'adossament da tals.
 Art. 59b
 c) cumpetenza singula en la protecziun d'uffants
 1
-En la procedura da protecziun d'uffants cumpiglia la cumpetenza singula dal
-commember da l'autoritad che instruescha la procedura il suandant:
-a)
-dumandar la dretgira cumpetenta da reglar da nov la tgira genituriala
+En la procedura da protecziun d'uffants cumpiglia la cumpetenza singula da la
+commembra u dal commember da l'autoritad che instruescha la procedura il
+suandant: *
+a) * dumandar la dretgira cumpetenta da reglar da nov la tgira genituriala
 (art. 134 al. 1);
-b)
-reglar da nov la tgira genituriala en cas ch'ils geniturs èn d'accord u en cas
-ch'in genitur è mort sco er approvar contracts da mantegniment (art. 134 al. 3,
-art. 287);
-c)
-reglar da nov la relaziun persunala en cas ch'ils geniturs èn d'accord, senza
-midar la tgira genituriala u la contribuziun da mantegniment (art. 134 al. 4);
+b) * reglar da nov il quità e la tgira genituriala en cas ch'ils geniturs èn d'accord u
+en cas ch'in genitur è mort sco er approvar contracts da mantegniment
+(art. 134 al. 3 ed al. 4, art. 179 al. 1, art. 287, art. 298d ed art. 315b al. 2);
+c) * reglar da nov la relaziun persunala u la participaziun da mintga genitur a la
+tgira en cas nundispitaivels senza midar la tgira genituriala u il mantegniment
+(art. 134 al. 4, art. 179 al. 1 ed art. 298d);
 d)
 dumandar l'ordinaziun d'ina represchentanza per l'uffant en la procedura da
-divorzi u da separaziun (art. 146 al. 2 cifra 2, art. 299 al. 2 lit. b CPC1));
-e)
-approvar l'adopziun da l'uffant avugadà (art. 265 al. 3);
-f)
-transferir la tgira genituriala d'in genitur a l'auter sin dumonda cuminaivla dals
-geniturs (art. 298 al. 3);
+divorzi u da separaziun (art. 146 al. 2 cifra 2, art. 299 al. 2 lit. b CPC33));
+e) * approvar l'adopziun da l'uffant avugadà (art. 265 al. 2);
+f) * …
 g)
 transferir la tgira genituriala cuminaivla sin dumonda cuminaivla
 (art. 298 al. 1);
-h)
-nominar il procuratur per il scleriment da la paternitad e reglar il
-mantegniment (art. 309, art. 308 al. 2);
-i)
-ordinar l'inventarisaziun u la facturaziun periodica ed in rapport periodic
-davart la facultad da l'uffant (art. 318 al. 3, art. 322 al. 2);
-j)
-permetter la consumaziun parziala da la facultad da l'uffant (art. 320 al. 2);
-k)
-ordinar ina curatella da represchentanza per l'uffant betg anc naschì per far
-valair dretgs d'ierta (art. 544 al. 1bis).
-Art. 59c
-d) cumpetenza singula en la protecziun da creschids
-1
-En la procedura da protecziun da creschids cumpiglia la cumpetenza singula dal
-commember da l'autoritad che instruescha la procedura il suandant:
-a)
-controllar, interpretar e cumplettar l'incumbensa d'avair quità sco er infurmar
-la persuna incumbensada davart ses dretgs e surdar il document (art. 363 e
-364);
-b)
-fixar l'indemnisaziun, sche l'incumbensa d'avair quità na cuntegna betg ina
-regulaziun (art. 366);
-c)
-approvar ils acts giuridics en il rom da l'administraziun extraordinaria da la
-facultad (art. 374 al. 3);
-d)
-fixar il dretg da represchentanza en cas da mesiras medicinalas (art. 381,
-art. 382 al. 3);
-e)
-far in inventari sco er ordinar ina inventarisaziun publica (art. 405 al. 2 e 3);
-f)
-iniziar e surdar la mesira existenta a l'autoritad per la protecziun d'uffants e da
-creschids dal nov domicil (art. 442, art. 444).
-
-1)
+33)
 
 CS 272
 
 19
 
 210.100
+h) * nominar la procuratura u il procuratur per il scleriment da la paternitad e
+reglar il mantegniment (art. 308 al. 2);
+i)
+ordinar l'inventarisaziun u la facturaziun periodica ed in rapport periodic
+davart la facultad da l'uffant (art. 318 al. 3, art. 322 al. 2);
+j)
+permetter la consumaziun parziala da la facultad da l'uffant (art. 320 al. 2);
+k) * ordinar ina curatella da represchentanza per l'uffant betg anc naschì per far
+valair dretgs d'ierta (art. 544 al. 1bis);
+l) * nominar in'avugada u in avugà ubain ina procuratura u in procuratur sin
+ordinaziun giudiziala (art. 298 al. 3 ed art. 315a al. 1);
+m) * nominar in'avugada u in avugà per in uffant che n'è betg sut tgira genituriala
+(art. 327a).
+Art. 59c
+d) cumpetenza singula en la protecziun da creschids
+1
+En la procedura da protecziun da creschids cumpiglia la cumpetenza singula da la
+commembra u dal commember da l'autoritad che instruescha la procedura il
+suandant: *
+a) * …
+b)
+fixar l'indemnisaziun, sche l'incumbensa d'avair quità na cuntegna betg ina
+regulaziun (art. 366);
+c) * …
+d)
+fixar il dretg da represchentanza en cas da mesiras medicinalas (art. 381,
+art. 382 al. 3);
+e) * far in inventari sco er ordinar ina inventarisaziun publica (art. 405 al. 2 ed
+al. 3).
+f) * …
 Art. 60
 5. instanza giudiziala da recurs
 1
 La dretgira chantunala è l'instanza giudiziala da recurs.
 2
-Cun resalva da disposiziuns divergentas da questa lescha e dal cudesch civil
-svizzer1) sa drizza la procedura tenor il cudesch da procedura civila 2) e tenor la
-legislaziun introductiva chantunala.
+Cunter decisiuns intermediaras da l'Autoritad per la protecziun d'uffants e da
+creschids poi vegnir fatg recurs tar la Dretgira chantunala entaifer 10 dis dapi lur
+communicaziun. *
 3
-Las disposiziuns davart la sistida dals termins sco er davart novs fatgs e davart
-novs meds da cumprova n'èn betg applitgablas.
+La Dretgira chantunala n'è betg liada vi da las propostas da las partidas ed eruescha
+d'uffizi ils fatgs. Novs fatgs e novs meds da cumprova èn admess. *
+4
+Termins legals e termins ordinads da l'autoritad na vegnan betg sistids. Las partidas
+ston vegnir rendidas attentas a quest fatg. *
+5
+Dal rest valan las regulaziuns per l'appellaziun en la procedura civila confurm al
+senn, uschenavant ch'il dretg surordinà na prevesa nagut auter. *
+
+20
+
+210.100
 Art. 61
 
 VI. Disposiziuns communablas
@@ -1182,9 +1189,10 @@ assistenza, cussegliaziun sociala e religiun che survegnan – exequind lur prof
 da violenza cunter terzas persunas u cunter sasez, èn obligadas d'annunziar questa
 periclitaziun.
 2
-Tgi ch'è en possess d'ina disposiziun dal pazient, sto annunziar quella al medi
-responsabel, uschenavant ch'el survegn enconuschientscha da l'incapacitad da
-giuditgar dal disponent.
+Tgi ch'è en possess d'ina disposiziun da la pazienta u dal pazient, sto annunziar
+quella a la media responsabla u al medi responsabel, uschenavant ch'ella u el
+survegn enconuschientscha da l'incapacitad da giuditgar da la disponenta u dal
+disponent. *
 Art. 62
 2. communicaziuns
 1
@@ -1194,7 +1202,7 @@ enconuschientscha da l'ordinaziun e da l'aboliziun d'ina curatella u d'ina avuga
 enconuschientscha da la regulaziun da la tgira genituriala.
 2
 Decisiuns en dumondas d'uffants ston vegnir communitgadas a l'uffant tenor las
-disposiziuns dal cudesch da procedura civila 3) concernent dumondas d'uffants en
+disposiziuns dal cudesch da procedura civila34) concernent dumondas d'uffants en
 chaussas dal dretg da famiglia.
 Art. 63
 
@@ -1211,35 +1219,83 @@ l'obligaziun da mantegniment.
 3
 En cas da circumstanzas spezialas poi vegnir desistì d'incassar custs da procedura,
 nun che la procedura saja vegnida introducida da levsenn u en moda targlinanta.
-1)
-2)
-3)
-
-20
-
-CS 210
-CS 272
-CS 272
-
-210.100
 4
-
 En proceduras davant l'autoritad per la protecziun d'uffants e da creschids na
 vegnan per regla concedidas naginas indemnisaziuns da las partidas.
 5
 Dal rest sa drizza l'incassament da custs da procedura tenor la legislaziun davart la
 giurisdicziun civila.
 Art. 63a
-b) mesiras
 1
-Ils custs per mesiras ston vegnir surpigliads da la persuna pertutgada u dals titulars
-da la tgira genituriala, nun che terzas persunas sajan obligadas da surpigliar quests
-custs.
+…*
 2
-En moda subsidiara ston els vegnir surpigliads da la communitad ch'è cumpetenta
-per il sustegn tenor il dretg public. Las disposiziuns correspundentas èn applitgablas.
+…*
+
+34)
+
+b) mesiras per la protecziun d'uffants *
+
+CS 272
+
+21
+
+210.100
+3
+
+Ils custs da mesiras ambulantas e staziunaras per la protecziun d'uffants vegnan
+surpigliads da la vischnanca al domicil civil da l'uffant pertutgà, nun che terzas
+persunas sajan obligadas da surpigliar quests custs, premess ch'i saja avant maun ina
+decisiun u ina recumandaziun da l'Autoritad per la protecziun d'uffants e da
+creschids u d'ina dretgira ubain ina recumandaziun pronunziada d'ina autra autoritad
+spezialisada en la protecziun d'uffants e sustegnida da l'Autoritad per la protecziun
+d'uffants e da creschids. Sch'ina vischnanca contesta dad esser cumpetenta per
+surpigliar ils custs, po l'Autoritad per la protecziun d'uffants e da creschids pajar
+anticipadamain ils custs. *
+4
+Las titularas ed ils titulars da la tgira genituriala sa participeschan als custs da
+mesiras per la protecziun d'uffants en la dimensiun da la contribuziun dals geniturs
+ch'è vegnida definida da la Conferenza svizra da l'agid social, almain dentant cun
+10 francs per di. Sch'els n'han betg las capacitads economicas respectivas, vegn la
+contribuziun dals geniturs surpigliada da la communitad ch'è cumpetenta per il
+sustegn public da las titularas e dals titulars da la tgira genituriala. *
+5
+95 pertschient dals custs da las mesiras staziunaras per la protecziun d'uffants po la
+vischnanca pretender enavos dal chantun a quint dal pool intercommunal che vegn
+manà dal chantun. *
+6
+80 pertschient da las contribuziuns dals geniturs ch'èn vegnidas pajadas per ils
+custs da mesiras staziunaras per la protecziun d'uffants ston vegnir transmessas da la
+vischnanca al chantun a favur dal pool intercommunal. *
+7
+Ils custs nets a quint dal pool intercommunal tenor l'alinea 5 e l'alinea 6 vegnan
+repartids l'onn suandant sin las vischnancas en la proporziun da la populaziun
+permanenta. *
+Art. 63a bis * c) mesiras per la protecziun da creschids
+1
+Ils custs per mesiras ambulantas e staziunaras per la protecziun da creschids ston
+vegnir surpigliads da la persuna pertutgada, nun che terzas persunas sajan obligadas
+da surpigliar quests custs.
+2
+En moda subsidiara ston ils custs vegnir pajads da la communitad ch'è cumpetenta
+per il sustegn public. Las disposiziuns correspundentas èn applitgablas.
+3
+Sche las assicuranzas da malsauns u las vischnancas contestan dad esser
+cumpetentas per surpigliar ils custs d'in plazzament per motivs da provediment
+ordinà da la media u dal medi, vegnan quests custs pajads anticipadamain dal
+chantun.
+Art. 63a ter * d) surpigliada dals custs en cas da midada da domicil
+1
+Sche la persuna pertutgada mida domicil durant ina mesira, ston ils custs da
+mesiras per la protecziun d'uffants sco er ils custs da mesiras per la protecziun da
+creschids, che vegnan pajads en moda subsidiara da la communitad, vegnir
+surpigliads proporziunalmain da las vischnancas tenor la durada dal domicil da la
+persuna pertutgada en las vischnancas respectivas.
+
+22
+
+210.100
 Art. 63b *
-Custs en connex cun mesiras medicinalas
+d) custs en connex cun mesiras medicinalas *
 1
 Ils custs en connex cun mesiras medicinalas che resultan en la procedura dal
 plazzament per motivs da provediment e che n'èn betg part dals custs da la
@@ -1255,8 +1311,9 @@ a) cumpetenza
 Las actas vegnan archivadas da l'autoritad per la protecziun d'uffants e da creschids
 respectivamain da la dretgira en cas da proceduras giudizialas.
 2
-Suenter che l'avugadia u la curatella è finida, èn ils procuraturs obligads da surdar
-en furma ordinada tut las actas a l'autoritad per la protecziun d'uffants e da creschids.
+Suenter che l'avugadia u la curatella è finida, èn las procuraturas ed ils procuraturs
+obligads da surdar en furma ordinada tut las actas a l'Autoritad per la protecziun
+d'uffants e da creschids. *
 Art. 64a
 b) invista da las actas
 1
@@ -1272,31 +1329,28 @@ Art. 65
 5. responsabladad
 1
 Sin la persuna che ha chaschunà intenziunadamain u per greva negligientscha il
-donn vegn prendì regress tenor la lescha davart la responsabladad dal stadi 1).
-
-1)
-
-DG 170.050
-
-21
-
-210.100
+donn vegn prendì regress tenor la lescha davart la responsabladad dal stadi35).
 Art. 66
 6. disposiziuns executivas
 1
 En in'ordinaziun regla la regenza en spezial ils detagls davart:
-a)
-l'organisaziun da las autoritads per la protecziun d'uffants e da creschids;
+a) * l'organisaziun sco er ils intschess geografics da las filialas;
 b)
 la direcziun da las curatellas;
 c)
 il plazzament per motivs d'assistenza;
-d)
-ils custs da procedura e da mesiras, en spezial las taxas sco er l'indemnisaziun
-e la cumpensaziun da las spesas dals procuraturs;
-e)
-l'indemnisaziun dals commembers da las autoritads en uffizi accessoric.
+d) * ils custs da procedura e da mesiras, en spezial las taxas sco er l'indemnisaziun
+e la cumpensaziun da las spesas da las procuraturas e dals procuraturs;
+e) * l'indemnisaziun da las commembras e dals commembers da l'autoritad en
+uffizi accessoric.
 
+35)
+
+DG 170.050
+
+23
+
+210.100
 2.3. DRETG D'IERTA
 2.3.1. Dretg d'ierta legal e disposiziuns per causa da mort
 Art. 67
@@ -1335,12 +1389,7 @@ Las vischnancas èn obligadas da retschaiver disposiziuns testamentaras e contra
 d'ierta per als conservar, sch'il testader abitescha en la vischnanca dal circul u ha là –
 en cas ch'in lieu da domicil svizzer manca – ses lieu d'origin tenor
 l'artitgel 22 alinea 3.
-
-22
-
-210.100
 2
-
 Per il depositur sto vegnir emessa ina retschavida, en la quala sto vegnir rendì
 attent ch'el stoppia – en cas da partenza da la vischnanca – procurar ch'il deposit
 vegnia surdà al nov uffizi cumpetent.
@@ -1355,6 +1404,10 @@ Davart las entradas e davart las sortidas sto vegnir manà in register spezial.
 Las disposiziuns testamentaras ed ils contracts d'ierta ston vegnir registrads e
 conservads en ina cuverta bain serrada en in lieu segir che n'è betg accessibel a
 persunas nunautorisadas.
+
+24
+
+210.100
 Art. 71
 3. consegna
 1
@@ -1386,9 +1439,6 @@ Il document ch'è vegnì redigì da las perditgas u – en cas d'ina decleranza 
 protocol ch'è vegnì fatg en chaussa sto quel surdar a l'instanza da la vischnanca da
 domicil ch'è cumpetenta per la conservaziun u per l'avertura. *
 
-23
-
-210.100
 2.3.2. Successiun d'ierta
 Art. 74
 
@@ -1412,6 +1462,10 @@ immediatamain annunzia al derschader singul da la dretgira regiunala. *
 3
 La sigillaziun vegn fatga dal derschader singul da la dretgira regiunala u d'in auter
 emploià da la dretgira regiunala. *
+
+25
+
+210.100
 Art. 75
 2. inventari da segiranza
 1
@@ -1446,12 +1500,7 @@ l'ierta e fa uschè svelt sco pussaivel l'inventari ensemen cun l'administratur 
 2
 Bains immobigliars pon vegnir stimads da la cumissiun uffiziala da stimaziun,
 autras valurs da facultad – uschenavant che quai è necessari – d'experts.
-
-24
-
-210.100
 3
-
 Sch'i dat dubis, schebain valurs da facultad appartegnan a l'ierta, vegnan quellas
 tuttina stimadas e registradas en l'inventari cun in renviament correspundent.
 Art. 78
@@ -1471,7 +1520,12 @@ Art. 79
 L'administratur d'ierta sto procurar che la fatschenta dal testader vegnia manada
 vinavant en l'interess dals ertavels e dals crediturs, sch'ina interrupziun da la
 fatschenta avess dischavantatgs per l'ierta.
+
+26
+
+210.100
 2
+
 Sch'il derschader singul da la dretgira regiunala permetta ch'in cunertavel mainia
 vinavant la fatschenta dal testader, decida el er davart eventualas pretensiuns da
 garanzia dals cunertavels. *
@@ -1498,14 +1552,10 @@ questa communicaziun cumenza il termin per la decleranza tenor l'artitgel 588. *
 2
 Crediturs negligents na pon betg profitar d'ina prolungaziun dal termin tras il
 derschader singul da la dretgira regiunala tenor l'artitgel 587. *
-
-25
-
-210.100
 Art. 82
 III. Tariffa da taxas
 1
-Tras in'ordinaziun1) regla la regenza las taxas per cooperaziuns uffizialas en
+Tras in'ordinaziun36) regla la regenza las taxas per cooperaziuns uffizialas en
 dumondas d'ierta.
 Art. 83 *
 IV. Administratur d'ierta ed executur dal testament
@@ -1524,34 +1574,21 @@ Sch'ils ertavels na pon betg sa cunvegnir davart la valur imputabla da bains
 immobigliars en il senn da l'artitgel 618, è il derschader singul da la dretgira
 regiunala cumpetent per nominar ils experts; el incumbensescha per regla la
 cumissiun uffiziala da stimaziun. *
-2
-Il recurs sa drizza tenor il cudesch da procedura civila 2). *
-Art. 85
-II. Plant da partiziun d'ierta
-1
-Suenter che la correspundenza è terminada, relascha il president da la dretgira las
-ordinaziuns necessarias per sclerir ils fatgs.
-2
-En spezial po el ordinar a las partidas da prender ulteriuras posiziuns en scrit u a
-bucca davart tschertas dumondas ed incumbensar ina partida da cumprovar tschertas
-pretensiuns ch'ella ha fatg, uschenavant ch'il cudesch civil svizzer 3) na cuntegna betg
-prescripziuns divergentas davart la repartiziun da la cumprova.
-3
-La dretgira po ordinar d'uffizi u sin proposta ulteriuras retschertgas da cumprova.
-4
-Davart la repartiziun dals custs decida il derschader tenor liber appreziar.
-
-1)
-2)
-3)
-
-26
+36)
 
 DG 219.300
-CS 272
-CS 210
+
+27
 
 210.100
+2
+
+Il recurs sa drizza tenor il cudesch da procedura civila37). *
+
+Art. 85 *
+
+…
+
 2.4. DRETGS REALS
 2.4.1. Parts integralas e parts accessoricas
 Art. 86
@@ -1597,20 +1634,24 @@ I. Grondezza da la parcella
 Igl è scumandà da parcellar bains immobigliars forestals en parcellas pli pitschnas
 che 50 aras ed auters bains immobigliars – uschenavant ch'il dretg federal na prevesa
 naginas autras regulaziuns – en parcellas pli pitschnas che 12 aras.
+
+37)
+
+28
+
+CS 272
+
+210.100
 2
+
 Uschenavant ch'il dretg federal na prevesa naginas autras regulaziuns, n'èn curts,
 plazzals da construcziun, ierts, curtins, ierts da plantaziun e vignas betg suttamess a
 quest scumond da parcellaziun.
 3
 Bains immobigliars ch'èn vegnids assegnads en la procedura d'arrundaziun dal
 terren na dastgan betg pli vegnir parcellads.
-
-27
-
-210.100
 4
-
-Il Departament da l'intern e da l'economia publica 1) po permetter excepziuns, sch'i
+Il Departament da l'intern e da l'economia publica 38) po permetter excepziuns, sch'i
 èn avant maun motivs impurtants. Per permetter la partiziun da guaud è cumpetent il
 Departament d'infrastructura, energia e mobilitad.
 5
@@ -1661,7 +1702,16 @@ nuschers;
 4 m per pumers cun mutagl aut cun excepziun dals nuschers;
 3.
 2 m per pumers bass, primblers e.u.v.;
+
+38)
+
+ussa: Departament d'economia publica e fatgs socials
+
+29
+
+210.100
 4.
+
 0,50 m per plantas pli pitschnas e per chaglias che vegnan tagliadas enavos sin
 in'autezza da 3 m; il vischin po pretender che quellas vegnian tagliadas
 annualmain l'atun en questa maniera; quest dretg n'è betg suttamess ad ina
@@ -1671,15 +1721,7 @@ surannaziun;
 2
 Sch'il bain immobigliar vischin è ina vigna, s'augmentan questas distanzas – cun
 excepziun da las vits – per la mesadad da lur mesira.
-1)
-
-28
-
-ussa: Departament d'economia publica e fatgs socials
-
-210.100
 3
-
 Il dretg da recurrer cunter ina violaziun da las prescripziuns da distanza
 surannescha suenter 5 onns, quintà a partir da l'emplantaziun. Las disposiziuns da
 quest artitgel valan confurm al senn per plantas e chaglias selvadias.
@@ -1718,6 +1760,10 @@ Da mirs-spartafieu gia existents po il vischin far cundiever per sia construcziu
 sche quels mirs stattan sin il cunfin. Ultra da la contribuziun per ils custs da
 construcziun sto el pajar la mesadad da la valur da la strivla da terren, sin la quala
 stat il mir, e daventa qua tras cumproprietari dal mir.
+
+30
+
+210.100
 Art. 99
 2. midadas da construcziun e mantegniment
 1
@@ -1725,12 +1771,7 @@ Entaifer ils limits da la lescha e sin agens custs ha mintgin dals dus cumpropri
 il dretg d'auzar il mir-spartafieu u da sbassar quel pli profund en il terren. Sch'il
 vischin construescha vi dal nov mir, sto el pajar la contribuziun correspundenta als
 custs tenor l'artitgel 98 alinea 3 da questa lescha.
-
-29
-
-210.100
 2
-
 Sch'ina construcziun nova u sch'ina midada da construcziun pretenda quai, ha il
 construider il dretg da demolir il mir-spartafieu existent e da remplazzar quel tras in
 nov. El sto surpigliar sez ils custs e sto eventualmain prender da ses bain
@@ -1769,24 +1810,25 @@ Per mirs da sustegn communabels valan ils medems princips areguard l'obligaziun
 da mantegniment ed areguard las midadas da construcziun sco per ils mirs-spartafieu
 (art. 99 da questa lescha).
 Art. 101
-XI. Clasiras
 1
 …*
 2
 …*
+
+XI. Clasiras
+
+31
+
+210.100
 3
+
 Clasiras sco er plantas sin il cunfin da dus bains immobigliars vegnan consideradas
 en cas da dubi sco cumproprietad dals dus proprietaris.
 4
 I vegn supponì che las clasiras che circumdeschan il bain immobigliar dal tuttafatg,
 appartegnian a quel, premess ch'il bain immobigliar cunfinant na saja betg er
 circumdà dal tuttafatg.
-
-30
-
-210.100
 5
-
 Da clasiras che separan bains immobigliars da vias, da plazzas publicas, da guauds
 e da pastgiras communablas vegn supponì ch'ellas appartegnian al bain immobigliar
 circumdà.
@@ -1831,6 +1873,10 @@ las ordinaziuns communalas funsilas.
 6
 Tgi che fa diever dal dretg da passadi per arar e per volver l'arader e violescha las
 disposiziuns da quest artitgel, sto remplazzar il donn chaschunà.
+
+32
+
+210.100
 Art. 105
 XV. Fastatgs
 1
@@ -1838,11 +1884,7 @@ Il proprietari d'in guaud sco er il proprietari da la laina che vegn tagliada l�
 autorisà da pretender dals proprietaris dals bains immobigliars situads sutvart da
 laschar passar la laina – cunter cumplaina indemnisaziun – en in lieu adequat, sche
 necessari tras fastatgs.
-31
-
-210.100
 2
-
 Sche pussaivel duai vegnir fastagià l'enviern e cun avair il meglier quità dals bains
 immobigliars situads sutvart.
 Art. 106
@@ -1881,18 +1923,17 @@ da mesiraziun sin lur bains immobigliars u a lur cunfins.
 2
 Eventualas dispitas concernent donns da cultira vegnan giuditgadas definitivamain
 dals stimaders uffizials.
+
+33
+
+210.100
 Art. 109
 II. Procedura da termaziun da dretg privat
 1
 Mintga proprietari da bains immobigliars è obligà – sin giavisch da ses vischin – da
 cooperar a la fixaziun d'in cunfin intschert u al plazzament da terms da cunfin
 (art. 669).
-
-32
-
-210.100
 2
-
 Per verifitgar segns da cunfin existents e lingias da cunfin existentas sco er per ina
 nova termaziun po mintga proprietari da bains immobigliars pretender la
 cooperaziun dal derschader singul da la dretgira regiunala. Quel sto envidar tut ils
@@ -1904,7 +1945,7 @@ cumprovà sia incorrectadad – lianta per tut ils participants ch'èn vegnids e
 moda cunvegnenta, er per quels che n'han senza motivs suffizients betg obedì a la
 citaziun. *
 3
-Il recurs sa drizza tenor il cudesch da procedura civila 1). *
+Il recurs sa drizza tenor il cudesch da procedura civila39). *
 Art. 110
 III. Termaziun tar la mesiraziun funsila
 1
@@ -1917,7 +1958,7 @@ IV. Archivs publics *
 2
 …*
 3
-Tras in'ordinaziun2) po la regenza reglar l'administraziun d'archivs publics. Ella è
+Tras in'ordinaziun40) po la regenza reglar l'administraziun d'archivs publics. Ella è
 autorisada da prender mesiras per render accessibels ils archivs da vischnancas, da
 corporaziuns e d'instituziuns da dretg public a la perscrutaziun.
 4
@@ -1934,13 +1975,13 @@ bavrar il muvel, uschenavant che quai po succeder senza donns considerabels.
 En quest cas è l'utilisader obligà da sa participar en moda adequata al nettegiament
 ed – en cas d'ina cunutilisaziun pli lunga – er al mantegniment dal bigl.
 
-1)
-2)
+39)
+40)
+
+34
 
 CS 272
 DG 490.150
-
-33
 
 210.100
 Art. 113
@@ -1995,12 +2036,12 @@ II. Objects natirals ed antiquitads senza patrun
 1
 L'attribuziun d'objects natirals u d'antiquitads senza patrun d'ina valur scientifica
 considerabla sa drizza tenor las disposiziuns da la lescha chantunala davart la
-protecziun da la natira e da la patria1) (art. 724).
-1)
-
-34
+protecziun da la natira e da la patria41) (art. 724).
+41)
 
 DG 496.000
+
+35
 
 210.100
 Art. 118
@@ -2057,14 +2098,14 @@ I. Dretgs da pasculaziun
 En cas da dubi dastga mo vegnir fatg diever dal dretg da pasculaziun cun il muvel
 ch'è vegnì envernà cun il pavel dal bain immobigliar dominant.
 
-35
+36
 
 210.100
 2
 
 Malgrà l'existenza da la servitut ha l'engrevgià il dretg da prender las mesiras
-necessarias per cultivar ses bain immobigliar. Sche l'autorisà vegn donnegià tras quai
-en moda considerabla, po el pretender ch'ils donns vegnian indemnisads.
+necessarias per cultivar ses bain immobigliar. Sche l'autorisà vegn donnegià tras
+quai en moda considerabla, po el pretender ch'ils donns vegnian indemnisads.
 Art. 123
 2. dretg da cumprar liber
 1
@@ -2072,7 +2113,7 @@ L'engrevgià ha il dretg da cumprar liber il dretg da pasculaziun cunter ina
 indemnisaziun cumplaina.
 2
 Resalvadas restan las disposiziuns da la legislaziun davart il guaud concernent il
-cumprar liber per motivs da la polizia forestala 1).
+cumprar liber per motivs da la polizia forestala42).
 Art. 124
 3. cumprar liber cunter cessiun da terren
 1
@@ -2100,26 +2141,24 @@ L'engrevgià ha il dretg da cumprar liber dretgs da far laina, e quai – tut te
 tscherna da l'autorisà – ubain cun pajar a l'autorisà la valur correspundenta en daners
 ubain cun ceder a quel en proprietad ina part dal guaud engrevgià.
 2
-Las disposiziuns da la legislaziun davart il guaud restan resalvadas 2).
+Las disposiziuns da la legislaziun davart il guaud restan resalvadas43).
 Art. 127
 III. Dretg dad ir per sternim da guaud
 1
 Da dretgs dad ir per sternim da guaud dastga mo vegnir fatg diever en il rom da las
-prescripziuns da la polizia forestala3).
-1)
-
-2)
-
-3)
-
-36
+prescripziuns da la polizia forestala44).
+42)
 
 vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
 tar la LCG, DG 920.110
+43)
 vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
 tar la LCG, DG 920.110
+44)
 vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
 tar la LCG, DG 920.110
+
+37
 
 210.100
 2
@@ -2160,7 +2199,7 @@ dus terzs dal terren suttamess a la pasculaziun cumina. *
 Art. 129
 I. Substituziun unilaterala
 1
-Las prescripziuns dal CCS1) concernent la substituziun unilaterala da dretgs da
+Las prescripziuns dal CCS45) concernent la substituziun unilaterala da dretgs da
 pegn funsil (art. 828 ed 829) èn applitgablas.
 Art. 130
 
@@ -2171,11 +2210,11 @@ Per pretensiuns da dretg public exista in dretg da pegn legal a quint dal bain
 immobigliar pertutgà mo, sch'il dretg chantunal prevesa quai. Vers auters dretgs da
 pegn ha il dretg da pegn mo la preferenza en ils cas menziunads en la lescha.
 
-1)
+45)
+
+38
 
 CS 210
-
-37
 
 210.100
 2
@@ -2194,7 +2233,7 @@ sin ils bains immobigliars;
 2. * per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun tenor
 l'artitgel 73 alinea 3, tenor l'artitgel 79 alinea 4, tenor l'artitgel 84 alinea 3 e
 tenor l'artitgel 94 alinea 3 da la lescha davart la planisaziun dal territori per il
-chantun Grischun1);
+chantun Grischun46);
 3. * per las taxas da plivalur fixadas da las vischnancas sin basa da l'artitgel 19m
 da la lescha davart la planisaziun dal territori per il chantun Grischun.
 2
@@ -2208,7 +2247,7 @@ construcziun e.u.v.) che crodan sin immobiglias e sin edifizis, exceptà las
 taxas periodicas da diever;
 3.
 per las contribuziuns che vegnan debitadas dal proprietari dal bain
-immobigliar tenor l'artitgel 33 da la lescha da meglieraziun2).
+immobigliar tenor l'artitgel 33 da la lescha da meglieraziun47).
 Art. 132
 3. constituziun e durada
 1
@@ -2228,13 +2267,13 @@ Dretgs da pegn che n'èn betg anc inscrits, perdan lur vigur suenter la scadenza
 onns dapi la fin da l'onn chalendar, il qual è succedì il causal che ha constituì la
 pretensiun.
 
-1)
-2)
-
-38
+46)
+47)
 
 DG 801.100
 DG 915.100
+
+39
 
 210.100
 Art. 133
@@ -2276,18 +2315,18 @@ Art. 136
 I. Ordinaziun executiva
 1
 Il cussegl grond è cumpetent per relaschar in'ordinaziun davart l'impegnaziun da
-muvel1), en la quala vegnan designads ils circuls ed ils funcziunaris.
+muvel48), en la quala vegnan designads ils circuls ed ils funcziunaris.
 2
 La regenza è cumpetenta per relaschar in'ordinaziun davart l'execuziun da las
-professiuns d'emprestader cunter pegn e da vendider da rauba veglia 2).
+professiuns d'emprestader cunter pegn e da vendider da rauba veglia49).
 
-1)
-2)
+48)
+49)
+
+40
 
 DG 219.400
 betg anc relaschada
-
-39
 
 210.100
 2.4.10. Register funsil
@@ -2336,7 +2375,7 @@ Art. 141 *
 5. recusaziun
 1
 Per ils administraturs dal register funsil e per ils substituts valan ils motivs
-d'incumpatibilitad e da recusaziun da la lescha davart il notariat 1).
+d'incumpatibilitad e da recusaziun da la lescha davart il notariat50).
 2
 Sch'igl è avant maun in motiv da recusaziun, prenda la persuna pertutgada
 recusaziun, e quai d'uffizi u sin dumonda.
@@ -2345,11 +2384,11 @@ Sch'ils administraturs dal register funsil ed ils substituts èn a medem temp en
 recusaziun, designescha il post da surveglianza ina substituziun extraordinaria.
 4
 Davart dispitas pervia da la recusaziun decida il post da surveglianza.
-1)
-
-40
+50)
 
 DG 210.300
+
+41
 
 210.100
 Art. 142 *
@@ -2358,7 +2397,7 @@ Art. 142 *
 a) dretg processual
 1
 Cun resalva da disposiziuns divergentas vala la lescha davart la giurisdicziun
-administrativa1) per la procedura da meds legals.
+administrativa51) per la procedura da meds legals.
 Art. 143 *
 b) contestaziun da disposiziuns da l'uffizi dal register funsil
 1
@@ -2367,7 +2406,7 @@ surveglianza.
 2
 Cunter decisiuns da recurs dal post da surveglianza poi vegnir fatg recurs entaifer
 30 dis tar la dretgira chantunala. Exceptadas èn decisiuns en chaussas da taxas. La
-procedura sa drizza tenor il cudesch da procedura civila 2).
+procedura sa drizza tenor il cudesch da procedura civila52).
 
 2.5. … *
 2.5.1. … *
@@ -2394,13 +2433,13 @@ Ils bains immobigliars senza patrun ed ils bains immobigliars publics da la
 vischnanca politica pon vegnir inscrits en il register funsil sin basa d'ina decleraziun
 d'inscripziun.
 
-1)
-2)
+51)
+52)
+
+42
 
 DG 370.100
 CS 272
-
-41
 
 210.100
 Art. 145a * 2. restricziuns da la proprietad dal dretg public
@@ -2451,7 +2490,7 @@ A las persunas u a las instituziuns ch'èn autorisadas tenor il dretg federal da
 spezialisà – sin basa da cunvegnas spezialas – l'autorisaziun per l'access electronic
 en la procedura d'invista.
 
-42
+43
 
 210.100
 2
@@ -2463,14 +2502,15 @@ retratgas u elavuradas en moda abusiva.
 Tras ina dumonda en scrit pon ils proprietaris da bains immobigliars pretender dal
 post spezialisà ch'el laschia prender invista dals protocols concernent lur bains
 immobigliars.
-Art. 146c * 4. publicaziun da las datas en l'internet
+Art. 146c * 4. access public electronic *
 1
-Il chantun publitgescha en l'internet las datas dal register principal che pon vegnir
-consultadas senza stuair cumprovar in interess.
+Las datas dal register principal che pon vegnir consultadas senza stuair cumprovar
+in interess vegnan rendidas accessiblas dal chantun a la publicitad sin via
+electronica. *
 2
-Las consultaziuns ston sa referir a bains immobigliars, e per di dastgan vegnir
-fatgas maximalmain tschintg consultaziuns. Ils access vegnan protocollads
-automaticamain, ed ils protocols vegnan conservads durant 1 onn.
+Permessas èn mo consultaziuns che sa refereschan a bains immobigliars. Il sistem
+d'infurmaziun sto vegnir protegì cunter consultaziuns da seria. Ils access vegnan
+protocollads automaticamain, ed ils protocols vegnan conservads durant 1 onn. *
 3
 Tras ina dumonda en scrit pon ils proprietaris da bains immobigliars pretender dal
 post spezialisà ch'el laschia prender invista dals protocols concernent lur bains
@@ -2507,7 +2547,7 @@ register funsil federal;
 c)
 stizzar ils dretgs che na pon betg vegnir inscrits ed ils dretgs ch'èn ids a fin.
 
-43
+44
 
 210.100
 Art. 147a * 2. ordinaziun
@@ -2560,7 +2600,7 @@ analogamain las prescripziuns davart l'indriz e la gestiun dal register funsil f
 Ils registers d'immobiglias e da servituts pon vegnir manads cun agid da
 l'informatica.
 
-44
+45
 
 210.100
 3. Part finala
@@ -2601,7 +2641,7 @@ Ils novs crediturs d'in consort che viva suenter l'entrada en vigur dal nov dret
 matrimonial dals 5 d'october 1984 sut il stadi da l'uniun dals bains pon pretender tar
 il derschader singul da la dretgira regiunala l'ordinaziun da la separaziun dals bains,
 sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort
-(art. 115 e 149 LSC1)). *
+(art. 115 e 149 LSC53)). *
 Art. 152
 3. segirada dal bain da la dunna appurtà tar l'uniun dals bains
 1
@@ -2609,11 +2649,11 @@ La consorta che viva suenter l'entrada en vigur dal nov dretg matrimonial dals 5
 d'october 1984 sut il stadi da l'uniun dals bains po pretender tar il derschader singul
 da la dretgira regiunala l'ordinaziun da la segirada da ses bain appurtà en la lètg,
 sch'il consort refusa ina tala segirada. *
-1)
+53)
+
+46
 
 CS 281.1
-
-45
 
 210.100
 2
@@ -2655,9 +2695,10 @@ Ils substituts dals administraturs dal register funsil ch'èn en uffizi, ma che 
 betg in attestat da qualificaziun, cur che questa revisiun parziala entra en vigur, ston
 dumandar ina permissiun excepziunala entaifer 3 mais dapi l'entrada en vigur.
 Art. 156 *
-Art. 157
 
 …
+
+Art. 157
 
 3. effect da register funsil
 a) tenor l'artitgel 46 dal titel final
@@ -2667,7 +2708,7 @@ cumplettaziun – vegnan decleradas dal cussegl federal en il senn da l'artitgel
 titel final sco suffizientas, survegnan questas furmas il cumplain effect da register
 funsil.
 
-46
+47
 
 210.100
 Art. 158
@@ -2712,7 +2753,7 @@ Sche la persuna è morta, procura il president cirquital che la disposiziun
 testamentara u ch'il contract d'ierta vegnia tramess vinavant al derschader ch'è
 cumpetent per l'avertura.
 
-47
+48
 
 210.100
 3.2. DISPOSIZIUNS FINALAS
@@ -2720,12 +2761,12 @@ Art. 161
 I. Entrada en vigur
 1
 Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da
-l'entrada en vigur1).
+l'entrada en vigur54).
 Art. 162
 II. Aboliziun dal dretg vertent
 1
 Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, en
-spezial la LItCCS dals 5 da mars 19442).
+spezial la LItCCS dals 5 da mars 194455).
 2
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha u las
@@ -2733,24 +2774,24 @@ ordinaziuns ch'èn vegnidas relaschadas en quest connex.
 Art. 163 *
 III. Midada da relaschs
 1
-La midada da leschas vegn reglada en l'agiunta3).
+La midada da leschas vegn reglada en l'agiunta56).
 2
 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da
-l'artitgel 32 alinea 1 da la constituziun chantunala 4) e cuntrafan a la revisiun parziala
+l'artitgel 32 alinea 1 da la constituziun chantunala57) e cuntrafan a la revisiun parziala
 dal cudesch civil svizzer dals 19 da december 2008 (protecziun da creschids, dretg
 da persunas, dretg d'uffants), las po il cussegl grond adattar tras in'ordinaziun.
 
-1)
-2)
-3)
-4)
-
-48
+54)
 
 messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
 vDG 222; midadas (CUL) tenor il register da materias dal DG
+56)
 L'agiunta n'è betg cuntegnida en il DG. Vesair FUC 2011, p. 4295 ss.
+57)
 DG 110.100
+55)
+
+49
 
 210.100
 
@@ -2818,6 +2859,8 @@ Conclus
 16-06-2010
 16-06-2010
 
+50
+
 Entrada en vigur
 01-10-1994
 25-06-1995
@@ -3026,8 +3069,6 @@ Publicaziun en la CUL
 2010, 2483
 2010, 2483
 
-49
-
 210.100
 Conclus
 16-06-2010
@@ -3096,8 +3137,6 @@ Conclus
 11-06-2014
 11-06-2014
 11-06-2014
-
-50
 
 Entrada en vigur
 01-01-2011
@@ -3337,6 +3376,8 @@ Publicaziun en la CUL
 2010, 2483
 -
 
+51
+
 210.100
 Conclus
 11-06-2014
@@ -3381,6 +3422,32 @@ Conclus
 25-10-2018
 25-10-2018
 18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+
+52
 
 Entrada en vigur
 01-01-2015
@@ -3424,7 +3491,31 @@ Entrada en vigur
 01-01-2018
 01-04-2019
 01-04-2019
-01-07-2021
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 
 Element
 Art. 147d
@@ -3468,7 +3559,31 @@ Art. 153a al. 1
 Art. 63b
 Art. 131 al. 1, 2.
 Art. 131 al. 1, 3.
-Art. 50c
+Art. 36 al. 4
+Art. 36a al. 1
+Art. 38
+Art. 38 al. 1
+Art. 38 al. 1, a)
+Art. 38 al. 1, b)
+Art. 38 al. 1, c)
+Art. 38 al. 1, d)
+Art. 38 al. 1, e)
+Art. 38 al. 2
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 39
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 39 al. 4
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 2, b)
+Art. 40 al. 2, c)
+Art. 40 al. 2, f)
+Art. 40 al. 2, g)
+Art. 40 al. 2, h)
 
 Modificaziun
 integraziun
@@ -3512,6 +3627,30 @@ midada
 integraziun
 midada
 integraziun
+midada
+midada
+midada dal titel
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+integraziun
+midada dal titel
+aboliziun
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada
+midada
 integraziun
 
 Publicaziun en la CUL
@@ -3553,8 +3692,551 @@ Publicaziun en la CUL
 2019-001
 2019-001
 2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
 
-51
+210.100
+Conclus
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+
+Entrada en vigur
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-07-2021
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+
+Element
+Art. 40 al. 2, i)
+Art. 40 al. 3
+Art. 40 al. 4
+Art. 40 al. 5
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 41 al. 3
+Art. 43 al. 1
+Art. 43 al. 1, a)
+Art. 43 al. 1, b)
+Art. 43 al. 1, c)
+Art. 43 al. 2
+Art. 43 al. 3
+Art. 44
+Art. 45
+Art. 45a
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 47 al. 1
+Art. 47 al. 3
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 49 al. 1
+Art. 50 al. 1
+Art. 50a al. 1
+Art. 50b al. 1
+Art. 50c
+Art. 51
+Art. 51 al. 1, a)
+Art. 51 al. 1, a), 1.
+Art. 51 al. 1, a), 2.
+Art. 51 al. 1, a), 3.
+Art. 51 al. 1, b)
+Art. 51 al. 1, c)
+Art. 51 al. 3
+Art. 51a al. 1
+Art. 53 al. 1
+Art. 54 al. 1
+Art. 54 al. 2
+Art. 56
+Art. 56 al. 1
+Art. 57 al. 3
+Art. 58 al. 1
+Art. 58 al. 2, d)
+Art. 58 al. 2, e)
+Art. 58 al. 2, f)
+Art. 58a al. 1
+Art. 58a al. 2
+Art. 58b al. 1
+Art. 58b al. 1, b)
+Art. 59a
+Art. 59a al. 1
+Art. 59a al. 1, a)
+Art. 59a al. 1, b)
+Art. 59a al. 1, c)
+Art. 59a al. 1, d)
+Art. 59a al. 1, e)
+Art. 59a al. 1, f)
+Art. 59b al. 1
+Art. 59b al. 1, a)
+Art. 59b al. 1, b)
+Art. 59b al. 1, c)
+Art. 59b al. 1, e)
+Art. 59b al. 1, f)
+Art. 59b al. 1, h)
+
+Modificaziun
+integraziun
+aboliziun
+aboliziun
+integraziun
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+
+Publicaziun en la CUL
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+
+53
+
+210.100
+Conclus
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+26-08-2021
+26-08-2021
+26-08-2021
+27-08-2021
+
+54
+
+Entrada en vigur
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+
+Element
+Art. 59b al. 1, k)
+Art. 59b al. 1, l)
+Art. 59b al. 1, m)
+Art. 59c al. 1
+Art. 59c al. 1, a)
+Art. 59c al. 1, c)
+Art. 59c al. 1, e)
+Art. 59c al. 1, f)
+Art. 60 al. 2
+Art. 60 al. 3
+Art. 60 al. 4
+Art. 60 al. 5
+Art. 61 al. 2
+Art. 63a
+Art. 63a al. 1
+Art. 63a al. 2
+Art. 63a al. 3
+Art. 63a al. 4
+Art. 63a al. 5
+Art. 63a al. 6
+Art. 63a al. 7
+Art. 63a bis
+Art. 63a ter
+Art. 63b
+Art. 64 al. 2
+Art. 66 al. 1, a)
+Art. 66 al. 1, d)
+Art. 66 al. 1, e)
+Art. 85
+Art. 146c
+Art. 146c al. 1
+Art. 146c al. 2
+Art. 15a al. 2
+
+Modificaziun
+midada
+integraziun
+integraziun
+midada
+aboliziun
+aboliziun
+midada
+aboliziun
+midada
+midada
+integraziun
+integraziun
+midada
+midada dal titel
+aboliziun
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+midada
+aboliziun
+midada dal titel
+midada
+midada
+aboliziun
+
+Publicaziun en la CUL
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-042
+2021-042
+2021-042
+2021-049
 
 210.100
 
@@ -3590,6 +4272,7 @@ Art. 15 al. 1, 4.
 Art. 15 al. 2
 Art. 15 al. 3
 Art. 15a
+Art. 15a al. 2
 Art. 16 al. 1
 Art. 16 al. 2
 Art. 16 al. 3
@@ -3620,9 +4303,6 @@ Art. 22
 Art. 23
 Art. 24 al. 3
 Art. 25
-Art. 25a
-
-52
 
 Conclus
 12-06-1994
@@ -3655,6 +4335,7 @@ Conclus
 16-06-2010
 16-06-2010
 27-08-2009
+27-08-2021
 31-08-2006
 31-08-2006
 16-06-2010
@@ -3685,7 +4366,6 @@ Conclus
 22-10-2007
 22-10-2007
 22-10-2007
-25-06-1995
 
 Entrada en vigur
 01-10-1994
@@ -3718,6 +4398,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2010
+01-01-2022
 01-01-2007
 01-01-2007
 01-01-2011
@@ -3748,7 +4429,6 @@ Entrada en vigur
 01-01-2008
 01-01-2008
 01-01-2008
-25-06-1995
 
 Modificaziun
 emprima versiun
@@ -3781,6 +4461,7 @@ midada
 midada
 midada
 integraziun
+aboliziun
 midada
 aboliziun
 midada
@@ -3811,7 +4492,6 @@ midada dal titel
 aboliziun
 midada
 aboliziun
-integraziun
 
 Publicaziun en la CUL
 2016-001
@@ -3836,6 +4516,7 @@ Publicaziun en la CUL
 2006, 4885
 2010, 2483
 2010, 2483
+2021-049
 2006, 3311
 2006, 3311
 2010, 2483
@@ -3849,22 +4530,693 @@ Publicaziun en la CUL
 01.01.2011
 -
 
+55
+
 210.100
 Element
+Art. 25a
 Art. 25a
 Art. 25a al. 1
 Art. 25a al. 2
 Art. 32 al. 3
 Art. 32 al. 5
 Titel 2.2.
+Art. 36 al. 4
+Art. 36a al. 1
+Art. 38
+Art. 38 al. 1
+Art. 38 al. 1, a)
 Art. 38 al. 1, a)
 Art. 38 al. 1, b)
+Art. 38 al. 1, b)
+Art. 38 al. 1, c)
 Art. 38 al. 1, c)
 Art. 38 al. 1, d)
+Art. 38 al. 1, d)
 Art. 38 al. 1, e)
+Art. 38 al. 1, e)
+Art. 38 al. 2
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 39
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 39 al. 4
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 2
+Art. 40 al. 2, b)
+Art. 40 al. 2, c)
+Art. 40 al. 2, f)
+Art. 40 al. 2, g)
+Art. 40 al. 2, h)
+Art. 40 al. 2, i)
+Art. 40 al. 3
+Art. 40 al. 4
+Art. 40 al. 5
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 41 al. 3
+Art. 43 al. 1
+Art. 43 al. 1, a)
+Art. 43 al. 1, b)
+Art. 43 al. 1, c)
+Art. 43 al. 2
+Art. 43 al. 3
+Art. 44
+Art. 45
+Art. 45a
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 47 al. 1
+Art. 47 al. 3
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 49 al. 1
+Art. 50 al. 1
+Art. 50a al. 1
+Art. 50b al. 1
 Art. 50c
+Art. 51
+
+56
+
+Conclus
+25-06-1995
+31-08-2006
+22-10-2007
+16-06-2010
+31-08-2006
+31-08-2006
+07-12-2011
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+13-01-2015
+18-02-2021
+13-01-2015
+18-02-2021
+13-01-2015
+18-02-2021
+13-01-2015
+18-02-2021
+13-01-2015
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+
+Entrada en vigur
+25-06-1995
+01-07-2007
+01-01-2008
+01-01-2011
+01-01-2007
+01-01-2007
+01-01-2013
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2016
+01-01-2022
+01-01-2016
+01-01-2022
+01-01-2016
+01-01-2022
+01-01-2016
+01-01-2022
+01-01-2016
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-07-2021
+01-01-2022
+
+Modificaziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+aboliziun
+midada
+aboliziun
+midada
+aboliziun
+aboliziun
+aboliziun
+integraziun
+midada dal titel
+aboliziun
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada
+midada
+integraziun
+integraziun
+aboliziun
+aboliziun
+integraziun
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada dal titel
+
+Publicaziun en la CUL
+2010, 2483
+2006, 3311
+2006, 3311
+2021-021
+2021-021
+2021-021
+2021-021
+2015-005
+2021-021
+2015-005
+2021-021
+2015-005
+2021-021
+2015-005
+2021-021
+2015-005
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+
+210.100
+Element
+Art. 51 al. 1, a)
+Art. 51 al. 1, a), 1.
+Art. 51 al. 1, a), 2.
+Art. 51 al. 1, a), 3.
 Art. 51 al. 1, b)
+Art. 51 al. 1, b)
+Art. 51 al. 1, c)
+Art. 51 al. 3
+Art. 51a al. 1
+Art. 53 al. 1
+Art. 54 al. 1
+Art. 54 al. 2
+Art. 56
+Art. 56 al. 1
+Art. 57 al. 3
+Art. 58 al. 1
+Art. 58 al. 2, d)
+Art. 58 al. 2, e)
+Art. 58 al. 2, f)
+Art. 58a al. 1
+Art. 58a al. 2
+Art. 58b al. 1
+Art. 58b al. 1, b)
+Art. 59a
+Art. 59a al. 1
+Art. 59a al. 1, a)
+Art. 59a al. 1, b)
+Art. 59a al. 1, c)
+Art. 59a al. 1, d)
+Art. 59a al. 1, e)
+Art. 59a al. 1, f)
+Art. 59b al. 1
+Art. 59b al. 1, a)
+Art. 59b al. 1, b)
+Art. 59b al. 1, c)
+Art. 59b al. 1, e)
+Art. 59b al. 1, f)
+Art. 59b al. 1, h)
+Art. 59b al. 1, k)
+Art. 59b al. 1, l)
+Art. 59b al. 1, m)
+Art. 59c al. 1
+Art. 59c al. 1, a)
+Art. 59c al. 1, c)
+Art. 59c al. 1, e)
+Art. 59c al. 1, f)
+Art. 60 al. 2
+Art. 60 al. 3
+Art. 60 al. 4
+Art. 60 al. 5
+Art. 61 al. 2
+Art. 63a
+Art. 63a al. 1
+Art. 63a al. 2
+Art. 63a al. 3
+Art. 63a al. 4
+Art. 63a al. 5
+Art. 63a al. 6
+Art. 63a al. 7
+Art. 63a bis
+Art. 63a ter
 Art. 63b
+Art. 63b
+Art. 64 al. 2
+Art. 66 al. 1, a)
+Art. 66 al. 1, d)
+
+Conclus
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+13-01-2015
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+02-09-2016
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+
+Entrada en vigur
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2016
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2018
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+
+Modificaziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+integraziun
+integraziun
+midada
+aboliziun
+aboliziun
+midada
+aboliziun
+midada
+midada
+integraziun
+integraziun
+midada
+midada dal titel
+aboliziun
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+
+Publicaziun en la CUL
+2021-021
+2021-021
+2021-021
+2021-021
+2015-005
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
+2017-023
+2021-021
+2021-021
+2021-021
+2021-021
+
+57
+
+210.100
+Element
+Art. 66 al. 1, e)
 Art. 69
 Art. 70 al. 1
 Art. 72
@@ -3895,6 +5247,7 @@ Art. 83 al. 1
 Art. 83 al. 2
 Art. 84 al. 1
 Art. 84 al. 2
+Art. 85
 Art. 89
 Art. 90
 Art. 91
@@ -3917,22 +5270,23 @@ Art. 128 al. 5
 Art. 130 al. 2
 Art. 131 al. 1, 2.
 Art. 131 al. 1, 2.
+Art. 131 al. 1, 3.
+Art. 131 al. 2, 1.
+Art. 131 al. 2, 2.
+Art. 132 al. 1
+Art. 135
+Art. 137
+Art. 138
+Art. 139
+Art. 139a
+Art. 140
+Art. 141
+Art. 142
+
+58
 
 Conclus
-31-08-2006
-22-10-2007
-16-06-2010
-31-08-2006
-31-08-2006
-07-12-2011
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
-13-01-2015
 18-02-2021
-13-01-2015
-02-09-2016
 16-06-2010
 16-06-2010
 16-06-2010
@@ -3963,6 +5317,7 @@ Conclus
 20-10-2015
 20-10-2015
 16-06-2010
+18-02-2021
 06-12-2004
 06-12-2004
 06-12-2004
@@ -3985,22 +5340,21 @@ Conclus
 10-03-1996
 06-12-2004
 25-10-2018
+25-10-2018
+26-11-2000
+06-12-2004
+15-06-2010
+26-11-2000
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
 
 Entrada en vigur
-01-07-2007
-01-01-2008
-01-01-2011
-01-01-2007
-01-01-2007
-01-01-2013
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-01-2016
-01-07-2021
-01-01-2016
-01-01-2018
+01-01-2022
 01-01-2011
 01-01-2011
 01-01-2011
@@ -4031,6 +5385,7 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2011
+01-01-2022
 01-11-2005
 01-11-2005
 01-11-2005
@@ -4053,22 +5408,21 @@ Entrada en vigur
 01-01-1997
 01-11-2005
 01-04-2019
+01-04-2019
+01-01-2001
+01-11-2005
+01-01-2011
+01-01-2001
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Modificaziun
-midada dal titel
 midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-integraziun
-midada
-integraziun
 revisiun totala
 midada
 revisiun totala
@@ -4099,6 +5453,7 @@ midada
 midada
 midada
 midada
+aboliziun
 aboliziun
 aboliziun
 aboliziun
@@ -4121,19 +5476,21 @@ midada
 midada
 midada
 midada
+integraziun
+midada
+midada
+midada
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
 
 Publicaziun en la CUL
-2010, 2483
-2006, 3311
-2006, 3311
-2015-005
-2015-005
-2015-005
-2015-005
-2015-005
 2021-021
-2015-005
-2017-023
 2010, 2483
 2010, 2483
 2010, 2483
@@ -4162,28 +5519,17 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2010, 2483
+2021-021
 2010, 2483
 2016-001
 2010, 2483
 2006, 3311
 2019-001
-
-53
+2019-001
+-
 
 210.100
 Element
-Art. 131 al. 1, 3.
-Art. 131 al. 2, 1.
-Art. 131 al. 2, 2.
-Art. 132 al. 1
-Art. 135
-Art. 137
-Art. 138
-Art. 139
-Art. 139a
-Art. 140
-Art. 141
-Art. 142
 Art. 143
 Titel 2.5.
 Titel 2.5.1.
@@ -4196,6 +5542,9 @@ Art. 146
 Art. 146a
 Art. 146b
 Art. 146c
+Art. 146c
+Art. 146c al. 1
+Art. 146c al. 2
 Art. 146d
 Art. 146e
 Art. 147
@@ -4215,21 +5564,7 @@ Titel 3.1.5.
 Art. 160a
 Art. 163
 
-54
-
 Conclus
-25-10-2018
-26-11-2000
-06-12-2004
-15-06-2010
-26-11-2000
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
 11-06-2014
 16-06-2010
 16-06-2010
@@ -4242,6 +5577,9 @@ Conclus
 11-06-2014
 11-06-2014
 11-06-2014
+26-08-2021
+26-08-2021
+26-08-2021
 11-06-2014
 11-06-2014
 11-06-2014
@@ -4262,18 +5600,6 @@ Conclus
 07-12-2011
 
 Entrada en vigur
-01-04-2019
-01-01-2001
-01-11-2005
-01-01-2011
-01-01-2001
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
 01-01-2015
 01-01-2011
 01-01-2011
@@ -4286,6 +5612,9 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2022
+01-01-2022
+01-01-2022
 01-01-2015
 01-01-2015
 01-01-2015
@@ -4306,30 +5635,21 @@ Entrada en vigur
 01-01-2013
 
 Modificaziun
+revisiun totala
+aboliziun
+aboliziun
+revisiun totala
+revisiun totala
 integraziun
+integraziun
+integraziun
+revisiun totala
+integraziun
+integraziun
+integraziun
+midada dal titel
 midada
 midada
-midada
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-revisiun totala
-revisiun totala
-integraziun
-integraziun
-integraziun
-revisiun totala
-integraziun
-integraziun
-integraziun
 integraziun
 integraziun
 revisiun totala
@@ -4350,9 +5670,11 @@ integraziun
 revisiun totala
 
 Publicaziun en la CUL
-2019-001
 2010, 2483
 2010, 2483
+2021-042
+2021-042
+2021-042
 2016-001
 2016-001
 2016-001
@@ -4360,3 +5682,5 @@ Publicaziun en la CUL
 2010, 2483
 2010, 2483
 -
+
+59
