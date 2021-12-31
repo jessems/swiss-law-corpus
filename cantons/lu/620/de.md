@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3811/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 22.11.1999 (Stand 01.09.2021)
+vom 22.11.1999 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -391,7 +391,7 @@ beschliesst:
 
 <sup>2</sup> Der Mietwert ist unter Berücksichtigung der Förderung der Eigentumsbildung und der Selbstvorsorge massvoll festzulegen. Er beträgt 70 Prozent der mittleren Marktmiete. Die mittlere Marktmiete entspricht dem mittleren Mietzins, der an vergleichbarer Lage für vergleichbare Mietobjekte zu erzielen wäre.
 
-<sup>3</sup> Der Mietwert wird auf den Beginn jeder Steuerperiode durch den Regierungsrat an die aktuellen Verhältnisse angepasst. Dabei ist die unterschiedliche Mietzinsentwicklung je nach regionaler Lage und Alter der Objekte zu berücksichtigen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Mietwert von Liegenschaften, die steuerpflichtige Personen an ihrem Wohnsitz dauernd selbst bewohnen, wird auf Antrag angemessen herabgesetzt, wenn er im Verhältnis zu den Mitteln, die den steuerpflichtigen und weiteren im gleichen Haushalt lebenden Personen zur Deckung der Lebenshaltungskosten zur Verfügung stehen, auf Dauer zu einer übermässigen Belastung führt. Der Regierungsrat regelt die Einzelheiten.
 
@@ -604,18 +604,67 @@ beschliesst:
 
 <sup>2</sup> Der Steuerwert entspricht
 
-- a. 75 Prozent des Katasterwertes bei Liegenschaften oder Liegenschaftsteilen, welche die steuerpflichtige Person an ihrem Wohnsitz dauernd selbst bewohnt, wenn gemäss Schatzungsgesetz ein Verkehrswert festgesetzt ist,
+- a. \* 75 Prozent des Katasterwertes bei Liegenschaften oder Liegenschaftsteilen, welche die steuerpflichtige Person an ihrem Wohnsitz dauernd selbst bewohnt, wenn der Katasterwert dem Verkehrswert entspricht,
 - b. dem Katasterwert in den übrigen Fällen.
 
-<sup>3</sup> Sind im massgebenden Bemessungszeitpunkt (§ 55) Investitionen getätigt, für die noch keine Katasterschatzung vorliegt, sind diese mit ihrem vollen Wert zu berücksichtigen. Bei selbstbewohnten Liegenschaften im Sinn von Absatz 2a sind sie mit 75 Prozent ihres Wertes zu berücksichtigen. Steht eine landwirtschaftliche Ertragswertschatzung in Aussicht, sind die Investitionen mit einem Drittel ihres Wertes zu erfassen.
+<sup>3</sup> Sind im massgebenden Bemessungszeitpunkt (§ 55) Investitionen getätigt, für die noch kein Katasterwert vorliegt, sind diese mit ihrem vollen Wert zu berücksichtigen. Bei selbstbewohnten Liegenschaften im Sinn von Absatz 2a sind sie mit 75 Prozent ihres Wertes zu berücksichtigen. Steht eine landwirtschaftliche Ertragswertschatzung in Aussicht, sind die Investitionen mit einem Drittel ihres Wertes zu erfassen. \*
 
-###### § 48a \* Mitarbeiterbeteiligungen
+###### § 48a \* Katasterwert \*
+
+<sup>1</sup> Der Katasterwert der land- und forstwirtschaftlichen Grundstücke ist nach dem Ertragswert festzusetzen. Der Ertragswert ist nach den für die bundesrechtlichen Schatzungen geltenden Vorschriften zu ermitteln. \*
+
+<sup>2</sup> Der Katasterwert der übrigen Grundstücke entspricht dem Verkehrswert. \*
+
+###### § 48b \* Ermittlung des Katasterwertes und anderer Werte
+
+<sup>1</sup> Die Dienststelle Steuern des Kantons ermittelt den Katasterwert und informiert die Eigentümerinnen und Eigentümer über die Bewertung.
+
+<sup>2</sup> Sie besorgt ferner alle Aufgaben im Schatzungswesen, die nicht durch Gesetz oder Verordnung einer andern Behörde oder Amtsstelle übertragen sind. Sie ermitttelt namentlich
+
+- a. die nach dem Bundesgesetz über das bäuerliche Bodenrecht (BGBB)[^16] zu ermittelnden Grundstückwerte und Anrechnungswerte des Betriebsinventars,
+- b. den für die Erbteilung massgebenden Anrechungswert (Art. 617 und 618 ZGB),
+- c. den durchschnittlichen Jahresertrag eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (Art. 347 ZGB),
+- d. den Verkehrswert des unbeweglichen Vermögens, sofern er von einer kantonalen oder kommunalen Behörde verlangt wird; ausgeschlossen sind Fälle, in denen ein Enteignungsverfahren eingeleitet werden kann.
+
+<sup>3</sup> Auf die bundesrechtlichen Schatzungen finden die Vorschriften über die Ermittlung des Katasterwerts sinngemäss Anwendung, soweit das Bundesrecht nichts Abweichendes vorschreibt.
+
+###### § 48c \* Anpassung des Katasterwertes
+
+<sup>1</sup> Der Katasterwert wird alle fünf Jahre neu ermittelt.
+
+<sup>2</sup> Bei Änderung der für die Bewertung massgebenden tatsächlichen Verhältnisse und bei Wegfall der Voraussetzungen für eine Ertrags- oder Verkehrswertschatzung wird der Katasterwert auf den Zeitpunkt der Änderung neu ermittelt.
+
+<sup>3</sup> Erweist sich ein Katasterwert wegen Nichtbeachtung wesentlicher Tatsachen oder infolge fehlerhafter Rechtsanwendung als unrichtig, wird er neu ermittelt.
+
+<sup>4</sup> Beträgt die Änderung des neu ermittelten Katasterwertes gegenüber dem bisherigen Katasterwert mehr als fünf Prozent und mehr als 25 000 Franken, tritt dieser an die Stelle des bisherigen Katasterwertes.
+
+<sup>5</sup> Die Eigentümerinnen und Eigentümer sowie die Einwohnergemeinden haben Änderungen der für die Bewertung massgebenden tatsächlichen Verhältnisse der Dienststelle Steuern kostenlos zu melden.
+
+###### § 48d \* Mitwirkung bei der Ermittlung des Katasterwertes
+
+<sup>1</sup> Die Amtsstellen des Kantons und der Gemeinden haben der Dienststelle Steuern des Kantons auf Verlangen Einsicht in sachdienliche Unterlagen zu gewähren. Sie können vom Regierungsrat angewiesen werden, bestimmte von ihm bezeichnete Tatsachen von sich aus kostenlos zu melden.
+
+<sup>2</sup> Die Grundbuchämter melden der Dienststelle Steuern des Kantons kostenlos alle eingetragenen Handänderungen und Änderungen von Grundstückgrenzen sowie die Begründung und die Aufhebung von Baurechten, Stockwerkeigentum und selbständigem Miteigentum.
+
+<sup>3</sup> Die Nachführungsgeometerinnen und -geometer haben der Dienststelle Steuern des Kantons auf Kosten des Auftraggebers oder der Auftraggeberin ein Doppel der Mutationspläne unter Angabe der Kulturart und ihrer Masse zuzustellen.
+
+<sup>4</sup> Die Gebäudeversicherung Luzern stellt der Dienststelle Steuern des Kantons kostenlos die Unterlagen zur Ermittlung der Bauwerte zur Verfügung und meldet ihr die Neubauten und baulichen Veränderungen.
+
+###### § 48e \* Anfechtung von Kataster- und Mietwerten
+
+<sup>1</sup> Der Katasterwert und der Mietwert gemäss § 28 können im Steuerveranlagungsverfahren angefochten werden.
+
+<sup>2</sup> Ändert die Veranlagungsbehörde den Kataster- oder den Mietwert ab, informiert die Dienststelle Steuern des Kantons den Eigentümer oder die Eigentümerin nach Rechtskraft der Veranlagung über die neue Bewertung.
+
+<sup>3</sup> Soweit bundesrechtliche Schatzungen angefochten werden können, gelten die Bestimmungen über die Anfechtung von Veranlagungen sinngemäss. Einsprachebehörde ist die Dienststelle Steuern des Kantons.
+
+###### § 49 \* …
+
+###### § 49a \* Mitarbeiterbeteiligungen
 
 <sup>1</sup> Mitarbeiterbeteiligungen nach § 24b Absatz 1 sind zum Verkehrswert einzusetzen. Allfällige Sperrfristen sind angemessen zu berücksichtigen.
 
 <sup>2</sup> Mitarbeiterbeteiligungen nach den §§ 24b Absatz 3 und 24c sind bei Zuteilung ohne Steuerwert zu deklarieren.
-
-###### § 49 \* …
 
 #### 1.2.3.3 Abzug von Schulden
 
@@ -738,7 +787,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 59a \* Vereinfachtes Abrechnungsverfahren
 
-<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass die Arbeitgeberinnen und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005[^16] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinde abgegolten.
+<sup>1</sup> Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass die Arbeitgeberinnen und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005[^17] entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinde abgegolten.
 
 <sup>2</sup> Die Bestimmungen von § 114 Absätze 1a sowie 2–4 gelten sinngemäss.
 
@@ -909,17 +958,17 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Als Patente gelten
 
-- a. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000[^17] mit Benennung Schweiz,
-- b. Patente nach dem Patentgesetz vom 25. Juni 1954[^18],
+- a. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000[^18] mit Benennung Schweiz,
+- b. Patente nach dem Patentgesetz vom 25. Juni 1954[^19],
 - c. ausländische Patente, die den Patenten nach den Absätzen 1a und b entsprechen.
 
 <sup>2</sup> Als vergleichbare Rechte gelten
 
-- a. ergänzende Schutzzertifikate nach dem Patentgesetz vom 25. Juni 1954[^19] und deren Verlängerung,
-- b. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992[^20] geschützt sind,
-- c. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975[^21] geschützt sind,
-- d. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000[^22] geschützt sind,
-- e. Berichte, für die gestützt auf die Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998[^23] ein Berichtsschutz besteht,
+- a. ergänzende Schutzzertifikate nach dem Patentgesetz vom 25. Juni 1954[^20] und deren Verlängerung,
+- b. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992[^21] geschützt sind,
+- c. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975[^22] geschützt sind,
+- d. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000[^23] geschützt sind,
+- e. Berichte, für die gestützt auf die Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998[^24] ein Berichtsschutz besteht,
 - f. ausländische Rechte, die den Rechten nach den Absätzen 2a–e entsprechen.
 
 ###### § 72b \* Patente und vergleichbare Rechte: Besteuerung
@@ -1180,7 +1229,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Anwendbar sind die am Ende der Steuerperiode geltenden Steuereinheiten.
 
-### 1.3.6 Höchstbelastung von Korporationen[^24]
+### 1.3.6 Höchstbelastung von Korporationen[^25]
 
 ###### § 100 \*
 
@@ -1204,7 +1253,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 - a. \* die Einkommen aus unselbständiger Erwerbstätigkeit nach § 101 Absatz 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die von der Arbeitgeberin oder dem Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach § 24 Absatz 3,
 - b. \* die Ersatzeinkünfte,
-- c. \* die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^25].
+- c. \* die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^26].
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die Eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
@@ -1350,7 +1399,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 - a. bei Fälligkeit von Geldleistungen, ungeachtet allfälliger Einwände oder Lohnpfändungen, die geschuldete Steuer zurückzubehalten und bei andern Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen Person einzufordern,
 - b. der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über die Höhe des Steuerabzugs sowie auf Verlangen einen Lohnausweis auszustellen,
-- c. die Steuern der Dienststelle Steuern des Kantons[^26] abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
+- c. die Steuern der Dienststelle Steuern des Kantons[^27] abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren sowie auf Verlangen mündlich oder schriftlich Auskunft zu erteilen,
 - d. \* Personen, die der nachträglichen ordentlichen Veranlagung unterliegen, der Dienststelle Steuern des Kantons unaufgefordert zu melden,
 - e. \* die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin oder der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
@@ -1487,7 +1536,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>1</sup> Die Dienststelle Steuern des Kantons steht unter der Aufsicht des Finanzdepartementes.
 
-#### 1.5.1.3 Kantonsgericht[^27]
+#### 1.5.1.3 Kantonsgericht[^28]
 
 ###### § 128
 
@@ -1531,7 +1580,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Für Beweiserhebungen und das Beschwerdeverfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes, soweit dieses Gesetz nichts Abweichendes vorschreibt.
 
-<sup>3</sup> Für Aufsichtsbeschwerden gelten die §§ 180 ff. des Verwaltungsrechtspflegegesetzes[^28]. \*
+<sup>3</sup> Für Aufsichtsbeschwerden gelten die §§ 180 ff. des Verwaltungsrechtspflegegesetzes[^29]. \*
 
 #### 1.5.2.2 Amtspflichten
 
@@ -2132,7 +2181,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Hat die zahlungspflichtige Person keinen Wohnsitz in der Schweiz oder sind ihr gehörende Vermögenswerte mit Arrest belegt, kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
 
-<sup>3</sup> Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Kantonsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^29] gleichgestellt.
+<sup>3</sup> Rechtskräftige Verfügungen und Entscheide der Steuerbehörden und des Kantonsgerichtes sind vollstreckbaren gerichtlichen Urteilen im Sinn von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^30] gleichgestellt.
 
 <sup>4</sup> Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
 
@@ -2152,7 +2201,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 <sup>2</sup> Soweit eine Notlage, die zu einem vollständigen Erlass berechtigt, schon bei der Veranlagung offensichtlich gegeben ist, kann sie im Veranlagungsverfahren berücksichtigt werden.
 
-<sup>3</sup> Soweit dieses Gesetz nichts Abweichendes regelt, sind für den Erlass die Artikel 167–167e des Bundesgesetzes über die direkte Bundessteuer[^30] sinngemäss anzuwenden. \*
+<sup>3</sup> Soweit dieses Gesetz nichts Abweichendes regelt, sind für den Erlass die Artikel 167–167e des Bundesgesetzes über die direkte Bundessteuer[^31] sinngemäss anzuwenden. \*
 
 ###### § 201 Verfahren
 
@@ -2192,13 +2241,13 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 204 Arrest
 
-<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^31]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+<sup>1</sup> Die Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs[^32]. Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
 
 <sup>2</sup> Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über Schuldbetreibung und Konkurs ist nicht zulässig.
 
 ###### § 205 Löschung im Handelsregister
 
-<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^32] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. \*
+<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^33] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. \*
 
 ###### § 206 Gesetzliches Grundpfandrecht
 
@@ -2336,7 +2385,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 <sup>2</sup> Die straflose Selbstanzeige kann auch eingereicht werden:
 
 - a. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz,
-- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^33] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
+- b. nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes vom 3. Oktober 2003 (FusG)[^34] durch die neue juristische Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
 - c. nach einer Absorption (Art. 3 Abs. 1a FusG) oder Abspaltung (Art. 29 Unterabs. b FusG) durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
 <sup>3</sup> Die straflose Selbstanzeige muss von den Organen oder Vertretungen der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretungen wird abgesehen und ihre Solidarhaftung entfällt.
@@ -2429,7 +2478,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 228 Verfahren
 
-<sup>1</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^34]. \*
+<sup>1</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^35]. \*
 
 <sup>2</sup> Entscheide der letzten kantonalen Instanz unterliegen der Beschwerde in Strafsachen an das Bundesgericht. \*
 
@@ -2565,26 +2614,26 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Steuergesetz vom 27. Mai 1946[^35],
-- b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928[^36].
+- a. Steuergesetz vom 27. Mai 1946[^36],
+- b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928[^37].
 
 ###### § 249 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^37] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^38] geändert:
 
-- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^38],
-- b. Übertretungsstrafgesetz vom 14. September 1976[^39],
-- c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^40],
-- d. Gesetz über die Handänderungssteuer vom 28. Juni 1983[^41],
-- e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961[^42],
-- f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988[^43],
-- g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987[^44],
-- h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^45],
-- i. Gesetz über den Feuerschutz vom 5. November 1957[^46],
-- k. Energiegesetz vom 7. März 1989[^47],
-- l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^48],
-- m. Gesetz über die Familienzulagen vom 10. März 1981[^49],
-- n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^50].
+- a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911[^39],
+- b. Übertretungsstrafgesetz vom 14. September 1976[^40],
+- c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908[^41],
+- d. Gesetz über die Handänderungssteuer vom 28. Juni 1983[^42],
+- e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961[^43],
+- f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September 1988[^44],
+- g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987[^45],
+- h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar 1996[^46],
+- i. Gesetz über den Feuerschutz vom 5. November 1957[^47],
+- k. Energiegesetz vom 7. März 1989[^48],
+- l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995[^49],
+- m. Gesetz über die Familienzulagen vom 10. März 1981[^50],
+- n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961[^51].
 
 ## 4.3 Übergangsbestimmungen
 
@@ -2644,7 +2693,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 258b \* Anpassung des Steuerstrafrechts an die Allgemeinen Bestimmungen des StGB
 
-<sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten des Bundesgesetzes über eine Anpassung des DBG und des StHG an die Allgemeinen Bestimmungen des StGB vom 26. September 2014[^51] begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+<sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten des Bundesgesetzes über eine Anpassung des DBG und des StHG an die Allgemeinen Bestimmungen des StGB vom 26. September 2014[^52] begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
 ### 4.3.7 Kapitalgewinne von Beteiligungsgesellschaften
 
@@ -2662,7 +2711,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 259a \*
 
-<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes über die Besteuerung nach dem Aufwand vom 28. September 2012[^52] nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 21 Absätze 1, 2 und 6 des bisherigen Rechts.
+<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens des Bundesgesetzes über die Besteuerung nach dem Aufwand vom 28. September 2012[^53] nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 21 Absätze 1, 2 und 6 des bisherigen Rechts.
 
 ### 4.3.9 Besteuerung stiller Reserven bei Wechsel zur ordentlichen Steuerpflicht \*
 
@@ -2681,6 +2730,18 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 <sup>1</sup> In Abweichung von § 60 Absatz 1 beträgt die Steuer vom Vermögen in den Steuerjahren 2020–2023 0,875 Promille je Einheit.
 
 <sup>2</sup> In Abweichung von § 62 Absatz 2 darf der Gesamtbetrag der Vermögenssteuer des Staates, der Einwohner- und der Kirchgemeinden in den Steuerjahren 2020–2023 3,5 Promille des im Kanton Luzern steuerbaren Vermögens nicht übersteigen.
+
+### 4.3.11 Miet- und Katasterwerte \*
+
+###### § 259d \*
+
+<sup>1</sup> Die Miet- und Katasterwerte nach bisherigem Recht bleiben bis zu einer Bewertung nach neuem Recht bestehen.
+
+### 4.3.12 Wirkungsbericht zur Vereinfachung des Schatzungswesens \*
+
+###### § 259e \*
+
+<sup>1</sup> Der Regierungsrat unterbreitet dem Kantonsrat spätestens vier Jahre nach dem Inkrafttreten der Änderung vom 9. September 2019 einen Wirkungsbericht zu dieser Gesetzesänderung.
 
 ## 4.4 Direkte Bundessteuer
 
@@ -2702,7 +2763,7 @@ wird mit Busse bis zu 1000 Franken, in schweren Fällen oder im Wiederholungsfal
 
 ###### § 263
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum[^53].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum[^54].
 
 K 1999 3078 | G 2000 1
 
@@ -2769,6 +2830,7 @@ K 1999 3078 | G 2000 1
 | § 27 Abs. 8 | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-042 |
 | § 27a | 09.03.2009 | 01.01.2010 | eingefügt | G 2009 321 |
 | § 27a Abs. 1, b. | 17.06.2019 | 01.01.2020 | geändert | G 2019-042 |
+| § 28 Abs. 3 | 09.09.2019 | 01.01.2022 | aufgehoben | G 2021-064 |
 | § 30 Abs. 1, e. | 17.06.2019 | 01.01.2020 | aufgehoben | G 2019-042 |
 | § 31 Abs. 1, k. | 12.12.2016 | 01.01.2018 | geändert | G 2017-035 |
 | § 31 Abs. 1, k. | 17.06.2019 | 01.01.2020 | geändert | G 2019-042 |
@@ -2813,8 +2875,18 @@ K 1999 3078 | G 2000 1
 | § 42 Abs. 2 | 12.12.2016 | 01.01.2018 | geändert | G 2017-031 |
 | § 43 Abs. 3 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 45 | 09.03.2009 | 01.01.2011 | geändert | G 2009 321 |
+| § 48 Abs. 2, a. | 09.09.2019 | 01.01.2022 | geändert | G 2021-064 |
+| § 48 Abs. 3 | 09.09.2019 | 01.01.2022 | geändert | G 2021-064 |
 | § 48a | 12.12.2016 | 01.01.2018 | eingefügt | G 2017-035 |
+| § 48a | 09.09.2019 | 01.01.2022 | Titel geändert | G 2021-064 |
+| § 48a Abs. 1 | 09.09.2019 | 01.01.2022 | geändert | G 2021-064 |
+| § 48a Abs. 2 | 09.09.2019 | 01.01.2022 | geändert | G 2021-064 |
+| § 48b | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
+| § 48c | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
+| § 48d | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
+| § 48e | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
 | § 49 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
+| § 49a | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
 | § 52 Abs. 1, a. | 17.06.2019 | 01.01.2020 | geändert | G 2019-042 |
 | § 52 Abs. 1, b. | 17.06.2019 | 01.01.2020 | geändert | G 2019-042 |
 | § 52 Abs. 1, c. | 11.09.2006 | 01.01.2008 | geändert | G 2007 9 |
@@ -3069,6 +3141,10 @@ K 1999 3078 | G 2000 1
 | § 259b | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-042 |
 | Titel 4.3.10 | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-042 |
 | § 259c | 17.06.2019 | 01.01.2020 | eingefügt | G 2019-042 |
+| Titel 4.3.11 | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
+| § 259d | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
+| Titel 4.3.12 | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
+| § 259e | 09.09.2019 | 01.01.2022 | eingefügt | G 2021-064 |
 | Titel 4.5 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
 | § 261 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
 | Titel 4.6 | 11.09.2006 | 01.01.2007 | aufgehoben | G 2007 9 |
@@ -3440,6 +3516,21 @@ K 1999 3078 | G 2000 1
 | 17.06.2019 | 01.01.2020 | § 259b | eingefügt | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | Titel 4.3.10 | eingefügt | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | § 259c | eingefügt | G 2019-042 |
+| 09.09.2019 | 01.01.2022 | § 28 Abs. 3 | aufgehoben | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48 Abs. 2, a. | geändert | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48 Abs. 3 | geändert | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48a | Titel geändert | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48a Abs. 1 | geändert | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48a Abs. 2 | geändert | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48b | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48c | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48d | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 48e | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 49a | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | Titel 4.3.11 | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 259d | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | Titel 4.3.12 | eingefügt | G 2021-064 |
+| 09.09.2019 | 01.01.2022 | § 259e | eingefügt | G 2021-064 |
 | 10.05.2021 | 01.09.2021 | § 137 Abs. 5 | geändert | G 2021-054 |
 
 [^1]: GR 1999 405
@@ -3457,41 +3548,42 @@ K 1999 3078 | G 2000 1
 [^13]: SR 831.40
 [^14]: SR 151.3
 [^15]: SR 161.1
-[^16]: SR 822.41 (BBl 2005 4193)
-[^17]: SR 0.232.142.2
-[^18]: SR 232.14
+[^16]: SR 211.412.11
+[^17]: SR 822.41 (BBl 2005 4193)
+[^18]: SR 0.232.142.2
 [^19]: SR 232.14
-[^20]: SR 231.2
-[^21]: SR 232.16
-[^22]: AS 2017 2745; SR 812.21
-[^23]: SR 910.1
-[^24]: Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 53), wurde im Titel sowie in § 100 die Bezeichnung «Korporationsgemeinden» durch «Korporationen» ersetzt.
-[^25]: SR 831.10
-[^26]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
-[^27]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den Zwischentiteln vor den §§ 128 und 164 sowie in den §§ 128, 137, 154, 165–167, 198, 209, 220 und 222 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^28]: SRL Nr. 40
-[^29]: SR 281.1
-[^30]: SR 642.11
-[^31]: SR 281.1
-[^32]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
-[^33]: SR 221.301
-[^34]: SR 312.0
-[^35]: G XIII 243 (SRL Nr. 620)
-[^36]: G XI 117 (SRL Nr. 186)
-[^37]: Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-[^38]: SRL Nr. 200
-[^39]: SRL Nr. 300
-[^40]: SRL Nr. 630
-[^41]: SRL Nr. 645
-[^42]: SRL Nr. 647
-[^43]: SRL Nr. 861
-[^44]: SRL Nr. 610
-[^45]: SRL Nr. 650
-[^46]: SRL Nr. 740
-[^47]: SRL Nr. 773
-[^48]: SRL Nr. 866
-[^49]: SRL Nr. 885
-[^50]: SRL Nr. 626
-[^51]: AS 2015 779
-[^52]: AS 2013 779
-[^53]: Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
+[^20]: SR 232.14
+[^21]: SR 231.2
+[^22]: SR 232.16
+[^23]: AS 2017 2745; SR 812.21
+[^24]: SR 910.1
+[^25]: Gemäss Gesetz über die Korporationen vom 9. Dezember 2013, in Kraft seit dem 1. Juli 2014 (G 2014 53), wurde im Titel sowie in § 100 die Bezeichnung «Korporationsgemeinden» durch «Korporationen» ersetzt.
+[^26]: SR 831.10
+[^27]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 114–117, 119, 120, 122, 124–127, 131, 133, 134, 150, 158–161, 164–167, 170, 175, 178, 181, 189, 202, 203, 205, 207, 209, 218, 220 und 222 die Bezeichnungen «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
+[^28]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den Zwischentiteln vor den §§ 128 und 164 sowie in den §§ 128, 137, 154, 165–167, 198, 209, 220 und 222 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^29]: SRL Nr. 40
+[^30]: SR 281.1
+[^31]: SR 642.11
+[^32]: SR 281.1
+[^33]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+[^34]: SR 221.301
+[^35]: SR 312.0
+[^36]: G XIII 243 (SRL Nr. 620)
+[^37]: G XI 117 (SRL Nr. 186)
+[^38]: Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+[^39]: SRL Nr. 200
+[^40]: SRL Nr. 300
+[^41]: SRL Nr. 630
+[^42]: SRL Nr. 645
+[^43]: SRL Nr. 647
+[^44]: SRL Nr. 861
+[^45]: SRL Nr. 610
+[^46]: SRL Nr. 650
+[^47]: SRL Nr. 740
+[^48]: SRL Nr. 773
+[^49]: SRL Nr. 866
+[^50]: SRL Nr. 885
+[^51]: SRL Nr. 626
+[^52]: AS 2015 779
+[^53]: AS 2013 779
+[^54]: Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
