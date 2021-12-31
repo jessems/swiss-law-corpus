@@ -4,14 +4,14 @@ sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
 title: "Regolamento d'esecuzione comune del 30 settembre 2003 all'Atto del 1999 e all'Atto del 1960 relativi all'Accordo dell'Aja (con tariffe)"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20210201-it-xml-3.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
 0.232.121.42
 
-<sup></sup>RU **2006** 1375
+RU **2006** 1375
 
 Traduzione
 
@@ -19,7 +19,7 @@ Regolamento d’esecuzione comune all’Atto del 1999 e all’Atto del 1960 rela
 
 Adottato dall’Assemblea dell’Unione dell’Aja il 30 settembre 2003<br>Entrato in vigore il 1° aprile 2004
 
-(Stato 1° febbraio 2021)
+(Stato 1° gennaio 2022)
 
 # Capitolo 1: Disposizioni generali
 
@@ -98,24 +98,17 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 ## Regola 5Giustificazione dei ritardi nell’osservanza dei termini[^11]
 
-1) [*Comunicazioni inviate mediante un servizio postale*] L’inosservanza, ad opera di una parte interessata, del termine per una comunicazione indirizzata all’Ufficio internazionale e spedita mediante un servizio postale è scusata, se la parte interessata fornisce la prova, in modo soddisfacente per l’Ufficio internazionale, che
+1) [*Giustificazione dei ritardi nell’osservanza dei termini dovuti a motivi di forza maggiore*] L’inosservanza, ad opera di una parte interessata, di un termine previsto dal presente regolamento d’esecuzione per il compimento di un atto dinanzi all’Ufficio internazionale è giustificata se la parte interessata fornisce la prova, in modo soddisfacente per l’Ufficio internazionale, che tale termine non è stato osservato a causa di guerra, di rivoluzione, di disordini civili, di sciopero, di catastrofe naturale, di epidemia o di perturbazioni nel servizio postale, nella spedizione della corrispondenza o nella comunicazione elettronica dovute a circostanze indipendenti dalla sua volontà o ad altri motivi di forza maggiore.[^12]
 
-- i) la comunicazione è stata spedita almeno cinque giorni prima della scadenza del termine o, se il servizio postale è stato interrotto a causa di guerra, di rivoluzione, di disordini civili, di sciopero, di catastrofe naturale o di altri motivi analoghi in uno qualsiasi dei dieci giorni precedenti la data di scadenza del termine, che la comunicazione è stata spedita al più tardi cinque giorni dopo la ripresa del servizio postale;
-- ii) la spedizione della comunicazione è stata effettuata dal servizio postale con invio raccomandato o che i dati relativi alla spedizione sono stati registrati dal servizio postale al momento della spedizione; e
-- iii) se in certe categorie il corriere non arriva di regola all’Ufficio internazionale entro due giorni dalla spedizione, la comunicazione è stata spedita in una categoria che di regola arriva all’Ufficio internazionale entro due giorni dalla spedizione o è stata spedita per posta aerea.
+2) [Esenzione*dalla prova; Dichiarazione sostitutiva della prova*] L’Ufficio internazionale può rinunciare a esigere che sia fornita una prova secondo il capoverso 1). In questo caso la parte interessata deve presentare una dichiarazione secondo la quale l’inosservanza del termine è riconducibile al motivo per cui l’Ufficio internazionale ha rinunciato a esigere una prova.[^13]
 
-2) [*Comunicazioni inviate mediante una ditta di spedizione della corrispondenza*] L’inosservanza, ad opera di una parte interessata, del termine per una comunicazione indirizzata all’Ufficio internazionale e spedita mediante una ditta di spedizione è scusata, se la parte interessata fornisce la prova, in modo soddisfacente per l’Ufficio internazionale, che
+3) [*Limiti alla giustificazione*] L’inosservanza di un termine è scusata in virtù della presente regola unicamente se la prova di cui al capoverso 1), o la dichiarazione di cui al capoverso 2), è ricevuta dall’Ufficio internazionale e l’atto corrispondente è compiuto dinanzi ad esso, non appena ciò sia ragionevolmente possibile e al più tardi sei mesi dopo la scadenza del termine.[^14]
 
-- i) la comunicazione è stata spedita almeno cinque giorni prima della scadenza del termine o, se il funzionamento della ditta di spedizione è stato interrotto a causa di guerra, di rivoluzione, di disordini civili, di catastrofe naturale o di altri motivi analoghi in uno qualsiasi dei dieci giorni precedenti la data di scadenza del termine, che la comunicazione è stata spedita al più tardi cinque giorni dopo la ripresa del funzionamento della ditta di spedizione; e
-- ii) i dati relativi alla spedizione sono stati registrati dalla ditta di spedizione del corriere al momento della spedizione dell’invio.
+4) [*Limiti alla giustificazione*] L’inosservanza di un termine è scusata in virtù della presente regola unicamente se la prova di cui ai capoversi 1), 2) o 3) e la comunicazione o, se del caso, una copia di essa pervengono all’Ufficio internazionale al più tardi sei mesi dopo la scadenza del termine.[^15]
 
-3) [*Comunicazioni inviate per via elettronica*] L’inosservanza, ad opera di una parte interessata, del termine per una comunicazione indirizzata all’Ufficio internazionale e inviata per via elettronica è scusata se la parte interessata fornisce la prova, in modo soddisfacente per l’Ufficio internazionale, che il termine non è stato osservato a causa di problemi, dovuti a circostanze straordinarie indipendenti dalla sua volontà, che hanno interessato la località nella quale essa è stabilita o le comunicazioni elettroniche con l’Ufficio internazionale e che la comunicazione è stata inviata al più tardi cinque giorni dopo la ripresa del servizio di comunicazione elettronica.[^12]
+5) [*Eccezione*] La presente regola non si applica al pagamento della seconda rata dell’emolumento di designazione individuale per il tramite dell’Ufficio internazionale di cui alla regola 12.3)c).[^16]
 
-4) [*Limiti alla giustificazione*] L’inosservanza di un termine è scusata in virtù della presente regola unicamente se la prova di cui ai capoversi 1), 2) o 3) e la comunicazione o, se del caso, una copia di essa pervengono all’Ufficio internazionale al più tardi sei mesi dopo la scadenza del termine.[^13]
-
-5) [*Eccezione*] La presente regola non si applica al pagamento della seconda rata dell’emolumento di designazione individuale per il tramite dell’Ufficio internazionale di cui alla regola 12.3)c).[^14]
-
-## Regola 6[^15]Lingue
+## Regola 6[^17]Lingue
 
 1) [*Domanda internazionale*] La domanda internazionale deve essere redatta in francese, in inglese o in spagnolo.
 
@@ -139,8 +132,8 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 3) [*Contenuto obbligatorio della domanda internazionale*] La domanda internazionale deve contenere o indicare:
 
-- i)[^16] il nome del depositario, indicato conformemente alle istruzioni amministrative;
-- ii)[^17] l’indirizzo, indicato conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del depositario;
+- i)[^18] il nome del depositario, indicato conformemente alle istruzioni amministrative;
+- ii)[^19] l’indirizzo, indicato conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del depositario;
 - iii) la o le parti contraenti nei confronti delle quali il depositario adempie le condizioni richieste per essere titolare di una registrazione internazionale;
 - iv) il o i prodotti che costituiscono il disegno o modello industriale o in relazione ai quali il disegno o modello industriale deve essere utilizzato, e precisare se si tratta di uno o più prodotti che costituiscono il disegno o modello industriale oppure di uno o più prodotti in relazione ai quali il disegno o modello industriale deve essere utilizzato; il o i prodotti devono essere preferibilmente indicati con termini che figurano nella lista dei prodotti della classificazione internazionale;
 - v) il numero di disegni e modelli industriali inclusi nella domanda internazionale, che non può essere superiore a 100, e il numero di raffigurazioni o di campioni di disegni o modelli industriali che accompagnano la domanda internazionale conformemente alla regola 9 o 10;
@@ -151,23 +144,23 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 - a) Nei confronti delle parti contraenti designate giusta l’Atto del 1999 in una domanda internazionale, tale domanda deve contenere, oltre alle indicazioni di cui al capoverso 3)iii), l’indicazione della parte contraente del depositario.
 - b) Se una parte contraente designata giusta l’Atto del 1999 ha notificato al Direttore generale, conformemente all’articolo 5.2)a) dell’Atto del 1999, che il proprio diritto esige uno o più elementi specificati all’articolo 5.2)b) dell’Atto del 1999, la domanda internazionale deve contenere tale o tali elementi, presentati nel modo prescritto dalla regola 11.
-- c) Se è applicabile la regola 8, la domanda internazionale deve contenere, all’occorrenza, le indicazioni di cui ai capoversi 2) e 3) di tale regola ed essere accompagnata da qualsiasi dichiarazione, documento, giuramento o attestazione di cui a tale regola.[^18]
+- c) Se è applicabile la regola 8, la domanda internazionale deve contenere, all’occorrenza, le indicazioni di cui ai capoversi 2) e 3) di tale regola ed essere accompagnata da qualsiasi dichiarazione, documento, giuramento o attestazione di cui a tale regola.[^20]
 
 5) [*Contenuto facoltativo della domanda internazionale*]
 
 - a) Gli elementi di cui ai punti i) o ii) dell’articolo 5.2) b) dell’Atto del 1999, o all’articolo 8.4) a) dell’Atto del 1960 possono, a scelta del depositario, essere inclusi nella domanda internazionale anche se non sono richiesti da una notifica fatta conformemente all’articolo 5.2) a) dell’Atto del 1999, o all’articolo 8.4) a) dell’Atto del 1960.
-- b)[^19] Se il depositario ha un rappresentante, la domanda internazionale deve contenere il nome e l’indirizzo, indicati conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del rappresentante.
+- b)[^21] Se il depositario ha un rappresentante, la domanda internazionale deve contenere il nome e l’indirizzo, indicati conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del rappresentante.
 - c) Se il depositario, in virtù dell’articolo 4 della Convenzione di Parigi, intende beneficiare della priorità di un deposito anteriore, la domanda internazionale deve contenere una dichiarazione nella quale è rivendicata la priorità di tale deposito anteriore, accompagnata dall’indicazione del nome dell’Ufficio presso il quale è stato effettuato il deposito nonché della data e, se disponibile, del numero di tale deposito e, nel caso in cui la rivendicazione della priorità non concerna l’insieme dei disegni o modelli industriali oggetto della domanda internazionale, dell’indicazione dei disegni o modelli industriali oggetto dalla rivendicazione.
 - d) Se il depositario intende avvalersi dell’articolo 11 della Convenzione di Parigi, la domanda internazionale deve contenere una dichiarazione in base alla quale il o i prodotti che costituiscono o realizzano il disegno o modello industriale sono stati presentati in occasione di un’esposizione internazionale ufficiale o riconosciuta ufficialmente, e l’indicazione del luogo dell’esposizione e della data alla quale il o i prodotti vi sono stati presentati per la prima volta; nel caso in cui la dichiarazione non concerna l’insieme dei disegni o modelli industriali, la domanda internazionale deve indicare a quali di essi si applica la dichiarazione.
 - e) Se il depositario desidera che la pubblicazione del disegno o modello industriale sia differita, la domanda internazionale deve contenere una richiesta di differimento della pubblicazione.
 - f) La domanda internazionale può anche contenere dichiarazioni, documenti o altre indicazioni pertinenti specificate nelle istruzioni amministrative.
 - g) La domanda internazionale può essere accompagnata da una dichiarazione che indichi le informazioni che, secondo l’avviso del depositario, sono pertinenti per stabilire che il disegno o modello industriale in questione adempie le condizioni della protezione.
 
-6) [*Esclusione di elementi supplementari*] Se la domanda internazionale contiene indicazioni diverse da quelle che sono richieste o autorizzate dall’Atto del 1999, dall’Atto del 1960, dal presente regolamento d’esecuzione o dalle istruzioni amministrative, l’Ufficio internazionale le esclude d’ufficio. Se la domanda internazionale è accompagnata da documenti diversi da quelli che sono richiesti o autorizzati, l’Ufficio internazionale può eliminarli.[^20]
+6) [*Esclusione di elementi supplementari*] Se la domanda internazionale contiene indicazioni diverse da quelle che sono richieste o autorizzate dall’Atto del 1999, dall’Atto del 1960, dal presente regolamento d’esecuzione o dalle istruzioni amministrative, l’Ufficio internazionale le esclude d’ufficio. Se la domanda internazionale è accompagnata da documenti diversi da quelli che sono richiesti o autorizzati, l’Ufficio internazionale può eliminarli.[^22]
 
 7) [*Tutti i prodotti devono appartenere alla stessa classe*] Tutti i prodotti che costituiscono i disegni o modelli industriali oggetto della domanda internazionale, o in relazione ai quali tali disegni o modelli industriali sono utilizzati, devono appartenere alla stessa classe in base alla classificazione internazionale.
 
-## Regola 8[^21]Esigenze speciali concernenti il depositario e il creatore
+## Regola 8[^23]Esigenze speciali concernenti il depositario e il creatore
 
 1) [*Notifica delle esigenze speciali concernenti il depositario e il creatore*]
 
@@ -234,7 +227,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - ii) per le parti contraenti il cui Ufficio procede a un esame materiale che non è un esame della novità: livello due;
   - iii) per le parti contraenti il cui Ufficio procede a un esame materiale, ivi incluso un esame d’ufficio della novità o un esame della novità in caso di opposizione da parte di terzi: livello tre.
 - c) i) Ogni parte contraente abilitata dalla propria legislazione ad applicare i livelli due o tre di cui alla lettera b) può notificare il fatto al Direttore generale mediante una dichiarazione. Nella dichiarazione, una parte contraente può altresì precisare che opta per l’applicazione del livello due, anche se la propria legislazione la abilita ad applicare il livello tre.
-  - ii) Ogni dichiarazione di cui al punto i) ha effetto dopo tre mesi dalla data in cui è pervenuta al Direttore generale o a partire da qualsiasi data posteriore indicatavi. Può altresì essere ritirata in qualsiasi momento mediante una notifica indirizzata al Direttore generale; in tal caso, il ritiro ha effetto dopo un mese dalla data in cui la notifica perviene al Direttore generale o a qualsiasi data posteriore indicata nella notifica. In assenza di una tale dichiarazione oppure se la dichiarazione è stata ritirata, il livello uno è considerato applicabile all’emolumento di designazione standard per la parte contraente in questione.[^22]
+- ii) Ogni dichiarazione di cui al punto i) ha effetto dopo tre mesi dalla data in cui è pervenuta al Direttore generale o a partire da qualsiasi data posteriore indicatavi. Può altresì essere ritirata in qualsiasi momento mediante una notifica indirizzata al Direttore generale; in tal caso, il ritiro ha effetto dopo un mese dalla data in cui la notifica perviene al Direttore generale o a qualsiasi data posteriore indicata nella notifica. In assenza di una tale dichiarazione oppure se la dichiarazione è stata ritirata, il livello uno è considerato applicabile all’emolumento di designazione standard per la parte contraente in questione.[^24]
 
 2) [*Momento del pagamento degli emolumenti*] Fatto salvo il capoverso 3), gli emolumenti di cui al capoverso 1) vanno pagati al momento del deposito della domanda internazionale, tranne l’emolumento di pubblicazione che può essere pagato successivamente conformemente alla regola 16.3) a), nel caso in cui la domanda internazionale contiene una richiesta di differimento della pubblicazione.
 
@@ -271,7 +264,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - ii) indicazioni che permettono di stabilire l’identità del depositario,
   - iii) indicazioni sufficienti per permettere di prendere contatto con il depositario o con il suo eventuale rappresentante,
   - iv) una raffigurazione o, conformemente all’articolo 5.1)iii) dell’Atto del 1999, un campione di ciascun disegno o modello industriale oggetto della domanda internazionale,
-  - v) la designazione di almeno una parte contraente.[^23]
+  - v) la designazione di almeno una parte contraente.[^25]
 
 3) [*Domanda internazionale considerata abbandonata; Rimborso degli emolumenti*] Se un’irregolarità diversa da quelle oggetto dell’articolo 8.2) b) dell’Atto del 1999 non è corretta entro il termine di cui al capoverso 1) la domanda internazionale è considerata ritirata e l’Ufficio internazionale rimborsa gli emolumenti pagati per tale domanda, previa deduzione di un importo corrispondente all’emolumento di base.
 
@@ -299,22 +292,23 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 3) [*Termine per pagare l’emolumento di pubblicazione*]
 
 - a) L’emolumento di pubblicazione di cui alla regola 12.1)a)iv) deve essere pagato al più tardi tre settimane prima della scadenza del periodo di differimento applicabile giusta l’articolo 11.2) dell’Atto del 1999 o giusta l’articolo 6.4)a) dell’Atto del 1960, o al più tardi tre settimane prima che il periodo di differimento sia considerato scaduto conformemente all’articolo 11.4)a) dell’Atto del 1999 o all’articolo 6.4)b) dell’Atto del 1960.
-- b) Tre mesi prima della scadenza del periodo di differimento di cui alla lettera a), l’Ufficio internazionale invia al titolare della registrazione internazionale un avviso ufficioso nel quale è menzionata la data entro la quale deve essere pagato l’emolumento di pubblicazione di cui alla lettera a).[^24]
+- b) Tre mesi prima della scadenza del periodo di differimento di cui alla lettera a), l’Ufficio internazionale invia al titolare della registrazione internazionale un avviso ufficioso nel quale è menzionata la data entro la quale deve essere pagato l’emolumento di pubblicazione di cui alla lettera a).[^26]
 
 4) [*Termina per la consegna delle raffigurazioni e registrazione delle raffigura**zioni*]
 
 - a) Se invece delle raffigurazioni sono stati consegnati dei campioni in virtù della regola 10, tali raffigurazioni devono essere consegnate al più tardi tre mesi prima della scadenza del termine per pagare l’emolumento di pubblicazione di cui al capoverso 3.a).
-- b) L’Ufficio internazionale registra tutte le raffigurazioni consegnate giusta il capoverso a) nel registro internazionale, sempreché siano soddisfatte le condizioni di cui alla regola 9.1) e 2).[^25]
+- b) L’Ufficio internazionale registra tutte le raffigurazioni consegnate giusta il capoverso a) nel registro internazionale, sempreché siano soddisfatte le condizioni di cui alla regola 9.1) e 2).[^27]
 
-5) [*Esigenze non adempite*] Se non sono adempite le esigenze dei capoversi 3) e 4) la registrazione internazionale è cancellata e non è pubblicata.[^26]
+5) [*Esigenze non adempite*] Se non sono adempite le esigenze dei capoversi 3) e 4) la registrazione internazionale è cancellata e non è pubblicata.[^28]
 
 ## Regola 17Pubblicazione della registrazione internazionale
 
 1) [*Data della pubblicazione*] La registrazione internazionale è pubblicata:
 
 - i) se il depositario lo chiede, subito dopo la registrazione;
-- ii) se è stato chiesto il differimento della pubblicazione e la richiesta è stata accettata, subito dopo la data in cui è scaduto il periodo di differimento o in cui tale periodo è considerato scaduto;
-- iii) in tutti gli altri casi, sei mesi dopo la data della registrazione internazionale o appena possibile dopo tale data.
+- ii) fatto salvo il punto ii<sup>bis</sup>, se è stato chiesto il differimento della pubblicazione e la richiesta è stata accettata, subito dopo la data in cui è scaduto il periodo di differimento;
+- ii<sup>bis</sup>) se il depositario lo chiede, subito dopo la ricezione da parte dell’Ufficio internazionale di una tale richiesta;
+- iii) in tutti gli altri casi, 12 mesi dopo la data della registrazione internazionale o appena possibile dopo tale data.[^29]
 
 2) [*Contenuto della pubblicazione*] La pubblicazione della registrazione internazionale nel bollettino deve contenere:
 
@@ -360,13 +354,13 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - iii) se il ritiro non concerne tutti i disegni o modelli industriali oggetto della registrazione internazionale, l’indicazione di quelli interessati dal ritiro o di quelli non interessati;
   - iv) la data in cui la registrazione internazionale produce gli stessi effetti della concessione della protezione in virtù della legislazione applicabile; e
   - v) la data in cui il rifiuto è stato ritirato.
-- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la notifica deve contenere o indicare tutte le modifiche.[^27]
+- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la notifica deve contenere o indicare tutte le modifiche.[^30]
 
 5) [*Iscrizione*] L’Ufficio internazionale iscrive nel registro internazionale ogni notifica ai sensi dei capoversi 1) c) ii), 2) o 4) pervenutagli, indicando, nel caso di una notifica di rifiuto, la data in cui tale notifica di rifiuto è stata spedita all’Ufficio internazionale.
 
 6) [*Trasmissione di copie delle notifiche*] L’Ufficio internazionale trasmette al titolare una copia delle notifiche ricevute ai sensi dei capoversi 1) c) ii), 2) o 4).
 
-## Regola 18<sup>bis</sup> [^28]Dichiarazione di concessione della protezione
+## Regola 18<sup>bis</sup> [^31]Dichiarazione di concessione della protezione
 
 1) [*Dichiarazione di concessione della protezione qualora non sia stata comunicata alcuna notifica di rifiuto*]
 
@@ -380,7 +374,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - v) la data della dichiarazione.
 - c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la dichiarazione deve contenere o indicare tutte le modifiche.
 - d) In deroga alla lettera a), se si applica la regola 18.1)c)i) o ii), secondo il caso, o se la protezione è concessa ai disegni o modelli industriali a seguito di modifiche apportate nell’ambito di una procedura presso l’Ufficio, quest’ultimo è tenuto a trasmettere la dichiarazione di cui alla lettera a) all’Ufficio internazionale.
-- e) Il termine applicabile di cui alla lettera a) deve essere concesso in conformità con la regola 18.1)c)i) o ii), secondo il caso, per produrre gli stessi effetti della concessione della protezione in virtù della legislazione applicabile, per quanto concerne la designazione della parte contrante che ha fatto una dichiarazione in virtù di una delle regole summenzionate.[^29]
+- e) Il termine applicabile di cui alla lettera a) deve essere concesso in conformità con la regola 18.1)c)i) o ii), secondo il caso, per produrre gli stessi effetti della concessione della protezione in virtù della legislazione applicabile, per quanto concerne la designazione della parte contrante che ha fatto una dichiarazione in virtù di una delle regole summenzionate.[^32]
 
 2) [*Dichiarazione di concessione della protezione in seguito a un rifiuto*]
 
@@ -392,7 +386,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - iii) se la dichiarazione non concerne tutti i disegni o modelli industriali oggetto della registrazione internazionale, quelli che concerne o non concerne;
   - iv) la data in cui la registrazione internazionale produce gli stessi effetti della concessione della protezione in virtù della legislazione applicabile; e
   - v) la data della dichiarazione.
-- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la dichiarazione deve contenere o indicare tutte le modifiche.[^30]
+- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la dichiarazione deve contenere o indicare tutte le modifiche.[^33]
 
 3) [*Iscrizione**, informazione del titolare e trasmissione di copie*] L’Ufficio internazionale iscrive nel registro internazionale tutte le dichiarazioni ricevute in virtù della presente regola, ne informa il titolare e, qualora la dichiarazione sia stata comunicata, o possa essere riprodotta, sotto forma di documento distinto, trasmette una copia di tale documento al titolare.
 
@@ -439,16 +433,16 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - ii) un cambiamento del nome o dell’indirizzo del titolare;
   - iii) una rinuncia alla registrazione internazionale nei confronti di una, di più o della totalità delle parti contraenti designate;
   - iv) una limitazione, nei confronti di una, di più o della totalità delle parti contraenti designate, riguardante tutti o una parte dei disegni o modelli industriali oggetto della registrazione internazionale.
-- b)
+- b)[^34]
   La domanda deve essere presentata e firmata dal titolare; una domanda d’iscrizione del cambiamento del titolare può tuttavia essere presentata dal nuovo proprietario, a condizione che sia:
   - i) firmata dal titolare; o
-  - ii) firmata dal nuovo proprietario e accompagnata da un’attestazione dell’autorità competente della parte contraente del titolare in base alla quale il nuovo proprietario risulta essere l’avente causa del titolare.
+  - ii) firmata dal nuovo proprietario e accompagnata da un documento che dimostri che il nuovo proprietario risulta essere l’avente causa del titolare.
 
 2) [*Contenuto della domanda*] La domanda d’iscrizione di una modifica deve contenere o indicare, oltre alla modifica richiesta:
 
-- i)[^31] il numero della registrazione internazionale in questione;
-- ii)[^32] il nome del titolare, tranne se la modifica riguarda il nome e l’indirizzo del rappresentante;
-- iii)[^33] in caso di cambiamento del titolare della registrazione internazionale, il nome e l’indirizzo, indicati conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del nuovo proprietario della registrazione internazionale;
+- i)[^35] il numero della registrazione internazionale in questione;
+- ii)[^36] il nome del titolare, tranne se la modifica riguarda il nome e l’indirizzo del rappresentante;
+- iii)[^37] in caso di cambiamento del titolare della registrazione internazionale, il nome e l’indirizzo, indicati conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del nuovo proprietario della registrazione internazionale;
 - iv) in caso di cambiamento del titolare della registrazione internazionale, la o le parti contraenti nei confronti delle quali il nuovo proprietario adempie le condizioni per essere il titolare di una registrazione internazionale;
 - v) in caso di cambiamento del titolare della registrazione internazionale che non concerne tutti i disegni o modelli industriali e tutte le parti contraenti, i numeri dei disegni o modelli industriali e le parti contraenti designate interessate dal cambiamento del titolare; e
 - vi) l’importo degli emolumenti pagati e il modo di pagamento oppure le istruzioni atte a permettere il prelievo di tale importo dal conto aperto presso l’Ufficio internazionale, nonché l’identità dell’autore del pagamento o delle istruzioni.
@@ -463,12 +457,13 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 - a) Se la domanda è regolare, l’Ufficio internazionale iscrive senza tardare la modifica nel registro internazionale e ne informa il titolare. Trattandosi dell’iscrizione di un cambiamento del titolare, l’Ufficio internazionale informa sia il nuovo titolare che il titolare precedente.
 - b) La modifica va iscritta alla data in cui la domanda che adempie le condizioni richieste perviene all’Ufficio internazionale. Tuttavia, se la domanda indica che la modifica deve essere iscritta dopo un’altra modifica o dopo il rinnovo della registrazione internazionale, l’Ufficio internazionale acconsente a tale richiesta.
+- c)[^38] Se un cambiamento di titolare è iscritto a seguito di una domanda presentata dal nuovo proprietario in virtù del capoverso 1) b) ii) e se il precedente titolare si oppone a tale cambiamento rivolgendosi per scritto all’Ufficio internazionale, il cambiamento è considerato non iscritto. L’Ufficio internazionale lo notifica alle due parti.
 
 7) [*Iscrizione di un cambiamento parziale del titolare*] La cessione o qualsiasi altra trasmissione della registrazione internazionale per una parte soltanto dei disegni o modelli industriali o soltanto per alcune parti contraenti designate è iscritta nel registro internazionale sotto il numero della registrazione internazionale da cui la parte è stata ceduta o trasmessa; la parte ceduta o trasmessa è cancellata sotto il numero di detta registrazione internazionale ed è oggetto di una registrazione internazionale separata. Tale registrazione internazionale separata porta il numero della registrazione internazionale da cui la parte è stata ceduta o trasmessa, accompagnato da una lettera maiuscola.
 
 8) [*Iscrizione della fusione di registrazioni internazionali*] Se, in seguito a un cambiamento parziale del titolare, la medesima persona diventa titolare di più registrazioni internazionali, su domanda di tale persona tali registrazioni sono fuse e i capoversi 1)–6) sono applicabili *mutatis mutandi*s. La registrazione internazionale risultante dalla fusione porta il numero della registrazione internazionale da cui la parte è stata ceduta o trasmessa, accompagnato, all’occorrenza, da una lettera maiuscola.
 
-## Regola 21<sup>bis</sup> [^34]Dichiarazione secondo cui un cambiamento di titolare è senza effetti
+## Regola 21<sup>bis</sup> [^39]Dichiarazione secondo cui un cambiamento di titolare è senza effetti
 
 1) [*Dichiarazione e suoi effetti*] L’Ufficio di una parte contraente designata può dichiarare che un cambiamento di titolare iscritto nel registro internazionale è senza effetti nella parte contraente in questione. Tale dichiarazione comporta che, nei confronti della parte contraente in questione, la registrazione internazionale resta a nome del cedente.
 
@@ -489,7 +484,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 1) [*Rettifica*] Se, agendo d’ufficio o su richiesta del titolare, ritiene che il registro internazionale contenga un errore relativo a una registrazione internazionale, l’Ufficio internazionale modifica il registro e ne informa il titolare.
 
-2) [*Rifiuto degli effetti della rettifica*] L’Ufficio di ogni parte contraente designata ha il diritto di dichiarare, mediante una notifica indirizzata all’Ufficio internazionale, che si rifiuta di riconoscere gli effetti della rettifica. Le regole 18 – 19 sono applicabili *mutatis mutandi*s.[^35]
+2) [*Rifiuto degli effetti della rettifica*] L’Ufficio di ogni parte contraente designata ha il diritto di dichiarare, mediante una notifica indirizzata all’Ufficio internazionale, che si rifiuta di riconoscere gli effetti della rettifica. Le regole 18 – 19 sono applicabili *mutatis mutandi*s.[^40]
 
 # Capitolo 5: Rinnovi
 
@@ -531,9 +526,9 @@ Sei mesi prima della scadenza di un periodo di cinque anni, l’Ufficio internaz
 
 2) [*Certificato*] L’Ufficio internazionale invia al titolare un certificato di rinnovo.
 
-# Capitolo 6: Pubblicazione[^36]
+# Capitolo 6: Pubblicazione[^41]
 
-## Regola 26Pubblicazione[^37]
+## Regola 26Pubblicazione[^42]
 
 1) *Informazioni concernenti le registrazioni internazionali*] L’Ufficio internazionale pubblica nel bollettino i dati pertinenti relativi:
 
@@ -545,17 +540,17 @@ Sei mesi prima della scadenza di un periodo di cinque anni, l’Ufficio internaz
 - vi) ai rinnovi iscritti in virtù della regola 25.1);
 - vii) alle registrazioni internazionali che non sono state rinnovate;
 - viii) alle cancellazioni iscritte in virtù della regola 12.3)d);
-- ix) alle dichiarazioni secondo cui un cambiamento di titolare è senza effetti e al ritiro di tali dichiarazioni iscritte in virtù della regola 21<sup>bis</sup>.[^38]
+- ix) alle dichiarazioni secondo cui un cambiamento di titolare è senza effetti e al ritiro di tali dichiarazioni iscritte in virtù della regola 21<sup>bis</sup>.[^43]
 
-2) [*Informazioni concernenti le dichiarazioni; altre informazioni*] L’Ufficio internazionale pubblica sul sito Internet dell’Organizzazione ogni dichiarazione fatta da una parte contraente in virtù dell’Atto del 1999, dell’Atto del 1960 o del presente regolamento d’esecuzione nonché l’elenco dei giorni dell’anno civile in corso e di quello successivo, in cui è previsto che l’Ufficio internazionale non sarà aperto al pubblico.[^39]
+2) [*Informazioni concernenti le dichiarazioni; altre informazioni*] L’Ufficio internazionale pubblica sul sito Internet dell’Organizzazione ogni dichiarazione fatta da una parte contraente in virtù dell’Atto del 1999, dell’Atto del 1960 o del presente regolamento d’esecuzione nonché l’elenco dei giorni dell’anno civile in corso e di quello successivo, in cui è previsto che l’Ufficio internazionale non sarà aperto al pubblico.[^44]
 
-3) [*Modalità di pubblicazione del Bollettino*] Il Bollettino è pubblicato sul sito Internet dell’Organizzazione. La pubblicazione di ogni numero del Bollettino sostituisce l’invio del Bollettino di cui agli articoli 10.3)b) e 16.4) dell’Atto del 1999 e all’articolo 6.3)b) dell’Atto del 1960, e ai fini dell’articolo 8.2) dell’Atto del 1960, si ritiene che il Bollettino perviene ad ognuno degli Uffici interessati il giorno della sua pubblicazione sul sito Internet dell’Organizzazione.[^40]
+3) [*Modalità di pubblicazione del Bollettino*] Il Bollettino è pubblicato sul sito Internet dell’Organizzazione. La pubblicazione di ogni numero del Bollettino sostituisce l’invio del Bollettino di cui agli articoli 10.3)b) e 16.4) dell’Atto del 1999 e all’articolo 6.3)b) dell’Atto del 1960, e ai fini dell’articolo 8.2) dell’Atto del 1960, si ritiene che il Bollettino perviene ad ognuno degli Uffici interessati il giorno della sua pubblicazione sul sito Internet dell’Organizzazione.[^45]
 
 # Capitolo 7: Emolumenti
 
 ## Regola 27Importo e pagamento degli emolumenti
 
-1) [*Importo degli emolumenti*] L’importo degli emolumenti dovuti in virtù dell’Atto del 1999, dell’Atto del 1960 e del presente regolamento d’esecuzione, salvo quello dell’emolumento di designazione individuale ai sensi della regola 12.1)a)iii), è indicato nella tariffa che figura in allegato al presente regolamento d’esecuzione del quale è parte integrante.[^41]
+1) [*Importo degli emolumenti*] L’importo degli emolumenti dovuti in virtù dell’Atto del 1999, dell’Atto del 1960 e del presente regolamento d’esecuzione, salvo quello dell’emolumento di designazione individuale ai sensi della regola 12.1)a)iii), è indicato nella tariffa che figura in allegato al presente regolamento d’esecuzione del quale è parte integrante.[^46]
 
 2) [*Pagamento*]
 
@@ -584,12 +579,12 @@ Sei mesi prima della scadenza di un periodo di cinque anni, l’Ufficio internaz
 
 1) [*Obbligo di utilizzare la valuta svizzera*] Tutti i pagamenti all’Ufficio internazionale in applicazione del presente regolamento d’esecuzione devono essere effettuati in valuta svizzera anche quando, il pagamento essendo effettuato per il tramite di un Ufficio, tale Ufficio le abbia riscosse in un’altra valuta.
 
-2) [*Determinazione dell’importo degli emolumenti di designazione individuale in valuta svizzera*][^42]
+2) [*Determinazione dell’importo degli emolumenti di designazione individuale in valuta svizzera*][^47]
 
 - a) Se una parte contraente presenta, in virtù dell’articolo 7.2) dell’Atto del 1999 o in virtù della regola 36.1), una dichiarazione secondo la quale intende riscuotere un emolumento di designazione individuale, tale parte contraente indica all’Ufficio internazionale l’importo di tale emolumento espresso nella valuta utilizzata dal suo Ufficio.
 - b) Se, nella dichiarazione di cui alla lettera a), l’emolumento è indicato in una valuta diversa da quella svizzera, il Direttore generale, previa consultazione dell’Ufficio della parte contraente in questione, determina l’importo dell’emolumento in valuta svizzera sulla base del tasso di cambio ufficiale delle Nazioni Unite.
-- c)[^43] Se, durante più di tre mesi consecutivi, il tasso di cambio ufficiale delle Nazioni Unite fra la valuta svizzera e la valuta nella quale è stato indicato da una parte contraente l’importo di un emolumento di designazione individuale è superiore o inferiore di almeno il 5 per cento rispetto all’ultimo tasso di cambio applicato per la determinazione dell’importo dell’emolumento in valuta svizzera, l’Ufficio della parte contraente in questione può chiedere al Direttore generale di determinare un nuovo importo dell’emolumento in valuta svizzera sulla base del tasso di cambio ufficiale delle Nazioni Unite applicabile il giorno precedente a quello in cui è stata presentata tale richiesta. Il Direttore generale prende i provvedimenti necessari. Il nuovo importo è applicabile a partire dalla data stabilita dal Direttore generale, essendo inteso che tale data si situa al più presto un mese e al più tardi due mesi dopo la data della pubblicazione di tale importo sul sito Internet dell’Organizzazione.
-- d)[^44] Se, durante più di tre mesi consecutivi, il tasso di cambio ufficiale delle Nazioni Unite fra la valuta svizzera e la valuta nella quale è stato indicato da una parte contraente l’importo di un emolumento di designazione individuale è inferiore di almeno il 10 per cento rispetto all’ultimo tasso di cambio applicato per la determinazione dell’importo dell’emolumento in valuta svizzera, il Direttore generale determina un nuovo importo dell’emolumento in valuta svizzera sulla base del tasso di cambio ufficiale delle Nazioni Unite applicabile. Il nuovo importo è applicabile a partire dalla data stabilita dal Direttore generale, essendo inteso che tale data si situa al più presto un mese e al più tardi due mesi dopo la data della pubblicazione di tale importo sul sito Internet dell’Organizzazione.
+- c)[^48] Se, durante più di tre mesi consecutivi, il tasso di cambio ufficiale delle Nazioni Unite fra la valuta svizzera e la valuta nella quale è stato indicato da una parte contraente l’importo di un emolumento di designazione individuale è superiore o inferiore di almeno il 5 per cento rispetto all’ultimo tasso di cambio applicato per la determinazione dell’importo dell’emolumento in valuta svizzera, l’Ufficio della parte contraente in questione può chiedere al Direttore generale di determinare un nuovo importo dell’emolumento in valuta svizzera sulla base del tasso di cambio ufficiale delle Nazioni Unite applicabile il giorno precedente a quello in cui è stata presentata tale richiesta. Il Direttore generale prende i provvedimenti necessari. Il nuovo importo è applicabile a partire dalla data stabilita dal Direttore generale, essendo inteso che tale data si situa al più presto un mese e al più tardi due mesi dopo la data della pubblicazione di tale importo sul sito Internet dell’Organizzazione.
+- d)[^49] Se, durante più di tre mesi consecutivi, il tasso di cambio ufficiale delle Nazioni Unite fra la valuta svizzera e la valuta nella quale è stato indicato da una parte contraente l’importo di un emolumento di designazione individuale è inferiore di almeno il 10 per cento rispetto all’ultimo tasso di cambio applicato per la determinazione dell’importo dell’emolumento in valuta svizzera, il Direttore generale determina un nuovo importo dell’emolumento in valuta svizzera sulla base del tasso di cambio ufficiale delle Nazioni Unite applicabile. Il nuovo importo è applicabile a partire dalla data stabilita dal Direttore generale, essendo inteso che tale data si situa al più presto un mese e al più tardi due mesi dopo la data della pubblicazione di tale importo sul sito Internet dell’Organizzazione.
 
 ## Regola 29Accredito dell’importo degli emolumenti alle parti contraenti
 
@@ -597,7 +592,7 @@ Ogni emolumento di designazione standard o di designazione individuale pagato al
 
 # Capitolo 8: ...
 
-## Regole 30 e 31[^45]
+## Regole 30 e 31[^50]
 
 # Capitolo 9: Disposizioni varie
 
@@ -641,9 +636,9 @@ Ogni emolumento di designazione standard o di designazione individuale pagato al
 3) [*Pubblicazione ed entrata in vigore*]
 
 - a) Le istruzioni amministrative e ogni modifica di cui sono oggetto vengono pubblicate sul sito Internet dell’Organizzazione.
-- b) Ciascuna pubblicazione precisa la data in cui entrano in vigore le disposizioni pubblicate. Le date possono essere differenti per disposizioni diverse, fermo restando che nessuna disposizione può entrare in vigore prima della sua pubblicazione sul sito Internet dell’Organizzazione.[^46]
+- b) Ciascuna pubblicazione precisa la data in cui entrano in vigore le disposizioni pubblicate. Le date possono essere differenti per disposizioni diverse, fermo restando che nessuna disposizione può entrare in vigore prima della sua pubblicazione sul sito Internet dell’Organizzazione.[^51]
 
-4) [*Divergenza fra le istruzioni amministrative e l’Atto del 1999, l’Atto del 1960 o il presente regolamento d’esecuzione*] In caso di divergenza fra una disposizione delle istruzioni amministrative, da un canto, e una disposizione dell’Atto del 1999, dell’Atto del 1960 o del presente regolamento d’esecuzione, dall’altro, quest’ultima prevale.[^47]
+4) [*Divergenza fra le istruzioni amministrative e l’Atto del 1999, l’Atto del 1960 o il presente regolamento d’esecuzione*] In caso di divergenza fra una disposizione delle istruzioni amministrative, da un canto, e una disposizione dell’Atto del 1999, dell’Atto del 1960 o del presente regolamento d’esecuzione, dall’altro, quest’ultima prevale.[^52]
 
 ## Regola 35Dichiarazioni delle parti contraenti all’Atto del 1999
 
@@ -662,18 +657,20 @@ Ogni emolumento di designazione standard o di designazione individuale pagato al
 - i) al momento del deposito di uno strumento giusta l’articolo 26.2) dell’Atto del 1960, caso in cui entra in vigore il giorno in cui lo Stato che ha fatto la dichiarazione diventa vincolato dal presente Atto, o
 - ii) dopo il deposito di uno strumento giusta l’articolo 26.2) dell’Atto del 1960, caso in cui entra in vigore un mese dopo il giorno del suo ricevimento da parte del Direttore generale o in una data successiva indicatavi, ma è applicabile unicamente alle registrazioni internazionali la cui data è identica o successiva alla data in cui è entrata in vigore.
 
-## Regola 37[^48]Disposizioni transitorie
+## Regola 37[^53]Disposizioni transitorie
 
 1) [*Disposizione transitoria relativa all’Atto del 1934*]
 
 - a)
   Ai fini della presente disposizione:
-  - i) per «Atto del 1934» s’intende l’Atto relativo all’Accordo dell’Aja conchiuso il 2 giugno 1934[^49] a Londra;
+  - i) per «Atto del 1934» s’intende l’Atto relativo all’Accordo dell’Aja conchiuso il 2 giugno 1934[^54] a Londra;
   - ii) per «parte contraente designata in virtù dell’Atto del 1934» s’intende una parte contraente iscritta in quanto tale nel registro internazionale;
   - iii) il termine «domanda internazionale» o «registrazione internazionale» è usato in un’accezione includente, all’occorrenza, un riferimento al termine «deposito internazionale» di cui nell’Atto del 1934.
 - b) Il Regolamento d’esecuzione comune all’Atto del 1999, all’Atto del 1960 e all’Atto del 1934 relativi all’Accordo dell’Aja come era applicabile prima del 1° gennaio 2010 rimane applicabile nei confronti di una domanda internazionale depositata prima di tale data e ancora in istanza a tale data, e nei confronti di qualsiasi parte contraente designata in virtù dell’Atto del 1934 in una registrazione internazionale risultante da una domanda internazionale depositata prima di tale data.
 
 2) [*Disposizione transitoria relativa alle lingue*] La regola 6 come era applicabile prima del 1° aprile 2010 rimane applicabile nei confronti di una domanda internazionale depositata prima di tale data e della registrazione internazionale che ne risulta.
+
+3) [*Disposizione transitoria relativa alla data di pubblicazione*] La regola 17 1) iii) in vigore prima del 1° gennaio 2022 resta applicabile a tutte le registrazioni internazionali risultanti da una domanda internazionale depositata prima di questa data.[^55]
 
 Tariffe
 
@@ -683,15 +680,14 @@ Tariffe
 
 |  | Franchi svizzeri |
 |---|---|
-| 1. Tassa di base[^50]* |  |
+| 1. Tassa di base[^56]* |  |
 | 1.1 Per un disegno o modello | 397.– |
 | 1.2 Per ogni disegno o modello supplementare compreso nella stessa domanda internazionale | 19.– |
-| 2. Tassa di pubblicazione<sup>*</sup> |  |
+| 2. Tassa di pubblicazione[^57]* |  |
 | 2.1 Per ogni raffigurazione da pubblicare | 17.– |
-| 2.2 Per ogni raffigurazione da pubblicare a colori | 75.– |
-| 2.3 Per ogni pagina supplementare sulla quale sono presentateuna o più raffigurazioni (quando le raffigurazioni sono presentate su carta) | 150.– |
+| 2.2 Per ogni pagina supplementare sulla quale sono presentate una o più raffigurazioni (quando le raffigurazioni sono presentate su carta) | 150.– |
 | 3. Tassa supplementare se la descrizione supera le 100 parole (per parola)<sup>*</sup> | 2.– |
-| 4. Tassa di designazione standard[^51]** |  |
+| 4. Tassa di designazione standard[^58]** |  |
 | 4.1 Quando si applica il livello uno: |  |
 | 4.1.1 Per un disegno o modello | 42.– |
 | 4.1.2 Per ogni disegno o modello supplementare compreso nella stessa domanda internazionale | 2.– |
@@ -704,7 +700,8 @@ Tariffe
 
 |  | Franchi svizzeri |
 |---|---|
-| 5. Tassa di designazione individuale (l’importo della tassa di designazione individuale è fissato da ogni parte contraente interessata)[^52]*** |  |
+| 5. Tassa di designazione individuale (l’importo della tassa di designazione individuale è fissato da ogni parte contraente interessata)[^59]*** |  |
+| 5. Tassa di designazione individuale (l’importo della tassa di designazione individuale è fissato da ogni parte contraente interessata)[^60]*** |  |
 
 # II …
 
@@ -721,7 +718,7 @@ Tariffe
 | 8.1 Per un disegno o modello | 21.– |
 | 8.2 Per ogni disegno o modello supplementare compreso nella stessa registrazione internazionale | 1.– |
 | 9. Tassa di designazione individuale (l’importo della tassa di designazione individuale è fissato da ogni parte contraente interessata) |  |
-| 10. Supplemento (periodo di grazia) | [^53]**** |
+| 10. Supplemento (periodo di grazia) | [^61]**** |
 
 # IV …
 
@@ -773,45 +770,53 @@ Tariffe
 [^9]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
 [^10]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2018, in vigore dal 1° gen. 2019 (RU 2019 343).
 [^11]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
-[^12]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
-[^13]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
-[^14]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
-[^15]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
-[^16]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^17]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^18]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^12]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^13]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^14]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^15]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
+[^16]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° gen. 2017 (RU 2017 697).
+[^17]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
+[^18]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
 [^19]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^20]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
-[^21]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
-[^22]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 3 ott. 2007, in vigore dal 1° gen. 2008 (RO 2025 422).
-[^23]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
-[^24]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
-[^25]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^20]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^21]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
+[^22]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
+[^23]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^24]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 3 ott. 2007, in vigore dal 1° gen. 2008 (RU 2025 422).
+[^25]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
 [^26]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
-[^27]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
-[^28]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
-[^29]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
+[^27]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^28]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^29]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
 [^30]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
-[^31]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^32]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^33]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^34]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^35]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
-[^36]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^37]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^38]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
-[^39]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^40]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^41]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
+[^31]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
+[^32]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
+[^33]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
+[^34]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^35]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
+[^36]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
+[^37]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
+[^38]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^39]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^40]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
+[^41]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
 [^42]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^43]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^43]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
 [^44]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^45]: Soppresse dalla Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, con effetto dal 1° gen. 2010 (RU 2011 969).
-[^46]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^47]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
-[^48]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
-[^49]: [CS 11 1005; RU 1975 1599. RU 2010 403]
-[^50]: * Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % dell’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di base ammonta a 40 franchi svizzeri (per un disegno o modello) ed a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale), la tassa di pubblicazione ammonta a 2 franchi svizzeri per ogni raffigurazione ed a 15 franchi svizzeri per ogni pagina in più della prima in cui sono presentate una o più raffigurazioni, e la tassa supplementare quando la descrizione supera le 100 parole ammonta a 1 franco svizzero per ogni gruppo di cinque parole in più della centesima parola.
-[^51]: ** Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % del’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di designazione standard ammonta a 4 franchi svizzeri (per un disegno o modello) ed a 1 franco svizzero (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello uno, a 6 franchi svizzeri (per un disegno o modello) ed a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello due ed a 9 franchi svizzeri (per un disegno o modello) ed a 5 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale per il livello tre.
-[^52]: *** [Nota dell’OMPI]: Raccomandazione adottata dall’Assemblea dell’Unione dell’Aja: – «Le parti contraenti che effettuano, o hanno effettuato, la dichiarazione prevista all’articolo 7.2) dell’Atto del 1999 o alla regola 36.1) del regolamento d’esecuzione comune sono invitate a indicare, in tale dichiarazione o in una nuova dichiarazione, che, per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria dei paesi meno avanzati, conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono paesi della categoria dei paesi meno avanzati, la tassa individuale da pagare per la loro designazione è ridotta al 10% dell’importo e normalmente riscosso (arrotondato, all’occorrenza, al numero intero più vicino). Tali parti contraenti sono inoltre invitate a indicare che la riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei paesi meno avanzati o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999».
-[^53]: **** 50 % della tassa di rinnovo di base.
+[^45]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^46]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
+[^47]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^48]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^49]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^50]: Soppresse dalla Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, con effetto dal 1° gen. 2010 (RU 2011 969).
+[^51]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^52]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
+[^53]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
+[^54]: [CS 11 1005; RU 1975 1599. RU 2010 403]
+[^55]: Introdotto dalla Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° gen. 2022 (RU 2021 910).
+[^56]: Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % dell’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di base ammonta a 40 franchi svizzeri (per un disegno o modello) ed a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale), la tassa di pubblicazione ammonta a 2 franchi svizzeri per ogni raffigurazione ed a 15 franchi svizzeri per ogni pagina in più della prima in cui sono presentate una o più raffigurazioni, e la tassa supplementare quando la descrizione supera le 100 parole ammonta a 1 franco svizzero per ogni gruppo di cinque parole in più della centesima parola.
+[^57]:
+[^58]: ** Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % del’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di designazione standard ammonta a 4 franchi svizzeri (per un disegno o modello) ed a 1 franco svizzero (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello uno, a 6 franchi svizzeri (per un disegno o modello) ed a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello due ed a 9 franchi svizzeri (per un disegno o modello) ed a 5 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale per il livello tre.
+[^59]: *** [Nota dell’OMPI]: Raccomandazione adottata dall’Assemblea dell’Unione dell’Aja: «Le parti contraenti che effettuano, o hanno effettuato, la dichiarazione prevista all’articolo 7.2) dell’Atto del 1999 o dalla regola 36.1) del regolamento d’esecuzione comune sono invitate a indicare, in tale dichiarazione o in una nuova dichiarazione, che, per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria dei paesi meno avanzati, conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, la tassa individuale da pagare per la loro designazione è ridotta al 10 % dell’importo normalmente riscosso (arrotondato, all’occorrenza, al numero intero più vicino)».
+[^60]: *** [Nota dell’OMPI]: Raccomandazione adottata dall’Assemblea dell’Unione dell’Aja: «Le parti contraenti che effettuano, o hanno effettuato, la dichiarazione prevista all’articolo 7.2) dell’Atto del 1999 o dalla regola 36.1) del regolamento d’esecuzione comune sono invitate a indicare, in tale dichiarazione o in una nuova dichiarazione, che, per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria dei paesi meno avanzati, conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, la tassa individuale da pagare per la loro designazione è ridotta al 10 % dell’importo normalmente riscosso (arrotondato, all’occorrenza, al numero intero più vicino)».
+[^61]: **** 50 % della tassa di rinnovo di base.
