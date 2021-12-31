@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti del Myanmar
 
-del 17 ottobre 2018 (Stato 1° luglio 2021)
+del 17 ottobre 2018 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -134,7 +134,7 @@ Sono vietati la vendita, la fornitura, l’esportazione, il transito e il traspo
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^10].
 
 <sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -160,7 +160,7 @@ La pubblicazione delle voci di cui all’allegato 1 non è prevista né nella Ra
 
 ###### Art. 13 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 giugno 2006[^10] che istituisce provvedimenti nei confronti del Myanmar è abrogata.
+L’ordinanza del 28 giugno 2006[^11] che istituisce provvedimenti nei confronti del Myanmar è abrogata.
 
 ###### Art. 14 Disposizioni transitorie
 
@@ -174,7 +174,7 @@ Allegato 1
 
 (art. 2 cpv. 1 lett. a, 3 cpv. 1, 7 lett. a e 12)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^12]
 
 Allegato 2
 
@@ -182,7 +182,7 @@ Allegato 2
 
 # Beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^11] sul materiale bellico (OMB) e nell’allegato 3 ODBI[^12].
+- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^13] sul materiale bellico (OMB) e nell’allegato 3 ODBI[^14].
 - 2 Traguardi di puntamento di tutti i tipi non menzionati nell’allegato 1 OMB e negli allegati 3 e 5 OBDI.
 - 3
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
@@ -272,6 +272,8 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 [^7]: RS 946.202.1
 [^8]: RS 946.202.1 L’all. 2 OBDI è consultabile all’indirizzo: www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 [^9]: RU 2006 2759; 2008 4549; 2012 2885
-[^10]: [RU 2006 2759; 2008 4549 n. II; 2012 2885]
-[^11]: RS 514.511
-[^12]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^11]: [RU 2006 2759; 2008 4549 n. II; 2012 2885]
+[^12]: È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^13]: RS 514.511
+[^14]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.

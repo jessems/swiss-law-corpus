@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Myanmar
 
-vom 17. Oktober 2018 (Stand am 1. Juli 2021)
+vom 17. Oktober 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -134,7 +134,7 @@ Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisatio
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^10].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
@@ -160,7 +160,7 @@ Der Inhalt von Anhang 1 wird weder in der Amtlichen Sammlung des Bundesrechts (A
 
 ###### Art. 13 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Juni 2006[^10] über Massnahmen gegenüber Myanmar wird aufgehoben.
+Die Verordnung vom 28. Juni 2006[^11] über Massnahmen gegenüber Myanmar wird aufgehoben.
 
 ###### Art. 14 Übergangsbestimmung
 
@@ -174,7 +174,7 @@ Anhang 1
 
 (Art. 2 Abs. 1 Bst. a, 3 Abs. 1, 7 Bst. a und 12)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^12]
 
 Anhang 2
 
@@ -182,7 +182,7 @@ Anhang 2
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^11] (KMV) und nicht von Anhang 3 GKV[^12] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^13] (KMV) und nicht von Anhang 3 GKV[^14] erfasst werden.
 - 2 Waffenzielgeräte aller Art, die nicht von Anhang 1 KMV und nicht von den Anhängen 3 und 5 GKV erfasst werden.
 - 3
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
@@ -273,6 +273,8 @@ Ausgenommen von den Ziffern 1–3 ist:
 [^7]: SR 946.202.1
 [^8]: SR 946.202.1 Anhang 2 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
 [^9]: [AS 2006 2759; 2008 4549; 2012 2885]
-[^10]: [AS 2006 2759; 2008 4549; 2012 2885]
-[^11]: SR 514.511
-[^12]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^11]: [AS 2006 2759; 2008 4549; 2012 2885]
+[^12]: Der Inhalt kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^13]: SR 514.511
+[^14]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
