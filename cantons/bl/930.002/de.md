@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "930.002"
 title: "Spitalliste für den Kanton Basel-Landschaft"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207506/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/222433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33506"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 1
 
 Spitalliste für den Kanton Basel-Landschaft
-Vom 25. Mai 2021 (Stand 1. Juli 2021)
-
+Vom 25. Mai 2021 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 39 des Bundesgesetzes über die Krankenversicherung vom
 18. März 19941), § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft
@@ -49,8 +48,8 @@ GS 2021.047
 
 2
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -69,6 +68,16 @@ Erlass
 Erstfassung
 
 GS 2021.047
+
+14.12.2021
+
+01.01.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.031
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -81,7 +90,7 @@ GS 2021.047
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -99,11 +108,21 @@ Erstfassung
 
 GS 2021.047
 
+Anhang 1
+
+14.12.2021
+
+01.01.2022
+
+Inhalt geändert
+
+GS 2022.031
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.047
 
-Anhang 1 zur Spitalliste 2021 des Kantons Basel-Landschaft (Akutsomatik, Rehabilitation und Psychiatrie) per 1. Juli 2021
+Anhang 1 zur Spitalliste 2021 des Kantons Basel-Landschaft (Akutsomatik, Rehabilitation und Psychiatrie) per 1. Januar 2022
 1.
 
 Grundsätze
@@ -397,6 +416,9 @@ Rehabilitation
 Muskuloskelettale Rehabilitation, inkl. Frührehabilitation von orthopädischen Patienten
 Neurologische Rehabilitation, inkl. Frührehabilitation
 Internistisch-onkologische Rehabilitation
+
+Schwerpunkt betagte Patienten
+
 Geriatrische Rehabilitation
 Pulmonale Rehabilitation
 
@@ -1409,13 +1431,13 @@ Schwere Essstörungen
 
 Spezialangebote
 
-Krisenintervention psychiatrischer Störungen
-bei Intelligenzminderung
+Elektro-Krampf-Therapie (EKT)
 
 Ab BMI 14.5
 
 Seite 12/29
 
+Spezialangebote
 Psychische und
 Verhaltensstörungen infolge Abhängigkeiten
 Psychische und
@@ -1423,6 +1445,8 @@ Verhaltensstörungen infolge Abhängigkeiten
 Psychische und
 Verhaltensstörungen infolge Abhängigkeiten
 
+Krisenintervention psychiatrischer Störungen
+bei Intelligenzminderung
 Grundversorgung (vor allem Entzug, Krisenintervention)
 
 Entwöhnungstherapie
@@ -1441,14 +1465,13 @@ Allgemeine KinderGrundversorgung
 psychiatrie
 
 Allgemeine Jugendpsychiatrie
-Kinder und Jugendliche Spezialangebote
-Kinder und Jugendliche Spezialangebote
-Kinder und Jugendliche Spezialangebote
-Forensik
 
 Grundversorgung
 
-Schwere Essstörungen
+Kinder und Jugendliche Spezial- Schwere Essstörungen
+angebote
+Kinder und Jugendliche Spezial- Suchtbehandlungen
+angebote
 
 In Kooperation mit dem Felix Platter-Spital Basel, ausser Demenz und Delir
 Inkl. Behandlung von Autismus-spektrumstörungen (inkl. Intensive stationäre
@@ -1459,8 +1482,10 @@ Inkl. Behandlung von Autismusstörungen und Persönlichkeitsstörungen
 Inkl. Multisystemische Therapie bei Störungen im Sozialverhalten und von Kinderschutzproblemen betroffenen Familien
 In Zusammenarbeit mit dem UKBB
 
-Suchtbehandlungen
-Behandlung psychiatrischer Störungen bei kognitiver oder körperlicher Behinderung
+Kinder und JuBehandlung psychiatrischer Störungen bei koggendliche Spezialnitiver oder körperlicher Behinderung
+angebote
+Forensik
+
 Krisenintervention für Jugendliche und Erwachsene aus dem Strafvollzug sowie Vollzug von
 strafrechtlichen Massnahmen
 
@@ -1497,11 +1522,8 @@ Hals-Nasen-Ohren (HNO-Chirurgie)
 Hals- und Gesichtschirurgie
 Komplexe Halseingriffe (Interdisziplinäre Tumorchirurgie)
 Erweiterte Nasenchirurgie mit Nebenhöhlen
-Erweiterte Nasenchirurgie, Nebenhöhlen mit
-Duraeröffnung (interdisziplinäre Schädelbasischirurgie)
 
 HNO1.2
-HNO1.2.1
 
 mengengesteuert
 mengengesteuert
@@ -1509,6 +1531,7 @@ mengengesteuert
 
 Seite 13/29
 
+HNO1.2.1
 HNO1.3
 HNO1.3.1
 HNO1.3.2
@@ -1520,6 +1543,8 @@ NCH1.1
 NCH1.1.1
 NCH1.1.1.1
 
+Erweiterte Nasenchirurgie, Nebenhöhlen mit
+Duraeröffnung (interdisziplinäre Schädelbasischirurgie)
 Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie, Osikuloplastik inkl. Stapesoperationen)
 Erweiterte Ohrchirurgie mit Innenohr und/oder
 Duraeröffnung
@@ -1658,12 +1683,12 @@ Spezialisierte Gastroenterologie
 
 mengengesteuert
 
+Seite 14/29
+
 Viszeralchirurgie
 VIS1
 
 Viszeralchirurgie
-
-Seite 14/29
 
 VIS1.1
 
@@ -1791,35 +1816,36 @@ Nephrologie
 NEP1
 Urologie
 URO1
+URO1.1
 
 Nephrologie (akute Nierenversagen wie auch
 chronisch terminales Nierenversagen)
-
-URO1.1.1
-
 Urologie ohne Schwerpunktstitel „Operative
 Urologie“
 Urologie mit Schwerpunktstitel „Operative Urologie“
+
+mengengesteuert
+
+Seite 15/29
+
+URO1.1.1
+
 Radikale Prostatektomie
 
 URO1.1.2
 
 Radikale Zystektomie
 
-URO1.1
-
-mengengesteuert
-
-Seite 15/29
-
 URO1.1.3
+
+Komplexe Chirurgie der Niere (Tumornephrektomie und Nierenteilsektion)
+Isolierte Adrenalektomie
+
 URO1.1.4
 URO1.1.7
 URO1.1.8
 Pneumologie
 
-Komplexe Chirurgie der Niere (Tumornephrektomie und Nierenteilsektion)
-Isolierte Adrenalektomie
 Implantation eines künstlichen Harnblasensphinkters
 Perkutane Nephrostomie mit Desintegration
 von Steinmaterial
@@ -2136,7 +2162,17 @@ Wechseloperationen Knieprothese
 
 mengengesteuert
 
-17. Ergolz-Klinik, 4410 Liestal
+17. ZURZACH Care Rehaklinik Basel – Standort St. Claraspital, 4058 Basel
+Rehabilitation
+Leistungsbereich
+
+Bemerkungen
+
+Internistisch-onkologische Rehabilitation
+
+Seite 18/29
+
+18. Ergolz-Klinik, 4410 Liestal
 Kürzel
 
 Leistungsgruppe
@@ -2166,14 +2202,12 @@ Erweiterte Nasenchirurgie mit Nebenhöhlen
 
 mengengesteuert
 
-Seite 18/29
-
 HNO1.3
-HNO2
 
 Mittelohrchirurgie (Tympanoplastik, Mastoidchirurgie, Osikuloplastik inkl. Stapesoperationen)
 Schild- und Nebenschilddrüsenchirurgie
 
+HNO2
 Urologie
 URO1
 
@@ -2182,7 +2216,7 @@ Urologie“
 
 mengengesteuert
 
-18. ESTA Klinik für Suchttherapien, 4153 Reinach
+19. ESTA Klinik für Suchttherapien, 4153 Reinach
 Psychiatrie
 Leistungsbereich
 Psychische und
@@ -2202,7 +2236,7 @@ Entwöhnungstherapie
 
 Verhaltenssüchte
 
-19. Geburtshaus ambra, 4443 Wittinsburg
+20. Geburtshaus ambra, 4443 Wittinsburg
 Kürzel
 
 Leistungsgruppe
@@ -2220,7 +2254,7 @@ NEOG
 Grundversorgung Neugeborene Geburtshaus
 (ab 37 SSW und GG 2000g)
 
-20. Geburtshaus Tagmond, 4133 Pratteln
+21. Geburtshaus Tagmond, 4133 Pratteln
 Kürzel
 
 Leistungsgruppe
@@ -2238,7 +2272,9 @@ NEOG
 Grundversorgung Neugeborene Geburtshaus
 (ab 37 SSW und GG 2000g)
 
-21. Hirslanden Klinik Birshof, 4142 Münchenstein
+Seite 19/29
+
+22. Hirslanden Klinik Birshof, 4142 Münchenstein
 Kürzel
 
 Leistungsgruppe
@@ -2260,8 +2296,6 @@ BEW1
 Chirurgie Bewegungsapparat
 
 mengengesteuert
-
-Seite 19/29
 
 BEW2
 
@@ -2328,7 +2362,7 @@ Rheumatologie
 
 mengengesteuert
 
-22. Hospiz im Park, 4144 Arlesheim
+23. Hospiz im Park, 4144 Arlesheim
 Kürzel
 
 Leistungsgruppe
@@ -2340,7 +2374,7 @@ PAL
 
 Palliative Care Kompetenzzentrum
 
-23. Kantonsspital Baselland, Standort Liestal, 4410 Liestal
+24. Kantonsspital Baselland, Standort Liestal, 4410 Liestal
 Kürzel
 
 Leistungsgruppe
@@ -2395,6 +2429,8 @@ KIE1
 
 Kieferchirurgie
 
+Seite 20/29
+
 Neurologie
 NEU1
 
@@ -2410,15 +2446,11 @@ Zerebrovaskuläre Störungen
 NEU2.1
 NEU3
 NEU3.1
+Ophthalmologie
 
 Zerebrovaskuläre Störungen im Stroke-Center
 (IVHSM)
 
-IVHSM
-
-Seite 20/29
-
-Ophthalmologie
 AUG1
 
 Ophthalmologie
@@ -2433,6 +2465,8 @@ AUG1.4
 AUG1.5
 Endokrinologie
 END1
+
+IVHSM
 
 Orbita, Lider, Tränenwege
 Spezialisierte Vordersegmentchirurgie
@@ -2539,28 +2573,23 @@ Interventionelle Kardiologie (Koronareingriffe)
 
 mengengesteuert
 
+Seite 21/29
+
 KAR1.3
-
-Implantierbarer Cardioverter Defibrillator /
-Biventrikuläre Schrittmacher (CRT)
-
 Nephrologie
 NEP1
 Urologie
 URO1
 
+Implantierbarer Cardioverter Defibrillator /
+Biventrikuläre Schrittmacher (CRT)
 Nephrologie (akute Nierenversagen wie auch
 chronisch terminales Nierenversagen)
-Urologie ohne Schwerpunktstitel „Operative
-Urologie“
 
-mengengesteuert
-
-Seite 21/29
-
-URO1.1
 URO1.1.1
 
+Urologie ohne Schwerpunktstitel „Operative
+Urologie“
 Urologie mit Schwerpunktstitel „Operative Urologie“
 Radikale Prostatektomie
 
@@ -2573,9 +2602,13 @@ URO1.1.3
 Komplexe Chirurgie der Niere (Tumornephrektomie und Nierenteilsektion)
 Isolierte Adrenalektomie
 
+URO1.1
+
 URO1.1.4
 URO1.1.8
 Pneumologie
+
+mengengesteuert
 
 Befristet bis 31.12.22
 
@@ -2629,10 +2662,6 @@ BEW4
 
 Arthroskopie der Schulter und des Ellbogens
 
-BEW5
-
-Arthroskopie des Knies
-
 Befristet und mengengesteuert bis
 31.12.22
 Ab 1.1.23 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
@@ -2645,9 +2674,6 @@ Ab 1.1.23 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
 Tumororthopädie und/oder Patientinnen
 und Patienten mit einer ASA (American
 Society of Anesthesiologists)-Risikoklassifikation von ≥ 3
-Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
-of Anesthesiologists)-Risikoklassifikation
-von ≥ 3
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
 of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
@@ -2656,6 +2682,10 @@ of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
 
 Seite 22/29
+
+BEW5
+
+Arthroskopie des Knies
 
 BEW6
 
@@ -2701,6 +2731,9 @@ Interdisziplinäre Rheumatologie
 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
 of Anesthesiologists)-Risikoklassifikation
 von ≥ 3
+Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder Tumororthopädie und/oder Patientinnen und Patienten mit einer ASA (American Society
+of Anesthesiologists)-Risikoklassifikation
+von ≥ 3
 Befristet und mengengesteuert bis
 31.12.22
 Ab 1.1.23 Einschränkung auf Traumatologie und/oder Infektorthopädie und/oder
@@ -2740,18 +2773,16 @@ GYN2
 
 Maligne Neoplasien der Mamma
 
-Geburtshilfe
-GEB1
-
-Grundversorgung Geburtshilfe (ab 34. SSW
-und >= 2000g)
-
 Seite 23/29
 
+Geburtshilfe
+GEB1
 Neugeborene
 NEO1
 (Radio-) Onkologie
 
+Grundversorgung Geburtshilfe (ab 34. SSW
+und >= 2000g)
 Grundversorgung Neugeborene (ab GA 34 0/7
 SSW und GG 2000g)
 
@@ -2787,7 +2818,7 @@ PAL
 
 Palliative Care Kompetenzzentrum
 
-24. Kantonsspital Baselland, Standort Bruderholz, 4101 Bruderholz
+25. Kantonsspital Baselland, Standort Bruderholz, 4101 Bruderholz
 Kürzel
 
 Leistungsgruppe
@@ -2873,16 +2904,16 @@ VIS1.4
 
 Bariatrische Chirurgie
 
+Seite 24/29
+
 Hämatologie
 HAE2
 HAE3
+Gefässe
 
 Indolente Lymphome und chronische Leukämien
 Myeloproliferative Erkrankungen und Myelodysplastische Syndrome
 
-Seite 24/29
-
-Gefässe
 ANG1
 
 Interventionen periphere Gefässe (arteriell)
@@ -3026,13 +3057,14 @@ Rehabilitation
 Muskuloskelettale Rehabilitation, inkl. Frührehabilitation von orthopädischen Patienten
 Neurologische Rehabilitation, inkl. Frührehabilitation
 Internistisch-onkologische Rehabilitation
+
+Seite 25/29
+
 Geriatrische Rehabilitation
 Psychosomatisch-sozialmedizinische Rehabilitation
 Allgemeine pädiatrische Rehabilitation (Kinder und Jugendliche)
 
-Seite 25/29
-
-25. Klinik Arlesheim, 4144 Arlesheim
+26. Klinik Arlesheim, 4144 Arlesheim
 Kürzel
 
 Leistungsgruppe
@@ -3100,16 +3132,16 @@ Grundversorgung (vor allem Entzug, Krisenintervention)
 
 Entwöhnungstherapie
 
-26. Praxisklinik Rennbahn, 4132 Muttenz
+27. Praxisklinik Rennbahn, 4132 Muttenz
 Kürzel
 
 Leistungsgruppe
 
-Bemerkungen
-
 BPE
 
 Basispaket elektiv Chirurgie und Innere Medizin mengengesteuert
+
+Bemerkungen
 
 Bewegungsapparat chirurgisch
 BEW1
@@ -3127,6 +3159,8 @@ mengengesteuert
 BEW4
 
 Arthroskopie der Schulter und des Ellbogens
+
+Seite 26/29
 
 BEW5
 
@@ -3152,9 +3186,7 @@ Erstprothese Knie
 
 mengengesteuert
 
-Seite 26/29
-
-27. Psychiatrie Baselland, 4410 Liestal
+28. Psychiatrie Baselland, 4410 Liestal
 Psychiatrie
 Leistungsbereich
 
@@ -3213,7 +3245,7 @@ Schwere Essstörungen
 Suchtbehandlungen
 Behandlung psychiatrischer Störungen bei kognitiver oder körperlicher Behinderung
 
-28. VISTA Klinik, 4102 Binningen
+29. VISTA Klinik, 4102 Binningen
 Kürzel
 
 Leistungsgruppe
@@ -3231,17 +3263,19 @@ Strabologie
 
 AUG1.2
 AUG1.3
-AUG1.4
-AUG1.5
 
 Orbita, Lider, Tränenwege
 Spezialisierte Vordersegmentchirurgie
-Katarakt
-Glaskörper/Netzhautprobleme
 
 Seite 27/29
 
-29. Clinique Le Noirmont, 2340 Le Noirmont
+AUG1.4
+AUG1.5
+
+Katarakt
+Glaskörper/Netzhautprobleme
+
+30. Clinique Le Noirmont, 2340 Le Noirmont
 Rehabilitation
 Leistungsbereich
 
@@ -3249,7 +3283,7 @@ Bemerkungen
 
 Kardiovaskuläre Rehabilitation
 
-30. Hôpital du Jura, 2800 Delémont
+31. Hôpital du Jura, 2800 Delémont
 Rehabilitation
 Leistungsbereich
 
@@ -3259,7 +3293,7 @@ Muskuloskelettale Rehabilitation
 Neurologische Rehabilitation
 Frührehabilitation
 
-31. Klinik Lengg, 8008 Zürich
+32. Klinik Lengg, 8008 Zürich
 Kürzel
 
 Leistungsgruppe
@@ -3274,7 +3308,7 @@ Epileptologie: Komplex-Behandlung
 
 Bemerkungen
 
-32. Klinik Barmelweid, 5017 Barmelweid
+33. Klinik Barmelweid, 5017 Barmelweid
 Rehabilitation
 Leistungsbereich
 
@@ -3283,7 +3317,7 @@ Bemerkungen
 Kardiovaskuläre Rehabilitation
 Pulmonale Rehabilitation
 
-33. Reha Rheinfelden, 4310 Rheinfelden
+34. Reha Rheinfelden, 4310 Rheinfelden
 Rehabilitation
 Leistungsbereich
 
@@ -3292,7 +3326,7 @@ Bemerkungen
 Muskuloskelettale Rehabilitation
 Neurologische Rehabilitation
 
-34. Salina Rehaklinik Rheinfelden, 4310 Rheinfelden
+35. Salina Rehaklinik Rheinfelden, 4310 Rheinfelden
 Rehabilitation
 Leistungsbereich
 
@@ -3300,7 +3334,9 @@ Bemerkungen
 
 Muskuloskelettale Rehabilitation
 
-35. Solothurner Spitäler – Spital Dornach, 4143 Dornach
+Seite 28/29
+
+36. Solothurner Spitäler – Spital Dornach, 4143 Dornach
 Kürzel
 
 Leistungsgruppe
@@ -3313,9 +3349,6 @@ Basispaket Chirurgie und Innere Medizin
 
 mengengesteuert
 
-Seite 28/29
-
-Hals-Nasen-Ohren
 HNO1
 
 Hals-Nasen-Ohren (HNO-Chirurgie)
@@ -3333,6 +3366,8 @@ HNO1.2
 Erweiterte Nasenchirurgie mit Nebenhöhlen
 
 mengengesteuert
+
+Hals-Nasen-Ohren
 
 Bewegungsapparat chirurgisch
 BEW1
