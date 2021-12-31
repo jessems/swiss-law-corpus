@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-183-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-183-20220101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur la protection des designs
 
 (Ordonnance sur les designs, ODes)
 
-du 8 mars 2002 (Etat le 1<sup>er</sup> janvier 2017)
+du 8 mars 2002 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi du 5 octobre 2001 sur les designs (LDes)[^1],<br>vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut Fédéral de la Propriété Intellectuelle (LIPI)[^2],[^3]
+vu les art. 20, al. 2, 23, al. 2, 24, al. 2 et 4, et 27, al. 2 et 3, de la loi du 5 octobre 2001 sur les designs (LDes)[^1], <br>vu l’art. 13 de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut Fédéral de la Propriété Intellectuelle (LIPI)[^2],[^3]
 
 arrête:
 
@@ -30,7 +30,7 @@ arrête:
 
 <sup>1</sup> L’Institut Fédéral de la Propriété Intellectuelle[^4] (IPI)[^5] exécute les travaux administratifs découlant de la LDes[^6] et de la présente ordonnance.
 
-<sup>2</sup> L’exécution des art. 46 à 49 LDes et des art. 36 à 39 de la présente ordonnance n’incombe pas à l’IPI mais à l’Administration fédérale des douanes.
+<sup>2</sup> L’exécution des art. 46 à 49 LDes et des art. 36 à 39 de la présente ordonnance n’incombe pas à l’IPI mais à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^7].
 
 ###### Art. 2 Délais
 
@@ -40,17 +40,17 @@ Lorsqu’un délai est exprimé en mois ou en années, il expire le jour du dern
 
 <sup>1</sup> Les écrits adressés à l’IPI doivent être rédigés dans une langue officielle suisse.
 
-<sup>1bis</sup> La langue officielle choisie par la personne qui dépose un design (déposant) au moment du dépôt est la langue de la procédure.[^7]
+<sup>1bis</sup> La langue officielle choisie par la personne qui dépose un design (déposant) au moment du dépôt est la langue de la procédure.[^8]
 
 <sup>2</sup> L’IPI peut exiger qu’une traduction des documents justificatifs qui ne sont pas rédigés dans une langue officielle lui soit remise, ainsi qu’une attestation de la conformité de celle-ci. Si, après sommation, il ne se voit remettre ni traduction d’un document justificatif ni attestation de la conformité de celle-ci, il ne prend pas en considération le document en question.
 
-###### Art. 4[^8] Pluralité de déposants ou de titulaires d’un design
+###### Art. 4[^9] Pluralité de déposants ou de titulaires d’un design
 
 <sup>1</sup> Lorsque plusieurs personnes déposent un design ou sont titulaires d’un droit sur un design, elles doivent soit désigner celle d’entre elles à qui l’IPI peut envoyer toutes les communications, qui ont effet pour chacune des personnes, soit désigner un mandataire commun.
 
 <sup>2</sup> Tant que l’une ou l’autre de ces options n’a pas été choisie, l’IPI désigne une personne comme destinataire des communications au sens de l’al. 1. Si l’une des autres personnes s’y oppose, l’IPI invite tous les intéressés à agir conformément à l’al. 1.
 
-###### Art. 5[^9] Procuration
+###### Art. 5[^10] Procuration
 
 <sup>1</sup> Si un déposant ou un titulaire se fait représenter devant l’IPI, ce dernier peut exiger une procuration écrite.
 
@@ -60,17 +60,17 @@ Lorsqu’un délai est exprimé en mois ou en années, il expire le jour du dern
 
 <sup>1</sup> Les documents doivent être signés.
 
-<sup>2</sup> Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été présenté est reconnue à condition qu’un document au contenu identique et signé soit fourni dans le délai d’un mois suivant l’injonction de l’IPI.[^10]
+<sup>2</sup> Lorsqu’un document n’est pas valablement signé, la date à laquelle celui-ci a été présenté est reconnue à condition qu’un document au contenu identique et signé soit fourni dans le délai d’un mois suivant l’injonction de l’IPI.[^11]
 
-<sup>3</sup> Il n’est pas obligatoire de signer la demande d’enregistrement. L’IPI peut désigner d’autres documents qui ne doivent pas obligatoirement être signés.[^11]
+<sup>3</sup> Il n’est pas obligatoire de signer la demande d’enregistrement. L’IPI peut désigner d’autres documents qui ne doivent pas obligatoirement être signés.[^12]
 
-###### Art. 6a[^12] Preuves
+###### Art. 6a[^13] Preuves
 
 <sup>1</sup> L’IPI peut exiger la production de preuves en cas de doutes fondés quant à l’exactitude d’un document.
 
 <sup>2</sup> Il communique le motif de ses doutes, donne l’occasion d’y répondre et impartit un délai en vue de la production des preuves exigées.
 
-###### Art. 7[^13] Communication électronique
+###### Art. 7[^14] Communication électronique
 
 <sup>1</sup> L’IPI peut autoriser la communication électronique.
 
@@ -80,7 +80,7 @@ Lorsqu’un délai est exprimé en mois ou en années, il expire le jour du dern
 
 ## Section 1 Procédure d’enregistrement
 
-###### Art. 8[^14] Dépôt
+###### Art. 8[^15] Dépôt
 
 <sup>1</sup> Le dépôt doit être présenté au moyen du formulaire officiel ou d’un formulaire agréé par l’IPI.
 
@@ -98,15 +98,15 @@ La demande d’enregistrement doit contenir:
 - d. un numéro attribué à chaque design déposé;
 - e. une représentation au moins de chaque design déposé;
 - f. la désignation des produits pour lesquels les designs seront utilisés;
-- g.[^15] les noms, prénoms et domiciles des personnes qui ont créé le design.
+- g.[^16] les noms, prénoms et domiciles des personnes qui ont créé le design.
 
 <sup>2</sup>
 
 Le cas échéant, elle doit être complétée par:
 
-- a.[^16] le domicile de notification en Suisse du déposant;
-- a<sup>bis</sup>.[^17] en cas de pluralité de déposants: la désignation du destinataire des communications selon l’art. 4, al. 1, et, le cas échéant, son domicile de notification;
-- a<sup>ter</sup>.[^18] le nom et l’adresse du mandataire et, le cas échéant, son domicile de notification en Suisse;
+- a.[^17] le domicile de notification en Suisse du déposant;
+- a<sup>bis</sup>.[^18] en cas de pluralité de déposants: la désignation du destinataire des communications selon l’art. 4, al. 1, et, le cas échéant, son domicile de notification;
+- a<sup>ter</sup>.[^19] le nom et l’adresse du mandataire et, le cas échéant, son domicile de notification en Suisse;
 - b. la déclaration de priorité visée à l’art. 23 LDes;
 - c. la requête d’ajournement de la publication visée à l’art. 26, al. 1 LDes;
 - d. une description en 100 mots au plus du design conformément à l’art. 19, al. 4 LDes; le texte doit pouvoir être déchiffré au moyen d’un système de lecture optique.
@@ -125,7 +125,7 @@ Le cas échéant, elle doit être complétée par:
 
 <sup>1</sup>
 
-La déclaration de priorité au sens de la Convention d’Union de Paris du 20 mars 1883 pour la protection de la propriété industrielle[^19] doit indiquer:
+La déclaration de priorité au sens de la Convention d’Union de Paris du 20 mars 1883 pour la protection de la propriété industrielle[^20] doit indiquer:
 
 - a. la date du premier dépôt;
 - b. le pays dans lequel le premier dépôt a été effectué;
@@ -142,11 +142,11 @@ Le droit de priorité s’éteint:
 - a. si la déclaration de priorité n’est pas remise au moment du dépôt du design;
 - b. si le document de priorité n’est pas présenté dans le délai imparti par l’IPI.
 
-###### Art. 13[^20] Document de priorité pour le premier dépôt suisse
+###### Art. 13[^21] Document de priorité pour le premier dépôt suisse
 
 Sur requête, l’IPI établit un document de priorité pour le premier dépôt suisse.
 
-###### Art. 14[^21] Date de remise des envois postaux
+###### Art. 14[^22] Date de remise des envois postaux
 
 Pour les envois postaux, est réputé date de la remise le jour auquel l’envoi a été remis à La Poste Suisse à l’attention de l’IPI.
 
@@ -160,7 +160,7 @@ Pour les envois postaux, est réputé date de la remise le jour auquel l’envoi
 
 <sup>1</sup> S’il existe un motif d’exclusion en vertu de l’art. 4, let. a, d ou e LDes, l’IPI impartit un délai au déposant afin qu’il corrige l’irrégularité.
 
-<sup>2</sup> Si l’irrégularité n’est pas corrigée dans le délai imparti, l’IPI rejette la demande d’enregistrement dans sa totalité ou en partie. Il peut exceptionnellement impartir des délais supplémentaires.[^22]
+<sup>2</sup> Si l’irrégularité n’est pas corrigée dans le délai imparti, l’IPI rejette la demande d’enregistrement dans sa totalité ou en partie. Il peut exceptionnellement impartir des délais supplémentaires.[^23]
 
 ###### Art. 17 Taxe d’enregistrement
 
@@ -172,13 +172,13 @@ Elle comprend les taxes suivantes:
 
 - a. la taxe de base;
 - b. la taxe de publication, si le design est publié;
-- c. et d.[^23] …
+- c. et d.[^24] …
 
-<sup>3</sup> …[^24]
+<sup>3</sup> …[^25]
 
-<sup>4</sup> Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant doit payer en plus la taxe de publication avant que le design ne soit publié.[^25]
+<sup>4</sup> Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant doit payer en plus la taxe de publication avant que le design ne soit publié.[^26]
 
-###### Art. 18[^26] Enregistrement et publication
+###### Art. 18[^27] Enregistrement et publication
 
 <sup>1</sup> S’il n’existe aucun motif d’irrecevabilité ou de rejet, l’IPI enregistre le design dans le registre et publie l’enregistrement, à moins que l’ajournement de la publication n’ait été demandé.
 
@@ -186,17 +186,17 @@ Elle comprend les taxes suivantes:
 
 ###### Art. 19 Publication au terme de l’ajournement
 
-<sup>1</sup> Avant l’expiration de l’ajournement de la publication, l’IPI peut rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de publication.[^27]
+<sup>1</sup> Avant l’expiration de l’ajournement de la publication, l’IPI peut rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit payer la taxe de publication.[^28]
 
-<sup>2</sup> Si l’ajournement de la publication d’un design à deux dimensions (dessin) a été requis conformément à l’art. 26 LDes et si un exemplaire du design a été remis à la place d’une représentation, l’IPI peut, avant l’expiration de l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit remettre une représentation du design.[^28]
+<sup>2</sup> Si l’ajournement de la publication d’un design à deux dimensions (dessin) a été requis conformément à l’art. 26 LDes et si un exemplaire du design a été remis à la place d’une représentation, l’IPI peut, avant l’expiration de l’ajournement, rappeler au titulaire inscrit au registre ou à son mandataire qu’il doit remettre une représentation du design.[^29]
 
 <sup>3</sup> Dans le cas d’un dépôt multiple (art. 20 LDes), la protection peut, après l’expiration de l’ajournement, être maintenue sur requête pour certains designs.
 
-<sup>4</sup> Si l’enregistrement doit être publié à l’expiration de l’ajournement, le déposant doit payer la taxe de publication avant que le design ne soit publié.
+<sup>4</sup> Si la taxe de publication n’est pas payée au plus tard le dernier jour de l’ajournement ou si les représentations requises ne sont pas remises au moins deux mois avant l’expiration de l’ajournement, l’Institut radie l’enregistrement.
 
 ## Section 2 Prolongation de la protection
 
-###### Art. 20[^29] Communication de l’échéance de la période de protection
+###### Art. 20[^30] Communication de l’échéance de la période de protection
 
 Avant l’échéance de la période de protection, l’IPI peut rappeler la date de l’échéance au titulaire inscrit au registre ou à son mandataire et lui signaler la possibilité de prolonger la protection. L’IPI peut également envoyer des communications à l’étranger.
 
@@ -206,13 +206,13 @@ Avant l’échéance de la période de protection, l’IPI peut rappeler la date
 
 <sup>2</sup> Dans le cas d’un dépôt multiple (art. 20 LDes), il est possible de limiter la prolongation de la protection à certains designs. Il convient alors d’indiquer précisément pour quels designs cette prolongation est requise.
 
-<sup>3</sup> La taxe de prolongation doit être payée dans les délais fixés à l’al. 1. A défaut, une surtaxe est perçue.[^30]
+<sup>3</sup> La taxe de prolongation doit être payée dans les délais fixés à l’al. 1. À défaut, une surtaxe est perçue.[^31]
 
 <sup>4</sup> La prolongation prend effet dès la fin de la période de protection.
 
-<sup>5</sup> L’IPI confirme la prolongation de la protection au titulaire du design.[^31]
+<sup>5</sup> L’IPI confirme la prolongation de la protection au titulaire du design.[^32]
 
-###### Art. 21a[^32] Restitution de la taxe de prolongation
+###### Art. 21a[^33] Restitution de la taxe de prolongation
 
 Lorsqu’une requête de prolongation est présentée, mais que la protection n’est pas prolongée, l’IPI restitue la taxe de prolongation.
 
@@ -224,9 +224,9 @@ Lorsqu’une requête de prolongation est présentée, mais que la protection n�
 
 <sup>1</sup> L’IPI tient un dossier, duquel ressortent les étapes de la procédure d’enregistrement et toutes les inscriptions dans le registre.
 
-<sup>2</sup> Les titres probants contenant des secrets de fabrication ou d’affaires ainsi que d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le dossier.[^33]
+<sup>2</sup> Les titres probants contenant des secrets de fabrication ou d’affaires ainsi que d’autres informations, à la non-divulgation desquels le déposant a un intérêt légitime, sont classés à part sur requête. Ce classement à part est mentionné dans le dossier.[^34]
 
-<sup>3</sup> …[^34]
+<sup>3</sup> …[^35]
 
 ###### Art. 23 Consultation des pièces
 
@@ -244,7 +244,7 @@ Avant l’enregistrement du design dans le registre et aussi longtemps que la pu
 
 <sup>4</sup> La consultation des documents justificatifs classés à part (art. 21, al. 2) relève de la compétence de l’IPI, qui se prononce après avoir consulté le titulaire.
 
-<sup>5</sup> Sur demande, les pièces à consulter sont délivrées sous forme de copies.[^35]
+<sup>5</sup> Sur demande, les pièces à consulter sont délivrées sous forme de copies.[^36]
 
 ###### Art. 24 Conservation des pièces
 
@@ -252,9 +252,9 @@ Avant l’enregistrement du design dans le registre et aussi longtemps que la pu
 
 <sup>2</sup> Lorsque une demande d’enregistrement a été retirée ou lorsque l’IPI l’a rejetée ou jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces pièces pendant cinq ans à compter du retrait, du rejet ou de l’irrecevabilité.
 
-<sup>3</sup> …[^36]
+<sup>3</sup> …[^37]
 
-<sup>4</sup> A l’expiration du délai de conservation, l’IPI rend au titulaire les exemplaires des designs déposés si ce dernier en fait la demande. La requête doit être présentée avant l’expiration du délai de conservation.[^37]
+<sup>4</sup> À l’expiration du délai de conservation, l’IPI rend au titulaire les exemplaires des designs déposés si ce dernier en fait la demande. La requête doit être présentée avant l’expiration du délai de conservation.[^38]
 
 ## Section 2 Registre
 
@@ -268,7 +268,7 @@ L’inscription du design dans le registre doit mentionner:
 - b. la date du dépôt;
 - c. le nom et le prénom ou la raison sociale du titulaire ainsi que son adresse;
 - d. le nom et l’adresse du mandataire, s’il a été constitué;
-- e.[^38] le nom et le domicile des personnes qui ont créé le design;
+- e.[^39] le nom et le domicile des personnes qui ont créé le design;
 - f. les produits pour lesquels le design sera utilisé;
 - g. un numéro attribué à chaque design déposé;
 - h. les reproductions du design;
@@ -290,22 +290,22 @@ Sont en outre inscrits dans le registre:
 - a. la prolongation de la protection et l’indication de la date à laquelle celle-ci prend effet;
 - b. la radiation complète ou partielle de l’enregistrement et l’indication du motif de la radiation;
 - c. le transfert de tout ou partie du droit sur le design;
-- d.[^39] l’octroi d’une licence ou d’une sous-licence et l’indication du nom et du prénom ou de la raison sociale du preneur de licence ainsi que de son adresse; il est aussi précisé s’il s’agit d’une licence exclusive ou d’une licence partielle;
+- d.[^40] l’octroi d’une licence ou d’une sous-licence et l’indication du nom et du prénom ou de la raison sociale du preneur de licence ainsi que de son adresse; il est aussi précisé s’il s’agit d’une licence exclusive ou d’une licence partielle;
 - e. l’usufruit du design ou sa mise en gage;
 - f. les limitations du droit de disposer ordonnées par un tribunal ou par une autorité chargée de l’exécution forcée;
 - g. les modifications des inscriptions figurant dans le registre.
 
 <sup>4</sup> L’IPI peut inscrire d’autres indications d’intérêt public.
 
-<sup>5</sup> …[^40]
+<sup>5</sup> …[^41]
 
 ###### Art. 26 Consultation du registre et extraits
 
 <sup>1</sup> Toute personne peut consulter le registre, à l’exception des enregistrements dont la publication a été ajournée.
 
-<sup>2</sup> L’IPI établit des extraits du registre.[^41]
+<sup>2</sup> L’IPI établit des extraits du registre.[^42]
 
-<sup>3</sup> …[^42]
+<sup>3</sup> …[^43]
 
 ## Section 3 Modifications de l’enregistrement du design
 
@@ -318,7 +318,7 @@ Sont en outre inscrits dans le registre:
 Celle-ci doit contenir:
 
 - a. une déclaration expresse de l’ancien titulaire ou toute autre pièce jugée suffisante de laquelle ressort le transfert de tout ou partie du droit sur le design à l’acquéreur;
-- b.[^43] le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le cas échéant, son domicile de notification en Suisse.
+- b.[^44] le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le cas échéant, son domicile de notification en Suisse.
 
 ###### Art. 28 Licence
 
@@ -335,14 +335,14 @@ Celle-ci doit contenir:
 
 <sup>3</sup> Les al. 1 et 2 s’appliquent par analogie à l’inscription d’une sous-licence. En outre, il faut apporter la preuve que le preneur de licence est habilité à octroyer des sous-licences.
 
-<sup>4</sup> Tant qu’une licence exclusive est inscrite dans le registre, aucune autre licence incompatible avec elle n’y est inscrite pour le même design.[^44]
+<sup>4</sup> Tant qu’une licence exclusive est inscrite dans le registre, aucune autre licence incompatible avec elle n’y est inscrite pour le même design.[^45]
 
 ###### Art. 29 Autres modifications inscrites dans le registre
 
 Sur la base d’une déclaration du titulaire ou de toute autre pièce jugée suffisante, l’IPI procède aux inscriptions suivantes:
 
 - a. l’usufruit du droit sur le design et sa mise en gage;
-- b.[^45] les restrictions au pouvoir de disposition ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
+- b.[^46] les restrictions au pouvoir de disposition ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
 - c. les modifications des inscriptions figurant dans le registre.
 
 ###### Art. 30 Radiation de droits de tiers
@@ -351,21 +351,21 @@ Sur requête, l’IPI radie les droits inscrits en faveur de tiers à condition 
 
 ###### Art. 31 Rectifications
 
-<sup>1</sup> A la demande du titulaire du design, les inscriptions erronées sont rectifiées sans délai.[^46]
+<sup>1</sup> À la demande du titulaire du design, les inscriptions erronées sont rectifiées sans délai.[^47]
 
 <sup>2</sup> S’il commet une erreur par inadvertance, l’IPI rectifie l’inscription d’office.
 
 ###### Art. 32
 
-<sup>1</sup> …[^47]
+<sup>1</sup> …[^48]
 
-<sup>2</sup> et <sup>3</sup> …[^48]
+<sup>2 et <sup>3</sup></sup> …[^49]
 
-###### Art. 33[^49]
+###### Art. 33[^50]
 
 ## Section 4 Radiation du design
 
-###### Art. 34[^50]
+###### Art. 34[^51]
 
 <sup>1</sup> L’IPI radie le design lorsqu’aucune représentation du design n’a pas été remise dans le cadre d’un ajournement de la publication (art. 19, al. 3, LDes).
 
@@ -377,28 +377,28 @@ Sur requête, l’IPI radie les droits inscrits en faveur de tiers à condition 
 
 ###### Art. 35 Objet de la publication
 
-A moins que l’ajournement de la publication n’ait été requis, l’IPI publie:
+À moins que l’ajournement de la publication n’ait été requis, l’IPI publie:
 
 - a. l’enregistrement du design et les indications énumérées à l’art. 25, al. 1, let a à h, et 2;
 - b. les indications énumérées à l’art. 25, al. 3 et 4, si leur publication paraît appropriée.
 
-###### Art. 36[^51] Organe de publication
+###### Art. 36[^52] Organe de publication
 
 <sup>1</sup> L’IPI détermine l’organe de publication.
 
 <sup>2</sup> Sur demande et contre indemnisation des frais, l’IPI établit des copies sur papier de données publiées exclusivement sous forme électronique.
 
-# Chapitre 5 Intervention de l’Administration des douanes
+# Chapitre 5 Intervention de l’OFDF
 
-###### Art. 37[^52] Domaine d’application
+###### Art. 37[^53] Domaine d’application
 
-L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le territoire douanier suisse et de sortie dudit territoire d’objets fabriqués illicitement.
+L’OFDF est habilité à intervenir en cas d’introduction sur le territoire douanier suisse et de sortie dudit territoire d’objets fabriqués illicitement.
 
-###### Art. 38[^53] Demande d’intervention
+###### Art. 38[^54] Demande d’intervention
 
 <sup>1</sup> Le titulaire ou le preneur de licence (requérant) doit présenter la demande d’intervention à la Direction générale des douanes.
 
-<sup>1bis</sup> La Direction générale des douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^54]
+<sup>1bis</sup> La Direction générale des douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^55]
 
 <sup>2</sup> La demande est valable deux ans, à moins qu’elle ne spécifie une durée de validité plus courte. Elle peut être renouvelée.
 
@@ -406,37 +406,37 @@ L’Administration des douanes est habilitée à intervenir en cas d’introduct
 
 <sup>1</sup> Si le bureau de douane retient des objets, il les garde en dépôt contre perception d’une taxe ou il les entrepose chez un tiers aux frais du requérant.
 
-<sup>2</sup> Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du propriétaire, une description précise et la quantité des objets retenus ainsi que le nom de l’expéditeur en Suisse ou à l’étranger desdits objets.[^55]
+<sup>2</sup> Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du propriétaire, une description précise et la quantité des objets retenus ainsi que le nom de l’expéditeur en Suisse ou à l’étranger desdits objets.[^56]
 
 <sup>3</sup> S’il s’avère, avant l’échéance des délais visés à l’art. 48, al. 2 ou 3 LDes, que le requérant ne pourra pas obtenir des mesures provisionnelles, les objets doivent être restitués sans délai.
 
-###### Art. 39a[^56] Echantillons
+###### Art. 39a[^57] Échantillons
 
-<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou encore l’inspection des objets retenus. Au lieu d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits objets si elles lui permettent d’effectuer cet examen.
+<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou encore l’inspection des objets retenus. Au lieu d’échantillons, l’OFDF peut aussi lui remettre des photographies desdits objets si elles lui permettent d’effectuer cet examen.
 
 <sup>2</sup> Le requérant peut présenter cette demande à la Direction générale des douanes en même temps que la demande d’intervention ou, pendant la rétention des objets, directement au bureau de douane qui retient les objets.
 
-###### Art. 39b[^57] Protection des secrets de fabrication et d’affaires
+###### Art. 39b[^58] Protection des secrets de fabrication et d’affaires
 
-<sup>1</sup> L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire des objets de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Elle lui impartit un délai raisonnable pour présenter cette demande.
+<sup>1</sup> L’OFDF informe le déclarant, le possesseur ou le propriétaire des objets de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Il lui impartit un délai raisonnable pour présenter cette demande.
 
-<sup>2</sup> Si l’Administration des douanes autorise le requérant à inspecter les objets retenus, elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
+<sup>2</sup> Si l’OFDF autorise le requérant à inspecter les objets retenus, il tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
 
-###### Art. 39c[^58] Conservation des moyens de preuve en cas de destruction des objets
+###### Art. 39c[^59] Conservation des moyens de preuve en cas de destruction des objets
 
-<sup>1</sup> L’Administration des douanes conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 48, al. 1 LDes. Après expiration de ce délai, elle invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes détruit les échantillons.
+<sup>1</sup> L’OFDF conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 48, al. 1 LDes. Après expiration de ce délai, il invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’OFDF détruit les échantillons.
 
-<sup>2</sup> Au lieu de prélever des échantillons, l’Administration des douanes peut faire des photographies des objets détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
+<sup>2</sup> Au lieu de prélever des échantillons, l’OFDF peut faire des photographies des objets détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
 
-###### Art. 40[^59] Emoluments
+###### Art. 40[^60] Émoluments
 
-Les émoluments perçus pour l’intervention de l’Administration des douanes sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^60].
+Les émoluments perçus pour l’intervention de l’OFDF sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières[^61].
 
 # Chapitre 6 Dispositions finales
 
 ###### Art. 41 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels[^61] est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels[^62] est abrogée.
 
 ###### Art. 42 Modification du droit en vigueur
 
@@ -446,7 +446,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 Les délais impartis par l’IPI qui courent au moment de l’entrée en vigueur de la présente ordonnance restent inchangés.
 
-###### Art. 43a[^62]
+###### Art. 43a[^63]
 
 ###### Art. 44 Entrée en vigueur
 
@@ -460,7 +460,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^63]
+…[^64]
 
 [^1]: RS 232.12
 [^2]: RS 172.010.31
@@ -468,60 +468,61 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^4]: Nouvelle expression selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^6]: Nouvelle expression selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
-[^12]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
+[^13]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2245).
-[^17]: Introduite par le ch. I de l’O du 11 mai 2011 (RO 2011 2245). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833)..
-[^18]: Introduite par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^19]: RS 0.232.01/.04
-[^20]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2245).
+[^18]: Introduite par le ch. I de l’O du 11 mai 2011 (RO 2011 2245). Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^19]: Introduite par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^20]: RS 0.232.01/.04
+[^21]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^23]: Abrogées par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^24]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^24]: Abrogées par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^25]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^32]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
-[^34]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^36]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^33]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
+[^35]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^37]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^40]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^42]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2245).
-[^44]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^41]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^43]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2245).
+[^45]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^47]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^48]: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^49]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^48]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
+[^49]: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^50]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
-[^54]: Introduit par le ch. I 4 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
-[^56]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
+[^55]: Introduit par le ch. I 4 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
 [^57]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
 [^58]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
-[^60]: RS 631.035
-[^61]: [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994, 1978 20, 1995 1789 5161]
-[^62]: Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er juil. 2008 (RO 2008 1895).
-[^63]: Les mod. peuvent être consultées au RO 2002 1122.
+[^59]: Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2549).
+[^61]: RS 631.035
+[^62]: [RS 2 874; RO 1956 863, 1962 467, 1968 627, 1970 256, 1972 2501, 1977 1994, 1978 20, 1995 1789 5161]
+[^63]: Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er juil. 2008 (RO 2008 1895).
+[^64]: Les mod. peuvent être consultées au RO 2002 1122.

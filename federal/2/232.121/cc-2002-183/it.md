@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes)"
 short: "ODes"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2002-183-20170101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-183-20220101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla protezione del design
 
 (Ordinanza sul design, ODes)
 
-dell’8 marzo 2002 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+dell’8 marzo 2002 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 20 capoverso 2, 23 capoverso 2, 24 capoversi 2 e 4, <br>27 capoversi 2 e 3 della legge del 5 ottobre 2001[^1] sul design (LDes);<br>visto l’articolo 13 della legge federale del 24 marzo 1995[^2] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale (LIPI),[^3]
+visti gli articoli 20 capoverso 2, 23 capoverso 2, 24 capoversi 2 e 4, <br>27 capoversi 2 e 3 della legge del 5 ottobre 2001[^1] sul design (LDes); <br>visto l’articolo 13 della legge federale del 24 marzo 1995[^2] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale (LIPI),[^3]
 
 ordina:
 
@@ -30,7 +30,7 @@ ordina:
 
 <sup>1</sup> L’esecuzione dei compiti amministrativi risultanti dalla LDes[^4] e dalla presente ordinanza spetta all’Istituto Federale della Proprietà Intellettuale[^5] (IPI)[^6].
 
-<sup>2</sup> L’esecuzione degli articoli 46–49 della LDes e degli articoli 37–40 della presente ordinanza spetta all’Amministrazione federale delle dogane.
+<sup>2</sup> L’esecuzione degli articoli 46–49 della LDes e degli articoli 37–40 della presente ordinanza spetta all’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^7].
 
 ###### Art. 2 Termini
 
@@ -40,17 +40,17 @@ Se fissato in mesi o anni, il termine scade il giorno dell’ultimo mese che cor
 
 <sup>1</sup> Le domande e la documentazione inviate all’IPI devono essere redatte in una lingua ufficiale svizzera.
 
-<sup>1bis</sup> La lingua ufficiale scelta dal depositante al momento del deposito costituisce la lingua della procedura.[^7]
+<sup>1bis</sup> La lingua ufficiale scelta dal depositante al momento del deposito costituisce la lingua della procedura.[^8]
 
 <sup>2</sup> Dei documenti probatori che non sono redatti in una lingua ufficiale l’IPI può esigere una traduzione e un’attestazione dell’esattezza di quest’ultima. Se, nonostante ingiunzione, la traduzione o l’attestazione non è fornita, l’IPI non tiene conto del documento.
 
-###### Art. 4[^8] Pluralità di depositanti o titolari di un design
+###### Art. 4[^9] Pluralità di depositanti o titolari di un design
 
 <sup>1</sup> Qualora più persone siano depositanti del medesimo design o titolari del medesimo diritto di design, devono o designare quella di esse cui l’IPI può inviare qualsiasi comunicazione, con effetto per tutte, o nominare un rappresentante comune.
 
 <sup>2</sup> Fintanto che l’una o l’altra di queste condizioni non sarà stata adempiuta, l’IPI designa una persona quale destinataria delle comunicazioni ai sensi del capoverso 1. Se una delle altre persone si oppone, l’IPI invita tutti gli interessati ad agire conformemente al capoverso 1.
 
-###### Art. 5[^9] Procura
+###### Art. 5[^10] Procura
 
 <sup>1</sup> Se un depositante o un titolare del diritto si fa rappresentare davanti all’IPI, quest’ultimo può esigere una procura scritta.
 
@@ -64,13 +64,13 @@ Se fissato in mesi o anni, il termine scade il giorno dell’ultimo mese che cor
 
 <sup>3</sup> La firma sulla domanda di registrazione non è necessaria. L’IPI può designare altri documenti per i quali non sia necessaria la firma.
 
-###### Art. 6a[^10] Prove
+###### Art. 6a[^11] Prove
 
 <sup>1</sup> Qualora possa ragionevolmente dubitare della veridicità di un documento, l’IPI può richiedere che vengano presentate delle prove.
 
 <sup>2</sup> Esso comunica i motivi dei dubbi, dà l’opportunità di prendere posizione e stabilisce un termine per la presentazione delle prove.
 
-###### Art. 7[^11] Comunicazione elettronica
+###### Art. 7[^12] Comunicazione elettronica
 
 <sup>1</sup> L’IPI può autorizzare la comunicazione elettronica.
 
@@ -80,7 +80,7 @@ Se fissato in mesi o anni, il termine scade il giorno dell’ultimo mese che cor
 
 ## Sezione 1: Procedura di registrazione
 
-###### Art. 8[^12] Deposito
+###### Art. 8[^13] Deposito
 
 <sup>1</sup> Per il deposito deve essere utilizzato il modulo ufficiale o un modulo privato autorizzato dall’IPI.
 
@@ -98,15 +98,15 @@ Nella domanda di registrazione figurano:
 - d. un numero d’ordine per ogni design depositato;
 - e. almeno una raffigurazione per ogni design depositato;
 - f. l’indicazione dei prodotti ai quali è destinato il design;
-- g.[^13] il cognome, il nome e il domicilio delle persone che hanno creato il design.
+- g.[^14] il cognome, il nome e il domicilio delle persone che hanno creato il design.
 
 <sup>2</sup>
 
 Eventualmente la domanda di registrazione va completata con:
 
-- a.[^14] il recapito in Svizzera del depositante;
-- a<sup>bis</sup>.[^15] in caso di pluralità di depositanti: le coordinate del destinatario delle comunicazioni di cui all’articolo 4 capoverso 1 ed eventualmente il suo recapito;
-- a<sup>ter</sup>.[^16] il nome e l’indirizzo del rappresentante ed eventualmente il suo recapito in Svizzera;
+- a.[^15] il recapito in Svizzera del depositante;
+- a<sup>bis</sup>.[^16] in caso di pluralità di depositanti: le coordinate del destinatario delle comunicazioni di cui all’articolo 4 capoverso 1 ed eventualmente il suo recapito;
+- a<sup>ter</sup>.[^17] il nome e l’indirizzo del rappresentante ed eventualmente il suo recapito in Svizzera;
 - b. la dichiarazione di priorità giusta l’articolo 23 della LDes;
 - c. la richiesta del differimento della pubblicazione giusta l’articolo 26 capoverso 1 della LDes;
 - d. una descrizione di 100 parole al massimo del design giusta l’articolo 19 capoverso 4 della LDes: il testo deve poter essere letto meccanicamente.
@@ -125,7 +125,7 @@ Eventualmente la domanda di registrazione va completata con:
 
 <sup>1</sup>
 
-La dichiarazione per rivendicare la priorità conformemente alla Convenzione d’Unione di Parigi del 20 marzo 1883[^17] per la protezione della proprietà industriale (dichiarazione di priorità) comprende le seguenti indicazioni:
+La dichiarazione per rivendicare la priorità conformemente alla Convenzione d’Unione di Parigi del 20 marzo 1883[^18] per la protezione della proprietà industriale (dichiarazione di priorità) comprende le seguenti indicazioni:
 
 - a. la data del primo deposito;
 - b. il Paese nel quale è avvenuto il primo deposito;
@@ -142,11 +142,11 @@ Il diritto di priorità si estingue se:
 - a. la dichiarazione di priorità non è consegnata al momento del deposito del design;
 - b. l’attestato di priorità non è fornito entro il termine fissato dall’IPI.
 
-###### Art. 13[^18] Attestato di priorità per primi depositi svizzeri
+###### Art. 13[^19] Attestato di priorità per primi depositi svizzeri
 
 Su domanda, l’IPI rilascia l’attestato di priorità relativo a un primo deposito svizzero.
 
-###### Art. 14[^19] Data di presentazione degli invii postali
+###### Art. 14[^20] Data di presentazione degli invii postali
 
 Per gli invii postali, è considerata data della presentazione il giorno in cui l’invio è stato consegnato alla Posta Svizzera all’indirizzo dell’IPI*.*
 
@@ -160,9 +160,9 @@ Per gli invii postali, è considerata data della presentazione il giorno in cui 
 
 <sup>1</sup> Se vi è un motivo di esclusione giusta l’articolo 4 lettere a, d o e della LDes, l’IPI concede al depositante un termine per ovviare alla mancanza.
 
-<sup>2</sup> Se il depositante non ovvia in tempo alla mancanza, l’IPI respinge completamente o parzialmente la domanda di registrazione. L’IPI può eccezionalmente impartire termini supplementari.[^20]
+<sup>2</sup> Se il depositante non ovvia in tempo alla mancanza, l’IPI respinge completamente o parzialmente la domanda di registrazione. L’IPI può eccezionalmente impartire termini supplementari.[^21]
 
-###### Art. 17 Tassa[^21] di registrazione
+###### Art. 17 Tassa[^22] di registrazione
 
 <sup>1</sup> Entro il termine fissato dall’IPI, va pagato la tassa di registrazione (art. 19 cpv. 2 della LDes).
 
@@ -172,13 +172,13 @@ La tassa di registrazione si compone:
 
 - a. della tassa di base;
 - b. eventualmente della tassa per la pubblicazione;
-- [tab] c. e d.[^22] …
+- [tab] c. e d.[^23] ...
 
-<sup>3</sup> …[^23]
+<sup>3</sup> ...[^24]
 
-<sup>4</sup> Qualora la registrazione debba essere pubblicata dopo la scadenza del differimento, prima della pubblicazione va pagata la tassa per la pubblicazione.[^24]
+<sup>4</sup> Qualora la registrazione debba essere pubblicata dopo la scadenza del differimento, prima della pubblicazione va pagata la tassa per la pubblicazione.[^25]
 
-###### Art. 18[^25] Registrazione e pubblicazione
+###### Art. 18[^26] Registrazione e pubblicazione
 
 <sup>1</sup> Se non vi sono motivi di rigetto o di non entrata nel merito della domanda, l’IPI iscrive il design nel registro e pubblica la registrazione, sempre che non sia stato chiesto un differimento della pubblicazione.
 
@@ -186,9 +186,9 @@ La tassa di registrazione si compone:
 
 ###### Art. 19 Pubblicazione dopo il differimento
 
-<sup>1</sup> Prima della scadenza del differimento della pubblicazione, l’IPI può ricordare al titolare del diritto iscritto nel registro, o al suo rappresentante, di pagare la tassa per la pubblicazione.[^26]
+<sup>1</sup> Prima della scadenza del differimento della pubblicazione, l’IPI può ricordare al titolare del diritto iscritto nel registro, o al suo rappresentante, di pagare la tassa per la pubblicazione.[^27]
 
-<sup>2</sup> Nel caso in cui per un design bidimensionale (disegno) sia stato chiesto il differimento della pubblicazione giusta l’articolo 26 della LDes e presentato un esemplare del design in luogo e vece della raffigurazione, l’IPI può, prima della scadenza del differimento, ricordare al titolare del diritto iscritto nel registro, o al suo rappresentante, di inviare almeno una raffigurazione del design.[^27]
+<sup>2</sup> Nel caso in cui per un design bidimensionale (disegno) sia stato chiesto il differimento della pubblicazione giusta l’articolo 26 della LDes e presentato un esemplare del design in luogo e vece della raffigurazione, l’IPI può, prima della scadenza del differimento, ricordare al titolare del diritto iscritto nel registro, o al suo rappresentante, di inviare almeno una raffigurazione del design.[^28]
 
 <sup>3</sup> Trattandosi di depositi cumulativi (art. 20 della LDes), dopo la scadenza del differimento della pubblicazione è possibile chiedere che la protezione sia mantenuta soltanto per singoli design.
 
@@ -196,7 +196,7 @@ La tassa di registrazione si compone:
 
 ## Sezione 2: Rinnovo del periodo di protezione
 
-###### Art. 20[^28] Comunicazione concernente la scadenza del periodo di protezione
+###### Art. 20[^29] Comunicazione concernente la scadenza del periodo di protezione
 
 Prima della scadenza del periodo di protezione, l’IPI può ricordare al titolare del diritto iscritto nel registro, o al suo rappresentante, la data della scadenza e la possibilità di un rinnovo del periodo di protezione. L’IPI può inviare tali comunicazioni anche all’estero.
 
@@ -206,13 +206,13 @@ Prima della scadenza del periodo di protezione, l’IPI può ricordare al titola
 
 <sup>2</sup> Trattandosi di depositi cumulativi (art. 20 della LDes), il rinnovo del periodo di protezione può essere limitato a singoli design. In tal caso, occorre indicare esattamente per quali design è chiesto il rinnovo.
 
-<sup>3</sup> La tassa per il rinnovo va pagata entro i termini di cui al capoverso 1. Se il pagamento della tassa avviene dopo la scadenza del periodo di protezione, va pagata una soprattassa.[^29]
+<sup>3</sup> La tassa per il rinnovo va pagata entro i termini di cui al capoverso 1. Se il pagamento della tassa avviene dopo la scadenza del periodo di protezione, va pagata una soprattassa.[^30]
 
 <sup>4</sup> Il rinnovo ha effetto alla scadenza del precedente periodo di protezione.
 
-<sup>5</sup> L’IPI conferma il rinnovo del periodo di protezione al titolare del diritto.[^30]
+<sup>5</sup> L’IPI conferma il rinnovo del periodo di protezione al titolare del diritto.[^31]
 
-###### Art. 21a[^31] Restituzione della tassa per il rinnovo della protezione
+###### Art. 21a[^32] Restituzione della tassa per il rinnovo della protezione
 
 Se è stata presentata una domanda di rinnovo, ma la protezione non è rinnovata, la tassa per il rinnovo della protezione è restituita.
 
@@ -224,9 +224,9 @@ Se è stata presentata una domanda di rinnovo, ma la protezione non è rinnovata
 
 <sup>1</sup> L’IPI tiene un fascicolo nel quale figurano lo svolgimento della procedura di registrazione e tutte le iscrizioni nel registro.
 
-<sup>2</sup> I documenti di prova che rendono pubblici segreti di fabbricazione o d’affari oppure contengono altre indicazioni sulle quali il depositante ha un legittimo interesse alla tutela del segreto sono conservati separatamente su domanda. Tale fatto è menzionato nel fascicolo.[^32]
+<sup>2</sup> I documenti di prova che rendono pubblici segreti di fabbricazione o d’affari oppure contengono altre indicazioni sulle quali il depositante ha un legittimo interesse alla tutela del segreto sono conservati separatamente su domanda. Tale fatto è menzionato nel fascicolo.[^33]
 
-<sup>3</sup> …[^33]
+<sup>3</sup> ...[^34]
 
 ###### Art. 23 Consultazione degli atti
 
@@ -244,7 +244,7 @@ Prima dell’iscrizione del design nel registro e durante il periodo del differi
 
 <sup>4</sup> Circa la consultazione dei documenti di prova conservati separatamente giusta l’articolo 22 capoverso 2 decide l’IPI dopo aver sentito il titolare del diritto.
 
-<sup>5</sup> Su domanda, la consultazione è autorizzata mediante la consegna di copie.[^34]
+<sup>5</sup> Su domanda, la consultazione è autorizzata mediante la consegna di copie.[^35]
 
 ###### Art. 24 Conservazione degli atti
 
@@ -252,9 +252,9 @@ Prima dell’iscrizione del design nel registro e durante il periodo del differi
 
 <sup>2</sup> Conserva, per cinque anni dopo il ritiro, dopo il rigetto o dopo la non entrata nel merito, l’originale o la copia degli atti delle domande di registrazione che sono state ritirate o respinte o sulle quali l’IPI non è entrato nel merito.
 
-<sup>3</sup> …[^35]
+<sup>3</sup> ...[^36]
 
-<sup>4</sup> Su domanda, l’IPI restituisce al titolare del diritto, una volta scaduto il termine di conservazione, gli esemplari del design presentati. La domanda va presentata prima della scadenza del termine di conservazione.[^36]
+<sup>4</sup> Su domanda, l’IPI restituisce al titolare del diritto, una volta scaduto il termine di conservazione, gli esemplari del design presentati. La domanda va presentata prima della scadenza del termine di conservazione.[^37]
 
 ## Sezione 2: Registro
 
@@ -268,7 +268,7 @@ L’iscrizione del design nel registro contiene:
 - b. la data di deposito;
 - c. il cognome e il nome o la ragione sociale così come l’indirizzo del titolare del diritto;
 - d. il cognome e l’indirizzo di un eventuale rappresentante;
-- e.[^37] il cognome e il domicilio delle persone che hanno creato il design;
+- e.[^38] il cognome e il domicilio delle persone che hanno creato il design;
 - f. le indicazioni dei prodotti ai quali è destinato il design;
 - g. un numero d’ordine per ogni design depositato;
 - h. le riproduzioni del design;
@@ -290,22 +290,22 @@ Nel registro sono inoltre iscritti:
 - a. il rinnovo del periodo di protezione, con l’indicazione della data a partire dalla quale il rinnovo ha effetto;
 - b. la cancellazione completa o parziale dell’iscrizione nel registro, con l’indicazione del motivo;
 - c. il trasferimento totale o parziale del diritto di design;
-- d.[^38] la concessione di una licenza o sublicenza, con l’indicazione del cognome e nome o della ragione sociale così come dell’indirizzo della persona cui è concessa la licenza (titolare della licenza) e, se è il caso, con l’indicazione che si tratta di una licenza esclusiva o di una licenza parziale.
+- d.[^39] la concessione di una licenza o sublicenza, con l’indicazione del cognome e nome o della ragione sociale così come dell’indirizzo della persona cui è concessa la licenza (titolare della licenza) e, se è il caso, con l’indicazione che si tratta di una licenza esclusiva o di una licenza parziale.
 - e. l’usufrutto e il diritto di pegno che gravano sul design;
 - f. le restrizioni della facoltà di disporre decise dal giudice e da autorità preposte alle procedure esecutive;
 - g. le modifiche concernenti le indicazioni registrate.
 
 <sup>4</sup> L IPI vi può iscrivere altre indicazioni d’interesse pubblico.
 
-<sup>5</sup> …[^39]
+<sup>5</sup> ...[^40]
 
 ###### Art. 26 Consultazione del registro ed estratti
 
 <sup>1</sup> Fatte salve le registrazioni la cui pubblicazione è differita, il registro può essere consultato da chiunque.
 
-<sup>2</sup> L’IPI allestisce estratti del registro.[^40]
+<sup>2</sup> L’IPI allestisce estratti del registro.[^41]
 
-<sup>3</sup> …[^41]
+<sup>3</sup> ...[^42]
 
 ## Sezione 3: Modifiche nella registrazione del design
 
@@ -318,7 +318,7 @@ Nel registro sono inoltre iscritti:
 Essa comprende:
 
 - a. una dichiarazione esplicita del precedente titolare del diritto o un altro documento sufficiente dal quale risulti che il diritto di design è trasferito interamente o parzialmente all’acquirente;
-- b.[^42] il cognome e il nome o la ragione sociale così come l’indirizzo dell’acquirente ed eventualmente il suo recapito in Svizzera.
+- b.[^43] il cognome e il nome o la ragione sociale così come l’indirizzo dell’acquirente ed eventualmente il suo recapito in Svizzera.
 
 ###### Art. 28 Licenza
 
@@ -335,14 +335,14 @@ Essa comprende:
 
 <sup>3</sup> Per la registrazione di una sublicenza, i capoversi 1 e 2 sono applicabili per analogia. Inoltre deve essere comprovato che il titolare della licenza è autorizzato a concedere sublicenze.
 
-<sup>4</sup> Fintanto che è iscritta nel registro una licenza esclusiva, nessun’altra licenza incompatibile con quest’ultima vi è iscritta per il medesimo design.[^43]
+<sup>4</sup> Fintanto che è iscritta nel registro una licenza esclusiva, nessun’altra licenza incompatibile con quest’ultima vi è iscritta per il medesimo design.[^44]
 
 ###### Art. 29 Altre modifiche nel registro
 
 L’IPI, in base a una relativa dichiarazione del titolare del diritto o a un altro documento sufficiente, registra:
 
 - a. l’usufrutto e la costituzione in pegno del diritto di design;
-- b.[^44] le restrizioni alla facoltà di disporre decise dal giudice e da autorità preposte alle procedure esecutive;
+- b.[^45] le restrizioni alla facoltà di disporre decise dal giudice e da autorità preposte alle procedure esecutive;
 - c. le modifiche che concernono indicazioni registrate.
 
 ###### Art. 30 Cancellazione di diritti di terzi
@@ -351,21 +351,21 @@ Su domanda, l’IPI cancella il diritto registrato in favore di terzi qualora il
 
 ###### Art. 31 Rettifiche
 
-<sup>1</sup> Su domanda del titolare del design, le registrazioni erronee sono rettificate senza indugio.[^45]
+<sup>1</sup> Su domanda del titolare del design, le registrazioni erronee sono rettificate senza indugio.[^46]
 
 <sup>2</sup> Se l’errore è imputabile a una svista dell’IPI, la rettifica avviene d’ufficio.
 
 ###### Art. 32
 
-<sup>1</sup> …[^46]
+<sup>1</sup> ...[^47]
 
-<sup>2</sup> e <sup>3</sup> …[^47]
+<sup>2 e <sup>3</sup></sup> ...[^48]
 
-###### Art. 33[^48]
+###### Art. 33[^49]
 
 ## Sezione 4: Cancellazione del design
 
-###### Art. 34[^49]
+###### Art. 34[^50]
 
 <sup>1</sup> L’IPI cancella di moto proprio un design quando, nell’ambito di un differimento della pubblicazione, non vengono fornite raffigurazioni (art. 19 cpv. 3 LDes).
 
@@ -382,23 +382,23 @@ L’IPI pubblica, fatto salvo il differimento della pubblicazione:
 - a. la registrazione del design, con le indicazioni giusta l’articolo 25 capoversi 1 lettere a–h e 2;
 - b. le indicazioni giusta l’articolo 25 capoversi 3 e 4, sempre che la loro pubblicazione appaia opportuna.
 
-###### Art. 36[^50] Organo di pubblicazione
+###### Art. 36[^51] Organo di pubblicazione
 
 <sup>1</sup> L’IPI designa l’organo di pubblicazione.
 
 <sup>2</sup> Su domanda e previo rimborso delle spese, l’IPI esegue copie su carta dei dati pubblicati esclusivamente in forma elettronica.
 
-# Capitolo 5: Intervento dell’Amministrazione delle dogane
+# Capitolo 5: Intervento dell’UDSC
 
-###### Art. 37[^51] Campo d’applicazione
+###### Art. 37[^52] Campo d’applicazione
 
-L’Amministrazione federale delle dogane è abilitata a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di oggetti prodotti illecitamente.
+L’UDSC è abilitato a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di oggetti prodotti illecitamente.
 
-###### Art. 38[^52] Domanda d’intervento
+###### Art. 38[^53] Domanda d’intervento
 
 <sup>1</sup> Il titolare del diritto o il titolare della licenza legittimato ad agire (richiedente) deve presentare la domanda d’intervento alla Direzione generale delle dogane.
 
-<sup>1</sup> <sup>bis</sup> La Direzione generale delle dogane decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^53]
+<sup>1<sup>bis</sup></sup> La Direzione generale delle dogane decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^54]
 
 <sup>2</sup> La domanda rimane valida per due anni, qualora non sia stata posta per una durata di validità più breve. Può essere rinnovata.
 
@@ -406,37 +406,37 @@ L’Amministrazione federale delle dogane è abilitata a intervenire in caso di 
 
 <sup>1</sup> In caso di trattenuta, l’ufficio doganale custodisce esso stesso gli oggetti contro pagamento di una tassa oppure li fa custodire da terzi a spese del richiedente.
 
-<sup>2</sup> Comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o all’estero degli oggetti ritenuti.[^54]
+<sup>2</sup> Comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o all’estero degli oggetti ritenuti.[^55]
 
 <sup>3</sup> Se già prima della scadenza del termine giusta l’articolo 48 capoverso 2 o 3 della LDes è chiaro che il richiedente non può ottenere provvedimenti cautelari, gli oggetti sono immediatamente liberati.
 
-###### Art. 39a[^55] Campioni
+###### Art. 39a[^56] Campioni
 
-<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame oppure può chiedere di ispezionare la merce ritenuta. Invece di campioni l’Amministrazione delle dogane può trasmettere al richiedente fotografie degli oggetti ritenuti, se queste ne consentono l’esame.
+<sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame oppure può chiedere di ispezionare la merce ritenuta. Invece di campioni l’UDSC può trasmettere al richiedente fotografie degli oggetti ritenuti, se queste ne consentono l’esame.
 
 <sup>2</sup> La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione generale delle dogane o, durante la ritenzione degli oggetti, direttamente all’ufficio doganale che trattiene gli oggetti.
 
-###### Art. 39b[^56] Tutela dei segreti di fabbricazione e di affari
+###### Art. 39b[^57] Tutela dei segreti di fabbricazione e di affari
 
-<sup>1</sup> L’Amministrazione delle dogane informa il depositante, il detentore o il proprietario degli oggetti della possibilità di presentare una richiesta motivata per rifiutare il prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un termine adeguato.
+<sup>1</sup> L’UDSC informa il depositante, il detentore o il proprietario degli oggetti della possibilità di presentare una richiesta motivata per rifiutare il prelievo di campioni. Per l’inoltro della richiesta esso stabilisce un termine adeguato.
 
-<sup>2</sup> Qualora l’Amministrazione delle dogane consenta al richiedente di ispezionare gli oggetti ritenuti, per stabilire il momento dell’esame tiene conto in maniera adeguata degli interessi del richiedente e del depositante, del detentore o del proprietario.
+<sup>2</sup> Qualora l’UDSC consenta al richiedente di ispezionare gli oggetti ritenuti, per stabilire il momento dell’esame tiene conto in maniera adeguata degli interessi del richiedente e del depositante, del detentore o del proprietario.
 
-###### Art. 39c[^57] Conservazione dei mezzi di prova in caso di distruzione degli oggetti
+###### Art. 39c[^58] Conservazione dei mezzi di prova in caso di distruzione degli oggetti
 
-<sup>1</sup> L’Amministrazione delle dogane trattiene i campioni prelevati per un periodo di un anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 48 capoverso 1 della LDes. Allo scadere di tale termine l’Amministrazione delle dogane invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime entro 30 giorni, l’Amministrazione delle dogane distrugge i campioni.
+<sup>1</sup> L’UDSC trattiene i campioni prelevati per un periodo di un anno dalla notifica del depositante, del detentore o del proprietario in virtù dell’articolo 48 capoverso 1 della LDes. Allo scadere di tale termine l’UDSC invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime entro 30 giorni, l’UDSC distrugge i campioni.
 
-<sup>2</sup> Invece di prelevare campioni essa può fotografare gli oggetti distrutti, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
+<sup>2</sup> Invece di prelevare campioni esso può fotografare gli oggetti distrutti, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
 
-###### Art. 40[^58] Tasse
+###### Art. 40[^59] Tasse
 
-Le tasse per l’intervento dell’Amministrazione delle dogane sono retti dall’ordinanza del 4 aprile 2007[^59] sugli emolumenti dell’Amministrazione federale delle dogane.
+Le tasse per l’intervento dell’UDSC sono rette dall’ordinanza del 4 aprile 2007[^60] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
 
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 41 Diritto previgente: abrogazione
 
-L’ordinanza del 27 luglio 1900[^60] sui disegni e modelli industriali è abrogata.
+L’ordinanza del 27 luglio 1900[^61] sui disegni e modelli industriali è abrogata.
 
 ###### Art. 42 Modifica del diritto vigente
 
@@ -446,7 +446,7 @@ Il diritto vigente è modificato secondo quanto disposto nel testo qui allegato.
 
 I termini fissati dall’IPI e in corso il giorno dell’entrata in vigore della presente ordinanza restano immutati.
 
-###### Art. 43a[^61]
+###### Art. 43a[^62]
 
 ###### Art. 44 Entrata in vigore
 
@@ -458,7 +458,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^62]
+...[^63]
 
 [^1]: RS 232.12
 [^2]: RS 172.010.31
@@ -466,59 +466,60 @@ Allegato
 [^4]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). Di detta mod. è tenuto conto in tutto il presente testo.
 [^5]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^8]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^9]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^10]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^11]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
-[^12]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^10]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^11]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^12]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
 [^13]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^14]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
-[^15]: Introdotta dal n. I dell’O dell’11 mag. 2011 (RU 2011 2245). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^16]: Introdotta dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^17]: RS 0.232.01/.04
-[^18]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^19]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^14]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^15]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
+[^16]: Introdotta dal n. I dell’O dell’11 mag. 2011 (RU 2011 2245). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^17]: Introdotta dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^18]: RS 0.232.01/.04
+[^19]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
 [^20]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^21]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^22]: Abrogate dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^23]: Abrogata dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^24]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^25]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^26]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^21]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^22]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^23]: Abrogate dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^24]: Abrogata dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^25]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^26]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^27]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
 [^28]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^29]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^29]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
 [^30]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^31]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^32]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
-[^33]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^34]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^35]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^36]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^31]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^32]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^33]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
+[^34]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^35]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^36]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
 [^37]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^38]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^39]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^40]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^41]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^42]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
-[^43]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^44]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^39]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^40]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^41]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^42]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^43]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
+[^44]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^45]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^46]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^47]: Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^48]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^49]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^50]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
-[^51]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^46]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^47]: Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^48]: Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^49]: Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^50]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^51]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
 [^52]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^53]: Introdotto dal n. I 4 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^54]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^55]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^53]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^54]: Introdotto dal n. I 4 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^55]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
 [^56]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
 [^57]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^58]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
-[^59]: RS 631.035
-[^60]: [CS 2 885; RU 1956 874, 1962 481, 1968 619, 1972 2277, 1977 1994, 1995 17895161, 1996 1340]
-[^61]: Introdotto n. I dell’O del 18 ott. 2006 (RU 2006 4481). Abrogato dal n. I dell’O del 14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1895).
-[^62]: Le mod. possono essere consultate alla RU 2002 1122.
+[^58]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^59]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2549).
+[^60]: RS 631.035
+[^61]: [CS 2 885; RU 1956 874; 1962 481; 1968 619; 1972 2277; 1977 1994; 1995 1789,5161; 1996 1340]
+[^62]: Introdotto n. I dell’O del 18 ott. 2006 (RU 2006 4481). Abrogato dal n. I dell’O del 14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1895).
+[^63]: Le mod. possono essere consultate alla RU 2002 1122.
