@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20211101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 1. November 2021)
+vom 18. Mai 2005 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -599,7 +599,7 @@ Einer Einfuhrbewilligung des BAFU bedarf, wer ozonschichtabbauende Stoffe nach Z
 
 <sup>2</sup> Eine Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten ausländischen Exporteurinnen bestimmte Mengen ozonschichtabbauender Stoffe einzuführen. Sie ist persönlich und nicht übertragbar.
 
-<sup>3</sup> Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über die Erteilung und den Entzug von Generaleinfuhrbewilligungen.
+<sup>3</sup> Das BAFU informiert die Kantone und das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^40] über die Erteilung und den Entzug von Generaleinfuhrbewilligungen.
 
 #### 3.3.4 Gesuch
 
@@ -610,7 +610,7 @@ Einer Einfuhrbewilligung des BAFU bedarf, wer ozonschichtabbauende Stoffe nach Z
 - c.
   zu jedem Stoff, der eingeführt werden soll:
   - 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-  - 2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom 9. Oktober 1986[^40] (ZTG),
+  - 2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom 9. Oktober 1986[^41] (ZTG),
   - 3. die vorgesehene Menge in Kilogramm pro Kalenderjahr,
   - 4. die Verwendungszwecke.
 
@@ -624,7 +624,7 @@ Einer Einfuhrbewilligung des BAFU bedarf, wer ozonschichtabbauende Stoffe nach Z
 
 #### 3.3.6 Pflichten bei der Einfuhr und bei der Einlagerung
 
-<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^41] (ZG) anmeldepflichtige Person muss in der Zollanmeldung die Nummer der Generaleinfuhrbewilligung angeben.
+<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^42] (ZG) anmeldepflichtige Person muss in der Zollanmeldung die Nummer der Generaleinfuhrbewilligung angeben.
 
 <sup>2</sup> Auf Verlangen der Zollstelle muss die anmeldepflichtige Person eine Kopie der Einfuhrbewilligung nach Ziffer 3.3.5 Absatz 1 vorlegen.
 
@@ -655,7 +655,7 @@ Eine Ausfuhrbewilligung wird auf Gesuch erteilt, wenn die Ausfuhr in Staaten erf
 
 <sup>2</sup> Eine Einzelausfuhrbewilligung berechtigt deren Inhaberin zur einmaligen Ausfuhr bestimmter Mengen ozonschichtabbauender Stoffe an eine bestimmte ausländische Importeurin in einem Staat, der sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls hält. Sie ist persönlich und nicht übertragbar.
 
-<sup>3</sup> Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über die Erteilung und den Entzug von Ausfuhrbewilligungen.
+<sup>3</sup> Das BAFU informiert die Kantone und das BAZG über die Erteilung und den Entzug von Ausfuhrbewilligungen.
 
 #### 4.2.4 Gesuch
 
@@ -710,7 +710,7 @@ Ozonschichtabbauende Stoffe dürfen nicht verwendet werden.
 <sup>2</sup> Fehlt nach dem Stand der Technik ein Ersatz für die ozonschichtabbauenden Stoffe oder für die mit ozonschichtabbauenden Stoffen hergestellten Zubereitungen und Gegenstände, so gilt das Verbot nach Ziffer 6.1 nicht für die Verwendung ozonschichtabbauender Stoffe:
 
 - a. als Zwischenprodukte für die vollständige weitere chemische Umwandlung;
-- b. zu den gemäss dem Beschluss XXVI/5 der Vertragsparteien des Montrealer Protokolls[^42] erlaubten Forschungs- und Analysezwecken.
+- b. zu den gemäss dem Beschluss XXVI/5 der Vertragsparteien des Montrealer Protokolls[^43] erlaubten Forschungs- und Analysezwecken.
 
 ### 6.3 Ausnahmebewilligungen
 
@@ -762,10 +762,19 @@ Anhang 1.5
 
 <sup>1</sup> Als in der Luft stabile Stoffe gelten:
 
-- a. teilhalogenierte Fluorkohlenwasserstoffe gemäss Anhang F des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen[^43];
-- b andere fluorhaltige organische Verbindungen[^44] mit einem Dampfdruck von mindestens 0,1 mbar bei 20 ºC oder mit einem Siedepunkt von höchstens 240 °C bei 1013,25 mbar, deren mittlere Lebensdauer in der Luft mindestens 2 Jahre beträgt;
+- a. teilhalogenierte Fluorkohlenwasserstoffe gemäss Anhang F des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen[^44];
+- b andere fluorhaltige organische Verbindungen[^45] mit einem Dampfdruck von mindestens 0,1 mbar bei 20 ºC oder mit einem Siedepunkt von höchstens 240 °C bei 1013,25 mbar, deren mittlere Lebensdauer in der Luft mindestens 2 Jahre beträgt;
 - c. Schwefelhexafluorid (CAS-Nr. 2551-62-4);
 - d. Stickstofftrifluorid (CAS-Nr. 7783-54-2).
+
+<sup>1bis</sup> Für die Pflicht nach Ziffer 9 Absatz 2 gilt zudem Distickstoffoxid (CAS-Nr. 10024-97-2) als in der Luft stabiler Stoff, soweit das Distickstoffoxid als Nebenprodukt bei der Herstellung folgender Stoffe entsteht:
+
+- a. Salpetersäure (CAS-Nr. 7697-37-2);
+- b. Caprolactam (CAS-Nr. 105-60-2);
+- c. Adipinsäure (CAS-Nr. 124-04-9);
+- d. Glyoxal (CAS-Nr. 107-22-2) sowie Glyoxylsäure;
+- e. Nicotinsäure (CAS-Nr. 59-67-6);
+- f. anderer als in den Buchstaben a–e genannter Stoffe, die aus der Reaktion mit Stickstoffoxiden oder Salpetersäure entstanden sind, wenn Distickstoffoxid in vergleichbarem Umfang wie bei der Herstellung der Stoffe nach den Buchstaben a–e entsteht.
 
 <sup>2</sup> In der Luft stabilen Stoffen gleichgestellt sind Zubereitungen mit Stoffen nach Absatz 1, sofern sie sich in Behältern befinden, die ausschliesslich dem Transport oder der Lagerung dieser Zubereitungen dienen.
 
@@ -815,7 +824,7 @@ Eine Einfuhrbewilligung wird, unter Vorbehalt von Ziffer 8 Absatz 1, auf Gesuch 
 
 <sup>2</sup> Eine Generaleinfuhrbewilligung berechtigt deren Inhaberin, von bestimmten ausländischen Exporteurinnen bestimmte Mengen teilhalogenierter Fluorkohlenwasserstoffe einzuführen. Sie ist persönlich und nicht übertragbar.
 
-<sup>3</sup> Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über die Erteilung und den Entzug von Generaleinfuhrbewilligungen.
+<sup>3</sup> Das BAFU informiert die Kantone und das BAZG über die Erteilung und den Entzug von Generaleinfuhrbewilligungen.
 
 #### 4.3.4 Gesuch
 
@@ -826,7 +835,7 @@ Eine Einfuhrbewilligung wird, unter Vorbehalt von Ziffer 8 Absatz 1, auf Gesuch 
 - c.
   zu jedem Stoff, der eingeführt werden soll:
   - 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-  - 2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom 9. Oktober 1986[^45] (ZTG),
+  - 2. die Zolltarifnummer gemäss den Anhängen des Zolltarifgesetzes vom 9. Oktober 1986[^46] (ZTG),
   - 3. die vorgesehene Menge in Kilogramm pro Kalenderjahr,
   - 4. seine Qualität (neu, gebraucht, regeneriert),
   - 5. die Verwendungszwecke.
@@ -841,7 +850,7 @@ Eine Einfuhrbewilligung wird, unter Vorbehalt von Ziffer 8 Absatz 1, auf Gesuch 
 
 #### 4.3.6 Pflichten bei der Einfuhr und bei der Einlagerung
 
-<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^46] (ZG) anmeldepflichtige Person muss in der Zollanmeldung die Nummer der Generaleinfuhrbewilligung angeben.
+<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^47] (ZG) anmeldepflichtige Person muss in der Zollanmeldung die Nummer der Generaleinfuhrbewilligung angeben.
 
 <sup>2</sup> Auf Verlangen der Zollstelle muss die anmeldepflichtige Person eine Kopie der Einfuhrbewilligung vorlegen.
 
@@ -866,7 +875,7 @@ Eine Ausfuhrbewilligung wird erteilt, wenn die Gesuchstellerin ein vollständige
 
 <sup>2</sup> Eine Einzelausfuhrbewilligung berechtigt deren Inhaberin zur einmaligen Ausfuhr bestimmter Mengen teilhalogenierter Fluorkohlenwasserstoffe. Sie ist persönlich und nicht übertragbar.
 
-<sup>3</sup> Das BAFU informiert die Kantone und die Eidgenössische Zollverwaltung über die Erteilung und den Entzug von Ausfuhrbewilligungen.
+<sup>3</sup> Das BAFU informiert die Kantone und das BAZG über die Erteilung und den Entzug von Ausfuhrbewilligungen.
 
 ### 5.4 Gesuch
 
@@ -915,7 +924,7 @@ In der Luft stabile Stoffe dürfen nicht verwendet werden.
 
 - a. zur Herstellung des unter Hochspannung stehenden Teils von Teilchenbeschleunigern, deren Gasräume dauernd überwacht oder hermetisch abgeschlossen sind, namentlich von Röntgenapparaten, Elektronenmikroskopen und industriellen Teilchenbeschleunigern zur Kunststoffherstellung;
 - b. zur Herstellung von Mini-Relais;
-- c. zur Herstellung von elektrischen Versorgungsanlagen mit Bemessungsspannungen gemäss Internationaler Elektrotechnischer Kommission (IEC) von mehr als 1 kV, deren Gasräume dauernd überwacht oder gemäss der Norm SN EN 62271-1:2008[^47] hermetisch abgeschlossen sind;
+- c. zur Herstellung von elektrischen Versorgungsanlagen mit Bemessungsspannungen gemäss Internationaler Elektrotechnischer Kommission (IEC) von mehr als 1 kV, deren Gasräume dauernd überwacht oder gemäss der Norm SN EN 62271-1:2008[^48] hermetisch abgeschlossen sind;
 - d. für den Unterhalt und Betrieb von Geräten und Anlagen, die nach Buchstaben a–c Schwefelhexafluorid enthalten dürfen.
 
 <sup>3</sup> Die Ausnahmen nach den Absätzen 1 und 2 gelten nur, wenn:
@@ -989,7 +998,7 @@ Die Meldepflicht nach Ziffer 7.1.1 Absatz 1 gilt nicht für:
 
 <sup>2</sup> Nicht zu melden sind:
 
-- a. Geräte oder Anlagen mit mehr als 1 kg Schwefelhexafluorid in hermetisch abgeschlossenen Drucksystemen nach der Norm SN EN 62271-1:2008[^48], wenn ein Mitglied einer Branchenvereinbarung die Meldepflicht übernimmt;
+- a. Geräte oder Anlagen mit mehr als 1 kg Schwefelhexafluorid in hermetisch abgeschlossenen Drucksystemen nach der Norm SN EN 62271-1:2008[^49], wenn ein Mitglied einer Branchenvereinbarung die Meldepflicht übernimmt;
 - b. Geräte oder Anlagen, die der Landesverteidigung dienen.
 
 ### 7.3 Berichterstattung des BAFU
@@ -998,7 +1007,7 @@ Das BAFU ist für die Datenberichterstattung gemäss Artikel 7 Absatz 3 des Mont
 
 ## 8 Besondere Kennzeichnung
 
-<sup>1</sup> Die Herstellerin darf Behälter, die Stoffe, die in Anhang I der Verordnung (EU) Nr. 517/2014[^49] aufgeführt sind, enthalten oder enthalten werden, und Schaltanlagen, die Schwefelhexafluorid oder Zubereitungen mit Schwefelhexafluorid enthalten, nur in Verkehr bringen, wenn diese mit folgenden Angaben gekennzeichnet sind:
+<sup>1</sup> Die Herstellerin darf Behälter, die Stoffe, die in Anhang I der Verordnung (EU) Nr. 517/2014[^50] aufgeführt sind, enthalten oder enthalten werden, und Schaltanlagen, die Schwefelhexafluorid oder Zubereitungen mit Schwefelhexafluorid enthalten, nur in Verkehr bringen, wenn diese mit folgenden Angaben gekennzeichnet sind:
 
 - a. Aufschrift: «Enthält fluorierte Treibhausgase»;
 - b. die abgekürzten chemischen Bezeichnungen der in der Luft stabilen Stoffe, die in Behältern oder Anlagen enthalten sind oder enthalten sein werden, wobei die für den Anwendungsbereich anerkannte Industrienomenklatur verwendet wird;
@@ -1008,13 +1017,25 @@ Das BAFU ist für die Datenberichterstattung gemäss Artikel 7 Absatz 3 des Mont
 
 <sup>3</sup> Die Kennzeichnung nach den Absätzen 1 und 2 muss in mindestens zwei Amtssprachen abgefasst, sichtbar, leicht lesbar und dauerhaft sein.
 
-## 9 Sorgfaltspflicht bei chemischen Umwandlungsprozessen
+## 9 Pflichten bei chemischen Umwandlungsprozessen
 
-Wer chemische Umwandlungsprozesse veranlasst, bei denen als Nebenprodukt in der Luft stabile Stoffe entstehen können, darf höchstens 0,5 % in der Luft stabile Stoffe, bezogen auf die eingesetzte Menge des Ausgangsstoffes, emittieren.
+<sup>1</sup> Wer chemische Umwandlungsprozesse veranlasst, bei denen als Nebenprodukt in der Luft stabile Stoffe nach Ziffer 1 Absatz 1 entstehen können, darf höchstens 0,5 Prozent dieser Stoffe, bezogen auf die eingesetzte Menge des Ausgangsstoffes, emittieren.
+
+<sup>2</sup> Wer Stoffe nach Ziffer 1 Absatz 1<sup>bis</sup> herstellt, muss als Nebenprodukt entstehendes Distickstoffoxid nach dem Stand der Technik umwandeln, wenn dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
+
+## 9<sup>bis</sup> Überwachung der Umwandlung von Distickstoffoxid <br>aus Herstellungsprozessen
+
+<sup>1</sup> Das BAFU überwacht die Einhaltung der Pflicht nach Ziffer 9 Absatz 2.
+
+<sup>2</sup> Ergibt die Überwachung, dass die Pflicht nicht eingehalten wird, so trifft es die erforderlichen Massnahmen. Wenn nötig verfügt es die Stilllegung des betreffenden Herstellungsprozesses.
 
 ## 10 Übergangsbestimmung
 
-Für Behälter, die in der Luft stabile Stoffe, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^50] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, enthalten, und Schaltanlagen, die Schwefelhexafluorid oder Zubereitungen mit Schwefelhexafluorid enthalten, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 5 zur ChemRRV in der Fassung vom 10. Dezember 2010[^51] zulässig.
+Für Behälter, die in der Luft stabile Stoffe, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^51] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, enthalten, und Schaltanlagen, die Schwefelhexafluorid oder Zubereitungen mit Schwefelhexafluorid enthalten, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 5 zur ChemRRV in der Fassung vom 10. Dezember 2010[^52] zulässig.
+
+## 11 Übergangsbestimmung zur Änderung vom 24. November 2021
+
+Stoffe nach Ziffer 1 Absatz 1<sup>bis</sup> Buchstabe f dürfen noch bis zum 30. Juni 2023 ohne Umwandlung des entstehenden Distickstoffoxids hergestellt werden.
 
 Anhang 1.6
 
@@ -1132,13 +1153,13 @@ Anhang 1.7
   - 7. Thermometer und andere nichtelektrische thermometrische Anwendungen,
   - 8. Pyknometer,
   - 9. Instrumente zur Bestimmung des Erweichungspunktes;
-- c.[^52] Schaltern und Relais, die Quecksilber (CAS-Nr. 7439-97-6) enthalten;
+- c.[^53] Schaltern und Relais, die Quecksilber (CAS-Nr. 7439-97-6) enthalten;
 - d.
   folgenden Produktarten, die Quecksilberverbindungen enthalten:
   - 1. Pflanzenschutzmittel,
-  - 2. Biozidprodukte gemäss Artikel 1*a* der Biozidprodukteverordnung vom 18. Mai 2005[^53] (VBP),
+  - 2. Biozidprodukte gemäss Artikel 1*a* der Biozidprodukteverordnung vom 18. Mai 2005[^54] (VBP),
   - 3. Anstrichfarben und Lacke,
-  - 4. kosmetische Mittel, soweit sie nicht gestützt auf Artikel 54 Absätze 4 und 7 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^54] Quecksilberverbindungen als Konservierungsstoffe in Augenmitteln enthalten dürfen,
+  - 4. kosmetische Mittel, soweit sie nicht gestützt auf Artikel 54 Absätze 4 und 7 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^55] Quecksilberverbindungen als Konservierungsstoffe in Augenmitteln enthalten dürfen,
   - 5. topische Antiseptika;
 - e. Zubereitungen und Gegenständen, die Quecksilber (CAS-Nr. 7439-97-6) oder Quecksilberverbindungen enthalten, für eine vor dem 1. Januar 2018 nicht bekannte Verwendung.
 
@@ -1165,7 +1186,7 @@ Anhang 1.7
 - a. als Bau- oder Ersatzteile für Geräte bestimmt sind, die für den Schutz der wesentlichen Sicherheitsinteressen der Schweiz erforderlich sind, einschliesslich Waffen, Munition und Kriegsmaterial für militärische Zwecke;
 - b. als Bau- oder Ersatzteile für Geräte bestimmt sind, für die Anhang 2.18 Ziffer 3 festlegt, dass sie quecksilberhaltige Schalter und Relais enthalten dürfen;
 - c. als Ersatzteile für andere als in Buchstabe b genannte Geräte bestimmt sind, die nach Anhang 2.18 Ziffer 8 Absätze 1 und 4 in Verkehr gebracht worden sind oder werden;
-- d. als Ersatzteile für die unter Artikel 2 Absatz 4 Buchstaben b bis k der Richtlinie 2011/65/EU[^55] aufgeführten Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen, Photovoltaikmodule und Pfeifenorgeln bestimmt sind.
+- d. als Ersatzteile für die unter Artikel 2 Absatz 4 Buchstaben b bis k der Richtlinie 2011/65/EU[^56] aufgeführten Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen, Photovoltaikmodule und Pfeifenorgeln bestimmt sind.
 
 <sup>5</sup> Das Verbot des Inverkehrbringens von Biozidprodukten nach Ziffer 1.1 Absatz 2 Buchstabe d Ziffer 2 gilt nicht für Forschungs- und Entwicklungszwecke.
 
@@ -1216,7 +1237,7 @@ Ein Gesuch muss mindestens enthalten:
 
 Keine Einfuhrbewilligung benötigt, wer:
 
-- a. Quecksilber (CAS-Nr. 7439-97-6) oder eine Zubereitung mit einem Massengehalt an Quecksilber von 95 Prozent und mehr aus einem Staat einführt, der Vertragspartei[^56] des Übereinkommens vom 10. Oktober 2013[^57] über Quecksilber (Minamata-Übereinkommen) ist, sofern der Stoff oder die Zubereitung für Analyse- und Forschungszwecke bestimmt ist;
+- a. Quecksilber (CAS-Nr. 7439-97-6) oder eine Zubereitung mit einem Massengehalt an Quecksilber von 95 Prozent und mehr aus einem Staat einführt, der Vertragspartei[^57] des Übereinkommens vom 10. Oktober 2013[^58] über Quecksilber (Minamata-Übereinkommen) ist, sofern der Stoff oder die Zubereitung für Analyse- und Forschungszwecke bestimmt ist;
 - b. eine Quecksilberverbindung oder Quecksilberlegierung einführt, wenn der Stoff oder die Zubereitung für Analyse- und Forschungszwecke bestimmt ist;
 - c. einen in Buchstabe a oder b genannten Stoff oder eine dort genannte Zubereitung zur Verwendung als Stoff, in einer Zubereitung oder in einem Gegenstand einführt, sofern der Stoff, die Zubereitung oder der Gegenstand für Analyse- und Forschungszwecke bestimmt ist.
 
@@ -1237,7 +1258,7 @@ Ein Gesuch muss mindestens enthalten:
 - c.
   zu jedem Stoff und jeder Zubereitung, der oder die eingeführt werden soll:
   - 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-  - 2. die Zolltarifnummer gemäss den Anhängen des ZTG[^58],
+  - 2. die Zolltarifnummer gemäss den Anhängen des ZTG[^59],
   - 3. den Verwendungszweck,
   - 4. die vorgesehene Einfuhrmenge in Kilogramm,
   - 5. die Bestätigung nach Ziffer 1.4.3 Buchstabe b;
@@ -1251,7 +1272,7 @@ Ein Gesuch muss mindestens enthalten:
 
 #### 1.4.6 Pflichten bei der Einfuhr und bei der Einlagerung
 
-<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^59] (ZG) anmeldepflichtige Person muss in der Zollanmeldung angeben:
+<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^60] (ZG) anmeldepflichtige Person muss in der Zollanmeldung angeben:
 
 - a. dass die Einfuhr von Quecksilber (CAS-Nr. 7439-97-6), einer Zubereitung mit einem Massengehalt an Quecksilber von 95 Prozent und mehr, einer Quecksilberverbindung oder einer Quecksilberlegierung nach diesem Anhang bewilligungspflichtig ist;
 - b. die Nummer der Einfuhrbewilligung.
@@ -1286,7 +1307,7 @@ Wer Quecksilber (CAS-Nr. 7439-97-6) oder Zubereitungen mit einem Massengehalt an
 
 <sup>1</sup> Eine Ausfuhrbewilligung wird auf Gesuch hin erteilt, wenn Quecksilber (CAS-Nr. 7439-97-6) oder Zubereitungen mit einem Massengehalt an Quecksilber von 95 Prozent und mehr im Einfuhrstaat für Analyse- und Forschungszwecke bestimmt sind und dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass dieser der Einfuhr zustimmt.
 
-<sup>2</sup> Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei[^60] des Minamata-Übereinkommens ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass er Massnahmen zum Schutz der menschlichen Gesundheit und der Umwelt im Umgang mit Quecksilber festgelegt hat.
+<sup>2</sup> Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei[^61] des Minamata-Übereinkommens ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass er Massnahmen zum Schutz der menschlichen Gesundheit und der Umwelt im Umgang mit Quecksilber festgelegt hat.
 
 #### 2.2.3 Gesuch
 
@@ -1339,7 +1360,7 @@ Verboten ist die Verwendung von:
 
 <sup>1</sup> Das BAFU kann im Einvernehmen mit dem BAG auf Gesuch hin befristete Ausnahmen vom Verbot nach Ziffer 3.1 Buchstabe c bewilligen, falls das Quecksilber (CAS-Nr. 7439-97-6), die Quecksilberverbindung oder die quecksilberhaltige Zubereitung nicht bei der Chlor-Alkali-Elektrolyse oder bei der Herstellung von Acetaldehyd, Vinylchlorid, Natrium- oder Kalium-Methylat oder -Ethylat verwendet werden soll.
 
-<sup>2</sup> Als erteilte Bewilligung im Sinne von Absatz 1 gilt eine Bewilligung, die gestützt auf Ziffer 2.2 Absatz 1 dieses Anhangs in der Fassung vom 1. Juli 2015[^61] erteilt wurde.
+<sup>2</sup> Als erteilte Bewilligung im Sinne von Absatz 1 gilt eine Bewilligung, die gestützt auf Ziffer 2.2 Absatz 1 dieses Anhangs in der Fassung vom 1. Juli 2015[^62] erteilt wurde.
 
 #### 3.2.2 Bewilligungsvoraussetzungen
 
@@ -1378,7 +1399,7 @@ Ein Gesuch muss mindestens enthalten:
 | Unterhalt von Rollnahtschweissmaschinen, die mit quecksilberhaltigen Rollenköpfen arbeiten | 31. Dezember 2020 |
 | Herstellung von Dentalamalgamkapseln | 31. Dezember 2027 |
 
-<sup>2</sup> Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei[^62] des Minamata-Übereinkommens ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass er Massnahmen zum Schutz der menschlichen Gesundheit und der Umwelt im Umgang mit Quecksilber festgelegt hat.
+<sup>2</sup> Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei[^63] des Minamata-Übereinkommens ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass er Massnahmen zum Schutz der menschlichen Gesundheit und der Umwelt im Umgang mit Quecksilber festgelegt hat.
 
 <sup>3</sup> Ein Gesuch muss mindestens enthalten:
 
@@ -1409,7 +1430,7 @@ Anhang 1.8
 
 - a. Textilwaschmittel nach Anhang 2.1;
 - b. Reinigungsmittel nach Anhang 2.2;
-- c. kosmetische Mittel nach Artikel 53 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^63];
+- c. kosmetische Mittel nach Artikel 53 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^64];
 - d. Textilverarbeitungsmittel;
 - e. Lederverarbeitungsmittel;
 - f. Metallverarbeitungsmittel;
@@ -1466,10 +1487,10 @@ Textilien, die Stoffe nach Ziffer 1.1 enthalten und die nach ihrer Bestimmung di
 
 <sup>1</sup> Als Luftfahrzeug im Sinne von Ziffer 4 Buchstabe a Nummern 1 und 3 gilt:
 
-- a. ein ziviles Luftfahrzeug, das entsprechend einer nach der Verordnung (EU) 2018/1139[^64] ausgestellten Musterzulassung oder einer nach den nationalen Vorschriften eines Vertragsstaats des Übereinkommens vom 7. Dezember 1944[^65] über die internationale Zivilluftfahrt der Internationalen Zivilluftfahrtorganisation (ICAO) erteilten Konstruktionsgenehmigung produziert worden ist, oder für das ein Lufttüchtigkeitszeugnis von einem ICAO-Vertragsstaat nach Anhang 8 des Übereinkommens ausgestellt worden ist[^66];
+- a. ein ziviles Luftfahrzeug, das entsprechend einer nach der Verordnung (EU) 2018/1139[^65] ausgestellten Musterzulassung oder einer nach den nationalen Vorschriften eines Vertragsstaats des Übereinkommens vom 7. Dezember 1944[^66] über die internationale Zivilluftfahrt der Internationalen Zivilluftfahrtorganisation (ICAO) erteilten Konstruktionsgenehmigung produziert worden ist, oder für das ein Lufttüchtigkeitszeugnis von einem ICAO-Vertragsstaat nach Anhang 8 des Übereinkommens ausgestellt worden ist[^67];
 - b. ein Militärluftfahrzeug.
 
-<sup>2</sup> Als Kraftfahrzeug im Sinne von Ziffer 4 Buchstabe a Nummern 2 und 4 gilt ein Fahrzeug, das unter die Klasse M, N oder O gemäss Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^67] fällt.
+<sup>2</sup> Als Kraftfahrzeug im Sinne von Ziffer 4 Buchstabe a Nummern 2 und 4 gilt ein Fahrzeug, das unter die Klasse M, N oder O gemäss Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^68] fällt.
 
 ### 2.2 Verbote
 
@@ -1479,13 +1500,13 @@ Textilien, die Stoffe nach Ziffer 1.1 enthalten und die nach ihrer Bestimmung di
 
 <sup>3</sup> Für Elektro- und Elektronikgeräte, die DecaBDE enthalten, gilt Anhang 2.18.
 
-## 3[^68] Anorganische Ammoniumsalze
+## 3[^69] Anorganische Ammoniumsalze
 
 ### 3.1 Verbot
 
 <sup>1</sup> Zellstoffisoliermaterialien in loser Form und Zellstoffisoliermaterialien enthaltende Gegenstände dürfen nicht in Verkehr gebracht und verwendet werden, wenn sie anorganische Ammoniumsalze enthalten, es sei denn, die Emission von Ammoniak aus den Isoliermaterialien führt in einer Testkammer unter den in Absatz 2 beschriebenen Testbedingungen zu einem Volumengehalt von weniger als 3 ppm (2,12 mg/m<sup>3</sup>).
 
-<sup>2</sup> Die Einhaltung des Emissionsgrenzwertes nach Absatz 1 ist gemäss der Norm SN EN 16516:2017[^69] mit folgenden Massgaben nachzuweisen:
+<sup>2</sup> Die Einhaltung des Emissionsgrenzwertes nach Absatz 1 ist gemäss der Norm SN EN 16516:2017[^70] mit folgenden Massgaben nachzuweisen:
 
 - a. die Dauer des Tests beträgt mindestens 14 Tage;
 - b. die Ammoniakgasemission wird während des gesamten Tests mindestens einmal täglich gemessen;
@@ -1538,7 +1559,7 @@ Anhang 1.10
 
 ## 1 Verbot
 
-<sup>1</sup> Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe nach Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACH-Verordnung)[^70] sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/2008[^71] übersteigt.
+<sup>1</sup> Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe nach Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACH-Verordnung)[^71] sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/2008[^72] übersteigt.
 
 <sup>2</sup> Das Bundesamt für Gesundheit (BAG) passt im Einvernehmen mit dem Bundesamt für Umwelt (BAFU) sowie dem SECO Absatz 1 an Änderungen von Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 an.
 
@@ -1552,7 +1573,7 @@ Anhang 1.10
 - b. Künstlerfarben, vorbehältlich Anhang 1.17;
 - c. Motorkraftstoffe;
 - d. Mineralölerzeugnisse als Brennstoffe in beweglichen oder ortsfesten Feuerungsanlagen sowie Brennstoffe in geschlossenen Systemen;
-- e. in Anhang XVII Anlage 11 Spalte 1 der Verordnung (EG) Nr. 1907/2006[^72] aufgeführte Stoffe mit den dort in Spalte 2 aufgeführten Anwendungen und etwaigen Befristungen.
+- e. in Anhang XVII Anlage 11 Spalte 1 der Verordnung (EG) Nr. 1907/2006[^73] aufgeführte Stoffe mit den dort in Spalte 2 aufgeführten Anwendungen und etwaigen Befristungen.
 
 <sup>1bis</sup> Das Verbot nach Ziffer 1 Absatz 3 gilt nicht für Thermopapier, das für Spezialanwendungen eingesetzt wird, die zusätzliche technische Spezifikationen erfordern. Dazu gehören insbesondere die folgenden Anwendungen:
 
@@ -1562,7 +1583,7 @@ Anhang 1.10
 
 <sup>2</sup> Das BAG passt im Einvernehmen mit dem BAFU sowie dem SECO Absatz 1 Buchstabe e an Änderungen von Anhang XVII Anlage 11 der Verordnung (EG) Nr. 1907/2006 an.
 
-<sup>3</sup> Für krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe in kosmetischen Mitteln gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^73].
+<sup>3</sup> Für krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe in kosmetischen Mitteln gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^74].
 
 ## 3 Besondere Kennzeichnung
 
@@ -1572,7 +1593,7 @@ Anhang 1.10
 
 ## 4 Übergangsbestimmung zur Änderung vom 1. Februar 2021
 
-Die folgenden Stoffe, die durch die Verordnung (EU) 2020/2096[^74] neu in Anhang XVII Anlagen 1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen noch bis zum folgenden Zeitpunkt an die breite Öffentlichkeit abgegeben werden:
+Die folgenden Stoffe, die durch die Verordnung (EU) 2020/2096[^75] neu in Anhang XVII Anlagen 1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen noch bis zum folgenden Zeitpunkt an die breite Öffentlichkeit abgegeben werden:
 
 - a. bis zum 4. Juli 2021: die Stoffe Pyrocatechol (CAS 120-80-9), Acetaldehyd (CAS 75-07-0), Spirodiclofen (CAS 148477-71-8), 2-Benzyl-2-dimethylamino-4′- morpholinobutyrophenon (CAS 119313-12-1), Propiconazol (CAS 60207-90-1) und 1-Vinylimidazol (CAS 1072-63-5);
 - b. bis zum 30. September 2021: alle Stoffe, die nicht unter Buchstabe a fallen.
@@ -1585,7 +1606,7 @@ Anhang 1.11
 
 ## 1 Begriff
 
-Als gefährliche flüssige Stoffe und Zubereitungen gelten flüssige Zubereitungen mit einer der Eigenschaften nach Artikel 2 Absatz 2 der Richtlinie 1999/45/EG[^75] oder flüssige Stoffe und Zubereitungen, welche die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008[^76] aufgeführten Gefahrenklassen oder ‑kategorien erfüllen:
+Als gefährliche flüssige Stoffe und Zubereitungen gelten flüssige Zubereitungen mit einer der Eigenschaften nach Artikel 2 Absatz 2 der Richtlinie 1999/45/EG[^76] oder flüssige Stoffe und Zubereitungen, welche die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008[^77] aufgeführten Gefahrenklassen oder ‑kategorien erfüllen:
 
 - a. Gefahrenklassen 2.1–2.4, 2.6, 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A–F;
 - b. Gefahrenklassen 3.1 – 3.6, 3.7 infolge Beeinträchtigung der Sexualfunktion und Fruchtbarkeit sowie der Entwicklung, 3.8 ausgenommen narkotisierende Wirkungen, 3.9 und 3.10;
@@ -1602,7 +1623,7 @@ Als gefährliche flüssige Stoffe und Zubereitungen gelten flüssige Zubereitung
 
 <sup>2</sup> Weder Farbstoffe, ausser aus steuerlichen Gründen, noch Duftstoffe enthalten dürfen gefährliche flüssige Stoffe und Zubereitungen:
 
-- a. deren Aspiration als gefährlich eingestuft ist und die mit R65 gemäss Anlage III der Richtlinie 67/548/EWG[^77] oder H304 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008[^78] gekennzeichnet sind; und
+- a. deren Aspiration als gefährlich eingestuft ist und die mit R65 gemäss Anlage III der Richtlinie 67/548/EWG[^78] oder H304 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008[^79] gekennzeichnet sind; und
 - b. die als Brennstoff in Zierlampen verwendet werden können (Lampenöl) und die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
 
 ## 3 Besondere Kennzeichnung
@@ -1617,7 +1638,7 @@ Als gefährliche flüssige Stoffe und Zubereitungen gelten flüssige Zubereitung
 
 <sup>1</sup> Mit R65 oder H304 gekennzeichnete und für die Abgabe an die breite Öffentlichkeit bestimmte Lampenöle und flüssige Grillanzünder müssen in schwarzen, undurchsichtigen Behältern mit höchstens 1 Liter Füllmenge abgepackt sein.
 
-<sup>2</sup> Für die Abgabe an die breite Öffentlichkeit bestimmte dekorative Öllampen dürfen nur in Verkehr gebracht werden, wenn sie die Norm SN EN 14059:2002[^79] erfüllen.
+<sup>2</sup> Für die Abgabe an die breite Öffentlichkeit bestimmte dekorative Öllampen dürfen nur in Verkehr gebracht werden, wenn sie die Norm SN EN 14059:2002[^80] erfüllen.
 
 Anhang 1.12
 
@@ -1640,9 +1661,9 @@ Anhang 1.12
 - a. in geschlossenen Systemen bei industriellen Verfahren;
 - b. zu Analyse- und Forschungszwecken.
 
-<sup>2</sup> Für Benzine bleiben die Bestimmungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^80] vorbehalten.
+<sup>2</sup> Für Benzine bleiben die Bestimmungen der Luftreinhalte-Verordnung vom 16. Dezember 1985[^81] vorbehalten.
 
-## 2[^81] Toluol
+## 2[^82] Toluol
 
 Verboten sind das Inverkehrbringen und die Verwendung von Toluol (CAS‑Nr. 108‑88‑3) und Zubereitungen mit einem Massengehalt von 0,1 Prozent oder mehr Toluol in Klebstoffen und Sprühfarben, die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
 
@@ -1676,7 +1697,7 @@ Als blauer Farbstoff gilt der Azofarbstoff mit den Bestandteilen:
 
 <sup>1</sup> Die Verbote nach Ziffer 2 Absätze 1 und 2 gelten nicht für das Inverkehrbringen und die Verwendung zu Analyse- und Forschungszwecken.
 
-<sup>2</sup> Für Azofarbstoffe, die in Textilien und Lederwaren verwendet werden und Stoffe nach Ziffer 2 Absatz 1 oder weitere aromatische Amine freisetzen können, gilt Artikel 64 Absatz 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^82].
+<sup>2</sup> Für Azofarbstoffe, die in Textilien und Lederwaren verwendet werden und Stoffe nach Ziffer 2 Absatz 1 oder weitere aromatische Amine freisetzen können, gilt Artikel 64 Absatz 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^83].
 
 ## 4 Übergangsbestimmung
 
@@ -1706,7 +1727,7 @@ Verboten ist das Inverkehrbringen von:
   - 1. Zwei-Komponenten-Raumtemperaturvulkanisierungs-Abform-Sets (RTV-2-Abform-Sets),
   - 2. Wand- und Bodenverkleidungen.
 
-### 1.3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^83]
+### 1.3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^84]
 
 Für Dioctylzinnverbindungen enthaltende textile Materialien, Ledererzeugnisse und andere Gegenstände für den Humankontakt sowie für Dibutylzinnverbindungen enthaltende Bedarfsgegenstände, die dazu bestimmt sind, im Zusammenhang mit der Herstellung, Verwendung oder Verpackung von Lebensmitteln mit diesen in Berührung zu kommen, gilt die Lebensmittel- und Gebrauchsgegenständeverordnung.
 
@@ -1717,7 +1738,7 @@ Für Dioctylzinnverbindungen enthaltende textile Materialien, Ledererzeugnisse u
 <sup>1</sup> Als Schutzmittel gelten:
 
 - a. Biozidprodukte zum Schutz von Brauchwasser gegen Befall durch Schadorganismen im industriellen, gewerblichen und kommunalen Bereich;
-- b. Biozidprodukte der Produktart 6 (Topf-Konservierungsmittel) nach Anhang 10 der VBP[^84];
+- b. Biozidprodukte der Produktart 6 (Topf-Konservierungsmittel) nach Anhang 10 der VBP[^85];
 - c. Biozidprodukte der Produktart 7 (Beschichtungsschutzmittel) nach Anhang 10 VBP.
 
 <sup>2</sup> Antifoulings sind Biozidprodukte der Produktart 21 nach Anhang 10 VBP.
@@ -1780,14 +1801,14 @@ Anhang 1.15
 
 <sup>1</sup> Folgende Zubereitungen gelten als teerhaltig, wenn sie wegen ihres Gehalts an Teerbestandteilen folgende Grenzwerte für polycyclische aromatische Kohlenwasserstoffe (PAK) überschreiten:
 
-| Zubereitungen | Grenzwert<sup>[^85]</sup> |
+| Zubereitungen | Grenzwert<sup>[^86]</sup> |
 |---|---|
 | Bindemittel zur Herstellung von Belägen wie Fundations-, <br>Trag-, Binder- und Deckschichten | 100 mg/kg |
 | Zubereitungen für Oberflächenbehandlungen von Belägen | 100 mg/kg |
 | Fugendichtmassen für Belagsfugen | 100 mg/kg |
 | Anstrichfarben und Lacke | 100 mg/kg |
 
-<sup>2</sup> Als teerhaltige Tontauben gelten Gegenstände, die beim Schiessen als Zielobjekt in der Luft dienen und mehr als 30 mg PAK je Kilogramm[^86] enthalten.
+<sup>2</sup> Als teerhaltige Tontauben gelten Gegenstände, die beim Schiessen als Zielobjekt in der Luft dienen und mehr als 30 mg PAK je Kilogramm[^87] enthalten.
 
 ## 2 Verbote
 
@@ -1801,7 +1822,7 @@ Verboten ist:
 
 ## 3 Ausnahmen
 
-<sup>1</sup> Die Verbote nach Ziffer 2 gelten nicht, soweit die Europäische Kommission gestützt auf Artikel 60 Absatz 1 der Verordnung (EG) Nr. 1907/2006[^87] Zulassungen erteilt hat.
+<sup>1</sup> Die Verbote nach Ziffer 2 gelten nicht, soweit die Europäische Kommission gestützt auf Artikel 60 Absatz 1 der Verordnung (EG) Nr. 1907/2006[^88] Zulassungen erteilt hat.
 
 <sup>2</sup> Das BAFU kann im Einvernehmen mit dem BAG und dem SECO auf begründetes Gesuch weitere Ausnahmen, die befristet werden können, von den Verboten nach Ziffer 2 Buchstaben a–c und e zulassen, wenn:
 
@@ -1852,7 +1873,7 @@ Als Perfluoroctansulfonsäure und ihre Derivate (PFOS) gelten Stoffe mit der Sum
 
 <sup>2</sup> Inhaberinnen von Feuerlöschschäumen, die vor dem 1. August 2011 in Verkehr gebracht worden sind (Ziffer 5), müssen dem BAFU jährlich bis zum 30. April melden, über wie viel PFOS-haltigen Feuerlöschschaum, in kg, sie am 31. Dezember des Vorjahres verfügt haben. Bei der ersten Meldung sind zusätzlich der Name des Feuerlöschschaums, der Name der Herstellerin und vorhandene Angaben zum Massengehalt an PFOS des Feuerlöschschaums zu melden.
 
-## 2[^88] Perfluoroctansäure und Vorläuferverbindungen
+## 2[^89] Perfluoroctansäure und Vorläuferverbindungen
 
 ### 2.1 Begriffe
 
@@ -1904,7 +1925,7 @@ Für die Herstellung, das Inverkehrbringen und die Verwendung von PFOS sowie von
 
 <sup>3</sup> Die Verbote nach Ziffer 2.3 Absätze 1 und 2 gelten zudem nicht für Analyse- und Forschungszwecke.
 
-## 3[^89] Fluoralkylsilanole und ihre Derivate
+## 3[^90] Fluoralkylsilanole und ihre Derivate
 
 ### 3.1 Begriffe
 
@@ -1924,7 +1945,7 @@ Für die Herstellung, das Inverkehrbringen und die Verwendung von PFOS sowie von
 
 <sup>2</sup> Die Aufschriften müssen in mindestens zwei Amtssprachen abgefasst, gut lesbar und dauerhaft sein.
 
-## 4[^90] Übergangsbestimmungen
+## 4[^91] Übergangsbestimmungen
 
 <sup>1</sup> Die Verbote nach Ziffer 2.3 Absätze 1 und 2 gelten nicht:
 
@@ -1956,7 +1977,7 @@ Anhang 1.17
 
 (Art. 3)
 
-# Stoffe nach Anhang XIV der Verordnung (EG) Nr. 1907/2006<sup>[^91]</sup>
+# Stoffe nach Anhang XIV der Verordnung (EG) Nr. 1907/2006<sup>[^92]</sup>
 
 ## 1 Verbote
 
@@ -1966,7 +1987,7 @@ Das Inverkehrbringen zur Verwendung der in Ziffer 5 aufgelisteten Stoffe und von
 
 <sup>1</sup> Die Verbote nach Ziffer 1 gelten nicht für die Verwendung:
 
-- a. als Zwischenprodukt nach Artikel 2 Absatz 2 Buchstabe j Chemikalienverordnung vom 5. Juni 2015[^92] (ChemV);
+- a. als Zwischenprodukt nach Artikel 2 Absatz 2 Buchstabe j Chemikalienverordnung vom 5. Juni 2015[^93] (ChemV);
 - b. in Arzneimitteln;
 - c. in Lebens- und Futtermitteln;
 - d. in Pflanzenschutzmitteln;
@@ -1976,8 +1997,8 @@ Das Inverkehrbringen zur Verwendung der in Ziffer 5 aufgelisteten Stoffe und von
 - h. in kosmetischen Mitteln, sofern der Stoff ausschliesslich aufgrund der inhärenten Eigenschaften «krebserzeugend», «erbgutverändernd», «fortpflanzungsgefährdend» oder «andere schwerwiegende Wirkungen auf die menschliche Gesundheit» in die Liste nach Ziffer 5 aufgenommen worden ist;
 - i. in Materialien und Gegenständen, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, sofern der Stoff ausschliesslich aufgrund der inhärenten Eigenschaften «krebserzeugend», «erbgutverändernd», «fortpflanzungsgefährdend» oder «andere schwerwiegende Wirkungen auf die menschliche Gesundheit» in die Liste nach Ziffer 5 aufgenommen worden ist;
 - j. im Rahmen der wissenschaftlichen Forschung und Entwicklung;
-- k. von Stoffen in Zubereitungen, deren Konzentration unter 0,1 Massenprozent liegt und die aufgrund von Artikel 57 Buchstaben d, e oder f der Verordnung (EG) Nr. 1907/2006[^93] in die Liste nach Ziffer 5 aufgenommen worden sind;
-- l. von Stoffen in Zubereitungen, deren Konzentration unterhalb der Grenzwerte nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/2008[^94] liegt, nach denen die Zubereitung als gefährlich eingestuft wird, und die nicht aufgrund von Artikel 57 Buchstaben d, e oder f der Verordnung (EG) Nr. 1907/2006 in die Liste nach Ziffer 5 aufgenommen worden sind.
+- k. von Stoffen in Zubereitungen, deren Konzentration unter 0,1 Massenprozent liegt und die aufgrund von Artikel 57 Buchstaben d, e oder f der Verordnung (EG) Nr. 1907/2006[^94] in die Liste nach Ziffer 5 aufgenommen worden sind;
+- l. von Stoffen in Zubereitungen, deren Konzentration unterhalb der Grenzwerte nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/2008[^95] liegt, nach denen die Zubereitung als gefährlich eingestuft wird, und die nicht aufgrund von Artikel 57 Buchstaben d, e oder f der Verordnung (EG) Nr. 1907/2006 in die Liste nach Ziffer 5 aufgenommen worden sind.
 
 <sup>2</sup> Ein Verbot nach Ziffer 1 gilt zudem nicht:
 
@@ -2027,7 +2048,7 @@ Das Inverkehrbringen zur Verwendung der in Ziffer 5 aufgelisteten Stoffe und von
 
 <sup>2</sup> Die Anmeldestelle führt ein Verzeichnis über die Meldungen nach den Absätzen 1 und 1<sup>bis</sup>.
 
-## 4 ...
+## 4 …
 
 ## 5 Liste der Stoffe nach Ziffer 1 und Übergangsbestimmungen
 
@@ -2037,8 +2058,8 @@ Das Inverkehrbringen zur Verwendung der in Ziffer 5 aufgelisteten Stoffe und von
 |---|---|---|---|---|---|
 | 1. | 5-tert-Butyl-2,4,6-trinitro-m-xylol <br>(Moschus-Xylol) <br>EG-Nr.: 201-329-4<br>CAS-Nr.: 81-15-2 | vPvB | 21. August<br>2014 | – | – |
 | 2. | 4,4’-Diaminodiphenylmethan<br>(MDA)<br>EG-Nr.: 202-974-4<br>CAS-Nr.: 101-77-9 | Krebserzeugend<br>(Kategorie 1B) | 21. August<br>2014 | – | – |
-| 3. | ... | ... | ... | – | – |
-| 4. | Bis(2-ethylhexyl)-phthalat (DEHP) EG-Nr.: 204-211-0 CAS-Nr.: 117-81-7 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | Verwendungen in der Primärverpackung von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004[^95], die Richtlinie 2001/82/EG[^96] und/ oder die Richtlinie 2001/83/EG[^97] fallen |  |
+| 3. | … | … | … | – | – |
+| 4. | Bis(2-ethylhexyl)-phthalat (DEHP) EG-Nr.: 204-211-0 CAS-Nr.: 117-81-7 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | Verwendungen in der Primärverpackung von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004[^96], die Richtlinie 2001/82/EG[^97] und/ oder die Richtlinie 2001/83/EG[^98] fallen |  |
 | 5. | Benzylbutylphthalat (BBP) <br>EG-Nr.: 201-622-7<br>CAS Nr.: 85-68-7 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | Verwendungen in der Primärverpackung von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004, die Richtlinie 2001/82/EG und/oder die Richtlinie 2001/83/EG fallen |  |
 | 6. | Dibutylphthalat <br>(DBP) <br>EG-Nr.: 201-557-4<br>CAS Nr.: 84-74-2 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | Verwendungen in der Primärverpackung von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004, die Richtlinie 2001/82/ EG und/oder die Richtlinie 2001/83/EG fallen |  |
 | 7. | Diisobutylphthalat <br>(DIBP) <br>EG-Nr.: 201-553-2<br>CAS Nr.: 84-69-5 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | – | – |
@@ -2100,7 +2121,7 @@ Das Inverkehrbringen zur Verwendung der in Ziffer 5 aufgelisteten Stoffe und von
 - a. Herstellung eines Ersatzteils für die Reparatur eines Gegenstands, wenn der betreffende Stoff bei der Herstellung dieses Gegenstands verwendet wird oder wurde und er ohne dieses Ersatzteil nicht ordnungsgemäss funktioniert;
 - b. Reparatur eines Gegenstands, wenn der betreffende Stoff bei der Herstellung dieses Gegenstands verwendet wird oder wurde und er nur unter Verwendung des betreffenden Stoffs repariert werden kann.
 
-<sup>2</sup> Das BAFU passt im Einvernehmen mit dem BAG und dem SECO die Bestimmungen nach Absatz 1 an. Es berücksichtigt dabei die Änderungen des Anhangs XIV der Verordnung (EG) Nr. 1907/2006[^98] und die Einträge in Anhang 3 ChemV.
+<sup>2</sup> Das BAFU passt im Einvernehmen mit dem BAG und dem SECO die Bestimmungen nach Absatz 1 an. Es berücksichtigt dabei die Änderungen des Anhangs XIV der Verordnung (EG) Nr. 1907/2006[^99] und die Einträge in Anhang 3 ChemV.
 
 Anhang 1.18
 
@@ -2129,10 +2150,10 @@ Anhang 1.18
 
 <sup>5</sup> Als Luftfahrzeug im Sinne von Ziffer 5 Buchstabe a Nummern 1 und 3 gilt:
 
-- a. ein ziviles Luftfahrzeug, das entsprechend einer nach der Verordnung (EU) Nr. 2018/1139[^99] ausgestellten Musterzulassung oder einer nach den nationalen Vorschriften eines Vertragsstaats des Übereinkommens vom 7. Dezember 1944[^100] über die internationale Zivilluftfahrt der Internationalen Zivilluftfahrtorganisation (ICAO) erteilten Konstruktionsgenehmigung produziert worden ist, oder für das ein Lufttüchtigkeitszeugnis von einem ICAO-Vertragsstaat nach Anhang 8 des Übereinkommens ausgestellt worden ist[^101];
+- a. ein ziviles Luftfahrzeug, das entsprechend einer nach der Verordnung (EU) Nr. 2018/1139[^100] ausgestellten Musterzulassung oder einer nach den nationalen Vorschriften eines Vertragsstaats des Übereinkommens vom 7. Dezember 1944[^101] über die internationale Zivilluftfahrt der Internationalen Zivilluftfahrtorganisation (ICAO) erteilten Konstruktionsgenehmigung produziert worden ist, oder für das ein Lufttüchtigkeitszeugnis von einem ICAO-Vertragsstaat nach Anhang 8 des Übereinkommens ausgestellt worden ist[^102];
 - b. ein Militärluftfahrzeug.
 
-<sup>6</sup> Als Kraftfahrzeug im Sinne von Ziffer 5 Buchstabe a Nummern 2 und 4 gilt ein Fahrzeug, das unter die Klasse M, N oder O gemäss Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^102] fällt.
+<sup>6</sup> Als Kraftfahrzeug im Sinne von Ziffer 5 Buchstabe a Nummern 2 und 4 gilt ein Fahrzeug, das unter die Klasse M, N oder O gemäss Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^103] fällt.
 
 ## 2 Verbote
 
@@ -2140,7 +2161,7 @@ Anhang 1.18
 
 <sup>2</sup> Für das Inverkehrbringen von Elektro- und Elektronikgeräten, die Phthalate enthalten, gilt Anhang 2.18.
 
-## 3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^103] (LGV)
+## 3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^104] (LGV)
 
 Für das Inverkehrbringen von Phthalat enthaltenden Bedarfsgegenständen, Spielzeugen und Gebrauchsgegenständen für Säuglinge und Kleinkinder gilt die LGV.
 
@@ -2149,8 +2170,8 @@ Für das Inverkehrbringen von Phthalat enthaltenden Bedarfsgegenständen, Spielz
 <sup>1</sup> Vom Verbot nach Ziffer 2 Absatz 1 ausgenommen sind:
 
 - a. Messgeräte für Laborzwecke sowie Teile von solchen Messgeräten;
-- b. Primärverpackungen von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004[^104], die Richtlinie 2001/82/EG[^105] und/oder die Richtlinie 2001/83/EG[^106] fallen;
-- c. Medizinprodukte, die unter die Medizinprodukteverordnung vom 17. Oktober 2011[^107] fallen sowie Komponenten für solche Produkte;
+- b. Primärverpackungen von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004[^105], die Richtlinie 2001/82/EG[^106] und/oder die Richtlinie 2001/83/EG[^107] fallen;
+- c. Medizinprodukte, die unter die Medizinprodukteverordnung vom 17. Oktober 2011[^108] fallen sowie Komponenten für solche Produkte;
 - d. Gegenstände, die ausschliesslich für die industrielle oder landwirtschaftliche Verwendung oder für die Verwendung im Freien bestimmt sind, sofern kein Phthalat enthaltendes Material mit der menschlichen Schleimhaut oder für längere Zeit mit der menschlichen Haut in Berührung kommt.
 
 ## 5 Übergangsbestimmungen
@@ -2201,9 +2222,9 @@ Anhang 2.1
 - e. anionische oder nichtionische Tenside, deren biologische Primärabbaubarkeit weniger als 80 Prozent beträgt;
 - f. kationische oder amphotere Tenside, deren biologische Primärabbaubarkeit weniger als 80 Prozent beträgt;
 - g. Tenside, deren biologische Endabbaubarkeit weniger als 60 Prozent (Mineralisierung) oder 70 Prozent (Abnahme von gelöstem organischem Kohlenstoff) beträgt;
-- h. Tenside, die im Verzeichnis von Anhang VI der Verordnung (EG) Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März 2004[^108] über Detergenzien aufgeführt sind:
+- h. Tenside, die im Verzeichnis von Anhang VI der Verordnung (EG) Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März 2004[^109] über Detergenzien aufgeführt sind:
 
-| Name (IUPAC<sup>[^109]</sup> <br>Nomenklatur) | EINECS- oder <br>ELINCS-Nummer | CAS-Nummer | Beschränkungen |
+| Name (IUPAC<sup>[^110]</sup> <br>Nomenklatur) | EINECS- oder <br>ELINCS-Nummer | CAS-Nummer | Beschränkungen |
 |---|---|---|---|
 
 <sup>2</sup> Das BAFU passt die Bestimmungen nach Absatz 1 Buchstabe h den Änderungen der Verordnung (EG) Nr. 648/2004 an.
@@ -2244,11 +2265,11 @@ Anhang 2.1
 - d. optische Aufheller;
 - e. Duftstoffe.
 
-<sup>3bis</sup> Soweit eine INCI-Bezeichnung[^110] existiert, sind Konservierungsmittel entsprechend dieser anzugeben.
+<sup>3bis</sup> Soweit eine INCI-Bezeichnung[^111] existiert, sind Konservierungsmittel entsprechend dieser anzugeben.
 
-<sup>4</sup> Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III der Verordnung (EG) Nr. 1223/2009[^111] in Spalte a mit den Referenznummern 45, 67, oder 69 bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozent beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur anzugeben.
+<sup>4</sup> Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III der Verordnung (EG) Nr. 1223/2009[^112] in Spalte a mit den Referenznummern 45, 67, oder 69 bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozent beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur anzugeben.
 
-<sup>4bis</sup> Bei Textilwaschmitteln müssen der Name des Produktes sowie der Name, die Adresse und die Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr des Textilwaschmittels aus einem EWR-Mitgliedstaat können Name, Adresse und Telefonnummer des für das erstmalige Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Textilwaschmitteln im Sinne von Artikel 3 der Chemikalienverordnung vom 5. Juni 2015[^112] (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
+<sup>4bis</sup> Bei Textilwaschmitteln müssen der Name des Produktes sowie der Name, die Adresse und die Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr des Textilwaschmittels aus einem EWR-Mitgliedstaat können Name, Adresse und Telefonnummer des für das erstmalige Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Textilwaschmitteln im Sinne von Artikel 3 der Chemikalienverordnung vom 5. Juni 2015[^113] (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
 
 <sup>5</sup> Bei Textilwaschmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben werden.
 
@@ -2280,13 +2301,13 @@ Anhang 2.1
   - – 1 % oder darüber, jedoch weniger als 10 %
   - – 0,1 % oder darüber jedoch weniger als 1 %
   - – unter 0,1 %;
-- d. für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die CAS-Nummer und, falls verfügbar, die INCI[^113]-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
+- d. für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die CAS-Nummer und, falls verfügbar, die INCI[^114]-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
 
 ## 6 Ausnahmen
 
 <sup>1</sup> Die Anforderungen nach den Ziffern 2–5 gelten nicht für die Einfuhr von Textilwaschmitteln, wenn sie im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt werden.
 
-<sup>2</sup> Ziffer 2 Absatz 1 Buchstaben e–h gelten nicht für Tenside, die Wirkstoffe von Desinfektionsmitteln sind, welche nach der VBP[^114] zugelassen sind. Für solche Desinfektionsmittel gelten zudem die Ziffern 4 und 5 nicht.
+<sup>2</sup> Ziffer 2 Absatz 1 Buchstaben e–h gelten nicht für Tenside, die Wirkstoffe von Desinfektionsmitteln sind, welche nach der VBP[^115] zugelassen sind. Für solche Desinfektionsmittel gelten zudem die Ziffern 4 und 5 nicht.
 
 <sup>3</sup> Das Verbot von Ziffer 2 Absatz 1 Buchstabe g gilt nicht für folgende Tenside, die im Verzeichnis von Anhang V der Verordnung (EG) Nr. 648/2004 aufgeführt sind:
 
@@ -2350,9 +2371,9 @@ Anhang 2.2
 - c. anionische oder nichtionische Tenside, deren biologische Primärabbaubarkeit weniger als 80 Prozent beträgt;
 - d. kationische oder amphotere Tenside, deren biologische Primärabbaubarkeit weniger als 80 Prozent beträgt;
 - e. Tenside, deren biologische Endabbaubarkeit weniger als 60 Prozent (Mineralisierung) oder 70 Prozent (Abnahme von gelöstem organischem Kohlenstoff) beträgt;
-- f. Tenside, die im Verzeichnis von Anhang VI der Verordnung (EG) Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März 2004[^115] über Detergenzien aufgeführt sind:
+- f. Tenside, die im Verzeichnis von Anhang VI der Verordnung (EG) Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März 2004[^116] über Detergenzien aufgeführt sind:
 
-| Name (IUPAC<sup>[^116]</sup> <br>Nomenklatur) | EINECS- oder <br>ELINCS-Nummer | CAS-Nummer | Beschränkungen |
+| Name (IUPAC<sup>[^117]</sup> <br>Nomenklatur) | EINECS- oder <br>ELINCS-Nummer | CAS-Nummer | Beschränkungen |
 |---|---|---|---|
 
 <sup>1bis</sup> Geschirrspülmittel für Maschinen, die im Haushalt verwendet werden, dürfen nicht in Verkehr gebracht werden, wenn ihr Gesamtphosphorgehalt 0.3 Gramm oder mehr in der Standarddosierung gemäss Ziffer 4 Absatz 1 beträgt.
@@ -2403,11 +2424,11 @@ Anhang 2.2
 - c. Desinfektionsmittel;
 - d. Duftstoffe.
 
-<sup>3bis</sup> Soweit eine INCI-Bezeichnung[^117] existiert, sind Konservierungsmittel entsprechend dieser anzugeben.
+<sup>3bis</sup> Soweit eine INCI-Bezeichnung[^118] existiert, sind Konservierungsmittel entsprechend dieser anzugeben.
 
-<sup>4</sup> Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III der Verordnung (EG) Nr. 1223/2009[^118] in Spalte a mit den Referenznummern 45, 67, oder 69 bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozent beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur anzugeben.
+<sup>4</sup> Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III der Verordnung (EG) Nr. 1223/2009[^119] in Spalte a mit den Referenznummern 45, 67, oder 69 bis 92 aufgeführt sind, in einer Konzentration von mehr als 0,01 Gewichtsprozent beigefügt, so sind sie nach der in dieser Verordnung verwendeten Nomenklatur anzugeben.
 
-<sup>4bis</sup> Bei Reinigungsmitteln müssen Name sowie der Name, die Adresse und die Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr des Reinigungsmittels aus einem EWR-Mitgliedstaat können Name, Adresse und Telefonnummer des für das erstmalige Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Reinigungsmitteln im Sinne von Artikel 3 der Chemikalienverordnung vom 5. Juni 2015[^119] (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
+<sup>4bis</sup> Bei Reinigungsmitteln müssen Name sowie der Name, die Adresse und die Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr des Reinigungsmittels aus einem EWR-Mitgliedstaat können Name, Adresse und Telefonnummer des für das erstmalige Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers angegeben werden. Dies gilt nicht für die Einfuhr von gefährlichen Reinigungsmitteln im Sinne von Artikel 3 der Chemikalienverordnung vom 5. Juni 2015[^120] (ChemV), die für die Abgabe an die breite Öffentlichkeit bestimmt sind.
 
 <sup>5</sup> Bei Reinigungsmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben sein.
 
@@ -2439,7 +2460,7 @@ Anhang 2.2
   - – 1 % oder darüber, jedoch weniger als 10 %
   - – 0,1 % oder darüber, jedoch weniger als 1 %
   - – unter 0,1 %;
-- d. für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die CAS-Nummer und, falls verfügbar, die INCI[^120]-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
+- d. für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die CAS-Nummer und, falls verfügbar, die INCI[^121]-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
 
 ## 6 Ausnahmen
 
@@ -2450,7 +2471,7 @@ Anhang 2.2
 - a. nach dem Stand der Technik ein Ersatz fehlt; und
 - b. nicht mehr von diesen Stoffen eingesetzt werden, als für den angestrebten Zweck nötig ist.
 
-<sup>3</sup> Ziffer 2 Absatz 1 Buchstaben c–f gelten nicht für Tenside, die Wirkstoffe von Desinfektionsmitteln sind, welche nach der VBP[^121] zugelassen sind oder die Anforderungen der Medizinprodukteverordnung vom 17. Oktober 2001[^122] erfüllen. Für solche Desinfektionsmittel gelten zudem die Ziffern 4 und 5 nicht.
+<sup>3</sup> Ziffer 2 Absatz 1 Buchstaben c–f gelten nicht für Tenside, die Wirkstoffe von Desinfektionsmitteln sind, welche nach der VBP[^122] zugelassen sind oder die Anforderungen der Medizinprodukteverordnung vom 17. Oktober 2001[^123] erfüllen. Für solche Desinfektionsmittel gelten zudem die Ziffern 4 und 5 nicht.
 
 <sup>4</sup> Das Verbot von Ziffer 2 Absatz 1 Buchstabe e gilt nicht für folgende Tenside, die im Verzeichnis von Anhang V der Verordnung (EG) Nr. 648/2004 aufgeführt sind:
 
@@ -2558,7 +2579,7 @@ Verboten sind:
 
 ### 4.2 Ausnahmen
 
-<sup>1</sup> Das Verbot nach Ziffer 4.1 Buchstabe a gilt nicht für in der Luft stabile Stoffe und Zubereitungen, die in der Luft stabile Stoffe enthalten, die in Anlagen zur Oberflächenbehandlung nach Anhang 2 Ziffer 87 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^123] verwendet werden.
+<sup>1</sup> Das Verbot nach Ziffer 4.1 Buchstabe a gilt nicht für in der Luft stabile Stoffe und Zubereitungen, die in der Luft stabile Stoffe enthalten, die in Anlagen zur Oberflächenbehandlung nach Anhang 2 Ziffer 87 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^124] verwendet werden.
 
 <sup>2</sup> Das BAFU kann auf begründetes Gesuch für weitere Verwendungen befristete Ausnahmen von den Verboten nach Ziffer 4.1 gewähren, wenn:
 
@@ -2568,7 +2589,7 @@ Verboten sind:
 
 ### 4.3 Besondere Kennzeichnung
 
-<sup>1</sup> Behälter, die Stoffe enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^124] aufgeführt sind, müssen mit folgenden Angaben gekennzeichnet sein:
+<sup>1</sup> Behälter, die Stoffe enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^125] aufgeführt sind, müssen mit folgenden Angaben gekennzeichnet sein:
 
 - a. Aufschrift: «Enthält fluorierte Treibhausgase»;
 - b. die abgekürzten chemischen Bezeichnungen der in der Luft stabilen Stoffe, die in dem Behälter enthalten sind, wobei die für den Anwendungsbereich anerkannte Industrienomenklatur zu verwenden ist;
@@ -2617,9 +2638,9 @@ Der Kanton kann von Inhaberinnen halogenierter Lösungsmittelabfälle und von Be
 
 ## 6 Übergangsbestimmungen
 
-<sup>1</sup> Für Farben, Kontaktklebstoffe und Farbabbeizer ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach den Ziffern 1.2, 2.1 und 3.2 zur ChemRRV in der Fassung vom 7. November 2012[^125] zulässig.
+<sup>1</sup> Für Farben, Kontaktklebstoffe und Farbabbeizer ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach den Ziffern 1.2, 2.1 und 3.2 zur ChemRRV in der Fassung vom 7. November 2012[^126] zulässig.
 
-<sup>2</sup> Für Behälter, die in der Luft stabile Stoffe, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^126] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, enthalten, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 4.3 zur ChemRRV in der Fassung vom 7. November 2012 zulässig.
+<sup>2</sup> Für Behälter, die in der Luft stabile Stoffe, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^127] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, enthalten, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 4.3 zur ChemRRV in der Fassung vom 7. November 2012 zulässig.
 
 Anhang 2.4
 
@@ -2631,7 +2652,7 @@ Anhang 2.4
 
 ### 1.1 Begriffe
 
-<sup>1</sup> Holzschutzmittel sind Biozidprodukte der Produktart 8 nach Anhang 10 der VBP[^127].
+<sup>1</sup> Holzschutzmittel sind Biozidprodukte der Produktart 8 nach Anhang 10 der VBP[^128].
 
 <sup>2</sup> Als Teeröle gelten insbesondere:
 
@@ -2675,7 +2696,7 @@ Anhang 2.4
 
 <sup>4</sup> Das Verbot nach Ziffer 1.2 Absatz 3 gilt nicht für die Einfuhr von Holz, wenn es im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt wird.
 
-<sup>5</sup> Die Anmeldestelle (Art. 77 der Chemikalienverordnung vom 5. Juni 2015[^128]) kann Ausnahmen vom Verbot nach Ziffer 1.2 Absatz 3 gewähren. Sie trifft ihren Entscheid im Einvernehmen mit den nach Artikel 52 VBP fachlich zuständigen Beurteilungsstellen.
+<sup>5</sup> Die Anmeldestelle (Art. 77 der Chemikalienverordnung vom 5. Juni 2015[^129]) kann Ausnahmen vom Verbot nach Ziffer 1.2 Absatz 3 gewähren. Sie trifft ihren Entscheid im Einvernehmen mit den nach Artikel 52 VBP fachlich zuständigen Beurteilungsstellen.
 
 ### 1.4 Verwendung in Grundwasserschutzzonen
 
@@ -2730,7 +2751,7 @@ Antifouling-Produkte sind Biozidprodukte der Produktart 21 nach Anhang 10 VBP.
 
 <sup>2</sup> Für Trialkyl- oder Triarylzinnverbindungen enthaltende Antifoulings gelten die Bestimmungen von Anhang 1.14.
 
-## 4<sup>bis</sup>[^129] Biozidprodukte gegen Algen und Moose
+## 4<sup>bis</sup>[^130] Biozidprodukte gegen Algen und Moose
 
 ### 4<sup>bis</sup>.1 Begriffe
 
@@ -2801,7 +2822,7 @@ Anhang 2.5
 - b. in Riedgebieten und Mooren;
 - c. in Hecken und Feldgehölzen sowie in einem Streifen von drei Metern Breite entlang von Hecken und Feldgehölzen;
 - d. im Wald sowie in einem Streifen von drei Metern Breite entlang der Bestockung.
-- e. in oberirdischen Gewässern und in einem Streifen von drei Metern Breite entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41*a* GSchV[^130] festgelegt wurde oder bei denen nach Artikel 41*a* Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie und bei den übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und bewirtschaften», KIP/PIOCH 2009,[^131] gemessen wird;
+- e. in oberirdischen Gewässern und in einem Streifen von drei Metern Breite entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41*a* GSchV[^131] festgelegt wurde oder bei denen nach Artikel 41*a* Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie und bei den übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und bewirtschaften», KIP/PIOCH 2009,[^132] gemessen wird;
 - f. in der Zone S1 von Grundwasserschutzzonen;
 - g. auf und an Gleisanlagen in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen.
 
@@ -2812,7 +2833,7 @@ Anhang 2.5
 - c. auf und an Strassen, Wegen und Plätzen;
 - d. auf Böschungen und Grünstreifen entlang von Strassen und Gleisanlagen.
 
-<sup>3</sup> Für die Verwendung von Pflanzenschutzmitteln in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen gilt die Pflanzenschutzmittelverordnung vom 12. Mai 2010[^132].
+<sup>3</sup> Für die Verwendung von Pflanzenschutzmitteln in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen gilt die Pflanzenschutzmittelverordnung vom 12. Mai 2010[^133].
 
 <sup>4</sup> Für die Verwendung von Pflanzenschutzmitteln in den Zuströmbereichen Z<sub>u</sub> und Z<sub>o</sub> legen die Kantone, unter Berücksichtigung der Ausnahmen nach Ziffer 1.2 Absätze 2, 4 und 5, über die Absätze 1 und 2 hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erforderlich ist. Insbesondere schränken sie die Verwendung eines Pflanzenschutzmittels im Zuströmbereich Z<sub>u</sub> ein, wenn dieses in einer Trinkwasserfassung festgestellt wird und die Anforderungen an genutztes oder zur Nutzung vorgesehenes Grundwasser wiederholt nicht erfüllt werden.
 
@@ -2986,7 +3007,7 @@ Einer Bewilligung des BAFU bedarf, wer folgende Stoffe und Zubereitungen, die so
 
 <sup>1</sup> Eine Ausfuhrbewilligung wird erteilt, wenn die Gesuchstellerin ein vollständiges Gesuch nach Ziffer 4.2.3 stellt.
 
-<sup>2</sup> Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei[^133] des Rotterdamer Übereinkommens vom 10. September 1998[^134] ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass dieser der Einfuhr zustimmt.
+<sup>2</sup> Soll die Ausfuhr in einen Staat erfolgen, der nicht Vertragspartei[^134] des Rotterdamer Übereinkommens vom 10. September 1998[^135] ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem BAFU eine Bescheinigung des Einfuhrstaates vorliegt, dass dieser der Einfuhr zustimmt.
 
 <sup>3</sup> Soll die Ausfuhr in einen Staat erfolgen, der Vertragspartei des Rotterdamer Übereinkommens ist, so wird eine Ausfuhrbewilligung zudem nur erteilt, wenn dem BAFU die Zustimmung des Einfuhrstaates vorliegt.
 
@@ -3000,7 +3021,7 @@ Einer Bewilligung des BAFU bedarf, wer folgende Stoffe und Zubereitungen, die so
 - d. die vorgesehene jährliche Ausfuhrmenge des Stoffes oder der Zubereitungen in Kilogramm pro Importeurin und Einfuhrland;
 - e. Hinweise auf die Gegenmassnahmen im Unglücksfall, auf Massnahmen zur schadlosen Entsorgung und auf sonstige Vorsichtsmassnahmen, namentlich zur Expositions- und zur Emissionsminderung;
 - f. Angaben zu den vorgesehenen Anwendungen;
-- g. das Sicherheitsdatenblatt oder die Sicherheitsdatenblätter nach Artikel 20 der Chemikalienverordnung vom 5. Juni 2015[^135];
+- g. das Sicherheitsdatenblatt oder die Sicherheitsdatenblätter nach Artikel 20 der Chemikalienverordnung vom 5. Juni 2015[^136];
 - h. gegebenenfalls eine Bescheinigung nach Ziffer 4.2.2 Absatz 2.
 
 #### 4.2.4 Entscheid
@@ -3011,7 +3032,7 @@ Einer Bewilligung des BAFU bedarf, wer folgende Stoffe und Zubereitungen, die so
 
 #### 4.2.5 Pflichten bei der Ausfuhr
 
-<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^136] anmeldepflichtige Person muss in der Zollanmeldung angeben:
+<sup>1</sup> Die nach Artikel 26 des Zollgesetzes vom 18. März 2005[^137] anmeldepflichtige Person muss in der Zollanmeldung angeben:
 
 - a. dass die Ausfuhr der Stoffe nach Ziffer 4.2.1 oder der Zubereitungen, die solche Stoffe enthalten, nach diesem Anhang bewilligungspflichtig ist;
 - b. die länderspezifische Nummer der Ausfuhrbewilligung.
@@ -3020,7 +3041,7 @@ Einer Bewilligung des BAFU bedarf, wer folgende Stoffe und Zubereitungen, die so
 
 <sup>3</sup> Bei der Auslagerung aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager muss die Lagerhalterin oder die Einlagererin die länderspezifische Nummer der Ausfuhrbewilligung in einer Bestandesaufzeichnung vermerken.
 
-<sup>4</sup> Für die Kennzeichnung und die Bereitstellung des Sicherheitsdatenblattes gelten die Bestimmungen von Artikel 5 Absätze 1 und 3 der PIC-Verordnung vom 10. November 2004[^137].
+<sup>4</sup> Für die Kennzeichnung und die Bereitstellung des Sicherheitsdatenblattes gelten die Bestimmungen von Artikel 5 Absätze 1 und 3 der PIC-Verordnung vom 10. November 2004[^138].
 
 Anhang 2.6
 
@@ -3030,7 +3051,7 @@ Anhang 2.6
 
 ## 1 Begriffe
 
-<sup>1</sup> In diesem Anhang gelten die Begriffe der Dünger-Verordnung vom 10. Januar 2001[^138] (DüV).
+<sup>1</sup> In diesem Anhang gelten die Begriffe der Dünger-Verordnung vom 10. Januar 2001[^139] (DüV).
 
 <sup>2</sup> Futterflächen sind Wiesen und Weiden sowie bewachsene Ackerflächen, deren Ertrag ganz oder teilweise zu Futterzwecken verwendet wird. Davon ausgenommen sind Ackerflächen, von denen nur die Körner oder die Kolben geerntet werden.
 
@@ -3163,7 +3184,7 @@ Der Schadstoffgehalt von organisch-mineralischen Düngern darf die Grenzwerte de
 - a. in Gebieten, die gestützt auf eidgenössisches oder kantonales Recht unter Naturschutz stehen, soweit die massgebenden Vorschriften oder Vereinbarungen nichts anderes bestimmen;
 - b. in Riedgebieten und Mooren, soweit für diese nicht bereits Regelungen nach Buchstabe a gelten;
 - c. in Hecken und Feldgehölzen sowie in einem Streifen von drei Metern Breite entlang von Hecken und Feldgehölzen;
-- d. in oberirdischen Gewässern und in einem Streifen von drei Metern Breite entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41*a* GSchV[^139] festgelegt wurde oder bei denen nach Artikel 41*a* Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie und bei den übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und bewirtschaften», KIP/PIOCH 2009,[^140] gemessen wird;
+- d. in oberirdischen Gewässern und in einem Streifen von drei Metern Breite entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41*a* GSchV[^140] festgelegt wurde oder bei denen nach Artikel 41*a* Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie und bei den übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und bewirtschaften», KIP/PIOCH 2009,[^141] gemessen wird;
 - e. in der Zone S1 von Grundwasserschutzzonen.
 
 <sup>2</sup> Flüssige Hof- und Recyclingdünger dürfen in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen nicht verwendet werden.
@@ -3304,9 +3325,9 @@ Anhang 2.9
 
 <sup>3</sup> Reifen im Sinne dieses Anhangs sind Reifen für Fahrzeuge folgender Klassen:
 
-- a. Klasse M, N oder O gemäss Anhang II Abschnitt A der Richtlinie 2007/46/EG[^141];
-- b. Klasse T, R oder S gemäss Anhang II Kapitel A der Richtlinie 2003/37/EG[^142];
-- c. Klassen L1e–L7e gemäss Artikel 1 Absätze 2 und 3 der Richtlinie 2002/24/EG[^143].
+- a. Klasse M, N oder O gemäss Anhang II Abschnitt A der Richtlinie 2007/46/EG[^142];
+- b. Klasse T, R oder S gemäss Anhang II Kapitel A der Richtlinie 2003/37/EG[^143];
+- c. Klassen L1e–L7e gemäss Artikel 1 Absätze 2 und 3 der Richtlinie 2002/24/EG[^144].
 
 ## 2 Verbote
 
@@ -3341,13 +3362,13 @@ Anhang 2.9
     - – Uhrenarmbänder, Armbänder, Masken, Stirnbänder;
 - f. das Inverkehrbringen und die Verwendung von Acrylamid (CAS-Nr. 79-06-1) sowie von Stoffen und Zubereitungen mit einem Massengehalt von 0,1 Prozent oder mehr Acrylamid für Abdichtungsanwendungen wie Injektion, Verpressung, Verfugung oder Verguss.
 
-<sup>1bis</sup> Die Prüf- und Analysemethoden für die Bestimmung der Grenzwerte nach Absatz 1 Buchstaben d und e richten sich nach Anhang XVII Eintrag 50 der Verordnung (EG) Nr. 1907/2006[^144].
+<sup>1bis</sup> Die Prüf- und Analysemethoden für die Bestimmung der Grenzwerte nach Absatz 1 Buchstaben d und e richten sich nach Anhang XVII Eintrag 50 der Verordnung (EG) Nr. 1907/2006[^145].
 
 <sup>2</sup> Für Aerosolpackungen zur Herstellung von Schaumstoffen gilt Anhang 2.12.
 
 <sup>3</sup> Für cadmiumhaltige Kunststoffverpackungen gilt Anhang 2.16 Ziffer 4.
 
-<sup>4</sup> Für Spielzeuge und für Gegenstände für Säuglinge und Kleinkinder, die polyzyklische aromatische Kohlenwasserstoffe nach Absatz 1 Buchstabe d Nummer 2 enthalten, gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^145].
+<sup>4</sup> Für Spielzeuge und für Gegenstände für Säuglinge und Kleinkinder, die polyzyklische aromatische Kohlenwasserstoffe nach Absatz 1 Buchstabe d Nummer 2 enthalten, gilt die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^146].
 
 ## 3 Ausnahmen
 
@@ -3392,7 +3413,7 @@ Anhang 2.9
 
 ## 4<sup>bis</sup> Besondere Verpackung
 
-Die Verpackung einer Zubereitung, deren Massengehalt an Methylendiphenyl-Diisocyanat 0,1 Prozent oder mehr beträgt, und die für die Abgabe an die breite Öffentlichkeit bestimmt ist, muss Schutzhandschuhe enthalten, die den Anforderungen der Artikel 13 Absatz 2 in Verbindung mit 12 Absatz 2 der Produktesicherheitsverordnung vom 19. Mai 2010[^146] genügen. Dies gilt nicht für Verpackungen von Heissklebstoffen.
+Die Verpackung einer Zubereitung, deren Massengehalt an Methylendiphenyl-Diisocyanat 0,1 Prozent oder mehr beträgt, und die für die Abgabe an die breite Öffentlichkeit bestimmt ist, muss Schutzhandschuhe enthalten, die den Anforderungen der Artikel 13 Absatz 2 in Verbindung mit 12 Absatz 2 der Produktesicherheitsverordnung vom 19. Mai 2010[^147] genügen. Dies gilt nicht für Verpackungen von Heissklebstoffen.
 
 ## 5 Meldepflicht
 
@@ -3437,13 +3458,13 @@ Anhang 2.10
 
 <sup>6</sup> Ein Gerät ist ein steckerfertiges System zur Kälteerzeugung, das mit keiner Kälte- oder Wärmeverteilrohrleitung fest verbunden ist. Fest eingebaute Geräte gelten als Geräte und nicht als Anlagen.
 
-<sup>7</sup> Pluskühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren, wenn die Nutzungstemperatur nicht tiefer als 0 °C liegt oder wenn keine Gefrierung auftritt.[^147]
+<sup>7</sup> Pluskühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren, wenn die Nutzungstemperatur nicht tiefer als 0 °C liegt oder wenn keine Gefrierung auftritt.[^148]
 
-<sup>8</sup> Minuskühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit einer Nutzungstemperatur nicht tiefer als –25 °C.[^148]
+<sup>8</sup> Minuskühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit einer Nutzungstemperatur nicht tiefer als –25 °C.[^149]
 
-<sup>9</sup> Tiefkühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit einer Nutzungstemperatur tiefer als –25 °C.[^149]
+<sup>9</sup> Tiefkühlung ist die Kühlung von Lebensmitteln oder verderblichen Waren mit einer Nutzungstemperatur tiefer als –25 °C.[^150]
 
-<sup>10</sup> Die Kälteleistung einer Anlage ist ihre Nutzkälteleistung bei Spitzenverbrauch und einer Anlagenauslegung gemäss dem Stand der Technik.[^150]
+<sup>10</sup> Die Kälteleistung einer Anlage ist ihre Nutzkälteleistung bei Spitzenverbrauch und einer Anlagenauslegung gemäss dem Stand der Technik.[^151]
 
 ## 2 Herstellung, Inverkehrbringen, Ein- und Ausfuhr
 
@@ -3484,12 +3505,12 @@ Anhang 2.10
   Wärmepumpen für die Nah- und Fernverteilung von Wärme:
   - 1. mit einer Kälteleistung von mehr als 600 kW, oder
   - 2. wenn das verwendete in der Luft stabile Kältemittel ein Treibhauspotenzial von mehr als 2100 aufweist;
-- e. Kunsteisbahnen, ausser temporäre Anlagen.[^151]
+- e. Kunsteisbahnen, ausser temporäre Anlagen.[^152]
 
 <sup>4</sup> Verboten ist das Inverkehrbringen von Anlagen zur Nutzung von Kaltluft, die mit in der Luft stabilen Kältemitteln betrieben werden und nicht mit einem Kälteträgerkreislauf ausgestattet sind, wenn sie:
 
 - a. mindestens drei Verdampfereinheiten verwenden und eine Kälteleistung von mehr als 80 kW aufweisen; oder
-- b.[^152] mehr als 40 Verdampfereinheiten verwenden.
+- b.[^153] mehr als 40 Verdampfereinheiten verwenden.
 
 <sup>5</sup> Verboten ist das Inverkehrbringen von Anlagen mit luftgekühltem Verflüssiger, die ein in der Luft stabiles Kältemittel mit einem Treibhauspotenzial von mehr als 4000 enthalten, unter Vorbehalt der maximal zulässigen Treibhauspotenziale gemäss Ziffer 2.1 Absatz 3.
 
@@ -3528,7 +3549,7 @@ Anhang 2.10
 - a. die Tiefkühlung nicht mit einer Pluskühlung kombinierbar ist;
 - b. nach dem Stand der Technik ein Ersatz fehlt;
 - c. nach dem Stand der Technik das in der Luft stabile Kältemittel mit der geringsten Auswirkung auf das Klima gewählt worden ist; und
-- d. die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung von Emissionen des Kältemittels getroffen worden sind.[^153]
+- d. die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung von Emissionen des Kältemittels getroffen worden sind.[^154]
 
 <sup>5</sup> Bestehende rechtmässig in Verkehr gebrachte Anlagen, deren Inverkehrbringen bewilligungspflichtig ist, dürfen für die Anwendungsbereiche nach Ziffer 2.1 Absatz 3 ohne neue Bewilligung des Inverkehrbringens an einen Dritten abgegeben werden, wenn sie nicht umgebaut werden und ihr Standort nicht verändert wird.
 
@@ -3546,7 +3567,7 @@ Anhang 2.10
 
 <sup>8</sup> Das BAFU kann auf begründetes Gesuch für eine bestimmte Anlage eine Ausnahme vom Verbot nach Ziffer 2.1 Absatz 3 gewähren, wenn:
 
-- a. nach dem Stand der Technik die Normen SN EN 378-1:2017+A1:2021, SN EN 378-2:2017 und SN EN 378-3:2017+A1:2021[^154] nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
+- a. nach dem Stand der Technik die Normen SN EN 378-1:2017+A1:2021, SN EN 378-2:2017 und SN EN 378-3:2017+A1:2021[^155] nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
 - b. nach dem Stand der Technik das in der Luft stabile Kältemittel mit der geringsten Auswirkung auf das Klima gewählt worden ist; und
 - c. die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung von Emissionen der Kältemittel getroffen worden sind.
 
@@ -3554,7 +3575,7 @@ Anhang 2.10
 
 ### 2.3 Betreiber- und Informationspflichten betreffend <br>Ausnahmebewilligungen
 
-<sup>1</sup> Eine Anlage, die nur in Verkehr gebracht werden darf, wenn dafür eine Ausnahmebewilligung gemäss Ziffer 2.2 Absatz 8[^155] erteilt worden ist, darf nur betrieben werden, wenn sich der Betreiber dieser Anlage zuvor vergewissert hat, dass diese Bewilligung vorliegt.
+<sup>1</sup> Eine Anlage, die nur in Verkehr gebracht werden darf, wenn dafür eine Ausnahmebewilligung gemäss Ziffer 2.2 Absatz 8[^156] erteilt worden ist, darf nur betrieben werden, wenn sich der Betreiber dieser Anlage zuvor vergewissert hat, dass diese Bewilligung vorliegt.
 
 <sup>2</sup> Wer eine solche Anlage in Verkehr bringt, hat dem Betreiber dieser Anlage unentgeltlich eine Kopie der Ausnahmebewilligung zur Verfügung zu stellen.
 
@@ -3562,7 +3583,7 @@ Anhang 2.10
 
 <sup>1</sup> Herstellerinnen von Geräten und Anlagen müssen die Arten und Mengen der verwendeten Kältemittel unmissverständlich auf dem Gerät oder der Anlage angeben.
 
-<sup>2</sup> Für Geräte und Anlagen, die Kältemittel enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^156] aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
+<sup>2</sup> Für Geräte und Anlagen, die Kältemittel enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^157] aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
 
 - a. Aufschrift: «Enthält fluorierte Treibhausgase»;
 - b. die abgekürzten chemischen Bezeichnungen der Kältemittel, die in den Geräten und Anlagen enthalten sind oder sein werden, wobei die für den Anwendungsbereich anerkannte Industrienomenklatur verwendet wird;
@@ -3601,7 +3622,7 @@ Das Nachfüllen von ozonschichtabbauenden Kältemitteln in Geräte oder Anlagen 
 
 <sup>1</sup> Das Verbot nach Ziffer 3.2.1 gilt nicht für das Nachfüllen in Anlagen, welche auf Grund der Ausnahme gemäss Ziffer 2.2 Absatz 6 in Verkehr gebracht worden sind.
 
-<sup>2</sup> Soweit dies die Sicherheit eines Kernkraftwerks oder einer anderen besonders komplexen Anlage fördert, kann eine Ausnahmebewilligung nach Anhang 2.10 Ziffer 3.2.2 zur ChemRRV in der Fassung vom 1. Juli 2015[^157] verlängert werden, wenn:
+<sup>2</sup> Soweit dies die Sicherheit eines Kernkraftwerks oder einer anderen besonders komplexen Anlage fördert, kann eine Ausnahmebewilligung nach Anhang 2.10 Ziffer 3.2.2 zur ChemRRV in der Fassung vom 1. Juli 2015[^158] verlängert werden, wenn:
 
 - a. technische, betriebliche und wirtschaftliche Gründe die fristgerechte Einhaltung des Verbots verunmöglichen; und
 - b. die Gesuchstellerin die zum Nachfüllen vorgesehene Menge an Kältemitteln mit regenerierten teilhalogenierten Fluorchlorkohlenwasserstoffen vor dem 1. Januar 2015 erworben hat.
@@ -3612,7 +3633,7 @@ Das Nachfüllen von ozonschichtabbauenden Kältemitteln in Geräte oder Anlagen 
 
 Das Nachfüllen von in der Luft stabilen Kältemitteln mit einem Treibhauspotenzial von 2500 oder mehr in Anlagen mit einer Füllmenge von 40 Tonnen CO<sub>2</sub>-Äquivalenten oder mehr ist verboten.
 
-#### 3.3.2[^158] Ausnahmen
+#### 3.3.2[^159] Ausnahmen
 
 Das Verbot nach Ziffer. 3.3.1 gilt nicht für das Nachfüllen:
 
@@ -3685,9 +3706,9 @@ Das BAFU erlässt Empfehlungen:
 
 <sup>1</sup> Die Verbote des Inverkehrbringens und der Einfuhr zu privaten Zwecken nach Ziffer 2.1 Absatz 2 gelten nicht für Kühl- und Gefriergeräte für den Haushalt, Geräte zum Entfeuchten und Klimageräte, die vor dem 1. Januar 2005 hergestellt worden sind.
 
-<sup>2</sup> Wurde eine Bewilligung für das Erstellen einer stationären Anlagen mit mehr als 3 kg in der Luft stabilen Kältemitteln vor dem 1. Dezember 2013 gemäss Ziffer 3.3 in der Fassung vom 18. Mai 2005[^159] erteilt, so darf die betreffende Anlage nur noch bis zum 31. Dezember 2016 erstellt werden.
+<sup>2</sup> Wurde eine Bewilligung für das Erstellen einer stationären Anlagen mit mehr als 3 kg in der Luft stabilen Kältemitteln vor dem 1. Dezember 2013 gemäss Ziffer 3.3 in der Fassung vom 18. Mai 2005[^160] erteilt, so darf die betreffende Anlage nur noch bis zum 31. Dezember 2016 erstellt werden.
 
-<sup>3</sup> Für Geräte und Anlagen, die in der Luft stabile Kältemittel enthalten oder enthalten werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^160] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 2.3<sup>bis</sup> zur ChemRRV in der Fassung vom 10. Dezember 2010[^161] zulässig.
+<sup>3</sup> Für Geräte und Anlagen, die in der Luft stabile Kältemittel enthalten oder enthalten werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^161] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 2.3<sup>bis</sup> zur ChemRRV in der Fassung vom 10. Dezember 2010[^162] zulässig.
 
 <sup>4</sup> Anlagen und Geräte, für die Ziffer 2.2 Absätze 2–4 und 6 nicht anzuwenden sind, weil wegen einer Änderung des Standes der Technik ein Ersatz besteht, dürfen noch während 6 Monate hergestellt, zu beruflichen oder gewerblichen Zwecken eingeführt sowie während weiterer 6 Monate an Dritte abgegeben werden.
 
@@ -3755,14 +3776,14 @@ Verboten ist die Ausfuhr von:
 - c.
   zu jedem ozonschichtabbauenden Löschmittel, das ausgeführt werden soll:
   - 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-  - 2. die Zolltarifnummer gemäss den Anhängen des ZTB[^162],
+  - 2. die Zolltarifnummer gemäss den Anhängen des ZTB[^163],
   - 3. den Namen und die Adresse der vorherigen Inhaberin,
   - 4. die vorgesehene Ausfuhrmenge in Kilogramm,
   - 5. die Bestätigung nach Absatz 3 Buchstabe b.
 
 <sup>3</sup> Eine Ausfuhrbewilligung wird erteilt, wenn:
 
-- a. die Ausfuhr in Staaten erfolgt, die sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls vom 16. September 1987[^163] über Stoffe, die zu einem Abbau der Ozonschicht führen, und seiner Änderungen vom 29. Juni 1990[^164], 25. November 1992[^165], 17. September 1997[^166] und 3. Dezember 1999[^167] (Montrealer Protokoll) halten; und
+- a. die Ausfuhr in Staaten erfolgt, die sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls vom 16. September 1987[^164] über Stoffe, die zu einem Abbau der Ozonschicht führen, und seiner Änderungen vom 29. Juni 1990[^165], 25. November 1992[^166], 17. September 1997[^167] und 3. Dezember 1999[^168] (Montrealer Protokoll) halten; und
 - b. wenn die Empfängerin der Exporteurin bestätigt hat, dass sie die Löschmittel ausschliesslich für eine in Ziffer 3.2 Absatz 1 genannte Verwendung einsetzt, für die im Empfängerstaat nach dem Stand der Technik der Brandverhütung kein Ersatz verfügbar ist. Die Bestätigung muss Angaben enthalten über Standort, Art und Verwendungszweck der Anlage, in der das Löschmittel eingesetzt werden soll.
 
 <sup>4</sup> Das BAFU kann weitere Angaben über Herkunft und Bestimmung der ozonschichtabbauenden Löschmittel verlangen. Es entscheidet über das vollständige Gesuch innerhalb von zwei Monaten.
@@ -3822,7 +3843,7 @@ Die Inhaberinnen von Geräten, die mehr als 8 kg ozonschichtabbauende oder in de
 
 ## 8 Besondere Kennzeichnung
 
-<sup>1</sup> Herstellerinnen müssen Löschgeräte und -anlagen, die Löschmittel enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^168] aufgeführt sind, mit folgenden Angaben versehen:
+<sup>1</sup> Herstellerinnen müssen Löschgeräte und -anlagen, die Löschmittel enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^169] aufgeführt sind, mit folgenden Angaben versehen:
 
 - a. Aufschrift: «Enthält fluorierte Treibhausgase»;
 - b. die abgekürzten chemischen Bezeichnungen der fluorierten Treibhausgase, die enthalten sind oder sein werden, wobei die für den Anwendungsbereich anerkannte Industrienomenklatur verwendet wird;
@@ -3832,7 +3853,7 @@ Die Inhaberinnen von Geräten, die mehr als 8 kg ozonschichtabbauende oder in de
 
 ## 9 Übergangsbestimmung
 
-Für Löschgeräte und -anlagen, die in der Luft stabile Löschmittel enthalten oder enthalten werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^169] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 8 zur ChemRRV in der Fassung vom 10. Dezember 2010[^170] zulässig.
+Für Löschgeräte und -anlagen, die in der Luft stabile Löschmittel enthalten oder enthalten werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^170] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 8 zur ChemRRV in der Fassung vom 10. Dezember 2010[^171] zulässig.
 
 Anhang 2.12
 
@@ -3865,7 +3886,7 @@ Anhang 2.12
 
 - a. Vinylchlorid enthalten; oder
 - b.
-  Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG[^171] oder Anhang III der Verordnung (EG) Nr. 1272/2008[^172] wie folgt gekennzeichnet werden müssen:
+  Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG[^172] oder Anhang III der Verordnung (EG) Nr. 1272/2008[^173] wie folgt gekennzeichnet werden müssen:
   - 1. R23, R26, oder
   - 2. H330, H331.
 
@@ -3892,7 +3913,7 @@ Anhang 2.12
 - a. nach dem Stand der Technik ein Ersatz für die in der Luft stabilen Stoffe oder für die solche Stoffe enthaltenden Zubereitungen und Gegenstände fehlt; und;
 - b. die Menge und das Treibhauspotential der eingesetzten in der Luft stabilen Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten Zweck nötig ist.
 
-<sup>3</sup> Das Verbot der Abgabe an die breite Öffentlichkeit nach Ziffer 2 Absatz 3 gilt nicht für Aerosolpackungen, die in Artikel 8 Absatz 1a der Richtlinie 75/324/EWG[^173] genannt sind und die den dort aufgeführten Anforderungen entsprechen.
+<sup>3</sup> Das Verbot der Abgabe an die breite Öffentlichkeit nach Ziffer 2 Absatz 3 gilt nicht für Aerosolpackungen, die in Artikel 8 Absatz 1a der Richtlinie 75/324/EWG[^174] genannt sind und die den dort aufgeführten Anforderungen entsprechen.
 
 ## 4 Besondere Kennzeichnung
 
@@ -3925,7 +3946,7 @@ Brennstoffzusätze sind Stoffe oder Zubereitungen, die den Brennstoffen, namentl
 
 ## 3 Beigabe zu Brennstoffen
 
-Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^174].
+Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^175].
 
 Anhang 2.14
 
@@ -3953,7 +3974,7 @@ Anhang 2.14
 
 ## 3 Überwachung
 
-<sup>1</sup> Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001[^175] über elektrische Niederspannungsinstallationen bezeichneten Kontrollorgane überprüfen im Rahmen der ihnen zugewiesenen Vollzugsaufgaben auch, ob schadstoffhaltige Kondensatoren mit mehr als 1 kg Gesamtgewicht verwendet werden.
+<sup>1</sup> Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001[^176] über elektrische Niederspannungsinstallationen bezeichneten Kontrollorgane überprüfen im Rahmen der ihnen zugewiesenen Vollzugsaufgaben auch, ob schadstoffhaltige Kondensatoren mit mehr als 1 kg Gesamtgewicht verwendet werden.
 
 <sup>2</sup> Haben die Kontrollorgane den Verdacht oder stellen sie fest, dass solche Kondensatoren verwendet werden, so informieren sie den Eigentümer der Installation und die Behörde des Kantons, auf dessen Gebiet sich die Installation befindet.
 
@@ -3984,7 +4005,7 @@ Anhang 2.15
 
 <sup>5</sup> Als Industriebatterien gelten Batterien, die ausschliesslich für industrielle oder gewerbliche Zwecke oder für den Antrieb von Elektrofahrzeugen jeder Art bestimmt sind sowie andere Batterien, die nicht als Gerätebatterien oder als Fahrzeugbatterien gelten.
 
-<sup>6</sup> Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3 Buchstabe a der Richtlinie 2002/96/EG[^176], die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
+<sup>6</sup> Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3 Buchstabe a der Richtlinie 2002/96/EG[^177], die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
 
 ## 2 Verbote
 
@@ -3994,7 +4015,7 @@ Anhang 2.15
 
 ## 3 Ausnahmen
 
-<sup>1</sup> ...
+<sup>1</sup> …
 
 <sup>2</sup> Das Verbot nach Ziffer 2 Absatz 2 gilt nicht für Gerätebatterien, die zur Verwendung bestimmt sind in:
 
@@ -4008,11 +4029,11 @@ Anhang 2.15
 
 <sup>1</sup> Herstellerinnen von Batterien und von Fahrzeugen oder Geräten, die Batterien enthalten, müssen sicherstellen, dass auf den Batterien ein Hinweis zum Entsorgungsweg über eine getrennte Sammlung sichtbar, gut lesbar und dauerhaft angebracht ist. Auf Batterien, die mehr als 5 mg Quecksilber, mehr als 20 mg Cadmium oder mehr als 40 mg Blei pro kg enthalten, muss zusätzlich das chemische Zeichen Hg, Cd oder Pb für das betreffende Metall angegeben sein.
 
-<sup>2</sup> Wie die Angaben nach Absatz 1 gemacht werden müssen, richtet sich nach Artikel 21 der Richtlinie 2006/66/EG[^177].
+<sup>2</sup> Wie die Angaben nach Absatz 1 gemacht werden müssen, richtet sich nach Artikel 21 der Richtlinie 2006/66/EG[^178].
 
 <sup>3</sup> Herstellerinnen von Fahrzeugbatterien und von wiederaufladbaren Gerätebatterien sowie von Fahrzeugen und Geräten, die solche Batterien enthalten, müssen sicherstellen, dass auf den Fahrzeug- und Gerätebatterien deren Kapazität sichtbar, gut lesbar und dauerhaft angegeben ist.
 
-<sup>4</sup> Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010[^178] aufgeführten wiederaufladbaren Gerätebatterien.
+<sup>4</sup> Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010[^179] aufgeführten wiederaufladbaren Gerätebatterien.
 
 <sup>5</sup> Die Bestimmung der Kapazität nach Absatz 3 und die Gestaltung des Kennzeichens zur Angabe der Kapazität richten sich nach den Artikeln 2–4 der Verordnung (EU) Nr. 1103/2010.
 
@@ -4030,7 +4051,7 @@ Anhang 2.15
 
 ### 5.1 Rückgabepflicht
 
-Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen Händlerin oder Herstellerin oder einer für Batterien vorgesehenen Sammlung oder Sammelstelle übergeben. Fahrzeugbatterien dürfen auch an Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der Verordnung vom 22. Juni 2005[^179] über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt sind, übergeben werden, sofern diese Entsorgungsunternehmen der Annahme zustimmen.
+Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen Händlerin oder Herstellerin oder einer für Batterien vorgesehenen Sammlung oder Sammelstelle übergeben. Fahrzeugbatterien dürfen auch an Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der Verordnung vom 22. Juni 2005[^180] über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt sind, übergeben werden, sofern diese Entsorgungsunternehmen der Annahme zustimmen.
 
 ### 5.2 Rücknahmepflicht
 
@@ -4099,13 +4120,13 @@ Die Organisation darf die Gebühr ausschliesslich für die Finanzierung folgende
 
 <sup>2</sup> Das BAFU schliesst mit der Organisation jeweils für längstens fünf Jahre einen Vertrag ab. Dieser regelt insbesondere den Anteil der Gebühr, den die Organisation für ihre eigenen Tätigkeiten beanspruchen darf, sowie die Voraussetzungen und Folgen einer vorzeitigen Vertragsauflösung.
 
-<sup>3</sup> Die Organisation muss unabhängige Dritte mit der Revision betrauen. Sie muss ihnen alle erforderlichen Auskünfte erteilen und Akteneinsicht gewähren.
+<sup>3</sup> Die Organisation muss interne Kontrollen der Geschäftsführung durchführen und vom BAFU genehmigte, unabhängige Dritte mit der Prüfung der internen Kontrollergebnisse und mit der Revision betrauen. Sie muss ihnen alle erforderlichen Auskünfte erteilen und Akteneinsicht gewähren.
 
 <sup>4</sup> Die Organisation hat das Geschäftsgeheimnis der Gebührenpflichtigen und der Entsorger zu wahren.
 
-<sup>5</sup> Die Eidgenössische Zollverwaltung darf der Organisation die Angaben in den Zollanmeldungen sowie weitere Feststellungen im Zusammenhang mit der Ein‑ oder Ausfuhr von Batterien mitteilen.
+<sup>5</sup> Das BAZG darf der Organisation die Angaben in den Zollanmeldungen sowie weitere Feststellungen im Zusammenhang mit der Ein‑ oder Ausfuhr von Batterien mitteilen.
 
-<sup>6</sup> Die Organisation kann mit der Eidgenössischen Zollverwaltung die Erhebung der Gebühr bei der Einfuhr vereinbaren. In diesem Fall gilt für die Erhebung, die Fälligkeit und die Zinsen die Zollgesetzgebung.
+<sup>6</sup> Die Organisation kann mit dem BAZG die Erhebung der Gebühr bei der Einfuhr vereinbaren. In diesem Fall gilt für die Erhebung, die Fälligkeit und die Zinsen die Zollgesetzgebung.
 
 ### 6.8 Aufsicht über die Organisation
 
@@ -4175,7 +4196,7 @@ Die Verbote nach Ziffer 1.1 gelten nicht für das Inverkehrbringen zum Zwecke de
 
 <sup>1</sup> Zement und zementhaltige Zubereitungen, die einen auf die Trockenmasse des Zements bezogenen Massengehalt von mehr als 0,0002 Prozent an löslichem Chrom(VI) enthalten, müssen mit folgender Aufschrift versehen sein: «Enthält Chrom(VI). Kann allergische Reaktionen hervorrufen.».
 
-<sup>2</sup> Absatz 1 gilt nicht für Zement und zementhaltige Zubereitungen, die nach den Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008[^180] oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG[^181] als sensibilisierend eingestuft und mit H317 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008 oder mit R43 gemäss Anlage III der Richtlinie 67/548/EWG[^182] zu kennzeichnen sind.
+<sup>2</sup> Absatz 1 gilt nicht für Zement und zementhaltige Zubereitungen, die nach den Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008[^181] oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG[^182] als sensibilisierend eingestuft und mit H317 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008 oder mit R43 gemäss Anlage III der Richtlinie 67/548/EWG[^183] zu kennzeichnen sind.
 
 <sup>3</sup> Bei Zementen und zementhaltigen Zubereitungen, die Reduktionsmittel enthalten, ist auf der Verpackung anzugeben:
 
@@ -4271,7 +4292,7 @@ Die Verbote nach Ziffer 3<sup>bis</sup>.2 gelten nicht für Hartlote, die in Ver
 
 <sup>2</sup> Für das Inverkehrbringen von Verpackungen, mit Anstrichfarben und Lacken behandelten Gegenständen, Holzwerkstoffen sowie Elektro- und Elektronikgeräten, die Blei oder Bleiverbindungen enthalten, gelten Ziffer 4 sowie die Anhänge 2.8, 2.17 und 2.18.
 
-### 3<sup>ter</sup>.3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^183] (LGV)
+### 3<sup>ter</sup>.3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^184] (LGV)
 
 Für das Inverkehrbringen von Blei oder Bleiverbindungen enthaltenden Bedarfsgegenständen, Spielzeugen, Schmuckwaren und Kerzendochten, die zur Abgabe an die breite Öffentlichkeit bestimmt sind und die oder deren zugängliche Teile unter normalen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen von Kindern in den Mund genommen werden können, gilt die LGV.
 
@@ -4279,7 +4300,7 @@ Für das Inverkehrbringen von Blei oder Bleiverbindungen enthaltenden Bedarfsgeg
 
 <sup>1</sup> Vom Verbot nach Ziffer 3<sup>ter</sup>.2 ausgenommen sind:
 
-- a. Kristallglas gemäss Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie 69/493/ EWG[^184];
+- a. Kristallglas gemäss Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie 69/493/ EWG[^185];
 - b. nichtsynthetische oder rekonstituierte Edel- und Schmucksteine (Zolltarif-Nummer 7103), sofern sie nicht mit Blei oder Bleiverbindungen oder Zubereitungen, die diese Stoffe enthalten, behandelt wurden;
 - c. Email, definiert als verglasbare Gemische aus dem Schmelzen, Verglasen oder Sintern von Mineralien bei Temperaturen von mindestens 500 °C;
 - d. Schlüssel und Schlösser einschliesslich Vorhängeschlösser;
@@ -4320,13 +4341,13 @@ Verpackungen oder Verpackungsbestandteile dürfen durch eine Herstellerin nicht 
   - 3. die Zugabe von anderen als in Ziffer 2 dieses Buchstabens genannten Stoffen sich auf das technisch notwendige Mindestmass, höchstens jedoch auf einen Massengehalt von 20 % beschränkt, und
   - 4. während des Recyclings Schwermetalle nicht bewusst zugegeben worden sind.
 
-<sup>2</sup> Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Ausnahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates vom 20. Dezember 1994[^185] über Verpackungen und Verpackungsabfälle gestützten Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
+<sup>2</sup> Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Ausnahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates vom 20. Dezember 1994[^186] über Verpackungen und Verpackungsabfälle gestützten Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
 ## 5 Schwermetalle in Fahrzeugen
 
 ### 5.1 Begriffe
 
-Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 2000/53/EG[^186], die unter die Klassen M<sub>1</sub> oder N<sub>1</sub> von Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^187] fallen.
+Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 2000/53/EG[^187], die unter die Klassen M<sub>1</sub> oder N<sub>1</sub> von Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^188] fallen.
 
 ### 5.2 Verbote
 
@@ -4338,7 +4359,7 @@ Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 
 
 <sup>1</sup> Das Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für:
 
-- a. in Anhang II der Richtlinie 2000/53/EG[^188] ohne Befristung aufgeführte Fahrzeugwerkstoffe und -bauteile unter den dort genannten Bedingungen;
+- a. in Anhang II der Richtlinie 2000/53/EG[^189] ohne Befristung aufgeführte Fahrzeugwerkstoffe und -bauteile unter den dort genannten Bedingungen;
 - b.
   Ersatzteile für Fahrzeuge, die vor dem 1. August 2006 erstmals in Verkehr gebracht worden sind, mit Ausnahme von:
   - 1. Auswuchtgewichten,
@@ -4349,15 +4370,15 @@ Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 
 
 ### 5.4 Besondere Kennzeichnung
 
-Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG[^189] zu kennzeichnen oder auf andere Weise kenntlich zu machen.
+Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG[^190] zu kennzeichnen oder auf andere Weise kenntlich zu machen.
 
 ### 5.5 Anpassung der Ausnahmen und Kennzeichnung
 
-<sup>1</sup> Das BAFU kann im Einvernehmen mit dem BAG Ziffer 5.3 Absatz 1, Ziffer 5.4 und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG[^190] anpassen.
+<sup>1</sup> Das BAFU kann im Einvernehmen mit dem BAG Ziffer 5.3 Absatz 1, Ziffer 5.4 und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG[^191] anpassen.
 
 <sup>2</sup> Liegt in Anhang II der Richtlinie 2000/53/EG die Ablauffrist eines originalen Fahrzeugwerkstoffs oder -bauteils vor dem 1. August 2006, so gilt für deren Inverkehrbringen als Ersatzteile die Bestimmung von Ziffer 5.3 Absatz 1 Buchstabe b.
 
-## 6 ...
+## 6 …
 
 ## 7 Übergangsbestimmungen
 
@@ -4365,7 +4386,7 @@ Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG[^
 
 <sup>1bis</sup> Das Verbot nach Ziffer 3<sup>ter</sup>.2 Absatz 1 gilt nicht für Gegenstände, die vor dem 1. Januar 2019 erstmals in Verkehr gebracht worden sind.
 
-<sup>2</sup> Das Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für Fahrzeugwerkstoffe und ‑bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG[^191] aufgeführt sind und innerhalb der in diesem Anhang genannten Fristen und unter den dort genannten Bedingungen erstmals in Verkehr gebracht werden.
+<sup>2</sup> Das Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für Fahrzeugwerkstoffe und ‑bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG[^192] aufgeführt sind und innerhalb der in diesem Anhang genannten Fristen und unter den dort genannten Bedingungen erstmals in Verkehr gebracht werden.
 
 <sup>3</sup> Das Verbot nach Ziffer 5.2 Absatz 2 gilt nicht für in der Schweiz oder in einem Mitgliedstaat der EU oder EFTA erstmals in Verkehr gebrachte Fahrzeuge, die Werkstoffe oder Bauteile enthalten, die nach Absatz 2 in Verkehr gebracht werden dürfen.
 
@@ -4415,7 +4436,7 @@ Anhang 2.18
 
 ## 1 Begriffe
 
-<sup>1</sup> Elektro- und Elektronikgeräte sind Geräte nach Artikel 3 Nummer 1 in Verbindung mit Nummer 2 der Richtlinie 2011/65/EU[^192], wenn sie unter die in Anhang I dieser Richtlinie aufgeführten Kategorien fallen. Geräte, die für den Schutz der wesentlichen Sicherheitsinteressen der Schweiz erforderlich sind, einschliesslich Waffen, Munition und Kriegsmaterial für militärische Zwecke, sowie die unter Artikel 2 Absatz 4 Buchstaben b bis k der Richtlinie 2011/65/EU aufgeführten Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen, Photovoltaikmodule und Pfeifenorgeln gemäss den Definitionen nach Artikel 3 dieser Richtlinie gelten nicht als Elektro- und Elektronikgeräte.
+<sup>1</sup> Elektro- und Elektronikgeräte sind Geräte nach Artikel 3 Nummer 1 in Verbindung mit Nummer 2 der Richtlinie 2011/65/EU[^193], wenn sie unter die in Anhang I dieser Richtlinie aufgeführten Kategorien fallen. Geräte, die für den Schutz der wesentlichen Sicherheitsinteressen der Schweiz erforderlich sind, einschliesslich Waffen, Munition und Kriegsmaterial für militärische Zwecke, sowie die unter Artikel 2 Absatz 4 Buchstaben b bis k der Richtlinie 2011/65/EU aufgeführten Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen, Photovoltaikmodule und Pfeifenorgeln gemäss den Definitionen nach Artikel 3 dieser Richtlinie gelten nicht als Elektro- und Elektronikgeräte.
 
 <sup>2</sup> Kabel sind alle Kabel mit einer Nennspannung von weniger als 250 Volt, die als Verbindungs- oder Verlängerungskabel zum Anschluss von Elektro- oder Elektronikgeräten an eine Steckdose oder zur Verbindung von zwei oder mehr Elektro- oder Elektronikgeräten dienen.
 
@@ -4443,7 +4464,7 @@ Anhang 2.18
 
 ## 2 Verbote
 
-<sup>1</sup> Elektro- und Elektronikgeräte, Kabel und Ersatzteile dürfen nicht in Verkehr gebracht werden, wenn der Massengehalt folgender in Anhang II der Richtlinie 2011/65/EU[^193] aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
+<sup>1</sup> Elektro- und Elektronikgeräte, Kabel und Ersatzteile dürfen nicht in Verkehr gebracht werden, wenn der Massengehalt folgender in Anhang II der Richtlinie 2011/65/EU[^194] aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
 
 | Nr. | Stoffe | Konzentrationshöchstwerte (Massengehalte) |
 |---|---|---|
@@ -4462,7 +4483,7 @@ Anhang 2.18
 
 ## 3 Ausnahmen
 
-Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabel und Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU[^194] aufgeführte Stoffe für die dort genannten Verwendungen enthalten.
+Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabel und Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU[^195] aufgeführte Stoffe für die dort genannten Verwendungen enthalten.
 
 ## 4 Vorschriften für die Wirtschaftsakteure
 
@@ -4470,11 +4491,11 @@ Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabe
 
 <sup>1</sup> Die Herstellerin, die ein Elektro- oder Elektronikgerät in Verkehr bringt, hat, vorbehältlich der Ziffern 3 und 8, zu gewährleisten, dass dieses gemäss den Anforderungen von Ziffer 2 entworfen und hergestellt wurde.
 
-<sup>2</sup> Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG[^195] durchführen oder sie durchführen lassen.
+<sup>2</sup> Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG[^196] durchführen oder sie durchführen lassen.
 
 <sup>3</sup> Wurde mit dem in Absatz 2 genannten Verfahren nachgewiesen, dass das Elektro- oder Elektronikgerät den Anforderungen von Ziffer 2 entspricht, so stellt die Herstellerin eine Konformitätserklärung gemäss Absatz 4 aus. Ist nach den Rechtsvorschriften der Schweiz oder der EU die Durchführung eines Konformitätsbewertungsverfahrens erforderlich, bei dem mindestens ebenso strenge Kriterien angewandt werden, so kann die Einhaltung der Anforderungen gemäss Ziffer 2 im Rahmen dieses Verfahrens nachgewiesen werden. Es können einheitliche technische Unterlagen erstellt werden.
 
-<sup>4</sup> Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI der Richtlinie 2011/65/EU[^196] entsprechen, hat die in diesem Anhang VI angegebenen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
+<sup>4</sup> Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI der Richtlinie 2011/65/EU[^197] entsprechen, hat die in diesem Anhang VI angegebenen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
 
 <sup>5</sup> Die Herstellerin hat zu gewährleisten, dass Verfahren existieren, die sicherstellen, dass bei Serienfertigung die Anforderungen nach diesem Anhang eingehalten werden. Änderungen an der Gestaltung des Geräts oder an seinen Merkmalen sowie Änderungen der harmonisierten Normen oder der technischen Spezifikationen, auf die bei Erklärung der Konformität des Elektro- oder Elektronikgeräts verwiesen wird, sind angemessen zu berücksichtigen.
 
@@ -4540,7 +4561,7 @@ Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabe
 
 <sup>1</sup> Das BAFU passt im Einvernehmen mit dem Bundesamt für Gesundheit (BAG) und dem SECO die Bestimmungen dieses Anhangs wie folgt an:
 
-- a. Ziffer 2 gemäss den Änderungen von Anhang II der Richtlinie 2011/65/EU[^197];
+- a. Ziffer 2 gemäss den Änderungen von Anhang II der Richtlinie 2011/65/EU[^198];
 - b. Ziffer 3 an die jeweils gültige Fassung der Anhänge III und IV der Richtlinie 2011/65/EU.
 
 <sup>2</sup> Das BAFU bezeichnet Titel sowie Fundstelle oder Bezugsquelle der harmonisierten Normen nach Ziffer 5 Absatz 2 Buchstabe b im Bundesblatt.
@@ -4561,7 +4582,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 | Überwachungs- und Kontrollinstrumente | 22. Juli 2014 |
 | In-vitro-Diagnostika | 22. Juli 2016 |
 | industrielle Überwachungs- und Kontrollinstrumente, die ausschliesslich für industrielle und gewerbliche Zwecke bestimmt sind | 22. Juli 2017 |
-| sonstige Geräte, die nicht unter den Geltungsbereich der Richtlinie 2002/95/EG[^198] gefallen sind (Art. 4 Abs. 3 der Richtlinie 2011/65/EU[^199]) | 22. Juli 2019 |
+| sonstige Geräte, die nicht unter den Geltungsbereich der Richtlinie 2002/95/EG[^199] gefallen sind (Art. 4 Abs. 3 der Richtlinie 2011/65/EU[^200]) | 22. Juli 2019 |
 
 - b. für die übrigen Elektro- und Elektronikgeräte, die in der Schweiz oder einem Mitgliedsstaat der EU oder der EFTA vor dem 1. Juli 2006 in Verkehr gebracht worden sind.
 
@@ -4617,7 +4638,7 @@ a. nach den Absätzen 1 und 2 in Verkehr gebracht worden sind; oder
 [^29]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
 [^30]: SR 813.11
 [^31]: SR 813.153.1
-[^32]: [AS 1986 1254, 1988 911, 1989 270 2420, 1991 1981, 1992 1749, 1994 678, 1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697, 1998 2009 2863 Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3, 2000 703 Ziff. II 9 1949 Art. 22 Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6, 2003 940 1345 5421 Ziff. II 2, 2004 3209 4037 Ziff. I 7. AS 2005 2695 Ziff. I 1]
+[^32]: [AS 1986 1254; 1988 911; 1989 270, 2420; 1991 1981; 1992 1749; 1994 678; 1995 1491 Art. 440 Ziff. 2 4425, Anhang 1 Ziff. II 14, 5505; 1997 697; 1998 2009, 2863 Anhang 5 Ziff. 3; 1999 39, 1362, 2045 Anhang 2 Ziff. 3; 2000 703 Ziff. II 9, 1949 Art. 22 Abs. 2; 2001 522 Anhang Ziff. 2, 1758, 3294 Ziff. II 6; 2003 940, 1345, 5421 Ziff. II 2; 2004 3209, 4037 Ziff. I 7. AS 2005 2695 Ziff. I 1]
 [^33]: Ausdruck gemäss Ziff. I 2 der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 113). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^34]: SR 817.02
 [^35]: SR 0.814.021
@@ -4625,163 +4646,164 @@ a. nach den Absätzen 1 und 2 in Verkehr gebracht worden sind; oder
 [^37]: SR 0.814.021.2
 [^38]: SR 0.814.021.3
 [^39]: SR 0.814.021.4
-[^40]: SR 632.10
-[^41]: SR 631.0
-[^42]: Der Text dieses Beschlusses kann unter der Internetadresse www.ozone.unep.org > Treaties > Montreal Protocol > Decisions of the Meetings of the Parties to the Montreal Protocol > Twenty-Sixth Meeting of the Parties > Decision XXVI/5 abgerufen werden.
-[^43]: SR 0.814.021
-[^44]: Die Liste der gebräuchlichsten anderen fluorhaltigen organischen Verbindungen kann unter www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > in der Luft stabile Stoffe abgerufen werden.
-[^45]: SR 632.10
-[^46]: SR 631.0
-[^47]: Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^48]: Diese Norm kann kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^49]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
-[^50]: SR 0.814.011
-[^51]: AS 2011 113
-[^52]: In Kraft seit 1. Jan. 2021 (AS 2017 5963).
-[^53]: SR 813.12
-[^54]: SR 817.02
-[^55]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102, ABl. L 305 vom 21.11.2017 S. 8.
-[^56]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
-[^57]: SR 0.814.82
-[^58]: SR 632.10
-[^59]: SR 631.0
-[^60]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
-[^61]: AS 2015 2367
-[^62]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
-[^63]: SR 817.02
-[^64]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
-[^65]: SR 0.748.0
-[^66]: Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO > List Member States abgerufen werden.
-[^67]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
-[^68]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
-[^69]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^70]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/2096, ABl. L 425 vom 16.12.2020, S. 3.
-[^71]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch die delegierte Verordnung (EU) 2020/1182, ABl. L 261 vom 11.8.2020, S.2.
-[^72]: Siehe Fussnote zu Ziffer 1 Absatz 1.
-[^73]: SR 817.02
-[^74]: Verordnung (EU) 2020/2096 der Kommission vom 15. Dezember 2020 zur Änderung von Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) in Bezug auf krebserzeugende, erbgutverändernde oder fortpflanzungsgefährdende Stoffe, unter die Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates fallende Produkte, persistente organische Schadstoffe, bestimmte flüssige Stoffe oder Gemische, Nonylphenol und Prüfverfahren für Azofarbstoffe, Fassung gemäss ABl. L 425 vom 16.12.2020, S. 3.
-[^75]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter http://eur-lex.europa.eu/ abrufbar.
-[^76]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr.618/2012, ABl. L 179 vom 11.7.2012, S. 3.
-[^77]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
-[^78]: Siehe Fussnote zu Ziffer 1.
-[^79]: Diese Norm kann kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^80]: SR 814.318.142.1
-[^81]: In Kraft seit 1. Sept. 2008 (AS 2007 111).
-[^82]: SR 817.02
+[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^41]: SR 632.10
+[^42]: SR 631.0
+[^43]: Der Text dieses Beschlusses kann unter der Internetadresse www.ozone.unep.org > Treaties > Montreal Protocol > Decisions of the Meetings of the Parties to the Montreal Protocol > Twenty-Sixth Meeting of the Parties > Decision XXVI/5 abgerufen werden.
+[^44]: SR 0.814.021
+[^45]: Die Liste der gebräuchlichsten anderen fluorhaltigen organischen Verbindungen kann unter www.bafu.admin.ch > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > in der Luft stabile Stoffe abgerufen werden.
+[^46]: SR 632.10
+[^47]: SR 631.0
+[^48]: Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^49]: Diese Norm kann kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^50]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
+[^51]: SR 0.814.011
+[^52]: AS 2011 113
+[^53]: In Kraft seit 1. Jan. 2021 (AS 2017 5963).
+[^54]: SR 813.12
+[^55]: SR 817.02
+[^56]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102, ABl. L 305 vom 21.11.2017 S. 8.
+[^57]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
+[^58]: SR 0.814.82
+[^59]: SR 632.10
+[^60]: SR 631.0
+[^61]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
+[^62]: AS 2015 2367
+[^63]: Die Liste der Vertragsparteien kann im Internet beim BAFU unter www.bafu.admin.ch > Themen > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > Quecksilber abgerufen werden.
+[^64]: SR 817.02
+[^65]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
+[^66]: SR 0.748.0
+[^67]: Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO > List Member States abgerufen werden.
+[^68]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
+[^69]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
+[^70]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^71]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/2096, ABl. L 425 vom 16.12.2020, S. 3.
+[^72]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch die delegierte Verordnung (EU) 2020/1182, ABl. L 261 vom 11.8.2020, S.2.
+[^73]: Siehe Fussnote zu Ziffer 1 Absatz 1.
+[^74]: SR 817.02
+[^75]: Verordnung (EU) 2020/2096 der Kommission vom 15. Dezember 2020 zur Änderung von Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) in Bezug auf krebserzeugende, erbgutverändernde oder fortpflanzungsgefährdende Stoffe, unter die Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates fallende Produkte, persistente organische Schadstoffe, bestimmte flüssige Stoffe oder Gemische, Nonylphenol und Prüfverfahren für Azofarbstoffe, Fassung gemäss ABl. L 425 vom 16.12.2020, S. 3.
+[^76]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter http://eur-lex.europa.eu/ abrufbar.
+[^77]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr.618/2012, ABl. L 179 vom 11.7.2012, S. 3.
+[^78]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
+[^79]: Siehe Fussnote zu Ziffer 1.
+[^80]: Diese Norm kann kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^81]: SR 814.318.142.1
+[^82]: In Kraft seit 1. Sept. 2008 (AS 2007 111).
 [^83]: SR 817.02
-[^84]: SR 813.12
-[^85]: Summengrenzwert für folgende PAK: Naphthalin (CAS-Nummer 91-20-3), Acenaphthylen (208-96-8), Acenaphthen (83-32-9), Fluoren (86-73-7), Phenanthren (85-01-8), Anthracen (120-12-7), Fluoranthen (206-44-0), Pyren (129-00-0), Benzo[a]anthracen (56-55-3), Chrysen (218-01-9), Benzo[b]fluoranthen (205-99-2), Benzo[k]fluoranthen (207-08-9), Benzo[a]pyren (50-32-8), Indeno[1,2,3-cd]pyren (193-39-5), Dibenzo[a,h]anthracen (53-70-3) und Benzo[g,h,i]perylen (191-24-2).
+[^84]: SR 817.02
+[^85]: SR 813.12
 [^86]: Summengrenzwert für folgende PAK: Naphthalin (CAS-Nummer 91-20-3), Acenaphthylen (208-96-8), Acenaphthen (83-32-9), Fluoren (86-73-7), Phenanthren (85-01-8), Anthracen (120-12-7), Fluoranthen (206-44-0), Pyren (129-00-0), Benzo[a]anthracen (56-55-3), Chrysen (218-01-9), Benzo[b]fluoranthen (205-99-2), Benzo[k]fluoranthen (207-08-9), Benzo[a]pyren (50-32-8), Indeno[1,2,3-cd]pyren (193-39-5), Dibenzo[a,h]anthracen (53-70-3) und Benzo[g,h,i]perylen (191-24-2).
-[^87]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 453/2010 der Kommission vom 20. Mai 2010, ABl. L 133 vom 31. Mai 2010, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
-[^88]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
-[^89]: In Kraft seit 1. Dez. 2020 (AS 2019 1495).
-[^90]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
-[^91]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/171, ABl. L 35 vom 7.2.2020, S. 1.
-[^92]: SR 813.11
-[^93]: Siehe Fussnote zum Titel dieses Anhangs.
-[^94]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2015/491, ABl. L 78 vom 24.3.2015, S. 12.
-[^95]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1027/2012, ABl. L 316 vom 14.11.2012, S. 38.
-[^96]: Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 311 vom 28.11.2001, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
-[^97]: Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel. ABl. L 311 vom 28.11.2001, S. 67; zuletzt geändert durch Verordnung (EU) 2017/745, ABl. L 117 vom 5.5.2017, S. 1.
-[^98]: Siehe Fussnote zum Titel dieses Anhangs.
-[^99]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
-[^100]: SR 0.748.0
-[^101]: Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO > List Member States abgerufen werden.
-[^102]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
-[^103]: SR 817.02
-[^104]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1027/2012, ABl. L 316 vom 14.11.2012, S. 38.
-[^105]: Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 311 vom 28.11.2001, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
-[^106]: Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel. ABl. L 311 vom 28.11.2001, S. 67; zuletzt geändert durch Verordnung (EU) 2017/745, ABl. L 117 vom 5.5.2017, S. 1.
-[^107]: SR 812.213
-[^108]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 907/2006 der Kommission vom 20. Juni 2006 (ABl. L 168 vom 21.6.2006, S. 5). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
-[^109]: International Union of Pure and Applied Chemistry
-[^110]: International Nomenclature of Cosmetic Ingredients.
-[^111]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
-[^112]: SR 813.11
-[^113]: International Nomenclature of Cosmetic Ingredients.
-[^114]: SR 813.12
-[^115]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 551/2009 der Kommission vom 25. Juni 2009 (ABl. L 164 vom 26.6.2009, S. 3). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Berngegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
-[^116]: International Union of Pure and Applied Chemistry.
-[^117]: International Nomenclature of Cosmetic Ingredients.
-[^118]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
-[^119]: SR 813.11
-[^120]: International Nomenclature of Cosmetic Ingredients
-[^121]: SR 813.12
-[^122]: SR 812.213
-[^123]: SR 814.318.142.1
-[^124]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
-[^125]: AS 2012 6161
-[^126]: SR 0.814.011
-[^127]: SR 813.12
-[^128]: SR 813.11
-[^129]: In Kraft seit 1. Dez. 2020 (AS 2019 1495).
-[^130]: SR 814.201
-[^131]: Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
-[^132]: SR 916.161
-[^133]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter www.pic.int > Countries > Status of ratifications
-[^134]: SR 0.916.21
-[^135]: SR 813.11
-[^136]: SR 631.0
-[^137]: SR 814.82
-[^138]: SR 916.171
-[^139]: SR 814.201
-[^140]: Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
-[^141]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S.1; zuletzt geändert durch Verordnung (EU) Nr. 65/2012, ABl. L 28 vom 31.1.2012, S. 24. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter http://eur-lex.europa.eu/ abrufbar.
-[^142]: Richtlinie 2003/37/EG des Europäischen Parlaments und des Rates vom 26. Mai 2003 über die Typgenehmigung für land- oder forstwirtschaftliche Zugmaschinen, ihre Anhänger und die von ihnen gezogenen auswechselbaren Maschinen sowie für Systeme, Bauteile und selbstständige technische Einheiten dieser Fahrzeuge und zur Aufhebung der Richtlinie 74/150/EWG, ABl. L 171 vom 9.7.2003, S. 1; zuletzt geändert durch Richtlinie 2010/62/EU, ABl. L 238 vom 9.9.2010, S. 7.
-[^143]: Richtlinie 2002/24/EG des Europäischen Parlaments und des Rates vom 18. März 2002 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie 92/61/EWG des Rates, ABl. L 124 vom 9.5.2002, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21.11.2008, S. 1.
-[^144]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2015/326, ABl. L 58 vom 3.3.2015, S. 43.
-[^145]: SR 817.02
-[^146]: SR 930.111
-[^147]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+[^87]: Summengrenzwert für folgende PAK: Naphthalin (CAS-Nummer 91-20-3), Acenaphthylen (208-96-8), Acenaphthen (83-32-9), Fluoren (86-73-7), Phenanthren (85-01-8), Anthracen (120-12-7), Fluoranthen (206-44-0), Pyren (129-00-0), Benzo[a]anthracen (56-55-3), Chrysen (218-01-9), Benzo[b]fluoranthen (205-99-2), Benzo[k]fluoranthen (207-08-9), Benzo[a]pyren (50-32-8), Indeno[1,2,3-cd]pyren (193-39-5), Dibenzo[a,h]anthracen (53-70-3) und Benzo[g,h,i]perylen (191-24-2).
+[^88]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 453/2010 der Kommission vom 20. Mai 2010, ABl. L 133 vom 31. Mai 2010, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^89]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
+[^90]: In Kraft seit 1. Dez. 2020 (AS 2019 1495).
+[^91]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
+[^92]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/171, ABl. L 35 vom 7.2.2020, S. 1.
+[^93]: SR 813.11
+[^94]: Siehe Fussnote zum Titel dieses Anhangs.
+[^95]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2015/491, ABl. L 78 vom 24.3.2015, S. 12.
+[^96]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1027/2012, ABl. L 316 vom 14.11.2012, S. 38.
+[^97]: Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 311 vom 28.11.2001, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+[^98]: Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel. ABl. L 311 vom 28.11.2001, S. 67; zuletzt geändert durch Verordnung (EU) 2017/745, ABl. L 117 vom 5.5.2017, S. 1.
+[^99]: Siehe Fussnote zum Titel dieses Anhangs.
+[^100]: Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und der Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
+[^101]: SR 0.748.0
+[^102]: Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO > List Member States abgerufen werden.
+[^103]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
+[^104]: SR 817.02
+[^105]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 1027/2012, ABl. L 316 vom 14.11.2012, S. 38.
+[^106]: Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 311 vom 28.11.2001, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+[^107]: Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel. ABl. L 311 vom 28.11.2001, S. 67; zuletzt geändert durch Verordnung (EU) 2017/745, ABl. L 117 vom 5.5.2017, S. 1.
+[^108]: SR 812.213
+[^109]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 907/2006 der Kommission vom 20. Juni 2006 (ABl. L 168 vom 21.6.2006, S. 5). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
+[^110]: International Union of Pure and Applied Chemistry
+[^111]: International Nomenclature of Cosmetic Ingredients.
+[^112]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
+[^113]: SR 813.11
+[^114]: International Nomenclature of Cosmetic Ingredients.
+[^115]: SR 813.12
+[^116]: ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 551/2009 der Kommission vom 25. Juni 2009 (ABl. L 164 vom 26.6.2009, S. 3). Die Texte der in diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Berngegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
+[^117]: International Union of Pure and Applied Chemistry.
+[^118]: International Nomenclature of Cosmetic Ingredients.
+[^119]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
+[^120]: SR 813.11
+[^121]: International Nomenclature of Cosmetic Ingredients
+[^122]: SR 813.12
+[^123]: SR 812.213
+[^124]: SR 814.318.142.1
+[^125]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
+[^126]: AS 2012 6161
+[^127]: SR 0.814.011
+[^128]: SR 813.12
+[^129]: SR 813.11
+[^130]: In Kraft seit 1. Dez. 2020 (AS 2019 1495).
+[^131]: SR 814.201
+[^132]: Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
+[^133]: SR 916.161
+[^134]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter www.pic.int > Countries > Status of ratifications
+[^135]: SR 0.916.21
+[^136]: SR 813.11
+[^137]: SR 631.0
+[^138]: SR 814.82
+[^139]: SR 916.171
+[^140]: SR 814.201
+[^141]: Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
+[^142]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S.1; zuletzt geändert durch Verordnung (EU) Nr. 65/2012, ABl. L 28 vom 31.1.2012, S. 24. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter http://eur-lex.europa.eu/ abrufbar.
+[^143]: Richtlinie 2003/37/EG des Europäischen Parlaments und des Rates vom 26. Mai 2003 über die Typgenehmigung für land- oder forstwirtschaftliche Zugmaschinen, ihre Anhänger und die von ihnen gezogenen auswechselbaren Maschinen sowie für Systeme, Bauteile und selbstständige technische Einheiten dieser Fahrzeuge und zur Aufhebung der Richtlinie 74/150/EWG, ABl. L 171 vom 9.7.2003, S. 1; zuletzt geändert durch Richtlinie 2010/62/EU, ABl. L 238 vom 9.9.2010, S. 7.
+[^144]: Richtlinie 2002/24/EG des Europäischen Parlaments und des Rates vom 18. März 2002 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie 92/61/EWG des Rates, ABl. L 124 vom 9.5.2002, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21.11.2008, S. 1.
+[^145]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2015/326, ABl. L 58 vom 3.3.2015, S. 43.
+[^146]: SR 817.02
+[^147]: SR 930.111
 [^148]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 [^149]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 [^150]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 [^151]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 [^152]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 [^153]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
-[^154]: Diese Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^155]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juni 2019 angepasst.
-[^156]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
-[^157]: AS 2015 2367
-[^158]: Gilt bis zum 31. Dez. 2029 (AS 2020 5125).
-[^159]: AS 2005 2917
-[^160]: SR 0.814.011
-[^161]: AS 2011 113
-[^162]: SR 632.10
-[^163]: SR 0.814.021
-[^164]: SR 0.814.021.1
-[^165]: SR 0.814.021.2
-[^166]: SR 0.814.021.3
-[^167]: SR 0.814.021.4
-[^168]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006 des Europäischen Parlaments und des Rates, Fassung gemäss ABl L 150 vom 20.5.2014, S. 195.
-[^169]: SR 0.814.011
-[^170]: AS 2011 113
-[^171]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
-[^172]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; in der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015 (ChemV) genannten Fassung.
-[^173]: Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40; zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
-[^174]: SR 814.318.142.1
-[^175]: SR 734.27
-[^176]: Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
-[^177]: Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates vom 6. Sept. 2006 über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. L 266 vom 26.9.2006, S. 1; zuletzt geändert durch Richtlinie 2008/103/EG, ABl. L 327 vom 5.12.2008, S. 7.
-[^178]: Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates – von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbaren) Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren, ABl. L 313 vom 30.11.2010, S. 3.
-[^179]: SR 814.610
-[^180]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.2012, S. 3.
-[^181]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1.
-[^182]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
-[^183]: SR 817.02
-[^184]: Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
-[^185]: ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
-[^186]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 34.
-[^187]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
-[^188]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2020/363, ABl. L 67 vom 5.3.2020, S. 119.
-[^189]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
+[^154]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+[^155]: Diese Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^156]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juni 2019 angepasst.
+[^157]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
+[^158]: AS 2015 2367
+[^159]: Gilt bis zum 31. Dez. 2029 (AS 2020 5125).
+[^160]: AS 2005 2917
+[^161]: SR 0.814.011
+[^162]: AS 2011 113
+[^163]: SR 632.10
+[^164]: SR 0.814.021
+[^165]: SR 0.814.021.1
+[^166]: SR 0.814.021.2
+[^167]: SR 0.814.021.3
+[^168]: SR 0.814.021.4
+[^169]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006 des Europäischen Parlaments und des Rates, Fassung gemäss ABl L 150 vom 20.5.2014, S. 195.
+[^170]: SR 0.814.011
+[^171]: AS 2011 113
+[^172]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
+[^173]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; in der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015 (ChemV) genannten Fassung.
+[^174]: Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40; zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
+[^175]: SR 814.318.142.1
+[^176]: SR 734.27
+[^177]: Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^178]: Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates vom 6. Sept. 2006 über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. L 266 vom 26.9.2006, S. 1; zuletzt geändert durch Richtlinie 2008/103/EG, ABl. L 327 vom 5.12.2008, S. 7.
+[^179]: Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates – von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbaren) Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren, ABl. L 313 vom 30.11.2010, S. 3.
+[^180]: SR 814.610
+[^181]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.2012, S. 3.
+[^182]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1.
+[^183]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
+[^184]: SR 817.02
+[^185]: Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
+[^186]: ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^187]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 34.
+[^188]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
+[^189]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2020/363, ABl. L 67 vom 5.3.2020, S. 119.
 [^190]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 [^191]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
-[^192]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102 des Europäischen Parlaments und des Rates, ABl. L 305 vom 21.11.2017, S. 8.
-[^193]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2015/863, ABl. L 137 vom 4.6.2015, S. 10.
-[^194]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2021/884, ABl. L 194 vom 2.6.2021, S. 37.
-[^195]: Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
-[^196]: Siehe Fussnote zu Ziffer 1 Absatz 1.
+[^192]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
+[^193]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102 des Europäischen Parlaments und des Rates, ABl. L 305 vom 21.11.2017, S. 8.
+[^194]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2015/863, ABl. L 137 vom 4.6.2015, S. 10.
+[^195]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2021/884, ABl. L 194 vom 2.6.2021, S. 37.
+[^196]: Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
 [^197]: Siehe Fussnote zu Ziffer 1 Absatz 1.
-[^198]: Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss 2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
-[^199]: Siehe Fussnote zu Ziffer 1 Absatz 1.
+[^198]: Siehe Fussnote zu Ziffer 1 Absatz 1.
+[^199]: Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss 2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
+[^200]: Siehe Fussnote zu Ziffer 1 Absatz 1.
