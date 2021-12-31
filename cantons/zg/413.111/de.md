@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/105959/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/236537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz
 Berufsbildung
-Vom 5. Juni 2012 (Stand 1. Januar 2020)
+Vom 5. Juni 2012 (Stand 1. Januar 2022)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
@@ -155,7 +155,7 @@ Semester der Sekundarschule in den Fächern Mathematik, Deutsch, Französisch un
 Schülerinnen und Schüler mit ausserkantonalem Wohnsitz, aber mit Lehrort im Kanton Zug, haben den Nachweis über das bestandene Aufnahmeverfahren des Wohnortkantons beizubringen.
 6
 Die Anmeldung an die lehrbegleitende Berufsmaturitätsschule erfolgt
-durch die Schülerin oder durch den Schüler an das Amt, welches das entsprechende Anmeldeformular zur Verfügung stellt. *
+durch die Schülerin oder durch den Schüler an das Amt, welches das ent sprechende Anmeldeformular zur Verfügung stellt. *
 7
 Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren an eine Berufsmaturitätsschule (BM 2) gemäss Abs. 3 und 4 in erwachsenengerechter Form sinngemäss zur Anwendung und ist in den Reglementen der Berufsmaturitätsschulen des Kantons Zug geregelt. *
 8
@@ -171,6 +171,12 @@ In Grenz- und Spezialfällen entscheidet das Amt über die Aufnahme.
 4
 
 413.111
+§ 7a *
+Genehmigung von Praktika in Kindertagesstätten
+1
+Berufsvorbereitende Praktika in Kindertagesstätten, die länger als sechs
+Monate dauern, bedürfen einer Genehmigung durch das Amt für Berufsbildung. Für die Berechnung der Dauer werden alle berufsvorbereitenden
+Praktika der Praktikantin bzw. des Praktikanten in Kindertagesstätten zusammengezählt. Das Amt für Berufsbildung regelt die Genehmigungsvoraussetzungen in einer Wegleitung.
 § 8
 
 Kostenübernahme beim Berufsabschluss für Erwachsene und
@@ -247,6 +253,7 @@ Beschluss
 28.11.2019
 28.11.2019
 28.11.2019
+04.11.2021
 
 6
 
@@ -275,6 +282,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
 
 Element
 Erlass
@@ -301,6 +309,7 @@ Erlass
 § 9a
 § 10
 § 11
+§ 7a
 
 Änderung
 Erstfassung
@@ -327,6 +336,7 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 31, 531
@@ -353,6 +363,7 @@ GS 2019/064
 GS 2019/064
 GS 2019/064
 GS 2019/064
+GS 2021/064
 
 413.111
 
@@ -374,6 +385,7 @@ Erlass
 § 7 Abs. 8
 § 7 Abs. 9
 § 7 Abs. 9
+§ 7a
 §8
 § 8 Abs. 2
 § 8 Abs. 3
@@ -400,6 +412,7 @@ Beschluss
 28.11.2019
 06.09.2013
 28.11.2019
+04.11.2021
 28.11.2019
 28.11.2019
 28.11.2019
@@ -426,6 +439,7 @@ Inkrafttreten
 01.01.2020
 01.08.2013
 01.01.2020
+01.01.2022
 01.01.2020
 01.01.2020
 01.01.2020
@@ -452,6 +466,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 Titel geändert
 eingefügt
 eingefügt
@@ -478,6 +493,7 @@ GS 2019/064
 GS 2019/064
 GS 2013/055
 GS 2019/064
+GS 2021/064
 GS 2019/064
 GS 2019/064
 GS 2019/064
