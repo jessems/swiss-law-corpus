@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)"
 short: "OMi"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les obligations militaires
 
 (OMi)
 
-du 22 novembre 2017 (Etat le 1<sup>er</sup> janvier 2021)
+du 22 novembre 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1439,7 +1439,7 @@ Le commandant d’arrondissement est compétent pour:
   - 5. la langue maternelle,
   - 6. la profession,
   - 7. l’adresse de domicile,
-  - 8. le numéro d’assuré AVS;
+  - 8. le numéro AVS[^75];
 - b. la tenue des données de contrôle visées à la let. a pour les conscrits;
 - c. la tenue des données de contrôle visées à la let. a pour les personnes astreintes au service militaire, pour autant que cette compétence ne relève pas d’un autre service conformément au droit fédéral;
 - d. l’établissement et la remise, avant le recrutement, du livret de service à la personne astreinte;
@@ -1523,17 +1523,17 @@ L’abrogation et la modification d’autres actes sont réglées à l’annexe 
 
 <sup>2</sup> Dès le 1<sup>er</sup> janvier 2018, sur demande du militaire et du commandement compétent, les officiers subalternes, les capitaines et les officiers spécialistes incorporés dans une fonction d’officier subalterne ou de capitaine peuvent prolonger leurs obligations militaires jusqu’au 31 décembre 2022 au plus tard, dès lors que les conditions de prolongation visées à l’art. 21, al. 1, sont remplies.
 
-###### Art. 109 Durée totale des services d’instruction lors d’une promotion ou d’une prise de fonction avant le 1<sup>er</sup> janvier 2018 (art. 42 LAAM)[^75]
+###### Art. 109 Durée totale des services d’instruction lors d’une promotion ou d’une prise de fonction avant le 1<sup>er</sup> janvier 2018 (art. 42 LAAM)[^76]
 
 <sup>1</sup>
 
-Pour les militaires désignés ci-après qui ont été promus avant le 1<sup>er</sup> janvier 2018 à leur grade actuel, le nombre de jours de service d’instruction à accomplir s’élève à:[^76]
+Pour les militaires désignés ci-après qui ont été promus avant le 1<sup>er</sup> janvier 2018 à leur grade actuel, le nombre de jours de service d’instruction à accomplir s’élève à:[^77]
 
 - a. pour les appointés-chefs: 245 jours;
-- a<sup>bis</sup>.[^77] pour les appointés-chefs grenadiers: 280 jours;
+- a<sup>bis</sup>.[^78] pour les appointés-chefs grenadiers: 280 jours;
 - b. pour les caporaux: 260 jours;
 - c. pour les sergents: 400 jours;
-- d.[^78] pour les sergents grenadiers et les sergents éclaireurs parachutistes: 425 jours;
+- d.[^79] pour les sergents grenadiers et les sergents éclaireurs parachutistes: 425 jours;
 - e. pour les sergents-chefs: 430 jours;
 - f. pour les sergents-majors: 450 jours;
 - g. pour les sergents-majors chefs et les fourriers: 500 jours;
@@ -1548,11 +1548,11 @@ Pour les militaires désignés ci-après qui ont effectué leur école d’offic
 
 - a. pour les médecins militaires et les pharmaciens: 456 jours;
 - b. pour les dentistes: 538 jours;
-- c. pour les vétérinaires: 536 jours.[^79]
+- c. pour les vétérinaires: 536 jours.[^80]
 
-<sup>3</sup> Les capitaines et les officiers supérieurs qui ont été promus à leur grade actuel ou incorporés dans leur fonction actuelle avant le 1<sup>er</sup> janvier 2018 et pour lesquels aucun perfectionnement n’est prévu accomplissent des services d’instruction pendant quatre à huit ans.[^80]
+<sup>3</sup> Les capitaines et les officiers supérieurs qui ont été promus à leur grade actuel ou incorporés dans leur fonction actuelle avant le 1<sup>er</sup> janvier 2018 et pour lesquels aucun perfectionnement n’est prévu accomplissent des services d’instruction pendant quatre à huit ans.[^81]
 
-###### Art. 109a[^81] Durée totale des services d’instruction pour les militaires non incorporés dans l’armée active pour des raisons d’effectifs (art. 60 LAAM)
+###### Art. 109a[^82] Durée totale des services d’instruction pour les militaires non incorporés dans l’armée active pour des raisons d’effectifs (art. 60 LAAM)
 
 Les militaires qui n’avaient pas encore accompli la durée totale des services d’instruction au 31 décembre 2017 et n’étaient pas incorporés dans l’armée active pour des raisons d’effectifs se voient imputer 19 jours sur la durée totale des services d’instruction pour chaque année civile passée dans cette situation, sous déduction des jours de service d’instruction effectivement accomplis ou déplacés pour des raisons personnelles.
 
@@ -1576,7 +1576,7 @@ Les sous-officiers, sous-officiers supérieurs et officiers subalternes qui ont 
 - b. sergents-majors, sergents-majors chefs et fourriers: 500 jours;
 - c. officiers subalternes: 600 jours.
 
-<sup>3</sup> Les militaires en service long visés aux al. 1 et 2 ne sont plus convoqués à des services d’instruction et la durée totale de leurs services d’instruction conformément à l’art. 54*a* LAAM est considérée comme accomplie si le nombre de jours de service imputables à la durée totale des services d’instruction qu’il leur reste à accomplir ne dépasse pas la part visée à l’art. 63, al. 2<sup>bis</sup>.[^82]
+<sup>3</sup> Les militaires en service long visés aux al. 1 et 2 ne sont plus convoqués à des services d’instruction et la durée totale de leurs services d’instruction conformément à l’art. 54*a* LAAM est considérée comme accomplie si le nombre de jours de service imputables à la durée totale des services d’instruction qu’il leur reste à accomplir ne dépasse pas la part visée à l’art. 63, al. 2<sup>bis</sup>.[^83]
 
 ###### Art. 112 École de sous-officiers pendant la première semaine de janvier 2018
 
@@ -1968,21 +1968,21 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 10 avril 2002 sur le recrutement[^83];
-- 2. l’ordonnance du DDPS du 16 avril 2002 sur le recrutement[^84];
-- 3. l’ordonnance du 24 septembre 2004 concernant les obligations militaires des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux[^85];
-- 4. l’ordonnance du 10 décembre 2004 sur les contrôles militaires[^86];
-- 5. l’ordonnance du 19 novembre 2003 concernant les obligations militaires[^87];
-- 6. l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires[^88].
+- 1. l’ordonnance du 10 avril 2002 sur le recrutement[^84];
+- 2. l’ordonnance du DDPS du 16 avril 2002 sur le recrutement[^85];
+- 3. l’ordonnance du 24 septembre 2004 concernant les obligations militaires des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux[^86];
+- 4. l’ordonnance du 10 décembre 2004 sur les contrôles militaires[^87];
+- 5. l’ordonnance du 19 novembre 2003 concernant les obligations militaires[^88];
+- 6. l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires[^89].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^89]
+…[^90]
 
 [^1]: RS 510.10
-[^2]: RS 520.1
+[^2]: [RO 2003 4187, 4327; 2005 2881 ch. I al. 1 let. c; 2006 2197 annexe ch. 47; 2009 6617 annexe ch. 3; 2010 6015 annexe ch. 4; 2011 5891; 2012 335; 2014 3545 art. 23; 2015 187; 2016 4277 annexe ch. 7; 2018 5343 annexe ch. 7. RO 2020 4995 annexe ch. I]. Voir actuellement la LF du 20 déc. 2019 (RS 520.1).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
 [^5]: RS 811.11
@@ -2055,18 +2055,19 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^72]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
 [^73]: RS 321.0
 [^74]: RS 172.220.1
-[^75]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^75]: Nouvelle expression selon l’annexe ch. II 19 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^77]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^78]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
 [^79]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
 [^80]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^81]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
 [^82]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^83]: [RO 2002 723, 2003 4599 art. 9 ch. 1 5179 art. 24, 2004 4357 art. 7 4955 annexe 3 5299 art. 44, 2005 5099 ch. III 2, 2006 4705 ch. II 35, 2007 389 ch. II, 2009 6667 annexe 36 ch. 3, 2010 5971 ch. I 6, 2011 5227 ch. I 4.5, 2017 487 ch. I 2]
-[^84]: [RO 2002 892, 2010 6099 ch. I 2]
-[^85]: [RO 2004 4357,2009 4291 app. ch. 3, 2010 5971 ch. I 8]
-[^86]: [RO 2004 5299, 2007 6751 app. 2 ch. 2, 2008 4943 ch. I 15, 2009 4291 app. ch. 4 6667 annexe 36 ch. 5, 2010 5971 ch. I 9]
-[^87]: [RO 2003 4609, 2004 5319, 2005 5099, 2007 6751 , 2008 5747 annexe ch. 9, 2009 5887, 2010 5971 ch. I 10, 2011 6183, 2012 3415 6493 annexe 2 ch. 2, 2013 2735 2761 ch. II 3037, 2014 2849, 2017 487 ch. I 3]
-[^88]: [RO 2013 3023]
-[^89]: Les mod. peuvent être consultées au RO 2017 7405.
+[^83]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^84]: [RO 2002 723, 2003 4599 art. 9 ch. 1 5179 art. 24, 2004 4357 art. 7 4955 annexe 3 5299 art. 44, 2005 5099 ch. III 2, 2006 4705 ch. II 35, 2007 389 ch. II, 2009 6667 annexe 36 ch. 3, 2010 5971 ch. I 6, 2011 5227 ch. I 4.5, 2017 487 ch. I 2]
+[^85]: [RO 2002 892, 2010 6099 ch. I 2]
+[^86]: [RO 2004 4357,2009 4291 app. ch. 3, 2010 5971 ch. I 8]
+[^87]: [RO 2004 5299, 2007 6751 app. 2 ch. 2, 2008 4943 ch. I 15, 2009 4291 app. ch. 4 6667 annexe 36 ch. 5, 2010 5971 ch. I 9]
+[^88]: [RO 2003 4609, 2004 5319, 2005 5099, 2007 6751 , 2008 5747 annexe ch. 9, 2009 5887, 2010 5971 ch. I 10, 2011 6183, 2012 3415 6493 annexe 2 ch. 2, 2013 2735 2761 ch. II 3037, 2014 2849, 2017 487 ch. I 3]
+[^89]: [RO 2013 3023]
+[^90]: Les mod. peuvent être consultées au RO 2017 7405.
