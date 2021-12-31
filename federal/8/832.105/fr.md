@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Ordonnance du 14 février 2007 sur la carte d'assuré pour l'assurance obligatoire des soins (OCA)"
 short: "OCA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-101-20090101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-101-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la carte d’assuré pour l’assurance obligatoire des soins
 
 (OCA)
 
-du 14 février 2007 (Etat le 1<sup>er</sup> janvier 2009)
+du 14 février 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -55,7 +55,7 @@ La carte d’assuré doit contenir un microprocesseur autorisant les application
 L’assureur doit imprimer les données suivantes sur la carte d’assuré:
 
 - a. nom et prénom de la personne assurée;
-- b. numéro d’assuré de l’assurance-vieillesse et survivants (AVS);
+- b.[^3] numéro AVS;
 - c. date de naissance de la personne assurée;
 - d. sexe de la personne assurée;
 - e. nom et numéro d’identification de l’assureur (numéro OFSP);
@@ -82,13 +82,13 @@ Il peut également enregistrer électroniquement sur la carte d’assuré les in
 - f. données de la carte européenne d’assurance-maladie.
 - [tab] <sup>3</sup> L’assureur ne peut pas influencer la décision de la personne assurée d’inscrire ou non les indications relatives aux assurances complémentaires visées à l’al. 2, let. e, en accordant à cette personne des avantages ou en la défavorisant.
 
-###### Art. 5 Numéro d’assuré AVS[^3]
+###### Art. 5[^4] Numéro AVS
 
-<sup>1</sup> Avant de délivrer la carte d’assuré, l’assureur est tenu de vérifier le numéro d’assuré AVS auprès du service compétent et, le cas échéant, d’en demander l’attribution.
+<sup>1</sup> Avant de délivrer la carte d’assuré, l’assureur est tenu de vérifier le numéro AVS auprès du service compétent et, le cas échéant, d’en demander l’attribution.
 
-<sup>2</sup> L’assureur doit prendre les mesures de précaution définies à l’art. 50*g* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^4] afin de protéger le numéro d’assuré.
+<sup>2</sup> Il doit prendre les mesures techniques et organisationnelles définies à l’art. 153*d* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^5] afin de protéger le numéro AVS.
 
-<sup>3</sup> Les fournisseurs de prestations annoncent à la Centrale de compensation de l’assurance-vieillesse, survivants et invalidité (CdC) l’utilisation systématique du numéro d’assuré au sens de l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^5]. Ils peuvent désigner un service chargé de remplir cette tâche sous forme d’annonce collective.[^6]
+<sup>3</sup> Les fournisseurs de prestations annoncent à la Centrale de compensation de l’assurance-vieillesse, survivants et invalidité l’utilisation systématique du numéro AVS au sens de l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^6]. Ils peuvent désigner un service chargé de procéder à une annonce collective.
 
 # Section 4 Données au sens de l’art. 42a, al. 4, LAMal
 
@@ -268,10 +268,10 @@ Annexe
 
 [^1]: RS 832.10
 [^2]: RS 832.102
-[^3]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 7 nov. 2007, en vigueur depuis le 1er janv. 2007 (RO 2007 5271).
-[^4]: RS 831.10
-[^5]: RS 831.101
-[^6]: Introduit par le ch. 2 de l’annexe à l’O du 7 nov. 2007, en vigueur depuis le 1er janv. 2007 (RO 2007 5271).
+[^3]: Nouvelle teneur selon l’annexe ch. II 37 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^4]: Nouvelle teneur selon l’annexe ch. II 37 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^5]: RS 831.10
+[^6]: RS 831.101
 [^7]: La mod. peut être consultée au RO 2007 497.
 [^8]: Abrogé par le ch. I de l’O du 26 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 6145).
 [^9]: Introduit par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6145).
