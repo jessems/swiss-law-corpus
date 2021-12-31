@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.251"
 title: "Verordnung über die Fraktionsbeiträge"
 lang: "de"
-version: "2005-05-03"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.251/versions/3680/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.251/versions/5195/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16077"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Fraktionsbeiträge
 
-Vom 27.06.1990 (Stand 03.05.2005)
+Vom 27.06.1990 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -25,14 +25,14 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Die Fraktionen des Kantonsrates erhalten für ihre Tätigkeit eine finanzielle Unterstützung von insgesamt 200'000 Franken pro Jahr.
+<sup>1</sup> Die Fraktionen des Kantonsrates erhalten für ihre Tätigkeit jährlich eine finanzielle Unterstützung. Diese setzt sich aus einem Sockelbeitrag und Kopfbeiträgen zusammen.\*
 
 ###### § 2 Verteilung
 
 <sup>1</sup> Die Fraktionsbeiträge werden wie folgt verteilt:
 
 - a)\* jede Fraktion erhält als Sockelbeitrag 10'000 Franken;
-- b) der verbleibende Betrag wird nach der Zahl der beitragsberechtigten Fraktionsmitglieder auf die Fraktionen verteilt (Kopfbeiträge).
+- b)\* jede Fraktion erhält zusätzlich für jedes beitragsberechtigte Fraktionsmitglied einen Kopfbeitrag von 1'500 Franken.
 
 ###### § 3 Stichtag
 
@@ -48,6 +48,10 @@ beschliesst:
 
 <sup>1</sup> Im Jahre 1990 werden die Fraktionsbeiträge spätestens im November ausgerichtet.
 
+<sup>2</sup> Im Jahre 2021 werden die Fraktionsbeiträge rückwirkend wie folgt angepasst: Der Sockelbeitrag (§ 2 Bst. a) entspricht 8'300 Franken, der Kopfbeitrag (§ 2 Bst. b) 1'500 Franken.\*
+
+<sup>3</sup> Im Jahr 2022 werden die Beiträge für das ganze Jahr gemäss der Änderung vom 15. Dezember 2021 berechnet, unbesehen vom Zeitpunkt des Inkrafttretens der Verordnung.\*
+
 ###### § 6 Inkrafttreten und Geltungsdauer
 
 <sup>1</sup> Dieser Beschluss untersteht dem fakultativen Referendum. Er tritt nach dem unbenützten Ablauf der Referendumsfrist oder nach Annahme durch das Volk mit der Publikation im Amtsblatt in Kraft.
@@ -62,12 +66,20 @@ GS 91, 665
 |---|---|---|---|---|
 | 27.06.1990 | 11.10.1990 | Erlass | Erstfassung | GS 91, 665 |
 | 19.06.2002 | 03.05.2005 | § 2 Abs. 1, a) | geändert | - |
+| 15.12.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | GS 2021, 68 |
+| 15.12.2021 | 01.01.2022 | § 2 Abs. 1, b) | geändert | GS 2021, 68 |
+| 15.12.2021 | 01.01.2022 | § 5 Abs. 2 | eingefügt | GS 2021, 68 |
+| 15.12.2021 | 01.01.2022 | § 5 Abs. 3 | eingefügt | GS 2021, 68 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.1990 | 11.10.1990 | Erstfassung | GS 91, 665 |
+| § 1 Abs. 1 | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 68 |
 | § 2 Abs. 1, a) | 19.06.2002 | 03.05.2005 | geändert | - |
+| § 2 Abs. 1, b) | 15.12.2021 | 01.01.2022 | geändert | GS 2021, 68 |
+| § 5 Abs. 2 | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 68 |
+| § 5 Abs. 3 | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 68 |
 
 [^1]: BGS 121.1.
