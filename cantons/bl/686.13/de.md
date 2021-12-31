@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "686.13"
 title: "Verordnung über die landwirtschaftliche berufliche Grundbildung und die Vorlehre hauswirtschaftlicher Richtung"
 lang: "de"
-version: "2010-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/686.13/versions/255/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/686.13/versions/3276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1856"
 format: "lexwork"
 ---
@@ -13,45 +13,49 @@ format: "lexwork"
 
 Verordnung<br>über die landwirtschaftliche berufliche Grundbildung und die Vorlehre hauswirtschaftlicher Richtung
 
-Vom 15.06.2010 (Stand 01.08.2010)
+Vom 15.06.2010 (Stand 01.01.2022)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 Absatz 1 des Landwirtschaftsgesetzes vom 8. Januar 1998[^1] und § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 2002[^2], beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 46 Abs. 1 des Landwirtschaftsgesetzes vom 8. Januar 1998[^1] und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2],
+
+beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Organisation
+<sup>1</sup> Diese Verordnung regelt die Organisation:
 
-- a. der beruflichen Grundbildung und der strukturierten Weiterbildung des Berufsfeldes Landwirtschaft, mit Ausnahme des Berufes der Weintechnologin / des Weintechnologen.
+- a. der beruflichen Grundbildung und der strukturierten Weiterbildung des Berufsfeldes Landwirtschaft, mit Ausnahme des Berufs der Weintechnologin / des Weintechnologen;
 - b. der Vorlehre hauswirtschaftlicher Richtung.
 
 ###### § 2 Rechtliche Grundlagen
 
-<sup>1</sup> Soweit das Landwirtschaftsgesetz Basel-Landschaft vom 8. Januar 1998[^3], die Dienstordnung vom 22. Dezember 2009[^4] der Volkswirtschafts- und Gesundheitsdirektion und diese Verordnung nichts anderes bestimmen, gilt die Verordnung vom 17. März 2009[^5] für die Berufsbildung.
+<sup>1</sup> Soweit das Landwirtschaftsgesetz Basel-Landschaft vom 8. Januar 1998[^3], die Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion vom 22. Dezember 2009[^4] und diese Verordnung nichts anderes bestimmen, gilt die Verordnung für die Berufsbildung vom 17. März 2009[^5].
 
 ###### § 3 Zuständigkeit
 
-<sup>1</sup> Das Landwirtschaftliche Zentrum Ebenrain (LZE)
+<sup>1</sup> Das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («Der Ebenrain»): \*
 
 - a. führt den Unterricht der beruflichen Grundbildung Landwirtin/Landwirt und der Vorlehre hauswirtschaftlicher Richtung durch;
 - b. kann Teile der beruflichen Grundbildung weiterer Berufe des Berufsfeldes Landwirtschaft durchführen, wenn sich genügend Lernende melden;
-- c. übernimmt für das Berufsfeld Landwirtschaft, ohne Weintechnologie, die Aufgaben, die die Verordnung vom 17. März 2009[^6] über die Berufsbildung dem Amt für Berufsbildung und Berufsberatung (AfBB) zuteilt.
+- c. \* übernimmt für das Berufsfeld Landwirtschaft, ohne Weintechnologie, die Aufgaben, die die Verordnung für die Berufsbildung vom 17. März 2009[^6] der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) zuteilt.
 
-<sup>2</sup> Das AfBB bleibt zuständig für:
+<sup>2</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH bleibt zuständig für: \*
 
 - a. die Organisation und Durchführung von Qualifikationsverfahren,
 - b. die Aufträge für externe Evaluationen,
 - c. die Vertretung im Schulrat,
 - d. die Koordination der Berufsbildung und Berufsberatung sowie der Ausbildungsbeiträge.
 
-<sup>3</sup> Das LZE und das AfBB arbeiten beim Vollzug zusammen.
+<sup>3</sup> Der Ebenrain und die Hauptabteilung Berufsbildung der Dienststelle BMH arbeiten beim Vollzug zusammen. \*
 
-<sup>4</sup> Das LZE erlässt die Hausordnung. Es spricht sich vorher mit dem Hochbauamt und weiteren Diensteinheiten, die auf dem Ebenrain untergebracht sind, ab.
+<sup>4</sup> Der Ebenrain erlässt die Hausordnung. Er spricht sich vorher mit dem Hochbauamt und weiteren Diensteinheiten, die auf dem Ebenrain untergebracht sind, ab. \*
 
 ###### § 4 Schulrat
 
-<sup>1</sup> Zusammensetzung und Aufgaben des Schulrates richten sich nach der Berufsbildungsverordnung[^7].
+<sup>1</sup> Zusammensetzung und Aufgaben des Schulrats richten sich nach der Berufsbildungsverordnung[^7].
 
-<sup>2</sup> Der Dienststellenleiter des LZE wird zu den Sitzungen eingeladen.
+<sup>2</sup> Der Dienststellenleiter des Ebenrains wird zu den Sitzungen eingeladen. \*
 
 <sup>3</sup> Der Schulrat unterbreitet der Volkswirtschafts- und Gesundheitsdirektion Wahlvorschläge für die Schulleitung sowie die Lehrerinnen und Lehrer.
 
@@ -66,13 +70,13 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 Absatz 1 des
 - c. das Pflichtenheft (ohne Sekretariat),
 - d. die Unterrichtsbesuche.
 
-<sup>3</sup> Das LZE regelt die Vertretung in der Konferenz der Schulleitungen der berufsbildenden Schulen.
+<sup>3</sup> Der Ebenrain regelt die Vertretung in der Konferenz der Schulleitungen der berufsbildenden Schulen. \*
 
 ###### § 6 Finanzen
 
-<sup>1</sup> Die Ausgaben und Einnahmen gemäss dieser Verordnung werden in die Rechnung des LZE aufgenommen.
+<sup>1</sup> Die Ausgaben und Einnahmen gemäss dieser Verordnung werden in die Rechnung des Ebenrains aufgenommen. \*
 
-<sup>2</sup> Das Amt für Berufsbildung und Berufsberatung beantragt dem Bundesamt für Berufsbildung und Technologie die Auszahlung der Bundesbeiträge und überweist sie an das LZE.
+<sup>2</sup> Das Amt für Berufsbildung und Berufsberatung beantragt dem Bundesamt für Berufsbildung und Technologie die Auszahlung der Bundesbeiträge und überweist sie an den Ebenrain.
 
 ###### § 7 Schlussbestimmungen
 
@@ -91,19 +95,35 @@ GS 37.0155
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 15.06.2010 | 01.08.2010 | Erlass | Erstfassung | GS 37.0155 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 1, Bst. c. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 4 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 4 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 5 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 6 Abs. 1 | geändert | GS 2021.118 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 15.06.2010 | 01.08.2010 | Erstfassung | GS 37.0155 |
+| § 3 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 1, Bst. c. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 4 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 5 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 6 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 
-[^1]: GS 33.73, SGS 510
-[^2]: GS 34.837, SGS 640
-[^3]: GS 33.73, SGS 510
-[^4]: GS 36.1307, SGS 143.12
-[^5]: GS 36.1022, SGS 681.11
-[^6]: GS 36.1022, SGS 681.11
-[^7]: GS 36.1022, SGS 681.11
-[^8]: GS 34.1027, SGS 647.12
-[^9]: GS 33.172, SGS 686.13
+[^1]: SGS 510
+[^2]: SGS 640
+[^3]: SGS 510
+[^4]: SGS 143.12
+[^5]: SGS 681.11
+[^6]: SGS 681.11
+[^7]: SGS 681.11
+[^8]: SGS 647.12
+[^9]: GS 33.172
