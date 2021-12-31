@@ -4,34 +4,30 @@ sr: "0.631.112.136.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/33"
 title: "Accord du 7 décembre 2004 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale d'Allemagne relatif au Traité du 23 novembre 1964 sur l'inclusion de la commune de Büsingen am Hochrhein dans le territoire douanier suisse concernant la perception et la rétrocession d'une part de la redevance sur le trafic des poids lourds liée aux prestations que la Suisse perçoit sur son territoire national ainsi que sur celui de la commune de Büsingen am Hochrhein (Accord RPLP Büsingen) (avec annexe)"
 lang: "fr"
-version: "2008-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/33/20081119/fr/xml/fedlex-data-admin-ch-eli-cc-2009-33-20081119-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/33/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-33-20220101-fr-xml-2.xml"
 format: "akn"
 ---
-
-0.631.112.136.2 (Etat le 19 novembre 2008)
 
 0.631.112.136.2
 
 RO **2009** 203
 
-Traduction*[^1]*
+Traduction
 
 Accord<br>entre le Conseil fédéral suisse et le Gouvernement<br>de la République fédérale d’Allemagne relatif au Traité<br>du 23 novembre 1964 sur l’inclusion de la commune de Büsingen<br>am Hochrhein dans le territoire douanier suisse concernant<br>la perception et la rétrocession d’une part de la redevance sur le trafic des poids lourds liée aux prestations que la Suisse perçoit sur <br>son territoire national ainsi que sur celui de la commune de Büsingen am Hochrhein
 
 (Accord RPLP Büsingen)
 
-Conclu le 7 décembre 2004
+Conclu le 7 décembre 2004<br>Entré en vigueur par échange de notes le 19 novembre 2008
 
-Entré en vigueur par échange de notes le 19 novembre 2008
-
-(Etat le 19 novembre 2008)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République fédérale d’Allemagne
 
 compte tenu des bonnes relations de voisinage entre la Suisse et la République fédérale d’Allemagne,
 
-considérant le traité du 23 novembre 1964 entre la Confédération suisse et la République fédérale d’Allemagne sur l’inclusion de la commune de Büsingen am Hochrhein dans le territoire douanier suisse[^2] (désigné ci-après «Traité Büsingen»),
+considérant le traité du 23 novembre 1964 entre la Confédération suisse et la République fédérale d’Allemagne sur l’inclusion de la commune de Büsingen am Hochrhein dans le territoire douanier suisse[^1] (désigné ci-après «Traité Büsingen»),
 
 considérant l’introduction d’une redevance sur le trafic des poids lourds liée aux prestations (RPLP) sur le territoire de la Confédération suisse à partir du 1<sup>er</sup> janvier 2001,
 
@@ -49,7 +45,7 @@ sont convenus des dispositions suivantes:
 
 ###### Art. 2 Appareil électronique de saisie
 
-Les véhicules à moteur officiellement admis à la circulation à Büsingen, qui sont passibles de la redevance sur le trafic des poids lourds, ainsi que les tracteurs à sellette légers admis à tirer des remorques de transport, qui sont passibles de la redevance sur le trafic des poids lourds, doivent être équipés, conformément aux dispositions suisses, d’un appareil électronique de saisie du kilométrage approuvé par l’Administration fédérale des douanes.
+Les véhicules à moteur officiellement admis à la circulation à Büsingen, qui sont passibles de la redevance sur le trafic des poids lourds, ainsi que les tracteurs à sellette légers admis à tirer des remorques de transport, qui sont passibles de la redevance sur le trafic des poids lourds, doivent être équipés, conformément aux dispositions suisses, d’un appareil électronique de saisie du kilométrage approuvé par l’Administration fédérale des douanes[^2].
 
 ###### Art. 3 Clé de répartition
 
@@ -67,7 +63,7 @@ Le calcul du montant revenant à la commune de Büsingen s’effectue annuelleme
 
 <sup>3.</sup> La Commission mixte instaurée en vertu de l’art. 41 du Traité Büsingen statue sur le recalcul de la clé de répartition.
 
-###### Art. 6 Echéances
+###### Art. 6 Échéances
 
 <sup>1.</sup> Le paiement à la commune de Büsingen des montants calculés conformément au présent Accord a lieu la première fois pour l’année 2001 et intervient chaque fois le 30 juin de l’année suivante.
 
@@ -79,7 +75,7 @@ Le calcul du montant revenant à la commune de Büsingen s’effectue annuelleme
 
 <sup>2.</sup> Si un différend ne peut être réglé de cette manière, chaque partie contractante peut exiger qu’il soit soumis à un tribunal arbitral pour décision.
 
-<sup>3.</sup> Le tribunal arbitral est composé de cas en cas; chaque partie contractante désigne un membre et ces deux personnes se mettent d’accord sur un représentant d’un Etat tiers comme président, lequel sera désigné par les gouvernements des deux parties contractantes. Les membres doivent être désignés dans les deux mois et le président doit l’être dans les trois mois après que l’une des parties contractantes a communiqué à l’autre qu’elle entend soumettre le différend à un tribunal arbitral.
+<sup>3.</sup> Le tribunal arbitral est composé de cas en cas; chaque partie contractante désigne un membre et ces deux personnes se mettent d’accord sur un représentant d’un État tiers comme président, lequel sera désigné par les gouvernements des deux parties contractantes. Les membres doivent être désignés dans les deux mois et le président doit l’être dans les trois mois après que l’une des parties contractantes a communiqué à l’autre qu’elle entend soumettre le différend à un tribunal arbitral.
 
 <sup>4.</sup> Si les délais mentionnés à l’al. 3 ne sont pas respectés, chacune des parties contractantes peut, si rien d’autre n’a été convenu, demander au président de la Cour internationale de justice de procéder aux nominations nécessaires. Si ce dernier est de la nationalité de l’une des deux parties contractantes ou s’il est empêché pour un tout autre motif, il incombe au vice-président de procéder aux nominations. Si celui-ci est lui aussi de la nationalité de l’une des deux parties contractantes ou s’il est lui aussi empêché, il appartient au membre de la Cour de rang directement inférieur et dont la nationalité ne relève pas de celle de l’une des deux parties contractantes de procéder aux nominations.
 
@@ -99,9 +95,8 @@ Le présent Accord entre en vigueur dès que les parties contractantes se sont m
 
 Fait à Berne, le 7 décembre 2004, en deux exemplaires en langue allemande.
 
-| Pour le<br>Conseil fédéral suisse: | Pour le Gouvernement<br>de la République fédérale d’Allemagne: |
+| Pour le<br>Conseil fédéral suisse: Christoph Bubb | Pour le Gouvernement<br>de la République fédérale d’Allemagne: Frank Elbe |
 |---|---|
-| Christoph Bubb | Frank Elbe |
 
 Annexe
 
@@ -135,8 +130,8 @@ Clé de répartition
 | Somme des deux pays | 14 877 617 662 |  |
 | Part Büsingen | 1 217 662: 14 877 617 662 × 100 | 0,0081845 % |
 
-[^1]: Le texte original allemand est publié, sous le même chiffre, dans l'édition allemande du présent recueil.
-[^2]: RS 0.631.112.136
+[^1]: RS 0.631.112.136
+[^2]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^3]: Compte global de l’Office fédéral de la statistique (OFS) 1988–1997 des dépenses routières: tableau 4: coûts du compte capital 1997.
 [^4]: Indications du Strassenbauamt Konstanz, IV/3951: Kostenrichtwerte für Unterhaltung von Landesstrassen, Staatshaushalt, Strassenbau Kapitel 1004, Seite 125, für das Jahr 2001.
 [^5]: Die verkehrlichen Auswirkungen des bilateralen Landverkehrsabkommens zwischen der Schweiz und der Europäischen Gemeinschaft auf den Strassen- und Schienengüterverkehr, SG DETEC Service d’étude des transports, rapport 2/99, tableau A-3 scénario de base 2001.

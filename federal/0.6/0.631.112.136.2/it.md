@@ -4,34 +4,30 @@ sr: "0.631.112.136.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/33"
 title: "Accordo del 7 dicembre 2004 tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania relativo al Trattato del 23 novembre 1964 sull'inclusione del Comune di Büsingen am Hochrhein nel territorio doganale svizzero, concernente la riscossione e il versamento di una quota parte della tassa sul traffico pesante commisurata alle prestazioni riscossa dalla Svizzera sul suo territorio nazionale e su quello del Comune di Büsingen am Hochrhein (Accordo TTPCP-Büsingen) (con allegato)"
 lang: "it"
-version: "2008-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/33/20081119/it/xml/fedlex-data-admin-ch-eli-cc-2009-33-20081119-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/33/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-33-20220101-it-xml-2.xml"
 format: "akn"
 ---
-
-0.631.112.136.2 (Stato 19 novembre 2008)
 
 0.631.112.136.2
 
 RU **2009** 203
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra il Consiglio federale svizzero e il Governo della Repubblica federale di Germania relativo al Trattato del 23 novembre 1964 sull’inclusione del Comune di Büsingen am Hochrhein nel territorio doganale svizzero, concernente la riscossione e il versamento di una quota parte della tassa sul traffico pesante commisurata alle prestazioni riscossa dalla Svizzera sul suo territorio nazionale e su quello del Comune di Büsingen am Hochrhein
 
 (Accordo TTPCP-Büsingen)
 
-Concluso il 7 dicembre 2004
+Concluso il 7 dicembre 2004<br>Entrato in vigore mediante scambio di note il 19 novembre 2008
 
-Entrato in vigore mediante scambio di note il 19 novembre 2008
-
-(Stato 19 novembre 2008)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica federale di Germania
 
 richiamando i rapporti di buon vicinato tra la Confederazione Svizzera e la Repubblica federale di Germania,
 
-considerando il Trattato del 23 novembre 1964[^2] tra la Confederazione Svizzera e la Repubblica federale di Germania sull’inclusione del Comune di Büsingen am Hochrhein nel territorio doganale svizzero (in seguito designato «Trattato Büsingen»),
+considerando il Trattato del 23 novembre 1964[^1] tra la Confederazione Svizzera e la Repubblica federale di Germania sull’inclusione del Comune di Büsingen am Hochrhein nel territorio doganale svizzero (in seguito designato «Trattato Büsingen»),
 
 considerando l’introduzione di una tassa sul traffico pesante commisurata alle prestazioni (TTPCP) sul territorio della Confederazione Svizzera a partire dal 1° gennaio 2001,
 
@@ -49,7 +45,7 @@ hanno convenuto quanto segue:
 
 ###### Art. 2 Apparecchio elettronico di rilevazione
 
-Per quanto siano assoggettati alla TTPCP o utilizzati per trainare rimorchi di trasporto assoggettati alla TTPCP, i veicoli a motore e i trattori a sella leggeri immatricolati a Büsingen devono essere equipaggiati con un apparecchio elettronico per la rilevazione del chilometraggio riconosciuto dall’Amministrazione federale delle dogane conformemente alle disposizioni svizzere.
+Per quanto siano assoggettati alla TTPCP o utilizzati per trainare rimorchi di trasporto assoggettati alla TTPCP, i veicoli a motore e i trattori a sella leggeri immatricolati a Büsingen devono essere equipaggiati con un apparecchio elettronico per la rilevazione del chilometraggio riconosciuto dall’Amministrazione federale delle dogane[^2] conformemente alle disposizioni svizzere.
 
 ###### Art. 3 Chiave di ripartizione
 
@@ -99,9 +95,8 @@ Il presente Accordo entra in vigore non appena entrambe le Parti contraenti si s
 
 Fatto a Berna in due esemplari in lingua tedesca, il 7 dicembre 2004.
 
-| Per il<br>Consiglio federale svizzero: | Per il Governo<br>della Repubblica federale di Germania: |
+| Per il<br>Consiglio federale svizzero: Christoph Bubb | Per il Governo<br>della Repubblica federale di Germania: Frank Elbe |
 |---|---|
-| Christoph Bubb | Frank Elbe |
 
 Allegato
 
@@ -114,8 +109,8 @@ Chiave di ripartizione
 |  | Percentuali determinanti* | Chiave<br>di ripartizione |
 |---|---|---|
 | Spese di manutenzione della rete viaria | 0,0067795 % | 50 % |
-| Prestazioni chilometriche nel traffico interno,<br>di transito, all’importazione e all’esportazione | <br>0,0081845 % | <br>50 % |
-| Quota parte di Büsingen ad un provento netto pari<br>ad es. a 750 000 000.– CHF: | <br>56 115.– |  |
+| Prestazioni chilometriche nel traffico interno,<br>di transito, all’importazione e all’esportazione | 0,0081845 % | 50 % |
+| Quota parte di Büsingen ad un provento netto pari<br>ad es. a 750 000 000.– CHF: | 56 115.– |  |
 
 * Percentuali determinanti:
 
@@ -133,8 +128,8 @@ Chiave di ripartizione
 | Somma di entrambi i Paesi | 14 877 617 662 |  |
 | Quota parte di Büsingen | 1 217 662: 14 877 617 662 × 100 | 0,0081845 % |
 
-[^1]: Il testo originale ted. è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RS 0.631.112.136
+[^1]: RS 0.631.112.136
+[^2]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
 [^3]: Calcolo globale dell’Ufficio federale di statistica (UST) delle spese per la manutenzione della rete viaria 1988–1997: Tabella 4: Kosten der Kapitalrechnung 1997.
 [^4]: Dati forniti dall’Amministrazione statale delle strade di Costanza, IV/3951: Kostenrichtwerte für Unterhaltung von Landesstrassen, Staatshaushalt, Strassenbau, cap. 1004, pag. 125, per l’anno 2001.
 [^5]: SG–DATEC, Servizio per lo studio dei trasporti, Rapporto 2/99: Die verkehrlichen Auswirkungen des bilateralen Landverkehrsabkommens zwischen der Schweiz und der Europäischen Gemeinschaft auf den Strassen- und Schienengüterverkehr, Tabella A-3 Grundszenario 2001.
