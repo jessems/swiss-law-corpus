@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/309"
 title: "Ordinanza del 10 maggio 2017 sull'approvvigionamento economico del Paese (OAEP)"
 short: "OAEP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-309-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-309-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’approvvigionamento economico del Paese
 
 (OAEP)
 
-del 10 maggio 2017 (Stato 1° gennaio 2021)
+del 10 maggio 2017 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -133,14 +133,14 @@ Il delegato può affidare compiti di approvvigionamento economico del Paese ai s
 - d. Istituto svizzero per gli agenti terapeutici;
 - e. Ufficio federale della sicurezza alimentare e di veterinaria;
 - f. Farmacia dell’esercito;
-- g. Amministrazione federale delle dogane;
+- g. Ufficio federale della dogana e della sicurezza dei confini[^2];
 - h. Ufficio federale dell’ambiente;
 - i. Ufficio federale dei trasporti;
 - j. Ufficio federale delle strade;
 - k. Ufficio federale dell’aviazione civile;
 - l. Ufficio federale delle comunicazioni;
 - m. Ufficio federale dell’energia;
-- n.[^2] Cancelleria federale;
+- n.[^3] Cancelleria federale;
 - o. Sorvegliante dei prezzi.
 
 <sup>2</sup> I servizi di cui al capoverso 1 sono equiparati ai settori specializzati e subordinati al delegato per quanto svolgano compiti di approvvigionamento economico del Paese.
@@ -211,7 +211,7 @@ L’UFAE conclude con i settori economici interessati contratti per la costituzi
 I proprietari delle scorte obbligatorie devono:
 
 - a essere domiciliati sul territorio nazionale o doganale svizzero; e
-- b. essere iscritti nel registro di commercio, fatte salve le prescrizioni dell’ordinanza del 17 ottobre 2007<sup>[^3]</sup> sul registro di commercio.
+- b. essere iscritti nel registro di commercio, fatte salve le prescrizioni dell’ordinanza del 17 ottobre 2007<sup>[^4]</sup> sul registro di commercio.
 
 <sup>2</sup> Devono esercitare in modo permanente un’attività nel ramo economico interessato. Fanno eccezione le imprese la cui attività principale consiste nel costituire e gestire scorte obbligatorie.
 
@@ -252,7 +252,7 @@ L’UFAE può disdire il contratto per la costituzione di scorte obbligatorie:
 
 ###### Art. 20 Obbligo di informare
 
-L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici mettono a disposizione dell’UFAE e delle organizzazioni incaricate di rilasciare i permessi d’esportazione o di censire le persone tenute alla costituzione di scorte, in maniera adeguata, i dati necessari concernenti i permessi e le importazioni, in particolare le dichiarazioni doganali o fiscali.
+L’Ufficio federale della dogana e della sicurezza dei confini e l’Istituto svizzero per gli agenti terapeutici mettono a disposizione dell’UFAE e delle organizzazioni incaricate di rilasciare i permessi d’esportazione o di censire le persone tenute alla costituzione di scorte, in maniera adeguata, i dati necessari concernenti i permessi e le importazioni, in particolare le dichiarazioni doganali o fiscali.
 
 ## Sezione 2: Liberazione di scorte obbligatorie
 
@@ -386,7 +386,7 @@ I diritti di proprietà della Confederazione o dell’impresa terza sulla scorta
 
 I crediti sono soddisfatti nell’ordine seguente:
 
-- a. crediti dei depositari garantiti da un diritto di ritenzione secondo l’articolo 485 del Codice delle obbligazioni[^4];
+- a. crediti dei depositari garantiti da un diritto di ritenzione secondo l’articolo 485 del Codice delle obbligazioni[^5];
 - b. crediti notificati dall’UFAE e dall’impresa terza, tenuto conto dell’importo ammesso;
 - c. crediti dei fondi di garanzia e di istituzioni analoghe con diritto di prelazione immediatamente successivo alla pretesa dell’UFAE o dell’impresa terza;
 - d. crediti di altri creditori con diritto di pegno o di ritenzione successivo alle summenzionate pretese.
@@ -462,28 +462,29 @@ Il DEFR, l’UFAE e i settori specializzati eseguono la presente ordinanza.
 
 Sono abrogati:
 
-- 1. l’ordinanza del 6 luglio 1983[^5] sull’organizzazione dell’approvvigionamento economico del Paese;
-- 2. l’ordinanza del 2 luglio 2003[^6] sui provvedimenti preparatori in materia di approvvigionamento economico del Paese;
-- 3. l’ordinanza del 6 luglio 1983[^7] sulla costituzione di scorte;
-- 4. l’ordinanza del 6 luglio 1983[^8] sul diritto di separazione e di pegno della Confederazione per le scorte obbligatorie;
-- 5. il decreto del Consiglio federale del 12 aprile 1957[^9] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
-- 6. l’ordinanza d’esecuzione del 12 aprile 1957[^10] del decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
-- 7. la tariffa del 30 aprile 1957[^11] delle tasse applicabili al decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
-- 8. il decreto del Consiglio federale del 12 aprile 1957[^12] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali.
+- 1. l’ordinanza del 6 luglio 1983[^6] sull’organizzazione dell’approvvigionamento economico del Paese;
+- 2. l’ordinanza del 2 luglio 2003[^7] sui provvedimenti preparatori in materia di approvvigionamento economico del Paese;
+- 3. l’ordinanza del 6 luglio 1983[^8] sulla costituzione di scorte;
+- 4. l’ordinanza del 6 luglio 1983[^9] sul diritto di separazione e di pegno della Confederazione per le scorte obbligatorie;
+- 5. il decreto del Consiglio federale del 12 aprile 1957[^10] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
+- 6. l’ordinanza d’esecuzione del 12 aprile 1957[^11] del decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
+- 7. la tariffa del 30 aprile 1957[^12] delle tasse applicabili al decreto del Consiglio federale concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali;
+- 8. il decreto del Consiglio federale del 12 aprile 1957[^13] concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali.
 
 ###### Art. 47 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2017.
 
 [^1]: RS 531
-[^2]: Nuovo testo giusta l’all. n. 15 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^3]: RS 221.411
-[^4]: RS 220
-[^5]: [RU 1983 950, 2000 2041, 2001 1443, 2002 1514, 2003 2167 all. n. 1]
-[^6]: [RU 2003 2167]
-[^7]: [RU 1983 956, 1995 1796, 1996 3279, 2001 1448, 2006 5341, 2012 2579]
-[^8]: [RU 1983 963]
-[^9]: [RU 1957 351, 1958 424, 2006 4705 n. II 43, 2015 5413 all. 1 n. 6]
-[^10]: [RU 1957 364]
-[^11]: [RU 1957 393, 1983 476]
-[^12]: [RU 1957 369]
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^3]: Nuovo testo giusta l’all. n. 15 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^4]: RS 221.411
+[^5]: RS 220
+[^6]: [RU 1983 950, 2000 2041, 2001 1443, 2002 1514, 2003 2167 all. n. 1]
+[^7]: [RU 2003 2167]
+[^8]: [RU 1983 956, 1995 1796, 1996 3279, 2001 1448, 2006 5341, 2012 2579]
+[^9]: [RU 1983 963]
+[^10]: [RU 1957 351, 1958 424, 2006 4705 n. II 43, 2015 5413 all. 1 n. 6]
+[^11]: [RU 1957 364]
+[^12]: [RU 1957 393, 1983 476]
+[^13]: [RU 1957 369]

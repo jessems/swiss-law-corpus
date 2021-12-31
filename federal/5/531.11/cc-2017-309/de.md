@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/309"
 title: "Verordnung vom 10. Mai 2017 über die wirtschaftliche Landesversorgung (VWLV)"
 short: "VWLV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-309-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/309/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-309-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die wirtschaftliche Landesversorgung
 
 (VWLV)
 
-vom 10. Mai 2017 (Stand am 1. Januar 2021)
+vom 10. Mai 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -133,14 +133,14 @@ Die oder der Delegierte kann folgende Bundesstellen mit Aufgaben der wirtschaftl
 - d. das Schweizerische Heilmittelinstitut;
 - e. das Bundesamt für Lebensmittelsicherheit und Veterinärwesen;
 - f. die Armeeapotheke;
-- g. die Eidgenössische Zollverwaltung;
+- g. das Bundesamt für Zoll und Grenzsicherheit[^2];
 - h. das Bundesamt für Umwelt;
 - i. das Bundesamt für Verkehr;
 - j. das Bundesamt für Strassen;
 - k. das Bundesamt für Zivilluftfahrt;
 - l. das Bundesamt für Kommunikation;
 - m. das Bundesamt für Energie;
-- n.[^2] die Bundeskanzlei;
+- n.[^3] die Bundeskanzlei;
 - o. den Preisüberwacher.
 
 <sup>2</sup> Soweit die Stellen nach Absatz 1 Aufgaben der wirtschaftlichen Landesversorgung wahrnehmen, sind sie den Fachbereichen gleichgestellt und unterstehen der oder dem Delegierten.
@@ -211,7 +211,7 @@ Das BWL schliesst für die einzelnen Wirtschaftszweige einheitlich lautende Pfli
 Die Pflichtlagerhalter müssen:
 
 - a. im schweizerischen Hoheits- oder Zollgebiet niedergelassen sein; und
-- b. unter Vorbehalt der Vorschriften der Handelsregisterverordnung vom 17. Oktober 2007[^3] im Handelsregister eingetragen sein.
+- b. unter Vorbehalt der Vorschriften der Handelsregisterverordnung vom 17. Oktober 2007[^4] im Handelsregister eingetragen sein.
 
 <sup>2</sup> Sie müssen in ihrem Geschäftszweig dauerhaft tätig sein. Davon ausgenommen sind Unternehmen, die vorwiegend ein Lagerhaltungsgeschäft mit Pflichtlagern betreiben.
 
@@ -252,7 +252,7 @@ Das BWL kann den Pflichtlagervertrag wie folgt kündigen:
 
 ###### Art. 20 Auskunftspflicht
 
-Die Eidgenössische Zollverwaltung und das Schweizerische Heilmittelinstitut stellen dem BWL und den Organisationen, die mit der Erteilung von Einfuhrbewilligungen oder der Erfassung von Lagerpflichtigen beauftragt sind, die nötigen Bewilligungs- und Einfuhrdaten, insbesondere Zoll- und Steuerdeklarationen, in geeigneter Form zur Verfügung.
+Das Bundesamt für Zoll und Grenzsicherheit und das Schweizerische Heilmittelinstitut stellen dem BWL und den Organisationen, die mit der Erteilung von Einfuhrbewilligungen oder der Erfassung von Lagerpflichtigen beauftragt sind, die nötigen Bewilligungs- und Einfuhrdaten, insbesondere Zoll- und Steuerdeklarationen, in geeigneter Form zur Verfügung.
 
 ## 2. Abschnitt: Freigabe von Pflichtlagern
 
@@ -386,7 +386,7 @@ Die Eigentumsansprüche des Bundes oder des Drittunternehmens am Pflichtlager so
 
 Die Forderungen werden in der folgenden Reihenfolge befriedigt:
 
-- a. Forderungen der Lagerhalter mit einem Retentionsrecht nach Artikel 485 des Obligationenrechts[^4];
+- a. Forderungen der Lagerhalter mit einem Retentionsrecht nach Artikel 485 des Obligationenrechts[^5];
 - b. angemeldete Forderungen des BWL oder des Drittunternehmens unter Berücksichtigung des zugelassenen Forderungsbetrags;
 - c. Forderungen der Garantiefonds und ähnlicher Einrichtungen mit einem dem Anspruch des BWL oder des Drittunternehmens unmittelbar nachgehenden Vorzugsrecht;
 - d. Forderungen anderer Gläubiger mit einem den vorerwähnten Ansprüchen nachgehenden Pfand- oder Retentionsrecht.
@@ -462,28 +462,29 @@ Das WBF, das BWL und die Fachbereiche vollziehen diese Verordnung.
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Organisationsverordnung Landesversorgung vom 6. Juli 1983[^5];
-- 2. Verordnung vom 2. Juli 2003[^6] über Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung;
-- 3. Vorratshaltungsverordnung vom 6. Juli 1983[^7];
-- 4. Verordnung vom 6. Juli 1983[^8] über das Aussonderungs- und Pfandrecht des Bundes an Pflichtlagern;
-- 5. Bundesratsbeschluss vom 12. April 1957[^9] betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
-- 6. Vollziehungsverordnung vom 12. April 1957[^10] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
-- 7. Gebührentarif vom 30. April 1957[^11] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
-- 8. Bundesratsbeschluss vom 12. April 1957[^12] über den Schutz von Wertpapieren und ähnlichen Urkunden durch vorsorgliche Massnahmen.
+- 1. Organisationsverordnung Landesversorgung vom 6. Juli 1983[^6];
+- 2. Verordnung vom 2. Juli 2003[^7] über Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung;
+- 3. Vorratshaltungsverordnung vom 6. Juli 1983[^8];
+- 4. Verordnung vom 6. Juli 1983[^9] über das Aussonderungs- und Pfandrecht des Bundes an Pflichtlagern;
+- 5. Bundesratsbeschluss vom 12. April 1957[^10] betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
+- 6. Vollziehungsverordnung vom 12. April 1957[^11] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
+- 7. Gebührentarif vom 30. April 1957[^12] zum Bundesratsbeschluss betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen;
+- 8. Bundesratsbeschluss vom 12. April 1957[^13] über den Schutz von Wertpapieren und ähnlichen Urkunden durch vorsorgliche Massnahmen.
 
 ###### Art. 47 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2017 in Kraft.
 
 [^1]: SR 531
-[^2]: Fassung gemäss Anhang Ziff. 15 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^3]: SR 221.411
-[^4]: SR 220
-[^5]: [AS 1983 950, 2000 2041, 2001 1443, 2002 1514, 2003 2167 Anhang Ziff. 1]
-[^6]: [AS 2003 2167]
-[^7]: [AS 1983 956, 1995 1796, 1996 3279, 2001 1448, 2006 5341, 2012 2579]
-[^8]: [AS 1983 963]
-[^9]: [AS 1957 337, 1958 409, 2006 4705 Ziff. II 43, 2015 5413 Anhang 1 Ziff. 6]
-[^10]: [AS 1957 349]
-[^11]: [AS 1957 379, 1983 476]
-[^12]: [AS 1957 354]
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^3]: Fassung gemäss Anhang Ziff. 15 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^4]: SR 221.411
+[^5]: SR 220
+[^6]: [AS 1983 950; 2000 2041; 2001 1443; 2002 1514; 2003 2167 Anhang Ziff. 1]
+[^7]: [AS 2003 2167]
+[^8]: [AS 1983 956; 1995 1796; 1996 3279; 2001 1448; 2006 5341; 2012 2579]
+[^9]: [AS 1983 963]
+[^10]: [AS 1957 337; 1958 409; 2006 4705 Ziff. II 43; 2015 5413 Anhang 1 Ziff. 6]
+[^11]: [AS 1957 349]
+[^12]: [AS 1957 379; 1983 476]
+[^13]: [AS 1957 354]
