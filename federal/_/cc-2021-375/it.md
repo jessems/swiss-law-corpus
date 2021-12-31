@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Ordinanza del DFI del 14 giugno 2021 sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani
 
-del 14 giugno 2021 (Stato 1° luglio 2021)
+del 14 giugno 2021 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -46,9 +46,11 @@ Nel caso di una riduzione degli importi massimi, il mese determinante per verifi
 
 <sup>3</sup> La percentuale si applica a tutte le economie domestiche di cui all’articolo 10 capoverso 1 lettera b numeri 1 e 2 LPC e all’articolo 9 capoverso 1 lettera b numeri 1 e 2 LPTD.
 
+<sup>4</sup> In deroga ai capoversi 1 e 3, l’importo massimo può essere aumentato all’importo massimo di una regione il cui importo massimo è superiore secondo l’articolo 10 capoverso 1 lettera b numeri 1 e 2 LPC e l’articolo 9 capoverso 1 lettera b numeri 1 e 2 LPTD, a condizione che non sia superato l’aumento massimo del 10 per cento secondo l’articolo 10 capoverso 1<sup>sexies</sup> LPC e l’articolo 9 capoverso 6 LPTD.[^5]
+
 ###### Art. 5
 
-L’ordinanza del DFI del 12 marzo 2020[^5] sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
+L’ordinanza del DFI del 12 marzo 2020[^6] sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
 
 ###### Art. 6
 
@@ -278,7 +280,6 @@ Allegato 1
 | Bühl | 3 |
 | Büren an der Aare | 2 |
 | Champoz | 3 |
-| Clavaleyres | 3 |
 | Corcelles (BE) | 3 |
 | Corgémont | 3 |
 | Cormoret | 3 |
@@ -413,7 +414,6 @@ Allegato 1
 | Moutier | 2 |
 | Muri bei Bern | 2 |
 | Mörigen | 2 |
-| Mötschwil | 3 |
 | Mühleberg | 3 |
 | Münchenbuchsee | 2 |
 | Münchenwiler | 2 |
@@ -435,7 +435,6 @@ Allegato 1
 | Oberhünigen | 3 |
 | Oberlangenegg | 3 |
 | Oberried am Brienzersee | 3 |
-| Obersteckholz | 3 |
 | Oberthal | 3 |
 | Oberwil bei Büren | 3 |
 | Oberwil im Simmental | 3 |
@@ -475,7 +474,6 @@ Allegato 1
 | Rüdtligen-Alchenflüh | 2 |
 | Rüeggisberg | 3 |
 | Rüegsau | 3 |
-| Rümligen | 2 |
 | Rüschegg | 3 |
 | Rüti bei Büren | 3 |
 | Rüti bei Lyssach | 3 |
@@ -583,7 +581,6 @@ Allegato 1
 | Alberswil | 3 |
 | Altbüron | 3 |
 | Altishofen | 2 |
-| Altwis | 3 |
 | Ballwil | 2 |
 | Beromünster | 2 |
 | Buchrain | 2 |
@@ -603,7 +600,6 @@ Allegato 1
 | Ettiswil | 3 |
 | Fischbach | 3 |
 | Flühli | 3 |
-| Gettnau | 3 |
 | Geuensee | 3 |
 | Gisikon | 2 |
 | Greppen | 3 |
@@ -668,7 +664,6 @@ Allegato 1
 | Altdorf (UR) | 2 |
 | Andermatt | 3 |
 | Attinghausen | 2 |
-| Bauen | 3 |
 | Bürglen (UR) | 2 |
 | Erstfeld | 2 |
 | Flüelen | 2 |
@@ -777,8 +772,6 @@ Allegato 1
 
 | Comune | Regione |
 |---|---|
-| Alterswil | 3 |
-| Arconciel | 2 |
 | Attalens | 2 |
 | Auboranges | 3 |
 | Autigny | 3 |
@@ -787,6 +780,7 @@ Allegato 1
 | Belfaux | 2 |
 | Belmont-Broye | 3 |
 | Billens-Hennens | 3 |
+| Bois-d'Amont | 3 |
 | Bossonnens | 2 |
 | Botterens | 3 |
 | Broc | 2 |
@@ -794,7 +788,6 @@ Allegato 1
 | Bulle | 2 |
 | Bösingen | 2 |
 | Chapelle (Glâne) | 3 |
-| Cheiry | 3 |
 | Cheyres-Châbles | 3 |
 | Châtel-Saint-Denis | 2 |
 | Châtel-sur-Montsalvens | 3 |
@@ -813,14 +806,11 @@ Allegato 1
 | Düdingen | 2 |
 | Echarlens | 2 |
 | Ecublens (FR) | 3 |
-| Ependes (FR) | 3 |
 | Estavayer | 2 |
 | Ferpicloz | 2 |
 | Fribourg | 2 |
 | Fräschels | 3 |
 | Fétigny | 3 |
-| Galmiz | 3 |
-| Gempenach | 3 |
 | Gibloux | 3 |
 | Giffers | 2 |
 | Givisiez | 2 |
@@ -872,8 +862,8 @@ Allegato 1
 | Pont-en-Ogoz | 3 |
 | Pont-la-Ville | 3 |
 | Ponthaux | 3 |
-| Prez | 3 |
 | Prévondavaux | 3 |
+| Prez | 3 |
 | Rechthalten | 3 |
 | Remaufens | 2 |
 | Riaz | 2 |
@@ -884,16 +874,14 @@ Allegato 1
 | Saint-Martin (FR) | 3 |
 | Schmitten (FR) | 2 |
 | Semsales | 3 |
-| Senèdes | 3 |
 | Siviriez | 3 |
 | Sorens | 3 |
-| St. Antoni | 3 |
 | St. Silvester | 3 |
 | St. Ursen | 3 |
 | Surpierre | 3 |
 | Sâles | 3 |
 | Sévaz | 3 |
-| Tafers | 2 |
+| Tafers | 3 |
 | Tentlingen | 2 |
 | Torny | 3 |
 | Treyvaux | 2 |
@@ -953,7 +941,6 @@ Allegato 1
 | Gretzenbach | 2 |
 | Grindel | 3 |
 | Gunzgen | 3 |
-| Gänsbrunnen | 3 |
 | Günsberg | 3 |
 | Halten | 2 |
 | Hauenstein-Ifenthal | 3 |
@@ -1003,7 +990,6 @@ Allegato 1
 | Rickenbach (SO) | 2 |
 | Riedholz | 2 |
 | Rodersdorf | 3 |
-| Rohr (SO) | 3 |
 | Rüttenen | 2 |
 | Schnottwil | 3 |
 | Schönenwerd | 2 |
@@ -1017,7 +1003,7 @@ Allegato 1
 | Unterramsern | 3 |
 | Walterswil (SO) | 2 |
 | Wangen bei Olten | 2 |
-| Welschenrohr | 3 |
+| Welschenrohr-Gänsbrunnen | 3 |
 | Winznau | 2 |
 | Wisen (SO) | 3 |
 | Witterswil | 2 |
@@ -1291,7 +1277,6 @@ Allegato 1
 | Calanca | 3 |
 | Cama | 3 |
 | Castaneda | 3 |
-| Casti-Wergenstein | 3 |
 | Cazis | 2 |
 | Celerina/Schlarigna | 3 |
 | Chur | 2 |
@@ -1301,7 +1286,6 @@ Allegato 1
 | Disentis/Mustér | 3 |
 | Domat/Ems | 2 |
 | Domleschg | 3 |
-| Donat | 3 |
 | Falera | 3 |
 | Felsberg | 2 |
 | Ferrera | 3 |
@@ -1313,17 +1297,15 @@ Allegato 1
 | Fürstenau | 3 |
 | Grono | 3 |
 | Grüsch | 3 |
-| Haldenstein | 2 |
 | Ilanz/Glion | 2 |
 | Jenaz | 3 |
 | Jenins | 3 |
-| Klosters-Serneus | 2 |
+| Klosters | 2 |
 | Küblis | 3 |
-| La Punt-Chamues-ch | 3 |
+| La Punt Chamues-ch | 3 |
 | Laax | 3 |
 | Landquart | 2 |
 | Lantsch/Lenz | 3 |
-| Lohn (GR) | 3 |
 | Lostallo | 3 |
 | Lumnezia | 3 |
 | Luzein | 3 |
@@ -1331,9 +1313,9 @@ Allegato 1
 | Maienfeld | 3 |
 | Malans | 3 |
 | Masein | 3 |
-| Mathon | 3 |
 | Medel (Lucmagn) | 3 |
 | Mesocco | 3 |
+| Muntogna da Schons | 3 |
 | Obersaxen Mundaun | 3 |
 | Pontresina | 2 |
 | Poschiavo | 2 |
@@ -1395,9 +1377,7 @@ Allegato 1
 | Arni (AG) | 2 |
 | Auenstein | 2 |
 | Auw | 3 |
-| Bad Zurzach | 2 |
 | Baden | 2 |
-| Baldingen | 3 |
 | Beinwil (Freiamt) | 3 |
 | Beinwil am See | 2 |
 | Bellikon | 2 |
@@ -1413,6 +1393,7 @@ Allegato 1
 | Boniswil | 3 |
 | Boswil | 3 |
 | Bottenwil | 3 |
+| Böztal | 3 |
 | Bremgarten (AG) | 2 |
 | Brittnau | 2 |
 | Brugg | 2 |
@@ -1420,10 +1401,8 @@ Allegato 1
 | Buchs (AG) | 2 |
 | Burg (AG) | 2 |
 | Buttwil | 3 |
-| Böbikon | 3 |
 | Böttstein | 2 |
 | Bözberg | 3 |
-| Bözen | 3 |
 | Bünzen | 2 |
 | Büttikon | 2 |
 | Densbüren | 3 |
@@ -1432,12 +1411,10 @@ Allegato 1
 | Dottikon | 2 |
 | Döttingen | 2 |
 | Dürrenäsch | 3 |
-| Effingen | 3 |
 | Eggenwil | 2 |
 | Egliswil | 3 |
 | Ehrendingen | 2 |
 | Eiken | 2 |
-| Elfingen | 3 |
 | Endingen | 2 |
 | Ennetbaden | 2 |
 | Erlinsbach (AG) | 2 |
@@ -1463,13 +1440,11 @@ Allegato 1
 | Hirschthal | 2 |
 | Holderbank (AG) | 2 |
 | Holziken | 2 |
-| Hornussen | 3 |
 | Hunzenschwil | 2 |
 | Hägglingen | 2 |
 | Islisberg | 3 |
 | Jonen | 2 |
 | Kaiseraugst | 2 |
-| Kaiserstuhl | 2 |
 | Kaisten | 3 |
 | Kallern | 3 |
 | Killwangen | 2 |
@@ -1526,18 +1501,15 @@ Allegato 1
 | Othmarsingen | 2 |
 | Reinach (AG) | 2 |
 | Reitnau | 3 |
-| Rekingen (AG) | 3 |
 | Remetschwil | 2 |
 | Remigen | 3 |
 | Rheinfelden | 2 |
-| Rietheim | 2 |
 | Riniken | 2 |
 | Rothrist | 3 |
 | Rottenschwil | 3 |
 | Rudolfstetten-Friedlisberg | 2 |
 | Rupperswil | 2 |
 | Rüfenach | 2 |
-| Rümikon | 3 |
 | Safenwil | 2 |
 | Sarmenstorf | 3 |
 | Schafisheim | 2 |
@@ -1584,7 +1556,6 @@ Allegato 1
 | Widen | 2 |
 | Wiliberg | 3 |
 | Windisch | 2 |
-| Wislikofen | 3 |
 | Wittnau | 3 |
 | Wohlen (AG) | 2 |
 | Wohlenschwil | 2 |
@@ -1596,6 +1567,7 @@ Allegato 1
 | Zetzwil | 3 |
 | Zofingen | 2 |
 | Zufikon | 2 |
+| Zurzach | 2 |
 | Zuzgen | 3 |
 
 ## Turgovia
@@ -1709,7 +1681,6 @@ Allegato 1
 | Bodio | 3 |
 | Bosco/Gurin | 3 |
 | Breggia | 3 |
-| Brione (Verzasca) | 3 |
 | Brione sopra Minusio | 2 |
 | Brissago | 2 |
 | Brusino Arsizio | 3 |
@@ -1728,14 +1699,11 @@ Allegato 1
 | Coldrerio | 2 |
 | Collina d’Oro | 2 |
 | Comano | 2 |
-| Corippo | 3 |
-| Croglio | 2 |
 | Cugnasco-Gerra | 2 |
 | Cureglia | 2 |
 | Curio | 2 |
 | Dalpe | 3 |
 | Faido | 3 |
-| Frasco | 3 |
 | Gambarogno | 3 |
 | Giornico | 3 |
 | Gordola | 2 |
@@ -1763,7 +1731,6 @@ Allegato 1
 | Miglieglia | 3 |
 | Minusio | 2 |
 | Monteceneri | 2 |
-| Monteggio | 2 |
 | Morbio Inferiore | 2 |
 | Morcote | 3 |
 | Muralto | 2 |
@@ -1778,7 +1745,6 @@ Allegato 1
 | Personico | 3 |
 | Pollegio | 3 |
 | Ponte Capriasca | 2 |
-| Ponte Tresa | 2 |
 | Porza | 2 |
 | Prato (Leventina) | 3 |
 | Pura | 2 |
@@ -1790,18 +1756,17 @@ Allegato 1
 | Sant’Antonino | 2 |
 | Savosa | 2 |
 | Serravalle | 3 |
-| Sessa | 2 |
-| Sonogno | 3 |
 | Sorengo | 2 |
 | Stabio | 2 |
 | Tenero-Contra | 2 |
 | Terre di Pedemonte | 2 |
 | Torricella-Taverne | 2 |
+| Tresa | 2 |
 | Vacallo | 2 |
 | Vernate | 2 |
+| Verzasca | 3 |
 | Vezia | 2 |
 | Vico Morcote | 3 |
-| Vogorno | 3 |
 
 ## Vaud
 
@@ -1811,7 +1776,6 @@ Allegato 1
 | Agiez | 3 |
 | Aigle | 2 |
 | Allaman | 2 |
-| Apples | 3 |
 | Arnex-sur-Nyon | 3 |
 | Arnex-sur-Orbe | 3 |
 | Arzier-Le Muids | 2 |
@@ -1831,7 +1795,6 @@ Allegato 1
 | Bettens | 3 |
 | Bex | 2 |
 | Bioley-Magnoux | 3 |
-| Bioley-Orjulaz | 3 |
 | Bière | 3 |
 | Blonay | 2 |
 | Bofflens | 3 |
@@ -1853,7 +1816,6 @@ Allegato 1
 | Bursins | 2 |
 | Burtigny | 3 |
 | Bussigny | 2 |
-| Bussy-Chardonney | 3 |
 | Bussy-sur-Moudon | 3 |
 | Chamblon | 2 |
 | Champagne | 3 |
@@ -1889,8 +1851,7 @@ Allegato 1
 | Corseaux | 2 |
 | Corsier-sur-Vevey | 2 |
 | Cossonay | 2 |
-| Cottens (VD) | 3 |
-| Crans-près-Céligny | 2 |
+| Crans (VD) | 2 |
 | Crassier | 2 |
 | Crissier | 2 |
 | Cronay | 3 |
@@ -1946,6 +1907,7 @@ Allegato 1
 | Grandson | 2 |
 | Grens | 2 |
 | Gryon | 3 |
+| Hautemorges | 3 |
 | Henniez | 3 |
 | Hermenches | 3 |
 | Jongny | 2 |
@@ -1996,7 +1958,6 @@ Allegato 1
 | Montagny-près-Yverdon | 2 |
 | Montanaire | 3 |
 | Montcherand | 3 |
-| Montherod | 3 |
 | Montilliez | 3 |
 | Montpreveyres | 3 |
 | Montreux | 2 |
@@ -2021,7 +1982,6 @@ Allegato 1
 | Orzens | 3 |
 | Oulens-sous-Echallens | 3 |
 | Pailly | 3 |
-| Pampigny | 3 |
 | Paudex | 2 |
 | Payerne | 2 |
 | Penthalaz | 2 |
@@ -2042,7 +2002,6 @@ Allegato 1
 | Rances | 3 |
 | Renens (VD) | 2 |
 | Rennaz | 2 |
-| Reverolle | 3 |
 | Rivaz | 2 |
 | Roche (VD) | 2 |
 | Rolle | 2 |
@@ -2075,7 +2034,6 @@ Allegato 1
 | Sullens | 3 |
 | Suscévaz | 3 |
 | Syens | 3 |
-| Sévery | 3 |
 | Tannay | 2 |
 | Tartegnin | 2 |
 | Tolochenaz | 2 |
@@ -2128,7 +2086,6 @@ Allegato 1
 | Ardon | 2 |
 | Ausserberg | 3 |
 | Ayent | 2 |
-| Bagnes | 2 |
 | Baltschieder | 2 |
 | Bellwald | 3 |
 | Bettmeralp | 3 |
@@ -2143,7 +2100,6 @@ Allegato 1
 | Chalais | 2 |
 | Chamoson | 3 |
 | Champéry | 3 |
-| Charrat | 2 |
 | Chippis | 2 |
 | Collombey-Muraz | 2 |
 | Collonges | 3 |
@@ -2185,13 +2141,13 @@ Allegato 1
 | Martigny | 2 |
 | Martigny-Combe | 2 |
 | Massongex | 2 |
-| Miège | 2 |
 | Mont-Noble | 3 |
 | Monthey | 2 |
 | Mörel-Filet | 3 |
 | Naters | 2 |
 | Nendaz | 2 |
 | Niedergesteln | 2 |
+| Noble-Contrée | 2 |
 | Oberems | 3 |
 | Obergoms | 3 |
 | Orsières | 3 |
@@ -2230,16 +2186,14 @@ Allegato 1
 | Törbel | 3 |
 | Unterbäch | 3 |
 | Val-d’Illiez | 3 |
+| Val de Bagnes | 2 |
 | Varen | 3 |
-| Venthône | 2 |
 | Vernayaz | 2 |
 | Vex | 3 |
-| Veyras | 2 |
 | Veysonnaz | 3 |
 | Vionnaz | 2 |
 | Visp | 2 |
 | Visperterminen | 3 |
-| Vollèges | 3 |
 | Vouvry | 2 |
 | Vérossaz | 3 |
 | Vétroz | 2 |
@@ -2254,7 +2208,6 @@ Allegato 1
 |---|---|
 | Boudry | 2 |
 | Brot-Plamboz | 3 |
-| Corcelles-Cormondrèche | 2 |
 | Cornaux | 2 |
 | Cortaillod | 2 |
 | Cressier (NE) | 2 |
@@ -2270,19 +2223,16 @@ Allegato 1
 | Le Cerneux-Péquignot | 3 |
 | Le Landeron | 2 |
 | Le Locle | 2 |
-| Les Brenets | 2 |
 | Les Planchettes | 3 |
 | Les Ponts-de-Martel | 3 |
 | Les Verrières | 3 |
 | Lignières | 3 |
 | Milvignes | 2 |
 | Neuchâtel | 2 |
-| Peseux | 2 |
 | Rochefort | 3 |
 | Saint-Blaise | 2 |
 | Val-de-Ruz | 2 |
 | Val-de-Travers | 2 |
-| Valangin | 3 |
 
 ## Ginevra
 
@@ -2336,7 +2286,7 @@ Allegato 1
 
 ## Giura
 
-| Comune | Regioni |
+| Comune | Regione |
 |---|---|
 | Alle | 3 |
 | Basse-Allaine | 3 |
@@ -2398,8 +2348,25 @@ Allegato 2
 
 # Importi massimi dei Comuni
 
+## Basilea Città
+
+| Comune | Importi massimi (in franchi) |
+|---|---|
+| Bettingen | 1 persona: 16 440 2 persone: 19 440 3 persone: 21 600 4 persone e più: 23 520 |
+| Riehen | 1 persona: 16 440 2 persone: 19 440 3 persone: 21 600 4 persone e più: 23 520 |
+
+## Neuchâtel
+
+| Comune | Importi massimi (in franchi) |
+|---|---|
+| La Chaux-de-Fonds | 1 persona: 14 316 2 persone: 17 016 3 persone: 18 636 4 persone e più: 20 256 |
+| Le Locle | 1 persona: 14 316 2 persone: 17 016 3 persone: 18 636 4 persone e più: 20 256 |
+| Val-de-Ruz | 1 persona: 15 108 2 persone: 17 964 3 persone: 19 668 4 persone e più: 21 384 |
+| Val-de-Travers | 1 persona: 14 316 2 persone: 17 016 3 persone: 18 636 4 persone e più: 20 256 |
+
 [^1]: RS 831.30
 [^2]: RS 831.301
 [^3]: RS 837.2
 [^4]: RS 831.21
-[^5]: [RU 2020 1281, 6291]
+[^5]: Introdotto dal n. I dell’O del DFI dell’11 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 740).
+[^6]: [RU 2020 1281, 6291]
