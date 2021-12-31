@@ -4,8 +4,8 @@ sr: "680.114"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/569"
 title: "Ordinanza del DFF del 15 settembre 2017 concernente gli ammanchi e le perdite di bevande distillate ammessi in franchigia d'imposta (Ordinanza concernente gli ammanchi di alcol)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/569/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-569-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/569/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-569-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza del DFF<br>concernente gli ammanchi e le perdite di bevande distillate
 
 (Ordinanza concernente gli ammanchi di alcol)
 
-del 15 settembre 2017 (Stato 1° gennaio 2018)
+del 15 settembre 2017 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale delle finanze (DFF),
 
-visti gli articoli 41 capoverso 2 e 64 capoverso 4 dell’ordinanza <br>del 15 settembre 2017[^1] sull’alcol,
+visti gli articoli 41 capoverso 2 e 64 capoverso 4 dell’ordinanza del 15 settembre 2017[^1] sull’alcol,
 
 ordina:
 
@@ -40,7 +40,7 @@ La presente ordinanza stabilisce:
 
 ###### Art. 3 Superamento dei valori forfettari
 
-Se a causa di particolari metodi di produzione o di immagazzinamento si può comprovare il superamento regolare dei valori forfettari, l’Amministrazione federale delle dogane può, su richiesta, concordare altri valori con la persona autorizzata.
+Se a causa di particolari metodi di produzione o di immagazzinamento si può comprovare il superamento regolare dei valori forfettari, l’Ufficio federale della dogana e della sicurezza dei confini[^2] può, su richiesta, concordare altri valori con la persona autorizzata.
 
 ###### Art. 4 Deduzione degli ammanchi e delle perditedalla quantità di bevande distillate determinante ai fini dell’imposizione
 
@@ -48,7 +48,7 @@ Nel calcolo della quantità di bevande distillate determinante ai fini dell’im
 
 ###### Art. 5 Abrogazione di un altro atto normativo
 
-L’ordinanza del 10 giugno 1997[^2] concernente gli ammanchi massimi di bevande distillate nei depositi fiscali e nei depositi sigillati, ammessi in franchigia d’imposta,<sup></sup>è abrogata.
+L’ordinanza del 10 giugno 1997[^3] concernente gli ammanchi massimi di bevande distillate nei depositi fiscali e nei depositi sigillati, ammessi in franchigia d’imposta,<sup></sup>è abrogata.
 
 ###### Art. 6 Entrata in vigore
 
@@ -60,19 +60,19 @@ Allegato
 
 # Ammanchi di bevande spiritose
 
-| Processo di produzione | Valore forfettario (in %) |
+| Processo di produzione | Valore <br>forfettario (in %) |
 |---|---|
-| Produzione | **2** |
-| Parametro: Quantità prodotta secondo il rapporto sulla produzione |  |
-| **Trasformazione:** |  |
-| **fabbricazione, distillazione, macerazione** | **5** |
-| Parametro: quantità trasformata secondo il rapporto sulla trasformazione |  |
-| **Imbottigliamento in recipienti** per la vendita al minuto | 2 |
-| Parametro: quantità versata nei recipienti secondo il rapporto sull’imbottigliamento |  |
-| **Immagazzinamento** |  |
+| Produzione | 2 |
+| Parametro:<br>Quantità prodotta secondo il rapporto sulla produzione |  |
+| Trasformazione:<br>fabbricazione, distillazione, macerazione | 5 |
+| Parametro:<br>quantità trasformata secondo il rapporto sulla trasformazione |  |
+| Imbottigliamento in recipienti<br>per la vendita al minuto | 2 |
+| Parametro:<br>quantità versata nei recipienti secondo il rapporto sull’imbottigliamento |  |
+| Immagazzinamento |  |
 | **Immagazzinamento in botti di legno** | **5** |
 | **Immagazzinamento di prodotto sfuso** | **1** |
-| Parametro: inventario annuo medio |  |
+| Parametro:<br>inventario annuo medio |  |
 
 [^1]: RS 680.11
-[^2]: [RU 1997 1477, 1999 1810]
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^3]: [RU 1997 1477, 1999 1810]
