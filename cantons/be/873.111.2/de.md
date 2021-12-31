@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.111.2"
 title: "Prämientarif der Gebäudeversicherung"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/101442/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19766"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 873.111.2
 
 Prämientarif der Gebäudeversicherung
-vom 20.11.2014 (Stand 01.04.2015)
+vom 20.11.2014 (Stand 01.01.2022)
 
 Die Gebäudeversicherung des Kantons Bern (GVB),
 gestützt auf Artikel 15 des Gesetzes vom 9. Juni 2010 über die Gebäudeversicherung (GVG)1),
@@ -30,16 +30,16 @@ anwendbar.
 
 Massgebend für die Prämienbemessung der Gebäude sind namentlich ihre
 Zweckbestimmung, Bauart und Grösse sowie ihre besonderen Brand- und Elementarrisiken.
-3
-
 Die konkrete Bemessung der Prämie für ein Gebäude ergibt sich aus den
 nachfolgenden Tarifpositionen. Gebäude mit Zweckbestimmungen, die im vorliegenden Tarif nicht aufgeführt sind, werden aufgrund vergleichbarer Zweckbestimmungen und in Berücksichtigung von Absatz 2 vorstehend tarifiert.
+3
+
 4
 
 Auf der Versicherungsprämie ist die eidgenössische Stempelsteuer geschuldet. Keine Stempelsteuer wird erhoben auf der Präventionsabgabe für Feuerund Elementarschäden. Der Verwaltungsrat setzt jährlich die Höhe der Präventionsabgabe fest.
+Artfremde Nutzungen eines Gebäudes werden bei der Tarifierung nur berücksichtigt, wenn sie mehr als 20 Prozent des Gesamtvolumens ausmachen.
 5
 
-Artfremde Nutzungen eines Gebäudes werden bei der Tarifierung nur berücksichtigt, wenn sie mehr als 20 Prozent des Gesamtvolumens ausmachen.
 Art. 2
 Grund- und Zuschlagsprämie
 1
@@ -49,11 +49,10 @@ Bauart und der Gebäudekategorie richtet.
 
 Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt, so wird überdies
 ein Prämienzuschlag erhoben. Wirkt sich die erhöhte Schadengefahr auf Nachbargebäude aus, so ist der Prämienzuschlag auch für diese zu entrichten.
-1)
-
 BSG 873.11
 * Änderungstabellen am Schluss des Erlasses
 15-24
+1)
 
 873.111.2
 
@@ -66,31 +65,31 @@ Die Grundprämien werden gemäss Anhang 1 erhoben.
 2
 
 Als massiv gelten Gebäude, deren Umfassungswände, Dachflächen, Tragkonstruktionen und Decken flächenmässig und als Ganzes zu mindestens 4/5
-aus nicht brennbaren Baustoffen oder Bauelementen bestehen, die feuerhemmend (F 30) sind.
+aus nicht brennbaren Baustoffen oder Bauelementen bestehen, die feuerhemmend (REI 30) sind. *
+Alle nicht unter Absatz 2 vorstehend fallende Gebäude gelten als nicht massiv.
 3
 
-Alle nicht unter Absatz 2 vorstehend fallende Gebäude gelten als nicht massiv.
 4
 
-Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung
-des Schadenverlaufs, kann die GVB die Grundprämiensätze erhöhen oder ermässigen.
+Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs, kann die GVB die Grundprämiensätze erhöhen
+oder ermässigen.
 Art. 4
 Zuschlagsprämie
 1
 Die Prämienzuschläge werden gemäss nachstehenden Zuschlagstarifen erhoben.
-2
-
 Für Gebäude mit einem Versicherungswert bis zu zehn Millionen Franken gilt
 die vereinfachte Zuschlagstarifierung (Anhang 2). Dabei richtet sich die Zuschlagsprämie nach der Bauart, der Zweckbestimmung und dem Brandschutzstandard des entsprechenden Gebäudes. Für Spezialrisiken (SR) bis zu zehn
 Millionen Franken Versicherungswert gilt Anhang 3.
+2
+
 3
 
 Für Gebäude mit einem Versicherungswert von mehr als zehn Millionen Franken ist der Grosstarif anwendbar (Anhang 4). Dabei richtet sich die Zuschlagsprämie nach der Zweckbestimmung, der Grösse und dem Brandrisikokennwert
 r (Anhang 5) des betreffenden Gebäudes.
+Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs, kann die GVB die Zuschlagsprämien erhöhen oder
+ermässigen.
 4
 
-Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung
-des Schadenverlaufs, kann die GVB die Zuschlagsprämien erhöhen oder ermässigen.
 Art. 5
 Bauversicherung
 1
@@ -109,10 +108,10 @@ Dem nachfolgenden Tarif (Anhänge 1 bis 10) liegt der ordentliche GVBSelbstbehal
 
 Sofern weiter gehende Selbstbehalte gewünscht werden, wird auf der entsprechenden Bruttoprämie des Gebäudes ein Rabatt gemäss Anhang 7
 gewährt.
-3
-
 Aus wichtigen Gründen, namentlich infolge hoher Schadenbelastung oder
 Schadenfrequenz, kann die GVB höhere Selbstbehalte verfügen.
+3
+
 Art. 7
 Gewinnbeteiligung
 1
@@ -165,11 +164,10 @@ Die konkrete Bemessung dieser Zuschläge richtet sich nach den Schadenrisiken.
 2
 
 Die GVB kann sowohl bei den Grundprämien wie auch bei den Prämienzuschlägen im Einzelfall Rabatte gewähren, wenn sich diese aus wichtigen Gründen, namentlich aufgrund der Risikobeurteilung, aufdrängen.
+Zuschlagsprämien für Dienstleistungen und Produkte, die in diesem Tarif
+nicht ausdrücklich erwähnt sind, werden aufgrund der damit verbundenen Risiken und Kosten bemessen.
 3
 
-Zuschlagsprämien für Dienstleistungen und Produkte, die in diesem Tarif nicht
-ausdrücklich erwähnt sind, werden aufgrund der damit verbundenen Risiken
-und Kosten bemessen.
 Art. 9
 Prämienanpassungen
 1
@@ -199,10 +197,10 @@ Die Prämien werden auf den Versicherungswerten gemäss Artikel 12 und Artikel 1
 
 Die Prämien sind innert 30 Tagen nach ihrer Fälligkeit zu bezahlen.
 
-3
-
 Wird die Prämie nicht fristgerecht bezahlt, ist die Eigentümerin oder der
 Eigentümer zu mahnen. In besonderen Fällen kann die Mahnung unterbleiben.
+3
+
 4
 
 Die GVB verrechnet einen marktüblichen Verzugszins ab Ablauf der Mahnfrist.
@@ -210,9 +208,8 @@ Art. 11
 Baukostenindex
 1
 Der vorliegende Tarif basiert auf einem Baukostenindex von 194 Punkten.
-2
-
 Die GVB kann diesen Tarif der Veränderung des Baukostenindexes entsprechend anpassen.
+2
 
 5
 
@@ -250,18 +247,28 @@ Der Sekretär: Pulver
 Änderungstabelle - nach Beschluss
 Beschluss
 20.11.2014
+03.06.2021
+03.06.2021
 
 Inkrafttreten
 01.01.2011
+01.01.2022
+01.01.2022
 
 Element
 Erlass
+Art. 3 Abs. 2
+Anhang 07
 
 Änderung
 Erstfassung
+geändert
+Inhalt geändert
 
 BAG-Fundstelle
 15-24
+22-068
+22-068
 
 7
 
@@ -270,18 +277,28 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 2
+Anhang 07
 
 Beschluss
 20.11.2014
+03.06.2021
+03.06.2021
 
 Inkrafttreten
 01.01.2011
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
+geändert
+Inhalt geändert
 
 BAG-Fundstelle
 15-24
+22-068
+22-068
 
 1
 
@@ -1181,49 +1198,55 @@ ab Baubeginn geschuldet. Der Versicherungsschutz beginnt frühestens zum Zeitpun
 873.111.2-A7
 
 Anhang 7 zu Artikel 6 Absatz 2
-(Stand 01.04.2015)
+(Stand 01.01.2022)
 
 Spezielle Konditionen bei Vereinbarung eines Selbstbehaltes
-Selbstbehalt je Objekt und Ereignis bei Feuer- und
-Elementarschäden
-
-Rabatt
-
+Selbstbehalt je Objekt und Ereignis bei Feuer- und Rabatt auf der VersicherungsElementarschäden
+prämie
 CHF
 
 1 000.00
 
-4%
+10%
 
 CHF
 
 3 000.00
 
-6%
+12%
 
 CHF
 
 5 000.00
 
-9%
+15%
 
 CHF 10 000.00
 
-12%
+18%
 
 CHF 20 000.00
 
-15%
+21%
 
 CHF 50 000.00
 
-20%
+26%
 
 CHF 100 000.00
 
-25%
+31%
 
-Von der oben erwähnten Tabelle abweichende Selbstbehalte bleiben vorbehalten.
+CHF 200 000.00
+
+37%
+
+CHF 300 000.00
+
+43%
+
+Der Selbstbehalt wird auf maximal 1% der Portefeuillesumme oder CHF 300’000 begrenzt. Dabei ist der tiefere der beiden Werte massgebend.
+Der Rabatt gilt nicht für die in der Prämie enthaltene Präventionsabgabe.
 
 1
 

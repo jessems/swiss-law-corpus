@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.111.2"
 title: "Prämientarif der Gebäudeversicherung"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/101442/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19766"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 873.111.2
 
 Tarif des primes de l'assurance immobilière
-du 20.11.2014 (état au 01.04.2015)
+du 20.11.2014 (état au 01.01.2022)
 
 L’Assurance immobilière du canton de Berne (AIB),
 vu l’article 15 de la loi du 9 juin 2010 sur l’assurance immobilière (LAIm) 1),
@@ -31,22 +31,19 @@ I'AlB.
 Lʼaffectation, le genre de construction et la grandeur des bâtiments, ainsi que
 leurs risques particuliers d'incendies et leur exposition aux dommages dus aux
 éléments naturels sont notamment déterminants pour le calcul des primes.
+Le calcul concret de la prime pour un bâtiment résulte des positions tarifaires
+ci-après. Les bâtiments dont l'affectation ne figure pas dans le présent Tarif seront tarifés sur la base d'affectations comparables, compte tenu de l'alinéa 2 ciavant.
 3
 
-Le calcul concret de la prime pour un bâtiment résulte des positions tarifaires
-ci-après. Les bâtiments dont l'affectation ne figure pas dans le présent Tarif
-seront tarifés sur la base d'affectations comparables, compte tenu de l'alinéa 2
-ci-avant.
 4
 
 Le droit de timbre fédéral est dû sur la prime d'assurance. Aucun droit de
 timbre n'est perçu sur le prélèvement pour la prévention des sinistres dus au
 feu et aux éléments naturels. Le conseil d'administration fixe annuellement le
 montant du prélèvement pour la prévention.
+Les usages atypiques d'un bâtiment sont pris en considération lors de la tarification uniquement s'ils représentent plus de 20 pour cent du volume total.
 5
 
-Les usages atypiques d'un bâtiment sont pris en considération lors de la
-tarification uniquement s'ils représentent plus de 20 pour cent du volume total.
 Art. 2
 Prime de base et surprime
 1
@@ -58,11 +55,10 @@ Si un bâtiment est exposé à un risque de dommage aggravé, un supplément
 de prime est en outre perçu. Au cas où le risque de dommage aggravé a une
 incidence sur des bâtiments voisins, le supplément de prime doit aussi être
 perçu pour ceux-ci.
-1)
-
 RSB 873.11
 * Tableaux des modifications à la fin du document
 15-24
+1)
 
 873.111.2
 
@@ -75,13 +71,11 @@ Les primes de base sont perçues selon l'annexe 1.
 2
 
 Sont réputés en dur les bâtiments dont au moins les quatre cinquièmes de
-I'ensemble et de la surface des façades, des toitures, des constructions
-porteuses et des plafonds sont réalisés en matériaux incombustibles ou en
-éléments de construction coupe-feu (REI 30).
-3
-
+I'ensemble et de la surface des façades, des toitures, des constructions porteuses et des plafonds sont réalisés en matériaux incombustibles ou en éléments de construction coupe-feu (REI 30). *
 Tous les bâtiments qui ne tombent pas sous le coup de I'alinéa 2 ciavant sont
 considérés comme n'étant pas en dur.
+3
+
 4
 
 Pour de justes motifs, notamment en raison d'un changement important dans
@@ -91,25 +85,24 @@ Art. 4
 Surprime
 1
 Les suppléments de primes sont perçus comme suit.
-2
-
 Pour les bâtiments d'une valeur d'assurance jusqu'à dix millions de francs, la
 tarification simplifiée des suppléments s'applique (annexe 2). Le supplément de
 prime est fonction du genre de construction, de I'affectation et du niveau de
-protection contre les incendies du bâtiment concerné. Pour des risques
-spéciaux (RS) jusqu'à dix millions de francs de valeur d'assurance, l'annexe 3
-est applicable.
+protection contre les incendies du bâtiment concerné. Pour des risques spéciaux (RS) jusqu'à dix millions de francs de valeur d'assurance, l'annexe 3 est
+applicable.
+2
+
 3
 
 Pour les bâtiments d'une valeur d'assurance de plus de dix millions de francs,
 le Grand Tarif est applicable (annexe 4). Le supplément de prime est fonction
 de I'affectation, de la grandeur et du paramètre de risque d'incendie r (annexe
 5) du bâtiment concerné.
-4
-
 Pour de justes motifs, notamment en raison d'un changement important dans
 l'évolution des dommages, I'AlB peut augmenter ou réduire les suppléments de
 primes.
+4
+
 Art. 5
 Assurance des travaux en cours
 1
@@ -126,18 +119,17 @@ Art. 6
 Franchise
 1
 Le tarif ci-après (annexes 1 à 10) se fonde sur la franchise ordinaire de I'AIB.
-Celle-ci se monte, par ouvrage et événement, à dix pour cent du montant du
-sinistre lors de dommages dus aux éléments naturels, mais à 100 francs au
+Celle-ci se monte, par ouvrage et événement, à dix pour cent du montant du sinistre lors de dommages dus aux éléments naturels, mais à 100 francs au
 moins et à 1000 francs au maximum. Aucune franchise n'est perçue en cas de
 dommages causés par le feu.
 2
 
 Dans la mesure où des franchises plus élevées sont souhaitées, un rabais
 sur la prime brute du bâtiment sera accordé selon l'annexe 7.
-3
-
 Pour de justes motifs, notamment suite à une sinistralité ou une fréquence de
 sinistres élevée, l'AIB peut décider d'appliquer des franchises plus élevées.
+3
+
 Art. 7
 Participation au bénéfice
 1
@@ -152,8 +144,7 @@ Art. 8
 Cas spéciaux
 1
 Dans les cas spéciaux énoncés ci-après, des primes particulières peuvent
-être facturées en sus des primes de base et des suppléments de primes
-ordinaires (voir annexe 8):
+être facturées en sus des primes de base et des suppléments de primes ordinaires (voir annexe 8):
 a
 b
 c
@@ -172,11 +163,8 @@ pour des objets à l'écart et/ou difficiles à atteindre en temps utile par les
 services de défense;
 pour des bâtiments présentant de considérables défectuosités sur le plan
 de la police du feu, exposés à des risques aggravés de dommages dus
-aux éléments naturels, dont la protection est lacunaire au niveau de
-I'extinction ou dont la protection par les services de défense est
-insuffisante;
-pour des bâtiments ayant subi des dommages dans une mesure
-supérieure à la moyenne;
+aux éléments naturels, dont la protection est lacunaire au niveau de I'extinction ou dont la protection par les services de défense est insuffisante;
+pour des bâtiments ayant subi des dommages dans une mesure supérieure à la moyenne;
 
 873.111.2
 
@@ -196,19 +184,17 @@ pour des bâtiments en majeure partie vides ou inhabités.
 Le calcul concret de ces suppléments est fonction des risques de dommages.
 2
 
-L'AIB peut accorder, aussi bien pour les primes de base que pour les
-suppléments de primes, des rabais individuels si ceux-ci s'imposent pour de
-justes motifs, notamment en raison de I'appréciation du risque.
-3
-
+L'AIB peut accorder, aussi bien pour les primes de base que pour les suppléments de primes, des rabais individuels si ceux-ci s'imposent pour de justes
+motifs, notamment en raison de I'appréciation du risque.
 Des suppléments de primes pour des prestations de services et des produits
 qui ne sont pas expressément mentionnés dans le présent Tarif seront calculés
 sur la base des coûts et des risques qui en découlent.
+3
+
 Art. 9
 Adaptations des primes
 1
-Les taux de primes pour les bâtiments existants doivent être vérifiés
-individuellement et le cas échéant adaptés
+Les taux de primes pour les bâtiments existants doivent être vérifiés individuellement et le cas échéant adaptés
 a
 b
 c
@@ -229,21 +215,19 @@ dans d'autres cas particuliers.
 Art. 10
 Perception des primes
 1
-Les primes sont perçues sur les valeurs d'assurance conformément aux
-articles 12 et 13 LAlm.
+Les primes sont perçues sur les valeurs d'assurance conformément aux articles 12 et 13 LAlm.
 2
 
 Les primes doivent être payées dans les 30 jours après leur échéance.
 
-3
-
 Si la prime n'est pas payée dans le délai, il convient d'envoyer un rappel au
 ou à la propriétaire. Dans des cas particuliers, il est possible de renoncer à un
 rappel.
+3
+
 4
 
-L'AlB facture des intérêts moratoires aux taux usuels sur le marché, après
-expiration du délai de sommation.
+L'AlB facture des intérêts moratoires aux taux usuels sur le marché, après expiration du délai de sommation.
 
 5
 
@@ -262,10 +246,9 @@ Art. 12
 Entrée en vigueur
 1
 Le présent Tarif entre en vigueur le 1er avril 2015.
+ll remplace le Tarif du 18 février 2011 et toutes les adaptations décidées depuis lors.
 2
 
-ll remplace le Tarif du 18 février 2011 et toutes les adaptations décidées
-depuis lors.
 Art. 13
 Droit transitoire
 1
@@ -274,15 +257,13 @@ des bâtiments existants, les règles suivantes s'appliquent:
 a
 b
 
-Des adaptations de primes générales doivent être immédiatement
-effectuées, dès leur entrée en vigueur, pour tous les bâtiments concernés.
+Des adaptations de primes générales doivent être immédiatement effectuées, dès leur entrée en vigueur, pour tous les bâtiments concernés.
 Des adaptations de primes individuelles seront effectuées selon l'article 9.
 Dans tous les cas, I'article 17 LAlm demeure réservé.
 
 Ittigen, le 20 novembre 2014
 
-Au nom du conseil d'administration de
-l'Assurance immobilière Berne (AIB),
+Au nom du conseil d'administration de l'Assurance immobilière Berne (AIB),
 le président: Kaufmann
 le secrétaire: Pulver
 
@@ -293,10 +274,13 @@ le secrétaire: Pulver
 Tableau des modifications par date de décision
 Décision
 20.11.2014
+03.06.2021
+03.06.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2011
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -305,10 +289,16 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 3 al. 2
+Annexe 07
 
 première version
+modifié
+Contenu modifié
 
 15-24
+22-068
+22-068
 
 7
 
@@ -320,20 +310,29 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 2
+Annexe 07
 
 20.11.2014
+03.06.2021
+03.06.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2011
+01.01.2022
+01.01.2022
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+Contenu modifié
 
 15-24
+22-068
+22-068
 
 1
 
@@ -1261,51 +1260,60 @@ d’assurance débute au plus tôt au moment de la demande d’assurance.
 873.111.2-A7
 
 Annexe 7 à l’article 6, alinéa 2
-(Etat au 01.04.2015)
+(Etat au 01.01.2022)
 
 Conditions spéciales en cas de convention d’une franchise
 Franchise par objet et événement en cas de
 dommages causés par le feu et de dommages
 dus aux éléments naturels
 
-Rabais
+Rabais sur la prime
 
 CHF
 
 1 000.00
 
-4%
+10%
 
 CHF
 
 3 000.00
 
-6%
+12%
 
 CHF
 
 5 000.00
 
-9%
+15%
 
 CHF 10 000.00
 
-12%
+18%
 
 CHF 20 000.00
 
-15%
+21%
 
 CHF 50 000.00
 
-20%
+26%
 
 CHF 100 000.00
 
-25%
+31%
 
-Des franchises divergentes de celles figurant dans le tableau ci-dessus
-demeurent réservées.
+CHF 200 000.00
+
+37%
+
+CHF 300 000.00
+
+43%
+
+La franchise est limitée au maximum à 1 % de la somme du portefeuille ou à
+CHF 300 000. La plus basse des deux valeurs est en l’occurrence déterminante.
+Le rabais ne s'applique pas à la redevance pour la prévention incluse dans la prime.
 
 1
 
