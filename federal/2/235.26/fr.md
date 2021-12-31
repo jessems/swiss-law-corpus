@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Ordonnance du 25 septembre 2020 sur le système d'information Plato (Ordonnance Plato)"
 lang: "fr"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20201101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-747-20201101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-747-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur le système d’information Plato
 
 (Ordonnance Plato)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> novembre 2020)
+du 25 septembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^1],<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],
+vu l’art. 29 de la loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères[^1],[^2]<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],
 
 arrête:
 
@@ -31,7 +31,7 @@ La présente ordonnance règle l’exploitation et l’utilisation du système d
 
 ###### Art. 2 Finalité du système d’information
 
-Plato permet au DFAE de remplir ses tâches, à savoir celles assumées par la Division Sécurité humaine (DSH) de la Direction politique et par le Domaine Aide humanitaire et Corps suisse d’aide humanitaire (Domaine AH/CSA) de la Direction du développement et de la coopération (DDC), en application de la loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de la paix et de renforcement des droits de l’homme[^3] ainsi que de l’ordonnance du 11 mai 1988 concernant le Corps suisse d’aide humanitaire[^4]. Il sert en particulier:
+Plato permet au DFAE de remplir ses tâches, à savoir celles assumées par la Division Sécurité humaine (DSH) de la Direction politique et par le Domaine Aide humanitaire et Corps suisse d’aide humanitaire (Domaine AH/CSA) de la Direction du développement et de la coopération (DDC), en application de la loi fédérale du 19 décembre 2003 sur des mesures de promotion civile de la paix et de renforcement des droits de l’homme[^4] ainsi que de l’ordonnance du 11 mai 1988 concernant le Corps suisse d’aide humanitaire[^5]. Il sert en particulier:
 
 - a. à la gestion et à l’administration des membres du Pool d’experts pour la promotion civile de la paix de la DSH et du CSA;
 - b. au recrutement d’experts pour les pools d’experts;
@@ -154,7 +154,7 @@ Annexe
 - 18. Langue de correspondance
 - 19. Compétences linguistiques
 - 20. Diplômes et certificats de langues
-- 21. Numéro d’assuré(e) au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^5]
+- 21. Numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^6]
 - 22. Numéro personnel
 - 23. Indications relatives aux documents officiels (date et lieu de dépôt)
 - 24. Profession et formation
@@ -261,7 +261,8 @@ Annexe
 - 28. Indemnités et allocations
 
 [^1]: RS 235.2
-[^2]: RS 172.010
-[^3]: RS 193.9
-[^4]: RS 172.211.31
-[^5]: RS 831.10
+[^2]: Le renvoi a été adapté au 1er déc. 2021 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^3]: RS 172.010
+[^4]: RS 193.9
+[^5]: RS 172.211.31
+[^6]: RS 831.10

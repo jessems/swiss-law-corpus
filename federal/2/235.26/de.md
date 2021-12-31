@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Verordnung vom 25. September 2020 über das Informationssystem Plato (Plato-Verordnung)"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2020-747-20201101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-747-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über das Informationssystem Plato
 
 (Plato-Verordnung)
 
-vom 25. September 2020 (Stand am 1. November 2020)
+vom 25. September 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 2000[^1] <br>über die Bearbeitung von Personendaten im Eidgenössischen Departement<br>für auswärtige Angelegenheiten<br>und auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],
+gestützt auf Artikel 29 des Bundesgesetzes vom 18. Dezember 2020[^1] über die Bearbeitung von Personendaten durch das Eidgenössischen Departement für auswärtige Angelegenheiten[^2] <br>und auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3],
 
 verordnet:
 
@@ -31,7 +31,7 @@ Diese Verordnung regelt den Betrieb und die Benützung des Informationssystems P
 
 ###### Art. 2 Zweck des Informationssystems
 
-Das Plato dient dem EDA zur Erfüllung seiner Aufgaben, die durch die Abteilung Menschliche Sicherheit (AMS) in der Politischen Direktion und durch den Direktionsbereich Humanitäre Hilfe und Schweizerisches Korps für humanitäre Hilfe (Direktionsbereich HH/SKH) in der Direktion für Entwicklung und Zusammenarbeit (DEZA) in Anwendung des Bundesgesetzes vom 19. Dezember 2003[^3] über Massnahmen zur zivilen Friedensförderung und Stärkung der Menschenrechte und der Verordnung vom 11. Mai 1988[^4] über das Schweizerische Korps für humanitäre Hilfe wahrgenommen werden. Es dient insbesondere:
+Das Plato dient dem EDA zur Erfüllung seiner Aufgaben, die durch die Abteilung Menschliche Sicherheit (AMS) in der Politischen Direktion und durch den Direktionsbereich Humanitäre Hilfe und Schweizerisches Korps für humanitäre Hilfe (Direktionsbereich HH/SKH) in der Direktion für Entwicklung und Zusammenarbeit (DEZA) in Anwendung des Bundesgesetzes vom 19. Dezember 2003[^4] über Massnahmen zur zivilen Friedensförderung und Stärkung der Menschenrechte und der Verordnung vom 11. Mai 1988[^5] über das Schweizerische Korps für humanitäre Hilfe wahrgenommen werden. Es dient insbesondere:
 
 - a. der Verwaltung und Administration der Angehörigen des Schweizerischen Expertenpools für zivile Friedensförderung der AMS und des SKH;
 - b. der Rekrutierung von Expertinnen und Experten für die Expertenpools;
@@ -154,7 +154,7 @@ Anhang
 - 18. Korrespondenzsprache
 - 19. Sprachkenntnisse
 - 20. Sprachdiplome und -zertifikate
-- 21. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^5] über die Alters- und Hinterlassenenversicherung
+- 21. AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung
 - 22. Personalnummer
 - 23. Angaben zu Schriften (Datum und Ort des Depots)
 - 24. Beruf und Ausbildung
@@ -194,7 +194,6 @@ Anhang
 - 5. Ausstellungsort
 - 6. Ausstellungsdatum
 - 7. Übergabe
-- [tab]
 - 8. Rückgabe
 - 9. Passablage
 
@@ -262,7 +261,8 @@ Anhang
 - 28. Entschädigungen und Zulagen
 
 [^1]: SR 235.2
-[^2]: SR 172.010
-[^3]: SR 193.9
-[^4]: SR 172.211.31
-[^5]: SR 831.10
+[^2]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Dez. 2021 angepasst.
+[^3]: SR 172.010
+[^4]: SR 193.9
+[^5]: SR 172.211.31
+[^6]: SR 831.10
