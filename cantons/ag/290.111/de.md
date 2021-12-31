@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.111"
 title: "Anwaltsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/1553/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.111/versions/3045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/112"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Anwaltsverordnung
 
 (AnwV)
 
-Vom 18.05.2005 (Stand 01.01.2013)
+Vom 18.05.2005 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Wer die Gebühr trotz Mahnung nicht bezahlt, wird zur Prüfung nicht zugelassen.
 
-<sup>3</sup> Die Gebühr wird unter Abzug einer Verwaltungskostenentschädigung von Fr. 100.– zurückbezahlt, wenn die Prüfung nicht angetreten wird.
+<sup>3</sup> … \*
 
 ###### § 4 II. Prüfungsstoff
 
@@ -154,20 +154,28 @@ beschliesst:
 
 <sup>1</sup> Die Anwaltskommission erhebt folgende Gebühren:
 
-- a) für die Anwaltsprüfung
-- a<sup>bis</sup>) \* für die Wiederholung der mündlichen Anwaltsprüfung
+- a) \* für die angetretene Anwaltsprüfung
+- a<sup>bis</sup>) \* für die angetretene Wiederholung der mündlichen Anwaltsprüfung
+- a<sup>ter</sup>) \* für die nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung beim Rückzug der Anmeldung vom Zeitpunkt der Anmeldung bis 7 Tage vor Prüfungsbeginn
+- a<sup>quater</sup>) \* für die nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung beim Rückzug der Anmeldung 6 Tage bis 1 Tag vor Prüfungsbeginn
+- a<sup>quinquies</sup>) \* für die am Prüfungstag nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung
+- a<sup>sexies</sup>) \* für die vorgängige Überprüfung der Zulassungsvoraussetzungen zur Anwaltsprüfung
 - b) für den Eintrag im kantonalen Anwaltsregister
 - c) für den Eintrag in die öffentliche Liste (Art. 28 BGFA)
 - d) für die Änderungen und Löschungen von Eintragungen im kantonalen Anwaltsregister bzw. in der öffentlichen Liste
+- d<sup>bis</sup>) \* für die Überprüfung des Eintrages im kantonalen Anwaltsregister
 - e) für die Eignungsprüfung (Art. 31 BGFA)
 - f) für das Gespräch zur Prüfung der beruflichen Fähigkeiten (Art. 32 BGFA)
-- g) für Verfahren betreffend Erteilung oder Entzug von Substitutionsbewilligungen
+- g) \* für die Verfahren betreffend Erteilung, Verlängerung oder Entzug von Substitutionsbewilligungen
+- h) \* für die Disziplinarverfahren
+- i) \* für die Entbindung vom Berufsgeheimnis
+- j) \* für die Ausstellung von Disziplinarzeugnissen und weiteren Bestätigungen
 
 ###### § 17 II. Entschädigung der Mitglieder der Anwaltskommission
 
 <sup>1</sup> Die nicht im Staatsdienst stehenden Mitglieder der Anwaltskommission erhalten eine Entschädigung von Fr. 150.– pro Stunde.
 
-<sup>2</sup> Das der Verwaltung angehörende Mitglied der Anwaltskommission erhält für die Korrektur der schriftlichen Prüfungsarbeiten ausserhalb der ordentlichen Arbeitszeit eine Entschädigung von Fr. 150. – pro Stunde.
+<sup>2</sup> Das der Verwaltung angehörende Mitglied sowie die im Staatsdienst stehenden Ersatzmitglieder der Anwaltskommission erhalten für die Korrektur der schriftlichen Prüfungsarbeiten ausserhalb der ordentlichen Arbeitszeit eine Entschädigung von Fr. 150. – pro Stunde. \*
 
 # 3<sup>bis</sup>. Abwesenheit der Anwältinnen und Anwälte \*
 
@@ -241,6 +249,19 @@ Dr. Grünenfelder
 | 23.06.2010 | 01.01.2011 | § 17a | eingefügt | 2010/5-11 |
 | 23.06.2010 | 01.01.2011 | § 17b | eingefügt | 2010/5-11 |
 | 27.06.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/5-09 |
+| 16.12.2020 | 01.01.2022 | § 3 Abs. 3 | aufgehoben | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. a) | geändert | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. a<sup>bis</sup>) | geändert | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. a<sup>ter</sup>) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. a<sup>quater</sup>) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. a<sup>quinquies</sup>) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. a<sup>sexies</sup>) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. g) | geändert | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. h) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. i) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 16 Abs. 1, lit. j) | eingefügt | 2021/12-09 |
+| 16.12.2020 | 01.01.2022 | § 17 Abs. 2 | geändert | 2021/12-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -250,6 +271,7 @@ Dr. Grünenfelder
 | Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
 | § 2 | 05.05.2009 | 01.07.2009 | totalrevidiert | 2009 S. 140 |
 | § 2 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 3 Abs. 3 | 16.12.2020 | 01.01.2022 | aufgehoben | 2021/12-09 |
 | § 4 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 6 | 05.05.2009 | 01.07.2009 | totalrevidiert | 2009 S. 140 |
 | § 7 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
@@ -260,7 +282,19 @@ Dr. Grünenfelder
 | § 9 Abs. 3 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 10 Abs. 1 | 05.05.2009 | 01.07.2009 | geändert | 2009 S. 140 |
 | § 10a | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
+| § 16 Abs. 1, lit. a) | 16.12.2020 | 01.01.2022 | geändert | 2021/12-09 |
 | § 16 Abs. 1, lit. a<sup>bis</sup>) | 05.05.2009 | 01.07.2009 | eingefügt | 2009 S. 140 |
+| § 16 Abs. 1, lit. a<sup>bis</sup>) | 16.12.2020 | 01.01.2022 | geändert | 2021/12-09 |
+| § 16 Abs. 1, lit. a<sup>ter</sup>) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 16 Abs. 1, lit. a<sup>quater</sup>) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 16 Abs. 1, lit. a<sup>quinquies</sup>) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 16 Abs. 1, lit. a<sup>sexies</sup>) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 16 Abs. 1, lit. d<sup>bis</sup>) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 16 Abs. 1, lit. g) | 16.12.2020 | 01.01.2022 | geändert | 2021/12-09 |
+| § 16 Abs. 1, lit. h) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 16 Abs. 1, lit. i) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 16 Abs. 1, lit. j) | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-09 |
+| § 17 Abs. 2 | 16.12.2020 | 01.01.2022 | geändert | 2021/12-09 |
 | Titel 3<sup>bis</sup>. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
 | § 17a | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
 | § 17b | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-11 |
