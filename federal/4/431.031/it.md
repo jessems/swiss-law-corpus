@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordinanza del 26 gennaio 2011 sul numero d'identificazione delle imprese (OIDI)"
 short: "OIDI"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20200201/it/xml/fedlex-data-admin-ch-eli-cc-2011-81-20200201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-81-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul numero d’identificazione delle imprese
 
 (OIDI)
 
-del 26 gennaio 2011 (Stato 1° febbraio 2020)
+del 26 gennaio 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -47,7 +47,7 @@ Per la notifica all’UST delle unità IDI e dei dati IDI sono determinanti i re
 - a. registro di commercio: registri cantonali di commercio, registro centrale dell’Ufficio federale del registro di commercio;
 - b.[^5] registri settoriali: registri cantonali dell’agricoltura, raccolte di dati degli uffici cantonali di veterinaria, raccolte di dati dei chimici o dei laboratori cantonali, registro dell’Ufficio federale dell’agricoltura, registro delle professioni mediche (MedReg), registro delle professioni sanitarie (GesReg), registro nazionale delle professioni sanitarie (NAREG), registri cantonali degli avvocati, albi cantonali dei notai;
 - c. registri delle casse di compensazione AVS, registri fiscali cantonali, registro IVA;
-- d.[^6] altri registri: registro delle imprese e degli stabilimenti dell’UST, raccolte di dati dell’Amministrazione federale delle dogane concernenti le imprese attive in ambito di esportazione o importazione, sistema d’informazione centrale sulla migrazione (SIMIC), registri dell’Istituto nazionale svizzero di assicurazione contro gli infortuni (Suva) e degli assicuratori di cui all’articolo 68 della legge federale del 20 marzo 1981[^7] sull’assicurazione contro gli infortuni, il registro delle imprese del Principato del Liechtenstein.
+- d.[^6] altri registri: registro delle imprese e degli stabilimenti dell’UST, raccolte di dati dell’ Ufficio federale della dogana e della sicurezza dei confini[^7] concernenti le imprese attive in ambito di esportazione o importazione, sistema d’informazione centrale sulla migrazione (SIMIC), registri dell’Istituto nazionale svizzero di assicurazione contro gli infortuni (Suva) e degli assicuratori di cui all’articolo 68 della legge federale del 20 marzo 1981[^8] sull’assicurazione contro gli infortuni, il registro delle imprese del Principato del Liechtenstein.
 
 <sup>2</sup> Gli altri servizi IDI hanno la facoltà di notificare unità IDI. La loro notifica è presa in considerazione unicamente se non sussiste alcuna notifica precedente da parte di un servizio IDI di cui al capoverso 1.
 
@@ -63,7 +63,7 @@ Per la notifica all’UST delle unità IDI e dei dati IDI sono determinanti i re
 
 <sup>3</sup> L’UST verifica se i dati sono completi e non contengono doppioni. In caso di doppioni, l’UST comunica l’IDI esistente ai servizi IDI interessati.
 
-<sup>4</sup> Esso può trattare dati relativi a mutazioni nei registri di cui all’articolo 3 capoverso 1, se ciò è necessario per identificare in modo inequivocabile le unità IDI. I dati del registro IVA sono accessibili mediante una procedura di richiamo. I dati che non sono menzionati all’articolo 9 non sono iscritti nel registro IDI.[^8]
+<sup>4</sup> Esso può trattare dati relativi a mutazioni nei registri di cui all’articolo 3 capoverso 1, se ciò è necessario per identificare in modo inequivocabile le unità IDI. I dati del registro IVA sono accessibili mediante una procedura di richiamo. I dati che non sono menzionati all’articolo 9 non sono iscritti nel registro IDI.[^9]
 
 # Sezione 2: IDI e complemento IDI
 
@@ -79,7 +79,7 @@ L’IDI è composto da:
 
 <sup>1</sup> L’UST attribuisce l’IDI senza indugio alle nuove unità IDI.
 
-<sup>2</sup> L’UST o un servizio IDI da lui designato comunica all’unità IDI l’IDI che le è stato attribuito, la sua rilevanza e i diritti e gli obblighi che ne derivano.[^9]
+<sup>2</sup> L’UST o un servizio IDI da lui designato comunica all’unità IDI l’IDI che le è stato attribuito, la sua rilevanza e i diritti e gli obblighi che ne derivano.[^10]
 
 ###### Art. 7 Continuità dell’IDI (art. 4 cpv. 2 LIDI)
 
@@ -113,7 +113,7 @@ Il complemento IDI per il registro IVA è:
 
 <sup>5</sup> Fatte salve eventuali prescrizioni contenute in leggi speciali, l’utilizzazione del complemento IDI da parte delle unità IDI è facoltativa.
 
-# Sezione 2a:[^10] Numero d’identificazione internazionale unico
+# Sezione 2a:[^11] Numero d’identificazione internazionale unico
 
 ###### Art. 8a Struttura del numero d’identificazione internazionale unico (art. 2 lett. d LIDI)
 
@@ -154,7 +154,7 @@ Nel registro IDI sono iscritte le seguenti caratteristiche addizionali:
 - a. data di nascita, se necessaria per l’identificazione univoca;
 - b. attività economica secondo la nomenclatura generale delle attività economiche (NOGA);
 - c. categoria di unità IDI;
-- d.[^11]
+- d.[^12]
   i seguenti numeri d’identificazione:
   - 1. Authorised Economic Operator (AEO),
   - 2. Data Universal Numbering System (numero D-U-N-S),
@@ -262,7 +262,7 @@ L’UST iscrive, modifica o cancella dati delle unità amministrative unicamente
 
 <sup>1</sup> I servizi IDI possono consultare le caratteristiche di base e le caratteristiche addizionali di tutte le unità IDI.
 
-<sup>2</sup> Il servizio IDI del Principato del Liechtenstein può accedere esclusivamente ai dati delle unità IDI del proprio territorio.[^12]
+<sup>2</sup> Il servizio IDI del Principato del Liechtenstein può accedere esclusivamente ai dati delle unità IDI del proprio territorio.[^13]
 
 ###### Art. 20 Comunicazione dell’IDI in caso di interrogazioni collettive (art. 11 cpv. 2 LIDI)
 
@@ -274,7 +274,7 @@ L’UST iscrive, modifica o cancella dati delle unità amministrative unicamente
 
 <sup>4</sup> In caso di interrogazioni collettive di IDI da parte di privati sono comunicati unicamente gli IDI accessibili pubblicamente.
 
-<sup>5</sup> Per le interrogazioni collettive da parte di privati sono riscossi emolumenti. Questi ultimi sono stabiliti conformemente all’articolo 1 lettera h dell’ordinanza del 25 giugno 2003[^13] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>5</sup> Per le interrogazioni collettive da parte di privati sono riscossi emolumenti. Questi ultimi sono stabiliti conformemente all’articolo 1 lettera h dell’ordinanza del 25 giugno 2003[^14] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 ###### Art. 21 Protezione dei dati (art. 13 LIDI)
 
@@ -341,7 +341,7 @@ Allegato
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^14]
+...[^15]
 
 [^1]: RS 431.03
 [^2]: RS 192.12
@@ -349,11 +349,12 @@ Le seguenti ordinanze sono modificate come segue:
 [^4]: Nuovo testo giusta l’all. n. 1 dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^5]: Nuovo testo giusta l’art. 21 dell’O del 13 dic. 2019 sul registro LPSam, in vigore dal 1° feb. 2020 (RU 2020 111).
 [^6]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
-[^7]: RS 832.20
-[^8]: Introdotto dal n. II 1 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
-[^9]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6651).
-[^10]: Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6651).
-[^11]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
-[^12]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
-[^13]: RS 431.09
-[^14]: Le mod. possono essere consultate alla RU 2011 533.
+[^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^8]: RS 832.20
+[^9]: Introdotto dal n. II 1 dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
+[^10]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6651).
+[^11]: Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6651).
+[^12]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
+[^13]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
+[^14]: RS 431.09
+[^15]: Le mod. possono essere consultate alla RU 2011 533.
