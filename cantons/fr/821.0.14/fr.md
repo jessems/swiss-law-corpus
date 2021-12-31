@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.14"
 title: "Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.14/versions/5466/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.14/versions/7114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6165"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la procédure à suivre en matière d'interruption non punissable de grossesse
 
-du 24.09.2002 (version entrée en vigueur le 01.01.2017)
+du 24.09.2002 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -83,7 +83,7 @@ Arrête:
 
 <sup>1</sup> Le ou la médecin gynécologue qui a procédé à une interruption de grossesse doit le déclarer sur la formule officielle à l'intention de l'Office fédéral de la statistique.
 
-<sup>2</sup> Les informations personnelles sont soumises au secret médical. Tout traitement des données à des fins statistiques doit préalablement être soumis pour préavis à l'Autorité cantonale de la transparence et de la protection des données.
+<sup>2</sup> Les informations personnelles sont soumises au secret médical. Tout traitement des données à des fins statistiques doit préalablement être soumis pour préavis à l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
 ###### Art. 12 Entrée en vigueur
 
@@ -110,6 +110,7 @@ Arrête:
 | 04.07.2016 | Art. 6 | modifié | 01.01.2017 | 2016_093 |
 | 04.07.2016 | Art. 9 | modifié | 01.01.2017 | 2016_093 |
 | 04.07.2016 | Art. 11 | modifié | 01.01.2017 | 2016_093 |
+| 31.01.2022 | Art. 11 al. 2 | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
@@ -130,3 +131,4 @@ Arrête:
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 11 | modifié | 04.07.2016 | 01.01.2017 | 2016_093 |
+| Art. 11 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
