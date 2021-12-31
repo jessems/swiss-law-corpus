@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.300"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/2795/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.300/versions/3049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1806"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EG ZGB)
 
-Vom 27.06.2017 (Stand 01.01.2020)
+Vom 27.06.2017 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -55,11 +55,27 @@ beschliesst:
 
 <sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des kantonalen Polizeirechts über die Wegweisung und Fernhaltung.
 
+###### § 4a \* Elektronische Überwachung
+
+<sup>1</sup> Das Amt für Justizvollzug ist für den Vollzug einer gerichtlich angeordneten elektronischen Überwachung zuständig (Art. 28c Abs. 1 ZGB).
+
+<sup>2</sup> Vor Anordnung der elektronischen Überwachung prüft das zuständige Gericht zusammen mit dem Amt für Justizvollzug deren Vollziehbarkeit. Den als vollstreckbar erklärten Anordnungsentscheid stellt es dem Amt für Justizvollzug umgehend zu.
+
+<sup>3</sup> Das Amt für Justizvollzug kann für die Prüfung der Vollziehbarkeit sowie für die Einrichtung und den Unterhalt der elektronischen Überwachung die Polizei beiziehen.
+
+<sup>4</sup> Das Amt für Justizvollzug teilt der zuständigen Staatsanwaltschaft festgestellte Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGB beziehungsweise gegen die angeordnete Überwachungsmassnahme umgehend mit, sofern die Strafandrohung gemäss Art. 292 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 1937[^2] ausgesprochen wurde.
+
+<sup>5</sup> Das Amt für Justizvollzug erstattet dem die elektronische Überwachung anordnenden Gericht einen Monat vor Ablauf der angeordneten Überwachungsmassnahme Bericht über die Mitwirkung und die Einhaltung der Vollzugsregeln durch die überwachte Person.
+
+<sup>6</sup> Die aufgezeichneten Daten über die beteiligten Personen dürfen nur zur Durchsetzung der angeordneten Verbote gemäss Art. 28b ZGB verwendet werden. Das Amt für Justizvollzug stellt sicher, dass die Daten spätestens zwölf Monate nach Abschluss der angeordneten Überwachungsmassnahme gelöscht werden.
+
+<sup>7</sup> Der Regierungsrat regelt die Höhe der gemäss gerichtlichen Auflage von der überwachten Person zu tragenden Kosten durch Verordnung.
+
 ###### § 5 Namensänderung
 
 <sup>1</sup> Das zuständige Departement bewilligt für den Regierungsrat Namensänderungsgesuche (Art. 30 Abs. 1 ZGB). Es kann den Gemeinden dazu Abklärungsaufträge erteilen.
 
-<sup>2</sup> Entscheide über Namensänderungsgesuche können beim Obergericht (Zivilgericht) mit Beschwerde angefochten werden. Es sind die Bestimmungen über das verwaltungsgerichtliche Beschwerdeverfahren gemäss Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2] anwendbar.
+<sup>2</sup> Entscheide über Namensänderungsgesuche können beim Obergericht (Zivilgericht) mit Beschwerde angefochten werden. Es sind die Bestimmungen über das verwaltungsgerichtliche Beschwerdeverfahren gemäss Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^3] anwendbar.
 
 ###### § 6 Veröffentlichung der Verschollenerklärung
 
@@ -73,7 +89,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden tragen die Kosten für die Errichtung und den Betrieb der Zivilstandsämter.
 
-<sup>2</sup> Die Gemeinden, die einen Zivilstandskreis bilden, regeln durch Vertrag die Art des Zusammenwirkens, die Kostentragung und die Organisation des Zivilstandsamts. Zuständig für den Vertragsabschluss sind die Gemeinderäte. Kommt kein Vertrag zu Stande, entscheidet der Regierungsrat gemäss § 72 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^3].
+<sup>2</sup> Die Gemeinden, die einen Zivilstandskreis bilden, regeln durch Vertrag die Art des Zusammenwirkens, die Kostentragung und die Organisation des Zivilstandsamts. Zuständig für den Vertragsabschluss sind die Gemeinderäte. Kommt kein Vertrag zu Stande, entscheidet der Regierungsrat gemäss § 72 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^4].
 
 <sup>3</sup> Der Kanton belastet den Zivilstandsämtern die Kosten des Personenstandsregisters im Verhältnis zur Einwohnerzahl des Zivilstandskreises.
 
@@ -97,7 +113,7 @@ beschliesst:
 
 ###### § 12 Ehe und eingetragene Partnerschaft a) Ungültigkeit von Ehe und eingetragener Partnerschaft
 
-<sup>1</sup> Die Staatsanwaltschaft ist zuständig zur Anhebung von Klagen auf Ungültigkeit der Ehe sowie der eingetragenen Partnerschaft (Art. 106 Abs. 1 ZGB und Art. 9 Abs. 2 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004[^4]).
+<sup>1</sup> Die Staatsanwaltschaft ist zuständig zur Anhebung von Klagen auf Ungültigkeit der Ehe sowie der eingetragenen Partnerschaft (Art. 106 Abs. 1 ZGB und Art. 9 Abs. 2 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004[^5]).
 
 ###### § 13 b) Beratungsstellen
 
@@ -117,7 +133,7 @@ beschliesst:
 
 ###### § 16 Vollstreckung der Unterhaltspflicht
 
-<sup>1</sup> Die Inkassohilfe gemäss den Art. 131, 131a und 290 ZGB richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^5].
+<sup>1</sup> Die Inkassohilfe gemäss den Art. 131, 131a und 290 ZGB richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^6].
 
 ###### § 17 Zuständigkeit zur Anweisung und Sicherstellung
 
@@ -127,7 +143,7 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement ist verantwortlich für
 
-- a) die Bewilligung und die Aufsicht im Bereich der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^6] (Art. 2 Abs. 2 lit. a PAVO),
+- a) die Bewilligung und die Aufsicht im Bereich der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7] (Art. 2 Abs. 2 lit. a PAVO),
 - b) die Entgegennahme von Meldungen und die Aufsicht im Bereich der Dienstleistungsangebote in der Familienpflege gemäss Art. 20a PAVO (Art. 2 Abs. 1 lit. b PAVO).
 
 <sup>2</sup> Der Gemeinderat am Ort der Unterbringung des Kindes ist namentlich zuständig für (Art. 316 Abs. 1 ZGB und Art. 2 Abs. 2 PAVO)
@@ -142,7 +158,7 @@ beschliesst:
 
 ###### § 20 Internationale Kindesentführung und internationaler Kindes- und Erwachsenenschutz
 
-<sup>1</sup> Der Regierungsrat bezeichnet die Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^7] und die Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE durch Verordnung.
+<sup>1</sup> Der Regierungsrat bezeichnet die Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^8] und die Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE durch Verordnung.
 
 # 4. Kindes- und Erwachsenenschutz
 
@@ -176,7 +192,7 @@ beschliesst:
 - d) Ernennung der Beiständin oder des Beistands (Art. 400, 401, 402 und 403 ZGB), Entscheid über einen Beistandswechsel aufgrund der Beendigung des Arbeitsverhältnisses als Berufsbeiständin oder Berufsbeistand (Art. 421 Ziff. 3 ZGB) oder auf Begehren der Beiständin oder des Beistands (Art. 422 ZGB), sowie Entlassung aus dem Amt (Art. 422 und 423 ZGB),
 - e) direkte Regelung der Angelegenheit bei Verhinderung oder Interessenkonflikt der Beiständin oder des Beistands (Art. 403 ZGB),
 - f) Festsetzung der Entschädigung der beauftragten Person (Art. 366 Abs. 1 ZGB) und der Beiständin oder des Beistands (Art. 404 Abs. 2 ZGB),
-- g) Bewilligung und Entscheid über Anlage und Aufbewahrung des Vermögens (Art. 408 Abs. 3 ZGB sowie Art. 4 Abs. 2 und 3, Art. 6 Abs. 2, Art. 7 Abs. 2 und 3, Art. 8 Abs. 3 und Art. 9 Abs. 1 und 2 der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft [VBVV] vom 4. Juli 2012[^8]),
+- g) Bewilligung und Entscheid über Anlage und Aufbewahrung des Vermögens (Art. 408 Abs. 3 ZGB sowie Art. 4 Abs. 2 und 3, Art. 6 Abs. 2, Art. 7 Abs. 2 und 3, Art. 8 Abs. 3 und Art. 9 Abs. 1 und 2 der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft [VBVV] vom 4. Juli 2012[^9]),
 - h) Prüfung und Genehmigung der Rechnung und des Berichts (Art. 415 Abs. 1 und 2 sowie Art. 425 Abs. 2 ZGB),
 - i) Erteilung der Zustimmung (Art. 416 und 417 ZGB),
 - j) Übertragung der bestehenden Massnahme an die Behörden des neuen Wohnsitzes sowie Übernahme einer bestehenden Massnahme von der Behörde des bisherigen Wohnsitzes (Art. 442 Abs. 5 ZGB),
@@ -186,7 +202,7 @@ beschliesst:
 - n) Auskunftsbegehren (Art. 451 Abs. 2 ZGB),
 - o) Vollstreckungen (Art. 450g ZGB),
 - p) Antragstellung auf Anordnung eines Erbschaftsinventars (Art. 553 ZGB),
-- q) Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937[^9]).
+- q) \* Erhebung des Strafantrags (Art. 30 Abs. 2 StGB).
 
 <sup>2</sup> In die Einzelzuständigkeit der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten fallen zudem folgende Geschäfte des Kindesschutzes:
 
@@ -258,7 +274,7 @@ beschliesst:
 - a) Gemeinden,
 - b) Drittpersonen mit Auftrag zu Sachverhaltsabklärungen,
 - c) Beiständinnen und Beiständen,
-- d) Schulleitungen, Schulpflegen, Lehrpersonen und Schulsozialarbeitenden,
+- d) \* Schulleitungen, Lehrpersonen und Schulsozialarbeitenden,
 - e) Beratungsstellen für Kinder, Jugendliche und Erwachsene,
 - f) Betreuungs- und Klinikeinrichtungen sowie Fachleuten des Gesundheitswesens,
 - g) Betreibungs- und Konkursämtern,
@@ -790,9 +806,9 @@ beschliesst:
 
 ###### § 103 Handelsregisteramt
 
-<sup>1</sup> Das Handelsregisteramt des Kantons Aargau führt das Handelsregister (Art. 927 OR).
+<sup>1</sup> Das Handelsregisteramt des Kantons Aargau führt das Handelsregister (Art. 928 OR). \*
 
-<sup>2</sup> Das zuständige Departement ist die kantonale Aufsichtsbehörde über das Handelsregisteramt (Art. 927 Abs. 3 OR).
+<sup>2</sup> … \*
 
 ###### § 104 Wechselprotest
 
@@ -883,23 +899,33 @@ Ommerli
 |---|---|---|---|---|
 | 27.06.2017 | 01.01.2018 | Erlass | Erstfassung | 2017/9-09 |
 | 19.11.2019 | 01.01.2020 | § 65a | eingefügt | 2019/7-18 |
+| 10.12.2019 | 01.01.2022 | § 30 Abs. 1, lit. d) | geändert | 2021/12-03 |
+| 23.03.2021 | 01.01.2022 | § 4a | eingefügt | 2021/12-12 |
+| 23.03.2021 | 01.01.2022 | § 24 Abs. 1, lit. q) | geändert | 2021/12-12 |
+| 23.03.2021 | 01.01.2022 | § 103 Abs. 1 | geändert | 2021/12-11 |
+| 23.03.2021 | 01.01.2022 | § 103 Abs. 2 | aufgehoben | 2021/12-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.2017 | 01.01.2018 | Erstfassung | 2017/9-09 |
+| § 4a | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-12 |
+| § 24 Abs. 1, lit. q) | 23.03.2021 | 01.01.2022 | geändert | 2021/12-12 |
+| § 30 Abs. 1, lit. d) | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | § 65a | 19.11.2019 | 01.01.2020 | eingefügt | 2019/7-18 |
+| § 103 Abs. 1 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-11 |
+| § 103 Abs. 2 | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-11 |
 
 [^1]: SR 210 abgekürzt ZGB
-[^2]: SAR 271.200
-[^3]: SAR 171.100
-[^4]: SR 211.231
-[^5]: SAR 851.200
-[^6]: SR 211.222.338
-[^7]: SR 211.222.32
-[^8]: SR 211.223.11
-[^9]: SR 311.0
+[^2]: SR 311
+[^3]: SAR 271.200
+[^4]: SAR 171.100
+[^5]: SR 211.231
+[^6]: SAR 851.200
+[^7]: SR 211.222.338
+[^8]: SR 211.222.32
+[^9]: SR 211.223.11
 [^10]: SR 831.101
 [^11]: SR 272
 [^12]: SAR 150.200
