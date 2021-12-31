@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207866/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung
 (EV EpG)
-vom 09.12.2015 (Stand 01.08.2021)
+vom 09.12.2015 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 75 des Bundesgesetzes vom 28. September 2012 über die
@@ -39,14 +39,11 @@ Behördliche Meldepflicht
 Zuständige kantonale Behörden im Sinne von Artikel 12 Absatz 4 EpG sind
 neben dem Gesundheitsamt *
 a
-b*
-c*
+der Veterinärdienst,
+b * das Kantonale Laboratorium.
+c* …
 
 1)
-
-der Veterinärdienst,
-das Kantonale Laboratorium.
-…
 
 SR 818.101
 SR 818.101.1
@@ -61,8 +58,9 @@ SR 818.101.1
 Art. 4
 Überwachung der Einhaltung der Meldepflicht
 1
-Die im Sachbereich jeweils zuständige kantonale Aufsichtsbehörde überwacht
-die Einhaltung der Meldepflicht von Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens nach Artikel 12 Absatz 1 EpG.
+Die im Sachbereich jeweils zuständige kantonale Aufsichtsbehörde überwacht die Einhaltung der Meldepflicht von Ärztinnen und Ärzten, Spitälern und
+anderen öffentlichen oder privaten Institutionen des Gesundheitswesens nach
+Artikel 12 Absatz 1 EpG.
 Art. 5
 Überwachung des Sterilisationsverfahrens
 1
@@ -70,8 +68,9 @@ Das Gesundheitsamt überwacht die Einhaltung der Vorschriften über das Sterilis
 Art. 6
 Überwachung der Verhütungs- und Hygienemassnahmen
 1
-Die im Sachbereich jeweils zuständige kantonale Aufsichtsbehörde überwacht
-die Einhaltung der Vorschriften über die Verhütungsmassnahmen nach den Artikeln 27 bis 31 EpV und über die Hygienemassnahmen nach Artikel 66 EpV.
+Die im Sachbereich jeweils zuständige kantonale Aufsichtsbehörde überwacht die Einhaltung der Vorschriften über die Verhütungsmassnahmen nach
+den Artikeln 27 bis 31 EpV und über die Hygienemassnahmen nach Artikel 66
+EpV.
 Art. 7
 Überprüfung des Impfstatus von Kindern und Jugendlichen
 1
@@ -89,7 +88,7 @@ Das Gesundheitsamt überwacht bei der Zuteilung von Heilmitteln die Einhaltung d
 Art. 10
 Bewilligung für internationale Leichentransporte
 1
-Die Gemeinden sind zuständig für die Ausstellung der Bewilligung für internationale Leichentransporte (Leichenpass).
+Die Gemeinde am Versiegelungsort des Sargs ist zuständig für die Ausstellung der Bewilligung für internationale Leichentransporte (Leichenpass). *
 Art. 11
 Aufgabenübertragung
 1
@@ -142,6 +141,7 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+03.11.2021
 
 Inkrafttreten
 01.01.2016
@@ -152,6 +152,7 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
 
 Element
 Erlass
@@ -162,6 +163,7 @@ Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 5 Abs. 1
 Art. 9 Abs. 1
+Art. 10 Abs. 1
 
 Änderung
 Erstfassung
@@ -170,6 +172,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -182,6 +185,7 @@ BAG-Fundstelle
 21-057
 21-057
 21-057
+21-101
 
 5
 
@@ -197,6 +201,7 @@ Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 5 Abs. 1
 Art. 9 Abs. 1
+Art. 10 Abs. 1
 
 Beschluss
 09.12.2015
@@ -207,6 +212,7 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+03.11.2021
 
 Inkrafttreten
 01.01.2016
@@ -217,6 +223,7 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
 
 Änderung
 Erstfassung
@@ -225,6 +232,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -237,3 +245,4 @@ BAG-Fundstelle
 21-057
 21-057
 21-057
+21-101
