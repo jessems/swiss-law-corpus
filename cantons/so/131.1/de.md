@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192896/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz (GG)
-Vom 16. Februar 1992 (Stand 1. Januar 2021)
+Vom 16. Februar 1992 (Stand 1. Januar 2022)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -1660,6 +1660,10 @@ Anhang.
 2
 Für selbständige Gemeindeunternehmen sind eigene Jahresrechnungen
 zu führen.*
+3
+Das Departement kann im Rahmen des Rechnungslegungsmodells die
+Bürgergemeinden und die Kirchgemeinden von der Führung der Geldflussrechnung sowie einzelner Elemente des Anhanges in der Jahresrechnung
+entbinden.*
 § 149 2. Bilanz, Erfolgs-, Investitions- und Geldflussrechnung*
 1
 In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände einander gegenübergestellt.*
@@ -1689,14 +1693,12 @@ i)*
 den Eigenkapitalnachweis;
 j)*
 den Gewährleistungsspiegel / die Eventualverpflichtungen;
-k)*
-die Verpflichtungen für Rückzahlungen von Bevorschussungen;
-l)*
-die nicht bilanzierten Leasingverpflichtungen;
-m)* die Sonderrechnungen;
 29
 
 131.1
+k)*
+l)*
+m)*
 n)*
 o)*
 p)*
@@ -1704,6 +1706,9 @@ q)*
 2
 …*
 
+die Verpflichtungen für Rückzahlungen von Bevorschussungen;
+die nicht bilanzierten Leasingverpflichtungen;
+die Sonderrechnungen;
 die ergänzende Sachgruppengliederung bei Leitgemeinden;
 die Nachtragskreditkontrolle;
 die Verpflichtungskreditkontrolle;
@@ -1754,7 +1759,6 @@ b)
 jährlich bei allen anderen Vermögenswerten.
 4
 Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlusten zu berichtigen.*
-
 30
 
 131.1
@@ -2521,7 +2525,12 @@ Für die Bürger- und Kirchgemeinden gelten die bisherigen Bestimmungen
 (Stand 1. Januar 2010) des sechsten Titels dieses Gesetzes weiterhin.
 2
 Der Regierungsrat bestimmt den Zeitpunkt, ab welchem die neuen Bestimmungen des sechsten Titels dieses Gesetzes auch für die Bürger- und
-Kirchgemeinden gelten.
+Kirchgemeinden gelten.1)
+
+1)
+
+Gemäss RRB Nr. 2021/679 vom 18. Mai 2021, Ziffer 2.1 gelten die neuen Bestimmungen des sechsten Titels des Gemeindegesetzes (KRB Nr. RG 084/2024 vom
+5. November 2014) ab 1. Januar 2022 auch für die Bürger- und Kirchgemeinden.
 
 45
 
@@ -3564,18 +3573,21 @@ Element
 30.11.2014
 11.05.2016
 12.09.2018
+01.07.2020
 27.09.2020
 27.09.2020
 
 01.01.2016
 01.01.2017
 01.01.2019
+01.01.2022
 01.01.2021
 01.01.2021
 
 § 190bis Abs. 3
 § 31bis
 § 175 Abs. 4
+§ 148 Abs. 3
 § 90 Abs. 2
 § 93bis
 
@@ -3583,6 +3595,7 @@ Element
 Sachüberschrift
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -3593,6 +3606,7 @@ GS 2014, 61
 GS 2014, 67
 GS 2016, 17
 GS 2018, 20
+GS 2020, 41
 GS 2020, 57
 GS 2020, 57
 
@@ -4103,6 +4117,7 @@ Element
 § 148 Abs. 1, d)
 § 148 Abs. 1, e)
 § 148 Abs. 2
+§ 148 Abs. 3
 § 149
 
 Beschluss
@@ -4113,6 +4128,7 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+01.07.2020
 05.11.2014
 
 Inkrafttreten
@@ -4123,6 +4139,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2022
 01.01.2016
 
 § 149 Abs. 1
@@ -4246,15 +4263,12 @@ m)
 § 154 Abs. 2
 § 154 Abs. 3
 § 154 Abs. 4
-§ 154bis
 
 05.11.2014
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
 
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4270,6 +4284,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 Sachüberschrift
 geändert
 geändert
@@ -4301,6 +4316,7 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
+GS 2020, 41
 GS 2014, 61
 
 eingefügt
@@ -4325,7 +4341,6 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 
 GS 2014, 61
 GS 2014, 61
@@ -4357,7 +4372,6 @@ GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 
-GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
@@ -4371,6 +4385,7 @@ GS 2014, 61
 
 131.1
 Element
+§ 154bis
 § 156
 Titel 7.1.
 § 158
@@ -4406,6 +4421,7 @@ b), 3.
 § 200
 
 Beschluss
+05.11.2014
 26.01.2005
 26.01.2005
 26.01.2005
@@ -4420,6 +4436,7 @@ Beschluss
 05.11.2014
 
 Inkrafttreten
+01.01.2016
 01.06.2005
 01.06.2005
 01.06.2005
@@ -4434,6 +4451,7 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+eingefügt
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -4448,6 +4466,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2014, 61
 GS 2014, 61
 
 26.01.2005
@@ -4548,15 +4567,12 @@ Titel 12.3.
 § 217ter
 § 217quater
 § 217quinquies
-§ 217sexies
 
 05.11.2014
 05.11.2014
 05.11.2014
 05.11.2014
-05.11.2014
 
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4602,9 +4618,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
-GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
@@ -4617,6 +4631,7 @@ GS 2014, 61
 
 131.1
 Element
+§ 217sexies
 § 217septies
 Titel 12.4.
 § 218
@@ -4625,8 +4640,10 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+05.11.2014
 
 Inkrafttreten
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -4645,6 +4662,7 @@ Titel 12.5.
 Änderung
 eingefügt
 eingefügt
+eingefügt
 Sachüberschrift
 geändert
 eingefügt
@@ -4652,6 +4670,7 @@ Sachüberschrift
 geändert
 
 GS Fundstelle
+GS 2014, 61
 GS 2014, 61
 GS 2014, 61
 GS 2014, 61
