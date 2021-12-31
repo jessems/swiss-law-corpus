@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Dienstreglement der Armee vom 22. Juni 1994 (DRA)"
 short: "DRA"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20180101/de/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Dienstreglement <br>der Armee
 
-(DRA)**<sup>[^1]</sup>**
+(DRA)<sup>[^1]</sup>
 
-vom 22. Juni 1994 (Stand am 1. Januar 2018)
+vom 22. Juni 1994 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -42,7 +42,7 @@ Das Dienstreglement:
 
 <sup>3</sup> Für das militärische Personal gilt das Dienstreglement während der Ausübung des Dienstes.[^6] Ausserhalb dieser Zeit gilt es immer dann, wenn dienstliche Pflichten zu erfüllen sind oder wenn die Uniform getragen wird.
 
-<sup>4</sup> …[^7]
+<sup>4</sup> ...[^7]
 
 ## 3 Begriffe
 
@@ -105,7 +105,7 @@ Nach Verfassung und Gesetz ist die Armee der zivilen Gewalt unterstellt. Ihre ob
 
 ## 8 Eid/Gelübde
 
-«Ich schwöre/Ich gelobe,
+«Ich schwöre/Ich gelobe:
 
 - – der Schweizerischen Eidgenossenschaft mit ganzer Kraft zu dienen;
 - – Recht und Freiheit des Schweizervolkes tapfer zu verteidigen;
@@ -637,11 +637,11 @@ Das Abendverlesen beendet für Rekruten, Soldaten und Gefreite sowie für Oberge
 
 ### 56 Beratung und Betreuung
 
-<sup>1</sup> In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger, an den Sozialdienst der Armee und an den Psychologisch-pädagogischen Dienst der Armee wenden.[^53]
+<sup>1</sup> In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger, an den Sozialdienst der Armee, an den Psychologisch-pädagogischen Dienst der Armee oder an die Vertrauensstelle der Armee wenden.[^53]
 
 <sup>2</sup> Bei Bedarf werden Angehörige der Armee seelsorgerisch, medizinisch, psychologisch und sozial beraten oder betreut.
 
-<sup>3</sup> Der Kommandant vermittelt Betreuung, medizinische, psychologische oder soziale Beratung und Seelsorge durch entsprechende Fachleute.
+<sup>3</sup> Die Personen und Stellen nach Absatz 1 vermitteln eine solche Beratung und Betreuung durch entsprechende Fachleute.[^54]
 
 <sup>4</sup> In Not und Bedrängnis stehen die Angehörigen der Armee einander kameradschaftlich bei.
 
@@ -653,13 +653,13 @@ Die Vorgesetzten bedienen sich wenn immer möglich der Muttersprache der Unterst
 
 ### 58 Uniform und Auftreten
 
-<sup>1</sup> Die Uniform ist Ausdruck der Zugehörigkeit zur Armee. Wer die Uniform trägt, repräsentiert die Truppe und ist deshalb zu korrektem Auftreten und Verhalten verpflichtet. Insbesondere sind die Haare sauber und gepflegt zu tragen; lange Haare dürfen nicht offen getragen werden. Die Haare sowie Schmuck und Piercings dürfen die dienstliche Tätigkeit nicht behindern und die persönliche Sicherheit nicht gefährden. Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS)[^54] kann die Einzelheiten zum Erscheinungsbild in Uniform festlegen.[^55]
+<sup>1</sup> Die Uniform ist Ausdruck der Zugehörigkeit zur Armee. Wer die Uniform trägt, repräsentiert die Truppe und ist deshalb zu korrektem Auftreten und Verhalten verpflichtet. Insbesondere sind die Haare sauber und gepflegt zu tragen; lange Haare dürfen nicht offen getragen werden. Die Haare sowie Schmuck und Piercings dürfen die dienstliche Tätigkeit nicht behindern und die persönliche Sicherheit nicht gefährden. Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS)[^55] kann die Einzelheiten zum Erscheinungsbild in Uniform festlegen.[^56]
 
 <sup>2</sup> Truppengattungen, Dienstzweige und Verbände haben besondere Kennzeichen.
 
 <sup>3</sup> Uniformstücke, Abzeichen und Gegenstände, die nicht den Vorschriften entsprechen, dürfen nicht getragen werden.
 
-<sup>4</sup> Das VBS regelt das Tragen der Uniform ausserhalb der Dienstzeit.[^56]
+<sup>4</sup> Das VBS regelt das Tragen der Uniform ausserhalb der Dienstzeit.[^57]
 
 ### 59 Gruss und Meldung
 
@@ -694,7 +694,7 @@ Der Zusammenhalt der Angehörigen eines Verbandes ist unabdingbare Voraussetzung
 
 <sup>3</sup> Bei wichtigen Anlässen wird das Feldzeichen vom Fähnrich mitgeführt. Es repräsentiert den Verband.
 
-<sup>4</sup> Der Stabsadjutant des Bataillons- beziehungsweise Abteilungsstabes ist Fähnrich.[^57]
+<sup>4</sup> Der Stabsadjutant des Bataillons- beziehungsweise Abteilungsstabes ist Fähnrich.[^58]
 
 ### 62 Militärische Feiern und Veranstaltungen
 
@@ -718,9 +718,9 @@ Dabei ist es eine Forderung des Rechtsstaats und ein Gebot der Kameradschaft, da
 
 ## 64 Seelsorge
 
-<sup>1</sup> Die Angehörigen der Armee haben das Recht auf seelsorgerische Betreuung.[^58]
+<sup>1</sup> Die Angehörigen der Armee haben das Recht auf seelsorgerische Betreuung.[^59]
 
-<sup>2</sup> Die seelsorgerische Betreuung liegt in der Verantwortung der Armeeseelsorger. Die Angehörigen der Armee aller Konfessionen und Religionen sowie Konfessionslose können sich direkt an sie wenden.[^59]
+<sup>2</sup> Die seelsorgerische Betreuung liegt in der Verantwortung der Armeeseelsorger. Die Angehörigen der Armee aller Konfessionen und Religionen sowie Konfessionslose können sich direkt an sie wenden.[^60]
 
 <sup>3</sup> Die Armeeseelsorger beraten die Kommandanten in Fragen der seelsorgerischen Betreuung. Sie üben ihre seelsorgerische Tätigkeit ohne Einmischung der Truppenvorgesetzten aus.
 
@@ -728,7 +728,7 @@ Dabei ist es eine Forderung des Rechtsstaats und ein Gebot der Kameradschaft, da
 
 ## 65 Gottesdienst
 
-<sup>1</sup> An Dienstsonntagen und an kirchlichen Feiertagen oder an deren Vortag kann die Truppe eigene Gottesdienste halten. Diese Truppengottesdienste werden von den Armeeseelsorgern durchgeführt, entweder gemeinsam oder nach Konfessionen getrennt.[^60]
+<sup>1</sup> An Dienstsonntagen und an kirchlichen Feiertagen oder an deren Vortag kann die Truppe eigene Gottesdienste halten. Diese Truppengottesdienste werden von den Armeeseelsorgern durchgeführt, entweder gemeinsam oder nach Konfessionen getrennt.[^61]
 
 <sup>2</sup> Wenn an diesen Tagen kein Truppengottesdienst stattfindet, ist Gelegenheit zum Besuch eines zivilen Gottesdienstes zu geben, soweit es der Dienstbetrieb zulässt.
 
@@ -746,7 +746,7 @@ Dabei ist es eine Forderung des Rechtsstaats und ein Gebot der Kameradschaft, da
 
 ## 67 Soldatentestament
 
-<sup>1</sup> Wer infolge von Kriegsereignissen oder anderen ausserordentlichen Umständen verhindert ist, ein ordentliches Testament zu errichten, hat das Recht, ein Nottestament zu errichten. Die nachfolgenden Absätze geben lediglich den wesentlichen Inhalt des Schweizerischen Zivilgesetzbuches[^61] (Art. 503, 506–508) wieder.[^62]
+<sup>1</sup> Wer infolge von Kriegsereignissen oder anderen ausserordentlichen Umständen verhindert ist, ein ordentliches Testament zu errichten, hat das Recht, ein Nottestament zu errichten. Die nachfolgenden Absätze geben lediglich den wesentlichen Inhalt des Schweizerischen Zivilgesetzbuches[^62] (Art. 503, 506–508) wieder.[^63]
 
 <sup>2</sup> Das Nottestament wird mündlich vor zwei Zeugen errichtet. Verwandte in gerader Linie, Geschwister und deren Ehegatten sowie der Ehegatte des Erblassers können nicht als Zeugen mitwirken. Die Zeugen, ihre Verwandten in gerader Linie und ihre Geschwister sowie die Ehegatten aller dieser Personen dürfen in der Verfügung nicht bedacht werden.
 
@@ -768,24 +768,24 @@ Bei Aufgaben im Bereich von Polizeibefugnissen und Wachtdienst ist der einzelne 
 
 ## 1. Abschnitt: Polizeibefugnisse der Truppe
 
-### 68[^63] Grundlage
+### 68[^64] Grundlage
 
-Zur Erfüllung ihrer Aufgaben stehen der Truppe die notwendigen Polizeibefugnisse zu. Diese werden in der Verordnung vom 26. Oktober 1994[^64] über die Polizeibefugnisse der Armee geregelt.
+Zur Erfüllung ihrer Aufgaben stehen der Truppe die notwendigen Polizeibefugnisse zu. Diese werden in der Verordnung vom 26. Oktober 1994[^65] über die Polizeibefugnisse der Armee geregelt.
 
-### 69[^65]
+### 69[^66]
 
 ### 70 Verhältnismässigkeit
 
 Polizeiliche Zwangsmassnahmen dienen dem Schutz von Personen, Sachen und Rechten. Sie dürfen nur so weit angewendet werden, wie es die Bedeutung der zu schützenden Rechtsgüter rechtfertigt.
 
-### 71[^66]
+### 71[^67]
 
 ### 72 Schusswaffengebrauch
 
-Im Rahmen der Polizeibefugnisse darf, wenn andere verfügbare Mittel nicht ausreichen, als letztes Mittel die Schusswaffe gebraucht werden:[^67]
+Im Rahmen der Polizeibefugnisse darf, wenn andere verfügbare Mittel nicht ausreichen, als letztes Mittel die Schusswaffe gebraucht werden:[^68]
 
-- a. in Notwehr: um einen gefährlichen, rechtswidrigen Angriff auf Leib und Leben der eigenen oder einer anderen Person abzuwehren.[^68] Der Gebrauch der Schusswaffe ist nur zulässig, sofern der Angriff bereits begonnen hat oder unmittelbar droht. Die Abwehr des Angriffs muss in einer Weise erfolgen, die den Umständen angemessen ist;
-- b. im Notstand: um Leib und Leben der eigenen oder einer anderen Person vor einer unmittelbar drohenden Gefahr zu retten, sofern die Gefahr nicht anders abgewendet werden kann.[^69] Kein Notstand liegt vor, wenn die Gefahr selbst verschuldet ist oder wenn der gefährdeten Person zugemutet werden kann, ihre Rechte preiszugeben;
+- a. in Notwehr: um einen gefährlichen, rechtswidrigen Angriff auf Leib und Leben der eigenen oder einer anderen Person abzuwehren.[^69] Der Gebrauch der Schusswaffe ist nur zulässig, sofern der Angriff bereits begonnen hat oder unmittelbar droht. Die Abwehr des Angriffs muss in einer Weise erfolgen, die den Umständen angemessen ist;
+- b. im Notstand: um Leib und Leben der eigenen oder einer anderen Person vor einer unmittelbar drohenden Gefahr zu retten, sofern die Gefahr nicht anders abgewendet werden kann.[^70] Kein Notstand liegt vor, wenn die Gefahr selbst verschuldet ist oder wenn der gefährdeten Person zugemutet werden kann, ihre Rechte preiszugeben;
 - c. zur Erfüllung eines Schutz- oder Bewachungsauftrags, soweit es die zu schützenden Rechtsgüter rechtfertigen und soweit es die Befehle der Vorgesetzten auf der Grundlage der gesetzlichen Vorschriften im Einzelfall bestimmen.
 
 ## 2. Abschnitt: Wachtdienst
@@ -798,11 +798,11 @@ Die Wache schützt die Truppe, ihr Material, ihre Einrichtungen und ihre Anlagen
 
 <sup>1</sup> Die Wache ist ein militärisches Polizeiorgan. Es stehen ihr die Polizeibefugnisse der Truppe zu. Ihren Anordnungen hat jedermann Folge zu leisten.
 
-<sup>2</sup> Die Wache ist dem Kommandanten, der den Einsatzbefehl für den Wachtdienst erlassen hat, direkt unterstellt. Der Wachtkommandant nimmt ohne andere Anordnung nur von diesem Kommandanten, die Wachtmannschaft nur vom Wachtkommandanten Befehle entgegen.[^70]
+<sup>2</sup> Die Wache ist dem Kommandanten, der den Einsatzbefehl für den Wachtdienst erlassen hat, direkt unterstellt. Der Wachtkommandant nimmt ohne andere Anordnung nur von diesem Kommandanten, die Wachtmannschaft nur vom Wachtkommandanten Befehle entgegen.[^71]
 
 <sup>3</sup> Der Wachtdienst wird in der Regel mit der Schusswaffe und Kampfmunition geleistet. Das VBS regelt die Einzelheiten.
 
-### 75[^71] Einsatzbefehl für den Wachtdienst
+### 75[^72] Einsatzbefehl für den Wachtdienst
 
 <sup>1</sup> Der Einsatzbefehl für den Wachtdienst regelt im Einzelnen den Auftrag, die Rechte und Pflichten der Wache. Insbesondere regelt er den Schusswaffengebrauch sowie den Einsatz von Zwangsmitteln unterhalb des Schusswaffengebrauchs auf der Grundlage der gesetzlichen Vorschriften.
 
@@ -836,7 +836,7 @@ Dienstpflicht bedeutet aber nicht nur, dass die Rechte eingeschränkt werden. De
 
 <sup>2</sup> Im Aktivdienst bekräftigen die Angehörigen der Armee diese Grundpflicht mit dem Eid oder dem Gelübde.
 
-<sup>3</sup> Jeder Angehörige der Armee hat die Pflicht, die Menschenrechte und die Würde der Menschen in ihrer Vielfalt und ohne Diskriminierung zu achten. Niemand darf insbesondere wegen des Geschlechts, der ethnischen oder nationalen Zugehörigkeit, der Sprache, des Alters, der Religion, der sexuellen Orientierung, der politischen oder sonstigen Anschauung, der sozialen Herkunft, des Lebensstils oder einer Behinderung nachteilig behandelt werden.[^72]
+<sup>3</sup> Jeder Angehörige der Armee hat die Pflicht, die Menschenrechte und die Würde der Menschen in ihrer Vielfalt und ohne Diskriminierung zu achten. Niemand darf insbesondere wegen des Geschlechts, der ethnischen oder nationalen Zugehörigkeit, der Sprache, des Alters, der Religion, der sexuellen Orientierung, der politischen oder sonstigen Anschauung, der sozialen Herkunft, des Lebensstils oder einer Behinderung nachteilig behandelt werden.[^73]
 
 ### 78 Pflichten nach Kriegsvölkerrecht
 
@@ -869,7 +869,7 @@ Dienstpflicht bedeutet aber nicht nur, dass die Rechte eingeschränkt werden. De
 
 <sup>2</sup> Unterstellte führen einen Befehl nicht aus, wenn sie erkennen, dass dieser eine Tat verlangt, die nach Gesetz oder Kriegsvölkerrecht strafbar ist. Wirken sie trotzdem wissentlich an einer solchen Tat mit, so werden sie zur Rechenschaft gezogen.
 
-### 80a[^73] Ausweispflicht
+### 80a[^74] Ausweispflicht
 
 Die Angehörigen der Armee haben sich zum Zweck der Identitätskontrolle zu Beginn jedes Dienstes mit dem Marschbefehl, dem Dienstbüchlein, der Erkennungsmarke und einem gültigen amtlichen Ausweis mit Foto (Pass, Identitätskarte oder Führerausweis) auszuweisen.
 
@@ -889,9 +889,9 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 ### 84 Wahrung dienstlicher Geheimnisse
 
-<sup>1</sup> Die Angehörigen der Armee müssen die Vorschriften über die Geheimhaltung beachten. Dienstliche Informationen, die klassifiziert sind (GEHEIM, VERTRAULICH oder INTERN) oder aufgrund ihrer Bedeutung nicht für Dritte bestimmt sind, dürfen nicht weitergegeben werden. Diese Verschwiegenheitspflicht gilt während und ausserhalb der Dienstzeit. Sie gilt auch nach Beendigung der Militärdienstpflicht.[^74]
+<sup>1</sup> Die Angehörigen der Armee müssen die Vorschriften über die Geheimhaltung beachten. Dienstliche Informationen, die klassifiziert sind (GEHEIM, VERTRAULICH oder INTERN) oder aufgrund ihrer Bedeutung nicht für Dritte bestimmt sind, dürfen nicht weitergegeben werden. Diese Verschwiegenheitspflicht gilt während und ausserhalb der Dienstzeit. Sie gilt auch nach Beendigung der Militärdienstpflicht.[^75]
 
-<sup>2</sup> Kenntnis von klassifizierten und geheimzuhaltenden Informationen darf nur erhalten, wer diese zur Erfüllung seiner Aufgabe benötigt und eine Personensicherheitsprüfung bestanden hat.[^75] Von diesen Kenntnissen darf nur so weit Gebrauch oder Mitteilung gemacht werden, wie dies der jeweilige Auftrag erfordert.
+<sup>2</sup> Kenntnis von klassifizierten und geheimzuhaltenden Informationen darf nur erhalten, wer diese zur Erfüllung seiner Aufgabe benötigt und eine Personensicherheitsprüfung bestanden hat.[^76] Von diesen Kenntnissen darf nur so weit Gebrauch oder Mitteilung gemacht werden, wie dies der jeweilige Auftrag erfordert.
 
 <sup>3</sup> Wer mit klassifizierten oder geheimzuhaltenden Informationen und Sachen arbeitet oder darüber verfügen kann, muss diese vor Verlust sowie vor unbefugter Einsichtnahme oder Verwendung durch Dritte schützen.
 
@@ -899,15 +899,15 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>1</sup> Die Armee benötigt zur Erfüllung ihres Auftrags eine ausreichende Zahl geeigneter Unteroffiziere und Offiziere. Deshalb können Angehörige der Armee zu einem bestimmten Grad oder einer Funktion verpflichtet werden. Sie müssen die entsprechenden Dienste leisten und die mit Grad oder Funktion verbundenen ausserdienstlichen Aufgaben erfüllen.
 
-<sup>2</sup> Unteroffiziere, Obergefreite, Gefreite und Soldaten mit besonderen Fachkenntnissen können bei Bedarf mit entsprechenden Offiziersfunktionen betraut werden (Fachoffiziere).[^76] Sie leisten die diesen Funktionen entsprechenden Dienste. Ausbildungsdienste für einen höheren Grad oder für eine neue Funktion müssen hingegen nicht geleistet werden. Solange sie die Funktion ausüben, haben sie gleiche Rechte und Pflichten wie die Offiziere in gleicher Funktion.
+<sup>2</sup> Unteroffiziere, Obergefreite, Gefreite und Soldaten mit besonderen Fachkenntnissen können bei Bedarf mit entsprechenden Offiziersfunktionen betraut werden (Fachoffiziere).[^77] Sie leisten die diesen Funktionen entsprechenden Dienste. Ausbildungsdienste für einen höheren Grad oder für eine neue Funktion müssen hingegen nicht geleistet werden. Solange sie die Funktion ausüben, haben sie gleiche Rechte und Pflichten wie die Offiziere in gleicher Funktion.
 
 ### 86 Sorgfaltspflichten gegenüber Ausrüstung und Material
 
 <sup>1</sup> Die persönliche Ausrüstung und das zusätzlich anvertraute Material sind Eigentum des Bundes.
 
-<sup>2</sup> Die Angehörigen der Armee müssen mit der persönlichen Ausrüstung, das heisst mit Waffe, Bekleidung und Gepäck, sowie mit dem übrigen Armeematerial, der Munition und den Einrichtungen sorgfältig und sachgemäss umgehen.[^77]
+<sup>2</sup> Die Angehörigen der Armee müssen mit der persönlichen Ausrüstung, das heisst mit Waffe, Bekleidung und Gepäck, sowie mit dem übrigen Armeematerial, der Munition und den Einrichtungen sorgfältig und sachgemäss umgehen.[^78]
 
-<sup>3</sup> Die Angehörigen der Armee müssen während der ganzen Dauer ihrer Militärdienstpflicht die persönliche Ausrüstung und das zusätzlich anvertraute Material sicher aufbewahren und vor Verlust, Beschädigung und Zerstörung schützen. Das Sturmgewehr und sein Verschluss sind getrennt voneinander aufzubewahren.[^78]
+<sup>3</sup> Die Angehörigen der Armee müssen während der ganzen Dauer ihrer Militärdienstpflicht die persönliche Ausrüstung und das zusätzlich anvertraute Material sicher aufbewahren und vor Verlust, Beschädigung und Zerstörung schützen. Das Sturmgewehr und sein Verschluss sind getrennt voneinander aufzubewahren.[^79]
 
 <sup>4</sup> Die Ausrüstung muss in gutem Zustand gehalten werden. Vorschriftswidrige Änderungen von Ausrüstungsgegenständen sind untersagt. Unbrauchbare, beschädigte oder fehlende Gegenstände sowie nicht passende Uniformstücke müssen vor dem Einrücken repariert, ersetzt oder umgetauscht werden.
 
@@ -933,23 +933,23 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 ### 88 Pflichten im Bereich von Gesundheit und Krankheit
 
-<sup>1</sup> Die Angehörigen der Armee halten sich körperlich fit. Ansteckende Krankheiten oder gesundheitliche Beeinträchtigungen, die im Dienst zu Schädigungen der eigenen Gesundheit oder zur Schädigung Dritter führen können, sind dem Truppenarzt zu melden. Beim Einrücken hat die Meldung anlässlich der sanitarischen Eintrittsmusterung zu erfolgen.[^79]
+<sup>1</sup> Die Angehörigen der Armee halten sich körperlich fit. Ansteckende Krankheiten oder gesundheitliche Beeinträchtigungen, die im Dienst zu Schädigungen der eigenen Gesundheit oder zur Schädigung Dritter führen können, sind dem Truppenarzt zu melden. Beim Einrücken hat die Meldung anlässlich der sanitarischen Eintrittsmusterung zu erfolgen.[^80]
 
 <sup>2</sup> Die Angehörigen der Armee müssen sich allen zumutbaren medizinischen Untersuchungen und Massnahmen unterziehen. Sie müssen die vom Bundesrat angeordneten Schutzimpfungen und anderen Massnahmen zur Vorbeugung oder zur Bekämpfung von übertragbaren oder bösartigen Krankheiten vornehmen lassen.
 
-<sup>3</sup> Wer sich vorsätzlich dienstuntauglich oder dienstunfähig macht, wird nach den Vorschriften des Militärstrafgesetzes vom 13. Juni 1927[^80] bestraft.[^81]
+<sup>3</sup> Wer sich vorsätzlich dienstuntauglich oder dienstunfähig macht, wird nach den Vorschriften des Militärstrafgesetzes vom 13. Juni 1927[^81] bestraft.[^82]
 
 ### 89 Pflichten ausser Dienst
 
-<sup>1</sup> Angehörige der Armee, die mit dem Sturmgewehr ausgerüstet sind, und Subalternoffiziere der mit dem Sturmgewehr ausgerüsteten Truppen müssen während der Dauer der Militärdienstpflicht an den obligatorischen Schiessübungen teilnehmen. Diese werden von zivilen Schützenvereinen organisiert. Wer die vorgeschriebene Mindestleistung nicht erreicht, wird zu einem Verbliebenenkurs aufgeboten. Wer der Schiesspflicht nicht nachkommt, muss einen Nachschiesskurs bestehen.[^82]
+<sup>1</sup> Angehörige der Armee, die mit dem Sturmgewehr ausgerüstet sind, und Subalternoffiziere der mit dem Sturmgewehr ausgerüsteten Truppen müssen während der Dauer der Militärdienstpflicht an den obligatorischen Schiessübungen teilnehmen. Diese werden von zivilen Schützenvereinen organisiert. Wer die vorgeschriebene Mindestleistung nicht erreicht, wird zu einem Verbliebenenkurs aufgeboten. Wer der Schiesspflicht nicht nachkommt, muss einen Nachschiesskurs bestehen.[^83]
 
 <sup>2</sup> Das Aufgebot zu Nachschiesskursen erfolgt über Aufgebotsplakate. Es werden keine Marschbefehle versandt.
 
-<sup>3</sup> Die Angehörigen der Armee müssen die militärische Meldepflicht erfüllen. Änderungen von persönlichen Daten, von Wohnadresse und Beruf sind innerhalb von vierzehn Tagen dem Sektionschef beziehungsweise dem Kreiskommando zu melden.[^83] Unverzüglich zu melden ist auch ein allfälliger Verlust des Dienstbüchleins.
+<sup>3</sup> Die Angehörigen der Armee müssen die militärische Meldepflicht erfüllen. Änderungen von persönlichen Daten, von Wohnadresse und Beruf sind innerhalb von vierzehn Tagen dem Sektionschef beziehungsweise dem Kreiskommando zu melden.[^84] Unverzüglich zu melden ist auch ein allfälliger Verlust des Dienstbüchleins.
 
-<sup>4</sup> Angehörige der Armee, die sich länger als zwölf Monate im Ausland aufhalten wollen, müssen Auslandurlaub einholen. Das Gesuch ist an das zuständige Kreiskommando zu richten.[^84]
+<sup>4</sup> Angehörige der Armee, die sich länger als zwölf Monate im Ausland aufhalten wollen, müssen Auslandurlaub einholen. Das Gesuch ist an das zuständige Kreiskommando zu richten.[^85]
 
-<sup>5</sup> Die Angehörigen der Armee informieren sich rechtzeitig, ob und wann sie einrücken müssen. Die öffentlich angeschlagenen Aufgebotsplakate geben hierüber Auskunft. Sie gelten als Aufgebot. Einrückungsort und Einrückungszeit werden im Marschbefehl angeordnet. Wer 14 Tage vor Dienstbeginn keinen Marschbefehl erhalten hat, ist verpflichtet, sich bei seinem Kommandanten zu melden. Wer über seine Einrückungspflicht im Unklaren ist, fragt beim Sektionschef beziehungsweise Kreiskommando oder beim Kommandanten nach.[^85]
+<sup>5</sup> Die Angehörigen der Armee informieren sich rechtzeitig, ob und wann sie einrücken müssen. Die öffentlich angeschlagenen Aufgebotsplakate geben hierüber Auskunft. Sie gelten als Aufgebot. Einrückungsort und Einrückungszeit werden im Marschbefehl angeordnet. Wer 14 Tage vor Dienstbeginn keinen Marschbefehl erhalten hat, ist verpflichtet, sich bei seinem Kommandanten zu melden. Wer über seine Einrückungspflicht im Unklaren ist, fragt beim Sektionschef beziehungsweise Kreiskommando oder beim Kommandanten nach.[^86]
 
 ### 90 Vorbereitungsarbeiten für den Dienst und Entlassungsarbeiten
 
@@ -957,7 +957,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>2</sup> Die Kommandanten können Angehörige der Truppe vor dem Einrücken oder nach der Entlassung zu Arbeiten aufbieten, die zur Vorbereitung oder zum Abschluss des Dienstes nötig sind. Angehörige der Armee müssen ihrem Kommandanten auf Verlangen auch ausser Dienst in fachtechnischen oder administrativen Angelegenheiten des eigenen Verbandes behilflich sein.
 
-### 91[^86] Bereitschaft ausser Dienst, Aufgebot
+### 91[^87] Bereitschaft ausser Dienst, Aufgebot
 
 <sup>1</sup> Die Angehörigen der Armee müssen sich ausser Dienst so bereithalten, dass sie einem Aufgebot Folge leisten können.
 
@@ -1007,7 +1007,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>1</sup> Die Angehörigen der Armee können auch im Militärdienst ihre Meinungen frei äussern. Das gilt auch für Meinungen zum Dienst und zur Armee. Die Meinungsäusserungen dürfen aber die Erfüllung der Aufträge, den Gehorsam gegenüber den Vorgesetzten, die Disziplin, den Zusammenhalt der Truppe und den geordneten Dienstbetrieb nicht beeinträchtigen.
 
-<sup>2</sup> Im Militärdienst stehende Angehörige der Armee üben ihr Stimm- und Wahlrecht durch vorzeitige oder briefliche Stimmabgabe aus, sofern dies möglich ist.[^87]
+<sup>2</sup> Im Militärdienst stehende Angehörige der Armee üben ihr Stimm- und Wahlrecht durch vorzeitige oder briefliche Stimmabgabe aus, sofern dies möglich ist.[^88]
 
 <sup>3</sup> Den Angehörigen der Armee ist es verboten, politische Versammlungen, Kundgebungen oder Propaganda irgendwelcher Art zu organisieren oder daran teilzunehmen sowie Unterschriften für Wahlvorschläge, Volksinitiativen, Referenden und Petitionen zu sammeln:
 
@@ -1015,7 +1015,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 - b. im Gemeinschaftsbereich;
 - c. wenn sie die Uniform tragen.
 
-<sup>4</sup> …[^88]
+<sup>4</sup> ...[^89]
 
 ### 97 Ausübung öffentlicher Ämter
 
@@ -1023,7 +1023,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>2</sup> Mitglieder kantonaler Parlamente und Regierungen haben im Ausbildungsdienst für die Teilnahme an Ratssitzungen grundsätzlich Anspruch auf Urlaub.
 
-<sup>3</sup> Die Mitglieder der Bundesversammlung sind während der Dauer der Sessionen und der Sitzungen der Kommissionen und Fraktionen der Eidgenössischen Räte vom Ausbildungsdienst und vom Assistenzdienst befreit.[^89]
+<sup>3</sup> Die Mitglieder der Bundesversammlung sind während der Dauer der Sessionen und der Sitzungen der Kommissionen und Fraktionen der Eidgenössischen Räte vom Ausbildungsdienst und vom Assistenzdienst befreit.[^90]
 
 ### 98 Recht auf Information
 
@@ -1049,7 +1049,15 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>1</sup> Angehörige der Armee, die Hilfe benötigen, werden seelsorgerisch, medizinisch, psychologisch und sozial beraten und betreut. Der Sozialdienst der Armee bietet insbesondere bei persönlichen und finanziellen Problemen Unterstützung an.
 
-<sup>2</sup> In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger, an den Sozialdienst der Armee und an den Psychologisch-pädagogischen Dienst der Armee wenden.[^90]
+<sup>2</sup> In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger, an den Sozialdienst der Armee, an den Psychologisch-pädagogischen Dienst der Armee oder an die Vertrauensstelle der Armee wenden.[^91]
+
+### 100a[^92] Vertrauensstelle der Armee
+
+<sup>1</sup> Die Vertrauensstelle der Armee berät Angehörige der Armee bei Problemen im Zusammenhang mit dem Militärdienst. Sie koordiniert ihre Tätigkeiten mit den Personen und Stellen nach Ziffer 100 Absatz 2.
+
+<sup>2</sup> Sie übt ihre Funktion unabhängig aus und ist weisungsungebunden. Sie behandelt alle Anfragen vertraulich.
+
+<sup>3</sup> Sie kann Rücksprache mit beteiligten Personen sowie mit den zuständigen Stellen der Armee, der Militärverwaltung oder des VBS nehmen und diesen Empfehlungen abgeben. Rücksprache und Empfehlungen erfolgen in anonymisierter Form, ausser es liegt das schriftliche Einverständnis des Ratsuchenden vor.
 
 ### 101 Recht auf Sold, Unterkunft und Verpflegung sowie auf besondere Leistungen
 
@@ -1061,9 +1069,9 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>4</sup> Bei Krankheiten und Unfällen, die während der Dienstzeit verursacht wurden, haben Angehörige der Armee Anspruch auf die Leistungen der Militärversicherung.
 
-<sup>5</sup> Während der Dienstzeit gehen die Fahrten mit öffentlichen Verkehrsmitteln zulasten des Bundes.[^91]
+<sup>5</sup> Während der Dienstzeit gehen die Fahrten mit öffentlichen Verkehrsmitteln zulasten des Bundes.[^93]
 
-<sup>6</sup> Angehörige der Armee haben Anspruch auf kostenlose Beförderung von Briefen und Paketen im Rahmen der Vorschriften der Feldpost.[^92]
+<sup>6</sup> Angehörige der Armee haben Anspruch auf kostenlose Beförderung von Briefen und Paketen im Rahmen der Vorschriften der Feldpost.[^94]
 
 <sup>7</sup> In dringenden Fällen können Angehörige der Armee über das «Büro Schweiz» im Rückrufverfahren erreicht werden.
 
@@ -1081,7 +1089,7 @@ Ist ein Angehöriger der Armee der Überzeugung, es sei ihm Unrecht getan worden
 
 <sup>3</sup> Der Kommandant gewährt die persönliche Aussprache so rasch wie möglich. Wenn nötig nimmt er weitere Abklärungen vor. Er teilt dem Angehörigen der Armee mit, wie er die Angelegenheit beurteilt und wie er weiter vorgehen will.
 
-### 104[^93] Dienstbeschwerde
+### 104[^95] Dienstbeschwerde
 
 <sup>1</sup> Die Angehörigen der Armee können schriftlich Dienstbeschwerde erheben, wenn sie der Überzeugung sind, ein militärischer Vorgesetzter, ein anderer Angehöriger der Armee oder eine Militärbehörde habe ihnen Unrecht getan.
 
@@ -1094,7 +1102,7 @@ Ist ein Angehöriger der Armee der Überzeugung, es sei ihm Unrecht getan worden
 - e. Qualifikationen und Entscheide im Rahmen von Beförderungsverfahren;
 - f. Ernennung zum Fachoffizier und Entzug der Offiziersfunktion;
 - g. Verfügungen über die Verlängerung der Militärdienstpflicht;
-- h.[^94] …
+- h.[^96] ...
 - i. Abgabe und Entzug des militärischen Führerausweises;
 - j. Einstellung im Flug- oder Fallschirmsprungdienst;
 - k. Verleihung und Entzug von militärischen Auszeichnungen;
@@ -1153,7 +1161,7 @@ Ist ein Angehöriger der Armee der Überzeugung, es sei ihm Unrecht getan worden
 
 <sup>1</sup> Der Entscheid über die Dienstbeschwerde kann vom Beschwerdeführer und vom Beschwerdegegner schriftlich bei der nächsthöheren Stelle angefochten werden. Deren Entscheid kann beim VBS angefochten werden. Das VBS entscheidet endgültig.
 
-<sup>2</sup> Entscheide der kantonalen Militärbehörden können direkt beim VBS angefochten werden, wenn das kantonale Recht nicht den Weiterzug an die Kantonsregierung vorsieht.[^95]
+<sup>2</sup> Entscheide der kantonalen Militärbehörden können direkt beim VBS angefochten werden, wenn das kantonale Recht nicht den Weiterzug an die Kantonsregierung vorsieht.[^97]
 
 <sup>3</sup> Entscheide der Vorinstanzen sind dem Anfechtungsschreiben beizulegen.
 
@@ -1167,17 +1175,17 @@ Die Angehörigen der Armee sind dem Militärstrafrecht (Militärstrafgesetz, Mil
 
 Eine Besonderheit des Militärstrafrechts besteht darin, dass Ordnungswidrigkeiten und geringfügige Verstösse gegen Strafbestimmungen disziplinarisch geahndet werden können. Wer im Militärdienst eine nicht besonders ins Gewicht fallende Verfehlung begeht, wird deswegen also nicht gleich dem Richter überwiesen. Er muss sich seinem Kommandanten gegenüber verantworten, der ihn kennt und auch die besonderen Umstände berücksichtigt, die der Militärdienst mit sich bringt.
 
-Disziplinarstrafen sind: Verweis, Ausgangssperre, Disziplinarbusse und Arrest.[^96]
+Disziplinarstrafen sind: Verweis, Ausgangssperre, Disziplinarbusse und Arrest.[^98]
 
-Eine Disziplinarstrafverfügung kann beim nächsthöheren Kommandanten angefochten werden. Der Beschwerdeentscheid dieses Kommandanten kann, wenn er auf Arrest oder Busse mit einem Betrag von 300 Franken oder mehr lautet, an den Ausschuss des Militärappellationsgerichts weitergezogen werden.[^97]
+Eine Disziplinarstrafverfügung kann beim nächsthöheren Kommandanten angefochten werden. Der Beschwerdeentscheid dieses Kommandanten kann, wenn er auf Arrest oder Busse mit einem Betrag von 300 Franken oder mehr lautet, an den Ausschuss des Militärappellationsgerichts weitergezogen werden.[^99]
 
-…[^98]
+...[^100]
 
 # 10. Kapitel: Schlussbestimmungen
 
-## 110[^99] Aufhebung bisherigen Rechts
+## 110[^101] Aufhebung bisherigen Rechts
 
-Das Dienstreglement der Schweizerischen Armee (DR 80) vom 27. Juni 1979*[^100]* wird aufgehoben.
+Das Dienstreglement der Schweizerischen Armee (DR 80) vom 27. Juni 1979[^102] wird aufgehoben.
 
 ## 111 Inkrafttreten
 
@@ -1265,7 +1273,7 @@ Die Vorschriften für den Dienstbetrieb werden im Friedensförderungsdienst der 
 
 <sup>3</sup> Das VBS entscheidet über das Tragen der Uniform und die Benützung von Dienstfahrzeugen während der festgelegten Freitage und der Ferien.
 
-<sup>4</sup> Während des Einsatzes gibt es keinen Ausgang oder Urlaub. Die Freizeit ergibt sich aus der arbeitsfreien Zeit gemäss der Verordnung vom 2. Dezember 2005[^101] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe und den Befehlen für den Dienstbetrieb.
+<sup>4</sup> Während des Einsatzes gibt es keinen Ausgang oder Urlaub. Die Freizeit ergibt sich aus der arbeitsfreien Zeit gemäss der Verordnung vom 2. Dezember 2005[^103] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe und den Befehlen für den Dienstbetrieb.
 
 ### 10 Ausweise
 
@@ -1337,52 +1345,54 @@ Die Bestimmungen über Seelsorge und Gottesdienst (Ziff. 63–65 DRA) gelten nur
 [^50]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
 [^51]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
 [^52]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
-[^53]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
-[^54]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^55]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^56]: Fassung gemäss Ziff. II 2 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4493).
-[^57]: Eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^58]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
+[^53]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
+[^54]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
+[^55]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^56]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^57]: Fassung gemäss Ziff. II 2 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4493).
+[^58]: Eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^59]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
 [^60]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
-[^61]: SR 210
-[^62]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^63]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
-[^64]: SR 510.32
-[^65]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7383).
+[^61]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
+[^62]: SR 210
+[^63]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^64]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
+[^65]: SR 510.32
 [^66]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7383).
-[^67]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^67]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7383).
 [^68]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^69]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^70]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^70]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^71]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^72]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
-[^73]: Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4341).
-[^74]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^75]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^72]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^73]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
+[^74]: Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4341).
+[^75]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
 [^76]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^77]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010 über, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^78]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^77]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^78]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010 über, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
 [^79]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^80]: SR 321.0
-[^81]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^82]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^83]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^84]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^85]: Satz eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^86]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^80]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^81]: SR 321.0
+[^82]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^83]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^84]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^85]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^86]: Satz eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^87]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^88]: Aufgehoben durch Ziff. II 2 der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4493).
-[^89]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^90]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
-[^91]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^92]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^88]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^89]: Aufgehoben durch Ziff. II 2 der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4493).
+[^90]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^91]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
+[^92]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
 [^93]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^94]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6751).
+[^94]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^95]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^96]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^97]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^98]: Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. März 2004 (AS 2004 729).
-[^99]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^100]: [AS 1980 16, 1995 170 Ziff. 110 Abs. 1 Bst. a in der Fassung des 22. Juni 1994]
-[^101]: SR 172.220.111.9
+[^96]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6751).
+[^97]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^98]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^99]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^100]: Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. März 2004 (AS 2004 729).
+[^101]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^102]: [AS 1980 16, 1995 170 Ziff. 110 Abs. 1 Bst. a in der Fassung des 22. Juni 1994]
+[^103]: SR 172.220.111.9
