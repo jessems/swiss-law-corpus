@@ -4,8 +4,8 @@ sr: "672.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163"
 title: "Ordinanza del 22 agosto 1967 sul computo d'imposte alla fonte estere"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza <br>sul computo di imposte alla fonte estere**<sup>[^1]</sup>**
 
-del 22 agosto 1967 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 22 agosto 1967 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 1 e 2 capoverso 1 lettere e, f e g della legge federale del 22 giugno 1951[^2] concernente l’esecuzione delle convenzioni internazionali concluse dalla Confederazione per evitare i casi di doppia imposizione,[^3]
+visto l’articolo 35 capoverso 1 della legge federale del 18 giugno 2021[^2] concernente l’esecuzione delle convenzioni internazionali in ambito fiscale,[^3]
 
 ordina:
 
@@ -256,22 +256,9 @@ Abrogato
 
 La revisione e la rettificazione di decisioni sul computo di imposte alla fonte estere sono disciplinate negli articoli 59 e 60 della legge su l’imposta preventiva[^45].
 
-# V. Disposizioni penali
+# V. ...
 
 ###### Art. 23[^46]
-
-<sup>1</sup> Chiunque, intenzionalmente o per negligenza, al fine di procacciare un profitto a sé o a un terzo, ottiene a torto un computo di imposte alla fonte estere, è punito conformemente all’articolo 61 della legge su l’imposta preventiva[^47].
-
-<sup>2</sup> Chiunque, senza che sia data la fattispecie del capoverso 1,
-
-- a. fornisce dati falsi o tace fatti rilevanti in un’istanza di computo globale o presenta documenti suppositizi per giustificare fatti rilevanti;
-- b. fornisce, come istante, informazioni inesatte;
-- c. fa valere diritti che non gli competono o che gli sono già stati soddisfatti;
-- d. intralcia, impedisce o rende impossibile l’esecuzione normale di una verifica contabile o di altri controlli ufficiali,
-
-è punito conformemente all’articolo 62 della legge su l’imposta preventiva.
-
-<sup>3</sup> Per il rimanente, alle infrazioni si applicano per analogia le disposizioni degli articoli 64 e 67 della legge su l’imposta preventiva.
 
 # VI. Disposizioni finali
 
@@ -279,9 +266,9 @@ La revisione e la rettificazione di decisioni sul computo di imposte alla fonte 
 
 ###### Art. 24
 
-<sup>1</sup> Il DFF[^48] emana le disposizioni d’esecuzione quanto al computo di imposte alla fonte estere.
+<sup>1</sup> Il DFF[^47] emana le disposizioni d’esecuzione quanto al computo di imposte alla fonte estere.
 
-<sup>2</sup> Esso approva segnatamente le tariffe cantonali applicabili alle persone fisiche (art. 9 cpv. 2) e pubblica un elenco delle aliquote delle imposte per le quali può essere chiesto il computo di imposte alla fonte estere, riscosse negli Stati contraenti in virtù di convenzioni.[^49]
+<sup>2</sup> Esso approva segnatamente le tariffe cantonali applicabili alle persone fisiche (art. 9 cpv. 2) e pubblica un elenco delle aliquote delle imposte per le quali può essere chiesto il computo di imposte alla fonte estere, riscosse negli Stati contraenti in virtù di convenzioni.[^48]
 
 ## 2. Entrata in vigore
 
@@ -291,11 +278,11 @@ La revisione e la rettificazione di decisioni sul computo di imposte alla fonte 
 
 <sup>2</sup> Essa si applica ai redditi maturati dopo il 31 dicembre 1966, in quanto una convenzione non preveda espressamente lo sgravio (art. 1) per i redditi maturati successivamente a tale data.
 
-<sup>3</sup> …[^50]
+<sup>3</sup> …[^49]
 
-# Disposizione finale della modifica del 7 dicembre 1981[^51]
+# Disposizione finale della modifica del 7 dicembre 1981[^50]
 
-# Disposizioni finali della modifica del 9 marzo 2001[^52]
+# Disposizioni finali della modifica del 9 marzo 2001[^51]
 
 II
 
@@ -307,17 +294,17 @@ III
 
 <sup>2</sup> Essa entra retroattivamente in vigore il 1° gennaio 2001.
 
-# Disposizione transitoria della modifica del 15 ottobre 2008[^53]
+# Disposizione transitoria della modifica del 15 ottobre 2008[^52]
 
 La presente modifica si applica ai redditi maturati dopo il 31 dicembre 2008.
 
-# Disposizione transitoria della modifica del 13 novembre 2019[^54]
+# Disposizione transitoria della modifica del 13 novembre 2019[^53]
 
 La presente modifica si applica ai redditi maturati dopo il 31 dicembre 2019.
 
 [^1]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
 [^2]: RS 672.2
-[^3]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^3]: Nuovo testo giusta il n. II 1 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 704).
 [^4]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
 [^5]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
 [^6]: Introdotto dal n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
@@ -360,12 +347,11 @@ La presente modifica si applica ai redditi maturati dopo il 31 dicembre 2019.
 [^43]: RS 642.11
 [^44]: RS 642.21
 [^45]: RS 642.21
-[^46]: Nuovo testo giusta il n. I del DCF del 25 nov. 1974, in vigore dal 1° gen. 1975 (RU 1974 1958).
-[^47]: RS 642.21
-[^48]: Nuova espr. giusta il n. I cpv. 4 dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
-[^49]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
-[^50]: Abrogato dall’art. 12 dell’O del 7 feb. 1973 concernente la convenzione germano-svizzera di doppia imposizione, con effetto dal 1° marzo 1973 (RU 1973 294).
-[^51]: RU 1981 1996. Abrogata dal n. IV 16 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^52]: RU 2001 1060
-[^53]: RU 2008 5073
-[^54]: RU 2019 3873
+[^46]: Abrogato dal n. II 1 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, con effetto dal 1° gen. 2022 (RU 2021 704).
+[^47]: Nuova espr. giusta il n. I cpv. 4 dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3873).
+[^48]: Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° gen. 2001 (RU 2001 1060).
+[^49]: Abrogato dall’art. 12 dell’O del 7 feb. 1973 concernente la convenzione germano-svizzera di doppia imposizione, con effetto dal 1° marzo 1973 (RU 1973 294).
+[^50]: RU 1981 1996. Abrogata dal n. IV 16 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^51]: RU 2001 1060
+[^52]: RU 2008 5073
+[^53]: RU 2019 3873
