@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG)"
 short: "MSchG"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20211201/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz von Marken und Herkunftsangaben
 
 (Markenschutzgesetz, MSchG)
 
-vom 28. August 1992 (Stand am 1. Dezember 2021)
+vom 28. August 1992 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -888,79 +888,79 @@ Artikel 69 des Strafgesetzbuches[^96] ist anwendbar; der Richter kann anordnen, 
 
 Die Strafverfolgung ist Sache der Kantone.
 
-## 3. Kapitel: Hilfeleistung der Zollverwaltung
+## 3. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^97]
 
-###### Art. 70[^97] Anzeige verdächtiger Sendungen
+###### Art. 70[^98] Anzeige verdächtiger Sendungen
 
-<sup>1</sup> Die Zollverwaltung ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^98]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^99]
 
-<sup>2</sup> In diesem Fall ist die Zollverwaltung ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit der Markeninhaber, der an einer Herkunftsangabe Berechtigte oder ein nach Artikel 56 klageberechtigter Berufs- oder Wirtschaftsverband einen Antrag nach Artikel 71 stellen kann.
+<sup>2</sup> In diesem Fall ist das BAZG[^100] ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit der Markeninhaber, der an einer Herkunftsangabe Berechtigte oder ein nach Artikel 56 klageberechtigter Berufs- oder Wirtschaftsverband einen Antrag nach Artikel 71 stellen kann.
 
 ###### Art. 71 Antrag auf Hilfeleistung
 
-<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann er oder sie der Zollverwaltung schriftlich beantragen, die Freigabe der Waren zu verweigern.[^99]
+<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann er oder sie dem BAZG schriftlich beantragen, die Freigabe der Waren zu verweigern.[^101]
 
-<sup>2</sup> Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben machen, die für den Entscheid der Zollverwaltung erforderlich sind; dazu gehört eine genaue Beschreibung der Waren.
+<sup>2</sup> Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben machen, die für den Entscheid des BAZG erforderlich sind; dazu gehört eine genaue Beschreibung der Waren.
 
-<sup>3</sup> Die Zollverwaltung entscheidet über den Antrag endgültig. Sie kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
+<sup>3</sup> Das BAZG entscheidet über den Antrag endgültig. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
 
-###### Art. 72[^100] Zurückbehalten von Waren
+###### Art. 72[^102] Zurückbehalten von Waren
 
-<sup>1</sup> Hat die Zollverwaltung aufgrund eines Antrags nach Artikel 71 Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so teilt sie dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^101]
+<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 71 Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so teilt es dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^103]
 
-<sup>2</sup> Sie behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
+<sup>2</sup> Es behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
 
 <sup>3</sup> In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
 
-###### Art. 72a[^102] Proben oder Muster
+###### Art. 72a[^104] Proben oder Muster
 
-<sup>1</sup> Während des Zurückbehaltens der Ware ist die Zollverwaltung ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
+<sup>1</sup> Während des Zurückbehaltens der Ware ist das BAZG ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
 
 <sup>2</sup> Die Proben oder Muster werden auf Kosten des Antragstellers entnommen und versandt.
 
 <sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster beim Antragsteller, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-###### Art. 72b[^103] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 72b[^105] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
-<sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 72 Absatz 1 informiert die Zollverwaltung den Anmelder, Besitzer oder Eigentümer der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 72*a* Absatz 1.
+<sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 72 Absatz 1 informiert das BAZG den Anmelder, Besitzer oder Eigentümer der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 72*a* Absatz 1.
 
 <sup>2</sup> Der Anmelder, Besitzer oder Eigentümer kann verlangen, zur Wahrung seiner Fabrikations- oder Geschäftsgeheimnisse bei der Besichtigung anwesend zu sein.
 
-<sup>3</sup> Die Zollverwaltung kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
+<sup>3</sup> Das BAZG kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
 
-###### Art. 72c[^104] Antrag auf Vernichtung der Ware
+###### Art. 72c[^106] Antrag auf Vernichtung der Ware
 
-<sup>1</sup> Zusammen mit dem Antrag nach Artikel 71 Absatz 1 kann der Antragsteller bei der Zollverwaltung schriftlich beantragen, die Ware zu vernichten.
+<sup>1</sup> Zusammen mit dem Antrag nach Artikel 71 Absatz 1 kann der Antragsteller beim BAZG schriftlich beantragen, die Ware zu vernichten.
 
-<sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt die Zollverwaltung dies dem Anmelder, Besitzer oder Eigentümer der Ware im Rahmen der Mitteilung nach Artikel 72 Absatz 1 mit.
+<sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt das BAZG dies dem Anmelder, Besitzer oder Eigentümer der Ware im Rahmen der Mitteilung nach Artikel 72 Absatz 1 mit.
 
 <sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 72 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-###### Art. 72d[^105] Zustimmung
+###### Art. 72d[^107] Zustimmung
 
 <sup>1</sup> Für die Vernichtung der Ware ist die Zustimmung des Anmelders, Besitzers oder Eigentümers erforderlich.
 
 <sup>2</sup> Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 72 Absätze 2 und 3 ausdrücklich ablehnt.
 
-###### Art. 72e[^106] Beweismittel
+###### Art. 72e[^108] Beweismittel
 
-Vor der Vernichtung der Ware entnimmt die Zollverwaltung Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
+Vor der Vernichtung der Ware entnimmt das BAZG Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-###### Art. 72f[^107] Schadenersatz
+###### Art. 72f[^109] Schadenersatz
 
 <sup>1</sup> Erweist sich die Vernichtung der Ware als unbegründet, so haftet ausschliesslich der Antragsteller für den entstandenen Schaden.
 
 <sup>2</sup> Hat der Anmelder, Besitzer oder Eigentümer der Vernichtung schriftlich zugestimmt, so entstehen gegenüber dem Antragsteller auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-###### Art. 72g[^108] Kosten
+###### Art. 72g[^110] Kosten
 
 <sup>1</sup> Die Vernichtung der Ware erfolgt auf Kosten des Antragstellers.
 
 <sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 72*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 72*f* Absatz 1.
 
-###### Art. 72h[^109] Haftungserklärung und Schadenersatz
+###### Art. 72h[^111] Haftungserklärung und Schadenersatz
 
-<sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann die Zollverwaltung das Zurückbehalten davon abhängig machen, dass der Antragsteller ihr eine Haftungserklärung abgibt. An deren Stelle kann die Zollverwaltung vom Antragsteller in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
+<sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann das BAZG das Zurückbehalten davon abhängig machen, dass der Antragsteller ihm eine Haftungserklärung abgibt. An deren Stelle kann das BAZG vom Antragsteller in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
 <sup>2</sup> Der Antragsteller muss den Schaden, der durch das Zurückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
 
@@ -976,13 +976,13 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 74 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 26. September 1890[^110] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
+Das Bundesgesetz vom 26. September 1890[^112] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
 
 ###### Art. 75 Änderung bisherigen Rechts
 
-<sup>1.</sup> und 2. ...[^111]
+<sup>1.</sup> und 2. ...[^113]
 
-<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^112] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
+<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^114] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
 
 ## 3. Kapitel: Übergangsbestimmungen
 
@@ -1008,9 +1008,9 @@ Sind beim Inkrafttreten dieses Gesetzes Eintragungsgesuche für Marken hängig, 
 
 <sup>1</sup> Wer eine Marke vor dem Inkrafttreten dieses Gesetzes auf Waren oder deren Verpackung oder zur Kennzeichnung von Dienstleistungen zuerst gebraucht hat, ist gegenüber dem ersten Hinterleger besser berechtigt, sofern er die Marke innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes hinterlegt und zugleich den Zeitpunkt angibt, in dem die Marke in Gebrauch genommen wurde.
 
-<sup>2</sup> ...[^113]
+<sup>2</sup> ...[^115]
 
-###### Art. 78a[^114] Klagebefugnis von Lizenznehmern
+###### Art. 78a[^116] Klagebefugnis von Lizenznehmern
 
 Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 
@@ -1022,9 +1022,9 @@ Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^115]
+Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^117]
 
-Art. 36: 1. Januar 1994[^116]
+Art. 36: 1. Januar 1994[^118]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1122,23 +1122,25 @@ Art. 36: 1. Januar 1994[^116]
 [^94]: SR 313.0
 [^95]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^96]: SR 311.0
-[^97]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^98]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^99]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^100]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^97]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^98]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^99]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^100]: Ausdruck gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^101]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^102]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^103]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^102]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^104]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^105]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^106]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^107]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^108]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^109]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^110]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1988 1776 Anhang Ziff. I Bst. e]
-[^111]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
-[^112]: [AS 48 1, 2006 2197 Anhang Ziff. 25, 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
-[^113]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^114]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^115]: BRB vom 23. Dez. 1992
-[^116]: V vom 26. April 1993 (AS 1993 1839)
+[^110]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^111]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^112]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1988 1776 Anhang Ziff. I Bst. e]
+[^113]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
+[^114]: [AS 48 1; 2006 2197 Anhang Ziff. 25; 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
+[^115]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^116]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^117]: BRB vom 23. Dez. 1992
+[^118]: V vom 26. April 1993 (AS 1993 1839)
