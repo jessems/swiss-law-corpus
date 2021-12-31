@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Verordnung vom 14. Februar 2007 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK)"
 short: "VVK"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2007-101-20090101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-101-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Versichertenkarte für die <br>obligatorische Krankenpf
 
 (VVK)
 
-vom 14. Februar 2007 (Stand am 1. Januar 2009)
+vom 14. Februar 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -56,7 +56,7 @@ Die Versichertenkarte muss einen Mikroprozessor enthalten, der folgende Anwendun
 Der Versicherer muss auf der Versichertenkarte folgende Daten aufdrucken:
 
 - a. Name und Vorname der versicherten Person;
-- b. Versichertennummer der Alters- und Hinterlassenenversicherung (AHV);
+- b.[^3] AHV-Nummer;
 - c. Geburtsdatum der versicherten Person;
 - d. Geschlecht der versicherten Person;
 - e. Name und Kennnummer des Versicherers (BAG-Nummer);
@@ -84,13 +84,13 @@ Er kann zusätzlich folgende Angaben elektronisch auf der Versichertenkarte absp
 
 <sup>3</sup> Der Versicherer darf den Entscheid der versicherten Person über die Aufnahme oder die Nichtaufnahme von Angaben über Zusatzversicherungen nach Absatz 2 Buchstabe e weder mit Vorteilen noch mit Nachteilen beeinflussen.
 
-###### Art. 5 Versichertennummer der AHV[^3]
+###### Art. 5[^4] AHV-Nummer
 
-<sup>1</sup> Vor der Ausstellung der Versichertenkarte muss der Versicherer die Versichertennummer der AHV bei der zuständigen Stelle verifizieren und nötigenfalls deren Zuweisung veranlassen.
+<sup>1</sup> Vor der Ausstellung der Versichertenkarte muss der Versicherer die AHV-Nummer bei der zuständigen Stelle verifizieren und nötigenfalls deren Zuweisung veranlassen.
 
-<sup>2</sup> Er muss zum Schutz der Versichertennummer die sichernden Massnahmen nach Artikel 50*g* des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung treffen.
+<sup>2</sup> Er muss zum Schutz der AHV-Nummer die technischen und organisatorischen Massnahmen nach Artikel 153*d* des Bundesgesetzes vom 20. Dezember 1946[^5] über die Alters- und Hinterlassenenversicherung treffen.
 
-<sup>3</sup> Die Leistungserbringer melden der Zentralen Ausgleichsstelle der AHV die systematische Verwendung der Versichertennummer gemäss Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^5] über die Alters- und Hinterlassenenversicherung. Sie können eine Stelle bezeichnen, welche diese Aufgabe als Sammelmeldung ausführt.[^6]
+<sup>3</sup> Die Leistungserbringer melden der Zentralen Ausgleichsstelle der AHV die systematische Verwendung der AHV-Nummer gemäss Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^6] über die Alters- und Hinterlassenenversicherung. Sie können eine Stelle bezeichnen, welche eine Sammelmeldung macht.
 
 # 4. Abschnitt: Daten nach Artikel 42a Absatz 4 KVG
 
@@ -229,11 +229,7 @@ Das Eidgenössische Departement des Inneren legt unter Einbezug der interessiert
 
 ###### Art. 18 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 1995[^7] über die Krankenversicherung wird wie folgt geändert:
-
-### Art. 59 Abs. 1 Bst. d und e
-
-...
+…[^7]
 
 ###### Art. 19[^8]
 
@@ -274,11 +270,11 @@ Anhang
 
 [^1]: SR 832.10
 [^2]: SR 832.102
-[^3]: Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
-[^4]: SR 831.10
-[^5]: SR 831.101
-[^6]: Eingefügt durch Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
-[^7]: SR 832.102. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[^3]: Fassung gemäss Anhang Ziff. II 37 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^4]: Fassung gemäss Anhang Ziff. II 37 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^5]: SR 831.10
+[^6]: SR 831.101
+[^7]: Die Änderung kann unter AS 2007 497 konsultiert werden.
 [^8]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6145).
 [^9]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6145).
 [^10]: AS 2007 5259
