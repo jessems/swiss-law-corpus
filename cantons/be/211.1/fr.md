@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210608/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'introduction du Code civil suisse * (LiCCS)
-du 28.05.1911 (état au 01.12.2021)
+du 28.05.1911 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 52 du titre final du Code civil suisse1),
@@ -389,22 +389,26 @@ contractuelle ou par le biais de subventions, des responsables des communes
 ou des Eglises ou des responsables privés à remplir cette tâche cantonale.
 3
 
-Les offices de consultation selon l’alinéa 2 sont considérés comme des prestations de l’aide sociale institutionnelle au sens de la loi du 11 juin 2001 sur
-l’aide sociale (LASoc)1). Les dépenses du canton pour les centres de consultation sont admises à la compensation des charges conformément à la loi sur
-l’aide sociale.
-Art. 21 *
-Registre des régimes matrimoniaux
-1
-L'Office du registre du commerce est compétent pour recevoir les déclarations d'adoption de la législation du nouveau domicile faites en conformité des
-articles 52 ss LDIP. *
-1)
+Les offices de consultation selon l’alinéa 2 sont considérés comme des programmes d’action sociale au sens de la loi du 9 mars 2021 sur les programmes
+d’action sociale (LPASoc)1). Les dépenses du canton pour les centres de
+consultation sont admises à la compensation des charges conformément à la
+loi du 11 juin 2001 sur l’aide sociale (LASoc)2). *
 
+1)
+2)
+
+RSB 860.2
 RSB 860.1
 
 211.1
 
 8
 
+Art. 21 *
+Registre des régimes matrimoniaux
+1
+L'Office du registre du commerce est compétent pour recevoir les déclarations d'adoption de la législation du nouveau domicile faites en conformité des
+articles 52 ss LDIP. *
 2
 
 L'Office du registre du commerce est chargé de garder en dépôt le registre
@@ -413,105 +417,18 @@ des régimes matrimoniaux clos le 31 décembre 1987. *
 
 Le droit de consulter le registre des régimes matrimoniaux demeure garanti.
 
-Art. 21a–25 *
+Art. 21a–26d *
 
-…
+…*
 
-Art. 26 *
-
-3 Placement d'enfants
-3.1 Régime de l'autorisation; autorités concédantes en matière de
-placement chez des parents nourriciers et de placement dans des
-institutions *
-1
-Les autorités cantonales et l’autorité bourgeoisiale de protection de l’enfant et
-de l’adulte délivrent les autorisations d’accueillir des enfants domiciliés en
-Suisse qui ne sont pas placés en vue de leur adoption. Le Conseil-exécutif
-peut déléguer par voie d’ordonnance la compétence en matière d’autorisation à
-des autorités cantonales ou communales appropriées. Dans ce cas, les tâches
-de surveillance énoncées à l’article 26a sont également transférées à ces autorités. *
-2
-
-Le service compétent de la Direction de l’intérieur et de la justice délivre l'autorisation de prendre en pension des enfants de nationalité étrangère ayant vécu jusqu'alors à l'étranger. *
-3
-
-Le service compétent de la Direction de l’intérieur et de la justice délivre l’autorisation d’accueillir un enfant en vue de son adoption. *
-4
-
-Le service compétent de la Direction de l’intérieur et de la justice délivre l'autorisation pour l'exploitation d'une institution conformément à l'article 316 CCS
-et aux dispositions d'exécution. *
-
-9
-
-211.1
-
-Art. 26a *
-
-3.2 Surveillance
-3.2.1 exercée par les autorités de protection de l’enfant et de
-l’adulte *
-1
-Les autorités cantonales de protection de l’enfant et de l’adulte exercent la
-surveillance sur tous les parents de jour et parents nourriciers domiciliés dans
-leur territoire de compétence. Elles peuvent déléguer l’exercice de tâches de
-surveillance déterminées aux services sociaux ou à des personnes privées
-qualifiées. Si des tâches sont déléguées durablement à des personnes privées,
-un contrat de prestations est conclu avec ces dernières, qui fixe la nature, l’ampleur et la qualité des prestations ainsi que leur rétribution et les exigences en
-matière d’assurance-qualité. Le contrat de prestations est soumis à l’approbation du directoire des autorités de protection de l’enfant et de l’adulte. Il doit
-être porté à la connaissance de la Direction de l’intérieur et de la justice. *
-2
-
-L’autorité bourgeoisiale de protection de l’enfant et de l’adulte exerce la surveillance sur tous les parents de jour et parents nourriciers ressortissants d’une
-commune bourgeoise pour laquelle elle est compétente, ainsi que sur les institutions et les structures de coordination pour les parents de jour et pour les familles d’accueil exploitées ou mandatées par une telle commune.
-3
-
-Les autorités de protection de l’enfant et de l’adulte ont le droit de présenter
-au service compétent de la Direction de l’intérieur et de la justice des propositions concernant des enfants de nationalité étrangère placés chez des parents
-nourriciers et des enfants placés en institution. *
-4
-
-Elles prennent les mesures nécessaires en collaboration avec le ou la titulaire
-du droit de garde de l’enfant placé.
-Art. 26b *
-
-3.2.2 exercée par le service compétent de la Direction de l’intérieur et de la justice *
-1
-Le service compétent de la Direction de l’intérieur et de la justice est chargé
-de surveiller le placement d'enfants dans des institutions. *
-2
-
-Il est en outre l'autorité de haute surveillance pour tout le domaine du place ment d'enfants conformément à l'article 316 CCS et aux dispositions d'exécution en la matière.
-Art. 26c * 3.3 Procédure et voies de droit *
-1
-Les décisions des autorités cantonales et de l’autorité bourgeoisiale de protection de l’enfant et de l’adulte relatives au placement d’enfants domiciliés en
-Suisse à des fins autres que l’adoption (art. 26, al. 1) sont susceptibles de recours devant le Tribunal de la protection de l’enfant et de l’adulte.
-
-211.1
-
-10
-
-2
-
-Les décisions relatives au placement d’enfants de nationalité étrangère ayant
-vécu jusqu’alors à l’étranger (art. 26, al. 2 LiCCS) et au placement d’enfants en
-vue de leur adoption (art. 26, al. 3 LiCCS) sont susceptibles de recours devant
-la Direction de l’intérieur et de la justice. Les décisions rendues par cette dernière peuvent à leur tour faire l’objet d’un recours devant le Tribunal de la protection de l’enfant et de l’adulte. *
-3
-
-Les procédures sont régies par les dispositions de la loi sur la procédure et la
-juridiction administratives.
-Art. 26d *
-
-…
-
-Art. 26e * 4 Voies de droit en matière d’adoption *
+Art. 26e * Voies de droit en matière d’adoption *
 1
 Les décisions et décisions sur recours rendues par la Direction de l’intérieur
 et de la justice en matière d’adoption peuvent faire l’objet d’un recours, dans un
 délai de 30 jours, devant le Tribunal de la protection de l’enfant et de l’adulte. *
 2
 
-La procédure est régie par la loi du 1 er février 2012 sur la protection de l’enfant et de l’adulte (LPEA)1). *
+La procédure est régie par la loi du 1 er février 2012 sur la protection de l’enfant et de l’adulte (LPEA)3). *
 3
 
 …*
@@ -539,11 +456,11 @@ Successions en déshérence
 1
 Les successions en deshérence sont dévolues à l'Etat. La moitié de la succession revient à la commune du dernier domicile du défunt. *
 
-1)
+3)
 
 RSB 213.316
 
-11
+9
 
 211.1
 
@@ -604,7 +521,7 @@ Le Conseil-exécutif règle la procédure d'établissement des inventaires succe
 
 211.1
 
-12
+10
 
 Art. 62
 3 Garde des testaments
@@ -661,7 +578,7 @@ Il est permis d'aliéner les immeubles du consentement de tous les héritiers.
 
 Il ne pourra être intenté de procès qu'avec l'autorisation du préfet.
 
-13
+11
 
 211.1
 
@@ -713,7 +630,7 @@ d’héritiers), les frais sont à la charge de la commune.
 
 211.1
 
-14
+12
 
 2
 
@@ -756,7 +673,7 @@ la surveillance des exécuteurs testamentaires et autres représentants successo
 
 RS 210
 
-15
+13
 
 211.1
 
@@ -814,7 +731,7 @@ de l'Etat.
 
 211.1
 
-16
+14
 
 2
 
@@ -860,7 +777,7 @@ Les parties saillantes du bâtiment, telles qu'avant-toits, perrons et balcons, 
 peuvent empiéter que de 1,20 m au plus sur la distance à la limite, à compter
 du mur extérieur.
 
-17
+15
 
 211.1
 
@@ -907,7 +824,7 @@ alinéa, ci-dessus.
 
 211.1
 
-18
+16
 
 Art. 79h *
 
@@ -956,7 +873,7 @@ que pour les noyers;
 3 m pour les arbres fruitiers à haute tige;
 1 m pour les arbres fruitiers nains, les arbres ornementaux et les espaliers, pour autant qu'ils soient constamment taillés en vue de ne pas dépasser une hauteur de 3 m;
 
-19
+17
 
 211.1
 
@@ -1006,7 +923,7 @@ comprise celle du chemin ou fossé qui longe intérieurement la limite.
 
 211.1
 
-20
+18
 
 Art. 81
 3 Ouvrages servant à la vidange des forêts
@@ -1056,7 +973,7 @@ le fait même.
 
 RSB 752.41
 
-21
+19
 
 211.1
 
@@ -1112,7 +1029,7 @@ dans la mesure où le droit fédéral le prescrit pour des transactions immobili
 
 211.1
 
-22
+20
 
 Art. 106
 2.3 Disposition transitoire
@@ -1170,7 +1087,7 @@ réquisition de vente, ainsi que la redevance de l’année courante;
 Abrogée, actuellement L du 7. 2. 1990 sur la Dezennium-Finanz AG (LDFAG); abrogée le 5. 11.
 2003 (ROB 03–108); RSB 951.11
 
-23
+21
 
 211.1
 
@@ -1213,30 +1130,26 @@ Art. 109b * 3.3 En faveur d’autres organismes chargés de tâches publiques
 Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, en faveur
 a
 
-1)
-2)
-3)
-
 de l’Assurance immobilière Berne, sur le bâtiment assuré, afin de garantir
 les créances de primes dues pour ce bâtiment, pour l’année au cours de
 laquelle la déclaration de faillite du ou de la propriétaire ou la réquisition
 de vente est intervenue ainsi que pour les deux années précédentes;
+b* …
+1)
+2)
+3)
+
 RSB 910.1
 RSB 854.1
 RSB 721.1
 
 211.1
-b
-
 c
 
 d
 
-24
+22
 
-de l’organisme responsable du service social, sur les immeubles des propriétaires fonciers ayant bénéficié de l’aide matérielle octroyée en vertu
-de l’article 34, alinéa 1 LASoc, pour assurer le remboursement dû à la
-réalisation de la valeur d’un immeuble ou au moment où une telle réalisation devient possible au sens de l’article 40, alinéa 2 LASoc;
 de l’organisme responsable d’un projet collectif, sur l’immeuble concerné,
 pour garantir les parts aux frais lors d’améliorations foncières et forestières conformément à la loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF)2);
 du syndicat de remaniement, pour garantir ses créances à l’égard des
@@ -1248,19 +1161,18 @@ Art. 109c * 3.4 En faveur d’une personne privée
 Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, sur l’immeuble concerné, pour garantir la créance de compensation des charges conformément à l’article 30, alinéa 3 LC.
 Art. 109d * 3.5 Effet
 1
-A l’exception du droit de gage immobilier prévu par l’article 109b, lettre a, les
-hypothèques légales s’éteignent si elles n’ont pas été inscrites au registre foncier dans un délai de six mois. Le délai commence à courir
-a
-
-dès l’entrée en force de la taxation ou de la décision pour un droit de gage
-immobilier au sens des articles 109, 109a et 109b, lettres b et c,
+A l’exception du droit de gage immobilier prévu par l’article 109b, alinéa 1,
+lettre a, les hypothèques légales s’éteignent si elles n’ont pas été inscrites au
+registre foncier dans un délai de six mois. Le délai commence à courir *
+a * dès l’entrée en force de la taxation ou de la décision pour un droit de gage
+immobilier au sens des articles 109, 109a et 109b, alinéa 1, lettre c,
 b
 dès l’entrée en force du jugement sur la créance de compensation des
 charges pour un droit de gage immobilier au sens de l’article 109c.
 2
-L’hypothèque légale au sens de l’article 109b, lettre a s’éteint si elle n’est pas
-inscrite au registre foncier dans un délai de douze mois à compter de l’entrée
-en force de la décision levant l’opposition.
+L’hypothèque légale au sens de l’article 109b, alinéa 1, lettre a s’éteint si elle
+n’est pas inscrite au registre foncier dans un délai de douze mois à compter de
+l’entrée en force de la décision levant l’opposition. *
 3
 
 Lorsqu’un sursis au paiement ou un échelonnement de celui-ci est accordé, le
@@ -1272,19 +1184,19 @@ peuvent être opposés à des tiers qui se fient de bonne foi au registre foncie
 s’ils ne sont pas inscrits au registre foncier dans les quatre mois à compter de
 l’exigibilité de la créance ou au plus tard dans les deux ans à compter de la
 naissance de la créance.
-2)
-
-RSB 913.1
-
-25
-
-211.1
-
 Art. 109e * 3.6 Rang
 1
 Les hypothèques légales au sens des articles 109 et 109a sont privilégiées
 par rapport à celles prévues par les articles 109b et 109c et à tous les autres
 droits de gage. Elles sont, entre elles, de même rang.
+2)
+
+RSB 913.1
+
+23
+
+211.1
+
 2
 
 Les hypothèques légales au sens de l’article 109b sont privilégiées par rapport à celles prévues par l’article 109c et aux droits de gage privés. Elles sont,
@@ -1328,12 +1240,13 @@ Un décret du Grand Conseil désignera les établissements de crédit foncier
 admis à émettre des lettres de gage et déterminera les conditions qu'ils devront
 remplir pour être autorisés à le faire ainsi que celles de l'émission desdits titres,
 sauf la future législation fédérale sur la matière.
-
-211.1
 Art. 117–120 *
 
-26
 …
+
+211.1
+
+24
 
 Art. 121
 
@@ -1377,12 +1290,12 @@ se récuser non seulement dans les cas prévus à l’article 9, alinéa 1 LPJA 
 aussi lorsque l’affaire sur laquelle il convient de statuer émane de l’étude de
 notaire dans laquelle elle exerce une activité notariale. Il en va de même pour
 la personne qui est employée dans une étude de notaire sans exercer la pro fession de notaire. *
+Art. 122a * …
 
-27
+25
 
 211.1
 
-Art. 122a * …
 Art. 123 *
 Art. 124
 2.4 Autorité de surveillance et protection juridique *
@@ -1431,7 +1344,7 @@ L’épuration est ordonnée par voie de décision. Celle-ci fixe le champ d’a
 
 211.1
 
-28
+26
 
 3
 
@@ -1481,7 +1394,7 @@ Le bureau du registre foncier inscrit d’office au registre foncier les modific
 de la clôture de la procédure d’épuration menée pour l’immeuble en question,
 si les inscriptions au registre foncier ne subissent aucune modification.
 
-29
+27
 
 211.1
 
@@ -1536,7 +1449,7 @@ fermeture des auberges.
 
 211.1
 
-30
+28
 
 2
 
@@ -1582,7 +1495,7 @@ Si le ou la propriétaire ne récupère pas les objets, ceux-ci peuvent être ve
 
 Le préfet ou la préfète organise la réalisation ou l'élimination.
 
-31
+29
 
 211.1
 
@@ -1642,7 +1555,7 @@ RSB 153.01
 
 211.1
 
-32
+30
 
 2a
 
@@ -1693,7 +1606,7 @@ canton.
 
 RSB 212.225.1
 
-33
+31
 
 211.1
 
@@ -1752,7 +1665,7 @@ par des cédules hypothécaires du nouveau droit, avec maintien de la case hypot
 
 211.1
 
-34
+32
 
 Art. 164
 1.5 Emoluments
@@ -1807,7 +1720,7 @@ Le registre foncier fédéral sera introduit sur la base du cadastre des commune
 
 Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
 
-35
+33
 
 211.1
 
@@ -1867,7 +1780,7 @@ bien dont le rang est incertain.
 
 211.1
 
-36
+34
 
 3.3 Dispositions diverses
 Art. 172
@@ -1926,7 +1839,7 @@ Actuellement article 59, 1er alinéa
 Obsolet
 Obsolet
 
-37
+35
 
 211.1
 
@@ -1956,7 +1869,7 @@ second tome du BL, p. 451 ss.
 
 211.1
 
-38
+36
 
 Tableau des modifications par date de décision
 Décision
@@ -2178,7 +2091,7 @@ GS V/441 | BL V/
 1970 d 207 | f 218
 1970 d 207 | f 218
 
-39
+37
 Décision
 07.06.1970
 07.06.1970
@@ -2460,7 +2373,7 @@ Décision
 22.11.1989
 22.11.1989
 
-40
+38
 Entrée en vigueur
 01.01.1991
 01.01.1991
@@ -2648,7 +2561,7 @@ abrogé
 1990 d 38 | f 40
 1990 d 38 | f 40
 
-41
+39
 Décision
 22.11.1989
 22.11.1989
@@ -2930,7 +2843,7 @@ Décision
 21.06.1995
 21.06.1995
 
-42
+40
 Entrée en vigueur
 01.01.1997
 01.01.1997
@@ -3118,7 +3031,7 @@ introduit
 95-109
 95-109
 
-43
+41
 Décision
 
 211.1
@@ -3267,8 +3180,8 @@ Art. 9
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 titre modifié
 modifié
 abrogé
@@ -3299,8 +3212,8 @@ modifié
 modifié
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 titre modifié
 introduit
@@ -3401,7 +3314,7 @@ Décision
 21.09.2007
 21.09.2007
 
-44
+42
 Entrée en vigueur
 01.01.2005
 01.01.2005
@@ -3589,7 +3502,7 @@ modifié
 07-101
 07-101
 
-45
+43
 Décision
 10.04.2008
 10.04.2008
@@ -3871,7 +3784,7 @@ Décision
 16.06.2011
 16.06.2011
 
-46
+44
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -3991,8 +3904,8 @@ abrogé
 abrogé
 modifié
 modifié
-modifié
 titre modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -4059,7 +3972,7 @@ introduit
 11-116
 11-116
 
-47
+45
 Décision
 16.06.2011
 16.06.2011
@@ -4223,8 +4136,8 @@ titre modifié
 modifié
 modifié
 titre modifié
-titre modifié
 modifié
+titre modifié
 abrogé
 titre modifié
 modifié
@@ -4341,7 +4254,7 @@ Décision
 02.09.2020
 02.09.2020
 
-48
+46
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -4529,7 +4442,7 @@ modifié
 20-088
 20-088
 
-49
+47
 Décision
 02.09.2020
 02.09.2020
@@ -4555,10 +4468,20 @@ Décision
 02.09.2020
 02.09.2020
 02.09.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
 08.03.2021
 08.03.2021
 08.03.2021
 08.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
 
 211.1
 Entrée en vigueur
@@ -4586,10 +4509,20 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.12.2021
 01.12.2021
 01.12.2021
 01.12.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -4621,10 +4554,20 @@ Art. 139 al. 3
 Art. 139 al. 4
 Art. 167 al. 1
 Art. 167 al. 3
+Art. 26
+Art. 26a
+Art. 26b
+Art. 26c
+Art. 26e
 Art. 14
 Art. 14 al. 1
 Art. 129 al. 3
 Art. 140a al. 1
+Art. 20b al. 3
+Art. 109b al. 1, b
+Art. 109d al. 1
+Art. 109d al. 1, a
+Art. 109d al. 2
 
 titre modifié
 modifié
@@ -4650,7 +4593,17 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
 titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -4679,14 +4632,24 @@ modifié
 20-088
 20-088
 20-088
+21-066
+21-066
+21-066
+21-066
+21-066
 21-094
 21-094
 21-094
 21-094
+21-121
+21-121
+21-121
+21-121
+21-121
 
 211.1
 
-50
+48
 
 Tableau des modifications par disposition
 Elément
@@ -4907,7 +4870,7 @@ GS V/441 | BL V/
 95-64
 95-109
 
-51
+49
 
 211.1
 
@@ -5147,7 +5110,7 @@ modifié
 
 211.1
 
-52
+50
 
 Elément
 
@@ -5179,6 +5142,7 @@ Art. 20a al. 3
 Titre 2.3
 Titre 2.3
 Art. 20b
+Art. 20b al. 3
 Art. 21
 Art. 21 al. 1
 Art. 21 al. 2
@@ -5196,7 +5160,6 @@ Art. 24
 Art. 25
 Art. 25
 Art. 25
-Art. 26
 
 10.04.2008
 11.06.2009
@@ -5224,6 +5187,7 @@ Art. 26
 22.11.1989
 10.04.2008
 10.04.2008
+09.03.2021
 22.11.1989
 02.09.2020
 02.09.2020
@@ -5241,7 +5205,6 @@ Art. 26
 09.09.1997
 11.06.2009
 01.02.2012
-03.12.1961
 
 Entrée en vigueur
 01.01.2009
@@ -5270,6 +5233,7 @@ Entrée en vigueur
 01.01.1991
 01.01.2009
 01.01.2009
+01.01.2022
 01.01.1991
 01.11.2020
 01.11.2020
@@ -5287,7 +5251,6 @@ Entrée en vigueur
 01.07.1998
 01.01.2011
 01.01.2013
-01.07.1962
 
 Modification
 
@@ -5299,8 +5262,8 @@ modifié
 modifié
 titre modifié
 introduit
-modifié
 titre modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -5322,6 +5285,7 @@ introduit
 modifié
 modifié
 modifié
+modifié
 introduit
 abrogé
 modifié
@@ -5336,7 +5300,6 @@ abrogé
 modifié
 modifié
 abrogé
-modifié
 
 08-109
 09-148 | 10-44
@@ -5364,6 +5327,7 @@ modifié
 1990 d 38 | f 40
 08-109
 08-109
+21-121
 1990 d 38 | f 40
 20-088
 20-088
@@ -5381,9 +5345,8 @@ modifié
 98-12
 09-148 | 10-44
 12-47
-1961 d 293 | f 331
 
-53
+51
 
 211.1
 
@@ -5391,6 +5354,8 @@ Elément
 
 Décision
 
+Art. 26
+Art. 26
 Art. 26
 Art. 26
 Art. 26
@@ -5404,13 +5369,16 @@ Art. 26 al. 4
 Art. 26a
 Art. 26a
 Art. 26a
+Art. 26a
 Art. 26a al. 1
 Art. 26a al. 3
 Art. 26b
 Art. 26b
 Art. 26b
+Art. 26b
 Art. 26b al. 1
 Art. 26b al. 1
+Art. 26c
 Art. 26c
 Art. 26c
 Art. 26c
@@ -5428,18 +5396,15 @@ Art. 26d
 Art. 26e
 Art. 26e
 Art. 26e
+Art. 26e
 Art. 26e al. 1
-Art. 26e al. 1
-Art. 26e al. 2
-Art. 26e al. 3
-Art. 26f
-Art. 26f
-Art. 26f
 
+03.12.1961
 22.11.1989
 22.11.1989
 14.03.1995
 01.02.2012
+03.12.2020
 01.02.2012
 29.10.1997
 02.09.2020
@@ -5449,11 +5414,13 @@ Art. 26f
 22.11.1989
 01.02.2012
 01.02.2012
+03.12.2020
 02.09.2020
 02.09.2020
 22.11.1989
 29.10.1997
 02.09.2020
+03.12.2020
 29.10.1997
 02.09.2020
 22.11.1989
@@ -5464,6 +5431,7 @@ Art. 26f
 11.06.2009
 01.02.2012
 01.02.2012
+03.12.2020
 02.09.2020
 22.11.1989
 14.03.1995
@@ -5473,19 +5441,16 @@ Art. 26f
 14.03.1995
 11.06.2009
 01.02.2012
-01.02.2012
-02.09.2020
-01.02.2012
-01.02.2012
-19.02.2004
-11.06.2009
+03.12.2020
 01.02.2012
 
 Entrée en vigueur
+01.07.1962
 01.01.1991
 01.01.1991
 01.01.1997
 01.01.2013
+01.01.2022
 01.01.2013
 01.01.1998
 01.11.2020
@@ -5495,11 +5460,13 @@ Entrée en vigueur
 01.01.1991
 01.01.2013
 01.01.2013
+01.01.2022
 01.11.2020
 01.11.2020
 01.01.1991
 01.01.1998
 01.11.2020
+01.01.2022
 01.01.1998
 01.11.2020
 01.01.1991
@@ -5510,6 +5477,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2022
 01.11.2020
 01.01.1991
 01.01.1997
@@ -5519,22 +5487,19 @@ Entrée en vigueur
 01.01.1997
 01.01.2011
 01.01.2013
-01.01.2013
-01.11.2020
-01.01.2013
-01.01.2013
-01.01.2005
-01.01.2011
+01.01.2022
 01.01.2013
 
 Modification
 
 Référence ROB
 
-titre modifié
+modifié
 modifié
 titre modifié
 titre modifié
+titre modifié
+abrogé
 modifié
 modifié
 modifié
@@ -5542,23 +5507,26 @@ introduit
 modifié
 modifié
 introduit
-modifié
 titre modifié
+modifié
+abrogé
 modifié
 modifié
 introduit
 titre modifié
 titre modifié
+abrogé
 modifié
 modifié
 introduit
 modifié
-modifié
-titre modifié
 titre modifié
 modifié
+titre modifié
+modifié
 modifié
 titre modifié
+abrogé
 modifié
 introduit
 modifié
@@ -5568,18 +5536,15 @@ abrogé
 introduit
 modifié
 titre modifié
+titre modifié
 modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-abrogé
 
+1961 d 293 | f 331
 1990 d 38 | f 40
 1990 d 38 | f 40
 95-64
 12-47
+21-066
 12-47
 97-96
 20-088
@@ -5589,11 +5554,13 @@ abrogé
 1990 d 38 | f 40
 12-47
 12-47
+21-066
 20-088
 20-088
 1990 d 38 | f 40
 97-96
 20-088
+21-066
 97-96
 20-088
 1990 d 38 | f 40
@@ -5604,6 +5571,7 @@ abrogé
 09-148 | 10-44
 12-47
 12-47
+21-066
 20-088
 1990 d 38 | f 40
 95-64
@@ -5613,22 +5581,23 @@ abrogé
 95-64
 09-148 | 10-44
 12-47
-12-47
-20-088
-12-47
-12-47
-04-70
-09-148 | 10-44
+21-066
 12-47
 
 211.1
 
-54
+52
 
 Elément
 
 Décision
 
+Art. 26e al. 1
+Art. 26e al. 2
+Art. 26e al. 3
+Art. 26f
+Art. 26f
+Art. 26f
 Art. 27
 Art. 27
 Art. 27
@@ -5667,13 +5636,13 @@ Art. 38
 Art. 39
 Art. 39
 Art. 40
-Art. 40a
-Art. 40a
-Art. 40a
-Art. 40b
-Art. 40b
-Art. 40b
 
+02.09.2020
+01.02.2012
+01.02.2012
+19.02.2004
+11.06.2009
+01.02.2012
 07.06.1970
 22.11.1989
 23.06.1993
@@ -5712,14 +5681,14 @@ Art. 40b
 28.03.2006
 01.02.2012
 01.02.2012
-14.03.1995
-19.02.2004
-01.02.2012
-19.02.2004
-29.10.2008
-11.06.2009
 
 Entrée en vigueur
+01.11.2020
+01.01.2013
+01.01.2013
+01.01.2005
+01.01.2011
+01.01.2013
 01.01.1971
 01.01.1991
 01.01.1994
@@ -5758,12 +5727,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2013
 01.01.2013
-01.01.1997
-01.01.2005
-01.01.2013
-01.01.2005
-01.01.2009
-01.01.2011
 
 Modification
 
@@ -5771,49 +5734,55 @@ Référence ROB
 
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
 abrogé
 introduit
 modifié
 abrogé
-introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
 
+20-088
+12-47
+12-47
+04-70
+09-148 | 10-44
+12-47
 1970 d 207 | f 218
 1990 d 38 | f 40
 1993 d 425 | f 445
@@ -5852,14 +5821,8 @@ modifié
 08-134 | 09-90
 12-47
 12-47
-95-64
-04-70
-12-47
-04-70
-08-123
-09-148 | 10-44
 
-55
+53
 
 211.1
 
@@ -5867,6 +5830,12 @@ Elément
 
 Décision
 
+Art. 40a
+Art. 40a
+Art. 40a
+Art. 40b
+Art. 40b
+Art. 40b
 Art. 40b
 Art. 41
 Art. 41
@@ -5905,13 +5874,13 @@ Art. 54
 Art. 55
 Art. 55
 Art. 56
-Art. 57 al. 1
-Art. 58
-Art. 59 al. 3
-Art. 61 al. 1
-Art. 61 al. 1
-Art. 61 al. 2
 
+14.03.1995
+19.02.2004
+01.02.2012
+19.02.2004
+29.10.2008
+11.06.2009
 01.02.2012
 22.11.1989
 14.03.1995
@@ -5950,14 +5919,14 @@ Art. 61 al. 2
 22.11.1989
 11.06.2009
 22.11.1989
-20.05.1973
-16.06.2011
-21.05.2000
-21.05.2000
-22.11.2005
-21.05.2000
 
 Entrée en vigueur
+01.01.1997
+01.01.2005
+01.01.2013
+01.01.2005
+01.01.2009
+01.01.2011
 01.01.2013
 01.01.1991
 01.01.1997
@@ -5996,17 +5965,17 @@ Entrée en vigueur
 01.01.1991
 01.01.2011
 01.01.1991
-01.01.1974
-01.01.2012
-01.01.2001
-01.01.2001
-01.07.2006
-01.01.2001
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
 abrogé
 modifié
 titre modifié
@@ -6045,13 +6014,13 @@ titre modifié
 titre modifié
 abrogé
 abrogé
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
 
+95-64
+04-70
+12-47
+04-70
+08-123
+09-148 | 10-44
 12-47
 1990 d 38 | f 40
 95-64
@@ -6090,21 +6059,21 @@ introduit
 1990 d 38 | f 40
 09-148 | 10-44
 1990 d 38 | f 40
-1973 d 149 | f 170
-11-116
-00-124
-00-124
-06-40
-00-124
 
 211.1
 
-56
+54
 
 Elément
 
 Décision
 
+Art. 57 al. 1
+Art. 58
+Art. 59 al. 3
+Art. 61 al. 1
+Art. 61 al. 1
+Art. 61 al. 2
 Art. 62 al. 2
 Art. 63 al. 1
 Art. 65 al. 2
@@ -6143,13 +6112,13 @@ Art. 83
 Art. 83
 Art. 83
 Art. 83
-Art. 83 al. 1
-Art. 84
-Art. 85
-Art. 86
-Art. 87
-Art. 88
 
+20.05.1973
+16.06.2011
+21.05.2000
+21.05.2000
+22.11.2005
+21.05.2000
 22.11.2005
 28.03.2006
 21.05.2000
@@ -6188,14 +6157,14 @@ Art. 88
 11.06.2009
 16.06.2011
 16.06.2011
-02.09.2020
-16.06.2011
-16.06.2011
-15.01.1996
-26.05.1963
-26.05.1963
 
 Entrée en vigueur
+01.01.1974
+01.01.2012
+01.01.2001
+01.01.2001
+01.07.2006
+01.01.2001
 01.07.2006
 01.01.2010
 01.01.2001
@@ -6234,12 +6203,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2012
 01.01.2012
-01.11.2020
-01.01.2012
-01.01.2012
-01.09.1996
-01.10.1963
-01.10.1963
 
 Modification
 
@@ -6247,6 +6210,12 @@ Référence ROB
 
 modifié
 modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -6281,15 +6250,15 @@ introduit
 introduit
 modifié
 modifié
-modifié
 titre modifié
 modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
 
+1973 d 149 | f 170
+11-116
+00-124
+00-124
+06-40
+00-124
 06-40
 08-134 | 09-90
 00-124
@@ -6328,14 +6297,8 @@ abrogé
 09-148 | 10-5
 11-116
 11-116
-20-088
-11-116
-11-116
-96-60
-1963 d 73 | f 81
-1963 d 73 | f 81
 
-57
+55
 
 211.1
 
@@ -6343,6 +6306,12 @@ Elément
 
 Décision
 
+Art. 83 al. 1
+Art. 84
+Art. 85
+Art. 86
+Art. 87
+Art. 88
 Art. 89
 Art. 90
 Art. 91
@@ -6374,20 +6343,20 @@ Art. 109 al. 1, h
 Art. 109a
 Art. 109a al. 1, d1
 Art. 109b
+Art. 109b al. 1, b
 Art. 109c
 Art. 109d
+Art. 109d al. 1
+Art. 109d al. 1, a
+Art. 109d al. 2
 Art. 109e
-Art. 110
-Art. 110 al. 1
-Art. 111
-Art. 111
-Art. 112
-Art. 113
-Art. 113
-Art. 113 al. 1
-Art. 113 al. 2
-Art. 113 al. 3
 
+02.09.2020
+16.06.2011
+16.06.2011
+15.01.1996
+26.05.1963
+26.05.1963
 26.05.1963
 26.05.1963
 26.05.1963
@@ -6419,21 +6388,21 @@ Art. 113 al. 3
 16.06.2011
 09.06.2016
 16.06.2011
+09.03.2021
 16.06.2011
 16.06.2011
-16.06.2011
-16.06.2011
-21.06.1995
-28.03.2006
-16.06.2011
-14.03.1995
-21.06.1995
-21.06.1995
-16.06.2011
-16.06.2011
+09.03.2021
+09.03.2021
+09.03.2021
 16.06.2011
 
 Entrée en vigueur
+01.11.2020
+01.01.2012
+01.01.2012
+01.09.1996
+01.10.1963
+01.10.1963
 01.10.1963
 01.10.1963
 01.10.1963
@@ -6465,24 +6434,24 @@ Entrée en vigueur
 01.01.2012
 01.04.2017
 01.01.2012
+01.01.2022
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.1996
-01.01.2010
-01.01.2012
-01.01.1997
-01.01.1996
-01.01.1996
-01.01.2012
-01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2012
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -6507,27 +6476,27 @@ modifié
 modifié
 titre modifié
 modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 titre modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
 abrogé
-abrogé
+introduit
+introduit
 modifié
-titre modifié
 modifié
 modifié
-abrogé
+introduit
 
+20-088
+11-116
+11-116
+96-60
+1963 d 73 | f 81
+1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
@@ -6559,28 +6528,32 @@ abrogé
 11-116
 17-008
 11-116
+21-121
 11-116
 11-116
-11-116
-11-116
-95-109
-08-134 | 09-90
-11-116
-95-64
-95-109
-95-109
-11-116
-11-116
+21-121
+21-121
+21-121
 11-116
 
 211.1
 
-58
+56
 
 Elément
 
 Décision
 
+Art. 110
+Art. 110 al. 1
+Art. 111
+Art. 111
+Art. 112
+Art. 113
+Art. 113
+Art. 113 al. 1
+Art. 113 al. 2
+Art. 113 al. 3
 Art. 114 al. 1
 Art. 115
 Art. 117
@@ -6615,17 +6588,17 @@ Art. 123
 Art. 123
 Art. 124
 Art. 124
-Art. 124 al. 1
-Art. 124 al. 1
-Art. 124 al. 1
-Art. 124 al. 1
-Art. 124 al. 1
-Art. 124 al. 2
-Art. 124 al. 2
-Art. 124 al. 2
-Art. 124 al. 2
-Art. 124 al. 3
 
+16.06.2011
+21.06.1995
+28.03.2006
+16.06.2011
+14.03.1995
+21.06.1995
+21.06.1995
+16.06.2011
+16.06.2011
+16.06.2011
 28.03.2006
 04.05.1969
 10.02.1952
@@ -6660,18 +6633,18 @@ Art. 124 al. 3
 28.03.2006
 14.03.1995
 10.04.2008
-14.03.1995
-20.11.2002
-10.04.2008
-11.06.2009
-02.09.2020
-14.03.1995
-10.04.2008
-11.06.2009
-02.09.2020
-07.06.1970
 
 Entrée en vigueur
+01.01.2012
+01.01.1996
+01.01.2010
+01.01.2012
+01.01.1997
+01.01.1996
+01.01.1996
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2010
 01.01.1972
 01.08.1952
@@ -6706,21 +6679,21 @@ Entrée en vigueur
 01.01.2010
 01.01.1997
 01.01.2009
-01.01.1997
-01.08.2003
-01.01.2009
-01.01.2010
-01.11.2020
-01.01.1997
-01.01.2009
-01.01.2010
-01.11.2020
-01.01.1971
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -6755,17 +6728,17 @@ modifié
 abrogé
 titre modifié
 titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
 
+11-116
+95-109
+08-134 | 09-90
+11-116
+95-64
+95-109
+95-109
+11-116
+11-116
+11-116
 08-134 | 09-90
 1969 d 81 | 86
 1952 d 30 | f 33
@@ -6800,18 +6773,8 @@ introduit
 08-134 | 09-90
 95-64
 08-109
-95-64
-03-44
-08-109
-09-148 | 10-5
-20-088
-95-64
-08-109
-09-148 | 10-5
-20-088
-1970 d 207 | f 218
 
-59
+57
 
 211.1
 
@@ -6819,6 +6782,16 @@ Elément
 
 Décision
 
+Art. 124 al. 1
+Art. 124 al. 1
+Art. 124 al. 1
+Art. 124 al. 1
+Art. 124 al. 1
+Art. 124 al. 2
+Art. 124 al. 2
+Art. 124 al. 2
+Art. 124 al. 2
+Art. 124 al. 3
 Art. 124 al. 3
 Art. 124 al. 3
 Art. 125
@@ -6853,17 +6826,17 @@ Art. 132
 Art. 132 al. 2
 Art. 132 al. 3
 Art. 135
-Art. 136
-Art. 136 al. 1
-Art. 136 al. 1
-Art. 137
-Art. 137
-Art. 137
-Art. 137a
-Art. 137b
-Art. 137c
-Art. 137d
 
+14.03.1995
+20.11.2002
+10.04.2008
+11.06.2009
+02.09.2020
+14.03.1995
+10.04.2008
+11.06.2009
+02.09.2020
+07.06.1970
 14.03.1995
 11.06.2009
 14.03.1995
@@ -6898,18 +6871,18 @@ Art. 137d
 28.03.2006
 11.06.2009
 05.12.1986
-22.11.1989
-14.03.1995
-11.06.2009
-07.06.1970
-06.09.1972
-22.11.1989
-05.09.2017
-05.09.2017
-05.09.2017
-05.09.2017
 
 Entrée en vigueur
+01.01.1997
+01.08.2003
+01.01.2009
+01.01.2010
+01.11.2020
+01.01.1997
+01.01.2009
+01.01.2010
+01.11.2020
+01.01.1971
 01.01.1997
 01.01.2010
 01.01.1997
@@ -6944,21 +6917,21 @@ Entrée en vigueur
 01.01.2010
 01.01.2010
 01.07.1987
-01.01.1991
-01.01.1997
-01.01.2011
-01.01.1971
-01.01.1973
-01.01.1991
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
 abrogé
 introduit
 titre modifié
@@ -6978,32 +6951,32 @@ modifié
 abrogé
 modifié
 titre modifié
-modifié
-titre modifié
-abrogé
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
 titre modifié
 modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
 abrogé
 introduit
 introduit
+modifié
+modifié
 introduit
-introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
 
+95-64
+03-44
+08-109
+09-148 | 10-5
+20-088
+95-64
+08-109
+09-148 | 10-5
+20-088
+1970 d 207 | f 218
 95-64
 09-148 | 10-5
 95-64
@@ -7038,25 +7011,25 @@ introduit
 08-134 | 09-90
 09-148 | 10-5
 1987 d 6 | f 8
-1990 d 38 | f 40
-95-64
-09-148 | 10-44
-1970 d 222 | f 234
-1972 d 300 | f 301
-1990 d 38 | f 40
-18-015
-18-015
-18-015
-18-015
 
 211.1
 
-60
+58
 
 Elément
 
 Décision
 
+Art. 136
+Art. 136 al. 1
+Art. 136 al. 1
+Art. 137
+Art. 137
+Art. 137
+Art. 137a
+Art. 137b
+Art. 137c
+Art. 137d
 Art. 137e
 Art. 137f
 Art. 137g
@@ -7091,17 +7064,17 @@ Art. 139 al. 5
 Art. 139 al. 5
 Art. 139 al. 5
 Art. 139 al. 5
-Art. 139 al. 5
-Art. 139 al. 6
-Art. 140
-Art. 140
-Art. 140
-Art. 140a
-Art. 140a al. 1
-Art. 141
-Art. 142
-Art. 143
 
+22.11.1989
+14.03.1995
+11.06.2009
+07.06.1970
+06.09.1972
+22.11.1989
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
 05.09.2017
 05.09.2017
 05.09.2017
@@ -7136,18 +7109,18 @@ Art. 143
 14.03.1995
 10.04.2008
 11.06.2009
-16.06.2011
-11.06.2009
-07.06.1970
-22.11.1989
-11.06.2009
-22.11.1989
-08.03.2021
-22.11.1989
-22.11.1989
-22.11.1989
 
 Entrée en vigueur
+01.01.1991
+01.01.1997
+01.01.2011
+01.01.1971
+01.01.1973
+01.01.1991
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -7182,21 +7155,21 @@ Entrée en vigueur
 01.01.1997
 01.01.2009
 01.01.2010
-01.01.2012
-01.01.2010
-01.01.1971
-01.01.1991
-01.01.2010
-01.01.1991
-01.12.2021
-01.01.1991
-01.01.1991
-01.01.1991
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -7230,18 +7203,18 @@ modifié
 introduit
 abrogé
 introduit
-abrogé
-introduit
-introduit
-modifié
-modifié
-abrogé
-introduit
-modifié
-abrogé
-abrogé
 abrogé
 
+1990 d 38 | f 40
+95-64
+09-148 | 10-44
+1970 d 222 | f 234
+1972 d 300 | f 301
+1990 d 38 | f 40
+18-015
+18-015
+18-015
+18-015
 18-015
 18-015
 18-015
@@ -7276,18 +7249,8 @@ abrogé
 95-64
 08-109
 09-148 | 10-5
-11-116
-09-148 | 10-5
-1970 d 207 | f 218
-1990 d 38 | f 40
-09-148 | 10-5
-1990 d 38 | f 40
-21-094
-1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
 
-61
+59
 
 211.1
 
@@ -7295,6 +7258,16 @@ Elément
 
 Décision
 
+Art. 139 al. 5
+Art. 139 al. 6
+Art. 140
+Art. 140
+Art. 140
+Art. 140a
+Art. 140a al. 1
+Art. 141
+Art. 142
+Art. 143
 Art. 144
 Art. 145
 Art. 146
@@ -7324,6 +7297,16 @@ Art. 171 al. 1
 Art. 176
 Art. 177 al. 2
 
+16.06.2011
+11.06.2009
+07.06.1970
+22.11.1989
+11.06.2009
+22.11.1989
+08.03.2021
+22.11.1989
+22.11.1989
+22.11.1989
 22.11.1989
 22.11.1989
 22.11.1989
@@ -7354,6 +7337,16 @@ Art. 177 al. 2
 21.06.1978
 
 Entrée en vigueur
+01.01.2012
+01.01.2010
+01.01.1971
+01.01.1991
+01.01.2010
+01.01.1991
+01.12.2021
+01.01.1991
+01.01.1991
+01.01.1991
 01.01.1991
 01.01.1991
 01.01.1991
@@ -7387,6 +7380,16 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+modifié
+modifié
+abrogé
+introduit
+modifié
+abrogé
+abrogé
+abrogé
 abrogé
 modifié
 abrogé
@@ -7416,6 +7419,16 @@ modifié
 abrogé
 modifié
 
+11-116
+09-148 | 10-5
+1970 d 207 | f 218
+1990 d 38 | f 40
+09-148 | 10-5
+1990 d 38 | f 40
+21-094
+1990 d 38 | f 40
+1990 d 38 | f 40
+1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
