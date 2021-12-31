@@ -1,27 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2021"
+title: "Normes d’insaisissabilité pour l’année 2022"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201357/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2021 (NI-2021)
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
 
-Texte en vigueur
+Source SILGENEVE PUBLIC
+
 Refonte
 
 Normes d’insaisissabilité pour
-l’année 2021
-(NI-2021)
+l’année 2022
+(NI-2022)
 
 E 3 60.04
 
-du 16 novembre 2020
-(Entrée en vigueur : 1er janvier 2021)
+du 17 novembre 2021
+(Entrée en vigueur : 1er janvier 2022)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon
@@ -32,7 +33,7 @@ points et ne prévoyant une nouvelle adaptation des montants que si cet indice d
 en-dessous de 95 points (BlSchK 2009 p. 192 et ss);
 vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2021 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2022 sont les suivantes :
 
 I.
 
@@ -81,11 +82,11 @@ Le loyer effectif pour le logement ou une chambre sans les charges pour l’écl
 le gaz pour la cuisine. Si le débiteur est propriétaire d'un immeuble qu'il occupe, les charges immobilières
 doivent être ajoutées au montant de base à la place du loyer. Celles-ci sont composées des intérêts
 hypothécaires (sans l'amortissement), des taxes de droit public et des coûts (moyens) d'entretien.
+Source SILGENEVE PUBLIC, 1
+
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
 Un loyer disproportionné par rapport à la situation économique et personnelle du débiteur doit être ramené à
 un niveau normal selon l'usage local après expiration du prochain délai de résiliation du contrat de bail; il faudra
-silgeneve, 1
-
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2021 (NI-2021)
 procéder de manière semblable pour un débiteur propriétaire d'un immeuble qui se trouve confronté à des
 charges d'intérêts hypothécaires disproportionnées (ATF 129 III 526 et ss avec références).
 Dans le cas d'une colocation (y compris enfants majeurs ayant leurs propres revenus professionnels), il convient
@@ -138,12 +139,13 @@ Les dépenses particulières pour la formation des enfants (transports publics, 
 les enfants majeurs sans revenu jusqu'à la fin de la première formation scolaire ou du premier apprentissage,
 jusqu'à la maturité ou diplôme de formation.
 7. Paiements par acomptes ou loyer / leasing pour les objets de stricte nécessité
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
 Selon le contrat de vente, ils doivent être pris en considération aussi longtemps que le débiteur est tenu
 contractuellement de payer des acomptes et justifie des paiements. A une condition : le vendeur doit s’être
 réservé la propriété de l’objet et ladite réserve doit être inscrite au registre des pactes de réserves de propriété.
-silgeneve, 2
-
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2021 (NI-2021)
 La même règle est aussi applicable aux objets de stricte nécessité pour lesquels il existe un contrat de
 location / de leasing (ATF 82 III 26 et ss).
 8. Animaux domestiques
@@ -206,14 +208,13 @@ tienne pour justifiées sur la base du cas particulier qui lui est soumis après
 VII.
 
 Saisie des gains
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2022 (NI-2022)
 
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes
 normes sont aussi applicables par analogie.
-silgeneve, 3
-
-rsGE E 3 60.04: Normes d’insaisissabilité pour l’année 2021 (NI-2021)
-
-Genève, le 16 novembre 2020
+Genève, le 17 novembre 2021
 Chambre de surveillance des
 Offices des poursuites et des faillites
 La présidente : Verena PEDRAZZINI RIZZI
@@ -223,7 +224,7 @@ RSG
 Intitulé
 
 E 3 60.04 Normes d'insaisissabilité pour
-l'année 2021
+l'année 2022
 Modification : néant
 
 Date
@@ -232,8 +233,8 @@ d'adoption
 Entrée en
 vigueur
 
-16.11.2020
+17.11.2021
 
-01.01.2021
+01.01.2022
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
