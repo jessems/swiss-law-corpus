@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/209989/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.11.2021)
+vom 28.03.2007 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -731,9 +731,9 @@ Für Lehrkräfte der Schulen der Sekundarstufe II und der höheren Fachschulen g
 Art. 45a * Abgeltung für Lehrkräfte
 1
 Den Lehrkräften der Volksschule, die wegen besonderer Massnahmen nach
-der Verordnung vom 19. September 2007 über die besonderen Massnahmen
-in der Volksschule (BMV)1) durch Gespräche mit Fachpersonen oder durch Anfahrtszeiten wegen der verschiedenen Einsatzorte ausserordentlich belastet
-sind, wird dieser Aufwand mit je höchstens zwei Lektionen pro Woche abgegolten. *
+der Verordnung vom 19. September 2007 über die einfachen sonderpädagogischen und unterstützenden Massnahmen im Regelschulangebot (VMR) 1)
+durch Gespräche mit Fachpersonen oder durch Anfahrtszeiten wegen der verschiedenen Einsatzorte ausserordentlich belastet sind, wird dieser Aufwand mit
+je höchstens zwei Lektionen pro Woche abgegolten. *
 2
 
 Die Schulinspektorinnen und Schulinspektoren entscheiden über die ausserordentliche Belastung und die Höhe der Abgeltung.
@@ -3362,6 +3362,8 @@ Beschluss
 01.09.2021
 01.09.2021
 01.09.2021
+10.11.2021
+10.11.2021
 
 44
 Inkrafttreten
@@ -3370,6 +3372,8 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.11.2021
+01.01.2022
+01.01.2022
 
 Element
 Art. 95 Abs. 1
@@ -3377,8 +3381,12 @@ Art. 95 Abs. 2
 Art. 95 Abs. 4
 Art. 96 Abs. 1
 Art. 97 Abs. 1
+Art. 45a Abs. 1
+Art. 91 Abs. 3
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3391,6 +3399,8 @@ BAG-Fundstelle
 21-067
 21-067
 21-067
+21-114
+21-114
 
 45
 
@@ -4116,6 +4126,7 @@ Art. 45 Abs. 2
 Art. 45a
 Art. 45a Abs. 1
 Art. 45a Abs. 1
+Art. 45a Abs. 1
 Art. 45a Abs. 3
 Art. 46 Abs. 1
 Art. 47 Abs. 2
@@ -4136,7 +4147,6 @@ Art. 49 Abs. 3, d
 Art. 49 Abs. 4
 Art. 49 Abs. 5
 Art. 49 Abs. 6
-Art. 50 Abs. 1
 Art. 50 Abs. 1
 
 48
@@ -4164,6 +4174,7 @@ Beschluss
 19.09.2007
 10.01.2013
 01.09.2021
+10.11.2021
 01.09.2021
 01.09.2021
 01.09.2021
@@ -4185,7 +4196,6 @@ Beschluss
 26.02.2014
 01.09.2021
 03.03.2010
-10.01.2013
 
 Inkrafttreten
 01.08.2014
@@ -4211,6 +4221,7 @@ Inkrafttreten
 01.01.2008
 01.08.2013
 01.11.2021
+01.01.2022
 01.11.2021
 01.11.2021
 01.11.2021
@@ -4232,7 +4243,6 @@ Inkrafttreten
 01.08.2014
 01.11.2021
 01.08.2010
-01.08.2013
 
 Änderung
 geändert
@@ -4261,6 +4271,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4276,7 +4287,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -4305,6 +4315,7 @@ BAG-Fundstelle
 07-99
 13-9
 21-067
+21-114
 21-067
 21-067
 21-067
@@ -4326,10 +4337,10 @@ BAG-Fundstelle
 14-31
 21-067
 10-27
-13-9
 
 49
 Element
+Art. 50 Abs. 1
 Art. 51 Abs. 3
 Art. 60 Abs. 3
 Art. 61 Abs. 1
@@ -4374,10 +4385,10 @@ Art. 75 Abs. 3
 Art. 75 Abs. 3
 Art. 76 Abs. 1
 Art. 78 Abs. 2
-Art. 78 Abs. 2
 
 430.251.0
 Beschluss
+10.01.2013
 01.09.2021
 10.01.2013
 03.03.2010
@@ -4422,9 +4433,9 @@ Beschluss
 01.09.2021
 01.09.2021
 03.03.2010
-10.01.2013
 
 Inkrafttreten
+01.08.2013
 01.11.2021
 01.08.2013
 01.08.2010
@@ -4469,7 +4480,6 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.08.2010
-01.08.2013
 
 Änderung
 geändert
@@ -4478,31 +4488,31 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -4519,6 +4529,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+13-9
 21-067
 13-9
 10-27
@@ -4563,10 +4574,10 @@ BAG-Fundstelle
 21-067
 21-067
 10-27
-13-9
 
 430.251.0
 Element
+Art. 78 Abs. 2
 Art. 79 Abs. 2
 Art. 80 Abs. 1
 Art. 80 Abs. 2, b
@@ -4593,6 +4604,7 @@ Art. 91 Abs. 1
 Art. 91 Abs. 2
 Art. 91 Abs. 2
 Art. 91 Abs. 3
+Art. 91 Abs. 3
 Art. 92
 Art. 92 Abs. 1
 Art. 92 Abs. 2
@@ -4610,23 +4622,22 @@ Art. 93 Abs. 2, a
 Titel 9.2c
 Art. 94
 Art. 94 Abs. 1
-Art. 94 Abs. 1, a
-Art. 94 Abs. 1, a
 
 50
 Beschluss
-01.09.2021
-01.09.2021
-03.03.2010
-03.03.2010
-10.01.2013
-10.01.2013
-03.03.2010
-03.03.2010
-10.01.2013
-10.01.2013
 10.01.2013
 01.09.2021
+01.09.2021
+03.03.2010
+03.03.2010
+10.01.2013
+10.01.2013
+03.03.2010
+03.03.2010
+10.01.2013
+10.01.2013
+10.01.2013
+01.09.2021
 26.02.2014
 03.03.2010
 26.02.2014
@@ -4641,6 +4652,7 @@ Beschluss
 10.01.2013
 26.02.2014
 01.09.2021
+10.11.2021
 26.02.2014
 26.02.2014
 10.01.2013
@@ -4658,22 +4670,21 @@ Beschluss
 26.02.2014
 26.02.2014
 26.02.2014
-03.03.2010
-10.01.2013
 
 Inkrafttreten
-01.11.2021
-01.11.2021
-01.08.2010
-01.08.2010
-01.08.2013
-01.08.2013
-01.08.2010
-01.08.2010
-01.08.2013
-01.08.2013
 01.08.2013
 01.11.2021
+01.11.2021
+01.08.2010
+01.08.2010
+01.08.2013
+01.08.2013
+01.08.2010
+01.08.2010
+01.08.2013
+01.08.2013
+01.08.2013
+01.11.2021
 01.08.2015
 01.08.2010
 01.08.2015
@@ -4688,6 +4699,7 @@ Inkrafttreten
 01.08.2013
 01.08.2015
 01.11.2021
+01.01.2022
 01.08.2015
 01.08.2015
 01.08.2013
@@ -4705,8 +4717,6 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2010
-01.08.2013
 
 Änderung
 geändert
@@ -4723,51 +4733,52 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
 geändert
 aufgehoben
+Titel geändert
 geändert
 geändert
 eingefügt
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
 geändert
 
 BAG-Fundstelle
-21-067
-21-067
-10-27
-10-27
-13-9
-13-9
-10-27
-10-27
-13-9
-13-9
 13-9
 21-067
+21-067
+10-27
+10-27
+13-9
+13-9
+10-27
+10-27
+13-9
+13-9
+13-9
+21-067
 14-31
 10-27
 14-31
@@ -4782,6 +4793,7 @@ BAG-Fundstelle
 13-9
 14-31
 21-067
+21-114
 14-31
 14-31
 13-9
@@ -4799,11 +4811,11 @@ BAG-Fundstelle
 14-31
 14-31
 14-31
-10-27
-13-9
 
 51
 Element
+Art. 94 Abs. 1, a
+Art. 94 Abs. 1, a
 Art. 94 Abs. 1, a
 Art. 94 Abs. 1, a
 Art. 94 Abs. 1, b
@@ -4847,11 +4859,11 @@ Anhang 3A
 Anhang 3A
 Anhang 3A
 Anhang 3A
-Anhang 3B
-Anhang 4
 
 430.251.0
 Beschluss
+03.03.2010
+10.01.2013
 26.02.2014
 01.09.2021
 10.01.2013
@@ -4895,10 +4907,10 @@ Beschluss
 26.02.2014
 26.10.2016
 15.02.2017
-26.02.2014
-18.09.2007
 
 Inkrafttreten
+01.08.2010
+01.08.2013
 01.08.2015
 01.11.2021
 01.08.2013
@@ -4942,8 +4954,6 @@ Inkrafttreten
 01.08.2014
 01.08.2017
 01.08.2017
-01.08.2014
-01.01.2008
 
 Änderung
 geändert
@@ -4961,6 +4971,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4979,8 +4991,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4993,6 +5003,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-27
+13-9
 14-31
 21-067
 13-9
@@ -5036,11 +5048,11 @@ BAG-Fundstelle
 14-31
 16-071
 17-010
-14-31
-07-99
 
 430.251.0
 Element
+Anhang 3B
+Anhang 4
 Anhang 4
 Anhang 4
 Anhang 4
@@ -5049,6 +5061,8 @@ Anhang 4
 
 52
 Beschluss
+26.02.2014
+18.09.2007
 28.05.2008
 03.03.2010
 26.02.2014
@@ -5056,6 +5070,8 @@ Beschluss
 19.09.2018
 
 Inkrafttreten
+01.08.2014
+01.01.2008
 01.08.2008
 01.08.2010
 01.08.2015
@@ -5068,8 +5084,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+14-31
+07-99
 08-63
 10-27
 14-31
