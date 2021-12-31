@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.8"
 title: "Loi sur les subventions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59399/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11242"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les subventions (LSub)1)
 
 Etat au
-er
-1 janvier 2011
+1er janvier 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 7 décembre 1998,
@@ -29,8 +28,8 @@ CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier 1La présente loi a pour but de définir les principes
-applicables pour l'octroi et la fixation des subventions cantonales.
+Article premier 1La présente loi a pour but de définir les principes applicables
+pour l'octroi et la fixation des subventions cantonales.
 2
 
 Elle doit assurer que celles-ci:
@@ -49,7 +48,7 @@ cantonal.
 
 Définitions
 
-Art. 3
+Art. 32)
 
 1
 
@@ -60,37 +59,59 @@ pour atténuer ou compenser les charges financières résultant de l'exécution
 de tâches prescrites par le droit cantonal ou de tâches de droit public
 déléguées par l'Etat;
 b) les aides financières, qui sont des prestations pécuniaires ou d'autres
-avantages économiques accordés à des tiers pour assurer ou promouvoir
-la réalisation de tâches d'intérêt général librement choisies.
+avantages économiques accordés à des tiers pour assurer ou promouvoir la
+réalisation de tâches d'intérêt général librement choisies.
 2
 
 Ces dernières comprennent en outre les aides financières individuelles
 accordées aux personnes en difficulté.
 3
 
-Le Conseil d'Etat dresse l'inventaire des subventions prévues par le droit
-cantonal et les répartit dans les catégories précitées, conformément aux
-définitions légales.
+Abrogé.
+
+Inventaire
+1. principe
 
 1)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-o
-FO 1999 N 12
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+FO 1999 No 12
+2) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 7
+décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
 1
 
 601.8
-Régime juridique
+Art. 3a3)
+versées.
 
 1
 
-Art. 4 La réalisation des conditions légales crée en principe un droit à
-l'obtention des indemnités. Demeurent réservées les dispositions des articles
-18 (ordre de priorité) et 19 (révocation ou réduction des subventions) de la
-présente loi.
+Le Conseil d'Etat dresse annuellement un inventaire des subventions
+
+2
+
+L'inventaire ne porte que sur les subventions significatives. Le Conseil d'Etat
+définit par voie de règlement ce qu'il faut entendre par subventions
+significatives ; pour ce faire, il se réfère notamment au montant de la subvention,
+à son caractère répétitif et au domaine duquel la subvention relève. Il consulte
+la commission des finances, qui émet un préavis sur la définition proposée.
+3
+
+Le Conseil d'Etat définit dans quelle mesure l'inventaire comprend les
+subventions en nature.
+2. publication
+
+Art. 3b4) Le Conseil d'Etat procède à la publication de l'inventaire, dans le
+respect de la législation en matière de protection des données et de
+transparence.
+
+Régime juridique
+
+Art. 4 1La réalisation des conditions légales crée en principe un droit à
+l'obtention des indemnités. Demeurent réservées les dispositions des articles 18
+(ordre de priorité) et 19 (révocation ou réduction des subventions) de la présente
+loi.
 2
 
 Il n'existe en revanche pas de droit à l'obtention des aides financières, sauf
@@ -112,8 +133,8 @@ Opportunité
 Art. 6 Une subvention est opportune, au sens de la présente loi, lorsqu'elle:
 a) répond à un intérêt public suffisant;
 b) s'inscrit dans la politique financière du canton;
-c) correspond à une juste répartition des tâches et des charges entre le
-canton et les communes ou d'autres institutions.
+c) correspond à une juste répartition des tâches et des charges entre le canton
+et les communes ou d'autres institutions.
 
 Subsidiarité
 
@@ -125,15 +146,22 @@ Efficacité et
 économie
 a) en général
 
-Art. 8 La nature et l'importance des subventions seront déterminées en
+Art. 8 1La nature et l'importance des subventions seront déterminées en
 fonction de ce qui est indispensable à la réalisation du but fixé.
-
-1
-
 2
 
 Les subventions renouvelables seront en principe prévues pour une durée
 limitée ou soumises à des contrôles périodiques.
+
+3)
+4)
+
+2
+
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+
+601.8
 b) capacité
 économique du
 bénéficiaire
@@ -152,21 +180,16 @@ Art. 10 Toute subvention pourra faire l'objet de charges ou de conditions.
 Forme des
 subventions
 
-Art. 11 1Les subventions seront prévues sous la forme de prestations
-pécuniaires à fonds perdus, de prêts sans intérêts ou à taux d'intérêt réduit, de
-cautionnement, de prestations en nature ou de services accordés à titre
-gracieux ou à d'autres conditions favorables.
+Art. 115) 1Les subventions seront prévues sous la forme de prestations
+pécuniaires, de prêts sans intérêts ou à taux d'intérêt réduit, de cautionnement,
+de prestations en nature ou de services accordés à titre gracieux ou à d'autres
+conditions favorables.
 2
 
 Afin de favoriser l'efficacité, on cherchera à éviter les subventions
-proportionnelles à la dépense, ainsi que la prise en charge de déficit, pour
-donner la préférence aux subventions forfaitaires liées à un projet ou à un
-programme, ainsi qu'aux subventions globales assorties d'un accord de
-prestations.
-
-2
-
-601.8
+proportionnelles à la dépense pour donner la préférence aux subventions
+forfaitaires liées à un projet ou à un programme, ainsi qu'aux subventions
+globales assorties d'un accord de prestations.
 3
 
 Autant que possible, les subventions seront prévues à titre d'aides de
@@ -174,9 +197,8 @@ démarrage, de réaménagement ou de relais.
 Contrôle de la
 législation
 
-Art. 12 1Le Conseil d'Etat contrôle périodiquement que la législation
-applicable en matière de subventions répond aux critères fixés par la présente
-loi.
+Art. 12 1Le Conseil d'Etat contrôle périodiquement que la législation applicable
+en matière de subventions répond aux critères fixés par la présente loi.
 2
 
 Il propose les adaptations nécessaires.
@@ -184,8 +206,10 @@ Il propose les adaptations nécessaires.
 CHAPITRE 3
 Principes régissant l'octroi des subventions
 Section 1: Dispositions générales
-Conditions d'octroi Art. 13
+Conditions d'octroi
 a) en général
+
+Art. 13
 
 1
 
@@ -202,8 +226,8 @@ acquisitions déjà faites.
 
 L'autorité compétente peut toutefois autoriser la mise en chantier ou la
 préparation d'une acquisition s'il n'est pas possible d'attendre le résultat de
-l'examen du dossier sans de graves inconvénients. Cette autorisation ne
-donne aucun droit à la subvention requise.
+l'examen du dossier sans de graves inconvénients. Cette autorisation ne donne
+aucun droit à la subvention requise.
 b) conditions
 propres aux
 aides
@@ -216,12 +240,15 @@ b) que le requérant fournisse lui-même des prestations conformes à ses
 possibilités.
 
 c) collaboration
-Art. 15
 intercommunale
+5)
 
-1
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
-Les subventions accordées aux communes pour l'accomplissement
+3
+
+601.8
+Art. 15 1Les subventions accordées aux communes pour l'accomplissement
 de certaines tâches communales ou régionales peuvent être subordonnées à
 une collaboration intercommunale, si celle-ci permet une efficacité accrue ou
 des économies et qu'elle est dans l'intérêt public.
@@ -231,8 +258,8 @@ Dans la mesure où la législation spéciale le permet, le taux de
 subventionnement peut être fixé de manière à favoriser la collaboration.
 Droit déterminant
 
-Art. 16 Le droit déterminant pour l'octroi ou le refus d'une subvention est
-celui en vigueur au moment de la décision.
+Art. 16 Le droit déterminant pour l'octroi ou le refus d'une subvention est celui
+en vigueur au moment de la décision.
 
 Forme de la
 demande
@@ -244,19 +271,16 @@ nécessaires.
 Ordre de priorité
 
 Art. 18 1Si les demandes de subventions présentées ou prévisibles excèdent
-les ressources disponibles, le Conseil d'Etat établit un ordre de priorité qui
-régit le traitement des demandes, ainsi que l'octroi et le versement des
-3
-
-601.8
-subventions. En matière d'indemnités, les intéressés seront, autant que
-possible, entendus préalablement.
+les ressources disponibles, le Conseil d'Etat établit un ordre de priorité qui régit
+le traitement des demandes, ainsi que l'octroi et le versement des subventions.
+En matière d'indemnités, les intéressés seront, autant que possible, entendus
+préalablement.
 2
 
 Les demandes d'indemnités qui ne peuvent provisoirement pas être prises en
 considération en raison de l'ordre de priorité sont acceptées sur le principe, si
-les conditions d'octroi sont réunies; l'autorité compétente fixe en outre le
-moment où l'indemnité sera versée.
+les conditions d'octroi sont réunies; l'autorité compétente fixe en outre le moment
+où l'indemnité sera versée.
 3
 
 Les demandes d'aides financières qui, en raison de l'ordre de priorité, ne
@@ -271,69 +295,62 @@ son octroi se sont notablement modifiées, ou que des faits nouveaux sont
 apparus.
 2
 
-Le bénéficiaire de la subvention peut alors prétendre à une indemnité
-équitable pour les frais qu'il a engagés de bonne foi.
+Le bénéficiaire de la subvention peut alors prétendre à une indemnité équitable
+pour les frais qu'il a engagés de bonne foi.
 
 Section 2: Formes juridiques
 Principes
 
-Art. 20
-
-1
-
-Les subventions sont en principe allouées par voie de décision.
-
+Art. 206) 1En règle générale, les subventions sont allouées par le biais de
+contrats de droit public.
 2
 
-Si la loi le prévoit, elles peuvent faire l'objet d'un contrat de droit public.
+Dans des cas spécifiques, définis par voie réglementaire, elles peuvent faire
+l'objet de décisions.
+Contrats de droit
+public
 
-Décision
-
-1
-
-Art. 21 L'autorité compétente indique dans sa décision la base juridique,
-ainsi que la nature et le montant de la subvention. Si le montant ne peut être
-définitivement fixé, ou si la subvention n'est pas forfaitaire ou globale, l'autorité
-détermine les frais susceptibles d'être pris en compte, le pourcentage de la
-participation et le montant maximum.
+Art. 217) 1Le contrat de droit public doit décrire de manière détaillée les
+prestations de chaque partie. Il doit revêtir la forme écrite.
 2
 
-En l'absence de prescriptions particulières, l'autorité fixe en outre:
-
-a) le terme prévu pour le versement de la subvention et, le cas échéant, la
-durée de l'aide;
-b) la durée de l'affectation des biens pour lesquels la subvention est versée.
+Il doit indiquer la base légale permettant l'octroi de la subvention, la nature et le
+montant de la subvention.
 3
 
-Lorsque l'autorité prend une décision avant que le bénéficiaire n'ait accompli
-sa tâche, elle fixe au surplus:
-a) les modalités de la tâche à accomplir;
-b) le délai imparti pour l'accomplir;
-c) les charges et conditions requises pour assurer le meilleur usage possible
-de la subvention et l'accomplissement de la tâche dans les délais et au
-moindre coût.
-Contrats
+Il règle au surplus notamment les points suivants:
 
-Art. 22 1Les contrats de droit public prévoyant l'octroi de subventions sont
-passés en la forme écrite.
-2
+6)
+7)
 
-Les dispositions de l'article 21 sont applicables par analogie.
+4
+
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+
+601.8
+a) le terme prévu pour le versement de la subvention et, le cas échéant, la durée
+de l'aide;
+b) la durée du contrat et les éventuelles possibilités de résiliation;
+c) les conséquences de l'absence de budget ou d'un budget insuffisant octroyé
+par le Grand Conseil;
+d) les exigences en matière d'information et de contrôle;
+e) des conditions en matière de gestion financière.
+Décisions
+
+Art. 228) Les dispositions de l'article 21 sont applicables par analogie aux
+décisions d'octroi de subventions.
 
 Section 3: Calcul et versement des subventions
 Subventions à
 l'investissement
 
-4
-
 Art. 23 1En règle générale, les subventions à l'investissement sont allouées
 sous la forme d'un montant fixe.
-
-601.8
 2
 
-Lorsque la subvention est fixée en pourcentage, le montant maximum des
-coûts à prendre en considération doit en principe être défini à l'avance.
+Lorsque la subvention est fixée en pourcentage, le montant maximum des coûts
+à prendre en considération doit en principe être défini à l'avance.
 3
 
 Les travaux, fournitures et services subventionnés doivent être attribués selon
@@ -341,21 +358,23 @@ les règles qui régissent les marchés publics.
 Subventions à
 l'exploitation
 
-Art. 24 1Pour l'octroi des subventions à l'exploitation, en particulier lorsque
-l'intervention financière du canton est destinée à couvrir des déficits, le calcul
-des résultats financiers déterminants est soumis, sauf dispositions contraires
-de la législation spéciale, aux principes suivants:
+Art. 249) 1Les subventions forfaitaires ou globales au sens de l'article 11 sont
+calculées en tenant compte des principes suivants:
 a) les dépenses ne sont prises en compte que dans la mesure où elles sont
 effectivement supportées et pour autant qu'elles soient absolument
 nécessaires à un accomplissement approprié de la tâche considérée;
-b) les prestations fournies au personnel ne sont prises en compte que dans la
-mesure où elles ne dépassent pas globalement les conditions fixées par le
-droit cantonal pour des fonctions semblables dans l'administration, ou ont
-été reconnues par le Conseil d'Etat;
-c) les amortissements ne sont pris en compte qu'en tant qu'ils n'excèdent pas
-les taux légaux ou usuels pratiqués par l'Etat;
-d) les amortissements sur les investissements qui ont été partiellement
-financés par des subventions ne sont pris en compte que pour le surplus.
+b) les prestations fournies au personnel ne peuvent être prises en compte que
+dans la mesure où elles ne dépassent pas globalement les conditions fixées
+par le droit cantonal pour des fonctions semblables dans l'administration ou
+les conditions découlant d'autres références reconnues par le Conseil d'Etat;
+c) les amortissements peuvent être pris en compte pour autant qu'ils n'excèdent
+pas les taux légaux ou usuels pratiqués par l'Etat et qu’ils soient absolument
+nécessaires à un accomplissement approprié de la tâche considérée;
+d) les amortissements sur les investissements qui ont été partiellement financés
+par des subventions ne peuvent être pris en compte que pour le surplus;
+e) les revenus sont pris en compte dans la mesure où ils sont effectivement
+perçus et pour autant que les dépenses nécessaires à leur obtention soient
+subventionnées.
 2
 
 Selon les circonstances, le Conseil d'Etat peut fixer des règles de gestion,
@@ -363,15 +382,35 @@ prescrire l'application d'un plan comptable ou soumettre à son approbation le
 tarif des prestations offertes.
 3
 
-En lieu et place de la couverture du déficit, le Conseil d'Etat peut prévoir une
-enveloppe budgétaire globale assortie de certaines conditions.
+Abrogé.
+
+Couverture de
+déficit
+
+8)
+9)
+
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+
+5
+
+601.8
+Art. 24a10) 1Sous réserve de l'alinéa 2 et des dispositions légales et
+concordataires contraires, les subventions ne prennent pas la forme d'une
+couverture de déficit.
+2
+
+Un déficit peut être garanti pour une durée limitée lorsque la ou le bénéficiaire
+est conduit à prendre un risque particulier, par exemple en cas
+d’expérimentation d’une nouvelle prestation, d’innovation ou de projet-pilote.
 Versements
 provisionnels et
 partiels
 
 Art. 25 1Dans le cadre des crédits budgétaires, il est possible d'effectuer des
-versements provisionnels et partiels allant, selon le degré d'accomplissement
-de la tâche, jusqu'aux 80% de la subvention.
+versements provisionnels et partiels allant, selon le degré d'accomplissement de
+la tâche, jusqu'aux 80% de la subvention.
 2
 
 Si la Confédération effectue des versements provisionnels et partiels, les
@@ -379,13 +418,9 @@ subventions cantonales peuvent être versées dans les mêmes conditions.
 Frais
 supplémentaires
 
-Art. 26 Un dépassement du montant de la subvention fixé par la décision ou
-le contrat de droit public ne peut être accepté par l'autorité compétente que si
-les frais supplémentaires sont dus:
-a) à des modifications autorisées du projet;
-b) à un renchérissement effectif;
-c) ou à d'autres causes objectivement non maîtrisables, pour autant que
-l'autorité compétente ait été immédiatement informée.
+Art. 2611) La prise en charge d'un éventuel dépassement du montant de la
+subvention fixée par le contrat de droit public ou par la décision doit faire l'objet
+d'un avenant au contrat ou d'une décision complémentaire.
 
 Section 4: Surveillance
 En général
@@ -397,29 +432,26 @@ charges auxquelles leur octroi est subordonné.
 
 Elle procède à cet effet ou fait procéder à tous les contrôles et vérifications
 nécessaires.
-5
-
-601.8
 Collaboration et
 renseignements
 
-Art. 28 1Le bénéficiaire est tenu de collaborer avec l'autorité compétente, ou
-les organes de contrôle qu'elle désigne, aussi bien avant qu'après l'octroi de la
-subvention, en mettant ses dossiers à disposition et en fournissant sur
-demande tous renseignements utiles.
+Art. 2812) 1La ou le bénéficiaire fournit annuellement un rapport d'activités. Au
+surplus, il ou elle est tenu-e de collaborer avec l'autorité compétente, ou les
+organes de contrôle qu'elle désigne, aussi bien avant qu'après l'octroi de la
+subvention, en mettant ses dossiers à disposition et en fournissant sur demande
+tous renseignements utiles.
 2
 
-Il doit en outre leur garantir l'accès à ses établissements, installations et
-autres locaux affectés à la tâche considérée.
+Il doit en outre leur garantir l'accès à ses établissements, installations et autres
+locaux affectés à la tâche considérée.
 Gestion des
 institutions et
 révision
+1. généralités
 
-1
-
-Art. 29 Les institutions publiques et privées dont les prestations ou les
-déficits d'exploitation sont subventionnés par le canton doivent être gérées
-selon les principes de l'utilisation économe et efficace des fonds.
+Art. 2913) 1Les institutions publiques et privées dont les prestations ou les
+déficits d'exploitation sont subventionnés par le canton doivent être gérées selon
+les principes de l'utilisation économe et efficace des fonds.
 2
 
 Elles sont tenues de faire réviser leurs comptes par un organe compétent.
@@ -427,8 +459,39 @@ Selon l'importance de la subvention, le département concerné peut édicter des
 normes de révision.
 3
 
-Le Conseil d'Etat peut en outre charger l'organe de révision de son choix de
-procéder à des contrôles ponctuels auprès des institutions subventionnées.
+Abrogé.
+
+2. audit
+
+Art. 29a14) 1Toute subvention excédant un certain montant doit faire l'objet d'un
+audit périodique spécifique de l'utilisation de la subvention.
+
+10)
+
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+12) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+13) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+14) Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+11)
+
+6
+
+601.8
+2
+
+Le Conseil d'Etat arrête par voie de règlement:
+
+a) le montant à partir duquel des audits sont réalisés;
+b) la fréquence à laquelle des audits doivent être réalisés;
+c) par qui les audits doivent être réalisés;
+d) le périmètre des audits;
+e) la prise en charge des coûts des audits.
+Il peut prévoir des exceptions à l’obligation d’audit pour les bénéficiaires de
+subventions qui font l’objet d’un audit similaire en application d’une autre
+législation.
+3
+
 Restitution des
 aides financières
 en cas d'utilisation
@@ -445,9 +508,8 @@ n'est exigée qu'après un avertissement formel.
 
 Le montant à restituer peut être réduit en cas de rigueur excessive.
 
-1
 Restitution des
-Art. 31 Lorsqu'un bien mobilier ou immobilier affecté à une tâche
+Art. 31 1Lorsqu'un bien mobilier ou immobilier affecté à une tâche
 subventions en
 subventionnée est aliéné ou désaffecté, le bénéficiaire en informe sans tarder
 cas d'aliénation ou
@@ -460,69 +522,70 @@ l'affectation prévue et, d'autre part, la durée de l'affectation prévue. Il p
 toutefois être réduit en cas de rigueur excessive.
 3
 
-Dans les cas d'aliénation, l'autorité peut renoncer à la restitution, en tout ou
-en partie, lorsque l'acquéreur remplit les conditions donnant droit à la
-subvention et assume toutes les obligations du bénéficiaire.
-Révocation de la
-décision
+Dans les cas d'aliénation, l'autorité peut renoncer à la restitution, en tout ou en
+partie, lorsque l'acquéreur remplit les conditions donnant droit à la subvention et
+assume toutes les obligations du bénéficiaire.
+Subvention
+octroyée à tort
+1. résiliation du
+contrat
 
-1
-
-Art. 32 L'autorité compétente révoque sa décision s'il apparaît que la
-subvention a été indûment promise ou versée en violation des dispositions
-légales applicables ou sur la base d'un état de fait inexact ou incomplet.
+Art. 3215) 1S'il apparaît que la subvention a été indûment promise ou versée en
+violation des dispositions légales applicables ou sur la base d'un état de faits
+inexact ou incomplet, l'autorité résilie le contrat de droit public et exige la
+restitution des prestations indûment versées.
 2
 
-Elle renonce à la révocation:
-
-a) si le bénéficiaire a pris, au vu de la décision, des mesures qui ne sauraient
-être annulées sans entraîner des pertes financières difficilement
-supportables;
+Elle renonce à résilier le contrat, respectivement à exiger la restitution des
+prestations:
+a) si la ou le bénéficiaire a pris, au vu de l'octroi de la subvention, des mesures
+qui ne sauraient être annulées sans entraîner des pertes financières
+difficilement supportables;
 b) s'il apparaît qu'il lui était difficile de déceler la violation du droit;
-c) si la présentation inexacte ou incomplète des faits ne lui est pas imputable.
+c) si la présentation inexacte ou incomplète des faits ne lui est pas imputable;
+d) si la résiliation du contrat devait avoir des conséquences graves sur la
+réalisation de tâches prescrites par le droit cantonal ou de tâches de droit
+public déléguées par l'Etat.
 3
 
-Lorsqu'elle révoque sa décision, l'autorité exige la restitution des prestations
-déjà versées.
+Abrogé.
 
-6
+2. révocation de la
+décision
+15)
+
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+
+7
 
 601.8
-Résiliation des
-contrats
-
-Art. 33 Les contrats de droit public sont résiliés aux mêmes conditions et
-avec les mêmes conséquences.
-
+Art. 3316) Les décisions sont révoquées aux mêmes conditions et avec les
+mêmes conséquences.
 Intérêt moratoire
 
 Art. 34 Lorsque le bénéficiaire est en faute, ou si d'autres circonstances le
-justifient, les montants à restituer portent intérêt au taux fixé par le Conseil
-d'Etat.
+justifient, les montants à restituer portent intérêt au taux fixé par le Conseil d'Etat.
 
 Section 5: Prescription et voies de droit
 Prescription
 
-1
-
-Art. 35 Les créances afférentes aux subventions cantonales se prescrivent
+Art. 35 1Les créances afférentes aux subventions cantonales se prescrivent
 par cinq ans.
 2
 
-Le droit à la restitution des subventions se prescrit par un an à compter du
-jour où l'autorité compétente en a eu connaissance, mais au plus tard dix ans
-après sa naissance.
+Le droit à la restitution des subventions se prescrit par un an à compter du jour
+où l'autorité compétente en a eu connaissance, mais au plus tard dix ans après
+sa naissance.
 3
 
 Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit un
 délai de prescription plus long, ce dernier est applicable.
 Voies de droit
 
-Art. 362) Les décisions des autorités compétentes sont susceptibles de
+Art. 3617) Les décisions des autorités compétentes sont susceptibles de
 recours conformément à la loi sur la procédure et la juridiction administratives
-3)
-(LPJA), du 27 juin 1979 , et la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale (LCE), du 22 mars 19834).
+(LPJA), du 27 juin 197918), et la loi sur l'organisation du Conseil d'Etat et de
+l'administration cantonale (LCE), du 22 mars 198319).
 
 CHAPITRE 4
 Dispositions transitoires et finales
@@ -530,10 +593,8 @@ Rapports avec les
 dispositions
 spéciales
 
-1
-
-Art. 37 Dès son entrée en vigueur, la présente loi s'applique à l'ensemble
-des subventions versées en vertu du droit cantonal.
+Art. 37 1Dès son entrée en vigueur, la présente loi s'applique à l'ensemble des
+subventions versées en vertu du droit cantonal.
 2
 
 Les dispositions spéciales régissant l'octroi des subventions demeurent
@@ -542,9 +603,7 @@ dispositions de la présente loi.
 Dispositions
 transitoires
 
-1
-
-Art. 38 Les demandes en cours lors de l'entrée en vigueur de la présente loi
+Art. 38 1Les demandes en cours lors de l'entrée en vigueur de la présente loi
 sont soumises au nouveau droit.
 2
 
@@ -552,35 +611,48 @@ Les décisions prises et les contrats conclus avant l'entrée en vigueur de la
 présente loi restent soumis à l'ancien droit jusqu'à l'échéance de leur durée de
 validité. Ils peuvent toutefois être adaptés au nouveau droit si celui-ci est plus
 favorable pour le bénéficiaire.
+Disposition
+transitoire à la
+modification du 7
+décembre 2021
+
+Art. 38a20) 1Les décisions et contrats de prestations prévoyant la couverture de
+déficit restent valables jusqu'à leur échéance. Leur éventuel renouvellement doit
+être conçu de manière à ce qu'aucune subvention garantissant un déficit de
+manière non conforme à la présente loi ne soit versée dès la sixième année
+après l'entrée en vigueur de la présente loi.
+2
+
+Les dispositions légales cantonales prévoyant la couverture de déficit doivent
+être adaptées à la présente loi. Dans un délai de 2 ans, le Conseil d’Etat dresse
+16)
+
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+18) RSN 152.130
+19) RSN 152.100
+20) Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+17)
+
+8
+
+601.8
+un inventaire des dispositions prévoyant une couverture de déficit. Dans un délai
+maximum de 5 ans, il soumet au Grand Conseil des propositions visant à leur
+maintien ou à leur abrogation.
 Référendum
 
 Art. 39 La présente loi est soumise au référendum facultatif.
 
 Promulgation
 
-Art. 40 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
-
-1
-
+Art. 40 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
+de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
 
-2)
-3)
-4)
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-RSN 152.130
-RSN 152.100
-
-7
-
-601.8
 Loi promulguée par le Conseil d'Etat le 31 mars 1999. L'entrée en vigueur est
 fixée avec effet au 1er avril 1999.
 
-8
+9
