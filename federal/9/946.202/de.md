@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG)"
 short: "GKG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Kontrolle zivil und militärisch<br>verwendbarer Güte
 
 (Güterkontrollgesetz, GKG)
 
-vom 13. Dezember 1996 (Stand am 1. Januar 2021)
+vom 13. Dezember 1996 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -120,7 +120,7 @@ Der Bundesrat kann für einzelne Bestimmungsländer Erleichterungen oder Ausnahm
 
 <sup>1</sup> Die Kontrollorgane sind befugt, die Geschäftsräume der auskunftspflichtigen Personen während der üblichen Arbeitszeit ohne Voranmeldung zu betreten und zu besichtigen sowie die einschlägigen Unterlagen einzusehen. Sie beschlagnahmen belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben weitergehende Bestimmungen des Verfahrens- und Prozessrechtes vorbehalten.
 
-<sup>2</sup> Die Kontrollorgane können die Polizei der Kantone und Gemeinden sowie die Untersuchungsorgane der Eidgenössischen Zollverwaltung beiziehen.[^16] Bestehen Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie den Nachrichtendienst des Bundes und die zuständigen Polizeiorgane des Bundes beiziehen.[^17]
+<sup>2</sup> Die Kontrollorgane können die Polizei der Kantone und Gemeinden sowie die Untersuchungsorgane des Bundesamtes für Zoll und Grenzsicherheit beiziehen. Bestehen Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie den Nachrichtendienst des Bundes und die zuständigen Polizeiorgane des Bundes beiziehen.[^16]
 
 <sup>3</sup> Die Kontrollorgane können im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten bearbeiten. Von den besonders schützenswerten Personendaten dürfen nur solche über administrative oder strafrechtliche Verfolgungen und Sanktionen bearbeitet werden. Weitere besonders schützenswerte Personendaten dürfen bearbeitet werden, wenn dies zur Behandlung des Einzelfalles unentbehrlich ist.
 
@@ -140,7 +140,7 @@ Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet sic
 
 Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses Gesetzes in seinen Berichten zur Aussenwirtschaftspolitik.
 
-# 5. Abschnitt: Strafbestimmungen[^18]
+# 5. Abschnitt: Strafbestimmungen[^17]
 
 ###### Art. 14 Verbrechen und Vergehen
 
@@ -151,7 +151,7 @@ Mit Gefängnis oder mit Busse bis zu 1 Million Franken wird bestraft, wer vorsä
 - a. ohne entsprechende Bewilligung Waren herstellt, lagert, weitergibt, verwendet, ein-, aus-, durchführt oder vermittelt oder an eine Bewilligung geknüpfte Bedingungen und Auflagen nicht einhält;
 - b. ohne entsprechende Bewilligung Technologie oder Software an Empfänger im Ausland weitergibt oder vermittelt oder an eine Bewilligung geknüpfte Bedingungen und Auflagen nicht einhält;
 - c. in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
-- d.[^19] Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung anmeldet;
+- d.[^18] Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung anmeldet;
 - e. Güter an einen anderen als den in der Bewilligung genannten Enderwerber oder Bestimmungsort liefert, überträgt oder vermittelt beziehungsweise liefern, übertragen oder vermitteln lässt;
 - f. Güter jemandem zukommen lässt, von dem er weiss oder annehmen muss, dass er sie direkt oder indirekt an einen Endverbraucher weiterleitet, an den sie nicht geliefert werden dürfen.
 
@@ -174,7 +174,7 @@ Mit Haft oder mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>4</sup> Die Strafverfolgung verjährt in fünf Jahren. Die Verjährung kann durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
 
-###### Art. 15a[^20] Ordnungswidrigkeiten
+###### Art. 15a[^19] Ordnungswidrigkeiten
 
 <sup>1</sup>
 
@@ -187,17 +187,17 @@ Mit Busse bis zu 5000 Franken wird bestraft, wer fahrlässig oder vorsätzlich v
 
 ###### Art. 16 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^21].
+Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^20].
 
-###### Art. 17[^22] Einziehung von Material
+###### Art. 17[^21] Einziehung von Material
 
-Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung des betreffenden Materials, wenn und soweit keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Material sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^23] über die Teilung eingezogener Vermögenswerte dem Bund.
+Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung des betreffenden Materials, wenn und soweit keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Material sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^22] über die Teilung eingezogener Vermögenswerte dem Bund.
 
 ###### Art. 18 Gerichtsbarkeit und Anzeigepflicht
 
-<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15 unterstehen der Bundesstrafgerichtsbarkeit.[^24]
+<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15 unterstehen der Bundesstrafgerichtsbarkeit.[^23]
 
-<sup>1bis</sup> Widerhandlungen nach Artikel 15*a* werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974[^25] verfolgt und beurteilt.[^26]
+<sup>1bis</sup> Widerhandlungen nach Artikel 15*a* werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974[^24] verfolgt und beurteilt.[^25]
 
 <sup>2</sup> Die Bewilligungs- und Kontrollbehörden, die Polizeiorgane der Kantone und der Gemeinden sowie die Zollorgane sind verpflichtet, Widerhandlungen gegen dieses Gesetz, die sie bei ihrer dienstlichen Tätigkeit wahrnehmen oder von denen sie dabei Kenntnis erhalten, der Bundesanwaltschaft anzuzeigen.
 
@@ -235,7 +235,7 @@ Hält der ausländische Staat Gegenrecht, so können die Behörden des Bundes na
 
 <sup>5</sup> Die Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben vorbehalten.
 
-###### Art. 21[^27] Informationsdienst
+###### Art. 21[^26] Informationsdienst
 
 Ein Informationsdienst beschafft, bearbeitet und gibt Daten weiter, soweit es der Vollzug dieses Gesetzes, die Deliktverhütung und die Strafverfolgung erfordern.
 
@@ -245,7 +245,7 @@ Ein Informationsdienst beschafft, bearbeitet und gibt Daten weiter, soweit es de
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsvorschriften.
 
-<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung kann die Listen nachführen, die der Bundesrat in Ausführung von Artikel 2 Absätze 1–2<sup>bis</sup> und von Artikel 8 Absatz 2 Buchstabe b festlegt.[^28]
+<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung kann die Listen nachführen, die der Bundesrat in Ausführung von Artikel 2 Absätze 1–2<sup>bis</sup> und von Artikel 8 Absatz 2 Buchstabe b festlegt.[^27]
 
 ###### Art. 23 Referendum und Inkrafttreten
 
@@ -253,7 +253,7 @@ Ein Informationsdienst beschafft, bearbeitet und gibt Daten weiter, soweit es de
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1997[^29]
+Datum des Inkrafttretens: 1. Oktober 1997[^28]
 
 [^1]: Fassung gemäss Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit 1. Juli 2016 (AS 2016 2191; BBl 2014 357).
 [^2]: Dieser Zuständigkeitsumschreibung entspricht Art. 54 Abs. 1 der BV vom 18. April 1999 (SR 101).
@@ -270,17 +270,16 @@ Datum des Inkrafttretens: 1. Oktober 1997[^29]
 [^13]: Fassung gemäss Art. 17 Ziff. 2 des Embargogesetzes vom 22. März 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3673; BBl 2001 1433).
 [^14]: Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369). Fassung gemäss Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit 1. Juli 2016 (AS 2016 2191; BBl 2014 357).
 [^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6349; BBl 2018 4529).
-[^16]: Fassung gemäss Ziff. I 8 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-[^17]: Fassung des zweiten Satzes gemäss Ziff. I 9 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6921).
-[^18]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^19]: Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^20]: Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^21]: SR 313.0
-[^22]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^23]: SR 312.4
-[^24]: Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^25]: SR 313.0
-[^26]: Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^27]: Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^28]: Fassung gemäss Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit 1. Juli 2016 (AS 2016 2191; BBl 2014 357).
-[^29]: BRB vom 25. Juni 1997
+[^16]: Fassung gemäss Ziff. I 38 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^17]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^18]: Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^19]: Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^20]: SR 313.0
+[^21]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^22]: SR 312.4
+[^23]: Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^24]: SR 313.0
+[^25]: Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^26]: Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^27]: Fassung gemäss Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit 1. Juli 2016 (AS 2016 2191; BBl 2014 357).
+[^28]: BRB vom 25. Juni 1997
