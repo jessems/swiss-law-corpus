@@ -4,8 +4,8 @@ sr: "832.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/836"
 title: "Verordnung des EDI vom 25. November 2015 über die Prämienregionen"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-836-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/836/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-836-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Prämienregionen
 
-vom 25. November 2015 (Stand am 1. Januar 2021)
+vom 25. November 2015 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -147,8 +147,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 
 | Gemeinden | Prämienregion |
 |---|---|
-| Alterswil | 2 |
-| Arconciel | 1 |
 | Attalens | 2 |
 | Auboranges | 2 |
 | Autigny | 1 |
@@ -158,6 +156,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Belmont-Broye | 2 |
 | Billens-Hennens | 2 |
 | Bösingen | 2 |
+| Bois-d'Amont | 1 |
 | Bossonnens | 2 |
 | Botterens | 2 |
 | Broc | 2 |
@@ -168,7 +167,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Châtel-sur-Montsalvens | 2 |
 | Châtillon (FR) | 2 |
 | Châtonnaye | 2 |
-| Cheiry | 2 |
 | Chénens | 1 |
 | Cheyres-Châbles | 2 |
 | Corbières | 2 |
@@ -183,7 +181,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Düdingen | 2 |
 | Écharlens | 2 |
 | Écublens (FR) | 2 |
-| Épendes (FR) | 1 |
 | Estavayer | 2 |
 | Ferpicloz | 1 |
 | Fétigny | 2 |
@@ -255,11 +252,9 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Sâles | 2 |
 | Schmitten (FR) | 2 |
 | Semsales | 2 |
-| Senèdes | 1 |
 | Sévaz | 2 |
 | Siviriez | 2 |
 | Sorens | 2 |
-| St. Antoni | 2 |
 | St. Silvester | 2 |
 | St. Ursen | 2 |
 | Surpierre | 2 |
@@ -436,7 +431,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Agiez | 2 |
 | Aigle | 2 |
 | Allaman | 1 |
-| Apples | 1 |
 | Arnex-sur-Nyon | 1 |
 | Arnex-sur-Orbe | 2 |
 | Arzier-Le Muids | 1 |
@@ -457,7 +451,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Bex | 2 |
 | Bière | 1 |
 | Bioley-Magnoux | 2 |
-| Bioley-Orjulaz | 2 |
 | Blonay | 1 |
 | Bofflens | 2 |
 | Bogis-Bossey | 1 |
@@ -478,7 +471,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Bursins | 1 |
 | Burtigny | 1 |
 | Bussigny | 1 |
-| Bussy-Chardonney | 1 |
 | Bussy-sur-Moudon | 2 |
 | Chamblon | 2 |
 | Champagne | 2 |
@@ -514,8 +506,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Corseaux | 1 |
 | Corsier-sur-Vevey | 1 |
 | Cossonay | 2 |
-| Cottens (VD) | 2 |
-| Crans-près-Céligny | 1 |
+| Crans (VD) | 1 |
 | Crassier | 1 |
 | Crissier | 1 |
 | Cronay | 2 |
@@ -571,6 +562,7 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Grandson | 2 |
 | Grens | 1 |
 | Gryon | 2 |
+| Hautemorges | 2 |
 | Henniez | 2 |
 | Hermenches | 2 |
 | Jongny | 1 |
@@ -619,7 +611,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Montagny-près-Yverdon | 2 |
 | Montanaire | 2 |
 | Montcherand | 2 |
-| Montherod | 1 |
 | Montilliez | 2 |
 | Mont-la-Ville | 2 |
 | Montpreveyres | 2 |
@@ -646,7 +637,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Orzens | 2 |
 | Oulens-sous-Echallens | 2 |
 | Pailly | 2 |
-| Pampigny | 2 |
 | Paudex | 1 |
 | Payerne | 2 |
 | Penthalaz | 2 |
@@ -667,7 +657,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Rances | 2 |
 | Renens (VD) | 1 |
 | Rennaz | 2 |
-| Reverolle | 1 |
 | Rivaz | 1 |
 | Roche (VD) | 2 |
 | Rolle | 1 |
@@ -695,7 +684,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Senarclens | 2 |
 | Sergey | 2 |
 | Servion | 2 |
-| Sévery | 2 |
 | Signy-Avenex | 1 |
 | Suchy | 2 |
 | Sullens | 2 |
@@ -922,7 +910,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Burgistein | 2 |
 | Busswil bei Melchnau | 3 |
 | Champoz | 2 |
-| Clavaleyres | 2 |
 | Corcelles (BE) | 2 |
 | Corgémont | 2 |
 | Cormoret | 2 |
@@ -1055,7 +1042,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Mont-Tramelan | 2 |
 | Moosseedorf | 2 |
 | Mörigen | 2 |
-| Mötschwil | 2 |
 | Moutier | 2 |
 | Mühleberg | 2 |
 | Münchenbuchsee | 2 |
@@ -1079,7 +1065,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Oberhünigen | 2 |
 | Oberlangenegg | 2 |
 | Oberried am Brienzersee | 3 |
-| Obersteckholz | 3 |
 | Oberthal | 2 |
 | Oberwil bei Büren | 2 |
 | Oberwil im Simmental | 3 |
@@ -1119,7 +1104,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Rüegsau | 3 |
 | Rumendingen | 2 |
 | Rumisberg | 3 |
-| Rümligen | 2 |
 | Rüschegg | 2 |
 | Rüti bei Büren | 2 |
 | Rüti bei Lyssach | 2 |
@@ -1236,7 +1220,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Calanca | 1 |
 | Cama | 1 |
 | Castaneda | 1 |
-| Casti-Wergenstein | 3 |
 | Cazis | 3 |
 | Celerina/Schlarigna | 2 |
 | Chur | 1 |
@@ -1246,7 +1229,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Disentis/Mustér | 3 |
 | Domat/Ems | 2 |
 | Domleschg | 3 |
-| Donat | 3 |
 | Falera | 3 |
 | Felsberg | 2 |
 | Ferrera | 3 |
@@ -1261,13 +1243,12 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Ilanz/Glion | 3 |
 | Jenaz | 2 |
 | Jenins | 2 |
-| Klosters-Serneus | 2 |
+| Klosters | 2 |
 | Küblis | 2 |
-| La Punt-Chamues-ch | 2 |
+| La Punt Chamues-ch | 2 |
 | Laax | 3 |
 | Landquart | 2 |
 | Lantsch/Lenz | 3 |
-| Lohn (GR) | 3 |
 | Lostallo | 1 |
 | Lumnezia | 3 |
 | Luzein | 2 |
@@ -1275,9 +1256,9 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Maienfeld | 2 |
 | Malans | 2 |
 | Masein | 3 |
-| Mathon | 3 |
 | Medel (Lucmagn) | 3 |
 | Mesocco | 1 |
+| Muntogna da Schons | 3 |
 | Obersaxen Mundaun | 3 |
 | Pontresina | 2 |
 | Poschiavo | 2 |
@@ -1336,7 +1317,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Alberswil | 3 |
 | Altbüron | 3 |
 | Altishofen | 3 |
-| Altwis | 3 |
 | Ballwil | 3 |
 | Beromünster | 3 |
 | Buchrain | 2 |
@@ -1356,7 +1336,6 @@ Aargau, Appenzell Innerrhoden, Appenzell Ausserrhoden, Basel-Stadt, Genf, Glarus
 | Ettiswil | 3 |
 | Fischbach | 3 |
 | Flühli | 3 |
-| Gettnau | 3 |
 | Geuensee | 3 |
 | Gisikon | 3 |
 | Greppen | 3 |
