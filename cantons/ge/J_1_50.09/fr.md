@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 1 50.09"
 title: "Contrat-type de travail de l’agriculture"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201576/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31520"
 format: "pdf"
 ---
 
 rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Contrat-type de travail de
 l’agriculture
@@ -32,13 +33,21 @@ Chapitre I
 
 Dispositions générales
 
-Art. 1
+Art. 1(4)
 Champ d'application
-1 Sont considérés comme travailleurs agricoles au sens du présent contrat-type, les travailleuses et travailleurs
-(ci-après : travailleurs) qui travaillent exclusivement ou principalement dans une exploitation agricole sur
-territoire genevois et qui ne sont pas déjà soumis à une convention collective de travail ou à un autre contrattype de travail.
-2 Le contrat-type s’applique également aux travailleurs de l’agriculture employés par des entreprises domiciliées
-hors du canton de Genève, mais travaillant sur territoire genevois.
+1 Le présent contrat-type est applicable au personnel employé exclusivement ou principalement :
+a) dans une exploitation agricole établie dans le canton de Genève, ou
+b) dans une entreprise de floriculture établie dans le canton de Genève, ou
+c) dans une exploitation agricole ou une entreprise de floriculture établie hors du canton, mais travaillant sur
+le territoire genevois.
+2 Il ne s'applique pas au personnel soumis à une convention collective de travail ou à un autre contrat-type de
+travail.
+Art. 1A(4) Définitions
+Au sens du présent contrat-type de travail, on entend par :
+a) exploitation agricole : toute forme d'exploitation vouée à la production de plantes, d'animaux et de produits
+d'animaux destinés à la consommation;
+b) entreprise de floriculture : toute forme d'exploitation vouée à la production de plantes en pot et de fleurs
+coupées, à l’entretien et aux prestations de service aux productions florales destinées à l'ornement.
 Art. 2
 Dérogations
 1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en
@@ -65,37 +74,40 @@ même si le travailleur ne peut pas fournir sa prestation de travail.
 Chapitre III
 
 Obligations du travailleur
+Source SILGENEVE PUBLIC, 1
 
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 Art. 5
 Durée du travail
-1 La durée hebdomadaire du travail est, en moyenne annuelle, de 45 heures, mais au maximum de 50 heures
-par semaine.(1)
+1 La durée hebdomadaire du travail est, en moyenne annuelle, de 45 heures, mais au maximum :
+a) de 50 heures par semaine pour les exploitations agricoles;
+b) de 48 heures par semaine pour les entreprises de floriculture.(4)
 2 La durée hebdomadaire maximum du travail des travailleurs âgés de moins de 18 ans est de 42 heures. (1)
 3 Pendant les mois de décembre, janvier et février, la durée hebdomadaire du travail ne doit pas dépasser 9
 heures par jour.
 4 La durée minimum du repos nocturne est de 12 heures.
 5 Une pause de 30 minutes au moins est accordée à la fin de la matinée.
 6 Les demi-journées sont entrecoupées chacune d’une pause de 15 minutes au moins.
-silgeneve, 1
-
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 7 Les pauses ne sont pas comprises dans la durée hebdomadaire du travail.
+Art. 6(4)
 
-Art. 6
 Heures supplémentaires (art. 321c CO); travail nocturne et dominical
+Heures supplémentaires
 1 Les heures supplémentaires sont celles qui dépassent la durée maximum hebdomadaire ou la durée
 maximum moyenne annuelle.
 2 En cas de nécessité, notamment pour la rentrée des récoltes et les soins au bétail, le travailleur peut être tenu
 d’accomplir des heures supplémentaires.
 3 Les heures supplémentaires sont payées avec une majoration de 25% ou, avec le consentement du travailleur,
 compensées par un congé payé d’une durée non majorée.
-4 Les heures effectuées le dimanche, un jour férié ou la nuit de 22 h à 5 h ouvrent droit à une majoration de
+Travail nocturne et dominical
+4 Le dimanche et les jours fériés, seul l'accomplissement de travaux strictement nécessaires peut être exigé.
+5 Les heures effectuées le dimanche, un jour férié ou la nuit de 22 h à 5 h ouvrent droit à une majoration de
 salaire de 50%. En sus, le travailleur bénéficie, pour chaque dimanche ou jour férié travaillé, d’un jour de congé
 payé, dans le mois qui précède ou qui suit.
-5 L’employeur tient un décompte mensuel précis des heures supplémentaires. Le travailleur participe à
+6 L’employeur tient un décompte mensuel précis des heures supplémentaires. Le travailleur participe à
 l’établissement de ce décompte en indiquant à l’employeur, à la fin de chaque mois, le nombre d’heures
 supplémentaires, nocturnes ou dominicales.
-6 Les mineurs ne peuvent pas être appelés à effectuer des heures supplémentaires.
+7 Les mineurs ne peuvent pas être appelés à effectuer des heures supplémentaires.
 Art. 7
 Dommages (art. 321e CO)
 1 Le travailleur est tenu d’annoncer immédiatement à l’employeur tout dommage causé à l’occasion de son
@@ -109,20 +121,47 @@ Obligations de l’employeur
 
 Art. 8
 Salaires (art. 322 et 322c CO)
-1 Les salaires minimaux sont les suivants :
-a) Personnel qualifié porteur d'un CFC ou d'un
-titre
-équivalent
-3 830 fr.
-b) Personnel au bénéfice d'une attestation
-fédérale de formation professionnelle
-3 500 fr.
-c) Personnel sans qualification particulière
-3 315 fr.(3)
-d) Personnel engagé à l'heure, quelle que soit
-la catégorie
-17,50 fr./heure
+1 Les salaires minimaux bruts sont les suivants :
+Catégories salariales
+
+fr. x 12
+
+fr. x 13
+
+fr./h.
+
+Porteur d’un CFC ou d’un
+titre équivalent
+
+3 872,70
+
+3 574,80
+
+19,86
+
+Porteur d’un AFP ou d’un
+titre équivalent
+
+3 539,25
+
+3 267,00
+
+18,15
+
+Personnel sans qualification
+
+3 334,50
+
+3 078,00
+
+17,10
+
+Personnel engagé à l’heure
+
+17,69(4)
+
 2 La pause du matin est incluse dans le salaire mensuel; la pause de midi et la pause de l’après-midi ne sont
+
 pas payées. La pause du matin est payée à part au personnel engagé à l’heure.
 3 Le travailleur ne peut prétendre à sa collocation dans l’une des deux premières catégories (a et b) qu’à partir
 du jour où il a remis à l’employeur toutes les attestations nécessaires.
@@ -131,6 +170,9 @@ ou nourri par l’employeur, le travailleur reçoit en espèces la différence e
 logement ou de la nourriture selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type.
 5 En outre, l’employeur verse à ses travailleurs une augmentation s’élevant au minimum à :
 60 francs par mois après 1 année dans l’entreprise;
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 100 francs par mois après 2 années dans l’entreprise;
 150 francs par mois après 3 années dans l’entreprise;
 180 francs par mois après 4 années dans l’entreprise;
@@ -145,13 +187,8 @@ le montant de la prime peut être déduit du salaire brut.(2)
 heures supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la source) est remis
 chaque mois au travailleur.(2)
 Art. 9
-
 Logement
-silgeneve, 2
-
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 1 Le travailleur logé par l’employeur jouit d’une chambre particulière pouvant être fermée à clé, bien éclairée
-
 par la lumière naturelle (et par l’artificielle), bien chauffée et disposant des meubles nécessaires (lit, table,
 chaise, armoire à vêtements fermant à clé).
 2 Il dispose d’installations de toilettes et de bains convenables.
@@ -196,8 +233,12 @@ Repos hebdomadaire (art. 329 CO)
 1 Le travailleur est en congé hebdomadaire le samedi après-midi dès 12 h et le dimanche.
 2 S’il ne peut être régulièrement accordé le dimanche, le jour de congé doit coïncider avec un dimanche au
 moins 2 fois par mois. Une fois par mois, un samedi entier est accolé au dimanche.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 3 Le repos hebdomadaire des bergers est d’un jour et demi par semaine, dont au moins 1 dimanche par mois.
 4 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
+
 vigueur.
 Art. 16
 Jours fériés et chômé
@@ -212,12 +253,7 @@ g) Jeûne genevois(b);
 h) Noël;
 i) 31 Décembre.
 2 Les jours fériés n’entraînent aucune réduction du salaire des travailleurs payés au mois.
-silgeneve, 3
-
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
-3 Les travailleurs payés
-
-à l'heure reçoivent, les jours fériés, une indemnité correspondant au salaire qu’ils
+3 Les travailleurs payés à l'heure reçoivent, les jours fériés, une indemnité correspondant au salaire qu’ils
 auraient reçu un jour ouvrable. Cette indemnité correspond au moins à la moyenne du salaire quotidien des
 3 derniers mois.
 4 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
@@ -240,6 +276,10 @@ supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
 vigueur.
 4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
+5 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
+(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
+(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
+maternité et d'adoption, du 21 avril 2005.(4)
 Art. 18
 Vacances (art. 329a CO)
 1 La durée des vacances annuelles payées obligatoires est de :
@@ -259,8 +299,13 @@ Pendant le temps d’essai (art. 335b CO)
 Les deux premiers mois de service sont considérés comme temps d’essai, durant lequel chaque partie peut
 résilier le contrat moyennant un délai de congé de 5 jours civils nets.
 Art. 20
+
 Après le temps d’essai (art. 335c CO)
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 1 Après le temps d’essai, le contrat peut être dénoncé de part et d’autre moyennant un délai de congé d’un mois
+
 pour la fin d’un mois durant la première année de service; de deux mois pour la fin d’un mois de la deuxième à
 la neuvième année de service; de trois mois pour la fin d’un mois ultérieurement.
 2 Le congé doit être donné par écrit. Il est néanmoins valable si l’auteur prouve que le destinataire en a
@@ -285,20 +330,19 @@ contrat-type.
 Chapitre VII
 
 Dispositions finales
-silgeneve, 4
 
-rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 Art. 23
 Clause abrogatoire
-Le contrat-type de travail réglant les conditions de travail entre les employeurs agricoles du canton de Genève
+1 Le contrat-type de travail réglant les conditions de travail entre les employeurs agricoles du canton de Genève
 et les travailleurs agricoles, du 7 mars 2000, est abrogé.
+2 Le contrat-type de travail de la floriculture, du 13 décembre 2011, est abrogé. (4)
 Art. 24
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante : http://www.ge.ch/legislation
+l'adresse suivante : https://silgeneve.ch/legis
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
 Au 1er janvier 2013, les montants sont les suivants :
 Par jour
@@ -329,12 +373,6 @@ relations collectives de travail
 b. ad 16/1g : le Jeûne genevois est fixé au
 jeudi qui suit le premier dimanche du
 mois de septembre (loi additionnelle à la
-loi du 28.12.1821 sur les jours de fête
-légale et les jours fériés du 10.05.1844)
-Modifications :
-1. n.t. : 5/1, 5/2, 18/1d
-2. n. : (d. : 8/9 >> 8/10) 8/9
-3. n.t. : 8/1c
 
 Date
 d'adoption
@@ -346,12 +384,25 @@ vigueur
 
 01.01.2012
 
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
+loi du 28.12.1821 sur les jours de fête
+légale et les jours fériés du 10.05.1844)
+Modifications :
+1. n.t. : 5/1, 5/2, 18/1d
+2. n. : (d. : 8/9 >> 8/10) 8/9
+3. n.t. : 8/1c
+4. n. : 1A, 17/5, 23/2; n.t. : 1, 5/1, 6, 8/1
+
 18.12.2012
 13.05.2016
 15.12.2020
+17.12.2021
 
 01.01.2013
 01.06.2016
 01.01.2021
+01.01.2022
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 6
