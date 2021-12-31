@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2020-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2851/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/3107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.07.2020)
+Vom 19.01.1993 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -114,7 +114,10 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat kann kantonale Nutzungspläne erlassen, soweit kantonale oder regionale Interessen es erfordern, namentlich zum Schutz von Landschaften, Gewässern, Baudenkmälern und archäologischen Hinterlassenschaften, Gebäuden oder Anlagen, zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien wie Kies oder Kalkstein sowie zur Erstellung von öffentlichen Werken wie für den Verkehr, die Ver- und Entsorgung. \*
 
-<sup>2</sup> Der Regierungsrat ist befugt, einen kantonalen Nutzungsplan aufzuheben, wenn die darin verfolgten kantonalen oder regionalen Interessen in der kommunalen Nutzungsplanung umgesetzt worden sind. \*
+<sup>2</sup> Der Regierungsrat ist befugt, \*
+
+- a) \* Änderungen von geringfügiger sachlicher und räumlicher Bedeutung an einem kantonalen Nutzungsplan vorzunehmen, wenn die öffentlichen Interessen, denen der Nutzungsplan dient, unvermindert gewahrt bleiben und die betroffene Gemeinde zustimmt,
+- b) \* einen kantonalen Nutzungsplan aufzuheben, wenn die darin verfolgten kantonalen und regionalen Interessen in der kommunalen Nutzungsplanung umgesetzt worden sind oder auf das darin vorgesehene Vorhaben endgültig verzichtet worden ist.
 
 <sup>3</sup> Das zuständige Departement erstellt die Entwürfe zu den kantonalen Nutzungsplänen in Zusammenarbeit mit den betroffenen Anstalten, Regionalplanungsverbänden und Gemeinden. \*
 
@@ -884,14 +887,15 @@ beschliesst:
 
 <sup>1</sup> Öffentliche Strassen sind alle dem Gemeingebrauch offen stehenden Strassen, Wege und Plätze mit ihren Bestandteilen. Als öffentliche Strassen gelten auch die im Eigentum Privater oder von Korporationen stehenden Strassen, die mit Zustimmung der Eigentümer oder durch Enteignung dem Gemeingebrauch zugänglich gemacht worden sind.
 
-<sup>2</sup> Bestandteile der öffentlichen Strassen sind alle Bauten, Anlagen und Vorrichtungen, die zu ihrer technisch zweckmässigen und umweltschonenden Ausgestaltung dienen. Dazu gehören auch
+<sup>2</sup> Bestandteile der öffentlichen Strassen sind alle Bauten, Anlagen und Vorrichtungen, die der technisch und verkehrlich zweckmässigen, umweltschonenden Ausgestaltung dienen. Dazu gehören auch \*
 
-- a) die für den Schutz der Fussgänger und Radfahrer notwendigen Anlagen;
-- b) die für den Unterhalt erforderlichen Bauten und Anlagen wie Werkhöfe oder Silos;
-- c) Verkehrsregelungsanlagen;
+- a) \* die für die Verkehrssicherheit und den Schutz der Fussgänger und Radfahrer notwendigen Anlagen;
+- b) \* die für den Unterhalt und den Betrieb erforderlichen Bauten und Anlagen wie Werkhöfe oder Silos;
+- c) \* Verkehrsregelungsanlagen sowie Fahrzeugrückhaltesysteme (Leitplanken);
 - d) Anlagen zur Entflechtung von privaten und öffentlichen Strassenverkehrsmitteln sowie Bushaltestellen;
 - e) öffentliche Anlagen für den Lärmschutz;
-- f) Anlagen für die Einpassung in die Landschaft und für die städtebauliche Gestaltung des Strassenraumes.
+- f) \* Anlagen für die Einpassung in die Landschaft und für die städtebauliche Gestaltung des Strassenraumes;
+- g) \* Anlagen auf dem Strassenareal, die für die Querung von Wildtieren in Wildtierkorridoren erforderlich sind.
 
 ###### § 81 Eigentum
 
@@ -907,9 +911,9 @@ beschliesst:
 
 <sup>1</sup> Kantonsstrassen dienen der Verbindung von Kantonsteilen untereinander, mit anderen Kantonen und mit dem Ausland.
 
-<sup>2</sup> Das Kantonsstrassennetz und seine Einteilung werden vom Grossen Rat festgelegt. Das Gebiet von Gemeindestrassen, die zu Kantonsstrassen erklärt werden, ist dem Kanton, dasjenige von aufgehobenen Kantonsstrassen den Gemeinden in der Regel unentgeltlich abzutreten.
+<sup>2</sup> … \*
 
-<sup>3</sup> Diejenigen Abschnitte von Kantonsstrassen, entlang denen das anstossende Land wenigstens zur Hälfte überbaut ist, gelten als Innerortsstrecken. Der Regierungsrat nimmt nach Anhören des Gemeinderates die Abgrenzung der Innerortsstrecken vor. Strassenzüge mit Beschränkung des Zutrittes oder der Anschlüsse können vom Regierungsrat auch innerhalb der Bauzonen zu Ausserortsstrecken erklärt werden.
+<sup>3</sup> … \*
 
 ###### § 84 Gemeindestrassen
 
@@ -917,9 +921,7 @@ beschliesst:
 
 <sup>2</sup> Fuss- und Radwege gelten als Gemeindestrassen, wenn sie nicht Bestandteile von Kantonsstrassen oder von dem Gemeingebrauch zugänglichen Privatstrassen sind.
 
-###### § 85 \* Radrouten und Wanderwege
-
-<sup>1</sup> Der Grosse Rat legt das kantonale Radrouten- und Wanderwegnetz fest. Das Radroutennetz von kantonaler Bedeutung wird im kantonalen Richtplan festgelegt.
+###### § 85 \* …
 
 ## 6.2. Zuständigkeiten und Finanzierung
 
@@ -927,34 +929,28 @@ beschliesst:
 
 <sup>1</sup> Die Zuständigkeit für den Bau liegt \*
 
-- a) \* beim Kanton für Kantonsstrassen, kantonale Radrouten und Wanderwege;
-- b) bei den Gemeinden für Gemeindestrassen, für Radwege, soweit diese nicht Bestandteil des kantonalen Radroutennetzes sind, und für Fusswege.
+- a) \* beim Kanton für Kantonsstrassen, kantonale Velorouten und Wanderwege;
+- b) \* bei den Gemeinden für Gemeindestrassen, für Radwege, soweit diese nicht Bestandteil des kantonalen Veloroutennetzes sind, und für Fusswege.
 
 <sup>2</sup> Für Privatstrassen gelten die Vorschriften über die Erschliessung.
 
 ###### § 87 Finanzierung
 
-<sup>1</sup> Ein besonderes Gesetz regelt die Beschlussfassung über Bau, Erneuerung und Änderung von Kantonsstrassen, die Finanzierung sowie die Kostenverteilung zwischen Kanton und Gemeinden.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Gemeinden tragen die Kosten des Baues, der Erneuerung und der Änderung ihrer Strassen. Wenn eine Gemeindestrasse Bestandteile von Kantonsstrassen ersetzt, leistet der Kanton Beiträge, über die im Streitfall der Grosse Rat entscheidet.
+<sup>2</sup> Die Gemeinden tragen die Kosten des Baues, der Erneuerung und der Änderung ihrer Strassen. \*
 
-<sup>3</sup> Der Kanton finanziert Bau, Erneuerung und Änderung von Wanderwegen, wenn sie nicht Bestandteil von Gemeindestrassen oder von dem Gemeingebrauch zugänglichen Privatstrassen sind.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Kosten des Baues, der Erneuerung und der Änderung von Privatstrassen tragen die Eigentümer. Kanton und Gemeinden leisten nach Massgabe des öffentlichen Interesses Beiträge an Bau, Erneuerung und Änderung von dem Gemeingebrauch zugänglichen Privatstrassen.
 
-###### § 87a \* Versorgungsrouten
+###### § 87a \* …
 
-<sup>1</sup> Der Regierungsrat bezeichnet die Strassen, die als Versorgungsrouten dienen, und legt ihren Ausbaustandard fest.
-
-<sup>2</sup> Wird eine Strasse in das Netz der Versorgungsrouten aufgenommen, trägt der Kanton die Mehrkosten, die beim Bau oder Ausbau der Strasse entstehen und durch die Eigenschaft als Versorgungsroute bedingt sind.
-
-###### § 88 \* Beiträge von Grundeigentümern
-
-<sup>1</sup> Die Grundeigentümer leisten Beiträge nach Massgabe der Vorschriften über die Erschliessungsanlagen.
+###### § 88 \* …
 
 ###### § 89 Beiträge anderer Gemeinden
 
-<sup>1</sup> Dient eine Gemeindestrasse in erheblichem Masse auch dem Verkehrsbedürfnis einer anderen Gemeinde, so kann diese zur Leistung angemessener Beiträge an Bau, Erneuerung und Änderung herangezogen werden. Massgebend für die Höhe des Beitrages sind die der beitragspflichtigen Gemeinde erwachsenden Vorteile und ihre finanzielle Lage.
+<sup>1</sup> Dient eine Gemeindestrasse in erheblichem Masse auch dem Verkehrsbedürfnis einer anderen Gemeinde, kann diese zur Leistung angemessener Beiträge an Bau, Erneuerung und Änderung herangezogen werden. Massgebend für die Höhe des Beitrags sind die der beitragspflichtigen Gemeinde erwachsenden Vorteile. \*
 
 <sup>2</sup> Der beitragspflichtigen Gemeinde ist Gelegenheit zu geben, sich vor Baubeginn zum Projekt und zu den Kosten zu äussern. Über Meinungsverschiedenheiten zwischen den Gemeinden entscheidet der Regierungsrat. \*
 
@@ -964,9 +960,7 @@ beschliesst:
 
 <sup>2</sup> Die Kosten neuer Zufahrten und Zugänge sowie ihrer Erweiterung und die nachträgliche Anpassung der Strassen oder Strassenbestandteile gehen zu Lasten der Verursacher.
 
-###### § 91 Entwässerung
-
-<sup>1</sup> Die Gemeinden sind verpflichtet, das von Kantonsstrassen abfliessende Wasser unentgeltlich in ihre Kanalisationen aufzunehmen, soweit es nicht auf andere Art zu beseitigen ist. Müssen deshalb die Kanalisationen vergrössert werden, so gehen die Kosten zu Lasten des Strassenbaues.
+###### § 91 \* …
 
 ## 6.3. Projektierung und Ausführung
 
@@ -982,15 +976,11 @@ beschliesst:
 
 ###### § 93 Festsetzung in Nutzungsplänen
 
-<sup>1</sup> Kantonsstrassen können in kantonalen Nutzungsplänen festgelegt werden. Diese können Bau-, Strassen- und Niveaulinien, deren Wirkung sich nach den Vorschriften über Erschliessungspläne bestimmt, sowie Sichtzonen und seitliche Zutrittsbeschränkungen enthalten.
+<sup>1</sup> … \*
 
 <sup>2</sup> Für die planerische Festlegung von Gemeindestrassen und dem Gemeingebrauch zugängliche Privatstrassen gelten die Vorschriften über die Sondernutzungsplanung.
 
-###### § 94 Generelle Projekte
-
-<sup>1</sup> Das zuständige Departement kann zur Präzisierung der Richtpläne generelle Projekte für den Neu- und Ausbau von Kantonsstrassen ausarbeiten. Das generelle Projekt legt die Linienführung, die Breite und die wichtigsten Bestandteile der Strasse fest. Es dient als Grundlage für die Bewilligung der Baukredite nach den Vorschriften der Strassenbaugesetzgebung.
-
-<sup>2</sup> Das zuständige Departement unterbreitet den Entwurf den vom Projekt betroffenen Gemeinden, gegebenenfalls auch den regionalen Planungsverbänden und weiteren Organisationen zur Stellungnahme. Der Regierungsrat entscheidet über das generelle Projekt.
+###### § 94 \* …
 
 ###### § 95 Strassenbauprojekte \*
 
@@ -1002,19 +992,21 @@ beschliesst:
 
 <sup>3</sup> Einwendungen gegen die Bauprojekte sind innerhalb der Auflagefrist einzureichen. Sie sind nur zulässig, wenn sie nicht bereits gegen einen Nutzungsplan hätten erhoben werden können. \*
 
-<sup>4</sup> Der Regierungsrat entscheidet über die Einwendungen und die bereinigten Bauprojekte für Kantonsstrassen, der Gemeinderat über diejenigen für Gemeindestrassen. Entscheide des Gemeinderats können an den Regierungsrat weitergezogen werden. Gegen die Entscheide des Regierungsrats ist die Beschwerde an das Verwaltungsgericht zulässig. \*
+<sup>4</sup> Der Regierungsrat entscheidet über die Einwendungen und die bereinigten Strassenbauprojekte des Kantons, der Gemeinderat über diejenigen der Gemeinde. Entscheide des Gemeinderats können an den Regierungsrat weitergezogen werden. Gegen die Entscheide des Regierungsrats ist die Beschwerde an das Verwaltungsgericht zulässig. \*
 
 ###### § 96 Koordination
 
 <sup>1</sup> Sind für den Bau öffentlicher Strassen weitere Bewilligungen und Zustimmungen kantonaler oder eidgenössischer Behörden erforderlich, so gelten sinngemäss die Bestimmungen über die Koordination bei Baugesuchen.
 
-## 6.4. Unterhalt
+## 6.4. Unterhalt und Betrieb \*
 
 ###### § 97 Grundsatz
 
-<sup>1</sup> Die öffentlichen Strassen sind so zu unterhalten, dass die Verkehrssicherheit gewährleistet ist. Der Unterhalt soll möglichst umweltfreundlich und wirtschaftlich sein.
+<sup>1</sup> Die öffentlichen Strassen sind so zu unterhalten und zu betreiben, dass die Verkehrssicherheit gewährleistet ist. Unterhalt und Betrieb sollen möglichst umweltfreundlich und wirtschaftlich sein. \*
 
-<sup>2</sup> Der Strassenunterhalt umfasst insbesondere die Arbeiten zur Instandhaltung, die Reinigung, die Pflege der Bepflanzung und Grünflächen, den Winterdienst sowie die Öffnung und Wiederherstellung nach ausserordentlichen Ereignissen.
+<sup>2</sup> Der Unterhalt umfasst die baulichen Massnahmen zur Werterhaltung der Strassen. \*
+
+<sup>3</sup> Der Betrieb umfasst insbesondere Reinigung, Grünpflege, Winterdienst sowie Wiederherstellung nach ausserordentlichen Ereignissen. Dazu gehören auch Beleuchtung, Werkreparaturen, Signalisation und Markierung, soweit diese nicht im Zusammenhang mit Bau oder Unterhalt vorgenommen werden. \*
 
 ###### § 98 Winterdienst
 
@@ -1022,15 +1014,15 @@ beschliesst:
 
 <sup>2</sup> Wo die öffentlichen Interessen die Offenhaltung einer Strasse nicht erfordern, kann auf den Winterdienst verzichtet werden.
 
-###### § 99 Unterhaltspflicht
+###### § 99 Zuständigkeit für Unterhalt und Betrieb \*
 
-<sup>1</sup> Der Unterhalt der öffentlichen Strassen obliegt dem Strasseneigentümer.
+<sup>1</sup> Unterhalt und Betrieb der Gemeindestrassen und der dem Gemeingebrauch zugänglichen Privatstrassen obliegen den Strasseneigentümerinnen und -eigentümern. \*
 
-<sup>2</sup> Die Gemeinden besorgen die Beleuchtung, die Reinigung, die Pflege der Bepflanzung und in Zusammenarbeit mit dem Kanton den Winterdienst an den Innerortsstrecken der Kantonsstrassen. Sie leisten an die übrigen Unterhaltskosten dieser Strecken Beiträge nach Massgabe der Strassenbaugesetzgebung.
+<sup>2</sup> Die Gemeinden besorgen die Beleuchtung an den Innerortsstrecken der Kantonsstrassen. \*
 
-<sup>3</sup> Der Unterhalt von Wanderwegen, die nicht Bestandteil von Gemeindestrassen oder von dem Gemeingebrauch zugänglichen Privatstrassen sind, ist Sache des Kantons.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Gemeinden gewähren nach Massgabe des öffentlichen Interesses Beiträge an den Unterhalt von dem Gemeingebrauch zugänglichen Privatstrassen.
+<sup>4</sup> Die Gemeinden gewähren nach Massgabe des öffentlichen Interesses Beiträge an den Unterhalt und den Betrieb von dem Gemeingebrauch zugänglichen Privatstrassen. \*
 
 ###### § 100 Ergänzende Vorschriften
 
@@ -1966,6 +1958,39 @@ Bd. 14 S. 309
 | 20.09.2016 | 01.05.2017 | § 153 Abs. 2 | eingefügt | 2017/4-04 |
 | 20.09.2016 | 01.05.2017 | § 163 Abs. 1, lit. a), 1. | geändert | 2017/4-04 |
 | 20.09.2016 | 01.05.2017 | § 169 Abs. 9 | eingefügt | 2017/4-04 |
+| 15.06.2021 | 01.01.2022 | § 10 Abs. 2 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 10 Abs. 2, lit. a) | eingefügt | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 10 Abs. 2, lit. b) | eingefügt | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 80 Abs. 2 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 80 Abs. 2, lit. a) | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 80 Abs. 2, lit. b) | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 80 Abs. 2, lit. c) | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 80 Abs. 2, lit. f) | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 80 Abs. 2, lit. g) | eingefügt | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 83 Abs. 2 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 83 Abs. 3 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 85 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 86 Abs. 1, lit. a) | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 86 Abs. 1, lit. b) | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 87 Abs. 1 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 87 Abs. 2 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 87 Abs. 3 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 87a | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 88 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 89 Abs. 1 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 91 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 93 Abs. 1 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 94 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 95 Abs. 4 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | Titel 6.4. | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 97 Abs. 1 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 97 Abs. 2 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 97 Abs. 3 | eingefügt | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 99 | Titel geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 99 Abs. 1 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 99 Abs. 2 | geändert | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 99 Abs. 3 | aufgehoben | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 99 Abs. 4 | geändert | 2021/18-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1990,6 +2015,9 @@ Bd. 14 S. 309
 | § 10 | 10.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 237 |
 | § 10 Abs. 1 | 31.03.2009 | 01.01.2010 | geändert | 2009 S. 304 |
 | § 10 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 10 Abs. 2 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 10 Abs. 2, lit. a) | 15.06.2021 | 01.01.2022 | eingefügt | 2021/18-04 |
+| § 10 Abs. 2, lit. b) | 15.06.2021 | 01.01.2022 | eingefügt | 2021/18-04 |
 | § 10 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 10 Abs. 4 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 10 Abs. 5 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
@@ -2112,20 +2140,50 @@ Bd. 14 S. 309
 | § 72 Abs. 3 | 13.12.2011 | 01.08.2012 | aufgehoben | 2012/4-03 |
 | § 78 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 79 Abs. 2 | 31.08.1999 | 01.01.2000 | geändert | 1999 S. 387 |
+| § 80 Abs. 2 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 80 Abs. 2, lit. a) | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 80 Abs. 2, lit. b) | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 80 Abs. 2, lit. c) | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 80 Abs. 2, lit. f) | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 80 Abs. 2, lit. g) | 15.06.2021 | 01.01.2022 | eingefügt | 2021/18-04 |
 | § 81 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 334 |
 | § 81 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 82 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
+| § 83 Abs. 2 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
+| § 83 Abs. 3 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
 | § 85 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 311 |
+| § 85 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
 | § 86 Abs. 1 | 05.09.2000 | 01.01.2001 | geändert | 2000 S. 311 |
 | § 86 Abs. 1, lit. a) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 335 |
+| § 86 Abs. 1, lit. a) | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 86 Abs. 1, lit. b) | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 87 Abs. 1 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
+| § 87 Abs. 2 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 87 Abs. 3 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
 | § 87a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 87a | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
 | § 88 | 31.08.1999 | 01.01.2000 | totalrevidiert | 1999 S. 387 |
+| § 88 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
+| § 89 Abs. 1 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
 | § 89 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
+| § 91 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
+| § 93 Abs. 1 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
+| § 94 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
 | § 95 | 10.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 237 |
 | § 95 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 95 Abs. 1<sup>bis</sup> | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 95 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 95 Abs. 4 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 95 Abs. 4 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| Titel 6.4. | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 97 Abs. 1 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 97 Abs. 2 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 97 Abs. 3 | 15.06.2021 | 01.01.2022 | eingefügt | 2021/18-04 |
+| § 99 | 15.06.2021 | 01.01.2022 | Titel geändert | 2021/18-04 |
+| § 99 Abs. 1 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 99 Abs. 2 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
+| § 99 Abs. 3 | 15.06.2021 | 01.01.2022 | aufgehoben | 2021/18-04 |
+| § 99 Abs. 4 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
 | § 101 Abs. 1, lit. a) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 335 |
 | § 104 Abs. 2, lit. a) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 335 |
 | § 105 Abs. 3, lit. a) | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 335 |
