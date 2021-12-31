@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/18"
 title: "Ordonnance du 8 décembre 2006 sur la coordination de la politique de la Confédération en faveur des petites et moyennes entreprises (OCPPME)"
 short: "OCPPME"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-18-20130101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-18-20220101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la coordination de la politique de la Confédération en faveu
 
 (OCPPME)
 
-du 8 décembre 2006 (Etat le 1<sup>er</sup> janvier 2013)
+du 8 décembre 2006 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -30,12 +30,12 @@ arrête:
 
 La présente ordonnance vise:
 
-- a. à améliorer la coordination de la politique de la Confédération en faveur des petites et moyennes entreprises (PME); et
+- a. à améliorer la coordination de la politique de la Confédération en faveur des petites et moyennes entreprises (PME), et
 - b. à faciliter l’adoption et la mise en œuvre de mesures destinées à réduire la charge administrative des entreprises.
 
 ###### Art. 2 Information
 
-Les départements, les offices et les services de l’administration fédérale (unités administratives) informent les services compétents du Secrétariat d’Etat à l’économie (SECO) lorsque des projets ou des tâches de leur ressort sont susceptibles d’avoir un impact important sur les PME ou sur la charge administrative des entreprises en général.
+Les départements, les offices et les services de l’administration fédérale (unités administratives) informent les services compétents du Secrétariat d’État à l’économie (SECO) lorsque des projets ou des tâches de leur ressort sont susceptibles d’avoir un impact important sur les PME ou sur la charge administrative des entreprises en général.
 
 # Section 2 Organe de coordination de la politique de la Confédération en faveur des PME
 
@@ -60,10 +60,10 @@ L’OCPME se compose du directeur ou d’un membre de la direction:
 - c. de l’Office fédéral de la justice (OFJ);
 - d. de l’Institut Fédéral de la Propriété Intellectuelle (IPI);
 - e. de l’Administration fédérale des contributions (AFC);
-- f. de l’Administration fédérale des douanes (AFD);
+- f. de l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^2];
 - g. du SECO;
 - h. de l’Office fédéral de l’agriculture (OFAG);
-- i. du Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)[^2]; et
+- i. du Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^3], et
 - j. de l’Office fédéral de l’environnement (OFEV).
 
 ###### Art. 6 Réunions et présidence
@@ -107,7 +107,7 @@ Le Forum PME se compose:
 - c. d’un représentant de la Conférence des chefs des départements cantonaux de l’économie publique;
 - d. d’un représentant des centres de création d’entreprises.
 
-<sup>2</sup> Le Conseil fédéral nomme les membres du Forum PME et ses deux co-présidents.[^3]
+<sup>2</sup> Le Conseil fédéral nomme les membres du Forum PME et ses deux co-présidents.[^4]
 
 ###### Art. 11 Réunions et co-présidence
 
@@ -129,7 +129,7 @@ Le Forum PME se compose:
 
 <sup>2</sup> Ses membres se tiennent à la disposition des commissions parlementaires pour leur présenter les résultats de leurs travaux.
 
-# Section 4 Evaluation et rapport
+# Section 4 Évaluation et rapport
 
 ###### Art. 14
 
@@ -141,7 +141,7 @@ Le Forum PME se compose:
 
 ###### Art. 15
 
-…[^4]
+…[^5]
 
 # Section 6 Entrée en vigueur
 
@@ -150,6 +150,7 @@ Le Forum PME se compose:
 La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2007.
 
 [^1]: RS 172.010
-[^2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^3]: Nouvelle teneur selon le ch. I 6.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^4]: La mod. peut être consultée au RO 2007 73.
+[^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^4]: Nouvelle teneur selon le ch. I 6.1 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^5]: La mod. peut être consultée au RO 2007 73.

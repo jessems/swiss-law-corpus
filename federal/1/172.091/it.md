@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/18"
 title: "Ordinanza dell' 8 dicembre 2006 sul coordinamento della politica della Confederazione in favore delle piccole e medie imprese (OCPPMI)"
 short: "OCPPMI"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-18-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-18-20220101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul coordinamento della politica della Confederazione<br>in favore 
 
 (OCPPMI)
 
-dell’8 dicembre 2006 (Stato 1° gennaio 2013)
+dell’8 dicembre 2006 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -60,10 +60,10 @@ L’OCPMI è composto del direttore o di un membro della direzione:
 - c. dell’Ufficio federale di giustizia (UFG);
 - d. dell’Istituto Federale della Proprietà Intellettuale (IPI);
 - e. dell’Amministrazione federale delle contribuzioni (AFC);
-- f. dell’Amministrazione federale delle dogane (AFD);
+- f. dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^2];
 - g. della SECO;
 - h. dell’Ufficio federale dell’agricoltura (UFAG);
-- i. della Segreteria di Stato per la formazione, la ricerca e l’innovazione<br> (SEFRI)[^2]; e
+- i. della Segreteria di Stato per la formazione, la ricerca e l’innovazione<br> (SEFRI)[^3]; e
 - j. dell’Ufficio federale dell’ambiente (UFAM).
 
 ###### Art. 6 Sedute e presidenza
@@ -107,7 +107,7 @@ Il Forum PMI si compone di:
 - c. un rappresentante della Conferenza dei direttori cantonali dell’economia pubblica;
 - d. un rappresentante dei centri di creazione di imprese.
 
-<sup>2</sup> Il Consiglio federale nomina i membri e la presidenza del Forum PMI.[^3]
+<sup>2</sup> Il Consiglio federale nomina i membri e la presidenza del Forum PMI.[^4]
 
 ###### Art. 11 Sedute e copresidenza
 
@@ -141,7 +141,7 @@ Il Forum PMI si compone di:
 
 ###### Art. 15
 
-…[^4]
+...[^5]
 
 # Sezione 6: Entrata in vigore
 
@@ -150,6 +150,7 @@ Il Forum PMI si compone di:
 La presente ordinanza entra in vigore il 1° febbraio 2007.
 
 [^1]: RS 172.010
-[^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^3]: Nuovo testo giusta il n. I 6.1 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^4]: La mod. può essere consultata alla RU 2007 73.
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^4]: Nuovo testo giusta il n. I 6.1 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^5]: La mod. può essere consultata alla RU 2007 73.
