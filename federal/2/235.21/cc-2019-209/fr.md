@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Ordonnance du 22 mars 2019 sur le système d'information Ordipro (Ordonnance Ordipro)"
 lang: "fr"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20190501/fr/xml/fedlex-data-admin-ch-eli-cc-2019-209-20190501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-209-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’information Ordipro
 
 (Ordonnance Ordipro)
 
-du 22 mars 2019 (Etat le 1<sup>er</sup> mai 2019)
+du 22 mars 2019 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -59,7 +59,7 @@ Ordipro relève de la responsabilité du Protocole du DFAE et de la Mission de G
 
 <sup>3</sup> Ordipro attribue automatiquement un numéro à toute personne nouvellement saisie.
 
-<sup>4</sup> Les numéros AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^3] qui ont été saisis dans Ordipro (numéros AVS) sont vérifiés conformément aux art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^4] et, le cas échéant, corrigés. La Centrale de compensation (CdC) attribue un numéro AVS aux personnes qui n’en ont pas.
+<sup>4</sup> Les numéros AVS qui ont été saisis dans Ordipro sont vérifiés conformément aux art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^3] et, le cas échéant, corrigés. La Centrale de compensation (CdC) attribue un numéro AVS aux personnes qui n’en ont pas.[^4]
 
 ###### Art. 6 Accès à d’autres systèmes d’information
 
@@ -98,7 +98,7 @@ Les services énumérés ci-après peuvent traiter les données mentionnées en 
 - b. la Direction du droit international public: pour vérifier des prétentions au titre du droit diplomatique et consulaire;
 - c. les autorités de contrôle des frontières: pour effectuer des contrôles de personnes;
 - d. les organisations internationales et les représentations visées à l’art. 5, al. 2: pour saisir, contrôler et gérer les données relatives aux personnes qu’elles ont annoncées;
-- e. les autorités de l’Administration fédérale des douanes: pour procéder à des vérifications d’identité et remplir leurs tâches dans le cadre de la législation douanière;
+- e. les autorités de l’Office fédéral de la douane et de la sécurité des frontières[^5]: pour procéder à des vérifications d’identité et remplir leurs tâches dans le cadre de la législation douanière;
 - f. les services des automobiles et les offices de la circulation routière des cantons: pour contrôler les véhicules et vérifier l’identité des conducteurs;
 - g. la CdC: pour attribuer le numéro AVS;
 - h. les autorités fiscales de la Confédération, des cantons et des communes: pour déterminer un éventuel assujettissement à l’impôt.
@@ -113,7 +113,7 @@ Les services énumérés ci-après peuvent traiter les données mentionnées en 
 
 Les données mentionnées dans l’annexe sont transmises automatiquement et sous forme chiffrée aux services énumérés ci-après:
 
-- a. l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^5] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^6];
+- a. l’Office fédéral de la statistique: dans le cadre de l’ordonnance du 30 juin 1993 sur les relevés statistiques[^6] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^7];
 - b. la CdC: pour vérifier et attribuer le numéro AVS;
 - c. fedpol: pour effectuer des consultations en ligne conformément à l’art. 6, let. a;
 - d. le SEM: pour effectuer des consultations en ligne conformément à l’art. 6, let. b et c;
@@ -121,7 +121,7 @@ Les données mentionnées dans l’annexe sont transmises automatiquement et sou
 - f. les personnes fournissant des prestations qui ne sont soumises ni à rémunération, ni à la TVA, ni aux droits de douane: pour vérifier leurs droits à exonération;
 - g. les organisations internationales et les représentations visées à l’art. 5, al. 2: pour confirmer les données qu’elles ont saisies et communiquées au sujet des personnes qu’elles ont annoncées;
 - h. les services chargés de tenir les registres des habitants: pour contrôler les mutations effectuées dans les registres des habitants;
-- i. l’organe de perception mentionné à l’art. 69*d* de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^7]: pour percevoir la redevance de radio-télévision;
+- i. l’organe de perception mentionné à l’art. 69*d* de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^8]: pour percevoir la redevance de radio-télévision;
 - j. le Centre d’accueil – Genève Internationale (CAGI): pour remplir ses tâches, en particulier pour soutenir les personnes concernées lors de leur arrivée et de leur intégration en Suisse;
 - k. l’Administration fiscale du canton de Genève: pour vérifier l’assujettissement à l’impôt de titulaires d’une carte de légitimation qui ne bénéficient pas de l’exonération fiscale.
 
@@ -175,13 +175,13 @@ Le Protocole du DFAE et la Mission de Genève édictent un règlement sur le tra
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance Ordipro du 7 juin 2004[^8] est abrogée.
+L’ordonnance Ordipro du 7 juin 2004[^9] est abrogée.
 
 ###### Art. 17 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^9]
+…[^10]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -210,7 +210,7 @@ Bénéficiaires de droits d’accès / destinataires de données
 | DDIP | Direction du droit international public |
 | ACFr | Autorités de contrôle aux frontières |
 | OI/REP | Organisations internationales et représentations visées à l’art. 5, al. 2 |
-| AFD | Autorités de l’Administration fédérale des douanes |
+| OFDF | Autorités de l’Office fédéral de la douane et de la sécurité des frontières |
 | SA/OCR | Services des automobiles et offices de la circulation routière des cantons |
 | CdC | Centrale de compensation |
 | Autorités fiscales | Autorités fiscales de la Confédération, des cantons et des communes |
@@ -231,13 +231,13 @@ Droits de traitement
 - C Saisie: saisie préalable et transmission
 - D Transmission chiffrée des données
 
-| Dénomination des champs de données | Protocole du DFAE | Mission de Genève | Services de contrôle des habitants/autorités de police | Assurance-maladie GE | fedpol | SEM | Caisses de compensation | SRC | Offices des poursuites/ministères publics | DP | DDIP | ACFr | OI/REP (consultation) | OI/REP (formulaire-saisie préalable) | OI/REP (XML-saisie préalable) | AFD | SA/OCR | CdC | Autorités fiscales | OFS | CdC | fedpol/SEM | LEGI | Personnes fournissant des prestations non soumises aux droits de douane | Feedback OI | Services chargés de tenir les registres des habitants (eCH-0020) | Organe de perception de la redevance RTV | CAGI | Autorités fiscales GE |
+| Dénomination des champs de données | Protocole du DFAE | Mission de Genève | Services de contrôle des habitants/autorités de police | Assurance-maladie GE | fedpol | SEM | Caisses de compensation | SRC | Offices des poursuites/ministères publics | DP | DDIP | ACFr | OI/REP (consultation) | OI/REP (formulaire-saisie préalable) | OI/REP (XML-saisie préalable) | OFDF | SA/OCR | CdC | Autorités fiscales | OFS | CdC | fedpol/SEM | LEGI | Personnes fournissant des prestations non soumises aux droits de douane | Feedback OI | Services chargés de tenir les registres des habitants (eCH-0020) | Organe de perception de la redevance RTV | CAGI | Autorités fiscales GE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I. Vue d’ensemble |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Type de personne | A | A | B | B | B | B | B | B | B | B | B | B | B | C | C | B | B | B | B | D | X | X | X | D | D | X | D | D | X |
 | Numéro de personne | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | D | X | X | X | D | D | X | D | D | X |
 | Numéro d’archive | A | A | B | B | B | B | B | B | B | B | B | B | B | C | X | B | B | B | B | X | X | X | X | X | X | X | X | X | X |
-| Numéro d’assuré | A | A | B | B | B | B | B | B | B | B | B | B | B | X | C | B | B | B | B | D | D | X | X | X | X | D | D | X | X |
+| Numéro AVS | A | A | B | B | B | B | B | B | B | B | B | B | B | X | C | B | B | B | B | D | D | X | X | X | X | D | D | X | X |
 | Numéro de dossier | A | A | B | B | B | B | B | B | B | B | B | B | B | C | X | B | B | B | B | X | X | X | X | X | X | X | X | X | X |
 | Coordonnées de la représentation | A | A | B | B | B | B | B | B | B | B | B | B | B | C | C | B | B | B | B | D | X | X | X | D | D | X | X | D | X |
 | Titre (formule de civilité) | A | A | B | B | B | B | B | B | B | B | B | B | B | C | C | B | B | B | B | D | X | X | X | D | X | X | X | D | X |
@@ -568,10 +568,11 @@ Droits de traitement
 
 [^1]: RS 235.2
 [^2]: RS 192.12
-[^3]: RS 831.10
-[^4]: RS 831.101
-[^5]: RS 431.012.1
-[^6]: RS 431.021
-[^7]: RS 784.40
-[^8]: [RO 2004 2951, 2007 6657 annexe ch. 6 6719 annexe ch. 3, 2009 6937 annexe 4 ch. II 11, 2016 2151 ch. III]
-[^9]: Les mod. peuvent être consultées au RO 2019 1089.
+[^3]: RS 831.101
+[^4]: Nouvelle teneur selon l’annexe ch. II 10 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: RS 431.012.1
+[^7]: RS 431.021
+[^8]: RS 784.40
+[^9]: [RO 2004 2951, 2007 6657 annexe ch. 6 6719 annexe ch. 3, 2009 6937 annexe 4 ch. II 11, 2016 2151 ch. III]
+[^10]: Les mod. peuvent être consultées au RO 2019 1089.

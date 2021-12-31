@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Verordnung vom 22. März 2019 über das Informationssystem Ordipro (Ordipro-Verordnung)"
 lang: "de"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20190501/de/xml/fedlex-data-admin-ch-eli-cc-2019-209-20190501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-209-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem Ordipro
 
 (Ordipro-Verordnung)
 
-vom 22. März 2019 (Stand am 1. Mai 2019)
+vom 22. März 2019 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -59,7 +59,7 @@ Das Protokoll EDA und die Mission Genf tragen die Verantwortung für das Ordipro
 
 <sup>3</sup> Das Ordipro teilt jeder neu erfassten Person automatisch eine Nummer zu.
 
-<sup>4</sup> Die im Ordipro erfassten Versichertennummern nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung (Versichertennummer) werden nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^4] über die Alters- und Hinterlassenenversicherung verifiziert und gegebenenfalls berichtigt. Personen ohne Versichertennummer weist die Zentrale Ausgleichsstelle (ZAS) die Versichertennummer zu.
+<sup>4</sup> Die im Ordipro erfassten AHV-Nummern werden nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^3] über die Alters- und Hinterlassenenversicherung verifiziert und gegebenenfalls berichtigt. Personen ohne AHV-Nummer weist die Zentrale Ausgleichsstelle (ZAS) die AHV-Nummer zu.[^4]
 
 ###### Art. 6 Zugriff auf andere Informationssysteme
 
@@ -98,9 +98,9 @@ Die folgenden Stellen können die Daten nach dem Anhang zur Erfüllung der nachs
 - b. die Direktion für Völkerrecht: zur Überprüfung von Ansprüchen im Rahmen des diplomatischen und konsularischen Rechts;
 - c. die Grenzkontrollbehörden: zur Durchführung der Personenkontrolle;
 - d. ausgewählte internationale Organisationen und Vertretungen nach Artikel 5 Absatz 2: zur Erfassung, Kontrolle und Verwaltung der Daten der von ihnen gemeldeten Personen;
-- e. die Behörden der Eidgenössischen Zollverwaltung: zur Identitätsabklärung und zur Erfüllung ihrer Aufgaben im Rahmen der Zollgesetzgebung;
+- e. die Behörden des Bundesamts für Zoll und Grenzsicherheit[^5]: zur Identitätsabklärung und zur Erfüllung ihrer Aufgaben im Rahmen der Zollgesetzgebung;
 - f. die Motorfahrzeugkontrollen und Strassenverkehrsämter der Kantone: zur Kontrolle der Fahrzeuge und zur Identitätsabklärung der Fahrzeugführerinnen und Fahrzeugführer;
-- g. die ZAS: zur Zuweisung der Versichertennummer;
+- g. die ZAS: zur Zuweisung der AHV-Nummer[^6];
 - h. die Steuerbehörden des Bundes, der Kantone und der Gemeinden: zur Abklärung einer allfälligen Steuerpflicht.
 
 <sup>4</sup> Die Einheit für Informatik des EDA verfügt über diejenigen Bearbeitungsrechte, die zur Erfüllung ihrer Aufgaben notwendig sind.
@@ -113,15 +113,15 @@ Die folgenden Stellen können die Daten nach dem Anhang zur Erfüllung der nachs
 
 Den folgenden Stellen werden die Daten nach dem Anhang automatisch und verschlüsselt übermittelt:
 
-- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^5] und der Registerharmonisierungsverordnung vom 21. November 2007[^6];
-- b. der ZAS: zur Verifizierung und Zuweisung der Versichertennummer;
+- a. dem Bundesamt für Statistik: im Rahmen der Statistikerhebungsverordnung vom 30. Juni 1993[^7] und der Registerharmonisierungsverordnung vom 21. November 2007[^8];
+- b. der ZAS: zur Verifizierung und Zuweisung der AHV-Nummer;
 - c. dem fedpol: für die Online-Abfrage nach Artikel 6 Buchstabe a;
 - d. dem SEM: für die Online-Abfrage nach Artikel 6 Buchstaben b und c;
 - e. dem Hersteller der Legitimationskarten: zur Herstellung der Legitimationskarten;
 - f. den Erbringern von vergütungsfreien, mehrwertsteuerfreien und zollfreien Leistungen: zur Überprüfung der Bezugsberechtigungen;
 - g. den ausgewählten internationalen Organisationen und Vertretungen nach Artikel 5 Absatz 2: zur Bestätigung der von ihnen erfassten und übermittelten Daten über die von ihnen gemeldeten Personen;
 - h. den für die Führung der Einwohnerregister zuständigen Stellen: zur Kontrolle der Mutationen im Einwohnerregister;
-- i. der Erhebungsstelle nach Artikel 69*d* des Bundesgesetzes vom 24. März 2006[^7] über Radio und Fernsehen: zur Erhebung der Abgabe für Radio und Fernsehen;
+- i. der Erhebungsstelle nach Artikel 69*d* des Bundesgesetzes vom 24. März 2006[^9] über Radio und Fernsehen: zur Erhebung der Abgabe für Radio und Fernsehen;
 - j. dem Centre d’Accueil – Genève Internationale (CAGI): zur Erfüllung seiner Aufgaben, insbesondere zur Unterstützung der Betroffenen bei der Ankunft und Integration in der Schweiz;
 - k. der Steuerverwaltung des Kantons Genf: zur Prüfung der Steuerpflicht von Inhaberinnen und Inhabern einer Legitimationskarte, die keine Steuerfreiheit geniessen.
 
@@ -133,7 +133,7 @@ Im Ordipro können alle Dokumente zu im System erfassten Personen gespeichert we
 
 ###### Art. 10 Vernichtung von Datensätzen
 
-<sup>1</sup> Fünf Jahre nach der Erfassung der Angabe «abgemeldet» werden die Daten dem Bundesarchiv übergeben und anschliessend, spätestens jedoch ein Jahr nach der Übergabe vernichtet, es sei denn, die betroffene Person weist eine Pendenz auf, die insbesondere Schulden, einen Streitfall oder ein Straf-, Zivil- oder Verwaltungsverfahren betrifft.
+<sup>1</sup> Fünf Jahre nach der Erfassung der Angabe «abgemeldet» werden die Daten dem Bundesarchiv übergeben und anschliessend, spätestens jedoch ein Jahr nach der Übergabe vernichtet, es sei denn, die betroffene Person weist eine Pendenz auf, die <br><br>insbesondere Schulden, einen Streitfall oder ein Straf-, Zivil- oder Verwaltungsverfahren betrifft.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung des Bundes.
 
@@ -175,13 +175,13 @@ Das Protokoll EDA und die Mission Genf erlassen ein Bearbeitungsreglement. Diese
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die Ordipro-Verordnung vom 7. Juni 2004[^8] wird aufgehoben.
+Die Ordipro-Verordnung vom 7. Juni 2004[^10] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^9]
+…[^11]
 
 ###### Art. 18 Inkrafttreten
 
@@ -209,7 +209,7 @@ Aufschlüsselung der in der Tabelle verwendeten Kurzformen
 | DV | Direktion für Völkerrecht |
 | GzKB | Grenzkontrollbehörden |
 | IO/VT | Ausgewählte internationale Organisationen und Vertretungen nach Artikel 5 Absatz 2 |
-| EZV | Behörden der Eidgenössischen Zollverwaltung |
+| BAZG | Behörden des Bundesamts für Zoll und Grenzsicherheit |
 | MFK/SVA | Motorfahrzeugkontrollen und Strassenverkehrsämter der Kantone |
 | ZAS | Zentrale Ausgleichsstelle |
 | Steuerbehörden | Steuerbehörden des Bundes, der Kantone und der Gemeinden |
@@ -230,13 +230,13 @@ Bearbeitungsrechte
 - C Erfassen: Vorerfassung und Übermittlung
 - D Verschlüsselte Datenübermittlung
 
-| Bezeichnung der Datenfelder | Protokoll EDA | Mission Genf | Einwohnerdienste/Polizeibehörden | Krankenversicherung GE | fedpol | SEM | Ausgleichskassen | NDB | Betreibungsämter/Staatsanwaltschaften | PD | DV | GzKB | IO/VT (Sichten) | IO/VT (Formular-Vorerfasser) | IO/VT (XML-Vorerfasser) | EZV | MFK/SVA | ZAS | Steuerbehörden | BFS | ZAS | fedpol/SEM | LEGI | Erbringer zollfreie Leistungen | IO Feedback | Einwohnerregisterämter (eCH-0020) | Erhebungsstelle RTV | CAGI | Steuerbehörden GE |
+| Bezeichnung der Datenfelder | Protokoll EDA | Mission Genf | Einwohnerdienste/Polizeibehörden | Krankenversicherung GE | fedpol | SEM | Ausgleichskassen | NDB | Betreibungsämter/Staatsanwaltschaften | PD | DV | GzKB | IO/VT (Sichten) | IO/VT (Formular-Vorerfasser) | IO/VT (XML-Vorerfasser) | BAZG | MFK/SVA | ZAS | Steuerbehörden | BFS | ZAS | fedpol/SEM | LEGI | Erbringer zollfreie Leistungen | IO Feedback | Einwohnerregisterämter (eCH-0020) | Erhebungsstelle RTV | CAGI | Steuerbehörden GE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I. Übersicht |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Personenart | A | A | B | B | B | B | B | B | B | B | B | B | B | C | C | B | B | B | B | D | X | X | X | D | D | X | D | D | X |
 | Personennummer | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | D | X | X | X | D | D | X | D | D | X |
 | Archivnummer | A | A | B | B | B | B | B | B | B | B | B | B | B | C | X | B | B | B | B | X | X | X | X | X | X | X | X | X | X |
-| Versichertennummer | A | A | B | B | B | B | B | B | B | B | B | B | B | X | C | B | B | B | B | D | D | X | X | X | X | D | D | X | X |
+| AHV-Nummer | A | A | B | B | B | B | B | B | B | B | B | B | B | X | C | B | B | B | B | D | D | X | X | X | X | D | D | X | X |
 | Dossiernummer | A | A | B | B | B | B | B | B | B | B | B | B | B | C | X | B | B | B | B | X | X | X | X | X | X | X | X | X | X |
 | Vertretungsangaben | A | A | B | B | B | B | B | B | B | B | B | B | B | C | C | B | B | B | B | D | X | X | X | D | D | X | X | D | X |
 | Titel (Anrede) | A | A | B | B | B | B | B | B | B | B | B | B | B | C | C | B | B | B | B | D | X | X | X | D | X | X | X | D | X |
@@ -567,10 +567,12 @@ Bearbeitungsrechte
 
 [^1]: SR 235.2
 [^2]: SR 192.12
-[^3]: SR 831.10
-[^4]: SR 831.101
-[^5]: SR 431.012.1
-[^6]: SR 431.021
-[^7]: SR 784.40
-[^8]: [AS 2004 2951, 2007 6657 Anhang Ziff. 6 6719 Anhang Ziff. 3, 2009 6937 Anhang 4 Ziff. II 11, 2016 2151 Ziff. III]
-[^9]: Die Änderungen können unter AS 2019 1089 konsultiert werden.
+[^3]: SR 831.101
+[^4]: Fassung gemäss Anhang Ziff. II 10 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Ausdruck gemäss Anhang Ziff. II 10 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^7]: SR 431.012.1
+[^8]: SR 431.021
+[^9]: SR 784.40
+[^10]: [AS 2004 2951; 2007 6657 Anhang Ziff. 6, 6719 Anhang Ziff. 3; 2009 6937 Anhang 4 Ziff. II 11; 2016 2151 Ziff. III]
+[^11]: Die Änderungen können unter AS 2019 1089 konsultiert werden.
