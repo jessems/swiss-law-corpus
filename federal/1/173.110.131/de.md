@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Reglement vom 20. November 2006 für das Bundesgericht (BGerR)"
 short: "BGerR"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2006-834-20210701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-834-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Reglement<br>für das Bundesgericht
 
 (BGerR)
 
-vom 20. November 2006 (Stand am 1. Juli 2021)
+vom 20. November 2006 (Stand am 1. Januar 2022)
 
 Das Bundesgericht,
 
@@ -48,7 +48,7 @@ Der Vizepräsident oder die Vizepräsidentin vertritt und unterstützt den Präs
 
 <sup>1</sup> Das Gesamtgericht nimmt die Aufgaben gemäss Artikel 15 Absatz 1 BGG wahr.
 
-<sup>2</sup> ...[^2]
+<sup>2</sup> …[^2]
 
 <sup>3</sup> Es wählt das dritte Mitglied der Verwaltungskommission.
 
@@ -306,7 +306,7 @@ Die Erste öffentlich-rechtliche Abteilung behandelt die Beschwerden in öffentl
 - d. internationale Rechtshilfe in Strafsachen;
 - e. Strassenverkehr;
 - f. Bürgerrecht.
-- g.[^13] ...
+- g.[^13] …
 
 <sup>2</sup>
 
@@ -448,7 +448,7 @@ Die Zweite sozialrechtliche Abteilung behandelt die Beschwerden in öffentlichre
 
 <sup>3</sup> Bei Meinungsverschiedenheit zwischen Abteilungen entscheidet der Präsident oder die Präsidentin des Bundesgerichts.
 
-<sup>4</sup> ...[^35]
+<sup>4</sup> …[^35]
 
 ###### Art. 37 Vereinigte Abteilungen (Art. 23 BGG)
 
@@ -637,7 +637,7 @@ Der Generalsekretär oder die Generalsekretärin und die leitenden Angestellten 
 
 <sup>1</sup> Die Rekurskommission besteht aus drei ordentlichen Richtern oder Richterinnen.
 
-<sup>2</sup> ...[^48]
+<sup>2</sup> …[^48]
 
 <sup>3</sup> Den Vorsitz führt der Richter oder die Richterin mit dem höchsten Amtsalter.
 
@@ -648,11 +648,12 @@ Die Rekurskommission beurteilt Streitigkeiten nach folgenden Bestimmungen:
 - a.[^50] Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 2006[^51] über die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
 - b. Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsprinzip in der Verwaltung;
 - c. Artikel 16 der Verordnung des Bundesgerichts vom 27. September 1997[^52] zum Archivierungsgesetz;
-- d. Artikel 15[^53] der Richtlinien vom 6. November 2006[^54] betreffend die Gerichtsberichterstattung am Bundesgericht.
+- d. Artikel 15[^53] der Richtlinien vom 6. November 2006[^54] betreffend die Gerichtsberichterstattung am Bundesgericht;
+- e.[^55] Art. 52 Abs. 4 des Bundesgesetzes vom 21. Juni 2019[^56] über das öffentliche Beschaffungswesen.
 
 ###### Art. 56 Verfahren (Art. 13 BGG)
 
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^55] über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und Art. 44 ff.).
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^57] über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und Art. 44 ff.).
 
 # 4. Titel: Information
 
@@ -712,7 +713,7 @@ Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das P
 
 ###### Art. 64 Öffentlichkeitsprinzip (Art. 28 BGG)
 
-<sup>1</sup> Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^56] gewähren.
+<sup>1</sup> Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^58] gewähren.
 
 <sup>2</sup> In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
 
@@ -720,13 +721,13 @@ Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das P
 
 <sup>4</sup> Es wird kein Schlichtungsverfahren durchgeführt.
 
-<sup>5</sup> Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^57] über das Verwaltungsverfahren.
+<sup>5</sup> Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^59] über das Verwaltungsverfahren.
 
 <sup>6</sup> Beschwerdeinstanz ist die Rekurskommission des Bundesgerichts. Ihr Entscheid ist endgültig.
 
-<sup>7</sup> Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^58] ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
+<sup>7</sup> Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^60] ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
 
-<sup>8</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März 2006[^59] über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1 der Öffentlichkeitsverordnung vom 24. Mai 2006.
+<sup>8</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März 2006[^61] über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1 der Öffentlichkeitsverordnung vom 24. Mai 2006.
 
 <sup>9</sup> Im Übrigen ist die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss anwendbar.
 
@@ -736,10 +737,10 @@ Der oder die Kommunikations- und Medienbeauftragte berät und unterstützt das P
 
 Folgende Reglemente werden aufgehoben:
 
-- 1. Reglement vom 14. Dezember 1978[^60] für das Schweizerische Bundesgericht;
-- 2. Reglement vom 16. November 1999[^61] für das Eidgenössische Versicherungsgericht;
-- 3. Reglement vom 22. Februar 1993[^62] über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
-- 4. Reglement vom 16. März 1993[^63] über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
+- 1. Reglement vom 14. Dezember 1978[^62] für das Schweizerische Bundesgericht;
+- 2. Reglement vom 16. November 1999[^63] für das Eidgenössische Versicherungsgericht;
+- 3. Reglement vom 22. Februar 1993[^64] über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
+- 4. Reglement vom 16. März 1993[^65] über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
 
 ###### Art. 66 Übergangsbestimmungen
 
@@ -805,12 +806,14 @@ Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 [^52]: SR 152.21
 [^53]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
 [^54]: SR 173.110.133
-[^55]: SR 172.021
-[^56]: SR152.3
+[^55]: Eingefügt durch Ziff. I der V des BGer vom 26. Aug. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 799).
+[^56]: SR 172.056.1
 [^57]: SR 172.021
-[^58]: SR 152.31
-[^59]: SR 173.110.210.2
-[^60]: [AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1, 2004 2343, 2005 483]
-[^61]: [AS 1999 3019, 2001 965 3287 Art. 13]
-[^62]: [AS 1993 1352]
-[^63]: [AS 1993 1355]
+[^58]: SR152.3
+[^59]: SR 172.021
+[^60]: SR 152.31
+[^61]: SR 173.110.210.2
+[^62]: [AS 1979 46; 1991 378; 1993 3165; 1994 294; 2000 2191; 2001 3258 Art. 88 Ziff. 1; 2004 2343; 2005 483]
+[^63]: [AS 1999 3019; 2001 965, 3287 Art. 13]
+[^64]: [AS 1993 1352]
+[^65]: [AS 1993 1355]
