@@ -4,18 +4,16 @@ sr: "631.145.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819"
 title: "Verordnung vom 13. November 1985 über Zollvorrechte der internationalen Organisationen, der Staaten in ihren Beziehungen zu diesen Organisationen und der Sondermissionen fremder Staaten"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20080101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20080101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1819_1819_1819/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1819_1819_1819-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
 631.145.0
 
-Verordnung
+Verordnung<br>über Zollvorrechte der internationalen Organisationen, <br>der Staaten in ihren Beziehungen zu diesen Organisationen <br>und der Sondermissionen fremder Staaten
 
-über Zollvorrechte der internationalen Organisationen, <br>der Staaten in ihren Beziehungen zu diesen Organisationen <br>und der Sondermissionen fremder Staaten
-
-vom 13. November 1985 (Stand am 1. Januar 2008)
+vom 13. November 1985 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -248,7 +246,7 @@ Unter Vorbehalt besonderer Bestimmungen aus völkerrechtlichen Verträgen, bei d
 
 ## Erster Abschnitt: Motorfahrzeuge
 
-###### Art. 21 Motorfahrzeuge für internationale Organisationen mit Sitz<br>in der Schweiz und für ständige Missionen oder andere Vertretungen bei zwischenstaatlichen Organisationen
+###### Art. 21 Motorfahrzeuge für internationale Organisationen mit Sitz in der Schweiz und für ständige Missionen oder andere Vertretungen bei zwischenstaatlichen Organisationen
 
 <sup>1</sup> Die internationalen Organisationen mit Sitz in der Schweiz und die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen sind berechtigt, die für ihren amtlichen Gebrauch bestimmten Motorfahrzeuge abgabenfrei einzuführen oder zu kaufen.
 
@@ -256,7 +254,7 @@ Unter Vorbehalt besonderer Bestimmungen aus völkerrechtlichen Verträgen, bei d
 
 <sup>3</sup> Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 1 Absätze 1 und 2.
 
-###### Art. 22 Motorfahrzeuge für leitende Beamte, für hohe Beamte<br>und für Missionschefs sowie für Mitglieder des diplomatischen <br>Personals mit Wohnsitz in der Schweiz
+###### Art. 22 Motorfahrzeuge für leitende Beamte, für hohe Beamte und für Missionschefs sowie für Mitglieder des diplomatischen Personals mit Wohnsitz in der Schweiz
 
 <sup>1</sup> Die in den Artikeln 6 und 13 Absätze 1 und 2 genannten Personen sind berechtigt, alle drei Jahre ein Personenauto und ein Motorboot für ihren persönlichen Gebrauch abgabenfrei einzuführen oder zu kaufen. Sie sind ebenfalls berechtigt, ein für den persönlichen Gebrauch bestimmtes Flugzeug abgabenfrei einzuführen.
 
@@ -268,7 +266,7 @@ Unter Vorbehalt besonderer Bestimmungen aus völkerrechtlichen Verträgen, bei d
 
 <sup>5</sup> Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 6 Absätze 1 und 2.
 
-###### Art. 23 Motorfahrzeuge für die übrigen Beamten, für das Verwaltungs- und technische Personal sowie für das dienstliche Hauspersonal<br>der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen
+###### Art. 23 Motorfahrzeuge für die übrigen Beamten, für das Verwaltungs- und technische Personal sowie für das dienstliche Hauspersonal der ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen
 
 <sup>1</sup> Die in den Artikeln 9 und 13 Absatz 3 genannten Personen, die in der Schweiz den Wohnsitz haben, sind berechtigt, bei der Ersteinrichtung in der Schweiz oder bei der Rückkehr in die Schweiz, nach einer Abwesenheit von mindestens drei Jahren, ein Personenautomobil und ein Motorboot für ihren persönlichen Gebrauch abgabenfrei einzuführen oder zu kaufen.
 
@@ -280,7 +278,7 @@ Unter Vorbehalt besonderer Bestimmungen aus völkerrechtlichen Verträgen, bei d
 
 <sup>5</sup> Für Motorräder, Kleinmotorräder und Motorfahrräder gilt Artikel 9 Absätze 1 und 2.
 
-###### Art. 24 Verfahren für die abgabenfreie Zulassung; Abtretung von<br>Fahrzeugen
+###### Art. 24 Verfahren für die abgabenfreie Zulassung; Abtretung von Fahrzeugen
 
 <sup>1</sup> Berechtigte, die gestützt auf die Artikel 21–23 die Abgabenfreiheit für ein Motorfahrzeug beanspruchen wollen, haben der zuständigen Zolldirektion auf speziellem Formular ein Gesuch einzureichen. Darin haben sie sich zu verpflichten, das Fahrzeug während der festgelegten Dauer weder entgeltlich noch unentgeltlich in der Schweiz abzutreten, ohne vorher die Bewilligung der zuständigen Zolldirektion eingeholt und die Einfuhrabgaben entrichtet zu haben.
 
@@ -297,15 +295,15 @@ Unter Vorbehalt besonderer Bestimmungen aus völkerrechtlichen Verträgen, bei d
 
 <sup>5</sup> Der zuständigen Zolldirektion ist eine offizielle Bestätigung über den Wegzug vorzulegen.
 
-<sup>6</sup> …[^29]
+<sup>6</sup> ...[^29]
 
-###### Art. 25 Beendung der dienstlichen Tätigkeit unter Beibehaltung des <br>Wohnsitzes in der Schweiz
+###### Art. 25 Beendung der dienstlichen Tätigkeit unter Beibehaltung des Wohnsitzes in der Schweiz
 
 <sup>1</sup> Verliert der Halter eines nach Artikel 22 oder 23 abgabenfrei zugelassenen Motorfahrzeugs seinen Anspruch auf die vorgesehenen Erleichterungen und behält er seinen Wohnsitz in der Schweiz bei, hat er die Einfuhrabgaben für das Fahrzeug zu entrichten.
 
 <sup>2</sup> Um der seit der abgabenfreien Zulassung verstrichenen Zeitspanne Rechnung zu tragen, können die in Artikel 24 Absatz 4 vorgesehenen Ermässigungen gewährt werden.
 
-###### Art. 26 Einfuhr von Motorfahrzeugen durch internationale Organisationen, <br>ständige Missionen oder andere Vertretungen bei zwischenstaatlichen Organisationen oder Personen, die ihren Sitz oder Wohnsitz <br>nicht in der Schweiz haben
+###### Art. 26 Einfuhr von Motorfahrzeugen durch internationale Organisationen, ständige Missionen oder andere Vertretungen bei zwischenstaatlichen Organisationen oder Personen, die ihren Sitz oder Wohnsitz <br>nicht in der Schweiz haben
 
 <sup>1</sup> Motorfahrzeuge, die von den in den Artikeln 17 und 18 bezeichneten internationalen Organisationen, ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen oder Personen eingeführt werden, werden abgabenfrei zugelassen, wenn der Halter sich auf einem speziellen Formular verpflichtet, das Fahrzeug während unbeschränkter Dauer weder entgeltlich noch unentgeltlich in der Schweiz abzutreten. Am Ende des vorübergehenden Aufenthalts des Berechtigten ist das Fahrzeug wiederauszuführen oder in ein offenes Zolllager oder Zollfreilager zu verbringen. Andernfalls sind die Einfuhrabgaben zu entrichten, es sei denn, zufolge einer Änderung des Status (z.B. endgültige Anstellung usw.) könne eine neue Abgabenbefreiung zugestanden werden.[^30]
 
@@ -350,14 +348,14 @@ Jeder Berechtigte, der abgabenfreien Treibstoff zu tanken wünscht, muss Inhaber
 - c.[^33] von der Zollkreisdirektion Basel für die Bank für Internationalen Zahlungsausgleich;
 - d.[^34] von der Zollstelle Bern für die internationalen Organisationen und die internationalen Büros mit Sitz an einem anderen Ort als Genf.
 
-<sup>2</sup> Dieser Ausweis kann nur denjenigen Berechtigten abgegeben werden, die sich auf einem speziellen Formular der Eidgenössischen Zollverwaltung gegenüber verpflichten, den abgabenfrei getankten Treibstoff nur für das darin aufgeführte Motorfahrzeug zu verwenden, und zwar
+<sup>2</sup> Dieser Ausweis kann nur denjenigen Berechtigten abgegeben werden, die sich auf einem speziellen Formular des Bundesamts für Zoll und Grenzsicherheit (BAZG)[^35] gegenüber verpflichten, den abgabenfrei getankten Treibstoff nur für das darin aufgeführte Motorfahrzeug zu verwenden, und zwar
 
 - a. für den amtlichen Gebrauch der internationalen Organisation oder der ständigen Mission oder anderen Vertretung bei zwischenstaatlichen Organisationen;
 - b. für den ausschliesslichen Gebrauch des Berechtigten oder der zu seinem Haushalt gehörenden Familienmitglieder.
 
 <sup>3</sup> Der Treibstoff wird gegen Vorweisung des Treibstoffausweises von den durch die Oberzolldirektion bezeichneten Tankstellen abgegeben.
 
-<sup>4</sup> …[^35]
+<sup>4</sup> ...[^36]
 
 <sup>5</sup> Der Treibstoffausweis ist unverzüglich der Ausgabestelle zurückzugeben, wenn das fragliche Fahrzeug veräussert wird oder wenn der Inhaber des Ausweises das Recht auf Abgabenfreiheit verliert.
 
@@ -387,7 +385,7 @@ Jeder Berechtigte, der abgabenfreien Treibstoff zu tanken wünscht, muss Inhaber
 
 <sup>1</sup> Gemäss dem mit der Schweiz abgeschlossenen Abkommen sind die auf Grund dieser Verordnung abgabenfrei eingeführten Gegenstände ebenso wie auch die ausgeführten Gegenstände den Ein- und Ausfuhrverboten und -beschränkungen wirtschaftlicher oder finanzieller Natur nicht unterstellt.
 
-<sup>2</sup> Die übrigen Bestimmungen der Bundesgesetzgebung, insbesondere die Massnahmen betreffend das Gesundheitswesen, die Tierseuchen, den Kulturgütertransfer, den Arten- und den Pflanzenschutz, bleiben vorbehalten.[^36]
+<sup>2</sup> Die übrigen Bestimmungen der Bundesgesetzgebung, insbesondere die Massnahmen betreffend das Gesundheitswesen, die Tierseuchen, den Kulturgütertransfer, den Arten- und den Pflanzenschutz, bleiben vorbehalten.[^37]
 
 ###### Art. 32 Veräusserung von abgabenfrei zugelassenen Gegenständen
 
@@ -397,17 +395,17 @@ Jeder Berechtigte, der abgabenfreien Treibstoff zu tanken wünscht, muss Inhaber
 
 <sup>3</sup> Für Gegenstände nach Absatz 1 (mit Ausnahme der alkoholischen Getränke und der Tabakwaren) sind bei der Veräusserung keine Abgaben zu entrichten, wenn seit ihrer Einfuhr ein Jahr vergangen ist.
 
-###### Art. 33[^37] Nachträgliche Einfuhrveranlagung
+###### Art. 33[^38] Nachträgliche Einfuhrveranlagung
 
 Unter Vorbehalt von Bestimmungen, die Erleichterungen vorsehen, sind auf Gegenstände, die gestützt auf diese Verordnung vorerst abgabenfrei zugelassen wurden, bei der nachträglichen Veranlagung alle Einfuhrvorschriften anwendbar.
 
-###### Art. 34[^38] Rückerstattung der Einfuhrabgaben
+###### Art. 34[^39] Rückerstattung der Einfuhrabgaben
 
 Die bei einer endgültigen Einfuhrveranlagung bezahlten Abgaben werden nicht rückerstattet; auch dann nicht, wenn diese Verordnung die Abgabenbefreiung an sich zugelassen hätte.
 
-###### Art. 35[^39] Sicherstellung der Einfuhrabgaben
+###### Art. 35[^40] Sicherstellung der Einfuhrabgaben
 
-In Fällen, in denen diese Verordnung die vorübergehende abgabenfreie Zulassung im Verfahren der vorübergehenden Verwendung vorsieht, kann die Zollverwaltung die Einfuhrabgaben als verbürgt betrachten, wenn die betreffende Organisation oder ständige Mission oder andere Vertretung bei zwischenstaatlichen Organisationen eine entsprechende Verpflichtung unterschreibt.
+In Fällen, in denen diese Verordnung die vorübergehende abgabenfreie Zulassung im Verfahren der vorübergehenden Verwendung vorsieht, kann das BAZG die Einfuhrabgaben als verbürgt betrachten, wenn die betreffende Organisation oder ständige Mission oder andere Vertretung bei zwischenstaatlichen Organisationen eine entsprechende Verpflichtung unterschreibt.
 
 ###### Art. 36 Stellvertretung
 
@@ -415,7 +413,7 @@ In Fällen, in denen gestützt auf diese Verordnung der Chef der Organisation od
 
 ###### Art. 37 Zusammenarbeit
 
-Nach Massgabe der mit der Schweiz abgeschlossenen Abkommen arbeiten die betreffenden internationalen Organisationen und die Zollverwaltung zusammen, um die Anwendung dieser Verordnung zu erleichtern und Missbräuche zu verhindern.
+Nach Massgabe der mit der Schweiz abgeschlossenen Abkommen arbeiten die betreffenden internationalen Organisationen und das BAZG zusammen, um die Anwendung dieser Verordnung zu erleichtern und Missbräuche zu verhindern.
 
 ###### Art. 38 Berechtigte
 
@@ -439,18 +437,18 @@ Diese Verordnung ist auf Personen schweizerischer Nationalität nicht anwendbar.
 
 ###### Art. 42 Wohnsitz
 
-Wo der Wohnsitz in der Schweiz massgebend ist, bestimmt sich dieser nach den Artikeln 23 ff. des Zivilgesetzbuches[^40].
+Wo der Wohnsitz in der Schweiz massgebend ist, bestimmt sich dieser nach den Artikeln 23 ff. des Zivilgesetzbuches[^41].
 
 ###### Art. 43 Abtretung von Kompetenzen
 
 <sup>1</sup>
 
-Die Kompetenzen bei der Anwendung dieser Verordnung sind wie folgt geregelt:[^41]
+Die Kompetenzen bei der Anwendung dieser Verordnung sind wie folgt geregelt:[^42]
 
 - a. Die Zolldirektion Genf ist zuständig zur Behandlung der Fragen betreffend die internationalen Organisationen mit Sitz in Genf und die in Genf tagenden internationalen Konferenzen sowie der Fragen betreffend die ständigen Missionen oder anderen Vertretungen bei zwischenstaatlichen Organisationen oder Beobachtermissionen bei diesen Organisationen oder Konferenzen.
-- b.[^42] Die Zollstellen Bardonnex (Genève-Routes), Genf-La Praille, und Genf-Flughafen sind, je nach Verkehrsart, zuständig für die Zollbehandlung der im Bahn-, Post-, Kurier- Flug- und Strassenverkehr eingehenden oder aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager kommenden Sendungen, die an die unter Buchstabe a hiervor genannten Organisationen und Missionen adressiert sind. Die Zollkreisdirektion Genf kann gewisse Veranlagungen auf eine bestimmte Zollstelle beschränken.
-- c.[^43] Die Zollstelle Bern ist zuständig zur Behandlung der Fragen betreffend die internationalen Organisationen mit Sitz in Bern und die in Bern tagenden Konferenzen.
-- d.[^44] Die Zollkreisdirektion, in deren Kreis sich der Sitz einer internationalen Organisation befindet oder eine Konferenz im Sinne dieser Verordnung abgehalten wird, überwacht die richtige Anwendung dieser Verordnung, insbesondere was allgemein die Zollbehandlung der Personen im Reiseverkehr betrifft.
+- b.[^43] Die Zollstellen Bardonnex (Genève-Routes), Genf-La Praille, und Genf-Flughafen sind, je nach Verkehrsart, zuständig für die Zollbehandlung der im Bahn-, Post-, Kurier- Flug- und Strassenverkehr eingehenden oder aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager kommenden Sendungen, die an die unter Buchstabe a hiervor genannten Organisationen und Missionen adressiert sind. Die Zollkreisdirektion Genf kann gewisse Veranlagungen auf eine bestimmte Zollstelle beschränken.
+- c.[^44] Die Zollstelle Bern ist zuständig zur Behandlung der Fragen betreffend die internationalen Organisationen mit Sitz in Bern und die in Bern tagenden Konferenzen.
+- d.[^45] Die Zollkreisdirektion, in deren Kreis sich der Sitz einer internationalen Organisation befindet oder eine Konferenz im Sinne dieser Verordnung abgehalten wird, überwacht die richtige Anwendung dieser Verordnung, insbesondere was allgemein die Zollbehandlung der Personen im Reiseverkehr betrifft.
 
 <sup>2</sup> Die genannten Stellen verhandeln für alle in ihrer Zuständigkeit stehenden Fälle direkt mit den Organisationen mit Sitz in der Schweiz und mit den ersuchenden Personen.
 
@@ -462,13 +460,13 @@ Soweit diese Verordnung nichts anderes bestimmt, sind die allgemeinen Bestimmung
 
 # Siebentes Kapitel: Schlussbestimmungen
 
-###### Art. 45[^45] Vollzug
+###### Art. 45[^46] Vollzug
 
-Die Eidgenössische Zollverwaltung vollzieht diese Verordnung.
+Das BAZG vollzieht diese Verordnung.
 
 ###### Art. 46 Aufhebung bisherigen Rechts
 
-Das Zollreglement vom 23. April 1952[^46] betreffend die Organisation der Vereinten Nationen und die ihr angeschlossenen Spezialinstitutionen wird aufgehoben.
+Das Zollreglement vom 23. April 1952[^47] betreffend die Organisation der Vereinten Nationen und die ihr angeschlossenen Spezialinstitutionen wird aufgehoben.
 
 ###### Art. 47 Inkrafttreten
 
@@ -553,48 +551,49 @@ Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OCDE)
 Weltorganisation für Tourismus (OMT)
 
 [^1]: SR 631.0
-[^2]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^2]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^3]: SR 192.12
-[^4]: Eingefügt durch Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
-[^5]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^6]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^7]: Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (SR 631.01).
-[^8]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^9]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^10]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^11]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^12]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^13]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^14]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^15]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^16]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^17]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^18]: Ausdruck gemäss Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^19]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^20]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^21]: Eingefügt durch Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
+[^4]: Eingefügt durch Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637).
+[^5]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^6]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^7]: Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (AS 2007 1469).
+[^8]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^9]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^10]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^11]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^12]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^13]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^14]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^15]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^16]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^17]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^18]: Ausdruck gemäss Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^19]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^20]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^21]: Eingefügt durch Anhang Ziff. 8 der Gaststaatverordnung vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637).
 [^22]: SR 192.12
-[^23]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^24]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^23]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^24]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^25]: SR 631.01
-[^26]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^26]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^27]: SR 631.01
-[^28]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^29]: Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (SR 631.01).
-[^30]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^31]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^32]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^33]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^34]: Eingefügt durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^35]: Aufgehoben durch Ziff. I der V vom 23. Aug. 1989 (AS 1989 1768).
-[^36]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^37]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^38]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^39]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^40]: SR 210
-[^41]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^42]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^43]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^44]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^45]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^46]: In der AS nicht veröffentlicht.
+[^28]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^29]: Aufgehoben durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, mit Wirkung seit 1. Mai 2007 (AS 2007 1469).
+[^30]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^31]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^32]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^33]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^34]: Eingefügt durch Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^36]: Aufgehoben durch Ziff. I der V vom 23. Aug. 1989, mit Wirkung seit 1. Jan. 1990 (AS 1989 1768).
+[^37]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^38]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^39]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^40]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^41]: SR 210
+[^42]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^43]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^44]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^45]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^46]: Fassung gemäss Anhang 4 Ziff. 14 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^47]: In der AS nicht veröffentlicht.
