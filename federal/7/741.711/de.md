@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/578"
 title: "Verordnung vom 24. August 2011 über die Abgabe für die Benützung von Nationalstrassen (Nationalstrassenabgabeverordnung, NSAV)"
 short: "NSAV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/578/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2011-578-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/578/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-578-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Abgabe für die Benützung <br>von Nationalstrassen
 
 (Nationalstrassenabgabeverordnung, NSAV)
 
-vom 24. August 2011 (Stand am 1. Januar 2020)
+vom 24. August 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -35,7 +35,7 @@ Diese Verordnung regelt die Modalitäten im Zusammenhang mit der Vignette.
 Die Vignette kann bezogen werden bei:
 
 - a. den Verkaufsstellen, die die Kantone oder die von ihnen beauftragten Organisationen bezeichnen;
-- b. den Dienststellen der Eidgenössischen Zollverwaltung (EZV);
+- b. den Dienststellen des Bundesamts für Zoll und Grenzsicherheit (BAZG)[^2];
 - c. den Verkaufsstellen im Ausland, die von Organisationen bezeichnet werden, mit denen die Oberzolldirektion (OZD) eine Vereinbarung abgeschlossen hat.
 
 <sup>2</sup> Die Vignette darf frühestens ab dem 1. Dezember des Vorjahres verkauft oder in Umlauf gebracht werden.
@@ -65,7 +65,7 @@ Die Vignette gilt nach Artikel 7 Absatz 4 NSAG als entwertet, wenn:
 
 <sup>2</sup> Die OZD kann mit dem Schweizerischen Versicherungsverband eine Vereinbarung abschliessen, in der der Ersatz der Vignette aufgrund eines Frontscheibenwechsels und die Rückerstattung geregelt werden.
 
-<sup>3</sup> Werden die Kosten für den Ersatz der Vignette nicht durch eine Versicherungsgesellschaft übernommen, so wird die Vignette unter Vorlage der alten Vignette und der Rechnung für die ersetzte Frontscheibe durch die Dienststellen der EZV ersetzt.
+<sup>3</sup> Werden die Kosten für den Ersatz der Vignette nicht durch eine Versicherungsgesellschaft übernommen, so wird die Vignette unter Vorlage der alten Vignette und der Rechnung für die ersetzte Frontscheibe durch die Dienststellen des BAZG ersetzt.
 
 ###### Art. 5 Abrechnung (Art. 9 NSAG)
 
@@ -77,7 +77,7 @@ Die Vignette gilt nach Artikel 7 Absatz 4 NSAG als entwertet, wenn:
 
 ###### Art. 6 Kontrollen (Art. 11 NSAG)
 
-<sup>1</sup> Die von der EZV oder den Kantonen eingesetzten Kontrollorgane können zur Überprüfung der Gültigkeit der Vignette Fahrzeuge anhalten und betreten.
+<sup>1</sup> Die vom BAZG oder den Kantonen eingesetzten Kontrollorgane können zur Überprüfung der Gültigkeit der Vignette Fahrzeuge anhalten und betreten.
 
 <sup>2</sup> Im Fall einer Übertretung können sie zur Feststellung der Identität der Fahrzeugführerin oder des Fahrzeugführers Ausweispapiere verlangen.
 
@@ -89,11 +89,11 @@ Die Vignette gilt nach Artikel 7 Absatz 4 NSAG als entwertet, wenn:
 
 <sup>3</sup> Konnte das Fahrzeug nicht angehalten oder die Fahrzeugführerin oder der Fahrzeugführer nicht identifiziert werden, so hat die Fahrzeughalterin oder der Fahrzeughalter dem Kontrollorgan innerhalb von 30 Tagen nachzuweisen, dass in der Zwischenzeit eine gültige Vignette gemäss Artikel 3 an das Fahrzeug geklebt worden ist.
 
-###### Art. 8[^2]
+###### Art. 8[^3]
 
 ###### Art. 9 Vollzug
 
-<sup>1</sup> Die EZV und die Kantone vollziehen diese Verordnung.
+<sup>1</sup> Das BAZG und die Kantone vollziehen diese Verordnung.
 
 <sup>2</sup> Die OZD ist die zentrale Abrechnungsstelle und Aufsichtsbehörde.
 
@@ -101,17 +101,17 @@ Die Vignette gilt nach Artikel 7 Absatz 4 NSAG als entwertet, wenn:
 
 ###### Art. 10 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Oktober 1994[^3] über die Abgabe für die Benützung von Nationalstrassen wird aufgehoben.
+Die Verordnung vom 26. Oktober 1994[^4] über die Abgabe für die Benützung von Nationalstrassen wird aufgehoben.
 
 ###### Art. 11 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^4]
+…[^5]
 
 ###### Art. 12 Übergangsbestimmung
 
-Für Vignetten des Jahres 2011 sind bis zum 31. Januar 2012 die Bestimmungen der Verordnung vom 26. Oktober 1994[^5] über die Abgabe für die Benützung von Nationalstrassen anwendbar.
+Für Vignetten des Jahres 2011 sind bis zum 31. Januar 2012 die Bestimmungen der Verordnung vom 26. Oktober 1994[^6] über die Abgabe für die Benützung von Nationalstrassen anwendbar.
 
 ###### Art. 13 Inkrafttreten
 
@@ -120,7 +120,8 @@ Diese Verordnung tritt am 1. Dezember 2011 in Kraft.
 Anhang
 
 [^1]: SR 741.71
-[^2]: Aufgehoben durch Anhang 3 Ziff. 2 der Ordnungsbussenverordnung vom 16. Jan. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 529).
-[^3]: [AS 1994 2518, 1995 4425 Anhang 1 Ziff. 13]
-[^4]: Die Änderungen können unter AS 2011 4111 konsultiert werden.
-[^5]: [AS 1994 2518, 1995 4425 Anhang 1 Ziff. 13]
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^3]: Aufgehoben durch Anhang 3 Ziff. 2 der Ordnungsbussenverordnung vom 16. Jan. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 529).
+[^4]: [AS 1994 2518; 1995 4425 Anhang 1 Ziff. 13]
+[^5]: Die Änderungen können unter AS 2011 4111 konsultiert werden.
+[^6]: [AS 1994 2518; 1995 4425 Anhang 1 Ziff. 13]
