@@ -4,8 +4,8 @@ sr: "531.215.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/315"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Erdgas (Erdgaspflichtlagerverordnung)"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/315/20170601/de/xml/fedlex-data-admin-ch-eli-cc-2017-315-20170601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/315/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-315-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflichtlagerhaltung von Erdgas
 
 (Erdgaspflichtlagerverordnung)
 
-vom 10. Mai 2017 (Stand am 1. Juni 2017)
+vom 10. Mai 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -66,7 +66,7 @@ Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) bes
 
 ###### Art. 6 Zusammenarbeit der Behörden
 
-Die Eidgenössische Zollverwaltung informiert das BWL in geeigneter Weise über das erste Inverkehrbringen von Erdgas.
+Das Bundesamt für Zoll und Grenzsicherheit[^3] informiert das BWL in geeigneter Weise über das erste Inverkehrbringen von Erdgas.
 
 ###### Art. 7 Kontrolle
 
@@ -90,7 +90,7 @@ Das BWL stellt in strittigen Fällen, gestützt auf die Meldungen der Provisioga
 
 ###### Art. 10 Aufhebung eines anderen Erlasses
 
-Die Erdgaspflichtlagerverordnung vom 20. Mai 2015[^3] wird aufgehoben.
+Die Erdgaspflichtlagerverordnung vom 20. Mai 2015[^4] wird aufgehoben.
 
 ###### Art. 11 Inkrafttreten
 
@@ -104,7 +104,7 @@ Anhang
 
 ## 1 Erdgasarten, die der Pflichtlagerhaltung unterstellt sind
 
-| Zolltarifnummer<sup>[^4]</sup> | Warenbezeichnung |
+| Zolltarifnummer<sup>[^5]</sup> | Warenbezeichnung |
 |---|---|
 | 2711.1190 | Erdgas verflüssigt |
 | 2711.2190 | Erdgas in gasförmigem Zustand |
@@ -117,5 +117,6 @@ Anhang
 
 [^1]: SR 531
 [^2]: SR 641.61
-[^3]: [AS 2015 1635]
-[^4]: SR 632.10 Anhang
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^4]: [AS 2015 1635]
+[^5]: SR 632.10 Anhang
