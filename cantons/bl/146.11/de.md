@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "146.11"
-title: "Dienstordnung der Bildungs-, Kultur- und Sportdirektion BL"
+title: "Dienstordnung der Bildungs-, Kultur- und Sportdirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/12426/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/252339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3103"
 format: "pdf"
 ---
@@ -14,398 +14,883 @@ format: "pdf"
 146.11
 
 Dienstordnung
-der Bildungs-, Kultur- und Sportdirektion BL
-Vom 15. Januar 2013 (Stand 1. Januar 2018)
+der Bildungs-, Kultur- und Sportdirektion (Do BKSD)
+Vom 14. Dezember 2021 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 20171)
-über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und § 24 Abs. 1 des Gesetzes über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft vom 28. September 20172),
 beschliesst:
+
+1 Allgemeines
 § 1
-Aufgaben
+Geltungsbereich
 1
-In den Geschäftsbereich der Bildungs-, Kultur- und Sportdirektion (BKSD) fallen alle Aufgaben auf den Gebieten der Bildung auf allen Stufen, Kind und Jugend, Behindertenangebote sowie Kultur und Sport, sofern und soweit sie nicht
-ausdrücklich einer anderen Direktion, den Gemeinden, einem speziellen Gremium oder einer Institution zugewiesen sind.
-2
-Die BKSD nimmt zudem Aufgaben in den folgenden Bereichen wahr: *
-a.
-Projekte im Bildungssektor;
-b.
-Trägerschaftsverantwortung für die Hochschulen.
+Diese Dienstordnung regelt die Organisation und Steuerung der Verwaltungseinheiten der Bildungs-, Kultur- und Sportdirektion.
 § 2
-Gliederung der Direktion
+Handlungsfelder und Kernkompetenzen
 1
-Die Gliederung der Direktion in Dienststellen richtet sich nach § 8 der Verordnung vom 19. Dezember 20172) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-f. * …
-g. * …
-h. * …
-i. * …
-1) GS 2017.083, SGS 140
-2) GS 2017.086, SGS 140.11
+Die Bildungs-, Kultur- und Sportdirektion (BKSD, «die Direktion») übt ihre
+Kernkompetenzen in folgenden Handlungsfeldern aus:
+a.
+Bildung auf allen Stufen;
+b.
+Kind und Jugend;
+c.
+Behindertenangebote;
+d.
+Kultur;
+e.
+Sport.
+§ 3
+Gliederung
+1
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 8 der Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft vom 19. Dezember 20173).
+2
+Das Organigramm der Direktion ist im Anhang 1 abgebildet.
+1) SGS 100
+2) SGS 140
+3) SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 38.0001
+GS 2021.118
 
 2
 
 146.11
 
-j. * …
-2
-…*
-§ 3
-Führung der Direktion
-1
-Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion und
-ist im Rahmen der vom Regierungsrat beschlossenen Ziele für die Planung,
-Koordination und Kontrolle aller in den Zuständigkeitsbereich der Direktion fallenden Geschäfte verantwortlich.
-2
-Zu ihrer oder seiner direkten Unterstützung in der Führungsverantwortung finden in der Regel wöchentlich Koordinationssitzungen mit der Generalsekretärin
-oder dem Generalsekretär sowie den jeweiligen Assistenzen statt.
-3
-Unter der Leitung der Direktionsvorsteherin oder des Direktionsvorstehers finden regelmässig Konferenzen der Dienststellenleiterinnen und Dienststellenleiter und der Leiterinnen und Leiter der Stäbe des Generalsekretariats statt. Bei
-Bedarf werden zudem Klausuren durchgeführt.
-4
-Die Konferenzen dienen insbesondere der Sicherstellung der koordinierten
-Umsetzung der Aufgaben der Direktion, der Beratung der Strategieentwicklung,
-dem Austausch wichtiger Informationen und Erfahrungen sowie der Abstimmung einer einheitlichen Haltung der Direktion gegen innen, aussen und künftigem Handeln.
-5
-Bei Abwesenheiten von Dienststellenleiterinnen oder Dienststellenleitern sowie Leiterinnen und Leitern von Stäben nehmen in der Regel deren Stellvertreterinnen oder Stellvertreter an den Konferenzen teil.
-6
-Zur Koordination und Ressourcenplanung wird eine Übersicht über die bedeutenden, komplexen, schnittstellen- und ressourcenintensiven Projekte und
-Geschäfte der Direktion geführt, welche den Dienststellenleiterinnen und
-Dienstellenleitern sowie den Leiterinnen und Leitern Stäbe zugänglich ist.
 § 4
-Koordination Bildungsbereich
+Führung
 1
-Die Planungs- und Umsetzungsarbeit im Bildungsbereich wird entlang der
-Schullaufbahn und unter Berücksichtigung der interkantonalen Entwicklung koordiniert und gesteuert.
+Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion mit
+regelmässig zu aktualisierenden Leistungsaufträgen und Reglementen.
 2
-Zuständig für die Koordination sind im Bereich Planung der Stab Bildung, im
-Bereich Umsetzung die Dienststellen Volksschulen, Berufsbildung und Berufsberatung sowie Gymnasien. Bei Bedarf werden weitere Dienststellen und Stäbe beigezogen bzw. haben Zugang zur Gruppe.
+Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
+Verwaltungsbelangen obliegt der Generalsekretärin oder dem Generalsekretär.
 3
-Die Verantwortung und die Federführung bestimmen sich nach den ordentlichen Zuständigkeiten. Bei Schnittstellenaufgaben verständigen sich die involvierten Stellen über die Zuständigkeiten.
+Die Direktionsvorsteherin oder der Direktionsvorsteher beziehungsweise die
+Generalsekretärin oder der Generalsekretär als Beauftragte oder Beauftragter
+überweist den Dienststellen die in ihren Geschäftsbereich fallenden Aufträge.
+4
+Zur Koordination der Aufgaben der Direktion finden Führungssitzungen statt.
+5
+Die Direktionsvorsteherin oder der Direktionsvorsteher pflegt den Austausch
+mit den übergeordneten Anspruchsgruppen. Sie kann diese Aufgabe an eine
+oder mehrere Dienststellen delegieren.
+6
+Der Direktion sind die von Gesetz und Verordnungen vorgegebenen Gremien
+beigegeben.
+7
+Die Direktionsvorsteherin oder der Direktionsvorsteher kann für die Aufgabenerfüllung der Dienststellen weitere unterstützende Gremien (z. B. Kommissionen oder Fachgremien) einsetzen.
+8
+Für die Gremien gemäss Abs. 6 und 7 gelten die §§ 6, 7, 8 und 12 der Verordnung über die regierungsrätlichen Kommissionen vom 22. August 20174)
+analog. Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt ein
+Pflichtenheft, das die Aufgaben, Verantwortung und Kompetenzen regelt. Sie
+oder er kann dies an die Dienststellenleitungen delegieren. Die Regelungen in
+anderen Erlassen sind vorbehalten.
+9
+Die Direktionsvorsteherin oder der Direktionsvorsteher sowie die Dienststellenleitenden können Mitarbeitende und weitere Personen als staatliche Vertretungen in interkantonale oder internationale Gremien sowie in strategische
+Führungsorgane privater oder öffentlich-rechtlicher Unternehmen delegieren.
+Bei strategischen Führungsorganen gelten § 17 der Verordnung zum Gesetz
+über die Beteiligungen (PCGV) vom 12. Dezember 20175) sowie die Bestimmungen des Gesetzes über die Beteiligungen (PCGG) vom 15. Juni 20176) zur
+Amtszeit analog.
+10
+Die Direktionsvorsteherin oder der Direktionsvorsteher kann Arbeitsgruppen
+im Rahmen von Projekten sowie bei Bedarf Arbeitsgruppen mit einer zeitlich
+befristeten Aufgabe und externen Mitgliedern einsetzen. Sie oder er kann die
+Einsetzung an die Dienststellenleiterin oder an den Dienststellenleiter delegieren.
+11
+Die Direktionsvorsteherin oder der Direktionsvorsteher regelt das Nähere im
+Reglement zur Dienstordnung.
+
+4) SGS 140.41
+5) SGS 314.11
+6) SGS 314
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 38.0001
+GS 2021.118
 
 3
 
 146.11
 
 § 5
-
-Zuständigkeiten der Direktionsvorsteherin oder des Direktionsvorstehers
+Anstellungsbehörden
 1
-Die Direktionsvorsteherin oder der Direktionsvorsteher entscheidet grundsätzlich in allen der Direktion zugeordneten Belangen. Ausgenommen sind ausdrücklich dem Landrat, dem Regierungsrat, einem spezifischen Gremium oder
-einer Dienststelle zugeordnete Entscheidbefugnisse.
+Anstellungsbehörde der Hauptabteilungsleiterinnen und Hauptabteilungsleiter
+ist die Direktionsvorsteherin oder der Direktionsvorsteher.
 2
-Sie oder er führt die Dienststellenleiterinnen und Dienststellenleiter und erlässt für diese je einen Stellenbeschrieb.
+Anstellungsbehörde aller sonstigen Mitarbeiterinnen und Mitarbeiter ist die Direktionsvorsteherin oder der Direktionsvorsteher zusammen mit der Dienststellenleiterin oder dem Dienststellenleiter.
 3
-Sie oder er entscheidet im Rahmen der bewilligten Kredite über öffentliche
-Vergaben, Vereinbarungen und Aufträge mit einem Auftragswert bis zu
-CHF 100'000, sofern die Kompetenz zum Vertragsschluss nicht durch einen
-Rechtserlass oder den Entscheid einer übergeordneten Behörde an eine andere Instanz delegiert ist.
+Die Dienststellen beziehen die Abteilung Personal des Generalsekretariats
+der BKSD vor Vertragszusagen mit ein.
 4
-Sie oder er entscheidet über Leistungsprämien, Zulagen und Beschleunigung
-resp. Nichtgewährung des ES-Stufenanstieges für Dienststellenleitende, sowie
-bei Unstimmigkeiten zwischen Dienststellenleitenden und Stab Personal zu
-Lohneinreihungen, Funktionsänderungen, Leistungsprämien, Zulagen und Beschleunigung resp. Nichtgewährung des ES-Stufenanstieges von Mitarbeitenden der Dienststellen.
-5
-Sie oder er bzw. in deren oder dessen Auftrag die Generalsekretärin oder der
-Generalsekretär mandatieren die Dienststellen mit in ihren Arbeitsbereich fallenden Aufgaben, soweit diese nicht bereits in der jeweiligen Dienstordnung als
-Grundauftrag delegiert sind.
-6
-Sie oder er kann operative und administrative Entscheidungen an die Generalsekretärin oder den Generalsekretär delegieren.
+Die Direktionsvorsteherin oder der Direktionsvorsteher regelt die Zeichnungsbefugnis für Arbeitsverträge, personalrechtliche Verfügungen und Vereinbarungen sowie Arbeitszeugnisse im Reglement zur Dienstordnung.
+
+2 Die Dienststellen
+2.1 Allgemeines
 § 6
-Führung Dienststellen
+Führung
 1
-Die Dienststellen werden von einer Dienststellenleiterin oder von einem
-Dienststellenleiter geführt. Diese sind für die Erfüllung ihrer Leistungsaufträge
-verantwortlich, organisieren ihre Dienststelle aufgabenorientiert, effektiv und effizient, sorgen für die konsequente Umsetzung der Direktionsdirektiven, ein
-Aufgabencontrolling sowie eine stetige Qualitätsentwicklung und -sicherung.
-2
-Sie beraten die Direktionsvorsteherin oder den Direktionsvorsteher in den ihnen zugewiesenen Fachbereichen und vertreten sie oder ihn in deren oder
-dessen Auftrag.
-3
-Die Dienststellenleiterin oder der Dienststellenleiter bestimmt ihre oder seine
-Stellvertretung und unterbreitet ihren oder seinen Entscheid der Direktionsvorsteherin oder dem Direktionsvorsteher zur Genehmigung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0001
-
-4
-
-146.11
-
-Die Dienststellenleiterinnen und Dienststellenleiter stellen bei Geschäften, die
-auch andere Dienststellen in- und ausserhalb der Direktion betreffen, deren
-Einbezug sicher. Bei Geschäften im strategischen oder politischen Bereich erfolgt der Einbezug von Dienststellen anderer Direktionen über die Direktionsvorsteherin oder den Direktionsvorsteher. Die fachzuständigen Stäbe des Generalsekretariates sind rechtzeitig beizuziehen.
-4
-
-§ 7
-
-Zuständigkeiten und Kompetenzen der Dienststellenleiterinnen
-oder Dienststellenleiter
-1
-Die Dienststellenleiterin oder der Dienststellenleiter entscheidet in allen Belangen, für die sie oder er gemäss der jeweiligen Dienstordnung zuständig ist.
-2
-Sie oder er stellt Mitarbeitende der Dienststelle an und entscheidet in Absprache mit dem Stab Personal über Lohneinreihungen, Funktionsänderungen,
-Leistungsprämien, Zulagen und Beschleunigung resp. Nichtgewährung des
-ES-Stufenanstieges. Bei Unstimmigkeiten entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher.
-3
-Sie oder er beauftragt innerhalb der Dienststellen die Organisationseinheiten
-oder Stäbe mit in ihren Arbeitsbereich fallenden Geschäften, soweit diese nicht
-bereits in der jeweiligen Dienstordnung als Grundauftrag delegiert sind.
-4
-Sie oder er ernennt Vertreterinnen und Vertreter in externen Arbeitsgruppen.
-5
-Sie oder er führt eine Übersicht über laufende Projekte unter Federführung
-der Dienststelle zur Sicherstellung der Koordination und Ressourcenplanung.
-6
-Die Dienststellen unterbreiten der Direktionsvorsteherin oder dem Direktionsvorsteher zur Genehmigung und Unterschrift:
+Die Dienststellenleiterin oder der Dienststellenleiter führt die Dienststelle gemäss Leistungsauftrag und Dienststellenreglement der Direktionsvorsteherin
+oder des Direktionsvorstehers und ist verantwortlich für:
 a.
-Anträge an den Regierungsrat;
+die Planung, Durchführung und Kontrolle der Geschäfte im Zuständigkeitsbereich der Dienststelle;
 b.
-Verfügungen und Entscheide, die nicht an eine Dienststelle delegiert sind;
+den Einbezug der zuständigen anderen Verwaltungseinheiten bei der
+operativen Durchführung von Geschäften;
 c.
-Anträge über interne Kreditverschiebungen zwischen Dienststellen;
-d.
-Korrespondenz mit grundsätzlich politischem oder öffentlichkeitswirksamem Inhalt;
-e.
-Entscheide über öffentliche Vergaben, Entscheide über Vereinbarungen
-und Aufträge ab einem Auftragswert von CHF 50'000 im Rahmen der bewilligten Kredite sowie Vereinbarungen und Aufträge unter diesen Werten, deren Tragweite von übergeordnetem Interesse ist, sofern die Kompetenz zum Vertragsschluss nicht durch einen Rechtserlass oder den
-Entscheid einer übergeordneten Behörde an die Dienststelle delegiert ist;
-f.
-Anstellungsverträge von ihnen direkt unterstellten Kadermitarbeiterinnen
-und mitarbeitern in ihrer Anstellungskompetenz.
-§ 8
-Unterschriftenregelung in den Dienststellen
+die Weiterentwicklung der ihr zugeordneten Aufgabenbereiche.
+§ 7
+Interne Organisation
 1
-Die Dienststellen legen unter angemessener Berücksichtigung des Vieraugenprinzips innerhalb der Dienststelle die Unterschriftsberechtigung fest.
+Die Dienststellenleiterin oder der Dienststellenleiter ernennt eine Stellvertreterin oder einen Stellvertreter. Die Ernennung bedarf der Zustimmung der Direktionsvorsteherin oder des Direktionsvorstehers.
+2
+Die Stellvertreterin oder der Stellvertreter übernimmt bei Abwesenheit der
+Dienststellenleiterin oder des Dienststellenleiters die Dienststellenleitung.
+3
+Die Direktionsvorsteherin oder der Direktionsvorsteher regelt das Nähere zur
+Stellvertretung im Reglement zur Dienstordnung der BKSD.
+4
+Die Dienststellenleiterin oder der Dienststellenleiter regelt die innerbetriebliche Verteilung der Aufgaben, Kompetenzen und Verantwortlichkeiten der Mitarbeiterinnen und Mitarbeiter mittels Stellenbeschreibungen. Sie oder er kann
+dies an Hauptabteilungs- und Abteilungsleitende delegieren.
+5
+Die interne Organisationsstruktur (inkl. Organigramm) wird in den Dienststellenreglementen geregelt.
 * Änderungstabellen am Schluss des Erlasses
 
-GS 38.0001
+GS 2021.118
+
+4
+
+146.11
+
+§ 8
+Befugnis zum Erlass von Verfügungen
+1
+Die Direktionsvorsteherin oder der Direktionsvorsteher regelt die Befugnis
+zum Erlass von Verfügungen im Reglement zur Dienstordnung.
+2
+Zum Erlass von Verfügungen ermächtigte Mitarbeiterinnen und Mitarbeiter
+üben eine hoheitliche Funktion aus. Sie erlassen und unterzeichnen die entsprechenden Verfügungen im Namen der Dienststelle sowie mit der jeweiligen
+Funktionsbezeichnung.
+3
+Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss Verwaltungsverfahrensgesetzgebung des Kantons auf
+Verlangen aus.
+§ 9
+
+Befugnis im Bereich Leistungsvereinbarungen und sonstige
+Verträge
+1
+Die Direktionsvorsteherin oder der Direktionsvorsteher regelt die Befugnis zur
+Unterzeichnung von Leistungsvereinbarungen und sonstigen Verträgen im Reglement zur Dienstordnung.
+2
+Die Befugnis zum Abschluss von Leistungsvereinbarungen und sonstigen
+Verträgen richtet sich nach der Finanzhaushaltsgesetzgebung sowie dem Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bildungs-,
+Kultur- und Sportdirektion vom 14. März 20187).
+§ 10
+Antragsbefugnis
+1
+Die Befugnis, dem Regierungsrat Anträge zu unterbreiten, kommt der Direktionsvorsteherin oder dem Direktionsvorsteher zu.
+2.2 Dienststelle Generalsekretariat (GS)
+§ 11
+Organisation
+1
+Das Generalsekretariat untersteht der Generalsekretärin oder dem Generalsekretär und umfasst folgende Abteilungen:
+a.
+Bildung;
+b.
+Finanzen;
+c.
+Informatik/Informatik Schulen Baselland (IT.SBL);
+d.
+Kommunikation;
+e
+Personal;
+f.
+Rechnungswesen, Einkauf und Logistik;
+g.
+Recht;
+h.
+Raum und Infrastruktur.
+
+7) SGS 146.111
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
 
 5
 
 146.11
 
-§ 9
-Budget- und Stellenplanverantwortung der Dienststellen
-1
-Die Dienststellenleiterin oder der Dienststellenleiter ist für die Erstellung und
-Einhaltung ihres oder seines Budgets und aller Kredite sowie des Stellenplans
-verantwortlich.
-§ 10
-Dienstordnungen der Dienststellen
-1
-Die Organisation, Aufgaben und fachspezifischen Zuständigkeiten und Kompetenzen der Dienststellen werden in besonderen Dienstordnungen geregelt.
-§ 11
-Organigramm
-1
-Das Organigramm gemäss Anhang I bildet integrierender Bestandteil dieser
-Dienstordnung.
-§ 12
-Schlussbestimmungen
-1
-Die Dienstordnung vom 22. Dezember 1998 1) der Bildungs-, Kultur- und
-Sportdirektion wird aufgehoben.
+Das Generalsekretariat wird zur Erfüllung seiner Aufgaben unterstützt durch
+die Fachbereiche Assistenz und Geschäftskoordination.
 2
-Diese Dienstordnung tritt rückwirkend am 1. Januar 2013 in Kraft.
 
-Anhang: Organigramm
-
-1) GS 33.549, SGS 146.11
+§ 12
+Aufgaben
+1
+Das Generalsekretariat (GS) hat folgende Aufgaben:
+a.
+umfassende Führungsunterstützung der Direktionsvorsteherin oder des
+Direktionsvorstehers;
+b.
+Beratung und Unterstützung der Dienststellen und Schulen.
+2
+Es hat Fachweisungskompetenz gegenüber den Dienststellen.
+3
+Das GS ist in Zusammenarbeit mit den Dienststellen für eine Gesamtsicht in
+den Geschäftsbereichen der BKSD und in direktionsübergreifenden Geschäften besorgt, insbesondere ist es Planungs-, Koordinations-, Qualitätssicherungs- und Prozesscontrollingsstelle der Direktion.
+4
+Zudem ist das GS zuständig für alle der Direktion zugewiesenen oder in deren Vollzugsbereich fallenden Geschäfte, soweit diese nicht einer anderen
+Dienststelle übertragen werden. Insbesondere verantwortet es bildungsstufenübergreifend:
+a.
+die Schulinformatik;
+b.
+die Schulabkommen;
+c.
+Bildungsprojekte und das Bildungsmonitoring.
+2.3 Dienststelle Amt für Kind, Jugend und Behindertenangebote (AKJB)
+§ 13
+Organisation
+1
+Das Amt für Kind, Jugend und Behindertenangebote (AKJB) gliedert sich in:
+a.
+die Hauptabteilung Kind und Jugend;
+b.
+die Hauptabteilung Behindertenangebote.
+§ 14
+Aufgaben
+1
+Das AKJB ist zuständig für die Planung, die Entwicklung, das Gewährleisten,
+die Qualitätssicherung und die Wirtschaftlichkeit des Leistungsangebots für
+Kinder, Jugendliche und Menschen mit Behinderung. Es finanziert, fördert, koordiniert und erbringt Leistungen für Kinder, Jugendliche und Menschen mit
+Behinderung.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 38.0001
-
-146.11
+GS 2021.118
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-15.01.2013
-
-01.01.2013
-
-Erlass
-
-Erstfassung
-
-GS 38.0001
-
-19.12.2017
-
-01.01.2018
-
-Ingress
-
-geändert
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 1 Abs. 2
-
-eingefügt
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1
-
-geändert
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. a.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. b.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. c.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. d.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. e.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. f.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. g.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. h.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. i.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. j.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 2
-
-aufgehoben
-
-GS 2017.086
+146.11
+
+Es ist die Verbindungsstelle gemäss Art. 10 der Interkantonalen Vereinbarung
+für soziale Einrichtungen (IVSE) vom 13. Dezember 20028), die Verbindungsstelle zum Bundesamt für Justiz, Sektion Straf- und Massnahmenvollzug gemäss Art. 26 der Verordnung über die Leistungen des Bundes für den Strafund Massnahmenvollzug (LSMV) vom 21. November 20079) sowie die Ansprechstelle für die Kinder- und Jugendpolitik gegenüber dem Bundesamt für
+Sozialversicherungen gemäss Art. 23 der Verordnung über die Förderung der
+ausserschulischen Arbeit mit Kindern und Jugendlichen (KJFV) vom 17. Oktober 201210).
+2
+
+2.3.1 Hauptabteilung Kind und Jugend
+§ 15
+Hauptabteilung Kind und Jugend
+1
+Die Hauptabteilung Kind und Jugend verantwortet die von Bund und Kanton
+der Direktion übertragenen Aufgaben in den Bereichen stationäre und ambulante Kinder- und Jugendhilfe, Schulsozialarbeit, Beratung, familien- und schulergänzende Kinderbetreuung, Kinder- und Jugendförderung, frühe Förderung
+sowie die Koordination und Entwicklung der Kinder- und Jugendhilfe.
+2
+Die Aufgaben der Hauptabteilung Kind und Jugend ergeben sich insbesondere:
+a.
+für die stationäre Kinder- und Jugendhilfe aus dem Gesetz über die
+Sozial- und die Jugendhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 200111)
+und der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 201312), dem Bundesgesetz über die Leistungen des Bundes für den
+Straf- und Massnahmenvollzug vom 5. Oktober 198413) und der Verordnung über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMV) vom 21. November 200714) sowie der Interkantonalen
+Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 200215)
+sowie der Verordnung über die Aufnahme von Pflegekindern (PAVO) vom
+19. Oktober 197716);
+b.
+für die stationären Bildungsangebote und die Beratung aus dem Bildungsgesetz vom 6. Juni 200217), der Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung (Vo
+SoPä) vom 22. Juni 202118) sowie der Interkantonalen Vereinbarung für
+soziale Einrichtungen (IVSE) vom 13. Dezember 200219);
+8) SGS 855.2
+9) SR 341.1
+10) SR 446.11
+11) SGS 850
+12) SGS 850.15
+13) SR 341
+14) SR 341.1
+15) SGS 855.2
+16) SR 211.222.338
+17) SGS 640
+18) SGS 640.71
+19) SGS 855.2
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 38.0001
-
-146.11
+GS 2021.118
 
 7
 
-Änderungstabelle - Nach Artikel
+146.11
+
+c.
+
+für die ambulante Kinder- und Jugendhilfe aus dem Gesetz über die
+Sozial- und die Jugendhilfe (SHG) vom 21. Juni 200120) und der Verordnung über die Kinder- und Jugendhilfe vom 3. Dezember 201321);
+für die Frühe Förderung aus dem Bildungsgesetz vom 6. Juni 200222) und
+der Verordnung über die Spezielle Förderung, die Sonderschulung und
+die heilpädagogische Früherziehung (Vo SoPä) vom 22. Juni 202123);
+für die Bewilligung und Beaufsichtigung von Heimen für Kinder und Jugendliche sowie von familien- und schulergänzender Kinderbetreuung sowie die Aufsicht über die Dienstleistungsangebote in der Familienpflege
+aus der eidgenössischen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 197724) und der
+Verordnung über die Bewilligung und Beaufsichtigung von Heimen (Heimverordnung) vom 25. September 200125);
+für die familien- und schulergänzende Kinderbetreuung aus dem Gesetz
+über die familienergänzende Kinderbetreuung vom 21. Mai 201526) und
+der Verordnung über die familienergänzende Kinderbetreuung vom
+13. Dezember 201627);
+für die Schulsozialarbeit aus dem Bildungsgesetz vom 6. Juni 200228), der
+Verordnung über den Schulsozialdienst auf der Primarstufe vom
+23. März 202129) und der Verordnung über den Schulsozialdienst auf der
+Sekundarstufe I und II vom 16. März 200430);
+für die Kinder- und Jugendförderung aus dem Bundesgesetz über die
+Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen
+(Kinder- und Jugendförderungsgesetz, KJFG) vom 30. September 201131)
+und der Verordnung über die Förderung der ausserschulischen Arbeit mit
+Kindern und Jugendlichen (Kinder- und Jugendförderungsverordnung,
+KJFV) vom 17. Oktober 201232).
+
+d.
+e.
+
+f.
+
+g.
+
+h.
+
+20) SGS 850
+21) SGS 850.15
+22) SGS 640
+23) SGS 640.71
+24) SR 211.222.338
+25) SGS 850.14
+26) SGS 852
+27) SGS 852.11
+28) SGS 640
+29) SGS 645.30
+30) SGS 645.31
+31) SR 446.1
+32) SR 446.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+8
+
+146.11
+
+2.3.2 Hauptabteilung Behindertenangebote
+§ 16
+Aufgaben
+1
+Die Hauptabteilung Behindertenangebote ist verantwortlich für die Gewährleistung der sozialen Teilhabe von Personen mit Behinderung mit wirksamen,
+zweckmässigen und wirtschaftlich erbrachten Leistungen. Sie vollzieht dabei
+die Vorgaben des eidgenössischen Rechts, ergänzt dieses im Rahmen seiner
+Zielsetzungen und gestützt auf das kantonale Recht, insbesondere durch die
+Regelung von ambulanten und weiteren Leistungen sowie für die Ermittlung
+des behinderungsbedingten Bedarfs. Sie organisiert Fahrten von mobilitätseingeschränkten Personen, die die öffentlichen Verkehrsmittel nicht selbstständig
+benutzen können, und vergünstigt diese mit Beiträgen.
+2
+Die Aufgaben der Hauptabteilung Behindertenangebote ergeben sich insbesondere:
+a.
+für Leistungen von Heimen, Werk- und Tagesstätten aus dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden
+Personen (IFEG) vom 6. Oktober 200633), der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 200234), dem
+Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung (ELG) vom 6. Oktober 200635), dem Gesetz
+über die Behindertenhilfe (Behindertenhilfegesetz, BHG) vom 29. September 201636) und der Verordnung über die Behindertenhilfe (BHV) vom
+6. Dezember 201637);
+b.
+für die Ermittlung des individuellen Bedarfs, ambulante und weitere Leistungen aus dem Gesetz über die Behindertenhilfe (Behindertenhilfegesetz, BHG) vom 29. September 201638) und der Verordnung über die Behindertenhilfe (BHV) vom 6. Dezember 201639);
+c.
+für die Fahrten von mobilitätseingeschränkten Personen aus der Vereinbarung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen vom 25. August 201540) und der Verordnung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen vom
+5. Juli 201641).
+
+33) SR 831.26
+34) SGS 855.2
+35) SR 831.30
+36) SGS 853
+37) SGS 853.11
+38) SGS 853
+39) SGS 853.11
+40) SGS 480.111
+41) SGS 480.112
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+9
+
+146.11
+
+2.4 Dienststelle Amt für Kultur (AfK)
+§ 17
+Organisation
+1
+Das Amt für Kultur (AfK) gliedert sich in:
+a.
+die Hauptabteilung Römerstadt Augusta Raurica;
+b.
+die Hauptabteilung Archäologie und Kantonsmuseum;
+c.
+die Hauptabteilung Kulturförderung;
+d.
+die Hauptabteilung Kantonsbibliothek.
+§ 18
+Aufgaben
+1
+Das Amt für Kultur setzt die Kulturförderung des Kantons Basel-Landschaft,
+insbesondere die Erhaltung und Pflege des kulturellen Erbes, die Förderung
+des zeitgenössischen Kunst- und Kulturschaffens, die Bereitstellung eines kulturellen Grundangebots zugunsten der Bevölkerung sowie die Vermittlung und
+den Austausch von Kultur in der Öffentlichkeit, um.
+2.4.1 Hauptabteilung Augusta Raurica
+§ 19
+1
+Die Aufgaben der Hauptabteilung Augusta Raurica ergeben sich aus dem
+Gesetz über die Kulturförderung (Kulturförderungsgesetz, KFG BL) vom 4. Juni
+201542), der Verordnung über die Kulturförderung (Kulturförderverordnung,
+KFV) vom 20. Dezember 201643), dem Gesetz über den Schutz und die Erforschung von archäologischen Stätten und Objekten (Archäologiegesetz, ArchG)
+vom 11. Dezember 200244) und dem Vertrag über die Römerstadt Augusta
+Raurica (Römervertrag) vom 24. März 199845).
+2
+Zudem nimmt sie die Koordination, Kooperation und Information in fachspezifischen musealen und archäologischen Aufgaben mit den zuständigen Stellen
+des Bundes, der Kantone sowie gegebenenfalls des Auslands wahr.
+
+42) SGS 600
+43) SGS 600.11
+44) SGS 793
+45) SGS 792.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+10
+
+146.11
+
+2.4.2 Hauptabteilung Archäologie und Museum
+§ 20
+Aufgaben
+1
+Die Aufgaben der Hauptabteilung Archäologie und Museum ergeben sich aus
+dem Gesetz über die Kulturförderung (Kulturförderungsgesetz, KFG BL) vom
+4. Juni 201546), der Verordnung über die Kulturförderung (Kulturförderverordnung, KFV) vom 20. Dezember 201647) und dem Gesetz über den Schutz und
+die Erforschung von archäologischen Stätten und Objekten (Archäologiegesetz, ArchG) vom 11. Dezember 200248).
+2
+Zudem nimmt sie die Koordination, Kooperation und Information in fachspezifischen musealen und archäologischen Aufgaben mit den zuständigen Stellen
+des Bundes, der Kantone sowie gegebenenfalls des Auslands wahr.
+2.4.3 Hauptabteilung Kulturförderung
+§ 21
+Aufgaben
+1
+Die Aufgaben der Hauptabteilung Kulturförderung ergeben sich aus dem Gesetz über die Kulturförderung (Kulturförderungsgesetz, KFG BL) vom 4. Juni 201549) und der Verordnung über die Kulturförderung (Kulturförderverordnung, KFV) vom 20. Dezember 201650).
+2
+Sie ist Ansprechstelle für alle Fragen im zeitgenössische Kunst- und Kulturförderbereich. Insbesondere nimmt sie die ihr im Gesetz über die Kulturförderung und der Verordnung über die Kulturförderung zugewiesenen Aufgaben
+wahr. Zudem berät sie Gesuchsteller und Gesuchstellerinnen hinsichtlich ihrer
+Projekteingaben und setzt sich für Massnahmen der Strukturförderung zugunsten von Kunst- und Kulturschaffenden ein.
+2.4.4 Hauptabteilung Kantonsbibliothek
+§ 22
+Aufgaben
+1
+Die Aufgaben der Hauptabteilung Kantonsbibliothek ergeben sich aus dem
+Gesetz über die Kulturförderung (Kulturförderungsgesetz, KFG BL) vom 4. Juni 201551) und der Verordnung über die Kulturförderung (Kulturförderverordnung, KFV) vom 20. Dezember 201652).
+2
+Zudem nimmt sie die Koordination, Kooperation und Information in fachspezifischen bibliothekarischen Aufgaben mit den zuständigen Stellen des Bundes,
+der Kantone sowie gegebenenfalls des Auslands wahr.
+46) SGS 600
+47) SGS 600.11
+48) SGS 793
+49) SGS 600
+50) SGS 600.11
+51) SGS 600
+52) SGS 600.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+11
+
+146.11
+
+2.5 Dienststelle Amt für Volksschulen (AVS)
+§ 23
+Organisation
+1
+Das Amt für Volksschulen gliedert sich in:
+a.
+die Hauptabteilung Aufsicht und Qualität;
+b.
+die Hauptabteilung Betrieb und Weiterbildung;
+c.
+die Hauptabteilung Sonderpädagogik;
+d.
+die Hauptabteilung Schulpsychologischer Dienst;
+e.
+die Abteilung Support.
+§ 24
+Aufgaben
+1
+Das AVS ist die kantonale Behörde für Volksschulen, die Ansprechstelle für
+die Schulräte und Schulleitungen sowie die fachlich unabhängige kantonale
+Fachstelle für schulpsychologische Fragestellungen.
+2
+Ihm obliegt insbesondere die Verantwortung für schulbetriebliche, pädagogische und sonderpädagogische Belange sowie für die Steuerung von Aufsicht,
+Qualität, Entwicklung, Betrieb und Weiterbildung der Volksschule im Hinblick
+auf eine optimale Begleitung, Koordination und Weiterentwicklung der Volksschule auf kantonaler Ebene sowie der schulpsychologischen Beratung für alle
+Schulstufen.
+3
+Ihm sind die Sekundarschulen und die kantonalen Sonderschulen unterstellt.
+2.5.1 Hauptabteilung Aufsicht und Qualität
+§ 25
+Aufgaben
+1
+Die Hauptabteilung Aufsicht und Qualität ist zuständig für die kantonale Aufsicht über die Volksschule (Kindergarten, Primarschule, Sekundarschule), die
+Musikschulen sowie die Privatschulen und die private Schulung.
+2
+Ihre Aufgaben ergeben sich insbesondere aus dem Bildungsgesetz vom
+6. Juni 200253), der Verordnung für den Kindergarten und die Primarschule vom
+13. Mai 200354), der Verordnung für die Sekundarschule vom 13. Mai 200355),
+der Verordnung für die Musikschule vom 13. Mai 200356), der Verordnung über
+die Privatschulen und die private Schulung vom 26. Juni 201857) und der Verordnung über die schulische Laufbahn (Laufbahnverordnung) vom 11. Juni 201358).
+
+53) SGS 640
+54) SGS 641.11
+55) SGS 642.11
+56) SGS 640.41
+57) SGS 640.43
+58) SGS 640.21
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+12
+
+146.11
+
+2.5.2 Hauptabteilung Betrieb und Weiterbildung
+§ 26
+Aufgaben
+1
+Die Hauptabteilung Betrieb und Weiterbildung ist zuständig für alle schulbetrieblichen, pädagogischen und weiterbildnerischen Belange der Primarstufe
+und der Sekundarstufe I, jedoch ohne Sonderschulen, sowie für alle schulbetrieblichen und pädagogischen Angelegenheiten der Musikschulen, soweit diese durch Gesetz oder Verordnung nicht anderen Organen übertragen sind.
+2
+Ihre Aufgaben ergeben sich insbesondere aus dem Bildungsgesetz vom
+6. Juni 200259), der Verordnung für den Kindergarten und die Primarschule vom
+13. Mai 200360), der Verordnung für die Sekundarschule vom 13. Mai 200361),
+der Verordnung für die Musikschule vom 13. Mai 200362), der Verordnung über
+die Privatschulen und die private Schulung vom 26. Juni 201863), der Verordnung über die schulische Laufbahn (Laufbahnverordnung) vom 11. Juni 201364)
+und der Verordnung für die Schulleitung und die Schulsekretariate vom
+13. Mai 200365).
+2.5.3 Hauptabteilung Sonderpädagogik
+§ 27
+Aufgaben
+1
+Die Hauptabteilung Sonderpädagogik ist zuständig für alle sonderpädagogischen Belange der Volksschule soweit diese durch Gesetz und Verordnung
+nicht anderen Organen übertragen sind.
+2
+Ihre Aufgaben ergeben sich insbesondere aus dem Bildungsgesetz vom
+6. Juni 200266), der Verordnung für den Kindergarten und die Primarschule vom
+13. Mai 200367), der Verordnung für die Sekundarschule vom 13. Mai 200368),
+der Verordnung über die Spezielle Förderung, die Sonderschulung und die
+heilpädagogische Früherziehung (Verordnung Sonderpädagogik, Vo SoPä)
+vom 22. Juni 202169), der Verordnung über die Privatschulen und die private
+Schulung vom 26. Juni 201870), der Verordnung über die schulische Laufbahn
+(Laufbahnverordnung) vom 11. Juni 201371) und der Verordnung für die Schulleitung und die Schulsekretariate vom 13. Mai 200372).
+
+59) SGS 640
+60) SGS 641.11
+61) SGS 642.11
+62) SGS 640.41
+63) SGS 640.43
+64) SGS 640.21
+65) SGS 647.12
+66) SGS 640
+67) SGS 641.11
+68) SGS 642.11
+69) SGS 640.71
+70) SGS 640.43
+71) SGS 640.21
+72) SGS 647.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+13
+
+146.11
+
+2.5.4 Hauptabteilung Schulpsychologischer Dienst
+§ 28
+Aufgaben
+1
+Die Hauptabteilung Schulpsychologischer Dienst (SPD) berät als fachlich unabhängige, kantonale Fachstelle Schülerinnen und Schüler und deren Eltern,
+Lehrerinnen und Lehrer sowie Schulbehörden in Schul- und Entwicklungsfragen.
+2
+Ihre Aufgaben ergeben sich insbesondere aus dem Bildungsgesetz vom
+6. Juni 200273), der Verordnung für den Kindergarten und die Primarschule vom
+13. Mai 200374), der Verordnung für die Sekundarschule vom 13. Mai 200375),
+der Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)
+vom 13. Mai 200376), der Verordnung für die Berufsbildung vom
+17. März 200977), der Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung (Verordnung Sonderpädagogik, Vo SoPä) vom 22. Juni 202178), der Verordnung über die schulische
+Laufbahn (Laufbahnverordnung) vom 11. Juni 201379) und der Verordnung
+über den Schulpsychologischen Dienst vom 22. April 200880).
+2.5.5 Abteilung Support
+§ 29
+Aufgaben
+1
+Die Abteilung Support ist zuständig für die Bereiche Finanzen, Steuerung und
+Prozessoptimierung, fachspezifische Sachbearbeitung, Information und
+Administration des AVS. Zudem unterstützt sie die Dienststellenleitung im
+Projektmanagement und in der Beratung von politischen Geschäften.
+
+73) SGS 640
+74) SGS 641.11
+75) SGS 642.11
+76) SGS 643.11
+77) SGS 681.11
+78) SGS 640.71
+79) SGS 640.21
+80) SGS 645.21
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+14
+
+146.11
+
+Ihre Aufgaben ergeben sich insbesondere aus dem Bildungsgesetz vom
+6. Juni 200281), der Verordnung für den Kindergarten und die Primarschule vom
+13. Mai 200382), der Verordnung für die Sekundarschule vom 13. Mai 200383),
+der Verordnung über die Spezielle Förderung, die Sonderschulung und die
+heilpädagogische Früherziehung (Verordnung Sonderpädagogik, Vo SoPä)
+vom 22. Juni 202184), der Verordnung über die Privatschulen und die private
+Schulung vom 26. Juni 201885), der Verordnung über die schulische Laufbahn
+(Laufbahnverordnung) vom 11. Juni 201386) und der Verordnung für die Schulleitung und die Schulsekretariate vom 13. Mai 200387).
+2
+
+2.6 Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH)
+§ 30
+Organisation
+1
+Die Dienststelle BMH gliedert sich in:
+a.
+die Hauptabteilung Berufsbildung;
+b.
+die Hauptabteilung Mittelschulen;
+c.
+die Hauptabteilung Hochschulen.
+§ 31
+Aufgaben
+1
+Die Dienststelle BMH ist zuständig für die Planung der Bildungspolitik in den
+Bereichen Berufsbildung, inklusive Berufsfachschulen, betriebliche Ausbildung,
+Laufbahn und Integration sowie Ausbildungsbeiträge, Mittelschulen und Hochschulen und verfolgt dazu die Entwicklungen auf kantonaler, eidgenössischer
+und internationaler Ebene.
+2
+Sie vertritt die Berufsbildung, Mittelschulen sowie Hochschulen in der Öffentlichkeit und gegenüber den Behörden, setzt die Entscheide der vorgesetzten
+Behörde um und koordiniert die schulübergreifenden Geschäfte der Berufsbildung, Mittel- und Hochschulen des Kantons.
+3
+Sie ist zuständig für die Koordination, Planung und Weiterentwicklung der
+Berufsbildung, Mittelschulen und Hochschulen inklusive der Allgemeinen Weiterbildung in pädagogischen, organisatorischen, personellen, qualitativen,
+administrativen und finanziellen Belangen.
+
+81) SGS 640
+82) SGS 641.11
+83) SGS 642.11
+84) SGS 640.71
+85) SGS 640.43
+86) SGS 640.21
+87) SGS 647.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+15
+
+146.11
+
+2.6.1 Hauptabteilung Berufsbildung
+§ 32
+Aufgaben
+1
+Die Hauptabteilung Berufsbildung verantwortet die von Bund und Kanton der
+Direktion übertragenen Aufgaben in den Bereichen Berufsbildung, Berufs-, Studien- und Laufbahnberatung, Berufsintegration und Ausrichtung von Ausbildungsbeiträgen.
+2
+Ihre Aufgaben ergeben sich insbesondere:
+a.
+betreffend die berufliche Grundbildung und die höhere Berufsbildung aus
+dem Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG)
+vom 13. Dezember 200288) mit sämtlichen Ausführungserlassen und Rahmenlehrplänen, dem Bundesgesetz über die Weiterbildung (WeBiG) vom
+20. Juni 201489), dem Bildungsgesetz vom 6. Juni 200290), der Verordnung
+für die Berufsbildung vom 17. März 200991) und weiteren, die berufliche
+Grundbildung betreffenden, kantonalen Erlassen sowie interkantonalen
+Vereinbarungen;
+b.
+betreffend die Brückenangebote und die Berufsintegration aus dem Bildungsgesetz vom 6. Juni 200292) und der Verordnung für die Berufsbildung vom 17. März 200993);
+c.
+betreffend die Ausbildungsbeiträge aus dem Gesetz über Ausbildungsbeiträge vom 5. Dezember 199494), der Verordnung zum Gesetz über Ausbildungsbeiträge vom 23. Mai 199595) sowie interkantonalen Vereinbarungen;
+d.
+betreffend die Berufs-, Studien- und Laufbahnberatung aus dem Bundesgesetz über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 200296) mit sämtlichen Ausführungserlassen, dem Bildungsgesetz
+vom 6. Juni 200297), der Verordnung für die Berufsbildung vom
+17. März 200998) und weiteren kantonalen Erlassen.
+3
+Der Hauptabteilung Berufsbildung sind die kantonalen Berufsfachschulen unterstellt.
+4
+Bei den Berufsfachschulen in privatrechtlicher Trägerschaft übt sie die Aufsicht aus.
+
+88) SR 412.10
+89) SR 419.1
+90) SGS 640
+91) SGS 681.11
+92) SGS 640
+93) SGS 681.11
+94) SGS 365
+95) SGS 365.11
+96) SR 412.10
+97) SGS 640
+98) SGS 681.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+16
+
+146.11
+
+2.6.2 Hauptabteilung Mittelschulen
+§ 33
+Aufgaben
+1
+Die Hauptabteilung Mittelschulen ist zuständig für die Planung der Bildungspolitik im Bereich der Gymnasien (Maturitätsschulen und Fachmittelschulen) im
+kantonalen, eidgenössischen, und internationalen Kontext sowie für die Koordination, Planung und Weiterentwicklung der Gymnasien in pädagogischen, organisatorischen, personellen, administrativen und finanziellen Belangen.
+2
+Ihr sind die kantonalen Gymnasien unterstellt.
+3
+Ihre Aufgaben ergeben sich insbesondere aus der Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 199599), dem Bildungsgesetz vom 6. Juni 2002100), der Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule) vom 13. Mai 2003101) und weiteren, die Mittelschulen betreffenden, kantonalen Erlassen, interkantonalen Vereinbarungen und Reglementen.
+2.6.3 Hauptabteilung Hochschulen
+§ 34
+Aufgaben
+1
+Die Hauptabteilung Hochschulen ist zuständig für die Trägerschaftsverantwortung für die Universität Basel, für die Fachhochschule Nordwestschweiz
+und für das Swiss Tropical and Public Health Institute sowie für die finanzielle
+Unterstützung der Stiftung Volkshochschule.
+2
+Die Hauptabteilung Hochschulen ist im Weiteren zuständig für die Allgemeine
+Weiterbildung.
+3
+Ihre Aufgaben ergeben sich insbesondere aus:
+a.
+dem Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und
+-koordinationsgesetz, HFKG) vom 30. September 2011102) mit sämtlichen
+Ausführungserlassen, dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität
+Basel vom 27. Juni 2006103), dem Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW) vom 9. November 2004104), dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die
+gemeinsame Trägerschaft des Schweizerischen Tropen- und Public
+Health-Instituts vom 5. April 2016105) sowie weiteren interkantonalen Vereinbarungen den Hochschulbereich betreffend;
+99) SR 413.11
+100)SGS 640
+101)SGS 643.11
+102)SR 414.20
+103)SGS 664.1
+104)SGS 649.22
+105)SGS 665.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+17
+
+146.11
+
+b.
+
+dem Bundesgesetz über die Weiterbildung (WeBiG) vom 20. Juni 2014106)
+und dem Bundesgesetz über die Ausländerinnen und Ausländer und über
+die Integration (Ausländer- und Integrationsgesetz, AIG) vom 16. Dezember 2005107) mit ihren sämtlichen Ausführungserlassen, dem Bildungsgesetz vom 6. Juni 2002108), der Verordnung über die Allgemeine Weiterbildung Basel-Landschaft (AWeBiV BL) vom 28. November 2017109), dem
+Gesetz über die Einführung der Integrationsbestimmungen des Bundesgesetzes über die Ausländerinnen und Ausländer (Integrationsgesetz)
+vom 19. April 2007110), der Verordnung zum Integrationsgesetz (Integrationsverordnung) vom 18. Dezember 2007111) und dem Stiftungsstatut der
+Stiftung Volkshochschule und Senioren-Universität beider Basel
+(VHS BB) vom 28. August 2002112) die Allgemeine Weiterbildung betreffend.
+
+2.7 Dienststelle Sportamt
+§ 35
+Organisation
+1
+Das Sportamt gliedert sich in die folgenden Abteilungen:
+a.
+Dienstleistungen und Anlässe;
+b.
+Sportförderung.
+§ 36
+Aufgaben
+1
+Das Sportamt besorgt alle Aufgaben und Geschäfte, die der Direktion auf
+dem Gebiet der Sportförderung im Allgemeinen, der Sportpolitik und der Sportentwicklung, insbesondere im Bereich des Kinder-, Jugend- und Erwachsenensports, und des Swisslos Sportfonds übertragen sind.
+2
+Seine Aufgaben ergeben sich aus dem Gesetz über die Sportförderung vom
+7. März 1991113), der Verordnung über die Sportförderung vom 9. Februar 2021114), der Verordnung über den Swisslos Sportfonds vom 21. Januar 2020115) und dem Bundesgesetz über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG) vom 17. Juni 2011116).
+
+106)SR 419.1
+107)SR 142.20
+108)SGS 640
+109)SGS 691.11
+110)SGS 114
+111)SGS 114.11
+112)SGS 664.155
+113)SGS 630
+114)SGS 630.11
+115)SGS 369.11
+116)SR 415.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+146.11
+
+18
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+14.12.2021
+
+01.01.2022
+
+Erlass
+
+Erstfassung
+
+GS 2021.118
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.118
+
+146.11
+
+19
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -415,154 +900,42 @@ Publiziert mit
 
 Erlass
 
-15.01.2013
+14.12.2021
 
-01.01.2013
+01.01.2022
 
 Erstfassung
 
-GS 38.0001
-
-Ingress
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.086
-
-§ 1 Abs. 2
-
-19.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.086
-
-§ 2 Abs. 1
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. a.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. b.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. c.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. d.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. e.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. f.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. g.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. h.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. i.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. j.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 2
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
+GS 2021.118
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 38.0001
+GS 2021.118
+
+SGS 146.11 – Anhang 1
+
+Bildungs-, Kultur- und Sportdirektion des Kantons Basel-Landschaft
+2022
+
+Direktionsvorsteherin
+
+General-
+
+Amt für
+Volksschulen
+
+Berufsbildung,
+Mittelschulen
+und Hochschulen
+
+Amt für Kind,
+Jugend und
+
+Amt für Kultur
+
+Sportamt
+
+angebote
+
+Stand: 01/2022
+Stab Personal
