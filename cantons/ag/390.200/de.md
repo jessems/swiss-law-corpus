@@ -3,505 +3,279 @@ jurisdiction: "AG"
 number: "390.200"
 title: "Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/193684/de"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/390.200/versions/3648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1396"
-format: "pdf"
+format: "lexwork"
 ---
 
 390.200
 
-Einführungsgesetz zum Tierseuchengesetz (EG TSG)
-Vom 6. Mai 2008 (Stand 1. Januar 2016)
+Einführungsgesetz zum Tierseuchengesetz
+
+(EG TSG)
+
+Vom 06.05.2008 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 59 Abs. 1 des Tierseuchengesetzes (TSG) vom 1. Juli 1966 1),
-Art. 42 der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP)
-vom 23. Juni 2004 2) sowie §§ 27, 41 Abs. 1 und 44 der Kantonsverfassung,
+
+gestützt auf Art. 59 Abs. 1 des Tierseuchengesetzes (TSG) vom 1. Juli 1966[^1], Art. 42 der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 23. Juni 2004[^2] sowie §§ 27, 41 Abs. 1 und 44 der Kantonsverfassung,
+
 beschliesst:
 
-1. Allgemeines
-§ 1
-Zweck
-1
-Dieses Gesetz regelt
-a)
-den Vollzug der eidgenössischen Tierseuchengesetzgebung,
-b)
-die Organisation im Bereich der Tierseuchenbekämpfung,
-c)
-Zuständigkeiten, Kostentragung und Finanzierung in den Bereichen der Tierseuchenbekämpfung und der Entsorgung tierischer Nebenprodukte.
+# 1. Allgemeines
 
-2. Tierseuchenbekämpfung
-§ 2
-Zuständigkeit und Organisation
-1
-Das zuständige Departement vollzieht unter der Aufsicht des Regierungsrats die
-eidgenössische Tierseuchengesetzgebung und trifft die dafür erforderlichen Massnahmen.
-2
-Der Regierungsrat regelt nach den Vorgaben des Bundes Organisation und Aufgaben der Vollzugsorgane.
-3
-Der Regierungsrat regelt im Rahmen von § 3 die Entschädigung bei Nutztierverlusten.
-1)
-2)
+###### § 1 Zweck
 
-SR 916.40
-SR 916.441.22
+<sup>1</sup> Dieses Gesetz regelt
 
-* Änderungstabellen am Schluss des Erlasses
-2008 S. 438
+- a) den Vollzug der eidgenössischen Tierseuchengesetzgebung,
+- b) die Organisation im Bereich der Tierseuchenbekämpfung,
+- c) Zuständigkeiten, Kostentragung und Finanzierung in den Bereichen der Tierseuchenbekämpfung und der Entsorgung tierischer Nebenprodukte.
 
-1
+# 2. Tierseuchenbekämpfung
 
-390.200
-§ 3
-Entschädigungen
-1
-Eine Entschädigung bei Nutztierverlusten wird geleistet
-a)
-bei Tierseuchen, die gemäss Bundesrecht entschädigungspflichtig sind,
-b)
-bei Tierseuchen gemäss den Bestimmungen des Bundesrechts, für die der Regierungsrat eine Entschädigungspflicht vorsieht,
-c)
-in Härtefällen.
-2
-Anspruch auf Entschädigung gemäss Absatz 1 lit. b und c besteht nur, wenn Tierhalterbeiträge entrichtet werden.
-3
-Der Regierungsrat regelt die Bemessung der Entschädigungen und das Verfahren.
-§ 4
-Lastenverteilung; Grundsatz
-1
-Die jährlich anfallenden Kosten der Tierseuchenbekämpfung werden zu 50 % vom
-Kanton unter Anrechnung der vom Bund geleisteten Beiträge getragen. 50 % der
-Kosten werden über Tierhalterbeiträge gedeckt. *
-§ 5
-Tierhalterbeiträge
-1
-Halterinnen und Halter von Nutztieren leisten jährlich einen Tierhalterbeitrag.
-2
-Als Nutztiere gelten
-a)
-Tiere der Rinder-, Schweine-, Schaf- und Ziegengattung,
-b)
-Tiere der Pferdegattung,
-c)
-Bisons, Hirsche, Lamas, Alpakas,
-d)
-Nutzgeflügel,
-e)
-Nutzkaninchen,
-f)
-Bienenvölker,
-g)
-gewerbsmässig gezüchtete Fische.
-3
-Der Tierhalterbeitrag wird soweit möglich pro Grossvieheinheit (GVE) erhoben
-und beträgt höchstens Fr. 10.– pro Jahr und GVE. Der Mindestbeitrag pro Tierhalte rin oder Tierhalter beträgt unter Vorbehalt von Absatz 4 lit. c Fr. 20.–.
-4
-Der Regierungsrat
-a)
-legt im Rahmen der grundsätzlichen Lastenverteilung gemäss § 4 die Höhe
-des Tierhalterbeitrags pro GVE fest,
-b)
-legt in Anlehnung an Absatz 3 die Bemessungsgrundlagen für Nutztiere, die
-sich nicht als GVE abbilden lassen, fest,
-c)
-legt fest, unter welchen Voraussetzungen auf einen Mindestbeitrag für Bienenvölker verzichtet werden kann,
-d)
-kann für die Beitragspflicht einen Mindestbestand an Nutztieren festlegen,
-e)
-legt die Modalitäten für den zur Beitragsberechnung massgebenden Tierbestand fest,
-f)
-kann weitere Nutztiere der Beitragspflicht unterstellen.
-5
-Mit Zustimmung der beitragspflichtigen Personen können Tierhalterbeiträge mit
-zugesicherten landwirtschaftsrechtlichen Ansprüchen verrechnet werden.
+###### § 2 Zuständigkeit und Organisation
 
-2
+<sup>1</sup> Das zuständige Departement vollzieht unter der Aufsicht des Regierungsrats die eidgenössische Tierseuchengesetzgebung und trifft die dafür erforderlichen Massnahmen.
 
-390.200
-§ 6*
+<sup>2</sup> Der Regierungsrat regelt nach den Vorgaben des Bundes Organisation und Aufgaben der Vollzugsorgane.
 
-…
+<sup>3</sup> Der Regierungsrat regelt im Rahmen von § 3 die Entschädigung bei Nutztierverlusten.
 
-§ 7
-Finanzierung *
-1
-Für die Tierseuchenbekämpfung werden zweckgebundene Erträge gemäss § 15
-Abs. 2 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1) im Globalbudget verwendet. *
-2
-…*
-3
-…*
-§ 8
-Verwendung der zweckgebundenen Erträge *
-1
-Die zweckgebundenen Erträge werden verwendet für *
-a)
-Entschädigung bei Nutztierverlusten gemäss § 3,
-b)
-Kosten der Entsorgung infolge einer Tierseuche umgestandener Tiere,
-c) * Entschädigungen an Personen, die zur Bekämpfung von Tierseuchen eingesetzt werden,
-d)
-Probeerhebungen und Laboruntersuchungen,
-e)
-Fahrzeuge, Geräte und weiteres Material, die für die Bekämpfung von Tierseuchen benötigt werden,
-f)
-aus dem Vertrag mit einer Entsorgungsfirma vom Kanton zu übernehmende
-Kosten, soweit sie nicht von Gemeinden oder Dritten getragen werden müssen,
-g)
-Beiträge an Tiergesundheitsdienste im Rahmen des Bundesrechts oder aufgrund eines entsprechenden Beschlusses des Regierungsrats,
-h)
-sämtliche übrigen zur Tierseuchenbekämpfung notwendigen Massnahmen, soweit dafür nicht Dritte aufzukommen haben.
-2
-Der Regierungsrat kann durch Verordnung weitere Massnahmen bezeichnen, die
-aus den zweckgebundenen Erträgen finanziert werden. Diese müssen in einem unmittelbaren Zusammenhang mit der Tierseuchenbekämpfung stehen. *
-§ 9
-Zweckgebundener Ertrag *
-1
-Als zweckgebundener Ertrag innerhalb des Globalbudgets gelten *
-a) * Beiträge von Bund und Kanton entsprechend den jährlichen Einnahmen gemäss Litera b,
-b)
-Tierhalterbeiträge gemäss § 5,
-c) * …
-d)
-Erlöse aus der Verwertung jener Tiere, für die der Kanton eine Entschädigung
-bezahlt,
-e)
-alle weiteren Gebühren, die im Zusammenhang mit der Tierseuchenbekämpfung erhoben werden.
+###### § 3 Entschädigungen
 
-1)
+<sup>1</sup> Eine Entschädigung bei Nutztierverlusten wird geleistet
 
-SAR 612.300
+- a) bei Tierseuchen, die gemäss Bundesrecht entschädigungspflichtig sind,
+- b) bei Tierseuchen gemäss den Bestimmungen des Bundesrechts, für die der Regierungsrat eine Entschädigungspflicht vorsieht,
+- c) in Härtefällen.
 
-3
+<sup>2</sup> Anspruch auf Entschädigung gemäss Absatz 1 lit. b und c hat, wer Tierhalterbeiträge entrichtet. Ebenso Anspruch haben Imkerinnen und Imker, an deren Stelle der Kanton die Tierhalterbeiträge entrichtet. \*
 
-390.200
-2
+<sup>3</sup> Der Regierungsrat regelt die Bemessung der Entschädigungen und das Verfahren.
 
-Weist die Rücklage für die Tierseuchenbekämpfung einen Bestand von mehr als Fr.
-5 Mio. auf, nimmt der Regierungsrat Anpassungen bei den Beiträgen und Gebühren
-vor. *
-3
-Muss der Kanton aufgrund ausserordentlicher Umstände zusätzliche finanzielle
-Mittel für die Tierseuchenbekämpfung aufwenden, die durch die Rücklagen für die
-Tierseuchenbekämpfung nicht gedeckt werden können, nimmt der Regierungsrat
-Anpassungen bei den Beiträgen und Gebühren so vor, dass mittelfristig ein Ausgleich erreicht wird. Der Regierungsrat kann dazu den maximalen Beitragssatz gemäss § 5 Abs. 3 vorübergehend um 50 % überschreiten. Die Vorfinanzierung erfolgt
-durch Einlagen zulasten des entsprechenden Globalbudgets. *
+###### § 4 Lastenverteilung; Grundsatz
 
-3. Entsorgung tierischer Nebenprodukte
-§ 10
-Zuständigkeit
-1
-Die Gemeinden sind zuständig für die Entsorgung tierischer Nebenprodukte. Davon ausgenommen sind
-a)
-Aufgaben im Bereich der Entsorgung, die aufgrund der Bestimmungen dieses
-Gesetzes dem Kanton übertragen werden,
-b)
-die Entsorgungsverantwortung, die gemäss den Bestimmungen des Bundesrechts der Inhaberin oder dem Inhaber tierischer Nebenprodukte übertragen
-ist.
-2
-Sie sorgen allein oder zusammen mit anderen Gemeinden für den Bau, Betrieb und
-Unterhalt geeigneter Sammelstellen.
-§ 11
-Kostentragung
-1
-Die Gemeinden tragen im Rahmen ihrer Zuständigkeit sämtliche Kosten für Bau,
-Betrieb und Unterhalt der Sammelstellen sowie der Entsorgung.
-2
-Sie können verursachergerechte Gebühren erheben.
-3
-Sie vergüten dem Kanton die ihm aus der Vereinbarung mit einer Entsorgungsfirma
-entstandenen Entsorgungskosten nach Massgabe des verursachten Aufwands. Der
-Regierungsrat regelt hierzu die Einzelheiten. Er kann die Transportkosten ganz oder
-teilweise auf die Gemeinden nach Einwohnerzahl verteilen.
-§ 12
-Entsorgungsvereinbarung
-1
-Der Kanton schliesst nach Einbezug der Gemeinden mit einer oder mehreren Entsorgungsfirmen eine Vereinbarung über die Entsorgung tierischer Nebenprodukte ab.
-Die Gemeinden sind verpflichtet, diese Entsorgungsleistungen zu den vereinbarten
-Bedingungen zu nutzen.
-2
-Er trägt im Rahmen der Vereinbarung die Kosten für die Wartung und Amortisation
-der Infrastruktur für die Entsorgung im Seuchenfall.
+<sup>1</sup> Die jährlich anfallenden Kosten der Tierseuchenbekämpfung werden zu 50 % vom Kanton unter Anrechnung der vom Bund geleisteten Beiträge getragen. 50 % der Kosten werden über Tierhalterbeiträge gedeckt. \*
 
-4
+###### § 5 Tierhalterbeiträge
 
-390.200
-4. Weitere Bestimmungen
-§ 13
-Interkantonale Zusammenarbeit
-1
-Der Regierungsrat kann mit anderen Kantonen Verträge über die Zusammenarbeit
-zur Tierseuchenbekämpfung abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt.
-§ 14
-Datenaustausch
-1
-Mit der Tierseuchenbekämpfung beauftragte Vollzugsorgane sind berechtigt, die
-für einen wirksamen Vollzug der Tierseuchengesetzgebung notwendigen Informationen und Daten den zuständigen Behörden von Bund, Kantonen und Gemeinden weiterzugeben.
-2
-Der Datenaustausch kann auch Angaben über tierseuchenrechtlich begründete
-Straf- und Verwaltungsverfahren umfassen.
-§ 15
-Sanktionen
-1
-Bei wiederholter oder grober Missachtung von Bestimmungen oder Einzelverfügungen im Bereich der Tierseuchengesetzgebung durch die Tierhalterin oder den
-Tierhalter kann die zuständige kantonale Stelle ein Verbot für das Halten bestimmter
-Tiere anordnen.
-2
-Die Tiere können beschlagnahmt werden. Beschlagnahmte Tiere werden verkauft
-oder getötet. Der Verwertungserlös fällt nach Abzug der Verfahrenskosten der Tier halterin oder dem Tierhalter zu.
+<sup>1</sup> Halterinnen und Halter von Nutztieren leisten jährlich einen Tierhalterbeitrag. Für Bienenvölker leistet der Kanton den Beitrag. \*
 
-5. Übergangs- und Schlussbestimmungen
-§ 16
-Übergangsrecht
-1
-Im Fall einer abschliessenden Regelung des Viehhandels und der zu entrichtenden
-Gebühren durch den Bund ist der Regierungsrat ermächtigt, das Viehhandelskonkordat zu kündigen beziehungsweise eine entsprechende Aufhebungsvereinbarung zu
-unterzeichnen sowie die §§ 4, 6 und 9 dieses Gesetzes zu ändern oder aufzuheben.
-2
-Die bei einer Aufhebung des Viehhandelskonkordats dem Kanton zufallenden Mittel werden der Rücklage für die Tierseuchenbekämpfung gutgeschrieben. *
-§ 17 *
+<sup>2</sup> Als Nutztiere gelten
 
-…
+- a) Tiere der Rinder-, Schweine-, Schaf- und Ziegengattung,
+- b) Tiere der Pferdegattung,
+- c) Bisons, Hirsche, Lamas, Alpakas,
+- d) Nutzgeflügel,
+- e) Nutzkaninchen,
+- f) Bienenvölker,
+- g) gewerbsmässig gezüchtete Fische.
 
-§ 18
-Vollzug
-1
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+<sup>3</sup> Der Tierhalterbeitrag wird soweit möglich pro Grossvieheinheit (GVE) erhoben und beträgt höchstens Fr. 10.– pro Jahr und GVE. Der Mindestbeitrag pro Tierhalterin oder Tierhalter beträgt unter Vorbehalt von Absatz 4 lit. c Fr. 20.–.
 
-5
+<sup>4</sup> Der Regierungsrat
 
-390.200
-§ 19
-Publikation und Inkrafttreten
-1
-Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
-nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+- a) legt im Rahmen der grundsätzlichen Lastenverteilung gemäss § 4 die Höhe des Tierhalterbeitrags pro GVE fest,
+- b) legt in Anlehnung an Absatz 3 die Bemessungsgrundlagen für Nutztiere, die sich nicht als GVE abbilden lassen, fest,
+- c) \* …
+- d) kann für die Beitragspflicht einen Mindestbestand an Nutztieren festlegen,
+- e) legt die Modalitäten für den zur Beitragsberechnung massgebenden Tierbestand fest,
+- f) kann weitere Nutztiere der Beitragspflicht unterstellen.
+
+<sup>5</sup> Mit Zustimmung der beitragspflichtigen Personen können Tierhalterbeiträge mit zugesicherten landwirtschaftsrechtlichen Ansprüchen verrechnet werden.
+
+###### § 6 \* …
+
+###### § 7 Finanzierung \*
+
+<sup>1</sup> Für die Tierseuchenbekämpfung werden zweckgebundene Erträge gemäss § 15 Abs. 2 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^3] im Globalbudget verwendet. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### § 8 Verwendung der zweckgebundenen Erträge \*
+
+<sup>1</sup> Die zweckgebundenen Erträge werden verwendet für \*
+
+- a) Entschädigung bei Nutztierverlusten gemäss § 3,
+- b) \* Kosten der Entsorgung infolge einer Tierseuche umgestandener oder zur Seuchenbekämpfung getöteter Tiere,
+- b<sup>bis</sup>) \* Kosten der Direktabholung toter Nutztiere gemäss § 11 Abs. 4,
+- c) \* Kosten des Einsatzes aller zur Bekämpfung von Tierseuchen tätigen Personen; der Regierungsrat kann durch Verordnung pauschale Ansätze pro Arbeitsstunde festlegen,
+- c<sup>bis</sup>) \* Kosten der tierseuchenspezifischen Fort- und Weiterbildung der in diesem Bereich tätigen Personen,
+- d) Probeerhebungen und Laboruntersuchungen,
+- e) Fahrzeuge, Geräte und weiteres Material, die für die Bekämpfung von Tierseuchen benötigt werden,
+- f) aus dem Vertrag mit einer Entsorgungsfirma vom Kanton zu übernehmende Kosten, soweit sie nicht von Gemeinden oder Dritten getragen werden müssen,
+- g) Beiträge an Tiergesundheitsdienste im Rahmen des Bundesrechts oder aufgrund eines entsprechenden Beschlusses des Regierungsrats,
+- h) sämtliche übrigen zur Tierseuchenbekämpfung notwendigen Massnahmen, soweit dafür nicht Dritte aufzukommen haben.
+
+<sup>2</sup> Der Regierungsrat kann durch Verordnung weitere Massnahmen bezeichnen, die aus den zweckgebundenen Erträgen finanziert werden. Diese müssen in einem unmittelbaren Zusammenhang mit der Tierseuchenbekämpfung stehen. \*
+
+###### § 9 Zweckgebundener Ertrag \*
+
+<sup>1</sup> Als zweckgebundener Ertrag innerhalb des Globalbudgets gelten \*
+
+- a) \* Beiträge von Bund und Kanton entsprechend den jährlichen Einnahmen gemäss Litera b,
+- b) Tierhalterbeiträge gemäss § 5,
+- c) \* …
+- d) Erlöse aus der Verwertung jener Tiere, für die der Kanton eine Entschädigung bezahlt,
+- e) alle weiteren Gebühren, die im Zusammenhang mit der Tierseuchenbekämpfung erhoben werden.
+
+<sup>2</sup> Weist die Rücklage für die Tierseuchenbekämpfung einen Bestand von mehr als Fr. 5 Mio. auf, nimmt der Regierungsrat Anpassungen bei den Beiträgen und Gebühren vor. \*
+
+<sup>3</sup> Muss der Kanton aufgrund ausserordentlicher Umstände zusätzliche finanzielle Mittel für die Tierseuchenbekämpfung aufwenden, die durch die Rücklagen für die Tierseuchenbekämpfung nicht gedeckt werden können, nimmt der Regierungsrat Anpassungen bei den Beiträgen und Gebühren so vor, dass mittelfristig ein Ausgleich erreicht wird. Der Regierungsrat kann dazu den maximalen Beitragssatz gemäss § 5 Abs. 3 vorübergehend um 50 % überschreiten. Die Vorfinanzierung erfolgt durch Einlagen zulasten des entsprechenden Globalbudgets. \*
+
+# 3. Entsorgung tierischer Nebenprodukte
+
+###### § 10 Zuständigkeit
+
+<sup>1</sup> Die Gemeinden sind zuständig für die Entsorgung tierischer Nebenprodukte. Davon ausgenommen sind
+
+- a) Aufgaben im Bereich der Entsorgung, die aufgrund der Bestimmungen dieses Gesetzes dem Kanton übertragen werden,
+- b) die Entsorgungsverantwortung, die gemäss den Bestimmungen des Bundesrechts der Inhaberin oder dem Inhaber tierischer Nebenprodukte übertragen ist.
+
+<sup>2</sup> Sie sorgen allein oder zusammen mit anderen Gemeinden für den Bau, Betrieb und Unterhalt geeigneter Sammelstellen.
+
+###### § 11 Kostentragung
+
+<sup>1</sup> Die Gemeinden tragen im Rahmen ihrer Zuständigkeit sämtliche Kosten für Bau, Betrieb und Unterhalt der Sammelstellen sowie der Entsorgung.
+
+<sup>2</sup> Sie können verursachergerechte Gebühren erheben.
+
+<sup>3</sup> Sie vergüten dem Kanton die ihm aus der Vereinbarung mit einer Entsorgungsfirma entstandenen Entsorgungskosten nach Massgabe des verursachten Aufwands. Der Regierungsrat regelt hierzu die Einzelheiten. Er kann die Transportkosten ganz oder teilweise auf die Gemeinden nach Einwohnerzahl verteilen.
+
+<sup>4</sup> Der Kanton trägt die Kosten der zwingenden Direktabholung toter Nutztiere. Ausgenommen von der Kostentragung ist die Direktabholung von Heimtieren gemäss Art. 3 Abs. 1 lit. b der Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004[^4] sowie von Tieren, die aus rein wirtschaftlichen Gründen getötet werden. \*
+
+###### § 12 Entsorgungsvereinbarung
+
+<sup>1</sup> Der Kanton schliesst nach Einbezug der Gemeinden mit einer oder mehreren Entsorgungsfirmen eine Vereinbarung über die Entsorgung tierischer Nebenprodukte ab. Die Gemeinden sind verpflichtet, diese Entsorgungsleistungen zu den vereinbarten Bedingungen zu nutzen.
+
+<sup>2</sup> Er trägt im Rahmen der Vereinbarung die Kosten für die Wartung und Amortisation der Infrastruktur für die Entsorgung im Seuchenfall.
+
+# 4. Weitere Bestimmungen
+
+###### § 13 Interkantonale Zusammenarbeit
+
+<sup>1</sup> Der Regierungsrat kann mit anderen Kantonen Verträge über die Zusammenarbeit zur Tierseuchenbekämpfung abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt.
+
+###### § 14 Datenaustausch
+
+<sup>1</sup> Mit der Tierseuchenbekämpfung beauftragte Vollzugsorgane sind berechtigt, die für einen wirksamen Vollzug der Tierseuchengesetzgebung notwendigen Informationen und Daten den zuständigen Behörden von Bund, Kantonen und Gemeinden weiterzugeben.
+
+<sup>2</sup> Der Datenaustausch kann auch Angaben über tierseuchenrechtlich begründete Straf- und Verwaltungsverfahren umfassen.
+
+###### § 15 Sanktionen
+
+<sup>1</sup> Bei wiederholter oder grober Missachtung von Bestimmungen oder Einzelverfügungen im Bereich der Tierseuchengesetzgebung durch die Tierhalterin oder den Tierhalter kann die zuständige kantonale Stelle ein Verbot für das Halten bestimmter Tiere anordnen.
+
+<sup>2</sup> Die Tiere können beschlagnahmt werden. Beschlagnahmte Tiere werden verkauft oder getötet. Der Verwertungserlös fällt nach Abzug der Verfahrenskosten der Tierhalterin oder dem Tierhalter zu.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 16 Übergangsrecht
+
+<sup>1</sup> Im Fall einer abschliessenden Regelung des Viehhandels und der zu entrichtenden Gebühren durch den Bund ist der Regierungsrat ermächtigt, das Viehhandelskonkordat zu kündigen beziehungsweise eine entsprechende Aufhebungsvereinbarung zu unterzeichnen sowie die §§ 4, 6 und 9 dieses Gesetzes zu ändern oder aufzuheben.
+
+<sup>2</sup> Die bei einer Aufhebung des Viehhandelskonkordats dem Kanton zufallenden Mittel werden der Rücklage für die Tierseuchenbekämpfung gutgeschrieben. \*
+
+###### § 17 \* …
+
+###### § 18 Vollzug
+
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+###### § 19 Publikation und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Aarau, 6. Mai 2008
 
 Präsident des Grossen Rats
-MARKWALDER
+
+Markwalder
+
 Protokollführer
-SCHMID
 
-Datum der Veröffentlichung: 21. Juli 2008
-Ablauf der Referendumsfrist: 20. Oktober 2008
-Inkrafttreten: 1. Januar 2009 1)
+Schmid
 
-1)
+*Datum der Veröffentlichung: 21. Juli 2008*
 
-6
+*Ablauf der Referendumsfrist: 20. Oktober 2008*
 
-RRB vom 19. November 2008 (AGS 2008 S. 446)
+*Inkrafttreten: 1. Januar 2009*[^5]
 
-390.200
+2008 S. 438
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-24.06.2015
-24.06.2015
-24.06.2015
-24.06.2015
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 06.05.2008 | 01.01.2009 | Erlass | Erstfassung | 2008 S. 438 |
+| 05.06.2012 | 01.08.2013 | § 7 | Titel geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 7 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 7 Abs. 2 | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 7 Abs. 3 | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 | Titel geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 Abs. 1, lit. c) | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 Abs. 2 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 | Titel geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 Abs. 2 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 Abs. 3 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 16 Abs. 2 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 17 | aufgehoben | 2013/1-09 |
+| 24.06.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | 2016/2-03 |
+| 24.06.2015 | 01.01.2016 | § 6 | aufgehoben | 2016/2-03 |
+| 24.06.2015 | 01.01.2016 | § 9 Abs. 1, lit. a) | geändert | 2016/2-03 |
+| 24.06.2015 | 01.01.2016 | § 9 Abs. 1, lit. c) | aufgehoben | 2016/2-03 |
+| 22.06.2021 | 01.01.2022 | § 3 Abs. 2 | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 5 Abs. 1 | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 5 Abs. 4, lit. c) | aufgehoben | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. b) | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. c) | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 11 Abs. 4 | eingefügt | 2021/18-07 |
 
-Element
-§7
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 7 Abs. 3
-§8
-§ 8 Abs. 1
-§ 8 Abs. 1, lit. c)
-§ 8 Abs. 2
-§9
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 16 Abs. 2
-§ 17
-§ 4 Abs. 1
-§6
-§ 9 Abs. 1, lit. a)
-§ 9 Abs. 1, lit. c)
+# Änderungstabelle - Nach Paragraph
 
-Änderung
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.05.2008 | 01.01.2009 | Erstfassung | 2008 S. 438 |
+| § 3 Abs. 2 | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 4 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | 2016/2-03 |
+| § 5 Abs. 1 | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 5 Abs. 4, lit. c) | 22.06.2021 | 01.01.2022 | aufgehoben | 2021/18-07 |
+| § 6 | 24.06.2015 | 01.01.2016 | aufgehoben | 2016/2-03 |
+| § 7 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
+| § 7 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 7 Abs. 1 | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 7 Abs. 2 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 7 Abs. 3 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 8 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
+| § 8 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 8 Abs. 1, lit. b) | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 8 Abs. 1, lit. b<sup>bis</sup>) | 22.06.2021 | 01.01.2022 | eingefügt | 2021/18-07 |
+| § 8 Abs. 1, lit. c) | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 8 Abs. 1, lit. c) | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 8 Abs. 1, lit. c<sup>bis</sup>) | 22.06.2021 | 01.01.2022 | eingefügt | 2021/18-07 |
+| § 8 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 9 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
+| § 9 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 9 Abs. 1, lit. a) | 24.06.2015 | 01.01.2016 | geändert | 2016/2-03 |
+| § 9 Abs. 1, lit. c) | 24.06.2015 | 01.01.2016 | aufgehoben | 2016/2-03 |
+| § 9 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 9 Abs. 3 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 11 Abs. 4 | 22.06.2021 | 01.01.2022 | eingefügt | 2021/18-07 |
+| § 16 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 17 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 
-AGS Fundstelle
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2016/2-03
-2016/2-03
-2016/2-03
-2016/2-03
-
-7
-
-390.200
-
-Änderungstabelle - Nach Paragraph
-Element
-§ 4 Abs. 1
-§6
-§7
-§ 7 Abs. 1
-§ 7 Abs. 2
-§ 7 Abs. 3
-§8
-§ 8 Abs. 1
-§ 8 Abs. 1, lit. c)
-§ 8 Abs. 2
-§9
-§ 9 Abs. 1
-§ 9 Abs. 1, lit. a)
-§ 9 Abs. 1, lit. c)
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 16 Abs. 2
-§ 17
-
-8
-
-Beschluss
-24.06.2015
-24.06.2015
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-24.06.2015
-24.06.2015
-05.06.2012
-05.06.2012
-05.06.2012
-05.06.2012
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.01.2016
-01.01.2016
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-
-Änderung
-geändert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-
-AGS Fundstelle
-2016/2-03
-2016/2-03
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
-2016/2-03
-2016/2-03
-2013/1-09
-2013/1-09
-2013/1-09
-2013/1-09
+[^1]: SR 916.40
+[^2]: SR 916.441.22
+[^3]: SAR 612.300
+[^4]: SR 812.212.27
+[^5]: RRB vom 19. November 2008 (AGS 2008 S. 446)
