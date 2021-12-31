@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 132.100"
 title: "Ordnung der politischen Rechte in der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2017-11-16"
-source: "https://www.lexfind.ch/tolv/186653/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/240898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4837"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Politische Rechte: Ordnung
 RiE 132.100
 
 Ordnung der politischen Rechte in der Einwohnergemeinde Riehen
-Vom 24. April 1996 (Stand 16. November 2017)
+Vom 24. April 1996 (Stand 1. Januar 2022)
 Der Einwohnerrat der Einwohnergemeinde Riehen
 erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober
 1984 1), folgende Ordnung der politischen Rechte in der Gemeinde Riehen:
@@ -41,7 +41,7 @@ unterzeichnen.
 Voraussetzungen
 
 Stimmberechtigt sind die über 18 Jahre alten Schweizer Bürgerinnen und Bürger, die in der Gemeinde wohnen und angemeldet sind, und die nicht wegen dauernder Urteilsunfähigkeit unter umfassender
-Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. 2)
+Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. *
 1
 
 II.B. Stimmregister
@@ -67,10 +67,8 @@ Eintragung pflichtwidrig unterlassen worden ist. Über die Eintragung entscheide
 1
 
 1)
-2)
 
 SG 170.100.
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
 
 1
 
@@ -96,7 +94,7 @@ Es müssen die amtlichen Wahl- und Stimmzettel verwendet werden.
 2bis
 Werden sie auf einem amtlichen Stimmbogen zusammengefasst, muss dieser verwendet werden.
 Die Bestimmungen zum amtlichen Wahl- und Stimmzettel gelten für den Stimmbogen sinngemäss,
-sofern dieser nicht speziell geregelt wird. 3)
+sofern dieser nicht speziell geregelt wird. *
 3
 Das Stimmgeheimnis ist zu wahren.
 1
@@ -108,7 +106,7 @@ Persönliche Stimmabgabe
 
 Die persönliche Stimmabgabe an der Urne erfolgt in Wahllokalen.
 Die Stimmberechtigten geben ihren Stimmrechtsausweis ab und legen die abgestempelten Wahl- und
-Stimmzettel bzw. den Stimmbogen in die Urne. 4)
+Stimmzettel bzw. den Stimmbogen in die Urne. *
 1
 2
 
@@ -126,11 +124,11 @@ Stimmabgabe durch Dritte
 
 Stimmberechtigte, die infolge einer körperlichen Behinderung oder dauernd aus einem anderen
 Grund nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der
-Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen. 5)
+Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen. *
 2
 Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
 3
-Der Gemeinderat regelt die Modalitäten der Stimmabgabe durch Dritte. 6)
+Der Gemeinderat regelt die Modalitäten der Stimmabgabe durch Dritte. *
 1
 
 II.D. Fehlerhafte Stimmabgabe
@@ -139,41 +137,28 @@ II.D. Fehlerhafte Stimmabgabe
 
 Ungültige Wahl- und Stimmzettel
 
-Wahl- und Stimmzettel sind ungültig, wenn: 7)
-1. 8) sie nicht amtlich sind;
-2. 9) sie im Vervielfältigungsverfahren ausgefüllt sind;
-3. 10) sie bzw. der Stimmbogen bei persönlicher Stimmabgabe an der Urne vom Wahlbüro nicht abgestempelt sind;
-4. 11) sie ehrverletzende Bemerkungen enthalten;
-
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
+Wahl- und Stimmzettel sind ungültig, wenn: *
+1. *
+sie nicht amtlich sind;
+2. *
+sie im Vervielfältigungsverfahren ausgefüllt sind;
+3. *
+sie bzw. der Stimmbogen bei persönlicher Stimmabgabe an der Urne vom Wahlbüro nicht
+abgestempelt sind;
+4. *
+sie ehrverletzende Bemerkungen enthalten;
+5. *
+bei Majorzwahlen die Zahl der auf den Stimmbogen angekreuzten und die auf die leeren
+Linien geschriebenen Namen die Zahl der zu besetzenden Ämter übersteigt.
 
 2
 
 Politische Rechte: Ordnung
 
-RiE 132.100
-
-5. 12) bei Majorzwahlen die Zahl der auf den Stimmbogen angekreuzten und die auf die leeren Li nien geschriebenen Namen die Zahl der zu besetzenden Ämter übersteigt.
 § 12
 1
+
+RiE 132.100
 
 Ungültige Stimmen
 
@@ -188,10 +173,10 @@ für eine nicht wählbare Person abgegeben werden.
 Leere Wahl- und Stimmzettel
 
 Wahl- und Stimmzettel sind leer, wenn sie überhaupt nicht ausgefüllt worden sind oder vollständig
-durchgestrichen sind. 13)
+durchgestrichen sind. *
 1bis
 Bei Majorzwahlen gelten Wahlzettel als leer, wenn sämtliche gemäss § 66 angekreuzten und auf die
-leeren Linien geschriebenen Namen wieder durchgestrichen sind. 14)
+leeren Linien geschriebenen Namen wieder durchgestrichen sind. *
 2
 Leere Wahlzettel bei Majorzwahlen sind gültig.
 1
@@ -238,27 +223,18 @@ Dem Vorstand und bei dessen Verhinderung dem Stellvertreter steht der Vorsitz un
 Wahlbüros zu.
 2
 Dem Wahlbüro wird die nötige Anzahl Sekretärinnen und Sekretäre aus dem Personal der Gemeindeverwaltung zugeteilt.
+3
+Das Wahlbüro trifft seine Entscheidungen nach Stimmenmehrheit der anwesenden Mitglieder. Bei
+Stimmengleichheit hat der Vorstand den Stichentscheid. Die Sekretärinnen und Sekretäre haben beratende Stimme.
 1
-
-12)
-13)
-14)
-
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
 
 3
 
 Politische Rechte: Ordnung
 
+§ 17a *
+
 RiE 132.100
-
-Das Wahlbüro trifft seine Entscheidungen nach Stimmenmehrheit der anwesenden Mitglieder. Bei
-Stimmengleichheit hat der Vorstand den Stichentscheid. Die Sekretärinnen und Sekretäre haben beratende Stimme.
-3
-
-§ 17a 15)
 
 Technische Hilfsmittel und Stimmbogen
 
@@ -268,7 +244,7 @@ werden.
 In diesem Zusammenhang können die einzelnen Wahl- bzw. Abstimmungszettel fortlaufend nummeriert auf einem Stimmbogen zusammengeführt werden.
 3
 Kommunale Stimmzettel können zusammen mit denjenigen eidgenössischer und kantonaler Abstimmungen auf demselben Stimmbogen aufgeführt werden. Stimmzettel für Abstimmungsvorlagen des
-Bundes werden auf dem Stimmbogen an erster Stelle, kantonale Stimmzettel an zweiter und kommunale Stimmzettel an dritter Stelle aufgeführt.
+Bundes werden auf dem Stimmbogen an erster Stelle, kantonale Stimmzettel an zweiter und kommu nale Stimmzettel an dritter Stelle aufgeführt.
 4
 Bei der Ausgestaltung eines beidseitig bedruckten Stimmbogens ist darauf zu achten, dass bei der
 persönlichen Stimmabgabe das Stimmgeheimnis gewahrt wird.
@@ -324,17 +300,7 @@ Schweigepflicht
 Alle mit der Durchführung von Wahlen und Abstimmungen betrauten Personen haben das Stimmgeheimnis zu wahren.
 1
 
-15)
-
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-
-4
-
-Politische Rechte: Ordnung
-
 § 22
-
-RiE 132.100
 
 Entschädigung
 
@@ -342,6 +308,12 @@ Die Mitglieder des Wahlbüros, die Sekretärinnen und Sekretäre sowie das Abwar
 für ihre Tätigkeit bei Wahlen und Abstimmungen entschädigt. Die Höhe der Entschädigung wird
 durch den Gemeinderat festgelegt.
 1
+
+4
+
+Politische Rechte: Ordnung
+
+RiE 132.100
 
 III.A.3. Durchführung der Wahlen und Abstimmungen
 § 23
@@ -367,7 +339,7 @@ Den Abstimmungsunterlagen sind kurze, sachliche Erläuterungen des Gemeinderates
 beizulegen, die auch den gegnerischen Auffassungen Rechnung tragen.
 1
 
-§ 24a 16)
+§ 24a *
 
 Amtliche Stimmzettel
 
@@ -405,17 +377,7 @@ Erlass eines referendumsfähigen Beschlusses stellen.
 Das Begehren kann entweder in der Form einer formulierten oder einer unformulierten Initiative ein gebracht werden.
 1
 
-16)
-
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-
-5
-
-Politische Rechte: Ordnung
-
 § 28
-
-RiE 132.100
 
 Formulierte Initiative
 
@@ -425,7 +387,13 @@ Sofern sie Recht ändern oder aufheben wollen, müssen sie den betreffenden Erla
 sowie die betroffenen Paragraphen bezeichnen.
 1
 
+5
+
+Politische Rechte: Ordnung
+
 § 29
+
+RiE 132.100
 
 Unformulierte Initiative
 
@@ -450,17 +418,16 @@ zu enthalten:
 1.
 den Wortlaut des Begehrens;
 2.
-die Namen und Adressen von mindestens sieben Urheberinnen und Urhebern der Initiative
-(Initiativkomitee);
+die Namen und Adressen von mindestens sieben Urheberinnen und Urhebern der Initiative (Initiativkomitee);
 3.
-den Hinweis, dass die Initiative von einer auf der Unterschriftenliste genannten Mehrheit der
-dem Initiativkomitee noch angehörenden Mitglieder zurückgezogen werden kann;
+den Hinweis, dass die Initiative von einer auf der Unterschriftenliste genannten Mehrheit
+der dem Initiativkomitee noch angehörenden Mitglieder zurückgezogen werden kann;
 4.
-den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für
-eine Initiative fälscht (Art. 282 des Schweizerischen Strafgesetzbuches).
+den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung
+für eine Initiative fälscht (Art. 282 des Schweizerischen Strafgesetzbuches).
 1
 
-§ 32 17)
+§ 32 *
 
 Vorprüfung
 
@@ -496,17 +463,7 @@ ein Jahr nach der Veröffentlichung des Initiativtextes einzureichen.
 Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden.
 1
 
-17)
-
-§ 32 in der Fassung des ERB vom 24. 9. 2003 (wirksam seit 31. 10. 2003).
-
-6
-
-Politische Rechte: Ordnung
-
 § 35
-
-RiE 132.100
 
 Prüfung des Zustandekommens
 
@@ -519,7 +476,12 @@ Unterschriften auf Listen, welche die Erfordernisse nach § 31 nicht erfüllen;
 Unterschriften von nicht Stimmberechtigten.
 1
 
+6
+
+Politische Rechte: Ordnung
 3
+
+RiE 132.100
 
 Der Gemeinderat veröffentlicht die Verfügung über das Zustandekommen im Kantonsblatt.
 
@@ -532,7 +494,7 @@ Jede Initiative kann von einer im voraus bestimmten Mehrheit der dem Initiativko
 Der Rückzug ist nicht mehr zulässig, wenn der Gemeinderat die Volksabstimmung über eine Initiative angesetzt hat.
 1
 
-§ 37 18)
+§ 37 *
 
 Behandlung
 
@@ -542,7 +504,7 @@ zur Frage der rechtlichen Zulässigkeit Stellung.
 Der Einwohnerrat behandelt das Geschäft in seiner nächsten Sitzung.
 1
 
-§ 38 19)
+§ 38 *
 
 Feststellung der rechtlichen Zulässigkeit
 
@@ -560,7 +522,7 @@ Eintretensentscheid
 Der Einwohnerrat stellt fest, ob es sich um eine formulierte oder eine unformulierte Initiative gemäss
 den §§ 28 und 29 dieser Ordnung handelt.
 2
-Beschliesst der Einwohnerrat, auf die Initiative einzutreten, so muss er eine formulierte Initiative gemäss § 40, eine unformulierte Initiative gemäss § 41 dieser Ordnung weiterbehandeln.
+Beschliesst der Einwohnerrat, auf die Initiative einzutreten, so muss er eine formulierte Initiative ge mäss § 40, eine unformulierte Initiative gemäss § 41 dieser Ordnung weiterbehandeln.
 3
 Tritt der Einwohnerrat auf die Initiative nicht ein, so ist sie samt dem Nichteintretensbeschluss und
 der Feststellung, ob es sich um eine formulierte oder unformulierte Initiative handelt, unverzüglich im
@@ -580,21 +542,8 @@ Die beauftragte Gemeindebehörde unterbreitet dem Einwohnerrat innerhalb eines J
 notwendigen Ergänzungen der Initiative und eventuell einen Gegenvorschlag.
 3
 Der Einwohnerrat behandelt diesen Bericht unverzüglich und entscheidet, ob er das Geschäft zu einer
-zweiten Berichterstattung innerhalb höchstens eines weiteren Jahres zurückweisen will. Bei Rückwei sung beschliesst er gleichzeitig, ob ein Gegenvorschlag ausgearbeitet werden soll.
-1
-
-18)
-19)
-
-§ 37 in der Fassung des ERB vom 24. 9. 2003 (wirksam seit 31. 10. 2003).
-§ 38 samt Titel in der Fassung des ERB vom 24. 9. 2003 (wirksam seit 31. 10. 2003).
-
-7
-
-Politische Rechte: Ordnung
-
-RiE 132.100
-
+zweiten Berichterstattung innerhalb höchstens eines weiteren Jahres zurückweisen will. Bei Rückweisung beschliesst er gleichzeitig, ob ein Gegenvorschlag ausgearbeitet werden soll.
+4
 Spätestens bei der Behandlung des zweiten Berichts entscheidet der Einwohnerrat, ob er den Stimmberechtigten die Annahme oder die Verwerfung der formulierten Initiative empfehlen und ob er ihnen
 einen Gegenvorschlag unterbreiten will.
 5
@@ -602,9 +551,15 @@ Initiative und allfälliger Gegenvorschlag werden im Kantonsblatt veröffentlich
 6
 Werden sowohl die Initiative als auch der Gegenvorschlag angenommen, so ist das Ergebnis der
 Stichfrage entscheidend.
-4
+1
+
+7
+
+Politische Rechte: Ordnung
 
 § 41
+
+RiE 132.100
 
 Behandlung einer unformulierten Initiative im Einwohnerrat
 
@@ -614,7 +569,7 @@ Kommission oder an den Gemeinderat.
 Die beauftragte Gemeindebehörde unterbreitet dem Einwohnerrat innerhalb eines Jahres einen Entwurf sowie eventuell einen Gegenvorschlag.
 3
 Der Einwohnerrat behandelt diesen Bericht unverzüglich und entscheidet, ob er das Geschäft zu einer
-zweiten Berichterstattung innerhalb höchstens eines weiteren Jahres zurückweisen will. Bei Rückwei sung beschliesst er gleichzeitig, ob ein Gegenvorschlag ausgearbeitet werden soll.
+zweiten Berichterstattung innerhalb höchstens eines weiteren Jahres zurückweisen will. Bei Rückweisung beschliesst er gleichzeitig, ob ein Gegenvorschlag ausgearbeitet werden soll.
 4
 Spätestens bei der Behandlung des zweiten Berichts erlässt der Einwohnerrat einen dem Begehren
 der Initianten und Initiantinnen entsprechenden Beschluss. Dieser ist zusammen mit einem allfälligen
@@ -642,8 +597,8 @@ zu enthalten:
 1.
 die Bezeichnung des Erlasses mit dem Datum der Beschlussfassung durch den Einwohnerrat;
 2.
-den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für
-ein Referendum fälscht (Art. 282 des Schweizerischen Strafgesetzbuches).
+den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung
+für ein Referendum fälscht (Art. 282 des Schweizerischen Strafgesetzbuches).
 1
 
 Die für die Initiative geltenden Bestimmungen über die Unterschrift (§ 33) sind sinngemäss auch für
@@ -665,14 +620,7 @@ Zustandekommen
 
 Das Referendum ist zustande gekommen, wenn es mindestens fünfhundert gültige Unterschriften
 aufweist.
-1
-
-8
-
-Politische Rechte: Ordnung
-
-RiE 132.100
-
+2
 Die Gemeindeverwaltung prüft nach Ablauf der Referendumsfrist die Gültigkeit der eingereichten
 Unterschriften.
 3
@@ -681,14 +629,20 @@ Ungültig sind:
 Unterschriften auf Listen, welche die Erfordernisse nach § 43 Abs. 1 nicht erfüllen;
 2.
 Unterschriften von nicht Stimmberechtigten.
-2
+1
 
 4
 
 Der Gemeinderat veröffentlicht die Verfügung über das Zustandekommen im Kantonsblatt.
 
+8
+
+Politische Rechte: Ordnung
+
 § 46
 1
+
+RiE 132.100
 
 Rückzug
 
@@ -740,7 +694,7 @@ der Gemeindepräsidentin und der weiteren Mitglieder des Gemeinderates erfolgt n
 
 Zeitpunkt der Wahlen
 
-Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so anzuordnen, dass Einwohnerrat und Gemeinderat ihre Tätigkeit je im Mai beginnen können.
+Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so anzuordnen, dass Einwohnerrat und Gemeinderat ihre Tätigkeit je im Februar beginnen können. *
 2
 Ersatzwahlen sind beförderlich anzuordnen. Die Ersatzwahl kann bis zum nächsten eidgenössischen
 oder kantonalen Wahl- oder Abstimmungstag hinausgeschoben werden, sofern die Vakanz deswegen
@@ -750,19 +704,19 @@ Eine Ersatzwahl des Gemeindepräsidenten oder der Gemeindepräsidentin oder einz
 des Gemeinderates erfolgt für den Rest der laufenden Amtsdauer.
 1
 
-9
-
-Politische Rechte: Ordnung
-
 § 52
-
-RiE 132.100
 
 Stille Wahl
 
 Bei der Gesamterneuerungswahl des Einwohnerrates und beim ersten Wahlgang für den Gemeindepräsidenten oder für die Gemeindepräsidentin und die weiteren Mitglieder des Gemeinderates ist stille
 Wahl ausgeschlossen.
 1
+
+9
+
+Politische Rechte: Ordnung
+
+RiE 132.100
 
 III.C.2. Wahl des Einwohnerrates
 § 53
@@ -800,7 +754,7 @@ Vertreterinnen der davon betroffenen Wahlvorschläge mit und setzt ihnen eine Fr
 um allfällige Ersatzvorschläge einzureichen.
 7
 Parteien oder Gruppierungen, welche bei der Wahl für die laufende Amtsdauer im Einwohnerrat mindestens einen Sitz erzielten, werden von der Unterzeichnungspflicht gemäss Abs. 1 befreit. Auf dem
-Wahlvorschlag haben zwei in Riehen stimmberechtigte Personen zu unterzeichnen, die den Wahlvorschlag gegenüber den Behörden vertreten. 20)
+Wahlvorschlag haben zwei in Riehen stimmberechtigte Personen zu unterzeichnen, die den Wahlvor schlag gegenüber den Behörden vertreten. *
 1
 
 § 56
@@ -822,29 +776,23 @@ zulässig.
 1
 
 § 58
-1
 
 Veröffentlichung, Zustellung
 
 Der Gemeinderat veröffentlicht die Listen im Kantonsblatt.
-
-20)
-
-Eingefügt am 27. September 2017, in Kraft seit 16. November 2017 (KB 07.10.2017)
+Die Listenbezeichnung, die Ordnungsnummer und eine allfällige Erklärung betreffend Listenverbindung werden bei der Veröffentlichung mitgeteilt und auf den Listen abgedruckt.
+3
+Die bedruckten Listen werden zusammen mit dem Stimmrechtsausweis den Stimmberechtigten mindestens drei und frühestens vier Wochen vor dem Urnengang zugestellt. Den bedruckten Listen ist ei ne leere Liste mit der Bezeichnung «Freie Liste» beizugeben, die keine Namen, aber so viele nume rierte Linien enthält, als Mitglieder des Einwohnerrates zu wählen sind.
+1
+2
 
 10
 
 Politische Rechte: Ordnung
 
-RiE 132.100
-
-Die Listenbezeichnung, die Ordnungsnummer und eine allfällige Erklärung betreffend Listenverbindung werden bei der Veröffentlichung mitgeteilt und auf den Listen abgedruckt.
-3
-Die bedruckten Listen werden zusammen mit dem Stimmrechtsausweis den Stimmberechtigten mindestens drei und frühestens vier Wochen vor dem Urnengang zugestellt. Den bedruckten Listen ist
-eine leere Liste mit der Bezeichnung «Freie Liste» beizugeben, die keine Namen, aber so viele numerierte Linien enthält, als Mitglieder des Einwohnerrates zu wählen sind.
-2
-
 § 59
+
+RiE 132.100
 
 Stimmabgabe
 
@@ -860,8 +808,8 @@ Namen von Kandidaten oder Kandidatinnen streichen;
 2.
 Namen von Kandidaten oder Kandidatinnen anderer Listen einsetzen (panaschieren);
 3.
-den Namen des gleichen Kandidaten oder der gleichen Kandidatin mehrfach, höchstens aber
-dreimal einsetzen (kumulieren);
+den Namen des gleichen Kandidaten oder der gleichen Kandidatin mehrfach, höchstens
+aber dreimal einsetzen (kumulieren);
 4.
 Linien leer lassen;
 5.
@@ -910,20 +858,21 @@ Für die auf jede Liste entfallenden Sitze sind jene Kandidaten und Kandidatinne
 die am meisten Stimmen erhalten haben. Bei Stimmengleichheit entscheidet das Wahlbüro durch Los.
 1
 
-11
-
-Politische Rechte: Ordnung
-
 § 62
-
-RiE 132.100
 
 Ersatz von Mitgliedern des Einwohnerrates während der Amtsdauer
 
 Während der Amtsdauer ausscheidende Mitglieder des Einwohnerrates sind vom Gemeinderat durch
 die der gleichen Liste angehörenden, nichtgewählten Kandidaten oder Kandidatinnen, die am meisten
 Stimmen erhalten haben, zu ersetzen.
-2
+1
+
+11
+
+Politische Rechte: Ordnung
+
+RiE 132.100
+
 Ist auf der entsprechenden Liste kein wählbarer Kandidat oder keine wählbare Kandidatin mehr vorhanden, hat der Gemeinderat die Unterzeichnenden der zu ergänzenden Liste aufzufordern, innert ei ner Frist von zwei Monaten die Ersatzkandidaten oder -kandidatinnen zu bezeichnen.
 3
 Erfolgt ein Vorschlag, dem mehr als die Hälfte der noch stimmberechtigten Listenunterzeichnenden
@@ -933,7 +882,7 @@ Kommt auf diese Weise kein gültiger Vorschlag zustande, so findet für die noch
 Nachwahl gemäss den §§ 53–61 statt. Dabei ist stille Wahl zulässig.
 5
 Die Besetzung von Sitzen gemäss den Abs. 2–4 hievor unterliegt der Validierung durch den Einwohnerrat.
-1
+2
 
 III.C.3. Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin und der weiteren Mitglieder
 des Gemeinderates
@@ -961,20 +910,20 @@ nicht mehr Namen enthalten, als Personen zu wählen sind.
 5
 Parteien oder Gruppierungen, welche bei der Wahl für die laufende Amtsdauer im Gemeinderat einen
 Sitz erzielten, werden von der Unterzeichnungspflicht gemäss Abs. 1 befreit. Das gleiche gilt für bisherige Mandatsträger, welche keiner Partei oder Gruppierung angehören. Auf dem Wahlvorschlag haben zwei in Riehen stimmberechtigte Personen zu unterzeichnen, die den Wahlvorschlag gegenüber
-den Behörden vertreten. 21)
+den Behörden vertreten. *
 1
 
 § 65
 
 Veröffentlichung, Zustellung
 
-Der Gemeinderat veröffentlicht die bereinigten Wahlvorschläge im Kantonsblatt. 22)
+Der Gemeinderat veröffentlicht die bereinigten Wahlvorschläge im Kantonsblatt. *
 Die amtlichen Wahlzettel werden zusammen mit dem Stimmrechtsausweis den Stimmberechtigten
-mindestens drei und frühestens vier Wochen vor dem Urnengangzugestellt. 23)
+mindestens drei und frühestens vier Wochen vor dem Urnengangzugestellt. *
 1
 2
 
-§ 65a 24)
+§ 65a *
 1
 
 Amtliche Wahlzettel
@@ -987,39 +936,31 @@ leere Linien in der Zahl der zu wählenden Kandidatinnen und Kandidaten;
 3.
 neben jedem Namen und jeder leeren Linie ein Feld zum Ankreuzen.
 
-21)
-22)
-23)
-24)
+§ 66
 
-Eingefügt am 27. September 2017, in Kraft seit 16. November 2017 (KB 07.10.2017)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
+Stimmabgabe
+
+Die Stimmberechtigten haben so viele Stimmen, wie Ämter zu besetzen sind. *
+Für die Wahl der Gemeinderatspräsidentin oder des Gemeinderatspräsidenten bzw. für die Wahl der
+Gemeinderatsmitglieder darf für jede Kandidatin und für jeden Kandidaten nur eine Stimme abgege ben werden. *
+1
+2
 
 12
 
 Politische Rechte: Ordnung
-
-§ 66
+3
 
 RiE 132.100
 
-Stimmabgabe
-
-Die Stimmberechtigten haben so viele Stimmen, wie Ämter zu besetzen sind. 25)
-Für die Wahl der Gemeinderatspräsidentin oder des Gemeinderatspräsidenten bzw. für die Wahl der
-Gemeinderatsmitglieder darf für jede Kandidatin und für jeden Kandidaten nur eine Stimme abgege ben werden. 26)
-3
-Die Stimmberechtigten können auf dem Wahlzettel: 27)
+Die Stimmberechtigten können auf dem Wahlzettel: *
 1.
 vorgedruckte Namen von Kandidatinnen und Kandidaten ankreuzen;
 2.
 Namen von wählbaren Personen auf die leeren Linien schreiben;
 3.
-angekreuzte vorgedruckte Namen oder auf leere Linien geschriebene Namen wieder durchstreichen.
-1
-2
+angekreuzte vorgedruckte Namen oder auf leere Linien geschriebene Namen wieder
+durchstreichen.
 
 § 67
 
@@ -1081,32 +1022,24 @@ Aufbewahrung der Stimm- und Wahlzettel
 Die Stimm- und Wahlzettel werden amtlich verwahrt, bis über die Gültigkeit der Wahl oder Abstim mung und über allfällige Beschwerden endgültig entschieden ist. Nachher werden sie vernichtet.
 1
 
-25)
-26)
-27)
-
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Eingefügt am 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-
-13
-
-Politische Rechte: Ordnung
-
 § 74
-
-RiE 132.100
 
 Wahlen und Abstimmungen
 
 Der Gemeinderat beschliesst über die Gültigkeit der Abstimmungen und stellt das Ergebnis fest.
 Der Einwohnerrat beschliesst über die Gültigkeit der Wahlen aufgrund eines Berichts seiner Wahlprüfungskommission.
 3
-Die Beschlüsse über die Gültigkeit der Wahlen und Abstimmungen sind im Kantonsblatt zu veröf fentlichen.
+Die Beschlüsse über die Gültigkeit der Wahlen und Abstimmungen sind im Kantonsblatt zu veröffentlichen.
 1
 2
 
+13
+
+Politische Rechte: Ordnung
+
 § 75
+
+RiE 132.100
 
 Anordnung einer Nachzählung
 
@@ -1127,12 +1060,14 @@ Ungültigkeit
 Wahlen und Abstimmungen sind ungültig:
 1.
 wenn durch gerichtliches Urteil festgestellt wird, dass Gesetzesübertretungen gemäss Art.
-279ff. des Schweizerischen Strafgesetzbuches vorgekommen sind und dadurch auf das Ergebnis wesentlicher Einfluss ausgeübt wurde oder dies nicht mit Sicherheit als ausgeschlossen betrachtet werden kann;
+279ff. des Schweizerischen Strafgesetzbuches vorgekommen sind und dadurch auf das
+Ergebnis wesentlicher Einfluss ausgeübt wurde oder dies nicht mit Sicherheit als ausgeschlossen betrachtet werden kann;
 2.
-wenn mehr abgestempelte Stimm- oder Wahlzettel als Stimmrechtsausweise abgegeben worden sind und dies das Resultat der Abstimmung oder der Wahl entscheidend beeinflussen
-kann;
+wenn mehr abgestempelte Stimm- oder Wahlzettel als Stimmrechtsausweise abgegeben
+worden sind und dies das Resultat der Abstimmung oder der Wahl entscheidend beeinflussen kann;
 3.
-wenn sonst die gesetzlichen Vorschriften in einer Weise verletzt worden sind, die die Richtigkeit des Ergebnisses der Abstimmung oder Wahl als zweifelhaft erscheinen lässt.
+wenn sonst die gesetzlichen Vorschriften in einer Weise verletzt worden sind, die die
+Richtigkeit des Ergebnisses der Abstimmung oder Wahl als zweifelhaft erscheinen lässt.
 
 Die Befugnis, eine Wahl oder Abstimmung für ungültig zu erklären, steht derjenigen Behörde zu, die
 über die Gültigkeit zu entscheiden hat.
@@ -1152,9 +1087,9 @@ Ausübung des Mandates
 
 Bei der Wahl des Einwohnerrates haben die gemäss § 61 Gewählten bis zur Ungültigerklärung der
 Wahl und sofern einer Beschwerde nicht ausdrücklich die aufschiebende Wirkung erteilt wird, Sitz
-und Stimme. 28)
+und Stimme. *
 2
-Bei Majorzwahlen üben die Gewählten ihre Funktionen aus, sofern der gemäss § 79 erhobenen Be schwerde nicht die aufschiebende Wirkung erteilt wird. 29)
+Bei Majorzwahlen üben die Gewählten ihre Funktionen aus, sofern der gemäss § 79 erhobenen Be schwerde nicht die aufschiebende Wirkung erteilt wird. *
 1
 
 V. Rechtsmittel
@@ -1167,21 +1102,10 @@ Die Stimmberechtigten können Beschwerde erheben:
 1.
 wegen Verletzung des Stimmrechts gemäss den §§ 2–10 dieser Ordnung;
 2.
-wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen.
+wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und
+Abstimmungen.
 
-28)
-29)
-
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-Fassung vom 29. April 2015, wirksam seit 8. Juni 2015 (KB 09.05.2015)
-
-14
-
-Politische Rechte: Ordnung
-
-RiE 132.100
-
-Die Beschwerde ist schriftlich und begründet innert fünf Tagen seit Entdeckung des Beschwerdegrundes, jedoch spätestens am fünften Tag nach der Veröffentlichung des Wahl- oder Abstimmungser gebnisses im Kantonsblatt an den Gemeinderat zu richten.
+Die Beschwerde ist schriftlich und begründet innert fünf Tagen seit Entdeckung des Beschwerdegrundes, jedoch spätestens am fünften Tag nach der Veröffentlichung des Wahl- oder Abstimmungsergebnisses im Kantonsblatt an den Gemeinderat zu richten.
 2
 
 § 80
@@ -1190,16 +1114,23 @@ Begründung, Wirkung
 
 In der Beschwerdebegründung ist glaubhaft zu machen, dass die gerügten Unregelmässigkeiten nach
 Art und Umfang dazu geeignet waren, das Resultat der Wahl oder Abstimmung wesentlich zu beein flussen.
-2
+1
+
+14
+
+Politische Rechte: Ordnung
+
+RiE 132.100
+
 Die Beschwerde hat keine aufschiebende Wirkung. Erachtet jedoch der Gemeinderat die Beschwerde
 für begründet, so kann er ihr ausnahmsweise aufschiebende Wirkung gewähren.
-1
+2
 
 § 81
 
 Entscheid
 
-Der Entscheid des Gemeinderates ist dem Beschwerdeführer oder der Beschwerdeführerin unverzüg lich schriftlich zu eröffnen.
+Der Entscheid des Gemeinderates ist dem Beschwerdeführer oder der Beschwerdeführerin unverzüglich schriftlich zu eröffnen.
 2
 Gegen den Entscheid kann gemäss den Bestimmungen der Gemeindeordnung beim Regierungsrat
 Rekurs ergriffen werden. Auf das Rekursrecht ist im Entscheid hinzuweisen.
@@ -1210,7 +1141,7 @@ VI. Schlussbestimmungen
 
 Änderung des bisherigen Rechts
 
-Die Gemeindeordnung der Einwohnergemeinde Riehen vom 23. Oktober 1985 wird wie folgt geändert: 30)
+Die Gemeindeordnung der Einwohnergemeinde Riehen vom 23. Oktober 1985 wird wie folgt geändert: 2)
 1
 
 § 83
@@ -1224,7 +1155,7 @@ Die weiteren Einzelheiten werden vom Gemeinderat in einem Reglement geordnet.
 
 Aufhebung des bisherigen Rechts
 
-Mit Inkrafttreten dieser Ordnung ist die Ordnung der Wahlen und Abstimmungen der Einwohnerge meinde Riehen vom 26. März 1986 aufgehoben.
+Mit Inkrafttreten dieser Ordnung ist die Ordnung der Wahlen und Abstimmungen der Einwohnergemeinde Riehen vom 26. März 1986 aufgehoben.
 1
 
 § 85
@@ -1232,13 +1163,651 @@ Mit Inkrafttreten dieser Ordnung ist die Ordnung der Wahlen und Abstimmungen der
 Inkrafttreten
 
 Diese Ordnung ist zu veröffentlichen; sie unterliegt dem Referendum und wird mit Eintritt ihrer
-Rechtskraft sofort wirksam. 31)
+Rechtskraft sofort wirksam. 3)
 1
 
-30)
-31)
+2)
+3)
 
 § 82: Diese Änderung wird hier nicht abgedruckt.
 Wirksam seit 6. 8. 1996.
 
 15
+
+RiE 132.100
+
+Politische Rechte: Ordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+24.04.1996
+
+06.08.1996
+
+Erlass
+
+Erstfassung
+
+KB 06.07.1996
+
+24.09.2003
+
+31.10.2003
+
+§ 32
+
+totalrevidiert
+
+-
+
+24.09.2003
+
+31.10.2003
+
+§ 37
+
+totalrevidiert
+
+-
+
+24.09.2003
+
+31.10.2003
+
+§ 38
+
+totalrevidiert
+
+-
+
+29.04.2015
+
+08.06.2015
+
+§ 3 Abs. 1
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 7 Abs. 2bis
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 8 Abs. 2
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 10 Abs. 1
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 10 Abs. 3
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 11 Abs. 1
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 11 Abs. 1, lit. 1.
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 11 Abs. 1, lit. 2.
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 11 Abs. 1, lit. 3.
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 11 Abs. 1, lit. 4.
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 11 Abs. 1, lit. 5.
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 13 Abs. 1
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 13 Abs. 1
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 17a
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 24a
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 65 Abs. 1
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 65 Abs. 2
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 65a
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 66 Abs. 1
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 66 Abs. 2
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 66 Abs. 3
+
+eingefügt
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 78 Abs. 1
+
+geändert
+
+KB 09.05.2015
+
+29.04.2015
+
+08.06.2015
+
+§ 78 Abs. 2
+
+geändert
+
+KB 09.05.2015
+
+27.09.2017
+
+16.11.2017
+
+§ 55 Abs. 7
+
+eingefügt
+
+KB 07.10.2017
+
+27.09.2017
+
+16.11.2017
+
+§ 64 Abs. 5
+
+eingefügt
+
+KB 07.10.2017
+
+28.04.2021
+
+01.01.2022
+
+§ 51 Abs. 1
+
+geändert
+
+KB 05.05.2021
+
+bis
+
+16
+
+RiE 132.100
+
+Politische Rechte: Ordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+24.04.1996
+
+06.08.1996
+
+Erstfassung
+
+KB 06.07.1996
+
+§ 3 Abs. 1
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 7 Abs. 2
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 8 Abs. 2
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 10 Abs. 1
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 10 Abs. 3
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 11 Abs. 1
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 11 Abs. 1, lit. 1.
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 11 Abs. 1, lit. 2.
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 11 Abs. 1, lit. 3.
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 11 Abs. 1, lit. 4.
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 11 Abs. 1, lit. 5.
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 13 Abs. 1
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 13 Abs. 1bis
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 17a
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 24a
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 32
+
+24.09.2003
+
+31.10.2003
+
+totalrevidiert
+
+-
+
+§ 37
+
+24.09.2003
+
+31.10.2003
+
+totalrevidiert
+
+-
+
+§ 38
+
+24.09.2003
+
+31.10.2003
+
+totalrevidiert
+
+-
+
+§ 51 Abs. 1
+
+28.04.2021
+
+01.01.2022
+
+geändert
+
+KB 05.05.2021
+
+§ 55 Abs. 7
+
+27.09.2017
+
+16.11.2017
+
+eingefügt
+
+KB 07.10.2017
+
+§ 64 Abs. 5
+
+27.09.2017
+
+16.11.2017
+
+eingefügt
+
+KB 07.10.2017
+
+§ 65 Abs. 1
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 65 Abs. 2
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 65a
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 66 Abs. 1
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 66 Abs. 2
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 66 Abs. 3
+
+29.04.2015
+
+08.06.2015
+
+eingefügt
+
+KB 09.05.2015
+
+§ 78 Abs. 1
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+§ 78 Abs. 2
+
+29.04.2015
+
+08.06.2015
+
+geändert
+
+KB 09.05.2015
+
+bis
+
+17
