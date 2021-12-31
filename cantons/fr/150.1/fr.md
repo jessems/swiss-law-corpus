@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206858/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
 
 150.1
 Code de procédure et de juridiction administrative (CPJA)
-du 23.05.1991 (version entrée en vigueur le 01.01.2021)
+du 23.05.1991 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 52 al. 1 let. e et 65 de la Constitution cantonale;
@@ -187,7 +187,6 @@ Capacité d'agir en procédure
 1
 Toute partie qui, à teneur du droit civil ou du droit public, peut agir par ellemême, avec le consentement de son représentant légal ou l'autorisation d'une
 autorité, est capable, aux mêmes conditions, d'ester en procédure administrative.
-
 4
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -220,6 +219,13 @@ comme mandataires dans les affaires portées devant le Tribunal cantonal ou
 devant la Commission d'expropriation.
 2
 Toutefois, en matière d'assurances sociales et en matière fiscale, la représentation et l'assistance sont régies par l'article 13.
+Art. 14a Représentation et assistance – Domicile de notification
+1
+Les parties qui déposent des conclusions dans une procédure sont tenues de
+communiquer à l'autorité l'adresse de leur domicile ou de leur siège. Si elles
+sont domiciliées à l'étranger, elles doivent élire un domicile de notification en
+Suisse, à moins que le droit international ou l'autorité étrangère compétente
+n'autorise la notification directe dans l'Etat considéré.
 2
 2.1
 
@@ -233,6 +239,12 @@ Principe
 La compétence des autorités est déterminée par la loi.
 2
 Elle ne peut pas être créée ou modifiée par accord entre l'autorité et les parties.
+5
+
+Code de procédure et de juridiction administrative (CPJA)
+
+150.1
+
 Art. 16
 Examen de la compétence
 1
@@ -240,17 +252,9 @@ L'autorité examine d'office si elle est compétente.
 2
 Si elle tient une autre autorité pour compétente, elle lui transmet aussitôt le
 dossier et en avise les parties.
-
-5
-
-Code de procédure et de juridiction administrative (CPJA)
-
-150.1
-
+3
 L'autorité qui a des doutes sur sa compétence procède à un échange de vues
 avec l'autorité qu'elle estime être compétente.
-3
-
 Art. 17
 Contestation par une partie
 1
@@ -509,15 +513,16 @@ défenderesse ou, lorsque l'Etat est défendeur, dans celle de la partie demande
 Art. 38
 Langue – Dérogations
 1
-Si les circonstances le justifient, notamment en cas de procédure devant une
-autorité cantonale, il peut être dérogé, partiellement ou totalement, aux règles
-énoncées aux articles 36 et 37 al. 1.
+Si les circonstances le justifient, il peut être dérogé, partiellement ou totalement, aux règles énoncées aux articles 36 et 37 al. 1.
+2
+Auprès des autorités dont la compétence s'étend à l'ensemble du canton, les
+parties peuvent s'adresser oralement et par écrit dans la langue officielle de
+leur choix, quelle que soit la langue de la procédure.
 Art. 39
 Langue – Traduction
 1
-Dans les cas où elle n'accorde pas une dérogation, l'autorité retourne en
-principe les écrits d'une partie qui ne sont pas rédigés dans la langue de la
-procédure, en invitant leur auteur à procéder dans cette langue et en l'avertissant que, s'il ne le fait pas dans le délai fixé, elle n'entrera pas en matière.
+En l'absence de dérogation au sens de l'article 38, l'autorité retourne en principe les écrits d'une partie qui ne sont pas rédigés dans la langue de la procédure, en invitant leur auteur à procéder dans cette langue et en l'avertissant
+que, s'il ne le fait pas dans le délai fixé, elle n'entrera pas en matière.
 2
 L'autorité peut aussi exiger de la partie qu'elle fournisse une traduction des
 pièces qui servent de moyens de preuve et qui ne sont pas rédigées dans la
@@ -536,15 +541,16 @@ Mesures provisionnelles et sûretés
 L'autorité peut prendre, d'office ou sur requête, les mesures provisionnelles
 nécessaires à la conservation d'un état de droit ou de fait, notamment de
 moyens de preuve, ou à la sauvegarde d'intérêts menacés.
-2
-Si les mesures provisionnelles sont de nature à causer un dommage important, la partie requérante peut être préalablement astreinte à fournir des sûretés dans un délai convenable. A défaut, ces mesures peuvent être refusées.
-L'Etat et les autres personnes morales de droit public sont dispensés de l'obligation de fournir des sûretés.
 
 11
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+Si les mesures provisionnelles sont de nature à causer un dommage important, la partie requérante peut être préalablement astreinte à fournir des sûretés dans un délai convenable. A défaut, ces mesures peuvent être refusées.
+L'Etat et les autres personnes morales de droit public sont dispensés de l'obligation de fournir des sûretés.
+2
 
 Art. 42
 Suspension, jonction, disjonction
@@ -583,18 +589,18 @@ faits pertinents, sans être limitée par les allégués et les offres de preuve
 parties.
 2
 Elle apprécie les allégués des parties et les preuves selon sa libre conviction.
-Art. 46
-Moyens de preuve
-1
-L'autorité peut recourir aux moyens de preuve suivants:
-a) documents et renseignements des parties, des autorités et de tiers;
-b) rapports officiels;
 12
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
+Art. 46
+Moyens de preuve
+1
+L'autorité peut recourir aux moyens de preuve suivants:
+a) documents et renseignements des parties, des autorités et de tiers;
+b) rapports officiels;
 c) audition des parties;
 d) inspection par l'autorité;
 e) expertises.
@@ -632,10 +638,6 @@ Art. 50
 Coopération des autorités
 1
 Les autorités peuvent requérir auprès des autorités administratives les documents, renseignements et rapports nécessaires à l'établissement des faits.
-2
-L'autorité requise est tenue de prêter assistance, sauf:
-a) lorsque les documents, renseignements et rapports demandés doivent
-rester secrets en vertu de la loi ou en raison de leur nature;
 
 13
 
@@ -643,13 +645,16 @@ Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-b)
-
-lorsqu'un intérêt public ou privé prépondérant s'en trouverait lésé ou risquerait sérieusement de l'être.
+L'autorité requise est tenue de prêter assistance, sauf:
+a) lorsque les documents, renseignements et rapports demandés doivent
+rester secrets en vertu de la loi ou en raison de leur nature;
+b) lorsqu'un intérêt public ou privé prépondérant s'en trouverait lésé ou risquerait sérieusement de l'être.
 Le refus doit être motivé.
 3
 Les litiges entre autorités se règlent conformément aux voies prévues pour
 la résolution des conflits de compétence.
+2
+
 Art. 51
 Coopération des tiers
 1
@@ -684,7 +689,6 @@ Audition de témoins – Obligation de témoigner et exceptions
 1
 Toute personne qui n'est pas partie à la procédure est tenue de témoigner
 lorsqu'elle en est requise.
-
 14
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -1191,7 +1195,6 @@ Dans les cas où elle y est habilitée, l'autorité de recours peut modifier la 
 ou repose sur une constatation inexacte ou incomplète des faits; pour inopportunité, cette aggravation ne peut être ordonnée que si elle est commandée
 par la prise en considération des intérêts d'une partie adverse, à l'exclusion de
 ceux de l'autorité inférieure.
-
 24
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -1803,14 +1806,8 @@ de la juridiction administrative sont versées par le service chargé des relati
 3
 Si le bénéficiaire revient à meilleure fortune ou s'il est démontré que son
 état d'indigence n'existait pas, la collectivité publique peut exiger de lui le
-remboursement de ses prestations. La prétention doit être invoquée dans les
-dix ans dès la clôture de la procédure.
-4
-Le service chargé des relations avec le Pouvoir judiciaire est compétent
-pour demander le remboursement des indemnités fixées par les autorités de
-l'article 2 al. 1 let. a et les autorités de la juridiction administrative. Il reçoit à
-cet effet une copie du dispositif de toutes les décisions d'octroi de l'assistance
-judiciaire et de fixation des listes de frais des défenseurs désignés.
+remboursement de ses prestations (frais de procédure non perçus, frais de représentation ou d'assistance et éventuelles autres indemnisations). La prétention doit être invoquée dans les dix ans dès la clôture de la procédure.
+
 1)
 
 Actuellement: Service de la justice.
@@ -1821,11 +1818,17 @@ Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
+Le service chargé des relations avec le Pouvoir judiciaire est compétent
+pour demander le remboursement des indemnités fixées par les autorités de
+l'article 2 al. 1 let. a et les autorités de la juridiction administrative. Il reçoit à
+cet effet une copie du dispositif de toutes les décisions d'octroi de l'assistance
+judiciaire et de fixation des listes de frais des défenseurs désignés.
+5
 Afin de pouvoir contrôler périodiquement si les conditions d'un tel remboursement sont remplies, le service chargé des relations avec le Pouvoir judiciaire peut accéder, par voie d'appel, aux données du service cantonal chargé
 des impôts directs 2) et aux données des offices de poursuite, sous réserve de
 l'observation des règles découlant de la protection des données. Le Conseil
 d'Etat en fixe les modalités par voie de règlement.
-5
+4
 
 Art. 145c Voies de droit
 1
@@ -1854,11 +1857,6 @@ La fixation du montant des frais de procédure, de l'indemnité de partie ou de
 l'indemnité allouée au défenseur désigné peut faire l'objet d'une réclamation
 auprès de l'autorité qui a statué, lorsque seule cette partie de la décision est
 contestée.
-2
-Lorsque la décision sur réclamation émane d'une autorité qui ne statue pas
-en dernière instance cantonale, elle peut être attaquée auprès de l'autorité de
-recours compétente sur le fond.
-
 2)
 
 Actuellement: Service cantonal des contributions.
@@ -1867,9 +1865,16 @@ Actuellement: Service cantonal des contributions.
 
 Code de procédure et de juridiction administrative (CPJA)
 
-5
-
 150.1
+
+Lorsque la décision sur réclamation émane d'une autorité qui ne statue pas
+en dernière instance cantonale, elle peut être attaquée auprès de l'autorité de
+recours compétente sur le fond.
+3
+Cet article ne s'applique pas en matière d'assurances sociales.
+2
+
+5
 
 Dispositions finales
 
@@ -1900,12 +1905,6 @@ moyens ou de supports électroniques.
 3
 Elles s'appliquent aux prestations que les autorités communales fournissent
 par voie électronique, notamment dans les procédures qui sont une partie intégrante d'une solution mutualisée.
-4
-Elles ne s'appliquent pas aux procédures qui se déroulent devant le Tribunal
-cantonal, les commissions de recours instituées par la loi, la Commission
-d'expropriation, les tribunaux arbitraux en matière d'assurances sociales et le
-Tribunal des mesures de contrainte s'agissant du droit des étrangers. Le Tribunal cantonal est compétent pour régler l'utilisation des moyens et supports
-électroniques dans lesdites procédures.
 
 3)
 
@@ -1916,6 +1915,13 @@ Date d'entrée en vigueur: 1er janvier 1992 (ACE 30.12.1991).
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+Elles ne s'appliquent pas aux procédures qui se déroulent devant le Tribunal
+cantonal, les commissions de recours instituées par la loi, la Commission
+d'expropriation, les tribunaux arbitraux en matière d'assurances sociales et le
+Tribunal des mesures de contrainte s'agissant du droit des étrangers. Le Tribunal cantonal est compétent pour régler l'utilisation des moyens et supports
+électroniques dans lesdites procédures.
+4
 
 Art. A1-2 Définitions
 1
@@ -1949,19 +1955,15 @@ Art. A1-4 Procédures hors du guichet virtuel
 1
 En cas de traitement électronique des données en dehors du guichet de cyberadministration de l'Etat (guichet virtuel), le degré de sécurité et d'authentification doit être adapté à la nature et à la sensibilité des données traitées et
 aux besoins de la procédure concernée.
-2
-Le service en charge de l'informatique et des télécommunications 4) fixe les
-moyens techniques à mettre en œuvre.
-
-4)
-
-Actuellement: Service de l'informatique et des télécommunications.
-
 40
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
+
+Le service en charge de l'informatique et des télécommunications 4) fixe les
+moyens techniques à mettre en œuvre.
+2
 
 Art. A1-5 Notification et observation des délais
 1
@@ -1978,6 +1980,10 @@ Lorsqu'une dérogation de nature procédurale est nécessaire pour que soit assu
 peut l'autoriser temporairement par voie d'ordonnance. Si elles ne sont pas reprises dans une modification légale, ces règles expirent au maximum deux
 ans après l'entrée en vigueur de ladite ordonnance; elles ne peuvent pas être
 prorogées.
+
+4)
+
+Actuellement: Service de l'informatique et des télécommunications.
 
 41
 
@@ -2288,6 +2294,12 @@ Elément touché
 02.11.2016
 15.10.2020
 15.10.2020
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
+09.09.2021
 
 Art. 114
 Art. 128
@@ -2323,6 +2335,12 @@ Art. A1-5
 Art. A1-6
 Art. 110a
 Art. 134 al. 3
+Art. 14a
+Art. 38 al. 1
+Art. 38 al. 2
+Art. 39 al. 1
+Art. 145b al. 3
+Art. 148 al. 3
 
 Type de
 modification
@@ -2360,6 +2378,12 @@ introduit
 introduit
 introduit
 modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -2397,6 +2421,12 @@ vigueur
 01.01.2017
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -2405,12 +2435,6 @@ vigueur
 01.01.1992
 01.01.2008
 01.01.2009
-01.01.2013
-01.01.1999
-01.07.2016
-01.01.2011
-01.07.2003
-01.01.2008
 
 Source (ROF depuis 2002)
 
@@ -2448,28 +2472,22 @@ Source (ROF depuis 2002)
 2016_138
 2020_139
 2020_139
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
+2021_111
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 3
 Art. 5
-Art. 5
-Art. 7a
-Art. 7a
-Art. 8
-Art. 14
-Art. 14
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
 modifié
 modifié
 
@@ -2477,27 +2495,22 @@ Adoption
 23.05.1991
 08.01.2008
 09.10.2008
-15.06.2012
-17.09.1998
-10.09.2015
-31.05.2010
-12.12.2002
-08.01.2008
 
 43
 
 BL/AGS 1991 f 242 / d 244
 2008_001
 2008_118
-2012_052
-BL/AGS 1998 f 462 / d 469
-2015_090
-2010_066
-2003_005
-2008_001
 
 Code de procédure et de juridiction administrative (CPJA)
 Elément touché
+Art. 5
+Art. 7a
+Art. 7a
+Art. 8
+Art. 14
+Art. 14
+Art. 14a
 Art. 20
 Art. 21
 Art. 21
@@ -2507,7 +2520,10 @@ Art. 30
 Art. 30
 Art. 30
 Art. 32
+Art. 38 al. 1
+Art. 38 al. 2
 Art. 39
+Art. 39 al. 1
 Art. 44
 Art. 53
 Art. 54
@@ -2539,20 +2555,16 @@ Art. 114
 Art. 114
 Art. 114
 Art. 115
-Art. 115
-Art. 117
-Art. 120
-Art. 123
-Art. 128
-Art. 128
-Art. 128
-Art. 134 al. 3
-Art. 134a
-Art. 137
 
 Type de
 modification
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -2560,6 +2572,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -2592,19 +2608,16 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 
 Adoption
+15.06.2012
+17.09.1998
+10.09.2015
+31.05.2010
+12.12.2002
+08.01.2008
+09.09.2021
 08.01.2008
 26.06.2006
 15.06.2012
@@ -2614,7 +2627,10 @@ Adoption
 09.10.2008
 19.12.2014
 08.01.2008
+09.09.2021
+09.09.2021
 31.05.2010
+09.09.2021
 06.10.2006
 08.01.2008
 26.06.2006
@@ -2646,21 +2662,18 @@ Adoption
 08.01.2008
 31.05.2010
 21.09.1995
-17.09.1998
-17.03.2015
-09.10.2008
-08.01.2008
-04.10.2006
-08.01.2008
-31.05.2010
-15.10.2020
-10.09.2015
-19.12.2014
 
 44
 
 Entrée en
 vigueur
+01.01.2013
+01.01.1999
+01.07.2016
+01.01.2011
+01.07.2003
+01.01.2008
+01.01.2022
 01.01.2008
 01.01.2007
 01.01.2013
@@ -2670,7 +2683,10 @@ vigueur
 01.01.2009
 01.07.2015
 01.01.2008
+01.01.2022
+01.01.2022
 01.01.2011
+01.01.2022
 01.01.2007
 01.01.2008
 01.01.2007
@@ -2702,19 +2718,16 @@ vigueur
 01.01.2008
 01.01.2011
 01.01.1996
-01.01.1999
-01.01.2016
-01.01.2009
-01.01.2008
-01.01.2007
-01.01.2008
-01.01.2011
-01.01.2021
-01.07.2016
-01.07.2015
 
 150.1
 Source (ROF depuis 2002)
+2012_052
+BL/AGS 1998 f 462 / d 469
+2015_090
+2010_066
+2003_005
+2008_001
+2021_111
 2008_001
 2006_058
 2012_052
@@ -2724,7 +2737,10 @@ Source (ROF depuis 2002)
 2008_118
 2014_103
 2008_001
+2021_111
+2021_111
 2010_066
+2021_111
 2006_120
 2008_001
 2006_058
@@ -2756,19 +2772,19 @@ BL/AGS 1998 f 462 / d 469
 2008_001
 2010_066
 BL/AGS 1995 f 436 / d 440
-BL/AGS 1998 f 462 / d 469
-2015_029
-2008_118
-2008_001
-2006_112
-2008_001
-2010_066
-2020_139
-2015_090
-2014_103
 
 Code de procédure et de juridiction administrative (CPJA)
 Elément touché
+Art. 115
+Art. 117
+Art. 120
+Art. 123
+Art. 128
+Art. 128
+Art. 128
+Art. 134 al. 3
+Art. 134a
+Art. 137
 Art. 142
 Art. 142
 Art. 142
@@ -2783,8 +2799,10 @@ Art. 145a
 Art. 145b
 Art. 145b
 Art. 145b
+Art. 145b al. 3
 Art. 145c
 Art. 147
+Art. 148 al. 3
 Section A1
 Art. A1-1
 Art. A1-2
@@ -2798,6 +2816,16 @@ modification
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -2809,8 +2837,10 @@ introduit
 introduit
 modifié
 modifié
+modifié
 introduit
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -2820,6 +2850,16 @@ introduit
 introduit
 
 Adoption
+17.09.1998
+17.03.2015
+09.10.2008
+08.01.2008
+04.10.2006
+08.01.2008
+31.05.2010
+15.10.2020
+10.09.2015
+19.12.2014
 04.10.1999
 31.05.2010
 19.12.2014
@@ -2834,8 +2874,10 @@ Adoption
 31.05.2010
 08.10.2013
 19.12.2014
+09.09.2021
 31.05.2010
 08.01.2008
+09.09.2021
 02.11.2016
 02.11.2016
 02.11.2016
@@ -2848,6 +2890,16 @@ Adoption
 
 Entrée en
 vigueur
+01.01.1999
+01.01.2016
+01.01.2009
+01.01.2008
+01.01.2007
+01.01.2008
+01.01.2011
+01.01.2021
+01.07.2016
+01.07.2015
 01.07.2000
 01.01.2011
 01.07.2015
@@ -2862,8 +2914,10 @@ vigueur
 01.01.2011
 01.01.2014
 01.07.2015
+01.01.2022
 01.01.2011
 01.01.2008
+01.01.2022
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2874,6 +2928,16 @@ vigueur
 
 150.1
 Source (ROF depuis 2002)
+BL/AGS 1998 f 462 / d 469
+2015_029
+2008_118
+2008_001
+2006_112
+2008_001
+2010_066
+2020_139
+2015_090
+2014_103
 BL/AGS 1999 f 373 / d 379
 2010_066
 2014_103
@@ -2888,8 +2952,10 @@ BL/AGS 1999 f 373 / d 379
 2010_066
 2013_080
 2014_103
+2021_111
 2010_066
 2008_001
+2021_111
 2016_138
 2016_138
 2016_138
