@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Loi fédérale du 23 juin 2006 sur les professions médicales universitaires (Loi sur les professions médicales, LPMéd)"
 short: "LPMéd"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-537-20200201-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-537-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
 811.11
 
-Loi fédérale<br>sur les professions médicales universitaires<sup>[^1]∗</sup>
+Loi fédérale<br>sur les professions médicales universitaires<sup>[^1]</sup>
 
 (Loi sur les professions médicales, LPMéd)
 
-du 23 juin 2006 (Etat le 1<sup>er</sup> février 2020)
+du 23 juin 2006 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -619,28 +619,28 @@ La Commission des professions médicales a les tâches et les compétences suiva
 
 <sup>4</sup> Le registre contient notamment les informations nécessaires aux cantons et aux organes fédéraux dans le cadre de l’application de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^88].
 
-<sup>4bis</sup> Le registre utilise systématiquement le numéro AVS visé à l’art. 50*e*, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^89] en vue de l’identification univoque des personnes qui y figurent, ainsi que pour la mise à jour des données personnelles.[^90]
+<sup>4bis</sup> …[^89]
 
 <sup>5</sup> Le Conseil fédéral édicte des dispositions sur les données personnelles contenues dans le registre et les modalités de leur traitement.
 
-###### Art. 52 Obligation de notifier[^91]
+###### Art. 52 Obligation de notifier[^90]
 
 <sup>1</sup>
 
 Les autorités cantonales compétentes notifient sans retard au DFI:
 
 - a. tout octroi, refus, retrait ou modification d’une autorisation de pratiquer, sous propre responsabilité professionnelle, notamment toute restriction à l’exercice de la profession ainsi que toute mesure disciplinaire qu’elles ordonnent en vertu de l’al. 43;
-- b. toute mesure disciplinaire fondée sur le droit cantonal et ordonnée contre une personne exerçant une profession médicale universitaire soumise à la présente loi.[^92]
+- b. toute mesure disciplinaire fondée sur le droit cantonal et ordonnée contre une personne exerçant une profession médicale universitaire soumise à la présente loi.[^91]
 
 <sup>2</sup> Les organisations responsables d’une filière de formation postgrade annoncent tout octroi d’un titre postgrade fédéral.
 
-###### Art. 53[^93] Communication de données
+###### Art. 53[^92] Communication de données
 
 <sup>1</sup> Les données concernant les mesures disciplinaires ainsi que les raisons du refus de l’autorisation ou de son retrait en vertu de l’art. 38, al. 1, ne peuvent être consultées que par les autorités chargées d’octroyer les autorisations de pratiquer et par les autorités de surveillance.
 
 <sup>2</sup> L’OFSP communique aux autorités chargées des procédures disciplinaires en cours, à leur demande, des renseignements sur les données concernant les restrictions levées et les interdictions temporaires de pratiquer signalées par la mention «radié».
 
-<sup>3</sup> Le numéro AVS visé à l’art. 51, al. 4<sup>bis</sup>, n’est pas accessible au public et n’est disponible que pour le service chargé de la tenue du registre et pour les autorités cantonales chargées de l’octroi des autorisations de pratiquer.
+<sup>3</sup> Le numéro AVS n’est pas accessible au public; il est accessible uniquement au service chargé de la tenue du registre et aux autorités cantonales chargées de l’octroi des autorisations de pratiquer.[^93]
 
 <sup>4</sup> Toutes les autres données sont accessibles au public en ligne.
 
@@ -872,11 +872,11 @@ Date de l’entrée en vigueur[^106]: 1<sup>er</sup> septembre 2007<br>Art. 35 e
 [^86]: Nouvelle teneur de la phrase selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 [^87]: RS 235.1
 [^88]: RS 832.10
-[^89]: RS 831.10
-[^90]: Introduit par le ch. I de la LF du 20 mars 2015 (RO 2015 5081; FF 2013 5583). Nouvelle teneur selon l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^89]: Introduit par le ch. I de la LF du 20 mars 2015 (RO 2015 5081; FF 2013 5583). Abrogé par l’annexe ch. 23 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^90]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 [^91]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^92]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^93]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^92]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^93]: Nouvelle teneur selon l’annexe ch. 23 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^94]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
 [^95]: RS 172.021
 [^96]: Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5081; FF 2013 5583).
