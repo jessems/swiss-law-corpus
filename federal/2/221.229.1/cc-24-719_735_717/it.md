@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Legge federale del 2 aprile 1908 sul contratto d'assicurazione (Legge sul contratto d'assicurazione, LCA)"
 short: "LCA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20110101/it/xml/fedlex-data-admin-ch-eli-cc-24-719_735_717-20110101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20220101/it/xml/fedlex-data-admin-ch-eli-cc-24-719_735_717-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sul contratto d’assicurazione
 
 (Legge sul contratto d’assicurazione, LCA)**[^1]**
 
-del 2 aprile 1908 (Stato 1° gennaio 2011)
+del 2 aprile 1908 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -24,9 +24,11 @@ in esecuzione dell’articolo 64 della Costituzione federale[^2];[^3] <sup><br><
 
 decreta:
 
-# I. Disposizioni generali
+# Capitolo 1: Disposizioni generali[^4]
 
-## Proposta di <br>assicurazione
+## Sezione 1: Conclusione del contratto[^5]
+
+### Proposta di <br>assicurazione
 
 ###### Art. 1
 
@@ -38,7 +40,7 @@ decreta:
 
 <sup>4</sup> Il proponente è liberato quando l’accettazione dell’assicuratore non gli sia giunta prima della scadenza del termine.
 
-## Proposte <br>speciali
+### Proposte <br>speciali
 
 ###### Art. 2
 
@@ -48,77 +50,106 @@ decreta:
 
 <sup>3</sup> Queste disposizioni non si applicano alla proposta di aumentare la somma assicurata.
 
-## Obbligo d’informare dell’assicuratore
+### Diritto di revoca
 
-###### Art. 3[^4]
+###### Art. 2a[^6]
+
+<sup>1</sup> Lo stipulante può revocare la proposta di conclusione del contratto o la dichiarazione di accettazione dello stesso per scritto o in un’altra forma che consenta la prova per testo.
+
+<sup>2</sup> Il termine di revoca è di quattordici giorni e decorre dal momento in cui lo stipulante ha proposto o accettato il contratto.
+
+<sup>3</sup> Il termine è osservato se lo stipulante comunica la revoca all’assicuratore, o consegna la dichiarazione di revoca alla posta, entro l’ultimo giorno del termine.
+
+<sup>4</sup> Il diritto di revoca è escluso per le assicurazioni collettive di persone, le coperture provvisorie e le convenzioni di durata inferiore a un mese.
+
+<sup>5</sup> Fintantoché, nonostante la revoca, il terzo leso può fare valere in buona fede pretese nei confronti dell’assicuratore, lo stipulante deve il premio e l’assicuratore non può opporre al terzo leso l’inefficacia del contratto.
+
+### Effetti della revoca
+
+###### Art. 2b[^7]
+
+<sup>1</sup> La revoca rende inefficace sin dall’inizio la proposta di conclusione del contratto o la dichiarazione di accettazione dello stipulante. Nel caso di assicurazioni sulla vita vincolate a partecipazioni, dev’essere restituito il valore al momento della revoca.
+
+<sup>2</sup> Le parti devono restituire le prestazioni già ricevute.
+
+<sup>3</sup> Lo stipulante non deve all’assicuratore nessun’altra indennità. Ove l’equità lo richieda, lo stipulante deve rifondere in tutto o in parte all’assicuratore le spese per gli accertamenti particolari da questo svolti in buona fede in vista della conclusione del contratto.
+
+## Sezione 2: Obblighi d’informare[^8]
+
+### Obbligo d’informare dell’assicuratore
+
+###### Art. 3[^9]
 
 <sup>1</sup>
 
-Prima della conclusione del contratto d’assicurazione, l’assicuratore deve informare lo stipulante, in maniera comprensibile, sulla propria identità e sul contenuto essenziale del contratto d’assicurazione. Egli lo informa sui seguenti elementi:
+Prima della conclusione del contratto d’assicurazione, l’assicuratore deve informare lo stipulante, in maniera comprensibile e in una forma che consenta la prova per testo, sulla propria identità e sul contenuto essenziale del contratto d’assicurazione. Esso lo informa sui seguenti elementi:[^10]
 
 - a. rischi assicurati;
-- b. portata della protezione assicurativa;
+- b.[^11] l’estensione della copertura assicurativa e il tipo di assicurazione, ovvero se si tratta di un’assicurazione di somma fissa o di un’assicurazione contro i danni;
 - c. premi dovuti e altri obblighi dello stipulante;
 - d. durata e estinzione del contratto d’assicurazione;
 - e. basi di calcolo e principi e metodi per la determinazione delle eccedenze e la partecipazione alle stesse;
-- f. valori di riscatto e di trasformazione;
-- g. trattamento dei dati personali, compresi lo scopo e il genere della collezione di dati, nonché destinatari e conservazione dei dati.
+- f.[^12] i valori di riscatto e di trasformazione, nonché le principali tipologie di costi legate al riscatto di un’assicurazione sulla vita suscettibile di riscatto;
+- g. trattamento dei dati personali, compresi lo scopo e il genere della collezione di dati, nonché destinatari e conservazione dei dati;
+- h.[^13] il diritto di revoca secondo l’articolo 2*a*nonché la forma e il termine della revoca;
+- i.[^14] il termine di presentazione dell’avviso di sinistro di cui all’articolo 38 capoverso 1;
+- j.[^15] la validità temporale della protezione assicurativa, in particolare nei casi in cui il sinistro accada nel corso della durata del contratto ma il danno che ne deriva si verifichi soltanto dopo l’estinzione del contratto.
 
 <sup>2</sup> Tali informazioni sono fornite allo stipulante in modo tale ch’egli possa esserne a conoscenza quando propone o accetta il contratto d’assicurazione. In ogni caso, a quel momento deve essere in possesso delle condizioni generali d’assicurazione e dell’informazione di cui al capoverso 1 lettera g.
 
-<sup>3</sup> In caso di contratti collettivi che conferiscono un diritto diretto alle prestazioni a persone diverse dallo stipulante, questi è tenuto ad informare tali persone sul contenuto essenziale, sulle modifiche e sullo scioglimento del contratto. L’assicuratore mette a disposizione dello stipulante la documentazione necessaria a tal fine.[^5]
+<sup>3</sup> Il datore di lavoro che conclude un’assicurazione collettiva di persone per proteggere i propri lavoratori è tenuto a informarli, per scritto o in un’altra forma che consenta la prova per testo, sul contenuto essenziale, sulle modifiche e sullo scioglimento del contratto. L’assicuratore mette a disposizione del datore di lavoro la documentazione necessaria a tal fine.[^16]
 
-## Violazione dell’obbligo d’informare
+### Violazione dell’obbligo d’informare
 
-###### Art. 3a[^6]
+###### Art. 3a[^17]
 
-<sup>1</sup> Se l’assicuratore ha violato l’obbligo d’informare di cui all’articolo 3, lo stipulante ha il diritto di recedere dal contratto, in forma scritta. Il recesso ha effetto dal momento in cui perviene all’assicuratore.
+<sup>1</sup> Se l’assicuratore ha violato l’obbligo d’informare di cui all’articolo 3, lo stipulante ha il diritto di recedere dal contratto per scritto o in un’altra forma che consenta la prova per testo. Il recesso ha effetto dal momento in cui perviene all’assicuratore.
 
-<sup>2</sup> Il diritto di recesso si estingue quattro settimane dopo che lo stipulante è venuto a conoscenza della violazione dell’obbligo e delle informazioni di cui all’articolo 3, ma al più tardi un anno dopo la violazione dell’obbligo.
+<sup>2</sup> Il diritto di recesso si estingue quattro settimane dopo che lo stipulante è venuto a conoscenza della violazione dell’obbligo e delle informazioni di cui all’articolo 3, ma al più tardi due anni dopo la violazione dell’obbligo.
 
-## Dichiarazioni <br>obbligatorie <br>alla conclusione del contratto
+### Dichiarazioni obbligatorie
 
-### a. In genere
+#### a. In genere[^18]
 
 ###### Art. 4
 
-<sup>1</sup> Il proponente deve dichiarare per iscritto all’assicuratore, sulla scorta di un questionario o in risposta ad altre domande scritte, tutti i fatti rilevanti per l’apprezzamento del rischio, in quanto e come gli sono o gli devono essere noti alla conclusione del contratto.
+<sup>1</sup> Il proponente deve dichiarare all’assicuratore, sulla scorta di un questionario o in risposta a domande poste in altra forma, tutti i fatti rilevanti per l’apprezzamento del rischio, in quanto e come gli sono o gli devono essere noti. Le domande e la dichiarazione devono essere fatte per scritto o in un’altra forma che consenta la prova per testo.[^19]
 
 <sup>2</sup> Sono rilevanti i fatti che possono influire sulla determinazione dell’assicuratore a conchiudere il contratto od a conchiuderlo alle condizioni convenute.
 
-<sup>3</sup> Si presumono rilevanti i fatti in merito ai quali l’assicuratore abbia formulato per iscritto delle questioni precise, non equivoche.
+<sup>3</sup> Si presumono rilevanti i fatti in merito ai quali l’assicuratore abbia formulato domande precise, non equivoche.[^20]
 
-### b. Nel contratto <br>conchiuso a <br>mezzo di rappresentante
+#### b. In caso di rappresentanza[^21]
 
-### c. Nell’assicurazione per conto altrui
+#### c. Nell’assicurazione di terzi[^22]
 
 ###### Art. 5
 
 <sup>1</sup> Quando il contratto sia conchiuso a mezzo di un rappresentante, si dichiareranno e i fatti rilevanti che sono o devono essere noti al rappresentato e quelli che sono o devono essere noti al rappresentante.
 
-<sup>2</sup> Nel caso di assicurazione per conto altrui (art. 16) si dichiareranno anche i fatti rilevanti che sono o devono essere noti al terzo assicurato stesso od al suo intermediario, eccettochè il contratto non venga conchiuso ad insaputa di queste persone o non sia possibile di avvisare in tempo utile il proponente.
+<sup>2</sup> Nel caso dell’assicurazione di terzi (art. 16) si dichiareranno anche i fatti rilevanti che sono o devono essere noti al terzo assicurato o al suo intermediario, a meno che il contratto non venga concluso a loro insaputa o non sia possibile avvisare in tempo utile il proponente.[^23]
 
-## Reticenze e loro conseguenze
+### Reticenze e loro conseguenze
 
-### a. In genere
+#### a. In genere
 
-###### Art. 6[^7]
+###### Art. 6[^24]
 
-<sup>1</sup> Se alla conclusione del contratto chi era tenuto a fare la dichiarazione ha dichiarato inesattamente o taciuto un fatto rilevante che conosceva o doveva conoscere e a proposito del quale era stato interpellato per scritto, l’assicuratore ha il diritto di recedere dal contratto, in forma scritta. Il recesso ha effetto dal momento in cui perviene allo stipulante.
+<sup>1</sup> Se nel rispondere alle domande di cui all’articolo 4 capoverso 1 chi era tenuto a fare la dichiarazione ha dichiarato inesattamente o taciuto un fatto rilevante che conosceva o doveva conoscere e a proposito del quale era stato interpellato, l’assicuratore ha il diritto di recedere dal contratto per scritto o in un’altra forma che consenta la prova per testo.[^25] Il recesso ha effetto dal momento in cui perviene allo stipulante.
 
 <sup>2</sup> Il diritto di recesso si estingue quattro settimane dopo che l’assicuratore è venuto a conoscenza della reticenza.
 
-<sup>3</sup> Quando il contratto è sciolto per recesso in virtù del capoverso 1, l’obbligo dell’assicuratore di fornire la sua prestazione si estingue anche per i danni già intervenuti, se il fatto che è stato oggetto della reticenza ha influito sull’insorgere o la portata del danno. Se ha già fornito prestazioni per un siffatto sinistro, l’assicuratore ha diritto a restituzione.
+<sup>3</sup> Quando il contratto è sciolto per recesso in virtù del capoverso 1, l’obbligo dell’assicuratore di fornire la prestazione si estingue anche per i danni già intervenuti, nella misura in cui il fatto che è stato oggetto della reticenza abbia influito sull’insorgere o sulla portata del danno. Se ha già fornito prestazioni per un siffatto sinistro, l’assicuratore ha diritto a restituzione.[^26]
 
 <sup>4</sup> In caso di recesso da un contratto d’assicurazione sulla vita, riscattabile secondo la presente legge (art. 90 cpv. 2), l’assicuratore fornisce la prestazione prevista in caso di riscatto.
 
-### b. Nel contratto <br>di assicurazione <br>collettiva
+#### b. Nel contratto <br>di assicurazione <br>collettiva
 
 ###### Art. 7
 
 Quando il contratto comprenda più cose o più persone e la reticenza si riferisca solamente ad alcune di queste cose o di queste persone, l’assicurazione rimane in vigore per le altre ove risulti dalle circostanze che l’assicuratore le avrebbe assicurate anche sole alle medesime condizioni.
 
-## Validità del <br>contratto <br>nonostante <br>la reticenza
+### Validità del <br>contratto <br>nonostante <br>la reticenza
 
 ###### Art. 8
 
@@ -131,49 +162,51 @@ Nonostante la reticenza (art. 6) l’assicuratore non può recedere dal contratt
 - 5. se l’assicuratore ha rinunciato al diritto di recedere dal contratto;
 - 6. se chi è tenuto a fare la dichiarazione non risponde ad una questione a lui posta e l’assicuratore ha conchiuso ciò nondimeno il contratto. Questa disposizione non si applica al caso in cui, giusta le altre comunicazioni dell’obbligato alla dichiarazione, la questione debba essere considerata come se avesse ricevuto una risposta in un determinato senso e tale risposta apparisca come una reticenza sopra un fatto rilevante che l’obbligato alla dichiarazione conosceva o doveva conoscere.
 
-## Nullità del <br>contratto di <br>assicurazione
+## Sezione 3: Contenuto e obbligatorietà del contratto[^27]
 
-###### Art. 9[^8]
+### Copertura provvisoria
 
-Riservati i casi di cui all’articolo 100 capoverso 2, il contratto di assicurazione è nullo se, al momento in cui fu conchiuso, il rischio era già scomparso o il sinistro era già accaduto.
+###### Art. 9[^28]
 
-## Eccezioni per <br>l’assicurazione-incendio e <br>l’assicurazione <br>trasporti
+<sup>1</sup> Perché un assicuratore sia tenuto a fornire la prestazione in caso di copertura provvisoria, è sufficiente che i rischi assicurati e l’estensione della copertura assicurativa provvisoria siano determinabili. L’obbligo d’informare dell’assicuratore si riduce di conseguenza.
 
-###### Art. 10
+<sup>2</sup> Un premio è dovuto per quanto sia convenuto o usuale.
 
-<sup>1</sup> La disposizione dell’articolo 9 della presente legge non si applica alle assicurazioni-incendio relative ad oggetti situati all’estero ed alle assicurazioni-trasporti se non quando entrambe le parti sapevano al momento della conclusione del contratto che il rischio era già scomparso o che il sinistro era già accaduto.
+<sup>3</sup> Se non è limitata nel tempo, la copertura provvisoria può essere disdetta in ogni tempo con un preavviso di quattordici giorni. Essa cessa comunque al momento della conclusione del contratto definitivo con l’assicuratore in questione o con un altro assicuratore.
 
-<sup>2</sup> Se al momento della conclusione del contratto l’assicuratore solo sapeva che il rischio era già scomparso, lo stipulante non è vincolato al contratto. L’assicuratore non ha diritto né al premio né al rimborso delle spese.
+<sup>4</sup> L’assicuratore deve confermare per scritto la copertura provvisoria.
 
-<sup>3</sup> Se al momento della conclusione del contratto lo stipulante solo sapeva che il sinistro era già accaduto, l’assicuratore non è vincolato al contratto. L’assicuratore ha diritto al rimborso delle spese.
+### Assicurazione con effetto retroattivo
 
-## Polizza
+###### Art. 10[^29]
 
-### a. Contenuto
+<sup>1</sup> Il contratto può esplicare effetti a una data anteriore alla sua conclusione se sussiste un interesse assicurabile.
 
-###### Art. 11
+<sup>2</sup> L’assicurazione con effetto retroattivo è nulla se soltanto lo stipulante o l’assicurato sapeva o avrebbe dovuto sapere che il sinistro si era già verificato.
 
-<sup>1</sup> L’assicuratore è tenuto a rilasciare allo stipulante una polizza che accerti i diritti e gli obblighi delle parti. Egli ha diritto di esigere dallo stipulante, oltre alle spese di porto e di bollo, una tassa per la compilazione della polizza e per le modificazioni della stessa. Il Consiglio federale potrà fissare mediante ordinanza il massimo di questa tassa.
+### Polizza
 
-<sup>2</sup> L’assicuratore deve inoltre rilasciare allo stipulante, a richiesta e contro rimborso delle spese, una copia delle dichiarazioni contenute nella proposta di assicurazione o altrimenti fatte dal proponente e sulla cui base l’assicurazione fu conchiusa.
+#### a. Contenuto
 
-### b. Accettazione <br>senza riserva
+###### Art. 11[^30]
 
-###### Art. 12
+<sup>1</sup> L’assicuratore rilascia allo stipulante una polizza che stabilisce i diritti e gli obblighi delle parti.
 
-<sup>1</sup> Quando il contenuto della polizza o delle aggiunte alla stessa non concordi colle convenzioni intervenute, lo stipulante deve chiederne la rettifica entro quattro settimane dal ricevimento della polizza senza di che il tenore di questa si ritiene da lui accettato.
+<sup>2</sup> L’assicuratore deve rilasciare allo stipulante che ne faccia richiesta una copia delle dichiarazioni contenute nella proposta di assicurazione o altrimenti fatte dal proponente e sulla cui base l’assicurazione è stata conclusa.
 
-<sup>2</sup> Questa disposizione dev’essere inserita testualmente in ogni polizza.
+#### b. ...
 
-### c. Ammortizzazione
+###### Art. 12[^31]
+
+#### c. Ammortizzazione
 
 ###### Art. 13
 
-<sup>1</sup> …[^9]
+<sup>1</sup> ...[^32]
 
-<sup>2</sup> All’ammortizzazione delle polizze si applicano per analogia le disposizioni del Codice federale delle obbligazioni del 14 giugno 1881[^10] sull’ammortizzazione dei titoli al portatore, con la variante che il termine di produzione dev’essere di un anno al più.
+<sup>2</sup> All’ammortizzazione delle polizze si applicano per analogia le disposizioni del Codice federale delle obbligazioni del 14 giugno 1881[^33] sull’ammortizzazione dei titoli al portatore, con la variante che il termine di produzione dev’essere di un anno al più.
 
-## Sinistro <br>cagionato <br>da colpa
+### Sinistro <br>cagionato <br>da colpa
 
 ###### Art. 14
 
@@ -185,65 +218,49 @@ Riservati i casi di cui all’articolo 100 capoverso 2, il contratto di assicura
 
 <sup>4</sup> Se il sinistro è dovuto a colpa lieve dello stipulante o dell’avente diritto, se questi si sono resi colpevoli di negligenza lieve a’ sensi del lemma precedente o se il sinistro fu cagionato per colpa lieve di una delle altre persone quivi indicate, l’assicuratore risponde per intero.
 
-## Dovere <br>di umanità
+### Dovere <br>di umanità
 
 ###### Art. 15
 
 Quando una delle persone indicate nell’articolo 14 della presente legge abbia cagionato il sinistro adempiendo un dovere d’umanità, l’assicuratore risponde per intero.
 
-## Assicurazione <br>per conto <br>altrui
+### Oggetto dell’assicurazione
 
-###### Art. 16
+###### Art. 16[^34]
 
-<sup>1</sup> L’assicurazione può essere conchiusa per conto proprio o per conto altrui, con o senza designazione della persona del terzo assicurato.
+<sup>1</sup> L’assicurazione ha per oggetto un interesse assicurabile dello stipulante (assicurazione per conto proprio) o di un terzo (assicurazione per conto di terzi). L’assicurazione può riferirsi alla persona, a cose o al rimanente patrimonio dello stipulante (assicurazione propria) o di un terzo (assicurazione di terzi).
 
-<sup>2</sup> Nel dubbio si presume che lo stipulante abbia conchiuso l’assicurazione per conto proprio.
+<sup>2</sup> Nel dubbio si presume che lo stipulante abbia concluso l’assicurazione per conto proprio.
 
-## Particolarità <br>dell’assicurazione per <br>conto altrui
+<sup>3</sup> Nel caso dell’assicurazione per conto di terzi, l’assicuratore può opporre loro tutte le eccezioni opponibili allo stipulante.
 
-###### Art. 17
+###### Art. 17 e 18[^35]
 
-<sup>1</sup> L’assicurazione per conto altrui vincola l’assicuratore anche quando il terzo assicurato ratifichi il contratto solo dopo accaduto il sinistro.
+## Sezione 4: Premio[^36]
 
-<sup>2</sup> Lo stipulante ha diritto di pretendere l’indennità dall’assicuratore senza il consenso dell’assicurato, se questi gli ha conferito senza riserva il mandato di conchiudere l’assicurazione o se allo stipulante incombeva per legge l’obbligo di provvedere all’assicurazione.
-
-<sup>3</sup> L’assicuratore non ha diritto di compensare i crediti che gli spettano verso lo stipulante coll’indennità dovuta all’assicurato. Rimane ferma la disposizione dell’articolo 18 capoverso 2 della presente legge.
-
-## Premio
-
-### a. Da chi è <br>dovuto
-
-###### Art. 18
-
-<sup>1</sup> Obbligato al pagamento del premio è lo stipulante.
-
-<sup>2</sup> Nell’assicurazione per conto altrui l’assicuratore ha diritto di esigere il pagamento del premio anche dall’assicurato, se lo stipulante è divenuto insolvibile e non ha peranco ricevuto il premio dall’assicurato.
-
-<sup>3</sup> Nell’assicurazione a favore di terzi l’assicuratore ha diritto di compensare il premio con la prestazione da lui dovuta al beneficiario.
-
-### b. Scadenza
+### Scadenza[^37]
 
 ###### Art. 19
 
 <sup>1</sup> Salvo stipulazione contraria il premio per il primo periodo di assicurazione scade al momento della conclusione del contratto. Per periodo di assicurazione s’intende lo spazio di tempo secondo il quale vien calcolata l’unità di premio. Nel dubbio il periodo di assicurazione è di un anno.
 
-<sup>2</sup> L’assicuratore che ha rilasciato la polizza avanti il pagamento del primo premio non può invocare la clausola della polizza stessa giusta la quale l’assicurazione entra in vigore solo dopo il pagamento di detto premio.
+<sup>2</sup> ...[^38]
 
 <sup>3</sup> I premi successivi scadono, nel dubbio, al principio d’ogni nuovo periodo di assicurazione.
 
-### c. Obbligo <br>della diffida. <br>Conseguenze <br>della mora
+### Obbligo della diffida. Conseguenze della mora[^39]
 
 ###### Art. 20
 
-<sup>1</sup> Se il premio non è pagato alla scadenza o entro il termine di rispetto concesso dal contratto, il debitore dev’essere diffidato per iscritto a sue spese e sotto comminatoria delle conseguenze della mora, ad effettuarne il pagamento entro quattordici giorni dall’invio della diffida.
+<sup>1</sup> Se il premio non è pagato alla scadenza o entro il termine di rispetto concesso dal contratto, il debitore dev’essere diffidato per scritto o in un’altra forma che consenta la prova per testo, a sue spese e sotto comminatoria delle conseguenze della mora, ad effettuarne il pagamento entro quattordici giorni dall’invio della diffida.[^40]
 
-<sup>2</sup> Se il premio è incassato presso il debitore, l’assicuratore può sostituire la diffida scritta con una verbale.
+<sup>2</sup> Se il premio è incassato presso il debitore, la diffida può essere comunicata oralmente.[^41]
 
 <sup>3</sup> Se la diffida rimane senza effetto l’obbligazione dell’assicuratore è sospesa a datare dalla scadenza del termine di diffida.
 
 <sup>4</sup> È riservata la disposizione dell’articolo 93 della presente legge.
 
-### d. Rapporto <br>contrattuale <br>dopo la mora
+### Rapporto contrattuale dopo la mora[^42]
 
 ###### Art. 21
 
@@ -251,41 +268,41 @@ Quando una delle persone indicate nell’articolo 14 della presente legge abbia 
 
 <sup>2</sup> Se l’assicuratore ha richiesto il premio o l’ha accettato più tardi, la sua responsabilità rinasce dal momento in cui il premio arretrato venga pagato con interessi e spese.
 
-### e. Luogo del <br>pagamento; <br>Debito portabile e debito <br>chiedibile
+###### Art. 22 e 23[^43]
 
-###### Art. 22[^11]
+### Divisibilità del premio[^44]
 
-<sup>1</sup> I premio è pagabile, per l’assicuratore svizzero, alla sua sede, per l’assicuratore straniero, alla sede dell’insieme degli affari svizzeri, qualora l’assicuratore non abbia designato allo stipulante un altro luogo di pagamento in Svizzera.
-
-<sup>2</sup> L’assicuratore che, senza esservi obbligato, ha proceduto regolarmente all’incasso del premio presso il debitore, deve attenersi a tale uso finché non l’abbia espressamente revocato.
-
-### f. Riduzione <br>del premio
-
-###### Art. 23
-
-Quando il premio sia stato convenuto in considerazione di determinate circostanze che aggravavano il rischio, e queste circostanze siano scomparse o abbiano perduto la loro importanza nel corso dell’assicurazione, lo stipulante può chiedere che per i periodi futuri di assicurazione il premio sia ridotto in conformità di tariffa.
-
-### g. Divisibilità <br>del premio
-
-###### Art. 24[^12]
+###### Art. 24[^45]
 
 <sup>1</sup> Se il contratto d’assicurazione è sciolto o si estingue prima della scadenza, il premio è dovuto soltanto sino al momento dello scioglimento del contratto. È fatto salvo l’articolo 42 capoverso 3.
 
 <sup>2</sup> Il premio relativo al periodo assicurativo in corso è dovuto interamente se l’assicuratore ha fornito la prestazione assicurativa in seguito al venir meno del rischio.
 
-###### Art. 25 a 27[^13]
+###### Art. 25 a 27[^46]
 
-## Aggravamento <br>del rischio ad <br>opera dello <br>stipulante
+## Sezione 5: Modifica del contratto[^47]
+
+### Aggravamento <br>del rischio ad <br>opera dello <br>stipulante
 
 ###### Art. 28
 
 <sup>1</sup> Se nel corso dell’assicurazione lo stipulante ha cagionato un aggravamento essenziale del rischio, l’assicuratore non è vincolato per l’avvenire al contratto.
 
-<sup>2</sup> L’aggravamento del rischio è essenziale quando derivi dalla modificazione di un fatto rilevante per l’apprezzamento del rischio (art. 4) e del quale le parti abbiano determinato l’estensione alla conclusione del contratto.
+<sup>2</sup> L’aggravamento del rischio è essenziale quando derivi dalla modificazione di un fatto rilevante per l’apprezzamento del rischio (art. 4) e del quale le parti abbiano determinato l’estensione basandosi sulle risposte alle domande di cui all’articolo 4 capoverso 1.[^48]
 
 <sup>3</sup> Il contratto può disporre se, in che misura ed entro quali termini lo stipulante debba dare avviso di tali aggravamenti del rischio all’assicuratore.
 
-## Riserva di <br>patti speciali
+### Diminuzione del rischio
+
+###### Art. 28a[^49]
+
+<sup>1</sup> In caso di diminuzione essenziale del rischio, lo stipulante può recedere dal contratto con un preavviso di quattro settimane, per scritto o in un’altra forma che consenta la prova per testo, o esigere una riduzione del premio.
+
+<sup>2</sup> Se l’assicuratore respinge la domanda di riduzione del premio o lo stipulante non è d’accordo con la riduzione offerta, quest’ultimo può recedere dal contratto con un preavviso di quattro settimane, per scritto o in un’altra forma che consenta la prova per testo, entro quattro settimane dal momento in cui gli è pervenuta la risposta dell’assicuratore.
+
+<sup>3</sup> La riduzione del premio ha effetto a decorrere dal momento in cui l’assicuratore riceve la comunicazione di cui al capoverso 1.
+
+### Riserva di <br>patti speciali
 
 ###### Art. 29
 
@@ -293,7 +310,7 @@ Quando il premio sia stato convenuto in considerazione di determinate circostanz
 
 <sup>2</sup> L’assicuratore non può invocare la clausola che lo libera dal contratto qualora lo stipulante manchi a questi obblighi se tale mancanza non ha esercitato alcuna influenza sull’avverarsi del sinistro e sull’estensione delle prestazioni incombenti all’assicuratore.
 
-## Aggravamento <br>del rischio senza concorso dello <br>stipulante
+### Aggravamento <br>del rischio senza concorso dello <br>stipulante
 
 ###### Art. 30
 
@@ -301,13 +318,13 @@ Quando il premio sia stato convenuto in considerazione di determinate circostanz
 
 <sup>2</sup> Se lo stipulante non ha mancato a quest’obbligo e l’assicuratore si è riservato il diritto di risolvere il contratto per causa d’aggravamento essenziale del rischio, la responsabilità dell’assicuratore si estingue quattordici giorni dopo ch’egli abbia notificato allo stipulante il suo recesso dal contratto.
 
-## Aggravamento <br>del rischio nel <br>contratto di <br>assicurazione <br>collettiva
+### Aggravamento <br>del rischio nel <br>contratto di <br>assicurazione <br>collettiva
 
 ###### Art. 31
 
 Quando il contratto comprenda più cose o più persone e l’aggravamento del rischio concerna solamente alcune di queste cose o di queste persone, l’assicurazione rimane in vigore per le altre a quanto lo stipulante paghi, a prima richiesta dell’assicuratore, il maggior premio che fosse dovuto per esse.
 
-## Aggravamento <br>senza conseguenze
+### Aggravamento <br>senza conseguenze
 
 ###### Art. 32
 
@@ -318,49 +335,86 @@ L’aggravamento del rischio non produce effetto giuridico:
 - 3. quando sia stato imposto da un dovere d’umanità;
 - 4. quando l’assicuratore abbia espressamente o tacitamente rinunciato a recedere dal contratto, specie quando dopo aver ricevuto dallo stipulante l’avviso scritto dell’aggravamento del rischio egli non gli abbia notificato entro quattordici giorni il suo recesso dal contratto.
 
-## Estensione <br>del rischio
+### Estensione <br>del rischio
 
 ###### Art. 33
 
 Salvo disposizione contraria della presente legge, l’assicuratore risponde di tutti gli avvenimenti che presentino i caratteri del rischio contro le conseguenze del quale l’assicurazione fu conchiusa, eccettochè il contratto non escluda dall’assicurazione singoli avvenimenti in modo preciso, non equivoco.
 
-## Responsabilità dell’assicuratore per i suoi intermediari
+### Responsabilità dell’assicuratore per i suoi intermediari
 
-###### Art. 34[^14]
+###### Art. 34[^50]
 
 Nei confronti dello stipulante, l’assicuratore risponde anche degli atti del proprio intermediario.
 
-## Revisione <br>delle condizioni <br>generali <br>d’assicurazione
+### Revisione <br>delle condizioni <br>generali <br>d’assicurazione
 
 ###### Art. 35
 
 Se nel corso dell’assicurazione le condizioni generali di assicurazione della medesima specie vengono modificate, lo stipulante può chiedere che il contratto sia continuato alle nuove condizioni. Tuttavia se per l’assicurazione alle nuove condizioni occorre una prestazione maggiore, egli deve corrispondere il congruo equivalente.
 
-## Revoca dell’autorizzazione; conseguenze di diritto privato<sup>[^15]</sup>
+## Sezione 6: Estinzione del contratto[^51]
+
+### Recesso ordinario
+
+###### Art. 35a[^52]
+
+<sup>1</sup> Anche se il contratto è stato concluso per una durata più lunga, vi si può recedere per scritto o in un’altra forma che consenta la prova per testo alla fine del terzo anno e di ogni anno successivo con un preavviso di tre mesi.
+
+<sup>2</sup> Le parti possono convenire la possibilità di recedere dal contratto prima della fine del terzo anno. I termini per il recesso devono essere identici per entrambe le parti.
+
+<sup>3</sup> L’assicurazione sulla vita è esclusa dal diritto di recesso ordinario.
+
+<sup>4</sup> Nell’assicurazione complementare all’assicurazione sociale malattie (art. 2 cpv. 2 della legge del 26 settembre 2014[^53] sulla vigilanza sull’assicurazione malattie), il diritto di recesso ordinario e quello in caso di sinistro possono essere esercitati unicamente dallo stipulante (art. 42 cpv. 1 della presente legge). Nell’assicurazione collettiva d’indennità giornaliera tali diritti possono essere esercitati da entrambe le parti.
+
+### Recesso straordinario
+
+###### Art. 35b[^54]
+
+<sup>1</sup> Per scritto o in un’altra forma che consenta la prova per testo, si può recedere in ogni tempo dal contratto per gravi motivi.
+
+<sup>2</sup>
+
+Si considera grave motivo segnatamente:
+
+- a. una modifica imprevedibile delle disposizioni legali che rende impossibile l’adempimento del contratto;
+- b. ogni circostanza che non consenta, per ragioni di buona fede, di esigere la continuazione del contratto da parte del recedente.
+
+### Casi d’assicurazione pendenti
+
+###### Art. 35c[^55]
+
+<sup>1</sup> Sono nulle le disposizioni contrattuali che permettono all’assicuratore di limitare o sopprimere unilateralmente, quanto alla loro durata o alla loro entità, gli obblighi di prestazione periodici esistenti a seguito di malattia o infortunio, se il contratto è sciolto in seguito al verificarsi del sinistro.
+
+<sup>2</sup> In caso di cambiamento di assicurazione, è fatta salva la prosecuzione dell’assicurazione da parte di un altro assicuratore, che assuma gli obblighi di prestazione di cui al capoverso 1 quanto alla loro durata o alla loro entità.
+
+### Revoca dell’autorizzazione; conseguenze di diritto privato<sup>[^56]</sup>
 
 ###### Art. 36
 
-<sup>1</sup> Lo stipulante ha diritto di recedere dal contratto se all’assicuratore è stata revocata l’autorizzazione conformemente all’articolo 61 della legge del 17 dicembre 2004[^16] sulla sorveglianza degli assicuratori (LSA).[^17]
+<sup>1</sup> Lo stipulante ha diritto di recedere in ogni tempo dal contratto se l’assicuratore che è parte al contratto non dispone dell’autorizzazione a esercitare l’attività assicurativa prescritta dalla legge del 17 dicembre 2004[^57] sulla sorveglianza degli assicuratori (LSA) o tale autorizzazione gli è stata revocata.[^58]
 
-<sup>2</sup> Se recede dal contratto, lo stipulante può pretendere la restituzione del premio pagato per il tempo di assicurazione non ancora trascorso.
+<sup>2</sup> ... [^59]
 
 <sup>3</sup> Se recede da un contratto di assicurazione sulla vita, ha diritto alla riserva.
 
 <sup>4</sup> Egli conserva inoltre l’azione di risarcimento.
 
-## Fallimento <br>dell’assicuratore
+### Fallimento <br>dell’assicuratore
 
 ###### Art. 37
 
-<sup>1</sup> Nel caso di fallimento dell’assicuratore il contratto si estingue quattro settimane dopo la pubblicazione della dichiarazione di fallimento.[^18]
+<sup>1</sup> Nel caso di fallimento dell’assicuratore il contratto si estingue quattro settimane dopo la pubblicazione della dichiarazione di fallimento. È fatto salvo l’articolo 55 LSA[^60].[^61]
 
-<sup>2</sup> Lo stipulante può far valere le pretese specificate nell’articolo 36 capoversi 2 e 3 della presente legge.
+<sup>2</sup> Lo stipulante può far valere il diritto di cui all’articolo 36 capoverso 3.[^62]
 
 <sup>3</sup> Se per il periodo di assicurazione in corso lo stipulante ha verso l’assicuratore un diritto a indennità, egli può far valere a sua scelta, questo diritto o le pretese suindicate.
 
 <sup>4</sup> Gli rimangono inoltre riservati i diritti di risarcimento.
 
-## Obbligo <br>di dare avviso <br>del sinistro
+## Sezione 7: Verificarsi del sinistro[^63]
+
+### Obbligo <br>di dare avviso <br>del sinistro
 
 ###### Art. 38
 
@@ -370,7 +424,31 @@ Se nel corso dell’assicurazione le condizioni generali di assicurazione della 
 
 <sup>3</sup> L’assicuratore non è vincolato al contratto se l’avente diritto, nell’intenzione d’impedire che l’assicuratore possa accertare in tempo utile le circostanze nelle quali il sinistro è accaduto, ha omesso di dare indilatamente l’avviso.
 
-## Giustificazioni <br>incombenti <br>all’avente diritto
+### Obbligo di salvataggio
+
+###### Art. 38a[^64]
+
+<sup>1</sup> In caso di sinistro, l’avente diritto è tenuto a fare quanto possa per scemare il danno. Quando non vi sia pericolo in mora, egli dovrà chiedere istruzioni all’assicuratore circa i provvedimenti da prendere e conformarsi alle medesime.
+
+<sup>2</sup> Se l’avente diritto ha mancato a quest’obbligo in modo inescusabile, l’assicuratore può limitare l’indennità all’importo cui si troverebbe ridotta qualora l’obbligo fosse stato adempiuto.
+
+### Divieto di cambiamento
+
+###### Art. 38b[^65]
+
+<sup>1</sup> Prima che il danno sia valutato, l’avente diritto non deve senza il consenso dell’assicuratore arrecare agli oggetti danneggiati alcun cambiamento che possa rendere più difficile o impossibile di accertare la causa del danno o il danno stesso, sempre che il cambiamento non risulti imposto dallo scopo di scemare il danno o dall’interesse pubblico.
+
+<sup>2</sup> Se l’avente diritto contravviene a quest’obbligo con intenzione fraudolenta, l’assicuratore non è vincolato al contratto.
+
+### Spese per scemare il danno
+
+###### Art. 38c[^66]
+
+<sup>1</sup> L’assicuratore è tenuto a rimborsare all’avente diritto le spese delle misure non manifestamente inopportune che questi ha prese per scemare il danno (art. 38*a*cpv. 1), anche quando tali misure siano rimaste senza effetto, o quando le spese aggiunte all’indennità eccedano l’importo della somma assicurata.
+
+<sup>2</sup> Se la somma assicurata non raggiunge il valore di risarcimento l’assicuratore sopporta le spese nella proporzione esistente fra la somma assicurata ed il valore di risarcimento.
+
+### Giustificazioni <br>incombenti <br>all’avente diritto
 
 ###### Art. 39
 
@@ -383,23 +461,23 @@ Il contratto può disporre:
 - 1. che l’avente diritto debba produrre determinati atti, segnatamente dei certificati medici, che egli possa procurarsi senza spese rilevanti;
 - 2. che le comunicazioni previste nei capoversi 1 e 2 numero 1 di questo articolo debbano essere fatte, sotto pena della perdita del diritto derivante dall’assicurazione, entro un termine certo e adeguato. Questo termine decorre dal giorno in cui l’assicuratore abbia, sotto comminatoria delle conseguenze della mora, diffidato per iscritto l’avente diritto a fare tali comunicazioni.
 
-## Rilevamento tempestivo
+### Rilevamento tempestivo
 
-###### Art. 39a[^19]
+###### Art. 39a[^67]
 
-<sup>1</sup> Sempre che nessun interesse privato preponderante vi si opponga, all’ufficio AI competente possono essere comunicati dati per il rilevamento tempestivo degli assicurati incapaci al lavoro secondo l’articolo 3*b* della legge federale del 19 giugno 1959[^20] sull’assicurazione per l’invalidità (LAI).
+<sup>1</sup> Sempre che nessun interesse privato preponderante vi si opponga, all’ufficio AI competente possono essere comunicati dati per il rilevamento tempestivo degli assicurati incapaci al lavoro secondo l’articolo 3*b* della legge federale del 19 giugno 1959[^68] sull’assicurazione per l’invalidità (LAI).
 
 <sup>2</sup> Possono essere comunicati soltanto i dati necessari allo scopo in questione. A tale condizione, l’istituto d’assicurazione è liberato dall’obbligo di serbare il segreto.
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari.
 
-## Collaborazione interistituzionale
+### Collaborazione interistituzionale
 
-###### Art. 39b[^21]
+###### Art. 39b[^69]
 
 <sup>1</sup>
 
-Sempre che nessun interesse privato preponderante vi si opponga, nell’ambito della collaborazione interistituzionale secondo l’articolo 68<sup>bis</sup> LAI[^22] possono essere comunicati dati:
+Sempre che nessun interesse privato preponderante vi si opponga, nell’ambito della collaborazione interistituzionale secondo l’articolo 68<sup>bis</sup> LAI[^70] possono essere comunicati dati:
 
 - a. agli uffici AI;
 - b. agli istituti d’assicurazione privati secondo l’articolo 68<sup>bis</sup> capoverso 1 lettera b LAI;
@@ -409,13 +487,13 @@ Sempre che nessun interesse privato preponderante vi si opponga, nell’ambito d
 
 <sup>3</sup> L’interessato dev’essere informato circa la comunicazione dei dati.
 
-## Frodi nelle <br>giustificazioni
+### Frodi nelle <br>giustificazioni
 
 ###### Art. 40
 
 L’assicuratore non è vincolato al contratto di fronte all’avente diritto, se questi od il suo rappresentante, nell’intento d’indurlo in errore, ha dichiarato inesattamente o taciuto dei fatti che escluderebbero o limiterebbero l’obbligo dell’assicuratore, o se, nel medesimo intento, egli non ha fatto o ha fatto tardivamente le comunicazioni che per l’articolo 39 della presente legge gl’incombono.
 
-## Scadenza <br>del credito <br>d’assicurazione
+### Scadenza <br>del credito <br>d’assicurazione
 
 ###### Art. 41
 
@@ -423,146 +501,165 @@ L’assicuratore non è vincolato al contratto di fronte all’avente diritto, s
 
 <sup>2</sup> È nulla la clausola per cui il credito diventerà esigibile solo dopo che sia stato riconosciuto dall’assicuratore o ammesso da sentenza definitiva.
 
-## Danno parziale
+### Versamento di acconti
+
+###### Art. 41a[^71]
+
+<sup>1</sup> Se l’assicuratore contesta il suo obbligo di prestazione, scaduto il termine di cui all’articolo 41 capoverso 1 l’avente diritto può esigere il versamento di acconti sino a concorrenza dell’importo non contestato.
+
+<sup>2</sup> La stessa regola si applica se non è chiaro come la prestazione assicurativa debba essere ripartita tra più aventi diritto.
+
+### Danno parziale
 
 ###### Art. 42
 
 <sup>1</sup> Quando siavi stato soltanto un danno parziale e si pretenda per esso una indennità, l’assicuratore e lo stipulante hanno entrambi il diritto di recedere dal contratto al più tardi al pagamento della indennità.
 
-<sup>2</sup> Se il contratto è sciolto per recesso, la responsabilità dell’assicuratore si estingue 14 giorni dopo che il recesso è stato comunicato all’altra parte.[^23]
+<sup>2</sup> Se il contratto è sciolto per recesso, la responsabilità dell’assicuratore si estingue 14 giorni dopo che il recesso è stato comunicato all’altra parte.[^72]
 
-<sup>3</sup> L’assicuratore conserva il diritto al premio per il periodo di assicurazione in corso se lo stipulante recede dal contratto durante l’anno successivo alla sua conclusione.[^24]
+<sup>3</sup> L’assicuratore conserva il diritto al premio per il periodo di assicurazione in corso se lo stipulante recede dal contratto durante l’anno successivo alla sua conclusione.[^73]
 
 <sup>4</sup> Quando né l’assicuratore né lo stipulante recedano dal contratto, l’assicuratore, salvo stipulazione contraria, risponde pel futuro solo col residuo della somma assicurata.
 
-## Comunicazioni <br>dell’assicuratore
+## Sezione 8: Altre disposizioni[^74]
+
+### Comunicazioni <br>dell’assicuratore
 
 ###### Art. 43
 
 Le comunicazioni che l’assicuratore deve fare a norma della presente legge allo stipulante o all’avente diritto possono essere fatte validamente all’ultimo indirizzo a lui noto.
 
-## Comunicazione <br>dello stipulante <br>o dell’avente <br>diritto: indirizzi
+### Comunicazione <br>dello stipulante <br>o dell’avente <br>diritto: indirizzi
 
 ###### Art. 44
 
-<sup>1</sup> Per tutte le comunicazioni che gli devono essere fatte a norma del contratto o della presente legge, l’assicuratore è tenuto ad indicare almeno un indirizzo nella Svizzera ed a portarlo a conoscenza dello stipulante e dell’avente diritto che gli abbia notificato per iscritto le sue ragioni.
+<sup>1</sup> Per tutte le comunicazioni che gli devono essere fatte a norma del contratto o della presente legge, l’assicuratore è tenuto ad indicare almeno un indirizzo in Svizzera e a portarlo a conoscenza dello stipulante e dell’avente diritto che gli abbia notificato le sue ragioni per scritto o in un’altra forma che consenta la prova per testo.[^75]
 
 <sup>2</sup> Quando l’assicuratore non adempia questi obblighi non può invocare le conseguenze previste nel contratto o nella presente legge per il caso in cui una comunicazione non venga fatta o venga fatta tardivamente.
 
 <sup>3</sup> Lo stipulante o l’avente diritto può fare le comunicazioni che gl’incombono, a sua scelta, all’indirizzo indicato, all’assicuratore direttamente od a qualunque agente di quest’ultimo. Le parti possono convenire che l’agente non è autorizzato a ricevere comunicazioni per l’assicuratore.
 
-## Violazione <br>del contratto <br>senza colpa
+### Violazione del contratto[^76]
 
 ###### Art. 45
 
-<sup>1</sup> Se fu convenuta una sanzione per il caso in cui lo stipulante o l’avente diritto manchi ad un obbligo, egli non incorre nella sanzione quando risulti dalle circostanze che la mancanza non è imputabile a colpa.
+<sup>1</sup>
+
+Se è stata convenuta una sanzione per il caso in cui lo stipulante o l’avente diritto violi un obbligo, egli non incorre nella sanzione quando:
+
+- a. risulti dalle circostanze che la violazione non è imputabile a colpa; o
+- b. lo stipulante dimostri che la violazione non ha esercitato alcuna influenza sul verificarsi del sinistro e sull’estensione delle prestazioni dovute dall’assicuratore.[^77]
 
 <sup>2</sup> L’insolvibilità del debitore non scusa il ritardo nel pagamento del premio.
 
 <sup>3</sup> Quando il contratto o la presente legge vincoli l’esistenza di un diritto derivante dall’assicurazione all’osservanza di un termine lo stipulante o l’avente diritto può compiere l’atto omesso senza colpa non appena l’impedimento sia tolto.
 
-## Prescrizione <br>e termine
+### Prescrizione <br>e termine
 
 ###### Art. 46
 
-<sup>1</sup> I crediti derivanti dal contratto di assicurazione si prescrivono in due anni dal fatto su cui è fondata l’obbligazione. L’articolo 41 della legge federale del 25 giugno 1982[^25] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità è riservato.[^26]
+<sup>1</sup> Fatto salvo il capoverso 3, i crediti derivanti dal contratto di assicurazione si prescrivono in cinque anni dal fatto su cui è fondato l’obbligo di fornire la prestazione.[^78] L’articolo 41 della legge federale del 25 giugno 1982[^79] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità è riservato.[^80]
 
 <sup>2</sup> Sono nulli i patti che assoggettano il credito verso l’assicuratore ad una prescrizione o ad un termine più breve. Rimane ferma la disposizione dell’articolo 39 capoverso 2 numero 2 della presente legge.
 
-## Luogo dell’adempimento
+<sup>3</sup> I crediti derivanti dal contratto di assicurazione collettiva d’indennità giornaliera in caso di malattia si prescrivono in due anni dal fatto su cui è fondato l’obbligo di fornire la prestazione.[^81]
 
-###### Art. 46a[^27]
+### Fallimento dello stipulante
 
-Gli assicuratori devono adempiere i loro obblighi contrattuali al domicilio svizzero dell’assicurato o dello stipulante. Il foro è determinato dalla legge del 24 marzo 2000[^28] sul foro.
+###### Art. 46a[^82]
 
-## Tacita <br>rinnovazione
+<sup>1</sup> In caso di fallimento dello stipulante il contratto sussiste e l’amministrazione del fallimento è responsabile del suo adempimento. Sono fatti salvi l’articolo 81 e le disposizioni della presente legge relative all’estinzione del contratto.
+
+<sup>2</sup> Le pretese e le prestazioni derivanti dall’assicurazione di beni impignorabili secondo l’articolo 92 della legge federale dell’11 aprile 1889[^83] sulla esecuzione e sul fallimento non rientrano nella massa fallimentare.
+
+### Cumulo di assicurazioni
+
+###### Art. 46b[^84]
+
+<sup>1</sup> Quando lo stesso interesse sia assicurato contro lo stesso rischio e per lo stesso tempo presso più di un assicuratore, di guisa che le somme assicurate insieme riunite eccedano il valore di assicurazione (cumulo di assicurazioni), lo stipulante è tenuto a darne senza indugio conoscenza, per scritto o in un’altra forma che consenta la prova per testo, a ogni assicuratore.
+
+<sup>2</sup> Se al momento della conclusione di un ulteriore contratto non è a conoscenza dell’esistenza di un cumulo di assicurazioni, lo stipulante può recedere da questo contratto per scritto o in un’altra forma che consenta la prova per testo entro quattro settimane dalla scoperta del cumulo di assicurazioni.
+
+<sup>3</sup> Se lo stipulante ha omesso intenzionalmente questa notificazione o ha concluso più assicurazioni nell’intento di procurarsi con esse un utile illecito, gli assicuratori non sono vincolati in suo confronto al contratto.
+
+<sup>4</sup> Ogni assicuratore ha diritto a tutta la prestazione convenuta.
+
+### Responsabilità in caso di cumulo di assicurazioni
+
+###### Art. 46c[^85]
+
+<sup>1</sup> In caso di cumulo di assicurazioni, ogni assicuratore risponde del danno nella proporzione esistente fra la somma da esso assicurata e l’importo totale delle somme assicurate.
+
+<sup>2</sup> Se uno degli assicuratori è divenuto insolvibile gli altri assicuratori rispondono, fatto salvo l’articolo 38*c* capoverso 2, per la quota che incombe all’assicuratore insolvibile nella proporzione esistente fra le somme da loro assicurate e fino a concorrenza di quella assicurata da ciascuno di essi. Il credito spettante all’avente diritto contro l’assicuratore insolvibile passa agli assicuratori che hanno pagato l’indennità.
+
+<sup>3</sup> Accaduto il sinistro, l’avente diritto non può risolvere o modificare nessuna assicurazione a detrimento degli altri assicuratori.
+
+### Tacita <br>rinnovazione
 
 ###### Art. 47
 
 Il patto di tacita rinnovazione del contratto ha effetto solo in quanto limiti la rinnovazione ad un anno per volta.
 
-## Numero d’assicurato dell’assicurazione vecchiaia <br>e superstiti <br>(AVS)
+### Numero AVS[^86]
 
-###### Art. 47a[^29]
+###### Art. 47a[^87]
 
-Le imprese di assicurazione private soggette alla LSA[^30] sono autorizzate a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della legge federale del 20 dicembre 1946[^31] sull’assicurazione per la vecchiaia e per i superstiti, ai fini dell’esercizio delle assicurazioni complementari private nel quadro dell’assicurazione malattie o dell’assicurazione contro gli infortuni, soltanto se:
+Le imprese di assicurazione private soggette alla LSA[^88] sono autorizzate a utilizzare sistematicamente il numero AVS conformemente alle disposizioni della legge federale del 20 dicembre 1946[^89] sull’assicurazione per la vecchiaia e per i superstiti, ai fini dell’esercizio delle assicurazioni complementari private nel quadro dell’assicurazione malattie o dell’assicurazione contro gli infortuni, soltanto se:
 
-- a. esercitano le assicurazioni complementari all’assicurazione sociale malattie previste nell’articolo 12 capoverso 2 della legge federale del 18 marzo 1994[^32] sull’assicurazione malattie;
-- b. sono iscritte nel registro degli assicuratori LAINF di cui all’articolo 68 capoverso 2 della legge federale del 20 marzo 1981[^33] sull’assicurazione contro gli infortuni e offrono le assicurazioni complementari alla LAINF.
+- a. esercitano le assicurazioni complementari all’assicurazione sociale malattie previste nell’articolo 12 capoverso 2 della legge federale del 18 marzo 1994[^90] sull’assicurazione malattie;
+- b. sono iscritte nel registro degli assicuratori LAINF di cui all’articolo 68 capoverso 2 della legge federale del 20 marzo 1981[^91] sull’assicurazione contro gli infortuni e offrono le assicurazioni complementari alla LAINF.
 
-# II. Disposizioni speciali all’assicurazione contro i danni
+# Capitolo 2: Disposizioni speciali[^92]
 
-## Oggetto <br>dell’assicurazione
+## Sezione 1: Assicurazione di cose[^93]
 
-###### Art. 48
+###### Art. 48 e 49[^94]
 
-Può formare oggetto di assicurazione contro i danni ogni interesse economico di una persona a che un sinistro non accada.
-
-## Valore di <br>assicurazione
-
-###### Art. 49
-
-<sup>1</sup> Il valore di assicurazione è il valore che ha l’interesse assicurato al momento della conclusione del contratto.
-
-<sup>2</sup> Quando l’interesse assicurato consista in ciò che una cosa non venga danneggiata o distrutta, si presume assicurato, nel dubbio, l’interesse che ha un proprietario alla conservazione della cosa.
-
-## Diminuzione <br>del valore di <br>assicurazione
+### Diminuzione <br>del valore di <br>assicurazione
 
 ###### Art. 50
 
 <sup>1</sup> Se nel corso dell’assicurazione il valore di assicurazione ha subito una diminuzione essenziale, l’assicuratore e lo stipulante possono chiedere entrambi una proporzionata riduzione della somma assicurata.
 
-<sup>2</sup> Il premio per i periodi futuri di assicurazione dev’essere ridotto in proporzione.
+<sup>2</sup> ...[^95]
 
-## Soprassicurazione
+### Soprassicurazione
 
 ###### Art. 51
 
 Se la somma assicurata eccede il valore di assicurazione (soprassicurazione), l’assicuratore non è vincolato al contratto verso lo stipulante, quando questi abbia stipulato il contratto nell’intento di procurarsi con la soprassicurazione un utile illecito. L’assicuratore ha diritto a tutta la prestazione convenuta.
 
-## Misure di <br>controllo
+### Somma assicurata; obbligo di risarcimento nella sottoassicurazione
 
-###### Art. 52
+###### Art. 51a[^96]
 
-Se fu conchiusa una soprassicurazione contro l’incendio, l’autorità competente a norma del diritto cantonale può, sulla scorta di una perizia ufficiale, ridurre la somma assicurata al valore di assicurazione quando la soprassicurazione non apparisca giustificata.
+<sup>1</sup> Salvo disposizione contraria del contratto o della presente legge (art. 38*c*), l’assicuratore risponde del danno solo fino a concorrenza della somma assicurata.
 
-## Doppia <br>assicurazione
+<sup>2</sup> Se la somma assicurata non raggiunge il valore di risarcimento (sottassicurazione), il danno, salvo patto contrario, deve essere risarcito nella proporzione esistente fra la somma assicurata ed il valore di risarcimento.
 
-###### Art. 53
+###### Art. 52 e 53[^97]
 
-<sup>1</sup> Quando lo stesso interesse sia assicurato contro lo stesso rischio e per lo stesso tempo presso più di un assicuratore, di guisa che le somme assicurate insieme riunite eccedano il valore di assicurazione (doppia assicurazione), lo stipulante è tenuto a darne indilatamente conoscenza per iscritta ad ogni assicuratore.
+### Cambiamento di proprietario
 
-<sup>2</sup> Se lo stipulante ha omesso intenzionalmente questa notificazione o ha conchiuso la doppia assicurazione nell’intento di procurarsi con essa un utile illecito, gli assicuratori non sono vincolati in suo confronto al contratto.
-
-<sup>3</sup> Ogni assicuratore ha diritto a tutta la prestazione convenuta.
-
-## Cambiamento di proprietario
-
-###### Art. 54[^34]
+###### Art. 54[^98]
 
 <sup>1</sup> Se l’oggetto del contratto d’assicurazione cambia proprietario, i diritti e gli obblighi derivanti dal contratto d’assicurazione passano al nuovo proprietario.
 
-<sup>2</sup> Il nuovo proprietario può rifiutare per scritto il trasferimento del contratto entro 30 giorni dal trapasso di proprietà.
+<sup>2</sup> Entro 30 giorni dal trapasso di proprietà il nuovo proprietario può rifiutare il trasferimento del contratto per scritto o in un’altra forma che consenta la prova per testo.[^99]
 
-<sup>3</sup> L’impresa di assicurazione può disdire il contratto entro 14 giorni dal momento in cui è venuta a conoscenza dell’identità del nuovo proprietario. Il contratto si estingue al più presto 30 giorni dopo la disdetta.
+<sup>3</sup> L’assicuratore può recedere dal contratto, per scritto o in un’altra forma che consenta la prova per testo, entro 14 giorni dal momento in cui è venuto a conoscenza dell’identità del nuovo proprietario.[^100] Il contratto si estingue al più presto 30 giorni dopo la disdetta.
 
 <sup>4</sup> Gli articoli 28–32 si applicano per analogia se il cambiamento di proprietario provoca un aggravamento del rischio.
 
-## Fallimento <br>dello stipulante
+###### Art. 55[^101]
 
-###### Art. 55
-
-<sup>1</sup> In caso di fallimento dello stipulante, il contratto si estingue con la dichiarazione di fallimento.[^35]
-
-<sup>2</sup> Se fra le cose assicurate si trovano dei beni esclusi dal pignoramento (art. 92 della LF dell’11 apr. 1889[^36] sulla esecuzione e sul fallimento), il diritto derivante per questi beni dall’assicurazione rimane al fallito ed alla sua famiglia.
-
-## Pignoramento <br>e sequestro
+### Pignoramento <br>e sequestro
 
 ###### Art. 56
 
 Se fu pignorata in via d’esecuzione o sequestrata una cosa assicurata, l’assicuratore che ne sia avvertito in tempo non può più pagare validamente l’indennità se non all’ufficio d’esecuzione.
 
-## Pegno sulla <br>cosa assicurata
+### Pegno sulla <br>cosa assicurata
 
 ###### Art. 57
 
@@ -570,89 +667,9 @@ Se fu pignorata in via d’esecuzione o sequestrata una cosa assicurata, l’ass
 
 <sup>2</sup> Se il pegno fu notificato all’assicuratore, questi non può pagare l’indennità all’assicurato se non col consenso del creditore pignoratizio o verso prestazione di garanzie a favore del medesimo.
 
-## Riserva a <br>favore delle <br>leggi cantonali
+### Valutazione del danno
 
-###### Art. 58
-
-Rimangono ferme le prescrizioni delle leggi cantonali che estendono al credito derivante dall’assicurazione e all’indennità il diritto reale gravante la cosa assicurata, come pure le disposizioni che garantiscono la pretesa dell’avente diritto.
-
-## Assicurazione <br>contro la responsabilità civile
-
-### a. Estensione
-
-###### Art. 59
-
-Quando lo stipulante si sia assicurato contro le conseguenze della responsabilità inerente per legge ad un esercizio industriale, l’assicurazione si estende anche alla responsabilità dei suoi rappresentanti ed a quella delle persone incaricate di dirigere o sorvegliare l’esercizio.
-
-### b. Pegno legale <br>del terzo <br>danneggiato
-
-###### Art. 60
-
-<sup>1</sup> Nel caso di assicurazione contro le conseguenze della responsabilità civile il terzo danneggiato ha, fino a concorrenza del risarcimento a lui spettante, un diritto di pegno sulla indennità dovuta allo stipulante. L’assicuratore può pagare l’indennità direttamente al terzo danneggiato.
-
-<sup>2</sup> L’assicuratore è responsabile di ogni atto con cui pregiudichi il terzo nel suo diritto.
-
-## Obbligo di <br>salvataggio
-
-###### Art. 61
-
-<sup>1</sup> In caso di sinistro, l’avente diritto è tenuto a fare quanto possa per scemare il danno. Quando non siavi pericolo in mora, egli dovrà chiedere istruzioni all’assicuratore circa i provvedimenti da prendere e conformarsi alle medesime.
-
-<sup>2</sup> Se l’avente diritto ha mancato a quest’obbligo in modo inescusabile, l’assicuratore può limitare l’indennità all’importo cui troverebbesi ridotta qualora l’obbligo fosse stato adempiuto.
-
-## Valore di <br>risarcimento
-
-### a. In genere
-
-###### Art. 62
-
-Il valore di risarcimento dev’essere calcolato sulla base del valore che l’interesse assicurato aveva al momento in cui accadde il sinistro.
-
-### b. Nell’assicurazione-incendio
-
-###### Art. 63
-
-<sup>1</sup>
-
-Nell’assicurazione contro l’incendio il valore di risarcimento è:
-
-- 1. per le merci e i prodotti naturali, il prezzo di mercato;
-- 2. per gli edifici, il valore locale di costruzione previo diffalco della diminuzione di questo valore verificatasi dopo la costruzione. Se l’edificio non viene ricostruito, il valore di risarcimento non può eccedere il valore venale;
-- 3. per il mobilio, gli oggetti usuali, gli strumenti di lavoro e le macchine, l’importo che richiederebbe l’acquisto di oggetti nuovi. Tuttavia se gli oggetti assicurati hanno subito un deprezzamento per effetto dell’uso, del consumo o per altra causa, si dovrà tenerne equo conto nel determinare il valore di risarcimento.
-
-<sup>2</sup> È da considerare come cagionato dall’incendio anche il danno derivato dalle misure prese per estinguere l’incendio o da un necessario sgombro e consistente nella distruzione, nel danneggiamento o nella scomparsa della cosa.
-
-### c. Nelle altre <br>specie di <br>assicurazioni
-
-###### Art. 64
-
-<sup>1</sup> Nell’assicurazione delle merci contro i rischi dei trasporti fa norma il valore della cosa al luogo di destinazione.
-
-<sup>2</sup> Nell’assicurazione del bestiame fa norma il valore dell’animale immediatamente prima della malattia od al momento dell’infortunio.
-
-<sup>3</sup> Se fu assicurato un guadagno futuro il danno dev’essere calcolato sulla base del guadagno che la riuscita dell’impresa avrebbe procurato.
-
-<sup>4</sup> Se fu assicurato un reddito futuro il danno dev’essere calcolato sulla base del reddito che si sarebbe conseguito qualora il sinistro non fosse accaduto.
-
-<sup>5</sup> Dal valore di risarcimento si devono dedurre le spese che si fossero evitate per effetto dell’accaduto sinistro.
-
-### d. Convenzione <br>circa il valore <br>di risarcimento
-
-###### Art. 65
-
-<sup>1</sup> Se le parti hanno fissato con patto speciale il valore di assicurazione, il valore convenuto dev’essere considerato come valore di risarcimento in quanto l’assicuratore non provi che quest’ultimo, calcolato secondo le prescrizioni degli articoli 62, 63, 64 e 66 della presente legge, è inferiore al valore di assicurazione.
-
-<sup>2</sup> Tale patto è nullo quando si sia assicurato contro l’incendio un reddito od un guadagno futuro.
-
-## Cose designate <br>secondo <br>il genere
-
-###### Art. 66
-
-Se la cosa assicurata fu designata secondo il genere, si devono ritenere compresi nell’assicurazione tutti gli oggetti di questo genere esistenti al momento del sinistro.
-
-## Valutazione <br>del danno
-
-###### Art. 67
+###### Art. 58[^102]
 
 <sup>1</sup> Tanto l’assicuratore quanto l’avente diritto possono chiedere che il danno venga valutato senza indugio dalle parti. Nel caso di distruzione parziale di prodotti agricoli, segnatamente per effetto della grandine, la valutazione del danno dev’essere, a richiesta dell’una o dell’altra delle parti, rimandata fino al raccolto.
 
@@ -664,61 +681,45 @@ Se la cosa assicurata fu designata secondo il genere, si devono ritenere compres
 
 <sup>5</sup> Le spese di valutazione del danno incombono alle parti in eguale misura.
 
-## Divieto di <br>cambiamento
+## Sezione 2: Assicurazione per la responsabilità civile[^103]
 
-###### Art. 68
+### Assicurazione per la responsabilità civile
 
-<sup>1</sup> Prima che il danno sia valutato, l’avente diritto non deve senza il consenso dell’assicuratore arrecare agli oggetti danneggiati alcun cambiamento che possa rendere più difficile o impossibile di accertare la causa del danno o il danno stesso, eccettochè il cambiamento non risulti imposto dallo scopo di scemare il danno o dall’interesse pubblico.
+#### a. Estensione
 
-<sup>2</sup> Se l’avente diritto contravviene a quest’obbligo con intenzione fraudolenta, l’assicuratore non è vincolato al contratto.
+###### Art. 59[^104]
 
-## Somma <br>assicurata. <br>Obbligo di <br>risarcimento <br>nella sottassicurazione
+<sup>1</sup> Quando lo stipulante si sia assicurato contro le conseguenze della responsabilità inerente per legge ad un esercizio industriale, l’assicurazione si estende anche alla responsabilità dei suoi rappresentanti ed a quella delle persone incaricate di dirigere o sorvegliare l’esercizio nonché agli altri lavoratori.
 
-###### Art. 69
+<sup>2</sup> L’assicurazione copre sia le pretese di risarcimento dei danneggiati sia i diritti di regresso di terzi.
 
-<sup>1</sup> Salvo disposizione contraria del contratto o della presente legge (art. 70), l’assicuratore risponde del danno solo fino a concorrenza della somma assicurata.
+<sup>3</sup> Nell’assicurazione per la responsabilità civile obbligatoria non è possibile opporre al danneggiato le eccezioni derivanti da eventi assicurati provocati intenzionalmente o per negligenza grave, dalla violazione di obblighi, dal mancato pagamento dei premi o da una franchigia convenuta contrattualmente.
 
-<sup>2</sup> Se la somma assicurata non raggiunge il valore di risarcimento (sottassicurazione), il danno, salvo patto contrario, deve essere risarcito nella proporzione esistente fra la somma assicurata ed il valore di risarcimento.
+#### b. Pegno legale <br>del terzo <br>danneggiato
 
-## Spese di <br>salvataggio
+###### Art. 60
 
-###### Art. 70
+<sup>1</sup> Nel caso di assicurazione contro le conseguenze della responsabilità civile il terzo danneggiato ha, fino a concorrenza del risarcimento a lui spettante, un diritto di pegno sulla indennità dovuta allo stipulante. L’assicuratore può pagare l’indennità direttamente al terzo danneggiato.
 
-<sup>1</sup> L’assicuratore è tenuto a rimborsare all’avente diritto le spese delle misure non manifestamente inopportune che questi ha prese per scemare il danno (art. 61), anche quando tali misure siano rimaste senza effetto, o quando le spese aggiunte all’indennità eccedano l’importo della somma assicurata.
+<sup>1bis</sup> Il terzo danneggiato o il suo avente causa vanta un diritto di credito diretto nei confronti dell’assicuratore, nei limiti di un’eventuale copertura assicurativa e fatte salve le obiezioni e le eccezioni che l’assicuratore può opporgli in virtù della legge o del contratto.[^105]
 
-<sup>2</sup> Se la somma assicurata non raggiunge il valore di risarcimento l’assicuratore sopporta le spese nella proporzione esistente fra la somma assicurata ed il valore di risarcimento.
+<sup>2</sup> L’assicuratore è responsabile di ogni atto con cui pregiudichi il terzo nel suo diritto.
 
-## Responsabilità <br>nella doppia <br>assicurazione
+<sup>3</sup> Nei casi in cui è stipulata un’assicurazione obbligatoria per la responsabilità civile, il terzo danneggiato può esigere dall’assicurato civilmente responsabile o dalla competente autorità di vigilanza l’indicazione dell’assicuratore. Quest’ultimo deve fornire informazioni sul tipo e sull’estensione della copertura assicurativa.[^106]
 
-###### Art. 71
+###### Art. 61 a 72[^107]
 
-<sup>1</sup> Nel caso di doppia assicurazione (art. 53), ogni assicuratore risponde del danno nella proporzione esistente fra la somma assicurata da lui e l’importo totale delle somme assicurate.
+## Sezione 3: Assicurazione sulla vita[^108]
 
-<sup>2</sup> Se uno degli assicuratori è divenuto insolvibile gli altri assicuratori rispondono, sotto riserva della prescrizione dell’articolo 70 capoverso 2 della presente legge, per la quota che incombe all’assicuratore insolvibile nella proporzione esistente fra le somme da loro assicurate e fino a concorrenza di quella assicurata da ciascuno di essi. Il credito spettante all’avente diritto contro l’assicuratore insolvibile passa agli assicuratori che hanno pagato l’indennità.
-
-<sup>3</sup> Accaduto il sinistro, l’avente diritto non può risolvere o modificare nessuna assicurazione a detrimento degli altri assicuratori.
-
-## Regresso <br>dell’assicuratore
-
-###### Art. 72
-
-<sup>1</sup> Il credito spettante all’avente diritto verso terzi per atti illeciti passa all’assicuratore fino a concorrenza dell’indennità da lui pagata.
-
-<sup>2</sup> L’avente diritto è responsabile di ogni atto che pregiudichi questo diritto dell’assicuratore.
-
-<sup>3</sup> La disposizione del primo capoverso di questo articolo non si applica al caso in cui il danno sia dovuto a colpa lieve di una persona che convive coll’avente diritto o de’ cui atti questi è responsabile.
-
-# III. Disposizioni speciali all’assicurazione delle persone
-
-## Natura giuridica della polizza, cessione e costituzione in pegno
+### Natura giuridica della polizza, cessione e costituzione in pegno
 
 ###### Art. 73
 
-<sup>1</sup> Il diritto derivante da un contratto d’assicurazione di persone non può essere ceduto o costituito in pegno né mediante girata né mediante semplice consegna della polizza. Per la validità della cessione e della costituzione in pegno occorrono la forma scritta e la consegna della polizza nonché la notificazione per iscritto all’assicuratore.
+<sup>1</sup> Il diritto derivante da un contratto d’assicurazione di somma fissa non può essere ceduto o costituito in pegno né mediante girata né mediante semplice consegna della polizza. Per la validità della cessione e della costituzione in pegno occorrono la forma scritta e la consegna della polizza nonché la notifica per scritto all’assicuratore.[^109]
 
 <sup>2</sup> Se la polizza dispone che l’assicuratore può pagare al portatore, l’assicuratore di buona fede può considerare come avente diritto ogni portatore.
 
-## Assicurazione <br>sulla vita altrui
+### Assicurazione <br>sulla vita altrui
 
 ###### Art. 74
 
@@ -728,45 +729,33 @@ Se la cosa assicurata fu designata secondo il genere, si devono ritenere compres
 
 <sup>3</sup> Il contratto può disporre che le norme degli articoli 6 e 28 della presente legge si applicheranno anche quando la persona per il cui decesso l’assicurazione fu stipulata abbia commesso una reticenza o cagionato l’aggravamento del rischio.
 
-## Indicazione <br>inesatta dell’età
+###### Art. 75[^110]
 
-###### Art. 75
+### Assicurazione <br>a beneficio <br>di terzi
 
-<sup>1</sup> L’indicazione inesatta dell’età dà diritto all’assicuratore di recedere dal contratto solo quando l’età reale al momento dell’entrata non sia compresa fra i limiti d’ammissione da lui stabiliti.
-
-<sup>2</sup>
-
-Se invece l’età d’entrata è compresa fra questi limiti si applicheranno le seguenti disposizioni:
-
-- 1. quando per effetto dell’indicazione inesatta dell’età si sia pagato un premio inferiore a quello che avrebbe dovuto essere pagato secondo l’età reale d’entrata, la prestazione dell’assicuratore sarà ridotta nella proporzione esistente fra il premio convenuto ed il premio di tariffa per l’età reale d’entrata. Se l’assicuratore ha già adempiuto può ripetere, con gl’interessi, quanto ha pagato in troppo a norma di questo calcolo;
-- 2. quando per effetto dell’indicazione inesatta dell’età si sia pagato un premio superiore a quello che avrebbe dovuto essere pagato secondo l’età reale, l’assicuratore è tenuto a rimborsare la differenza fra la riserva esistente e quella necessaria per l’età reale d’entrata. I premi futuri devono esser ridotti secondo questa età;
-- 3. i calcoli previsti ai numeri 1 e 2 di quest’articolo saranno fatti sulla base delle tariffe in vigore al momento della conclusione del contratto.
-
-## Assicurazione <br>a beneficio <br>di terzi
-
-### a. Principio; estensione
+#### a. Principio; estensione
 
 ###### Art. 76
 
-<sup>1</sup> Lo stipulante ha diritto di designare un terzo come beneficiario senza il consenso dell’assicuratore.[^37]
+<sup>1</sup> Lo stipulante ha diritto di designare un terzo come beneficiario senza il consenso dell’assicuratore.[^111]
 
 <sup>2</sup> Il beneficio può comprendere tutto il diritto derivante dall’assicurazione o solo una parte di esso.
 
-### b. Diritto di <br>disposizione <br>dello stipulante
+#### b. Diritto di <br>disposizione <br>dello stipulante
 
 ###### Art. 77
 
-<sup>1</sup> Anche quando un terzo sia stato designato come beneficiario, lo stipulante può disporre liberamente, tra vivi e per causa di morte, del diritto derivante dall’assicurazione.[^38]
+<sup>1</sup> Anche quando un terzo sia stato designato come beneficiario, lo stipulante può disporre liberamente, tra vivi e per causa di morte, del diritto derivante dall’assicurazione.[^112]
 
 <sup>2</sup> Il diritto di revoca del beneficio cessa solo quando lo stipulante abbia rinunciato a tale revoca con la propria firma nella polizza e consegnata quest’ultima al beneficiario.
 
-### c. Natura del <br>diritto del <br>beneficiario
+#### c. Natura del <br>diritto del <br>beneficiario
 
 ###### Art. 78
 
 Salvo le disposizioni che fossero state prese a norma dell’articolo 77 capoverso 1 della presente legge, il beneficio crea a favore del beneficiario un diritto suo proprio sul credito derivante dall’assicurazione assegnatagli.
 
-### d. Cause legali <br>d’estinzione
+#### d. Cause legali <br>d’estinzione
 
 ###### Art. 79
 
@@ -774,29 +763,29 @@ Salvo le disposizioni che fossero state prese a norma dell’articolo 77 capover
 
 <sup>2</sup> Se lo stipulante ha rinunciato alla revoca del beneficio, il diritto creato dall’assicurazione a favore del beneficiario non soggiace all’esecuzione a vantaggio dei creditori dello stipulante.
 
-### e. Esclusione <br>del pignoramento e del fallimento
+#### e. Esclusione <br>del pignoramento e del fallimento
 
-###### Art. 80[^39]
+###### Art. 80[^113]
 
 Se i beneficiari sono il coniuge, il partner registrato o i discendenti dello stipulante, il diritto d’assicurazione del beneficiario e quello dello stipulante non soggiacciono, salvo gli eventuali diritti di pegno, all’esecuzione a vantaggio dei creditori dello stipulante.
 
-### f. Subingresso<sup>[^40]</sup>
+#### f. Subingresso<sup>[^114]</sup>
 
 ###### Art. 81
 
-<sup>1</sup> Se i beneficiari d’un contratto di assicurazione sulla vita sono il coniuge, il partner registrato o i discendenti dello stipulante, essi gli subentrano nei diritti e negli obblighi derivanti dal contratto di assicurazione non appena venga rilasciato nei suoi confronti un attestato di carenza di beni o egli sia dichiarato in fallimento, eccettochè non rifiutino espressamente un tal subingresso.[^41]
+<sup>1</sup> Se i beneficiari d’un contratto di assicurazione sulla vita sono il coniuge, il partner registrato o i discendenti dello stipulante, essi gli subentrano nei diritti e negli obblighi derivanti dal contratto di assicurazione non appena venga rilasciato nei suoi confronti un attestato di carenza di beni o egli sia dichiarato in fallimento, eccettochè non rifiutino espressamente un tal subingresso.[^115]
 
 <sup>2</sup> I beneficiari sono tenuti a notificare all’assicuratore il trapasso dell’assicurazione producendo un certificato dell’ufficio d’esecuzione o dell’amministrazione del fallimento. Se vi sono più beneficiari, essi devono designare un rappresentante che riceva le comunicazioni incombenti all’assicuratore.
 
-### g. Riserva <br>della azione <br>rivocatoria
+#### g. Riserva <br>della azione <br>rivocatoria
 
 ###### Art. 82
 
-Rimangono ferme, di fronte alle disposizioni della presente legge circa l’assicurazione a beneficio di terzi, le prescrizioni degli articoli 285 e seguenti della legge federale dell’11 aprile 1889[^42] sulla esecuzione e sul fallimento.
+Rimangono ferme, di fronte alle disposizioni della presente legge circa l’assicurazione a beneficio di terzi, le prescrizioni degli articoli 285 e seguenti della legge federale dell’11 aprile 1889[^116] sulla esecuzione e sul fallimento.
 
-### h. Interpretazione dei patti <br>relativi al <br>beneficio
+#### h. Interpretazione dei patti <br>relativi al <br>beneficio
 
-#### aa. I beneficiari
+##### aa. I beneficiari
 
 ###### Art. 83
 
@@ -804,15 +793,15 @@ Rimangono ferme, di fronte alle disposizioni della presente legge circa l’assi
 
 <sup>2</sup> Per coniuge s’intende il coniuge superstite.
 
-<sup>2bis</sup> Per partner registrato s’intende il partner registrato superstite.[^43]
+<sup>2bis</sup> Per partner registrato s’intende il partner registrato superstite.[^117]
 
-<sup>3</sup> Per superstiti, eredi o aventi causa designati come beneficiari s’intendono i discendenti che hanno diritto alla successione ed il coniuge superstite o il partner registrato superstite, e quando non vi siano né discendenti che hanno diritto alla successione né coniuge superstite o partner registrato superstite, le altre persone successibili[^44]
+<sup>3</sup> Per superstiti, eredi o aventi causa designati come beneficiari s’intendono i discendenti che hanno diritto alla successione ed il coniuge superstite o il partner registrato superstite, e quando non vi siano né discendenti che hanno diritto alla successione né coniuge superstite o partner registrato superstite, le altre persone successibili[^118]
 
-#### bb. Le quote
+##### bb. Le quote
 
 ###### Art. 84
 
-<sup>1</sup> Se l’assicurazione è devoluta ai discendenti che hanno diritto alla successione ed al coniuge superstite o al partner registrato superstite in qualità di beneficiari, la somma assicurata spetta per una metà al coniuge o partner e per l’altra metà ai discendenti secondo il loro diritto successorio.[^45]
+<sup>1</sup> Se l’assicurazione è devoluta ai discendenti che hanno diritto alla successione ed al coniuge superstite o al partner registrato superstite in qualità di beneficiari, la somma assicurata spetta per una metà al coniuge o partner e per l’altra metà ai discendenti secondo il loro diritto successorio.[^119]
 
 <sup>2</sup> Se furono designati quali beneficiari altri eredi, l’assicurazione è loro devoluta secondo il rispettivo diritto successorio.
 
@@ -820,15 +809,15 @@ Rimangono ferme, di fronte alle disposizioni della presente legge circa l’assi
 
 <sup>4</sup> Scomparendo uno dei beneficiari, la sua quota si aggiunge in parti uguali a quelle degli altri.
 
-### i. Ripudio della successione
+#### i. Ripudio della successione
 
-###### Art. 85[^46]
+###### Art. 85[^120]
 
 Se i beneficiari sono i discendenti che hanno diritto alla successione, il coniuge o il partner registrato, i genitori, i nonni, i fratelli o le sorelle, l’assicurazione è loro devoluta anche quando ripudino la successione.
 
-## Realizzazione <br>in via di <br>esecuzione e <br>di fallimento
+### Realizzazione <br>in via di <br>esecuzione e <br>di fallimento
 
-###### Art. 86[^47]
+###### Art. 86[^121]
 
 <sup>1</sup> Se il diritto derivante da un contratto d’assicurazione sulla vita, conchiuso dal debitore sulla propria vita, soggiace alla realizzazione in via d’esecuzione o di fallimento, il coniuge, il partner registrato o i discendenti del debitore possono chiedere col suo consenso che esso venga loro ceduto verso pagamento del prezzo di riscatto.
 
@@ -836,51 +825,29 @@ Se i beneficiari sono i discendenti che hanno diritto alla successione, il coniu
 
 <sup>3</sup> Il coniuge, il partner registrato o i discendenti devono presentare la loro domanda all’ufficio d’esecuzione o all’amministrazione del fallimento prima della realizzazione del credito.
 
-## Assicurazione <br>collettiva contro <br>gl’infortuni; <br>diritto del <br>beneficiario
+###### Art. 87 e 88[^122]
 
-###### Art. 87[^48]
+### Assicurazione sulla vita; estinzione anticipata
 
-L’assicurazione collettiva contro gli infortuni e le malattie conferisce al beneficiario, tosto che l’infortunio sia accaduto o la malattia sopraggiunta, un diritto proprio verso l’assicuratore.
+###### Art. 89[^123]
 
-## Assicurazione <br>contro <br>gl’infortuni; <br>invalidità
+Qualunque sia la durata convenuta, lo stipulante può recedere dal contratto dopo un anno per scritto o in un’altra forma che consenta la prova per testo.
 
-###### Art. 88
+###### Art. 89a[^124]
 
-<sup>1</sup> Se l’infortunio ha cagionato all’assicurato una diminuzione della capacità di lavoro prevedibilmente duratura, l’indennità deve essere pagata sotto forma di capitale sulla base della somma assicurata per il caso d’invalidità, non appena le conseguenze prevedibilmente durature dell’infortunio siano accertate. Questa disposizione non si applica quando lo stipulante abbia espressamente proposto l’indennità sotto forma di rendita.
+### Trasformazione e riscatto
 
-<sup>2</sup> Il contratto può disporre che nell’intervallo si pagheranno delle rendite e che queste dovranno diffalcarsi dall’indennità.
+#### a. In genere
 
-## Diritto di <br>recesso dello <br>stipulante
+###### Art. 90[^125]
 
-###### Art. 89
+<sup>1</sup> Se l’assicurazione ha un valore di trasformazione, lo stipulante può esigere che essa sia interamente o parzialmente trasformata in un’assicurazione liberata dal pagamento dei premi. Il contratto può prevedere in merito un valore minimo.
 
-<sup>1</sup> Lo stipulante che ha pagato il premio per un anno può recedere dal contratto di assicurazione sulla vita e rifiutare il pagamento di premi ulteriori.
+<sup>2</sup> Se il valore di trasformazione è inferiore al valore minimo previsto, l’assicuratore versa il valore di riscatto allo stipulante.
 
-<sup>2</sup> La dichiarazione di recesso dev’essere data all’assicuratore per iscritto prima che cominci un nuovo periodo di assicurazione.
+<sup>3</sup> Se il contratto copre un sinistro il cui verificarsi è certo e se in caso di estinzione totale o parziale del contratto l’assicurazione ha un valore di riscatto, lo stipulante ne può esigere il pagamento.
 
-## Diritto di recesso dello stipulante in regime di prestazione di servizi transfrontaliera
-
-###### Art. 89a[^49]
-
-Le disposizioni seguenti si applicano ai contratti individuali di assicurazione sulla vita conclusi in regime di prestazione di servizi transfrontaliera con assicuratori con sede in uno Stato con il quale la Svizzera ha concluso, su base di reciprocità, un accordo internazionale che preveda il riconoscimento di prescrizioni e provvedimenti in materia di sorveglianza e garantisca che tale Stato applichi normative equivalenti a quelle svizzere (Stato contraente), finché tale accordo rimane in vigore:[^50]
-
-- a. lo stipulante che ha concluso un contratto d’assicurazione sulla vita di durata superiore a sei mesi può recedere dal contratto entro 14 giorni a contare dal momento in cui è informato che il contratto è concluso. La dichiarazione di recesso deve essere data all’assicuratore per scritto. Il termine è osservato se la dichiarazione di recesso è consegnata alla posta il quattordicesimo giorno;
-- b. come momento della conoscenza della conclusione del contratto vale quello in cui la dichiarazione d’accettazione dell’assicuratore perviene allo stipulante oppure quello in cui lo stipulante dichiara la sua accettazione;
-- c. la dichiarazione dello stipulante di recedere dal contratto lo libera da tutte le obbligazioni future derivanti dal contratto.
-- L’assicuratore è tenuto a rimborsare allo stipulante i premi già pagati o i versamenti unici già effettuati;
-- d. l’assicuratore deve, nel formulario di proposta e nelle condizioni generali di assicurazione, informare il proponente sul diritto di recesso, sui termini e la forma per esercitare questo diritto come pure indicargli l’indirizzo dello stabilimento con il quale è concluso il contratto. Se non è consegnato alcun formulario di proposta, queste indicazioni devono figurare nella polizza e nelle condizioni generali di assicurazione. Se questa prescrizione non è osservata, il cliente può recedere in ogni momento dal contratto.
-
-## Trasformazione <br>e riscatto
-
-### a. In genere
-
-###### Art. 90
-
-<sup>1</sup> A richiesta dell’avente diritto, l’assicuratore è tenuto a trasformare totalmente o parzialmente in un’assicurazione liberata ogni assicurazione sulla vita per la quale si siano pagati i premi di tre anni almeno (riduzione).
-
-<sup>2</sup> A richiesta dell’avente diritto, l’assicuratore è inoltre tenuto a riscattare totalmente o parzialmente ogni assicurazione sulla vita per la quale vi sia certezza che l’avvenimento assicurato accadrà purché si siano pagati i premi di tre anni almeno.[^51]
-
-### b. Determinazione dei valori
+#### b. Determinazione dei valori
 
 ###### Art. 91
 
@@ -888,19 +855,19 @@ Le disposizioni seguenti si applicano ai contratti individuali di assicurazione 
 
 <sup>2</sup> Le disposizioni relative alla trasformazione ed al riscatto devono essere inserte nelle condizioni generali di assicurazione.
 
-<sup>3</sup> L’Autorità federale di vigilanza sui mercati finanziari (FINMA) decide se i valori di trasformazione e di riscatto previsti siano adeguati.[^52]
+<sup>3</sup> L’Autorità federale di vigilanza sui mercati finanziari (FINMA) decide se i valori di trasformazione e di riscatto previsti siano adeguati.[^126]
 
-### c. Obblighi <br>dell’assicuratore; ulteriore verifica <br>da parte della FINMA; scadenza del prezzo di riscatto[^53]
+#### c. Obblighi <br>dell’assicuratore; ulteriore verifica <br>da parte della FINMA; scadenza del prezzo di riscatto[^127]
 
 ###### Art. 92
 
 <sup>1</sup> Su domanda dell’avente diritto, l’assicuratore è tenuto a calcolare entro quattro settimane il valore di trasformazione od il valore di riscatto dell’assicurazione ed a farglielo conoscere. A richiesta dell’avente diritto l’assicuratore deve inoltre fornirgli i dati necessari per calcolare a mezzo di periti il valore di trasformazione o di riscatto.
 
-<sup>2</sup> Ad istanza dell’avente diritto, la FINMA verifica gratuitamente l’esattezza dei valori calcolati dall’assicuratore.[^54]
+<sup>2</sup> Ad istanza dell’avente diritto, la FINMA verifica gratuitamente l’esattezza dei valori calcolati dall’assicuratore.[^128]
 
 <sup>3</sup> Se l’avente diritto domanda il riscatto, il prezzo di riscatto scade tre mesi dopo che la domanda sia giunta all’assicuratore.
 
-### d. Non <br>caducità
+#### d. Non <br>caducità
 
 ###### Art. 93
 
@@ -908,43 +875,105 @@ Le disposizioni seguenti si applicano ai contratti individuali di assicurazione 
 
 <sup>2</sup> Se l’assicurazione è suscettibile di riscatto, l’avente diritto può chiedere entro sei settimane da quando ricevette questa comunicazione, invece della trasformazione, il valore di riscatto dell’assicurazione.
 
-### e. Trasformazione e riscatto <br>delle partecipazioni agli utili
+#### e. Trasformazione e riscatto <br>delle partecipazioni agli utili
 
 ###### Art. 94
 
 Le disposizioni della presente legge, relative alla trasformazione ed al riscatto dell’assicurazione sulla vita, si applicano anche alle prestazioni che l’assicuratore ha concesso all’avente diritto come partecipazioni agli utili dell’impresa sotto forma d’aumento delle prestazioni di assicurazione.
 
-###### Art. 94a[^55]
+###### Art. 94a[^129]
 
-## Diritto di <br>pegno dell’assicuratore; <br>liquidazione
+### Diritto di pegno dell’assicuratore; liquidazione
 
-###### Art. 95
+###### Art. 95[^130]
 
-Se l’avente diritto ha costituito in pegno all’assicuratore il suo diritto derivante da un contratto di assicurazione sulla vita, l’assicuratore può compensare il proprio credito col valore di riscatto dell’assicurazione, dopo aver diffidato inutilmente per iscritto il debitore, sotto comminatoria delle conseguenze della mora, a pagare il debito entro sei mesi dal giorno della ricevuta diffida.
+Se l’avente diritto ha costituito in pegno a favore dell’assicuratore il diritto derivante da un contratto di assicurazione sulla vita, l’assicuratore può compensare il proprio credito col valore di riscatto dell’assicurazione, dopo aver diffidato inutilmente il debitore, per scritto o in un’altra forma che consenta la prova per testo e sotto comminatoria delle conseguenze della mora, a pagare il debito entro sei mesi dal giorno della ricevuta diffida.
 
-## Esclusione del diritto di <br>regresso dell’assicuratore
+## Sezione 4:[^131] Assicurazione contro gli infortuni e le malattie
 
-###### Art. 96
+**Art. 95**a
 
-Nell’assicurazione delle persone i diritti verso terzi spettanti per effetto del sinistro all’avente diritto non passano all’assicuratore.
+### Assicurazione collettiva contro gli infortuni e le malattie; diritto del beneficiario
 
-# IV. Disposizioni imperative
+L’assicurazione collettiva contro gli infortuni e le malattie conferisce al beneficiario, tosto che l’infortunio sia accaduto o la malattia sopraggiunta, un diritto proprio verso l’assicuratore.
 
-## Prescrizioni <br>inderogabili
+### Assicurazione contro gl’infortuni; invalidità
 
-###### Art. 97
+###### Art. 95b
 
-<sup>1</sup> Non si possono modificare mediante convenzione gli articoli 9, 10, 13, 24, 41 capoverso 2, 46*a*, 47, 51, 53, 62, 63, 65 capoverso 2, 67 capoverso 4, 71 capoverso 1, 73 e 74 capoverso 1 della presente legge.[^56]
+<sup>1</sup> Se l’infortunio ha cagionato all’assicurato una diminuzione della capacità di lavoro prevedibilmente duratura, l’indennità deve essere pagata sotto forma di capitale sulla base della somma assicurata per il caso d’invalidità, non appena le conseguenze prevedibilmente durature dell’infortunio siano accertate. Questa disposizione non si applica quando lo stipulante abbia espressamente proposto l’indennità sotto forma di rendita.
 
-<sup>2</sup> Questa disposizione non si applica alle assicurazioni-trasporti in quanto si tratti delle prescrizioni degli articoli 47 e 71 capoverso 1 della presente legge.
+<sup>2</sup> Il contratto può disporre che nell’intervallo si pagheranno delle rendite e che queste dovranno diffalcarsi dall’indennità.
 
-## Disposizioni che non possono essere modificate a danno dello stipulante o dell’avente diritto<sup>[^57]</sup>
+## Sezione 5: Coordinamento[^132]
 
-###### Art. 98
+### Diritto di regresso dell’assicuratore
 
-<sup>1</sup> Le seguenti disposizioni della presente legge non possono essere modificate mediante convenzione a danno dello stipulante o dell’avente diritto: articoli 1, 2, 3 capoversi 1–3, 3*a*, 6, 11, 12, 14 capoverso 4, 15, 19 capoverso 2, 20–22, 28, 29 capoverso 2, 30, 32, 34, 39 capoverso 2 numero 2, secondo periodo, 42 capoversi 1–3, 44–46, 54–57, 59, 60, 72 capoverso 3, 76 capoverso 1, 77 capoverso 1, 87, 88 capoverso 1, 89, 89*a*, 90–94, 95 e 96.[^58]
+###### Art. 95c[^133]
 
-<sup>2</sup> Questa disposizione non si applica alle assicurazioni-trasporti.
+<sup>1</sup> Le prestazioni derivanti da assicurazioni contro i danni non sono cumulabili con altre prestazioni di indennizzo dei danni.
+
+<sup>2</sup> L’assicuratore subentra nei diritti dell’assicurato per i danni simili da esso coperti, nella misura della sua prestazione e nel momento in cui questa viene fornita.
+
+<sup>3</sup>
+
+Il capoverso 2 non si applica al caso in cui il danno sia dovuto a colpa lieve di una persona che ha una stretta relazione con l’assicurato. Hanno una stretta relazione con l’assicurato segnatamente le persone che:
+
+- a. convivono con lui;
+- b. hanno con lui un rapporto di lavoro;
+- c. sono autorizzate ad utilizzare la cosa assicurata.
+- c. sono autorizzate ad utilizzare la cosa assicurata.
+
+### Esclusione del diritto di regresso dell’assicuratore
+
+###### Art. 96[^134]
+
+Nell’assicurazione di somma fissa i diritti verso terzi spettanti per effetto del sinistro all’avente diritto non passano all’assicuratore.
+
+# Capitolo 3: Disposizioni imperative[^135]
+
+## Disposizioni inderogabili
+
+###### Art. 97[^136]
+
+Le seguenti disposizioni della presente legge non possono essere modificate mediante convenzione: articoli 10 capoverso 2, 13, 24, 35*b*, 35*c*, 41 capoverso 2, 46*a*, 46*b* capoversi 1 e 2, 46*c* capoverso 1, 47, 51, 58 capoverso 4, 60, 73, 74 capoverso 1 e 95*c* capoversi 1 e 2.
+
+## Disposizioni che non possono essere modificate a danno dello stipulante o dell’avente diritto
+
+###### Art. 98[^137]
+
+Le seguenti disposizioni della presente legge non possono essere modificate mediante convenzione a danno dello stipulante o dell’avente diritto: articoli 1–3*a*, 6, 9, 11, 14 capoverso 4, 15, 20, 21, 28, 28*a*, 29 capoverso 2, 30, 32, 34, 35*a*, 38*c* capoverso 2, 39 capoverso 2 numero 2 secondo periodo, 41*a*, 42 capoversi 1–3, 44–46, 54, 56, 57, 59, 76 capoverso 1, 77 capoverso 1, 89, 90–95*a*, 95*b* capoverso 1, 95*c* capoverso 3 e 96.
+
+## Eccezioni
+
+###### Art. 98a[^138]
+
+<sup>1</sup>
+
+Gli articoli 97 e 98 non si applicano:
+
+- a. alle assicurazioni credito e alle assicurazioni cauzionali, se si tratta di assicurazioni concernenti rischi professionali o commerciali, e alle assicurazioni trasporti;
+- b. alle assicurazioni con stipulanti professionisti.
+
+<sup>2</sup>
+
+Sono considerati stipulanti professionisti:
+
+- a. gli istituti di previdenza e gli istituti dediti alla previdenza professionale;
+- b. gli intermediari finanziari secondo la legge dell’8 novembre 1934[^139] sulle banche e la legge del 23 giugno 2006[^140] sugli investimenti collettivi;
+- c. le imprese di assicurazione secondo la LSA[^141];
+- d. gli stipulanti esteri sottoposti a una vigilanza prudenziale equivalente a quella delle persone di cui alle lettere a–c;
+- e. gli enti, istituti e fondazioni di diritto pubblico che prevedono una gestione professionale dei rischi;
+- f. le imprese che prevedono una gestione professionale dei rischi;
+- g.
+  le imprese che superano almeno due dei tre valori seguenti:
+  - 1. somma di bilancio di 20 milioni di franchi,
+  - 2. importo netto del volume d’affari di 40 milioni di franchi,
+  - 3. capitale proprio di 2 milioni di franchi.
+
+<sup>3</sup> Se lo stipulante fa parte di un gruppo di imprese per il quale è allestito un conto annuale consolidato (conto di gruppo), i valori di cui al capoverso 2 lettera g sono applicati al conto di gruppo.
+
+<sup>4</sup> L’assicurazione viaggi non è considerata un’assicurazione trasporti ai sensi del capoverso 1.
 
 ## Ordinanze <br>del Consiglio <br>federale
 
@@ -952,7 +981,7 @@ Nell’assicurazione delle persone i diritti verso terzi spettanti per effetto d
 
 Il Consiglio federale può decretare, mediante ordinanze, che le restrizioni alla libertà contrattuale previste nell’articolo 98 della presente legge non si applicheranno a singole specie di assicurazioni in quanto ciò sia richiesto dalla natura o dalle condizioni particolari di queste specie di assicurazioni.
 
-# V. Disposizioni finali
+# Capitolo 4: Disposizioni finali[^142]
 
 ## Rapporto col diritto delle obbligazioni
 
@@ -960,192 +989,202 @@ Il Consiglio federale può decretare, mediante ordinanze, che le restrizioni all
 
 <sup>1</sup> Per tutto quanto non sia previsto nella presente legge il contratto d’assicurazione è retto dalle disposizioni del diritto delle obbligazioni.
 
-<sup>2</sup> Per gli stipulanti e gli assicurati considerati disoccupati ai sensi dell’articolo 10 della legge del 25 giugno 1982[^59] sull’assicurazione contro la disoccupazione sono inoltre applicabili per analogia gli articoli 71 capoversi 1 e 2 e 73 della legge federale del 18 marzo 1994[^60] sull’assicurazione malattie.[^61]
+<sup>2</sup> Per gli stipulanti e gli assicurati considerati disoccupati ai sensi dell’articolo 10 della legge del 25 giugno 1982[^143] sull’assicurazione contro la disoccupazione sono inoltre applicabili per analogia gli articoli 71 capoversi 1 e 2 e 73 della legge federale del 18 marzo 1994[^144] sull’assicurazione malattie.[^145]
 
 ## Rapporti di diritto non soggetti alla presente legge
 
-###### Art. 101[^62]
+###### Art. 101[^146]
 
 <sup>1</sup>
 
 La presente legge non è applicabile:
 
 - 1. ai contratti di riassicurazione;
-- 2.[^63] ai rapporti di diritto privato tra le imprese di assicurazione non sottoposte alla sorveglianza (art. 2 cpv. 2 LSA[^64]) e i loro assicurati, ad eccezione dei rapporti di diritto per il cui esercizio tali imprese di assicurazione sono sottoposte alla sorveglianza.
+- 2.[^147] ai rapporti di diritto privato tra le imprese di assicurazione non sottoposte alla sorveglianza (art. 2 cpv. 2 LSA[^148]) e i loro assicurati, ad eccezione dei rapporti di diritto per il cui esercizio tali imprese di assicurazione sono sottoposte alla sorveglianza.
 
-<sup>2</sup> Questi rapporti di diritto sono retti dal Codice delle obbligazioni[^65].
+<sup>2</sup> Questi rapporti di diritto sono retti dal Codice delle obbligazioni[^149].
 
-## Disposizione particolare concernente l’applicazione del <br>diritto nei rapporti con Stati contraenti
+###### Art. 101a a 101c[^150]
 
-###### Art. 101a[^66]
-
-Gli articoli 101*b*e 101*c*della presente legge si applicano finché rimane in vigore un accordo internazionale che preveda il riconoscimento di prescrizioni e provvedimenti di sorveglianza e garantisca che lo Stato contraente interessato applichi normative equivalenti a quelle svizzere.
-
-## Diritto applicabile nel campo dell’assicurazione diretta diversa dall’assicurazione sulla vita
-
-###### Art. 101b[^67]
-
-<sup>1</sup>
-
-Le disposizioni seguenti si applicano ai contratti relativi a rami dell’assicurazione diretta diversa dall’assicurazione sulla vita designati dal Consiglio federale conformemente all’articolo 6 LSA[^68] qualora essi coprano rischi situati, ai sensi del capoverso 5, in uno Stato contraente:[^69]
-
-- a. se lo stipulante ha la residenza abituale o l’amministrazione centrale nello Stato contraente in cui il rischio è situato, il diritto applicabile al contratto d’assicurazione è quello di tale Stato. Tuttavia, qualora il diritto di tale Stato lo consenta, le parti possono scegliere il diritto di un altro Stato;
-- b. quando lo stipulante non ha la residenza abituale o l’amministrazione centrale in uno Stato contraente in cui il rischio è situato, le parti possono scegliere o il diritto dello Stato contraente in cui il rischio è situato o quello dello Stato in cui lo stipulante ha la residenza abituale o l’amministrazione centrale;
-- c. quando lo stipulante esercita un’attività commerciale, industriale o liberale e il contratto copre due o più rischi relativi a tali attività e localizzati in vari Stati contraenti, la libertà di scelta del diritto applicabile al contratto si estende al diritto di questi Stati e dello Stato in cui lo stipulante ha la residenza abituale o l’amministrazione centrale;
-- d. se le legislazioni che possono essere scelte conformemente alle lettere b e c accordano una maggior libertà di scelta del diritto applicabile al contratto, le parti possono avvalersi di tale libertà;
-- e. quando i rischi coperti dal contratto sono limitati a sinistri che possono verificarsi in uno Stato contraente diverso da quello in cui il rischio è situato, le parti possono sempre scegliere il diritto del primo Stato;
-- f.[^70] per l’assicurazione dei grandi rischi secondo il capoverso 6, le parti contraenti possono scegliere qualsiasi diritto;
-- g. qualora i dati di fatto essenziali, quali lo stipulante e il luogo in cui il rischio è situato, si riferiscano a un solo Stato contraente, la scelta di un diritto ad opera delle parti nei casi di cui alle lettere a o f non può recare pregiudizio alle norme imperative di tale Stato;
-- h. la scelta di cui alle lettere a–g deve essere esplicita o risultare univocamente dalle clausole del contratto o dalle circostanze. Se tale non è il caso o se non è stata fatta nessuna scelta, il contratto è regolato dal diritto dello Stato con il quale è più strettamente connesso, tra quelli che entrano in considerazione secondo le lettere precitate. Tuttavia, se una parte del contratto può essere separata dal resto del contratto ed è più strettamente connessa con un altro degli Stati che entrano in considerazione secondo le lettere precitate, la legge di tale Stato può, a titolo eccezionale, essere applicata a questa parte del contratto. Si presume che la connessione più stretta sia quella con lo Stato contraente in cui il rischio è situato.
-
-<sup>2</sup> Sono fatte salve le disposizioni del diritto svizzero che, ai sensi dell’articolo 18 della legge federale del 18 dicembre 1987[^71] sul diritto internazionale privato, disciplinano imperativamente la fattispecie indipendentemente dal diritto applicabile.
-
-<sup>3</sup> Sono altresì fatte salve le disposizioni, imperative ai sensi dell’articolo 19 della legge federale del 18 dicembre 1987 sul diritto internazionale privato, dello Stato contraente in cui il rischio è situato o di uno Stato contraente che impone l’obbligo di contrarre un’assicurazione.
-
-<sup>4</sup> Quando il contratto copre rischi situati in più Stati contraenti, ai fini dell’applicazione dei capoversi 2 e 3 il contratto è considerato costituito da più contratti, ciascuno dei quali riferito ad un solo Stato contraente.
-
-<sup>5</sup>
-
-Un rischio è considerato situato nello Stato in cui:
-
-- a. sono ubicati i beni assicurati, se l’assicurazione si riferisce a edifici o a edifici con il loro contenuto;
-- b. sono immatricolati i veicoli assicurati, indipendentemente dal loro tipo;
-- c. lo stipulante ha concluso un contratto di una durata massima di quattro mesi che copre i rischi di viaggio o vacanza, indipendentemente dal ramo assicurativo interessato;
-- d. lo stipulante dimora abitualmente oppure, se è una persona giuridica, possiede uno stabilimento a cui si riferisce il contratto.[^72]
-
-<sup>6</sup>
-
-Per grandi rischi s’intendono:
-
-- a. i rischi classificati nei rami assicurativi corpi di veicoli ferroviari, corpi di aeromobili, corpi di veicoli marittimi, lacustri e fluviali, merci trasportate, responsabilità civile per aeromobili e responsabilità civile per veicoli marittimi, lacustri e fluviali;
-- b. i rischi classificati nei rami credito e cauzione, qualora lo stipulante eserciti un’attività industriale o commerciale o una libera professione e il rischio riguardi questa attività;
-- c.
-  i rischi classificati nei rami corpi di veicoli terrestri, incendio e danni causati dagli elementi naturali, altri danni ai beni, responsabilità civile per autoveicoli terrestri, responsabilità civile generale e perdite finanziarie di vario genere, purché lo stipulante superi almeno due dei tre valori seguenti:
-  - 1. totale del bilancio: 6,2 milioni di euro,
-  - 2. importo netto del volume d’affari: 12,8 milioni di euro,
-  - 3. 250 dipendenti a tempo pieno occupati in media durante l’esercizio.[^73]
-
-## Diritto applicabile nel campo dell’assicurazione sulla vita
-
-###### Art. 101c[^74]
-
-<sup>1</sup> Il diritto applicabile ai contratti d’assicurazione sulla vita nei rami assicurativi designati dal Consiglio federale conformemente all’articolo 6 LSA[^75] è quello dello Stato contraente in cui lo stipulante dimora abitualmente oppure, se è una persona giuridica, possiede uno stabilimento a cui si riferisce il contratto. Tuttavia, se il diritto di tale Stato lo consente, le parti possono scegliere il diritto di un altro Stato.[^76]
-
-<sup>2</sup> Quando lo stipulante è una persona fisica e ha la residenza abituale in uno Stato contraente diverso da quello di cui ha la cittadinanza, le parti possono scegliere il diritto dello Stato contraente di cui lo stipulante ha la cittadinanza.
-
-<sup>3</sup> …[^77]
-
-<sup>4</sup> Sono fatte salve le disposizioni del diritto svizzero che, ai sensi dell’articolo 18 della legge federale del 18 dicembre 1987[^78] sul diritto internazionale privato, disciplinano imperativamente la fattispecie indipendentemente dal diritto applicabile.
-
-<sup>5</sup> Sono altresì salve le disposizioni, imperative ai sensi dell’articolo 19 della legge federale del 18 dicembre 1987 sul diritto internazionale privato, dello Stato dell’impegno.
-
-## Rapporto fra <br>il diritto nuovo <br>e l’anteriore
-
-###### Art. 102
-
-<sup>1</sup> Ai contratti di assicurazione esistenti al momento dell’entrata in vigore della presente legge si applicano da questo momento le disposizioni degli articoli 11 capoverso 2, 13, 20, 21, 22 capoversi 2, 3 e 4, 29 capoverso 2, 34, 35, 36, 37, 43, 44, 45, 54, 55, 56, 57, 60, 65 capoverso 2, 66, 67 capoverso 4, 73 capoverso 2, 76, 77, 79, 80, 81, 82, 83, 84, 85, 86, 87, 93 capoverso 1 periodo 1, 95 e 96 della stessa.
-
-<sup>2</sup> Tuttavia la disposizione dell’articolo 44 capoverso 3, a norma della quale lo stipulante o l’avente diritto può fare le comunicazioni che gl’incombono a qualunque agente dell’assicuratore, si applica a questi contratti solo quando l’assicuratore ometta di portare a conoscenza dello stipulante o dell’avente diritto un indirizzo nella Svizzera.
-
-<sup>3</sup> I contratti che furono conchiusi prima dell’entrata in vigore della presente legge, ma che dopo l’entrata in vigore di questa possono essere denunciati a norma delle relative clausole, soggiacciono inoltre dalla data alla quale potevano essere denunciati alle disposizioni indicate negli articoli 97 e 98 della presente legge.
-
-<sup>4</sup> Nel rimanente si applicano per analogia gli articoli 882 e 883 del Codice federale delle obbligazioni del 14 giugno 1881[^79].
+###### Art. 102[^151]
 
 ## Abrogazione <br>di disposizioni <br>esistenti
 
 ###### Art. 103
 
-<sup>1</sup> Coll’entrata in vigore della presente legge sono abrogate, salva la prescrizione dell’articolo 102 capoverso 4 della stessa, le disposizioni dell’articolo 896 del Codice federale delle obbligazioni del 14 giugno 1881[^80] e tutte quelle contrarie contenute nelle leggi e ordinanze cantonali.
+<sup>1</sup> ... [^152]
 
 <sup>2</sup> Tuttavia, la presente legge non modifica le disposizioni delle leggi e ordinanze cantonali che reggono gli istituti di assicurazione organizzati dai Cantoni.
+
+## Disposizione transitoria della modifica del 19 giugno 2020
+
+###### Art. 103a[^153]
+
+Ai contratti conclusi prima dell’entrata in vigore della modifica del 19 giugno 2020 si applicano le seguenti disposizioni del nuovo diritto:
+
+- a. le prescrizioni di forma;
+- b. il diritto di recesso secondo gli articoli 35*a* e 35*b*.
 
 ## Entrata <br>in vigore <br>della legge
 
 ###### Art. 104
 
-Il Consiglio federale è incaricato, conformemente alle disposizioni della legge federale del 17 giugno 1874[^81] concernente le votazioni popolari su leggi e risoluzioni federali, di pubblicare la presente legge e di fissare la data della sua entrata in vigore.
+Il Consiglio federale è incaricato, conformemente alle disposizioni della legge federale del 17 giugno 1874[^154] concernente le votazioni popolari su leggi e risoluzioni federali, di pubblicare la presente legge e di fissare la data della sua entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1910[^82]
+Data dell’entrata in vigore:[^155] 1° gennaio 1910
 
 [^1]: Tit. abbreviato e abbreviazione introdotti dal n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
 [^2]: [CS 1 3]. Questa disposizione corrisponde all’art. 122 della Cost. federale del 18 apr. 1999 (RS 101).
-[^3]: Nuovo testo giusta il n. 8 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^4]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2007 (RU 2005 5245; FF 2003 3233).
-[^5]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 2 Lparl – RS 171.10). Vedi RU 2006 4211.
-[^6]: Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2007(RU 2005 5245; FF 2003 3233).
-[^7]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^8]: Nuovo testo giusta l’art. 115 della L del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° gen. 1984 (RU 1982 2184, 1983 1204; FF 1980 III 469).
-[^9]: Abrogato dal n. II 8 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^10]: [RU 5 577, 11 490; CS 2 3 tit. fin. art. 60 cpv. 2, 193 in fine art. 18 disp. fin. e trans. tit. XXIV a XXXIII, 770 art. 103 cpv. 1]. Ora: le disposizioni del CO (RS 220).
-[^11]: Nuovo testo giusta il n. 3 dell’all. alla L del 23 giu. 1978 sulla sorveglianza degli assicuratori, in vigore dal 1° gen. 1979 (RU 1978 1836; FF 1976 II 859).
-[^12]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^13]: Abrogati dal n. I della LF del 17 dic. 2004, con effetto dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^14]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^15]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^16]: RS 961.01
-[^17]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^18]: L’apertura del fallimento non estingue le assicurazioni garantite dal patrimonio vincolato (art. 55 LSA; RS 961.01).
-[^19]: Introdotto dal n. 1 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^20]: RS 831.20
-[^21]: Introdotto dal n. 1 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^22]: RS 831.20
-[^23]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^3]: Nuovo testo giusta l’all. n. 8 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^4]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^5]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^6]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^7]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^8]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^9]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2007 (RU 2005 5245; FF 2003 3233).
+[^10]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^11]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^12]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^13]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^14]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^15]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^16]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^17]: Introdotto dal n. I della LF del 17 dic. 2004 (RU 2005 5245; FF 2003 3233). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^18]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^19]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^20]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^21]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^22]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^23]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
 [^24]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^25]: RS 831.40
-[^26]: Nuovo testo giusta il n. 3 dell’all. alla LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1983 797 827 art. 1 cpv. 1; FF 1976 I 113).
-[^27]: Introdotto dal n. 3 dell’all. alla L del 23 giu. 1978 sulla sorveglianza degli assicuratori (RU 1978 1836; FF 1976 II 859). Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^28]: [RU 2000 2355, 2004 2617 all. n. 3,2005 5685 all. n. 14,2006 5379 all. n. II 2. RU 2010 1739 all. 1 n. 1]
-[^29]: Introdotto dal n. 2 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^30]: RS 961.01
-[^31]: RS 831.10
-[^32]: RS 832.10. Questo art. è ora abrogato. Dal 1° gen. 2016 vedi art. 2 cpv. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie (RS 832.12).
-[^33]: RS 832.20
-[^34]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° lug. 2009 (RU 2009 2799; FF 2008 6745 6755).
-[^35]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^36]: RS 281.1
-[^37]: Vedi nondimeno l’art. 1 dell’O del 1° mar. 1966 che abroga le restrizioni alla libertà contrattuale per i contratti d’assicurazione (RS 221.229.11).
-[^38]: Vedi nondimeno l’art. 1 dell’O del 1° mar. 1966 che abroga le restrizioni alla libertà contrattuale per i contratti d’assicurazione (RS 221.229.11).
-[^39]: Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^40]: Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^41]: Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^42]: RS 281.1
-[^43]: Introdotto dal n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^44]: Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^45]: Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^46]: Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^47]: Nuovo testo giusta il n. 13 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^48]: Nuovo testo giusta il n. II art. 3 della LF 25 giu. 1971 sulla revisione dei titoli X e Xbis del CO (Contratto di lavoro), in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^49]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3175; FF 1993 I 609).
+[^25]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^26]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^27]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^28]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^29]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^30]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^31]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^32]: Abrogato dall’all. 1 n. II 8 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^33]: [RU 5 577, 11 490; CS 2 3 tit. fin. art. 60 cpv. 2, 193 in fine art. 18 disp. fin. e trans. tit. XXIV a XXXIII, 770 art. 103 cpv. 1]. Ora: le disposizioni del CO (RS 220).
+[^34]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^35]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^36]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^37]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^38]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^39]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^40]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^41]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^42]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^43]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^44]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^45]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^46]: Abrogati dal n. I della LF del 17 dic. 2004, con effetto dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^47]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^48]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^49]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
 [^50]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^51]: Vedi nondimeno l’art. 1 dell’O del 1° mar. 1966 che abroga le restrizioni alla libertà contrattuale per i contratti d’assicurazione (RS 221.229.11).
-[^52]: Nuovo testo giusta il n. 7 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^53]: Nuovo testo giusta il n. 7 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^54]: Nuovo testo giusta il n. 7 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^55]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1993 3175; FF 1993 I 609). Abrogato dal n. I della LF del 17 dic. 2004, con effetto dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^51]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^52]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^53]: RS 832.12
+[^54]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^55]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
 [^56]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^57]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^58]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^59]: RS 837.0
-[^60]: RS 832.10
-[^61]: Introdotto dall’art. 115 della L del 25 giu. 1982 sull’assicurazione contro la disoccupazione (RU 1982 2184; FF 1980 III 469). Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^62]: Nuovo testo giusta il n. 3 dell’all. alla L del 23 giu. 1978 sulla sorveglianza degli assicuratori, in vigore dal 1° gen. 1979 (RU 1978 1836; FF 1976 II 859).
-[^63]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^64]: RS 961.01
-[^65]: RS 220
-[^66]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3175; FF 1993 I 609).
-[^67]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3175; FF 1993 I 609).
-[^68]: RS 961.01
-[^69]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^70]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^71]: RS 291
-[^72]: Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^73]: Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^74]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994 (RU 1993 3175; FF 1993 I 609).
-[^75]: RS 961.01
-[^76]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^77]: Abrogato dal n. I della LF del 17 dic. 2004, con effetto dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
-[^78]: RS 291
-[^79]: [RU 5 577, 11 490. CS 2 3 tit. fin. art. 60 cpv. 2]
-[^80]: [RU 5 577, 11 490. CS 2 3 tit. fin. art. 60 cpv. 2]
-[^81]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
-[^82]: DCF del 17 lug. 1908 (RU 24 751).
+[^57]: RS 961.01
+[^58]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^59]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^60]: RS 961.01
+[^61]: Per. introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^62]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^63]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^64]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^65]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^66]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^67]: Introdotto dall’all. n. 1 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^68]: RS 831.20
+[^69]: Introdotto dall’all. n. 1 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^70]: RS 831.20
+[^71]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^72]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^73]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^74]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^75]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^76]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^77]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^78]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^79]: RS 831.40
+[^80]: Nuovo testo giusta l’all. n. 3 della LF del 25 giu. 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1983 797 827 art. 1 cpv. 1; FF 1976 I 113).
+[^81]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^82]: Introdotto dall’all. n. 3 della L del 23 giu. 1978 sulla sorveglianza degli assicuratori (RU 1978 1836; FF 1976 II 859). Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^83]: RS 281.1
+[^84]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^85]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^86]: Nuova espr. giusta l’all. n. 4 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^87]: Introdotto dall’all. n. 2 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^88]: RS 961.01
+[^89]: RS 831.10
+[^90]: RS 832.10. Questo art. è ora abrogato. Dal 1° gen. 2016 vedi art. 2 cpv. 2 della L del 26 set. 2014 sulla vigilanza sull’assicurazione malattie (RS 832.12).
+[^91]: RS 832.20
+[^92]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^93]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^94]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^95]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^96]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^97]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^98]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° lug. 2009 (RU 2009 2799; FF 2008 6745 6755).
+[^99]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^100]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^101]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^102]: Originario art. 67.
+[^103]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^104]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^105]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^106]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^107]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^108]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^109]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^110]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^111]: Vedi nondimeno l’art. 1 dell’O del 1° mar. 1966 che abroga le restrizioni alla libertà contrattuale per i contratti d’assicurazione (RS 221.229.11).
+[^112]: Vedi nondimeno l’art. 1 dell’O del 1° mar. 1966 che abroga le restrizioni alla libertà contrattuale per i contratti d’assicurazione (RS 221.229.11).
+[^113]: Nuovo testo giusta l’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^114]: Nuovo testo giusta l’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^115]: Nuovo testo giusta l’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^116]: RS 281.1
+[^117]: Introdotto dall’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^118]: Nuovo testo giusta l’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^119]: Nuovo testo giusta l’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^120]: Nuovo testo giusta l’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^121]: Nuovo testo giusta l’all. n. 13 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^122]: Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^123]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^124]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1993 3175; FF 1993 I 609). Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^125]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^126]: Nuovo testo giusta l’all. n. 7 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^127]: Nuovo testo giusta l’all. n. 7 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^128]: Nuovo testo giusta l’all. n. 7 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^129]: Introdotto dal n. I della LF del 18 giu. 1993 (RU 1993 3175; FF 1993 I 609). Abrogato dal n. I della LF del 17 dic. 2004, con effetto dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^130]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^131]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^132]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^133]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^134]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^135]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^136]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^137]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^138]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^139]: RS 952.0
+[^140]: RS 951.31
+[^141]: RS 961.01
+[^142]: Nuovo testo giusta il n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^143]: RS 837.0
+[^144]: RS 832.10
+[^145]: Introdotto dall’art. 115 della L del 25 giu. 1982 sull’assicurazione contro la disoccupazione (RU 1982 2184; FF 1980 III 469). Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^146]: Nuovo testo giusta l’all. n. 3 della L del 23 giu. 1978 sulla sorveglianza degli assicuratori, in vigore dal 1° gen. 1979 (RU 1978 1836; FF 1976 II 859).
+[^147]: Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006 (RU 2005 5245; FF 2003 3233).
+[^148]: RS 961.01
+[^149]: RS 220
+[^150]: Introdotti dal n. I della LF del 18 giu. 1993 (RU 1993 3175; FF 1993 I 609). Abrogati dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^151]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^152]: Abrogato dal n. I della LF del 19 giu. 2020, con effetto dal 1° gen. 2022 (RU 2020 4969; FF 2017 4401).
+[^153]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 4969, 2021 357; FF 2017 4401).
+[^154]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
+[^155]: DCF del 17 lug. 1908 (RU 24 751).
