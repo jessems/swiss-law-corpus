@@ -4,20 +4,20 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 837.174
 
-Verordnung<br>über die obligatorische berufliche Vorsorge<br>von arbeitslosen Personen
+Verordnung<br>über die obligatorische berufliche Vorsorge von arbeitslosen Personen
 
-vom 3. März 1997 (Stand am 1. Januar 2021)
+vom 3. März 1997 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 22*a* Absatz 3 des Arbeitslosenversicherungsgesetzes[^1] (AVIG) und auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^2] <br>über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
+gestützt auf Artikel 22*a* Absatz 3 des Arbeitslosenversicherungsgesetzes[^1] (AVIG) <br>und auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^2] <br>über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
 
 verordnet:
 
@@ -40,13 +40,7 @@ Für die Risiken Tod und Invalidität sind obligatorisch versichert arbeitslose 
 
 ###### Art. 3 Grundlage zur Bestimmung des koordinierten Lohnes
 
-<sup>1</sup> Die Grenzbeträge nach den Artikeln 2, 7 und 8 BVG werden durch 260,4 geteilt (Tagesgrenzbeträge). Für Personen, die im Sinne des Bundesgesetzes vom 19. Juni 1959[^5] über die Invalidenversicherung teilweise invalid sind, werden die Grenzbeträge nach den Artikeln 2, 7 und 8 Absatz 1 BVG folgendermassen gekürzt:
-
-| Rentenanspruch in Bruchteilen <br>einer ganzen Rente | Kürzung der Grenzbeträge |
-|---|---|
-| ¼ | ¼ |
-| ½ | ½ |
-| ¾ | ¾.[^6] |
+<sup>1</sup> Die Grenzbeträge nach den Artikeln 2, 7 und 8 BVG werden durch 260,4 geteilt (Tagesgrenzbeträge). Für Personen, die im Sinne des Bundesgesetzes vom 19. Juni 1959[^5] über die Invalidenversicherung teilweise invalid sind, werden die Grenzbeträge nach den Artikeln 2, 7 und 8 Absatz 1 BVG entsprechend dem prozentualen Anteil ihres Teilrentenanspruchs gekürzt.[^6]
 
 <sup>2</sup> Die Löhne aus Zwischenverdiensttätigkeit (Art. 24 AVIG) und Teilzeitbeschäftigung (Art. 10 Abs. 2 Bst. b AVIG) innerhalb einer Kontrollperiode werden durch die Zahl der in die Kontrollperiode fallenden kontrollierten Tage geteilt (Tageslohn).[^7]
 
@@ -60,7 +54,7 @@ Für die Risiken Tod und Invalidität sind obligatorisch versichert arbeitslose 
 
 <sup>4</sup> Der versicherte Mindestlohn nach Absatz 3 gilt auch für die obligatorische Versicherung von Personen, bei denen die Grenzbeträge nach Artikel 3 Absatz 1 gekürzt werden.[^8]
 
-###### Art. 5 Koordinierter Tageslohn bei Zwischenverdienst und <br>Teilzeitbeschäftigung[^9]
+###### Art. 5 Koordinierter Tageslohn bei Zwischenverdienst und Teilzeitbeschäftigung[^9]
 
 <sup>1</sup>
 
@@ -72,13 +66,13 @@ Der koordinierte Tageslohn ist die positive Differenz aus:
 
 <sup>2</sup> Ist der Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung nach Artikel 2 Absatz 1 BVG versichert, so wird vom koordinierten Tageslohn nach Absatz 1 der koordinierte Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung abgezogen.[^11]
 
-###### Art. 6 Koordinierter Lohn für die Berechnung der Hinterlassenen- und <br>Invalidenleistungen
+###### Art. 6 Koordinierter Lohn für die Berechnung der Hinterlassenen- und Invalidenleistungen
 
 <sup>1</sup> Als Grundlage für die Berechnung der Leistungen im Todesfalle oder bei Invalidität gilt der koordinierte Tageslohn jener Kontrollperiode, in welcher das versicherte Ereignis eingetreten ist. Konnte die versicherte Person aufgrund des Ereignisses ihre Kontrollpflicht nicht ordnungsgemäss erfüllen, so gelten die Tage jener Kontrollperiode bis und mit auslösendem Ereignis als kontrolliert.
 
 <sup>2</sup> Die Höhe der Renten berechnet sich aus dem vor dem Beginn der Versicherung angesammelten Altersguthaben sowie der Summe der Altersgutschriften für die vom Beginn der Versicherung bis zum Rentenalter fehlenden Jahre, ohne Zins.[^12]
 
-###### Art. 7 Ausscheiden der arbeitslosen Personen aus der obligatorischen <br>Versicherung
+###### Art. 7 Ausscheiden der arbeitslosen Personen aus der obligatorischen Versicherung
 
 Die Weiterführung der Vorsorge für die Risiken Tod und Invalidität für Versicherte, die aus der obligatorischen Versicherung der arbeitslosen Personen (Art. 2 Abs. 1bis BVG[^13]) ausscheiden, ist nur möglich, solange die Versicherten:
 
@@ -114,7 +108,7 @@ Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 [^3]: Fassung gemäss Ziff. II der V vom 29. Jan. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 599).
 [^4]: Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. März 2006 (AS 2006 739).
 [^5]: SR 831.20
-[^6]: Fassung des zweiten Satzes gemäss Anhang Ziff. 3 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
+[^6]: Fassung gemäss Anhang Ziff. 7 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^7]: Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2551).
 [^8]: Eingefügt durch Anhang Ziff. 3 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
 [^9]: Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2551).

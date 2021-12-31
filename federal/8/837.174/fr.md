@@ -4,20 +4,20 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 837.174
 
-Ordonnance<br>sur la prévoyance professionnelle obligatoire <br>des chômeurs
+Ordonnance<br>sur la prévoyance professionnelle obligatoire des chômeurs
 
-du 3 mars 1997 (Etat le 1<sup>er</sup> janvier 2021)
+du 3 mars 1997 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 22*a*, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI) [^1],<br>vu l’art. 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance <br>professionnelle vieillesse, survivants et invalidité (LPP)[^2],
+vu l’art. 22*a*, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^1],<br>vu l’art. 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^2],
 
 arrête:
 
@@ -40,13 +40,7 @@ Sont soumis à l’assurance obligatoire pour les risques de décès et d’inva
 
 ###### Art. 3 Principes applicables au calcul du salaire coordonné
 
-<sup>1</sup> Les montants-limites fixés aux art. 2, 7 et 8 LPP sont divisés par 260,4 (montants-limites journaliers). Pour les personnes partiellement invalides au sens de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^5], les montants-limites fixés aux art. 2, 7 et 8, al. 1, LPP sont réduits comme suit:
-
-| Droit à la rente en fraction d’une rente entière | Réduction <br>des montants-limites |
-|---|---|
-| ¼ | ¼ |
-| ½ | ½ |
-| ¾ | ¾.[^6] |
+<sup>1</sup> Les montants-limites fixés aux art. 2, 7 et 8 LPP sont divisés par 260,4 (montants-limites journaliers). Pour les personnes partiellement invalides au sens de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^5], les montants-limites fixés aux art. 2, 7 et 8, al. 1, LPP sont réduits proportionnellement au pourcentage de rente partielle auquel elles ont droit.[^6]
 
 <sup>2</sup> Les gains intermédiaires (art. 24 LACI) et les salaires provenant d’emplois à temps partiel (art. 10, al. 2, let. b, LACI) réalisés durant une période de contrôle sont divisés par le nombre de jours contrôlés au cours de la période de contrôle (salaire journalier).[^7]
 
@@ -87,7 +81,7 @@ En cas de cessation de l’affiliation à l’assurance obligatoire des chômeur
 
 ###### Art. 8 Fixation du taux de cotisation
 
-<sup>1</sup> 1Pour les risques de décès et d’invalidité, le taux de cotisation se monte à 0,25 % du salaire journalier coordonné.[^15]
+<sup>1</sup> Pour les risques de décès et d’invalidité, le taux de cotisation se monte à 0,25 % du salaire journalier coordonné.[^15]
 
 <sup>2</sup> L’institution supplétive contrôle régulièrement si le taux de cotisation couvre les frais et fait rapport à l’organe de compensation de l’assurance-chômage, au moins une fois par an. Si le taux de cotisation doit être adapté en raison de l’évolution du risque, l’institution supplétive présente à l’organe de compensation de l’assurance-chômage une proposition d’adaptation à transmettre au Conseil fédéral.[^16]
 
@@ -114,7 +108,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1997.
 [^3]: Nouvelle teneur selon le ch. II de l’O du 29 janv. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 599).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er mars 2006 (RO 2006 739).
 [^5]: RS 831.20
-[^6]: Nouvelle teneur de la phrase selon le ch. 3 de l’annexe à l’O du 10 juin 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4279).
+[^6]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 2551).
 [^8]: Introduit par le ch. 3 de l’annexe à l’O du 10 juin 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4279).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000 (RO 1999 2551).
