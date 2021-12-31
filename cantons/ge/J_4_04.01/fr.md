@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208284/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
-Texte en vigueur
-Dernières modifications au 31 août 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement d'exécution de la loi
 sur l'insertion et l'aide sociale
@@ -76,14 +77,12 @@ i) loisirs et formation;
 j) soins corporels;
 k) équipement personnel (tel que fournitures de bureau);
 l) divers.
-Art. 3
-
-Loyers et charges
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+Art. 3
+Loyers et charges
 1 Le loyer et les charges locatives ainsi que les éventuels frais de téléréseau sont pris en compte intégralement,
-
 conformément au bail et à la convention de chauffage, jusqu'à concurrence des montants maximaux suivants :
 a) jusqu'à 1 100 francs pour un groupe familial composé d'une personne sans enfants à charge;
 b) jusqu'à 1 300 francs pour un groupe familial composé de deux personnes sans enfants à charge ou pour
@@ -142,14 +141,11 @@ LAMal à titre d'avance. Ce montant est remboursé par le bénéficiaire au serv
 L'Hospice général est chargé de son encaissement, pour le compte du service de l'assurance-maladie. Lorsque
 le bénéficiaire refuse de rembourser le montant de cette avance, le complément d'aide sociale n'est pas octroyé
 et il est mis fin à l'avance.
-Art. 4A(7)
-
-Pensions alimentaires et contributions d'entretien
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+Art. 4A(7) Pensions alimentaires et contributions d'entretien
 1 En application de l'article 22, alinéa 3, de la loi, les pensions alimentaires ainsi que les contributions d'entretien
-
 fixées par le juge ou une autorité compétente sont prises en compte contre remise des justificatifs de versement
 et à concurrence des montants fixés par la loi sur l'avance et le recouvrement des pensions alimentaires, du 22
 avril 1977, et son règlement d'application, du 2 juin 1986, pour autant qu'elles aient été régulièrement versées
@@ -209,12 +205,10 @@ mensuelles);
 d) 175 francs par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures de travail
 mensuelles);
 e) 200 francs par mois pour une activité égale ou supérieure à 90% (157 heures de travail et plus par mois).(28)
-Frais liés à une activité non rémunérée
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
-6 Le
-
+Frais liés à une activité non rémunérée
 bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des
 programmes d'intégration ou de qualification, est mis au bénéfice d'une indemnité forfaitaire mensuelle,
 destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon
@@ -233,6 +227,7 @@ lucrative salariée ou pour des raisons sociales. Il en va de même pendant le s
 mesures professionnelles, telles que les stages en entreprise ou les périodes de formation. Exceptionnellement,
 pour des motifs professionnels ou d'insertion professionnelle, les frais de garde concernant des enfants
 scolarisés de moins de 13 ans sont pris en charge.(28)
+6 Le
 
 Section 3
 
@@ -278,10 +273,11 @@ Franchise sur le revenu provenant d’une activité lucrative
 1 En application de l'article 22, alinéa 2, lettre f, de la loi, une franchise mensuelle sur le revenu provenant d’une
 activité lucrative, à l'exception du revenu provenant d’un apprentissage ou d’un stage de formation rémunéré,
 est accordée aux personnes qui ont 18 ans et plus.
-2 Cette franchise s’élève à :
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
+2 Cette franchise s’élève à :
+
 a) 300 francs par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures d'activité
 mensuelles);
 b) 350 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures d'activité
@@ -343,7 +339,7 @@ a) 400 francs au maximum, par année civile et par enfant, pour des camps de vac
 d'une éventuelle réduction ou participation qui doit obligatoirement être demandée;
 b) les frais effectifs pour camps scolaires, après participation demandée à l'école;
 c) les frais effectifs pour centres aérés ou journées Croix-Rouge;
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 d) les frais de repas ou de restaurant scolaire, à hauteur de 50% maximum du coût facturé, si les deux parents
@@ -353,7 +349,7 @@ l’organisme chargé du parascolaire, si les deux parents sont dans l’incapac
 professionnelles ou sociales, de s’occuper de l’enfant;(28)
 f) les frais effectifs de répétitoires, subventionnés par l'association de répétitoires AJETA, à raison de 2
 heures par semaine au maximum;(1)
-g) 250 francs au maximum pour des activités en lien avec le développement et la socialisation de l'enfant. (1)
+g) 250 francs au maximum pour des activités en lien avec le développement et la socialisation de l'enfant.(1)
 Frais exceptionnels liés à une activité
 13 Les frais ponctuels, liés à une activité rémunérée, dont le montant constitue une entrave au maintien de
 l'emploi, peuvent être pris en charge, à titre exceptionnel, à concurrence du montant effectif, sur présentation
@@ -410,7 +406,7 @@ règlement relatif aux prestations complémentaires familiales, du 27 juin 2012.
 Art. 11
 
 Cohabitation
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 En application de l'article 26, alinéa 2, de la loi, le forfait mensuel pour l’entretien et la participation au loyer du
@@ -481,25 +477,24 @@ Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les 
 qui a le droit d’y rester après la fin d’un emploi d’une durée inférieure à une année, en vertu de l’Accord entre
 la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la
 libre circulation des personnes ainsi que de la convention instituant l’Association européenne de libre échange.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 Art. 16
 Personnes exerçant une activité lucrative indépendante
 1 Peut être mise au bénéfice de prestations d’aide financière ordinaire, à l’exception des prestations à caractère
 incitatif, la personne qui exerce une activité lucrative indépendante.
-2 L’aide financière est accordée pour une durée de trois mois. En cas d’incapacité de travail du bénéficiaire, les
-prestations peuvent être accordées pendant une durée maximale de six mois.
-Dérogation relative à l'aide financière octroyée en 2021
-3 En dérogation à l'alinéa 2, l'aide financière peut être octroyée durant l'année 2021 au-delà de la durée
-maximale prescrite, lorsque le bénéficiaire se trouve dans le besoin en raison de la crise sanitaire du coronavirus
-(COVID-19).(27)
+2 L’aide financière est accordée pendant une durée maximale de 6 mois. En cas d’incapacité de travail du
+bénéficiaire, les prestations peuvent être accordées pendant une durée maximale de 9 mois. Il n'est pas tenu
+compte d'éventuelles prestations d'aide financière touchées avant 2022. (31)
+3 En cas de doute, durant l'aide, sur la viabilité économique de l'activité exercée, l'Hospice général peut solliciter
+un organisme externe pour la déterminer.(31)
 Art. 17
 Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19
 du présent règlement, la personne étrangère non titulaire d’une autorisation de séjour qui remplit les conditions
 cumulatives suivantes :
-a) s’annoncer à l’office cantonal de la population et des migrations (17) (ci-après : l’office);
+a) s’annoncer à l’office cantonal de la population et des migrations(17) (ci-après : l’office);
 b) obtenir de l’office une attestation l’autorisant à séjourner pendant le temps nécessaire à l’examen de sa
 demande.
 2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès du Tribunal administratif
@@ -548,7 +543,7 @@ b) l'argent de poche, soit :
 c) les frais de vêtements de 36 francs par personne, enfant ou adulte;
 d) pour les frais de transport, un abonnement mensuel des transports publics genevois selon classe d’âge
 est remis en nature;
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 e) à titre de participation aux frais de logement, le loyer et les charges locatives ainsi que les éventuels frais
@@ -613,7 +608,7 @@ dépenses prévues à l’alinéa 4, lettres a, b et c.
 séjour dans un établissement situé en dehors du canton de Genève et soumis à la convention intercantonale
 relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie
 financière établie par le canton où l'établissement a son siège.
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 3 Le contrat d'aide sociale individuel s'applique :
@@ -680,7 +675,7 @@ année.
 3 L’Hospice général établit mensuellement un décompte des sommes créditées et débitées en faveur de la
 personne signataire du mandat de gestion.
 4 En cas de non-collaboration avec l’Hospice général, le mandat peut être résilié avec effet immédiat.
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
@@ -746,7 +741,7 @@ d) le service est l'interlocuteur unique du ou des prestataires pour ce qui est 
 bénéficiaire.
 2 Le service collabore avec le service des mesures pour l'emploi pour l'évaluation, l'adaptation et l'octroi des
 mesures professionnelles. Cette collaboration intervient de la manière suivante :
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 a) le service des mesures pour l'emploi est responsable de la relation contractuelle avec les prestataires de
@@ -777,14 +772,14 @@ cibles professionnelles;
 b) dispose d'une expérience professionnelle récente;
 c) a suivi récemment un projet d'activité indépendante évalué comme réaliste et réalisable;
 d) a fait l'objet d'une évaluation dans le cadre de la collaboration interinstitutionnelle dont il résulte qu'elle se
-trouve proche du marché du travail et qu'un plan de réinsertion professionnelle est établi. (21)
+trouve proche du marché du travail et qu'un plan de réinsertion professionnelle est établi.(21)
 3 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un
 supplément d'intégration de 225 francs est automatiquement octroyé à l'issue du stage, sans qu'il soit possible
 pour la même personne de le cumuler avec un autre supplément d'intégration.(21)
 Art. 23E(7) Déroulement du stage d'évaluation à l'emploi
 1 Le stage d'évaluation à l'emploi est d'une durée maximale de 4 semaines. Il doit en principe être suivi à plein
 temps. De manière exceptionnelle, les personnes ayant une disponibilité comprise entre 50% et 100% peuvent
-le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.(21)
+le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage. (21)
 2 Il consiste à observer la personne dans l'exercice d'une activité professionnelle à raison de 4 journées et
 demie par semaine. La demi-journée restante est consacrée à un entretien entre la personne et son référent.
 3 Une grille d'évaluation des compétences est complétée chaque semaine par le prestataire. A l'issue du stage,
@@ -811,7 +806,7 @@ suivies par le service de réinsertion professionnelle.
 4 Le projet de formation, élaboré dans le cadre du contrat d’aide sociale individuel, tient compte des aptitudes
 du bénéficiaire et des débouchés offerts par le marché de l’emploi. Il est examiné par une commission
 d’attribution désignée par l’Hospice général qui se prononce sur sa pertinence et son adéquation socioéconomique, ainsi que sur l’octroi et le montant de l’allocation.
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 5 La décision est notifiée par l’Hospice général qui est lié par l'avis de la commission d'attribution ainsi que par
@@ -880,7 +875,7 @@ Prestations d’aide d’urgence
 
 (1)
 
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 
@@ -946,7 +941,7 @@ faisant l'objet d'une décision de renvoi exécutoire avec délai de départ
 Art. 29A(7) Principe
 1 Les prestations d’aide d’urgence sont en principe fournies en nature. Elles consistent en :
 a) l'hébergement dans un foyer désigné par l'Hospice général;
-silgeneve, 14
+Source SILGENEVE PUBLIC, 14
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 b) la mise à disposition par l'Hospice général de bons pour vestiaires et articles d'hygiène de base;
@@ -1006,7 +1001,7 @@ de contrôle établi par l'office.
 d'urgence et à la manière dont cette aide est fournie.
 3 Au besoin, l'Hospice général instruit le dossier du demandeur, afin de vérifier un éventuel état d'indigence
 donnant droit à l'aide d'urgence.(28)
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office. (28)
@@ -1078,7 +1073,7 @@ dépasse les montants suivants :
 2 Ces montants sont majorés de 25 000 francs par enfant à charge, mineur ou en formation.
 3 Le revenu comprend le revenu imposable et une partie de la fortune déterminée selon le taux de conversion
 recommandé par la Conférence suisse des institutions d'action sociale (CSIAS).
-silgeneve, 16
+Source SILGENEVE PUBLIC, 16
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 Art. 39
@@ -1148,7 +1143,7 @@ Loyers et charges – Modifications du 4 avril 2012
 4 Pour les personnes déjà au bénéfice des prestations d'aide financière au moment de l'entrée en vigueur du
 règlement du 25 janvier 2012 modifiant le règlement d'exécution de la loi sur l'aide sociale individuelle, du
 25 juillet 2007, et dont la situation serait péjorée en raison de l'application de l'article 3, alinéa 1, et de l'article
-silgeneve, 17
+Source SILGENEVE PUBLIC, 17
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 19, alinéa 2, lettre e, les limites de loyer antérieures à la modification du 25 janvier 2012 sont maintenues jusqu'à
@@ -1160,7 +1155,7 @@ leur contrat d'assurance permettant une prise en charge selon la prime cantonale
 frais de santé peu élevés et en l'absence de revenus les plaçant à la limite des barèmes d'aide sociale. Dès le
 1er janvier 2019, le nouveau droit s'applique, et les contrats d'assurance sont adaptés dans cette perspective
 durant l'année 2018.(22)
-6 Pour les personnes qui sont mises au bénéfice de prestations d'aide sociale dès le 1er janvier 2017, le nouveau
+6 Pour les personnes qui sont mises au bénéfice de prestations d'aide sociale dès le 1 er janvier 2017, le nouveau
 droit s'applique dès son entrée en vigueur.(22)
 7 En application de l'article 60, alinéa 14, de la loi, si un bénéficiaire identifié au 31 décembre 2016 perd son
 droit à l'aide sociale en raison de l'application de la prime cantonale de référence, son droit à l'aide sociale est
@@ -1267,7 +1262,7 @@ vigueur
 
 01.01.2013
 01.05.2013
-silgeneve, 18
+Source SILGENEVE PUBLIC, 18
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
 l'office de la jeunesse » par « service
@@ -1302,6 +1297,7 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 29. n.t. : rectification selon 7C/1, B 2 05 (5/3)
 30. n.t. : rectification selon 7C/1, B 2 05
 (23C/3)
+31. n.t. : 16/2, 16/3
 
 12.03.2014
 15.05.2014
@@ -1349,4 +1345,8 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 27.03.2021
 31.08.2021
 
-silgeneve, 19
+26.01.2022
+
+01.01.2022
+
+Source SILGENEVE PUBLIC, 19
