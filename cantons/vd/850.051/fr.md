@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/59fcd0d5-b24a-488e-86f9-bb562d42b06d/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8384beb2-f4ed-4b16-8e09-7e6290eea077/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "portal-html"
 ---
@@ -70,7 +70,7 @@ décrète
 
 <sup>1</sup> Sous réserve des compétences du Conseil de politique sociale, le département chargé des affaires sociales (ci-après : le département)[^10] est l'autorité compétente pour définir et organiser l'action sociale.
 
-<sup>2</sup> L'action sociale est appliquée par le département, les communes, les associations de communes, le Centre social cantonal, le Centre social d'intégration des réfugiés et les organes délégataires.
+<sup>2</sup> L'action sociale est appliquée par le département, les communes, les associations de communes, le Centre social cantonal, le Centre social d'intégration des réfugiés et les organes délégataires. Le Centre social d'intégration des réfugiés peut déléguer l'action sociale.
 
 <sup>3</sup> La commune ou l'association de communes confie les tâches d'action sociale à un service communal, respectivement au Centre social régional (ci-après : CSR) ou au Centre social intercommunal (ci-après : CSI).
 
@@ -346,7 +346,7 @@ décrète
 
 <sup>4</sup> Elle signale sans retard tout changement de sa situation pouvant entraîner la réduction ou la suppression de ladite prestation.
 
-<sup>5</sup> Les autorités administratives communales et cantonales, les employeurs, les partenaires contractuels et les organismes s'occupant de la personne qui sollicite une aide fournissent gratuitement aux autorités d'assistance les renseignements et pièces nécessaires à l'application de la présente loi. Elles peuvent spontanément signaler à celles-ci les données nécessaires pour prévenir le versement de prestations indues ou en exiger la restitution.
+<sup>5</sup> Les autorités administratives communales et cantonales, les employeurs, les partenaires contractuels, les assurances, les organismes bancaires, de transferts de fonds, de crédits et postaux et les organismes s'occupant de la personne qui sollicite une aide fournissent gratuitement aux autorités d'assistance les renseignements et pièces nécessaires à l'application de la présente loi. Elles peuvent spontanément signaler à celles-ci les données nécessaires pour prévenir le versement de prestations indues ou en exiger la restitution.
 
 <sup>6</sup> Pour fixer la prestation financière, l'administration fiscale ainsi que le Service cantonal en charge des relations avec la Confédération en matière de registre des habitants et autres registres de personnes au sens de la loi sur l'harmonisation des registres[^33] fournissent, au moyen d'une procédure d'appel à l'autorité compétente, les renseignements nécessaires concernant la personne sollicitant une aide, notamment quant à la composition de son ménage. Ils lui fournissent également les renseignements nécessaires concernant la personne ayant obtenu des prestations RI dans le cadre de procédures de remboursement.
 
