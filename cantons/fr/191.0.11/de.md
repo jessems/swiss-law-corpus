@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/209791/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "pdf"
 ---
@@ -12,10 +12,9 @@ format: "pdf"
 191.0.11
 Statut der katholischen kirchlichen Körperschaften des
 Kantons Freiburg (Katholisches Kirchenstatut)
-vom 14.12.1996 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.12.1996 (Fassung in Kraft getreten am 01.01.2022)
 
-Die Katholiken 1) des Kantons Freiburg, Gemeinschaft der in
-Jesus Christus versammelten Gläubigen, eins mit dem Diözesanbischof und dem Nachfolger Petri,
+Die Katholiken 1) des Kantons Freiburg, Gemeinschaft der in Jesus Christus versammelten Gläubigen, eins mit dem Diözesanbischof und dem Nachfolger Petri,
 In Treue zur Lehre des II. Vatikanischen Konzils, insbesondere zum Verständnis der Kirche als Volk Gottes; Im Anschluss an die Erklärung der Freiburger Delegation bei der Diözesansynode (30. November 1975), in der die
 Freiburger Katholiken aufgefordert wurden, sich auf kantonaler Ebene zu organisieren; Nach Annahme des Gesetzes vom 26. September 1990 über die
 Beziehungen zwischen den Kirchen und dem Staat (KSG) durch das Freiburgervolk; Im Bestreben, ihre finanziellen Möglichkeiten der gegenwärtigen
@@ -440,7 +439,6 @@ h) Er legt ein Archiv an und sorgt für die Aufbewahrung der zu archivierenden u
 3
 Er nimmt ferner die Aufgaben wahr, die ihm durch eine zwischen der Diözesanbehörde und der kantonalen Körperschaft abgeschlossenen Vereinbarung über die Verwaltung der Kirchengüter übertragen werden (Art. 25
 KSG).
-
 9
 
 191.0.11
@@ -1108,7 +1106,7 @@ Datenschutz
 1
 Ein Reglement legt den Schutz der Rechte von Personen fest, über die Daten bearbeitet werden.
 2
-Die kantonale Aufsichtsbehörde für Öffentlichkeit und Datenschutz wird
+Die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation wird
 bei der Ausarbeitung des Reglements zu Rate gezogen.
 Art. 80
 Veröffentlichung der amtlichen Erlasse
@@ -1888,158 +1886,27 @@ Katholisches Kirchenstatut
 Beschluss
 31.08.2017
 13.12.2017
+31.01.2022
 
 Berührtes Element
 Art. 55
 Art. 42
+Art. 79 Abs. 2
 
 Änderungstyp
 geändert
 geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2018
-2018_015
 01.01.1998
+01.01.2022
+
+Quelle (ASF seit 2002)
 2018_015
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Abschnitt 2.2
-Art. 6
-Art. 6a
-Art. 6b
-Abschnitt 2.3
-Abschnitt 2.4
-Art. 8
-Art. 9
-Art. 11
-Art. 12
-Art. 14
-Art. 22
-Art. 33
-Abschnitt 3.4.1
-Art. 35
-Art. 38
-Abschnitt 3.4.2
-Art. 38a
-Art. 38b
-Art. 38c
-Art. 38d
-Art. 39
-Art. 40
-Art. 41
-Abschnitt 3.6
-Art. 42
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 50
-Art. 52
-Art. 54
-Art. 54
-Art. 55
-Art. 55
-Art. 58
-Art. 58a
-Art. 62
-Art. 68
-Art. 70
-
-Änderungstyp
-Grunderlass
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-Beschluss
-14.12.1996
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-13.12.2017
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-31.08.2017
-16.06.2012
-31.08.2017
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-16.06.2012
-
-34
+2018_015
+2022_010
 
 Inkrafttreten
 01.01.1998
@@ -2080,7 +1947,6 @@ Inkrafttreten
 01.01.2018
 01.10.2013
 01.01.2018
-01.10.2013
 01.10.2013
 01.10.2013
 01.10.2013
@@ -2129,12 +1995,147 @@ BL/AGS 1997 f 158 / d 160
 2014_044
 2014_044
 2014_044
-2014_044
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Abschnitt 2.2
+Art. 6
+Art. 6a
+Art. 6b
+Abschnitt 2.3
+Abschnitt 2.4
+Art. 8
+Art. 9
+Art. 11
+Art. 12
+Art. 14
+Art. 22
+Art. 33
+Abschnitt 3.4.1
+Art. 35
+Art. 38
+Abschnitt 3.4.2
+Art. 38a
+Art. 38b
+Art. 38c
+Art. 38d
+Art. 39
+Art. 40
+Art. 41
+Abschnitt 3.6
+Art. 42
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+Art. 50
+Art. 52
+Art. 54
+Art. 54
+Art. 55
+Art. 55
+Art. 58
+Art. 58a
+Art. 62
+Art. 68
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Beschluss
+14.12.1996
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+13.12.2017
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+31.08.2017
+16.06.2012
+31.08.2017
+16.06.2012
+16.06.2012
+16.06.2012
+16.06.2012
+
+34
 
 191.0.11
 
 Katholisches Kirchenstatut
 Berührtes Element
+Art. 70
 Art. 71
 Art. 72
 Art. 73
@@ -2142,15 +2143,18 @@ Art. 74
 Art. 74a
 Art. 75
 Art. 79
+Art. 79 Abs. 2
 Art. 82
 Art. 90
 
 Änderungstyp
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2163,7 +2167,9 @@ Beschluss
 16.06.2012
 16.06.2012
 16.06.2012
+16.06.2012
 14.12.2010
+31.01.2022
 16.06.2012
 16.06.2012
 
@@ -2176,7 +2182,9 @@ Inkrafttreten
 01.10.2013
 01.10.2013
 01.10.2013
+01.10.2013
 01.01.2011
+01.01.2022
 01.10.2013
 01.10.2013
 
@@ -2187,6 +2195,8 @@ Quelle (ASF seit 2002)
 2014_044
 2014_044
 2014_044
+2014_044
 2010_144
+2022_010
 2014_044
 2014_044

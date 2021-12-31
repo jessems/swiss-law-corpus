@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/209791/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 191.0.11
 Statut des corporations ecclésiastiques catholiques du canton
 de Fribourg (Statut ecclésiastique catholique)
-du 14.12.1996 (version entrée en vigueur le 01.01.2018)
+du 14.12.1996 (version entrée en vigueur le 01.01.2022)
 
 Les Catholiques 1) du canton de Fribourg, communauté de fidèles rassemblés en Jésus-Christ, en communion avec l'Evêque
 diocésain et le Successeur de Pierre,
@@ -1107,8 +1107,8 @@ de données qui les concernent.
 
 Statut ecclésiastique catholique
 
-L'Autorité cantonale de la transparence et de la protection des données est
-consultée lors de l'élaboration du règlement.
+L'Autorité cantonale de la transparence, de la protection des données et de la
+médiation est consultée lors de l'élaboration du règlement.
 2
 
 Art. 80
@@ -1888,22 +1888,26 @@ Elément touché
 31.08.2017
 31.08.2017
 13.12.2017
+31.01.2022
 
 Art. 54
 Art. 55
 Art. 42
+Art. 79 al. 2
 
 Type de
 modification
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
 01.01.2018
 01.01.2018
 01.01.1998
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1948,13 +1952,13 @@ vigueur
 01.10.2013
 01.01.2018
 01.10.2013
-01.10.2013
 
 Source (ROF depuis 2002)
 
 2018_015
 2018_015
 2018_015
+2022_010
 
 Tableau des modifications – Par article
 Elément touché
@@ -1997,7 +2001,6 @@ Art. 54
 Art. 55
 Art. 55
 Art. 58
-Art. 58a
 
 Type de
 modification
@@ -2040,7 +2043,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
 
 Adoption
 14.12.1996
@@ -2081,7 +2083,6 @@ Adoption
 31.08.2017
 16.06.2012
 31.08.2017
-16.06.2012
 16.06.2012
 
 33
@@ -2125,12 +2126,12 @@ BL/AGS 1997 f 158 / d 160
 2014_044
 2018_015
 2014_044
-2014_044
 
 191.0.11
 
 Statut ecclésiastique catholique
 Elément touché
+Art. 58a
 Art. 62
 Art. 68
 Art. 70
@@ -2141,11 +2142,13 @@ Art. 74
 Art. 74a
 Art. 75
 Art. 79
+Art. 79 al. 2
 Art. 82
 Art. 90
 
 Type de
 modification
+introduit
 modifié
 modifié
 modifié
@@ -2154,6 +2157,7 @@ abrogé
 abrogé
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -2169,7 +2173,9 @@ Adoption
 16.06.2012
 16.06.2012
 16.06.2012
+16.06.2012
 14.12.2010
+31.01.2022
 16.06.2012
 16.06.2012
 
@@ -2186,7 +2192,9 @@ vigueur
 01.10.2013
 01.10.2013
 01.10.2013
+01.10.2013
 01.01.2011
+01.01.2022
 01.10.2013
 01.10.2013
 
@@ -2200,6 +2208,8 @@ Source (ROF depuis 2002)
 2014_044
 2014_044
 2014_044
+2014_044
 2010_144
+2022_010
 2014_044
 2014_044
