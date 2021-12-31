@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.112"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise der Kommission für die Degustation von Weinen mit kontrollierter Ursprungsbezeichnung"
 lang: "de"
-version: "2009-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.112/versions/5681/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.112/versions/6999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6366"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Organisation und die Arbeitsweise der Kommission für die Degustation von Weinen mit kontrollierter Ursprungsbezeichnung
 
-vom 01.10.2009 (Fassung in Kraft getreten am 01.10.2009)
+vom 01.10.2009 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -36,7 +36,7 @@ beschliesst:
 
 ###### Art. 3 Organisation
 
-<sup>1</sup> Das Amt für Landwirtschaft führt das Sekretariat der Kommission und organisiert die Degustationen; es untersteht dabei der Aufsicht der Präsidentin oder des Präsidenten. Namentlich für Probenahmen kann es das Fachpersonal des Amts für Lebensmittelsicherheit und Veterinärwesen beiziehen.
+<sup>1</sup> Grangeneuve führt das Sekretariat der Kommission und organisiert die Degustationen; es untersteht dabei der Aufsicht der Präsidentin oder des Präsidenten. Namentlich für Probenahmen kann es das Fachpersonal des Amts für Lebensmittelsicherheit und Veterinärwesen beiziehen.
 
 ###### Art. 4 Probenahmen
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>3</sup> Die Präsidentin oder der Präsident sichtet die Formulare und teilt der Kommission für jeden Wein die Ergebnisse mit.
 
-<sup>4</sup> Das Amt für Landwirtschaft nimmt die von der Kommission verlangten Analysen vor.
+<sup>4</sup> Grangeneuve nimmt die von der Kommission verlangten Analysen vor.
 
 ###### Art. 6 Degustationsergebnisse
 
@@ -73,17 +73,17 @@ beschliesst:
 
 <sup>3</sup> Wird ein Wein als qualitativ ungenügend beurteilt, so muss dies im Bericht ausreichend begründet werden.
 
-<sup>4</sup> Das Amt für Landwirtschaft informiert den zuständigen Lieferanten oder den Betrieb, dessen Firmenname auf der Etikette angegeben ist, innerhalb von 10 Tagen nach der Degustation über die Ergebnisse.
+<sup>4</sup> Grangeneuve informiert den zuständigen Lieferanten oder den Betrieb, dessen Firmenname auf der Etikette angegeben ist, innerhalb von 10 Tagen nach der Degustation über die Ergebnisse.
 
 <sup>5</sup> Ein abgewiesener Wein kann ein zweites Mal präsentiert werden, wenn er einer geeigneten Behandlung unterzogen worden ist. Das für die erste Degustation vorgesehene Verfahren für die Probenahme und die Degustation gilt auch für die zweite Präsentation.
 
 ###### Art. 7 Rechtsmittel
 
-<sup>1</sup> Die verantwortliche Person des Betriebs, dessen Wein zurückgewiesen wurde, kann, nachdem sie gegebenenfalls von der Möglichkeit nach Artikel 6 Abs. 5 Gebrauch gemacht hat, den Entscheid der Kommission beim Amt für Landwirtschaft anfechten.
+<sup>1</sup> Die verantwortliche Person des Betriebs, dessen Wein zurückgewiesen wurde, kann, nachdem sie gegebenenfalls von der Möglichkeit nach Artikel 6 Abs. 5 Gebrauch gemacht hat, den Entscheid der Kommission bei Grangeneuve anfechten.
 
-<sup>2</sup> Das Amt für Landwirtschaft lässt eine neue Degustation durchführen, wobei es Expertinnen und Experten wählen kann, die nicht der Kommission angehören.
+<sup>2</sup> Grangeneuve lässt eine neue Degustation durchführen, wobei es Expertinnen und Experten wählen kann, die nicht der Kommission angehören.
 
-<sup>3</sup> Der Entscheid des Amts für Landwirtschaft kann gemäss dem Landwirtschaftsgesetz mit Beschwerde angefochten werden.
+<sup>3</sup> Der Entscheid von Grangeneuve kann gemäss dem Landwirtschaftsgesetz mit Beschwerde angefochten werden.
 
 ###### Art. 8 Ergänzendes Recht
 
@@ -100,9 +100,21 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 01.10.2009 | Erlass | Grunderlass | 01.10.2009 | 2009_114 |
+| 26.11.2021 | Art. 3 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 5 Abs. 4 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 6 Abs. 4 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 7 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 7 Abs. 2 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 7 Abs. 3 | geändert | 01.01.2022 | 2021_161 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 01.10.2009 | 01.10.2009 | 2009_114 |
+| Art. 3 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 5 Abs. 4 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 6 Abs. 4 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 7 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 7 Abs. 2 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 7 Abs. 3 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |

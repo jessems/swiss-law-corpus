@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.112"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise der Kommission für die Degustation von Weinen mit kontrollierter Ursprungsbezeichnung"
 lang: "fr"
-version: "2009-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.112/versions/5681/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.4.112/versions/6999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6366"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF sur l'organisation et le fonctionnement de la Commission de dégustation des vins d'appellation d'origine contrôlée
 
-du 01.10.2009 (version entrée en vigueur le 01.10.2009)
+du 01.10.2009 (version entrée en vigueur le 01.01.2022)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -36,7 +36,7 @@ Adopte ce qui suit:
 
 ###### Art. 3 Organisation
 
-<sup>1</sup> Le Service de l'agriculture est, sous l'autorité du président, chargé du secrétariat de la Commission et de l'organisation des dégustations. Il peut faire appel au personnel spécialisé du Service de la sécurité alimentaire et des affaires vétérinaires, notamment en vue de procéder au prélèvement des échantillons.
+<sup>1</sup> Grangeneuve est, sous l'autorité du président, chargé du secrétariat de la Commission et de l'organisation des dégustations. Il peut faire appel au personnel spécialisé du Service de la sécurité alimentaire et des affaires vétérinaires, notamment en vue de procéder au prélèvement des échantillons.
 
 ###### Art. 4 Prélèvements
 
@@ -63,7 +63,7 @@ Adopte ce qui suit:
 
 <sup>3</sup> Le président dépouille les fiches et communique le résultat de chaque vin à la Commission.
 
-<sup>4</sup> Le Service de l'agriculture fait procéder aux analyses demandées par la Commission.
+<sup>4</sup> Grangeneuve fait procéder aux analyses demandées par la Commission.
 
 ###### Art. 6 Résultats des dégustations
 
@@ -73,17 +73,17 @@ Adopte ce qui suit:
 
 <sup>3</sup> Pour un vin jugé de qualité insuffisante, le rapport est dûment motivé.
 
-<sup>4</sup> Le Service de l'agriculture informe le fournisseur responsable ou l'entreprise dont la raison sociale figure sur l'étiquette des résultats obtenus, dans un délai de dix jours après la dégustation.
+<sup>4</sup> Grangeneuve informe le fournisseur responsable ou l'entreprise dont la raison sociale figure sur l'étiquette des résultats obtenus, dans un délai de dix jours après la dégustation.
 
 <sup>5</sup> Un vin refusé peut être présenté une seconde fois, à la condition qu'il ait subi un traitement approprié. La procédure de prélèvement et de dégustation prévue pour la première dégustation est applicable à la seconde présentation.
 
 ###### Art. 7 Contestation et recours
 
-<sup>1</sup> Le responsable de l'entreprise dont un vin a été refusé, éventuellement après avoir fait usage de la possibilité offerte à l'article 6 al. 5, peut contester la décision de la Commission auprès du Service de l'agriculture.
+<sup>1</sup> Le responsable de l'entreprise dont un vin a été refusé, éventuellement après avoir fait usage de la possibilité offerte à l'article 6 al. 5, peut contester la décision de la Commission auprès de Grangeneuve.
 
-<sup>2</sup> Le Service de l'agriculture fait procéder à une nouvelle dégustation par des experts qu'il peut choisir en dehors de la Commission.
+<sup>2</sup> Grangeneuve fait procéder à une nouvelle dégustation par des experts qu'il peut choisir en dehors de la Commission.
 
-<sup>3</sup> La décision du Service de l'agriculture est sujette à recours, conformément à la loi sur l'agriculture.
+<sup>3</sup> La décision de Grangeneuve est sujette à recours, conformément à la loi sur l'agriculture.
 
 ###### Art. 8 Droit supplétif
 
@@ -100,9 +100,21 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 01.10.2009 | Acte | acte de base | 01.10.2009 | 2009_114 |
+| 26.11.2021 | Art. 3 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 5 al. 4 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 6 al. 4 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 7 al. 1 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 7 al. 2 | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 7 al. 3 | modifié | 01.01.2022 | 2021_161 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 01.10.2009 | 01.10.2009 | 2009_114 |
+| Art. 3 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 5 al. 4 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 6 al. 4 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 7 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 7 al. 2 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 7 al. 3 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
