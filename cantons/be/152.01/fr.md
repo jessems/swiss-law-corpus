@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/211121/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.03.2021)
+du 20.06.1995 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -1071,8 +1071,10 @@ Worb, Commune municipale de Zäziwil.
 152.01
 
 13. District germanophone de Laupen, ayant pour chef-lieu Laupen:
-a) * Commune municipale de Clavaleyres, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Gurbrü, Commune municipale de Kriechenwil, Commune
-municipale de Laupen, Commune municipale de Mühleberg, Commune municipale de Münchenwiler, Commune municipale de Neuenegg, Commune municipale de Wileroltigen.
+a) * Commune municipale de Ferenbalm, Commune municipale de
+Frauenkappelen, Commune municipale de Gurbrü, Commune municipale de Kriechenwil, Commune municipale de Laupen, Commune
+municipale de Mühleberg, Commune municipale de Münchenwiler,
+Commune municipale de Neuenegg, Commune municipale de Wileroltigen.
 14. District francophone de Moutier, ayant pour chef-lieu Moutier:
 a) * Commune mixte de Belprahon, Commune mixte de Champoz, Commune mixte de Corcelles (BE), Commune municipale de Court, Commune mixte de Crémines, Commune mixte d'Eschert, Commune municipale de Grandval, Commune mixte de Loveresse, Commune municipale de Moutier, Commune municipale de Perrefitte, Commune
 municipale de Petit-Val, Commune municipale de Rebévelier, Commune municipale de Reconvilier, Commune mixte de Roches (BE),
@@ -1265,23 +1267,22 @@ a) * Commune municipale d'Allmendingen, Commune municipale d'Arni,
 Commune municipale de Bäriswil, Commune municipale de Belp,
 Commune municipale de Bern, Commune municipale de Biglen,
 Commune municipale de Bolligen, Commune municipale de Bowil,
-Commune municipale de Bremgarten bei Bern, Commune municipale de Brenzikofen, Commune municipale de Clavaleyres, Commune municipale de Diemerswil, Commune municipale de Deisswil
-bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Freimettigen, Commune municipale de Gerzensee, Commune municipale de Grosshöchstetten,
-Commune municipale de Guggisberg, Commune municipale de Gurbrü, Commune municipale de Häutligen, Commune municipale de
-Herbligen, Commune municipale d'Iffwil, Commune municipale d'Ittigen, Commune municipale de Jaberg, Commune municipale de Jegenstorf, Commune municipale de Kaufdorf, Commune municipale
-de Kehrsatz, Commune municipale de Kiesen, Commune municipale
-de Kirchdorf (BE), Commune municipale de Kirchlindach, Commune
-municipale de Konolfingen, Commune municipale de Köniz, Commune municipale de Kriechenwil, Commune municipale de Landiswil, Commune municipale de Laupen, Commune municipale de Linden, Commune municipale de Mattstetten, Commune municipale de
-Meikirch, Commune municipale de Mirchel, Commune municipale de
-Moosseedorf, Commune municipale de Mühleberg, Commune municipale de Münchenbuchsee, Commune municipale de Münchenwiler,
-Commune municipale de Münsingen, Commune municipale de Muri
-bei Bern, Commune municipale de Neuenegg, Commune municipale
-de Niederhünigen, Commune municipale de Niedermuhlern, Commune municipale d'Oberbalm, Commune municipale d'Oberdiessbach, Commune municipale d'Oberhünigen, Commune municipale
-d'Oberthal, Commune municipale d'Oppligen, Commune municipale
-d'Ostermundigen, Commune municipale de Riggisberg, Commune
-municipale de Rubigen, Commune municipale de Rüeggisberg,
-Commune municipale de Rüschegg, Commune municipale de Stettlen, Commune municipale de Thurnen, Commune municipale de
-Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen, Commune municipale de Schwarzenburg, [Teneur du 19. 10. 2010] Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wich-
+Commune municipale de Bremgarten bei Bern, Commune municipale de Brenzikofen, Commune municipale de Diemerswil, Commune municipale de Deisswil bei Münchenbuchsee, Commune municipale de Fraubrunnen, Commune municipale de Ferenbalm, Commune municipale de Frauenkappelen, Commune municipale de Freimettigen, Commune municipale de Gerzensee, Commune municipale de Grosshöchstetten, Commune municipale de Guggisberg,
+Commune municipale de Gurbrü, Commune municipale de Häutligen, Commune municipale de Herbligen, Commune municipale d'Iffwil, Commune municipale d'Ittigen, Commune municipale de Jaberg,
+Commune municipale de Jegenstorf, Commune municipale de Kaufdorf, Commune municipale de Kehrsatz, Commune municipale de
+Kiesen, Commune municipale de Kirchdorf (BE), Commune municipale de Kirchlindach, Commune municipale de Konolfingen, Commune municipale de Köniz, Commune municipale de Kriechenwil,
+Commune municipale de Landiswil, Commune municipale de Laupen, Commune municipale de Linden, Commune municipale de
+Mattstetten, Commune municipale de Meikirch, Commune municipale de Mirchel, Commune municipale de Moosseedorf, Commune
+municipale de Mühleberg, Commune municipale de Münchenbuchsee, Commune municipale de Münchenwiler, Commune municipale
+de Münsingen, Commune municipale de Muri bei Bern, Commune
+municipale de Neuenegg, Commune municipale de Niederhünigen,
+Commune municipale de Niedermuhlern, Commune municipale
+d'Oberbalm, Commune municipale d'Oberdiessbach, Commune municipale d'Oberhünigen, Commune municipale d'Oberthal, Commune
+municipale d'Oppligen, Commune municipale d'Ostermundigen,
+Commune municipale de Riggisberg, Commune municipale de Rubigen, Commune municipale de Rüeggisberg, Commune municipale
+de Rüschegg, Commune municipale de Stettlen, Commune municipale de Thurnen, Commune municipale de Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen,
+Commune municipale de Schwarzenburg, [Teneur du 19. 10. 2010]
+Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wichtrach, Commune municipale
 
 152.01
 
@@ -1289,10 +1290,8 @@ Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen
 
 32
 
-trach, Commune municipale de Wiggiswil, Commune municipale de
-Wileroltigen, Commune municipale de Wohlen bei Bern, Commune
-municipale de Worb, Commune municipale de Zäziwil, Commune
-municipale de Zollikofen, Commune municipale de Zuzwil (BE).
+de Wiggiswil, Commune municipale de Wileroltigen, Commune municipale de Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen,
+Commune municipale de Zuzwil (BE).
 Région administrative germanophone de l'Oberland
 a) * Arrondissement administratif de Thoune: Commune municipale
 d'Amsoldingen, Commune municipale de Blumenstein, Commune
@@ -2808,6 +2807,7 @@ Entrée en vigueur
 08.06.2021
 08.06.2021
 08.06.2021
+20.10.2021
 
 01.03.2021
 01.03.2021
@@ -2815,6 +2815,11 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
+
+20.10.2021
+
+01.01.2022
 
 Elément
 
@@ -2850,6 +2855,10 @@ Art. 5 al. 2
 Art. 5 al. 4
 Art. 15 al. 1
 Art. 15 al. 3
+Art. A1-1 al. 1,
+13., a)
+Art. A2-1 al. 1, 4.,
+a)
 
 modifié
 
@@ -2901,6 +2910,7 @@ modifié
 abrogé
 modifié
 modifié
+modifié
 
 21-103
 21-103
@@ -2908,6 +2918,11 @@ modifié
 21-103
 21-103
 21-103
+21-088
+
+modifié
+
+21-088
 
 41
 
@@ -3646,6 +3661,8 @@ Art. A1-1 al. 1,
 Art. A1-1 al. 1,
 13., a)
 Art. A1-1 al. 1,
+13., a)
+Art. A1-1 al. 1,
 14., a)
 Art. A1-1 al. 1,
 14., a)
@@ -3669,8 +3686,6 @@ Art. A1-1 al. 1,
 21., a)
 Art. A1-1 al. 1,
 21., a)
-Art. A1-1 al. 1,
-22., a)
 Art. A1-1 al. 1,
 22., a)
 Art. A1-1 al. 1,
@@ -3729,6 +3744,14 @@ modifié
 modifié
 
 18-100
+
+20.10.2021
+
+01.01.2022
+
+modifié
+
+21-088
 
 19.02.1997
 
@@ -3850,14 +3873,6 @@ modifié
 
 08-105
 
-14.12.2011
-
-01.01.2012
-
-modifié
-
-12-7
-
 45
 
 152.01
@@ -3870,11 +3885,13 @@ Modification
 
 Référence ROB
 
-06.11.2013
+14.12.2011
 
 Entrée en vigueur
-01.01.2014
+01.01.2012
 
+Art. A1-1 al. 1,
+22., a)
 Art. A1-1 al. 1,
 22., a)
 Art. A1-1 al. 1,
@@ -3918,8 +3935,14 @@ Art. A2-1 al. 1, 2.,
 b)
 Art. A2-1 al. 1, 2.,
 b)
-Art. A2-1 al. 1, 3.,
-a)
+
+modifié
+
+12-7
+
+06.11.2013
+
+01.01.2014
 
 modifié
 
@@ -4089,14 +4112,6 @@ modifié
 
 15-88
 
-16.10.2007
-
-01.01.2009
-
-modifié
-
-07-139
-
 152.01
 
 46
@@ -4109,7 +4124,7 @@ Modification
 
 Référence ROB
 
-29.04.2008
+16.10.2007
 
 Entrée en vigueur
 01.01.2009
@@ -4131,6 +4146,8 @@ a)
 Art. A2-1 al. 1, 3.,
 a)
 Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
 b)
 Art. A2-1 al. 1, 3.,
 b)
@@ -4158,8 +4175,14 @@ Art. A2-1 al. 1, 4.,
 a)
 Art. A2-1 al. 1, 4.,
 a)
-Art. A2-1 al. 1, 4.,
-a)
+
+modifié
+
+07-139
+
+29.04.2008
+
+01.01.2009
 
 modifié
 
@@ -4333,14 +4356,6 @@ modifié
 
 12-103
 
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
 47
 
 152.01
@@ -4353,11 +4368,15 @@ Modification
 
 Référence ROB
 
-13.11.2013
+06.11.2013
 
 Entrée en vigueur
 01.01.2014
 
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
 Art. A2-1 al. 1, 4.,
 a)
 Art. A2-1 al. 1, 4.,
@@ -4384,6 +4403,14 @@ Art. A2-1 al. 1, 5.,
 d)
 Art. A2-1 al. 1, 5.,
 d)
+
+modifié
+
+13-97
+
+13.11.2013
+
+01.01.2014
 
 modifié
 
@@ -4428,6 +4455,14 @@ modifié
 modifié
 
 20-140
+
+20.10.2021
+
+01.01.2022
+
+modifié
+
+21-088
 
 05.08.2008
 
