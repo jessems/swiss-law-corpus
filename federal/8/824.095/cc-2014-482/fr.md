@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordonnance du 20 août 2014 sur le système d'information du service civil"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le système d’information du service civil
 
-du 20 août 2014 (Etat le 1<sup>er</sup> avril 2021)
+du 20 août 2014 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -248,7 +248,7 @@ Annexe
 | 4. Date de naissance | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 5. Lieu d’origine | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 6. Canton d’origine | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
-| 7. Numéro d’assuré AVS | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
+| 7. Numéro AVS | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 1.2 Inscription et saisie de la demande |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 8. Nom | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 9. Prénom | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
@@ -256,7 +256,7 @@ Annexe
 | 11. Date de naissance | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 12. Lieu d’origine | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 13. Canton d’origine | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
-| 14. Numéro d’assuré AVS | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
+| 14. Numéro AVS | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 1.3 Données personnelles concernant la personne astreinte au service civil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 15. Numéro de système de la personne demandant à être admise au service civil ou de la personne astreinte au service civil | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |
 | 16. Nom | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
@@ -265,8 +265,8 @@ Annexe
 | 19. Date de naissance | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 20. Lieu d’origine | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 21. Canton d’origine | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
-| 22. Ancien numéro d’assuré AVS | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
-| 23. Nouveau numéro d’assuré AVS | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
+| 22. Ancien numéro AVS | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
+| 23. Nouveau numéro AVS | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 24. Activités professionnelles | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | B | A | A | A | A |  |
 | 25. Champ destiné aux coordonnées | A | A | B | A | B | A | B | A | B | B | A | A | A |  | B |  |  |  | A |  |  |
 | 26. Langue de correspondance | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |

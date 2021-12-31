@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Verordnung vom 20. August 2014 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das Informationssystem des Zivildienstes
 
-vom 20. August 2014 (Stand am 1. April 2021)
+vom 20. August 2014 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -147,7 +147,7 @@ Die Datensicherheit richtet sich nach:
 
 - a. den Artikeln 8–12 der Verordnung vom 14. Juni 1993[^13] zum Bundesgesetz über den Datenschutz;
 - b.[^14] der Cyberrisikenverordnung vom 27. Mai 2020[^15];
-- c.[^16] ... [^17]
+- c.[^16] …[^17]
 
 <sup>2</sup> Die nach Artikel 7 berechtigten Behörden und privaten Personen und Institutionen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, damit ihre Personendaten vor Verlust, vor Entwendung und gegen unbefugte Bearbeitung oder Kenntnisnahme geschützt sind.
 
@@ -250,7 +250,7 @@ Anhang
 | 4. Geburtsdatum | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 5. Heimatort | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 6. Heimatkanton | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
-| 7. AHV-Versichertennummer | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
+| 7. AHV-Nummer | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 1.2 Registrierung und Gesuchserfassung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 8. Name | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 9. Vorname | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
@@ -258,7 +258,7 @@ Anhang
 | 11. Geburtsdatum | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 12. Heimatort | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 13. Heimatkanton | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
-| 14. AHV-Versichertennummer | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
+| 14. AHV-Nummer | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 1.3 Personalien zivildienstpflichtige Person |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 15. Systemnummer der gesuchstellenden / zivildienstpflichtigen Person | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |
 | 16. Name | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
@@ -267,8 +267,8 @@ Anhang
 | 19. Geburtsdatum | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 20. Heimatort | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 21. Heimatkanton | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
-| 22. AHV-Versichertennummer alt | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
-| 23. AHV-Versichertennummer neu | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
+| 22. AHV-Nummer alt | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
+| 23. AHV-Nummer neu | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 24. Berufliche Tätigkeiten | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | B | A | A | A | A |  |
 | 25. Notizfeld für Kontaktinformationen | A | A | B | A | B | A | B | A | B | B | A | A | A |  | B |  |  |  | A |  |  |
 | 26. Korrespondenzsprache | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
@@ -395,5 +395,5 @@ Anhang
 [^16]: Aufgehoben durch Anhang Ziff. 31 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
 [^17]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
 [^18]: SR 235.1
-[^19]: [AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
-[^20]: [AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
+[^19]: [AS 2004 3633; 2007 4525 Ziff. II 9; 2009 1119]
+[^20]: [AS 2004 3633; 2007 4525 Ziff. II 9; 2009 1119]
