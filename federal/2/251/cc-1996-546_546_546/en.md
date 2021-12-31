@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Federal Act of 6 October 1995 on Cartels and other Restraints of Competition (Cartel Act, CartA)"
 short: "CartA"
 lang: "en"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20141201/en/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20141201-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Cartels and other <br>Restraints of Competition
 
 (Cartel Act, CartA)
 
-of 6 October 1995 (Status as of 1 December 2014)
+of 6 October 1995 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -59,6 +59,8 @@ Statutory provisions that do not allow for competition in a market for certain g
 
 <sup>2</sup> Dominant undertakings are one or more undertakings in a specific market that are able, as suppliers or consumers, to behave to an appreciable extent independently of the other participants (competitors, suppliers or consumers) in the market.[^9]
 
+<sup>2bis</sup> An undertaking with relative market power is an undertaking on which other undertakings are dependent for the supply of or demand for goods or services in such a way that there are no adequate and reasonable opportunities for switching to other undertakings.[^10]
+
 <sup>3</sup>
 
 Concentration of undertakings are:
@@ -89,7 +91,7 @@ The following agreements between actual or potential competitors are presumed to
 - b. agreements to limit the quantities of goods or services to be produced, purchased or supplied;
 - c. agreements to allocate markets geographically or according to trading partners.
 
-<sup>4</sup> The elimination of effective competition is also presumed in the case of agreements between undertakings at different levels of the production and distribution chain regarding fixed or minimum prices, and in the case of agreements contained in distribution contracts regarding the allocation of territories to the extent that sales by other distributors into these territories are not permitted.[^10]
+<sup>4</sup> The elimination of effective competition is also presumed in the case of agreements between undertakings at different levels of the production and distribution chain regarding fixed or minimum prices, and in the case of agreements contained in distribution contracts regarding the allocation of territories to the extent that sales by other distributors into these territories are not permitted.[^11]
 
 ###### Art. 6 Categories of agreements affecting competition that are deemed justified
 
@@ -101,15 +103,15 @@ The conditions under which agreements affecting competition are as a general rul
 - b. specialisation and rationalisation agreements, including agreements concerning the use of tools for calculating costs;
 - c. agreements granting exclusive rights to purchase or sell certain goods or services;
 - d. agreements granting exclusive licences for intellectual property rights;
-- e.[^11] agreements that have the purpose of improving the competitiveness of small and medium-sized undertakings, provided their effect on the market is limited.
+- e.[^12] agreements that have the purpose of improving the competitiveness of small and medium-sized undertakings, provided their effect on the market is limited.
 
 <sup>2</sup> Such ordinances and general notices may also recognise particular forms of co-operation specific to certain sectors of the economy as being generally justified, in particular agreements concerning the effective implementation of public law provisions on the protection of customers or investors in the field of financial services.
 
 <sup>3</sup> General notices are published by the Competition Commission in the Federal Gazette. Ordinances within the meaning of paragraphs. 1 and 2 above shall be issued by the Federal Council.
 
-###### Art. 7 Unlawful practices by dominant undertakings
+###### Art. 7 Unlawful practices by dominant undertakings and undertakings with relative market power[^13]
 
-<sup>1</sup> Dominant undertakings behave unlawfully if they, by abusing their position in the market, hinder other undertakings from starting or continuing to compete, or disadvantage trading partners.
+<sup>1</sup> Dominant undertakings and undertakings with relative market power behave unlawfully if, by abusing their position in the market, they hinder other undertakings from starting or continuing to compete, or disadvantage trading partners.[^14]
 
 <sup>2</sup>
 
@@ -120,7 +122,8 @@ The following behaviour is in particular considered unlawful:
 - c. any imposition of unfair prices or other unfair conditions of trade;
 - d. any under-cutting of prices or other conditions directed against a specific competitor;
 - e. any limitation of production, supply or technical development;
-- f. any conclusion of contracts on the condition that the other contracting party agrees to accept or deliver additional goods or services.
+- f. any conclusion of contracts on the condition that the other contracting party agrees to accept or deliver additional goods or services;
+- g.[^15] the restriction of the opportunity for buyers to purchase goods or services offered both in Switzerland and abroad at the market prices and conditions customary in the industry in the foreign country concerned.
 
 ###### Art. 8 Exceptional authorisation for compelling public interest reasons
 
@@ -137,9 +140,9 @@ Planned concentrations of undertakings must be notified to the Competition Commi
 - a. the undertakings concerned together reported a turnover of at least 2 billion Swiss francs, or a turnover in Switzerland of at least 500 million Swiss francs, and
 - b. at least two of the undertakings concerned each reported a turnover in Switzerland of at least 100 million Swiss francs.
 
-<sup>2</sup> …[^12]
+<sup>2</sup> …[^16]
 
-<sup>3</sup> In the case of insurance companies, «turnover» is replaced by «annual gross insurance premium income», and in the case of banks and other financial intermediaries that are subject to the accounting regulations set out in the Banking Act of 8 November 1934[^13] by «gross income».[^14]
+<sup>3</sup> In the case of insurance companies, «turnover» is replaced by «annual gross insurance premium income», and in the case of banks and other financial intermediaries that are subject to the accounting regulations set out in the Banking Act of 8 November 1934[^17] by «gross income».[^18]
 
 <sup>4</sup> Notwithstanding anything set out in paragraphs 1 to 3 above, notification is mandatory if one of the undertakings concerned has in proceedings under this Act in a final and non-appealable decision been held to be dominant in a market in Switzerland, and if the concentration concerns either that market or an adjacent market or a market upstream or downstream thereof.
 
@@ -161,7 +164,7 @@ The Competition Commission may prohibit a concentration or authorise it subject 
 - a. creates or strengthens a dominant position liable to eliminate effective competition; and
 - b. does not improve the conditions of competition in another market such that the harmful effects of the dominant position can be outweighed.
 
-<sup>3</sup> If a concentration of banks within the meaning of the Banking Act[^15] is deemed necessary by the Swiss Financial Market Supervisory Authority (FINMA) for reasons related to creditor protection, the interests of creditors may be given priority. In these cases, FINMA takes the place of the Competition Commission, which it shall invite to submit an opinion.[^16]
+<sup>3</sup> If a concentration of banks within the meaning of the Banking Act[^19] is deemed necessary by the Swiss Financial Market Supervisory Authority (FINMA) for reasons related to creditor protection, the interests of creditors may be given priority. In these cases, FINMA takes the place of the Competition Commission, which it shall invite to submit an opinion.[^20]
 
 <sup>4</sup> In assessing the effects of a concentration on the effectiveness of competition, the Competition Commission also takes account of any market developments and the position of the undertakings in relation to international competition.
 
@@ -178,7 +181,7 @@ A concentration of undertakings that has been prohibited in accordance with Arti
 A person hindered by an unlawful restraint of competition from entering or competing in a market is entitled to request:
 
 - a. the elimination of or desistance from the hindrance;
-- b. damages and satisfaction in accordance with the Code of Obligations[^17];
+- b. damages and satisfaction in accordance with the Code of Obligations[^21];
 - c. surrender of unlawfully earned profits in accordance with the provisions on agency without authority.
 
 <sup>2</sup> Hindrances of competition include in particular the refusal to deal and discriminatory measures.
@@ -192,7 +195,7 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 - a. any contracts are null and void in whole or in part;
 - b. the person responsible for the hindrance of competition must conclude contracts with the person so hindered on terms that are in line with the market or the industry standard.
 
-###### Art. 14[^18]
+###### Art. 14[^22]
 
 ###### Art. 15 Assessment of the legality of a restraint of competition
 
@@ -200,7 +203,7 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 
 <sup>2</sup> If a restraint of competition that is as such unlawful is claimed to be necessary for compelling public interest reasons, the matter shall be decided by the Federal Council.
 
-###### Art. 16 and 17[^19]
+###### Art. 16 and 17[^23]
 
 # Chapter 4 Administrative Procedure
 
@@ -208,11 +211,11 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 
 ###### Art. 18 Competition Commission
 
-<sup>1</sup> The Federal Council appoints the Competition Commission and designates the members of the presiding body.[^20]
+<sup>1</sup> The Federal Council appoints the Competition Commission and designates the members of the presiding body.[^24]
 
 <sup>2</sup> The Competition Commission comprises between eleven and fifteen members, the majority of whom are independent experts.
 
-<sup>2bis</sup> The members of the Competition Commission disclose their interests in a register of interests. [^21]
+<sup>2bis</sup> The members of the Competition Commission disclose their interests in a register of interests. [^25]
 
 <sup>3</sup> The Competition Commission takes the decisions and issues the rulings that are not expressly reserved to another authority. It submits recommendations (Art. 45, para. 2) and opinions (Art. 46 para. 2) to the political authorities and prepares expert reports (Art. 47 para. 1).
 
@@ -220,7 +223,7 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 
 <sup>1</sup> The Competition Commission is independent of the administrative authorities. It may organise itself into chambers, each with independent decision-making powers. It may, in individual cases, authorise a member of the presiding body to settle any urgent business or matters of minor importance.
 
-<sup>2</sup> Administratively the Competition Commission is part of the Federal Department of Economic Affairs, Education and Research (EAER)[^22].
+<sup>2</sup> Administratively the Competition Commission is part of the Federal Department of Economic Affairs, Education and Research (EAER)[^26].
 
 ###### Art. 20 Internal rules of procedure
 
@@ -236,7 +239,7 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 
 ###### Art. 22 Recusal of members of the Competition Commission
 
-<sup>1</sup> Members of the Competition Commission must recuse themselves if there are grounds for recusal under Article 10 of the Administrative Procedure Act of 20 December 1968[^23].
+<sup>1</sup> Members of the Competition Commission must recuse themselves if there are grounds for recusal under Article 10 of the Administrative Procedure Act of 20 December 1968[^27].
 
 <sup>2</sup> As a general rule, the fact that a member of the Commission represents an umbrella organisation does not constitute a personal interest or any other ground for recusal.
 
@@ -276,7 +279,7 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 
 ###### Art. 27 Opening an investigation
 
-<sup>1</sup> If there are indications of an unlawful restraint of competition, the Secretariat shall, in consultation with a member of the presiding body, open an investigation. It shall in any event open an investigation whenever asked to do so by the Competition Commission or by the EAER.[^24]
+<sup>1</sup> If there are indications of an unlawful restraint of competition, the Secretariat shall, in consultation with a member of the presiding body, open an investigation. It shall in any event open an investigation whenever asked to do so by the Competition Commission or by the EAER.[^28]
 
 <sup>2</sup> The Competition Commission determines the order of priority with which the investigations that have been opened are dealt with.
 
@@ -304,9 +307,9 @@ In order to enforce the right to elimination and desistance, the courts may, at 
 
 ###### Art. 31 Exceptional authorisation
 
-<sup>1</sup> If the Competition Commission has decided that a restraint of competition is unlawful, the parties involved may, within 30 days, submit to the EAER an application for exceptional authorisation from the Federal Council for compelling public interest reasons. If such an application is submitted, the period in which an appeal may be filed with the Federal Administrative Court begins to run only after notification of the parties of the Federal Council's decision.[^25]
+<sup>1</sup> If the Competition Commission has decided that a restraint of competition is unlawful, the parties involved may, within 30 days, submit to the EAER an application for exceptional authorisation from the Federal Council for compelling public interest reasons. If such an application is submitted, the period in which an appeal may be filed with the Federal Administrative Court begins to run only after notification of the parties of the Federal Council's decision.[^29]
 
-<sup>2</sup> Applications for exceptional authorisation by the Federal Council may also be submitted within 30 days of the entry into effect of a judgment of the Federal Administrative Court or the Federal Supreme Court.[^26]
+<sup>2</sup> Applications for exceptional authorisation by the Federal Council may also be submitted within 30 days of the entry into effect of a judgment of the Federal Administrative Court or the Federal Supreme Court.[^30]
 
 <sup>3</sup> The authorisation is of limited duration and may be subject to conditions and obligations.
 
@@ -338,9 +341,9 @@ If a concentration that should have been notified has been implemented without d
 
 ###### Art. 36 Exceptional authorisation procedure
 
-<sup>1</sup> If the Competition Commission has prohibited a concentration, the undertakings concerned may, within 30 days, submit to the EAER an application for exceptional authorisation by the Federal Council for compelling public interest reasons. If such an application is submitted, the period in which an appeal may be filed with the Federal Administrative Court begins to run only after the parties have been notified of the Federal Council's decision.[^27]
+<sup>1</sup> If the Competition Commission has prohibited a concentration, the undertakings concerned may, within 30 days, submit to the EAER an application for exceptional authorisation by the Federal Council for compelling public interest reasons. If such an application is submitted, the period in which an appeal may be filed with the Federal Administrative Court begins to run only after the parties have been notified of the Federal Council's decision.[^31]
 
-<sup>2</sup> Applications for exceptional authorisation by the Federal Council may also be submitted within 30 days of the entry into effect of a judgment of the Federal Administrative Court or the Federal Supreme Court.[^28]
+<sup>2</sup> Applications for exceptional authorisation by the Federal Council may also be submitted within 30 days of the entry into effect of a judgment of the Federal Administrative Court or the Federal Supreme Court.[^32]
 
 <sup>3</sup> If possible, the Federal Council takes its decision within four months of receipt of the application.
 
@@ -376,29 +379,29 @@ The Competition Commission may revoke an authorisation or decide to investigate 
 
 ###### Art. 39 Principle
 
-The Administrative Procedure Act of 20 December 1968[^29] applies to all procedures under this Act unless this Act stipulates otherwise.
+The Administrative Procedure Act of 20 December 1968[^33] applies to all procedures under this Act unless this Act stipulates otherwise.
 
 ###### Art. 40 Duty to provide information
 
-Parties to agreements, undertakings with market power, undertakings concerned in concentrations and affected third parties shall provide the competition authorities with all the information required for their investigations and produce the necessary documents. The right to refuse to provide information is governed by Articles 16 and 17of the Administrative Procedure Act of 20 December 1968[^30].[^31]
+Parties to agreements, undertakings with market power, undertakings concerned in concentrations and affected third parties shall provide the competition authorities with all the information required for their investigations and produce the necessary documents. The right to refuse to provide information is governed by Articles 16 and 17of the Administrative Procedure Act of 20 December 1968[^34].[^35]
 
 ###### Art. 41 Administrative assistance
 
 Federal and cantonal government offices are required to co-operate with the competition authorities in their enquiries and to make any necessary documents available to them.
 
-###### Art. 42[^32] Investigative measures
+###### Art. 42[^36] Investigative measures
 
-<sup>1</sup> The competition authorities may hear third parties as witnesses and require the parties to an investigation to give evidence. Article 64 of the Federal Act of 4 December 1947[^33] on Federal Civil Procedure applies by analogy.
+<sup>1</sup> The competition authorities may hear third parties as witnesses and require the parties to an investigation to give evidence. Article 64 of the Federal Act of 4 December 1947[^37] on Federal Civil Procedure applies by analogy.
 
-<sup>2</sup> The competition authorities may order searches and seize any evidence. Articles 45–50 of the Federal Act of 22 March 1974[^34] on Administrative Criminal Law apply by analogy to these coercive measures. Searches and seizures are ordered by a member of the presiding body in response to a motion from the Secretariat.
+<sup>2</sup> The competition authorities may order searches and seize any evidence. Articles 45–50 of the Federal Act of 22 March 1974[^38] on Administrative Criminal Law apply by analogy to these coercive measures. Searches and seizures are ordered by a member of the presiding body in response to a motion from the Secretariat.
 
-###### Art. 42a[^35] Investigations in proceedings under the Swiss/EC Air Transport Agreement
+###### Art. 42a[^39] Investigations in proceedings under the Swiss/EC Air Transport Agreement
 
-<sup>1</sup> The Competition Commission is the Swiss authority responsible for co-operation with the institutions of the European Community under Article 11 of the Agreement between the European Community and the Swiss Confederation of 21 June 1999[^36] on Air Transport.
+<sup>1</sup> The Competition Commission is the Swiss authority responsible for co-operation with the institutions of the European Community under Article 11 of the Agreement between the European Community and the Swiss Confederation of 21 June 1999[^40] on Air Transport.
 
 <sup>2</sup> If an undertaking opposes a review in proceedings under Article 11 of the Agreement, investigative measures pursuant to Article 42 may be undertaken at the request of the European Commission. Article 44 applies.
 
-###### Art. 42b[^37] Disclosure of data to foreign competition authorities
+###### Art. 42b[^41] Disclosure of data to foreign competition authorities
 
 <sup>1</sup> Data may only be disclosed to a foreign competition authority based on an act, an international agreement or with the consent of the undertaking concerned.
 
@@ -408,7 +411,7 @@ Without the consent of the undertaking concerned, the competition authorities ma
 
 - a. the behaviour under investigation in the recipient state is also unlawful under Swiss law;
 - b. both competition authorities are investigating the same or related behaviour or transactions;
-- c. foreign competition authority uses the data only for the purpose of applying provisions of competition law or as evidence in relation to the subject matter of the investigation for which the competition authority requested the information;
+- c. foreign competition authority uses the data only for the purpose of applyingprovisions of competition law or as evidence in relation to the subject matter of the investigation for which the competition authority requested the information;
 - d. the data is not used in criminal or civil proceedings;
 - e. the foreign procedural law safeguards party rights and official secrecy; and
 - f. the confidential data is not disclosed to the foreign competition authority in the context of an amicable settlement (Art. 29) or when assisting in the discovery and elimination of the restraint of competition (Art. 49*a* para. 2).
@@ -425,13 +428,13 @@ The following may come forward in order to take part in an investigation concern
 - b. professional or trade associations whose bylaws authorise them to safeguard their members' economic interests, provided members of the association or of one of its sections may also take part in the investigation;
 - c. organisations of national or regional importance whose work is dedicated to consumer protection under the terms of their bylaws.
 
-<sup>2</sup> The Secretariat may require in a procedure that groups of more than five participants who have identical interests appoint a common representative if otherwise the investigation would be unduly complicated. It may in any event limit participation to a hearing only; the rights of parties under the Administrative Procedure Act of 20 December 1968[^38] are reserved.
+<sup>2</sup> The Secretariat may require in a procedure that groups of more than five participants who have identical interests appoint a common representative if otherwise the investigation would be unduly complicated. It may in any event limit participation to a hearing only; the rights of parties under the Administrative Procedure Act of 20 December 1968[^42] are reserved.
 
 <sup>3</sup> Paragraphs 1 and 2 above apply by analogy to the procedure for granting an exceptional authorisation for an unlawful restraint of competition by the Federal Council (Art. 8).
 
 <sup>4</sup> In proceedings for the review of concentrations of undertakings, only the undertakings concerned have the rights of parties.
 
-###### Art. 44[^39]
+###### Art. 44[^43]
 
 ## Section 5 Other Duties and Powers of the Competition Authorities
 
@@ -451,7 +454,7 @@ The following may come forward in order to take part in an investigation concern
 
 <sup>1</sup> The Competition Commission shall provide other authorities with expert reports on competition law issues of general importance. It may instruct the Secretariat to carry out this task in less important matters.
 
-<sup>2</sup> …[^40]
+<sup>2</sup> …[^44]
 
 ###### Art. 48 Publication of decisions and judgments
 
@@ -465,11 +468,11 @@ The following may come forward in order to take part in an investigation concern
 
 <sup>2</sup> The Competition Commission shall submit an annual report to the Federal Council.
 
-## Section 6 Administrative Sanctions[^41]
+## Section 6 Administrative Sanctions[^45]
 
-###### Art. 49a[^42] Sanction for unlawful restraints of competition
+###### Art. 49a[^46] Sanction for unlawful restraints of competition
 
-<sup>1</sup> Any undertaking that participates in an unlawful agreement pursuant to Article 5 paragraphs 3 and 4 or that behaves unlawfully pursuant to Article 7 shall be charged up to 10 per cent of the turnover that it achieved in Switzerland in the preceding three financial years. Article 9 paragraph 3 applies by analogy. The amount is dependent on the duration and severity of the unlawful behaviour. Due account shall be taken of the likely profit that resulted from the unlawful behaviour.
+<sup>1</sup> Any undertaking that participates in an unlawful agreement pursuant to Article 5 paragraphs 3 and 4 or that is dominant and behaves unlawfully pursuant to Article 7 shall be charged up to 10 per cent of the turnover that it achieved in Switzerland in the preceding three financial years.[^47] Article 9 paragraph 3 applies by analogy. The amount is dependent on the duration and severity of the unlawful behaviour. Due account shall be taken of the likely profit that resulted from the unlawful behaviour.
 
 <sup>2</sup> If the undertaking assists in the discovery and elimination of the restraint of competition, a charge may be waived in whole or in part.
 
@@ -481,7 +484,7 @@ The charge is waived if:
 - b. the restraint of competition has not been exercised for more than five years by the time an investigation is opened;
 - c. the Federal Council has authorised a restraint of competition under Article 8.
 
-###### Art. 50[^43] Breaches of amicable settlements and administrative decisions
+###### Art. 50[^48] Breaches of amicable settlements and administrative decisions
 
 Any undertaking that to its advantage breaches an amicable settlement, a final and non-appealable ruling of the competition authorities, or a decision of an appellate body shall be charged up to 10 per cent of the turnover it achieved in Switzerland in the preceding three financial years. Article 9 paragraph 3 applies by analogy. In assessing the amount, due account shall be taken of the likely profit that resulted from the unlawful behaviour.
 
@@ -495,13 +498,13 @@ Any undertaking that to its advantage breaches an amicable settlement, a final a
 
 Any undertaking that does not, or does not fully fulfil its obligation to provide information or produce documents shall be charged up to 100 000 Swiss francs.
 
-###### Art. 53 Procedure[^44]
+###### Art. 53 Procedure[^49]
 
 <sup>1</sup> Breaches are investigated by the Secretariat in consultation with a member of the presiding body. They are judged by the Competition Commission.
 
-<sup>2</sup> ...[^45]
+<sup>2</sup> ...[^50]
 
-## Section 7[^46] Fees
+## Section 7[^51] Fees
 
 ###### Art. 53a
 
@@ -535,7 +538,7 @@ Any person who wilfully does not, or does not fully comply with a ruling of the 
 
 ###### Art. 57 Procedure and legal remedies
 
-<sup>1</sup> The prosecution and adjudication of criminal offences is governed by the Federal Act of 22 March 1974[^47] on Administrative Criminal Law.
+<sup>1</sup> The prosecution and adjudication of criminal offences is governed by the Federal Act of 22 March 1974[^52] on Administrative Criminal Law.
 
 <sup>2</sup> The prosecuting authority is the Secretariat in consultation with a member of the presiding body. The decision-making authority is the Competition Commission.
 
@@ -553,7 +556,7 @@ Any person who wilfully does not, or does not fully comply with a ruling of the 
 
 <sup>2</sup> If an amicable settlement cannot be reached in time and one party to the agreement threatens to take protective measures against Switzerland, the EAER may in consultation with the Federal Department of Foreign Affairs determine the measures necessary to eliminate the restraint of competition in a ruling.
 
-# Chapter 6a[^48] Evaluation
+# Chapter 6a[^53] Evaluation
 
 ###### Art. 59a
 
@@ -569,7 +572,7 @@ The Federal Council issues the implementing provisions.
 
 ###### Art. 61 Repeal of current legislation
 
-The Cartel Act of 20 December 1985[^49] is repealed.
+The Cartel Act of 20 December 1985[^54] is repealed.
 
 ###### Art. 62 Transitional provisions
 
@@ -577,7 +580,7 @@ The Cartel Act of 20 December 1985[^49] is repealed.
 
 <sup>2</sup> New procedures before the Competition Commission relating to agreements affecting competition may at the earliest be started six months after the commencement of this Act, unless the potential addressees of a ruling have asked for an investigation to be conducted sooner. Preliminary investigations may be conducted at any time.
 
-<sup>3</sup> Final and non-appealable rulings and recommendations accepted in accordance with the Cartel Act of 20 December 1985[^50], including matters relating to sanctions, shall continue to be governed by the previous law.
+<sup>3</sup> Final and non-appealable rulings and recommendations accepted in accordance with the Cartel Act of 20 December 1985[^55], including matters relating to sanctions, shall continue to be governed by the previous law.
 
 ###### Art. 63 Referendum and commencement
 
@@ -585,17 +588,17 @@ The Cartel Act of 20 December 1985[^49] is repealed.
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-# Final provision to the amendment of 20 June 2003[^51]
+# Final provision to the amendment of 20 June 2003[^56]
 
 If an existing restraint of competition is reported or terminated within one year of Article 49*a* coming into force, any charge in accordance with that provision shall be waived.
 
-Commencement date:<br>Articles 18–25 on 1 February 1996[^52]<br>all other provisions on 1 July 1996[^53]
+Commencement date:<br>Articles 18–25 on 1 February 1996[^57]<br>all other provisions on 1 July 1996[^58]
 
 Annex
 
 # Amendment of Federal Acts
 
-...[^54]
+....[^59]
 
 [^1]: This provision corresponds to Art. 31bis of the Federal Constitution of 29 May 1874 [BS 1 3].
 [^2]: This provision corresponds to Art. 64 of the Federal Constitution of 29 May 1874 [BS 1 3].
@@ -606,48 +609,53 @@ Annex
 [^7]: Sentence inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
 [^8]: SR 942.20
 [^9]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^10]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^10]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 576; BBl 2019 4877).
 [^11]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^12]: Repealed by No I of the FA of 20 June 2003, with effect from 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^13]: SR 952.0
-[^14]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^15]: SR 952.0
-[^16]: Amended by Annex No 8 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBL 2006 2829).
-[^17]: SR 220
-[^18]: Repealed by Annex 1 No II 16 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^19]: Repealed by Annex 1 No II 16 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^20]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^21]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^22]: Term in accordance with No I 6 of the O of 15 June 2012 (Reorganisation of the Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been made throughout the text.
-[^23]: SR 172.021
+[^12]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^13]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 576; BBl 2019 4877).
+[^14]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 576; BBl 2019 4877).
+[^15]: Inserted by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 576; BBl 2019 4877).
+[^16]: Repealed by No I of the FA of 20 June 2003, with effect from 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^17]: SR 952.0
+[^18]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^19]: SR 952.0
+[^20]: Amended by Annex No 8 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207; BBL 2006 2829).
+[^21]: SR 220
+[^22]: Repealed by Annex 1 No II 16 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^23]: Repealed by Annex 1 No II 16 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^24]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^25]: Sentence amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
-[^26]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
-[^27]: Sentence amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
-[^28]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
-[^29]: SR 172.021
-[^30]: SR 172.021
-[^31]: Second sentence amended by No I 3 of the FA of 28 Sept. 2012 on the Amendment of Procedural Provisions on Lawyers' Professional Secrecy, in force since 1 May 2013 (AS 2013 847; BBl 2011 8181).
-[^32]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^33]: SR 273
-[^34]: SR 313.0
-[^35]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^36]: SR 0.748.127.192.68
-[^37]: Inserted by the Annex to the FD of 20 June 2014 on the Approval of the Agreement between Switzerland and the EU concerning Cooperation on the Application and Implementation of their Competition Laws, in force since 1 Dec. 2014 (AS 2014 3711; BBl 2013 3959).
-[^38]: SR 172.021
-[^39]: Repealed by Annex No 27 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^40]: Repealed by No I of the FA of 20 June 2003, with effect from 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^41]: Originally before Art. 50.
-[^42]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). See also the Final Provisions at the end of this Act.
-[^43]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^44]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^45]: Repealed by Annex No 27 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^46]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^47]: SR 313.0
-[^48]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^49]: [AS 1986 874, 1992 288 Annex No 12]
-[^50]: [AS 1986 874, 1992 288 Annex No 12]
-[^51]: AS 2004 1385; BBl 2002 2022 5506
-[^52]: FCD of 24 Jan. 1996.
-[^53]: O of 17 June 1996 (AS 1996 1805).
-[^54]: The amendments may be consulted under AS 1996 546.
+[^25]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^26]: Term in accordance with No I 6 of the O of 15 June 2012 (Reorganisation of the Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been made throughout the text.
+[^27]: SR 172.021
+[^28]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^29]: Sentence amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
+[^30]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
+[^31]: Sentence amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
+[^32]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBL 2001 4202).
+[^33]: SR 172.021
+[^34]: SR 172.021
+[^35]: Second sentence amended by No I 3 of the FA of 28 Sept. 2012 on the Amendment of Procedural Provisions on Lawyers' Professional Secrecy, in force since 1 May 2013 (AS 2013 847; BBl 2011 8181).
+[^36]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^37]: SR 273
+[^38]: SR 313.0
+[^39]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^40]: SR 0.748.127.192.68
+[^41]: Inserted by the Annex to the FD of 20 June 2014 on the Approval of the Agreement between Switzerland and the EU concerning Cooperation on the Application and Implementation of their Competition Laws, in force since 1 Dec. 2014 (AS 2014 3711; BBl 2013 3959).
+[^42]: SR 172.021
+[^43]: Repealed by Annex No 27 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^44]: Repealed by No I of the FA of 20 June 2003, with effect from 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^45]: Originally before Art. 50.
+[^46]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). See also the Final Provisions at the end of this Act.
+[^47]: Amended by No I of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 576; BBl 2019 4877).
+[^48]: Amended by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^49]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^50]: Repealed by Annex No 27 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^51]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^52]: SR 313.0
+[^53]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
+[^54]: [AS 1986 874, 1992 288 Annex No 12]
+[^55]: [AS 1986 874, 1992 288 Annex No 12]
+[^56]: AS 2004 1385; BBl 2002 2022 5506
+[^57]: FCD of 24 Jan. 1996.
+[^58]: O of 17 June 1996 (AS 1996 1805).
+[^59]: The amendments may be consulted under AS 1996 546.
