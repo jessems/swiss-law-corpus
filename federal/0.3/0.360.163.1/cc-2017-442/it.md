@@ -4,8 +4,8 @@ sr: "0.360.163.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/442"
 title: "Accordo del 4 giugno 2012 tra la Confederazione Svizzera, la Repubblica d'Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera in materia di polizia"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20170701/it/xml/fedlex-data-admin-ch-eli-cc-2017-442-20170701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-442-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,15 @@ format: "akn"
 
 RU **2017** 3753; FF **2013** 663
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra la Confederazione Svizzera, la Repubblica d’Austria<br>e il Principato del Liechtenstein <br>sulla cooperazione transfrontaliera in materia di polizia
 
-Concluso il 4 giugno 2012
-
-Approvato dall’Assemblea federale il 21 marzo 2014[^2]
-
-Strumento di ratifica depositato dalla Svizzera il 9 settembre 2014
+Concluso il 4 giugno 2012<br>Approvato dall’Assemblea federale il 21 marzo 2014[^1]<br>Strumento di ratifica depositato dalla Svizzera il 9 settembre 2014
 
 Entrato in vigore il 1° luglio 2017
 
-(Stato 1° luglio 2017)
+(Stato 1° gennaio 2022)
 
 La Confederazione Svizzera,<br>la Repubblica d’Austria<br>e<br>il Principato del Liechtenstein,
 
@@ -35,7 +31,7 @@ animati dalla volontà di cooperare per salvaguardare gli interessi comuni in ma
 
 nell’intento di fornire, mediante la cooperazione, un contributo efficace alla prevenzione e alla lotta alla criminalità, segnatamente la criminalità organizzata, il traffico di stupefacenti, la tratta di esseri umani, la corruzione e il terrorismo,
 
-per sviluppare l’Accordo del 27 aprile 1999[^3] tra la Confederazione Svizzera, la Repubblica d’Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana,
+per sviluppare l’Accordo del 27 aprile 1999[^2] tra la Confederazione Svizzera, la Repubblica d’Austria e il Principato del Liechtenstein sulla cooperazione transfrontaliera delle autorità preposte alla sicurezza e alla dogana,
 
 vista la partecipazione della Confederazione Svizzera e del Principato del Liechtenstein alla cooperazione in materia di polizia e giudiziaria dell’Unione europea, segnatamente nel quadro della loro associazione a Schengen,
 
@@ -43,7 +39,7 @@ per sviluppare ulteriormente la loro intensa cooperazione e fornire un contribut
 
 nell’intento di consolidare le loro relazioni nell’ambito dell’assistenza amministrativa di polizia,
 
-nel rispetto dei diritti fondamentali che risultano dalla Convenzione del 4 novembre 1950[^4] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali e dalla Convenzione del 28 gennaio 1981[^5] per la protezione delle persone in relazione all’elaborazione automatica dei dati a carattere personale, in relazione al pertinente protocollo aggiuntivo dell’8 novembre 2001[^6] e nel rispetto della raccomandazione R (87) 15 del 17 settembre 1987[^7] del Comitato dei Ministri del Consiglio d’Europa tesa a regolamentare l’utilizzo dei dati a carattere personale nel settore della polizia, nonché delle tradizioni costituzionali comuni agli Stati contraenti, in particolare nella consapevolezza che il rafforzamento della cooperazione di polizia implica la garanzia di un adeguato livello di protezione dei dati da parte dello Stato destinatario,
+nel rispetto dei diritti fondamentali che risultano dalla Convenzione del 4 novembre 1950[^3] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali e dalla Convenzione del 28 gennaio 1981[^4] per la protezione delle persone in relazione all’elaborazione automatica dei dati a carattere personale, in relazione al pertinente protocollo aggiuntivo dell’8 novembre 2001[^5] e nel rispetto della raccomandazione R (87) 15 del 17 settembre 1987[^6] del Comitato dei Ministri del Consiglio d’Europa tesa a regolamentare l’utilizzo dei dati a carattere personale nel settore della polizia, nonché delle tradizioni costituzionali comuni agli Stati contraenti, in particolare nella consapevolezza che il rafforzamento della cooperazione di polizia implica la garanzia di un adeguato livello di protezione dei dati da parte dello Stato destinatario,
 
 hanno convenuto quanto segue:
 
@@ -61,7 +57,7 @@ Salvo disposizioni contrarie del presente Accordo, la cooperazione avviene nel q
 
 <sup>1</sup> Il presente Accordo non pregiudica gli obblighi internazionali degli Stati contraenti, in particolare le disposizioni dell’acquis di Schengen e Dublino e i relativi sviluppi, purché questi ultimi siano applicabili per gli Stati contraenti, e neppure alle norme dell’Organizzazione internazionale di polizia criminale.
 
-<sup>2</sup> Il presente Accordo non pregiudica le disposizioni in materia di assistenza amministrativa e giudiziaria oppure adottate nel quadro di altri accordi bilaterali o multilaterali conclusi tra gli Stati contraenti, segnatamente l’Accordo tra la Confederazione Svizzera e la Comunità europea del 9 giugno 1997[^8] relativo all’assistenza amministrativa reciproca in materia doganale, l’Accordo del 26 ottobre 2004[^9] di cooperazione fra la Confederazione Svizzera, da un lato, e la Comunità europea e i suoi Stati membri dall’altro, per lottare contro la frode e ogni altra attività illecita che leda i loro interessi finanziari, nonché il Trattato di unione doganale conchiuso il 29 marzo 1923[^10] tra la Confederazione Svizzera e il Principato del Liechtenstein.
+<sup>2</sup> Il presente Accordo non pregiudica le disposizioni in materia di assistenza amministrativa e giudiziaria oppure adottate nel quadro di altri accordi bilaterali o multilaterali conclusi tra gli Stati contraenti, segnatamente l’Accordo tra la Confederazione Svizzera e la Comunità europea del 9 giugno 1997[^7] relativo all’assistenza amministrativa reciproca in materia doganale, l’Accordo del 26 ottobre 2004[^8] di cooperazione fra la Confederazione Svizzera, da un lato, e la Comunità europea e i suoi Stati membri dall’altro, per lottare contro la frode e ogni altra attività illecita che leda i loro interessi finanziari, nonché il Trattato di unione doganale conchiuso il 29 marzo 1923[^9] tra la Confederazione Svizzera e il Principato del Liechtenstein.
 
 ###### Art. 4 Autorità e zone di frontiera
 
@@ -73,7 +69,7 @@ per la Repubblica d’Austria:
 
 per la Confederazione Svizzera:
 
-- – l’Ufficio federale di polizia, l’Amministrazione federale delle dogane, incluso il Corpo delle guardie di confine, le autorità cantonali di polizia, le autorità di polizia degli stranieri nonché l’Ufficio federale della migrazione, conformemente alla ripartizione nazionale delle competenze (di seguito «le autorità preposte alla sicurezza»);
+- – l’Ufficio federale di polizia, l’Amministrazione federale delle dogane[^10], incluso il Corpo delle guardie di confine, le autorità cantonali di polizia, le autorità di polizia degli stranieri nonché l’Ufficio federale della migrazione, conformemente alla ripartizione nazionale delle competenze (di seguito «le autorità preposte alla sicurezza»);
 
 per il Principato del Liechtenstein:
 
@@ -849,16 +845,16 @@ Quali autorità competenti ai sensi dell’articolo 22 capoverso 3 dell’Accord
 
 Quali autorità competenti per l’attuazione del capitolo VI ai sensi dell’articolo 46 dell’Accordo sono designate le autorità amministrative distrettuali (amministrazioni distrettuali e magistrati) e le Direzioni della polizia nazionale.
 
-[^1]: Dal testo originale tedesco.
-[^2]: Art. 1 DF del 21 mar. 2014 (RU 2014 2297).
-[^3]: [RU 2002 2730]
-[^4]: RS 0.101
-[^5]: RS 0.235.1
-[^6]: RS 0.235.11
-[^7]: La raccomandazione può essere consultata sul sito del Consiglio d’Europa all’indirizzo: www.coe.int > Organizzazione > Comitato dei Ministri > Textes adoptés > Toutes les recommandations (in francese o inglese).
-[^8]: RS 0.632.401.02
-[^9]: RS 0.351.926.81
-[^10]: RS 0.631.112.514
+[^1]: RU 2014 2297
+[^2]: [RU 2002 2730]
+[^3]: RS 0.101
+[^4]: RS 0.235.1
+[^5]: RS 0.235.11
+[^6]: La raccomandazione può essere consultata sul sito del Consiglio d’Europa all’indirizzo: www.coe.int > Organizzazione > Comitato dei Ministri > Textes adoptés > Toutes les recommandations (in francese o inglese).
+[^7]: RS 0.632.401.02
+[^8]: RS 0.351.926.81
+[^9]: RS 0.631.112.514
+[^10]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
 [^11]: RS 741.01
 [^12]: [RU 2002 2730]
 [^13]: RS 0.120
