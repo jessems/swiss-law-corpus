@@ -4,8 +4,8 @@ sr: "0.641.751.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/83"
 title: "Vereinbarung vom 29. Januar 2010 zum Vertrag zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die Umweltabgaben im Fürstentum Liechtenstein (mit Anlagen)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2010-83-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-83-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Provisorisch angewendet ab 1. Februar 2010
 
 In Kraft getreten am 14. April 2011[^1]
 
-(Stand am 1. Januar 2020)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein,
 
@@ -71,35 +71,35 @@ Die liechtensteinischen Behörden werden für ihren Aufwand beim Vollzug der Ges
 
 2) Jeder der beiden Vertragsstaaten erhält aus dem Pool jährlich den Anteil am Nettoertrag aus den Umweltlenkungsabgaben, der dem Verhältnis der Einwohnerzahl des jeweiligen Staates zur Gesamtzahl der Einwohner beider Staaten nach der jeweils letzten Volkszählung entspricht.
 
-3) Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der Vollzugskosten der Eidgenössischen Zollverwaltung und der anderen Vollzugsbehörden.
+3) Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der Vollzugskosten der Eidgenössischen Zollverwaltung[^8] und der anderen Vollzugsbehörden.
 
-# Kapitel III: Besondere Bestimmungen zu den Abgaben zur Reduktion der <br>CO<sub>2</sub>-Emissionen[^8]
+# Kapitel III: Besondere Bestimmungen zu den Abgaben zur Reduktion der <br>CO<sub>2</sub>-Emissionen[^9]
 
-###### Art. 5a[^9] Verteilung der Erträge aus der Sanktion zur Verminderung der <br>CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern[^10]
+###### Art. 5a[^10] Verteilung der Erträge aus der Sanktion zur Verminderung der <br>CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern[^11]
 
-1) Die in den Hoheitsgebieten der beiden Vertragsstaaten anfallenden Erträge aus der Sanktion zur Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern werden einem von der Schweizerischen Eidgenossenschaft zu errichtenden Pool zugeführt.[^11]
+1) Die in den Hoheitsgebieten der beiden Vertragsstaaten anfallenden Erträge aus der Sanktion zur Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern werden einem von der Schweizerischen Eidgenossenschaft zu errichtenden Pool zugeführt.[^12]
 
 2) Liechtenstein erhält aus dem Pool jährlich den Anteil, der sich aus der Berechnungsformel nach Anlage IV zu dieser Vereinbarung ergibt. Allfällig nötige Korrekturen aufgrund der erst nach Buchungsschluss des Erhebungsjahres vorliegenden Schlussabrechnungen werden mit dem Anteil des Folgejahres verrechnet.
 
-###### Art. 5b[^12] Geltungsbereich der Bestimmungen zur Verminderung der <br>CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern
+###### Art. 5b[^13] Geltungsbereich der Bestimmungen zur Verminderung der <br>CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern
 
 Bei der Anwendung der schweizerischen Bestimmungen zur Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern gilt der Import nach Liechtenstein als Import in die Schweiz und das Inverkehrsetzen in Liechtenstein als Inverkehrsetzen in der Schweiz.
 
 ###### Art. 6 Verteilung der Erträge aus der CO<sub>2</sub>-Abgabe
 
-1) Die in den Hoheitsgebieten der beiden Vertragsstaaten und an der Zollgrenze eingenommenen Erträge aus der CO<sub>2</sub>-Abgabe werden einem von der Schweizerischen Eidgenossenschaft zu errichtenden Pool zugeführt.[^13]
+1) Die in den Hoheitsgebieten der beiden Vertragsstaaten und an der Zollgrenze eingenommenen Erträge aus der CO<sub>2</sub>-Abgabe werden einem von der Schweizerischen Eidgenossenschaft zu errichtenden Pool zugeführt.[^14]
 
-2) Liechtenstein erhält aus dem Pool jährlich den Anteil, der sich aus der Berechnungsformel nach Anlage III zu dieser Vereinbarung ergibt. Allfällig nötige Korrekturen aufgrund der erst nach Buchungsschluss des Erhebungsjahres vorliegenden Schlussabrechnungen werden mit dem Anteil des Folgejahres verrechnet.[^14]
+2) Liechtenstein erhält aus dem Pool jährlich den Anteil, der sich aus der Berechnungsformel nach Anlage III zu dieser Vereinbarung ergibt. Allfällig nötige Korrekturen aufgrund der erst nach Buchungsschluss des Erhebungsjahres vorliegenden Schlussabrechnungen werden mit dem Anteil des Folgejahres verrechnet.[^15]
 
 3) Die Rückverteilung der CO<sub>2</sub>-Abgabe an Unternehmen in Liechtenstein richtet sich nach den Grundsätzen, die in der Schweiz angewendet werden.
 
-###### Art. 7[^15] Ausgleichsübertragung staatlicher Emissionsrechte<br>in der Periode 2008–2012
+###### Art. 7[^16] Ausgleichsübertragung staatlicher Emissionsrechte<br>in der Periode 2008–2012
 
 1) Liechtensteinische Unternehmen, die in der Periode 2008–2012 von der CO<sub>2</sub>-Abgabe befreit sind, erhalten schweizerische Emissionsrechte von den zuständigen schweizerischen Bundesbehörden zugeteilt. Die entsprechenden Bedingungen und Gebühren richten sich nach der massgeblichen schweizerischen Bundesgesetzgebung.
 
 2) Die zuständigen schweizerischen Bundesbehörden protokollieren sämtliche Vorgänge in Bezug auf die Zuteilung von schweizerischen Emissionsrechten an liechtensteinische Unternehmen sowie in Bezug auf die Rückgabe der Emissionsrechte und der ausländischen Zertifikate an die Bundesbehörden. Zwischen den zuständigen liechtensteinischen und schweizerischen Behörden erfolgt eine Ausgleichsübertragung staatlicher Emissionsrechte (Assigned Amount Units [AAU]), wenn sich nach Ablauf der Periode 2008–2012 herausstellt, dass sich die gesamten in dieser Periode verursachten Emissionen der von der CO<sub>2</sub>-Abgabe befreiten liechtensteinischen Unternehmen von den durch die Schweiz gesamthaft zugeteilten Emissionsrechten an diese Unternehmen unterscheiden.
 
-###### Art. 7a[^16] Emissionsminderungszertifikate und Sanktionszahlungen <br>in der Periode 2013–2020
+###### Art. 7a[^17] Emissionsminderungszertifikate und Sanktionszahlungen <br>in der Periode 2013–2020
 
 1) In Fällen, in denen die Abgabe von Emissionsminderungszertifikaten zur teilweisen Erfüllung der gegenüber den zuständigen schweizerischen Bundesbehörden eingegangenen Verpflichtung zur Verminderung der Treibhausgasemissionen oder zur Abgeltung einer Sanktion im Falle des Nichteinhaltens einer solchen Verpflichtung vorgesehen ist, geben liechtensteinische Unternehmen die erforderliche Anzahl von Emissionsminderungszertifikaten an die zuständigen schweizerischen Bundesbehörden ab.
 
@@ -111,19 +111,19 @@ Bei der Anwendung der schweizerischen Bestimmungen zur Verminderung der CO<sub>2
 
 5) Nach Ablauf der Periode 2013–2020 überweisen die zuständigen schweizerischen Bundesbehörden allfällige Sanktionen, die von liechtensteinischen Unternehmen im Bereich der CO<sub>2</sub>-Abgabe geleistet wurden, an die zuständigen liechtensteinischen Behörden.
 
-###### Art. 7b[^17] Bestätigungen für Emissionsverminderungen in Liechtenstein<br>in der Periode 2013–2020
+###### Art. 7b[^18] Bestätigungen für Emissionsverminderungen in Liechtenstein<br>in der Periode 2013–2020
 
 Liechtensteinische Unternehmen, die in der Periode 2013–2020 eine Verpflichtung zur Verminderung von Treibhausgasemissionen eingegangen sind, können analog zum entsprechenden Verfahren für Unternehmen in der Schweiz Bestätigungen für zusätzliche Emissionsverminderungen in Liechtenstein bei den zuständigen schweizerischen Bundesbehörden beantragen.
 
-###### Art. 7c[^18] Bestätigungen für Emissionsverminderungen in Liechtenstein für Projekte und Programme
+###### Art. 7c[^19] Bestätigungen für Emissionsverminderungen in Liechtenstein für Projekte und Programme
 
 Liechtensteinische Unternehmen, die eine Verpflichtung zur Verminderung von Treibhausgasemissionen eingegangen sind, können analog zum entsprechenden Verfahren für Unternehmen in der Schweiz Bestätigungen für Projekte und Programme für zusätzliche Emissionsverminderungen in Liechtenstein bei den zuständigen schweizerischen Bundesbehörden beantragen.
 
-###### Art. 8[^19] Betreiber von Anlagen nach dem liechtensteinischen<br>Emissionshandelsgesetz
+###### Art. 8[^20] Betreiber von Anlagen nach dem liechtensteinischen<br>Emissionshandelsgesetz
 
-Liechtensteinische Unternehmen, deren Tätigkeiten in den Anwendungsbereich des liechtensteinischen Emissionshandelsgesetzes fallen, können sich gegenüber den zuständigen schweizerischen Bundesbehörden nicht zur Verminderung der Treibhausgasemissionen verpflichten. Sie erhalten gegen Nachweis und mit einer Bestätigung der zuständigen liechtensteinischen Behörde über die Genehmigungspflicht der Tätigkeiten nach dem Emissionshandelsgesetz die bereits entrichteten Abgaben von der Eidgenössischen Zollverwaltung zurückerstattet.
+Liechtensteinische Unternehmen, deren Tätigkeiten in den Anwendungsbereich des liechtensteinischen Emissionshandelsgesetzes fallen, können sich gegenüber den zuständigen schweizerischen Bundesbehörden nicht zur Verminderung der Treibhausgasemissionen verpflichten. Sie erhalten gegen Nachweis und mit einer Bestätigung der zuständigen liechtensteinischen Behörde über die Genehmigungspflicht der Tätigkeiten nach dem Emissionshandelsgesetz die bereits entrichteten Abgaben von der Eidgenössischen Zollverwaltung[^21] zurückerstattet.
 
-###### Art. 8a[^20] Pflicht zur Kompensation bei Treibstoffen
+###### Art. 8a[^22] Pflicht zur Kompensation bei Treibstoffen
 
 1) Liechtenstein gewährleistet gegenüber der Schweiz, Massnahmen zu ergreifen, die in ihrer Wirkung den Bestimmungen in der Schweiz zur Kompensation von Treibhausgasemissionen entsprechen, die bei der energetischen Nutzung fossiler Treibstoffe entstehen.
 
@@ -277,16 +277,18 @@ Kleinimporteure
 [^5]: Fassung gemäss Art. 1 der Vereinb. vom 27. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 4101).
 [^6]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
 [^7]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
-[^8]: Fassung gemäss Art. 1 der Vereinb. vom 27. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 4101).
-[^9]: Eingefügt durch Art. 1 der Vereinb. vom 27. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 4101).
-[^10]: Fassung gemäss Art. 1 der Vereinb. vom 27. Jan. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 489).
+[^8]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^9]: Fassung gemäss Art. 1 der Vereinb. vom 27. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 4101).
+[^10]: Eingefügt durch Art. 1 der Vereinb. vom 27. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 4101).
 [^11]: Fassung gemäss Art. 1 der Vereinb. vom 27. Jan. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 489).
-[^12]: Eingefügt durch Art. 1 der Vereinb. vom 27. Juni 2012 (AS 2012 4101). Fassung gemäss Art. 1 der Vereinb. vom 27. Jan. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 489).
-[^13]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
+[^12]: Fassung gemäss Art. 1 der Vereinb. vom 27. Jan. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 489).
+[^13]: Eingefügt durch Art. 1 der Vereinb. vom 27. Juni 2012 (AS 2012 4101). Fassung gemäss Art. 1 der Vereinb. vom 27. Jan. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 489).
 [^14]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
 [^15]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
-[^16]: Eingefügt durch Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
+[^16]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
 [^17]: Eingefügt durch Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
-[^18]: Eingefügt durch Art. 1 der Vereinb. vom 27. Jan. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 489).
-[^19]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
-[^20]: Eingefügt durch Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
+[^18]: Eingefügt durch Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
+[^19]: Eingefügt durch Art. 1 der Vereinb. vom 27. Jan. 2020, in Kraft seit 1. Jan. 2020 (AS 2020 489).
+[^20]: Fassung gemäss Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).
+[^21]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^22]: Eingefügt durch Art. 1 der Vereinb. vom 11. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 4031).

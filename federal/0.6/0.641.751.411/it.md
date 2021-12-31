@@ -4,8 +4,8 @@ sr: "0.641.751.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/83"
 title: "Accordo del 29 gennaio 2010 relativo al Trattato tra la Confederazione Svizzera e il Principato del Liechtenstein concernente le tasse ecologiche nel Principato del Liechtenstein (con all.)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2010-83-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-83-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Accordo<br>relativo al Trattato tra la Confederazione Svizzera <br>e il Principato del Liechtenstein concernente le tasse ecologiche nel Principato del Liechtenstein
 
-Concluso il 29 gennaio 2010
+Concluso il 29 gennaio 2010<br>Applicato a titolo provvisorio dal 1° febbraio 2010<br>In vigore dal 14 aprile 2011[^1]
 
-Applicato a titolo provvisorio dal 1° febbraio 2010
-
-In vigore dal 14 aprile 2011[^1]
-
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero<br>e<br>il Governo del Principato del Liechtenstein,
 
@@ -71,35 +67,35 @@ Le autorità del Liechtenstein sono indennizzate come i Cantoni svizzeri per gli
 
 2) Ciascuno Stato contraente riceve ogni anno dalla cassa comune la quota del provento netto delle tasse ecologiche di incentivazione che corrisponde al rapporto tra il suo numero di abitanti e il numero totale di abitanti dei due Stati secondo gli ultimi censimenti della popolazione.
 
-3) È considerato provento netto il provento da cui sono stati dedotti i rimborsi e i costi di esecuzione dell’Amministrazione delle dogane e delle altre autorità esecutive.
+3) È considerato provento netto il provento da cui sono stati dedotti i rimborsi e i costi di esecuzione dell’Amministrazione delle dogane[^8] e delle altre autorità esecutive.
 
-# Capitolo III: Disposizioni particolari relative alle tasse destinate a ridurre<br>le emissioni di CO<sub>2</sub>[^8]
+# Capitolo III: Disposizioni particolari relative alle tasse destinate a ridurre<br>le emissioni di CO<sub>2</sub>[^9]
 
-###### Art. 5a[^9] Ripartizione dei proventi della sanzione destinata a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri[^10]
+###### Art. 5a[^10] Ripartizione dei proventi della sanzione destinata a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri[^11]
 
-1) I proventi della sanzione destinata a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri incassata nei territori dei due Stati contraenti sono versati in una cassa comune da istituirsi presso la Confederazione Svizzera.[^11]
+1) I proventi della sanzione destinata a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri incassata nei territori dei due Stati contraenti sono versati in una cassa comune da istituirsi presso la Confederazione Svizzera.[^12]
 
 2) Il Liechtenstein riceve ogni anno dalla cassa comune la quota calcolata secondo la formula che figura nell’Allegato IV al presente Accordo. Eventuali differenze in base ai conteggi finali disponibili solo dopo la chiusura dei conti dell’anno di riscossione sono compensate con la quota dell’anno successivo.
 
-###### Art. 5b[^12] Campo d’applicazione delle disposizioni destinate a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri
+###### Art. 5b[^13] Campo d’applicazione delle disposizioni destinate a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri
 
 Ai fini dell’applicazione delle disposizioni svizzere destinate a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri, le importazioni in Liechtenstein sono equiparate alle importazioni in Svizzera e le immatricolazioni in Liechtenstein alle immatricolazioni in Svizzera.
 
 ###### Art. 6 Ripartizione dei proventi della tassa sul CO<sub>2</sub>
 
-1) I proventi della tassa sul CO<sub>2</sub> incassati nei territori dei due Stati contraenti e alla frontiera doganale sono versati in una cassa comune istituita dalla Confederazione svizzera.[^13]
+1) I proventi della tassa sul CO<sub>2</sub> incassati nei territori dei due Stati contraenti e alla frontiera doganale sono versati in una cassa comune istituita dalla Confederazione svizzera.[^14]
 
-2) Il Liechtenstein riceve ogni anno dalla cassa comune la quota calcolata secondo la formula che figura nell’Allegato III al presente Accordo. Eventuali differenze in base ai conteggi finali disponibili solo dopo la chiusura dei conti relativi all’anno di riscossione sono compensate con la quota dell’anno successivo.[^14]
+2) Il Liechtenstein riceve ogni anno dalla cassa comune la quota calcolata secondo la formula che figura nell’Allegato III al presente Accordo. Eventuali differenze in base ai conteggi finali disponibili solo dopo la chiusura dei conti relativi all’anno di riscossione sono compensate con la quota dell’anno successivo.[^15]
 
 3) Per la ridistribuzione della tassa sul CO<sub>2</sub> alle imprese situate nel Liechtenstein valgono i principi applicati a tal fine in Svizzera.
 
-###### Art. 7[^15] Trasferimento a titolo compensativo di diritti statali di emissione<br>per il periodo 2008–2012
+###### Art. 7[^16] Trasferimento a titolo compensativo di diritti statali di emissione<br>per il periodo 2008–2012
 
 1) Le autorità federali svizzere competenti attribuiscono diritti di emissione svizzeri alle imprese del Liechtenstein esentate dalla tassa sul CO<sub>2</sub> nel periodo 2008–2012. I relativi emolumenti e condizioni sono retti dalla pertinente legislazione federale svizzera.
 
 2) Le autorità federali svizzere competenti registrano tutte le operazioni connesse con l’attribuzione di diritti di emissione svizzeri a imprese del Liechtenstein nonché la restituzione alle autorità federali dei diritti di emissione e dei certificati esteri. Tra le competenti autorità del Liechtenstein e le competenti autorità federali svizzere si procede ad un trasferimento a titolo compensativo dei diritti statali di emissione (Assigned Amount Units, AAU), qualora alla fine del periodo 2008–2012 risulti che le emissioni totali delle imprese del Liechtenstein esentate dalla tassa sul CO<sub>2</sub> per questo periodo differiscano dal totale dei diritti di emissione che la Svizzera ha attribuito loro.
 
-###### Art. 7a[^16] Certificati di riduzione delle emissioni e pagamento di sanzioni <br>nel periodo 2013–2020
+###### Art. 7a[^17] Certificati di riduzione delle emissioni e pagamento di sanzioni <br>nel periodo 2013–2020
 
 1) Nei casi in cui è prevista la consegna di certificati di riduzione delle emissioni per ottemperare parzialmente all’obbligo assunto nei confronti delle competenti autorità federali svizzere di riduzione delle emissioni di gas a effetto serra o per compensare una sanzione in caso di mancata osservanza di tale obbligo, le imprese del Liechtenstein consegnano alle competenti autorità svizzere il numero necessario di certificati di riduzione delle emissioni.
 
@@ -111,19 +107,19 @@ Ai fini dell’applicazione delle disposizioni svizzere destinate a ridurre le e
 
 5) Al temine del periodo 2013–2020 le competenti autorità federali svizzere trasferiscono alle competenti autorità del Liechtenstein eventuali sanzioni che sono state corrisposte da imprese del Liechtenstein nell’ambito della tassa sul CO<sub>2</sub>.
 
-###### Art. 7b[^17] Conferme di riduzione delle emissioni nel Liechtenstein<br>per il periodo 2013–2020
+###### Art. 7b[^18] Conferme di riduzione delle emissioni nel Liechtenstein<br>per il periodo 2013–2020
 
 Le imprese del Liechtenstein che si sono impegnate a ridurre le emissioni a effetto serra nel periodo 2013–2020 possono, analogamente alla corrispondente procedura per le imprese in Svizzera, richiedere alle competenti autorità federali svizzere conferme di ulteriori riduzioni delle emissioni.
 
-###### Art. 7c[^18] Conferme della riduzione delle emissioni nel Liechtenstein per progetti e programmi
+###### Art. 7c[^19] Conferme della riduzione delle emissioni nel Liechtenstein per progetti e programmi
 
 Le imprese del Liechtenstein che si sono impegnate a ridurre le emissioni di gas serra possono, analogamente alla corrispondente procedura per le imprese in Svizzera, richiedere alle competenti autorità federali svizzere conferme per progetti e programmi di ulteriori riduzioni delle emissioni nel Liechtenstein.
 
-###### Art. 8[^19] Esercenti di impianti secondo la legge del Liechtenstein sullo<br>scambio di quote di emissioni
+###### Art. 8[^20] Esercenti di impianti secondo la legge del Liechtenstein sullo<br>scambio di quote di emissioni
 
-Le imprese del Liechtenstein le cui attività rientrano nel campo d’applicazione della legge del Liechtenstein sullo scambio di quote di emissioni *(Emissionshandels**gesetz)* non possono assumere nei confronti delle competenti autorità federali svizzere impegni volti a limitare le loro emissioni di CO<sub>2</sub>. Se queste imprese forniscono le prove necessarie e presentano un attestato delle competenti autorità del Liechtenstein a conferma del fatto che le loro attività sono soggette all’obbligo di autorizzazione secondo la legge del Liechtenstein sullo scambio di quote di emissioni, l’Amministrazione federale delle dogane rimborsa loro le tasse che hanno già versato.
+Le imprese del Liechtenstein le cui attività rientrano nel campo d’applicazione della legge del Liechtenstein sullo scambio di quote di emissioni *(Emissionshandels**gesetz)* non possono assumere nei confronti delle competenti autorità federali svizzere impegni volti a limitare le loro emissioni di CO<sub>2</sub>. Se queste imprese forniscono le prove necessarie e presentano un attestato delle competenti autorità del Liechtenstein a conferma del fatto che le loro attività sono soggette all’obbligo di autorizzazione secondo la legge del Liechtenstein sullo scambio di quote di emissioni, l’Amministrazione federale delle dogane[^21] rimborsa loro le tasse che hanno già versato.
 
-###### Art. 8a[^20] Obbligo di compensazione per carburanti
+###### Art. 8a[^22] Obbligo di compensazione per carburanti
 
 1) Il Liechtenstein garantisce alla Svizzera l’adozione di misure i cui effetti corrispondano alle disposizioni in Svizzera per la compensazione di emissioni a effetto serra prodotte dall’utilizzazione a scopo energetico di carburanti fossili.
 
@@ -235,7 +231,7 @@ VK<sub>CH i</sub> è calcolata applicando la formula:
 
 L’Ufficio federale dell’ambiente (UFAM) e l’Amt für Umwelt (AU) si comunicano reciprocamente i valori concreti per ogni anno entro il 15 agosto dell’anno successivo.
 
-Allegato IV[^21]
+Allegato IV[^23]
 
 (Formula di calcolo concernente i proventi della sanzione destinata a ridurre le emissioni di CO<sub>2</sub> di automobili, autofurgoni e trattori a sella leggeri)
 
@@ -274,17 +270,19 @@ Piccoli importatori
 [^5]: Nuovo testo giusta l’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 4101).
 [^6]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
 [^7]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
-[^8]: Nuovo testo giusta l’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 4101).
-[^9]: Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 4101).
-[^10]: Nuovo testo giusta l’art. 1 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020 (RU 2020 489).
+[^8]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^9]: Nuovo testo giusta l’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 4101).
+[^10]: Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 4101).
 [^11]: Nuovo testo giusta l’art. 1 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020 (RU 2020 489).
-[^12]: Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012 (RU 2012 4101). Nuovo testo giusta l’art. 1 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020 (RU 2020 489).
-[^13]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
+[^12]: Nuovo testo giusta l’art. 1 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020 (RU 2020 489).
+[^13]: Introdotto dall’art. 1 dell’Acc. del 27 giu. 2012 (RU 2012 4101). Nuovo testo giusta l’art. 1 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020 (RU 2020 489).
 [^14]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
 [^15]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
-[^16]: Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
+[^16]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
 [^17]: Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
-[^18]: Introdotto dall’art. 1 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020 (RU 2020 489).
-[^19]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
-[^20]: Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
-[^21]: Introdotto dall’art. 2 dell’Acc. del 27 giu. 2012 (RU 2012 4101). Nuovo testo giusta l’art. 2 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020(RU 2020 489).
+[^18]: Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
+[^19]: Introdotto dall’art. 1 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020 (RU 2020 489).
+[^20]: Nuovo testo giusta l’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
+[^21]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^22]: Introdotto dall’art. 1 dell’Acc. dell’11 lug. 2013, in vigore dal 1° dic. 2013 (RU 2013 4031).
+[^23]: Introdotto dall’art. 2 dell’Acc. del 27 giu. 2012 (RU 2012 4101). Nuovo testo giusta l’art. 2 dell’Acc. del 27 gen. 2020, in vigore dal 1° gen. 2020(RU 2020 489).
