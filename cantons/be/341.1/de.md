@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Justizvollzug"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/208203/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über den Justizvollzug (Justizvollzugsgesetz, JVG)
-vom 23.01.2018 (Stand 01.04.2021)
+vom 23.01.2018 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 123 Absatz 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV)1), gestützt auf Artikel 91 Absatz 3, Artikel 372 Absatz 1, Artikel 376, Artikel 377, Artikel 379 und Artikel 380
@@ -26,14 +26,13 @@ auf Antrag des Regierungsrates,
 beschliesst:
 
 1. Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Dieses Gesetz regelt den Vollzug von
 a
 
 Freiheitsstrafen und strafrechtlichen Massnahmen an Erwachsenen nach
-dem StGB und dem Militärstrafgesetz vom 13. Juni 1927 (MStG) 4),
+dem StGB und dem Militärstrafgesetz vom 13. Juni 1927 (MStG)4),
 b
 vollzugsrechtlicher Sicherheitshaft.
 2
@@ -71,16 +70,15 @@ h
 2
 
 freiheitsentziehende strafrechtliche Schutzmassnahmen und Freiheitsentzüge an Jugendlichen nach dem Bundesgesetz vom 20. Juni 2003 über
-das Jugendstrafrecht (Jugendstrafgesetz, JStG) 3),
+das Jugendstrafrecht (Jugendstrafgesetz, JStG)7),
 Auslieferungshaft,
 vorläufige Festnahme nach der StPO und dem MStP,
-polizeilicher Gewahrsam und Sicherheitsgewahrsam nach dem Polizeigesetz vom 10. Februar 2019 (PolG)4),
+polizeilicher Gewahrsam und Sicherheitsgewahrsam nach dem Polizeigesetz vom 10. Februar 2019 (PolG)8),
 freiheitsentziehende Zwangsmassnahmen des Ausländerrechts,
 ausserdienstlicher Arrest nach dem MStG,
-fürsorgerische Unterbringungen nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 (ZGB)5).
+fürsorgerische Unterbringungen nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 (ZGB)9).
 
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Dieses Gesetz gilt bei Einweisungen durch
 a
@@ -94,25 +92,24 @@ die diese nicht delegiert hat,
 eine Behörde eines anderen Kantons oder des Bundes zum Vollzug im
 Kanton Bern, unter Vorbehalt der Befugnisse, die der einweisenden Behörde zustehen.
 
-Art. 3
-Massgebendes Recht
+Art. 3 Massgebendes Recht
 1
 Das Bundesrecht, besondere Bestimmungen des kantonalen Rechts sowie
 das Konkordat der Kantone der Nordwest- und Innerschweiz vom 5. Mai 2006
-über den Vollzug von Strafen und Massnahmen6) bleiben vorbehalten.
+über den Vollzug von Strafen und Massnahmen10) bleiben vorbehalten.
 2
 
 Weitere Erlasse der Konferenz des Strafvollzugskonkordats der Nordwestund Innerschweiz sowie die Beschlüsse und Empfehlungen von Organen internationaler Organisationen werden zur Auslegung herangezogen.
 
-3)
-4)
-5)
-6)
+7)
 
 SR 311.1
 BSG 551.1
+9)
 SR 210
+10)
 BSG 349.1-1
+8)
 
 3
 
@@ -120,13 +117,10 @@ BSG 349.1-1
 
 2. Organisation und Aufgaben
 2.1 Behörden des Justizvollzugs
-Art. 4
-Regierungsrat
+Art. 4 Regierungsrat
 1
 Der Regierungsrat ist zuständig für
 a
-
-b
 
 den Abschluss von Vereinbarungen mit anderen Kantonen über die
 gemeinsame Errichtung und den gemeinsamen Betrieb von Vollzugseinrichtungen oder über das Mitbenutzungsrecht an Einrichtungen anderer
@@ -135,25 +129,26 @@ unterstehen,
 den Abschluss von Vollzugsvereinbarungen mit einzelnen Kantonen der
 anderen Strafvollzugskonkordate.
 
-Art. 5
-Sicherheitsdirektion *
+b
+
+Art. 5 Sicherheitsdirektion *
 1
 Die Sicherheitsdirektion ist verantwortlich für den Justizvollzug im Kanton
 Bern. *
 2
 
+Ihr obliegen namentlich
+
 a
 b
 c
 
-Ihr obliegen namentlich
 die Aufsicht über die ihr unterstellten Organisationseinheiten,
 die Zusammenarbeit mit den Kantonen der anderen Strafvollzugskonkordate,
 die Bereitstellung von Vollzugseinrichtungen und von gesonderten Abteilungen für bestimmte Vollzugsformen oder für bestimmte Gruppen von
 Eingewiesenen.
 
-Art. 6
-Zuständige Stelle der Sicherheitsdirektion *
+Art. 6 Zuständige Stelle der Sicherheitsdirektion *
 1
 Die zuständige Stelle der Sicherheitsdirektion *
 a
@@ -161,13 +156,12 @@ a
 b
 c
 
-1)
+11)
 
 ist die im Bereich des Justizvollzugs an Erwachsenen zuständige Behörde
 oder Vollzugsbehörde nach Bundesrecht, soweit das Einführungsgesetz
 vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung (EG ZSJ)1) nicht ausdrücklich eine andere
-Stelle bestimmt,
+zur Jugendstrafprozessordnung (EG ZSJ)11) nicht ausdrücklich eine andere Stelle bestimmt,
 ist verantwortlich für die Bedarfsplanung, die Konzipierung, die Führung
 und den Betrieb der kantonalen Vollzugseinrichtungen,
 erfüllt mit ihren Abteilungen und ihren Vollzugseinrichtungen alle mit dem
@@ -196,16 +190,14 @@ Vollzugsaufgaben,
 richterlichen Entscheiden nach der StPO Parteistellung mit vollen Parteirechten aus,
 führt das Straf- und Massnahmenvollzugsregister.
 
-Art. 7
-Strafbehörden
+Art. 7 Strafbehörden
 1
 Die Strafbehörden üben die ihnen nach der StPO, der JStPO, dem MStP,
 dem EG ZSJ und dem Gesetz vom 11. Juni 2009 über die Organisation der
-Gerichtsbehörden und der Staatsanwaltschaft (GSOG) 2) zustehenden Befugnisse im Bereich des Justizvollzugs aus.
+Gerichtsbehörden und der Staatsanwaltschaft (GSOG)12) zustehenden Befugnisse im Bereich des Justizvollzugs aus.
 
 2.2 Vollzugseinrichtungen
-Art. 8
-Im Allgemeinen
+Art. 8 Im Allgemeinen
 1
 Als Vollzugseinrichtungen stehen Gefängnisse, Justizvollzugsanstalten, Jugendheime und weitere Vollzugseinrichtungen gemäss Artikel 12 zur Verfügung.
 2
@@ -219,14 +211,13 @@ die ihnen zugewiesenen Aufgaben erfüllt,
 Differenzierungen im Vollzug vorgesehen und
 die Vollzugsgrundsätze gemäss Artikel 22 umgesetzt werden können.
 
-Art. 9
-Gefängnisse
+Art. 9 Gefängnisse
 1
 Die Gefängnisse dienen dem Vollzug von
 a
 b
 
-2)
+12)
 
 Untersuchungs- und Sicherheitshaft an Erwachsenen und Jugendlichen,
 kurzen Freiheitsstrafen bis zu 30 Tagen an Erwachsenen und Jugendlichen,
@@ -270,8 +261,7 @@ fürsorgerischen Unterbringungen nach dem ZGB.
 3
 Der Regierungsrat kann ausnahmsweise weitere Vollzugsaufgaben durch
 Verordnung festlegen.
-Art. 10
-Justizvollzugsanstalten
+Art. 10 Justizvollzugsanstalten
 1
 Die Justizvollzugsanstalten dienen dem Vollzug von Freiheitsstrafen und
 freiheitsentziehenden strafrechtlichen Massnahmen an Erwachsenen und
@@ -288,16 +278,14 @@ Verordnung festlegen.
 
 6
 
-Art. 11
-Jugendheime
+Art. 11 Jugendheime
 1
 Die Jugendheime dienen dem Vollzug von freiheitsentziehenden strafrechtlichen Schutzmassnahmen und Freiheitsentzügen an Jugendlichen nach dem
 JStG und Kindesschutzmassnahmen nach dem ZGB.
 2
 
 Der Regierungsrat kann ausnahmsweise weitere Vollzugsaufgaben bei Jugendlichen durch Verordnung festlegen.
-Art. 12
-Weitere Vollzugseinrichtungen
+Art. 12 Weitere Vollzugseinrichtungen
 1
 Freiheitsstrafen und freiheitsentziehende strafrechtliche Massnahmen können
 im Rahmen des Bundesrechts in folgenden weiteren Vollzugseinrichtungen
@@ -314,8 +302,7 @@ privaten Einrichtungen.
 2
 Bei Bedarf können in Vollzugseinrichtungen gemäss Absatz 1 auch andere
 Formen des Freiheitsentzugs gemäss Artikel 1 vollzogen werden.
-Art. 13
-Trennungsvorschriften
+Art. 13 Trennungsvorschriften
 1
 In den Vollzugseinrichtungen sind getrennt voneinander unterzubringen:
 a
@@ -343,14 +330,16 @@ wenn überwiegende Interessen der Betroffenen vorliegen und keine besonderen Bes
 341.1
 
 2.3 Beizug von Privaten
-Art. 14
-Private Einrichtungen
+Art. 14 Private Einrichtungen
 1
-Die Sicherheitsdirektion kann im Rahmen des Bundesrechts bei Bedarf privaten Einrichtungen mit einer Betriebsbewilligung nach der Sozialhilfegesetzgebung die Bewilligung erteilen, Freiheitsstrafen und freiheitsentziehende strafrechtliche Massnahmen an Erwachsenen zu vollziehen. *
+Die Sicherheitsdirektion kann im Rahmen des Bundesrechts bei Bedarf privaten Einrichtungen mit einer Betriebsbewilligung nach der Gesetzgebung über
+die sozialen Leistungsangebote die Bewilligung erteilen, Freiheitsstrafen und
+freiheitsentziehende strafrechtliche Massnahmen an Erwachsenen zu vollziehen. *
 2
 
 Ausnahmsweise kann sie einer privaten Einrichtung eigenständig eine
-Betriebsbewilligung erteilen. Sie berücksichtigt die Vorgaben der Sozialhilfegesetzgebung sinngemäss und hört die zuständige Stelle nach der Sozialhilfegesetzgebung an.
+Betriebsbewilligung erteilen. Sie berücksichtigt die Vorgaben der Gesetzgebung über die sozialen Leistungsangebote sinngemäss und hört die zuständige
+Stelle nach der Gesetzgebung über die sozialen Leistungsangebote an. *
 3
 
 Eine Bewilligung gemäss Absatz 1 kann erteilt werden, wenn die private Einrichtung die öffentliche Sicherheit gewährleistet und
@@ -379,19 +368,18 @@ Die Sicherheitsdirektion legt in der Bewilligung die Befugnisse der privaten
 Einrichtungen fest und bestimmt insbesondere die in der jeweiligen privaten
 Einrichtung zulässigen Sicherheitsmassnahmen, Zwangsanwendungen und
 Disziplinarsanktionen. *
-Art. 15
-Private Personen
+Art. 15 Private Personen
 1
 Die zuständige Stelle der Sicherheitsdirektion kann für die Erfüllung einzelner
 Aufgaben private Personen beiziehen, insbesondere in den Bereichen Gesundheit, Betreuung, Sicherheit und Transport. *
-2
-
-Die privaten Personen müssen über die erforderlichen Fachkompetenzen verfügen.
 
 341.1
 
 8
 
+2
+
+Die privaten Personen müssen über die erforderlichen Fachkompetenzen verfügen.
 3
 
 Private Personen, die mit Sicherheitsaufgaben betraut sind, können unter
@@ -404,8 +392,7 @@ Die zuständige Stelle der Sicherheitsdirektion legt in einem Leistungsvertrag
 die Befugnisse der privaten Personen fest und bestimmt insbesondere die im
 Einzelfall zulässigen Zwangsanwendungen durch private Personen gemäss
 Absatz 3. *
-Art. 16
-Gemeinsame Bestimmungen
+Art. 16 Gemeinsame Bestimmungen
 1
 Die privaten Einrichtungen und Personen haben das Bundesrecht und das
 kantonale Recht zu beachten.
@@ -448,8 +435,7 @@ die Aufsicht sowie die Dauer und den Widerruf bei Bewilligungen gemäss Artikel 
 341.1
 
 3. Vollzugsverfahren
-Art. 17
-Vollzugsaufschub und Vollzugsunterbrechung
+Art. 17 Vollzugsaufschub und Vollzugsunterbrechung
 1
 Die Vollzugsbehörde kann den Vollzug einer Freiheitsstrafe oder einer strafrechtlichen Massnahme an Erwachsenen von Amtes wegen, auf Antrag der
 eingewiesenen Person oder der Vollzugseinrichtung aus wichtigen Gründen
@@ -477,8 +463,7 @@ oder einer Vollzugsunterbrechung.
 6
 
 Für andere Formen des Freiheitsentzugs gemäss Artikel 1 gelten diese Bestimmungen sinngemäss, sofern keine besonderen Bestimmungen entgegenstehen.
-Art. 18
-Verlegung
+Art. 18 Verlegung
 1
 Die Vollzugsbehörde kann erwachsene Eingewiesene im Straf- und Massnahmenvollzug in eine andere Vollzugseinrichtung verlegen, wenn
 a
@@ -511,8 +496,7 @@ Die Vollzugseinrichtung informiert die einweisende Behörde umgehend über
 die Verlegung.
 
 4. Rechtsstellung der Eingewiesenen
-Art. 19
-Rechte der Eingewiesenen
+Art. 19 Rechte der Eingewiesenen
 1
 Eingewiesene haben Anspruch auf Achtung ihrer Persönlichkeit und ihrer
 Menschenwürde.
@@ -528,8 +512,7 @@ ein Anhörungsrecht in persönlichen Angelegenheiten.
 3
 Die Rechte der Eingewiesenen dürfen nur soweit beschränkt werden, als der
 Zweck des Freiheitsentzugs und das Zusammenleben in der Vollzugseinrichtung es erfordern.
-Art. 20
-Pflichten der Eingewiesenen
+Art. 20 Pflichten der Eingewiesenen
 1
 Eingewiesene haben die Vollzugsvorschriften einzuhalten und den Anordnungen der Leitung und des Personals der Vollzugseinrichtung sowie der einweisenden Behörde Folge zu leisten.
 2
@@ -553,8 +536,7 @@ die während des Vollzugs einer Freiheitsstrafe oder einer freiheitsentziehenden
 zu leisten,
 gerichtlich angeordnete Wiedergutmachung zu leisten.
 
-Art. 21
-Besitz und Verwertung von Vermögenswerten und Gegenständen
+Art. 21 Besitz und Verwertung von Vermögenswerten und Gegenständen
 1
 Der eingewiesenen Person wird sämtliches Bargeld abgenommen und auf einem persönlichen Konto gutgeschrieben, das von der Vollzugseinrichtung verwaltet wird.
 
@@ -583,8 +565,7 @@ der Erlös wird auf einem persönlichen Konto gutgeschrieben, das von der Vollzu
 
 Zehn Jahre nach der Entweichung werden die verbleibenden Vermögenswerte einer entwichenen Person einem Fonds zur Unterstützung von Opfern und
 ihren Angehörigen, von Eingewiesenen oder von Entlassenen überwiesen.
-Art. 22
-Vollzugsgrundsätze
+Art. 22 Vollzugsgrundsätze
 1
 Der Vollzug ist so auszugestalten, dass er
 a
@@ -598,8 +579,7 @@ schädlichen Folgen des Freiheitsentzugs entgegenwirkt und
 dem Schutz der Allgemeinheit, des Vollzugspersonals und der Miteingewiesenen angemessen Rechnung trägt.
 
 5. Umgang mit Personendaten
-Art. 23
-Datenbearbeitung
+Art. 23 Datenbearbeitung
 1
 Die zum Vollzug dieses Gesetzes zuständigen Behörden können Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeiten
 und Profiling betreiben, soweit sie die Daten zur Erfüllung ihrer gesetzlichen
@@ -630,8 +610,7 @@ der Sicherheitsdirektion.
 3
 Der Regierungsrat regelt die Bearbeitung von Personendaten, insbesondere
 die Auswertung und die Vernichtung, durch Verordnung.
-Art. 24
-Datenaustausch unter Behörden
+Art. 24 Datenaustausch unter Behörden
 1
 Die zum Vollzug dieses Gesetzes zuständigen Behörden können Personendaten, einschliesslich besonders schützenswerter Personendaten, unter dem
 Vorbehalt von besonderen Geheimhaltungspflichten untereinander und mit
@@ -669,11 +648,11 @@ a
 
 b
 
-1)
+13)
 
 der Kantonspolizei, soweit dies zur Erfüllung von polizeilichen Aufgaben
 bei einer Anhaltung zur Identitätsfeststellung, bei einer Fahndung oder in
-Anwendung des Bundesgesetzes vom 18. Dezember 2015 zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen1) erforderlich ist,
+Anwendung des Bundesgesetzes vom 18. Dezember 2015 zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen13) erforderlich ist,
 den Strafbehörden, soweit sie dies zur Aufenthaltsnachforschung benötigen.
 
 SR 150.2
@@ -688,8 +667,7 @@ Im Hinblick auf die Erfüllung von Aufgaben im Sinne des PolG, insbesondere
 um konkrete Gefahren für die öffentliche Sicherheit und Ordnung abzuwehren,
 eingetretene Störungen zu beseitigen und die Begehung von unmittelbar bevorstehenden oder die Fortsetzung von bereits begonnenen Straftaten zu verhindern, ist die zuständige Stelle der Sicherheitsdirektion vorbehältlich besonderer Geheimhaltungspflichten ermächtigt, der Kantonspolizei Personendaten
 von Eingewiesenen, einschliesslich besonders schützenswerter Personendaten, zu melden, soweit dies erforderlich ist. *
-Art. 25
-Datenaustausch mit Fachpersonen und beigezogenen Privaten
+Art. 25 Datenaustausch mit Fachpersonen und beigezogenen Privaten
 1
 Fachpersonen und beigezogene Private, die mit Vollzugsaufgaben betraut
 sind, können in Personendaten von Eingewiesenen, einschliesslich besonders
@@ -703,8 +681,7 @@ Erkenntnisse, Diagnosen und Prognosen mit, soweit dies die besonderen Geheimhalt
 Fachpersonen und beigezogene Private, die mit dem Vollzug einer strafrechtlichen Massnahme an Erwachsenen betraut sind oder die eine von der
 Vollzugsbehörde angeordnete Therapie durchführen, haben der Vollzugsbehörde, der Leitung der Vollzugseinrichtung und den Strafbehörden die Informationen mitzuteilen, die zur Beurteilung der Sozialisierungsbemühungen,
 der Entlassungsvorbereitungen sowie der Gefährdung der öffentlichen Sicherheit durch die eingewiesene Person relevant sind, ohne dass sie von den besonderen Geheimhaltungspflichten entbunden werden müssen.
-Art. 26
-Datenbekanntgabe an Dritte
+Art. 26 Datenbekanntgabe an Dritte
 1
 Die Mitarbeiterinnen und Mitarbeiter der zuständigen Stelle der Sicherheitsdirektion sowie Fachpersonen und beigezogene Private können Dritten Personendaten, einschliesslich besonders schützenswerter Personendaten, bekanntgeben, wenn dies zur Erfüllung ihrer gesetzlichen oder vertraglichen Aufgaben
 erforderlich ist und soweit dies das Berufsgeheimnis zulässt. *
@@ -717,8 +694,7 @@ StGB bleibt vorbehalten.
 
 14
 
-Art. 27
-Meldepflicht
+Art. 27 Meldepflicht
 1
 Die Mitarbeiterinnen und Mitarbeiter der zuständigen Stelle der Sicherheitsdirektion sowie Fachpersonen und beigezogene Private haben die Pflicht, wichtige Tatsachen, die ihnen im Rahmen ihrer beruflichen Tätigkeit zur Kenntnis gelangen, der jeweils zuständigen Leitung zu melden. *
 2
@@ -753,8 +729,7 @@ Die vollzugsrechtliche Sicherheitshaft wird nach den Regeln des Vollzugs von
 Freiheitsstrafen und freiheitsentziehenden strafrechtlichen Massnahmen durchgeführt.
 
 6.2 Sicherheitsmassnahmen
-Art. 29
-Im Allgemeinen
+Art. 29 Im Allgemeinen
 1
 Die Leitung der Vollzugseinrichtung trifft Vorkehrungen für die Gewährleistung
 der Sicherheit und erlässt die notwendigen Weisungen dazu.
@@ -771,8 +746,7 @@ und die Rettungsdienste beigezogen werden.
 
 341.1
 
-Art. 30
-Erkennungsdienstliche Massnahmen
+Art. 30 Erkennungsdienstliche Massnahmen
 1
 Zur Sicherung des Vollzugs sind als erkennungsdienstliche Massnahmen zulässig
 a
@@ -786,8 +760,7 @@ die Durchführung von Messungen,
 die Feststellung körperlicher Merkmale.
 2
 Die entsprechenden Unterlagen sind spätestens fünf Jahre nach der definitiven Entlassung zu vernichten.
-Art. 31
-Durchsuchungen, Untersuchungen und Kontrollen
+Art. 31 Durchsuchungen, Untersuchungen und Kontrollen
 1
 Die Leitung der Vollzugseinrichtung kann Eingewiesene einer oberflächlichen
 Leibesvisitation durch Personal des gleichen Geschlechts unterziehen sowie
@@ -802,8 +775,7 @@ Arzt vornehmen lassen.
 
 Sie kann bei Verdacht auf Betäubungsmittel- oder Alkoholmissbrauch Urinproben, Atemluftkontrollen, Blutproben, Haaranalysen und ähnliche Kontrollen
 vornehmen lassen.
-Art. 32
-Visuelle Überwachung und Aufzeichnung
+Art. 32 Visuelle Überwachung und Aufzeichnung
 1
 Die Vollzugseinrichtungen und Transportfahrzeuge der zuständigen Stelle der
 Sicherheitsdirektion können mit technischen Geräten zur visuellen Überwachung und Aufzeichnung ausgerüstet werden. Die technischen Geräte dienen *
@@ -844,8 +816,7 @@ Aufgezeichnete Daten dürfen nur ausgewertet werden, wenn Verdachtsgründe für 
 
 Sie müssen spätestens 100 Tage nach der Aufzeichnung vernichtet werden.
 
-Art. 33
-Festnahme und Zuführung bei Entweichungen
+Art. 33 Festnahme und Zuführung bei Entweichungen
 1
 Ist eine eingewiesene Person entwichen oder hält sie sich sonst ohne Erlaubnis ausserhalb der Vollzugseinrichtung auf, meldet die Vollzugseinrichtung dies
 unverzüglich der Kantonspolizei und ordnet die Festnahme und Zuführung an.
@@ -853,9 +824,7 @@ unverzüglich der Kantonspolizei und ordnet die Festnahme und Zuführung an.
 
 Die einweisende Behörde ist umgehend darüber zu informieren.
 
-Art. 34
-
-Durchsuchung und Ausschluss von Besucherinnen und Besuchern
+Art. 34 Durchsuchung und Ausschluss von Besucherinnen und Besuchern
 1
 Aus Gründen der Sicherheit und Ordnung in der Vollzugseinrichtung kann ein
 Besuch davon abhängig gemacht werden, dass sich die Besucherinnen und
@@ -872,17 +841,15 @@ ausgeschlossen werden.
 
 Die Leitung der Vollzugseinrichtung eröffnet den betroffenen Personen die
 Besuchssperre durch schriftliche Verfügung.
-
-17
-
-341.1
-
-Art. 35
-Besondere Sicherheitsmassnahmen
+Art. 35 Besondere Sicherheitsmassnahmen
 1
 Besteht bei einer eingewiesenen Person in erhöhtem Masse Entweichungsgefahr oder die Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst
 oder Sachen, kann die Leitung der Vollzugseinrichtung besondere Sicherheitsmassnahmen verfügen.
+
+17
 2
+
+341.1
 
 Als besondere Sicherheitsmassnahmen fallen insbesondere in Betracht
 
@@ -897,7 +864,7 @@ der Zellenwechsel,
 d
 die Fixierung zum Schutz der eingewiesenen Person.
 3
-Die einweisende Behörde kann eine Unterbringung in einer Abteilung mit erhöhter Sicherheit gestützt auf die Gründe nach Absatz 1 oder in Einzelhaft ge stützt auf die Gründe nach dem StGB bis zu sechs Monaten anordnen.
+Die einweisende Behörde kann eine Unterbringung in einer Abteilung mit erhöhter Sicherheit gestützt auf die Gründe nach Absatz 1 oder in Einzelhaft gestützt auf die Gründe nach dem StGB bis zu sechs Monaten anordnen.
 4
 
 Vorbehalten bleibt die Verlegung in eine andere Vollzugseinrichtung.
@@ -909,8 +876,7 @@ zwingender Grund dafür besteht.
 
 6.3 Zwangsanwendung
 6.3.1 Im Allgemeinen
-Art. 36
-Grundsätze
+Art. 36 Grundsätze
 1
 Die Anwendung von physischem Zwang ist zulässig, sofern der damit verfolgte Zweck auf keine andere Weise erreicht werden kann, namentlich
 a
@@ -922,16 +888,10 @@ c
 gegen Personen, die sich widerrechtlich auf dem Areal der Vollzugseinrichtung aufhalten, einzudringen oder Eingewiesene zu befreien versuchen oder ein gewalttätiges Verhalten zeigen.
 2
 Personen, die physischen Zwang anwenden, müssen dazu ausgebildet sein.
-Art. 37
-Einsatz von Hilfsmitteln und Waffen
+Art. 37 Einsatz von Hilfsmitteln und Waffen
 1
 Bei der Anwendung von physischem Zwang können Hilfsmittel und Waffen
 eingesetzt werden.
-
-341.1
-
-18
-
 2
 
 Als zulässige Hilfsmittel gelten insbesondere Hand- und Fussfesseln, andere
@@ -940,13 +900,15 @@ Fesselungsmittel sowie Diensthunde.
 
 Als zulässige Waffen gelten Schlag- und Abwehrstöcke sowie Reizstoffe.
 
+341.1
+
+18
+
 6.3.2 Medizinische Zwangsmassnahmen im Besonderen
-Art. 38
-Medizinisch indizierte Zwangsmassnahmen
+Art. 38 Medizinisch indizierte Zwangsmassnahmen
 1
 Die Anordnung und das Verfahren bei medizinisch indizierten Zwangsmassnahmen richten sich nach den Bestimmungen des ZGB.
-Art. 39
-Zwangsernährung
+Art. 39 Zwangsernährung
 1
 Besteht im Falle eines Hungerstreiks Lebensgefahr oder eine schwerwiegende Gefahr für die Gesundheit der eingewiesenen Person, ordnet eine Ärztin
 oder ein Arzt eine Zwangsernährung an und leitet diese an.
@@ -960,40 +922,40 @@ beachten.
 Die Zwangsernährung muss für die Beteiligten zumutbar sein und darf nicht
 mit Lebensgefahr oder einer schwerwiegenden Gefahr für die Gesundheit der
 eingewiesenen Person verbunden sein.
-Art. 40
-Massnahmenindizierte Zwangsmedikation
+Art. 40 Massnahmenindizierte Zwangsmedikation
 1
 Die Vollzugsbehörde kann gegenüber Eingewiesenen, an denen eine richterlich angeordnete stationäre therapeutische Massnahme gemäss Artikel 59
 StGB zu vollziehen ist, eine Zwangsmedikation verfügen, wenn diese zur erfolgreichen Durchführung der Massnahme unter forensisch-psychiatrischen
 Gesichtspunkten unumgänglich erscheint.
 2
-3
 
 Die Massnahme wird durch medizinisches Fachpersonal durchgeführt.
+
+3
 
 Die Vollzugsbehörde und das medizinische Fachpersonal orientieren sich an
 den Bestimmungen des ZGB, soweit dies sachgerecht erscheint.
 
-19
-
-341.1
-
 6.4 Disziplinarwesen
-Art. 41
-Disziplinartatbestände
+Art. 41 Disziplinartatbestände
 1
 Eingewiesene, die in schuldhafter Weise gegen dieses Gesetz, dessen Ausführungsbestimmungen, die Hausordnungen der Vollzugseinrichtungen, andere Vollzugsvorschriften, den Vollzugsplan sowie Anordnungen der Leitung oder
 des Personals der Vollzugseinrichtung verstossen, können sanktioniert werden.
 2
 
-Als Disziplinartatbestände gelten insbesondere
-
 a
+
+Als Disziplinartatbestände gelten insbesondere
+Entweichungen oder Vorbereitungshandlungen dazu,
+
+19
+
+341.1
+
 b
 c
 d
 
-Entweichungen oder Vorbereitungshandlungen dazu,
 die Arbeitsverweigerung und die Störung des Arbeitsbetriebs,
 rechtswidrige Eingriffe in fremde Vermögenswerte,
 Widersetzlichkeit gegenüber dem Personal oder der Leitung der Vollzugseinrichtung,
@@ -1024,20 +986,16 @@ Der Versuch, die Anstiftung und die Gehilfenschaft zur Begehung von Disziplinart
 
 Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-Art. 42
-Disziplinarsanktionen
+Art. 42 Disziplinarsanktionen
 1
 Die Disziplinarsanktionen sind
 a
-
-der schriftliche Verweis,
-
-341.1
-
-20
-
 b
 
+c
+d
+
+der schriftliche Verweis,
 bei Vorliegen eines Sachzusammenhangs zum Disziplinartatbestand der
 zeitweise Entzug oder die Beschränkung von
 1. Freizeitbeschäftigungen bis zu zwei Monaten,
@@ -1045,12 +1003,16 @@ zeitweise Entzug oder die Beschränkung von
 Seelsorgern vorbehalten bleibt,
 3. Ausgängen und Urlauben bis zu sechs Monaten oder
 4. der Verwendung von Geldmitteln bis zu zwei Monaten,
-c
 die Busse bis zu 200 Franken,
-d
 der Arrest in der eigenen, in einer leer stehenden Zelle oder in einer dafür
 eingerichteten Sicherheitszelle für höchstens 14 Tage.
+
+341.1
+
+20
+
 2
+
 Disziplinarsanktionen können miteinander verbunden werden. Davon ausgenommen sind
 a
 b
@@ -1058,8 +1020,7 @@ b
 die Verbindung mit dem schriftlichen Verweis,
 die gleichzeitige Anordnung von Arrest und Busse.
 
-Art. 43
-Sanktionszumessung
+Art. 43 Sanktionszumessung
 1
 Bei der Zumessung der Disziplinarsanktion werden die Schwere des Verschuldens der eingewiesenen Person, insbesondere die Schwere des Verstosses, das bisherige Verhalten im Vollzug, die persönlichen Verhältnisse und die
 Wirkung der Sanktion auf die Resozialisierung berücksichtigt.
@@ -1067,8 +1028,7 @@ Wirkung der Sanktion auf die Resozialisierung berücksichtigt.
 
 Im Wiederholungsfall kann eine Disziplinarsanktion unter Berücksichtigung
 der gesetzlich vorgesehenen Höchstgrenzen erhöht werden.
-Art. 44
-Bedingter Vollzug und vorzeitige Beendigung
+Art. 44 Bedingter Vollzug und vorzeitige Beendigung
 1
 Der Vollzug von Disziplinarsanktionen kann ganz oder teilweise unter Ansetzung einer Probezeit bis zu sechs Monaten aufgeschoben werden.
 2
@@ -1079,24 +1039,17 @@ deshalb diszipliniert werden muss.
 
 Der Arrest kann verkürzt werden, wenn das Ziel der Disziplinierung vorzeitig
 erreicht ist.
-Art. 45
-Einziehung und Vernichtung
+Art. 45 Einziehung und Vernichtung
 1
 Gegenstände und Vermögenswerte, die durch ein Disziplinarvergehen erlangt
 worden sind, an oder mit denen ein Disziplinarvergehen begangen worden ist
 oder die zur Begehung eines Disziplinarvergehens bestimmt waren, werden
 eingezogen.
-
-21
-
-341.1
-
 2
 
 Sie können zugunsten des Kantons verwertet, unbrauchbar gemacht oder
 vernichtet werden. Rechtmässige Ansprüche Dritter bleiben vorbehalten.
-Art. 46
-Verjährung
+Art. 46 Verjährung
 1
 Die Verfolgung eines Disziplinarvergehens verjährt drei Monate nach seiner
 Begehung.
@@ -1108,12 +1061,16 @@ Vollzugseinrichtung aufhält.
 
 Nach Ablauf eines Jahres seit der Begehung kann ein Disziplinarvergehen
 nicht mehr verfolgt werden.
+
+21
+
+341.1
+
 4
 
 Die Vollstreckung einer Disziplinarsanktion verjährt sechs Monate nach
 Rechtskraft der Verfügung.
-Art. 47
-Zuständigkeiten
+Art. 47 Zuständigkeiten
 1
 Die zuständige Stelle der Sicherheitsdirektion verfügt Disziplinarsanktionen
 bei Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer
@@ -1123,8 +1080,7 @@ Vollzugseinrichtung richten. *
 In allen anderen Fällen verfügt die Leitung der Vollzugseinrichtung.
 
 7. Verfahren und Rechtsschutz
-Art. 48
-Verfügung
+Art. 48 Verfügung
 1
 Die zuständige Stelle der Sicherheitsdirektion kann mündlich verfügen. *
 2
@@ -1141,32 +1097,29 @@ b
 Verfügungen bei besonderen Sicherheitsmassnahmen, massnahmenindizierten Zwangsmedikationen und Disziplinarsanktionen,
 Einweisungs- und Verlegungsverfügungen der Vollzugsbehörde.
 
-Art. 49
-Beschwerde
+Art. 49 Beschwerde
 1
 Gegen Verfügungen der zuständigen Stelle der Sicherheitsdirektion können
 die Eingewiesenen Beschwerde bei der Sicherheitsdirektion führen *
 a
-b
 
 in persönlichen vollzugsrechtlichen Angelegenheiten und bei besonderen
 Sicherheitsmassnahmen innert 30 Tagen seit Eröffnung,
+b
 bei Disziplinarsanktionen innert drei Tagen seit Eröffnung.
+2
+Die Beschwerdefrist ist gewahrt, wenn die Beschwerde rechtzeitig der
+Schweizerischen Post oder dem Personal der Vollzugseinrichtung übergeben
+wird. Das Personal bestätigt die Übergabe schriftlich.
+Art. 50 Aufschiebende Wirkung
+1
+Die Beschwerde hat aufschiebende Wirkung, sofern die verfügende oder die
+instruierende Behörde aus wichtigen Gründen nichts Gegenteiliges anordnet.
 
 341.1
 
 22
 
-2
-
-Die Beschwerdefrist ist gewahrt, wenn die Beschwerde rechtzeitig der
-Schweizerischen Post oder dem Personal der Vollzugseinrichtung übergeben
-wird. Das Personal bestätigt die Übergabe schriftlich.
-Art. 50
-Aufschiebende Wirkung
-1
-Die Beschwerde hat aufschiebende Wirkung, sofern die verfügende oder die
-instruierende Behörde aus wichtigen Gründen nichts Gegenteiliges anordnet.
 2
 
 Die Beschwerde gegen folgende Verfügungen hat keine aufschiebende Wirkung, es sei denn, die verfügende oder die instruierende Behörde erteilt diese
@@ -1179,8 +1132,7 @@ Verfügungen bei besonderen Sicherheitsmassnahmen und Disziplinarsanktionen,
 Einweisungs- und Verlegungsverfügungen,
 Verfügungen beim Widerruf der Halbgefangenschaft und der elektronischen Überwachung nach dem StGB.
 
-Art. 51
-Einigungsverfahren
+Art. 51 Einigungsverfahren
 1
 Beschwerden gegen Verfügungen der Leitung der Vollzugseinrichtung sind
 bei der zuständigen Stelle der Sicherheitsdirektion einzureichen. *
@@ -1197,8 +1149,7 @@ weiteren Behandlung und zum Entscheid an die Sicherheitsdirektion weiter. *
 Das Einigungsverfahren findet nicht statt, wenn sich die Beschwerden ganz
 oder teilweise gegen den Entzug oder die Verweigerung der aufschiebenden
 Wirkung richten.
-Art. 52
-Beschwerde an das Obergericht
+Art. 52 Beschwerde an das Obergericht
 1
 Gegen Verfügungen und Beschwerdeentscheide der Sicherheitsdirektion im
 Bereich des Justizvollzugs kann innert 30 Tagen seit der Eröffnung beim Obergericht Beschwerde geführt werden. *
@@ -1206,21 +1157,21 @@ Bereich des Justizvollzugs kann innert 30 Tagen seit der Eröffnung beim Oberger
 
 Betrifft eine Beschwerde den drohenden Vollzug einer verjährten Freiheitsstrafe oder strafrechtlichen Massnahme, kann die betroffene Person innert 30
 Tagen direkt beim Obergericht Beschwerde führen. Das Obergericht entscheidet über die aufschiebende Wirkung der Beschwerde.
+Art. 53 Ergänzende Bestimmungen
+1
+Im Übrigen gelten für das Verfahren und den Rechtsschutz die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)14).
+
+14)
+
+BSG 155.21
 
 23
 
 341.1
 
-Art. 53
-Ergänzende Bestimmungen
-1
-Im Übrigen gelten für das Verfahren und den Rechtsschutz die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG)1).
-
 8. Kosten
 8.1 Kostenarten
-Art. 54
-Vollzugskosten
+Art. 54 Vollzugskosten
 1
 Vollzugskosten sind Kosten, die in direktem Zusammenhang mit dem Justizvollzug stehen.
 2
@@ -1249,8 +1200,7 @@ im Rahmen der Vollzugsplanung.
 3
 Die Vollzugseinrichtungen erheben ein nach Aufwand abgestuftes und durch
 die Sicherheitsdirektion festgelegtes Kostgeld, das der Deckung der Vollzugskosten dient. *
-Art. 55
-Persönliche Auslagen
+Art. 55 Persönliche Auslagen
 1
 Persönliche Auslagen der eingewiesenen Person stehen in keinem direkten
 Zusammenhang mit dem Justizvollzug.
@@ -1258,20 +1208,24 @@ Zusammenhang mit dem Justizvollzug.
 
 a
 b
-1)
-
-Sie umfassen insbesondere die Aufwendungen für
-den Aufenthalt und die medizinischen Behandlungen in einem Spital oder
-einer Klinik,
-ambulante medizinische Behandlungen,
-BSG 155.21
-
-341.1
 c
 d
 e
 f
 g
+
+Sie umfassen insbesondere die Aufwendungen für
+den Aufenthalt und die medizinischen Behandlungen in einem Spital oder
+einer Klinik,
+ambulante medizinische Behandlungen,
+medizinische Behandlungen durch aussenstehende Spezialistinnen und
+Spezialisten,
+Medikamente,
+medizinische Hilfsmittel,
+zahnärztliche Behandlungen,
+Krankenkassenprämien, Franchisen und Selbstbehalte,
+
+341.1
 h
 i
 k
@@ -1280,12 +1234,6 @@ m
 
 24
 
-medizinische Behandlungen durch aussenstehende Spezialistinnen und
-Spezialisten,
-Medikamente,
-medizinische Hilfsmittel,
-zahnärztliche Behandlungen,
-Krankenkassenprämien, Franchisen und Selbstbehalte,
 AHV-/IV-Beiträge,
 persönliche Effekten,
 Leistungen zur Integration wie Berufsauslagen, Kosten für die externe
@@ -1297,8 +1245,7 @@ Alimente, Gerichtsverfahren, Schadenersatz und Genugtuung.
 8.2 Träger der Vollzugskosten bei Freiheitsstrafen und strafrechtlichen
 Massnahmen an Erwachsenen
 8.2.1 Eingewiesene mit Wohnsitz im Kanton Bern
-Art. 56
-Kanton
+Art. 56 Kanton
 1
 Wenn die eingewiesene Person ihren Wohnsitz im Kanton Bern hat, trägt der
 Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugskosten bei
@@ -1314,30 +1261,29 @@ ambulanten strafrechtlichen Massnahmen an Erwachsenen während des
 Vollzugs einer gleichzeitig ausgesprochenen Freiheitsstrafe,
 Tätigkeits-, Kontakt- und Rayonverboten an Erwachsenen.
 
-Art. 57
-Lastenausgleich Sozialhilfe
+Art. 57 Lastenausgleich Sozialhilfe
 1
 Wenn die eingewiesene Person ihren Wohnsitz im Kanton Bern hat, finanziert
 der Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugskosten folgender Formen des Freiheitsentzugs vor und führt diese dem Lastenausgleich Sozialhilfe zu:
 a
+b
+c
+d
 
 stationäre strafrechtliche Massnahmen an Erwachsenen, wenn durch das
 Gericht keine Freiheitsstrafe ausgesprochen wurde,
+stationäre strafrechtliche Massnahmen an Erwachsenen, die über die
+Dauer einer durch das Gericht gleichzeitig ausgesprochenen Freiheitsstrafe andauern,
+ambulante strafrechtliche Massnahmen an Erwachsenen, wenn durch das
+Gericht keine Freiheitsstrafe ausgesprochen oder deren Vollzug aufgeschoben wurde,
+Verwahrungen an Erwachsenen.
 
 25
 
 341.1
 
-b
-
-stationäre strafrechtliche Massnahmen an Erwachsenen, die über die
-Dauer einer durch das Gericht gleichzeitig ausgesprochenen Freiheitsstrafe andauern,
-c
-ambulante strafrechtliche Massnahmen an Erwachsenen, wenn durch das
-Gericht keine Freiheitsstrafe ausgesprochen oder deren Vollzug aufgeschoben wurde,
-d
-Verwahrungen an Erwachsenen.
 2
+
 Der Kanton prüft allfällige Rückerstattungsansprüche gegenüber Dritten,
 übernimmt das Inkasso und führt die Einnahmen dem Lastenausgleich Sozialhilfe zu.
 3
@@ -1364,26 +1310,22 @@ Verwahrungen an Erwachsenen,
 Tätigkeits-, Kontakt- und Rayonverboten an Erwachsenen.
 
 8.2.3 Gemeinsame Bestimmungen
-Art. 59
-Kostenbeteiligung der Eingewiesenen
+Art. 59 Kostenbeteiligung der Eingewiesenen
 1
 Erwachsene Eingewiesene haben sich im Rahmen des StGB angemessen an
 den Vollzugskosten von Freiheitsstrafen und strafrechtlichen Massnahmen zu
 beteiligen.
-Art. 60
-Kostentragung durch Dritte
+Art. 60 Kostentragung durch Dritte
 1
 Die Kostentragung durch Dritte bleibt vorbehalten.
+Art. 61 Konkordat über die Kostentragung
+1
+Der Beitritt zu einem Konkordat der Kantone über die Kostentragung beim
+Vollzug von Freiheitsstrafen und strafrechtlichen Massnahmen liegt in der abschliessenden Zuständigkeit des Grossen Rates.
 
 341.1
 
 26
-
-Art. 61
-Konkordat über die Kostentragung
-1
-Der Beitritt zu einem Konkordat der Kantone über die Kostentragung beim
-Vollzug von Freiheitsstrafen und strafrechtlichen Massnahmen liegt in der abschliessenden Zuständigkeit des Grossen Rates.
 
 8.3 Träger der Vollzugskosten bei anderen Formen des
 Freiheitsentzugs
@@ -1402,8 +1344,7 @@ der JStPO.
 Die Kostentragung durch Dritte bleibt vorbehalten.
 
 8.4 Träger der persönlichen Auslagen
-Art. 63
-Eingewiesene und subsidiäre Kostenträger
+Art. 63 Eingewiesene und subsidiäre Kostenträger
 1
 Eingewiesene tragen die persönlichen Auslagen.
 2
@@ -1433,17 +1374,16 @@ die Leistungserbringerin oder der Leistungserbringer Inkassobemühungen
 nachweist und
 die Forderung an den Kanton abgetreten wird.
 
-27
-
-341.1
-
-Art. 64
-
-Lastenausgleich Sozialhilfe bei Eingewiesenen mit Wohnsitz im
+Art. 64 Lastenausgleich Sozialhilfe bei Eingewiesenen mit Wohnsitz im
 Kanton Bern
 1
 Bei Eingewiesenen mit Wohnsitz im Kanton Bern beurteilt die für die Gewährung von Sozialhilfe zuständige Stelle das Gesuch der eingewiesenen Person
 auf wirtschaftliche Hilfe nach Massgabe der Sozialhilfegesetzgebung.
+
+27
+
+341.1
+
 2
 
 Wenn die zuständige Stelle wirtschaftliche Hilfe gewährt, obliegt ihr die Prüfung von Rückerstattungsansprüchen nach der Sozialhilfegesetzgebung, und
@@ -1478,41 +1418,43 @@ die Sicherheit und Ordnung,
 die Kosten.
 
 10. Schlussbestimmungen
-Art. 66
-Änderung von Erlassen
+Art. 66 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
-
-1)
-2)
-
-Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG)1),
-Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG)2),
-BSG 122.20
-BSG 152.01
-
-341.1
 3.
 4.
+
+15)
+
+Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG)15),
+Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
+und der Verwaltung (Organisationsgesetz, OrG)16),
+Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)17),
+Gesetz vom 16. Juni 2011 über freiheitsbeschränkende Massnahmen im
+Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG)18),
+
+BSG 122.20
+BSG 152.01
+17)
+BSG 271.1
+18)
+BSG 341.13
+16)
+
+341.1
 5.
 
 28
 
-Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 3),
-Gesetz vom 16. Juni 2011 über freiheitsbeschränkende Massnahmen im
-Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG)4),
-Gesundheitsgesetz vom 2. Dezember 1984 (GesG)5).
+Gesundheitsgesetz vom 2. Dezember 1984 (GesG)19).
 
-Art. 67
-Aufhebung eines Erlasses
+Art. 67 Aufhebung eines Erlasses
 1
 Das Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
 (SMVG) (BSG 341.1) wird aufgehoben.
-Art. 68
-Inkrafttreten
+Art. 68 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -1532,12 +1474,8 @@ Der Staatsschreiber: Auer
 RRB Nr. 739 vom 27. Juni 2018:
 Inkraftsetzung auf den 1. Dezember 2018
 
-3)
-4)
-5)
+19)
 
-BSG 271.1
-BSG 341.13
 BSG 811.01
 
 29
@@ -1569,6 +1507,8 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+09.03.2021
+09.03.2021
 
 Inkrafttreten
 01.12.2018
@@ -1594,6 +1534,8 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -1619,12 +1561,16 @@ Art. 51 Abs. 2
 Art. 51 Abs. 3
 Art. 52 Abs. 1
 Art. 54 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 2
 
 Änderung
 Erstfassung
 Titel geändert
 geändert
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1669,6 +1615,8 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+21-121
+21-121
 
 341.1
 
@@ -1682,6 +1630,8 @@ Art. 5 Abs. 1
 Art. 6
 Art. 6 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
 Art. 14 Abs. 5
 Art. 15 Abs. 1
 Art. 15 Abs. 4
@@ -1707,6 +1657,8 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+09.03.2021
+09.03.2021
 24.02.2021
 24.02.2021
 24.02.2021
@@ -1732,6 +1684,8 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 01.04.2021
 01.04.2021
 01.04.2021
@@ -1774,6 +1728,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-074
@@ -1782,6 +1738,8 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+21-121
+21-121
 21-020
 21-020
 21-020
