@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/183"
 title: "Ordinance of 27 February 2019 to the Federal Act on Protection against the Risks associated with Non-Ionising Radiation and with Sound (O-NIRSA)"
 short: "O-NIRSA"
 lang: "en"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20190601/en/xml/fedlex-data-admin-ch-eli-cc-2019-183-20190601-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>to the Federal Act on Protection against the Risks <br>associated w
 
 (O-NIRSA)
 
-of 27 February 2019 (Status as of 1 June 2019)
+of 27 February 2019 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -272,9 +272,9 @@ The FOPH shall enforce Section 3 concerning events involving laser radiation as 
 
 <sup>2</sup> It shall make enforcement aids available to the federal and cantonal enforcement bodies.
 
-###### Art. 25 Responsibilities of the Federal Customs Administration
+###### Art. 25 Responsibilities of the FOCBS
 
-The Federal Customs Administration shall enforce the prohibition on import and transit specified in Article 23 paragraph 1.
+The Federal Office for Customs and Border Security (FOCBS)[^5] shall enforce the prohibition on import and transit specified in Article 23 paragraph 1.
 
 ###### Art. 26 Fees
 
@@ -282,7 +282,7 @@ The Federal Customs Administration shall enforce the prohibition on import and t
 
 <sup>2</sup> No fees are charged for controls that do not reveal any non‑compliance.
 
-<sup>3</sup> Otherwise, the provisions of the General Fees Ordinance of 8 September 2004[^5] apply.
+<sup>3</sup> Otherwise, the provisions of the General Fees Ordinance of 8 September 2004[^6] apply.
 
 ###### Art. 27 Controls by the enforcement bodies and cooperation duties
 
@@ -296,9 +296,9 @@ The Federal Customs Administration shall enforce the prohibition on import and t
 
 ###### Art. 28 Repeal and amendment of other legislation
 
-<sup>1</sup> The Sound Levels and Laser Ordinance of 28 February 2007[^6] is repealed.
+<sup>1</sup> The Sound Levels and Laser Ordinance of 28 February 2007[^7] is repealed.
 
-<sup>2</sup> ...*[^7]*
+<sup>2</sup> ...*[^8]*
 
 ###### Art. 29 Transitional provisions
 
@@ -309,9 +309,9 @@ Operators of solariums must:
 - a. have equipped and operate their solariums in accordance with the requirements of this Ordinance one year at the latest after this Ordinance comes into force;
 - b. by 1 January 2022 at the latest have equipped their solariums in such a way, and operate them as of this date, such that they cannot be used by persons aged under 18.
 
-<sup>2</sup> Treatments as specified in Annex 2 Number 1 may continue to be carried out up to five years after this Ordinance comes into force without the certificate of competence specified in Article 5. In this regard, the use of Class 4 lasers and of high energetic pulsed non-coherent light sources which are commercialised as medical devices is governed by Annex 6 Number 1 letters b and c and Number 2 letters b and c of the Medical Devices Ordinance of 17 October 2001[^8] as amended on 24 March 2010[^9].
+<sup>2</sup> Treatments as specified in Annex 2 Number 1 may continue to be carried out up to five years after this Ordinance comes into force without the certificate of competence specified in Article 5. In this regard, the use of Class 4 lasers and of high energetic pulsed non-coherent light sources which are commercialised as medical devices is governed by Annex 6 Number 1 letters b and c and Number 2 letters b and c of the Medical Devices Ordinance of 17 October 2001[^9] as amended on 24 March 2010[^10].
 
-<sup>3</sup> Events involving laser radiation may continue to be conducted in accordance with the Sound Levels and Laser Ordinance of 28 February 2007<sup>[^10]</sup> for up to 18 months after this Ordinance comes into force.
+<sup>3</sup> Events involving laser radiation may continue to be conducted in accordance with the Sound Levels and Laser Ordinance of 28 February 2007<sup>[^11]</sup> for up to 18 months after this Ordinance comes into force.
 
 <sup>4</sup> Laser pointers of Classes 1M, 2M, 3R, 3B and 4 must be disposed of professionally within one year at the latest after this Ordinance comes into force. Their possession is permitted up to then, but it is prohibited to use them.
 
@@ -341,7 +341,7 @@ Annex 1
 
 The following settings must be available for each specific type of device and be easily adjustable on the device by the users:
 
-| Session series | Session | Irradiation time | Irradiation quantity<sup>[^11]</sup> | Waiting period before next treatment | % of maximum annual dose<sup>[^12]</sup> |
+| Session series | Session | Irradiation time | Irradiation quantity<sup>[^12]</sup> | Waiting period before next treatment | % of maximum annual dose<sup>[^13]</sup> |
 |---|---|---|---|---|---|
 | 1 | 1<sup>st</sup> session with non-tanned skin | Operator indication | max. 100 J/m<sup>2</sup> | 48 hours | Operator indication |
 |  | 2<sup>nd</sup> session with non-tanned skin | Operator indication min. 10 minutes | max. 250 J/m<sup>2</sup> | 48 hours | Operator indication |
@@ -516,7 +516,7 @@ Annex 3
 
 - 1.2.1
   During the scheduled performance of the event as well as in the case of malfunction, the laser radiation that attains the audience area:
-  - a. must not exceed the maximum permissible exposure (MPE) for the cornea, as specified in SN EN 60825–1:2014[^13], «Safety of laser products – Part 1: Equipment classification and requirements»;
+  - a. must not exceed the maximum permissible exposure (MPE) for the cornea, as specified in SN EN 60825–1:2014[^14], «Safety of laser products – Part 1: Equipment classification and requirements»;
   - b. must not exceed the level of 0.02 x MPE for the cornea, if the organiser cannot ensure that no instruments such as binoculars are used by the audience.
 - 1.2.2 Laser radiation must not strike reflective surfaces or objects in an uncontrolled manner.
 - 1.2.3 Laser devices, mirrors and targets must be securely mounted and capable of withstanding shocks, vibrations and wind forces.
@@ -622,7 +622,7 @@ Any person who organises an event involving electroacoustically amplified sound 
 
 2.2 notices are prominently displayed at the entrance to the event, informing the audience of the risk of hearing impairment associated with high sound levels;
 
-2.3 hearing protectors complying with SN EN 352–2:2002[^14], «Hearing protectors – General requirements – Part 2: Ear-plugs» are available free of charge;
+2.3 hearing protectors complying with SN EN 352–2:2002[^15], «Hearing protectors – General requirements – Part 2: Ear-plugs» are available free of charge;
 
 2.4 the average sound level is monitored during the event with a sound level meter, as specified in Number 5.2;
 
@@ -649,7 +649,7 @@ Any person who organises an event involving electroacoustically amplified sound 
   make available to the audience one or more audition respite areas:
   - a. in which the average sound level must not exceed 85 dB(A),
   - b. which make up at least 10 per cent of the total area provided for the audience at the event,
-  - c. which must be clearly marked and readily accessible to members of the audience throughout the event and, pursuant to the Ordinance of 28 October 2009[^15] on Protection against Passive Smoking, include a smoke-free zone of adequate size.
+  - c. which must be clearly marked and readily accessible to members of the audience throughout the event and, pursuant to the Ordinance of 28 October 2009[^16] on Protection against Passive Smoking, include a smoke-free zone of adequate size.
 
 ## 4 Events not involving electroacoustically amplified sound
 
@@ -669,14 +669,14 @@ Any person who organises an event involving sound that is not electroacousticall
 
 5.1.3 If the measurement point is not the same as the determination point, the exposures must be corrected accordingly, taking the following into account:
 
-- a. the difference in sound level between the measurement point and the determination point is calculated by means of a defined wide band signal (pink noise/programme simulation noise in accordance with IEC 60268–1:1985[^16], «Sound system equipment – Part 1: General») or by an equivalent method;
+- a. the difference in sound level between the measurement point and the determination point is calculated by means of a defined wide band signal (pink noise/programme simulation noise in accordance with IEC 60268–1:1985[^17], «Sound system equipment – Part 1: General») or by an equivalent method;
 - b. the determination point and sound level difference, and the method used, is recorded in writing;
 
 ## c. in the case of measurements not performed at the determination point, the limit applicable for the event is deemed to be complied with if the reading at the measurement point plus the sound level difference is less than or equal to the limit.
 
 ### 5.2 Measuring instruments
 
-- 5.2.1 For the cantonal enforcement bodies, the requirements for measuring instruments and for the accuracy classes of sound level meters are based on the FDJP Ordinance of 24 September 2010[^17] on Instruments for Sound Measurement.
+- 5.2.1 For the cantonal enforcement bodies, the requirements for measuring instruments and for the accuracy classes of sound level meters are based on the FDJP Ordinance of 24 September 2010[^18] on Instruments for Sound Measurement.
 - 5.2.2
   The measuring instruments of the organisers must be capable of:
   - a. measuring the A-weighted sound level LA;
@@ -702,16 +702,17 @@ The measuring equipment used to measure the sound level shall be operated with t
 [^2]: This standard can be consulted free of charge and purchased from the Swiss Association for Standardization, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
 [^3]: This standard can be consulted free of charge and purchased from the Swiss Association for Standardization, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
 [^4]: This standard can be consulted free of charge and purchased from the Swiss Association for Standardization, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
-[^5]: SR 172.041.1
-[^6]: [AS 2007 1307, 2010 4489 No I II, 2012 793]
-[^7]: The amendment may be consulted under AS 2019 999.
-[^8]: SR 812.213
-[^9]: AS 2007 1307, 2010 4489, 2012 793
-[^10]: AS 2007 1307
-[^11]: Weighted according to the erythema action spectrum of Standard SN EN 60335-2-27:2013, «Household and similar electrical appliances - Safety - Part 2-27: Particular requirements for appliances for skin exposure to ultraviolet and infrared radiation».
-[^12]: Weighted with the effect spectrum for non-melanocytic skin cancer SN EN 60335-2-27:2013, of Standard SN EN 60335-2-27:2013, «Household and similar electrical appliances - Safety - Part 2-27: Particular requirements for appliances for skin exposure to ultraviolet and infrared radiation».
-[^13]: This standard can be consulted free of charge and purchased from the Swiss Association for Standardization, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^5]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^6]: SR 172.041.1
+[^7]: [AS 2007 1307, 2010 4489, 2012 793]
+[^8]: The amendment may be consulted under AS 2019 999.
+[^9]: SR 812.213
+[^10]: AS 2007 1307, 2010 4489, 2012 793
+[^11]: AS 2007 1307
+[^12]: Weighted according to the erythema action spectrum of Standard SN EN 60335-2-27:2013, «Household and similar electrical appliances - Safety - Part 2-27: Particular requirements for appliances for skin exposure to ultraviolet and infrared radiation».
+[^13]: Weighted with the effect spectrum for non-melanocytic skin cancer SN EN 60335-2-27:2013, of Standard SN EN 60335-2-27:2013, «Household and similar electrical appliances - Safety - Part 2-27: Particular requirements for appliances for skin exposure to ultraviolet and infrared radiation».
 [^14]: This standard can be consulted free of charge and purchased from the Swiss Association for Standardization, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
-[^15]: SR 818.311
-[^16]: This standard, available in English and French, can be purchased from Electrosuisse, Luppmenstrasse 1, CH-8320 Fehraltorf, www.electrosuisse.ch, or consulted free of charge at the Federal Office of Public Health, Schwarzenburgstrasse 157, CH-3097 Liebefeld.
-[^17]: SR 941.210.1
+[^15]: This standard can be consulted free of charge and purchased from the Swiss Association for Standardization, Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^16]: SR 818.311
+[^17]: This standard, available in English and French, can be purchased from Electrosuisse, Luppmenstrasse 1, CH-8320 Fehraltorf, www.electrosuisse.ch, or consulted free of charge at the Federal Office of Public Health, Schwarzenburgstrasse 157, CH-3097 Liebefeld.
+[^18]: SR 941.210.1
