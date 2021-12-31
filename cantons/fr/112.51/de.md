@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194659/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 112.51
 Verordnung über die Namen der Gemeinden und deren
 Zugehörigkeit zu den Verwaltungsbezirken (NGBV)
-vom 24.11.2015 (Fassung in Kraft getreten am 01.01.2021)
+vom 24.11.2015 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 2 Abs. 2 der Verfassung des Kantons Freiburg vom
@@ -81,9 +81,10 @@ Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
 Art. 6
 Seebezirk
 1
-Der Seebezirk besteht aus folgenden siebzehn Gemeinden:
-Courgevaux, Courtepin, Cressier (FR), Fräschels, Galmiz, Gempenach,
-Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, MontVully, Muntelier, Murten, Ried bei Kerzers, Ulmiz.
+Der Seebezirk besteht aus folgenden fünfzehn Gemeinden:
+Courgevaux, Courtepin, Cressier (FR), Fräschels, Greng, Gurmels, Kerzers,
+Kleinbösingen, Meyriez, Misery-Courtion, Mont-Vully, Muntelier, Murten,
+Ried bei Kerzers, Ulmiz.
 Art. 7
 Glanebezirk
 1
@@ -217,11 +218,12 @@ ANHANG 1 – Historisiertes Gemeindeverzeichnis
 
 Art. A1-1 Gebietsaufteilung von Gemeinden
 1
-Die Gebietsaufteilung von Gemeinden hat folgende Mutation zur Folge:
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinden
-Grossen Rats –
-Form
+Die Gebietsaufteilung von Gemeinden hat folgende Mutation bewirkt:
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinden
+des Grossen
+Rats – Form
 
 Genehmigung
 des Grossen
@@ -238,18 +240,19 @@ Dekret
 
 Art. A1-2 Gemeindezusammenschlüsse
 1
-Die Gemeindzusammenschlüsse haben folgende Mutationen zur Folge:
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
+Die Gemeindezusammenschlüsse haben folgende Mutationen bewirkt:
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
 
 Genehmigung
 des Grossen
-Rats – Datum
+Rats - Datum
 
-ChavannesChavannessous-Orsonsous-Orsonnens, Granges- nens
-la-Battiaz
+Chavannes-sous- ChavannesOrsonnens, Gran- sous-Orsonges-la-Battiaz
+nens
 
 Beschluss
 
@@ -281,14 +284,15 @@ Semsales
 112.51
 
 Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
 
 Genehmigung
 des Grossen
-Rats – Datum
+Rats - Datum
 
 Ecublens,
 Eschiens, Villangeaux
@@ -301,7 +305,8 @@ Dekret
 
 06.02.1969
 
-Marly-leGrand, Marlyle-Petit
+Marly-le-Grand,
+Marly-le-Petit
 
 Marly
 
@@ -322,8 +327,7 @@ Dekret
 
 25.11.1969
 
-Neuhaus, Plas- Plasselb
-selb
+Neuhaus, Plasselb Plasselb
 
 01.01.1971
 
@@ -331,7 +335,7 @@ Dekret
 
 20.11.1970
 
-Illens, Rossens Rossens
+Illens, Rossens
 
 01.06.1972
 
@@ -339,10 +343,8 @@ Dekret
 
 04.05.1972
 
-Macconnens,
-Villarimboud
-
-Villarimboud
+Macconnens, Vil- Villarimboud
+larimboud
 
 01.01.1973
 
@@ -350,10 +352,8 @@ Dekret
 
 15.11.1972
 
-Courlevon,
-Coussiberlé
-
-Courlevon
+Courlevon, Cous- Courlevon
+siberlé
 
 15.02.1974
 
@@ -371,8 +371,7 @@ Dekret
 
 15.11.1974
 
-Chésalles,
-Marly
+Chésalles, Marly
 
 Marly
 
@@ -392,7 +391,9 @@ Dekret
 
 02.11.1976
 
-Ependes, Sales Ependes (FR)
+Ependes, Sales
+
+Ependes (FR)
 
 01.01.1977
 
@@ -402,14 +403,17 @@ Dekret
 
 Le Saulgy, Siviriez, Villaranon
 
+Siviriez
+
 01.01.1978
 
 Dekret
 
 10.05.1977
 
-Fuyens, Villaz- Villaz-SaintSaint-Pierre
-Pierre
+Fuyens, VillazSaint-Pierre
+
+Villaz-SaintPierre
 
 01.01.1978
 
@@ -417,8 +421,9 @@ Dekret
 
 17.11.1977
 
-Grossguschel- Guschelmuth
-muth, Kleinguschelmuth
+Grossguschelmuth, Kleinguschelmuth
+
+Guschelmuth
 
 01.01.1978
 
@@ -437,8 +442,7 @@ Dekret
 
 09.02.1978
 
-Les Glânes,
-Romont
+Les Glânes, Romont
 
 Romont (FR)
 
@@ -448,34 +452,18 @@ Dekret
 
 14.05.1980
 
+Nierlet-les-Bois,
+Ponthaux
+
+Ponthaux
+
 01.01.1981
 
 Dekret
 
 18.09.1980
 
-Siviriez
-
-Nierlet-lesPonthaux
-Bois, Ponthaux
-
-6
-
-112.51
-
-Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
-
-Genehmigung
-des Grossen
-Rats – Datum
-
-Montborget,
-Murist, La
-Vounaise
+Montborget, Murist, La Vounaise
 
 Murist
 
@@ -485,15 +473,35 @@ Dekret
 
 20.11.1980
 
-Formangueires, Lossy-Forman- 01.01.1982
+Formangueires,
 Lossy
+
+Lossy-Forman- 01.01.1982
 gueires
 
 Dekret
 
 10.11.1981
 
-Chandossel,
+Rossens
+
+6
+
+112.51
+
+Namen der Gemeinden – V
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
+
+Genehmigung
+des Grossen
+Rats - Datum
+
+Chandossel, Villarepos
+
 Villarepos
 
 01.01.1983
@@ -502,8 +510,10 @@ Dekret
 
 11.11.1982
 
-Bonnefontaine, Bonnefontaine
+Bonnefontaine,
 Montécu
+
+Bonnefontaine
 
 01.01.1989
 
@@ -511,8 +521,9 @@ Dekret
 
 23.11.1988
 
-Altavilla, Mur- Murten
-ten
+Altavilla, Murten
+
+Murten
 
 01.01.1991
 
@@ -520,8 +531,8 @@ Dekret
 
 14.11.1990
 
-Morlens, Vuar- Vuarmarens
-marens
+Morlens, Vuarma- Vuarmarens
+rens
 
 01.01.1991
 
@@ -532,13 +543,18 @@ Dekret
 Les Friques,
 Saint-Aubin
 
+Saint-Aubin
+(FR)
+
 01.01.1991
 
 Dekret
 
 06.02.1991
 
-Franex, Murist Murist
+Franex, Murist
+
+Murist
 
 01.01.1992
 
@@ -556,10 +572,8 @@ Dekret
 
 06.05.1993
 
-Chandon,
-Léchelles
-
-Léchelles
+Chandon, Léchel- Léchelles
+les
 
 01.09.1994
 
@@ -567,10 +581,9 @@ Dekret
 
 27.05.1994
 
-Farvagny-leGrand, Farvagny-le-Petit,
-Grenilles, Posat
-
-Farvagny
+Farvagny-leFarvagny
+Grand, Farvagnyle-Petit, Grenilles,
+Posat
 
 01.01.1996
 
@@ -578,9 +591,8 @@ Dekret
 
 14.11.1995
 
-Cormérod,
-Cournillens,
-Courtion, Misery
+Cormérod, Cournillens, Courtion,
+Misery
 
 Misery-Courti- 01.01.1997
 on
@@ -599,8 +611,7 @@ Dekret
 
 20.05.1997
 
-Corpataux,
-Magnedens
+Corpataux, Magnedens
 
 CorpatauxMagnedens
 
@@ -610,8 +621,7 @@ Dekret
 
 02.02.1999
 
-Gurmels,
-Kleingurmels
+Gurmels, Kleingurmels
 
 Gurmels
 
@@ -621,26 +631,7 @@ Dekret
 
 11.02.2000
 
-Villarepos
-
-Saint-Aubin
-(FR)
-
-7
-
-112.51
-
-Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
-
-Genehmigung
-des Grossen
-Rats – Datum
-
-Montagny-laVille, Montagny-les-Monts
+Montagny-laVille, Montagnyles-Monts
 
 Montagny (FR) 01.01.2000
 
@@ -648,10 +639,8 @@ Dekret
 
 11.02.2000
 
-Corsalettes,
-Grolley
-
-Grolley
+Corsalettes, Grol- Grolley
+ley
 
 01.01.2000
 
@@ -659,8 +648,9 @@ Dekret
 
 22.03.2000
 
-Marsens, Vuip- Marsens
-pens
+Marsens, Vuippens
+
+Marsens
 
 01.01.2001
 
@@ -668,15 +658,31 @@ Dekret
 
 11.02.2000
 
-Ecuvillens, Po- Hauterive (FR) 01.01.2001
-sieux
+Ecuvillens, Posieux
+
+Hauterive (FR) 01.01.2001
 
 Dekret
 
 17.10.2000
 
-Avry-surAvry
-Matran, Corjolens
+7
+
+112.51
+
+Namen der Gemeinden – V
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
+
+Genehmigung
+des Grossen
+Rats - Datum
+
+Avry-sur-Matran, Avry
+Corjolens
 
 01.01.2001
 
@@ -684,10 +690,8 @@ Dekret
 
 16.11.2000
 
-Lentigny,
-Lovens, Onnens
-
-La Brillaz
+Lentigny, Lovens, La Brillaz
+Onnens
 
 01.01.2001
 
@@ -695,9 +699,8 @@ Dekret
 
 16.11.2000
 
-Chavannessous-Orsonnens, Orsonnens, Villargiroud, Villarsiviriaux
-
-Villorsonnens
+Chavannes-sous- Villorsonnens
+Orsonnens, Orsonnens, Villargiroud, Villarsiviriaux
 
 01.01.2001
 
@@ -705,8 +708,8 @@ Dekret
 
 16.11.2000
 
-Maules, Roma- Sâles
-nens, RueyresTreyfayes,
+Maules, Romanens, RueyresTreyfayes, Sâles
+
 Sâles
 
 01.01.2001
@@ -715,11 +718,8 @@ Dekret
 
 14.12.2000
 
-Bionnens,
-Mossel, Ursy,
-Vauderens
-
-Ursy
+Bionnens, Mossel, Ursy
+Ursy, Vauderens
 
 01.01.2001
 
@@ -727,17 +727,14 @@ Dekret
 
 14.12.2000
 
-Gillarens, Promasens, Rue
-
-Rue
+Gillarens, Proma- Rue
+sens, Rue
 
 01.01.2001
 
 Dekret
 
 14.12.2000
-
-Albeuve, Lessoc, Montbovon, Neirivue
 
 Haut-Intyamon 01.01.2002
 
@@ -745,49 +742,61 @@ Dekret
 
 18.09.2001
 
+Albeuve, Lessoc,
+Montbovon, Neirivue
+
+Bonnefontaine,
+Le Mouret
+Essert,
+Montévraz, Oberried, Praroman,
+Zénauva
+
+01.01.2003
+
+Dekret
+
+17.09.2002
+
+Avry-devantPont-en-Ogoz
+Pont, Le Bry, Gumefens
+
+01.01.2003
+
+Dekret
+
+17.09.2002
+
+Gurmels, Guschelmuth, Liebistorf, Wallenbuch
+
+01.01.2003
+
+Dekret
+
+17.09.2002
+
+Gurmels
+
 8
 
 112.51
 
 Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
 
 Genehmigung
 des Grossen
-Rats – Datum
+Rats - Datum
 
-Bonnefontaine, Le Mouret
-Essert,
-Montévraz,
-Oberried, Praroman, Zénauva
-
-01.01.2003
-
-Dekret
-
-17.09.2002
-
-Avry-devantPont, Le Bry,
-Gumefens
-
-01.01.2003
-
-Dekret
-
-17.09.2002
-
-01.01.2003
-
-Dekret
-
-17.09.2002
-
-Les Ecasseys, Vuisternens01.01.2003
-Estévenens, La devant-Romont
-Joux, Lieffrens, La Magne, Sommentier, Villariaz,
+Les Ecasseys,
+Vuisternens01.01.2003
+Estévenens, La
+devant-Romont
+Joux, Lieffrens,
+La Magne, Sommentier, Villariaz,
 Vuisternensdevant-Romont
 
 Dekret
@@ -795,8 +804,8 @@ Dekret
 17.09.2002
 
 Estavayer-leLe Glèbe
-Gibloux, Rueyres-Saint-Laurent, Villarlod,
-Villarsel-leGibloux
+Gibloux, RueyresSaint-Laurent,
+Villarlod, Villarsel-le-Gibloux
 
 01.01.2003
 
@@ -804,10 +813,8 @@ Dekret
 
 14.11.2002
 
-Courtaman,
-Courtepin
-
-Courtepin
+Courtaman, Cour- Courtepin
+tepin
 
 01.01.2003
 
@@ -815,10 +822,9 @@ Dekret
 
 14.11.2002
 
-La Corbaz,
+La Corbaz, Cormagens, LossyFormangueires
+
 La Sonnaz
-Cormagens,
-Lossy-Formangueires
 
 01.01.2004
 
@@ -826,37 +832,18 @@ Dekret
 
 12.09.2003
 
+Mannens-Grandsivaz, Montagny
+
 Montagny (FR) 01.01.2004
 
 Dekret
 
 12.09.2003
 
-Pont-en-Ogoz
+Besencens, Fiaugères, SaintMartin
 
-Gurmels, Gu- Gurmels
-schelmuth, Liebistorf, Wallenbuch
-
-MannensGrandsivaz,
-Montagny
-
-9
-
-112.51
-
-Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
-
-Genehmigung
-des Grossen
-Rats – Datum
-
-Besencens, Fi- Saint-Martin
-augères, Saint- (FR)
-Martin
+Saint-Martin
+(FR)
 
 01.01.2004
 
@@ -867,14 +854,17 @@ Dekret
 Bouloz, Pont,
 Porsel
 
+Le Flon
+
 01.01.2004
 
 Dekret
 
 08.10.2003
 
-Enney, EstaBas-Intyamon
-vannens, Villars-sous-Mont
+Enney, Estavannens, Villarssous-Mont
+
+Bas-Intyamon
 
 01.01.2004
 
@@ -882,9 +872,10 @@ Dekret
 
 06.11.2003
 
-Chavannes-les- Siviriez
-Forts, Prezvers-Siviriez,
-Siviriez, Villaraboud
+Chavannes-lesForts, Prez-versSiviriez, Siviriez,
+Villaraboud
+
+Siviriez
 
 01.01.2004
 
@@ -893,29 +884,44 @@ Dekret
 06.11.2003
 
 La Neirigue,
-Vuisternens01.01.2004
 Vuisternensdevant-Romont
+
+Vuisternens01.01.2004
 devant-Romont
 
 Dekret
 
 06.11.2003
 
-Le Crêt, Grattavache, Progens
-
-Le Flon
-
-La Verrerie
-
-01.01.2004
-
 Dekret
 
 06.11.2003
 
-Aumont, Fras- Les Montets
-ses, Grangesde-Vesin,
-Montet (Broye)
+Le Crêt, Grattava- La Verrerie
+che, Progens
+
+01.01.2004
+
+9
+
+112.51
+
+Namen der Gemeinden – V
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
+
+Genehmigung
+des Grossen
+Rats - Datum
+
+Aumont, Frasses,
+Granges-deVesin, Montet
+(Broye)
+
+Les Montets
 
 01.01.2004
 
@@ -923,7 +929,7 @@ Dekret
 
 02.12.2003
 
-Berlens, Mézières
+Berlens, Mézières Mézières (FR)
 
 01.01.2004
 
@@ -931,8 +937,8 @@ Dekret
 
 02.12.2003
 
-Middes, Torny- Torny
-le-Grand
+Middes, Torny-le- Torny
+Grand
 
 01.01.2004
 
@@ -980,9 +986,7 @@ Dekret
 
 18.11.2004
 
-Chapelle
-(Broye), Cheiry
-
+Chapelle (Broye), Cheiry
 Cheiry
 
 01.01.2005
@@ -991,24 +995,9 @@ Dekret
 
 16.12.2004
 
-Mézières (FR)
+Praratoud, Surpierre
 
-10
-
-112.51
-
-Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
-
-Genehmigung
-des Grossen
-Rats – Datum
-
-Praratoud, Sur- Surpierre
-pierre
+Surpierre
 
 01.01.2005
 
@@ -1016,8 +1005,9 @@ Dekret
 
 16.12.2004
 
-Botterens, Vill- Botterens
-arbeney
+Botterens, Villarbeney
+
+Botterens
 
 01.01.2006
 
@@ -1025,8 +1015,9 @@ Dekret
 
 18.11.2004
 
-Bulle, La Tour- Bulle
-de-Trême
+Bulle, La Tourde-Trême
+
+Bulle
 
 01.01.2006
 
@@ -1034,8 +1025,9 @@ Dekret
 
 18.11.2004
 
-Esmonts, Vuar- Vuarmarens
-marens
+Esmonts, Vuarmarens
+
+Vuarmarens
 
 01.01.2006
 
@@ -1043,7 +1035,8 @@ Dekret
 
 16.03.2005
 
-Autavaux, Forel, Montbrelloz
+Autavaux, Forel,
+Montbrelloz
 
 Vernay
 
@@ -1053,10 +1046,8 @@ Dekret
 
 16.03.2005
 
-Agriswil, Ried
-bei Kerzers
-
-Ried bei Kerzers
+Agriswil, Ried bei Ried bei KerKerzers
+zers
 
 01.01.2006
 
@@ -1075,8 +1066,9 @@ Dekret
 
 21.06.2005
 
-Corbières, Vil- Corbières
-larvolard
+Corbières, Villarvolard
+
+Corbières
 
 01.01.2011
 
@@ -1084,8 +1076,7 @@ Gesetz
 
 12.11.2010
 
-Ursy, Vuarma- Ursy
-rens
+Ursy, Vuarmarens Ursy
 
 01.01.2012
 
@@ -1093,7 +1084,8 @@ Gesetz
 
 15.12.2010
 
-Estavayer-leLac, Font
+Estavayer-le-Lac,
+Font
 
 01.01.2012
 
@@ -1101,18 +1093,32 @@ Gesetz
 
 20.01.2011
 
-Büchslen, Mur- Murten
-ten
-
 01.01.2013
 
 Gesetz
 
 11.09.2012
 
-Cerniat, Charmey
+Estavayer-leLac
 
-Val-de-Charmey
+Büchslen, Murten Murten
+
+10
+
+112.51
+
+Namen der Gemeinden – V
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
+
+Genehmigung
+des Grossen
+Rats - Datum
+
+Cerniat, Charmey Val-de-Charmey
 
 01.01.2014
 
@@ -1120,9 +1126,8 @@ Gesetz
 
 09.10.2013
 
-CorpatauxMagnedens,
-Farvagny, Le
-Glèbe, Rossens, Vuisternens-en-Ogoz
+CorpatauxMagnedens, Farvagny, Le Glèbe,
+Rossens, Vuisternens-en-Ogoz
 
 Gibloux
 
@@ -1132,11 +1137,9 @@ Gesetz
 
 20.05.2015
 
-Courlevon,
-Jeuss, Lurtigen, Murten,
+Courlevon, Jeuss, Murten
+Lurtigen, Murten,
 Salvenach
-
-Murten
 
 01.01.2016
 
@@ -1144,33 +1147,17 @@ Gesetz
 
 20.05.2015
 
-Estavayer-leLac
-
-11
-
-112.51
-
-Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
-
-Genehmigung
-des Grossen
-Rats – Datum
-
-Domdidier,
-Belmont-Broye 01.01.2016
-Dompierre,
-Léchelles, Russy
+Domdidier, Dom- Belmont-Broye 01.01.2016
+pierre, Léchelles,
+Russy
 
 Gesetz
 
 20.05.2015
 
-Autafond, Bel- Belfaux
-faux
+Autafond, Belfaux
+
+Belfaux
 
 01.01.2016
 
@@ -1178,8 +1165,7 @@ Gesetz
 
 23.06.2015
 
-Bas-Vully,
-Haut-Vully
+Bas-Vully, HautVully
 
 Mont-Vully
 
@@ -1189,13 +1175,10 @@ Gesetz
 
 23.06.2015
 
-Bussy (FR),
-Estavayer-leLac, Morens
-(FR), Murist,
-Rueyres-lesPrés, Vernay,
-Vuissens
-
-Estavayer
+Bussy (FR), Esta- Estavayer
+vayer-le-Lac, Morens (FR), Murist,
+Rueyres-les-Prés,
+Vernay, Vuissens
 
 01.01.2017
 
@@ -1205,18 +1188,14 @@ Gesetz
 
 Surpierre, Villeneuve (FR)
 
-Surpierre
-
 01.01.2017
 
 Gesetz
 
 13.10.2015
 
-Chésopelloz,
-Corminbœuf
-
-Corminbœuf
+Chésopelloz, Cor- Corminbœuf
+minbœuf
 
 01.01.2017
 
@@ -1224,9 +1203,7 @@ Gesetz
 
 16.12.2015
 
-Oberschrot,
-Plaffeien,
-Zumholz
+Oberschrot, Plaffeien, Zumholz
 
 Plaffeien
 
@@ -1236,9 +1213,9 @@ Gesetz
 
 16.12.2015
 
-Barberêche,
-Courtepin
-Courtepin, Villarepos, Wallenried
+Barberêche, Cour- Courtepin
+tepin, Villarepos,
+Wallenried
 
 01.01.2017
 
@@ -1246,8 +1223,7 @@ Gesetz
 
 16.12.2015
 
-Châbles, Chey- Cheyresres
-Châbles
+Châbles, Cheyres
 
 01.01.2017
 
@@ -1255,10 +1231,8 @@ Gesetz
 
 16.12.2015
 
-Corserey,
-Noréaz, Prezvers-Noréaz
-
-Prez
+Corserey, Noréaz, Prez
+Prez-vers-Noréaz
 
 01.01.2020
 
@@ -1266,8 +1240,8 @@ Dekret
 
 25.06.2019
 
-La Folliaz, Vil- Villaz
-laz-Saint-Pierre
+La Folliaz, Villaz- Villaz
+Saint-Pierre
 
 01.01.2020
 
@@ -1275,8 +1249,27 @@ Dekret
 
 25.06.2019
 
-Alterswil, St.
-Antoni, Tafers
+Surpierre
+
+CheyresChâbles
+
+11
+
+112.51
+
+Namen der Gemeinden – V
+Name der früheren Name der neuen Inkrafttreten Genehmigung
+Gemeinde
+Gemeinde
+des Grossen
+Rats - Form
+
+Genehmigung
+des Grossen
+Rats - Datum
+
+Alterswil, St. An- Tafers
+toni, Tafers
 
 01.01.2021
 
@@ -1284,25 +1277,9 @@ Dekret
 
 17.12.2019
 
-Tafers
+Arconciel, Ependes, Senèdes
 
-12
-
-112.51
-
-Namen der Gemeinden – V
-Name der früName der neuen Inkrafttreten Genehmigung des
-heren Gemeinde Gemeinde
-Grossen Rats –
-Form
-
-Genehmigung
-des Grossen
-Rats – Datum
-
-Arconciel,
 Bois-d'Amont
-Ependes, Senèdes
 
 01.01.2021
 
@@ -1312,24 +1289,43 @@ Dekret
 
 Cheiry, Surpierre
 
+Surpierre
+
 01.01.2021
 
 Dekret
 
 27.05.2020
 
-Surpierre
+Clavaleyres, Mur- Murten
+ten
+
+01.01.2022
+
+Dekret
+
+24.05.2019
+
+Galmiz, Gempenach, Murten
+
+01.01.2022
+
+Dekret
+
+23.03.2021
+
+Murten
 
 Art. A1-3 Namensänderungen von Gemeinden
 1
-Die Namensänderungen von Gemeinden haben folgende Mutationen zur
-Folge:
+Die Namensänderungen von Gemeinden haben folgende Mutationen bewirkt:
 Früherer Name
 der Gemeinde
 
-Neuer Name der Inkrafttreten Genehmigung des
+Neuer Name der Inkrafttreten Genehmigung
 Gemeinde
-Staatsrats – Form
+des Staatsrats –
+Form
 
 Genehmigung
 des Staatsrats –
@@ -1359,12 +1355,49 @@ Beschluss
 
 24.05.1977
 
+Art. A1-4 Zugang von Gebiet
+1
+Der Zugang eines neuen Gebiets zum Kanton Freiburg hat folgende Mutation bewirkt:
+
+12
+
+112.51
+
+Namen der Gemeinden – V
+Name der Gemein- Vormals Teil
+de
+des Gebiets des
+Kantons
+
+Interkantonale
+Abkommen
+
+Clavaleyres
+
+GebietsändeBundesbe01.01.2022
+rungskonkordat schluss vom
+vom
+18.12.2020
+12.03.2019
+(AS 2021 243)
+(SGF 112.8)
+und Vereinbarung vom
+26.05.2021
+(SGF 112.9)
+
+Bern
+
+Genehmigung
+des Bundes
+
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 
 …
 
 13
+
+Inkrafttreten
 
 112.51
 
@@ -1400,6 +1433,31 @@ Art. 4 Abs. 1
 Art. 8 Abs. 1
 Anhang 1
 
+28.06.2021
+28.06.2021
+28.06.2021
+28.06.2021
+
+Art. 6 Abs. 1
+Art. A1-1 Abs. 1
+Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1, Tabelle, "Genehmigung
+des Grossen Rats Form"
+Art. A1-2 Abs. 1, Tabelle, "Genehmigung
+des Grossen Rats Datum"
+Art. A1-2 Abs. 1, Tabelle, "Clavaleyres,
+Murten"
+Art. A1-2 Abs. 1, Tabelle, "Galmiz, Gempenach, Murten"
+Art. A1-3 Abs. 1
+Art. A1-4
+
+28.06.2021
+
+28.06.2021
+28.06.2021
+28.06.2021
+28.06.2021
+
 Änderungstyp
 Grunderlass
 geändert
@@ -1414,6 +1472,10 @@ geändert
 geändert
 geändert
 Titel und Inhalt geändert
+geändert
+geändert
+geändert
+umbenannt
 
 Inkrafttreten
 01.01.2016
@@ -1445,6 +1507,43 @@ Quelle (ASF seit 2002)
 2020_091
 2020_091
 
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+2021_084
+2021_084
+2021_084
+2021_084
+
+umbenannt
+
+01.01.2022
+
+2021_084
+
+eingefügt
+
+01.01.2022
+
+2021_084
+
+eingefügt
+
+01.01.2022
+
+2021_084
+
+geändert
+eingefügt
+
+01.01.2022
+01.01.2022
+
+2021_084
+2021_084
+
 Inkrafttreten
 01.01.2016
 01.01.2017
@@ -1453,11 +1552,9 @@ Inkrafttreten
 01.01.2017
 01.01.2021
 01.01.2017
+01.01.2022
 01.01.2020
 01.01.2017
-01.01.2021
-01.01.2017
-01.01.2020
 01.01.2021
 
 Quelle (ASF seit 2002)
@@ -1468,11 +1565,9 @@ Quelle (ASF seit 2002)
 2016_134
 2020_091
 2016_134
+2021_084
 2019_067
 2016_134
-2020_091
-2016_134
-2019_067
 2020_091
 
 Änderungstabelle – Nach Artikel
@@ -1484,12 +1579,10 @@ Art. 3 Abs. 1
 Art. 4
 Art. 4 Abs. 1
 Art. 6
+Art. 6 Abs. 1
 Art. 7 Abs. 1
 Art. 8
 Art. 8 Abs. 1
-Anhang 1
-Anhang 1
-Anhang 1
 
 Änderungstyp
 Grunderlass
@@ -1502,9 +1595,7 @@ geändert
 geändert
 geändert
 geändert
-Inhalt geändert
-Inhalt geändert
-Titel und Inhalt geändert
+geändert
 
 Beschluss
 24.11.2015
@@ -1514,11 +1605,98 @@ Beschluss
 31.10.2016
 17.08.2020
 31.10.2016
+28.06.2021
 27.08.2019
 31.10.2016
 17.08.2020
+
+14
+
+112.51
+
+Namen der Gemeinden – V
+Berührtes Element
+Art. A1-1 Abs. 1
+Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1, Tabelle, "Genehmigung
+des Grossen Rats Form"
+Art. A1-2 Abs. 1, Tabelle, "Genehmigung
+des Grossen Rats Datum"
+Art. A1-2 Abs. 1, Tabelle, "Clavaleyres,
+Murten"
+Art. A1-2 Abs. 1, Tabelle, "Galmiz, Gempenach, Murten"
+Art. A1-3 Abs. 1
+Art. A1-4
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderungstyp
+geändert
+geändert
+umbenannt
+
+Beschluss
+28.06.2021
+28.06.2021
+28.06.2021
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_084
+2021_084
+2021_084
+
+umbenannt
+
+28.06.2021
+
+01.01.2022
+
+2021_084
+
+eingefügt
+
+28.06.2021
+
+01.01.2022
+
+2021_084
+
+eingefügt
+
+28.06.2021
+
+01.01.2022
+
+2021_084
+
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Titel und Inhalt geändert
+
+28.06.2021
+28.06.2021
 31.10.2016
 27.08.2019
 17.08.2020
 
-14
+01.01.2022
+01.01.2022
+01.01.2017
+01.01.2020
+01.01.2021
+
+2021_084
+2021_084
+2016_134
+2019_067
+2020_091
+
+15
