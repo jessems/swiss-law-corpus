@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-680-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-680-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur le transport de voyageurs**<sup>[^1]∗</sup>**
 
 (LTV)
 
-du 20 mars 2009[^2] (Etat le 1<sup>er</sup> janvier 2021)
+du 20 mars 2009[^2] (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -122,7 +122,7 @@ L’entreprise doit prouver:
 
 <sup>3</sup>
 
-L’OFT retire la concession ou l’autorisation après consultation des cantons concernés, sans indemnisation, entièrement ou partiellement, dans les cas suivants:
+L’OFT retire la concession ou l’autorisation après consultation des cantons concer-nés, sans indemnisation, entièrement ou partiellement, dans les cas suivants:
 
 - a. l’entreprise n’exerce pas ou n’exerce que partiellement les droits qui lui sont conférés;
 - b. les conditions d’octroi ne sont plus remplies;
@@ -437,19 +437,19 @@ Il incombe à l’expéditeur:
 
 ###### Art. 28 Indemnisation des coûts non couverts des prestations de transport commandées[^32]
 
-<sup>1</sup> Pour la prestation du transport régional de voyageurs qu’ils commandent conjointement, la Confédération et les cantons (commanditaires) indemnisent les entreprises pour les coûts non couverts selon les comptes planifiés.[^33]
+<sup>1</sup> Pour la prestation du transport régional de voyageurs qu’ils commandent conjointe-ment, la Confédération et les cantons (commanditaires) indemnisent les entreprises pour les coûts non couverts selon les comptes planifiés.[^33]
 
-<sup>1bis</sup> Pour l’année 2020, ils indemnisent en outre, dans la proportion des parts fixées conformément à l’art. 30, les entreprises pour les pertes qui subsistent après dissolution de la réserve spéciale visée à l’art. 36, al. 2. Les autres réserves des entreprises ne sont pas prises en considération. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^34]
+<sup>1bis</sup> Pour les années 2020 et 2021, ils indemnisent en outre, dans la proportion des parts fixées conformément à l’art. 30, les entreprises pour les pertes qui subsistent après dissolution de la réserve spéciale visée à l’art. 36, al. 2. Les autres réserves des entreprises ne sont pas prises en considération. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^34]
 
 <sup>2</sup> Le trafic local et les lignes sans fonction de desserte sont exclus des prestations fédérales.
 
-<sup>2bis</sup> Pour l’année 2020, en dérogation à l’al. 2, la Confédération verse des indemnités au titre du trafic local à hauteur du tiers des pertes financières dues au COVID-19. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^35]
+<sup>2bis</sup> Pour les années 2020 et 2021, en dérogation à l’al. 2, la Confédération verse des indemnités au titre du trafic local à hauteur du tiers des pertes financières dues au COVID-19. L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.[^35]
 
 <sup>3</sup> La Confédération prend intégralement en charge les coûts non couverts planifiés des prestations d’importance nationale qu’elle commande. Elle peut indemniser les coûts de prestations relatives à l’offre de transport lorsque celles-ci servent à toutes les entreprises ou sont à leur disposition.[^36]
 
 <sup>4</sup> La Confédération, les cantons et les communes peuvent commander d’autres offres, des améliorations de l’offre ou des réductions de tarif. Ils supportent les coûts non couverts de ces offres, tels qu’ils résultent du compte planifié.
 
-<sup>5</sup> ...[^37]
+<sup>5</sup> …[^37]
 
 ###### Art. 28a[^38] Offres touristiques
 
@@ -459,18 +459,12 @@ Il incombe à l’expéditeur:
 
 Les aides financières de la Confédération présupposent que:
 
-- a. les pertes financières dues au COVID-19 subies entre le 1<sup>er</sup> mars et le 30 septembre 2020 dépassent le bénéfice net généré par l’entreprise au cours des exercices 2017 à 2019, déduction faite de toutes les réserves;
-- b. l’entreprise ne verse pas de dividendes pour les exercices 2020 et 2021.
+- a. les pertes financières dues au COVID-19 subies pendant la période du 1<sup>er</sup> mars 2020 au 31 décembre 2021 sont supérieures à un tiers des réserves constituées au cours des exercices 2017 à 2019;
+- b. l’entreprise ne verse pas de dividendes pour les exercices 2020, 2021 et 2022.
 
 <sup>3</sup> L’aide financière fédérale s’élève à 80 % du soutien cantonal.
 
-###### Art. 28b[^39] Chargement d’automobiles
-
-<sup>1</sup> Afin de compenser les pertes financières dues au COVID-19 dans le domaine du chargement d’automobiles, la Confédération peut participer au financement de celui-ci pour les années 2020 et 2021.
-
-<sup>2</sup> Les aides financières de la Confédération sont octroyées à fonds perdus.
-
-<sup>3</sup> Elles sont octroyées à condition que l’entreprise ne verse aucun dividende pour les exercices 2020 et 2021.
+###### Art. 28b[^39]
 
 ###### Art. 29 Conditions
 
@@ -725,7 +719,7 @@ Après avoir consulté les cantons, l’OFT peut ordonner des mesures afin d’a
 
 <sup>2</sup> Lorsque les recettes et les prestations financières fournies par la Confédération et les cantons dépassent les dépenses globales d’un secteur de transport bénéficiant d’indemnités, l’entreprise affecte au moins deux tiers de cet excédent à une réserve spéciale destinée à couvrir les futurs déficits des secteurs indemnisés. Si cette réserve spéciale atteint 25 % du chiffre d’affaires annuel des secteurs bénéficiant d’indemnités ou si elle atteint 12 millions de francs, le bénéfice est à la libre disposition de l’entreprise.
 
-<sup>2bis</sup> En dérogation à l’al. 2, l’excédent est attribué dans sa totalité à la réserve spéciale en 2020 et en 2021. Les entreprises qui reçoivent une indemnité supplémentaire pour l’année 2020 au titre de l’art. 28, al. 1<sup>bis</sup> et 2<sup>bis</sup>, ne peuvent pas distribuer de dividendes au titre des exercices 2020 et 2021.[^68]
+<sup>2bis</sup> En dérogation à l’al. 2, l’excédent est attribué dans sa totalité à la réserve spéciale en 2020 et en 2021. Les entreprises qui reçoivent une indemnité supplémentaire pour les années 2020 et 2021 au titre de l’art. 28, al. 1<sup>bis</sup> ou 2<sup>bis</sup>, ne peuvent pas distribuer de dividendes au titre des exercices 2020, 2021 et 2022.[^68]
 
 <sup>3</sup> Si l’entreprise cesse son activité dans les secteurs de transport bénéficiant d’indemnités, elle doit dissoudre la réserve spéciale.
 
@@ -877,7 +871,7 @@ Après avoir procédé à un examen fondé sur le principe de la proportionnalit
 
 ###### Art. 54 Traitement des données par les concessionnaires
 
-<sup>1</sup> Pour leurs activités relevant de la concession et de l’autorisation, les entreprises sont soumises aux art. 16 à 25<sup>bis</sup> de la loi féderale du 19 juin 1992 sur la protection des données (LPD)[^80]. Si elles agissent selon le droit privé, elles sont assujetties aux art. 12 à 15 LPD.
+<sup>1</sup> Pour leurs activités relevant de la concession et de l’autorisation, les entreprises sont soumises aux art. 16 à 25<sup>bis</sup> de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^80]. Si elles agissent selon le droit privé, elles sont assujetties aux art. 12 à 15 LPD.
 
 <sup>2</sup> Les entreprises peuvent traiter des données sensibles et des profils de la personnalité si cela est nécessaire au transport des voyageurs ou à l’exploitation ou encore à la sécurité des voyageurs, de l’exploitation ou de l’infrastructure. Il en va de même des tiers qui assurent des tâches incombant à l’entreprise titulaire d’une concession ou d’une autorisation au sens des art. 6 à 8. L’entreprise répond du respect de la législation sur la protection des données.
 
@@ -1039,11 +1033,11 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010<br>Art. 29, al. 1, l
 [^31]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
 [^32]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
 [^33]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
-[^34]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
-[^35]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la cri-se du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^34]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19 (RO 2020 3825; FF 2020 6493). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Prolongation du soutien aux transports publics durant la crise du COVID-19), en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 877; FF 2021 2614).
+[^35]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la cri-se du COVID-19 (RO 2020 3825; FF 2020 6493). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Prolongation du soutien aux transports publics durant la crise du COVID-19), en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 877; FF 2021 2614).
 [^36]: Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
 [^37]: Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^38]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
+[^38]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19 (RO 2020 3825; FF 2020 6493). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Prolongation du soutien aux transports publics durant la crise du COVID-19), en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 877; FF 2021 2614).
 [^39]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493).
 [^40]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
 [^41]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er mars 2018 (RO 2018 869; FF 2016 8553).
@@ -1073,7 +1067,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010<br>Art. 29, al. 1, l
 [^65]: Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 [^66]: RS 742.101
 [^67]: RS 220
-[^68]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021 (RO 2020 3825; FF 2020 6493)
+[^68]: Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutien des transports publics durant la crise du COVID-19 (RO 2020 3825; FF 2020 6493). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Prolongation du soutien aux transports publics durant la crise du COVID-19), en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 877; FF 2021 2614).
 [^69]: Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 [^70]: Nouvelle teneur selon le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 [^71]: Erratum de la CdR de l’Ass. féd. du 31 août 2016, publié le 13 sept. 2016, ne concerne que le texte allemand (RO 2016 3169).

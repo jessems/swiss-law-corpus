@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Bundesgesetz vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)"
 short: "PBG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2009-680-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-680-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Personenbeförderung
 
 (Personenbeförderungsgesetz, PBG)
 
-vom 20. März 2009[^1] (Stand am 1. Januar 2021)
+vom 20. März 2009[^1] (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -440,17 +440,17 @@ Die absendende Person muss:
 
 <sup>1</sup> Bund und Kantone (Besteller) gelten den Unternehmen die laut Planrechnung ungedeckten Kosten des von ihnen gemeinsam bestellten Angebotes des regionalen Personenverkehrs ab.[^31]
 
-<sup>1bis</sup> Zudem gelten sie den Unternehmen für das Jahr 2020 die nach Auflösung der Spezialreserve nach Artikel 36 Absatz 2 verbleibenden Verluste im Verhältnis ihrer nach Artikel 30 festgelegten Anteile ab. Die anderen Reserven der Unternehmen werden nicht angerechnet. Die Abgeltung erfolgt aufgrund der Linienerfolgsrechnungen der Unternehmen.[^32]
+<sup>1bis</sup> Zudem gelten sie den Unternehmen für die Jahre 2020 und 2021 die nach Auflösung der Spezialreserve nach Artikel 36 Absatz 2 verbleibenden Verluste im Verhältnis ihrer nach Artikel 30 festgelegten Anteile ab. Die anderen Reserven der Unternehmen werden nicht angerechnet. Die Abgeltung erfolgt aufgrund der Linienerfolgsrechnungen der Unternehmen.[^32]
 
 <sup>2</sup> Angebote des Ortsverkehrs sowie Angebote ohne Erschliessungsfunktion sind von Bundesleistungen ausgeschlossen.
 
-<sup>2bis</sup> Für das Jahr 2020 richtet der Bund in Abweichung von Absatz 2 Abgeltungen in Höhe eines Drittels der Covid-19-bedingten finanziellen Verluste an den Ortsverkehr aus. Die Abgeltung erfolgt aufgrund der Linienerfolgsrechnungen der Unternehmen.[^33]
+<sup>2bis</sup> Für die Jahre 2020 und 2021 richtet der Bund in Abweichung von Absatz 2 Abgeltungen in Höhe eines Drittels der Covid-19-bedingten finanziellen Verluste an den Ortsverkehr aus. Die Abgeltung erfolgt aufgrund der Linienerfolgsrechnungen der Unternehmen.[^33]
 
 <sup>3</sup> Der Bund trägt allein die laut Planrechnung ungedeckten Kosten der von ihm bestellten Verkehrsangebote von nationaler Bedeutung. Er kann die Kosten von Leistungen im Zusammenhang mit dem Verkehrsangebot abgelten, wenn diese allen Unternehmen dienen oder offenstehen.[^34]
 
 <sup>4</sup> Bund, Kantone und Gemeinden können weitere Angebote oder Angebotsverbesserungen oder Tariferleichterungen bestellen. Sie tragen die laut Planrechnung ungedeckten Kosten dieser Angebote.
 
-<sup>5</sup> ...[^35]
+<sup>5</sup> …[^35]
 
 ###### Art. 28a[^36] Touristische Angebote
 
@@ -460,18 +460,12 @@ Die absendende Person muss:
 
 Finanzhilfen des Bundes setzen voraus, dass:
 
-- a. die COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis zum 30. September 2020 nach Abzug aller Reserven den in den Geschäftsjahren 2017–2019 erzielten Reingewinn des Unternehmens übersteigen;
-- b. das Unternehmen für die Geschäftsjahre 2020 und 2021 keine Dividenden ausschüttet.
+- a. die Covid-19-bedingten finanziellen Verluste in der Zeit vom 1. März 2020 bis 31. Dezember 2021 grösser sind als ein Drittel der Reserven, die in den Geschäftsjahren 2017–2019 gebildet wurden;
+- b. das Unternehmen für die Geschäftsjahre 2020, 2021 und 2022 keine Dividenden ausschüttet.
 
 <sup>3</sup> Die Finanzhilfe des Bundes beträgt 80 Prozent des Beitrags des Kantons.
 
-###### Art. 28b[^37] Autoverlad
-
-<sup>1</sup> Um die Covid-19-bedingten finanziellen Ausfälle beim Autoverlad zu kompensieren, kann sich der Bund in den Jahren 2020 und 2021 an dessen Finanzierung beteiligen.
-
-<sup>2</sup> Finanzhilfen des Bundes werden à fonds perdu gewährt.
-
-<sup>3</sup> Sie setzen voraus, dass das Unternehmen für die Geschäftsjahre 2020 und 2021 keine Dividenden ausschüttet.
+###### Art. 28b[^37]
 
 ###### Art. 29 Voraussetzungen
 
@@ -505,15 +499,15 @@ Die Bundesversammlung beschliesst für die Abgeltung der ungedeckten Kosten des 
 
 ###### Art. 31[^40] Finanzhilfen
 
-<sup>1</sup> Bei Investitionen im Verkehrsbereich eines Unternehmens kann der Bund der Gläubigerin gegenüber eine Garantie abgeben, wenn dies im Interesse der Besteller ist. Das BAV regelt die Form und die Bedingungen der Garantie im Einzelnen.
+<sup>1</sup> Bei Investitionen im Verkehrsbereich eines Unternehmens kann der Bund der Gläubigerin eine Bürgschaft gewähren, wenn dies im Interesse der Besteller ist. Das BAV regelt die Form und die Bedingungen der Bürgschaft im Einzelnen.[^41]
 
 <sup>2</sup> Der Bund kann in besonderen Fällen, insbesondere um neuartige Lösungen zu fördern, an die Beschaffung von Fahrzeugen und an die Erstellung von Anlagen und Einrichtungen Beiträge leisten sowie unverzinsliche Darlehen gewähren.
 
 <sup>3</sup> Er kann zur Finanzierung von Ersatz- und Erneuerungsinvestitionen im Verkehrsbereich die rückzahlbaren Darlehen in bedingt rückzahlbare Darlehen umwandeln oder deren Rückzahlungen sistieren.
 
-<sup>4</sup> Die bedingt rückzahlbaren Darlehen des Bundes können unter Vorbehalt der notwendigen aktienrechtlichen Beschlüsse in Eigenkapital umgewandelt werden, insbesondere um die Beteiligung an notwendigen Bilanzsanierungen zu ermöglichen.[^41]
+<sup>4</sup> Die bedingt rückzahlbaren Darlehen des Bundes können unter Vorbehalt der notwendigen aktienrechtlichen Beschlüsse in Eigenkapital umgewandelt werden, insbesondere um die Beteiligung an notwendigen Bilanzsanierungen zu ermöglichen.[^42]
 
-###### Art. 31a[^42] Verkehrsangebot und Bestellverfahren
+###### Art. 31a[^43] Verkehrsangebot und Bestellverfahren
 
 <sup>1</sup> Das Verkehrsangebot und die Abgeltung im regionalen Personenverkehr werden aufgrund von Planrechnungen der Unternehmen im Voraus von den Bestellern und dem Unternehmen in einer schriftlichen Angebotsvereinbarung festgelegt. Die Planrechnungen sind auf bestehende Zielvereinbarungen oder Vergabevereinbarungen abzustützen.
 
@@ -521,7 +515,7 @@ Die Bundesversammlung beschliesst für die Abgeltung der ungedeckten Kosten des 
 
 <sup>3</sup>
 
-Bei der Festlegung des Verkehrsangebotes und der Abgeltung werden in erster Linie die Nachfrage und die bestehende Infrastruktur berücksichtigt.[^43] Weiter werden insbesondere in Betracht gezogen:
+Bei der Festlegung des Verkehrsangebotes und der Abgeltung werden in erster Linie die Nachfrage und die bestehende Infrastruktur berücksichtigt.[^44] Weiter werden insbesondere in Betracht gezogen:
 
 - a. eine angemessene Grunderschliessung;
 - b. Anliegen der Regionalpolitik, insbesondere die Bedürfnisse der wirtschaftlichen Entwicklung der Rand- und Berggebiete;
@@ -542,11 +536,11 @@ Die Angebotsvereinbarung regelt insbesondere:
 
 <sup>6</sup> Können sich Besteller und Unternehmen bei der Aushandlung oder Anwendung einer Angebotsvereinbarung nicht einigen, so legt das BAV das Verkehrsangebot und die Abgeltung unter Berücksichtigung der Grundsätze von Absatz 3 fest.
 
-###### Art. 31b[^44] Periodizität des Bestellverfahrens
+###### Art. 31b[^45] Periodizität des Bestellverfahrens
 
 Das Bestellverfahren wird alle zwei Jahre durchgeführt. Das BAV stimmt das Bestellverfahren mit der Fahrplanperiode ab.
 
-###### Art. 31c[^45] Ausschreibungsplanung
+###### Art. 31c[^46] Ausschreibungsplanung
 
 <sup>1</sup> Die Besteller legen ihre Planung der Ausschreibungen im regionalen Personenverkehr auf der Strasse und auf der Schiene, insbesondere die Gründe und den Zeitpunkt der Ausschreibung eines Verkehrsangebotes, in einer Ausschreibungsplanung fest. Dabei berücksichtigen sie in ihren Überlegungen die lokalen und regionalen Erfordernisse und Bedürfnisse. Sie nehmen darin auch Linien auf, die sie gemeinsam ausschreiben, jedoch nicht gemeinsam bestellen.
 
@@ -554,9 +548,9 @@ Das Bestellverfahren wird alle zwei Jahre durchgeführt. Das BAV stimmt das Best
 
 <sup>3</sup> Die Ausschreibungsplanung ist für die Behörden verbindlich. Sie kann nicht mit Beschwerde angefochten werden.
 
-# 6a. Abschnitt: Bestelltes Verkehrsangebot: Ausschreibungsverfahren[^46]
+# 6a. Abschnitt: Bestelltes Verkehrsangebot: Ausschreibungsverfahren[^47]
 
-###### Art. 32[^47] Ausschreibung
+###### Art. 32[^48] Ausschreibung
 
 <sup>1</sup> Die Besteller schreiben im gegenseitigen Einvernehmen Angebote des gemeinsam bestellten regionalen Personenverkehrs auf der Strasse aus.
 
@@ -578,7 +572,7 @@ Sie schreiben diese Angebote nicht aus, wenn:
 
 <sup>5</sup> Die Besteller können auch dann gemeinsam Verkehrsangebote ausschreiben, wenn diese nur von den Kantonen ohne Bundesbeteiligung bestellt werden.
 
-###### Art. 32a[^48] Ausschreibung von Verkehrsangeboten mit Linienabschnitten<br>in Nachbarstaaten
+###### Art. 32a[^49] Ausschreibung von Verkehrsangeboten mit Linienabschnitten<br>in Nachbarstaaten
 
 <sup>1</sup> Ausschreibungen von Verkehrsangeboten mit im Nachbarstaat liegenden Linienabschnitten werden mit den Ausschreibungsverfahren dieses Staates koordiniert.
 
@@ -586,13 +580,13 @@ Sie schreiben diese Angebote nicht aus, wenn:
 
 <sup>3</sup> Liegt keine Vereinbarung vor, so kann das BAV auf eine Ausschreibung verzichten und das Angebot bei dem Unternehmen bestellen, das im Ausschreibungsverfahren für den im Nachbarstaat liegenden Linienabschnitt gesiegt hat.
 
-###### Art. 32b[^49] Koordination mit der Konzession
+###### Art. 32b[^50] Koordination mit der Konzession
 
 <sup>1</sup> Das Ausschreibungsverfahren wird mit dem Verfahren zur Erteilung oder Erneuerung der Konzession koordiniert. Der Vergabeentscheid aus dem Ausschreibungsverfahren sowie die Erteilung oder Erneuerung der Konzession sind Teil derselben Verfügung.
 
 <sup>2</sup> Die Konzessionsdauer entspricht der in den Ausschreibungsunterlagen für das Verkehrsangebot vorgesehenen Geltungsdauer.
 
-###### Art. 32c[^50] Besondere Bestimmungen für Ausschreibungen <br>von Verkehrsangeboten auf der Strasse
+###### Art. 32c[^51] Besondere Bestimmungen für Ausschreibungen <br>von Verkehrsangeboten auf der Strasse
 
 <sup>1</sup> Ein Verkehrsangebot des gemeinsam bestellten regionalen Personenverkehrs auf der Strasse wird ausgeschrieben, wenn eine Konzession neu erteilt werden soll.
 
@@ -606,7 +600,7 @@ Während der Dauer der Konzession schreiben die Besteller das bestellte Verkehrs
 
 <sup>3</sup> Bei der Erneuerung der Konzession schreiben die Besteller das bestellte Verkehrsangebot aus, wenn ihre Ausschreibungsplanung dies vorsieht.
 
-###### Art. 32d[^51] Verfahrensgrundsätze
+###### Art. 32d[^52] Verfahrensgrundsätze
 
 <sup>1</sup>
 
@@ -624,13 +618,13 @@ Die Unternehmen müssen folgende Grundsätze beachten:
 - a. Die Offerte ist fristgerecht und vollständig einzureichen.
 - b. Das Unternehmen verpflichtet sich zu einer fristgerechten Betriebsaufnahme. Verzögert sich diese aufgrund einer Beschwerde, so ist es von dieser Verpflichtung befreit.
 
-###### Art. 32e[^52] Eignung
+###### Art. 32e[^53] Eignung
 
 <sup>1</sup> Die Besteller können die Unternehmen auffordern, den Nachweis ihrer finanziellen, wirtschaftlichen, technischen und betrieblichen Leistungsfähigkeit zu erbringen. Sie stellen dazu Eignungskriterien auf.
 
 <sup>2</sup> Sie geben die Anforderungen an den Nachweis und die Eignungskriterien in den Ausschreibungsunterlagen bekannt.
 
-###### Art. 32f[^53] Ausschluss vom Ausschreibungsverfahren
+###### Art. 32f[^54] Ausschluss vom Ausschreibungsverfahren
 
 Die Besteller können ein Unternehmen vom Ausschreibungsverfahren ausschliessen, insbesondere wenn es:
 
@@ -641,7 +635,7 @@ Die Besteller können ein Unternehmen vom Ausschreibungsverfahren ausschliessen,
 - e. Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen;
 - f. sich in einem Konkursverfahren befindet.
 
-###### Art. 32g[^54] Vergabeentscheid
+###### Art. 32g[^55] Vergabeentscheid
 
 <sup>1</sup> Die Besteller vergeben das ausgeschriebene Verkehrsangebot dem Unternehmen mit dem wirtschaftlich günstigsten Angebot.
 
@@ -649,11 +643,11 @@ Die Besteller können ein Unternehmen vom Ausschreibungsverfahren ausschliessen,
 
 <sup>3</sup> Das Verkehrsangebot wird für die in den Ausschreibungsunterlagen vorgesehene Geltungsdauer vergeben.
 
-###### Art. 32h[^55] Widerruf des Vergabeentscheids
+###### Art. 32h[^56] Widerruf des Vergabeentscheids
 
 Die Besteller können den Vergabeentscheid aus denselben Gründen widerrufen, aus denen sie ein Unternehmen vom Verfahren ausschliessen können.
 
-###### Art. 32i[^56] Verfügungen
+###### Art. 32i[^57] Verfügungen
 
 <sup>1</sup>
 
@@ -667,19 +661,19 @@ Das BAV verfügt:
 
 <sup>2</sup> Es kann die Verfügung nach Absatz 1 Buchstabe b zusammen mit der Verfügung nach Absatz 1 Buchstabe c oder d eröffnen.
 
-###### Art. 32j[^57] Veröffentlichung
+###### Art. 32j[^58] Veröffentlichung
 
 <sup>1</sup> Das BAV veröffentlicht die Verfügungen nach Artikel 32*i* Absatz 1 Buchstaben a, c, d und e.
 
 <sup>2</sup> Der Bundesrat regelt die Ausnahmen und bezeichnet das Publikationsorgan.
 
-###### Art. 32k[^58] Vergabevereinbarung
+###### Art. 32k[^59] Vergabevereinbarung
 
 <sup>1</sup> Sobald der Vergabeentscheid rechtskräftig ist, schliessen die Besteller mit dem Unternehmen eine Vergabevereinbarung ab.
 
 <sup>2</sup> Die Vergabevereinbarung legt aufgrund der Offerte im Wesentlichen die Geltungsdauer, das Verkehrsangebot, die Qualität, die Kosten, die Erlöse, die Anpassungsmechanismen und das Controlling fest.
 
-###### Art. 32l[^59] Wechsel des beauftragten Unternehmens
+###### Art. 32l[^60] Wechsel des beauftragten Unternehmens
 
 <sup>1</sup> Wird ein Angebot des regionalen Personenverkehrs aufgrund einer Ausschreibung bei einem neuen Unternehmen bestellt, so muss das bisher beauftragte Unternehmen dem neu beauftragten Unternehmen die eigens für das betreffende Verkehrsangebot angeschafften Betriebsmittel zum Restbuchwert übergeben, wenn die Besteller dies verlangen und die Betriebsmittel für die ausgeschriebenen Linien des regionalen Personenverkehrs von zentraler Bedeutung sind.
 
@@ -687,9 +681,9 @@ Das BAV verfügt:
 
 <sup>3</sup> Das neu beauftragte Unternehmen muss die für das betreffende Verkehrsangebot notwendigen zusätzlichen Arbeitsstellen den Arbeitnehmerinnen und Arbeitnehmern des bisher beauftragten Unternehmens zu branchenüblichen Bedingungen anbieten.
 
-# 6b. Abschnitt: Bestelltes Verkehrsangebot: Besondere Bestimmungen<br>für nicht ausgeschriebene Angebote[^60]
+# 6b. Abschnitt: Bestelltes Verkehrsangebot: Besondere Bestimmungen<br>für nicht ausgeschriebene Angebote[^61]
 
-###### Art. 33[^61] Zielvereinbarung
+###### Art. 33[^62] Zielvereinbarung
 
 <sup>1</sup> Die Besteller können für bestellte Verkehrsangebote, die nicht ausgeschrieben werden, mit dem betroffenen Unternehmen eine Zielvereinbarung abschliessen.
 
@@ -699,7 +693,7 @@ Das BAV verfügt:
 
 <sup>4</sup> Sie wird für eine Dauer von mindestens zwei Fahrplanperioden abgeschlossen.
 
-###### Art. 33a[^62] Massnahmen zur Zielerreichung, Kürzung der Abgeltung
+###### Art. 33a[^63] Massnahmen zur Zielerreichung, Kürzung der Abgeltung
 
 Das BAV kann nach Anhörung der Kantone Massnahmen zur Zielerreichung anordnen oder finanzielle Leistungen zurückfordern, wenn das Unternehmen:
 
@@ -708,17 +702,17 @@ Das BAV kann nach Anhörung der Kantone Massnahmen zur Zielerreichung anordnen o
 - c. festgelegte Fristen nicht einhält; oder
 - d. sich unwirtschaftlich verhält.
 
-###### Art. 34[^63]
+###### Art. 34[^64]
 
 # 7. Abschnitt: Rechnungswesen
 
 ###### Art. 35 Grundsätze
 
-<sup>1</sup> Das UVEK regelt durch Verordnung nach Konsultation des Eidgenössischen Finanzdepartements und der Kantone die Rechnungslegung der Unternehmen mit einer Konzession nach Artikel 6 dieses Gesetzes oder Artikel 5 des Eisenbahngesetzes vom 20. Dezember 1957[^64].
+<sup>1</sup> Das UVEK regelt durch Verordnung nach Konsultation des Eidgenössischen Finanzdepartements und der Kantone die Rechnungslegung der Unternehmen mit einer Konzession nach Artikel 6 dieses Gesetzes oder Artikel 5 des Eisenbahngesetzes vom 20. Dezember 1957[^65].
 
 <sup>2</sup> Es kann insbesondere weitere Buchungs-, Bilanzierungs- und Abschreibungsvorschriften sowie Bestimmungen über die Rückstellungen, die Baurechnung, die Spartengliederung, die Linienerfolgsrechnung und die Auskunftspflicht gegenüber Bund und Kantonen erlassen.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des Obligationenrechts[^65] über die kaufmännische Buchführung.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Obligationenrechts[^66] über die kaufmännische Buchführung.
 
 ###### Art. 36 Ausweis des Spartenerfolgs
 
@@ -726,7 +720,7 @@ Das BAV kann nach Anhörung der Kantone Massnahmen zur Zielerreichung anordnen o
 
 <sup>2</sup> Übersteigen die Erträge und die von Bund und Kantonen erbrachten finanziellen Leistungen die Gesamtaufwendungen einer abgeltungsberechtigten Verkehrssparte, so weist das Unternehmen mindestens zwei Drittel dieses Überschusses der Spezialreserve zur Deckung künftiger Fehlbeträge abgeltungsberechtigter Verkehrssparten zu. Erreicht die Spezialreserve der Verkehrssparten 25 Prozent des Jahresumsatzes der abgeltungsberechtigten Verkehrssparten oder beträgt sie 12 Millionen Franken, so steht der Gewinn dem Unternehmen zur freien Verfügung.
 
-<sup>2bis</sup> In Abweichung von Absatz 2 ist in den Jahren 2020 und 2021 der gesamte Überschuss der Spezialreserve zuzuweisen. Unternehmen, die für das Jahr 2020 eine zusätzliche Abgeltung nach Artikel 28 Absätze 1<sup>bis</sup>und 2<sup>bis</sup> erhalten, dürfen für die Geschäftsjahre 2020 und 2021 keine Dividenden ausschütten.[^66]
+<sup>2bis</sup> In Abweichung von Absatz 2 ist in den Jahren 2020 und 2021 der gesamte Überschuss der Spezialreserve zuzuweisen. Unternehmen, die für die Jahre 2020 und 2021 eine zusätzliche Abgeltung nach Artikel 28 Absatz 1<sup>bis</sup>oder 2<sup>bis</sup> erhalten, dürfen für die Geschäftsjahre 2020, 2021 und 2022 keine Dividenden ausschütten.[^67]
 
 <sup>3</sup> Beendet das Unternehmen seine Tätigkeit in abgeltungsberechtigten Verkehrssparten, so muss es die Spezialreserve auflösen.
 
@@ -734,13 +728,13 @@ Das BAV kann nach Anhörung der Kantone Massnahmen zur Zielerreichung anordnen o
 
 ###### Art. 37 Subventionsrechtliche Prüfung durch die Aufsichtsbehörde
 
-<sup>1</sup> Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres abzuschliessen. Unternehmen, die von der öffentlichen Hand Beiträge oder Darlehen erhalten, reichen die Jahresrechnung mit den dazugehörigen Nachweisen dem BAV ein.[^67] Das BAV kann von den Unternehmen zusätzliche Unterlagen verlangen.
+<sup>1</sup> Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres abzuschliessen. Unternehmen, die von der öffentlichen Hand Beiträge oder Darlehen erhalten, reichen die Jahresrechnung mit den dazugehörigen Nachweisen dem BAV ein.[^68] Das BAV kann von den Unternehmen zusätzliche Unterlagen verlangen.
 
-<sup>2</sup> Das BAV prüft periodisch oder nach Bedarf, ob die Rechnungen mit den gesetzlichen Vorschriften und den darauf basierenden Vereinbarungen über Beiträge und Darlehen der öffentlichen Hand übereinstimmen.[^68] Es umschreibt den Prüfumfang näher. Die subventionsrechtliche Prüfung durch die Aufsichtsbehörde ergänzt die Prüfung der Revisionsstelle des Unternehmens.
+<sup>2</sup> Das BAV prüft periodisch oder nach Bedarf, ob die Rechnungen mit den gesetzlichen Vorschriften und den darauf basierenden Vereinbarungen über Beiträge und Darlehen der öffentlichen Hand übereinstimmen.[^69] Es umschreibt den Prüfumfang näher. Die subventionsrechtliche Prüfung durch die Aufsichtsbehörde ergänzt die Prüfung der Revisionsstelle des Unternehmens.
 
 <sup>3</sup> Das Unternehmen publiziert den Befund der subventionsrechtlichen Prüfung in seinem Geschäftsbericht.
 
-<sup>4</sup> Über die subventionsrechtliche Prüfung hinaus kann das BAV vertiefte Prüfungen bei den Transportunternehmen vornehmen. Es kann bei Bedarf in die gesamte Geschäftsführung des Unternehmens Einsicht nehmen.[^69]
+<sup>4</sup> Über die subventionsrechtliche Prüfung hinaus kann das BAV vertiefte Prüfungen bei den Transportunternehmen vornehmen. Es kann bei Bedarf in die gesamte Geschäftsführung des Unternehmens Einsicht nehmen.[^70]
 
 ###### Art. 38 Streitigkeiten
 
@@ -750,7 +744,7 @@ Das BAV kann nach Anhörung der Kantone Massnahmen zur Zielerreichung anordnen o
 
 ###### Art. 39 Revisionsstelle
 
-Das Unternehmen bestellt unabhängig von seiner Rechtsform eine Revisionsstelle nach den Bestimmungen des Obligationenrechts[^70] über die Revisionsstelle der Aktiengesellschaften.
+Das Unternehmen bestellt unabhängig von seiner Rechtsform eine Revisionsstelle nach den Bestimmungen des Obligationenrechts[^71] über die Revisionsstelle der Aktiengesellschaften.
 
 # 8. Abschnitt: Besondere Leistungen für öffentliche Verwaltungen
 
@@ -778,7 +772,7 @@ Das Unternehmen haftet für den Schaden, den Personen, die es für den Transport
 
 Tarifbestimmungen und Vereinbarungen zwischen dem Unternehmen und der Kundschaft, welche die Haftung des Unternehmens im Voraus ganz oder teilweise ausschliessen oder die Beweislast der Kundschaft übertragen, sind nichtig. Der Transportvertrag bleibt im Übrigen gültig.
 
-###### Art. 44a[^71] Vorschuss bei Tod oder Verletzung
+###### Art. 44a[^72] Vorschuss bei Tod oder Verletzung
 
 <sup>1</sup> Wird eine mit der Eisenbahn reisende Person bei einem Unfall getötet oder verletzt, so zahlt das Eisenbahnunternehmen der reisenden Person oder ihren nahen Angehörigen unverzüglich einen Vorschuss zur Deckung der unmittelbaren wirtschaftlichen Bedürfnisse, und zwar im Verhältnis zur Schwere des erlittenen Schadens.
 
@@ -843,9 +837,9 @@ Das Unternehmen hat für alle Forderungen aus dem Transportvertrag die Rechte ei
 
 ###### Art. 51
 
-<sup>1</sup> Für die ausservertragliche Haftung der konzessionierten Unternehmen gelten die Artikel 40*b*–40*f* des Eisenbahngesetzes vom 20. Dezember 1957[^72].
+<sup>1</sup> Für die ausservertragliche Haftung der konzessionierten Unternehmen gelten die Artikel 40*b*–40*f* des Eisenbahngesetzes vom 20. Dezember 1957[^73].
 
-<sup>2</sup> Für Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 1958[^73].
+<sup>2</sup> Für Motorfahrzeuge gelten die Haftpflichtbestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 1958[^74].
 
 # 11. Abschnitt: Aufsicht
 
@@ -853,17 +847,17 @@ Das Unternehmen hat für alle Forderungen aus dem Transportvertrag die Rechte ei
 
 Die Personenbeförderung im öffentlichen Verkehr untersteht der Aufsicht des BAV. Es ist befugt, Beschlüsse und Anordnungen von Organen oder Dienststellen der Unternehmen aufzuheben oder ihre Durchführung zu verhindern, wenn sie gegen dieses Gesetz, die Konzession, die Bewilligung oder internationale Vereinbarungen verstossen oder wichtige Landesinteressen verletzen.
 
-###### Art. 52a[^74] Information über die Aufsichtstätigkeit
+###### Art. 52a[^75] Information über die Aufsichtstätigkeit
 
 <sup>1</sup> Das BAV informiert die Öffentlichkeit über seine Aufsichtstätigkeit.
 
-<sup>2</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^75] gilt nicht für Berichte betreffend Audits, Betriebskontrollen und Inspektionen des BAV sowie für andere amtliche Dokumente, soweit sie Personendaten enthalten, welche die technische oder betriebliche Sicherheit betreffen.
+<sup>2</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^76] gilt nicht für Berichte betreffend Audits, Betriebskontrollen und Inspektionen des BAV sowie für andere amtliche Dokumente, soweit sie Personendaten enthalten, welche die technische oder betriebliche Sicherheit betreffen.
 
 ###### Art. 53 Datenbearbeitung durch das BAV
 
-<sup>1</sup> Das BAV ist befugt, im Rahmen seiner aufsichtsrechtlichen Tätigkeit die notwendigen Daten bei den Unternehmen zu erheben und auf andere Weise zu bearbeiten. Die Unternehmen müssen die für die amtliche Verkehrsstatistik erforderlichen Angaben einreichen.[^76]
+<sup>1</sup> Das BAV ist befugt, im Rahmen seiner aufsichtsrechtlichen Tätigkeit die notwendigen Daten bei den Unternehmen zu erheben und auf andere Weise zu bearbeiten. Die Unternehmen müssen die für die amtliche Verkehrsstatistik erforderlichen Angaben einreichen.[^77]
 
-<sup>2</sup> Das BAV kann Daten, die zur Ausstellung eines Ausweises dienen, bei den entsprechenden Personen erheben und auf andere Weise bearbeiten.[^77]
+<sup>2</sup> Das BAV kann Daten, die zur Ausstellung eines Ausweises dienen, bei den entsprechenden Personen erheben und auf andere Weise bearbeiten.[^78]
 
 <sup>3</sup> Zum Zweck der Verkehrsplanung kann es von den Unternehmen verlangen, dass sie streckenbezogene Daten erheben und einreichen. Es kann diese Daten bekannt geben, soweit dies zur Zweckerreichung erforderlich ist und ein überwiegendes öffentliches Interesse besteht.
 
@@ -878,7 +872,7 @@ Es kann nach einer Verhältnismässigkeitsprüfung der Öffentlichkeit besonders
 
 ###### Art. 54 Datenbearbeitung durch Unternehmen
 
-<sup>1</sup> Die Unternehmen unterstehen für ihre konzessionierten und bewilligten Tätigkeiten den Artikeln 16–25<sup>bis</sup> des Bundesgesetzes vom 19. Juni 1992[^78] über den Datenschutz (DSG). Handeln sie dabei privatrechtlich, so unterstehen sie stattdessen den Artikeln 12–15 DSG.
+<sup>1</sup> Die Unternehmen unterstehen für ihre konzessionierten und bewilligten Tätigkeiten den Artikeln 16–25<sup>bis</sup> des Bundesgesetzes vom 19. Juni 1992[^79] über den Datenschutz (DSG). Handeln sie dabei privatrechtlich, so unterstehen sie stattdessen den Artikeln 12–15 DSG.
 
 <sup>2</sup> Sie können besonders schützenswerte Personendaten sowie Persönlichkeitsprofile bearbeiten, soweit dies für die Personenbeförderung und den Betrieb oder für die Sicherheit der Reisenden, des Betriebes oder der Infrastruktur erforderlich ist. Dies gilt auch für Dritte, die Aufgaben eines Unternehmens mit einer Konzession oder Bewilligung nach den Artikeln 6–8 wahrnehmen. Das Unternehmen bleibt für die Einhaltung der Datenschutzvorschriften verantwortlich.
 
@@ -906,9 +900,9 @@ Es kann nach einer Verhältnismässigkeitsprüfung der Öffentlichkeit besonders
 
 <sup>2</sup> Für die übrigen Streitigkeiten gelten die Vorschriften der Bundesverwaltungsrechtspflege.
 
-<sup>3</sup> Im Beschwerdeverfahren gegen Verfügungen nach Artikel 32*i* ist die Rüge der Unangemessenheit unzulässig.[^79]
+<sup>3</sup> Im Beschwerdeverfahren gegen Verfügungen nach Artikel 32*i* ist die Rüge der Unangemessenheit unzulässig.[^80]
 
-###### Art. 57[^80] Übertretungen
+###### Art. 57[^81] Übertretungen
 
 <sup>1</sup>
 
@@ -937,26 +931,26 @@ Auf Antrag wird mit Busse bestraft, wer vorsätzlich:
 
 <sup>5</sup> Der Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen oder Benützungsvorschriften für strafbar erklären.
 
-###### Art. 58[^81] Vergehen
+###### Art. 58[^82] Vergehen
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vorsätzlich Videosignale unter Verletzung der in Artikel 55 aufgestellten Vorschriften aufzeichnet, aufbewahrt, nutzt oder bekannt gibt.
 
-<sup>2</sup> Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.[^82]
+<sup>2</sup> Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.[^83]
 
 ###### Art. 59 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch[^83] strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen werden:
+Nach dem Strafgesetzbuch[^84] strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen werden:
 
 - a. Angestellte von Unternehmen mit einer Konzession oder Bewilligung nach den Artikeln 6–8;
 - b. Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe betraut sind.
 
-###### Art. 60[^84] Zuständigkeit
+###### Art. 60[^85] Zuständigkeit
 
-<sup>1</sup> Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 1 und 2.[^85]
+<sup>1</sup> Das BAV ist zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 1 und 2.[^86]
 
-<sup>2</sup> Die Kantone sind zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.[^86]
+<sup>2</sup> Die Kantone sind zuständig für die Verfolgung und Beurteilung von Übertretungen nach Artikel 57 Absätze 3–5 sowie Vergehen nach Artikel 58.[^87]
 
-<sup>3</sup> Das Verfahren vor dem BAV richtet sich nach dem Bundesgesetz vom 22. März 1974[^87] über das Verwaltungsstrafrecht.
+<sup>3</sup> Das Verfahren vor dem BAV richtet sich nach dem Bundesgesetz vom 22. März 1974[^88] über das Verwaltungsstrafrecht.
 
 ###### Art. 61 Verwaltungsmassnahmen
 
@@ -971,9 +965,9 @@ Das BAV und die erteilende Behörde können Bewilligungen, Erlaubnisse und Auswe
 
 <sup>3</sup> Auf Begehren des BAV sind Angestellte, Beauftragte oder Mitglieder der Organe von Unternehmen mit Konzessionen oder Bewilligungen nach den Artikeln 6–8, die in der Ausübung ihrer Funktionen wiederholt zu begründeten Klagen Anlass geben, von diesen Funktionen zu entheben.
 
-<sup>4</sup> Besteht der Verdacht, dass eine Übertretung nach Artikel 57 Absatz 1 oder 2 begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.[^88]
+<sup>4</sup> Besteht der Verdacht, dass eine Übertretung nach Artikel 57 Absatz 1 oder 2 begangen worden ist, so kann die Fahrt der betroffenen Fahrzeuge von der Hinterlegung eines Betrages in der Höhe der mutmasslich auszusprechenden Busse abhängig gemacht werden.[^89]
 
-<sup>5</sup> Massnahmen nach den Absätzen 1–4 können unabhängig von der Einleitung und vom Ausgang eines Strafverfahrens getroffen werden.[^89]
+<sup>5</sup> Massnahmen nach den Absätzen 1–4 können unabhängig von der Einleitung und vom Ausgang eines Strafverfahrens getroffen werden.[^90]
 
 ###### Art. 62 Meldepflicht
 
@@ -993,19 +987,19 @@ Polizei- und Strafbehörden sowie die Zollstellen melden der zuständigen Behör
 
 ###### Art. 64 Aufhebung bisherigen Rechts
 
-Das Personenbeförderungsgesetz vom 18. Juni 1993[^90] wird aufgehoben.
+Das Personenbeförderungsgesetz vom 18. Juni 1993[^91] wird aufgehoben.
 
 ###### Art. 65 Übergangsbestimmung
 
 Verwaltungsräte oder Mitglieder vergleichbarer Organe, die die Voraussetzungen nach Artikel 29 Absatz 1 Buchstabe e nicht erfüllen, dürfen bis drei Jahre nach Inkrafttreten dieses Gesetzes im Amt bleiben, ohne dass das Unternehmen deswegen den Anspruch auf Abgeltungen verliert.
 
-###### Art. 66[^91]
+###### Art. 66[^92]
 
-###### Art. 67[^92] Übergangsbestimmung zur Änderung vom 17. März 2017
+###### Art. 67[^93] Übergangsbestimmung zur Änderung vom 17. März 2017
 
 Konzessionen für Seilbahnen, die vor der Änderung vom 17. März 2017 für die nach bisherigem Recht höchstzulässige Dauer erteilt oder erneuert worden sind, gelten als für 40 Jahre erteilt oder erneuert.
 
-Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft[^93]
+Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. Januar 2012 in Kraft[^94]
 
 [^1]: Anhang 1 des BG vom 20. März 2009 über die Bahnreform 2 (AS 2009 5597)
 [^2]: SR 101
@@ -1038,23 +1032,23 @@ Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. J
 [^29]: Eingefügt durch Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Jan. 2021 (AS 2020 1889; BBl 2016 8661).
 [^30]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^31]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^32]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
-[^33]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
+[^32]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise (AS 2020 3825; BBl 2020 6713). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Verlängerung der Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise), in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 877; BBl 2021 2614).
+[^33]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise (AS 2020 3825; BBl 2020 6713). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Verlängerung der Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise), in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 877; BBl 2021 2614).
 [^34]: Fassung des zweiten Satzes gemäss Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
 [^35]: Aufgehoben durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^36]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
+[^36]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise (AS 2020 3825; BBl 2020 6713). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Verlängerung der Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise), in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 877; BBl 2021 2614).
 [^37]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
 [^38]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^39]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
 [^40]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^41]: Eingefügt durch Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^42]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^43]: Fassung gemäss Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^44]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^41]: Fassung gemäss Ziff. I 8 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^42]: Eingefügt durch Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^43]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^44]: Fassung gemäss Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
 [^45]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^46]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^47]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^48]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^47]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^48]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^49]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^50]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^51]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
@@ -1067,36 +1061,37 @@ Datum des Inkrafttretens: 1. Januar 2010 <br>Art. 29 Abs. 1 Bst. d tritt am 1. J
 [^58]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^59]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 [^60]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^61]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^62]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Fassung gemäss Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^63]: Aufgehoben durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^64]: SR 742.101
-[^65]: SR 220
-[^66]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
-[^67]: Fassung des zweiten Satzes durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^68]: Fassung gemäss Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^69]: Berichtigung des letzten Satzes der RedK vom 31. Aug. 2016, veröffentlicht am 13. Sept. 2016 (AS 2016 3169).
-[^70]: SR 220
-[^71]: Eingefügt durch Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Jan. 2021 (AS 2020 1889; BBl 2016 8661).
-[^72]: SR 742.101
-[^73]: SR 741.01
-[^74]: Eingefügt durch Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^75]: SR 152.3
-[^76]: Zweiter Satz eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^77]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^78]: SR 235.1
-[^79]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-[^80]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^81]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
-[^82]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^83]: SR 311.0
-[^84]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
-[^85]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^61]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^62]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^63]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Fassung gemäss Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^64]: Aufgehoben durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^65]: SR 742.101
+[^66]: SR 220
+[^67]: Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise (AS 2020 3825; BBl 2020 6713). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Verlängerung der Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise), in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 877; BBl 2021 2614).
+[^68]: Fassung des zweiten Satzes durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^69]: Fassung gemäss Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^70]: Berichtigung des letzten Satzes der RedK vom 31. Aug. 2016, veröffentlicht am 13. Sept. 2016 (AS 2016 3169).
+[^71]: SR 220
+[^72]: Eingefügt durch Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Jan. 2021 (AS 2020 1889; BBl 2016 8661).
+[^73]: SR 742.101
+[^74]: SR 741.01
+[^75]: Eingefügt durch Ziff. I 9 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^76]: SR 152.3
+[^77]: Zweiter Satz eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^78]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^79]: SR 235.1
+[^80]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+[^81]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^82]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
+[^83]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^84]: SR 311.0
+[^85]: Fassung gemäss Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
 [^86]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^87]: SR 313.0
-[^88]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^89]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^90]: [AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2, 2006 5753 Anhang Ziff. 2]
-[^91]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
-[^92]: Eingefügt durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^93]: BRB vom 4. Nov. 2009 (AS 2009 5597)
+[^87]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^88]: SR 313.0
+[^89]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^90]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^91]: [AS 1993 3128, 1997 2452 Anhang Ziff. 6, 1998 2859, 2000 2877 Ziff. I 2, 2006 5753 Anhang Ziff. 2]
+[^92]: Eingefügt durch Ziff. I 7 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2 (AS 2012 5619; BBl 2011 911). Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. März 2018 (AS 2018 869; BBl 2016 8817).
+[^93]: Eingefügt durch Ziff. I 9 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^94]: BRB vom 4. Nov. 2009 (AS 2009 5597)
