@@ -4,8 +4,8 @@ sr: "0.741.531.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/473"
 title: "Abkommen vom 18. Juni 2015 über den Strassenverkehr zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein (mit Prot.)"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/473/20191001/de/xml/fedlex-data-admin-ch-eli-cc-2015-473-20191001-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/473/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-473-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 18. Juni 2015
 
 In Kraft getreten durch Notenaustausch am 1. August 2015
 
-(Stand am 1. Oktober 2019)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein,
 
@@ -197,7 +197,7 @@ Für die Ausgabe von Fahrtschreiberkarten ist das Bundesamt für Strassen zustä
 
 ###### Art. 22 Werkstattzulassung, Werkstattkontrollen, Ausgabe von <br>Werkstattkarten
 
-Die Eidgenössische Zollverwaltung ist zuständig für:
+Die Eidgenössische Zollverwaltung[^12] ist zuständig für:
 
 - a) die Zulassung von Werkstätten in den Bereichen Einbau, Prüfung und Reparatur von digitalen und/oder analogen Fahrtschreibern, Geschwindigkeitsbeschränkungseinrichtungen sowie LSVA-Erfassungsgeräten;
 - b) die entsprechenden Werkstattkontrollen;
@@ -233,8 +233,8 @@ Die Durchführungsbestimmungen zu diesem Abkommen werden von den zuständigen Be
 
 Mit Inkrafttreten dieses Abkommens werden aufgehoben:
 
-- a) der Notenaustausch vom 15. Dezember 1977[^12] zwischen der Schweiz und dem Fürstentum Liechtenstein über die gegenseitige Anerkennung der Führer- und Fahrzeugausweise und die Verwaltungsmassnahmen; und
-- b) die Vereinbarung vom 25. Oktober 2006[^13] in Form eines Notenaustausches zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Beteiligung Liechtensteins an der Führung und Nutzung von automatisierten schweizerischen Registern im Strassenverkehrsbereich.
+- a) der Notenaustausch vom 15. Dezember 1977[^13] zwischen der Schweiz und dem Fürstentum Liechtenstein über die gegenseitige Anerkennung der Führer- und Fahrzeugausweise und die Verwaltungsmassnahmen; und
+- b) die Vereinbarung vom 25. Oktober 2006[^14] in Form eines Notenaustausches zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Beteiligung Liechtensteins an der Führung und Nutzung von automatisierten schweizerischen Registern im Strassenverkehrsbereich.
 
 ###### Art. 28 Inkrafttreten und Geltungsdauer
 
@@ -267,12 +267,12 @@ Als zuständige Behörden gelten für die Schweiz die Motorfahrzeugkontrolle ode
 
 Die anwendbare schweizerische Bundesgesetzgebung zum IVZ umfasst die folgenden Erlasse und Erlassbestimmungen, jeweils in der Fassung mit Geltung am Tag des Inkrafttretens des Abkommens:
 
-- a) Artikel 104*a*–104*d* des Strassenverkehrsgesetzes vom 19. Dezember 1958[^14];
-- b) Verordnung vom 19. Juni 1995[^15] über die Typengenehmigung von Strassenfahrzeugen;
-- c) Verordnung vom 23. August 2000[^16] über das Fahrberechtigungsregister;
-- d) ADMAS-Register-Verordnung vom 18. Oktober 2000[^17].
-- e) MOFIS-Register-Verordnung vom 3. September 2003[^18];
-- f) Verordnung vom 29. März 2006[^19] über das Fahrtschreiberkartenregister;
+- a) Artikel 104*a*–104*d* des Strassenverkehrsgesetzes vom 19. Dezember 1958[^15];
+- b) Verordnung vom 19. Juni 1995[^16] über die Typengenehmigung von Strassenfahrzeugen;
+- c) Verordnung vom 23. August 2000[^17] über das Fahrberechtigungsregister;
+- d) ADMAS-Register-Verordnung vom 18. Oktober 2000[^18].
+- e) MOFIS-Register-Verordnung vom 3. September 2003[^19];
+- f) Verordnung vom 29. März 2006[^20] über das Fahrtschreiberkartenregister;
 
 # 3. Zuständigkeit für den digitalen Fahrtschreiber <br>(Art. 21–23 des Abkommens)
 
@@ -323,11 +323,12 @@ Bern, am 18. Juni 2015, in zwei Originalen in deutscher Sprache.
 [^9]: SR 235.1
 [^10]: LR 235.1
 [^11]: Ausdruck gemäss Mitteilung der Regierung des Fürstentums Liechtenstein (Umbenennung der «Motorfahrzeugkontrolle» in «Amt für Strassenverkehr») vom 13. Dez. 2019, in Kraft seit 1. Okt. 2019 (AS 2020 143). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^12]: [AS 1978 45]
-[^13]: [AS 2007 433]
-[^14]: SR 741.01
-[^15]: SR 741.511
-[^16]: [AS 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903. AS 2018 4997 Anhang 4 Ziff. I 1]
-[^17]: [AS 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655. AS 2018 4997 Anhang 4 Ziff. I 2]
-[^18]: [AS 2003 3376, 2007 109, 2008 4943 Ziff I 18, 2010 1657. AS 2018 4997 Anhang 4 Ziff. I 3]
-[^19]: [AS 2006 1703, 2011 3911. AS 2018 4997 Anhang 4 Ziff. I 4]
+[^12]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^13]: [AS 1978 45]
+[^14]: [AS 2007 433]
+[^15]: SR 741.01
+[^16]: SR 741.511
+[^17]: [AS 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903. AS 2018 4997 Anhang 4 Ziff. I 1]
+[^18]: [AS 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655. AS 2018 4997 Anhang 4 Ziff. I 2]
+[^19]: [AS 2003 3376; 2007 109; 2008 4943 Ziff I 18; 2010 1657. AS 2018 4997 Anhang 4 Ziff. I 3]
+[^20]: [AS 2006 1703; 2011 3911. AS 2018 4997 Anhang 4 Ziff. I 4]
