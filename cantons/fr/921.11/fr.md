@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2020-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/6603/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les forêts et la protection contre les catastrophes naturelles
 
 (RFCN)
 
-du 11.12.2001 (version entrée en vigueur le 01.10.2020)
+du 11.12.2001 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -541,7 +541,7 @@ Arrête:
 
 ###### Art. 55 Formation professionnelle (art. 61 LFCN)
 
-<sup>1</sup> Pour assurer les cours, le Service collabore avec l'Institut agricole de l'Etat de Fribourg et les associations et organisations professionnelles. Il utilise, autant que possible, les infrastructures de l'Institut.
+<sup>1</sup> Pour assurer les cours, le Service collabore avec Grangeneuve et les associations et organisations professionnelles. Il utilise, autant que possible, les infrastructures de Grangeneuve.
 
 <sup>2</sup> Les cours de sensibilisation aux dangers des travaux forestiers sont obligatoires pour les personnes qui exécutent des travaux de récolte de bois ou des travaux à la tronçonneuse pour le compte de tiers ou des collectivités publiques. Le Service en règle l'application avec la Commission d'apprentissage des métiers de la forêt.
 
@@ -629,21 +629,11 @@ Arrête:
 
 <sup>1</sup> Les infractions à l'article 32 du présent règlement constituent des contraventions au sens de l'article 77 al. 1 let. b de la loi.
 
-###### Art. 68a Amendes d'ordre (art. 77a LFCN)
+<sup>2</sup> Les infractions au présent règlement que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
 
-<sup>1</sup> Les infractions aux dispositions des articles 30, 32 al. 1, 33 al. 1 et 44 al. 2 de la loi ainsi que de l'article 33 al. 2 du présent règlement sont passibles d'une amende d'ordre au sens de l'article 77a de la loi.
+###### Art. 68a …
 
-###### Art. 68b Montant forfaitaire des amendes d'ordre
-
-<sup>1</sup> Le montant forfaitaire des amendes d'ordre est le suivant:
-
-| No | Infraction | Montant forfaitaire |
-|---|---|---|
-| FR 601 | Circulation – Cycles, autres véhicules, cavaliers hors chemins carrossables et parcours réservés (art. 30 LFCN / art. 77a LFCN) | Fr. 100 |
-| FR 602 | Feux en forêt – Violation de l'interdiction (art. 32 al. 1 LFCN / art. 77a LFCN) | Fr. 300 |
-| FR 603 | Feux en forêt – Distance raisonnable (art. 33 al. 2 RFCN / art. 77a LFCN) | Fr. 100 |
-| FR 604 | Propreté des forêts (art. 33 al. 1 LFCN / art. 77a LFCN) | Fr. 300 |
-| FR 605 | Récolte illégale de matériel forestier (art. 44 al. 2 LFCN / art. 77a LFCN) | Fr. 300 |
+###### Art. 68b …
 
 ###### Art. 68c Amendes d'ordre prévues par le droit fédéral
 
@@ -1114,6 +1104,10 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | 22.09.2020 | Section A1.7 | introduit | 01.10.2020 | 2020_114 |
 | 22.09.2020 | Art. A1-11 | introduit | 01.10.2020 | 2020_114 |
 | 22.09.2020 | Annexe 2 | abrogé | 01.10.2020 | 2020_114 |
+| 23.11.2021 | Art. 68 al. 2 | introduit | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 68a | abrogé | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 68b | abrogé | 01.01.2022 | 2021_148 |
+| 14.12.2021 | Art. 55 al. 1 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -1260,6 +1254,7 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | Art. 55 | modifié | 29.06.2010 | 01.09.2010 | 2010_077 |
 | Art. 55 | titre modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 55 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 55 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 55 al. 2 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 55 al. 3 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 55 al. 4 | abrogé | 22.09.2020 | 01.10.2020 | 2020_114 |
@@ -1273,8 +1268,11 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | Art. 66 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 67 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 68 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 68 al. 2 | introduit | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 68a | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 68a | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 68b | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 68b | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 68c | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 69 | modifié | 16.12.2003 | 01.01.2004 | 2003_188 |
 | Art. 69 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
