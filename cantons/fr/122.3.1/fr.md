@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.3.1"
 title: "Gesetz über die Oberamtmänner"
 lang: "fr"
-version: "2021-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.3.1/versions/6969/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.3.1/versions/6970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4918"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi sur les préfets
 
-du 20.11.1975 (version entrée en vigueur le 01.12.2021)
+du 20.11.1975 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -49,7 +49,7 @@ Décrète:
 
 <sup>1a</sup> Il entre en fonction le premier jour du mois suivant son assermentation.
 
-<sup>2</sup> La loi spéciale fixe son traitement et sa pension.
+<sup>2</sup> La loi spéciale fixe son traitement et sa prévoyance professionnelle.
 
 <sup>3</sup> Le préfet est au surplus et par analogie soumis à la législation sur le personnel de l'Etat.
 
@@ -201,6 +201,7 @@ BL/AGS 1975 f 292 | d 299
 | 13.12.2017 | Art. 10a | introduit | 01.01.2018 | 2017_117 |
 | 13.12.2017 | Art. 11 | modifié | 01.01.2018 | 2017_117 |
 | 13.12.2017 | Art. 21 | modifié | 01.01.2018 | 2017_117 |
+| 23.03.2021 | Art. 4 al. 2 | modifié | 01.01.2022 | 2021_042 |
 | 07.09.2021 | Art. 4 al. 1 | modifié | 01.12.2021 | 2021_107 |
 | 07.09.2021 | Art. 4 al. 1a | introduit | 01.12.2021 | 2021_107 |
 
@@ -214,6 +215,7 @@ BL/AGS 1975 f 292 | d 299
 | Art. 4 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
 | Art. 4 al. 1 | modifié | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 4 al. 1a | introduit | 07.09.2021 | 01.12.2021 | 2021_107 |
+| Art. 4 al. 2 | modifié | 23.03.2021 | 01.01.2022 | 2021_042 |
 | Art. 5 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 13.12.2017 | 01.01.2018 | 2017_117 |
