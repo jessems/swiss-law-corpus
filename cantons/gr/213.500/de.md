@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/211114/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 213.500
 
 Zivilstandsverordnung des Kantons Graubünden (KZStV)
-Vom 20. März 2007 (Stand 1. Dezember 2021)
+Vom 20. März 2007 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) und Art. 20 des Einführungsgesetzes
 zum Schweizerischen Zivilgesetzbuch2)
@@ -23,8 +23,8 @@ Art. 1
 Zivilstandskreise
 1
 Die Trägerschaft eines Zivilstandskreises (Trägerschaft) regelt die Organisation
-und die Aufteilung der Verwaltungskosten in einer Vereinbarung. Diese ist der
-kantonalen Aufsichtsbehörde zur Kenntnis zu bringen. *
+und die Aufteilung der Verwaltungskosten in einer Vereinbarung. Diese ist dem
+Amt für Migration und Zivilrecht zur Kenntnis zu bringen. *
 2
 Als Zivilstandskreise werden bezeichnet: *
 1. * Albula mit Amtssitz in Tiefencastel, umfassend die Region Albula;
@@ -53,6 +53,11 @@ BR 210.100
 1
 
 213.500
+Art. 1a *
+Sonderzivilstandsamt
+1
+Der Kanton führt ein Sonderzivilstandsamt mit Sitz in Chur. Dieses ist beim Amt
+für Migration und Zivilrecht angegliedert.
 Art. 2
 Amtssprache
 1
@@ -69,19 +74,20 @@ Zivilstandsbeamtin und Zivilstandsbeamter
 1. Fachausweis
 1
 Zivilstandsbeamtinnen oder Zivilstandsbeamte, die den nach Bundesrecht erforderlichen Fachausweis nicht besitzen, haben diesen innert dreier Jahre nach der Wahl
-zu erwerben. Die kantonale Aufsichtsbehörde kann diese Frist in begründeten Ausnahmefällen verlängern.
+zu erwerben. Das Amt für Migration und Zivilrecht kann diese Frist in begründeten
+Ausnahmefällen verlängern. *
 Art. 4
 2. Stellvertretung
 1
 Mit Zustimmung der Trägerschaft kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter mit der Stellvertretung eines anderen Zivilstandskreises betraut werden. *
 2
-Bei Vorliegen besonderer Umstände bezeichnet die kantonale Aufsichtsbehörde
-eine ausserordentliche Stellvertretung. Dabei kann der Aufgabenbereich den besonderen Umständen angepasst werden.
+Bei Vorliegen besonderer Umstände bezeichnet das Amt für Migration und Zivilrecht eine ausserordentliche Stellvertretung. Dabei kann der Aufgabenbereich den
+besonderen Umständen angepasst werden. *
 Art. 5
 3. Weiterbildungs- und Instruktionskurse
 1
-Die kantonale Aufsichtsbehörde führt nach Bedarf Weiterbildungs- und Instruktionskurse für Zivilstandsbeamtinnen und Zivilstandsbeamte durch. Sie kann diese
-Aufgabe auch einer andern Institution übertragen.
+Das Amt für Migration und Zivilrecht führt nach Bedarf Weiterbildungs- und Instruktionskurse für Zivilstandsbeamtinnen und Zivilstandsbeamte durch. Es kann
+diese Aufgabe auch einer anderen Institution übertragen. *
 2
 Die Teilnahme ist für alle Zivilstandsbeamtinnen und Zivilstandsbeamten obligatorisch.
 Art. 6
@@ -92,13 +98,14 @@ Vornahme der Trauungen und zur Beurkundung von eingetragenen Partnerschaften
 sowie zweckdienliche Räumlichkeiten für die übrigen zivilstandsamtlichen Tätigkeiten zur Verfügung. *
 2
 Sie legt die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Brautleute getraut und eingetragene Partnerschaften beurkundet werden. *
-3
-Sie bestimmt einen Samstag pro Monat, an dem Trauungen und Beurkundungen
-von eingetragenen Partnerschaften durchgeführt werden können. Dabei sind die bezeichneten Lokale bedarfsgerecht zu berücksichtigen. Bei Streitigkeiten entscheidet
-die Aufsichtsbehörde. *
 2
 
 213.500
+3
+
+Sie bestimmt einen Samstag pro Monat, an dem Trauungen und Beurkundungen
+von eingetragenen Partnerschaften durchgeführt werden können. Dabei sind die bezeichneten Lokale bedarfsgerecht zu berücksichtigen. Bei Streitigkeiten entscheidet
+das Amt für Migration und Zivilrecht. *
 Art. 6a *
 Gebührenfreiheit
 1
@@ -132,21 +139,6 @@ Art. 9
 Der Stundenansatz für die Überführung grob fehlerhafter Registereintragungen in
 das informatisierte Standesregister beträgt 60 Franken.
 
-2. Amtstätigkeit
-Art. 10
-
-Beurkundung
-1. Zuständigkeit
-1
-Zuständig für die Beurkundung von Änderungen des Personenstandes sind:
-a)
-das für den Heimatort zuständige Zivilstandsamt für:
-1.
-Ausländische Entscheidungen,
-2.
-Ausländische Urkunden,
-3.
-Verwaltungsentscheide des Bundes,
 1)
 
 BR 171.200
@@ -154,6 +146,19 @@ BR 171.200
 3
 
 213.500
+2. Amtstätigkeit
+Art. 10
+
+Beurkundung
+1. Zuständigkeit des Zivilstandsamts *
+1
+Unter Vorbehalt von Artikel 10a ist für die Beurkundung von Änderungen des Personenstandes zuständig: *
+a)
+das für den Heimatort zuständige Zivilstandsamt für:
+1. * ausländische Entscheidungen,
+2. * ausländische Urkunden,
+3.
+Verwaltungsentscheide des Bundes,
 4. * …
 5.
 Einbürgerungen (am neuen Heimatort),
@@ -162,56 +167,74 @@ Bürgerrechtsentlassungen (am bisherigen Heimatort),
 7. * umfassende Beistandschaften und deren Aufhebungen;
 b)
 das am Ort der Entscheidung zuständige Zivilstandsamt für:
-1.
-Inländische Gerichtsurteile (am Amtssitz des erstinstanzlichen Gerichtes),
-2. * Namensänderungen,
-3. * testamentarische Anerkennungen von Kindern,
-4. * Adoptionsentscheide der Kindes- und Erwachsenenschutzbehörden.
+1. * inländische Gerichtsurteile (am Amtssitz des erstinstanzlichen Gerichtes).
+2. * …
+3. * …
+4. * …
 2
-In den übrigen Fällen ist das Zivilstandsamt am Wohnsitz einer beteiligten Person
-oder dasjenige Zivilstandsamt, das anschliessend eine weitere Amtshandlung vorzunehmen hat, zuständig. *
+In den übrigen Fällen und unter Vorbehalt von Artikel 10a ist das Zivilstandsamt
+am Wohnsitz einer beteiligten Person oder dasjenige Zivilstandsamt, das anschliessend eine weitere Amtshandlung vorzunehmen hat, zuständig. *
+Art. 10a *
+2. Zuständigkeit des Sonderzivilstandsamts
+1
+Das Sonderzivilstandsamt ist in folgenden Fällen für die Beurkundung von Änderungen des Personenstandes zuständig:
+a)
+Adoptionsentscheidungen der Kindes- und Erwachsenenschutzbehörde Graubünden;
+b)
+Adoptionsentscheide im Ausland;
+c)
+Namensänderungsentscheide der kantonalen Behörde;
+d)
+Namensänderungen und -erklärungen im Ausland;
+e)
+Nichtigerklärungen von Einbürgerungen;
+f)
+testamentarische Kindesanerkennungen;
+g)
+Verschollenerklärung und deren Aufhebung aufgrund von kantonalen oder
+ausländischen Entscheidungen.
 Art. 11 *
 2. Mitteilung von Gerichts- und Verwaltungsentscheiden
 1
 Gerichte und Verwaltungsbehörden teilen ihre rechtskräftigen Entscheide, die eine
-Änderung des Personenstandes zur Folge haben, unverzüglich dem gemäss Artikel 10 zuständigen Zivilstandsamt mit (Art. 43 Abs. 3 und 5 ZStV1)).
-Art. 12
-
-Mitwirkung der kantonalen Aufsichtsbehörde
-1. Inländische Zivilstandsfälle mit Auslandberührung
-1
-Das Zivilstandsamt unterbreitet der kantonalen Aufsichtsbehörde die Akten zur
-Prüfung, wenn eine ausländische Person in das Personenstandsregister aufgenommen wird. Die Aufsichtsbehörde kann: *
-a)
-Ausnahmen von der Aktenprüfungspflicht festlegen;
-b)
-zusätzliche Fälle der Aktenprüfungspflicht unterstellen.
-2
-Die kantonale Aufsichtbehörde kann ein Zivilstandsamt von der Vorlegungspflicht
-ganz oder teilweise befreien.
-Art. 13
-2. Ausländische Zivilstandsfälle
-1
-Die kantonale Aufsichtsbehörde stellt die ausländischen Urkunden, welche Zivilstandstatsachen enthalten, versehen mit der Beurkundungsverfügung dem zuständigen Zivilstandsamt zu.
-2
-Die Originalurkunden werden vom zuständigen Zivilstandsamt archiviert.
-Art. 14 *
-
+Änderung des Personenstandes zur Folge haben, unverzüglich dem gemäss Artikel 10 und Artikel 10a zuständigen Amt mit (Art. 43 Abs. 3 und 5 ZStV1)). *
 1)
 
 4
 
 SR 211.112.2
 
+213.500
+Art. 12
+
+Mitwirkung des Amts für Migration und Zivilrecht
+1. Inländische Zivilstandsfälle mit Auslandberührung *
+1
+Das Zivilstandsamt unterbreitet dem Amt für Migration und Zivilrecht die Akten
+zur Prüfung, wenn eine ausländische Person in das Personenstandsregister aufgenommen wird. Das Amt für Migration und Zivilrecht kann: *
+a)
+Ausnahmen von der Aktenprüfungspflicht festlegen;
+b)
+zusätzliche Fälle der Aktenprüfungspflicht unterstellen.
+2
+Das Amt für Migration und Zivilrecht kann ein Zivilstandsamt von der Vorlegungspflicht ganz oder teilweise befreien. *
+Art. 13
+2. Ausländische Zivilstandsfälle
+1
+Je nach Zuständigkeit stellt das Amt für Migration und Zivilrecht die ausländischen
+Urkunden, welche Zivilstandstatsachen enthalten, versehen mit der Beurkundungsverfügung einem Zivilstandsamt oder dem Sonderzivilstandsamt zu. *
+2
+Die Originalurkunden werden vom beurkundenden Amt archiviert. *
+Art. 14 *
+
 …
 
-213.500
 Art. 14a *
 
 Hinweis auf Herkunft bei Bürgerrecht (Klammerzusatz)
 1. Antrag
 1
-Anträge gemäss Artikel 71 Absatz 3 des Gemeindegesetzes des Kantons Graubünden1) sind auf dem amtlichen Formular unter Beilage einer Kopie des Reisepasses
+Anträge gemäss Artikel 71 Absatz 3 des Gemeindegesetzes des Kantons Graubünden2) sind auf dem amtlichen Formular unter Beilage einer Kopie des Reisepasses
 oder der Identitätskarte bei dem für den Heimatort zuständigen Zivilstandsamt einzureichen. Nicht im Kanton Graubünden wohnhafte Personen haben zusätzlich eine
 Wohnsitzbestätigung beizulegen. *
 2
@@ -228,49 +251,49 @@ c)
 die Zustimmung der sorgeberechtigten Personen vorliegt.
 4
 Ab dem vollendeten 16. Altersjahr haben minderjährige Kinder ihren eigenen Willen schriftlich zu erklären.
+
+2)
+
+BR 175.050
+
+5
+
+213.500
 Art. 14b *
 2. Gebühren
 1
 Die Gebühr bei Gutheissung des Antrages beträgt 75 Franken für eine Einzelperson
 und 10 Franken Zuschlag für jede weitere in einen gemeinsamen Antrag einbezogene Person.
 2
-Im Übrigen sind die Bestimmungen der Verordnung über die Kosten in Verwaltungsverfahren2) anwendbar.
+Im Übrigen sind die Bestimmungen der Verordnung über die Kosten in Verwaltungsverfahren1) anwendbar.
 Art. 15
 Beschwerdeverfahren
 1
-Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes3) über die Verwaltungsbeschwerde.
+Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes2) über die Verwaltungsbeschwerde.
 
 3. Schlussbestimmungen
 Art. 16
 
-Änderung bisherigen Rechts4)
+Änderung bisherigen Rechts3)
 
 Art. 17
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
 Diese Verordnung tritt am 1. April 2007 in Kraft.
+2
+Auf diesen Zeitpunkt wird die Verordnung über das Zivilstandswesen (kZStV)
+vom 1. Februar 20054) aufgehoben.
+
 1)
 2)
 3)
 4)
 
-BR 175.050
+6
+
 BR 370.120
 BR 370.100
 Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-5
-
-213.500
-2
-
-Auf diesen Zeitpunkt wird die Verordnung über das Zivilstandswesen (kZStV)
-vom 1. Februar 20052) aufgehoben.
-
-2)
-
-6
-
 AGS 2005, KA 354
 
 213.500
@@ -320,6 +343,24 @@ Beschluss
 12.12.2017
 20.02.2018
 16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
 
 Inkrafttreten
 01.04.2007
@@ -364,7 +405,25 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.07.2018
+01.01.2022
 01.12.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -409,7 +468,25 @@ Art. 1 Abs. 2, 10.
 Art. 14a
 Art. 14b
 Art. 14a Abs. 1
+Art. 1 Abs. 1
 Art. 1 Abs. 2, 11.
+Art. 1a
+Art. 3 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 1
+Art. 6 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a), 1.
+Art. 10 Abs. 1, a), 2.
+Art. 10 Abs. 1, b), 1.
+Art. 10 Abs. 1, b), 2.
+Art. 10 Abs. 1, b), 3.
+Art. 10 Abs. 1, b), 4.
+Art. 10 Abs. 2
+Art. 10a
+Art. 11 Abs. 1
+Art. 12
 
 Änderung
 Erstfassung
@@ -455,6 +532,24 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+Titel geändert
 
 AGS Fundstelle
 2015-043
@@ -493,14 +588,66 @@ AGS Fundstelle
 2017-044
 2018-003
 2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
 
 7
+
+213.500
+Beschluss
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
+
+8
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Element
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+2021-040
+2021-040
+2021-040
+2021-040
 
 213.500
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 2, 1.
@@ -519,11 +666,16 @@ Art. 1 Abs. 2, 11.
 Art. 1 Abs. 2, 11.
 Art. 1 Abs. 2, 12.
 Art. 1 Abs. 2, 13.
+Art. 1a
 Art. 2 Abs. 1
 Art. 2 Abs. 2
+Art. 3 Abs. 1
 Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
+Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6a
@@ -531,24 +683,35 @@ Art. 6a Abs. 1
 Art. 6a Abs. 2
 Art. 7 Abs. 1
 Art. 7a
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a), 1.
+Art. 10 Abs. 1, a), 2.
 Art. 10 Abs. 1, a), 4.
 Art. 10 Abs. 1, a), 7.
+Art. 10 Abs. 1, b), 1.
+Art. 10 Abs. 1, b), 2.
 Art. 10 Abs. 1, b), 2.
 Art. 10 Abs. 1, b), 3.
+Art. 10 Abs. 1, b), 3.
+Art. 10 Abs. 1, b), 4.
 Art. 10 Abs. 1, b), 4.
 Art. 10 Abs. 2
+Art. 10 Abs. 2
+Art. 10a
 Art. 11
+Art. 11 Abs. 1
+Art. 12
 Art. 12 Abs. 1
-Art. 14
-Art. 14a
-Art. 14a Abs. 1
-Art. 14b
-
-8
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
 
 Beschluss
 20.03.2007
 01.12.2015
+16.11.2021
 20.12.2011
 01.12.2015
 01.12.2015
@@ -566,34 +729,52 @@ Beschluss
 16.11.2021
 01.12.2015
 01.12.2015
+16.11.2021
 01.12.2015
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
+16.11.2021
 01.12.2015
 01.12.2015
 23.02.2010
 01.12.2015
+16.11.2021
 21.12.2010
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
 01.12.2015
 11.12.2012
+16.11.2021
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
 01.12.2015
+16.11.2021
+16.11.2021
 23.02.2010
+16.11.2021
+16.11.2021
 21.12.2010
-01.12.2015
-12.12.2017
-20.02.2018
-12.12.2017
+16.11.2021
+16.11.2021
+16.11.2021
+16.11.2021
 
 Inkrafttreten
 01.04.2007
 01.01.2016
+01.01.2022
 01.01.2012
 01.01.2016
 01.01.2016
@@ -611,30 +792,47 @@ Inkrafttreten
 01.12.2021
 01.01.2016
 01.01.2016
+01.01.2022
 01.01.2016
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
+01.01.2022
 01.01.2016
 01.01.2016
 01.04.2010
 01.01.2016
+01.01.2022
 01.01.2011
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2016
 01.01.2013
+01.01.2022
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
 01.01.2016
+01.01.2022
+01.01.2022
 01.04.2010
+01.01.2022
+01.01.2022
 01.01.2011
-01.01.2016
-01.01.2018
-01.07.2018
-01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
@@ -654,35 +852,54 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
 aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+geändert
 eingefügt
 totalrevidiert
 geändert
-aufgehoben
-eingefügt
+Titel geändert
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2015-043
+2021-040
 2015-043
 2015-043
 2015-043
@@ -699,21 +916,73 @@ AGS Fundstelle
 2021-040
 2015-043
 2015-043
+2021-040
+2015-043
+2015-043
+2021-040
+2015-043
+2021-040
+2021-040
+2015-043
+2015-043
+2015-043
+2021-040
 2015-043
 2015-043
 2015-043
 2015-043
+2021-040
+2021-040
+2021-040
+2021-040
 2015-043
+2021-040
 2015-043
+2021-040
 2015-043
+2021-040
 2015-043
+2021-040
 2015-043
-2015-043
-2015-043
-2015-043
-2015-043
-2015-043
-2015-043
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+2021-040
+
+9
+
+213.500
+Element
+Art. 14
+Art. 14a
+Art. 14a Abs. 1
+Art. 14b
+
+10
+
+Beschluss
+01.12.2015
+12.12.2017
+20.02.2018
+12.12.2017
+
+Inkrafttreten
+01.01.2016
+01.01.2018
+01.07.2018
+01.01.2018
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
 2015-043
 2017-044
 2018-003
