@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/232.3-111.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/232.3-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -405,9 +405,9 @@ Das Verfahren ist nicht öffentlich.
 
 <sup>2</sup> Zur Anordnung vorsorglicher Massnahmen ist bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB) auch jedes Mitglied der KESB zuständig.
 
-###### § 45[^16] b. Einzelzuständigkeit
+###### § 45 b. Einzelzuständigkeit
 
-<sup>1</sup> Ein Mitglied der KESB entscheidet über die
+<sup>1</sup> Ein Mitglied der KESB entscheidet über die[^16]
 
 - a. Gewährung der Vollstreckungshilfe, soweit das kantonale Recht keine andere Behörde für zuständig erklärt (Art. 131 Abs. 1 und 290 ZGB),
 - b. Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB),
@@ -417,22 +417,21 @@ Das Verfahren ist nicht öffentlich.
 - f. Entgegennahme der gemeinsamen Erklärung betreffend gemeinsame elterliche Sorge (Art. 298 a Abs. 4 ZGB) und Regelung des persönlichen Verkehrs und des Unterhaltes bei Einigkeit der Eltern (Art. 273 Abs. 3 und Art. 287 Abs. 1 ZGB),
 - g. Regelung der Anrechnung der Erziehungsgutschriften bei gemeinsamer elterlicher Sorge geschiedener oder nicht miteinander verheirateter Eltern aufgrund einer Erklärung der Eltern an das Zivilstandsamt oder an die KESB, wenn die Eltern keine Vereinbarung einreichen (Art. 52 f <sup>bis</sup> Abs. 3 der Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung[^17]),
 - h. Aufforderung an die Eltern zu einer Mediation (Art. 314 Abs. 2 ZGB),
-- i. Erteilung der Bewilligung zur Aufnahme eines Pflegekindes und Ausübung der Pflegekinderaufsicht, soweit keine andere Behörde zuständig ist (Art. 316 Abs. 1 ZGB),
-- j. Anordnung der Inventaraufnahme oder der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB) sowie Entgegennahme des Kindesvermögensinventars nach dem Tod eines Elternteils (Art. 318 Abs. 2 ZGB),
-- k. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB),
-- l. Feststellung der Wirksamkeit, Auslegung und Ergänzung des Vorsorgeauftrags sowie Festlegung der Entschädigung und Spesen der beauftragten Person (Art. 363, 364 und 366 ZGB),
-- m. Prüfung der Kündigung des Vorsorgeauftrags (Art. 367 ZGB),
-- n. Zustimmung zu Rechtshandlungen des Ehegatten bzw. der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB),
-- o. Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 Abs. 2 und 3 und 382 Abs. 3 ZGB),
-- p. Aufnahme eines Inventars sowie dessen Prüfung und Genehmigung (Art. 405 Abs. 2 und Art. 553 Abs. 1 Ziff. 1, 2 und 4 ZGB),
-- q. Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB),
-- r. Prüfung und Genehmigung der Rechnung und des Berichts (Art. 318 Abs. 3, Art. 322 Abs. 2, Art. 415 Abs. 1 und 2 und 425 Abs. 2 ZGB) und Festsetzung der Entschädigung der Beiständin oder des Beistandes (Art. 404 Abs. 2 ZGB),
-- s. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1 <sup>bis</sup> ZGB),
-- t. Vollstreckung von Entscheiden (Art. 450 g Abs. 1 ZGB),
-- u. Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB),
-- v. Antragstellung auf Anordnung eines Inventars (Art. 553 Abs. 1 Ziff. 3 ZGB),
-- w. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB[^18]),
-- x. Entscheide in Vermögensangelegenheiten gemäss der Verordnung vom 4. Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^19].
+- i. Anordnung der Inventaraufnahme oder der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB) sowie Entgegennahme des Kindesvermögensinventars nach dem Tod eines Elternteils (Art. 318 Abs. 2 ZGB),
+- j. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB),
+- k. Feststellung der Wirksamkeit, Auslegung und Ergänzung des Vorsorgeauftrags sowie Festlegung der Entschädigung und Spesen der beauftragten Person (Art. 363, 364 und 366 ZGB),
+- l. Prüfung der Kündigung des Vorsorgeauftrags (Art. 367 ZGB),
+- m. Zustimmung zu Rechtshandlungen des Ehegatten bzw. der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB),
+- n. Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 Abs. 2 und 3 und 382 Abs. 3 ZGB),
+- o. Aufnahme eines Inventars sowie dessen Prüfung und Genehmigung (Art. 405 Abs. 2 und Art. 553 Abs. 1 Ziff. 1, 2 und 4 ZGB),
+- p. Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB),
+- q. Prüfung und Genehmigung der Rechnung und des Berichts (Art. 318 Abs. 3, Art. 322 Abs. 2, Art. 415 Abs. 1 und 2 und 425 Abs. 2 ZGB) und Festsetzung der Entschädigung der Beiständin oder des Beistandes (Art. 404 Abs. 2 ZGB),
+- r. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1 <sup>bis</sup> ZGB),
+- s. Vollstreckung von Entscheiden (Art. 450 g Abs. 1 ZGB),
+- t. Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB),
+- u. Antragstellung auf Anordnung eines Inventars (Art. 553 Abs. 1 Ziff. 3 ZGB),
+- v. Stellung eines Strafantrages (Art. 30 Abs. 2 StGB[^18]),
+- w. Entscheide in Vermögensangelegenheiten gemäss der Verordnung vom 4. Juli 2012 über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft[^19].
 
 <sup>2</sup> Im Zusammenhang mit einem hängigen Verfahren kann das Kollegium aus zureichenden Gründen über Geschäfte gemäss Abs. 1 entscheiden.
 
@@ -711,7 +710,7 @@ Das bisherige Recht wird gemäss Anhang geändert.
 [^13]: LS 232.351.
 [^14]: LS 211.1.
 [^15]: SR 272.
-[^16]: Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft seit 1. März 2017.
+[^16]: Fassung gemäss Kinder- und Jugendheimgesetz vom 27. November 2017 (OS 74, 322; ABl 2015-08-28). In Kraft seit 1. Januar 2022 (OS 76, 622).
 [^17]: SR 831.101.
 [^18]: SR 311.0.
 [^19]: SR 211.223.11.
@@ -719,3 +718,4 @@ Das bisherige Recht wird gemäss Anhang geändert.
 [^21]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
 [^22]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
 [^23]: Text siehe OS 67, 443.
+[^24]: Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft seit 1. März 2017.
