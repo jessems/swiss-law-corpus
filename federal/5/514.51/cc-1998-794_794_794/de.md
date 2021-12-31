@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)"
 short: "KMG"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20130201/de/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20130201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Kriegsmaterial
 
 (Kriegsmaterialgesetz, KMG)
 
-vom 13. Dezember 1996 (Stand am 1. Februar 2013)
+vom 13. Dezember 1996 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -196,7 +196,7 @@ Die Grundbewilligung wird natürlichen oder juristischen Personen erteilt, wenn:
 
 Für Tätigkeiten, die nach diesem Gesetz einer Bewilligung bedürfen, werden folgende Einzelbewilligungen unterschieden:
 
-- a. …[^19]
+- a. ...[^19]
 - b. Vermittlungsbewilligung;
 - c. Einfuhrbewilligung;
 - d. Ausfuhrbewilligung;
@@ -204,7 +204,7 @@ Für Tätigkeiten, die nach diesem Gesetz einer Bewilligung bedürfen, werden fo
 - f. Bewilligung für den Abschluss von Verträgen betreffend die Übertragung von Immaterialgütern, einschliesslich Know-how, oder die Einräumung von Rechten daran;
 - g.[^20] Handelsbewilligung.
 
-## 2. Abschnitt: …
+## 2. Abschnitt: ...
 
 ###### Art. 13 und 14[^21]
 
@@ -329,7 +329,7 @@ Die Inhaber einer Bewilligung nach diesem Gesetz beziehungsweise die Inhaber und
 
 <sup>1</sup> Die Kontrollorgane sind befugt, die Geschäftsräume der auskunftspflichtigen Personen während der üblichen Arbeitszeit ohne Voranmeldung zu betreten und zu besichtigen sowie in die einschlägigen Unterlagen Einsicht zu nehmen. Sie beschlagnahmen belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben weitergehende Bestimmungen des Verfahrens- und Prozessrechts vorbehalten.
 
-<sup>2</sup> Soweit notwendig können sie bei ihren Kontrollen die Polizeiorgane der Kantone und der Gemeinden, die Untersuchungsorgane der Eidgenössischen Zollverwaltung sowie den Nachrichtendienst des Bundes beiziehen.[^32]
+<sup>2</sup> Soweit notwendig können sie bei ihren Kontrollen die Polizeiorgane der Kantone und der Gemeinden, die Untersuchungsorgane des Bundesamtes für Zoll und Grenzsicherheit sowie den Nachrichtendienst des Bundes beiziehen.[^32]
 
 <sup>3</sup> Sie können im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten bearbeiten. Von den besonders schützenswerten Personendaten dürfen nur solche über administrative oder strafrechtliche Verfolgungen und Sanktionen bearbeitet werden. Weitere besonders schützenswerte Personendaten dürfen bearbeitet werden, wenn dies zur Behandlung des Einzelfalles unentbehrlich ist.
 
@@ -510,7 +510,7 @@ Hält der ausländische Staat Gegenrecht, so können die Behörden des Bundes na
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsvorschriften.
 
-<sup>2</sup> …[^56]
+<sup>2</sup> ...[^56]
 
 ###### Art. 44 Aufhebung bisherigen Rechts
 
@@ -518,11 +518,11 @@ Das Bundesgesetz vom 30. Juni 1972[^57] über das Kriegsmaterial wird aufgehoben
 
 ###### Art. 45 Änderung bisherigen Rechts
 
-…[^58]
+...[^58]
 
 ###### Art. 46 Übergangsbestimmungen
 
-<sup>1</sup> …[^59]
+<sup>1</sup> ...[^59]
 
 <sup>2</sup> Verträge über die Übertragung von Immaterialgütern, einschliesslich Know-how, oder der Einräumung von Rechten daran, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen wurden, benötigen keine Bewilligung nach diesem Gesetz.
 
@@ -567,7 +567,7 @@ Datum des Inkrafttretens: 1. April 1998[^60]
 [^29]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 [^30]: Fassung gemäss Art. 17 Ziff. 1 des Embargogesetzes vom 22. März 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3673; BBl 2001 1433).
 [^31]: SR 946.231
-[^32]: Fassung gemäss Ziff. I 7 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6921).
+[^32]: Fassung gemäss Ziff. I 15 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^33]: SR 172.021
 [^34]: Fassung gemäss Ziff. I 6 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 [^35]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).

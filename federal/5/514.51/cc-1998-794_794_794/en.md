@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Federal Act of 13 December 1996 on War Material (War Material Act, WMA)"
 short: "WMA"
 lang: "en"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20130201/en/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20130201-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on War Materiel
 
 (War Materiel Act, WMA)
 
-of 13 December 1996 (Status as on 1 February 2013)
+of 13 December 1996 (Status as on 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -331,7 +331,7 @@ The holder of a licence under this Act or the proprietor and the staff of the co
 
 <sup>1</sup> The control authorities have the right to enter and inspect the business premises of persons obliged to provide information during normal working hours without prior notice and to examine the relevant documents. They shall confiscate incriminating materiel. In the event of suspicion of an offence, more rigorous provisions of procedural law are reserved.
 
-<sup>2</sup> If necessary, they may in the course of their controls call in cantonal and communal police officers, the investigating authorities of the Customs Administration, and the Federal Intelligence Service.[^32]
+<sup>2</sup> If necessary, they may in the course of their controls call in cantonal and communal police officers, the investigating authorities of the Federal Office for Customs and Border Security, and the Federal Intelligence Service.[^32]
 
 <sup>3</sup> They may process personal data in accordance with the objectives of this Act. Particularly sensitive personal data may be processed only where it relates to administrative or criminal proceedings and sanctions. Additional particularly sensitive personal data may be processed only if this is indispensable for handling the individual case.
 
@@ -568,7 +568,7 @@ Commencement Date: 1 April 1998[^60]
 [^29]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248 257; BBl 2000 3369).
 [^30]: Amended by Art. 17 No 1 of the Embargo Act of 22 March 2002, in force since 1 Jan. 2003 (SR 946.231).
 [^31]: SR 946.231
-[^32]: Amended by No I 7 of the Ordinance of 4 Dec. 2009 on the Amendment of Legislation due to the establishment of the Federal Intelligence Service, in force since 1 Jan. 2010 (AS 2009 6921).
+[^32]: Amended by No I 15 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
 [^33]: SR 172.021
 [^34]: Amended by No I 6 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Section of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
 [^35]: Amended by No I of the Federal Act of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
