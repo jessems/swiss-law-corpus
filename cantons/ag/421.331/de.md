@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/193690/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/250127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen * (V Förderung bei
 besonderen schulischen Bedürfnissen)
-Vom 28. Juni 2000 (Stand 1. Januar 2020)
+Vom 28. Juni 2000 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom
@@ -40,7 +40,6 @@ Soweit diese Verordnung nichts anderes bestimmt, sind für diese Klassen die Bes
 SAR 401.100
 
 * Änderungstabellen am Schluss des Erlasses
-2000 S. 112
 
 1
 
@@ -114,9 +113,11 @@ Zweitsprache *
 § 11
 Zweck
 1
-Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist und die mit noch unzureichenden Deutschkenntnissen in die Volksschule eintreten, sind speziell zu fördern. Die Förderung dient dem gezielten Erwerb von Deutsch als Zweitsprache. Sie
-soll die betroffenen Schülerinnen und Schüler beim Aufbau der notwendigen unterrichtssprachlichen Kenntnisse unterstützen, um dem Regelunterricht möglichst rasch
-folgen und erfolgreich lernen zu können. *
+Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist und die mit noch
+unzureichenden Deutschkenntnissen in die Volksschule eintreten, sind speziell zu
+fördern. Die Förderung dient dem gezielten Erwerb von Deutsch als Zweitsprache.
+Sie soll die betroffenen Schülerinnen und Schüler beim Aufbau der notwendigen unterrichtssprachlichen Kenntnisse unterstützen, um dem Regelunterricht möglichst
+rasch folgen und erfolgreich lernen zu können. *
 2
 Die Zusammenarbeit von Kanton und Gemeinden mit diplomatischen Vertretungen
 und privaten Institutionen ergänzt die entsprechenden Massnahmen und verfolgt das
@@ -156,8 +157,8 @@ ein Anschlussangebot dient. *
 § 17
 Kurse in heimatlicher Sprache und Kultur
 1
-Das Departement Bildung, Kultur und Sport vermittelt zwischen Schulpflegen,
-Konsulaten und Elternvereinigungen Kurse in heimatlicher Sprache und Kultur.
+Das Departement Bildung, Kultur und Sport vermittelt zwischen Gemeinderäten,
+Konsulaten und Elternvereinigungen Kurse in heimatlicher Sprache und Kultur. *
 2
 Die Kurse werden durch Konsulate und Elternvereinigungen organisiert und können nach Bedarf bis zu 4 Unterrichtsstunden pro Woche umfassen. Die zuständigen
 Stellen und Behörden fördern durch eine angemessene Stundenplangestaltung, durch
@@ -184,11 +185,11 @@ Leistungsbereitschaft zu unterstützen, personale, soziale und methodische Kompe
 § 20
 Förderung *
 1
-Die Schule hat dafür zu sorgen, dass die Förderung von Schülerinnen und Schülern
-mit herausragenden Fähigkeiten, hohem Engagement und hoher Kreativität in erster
-Linie innerhalb der bestehenden Schulorganisation sichergestellt ist. *
+Der Gemeinderat hat dafür zu sorgen, dass die Begabungsförderung in erster Linie
+innerhalb der bestehenden Schulorganisation und mit den zur Verfügung stehenden
+Mitteln vor Ort sichergestellt ist. *
 2
-Sie kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von
+Er kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von
 Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten. *
 3
 …*
@@ -270,15 +271,15 @@ im Rahmen einer disziplinarischen Massnahme vorübergehend von der Schule ausges
 § 34a * Zweck
 1
 Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit
-sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regel klasse zurückkehren und ihre Grundausbildung abschliessen können.
+sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regelklasse zurückkehren und ihre Grundausbildung abschliessen können.
 
 6
 
 421.331
 § 34b * Zuweisung
 1
-Die Schulpflege am Herkunftsort der betreffenden Schülerin beziehungsweise des
-betreffenden Schülers entscheidet aufgrund folgender Unterlagen über die Zuweisung:
+Der Gemeinderat am Herkunftsort der betreffenden Schülerin beziehungsweise des
+betreffenden Schülers entscheidet aufgrund folgender Unterlagen über die Zuweisung: *
 a)
 Gesamtbericht der Schulleitung und der Klassenlehrperson zur aktuellen Lage
 mit einer Liste der bisher getroffenen Massnahmen, mit den laufenden oder
@@ -290,7 +291,7 @@ c)
 schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme
 eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
 2
-Sie hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung
+Er hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung
 zur beabsichtigten Zuweisung einzuholen. *
 § 34c * Organisation
 1
@@ -321,7 +322,7 @@ der Grundlage eines Austrittsgesprächs.
 Aufhebung bisherigen Rechts
 1
 Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom 15. März
-1995 1) wird aufgehoben.
+1995 2) wird aufgehoben.
 § 36
 Inkrafttreten
 1
@@ -335,7 +336,7 @@ WERTLI
 Staatsschreiber
 PFIRTER
 
-1)
+2)
 
 8
 
@@ -345,6 +346,7 @@ AGS 1995 S. 36
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+28.06.2000
 19.06.2002
 19.06.2002
 19.06.2002
@@ -405,9 +407,9 @@ Beschluss
 26.03.2014
 26.03.2014
 26.03.2014
-26.03.2014
 
 Inkrafttreten
+01.10.2000
 01.08.2002
 01.08.2002
 01.08.2002
@@ -457,7 +459,6 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -471,6 +472,7 @@ Inkrafttreten
 01.08.2014
 
 Element
+Erlass
 § 15 Abs. 3
 § 16 Abs. 3
 § 18 Abs. 1
@@ -531,9 +533,9 @@ Titel 6bis
 § 8 Abs. 1bis
 § 12 Abs. 1
 § 13 Abs. 1
-§ 13 Abs. 1bis
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -594,9 +596,9 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
 
 AGS Fundstelle
+2000 S. 112
 2002 S. 193
 2002 S. 193
 2002 S. 193
@@ -653,7 +655,6 @@ AGS Fundstelle
 2014/3-07
 2014/3-07
 2014/3-07
-2014/3-15
 2014/3-15
 2014/3-15
 2014/3-15
@@ -664,6 +665,7 @@ AGS Fundstelle
 421.331
 Beschluss
 26.03.2014
+26.03.2014
 21.01.2015
 21.01.2015
 21.01.2015
@@ -712,10 +714,16 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
+07.04.2021
 
 10
 
 Inkrafttreten
+01.08.2014
 01.08.2014
 01.08.2015
 01.08.2015
@@ -765,8 +773,14 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
+§ 13 Abs. 1bis
 § 13 Abs. 2
 § 12 Abs. 1
 § 13 Abs. 1
@@ -816,8 +830,14 @@ Titel 4.
 § 26
 § 26a
 § 26b
+§ 17 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 34b Abs. 1
+§ 34b Abs. 2
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -867,8 +887,14 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
+2014/3-15
 2014/3-15
 2015/2-03
 2015/2-03
@@ -918,11 +944,17 @@ AGS Fundstelle
 2019/6-01
 2019/6-01
 2019/6-01
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
+2021/12-18
 
 421.331
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 Ingress
 Ingress
@@ -983,9 +1015,9 @@ Titel 3.
 § 13 Abs. 3
 § 14
 § 14 Abs. 1
-§ 14 Abs. 3
 
 Beschluss
+28.06.2000
 25.10.2017
 27.06.2012
 20.11.2013
@@ -1046,9 +1078,9 @@ Beschluss
 20.06.2006
 20.03.2019
 27.06.2012
-20.06.2006
 
 Inkrafttreten
+01.10.2000
 01.08.2018
 01.08.2013
 01.08.2014
@@ -1109,9 +1141,9 @@ Inkrafttreten
 01.01.2007
 01.01.2020
 01.08.2013
-01.01.2007
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -1172,9 +1204,9 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
-eingefügt
 
 AGS Fundstelle
+2000 S. 112
 2018/4-03
 2012/7-14
 2014/3-07
@@ -1235,12 +1267,12 @@ AGS Fundstelle
 2006 S. 137
 2019/6-01
 2012/7-14
-2006 S. 137
 
 11
 
 421.331
 Element
+§ 14 Abs. 3
 § 15
 § 15 Abs. 1
 § 15 Abs. 3
@@ -1248,6 +1280,7 @@ Element
 § 16 Abs. 1
 § 16 Abs. 3
 § 16 Abs. 4
+§ 17 Abs. 1
 § 17 Abs. 2
 § 17 Abs. 3
 § 18
@@ -1256,6 +1289,8 @@ Titel 4.
 § 19 Abs. 1
 § 20
 § 20 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 2
 § 20 Abs. 2
 § 20 Abs. 3
 § 21
@@ -1286,6 +1321,8 @@ Titel 6.4.
 Titel 6bis
 § 34a
 § 34b
+§ 34b Abs. 1
+§ 34b Abs. 2
 § 34b Abs. 2
 § 34c
 § 34d
@@ -1294,6 +1331,7 @@ Titel 6bis
 12
 
 Beschluss
+20.06.2006
 20.03.2019
 27.06.2012
 19.06.2002
@@ -1301,6 +1339,7 @@ Beschluss
 20.06.2006
 19.06.2002
 02.11.2016
+07.04.2021
 20.06.2006
 20.06.2006
 20.03.2019
@@ -1309,7 +1348,9 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+07.04.2021
 20.03.2019
+07.04.2021
 20.03.2019
 20.03.2019
 20.03.2019
@@ -1339,12 +1380,15 @@ Beschluss
 20.11.2013
 20.11.2013
 20.11.2013
+07.04.2021
 26.10.2016
+07.04.2021
 20.11.2013
 20.11.2013
 20.11.2013
 
 Inkrafttreten
+01.01.2007
 01.01.2020
 01.08.2013
 01.08.2002
@@ -1352,6 +1396,7 @@ Inkrafttreten
 01.01.2007
 01.08.2002
 01.08.2017
+01.01.2022
 01.01.2007
 01.01.2007
 01.01.2020
@@ -1360,7 +1405,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
 01.01.2020
+01.01.2022
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1390,12 +1437,15 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2022
 01.01.2017
+01.01.2022
 01.08.2014
 01.08.2014
 01.08.2014
 
 Änderung
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1403,6 +1453,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -1412,6 +1463,8 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1441,12 +1494,15 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2006 S. 137
 2019/6-01
 2012/7-14
 2002 S. 193
@@ -1454,6 +1510,7 @@ AGS Fundstelle
 2006 S. 137
 2002 S. 193
 2017/5-13
+2021/12-18
 2006 S. 137
 2006 S. 137
 2019/6-01
@@ -1462,7 +1519,9 @@ AGS Fundstelle
 2019/6-01
 2019/6-01
 2019/6-01
+2021/12-18
 2019/6-01
+2021/12-18
 2019/6-01
 2019/6-01
 2019/6-01
@@ -1492,7 +1551,9 @@ AGS Fundstelle
 2014/3-07
 2014/3-07
 2014/3-07
+2021/12-18
 2016/7-31
+2021/12-18
 2014/3-07
 2014/3-07
 2014/3-07
