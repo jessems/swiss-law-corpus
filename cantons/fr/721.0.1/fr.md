@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.1/versions/6277/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.1/versions/6944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6541"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la protection de la nature et du paysage
 
 (LPNat)
 
-du 12.09.2012 (version entrée en vigueur le 01.07.2015)
+du 12.09.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -556,9 +556,11 @@ Décrète:
 
 <sup>3</sup> Le Conseil d'Etat définit les contraventions cantonales dans les domaines qui ne sont pas déjà visés par le droit fédéral.
 
+<sup>4</sup> Les infractions aux dispositions de la présente loi et à celles de sa réglementation d'exécution que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
+
 ###### Art. 58 Procédure et exécution
 
-<sup>1</sup> La poursuite et le jugement des infractions en matière de protection de la nature et du paysage ont lieu conformément à la loi sur la justice. Toutefois, pour les contraventions définies par le Conseil d'Etat, les dispositions des articles 54a et suivants de la loi du 14 novembre 1996 sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes relatifs à la procédure d'amendes d'ordre s'appliquent par analogie.
+<sup>1</sup> La poursuite et le jugement des infractions en matière de protection de la nature et du paysage ont lieu conformément à la loi sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
 <sup>2</sup> Les décisions exécutoires y relatives sont communiquées d'office à l'autorité cantonale ou communale qui a prononcé la mesure de protection; elles peuvent en outre être transmises aux autres organes qui ont versé des subventions en relation avec la mesure en question.
 
@@ -608,6 +610,8 @@ Décrète:
 | 12.09.2012 | Acte | acte de base | 01.01.2014 | 2012_084 / 2012_084a |
 | 19.12.2014 | Art. 58 | modifié | 01.07.2015 | 2014_103 |
 | 30.03.2018 | Art. 20 | modifié | 01.01.2014 | 2012_084a |
+| 06.10.2021 | Art. 57 al. 4 | introduit | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 58 al. 1 | modifié | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -615,7 +619,9 @@ Décrète:
 |---|---|---|---|---|
 | Acte | acte de base | 12.09.2012 | 01.01.2014 | 2012_084 / 2012_084a |
 | Art. 20 | modifié | 30.03.2018 | 01.01.2014 | 2012_084a |
+| Art. 57 al. 4 | introduit | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 58 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 58 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 
 [^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
 [^2]: Actuellement: Service des forêts et de la nature.

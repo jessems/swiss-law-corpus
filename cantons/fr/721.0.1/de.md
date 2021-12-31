@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.1/versions/6277/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.1/versions/6944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6541"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Natur- und Landschaftsschutz
 
 (NatG)
 
-vom 12.09.2012 (Fassung in Kraft getreten am 01.07.2015)
+vom 12.09.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -556,9 +556,11 @@ beschliesst:
 
 <sup>3</sup> Der Staatsrat definiert auf kantonaler Ebene Rechtsverletzungen für Bereiche, die vom Bundesrecht nicht abgedeckt werden.
 
+<sup>4</sup> Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
+
 ###### Art. 58 Verfahren und Vollstreckung
 
-<sup>1</sup> Zuwiderhandlungen im Bereich des Natur- und Landschaftsschutzes werden nach dem Justizgesetz verfolgt und beurteilt. Für die vom Staatsrat bestimmten Übertretungen gelten hingegen die Bestimmungen von Artikel 54a ff. des Gesetzes vom 14. November 1996 über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume über das Ordnungsbussenverfahren sinngemäss.
+<sup>1</sup> Zuwiderhandlungen im Bereich des Natur- und Landschaftsschutzes werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 <sup>2</sup> Die vollstreckbaren Entscheide werden von Amtes wegen der kantonalen oder kommunalen Behörde mitgeteilt, die die Schutzmassnahme verfügt hat; sie können ausserdem den übrigen Organen mitgeteilt werden, die Beiträge an die fragliche Massnahme geleistet haben.
 
@@ -608,6 +610,8 @@ beschliesst:
 | 12.09.2012 | Erlass | Grunderlass | 01.01.2014 | 2012_084 / 2012_084a |
 | 19.12.2014 | Art. 58 | geändert | 01.07.2015 | 2014_103 |
 | 30.03.2018 | Art. 20 | geändert | 01.01.2014 | 2012_084a |
+| 06.10.2021 | Art. 57 Abs. 4 | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 58 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -615,7 +619,9 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.09.2012 | 01.01.2014 | 2012_084 / 2012_084a |
 | Art. 20 | geändert | 30.03.2018 | 01.01.2014 | 2012_084a |
+| Art. 57 Abs. 4 | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 58 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 58 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 
 [^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 [^2]: Heute: Amt für Wald und Natur.
