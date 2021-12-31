@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>über das Harmonisierte System zur Bezeichnun
 
 Abgeschlossen in Brüssel am 14. Juni 1983 <br>Von der Bundesversammlung genehmigt am 10. Juni 1986[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987 <br>In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 1. Januar 2021)
+(Stand am 1. Januar 2022)
 
 *Präambel*
 
@@ -264,7 +264,7 @@ Anhang
 
 (Art. 2)
 
-# Nomenklatur des Harmonisierten Systems
+# Nomenklatur des Harmonisierten Systems[^7]
 
 Änderungen des Anhangs wurden vom Generalsekretär der Weltzollorganisation (WZO) in Brüssel wie folgt notifiziert:
 
@@ -275,6 +275,9 @@ Anhang
 - 08. Juli 2009 Inkraftsetzung 1.1.2012
 - 03. Juli 2014 Inkraftsetzung 1.1.2017
 - 22. Juni 2015 Inkraftsetzung 1.1.2018 (Die Vertragsparteien werden aufgefordert, die Änderungen per 1.1.2017 umzusetzen)
+- 04. Juli 2019 Inkraftsetzung 1.1.2022
+- 03. Juli 2020 Inkraftsetzung 1.1.2023 (Die Vertragsparteien werden aufgefordert, die Änderungen per 1.1.2022 umzusetzen)
+- 09. Juli 2021 Inkraftsetzung 1.1.2024 (Die Vertragsparteien werden aufgefordert, die Änderungen per 1.1.2022 umzusetzen)
 
 Geltungsbereich am 21. Januar 2020
 
@@ -448,3 +451,4 @@ Geltungsbereich am 21. Januar 2020
 [^4]: Fassung gemäss der am 11. Juli 2018 durch den Generalsekretär der Weltzollorganisation angenommen Änd., in Kraft seit 1. Jan. 2021 (AS 2021 225).
 [^5]: Fassung gemäss Art. 1 des Änderungsprot. vom 24. Juni 1986, in Kraft für die Schweiz seit 1. Jan. 1988 (AS 1987 2699).
 [^6]: SR 0.120
+[^7]: Dieser Anhang wird nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht publiziert; er wird in den Anhang zum Zolltarifgesetz vom 9. Okt. 1986 (SR 632.10), Generaltarif, aufgenommen, der im Internet unter www.bazg.admin.ch publiziert wird. Er wird ebenfalls in den gestützt auf Art. 15 Abs. 2 des Zolltarifgesetzes vom 9. Okt. 1986 herausgegebenen Zolltarif übernommen, der im Internet unter www.tares.ch konsultiert werden kann.
