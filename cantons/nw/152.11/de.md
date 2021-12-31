@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/210703/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Gesetz über die Organisation des Regierungsrates
 und der Verwaltung *
 (Regierungsratsverordnung, RRV)
-vom 7. Juli 1998 (Stand 1. Januar 2021)
+vom 7. Juli 1998 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26,
@@ -1169,6 +1169,7 @@ Hilfe an Opfer von Straftaten (ohne die Aufgaben der Beratungsstelle gemäss Art
 13. Jagd
 14. Fischerei
 15. Hundeverzeichnis, Hundesteuer
+16 * Vollzug von gerichtlich angeordneten elektronischen Überwachungen gemäss Art. 28c ZGB
 Grundbuchamt und Notariat
 1.
 Grundbuch
@@ -1816,6 +1817,16 @@ geändert
 
 A 2020, 1837
 
+14.12.2021
+
+01.01.2022
+
+§ A1-4 Abs. 1, c., 16
+
+eingefügt
+
+A 2021, 2297
+
 26
 
 152.11
@@ -1990,6 +2001,16 @@ A 2020, 1279
 geändert
 
 A 2020, 1808
+
+§ A1-4 Abs. 1, c., 16
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 2297
 
 § A1-5 Abs. 1, d., 5.
 
