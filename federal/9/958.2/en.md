@@ -4,8 +4,8 @@ sr: "958.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/689"
 title: "Ordinance of 30 November 2018 on the Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland"
 lang: "en"
-version: "2018-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/689/20181130/en/xml/fedlex-data-admin-ch-eli-cc-2018-689-20181130-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/689/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2018-689-20220101-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on the Recognition of Foreign Trading Venues for the Trading of Equity Securities of Companies with Registered Office in Switzerland
 
-of 30 November 2018 (Status as of 30 November 2018)
+of 30 November 2018 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -73,9 +73,12 @@ This Ordinance is deemed to be a financial market act pursuant to Article 1 para
 
 ###### Art. 6 Commencement and period of validity
 
-This Ordinance comes into force on 30 November 2018 at 20.00 and applies until 31 December 2021.
+<sup>1</sup> This Ordinance comes into force on 30 November 2018 at 20.00 and applies until 31 December 2021.
+
+<sup>2</sup> The period of validity of this Ordinance shall be extended until 31 December 2025.[^5]
 
 [^1]: AS 2018 4293 SR 101
 [^2]: SR 958.1
 [^3]: SR 958.1
 [^4]: SR 956.1
+[^5]: Inserted by No I of the O of 17 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 865).

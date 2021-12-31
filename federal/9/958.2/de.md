@@ -4,16 +4,16 @@ sr: "958.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/689"
 title: "Verordnung vom 30. November 2018 über die Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz"
 lang: "de"
-version: "2018-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/689/20181130/de/xml/fedlex-data-admin-ch-eli-cc-2018-689-20181130-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/689/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-689-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 958.2
 
-Verordnung <br>über die Anerkennung ausländischer Handelsplätze für <br>den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz
+Verordnung <br>über die Anerkennung ausländischer Handelsplätze für den Handel mit Beteiligungspapieren von Gesellschaften mit Sitz in der Schweiz
 
-vom 30. November 2018 (Stand am 30. November 2018)
+vom 30. November 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -71,9 +71,12 @@ Diese Verordnung gilt als Finanzmarktgesetz im Sinne von Artikel 1 Absatz 1 des 
 
 ###### Art. 6 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 30. November 2018 um 20.00 Uhr in Kraft und gilt bis zum 31. Dezember 2021.
+<sup>1</sup> Diese Verordnung tritt am 30. November 2018 um 20.00 Uhr in Kraft und gilt bis zum 31. Dezember 2021.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2025 verlängert.[^5]
 
 [^1]: SR 101
 [^2]: SR 958.1
 [^3]: SR 958.1
 [^4]: SR 956.1
+[^5]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 865).
