@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.18"
 title: "Verordnung über den Unterstützungsbeitrag an die Personalverbände"
 lang: "de"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.18/versions/5022/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.18/versions/7013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6237"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Unterstützungsbeitrag an die Personalverbände
 
-vom 12.12.2006 (Fassung in Kraft getreten am 01.01.2007)
+vom 12.12.2006 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 2 Höhe des freiwilligen Unterstützungsbeitrags
 
-<sup>1</sup> Der freiwillige Unterstützungsbeitrag (der Unterstützungsbeitrag) beträgt zwei Franken pro Monat (24 Franken pro Jahr).
+<sup>1</sup> Der freiwillige Unterstützungsbeitrag (der Unterstützungsbeitrag) beträgt Fr. 2.50 pro Monat (30 Franken pro Jahr).
 
 <sup>2</sup> Er wird nicht im Verhältnis zum Beschäftigungsgrad erhoben.
 
@@ -72,9 +72,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.12.2006 | Erlass | Grunderlass | 01.01.2007 | 2006_168 |
+| 30.11.2021 | Art. 2 Abs. 1 | geändert | 01.01.2022 | 2021_172 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.12.2006 | 01.01.2007 | 2006_168 |
+| Art. 2 Abs. 1 | geändert | 30.11.2021 | 01.01.2022 | 2021_172 |
