@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV)"
 short: "PatV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20190101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20190101-de-xml-4.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Erfindungspatente
 
 (Patentverordnung, PatV<sup>[^1]</sup>)
 
-vom 19. Oktober 1977 (Stand am 1. Januar 2019)
+vom 19. Oktober 1977 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -32,43 +32,43 @@ verordnet:
 
 <sup>1</sup> Der Vollzug der Verwaltungsaufgaben, die sich aus dem PatG[^7] ergeben, ist Sache des Eidgenössischen Instituts für Geistiges Eigentum (IGE)[^8].
 
-<sup>2</sup> Der Vollzug der Artikel 86*a*–86*k* PatG und der Artikel 112–112*f* dieser Verordnung ist Sache der Eidgenössischen Zollverwaltung.[^9]
+<sup>2</sup> Der Vollzug der Artikel 86*a*–86*k* PatG und der Artikel 112–112*f* dieser Verordnung ist Sache des Bundesamts für Zoll und Grenzsicherheit (BAZG)[^9].[^10]
 
-###### Art. 2[^10] Einreichungsdatum bei Postsendungen
+###### Art. 2[^11] Einreichungsdatum bei Postsendungen
 
 Als Einreichungsdatum gilt bei Postsendungen der Zeitpunkt, in dem eine Sendung der Schweizerischen Post zuhanden des IGE übergeben wird.
 
-###### Art. 3[^11] Unterschrift
+###### Art. 3[^12] Unterschrift
 
 <sup>1</sup> Eingaben müssen unterzeichnet sein.
 
 <sup>2</sup> Fehlt auf einer Eingabe die rechtsgültige Unterschrift, so wird das ursprüngliche Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete Eingabe innerhalb eines Monats nach Aufforderung durch das IGE nachgereicht wird.
 
-<sup>3</sup> Der Antrag auf Erteilung des Patents (Art. 24), des Zertifikats (Art. 127*c* Abs. 1), der Verlängerung des Zertifikats (Art. 127*c* Abs. 2) oder des pädiatrischen Zertifikats (Art. 127*w*) muss nicht unterzeichnet sein. Das IGE kann weitere Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.[^12]
+<sup>3</sup> Der Antrag auf Erteilung des Patents (Art. 24), des Zertifikats (Art. 127*c* Abs. 1), der Verlängerung des Zertifikats (Art. 127*c* Abs. 2) oder des pädiatrischen Zertifikats (Art. 127*w*) muss nicht unterzeichnet sein. Das IGE kann weitere Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.[^13]
 
 ###### Art. 4 Sprache
 
-<sup>1</sup> Eingaben an das IGE müssen in einer schweizerischen Amtssprache abgefasst sein.[^13]
+<sup>1</sup> Eingaben an das IGE müssen in einer schweizerischen Amtssprache abgefasst sein.[^14]
 
-<sup>2</sup> Die vom Anmelder[^14] bei der Anmeldung[^15] gewählte Amtssprache ist die Verfahrenssprache.
+<sup>2</sup> Die vom Anmelder[^15] bei der Anmeldung[^16] gewählte Amtssprache ist die Verfahrenssprache.
 
 <sup>3</sup> Die für die technischen Unterlagen einmal gewählte Sprache ist beizubehalten. Änderungen der technischen Unterlagen in einer andern Sprache werden nicht entgegengenommen. Dies gilt auch für den Teilverzicht (Art. 24 PatG).
 
 <sup>4</sup> Werden andere Eingaben nicht in der Verfahrenssprache eingereicht, so kann die Übersetzung in diese Sprache verlangt werden.
 
-<sup>5</sup> Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, brauchen nur berücksichtigt zu werden, wenn eine Übersetzung in einer Amtssprache vorliegt; vorbehalt en bleiben die Artikel 40 Absatz 2, 45 Absatz 3, 75 Absatz 4 und 127*p* Absatz 3.[^16]
+<sup>5</sup> Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, brauchen nur berücksichtigt zu werden, wenn eine Übersetzung in einer Amtssprache vorliegt; vorbehalten bleiben die Artikel 40 Absatz 2, 45 Absatz 3, 75 Absatz 4 und 127*p* Absatz 3.[^17]
 
-<sup>6</sup> Ist die Übersetzung eines Dokuments einzureichen und bestehen Zweifel an ihrer Richtigkeit, so kann verlangt werden, dass die Richtigkeit innerhalb der dafür angesetzten Frist bescheinigt wird. Das IGE teilt die Gründe für seine Zweifel mit. Wird die Bescheinigung nicht eingereicht, so gilt das Dokument als nicht eingegangen.[^17]
+<sup>6</sup> Ist die Übersetzung eines Dokuments einzureichen und bestehen Zweifel an ihrer Richtigkeit, so kann verlangt werden, dass die Richtigkeit innerhalb der dafür angesetzten Frist bescheinigt wird. Das IGE teilt die Gründe für seine Zweifel mit. Wird die Bescheinigung nicht eingereicht, so gilt das Dokument als nicht eingegangen.[^18]
 
-<sup>7</sup> Sind die Unterlagen einer Teilanmeldung (Art. 57 PatG), eines Antrags auf Errichtung eines neuen Patents (Art. 25, 27 und 30 PatG) oder einer Anmeldung, die ein Prioritätsrecht aufgrund einer schweizerischen Erstanmeldung beansprucht (innere Priorität, Art. 17 Abs. 1<sup>ter</sup> PatG), nicht in der Amtssprache der früheren Anmeldung oder des ursprünglichen Patents abgefasst, so setzt das IGE dem Anmelder oder Patentinhaber eine Frist, innerhalb deren er eine Übersetzung in diese Sprache einreichen kann.[^18]
+<sup>7</sup> Sind die Unterlagen einer Teilanmeldung (Art. 57 PatG), eines Antrags auf Errichtung eines neuen Patents (Art. 25, 27 und 30 PatG) oder einer Anmeldung, die ein Prioritätsrecht aufgrund einer schweizerischen Erstanmeldung beansprucht (innere Priorität, Art. 17 Abs. 1<sup>ter</sup> PatG), nicht in der Amtssprache der früheren Anmeldung oder des ursprünglichen Patents abgefasst, so setzt das IGE dem Anmelder oder Patentinhaber eine Frist, innerhalb deren er eine Übersetzung in diese Sprache einreichen kann.[^19]
 
-###### Art. 4a[^19] Elektronische Kommunikation
+###### Art. 4a[^20] Elektronische Kommunikation
 
 <sup>1</sup> Das IGE kann die elektronische Kommunikation zulassen.
 
 <sup>2</sup> Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.
 
-###### Art. 4b[^20] Nachweise
+###### Art. 4b[^21] Nachweise
 
 <sup>1</sup> Das IGE kann verlangen, dass ihm Nachweise zu einer Eingabe eingereicht werden, wenn es begründete Zweifel an deren Richtigkeit hat.
 
@@ -78,35 +78,35 @@ Als Einreichungsdatum gilt bei Postsendungen der Zeitpunkt, in dem eine Sendung 
 
 <sup>1</sup> Sind an einer Anmeldung mehrere Personen beteiligt, so haben sie entweder eine von ihnen zu bezeichnen, der das IGE alle Mitteilungen mit Wirkung für alle zustellen kann, oder einen gemeinsamen Vertreter zu bestellen.
 
-<sup>2</sup> Solange weder das eine noch das andere geschehen ist, wählt das IGE eine Person als Zustellungsempfänger im Sinne von Absatz 1. Widerspricht eine der anderen Personen, so fordert das IGE alle Beteiligten auf, nach Absatz 1 zu handeln.[^21]
+<sup>2</sup> Solange weder das eine noch das andere geschehen ist, wählt das IGE eine Person als Zustellungsempfänger im Sinne von Absatz 1. Widerspricht eine der anderen Personen, so fordert das IGE alle Beteiligten auf, nach Absatz 1 zu handeln.[^22]
 
-###### Art. 6 und 7[^22]
+###### Art. 6 und 7[^23]
 
 ## Zweites Kapitel: Vertretung
 
-###### Art. 8[^23]
+###### Art. 8[^24]
 
-###### Art. 8a[^24]
+###### Art. 8a[^25]
 
 <sup>1</sup> Lässt sich ein Anmelder oder Patentinhaber vor dem IGE vertreten, so kann das IGE eine schriftliche Vollmacht verlangen.
 
 <sup>2</sup> Als Vertreter in das Register nach Artikel 93 eingetragen wird, wer vom Anmelder oder Patentinhaber ermächtigt worden ist, in dessen Namen alle im PatG oder in dieser Verordnung vorgesehenen Erklärungen gegenüber dem IGE abzugeben und Mitteilungen des IGE entgegenzunehmen. Wird dem IGE nicht ausdrücklich eine Einschränkung der Ermächtigung kundgetan, so gilt diese als umfassend.
 
-###### Art. 9[^25]
+###### Art. 9[^26]
 
 ## Drittes Kapitel: Fristen
 
-###### Art. 10[^26] Berechnung
+###### Art. 10[^27] Berechnung
 
-<sup>1</sup> …[^27]
+<sup>1</sup> …[^28]
 
-<sup>2</sup> Berechnet sich eine Frist nach Monaten oder Jahren, so endet sie im letzten Monat an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem sie zu laufen begann. Fehlt ein entsprechender Tag, so endet die Frist am letzten Tag des letzten Monats.[^28]
+<sup>2</sup> Berechnet sich eine Frist nach Monaten oder Jahren, so endet sie im letzten Monat an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem sie zu laufen begann. Fehlt ein entsprechender Tag, so endet die Frist am letzten Tag des letzten Monats.[^29]
 
 <sup>3</sup> Wird eine Frist vom Prioritätsdatum an berechnet und werden mehrere Prioritäten beansprucht, so ist das früheste Prioritätsdatum massgebend.
 
-###### Art. 11–13[^29]
+###### Art. 11–13[^30]
 
-###### Art. 14[^30] Weiterbehandlung
+###### Art. 14[^31] Weiterbehandlung
 
 <sup>1</sup>
 
@@ -122,32 +122,32 @@ Die Weiterbehandlung (Art. 46*a*PatG) ist ausgeschlossen bei den Fristen:
 - h. für die Zahlung der Übermittlungs-, Recherchen- und internationalen Gebühren (Art. 121 und 122);
 - i. für den Antrag auf Durchführung einer Recherche internationaler Art (Art. 126 Abs. 2);
 - j. für den Antrag auf Rückerstattung von Jahresgebühren (Art. 127*m*Abs. 6);
-- k.[^31] für die Mitteilung des Zahlungszwecks (Art. 6 Abs. 2 der V des IGE vom 14. Juni 2016[^32] über Gebühren, GebV-IGE);
-- l.[^33] …
+- k.[^32] für die Mitteilung des Zahlungszwecks (Art. 6 Abs. 2 der V des IGE vom 14. Juni 2016[^33] über Gebühren, GebV-IGE);
+- l.[^34] …
 
-<sup>2</sup> Ist eine der Voraussetzungen für die Weiterbehandlung nicht erfüllt, so wird der Weiterbehandlungsantrag abgewiesen.[^34]
+<sup>2</sup> Ist eine der Voraussetzungen für die Weiterbehandlung nicht erfüllt, so wird der Weiterbehandlungsantrag abgewiesen.[^35]
 
 ###### Art. 15 Wiedereinsetzung in den früheren Stand <br>a. Form und Inhalt des Gesuchs
 
-<sup>1</sup> Im Gesuch um Wiedereinsetzung in den früheren Stand (Art. 47 PatG) sind die Tatsachen zu bezeichnen, auf die sich das Gesuch stützt. Innert der Frist für die Einreichung des Wiedereinsetzungsgesuchs ist die versäumte Handlung vollständig nachzuholen. Ist eine dieser Bedingungen nicht erfüllt, so wird auf das Wiedereinsetzungsgesuch nicht eingetreten.[^35]
+<sup>1</sup> Im Gesuch um Wiedereinsetzung in den früheren Stand (Art. 47 PatG) sind die Tatsachen zu bezeichnen, auf die sich das Gesuch stützt. Innert der Frist für die Einreichung des Wiedereinsetzungsgesuchs ist die versäumte Handlung vollständig nachzuholen. Ist eine dieser Bedingungen nicht erfüllt, so wird auf das Wiedereinsetzungsgesuch nicht eingetreten.[^36]
 
 <sup>2</sup> Es ist die Wiedereinsetzungsgebühr zu zahlen.
 
 ###### Art. 16 b. Prüfung des Gesuchs
 
-<sup>1</sup> Ist die Wiedereinsetzungsgebühr nicht bei der Einreichung des Gesuchs gezahlt worden, so setzt das IGE dem Gesuchsteller eine Nachfrist.[^36]
+<sup>1</sup> Ist die Wiedereinsetzungsgebühr nicht bei der Einreichung des Gesuchs gezahlt worden, so setzt das IGE dem Gesuchsteller eine Nachfrist.[^37]
 
-<sup>2</sup> Sind die zur Begründung des Gesuchs bezeichneten Tatsachen nicht glaubhaft gemacht, so setzt das IGE dem Gesuchsteller eine Frist zur Behebung des Mangels. Genügen die geltend gemachten Gründe nicht, so weist es das Gesuch endgültig ab. Zuvor ist dem Gesuchsteller Gelegenheit zu geben, innerhalb einer angemessenen Frist zur beabsichtigten Abweisung Stellung zu nehmen.[^37]
+<sup>2</sup> Sind die zur Begründung des Gesuchs bezeichneten Tatsachen nicht glaubhaft gemacht, so setzt das IGE dem Gesuchsteller eine Frist zur Behebung des Mangels. Genügen die geltend gemachten Gründe nicht, so weist es das Gesuch endgültig ab. Zuvor ist dem Gesuchsteller Gelegenheit zu geben, innerhalb einer angemessenen Frist zur beabsichtigten Abweisung Stellung zu nehmen.[^38]
 
 <sup>3</sup> Wird das Gesuch gutgeheissen, so kann dem Gesuchsteller die Gebühr ganz oder teilweise zurückerstattet werden.
 
 ## Viertes Kapitel: Gebühren
 
-###### Art. 17[^38] Gebührenverordnung
+###### Art. 17[^39] Gebührenverordnung
 
-Die Höhe der nach dem PatG und dieser Verordnung zu zahlenden Gebühren sowie die Zahlungsmodalitäten sind in der GebV-IGE[^39] festgelegt.
+Die Höhe der nach dem PatG und dieser Verordnung zu zahlenden Gebühren sowie die Zahlungsmodalitäten sind in der GebV-IGE[^40] festgelegt.
 
-###### Art. 17a[^40] Gebührenarten
+###### Art. 17a[^41] Gebührenarten
 
 <sup>1</sup>
 
@@ -156,20 +156,20 @@ Um ein Patent zu erlangen oder aufrechtzuerhalten, sind folgende Gebühren zu be
 - a. die Anmeldegebühr;
 - b. die Anspruchsgebühr;
 - c. die Prüfungsgebühr;
-- d.[^41] …
+- d.[^42] …
 - e. die Jahresgebühren.
 
-<sup>2</sup> …[^42]
+<sup>2</sup> …[^43]
 
-###### Art. 18[^43] Jahresgebühren <br>a. Fälligkeit im Allgemeinen
+###### Art. 18[^44] Jahresgebühren <br>a. Fälligkeit im Allgemeinen
 
-<sup>1</sup> Die Jahresgebühren sind für jede Anmeldung und jedes Patent ab Beginn des vierten Jahres nach der Anmeldung alljährlich im Voraus zu bezahlen.[^44]
+<sup>1</sup> Die Jahresgebühren sind für jede Anmeldung und jedes Patent ab Beginn des vierten Jahres nach der Anmeldung alljährlich im Voraus zu bezahlen.[^45]
 
-<sup>2</sup> Sie werden jedes Jahr am letzten Tag des Monats fällig, in dem das der Anmeldung zuerkannte Anmeldedatum liegt.[^45]
+<sup>2</sup> Sie werden jedes Jahr am letzten Tag des Monats fällig, in dem das der Anmeldung zuerkannte Anmeldedatum liegt.[^46]
 
-<sup>3</sup> Sie sind spätestens am letzten Tag des sechsten Monats ab der Fälligkeit zu zahlen; erfolgt die Zahlung nach dem letzten Tag des dritten Monats ab der Fälligkeit, so ist ein Zuschlag zu entrichten.[^46]
+<sup>3</sup> Sie sind spätestens am letzten Tag des sechsten Monats ab der Fälligkeit zu zahlen; erfolgt die Zahlung nach dem letzten Tag des dritten Monats ab der Fälligkeit, so ist ein Zuschlag zu entrichten.[^47]
 
-###### Art. 18a[^47] b. Fälligkeit bei Anmeldungen und bei Errichtung neuer Patente
+###### Art. 18a[^48] b. Fälligkeit bei Anmeldungen und bei Errichtung neuer Patente
 
 <sup>1</sup> Für eine aus der Teilung einer früheren Anmeldung hervorgehende Teilanmeldung richten sich der Betrag und die Fälligkeit der Jahresgebühren nach dem Anmeldedatum nach Artikel 57 PatG.
 
@@ -177,46 +177,46 @@ Um ein Patent zu erlangen oder aufrechtzuerhalten, sind folgende Gebühren zu be
 
 <sup>3</sup> Die bei der Einreichung der Teilanmeldung oder des Antrages auf Errichtung des neuen Patentes bereits fälligen Jahresgebühren sind innerhalb von sechs Monaten nach Einreichung der Teilanmeldung oder des Antrages auf Errichtung des neuen Patentes zu bezahlen; erfolgt die Zahlung in den letzten drei Monaten, so ist ein Zuschlag zu entrichten.
 
-###### Art. 18b[^48] c. Nicht rechtzeitige Zahlung
+###### Art. 18b[^49] c. Nicht rechtzeitige Zahlung
 
-<sup>1</sup> Auf eine Anmeldung, für die eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden ist, wird nicht eingetreten; ein Patent, für das eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden ist, wird im Register gelöscht.[^49]
+<sup>1</sup> Auf eine Anmeldung, für die eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden ist, wird nicht eingetreten; ein Patent, für das eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden ist, wird im Register gelöscht.[^50]
 
 <sup>2</sup> Das IGE löscht das Patent mit Wirkung vom Datum der Fälligkeit der nicht gezahlten Jahresgebühr; wird das Patent erst nach diesem Datum erteilt, so wird es mit Wirkung vom Erteilungsdatum gelöscht. Die Löschung wird dem Patentinhaber angezeigt.
 
-###### Art. 18c[^50] d. Vorauszahlung
+###### Art. 18c[^51] d. Vorauszahlung
 
 <sup>1</sup> Jahresgebühren können frühestens zwei Monate vor ihrer Fälligkeit gezahlt werden.
 
 <sup>2</sup> Löscht das IGE ein Patent, so erstattet es die noch nicht fällige Jahresgebühr zurück.
 
-###### Art. 18d[^51] e. Zahlungserinnerung
+###### Art. 18d[^52] e. Zahlungserinnerung
 
 Das IGE macht den Anmelder oder Patentinhaber auf die Fälligkeit einer Jahresgebühr aufmerksam und weist ihn auf das Ende der Zahlungsfrist und die Folgen der nicht rechtzeitigen Zahlung der Gebühr hin. Es kann auf Verlangen des Anmelders oder Patentinhabers Anzeigen statt an ihn an Dritte versenden, die für ihn regelmässig Zahlungen leisten. Ins Ausland werden keine Anzeigen versandt.
 
-###### Art. 19[^52] Löschung des Patents
+###### Art. 19[^53] Löschung des Patents
 
 Die Löschung eines Patents ist gebührenfrei.
 
-###### Art. 19a[^53]
+###### Art. 19a[^54]
 
 ###### Art. 20 Rückerstattung
 
 <sup>1</sup>
 
-Wird eine Anmeldung vollständig zurückgezogen oder abgewiesen oder wird auf sie nicht eingetreten, so erstattet das IGE zurück:[^54]
+Wird eine Anmeldung vollständig zurückgezogen oder abgewiesen oder wird auf sie nicht eingetreten, so erstattet das IGE zurück:[^55]
 
-- a.[^55] eine im Voraus gezahlte, noch nicht fällige Jahresgebühr;
-- b.[^56] …
-- c.[^57] die Recherchengebühr unter den in Artikel 54 Absatz 4 vorgesehenen Bedingungen;
-- d.[^58] die Prüfungsgebühr, sofern das IGE die Sachprüfung noch nicht aufgenommen hat.
+- a.[^56] eine im Voraus gezahlte, noch nicht fällige Jahresgebühr;
+- b.[^57] …
+- c.[^58] die Recherchengebühr unter den in Artikel 54 Absatz 4 vorgesehenen Bedingungen;
+- d.[^59] die Prüfungsgebühr, sofern das IGE die Sachprüfung noch nicht aufgenommen hat.
 
-<sup>2</sup> Wird ein Patent, für das eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden ist, im Register gelöscht, so wird die Jahresgebühr zurückerstattet.[^59]
+<sup>2</sup> Wird ein Patent, für das eine fällige Jahresgebühr nicht rechtzeitig gezahlt worden ist, im Register gelöscht, so wird die Jahresgebühr zurückerstattet.[^60]
 
 # Zweiter Titel: Die Anmeldung
 
 ## Erstes Kapitel: Allgemeines
 
-###### Art. 21[^60] Einzureichende Unterlagen
+###### Art. 21[^61] Einzureichende Unterlagen
 
 Wer ein Patent erlangen will, muss folgende Unterlagen einreichen:
 
@@ -230,17 +230,17 @@ Wer ein Patent erlangen will, muss folgende Unterlagen einreichen:
 
 ###### Art. 22 Berichtigung von Fehlern
 
-<sup>1</sup> Sprachliche Fehler, Schreibfehler und Unrichtigkeiten in den Unterlagen können auf Antrag oder von Amtes wegen berichtigt werden; vorbehalten bleiben die Artikel 37 und 52.[^61]
+<sup>1</sup> Sprachliche Fehler, Schreibfehler und Unrichtigkeiten in den Unterlagen können auf Antrag oder von Amtes wegen berichtigt werden; vorbehalten bleiben die Artikel 37 und 52.[^62]
 
 <sup>2</sup> Die Berichtigung der Beschreibung, der Patentansprüche oder der Zeichnungen ist nur zulässig, wenn offensichtlich ist, dass schon die fehlerhafte Stelle nichts anderes aussagen wollte.
 
 ## Zweites Kapitel: Der Antrag auf Erteilung des Patentes
 
-###### Art. 23[^62] Form
+###### Art. 23[^63] Form
 
 <sup>1</sup> Für den Antrag ist ein vom IGE zugelassenes Formular zu benützen.
 
-<sup>2</sup> Enthält ein im Übrigen formgültiger Antrag alle verlangten Angaben, so kann das IGE auf die Einreichung des Formulars verzichten.[^63]
+<sup>2</sup> Enthält ein im Übrigen formgültiger Antrag alle verlangten Angaben, so kann das IGE auf die Einreichung des Formulars verzichten.[^64]
 
 ###### Art. 24 Inhalt
 
@@ -251,17 +251,17 @@ Der Antrag muss folgende Angaben enthalten:
 - a. das Begehren auf Erteilung eines Patentes;
 - b. den Titel der Erfindung (Art. 26 Abs. 1);
 - c. Namen und Vornamen oder Firma, Wohnsitz oder Sitz sowie Adresse des Anmelders;
-- d.[^64] ein Verzeichnis der eingereichten Akten;
-- e.[^65] …
+- d.[^65] ein Verzeichnis der eingereichten Akten;
+- e.[^66] …
 
 <sup>2</sup>
 
 Der Antrag muss ausserdem enthalten:
 
-- a.[^66] wenn der Anmelder nicht in der Schweiz wohnhaft ist oder nicht Sitz in der Schweiz hat, sein Zustellungsdomizil in der Schweiz;
-- a<sup>bis</sup>.[^67] wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
+- a.[^67] wenn der Anmelder nicht in der Schweiz wohnhaft ist oder nicht Sitz in der Schweiz hat, sein Zustellungsdomizil in der Schweiz;
+- a<sup>bis</sup>.[^68] wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
 - b. im Falle mehrerer Anmelder die Bezeichnung des Zustellungsempfängers;
-- c.[^68] wenn es sich um eine Teilanmeldung handelt, die Bezeichnung als solche sowie die Nummer der früheren Anmeldung und das beanspruchte Anmeldedatum;
+- c.[^69] wenn es sich um eine Teilanmeldung handelt, die Bezeichnung als solche sowie die Nummer der früheren Anmeldung und das beanspruchte Anmeldedatum;
 - d. wenn eine Priorität beansprucht wird, die Prioritätserklärung (Art. 39);
 - e. wenn eine Ausstellungsimmunität geltend gemacht wird, die Erklärung über die Ausstellungsimmunität (Art. 44).
 
@@ -271,9 +271,9 @@ Der Antrag muss ausserdem enthalten:
 
 <sup>1</sup> Die technischen Unterlagen bestehen aus der Beschreibung der Erfindung, den Patentansprüchen, den Zeichnungen und der Zusammenfassung. Jeder Bestandteil muss auf einem neuen Blatt beginnen.
 
-<sup>2</sup> …[^69]
+<sup>2</sup> …[^70]
 
-<sup>3</sup> Sie müssen eine unmittelbare sowie eine elektronische Vervielfältigung, insbesondere durch Scanning, gestatten.[^70] Die Blätter dürfen nicht gefaltet sein und sind einseitig zu beschriften.
+<sup>3</sup> Sie müssen eine unmittelbare sowie eine elektronische Vervielfältigung, insbesondere durch Scanning, gestatten.[^71] Die Blätter dürfen nicht gefaltet sein und sind einseitig zu beschriften.
 
 <sup>4</sup> Sie sind auf biegsamem, weissem, glattem, mattem und widerstandsfähigem Papier im Format A4 (21 cm mal 29,7 cm) einzureichen.
 
@@ -285,19 +285,19 @@ Der Antrag muss ausserdem enthalten:
 
 <sup>8</sup> Die Beschreibung, die Patentansprüche und die Zusammenfassung dürfen keine Zeichnungen enthalten.
 
-<sup>9</sup> Masseinheiten sind nach den Vorschriften der Einheitenverordnung vom 23. November 1994[^71] anzugeben; zusätzliche Angaben in anderen Masseinheiten sind zulässig. Für mathematische und chemische Formeln sind die auf dem Fachgebiet üblichen Schreibweisen und Symbole zu verwenden.[^72]
+<sup>9</sup> Masseinheiten sind nach den Vorschriften der Einheitenverordnung vom 23. November 1994[^72] anzugeben; zusätzliche Angaben in anderen Masseinheiten sind zulässig. Für mathematische und chemische Formeln sind die auf dem Fachgebiet üblichen Schreibweisen und Symbole zu verwenden.[^73]
 
 <sup>10</sup> Grundsätzlich sind nur solche technischen Bezeichnungen, Zeichen und Symbole zu verwenden, die auf dem Fachgebiet allgemein anerkannt sind. Terminologie und Zeichen sollen in der Anmeldung einheitlich sein.
 
-<sup>11</sup> Soweit das IGE die technischen Unterlagen elektronisch entgegennimmt (Art. 4*a*), kann es von diesem Kapitel abweichende Anforderungen festlegen; es veröffentlicht diese in geeigneter Weise.[^73]
+<sup>11</sup> Soweit das IGE die technischen Unterlagen elektronisch entgegennimmt (Art. 4*a*), kann es von diesem Kapitel abweichende Anforderungen festlegen; es veröffentlicht diese in geeigneter Weise.[^74]
 
 ###### Art. 26 Beschreibung
 
-<sup>1</sup> Die Beschreibung beginnt mit dem Titel, der eine kurze und genaue technische Bezeichnung der Erfindung wiedergibt. Der Titel darf keine Fantasiebezeichnung enthalten. Der endgültige Titel wird von Amtes wegen festgelegt.[^74]
+<sup>1</sup> Die Beschreibung beginnt mit dem Titel, der eine kurze und genaue technische Bezeichnung der Erfindung wiedergibt. Der Titel darf keine Fantasiebezeichnung enthalten. Der endgültige Titel wird von Amtes wegen festgelegt.[^75]
 
-<sup>2</sup> …[^75]
+<sup>2</sup> …[^76]
 
-<sup>3</sup> In der Einleitung ist die Erfindung in den Grundzügen so zu umreissen, dass danach die technische Aufgabe und ihre Lösung verstanden werden können.[^76]
+<sup>3</sup> In der Einleitung ist die Erfindung in den Grundzügen so zu umreissen, dass danach die technische Aufgabe und ihre Lösung verstanden werden können.[^77]
 
 <sup>4</sup> Die Beschreibung soll eine Aufzählung der Figuren der Zeichnungen enthalten, mit einer kurzen Angabe, was jede Figur darstellt.
 
@@ -305,13 +305,13 @@ Der Antrag muss ausserdem enthalten:
 
 <sup>6</sup> Sofern es nicht offensichtlich ist, muss die Beschreibung angeben, wie der Gegenstand der Erfindung gewerblich anwendbar ist.
 
-<sup>7</sup> …[^77]
+<sup>7</sup> …[^78]
 
-<sup>8</sup> …[^78]
+<sup>8</sup> …[^79]
 
-###### Art. 27[^79] Sequenzprotokoll
+###### Art. 27[^80] Sequenzprotokoll
 
-<sup>1</sup> Sind in der Anmeldung Nukleotid- oder Aminosäuresequenzen offenbart, so muss die Beschreibung ein Sequenzprotokoll enthalten, das dem Anhang C der Verwaltungsvorschriften zum Vertrag vom 19. Juni 1970[^80] über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) entspricht.
+<sup>1</sup> Sind in der Anmeldung Nukleotid- oder Aminosäuresequenzen offenbart, so muss die Beschreibung ein Sequenzprotokoll enthalten, das dem Anhang C der Verwaltungsvorschriften zum Vertrag vom 19. Juni 1970[^81] über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) entspricht.
 
 <sup>2</sup> Ein nach dem Anmeldedatum eingereichtes Sequenzprotokoll ist nicht Bestandteil der Beschreibung.
 
@@ -319,13 +319,13 @@ Der Antrag muss ausserdem enthalten:
 
 <sup>1</sup> Die benutzte Fläche der Zeichnungsblätter darf 17 cm mal 26,2 cm nicht überschreiten und keine Umrahmungen aufweisen.
 
-<sup>2</sup> Die Zeichnungen sind in unverwischbaren, gleichmässig starken und klaren Linien und Strichen ohne Farben oder Tönungen auszuführen; sie müssen sich unmittelbar für die Veröffentlichung sowie für die elektronische Vervielfältigung eignen.[^81]
+<sup>2</sup> Die Zeichnungen sind in unverwischbaren, gleichmässig starken und klaren Linien und Strichen ohne Farben oder Tönungen auszuführen; sie müssen sich unmittelbar für die Veröffentlichung sowie für die elektronische Vervielfältigung eignen.[^82]
 
 <sup>3</sup> Schnitte sind durch Schraffierungen zu kennzeichnen, welche die Erkennbarkeit der Bezugszeichen und Führungslinien nicht beeinträchtigen dürfen.
 
-<sup>4</sup> Der Massstab der Zeichnungen und die zeichnerische Ausführung müssen gewährleisten, dass die fotografische oder die elektronische Wiedergabe alle Einzelheiten mühelos erkennen lässt.[^82] Wird der Massstab auf der Zeichnung angegeben, so ist er zeichnerisch darzustellen; andere Massangaben sind in der Regel nicht zulässig.
+<sup>4</sup> Der Massstab der Zeichnungen und die zeichnerische Ausführung müssen gewährleisten, dass die fotografische oder die elektronische Wiedergabe alle Einzelheiten mühelos erkennen lässt.[^83] Wird der Massstab auf der Zeichnung angegeben, so ist er zeichnerisch darzustellen; andere Massangaben sind in der Regel nicht zulässig.
 
-<sup>5</sup> Zahlen, Buchstaben und Bezugszeichen in den Zeichnungen müssen einfach und eindeutig sein.[^83]
+<sup>5</sup> Zahlen, Buchstaben und Bezugszeichen in den Zeichnungen müssen einfach und eindeutig sein.[^84]
 
 <sup>6</sup> Die Bezugszeichen in den Zeichnungen und in der Beschreibung oder den Patentansprüchen müssen miteinander übereinstimmen.
 
@@ -333,13 +333,13 @@ Der Antrag muss ausserdem enthalten:
 
 <sup>8</sup> Die einzelnen Figuren sind klar voneinander zu trennen, aber platzsparend anzuordnen. Sie sind durch arabische Zahlen fortlaufend und unabhängig von den Zeichnungsblättern zu nummerieren.
 
-<sup>9</sup> Die Zeichnungen dürfen keine Erläuterungen enthalten. Zugelassen sind lediglich kurze Bezeichnungen oder Stichworte, die die Zeichnung besser verständlich machen; sie sind in der Sprache der Anmeldung abzufassen.[^84]
+<sup>9</sup> Die Zeichnungen dürfen keine Erläuterungen enthalten. Zugelassen sind lediglich kurze Bezeichnungen oder Stichworte, die die Zeichnung besser verständlich machen; sie sind in der Sprache der Anmeldung abzufassen.[^85]
 
 ###### Art. 29 Patentansprüche
 
 <sup>1</sup> In den Patentansprüchen sind die technischen Merkmale der Erfindung anzugeben.
 
-<sup>2</sup> Die Patentansprüche müssen klar und möglichst knapp gefasst sein.[^85]
+<sup>2</sup> Die Patentansprüche müssen klar und möglichst knapp gefasst sein.[^86]
 
 <sup>3</sup> Sie sind systematisch, klar und übersichtlich zu gliedern.
 
@@ -349,19 +349,19 @@ Der Antrag muss ausserdem enthalten:
 
 <sup>6</sup> Die Patentansprüche sind fortlaufend mit arabischen Zahlen zu nummerieren.
 
-###### Art. 30[^86] Unabhängige Patentansprüche
+###### Art. 30[^87] Unabhängige Patentansprüche
 
 <sup>1</sup> Enthält die Anmeldung mehrere unabhängige Patentansprüche gleicher oder verschiedener Kategorie (Art. 52 PatG), so muss der technische Zusammenhang, der die allgemeine erfinderische Idee zum Ausdruck bringt, aus diesen Ansprüchen selbst hervorgehen.
 
 <sup>2</sup>
 
-Diese Bedingung gilt insbesondere dann als erfüllt, wenn die Anmeldung eine der folgenden Kombinationen von unabhängigen Patentansprüchen aufweist:[^87]
+Diese Bedingung gilt insbesondere dann als erfüllt, wenn die Anmeldung eine der folgenden Kombinationen von unabhängigen Patentansprüchen aufweist:[^88]
 
 - a. neben einem ersten Patentanspruch für ein Verfahren: je einen Patentanspruch für ein Mittel zu dessen Ausführung, für das Erzeugnis des Verfahrens und entweder für eine Anwendung des Verfahrens oder für eine Verwendung dieses Erzeugnisses;
-- b.[^88] neben einem ersten Patentanspruch für ein Erzeugnis oder eine Vorrichtung: je einen Patentanspruch für ein Verfahren zur Herstellung des Erzeugnisses oder der Vorrichtung, für ein Mittel zur Ausführung des Verfahrens und für eine Verwendung des Erzeugnisses oder der Vorrichtung.
-- c.[^89] …
+- b.[^89] neben einem ersten Patentanspruch für ein Erzeugnis oder eine Vorrichtung: je einen Patentanspruch für ein Verfahren zur Herstellung des Erzeugnisses oder der Vorrichtung, für ein Mittel zur Ausführung des Verfahrens und für eine Verwendung des Erzeugnisses oder der Vorrichtung.
+- c.[^90] …
 
-###### Art. 31[^90] Abhängige Patentansprüche
+###### Art. 31[^91] Abhängige Patentansprüche
 
 <sup>1</sup> Jeder abhängige Patentanspruch muss sich auf mindestens einen vorangehenden Patentanspruch beziehen und die Merkmale enthalten, welche die besondere Ausführungsart kennzeichnen, die er zum Gegenstand hat.
 
@@ -369,21 +369,21 @@ Diese Bedingung gilt insbesondere dann als erfüllt, wenn die Anmeldung eine der
 
 <sup>3</sup> Alle abhängigen Patentansprüche sind übersichtlich zu gruppieren.
 
-###### Art. 31a[^91] Anspruchsgebühr
+###### Art. 31a[^92] Anspruchsgebühr
 
 In jeder Anmeldung können zehn Patentansprüche gebührenfrei aufgestellt werden; für jeden weiteren Patentanspruch ist eine Anspruchsgebühr zu zahlen.
 
 ###### Art. 32 Form und Inhalt der Zusammenfassung
 
-<sup>1</sup> Die Zusammenfassung soll die technische Information enthalten, die es ermöglicht zu beurteilen, ob die Offenlegungs- oder die Patentschrift selbst eingesehen werden muss.[^92]
+<sup>1</sup> Die Zusammenfassung soll die technische Information enthalten, die es ermöglicht zu beurteilen, ob die Offenlegungs- oder die Patentschrift selbst eingesehen werden muss.[^93]
 
-<sup>2</sup> Sie muss eine Kurzfassung des Offenbarten enthalten und die hauptsächlichen Verwendungsmöglichkeiten der Erfindung angeben.[^93]
+<sup>2</sup> Sie muss eine Kurzfassung des Offenbarten enthalten und die hauptsächlichen Verwendungsmöglichkeiten der Erfindung angeben.[^94]
 
-<sup>3</sup> Weisen die technischen Unterlagen chemische Formeln auf, die zur Charakterisierung der Erfindung geeignet sind, so muss mindestens eine davon in der Zusammenfassung enthalten sein; ihre Symbole sind zu erläutern.[^94]
+<sup>3</sup> Weisen die technischen Unterlagen chemische Formeln auf, die zur Charakterisierung der Erfindung geeignet sind, so muss mindestens eine davon in der Zusammenfassung enthalten sein; ihre Symbole sind zu erläutern.[^95]
 
-<sup>4</sup> Enthalten die technischen Unterlagen Zeichnungen, die zur Charakterisierung der Erfindung geeignet sind, so ist mindestens eine davon für die Aufnahme in die Zusammenfassung zu bezeichnen; die wichtigsten Bezugszeichen dieser Zeichnung sind in der Zusammenfassung anzugeben.[^95]
+<sup>4</sup> Enthalten die technischen Unterlagen Zeichnungen, die zur Charakterisierung der Erfindung geeignet sind, so ist mindestens eine davon für die Aufnahme in die Zusammenfassung zu bezeichnen; die wichtigsten Bezugszeichen dieser Zeichnung sind in der Zusammenfassung anzugeben.[^96]
 
-<sup>5</sup> Jede ausgewählte Figur muss sich für eine fotografische oder elektronische Wiedergabe, welche auch bei Verkleinerungen alle Einzelheiten noch erkennen lässt, eignen.[^96]
+<sup>5</sup> Jede ausgewählte Figur muss sich für eine fotografische oder elektronische Wiedergabe, welche auch bei Verkleinerungen alle Einzelheiten noch erkennen lässt, eignen.[^97]
 
 <sup>6</sup> Die Zusammenfassung soll aus nicht mehr als 150 Wörtern bestehen.
 
@@ -391,13 +391,13 @@ In jeder Anmeldung können zehn Patentansprüche gebührenfrei aufgestellt werde
 
 <sup>1</sup> Der endgültige Inhalt der Zusammenfassung wird von Amtes wegen festgelegt.
 
-<sup>2</sup> …[^97]
+<sup>2</sup> …[^98]
 
 ## Viertes Kapitel: Die Erfindernennung
 
-###### Art. 34[^98] Form
+###### Art. 34[^99] Form
 
-<sup>1</sup> Der Erfinder ist in einem besonderen Dokument mit Name, Vorname und Wohnsitz zu nennen.[^99]
+<sup>1</sup> Der Erfinder ist in einem besonderen Dokument mit Name, Vorname und Wohnsitz zu nennen.[^100]
 
 <sup>2</sup> Die Erfindernennung ist nicht erforderlich, wenn die Angaben nach Absatz 1 bereits im Antrag enthalten sind.
 
@@ -407,33 +407,33 @@ In jeder Anmeldung können zehn Patentansprüche gebührenfrei aufgestellt werde
 
 <sup>2</sup> Das IGE setzt dem Anmelder, der eine Teilanmeldung einreicht (Art. 57 PatG), eine Frist von zwei Monaten für die Einreichung der Erfindernennung, wenn die Frist nach Absatz 1 nicht später endigt.
 
-<sup>3</sup> Wird die Erfindernennung nicht rechtzeitig nachgereicht, so tritt das IGE auf die Anmeldung nicht ein.[^100]
+<sup>3</sup> Wird die Erfindernennung nicht rechtzeitig nachgereicht, so tritt das IGE auf die Anmeldung nicht ein.[^101]
 
-###### Art. 36[^101]
+###### Art. 36[^102]
 
 ###### Art. 37 Berichtigung
 
-<sup>1</sup> Der Anmelder oder Patentinhaber kann die Berichtigung der Erfindernennung beantragen. Mit dem Antrag ist die Zustimmungserklärung der zu Unrecht als Erfinder genannten Person einzureichen.[^102]
+<sup>1</sup> Der Anmelder oder Patentinhaber kann die Berichtigung der Erfindernennung beantragen. Mit dem Antrag ist die Zustimmungserklärung der zu Unrecht als Erfinder genannten Person einzureichen.[^103]
 
-<sup>2</sup> Ist die zu Unrecht als Erfinder genannte Person bereits in den Veröffentlichungen des IGE genannt oder im Patentregister eingetragen worden, so wird die Berichtigung ebenfalls eingetragen und veröffentlicht.[^103]
+<sup>2</sup> Ist die zu Unrecht als Erfinder genannte Person bereits in den Veröffentlichungen des IGE genannt oder im Patentregister eingetragen worden, so wird die Berichtigung ebenfalls eingetragen und veröffentlicht.[^104]
 
 <sup>3</sup> Die einmal eingereichte Erfindernennung wird nicht zurückgegeben.
 
 ###### Art. 38 Verzicht auf Nennung
 
-<sup>1</sup> Ein Verzicht des Erfinders auf Nennung im Patentregister und in den Veröffentlichungen des IGE wird nur berücksichtigt, wenn der Anmelder dem IGE spätestens 16 Monate ab dem Anmelde- oder dem Prioritätsdatum eine Verzichtserklärung des Erfinders einreicht.[^104]
+<sup>1</sup> Ein Verzicht des Erfinders auf Nennung im Patentregister und in den Veröffentlichungen des IGE wird nur berücksichtigt, wenn der Anmelder dem IGE spätestens 16 Monate ab dem Anmelde- oder dem Prioritätsdatum eine Verzichtserklärung des Erfinders einreicht.[^105]
 
-<sup>2</sup> Die Verzichtserklärung muss das Aktenzeichen der Anmeldung enthalten; sie muss datiert und mit der Unterschrift des Erfinders versehen sein.[^105]
+<sup>2</sup> Die Verzichtserklärung muss das Aktenzeichen der Anmeldung enthalten; sie muss datiert und mit der Unterschrift des Erfinders versehen sein.[^106]
 
-<sup>3</sup> Ist die Verzichtserklärung weder in einer Amtssprache noch in englischer Sprache abgefasst worden, so ist eine Übersetzung in eine dieser Sprachen beizufügen.[^106]
+<sup>3</sup> Ist die Verzichtserklärung weder in einer Amtssprache noch in englischer Sprache abgefasst worden, so ist eine Übersetzung in eine dieser Sprachen beizufügen.[^107]
 
-<sup>4</sup> Entspricht die Verzichtserklärung den Vorschriften, so wird sie und die Erfindernennung aus dem Aktenheft ausgesondert; auf das Vorhandensein dieser Urkunden wird im Aktenheft hingewiesen.[^107]
+<sup>4</sup> Entspricht die Verzichtserklärung den Vorschriften, so wird sie und die Erfindernennung aus dem Aktenheft ausgesondert; auf das Vorhandensein dieser Urkunden wird im Aktenheft hingewiesen.[^108]
 
 ## Fünftes Kapitel: Priorität und Ausstellungsimmunität
 
 ### 1. Abschnitt: Priorität
 
-###### Art. 39[^108] Prioritätserklärung
+###### Art. 39[^109] Prioritätserklärung
 
 <sup>1</sup>
 
@@ -447,7 +447,7 @@ Die Prioritätserklärung besteht aus folgenden Angaben:
 
 <sup>3</sup> Der Anmelder kann die Prioritätserklärung innerhalb von 16 Monaten ab dem frühesten beanspruchten Prioritätsdatum berichtigen oder, wenn die Berichtigung zur Verschiebung dieses Datums führt, innerhalb von 16 Monaten ab dem berichtigten frühesten Prioritätsdatum, wenn diese Frist von 16 Monaten früher abläuft; die Berichtigung kann bis zum Ablauf von vier Monaten ab dem Anmeldedatum eingereicht werden.
 
-###### Art. 39a[^109] Prioritätserklärung bei der inneren Priorität
+###### Art. 39a[^110] Prioritätserklärung bei der inneren Priorität
 
 <sup>1</sup> Für die Prioritätserklärung genügt die Angabe des Aktenzeichens der Erstanmeldung im Antrag auf Erteilung des Patents.
 
@@ -464,39 +464,39 @@ Der Prioritätsbeleg besteht aus:
 - a. einer Kopie der technischen Unterlagen der Erstanmeldung, deren Übereinstimmung mit den Originalen von der Behörde bescheinigt ist, bei der die Erstanmeldung bewirkt wurde;
 - b. der Bescheinigung dieser Behörde über das Datum der Erstanmeldung.
 
-<sup>2</sup> …[^110]
+<sup>2</sup> …[^111]
 
 <sup>3</sup> Soll der Prioritätsbeleg für mehrere Anmeldungen dienen, so genügt es, wenn er für eine Anmeldung eingereicht und für die übrigen rechtzeitig auf ihn Bezug genommen wird. Die Bezugnahme auf den Prioritätsbeleg hat die gleiche Wirkung wie die Einreichung.
 
-<sup>4</sup> Der Prioritätsbeleg ist innert 16 Monaten seit dem Prioritätsdatum einzureichen. Wird die Frist nicht eingehalten, so ist das Prioritätsrecht verwirkt.[^111]
+<sup>4</sup> Der Prioritätsbeleg ist innert 16 Monaten seit dem Prioritätsdatum einzureichen. Wird die Frist nicht eingehalten, so ist das Prioritätsrecht verwirkt.[^112]
 
 <sup>5</sup> Die Bescheinigung nach Absatz 1 Buchstabe *a* ist nicht erforderlich, wenn die Erstanmeldung in einem oder mit Wirkung für ein Land eingereicht worden ist, das der Schweiz Gegenrecht hält; die Befugnis des IGE, die Bescheinigung zum Zwecke der Sachprüfung einzufordern, bleibt vorbehalten.
 
-<sup>5bis</sup> Die Einreichung eines Prioritätsbelegs und gegebenenfalls einer Übersetzung in eine Amtssprache nach den Absätzen 1 und 2 ist nicht erforderlich, wenn diese Unterlagen für das IGE in einer elektronischen, von ihm zu diesem Zweck akzeptierten Datensammlung verfügbar sind.[^112]
+<sup>5bis</sup> Die Einreichung eines Prioritätsbelegs und gegebenenfalls einer Übersetzung in eine Amtssprache nach den Absätzen 1 und 2 ist nicht erforderlich, wenn diese Unterlagen für das IGE in einer elektronischen, von ihm zu diesem Zweck akzeptierten Datensammlung verfügbar sind.[^113]
 
-<sup>6</sup> Wird für eine Patentanmeldung die innere Priorität beansprucht, so hat die Angabe des Aktenzeichens der Erstanmeldung die gleiche Wirkung wie die Einreichung des Prioritätsbelegs.[^113]
+<sup>6</sup> Wird für eine Patentanmeldung die innere Priorität beansprucht, so hat die Angabe des Aktenzeichens der Erstanmeldung die gleiche Wirkung wie die Einreichung des Prioritätsbelegs.[^114]
 
 ###### Art. 41 Ergänzende Prioritätsunterlagen
 
-Ergibt sich aus dem Prioritätsbeleg, dass die Anmeldung, deren Priorität beansprucht wird, nur teilweise eine Erstanmeldung im Sinne der Pariser Verbandsübereinkunft vom 20. März 1883[^114] zum Schutz des gewerblichen Eigentums ist, so kann das IGE verlangen, dass die zur Abklärung des Sachverhalts notwendigen Unterlagen vorangehender Anmeldungen eingereicht werden.
+Ergibt sich aus dem Prioritätsbeleg, dass die Anmeldung, deren Priorität beansprucht wird, nur teilweise eine Erstanmeldung im Sinne der Pariser Verbandsübereinkunft vom 20. März 1883[^115] zum Schutz des gewerblichen Eigentums ist, so kann das IGE verlangen, dass die zur Abklärung des Sachverhalts notwendigen Unterlagen vorangehender Anmeldungen eingereicht werden.
 
 ###### Art. 42 Mehrfache Priorität
 
 <sup>1</sup> Werden mehrere einzeln zum Schutz angemeldete Erfindungen in einer einzigen schweizerischen Anmeldung vereinigt, so können unter den Voraussetzungen von Artikel 17 PatGebenso viele Prioritätserklärungen abgegeben werden.
 
-<sup>2</sup> Absatz 1 ist auch im Fall der Beanspruchung der inneren Priorität anwendbar.[^115]
+<sup>2</sup> Absatz 1 ist auch im Fall der Beanspruchung der inneren Priorität anwendbar.[^116]
 
 ###### Art. 43 Priorität bei Teilanmeldungen
 
-<sup>1</sup> Wird eine Anmeldung geteilt (Art. 57 PatG), so gilt eine für die frühere Anmeldung ordnungsgemäss beanspruchte Priorität auch für eine Teilanmeldung, sofern der Anmelder nicht auf das Prioritätsrecht verzichtet.[^116]
+<sup>1</sup> Wird eine Anmeldung geteilt (Art. 57 PatG), so gilt eine für die frühere Anmeldung ordnungsgemäss beanspruchte Priorität auch für eine Teilanmeldung, sofern der Anmelder nicht auf das Prioritätsrecht verzichtet.[^117]
 
 <sup>2</sup> Wurden mehrere Prioritäten beansprucht (Art. 42), so muss der Anmelder angeben, welche von ihnen für die Teilanmeldung gelten sollen.
 
 <sup>3</sup> Das IGE setzt dem Anmelder eine Frist von zwei Monaten für die Einreichung des Prioritätsbelegs (Art. 40), wenn die Frist nach Artikel 40 Absatz 4 nicht später endigt.
 
-<sup>4</sup> Die Absätze 1 und 2 sind auch bei der Beanspruchung der inneren Priorität anwendbar.[^117]
+<sup>4</sup> Die Absätze 1 und 2 sind auch bei der Beanspruchung der inneren Priorität anwendbar.[^118]
 
-###### Art. 43a[^118] Prioritätsbeleg für schweizerische Erstanmeldungen
+###### Art. 43a[^119] Prioritätsbeleg für schweizerische Erstanmeldungen
 
 <sup>1</sup> Das IGE erstellt auf Antrag einen Prioritätsbeleg für eine schweizerische Erstanmeldung. Massgeblich sind die ursprünglich eingereichten technischen Unterlagen (Art. 46*d*).
 
@@ -534,7 +534,7 @@ Er muss während der Ausstellung von der dafür zuständigen Stelle ausgefertigt
 
 <sup>4</sup> Bei Teilanmeldungen gilt Artikel 43 Absatz 3 sinngemäss.
 
-## Sechstes Kapitel:[^119] Angaben über die Quelle genetischer Ressourcen und traditionellen Wissens
+## Sechstes Kapitel:[^120] Angaben über die Quelle genetischer Ressourcen und traditionellen Wissens
 
 ###### Art. 45a
 
@@ -544,14 +544,14 @@ Er muss während der Ausstellung von der dafür zuständigen Stelle ausgefertigt
 
 Als Quelle nach Absatz 1 gelten insbesondere:
 
-- a. das genetische Ressourcen zur Verfügung stellende Land im Sinne der Artikel 2 und 15 des Übereinkommens vom 5. Juni 1992[^120] über die Biologische Vielfalt;
-- b. das multilaterale System im Sinne von Artikel 10 Absatz 2 des Internationalen Vertrags vom 3. November 2001[^121] über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft;
+- a. das genetische Ressourcen zur Verfügung stellende Land im Sinne der Artikel 2 und 15 des Übereinkommens vom 5. Juni 1992[^121] über die Biologische Vielfalt;
+- b. das multilaterale System im Sinne von Artikel 10 Absatz 2 des Internationalen Vertrags vom 3. November 2001[^122] über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft;
 - c. eingeborene und ortsansässige Gemeinschaften im Sinne von Artikel 8 Buchstabe j des Übereinkommens vom 5. Juni 1992 über die Biologische Vielfalt;
 - d. das Ursprungsland der genetischen Ressourcen im Sinne von Artikel 2 des Übereinkommens vom 5. Juni 1992 über die Biologische Vielfalt;
 - e. *Ex-situ*-Quellen wie beispielsweise botanische Gärten oder Genbanken;
 - f. wissenschaftliche Literatur.
 
-## Siebtes Kapitel[^122]: Hinterlegung von biologischem Material
+## Siebtes Kapitel[^123]: Hinterlegung von biologischem Material
 
 ###### Art. 45b Hinterlegungspflicht
 
@@ -563,7 +563,7 @@ Betrifft eine Erfindung biologisches Material oder beinhaltet sie die Herstellun
 
 ###### Art. 45c Anerkannte Hinterlegungsstellen
 
-<sup>1</sup> Als Hinterlegungsstellen anerkannt sind die internationalen Hinterlegungsstellen, die diesen Status nach Artikel 7 des Budapester Vertrags vom 28. April 1977[^123] über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren (Budapester Vertrag) erworben haben.
+<sup>1</sup> Als Hinterlegungsstellen anerkannt sind die internationalen Hinterlegungsstellen, die diesen Status nach Artikel 7 des Budapester Vertrags vom 28. April 1977[^124] über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren (Budapester Vertrag) erworben haben.
 
 <sup>2</sup> Das IGE kann weitere Einrichtungen als Hinterlegungsstelle anerkennen, sofern diese Gewähr für eine ordnungsgemässe Aufbewahrung und Herausgabe von Proben nach dieser Verordnung bieten, wissenschaftlich anerkannt und rechtlich, wirtschaftlich und organisatorisch vom Anmelder und vom Hinterleger unabhängig sind.
 
@@ -599,7 +599,7 @@ Vor der Veröffentlichung der Offenlegungsschrift (Art. 60) werden Proben heraus
 
 <sup>4</sup> Nach der Veröffentlichung der Offenlegungsschrift werden Proben an jedermann herausgegeben. Auf Antrag des Hinterlegers wird bis zur Erteilung des Patents, für welches das biologische Material nach Artikel 45*e* freigegeben worden ist, der Zugang zum hinterlegten biologischen Material nur durch Herausgabe einer Probe an einen vom Antragsteller benannten unabhängigen Sachverständigen gewährt.
 
-<sup>5</sup> Wird die Anmeldung, für die das biologische Material nach Artikel 45*e* freigegeben worden ist, abgewiesen oder zurückgezogen, so wird der in den Absätzen 3 und 4 geregelte Zugang zum hinterlegten biologischen Material auf Antrag des Hinterlegers für die Dauer von 20 Jahren ab dem Anmeldedatum nur durch Herausgabe einer Probe an einen vom Antragsteller benannten unabhängigen Sachverständigen gewährt.[^124]
+<sup>5</sup> Wird die Anmeldung, für die das biologische Material nach Artikel 45*e* freigegeben worden ist, abgewiesen oder zurückgezogen, so wird der in den Absätzen 3 und 4 geregelte Zugang zum hinterlegten biologischen Material auf Antrag des Hinterlegers für die Dauer von 20 Jahren ab dem Anmeldedatum nur durch Herausgabe einer Probe an einen vom Antragsteller benannten unabhängigen Sachverständigen gewährt.[^125]
 
 <sup>6</sup> Der Hinterleger muss Anträge nach den Absätzen 4 und 5 an das IGE richten und spätestens 17 Monate ab dem Anmelde- oder Prioritätsdatum stellen.
 
@@ -626,7 +626,7 @@ Das hinterlegte biologische Material ist fünf Jahre ab dem Eingang des letzten 
 
 ###### Art. 45i Erneute Hinterlegung
 
-<sup>1</sup> Ist das hinterlegte biologische Material bei der Hinterlegungsstelle nicht mehr zugänglich, so ist eine erneute Hinterlegung unter denselben Bedingungen wie denen des Budapester Vertrags[^125] zulässig und auf Anforderung der Hinterlegungsstelle vorzunehmen.
+<sup>1</sup> Ist das hinterlegte biologische Material bei der Hinterlegungsstelle nicht mehr zugänglich, so ist eine erneute Hinterlegung unter denselben Bedingungen wie denen des Budapester Vertrags[^126] zulässig und auf Anforderung der Hinterlegungsstelle vorzunehmen.
 
 <sup>2</sup> Das biologische Material ist innerhalb von drei Monaten ab der Anforderung der Hinterlegungsstelle erneut zu hinterlegen.
 
@@ -636,11 +636,11 @@ Das hinterlegte biologische Material ist fünf Jahre ab dem Eingang des letzten 
 
 ###### Art. 45j Hinterlegung nach dem Budapester Vertrag
 
-Im Fall einer Hinterlegung nach dem Budapester Vertrag[^126] richten sich die Freigabe, die Verpflichtungserklärung und die Aufbewahrungsdauer ausschliesslich nach diesem Vertrag sowie nach der Ausführungsordnung vom 28. April 1977[^127] zum Budapester Vertrag über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren.
+Im Fall einer Hinterlegung nach dem Budapester Vertrag[^127] richten sich die Freigabe, die Verpflichtungserklärung und die Aufbewahrungsdauer ausschliesslich nach diesem Vertrag sowie nach der Ausführungsordnung vom 28. April 1977[^128] zum Budapester Vertrag über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren.
 
 # Dritter Titel: Prüfung der Anmeldung
 
-## Erstes Kapitel:[^128] Eingangs- und Formalprüfung
+## Erstes Kapitel:[^129] Eingangs- und Formalprüfung
 
 ###### Art. 46 Anmeldedatum
 
@@ -666,11 +666,11 @@ Die Bezugnahme auf eine früher eingereichte Anmeldung nach Absatz 1 Buchstabe c
 
 ###### Art. 46a Eingangsprüfung
 
-<sup>1</sup> Ergibt die Prüfung der eingereichten Unterlagen, dass diese nicht mindestens die Voraussetzungen nach Artikel 46 Absatz 1 Buchstaben a und c, gegebenenfalls in Verbindung mit Artikel 46 Absatz 3, erfüllen, so tritt das IGE auf die Anmeldung nicht ein.[^129]
+<sup>1</sup> Ergibt die Prüfung der eingereichten Unterlagen, dass diese nicht mindestens die Voraussetzungen nach Artikel 46 Absatz 1 Buchstaben a und c, gegebenenfalls in Verbindung mit Artikel 46 Absatz 3, erfüllen, so tritt das IGE auf die Anmeldung nicht ein.[^130]
 
 <sup>2</sup> Genügen die eingereichten Unterlagen den übrigen Voraussetzungen nach Artikel 46 nicht, so teilt das IGE dem Anmelder die festgestellten Mängel mit, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten. Der Anmelder kann die Mängel innerhalb von drei Monaten ab Einreichung der Unterlagen beheben. Sind die Unterlagen in mehreren Teilen eingereicht worden, so läuft die Frist ab dem Zeitpunkt, in dem der erste Teil eingereicht worden ist.
 
-<sup>3</sup> Sind die Voraussetzungen von Artikel 46 nach Ablauf der Frist nach Absatz 2 nicht erfüllt, so tritt das IGE auf die Anmeldung nicht ein. Es teilt dies dem Anmelder unter Angabe der Gründe mit und sendet ihm die eingereichten Unterlagen zurück, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten.[^130]
+<sup>3</sup> Sind die Voraussetzungen von Artikel 46 nach Ablauf der Frist nach Absatz 2 nicht erfüllt, so tritt das IGE auf die Anmeldung nicht ein. Es teilt dies dem Anmelder unter Angabe der Gründe mit und sendet ihm die eingereichten Unterlagen zurück, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten.[^131]
 
 ###### Art. 46b Hinterlegungsbescheinigung
 
@@ -708,13 +708,13 @@ Entspricht eine Teilanmeldung dem Artikel 57 Absatz 1 Buchstaben a und b PatG, s
 
 Zusammen mit den Voraussetzungen für die Zuerkennung des Anmeldedatums prüft das IGE, ob:
 
-- a.[^131] ein Zustellungsdomizil in der Schweiz zu bezeichnen ist (Art. 48);
+- a.[^132] ein Zustellungsdomizil in der Schweiz zu bezeichnen ist (Art. 48);
 - b. ein Antrag auf Erteilung eines Patents, mindestens ein Patentanspruch sowie eine Zusammenfassung eingereicht worden sind und den Vorschriften entsprechen (Art. 48*a*–48*c*);
 - c. eine Erfindernennung eingereicht worden ist (Art. 48*d*);
 - d. die Anmeldegebühr gezahlt worden ist (Art. 49);
 - e. die technischen Unterlagen den nicht ihren Inhalt betreffenden Vorschriften entsprechen (Art. 50).
 
-###### Art. 48[^132] Zustellungsdomizil in der Schweiz
+###### Art. 48[^133] Zustellungsdomizil in der Schweiz
 
 <sup>1</sup> Hat der Anmelder ohne Wohnsitz oder Sitz in der Schweiz kein Zustellungsdomizil in der Schweiz bezeichnet (Art. 13 PatG), so fordert ihn das IGE auf, innerhalb von drei Monaten ab Einreichung der Unterlagen dies nachzuholen oder den Namen eines Vertreters mit Zustellungsdomizil in der Schweiz anzugeben (Art. 48*a* Abs. 2 PatG).
 
@@ -738,9 +738,9 @@ Zusammen mit den Voraussetzungen für die Zuerkennung des Anmeldedatums prüft d
 
 <sup>2</sup> Der Anmelder kann die Zusammenfassung innerhalb von drei Monaten ab Einreichung der Unterlagen einreichen. Sind die Unterlagen in mehreren Teilen eingereicht worden, so läuft die Frist ab dem Zeitpunkt, in dem der erste Teil eingereicht worden ist.
 
-<sup>3</sup> Wird die Frist für die Einreichung der Zusammenfassung nicht eingehalten, so wird auf die Anmeldung nicht eingetreten.[^133]
+<sup>3</sup> Wird die Frist für die Einreichung der Zusammenfassung nicht eingehalten, so wird auf die Anmeldung nicht eingetreten.[^134]
 
-<sup>4</sup> …[^134]
+<sup>4</sup> …[^135]
 
 ###### Art. 48d Erfindernennung
 
@@ -759,8 +759,8 @@ Hat der Anmelder keinen Erfinder genannt, so fordert das IGE den Anmelder auf, d
 Das IGE prüft bei den technischen Unterlagen, ob:
 
 - a. die erforderlichen Übersetzungen (Art. 4) eingereicht worden sind;
-- b.[^135] ...
-- c.[^136] die geforderte äussere Form (Art. 25 Abs. 1 und 3–11, Art. 28) eingehalten ist.
+- b.[^136] …
+- c.[^137] die geforderte äussere Form (Art. 25 Abs. 1 und 3–11, Art. 28) eingehalten ist.
 
 <sup>2</sup> Entsprechen die technischen Unterlagen nicht den Vorschriften, so fordert das IGE den Anmelder auf, die festgestellten Mängel innerhalb der Frist nach Absatz 3 zu beheben, sofern Angaben vorhanden sind, die es erlauben, mit ihm in Kontakt zu treten.
 
@@ -778,11 +778,11 @@ Das IGE prüft bei den technischen Unterlagen, ob:
 
 ###### Art. 52 Prüfung anderer Unterlagen
 
-<sup>1</sup> Das IGE fordert den Anmelder auf, heilbare Mängel rechtzeitig abgegebener Prioritätserklärungen oder rechtzeitig eingereichter Prioritätsbelege zu beheben. Kommt der Anmelder der Aufforderung nicht nach, so ist das Prioritätsrecht verwirkt.[^137]
+<sup>1</sup> Das IGE fordert den Anmelder auf, heilbare Mängel rechtzeitig abgegebener Prioritätserklärungen oder rechtzeitig eingereichter Prioritätsbelege zu beheben. Kommt der Anmelder der Aufforderung nicht nach, so ist das Prioritätsrecht verwirkt.[^138]
 
 <sup>2</sup> Absatz 1 gilt sinngemäss für die Erklärung und den Ausweis über die Ausstellungsimmunität (Art. 44 und 45).
 
-## Zweites Kapitel:[^138] Bericht über den Stand der Technik
+## Zweites Kapitel:[^139] Bericht über den Stand der Technik
 
 ### 1. Abschnitt: Auf Antrag des Anmelders
 
@@ -790,7 +790,7 @@ Das IGE prüft bei den technischen Unterlagen, ob:
 
 <sup>1</sup> Der Anmelder kann gegen Zahlung der Recherchengebühr innerhalb von 14 Monaten ab dem Anmeldedatum oder, wenn eine Priorität beansprucht worden ist, ab dem Prioritätsdatum beantragen, dass das IGE einen Bericht über den Stand der Technik erstellt. Wird diese Frist nicht eingehalten, so ist das Antragsrecht verwirkt.
 
-<sup>2</sup> Ist die Recherchengebühr nicht mit dem Antrag gezahlt worden, so muss sie der Anmelder innerhalb von zwei Monaten nach entsprechender Aufforderung durch das IGE zahlen oder innerhalb von 14 Monaten ab dem Anmelde- oder Prioritätsdatum, falls diese Frist früher abläuft. Der Antrag gilt erst als gestellt, wenn die Recherchengebühr und die Anmeldegebühr gezahlt sind.[^139]
+<sup>2</sup> Ist die Recherchengebühr nicht mit dem Antrag gezahlt worden, so muss sie der Anmelder innerhalb von zwei Monaten nach entsprechender Aufforderung durch das IGE zahlen oder innerhalb von 14 Monaten ab dem Anmelde- oder Prioritätsdatum, falls diese Frist früher abläuft. Der Antrag gilt erst als gestellt, wenn die Recherchengebühr und die Anmeldegebühr gezahlt sind.[^140]
 
 ###### Art. 53a Zahlung der Anspruchsgebühren
 
@@ -806,11 +806,11 @@ Das IGE prüft bei den technischen Unterlagen, ob:
 
 <sup>3</sup> Wird eine Priorität nach dem Zeitpunkt beansprucht oder berichtigt, in dem ein Antrag nach Artikel 53 gestellt worden ist, so wird sie für die Ermittlungen über den Stand der Technik nicht berücksichtigt.
 
-<sup>4</sup> 4 Das IGE erstellt den Bericht über den Stand der Technik, wenn die Anmeldung im Zeitpunkt, in dem ein Antrag nach Artikel 53 gestellt worden ist, beim IGE noch hängig ist. Wird die Anmeldung nach diesem Zeitpunkt zurückgezogen oder abgewiesen und ist die Recherche noch nicht begonnen worden, so erstellt das IGE keinen Bericht und erstattet die Recherchegebühr zurück.[^140]
+<sup>4</sup> 4 Das IGE erstellt den Bericht über den Stand der Technik, wenn die Anmeldung im Zeitpunkt, in dem ein Antrag nach Artikel 53 gestellt worden ist, beim IGE noch hängig ist. Wird die Anmeldung nach diesem Zeitpunkt zurückgezogen oder abgewiesen und ist die Recherche noch nicht begonnen worden, so erstellt das IGE keinen Bericht und erstattet die Recherchegebühr zurück.[^141]
 
 ###### Art. 54a Sequenzprotokoll
 
-Betrifft die zu recherchierende Erfindung Nukleotid- oder Aminosäuresequenzen, so kann das IGE verlangen, dass der Anmelder für die Durchführung der Recherche ein Sequenzprotokoll in elektronischer Form einreicht, das dem Anhang C der Verwaltungsvorschriften zum PCT[^141] entspricht.
+Betrifft die zu recherchierende Erfindung Nukleotid- oder Aminosäuresequenzen, so kann das IGE verlangen, dass der Anmelder für die Durchführung der Recherche ein Sequenzprotokoll in elektronischer Form einreicht, das dem Anhang C der Verwaltungsvorschriften zum PCT[^142] entspricht.
 
 ###### Art. 55 Inhalt des Berichts über den Stand der Technik
 
@@ -828,7 +828,7 @@ Im Bericht ist zu unterscheiden zwischen Schriftstücken, die veröffentlicht wo
 
 <sup>4</sup> Der Bericht wird in der Verfahrenssprache abgefasst.
 
-<sup>5</sup> Im Bericht ist die Klassifikation des Gegenstands der Anmeldung nach der Internationalen Patentklassifikation des Strassburger Abkommens vom 24. März 1971[^142] anzugeben.
+<sup>5</sup> Im Bericht ist die Klassifikation des Gegenstands der Anmeldung nach der Internationalen Patentklassifikation des Strassburger Abkommens vom 24. März 1971[^143] anzugeben.
 
 ###### Art. 56 Unvollständige Ermittlungen über den Stand der Technik
 
@@ -838,7 +838,7 @@ Ist das IGE der Auffassung, dass es unmöglich ist, auf der Grundlage des gesamt
 
 <sup>1</sup> Entspricht die Anmeldung nach Auffassung des IGE nicht den Anforderungen an die Einheitlichkeit der Erfindung, so erstellt es einen Bericht über den Stand der Technik für diejenigen Teile der Anmeldung, die sich auf die in den Patentansprüchen zuerst erwähnte Erfindung oder Gruppe von Erfindungen im Sinne von Artikel 52 Absatz 2 PatG beziehen.
 
-<sup>2</sup> Das IGE teilt dem Anmelder mit, dass er für jede weitere Erfindung eine weitere Recherchengebühr zahlen muss, wenn der Bericht diese Erfindung erfassen soll. Es setzt dem Anmelder dafür eine Frist von einem Monat an.[^143]
+<sup>2</sup> Das IGE teilt dem Anmelder mit, dass er für jede weitere Erfindung eine weitere Recherchengebühr zahlen muss, wenn der Bericht diese Erfindung erfassen soll. Es setzt dem Anmelder dafür eine Frist von einem Monat an.[^144]
 
 <sup>3</sup> Der Bericht wird für diejenigen Teile der Anmeldung erstellt, die sich auf die Erfindungen beziehen, für die Recherchengebühren gezahlt worden sind.
 
@@ -846,7 +846,7 @@ Ist das IGE der Auffassung, dass es unmöglich ist, auf der Grundlage des gesamt
 
 <sup>1</sup> Das IGE übermittelt dem Anmelder den Bericht über den Stand der Technik unmittelbar nach dessen Erstellung zusammen mit einer Kopie aller angeführten Schriftstücke.
 
-<sup>2</sup> Auf Anfrage des Europäischen Patentamts (EPA) kann das IGE eine Kopie des Berichts über den Stand der Technik an das EPA weiterleiten.[^144]
+<sup>2</sup> Auf Anfrage des Europäischen Patentamts (EPA) kann das IGE eine Kopie des Berichts über den Stand der Technik an das EPA weiterleiten.[^145]
 
 ### 2. Abschnitt: Auf Antrag Dritter
 
@@ -882,7 +882,7 @@ Der Bericht über den Stand der Technik wird erstellt:
 
 <sup>3</sup> Der Bericht wird nicht veröffentlicht.
 
-## Drittes Kapitel:[^145] Veröffentlichung der Anmeldung
+## Drittes Kapitel:[^146] Veröffentlichung der Anmeldung
 
 ###### Art. 60 Gegenstand und Form
 
@@ -890,7 +890,7 @@ Der Bericht über den Stand der Technik wird erstellt:
 
 Die Anmeldung wird als Offenlegungsschrift veröffentlicht. Diese umfasst:
 
-- a.[^146] die Angaben des Antrags (Art. 24), die ins Patentregister eingetragen werden (Art. 60 Abs. 1<sup>bis</sup> PatG), die Beschreibung, die Patentansprüche und die vorhandenen Zeichnungen in der gestützt auf die Artikel 46–50 und 52 gegebenenfalls geänderten Fassung;
+- a.[^147] die Angaben des Antrags (Art. 24), die ins Patentregister eingetragen werden (Art. 60 Abs. 1<sup>bis</sup> PatG), die Beschreibung, die Patentansprüche und die vorhandenen Zeichnungen in der gestützt auf die Artikel 46–50 und 52 gegebenenfalls geänderten Fassung;
 - b. die Zusammenfassung;
 - c. die Klassierung;
 - d. gegebenenfalls den Bericht über den Stand der Technik (Art. 53–58) oder die Recherche internationaler Art (Art. 126 und 127).
@@ -915,19 +915,19 @@ Steht das Anmeldedatum fest und genügt die Anmeldung sämtlichen Anforderungen 
 
 Das IGE veröffentlicht keine Offenlegungsschrift:
 
-- a.[^147] wenn auf die Anmeldung vor Ablauf von 17 Monaten nach dem Anmelde- oder Prioritätsdatum nicht eingetreten worden ist oder sie endgültig abgewiesen oder zurückgezogen worden ist;
+- a.[^148] wenn auf die Anmeldung vor Ablauf von 17 Monaten nach dem Anmelde- oder Prioritätsdatum nicht eingetreten worden ist oder sie endgültig abgewiesen oder zurückgezogen worden ist;
 - b. wenn der Anmelder die beschleunigte Durchführung der Sachprüfung beantragt hat und die Patentschrift vor dem Zeitpunkt der Veröffentlichung der Offenlegungsschrift (Art. 58*a* PatG) veröffentlicht worden ist;
 - c. zu einer internationalen Anmeldung oder zu einer Anmeldung, die aus einer internationalen Anmeldung hervorgegangen ist;
-- d.[^148] zu einer Anmeldung, die aus der Umwandlung einer europäischen Patentanmeldung hervorgegangen ist, wenn die europäische Patentanmeldung bereits veröffentlicht worden ist; oder
-- e.[^149] zu Teilanmeldungen nach Artikel 57 PatG.
+- d.[^149] zu einer Anmeldung, die aus der Umwandlung einer europäischen Patentanmeldung hervorgegangen ist, wenn die europäische Patentanmeldung bereits veröffentlicht worden ist; oder
+- e.[^150] zu Teilanmeldungen nach Artikel 57 PatG.
 
-###### Art. 61[^150]
+###### Art. 61[^151]
 
-## Viertes Kapitel: Die Sachprüfung[^151]
+## Viertes Kapitel: Die Sachprüfung[^152]
 
-### 1. Abschnitt: Allgemeine Bestimmungen[^152]
+### 1. Abschnitt: Allgemeine Bestimmungen[^153]
 
-###### Art. 61a[^153] Prüfungsgebühr und Anspruchsgebühren
+###### Art. 61a[^154] Prüfungsgebühr und Anspruchsgebühren
 
 <sup>1</sup> Der Anmelder muss vor Beginn der Sachprüfung auf Aufforderung des IGE und innerhalb der von diesem angesetzten Frist die Prüfungsgebühr zahlen.
 
@@ -935,7 +935,7 @@ Das IGE veröffentlicht keine Offenlegungsschrift:
 
 <sup>3</sup> Zahlt er die Anspruchsgebühren nicht oder nur teilweise, so werden die überzähligen Patentansprüche vom letzten an gestrichen.
 
-###### Art. 62[^154] Aussetzung der Sachprüfung
+###### Art. 62[^155] Aussetzung der Sachprüfung
 
 <sup>1</sup>
 
@@ -966,27 +966,27 @@ Die Sachprüfung wird längstens bis zu dem Zeitpunkt ausgesetzt, in dem:
 - a. die internationale Anmeldung mit Wirkung für die Schweiz endgültig zurückgezogen oder zurückgewiesen worden ist;
 - b. die Einspruchsfrist gegen das Patent aus der internationalen Anmeldung unbenützt abgelaufen ist;
 - c. über das Patent aus der internationalen Anmeldung im Einspruchsverfahren rechtskräftig entschieden worden ist; oder
-- d. für eine europäische Patentanmeldung aus der internationalen Anmeldung die Frist nach Regel 159 der Ausführungsordnung vom 7. Dezember 2006[^155] zum Europäischen Patentübereinkommen abgelaufen ist.
+- d. für eine europäische Patentanmeldung aus der internationalen Anmeldung die Frist nach Regel 159 der Ausführungsordnung vom 7. Dezember 2006[^156] zum Europäischen Patentübereinkommen abgelaufen ist.
 
 <sup>5</sup> Bereits angesetzte Fristen werden durch Anträge nach den Absätzen 1–4 nicht gehemmt.
 
-###### Art. 62a[^156] Aussetzung der Sachprüfung im Fall der Beanspruchung <br>der inneren Priorität
+###### Art. 62a[^157] Aussetzung der Sachprüfung im Fall der Beanspruchung <br>der inneren Priorität
 
 <sup>1</sup> Dient eine Anmeldung als Grundlage für die Beanspruchung einer inneren Priorität und ist die Sachprüfung noch nicht abgeschlossen, so kann der Anmelder beantragen, dass die Sachprüfung bis zur Erteilung des aus der jüngeren Anmeldung hervorgehenden Patents ausgesetzt wird.
 
-<sup>2</sup> Wird auf die jüngere Anmeldung nicht eingetreten oder wird sie endgültig zurückgezogen oder abgewiesen, so wird die Sachprüfung wieder aufgenommen.[^157]
+<sup>2</sup> Wird auf die jüngere Anmeldung nicht eingetreten oder wird sie endgültig zurückgezogen oder abgewiesen, so wird die Sachprüfung wieder aufgenommen.[^158]
 
 <sup>3</sup> Bereits angesetzte Fristen werden durch Anträge nach Absatz 1 nicht gehemmt.
 
-###### Art. 63[^158] Beschleunigung der Prüfung
+###### Art. 63[^159] Beschleunigung der Prüfung
 
-<sup>1</sup> Der Anmelder kann die beschleunigte Durchführung der Sachprüfung beantragen. Bis zum Ablauf von 18 Monaten ab dem Anmelde- oder Prioritätsdatum kann ein solcher Antrag nur gestellt werden, wenn die formellen Anforderungen nach den Artikeln 46–52 erfüllt sind.[^159]
+<sup>1</sup> Der Anmelder kann die beschleunigte Durchführung der Sachprüfung beantragen. Bis zum Ablauf von 18 Monaten ab dem Anmelde- oder Prioritätsdatum kann ein solcher Antrag nur gestellt werden, wenn die formellen Anforderungen nach den Artikeln 46–52 erfüllt sind.[^160]
 
-<sup>2</sup> Der Antrag gilt erst als gestellt, wenn die vom IGE dafür in Rechnung gestellte Gebühr bezahlt ist.[^160]
+<sup>2</sup> Der Antrag gilt erst als gestellt, wenn die vom IGE dafür in Rechnung gestellte Gebühr bezahlt ist.[^161]
 
-<sup>3</sup> Vor Ablauf der Prioritätsfrist nach Artikel 17 PatG wird die Patentschrift nur auf Antrag des Anmelders veröffentlicht.[^161]
+<sup>3</sup> Vor Ablauf der Prioritätsfrist nach Artikel 17 PatG wird die Patentschrift nur auf Antrag des Anmelders veröffentlicht.[^162]
 
-###### Art. 64[^162] Änderung der technischen Unterlagen
+###### Art. 64[^163] Änderung der technischen Unterlagen
 
 <sup>1</sup> Der Anmelder kann bei Aufnahme der Sachprüfung von sich aus die technischen Unterlagen ändern.
 
@@ -1003,11 +1003,11 @@ Ergibt die Sachprüfung, dass der Gegenstand der geänderten Anmeldung über den
 - a. auf die Änderung verzichten kann, soweit die Offenbarung der Erfindung dadurch nicht in Frage gestellt wird; oder
 - b. den Nachweis erbringen kann, dass die Erfindung in den ursprünglich eingereichten technischen Unterlagen offenbart worden ist.
 
-<sup>6</sup> Verzichtet der Anmelder nicht auf die Änderung oder kann er die Einwendungen des IGE nicht entkräften, so weist dieses die Anmeldung ab.[^163]
+<sup>6</sup> Verzichtet der Anmelder nicht auf die Änderung oder kann er die Einwendungen des IGE nicht entkräften, so weist dieses die Anmeldung ab.[^164]
 
-<sup>7</sup> Verzichtet der Anmelder gegenüber dem IGE bis zum Eintritt der Rechtskraft der Abweisung auf die Änderung, so bewirkt dies die Wiederaufnahme der Sachprüfung auf der Grundlage des Verzichts.[^164]
+<sup>7</sup> Verzichtet der Anmelder gegenüber dem IGE bis zum Eintritt der Rechtskraft der Abweisung auf die Änderung, so bewirkt dies die Wiederaufnahme der Sachprüfung auf der Grundlage des Verzichts.[^165]
 
-###### Art. 65[^165] Anmeldedatum der Teilanmeldung
+###### Art. 65[^166] Anmeldedatum der Teilanmeldung
 
 <sup>1</sup> Auf Verlangen des IGE muss der Anmelder angeben, wo der in einer Teilanmeldung definierte Gegenstand in den ursprünglich eingereichten technischen Unterlagen (Art. 46*d*) der früheren Anmeldung offenbart worden ist.
 
@@ -1015,45 +1015,45 @@ Ergibt die Sachprüfung, dass der Gegenstand der geänderten Anmeldung über den
 
 ###### Art. 66 Klassierung
 
-<sup>1</sup> Jede Anmeldung wird nach der Internationalen Patentklassifikation des Strassburger Abkommens vom 24. März 1971[^166] klassiert. Der Anmelder muss die notwendigen Angaben liefern.
+<sup>1</sup> Jede Anmeldung wird nach der Internationalen Patentklassifikation des Strassburger Abkommens vom 24. März 1971[^167] klassiert. Der Anmelder muss die notwendigen Angaben liefern.
 
-<sup>2</sup> Bis zur Erteilung des Patents kann das IGE die Klassierung ändern.[^167]
+<sup>2</sup> Bis zur Erteilung des Patents kann das IGE die Klassierung ändern.[^168]
 
 ### 2. Abschnitt: Prüfungsgegenstand und -abschluss
 
-###### Art. 67[^168] Verfahren
+###### Art. 67[^169] Verfahren
 
-<sup>1</sup> Das IGE prüft die Anmeldung zunächst daraufhin, ob sie nach Artikel 59 Absatz 1 PatG zu beanstanden ist. Trifft dies zu, so weist es die Anmeldung ab, wenn der Anmelder die erhobenen Einwände nicht durch Änderung der technischen Unterlagen oder auf anderem Weg entkräften kann.[^169]
+<sup>1</sup> Das IGE prüft die Anmeldung zunächst daraufhin, ob sie nach Artikel 59 Absatz 1 PatG zu beanstanden ist. Trifft dies zu, so weist es die Anmeldung ab, wenn der Anmelder die erhobenen Einwände nicht durch Änderung der technischen Unterlagen oder auf anderem Weg entkräften kann.[^170]
 
 <sup>2</sup> Entspricht die Anmeldung den Artikeln 49*a*, 50, 50*a*, 51, 52, 55 und 57 PatG sowie den Bestimmungen dieser Verordnung nicht, so setzt das IGE dem Anmelder eine Frist zur Behebung der Mängel. Werden diese nur teilweise behoben, so kann das IGE, wenn es dies für zweckmässig hält, weitere Beanstandungen erlassen.
 
-###### Art. 68[^170]
+###### Art. 68[^171]
 
-###### Art. 69[^171] Prüfungsabschluss
+###### Art. 69[^172] Prüfungsabschluss
 
 <sup>1</sup> Sind die Voraussetzungen für die Patenterteilung erfüllt, so kündigt das IGE dem Anmelder das vorgesehene Datum des Prüfungsabschlusses mindestens einen Monat im Voraus an. Mit der Ankündigung teilt es ihm auch allfällige Änderungen in der Zusammenfassung sowie im Titel und Berichtigungen nach Artikel 22 mit.
 
 <sup>2</sup> Genügen die technischen Unterlagen von vornherein oder mit den nach Absatz 1 mitgeteilten Änderungen dem PatG und dieser Verordnung, so wird vermutet, dass der Anmelder der Fassung zustimmt, in der das Patent erteilt werden soll.
 
-## Fünftes Kapitel: Vorbereitung der Patenterteilung[^172]
+## Fünftes Kapitel: Vorbereitung der Patenterteilung[^173]
 
-###### Art. 70[^173]
+###### Art. 70[^174]
 
-###### Art. 71[^174]
+###### Art. 71[^175]
 
-###### Art. 72[^175] Sperrfrist
+###### Art. 72[^176] Sperrfrist
 
 Anträge für Änderungen, die im Patentregister vorzumerken oder einzutragen sind, sowie der Rückzug der Anmeldung, die dem IGE nach dem mitgeteilten Datum des Prüfungsabschlusses eingereicht werden, gelten als erst nach der Patenterteilung gestellt beziehungsweise eingereicht.
 
-## Sechstes Kapitel:[^176] Einspruchsverfahren
+## Sechstes Kapitel:[^177] Einspruchsverfahren
 
 ###### Art. 73 Form und Inhalt
 
 <sup>1</sup>
 
-Der Einspruch ist innerhalb von neun Monaten ab der Veröffentlichung der Eintragung ins Patentregister schriftlich einzureichen und muss enthalten:[^177]
+Der Einspruch ist innerhalb von neun Monaten ab der Veröffentlichung der Eintragung ins Patentregister schriftlich einzureichen und muss enthalten:[^178]
 
-- a.[^178] Name und Vorname oder Firma sowie Adresse des Einsprechers und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
+- a.[^179] Name und Vorname oder Firma sowie Adresse des Einsprechers und gegebenenfalls sein Zustellungsdomizil in der Schweiz;
 - b. Nummer und Titel des angefochtenen Patents;
 - c. die Erklärung, in welchem Umfang gegen das Patent Einspruch erhoben wird;
 - d. die Einspruchsgründe (Art. 1*a*, 1*b* und 2 PatG);
@@ -1065,7 +1065,7 @@ Der Einspruch ist innerhalb von neun Monaten ab der Veröffentlichung der Eintra
 
 ###### Art. 74 Prüfung des Einspruchs
 
-<sup>1</sup> Genügt der Einspruch nicht den Anforderungen nach Artikel 73 Absätze 1 und 2 und werden die Mängel nicht bis zum Ablauf der Einspruchsfrist (Art. 59*c* PatG) behoben, so tritt das IGE auf den Einspruch nicht ein.[^179]
+<sup>1</sup> Genügt der Einspruch nicht den Anforderungen nach Artikel 73 Absätze 1 und 2 und werden die Mängel nicht bis zum Ablauf der Einspruchsfrist (Art. 59*c* PatG) behoben, so tritt das IGE auf den Einspruch nicht ein.[^180]
 
 <sup>2</sup> Genügt der Einspruch den Anforderungen nach Absatz 1, aber anderen Vorschriften des PatG oder dieser Verordnung nicht, so räumt das IGE dem Einsprecher nach Ablauf der Einspruchsfrist eine angemessene Nachfrist zur Verbesserung ein. Es verbindet die Nachfrist mit der Androhung, dass auf den Einspruch sonst nicht eingetreten wird.
 
@@ -1087,19 +1087,19 @@ Der Einspruch ist innerhalb von neun Monaten ab der Veröffentlichung der Eintra
 
 <sup>2</sup> Ist das Patent übertragen worden, so gilt Artikel 33 Absatz 3 PatG sinngemäss.
 
-###### Art. 77 Zustellungsdomizil der Parteien[^180]
+###### Art. 77 Zustellungsdomizil der Parteien[^181]
 
-<sup>1</sup> Der Einsprecher, der ein Zustellungsdomizil in der Schweiz bezeichnen muss (Art. 13 PatG), hat dies innerhalb der Einspruchsfrist oder einer vom IGE angesetzten Nachfrist nachzuholen.[^181] Das IGE verbindet die Nachfrist mit der Androhung, dass auf den Einspruch sonst nicht eingetreten wird.
+<sup>1</sup> Der Einsprecher, der ein Zustellungsdomizil in der Schweiz bezeichnen muss (Art. 13 PatG), hat dies innerhalb der Einspruchsfrist oder einer vom IGE angesetzten Nachfrist nachzuholen.[^182] Das IGE verbindet die Nachfrist mit der Androhung, dass auf den Einspruch sonst nicht eingetreten wird.
 
-<sup>2</sup> Muss der Patentinhaber ein Zustellungsdomizil in der Schweiz bezeichnen, so hat er dieses innerhalb der vom IGE angesetzten Frist anzugeben.[^182] Kommt er dieser Verpflichtung nicht nach, so wird er vom Verfahren ausgeschlossen.
+<sup>2</sup> Muss der Patentinhaber ein Zustellungsdomizil in der Schweiz bezeichnen, so hat er dieses innerhalb der vom IGE angesetzten Frist anzugeben.[^183] Kommt er dieser Verpflichtung nicht nach, so wird er vom Verfahren ausgeschlossen.
 
-<sup>3</sup> …[^183]
+<sup>3</sup> …[^184]
 
 ###### Art. 78 Mehrere Einsprüche
 
 Sind gegen dasselbe Patent mehrere Einsprüche eingereicht worden, so vereinigt das IGE die Behandlung der Einsprüche in einem Verfahren.
 
-###### Art. 79[^184]
+###### Art. 79[^185]
 
 ###### Art. 80 Beantwortung des Einspruchs
 
@@ -1152,7 +1152,7 @@ Sind die Akten spruchreif, so verfügt das IGE, dass das Patent:
 
 <sup>3</sup> Genügen die im Einspruchsverfahren geänderten technischen Unterlagen von vorneherein der Verfügung des IGE, so wird vermutet, dass der Anmelder der Fassung zustimmt.
 
-###### Art. 86[^185] Rückerstattung der Einspruchsgebühr
+###### Art. 86[^186] Rückerstattung der Einspruchsgebühr
 
 <sup>1</sup> Wird der Einspruch gutgeheissen, so wird dem Einsprecher die Einspruchsgebühr in der Regel zurückerstattet; wird der Einspruch teilweise gutgeheissen, so wird die Einspruchsgebühr in der Regel anteilsmässig zurückerstattet.
 
@@ -1164,53 +1164,53 @@ Der Widerruf, die unveränderte Aufrechterhaltung oder die Aufrechterhaltung des
 
 ###### Art. 88 Anwendbares Recht
 
-Das Bundesgesetz vom 20. Dezember 1968[^186] über das Verwaltungsverfahren ist auf das Einspruchsverfahren anwendbar, soweit diese Verordnung keine Regelung enthält.
+Das Bundesgesetz vom 20. Dezember 1968[^187] über das Verwaltungsverfahren ist auf das Einspruchsverfahren anwendbar, soweit diese Verordnung keine Regelung enthält.
 
-# Vierter Titel: Aktenheft, Patentregister und Veröffentlichungen des IGE[^187]
+# Vierter Titel: Aktenheft, Patentregister und Veröffentlichungen des IGE[^188]
 
 ## Erstes Kapitel: Das Aktenheft
 
 ###### Art. 89 Inhalt
 
-<sup>1</sup> Das IGE führt für jede Anmeldung und jedes Patent ein Aktenheft, das über den Verlauf des Prüfungsverfahrens und über die Änderungen im Bestand und im Recht Auskunft gibt.[^188]
+<sup>1</sup> Das IGE führt für jede Anmeldung und jedes Patent ein Aktenheft, das über den Verlauf des Prüfungsverfahrens und über die Änderungen im Bestand und im Recht Auskunft gibt.[^189]
 
 <sup>2</sup> Wer eine Beweisurkunde zu den Akten gibt und erklärt, dass sie Fabrikations- oder Geschäftsgeheimnisse offenbart, kann beantragen, dass die Urkunde ausgesondert wird. Auf das Vorhandensein solcher Urkunden wird im Aktenheft hingewiesen.
 
-<sup>3</sup> …[^189]
+<sup>3</sup> …[^190]
 
 ###### Art. 90 Akteneinsicht
 
 <sup>1</sup>
 
-Vor der Veröffentlichung der Offenlegungsschrift oder der Erteilung des Patents, falls diese früher erfolgt, dürfen in das Aktenheft Einsicht nehmen:[^190]
+Vor der Veröffentlichung der Offenlegungsschrift oder der Erteilung des Patents, falls diese früher erfolgt, dürfen in das Aktenheft Einsicht nehmen:[^191]
 
 - a. der Anmelder und sein Vertreter;
 - b. Personen, die nachweisen, dass ihnen der Anmelder die Verletzung seiner Rechte aus der Anmeldung vorwirft oder dass er sie vor solcher Verletzung warnt;
 - c. Dritte, die sich über die Zustimmung des Anmelders oder seines Vertreters ausweisen können.
 
-<sup>2</sup> Diese Personen dürfen auch in Anmeldungen Einsicht nehmen, auf die nicht eingetreten worden ist oder die abgewiesen oder zurückgezogen worden sind.[^191]
+<sup>2</sup> Diese Personen dürfen auch in Anmeldungen Einsicht nehmen, auf die nicht eingetreten worden ist oder die abgewiesen oder zurückgezogen worden sind.[^192]
 
-<sup>2bis</sup> Auf Anfrage des EPA kann das IGE bereits vor dem in Absatz 1 genannten Zeitpunkt eine Kopie des Berichts über den Stand der Technik an das EPA weiterleiten (Art. 58 Abs. 2).[^192]
+<sup>2bis</sup> Auf Anfrage des EPA kann das IGE bereits vor dem in Absatz 1 genannten Zeitpunkt eine Kopie des Berichts über den Stand der Technik an das EPA weiterleiten (Art. 58 Abs. 2).[^193]
 
-<sup>3</sup> Nach dem in Absatz 1 genannten Zeitpunkt steht das Aktenheft jedermann zur Einsichtnahme offen.[^193]
+<sup>3</sup> Nach dem in Absatz 1 genannten Zeitpunkt steht das Aktenheft jedermann zur Einsichtnahme offen.[^194]
 
-<sup>4</sup> …[^194]
+<sup>4</sup> …[^195]
 
-<sup>5</sup> Wird Einsicht in ausgesonderte Beweisurkunden (Art. 89 Abs. 2) beantragt, so entscheidet das IGE darüber nach Anhörung des Anmelders oder Patentinhabers.[^195]
+<sup>5</sup> Wird Einsicht in ausgesonderte Beweisurkunden (Art. 89 Abs. 2) beantragt, so entscheidet das IGE darüber nach Anhörung des Anmelders oder Patentinhabers.[^196]
 
-<sup>6</sup> Wenn es das öffentliche Interesse verlangt, kann das Eidgenössische Justiz- und Polizeidepartement das IGE ermächtigen, Dienststellen der Bundesverwaltung die Einsichtnahme in das Aktenheft zu gestatten.[^196]
+<sup>6</sup> Wenn es das öffentliche Interesse verlangt, kann das Eidgenössische Justiz- und Polizeidepartement das IGE ermächtigen, Dienststellen der Bundesverwaltung die Einsichtnahme in das Aktenheft zu gestatten.[^197]
 
-<sup>7</sup> Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.[^197]
+<sup>7</sup> Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.[^198]
 
-<sup>8</sup> …[^198]
+<sup>8</sup> …[^199]
 
-###### Art. 91[^199]
+###### Art. 91[^200]
 
-###### Art. 92[^200] Aktenaufbewahrung
+###### Art. 92[^201] Aktenaufbewahrung
 
 <sup>1</sup> Das IGE bewahrt die Akten vollständig gelöschter Patente im Original oder in Kopie während fünf Jahren nach der Löschung auf.
 
-<sup>2</sup> Es bewahrt die Akten von Anmeldungen, auf die nicht eingetreten worden ist oder die abgewiesen oder zurückgezogen worden sind, im Original oder in Kopie während fünf Jahren nach dem Nichteintreten, der Abweisung oder dem Rückzug, mindestens aber während zehn Jahren nach dem Anmeldedatum auf.[^201]
+<sup>2</sup> Es bewahrt die Akten von Anmeldungen, auf die nicht eingetreten worden ist oder die abgewiesen oder zurückgezogen worden sind, im Original oder in Kopie während fünf Jahren nach dem Nichteintreten, der Abweisung oder dem Rückzug, mindestens aber während zehn Jahren nach dem Anmeldedatum auf.[^202]
 
 ## Zweites Kapitel: Das Patentregister
 
@@ -1218,9 +1218,9 @@ Vor der Veröffentlichung der Offenlegungsschrift oder der Erteilung des Patents
 
 <sup>1</sup> Das IGE führt ein Register der erteilten Patente.
 
-<sup>2</sup> Veröffentlichte Anmeldungen werden im Register vorgemerkt. Mit der Patenterteilung gelten die vorgemerkten Angaben als eingetragen.[^202]
+<sup>2</sup> Veröffentlichte Anmeldungen werden im Register vorgemerkt. Mit der Patenterteilung gelten die vorgemerkten Angaben als eingetragen.[^203]
 
-<sup>3</sup> …[^203]
+<sup>3</sup> …[^204]
 
 ###### Art. 94 Registerinhalt
 
@@ -1229,31 +1229,31 @@ Vor der Veröffentlichung der Offenlegungsschrift oder der Erteilung des Patents
 Die Patente werden mit folgenden Angaben im Patentregister eingetragen:
 
 - a. Patentnummer;
-- b.[^204] Klassierung;
+- b.[^205] Klassierung;
 - c. Titel der Erfindung;
 - d. Anmeldedatum;
-- e.[^205] Aktenzeichen der Anmeldung;
-- f.[^206] …
+- e.[^206] Aktenzeichen der Anmeldung;
+- f.[^207] …
 - g. Datum der Patenterteilung.
 - h. Prioritäten und Ausstellungsimmunitäten;
 - i. Name und Vorname oder Firma, Wohnsitz oder Sitz sowie Adresse des Patentinhabers;
-- k.[^207] Name und Adresse eines allfälligen Vertreters;
+- k.[^208] Name und Adresse eines allfälligen Vertreters;
 - l. Name und Wohnsitz des Erfinders, sofern er nicht auf Nennung verzichtet hat;
 - m. eingeräumte Rechte sowie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden;
 - n. Änderungen im Bestand des Patentes oder im Recht am Patent;
 - o. Änderungen des Wohnsitzes oder Sitzes des Patentinhabers;
-- p.[^208] Änderungen in der Person des Vertreters oder seiner Adresse;
-- q.[^209] hängige Einspruchsverfahren.
+- p.[^209] Änderungen in der Person des Vertreters oder seiner Adresse;
+- q.[^210] hängige Einspruchsverfahren.
 
-<sup>2</sup> Die veröffentlichten Anmeldungen werden mit den entsprechenden Angaben vorgemerkt.[^210]
+<sup>2</sup> Die veröffentlichten Anmeldungen werden mit den entsprechenden Angaben vorgemerkt.[^211]
 
 <sup>3</sup> Das IGE kann noch andere als nützlich erachtete Angaben eintragen oder vormerken.
 
-###### Art. 95[^211] Einsichtnahme und Registerauszüge
+###### Art. 95[^212] Einsichtnahme und Registerauszüge
 
 <sup>1</sup> Das Patentregister steht jedermann zur Einsichtnahme offen.
 
-<sup>2</sup> Das IGE erstellt Auszüge aus dem Patentregister.[^212]
+<sup>2</sup> Das IGE erstellt Auszüge aus dem Patentregister.[^213]
 
 ## Drittes Kapitel: Änderungen
 
@@ -1261,11 +1261,11 @@ Die Patente werden mit folgenden Angaben im Patentregister eingetragen:
 
 ###### Art. 96 Teilverzicht <br>a. Form
 
-<sup>1</sup> …[^213]
+<sup>1</sup> …[^214]
 
-<sup>2</sup> Die Erklärung des teilweisen Verzichts auf das Patent (Art. 24 PatG) darf an keine Bedingung geknüpft sein.[^214]
+<sup>2</sup> Die Erklärung des teilweisen Verzichts auf das Patent (Art. 24 PatG) darf an keine Bedingung geknüpft sein.[^215]
 
-<sup>3</sup> Sie ist gebührenpflichtig.[^215]
+<sup>3</sup> Sie ist gebührenpflichtig.[^216]
 
 ###### Art. 97 b. Inhalt
 
@@ -1279,7 +1279,7 @@ Die Beschreibung, die Zeichnungen und die Zusammenfassung können nicht geänder
 
 <sup>3</sup> Entspricht die Erklärung des teilweisen Verzichts nicht den Vorschriften, so setzt das IGE dem Patentinhaber eine Frist zur Behebung des Mangels. Wird er nur teilweise behoben, so kann das IGE, wenn es dies für zweckdienlich hält, weitere Beanstandungen erlassen.
 
-<sup>4</sup> …[^216]
+<sup>4</sup> …[^217]
 
 ###### Art. 98 c. Eintragung und Veröffentlichung
 
@@ -1289,7 +1289,7 @@ Die Beschreibung, die Zeichnungen und die Zusammenfassung können nicht geänder
 
 <sup>3</sup> Gleichzeitig setzt das IGE dem Patentinhaber eine Frist von drei Monaten, innert der er die Errichtung neuer Patente (Art. 25 PatG) beantragen kann.
 
-###### Art. 98a[^217] d. Beschränkung des Teilverzichts
+###### Art. 98a[^218] d. Beschränkung des Teilverzichts
 
 Ein teilweiser Verzicht auf das Patent kann nicht beantragt werden, solange gegen das Patent ein Einspruch möglich oder über einen Einspruch noch nicht rechtskräftig entschieden worden ist.
 
@@ -1305,7 +1305,7 @@ Für den Antrag auf Errichtung eines neuen Patentes (Art. 25, 27 Abs. 3 oder 30 
 
 <sup>1</sup> Für jedes nach Artikel 100 neu zu errichtende Patent ist im Rahmen der aus dem ursprünglichen Patent ausgeschiedenen Patentansprüche und unter Berücksichtigung von Artikel 24 PatG mindestens ein neuer Patentanspruch aufzustellen.
 
-<sup>2</sup> …[^218]
+<sup>2</sup> …[^219]
 
 ###### Art. 102 c. Beschreibung
 
@@ -1323,21 +1323,21 @@ Soweit Teile der Beschreibung und der Zeichnungen der Patentschrift Nr. … mit 
 
 <sup>2</sup> Hat der Richter die Abtretung eines Patentes unter Streichung einzelner Patentansprüche verfügt (Art. 30 PatG), so kann der unterlegene Patentinhaber für die gestrichenen Patentansprüche die Errichtung eines oder mehrerer neuer Patente (Art. 100–102) beantragen.
 
-<sup>3</sup> Nach Eingang des rechtskräftigen Abtretungsurteils setzt das IGE dem unterlegenen Anmelder oder Patentinhaber eine Frist, innert der er neue Anmeldungen einreichen oder die Errichtung neuer Patente beantragen kann.[^219]
+<sup>3</sup> Nach Eingang des rechtskräftigen Abtretungsurteils setzt das IGE dem unterlegenen Anmelder oder Patentinhaber eine Frist, innert der er neue Anmeldungen einreichen oder die Errichtung neuer Patente beantragen kann.[^220]
 
 ###### Art. 104 Vermerk im Aktenheft
 
 <sup>1</sup>
 
-Vor der Patenterteilung werden im Aktenheft vermerkt:[^220]
+Vor der Patenterteilung werden im Aktenheft vermerkt:[^221]
 
 - a. Änderungen in der Person des Anmelders;
 - b. Firmenänderungen;
-- c.[^221] andere Änderungen, wie Änderungen des Zustellungsdomizils in der Schweiz oder in der Person des Vertreters, die Einräumung von Rechten sowie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden.
+- c.[^222] andere Änderungen, wie Änderungen des Zustellungsdomizils in der Schweiz oder in der Person des Vertreters, die Einräumung von Rechten sowie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden.
 
-<sup>2</sup> Artikel 105 Absätze 2–6 gelten sinngemäss.[^222]
+<sup>2</sup> Artikel 105 Absätze 2–6 gelten sinngemäss.[^223]
 
-<sup>3</sup> Der Erwerber einer Anmeldung übernimmt diese in dem Stand, in dem sie sich zur Zeit des Eingangs der Beweisurkunde beim IGE befindet.[^223]
+<sup>3</sup> Der Erwerber einer Anmeldung übernimmt diese in dem Stand, in dem sie sich zur Zeit des Eingangs der Beweisurkunde beim IGE befindet.[^224]
 
 ###### Art. 105 Vormerkung und Eintragung im Patentregister
 
@@ -1345,24 +1345,24 @@ Vor der Patenterteilung werden im Aktenheft vermerkt:[^220]
 
 Im Patentregister werden vorgemerkt oder eingetragen:
 
-- a.[^224] …
+- a.[^225] …
 - b. Änderungen im Recht am Patent;
 - c. Firmenänderungen;
 - d. andere Änderungen, wie Änderungen in der Person des Vertreters, die Einräumung von Rechten sowie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden.
 
-<sup>1bis</sup> Der Antrag auf Eintragung einer Lizenz ist vom Patentinhaber oder vom Lizenznehmer zu stellen.[^225]
+<sup>1bis</sup> Der Antrag auf Eintragung einer Lizenz ist vom Patentinhaber oder vom Lizenznehmer zu stellen.[^226]
 
-<sup>2</sup> Alle Änderungen müssen durch eine schriftliche Erklärung des bisherigen Patentinhabers oder Anmelders oder durch eine andere genügende Beweisurkunde nachgewiesen werden; vorbehalten bleiben die Artikel 106 und 107. Die Beweisurkunden gehören zu den Akten.[^226]
+<sup>2</sup> Alle Änderungen müssen durch eine schriftliche Erklärung des bisherigen Patentinhabers oder Anmelders oder durch eine andere genügende Beweisurkunde nachgewiesen werden; vorbehalten bleiben die Artikel 106 und 107. Die Beweisurkunden gehören zu den Akten.[^227]
 
-<sup>2bis</sup> …[^227]
+<sup>2bis</sup> …[^228]
 
 <sup>3</sup> Solange eine ausschliessliche Lizenz im Register vorgemerkt oder eingetragen ist, werden für das gleiche Patent keine weiteren Lizenzen vorgemerkt oder eingetragen, die mit der ausschliesslichen Lizenz nicht vereinbar sind.
 
-<sup>4</sup> Eine Unterlizenz wird im Register vorgemerkt oder eingetragen, wenn sie durch eine schriftliche Erklärung des vorgemerkten oder eingetragenen Lizenznehmers oder durch eine andere genügende Beweisurkunde nachgewiesen wird. Zudem muss das Recht des Lizenznehmers zur Einräumung von Unterlizenzen nachgewiesen sein.[^228]
+<sup>4</sup> Eine Unterlizenz wird im Register vorgemerkt oder eingetragen, wenn sie durch eine schriftliche Erklärung des vorgemerkten oder eingetragenen Lizenznehmers oder durch eine andere genügende Beweisurkunde nachgewiesen wird. Zudem muss das Recht des Lizenznehmers zur Einräumung von Unterlizenzen nachgewiesen sein.[^229]
 
-<sup>5<sup>−</sup><sup>6</sup></sup> …[^229]
+<sup>5<sup>−</sup><sup>6</sup></sup> …[^230]
 
-###### Art. 106[^230] Löschung von Drittrechten
+###### Art. 106[^231] Löschung von Drittrechten
 
 Das IGE löscht auf Antrag des Anmelders oder Patentinhabers das zugunsten eines Dritten im Aktenheft vermerkte oder im Patentregister vorgemerkte oder eingetragene Recht, wenn gleichzeitig eine ausdrückliche Verzichtserklärung des Dritten oder ein anderes gleichwertiges Dokument vorgelegt wird.
 
@@ -1372,35 +1372,35 @@ Das IGE löscht auf Antrag des Anmelders oder Patentinhabers das zugunsten eines
 
 <sup>2</sup> Die Bestellung eines neuen Vertreters gilt gegenüber dem IGE als Widerruf der Vollmacht des früheren Vertreters.
 
-<sup>3</sup> …[^231]
+<sup>3</sup> …[^232]
 
-###### Art. 107a[^232] Berichtigungen
+###### Art. 107a[^233] Berichtigungen
 
 <sup>1</sup> Fehlerhafte Eintragungen werden auf Antrag des Patentinhabers unverzüglich berichtigt.
 
 <sup>2</sup> Beruht der Fehler auf einem Versehen des IGE, so erfolgt die Berichtigung von Amtes wegen.
 
-## Viertes Kapitel: Veröffentlichungen des IGE[^233]
+## Viertes Kapitel: Veröffentlichungen des IGE[^234]
 
-###### Art. 108[^234] Publikationsorgan
+###### Art. 108[^235] Publikationsorgan
 
 <sup>1</sup> Das IGE bestimmt das Publikationsorgan.
 
 <sup>2</sup> Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich elektronisch veröffentlichten Daten.
 
-###### Art. 109[^235] Patentschriften
+###### Art. 109[^236] Patentschriften
 
 Die Patentschriften werden am Tag der Patenterteilung veröffentlicht.
 
-# Fünfter Titel: Beschränkungen im Recht aus dem Patent[^236]
+# Fünfter Titel: Beschränkungen im Recht aus dem Patent[^237]
 
-## Erstes Kapitel: Landwirteprivileg[^237]
+## Erstes Kapitel: Landwirteprivileg[^238]
 
-###### Art. 110[^238]
+###### Art. 110[^239]
 
-Die vom Landwirteprivileg erfassten Pflanzenarten sind in Anhang 1 der Sortenschutzverordnung vom 25. Juni 2008[^239] festgelegt.
+Die vom Landwirteprivileg erfassten Pflanzenarten sind in Anhang 1 der Sortenschutzverordnung vom 25. Juni 2008[^240] festgelegt.
 
-## Zweites Kapitel: Zwangslizenzen für die Ausfuhr pharmazeutischer Produkte[^240]
+## Zweites Kapitel: Zwangslizenzen für die Ausfuhr pharmazeutischer Produkte[^241]
 
 ###### Art. 111 Inhalt der Klage
 
@@ -1459,17 +1459,17 @@ Ist das begünstigte Land Mitglied der WTO, so teilt das IGE dem TRIPS-Rat die E
 
 <sup>3</sup> Die Gerichte stellen dem IGE die zur Erfüllung dieser Informations- und Notifikationspflicht notwendigen Angaben zu.
 
-# Sechster Titel:[^241] Hilfeleistung der Zollverwaltung
+# Sechster Titel:[^242] Hilfeleistung des Bundesamts für Zoll und Grenzsicherheit
 
 ###### Art. 112 Bereich
 
-Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf das Verbringen von Waren, die ein in der Schweiz gültiges Patent verletzen, ins oder aus dem Zollgebiet.
+Die Hilfeleistung des BAZG erstreckt sich auf das Verbringen von Waren, die ein in der Schweiz gültiges Patent verletzen, ins oder aus dem Zollgebiet.
 
 ###### Art. 112a Antrag auf Hilfeleistung
 
 <sup>1</sup> Der Patentinhaber oder der klageberechtigte Lizenznehmer (Antragsteller) muss den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.
 
-<sup>1bis</sup> Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.[^242]
+<sup>1bis</sup> Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.[^243]
 
 <sup>2</sup> Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer gestellt wird. Er kann erneuert werden.
 
@@ -1483,27 +1483,27 @@ Die Hilfeleistung der Eidgenössischen Zollverwaltung erstreckt sich auf das Ver
 
 ###### Art. 112c Proben oder Muster
 
-<sup>1</sup> Der Antragsteller kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Ware beantragen. Anstelle von Proben oder Mustern kann die Zollverwaltung dem Antragsteller auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung durch den Antragsteller ermöglichen.
+<sup>1</sup> Der Antragsteller kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Ware beantragen. Anstelle von Proben oder Mustern kann das BAZG dem Antragsteller auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung durch den Antragsteller ermöglichen.
 
-<sup>2</sup> Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzolldirektion oder während des Zurückbehaltens der Ware direkt bei der Zollstelle gestellt werden, welche die Ware zurückbehält.
+<sup>2</sup> Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzoll­direktion oder während des Zurückbehaltens der Ware direkt bei der Zollstelle gestellt werden, welche die Ware zurückbehält.
 
 ###### Art. 112d Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
-<sup>1</sup> Die Zollverwaltung weist den Anmelder, Besitzer oder Eigentümer der Ware auf die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von Proben oder Mustern zu stellen. Sie setzt ihm für die Stellung des Antrags eine angemessene Frist.
+<sup>1</sup> Das BAZG weist den Anmelder, Besitzer oder Eigentümer der Ware auf die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von Proben oder Mustern zu stellen. Es setzt ihm für die Stellung des Antrags eine angemessene Frist.
 
-<sup>2</sup> Gestattet die Zollverwaltung dem Antragsteller die Besichtigung der zurückbehaltenen Ware, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen des Antragstellers und des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+<sup>2</sup> Gestattet das BAZG dem Antragsteller die Besichtigung der zurückbehaltenen Ware, so nimmt es bei der Festlegung des Zeitpunkts auf die Interessen des Antragstellers und des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
 
 ###### Art. 112e Aufbewahrung von Beweismitteln bei Vernichtung der Ware
 
-<sup>1</sup> Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines Jahres ab der Benachrichtigung des Anmelders, Besitzers oder Eigentümers nach Artikel 86*c* Absatz 1 PatG auf. Nach Ablauf dieser Frist fordert sie den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
+<sup>1</sup> Das BAZG bewahrt die entnommenen Proben oder Muster während eines Jahres ab der Benachrichtigung des Anmelders, Besitzers oder Eigentümers nach Artikel 86*c* Absatz 1 PatG auf. Nach Ablauf dieser Frist fordert es den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet das BAZG die Proben oder Muster.
 
-<sup>2</sup> Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotografien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von Beweismitteln gewährleistet ist.
+<sup>2</sup> Das BAZG kann anstelle der Entnahme von Proben oder Mustern Fotografien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von Beweismitteln gewährleistet ist.
 
 ###### Art. 112f Gebühren
 
-Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 2007[^243] über die Gebühren der Zollverwaltung.
+Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung vom 4. April 2007[^244] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
 
-###### Art. 113[^244]
+###### Art. 113[^245]
 
 # Siebenter Titel: Europäische Patentanmeldungen und europäische Patente
 
@@ -1519,9 +1519,9 @@ Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Ve
 
 <sup>2</sup> Das IGE vermerkt auf den Unterlagen der Anmeldung den Tag, an dem sie bei ihm eingegangen sind.
 
-<sup>3</sup> Die nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973[^245] zu entrichtenden Gebühren sind unmittelbar an das Europäische Patentamt zu zahlen.
+<sup>3</sup> Die nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973[^246] zu entrichtenden Gebühren sind unmittelbar an das Europäische Patentamt zu zahlen.
 
-###### Art. 116[^246]
+###### Art. 116[^247]
 
 ###### Art. 117 Register und Aktenheft
 
@@ -1530,32 +1530,32 @@ Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Ve
 In das schweizerische Register für europäische Patente (Art. 117 PatG) werden eingetragen:
 
 - a. die bei Erteilung im europäischen Patentregister vermerkten Angaben;
-- b.[^247] Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
+- b.[^248] Angaben, die über das Einspruchs-, Beschränkungs- oder Widerrufsverfahren im europäischen Patentregister vermerkt werden;
 - c. im Übrigen die für schweizerische Patente vorgesehenen Angaben.
 
-<sup>2</sup> Das IGE trägt die Angaben in der Verfahrenssprache des Europäischen Patentamts ein; ist diese Englisch, so trägt es die Angaben in deutscher Sprache ein, solange der Patentinhaber nicht die Eintragung in französischer Sprache verlangt.[^248]
+<sup>2</sup> Das IGE trägt die Angaben in der Verfahrenssprache des Europäischen Patentamts ein; ist diese Englisch, so trägt es die Angaben in deutscher Sprache ein, solange der Patentinhaber nicht die Eintragung in französischer Sprache verlangt.[^249]
 
 <sup>3</sup> Die Sprache nach Absatz 2 wird Verfahrenssprache (Art. 4).
 
 <sup>4</sup> Das IGE führt für jedes europäische Patent ein Aktenheft.
 
-###### Art. 117a[^249] Patentzeichen
+###### Art. 117a[^250] Patentzeichen
 
 Bei europäischen Patenten mit Wirkung für die Schweiz besteht das Patentzeichen (Art. 11 PatG) aus dem Vermerk «EP/CH», gefolgt von der Patentnummer.
 
-###### Art. 118[^250] Umwandlung
+###### Art. 118[^251] Umwandlung
 
 <sup>1</sup>
 
-Wird eine europäische Patentanmeldung in eine schweizerische Anmeldung umgewandelt, so setzt das IGE dem Anmelder eine Frist von zwei Monaten, innerhalb deren folgende Handlungen vorzunehmen sind:[^251]
+Wird eine europäische Patentanmeldung in eine schweizerische Anmeldung umgewandelt, so setzt das IGE dem Anmelder eine Frist von zwei Monaten, innerhalb deren folgende Handlungen vorzunehmen sind:[^252]
 
 - a. Zahlung der Anmeldegebühr (Art. 17*a* Abs. 1 Bst. a);
 - b. Einreichung der Übersetzung (Art. 123 PatG);
-- c.[^252] Bezeichnung eines Zustellungsdomizils in der Schweiz (Art. 13 PatG).
+- c.[^253] Bezeichnung eines Zustellungsdomizils in der Schweiz (Art. 13 PatG).
 
 <sup>2</sup> Bereits fällige Jahresgebühren sind innerhalb von sechs Monaten nach entsprechender Aufforderung durch das IGE zu zahlen; erfolgt die Zahlung in den letzten drei Monaten, so ist ein Zuschlag zu entrichten.
 
-###### Art. 118a[^253] Jahresgebühren
+###### Art. 118a[^254] Jahresgebühren
 
 Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das IGE zu zahlen, erstmals für das Patentjahr, das dem Hinweis auf die Erteilung des europäischen Patentes im Europäischen Patentblatt folgt, frühestens jedoch ab Beginn des vierten Jahres nach der Anmeldung.
 
@@ -1565,13 +1565,13 @@ Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das 
 
 ###### Art. 119
 
-<sup>1</sup> Dieser Titel gilt für internationale Anmeldungen, für die das IGE Anmeldeamt, Bestimmungsamt oder ausgewähltes Amt ist.[^254]
+<sup>1</sup> Dieser Titel gilt für internationale Anmeldungen, für die das IGE Anmeldeamt, Bestimmungsamt oder ausgewähltes Amt ist.[^255]
 
 <sup>2</sup> Die übrigen Bestimmungen dieser Verordnung gelten, soweit sich aus Artikel 131 PatG und diesem Titel nichts anderes ergibt.
 
 ## Zweites Kapitel: Das IGE als Anmeldeamt
 
-###### Art. 120[^255] Einreichung der internationalen Anmeldung
+###### Art. 120[^256] Einreichung der internationalen Anmeldung
 
 <sup>1</sup> Die beim IGE eingereichte internationale Anmeldung muss in deutscher, französischer oder englischer Sprache abgefasst sein.
 
@@ -1579,27 +1579,27 @@ Für das europäische Patent sind alljährlich im Voraus Jahresgebühren an das 
 
 ###### Art. 121 Übermittlungs- und Recherchengebühr
 
-<sup>1</sup> Die Übermittlungsgebühr (Art. 133 Abs. 2 PatG) ist innert einem Monat seit dem Eingang der internationalen Anmeldung beim IGE zu zahlen.[^256]
+<sup>1</sup> Die Übermittlungsgebühr (Art. 133 Abs. 2 PatG) ist innert einem Monat seit dem Eingang der internationalen Anmeldung beim IGE zu zahlen.[^257]
 
-<sup>2</sup> Absatz 1 gilt sinngemäss für die Recherchengebühr, deren Betrag sich nach der Vereinbarung mit der für die Schweiz zuständigen internationalen Recherchenbehörde richtet. Das IGE veröffentlicht im Publikationsorgan den Betrag der von der internationalen Behörde festgesetzten Recherchengebühr.[^257]
+<sup>2</sup> Absatz 1 gilt sinngemäss für die Recherchengebühr, deren Betrag sich nach der Vereinbarung mit der für die Schweiz zuständigen internationalen Recherchenbehörde richtet. Das IGE veröffentlicht im Publikationsorgan den Betrag der von der internationalen Behörde festgesetzten Recherchengebühr.[^258]
 
-###### Art. 122[^258] Weitere Gebühren
+###### Art. 122[^259] Weitere Gebühren
 
-<sup>1</sup> Die Entrichtung weiterer Gebühren richtet sich nach der Ausführungsordnung vom 19. Juni 1970[^259] zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Ausführungsordnung zum Zusammenarbeitsvertrag).
+<sup>1</sup> Die Entrichtung weiterer Gebühren richtet sich nach der Ausführungsordnung vom 19. Juni 1970[^260] zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Ausführungsordnung zum Zusammenarbeitsvertrag).
 
 <sup>2</sup> Es gelten die im Gebührenverzeichnis der Ausführungsordnung zum Zusammenarbeitsvertrag angegebenen Gebührenbeträge.
 
-###### Art. 122a[^260]
+###### Art. 122a[^261]
 
-###### Art. 122b[^261] Wiederherstellung des Prioritätsrechts
+###### Art. 122b[^262] Wiederherstellung des Prioritätsrechts
 
-<sup>1</sup> Das IGE setzt den Anmelder nach Massgabe der Regel 26<sup>bis</sup>.3 der Ausführungsordnung zum Zusammenarbeitsvertrag[^262] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
+<sup>1</sup> Das IGE setzt den Anmelder nach Massgabe der Regel 26<sup>bis</sup>.3 der Ausführungsordnung zum Zusammenarbeitsvertrag[^263] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
 <sup>2</sup> Die Entscheidung des IGE ist endgültig.
 
 ## Drittes Kapitel: Das IGE als Bestimmungsamt
 
-###### Art. 123[^263] Vorläufiger Schutz
+###### Art. 123[^264] Vorläufiger Schutz
 
 <sup>1</sup>
 
@@ -1616,7 +1616,7 @@ Ist eine internationale Anmeldung nicht in einer schweizerischen Amtssprache ver
 
 <sup>5</sup> Wird die Übersetzung berichtigt, so gelten die Absätze 1–4 sinngemäss.
 
-###### Art. 124[^264] Voraussetzungen für den Eintritt in die nationale Phase
+###### Art. 124[^265] Voraussetzungen für den Eintritt in die nationale Phase
 
 <sup>1</sup>
 
@@ -1629,23 +1629,23 @@ Der Anmelder muss dem IGE innerhalb von 30 Monaten ab dem Anmelde- oder Priorit�
 
 <sup>2</sup> Hat der Anmelder nicht innerhalb der Frist die Voraussetzungen nach Absatz 1 erfüllt, so gilt die internationale Anmeldung mit Wirkung für die Schweiz als zurückgezogen.
 
-<sup>3</sup> Hat der Anmelder keinen Wohnsitz oder Sitz in der Schweiz, so muss er innerhalb der Frist nach Absatz 1 ein Zustelldomizil in der Schweiz bezeichnen (Art. 13 PatG). Hat er innerhalb dieser Frist kein Zustelldomizil in der Schweiz bezeichnet, so setzt ihm das IGE hierzu eine Frist von zwei Monaten. Wird diese Frist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^265]
+<sup>3</sup> Hat der Anmelder keinen Wohnsitz oder Sitz in der Schweiz, so muss er innerhalb der Frist nach Absatz 1 ein Zustelldomizil in der Schweiz bezeichnen (Art. 13 PatG). Hat er innerhalb dieser Frist kein Zustelldomizil in der Schweiz bezeichnet, so setzt ihm das IGE hierzu eine Frist von zwei Monaten. Wird diese Frist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^266]
 
 <sup>4</sup> Ist der Prioritätsbeleg nicht innerhalb von 16 Monaten ab dem Prioritätsdatum beim Anmeldeamt oder beim internationalen Büro eingereicht worden, so ist das Prioritätsrecht verwirkt.
 
 <sup>5</sup> Ist der Prioritätsbeleg nicht in einer schweizerischen Amtssprache oder in englischer Sprache abgefasst, so gilt Artikel 52 Absatz 1 sinngemäss.
 
-###### Art. 125[^266] Wiederherstellung des Prioritätsrechts
+###### Art. 125[^267] Wiederherstellung des Prioritätsrechts
 
-Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^267] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
+Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^268] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
-## Viertes Kapitel:[^268] Das IGE als ausgewähltes Amt[^269]
+## Viertes Kapitel:[^269] Das IGE als ausgewähltes Amt[^270]
 
 ###### Art. 125a Übersetzung der Anlagen zum internationalen vorläufigen <br>Prüfungsbericht
 
-<sup>1</sup> Ist nach Artikel 138 Buchstabe d PatG eine Übersetzung einzureichen, so sind die Anlagen zum internationalen vorläufigen Prüfungsbericht innerhalb von 30 Monaten ab dem Anmelde- oder Prioritätsdatum in die gleiche schweizerische Amtssprache wie die der internationalen Anmeldung zu übersetzen.[^270]
+<sup>1</sup> Ist nach Artikel 138 Buchstabe d PatG eine Übersetzung einzureichen, so sind die Anlagen zum internationalen vorläufigen Prüfungsbericht innerhalb von 30 Monaten ab dem Anmelde- oder Prioritätsdatum in die gleiche schweizerische Amtssprache wie die der internationalen Anmeldung zu übersetzen.[^271]
 
-<sup>2</sup> Wird die Frist nach Absatz 1 nicht eingehalten, so räumt das IGE dem Anmelder eine Nachfrist von zwei Monaten ein. Wird diese Nachfrist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^271]
+<sup>2</sup> Wird die Frist nach Absatz 1 nicht eingehalten, so räumt das IGE dem Anmelder eine Nachfrist von zwei Monaten ein. Wird diese Nachfrist nicht eingehalten, so tritt das IGE auf die Anmeldung nicht ein.[^272]
 
 ###### Art. 125b Inhalt des Aktenhefts und Akteneinsicht
 
@@ -1653,35 +1653,35 @@ Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausfü
 
 <sup>2</sup> Sobald die internationale Anmeldung in die nationale Phase eingetreten ist, steht das Aktenheft jedermann zur Einsichtnahme offen.
 
-###### Art. 125c[^272] Wiederherstellung des Prioritätsrechts
+###### Art. 125c[^273] Wiederherstellung des Prioritätsrechts
 
-Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^273] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
+Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausführungsordnung zum Zusammenarbeitsvertrag[^274] gegen Bezahlung einer Gebühr in die Prioritätsfrist ein, wenn der Anmelder trotz Beachtung aller nach den gegebenen Umständen gebotenen Sorgfalt an der Einhaltung dieser Frist verhindert worden ist.
 
 # Neunter Titel: Recherchen internationaler Art
 
 ###### Art. 126 Voraussetzungen
 
-<sup>1</sup> Für eine schweizerische Erstanmeldung kann eine Recherche internationaler Art im Sinne von Artikel 15 Absatz 5 des PCT[^274] beantragt werden.[^275]
+<sup>1</sup> Für eine schweizerische Erstanmeldung kann eine Recherche internationaler Art im Sinne von Artikel 15 Absatz 5 des PCT[^275] beantragt werden.[^276]
 
-<sup>2</sup> Der Antrag ist innert sechs Monaten seit dem Anmeldedatum beim IGE zu stellen. Gleichzeitig ist die Gebühr für eine Recherche internationaler Art zu zahlen. Deren Betrag wird, sofern die GebV-IGE nichts anderes vorsieht, von der für die Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.[^276]
+<sup>2</sup> Der Antrag ist innert sechs Monaten seit dem Anmeldedatum beim IGE zu stellen. Gleichzeitig ist die Gebühr für eine Recherche internationaler Art zu zahlen. Deren Betrag wird, sofern die GebV-IGE nichts anderes vorsieht, von der für die Schweiz zuständigen internationalen Recherchenbehörde festgesetzt.[^277]
 
 <sup>3</sup> Ist die Sprache der Anmeldung nicht eine Arbeitssprache der für die Schweiz zuständigen internationalen Recherchenbehörde, so ist gleichzeitig eine Übersetzung in eine Arbeitssprache einzureichen.
 
 <sup>4</sup> Das IGE prüft nicht, ob die Anmeldung und die Übersetzung den übrigen Voraussetzungen des Zusammenarbeitsvertrages, insbesondere den für internationale Anmeldungen geltenden Formvorschriften entspricht.
 
-<sup>5</sup> Die Recherche internationaler Art wird auf der Grundlage der technischen Unterlagen in der nach der Eingangs- und Formalprüfung (Art. 46–50) gegebenenfalls geänderten Fassung durchgeführt.[^277]
+<sup>5</sup> Die Recherche internationaler Art wird auf der Grundlage der technischen Unterlagen in der nach der Eingangs- und Formalprüfung (Art. 46–50) gegebenenfalls geänderten Fassung durchgeführt.[^278]
 
-<sup>6</sup> Die Recherche internationaler Art wird auf Antrag auf der Grundlage der in englischer Sprache eingereichten technischen Unterlagen durchgeführt, wenn die technischen Unterlagen den übrigen Anforderungen der Artikel 46–50 genügen.[^278]
+<sup>6</sup> Die Recherche internationaler Art wird auf Antrag auf der Grundlage der in englischer Sprache eingereichten technischen Unterlagen durchgeführt, wenn die technischen Unterlagen den übrigen Anforderungen der Artikel 46–50 genügen.[^279]
 
-###### Art. 127[^279] Verfahren
+###### Art. 127[^280] Verfahren
 
 <sup>1</sup> Sind die Voraussetzungen nach Artikel 126 erfüllt, so leitet das IGE die erforderlichen Akten der zuständigen internationalen Recherchenbehörde zu.
 
 <sup>2</sup> Es stellt den Recherchenbericht zusammen mit einer Kopie der darin erwähnten Schriftstücke dem Anmelder zu; eine Kopie bleibt bei den Akten.
 
-# Zehnter Titel:[^280] Ergänzende Schutzzertifikate für Arzneimittel[^281]
+# Zehnter Titel:[^281] Ergänzende Schutzzertifikate für Arzneimittel[^282]
 
-## Erstes Kapitel:[^282] Geltungsbereich
+## Erstes Kapitel:[^283] Geltungsbereich
 
 ###### Art. 127a
 
@@ -1691,9 +1691,9 @@ Das IGE setzt den Anmelder nach Massgabe der Regel 49<sup>ter</sup>.2 der Ausfü
 
 <sup>3</sup> Die übrigen Bestimmungen dieser Verordnung gelten, soweit im siebenten Titel PatG oder in diesem Titel nichts anderes bestimmt ist.
 
-## Zweites Kapitel: Gesuch um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^283]
+## Zweites Kapitel: Gesuch um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^284]
 
-###### Art. 127b[^284] Inhalt des Gesuchs und Gebühr
+###### Art. 127b[^285] Inhalt des Gesuchs und Gebühr
 
 <sup>1</sup>
 
@@ -1710,7 +1710,7 @@ Das Gesuch um Verlängerung der Schutzdauer des Zertifikats muss enthalten:
 - a. den entsprechenden Antrag;
 - b. den Nachweis, wann das Gesuch um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art. 140*n* Abs. 1 Bst a PatG) eingereicht wurde;
 - c. die Bestätigung des Schweizerischen Heilmittelinstituts nach Artikel 140*n*Absatz 1 Buchstabe a PatG;
-- d.[^285] den Nachweis, wann das Gesuch nach Artikel 140*n* Absatz 1 Buchstabe b PatG eingereicht wurde, oder eine Erklärung, dass kein entsprechendes Gesuch eingereicht wurde, das älter ist als das schweizerische.
+- d.[^286] den Nachweis, wann das Gesuch nach Artikel 140*n* Absatz 1 Buchstabe b PatG eingereicht wurde, oder eine Erklärung, dass kein entsprechendes Gesuch eingereicht wurde, das älter ist als das schweizerische.
 
 <sup>3</sup> Die Gebühr für die Anmeldung des Zertifikats und die Gebühr für das Gesuch um Verlängerung der Schutzdauer müssen innerhalb der vom IGE angesetzten Frist bezahlt werden.
 
@@ -1720,23 +1720,23 @@ Das Gesuch um Verlängerung der Schutzdauer des Zertifikats muss enthalten:
 
 Der Antrag auf Erteilung des Zertifikats muss folgende Angaben enthalten:
 
-- a.[^286] den Namen oder die Firma sowie die Adresse des Gesuchstellers und gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
-- b.[^287] wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
+- a.[^287] den Namen oder die Firma sowie die Adresse des Gesuchstellers und gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
+- b.[^288] wenn der Anmelder einen Vertreter bestellt hat, dessen Namen, Adresse sowie gegebenenfalls dessen Zustellungsdomizil in der Schweiz;
 - c. die Nummer des Patents, auf welchem das Gesuch beruht (Grundpatent);
 - d. den Titel der durch das Grundpatent geschützten Erfindung;
-- e.[^288] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
-- f.[^289] die Bezeichnung des von der Zulassung des Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
-- g.[^290] …
+- e.[^289] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
+- f.[^290] die Bezeichnung des von der Zulassung des Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
+- g.[^291] …
 
 <sup>2</sup>
 
 Der Antrag auf Verlängerung der Schutzdauer des Zertifikats muss zusätzlich folgende Angaben enthalten:
 
 - a. das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art. 140*n* Abs. 1 Bst. a PatG);
-- b.[^291] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
-- c. falls das Gesuch um Verlängerung der Schutzdauer des Zertifikats nicht zusammen mit dem Gesuch um Erteilung des Zertifikats eingereicht wird: die Nummer des Gesuchs um Erteilung des Zertifikats oder des erteilten Zertifikats und die Angaben nach Absatz 1 Buchstaben a und b.[^292]
+- b.[^292] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
+- c. falls das Gesuch um Verlängerung der Schutzdauer des Zertifikats nicht zusammen mit dem Gesuch um Erteilung des Zertifikats eingereicht wird: die Nummer des Gesuchs um Erteilung des Zertifikats oder des erteilten Zertifikats und die Angaben nach Absatz 1 Buchstaben a und b.[^293]
 
-###### Art. 127d[^293] Veröffentlichung von Angaben über Gesuche
+###### Art. 127d[^294] Veröffentlichung von Angaben über Gesuche
 
 <sup>1</sup>
 
@@ -1757,21 +1757,21 @@ Bei Gesuchen um Verlängerung der Schutzdauer des Zertifikats werden zusätzlich
 
 - a. das Datum der Einreichung des Gesuchs;
 - b. das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
-- c.[^294] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
+- c.[^295] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
 
 <sup>3</sup> Die Veröffentlichung erfolgt, nachdem die Prüfung nach Artikel 127*e* abgeschlossen wurde.
 
-## Drittes Kapitel: Prüfung des Gesuchs um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^295]
+## Drittes Kapitel: Prüfung des Gesuchs um Erteilung des Zertifikats oder um Verlängerung der Schutzdauer[^296]
 
 ###### Art. 127e Prüfung anlässlich der Einreichung des Gesuchs
 
 <sup>1</sup> Nach Eingang des Gesuchs prüft das IGE, ob die Frist für dessen Einreichung eingehalten ist und ob die Voraussetzungen nach den Artikeln 127*b*und 127*c*erfüllt sind.
 
-<sup>2</sup> Sind die Voraussetzungen nicht erfüllt, so räumt das IGE dem Gesuchsteller eine Frist von zwei Monaten zur Verbesserung ein.[^296]
+<sup>2</sup> Sind die Voraussetzungen nicht erfüllt, so räumt das IGE dem Gesuchsteller eine Frist von zwei Monaten zur Verbesserung ein.[^297]
 
-<sup>3</sup> Wird diese Frist nicht eingehalten, so tritt das IGE auf das Gesuch nicht ein.[^297]
+<sup>3</sup> Wird diese Frist nicht eingehalten, so tritt das IGE auf das Gesuch nicht ein.[^298]
 
-###### Art. 127f[^298] Prüfung der Voraussetzungen für die Erteilung des Zertifikats oder die Verlängerung der Schutzdauer
+###### Art. 127f[^299] Prüfung der Voraussetzungen für die Erteilung des Zertifikats oder die Verlängerung der Schutzdauer
 
 <sup>1</sup> Das IGE prüft, ob die Voraussetzungen für die Erteilung des Zertifikats nach den Artikeln 140*b* und 140*c* Absätze 2 und 3 PatG erfüllt sind.
 
@@ -1779,7 +1779,7 @@ Bei Gesuchen um Verlängerung der Schutzdauer des Zertifikats werden zusätzlich
 
 <sup>3</sup> Sind die Voraussetzungen nach Absatz 1 oder 2 nicht erfüllt, so weist das IGE das Gesuch ab.
 
-## Viertes Kapitel:[^299] Erteilung des Zertifikats und Verlängerung der Schutzdauer
+## Viertes Kapitel:[^300] Erteilung des Zertifikats und Verlängerung der Schutzdauer
 
 ###### Art. 127g
 
@@ -1808,9 +1808,9 @@ Folgende Angaben werden zusätzlich zu den Angaben nach Absatz 2 veröffentlicht
 - a. das Datum der Einreichung des Gesuchs um Verlängerung der Schutzdauer;
 - b. das Datum des Ablaufs der Verlängerung der Schutzdauer des Zertifikats;
 - c. das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
-- d.[^300] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
+- d.[^301] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde.
 
-## Fünftes Kapitel:[^301] Veröffentlichung
+## Fünftes Kapitel:[^302] Veröffentlichung
 
 ###### Art. 127h
 
@@ -1822,7 +1822,7 @@ Wird das Gesuch um Erteilung des Zertifikats oder um Verlängerung der Schutzdau
 
 <sup>1</sup> Das Aktenheft des Zertifikats wird dem Aktenheft des Grundpatents beigefügt.
 
-<sup>2</sup> Es steht jedermann zur Einsicht offen.[^302]
+<sup>2</sup> Es steht jedermann zur Einsicht offen.[^303]
 
 <sup>3</sup> Das Zertifikat erhält die mit einem Zusatz versehene Nummer des Grundpatents.
 
@@ -1840,16 +1840,16 @@ Eingetragen werden die folgenden Angaben:
 - d. das Datum der Einreichung des Gesuchs;
 - e. die Nummer des Grundpatents;
 - f. der Titel der durch das Grundpatent geschützten Erfindung;
-- g.[^303] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
-- h.[^304] die Bezeichnung des von der Zulassung eines Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
-- i.[^305] das Datum der Erteilung oder der Verlängerung der Schutzdauer des Zertifikats;
+- g.[^304] das Datum der Zulassung nach Artikel 127*b* Absatz 1 Buchstabe b;
+- h.[^305] die Bezeichnung des von der Zulassung eines Arzneimittels für die Schweiz erfassten Erzeugnisses und seine Zulassungsnummer;
+- i.[^306] das Datum der Erteilung oder der Verlängerung der Schutzdauer des Zertifikats;
 - k. das Datum des Ablaufs der Schutzdauer des Zertifikats;
 - l. eingeräumte Rechte sowie Verfügungsbeschränkungen von Gerichten oder Zwangsvollstreckungsbehörden;
 - m. Änderungen im Bestand des Zertifikats oder im Recht am Zertifikat;
 - n. Änderungen des Wohnsitzes oder Sitzes des Zertifikatsinhabers;
-- o.[^306] Änderungen betreffend die Person des Vertreters, einschliesslich seines Wohnsitzes oder Sitzes;
-- p.[^307] das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
-- q.[^308] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;[^309]
+- o.[^307] Änderungen betreffend die Person des Vertreters, einschliesslich seines Wohnsitzes oder Sitzes;
+- p.[^308] das Datum des Gesuchs um Zulassung des Arzneimittels für die Schweiz mit dem Erzeugnis und dem zugehörigen pädiatrischen Prüfkonzept (Art 140*n* Abs. 1 Bst. a PatG);
+- q.[^309] das Datum des allfälligen Gesuchs nach Artikel 140*n* Absatz 1 Buchstabe b PatG und die zuständige Behörde;
 - r.[^310] das Datum des Widerrufs.
 
 <sup>3</sup> Das IGE kann weitere Angaben, die es als nützlich erachtet, eintragen oder vormerken.[^311]
@@ -2224,307 +2224,307 @@ Die Einsichtnahme nach Artikel 90 Absatz 3 in die Aktenhefte der vor dem 1. Janu
 [^6]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
 [^7]: Ausdruck gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^9]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^10]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^11]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
-[^12]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^13]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^14]: Ausdruck gemäss V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^10]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^11]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^12]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
+[^13]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^14]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
 [^15]: Ausdruck gemäss V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^16]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^17]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^16]: Ausdruck gemäss V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^17]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^18]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^19]: Eingefügt durch Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^20]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^21]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^22]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^19]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^20]: Eingefügt durch Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^21]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^22]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
 [^23]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^24]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4483). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^25]: Aufgehoben durch Ziff. I der V vom 11. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2247).
-[^26]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^27]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^28]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^29]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^30]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^31]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^32]: SR 232.148
-[^33]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^34]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^24]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4483). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^26]: Aufgehoben durch Ziff. I der V vom 11. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2247).
+[^27]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^28]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^29]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^30]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^31]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^32]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^33]: SR 232.148
+[^34]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
 [^35]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^36]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^37]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^38]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^39]: SR 232.148
-[^40]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^41]: Aufgehoben durch Ziff. I der V vom 11. Aug. 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2629).
-[^42]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^43]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^44]: Fassung gemäss Ziff. I der V vom 1. Mai. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1305).
-[^45]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^36]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^37]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^38]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^39]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^40]: SR 232.148
+[^41]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^42]: Aufgehoben durch Ziff. I der V vom 11. Aug. 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2629).
+[^43]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^44]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^45]: Fassung gemäss Ziff. I der V vom 1. Mai. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1305).
 [^46]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^47]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^47]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 [^48]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^49]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^50]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
-[^51]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^52]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^53]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
-[^54]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^55]: Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^56]: Aufgehoben durch Ziff. I der V vom 11. Aug. 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2629).
-[^57]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^58]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^59]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^60]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^49]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^50]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^51]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
+[^52]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^53]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^54]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
+[^55]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^56]: Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^57]: Aufgehoben durch Ziff. I der V vom 11. Aug. 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2629).
+[^58]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^59]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^60]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
 [^61]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^62]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^63]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^64]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^65]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
-[^66]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^67]: Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^68]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^69]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^70]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^71]: SR 941.202
-[^72]: Fassung gemäss Ziff. II der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-[^73]: Eingefügt durch Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
-[^74]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^75]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
-[^76]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^77]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
+[^62]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^63]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^64]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^65]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^66]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
+[^67]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^68]: Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^69]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^70]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^71]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^72]: SR 941.202
+[^73]: Fassung gemäss Ziff. II der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+[^74]: Eingefügt durch Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
+[^75]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^76]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
+[^77]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 [^78]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
-[^79]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^80]: SR 0.232.141.1
-[^81]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^82]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^83]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
+[^79]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
+[^80]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^81]: SR 0.232.141.1
+[^82]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^83]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
 [^84]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
 [^85]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
 [^86]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
-[^87]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^87]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
 [^88]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^89]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^90]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
-[^91]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^92]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^93]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
+[^89]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^90]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^91]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
+[^92]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^93]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 [^94]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
-[^95]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^96]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^97]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
-[^98]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^99]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^100]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^101]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
-[^102]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^103]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^95]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
+[^96]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^97]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^98]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
+[^99]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^100]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^101]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^102]: Aufgehoben durch Ziff. I der V vom 12. Aug. 1986, mit Wirkung seit 1. Jan. 1987 (AS 1986 1448).
+[^103]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
 [^104]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 [^105]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 [^106]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^107]: Eingefügt durch Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
-[^108]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^109]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^110]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^111]: Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^112]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^113]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^114]: SR 0.232.01/.04
-[^115]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^116]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^117]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^118]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^119]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^120]: SR 0.451.43
-[^121]: SR 0.910.6
-[^122]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^123]: SR 0.232.145.1
-[^124]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^125]: SR 0.232.145.1
+[^107]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^108]: Eingefügt durch Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
+[^109]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^110]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^111]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^112]: Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^113]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^114]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^115]: SR 0.232.01/0.232.02/0.232.03/0.232.04
+[^116]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^117]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^118]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^119]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^120]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^121]: SR 0.451.43
+[^122]: SR 0.910.6
+[^123]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^124]: SR 0.232.145.1
+[^125]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^126]: SR 0.232.145.1
-[^127]: SR 0.232.145.11
-[^128]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^129]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^127]: SR 0.232.145.1
+[^128]: SR 0.232.145.11
+[^129]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 [^130]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^131]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^131]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^132]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^133]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^134]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^135]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3551).
-[^136]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^133]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^134]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^135]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^136]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3551).
 [^137]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^138]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^139]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^140]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^141]: SR 0.232.141.1
-[^142]: SR 0.232.143.1
-[^143]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^144]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^145]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^146]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^147]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^148]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^149]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^150]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^151]: Ursprünglich vor Art. 62.
+[^138]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^139]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^140]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^141]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^142]: SR 0.232.141.1
+[^143]: SR 0.232.143.1
+[^144]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^145]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^146]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^147]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^148]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^149]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^150]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^151]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
 [^152]: Ursprünglich vor Art. 62.
-[^153]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^154]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^155]: SR 0.232.142.21
-[^156]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^157]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^158]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
-[^159]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^160]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
-[^161]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2016 4837). Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^162]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^163]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^153]: Ursprünglich vor Art. 62.
+[^154]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^155]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^156]: SR 0.232.142.21
+[^157]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^158]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^159]: Fassung gemäss Ziff. I der V vom 12. Aug. 1986, in Kraft seit 1. Jan. 1987 (AS 1986 1448).
+[^160]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^161]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
+[^162]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2016 4837). Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^163]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
 [^164]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^165]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^166]: SR 0.232.143.1
-[^167]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^165]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^166]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^167]: SR 0.232.143.1
 [^168]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^169]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^170]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^171]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^169]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^170]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^171]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
 [^172]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^173]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^174]: Aufgehoben durch Ziff. I der V vom 11. Aug. 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2629).
-[^175]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^173]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^174]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^175]: Aufgehoben durch Ziff. I der V vom 11. Aug. 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2629).
 [^176]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^177]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^178]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^179]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^180]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^177]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^178]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^179]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^180]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^181]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
 [^182]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^183]: Aufgehoben durch Ziff. I der V vom 11. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2247).
-[^184]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^185]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^186]: SR 172.021
-[^187]: Ursprünglich fünfter Tit. Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^188]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^189]: Eingefügt durch Ziff. I der V vom 31. März 1999 (AS 1999 1443). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
-[^190]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^191]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^192]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^193]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^194]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^195]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^183]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^184]: Aufgehoben durch Ziff. I der V vom 11. Mai 2011, mit Wirkung seit 1. Juli 2011 (AS 2011 2247).
+[^185]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^186]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^187]: SR 172.021
+[^188]: Ursprünglich fünfter Tit. Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^189]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^190]: Eingefügt durch Ziff. I der V vom 31. März 1999 (AS 1999 1443). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
+[^191]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^192]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^193]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^194]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^195]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
 [^196]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^197]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^198]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^199]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^200]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
-[^201]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^202]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^203]: Eingefügt durch Ziff. I der V vom 31. März 1999 (AS 1999 1443). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
-[^204]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^197]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^198]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^199]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^200]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^201]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
+[^202]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^203]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^204]: Eingefügt durch Ziff. I der V vom 31. März 1999 (AS 1999 1443). Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
 [^205]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^206]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^207]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^206]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^207]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
 [^208]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^209]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^210]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^211]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^212]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^213]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
-[^214]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^215]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
-[^216]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^217]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^218]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^219]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^220]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^221]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^222]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^209]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^210]: Eingefügt durch Ziff. I der V vom 21. Mai 2008 (AS 2008 2585). Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^211]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^212]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^213]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^214]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4837).
+[^215]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^216]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
+[^217]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^218]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^219]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^220]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^221]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^222]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
 [^223]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^224]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^225]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^226]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^227]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^228]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
-[^229]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4483).
-[^230]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^231]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4483).
-[^232]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^233]: Ursprünglich sechster Tit.
-[^234]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
-[^235]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^236]: Ursprünglich vor Art. 111. Fassung gemäss Art. 19 der Sortenschutzverordnung vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3595).
-[^237]: Eingefügt durch Art. 19 der Sortenschutzverordnung vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3595).
-[^238]: Fassung gemäss Art. 19 der Sortenschutzverordnung vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3595).
-[^239]: SR 232.161
-[^240]: Ursprünglich fünfter Tit. Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^241]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^242]: Eingefügt durch Ziff. I 5 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^243]: SR 631.035
-[^244]: Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 5164).
-[^245]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. Siehe heute: Europäisches Patentübereinkommen vom 29. Nov. 2000 (RS 0.232.142.2)
-[^246]: Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Mai 2008 (AS 2008 1659).
-[^247]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 13. Dez. 2007 (AS 2007 6085).
-[^248]: Fassung gemäss Ziff. I del V vom 14. März 2008, in Kraft seit 1. Mai 2008 (AS 2008 1659).
-[^249]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^250]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^251]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^252]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^253]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 1. Mai. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1305).
-[^254]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^255]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^256]: Fassung gemäss Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992 (AS 1991 2565).
-[^257]: Fassung des zweiten Satzes gemäss Anhang Ziff. 2 der Designverordnung vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1122).
-[^258]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^259]: SR 0.232.141.11
-[^260]: Eingefügt durch Ziff. I der V vom 2. Dez. 1991 (AS 1991 2565). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
-[^261]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^262]: SR 0.232.141.11
-[^263]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^224]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^225]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^226]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^227]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^228]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^229]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5164).
+[^230]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4483).
+[^231]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^232]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4483).
+[^233]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^234]: Ursprünglich sechster Tit.
+[^235]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5025).
+[^236]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^237]: Ursprünglich vor Art. 111. Fassung gemäss Art. 19 der Sortenschutzverordnung vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3595).
+[^238]: Eingefügt durch Art. 19 der Sortenschutzverordnung vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3595).
+[^239]: Fassung gemäss Art. 19 der Sortenschutzverordnung vom 25. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3595).
+[^240]: SR 232.161
+[^241]: Ursprünglich fünfter Tit. Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^242]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^243]: Eingefügt durch Ziff. I 5 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^244]: SR 631.035
+[^245]: Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 5164).
+[^246]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. Siehe heute: Europäisches Patentübereinkommen vom 29. Nov. 2000 (RS 0.232.142.2)
+[^247]: Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Mai 2008 (AS 2008 1659).
+[^248]: Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 13. Dez. 2007 (AS 2007 6085).
+[^249]: Fassung gemäss Ziff. I del V vom 14. März 2008, in Kraft seit 1. Mai 2008 (AS 2008 1659).
+[^250]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^251]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^252]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^253]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^254]: Eingefügt durch Ziff. I der V vom 25. Okt. 1995 (AS 1995 5164). Fassung gemäss Ziff. I der V vom 1. Mai. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1305).
+[^255]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^256]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^257]: Fassung gemäss Ziff. I der V vom 2. Dez. 1991, in Kraft seit 1. Juli 1992 (AS 1991 2565).
+[^258]: Fassung des zweiten Satzes gemäss Anhang Ziff. 2 der Designverordnung vom 8. März 2002, in Kraft seit 1. Juli 2002 (AS 2002 1122).
+[^259]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^260]: SR 0.232.141.11
+[^261]: Eingefügt durch Ziff. I der V vom 2. Dez. 1991 (AS 1991 2565). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2585).
+[^262]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^263]: SR 0.232.141.11
 [^264]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^265]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^266]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^267]: SR 0.232.141.11
-[^268]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^269]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^270]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^271]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^272]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
-[^273]: SR 0.232.141.11
-[^274]: SR 0.232.141.1
-[^275]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
-[^276]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
-[^277]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^265]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^266]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^267]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^268]: SR 0.232.141.11
+[^269]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
+[^270]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^271]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
+[^272]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^273]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4483).
+[^274]: SR 0.232.141.11
+[^275]: SR 0.232.141.1
+[^276]: Fassung gemäss Ziff. I der V vom 31. März 1999, in Kraft seit 1. Mai 1999 (AS 1999 1443).
+[^277]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4837).
 [^278]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^279]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
-[^280]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
-[^281]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^279]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 3660). Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^280]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2585).
+[^281]: Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Sept. 1995 (AS 1995 3660).
 [^282]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^283]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^284]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^285]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^286]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
+[^285]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^286]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
 [^287]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
-[^288]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^288]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2247).
 [^289]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^290]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
-[^291]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^292]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^293]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^294]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^295]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^290]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^291]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5025).
+[^292]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
+[^293]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^294]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^295]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
 [^296]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^297]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^298]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^299]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^300]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
-[^301]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^300]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^301]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
 [^302]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^303]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^304]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^305]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^306]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^307]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^308]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^309]:
+[^307]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^308]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
+[^309]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^310]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^311]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^312]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
@@ -2542,8 +2542,8 @@ Die Einsichtnahme nach Artikel 90 Absatz 3 in die Aktenhefte der vor dem 1. Janu
 [^324]: Siehe auch die UeB Änd. 21.9.2018 am Schluss des Textes.
 [^325]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
 [^326]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3551).
-[^327]: [AS 1959 1979 2097, 1972 2449]
-[^328]: [AS 1959 728 2097, 1972 2452]
+[^327]: [AS 1959 1979, 2097; 1972 2449]
+[^328]: [AS 1959 728, 2097; 1972 2452]
 [^329]: Der sechste Titel ist am 1. Juni 1978 in Kraft getreten (AS 1978 550).
 [^330]: AS 1986 1448
 [^331]: AS 2008 2585
