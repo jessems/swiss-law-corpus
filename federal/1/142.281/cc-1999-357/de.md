@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20200401/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20200401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Vollzug der Weg- und Ausweisung sowie <br>der Landesverw
 
 (VVWAL)**<sup>[^2]</sup>**
 
-vom 11. August 1999 (Stand am 1. April 2020)
+vom 11. August 1999 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -231,26 +231,26 @@ Die zuständigen kantonalen Behörden übermitteln dem SEM folgende Daten über 
 
 <sup>1</sup>
 
-Bei internationalen Rückführungseinsätzen ist das SEM zuständig für die operative Führung im Rahmen der Zusammenarbeit mit der für die Überwachung der Schengen-Aussengrenzen zuständigen Agentur der Europäischen Union (Agentur). Es konsultiert und informiert die Eidgenössische Zollverwaltung (EZV) dabei. Es nimmt insbesondere die folgenden Aufgaben wahr:
+Bei internationalen Rückführungseinsätzen ist das SEM zuständig für die operative Führung im Rahmen der Zusammenarbeit mit der für die Überwachung der Schengen-Aussengrenzen zuständigen Agentur der Europäischen Union (Agentur). Es konsultiert und informiert das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^50] dabei. Es nimmt insbesondere die folgenden Aufgaben wahr:
 
 - a. Es ist die nationale Koordinationsstelle für die Teilnahme der Schweiz an internationalen Rückführungseinsätzen.
 - b. Es ist zuständig für die Umsetzung von Beschlüssen des Verwaltungsrates oder der Exekutivdirektorin oder des Exekutivdirektors der Agentur bezüglich internationaler Rückführungseinsätze.
 
 <sup>2</sup> Für die Zwecke nach Absatz 1 Buchstabe b kann das SEM mit der Agentur Finanzhilfevereinbarungen von beschränkter Tragweite oder andere Vereinbarungen im Hinblick auf die Entsendung von Schweizer Rückkehrspezialistinnen und ‑spezialisten, Rückkehrbeobachterinnen und -beobachtern und polizeilichen Begleitpersonen abschliessen.
 
-###### Art. 15b<sup>bis</sup>[^50] Einsätze im Ausland
+###### Art. 15b<sup>bis</sup>[^51] Einsätze im Ausland
 
 <sup>1</sup> Im Hinblick auf den Einsatz von schweizerischem Personal im Ausland stellt das SEM in Absprache mit den Kantonen sowie mit den Organisationen, die Rückkehrbeobachterinnen und -beobachter bereitstellen, sicher, dass die notwendigen Personen für die jeweiligen Pools zur Verfügung stehen.
 
-<sup>2</sup> Stellt die Agentur gestützt auf die Artikel 29 Absatz 3, 30 Absatz 3 und 31 Absatz 3 der Verordnung (EU) 2016/1624[^51] ein Gesuch um Entsendung von Rückkehrspezialistinnen und -spezialisten des SEM, von polizeilichen Begleitpersonen der Kantone oder von Rückkehrbeobachterinnen und -beobachtern ins Ausland, so kann das SEM dieses ablehnen, wenn eine Ausnahmesituation in der Schweiz besteht.
+<sup>2</sup> Stellt die Agentur gestützt auf die Artikel 29 Absatz 3, 30 Absatz 3 und 31 Absatz 3 der Verordnung (EU) 2016/1624[^52] ein Gesuch um Entsendung von Rückkehrspezialistinnen und -spezialisten des SEM, von polizeilichen Begleitpersonen der Kantone oder von Rückkehrbeobachterinnen und -beobachtern ins Ausland, so kann das SEM dieses ablehnen, wenn eine Ausnahmesituation in der Schweiz besteht.
 
-###### Art. 15c[^52] Rückkehrspezialistinnen und -spezialisten des SEM
+###### Art. 15c[^53] Rückkehrspezialistinnen und -spezialisten des SEM
 
-<sup>1</sup> Das SEM unterhält einen Mitarbeiterpool mit Rückkehrspezialistinnen und ‑spezialisten, die für internationale Rückführungseinsätze gestützt auf die Verordnung (EU) 2016/1624[^53] speziell aus- und weitergebildet werden.
+<sup>1</sup> Das SEM unterhält einen Mitarbeiterpool mit Rückkehrspezialistinnen und ‑spezialisten, die für internationale Rückführungseinsätze gestützt auf die Verordnung (EU) 2016/1624[^54] speziell aus- und weitergebildet werden.
 
 <sup>2</sup> Die Modalitäten zur Entsendung der Rückkehrspezialistinnen und -spezialisten werden in individuellen Vereinbarungen zwischen diesen Personen und dem SEM geregelt.
 
-###### Art. 15d[^54] Polizeiliche Begleitpersonen der Kantone
+###### Art. 15d[^55] Polizeiliche Begleitpersonen der Kantone
 
 <sup>1</sup> Gestützt auf die Vereinbarungen des EJPD mit den Kantonen nach Artikel 71*a* Absatz 3 AIG stellen die Kantone in Absprache mit dem SEM polizeiliche Begleitpersonen für die internationalen Rückführungseinsätze zur Verfügung.
 
@@ -260,7 +260,7 @@ Bei internationalen Rückführungseinsätzen ist das SEM zuständig für die ope
 
 <sup>4</sup> Für die Equipenleiterinnen und -leiter vergütet er eine Pauschale von 400 Franken pro Tag.
 
-###### Art. 15e[^55] Rückkehrbeobachterinnen und -beobachter
+###### Art. 15e[^56] Rückkehrbeobachterinnen und -beobachter
 
 <sup>1</sup> Das SEM beauftragt Organisationen, die Rückkehrbeobachterinnen und ‑beobachter zur Verfügung stellen. Es entsendet diese Personen, um internationale Rückführungseinsätze zu überwachen.
 
@@ -268,13 +268,13 @@ Bei internationalen Rückführungseinsätzen ist das SEM zuständig für die ope
 
 <sup>3</sup> Das SEM schliesst mit den Organisationen gestützt auf Artikel 71*a*<sup>bis</sup> Absatz 2 AIG Vereinbarungen ab. Darin werden die weiteren Modalitäten zur Entsendung der Rückkehrbeobachterinnen und ‑beobachter geregelt. Die Artikel 15*g*–15*i* gelten sinngemäss.
 
-###### Art. 15e<sup>bis</sup>[^56] Koordination der internationalen Rückführungseinsätze
+###### Art. 15e<sup>bis</sup>[^57] Koordination der internationalen Rückführungseinsätze
 
-<sup>1</sup> Das SEM koordiniert den Einsatz von schweizerischem Personal im Rahmen von internationalen Rückführungseinsätzen. Im Rahmen dieser Koordination informiert es die EZV über das zur Verfügung gestellte Personal nach den Artikeln 15*c–*15*e*.
+<sup>1</sup> Das SEM koordiniert den Einsatz von schweizerischem Personal im Rahmen von internationalen Rückführungseinsätzen. Im Rahmen dieser Koordination informiert es das BAZG über das zur Verfügung gestellte Personal nach den Artikeln 15*c–*15*e*.
 
-<sup>2</sup> Es übermittelt die Informationen über internationale Rückführungseinsätze nach Artikel 3*c* Absatz 3 der Verordnung vom 26. August 2009[^57] über die operative Zusammenarbeit mit den anderen Schengen-Staaten zum Schutz der Aussengrenzen des Schengen-Raums an die EZV.
+<sup>2</sup> Es übermittelt die Informationen über internationale Rückführungseinsätze nach Artikel 3*c* Absatz 3 der Verordnung vom 26. August 2009[^58] über die operative Zusammenarbeit mit den anderen Schengen-Staaten zum Schutz der Aussengrenzen des Schengen-Raums an das BAZG.
 
-###### Art. 15e<sup>ter</sup>[^58] Einsatzmodalitäten für ausländisches Personal in der Schweiz
+###### Art. 15e<sup>ter</sup>[^59] Einsatzmodalitäten für ausländisches Personal in der Schweiz
 
 <sup>1</sup> Im Hinblick auf einen Einsatz von ausländischem Personal in der Schweiz reicht das SEM bei der Agentur ein Gesuch um Entsendung von Einsatzteams ein und wirkt bei der Ausarbeitung des Einsatzplans mit.
 
@@ -286,21 +286,21 @@ Bei internationalen Rückführungseinsätzen ist das SEM zuständig für die ope
 
 <sup>5</sup> Das ausländische Personal untersteht in Bezug auf das Arbeitsverhältnis sowie in disziplinarrechtlicher Hinsicht den Vorschriften des Herkunftsstaats.
 
-<sup>6</sup> Der Bund haftet für Schäden, die von ausländischem Personal in der Schweiz verursacht werden, nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^59].
+<sup>6</sup> Der Bund haftet für Schäden, die von ausländischem Personal in der Schweiz verursacht werden, nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^60].
 
-###### Art. 15e<sup>quater</sup>[^60] Verantwortlichkeit für schweizerisches Personal im Ausland
+###### Art. 15e<sup>quater</sup>[^61] Verantwortlichkeit für schweizerisches Personal im Ausland
 
-<sup>1</sup> Für Schäden, die von schweizerischem Personal im Ausland verursacht werden, haftet der Einsatzstaat. Sind die Schäden grobfahrlässig oder vorsätzlich verursacht worden, so ist das Verantwortlichkeitsgesetz vom 14. März 1958[^61] anwendbar, wenn der Einsatzstaat von der Schweiz die Rückerstattung entrichteter Beträge verlangt.
+<sup>1</sup> Für Schäden, die von schweizerischem Personal im Ausland verursacht werden, haftet der Einsatzstaat. Sind die Schäden grobfahrlässig oder vorsätzlich verursacht worden, so ist das Verantwortlichkeitsgesetz vom 14. März 1958[^62] anwendbar, wenn der Einsatzstaat von der Schweiz die Rückerstattung entrichteter Beträge verlangt.
 
-<sup>2</sup> Schweizerisches Personal, das bei einem Einsatz im Ausland eine Straftat begeht, untersteht dem Recht des Einsatzstaats. Verzichtet dieser auf die Strafverfolgung, so ist das Strafgesetzbuch[^62] anwendbar.
+<sup>2</sup> Schweizerisches Personal, das bei einem Einsatz im Ausland eine Straftat begeht, untersteht dem Recht des Einsatzstaats. Verzichtet dieser auf die Strafverfolgung, so ist das Strafgesetzbuch[^63] anwendbar.
 
-# 1b. Abschnitt:[^63] Überwachung von Ausschaffungen auf dem Luftweg
+# 1b. Abschnitt:[^64] Überwachung von Ausschaffungen auf dem Luftweg
 
-###### Art. 15f Umfang der Überwachung (Art. 71a<sup>bis</sup> Abs. 1 AIG)[^64]
+###### Art. 15f Umfang der Überwachung (Art. 71a<sup>bis</sup> Abs. 1 AIG)[^65]
 
 <sup>1</sup>
 
-Werden ausländische Personen, gegen die eine Weg- oder Ausweisung oder eine Landesverweisung angeordnet wurde, auf dem Luftweg ausgeschafft, so umfasst die Überwachung der Ausschaffung die folgenden Phasen:[^65]
+Werden ausländische Personen, gegen die eine Weg- oder Ausweisung oder eine Landesverweisung angeordnet wurde, auf dem Luftweg ausgeschafft, so umfasst die Überwachung der Ausschaffung die folgenden Phasen:[^66]
 
 - a. die Zuführung der betroffenen Personen an den Flughafen;
 - b. die Bodenorganisation am Flughafen;
@@ -309,13 +309,13 @@ Werden ausländische Personen, gegen die eine Weg- oder Ausweisung oder eine Lan
 
 <sup>2</sup> Können die betroffenen Personen im Zielstaat nicht übergeben werden, so umfasst die Überwachung auch den Rückflug in die Schweiz, den Empfang am Flughafen und die Übergabe an die zuständigen kantonalen Behörden.
 
-###### Art. 15g Übertragung von Aufgaben an Dritte (Art. 71a<sup>bis</sup> Abs. 2 AIG)[^66]
+###### Art. 15g Übertragung von Aufgaben an Dritte (Art. 71a<sup>bis</sup> Abs. 2 AIG)[^67]
 
-<sup>1</sup> Das SEM beauftragt Dritte mit Aufgaben im Rahmen der Überwachung von Ausschaffungen auf dem Luftweg. Die beauftragten Dritten müssen unabhängig sein von allen Stellen, die an ausländerrechtlichen oder asylrechtlichen Verfahren oder am Vollzug von Weg- oder Ausweisungen oder Landesverweisungen beteiligt sind.[^67]
+<sup>1</sup> Das SEM beauftragt Dritte mit Aufgaben im Rahmen der Überwachung von Ausschaffungen auf dem Luftweg. Die beauftragten Dritten müssen unabhängig sein von allen Stellen, die an ausländerrechtlichen oder asylrechtlichen Verfahren oder am Vollzug von Weg- oder Ausweisungen oder Landesverweisungen beteiligt sind.[^68]
 
 <sup>2</sup> Das SEM schliesst mit den beauftragten Dritten Vereinbarungen ab.
 
-###### Art. 15h Aufgaben der beauftragten Dritten (Art. 71a<sup>bis</sup> Abs. 2 AIG)[^68]
+###### Art. 15h Aufgaben der beauftragten Dritten (Art. 71a<sup>bis</sup> Abs. 2 AIG)[^69]
 
 <sup>1</sup>
 
@@ -332,24 +332,24 @@ Sie können:
 - a. an Sitzungen zur Vorbereitung einer Ausschaffung auf dem Luftweg teilnehmen;
 - b. während der Ausschaffung dem zuständigen Equipenleiter oder der zuständigen Equipenleiterin ihre Beanstandungen oder Bemerkungen mitteilen.
 
-###### Art. 15i Kostenabgeltung (Art. 71a<sup>bis</sup> AIG)[^69]
+###### Art. 15i Kostenabgeltung (Art. 71a<sup>bis</sup> AIG)[^70]
 
 <sup>1</sup> Das SEM entschädigt die beauftragten Dritten für ihre Aufgaben bei der Überwachung von Ausschaffungen.
 
 <sup>2</sup> Die Entschädigung wird pauschal ausgerichtet.
 
-# 1c. Abschnitt:[^70] Beteiligung des Bundes an den Kosten für den Bau und die Einrichtung kantonaler Haftanstalten
+# 1c. Abschnitt:[^71] Beteiligung des Bundes an den Kosten für den Bau und die Einrichtung kantonaler Haftanstalten
 
 ###### Art. 15j Voraussetzungen für eine finanzielle Beteiligung des Bundes (Art. 82 Abs. 1 AIG)
 
 Der Bund gewährt im Rahmen der bewilligten Kredite Beiträge an den Neu-, Aus- und Umbau und die Einrichtung kantonaler Haftanstalten, wenn folgende Voraussetzungen erfüllt sind:
 
 - a. Die Haftanstalt dient ausschliesslich dem Vollzug der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie der kurzfristigen Festhaltung.
-- b.[^71] Die Haftanstalt steht mehreren Kantonen und dem Bund zur Sicherstellung des Vollzugs der Weg- oder Ausweisung oder der Landesverweisung offen; ist insbesondere die Erreichbarkeit der Haftanstalt aufgrund ihrer geografischen Lage erschwert, so kann auf das Erfordernis der kantonsübergreifenden Nutzung und der Nutzung durch den Bund verzichtet werden.
+- b.[^72] Die Haftanstalt steht mehreren Kantonen und dem Bund zur Sicherstellung des Vollzugs der Weg- oder Ausweisung oder der Landesverweisung offen; ist insbesondere die Erreichbarkeit der Haftanstalt aufgrund ihrer geografischen Lage erschwert, so kann auf das Erfordernis der kantonsübergreifenden Nutzung und der Nutzung durch den Bund verzichtet werden.
 - c. Die Haftanstalt muss über genügend Räumlichkeiten für Freizeitbeschäftigung, Arbeitsmöglichkeiten, medizinische Betreuung und die Wahrnehmung sozialer Kontakte verfügen.
 - d. Die räumlich getrennte Unterbringung von besonders verletzlichen Personen, insbesondere von unbegleiteten Minderjährigen und Familien mit Kindern von den übrigen Insassinnen und Insassen ist gewährleistet.
-- e.[^72] Für Insassinnen und Insassen sind innerhalb der Haftanstalt genügend Möglichkeiten vorgesehen, sich zu bewegen, ohne dass die Sicherstellung des Vollzugs der Weg- oder Ausweisung oder der Landesverweisung, ein geregelter Anstaltsbetrieb und die Einhaltung der Sicherheitsvorschriften beeinträchtigt werden.
-- f. Die Voraussetzungen nach Artikel 3 Absatz 1 Buchstaben a–e des Bundesgesetzes vom 5. Oktober 1984[^73] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMG) sind sinngemäss erfüllt.
+- e.[^73] Für Insassinnen und Insassen sind innerhalb der Haftanstalt genügend Möglichkeiten vorgesehen, sich zu bewegen, ohne dass die Sicherstellung des Vollzugs der Weg- oder Ausweisung oder der Landesverweisung, ein geregelter Anstaltsbetrieb und die Einhaltung der Sicherheitsvorschriften beeinträchtigt werden.
+- f. Die Voraussetzungen nach Artikel 3 Absatz 1 Buchstaben a–e des Bundesgesetzes vom 5. Oktober 1984[^74] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMG) sind sinngemäss erfüllt.
 
 ###### Art. 15k Höhe der Beiträge (Art. 82 Abs. 1 AIG)
 
@@ -357,23 +357,23 @@ Der Bund gewährt im Rahmen der bewilligten Kredite Beiträge an den Neu-, Aus- 
 
 <sup>2</sup> Der Bundesbeitrag beläuft sich auf höchstens 60 Prozent der anerkannten Bau- und Einrichtungskosten, wenn die neue oder die aus- oder umgebaute Haftanstalt über mindestens 50 Haftplätze verfügt.
 
-<sup>3</sup> Der Bund übernimmt bis 100 Prozent der anerkannten Bau- und Einrichtungskosten, wenn die neue oder die aus- oder umgebaute Haftanstalt über mindestens 50 Haftplätze verfügt und vorrangig der Sicherstellung des Vollzugs von Wegweisungen im Asylbereich dient, die direkt ab Zentren des Bundes vollzogen werden können.[^74]
+<sup>3</sup> Der Bund übernimmt bis 100 Prozent der anerkannten Bau- und Einrichtungskosten, wenn die neue oder die aus- oder umgebaute Haftanstalt über mindestens 50 Haftplätze verfügt und vorrangig der Sicherstellung des Vollzugs von Wegweisungen im Asylbereich dient, die direkt ab Zentren des Bundes vollzogen werden können.[^75]
 
 ###### Art. 15l Berechnungsmethode
 
-<sup>1</sup> Der Bund berechnet seine Beiträge an die anerkannten Kosten von Neu-, Aus- und Umbauten nach der Methode der Platzkostenpauschale (Art. 4 Abs. 2 LSMG[^75]).
+<sup>1</sup> Der Bund berechnet seine Beiträge an die anerkannten Kosten von Neu-, Aus- und Umbauten nach der Methode der Platzkostenpauschale (Art. 4 Abs. 2 LSMG[^76]).
 
 <sup>2</sup> Das EJPD bestimmt die Bemessungsgrundsätze und legt eine Platzkostenpauschale «Administrativhaft» fest.
 
 ###### Art. 15m Baubeiträge
 
-Für die Baubeiträge gelten sinngemäss die Artikel 12 Absatz 2 (Berechnungsmethode), Artikel 13 (anerkannte Baukosten), Artikel 15 (Festlegung der Pauschalen und Zuschläge; Anpassung an Kostenentwicklung und Teuerung), Artikel 19 Absätze 2–4 (Platzkostenpauschale), Artikel 20 (Sicherheitszuschläge) sowie Artikel 20*b* (Zuschläge für Umgebungsarbeiten und die bewegliche Ausstattung bei Neu- und Umbauten) der Verordnung vom 21. November 2007[^76] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMV).
+Für die Baubeiträge gelten sinngemäss die Artikel 12 Absatz 2 (Berechnungsmethode), Artikel 13 (anerkannte Baukosten), Artikel 15 (Festlegung der Pauschalen und Zuschläge; Anpassung an Kostenentwicklung und Teuerung), Artikel 19 Absätze 2–4 (Platzkostenpauschale), Artikel 20 (Sicherheitszuschläge) sowie Artikel 20*b* (Zuschläge für Umgebungsarbeiten und die bewegliche Ausstattung bei Neu- und Umbauten) der Verordnung vom 21. November 2007[^77] über die Leistungen des Bundes für den Straf- und Massnahmenvollzug (LSMV).
 
 ###### Art. 15n Meldung von Zweckänderungen und Rückforderung von Beiträgen (Art. 82 Abs. 1 AIG)
 
 <sup>1</sup> Wird die unterstützte Haftanstalt für einen anderen Zweck verwendet, so ist dies dem Bundesamt für Justiz (BJ) unverzüglich zu melden.
 
-<sup>2</sup> Für die Rückforderung von Beiträgen gelten sinngemäss Artikel 12 Absätze 1 und 2 LSMG[^77].
+<sup>2</sup> Für die Rückforderung von Beiträgen gelten sinngemäss Artikel 12 Absätze 1 und 2 LSMG[^78].
 
 <sup>3</sup>
 
@@ -386,9 +386,9 @@ Das BJ kann den Betrag der Rückforderung ermässigen oder auf eine Rückforderu
 
 <sup>1</sup> Das BJ hört vor Erlass der Beitragsverfügung das SEM zum Bedarf nach neuen Haftplätzen und zum Standort der geplanten Baute an.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren sinngemäss nach den Artikeln 25–33 LSMV[^78].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren sinngemäss nach den Artikeln 25–33 LSMV[^79].
 
-# 1d. Abschnitt:[^79] Aufbewahrung und Löschung medizinischer Daten zur Beurteilung der Transportfähigkeit (Art. 71b Abs. 2 AIG)
+# 1d. Abschnitt:[^80] Aufbewahrung und Löschung medizinischer Daten zur Beurteilung der Transportfähigkeit (Art. 71b Abs. 2 AIG)
 
 ###### Art. 15p
 
@@ -398,17 +398,17 @@ Das BJ kann den Betrag der Rückforderung ermässigen oder auf eine Rückforderu
 
 # 2. Abschnitt: Vorläufige Aufnahme
 
-###### Art. 16[^80] Zuständigkeit
+###### Art. 16[^81] Zuständigkeit
 
 Das SEM ordnet die vorläufige Aufnahme an und vollzieht sie, soweit nach dem AIG nicht die Kantone dafür zuständig sind.
 
-###### Art. 17[^81] Antrag auf vorläufige Aufnahme
+###### Art. 17[^82] Antrag auf vorläufige Aufnahme
 
 <sup>1</sup> Hat das SEM über Asyl und Wegweisung befunden, so können die zuständigen kantonalen Behörden eine vorläufige Aufnahme nur beantragen, wenn der Vollzug der Wegweisung unmöglich ist.
 
 <sup>2</sup> Ein Kanton kann eine vorläufige Aufnahme nur beantragen, sofern er rechtzeitig alle notwendigen Massnahmen für den Vollzug der Wegweisung getroffen hat. Verunmöglicht die Person durch ihr eigenes Verhalten den Vollzug der Wegweisung, so wird keine vorläufige Aufnahme verfügt.
 
-###### Art. 18[^82] Bezeichnung von Staaten in welche Wegweisung prinzipiell zumutbar ist (Art. 83 Abs. 5 AIG)
+###### Art. 18[^83] Bezeichnung von Staaten in welche Wegweisung prinzipiell zumutbar ist (Art. 83 Abs. 5 AIG)
 
 <sup>1</sup>
 
@@ -420,17 +420,17 @@ Im Hinblick auf die Feststellung, dass die Rückkehr in einen Heimat- oder Herku
 
 <sup>2</sup> Die Heimat- oder Herkunftsstaaten oder Gebiete dieser Staaten, in welche eine Rückkehr in der Regel zumutbar ist, sind in Anhang 2 aufgeführt.
 
-###### Art. 19[^83]
+###### Art. 19[^84]
 
-###### Art. 20[^84] Ausweispapiere
+###### Art. 20[^85] Ausweispapiere
 
 <sup>1</sup> Ausländische Personen, denen vorläufige Aufnahme gewährt wurde, müssen ihre Reisedokumente sowie die allenfalls in ihrem Besitz befindlichen ausländischen Ausweispapiere beim SEM hinterlegen.
 
-<sup>1bis</sup> Hinterlegen vorläufig aufgenommene Personen ihre Reisedokumente nicht, können diese vom SEM eingezogen werden. Nicht hinterlegte Reisedokumente gelten als verloren und werden im automatisierten Polizeifahndungssystem (RIPOL) ausgeschrieben.[^85]
+<sup>1bis</sup> Hinterlegen vorläufig aufgenommene Personen ihre Reisedokumente nicht, können diese vom SEM eingezogen werden. Nicht hinterlegte Reisedokumente gelten als verloren und werden im automatisierten Polizeifahndungssystem (RIPOL) ausgeschrieben.[^86]
 
 <sup>2</sup> Die kantonalen Behörden stellen der ausländischen Person entsprechend der vom SEM getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen und kantonalen Behörden als Ausweispapier. Er hält nur die Rechtsstellung fest undberechtigt nicht zum Grenzübertritt.
 
-<sup>3</sup> ...[^86]
+<sup>3</sup> ...[^87]
 
 <sup>4</sup> Aus der Gültigkeitsdauer des Ausweises F kann kein Anwesenheitsrecht abgeleitet werden.
 
@@ -440,17 +440,17 @@ Im Hinblick auf die Feststellung, dass die Rückkehr in einen Heimat- oder Herku
 
 ###### Art. 21 Verteilung auf die Kantone
 
-Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der Asylverordnung vom 11. August 1999[^87].
+Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der Asylverordnung vom 11. August 1999[^88].
 
-###### Art. 22 und 23[^88]
+###### Art. 22 und 23[^89]
 
-###### Art. 24[^89] Familienvereinigung (Art. 85 Abs. 7 AIG)
+###### Art. 24[^90] Familienvereinigung (Art. 85 Abs. 7 AIG)
 
-Das Verfahren über die Vereinigung von Familienangehörigen von vorläufig aufgenommenen Personen in der Schweiz richtet sich nach Artikel 74 der Verordnung vom 24. Oktober 2007[^90] über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE).
+Das Verfahren über die Vereinigung von Familienangehörigen von vorläufig aufgenommenen Personen in der Schweiz richtet sich nach Artikel 74 der Verordnung vom 24. Oktober 2007[^91] über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE).
 
-###### Art. 25[^91]
+###### Art. 25[^92]
 
-###### Art. 26[^92] Aufhebung der vorläufigen Aufnahme
+###### Art. 26[^93] Aufhebung der vorläufigen Aufnahme
 
 <sup>1</sup> Die zuständige Behörde des Aufenthaltskantons weist das SEM jederzeit auf Umstände hin, die geeignet sind, die Aufhebung der vorläufigen Aufnahme herbeizuführen.
 
@@ -458,18 +458,18 @@ Das Verfahren über die Vereinigung von Familienangehörigen von vorläufig aufg
 
 <sup>3</sup> Das SEM setzt eine angemessene Ausreisefrist an, sofern nicht der sofortige Vollzug der Weg- oder Ausweisung angeordnet wird.
 
-###### Art. 26a[^93] Definitive Ausreise[^94]
+###### Art. 26a[^94] Definitive Ausreise[^95]
 
-Als definitive Ausreise nach Artikel 84 Absatz 4 AIG gilt eine Ausreise insbesondere, wenn die vorläufig aufgenommene Person:[^95]
+Als definitive Ausreise nach Artikel 84 Absatz 4 AIG gilt eine Ausreise insbesondere, wenn die vorläufig aufgenommene Person:[^96]
 
 - a. in einem anderen Staat ein Asylgesuch einreicht;
 - b. in einem anderen Staat eine Aufenthaltsregelung erhält;
-- c.[^96] ...
-- d.[^97] ohne ein Rückreisevisum nach Artikel 7 der Verordnung vom 14. November 2012[^98] über die Ausstellung von Reisedokumenten für ausländische Personen (RDV) oder ohne einen Pass für eine ausländische Person nach Artikel 4 Absatz 4 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
-- e.[^99] über die Gültigkeitsdauer eines Rückreisevisums nach Artikel 7 RDV oder eines Passes für eine ausländische Person nach Artikel 4 Absatz 4 RDV im Ausland verbleibt;
+- c.[^97] ...
+- d.[^98] ohne ein Rückreisevisum nach Artikel 7 der Verordnung vom 14. November 2012[^99] über die Ausstellung von Reisedokumenten für ausländische Personen (RDV) oder ohne einen Pass für eine ausländische Person nach Artikel 4 Absatz 4 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
+- e.[^100] über die Gültigkeitsdauer eines Rückreisevisums nach Artikel 7 RDV oder eines Passes für eine ausländische Person nach Artikel 4 Absatz 4 RDV im Ausland verbleibt;
 - f. sich abmeldet und ausreist.
 
-# 2a. Abschnitt:[^100] Wegweisungsverfügung
+# 2a. Abschnitt:[^101] Wegweisungsverfügung
 
 ###### Art. 26b Inhalt der Wegweisungsverfügung (Art. 64 AIG)
 
@@ -487,7 +487,7 @@ Die Wegweisungsverfügung enthält:
 
 <sup>1</sup> Werden Ausländerinnen und Ausländer mit einem gültigen Aufenthaltstitel eines Staates, der durch eines der Schengen-Assoziierungsabkommen gebunden ist (Schengen-Staat), formlos aufgefordert, sich in diesen Schengen-Staat zu begeben, so müssen sie die Schweiz innerhalb eines Tages verlassen. Eine längere Ausreisefrist kann gewährt werden, wenn besondere Umstände wie gesundheitliche Probleme oder die familiäre Situation dies erfordern.
 
-<sup>2</sup> Die Schengen-Assoziierungsabkommen sind in Anhang 3[^101] aufgeführt.
+<sup>2</sup> Die Schengen-Assoziierungsabkommen sind in Anhang 3[^102] aufgeführt.
 
 ###### Art. 26d Standardformular (Art. 64b AIG)
 
@@ -501,7 +501,7 @@ Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur Ve
 
 <sup>3</sup> Das SEM stellt den zuständigen Behörden die Informationsblätter zur Verfügung.
 
-# 2b. Abschnitt:[^102] Gestaffelter Vollzug einer Weg- oder Ausweisung oder einer Landesverweisung
+# 2b. Abschnitt:[^103] Gestaffelter Vollzug einer Weg- oder Ausweisung oder einer Landesverweisung
 
 ###### Art. 26f
 
@@ -511,7 +511,7 @@ Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur Ve
 
 <sup>3</sup> Die Absätze 1 und 2 gelten für die eingetragenen Partnerschaften sinngemäss.
 
-# 2c. Abschnitt:[^103] Wegweisung bei bestehender Landesverweisung
+# 2c. Abschnitt:[^104] Wegweisung bei bestehender Landesverweisung
 
 ###### Art. 26g Vorrang des Vollzugs der Landesverweisung
 
@@ -523,7 +523,7 @@ Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur Ve
 
 ###### Art. 26h Ausreisekosten (Art. 87 Abs. 2 AIG; Art. 92 Abs. 2 AsylG)
 
-<sup>1</sup> Wurde nach Einreichung eines Asylgesuchs ein Strafverfahren eröffnet, das zur Anordnung der Landesverweisung geführt hat, so übernimmt das SEM die Kosten für die Ausreise, soweit die betreffende Person einer in Artikel 92 Absatz 2 AsylG aufgeführten Personengruppe angehört. Die für den Vollzug der Landesverweisung zuständige kantonale Behörde macht die Kosten beim SEM geltend. Die Artikel 55–61 der Asylverordnung 2 vom 11. August 1999[^104] über Finanzierungsfragen sind anwendbar.
+<sup>1</sup> Wurde nach Einreichung eines Asylgesuchs ein Strafverfahren eröffnet, das zur Anordnung der Landesverweisung geführt hat, so übernimmt das SEM die Kosten für die Ausreise, soweit die betreffende Person einer in Artikel 92 Absatz 2 AsylG aufgeführten Personengruppe angehört. Die für den Vollzug der Landesverweisung zuständige kantonale Behörde macht die Kosten beim SEM geltend. Die Artikel 55–61 der Asylverordnung 2 vom 11. August 1999[^105] über Finanzierungsfragen sind anwendbar.
 
 <sup>2</sup> Die Ausreisekosten werden nicht übernommen, wenn das Asylgesuch der betreffenden Person nach ihrer Rückkehr in die Schweiz nach Artikel 111*c* Absatz 2 AsylG formlos abgeschrieben worden ist.
 
@@ -531,13 +531,13 @@ Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur Ve
 
 ###### Art. 27 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. November 1987[^105] über die vorläufige Aufnahme von Ausländern wird aufgehoben.
+Die Verordnung vom 25. November 1987[^106] über die vorläufige Aufnahme von Ausländern wird aufgehoben.
 
 ###### Art. 28 Übergangsbestimmung
 
 Für jugoslawische Staatsangehörige mit letztem Wohnsitz im Kosovo, deren gruppenweise vorläufige Aufnahme bei Inkrafttreten dieser Verordnung aufgehoben worden ist, und die zu diesem Zeitpunkt von der zuständigen kantonalen Behörde noch keine Ausreisefrist angesetzt erhalten haben, setzt nach Artikel 26 dieser Verordnung das SEM die Ausreisefrist fest.
 
-###### Art. 28a[^106] Übergangsbestimmung zur Änderung vom 16. Dezember 2005
+###### Art. 28a[^107] Übergangsbestimmung zur Änderung vom 16. Dezember 2005
 
 Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits seit drei oder mehr Jahren vorläufig aufgenommen sind, können sofort ein Gesuch um Einbezug der Familienangehörigen in die vorläufige Aufnahme stellen.
 
@@ -545,15 +545,15 @@ Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereit
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-# Schlussbestimmungen zur Änderung vom 24. März 2004[^107]
+# Schlussbestimmungen zur Änderung vom 24. März 2004[^108]
 
 <sup>1</sup> Die Nothilfeentschädigung (Art. 15*b*) und die Vollzugsentschädigung (Art. 15*c*) werden erstmals für das Jahr 2005 angepasst.
 
-<sup>2</sup> Der Bund richtet den Kantonen für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren Wegweisungsentscheid nach dem Artikel 44 des Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15*c* dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung wird ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzugsunterstützung nach Artikel 22*a* des Bundesgesetzes vom 26. März 1931<sup>[^108]</sup> über Aufenthalt und Niederlassung der Ausländer die Abgeltung der Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
+<sup>2</sup> Der Bund richtet den Kantonen für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren Wegweisungsentscheid nach dem Artikel 44 des Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15*c* dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung wird ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzugsunterstützung nach Artikel 22*a* des Bundesgesetzes vom 26. März 1931<sup>[^109]</sup> über Aufenthalt und Niederlassung der Ausländer die Abgeltung der Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
 
-# Schlussbestimmungen zur Änderung vom 1. März 2006[^109]
+# Schlussbestimmungen zur Änderung vom 1. März 2006[^110]
 
-<sup>1</sup> Das SEM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz zwischen der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 und der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 in der Fassung vom 24. März 2004[^110]. Die Auszahlung erfolgt im 2. Quartal 2006.
+<sup>1</sup> Das SEM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz zwischen der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 und der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 in der Fassung vom 24. März 2004[^111]. Die Auszahlung erfolgt im 2. Quartal 2006.
 
 <sup>2</sup> Die Nothilfeentschädigung nach Artikel 15*b* Absatz 5 wird erstmals für das Jahr 2007 an die Teuerung angepasst.
 
@@ -968,7 +968,7 @@ Organisationseinheiten:
 | Elektronische Unterschrift der Empfangsbestätigung für das Dokument | B | B | A | B |  |  |  | B | B | B | B | B | B |  | B |
 | Kopie der Empfangsbestätigung für das Dokument | B | B | A | B |  |  |  | B | B | B | B | B | B |  | B |
 | 11. Daten zu Auszahlungen am Flughafen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Reisegeld Bund (nach Art. 59*a* der Asylverordnung 2 vom 11. August 1999[^111] über Finanzierungsfragen, AsylV 2) | B | B | A | B |  |  |  | B | B | B | A | A | A |  | B |
+| Reisegeld Bund (nach Art. 59*a* der Asylverordnung 2 vom 11. August 1999[^112] über Finanzierungsfragen, AsylV 2) | B | B | A | B |  |  |  | B | B | B | A | A | A |  | B |
 | Betrag des Reisegelds Bund in Franken | B | B | A | B |  |  |  | B | B | B | A | A | A |  | B |
 | Datum und Uhrzeit der Ausrichtung | B | A | A | A |  |  |  | A | A | B | A | A | A |  | A |
 | Validierung der vorzunehmenden Auszahlung | B | B | A | B |  |  |  | A | A | A | A | A | A |  | A |
@@ -1159,12 +1159,12 @@ Anhang 3
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004<sup>[^112]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004<sup>[^113]</sup> in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011<sup>[^114]</sup> zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004<sup>[^115]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005<sup>[^116]</sup> zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008<sup>[^117]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004<sup>[^113]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004<sup>[^114]</sup> in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011<sup>[^115]</sup> zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004<sup>[^116]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005<sup>[^117]</sup> zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008<sup>[^118]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 [^1]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^2]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
@@ -1215,71 +1215,72 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^47]: Eingefügt durch Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6949).
 [^48]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
 [^49]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^50]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^51]: Verordnung (EU) 2016/1624 des Europäischen Parlaments und des Rates vom 14. September 2016 über die Europäische Grenz- und Küstenwache und zur Änderung der Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates sowie zur Aufhebung der Verordnung (EG) Nr. 863/2007 des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 2007/2004 des Rates und der Entscheidung des Rates 2005/267/EG, Fassung gemäss ABl. L 251 vom 16.9.2016, S. 1.
-[^52]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^53]: Siehe Fussnote zu Art. 15bbis Abs. 2.
-[^54]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018, Abs. 4 in Kraft seit 1. März 2019 (AS 2018 3119).
-[^55]: Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^56]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^57]: SR 631.062
-[^58]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^59]: SR 170.32
-[^60]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^61]: SR 170.32
-[^62]: SR 311.0
-[^63]: Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5769).
-[^64]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^65]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^66]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^67]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^68]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^50]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^51]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^52]: Verordnung (EU) 2016/1624 des Europäischen Parlaments und des Rates vom 14. September 2016 über die Europäische Grenz- und Küstenwache und zur Änderung der Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates sowie zur Aufhebung der Verordnung (EG) Nr. 863/2007 des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 2007/2004 des Rates und der Entscheidung des Rates 2005/267/EG, Fassung gemäss ABl. L 251 vom 16.9.2016, S. 1.
+[^53]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^54]: Siehe Fussnote zu Art. 15bbis Abs. 2.
+[^55]: Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1649). Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018, Abs. 4 in Kraft seit 1. März 2019 (AS 2018 3119).
+[^56]: Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^57]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^58]: SR 631.062
+[^59]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^60]: SR 170.32
+[^61]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^62]: SR 170.32
+[^63]: SR 311.0
+[^64]: Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5769).
+[^65]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^66]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^67]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^68]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^69]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^70]: Eingefügt durch Ziff. I der V vom 26. März 2014, in Kraft seit 1. Febr. 2014 (AS 2014 865).
-[^71]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^70]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^71]: Eingefügt durch Ziff. I der V vom 26. März 2014, in Kraft seit 1. Febr. 2014 (AS 2014 865).
 [^72]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^73]: SR 341
-[^74]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
-[^75]: SR 341
-[^76]: SR 341.1
-[^77]: SR 341
-[^78]: SR 341.1
-[^79]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
-[^80]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^73]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^74]: SR 341
+[^75]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
+[^76]: SR 341
+[^77]: SR 341.1
+[^78]: SR 341
+[^79]: SR 341.1
+[^80]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
 [^81]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^82]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
-[^83]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
-[^84]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^85]: Fassung gemäss Ziff. I 4 der V vom 15. Okt. 2008 über die Anpassung an das BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^86]: Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 887).
-[^87]: SR 142.311
-[^88]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
-[^89]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^90]: SR 142.201
-[^91]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
-[^92]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^93]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5567). Fassung gemäss Anhang 4 Ziff. 2 der V vom 14. Nov. 2012 über die Ausstellung von Reisedokumenten für ausländische Personen, in Kraft seit 1. Dez. 2012 (AS 2012 6049).
-[^94]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^82]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^83]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
+[^84]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
+[^85]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^86]: Fassung gemäss Ziff. I 4 der V vom 15. Okt. 2008 über die Anpassung an das BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^87]: Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 887).
+[^88]: SR 142.311
+[^89]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
+[^90]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^91]: SR 142.201
+[^92]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
+[^93]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^94]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5567). Fassung gemäss Anhang 4 Ziff. 2 der V vom 14. Nov. 2012 über die Ausstellung von Reisedokumenten für ausländische Personen, in Kraft seit 1. Dez. 2012 (AS 2012 6049).
 [^95]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^96]: Aufgehoben durch Ziff. I der V vom 26. März 2014, mit Wirkung seit 1. Febr. 2014 (AS 2014 865).
-[^97]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^98]: SR 143.5
-[^99]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^100]: Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5769).
-[^101]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2020 angepasst.
-[^102]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
+[^96]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^97]: Aufgehoben durch Ziff. I der V vom 26. März 2014, mit Wirkung seit 1. Febr. 2014 (AS 2014 865).
+[^98]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^99]: SR 143.5
+[^100]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^101]: Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5769).
+[^102]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2020 angepasst.
 [^103]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
-[^104]: SR 142.312
-[^105]: [AS 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-[^106]: Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
-[^107]: AS 2004 1649
-[^108]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
-[^109]: AS 2006 927
-[^110]: AS 2004 1649
-[^111]: SR 142.312
-[^112]: SR 0.362.31
-[^113]: SR 0.362.1
-[^114]: SR 0.362.11
-[^115]: SR 0.362.32
-[^116]: SR 0.362.33
-[^117]: SR 0.362.311
+[^104]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
+[^105]: SR 142.312
+[^106]: [AS 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+[^107]: Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+[^108]: AS 2004 1649
+[^109]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
+[^110]: AS 2006 927
+[^111]: AS 2004 1649
+[^112]: SR 142.312
+[^113]: SR 0.362.31
+[^114]: SR 0.362.1
+[^115]: SR 0.362.11
+[^116]: SR 0.362.32
+[^117]: SR 0.362.33
+[^118]: SR 0.362.311
