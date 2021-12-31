@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208276/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/227248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 31. August 2021)
-
+Vom 4. Januar 2000 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 19971) über die
 Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons BaselLandschaft (Personalgesetz) und § 4 Abs. 1 und 2 des Dekrets zum Personalgesetz vom 5. Februar 19982) (Personaldekret),
@@ -113,7 +112,6 @@ GS 33.1033
 153.11
 
 3
-4
 
 Die Mitarbeiterinnen und Mitarbeiter können Arbeitszeit im Umfang von bis zu
 20 % ihres Beschäftigungsgrads an einem Telearbeitsplatz erbringen, sofern
@@ -128,6 +126,8 @@ Telearbeit kann nicht angeordnet werden. *
 Die Telearbeitenden haben dafür Gewähr zu bieten, dass auch am Telearbeitsplatz das Dienstgeheimnis sowie die datenschutzrechtlichen Bestimmungen jederzeit eingehalten werden.
 7
 Das Nähere regelt das Personalamt in einer Richtlinie.
+4
+
 § 6a *
 
 …
@@ -183,6 +183,10 @@ Absprache mit der vorgesetzten Person.
 Der Zeitsaldo ist in der Regel stundenweise innerhalb der Gleitzeit zu kompensieren.
 3
 …*
+3bis
+Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant ist, darf pro Woche zudem maximal 1 Arbeitstag in Höhe der täglichen
+Sollarbeitszeit kompensiert werden. In derselben Woche darf keine Überzeit
+kompensiert werden. *
 § 8
 Arbeitstage
 1
@@ -206,7 +210,6 @@ bestimmten Arbeitstagen anordnen. *
 Diese Tage bewirken keine Reduktion der Sollarbeitszeit. Die an diesen Tagen nicht erbrachte Sollarbeitszeit ist zu kompensieren.
 3
 Die Anstellungsbehörde kann die Kompensationstage für obligatorisch erklären. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -325,7 +328,6 @@ GS 33.1033
 153.11
 
 7
-4
 
 Teilzeitarbeitenden im Fixzeitenmodell wird bei Absenzen infolge:
 a.
@@ -337,6 +339,8 @@ dem 15. Tag der Arbeitsunfähigkeit die ihrem vertraglichen Beschäftigungsgrad 
 c.
 Ferien oder planbarer bezahlter Kurzurlaube die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit
 angerechnet.
+4
+
 § 17
 Arztbesuche, Therapien
 1
@@ -474,7 +478,6 @@ kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensie
 Barvergütung
 1
 Die Barvergütung ist die Ausnahme und nur in den Lohnbändern 8–28 möglich. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -482,12 +485,13 @@ GS 33.1033
 153.11
 
 10
-2
 
 Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten
 schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 3
 …*
+2
+
 § 30 *
 
 …
@@ -636,20 +640,20 @@ Aufhebung bisherigen Rechts
 1
 Durch diese Verordnung werden unter Vorbehalt von § 39 Absatz 2 aufgehoben:
 a.
-Verordnung vom 22. Januar 19801) über die Einteilung der Arbeitszeit;
+Verordnung vom 22. Januar 19803) über die Einteilung der Arbeitszeit;
 b.
-Verordnung vom 21. Dezember 19732) über die Zulagen für unregelmässige Arbeitszeit;
+Verordnung vom 21. Dezember 19734) über die Zulagen für unregelmässige Arbeitszeit;
 c.
-Verordnung vom 27. Januar 19703) über die arbeitsfreien Tage des
+Verordnung vom 27. Januar 19705) über die arbeitsfreien Tage des
 Staatspersonals.
 § 41
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
-1) GS 27.360
-2) GS 25.348
-3) GS 24.223
+3) GS 27.360
+4) GS 25.348
+5) GS 24.223
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1694,6 +1698,16 @@ geändert
 
 GS 2021.073
 
+31.08.2021
+
+01.01.2022
+
+§ 7c Abs. 3bis
+
+eingefügt
+
+GS 2021.073
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -2023,6 +2037,16 @@ aufgehoben
 
 GS 2020.108
 
+§ 7c Abs. 3bis
+
+31.08.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.073
+
 § 8 Abs. 3
 
 18.09.2012
@@ -2083,16 +2107,6 @@ totalrevidiert
 
 GS 37.1039
 
-§ 13 Abs. 1
-
-18.09.2012
-
-01.01.2013
-
-geändert
-
-GS 37.1039
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -2109,6 +2123,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 13 Abs. 1
+
+18.09.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1039
 
 § 14 Abs. 3
 
@@ -2510,16 +2534,6 @@ geändert
 
 GS 37.1039
 
-§ 29 Abs. 3
-
-27.01.2015
-
-01.03.2015
-
-aufgehoben
-
-GS 2015.002
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -2536,6 +2550,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 29 Abs. 3
+
+27.01.2015
+
+01.03.2015
+
+aufgehoben
+
+GS 2015.002
 
 § 30
 
