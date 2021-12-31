@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.16"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.16/versions/5040/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.16/versions/5152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16507"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung
 
 (kantonale Epidemienverordnung, V EpG)
 
-Vom 30.04.2019 (Stand 01.01.2021)
+Vom 30.04.2019 (Stand 01.01.2022)
 
 Der Regierungsrat
 
@@ -40,7 +40,8 @@ beschliesst:
 <sup>1</sup> Das Gesundheitsamt nimmt insbesondere die folgenden Aufgaben wahr:
 
 - a)\* Umsetzung der nationalen Programme zur Erkennung, Überwachung, Verhütung und Bekämpfung von übertragbaren Krankheiten gemäss Artikel 5 Absatz 2 EpG[^3];
-- b) Vorbereitungsmassnahmen gemäss Artikel 8 EpG[^4], namentlich die Erarbeitung eines Notfallplans zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit gemäss gemäss Artikel 2 Absatz 1 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV) vom 29. April 2015[^5] sowie dessen Erlass und Publikation in geeigneter Form.
+- b)\* Vorbereitungsmassnahmen gemäss Artikel 8 EpG[^4], namentlich die Erarbeitung eines Notfallplans zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit gemäss Artikel 2 Absatz 1 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV) vom 29. April 2015[^5] sowie dessen Erlass und Publikation in geeigneter Form;
+- c)\* Bezeichnung der kantonalen Anlieferstellen für die Verteilung von Heilmitteln des Bundes gemäss Artikel 63 Absätze 1 und 2 EpV[^6], Meldung der betreffenden Anlieferstellen an den Bund und Gewährleistung der rechtzeitigen Weiterverteilung der angelieferten Heilmittel.
 
 ###### § 3 Kantonsarzt oder Kantonsärztin
 
@@ -48,21 +49,19 @@ beschliesst:
 
 <sup>2</sup> Er oder sie nimmt insbesondere die folgenden Aufgaben wahr:
 
-- a) Entgegennahme von Meldungen von Ärzten und Ärztinnen, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens über Beobachtungen und Meldungen der Laboratorien über laboranalytische Befunde zu übertragbaren Krankheiten gemäss Artikel 12 Absätze 1 und 2 EpG[^6];
-- b) Weiterleitung der Meldungen gemäss Buchstabe a an das Bundesamt für Gesundheit (BAG) gemäss Artikel 11 Absatz 1 EpV[^7];
-- c) Meldungen von Beobachtungen an das BAG, die auf eine Gefahr für die öffentliche Gesundheit hinweisen, gemäss Artikel 12 Absatz 4 EpG[^8];
-- d) Veranlassung der notwendigen epidemiologischen Abklärungen gemäss Artikel 15 Absatz 1 EpG[^9];
-- e) Information der von den Impfempfehlungen betroffenen Personen über den nationalen Impfplan gemäss Artikel 21 Absatz 1 Buchstabe a EpG[^10];
-- f) Förderung der regelmässigen Überprüfung des Impfstatus von Kindern und Jugendlichen während der obligatorischen Schulzeit gemäss Artikel 21 Absatz 1 Buchstabe b EpG[^11];
-- g)\* Anordnung der erforderlichen Massnahmen gegenüber Einzelpersonen gemäss den Artikeln 33-38 EpG[^12] namens des Departements des Innern;
-- g<sup>bis</sup>)\* Mitunterzeichnung von Anordnungen gemäss § 1<sup>bis</sup> und Anordnung der übrigen Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen gemäss Artikel 40 EpG[^13] namens des Departements des Innern;
-- h) Anordnungen namens des Departements des Innern für den Umgang mit Leichen bei einer besonderen Gefährdung der öffentlichen Gesundheit gemäss Artikel 69 Absatz 1 EpV[^14];
-- i) Gewährleistung der Desinfektion und Entwesung, insbesondere von Transportmitteln und Waren, gemäss Artikel 48 Absatz 1 EpG[^15];
-- j) Überwachung der Einhaltung der Massnahmen gemäss Artikel 102 Absatz 1 EpV[^16].
+- a) Entgegennahme von Meldungen von Ärzten und Ärztinnen, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens über Beobachtungen und Meldungen der Laboratorien über laboranalytische Befunde zu übertragbaren Krankheiten gemäss Artikel 12 Absätze 1 und 2 EpG[^7];
+- b) Weiterleitung der Meldungen gemäss Buchstabe a an das Bundesamt für Gesundheit (BAG) gemäss Artikel 11 Absatz 1 EpV[^8];
+- c) Meldungen von Beobachtungen an das BAG, die auf eine Gefahr für die öffentliche Gesundheit hinweisen, gemäss Artikel 12 Absatz 4 EpG[^9];
+- d) Veranlassung der notwendigen epidemiologischen Abklärungen gemäss Artikel 15 Absatz 1 EpG[^10];
+- e) Information der von den Impfempfehlungen betroffenen Personen über den nationalen Impfplan gemäss Artikel 21 Absatz 1 Buchstabe a EpG[^11];
+- f) Förderung der regelmässigen Überprüfung des Impfstatus von Kindern und Jugendlichen während der obligatorischen Schulzeit gemäss Artikel 21 Absatz 1 Buchstabe b EpG[^12];
+- g)\* Anordnung der erforderlichen Massnahmen gegenüber Einzelpersonen gemäss den Artikeln 33-38 EpG[^13] namens des Departements des Innern;
+- g<sup>bis</sup>)\* Mitunterzeichnung von Anordnungen gemäss § 1<sup>bis</sup> und Anordnung der übrigen Massnahmen gegenüber der Bevölkerung und bestimmten Personengruppen gemäss Artikel 40 EpG[^14] namens des Departements des Innern;
+- h) Anordnungen namens des Departements des Innern für den Umgang mit Leichen bei einer besonderen Gefährdung der öffentlichen Gesundheit gemäss Artikel 69 Absatz 1 EpV[^15];
+- i) Gewährleistung der Desinfektion und Entwesung, insbesondere von Transportmitteln und Waren, gemäss Artikel 48 Absatz 1 EpG[^16];
+- j) Überwachung der Einhaltung der Massnahmen gemäss Artikel 102 Absatz 1 EpV[^17].
 
-###### § 4 Kantonsapotheker oder Kantonsapothekerin
-
-<sup>1</sup> Der Kantonsapotheker oder die Kantonsapothekerin bezeichnet gemäss Artikel 63 Absätze 1 und 2 EpV[^17] die kantonalen Anlieferstellen für die Verteilung von Heilmitteln des Bundes, meldet diese dem Bund und sorgt für die rechtzeitige Weiterverteilung der angelieferten Heilmitteln.
+###### § 4\* …
 
 ###### § 5 Infektionsärzte und Infektionsärztinnen\*
 
@@ -101,6 +100,9 @@ GS 2019, 12
 | 19.10.2020 | 19.10.2020 | § 3 Abs. 2, g<sup>bis</sup>) | eingefügt | GS 2020, 59 |
 | 27.10.2020 | 01.01.2021 | § 5 | Sachüberschrift geändert | GS 2010, 62 |
 | 27.10.2020 | 01.01.2021 | § 5 Abs. 1 | geändert | GS 2010, 62 |
+| 25.10.2021 | 01.01.2022 | § 2 Abs. 1, b) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 2 Abs. 1, c) | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 | aufgehoben | GS 2021, 47 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -109,8 +111,11 @@ GS 2019, 12
 | Erlass | 30.04.2019 | 01.09.2019 | Erstfassung | GS 2019, 12 |
 | § 1<sup>bis</sup> | 19.10.2020 | 19.10.2020 | eingefügt | GS 2020, 59 |
 | § 2 Abs. 1, a) | 19.10.2020 | 19.10.2020 | geändert | GS 2020, 59 |
+| § 2 Abs. 1, b) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 2 Abs. 1, c) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 3 Abs. 2, g) | 19.10.2020 | 19.10.2020 | geändert | GS 2020, 59 |
 | § 3 Abs. 2, g<sup>bis</sup>) | 19.10.2020 | 19.10.2020 | eingefügt | GS 2020, 59 |
+| § 4 | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 5 | 27.10.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2010, 62 |
 | § 5 Abs. 1 | 27.10.2020 | 01.01.2021 | geändert | GS 2010, 62 |
 
@@ -119,17 +124,17 @@ GS 2019, 12
 [^3]: SR 818.101.
 [^4]: SR 818.101.
 [^5]: SR 818.101.1.
-[^6]: SR 818.101.
-[^7]: SR 818.101.1.
-[^8]: SR 818.101.
+[^6]: SR 818.101.1.
+[^7]: SR 818.101.
+[^8]: SR 818.101.1.
 [^9]: SR 818.101.
 [^10]: SR 818.101.
 [^11]: SR 818.101.
 [^12]: SR 818.101.
 [^13]: SR 818.101.
-[^14]: SR 818.101.1.
-[^15]: SR 818.101.
-[^16]: SR 818.101.1.
+[^14]: SR 818.101.
+[^15]: SR 818.101.1.
+[^16]: SR 818.101.
 [^17]: SR 818.101.1.
 [^18]: SR 818.101.1.
 [^19]: SR 818.101.
