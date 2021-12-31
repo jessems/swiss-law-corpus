@@ -4,8 +4,8 @@ sr: "172.018"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856"
 title: "Ordonnance du 14 août 1991 concernant l'exécution, dans les pays en développement, de programmes et de projets en faveur de l'environnement global"
 lang: "fr"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856/19990701/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1856_1856_1856-19990701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1856_1856_1856-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant l’exécution, dans les pays en développement, de programmes et de projets en faveur de l’environnement global
 
-du 14 août 1991 (Etat le 1<sup>er</sup> juillet 1999)
+du 14 août 1991 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -21,9 +21,9 @@ vu l’art. 102, ch. 5, de la constitution fédérale[^1]; <br>vu l’art. 61, a
 
 arrête:
 
-###### Art. 1 Objet
+###### Art. 1[^3] Objet
 
-La présente ordonnance régit l’exécution des mesures prévues dans le crédit cadre pour le financement, dans les pays en développement, de programmes et de projets en faveur de l’environnement global. Elle détermine notamment les compétences décisionnelles et financières pour autant qu’elles ne sont pas réglées par d’autres dispositions.
+La présente ordonnance régit l’exécution des mesures prévues dans le crédit d’engagement pour le financement, dans les pays en développement, de programmes et de projets en faveur de l’environnement global. Elle détermine notamment les compétences décisionnelles et financières pour autant qu’elles ne sont pas réglées par d’autres dispositions.
 
 ###### Art. 2 Compétences des services fédéraux
 
@@ -34,7 +34,7 @@ Les services fédéraux compétents pour la planification et l’exécution des 
 - a. la Direction de la coopération au développement et de l’aide humanitaire (DDA) pour les actions bilatérales et multi-bilatérales, y compris les contributions à des programmes régionaux coordonnés sur le plan international, ainsi qu’à des mesures en faveur de la participation de pays en développement à des conférences internationales et des négociations de conventions internationales.
 - b. l’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) pour les contributions à des fonds multilatéraux, y compris la facilité globale pour l’environnement de la Banque mondiale.
 
-<sup>2</sup> Le Secrétariat d’Etat à l’économie (seco)[^3] est compétent pour les négociations concernant des contributions à des fonds de la Banque mondiale et de banques régionales de développement dans le domaine de l’environnement global.
+<sup>2</sup> Le Secrétariat d’État à l’économie (seco)[^4] est compétent pour les négociations concernant des contributions à des fonds de la Banque mondiale et de banques régionales de développement dans le domaine de l’environnement global.
 
 ###### Art. 3 Collaboration entre les différents services fédéraux
 
@@ -58,17 +58,17 @@ La conception globale de la contribution suisse à la collaboration internationa
 
 <sup>1</sup> Les crédits annuels destinés au financement des mesures bilatérales et multibilatérales sont intégrés au budget de la DDA, et ceux destinés aux contributions à des fonds multilatéraux au budget de l’OFEFP.
 
-<sup>2</sup> Chaque service fédéral compétent contrôle la part du crédit-cadre qui lui est attribuée.
+<sup>2</sup> Chaque service fédéral compétent contrôle la part du crédit d’engagement qui lui est attribuée.[^5]
 
-<sup>3</sup> La DDA établit semestriellement une récapitulation consolidée des engagements et des dépenses pour l’ensemble du crédit cadre. L’OFEFP prépare à cet effet les données nécessaires sur les moyens qu’il gère.
+<sup>3</sup> La DDA établit semestriellement une récapitulation consolidée des engagements et des dépenses pour l’ensemble du crédit d’engagement. L’OFEFP prépare à cet effet les données nécessaires sur les moyens qu’il gère.[^6]
 
 ###### Art. 6 Compétences financières
 
-<sup>1</sup> Le Conseil fédéral décide des mesures dont le coût dépasse 20 millions de francs.[^4]
+<sup>1</sup> Le Conseil fédéral décide des mesures dont le coût dépasse 20 millions de francs.[^7]
 
-<sup>2</sup> Le Département auquel est rattaché le service fédéral compétent, en accord avec le Département fédéral des finances, décide des mesures dont le coût est compris entre 5 millions et 20 millions de francs.[^5]
+<sup>2</sup> Le Département auquel est rattaché le service fédéral compétent, en accord avec le Département fédéral des finances, décide des mesures dont le coût est compris entre 5 millions et 20 millions de francs.[^8]
 
-<sup>3</sup> Le service fédéral compétent peut décider des mesures dont le coût est inférieur ou égal à 5 millions de francs.[^6]
+<sup>3</sup> Le service fédéral compétent peut décider des mesures dont le coût est inférieur ou égal à 5 millions de francs.[^9]
 
 <sup>4</sup> Les compétences des autres services fédéraux sont réservées conformément à l’art. 3.
 
@@ -94,7 +94,7 @@ Les chefs de département ou directeurs concernés sont habilités, dans le cadr
 
 <sup>2</sup> Les services fédéraux compétents peuvent conclure des accords de droit privé ou public pour l’exécution de mesures, sous réserve de l’ouverture des crédits nécessaires.
 
-<sup>3</sup> Le personnel nécessaire à l’exécution des mesures peut être engagé; son coût et celui des places de travail correspondantes seront imputés au crédit-cadre.
+<sup>3</sup> …[^10]
 
 ###### Art. 12 Contrôle de l’utilisation des moyens financiers
 
@@ -106,9 +106,13 @@ Les chefs de département ou directeurs concernés sont habilités, dans le cadr
 
 La présente ordonnance entre en vigueur le 15 août 1991.
 
-[^1]: [RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 182 de la Cst. du 18 avr. 1999 (RS 101).
+[^1]: [RS 1 3]. À la disp. mentionnée correspond actuellement l’art. 182 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510 581 app. ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir actuellement la L du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (RS 172.010).
-[^3]: Nouvelle dénomination selon l’art. 21 ch. 1 de l’O du 17 nov. 1999, en vigueur depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
-[^4]: Nouvelle teneur selon le ch. I 12 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
-[^5]: Nouvelle teneur selon le ch. I 12 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
-[^6]: Nouvelle teneur selon le ch. I 12 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+[^3]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^4]: Nouvelle dénomination selon l’art. 21 ch. 1 de l’O du 17 nov. 1999, en vigueur depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^6]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^7]: Nouvelle teneur selon le ch. I 12 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+[^8]: Nouvelle teneur selon le ch. I 12 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+[^9]: Nouvelle teneur selon le ch. I 12 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+[^10]: Abrogé par l’annexe ch. 3 de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).

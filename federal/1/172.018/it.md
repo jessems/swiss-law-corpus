@@ -4,8 +4,8 @@ sr: "172.018"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856"
 title: "Ordinanza del 14 agosto 1991 sull'attuazione di programmi e progetti ecologici d'importanza globale nei Paesi in sviluppo"
 lang: "it"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856/19990701/it/xml/fedlex-data-admin-ch-eli-cc-1991-1856_1856_1856-19990701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1856_1856_1856/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1991-1856_1856_1856-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’attuazione di programmi e progetti ecologici<br>d’importanza globale nei Paesi in sviluppo
 
-del 14 agosto 1991 (Stato 1° luglio 1999)
+del 14 agosto 1991 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -21,9 +21,9 @@ visto l’articolo 102 numero 5 della Costituzione federale[^1]; <br>visto l’a
 
 ordina:
 
-###### Art. 1 Oggetto
+###### Art. 1[^3] Oggetto
 
-La presente ordinanza disciplina l’attuazione dei provvedimenti previsti nell’ambito del credito quadro per il finanziamento, nei Paesi in sviluppo, di programmi e progetti ecologici di importanza globale. Essa stabilisce segnatamente le competenze decisionali e finanziarie in quanto non disciplinate in altri atti normativi.
+La presente ordinanza disciplina l’attuazione dei provvedimenti previsti nell’ambito dei crediti d’impegno per il finanziamento, nei Paesi in sviluppo, di programmi e progetti ecologici di importanza globale. Essa stabilisce segnatamente le competenze decisionali e finanziarie in quanto non disciplinate in altri atti normativi.
 
 ###### Art. 2 Competenze dei singoli servizi federali
 
@@ -34,7 +34,7 @@ I servizi federali competenti per la pianificazione e l’attuazione dei provved
 - a. la Direzione della cooperazione allo sviluppo e dell’aiuto umanitario (DSA) per le azioni bilaterali e multibilaterali, compresi i contributi a programmi coordinati sul piano internazionale, ma delimitati regionalmente, nonché per provvedimenti a favore della partecipazione dei Paesi in sviluppo a conferenze internazionali e negoziati per convenzioni internazionali.
 - b. L’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP) per contributi a fondi multilaterali, compresa la facilitazione globale per l’ambiente della Banca mondiale.
 
-<sup>2</sup> Il Segretariato di Stato dell’economia (Seco)[^3] è competente per i negoziati concernenti contributi a fondi della Banca mondiale e delle banche regionali di sviluppo nel campo globale ambientale.
+<sup>2</sup> Il Segretariato di Stato dell’economia (Seco)[^4] è competente per i negoziati concernenti contributi a fondi della Banca mondiale e delle banche regionali di sviluppo nel campo globale ambientale.
 
 ###### Art. 3 Collaborazione tra i diversi servizi federali
 
@@ -58,17 +58,17 @@ La concezione globale del contributo svizzero alla collaborazione internazionale
 
 <sup>1</sup> I crediti annui destinati al finanziamento dei provvedimenti bilaterali e multibilaterali sono integrati nel preventivo della DSA e quelli destinati a contributi a fondi multilaterali in quello dell’UFAFP.
 
-<sup>2</sup> Ogni ufficio federale competente esegue esso stesso i controlli delle quote del credito quadro che gli sono assegnate.
+<sup>2</sup> Ogni ufficio federale competente esegue esso stesso i controlli delle quote del credito d’impegno che gli sono assegnate.[^5]
 
-<sup>3</sup> La DSA elabora semestralmente un compendio consolidato degli impegni e delle spese per la totalità del credito quadro. L’UFAFP fornisce all’uopo i dati necessari sui mezzi finanziari da esso amministrati.
+<sup>3</sup> La DSA elabora semestralmente un compendio consolidato degli impegni e delle spese per la totalità del credito d’impegno. L’UFAFP fornisce all’uopo i dati necessari sui mezzi finanziari da esso amministrati.[^6]
 
 ###### Art. 6 Competenze finanziarie
 
-<sup>1</sup> Il Consiglio federale decide circa i provvedimenti il cui costo supera i 20 milioni di franchi.[^4]
+<sup>1</sup> Il Consiglio federale decide circa i provvedimenti il cui costo supera i 20 milioni di franchi.[^7]
 
-<sup>2</sup> Il Dipartimento preposto all’Ufficio federale competente decide, d’intesa con il Dipartimento federale delle finanze, circa i provvedimenti compresi tra i 5 milioni e i 20 milioni di franchi.[^5]
+<sup>2</sup> Il Dipartimento preposto all’Ufficio federale competente decide, d’intesa con il Dipartimento federale delle finanze, circa i provvedimenti compresi tra i 5 milioni e i 20 milioni di franchi.[^8]
 
-<sup>3</sup> L’Ufficio federale competente decide circa i provvedimenti il cui costo è inferiore ai 5 milioni di franchi.[^6]
+<sup>3</sup> L’Ufficio federale competente decide circa i provvedimenti il cui costo è inferiore ai 5 milioni di franchi.[^9]
 
 <sup>4</sup> Sono fatte salve le competenze degli altri servizi federali conformemente all’articolo 3.
 
@@ -94,7 +94,7 @@ I capi di dipartimento o direttori competenti sono abilitati, nel quadro delle l
 
 <sup>2</sup> I servizi federali competenti possono concludere accordi di diritto privato o pubblico per l’esecuzione di provvedimenti, fatto salvo lo stanziamento dei crediti necessari.
 
-<sup>3</sup> Il personale necessario all’esecuzione può essere impiegato e i posti di lavoro corrispondenti creati a carico del credito quadro.
+<sup>3</sup> ...[^10]
 
 ###### Art. 12 Controllo dell’utilizzazione dei mezzi finanziari
 
@@ -107,8 +107,12 @@ I capi di dipartimento o direttori competenti sono abilitati, nel quadro delle l
 La presente ordinanza entra in vigore il 15 agosto 1991.
 
 [^1]: [CS 1 3]. Vedi ora l’art. 182 della Cost. federale del 18 apr. 1999 (RS 101).
-[^2]: [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 all. n. 2 510 581 appendice n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora «la LF sull’organizzazione del Governo e dell’Amministrazione» (RS 172.010).
-[^3]: Nuova denominazione giusta l’art. 21 n. 1 dell’O del 17 nov. 1999, in vigore dal 1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-[^4]: Nuovo testo giusta il n. I 12 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^5]: Nuovo testo giusta il n. I 12 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^6]: Nuovo testo giusta il n. I 12 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^2]: [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 all. n. 2 510 581 appendice n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la LF del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
+[^3]: Nuovo testo giusta l’all. n. 3 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^4]: Nuova denominazione giusta l’art. 21 n. 1 dell’O del 17 nov. 1999, in vigore dal 1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta l’all. n. 3 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^6]: Nuovo testo giusta l’all. n. 3 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^7]: Nuovo testo giusta il n. I 12 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^8]: Nuovo testo giusta il n. I 12 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^9]: Nuovo testo giusta il n. I 12 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^10]: Abrogato dall’all. n. 3 dell’O del 10 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 807).
