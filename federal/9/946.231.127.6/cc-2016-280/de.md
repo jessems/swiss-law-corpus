@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Verordnung vom 18. Mai 2016 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20200825/de/xml/fedlex-data-admin-ch-eli-cc-2016-280-20200825-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-280-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der Demokratischen Volksrepublik Korea
 
-vom 18. Mai 2016 (Stand am 25. August 2020)
+vom 18. Mai 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -123,9 +123,9 @@ Das Verbot nach Absatz 1 gilt nicht für Kohle mit Ursprung ausserhalb der Demok
 - a. die Ware ausschliesslich zur Ausfuhr aus dem Hafen von Rason durch die Demokratische Volksrepublik Korea befördert wurde; und
 - b. die Transaktion nicht mit der Erzielung von Einnahmen für die Nuklear- oder Raketenprogramme der Demokratischen Volksrepublik Korea oder mit anderen nach dieser Verordnung verbotenen Aktivitäten verbunden ist.[^16]
 
-<sup>2bis</sup> und <sup>2ter</sup> ...[^17]
+<sup>2bis</sup> und <sup>2ter</sup> …[^17]
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> …[^18]
 
 <sup>4</sup>
 
@@ -154,7 +154,7 @@ Das Verbot nach Absatz 4 Buchstabe c gilt nicht, wenn:
 
 <sup>1</sup> Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Statuen aus der Demokratischen Volksrepublik Korea sind verboten.
 
-<sup>2</sup> ...[^28]
+<sup>2</sup> …[^28]
 
 <sup>2bis</sup> Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Textilien, einschliesslich Stoffe, halbfertige oder fertige Bekleidungsartikel, aus der Demokratischen Volksrepublik Korea sind verboten.[^29]
 
@@ -346,15 +346,15 @@ Es ist verboten:
 
 <sup>2</sup> Das SEM überwacht den Vollzug der Massnahmen nach den Artikeln 2–2*b*.[^55]
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung (EZV).
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^56].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
 ###### Art. 17 Kontrolle der Ein-, Aus- und Durchfuhr
 
-<sup>1</sup> Die EZV kontrolliert physisch die Einfuhr und die Durchfuhr von Gütern aus der Demokratischen Volksrepublik Korea sowie die Ausfuhr und die Durchfuhr von Gütern nach der Demokratischen Volksrepublik Korea. Bei Unklarheiten blockiert sie die Sendung und informiert das SECO. Das SECO entscheidet über das weitere Vorgehen. Es kann Güter beschlagnahmen oder einziehen.[^56]
+<sup>1</sup> Das BAZG kontrolliert physisch die Einfuhr und die Durchfuhr von Gütern aus der Demokratischen Volksrepublik Korea sowie die Ausfuhr und die Durchfuhr von Gütern nach der Demokratischen Volksrepublik Korea. Bei Unklarheiten blockiert es die Sendung und informiert das SECO. Das SECO entscheidet über das weitere Vorgehen. Es kann Güter beschlagnahmen oder einziehen.[^57]
 
-<sup>2</sup> Anmeldepflichtige Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^57] melden dem SECO Güter, die nach der Demokratischen Volksrepublik Korea ausgeführt werden sollen, mindestens fünf Arbeitstage vor der geplanten Ausfuhr schriftlich an. Sie führen die Sendung nach den Weisungen des SECO zur Überprüfung einer Zollstelle zu.
+<sup>2</sup> Anmeldepflichtige Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^58] melden dem SECO Güter, die nach der Demokratischen Volksrepublik Korea ausgeführt werden sollen, mindestens fünf Arbeitstage vor der geplanten Ausfuhr schriftlich an. Sie führen die Sendung nach den Weisungen des SECO zur Überprüfung einer Zollstelle zu.
 
 <sup>3</sup> Durchfuhrsendungen von oder nach der Demokratischen Volksrepublik Korea sind analog Absatz 2 voranzumelden.
 
@@ -362,15 +362,15 @@ Es ist verboten:
 
 <sup>1</sup> Natürliche Personen, Unternehmen und Organisationen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 9 Absätze 1 und 2 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>1bis</sup> Banken müssen dem SECO unverzüglich sämtliche Konten melden, die sie für die diplomatischen und konsularischen Vertretungen der Demokratischen Volksre-publik Korea sowie deren Mitarbeitende führen.[^58]
+<sup>1bis</sup> Banken müssen dem SECO unverzüglich sämtliche Konten melden, die sie für die diplomatischen und konsularischen Vertretungen der Demokratischen Volksre-publik Korea sowie deren Mitarbeitende führen.[^59]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie den Gegenstand und den Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
 ###### Art. 19 Strafbestimmungen
 
-<sup>1</sup> Wer gegen die Artikel 2–15*a* oder 22 Absätze 1–5 verstösst, wird nach Artikel 9 EmbG bestraft.[^59]
+<sup>1</sup> Wer gegen die Artikel 2–15*a* oder 22 Absätze 1–5 verstösst, wird nach Artikel 9 EmbG bestraft.[^60]
 
-<sup>2</sup> Wer gegen Artikel 17 Absatz 2 oder 3, Artikel 18 oder Artikel 22 Absatz 6 verstösst, wird nach Artikel 10 EmbG bestraft.[^60]
+<sup>2</sup> Wer gegen Artikel 17 Absatz 2 oder 3, Artikel 18 oder Artikel 22 Absatz 6 verstösst, wird nach Artikel 10 EmbG bestraft.[^61]
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
@@ -386,7 +386,7 @@ Es ist verboten:
 
 ###### Art. 21 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 25. Oktober 2006[^61] über Massnahmen gegenüber der Demokratischen Volksrepublik Korea wird aufgehoben.
+Die Verordnung vom 25. Oktober 2006[^62] über Massnahmen gegenüber der Demokratischen Volksrepublik Korea wird aufgehoben.
 
 ###### Art. 22 Übergangsbestimmungen
 
@@ -394,15 +394,15 @@ Die Verordnung vom 25. Oktober 2006[^61] über Massnahmen gegenüber der Demokra
 
 <sup>2</sup> Bestehende Beteiligungen und Beziehungen nach Artikel 11 Absatz 2 müssen bis am 2. Juni 2016 beendet werden.
 
-<sup>3</sup> ...[^62]
+<sup>3</sup> …[^63]
 
-<sup>4</sup> Bestehende Niederlassungen, Tochtergesellschaften und Vertretungen sowie Bankkonten von Schweizer Banken in der Demokratischen Volksrepublik Korea müssen bis am 31. März 2017 geschlossen werden.[^63]
+<sup>4</sup> Bestehende Niederlassungen, Tochtergesellschaften und Vertretungen sowie Bankkonten von Schweizer Banken in der Demokratischen Volksrepublik Korea müssen bis am 31. März 2017 geschlossen werden.[^64]
 
-<sup>5</sup> Überzählige Bankkonten nach Artikel 10*a* Absätze 1 und 2 müssen bis am 31. März 2017 aufgelöst werden.[^64]
+<sup>5</sup> Überzählige Bankkonten nach Artikel 10*a* Absätze 1 und 2 müssen bis am 31. März 2017 aufgelöst werden.[^65]
 
-<sup>6</sup> Die Schliessung von Geschäftsbeziehungen nach den Absätzen 1–5 muss dem SECO umgehend gemeldet werden.[^65]
+<sup>6</sup> Die Schliessung von Geschäftsbeziehungen nach den Absätzen 1–5 muss dem SECO umgehend gemeldet werden.[^66]
 
-###### Art. 22a[^66] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
+###### Art. 22a[^67] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
 <sup>1</sup>
 
@@ -431,9 +431,9 @@ Anhang 1
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom UNO-Sicherheitsrat bzw. der vom zuständigen Komitee des UNO-Sicherheitsrats bezeichneten natürlichen Personen, Unternehmen und Organisationen*[^67]*.
+1. Dieser Anhang entspricht den Listen der vom UNO-Sicherheitsrat bzw. der vom zuständigen Komitee des UNO-Sicherheitsrats bezeichneten natürlichen Personen, Unternehmen und Organisationen[^68].
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen*[^68]*.
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen[^69].
 
 Anhang 2
 
@@ -441,8 +441,8 @@ Anhang 2
 
 # Rüstungsgüter und Güter mit Bezug zu Massenvernichtungswaffen
 
-- 1. Güter nach Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^69];
-- 2. Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 3. Juni 2016[^70] (GKV);
+- 1. Güter nach Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^70];
+- 2. Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 3. Juni 2016[^71] (GKV);
 - 3. Güter nach Anhang 2 Teil 2 GKV;
 - 4. Güter nach Anhang 3 GKV;
 - 5. alle übrigen Güter, die nicht von den Ziffern 1 und 4 erfasst sind und im Zusammenhang mit militärischen Aktivitäten, Kriegsmaterial oder besonderen militärischen Gütern verwendet werden können;
@@ -554,9 +554,9 @@ Anhang 6
 
 ## Anmerkung
 
-1. Dieser Anhang entspricht der Liste der vom UNO-Sicherheitsrat bzw. der vom zuständigen Komitee des UNO-Sicherheitsrats bezeichneten Schiffe*[^71]*.
+1. Dieser Anhang entspricht der Liste der vom UNO-Sicherheitsrat bzw. der vom zuständigen Komitee des UNO-Sicherheitsrats bezeichneten Schiffe[^72].
 
-2. Die Liste wird vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen*[^72]*.
+2. Die Liste wird vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen[^73].
 
 Anhang 7
 
@@ -640,20 +640,21 @@ Anhang 8
 [^53]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
 [^54]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
 [^55]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^56]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^57]: SR 631.0
-[^58]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^59]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^60]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^61]: [AS 2006 4237, 2009 3179, 2013 255 Ziff. I 11 2357, 2015 3119, 2016 671 Ziff. I 9]
-[^62]: Aufgehoben durch Ziff. I der V vom 22. Febr. 2017, mit Wirkung seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^63]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^64]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^56]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^57]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^58]: SR 631.0
+[^59]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^60]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^61]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^62]: [AS 2006 4237, 2009 3179, 2013 255 Ziff. I 11 2357, 2015 3119, 2016 671 Ziff. I 9]
+[^63]: Aufgehoben durch Ziff. I der V vom 22. Febr. 2017, mit Wirkung seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^64]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
 [^65]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^66]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^67]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
-[^68]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
-[^69]: SR 514.511
-[^70]: SR 946.202.1
-[^71]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
-[^72]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^66]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^67]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^68]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
+[^69]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^70]: SR 514.511
+[^71]: SR 946.202.1
+[^72]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
+[^73]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
