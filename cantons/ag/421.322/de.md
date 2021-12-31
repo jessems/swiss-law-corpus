@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.322"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207847/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1831"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 20. März 2019 (Stand 1. August 2021)
+Vom 20. März 2019 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des Schulgesetzes vom
@@ -220,9 +220,7 @@ Externe Fachperson I
 c)
 Externe Fachperson II
 70 Stunden,
-d)
-Schulleitungsperson
-55 Stunden.
+d) * …
 § 17
 Ressourcenübertragung
 1 Nach Abschluss des Schuljahrs werden in den beiden Ressourcenkontingenten die
@@ -285,6 +283,9 @@ TRIVIGNO
 
 421.322
 Änderungstabelle - Nach Beschluss
+
+8
+
 Beschluss
 15.01.2020
 22.04.2020
@@ -294,8 +295,6 @@ Beschluss
 22.04.2020
 22.04.2020
 22.04.2020
-
-8
 
 Inkrafttreten
 01.08.2020
@@ -317,6 +316,12 @@ Anhang 1
 § 12 Abs. 3, lit. d)
 Anhang 4
 
+07.04.2021
+
+01.01.2022
+
+§ 16 Abs. 2, lit. d)
+
 Änderung
 Inhalt geändert
 geändert
@@ -326,6 +331,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 Name und Inhalt geändert
+aufgehoben
 
 AGS Fundstelle
 2020/5-05
@@ -336,6 +342,7 @@ AGS Fundstelle
 2021/04-03
 2021/04-03
 2021/04-03
+2021/12-18
 
 421.322
 Änderungstabelle - Nach Paragraph
@@ -346,6 +353,7 @@ Element
 § 12 Abs. 3, lit. b)
 § 12 Abs. 3, lit. c)
 § 12 Abs. 3, lit. d)
+§ 16 Abs. 2, lit. d)
 Anhang 1
 Anhang 4
 
@@ -356,6 +364,7 @@ Beschluss
 22.04.2020
 22.04.2020
 22.04.2020
+07.04.2021
 15.01.2020
 22.04.2020
 
@@ -366,12 +375,14 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
 01.08.2020
 01.08.2021
 
 Änderung
 geändert
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -386,6 +397,7 @@ AGS Fundstelle
 2021/04-03
 2021/04-03
 2021/04-03
+2021/12-18
 2020/5-05
 2021/04-03
 
