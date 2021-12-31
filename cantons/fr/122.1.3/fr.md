@@ -3,595 +3,338 @@ jurisdiction: "FR"
 number: "122.1.3"
 title: "Gesetz über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/20548/fr"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.1.3/versions/6965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4704"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.1.3
-Loi relative au traitement et à la prévoyance professionnelle
-des conseillers d'Etat, des préfets et des juges cantonaux
+
+Loi relative au traitement et à la prévoyance professionnelle des conseillers d'Etat, des préfets et des juges cantonaux
+
 (LTCE)
-du 15.06.2004 (version entrée en vigueur le 01.01.2017)
+
+du 15.06.2004 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
+
 Vu le message du Conseil d'Etat du 20 janvier 2004;
+
 Sur la proposition de cette autorité,
 
 Décrète:
-1
 
-Dispositions générales
+# 1 Dispositions générales
 
-Art. 1
-Définition
-1
-Au sens de la présente loi, le terme de magistrat de l'Etat (ci-après: magistrat) désigne les conseillers et conseillères d'Etat (ci-après: les conseillers),
-les juges au Tribunal cantonal (ci-après: les juges) ainsi que les préfets. 1)
-Art. 1a
-Partenariat enregistré
-1
-En cas de partenariat enregistré, le partenaire survivant a les mêmes droits
-que le conjoint survivant.
-2 Traitement
-Art. 2
-Conseillers
-1
-Le traitement de fonction (ci-après: traitement) des conseillers correspond à
-118 % du traitement maximal de l'échelle générale des traitements, majoré du
-treizième salaire.
-2
-Le président du Conseil d'Etat reçoit un supplément annuel de 5000 francs.
-3
-Le Conseil d'Etat fixe périodiquement les indemnités de représentation et de
-déplacement dues forfaitairement aux conseillers.
+###### Art. 1 Définition
 
-1)
+<sup>1</sup> Au sens de la présente loi, le terme de magistrat de l'Etat (ci-après: magistrat) désigne les conseillers et conseillères d'Etat (ci-après: les conseillers), les juges au Tribunal cantonal (ci-après: les juges) ainsi que les préfets.[^1]
 
-Note d'auteur: Les dénominations de fonctions utilisées dans cette loi sont applicables sans
-distinction aux personnes de sexe féminin et à celles de sexe masculin.
+###### Art. 1a Partenariat enregistré
 
-1
+<sup>1</sup> En cas de partenariat enregistré, le partenaire survivant a les mêmes droits que le conjoint survivant.
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+# 2 Traitement
 
-122.1.3
+###### Art. 2 Conseillers
 
-Art. 3
-Préfets
-1
-Le traitement des préfets correspond au montant fixé dans la classe 4, palier
-6, de l'échelle spéciale des traitements du personnel de l'Etat, majoré du treizième salaire.
-2
-Le Conseil d'Etat fixe périodiquement les indemnités de représentation et de
-déplacement dues forfaitairement aux préfets.
-Art. 4
-Juges
-1
-Le traitement des juges correspond au montant fixé dans la classe 4, palier
-12, de l'échelle spéciale des traitements du personnel de l'Etat, majoré du treizième salaire.
-2
-Le président du Tribunal cantonal reçoit un supplément annuel de 3000
-francs.
-Art. 5
-Disposition commune – Adaptation des traitements et allocations
-1
-Les traitements des magistrats sont adaptés au renchérissement et à l'évolution des salaires réels dans la même proportion que les traitements du personnel de l'Etat, conformément aux articles 91 à 93 du règlement du 17 décembre 2002 du personnel de l'Etat applicables par analogie.
-2
-En cas de modification des échelles, les traitements des magistrats sont automatiquement colloqués dans les classes et paliers correspondant à leur ancien traitement.
-3
-Les magistrats bénéficient des allocations d'employeur pour enfant prévues
-par la législation sur le personnel de l'Etat.
-Art. 6
-Disposition commune – Indemnités
-1
-Les magistrats représentant l'Etat ou d'autres intérêts cantonaux au sein d'un
-conseil d'administration ou de fondation ou au sein d'autres organes exécutifs
-de personnes morales de droit privé ou de droit public sont tenus de restituer
-à l'Etat l'intégralité des indemnités (indemnités fixes, jetons de présence et
-tout autre avantage en argent ou sous forme de participation) touchées à ce
-titre.
-2
-Les défraiements (indemnités de déplacement, de repas, de nuitées et de matériel liées à l'exercice du mandat) ne sont toutefois pas soumis à l'obligation
-de restitution.
+<sup>1</sup> Le traitement de fonction (ci-après: traitement) des conseillers correspond à 130 % du traitement maximal de l'échelle générale des traitements, majoré du treizième salaire.
 
-2
+<sup>2</sup> Le président du Conseil d'Etat reçoit un supplément annuel de 5000 francs.
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+<sup>3</sup> Le Conseil d'Etat fixe périodiquement les indemnités de représentation et de déplacement dues forfaitairement aux conseillers.
 
-3
+###### Art. 3 Préfets
 
-122.1.3
+<sup>1</sup> Le traitement des préfets correspond au montant fixé dans la classe 4, palier 12, de l'échelle spéciale des traitements du personnel de l'Etat, majoré du treizième salaire.
 
-Droit au traitement en cas de maladie ou d'accident
+<sup>2</sup> Le Conseil d'Etat fixe périodiquement les indemnités de représentation et de déplacement dues forfaitairement aux préfets.
 
-Art. 7
-1
-En cas de maladie ou d'accident, les magistrats ont droit à la garantie de leur
-rémunération pendant une période de 730 jours, selon les modalités prévues
-pour le personnel de l'Etat. Les magistrats sont appelés à participer au financement de cette garantie dans la même mesure que le personnel de l'Etat. Les
-dispositions de la LAA sont en outre applicables.
-2
-Le droit au versement d'une pension prend naissance à la fin du droit aux
-prestations tel qu'il est prévu à l'alinéa 1.
-4
-4.1
+###### Art. 4 Juges
 
-Prévoyance professionnelle
-Conseillers
+<sup>1</sup> Le traitement des juges correspond au montant fixé dans la classe 4, palier 12, de l'échelle spéciale des traitements du personnel de l'Etat, majoré du treizième salaire.
 
-Art. 8
+<sup>2</sup> Le président du Tribunal cantonal reçoit un supplément annuel de 3000 francs.
 
-Démission ou non-réélection avant l'âge de 50 ans et avant l'accomplissement de dix années de fonction
-1
-Les conseillers démissionnaires ou non réélus ont droit, lorsque la cessation
-d'activité survient avant l'âge de 50 ans et qu'ils comptent moins de dix années complètes de fonction, aux prestations suivantes:
-a) un montant égal à une année de traitement au titre de prestation analogue à une prestation de sortie et une année de traitement au titre d'indemnité lorsqu'ils ont accompli moins de cinq années de fonction;
-b) dès la sixième et jusqu'à la dixième année de fonction, un montant égal
-à 120 % du traitement annuel, augmentant pour chaque année de fonction de 20 % jusqu'au maximum de deux traitements annuels au titre de
-prestation analogue à une prestation de sortie et une année de traitement
-au titre d'indemnité.
-2
-Pour le calcul des montants prévus à l'alinéa 1 let. a et b, toute année de
-fonction commencée compte comme année entière.
-3
-La prestation due au titre de prestation de sortie doit être transférée dans une
-institution de prévoyance ou affectée à une autre forme reconnue de prévoyance, aux conditions prévues par la législation fédérale relative à la prévoyance professionnelle.
-4
-La prestation due au titre d'indemnité est versée sous forme de rente mensuelle répartie sur douze mois. Elle est coordonnée avec le revenu d'une activité lucrative. La coordination consiste en une réduction de la prestation
-lorsque, ajoutée au revenu de la nouvelle activité lucrative, elle dépasse le
-montant d'un traitement annuel de conseiller. Le Conseil d'Etat fixe les règles
-de calcul.
-3
+###### Art. 5 Disposition commune – Adaptation des traitements et allocations
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+<sup>1</sup> Les traitements des magistrats sont adaptés au renchérissement et à l'évolution des salaires réels dans la même proportion que les traitements du personnel de l'Etat, conformément aux articles 91 à 93 du règlement du 17 décembre 2002 du personnel de l'Etat applicables par analogie.
 
-122.1.3
+<sup>2</sup> En cas de modification des échelles, les traitements des magistrats sont automatiquement colloqués dans les classes et paliers correspondant à leur ancien traitement.
 
-Art. 9
+<sup>3</sup> Les magistrats bénéficient des allocations d'employeur pour enfant prévues par la législation sur le personnel de l'Etat.
 
-Démission ou non-réélection après l'âge de 50 ans ou après l'accomplissement de dix années complètes de fonction – Principe
-1
-Les conseillers démissionnaires ou non réélus après l'âge de 50 ans ou qui
-ont accompli dix années de fonction ont droit à une pension viagère de 6 %
-du dernier traitement par année durant les cinq premières années de fonction.
-Cette pension augmente de 4 % par année jusqu'à la dixième année de fonction, puis de 2 % par année de fonction révolue dès la onzième année de
-fonction, jusqu'au maximum de 60 % du dernier traitement.
-2
-Pour le calcul des montants prévus à l'alinéa 1, toute année de fonction commencée compte comme année entière.
-3
-En lieu et place de la pension viagère, les conseillers visés par cette disposition peuvent opter pour les prestations prévues à l'article 8.
-Art. 10
+###### Art. 6 Disposition commune – Indemnités
 
-Démission ou non-réélection après l'âge de 50 ans ou après l'accomplissement de dix années complètes de fonction – Coordination
-1
-La pension est coordonnée avec le revenu d'une activité lucrative, d'une
-rente de retraite, d'invalidité ou de conjoint survivant d'une institution de prévoyance ou d'une collectivité publique, d'une rente AVS, d'une rente AI ou
-d'une autre assurance sociale, à l'exclusion de toute rente provenant de la
-constitution d'un troisième pilier.
-2
-La coordination consiste en une réduction correspondante de la pension
-lorsque, ajoutée au revenu provenant d'une des sources énumérées à l'alinéa
-1, elle dépasse 100 % du dernier traitement indexé du conseiller. Dès l'âge
-donnant droit à l'AVS, la pension est réduite jusqu'à 50 % au maximum.
-3
-Lorsque la pension viagère a été remplacée par les prestations visées à l'article 8, celles-ci sont coordonnées conformément aux alinéas 1 et 2 ci-dessus.
-Art. 11
-Invalidité
-1
-En cas d'invalidité entraînant une cessation d'activité, les conseillers ont
-droit à une pension égale à 60 % du dernier traitement.
-2
-L'invalidité est déterminée par une autorité désignée par le Conseil d'Etat,
-sur la base d'un rapport médical, du dossier soumis à l'AI fédérale et, le cas
-échéant, de la décision de celle-ci. L'invalidité qui n'est pas déclarée comme
-définitive est soumise périodiquement à révision auprès de l'autorité désignée
-par le Conseil d'Etat.
-3
-La pension d'invalidité est coordonnée avec la rente AI ou AVS, une rente
-de retraite, d'invalidité ou de conjoint survivant d'une institution de prévoyance ou encore avec le revenu d'une activité lucrative.
+<sup>1</sup> Les magistrats représentant l'Etat ou d'autres intérêts cantonaux au sein d'un conseil d'administration ou de fondation ou au sein d'autres organes exécutifs de personnes morales de droit privé ou de droit public sont tenus de restituer à l'Etat l'intégralité des indemnités (indemnités fixes, jetons de présence et tout autre avantage en argent ou sous forme de participation) touchées à ce titre.
 
-4
+<sup>2</sup> Les défraiements (indemnités de déplacement, de repas, de nuitées et de matériel liées à l'exercice du mandat) ne sont toutefois pas soumis à l'obligation de restitution.
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+# 3 Droit au traitement en cas de maladie ou d'accident
 
-122.1.3
+###### Art. 7
 
-La coordination consiste en une réduction correspondante de la pension
-lorsque, ajoutée au revenu provenant d'une des sources énumérées à l'alinéa
-3, elle dépasse 100 % du dernier traitement indexé du conseiller. Dès l'âge
-donnant droit à l'AVS, la pension est réduite jusqu'à 50 % au maximum.
-4
+<sup>1</sup> En cas de maladie ou d'accident, les magistrats ont droit à la garantie de leur rémunération pendant une période de 730 jours, selon les modalités prévues pour le personnel de l'Etat. Les magistrats sont appelés à participer au financement de cette garantie dans la même mesure que le personnel de l'Etat. Les dispositions de la LAA sont en outre applicables.
 
-Art. 12
-Décès
-1
-En cas de décès d'un conseiller, le conjoint survivant a droit à 60 % de la
-pension du défunt si celui-ci était déjà pensionné et de la pension calculée selon l'article 11 s'il était encore en charge. En cas de remariage, le conjoint
-survivant a droit, pour solde de tout compte, à une indemnité unique égale au
-triple de la pension annuelle dont il bénéficiait lors du remariage.
-2
-Le conjoint survivant divorcé ou séparé est assimilé au conjoint survivant à
-la condition que le mariage ait duré dix ans au moins et qu'il ait bénéficié, en
-vertu du jugement de divorce ou de séparation, d'une rente ou d'une indemnité en capital en lieu et place d'une rente. Toutefois, le montant de la pension
-est réduit en conséquence si, ajouté aux prestations de l'AI et de l'AVS en fa veur du conjoint divorcé ou séparé et découlant de la mort du conseiller, il
-dépasse le montant fixé par le jugement de divorce ou de séparation.
-3
-L'orphelin ou l'enfant recueilli âgé de moins de 18 ans révolus ou de moins
-de 25 ans révolus s'il fait un apprentissage ou des études ou si, en raison
-d'une invalidité de deux tiers au moins, il est incapable de travailler, a droit à
-20 % de la pension du défunt si celui-ci était déjà pensionné et de la pension
-calculée selon l'article 11 s'il était encore en charge.
-4
-La pension de conjoint survivant et celle d'orphelin ne peuvent ensemble dépasser le montant de 100 % du dernier traitement du conseiller.
-5
-Le Conseil d'Etat décide du montant de la pension à verser à d'autres ayants
-droit à charge du conseiller.
-Art. 13
-Participation
-1
-Il est prélevé 4 % du traitement des conseillers au titre de participation au financement de leur prévoyance professionnelle. Ce prélèvement reste acquis à
-l'Etat.
+<sup>2</sup> Le droit au versement d'une pension prend naissance à la fin du droit aux prestations tel qu'il est prévu à l'alinéa 1.
 
-5
+# 4 Prévoyance professionnelle
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+## 4.1 …
 
-4.2
+###### Art. 8 …
 
-122.1.3
+###### Art. 9 …
 
-Préfets
+###### Art. 10 …
 
-Art. 14
+###### Art. 11 …
 
-Démission ou non-réélection avant l'âge de 50 ans et avant l'accomplissement de dix années de fonction
-1
-Les préfets démissionnaires ou non réélus ont droit, lorsque la cessation
-d'activité survient avant l'âge de 50 ans et qu'ils comptent moins de dix années complètes de fonction, aux prestations suivantes:
-a) un montant égal à une année de traitement au titre de prestation analogue à une prestation de sortie et une année de traitement au titre d'indemnité lorsqu'ils ont accompli moins de cinq années de fonction;
-b) dès la sixième et jusqu'à la dixième année de fonction, un montant égal
-à 120 % du traitement annuel, augmentant pour chaque année de fonction de 20 % jusqu'au maximum de deux traitements annuels au titre de
-prestation analogue à une prestation de sortie et une année de traitement
-au titre d'indemnité.
-2
-Pour le calcul des montants prévus à l'alinéa 1 let. a et b, toute année de
-fonction commencée compte comme année entière.
-3
-La prestation due au titre de prestation de sortie doit être transférée dans une
-institution de prévoyance ou affectée à une autre forme reconnue de prévoyance, aux conditions prévues par la législation fédérale relative à la prévoyance professionnelle.
-4
-La prestation due au titre d'indemnité est versée sous forme de rente mensuelle répartie sur douze mois. Elle est coordonnée avec le revenu d'une activité lucrative. La coordination consiste en une réduction de la prestation
-lorsque, ajoutée au revenu de la nouvelle activité lucrative, elle dépasse le
-montant d'un traitement annuel de préfet. Le Conseil d'Etat fixe les règles de
-calcul.
-Art. 15
+###### Art. 12 …
 
-Démission ou non-réélection après l'âge de 50 ans ou après l'accomplissement de dix années complètes de fonction – Principe
-1
-Les préfets démissionnaires ou non réélus après l'âge de 50 ans ou qui ont
-accompli dix années de fonction ont droit à une pension viagère de 6 % du
-dernier traitement par année durant les cinq premières années de fonction.
-Cette pension augmente de 4 % par année jusqu'à la dixième année de fonction, puis de 2 % par année de fonction révolue dès la onzième année de
-fonction, jusqu'au maximum de 60 % du dernier traitement.
-2
-Pour le calcul des montants prévus à l'alinéa 1, toute année de fonction commencée compte comme année entière.
-3
-En lieu et place de la pension viagère, les préfets visés par cette disposition
-peuvent opter pour les prestations prévues à l'article 14.
-6
+###### Art. 13 …
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+## 4.2 …
 
-122.1.3
+###### Art. 14 …
 
-Art. 16
+###### Art. 15 …
 
-Démission ou non-réélection après l'âge de 50 ans ou après l'accomplissement de dix années complètes de fonction – Coordination
-1
-La pension est coordonnée avec le revenu d'une activité lucrative, d'une
-rente de retraite, d'invalidité ou de conjoint survivant d'une institution de prévoyance ou d'une collectivité publique, d'une rente AVS, d'une rente AI ou
-d'une autre assurance sociale, à l'exclusion de toute rente provenant de la
-constitution d'un troisième pilier.
-2
-La coordination consiste en une réduction correspondante de la pension
-lorsque, ajoutée au revenu provenant d'une des sources énumérées à l'alinéa
-1, elle dépasse 100 % du dernier traitement indexé du préfet. Dès l'âge donnant droit à l'AVS, la pension est réduite jusqu'à 50 % au maximum.
-3
-Lorsque la pension viagère a été remplacée par les prestations visées à l'article 14, celles-ci sont coordonnées conformément aux alinéas 1 et 2 ci-dessus.
-Art. 17
-Invalidité
-1
-En cas d'invalidité entraînant une cessation d'activité, les préfets ont droit à
-une pension égale à 60 % du dernier traitement.
-2
-L'invalidité est déterminée par une autorité désignée par le Conseil d'Etat,
-sur la base d'un rapport médical, du dossier soumis à l'AI fédérale et, le cas
-échéant, de la décision de celle-ci. L'invalidité qui n'est pas déclarée comme
-définitive est soumise périodiquement à révision auprès de l'autorité désignée
-par le Conseil d'Etat.
-3
-La pension d'invalidité est coordonnée avec la rente AI ou AVS, une rente
-de retraite, d'invalidité ou de conjoint survivant d'une institution de prévoyance ou encore avec le revenu d'une activité lucrative.
-4
-La coordination consiste en une réduction correspondante de la pension
-lorsque, ajoutée au revenu provenant d'une des sources énumérées à l'alinéa
-3, elle dépasse 100 % du dernier traitement indexé du préfet. Dès l'âge donnant droit à l'AVS, la pension est réduite jusqu'à 50 % au maximum.
-Art. 18
-Décès
-1
-En cas de décès d'un préfet, le conjoint survivant a droit à 60 % de la pension du défunt si celui-ci était déjà pensionné et de la pension calculée selon
-l'article 17 s'il était encore en charge. En cas de remariage, le conjoint survivant a droit, pour solde de tout compte, à une indemnité unique égale au
-triple de la pension annuelle dont il bénéficiait lors du remariage.
+###### Art. 16 …
 
-7
+###### Art. 17 …
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+###### Art. 18 …
 
-122.1.3
+###### Art. 19 …
 
-Le conjoint survivant divorcé ou séparé est assimilé au conjoint survivant à
-la condition que le mariage ait duré dix ans au moins et qu'il ait bénéficié, en
-vertu du jugement de divorce ou de séparation, d'une rente ou d'une indemnité en capital en lieu et place d'une rente. Toutefois, le montant de la pension
-est réduit en conséquence si, ajouté aux prestations de l'AI et de l'AVS en fa veur du conjoint divorcé ou séparé et découlant de la mort du préfet, il dépasse le montant fixé par le jugement de divorce ou de séparation.
-3
-L'orphelin ou l'enfant recueilli âgé de moins de 18 ans révolus ou de moins
-de 25 ans révolus s'il fait un apprentissage ou des études ou si, en raison
-d'une invalidité de deux tiers au moins, il est incapable de travailler, a droit à
-20 % de la pension du défunt si celui-ci était déjà pensionné et de la pension
-calculée selon l'article 17 s'il était encore en charge.
-4
-La pension de conjoint survivant et celle d'orphelin ne peuvent ensemble dépasser le montant de 100 % du dernier traitement du préfet.
-5
-Le Conseil d'Etat décide du montant de la pension à verser à d'autres ayants
-droit à charge du préfet.
-2
+## 4.3 …
 
-Art. 19
-Participation
-1
-Il est prélevé 4 % du traitement des préfets au titre de participation au financement de leur prévoyance professionnelle. Ce prélèvement reste acquis à
-l'Etat.
-4.3
+###### Art. 20 …
 
-Dispositions communes aux conseillers et aux préfets
+###### Art. 21 …
 
-Art. 20
-Cumul des pensions
-1
-La pension cumulée d'ancien conseiller et d'ancien préfet ne peut dépasser
-60 % du dernier traitement.
-Art. 21
-Indexation
-1
-Les pensions sont indexées au coût de la vie conformément aux dispositions
-de la loi sur la Caisse de prévoyance du personnel de l'Etat, applicables par
-analogie.
-Art. 22
-Gestion
-1
-La gestion et le versement des pensions sont confiés au Service du personnel et d'organisation.
+###### Art. 22 …
 
-8
+## 4.3a Conseillers et préfets
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+###### Art. 22a Assurance
 
-4.4
+<sup>1</sup> Les conseillers et les préfets sont assurés auprès de la Caisse de prévoyance du personnel de l'Etat.
 
-122.1.3
+###### Art. 22b Indemnité de départ
 
-Juges
+<sup>1</sup> Les conseillers et les préfets démissionnaires ou non réélus ont droit à une année de traitement au titre d'indemnité de départ lorsqu'ils ne bénéficient pas de la prestation transitoire de l'article 22c.
 
-Art. 23
-1
-Les juges sont assurés auprès de la Caisse de prévoyance du personnel de
-l'Etat, dans le régime de pensions.
-5
+<sup>2</sup> L'indemnité est versée sous forme de rente mensuelle répartie sur douze mois et est soumise au prélèvement des cotisations aux assurances sociales.
 
-Dispositions finales
+<sup>3</sup> L'article 22d est applicable à la coordination.
 
-Art. 24
-Modification
-1
-La loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA; RSF 122.0.1) est modifiée comme il suit:
+<sup>4</sup> Les personnes bénéficiaires d'une indemnité de départ demeurent assurées auprès de la Caisse de prévoyance du personnel de l'Etat. Celle-ci leur verse la prestation qui leur est due en application de la législation sur la prévoyance professionnelle vieillesse, survivants et invalidité au terme de leur affiliation.
+
+###### Art. 22c Prestation transitoire – Principe
+
+<sup>1</sup> Les conseillers et les préfets démissionnaires ou non réélus après l'âge de 55 ans et qui ont accompli cinq années de fonction ou plus ont droit, jusqu'à ce qu'ils aient atteint l'âge donnant droit à une rente AVS, à une prestation transitoire annuelle. Cette prestation se monte à 6 % du dernier traitement pour la première année de fonction accomplie et augmente d'autant, chaque année, jusqu'à la cinquième année; elle augmente de 4 % par année de la sixième à la dixième année de fonction accomplie, puis de 2 % par année pour chaque année de fonction révolue dès la onzième année de fonction, jusqu'au maximum de 60 % du dernier traitement.
+
+<sup>2</sup> Toute année de fonction commencée compte comme année entière.
+
+<sup>3</sup> La prestation transitoire est considérée comme un salaire. Elle est à ce titre soumise au prélèvement des cotisations aux assurances sociales.
+
+<sup>4</sup> En cas d'invalidité, les prestations accordées par l'assurance-invalidité (rente et indemnités journalières) ou d'autres assurances sociales ou par une institution de prévoyance professionnelle sont déduites du montant de la prestation transitoire.
+
+<sup>5</sup> En lieu et place de la prestation transitoire, les conseillers et les préfets visés par cette disposition peuvent opter pour l'indemnité prévue à l'article 22b.
+
+###### Art. 22d Prestation transitoire – Coordination
+
+<sup>1</sup> La prestation transitoire est coordonnée avec le revenu d'une activité lucrative, y compris les indemnités touchées au titre de membre d'une autorité, ou d'une rente de retraite, d'invalidité ou de conjoint survivant provenant d'une institution de prévoyance ou d'une collectivité publique, d'une rente AVS, d'une rente AI ou d'une rente provenant d'une autre assurance sociale, à l'exclusion de toute rente provenant de la constitution d'un troisième pilier.
+
+<sup>2</sup> La coordination consiste en une réduction correspondante de la prestation transitoire lorsque, ajoutée au revenu provenant d'une des sources énumérées à l'alinéa 1, elle dépasse 100 % du dernier traitement indexé du conseiller ou du préfet.
+
+###### Art. 22e Prestation transitoire – Maintien de la couverture d'assurance
+
+<sup>1</sup> Les conseillers et les préfets qui optent pour la prestation transitoire prévue à l'article 22c demeurent assurés auprès de la Caisse de prévoyance du personnel de l'Etat.
+
+<sup>2</sup> Les cotisations afférentes à cette affiliation sont calculées sur la base du montant de la prestation transitoire, après déduction du montant de coordination fixé en application de la réglementation de la Caisse de prévoyance du personnel de l'Etat. Elles sont prises en charge par chaque conseiller ou chaque préfet concerné et par l'Etat, conformément aux dispositions de la loi sur la Caisse de prévoyance du personnel de l'Etat fixant la participation de l'employeur et des employés à la prise en charge des cotisations, applicables par analogie.
+
+<sup>3</sup> En cas de survenance d'un cas de prévoyance, les prestations d'assurance sont versées en application des dispositions adoptées par cette institution.
+
+###### Art. 22f Prestation transitoire – Extinction du droit
+
+<sup>1</sup> Lorsque, en raison de la coordination, la prestation transitoire est complètement réduite pendant deux années consécutives, le droit à ladite prestation s'éteint, et l'affiliation auprès de la Caisse de prévoyance du personnel de l'Etat prend fin.
+
+###### Art. 22g Cumul des prestations
+
+<sup>1</sup> La prestation transitoire cumulée d'ancien conseiller et d'ancien préfet ne peut dépasser 60 % du dernier traitement.
+
+###### Art. 22h Indexation
+
+<sup>1</sup> Les prestations transitoires sont indexées au coût de la vie conformément aux dispositions de la loi sur la Caisse de prévoyance du personnel de l'Etat, applicables par analogie.
+
+###### Art. 22i Gestion et obligation de renseigner
+
+<sup>1</sup> La gestion et le versement des prestations transitoires, ainsi que le versement de la part des cotisations à la Caisse de prévoyance du personnel de l'Etat en faveur des conseillers et des préfets, sont confiés au service chargé des ressources humaines[^2].
+
+<sup>2</sup> Les bénéficiaires des prestations accordées en application de la présente loi doivent fournir au service chargé des ressources humaines les renseignements et pièces justificatives requis. A défaut, le droit aux prestations s'éteint.
+
+<sup>3</sup> Le service chargé des impôts directs[^3] communique au service chargé des ressources humaines, sur demande, les données relatives aux revenus des bénéficiaires, dans le respect des règles découlant de la protection des données.
+
+## 4.4 Juges
+
+###### Art. 23
+
+<sup>1</sup> Les juges sont assurés auprès de la Caisse de prévoyance du personnel de l'Etat, dans le régime de pensions.
+
+# 5 Dispositions finales
+
+###### Art. 24 Modification
+
+<sup>1</sup> La loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA; RSF 122.0.1) est modifiée comme il suit:
+
 ...
-Art. 25
-Abrogations
-1
-Sont abrogées:
-a) la loi du 26 novembre 1965 sur le traitement et les pensions des
-conseillers d'Etat et des juges cantonaux (RSF 122.1.3);
-b) la loi du 25 septembre 1981 sur les traitements et les pensions des préfets (RSF 122.3.2).
-Art. 26
 
-Dispositions transitoires – Pensionnés lors de l'entrée en vigueur
-de la loi
+###### Art. 25 Abrogations
 
-Les magistrats qui étaient déjà pensionnés au moment de l'entrée en vigueur
-de la présente loi sont soumis aux dispositions applicables avant cette entrée
-en vigueur.
-1
+<sup>1</sup> Sont abrogées:
 
-Art. 27
-Dispositions transitoires – Conseillers et préfets
-1
-Les conseillers et les préfets déjà en fonction lors de l'entrée en vigueur de
-la présente loi sont soumis, jusqu'au terme de la législature en cours, aux dispositions applicables avant la date de cette entrée en vigueur. Toutefois, les
-articles 7, 12 et 18 de la présente loi leur sont applicables dès l'entrée en vigueur de celle-ci.
-2
-Dès le début de la prochaine législature, soit dès le 1 er janvier 2007, les
-conseillers et les préfets visés à l'alinéa 1 seront soumis à la présente loi. Toutefois, les taux de pension acquis selon l'ancienne loi à cette date leur sont garantis.
+- a) la loi du 26 novembre 1965 sur le traitement et les pensions des conseillers d'Etat et des juges cantonaux (RSF 122.1.3);
+- b) la loi du 25 septembre 1981 sur les traitements et les pensions des préfets (RSF 122.3.2).
 
-9
+###### Art. 26 Dispositions transitoires – Pensionnés lors de l'entrée en vigueur de la loi
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
+<sup>1</sup> Les magistrats qui étaient déjà pensionnés au moment de l'entrée en vigueur de la présente loi sont soumis aux dispositions applicables avant cette entrée en vigueur.
 
-122.1.3
+###### Art. 27 Dispositions transitoires – Conseillers et préfets
 
-Au 1er janvier 2007, la part de la prestation de sortie des conseillers, constituée par les cotisations versées à la Caisse de prévoyance depuis leur entrée
-en fonction en tant que conseillers, sera versée à l'Etat. Le solde éventuel de
-la prestation sera affecté en faveur des conseillers à une autre forme reconnue
-de prévoyance, conformément à la LPP.
-4
-Au 1er janvier 2007, la totalité de la prestation de sortie des préfets est versée et acquise aux préfets.
-3
+<sup>1</sup> Les conseillers et les préfets déjà en fonction lors de l'entrée en vigueur de la présente loi sont soumis, jusqu'au terme de la législature en cours, aux dispositions applicables avant la date de cette entrée en vigueur. Toutefois, les articles 7, 12 et 18 de la présente loi leur sont applicables dès l'entrée en vigueur de celle-ci.
 
-Art. 28
-Dispositions transitoires – Juges
-1
-Les juges déjà en fonction lors de l'entrée en vigueur de la présente loi restent soumis aux dispositions applicables avant cette entrée en vigueur, sous
-réserve des alinéas suivants.
-2
-Au 1er janvier 2007, leur traitement correspond au montant fixé dans la
-classe 4, palier 9, de l'échelle spéciale des traitements du personnel, majoré
-du treizième salaire.
-3
-Au 1er janvier 2007, la part de la prestation de sortie des juges, constituée
-par les cotisations versées à la Caisse de prévoyance depuis leur entrée en
-fonction en tant que juges, sera versée à l'Etat. Le solde éventuel de la prestation sera affecté en faveur des juges à une autre forme reconnue de prévoyance, conformément à la LPP.
-4
-Les articles 7 et 12 de la présente loi leur sont applicables dès l'entrée en vigueur de celle-ci. Dès le 1er janvier 2007, les articles 10 al. 1 et 2, 11 al. 3, 13
-et 20 leur seront également applicables.
-5
-L'article 6 de la présente loi, tel que modifié par la loi du 4 octobre 2016, est
-applicable à tous les juges dès l'entrée en vigueur de la modification en question.
-Art. 28a
+<sup>2</sup> Dès le début de la prochaine législature, soit dès le 1<sup>er</sup> janvier 2007, les conseillers et les préfets visés à l'alinéa 1 seront soumis à la présente loi. Toutefois, les taux de pension acquis selon l'ancienne loi à cette date leur sont garantis.
 
-… (droit transitoire devenu sans objet)
+<sup>3</sup> Au 1<sup>er</sup> janvier 2007, la part de la prestation de sortie des conseillers, constituée par les cotisations versées à la Caisse de prévoyance depuis leur entrée en fonction en tant que conseillers, sera versée à l'Etat. Le solde éventuel de la prestation sera affecté en faveur des conseillers à une autre forme reconnue de prévoyance, conformément à la LPP.
 
-Art. 29
-Entrée en vigueur
-1
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 2)
+<sup>4</sup> Au 1<sup>er</sup> janvier 2007, la totalité de la prestation de sortie des préfets est versée et acquise aux préfets.
 
-2)
+###### Art. 28 Dispositions transitoires – Juges
 
-Date d'entrée en vigueur: 1er septembre 2004 (ACE 17.08.2004).
+<sup>1</sup> Les juges déjà en fonction lors de l'entrée en vigueur de la présente loi restent soumis aux dispositions applicables avant cette entrée en vigueur, sous réserve des alinéas suivants.
 
-10
+<sup>2</sup> Au 1<sup>er</sup> janvier 2007, leur traitement correspond au montant fixé dans la classe 4, palier 9, de l'échelle spéciale des traitements du personnel, majoré du treizième salaire.
 
-122.1.3
+<sup>3</sup> Au 1<sup>er</sup> janvier 2007, la part de la prestation de sortie des juges, constituée par les cotisations versées à la Caisse de prévoyance depuis leur entrée en fonction en tant que juges, sera versée à l'Etat. Le solde éventuel de la prestation sera affecté en faveur des juges à une autre forme reconnue de prévoyance, conformément à la LPP.
 
-Conseillers d'Etat, traitement et prévoyance professionnelle – L
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>4</sup> Les articles 7 et 12 de la présente loi leur sont applicables dès l'entrée en vigueur de celle-ci. Dès le 1<sup>er</sup> janvier 2007, les articles 10 al. 1 et 2, 11 al. 3, 13 et 20 leur seront également applicables.
 
-Elément touché
+<sup>5</sup> L'article 6 de la présente loi, tel que modifié par la loi du 4 octobre 2016, est applicable à tous les juges dès l'entrée en vigueur de la modification en question.
 
-15.06.2004
-26.06.2006
-26.06.2006
-26.06.2006
-08.01.2008
-08.01.2008
-08.10.2013
-04.10.2016
-04.10.2016
+###### Art. 28a … (droit transitoire devenu sans objet)
 
-Acte
-Section 1
-Art. 1
-Art. 1a
-Art. 1
-Art. 4
-Art. 28a
-Art. 6
-Art. 28
+###### Art. 28b Droit transitoire relatif à la modification du 23 mars 2021 – Principe
 
-Type de
-modification
-acte de base
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
+<sup>1</sup> Les conseillers et les préfets déjà pensionnés ou qui étaient en fonction avant la reconstitution du Conseil d'Etat faisant suite aux élections générales de 2021 demeurent soumis aux dispositions applicables avant l'entrée en vigueur de la modification du 23 mars 2021 de la présente loi. Les articles 26 et 27 sont réservés.
 
-Entrée en
-vigueur
-01.09.2004
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2017
-01.01.2017
+###### Art. 28c Droit transitoire relatif à la modification du 23 mars 2021 – Gestion et obligation de renseigner
 
-Source (ROF depuis 2002)
+<sup>1</sup> L'article 22i al. 2 et 3, tel qu'il a été modifié par la loi du 23 mars 2021, est applicable à l'ensemble des personnes bénéficiaires de prestations accordées en application de la présente loi.
 
-Entrée en
-vigueur
-01.09.2004
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2007
-01.01.2008
-01.01.2017
-01.01.2017
-01.01.2014
+###### Art. 29 Entrée en vigueur
 
-Source (ROF depuis 2002)
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^4]
 
 2004_075
-2006_058
-2006_058
-2006_058
-2008_001
-2008_001
-2013_077
-2016_123
-2016_123
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Section 1
-Art. 1
-Art. 1
-Art. 1a
-Art. 4
-Art. 6
-Art. 28
-Art. 28a
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 15.06.2004 | Acte | acte de base | 01.09.2004 | 2004_075 |
+| 26.06.2006 | Section 1 | modifié | 01.01.2007 | 2006_058 |
+| 26.06.2006 | Art. 1 | modifié | 01.01.2007 | 2006_058 |
+| 26.06.2006 | Art. 1a | introduit | 01.01.2007 | 2006_058 |
+| 08.01.2008 | Art. 1 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 4 | modifié | 01.01.2008 | 2008_001 |
+| 08.10.2013 | Art. 28a | introduit | 01.01.2014 | 2013_077 |
+| 04.10.2016 | Art. 6 | modifié | 01.01.2017 | 2016_123 |
+| 04.10.2016 | Art. 28 | modifié | 01.01.2017 | 2016_123 |
+| 23.03.2021 | Art. 2 al. 1 | modifié | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 3 al. 1 | modifié | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Section 4.1 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 8 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 9 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 10 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 11 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 12 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 13 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Section 4.2 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 14 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 15 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 16 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 17 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 18 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 19 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Section 4.3 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 20 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 21 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22 | abrogé | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Section 4.3a | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22a | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22b | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22c | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22d | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22e | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22f | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22g | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22h | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22i | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 28b | introduit | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 28c | introduit | 01.01.2022 | 2021_042 |
 
-Adoption
-15.06.2004
-26.06.2006
-26.06.2006
-08.01.2008
-26.06.2006
-08.01.2008
-04.10.2016
-04.10.2016
-08.10.2013
+# Tableau des modifications – Par article
 
-11
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 15.06.2004 | 01.09.2004 | 2004_075 |
+| Section 1 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 1 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 1 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 1a | introduit | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 2 al. 1 | modifié | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 3 al. 1 | modifié | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 4 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 6 | modifié | 04.10.2016 | 01.01.2017 | 2016_123 |
+| Section 4.1 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 8 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 9 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 10 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 11 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 12 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 13 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Section 4.2 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 14 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 15 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 16 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 17 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 18 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 19 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Section 4.3 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 20 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 21 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22 | abrogé | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Section 4.3a | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22a | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22b | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22c | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22d | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22e | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22f | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22g | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22h | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22i | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 28 | modifié | 04.10.2016 | 01.01.2017 | 2016_123 |
+| Art. 28a | introduit | 08.10.2013 | 01.01.2014 | 2013_077 |
+| Art. 28b | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 28c | introduit | 23.03.2021 | 01.01.2022 | 2021_042 |
 
-2004_075
-2006_058
-2006_058
-2008_001
-2006_058
-2008_001
-2016_123
-2016_123
-2013_077
+[^1]: Note d'auteur: Les dénominations de fonctions utilisées dans cette loi sont applicables sans distinction aux personnes de sexe féminin et à celles de sexe masculin.
+[^2]: Actuellement: Service du personnel et d'organisation.
+[^3]: Actuellement: Service cantonal des contributions.
+[^4]: Date d'entrée en vigueur: 1<sup>er</sup> septembre 2004 (ACE 17.08.2004).

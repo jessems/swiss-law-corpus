@@ -3,586 +3,338 @@ jurisdiction: "FR"
 number: "122.1.3"
 title: "Gesetz über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/20548/de"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.1.3/versions/6965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4704"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.1.3
-Gesetz über die Gehälter und die berufliche Vorsorge der
-Staatsräte, der Oberamtmänner und der Kantonsrichter
+
+Gesetz über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter
+
 (GSRG)
-vom 15.06.2004 (Fassung in Kraft getreten am 01.01.2017)
+
+vom 15.06.2004 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
+
 gestützt auf die Botschaft des Staatsrates vom 20. Januar 2004;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-1
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Art. 1
-Begriffe
-1
-Als Magistratspersonen des Staates (Magistratspersonen) im Sinne dieses
-Gesetzes gelten die Staatsrätinnen und Staatsräte (die Staatsräte), die Richterinnen und Richter am Kantonsgericht (die Kantonsrichter) sowie die Oberamtfrauen und die Oberamtmänner (die Oberamtmänner). 1)
-Art. 1a
-Eingetragene Partnerschaft
-1
-Überlebende eingetragene Partner haben die gleiche Rechtsstellung wie der
-überlebende Ehegatte.
-2
+###### Art. 1 Begriffe
 
-Gehalt
+<sup>1</sup> Als Magistratspersonen des Staates (Magistratspersonen) im Sinne dieses Gesetzes gelten die Staatsrätinnen und Staatsräte (die Staatsräte), die Richterinnen und Richter am Kantonsgericht (die Kantonsrichter) sowie die Oberamtfrauen und die Oberamtmänner (die Oberamtmänner).[^1]
 
-Art. 2
-Staatsräte
-1
-Das Funktionsgehalt (das Gehalt) der Staatsräte entspricht 118 % des
-Höchstgehalts der allgemeinen Gehaltsskala, erhöht um das 13. Monatsgehalt.
-2
-Der Staatsratspräsident erhält eine Jahreszulage von 5000 Franken.
-3
-Der Staatsrat legt die pauschalen Repräsentations- und Reiseentschädigungen seiner Mitglieder periodisch fest.
-1)
+###### Art. 1a Eingetragene Partnerschaft
 
-Anmerkung des Autors: Die in diesem Gesetz verwendeten Personenbezeichnungen gelten
-gleichermassen für Männer und Frauen.
+<sup>1</sup> Überlebende eingetragene Partner haben die gleiche Rechtsstellung wie der überlebende Ehegatte.
 
-1
+# 2 Gehalt
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+###### Art. 2 Staatsräte
 
-122.1.3
+<sup>1</sup> Das Funktionsgehalt (das Gehalt) der Staatsräte entspricht 130 % des Höchstgehalts der allgemeinen Gehaltsskala, erhöht um das 13. Monatsgehalt.
 
-Art. 3
-Oberamtmänner
-1
-Das Gehalt der Oberamtmänner entspricht dem in Klasse 4 Stufe 6 der
-Sondergehaltsskala des Staatspersonals festgesetzten Betrag, erhöht um das
-13. Monatsgehalt.
-2
-Der Staatsrat legt die pauschalen Repräsentations- und Reiseentschädigungen für die Oberamtmänner periodisch fest.
-Art. 4
-Kantonsrichter
-1
-Das Gehalt der Kantonsrichter entspricht dem in Klasse 4 Stufe 12 der
-Sondergehaltsskala festgesetzten Betrag, erhöht um das 13. Monatsgehalt.
-2
-Der Präsident des Kantonsgerichts erhält eine Jahreszulage von 3000 Franken.
-Art. 5
+<sup>2</sup> Der Staatsratspräsident erhält eine Jahreszulage von 5000 Franken.
 
-Gemeinsame Bestimmung – Anpassung der Gehälter und Arbeitgeberzulagen
-1
-Die Gehälter der Magistratspersonen werden im gleichen Verhältnis der
-Teuerung und der Entwicklung der Reallöhne angepasst wie die Gehälter des
-Staatspersonals; die Artikel 91–93 des Reglements vom 17. Dezember 2002
-über das Staatspersonal gelten sinngemäss.
-2
-Im Fall einer Änderung der Gehaltsskalen werden die Gehälter der Magistratspersonen automatisch in die ihrem bisherigen Gehalt entsprechenden
-Klassen und Stufen eingereiht.
-3
-Die Magistratspersonen haben Anspruch auf die in der Staatspersonalgesetzgebung vorgesehenen Arbeitgeberzulagen für Kinder.
-Art. 6
-Gemeinsame Bestimmung – Entschädigungen
-1
-Die Magistratspersonen, die den Staat oder andere kantonale Interessen in
-Verwaltungsräten, Stiftungsräten oder anderen Exekutivorganen von juristischen Personen des Privatrechts oder des öffentlichen Rechts vertreten, sind
-verpflichtet, dem Staat den Betrag der Entschädigungen, die sie dafür erhalten, vollumfänglich zurückzuerstatten (feste Entschädigungen, Sitzungsgelder und sonstige geldwerte Vorteile oder Vorteile in Form von Beteiligungen).
-2
-Spesen (Reiseentschädigungen, Entschädigungen für Mahlzeiten, Übernachtungen und Material in Zusammenhang mit der Amtsausübung) sind jedoch
-von der Rückerstattungspflicht ausgenommen.
+<sup>3</sup> Der Staatsrat legt die pauschalen Repräsentations- und Reiseentschädigungen seiner Mitglieder periodisch fest.
 
-2
+###### Art. 3 Oberamtmänner
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+<sup>1</sup> Das Gehalt der Oberamtmänner entspricht dem in Klasse 4 Stufe 12 der Sondergehaltsskala des Staatspersonals festgesetzten Betrag, erhöht um das 13. Monatsgehalt.
 
-3
+<sup>2</sup> Der Staatsrat legt die pauschalen Repräsentations- und Reiseentschädigungen für die Oberamtmänner periodisch fest.
 
-122.1.3
+###### Art. 4 Kantonsrichter
 
-Gehaltsfortzahlung bei Krankheit oder Unfall
+<sup>1</sup> Das Gehalt der Kantonsrichter entspricht dem in Klasse 4 Stufe 12 der Sondergehaltsskala festgesetzten Betrag, erhöht um das 13. Monatsgehalt.
 
-Art. 7
-1
-Bei Krankheit oder Unfall haben die Magistratspersonen Anspruch auf
-Lohngarantie während 730 Tagen nach den für das Staatspersonal vorgesehenen Modalitäten. Die Magistratspersonen beteiligen sich an der Finanzierung
-dieser Lohngarantie in gleichem Umfang wie das Staatspersonal. Im Übrigen
-gelten die Bestimmungen des UVG.
-2
-Der Anspruch auf die Auszahlung einer Pension beginnt mit Ablauf des
-Leistungsanspruchs nach Absatz 1.
-4 Berufliche Vorsorge
-4.1 Staatsräte
-Art. 8
+<sup>2</sup> Der Präsident des Kantonsgerichts erhält eine Jahreszulage von 3000 Franken.
 
-Rücktritt oder Nichtwiederwahl vor dem 50. Altersjahr und nach
-weniger als 10 Amtsjahren
-1
-Zurücktretende oder nicht wieder gewählte Staatsräte, die ihre Amtstätigkeit
-vor dem 50. Altersjahr aufgeben und weniger als 10 volle Amtsjahre geleistet
-haben, haben Anspruch auf die folgenden Leistungen:
-a) bei weniger als 5 geleisteten Amtsjahren: ein Jahresgehalt als Austrittsleistung und ein Jahresgehalt als Entschädigung;
-b) ab dem 6. bis zum 10. Amtsjahr: eine Austrittsleistung von 120 % des
-Jahresgehalts, die für jedes Amtsjahr um 20 % erhöht wird bis zu einem
-Maximum von 2 Jahresgehältern, sowie ein Jahresgehalt als Entschädigung.
-2
-Für die Berechnung der Beträge nach Absatz 1 Bst. a und b gilt jedes angefangene Amtsjahr als volles Jahr.
-3
-Die Austrittsleistung muss einer Vorsorgeeinrichtung überwiesen oder in
-eine andere anerkannte Vorsorgeform eingezahlt werden gemäss den Voraussetzungen der Bundesgesetzgebung über die berufliche Vorsorge.
-4
-Die Entschädigung wird in Form einer auf zwölf Monate aufgeteilten Rente
-ausbezahlt. Sie wird mit dem Erwerbseinkommen koordiniert. Die Koordination besteht in einer Leistungskürzung, wenn die Entschädigung zusammen
-mit dem neuen Erwerbseinkommen einen Betrag ergibt, der über dem entsprechenden Jahresgehalt der Staatsräte liegt. Der Staatsrat legt die Berechnungsmodalitäten fest.
+###### Art. 5 Gemeinsame Bestimmung – Anpassung der Gehälter und Arbeitgeberzulagen
 
-3
+<sup>1</sup> Die Gehälter der Magistratspersonen werden im gleichen Verhältnis der Teuerung und der Entwicklung der Reallöhne angepasst wie die Gehälter des Staatspersonals; die Artikel 91–93 des Reglements vom 17. Dezember 2002 über das Staatspersonal gelten sinngemäss.
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+<sup>2</sup> Im Fall einer Änderung der Gehaltsskalen werden die Gehälter der Magistratspersonen automatisch in die ihrem bisherigen Gehalt entsprechenden Klassen und Stufen eingereiht.
 
-122.1.3
+<sup>3</sup> Die Magistratspersonen haben Anspruch auf die in der Staatspersonalgesetzgebung vorgesehenen Arbeitgeberzulagen für Kinder.
 
-Art. 9
+###### Art. 6 Gemeinsame Bestimmung – Entschädigungen
 
-Rücktritt oder Nichtwiederwahl nach dem 50. Altersjahr oder
-nach 10 vollen Amtsjahren – Grundsatz
-1
-Staatsräte, die nach dem 50. Altersjahr zurücktreten oder nicht wieder
-gewählt werden oder die 10 Amtsjahre geleistet haben, haben Anspruch auf
-eine lebenslängliche Pension von 6 % des letzten Gehalts pro Jahr für die ersten 5 Amtsjahre. Die Pension wird bis zum 10. Amtsjahr um je 4 % pro Jahr
-und ab dem 11. Amtsjahr um weitere 2 % pro geleistetes Amtsjahr erhöht, bis
-zum Maximum von 60 % des letzten Gehalts.
-2
-Für die Berechnung der Beträge nach Absatz 1 gilt jedes angefangene
-Amtsjahr als volles Jahr.
-3
-Die von dieser Bestimmung betroffenen Staatsräte können sich statt einer
-lebenslänglichen Pension für die in Artikel 8 vorgesehenen Leistungen entscheiden.
-Art. 10
+<sup>1</sup> Die Magistratspersonen, die den Staat oder andere kantonale Interessen in Verwaltungsräten, Stiftungsräten oder anderen Exekutivorganen von juristischen Personen des Privatrechts oder des öffentlichen Rechts vertreten, sind verpflichtet, dem Staat den Betrag der Entschädigungen, die sie dafür erhalten, vollumfänglich zurückzuerstatten (feste Entschädigungen, Sitzungsgelder und sonstige geldwerte Vorteile oder Vorteile in Form von Beteiligungen).
 
-Rücktritt oder Nichtwiederwahl nach dem 50. Altersjahr oder
-nach 10 vollen Amtsjahren – Koordination
-1
-Die Pension wird mit dem Einkommen aus Erwerbstätigkeit, aus einer Alters-, Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung oder
-einer öffentlichen Körperschaft, aus einer AHV-Rente, einer IV-Rente oder
-einer anderen Sozialversicherung koordiniert; die Renteneinkünfte aus der 3.
-Säule werden nicht berücksichtigt.
-2
-Die Koordination besteht in einer entsprechenden Kürzung der Pension,
-wenn diese zusammen mit einer Einkommensquelle nach Absatz 1 mehr als
-100 % des zuletzt als Staatsrat bezogenen indexierten Gehalts beträgt. Ab
-dem AHV-Alter wird die Pension bis zu höchstens 50 % gekürzt.
-3
-Wurden anstelle der lebenslänglichen Pension die Leistungen nach Artikel 8
-gewählt, so werden diese entsprechend den Absätzen 1 und 2 koordiniert.
-Art. 11
-Invalidität
-1
-Bei Invalidität, die die Aufgabe der Amtstätigkeit zur Folge hat, haben die
-Staatsräte Anspruch auf eine Pension von 60 % des letzten Gehalts.
-2
-Die Invalidität wird von einer vom Staatsrat bezeichneten Behörde aufgrund
-eines ärztlichen Berichts, des der eidgenössischen IV unterbreiteten Dossiers
-und gegebenenfalls des Entscheids der IV festgestellt. Die Invaliditätsfälle,
-die nicht endgültig als solche eingestuft worden sind, werden periodisch der
-vom Staatsrat bezeichneten Behörde zur Überprüfung vorgelegt.
-3
-Die Invalidenpension wird mit der IV- oder AHV-Rente, einer Alters-, Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung und mit dem
-Einkommen aus einer Erwerbstätigkeit koordiniert.
+<sup>2</sup> Spesen (Reiseentschädigungen, Entschädigungen für Mahlzeiten, Übernachtungen und Material in Zusammenhang mit der Amtsausübung) sind jedoch von der Rückerstattungspflicht ausgenommen.
 
-4
+# 3 Gehaltsfortzahlung bei Krankheit oder Unfall
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+###### Art. 7
 
-122.1.3
+<sup>1</sup> Bei Krankheit oder Unfall haben die Magistratspersonen Anspruch auf Lohngarantie während 730 Tagen nach den für das Staatspersonal vorgesehenen Modalitäten. Die Magistratspersonen beteiligen sich an der Finanzierung dieser Lohngarantie in gleichem Umfang wie das Staatspersonal. Im Übrigen gelten die Bestimmungen des UVG.
 
-Die Koordination besteht in einer entsprechenden Kürzung der Pension,
-wenn diese zusammen mit einer Einkommensquelle nach Absatz 3 mehr als
-100 % des zuletzt als Staatsrat bezogenen indexierten Gehalts beträgt. Ab
-dem AHV-Alter wird die Pension bis zu höchstens 50 % gekürzt.
-4
+<sup>2</sup> Der Anspruch auf die Auszahlung einer Pension beginnt mit Ablauf des Leistungsanspruchs nach Absatz 1.
 
-Art. 12
-Todesfall
-1
-Im Todesfall eines Staatsrats hat der überlebende Ehegatte Anspruch auf
-60 % der Pension des Verstorbenen, wenn dieser bereits pensioniert war, und
-auf 60 % der nach Artikel 11 berechneten Pension, wenn der Verstorbene
-noch im Amt war. Bei Wiederverheiratung hat der überlebende Ehegatte alles
-in allem Anspruch auf eine einmalige Entschädigung in Höhe des dreifachen
-Betrags der Jahrespension, auf die er bei der Wiederverheiratung Anspruch
-hatte.
-2
-Der geschiedene oder in Trennung lebende überlebende Ehegatte wird dem
-überlebenden Ehegatten gleichgestellt, unter der Voraussetzung, dass die Ehe
-mindestens 10 Jahre gedauert hat und er gemäss Scheidungs- oder Trennungsurteil Anspruch auf eine Rente oder eine Kapitalabfindung an Stelle einer Rente hatte. Die Pension wird jedoch entsprechend gekürzt, wenn sie zusammen mit den Todesfall-Leistungen der IV und AHV zugunsten des geschiedenen oder in Trennung lebenden Ehegatten den im Scheidungs- oder
-Trennungsurteil festgesetzten Betrag übersteigt.
-3
-Kinder oder Pflegekinder haben bis zum vollendeten 18. Altersjahr oder bis
-zum vollendeten 25. Altersjahr, wenn sie in der Lehre oder im Studium sind
-oder wegen Invalidität zu mindestens zwei Dritteln arbeitsunfähig sind, Anspruch auf 20 % der Pension des Verstorbenen, wenn dieser bereits pensioniert war, und auf 20 % der nach Artikel 11 berechneten Pension, wenn der
-Verstorbene noch im Amt war.
-4
-Die Pension des überlebenden Ehegatten und die Waisenpension dürfen zusammen nicht mehr als 100 % des letzten Gehalts des verstorbenen Staatsrates betragen.
-5
-Der Staatsrat entscheidet über den Betrag der Pension, der anderen Anspruchsberechtigten auszuzahlen ist, für deren Unterhalt der verstorbene
-Staatsrat aufgekommen ist.
-Art. 13
-Beteiligung
-1
-Vom Gehalt der Staatsräte werden 4 % als Beteiligung an der Finanzierung
-ihrer beruflichen Vorsorge abgezogen. Dieser Betrag fällt dem Staat zu.
+# 4 Berufliche Vorsorge
 
-5
+## 4.1 …
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+###### Art. 8 …
 
-4.2
+###### Art. 9 …
 
-122.1.3
+###### Art. 10 …
 
-Oberamtmänner
+###### Art. 11 …
 
-Art. 14
+###### Art. 12 …
 
-Rücktritt oder Nichtwiederwahl vor dem 50. Altersjahr und nach
-weniger als 10 Amtsjahren
-1
-Zurücktretende oder nicht wieder gewählte Oberamtmänner, die ihre Amtstätigkeit vor dem 50. Altersjahr aufgeben und weniger als 10 volle Amtsjahre geleistet haben, haben Anspruch auf die folgenden Leistungen:
-a) bei weniger als 5 geleisteten Amtsjahren: ein Jahresgehalt als Austrittsleistung und ein Jahresgehalt als Entschädigung;
-b) ab dem 6. bis zum 10. Amtsjahr: eine Austrittsleistung von 120 % des
-Jahresgehalts, die für jedes Amtsjahr um 20 % erhöht wird bis zu einem
-Maximum von 2 Jahresgehältern, sowie ein Jahresgehalt als Entschädigung.
-2
-Für die Berechnung der Beträge nach Absatz 1 Bst. a und b gilt jedes angefangene Amtsjahr als volles Jahr.
-3
-Die Austrittsleistung muss einer Vorsorgeeinrichtung überwiesen oder in
-eine andere anerkannte Vorsorgeform eingezahlt werden gemäss den Voraussetzungen der Bundesgesetzgebung über die berufliche Vorsorge.
-4
-Die Entschädigung wird in Form einer auf zwölf Monate aufgeteilten Rente
-ausbezahlt. Sie wird mit dem Erwerbseinkommen koordiniert. Die Koordination besteht in einer Leistungskürzung, wenn die Entschädigung zusammen
-mit dem neuen Erwerbseinkommen einen Betrag ergibt, der über dem entsprechenden Jahresgehalt der Oberamtmänner liegt. Der Staatsrat legt die Berechnungsmodalitäten fest.
-Art. 15
+###### Art. 13 …
 
-Rücktritt oder Nichtwiederwahl nach dem 50. Altersjahr oder
-nach 10 vollen Amtsjahren – Grundsatz
-1
-Oberamtmänner, die nach dem 50. Altersjahr zurücktreten oder nicht wieder
-gewählt werden oder die 10 Amtsjahre geleistet haben, haben Anspruch auf
-eine lebenslängliche Pension von 6 % des letzten Gehalts pro Jahr für die ersten 5 Amtsjahre. Die Pension wird bis zum 10. Amtsjahr um je 4 % pro Jahr
-und ab dem 11. Amtsjahr um weitere 2 % pro geleistetes Amtsjahr erhöht, bis
-zum Maximum von 60 % des letzten Gehalts.
-2
-Für die Berechnung der Beträge nach Absatz 1 gilt jedes angefangene
-Amtsjahr als volles Jahr.
-3
-Die von dieser Bestimmung betroffenen Oberamtmänner können sich statt
-einer lebenslänglichen Pension für die in Artikel 14 vorgesehenen Leistungen
-entscheiden.
+## 4.2 …
 
-6
+###### Art. 14 …
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+###### Art. 15 …
 
-122.1.3
+###### Art. 16 …
 
-Art. 16
+###### Art. 17 …
 
-Rücktritt oder Nichtwiederwahl nach dem 50. Altersjahr oder
-nach 10 vollen Amtsjahren – Koordination
-1
-Die Pension wird mit dem Einkommen aus Erwerbstätigkeit, aus einer Alters-, Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung oder
-einer öffentlichen Körperschaft, aus einer AHV-Rente, einer IV-Rente oder
-einer anderen Sozialversicherung koordiniert; die Renteneinkünfte aus der
-3. Säule werden nicht berücksichtigt.
-2
-Die Koordination besteht in einer entsprechenden Kürzung der Pension,
-wenn diese zusammen mit einer Einkommensquelle nach Absatz 1 mehr als
-100 % des zuletzt als Oberamtmann bezogenen indexierten Gehalts beträgt.
-Ab dem AHV-Alter wird die Pension bis zu höchstens 50 % gekürzt.
-3
-Wurden anstelle der lebenslänglichen Pension die Leistungen nach Artikel
-14 gewählt, so werden diese entsprechend den Absätzen 1 und 2 koordiniert.
-Art. 17
-Invalidität
-1
-Bei Invalidität, die die Aufgabe der Amtstätigkeit zur Folge hat, haben die
-Oberamtmänner Anspruch auf eine Pension von 60 % des letzten Gehalts.
-2
-Die Invalidität wird von einer vom Staatsrat bezeichneten Behörde aufgrund
-eines ärztlichen Berichts, des der eidgenössischen IV unterbreiteten Dossiers
-und gegebenenfalls des Entscheids der IV festgestellt. Die Invaliditätsfälle,
-die nicht endgültig als solche eingestuft worden sind, werden periodisch der
-vom Staatsrat bezeichneten Behörde zur Überprüfung vorgelegt.
-3
-Die Invalidenpension wird mit der IV- oder AHV-Rente, einer Alters-, Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung und mit dem
-Einkommen aus einer Erwerbstätigkeit koordiniert.
-4
-Die Koordination besteht in einer entsprechenden Kürzung der Pension,
-wenn diese zusammen mit einer Einkommensquelle nach Absatz 3 mehr als
-100 % des zuletzt als Oberamtmann bezogenen indexierten Gehalts beträgt.
-Ab dem AHV-Alter wird die Pension bis zu höchstens 50 % gekürzt.
-Art. 18
-Todesfall
-1
-Im Todesfall eines Oberamtmanns hat der überlebende Ehegatte Anspruch
-auf 60 % der Pension des Verstorbenen, wenn dieser bereits pensioniert war,
-und auf 60 % der nach Artikel 17 berechneten Pension, wenn der Verstorbene noch im Amt war. Bei Wiederverheiratung hat der überlebende Ehegatte
-alles in allem Anspruch auf eine einmalige Entschädigung in Höhe des dreifachen Betrags der Jahrespension, auf die er bei der Wiederverheiratung Anspruch hatte.
+###### Art. 18 …
 
-7
+###### Art. 19 …
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+## 4.3 …
 
-122.1.3
+###### Art. 20 …
 
-Der geschiedene oder in Trennung lebende überlebende Ehegatte wird dem
-überlebenden Ehegatten gleichgestellt, unter der Voraussetzung, dass die Ehe
-mindestens 10 Jahre gedauert hat und er gemäss Scheidungs- oder Trennungsurteil Anspruch auf eine Rente oder Kapitalabfindung an Stelle einer
-Rente hatte. Die Pension wird jedoch entsprechend gekürzt, wenn sie zusammen mit den Todesfall-Leistungen der IV und AHV zugunsten des geschiedenen oder in Trennung lebenden Ehegatten den im Scheidungs- oder Trennungsurteil festgesetzten Betrag übersteigt.
-3
-Kinder oder Pflegekinder haben bis zum vollendeten 18. Altersjahr oder bis
-zum vollendeten 25. Altersjahr, wenn sie in der Lehre oder im Studium sind
-oder wegen Invalidität zu mindestens zwei Dritteln arbeitsunfähig sind, Anspruch auf 20 % der Pension des Verstorbenen, wenn dieser bereits pensioniert war, und auf 20 % der nach Artikel 17 berechneten Pension, wenn der
-Verstorbene noch im Amt war.
-4
-Die Pension des überlebenden Ehegatten und die Waisenpension dürfen zusammen nicht mehr als 100 % des letzten Gehalts des verstorbenen Oberamtmanns betragen.
-5
-Der Staatsrat entscheidet über den Betrag der Pension, der anderen Anspruchsberechtigten auszuzahlen ist, für deren Unterhalt der verstorbene
-Oberamtmann aufgekommen ist.
-2
+###### Art. 21 …
 
-Art. 19
-Beteiligung
-1
-Vom Gehalt der Oberamtmänner werden 4 % als Beteiligung an der Finanzierung ihrer beruflichen Vorsorge abgezogen. Dieser Betrag fällt dem Staat
-zu.
-4.3
+###### Art. 22 …
 
-Gemeinsame Bestimmungen für Staatsräte und Oberamtmänner
+## 4.3a Staatsräte und Oberamtmänner
 
-Art. 20
-Kumulierte Pensionsansprüche
-1
-Kumulierte Pensionsansprüche als ehemaliger Staatsrat und ehemaliger
-Oberamtmann dürfen 60 % des letzten Gehalts nicht übersteigen.
-Art. 21
-Teuerungsanpassung
-1
-Die Pensionen werden nach den sinngemäss geltenden Bestimmungen des
-Gesetzes über die Pensionskasse des Staatspersonals dem Landesindex der
-Konsumentenpreise angepasst.
-Art. 22
-Verwaltung
-1
-Die Pensionen werden vom Amt für Personal und Organisation verwaltet
-und ausbezahlt.
-8
+###### Art. 22a Versicherung
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+<sup>1</sup> Die Staatsräte und Oberamtmänner sind bei der Pensionskasse des Staatspersonals versichert.
 
-4.4
+###### Art. 22b Abgangsentschädigung
 
-122.1.3
+<sup>1</sup> Zurücktretende oder nicht wiedergewählte Staatsräte und Oberamtmänner, die nicht in den Genuss einer Übergangsleistung gemäss Artikel 22c kommen, haben Anspruch auf ein Jahresgehalt als Abgangsentschädigung.
 
-Kantonsrichter
+<sup>2</sup> Die Entschädigung wird in Form einer auf zwölf Monate aufgeteilten Rente ausbezahlt, auf der Sozialversicherungsbeiträge erhoben werden.
 
-Art. 23
-1
-Die Kantonsrichter sind bei der Pensionskasse des Staatspersonals nach der
-Pensions-Vorsorgeregelung versichert.
-5 Schlussbestimmungen
-Art. 24
-Änderung bisherigen Rechts
-1
-Das Gesetz vom 16. Oktober 2001 über die Organisation des Staatsrates und
-der Verwaltung (SVOG; SGF 122.0.1) wird wie folgt geändert:
+<sup>3</sup> Für die Koordination gilt Artikel 22d.
+
+<sup>4</sup> Personen, die eine Abgangsentschädigung erhalten, bleiben bei der Pensionskasse des Staatspersonals versichert. Die Pensionskasse zahlt ihnen am Ende ihres Anschlusses die Leistungen aus, die in Anwendung der Gesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge geschuldet werden.
+
+###### Art. 22c Übergangsleistung – Grundsatz
+
+<sup>1</sup> Staatsräte und Oberamtmänner, die nach dem 55. Altersjahr zurücktreten oder nicht wiedergewählt werden und die 5 Amtsjahre oder mehr geleistet haben, haben bis zum Erreichen des AHV-Alters Anspruch auf eine Übergangsleistung. Diese Leistung beträgt 6 % des letzten Gehalts pro Jahr für das erste Amtsjahr und erhöht sich bis und mit dem 5. Amtsjahr um denselben Prozentsatz; vom 6. bis zum 10. Amtsjahr wird sie um je 4 % pro Jahr und ab dem 11. Amtsjahr um weitere 2 % pro geleistetes Amtsjahr erhöht, bis zum Maximum von 60 % des letzten Gehalts.
+
+<sup>2</sup> Jedes angefangene Amtsjahr gilt als volles Jahr.
+
+<sup>3</sup> Die Übergangsleistung gilt als Gehalt. Dementsprechend werden Sozialversicherungsbeiträge darauf erhoben.
+
+<sup>4</sup> Bei Invalidität werden die Leistungen der Invalidenversicherung (Rente und Taggelder), anderer Sozialversicherungen oder einer Einrichtung der beruflichen Vorsorge vom Betrag der Übergangsleistung abgezogen.
+
+<sup>5</sup> Die von dieser Bestimmung betroffenen Staatsräte und Oberamtmänner können sich statt einer Übergangsleistung für die Entschädigung nach Artikel 22b entscheiden.
+
+###### Art. 22d Übergangsleistung – Koordination
+
+<sup>1</sup> Die Übergangsleistung wird koordiniert mit dem Einkommen aus Erwerbstätigkeit, einschliesslich der Entschädigungen als Behördenmitglied, aus einer Alters-, Invaliden- oder Hinterlassenenrente einer Vorsorgeeinrichtung oder einer öffentlichen Körperschaft, aus einer AHV-Rente, aus einer IV-Rente oder aus einer Rente aus einer anderen Sozialversicherung; von der Koordination ausgenommen sind Renteneinkünfte aus der 3. Säule.
+
+<sup>2</sup> Die Koordination besteht in einer entsprechenden Kürzung der Übergangsleistung, wenn diese zusammen mit einer der Einkommensquellen nach Absatz 1 mehr als 100 % des zuletzt als Staatsrat oder Oberamtmann bezogenen indexierten Gehalts beträgt.
+
+###### Art. 22e Übergangsleistung – Weiterführung des Versicherungsschutzes
+
+<sup>1</sup> Staatsräte und Oberamtmänner, die sich für die Übergangsleistung nach Artikel 22c entscheiden, bleiben bei der Pensionskasse des Staatspersonals versichert.
+
+<sup>2</sup> Die Beiträge für diesen Anschluss berechnen sich auf der Grundlage des Übergangsleistungsbetrags, nach Abzug des in Anwendung des Pensionskassenreglements festgelegten Koordinationsbetrags. Sie werden vom jeweiligen Staatsrat oder Oberamtmann und vom Staat übernommen, entsprechend den Bestimmungen über die Festsetzung des Arbeitgeber- und des Arbeitnehmeranteils an der Beitragszahlung im Gesetz über die Pensionskasse des Staatspersonals, die sinngemäss gelten.
+
+<sup>3</sup> Bei Eintreten eines Vorsorgefalls werden die Versicherungsleistungen in Anwendung der von dieser Einrichtung erlassenen Bestimmungen ausgezahlt.
+
+###### Art. 22f Übergangsleistung – Erlöschen des Anspruchs
+
+<sup>1</sup> Reduziert sich die Übergangsleistung aufgrund der Koordination während zwei aufeinanderfolgenden Jahren vollständig, so erlischt der Anspruch auf diese Leistung, und der Anschluss bei der Pensionskasse des Staatspersonals endet.
+
+###### Art. 22g Kumulierung der Leistungen
+
+<sup>1</sup> Die kumulierte Übergangsleistung als ehemaliger Staatsrat und ehemaliger Oberamtmann darf 60 % des letzten Gehalts nicht übersteigen.
+
+###### Art. 22h Teuerungsanpassung
+
+<sup>1</sup> Die Übergangsleistungen werden nach den sinngemäss geltenden Bestimmungen des Gesetzes über die Pensionskasse des Staatspersonals dem Landesindex der Konsumentenpreise angepasst.
+
+###### Art. 22i Verwaltung und Auskunftspflicht
+
+<sup>1</sup> Die Verwaltung und Auszahlung der Übergangsleistungen sowie die Zahlung des Beitragsanteils des Staates für die Staatsräte und Oberamtmänner an die Pensionskasse des Staatspersonals sind Aufgabe des für das Personalmanagement zuständigen Amts[^2].
+
+<sup>2</sup> Die Anspruchsberechtigten der Leistung, die in Anwendung dieses Gesetzes gewährt werden, müssen dem für das Personalmanagement zuständigen Amt die erforderlichen Auskünfte erteilen und alle verlangten Belege einreichen, andernfalls erlischt der Leistungsanspruch.
+
+<sup>3</sup> Das für die direkten Steuern zuständige Amt[^3] gibt dem für das Personalmanagement zuständigen Amt auf Anfrage die Daten zum Einkommen der Anspruchsberechtigten bekannt; dabei müssen die Datenschutzvorschriften eingehalten werden.
+
+## 4.4 Kantonsrichter
+
+###### Art. 23
+
+<sup>1</sup> Die Kantonsrichter sind bei der Pensionskasse des Staatspersonals nach der Pensions-Vorsorgeregelung versichert.
+
+# 5 Schlussbestimmungen
+
+###### Art. 24 Änderung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung (SVOG; SGF 122.0.1) wird wie folgt geändert:
+
 ...
-Art. 25
-Aufhebung bisherigen Rechts
-1
-Aufgehoben werden:
-a) das Gesetz vom 26. November 1965 über die Besoldung und die Pensionen der Staatsräte und der Kantonsrichter (SGF 122.1.3);
-b) das Gesetz vom 25. September 1981 über die Besoldungen und die Pensionen der Oberamtmänner (SGF 122.3.2).
-Art. 26
 
-Übergangsbestimmungen – Bei Inkrafttreten des Gesetzes Pensionierte
+###### Art. 25 Aufhebung bisherigen Rechts
 
-Die Magistratspersonen, die bei Inkrafttreten des Gesetzes bereits pensioniert sind, unterstehen weiterhin den vor dem Inkrafttreten geltenden Bestimmungen.
-1
+<sup>1</sup> Aufgehoben werden:
 
-Art. 27
-Übergangsbestimmungen – Staatsräte und Oberamtmänner
-1
-Die Staatsräte und Oberamtmänner, die bei Inkrafttreten des Gesetzes bereits im Amt sind, unterstehen bis Ende der laufenden Legislaturperiode den
-vor dem Datum des Inkrafttretens geltenden Bestimmungen. Die Artikel 7,
-12 und 18 dieses Gesetzes gelten für sie jedoch ab dem Inkrafttreten.
-2
-Ab der nächsten Legislaturperiode, das heisst ab dem 1. Januar 2007, sind
-die Staatsräte und Oberamtmänner nach Absatz 1 diesem Gesetz unterstellt.
-Der Pensionsanspruch, den sie bis dahin nach dem alten Gesetz erworben haben, ist ihnen jedoch garantiert.
-3
-Per 1. Januar 2007 wird der Anteil der Austrittsleistung, den die Staatsräte
-seit ihrem Amtsantritt mit ihren Pensionskassenbeiträgen gebildet haben,
-dem Staat ausbezahlt. Der allfällige Restbetrag wird zugunsten der Staatsräte
-in eine andere anerkannte Vorsorgeform gemäss BVG eingezahlt.
-9
+- a) das Gesetz vom 26. November 1965 über die Besoldung und die Pensionen der Staatsräte und der Kantonsrichter (SGF 122.1.3);
+- b) das Gesetz vom 25. September 1981 über die Besoldungen und die Pensionen der Oberamtmänner (SGF 122.3.2).
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
+###### Art. 26 Übergangsbestimmungen – Bei Inkrafttreten des Gesetzes Pensionierte
 
-122.1.3
+<sup>1</sup> Die Magistratspersonen, die bei Inkrafttreten des Gesetzes bereits pensioniert sind, unterstehen weiterhin den vor dem Inkrafttreten geltenden Bestimmungen.
 
-Per 1. Januar 2007 fallen den Oberamtmännern ihre gesamten Austrittsleistungen zu und werden ihnen ausbezahlt.
-4
+###### Art. 27 Übergangsbestimmungen – Staatsräte und Oberamtmänner
 
-Art. 28
-Übergangsbestimmungen – Kantonsrichter
-1
-Die Kantonsrichter, die bei Inkrafttreten des Gesetzes bereits im Amt sind,
-unterstehen weiterhin den vor dem Inkrafttreten geltenden Bestimmungen;
-die folgenden Absätze bleiben vorbehalten.
-2
-Ihr Gehalt per 1. Januar 2007 entspricht dem in Klasse 4 Stufe 9 der Sondergehaltsskala festgesetzten Betrag, erhöht um das 13. Monatsgehalt.
-3
-Per 1. Januar 2007 wird der Anteil der Austrittsleistung, den die Kantonsrichter seit ihrem Amtsantritt mit ihren Pensionskassenbeiträgen gebildet haben, dem Staat ausbezahlt. Der allfällige Restbetrag wird zugunsten der
-Kantonsrichter in eine andere anerkannte Vorsorgeform gemäss BVG eingezahlt.
-4
-Die Artikel 7 und 12 dieses Gesetzes gelten für sie jedoch ab dem Inkrafttreten. Ab dem 1. Januar 2007 gelten für sie auch die Artikel 10 Abs. 1 und 2,
-11 Abs. 3, 13 und 20.
-5
-Artikel 6 dieses Gesetzes mit der Änderung gemäss Gesetz vom 4. Oktober
-2016 gilt für alle Kantonsrichter ab Inkrafttreten dieser Änderung.
-Art. 28a
+<sup>1</sup> Die Staatsräte und Oberamtmänner, die bei Inkrafttreten des Gesetzes bereits im Amt sind, unterstehen bis Ende der laufenden Legislaturperiode den vor dem Datum des Inkrafttretens geltenden Bestimmungen. Die Artikel 7, 12 und 18 dieses Gesetzes gelten für sie jedoch ab dem Inkrafttreten.
 
-… (gegenstandslos gewordenes Übergangsrecht)
+<sup>2</sup> Ab der nächsten Legislaturperiode, das heisst ab dem 1. Januar 2007, sind die Staatsräte und Oberamtmänner nach Absatz 1 diesem Gesetz unterstellt. Der Pensionsanspruch, den sie bis dahin nach dem alten Gesetz erworben haben, ist ihnen jedoch garantiert.
 
-Art. 29
-Inkrafttreten
-1
-Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 2)
+<sup>3</sup> Per 1. Januar 2007 wird der Anteil der Austrittsleistung, den die Staatsräte seit ihrem Amtsantritt mit ihren Pensionskassenbeiträgen gebildet haben, dem Staat ausbezahlt. Der allfällige Restbetrag wird zugunsten der Staatsräte in eine andere anerkannte Vorsorgeform gemäss BVG eingezahlt.
 
-2)
+<sup>4</sup> Per 1. Januar 2007 fallen den Oberamtmännern ihre gesamten Austrittsleistungen zu und werden ihnen ausbezahlt.
 
-Datum des Inkrafttretens: 1. September 2004 (StRB 17.08.2004).
+###### Art. 28 Übergangsbestimmungen – Kantonsrichter
 
-10
+<sup>1</sup> Die Kantonsrichter, die bei Inkrafttreten des Gesetzes bereits im Amt sind, unterstehen weiterhin den vor dem Inkrafttreten geltenden Bestimmungen; die folgenden Absätze bleiben vorbehalten.
 
-122.1.3
+<sup>2</sup> Ihr Gehalt per 1. Januar 2007 entspricht dem in Klasse 4 Stufe 9 der Sondergehaltsskala festgesetzten Betrag, erhöht um das 13. Monatsgehalt.
 
-Staatsräte, Gehälter und berufliche Vorsorge – G
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-15.06.2004
-26.06.2006
-26.06.2006
-26.06.2006
-08.01.2008
-08.01.2008
-08.10.2013
-04.10.2016
-04.10.2016
+<sup>3</sup> Per 1. Januar 2007 wird der Anteil der Austrittsleistung, den die Kantonsrichter seit ihrem Amtsantritt mit ihren Pensionskassenbeiträgen gebildet haben, dem Staat ausbezahlt. Der allfällige Restbetrag wird zugunsten der Kantonsrichter in eine andere anerkannte Vorsorgeform gemäss BVG eingezahlt.
 
-Berührtes Element
-Erlass
-Abschnitt 1
-Art. 1
-Art. 1a
-Art. 1
-Art. 4
-Art. 28a
-Art. 6
-Art. 28
+<sup>4</sup> Die Artikel 7 und 12 dieses Gesetzes gelten für sie jedoch ab dem Inkrafttreten. Ab dem 1. Januar 2007 gelten für sie auch die Artikel 10 Abs. 1 und 2, 11 Abs. 3, 13 und 20.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
+<sup>5</sup> Artikel 6 dieses Gesetzes mit der Änderung gemäss Gesetz vom 4. Oktober 2016 gilt für alle Kantonsrichter ab Inkrafttreten dieser Änderung.
 
-Inkrafttreten
-01.09.2004
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2017
-01.01.2017
+###### Art. 28a … (gegenstandslos gewordenes Übergangsrecht)
 
-Quelle (ASF seit 2002)
+###### Art. 28b Übergangsrecht zur Änderung vom 23. März 2021 – Grundsatz
+
+<sup>1</sup> Die Staatsräte und Oberamtmänner, die vor der Rekonstituierung des Staatsrats nach den Gesamterneuerungswahlen 2021 bereits pensioniert oder im Amt waren, unterstehen den Bestimmungen, die vor dem Inkrafttreten der Änderung vom 23. März 2021 dieses Gesetzes gelten. Die Artikel 26 und 27 bleiben vorbehalten.
+
+###### Art. 28c Übergangsrecht zur Änderung vom 23. März 2021 – Verwaltung und Meldepflicht
+
+<sup>1</sup> Artikel 22i Abs. 2 und 3, so wie er mit Gesetz vom 23. März 2021 geändert wurde, gilt für alle Personen, die in Anwendung dieses Gesetzes einen Leistungsanspruch haben.
+
+###### Art. 29 Inkrafttreten
+
+<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^4]
+
 2004_075
-2006_058
-2006_058
-2006_058
-2008_001
-2008_001
-2013_077
-2016_123
-2016_123
 
-Inkrafttreten
-01.09.2004
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2007
-01.01.2008
-01.01.2017
-01.01.2017
-01.01.2014
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-2004_075
-2006_058
-2006_058
-2008_001
-2006_058
-2008_001
-2016_123
-2016_123
-2013_077
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 15.06.2004 | Erlass | Grunderlass | 01.09.2004 | 2004_075 |
+| 26.06.2006 | Abschnitt 1 | geändert | 01.01.2007 | 2006_058 |
+| 26.06.2006 | Art. 1 | geändert | 01.01.2007 | 2006_058 |
+| 26.06.2006 | Art. 1a | eingefügt | 01.01.2007 | 2006_058 |
+| 08.01.2008 | Art. 1 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 4 | geändert | 01.01.2008 | 2008_001 |
+| 08.10.2013 | Art. 28a | eingefügt | 01.01.2014 | 2013_077 |
+| 04.10.2016 | Art. 6 | geändert | 01.01.2017 | 2016_123 |
+| 04.10.2016 | Art. 28 | geändert | 01.01.2017 | 2016_123 |
+| 23.03.2021 | Art. 2 Abs. 1 | geändert | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 3 Abs. 1 | geändert | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Abschnitt 4.1 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 8 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 9 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 10 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 11 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 12 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 13 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Abschnitt 4.2 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 14 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 15 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 16 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 17 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 18 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 19 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Abschnitt 4.3 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 20 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 21 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22 | aufgehoben | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Abschnitt 4.3a | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22a | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22b | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22c | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22d | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22e | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22f | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22g | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22h | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 22i | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 28b | eingefügt | 01.01.2022 | 2021_042 |
+| 23.03.2021 | Art. 28c | eingefügt | 01.01.2022 | 2021_042 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Abschnitt 1
-Art. 1
-Art. 1
-Art. 1a
-Art. 4
-Art. 6
-Art. 28
-Art. 28a
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 15.06.2004 | 01.09.2004 | 2004_075 |
+| Abschnitt 1 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 1 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 1 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 1a | eingefügt | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 2 Abs. 1 | geändert | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 3 Abs. 1 | geändert | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 4 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 6 | geändert | 04.10.2016 | 01.01.2017 | 2016_123 |
+| Abschnitt 4.1 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 8 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 9 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 10 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 11 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 12 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 13 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Abschnitt 4.2 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 14 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 15 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 16 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 17 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 18 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 19 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Abschnitt 4.3 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 20 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 21 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22 | aufgehoben | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Abschnitt 4.3a | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22a | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22b | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22c | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22d | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22e | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22f | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22g | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22h | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 22i | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 28 | geändert | 04.10.2016 | 01.01.2017 | 2016_123 |
+| Art. 28a | eingefügt | 08.10.2013 | 01.01.2014 | 2013_077 |
+| Art. 28b | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
+| Art. 28c | eingefügt | 23.03.2021 | 01.01.2022 | 2021_042 |
 
-Beschluss
-15.06.2004
-26.06.2006
-26.06.2006
-08.01.2008
-26.06.2006
-08.01.2008
-04.10.2016
-04.10.2016
-08.10.2013
-
-11
+[^1]: Anmerkung des Autors: Die in diesem Gesetz verwendeten Personenbezeichnungen gelten gleichermassen für Männer und Frauen.
+[^2]: Heute: Amt für Personal und Organisation.
+[^3]: Heute: Kantonale Steuerverwaltung.
+[^4]: Datum des Inkrafttretens: 1. September 2004 (StRB 17.08.2004).
