@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208384/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/222514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 
-Texte en vigueur
-Dernières modifications au 31 août 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement d’application de la loi
 sur le tourisme
@@ -44,9 +45,11 @@ loi).
 Art. 2(11)
 
 Titre II
-Chapitre I
 
 Organisme chargé du tourisme
+
+Chapitre I
+
 (16)
 
 Fondation Genève Tourisme & Congrès
@@ -68,13 +71,16 @@ restauration, du voyage, du commerce et des autres secteurs de l'économie genev
 promotion touristique.(24)
 5 La notion d'experts de la promotion comprend les personnes ayant exercé des activités relatives à
 l'organisation d'événements, au développement de la notoriété et de l’image ou à la diffusion d'informations. (24)
-Art. 4(24) Rapport de gestion
+Art. 4(24)
+
+Rapport de gestion
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 En application de l'article 3, alinéa 4, de la loi, le conseil de fondation adresse au Conseil d'Etat un rapport de
 gestion détaillé de l'année écoulée au plus tard le 30 juin. Le Conseil d'Etat transmet ce rapport au Grand
 Conseil pour information.
-silgeneve, 1
-
-rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 Art. 5
 Affectation des subventions
 Les subventions de l’Etat, de la Ville et des autres communes intéressées sont affectées à la promotion du
@@ -143,15 +149,15 @@ Art. 12
 Secteurs géographiques et localisation(11)
 1 Le canton de Genève est divisé en deux secteurs A et B en vue de la perception de la taxe de promotion du
 tourisme prévue par l'article 25 de la loi.(11)
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 2 La taxe de promotion du tourisme fait l'objet de taxations différenciées selon le secteur géographique, à
+
 l'exception des activités économiques visées par l'article 26, alinéa 3 du présent règlement.(11)
 3 Le périmètre du secteur A figure sur les plans annexés au présent règlement et qui en font partie intégrante. (1)
 4 Le secteur B comprend le reste du canton de Genève (y compris Céligny).
-silgeneve, 2
-
-rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 5 Lorsque la limite du secteur A se recoupe avec une voie publique, les deux côtés de celle-ci sont inclus dans
-
 ce secteur.
 6 Le Conseil d’Etat peut revoir tous les 2 ans le périmètre du secteur A, après avoir consulté les associations
 professionnelles concernées.(1)
@@ -234,21 +240,24 @@ etc.)
 750 fr.
 21° Coutelleries, ménage, arts de la table, broderies
 750 fr.
-22° Pharmacies-parfumeries
-750 fr.
-23° Supermarchés et hypermarchés
-750 fr.
-24° Téléphones (fixes, mobiles)
-750 fr.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
+22°
+23°
+24°
 25°
 26°
 27°
 28°
 29°
 
+Pharmacies-parfumeries
+750 fr.
+Supermarchés et hypermarchés
+750 fr.
+Téléphones (fixes, mobiles)
+750 fr.
 Magasins de fourrures
 750 fr.
 Parfumeries
@@ -258,8 +267,8 @@ Appareils audiovisuels et photographie
 Horlogerie, bijouterie et orfèvrerie, de luxe
 3 000 fr.
 Habillement, chaussures et maroquinerie, de luxe
-3 000 fr.
 (grandes marques)
+3 000 fr.
 3 Les activités économiques suivantes sont taxées quelle que soit leur localisation géographique : (11)
 30° Eventaires et forains
 100 fr.
@@ -270,19 +279,19 @@ Habillement, chaussures et maroquinerie, de luxe
 33° Taxis (indépendants)
 200 fr.
 34° Location de véhicules (avec ou sans
+200 fr.
 chauffeur)
-200 fr.
 35° Louages de bateaux, d'embarcations de loisir
-200 fr.
 et de cycles
+200 fr.
 36° Musées privés
 200 fr.
 37° Galeries de tableaux, antiquaires et objets
-400 fr.
 d'art
+400 fr.
 38° Organisation de spectacles, manifestations et
-0 fr.(28)
 concerts
+400 fr.(30)
 39° Stations-service (sans magasins)
 400 fr.
 40° Campings et auberges de jeunesse
@@ -290,8 +299,8 @@ concerts
 41° Taxis (garages, sociétés)
 500 fr.
 42° Agences de voyage (tourisme réceptif
-600 fr.
 uniquement)
+600 fr.
 43° Cinémas (complexes multi-salles)
 750 fr.
 44° Stations-service (avec magasins)
@@ -303,8 +312,8 @@ uniquement)
 47° Enseignement supérieur et écoles privées
 pratiquant l’internat, les cours de vacances
 ou l’enseignement dans le domaine du
-1 000 fr.
 tourisme
+1 000 fr.
 48° Cabarets et dancings
 1 500 fr.
 49° Tour-opérateurs et organisation d'excursions
@@ -314,15 +323,15 @@ tourisme
 51° Cliniques privées
 2 000 fr.
 52° Sociétés de location de véhicules et
-2 000 fr.
 autocaristes
+2 000 fr.
 53° Exploitation de parkings
 2 000 fr.
 54° Exploitation d'un centre d'expositions et/ou
-0 fr.(28)
 de congrès
+2 000 fr.(30)
 55° Transport aérien et compagnies aériennes
-0 fr.(28)
+2 000 fr.(30)
 56° Banques
 2 000 fr.
 57° Magasins situés dans les hôtels
@@ -334,18 +343,19 @@ de congrès
 60° Agences d'accompagnement
 2 000 fr.
 61° Grands magasins
-0 fr.(28)
+3 000 fr.(30)
 62° Casinos et salons de jeux
-0 fr.(28)
+3 000 fr.(30)
 63° Centres commerciaux
 3 000 fr.
+Source SILGENEVE PUBLIC, 4
+
+rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 4 Les activités économiques exercées à l'intérieur des centres commerciaux sont soumises aux taxes prévues
+
 aux alinéas 2 et 3, quelle que soit leur localisation.(11)
 Art. 26A(11) Cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service
 restreint(18)
-silgeneve, 4
-
-rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 Les établissements publics (cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service
 restreint) sont taxés de la manière suivante :(18)
 a) Zone A
@@ -357,17 +367,17 @@ Taille de l’entreprise ou de la succursale
 Le montant de la taxe de base est multiplié par les coefficients suivants, en fonction de l'effectif du personnel
 de l'entreprise ou de la succursale concernée :
 a) de 1 à 5 personnes :
-0(27)
+0,25(30)
 b) de 6 à 10 personnes :
-0(27)
+0,5(30)
 c) de 11 à 20 personnes :
-0(27)
+1(30)
 d) de 21 à 30 personnes :
-0(27)
+1,5(30)
 e) de 31 à 50 personnes :
-0(27)
+2(30)
 f) de 51 à 100 personnes :
-0(27)
+2,5(30)
 g) plus de 100 personnes :
 6
 Art. 27A(11) Etablissements d'hébergement
@@ -380,15 +390,15 @@ conteste sa classification.(24)
 4 La taxe de base par chambre due par les établissements d'hébergement, quelle que soit leur localisation est
 fixée comme suit :
 a) 1 étoile :
-20 fr.
+10 fr.
 b) 2 étoiles :
-40 fr.
+20 fr.
 c) 3 étoiles :
-60 fr.
+30 fr.
 d) 4 étoiles :
-80 fr.
+40 fr.
 e) 5 étoiles :
-130 fr.(24)
+65 fr.(30)
 Art. 27B(11) Activités conjointes
 Lorsque plusieurs activités économiques sont pratiquées conjointement, le montant de la taxe la plus élevée
 est retenu.
@@ -409,18 +419,19 @@ Montant
 2 La réclamation du débiteur qui conteste le montant de la taxe de promotion du tourisme qui lui est réclamée
 doit porter l’indication des motifs invoqués et être accompagnée de toutes les pièces justificatives probantes. (19)
 Assujettissement
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 3 Le débiteur qui conteste son assujettissement à la taxe de promotion du tourisme doit prouver, avec indication
+
 des motifs et production des pièces justificatives utiles, que lui ou son entreprise n’entretiennent aucune relation
 commerciale, directe ou indirecte, avec des personnes résidant hors du canton de Genève. (19)
 4 L’autorité de perception rend une décision après avoir recueilli le préavis du département. (19)
 Irrecevabilité
 5 Les réclamations non motivées ou non accompagnées de pièces justificatives sont déclarées irrecevables. (11)
-silgeneve, 5
-
-rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 Frais administratifs
 6 L’autorité de perception indemnise le département des frais administratifs générés par son activité de préavis
-
 en lui reversant une part correspondante du montant obtenu pour la couverture des frais de perception des
 taxes de séjour et de promotion du tourisme.(19)
 
@@ -478,17 +489,15 @@ Sommation
 La sommation prévue à l’article 29, alinéa 1, de la loi est adressée au débiteur qui n’a pas retourné les formules
 ou fourni les renseignements et pièces justificatives nécessaires dans les délais impartis, par pli recommandé
 et à ses frais.
+Source SILGENEVE PUBLIC, 6
+
+rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 Art. 36
 Taxation d’office
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications
 ou justificatifs demandés, l'autorité de perception procède à la taxation d’office sur la base de tous les indices
 concluants dont il a connaissance.(11)
-
-silgeneve, 6
-
-rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 2 Dans ce cas, la taxation est définitive pour une année et n’est susceptible d’aucun recours, à moins que le
-
 débiteur ne prouve qu’il a été empêché de remettre les formules de décompte ou de déclaration, ou de répondre,
 par force majeure.
 3 Si le débiteur ne remet pas les formules, pour une année, la taxation établie sur la base des formules de
@@ -496,7 +505,6 @@ l’année précédente est majorée, au maximum, de 10% sans recours.
 4 Si le débiteur ne remet pas de formules pendant plusieurs années consécutives, la taxation précédente est
 majorée, au minimum, chaque année d’un quart, sans recours, jusqu’à ce que le débiteur remette une formule
 de décompte ou de déclaration.
-Art. 36A(11)
 
 Titre VI
 
@@ -512,7 +520,6 @@ en vigueur de la modification.
 Modifications du 24 juillet 2013
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et
 dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand Conseil et du Conseil d’Etat.
-Annexes
 
 RSG
 
@@ -590,7 +597,7 @@ vigueur
 18.05.2010
 
 18.05.2010
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE I 1 60.01: Règlement d’application de la loi sur le tourisme (RTour)
 13. n.t. : rectification selon 7C/1, B 2 05
@@ -619,6 +626,9 @@ a. : 9
 28. n.t. : 26/3 38°, 26/3 54°, 26/3 55°, 26/3
 61°, 26/3 62°
 29. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+30. n.t. : 26/3 38°, 26/3 54°, 26/3 55°, 26/3
+61°, 26/3 62°, 27/a, 27/b, 27/c, 27/d,
+27/e, 27/f, 27A/4
 
 31.08.2010
 
@@ -667,7 +677,9 @@ a. : 9
 01.01.2021
 
 31.08.2021
+12.01.2022
 
 31.08.2021
+01.01.2022
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
