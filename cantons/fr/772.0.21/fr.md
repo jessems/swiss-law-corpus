@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "772.0.21"
 title: "Reglement über die Elektrizitätsversorgung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/772.0.21/versions/5397/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/772.0.21/versions/7729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6561"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'approvisionnement en énergie électrique
 
 (RAEE)
 
-du 25.11.2014 (version entrée en vigueur le 01.01.2015)
+du 25.11.2014 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,16 +35,7 @@ Arrête:
 
 ###### Art. 3 Répartition des aires de desserte
 
-<sup>1</sup> Les entreprises d'approvisionnement opérant sur le territoire cantonal se voient attribuer les aires de desserte comme il suit:
-
-| Entreprises | Communes |
-|---|---|
-| Groupe E SA | Alterswil, Arconciel, Attalens, Auboranges, Autafond, Autigny, Avry, Barberêche, Bas-Intyamon, Bas-Vully, Belfaux, Billens-Hennens, Bösingen, Bossonnens, La Brillaz, Broc, Brünisried, Bussy, Châbles, Chapelle (Glâne), Le Châtelard, Châtel-Saint-Denis, Châtillon, Châtonnaye, Cheiry, Chénens, Chésopelloz, Cheyres, Corminbœuf, Corpataux-Magnedens, Corserey, Cottens, Courgevaux, Courlevon, Courtepin, Cressier, Cugy, Delley-Portalban, Domdidier, Dompierre, Düdingen, Ecublens, Ependes, Estavayer-le-Lac, Farvagny, Ferpicloz, Fétigny, Le Flon, Fräschels, Fribourg/Freiburg, Galmiz, Gempenach, Giffers, Givisiez, Le Glèbe, Gletterens, Grandvillard, Granges, Granges-Paccot, Grangettes, Greng, Grolley, Gruyères, Gurmels (sans Wallenbuch), Hauterive (FR), Hauteville, Haut-Intyamon, Haut-Vully, Heitenried, Jeuss, Kerzers, Kleinbösingen, La Folliaz, Léchelles, Lully, Lurtigen, Marly, Marsens, Massonnens, Matran, Ménières, Mézières, Misery-Courtion, Montagny, Montet, Les Montets, Morens, Le Mouret, Murist, Neyruz, Noréaz, Nuvilly, Oberschrot, Le Pâquier, Pierrafortscha, Plaffeien, Plasselb, Pont-en-Ogoz, Ponthaux, Pont-la-Ville, Prez-vers-Noréaz, Rechthalten, Remaufens, Ried bei Kerzers, La Roche, Romont, Rossens, Rue, Rueyres-les-Prés, Russy, Saint-Aubin, Saint-Martin, Sâles, Salvenach, St. Antoni, St. Silvester, St. Ursen, Schmitten, Semsales, Senèdes, Sévaz, Siviriez, La Sonnaz, Sorens, Surpierre, Tafers, Tentlingen, Torny, Treyvaux, Ueberstorf, Ulmiz, Ursy, Vallon, Vaulruz, Vernay, La Verrerie, Villarepos, Villarsel-sur-Marly, Villars-sur-Glâne, Villaz-Saint-Pierre, Villeneuve, Villorsonnens, Vuadens, Vuisternens-devant-Romont, Vuisternens-en-Ogoz, Wallenried, Wünnewil-Flamatt, Zumholz |
-| Gruyère Energie SA | Botterens, Bulle, Châtel-sur-Montsalvens, Corbières, Crésuz, Echarlens, Morlon, Riaz, Val-de-Charmey |
-| Services industriels de Morat | Meyriez, Muntelier, Murten/Morat |
-| EW Jaun Energie AG | Jaun |
-| Romande Energie SA | Prévondavaux, Vuissens |
-| BKW FMB Energie SA | Wallenbuch (commune de Gurmels) |
+<sup>1</sup> Les entreprises d'approvisionnement opérant sur le territoire cantonal se voient attribuer les aires de desserte conformément à l'Annexe 1.
 
 <sup>2</sup> Les zones d'exception répertoriées au sens de l'article 8 LAEE restent réservées.
 
@@ -79,6 +70,200 @@ Arrête:
 
 <sup>1</sup> Ce règlement entre en vigueur le 1<sup>er</sup> janvier 2015.
 
+# A1 ANNEXE 1 – Répartition des aires de desserte (art. 3)
+
+###### Art. A1-1
+
+<sup>1</sup> L'aire de desserte de Groupe E SA se compose des communes et secteurs suivants:
+
+| Groupe E SA |
+|---|
+| Alterswil (commune de Tafers) |
+| Arconciel (commune de Bois-d'Amont) |
+| Attalens |
+| Auboranges |
+| Autafond (commune de Belfaux) |
+| Autigny |
+| Avry |
+| Barberêche (Commune de Courtepin) |
+| Bas-Intyamon |
+| Bas-Vully (commune de Mont-Vully) |
+| Belfaux (sans Autafond) |
+| Billens-Hennens |
+| Bösingen |
+| Bossonnens |
+| Broc |
+| Brünisried |
+| Bussy (commune d'Estavayer) |
+| Châbles (commune de Cheyres-Châbles) |
+| Chapelle |
+| Châtel-Saint-Denis |
+| Châtillon |
+| Châtonnaye |
+| Cheiry (commune de Surpierre) |
+| Chénens |
+| Chésopelloz (commune de Corminboeuf) |
+| Cheyres (commune de Cheyres-Châbles) |
+| Clavaleyres (commune de Murten) |
+| Corminboeuf (sans Chésopelloz) |
+| Corpataux-Magnedens (commune de Gibloux) |
+| Corserey (commune de Prez) |
+| Cottens |
+| Courgevaux |
+| Courlevon (commune de Murten) |
+| Courtepin (sans Barberêche, Villarepos, Wallenried) |
+| Cressier |
+| Cugy |
+| Delley-Portalban |
+| Domdidier (commune de Belmont-Broye) |
+| Dompierre (commune de Belmont-Broye) |
+| Düdingen |
+| Ecublens |
+| Ependes (commune de Bois-d'Amont) |
+| Estavayer-le-Lac (commune d'Estavayer) |
+| Farvagny (commune de Gibloux) |
+| Ferpicloz |
+| Fétigny |
+| Fräschels |
+| Fribourg |
+| Galmiz (commune de Murten) |
+| Gempenach (commune de Murten) |
+| Giffers |
+| Givisiez |
+| Gletterens |
+| Grandvillard |
+| Granges |
+| Granges-Paccot |
+| Grangettes |
+| Greng |
+| Grolley |
+| Gruyères |
+| Gurmels (sans Wallenbuch) |
+| Hauterive |
+| Hauteville |
+| Haut-Intyamon |
+| Haut-Vully (commune de Mont-Vully) |
+| Heitenried |
+| Jaun |
+| Jeuss (commune de Murten) |
+| Kerzers |
+| Kleinbösingen |
+| La Brillaz |
+| La Folliaz (commune de Villaz) |
+| La Roche |
+| La Sonnaz |
+| La Verrerie |
+| Le Châtelard |
+| Le Flon |
+| Le Glèbe (commune de Gibloux) |
+| Le Mouret |
+| Le Pâquier |
+| Léchelles (commune de Belmont-Broye) |
+| Les Montets |
+| Lully |
+| Lurtigen (commune de Murten) |
+| Marly |
+| Marsens |
+| Massonnens |
+| Matran |
+| Ménières |
+| Mézières |
+| Misery-Courtion |
+| Montagny |
+| Montet |
+| Morens (commune d'Estavayer) |
+| Murist (commune d'Estavayer) |
+| Neyruz |
+| Noréaz (commune de Prez) |
+| Nuvilly |
+| Oberschrot (commune de Plaffeien) |
+| Pierrafortscha |
+| Plaffeien (sans Oberschrot, Zumholz) |
+| Plasselb |
+| Pont-en-Ogoz |
+| Ponthaux |
+| Pont-la-Ville |
+| Prez-vers-Noréaz (commune de Prez) |
+| Rechthalten |
+| Remaufens |
+| Ried bei Kerzers |
+| Romont |
+| Rossens (commune de Gibloux) |
+| Rue |
+| Rueyres-les-Prés (commune d'Estavayer) |
+| Russy (commune de Belmont-Broye) |
+| Saint-Aubin |
+| Saint-Martin |
+| Sâles |
+| Salvenach (commune de Murten) |
+| Schmitten |
+| Semsales |
+| Senèdes (commune de Bois-d'Amont) |
+| Sévaz |
+| Siviriez |
+| Sorens |
+| St. Antoni (commune de Tafers) |
+| St. Silvester |
+| St. Ursen |
+| Surpierre (sans Cheiry, Villeneuve) |
+| Tafers (sans Alterswil, St. Antoni) |
+| Tentlingen |
+| Torny |
+| Treyvaux |
+| Ueberstorf |
+| Ulmiz |
+| Ursy |
+| Vallon |
+| Vaulruz |
+| Vernay (commune d'Estavayer) |
+| Villarepos (commune de Courtepin) |
+| Villarsel-sur-Marly |
+| Villars-sur-Glâne |
+| Villaz-Saint-Pierre (commune de Villaz) |
+| Villeneuve (commune de Surpierre) |
+| Villorsonnens |
+| Vuadens |
+| Vuisternens-devant-Romont |
+| Vuisternens-en-Ogoz (commune de Gibloux) |
+| Wallenried (commune de Courtepin) |
+| Wünnewil-Flamatt |
+| Zumholz (commune de Plaffeien) |
+
+<sup>2</sup> L'aire de desserte de Gruyère Energie SA se compose des communes et secteurs suivants:
+
+| Gruyère Energie SA |
+|---|
+| Botterens |
+| Bulle |
+| Châtel-sur-Montsalvens |
+| Corbières |
+| Crésuz |
+| Echarlens |
+| Morlon |
+| Riaz |
+| Val-de-Charmey |
+
+<sup>3</sup> L'aire de desserte de Industrielle Betriebe Murten se compose des communes et secteurs suivants:
+
+| Industrielle Betriebe Murten |
+|---|
+| Meyriez |
+| Muntelier |
+| Murten (sans Clavaleyres, Courlevon, Galmiz, Gempenach, Jeuss, Lurtigen, Salvenach) |
+
+<sup>4</sup> L'aire de desserte de Romande Energie SA se compose des communes et secteurs suivants:
+
+| Romande Energie SA |
+|---|
+| Prévondavaux |
+| Vuissens (commune d'Estavayer) |
+
+<sup>5</sup> L'aire de desserte de BKW Energie SA se compose du secteur suivant:
+
+| BKW Energie SA |
+|---|
+| Wallenbuch (commune de Gurmels) |
+
 2014_090
 
 # Tableau des modifications – Par date d'adoption
@@ -86,9 +271,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 25.11.2014 | Acte | acte de base | 01.01.2015 | 2014_090 |
+| 06.02.2023 | Art. 3 | modifié | 01.01.2022 | 2023_010 |
+| 06.02.2023 | Section A1 | introduit | 01.01.2022 | 2023_010 |
+| 06.02.2023 | Art. A1-1 | introduit | 01.01.2022 | 2023_010 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 25.11.2014 | 01.01.2015 | 2014_090 |
+| Art. 3 | modifié | 06.02.2023 | 01.01.2022 | 2023_010 |
+| Section A1 | introduit | 06.02.2023 | 01.01.2022 | 2023_010 |
+| Art. A1-1 | introduit | 06.02.2023 | 01.01.2022 | 2023_010 |

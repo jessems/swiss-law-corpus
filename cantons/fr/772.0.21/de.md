@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "772.0.21"
 title: "Reglement über die Elektrizitätsversorgung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/772.0.21/versions/5397/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/772.0.21/versions/7729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6561"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Elektrizitätsversorgung
 
 (EVR)
 
-vom 25.11.2014 (Fassung in Kraft getreten am 01.01.2015)
+vom 25.11.2014 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,16 +35,7 @@ beschliesst:
 
 ###### Art. 3 Zuteilung der Netzgebiete
 
-<sup>1</sup> Die Netzgebiete werden wie folgt den auf dem Kantonsgebiet tätigen Versorgungsunternehmen zugeteilt:
-
-| Unternehmen | Gemeinden |
-|---|---|
-| Groupe E AG | Alterswil, Arconciel, Attalens, Auboranges, Autafond, Autigny, Avry, Barberêche, Bas-Intyamon, Bas-Vully, Belfaux, Billens-Hennens, Bösingen, Bossonnens, La Brillaz, Broc, Brünisried, Bussy, Châbles, Chapelle (Glâne), Le Châtelard, Châtel-Saint-Denis, Châtillon, Châtonnaye, Cheiry, Chénens, Chésopelloz, Cheyres, Corminbœuf, Corpataux-Magnedens, Corserey, Cottens, Courgevaux, Courlevon, Courtepin, Cressier, Cugy, Delley-Portalban, Domdidier, Dompierre, Düdingen, Ecublens, Ependes, Estavayer-le-Lac, Farvagny, Ferpicloz, Fétigny, Le Flon, Fräschels, Fribourg/Freiburg, Galmiz, Gempenach, Giffers, Givisiez, Le Glèbe, Gletterens, Grandvillard, Granges, Granges-Paccot, Grangettes, Greng, Grolley, Gruyères, Gurmels (ohne Wallenbuch), Hauterive (FR), Hauteville, Haut-Intyamon, Haut-Vully, Heitenried, Jeuss, Kerzers, Kleinbösingen, La Folliaz, Léchelles, Lully, Lurtigen, Marly, Marsens, Massonnens, Matran, Ménières, Mézières, Misery-Courtion, Montagny, Montet, Les Montets, Morens, Le Mouret, Murist, Neyruz, Noréaz, Nuvilly, Oberschrot, Le Pâquier, Pierrafortscha, Plaffeien, Plasselb, Pont-en-Ogoz, Ponthaux, Pont-la-Ville, Prez-vers-Noréaz, Rechthalten, Remaufens, Ried bei Kerzers, La Roche, Romont, Rossens, Rue, Rueyres-les-Prés, Russy, Saint-Aubin, Saint-Martin, Sâles, Salvenach, St. Antoni, St. Silvester, St. Ursen, Schmitten, Semsales, Senèdes, Sévaz, Siviriez, La Sonnaz, Sorens, Surpierre, Tafers, Tentlingen, Torny, Treyvaux, Ueberstorf, Ulmiz, Ursy, Vallon, Vaulruz, Vernay, La Verrerie, Villarepos, Villarsel-sur-Marly, Villars-sur-Glâne, Villaz-Saint-Pierre, Villeneuve, Villorsonnens, Vuadens, Vuisternens-devant-Romont, Vuisternens-en-Ogoz, Wallenried, Wünnewil-Flamatt, Zumholz |
-| Gruyère Energie SA | Botterens, Bulle, Châtel-sur-Montsalvens, Corbières, Crésuz, Echarlens, Morlon, Riaz, Val-de-Charmey |
-| Industrielle Betriebe Murten | Meyriez, Muntelier, Murten/Morat |
-| EW Jaun Energie AG | Jaun |
-| Romande Energie SA | Prévondavaux, Vuissens |
-| BKW Energie AG | Wallenbuch (Gemeinde Gurmels) |
+<sup>1</sup> Die Netzgebiete werden gemäss Anhang 1 den auf dem Kantonsgebiet tätigen Versorgungsunternehmen zugeteilt.
 
 <sup>2</sup> Die registrierten Sonderzonen gemäss Artikel 8 EVG bleiben vorbehalten.
 
@@ -79,6 +70,200 @@ beschliesst:
 
 <sup>1</sup> Dieses Reglement tritt am 1. Januar 2015 in Kraft.
 
+# A1 ANHANG 1 – Zuteilung der Netzgebiete (Art. 3)
+
+###### Art. A1-1
+
+<sup>1</sup> Das Netzgebiet der Groupe E AG setzt sich aus den folgenden Gemeinden und Sektoren zusammen:
+
+| Groupe E AG |
+|---|
+| Alterswil (Gemeinde Tafers) |
+| Arconciel (Gemeinde Bois-d'Amont) |
+| Attalens |
+| Auboranges |
+| Autafond (Gemeinde Belfaux) |
+| Autigny |
+| Avry |
+| Barberêche (Gemeinde Courtepin) |
+| Bas-Intyamon |
+| Bas-Vully (Gemeinde Mont-Vully) |
+| Belfaux (ohne Autafond) |
+| Billens-Hennens |
+| Bösingen |
+| Bossonnens |
+| Broc |
+| Brünisried |
+| Bussy (Gemeinde Estavayer) |
+| Châbles (Gemeinde Cheyres-Châbles) |
+| Chapelle |
+| Châtel-Saint-Denis |
+| Châtillon |
+| Châtonnaye |
+| Cheiry (Gemeinde Surpierre) |
+| Chénens |
+| Chésopelloz (Gemeinde Corminboeuf) |
+| Cheyres (Gemeinde Cheyres-Châbles) |
+| Clavaleyres (Gemeinde Murten) |
+| Corminboeuf (ohne Chésopelloz) |
+| Corpataux-Magnedens (Gemeinde Gibloux) |
+| Corserey (Gemeinde Prez) |
+| Cottens |
+| Courgevaux |
+| Courlevon (Gemeinde Murten) |
+| Courtepin (ohne Barberêche, Villarepos, Wallenried) |
+| Cressier |
+| Cugy |
+| Delley-Portalban |
+| Domdidier (Gemeinde Belmont-Broye) |
+| Dompierre (Gemeinde Belmont-Broye) |
+| Düdingen |
+| Ecublens |
+| Ependes (Gemeinde Bois-d'Amont) |
+| Estavayer-le-Lac (Gemeinde Estavayer) |
+| Farvagny (Gemeinde Gibloux) |
+| Ferpicloz |
+| Fétigny |
+| Fräschels |
+| Freiburg |
+| Galmiz (Gemeinde Murten) |
+| Gempenach (Gemeinde Murten) |
+| Giffers |
+| Givisiez |
+| Gletterens |
+| Grandvillard |
+| Granges |
+| Granges-Paccot |
+| Grangettes |
+| Greng |
+| Grolley |
+| Gruyères |
+| Gurmels (ohne Wallenbuch) |
+| Hauterive |
+| Hauteville |
+| Haut-Intyamon |
+| Haut-Vully (Gemeinde Mont-Vully) |
+| Heitenried |
+| Jaun |
+| Jeuss (Gemeinde Murten) |
+| Kerzers |
+| Kleinbösingen |
+| La Brillaz |
+| La Folliaz (Gemeinde Villaz) |
+| La Roche |
+| La Sonnaz |
+| La Verrerie |
+| Le Châtelard |
+| Le Flon |
+| Le Glèbe (Gemeinde Gibloux) |
+| Le Mouret |
+| Le Pâquier |
+| Léchelles (Gemeinde Belmont-Broye) |
+| Les Montets |
+| Lully |
+| Lurtigen (Gemeinde Murten) |
+| Marly |
+| Marsens |
+| Massonnens |
+| Matran |
+| Ménières |
+| Mézières |
+| Misery-Courtion |
+| Montagny |
+| Montet |
+| Morens (Gemeinde Estavayer) |
+| Murist (Gemeinde Estavayer) |
+| Neyruz |
+| Noréaz (Gemeinde Prez) |
+| Nuvilly |
+| Oberschrot (Gemeinde Plaffeien) |
+| Pierrafortscha |
+| Plaffeien (ohne Oberschrot, Zumholz) |
+| Plasselb |
+| Pont-en-Ogoz |
+| Ponthaux |
+| Pont-la-Ville |
+| Prez-vers-Noréaz (Gemeinde Prez) |
+| Rechthalten |
+| Remaufens |
+| Ried bei Kerzers |
+| Romont |
+| Rossens (Gemeinde Gibloux) |
+| Rue |
+| Rueyres-les-Prés (Gemeinde Estavayer) |
+| Russy (Gemeinde Belmont-Broye) |
+| Saint-Aubin |
+| Saint-Martin |
+| Sâles |
+| Salvenach (Gemeinde Murten) |
+| Schmitten |
+| Semsales |
+| Senèdes (Gemeinde Bois-d'Amont) |
+| Sévaz |
+| Siviriez |
+| Sorens |
+| St. Antoni (Gemeinde Tafers) |
+| St. Silvester |
+| St. Ursen |
+| Surpierre (ohne Cheiry, Villeneuve) |
+| Tafers (ohne Alterswil, St. Antoni) |
+| Tentlingen |
+| Torny |
+| Treyvaux |
+| Ueberstorf |
+| Ulmiz |
+| Ursy |
+| Vallon |
+| Vaulruz |
+| Vernay (Gemeinde Estavayer) |
+| Villarepos (Gemeinde Courtepin) |
+| Villarsel-sur-Marly |
+| Villars-sur-Glâne |
+| Villaz-Saint-Pierre (Gemeinde Villaz) |
+| Villeneuve (Gemeinde Surpierre) |
+| Villorsonnens |
+| Vuadens |
+| Vuisternens-devant-Romont |
+| Vuisternens-en-Ogoz (Gemeinde Gibloux) |
+| Wallenried (Gemeinde Courtepin) |
+| Wünnewil-Flamatt |
+| Zumholz (Gemeinde Plaffeien) |
+
+<sup>2</sup> Das Netzgebiet der Gruyère Energie SA setzt sich aus den folgenden Gemeinden und Sektoren zusammen:
+
+| Gruyère Energie SA |
+|---|
+| Botterens |
+| Bulle |
+| Châtel-sur-Montsalvens |
+| Corbières |
+| Crésuz |
+| Echarlens |
+| Morlon |
+| Riaz |
+| Val-de-Charmey |
+
+<sup>3</sup> Das Netzgebiet der Industriellen Betriebe Murten setzt sich aus den folgenden Gemeinden und Sektoren zusammen:
+
+| Industrielle Betriebe Murten |
+|---|
+| Meyriez |
+| Muntelier |
+| Murten (ohne Clavaleyres, Courlevon, Galmiz, Gempenach, Jeuss, Lurtigen, Salvenach) |
+
+<sup>4</sup> Das Netzgebiet der Romande Energie SA setzt sich aus den folgenden Gemeinden und Sektoren zusammen:
+
+| Romande Energie SA |
+|---|
+| Prévondavaux |
+| Vuissens (Gemeinde Estavayer) |
+
+<sup>5</sup> Das Netzgebiet der BKW Energie AG besteht aus dem folgenden Sektor:
+
+| BKW Energie AG |
+|---|
+| Wallenbuch (Gemeinde Gurmels) |
+
 2014_090
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -86,9 +271,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 25.11.2014 | Erlass | Grunderlass | 01.01.2015 | 2014_090 |
+| 06.02.2023 | Art. 3 | geändert | 01.01.2022 | 2023_010 |
+| 06.02.2023 | Abschnitt A1 | eingefügt | 01.01.2022 | 2023_010 |
+| 06.02.2023 | Art. A1-1 | eingefügt | 01.01.2022 | 2023_010 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.11.2014 | 01.01.2015 | 2014_090 |
+| Art. 3 | geändert | 06.02.2023 | 01.01.2022 | 2023_010 |
+| Abschnitt A1 | eingefügt | 06.02.2023 | 01.01.2022 | 2023_010 |
+| Art. A1-1 | eingefügt | 06.02.2023 | 01.01.2022 | 2023_010 |
