@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordonnance du 11 novembre 2020 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2021-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210602/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210602-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection civile
 
 (OPCi)
 
-du 11 novembre 2020 (Etat le 2 juin 2021)
+du 11 novembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1261,7 +1261,7 @@ Annexe 3
 
 ## Données personnelles
 
-- 1. Numéro d’assuré AVS, nouveau
+- 1. Numéro AVS, nouveau
 - 2. Numéro AVS, ancien
 - 3. Nom
 - 4. Prénoms
