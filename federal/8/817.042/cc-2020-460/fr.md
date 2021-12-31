@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordonnance du 27 mai 2020 sur l'exécution de la législation sur les denrées alimentaires (OELDAl)"
 short: "OELDAl"
 lang: "fr"
-version: "2021-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20211123/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20211123-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution de la législation sur les denrées alimentaire
 
 (OELDAl)
 
-du 27 mai 2020 (Etat le 23 novembre 2021)
+du 27 mai 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -331,11 +331,11 @@ En cas de contestation d’un jouet, les autorités cantonales d’exécution co
 
 ###### Art. 23 Autorités d’exécution
 
-<sup>1</sup> L’Administration fédérale des douanes (AFD) procède aux contrôles officiels des denrées alimentaires, des objets usuels, des matières premières, des produits intermédiaires, des produits semi-finis, des produits de base et des substances destinées à la production de denrées alimentaires qui sont importés, en transit ou exportés.
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^23] procède aux contrôles officiels des denrées alimentaires, des objets usuels, des matières premières, des produits intermédiaires, des produits semi-finis, des produits de base et des substances destinées à la production de denrées alimentaires qui sont importés, en transit ou exportés.
 
-<sup>2</sup> Dans le cadre de son activité de contrôle, elle peut demander le concours des autorités cantonales d’exécution compétentes.
+<sup>2</sup> Dans le cadre de son activité de contrôle, il peut demander le concours des autorités cantonales d’exécution compétentes.
 
-<sup>3</sup> Dans des cas particuliers, notamment quand l’inspection de denrées alimentaires ou d’objets usuels nécessite des analyses de laboratoire ou soulève des questions complexes, l’AFD et le service vétérinaire de frontière peuvent déléguer leur activité de contrôle, y compris l’échantillonnage, aux autorités cantonales d’exécution.
+<sup>3</sup> Dans des cas particuliers, notamment quand l’inspection de denrées alimentaires ou d’objets usuels nécessite des analyses de laboratoire ou soulève des questions complexes, l’OFDF et le service vétérinaire de frontière peuvent déléguer leur activité de contrôle, y compris l’échantillonnage, aux autorités cantonales d’exécution.
 
 <sup>4</sup> Dans les cas visés à l’al. 3, la tâche de l’autorité cantonale d’exécution consiste à définir les paramètres à analyser, à prendre la décision définitive, à ordonner les mesures nécessaires et à percevoir les émoluments.
 
@@ -353,38 +353,38 @@ Les contrôles officiels doivent inclure:
 
 ###### Art. 25 Annonce
 
-L’AFD peut annoncer les importations, les transits et les exportations de marchandises aux autorités cantonales d’exécution.
+L’OFDF peut annoncer les importations, les transits et les exportations de marchandises aux autorités cantonales d’exécution.
 
 ###### Art. 26 Renseignements
 
-L’AFD communique à l’OSAV, à sa demande, les informations de taxation douanière nécessaires à l’exécution de la présente ordonnance.
+L’OFDF communique à l’OSAV, à sa demande, les informations de taxation douanière nécessaires à l’exécution de la présente ordonnance.
 
 ### Section 2 Importation
 
 ###### Art. 27 Contrôle des marchandises
 
-<sup>1</sup> À l’importation, l’AFD contrôle par sondage si les marchandises sont conformes aux exigences de la législation sur les denrées alimentaires.
+<sup>1</sup> À l’importation, l’OFDF contrôle par sondage si les marchandises sont conformes aux exigences de la législation sur les denrées alimentaires.
 
 <sup>2</sup> Le contrôle de marchandises doit avoir lieu sur un site pourvu des équipements de contrôle adéquats et qui permette de procéder dûment aux contrôles physiques, de prélever un nombre d’échantillons adapté à la gestion des risques et de manipuler les denrées alimentaires dans des conditions d’hygiène irréprochables.
 
 ###### Art. 28 Échantillonnage
 
-<sup>1</sup> L’AFD peut prélever des échantillons.
+<sup>1</sup> L’OFDF peut prélever des échantillons.
 
 <sup>2</sup>
 
-L’OSAV peut s’adresser à l’AFD pour:
+L’OSAV peut s’adresser à l’OFDF pour:
 
 - a. lui demander le prélèvement d’échantillons de marchandises déterminées;
 - b. lui ordonner de transmettre les échantillons de certaines marchandises à un laboratoire spécialisé.
 
-<sup>3</sup> Si l’activité de contrôle visée à l’art. 23, al. 3, lui est déléguée, l’AFD envoie les échantillons à l’autorité d’exécution du canton de destination des marchandises.
+<sup>3</sup> Si l’activité de contrôle visée à l’art. 23, al. 3, lui est déléguée, l’OFDF envoie les échantillons à l’autorité d’exécution du canton de destination des marchandises.
 
 <sup>4</sup> Au demeurant, le prélèvement d’échantillons est effectué conformément aux art. 47 à 58.
 
 ###### Art. 29 Contestations
 
-<sup>1</sup> L’AFD ou les autorités cantonales d’exécution contestent les marchandises qui ne sont pas conformes à la législation suisse sur les denrées alimentaires et prennent les mesures nécessaires.
+<sup>1</sup> L’OFDF ou les autorités cantonales d’exécution contestent les marchandises qui ne sont pas conformes à la législation suisse sur les denrées alimentaires et prennent les mesures nécessaires.
 
 <sup>2</sup> Elles communiquent par écrit à la personne assujettie à l’obligation de déclarer les raisons de la contestation, le type de mesures prises et le montant des émoluments visés à l’art. 58 LDAl.
 
@@ -394,7 +394,7 @@ L’OSAV peut s’adresser à l’AFD pour:
 
 <sup>1</sup>
 
-L’AFD peut prendre les mesures suivantes:
+L’OFDF peut prendre les mesures suivantes:
 
 - a. transmettre les marchandises contestées, pour examen approfondi, à l’autorité cantonale d’exécution; la personne assujettie à l’obligation de déclarer est tenue d’acheminer les marchandises à l’autorité cantonale d’exécution, sans les modifier, dans un délai déterminé, à ses risques et à ses propres frais;
 - b. enjoindre à la personne assujettie à l’obligation de déclarer de mettre à la disposition de l’autorité cantonale d’exécution les marchandises contestées ou échantillonnées; la personne assujettie à l’obligation de déclarer doit alors acheminer les marchandises à son domicile dans un délai déterminé, à ses risques et à ses propres frais, et les y tenir à la disposition de l’autorité cantonale d’exécution, sans les modifier;
@@ -418,13 +418,13 @@ Lorsque des marchandises contestées sont transmises pour contrôle approfondi �
 
 ###### Art. 31 Documents d’accompagnement manquants
 
-<sup>1</sup> Lors de la taxation douanière, l’AFD vérifie les documents d’accompagnement requis visés à l’art. 86, al. 2, ODAlOUs[^23].
+<sup>1</sup> Lors de la taxation douanière, l’OFDF vérifie les documents d’accompagnement requis visés à l’art. 86, al. 2, ODAlOUs[^24].
 
 <sup>2</sup> Les lots pour lesquels des documents d’accompagnement requis visés à l’art. 86, al. 2, ODAlOUs font défaut lors de l’importation peuvent être refoulés à la frontière conformément aux exigences de l’art. 30, al. 1, let. c.
 
 ###### Art. 32 Interdiction d’importation
 
-L’AFD exécute les interdictions d’importation édictées par l’OSAV.
+L’OFDF exécute les interdictions d’importation édictées par l’OSAV.
 
 ### Section 3 Transit
 
@@ -472,7 +472,7 @@ Elles peuvent, sur demande, faire dépendre l’octroi de l’attestation visée
 
 <sup>1</sup> Conformément aux règles et conditions fixées dans les annexes 2 et 3, l’OSAV procède, au moment de l’importation et du transit aériens, à des contrôles renforcés de certaines denrées alimentaires provenant de certains pays et des denrées alimentaires composées qui contiennent ces denrées.
 
-<sup>2</sup> Sur la base de la notification préalable avec le DSCE en vertu de l’art. 90 ODAlOUs[^24], l’OSAV décide sous 24 heures si le contrôle renforcé est limité à un contrôle des documents au sens de l’art. 38, al. 1, let. a, ou si un contrôle au sens de l’art. 38, al. 1, let. b, doit avoir lieu. Le responsable du lot est informé immédiatement de la décision.
+<sup>2</sup> Sur la base de la notification préalable avec le DSCE en vertu de l’art. 90 ODAlOUs[^25], l’OSAV décide sous 24 heures si le contrôle renforcé est limité à un contrôle des documents au sens de l’art. 38, al. 1, let. a, ou si un contrôle au sens de l’art. 38, al. 1, let. b, doit avoir lieu. Le responsable du lot est informé immédiatement de la décision.
 
 <sup>3</sup> Les échantillons commerciaux, échantillons de laboratoire, articles d’exposition et lots expédiés à des fins scientifiques ne sont pas soumis aux contrôles renforcés dans la mesure où leur poids brut est inférieur à 30 kg.
 
@@ -490,7 +490,7 @@ Les contrôles renforcés sont les suivants:
   - 1. le contrôle d’identité, et
   - 2. le contrôle physique de la marchandise, y compris prélèvements d’échantillons et analyses de laboratoire.
 
-<sup>2</sup> L’OSAV charge le responsable du lot de faire analyser l’échantillon au sens de l’al. 1, let. b, ch. 2, dans un laboratoire accrédité selon la norme SN EN ISO/CEI 17025:2018 «Exigences générales concernant la compétence des laboratoires d´étalonnages et d´essais»[^25], en fonction du risque et selon les procédures d’analyses fixées dans les annexes 2 et 3.
+<sup>2</sup> L’OSAV charge le responsable du lot de faire analyser l’échantillon au sens de l’al. 1, let. b, ch. 2, dans un laboratoire accrédité selon la norme SN EN ISO/CEI 17025:2018 «Exigences générales concernant la compétence des laboratoires d´étalonnages et d´essais»[^26], en fonction du risque et selon les procédures d’analyses fixées dans les annexes 2 et 3.
 
 <sup>3</sup> Les résultats des contrôles physiques doivent être mis à disposition des autorités aussi rapidement que possible.
 
@@ -560,11 +560,11 @@ Les cantons gèrent ou mandatent comme laboratoire officiel un laboratoire qui:
 - b. dispose d’un personnel dûment qualifié, formé et expérimenté en nombre suffisant;
 - c. garantit que les tâches qui lui sont confiées au titre de laboratoire officiel sont effectuées en toute impartialité et en l’absence de tout conflit d’intérêts en ce qui concerne l’exercice de ses tâches en qualité de laboratoire officiel;
 - d. peut rendre dans les délais impartis les résultats des analyses, des essais ou des diagnostics portant sur les échantillons prélevés lors de contrôles officiels et d’autres activités officielles, et
-- e. exerce son activité conformément à la norme SN EN ISO/CEI 17025:2018 «Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais»[^26] et est accrédité conformément à cette norme par le Service d’accréditation suisse.
+- e. exerce son activité conformément à la norme SN EN ISO/CEI 17025:2018 «Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais»[^27] et est accrédité conformément à cette norme par le Service d’accréditation suisse.
 
 <sup>2</sup> La portée de l’accréditation d’un laboratoire officiel visée à l’al. 1, let. e , doit inclure les méthodes d’analyse, d’essai ou de diagnostic en laboratoire que doit employer le laboratoire pour les analyses, les essais ou les diagnostics lorsqu’il exerce son activité de laboratoire officiel. Elle peut comprendre une ou plusieurs méthodes d’analyse, d’essai ou de diagnostic en laboratoire, ou des groupes de méthodes.
 
-<sup>3</sup> L’accréditation et l’évaluation des laboratoires d’essais sont régies par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^27].
+<sup>3</sup> L’accréditation et l’évaluation des laboratoires d’essais sont régies par l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^28].
 
 ###### Art. 45 Participation aux essais interlaboratoires comparatifs ou d’aptitude
 
@@ -576,7 +576,7 @@ Les cantons gèrent ou mandatent comme laboratoire officiel un laboratoire qui:
 
 <sup>1</sup> Les méthodes contraignantes pour le prélèvement d’échantillons, les analyses, les essais et les diagnostics dans le cadre des contrôles officiels sont fixées à l’annexe 5.
 
-<sup>2</sup> Si aucune méthode donnée n’est définie, les laboratoires officiels emploient dans le cadre des examens officiels des méthodes pertinentes, publiées ou reprises par des organisations reconnues à l’échelon international telles que *l’Organisation internationale de normalisation*(ISO)[^28] ou le *Codex Alimentarius*[^29]<sup>.</sup>
+<sup>2</sup> Si aucune méthode donnée n’est définie, les laboratoires officiels emploient dans le cadre des examens officiels des méthodes pertinentes, publiées ou reprises par des organisations reconnues à l’échelon international telles que *l’Organisation internationale de normalisation*(ISO)[^29] ou le *Codex Alimentarius*[^30]<sup>.</sup>
 
 <sup>3</sup>
 
@@ -716,7 +716,7 @@ L’autorité d’exécution informe le laboratoire de toutes les circonstances 
 
 <sup>2</sup> Il peut retirer à tout moment le titre de laboratoire national de référence à un laboratoire qui n’accomplit plus une ou plusieurs de ses tâches, qui ne satisfait plus à une ou plusieurs exigences posées ou qui ne respecte plus une ou plusieurs de ses obligations.
 
-<sup>3</sup> Il publie sur Internet la liste des laboratoires nationaux de référence[^30].
+<sup>3</sup> Il publie sur Internet la liste des laboratoires nationaux de référence[^31].
 
 ###### Art. 60 Exigences applicables aux laboratoires nationaux de référence
 
@@ -761,7 +761,7 @@ Les laboratoires nationaux de référence doivent satisfaire aux exigences suiva
 
 <sup>4</sup> L’OSAV et la Direction générale des douanes organisent un programme commun de formation pour les personnes chargées des contrôles à la frontière. Ils veillent à ce que les matières enseignées dans ces cours correspondent à l’état le plus récent de la technique et des connaissances scientifiques.
 
-<sup>5</sup> Les personnes chargées du contrôle des établissements de découpe soumis à autorisation en vertu de l’art. 21 ODAlOUs[^31] doivent être titulaires d’un certificat de capacité de vétérinaire officiel au sens de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^32].
+<sup>5</sup> Les personnes chargées du contrôle des établissements de découpe soumis à autorisation en vertu de l’art. 21 ODAlOUs[^32] doivent être titulaires d’un certificat de capacité de vétérinaire officiel au sens de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^33].
 
 ###### Art. 63 Financement
 
@@ -788,7 +788,7 @@ Toute personne souhaitant exercer une des fonctions suivantes doit posséder un 
 
 <sup>1</sup> Une commission d’examen (CE) en matière de contrôle des denrées alimentaires est créée.
 
-<sup>2</sup> La CE est une commission extraparlementaire au sens de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^33].
+<sup>2</sup> La CE est une commission extraparlementaire au sens de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^34].
 
 ###### Art. 66 Tâches et compétences
 
@@ -947,7 +947,7 @@ Elle comprend les matières suivantes:
 - b. microbiologie des denrées alimentaires, hygiène des denrées alimentaires et hygiène d’établissement;
 - c. connaissance des marchandises et technologie des denrées alimentaires;
 - d. étiquetage et publicité relative aux denrées alimentaires et aux objets usuels;
-- e. appréciation de l’autocontrôle, y compris des bonnes pratiques de fabrication, principes HACCP conformément au *Codex Alimentarius*[^34];
+- e. appréciation de l’autocontrôle, y compris des bonnes pratiques de fabrication, principes HACCP conformément au *Codex Alimentarius*[^35];
 - f. inspections d’établissements, formation au service externe, prélèvements officiels d’échantillons;
 - g. fondements de l’analyse.
 
@@ -955,7 +955,7 @@ Elle comprend les matières suivantes:
 
 <sup>4</sup> L’inscription à la formation doit être adressée à l’OSAV.
 
-<sup>5</sup> Les émoluments perçus pour la formation sont calculés selon l’annexe 4, ch. 4.1.[^35]
+<sup>5</sup> Les émoluments perçus pour la formation sont calculés selon l’annexe 4, ch. 4.1.[^36]
 
 ### Section 3 Examen et diplôme
 
@@ -1067,9 +1067,9 @@ L’activité de chimiste cantonal requiert:
 Constitue une preuve de la formation théorique préalable:
 
 - a. un *Bachelor of Science* dans un domaine des sciences naturelles, ou
-- b. un diplôme selon la loi du 23 juin 2006 sur les professions médicales[^36].
+- b. un diplôme selon la loi du 23 juin 2006 sur les professions médicales[^37].
 
-<sup>2</sup> Le diplôme visé à l’al. 1, let. a, doit avoir été délivré par une haute école au sens de l’art. 2, al. 2, de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^37] ou par une haute école étrangère accréditée ou reconnue par l’État.
+<sup>2</sup> Le diplôme visé à l’al. 1, let. a, doit avoir été délivré par une haute école au sens de l’art. 2, al. 2, de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^38] ou par une haute école étrangère accréditée ou reconnue par l’État.
 
 <sup>3</sup> Exceptionnellement, d’autres diplômes de *bachelor* peuvent aussi constituer une preuve de la formation théorique préalable. L’OSAV décide de la reconnaissance sur proposition de la CE.
 
@@ -1181,7 +1181,7 @@ Les autorités cantonales d’exécution traitent les données personnelles:
 - a. qui sont collectées lors du contrôle des établissements du secteur alimentaire et du secteur des objets usuels;
 - b. qui leur sont transmises par une autre autorité d’exécution.
 
-<sup>3</sup> L’AFD traite les données personnelles nécessaires au contrôle de l’importation, du transit et de l’exportation des denrées alimentaires et des objets usuels.
+<sup>3</sup> L’OFDF traite les données personnelles nécessaires au contrôle de l’importation, du transit et de l’exportation des denrées alimentaires et des objets usuels.
 
 <sup>4</sup> L’OSAV traite les données personnelles nécessaires pour remplir ses tâches de coordination d’exécution, d’octroi des autorisations, d’analyse des risques, d’information de la population et celles nécessaires à la maîtrise des situations d’urgence ou de crise.
 
@@ -1220,7 +1220,7 @@ Les autorités cantonales d’exécution échangent des données personnelles lo
 
 <sup>1</sup>
 
-L’OSAV, l’AFD et les autorités cantonales d’exécution échangent des données personnelles:
+L’OSAV, l’OFDF et les autorités cantonales d’exécution échangent des données personnelles:
 
 - a. pour maîtriser les situations d’urgence et les crises;
 - b. lorsqu’il y a péril en la demeure;
@@ -1231,7 +1231,7 @@ L’OSAV, l’AFD et les autorités cantonales d’exécution échangent des don
 
 Pour la mise en œuvre des objectifs fixés par la législation sur les denrées alimentaires, les autorités cantonales d’exécution déclarent à l’Office fédéral de l’agriculture les cas de tromperie concernant:
 
-- a. les désignations protégées de produits agricoles et de produits agricoles transformés visés aux art. 14 à16*a* et 63 de la loi du 29 avril 1998 sur l’agriculture (LAgr)[^38];
+- a. les désignations protégées de produits agricoles et de produits agricoles transformés visés aux art. 14 à16*a* et 63 de la loi du 29 avril 1998 sur l’agriculture (LAgr)[^39];
 - b. les désignations de produits agricoles protégées par un traité international conclu avec la Suisse;
 - c. la déclaration des méthodes de production interdites en Suisse conformément à l’art. 18 LAgr.
 
@@ -1255,7 +1255,7 @@ Les autorités fédérales, les autorités cantonales d’exécution et les tier
 - b. qu’un établissement ne respecte pas les exigences de la législation sur les denrées alimentaires;
 - c.
   qu’une des désignations ou la déclaration suivantes ne répondent pas aux exigences des ordonnances correspondantes ou du traité international concerné:
-  - 1. une désignation protégée de produits agricoles et de produits agricoles transformés au sens des art. 14 à 16a et 63 LAgr[^39],
+  - 1. une désignation protégée de produits agricoles et de produits agricoles transformés au sens des art. 14 à 16a et 63 LAgr[^40],
   - 2. une désignation de produits agricoles protégée par un traité international conclu avec la Suisse,
   - 3. la déclaration des méthodes de production interdites en Suisse conformément à l’art. 18 LAgr.
 
@@ -1282,7 +1282,7 @@ L’OSAV échange des données personnelles avec les autorités compétentes d�
 
 <sup>2</sup> Les données personnelles sont détruites après 10 ans, dans la mesure où elles ne sont plus nécessaires à l’accomplissement des tâches légales. Dans tous les cas, elles sont détruites ou anonymisées au plus tard 30 ans après leur collecte.
 
-<sup>3</sup> La loi fédérale du 26 juin 1998 sur l’archivage[^40] et les législations cantonales en la matière demeurent réservées.
+<sup>3</sup> La loi fédérale du 26 juin 1998 sur l’archivage[^41] et les législations cantonales en la matière demeurent réservées.
 
 ## Chapitre 2 Traitement de données aux fins d’analyse des risques
 
@@ -1326,7 +1326,7 @@ Les données anonymisées traitées dans un but d’analyse des risques peuvent 
 
 <sup>3</sup> Lorsqu’elles sollicitent des prestations en leur propre faveur, les autorités fédérales, les autorités cantonales et les autorités communales sont exonérées de tout émolument dans la mesure où elles accordent la réciprocité.
 
-<sup>4</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^41] s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
+<sup>4</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^42] s’appliquent pour autant que la présente ordonnance n’en dispose autrement.
 
 ###### Art. 109 Calcul des émoluments
 
@@ -1334,9 +1334,9 @@ Les émoluments perçus pour les contrôles officiels et les prestations ainsi q
 
 ###### Art. 110 Débours
 
-Sont réputés débours les frais supplémentaires afférant à un contrôle ou à une prestation donnée. Outre les frais visés à l’art. 6, al. 2, de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^42], il s’agit notamment:
+Sont réputés débours les frais supplémentaires afférant à un contrôle ou à une prestation donnée. Outre les frais visés à l’art. 6, al. 2, de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^43], il s’agit notamment:
 
-- a. des indemnités au sens des art. 8*l*à 8*t* OLOGA[^43];
+- a. des indemnités au sens des art. 8*l*à 8*t* OLOGA[^44];
 - b. des frais occasionnés par l’administration de la preuve ou par des analyses spécifiques.
 
 ###### Art. 111 Encaissement
@@ -1361,7 +1361,7 @@ Ils perçoivent des émoluments dans les limites suivantes:
 
 <sup>4</sup> Les cantons ne perçoivent pas d’émoluments dans les cas où la contestation repose sur des faits de peu de gravité.
 
-<sup>5</sup> Les cantons perçoivent toujours des émoluments pour le contrôle officiel des ateliers de découpe qui nécessitent une autorisation en vertu de l’art. 21 ODAlOUs[^44]. Ces émoluments sont calculés selon le principe de l’al. 3.
+<sup>5</sup> Les cantons perçoivent toujours des émoluments pour le contrôle officiel des ateliers de découpe qui nécessitent une autorisation en vertu de l’art. 21 ODAlOUs[^45]. Ces émoluments sont calculés selon le principe de l’al. 3.
 
 <sup>6</sup> Les prestations spéciales et autres contrôles qui sont effectués sur demande et qui occasionnent un surcroît de travail dépassant le cadre des contrôles ordinaires font l’objet d’émoluments calculés selon le principe de l’al. 3.
 
@@ -1389,13 +1389,13 @@ L’OSAV est l’autorité compétente pour l’octroi d’autorisations aux aut
 
 ###### Art. 116 Abrogation d’un autre acte
 
-L’ordonnance du 16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires[^45] est abrogée.
+L’ordonnance du 16 décembre 2016 sur l’exécution de la législation sur les denrées alimentaires[^46] est abrogée.
 
 ###### Art. 117 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^46]
+...[^47]
 
 ###### Art. 118 Dispositions transitoires
 
@@ -1429,7 +1429,7 @@ Annexe 2
 
 # Denrées alimentaires d’origine non animale provenant de certains pays, temporairement soumises à des contrôles renforcés en vertu des art. 37 à 43
 
-- 1. Ensemble des denrées alimentaires figurant à l’annexe I du règlement d’exécution (UE) 2019/1793[^47].
+- 1. Ensemble des denrées alimentaires figurant à l’annexe I du règlement d’exécution (UE) 2019/1793[^48].
 - 2. Les procédures d’échantillonnage et les méthodes d’analyses sont régies par l’annexe III du règlement d’exécution, dans la mesure où l’annexe I du règlement d’exécution y renvoie.
 
 Annexe 3
@@ -1438,7 +1438,7 @@ Annexe 3
 
 # Denrées alimentaires d’origine non animale provenant de certains pays, dont l’importation est soumise à des contrôles renforcés avec conditions supplémentaires en vertu des art. 37 à 43, en raison d’un risque de contamination par des mycotoxines, par des résidus de pesticides ou en raison d’un risque de contamination microbienne
 
-- 1. Ensemble des denrées alimentaires figurant à l’annexe II, tableau 1, du règlement d’exécution (UE) 2019/1793[^48], à l’exception de de la gomme de guar originaire d’Inde.
+- 1. Ensemble des denrées alimentaires figurant à l’annexe II, tableau 1, du règlement d’exécution (UE) 2019/1793[^49], à l’exception de de la gomme de guar originaire d’Inde.
 - 2. Denrées alimentaires composées au sens de l’annexe II, tableau 2, énumérées à l’annexe II, tableau 1, du règlement d’exécution, en raison d’un risque de contamination par les mycotoxines et contenant plus de 20 % de la denrée alimentaire concernée dans le tableau 1.
 - 3. Les procédures d’échantillonnage et les méthodes d’analyses sont régies par l’annexe III du règlement d’exécution, dans la mesure où l’annexe II du règlement d’exécution y renvoie.
 
@@ -1462,7 +1462,7 @@ Annexe 4
 
 |  | Francs |  |  |
 |---|---|---|---|
-| 2.1 | Autorisations selon les art. 17, 29, 31, 35, 38 et 50 <br>ODAlOUs[^49] |  | 200–50 000 |
+| 2.1 | Autorisations selon les art. 17, 29, 31, 35, 38 et 50 <br>ODAlOUs[^50] |  | 200–50 000 |
 | 2.2 | Autorisations selon les dispositions du DFI sur les nouvelles sortes de denrées alimentaires |  | 200–50 000 |
 
 ## 3. Examens
@@ -1498,16 +1498,16 @@ Annexe 5
 
 | Analyte(s) | Produit | Méthode |
 |---|---|---|
-| Nitrate | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006[^50] |
-| Mycotoxines | toutes denrées alimentaires | conformément aux annexes I et II au règlement (CE) n° 401/2006 de la Commission du 23 février 2006[^51] |
-| Arsenic (inorganique), plomb, cadmium, mercure et étain (inorganique) | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007[^52] |
+| Nitrate | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006[^51] |
+| Mycotoxines | toutes denrées alimentaires | conformément aux annexes I et II au règlement (CE) n° 401/2006 de la Commission du 23 février 2006[^52] |
+| Arsenic (inorganique), plomb, cadmium, mercure et étain (inorganique) | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007[^53] |
 | 3-monochloro-propane-1,2-<br>diol et esters d’acides gras de glycidol | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 |
-| Dioxines et PCB | toutes denrées alimentaires | conformément aux annexes I à IV au règlement (UE) 2017/644 de la Commission du 5 avril 2017[^53] |
+| Dioxines et PCB | toutes denrées alimentaires | conformément aux annexes I à IV au règlement (UE) 2017/644 de la Commission du 5 avril 2017[^54] |
 | Hydrocarbures aromatiques polycycliques | toutes denrées alimentaires | conformément à l’annexe au règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 |
-| Acide érucique | toutes denrées alimentaires | conformément à l’annexe au règlement (UE) 2015/705 de la Commission du 30 avril 2015[^54] |
+| Acide érucique | toutes denrées alimentaires | conformément à l’annexe au règlement (UE) 2015/705 de la Commission du 30 avril 2015[^55] |
 | Atropine et scopolamine | toutes denrées alimentaires | conformément à l’annexe 1, partie J au règlement (CE) n° 401/2006 de la Commission du 23 février 2006 |
-| Toxines microbiennes en vertu de l’annexe 9 à l’OCont | toutes denrées alimentaires | conformément à l’annexe III au règlement (UE) n° 2074/2005 de la Commission du 5 décembre 2005[^55] |
-| Divers contaminants | gélatine et collagène | conformément à la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10), de novembre 2018[^56] |
+| Toxines microbiennes en vertu de l’annexe 9 à l’OCont | toutes denrées alimentaires | conformément à l’annexe III au règlement (UE) n° 2074/2005 de la Commission du 5 décembre 2005[^56] |
+| Divers contaminants | gélatine et collagène | conformément à la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10), de novembre 2018[^57] |
 
 Annexe 6
 
@@ -1530,7 +1530,7 @@ Annexe 6
   - k. linéarité;
   - l. incertitude de mesure;
   - m. autres critères pouvant être retenus selon les besoins.
-- 2. Les valeurs caractérisant la précision visée au ch. 1, let. e, sont obtenues grâce à un essai interlaboratoires mené selon un protocole admis sur le plan international pour ce type d’essai [par ex., ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»[^57]] ou basées sur des tests de conformité à d’éventuels critères de performance établis pour les méthodes d’analyse.
+- 2. Les valeurs caractérisant la précision visée au ch. 1, let. e, sont obtenues grâce à un essai interlaboratoires mené selon un protocole admis sur le plan international pour ce type d’essai [par ex., ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»[^58]] ou basées sur des tests de conformité à d’éventuels critères de performance établis pour les méthodes d’analyse.
 - 3. Les valeurs de la répétabilité et de la reproductibilité au sens du ch. 1, let. f et g, sont exprimées sous une forme reconnue sur le plan international [par ex., intervalles de confiance de 95 %, tels que définis dans la norme ISO 5725, Application des méthodes statistiques, «Exactitude (justesse et fidélité) des résultats et méthodes de mesure»].
 - 4. Les résultats de l’essai interlaboratoires sont rendus publics ou accessibles sans restriction.
 - 5. La préférence doit être accordée aux méthodes d’analyse uniformément applicables à divers groupes de produits plutôt qu’aux méthodes applicables uniquement à des produits spécifiques.
@@ -1575,7 +1575,7 @@ Annexe 8
 - 2. coordination des activités des laboratoires officiels avec pour objectif d’harmoniser et d’améliorer les méthodes d’analyse, d’essai ou de diagnostic en laboratoire et leur utilisation;
 - 3. organisation, le cas échéant, d’essais interlaboratoires ou d’essais d’aptitude entre les laboratoires officiels, prise de mesures consécutives adaptées après de tels essais et notification des résultats de ces essais et des mesures consécutives à l’OSAV;
 - 4. garantie de transfert à l’OSAV et aux laboratoires officiels des informations collectées auprès du laboratoire de référence de l’Union européenne;
-- 5. soutien scientifique et technique de l’OSAV dans le domaine d’activité, dans le cadre de la mise en œuvre du plan de contrôle national et des programmes de contrôle coordonnés et adoptés en vertu de l’art. 18 OPCNP[^58];
+- 5. soutien scientifique et technique de l’OSAV dans le domaine d’activité, dans le cadre de la mise en œuvre du plan de contrôle national et des programmes de contrôle coordonnés et adoptés en vertu de l’art. 18 OPCNP[^59];
 - 6. validation, le cas échéant, des réactifs et des lots de réactifs, gestion et mise à jour des listes des substances de référence et des réactifs disponibles, ainsi que des fabricants et fournisseurs de ces substances et réactifs;
 - 7. organisation de sessions d’échange d’expériences et, si nécessaire, de formations destinées au personnel des laboratoires officiels;
 - 8. le cas échéant, soutien de l’OSAV dans le diagnostic des foyers de maladies et zoonoses d’origine alimentaire, ainsi que, pour les lots non conformes aux prescriptions, dans l’étude des isolats d’agents pathogènes dans le cadre de la confirmation du diagnostic, de la caractérisation et de la classification taxonomique.
@@ -1617,39 +1617,40 @@ Annexe 9
 [^20]: RS 817.02
 [^21]: RS 916.408
 [^22]: RS 817.02
-[^23]: RS 817.02
+[^23]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
 [^24]: RS 817.02
-[^25]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^26]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^27]: RS 946.512
-[^28]: www.iso.org
-[^29]: www.fao.org/fao-who-codexalimentarius > Textes du Codex > Codes d’usage
-[^30]: www.osav.admin.ch > Aliments et nutrition > Bases légales et documents d’application > Documents d’application > Analyse des denrées alimentaires et des objets usuels > Liste des laboratoires de référence pour la Suisse
-[^31]: RS 817.02
-[^32]: RS 916.402
-[^33]: RS 172.010.1
-[^34]: www.fao.org/fao-who-codexalimentariusError! Hyperlink reference not valid. > Textes du Codex > Code d’usages > Recherche: CXC 1-1969 > CAC/RCP1-1969, Principes généraux d’hygiène alimentaire, modifiés en dernier lieu en 2003
-[^35]: Erratum du 14 juil. 2020, ne concerne que le texte italien (RO 2020 2907).
-[^36]: RS 811.11
-[^37]: RS 414.20
-[^38]: RS 910.1
+[^25]: RS 817.02
+[^26]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^27]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^28]: RS 946.512
+[^29]: www.iso.org
+[^30]: www.fao.org/fao-who-codexalimentarius > Textes du Codex > Codes d’usage
+[^31]: www.osav.admin.ch > Aliments et nutrition > Bases légales et documents d’application > Documents d’application > Analyse des denrées alimentaires et des objets usuels > Liste des laboratoires de référence pour la Suisse
+[^32]: RS 817.02
+[^33]: RS 916.402
+[^34]: RS 172.010.1
+[^35]: www.fao.org/fao-who-codexalimentariusErreur ! Référence de lien hypertexte non valide. > Textes du Codex > Code d’usages > Recherche: CXC 1-1969 > CAC/RCP1-1969, Principes généraux d’hygiène alimentaire, modifiés en dernier lieu en 2003
+[^36]: Erratum du 14 juil. 2020, ne concerne que le texte italien (RO 2020 2907).
+[^37]: RS 811.11
+[^38]: RS 414.20
 [^39]: RS 910.1
-[^40]: RS 152.1
-[^41]: RS 172.041.1
+[^40]: RS 910.1
+[^41]: RS 152.1
 [^42]: RS 172.041.1
-[^43]: RS 172.010.1
-[^44]: RS 817.02
-[^45]: [RO 2017 359, 2018 1251]
-[^46]: Les mod. peuvent être consultées au RO 2020 2465.
-[^47]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1900, JO L 387 du 3.11.2021, p. 78.
-[^48]: Cf. note de bas de page relative à l’annexe 2.
-[^49]: RS 817.02
-[^50]: Règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, JO L 364 du 20.12.2006, p. 25
-[^51]: Règlement (CE) n° 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12, modifié en dernier lieu par le règlement (UE) n° 519/2014, JO L 147 du 17.5.2014, p. 29
-[^52]: Règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en plomb, en cadmium, en mercure, en étain inorganique, en 3-MCPD et en benzo(a)pyrène dans les denrées alimentaires, JO L 88 du 29.3.2007, p. 29, modifié en dernier lieu par le règlement (UE) n° 2016/582, JO L 101 du 16.4.2016, p. 3
-[^53]: Règlement (UE) 2017/644 de la Commission du 5 avril 2017 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en dioxines, en PCB de type dioxine et en PCB autres que ceux de type dioxine de certaines denrées alimentaires et abrogeant le règlement (UE) n° 589/2014, JO L 92 du 6.4.2017, p. 9
-[^54]: Règlement (UE) 2015/705 de la Commission du 30 avril 2015 portant fixation des modes de prélèvement d’échantillons et des critères de performance des méthodes d’analyse pour le contrôle officiel des teneurs en acide érucique dans les denrées alimentaires et abrogeant la directive 80/891/CEE de la Commission, JO L 113 du 1.5.2015, p. 29
-[^55]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le Règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l’organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27, modifié en dernier lieu par le règlement (UE)2019/1139, JO L 180 du 4.7.2019, p. 12
-[^56]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
-[^57]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^58]: RS 817.032
+[^43]: RS 172.041.1
+[^44]: RS 172.010.1
+[^45]: RS 817.02
+[^46]: [RO 2017 359, 2018 1251]
+[^47]: Les mod. peuvent être consultées au RO 2020 2465.
+[^48]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1900, JO L 387 du 3.11.2021, p. 78.
+[^49]: Cf. note de bas de page relative à l’annexe 2.
+[^50]: RS 817.02
+[^51]: Règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, JO L 364 du 20.12.2006, p. 25
+[^52]: Règlement (CE) n° 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12, modifié en dernier lieu par le règlement (UE) n° 519/2014, JO L 147 du 17.5.2014, p. 29
+[^53]: Règlement (CE) n° 333/2007 de la Commission du 28 mars 2007 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en plomb, en cadmium, en mercure, en étain inorganique, en 3-MCPD et en benzo(a)pyrène dans les denrées alimentaires, JO L 88 du 29.3.2007, p. 29, modifié en dernier lieu par le règlement (UE) n° 2016/582, JO L 101 du 16.4.2016, p. 3
+[^54]: Règlement (UE) 2017/644 de la Commission du 5 avril 2017 portant fixation des méthodes de prélèvement et d’analyse d’échantillons à utiliser pour le contrôle des teneurs en dioxines, en PCB de type dioxine et en PCB autres que ceux de type dioxine de certaines denrées alimentaires et abrogeant le règlement (UE) n° 589/2014, JO L 92 du 6.4.2017, p. 9
+[^55]: Règlement (UE) 2015/705 de la Commission du 30 avril 2015 portant fixation des modes de prélèvement d’échantillons et des critères de performance des méthodes d’analyse pour le contrôle officiel des teneurs en acide érucique dans les denrées alimentaires et abrogeant la directive 80/891/CEE de la Commission, JO L 113 du 1.5.2015, p. 29
+[^56]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le Règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l’organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27, modifié en dernier lieu par le règlement (UE)2019/1139, JO L 180 du 4.7.2019, p. 12
+[^57]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
+[^58]: La norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^59]: RS 817.032
