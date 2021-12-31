@@ -3,20 +3,20 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192622/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/222888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
 
-164.100
+Lohn und Entschädigungen
 
-Lohngesetz
+164.100
 
 Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und
 Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2021)
+Vom 18. Januar 1995 (Stand 1. Januar 2022)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -81,9 +81,9 @@ in «HR Basel-Stadt».
 
 1
 
-164.100
+Lohn und Entschädigungen
 
-Lohngesetz
+164.100
 
 3. Abschnitt
 § 5
@@ -165,9 +165,9 @@ Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 
 2
 
-164.100
+Lohn und Entschädigungen
 
-Lohngesetz
+164.100
 
 Aus denselben Gründen können die Departementsvorstehenden ausserordentliche Einstufungen ad
 personam innerhalb der Lohnklassen vornehmen.
@@ -251,11 +251,11 @@ Entsprechende Beschlüsse des Regierungsrates werden der Finanzkommission zur Ke
 
 3
 
-164.100
-
-Lohngesetz
+Lohn und Entschädigungen
 
 § 15a 14)
+
+164.100
 
 Weitere Zulagen
 
@@ -336,11 +336,11 @@ Nach Anhören der Begutachtungskommission der Paritätischen Kommission für Per
 
 4
 
-164.100
-
-Lohngesetz
+Lohn und Entschädigungen
 
 § 21
+
+164.100
 
 Auszahlung des Lohnes
 
@@ -419,9 +419,9 @@ Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
 5
 
-164.100
+Lohn und Entschädigungen
 
-Lohngesetz
+164.100
 
 Als massgebender Jahreslohn gilt der gesetzlich oder vertraglich festgelegte Lohn, zuzüglich allfälliger Schichtzulagen. 27)
 3
@@ -504,9 +504,9 @@ Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
 6
 
-164.100
+Lohn und Entschädigungen
 
-Lohngesetz
+164.100
 
 Wird eine Verzinsung der ordentlichen Sparkapitalien unter dem technischen Zinssatz beschlossen,
 wird diese Minderverzinsung für Versicherte bis 5 Jahre vor dem ordentlichen Rücktrittsalter linear
@@ -579,11 +579,11 @@ Geändert durch Volksabstimmung vom 4. März 2018, in Kraft seit 10. April 2018 
 
 7
 
-164.100
-
-Lohngesetz
+Lohn und Entschädigungen
 
 § 24e 41)
+
+164.100
 
 Versicherung der Magistratspersonen bei der Pensionskasse des Kantons Basel-Stadt
 
@@ -633,7 +633,7 @@ ermächtigen.
 5. Abschnitt : Übergangsordnung, Abänderung anderer Gesetze, Schlussbestimmungen
 § 26 44)
 
-Beamtenstellung
+…
 
 § 27 45)
 
@@ -656,8 +656,7 @@ In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf d
 48)
 49)
 
-Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung und
-einmaliger Verzicht auf den Stufenaufstieg
+…
 
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
@@ -673,23 +672,29 @@ Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
 
 8
 
-164.100
-
-Lohngesetz
+Lohn und Entschädigungen
 
 § 27b 50)
+
+…
+
 § 27c 51)
 
-Aufhebung der Sistierung der Teuerungsausgleichsregelung
+…
 
 § 28 52)
 
-Versicherung der Lohnerhöhung
+…
 
 § 29 53)
+
+…
+
 § 30
 
 Zulagen
+
+164.100
 
 Auf den 1. Juli 1995 fallen sämtliche bisher gemäss den §§ 15 und 18 des Lohngesetzes vom 12. November 1970 bewilligten Zulagen weg. Bisherige Zulagen, die weiterhin bestehen bleiben sollen und
 nicht aufgrund anderer gesetzlicher Bestimmungen gewährt werden, sind vom Regierungsrat, gestützt
@@ -759,9 +764,13 @@ Anhang 1 164.100
 
 Lohngesetz
 
-Anhang 11)
-Lohntabelle gültig ab 1. Januar 2021
-Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. -.25.
+Anhang 1 1)
+Lohntabelle gültig ab 1. Januar 2022
+Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. -.252
+
+1)
+2
+
 Lohnklasse
 
 Jahreslohn
@@ -778,233 +787,231 @@ Fr.
 
 1
 
-38'281.75
+38'782.25
 
-43'504.50
+44'070.00
 
-62'643.75
+63'459.50
 
 2
 
-39'669.50
+40'183.00
 
-45'077.50
+45'662.50
 
-64'912.25
+65'754.00
 
 3
 
-41'132.00
+41'665.00
 
-46'738.25
+47'346.00
 
-67'304.25
+68'178.50
 
 4
 
-42'711.50
+43'267.25
 
-48'535.50
+49'166.00
 
-69'894.50
+70'801.25
 
 5
 
-44'456.75
+45'035.25
 
-50'518.00
+51'174.50
 
-72'748.00
+73'690.50
 
 6
 
-46'397.00
+47'001.50
 
-52'724.75
+53'410.50
 
-75'920.00
+76'911.25
 
 7
 
-48'581.00
+49'211.50
 
-55'204.50
+55'922.75
 
-79'495.00
+80'528.50
 
 8
 
-51'041.25
+51'704.25
 
-57'999.50
+58'753.50
 
-83'518.50
+84'604.00
 
 9
 
-53'807.00
+54'505.75
 
-61'145.50
+61'938.50
 
-88'045.75
+89'193.00
 
 10
 
-56'917.25
+57'655.00
 
-64'678.25
+65'516.75
 
-93'135.25
+94'344.25
 
 11
 
-60'398.00
+61'174.75
 
-68'633.50
+69'517.50
 
-98'832.50
+100'106.50
 
 12
 
-64'291.50
+65'117.00
 
-73'060.00
+73'996.00
 
-105'205.75
+106'554.50
 
 13
 
-68'623.75
+69'494.75
 
-77'980.50
+78'971.75
 
-112'290.75
+113'717.50
 
 14
 
-73'420.75
+74'340.50
 
-83'430.75
+84'480.50
 
-120'139.50
+121'650.75
 
 15
 
-78'715.00
+79'693.25
 
-89'449.75
+90'561.25
 
-128'807.25
+130'406.25
 
 16
 
-84'532.50
+85'566.00
 
-96'060.25
+97'236.75
 
-138'326.50
+140'019.75
 
 17
 
-90'896.00
+91'988.00
 
-103'288.25
+104'529.75
 
-148'736.25
+150'523.75
 
 18
 
-97'818.50
+98'972.25
 
-111'156.50
+112'469.50
 
-160'065.75
+161'954.00
 
 19
 
-105'329.25
+106'548.00
 
-119'694.25
+121'078.75
 
-172'360.50
+174'352.75
 
 20
 
-113'447.75
+114'731.50
 
-128'921.00
+130'377.00
 
-185'643.25
+187'742.75
 
 21
 
-122'183.75
+123'526.00
 
-138'843.25
+140'370.75
 
-199'936.75
+202'133.75
 
 22
 
-131'556.75
+132'964.00
 
-149'496.75
+151'095.75
 
-215'273.50
+217'577.75
 
 23
 
-141'566.75
+143'035.75
 
-160'871.75
+162'539.00
 
-231'653.50
+234'058.50
 
 24
 
-152'220.25
+153'747.75
 
-172'978.00
+174'710.25
 
-249'086.50
+251'585.75
 
 25
 
-163'530.25
+165'106.50
 
-185'828.50
+187'622.50
 
-267'595.25
+270'175.75
 
 26
 
-175'496.75
+177'125.00
 
-199'429.75
+201'279.00
 
-287'176.50
+289'841.50
 
 27
 
-188'132.75
+189'803.25
 
-213'788.25
+215'683.00
 
-307'856.25
+310'586.25
 
 28
 
-201'422.00
+203'121.75
 
-228'887.75
+230'821.50
 
-329'598.75
+332'384.00
 
-1)
-
-Anhang in der Fassung des RRB vom 15. 12. 2020 (in Kraft seit 1. 1. 2021).
-
-1
+Fassung vom 14. 12. 2021, in Kraft seit 1. 1. 2022 (KB 18.12.2021)
+Der Mindestlohn gemäss den Vorgaben des Gesetzes über den kantonalen Mindestlohn (Mindestlohngesetz, MiLoG) vom 13. Januar 2021
+(SG 812.200) geht den Lohnansätzen gemäss Anhang 1 vor.
 
 Lohngesetz
 
@@ -1019,6 +1026,7 @@ Lohngesetz
 Anhang 3 Lohngesetz
 Tabelle 1
 Dauer Ruhegehalt in Jahren
+
 Alter
 beim
 Austritt
@@ -1295,7 +1303,7 @@ und mehr
 
 3.722
 
-3528
+3.528
 
 3.333
 
