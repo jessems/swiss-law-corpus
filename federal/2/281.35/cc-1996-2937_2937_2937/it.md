@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937"
 title: "Ordinanza del 23 settembre 1996 sulle tasse riscosse in applicazione della legge federale sulla esecuzione e sul fallimento (OTLEF)"
 short: "OTLEF"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20190101/it/xml/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20190101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle tasse riscosse in applicazione <br>della legge federale sulla
 
 (OTLEF)
 
-del 23 settembre 1996 (Stato 1° gennaio 2019) (Stato 1° gennaio 2019)
+del 23 settembre 1996 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero
 
@@ -75,17 +75,23 @@ La tassa per la stesura di un atto non espressamente previsto nella presente ord
 - a. 8 franchi per pagina, fino a 20 esemplari;
 - b. 4 franchi per pagina, per ogni ulteriore esemplare.
 
+<sup>1</sup> <sup>bis</sup> Se la stesura di un atto dura più di un’ora, la tassa è aumentata di 40 franchi per ogni mezz’ora supplementare.[^2]
+
 <sup>2</sup> La stesura di documenti concernenti la riscossione o il versamento di denaro e la stesura di copie che rimangono all’ufficio sono esenti da tassa.
 
 <sup>3</sup> L’ufficio può riscuotere una tassa di 2 franchi per ogni fotocopia di atti esistenti.
 
 <sup>4</sup> Per la compilazione di moduli di domanda può essere riscossa una tassa di 5 franchi al massimo.
 
-###### Art. 10[^2] Comunicazioni telefoniche e invii per telefax
+###### Art. 10[^3] Comunicazioni telefoniche e invii per telefax
 
 <sup>1</sup> Per ogni comunicazione telefonica può essere riscossa una tassa di 5 franchi.
 
 <sup>2</sup> Per l’invio di un atto via telefax può essere riscossa una tassa di 1 franco. Se l’atto comprende più di 5 pagine, la tassa è aumentata di 1 franco ogni 5 pagine supplementari.
+
+###### Art. 10<sup>bis</sup>[^4]
+
+Se l’ufficio ha già tentato almeno una volta senza successo di notificare al debitore un precetto esecutivo, un avviso di pignoramento o una comminatoria di fallimento e in seguito il debitore è invitato per scritto a ritirare personalmente il documento presso l’ufficio d’esecuzione, la tassa riscossa per questo invio ammonta a 8 franchi.
 
 ###### Art. 11 Pubblicazioni
 
@@ -99,15 +105,15 @@ La tassa per una pubblicazione è di 40 franchi al massimo; se il tempo impiegat
 
 <sup>3</sup> Se le informazioni sono date per scritto, la tassa è aumentata della tassa prevista nell’articolo 9.
 
-###### Art. 12a[^3] Domanda di informazioni su procedimenti esecutivi
+###### Art. 12a[^5] Domanda di informazioni su procedimenti esecutivi
 
 <sup>1</sup> La tassa forfetaria per un estratto scritto del registro delle esecuzioni è di 17 franchi, indipendentemente dal numero di pagine.
 
 <sup>2</sup> Se l’estratto è inoltrato al richiedente per posta, telefax o posta elettronica, la tassa comprensiva di recapito è di 18 franchi. Se il richiedente desidera un invio raccomandato, la tassa comprensiva di recapito è di 22 franchi.
 
-<sup>3</sup> Per l’estratto scritto del registro delle esecuzioni non è riscossa nessuna tassa se il diritto federale prevede che le autorità giudiziarie e amministrative devono essere informate.[^4]
+<sup>3</sup> Per l’estratto scritto del registro delle esecuzioni non è riscossa nessuna tassa se il diritto federale prevede che le autorità giudiziarie e amministrative devono essere informate.[^6]
 
-###### Art. 12b[^5] Domanda secondo l’articolo 8a capoverso 3 lettera d LEF
+###### Art. 12b[^7] Domanda secondo l’articolo 8a capoverso 3 lettera d LEF
 
 <sup>1</sup> La tassa forfetaria per la domanda secondo l’articolo 8*a* capoverso 3 lettera d LEF ammonta a 40 franchi. Il pagamento della tassa copre tutte le fasi procedurali successive e tutte le spese.
 
@@ -115,7 +121,7 @@ La tassa per una pubblicazione è di 40 franchi al massimo; se il tempo impiegat
 
 ###### Art. 13 Spese in generale
 
-<sup>1</sup> Fatti salvi i capoversi 2 e 3, tutte le spese, come le spese amministrative, le tasse postali e di telecomunicazione, gli onorari dei periti, le spese per l’intervento della polizia e le spese bancarie, devono essere rimborsate. Le spese supplementari occasionate da un invio contro rimborso sono a carico della parte che le ha causate.
+<sup>1</sup> Le spese devono essere rimborsate. Sono considerate spese segnatamente le spese amministrative, le tasse postali e di telecomunicazione, gli onorari dei periti, le spese per l’intervento della polizia e le spese bancarie. Le spese supplementari occasionate da un invio contro rimborso sono a carico della parte che le ha causate.[^8]
 
 <sup>2</sup> Se la notificazione è eseguita dall’ufficio, è dovuto solo l’ammontare delle tasse postali così risparmiate.
 
@@ -125,17 +131,17 @@ Non devono essere rimborsate:
 
 - a. le spese per il materiale e la poligrafia di documenti sottoposti a tassa;
 - b. le spese generali di telecomunicazione;
-- c.[^6] fatto salvo l’articolo 19 capoverso 3, le tasse del conto postale;
-- d. le tasse per l’invio raccomandato in caso di notificazione da parte dell’ufficio di un precetto esecutivo, di un avviso di pignoramento o di una comminatoria di fallimento;
-- e.[^7] le tasse per l’utilizzo del gruppo e-LEF secondo l’articolo 15*a*.
+- c.[^9] fatto salvo l’articolo 19 capoverso 3, le tasse del conto postale;
+- d.[^10] ...
+- e.[^11] le tasse per l’utilizzo del gruppo e-LEF secondo l’articolo 15*a*.
 
-<sup>4</sup> Se la notificazione di un precetto esecutivo, di un avviso di pignoramento o di una comminatoria di fallimento è affidata a un servizio di recapito speciale della Posta Svizzera, le spese che superano il prezzo di un invio per raccomandata possono essere addebitate alla parte che le ha causate, purché in precedenza sia stato fatto almeno un tentativo infruttuoso di notificare l’atto.[^8]
+<sup>4</sup> Se la notificazione di un precetto esecutivo, di un avviso di pignoramento o di una comminatoria di fallimento è affidata a un servizio di recapito speciale della Posta Svizzera, le spese che superano il prezzo di un invio per raccomandata possono essere addebitate alla parte che le ha causate, purché in precedenza sia stato fatto almeno un tentativo infruttuoso di notificare l’atto.[^12]
 
 ###### Art. 14 Indennità di trasferta, rimborso delle spese
 
 <sup>1</sup> L’indennità di trasferta, comprese le spese di trasporto, è di 2 franchi per chilometro percorso all’andata e al ritorno.
 
-<sup>2</sup> L’indennità per il vitto, il pernottamento e le spese accessorie è stabilita in base all’ordinanza del DFF del 6 dicembre 2001[^9] concernente l’ordinanza sul personale federale (O-OPers).[^10]
+<sup>2</sup> L’indennità per il vitto, il pernottamento e le spese accessorie è stabilita in base all’ordinanza del DFF del 6 dicembre 2001[^13] concernente l’ordinanza sul personale federale (O-OPers).[^14]
 
 <sup>3</sup> In casi speciali, se l’ubicazione discosta di una località provoca una perdita di tempo o spese che rendono manifestamente insufficiente l’indennità prevista ai capoversi 1 e 2, l’autorità di vigilanza può aumentarne adeguatamente l’importo.
 
@@ -145,24 +151,36 @@ Non devono essere rimborsate:
 
 <sup>2</sup> Se le operazioni sono compiute in luoghi diversi, l’indennità è ripartita fra le diverse operazioni proporzionalmente alla distanza.
 
-###### Art. 15a[^11] Domande conformi allo standard e-LEF
+###### Art. 15a[^15] Tasse nel gruppo e-LEF[^16]
 
-<sup>1</sup> Se la domanda d’esecuzione o la domanda di estratto del registro delle esecuzioni è presentata secondo lo standard e-LEF, l’Ufficio federale di giustizia (UFG) riscuote dall’ufficio di esecuzione interessato le seguenti tasse:
+<sup>1</sup> Se la domanda d’esecuzione o la domanda di estratto del registro delle esecuzioni è presentata in un gruppo di utenti chiuso secondo l’articolo 14 capoverso 1 dell’ordinanza del 18 giugno 2010[^17] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento (gruppo e-LEF), l’Ufficio federale di giustizia (UFG) riscuote dall’ufficio di esecuzione interessato le seguenti tasse:
 
-| Numero di domande | Tassa per domanda in franchi |
+|  | Tassa per domanda in franchi |
 |---|---|
-| fino a 1 000 | 1.— |
-| più di 1 000 fino a 5 000 | –.90 |
-| più di 5 000 fino a 10 000 | –.80 |
-| più di 10 000 | –.70 |
+| per le prime 1000 domande | 1.— |
+| dalla 1001<sup>a</sup> alla 5000<sup>a</sup> domanda | –.90 |
+| dalla 5001<sup>a</sup> alla 10 000<sup>a</sup> domanda | –.80 |
+| a partire da 10 001 domande | –.70 .[^18] |
 
 <sup>2</sup> Se un Cantone utilizza un’applicazione centrale per tutti gli uffici di esecuzione e le tasse secondo il capoverso 1 possono essere addebitate mediante un’unica fattura, queste sono calcolate tenendo conto della somma di tutte le domande presentate a tutti gli uffici di esecuzione.
 
-<sup>3</sup> Per l’adesione al gruppo e-LEF è riscossa una tassa unica di registrazione di 500 franchi.
+<sup>3</sup> Se la fatturazione richiede un onere straordinario, la tassa ammonta a 40 franchi. Se il tempo impiegato supera la mezz’ora, la tassa è aumentata di 40 franchi per ogni mezz’ora supplementare.[^19]
 
-<sup>4</sup> A partire dal secondo anno civile, ogni partecipante al gruppo e-LEF è tenuto al pagamento di una tassa di 200 franchi all’anno per il rinnovo dell’accesso al gruppo.
+<sup>4</sup> La riscossione di tali tasse compete all’UFG o a un servizio da esso incaricato.[^20]
 
-<sup>5</sup> La riscossione di tali tasse compete all’UFG o a un servizio da esso incaricato.
+<sup>5</sup> *...*[^21]
+
+###### Art. 15b[^22] Rimborso di spese nel gruppo e-LEF
+
+<sup>1</sup> Per l’adesione al gruppo e-LEF è riscosso un importo unico di 500 franchi.
+
+<sup>2</sup> Dal secondo anno civile ogni partecipante al gruppo e-LEF versa 200 franchi all’anno per il rinnovo dell’accesso al gruppo.
+
+<sup>3</sup> Per il rilascio e per ogni rinnovo dei certificati sulle firme degli uffici d’esecuzione sono riscossi 50 franchi.
+
+<sup>4</sup> Se è necessario ricorrere a terzi, tutte le relative spese, in particolare gli onorari dei periti, sono rimborsate dal partecipante che le ha causate.
+
+<sup>5</sup> L’UFG o un servizio da esso incaricato effettua la fatturazione.
 
 # Capitolo 2: Tasse riscosse dall’ufficio d’esecuzione
 
@@ -355,7 +373,7 @@ L’accertamento che un credito pagabile in contanti è stato pagato in altro mo
 
 ###### Art. 37 Riserva della proprietà
 
-<sup>1</sup> La parte che domanda all’ufficio d’esecuzione un’operazione relativa all’iscrizione di un patto di riserva della proprietà giusta il regolamento del 19 dicembre 1910[^12] concernente l’iscrizione dei patti di riserva della proprietà deve pagare la tassa seguente:
+<sup>1</sup> La parte che domanda all’ufficio d’esecuzione un’operazione relativa all’iscrizione di un patto di riserva della proprietà giusta il regolamento del 19 dicembre 1910[^23] concernente l’iscrizione dei patti di riserva della proprietà deve pagare la tassa seguente:
 
 | Debito scoperto/franchi | Tassa/Franchi |
 |---|---|
@@ -386,9 +404,9 @@ La tassa per la stesura di una comminatoria di fallimento è stabilita secondo l
 
 La tassa per l’allestimento di un inventario (art. 162 e 163 LEF) è di 40 franchi per ogni mezz’ora.
 
-###### Art. 41 Cancellazione di un attestato di carenza di beni
+###### Art. 41[^24] Ritiro di un’esecuzione e cancellazione di un attestato di carenza beni
 
-La cancellazione di un attestato di carenza di beni è esente da tassa.
+La registrazione del ritiro di un’esecuzione e la cancellazione di un attestato di carenza beni sono esenti da tassa.
 
 ###### Art. 42 Altre iscrizioni
 
@@ -458,19 +476,23 @@ L’indennità per ogni mezz’ora di seduta è di:
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 48 Tassa di giustizia
+###### Art. 48[^25] Tassa per la decisione
 
-Se la presente ordinanza non dispone altrimenti, la tassa per le decisioni giudiziarie emanate nell’ambito di una procedura sommaria di esecuzione (art. 251 del Codice di procedura civile del 19 dic. 2008[^13], CPC), calcolata in base al valore litigioso, è la seguente:[^14]
+<sup>1</sup> Se la presente ordinanza non dispone altrimenti, la tassa per le decisioni giudiziarie emanate nell’ambito di una procedura sommaria di esecuzione (art. 251 del Codice di procedura civile[^26], CPC), calcolata in base al valore litigioso, è la seguente:
 
-| Valore litigioso/franchi | Tassa/franchi |  |  |
-|---|---|---|---|
-|  |  | fino a 1 000 | 40– 150 |
-| oltre | 1 000 | fino a 10 000 | 50– 300 |
-| oltre | 10 000 | fino a 100 000 | 60– 500 |
-| oltre | 100 000 | fino a 1 000 000 | 70–1000 |
-| oltre | 1 000 000 |  | 120–2000 |
+| Valore litigioso/franchi | Tassa/franchi |  |  |  |
+|---|---|---|---|---|
+|  |  | fino a | 1000 | 40–150 |
+| oltre | 1000 | fino a | 10 000 | 50–300 |
+| oltre | 10 000 | fino a | 100 000 | 60–500 |
+| oltre | 100 000 | fino a | 1 000 000 | 70–2000 |
+| oltre | 1 000 000 |  |  | 500–4000 |
 
-###### Art. 49 e 50[^15]
+<sup>2</sup> La tassa per la decisione giudiziaria sull’esecutività di una decisione estera secondo l’articolo 271 capoverso 3 LEF ammonta al massimo a 1000 franchi.
+
+<sup>3</sup> Non è riscossa alcuna tassa per le decisioni concernenti la garanzia o l’esecuzione di una pretesa che rientra in uno degli ambiti di cui all’articolo 114 CPC.
+
+###### Art. 49 e 50[^27]
 
 ## Sezione 2: Cause in materia di esecuzione e fallimento
 
@@ -521,24 +543,24 @@ Le tasse e gli onorari per la procedura di moratoria straordinaria sono stabilit
 
 ## Sezione 4: ...
 
-###### Art. 58 a 60[^16]
+###### Art. 58 a 60[^28]
 
 ## Sezione 5: Ricorso e procedura di reclamo; indennità alle parti
 
 ###### Art. 61 Tasse
 
-<sup>1</sup> L’autorità giudiziaria superiore cui sono deferite le decisioni adottate nell’ambito di una procedura sommaria in materia di esecuzione (art. 251 CPC[^17]) può riscuotere una tassa che ammonta, al massimo, a una volta e mezzo l’importo della tassa prevista per l’autorità di prima istanza.[^18]
+<sup>1</sup> L’autorità giudiziaria superiore cui sono deferite le decisioni adottate nell’ambito di una procedura sommaria in materia di esecuzione (art. 251 CPC[^29]) può riscuotere una tassa che ammonta, al massimo, a una volta e mezzo l’importo della tassa prevista per l’autorità di prima istanza.[^30]
 
 <sup>2</sup>
 
 Sono esenti da tassa:
 
 - a. la procedura di reclamo e il ricorso contro una decisione sul reclamo (art. 17–19 LEF);
-- b.[^19] la procedura di reclamo davanti al giudice della moratoria, a quello del fallimento e all’autorità dei concordati nella procedura di moratoria, di fallimento o di concordato concernente una banca.
+- b.[^31] la procedura di reclamo davanti al giudice della moratoria, a quello del fallimento e all’autorità dei concordati nella procedura di moratoria, di fallimento o di concordato concernente una banca.
 
 ###### Art. 62 Indennità alle parti
 
-<sup>1</sup> ...[^20]
+<sup>1</sup> ...[^32]
 
 <sup>2</sup> Nella procedura di reclamo giusta gli articoli 17 a 19 LEF non è riconosciuta nessuna indennità alle parti.
 
@@ -546,28 +568,45 @@ Sono esenti da tassa:
 
 ###### Art. 63
 
-<sup>1</sup> L’ordinanza del 7 luglio 1971[^21] sulle tasse previste dalla legge federale sulla esecuzione e sul fallimento è abrogata. Essa si applica tuttavia alle operazioni effettuate fino al 31 dicembre 1996 e per le quali il conteggio è stabilito più tardi.
+<sup>1</sup> L’ordinanza del 7 luglio 1971[^33] sulle tasse previste dalla legge federale sulla esecuzione e sul fallimento è abrogata. Essa si applica tuttavia alle operazioni effettuate fino al 31 dicembre 1996 e per le quali il conteggio è stabilito più tardi.
 
 <sup>2</sup> La presente ordinanza entra in vigore il 1° gennaio 1997.
 
+###### Art. 63a[^34] Disposizione transitoria della modifica del 28 aprile 2021
+
+Alle operazioni effettuate prima dell’entrata in vigore della modifica del 28 aprile 2021, ma fatturate successivamente a tale data si applica il diritto anteriore.
+
 [^1]: RS 281.1
-[^2]: Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^3]: Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^4]: Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 275).
-[^5]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4585).
-[^6]: Nuovo testo giusta il n. II 20 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^7]: Introdotta dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile1 (RU 2010 3053). Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 275).
-[^8]: Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^9]: RS 172.220.111.31
-[^10]: Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^11]: Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile (RU 2010 3053). Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 275).
-[^12]: RS 211.413.1
-[^13]: RS 272
+[^2]: Introdotto dal n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^3]: Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^4]: Introdotto dal n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^5]: Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^6]: Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 275).
+[^7]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4585).
+[^8]: Nuovo testo giusta il n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^9]: Nuovo testo giusta il n. II 20 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^10]: Abrogata dal n. I dell’O del 28 apr. 2021, con effetto dal 1° gen. 2022 (RU 2021 259).
+[^11]: Introdotta dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile1 (RU 2010 3053). Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 275).
+[^12]: Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^13]: RS 172.220.111.31
 [^14]: Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^15]: Abrogati dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
-[^16]: Abrogati dal n. 3 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
-[^17]: RS 272
-[^18]: Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^19]: L’art. 60 cpv. 2 lett. b è ora privo d’oggetto. Dal 1° lug. 2004, rispettivamente 1° ago. 2005, moratoria, di fallimento e concordato concernenti le banche sono regolati negli art. 33–37g della L sulle banche (RS 952.0).
-[^20]: Abrogato dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
-[^21]: [RU 1971 1081, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202]
+[^15]: Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile (RU 2010 3053). Nuovo testo giusta il n. I dell’O del 20 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 275).
+[^16]: Nuovo testo giusta il n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^17]: RS 272.1
+[^18]: Nuovo testo giusta il n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^19]: Nuovo testo giusta il n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^20]: Nuovo testo giusta il n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^21]: Abrogato dal n. I dell’O del 28 apr. 2021, con effetto dal 1° gen. 2022 (RU 2021 259).
+[^22]: Introdotto dal n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^23]: RS 211.413.1
+[^24]: Nuovo testo giusta il n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^25]: Nuovo testo giusta il n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).
+[^26]: RS 272
+[^27]: Abrogati dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
+[^28]: Abrogati dall’all. 1 n. 3 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
+[^29]: RS 272
+[^30]: Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^31]: L’art. 60 cpv. 2 lett. b è ora privo d’oggetto. Dal 1° lug. 2004, rispettivamente 1° ago. 2005, moratoria, di fallimento e concordato concernenti le banche sono regolati negli art. 33–37g della L sulle banche (RS 952.0).
+[^32]: Abrogato dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
+[^33]: [RU 1971 1081; 1977 2164; 1983 784; 1987 757; 1989 2409; 1991 1312; 1994 202]
+[^34]: Introdotto dal n. I dell’O del 28 apr. 2021, in vigore dal 1° gen. 2022 (RU 2021 259).

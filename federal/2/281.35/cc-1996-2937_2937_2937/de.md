@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937"
 title: "Gebührenverordnung vom 23. September 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG)"
 short: "GebV SchKG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20190101/de/xml/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20190101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Gebührenverordnung <br>zum Bundesgesetz über Schuldbetreibung <br>und Konkurs
 
 (GebV SchKG)
 
-vom 23. September 1996 (Stand am 1. Januar 2019)
+vom 23. September 1996 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -75,17 +75,23 @@ Die Gebühr für die Erstellung eines nicht besonders tarifierten Schriftstücks
 - a. 8 Franken je Seite bis zu einer Anzahl von 20 Ausfertigungen;
 - b. 4 Franken je Seite für jede weitere Ausfertigung.
 
+<sup>1</sup> <sup>bis</sup> Erfordert die Erstellung eines Schriftstücks mehr als eine Stunde, so erhöht sich die Gebühr um 40 Franken für jede weitere halbe Stunde.[^2]
+
 <sup>2</sup> Schriftstücke im Geldverkehr und Aktenexemplare sind gebührenfrei.
 
 <sup>3</sup> Für Fotokopien aus bestehenden Akten kann das Amt eine Gebühr von 2 Franken je Kopie erheben.
 
 <sup>4</sup> Das Amt kann für das Ausfüllen von Formularen für Begehren eine Gebühr bis zu 5 Franken erheben.
 
-###### Art. 10[^2] Telefongespräche und Faxnachrichten
+###### Art. 10[^3] Telefongespräche und Faxnachrichten
 
 <sup>1</sup> Für ein Telefongespräch kann eine Gebühr von 5 Franken erhoben werden.
 
 <sup>2</sup> Für den Versand eines Schriftstücks per Telefax kann eine Gebühr von 1 Franken erhoben werden. Umfasst das Schriftstück mehr als 5 Seiten, so erhöht sich die Gebühr um 1 Franken für jeweils weitere 5 Seiten.
+
+###### Art. 10<sup>bis</sup>[^4]
+
+Wurde mindestens einmal erfolglos versucht, dem Schuldner einen Zahlungsbefehl, eine Pfändungsankündigung oder eine Konkursandrohung zuzustellen, und wird er daraufhin schriftlich aufgefordert, das Dokument persönlich auf dem Betreibungsamt abzuholen, so beträgt die Gebühr für dieses Schreiben 8 Franken.
 
 ###### Art. 11 Öffentliche Bekanntmachungen
 
@@ -99,15 +105,15 @@ Die Gebühr für eine öffentliche Bekanntmachung beträgt bis 40 Franken. Über
 
 <sup>3</sup> Für schriftliche Auskünfte wird zusätzlich die Gebühr nach Artikel 9 erhoben.
 
-###### Art. 12a[^3] Schriftliche Betreibungsregisterauskünfte
+###### Art. 12a[^5] Schriftliche Betreibungsregisterauskünfte
 
 <sup>1</sup> Die Gebühr für einen schriftlichen Auszug aus dem Betreibungsregister beträgt unabhängig von der Seitenzahl pauschal 17 Franken.
 
 <sup>2</sup> Wird der Registerauszug dem Antragsteller per Post, Fax oder elektronisch zugestellt, so beträgt die Gebühr inklusive Zustellung 18 Franken. Wünscht der Empfänger eine Zustellung per eingeschriebener Post, so beträgt die Gebühr inklusive Zustellung 22 Franken.
 
-<sup>3</sup> Sieht das Bundesrecht vor, dass gegenüber Gerichts- und Verwaltungsbehörden Auskunft zu erteilen ist, so wird für den schriftlichen Auszug aus dem Betreibungsregister von den betreffenden Behörden keine Gebühr erhoben.[^4]
+<sup>3</sup> Sieht das Bundesrecht vor, dass gegenüber Gerichts- und Verwaltungsbehörden Auskunft zu erteilen ist, so wird für den schriftlichen Auszug aus dem Betreibungsregister von den betreffenden Behörden keine Gebühr erhoben.[^6]
 
-###### Art. 12b[^5] Gesuch nach Artikel 8a Absatz 3 Buchstabe d SchKG
+###### Art. 12b[^7] Gesuch nach Artikel 8a Absatz 3 Buchstabe d SchKG
 
 <sup>1</sup> Die Gebühr für das Gesuch nach Artikel 8*a* Absatz 3 Buchstabe d SchKG beträgt pauschal 40 Franken. Mit der Bezahlung der Gebühr sind sämtliche nachfolgenden Verfahrensschritte sowie alle Auslagen abgegolten.
 
@@ -115,7 +121,7 @@ Die Gebühr für eine öffentliche Bekanntmachung beträgt bis 40 Franken. Über
 
 ###### Art. 13 Auslagen im allgemeinen
 
-<sup>1</sup> Unter Vorbehalt der Absätze 2 und 3 sind alle Auslagen, wie Verwaltungskosten, Post- und Fernmeldetaxen, Honorare für Sachverständige, Kosten für den Beizug der Polizei sowie Bankspesen zu ersetzen. Die Mehrkosten einer Nachnahme trägt die Partei, welche sie verursacht.
+<sup>1</sup> Auslagen sind zu ersetzen. Als Auslagen gelten namentlich Verwaltungskosten, Post- und Fernmeldetaxen, Honorare für Sachverständige, Kosten für den Beizug der Polizei sowie Bankspesen. Die Mehrkosten einer Nachnahme trägt die Partei, welche sie verursacht.[^8]
 
 <sup>2</sup> Bei Zustellung durch das Amt gelten als Auslagen nur die dadurch eingesparten Posttaxen.
 
@@ -125,17 +131,17 @@ Keinen Anspruch auf Ersatz begründen:
 
 - a. Kosten des Materials und der Vervielfältigung gebührenpflichtiger Schriftstücke;
 - b. die allgemeinen Telekommunikationsgebühren;
-- c.[^6] Postkontotaxen, unter Vorbehalt von Artikel 19 Absatz 3;
-- d. Die Einschreibegebühr bei Zustellung eines Zahlungsbefehls, einer Pfändungsankündigung oder einer Konkursandrohung durch das Amt;
-- e.[^7] die Gebühr für die Nutzung des eSchKG-Verbundes gemäss Artikel 15*a*.
+- c.[^9] Postkontotaxen, unter Vorbehalt von Artikel 19 Absatz 3;
+- d.[^10] …
+- e.[^11] die Gebühr für die Nutzung des eSchKG-Verbundes gemäss Artikel 15*a*.
 
-<sup>4</sup> Bedient sich das Amt bei der Zustellung eines Zahlungsbefehls, einer Pfändungsankündigung oder einer Konkursandrohung eines besonderen Zustelldienstes der Schweizerischen Post, so können die die Einschreibegebühr übersteigenden Kosten der sie verursachenden Partei überbunden werden, sofern vorher mindestens ein erfolgloser Zustellungsversuch stattgefunden hat.[^8]
+<sup>4</sup> Bedient sich das Amt bei der Zustellung eines Zahlungsbefehls, einer Pfändungsankündigung oder einer Konkursandrohung eines besonderen Zustelldienstes der Schweizerischen Post, so können die die Einschreibegebühr übersteigenden Kosten der sie verursachenden Partei überbunden werden, sofern vorher mindestens ein erfolgloser Zustellungsversuch stattgefunden hat.[^12]
 
 ###### Art. 14 Wegentschädigung, Spesenvergütung
 
 <sup>1</sup> Die Wegentschädigung, einschliesslich Transportkosten, beträgt 2 Franken für jeden Kilometer des Hin- und des Rückweges.
 
-<sup>2</sup> Die Entschädigung für Mahlzeiten, Übernachtungen und Nebenauslagen bestimmt sich nach der Verordnung des EFD vom 6. Dezember 2001[^9] zur Bundespersonalverordnung (VBPV).[^10]
+<sup>2</sup> Die Entschädigung für Mahlzeiten, Übernachtungen und Nebenauslagen bestimmt sich nach der Verordnung des EFD vom 6. Dezember 2001[^13] zur Bundespersonalverordnung (VBPV).[^14]
 
 <sup>3</sup> Die Aufsichtsbehörde kann in besonderen Fällen die Entschädigung angemessen erhöhen, wenn die Entlegenheit des Ortes einen Aufwand an Zeit oder Kosten verursacht, den die in den Absätzen 1 und 2 vorgesehene Entschädigung offensichtlich nicht deckt.
 
@@ -145,24 +151,36 @@ Keinen Anspruch auf Ersatz begründen:
 
 <sup>2</sup> Werden an mehreren Orten Verrichtungen besorgt, so ist die Entschädigung nach der Entfernung der Orte verhältnismässig auf die einzelnen Verrichtungen umzulegen.
 
-###### Art. 15a[^11] Begehren nach dem eSchKG-Verbund
+###### Art. 15a[^15] Gebühren im eSchKG-Verbund[^16]
 
-<sup>1</sup> Wird ein Betreibungsbegehren oder ein Begehren für einen Auszug aus dem Betreibungsregister nach dem eSchKG-Verbund eingereicht, so erhebt das Bundesamt für Justiz (BJ) vom betroffenen Betreibungsamt folgende Gebühren:
+<sup>1</sup> Wird in einer geschlossenen Benutzergruppe nach Artikel 14 Absatz 1 der Verordnung vom 18. Juni 2010[^17] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (eSchKG-Verbund) ein Betreibungsbegehren oder ein Begehren für einen Auszug aus dem Betreibungsregister eingereicht, so erhebt das Bundesamt für Justiz (BJ) vom betroffenen Betreibungsamt folgende Gebühren:
 
-| Anzahl der Begehren | Gebühr pro Begehren/Franken |
+|  | Gebühr pro Begehren/Franken |
 |---|---|
-| bis 1 000 | 1.— |
-| über 1 000 bis 5 000 | –.90 |
-| über 5 000 bis 10 000 | –.80 |
-| über 10 000 | –.70 |
+| für die ersten 1 000 Begehren | 1.— |
+| für die Begehren 1 001 bis 5 000 | –.90 |
+| für die Begehren 5 001 bis 10 000 | –.80 |
+| für die Begehren ab 10 001 | –.70.[^18] |
 
 <sup>2</sup> Betreibt ein Kanton eine zentrale Applikation für alle Betreibungsämter und können die Gebühren gemäss Absatz 1 in einer Rechnung gestellt werden, so wird für deren Berechnung die Summe aller Begehren aller Betreibungsämter herangezogen.
 
-<sup>3</sup> Für den Beitritt zum eSchKG-Verbund wird eine einmalige Aufnahmegebühr von 500 Franken erhoben.
+<sup>3</sup> Erfordert die Rechnungsstellung ausserordentlichen Aufwand, so beträgt die Gebühr 40 Franken. Übersteigt der Zeitaufwand eine halbe Stunde, so erhöht sich die Gebühr um 40 Franken für jede weitere halbe Stunde.[^19]
 
-<sup>4</sup> Ab dem zweiten Kalenderjahr wird von jedem Beteiligten im eSchKG-Verbund eine Gebühr von 200 Franken pro Jahr für die Erneuerung des Zugangs zum Verbund erhoben.
+<sup>4</sup> Für die Erhebung dieser Gebühren ist das BJ oder eine von ihm beauftragte Stelle zuständig.[^20]
 
-<sup>5</sup> Für die Erhebung dieser Gebühren ist das BJ oder eine von ihm beauftragte Stelle zuständig.
+<sup>5</sup> …[^21]
+
+###### Art. 15b[^22] Ersatz von Auslagen im eSchKG-Verbund
+
+<sup>1</sup> Für den Beitritt zum eSchKG-Verbund werden einmalige Kosten von 500 Franken erhoben.
+
+<sup>2</sup> Ab dem zweiten Kalenderjahr werden von jedem Beteiligten im eSchKG-Verbund 200 Franken pro Jahr für die Erneuerung des Zugangs zum Verbund erhoben.
+
+<sup>3</sup> Für das Ausstellen und für jede Erneuerung der Signaturzertifikate der Betreibungsämter werden 50 Franken erhoben.
+
+<sup>4</sup> Ist ein Beizug Dritter notwendig, so sind alle diesbezüglichen Auslagen, insbesondere Honorare für Sachverständige, von demjenigen Teilnehmer zu ersetzen, der diese Kosten verursacht hat.
+
+<sup>5</sup> Die Rechnungstellung erfolgt durch das BJ oder eine von ihm beauftragte Stelle.
 
 # 2. Kapitel: Gebühren des Betreibungsamtes
 
@@ -355,7 +373,7 @@ Die Gebühr für die Feststellung, dass eine in bar zu tilgende Forderung auf an
 
 ###### Art. 37 Eigentumsvorbehalt
 
-<sup>1</sup> Die Gebühr für die Verrichtungen bei der Eintragung von Eigentumsvorbehalten nach Verordnung vom 19. Dezember 1910[^12] betreffend die Eintragung der Eigentumsvorbehalte geht zu Lasten des Antragstellers und beträgt:
+<sup>1</sup> Die Gebühr für die Verrichtungen bei der Eintragung von Eigentumsvorbehalten nach Verordnung vom 19. Dezember 1910[^23] betreffend die Eintragung der Eigentumsvorbehalte geht zu Lasten des Antragstellers und beträgt:
 
 |  | Restschuld/Franken | Gebühr/Franken |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
@@ -386,9 +404,9 @@ Die Gebühr für den Erlass der Konkursandrohung bestimmt sich nach Artikel 16.
 
 Die Gebühr für die Erstellung eines Güterverzeichnisses (Art. 162 und 163 SchKG) beträgt 40 Franken je halbe Stunde.
 
-###### Art. 41 Löschung eines Verlustscheines
+###### Art. 41[^24] Rückzug einer Betreibung und Löschung eines Verlustscheines
 
-Die Löschung eines Verlustscheines ist gebührenfrei.
+Die Protokollierung des Rückzugs einer Betreibung und die Löschung eines Verlustscheines sind gebührenfrei.
 
 ###### Art. 42 Übrige Eintragungen
 
@@ -458,19 +476,23 @@ Die Entschädigung je halbe Sitzungsstunde beträgt:
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 48 Spruchgebühr
+###### Art. 48[^25] Entscheidgebühr
 
-Sofern diese Verordnung nichts anderes vorsieht, bestimmt sich die Spruchgebühr für einen gerichtlichen Entscheid in betreibungsrechtlichen Summarsachen (Art. 251 der Zivilprozessordnung vom 19. Dez. 2008[^13], ZPO) wie folgt nach dem Streitwert:[^14]
+<sup>1</sup> Sofern diese Verordnung nichts anderes vorsieht, bestimmt sich die Gebühr für einen gerichtlichen Entscheid in betreibungsrechtlichen Summarsachen (Art. 251 der Schweizerischen Zivilprozessordnung[^26], ZPO) wie folgt nach dem Streitwert:
 
-| Streitwert/Franken | Gebühr/Franken |  |  |  |  |
-|---|---|---|---|---|---|
-|  |  |  | bis | 1 000 | 40–150 |
-| über | 1 000 |  | bis | 10 000 | 50–300 |
-| über | 10 000 |  | bis | 100 000 | 60–500 |
-| über | 100 000 |  | bis | 1 000 000 | 70–1000 |
-| über | 1 000 000 |  |  |  | 120–2000 |
+| Streitwert/Franken | Gebühr/Franken |  |  |  |
+|---|---|---|---|---|
+|  |  | bis | 1 000 | 40–150 |
+| über | 1 000 | bis | 10 000 | 50–300 |
+| über | 10 000 | bis | 100 000 | 60–500 |
+| über | 100 000 | bis | 1 000 000 | 70–2 000 |
+| über | 1 000 000 |  |  | 500–4 000 |
 
-###### Art. 49 und 50[^15]
+<sup>2</sup> Die Gebühr für den gerichtlichen Entscheid über die Vollstreckbarkeit eines ausländischen Entscheids gemäss Artikel 271 Absatz 3 SchKG beträgt höchstens 1000 Franken.
+
+<sup>3</sup> Keine Entscheidgebühr wird erhoben, wenn es um die Sicherung oder Vollstreckung eines Anspruchs aus einer Streitigkeit gemäss Artikel 114 ZPO geht.
+
+###### Art. 49 und 50[^27]
 
 ## 2. Abschnitt: Betreibungs- und Konkurssachen
 
@@ -521,24 +543,24 @@ Gebühren und Honorare im Notstundungsverfahren bestimmen sich sinngemäss nach 
 
 ## 4. Abschnitt: …
 
-###### Art. 58–60[^16]
+###### Art. 58–60[^28]
 
 ## 5. Abschnitt: Weiterziehung und Beschwerdeverfahren; Parteientschädigung
 
 ###### Art. 61 Gebühren
 
-<sup>1</sup> Das obere Gericht, an das eine betreibungsrechtliche Summarsache (Art. 251 ZPO[^17]) weitergezogen wird, kann für seinen Entscheid eine Gebühr erheben, die höchstens das Anderthalbfache der für die Vorinstanz zulässigen Gebühr beträgt.[^18]
+<sup>1</sup> Das obere Gericht, an das eine betreibungsrechtliche Summarsache (Art. 251 ZPO[^29]) weitergezogen wird, kann für seinen Entscheid eine Gebühr erheben, die höchstens das Anderthalbfache der für die Vorinstanz zulässigen Gebühr beträgt.[^30]
 
 <sup>2</sup>
 
 Unentgeltlich sind:
 
 - a. das Beschwerdeverfahren und die Weiterziehung eines Beschwerdeentscheides (Art. 17–19 SchKG);
-- b.[^19] im Stundungs‑, Konkurs- und Nachlassverfahren der Banken das Beschwerdeverfahren vor dem Stundungsgericht, dem Konkursgericht und der Nachlassbehörde.
+- b.[^31] im Stundungs‑, Konkurs- und Nachlassverfahren der Banken das Beschwerdeverfahren vor dem Stundungsgericht, dem Konkursgericht und der Nachlassbehörde.
 
 ###### Art. 62 Parteientschädigung
 
-<sup>1</sup> …[^20]
+<sup>1</sup> …[^32]
 
 <sup>2</sup> Im Beschwerdeverfahren nach den Artikeln 17–19 des SchKG darf keine Parteientschädigung zugesprochen werden.
 
@@ -546,28 +568,45 @@ Unentgeltlich sind:
 
 ###### Art. 63
 
-<sup>1</sup> Die Gebührenverordnung vom 7. Juli 1971[^21] zum Bundesgesetz über Schuldbetreibung und Konkurs wird aufgehoben. Sie findet jedoch Anwendung auf Verrichtungen, die bis 31. Dezember 1996 vorgenommen wurden und für welche später abgerechnet wird.
+<sup>1</sup> Die Gebührenverordnung vom 7. Juli 1971[^33] zum Bundesgesetz über Schuldbetreibung und Konkurs wird aufgehoben. Sie findet jedoch Anwendung auf Verrichtungen, die bis 31. Dezember 1996 vorgenommen wurden und für welche später abgerechnet wird.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
+###### Art. 63a[^34] Übergangsbestimmung zur Änderung vom 28. April 2021
+
+Auf Handlungen, die vor Inkrafttreten der Änderung vom 28. April 2021 vorgenommen wurden, jedoch erst nach diesem Zeitpunkt abgerechnet werden, findet das bisherige Recht Anwendung.
+
 [^1]: SR 281.1
-[^2]: Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^3]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^4]: Fassung gemäss Ziff. I der V vom 20. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 275).
-[^5]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4585).
-[^6]: Fassung gemäss Ziff. II 20 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2779).
-[^7]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^8]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^9]: SR 172.220.111.31
-[^10]: Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^11]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung (AS 2010 3053). Fassung gemäss Ziff. I der V vom 20. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 275).
-[^12]: SR 211.413.1
-[^13]: SR 272
+[^2]: Eingefügt durch Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^3]: Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^4]: Eingefügt durch Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^5]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^6]: Fassung gemäss Ziff. I der V vom 20. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 275).
+[^7]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4585).
+[^8]: Fassung gemäss Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^9]: Fassung gemäss Ziff. II 20 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2779).
+[^10]: Aufgehoben durch Ziff. I der V vom 28. April 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 259).
+[^11]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^12]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^13]: SR 172.220.111.31
 [^14]: Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^15]: Aufgehoben durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, mit Wirkung seit 1. Jan. 2011 (AS 2010 3053).
-[^16]: Aufgehoben durch Anhang 1 Ziff. 3 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-[^17]: SR 272
-[^18]: Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[^19]: Art. 61 Abs. 2 Bst. b ist heute gegenstandslos. Stundungs-, Konkurs- und Nachlassverfahren über Banken sind seit 1. Juli 2004 in den Art. 33–37g des Bankengesetzes (SR 952.0) geregelt.
-[^20]: Aufgehoben durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, mit Wirkung seit 1. Jan. 2011 (AS 2010 3053).
-[^21]: [AS 1971 1080, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202 358]
+[^15]: Eingefügt durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung (AS 2010 3053). Fassung gemäss Ziff. I der V vom 20. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 275).
+[^16]: Fassung gemäss Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^17]: SR 272.1
+[^18]: Fassung gemäss Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^19]: Fassung gemäss Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^20]: Fassung gemäss Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^21]: Aufgehoben durch Ziff. I der V vom 28. April 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 259).
+[^22]: Eingefügt durch Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^23]: SR 211.413.1
+[^24]: Fassung gemäss Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^25]: Fassung gemäss Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).
+[^26]: SR 272
+[^27]: Aufgehoben durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, mit Wirkung seit 1. Jan. 2011 (AS 2010 3053).
+[^28]: Aufgehoben durch Anhang 1 Ziff. 3 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
+[^29]: SR 272
+[^30]: Fassung gemäss Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+[^31]: Art. 61 Abs. 2 Bst. b ist heute gegenstandslos. Stundungs-, Konkurs- und Nachlassverfahren über Banken sind seit 1. Juli 2004 in den Art. 33–37g des Bankengesetzes (SR 952.0) geregelt.
+[^32]: Aufgehoben durch Ziff. II 5 der V vom 18. Juni 2010 über die Anpassung von Verordnungen an die Schweizerische Zivilprozessordnung, mit Wirkung seit 1. Jan. 2011 (AS 2010 3053).
+[^33]: [AS 1971 1080; 1977 2164; 1983 784; 1987 757; 1989 2409; 1991 1312; 1994 202 358]
+[^34]: Eingefügt durch Ziff. I der V vom 28. April 2021, in Kraft seit 1. Jan. 2022 (AS 2021 259).

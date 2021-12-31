@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937"
 title: "Ordonnance du 23 septembre 1996 sur les émoluments perçus en application de la loi fédérale sur la poursuite pour dettes et la faillite (OELP)"
 short: "OELP"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20190101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus en application<br>de la loi fédérale
 
 (OELP)
 
-du 23 septembre 1996 (Etat le 1<sup>er</sup> janvier 2019)
+du 23 septembre 1996 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -66,7 +66,7 @@ L’émolument pour une notification sur requête d’un autre office, y compris
 
 L’émolument est doublé pour les opérations qui doivent être exécutées en dehors des locaux de l’office entre 20 heures et 7 heures, le dimanche ou un jour légalement férié (art. 56, ch. 1, LP).
 
-###### Art. 9 Etablissement de certaines pièces
+###### Art. 9 Établissement de certaines pièces
 
 <sup>1</sup>
 
@@ -75,17 +75,23 @@ L’émolument pour l’établissement des pièces ne faisant pas l’objet d’
 - a. 8 francs par page, jusqu’à 20 exemplaires;
 - b. 4 francs par page pour tout exemplaire supplémentaire.
 
+<sup>1</sup> <sup>bis</sup> Lorsque l’opération dépasse une heure, l’émolument est augmenté de 40 francs pour chaque demi-heure supplémentaire.[^2]
+
 <sup>2</sup> L’établissement de pièces concernant l’encaissement et le versement d’argent et l’établissement d’exemplaires du dossier sont gratuits.
 
 <sup>3</sup> L’émolument pour l’établissement de photocopies de pièces existantes est de 2 francs par photocopie.
 
 <sup>4</sup> Un émolument de 5 francs au plus peut être perçu par l’office pour les formules de réquisition qu’il remplit lui-même.
 
-###### Art. 10[^2] Communications téléphoniques et télécopies
+###### Art. 10[^3] Communications téléphoniques et télécopies
 
 <sup>1</sup> Un émolument de 5 francs peut être perçu pour toute communication téléphonique.
 
 <sup>2</sup> Un émolument de 1 franc peut être perçu pour tout envoi de télécopie. Pour tout envoi de plus de cinq pages, l’émolument est augmenté de 1 franc pour cinq pages supplémentaires.
+
+###### Art. 10<sup>bis</sup>[^4]
+
+Lorsque l’office a déjà essayé au moins une fois sans succès de remettre au débiteur un commandement de payer, un avis de saisie ou une commination de faillite et qu’il l’a invité par écrit à retirer personnellement le document à l’office, l’émolument pour cet envoi est de 8 francs.
 
 ###### Art. 11 Publications
 
@@ -99,15 +105,15 @@ L’émolument pour une publication est de 40 francs au plus; lorsque l’opéra
 
 <sup>3</sup> Si un renseignement écrit est demandé, l’émolument est augmenté des émoluments fixés à l’art. 9.
 
-###### Art. 12a[^3] Extrait du registre de l’office des poursuites
+###### Art. 12a[^5] Extrait du registre de l’office des poursuites
 
 <sup>1</sup> L’émolument pour l’établissement d’un extrait du registre de l’office des poursuites est un forfait de 17 francs, quel que soit le nombre de pages.
 
 <sup>2</sup> Si l’extrait du registre est envoyé au requérant par poste, télécopie ou courrier électronique, l’émolument est de 18 francs, envoi compris. Si le requérant souhaite un envoi par courrier recommandé, l’émolument est de 22 francs, envoi compris.
 
-<sup>3</sup> Aucun émolument n’est prélevé auprès des autorités judiciaires et administratives pour l’établissement d’un extrait du registre de l’office des poursuites lorsque le droit fédéral prévoit que ces autorités doivent être informées.[^4]
+<sup>3</sup> Aucun émolument n’est prélevé auprès des autorités judiciaires et administratives pour l’établissement d’un extrait du registre de l’office des poursuites lorsque le droit fédéral prévoit que ces autorités doivent être informées.[^6]
 
-###### Art. 12b[^5] Demandes au sens de l’art. 8a, al. 3, let. d, LP
+###### Art. 12b[^7] Demandes au sens de l’art. 8a, al. 3, let. d, LP
 
 <sup>1</sup> Un émolument forfaitaire de 40 francs est perçu pour la demande au sens de l’art. 8*a*, al. 3, let. d, LP. L’émolument couvre toutes les étapes ultérieures de la procédure et tous les dépens.
 
@@ -115,7 +121,7 @@ L’émolument pour une publication est de 40 francs au plus; lorsque l’opéra
 
 ###### Art. 13 Débours en général
 
-<sup>1</sup> Sous réserve des al. 2 et 3, tous les débours, tels les frais administratifs, les taxes de télécommunications, les taxes postales, les honoraires des experts, les frais d’intervention de la police et les frais bancaires, doivent être remboursés. Les frais supplémentaires d’un envoi contre remboursement sont supportés par la partie qui les a occasionnés.
+<sup>1</sup> Les débours doivent être remboursés. Sont notamment considérés comme débours les frais administratifs, les taxes de télécommunication, les taxes postales, les honoraires des experts, les frais d’intervention de la police et les frais bancaires. Les frais supplémentaires d’un envoi contre remboursement sont supportés par la partie qui les a occasionnés.[^8]
 
 <sup>2</sup> Lorsque la notification est faite par l’office, il n’est dû que le montant des taxes postales évitées de la sorte.
 
@@ -125,17 +131,17 @@ Ne donnent pas lieu à remboursement:
 
 - a. les frais de matériel et de multiplication de pièces soumises à émolument;
 - b. les frais généraux de télécommunications;
-- c.[^6] les taxes des comptes postaux, sous réserve de l’art. 19, al. 3;
-- d. les frais de l’envoi recommandé en cas de notification par l’office d’un commandement de payer, d’un avis de saisie ou d’une commination de faillite;
-- e.[^7] l’émolument pour l’utilisation du réseau e-LP prévu à l’art. 15*a*.
+- c.[^9] les taxes des comptes postaux, sous réserve de l’art. 19, al. 3;
+- d.[^10] ...
+- e.[^11] l’émolument pour l’utilisation du réseau e-LP prévu à l’art. 15*a*.
 
-<sup>4</sup> Lorsque l’office utilise un service spécial de la Poste suisse pour expédier un commandement de payer, un avis de saisie ou une commination de faillite, il peut facturer les coûts excédant les frais de l’envoi recommandé à la partie qui les a occasionnés, après au moins un échec de la remise.[^8]
+<sup>4</sup> Lorsque l’office utilise un service spécial de la Poste suisse pour expédier un commandement de payer, un avis de saisie ou une commination de faillite, il peut facturer les coûts excédant les frais de l’envoi recommandé à la partie qui les a occasionnés, après au moins un échec de la remise.[^12]
 
 ###### Art. 14 Indemnité de déplacement, remboursement des frais
 
 <sup>1</sup> L’indemnité de déplacement, y compris les frais de transport, est de 2 francs par kilomètre parcouru à l’aller et au retour.
 
-<sup>2</sup> Les indemnités pour les repas, les nuitées et les dépenses accessoires sont fixées selon l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^9].[^10]
+<sup>2</sup> Les indemnités pour les repas, les nuitées et les dépenses accessoires sont fixées selon l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^13].[^14]
 
 <sup>3</sup> L’autorité de surveillance peut, dans des cas particuliers, augmenter de manière adéquate l’indemnité, lorsque le caractère isolé d’un endroit entraîne une perte de temps ou des frais pour lesquels l’indemnité calculée selon les al. 1 et 2 apparaît manifestement insuffisante.
 
@@ -145,32 +151,44 @@ Ne donnent pas lieu à remboursement:
 
 <sup>2</sup> Lorsqu’il est procédé à des opérations dans plusieurs endroits, l’indemnité est répartie entre les différentes opérations en fonction de l’éloignement.
 
-###### Art. 15a[^11] Demandes par e-LP
+###### Art. 15a[^15] Demandes par le réseau e-LP[^16]
 
-<sup>1</sup> Si la réquisition de poursuite ou la demande d’extrait du registre de l’office des poursuites est établie selon la norme e-LP, l’Office fédéral de la justice (OFJ) perçoit de l’office des poursuites les émoluments suivants:
+<sup>1</sup> Si les membres du réseau d’utilisateurs au sens de l’art. 14, al. 1, de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^17] (réseau e-LP) établissent la réquisition de poursuite ou la demande d’extrait du registre de l’office des poursuites , l’Office fédéral de la justice (OFJ) perçoit auprès de l’office des poursuites les émoluments suivants:
 
-| Nombre de demandes | Emolument par demande en francs |
+|  | Émolument par demande en francs |
 |---|---|
-| jusqu’à 1 000 | 1.— |
-| supérieur à 1 000 et ne dépassant pas 5 000 | –.90 |
-| supérieur à 5 000 et ne dépassant pas 10 000 | –.80 |
-| supérieur à 10 000 | –.70 |
+| pour les 1000 premières demandes | 1.— |
+| pour les 1001<sup>e</sup> à 5000<sup>e</sup> demandes | –.90 |
+| pour les 5 001<sup>e</sup> à 10 000<sup>e</sup> demandes | –.80 |
+| à partir de 10 001 demandes | –.70 .[^18] |
 
 <sup>2</sup> Si un canton exploite une application centrale pour tous les offices des poursuites et que les émoluments visés à l’al. 1 puissent être facturés en une fois, l’OFJ tient compte, pour le calcul des émoluments, de toutes les demandes, tous offices confondus.
 
-<sup>3</sup> Les participants au réseau e-LP doivent un émolument unique de 500 francs pour le raccordement au réseau.
+<sup>3</sup> Si la facturation requiert des efforts extraordinaires, l’émolument est de 40 francs. Lorsque l’opération dépasse une demi-heure, l’émolument est augmenté de 40 francs pour chaque demi-heure supplémentaire.[^19]
 
-<sup>4</sup> A partir de la deuxième année civile, un émolument de 200 francs par année est perçu de chaque participant au réseau e-LP pour renouvellement de l’accès au réseau.
+<sup>4</sup> La perception des émoluments incombe à l’OFJ ou à un service désigné par ce dernier.[^20]
 
-<sup>5</sup> La perception des émoluments incombe à l’OFJ ou à un service désigné par ce dernier.
+<sup>5</sup> ...[^21]
 
-# Chapitre 2 Emoluments perçus par l’office des poursuites
+###### Art. 15b[^22] Remboursement de débours dans le réseau e-LP
+
+<sup>1</sup> Les participants au réseau e-LP doivent verser la somme unique de 500 francs pour en être membres.
+
+<sup>2</sup> À partir de la deuxième année civile, la somme de 200 francs par année est perçue auprès de chaque participant au réseau e-LP pour le renouvellement de l’accès au réseau.
+
+<sup>3</sup> La somme de 50 francs est perçue pour la délivrance et le renouvellement des certificats de signature des offices de poursuite.
+
+<sup>4</sup> Lorsqu’il est nécessaire de recourir à des tiers, les débours y afférent, en particulier les honoraires des experts, sont remboursés par le participant qui les a occasionnés.
+
+<sup>5</sup> La facturation est établie par l’OFJ ou un service désigné par lui.
+
+# Chapitre 2 Émoluments perçus par l’office des poursuites
 
 ###### Art. 16 Commandement de payer
 
 <sup>1</sup> L’émolument pour la rédaction d’un commandement de payer, son établissement en double exemplaire, son enregistrement et sa notification est fonction du montant de la créance:
 
-| Créance en francs | Emolument en francs |
+| Créance en francs | Émolument en francs |
 |---|---|
 | jusqu’à 100 | 7.– |
 | supérieure à 100 et ne dépassant pas 500 | 20.– |
@@ -198,7 +216,7 @@ Les opérations relatives à l’opposition sont gratuites.
 
 <sup>1</sup> L’émolument pour l’encaissement d’un paiement et la remise du montant encaissé à un créancier est fonction du montant en question:
 
-| Montant en francs | Emolument en francs |
+| Montant en francs | Émolument en francs |
 |---|---|
 | jusqu’à 1000 | 5.– |
 | supérieur à 1000 | 5 pour mille, mais au maximum 500.– |
@@ -211,7 +229,7 @@ Les opérations relatives à l’opposition sont gratuites.
 
 <sup>1</sup> L’émolument pour l’exécution de la saisie, y compris la rédaction du procès-verbal de saisie, est fonction du montant de la créance:
 
-| Créance en francs | Emolument en francs |
+| Créance en francs | Émolument en francs |
 |---|---|
 | jusqu’à 100 | 10.– |
 | supérieure à 100 et ne dépassant pas 500 | 25.– |
@@ -279,7 +297,7 @@ L’émolument pour la présentation des preuves de la prétention d’un tiers 
 
 Les émoluments et débours pour l’estimation des gages mobiliers et des immeubles dans la poursuite en réalisation de gage, y compris l’établissement d’un procès-verbal d’estimation, sont fixés selon l’art. 20.
 
-###### Art. 29 Etat des charges et conditions d’enchères
+###### Art. 29 État des charges et conditions d’enchères
 
 <sup>1</sup> L’émolument pour l’établissement de l’état des charges est de 300 francs pour chaque immeuble.
 
@@ -301,7 +319,7 @@ L’émolument pour la préparation et la direction d’enchères, de ventes de 
 
 <sup>2</sup> Il est le suivant:
 
-| Prix d’adjudication, prix ou produit de la vente en francs | Emolument en francs |
+| Prix d’adjudication, prix ou produit de la vente en francs | Émolument en francs |
 |---|---|
 | jusqu’à 500 | 10.– |
 | supérieur à 500 et ne dépassant pas 1 000 | 50.– |
@@ -331,7 +349,7 @@ L’émolument pour la double communication du transfert de propriété au conse
 
 L’émolument pour le recouvrement du produit de la réalisation et des paiements provenant de saisies de revenus et pour leur remise à un créancier est fixé selon l’art. 19; les montants des dettes déléguées ne sont pas considérés comme produit de la réalisation.
 
-###### Art. 34 Etat de collocation et tableau de distribution
+###### Art. 34 État de collocation et tableau de distribution
 
 <sup>1</sup>
 
@@ -355,9 +373,9 @@ L’émolument pour constater qu’une créance qui devait être réglée en esp
 
 ###### Art. 37 Réserve de propriété
 
-<sup>1</sup> L’émolument pour les opérations relatives à l’inscription de pactes de réserve de propriété au sens de l’ordonnance du 19 décembre 1910[^12] concernant l’inscription des pactes de réserve de propriété est à la charge du requérant; il est le suivant:
+<sup>1</sup> L’émolument pour les opérations relatives à l’inscription de pactes de réserve de propriété au sens de l’ordonnance du 19 décembre 1910[^23] concernant l’inscription des pactes de réserve de propriété est à la charge du requérant; il est le suivant:
 
-| Solde du prix de vente en francs | Emolument en francs |
+| Solde du prix de vente en francs | Émolument en francs |
 |---|---|
 | a. pour l’inscription du pacte de réserve de propriété |  |
 | [tab]jusqu’à 1 000 | 25.–– |
@@ -386,15 +404,15 @@ L’émolument pour l’établissement d’une commination de faillite est fixé
 
 L’émolument pour l’établissement d’un inventaire des biens (art. 162 et 163 LP) est de 40 francs par demi-heure.
 
-###### Art. 41 Radiation d’un acte de défaut de biens
+###### Art. 41[^24] Retrait d’une poursuite et radiation d’un acte de défaut de biens
 
-La radiation d’un acte de défaut de biens est gratuite.
+L’enregistrement du retrait d’une poursuite et la radiation d’un acte de défaut de biens sont gratuits.
 
 ###### Art. 42 Autres inscriptions
 
 L’émolument pour toute inscription non tarifée aux articles 16 à 41 est de 5 francs.
 
-# Chapitre 3 Emoluments en matière de faillite
+# Chapitre 3 Émoluments en matière de faillite
 
 ###### Art. 43 Champ d’application
 
@@ -414,7 +432,7 @@ L’émolument est de 50 francs par demi-heure pour:
 
 L’émolument pour l’élaboration du rapport à l’assemblée des créanciers, la présidence de celle-ci et la tenue du procès-verbal est fonction des actifs révélés par l’inventaire:
 
-| Actifs en francs | Emolument en francs |
+| Actifs en francs | Émolument en francs |
 |---|---|
 | jusqu’à 500 000 | 400.– |
 | supérieurs à 500 000 | 1000.– |
@@ -454,23 +472,27 @@ L’indemnité par demi-heure de séance est de:
 
 <sup>2</sup> En outre, s’agissant de telles procédures, l’autorité de surveillance peut relever le tarif des indemnités des membres de la commission de surveillance (art. 46, al. 3 et 4), que l’administration soit ordinaire ou spéciale.
 
-# Chapitre 4 Emoluments de justice
+# Chapitre 4 Émoluments de justice
 
 ## Section 1 Dispositions générales
 
-###### Art. 48 Emoluments pour les décisions judiciaires
+###### Art. 48[^25] Émolument pour les décisions judiciaires
 
-Sous réserve d’autres dispositions de la présente ordonnance, l’émolument pour les décisions judiciaires rendues dans une procédure sommaire en matière de poursuite (art. 251 du code de procédure civile du 19 déc. 2008, CPC[^13]) est fonction de la valeur litigieuse: [^14]
+<sup>1</sup> Si la présente ordonnance n’en dispose pas autrement, l’émolument pour les décisions judiciaires rendues dans une procédure sommaire en matière de poursuite (art. 251 du code de procédure civile, CPC[^26]) est fonction de la valeur litigieuse:
 
-| Valeur litigieuse en francs | Emolument en francs |
-|---|---|
-| jusqu’à 1 000 | 40 à 150.– |
-| supérieure à 1 000 et ne dépassant pas 10 000 | 50 à 300.– |
-| supérieure à 10 000 et ne dépassant pas 100 000 | 60 à 500.– |
-| supérieure à 100 000 et ne dépassant pas 1 000 000 | 70 à 1000.– |
-| supérieure à 1 000 000 | 120 à 2000.– |
+| Valeur litigieuse en francs | Émolument en francs |  |  |  |
+|---|---|---|---|---|
+|  |  | jusqu’à | 1 000 | 40–150 |
+| supérieure à | 1 000 | et ne dépassant pas | 10 000 | 50–300 |
+| supérieure à | 10 000 | et ne dépassant pas | 100 000 | 60–500 |
+| supérieure à | 100 000 | et ne dépassant pas | 1 000 000 | 70–2 000 |
+| supérieure à | 1 000 000 |  |  | 500–4 000 |
 
-###### Art. 49 et 50[^15]
+<sup>2</sup> L’émolument pour les décisions judiciaires concernant la force exécutoire d’un jugement rendu dans un État étranger au sens de l’art. 271, al. 3, LP est de 1000 francs au plus.
+
+<sup>3</sup> Aucun émolument n’est perçu pour les décisions judiciaires lorsqu’elles concernent la garantie ou l’exécution d’une prétention appartenant aux domaines mentionnés à l’art. 114 CPC.
+
+###### Art. 49 et 50[^27]
 
 ## Section 2 Affaires de poursuite et de faillite
 
@@ -519,26 +541,26 @@ L’émolument pour les décisions du juge du concordat est de 200 à 2500 franc
 
 Les émoluments et honoraires dans la procédure de sursis extraordinaire sont fixés, par analogie, selon les art. 40, 54 et 55.
 
-## Section 4 …
+## Section 4 ...
 
-###### Art. 58 à 60[^16]
+###### Art. 58 à 60[^28]
 
 ## Section 5 Plainte et recours; dépens
 
-###### Art. 61 Emoluments
+###### Art. 61 Émoluments
 
-<sup>1</sup> La juridiction supérieure à laquelle sont déférées les décisions rendues dans une procédure sommaire en matière de poursuite (art. 251 CPC[^17]) peut prélever un émolument n’excédant pas une fois et demie l’émolument que peut prélever l’autorité de première instance. [^18]
+<sup>1</sup> La juridiction supérieure à laquelle sont déférées les décisions rendues dans une procédure sommaire en matière de poursuite (art. 251 CPC[^29]) peut prélever un émolument n’excédant pas une fois et demie l’émolument que peut prélever l’autorité de première instance. [^30]
 
 <sup>2</sup>
 
 Sont gratuites:
 
 - a. la procédure de plainte devant l’autorité de surveillance et le recours contre une décision sur la plainte (art. 17 à 19 LP);
-- b.[^19] dans les procédures de sursis, de faillite et de concordat concernant les banques, la procédure de recours devant le juge du sursis, le juge de la faillite et le juge du concordat.
+- b.[^31] dans les procédures de sursis, de faillite et de concordat concernant les banques, la procédure de recours devant le juge du sursis, le juge de la faillite et le juge du concordat.
 
 ###### Art. 62 Dépens
 
-<sup>1</sup> …[^20]
+<sup>1</sup> ...[^32]
 
 <sup>2</sup> Dans la procédure de plainte au sens des art. 17 à 19 LP, il ne peut être alloué aucun dépens.
 
@@ -546,28 +568,45 @@ Sont gratuites:
 
 ###### Art. 63
 
-<sup>1</sup> L’ordonnance du 7 juillet 1971[^21] sur les frais applicable à la loi fédérale sur la poursuite pour dettes et la faillite est abrogée. Elle s’applique cependant aux opérations effectuées jusqu’au 31 décembre 1996 et pour lesquelles le décompte sera établi plus tard.
+<sup>1</sup> L’ordonnance du 7 juillet 1971[^33] sur les frais applicable à la loi fédérale sur la poursuite pour dettes et la faillite est abrogée. Elle s’applique cependant aux opérations effectuées jusqu’au 31 décembre 1996 et pour lesquelles le décompte sera établi plus tard.
 
 <sup>2</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1997.
 
+###### Art. 63a[^34] Disposition transitoire concernant la modification du 28 avril 2021
+
+L’ancien droit s’applique aux opérations qui sont effectuées avant l’entrée en vigueur de la modification du 28 avril 2021 et pour lesquelles le décompte est établi après cette date.
+
 [^1]: RS 281.1
-[^2]: Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^3]: Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 275).
-[^5]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4585).
-[^6]: Nouvelle teneur selon le ch. II 20 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
-[^7]: Introduite par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^8]: Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^9]: RS 172.220.111.31
-[^10]: Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^11]: Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC (RO 2010 3053). Nouvelle teneur selon le ch. I de l’O du 20 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 275).
-[^12]: RS 211.413.1
-[^13]: RS 272
+[^2]: Introduit par le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^3]: Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^4]: Introduit par le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^5]: Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 20 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 275).
+[^7]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4585).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^9]: Nouvelle teneur selon le ch. II 20 de l’O du 1er déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2779).
+[^10]: Abrogée par le ch. I de l’O du 28 avr. 2021, avec effet au 1er janv. 2022 (RO 2021 259).
+[^11]: Introduite par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^12]: Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^13]: RS 172.220.111.31
 [^14]: Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^15]: Abrogés par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet au 1er janv. 2011 (RO 2010 3053).
-[^16]: Abrogés par le ch. 3 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-[^17]: RS 272
-[^18]: Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-[^19]: L’art. 61, al. 2, let. b est actuellement sans objet. La procédure de sursis, de faillite et de concordat concernant les banques est réglée, depuis le 1er juil. 2004, dans les art. 33 à 37g de la loi sur les banques (RS 952.0).
-[^20]: Abrogé par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet au 1er janv. 2011 (RO 2010 3053).
-[^21]: [RO 1971 1080, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202]
+[^15]: Introduit par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC (RO 2010 3053). Nouvelle teneur selon le ch. I de l’O du 20 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 275).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^17]: RS 272.1
+[^18]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^21]: Abrogé par le ch. I de l’O du 28 avr. 2021, avec effet au 1er janv. 2022 (RO 2021 259).
+[^22]: Introduit par le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^23]: RS 211.413.1
+[^24]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
+[^26]: RS 272
+[^27]: Abrogés par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet au 1er janv. 2011 (RO 2010 3053).
+[^28]: Abrogés par l’annexe 1 ch. 3 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
+[^29]: RS 272
+[^30]: Nouvelle teneur selon le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+[^31]: L’art. 61, al. 2, let. b est actuellement sans objet. La procédure de sursis, de faillite et de concordat concernant les banques est réglée, depuis le 1er juil. 2004, dans les art. 33 à 37g de la loi sur les banques (RS 952.0).
+[^32]: Abrogé par le ch. II 5 de l’O du 18 juin 2010 portant adaptation d’O au CPC, avec effet au 1er janv. 2011 (RO 2010 3053).
+[^33]: [RO 1971 1080; 1977 2164; 1983 784; 1987 757; 1989 2409; 1991 1312; 1994 202]
+[^34]: Introduit par le ch. I de l’O du 28 avr. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 259).
