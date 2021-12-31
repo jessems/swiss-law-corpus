@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Bundesgesetz vom 25. März 1977 über Sprengstoffe (Sprengstoffgesetz, SprstG)"
 short: "SprstG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über explosionsgefährliche Stoffe
 
 (Sprengstoffgesetz, SprstG**[^1]**)
 
-vom 25. März 1977 (Stand am 1. Januar 2013)
+vom 25. März 1977 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -96,7 +96,7 @@ Als Schiesspulver gelten:
 
 <sup>2</sup> Der Bundesrat kann Treibmittel, die auch andern Zwecken dienen, ausnehmen.
 
-# 2. Abschnitt: …
+# 2. Abschnitt: ...
 
 ###### Art. 8[^12]
 
@@ -119,7 +119,7 @@ Die Aus- und die Durchfuhr von Sprengmitteln und Schiesspulver richten sich:
 
 <sup>2</sup> Pyrotechnische Gegenstände dürfen nur mit einer Bewilligung des Bundes hergestellt oder eingeführt werden. Der Bundesrat regelt Erteilung, Entzug und Erlöschen der Bewilligungen. Er kann von der Bewilligungspflicht für einzelne Produkte oder Produktegruppen absehen, sofern die Sicherheit durch andere Vorkehren gewährleistet ist.[^17]
 
-<sup>3</sup> …[^18]
+<sup>3</sup> *...*[^18]
 
 ###### Art. 10 Bewilligung zum Verkauf im Inland
 
@@ -178,17 +178,17 @@ Der Bundesrat erlässt nach Anhören der Kantone, der Schweizerischen Unfallvers
 
 <sup>5</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^26] beaufsichtigt die Prüfungen.
 
-<sup>6</sup> Die mit dem Vollzug dieses Artikels beauftragten Behörden sind zur Erfüllung ihrer gesetzlichen Aufgaben berechtigt, die AHV-Versichertennummer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^27] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.[^28]
+<sup>6</sup> …[^27]
 
 ###### Art. 15 Verbotener Verkehr
 
-<sup>1</sup> Unbeständige oder gegen äussere Einwirkungen besonders empfindliche Sprengmittel und pyrotechnische Gegenstände dürfen weder hergestellt noch eingeführt werden. Im Zweifel ist der Zentralstelle des Bundesamtes für Polizei[^29] vorher ein Muster zu unterbreiten.
+<sup>1</sup> Unbeständige oder gegen äussere Einwirkungen besonders empfindliche Sprengmittel und pyrotechnische Gegenstände dürfen weder hergestellt noch eingeführt werden. Im Zweifel ist der Zentralstelle des Bundesamtes für Polizei[^28] vorher ein Muster zu unterbreiten.
 
 <sup>2</sup> Der Verkauf von Sprengmitteln und pyrotechnischen Gegenständen im Wanderhandel oder auf Märkten ist untersagt.
 
 <sup>3</sup> An Personen unter 18 Jahren dürfen weder Sprengmittel noch gefährliche Feuerwerkskörper abgegeben werden.
 
-<sup>4</sup> Sprengmittel oder pyrotechnische Gegenstände, die zur eigenen Verwendung erworben wurden und für die ein Ausweis nach Artikel 14 Absatz 2 erforderlich ist, dürfen nicht an Dritte weitergegeben werden.[^30]
+<sup>4</sup> Sprengmittel oder pyrotechnische Gegenstände, die zur eigenen Verwendung erworben wurden und für die ein Ausweis nach Artikel 14 Absatz 2 erforderlich ist, dürfen nicht an Dritte weitergegeben werden.[^29]
 
 <sup>5</sup> Es ist verboten, Sprengmittel und pyrotechnische Gegenstände, die für andere Zwecke bestimmt sind, zu Vergnügungszwecken zu verwenden. Die Kantone können die Verwendung von Schiesspulver für die Feier historischer Anlässe oder für ähnliche Bräuche ausnahmsweise erlauben, wenn für die fachgemässe Verwendung Gewähr besteht.
 
@@ -226,7 +226,7 @@ Auf den Verpackungen und Behältern, in denen Sprengstoffe oder Zündmittel abge
 
 ###### Art. 20 Lagern von Sprengmitteln
 
-<sup>1</sup> Sprengstoffe und Sprengschnüre sind von den übrigen detonierenden Zündmitteln getrennt zu lagern.[^31]
+<sup>1</sup> Sprengstoffe und Sprengschnüre sind von den übrigen detonierenden Zündmitteln getrennt zu lagern.[^30]
 
 <sup>2</sup> Die Sprengmittellager der Hersteller, Importeure und Verkäufer sind nach den anerkannten Regeln der Sicherheitstechnik einzurichten und zu unterhalten; sie müssen insbesondere gegenüber Wohnsiedlungen, öffentlichen Verkehrswegen und Betrieben, die der Allgemeinheit dienen, einen ausreichenden Sicherheitsabstand aufweisen.
 
@@ -246,7 +246,7 @@ Der Bundesrat kann das Lagern und Aufbewahren von pyrotechnischen Gegenständen,
 
 <sup>1</sup> Die Inhaber von Betrieben und Unternehmen, die mit Sprengmitteln oder pyrotechnischen Gegenständen umgehen, müssen ausserdem alle anderen Massnahmen zum Schutze der Arbeitnehmer treffen, die nach den Erfahrungen notwendig, nach dem Stande der Technik anwendbar und den Verhältnissen des Betriebes oder Unternehmens angemessen sind.
 
-<sup>2</sup> Die Bestimmungen über die Unfallverhütung nach dem Bundesgesetz vom 20. März 1981[^32] über die Unfallversicherung bleiben vorbehalten.[^33]
+<sup>2</sup> Die Bestimmungen über die Unfallverhütung nach dem Bundesgesetz vom 20. März 1981[^31] über die Unfallversicherung bleiben vorbehalten.[^32]
 
 ###### Art. 24 Beförderung
 
@@ -272,7 +272,7 @@ Der Bundesrat bestimmt nach Anhören der Kantone, der Schweizerischen Unfallvers
 
 <sup>1</sup> Der Inhaber eines Betriebes oder einer Anlage, in denen Sprengmittel oder pyrotechnische Gegenstände hergestellt, gelagert oder verwendet werden, haftet für den Schaden, der durch die Explosion solcher Mittel oder Gegenstände verursacht wird.
 
-Im Übrigen gelten die allgemeinen Bestimmungen des Obligationenrechts[^34] über die unerlaubten Handlungen.
+Im Übrigen gelten die allgemeinen Bestimmungen des Obligationenrechts[^33] über die unerlaubten Handlungen.
 
 <sup>2</sup> Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
 
@@ -282,9 +282,9 @@ Im Übrigen gelten die allgemeinen Bestimmungen des Obligationenrechts[^34] übe
 
 ###### Art. 28 Zuständigkeit
 
-<sup>1</sup> Die Kantone überwachen den Verkehr mit Sprengmitteln und pyrotechnischen Gegenständen. Artikel 33 Absatz 3 bleibt vorbehalten.[^35]
+<sup>1</sup> Die Kantone überwachen den Verkehr mit Sprengmitteln und pyrotechnischen Gegenständen. Artikel 33 Absatz 3 bleibt vorbehalten.[^34]
 
-<sup>2</sup> Die Zollverwaltung überwacht die Einfuhr von Sprengmitteln und pyrotechnischen Gegenständen.[^36]
+<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit überwacht die Einfuhr von Sprengmitteln und pyrotechnischen Gegenständen.[^35]
 
 <sup>3</sup> Die Überwachung des Verkehrs mit Sprengmitteln in der Armee und in den eidgenössischen und kantonalen Militärverwaltungen ist Sache des Bundes.
 
@@ -296,7 +296,7 @@ Im Übrigen gelten die allgemeinen Bestimmungen des Obligationenrechts[^34] übe
 
 <sup>3</sup> Die Verzeichnisse müssen über Art, Menge, Herkunft und Verbleib der Sprengmittel genaue Auskunft geben.
 
-<sup>4</sup> Die Verzeichnisse samt den Belegen sind fünf Jahre geordnet aufzubewahren. Der Bundesrat kann eine längere Aufbewahrungsfrist vorsehen.[^37]
+<sup>4</sup> Die Verzeichnisse samt den Belegen sind fünf Jahre geordnet aufzubewahren. Der Bundesrat kann eine längere Aufbewahrungsfrist vorsehen.[^36]
 
 <sup>5</sup> Der Bundesrat regelt die Buchführung über pyrotechnische Gegenstände. Er kann sie auf bestimmte Arten beschränken.
 
@@ -306,7 +306,7 @@ Im Übrigen gelten die allgemeinen Bestimmungen des Obligationenrechts[^34] übe
 
 <sup>2</sup> Ereignet sich in Betrieben oder in Unternehmen beim Umgang mit Sprengmitteln oder pyrotechnischen Gegenständen eine Explosion mit Personen- oder erheblichem Sachschaden, so haben die Vorgesetzten unverzüglich die Polizei zu benachrichtigen.
 
-<sup>3</sup> Die Meldepflicht nach Artikel 45 des Unfallversicherungsgesetzes[^38] bleibt vorbehalten.[^39]
+<sup>3</sup> Die Meldepflicht nach Artikel 45 des Unfallversicherungsgesetzes[^37] bleibt vorbehalten.[^38]
 
 ###### Art. 31 Auskunftspflicht
 
@@ -316,19 +316,19 @@ Wer mit Sprengmitteln oder pyrotechnischen Gegenständen umgeht, hat den Vollzug
 
 Die Vollzugsorgane können während der Arbeitszeit Betriebs- und Lagerräume ohne Voranmeldung betreten und besichtigen, die Verzeichnisse und die zugehörigen Unterlagen einsehen sowie Proben fordern oder entnehmen. Sie stellen belastendes Material sicher.
 
-###### Art. 33[^40] Zentralstelle, Sprengstoffliste
+###### Art. 33[^39] Zentralstelle, Sprengstoffliste
 
 <sup>1</sup> Zur Bekämpfung von Sprengstoffdelikten wird bei der vom Bundesrat bezeichneten Verwaltungseinheit eine Zentralstelle errichtet.
 
 <sup>2</sup> Die Zentralstelle führt eine Liste der Sprengmittel. Diese hat informatorischen Charakter und wird den Kantonen und der Schweizerischen Unfallversicherungsanstalt periodisch mitgeteilt.
 
-<sup>3</sup> Die Zentralstelle kontrolliert in Zusammenarbeit mit den zuständigen kantonalen Stellen stichprobeweise die in Verkehr gebrachten Sprengmittel und pyrotechnischen Gegenstände bezüglich ihrer Übereinstimmung mit den gesetzlichen Vorschriften.[^41]
+<sup>3</sup> Die Zentralstelle kontrolliert in Zusammenarbeit mit den zuständigen kantonalen Stellen stichprobeweise die in Verkehr gebrachten Sprengmittel und pyrotechnischen Gegenstände bezüglich ihrer Übereinstimmung mit den gesetzlichen Vorschriften.[^40]
 
-###### Art. 34[^42] Unfallversicherungsgesetz
+###### Art. 34[^41] Unfallversicherungsgesetz
 
-Die Massnahmen zum Schutze der Arbeitnehmer werden nach dem Bundesgesetz vom 20. März 1981[^43] über die Unfallversicherung vollzogen.
+Die Massnahmen zum Schutze der Arbeitnehmer werden nach dem Bundesgesetz vom 20. März 1981[^42] über die Unfallversicherung vollzogen.
 
-# 6a. Abschnitt:[^44] Gebühren
+# 6a. Abschnitt:[^43] Gebühren
 
 ###### Art. 34a
 
@@ -342,11 +342,11 @@ Für die in diesem Gesetz vorgesehenen Bewilligungen werden Gebühren erhoben. D
 
 <sup>2</sup> Sie kann insbesondere zum Schutze Dritter Massnahmen anordnen und bei grober Verletzung von Schutz- oder Sicherheitsvorschriften Sprengmittel und pyrotechnische Gegenstände sicherstellen, Bewilligungen entziehen und Fabrikationsbetriebe einstellen lassen.
 
-###### Art. 36[^45] Rechtsschutz
+###### Art. 36[^44] Rechtsschutz
 
-Verfügungen über Ausweise im Sinne von Artikel 14 unterliegen der Beschwerde an das Staatssekretariat für Bildung, Forschung und Innovation[^46].
+Verfügungen über Ausweise im Sinne von Artikel 14 unterliegen der Beschwerde an das Staatssekretariat für Bildung, Forschung und Innovation[^45].
 
-# 8. Abschnitt: Strafbestimmungen[^47]
+# 8. Abschnitt: Strafbestimmungen[^46]
 
 ###### Art. 37 Unbefugter Verkehr
 
@@ -354,7 +354,7 @@ Verfügungen über Ausweise im Sinne von Artikel 14 unterliegen der Beschwerde a
 
 wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bestraft. Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse.
 
-<sup>2.</sup> Wer ohne Bewilligung Schiesspulver oder schiesspulverhaltige Halb- oder Fertigfabrikate herstellt, einführt oder damit handelt, wird mit Busse bestraft.[^48]
+<sup>2.</sup> Wer ohne Bewilligung Schiesspulver oder schiesspulverhaltige Halb- oder Fertigfabrikate herstellt, einführt oder damit handelt, wird mit Busse bestraft.[^47]
 
 ###### Art. 38 Andere Widerhandlungen
 
@@ -374,17 +374,17 @@ wird mit Haft oder mit Busse bestraft.
 
 ###### Art. 40 Verhältnis zu anderen Strafgesetzen
 
-<sup>1</sup> Die Artikel 224–226 des Strafgesetzbuches[^49] schliessen Strafen nach diesem Gesetz nur aus, wenn sie die Tat nach dem Unrechtsgehalt und dem Verschulden allseitig abgelten.
+<sup>1</sup> Die Artikel 224–226 des Strafgesetzbuches[^48] schliessen Strafen nach diesem Gesetz nur aus, wenn sie die Tat nach dem Unrechtsgehalt und dem Verschulden allseitig abgelten.
 
-<sup>2</sup> und <sup>3</sup> …[^50]
+<sup>2</sup> und <sup>3</sup> *...*[^49]
 
-<sup>4</sup> Die Strafbestimmungen dieses Gesetzes gehen den Artikeln 49 und 50 des Chemikaliengesetzes vom 15. Dezember 2000[^51] und den Artikeln 112 und 113 des Unfallversicherungsgesetzes vom 20. März 1981[^52] vor.[^53]
+<sup>4</sup> Die Strafbestimmungen dieses Gesetzes gehen den Artikeln 49 und 50 des Chemikaliengesetzes vom 15. Dezember 2000[^50] und den Artikeln 112 und 113 des Unfallversicherungsgesetzes vom 20. März 1981[^51] vor.[^52]
 
 ###### Art. 41 Strafverfolgung
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> …[^54]
+<sup>2</sup> *...*[^53]
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -392,7 +392,7 @@ wird mit Haft oder mit Busse bestraft.
 
 <sup>1</sup> Der Bundesrat erlässt die Vollzugsbestimmungen.
 
-<sup>2</sup> Die Kantone bezeichnen die zuständigen Vollzugsbehörden und erlassen die organisatorischen Bestimmungen; …[^55]
+<sup>2</sup> Die Kantone bezeichnen die zuständigen Vollzugsbehörden und erlassen die organisatorischen Bestimmungen; *...*[^54]
 
 <sup>3</sup> Der Vollzug des Gesetzes obliegt, soweit er nicht ausdrücklich dem Bund vorbehalten ist, den Kantonen. Diese können für die Erteilung von Bewilligungen sowie für besondere Kontrollen innerhalb eines vom Bundesrat festzusetzenden Rahmens Gebühren erheben.
 
@@ -408,11 +408,11 @@ wird mit Haft oder mit Busse bestraft.
 
 <sup>4</sup> Zur Rückgabe der Sprengmittel an die Bezugsstelle sind auch Verkäufer verpflichtet, die das Geschäft aufgeben oder keine Bewilligung mehr erhalten.
 
-<sup>5</sup> Kleinverbraucher, die Sprengungen ohne Aufsicht ausführen wollen, haben innert drei Jahren nach Inkrafttreten des Gesetzes einen Ausweis zu erwerben.[^56]
+<sup>5</sup> Kleinverbraucher, die Sprengungen ohne Aufsicht ausführen wollen, haben innert drei Jahren nach Inkrafttreten des Gesetzes einen Ausweis zu erwerben.[^55]
 
-<sup>6</sup> Für Grossverbraucher beträgt diese Frist fünf Jahre. Nachher muss ihr Bestand an Arbeitern mit Ausweisen ihren Aufträgen entsprechen.[^57]
+<sup>6</sup> Für Grossverbraucher beträgt diese Frist fünf Jahre. Nachher muss ihr Bestand an Arbeitern mit Ausweisen ihren Aufträgen entsprechen.[^56]
 
-<sup>7</sup> Die Artikel 9, 10, 15, 17, 27–32 und 34–41 gelten bis zum Inkrafttreten der Waffengesetzgebung des Bundes auch für Munition, die nicht dem Kriegsmaterialgesetz vom 13. Dezember 1996[^58] untersteht; der Bundesrat regelt die Einzelheiten.[^59]
+<sup>7</sup> Die Artikel 9, 10, 15, 17, 27–32 und 34–41 gelten bis zum Inkrafttreten der Waffengesetzgebung des Bundes auch für Munition, die nicht dem Kriegsmaterialgesetz vom 13. Dezember 1996[^57] untersteht; der Bundesrat regelt die Einzelheiten.[^58]
 
 ###### Art. 44 Vorbehalt zugunsten der Kantone
 
@@ -420,7 +420,7 @@ Die Kantone können den Detailhandel mit pyrotechnischen Gegenständen zu Vergn�
 
 ###### Art. 45 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. April 1849[^60] über das Pulverregal wird aufgehoben.
+Das Bundesgesetz vom 30. April 1849[^59] über das Pulverregal wird aufgehoben.
 
 ###### Art. 46 Referendum und Inkrafttreten
 
@@ -428,7 +428,7 @@ Das Bundesgesetz vom 30. April 1849[^60] über das Pulverregal wird aufgehoben.
 
 <sup>2</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Datum des Inkrafttretens: 1. Juni 1980[^61]
+Datum des Inkrafttretens: 1. Juni 1980[^60]
 
 [^1]: Abkürzung eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^2]: [BS 1 3; AS 1976 2001, 1985 659, 1993 3040]. Diesen Bestimmungen entsprechen die Art. 60 Abs. 1, 95 Abs. 1, 107, 110, 118, 123 Abs. 1 und 173 Abs. 1 Bst. b der BV vom 18. April 1999 (SR 101).
@@ -456,38 +456,37 @@ Datum des Inkrafttretens: 1. Juni 1980[^61]
 [^24]: Fassung des zweiten Satzes gemäss Anhang Ziff. 5 des BG vom 12. Juni 2010 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^25]: Eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^26]: Ausdruck gemäss Ziff. I 32 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-[^27]: SR 831.10
-[^28]: Eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^29]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^27]: Eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009 (AS 2010 2617; BBl 2008 7275). Aufgehoben durch Anhang Ziff. 37 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^28]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^29]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^30]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^31]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^32]: SR 832.20
-[^33]: Fassung gemäss Anhang Ziff. 14 des BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
-[^34]: SR 220
-[^35]: Zweiter Satz eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^36]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^37]: Zweiter Satz eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^38]: SR 832.20
-[^39]: Fassung gemäss Anhang Ziff. 14 des BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
-[^40]: Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
-[^41]: Eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^42]: Fassung gemäss Anhang Ziff. 14 des BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
-[^43]: SR 832.20
-[^44]: Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
-[^45]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^46]: Ausdruck gemäss Ziff. I 32 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-[^47]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^48]: Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
-[^49]: SR 311.0
-[^50]: Aufgehoben durch Art. 45 des Kriegsmaterialgesetzes vom 13. Dez. 1996, mit Wirkung seit 1. April 1998 (AS 1998 794; BBl 1995 II 1027).
-[^51]: SR 813.1
-[^52]: SR 832.20
-[^53]: Fassung gemäss Anhang Ziff. II 5 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
-[^54]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996, mit Wirkung seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
-[^55]: Zweiter Halbsatz aufgehoben durch Ziff. II 54 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^31]: SR 832.20
+[^32]: Fassung gemäss Anhang Ziff. 14 des BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
+[^33]: SR 220
+[^34]: Zweiter Satz eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^35]: Fassung gemäss Ziff. I 37 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^36]: Zweiter Satz eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^37]: SR 832.20
+[^38]: Fassung gemäss Anhang Ziff. 14 des BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
+[^39]: Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+[^40]: Eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^41]: Fassung gemäss Anhang Ziff. 14 des BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (AS 1982 1676 1724 Art. 1 Abs. 1; BBl 1976 III 141).
+[^42]: SR 832.20
+[^43]: Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
+[^44]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^45]: Ausdruck gemäss Ziff. I 32 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+[^46]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^47]: Fassung gemäss Ziff. I 3 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 258, BBl 2000 3369).
+[^48]: SR 311.0
+[^49]: Aufgehoben durch Art. 45 des Kriegsmaterialgesetzes vom 13. Dez. 1996, mit Wirkung seit 1. April 1998 (AS 1998 794; BBl 1995 II 1027).
+[^50]: SR 813.1
+[^51]: SR 832.20
+[^52]: Fassung gemäss Anhang Ziff. II 5 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
+[^53]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 1996, mit Wirkung seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
+[^54]: Zweiter Halbsatz aufgehoben durch Ziff. II 54 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^55]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^56]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^57]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^58]: SR 514.51
-[^59]: Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
-[^60]: [BS 5 686; AS 1974 1857 Anhang Ziff. 5]
-[^61]: BRB vom 26. März 1980
+[^57]: SR 514.51
+[^58]: Eingefügt durch Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
+[^59]: [BS 5 686; AS 1974 1857 Anhang Ziff. 5]
+[^60]: BRB vom 26. März 1980

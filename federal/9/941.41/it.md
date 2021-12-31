@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Legge federale del 25 marzo 1977 sugli esplosivi (LEspl)"
 short: "LEspl"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20130101/it/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sugli esplosivi
 
 (LEspl)**[^1]**
 
-del 25 marzo 1977 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+del 25 marzo 1977 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -96,7 +96,7 @@ Per polvere da fuoco s’intende:
 
 <sup>2</sup> Il Consiglio federale può escludere i propellenti che servono anche ad altri scopi.
 
-# Sezione 2:...
+# Sezione 2: ...
 
 ###### Art. 8[^12]
 
@@ -178,11 +178,11 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 
 <sup>5</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^23] esercita la vigilanza sugli esami.
 
-<sup>6</sup> Per adempiere i loro compiti legali, le autorità incaricate di eseguire il presente articolo sono autorizzate a utilizzare sistematicamente il numero d’assicurato AVS conformemente alle disposizioni della legge federale del 20 dicembre 1946[^24] su l’assicurazione per la vecchiaia e per i superstiti.[^25]
+<sup>6</sup> ...[^24]
 
 ###### Art. 15 Commercio vietato
 
-<sup>1</sup> Gli esplosivi e i pezzi pirotecnici poco stabili o particolarmente sensibili alle influenze esterne non possono essere né fabbricati né importati. Nei casi dubbi deve essere dapprima presentato un campione all’ufficio centrale dell’Ufficio federale di polizia[^26].
+<sup>1</sup> Gli esplosivi e i pezzi pirotecnici poco stabili o particolarmente sensibili alle influenze esterne non possono essere né fabbricati né importati. Nei casi dubbi deve essere dapprima presentato un campione all’ufficio centrale dell’Ufficio federale di polizia[^25].
 
 <sup>2</sup> La vendita, ambulante o su mercati, di esplosivi o pezzi pirotecnici è vietata.
 
@@ -246,7 +246,7 @@ Il Consiglio federale può agevolare le condizioni relative al deposito e alla c
 
 <sup>1</sup> I proprietari di aziende e imprese che commerciano con esplosivi o pezzi pirotecnici sono inoltre tenuti a prendere, a favore dei lavoratori, tutti i provvedimenti protettivi dettati dall’esperienza, applicabili secondo l’evoluzione tecnologica e adeguati alle condizioni dell’azienda o dell’impresa.
 
-<sup>2</sup> Sono riservate le disposizioni sulla prevenzione degli infortuni giusta la legge federale del 20 marzo 1981[^27] sull’assicurazione contro gli infortuni.[^28]
+<sup>2</sup> Sono riservate le disposizioni sulla prevenzione degli infortuni giusta la legge federale del 20 marzo 1981[^26] sull’assicurazione contro gli infortuni.[^27]
 
 ###### Art. 24 Trasporto
 
@@ -270,7 +270,7 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 
 ###### Art. 27 Responsabilità civile
 
-<sup>1</sup> Il proprietario di un’azienda o di un impianto in cui sono fabbricati, depositati o impiegati esplosivi o pezzi pirotecnici è responsabile del danno provocato dalla loro esplosione. Per il resto sono applicabili le disposizioni generali del codice delle obbligazioni[^29], concernenti gli atti illeciti.
+<sup>1</sup> Il proprietario di un’azienda o di un impianto in cui sono fabbricati, depositati o impiegati esplosivi o pezzi pirotecnici è responsabile del danno provocato dalla loro esplosione. Per il resto sono applicabili le disposizioni generali del codice delle obbligazioni[^28], concernenti gli atti illeciti.
 
 <sup>2</sup> È liberato dalla responsabilità chi prova che il danno è dovuto a forza maggiore, colpa grave della parte lesa o di un terzo.
 
@@ -280,9 +280,9 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 
 ###### Art. 28 Competenza
 
-<sup>1</sup> I Cantoni sorvegliano il commercio di esplosivi e pezzi pirotecnici. È fatto salvo l’articolo 33 capoverso 3.[^30]
+<sup>1</sup> I Cantoni sorvegliano il commercio di esplosivi e pezzi pirotecnici. È fatto salvo l’articolo 33 capoverso 3.[^29]
 
-<sup>2</sup> L’Amministrazione delle dogane vigila sull’importazione di esplosivi e pezzi pirotecnici.[^31]
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini vigila sull’importazione di esplosivi e pezzi pirotecnici.[^30]
 
 <sup>3</sup> La vigilanza sul commercio con esplosivi nell’esercito e nelle amministrazioni militari federali e cantonali spetta alla Confederazione.
 
@@ -294,7 +294,7 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 
 <sup>3</sup> Negli inventari devono essere indicati esattamente il tipo e la quantità degli esplosivi, la loro provenienza, la loro destinazione o il loro uso.
 
-<sup>4</sup> Gli inventari con gli atti devono essere custoditi in buon ordine durante cinque anni con i rispettivi giustificativi. Il Consiglio federale può prevedere un termine di conservazione più lungo.[^32]
+<sup>4</sup> Gli inventari con gli atti devono essere custoditi in buon ordine durante cinque anni con i rispettivi giustificativi. Il Consiglio federale può prevedere un termine di conservazione più lungo.[^31]
 
 <sup>5</sup> Il Consiglio federale disciplina la tenuta degli inventari dei pezzi pirotecnici. Esso può restringerla a determinati tipi.
 
@@ -304,7 +304,7 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 
 <sup>2</sup> Se in un’impresa che commercia esplosivi o pezzi pirotecnici avviene un’esplosione provocante pregiudizio all’integrità delle persone o danno considerevole alle cose, i superiori responsabili devono avvisare senza indugio la polizia.
 
-<sup>3</sup> È riservato l’obbligo di annunciare l’infortunio conformemente all’articolo 45 della legge federale del 20 marzo 1981[^33] sull’assicurazione contro gli infortuni.[^34]
+<sup>3</sup> È riservato l’obbligo di annunciare l’infortunio conformemente all’articolo 45 della legge federale del 20 marzo 1981[^32] sull’assicurazione contro gli infortuni.[^33]
 
 ###### Art. 31 Obbligo d’informare
 
@@ -314,19 +314,19 @@ Chiunque commercia con esplosivi o pezzi pirotecnici deve informare gli organi i
 
 Gli organi d’esecuzione possono, durante le ore di lavoro, entrare senza preavviso nei locali di aziende e depositi per ispezionarli, esaminare inventari e rispettivi documenti nonché chiedere o prelevare campioni. Essi mettono al sicuro il materiale che può servire come mezzo di prova.
 
-###### Art. 33[^35] Ufficio centrale, elenco delle materie esplosive
+###### Art. 33[^34] Ufficio centrale, elenco delle materie esplosive
 
 <sup>1</sup> Per reprimere reati commessi con esplosivi, è istituito un Ufficio centrale presso l’unità amministrativa designata dal Consiglio federale.
 
 <sup>2</sup> L’Ufficio centrale allestisce un elenco degli esplosivi. L’elenco ha carattere informativo ed è comunicato periodicamente ai Cantoni e all’Istituto nazionale svizzero d’assicurazione contro gli infortuni.
 
-<sup>3</sup> In collaborazione con le autorità cantonali competenti, l’Ufficio centrale verifica mediante controlli per campionatura che gli esplosivi e i pezzi pirotecnici messi in commercio siano conformi alle prescrizioni legali.[^36]
+<sup>3</sup> In collaborazione con le autorità cantonali competenti, l’Ufficio centrale verifica mediante controlli per campionatura che gli esplosivi e i pezzi pirotecnici messi in commercio siano conformi alle prescrizioni legali.[^35]
 
-###### Art. 34[^37] Legge sull’assicurazione contro gli infortuni
+###### Art. 34[^36] Legge sull’assicurazione contro gli infortuni
 
-I provvedimenti intesi a garantire protezione ai lavoratori sono eseguiti secondo la legge federale del 20 marzo 1981[^38] sull’assicurazione contro gli infortuni.
+I provvedimenti intesi a garantire protezione ai lavoratori sono eseguiti secondo la legge federale del 20 marzo 1981[^37] sull’assicurazione contro gli infortuni.
 
-# Sezione 6a:[^39] Tasse
+# Sezione 6a:[^38] Tasse
 
 ###### Art. 34a
 
@@ -340,11 +340,11 @@ Per le autorizzazioni previste nella presente legge sono riscosse tasse. Il Cons
 
 <sup>2</sup> L’autorità può segnatamente ordinare provvedimenti a protezione di terzi nonché, in caso di violazione grave delle prescrizioni di protezione o di sicurezza, mettere al sicuro gli esplosivi e i pezzi pirotecnici, revocare le autorizzazioni e far sospendere l’attività delle aziende di fabbricazione.
 
-###### Art. 36[^40] Protezione giuridica
+###### Art. 36[^39] Protezione giuridica
 
-Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono essere impugnate mediante ricorso alla Segreteria di Stato per la formazione, la ricerca e l’innovazione[^41].
+Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono essere impugnate mediante ricorso alla Segreteria di Stato per la formazione, la ricerca e l’innovazione[^40].
 
-# Sezione 8: Disposizioni penali[^42]
+# Sezione 8: Disposizioni penali[^41]
 
 ###### Art. 37 Commercio non autorizzato
 
@@ -352,7 +352,7 @@ Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono es
 
 è punito, se ha agito intenzionalmente, con la detenzione o con la multa. Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa.
 
-2.[^43] Chiunque, senza autorizzazione, fabbrica, importa o commercia polvere da fuoco oppure semifabbricati o prodotti finiti che la contengono è punito con la multa.
+<sup>2.</sup> Chiunque, senza autorizzazione, fabbrica, importa o commercia polvere da fuoco oppure semifabbricati o prodotti finiti che la contengono è punito con la multa.[^42]
 
 ###### Art. 38 Altre infrazioni
 
@@ -372,17 +372,17 @@ chiunque in altro modo contravviene intenzionalmente alla presente legge, alle d
 
 ###### Art. 40 Rapporto con altre leggi penali
 
-<sup>1</sup> Gli articoli 224 a 226 del Codice penale[^44] escludono l’irrogazione di pene giusta la presente legge soltanto se ricoprono l’atto in tutti i suoi aspetti, sia sul piano dell’illecito sia su quello della colpa.
+<sup>1</sup> Gli articoli 224 a 226 del Codice penale[^43] escludono l’irrogazione di pene giusta la presente legge soltanto se ricoprono l’atto in tutti i suoi aspetti, sia sul piano dell’illecito sia su quello della colpa.
 
-<sup>2</sup> e <sup>3</sup> ...[^45]
+<sup>2</sup> e <sup>3</sup> ...[^44]
 
-<sup>4</sup> Le disposizioni penali della presente legge prevalgono sugli articoli 49 e 50 della legge del 15 dicembre 2000[^46] sui prodotti chimici e sugli articoli 112 e 113 della legge del 20 marzo 1981[^47] sull’assicurazione contro gli infortuni.[^48]
+<sup>4</sup> Le disposizioni penali della presente legge prevalgono sugli articoli 49 e 50 della legge del 15 dicembre 2000[^45] sui prodotti chimici e sugli articoli 112 e 113 della legge del 20 marzo 1981[^46] sull’assicurazione contro gli infortuni.[^47]
 
 ###### Art. 41 Perseguimento penale
 
 <sup>1</sup> Il perseguimento penale incombe ai Cantoni.
 
-<sup>2</sup> ...[^49]
+<sup>2</sup> ...[^48]
 
 # Sezione 9: Disposizioni finali
 
@@ -390,9 +390,9 @@ chiunque in altro modo contravviene intenzionalmente alla presente legge, alle d
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-<sup>2</sup> I Cantoni designano le competenti autorità esecutive e emanano le necessarie disposizioni organizzative.[^50]
+<sup>2</sup> I Cantoni designano le competenti autorità esecutive e emanano le necessarie disposizioni organizzative.[^49]
 
-<sup>3</sup> Nella misura in cui non è espressamente attribuita alla Confederazione, l’esecuzione della presente legge compete ai Cantoni. ...[^51]
+<sup>3</sup> Nella misura in cui non è espressamente attribuita alla Confederazione, l’esecuzione della presente legge compete ai Cantoni. ...[^50]
 
 <sup>4</sup> La Confederazione esercita l’alta vigilanza sull’esecuzione della legge.
 
@@ -410,7 +410,7 @@ chiunque in altro modo contravviene intenzionalmente alla presente legge, alle d
 
 <sup>6</sup> Per i grandi utilizzatori, tale termine è stabilito a cinque anni. Successivamente, l’effettivo degli operai titolari di un permesso d’uso dovrà corrispondere, in tali aziende, alle ordinazioni da eseguire.
 
-<sup>7</sup> Fino all’entrata in vigore della legislazione della Confederazione sulle armi, gli articoli 9, 10, 15, 17, 27–32 e 34–41 sono applicabili anche per munizioni che non sottostanno alla legge del 13 dicembre 1996[^52] sul materiale bellico; il Consiglio federale disciplina i particolari.[^53]
+<sup>7</sup> Fino all’entrata in vigore della legislazione della Confederazione sulle armi, gli articoli 9, 10, 15, 17, 27–32 e 34–41 sono applicabili anche per munizioni che non sottostanno alla legge del 13 dicembre 1996[^51] sul materiale bellico; il Consiglio federale disciplina i particolari.[^52]
 
 ###### Art. 44 Riserva in favore dei Cantoni
 
@@ -418,7 +418,7 @@ I Cantoni possono limitare il commercio al dettaglio di pezzi pirotecnici da spe
 
 ###### Art. 45 Abrogazione
 
-La legge federale del 30 aprile 1849[^54] concernente il diritto regale della polvere da fuoco è abrogata.
+La legge federale del 30 aprile 1849[^53] concernente il diritto regale della polvere da fuoco è abrogata.
 
 ###### Art. 46 Referendum ed entrata in vigore
 
@@ -426,18 +426,18 @@ La legge federale del 30 aprile 1849[^54] concernente il diritto regale della po
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 1980[^55]
+Data dell’entrata in vigore: 1° giugno 1980[^54]
 
-[^1]: Introdotta dal n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^1]: Introdotta dell’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^2]: [CS 1 3; RU 1976 2001, 1985 659, 1993 3040]. A queste disp. corrispondono gli art. 60 cpv. 1, 95 cpv. 1, 107, 110, 118, 123 cpv. 1 e 173 cpv. 1 lett. b della Cost. federale del 18 apr. 1999 (RS 101).
 [^3]: Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
 [^4]: FF 1975 II 1261
 [^5]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^6]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-[^7]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-[^8]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+[^6]: Nuovo testo giusta l’all. n. 3 alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+[^7]: Nuovo testo giusta l’all. n. 3 alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+[^8]: Introdotto dall’all. n. 3 alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 [^9]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-[^10]: Introdotto dal n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^10]: Introdotto dell’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^11]: Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^12]: Abrogato dal n. I della LF del 13 dic. 1996, con effetto dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^13]: Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
@@ -448,38 +448,37 @@ Data dell’entrata in vigore: 1° giugno 1980[^55]
 [^18]: Introdotto dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922). Abrogato dal n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
 [^19]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^20]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^21]: Nuovo testo del per. giusta il n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^22]: Introdotto dal n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^21]: Nuovo testo del per. giusta l’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^22]: Introdotto dall’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^23]: Nuova espr. giusta il n. I 32 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^24]: RS 831.10
-[^25]: Introdotto dal n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^26]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo.
-[^27]: RS 832.20
-[^28]: Nuovo testo giusta il n. 14 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
-[^29]: RS 220
-[^30]: Per. introdotto dal n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^31]: Nuovo testo giusta il n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^32]: Per. introdotto dal n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^33]: RS 832.20
-[^34]: Nuovo testo giusta il n. 14 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
-[^35]: Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^36]: Introdotto dal n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^37]: Nuovo testo giusta il n. 14 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
-[^38]: RS 832.20
-[^39]: Introdotta dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^40]: Nuovo testo giusta il n. 5 dell’all. alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^41]: Nuova espr. giusta il n. I 32 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^42]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^43]: Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^44]: RS 311.0
-[^45]: Abrogati dall’art. 45 della LF del 13 dic. 1996 sul materiale bellico, con effetto dal 1° apr. 1998 (RU 1998 794; FF 1995 II 864).
-[^46]: RS 813.1
-[^47]: RS 832.20
-[^48]: Nuovo testo giusta il n. II 5 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2004 4763 2005 2293; FF 2000 590).
-[^49]: Abrogato dal n. I della LF del 13 dic. 1996, con effetto dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^50]: Nuovo testo giusta il n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^51]: Secondo per. abrogato dal n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^52]: RS 514.51
-[^53]: Introdotto dal il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^54]: [CS 5 658; RU 1974 1857 all. n. 5]
-[^55]: DCF del 26 mar. 1980.
+[^24]: Introdotto dall’all. n. 5 alla LF del 12 giu. 2009 (RU 2010 2617; FF 2008 6385). Abrogato dall’all. n. 37 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^25]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo.
+[^26]: RS 832.20
+[^27]: Nuovo testo giusta l’all. n. 14 alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
+[^28]: RS 220
+[^29]: Per. introdotto dall’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^30]: Nuovo testo giusta il n. I 37 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamenot della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^31]: Per. introdotto dell’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^32]: RS 832.20
+[^33]: Nuovo testo giusta l’all. n. 14 alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
+[^34]: Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^35]: Introdotto dall’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^36]: Nuovo testo giusta l’all. n. 14 alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
+[^37]: RS 832.20
+[^38]: Introdotta dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^39]: Nuovo testo giusta l’all. n. 5 alla LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^40]: Nuova espr. giusta il n. I 32 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^41]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+[^42]: Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^43]: RS 311.0
+[^44]: Abrogati dall’art. 45 della LF del 13 dic. 1996 sul materiale bellico, con effetto dal 1° apr. 1998 (RU 1998 794; FF 1995 II 864).
+[^45]: RS 813.1
+[^46]: RS 832.20
+[^47]: Nuovo testo giusta l’all. n. II 5 alla L del 15 dic. 2000 sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2004 4763 2005 2293; FF 2000 590).
+[^48]: Abrogato dal n. I della LF del 13 dic. 1996, con effetto dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^49]: Nuovo testo giusta il n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^50]: Secondo per. abrogato dal n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^51]: RS 514.51
+[^52]: Introdotto dal il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^53]: [CS 5 658; RU 1974 1857 all. n. 5]
+[^54]: DCF del 26 mar. 1980.
