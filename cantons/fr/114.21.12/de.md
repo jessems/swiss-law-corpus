@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.12"
 title: "Verordnung über die Informatikplattform für die Einwohnerregisterdaten"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.12/versions/6200/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.12/versions/7101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6393"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Informatikplattform für die Einwohnerregisterdaten
 
-vom 14.06.2010 (Fassung in Kraft getreten am 01.07.2016)
+vom 14.06.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -44,11 +44,11 @@ beschliesst:
 
 ###### Art. 3 Zugriff auf die Daten der kantonalen Informatikplattform – Verfahrensablauf
 
-<sup>1</sup> Das Amt unterbreitet die vollständig ausgefüllten Gesuche der kantonalen Aufsichtsbehörde für Öffentlichkeit und Datenschutz zur Stellungnahme. Im Fall eines Gesuchs betreffend Austausch der Daten muss es ebenfalls die Stellungnahme des Amts für Informatik und Telekommunikation zur technischen Machbarkeit des Gesuchs und zum Kostenvoranschlag einholen.
+<sup>1</sup> Das Amt unterbreitet die vollständig ausgefüllten Gesuche der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation zur Stellungnahme. Im Fall eines Gesuchs betreffend Austausch der Daten muss es ebenfalls die Stellungnahme des Amts für Informatik und Telekommunikation zur technischen Machbarkeit des Gesuchs und zum Kostenvoranschlag einholen.
 
 <sup>2</sup> Es leitet danach das Gesuch zusammen mit der oben erwähnten Stellungnahme an die Sicherheits- und Justizdirektion (die Direktion) zum Entscheid weiter.
 
-<sup>3</sup> Der Entscheid wird dem Gesuchsteller zugestellt und der kantonalen Aufsichtsbehörde für Öffentlichkeit und Datenschutz, dem Amt sowie dem Amt für Informatik und Telekommunikation mitgeteilt.
+<sup>3</sup> Der Entscheid wird dem Gesuchsteller zugestellt und der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation, dem Amt sowie dem Amt für Informatik und Telekommunikation mitgeteilt.
 
 <sup>4</sup> Das Verfahren ist kostenlos. Falls jedoch Arbeiten unternommen werden müssen, um dem Gesuch zu entsprechen, gehen die Kosten zulasten des Gesuchstellers.
 
@@ -58,7 +58,7 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligung ist unbefristet.
 
-<sup>2</sup> Das Amt prüft in Zusammenarbeit mit der kantonalen Aufsichtsbehörde für Öffentlichkeit und Datenschutz regelmässig die erteilten Bewilligungen.
+<sup>2</sup> Das Amt prüft in Zusammenarbeit mit der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation regelmässig die erteilten Bewilligungen.
 
 <sup>3</sup> Entspricht das Zugriffsrecht nicht mehr den gesetzlichen Anforderungen, so teilt das Amt dies der Direktion mit; die Direktion kann die Bewilligung entziehen.
 
@@ -101,6 +101,9 @@ beschliesst:
 | 18.12.2012 | Art. 5 | geändert | 01.01.2013 | 2012_129 |
 | 21.06.2016 | Art. 2 | geändert | 01.07.2016 | 2016_087 |
 | 21.06.2016 | Art. 3 | geändert | 01.07.2016 | 2016_087 |
+| 31.01.2022 | Art. 3 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 3 Abs. 3 | geändert | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 4 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -109,4 +112,7 @@ beschliesst:
 | Erlass | Grunderlass | 14.06.2010 | 01.07.2010 | 2010_068 |
 | Art. 2 | geändert | 21.06.2016 | 01.07.2016 | 2016_087 |
 | Art. 3 | geändert | 21.06.2016 | 01.07.2016 | 2016_087 |
+| Art. 3 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 3 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 4 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 5 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
