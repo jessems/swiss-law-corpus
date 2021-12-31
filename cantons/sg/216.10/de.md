@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.10"
 title: "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/185478/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/215582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17256"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über Berichterstattung, Rechnung und Eigenkapital der
 Pädagogischen Hochschule St.Gallen
-vom 8. Dezember 2015 (Stand 1. Januar 2016)
+vom 8. Dezember 2015 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -82,14 +82,15 @@ Art. 4
 
 Anhang zur Jahresrechnung
 
-Der Anhang zur Jahresrechnung enthält insbesondere Erläuterungen zur Konsolidierung und Angaben zu den internen Verrechnungen zwischen den Teilbereichen der Pädagogischen Hochschule.
+Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht 3,
+einen Rückstellungsspiegel sowie Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Pädagogischen Hochschule.*
 1
 
 Art. 5
 
 Einreichung und Kenntnisnahme
 
-Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden der Regierung bis Ende Mai vorgelegt.
+Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden der Regierung bis Ende Juni vorgelegt.*
 1
 
 Die Regierung nimmt den Geschäftsbericht und die Jahresrechnung zur Kenntnis.
@@ -104,7 +105,7 @@ Inhalt
 
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des
 Kantonsbeitrags informiert über die Leistungserbringung und Mittelverwendung
-der gesamten Leistungsperiode. 3
+der gesamten Leistungsperiode. 4
 1
 
 2
@@ -119,6 +120,17 @@ Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des
 Kantonsbeitrags wird der Regierung bis Ende Juni des letzten Jahres der Leistungsperiode vorgelegt.
 1
 
+3
+4
+
+2
+
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Art. 12d Abs. 2 Bst. b GPHSG.
+
+216.10
+
 II. Eigenkapital
 Art. 8
 
@@ -129,13 +141,6 @@ Definition und Zweck
 Das Eigenkapital entspricht den um die Verbindlichkeiten (Fremdkapital) reduzierten Vermögenswerten (Aktiven).
 1
 
-3
-
-2
-
-Art. 12d Abs. 2 Bst. b GPHSG.
-
-216.10
 Das Eigenkapital dient der Wahrung der Entwicklungs- und Risikofähigkeit der
 Pädagogischen Hochschule.
 2
@@ -147,6 +152,7 @@ Gliederung
 Das Eigenkapital besteht aus:
 a) Grundkapital;
 b) Fondskapital;
+bbis)* strategischem Investitionskapital;
 c) freiem Kapital.
 1
 
@@ -157,47 +163,81 @@ Grundkapital
 Das Grundkapital dient der Sicherstellung des Leistungsauftrags bei unerwarteten Mehraufwendungen oder Mindererträgen während der Leistungsperiode.
 1
 
-Das Grundkapital beträgt zu Beginn der Leistungsperiode 40 Prozent des durchschnittlichen jährlichen Kantonsbeitrags.
+Das Grundkapital beträgt zu Beginn der Leistungsperiode höchstens 40 Prozent
+des durchschnittlichen jährlichen Kantonsbeitrags.*
 2
 
-Weist das Grundkapital zu Beginn der Leistungsperiode nicht die Höhe nach
-Abs. 2 dieser Bestimmung auf, kann der Leistungsauftrag:
+Ist das Grundkapital zu Beginn der Leistungsperiode tiefer als der Zielwert nach
+Abs. 2 dieser Bestimmung, kann der Leistungsauftrag:*
 a) eine Erhöhung des Kantonsbeitrags zur Aufstockung des Grundkapitals vorsehen;
 b) die Unterdeckung bei der Festlegung von Kriterien für das Eintreten unvorhersehbarer Entwicklungen oder ausserordentlicher Umstände nach Art. 12c
 Abs. 3 des Gesetzes über die Pädagogische Hochschule St.Gallen vom
-19. April 20064 berücksichtigen.
+19. April 20065 berücksichtigen.
 3
+
+Ist das Grundkapital zu Beginn der Leistungsperiode höher als der Zielwert nach
+Abs. 2 dieser Bestimmung, wird der übersteigende Teil dem Entwicklungskapital
+nach Art. 12 Abs. 1bis Bst. a dieses Erlasses zugewiesen.*
+4
 
 Art. 11
 1
 
+5
+
 Fondskapital
+a) Zweck und Gliederung*
 
 Das Fondskapital dient der Finanzierung besonderer Aufgaben.
-
-Es umfasst:
-a) das Eigenkapital aus Zuwendungen mit einer unabänderlichen Zweckbestimmung;
-b) das Eigenkapital aus Überschüssen aus unternehmerischen Tätigkeiten der
-Pädagogischen Hochschule im Bereich der Weiterbildung, Forschung und
-Dienstleistungen;
-c) das Eigenkapital aus weiteren unternehmerischen Tätigkeiten, soweit es durch
-Beschluss des Rates der Pädagogischen Hochschule einem klaren Zweck zugeordnet wurde und die Zuweisung von der Regierung genehmigt wurde.
-2
-
-4
 
 sGS 216.0.
 
 3
 
 216.10
+Es umfasst:
+a)* das Eigenkapital aus Zuwendungen von Dritten mit einer unabänderlichen
+Zweckbestimmung;
+b)* das Eigenkapital aus Überschüssen aus unternehmerischer Tätigkeit im Bereich der Weiterbildung, Forschung und Dienstleistungen;
+bbis)* das Eigenkapital aus Ausschüttungen aus unternehmerischer Tätigkeit im
+Bereich der Weiterbildung, Forschung und Dienstleistungen, soweit es durch
+Beschluss des Rektorats einem klaren Zweck zugeordnet wurde;
+c)* das Eigenkapital, soweit es durch Beschluss des Rates der Pädagogischen
+Hochschule einem klaren Zweck zugeordnet wurde und die Zuweisung von
+der Regierung genehmigt wurde.
+2
+
+Art. 11b*
+
+Strategisches Investitionskapital
+
+Das strategische Investitionskapital dient der Finanzierung von strategischen
+Aufgaben und Projekten in Berücksichtigung des Kernauftrags der Pädagogischen
+Hochschule. Es wird zentral geführt.
+1
+
+Dem strategischen Investitionskapital werden Mittel aus unternehmerischer Tätigkeit im Bereich der Weiterbildung, Forschung und Dienstleistungen zugewiesen. Wenigstens werden diejenigen Mittel zugewiesen, welche die Obergrenze
+nach Art. 11a Abs. 1 dieses Erlasses übersteigen.
+2
+
+3
+
+Der Rat der Pädagogischen Hochschule regelt die Einzelheiten.
+
 Art. 12
 
 Freies Kapital
 
 Das Eigenkapital wird dem freien Kapital zugerechnet, soweit es sich nicht um
-Grundkapital oder Fondskapital handelt.
+Grundkapital, Fondskapital oder strategisches Eigenkapital handelt.*
 1
+
+Es umfasst:*
+a) das Entwicklungskapital;
+b) den während der Leistungsperiode kumulierten Vortrag aus Ertrags- oder
+Aufwandüberschüssen der Vorjahre;
+c) den Jahreserfolg (Ertrags- oder Aufwandüberschuss).
+1bis
 
 Unterschreitet das Grundkapital am Ende der Leistungsperiode den Zielwert,
 wird freies Kapital im erforderlichen Mass umgebucht.
@@ -207,64 +247,413 @@ wird freies Kapital im erforderlichen Mass umgebucht.
 
 216.10
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+III. Umgang mit Ertrags- oder Aufwandüberschüssen*
+Art. 13*
 
-Änderungstyp
-Grunderlass
+(3.)
 
-nGS-Fundstelle
-2016-004
+Erfolg
+a) innerhalb der Leistungsperiode
 
-Erlassdatum Vollzugsbeginn
-08.12.2015
-01.01.2016
+Der Jahreserfolg (Ertrags- oder Aufwandüberschuss) wird innerhalb der Leistungsperiode vorgetragen.
+1
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-08.12.2015
-01.01.2016
-Erlass
+Art. 14*
 
-Änderungstyp
-Grunderlass
+b) am Ende der Leistungsperiode
+1. Ertragsüberschuss
 
-nGS-Fundstelle
-2016-004
+Ein während der Leistungsperiode kumulierter Ertragsüberschuss wird dem
+Grundkapital zugewiesen, bis dieses den Zielwert nach Art. 11 Abs. 2 dieses Erlasses der nachfolgenden Leistungsperiode erreicht.
+1
+
+Ist der Zielwert erreicht, wird der verbleibende Ertragsüberschuss nach Anhang 3
+dieses Erlasses abhängig von der Kapitalisierung der Pädagogischen Hochschule
+verwendet. In Ausnahmefällen kann der Rat der Pädagogischen Hochschule der
+Regierung begründeten Antrag auf anderweitige Verwendung stellen.
+2
+
+Art. 15*
+
+2. Aufwandüberschuss
+
+Ein während der Leistungsperiode kumulierter Aufwandüberschuss wird über
+das Grundkapital ausgeglichen, soweit das freie Kapital hierzu nicht ausreicht.
+1
 
 5
 
-216.10
+216.10
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Art. 4, Abs. 1
+Art. 5, Abs. 1
+Art. 9, Abs. 1, bbis)
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 10, Abs. 4
+Art. 11
+Art. 11, Abs. 2, a)
+Art. 11, Abs. 2, b)
+Art. 11, Abs. 2, bbis)
+Art. 11, Abs. 2, c)
+Art. 11b
+Art. 12, Abs. 1
+Art. 12, Abs. 1bis
+Gliederungstitel 3.
+Art. 13
+Art. 14
+Art. 15
 Anhang 1
+Anhang 2
+Anhang 3
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
+
+nGS-Fundstelle
+2016-004
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+
+Erlassdatum
+08.12.2015
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+
+Vollzugsbeginn
+01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+08.12.2015
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+
+Vollzugsbeginn
+01.01.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Bestimmung
+Erlass
+Art. 4, Abs. 1
+Art. 5, Abs. 1
+Art. 9, Abs. 1, bbis)
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 10, Abs. 4
+Art. 11
+
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Art. 11, Abs. 2, a)
+Art. 11, Abs. 2, b)
+Art. 11, Abs. 2, bbis)
+Art. 11, Abs. 2, c)
+
+6
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+
+nGS-Fundstelle
+2016-004
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+
+216.10
+Erlassdatum
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+
+Vollzugsbeginn
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Bestimmung
+Art. 11b
+Art. 12, Abs. 1
+Art. 12, Abs. 1bis
+Gliederungstitel 3.
+Art. 13
+Art. 14
+Art. 15
+Anhang 1
+Anhang 2
+Anhang 3
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
+
+nGS-Fundstelle
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+2022-022
+
+7
+
+216.10
+Anhang 11
 
 Angaben im Geschäftsbericht
 Der Geschäftsbericht enthält Angaben:
+–	zur Mittelverwendung gemäss Leistungsauftrag und zur Erfüllung des Grundauftrags;
 – zur Zahl und zur Zusammensetzung der Studierenden;
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
-– zum Betreuungsverhältnis;
 – zu den Kosten der einzelnen Ausbildungen;
-– zur Höhe und zur Struktur des Eigenkapitals;
+–	zum Bestand des Eigenkapitals aus unternehmerischer Tätigkeit und zu dessen
+Ausschüttungen;
+–	zur Entwicklung und zur Verwendung des Fondskapitals, das durch Beschluss
+des Rates der Pädagogischen Hochschule einem klaren Zweck zugeordnet wurde
+und dessen Zuweisung von der Regierung genehmigt wurde;
+– zur Entwicklung und zur Verwendung des strategischen Investitionskapitals;
+– zur Entwicklung und zur Verwendung des Entwicklungskapitals;
 – zu den genutzten Flächen;
-– zum Eigenkapital und den getätigten Rückstellungen.
-Der Geschäftsbericht informiert über wesentliche Anpassungen bei der Erfüllung
-des Grundauftrags.
+–	zum Mietobjektportfolio, das Auskunft über Laufzeit, Bruttomietkosten und
+Mietsubventionen gibt;
+– zu den Aufwendungen des Rates der Pädagogischen Hochschule.
+Der Geschäftsbericht informiert weiter über allfällige:
+– wesentliche Anpassungen des Grundauftrags;
+– unvorhersehbare Entwicklungen und aussergewöhnliche Umstände.
 
-216.10
-Anhang 2
+1
+
+Geändert durch Nachtrag vom 5. April 2022, nGS 2022-022.
+
+216.10
+Anhang 21
 
 Angaben im Bericht über die Erfüllung des Leistungsauftrags
 und die Verwendung des Kantonsbeitrags
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags enthält Angaben:
+–	zur Mittelverwendung gemäss Leistungsauftrag und zur Erfüllung des Grundauftrags;
 – zur Zahl und zur Zusammensetzung der Studierenden;
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
 – zu den Kosten der Ausbildung;
-– zur Höhe und zur Struktur des Eigenkapitals;
+– zur Struktur und zur Entwicklung des Eigenkapitals;
 – zu den Drittmitteln;
+– zu den genutzten Flächen;
 – zur Entwicklung der Lehrerbildung;
 – zu wichtigen Forschungsresultaten;
 – zur Nutzung der Regionalen Didaktischen Zentren;
 – zur Entwicklung der wettbewerblichen Leistungen;
-– zur Erreichung der strategischen Ziele.
+– zur Erreichung der strategischen Ziele;
+–	zu allfällig unvorhersehbaren Entwicklungen oder ausserordentlichen Umständen, welche die Erfüllung des Leistungsauftrags in Frage stellen.
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags enthält eine gesamtheitliche Bewertung der Leistungserbringung der
 Leistungsperiode.
+
+1
+
+Geändert durch Nachtrag vom 5. April 2022, nGS 2022-022.
+
+216.10
+Anhang 31
+
+Umgang mit verbleibendem Ertragsüberschuss am Ende der Leistungsperiode
+«Kapitalisierung
+der Pädagogischen
+Hochschule»1)
+
+1)
+
+Verwendung verbleibender Ertragsüberschuss
+(nach Äufnung Grundkapital)
+1. Zuweisung an
+Entwicklungskapital
+
+2. Rückführung an
+Kanton St.Gallen
+
+≥ 40 % und < 50 %
+
+80 %
+
+20 %
+
+≥ 50 % und < 60 %
+
+60 %
+
+40 %
+
+≥ 60 % und < 70 %
+
+40 %
+
+60 %
+
+≥ 70 % und < 80 %
+
+20 %
+
+80 %
+
+≥ 80 %
+
+0%
+
+100 %
+
+Grundkapital (Art. 10) + Entwicklungskapital (Art. 12 Abs. 1bis Bst. a)
++ ½ strategisches Investitionskapital (Art. 11b)
+Ø Kantonsbeitrag/Jahr [der Folge-Leistungsperiode]
+
+1
+
+Eingefügt durch Nachtrag vom 5. April 2022, nGS 2022-022.
