@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2018-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5d91b7df-87f7-44d7-a048-1a93dffacb14/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/175.11?id=3f4231f9-d36c-4911-9d48-e38c0f18ad3c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "portal-html"
 ---
@@ -33,9 +33,9 @@ décrète
 - b. la municipalité ;
 - c. le syndic.
 
-<sup>2</sup> La loi sur l'exercice des droits politiques (LEDP) règle les élections communales et la repourvue des sièges en cours de législature.
+<sup>2</sup> La loi sur l'exercice des droits politiques (LEDP)[^2] règle les élections communales et la repourvue des sièges en cours de législature.
 
-###### Art. 1a Conditions pour se doter d'un conseil communal ou général[^2]
+###### Art. 1a Conditions pour se doter d'un conseil communal ou général[^3]
 
 <sup>1</sup> Il y a dans chaque commune dont la population ne dépasse pas 1'000 habitants un conseil général et dans chaque commune dont la population dépasse 1'000 habitants un conseil communal.
 
@@ -43,7 +43,9 @@ décrète
 
 <sup>3</sup> Le dernier recensement annuel cantonal publié sert de référence.
 
-###### Art. 2 Attributions[^3]
+<sup>4</sup> Une commune issue d'une fusion de communes dont la population dépasse 1000 habitants peut conserver un conseil général jusqu'à la fin de la législature qui suit la fusion si la convention de fusion le prévoit.
+
+###### Art. 2 Attributions[^4]
 
 <sup>1</sup> Les autorités communales exercent les attributions et exécutent les tâches qui leur sont propres, dans le cadre de la constitution et de la législation cantonales.
 
@@ -51,20 +53,20 @@ décrète
 
 - a. l'organisation de l'administration communale ;
 - b. l'administration des biens de la commune et des fonds à destination spéciale ;
-- c. l'administration du domaine public, le service de la voirie et, dans les limites de la loi spéciale[^4] , la police de la circulation ;
+- c. l'administration du domaine public, le service de la voirie et, dans les limites de la loi spéciale[^5] , la police de la circulation ;
 - d. les mesures propres à assurer l'ordre et la tranquillité publics, ainsi que la salubrité publique ;
 - e. la lutte contre le feu ;
 - f. les tâches assumées par la commune à ses frais exclusifs, par exemple, les services industriels ;
 - g. l'octroi de la bourgeoisie ;
 - h. la fixation des contributions et taxes communales.
 
-###### Art. 2a Prise en charge de choses mobilières laissées par des locataires expulsés - principe[^5]
+###### Art. 2a Prise en charge de choses mobilières laissées par des locataires expulsés - principe[^6]
 
 <sup>1</sup> En application de l'article 2, alinéa 2, lettre d, la commune a le devoir de prendre en charge temporairement les choses mobilières laissées par des locataires dans les lieux dont ils ont été expulsés.
 
 <sup>2</sup> Tous les frais qui en découlent, notamment les frais d'enlèvement, de transport, de conservation, de vente ou de destruction, sont mis à la charge de ces locataires.
 
-###### Art. 2b Modalités[^6]
+###### Art. 2b Modalités[^7]
 
 <sup>1</sup> La municipalité somme par écrit les locataires expulsés de venir récupérer leurs biens dans les meilleurs délais et les informe qu'à défaut, passés six mois au moins, ils pourront être vendus, ou s'il n'ont pas de valeur marchande, détruits ou laissés à disposition de la commune. La municipalité peut fixer un délai plus bref lorsque les coûts de conservation sont particulièrement importants, lorsque les choses conservées sont susceptibles de se déprécier rapidement ou pour d'autres motifs impérieux.
 
@@ -80,17 +82,17 @@ décrète
 
 <sup>1</sup> Les autorités communales exécutent, d'autre part, les tâches qui leur sont déléguées par la constitution et la législation cantonales et fédérales.
 
-###### Art. 3a[^7]
+###### Art. 3a[^8]
 
 <sup>1</sup> Sauf disposition légale contraire, les communes peuvent confier l'exécution de leurs obligations de droit public à un tiers ou à une personne morale de droit privé ou de droit public moyennant l'autorisation du conseil général ou communal et du Conseil d'Etat.
 
-###### Art. 3b Terminologie[^8]
+###### Art. 3b Terminologie[^9]
 
 <sup>1</sup> Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique indifféremment aux femmes et aux hommes.
 
 # Chapitre II Du conseil général et du conseil communal
 
-###### Art. 4 Attributions[^9]
+###### Art. 4 Attributions[^10]
 
 <sup>1</sup> Le conseil général ou communal délibère sur :
 
@@ -126,32 +128,34 @@ décrète
 
 ## Section I Du conseil général
 
-###### Art. 5 Qualité[^10]
+###### Art. 5 Qualité[^11]
 
 <sup>1</sup> Pour être admis au conseil général, il faut être électeur domicilié dans la commune et avoir prêté serment.
 
 <sup>2</sup> La durée des fonctions des membres du conseil général correspond à la législature.
 
-###### Art. 6[^11]
+###### Art. 6[^12]
 
 <sup>1</sup> Les communes ayant un conseil général dressent et tiennent à jour le tableau des membres de ce conseil.
 
-###### Art. 7[^12]
+<sup>2</sup> Un membre du conseil général qui manque deux séances du conseil général consécutives sans juste motif est réputé démissionnaire.
+
+###### Art. 7[^13]
 
 <sup>1</sup> Lorsqu'ils remplissent les conditions de l'article 5 ci-dessus, la municipalité informe les nouveaux citoyens qu'ils ont le droit de siéger au conseil général.
 
-###### Art. 8[^13]
+###### Art. 8[^14]
 
-<sup>1</sup> Les réclamations relatives à la perte ou à l'acquisition de la qualité de membre du conseil général sont portées devant la municipalité, avec recours au Conseil d'Etat. Les dispositions de la LEDP sont applicables par analogie.
+<sup>1</sup> Les réclamations relatives à la perte ou à l'acquisition de la qualité de membre du conseil général sont portées devant la municipalité, avec recours au Conseil d'Etat. Les dispositions de la LEDP[^2] sont applicables par analogie.
 
 ###### Art. 9 Serment
 
 <sup>1</sup> Avant d'entrer en fonctions, les membres du conseil général prêtent le serment suivant :
 
-- "Vous promettez d'être fidèles à la constitution fédérale[^14] et à la constitution du canton de Vaud[^15] , de maintenir et de défendre la liberté et l'indépendance du pays."
+- "Vous promettez d'être fidèles à la constitution fédérale[^15] et à la constitution du canton de Vaud[^16] , de maintenir et de défendre la liberté et l'indépendance du pays."
 - "Vous promettez d'exercer votre charge avec conscience, diligence et fidélité, de contribuer au maintien de l'ordre, de la sûreté et de la tranquillité publics, d'avoir, dans tout ce qui sera discuté, la justice et la vérité devant les yeux, de veiller à la conservation des biens communaux et de remplir avec intégrité et exactitude les diverses fonctions que la loi vous attribue ou pourra vous attribuer."
 
-###### Art. 10 Bureau[^16]
+###### Art. 10 Bureau[^17]
 
 <sup>1</sup> Le conseil général nomme chaque année dans son sein :
 
@@ -163,7 +167,7 @@ décrète
 
 <sup>3</sup> Il définit la composition du bureau dont font partie au minimum le président et les deux scrutateurs.
 
-###### Art. 11[^17]
+###### Art. 11[^18]
 
 <sup>1</sup> Le président, le ou les vice-présidents et le secrétaire sont nommés au scrutin individuel secret; les scrutateurs sont élus au scrutin de liste, leurs suppléants également. Ces élections ont lieu à la majorité absolue au premier tour et à la majorité relative au second.
 
@@ -171,7 +175,7 @@ décrète
 
 <sup>3</sup> Lorsque le nombre de candidats est égal à celui des sièges à repourvoir, l'élection peut s'opérer tacitement. Mention en est faite au procès-verbal.
 
-###### Art. 12[^18]
+###### Art. 12[^19]
 
 <sup>1</sup> Le secrétaire municipal n'est pas éligible aux diverses fonctions mentionnées à l'article 10. Il peut toutefois être élu secrétaire du conseil général.
 
@@ -195,7 +199,7 @@ décrète
 
 <sup>3</sup> La convocation doit être expédiée au moins 5 jours à l'avance, cas d'urgence réservés.
 
-###### Art. 15 Quorum[^19]
+###### Art. 15 Quorum[^20]
 
 <sup>1</sup> Le conseil général ne peut délibérer qu'autant que les membres présents forment le tiers du nombre total de ses membres.
 
@@ -203,7 +207,7 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 15a Publicité[^20]
+###### Art. 15a Publicité[^21]
 
 <sup>1</sup> Les séances du conseil général sont publiques.
 
@@ -213,7 +217,7 @@ décrète
 
 <sup>4</sup> En cas de huis clos, les personnes présentes sont tenues au secret des délibérations.
 
-###### Art. 16 Indemnités[^21]
+###### Art. 16 Indemnités[^22]
 
 <sup>1</sup> Sur proposition de la municipalité, le conseil général fixe les indemnités du syndic et des membres de la municipalité.
 
@@ -223,7 +227,7 @@ décrète
 
 ## Section II Du conseil communal
 
-###### Art. 17[^22]
+###### Art. 17[^23]
 
 <sup>1</sup> Le nombre des membres du conseil communal est fixé selon l'effectif de la population de la commune issu du recensement annuel.
 
@@ -238,13 +242,13 @@ décrète
 
 <sup>3</sup> Le conseil communal peut modifier le nombre de ses membres au plus tard le 30 juin de l'année précédant le renouvellement intégral des autorités communales.
 
-###### Art. 18 …[^23]
+###### Art. 18 …[^24]
 
-###### Art. 19 …[^24]
+###### Art. 19 …[^25]
 
-###### Art. 20 …[^25]
+###### Art. 20 …[^26]
 
-###### Art. 21 …[^26]
+###### Art. 21 …[^27]
 
 ###### Art. 22 Serment
 
@@ -272,13 +276,13 @@ décrète
 
 <sup>3</sup> La convocation doit être expédiée au moins 5 jours à l'avance, cas d'urgence réservés.
 
-###### Art. 26 Quorum[^27]
+###### Art. 26 Quorum[^28]
 
 <sup>1</sup> Le conseil communal ne peut délibérer qu'autant que les membres présents forment la majorité absolue du nombre total de ses membres.
 
 <sup>2</sup> …
 
-###### Art. 27 Publicité[^28]
+###### Art. 27 Publicité[^29]
 
 <sup>1</sup> Les séances du conseil communal sont publiques.
 
@@ -288,13 +292,13 @@ décrète
 
 <sup>4</sup> En cas de huis clos, les personnes présentes sont tenues au secret des délibérations.
 
-###### Art. 28 Personnel communal[^29]
+###### Art. 28 Personnel communal[^30]
 
 <sup>1</sup> Le personnel communal peut faire partie du conseil communal à l'exception des employés supérieurs.
 
 <sup>2</sup> Le règlement sur le statut du personnel communal ou à défaut le contrat d'engagement précise les fonctions supérieures au sens de l'alinéa premier.
 
-###### Art. 29 Indemnités[^30]
+###### Art. 29 Indemnités[^31]
 
 <sup>1</sup> Sur proposition de la municipalité, le conseil communal fixe les indemnités du syndic et des membres de la municipalité.
 
@@ -310,7 +314,7 @@ décrète
 
 ### Sous-section I Droit d'initiative des membres du conseil
 
-###### Art. 31[^31]
+###### Art. 31[^32]
 
 <sup>1</sup> Chaque membre du conseil général ou communal peut exercer son droit d'initiative :
 
@@ -318,7 +322,7 @@ décrète
 - b. en déposant une motion, c'est-à-dire en chargeant la municipalité de présenter une étude sur un objet déterminé ou un projet de décision de compétence du conseil général ou communal ;
 - c. en proposant lui-même un projet de règlement ou de modification d'un règlement ou de partie de règlement ou un projet de décision de compétence du conseil.
 
-###### Art. 32 Droit d'initiative des membres du conseil[^32]
+###### Art. 32 Droit d'initiative des membres du conseil[^33]
 
 <sup>1</sup> Lorsqu'un membre veut user de son droit d'initiative, il remet sa proposition par écrit au président.
 
@@ -335,7 +339,7 @@ décrète
 - e. elle est contraire au droit supérieur, au principe de l'unité de rang, au principe de l'unité de forme ou au principe de l'unité de la matière ; ou
 - f. elle porte sur une compétence qui n'entre pas dans les attributions de l'autorité communale concernée par le type de proposition ou sur une compétence exhaustivement attribuée par la loi à une autorité cantonale ou fédérale.
 
-###### Art. 33 Procédure[^33]
+###### Art. 33 Procédure[^34]
 
 <sup>1</sup> Après avoir entendu l'auteur de la proposition, la municipalité et le président sur la proposition, le conseil statue immédiatement après délibération.
 
@@ -366,7 +370,7 @@ décrète
 
 <sup>4</sup> La discussion qui suit se termine par l'adoption d'une résolution, laquelle ne doit pas contenir d'injonction, ou par le passage à l'ordre du jour.
 
-###### Art. 34a Simple question ou voeu[^34]
+###### Art. 34a Simple question ou voeu[^35]
 
 <sup>1</sup> Un membre du conseil peut adresser une simple question ou émettre un voeu à l'adresse de la municipalité.
 
@@ -374,7 +378,7 @@ décrète
 
 ### Sous-section II Pétition
 
-###### Art. 34b Pétitions[^35]
+###### Art. 34b Pétitions[^36]
 
 <sup>1</sup> Le conseil général ou communal examine les pétitions qui lui sont adressées.
 
@@ -386,7 +390,7 @@ décrète
 
 <sup>5</sup> Si la pétition relève de la compétence du conseil, elle est renvoyée à l'examen d'une commission.
 
-###### Art. 34c Procédure[^36]
+###### Art. 34c Procédure[^37]
 
 <sup>1</sup> La commission détermine l'objet de la pétition en recueillant tous renseignements utiles, le cas échéant après avoir sollicité l'avis de la municipalité.
 
@@ -394,7 +398,7 @@ décrète
 
 <sup>3</sup> Elle demande le préavis de toute autre commission déjà chargée de traiter d'affaires en relation avec l'objet de la pétition. Elle peut se dessaisir de la pétition pour la transmettre à une autre commission moyennant le consentement de cette dernière.
 
-###### Art. 34d[^37]
+###### Art. 34d[^38]
 
 <sup>1</sup> Lorsque l'objet de la pétition entre dans les attributions du conseil général ou communal, la commission rapporte à ce dernier en proposant :
 
@@ -403,13 +407,13 @@ décrète
 
 <sup>2</sup> Lorsque la pétition concerne une attribution de la municipalité ou une compétence exhaustivement attribuée par la loi à une autorité cantonale ou fédérale, la commission rapporte au conseil en proposant le renvoi sans délai à l'autorité compétente. Dans ce cas, le conseil peut demander à la municipalité de l'informer de la suite donnée à la pétition.
 
-###### Art. 34e[^38]
+###### Art. 34e[^39]
 
 <sup>1</sup> Quelle que soit la suite donnée à la pétition, il y sera répondu.
 
 ### Sous-section III Procédures et fonctionnement du conseil général et du conseil communal
 
-###### Art. 35 Droit d'initiative de la municipalité[^39]
+###### Art. 35 Droit d'initiative de la municipalité[^40]
 
 <sup>1</sup> Les propositions présentées par la municipalité au conseil général ou communal sont formulées par écrit. Elles prennent la forme d'un préavis. L'article 33, alinéa 4 est réservé.
 
@@ -423,7 +427,7 @@ décrète
 
 <sup>6</sup> Les rapports des commissions ne sont pas soumis au vote. L'article 35a, alinéa 2 est réservé.
 
-###### Art. 35a Discussion[^40]
+###### Art. 35a Discussion[^41]
 
 <sup>1</sup> Les propositions de décisions ou de règlement portées devant le conseil général ou communal peuvent faire l'objet d'amendements. Les amendements peuvent faire l'objet d'amendements (sous-amendements).
 
@@ -433,7 +437,7 @@ décrète
 - b. les membres du conseil ;
 - c. la municipalité.
 
-###### Art. 35b Vote[^41]
+###### Art. 35b Vote[^42]
 
 <sup>1</sup> La discussion close, le président passe au vote.
 
@@ -447,29 +451,29 @@ décrète
 
 <sup>6</sup> Un nombre de membres du conseil défini par le règlement du conseil peut demander que le vote ait lieu à bulletin secret, si le règlement du conseil ne l'exclut pas. En cas de vote à bulletin secret, le président prend part au vote. En cas d'égalité, l'objet soumis au vote est réputé refusé.
 
-###### Art. 36 …[^42]
+###### Art. 36 …[^43]
 
-###### Art. 37 …[^43]
+###### Art. 37 …[^44]
 
-###### Art. 38 …[^44]
+###### Art. 38 …[^45]
 
-###### Art. 39 …[^45]
+###### Art. 39 …[^46]
 
-###### Art. 40 …[^46]
+###### Art. 40 …[^47]
 
-###### Art. 40a[^47]
+###### Art. 40a[^48]
 
 <sup>1</sup> Le conseil général ou communal s'organise librement.
 
 <sup>2</sup> Il édicte un règlement d'organisation et nomme des commissions.
 
-###### Art. 40b Groupes politiques[^48]
+###### Art. 40b Groupes politiques[^49]
 
 <sup>1</sup> Le règlement du conseil général ou communal peut prévoir la création de groupes politiques.
 
 <sup>2</sup> Le règlement du conseil arrête le nombre minimum de personnes nécessaires à la création d'un groupe politique.
 
-###### Art. 40c Droit à l'information des membres du conseil général ou communal[^49]
+###### Art. 40c Droit à l'information des membres du conseil général ou communal[^50]
 
 <sup>1</sup> Tout membre du conseil général ou communal peut avoir accès à l'information nécessaire à l'exercice de son mandat.
 
@@ -481,7 +485,7 @@ décrète
 
 <sup>3</sup> En cas de divergences entre un membre du conseil général ou communal et la municipalité quant à l'étendue du droit à l'information, le membre du conseil général ou communal ou la municipalité peut saisir le préfet du district, qui conduit la conciliation entre le conseiller et la municipalité. En cas d'échec de la conciliation, le préfet statue. Le recours prévu à l'article 145 est réservé.
 
-###### Art. 40d Secret de fonction[^50]
+###### Art. 40d Secret de fonction[^51]
 
 <sup>1</sup> Les membres du conseil général ou communal et de la municipalité sont soumis au secret de fonction.
 
@@ -494,11 +498,11 @@ décrète
 
 <sup>3</sup> Lorsqu'il constate que des faits couverts par le secret de fonction ont été divulgués, le bureau du conseil en informe le préfet du district qui instruit une enquête administrative. Lorsque cette enquête révèle des faits susceptibles de constituer une infraction au sens de la loi pénale, le préfet transmet le dossier au procureur de l'arrondissement concerné.
 
-###### Art. 40e Commissions[^51] – a) Principes
+###### Art. 40e Commissions[^52] – a) Principes
 
 <sup>1</sup> Il existe au sein du conseil général et du conseil communal différents types de commissions. Il s'agit des commissions instituées par la loi, des commissions de surveillance, des commissions ad hoc, des commissions thématiques.
 
-###### Art. 40f b) Définition[^52]
+###### Art. 40f b) Définition[^53]
 
 <sup>1</sup> Constituent des commissions de surveillance :
 
@@ -514,7 +518,7 @@ décrète
 
 <sup>4</sup> Constituent notamment des commissions thématiques, les commissions nommées pour la durée de la législature, à l'exception de la commission de gestion et de la commission des finances.
 
-###### Art. 40g d) Fonctionnement[^53]
+###### Art. 40g d) Fonctionnement[^54]
 
 <sup>1</sup> Le règlement du conseil définit le mode de désignation des membres des commissions et de leur président.
 
@@ -529,13 +533,13 @@ décrète
 - a. lorsqu'un siège devient vacant, il reste acquis au groupe auquel appartenait le conseiller à remplacer ;
 - b. lorsqu'un membre d'une commission démissionne de son parti ou quitte son groupe politique ou en est exclu, il est réputé démissionnaire de la commission dans laquelle il représentait ce parti ou ce groupe.
 
-###### Art. 40h Droit à l'information des membres des commissions[^54]
+###### Art. 40h Droit à l'information des membres des commissions[^55]
 
 <sup>1</sup> L'article 40c de la présente loi régit le droit à l'information des commissions et de leurs membres, sous réserve de dispositions particulières ou contraires de la présente loi.
 
 <sup>2</sup> Après consultation préalable de la municipalité, une commission peut recevoir ou consulter des intervenants extérieurs pour l'objet traité. Lorsque la commission s'adresse directement à l'administration communale, la municipalité peut demander à être entendue avant que la commission ne procède à l'investigation envisagée et à y participer. En cas d'engagement financier, l'accord de la municipalité est nécessaire.
 
-###### Art. 40i Secret de fonction des membres des commissions[^55]
+###### Art. 40i Secret de fonction des membres des commissions[^56]
 
 <sup>1</sup> L'article 40d de la présente loi régit le secret de fonction des membres des commissions, sous réserve des alinéas 2 à 4 qui suivent.
 
@@ -545,7 +549,7 @@ décrète
 
 <sup>4</sup> Tous les documents destinés à reproduire ou résumer les déclarations ou propos tenus en commission, telles que les notes de séances, sont confidentiels. De tels documents ne peuvent être transmis qu'aux membres de la commission.
 
-###### Art. 40j Récusation[^56]
+###### Art. 40j Récusation[^57]
 
 <sup>1</sup> Un membre du conseil général ou communal ne peut prendre part à une décision ou à une discussion lorsqu'il a un intérêt personnel ou matériel à l'affaire à traiter. Il doit se récuser spontanément ou, à défaut être récusé par un membre du conseil ou par le bureau. Le conseil statue sur la récusation.
 
@@ -565,7 +569,7 @@ décrète
 
 <sup>2</sup> Celle-ci ne peut, en aucun cas, suspendre de son chef cette exécution.
 
-###### Art. 42[^57]
+###### Art. 42[^58]
 
 <sup>1</sup> Les attributions des municipalités s'exercent dans les limites déterminées par les lois et par les règlements communaux. Elles concernent spécialement :
 
@@ -574,7 +578,7 @@ décrète
 - 3. la nomination des collaborateurs et employés de la commune, la fixation de leur traitement et l'exercice du pouvoir disciplinaire (voir art. 4, ch. 9) ;
 - 4. les tâches qui leur sont directement attribuées par la législation cantonale.
 
-###### Art. 43[^58]
+###### Art. 43[^59]
 
 <sup>1</sup> Dans les limites des compétences de la commune, la police a pour objet :
 
@@ -609,7 +613,7 @@ décrète
 - 10. les mesures à prendre en cas de sinistres causés par les forces naturelles ;
 - 11. la délivrance des déclarations, attestations et permis.
 
-###### Art. 44[^59]
+###### Art. 44[^60]
 
 <sup>1</sup> L'administration des biens de la commune comprend :
 
@@ -622,30 +626,30 @@ décrète
   - e. en obligations et bons de caisse de la Caisse fédérale et des CFF ;
   - f. en obligations des cantons suisses ;
   - g. en obligations des communes vaudoises ;
-  - h. en toutes autres valeurs reconnues pupillaires par le Conseil d'Etat[^60] ;
+  - h. en toutes autres valeurs reconnues pupillaires par le Conseil d'Etat[^61] ;
   - i. en actions de la Banque cantonale vaudoise ou de la Banque nationale suisse ;
   - j. en prêts hypothécaires en premier rang selon les normes pratiquées par la Banque cantonale vaudoise :
     - la municipalité peut réaliser des valeurs mobilières provenant de legs, donations ou successions, sauf les titres d'entreprises dans lesquelles la commune a un intérêt public ;
     - la municipalité doit déposer les disponibilités de la commune auprès de la Banque cantonale vaudoise, de la Banque nationale suisse ou encore de tout autre établissement agréé par le conseil général ou communal ;
 - 3. les dépenses relatives à l'administration de la commune, à la gestion du domaine public et privé et à celle des biens affectés aux services publics, dans le cadre du budget et des autres autorisations données par le conseil.
 
-###### Art. 45[^61]
+###### Art. 45[^62]
 
-<sup>1</sup> La municipalité est chargée de réprimer par des amendes l'inobservation des règlements de police et des autres contraventions dans la compétence des autorités communales. La procédure est réglée par la loi sur les contraventions[^62] .
+<sup>1</sup> La municipalité est chargée de réprimer par des amendes l'inobservation des règlements de police et des autres contraventions dans la compétence des autorités communales. La procédure est réglée par la loi sur les contraventions[^63] .
 
 ###### Art. 46
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^63] les émoluments que peuvent percevoir les municipalités.
+<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^64] les émoluments que peuvent percevoir les municipalités.
 
 ## Section II Organisation
 
-###### Art. 47 Nombre[^64]
+###### Art. 47 Nombre[^65]
 
 <sup>1</sup> Les municipalités sont composées de 3, 5, 7 ou 9 membres.
 
 <sup>2</sup> Le conseil général ou communal fixe ce nombre. Il peut le modifier pour la prochaine législature. Sa décision doit alors intervenir au plus tard le 30 juin de l'année précédant le renouvellement intégral des autorités communales.
 
-###### Art. 48 Qualité[^65]
+###### Art. 48 Qualité[^66]
 
 <sup>1</sup> Ne peuvent être simultanément membres d'une municipalité :
 
@@ -653,13 +657,13 @@ décrète
 - b. les oncles, tantes, neveux et nièces de sang, cousins et cousines germains, dans les communes dont la population excède 1'000 habitants ;
 - c. une personne et le frère ou la soeur de son conjoint, de son partenaire enregistré ou de la personne menant de fait une vie de couple avec elle, dans les communes dont la population excède 1'000 habitants.
 
-###### Art. 49[^66]
+###### Art. 49[^67]
 
 <sup>1</sup> Les membres du personnel communal placés sous les ordres de la municipalité ne peuvent faire partie de cette autorité.
 
 <sup>2</sup> Le boursier et le secrétaire, nommés par la municipalité, sont placés directement sous ses ordres.
 
-###### Art. 50[^67]
+###### Art. 50[^68]
 
 <sup>1</sup> Le boursier ne peut ni faire partie de la municipalité ni être conjoint ou partenaire enregistré, parent ou allié en ligne directe ascendante ou descendante, ou frère ou soeur des membres de la municipalité, ni être une personne menant de fait une vie de couple avec l'un de ces membres.
 
@@ -671,19 +675,19 @@ décrète
 
 <sup>1</sup> Le secrétaire de la municipalité ne peut être parent ou allié au syndic au degré prohibé pour les conseillers municipaux par l'article 48 de la présente loi.
 
-###### Art. 52[^68]
+###### Art. 52[^69]
 
 <sup>1</sup> Les fonctions de secrétaire de la municipalité sont incompatibles avec celles de conseiller municipal.
 
 <sup>2</sup> Le département peut, sur demande de la municipalité, autoriser des dérogations à cette règle dans les communes de moins de 400 habitants, en cas de nécessité absolue.
 
-###### Art. 52a[^69]
+###### Art. 52a[^70]
 
 <sup>1</sup> Le secrétaire municipal est le premier collaborateur du syndic et de la municipalité.
 
 <sup>2</sup> Il participe aux séances de la municipalité avec voix consultative et tient le procès verbal des séances.
 
-###### Art. 52b[^70]
+###### Art. 52b[^71]
 
 <sup>1</sup> Le secrétaire municipal est notamment en charge :
 
@@ -695,23 +699,23 @@ décrète
 - f. des tâches que lui attribue la municipalité ;
 - g. de l'organisation de l'installation des autorités après le renouvellement intégral au sens de l'article 83.
 
-###### Art. 53 …[^71]
+###### Art. 53 …[^72]
 
-###### Art. 54 …[^72]
+###### Art. 54 …[^73]
 
-###### Art. 55 …[^73]
+###### Art. 55 …[^74]
 
-###### Art. 56 …[^74]
+###### Art. 56 …[^75]
 
-###### Art. 57 …[^75]
+###### Art. 57 …[^76]
 
-###### Art. 58 …[^76]
+###### Art. 58 …[^77]
 
-###### Art. 59 …[^77]
+###### Art. 59 …[^78]
 
-###### Art. 60 …[^78]
+###### Art. 60 …[^79]
 
-###### Art. 61 …[^79]
+###### Art. 61 …[^80]
 
 ###### Art. 62 Serment
 
@@ -719,13 +723,13 @@ décrète
 
 - "Vous promettez également d'administrer avec fidélité et impartialité les biens communaux ; de ne jamais taire les contraventions aux lois, ordonnances et règlements de police qui pourraient venir à votre connaissance ; de nommer toujours le plus éclairé et le plus propre à l'emploi dont il s'agira ; enfin de n'excéder jamais les attributions qui vous sont confiées."
 
-###### Art. 63 Organisation[^80]
+###### Art. 63 Organisation[^81]
 
 <sup>1</sup> La municipalité s'organise librement.
 
 <sup>2</sup> Elle peut édicter un règlement d'organisation. Elle nomme en son sein un ou deux vice-syndics.
 
-###### Art. 64 Séances[^81]
+###### Art. 64 Séances[^82]
 
 <sup>1</sup> La municipalité se réunit périodiquement en séance ordinaire aux jours fixés par elle et, en outre, en séance extraordinaire convoquée conformément à l'article 73.
 
@@ -739,7 +743,7 @@ décrète
 
 <sup>2</sup> Les décisions sont prises à la majorité; le président prend part au vote; en cas d'égalité, sa voix est prépondérante.
 
-###### Art. 65a Récusation[^82]
+###### Art. 65a Récusation[^83]
 
 <sup>1</sup> Un membre de la municipalité ne peut prendre part à une décision ou à une discussion lorsqu'il a un intérêt personnel ou matériel à l'affaire à traiter. Il doit se récuser spontanément ou, à défaut, être récusé par un membre de la municipalité ou par le collège. La municipalité statue sur la récusation.
 
@@ -749,7 +753,7 @@ décrète
 
 <sup>4</sup> Si le nombre des membres restants de la municipalité est inférieur à la majorité absolue, l'article 139a s'applique.
 
-###### Art. 65b Collégialité[^83]
+###### Art. 65b Collégialité[^84]
 
 <sup>1</sup> Sous réserve de l'article 65a, alinéa 2 de la présente loi, la municipalité fonctionne en collège.
 
@@ -765,7 +769,7 @@ décrète
 
 ## Section III Règles diverses
 
-###### Art. 67 Actes de la municipalité[^84]
+###### Art. 67 Actes de la municipalité[^85]
 
 <sup>1</sup> Pour être réguliers en la forme, les actes de la municipalité doivent être donnés sous la signature du syndic et du secrétaire ou de leur remplaçant désigné par la municipalité, et munis du sceau de cette autorité ; s'ils sont pris en exécution d'une décision du conseil général ou communal, ils doivent mentionner cette décision, laquelle est jointe à l'acte.
 
@@ -781,11 +785,11 @@ décrète
 
 <sup>1</sup> Les actes réguliers en la forme, au sens de l'article 67, engagent la commune, à moins que celle-ci ne rapporte la preuve que le ou les signataires de l'acte, ou l'organe communal lui-même, ont excédé leurs pouvoirs d'une manière manifeste, reconnaissable par les tiers intéressés.
 
-<sup>2</sup> Est réservée la représentation, selon le droit civil, de la commune agissant comme personne de droit privé (art. 32 et ss CO)[^85] .
+<sup>2</sup> Est réservée la représentation, selon le droit civil, de la commune agissant comme personne de droit privé (art. 32 et ss CO)[^86] .
 
-###### Art. 68a …[^86]
+###### Art. 68a …[^87]
 
-###### Art. 69 Rapports et dénonciations[^87]
+###### Art. 69 Rapports et dénonciations[^88]
 
 <sup>1</sup> Les rapports des agents publics, ainsi que les dénonciations officielles des membres des autorités communales, se font au syndic, au conseiller municipal ou au collaborateur désigné par la municipalité.
 
@@ -795,11 +799,11 @@ décrète
 
 <sup>4</sup> Les cas graves sont portés à la connaissance de la municipalité dans sa prochaine séance.
 
-###### Art. 70[^88]
+###### Art. 70[^89]
 
 <sup>1</sup> Les rapports des agents et collaborateurs chargés de signaler les contraventions sont dressés, signés et datés, dans la mesure du possible immédiatement après que leur auteur aura eu connaissance de l'infraction. Ils sont transmis dans le délai le plus bref au syndic ou à l'autorité municipale désignée. Si cette règle n'est pas respectée, ces agents peuvent être punis disciplinairement.
 
-###### Art. 71[^89]
+###### Art. 71[^90]
 
 <sup>1</sup> Ces rapports sont présentés par écrit, avec inscription du jour et de l'heure du dépôt.
 
@@ -807,7 +811,7 @@ décrète
 
 <sup>3</sup> Les contrevenants, les lésés ou leurs mandataires peuvent, sans frais, prendre connaissance et copie des rapports dressés dans les affaires de la compétence répressive de la municipalité.
 
-###### Art. 71a Actes du conseil général ou communal[^90]
+###### Art. 71a Actes du conseil général ou communal[^91]
 
 <sup>1</sup> Pour être réguliers en la forme, les actes du conseil général ou communal doivent être donnés sous la signature du président et du secrétaire ou de leur remplaçant désigné par le conseil, et munis du sceau de cette autorité ; s'ils sont pris à la suite d'une décision ou d'une proposition de la municipalité, ils doivent mentionner cette décision ou cette proposition, laquelle est jointe à l'acte.
 
@@ -837,17 +841,17 @@ décrète
 
 <sup>3</sup> Comme chef d'une direction ou membre d'une section, le syndic est assimilé aux autres conseillers municipaux.
 
-###### Art. 77[^91]
+###### Art. 77[^92]
 
 <sup>1</sup> Lorsqu'une infraction, commise sur le territoire de la commune et poursuivable d'office, vient à sa connaissance, le syndic est tenu de la signaler immédiatement au Ministère public.
 
 <sup>2</sup> Il prend les mesures conservatoires indispensables à la sauvegarde des preuves, surtout de celles dont les traces peuvent disparaître ; il en dresse un procès-verbal, qu'il remet sans délai au Ministère public.
 
-###### Art. 78 …[^92]
+###### Art. 78 …[^93]
 
-###### Art. 79 …[^93]
+###### Art. 79 …[^94]
 
-###### Art. 80 …[^94]
+###### Art. 80 …[^95]
 
 ###### Art. 81
 
@@ -859,11 +863,11 @@ décrète
 
 # Chapitre V De l'installation des autorités communales
 
-###### Art. 83 Installation[^95]
+###### Art. 83 Installation[^96]
 
 <sup>1</sup> Après les élections sur le renouvellement intégral, le conseil général ou communal ainsi que la municipalité sont installés le plus tôt possible par le préfet, une fois écoulé le délai de dix jours dès l'élection du syndic, dans tous les cas avant le 30 juin.
 
-###### Art. 84 …[^96]
+###### Art. 84 …[^97]
 
 ###### Art. 85
 
@@ -887,7 +891,7 @@ décrète
 
 <sup>2</sup> Le conseil nomme ensuite les autres membres du bureau.
 
-###### Art. 90[^97]
+###### Art. 90[^98]
 
 <sup>1</sup> Les membres du conseil général, du conseil communal et de la municipalité absents, de même que ceux élus après une élection complémentaire, sont assermentés devant le conseil général ou communal par le président de ce corps, qui en informe le préfet. Le président leur impartit un délai après l'échéance du délai de réclamation ou de recours prévu par la législation en matière d'exercice des droits politiques.
 
@@ -895,11 +899,11 @@ décrète
 
 <sup>3</sup> Le conseiller municipal ou le conseiller communal qui ne prête pas serment dans le délai imparti par le président est réputé démissionnaire.
 
-###### Art. 91[^98]
+###### Art. 91[^99]
 
 <sup>1</sup> Le secrétaire municipal, le boursier et les autres membres du personnel communal appelés de par la loi ou le règlement à prêter serment sont installés par le syndic devant la municipalité.
 
-###### Art. 92[^99]
+###### Art. 92[^100]
 
 <sup>1</sup> L'installation du conseil général ou du conseil communal, la formation de son bureau et l'installation de la municipalité ont lieu avant le 30 juin suivant les élections générales. Ces autorités n'entrent cependant en fonction que le 1er juillet.
 
@@ -911,29 +915,29 @@ décrète
 
 # Chapitre VI Règles générales applicables aux autorités communales
 
-## Section I Budget, comptes et gestion[^100]
+## Section I Budget, comptes et gestion[^101]
 
-###### Art. 93a[^101]
+###### Art. 93a[^102]
 
-<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^102] les règles relatives au budget et aux comptes communaux, lesquelles peuvent être différentes selon l'importance des communes.
+<sup>1</sup> Le Conseil d'Etat fixe par voie d'arrêté[^103] les règles relatives au budget et aux comptes communaux, lesquelles peuvent être différentes selon l'importance des communes.
 
-###### Art. 93b[^103]
+###### Art. 93b[^104]
 
 <sup>1</sup> Le Conseil d'Etat peut obliger les communes, les associations de communes, les ententes intercommunales et les autres regroupements de droit public à faire contrôler leurs comptes par un organe de révision.
 
-<sup>2</sup> Le Conseil d'Etat fixe par voie réglementaire[^102] les critères déterminant l'obligation de faire effectuer ce contrôle, les exigences relatives au réviseur, les modalités de la révision et sa périodicité, lesquelles peuvent être différentes selon l'importance des communes.
+<sup>2</sup> Le Conseil d'Etat fixe par voie réglementaire[^103] les critères déterminant l'obligation de faire effectuer ce contrôle, les exigences relatives au réviseur, les modalités de la révision et sa périodicité, lesquelles peuvent être différentes selon l'importance des communes.
 
-###### Art. 93c[^104]
+###### Art. 93c[^105]
 
 <sup>1</sup> La commission de gestion est compétente pour procéder à l'examen de la gestion et des comptes de la commune. Le règlement d'organisation du conseil peut confier l'examen des comptes et, cas échéant, du rapport et du rapport-attestation du réviseur à une commission des finances.
 
 <sup>2</sup> Le rapport de la municipalité sur la gestion, les comptes arrêtés au 31 décembre précédent, accompagnés cas échéant du rapport et du rapport-attestation du réviseur, sont remis au conseil général ou communal au plus tard le 31 mai de chaque année et renvoyés à l'examen de la commission de gestion. Les compétences de la commission des finances prévues par le règlement du conseil sont réservées.
 
-###### Art. 93d[^105]
+###### Art. 93d[^106]
 
 <sup>1</sup> Le rapport écrit et les observations éventuelles de la commission et, le cas échéant, de la commission des finances, les réponses de la municipalité et les documents visés à l'article précité sont soit communiqués en copie à chaque conseiller dix jours au moins avant la délibération, soit tenus pendant dix jours à la disposition des membres du conseil.
 
-###### Art. 93e[^106]
+###### Art. 93e[^107]
 
 <sup>1</sup> Les restrictions prévues par l'article 40c de la présente loi ne sont pas opposables aux membres des commissions de surveillance dans le cadre de l'exercice de leur mandat de contrôle de la gestion et des comptes, sauf celles qui découlent d'un secret protégé par le droit supérieur.
 
@@ -949,29 +953,29 @@ décrète
 
 <sup>3</sup> En cas de divergences entre un membre d'une commission de surveillance et la municipalité quant à l'étendue du droit à l'information, l'article 40c, alinéa 3 de la présente loi est applicable.
 
-###### Art. 93f[^107]
+###### Art. 93f[^108]
 
 <sup>1</sup> La municipalité est entendue sur la gestion et les comptes.
 
-###### Art. 93g[^108]
+###### Art. 93g[^109]
 
 <sup>1</sup> Les comptes de la commune, arrêtés par le conseil général ou communal, sont soumis à l'examen et au visa du préfet au plus tard le 15 juillet de chaque année, accompagnés du rapport de révision.
 
-###### Art. 93h[^109]
+###### Art. 93h[^110]
 
 <sup>1</sup> Sur demande, les municipalités communiquent au département ou au préfet toutes les données financières utiles à l'exercice de la surveillance de l'Etat et nécessaires à l'établissement des indicateurs de la gestion financière.
 
-###### Art. 93i Contrôle interne[^110]
+###### Art. 93i Contrôle interne[^111]
 
-<sup>1</sup> Le département en charge des relations avec les communes[^111] encourage les communes, associations de communes, ententes intercommunales et autres regroupements de droit public à mettre en œuvre un système de contrôle interne adapté à leur taille et à l'importance de leur budget.
+<sup>1</sup> Le département en charge des relations avec les communes[^112] encourage les communes, associations de communes, ententes intercommunales et autres regroupements de droit public à mettre en œuvre un système de contrôle interne adapté à leur taille et à l'importance de leur budget.
 
-## Section II Règles diverses[^112]
+## Section II Règles diverses[^113]
 
-###### Art. 94 Règlements communaux[^113]
+###### Art. 94 Règlements communaux[^114]
 
 <sup>1</sup> Les communes sont tenues d'avoir un règlement de police et les règlements imposés par la législation cantonale. Elles peuvent avoir d'autres règlements, notamment sur le fonctionnement des autorités et de l'administration communale.
 
-<sup>2</sup> Les règlements imposés par la législation cantonale de même que les règlements ou dispositions de règlements qui confèrent des droits ou obligations aux autorités ou aux particuliers les uns à l'égard des autres n'ont force de loi qu'après avoir été approuvés par le chef de département concerné. L'article 109 de la loi du 16 mai 1989 sur l'exercice des droits politiques[^114] est applicable pour le surplus.
+<sup>2</sup> Les règlements imposés par la législation cantonale de même que les règlements ou dispositions de règlements qui confèrent des droits ou des obligations aux autorités ou aux particuliers les uns à l'égard des autres n'ont force de loi qu'après avoir été approuvés par le chef de département concerné. L'article 162 de la loi sur l'exercice des droits politiques est applicable pour le surplus.
 
 ###### Art. 95 Incompatibilités
 
@@ -983,7 +987,7 @@ décrète
 
 ###### Art. 97 Obligation de domicile[^117]
 
-<sup>1</sup> Les membres des conseils généraux, des conseils communaux et des municipalités doivent avoir et conserver leur domicile, aux termes du Code civil[^118] et de la législation en matière d'exercice des droits politiques[^114] , dans la commune où ils exercent leurs fonctions.
+<sup>1</sup> Les membres des conseils généraux, des conseils communaux et des municipalités doivent avoir et conserver leur domicile, aux termes du Code civil[^118] et de la législation en matière d'exercice des droits politiques[^2] , dans la commune où ils exercent leurs fonctions.
 
 <sup>2</sup> S'ils perdent la qualité d'électeurs, ils sont réputés démissionnaires ; la municipalité en informe immédiatement le bureau du conseil. La démission est effective à compter du jour où l'intéressé est radié du registre des électeurs.
 
@@ -1035,7 +1039,7 @@ décrète
 
 <sup>2</sup> Les lents déplacements naturels du lit du cours d'eau, par érosion ou atterrissements, entraînent un déplacement de la limite territoriale, indépendamment des indications du registre foncier.
 
-<sup>3</sup> Les autres déplacements naturels, de même que les déplacements artificiels du lit du cours d'eau, nécessitent une nouvelle détermination de la limite territoriale en application des articles 104c, 104d ou 104e. L'avis du Département des travaux publics (Service des eaux)[^111] est requis dans tous les cas.
+<sup>3</sup> Les autres déplacements naturels, de même que les déplacements artificiels du lit du cours d'eau, nécessitent une nouvelle détermination de la limite territoriale en application des articles 104c, 104d ou 104e. L'avis du Département des travaux publics (Service des eaux)[^112] est requis dans tous les cas.
 
 ###### Art. 104b c) Communes riveraines d'un lac[^129]
 
@@ -1055,7 +1059,7 @@ décrète
 
 ###### Art. 104d[^132]
 
-<sup>1</sup> Des rectifications techniques et de minime importance peuvent être convenues par les municipalités des communes concernées, moyennant approbation du département en charge de la mensuration officielle[^111] . Le département en charge des relations avec les communes[^111] en est informé.
+<sup>1</sup> Des rectifications techniques et de minime importance peuvent être convenues par les municipalités des communes concernées, moyennant approbation du département en charge de la mensuration officielle[^112] . Le département en charge des relations avec les communes[^112] en est informé.
 
 <sup>2</sup> Dans ce cas, il n'y a pas d'enquête publique, mais les nouvelles limites sont communiquées, par avis recommandé, aux propriétaires privés des parcelles touchées, lesquels ont un délai de dix jours pour adresser leurs observations ou une opposition motivée éventuelles au département en charge de la mensuration officielle. Celui-ci sursoit à statuer jusqu'à l'expiration de ce délai.
 
@@ -1334,7 +1338,7 @@ décrète
 
 ###### Art. 125 Comptes, budget, gestion[^168]
 
-<sup>1</sup> L'association tient une comptabilité indépendante, soumise aux règles de la comptabilité communale[^102] .
+<sup>1</sup> L'association tient une comptabilité indépendante, soumise aux règles de la comptabilité communale[^103] .
 
 <sup>2</sup> Un centre budgétaire est ouvert dans la classification administrative pour chacune des tâches. Les frais communs ainsi que les frais financiers sont imputés à chaque tâche selon des clés de répartition fixées par le conseil intercommunal.
 
@@ -1565,7 +1569,7 @@ décrète
 - c. lorsqu'une enquête administrative a permis d'établir la responsabilité de l'intéressé dans le cas d'une perturbation des relations avec ses homologues et qu'une tentative de conciliation du préfet ou chef du département en relation avec les communes a échoué ;
 - d. lorsqu'une enquête administrative a permis d'établir la réalisation de l'un des cas visés aux articles 65a et 100a de la présente loi.
 
-<sup>4</sup> Lorsque de tels motifs concernent un ou plusieurs membres du conseil général, le Conseil d'Etat soumet la question de la révocation à ce corps. La loi sur l'exercice des droits politiques[^114] règle la procédure.
+<sup>4</sup> Lorsque de tels motifs concernent un ou plusieurs membres du conseil général, le Conseil d'Etat soumet la question de la révocation à ce corps. La loi sur l'exercice des droits politiques[^2] règle la procédure.
 
 <sup>5</sup> Si plusieurs membres de la municipalité ou du conseil communal sont suspendus, les articles 139 et 139a de la présente loi et 82, 86 à 87 de la loi du 16 mai 1989 sur l'exercice des droits politiques s'appliquent.
 
@@ -1869,120 +1873,120 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi qui entrera en vigueur le 1er juillet 1956.
 
 [^1]: Historique: Modif. 21 du 03.05.2005 (Introduction Al. 2; entrée en vigueur au 01.07.2005)
-[^2]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 1a; entrée en vigueur au 01.07.2005) / Modif. 36 du 28.09.2021 (Introduction Al. 4; entrée en vigueur au 01.01.2022; Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2022)
-[^3]: Historique: Modif. 5 du 25.11.1974 (Modification Al. 2 c; entrée en vigueur au 25.11.1974)
-[^4]: Voir loi du 25.11.1974 sur la circulation routière ( BLV 741.01) et son règlement d'application du 02.11.1977 ( BLV 741.01.1), ainsi que règlement du 04.02.2009 désignant et colloquant les communes autorisées à exercer la police de la circulation ( BLV 741.21.1)
-[^5]: Historique: Modif. 35 du 22.05.2018 (Introduction Art. 2a; entrée en vigueur au 01.09.2018)
-[^6]: Historique: Modif. 35 du 22.05.2018 (Introduction Art. 2b; entrée en vigueur au 01.09.2018)
-[^7]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 3a; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 3a; entrée en vigueur au 01.07.2005)
-[^8]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013)
-[^9]: Historique: Modif. 4 du 23.02.1972 (Modification Al. 1 ch.6; entrée en vigueur au 01.04.1972) / Modif. 6 du 27.05.1975 (Modification Al. 1 ch.6; entrée en vigueur au 10.06.1975; Introduction Al. 1 ch.6bis; entrée en vigueur au 10.06.1975) / Modif. 19 du 28.09.2004 (Abrogation Al. 1, ch.5; entrée en vigueur au 01.05.2005) / Modif. 21 du 03.05.2005 (Modification Al. 1 ch.6; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1 ch.6bis, ch.7, ch.11, 2; entrée en vigueur au 01.07.2013)
-[^10]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 5; entrée en vigueur au 01.07.2005)
-[^11]: Historique: Modif. 17 du 03.07.2001 (Modification Art. 6; entrée en vigueur au 02.04.2002) / Modif. 36 du 28.09.2021 (Introduction Art. 1a, Al. 4; entrée en vigueur au 01.01.2022; Introduction Al. 2; entrée en vigueur au 01.01.2022)
-[^12]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 7; entrée en vigueur au 01.01.1990) / Modif. 17 du 03.07.2001 (Modification Art. 7; entrée en vigueur au 02.04.2002)
-[^13]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 8; entrée en vigueur au 01.01.1990)
-[^14]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^15]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^16]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
-[^17]: Historique: Modif. 33 du 20.11.2012 (Introduction Al. 3; entrée en vigueur au 01.07.2013)
-[^18]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 12; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
-[^19]: Historique: Modif. 33 du 20.11.2012 (Modification Al. t,1; entrée en vigueur au 01.07.2013; Abrogation Al. 2,3; entrée en vigueur au 01.07.2013)
-[^20]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 15a; entrée en vigueur au 01.07.2013)
-[^21]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 16; entrée en vigueur au 14.01.2001)
-[^22]: Historique: Modif. 9 du 20.09.1988 (Modification Art. 17; entrée en vigueur au 01.01.1989) / Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
-[^23]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 18; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 18; entrée en vigueur au 01.07.2005)
-[^24]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.07.2005)
-[^25]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 20; entrée en vigueur au 01.07.2005)
-[^26]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 21; entrée en vigueur au 01.07.2005)
-[^27]: Historique: Modif. 21 du 03.05.2005 (Abrogation Al. 2; entrée en vigueur au 01.07.2005)
-[^28]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1,2; entrée en vigueur au 01.07.2013; Introduction Al. 3,4; entrée en vigueur au 01.07.2013)
-[^29]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 28; entrée en vigueur au 01.07.2005)
-[^30]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 29; entrée en vigueur au 14.01.2001)
-[^31]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 31; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1 b,c; entrée en vigueur au 01.07.2013)
-[^32]: Historique: Modif. 33 du 20.11.2012 (Introduction Al. 3,4; entrée en vigueur au 01.07.2013)
-[^33]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 33; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1-4; entrée en vigueur au 01.07.2013; Introduction Al. 5,6; entrée en vigueur au 01.07.2013)
-[^34]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34a; entrée en vigueur au 01.07.2013)
-[^35]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34b; entrée en vigueur au 01.07.2013)
-[^36]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34c; entrée en vigueur au 01.07.2013)
-[^37]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34d; entrée en vigueur au 01.07.2013)
-[^38]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34e; entrée en vigueur au 01.07.2013)
-[^39]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-6; entrée en vigueur au 01.07.2013)
-[^40]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 35a; entrée en vigueur au 01.07.2013)
-[^41]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 35b; entrée en vigueur au 01.07.2013)
-[^42]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 36; entrée en vigueur au 10.06.1975)
-[^43]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 37; entrée en vigueur au 10.06.1975)
-[^44]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 38; entrée en vigueur au 10.06.1975)
-[^45]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 39; entrée en vigueur au 10.06.1975)
-[^46]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 40; entrée en vigueur au 10.06.1975)
-[^47]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40a; entrée en vigueur au 01.07.2013)
-[^48]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40b; entrée en vigueur au 01.07.2013)
-[^49]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40c; entrée en vigueur au 01.07.2013)
-[^50]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40d; entrée en vigueur au 01.07.2013)
-[^51]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40e; entrée en vigueur au 01.07.2013)
-[^52]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40f; entrée en vigueur au 01.07.2013)
-[^53]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40g; entrée en vigueur au 01.07.2013) / Modif. 34 du 03.10.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018)
-[^54]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40h; entrée en vigueur au 01.07.2013)
-[^55]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40i; entrée en vigueur au 01.07.2013)
-[^56]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40j; entrée en vigueur au 01.07.2013)
-[^57]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1 ch.3; entrée en vigueur au 01.07.2013)
-[^58]: Historique: Modif. 22 du 24.05.2005 (Modification Al. 1 ch.6 a; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.6 e-g; entrée en vigueur au 01.01.2006)
-[^59]: Historique: Modif. 15 du 02.11.1999 (Modification Al. 1 ch.2 b,c,i,j; entrée en vigueur au 14.01.2001)
-[^60]: Règlement du 04.02.1997 sur la liste des établissements bancaires agréés pour le dépôt des fonds pupillaires et des établissements bancaires et négociants en valeurs mobilières agréées comme conseillers (RSV 211.255.3). Abrogé par arrêté du 18.12.2012
-[^61]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 45; entrée en vigueur au 01.04.1970) / Modif. 27 du 19.05.2009 (Modification Art. 45; entrée en vigueur au 01.01.2011)
-[^62]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^63]: Voir arrêté du 12.03.1993 fixant les émoluments administratifs des communes (BLV 175.34.1)
-[^64]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
-[^65]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1 a-b; entrée en vigueur au 01.07.2005; Abrogation Al. 1 c-d; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Art. 48; entrée en vigueur au 01.01.2007)
-[^66]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 49; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Al. 2; entrée en vigueur au 01.07.2013)
-[^67]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1,2; entrée en vigueur au 01.07.2005; Abrogation Al. 3; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^68]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 52; entrée en vigueur au 01.07.2005)
-[^69]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 52a; entrée en vigueur au 01.07.2013)
-[^70]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 52b; entrée en vigueur au 01.07.2013)
-[^71]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 53; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 53; entrée en vigueur au 01.07.2005)
-[^72]: Historique: Modif. 17 du 03.07.2001 (Abrogation Art. 54; entrée en vigueur au 02.04.2002)
-[^73]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 55; entrée en vigueur au 01.07.2005)
-[^74]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 56; entrée en vigueur au 01.07.2005)
-[^75]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 57; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 57; entrée en vigueur au 01.07.2005)
-[^76]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 58; entrée en vigueur au 10.06.1975) / Modif. 7 du 24.11.1980 (Modification Art. 58; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 58; entrée en vigueur au 01.07.2005)
-[^77]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 59; entrée en vigueur au 01.07.2005)
-[^78]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 60; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 60; entrée en vigueur au 01.07.2005)
-[^79]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 61; entrée en vigueur au 01.03.1981)
-[^80]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 63; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. t,1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013)
-[^81]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 64; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 2; entrée en vigueur au 01.07.2013; Introduction Al. 3; entrée en vigueur au 01.07.2013)
-[^82]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 65a; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
-[^83]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 65b; entrée en vigueur au 01.07.2013)
-[^84]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-5; entrée en vigueur au 01.07.2013)
-[^85]: Code des obligations du 30 mars 1911, RS 220
-[^86]: Historique: Modif. 11 du 22.05.1989 (Introduction Art. 68a; entrée en vigueur au 25.07.1989) / Modif. 29 du 21.12.2010 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 30 du 13.09.2011 (Abrogation Art. 68a; entrée en vigueur au 01.01.2012)
-[^87]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
-[^88]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 70; entrée en vigueur au 01.04.1970) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
-[^89]: Historique: Modif. 27 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^90]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 71a; entrée en vigueur au 01.07.2013)
-[^91]: Historique: Modif. 27 du 19.05.2009 (Modification Art. 77; entrée en vigueur au 01.01.2011)
-[^92]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 78; entrée en vigueur au 01.01.2011)
-[^93]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 79; entrée en vigueur au 01.01.2011)
-[^94]: Historique: Modif. 24 du 04.07.2006 (Abrogation Art. 80; entrée en vigueur au 01.01.2007)
-[^95]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 83; entrée en vigueur au 01.03.1981) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
-[^96]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 84; entrée en vigueur au 01.03.1981)
-[^97]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1,3; entrée en vigueur au 01.07.2013)
-[^98]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 91; entrée en vigueur au 01.07.2005)
-[^99]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 92; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Art. 92; entrée en vigueur au 01.07.2005)
-[^100]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
-[^101]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93a; entrée en vigueur au 10.06.1975)
-[^102]: Règlement du 14.12.1979 sur la comptabilité des communes (BLV 175.31.1)
-[^103]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93b; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93b; entrée en vigueur au 01.01.2003)
-[^104]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93c; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93c; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013)
-[^105]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93d; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93d; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
-[^106]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93e; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93e; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2,3; entrée en vigueur au 01.07.2013)
-[^107]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93f; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93f; entrée en vigueur au 01.01.2003)
-[^108]: Historique: Modif. 18 du 12.03.2002 (Modification Art. 93g; entrée en vigueur au 01.01.2003)
-[^109]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 93h; entrée en vigueur au 01.07.2005)
-[^110]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 93i; entrée en vigueur au 01.07.2013)
-[^111]: Voir l'organigramme de l'Etat de Vaud
-[^112]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
-[^113]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 2; entrée en vigueur au 01.07.2013) / Modif. 36 du 28.09.2021 (Introduction Art. 1a, Al. 4; entrée en vigueur au 01.01.2022; Introduction Art. 6, Al. 2; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022)
-[^114]: Loi du 16.05.1989 sur l'exercice des droits politiques ( LOI du 05.10.2021 sur l'exercice des droits politiques (LEDP; BLV 160.01))
-[^115]: Art. 43 loi du 16.05.1989 sur l’exercice des droits politiques (BLV 160.01)
+[^2]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^3]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 1a; entrée en vigueur au 01.07.2005) / Modif. 36 du 28.09.2021 (Introduction Al. 4; entrée en vigueur au 01.01.2022)
+[^4]: Historique: Modif. 5 du 25.11.1974 (Modification Al. 2 c; entrée en vigueur au 25.11.1974)
+[^5]: Voir loi du 25.11.1974 sur la circulation routière ( BLV 741.01) et son règlement d'application du 02.11.1977 ( BLV 741.01.1), ainsi que règlement du 04.02.2009 désignant et colloquant les communes autorisées à exercer la police de la circulation ( BLV 741.21.1)
+[^6]: Historique: Modif. 35 du 22.05.2018 (Introduction Art. 2a; entrée en vigueur au 01.09.2018)
+[^7]: Historique: Modif. 35 du 22.05.2018 (Introduction Art. 2b; entrée en vigueur au 01.09.2018)
+[^8]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 3a; entrée en vigueur au 10.06.1975) / Modif. 21 du 03.05.2005 (Modification Art. 3a; entrée en vigueur au 01.07.2005)
+[^9]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 3b; entrée en vigueur au 01.07.2013)
+[^10]: Historique: Modif. 4 du 23.02.1972 (Modification Al. 1 ch.6; entrée en vigueur au 01.04.1972) / Modif. 6 du 27.05.1975 (Modification Al. 1 ch.6; entrée en vigueur au 10.06.1975; Introduction Al. 1 ch.6bis; entrée en vigueur au 10.06.1975) / Modif. 19 du 28.09.2004 (Abrogation Al. 1, ch.5; entrée en vigueur au 01.05.2005) / Modif. 21 du 03.05.2005 (Modification Al. 1 ch.6; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1 ch.6bis, ch.7, ch.11, 2; entrée en vigueur au 01.07.2013)
+[^11]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 5; entrée en vigueur au 01.07.2005)
+[^12]: Historique: Modif. 17 du 03.07.2001 (Modification Art. 6; entrée en vigueur au 02.04.2002) / Modif. 36 du 28.09.2021 (Introduction Al. 2; entrée en vigueur au 01.01.2022)
+[^13]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 7; entrée en vigueur au 01.01.1990) / Modif. 17 du 03.07.2001 (Modification Art. 7; entrée en vigueur au 02.04.2002)
+[^14]: Historique: Modif. 10 du 07.03.1989 (Modification Art. 8; entrée en vigueur au 01.01.1990)
+[^15]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^16]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^17]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
+[^18]: Historique: Modif. 33 du 20.11.2012 (Introduction Al. 3; entrée en vigueur au 01.07.2013)
+[^19]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 12; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^20]: Historique: Modif. 33 du 20.11.2012 (Modification Al. t,1; entrée en vigueur au 01.07.2013; Abrogation Al. 2,3; entrée en vigueur au 01.07.2013)
+[^21]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 15a; entrée en vigueur au 01.07.2013)
+[^22]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 16; entrée en vigueur au 14.01.2001)
+[^23]: Historique: Modif. 9 du 20.09.1988 (Modification Art. 17; entrée en vigueur au 01.01.1989) / Modif. 21 du 03.05.2005 (Modification Al. 2,3; entrée en vigueur au 01.07.2005)
+[^24]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 18; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 18; entrée en vigueur au 01.07.2005)
+[^25]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.07.2005)
+[^26]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 20; entrée en vigueur au 01.07.2005)
+[^27]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 21; entrée en vigueur au 01.07.2005)
+[^28]: Historique: Modif. 21 du 03.05.2005 (Abrogation Al. 2; entrée en vigueur au 01.07.2005)
+[^29]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1,2; entrée en vigueur au 01.07.2013; Introduction Al. 3,4; entrée en vigueur au 01.07.2013)
+[^30]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 28; entrée en vigueur au 01.07.2005)
+[^31]: Historique: Modif. 15 du 02.11.1999 (Modification Art. 29; entrée en vigueur au 14.01.2001)
+[^32]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 31; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1 b,c; entrée en vigueur au 01.07.2013)
+[^33]: Historique: Modif. 33 du 20.11.2012 (Introduction Al. 3,4; entrée en vigueur au 01.07.2013)
+[^34]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 33; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1-4; entrée en vigueur au 01.07.2013; Introduction Al. 5,6; entrée en vigueur au 01.07.2013)
+[^35]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34a; entrée en vigueur au 01.07.2013)
+[^36]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34b; entrée en vigueur au 01.07.2013)
+[^37]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34c; entrée en vigueur au 01.07.2013)
+[^38]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34d; entrée en vigueur au 01.07.2013)
+[^39]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 34e; entrée en vigueur au 01.07.2013)
+[^40]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-6; entrée en vigueur au 01.07.2013)
+[^41]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 35a; entrée en vigueur au 01.07.2013)
+[^42]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 35b; entrée en vigueur au 01.07.2013)
+[^43]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 36; entrée en vigueur au 10.06.1975)
+[^44]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 37; entrée en vigueur au 10.06.1975)
+[^45]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 38; entrée en vigueur au 10.06.1975)
+[^46]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 39; entrée en vigueur au 10.06.1975)
+[^47]: Historique: Modif. 6 du 27.05.1975 (Abrogation Art. 40; entrée en vigueur au 10.06.1975)
+[^48]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40a; entrée en vigueur au 01.07.2013)
+[^49]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40b; entrée en vigueur au 01.07.2013)
+[^50]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40c; entrée en vigueur au 01.07.2013)
+[^51]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40d; entrée en vigueur au 01.07.2013)
+[^52]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40e; entrée en vigueur au 01.07.2013)
+[^53]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40f; entrée en vigueur au 01.07.2013)
+[^54]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40g; entrée en vigueur au 01.07.2013) / Modif. 34 du 03.10.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018)
+[^55]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40h; entrée en vigueur au 01.07.2013)
+[^56]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40i; entrée en vigueur au 01.07.2013)
+[^57]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 40j; entrée en vigueur au 01.07.2013)
+[^58]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1 ch.3; entrée en vigueur au 01.07.2013)
+[^59]: Historique: Modif. 22 du 24.05.2005 (Modification Al. 1 ch.6 a; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.6 e-g; entrée en vigueur au 01.01.2006)
+[^60]: Historique: Modif. 15 du 02.11.1999 (Modification Al. 1 ch.2 b,c,i,j; entrée en vigueur au 14.01.2001)
+[^61]: Règlement du 04.02.1997 sur la liste des établissements bancaires agréés pour le dépôt des fonds pupillaires et des établissements bancaires et négociants en valeurs mobilières agréées comme conseillers (RSV 211.255.3). Abrogé par arrêté du 18.12.2012
+[^62]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 45; entrée en vigueur au 01.04.1970) / Modif. 27 du 19.05.2009 (Modification Art. 45; entrée en vigueur au 01.01.2011)
+[^63]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^64]: Voir arrêté du 12.03.1993 fixant les émoluments administratifs des communes (BLV 175.34.1)
+[^65]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
+[^66]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1 a-b; entrée en vigueur au 01.07.2005; Abrogation Al. 1 c-d; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Art. 48; entrée en vigueur au 01.01.2007)
+[^67]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 49; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Introduction Al. 2; entrée en vigueur au 01.07.2013)
+[^68]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 1,2; entrée en vigueur au 01.07.2005; Abrogation Al. 3; entrée en vigueur au 01.07.2005) / Modif. 25 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^69]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 52; entrée en vigueur au 01.07.2005)
+[^70]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 52a; entrée en vigueur au 01.07.2013)
+[^71]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 52b; entrée en vigueur au 01.07.2013)
+[^72]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 53; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 53; entrée en vigueur au 01.07.2005)
+[^73]: Historique: Modif. 17 du 03.07.2001 (Abrogation Art. 54; entrée en vigueur au 02.04.2002)
+[^74]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 55; entrée en vigueur au 01.07.2005)
+[^75]: Historique: Modif. 7 du 24.11.1980 (Introduction Al. 2; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 56; entrée en vigueur au 01.07.2005)
+[^76]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 57; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 57; entrée en vigueur au 01.07.2005)
+[^77]: Historique: Modif. 6 du 27.05.1975 (Modification Art. 58; entrée en vigueur au 10.06.1975) / Modif. 7 du 24.11.1980 (Modification Art. 58; entrée en vigueur au 01.03.1981) / Modif. 17 du 03.07.2001 (Modification Al. 1; entrée en vigueur au 02.04.2002; Abrogation Al. 2; entrée en vigueur au 02.04.2002) / Modif. 21 du 03.05.2005 (Abrogation Art. 58; entrée en vigueur au 01.07.2005)
+[^78]: Historique: Modif. 21 du 03.05.2005 (Abrogation Art. 59; entrée en vigueur au 01.07.2005)
+[^79]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 60; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Abrogation Art. 60; entrée en vigueur au 01.07.2005)
+[^80]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 61; entrée en vigueur au 01.03.1981)
+[^81]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 63; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. t,1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013)
+[^82]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 64; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 2; entrée en vigueur au 01.07.2013; Introduction Al. 3; entrée en vigueur au 01.07.2013)
+[^83]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 65a; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^84]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 65b; entrée en vigueur au 01.07.2013)
+[^85]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2-5; entrée en vigueur au 01.07.2013)
+[^86]: Code des obligations du 30 mars 1911, RS 220
+[^87]: Historique: Modif. 11 du 22.05.1989 (Introduction Art. 68a; entrée en vigueur au 25.07.1989) / Modif. 29 du 21.12.2010 (Modification Al. 2; entrée en vigueur au 01.03.2011) / Modif. 30 du 13.09.2011 (Abrogation Art. 68a; entrée en vigueur au 01.01.2012)
+[^88]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^89]: Historique: Modif. 3 du 17.11.1969 (Modification Art. 70; entrée en vigueur au 01.04.1970) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^90]: Historique: Modif. 27 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^91]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 71a; entrée en vigueur au 01.07.2013)
+[^92]: Historique: Modif. 27 du 19.05.2009 (Modification Art. 77; entrée en vigueur au 01.01.2011)
+[^93]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 78; entrée en vigueur au 01.01.2011)
+[^94]: Historique: Modif. 27 du 19.05.2009 (Abrogation Art. 79; entrée en vigueur au 01.01.2011)
+[^95]: Historique: Modif. 24 du 04.07.2006 (Abrogation Art. 80; entrée en vigueur au 01.01.2007)
+[^96]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 83; entrée en vigueur au 01.03.1981) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^97]: Historique: Modif. 7 du 24.11.1980 (Abrogation Art. 84; entrée en vigueur au 01.03.1981)
+[^98]: Historique: Modif. 33 du 20.11.2012 (Modification Al. 1,3; entrée en vigueur au 01.07.2013)
+[^99]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 91; entrée en vigueur au 01.07.2005)
+[^100]: Historique: Modif. 7 du 24.11.1980 (Modification Art. 92; entrée en vigueur au 01.03.1981) / Modif. 21 du 03.05.2005 (Modification Art. 92; entrée en vigueur au 01.07.2005)
+[^101]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
+[^102]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93a; entrée en vigueur au 10.06.1975)
+[^103]: Règlement du 14.12.1979 sur la comptabilité des communes (BLV 175.31.1)
+[^104]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93b; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93b; entrée en vigueur au 01.01.2003)
+[^105]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93c; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93c; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2; entrée en vigueur au 01.07.2013)
+[^106]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93d; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93d; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013)
+[^107]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93e; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93e; entrée en vigueur au 01.01.2003) / Modif. 33 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.07.2013; Introduction Al. 2,3; entrée en vigueur au 01.07.2013)
+[^108]: Historique: Modif. 6 du 27.05.1975 (Introduction Art. 93f; entrée en vigueur au 10.06.1975) / Modif. 18 du 12.03.2002 (Modification Art. 93f; entrée en vigueur au 01.01.2003)
+[^109]: Historique: Modif. 18 du 12.03.2002 (Modification Art. 93g; entrée en vigueur au 01.01.2003)
+[^110]: Historique: Modif. 21 du 03.05.2005 (Introduction Art. 93h; entrée en vigueur au 01.07.2005)
+[^111]: Historique: Modif. 33 du 20.11.2012 (Introduction Art. 93i; entrée en vigueur au 01.07.2013)
+[^112]: Voir l'organigramme de l'Etat de Vaud
+[^113]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
+[^114]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. 2; entrée en vigueur au 01.07.2013) / Modif. 36 du 28.09.2021 (Modification Al. 2; entrée en vigueur au 01.01.2022)
+[^115]: Art. 43 loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 [^116]: Historique: Modif. 21 du 03.05.2005 (Modification Art. 96; entrée en vigueur au 01.07.2005)
 [^117]: Historique: Modif. 21 du 03.05.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005; Abrogation Al. 3; entrée en vigueur au 01.07.2005) / Modif. 33 du 20.11.2012 (Modification Al. t,1,2; entrée en vigueur au 01.07.2013)
 [^118]: Code civil suisse du 10 décembre 1907, RS 210
@@ -2085,6 +2089,6 @@ décrète
 [^215]: Historique: Modif. 33 du 20.11.2012 (Abrogation Art. 186; entrée en vigueur au 01.07.2013)
 [^216]: Historique: Modif. 6 du 27.05.1975 (Introduction ; entrée en vigueur au 10.06.1975)
 [^217]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^218]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[^219]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
-[^220]: Art. 43 loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^218]: Art. 43 loi du 16.05.1989 sur l’exercice des droits politiques (BLV 160.01)
+[^219]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^220]: Loi du 16.05.1989 sur l'exercice des droits politiques ( LOI du 05.10.2021 sur l'exercice des droits politiques (LEDP; BLV 160.01))
