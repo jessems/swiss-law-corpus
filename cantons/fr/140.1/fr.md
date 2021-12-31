@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6923/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les communes
 
 (LCo)
 
-du 25.09.1980 (version entrée en vigueur le 01.09.2021)
+du 25.09.1980 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -848,9 +848,17 @@ sont soumises au referendum lorsque le dixième des citoyens actifs de la commun
 
 <sup>1</sup> Pour assurer l'exécution de ses décisions, l'autorité communale recourt aux moyens prévus par le code de procédure et de juridiction administrative.
 
+###### Art. 85a Sanctions communales – Amendes d'ordre et autres sanctions pénales
+
+<sup>1</sup> Les communes peuvent percevoir des amendes d'ordre conformément à la législation sur les amendes d'ordre de droit cantonal et de droit fédéral.
+
+<sup>2</sup> Les autres sanctions pénales sont régies par les articles y relatifs de la présente loi et au surplus par la législation spéciale.
+
 ###### Art. 86 Procédure pénale – Peines et mesures
 
 <sup>1</sup> Le conseil communal prononce en la forme de l'ordonnance pénale les amendes de droit communal, les peines privatives de liberté de substitution et, le cas échéant, l'exécution d'un travail d'intérêt général. Il ne peut déléguer ce pouvoir qu'à ses membres. L'ordonnance pénale contient les éléments mentionnés à l'article 353 du code de procédure pénale.
+
+<sup>1a</sup> En cas d'échec de la procédure de l'amende d'ordre pour des amendes d'ordre pouvant être infligées par la commune, le conseil communal prononce également en la forme de l'ordonnance pénale, selon les modalités prévues à l'alinéa 1, les amendes d'ordre, les peines privatives de liberté de substitution et, le cas échéant, l'exécution d'un travail d'intérêt général.
 
 <sup>2</sup> Le condamné peut faire opposition par écrit auprès du conseil communal, dans les dix jours dès la notification de l'ordonnance pénale. Le Ministère public ne peut pas faire opposition.
 
@@ -2244,6 +2252,8 @@ BL/AGS 1980 f 163 / d 165
 | 21.08.2020 | Art. 107 al. 2<sup>bis</sup> | abrogé | 01.01.2021 | 2020_098 |
 | 21.08.2020 | Art. 107<sup>bis</sup> al. 1 | modifié | 01.01.2021 | 2020_098 |
 | 20.05.2021 | Art. 60 al. 3, h) | modifié | 01.09.2021 | 2021_053 |
+| 06.10.2021 | Art. 85a | introduit | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 86 al. 1a | introduit | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -2456,9 +2466,11 @@ BL/AGS 1980 f 163 / d 165
 | Art. 84<sup>bis</sup> | introduit | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 84<sup>bis</sup> | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 85 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 85a | introduit | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 86 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 86 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 86 al. 1a | introduit | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 86a | introduit | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86b | introduit | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86c | introduit | 16.03.2006 | 01.10.2006 | 2006_021 |

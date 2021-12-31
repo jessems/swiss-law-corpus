@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6923/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gemeinden
 
 (GG)
 
-vom 25.09.1980 (Fassung in Kraft getreten am 01.09.2021)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -848,9 +848,17 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Um ihre Verfügungen durchzusetzen, ergreift die Gemeindebehörde die Massnahmen, die im Gesetz über die Verwaltungsrechtspflege vorgesehen sind.
 
+###### Art. 85a Sanktionen der Gemeinden – Ordnungsbussen und andere strafrechtliche Sanktionen
+
+<sup>1</sup> Die Gemeinden können Ordnungsbussen gemäss der Gesetzgebung über kantons- und bundesrechtliche Ordnungsbussen erheben.
+
+<sup>2</sup> Die übrigen strafrechtlichen Sanktionen richten sich nach den entsprechenden Artikeln dieses Gesetzes und im Übrigen nach der Spezialgesetzgebung.
+
 ###### Art. 86 Strafverfahren – Strafen und Massnahmen
 
 <sup>1</sup> Der Gemeinderat spricht die auf Gemeinderecht beruhenden Geldbussen und Ersatzfreiheitsstrafen sowie gegebenenfalls die Verrichtung einer gemeinnützigen Arbeit durch Strafbefehl aus. Er kann diese Befugnis nur seinen Mitgliedern übertragen. Der Strafbefehl enthält die Angaben nach Artikel 353 der Strafprozessordnung.
+
+<sup>1a</sup> Bei Ordnungsbussen, die von der Gemeinde erhoben werden können, spricht der Gemeinderat bei einem Scheitern des Ordnungsbussenverfahrens durch Strafbefehl gemäss den Einzelheiten von Absatz 1 auch Ordnungsbussen und Ersatzfreiheitsstrafen sowie gegebenenfalls die Verrichtung einer gemeinnützigen Arbeit aus.
 
 <sup>2</sup> Der Verurteilte kann innert 10 Tagen nach Zustellung des Strafbefehls beim Gemeinderat schriftlich Einsprache erheben. Die Staatsanwaltschaft kann nicht Einsprache erheben.
 
@@ -2238,6 +2246,8 @@ BL/AGS 1980 f 163 / d 165
 | 21.08.2020 | Art. 107 Abs. 2<sup>bis</sup> | aufgehoben | 01.01.2021 | 2020_098 |
 | 21.08.2020 | Art. 107<sup>bis</sup> Abs. 1 | geändert | 01.01.2021 | 2020_098 |
 | 20.05.2021 | Art. 60 Abs. 3, h) | geändert | 01.09.2021 | 2021_053 |
+| 06.10.2021 | Art. 85a | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 86 Abs. 1a | eingefügt | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2450,9 +2460,11 @@ BL/AGS 1980 f 163 / d 165
 | Art. 84<sup>bis</sup> | eingefügt | 04.05.1995 | 01.11.1995 | BL/AGS 1995 f 173 / d 177 |
 | Art. 84<sup>bis</sup> | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 85 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 85a | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 86 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 86 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 86 Abs. 1a | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 86a | eingefügt | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86b | eingefügt | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 86c | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
