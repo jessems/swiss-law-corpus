@@ -4,8 +4,8 @@ sr: "672.913.610"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/229"
 title: "Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2003-229-20070101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-229-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>zum schweizerisch-deutschen<br>Doppelbesteuerungsabkommen
 
-vom 30. April 2003 (Stand am 1. Januar 2007)
+vom 30. April 2003 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung <br>von zwischenstaatlichen Abkommen des Bundes zur Vermeidung <br>der Doppelbesteuerung,<br>in Ausführung des Abkommens vom 11. August 1971[^2] zwischen <br>der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland <br>zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern <br>vom Einkommen und vom Vermögen (Abkommen),
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich, <br>in Ausführung des Abkommens vom 11. August 1971[^2] zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Abkommen),[^3]
 
 verordnet:
 
@@ -25,25 +25,25 @@ verordnet:
 
 ###### Art. 1 Entlastung durch Erstattung
 
-<sup>1</sup> Die in den Artikeln 10 und 11 des Abkommens vorgesehene Entlastung von Steuern von Dividenden und Zinsen wird von schweizerischer Seite durch volle oder teilweise Erstattung der Verrechnungssteuer gewährt. Die Artikel 3 und 3*a* bleiben vorbehalten.[^3]
+<sup>1</sup> Die in den Artikeln 10 und 11 des Abkommens vorgesehene Entlastung von Steuern von Dividenden und Zinsen wird von schweizerischer Seite durch volle oder teilweise Erstattung der Verrechnungssteuer gewährt. Die Artikel 3 und 3*a* bleiben vorbehalten.[^4]
 
 <sup>2</sup> Diese Verordnung findet keine Anwendung auf die Erstattung der Verrechnungssteuer, die die in der Bundesrepublik Deutschland ansässigen Personen schon nach der schweizerischen Bundesgesetzgebung beanspruchen können.
 
-###### Art. 2 Rückerstattungsverfahren[^4]
+###### Art. 2 Rückerstattungsverfahren[^5]
 
-<sup>1</sup> Der in der Bundesrepublik Deutschland ansässige Anspruchsberechtigte[^5] hat die Erstattung der Verrechnungssteuer mit Formular 85 zu beantragen.
+<sup>1</sup> Der in der Bundesrepublik Deutschland ansässige Anspruchsberechtigte[^6] hat die Erstattung der Verrechnungssteuer mit Formular 85 zu beantragen.
 
 <sup>2</sup> Der Antragsteller hat den Antrag im Doppel auszufüllen und beide Ausfertigungen dem für ihn zuständigen deutschen Finanzamt zu unterbreiten. Dieses behält eine Ausfertigung und gibt das für die Eidgenössische Steuerverwaltung bestimmte Exemplar mit der auf dem Formular vorgesehenen Bestätigung dem Antragsteller zurück.
 
 <sup>3</sup> Der Antragsteller hat die bestätigte Ausfertigung des Antrages innert drei Jahren nach Ablauf des Kalenderjahres, in dem die Dividenden oder Zinsen fällig geworden sind, der Eidgenössischen Steuerverwaltung in Bern einzureichen.
 
-<sup>4</sup> Die Eidgenössische Steuerverwaltung prüft den Antrag auf seine Berechtigung und seine Richtigkeit. Notwendige ergänzende Auskünfte und Beweismittel holt sie direkt beim Antragsteller ein.[^6]
+<sup>4</sup> Die Eidgenössische Steuerverwaltung prüft den Antrag auf seine Berechtigung und seine Richtigkeit. Notwendige ergänzende Auskünfte und Beweismittel holt sie direkt beim Antragsteller ein.[^7]
 
-<sup>5</sup> Die Eidgenössische Steuerverwaltung teilt das Prüfungsergebnis dem Antragsteller schriftlich mit und überweist den Erstattungsbetrag an die im Antrag angegebene Adresse.[^7]
+<sup>5</sup> Die Eidgenössische Steuerverwaltung teilt das Prüfungsergebnis dem Antragsteller schriftlich mit und überweist den Erstattungsbetrag an die im Antrag angegebene Adresse.[^8]
 
-<sup>6</sup> Wird ein Antrag ganz oder teilweise abgewiesen, so kann der Antragsteller von der Eidgenössischen Steuerverwaltung einen Entscheid verlangen. Dieser wird mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.[^8]
+<sup>6</sup> Wird ein Antrag ganz oder teilweise abgewiesen, so kann der Antragsteller von der Eidgenössischen Steuerverwaltung einen Entscheid verlangen. Dieser wird mit einer Begründung und einer Rechtsmittelbelehrung eröffnet.[^9]
 
-###### Art. 3[^9] Meldeverfahren für Dividenden aus wesentlichen Beteiligungen
+###### Art. 3[^10] Meldeverfahren für Dividenden aus wesentlichen Beteiligungen
 
 <sup>1</sup> Die Eidgenössische Steuerverwaltung kann einer schweizerischen Gesellschaft auf Gesuch hin die Bewilligung erteilen, die einer deutschen Kapitalgesellschaft ausgerichteten Dividenden ohne Abzug der Verrechnungssteuer auszurichten, wenn die Voraussetzungen nach Artikel 10 Absatz 3 des Abkommens erfüllt sind.
 
@@ -55,7 +55,7 @@ verordnet:
 
 <sup>5</sup> Die die Dividenden zahlende schweizerische Gesellschaft muss der Eidgenössischen Steuerverwaltung unverzüglich Meldung erstatten, sobald die Voraussetzungen für die Beanspruchung des Meldeverfahrens nicht mehr erfüllt sind.
 
-###### Art. 3a[^10] Meldung an die Eidgenössische Steuerverwaltung
+###### Art. 3a[^11] Meldung an die Eidgenössische Steuerverwaltung
 
 <sup>1</sup> Verfügt die die Dividenden zahlende schweizerische Gesellschaft über eine Bewilligung, so meldet sie die Ausrichtung der Dividende unaufgefordert und innert 30 Tagen mit Formular 108. Dieses ist zusammen mit dem amtlichen Erhebungsformular bei der Eidgenössischen Steuerverwaltung einzureichen.
 
@@ -63,7 +63,7 @@ verordnet:
 
 <sup>3</sup> Die Eidgenössische Steuerverwaltung kann den zuständigen deutschen Behörden Doppel der Formulare 108 übermitteln.
 
-###### Art. 4[^11] Rechtsmittel
+###### Art. 4[^12] Rechtsmittel
 
 Entscheide der Eidgenössischen Steuerverwaltung unterliegen der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -73,12 +73,15 @@ Entscheide der Eidgenössischen Steuerverwaltung unterliegen der Beschwerde nach
 
 In der Schweiz ansässige Personen, welche die in den Artikeln 10–12 des Abkommens vorgesehenen Entlastungen von den deutschen Quellensteuern beanspruchen wollen, haben dies auf den folgenden von den deutschen Behörden herausgegebenen Formularen zu beantragen:
 
-|  | a. | R-D 1: | Dividenden und Zinsen, natürliche Personen; |
-|---|---|---|---|
-|  | b. | R-D 2: | Dividenden und Zinsen, juristische Personen und Personengesellschaften; |
-|  | c. | R-D 3: | Lizenzgebühren, natürliche Personen; |
-|  | d. | R-D 4: | Lizenzgebühren, juristische Personen und Personengesellschaften; |
-|  | e. | R-D 5: | Dividenden, Kapitalgesellschaften mit unmittelbarer Beteiligung von mindestens 10 Prozent. |
+a. R-D 1: Dividenden und Zinsen, natürliche Personen;
+
+b. R-D 2: Dividenden und Zinsen, juristische Personen und Personengesellschaften;
+
+c. R-D 3: Lizenzgebühren, natürliche Personen;
+
+d. R-D 4: Lizenzgebühren, juristische Personen und Personengesellschaften;
+
+e. R-D 5: Dividenden, Kapitalgesellschaften mit unmittelbarer Beteiligung von mindestens 10 Prozent.
 
 ###### Art. 6 Einreichung der Formulare
 
@@ -109,7 +112,7 @@ Die kantonale Steuerbehörde sendet die bescheinigten Ausfertigungen:
 
 <sup>2</sup> Über Anstände, die sich wegen der Erteilung solcher Auskünfte ergeben, entscheidet die Eidgenössische Steuerverwaltung.
 
-<sup>3</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^12]
+<sup>3</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^13]
 
 # 4. Abschnitt: Informationsaustausch bei Betrugsdelikten
 
@@ -139,7 +142,7 @@ Die kantonale Steuerbehörde sendet die bescheinigten Ausfertigungen:
 
 Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akten nehmen. Die Akteneinsicht und die Teilnahme am Verfahren dürfen nur verweigert werden:
 
-- a. für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe nach Artikel 80*b* Absatz 2 des Rechtshilfegesetzes vom 20. März 1981[^13] bestehen; oder
+- a. für Aktenstücke und Verfahrenshandlungen, für die Geheimhaltungsgründe nach Artikel 80*b* Absatz 2 des Rechtshilfegesetzes vom 20. März 1981[^14] bestehen; oder
 - b. wenn Artikel 27 des Abkommens dies erfordert.
 
 <sup>4</sup> Gegenstände, Dokumente und Unterlagen, die der Eidgenössischen Steuerverwaltung ausgehändigt oder von ihr beschafft wurden, dürfen nicht zur Durchsetzung des schweizerischen Steuerrechts verwendet werden. Artikel 16 Absatz 4 bleibt vorbehalten.
@@ -158,7 +161,7 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Informationsaustausch stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^14] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^15] über das Verwaltungsstrafrecht.
 
 ###### Art. 14 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -190,11 +193,11 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 
 ###### Art. 17 Rechtsmittel
 
-<sup>1</sup> Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermittlung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^15]
+<sup>1</sup> Die Schlussverfügung der Eidgenössischen Steuerverwaltung über die Übermittlung von Informationen unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^16]
 
 <sup>2</sup> Zur Beschwerde ist auch der Informationsinhaber befugt, soweit er eigene Interessen geltend macht.
 
-<sup>3</sup> ...[^16]
+<sup>3</sup> …[^17]
 
 <sup>4</sup> Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit der Schlussverfügung angefochten werden.
 
@@ -202,7 +205,7 @@ Die betroffene Person kann sich am Verfahren beteiligen und Einsicht in die Akte
 
 ###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Februar 1973[^17] zum schweizerisch-deutschen Doppelbesteuerungsabkommen wird aufgehoben.
+Die Verordnung vom 7. Februar 1973[^18] zum schweizerisch-deutschen Doppelbesteuerungsabkommen wird aufgehoben.
 
 ###### Art. 19 Übergangsbestimmungen
 
@@ -216,18 +219,19 @@ Diese Verordnung tritt am 1. Juli 2003 in Kraft.
 
 [^1]: SR 672.2
 [^2]: SR 0.672.913.62
-[^3]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
-[^4]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
-[^5]: In dieser Verordnung werden Personen geschlechtergerecht bezeichnet, sofern dadurch die Lesbarkeit nicht beeinträchtigt wird. Wo Personenbezeichnungen nur in der maskulinen Form stehen, sind, sofern darunter natürliche Personen verstanden werden, stets solche beiderlei Geschlechts gemeint.
-[^6]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
-[^7]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
-[^8]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
-[^9]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
-[^10]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004 (AS 2005 19).
-[^11]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^3]: Fassung gemäss Ziff. II 4 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^6]: In dieser Verordnung werden Personen geschlechtergerecht bezeichnet, sofern dadurch die Lesbarkeit nicht beeinträchtigt wird. Wo Personenbezeichnungen nur in der maskulinen Form stehen, sind, sofern darunter natürliche Personen verstanden werden, stets solche beiderlei Geschlechts gemeint.
+[^7]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^8]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^9]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^10]: Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
+[^11]: Eingefügt durch Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 19).
 [^12]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^13]: SR 351.1
-[^14]: SR 313.0
-[^15]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^16]: Aufgehoben durch Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^17]: [AS 1973 296]
+[^13]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^14]: SR 351.1
+[^15]: SR 313.0
+[^16]: Fassung gemäss Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^17]: Aufgehoben durch Ziff. II 51 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^18]: [AS 1973 296]
