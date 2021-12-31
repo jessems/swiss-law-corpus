@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG)"
 short: "PatG"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20190401/de/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20190401-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20220101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz <br>über die Erfindungspatente
 
-(Patentgesetz, PatG)**<sup>[^1]</sup>**
+(Patentgesetz, PatG)<sup>[^1]</sup>
 
-vom 25. Juni 1954 (Stand am 1. April 2019)
+vom 25. Juni 1954 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1181,41 +1181,41 @@ Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder V
 
 <sup>3</sup> …[^191]
 
-## 4. Abschnitt:[^192] Hilfeleistung der Zollverwaltung
+## 4. Abschnitt:[^192] Hilfeleistung des Bundesamts für Zoll und Grenzsicherheit[^193]
 
 ### A. Anzeige verdächtiger Waren
 
 ###### Art. 86a
 
-<sup>1</sup> Die Zollverwaltung ist ermächtigt, den Patentinhaber zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht, die ein in der Schweiz gültiges Patent verletzen.[^193]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, den Patentinhaber zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht, die ein in der Schweiz gültiges Patent verletzen.[^194]
 
-<sup>2</sup> In diesem Fall ist die Zollverwaltung ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit die antragsberechtigte Person einen Antrag nach Artikel 86*b* Absatz 1 stellen kann.
+<sup>2</sup> In diesem Fall ist das BAZG ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit die antragsberechtigte Person einen Antrag nach Artikel 86*b* Absatz 1 stellen kann.
 
 ### B. Antrag auf Hilfeleistung
 
 ###### Art. 86b
 
-<sup>1</sup> Hat der Patentinhaber oder der klageberechtigte Lizenznehmer konkrete Anhaltspunkte dafür, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht, die ein in der Schweiz gültiges Patent verletzen, so kann er bei der Zollverwaltung schriftlich beantragen, die Freigabe der Waren zu verweigern.[^194]
+<sup>1</sup> Hat der Patentinhaber oder der klageberechtigte Lizenznehmer konkrete Anhaltspunkte dafür, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht, die ein in der Schweiz gültiges Patent verletzen, so kann er beim BAZG schriftlich beantragen, die Freigabe der Waren zu verweigern.[^195]
 
-<sup>2</sup> Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben machen, die für den Entscheid der Zollverwaltung erforderlich sind; dazu gehört eine genaue Beschreibung der Waren.
+<sup>2</sup> Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben machen, die für den Entscheid des BAZG erforderlich sind; dazu gehört eine genaue Beschreibung der Waren.
 
-<sup>3</sup> Die Zollverwaltung entscheidet endgültig über den Antrag. Sie kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
+<sup>3</sup> Das BAZG entscheidet endgültig über den Antrag. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
 
 ### C. Zurückbehalten <br>von Waren
 
 ###### Art. 86c
 
-<sup>1</sup> Hat die Zollverwaltung aufgrund eines Antrags nach Artikel 86*b* Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware ein in der Schweiz gültiges Patent verletzt, so teilt sie dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^195]
+<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 86*b* Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware ein in der Schweiz gültiges Patent verletzt, so teilt es dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^196]
 
-<sup>2</sup> Sie behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
+<sup>2</sup> Es behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
 
-<sup>3</sup> In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
+<sup>3</sup> In begründeten Fällen kann es die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
 
 ### D. Proben <br>oder Muster
 
 ###### Art. 86d
 
-<sup>1</sup> Während des Zurückbehaltens der Ware ist die Zollverwaltung ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
+<sup>1</sup> Während des Zurückbehaltens der Ware ist das BAZG ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
 
 <sup>2</sup> Die Proben oder Muster werden auf Kosten des Antragstellers entnommen und versandt.
 
@@ -1225,11 +1225,11 @@ Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder V
 
 ###### Art. 86e
 
-<sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 86*c* Absatz 1 informiert die Zollverwaltung den Anmelder, Besitzer oder Eigentümer der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 86*d* Absatz 1.
+<sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 86*c* Absatz 1 informiert das BAZG den Anmelder, Besitzer oder Eigentümer der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 86*d* Absatz 1.
 
 <sup>2</sup> Der Anmelder, Besitzer oder Eigentümer kann verlangen, zur Wahrung seiner Fabrikations- oder Geschäftsgeheimnisse bei der Besichtigung anwesend zu sein.
 
-<sup>3</sup> Die Zollverwaltung kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
+<sup>3</sup> Das BAZG kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
 
 ### F. Antrag <br>auf Vernichtung der Ware
 
@@ -1237,9 +1237,9 @@ Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder V
 
 ###### Art. 86f
 
-<sup>1</sup> Zusammen mit dem Antrag nach Artikel 86*b* Absatz 1 kann der Antragsteller bei der Zollverwaltung schriftlich beantragen, die Ware zu vernichten.
+<sup>1</sup> Zusammen mit dem Antrag nach Artikel 86*b* Absatz 1 kann der Antragsteller beim BAZG schriftlich beantragen, die Ware zu vernichten.
 
-<sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt die Zollverwaltung dies dem Anmelder, Besitzer oder Eigentümer der Ware im Rahmen der Mitteilung nach Artikel 86*c* Absatz 1 mit.
+<sup>2</sup> Wird ein Antrag auf Vernichtung gestellt, so teilt das BAZG dies dem Anmelder, Besitzer oder Eigentümer der Ware im Rahmen der Mitteilung nach Artikel 86*c* Absatz 1 mit.
 
 <sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 86*c* Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
@@ -1255,7 +1255,7 @@ Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder V
 
 ###### Art. 86h
 
-Vor der Vernichtung der Ware entnimmt die Zollverwaltung Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
+Vor der Vernichtung der Ware entnimmt das BAZG Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
 #### IV. Schadenersatz
 
@@ -1277,105 +1277,105 @@ Vor der Vernichtung der Ware entnimmt die Zollverwaltung Proben oder Muster und 
 
 ###### Art. 86k
 
-<sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann die Zollverwaltung das Zurückbehalten davon abhängig machen, dass der Antragsteller ihr eine Haftungserklärung abgibt. An deren Stelle kann die Zollverwaltung vom Antragsteller in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
+<sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann das BAZG das Zurückbehalten davon abhängig machen, dass der Antragsteller ihr eine Haftungserklärung abgibt. An deren Stelle kann das BAZG vom Antragsteller in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
 <sup>2</sup> Der Antragsteller muss den Schaden, der durch das Zurückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
 
 # Vierter Titel: …
 
-###### Art. 87−90[^196]
+###### Art. 87−90[^197]
 
-###### Art. 91–94[^197]
+###### Art. 91–94[^198]
 
-###### Art. 95[^198]
+###### Art. 95[^199]
 
-###### Art. 96−101[^199]
+###### Art. 96−101[^200]
 
-###### Art. 102 und 103[^200]
+###### Art. 102 und 103[^201]
 
-###### Art. 104−106[^201]
+###### Art. 104−106[^202]
 
-###### Art. 106a[^202]
+###### Art. 106a[^203]
 
-###### Art. 107 und 108[^203]
+###### Art. 107 und 108[^204]
 
-# Fünfter Titel: Europäische Patentanmeldungen und europäische <br>Patente[^204]
+# Fünfter Titel: Europäische Patentanmeldungen und europäische <br>Patente[^205]
 
-## 1. Abschnitt: Anwendbares Recht[^205]
+## 1. Abschnitt: Anwendbares Recht[^206]
 
 ### Geltungsbereich <br>des Gesetzes; <br>Verhältnis zum Europäischen Übereinkommen
 
-###### Art. 109[^206]
+###### Art. 109[^207]
 
 <sup>1</sup> Dieser Titel gilt für europäische Patentanmeldungen und europäische Patente, die für die Schweiz wirksam sind.
 
-<sup>2</sup> Die übrigen Bestimmungen dieses Gesetzes gelten, soweit sich aus dem Übereinkommen vom 5. Oktober 1973[^207] über die Erteilung europäischer Patente (Europäisches Patentübereinkommen) und diesem Titel nichts anderes ergibt.
+<sup>2</sup> Die übrigen Bestimmungen dieses Gesetzes gelten, soweit sich aus dem Übereinkommen vom 5. Oktober 1973[^208] über die Erteilung europäischer Patente (Europäisches Patentübereinkommen) und diesem Titel nichts anderes ergibt.
 
 <sup>3</sup> Die für die Schweiz verbindliche Fassung des Europäischen Patentübereinkommens geht diesem Gesetz vor.
 
-## 2. Abschnitt: Wirkungen der europäischen Patentanmeldung <br>und des europäischen Patents und Änderungen im Bestand <br>des europäischen Patents[^208]
+## 2. Abschnitt: Wirkungen der europäischen Patentanmeldung <br>und des europäischen Patents und Änderungen im Bestand <br>des europäischen Patents[^209]
 
 ### A. Grundsatz
 
-#### I. Wirkungen<sup>[^209]</sup>
+#### I. Wirkungen<sup>[^210]</sup>
 
-###### Art. 110[^210]
+###### Art. 110[^211]
 
 Die europäische Patentanmeldung, für die der Anmeldetag feststeht, und das europäische Patent haben in der Schweiz dieselbe Wirkungwie ein beim IGE vorschriftsmässig eingereichtes Patentgesuch und ein von diesem IGE erteiltes Erfindungspatent.
 
 #### II. Änderungen im Bestand des Patents
 
-###### Art. 110a[^211]
+###### Art. 110a[^212]
 
 Eine Änderung im Bestand des europäischen Patents durch einen rechtskräftigen Entscheid in einem Verfahren vor dem Europäischen Patentamt hat dieselbe Wirkung wie ein rechtskräftiges Urteil in einem Verfahren in der Schweiz.
 
 ### B. Vorläufiger <br>Schutz der <br>europäischen Patentanmeldung
 
-###### Art. 111[^212]
+###### Art. 111[^213]
 
 <sup>1</sup> Die veröffentlichte europäische Patentanmeldung verschafft dem Anmelder keinen Schutz nach Artikel 64 des Europäischen Patentübereinkommens.
 
 <sup>2</sup> Mit der Schadenersatzklage kann aber der Schaden geltend gemacht werden, den der Beklagte verursacht hat, seitdem er vom Inhalt der europäischen Patentanmeldung Kenntnis erlangt hatte, spätestens jedoch seit der Veröffentlichung der Anmeldung durch das Europäische Patentamt.
 
-###### Art. 112–116[^213]
+###### Art. 112–116[^214]
 
-## 3. Abschnitt: Verwaltung des europäischen Patentes[^214]
+## 3. Abschnitt: Verwaltung des europäischen Patentes[^215]
 
 ### A. Register <br>für europäische <br>Patente
 
-###### Art. 117[^215]
+###### Art. 117[^216]
 
 Das IGE trägt das europäische Patent, sobald auf die Erteilung im Europäischen Patentblatt hingewiesen worden ist, mit den im europäischen Patentregister vermerkten Angaben in das schweizerische Register für europäische Patente ein.
 
 ### B. Veröffentlichungen
 
-###### Art. 118[^216]
+###### Art. 118[^217]
 
 Die Eintragungen im schweizerischen Register für europäische Patente werden vom IGE veröffentlicht.
 
-###### Art. 119[^217]
+###### Art. 119[^218]
 
-###### Art. 120[^218]
+###### Art. 120[^219]
 
-## 4. Abschnitt: Umwandlung der europäischen Patentanmeldung[^219]
+## 4. Abschnitt: Umwandlung der europäischen Patentanmeldung[^220]
 
 ### A. Umwandlungsgründe
 
-###### Art. 121[^220]
+###### Art. 121[^221]
 
 <sup>1</sup>
 
 Die europäische Patentanmeldung kann in ein schweizerisches Patentgesuch umgewandelt werden:
 
-- a.[^221] im Falle von Artikel 135 Absatz 1 Buchstabe a des Europäischen Patentübereinkommens;
+- a.[^222] im Falle von Artikel 135 Absatz 1 Buchstabe a des Europäischen Patentübereinkommens;
 - b. bei Versäumnis der Frist nach Artikel 14 Absatz 2 des Europäischen Patentübereinkommens, wenn die Anmeldung ursprünglich in italienischer Sprache eingereicht worden ist;
-- c.[^222] …
+- c.[^223] …
 
-<sup>2</sup> …[^223]
+<sup>2</sup> …[^224]
 
 ### B. Rechtswirkungen
 
-###### Art. 122[^224]
+###### Art. 122[^225]
 
 <sup>1</sup> Ist der Umwandlungsantrag vorschriftsgemäss gestellt und dem IGE rechtzeitig zugestellt worden, so gilt das Patentgesuch als am Anmeldetag der europäischen Patentanmeldung eingereicht.
 
@@ -1385,25 +1385,25 @@ Die europäische Patentanmeldung kann in ein schweizerisches Patentgesuch umgewa
 
 ### C. Übersetzung
 
-###### Art. 123[^225]
+###### Art. 123[^226]
 
 Ist die Sprache der ursprünglichen Fassung der europäischen Patentanmeldung nicht eine schweizerische Amtssprache, so setzt das IGE dem Patentbewerber eine Frist zur Einreichung einer Übersetzung in eine schweizerische Amtssprache.
 
 ### D. Vorbehalt des Europäischen Patentübereinkommens
 
-###### Art. 124[^226]
+###### Art. 124[^227]
 
 <sup>1</sup> Auf das aus der Umwandlung hervorgegangene Patentgesuch sind vorbehältlich Artikel 137 Absatz 1 des Europäischen Patentübereinkommens die für schweizerische Patentgesuche geltenden Bestimmungen anwendbar.
 
 <sup>2</sup> Die Patentansprüche eines aus der Umwandlung des europäischen Patentes hervorgegangenen Patentgesuches dürfen nicht so abgefasst werden, dass der Schutzbereich erweitert wird.
 
-## 5. Abschnitt: Bestimmungen für den zivilrechtlichen und <br>strafrechtlichen Schutz[^227]
+## 5. Abschnitt: Bestimmungen für den zivilrechtlichen und <br>strafrechtlichen Schutz[^228]
 
 ### A. Verbot des Doppelschutzes
 
 #### I. Vorrang des europäischen Patentes
 
-###### Art. 125[^228]
+###### Art. 125[^229]
 
 <sup>1</sup>
 
@@ -1416,7 +1416,7 @@ Soweit für die gleiche Erfindung demselben Erfinder oder seinem Rechtsnachfolge
 
 #### II. Vorrang des aus der Umwandlung hervorgegangenen Patentes
 
-###### Art. 126[^229]
+###### Art. 126[^230]
 
 <sup>1</sup> Soweit für die gleiche Erfindung demselben Erfinder oder seinem Rechtsnachfolger sowohl ein aus einer schweizerischen oder internationalen Anmeldung (Art. 131 ff.) als auch ein aus einer umgewandelten europäischen Patentanmeldung hervorgegangenes Patent mit gleichem Anmelde- oder Prioritätsdatum erteilt worden sind, fällt die Wirkung des ersten Patentes im Zeitpunkt der Erteilung des Patentes für die umgewandelte europäische Patentanmeldung dahin.
 
@@ -1426,7 +1426,7 @@ Soweit für die gleiche Erfindung demselben Erfinder oder seinem Rechtsnachfolge
 
 #### I. Beschränkung <br>des Teilverzichts
 
-###### Art. 127[^230]
+###### Art. 127[^231]
 
 Ein teilweiser Verzicht auf das europäische Patent kann nicht beantragt werden, solange beim Europäischen Patentamt gegen dieses Patent ein Einspruch möglich oder über einen Einspruch, eine Beschränkung oder einen Widerruf noch nicht rechtskräftig entschieden worden ist.
 
@@ -1434,7 +1434,7 @@ Ein teilweiser Verzicht auf das europäische Patent kann nicht beantragt werden,
 
 ##### a. Zivilrechtsstreitigkeiten
 
-###### Art. 128[^231]
+###### Art. 128[^232]
 
 Der Richter kann das Verfahren, insbesondere das Urteil aussetzen, wenn:
 
@@ -1444,45 +1444,45 @@ Der Richter kann das Verfahren, insbesondere das Urteil aussetzen, wenn:
 
 ##### b. Strafverfahren
 
-###### Art. 129[^232]
+###### Art. 129[^233]
 
 <sup>1</sup> Erhebt im Falle des Artikels 86 der Angeschuldigte die Einrede der Nichtigkeit des europäischen Patentes, so kann der Richter, soweit gegen dieses Patent beim Europäischen Patentamt noch Einspruch erhoben oder dem Einspruchsverfahren beigetreten werden kann, eine angemessene Frist ansetzen, um Einspruch zu erheben oder dem Einspruchsverfahren beizutreten.
 
 <sup>2</sup> Artikel 86 Absatz 2 gilt sinngemäss.
 
-## 6. Abschnitt: Rechtshilfegesuche des Europäischen Patentamtes[^233]
+## 6. Abschnitt: Rechtshilfegesuche des Europäischen Patentamtes[^234]
 
 ### Vermittlungsstelle
 
-###### Art. 130[^234]
+###### Art. 130[^235]
 
 Das IGE nimmt die Rechtshilfegesuche des Europäischen Patentamtes entgegen und leitet sie an die zuständige Behörde weiter.
 
-# Sechster Titel: Internationale Patentanmeldungen[^235]
+# Sechster Titel: Internationale Patentanmeldungen[^236]
 
-## 1. Abschnitt: Anwendbares Recht[^236]
+## 1. Abschnitt: Anwendbares Recht[^237]
 
 ### Geltungsbereich des Gesetzes; Verhältnis zum Zusammenarbeitsvertrag
 
-###### Art. 131[^237]
+###### Art. 131[^238]
 
-<sup>1</sup> Dieser Titel gilt für internationale Anmeldungen im Sinne des Vertrages vom 19. Juni 1970[^238] über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Zusammenarbeitsvertrag), für die das IGE Anmelde-, Bestimmungs- oder ausgewähltes Amt ist.[^239]
+<sup>1</sup> Dieser Titel gilt für internationale Anmeldungen im Sinne des Vertrages vom 19. Juni 1970[^239] über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Zusammenarbeitsvertrag), für die das IGE Anmelde-, Bestimmungs- oder ausgewähltes Amt ist.[^240]
 
 <sup>2</sup> Die übrigen Bestimmungen dieses Gesetzes gelten soweit sich aus dem Zusammenarbeitsvertrag und diesem Titel nichts anderes ergibt.
 
 <sup>3</sup> Die für die Schweiz verbindliche Fassung des Zusammenarbeitsvertrages geht diesem Gesetz vor.
 
-## 2. Abschnitt: In der Schweiz eingereichte Anmeldungen[^240]
+## 2. Abschnitt: In der Schweiz eingereichte Anmeldungen[^241]
 
 ### A. Anmeldeamt
 
-###### Art. 132[^241]
+###### Art. 132[^242]
 
 Das IGE ist Anmeldeamt im Sinne des Artikels 2 des Zusammenarbeitsvertrages für internationale Anmeldungen von Personen, die schweizerische Staatsangehörige sind oder in der Schweiz ihren Sitz oder Wohnsitz haben.
 
 ### B. Verfahren
 
-###### Art. 133[^242]
+###### Art. 133[^243]
 
 <sup>1</sup> Für das Verfahren vor dem IGE als Anmeldeamt gelten der Zusammenarbeitsvertrag und ergänzend dieses Gesetz.
 
@@ -1490,11 +1490,11 @@ Das IGE ist Anmeldeamt im Sinne des Artikels 2 des Zusammenarbeitsvertrages für
 
 <sup>3</sup> Artikel 13 ist nicht anwendbar.
 
-## 3. Abschnitt: Für die Schweiz bestimmte Anmeldungen; <br>ausgewähltes Amt[^243]
+## 3. Abschnitt: Für die Schweiz bestimmte Anmeldungen; <br>ausgewähltes Amt[^244]
 
 ### A. Bestimmungs- und ausgewähltes Amt
 
-###### Art. 134[^244]
+###### Art. 134[^245]
 
 Das IGE ist Bestimmungs- und ausgewähltes Amt im Sinne von Artikel 2 des Zusammenarbeitsvertrages für internationale Anmeldungen, mit denen der Schutz von Erfindungen in der Schweiz beantragt wird und die nicht die Wirkung einer Anmeldung für ein europäisches Patent haben.
 
@@ -1502,25 +1502,25 @@ Das IGE ist Bestimmungs- und ausgewähltes Amt im Sinne von Artikel 2 des Zusamm
 
 #### I. Grundsatz
 
-###### Art. 135[^245]
+###### Art. 135[^246]
 
 Die internationale Anmeldung, für die das IGE Bestimmungsamt ist, hat, wenn das Anmeldedatum feststeht, in der Schweiz dieselbe Wirkung wie ein bei diesem IGE vorschriftsmässig eingereichtes schweizerisches Patentgesuch.
 
 #### II. Prioritätsrecht
 
-###### Art. 136[^246]
+###### Art. 136[^247]
 
 Das Prioritätsrecht nach Artikel 17 kann für die internationale Anmeldung auch beansprucht werden, wenn die Erstanmeldung in der Schweiz oder nur für die Schweiz bewirkt worden ist.
 
 #### III. Vorläufiger Schutz
 
-###### Art. 137[^247]
+###### Art. 137[^248]
 
 Die Artikel 111 und 112 dieses Gesetzes gelten sinngemäss für die nach Artikel 21 des Zusammenarbeitsvertrages veröffentlichte internationale Anmeldung, für die das IGE Bestimmungsamt ist.
 
 ### C. Formerfordernisse
 
-###### Art. 138[^248]
+###### Art. 138[^249]
 
 Der Anmelder hat dem IGE innerhalb von 30 Monaten nach dem Anmelde- oder dem Prioritätsdatum:
 
@@ -1531,27 +1531,27 @@ Der Anmelder hat dem IGE innerhalb von 30 Monaten nach dem Anmelde- oder dem Pri
 
 ### D. …
 
-###### Art. 139[^249]
+###### Art. 139[^250]
 
 ### E. Verbot des <br>Doppelschutzes
 
-###### Art. 140[^250]
+###### Art. 140[^251]
 
 <sup>1</sup> Soweit für die gleiche Erfindung dem gleichen Erfinder oder seinem Rechtsnachfolger zwei Patente mit gleichem Prioritätsdatum erteilt worden sind, fällt im Zeitpunkt der Erteilung des Patentes aus der internationalen Anmeldung die Wirkung des Patentes aus der nationalen Anmeldung dahin, gleichgültig, ob für das Patent aus der internationalen Anmeldung die Priorität der nationalen, oder für das Patent aus der nationalen Anmeldung die Priorität der internationalen Anmeldung beansprucht ist.
 
 <sup>2</sup> Artikel 27 ist entsprechend anwendbar.
 
-# Siebenter Titel:[^251] Ergänzende Schutzzertifikate[^252]
+# Siebenter Titel:[^252] Ergänzende Schutzzertifikate[^253]
 
-## 1. Abschnitt: Ergänzende Schutzzertifikate für Arzneimittel[^253]
+## 1. Abschnitt: Ergänzende Schutzzertifikate für Arzneimittel[^254]
 
 ### A. Grundsatz
 
-###### Art. 140a[^254]
+###### Art. 140a[^255]
 
-<sup>1</sup> Das IGE erteilt für Wirkstoffe oder Wirkstoffzusammensetzungen von Arzneimitteln auf Gesuch hin ein ergänzendes Schutzzertifikat (Zertifikat). Ein Zertifikat wird nur erteilt, wenn kein pädiatrisches ergänzendes Schutzzertifikat nach Artikel 140*t*Absatz 1 vorliegt.[^255]
+<sup>1</sup> Das IGE erteilt für Wirkstoffe oder Wirkstoffzusammensetzungen von Arzneimitteln auf Gesuch hin ein ergänzendes Schutzzertifikat (Zertifikat). Ein Zertifikat wird nur erteilt, wenn kein pädiatrisches ergänzendes Schutzzertifikat nach Artikel 140*t*Absatz 1 vorliegt.[^256]
 
-<sup>1bis</sup> Ein Wirkstoff ist ein zur Zusammensetzung eines Arzneimittels gehörender Stoff chemischen oder biologischen Ursprungs, der eine medizinische Wirkung auf den Organismus hat. Eine Wirkstoffzusammensetzung ist eine Kombination aus mehreren Stoffen, die alle eine medizinische Wirkung auf den Organismus haben.[^256]
+<sup>1bis</sup> Ein Wirkstoff ist ein zur Zusammensetzung eines Arzneimittels gehörender Stoff chemischen oder biologischen Ursprungs, der eine medizinische Wirkung auf den Organismus hat. Eine Wirkstoffzusammensetzung ist eine Kombination aus mehreren Stoffen, die alle eine medizinische Wirkung auf den Organismus haben.[^257]
 
 <sup>2</sup> Wirkstoffe oder Wirkstoffzusammensetzungen werden in diesem Abschnitt als Erzeugnisse bezeichnet.
 
@@ -1564,9 +1564,9 @@ Der Anmelder hat dem IGE innerhalb von 30 Monaten nach dem Anmelde- oder dem Pri
 Das Zertifikat wird erteilt, wenn im Zeitpunkt des Gesuchs:
 
 - a. das Erzeugnis als solches, ein Verfahren zu seiner Herstellung oder eine Verwendung durch ein Patent geschützt ist;
-- b.[^257] ein Arzneimittel mit dem Erzeugnis nach Artikel 9 des Heilmittelgesetzes vom 15. Dezember 2000[^258] (HMG) in der Schweiz zugelassen ist.
+- b.[^258] ein Arzneimittel mit dem Erzeugnis nach Artikel 9 des Heilmittelgesetzes vom 15. Dezember 2000[^259] (HMG) in der Schweiz zugelassen ist.
 
-<sup>2</sup> Es wird aufgrund der ersten Zulassung erteilt.[^259]
+<sup>2</sup> Es wird aufgrund der ersten Zulassung erteilt.[^260]
 
 ### C. Anspruch
 
@@ -1574,9 +1574,9 @@ Das Zertifikat wird erteilt, wenn im Zeitpunkt des Gesuchs:
 
 <sup>1</sup> Anspruch auf das Zertifikat hat der Patentinhaber.
 
-<sup>2</sup> Je Erzeugnis wird das Zertifikat nur einmal erteilt.[^260]
+<sup>2</sup> Je Erzeugnis wird das Zertifikat nur einmal erteilt.[^261]
 
-<sup>3</sup> Reichen jedoch aufgrund unterschiedlicher Patente für das gleiche Erzeugnis mehrere Patentinhaber ein Gesuch ein und ist noch kein Zertifikat erteilt worden, so kann das Zertifikat jedem Gesuchsteller erteilt werden.[^261]
+<sup>3</sup> Reichen jedoch aufgrund unterschiedlicher Patente für das gleiche Erzeugnis mehrere Patentinhaber ein Gesuch ein und ist noch kein Zertifikat erteilt worden, so kann das Zertifikat jedem Gesuchsteller erteilt werden.[^262]
 
 ### D. Schutzgegenstand und <br>Wirkungen
 
@@ -1590,11 +1590,11 @@ Das Zertifikat wird erteilt, wenn im Zeitpunkt des Gesuchs:
 
 ###### Art. 140e
 
-<sup>1</sup> Das Zertifikat gilt ab Ablauf der Höchstdauer des Patents für einen Zeitraum, welcher der Zeit zwischen dem Anmeldedatum nach Artikel 56 und dem Datum der ersten Zulassung des Arzneimittels mit dem Erzeugnis in der Schweiz entspricht, abzüglich fünf Jahre.[^262]
+<sup>1</sup> Das Zertifikat gilt ab Ablauf der Höchstdauer des Patents für einen Zeitraum, welcher der Zeit zwischen dem Anmeldedatum nach Artikel 56 und dem Datum der ersten Zulassung des Arzneimittels mit dem Erzeugnis in der Schweiz entspricht, abzüglich fünf Jahre.[^263]
 
 <sup>2</sup> Es gilt für höchstens fünf Jahre.
 
-<sup>3</sup> Der Bundesrat kann bestimmen, dass als erste Zulassung im Sinne von Absatz 1 die erste Zulassung eines Arzneimittels mit dem Erzeugnis im Europäischen Wirtschaftsraum gilt, falls sie dort früher erteilt wird als in der Schweiz.[^263]
+<sup>3</sup> Der Bundesrat kann bestimmen, dass als erste Zulassung im Sinne von Absatz 1 die erste Zulassung eines Arzneimittels mit dem Erzeugnis im Europäischen Wirtschaftsraum gilt, falls sie dort früher erteilt wird als in der Schweiz.[^264]
 
 ### F. Frist für die Einreichung des Gesuchs
 
@@ -1605,7 +1605,7 @@ Das Zertifikat wird erteilt, wenn im Zeitpunkt des Gesuchs:
 Das Gesuch um Erteilung des Zertifikats muss eingereicht werden:
 
 - a. innerhalb von sechs Monaten nach der ersten Zulassung des Arzneimittels mit dem Erzeugnis in der Schweiz;
-- b. innerhalb von sechs Monaten nach der Erteilung des Patents, wenn dieses später erteilt wird als die erste Zulassung.[^264]
+- b. innerhalb von sechs Monaten nach der Erteilung des Patents, wenn dieses später erteilt wird als die erste Zulassung.[^265]
 
 <sup>2</sup> Wird die Frist nicht eingehalten, so weist das IGE das Gesuch zurück.
 
@@ -1621,9 +1621,9 @@ Das IGE erteilt das Zertifikat durch Eintragung desselben ins Patentregister.
 
 <sup>1</sup> Für das Zertifikat sind eine Anmeldegebühr und Jahresgebühren zu bezahlen.
 
-<sup>2</sup> Die Jahresgebühren sind für die gesamte Laufzeit des Zertifikats auf einmal und im Voraus zu bezahlen.[^265]
+<sup>2</sup> Die Jahresgebühren sind für die gesamte Laufzeit des Zertifikats auf einmal und im Voraus zu bezahlen.[^266]
 
-<sup>3</sup> …[^266]
+<sup>3</sup> …[^267]
 
 ### I. Vorzeitiges Erlöschen und Sistierung
 
@@ -1635,11 +1635,11 @@ Das Zertifikat erlischt, wenn:
 
 - a. der Inhaber in schriftlicher Eingabe an das IGE darauf verzichtet;
 - b. die Jahresgebühren nicht rechtzeitig bezahlt werden;
-- c.[^267] alle Zulassungen von Arzneimitteln mit dem Erzeugnis widerrufen werden (Art. 16*a* HMG[^268]).
+- c.[^268] alle Zulassungen von Arzneimitteln mit dem Erzeugnis widerrufen werden (Art. 16*a* HMG[^269]).
 
-<sup>2</sup> Das Zertifikat wird sistiert, wenn alle Zulassungen sistiert werden. Die Sistierung unterbricht die Laufzeit des Zertifikats nicht.[^269]
+<sup>2</sup> Das Zertifikat wird sistiert, wenn alle Zulassungen sistiert werden. Die Sistierung unterbricht die Laufzeit des Zertifikats nicht.[^270]
 
-<sup>3</sup> Das Schweizerische Heilmittelinstitut teilt dem IGE den Widerruf oder die Sistierung der Zulassungen mit.[^270]
+<sup>3</sup> Das Schweizerische Heilmittelinstitut teilt dem IGE den Widerruf oder die Sistierung der Zulassungen mit.[^271]
 
 ### K. Nichtigkeit
 
@@ -1649,7 +1649,7 @@ Das Zertifikat erlischt, wenn:
 
 Das Zertifikat ist nichtig, wenn:
 
-- a.[^271] es entgegen Artikel 140*b*, 140*c* Absatz 2, 146 Absatz 1 oder 147 Absatz 1 erteilt worden ist;
+- a.[^272] es entgegen Artikel 140*b*, 140*c* Absatz 2, 146 Absatz 1 oder 147 Absatz 1 erteilt worden ist;
 - b. das Patent vor Ablauf seiner Höchstdauer erlischt (Art. 15);
 - c. die Nichtigkeit des Patents festgestellt wird;
 - d. das Patent derart eingeschränkt wird, dass dessen Ansprüche das Erzeugnis, für welches das Zertifikat erteilt wurde, nicht mehr erfassen;
@@ -1663,7 +1663,7 @@ Das Zertifikat ist nichtig, wenn:
 
 <sup>1</sup> Der Bundesrat regelt das Verfahren zur Erteilung der Zertifikate, deren Eintragung in das Patentregister sowie die Veröffentlichungen des IGE.
 
-<sup>2</sup> Er berücksichtigt die Regelung in der Europäischen Union.[^272]
+<sup>2</sup> Er berücksichtigt die Regelung in der Europäischen Union.[^273]
 
 ### M. Anwendbares Recht
 
@@ -1671,7 +1671,7 @@ Das Zertifikat ist nichtig, wenn:
 
 Soweit die Bestimmungen über die Zertifikate keine Regelung enthalten, gelten die Bestimmungen des ersten, zweiten, dritten und fünften Titels dieses Gesetzes sinngemäss.
 
-## 2. Abschnitt:[^273] Verlängerung der Dauer der ergänzenden Schutzzertifikate für Arzneimittel
+## 2. Abschnitt:[^274] Verlängerung der Dauer der ergänzenden Schutzzertifikate für Arzneimittel
 
 ### A. Voraussetzungen
 
@@ -1679,7 +1679,7 @@ Soweit die Bestimmungen über die Zertifikate keine Regelung enthalten, gelten d
 
 <sup>1</sup>
 
-Das IGE verlängert die Schutzdauer (Art. 140*e*) erteilter Zertifikate um sechs Monate, wenn die Zulassung (Art. 9 HMG[^274]) eines Arzneimittels mit dem Erzeugnis:
+Das IGE verlängert die Schutzdauer (Art. 140*e*) erteilter Zertifikate um sechs Monate, wenn die Zulassung (Art. 9 HMG[^275]) eines Arzneimittels mit dem Erzeugnis:
 
 - a. eine Bestätigung enthält, wonach die Arzneimittelinformation die Ergebnisse aller Studien wiedergibt, die in Übereinstimmung mit dem bei der Zulassung berücksichtigten pädiatrischen Prüfkonzept (Art. 11 Abs. 2 Bst. a Ziff. 6 HMG) durchgeführt wurden; und
 - b. spätestens sechs Monate nach dem Gesuch um die erste Zulassung eines Arzneimittels mit dem Erzeugnis im Europäischen Wirtschaftsraum, bei dem die dazugehörende Arzneimittelinformation die Ergebnisse aller Studien wiedergibt, die in Übereinstimmung mit dem bei der Zulassung berücksichtigten pädiatrischen Prüfkonzept durchgeführt wurden, beantragt wurde.
@@ -1722,7 +1722,7 @@ Für die Verlängerung der Schutzdauer eines Zertifikats ist eine Gebühr zu bez
 
 <sup>2</sup> Er berücksichtigt die Regelung in der Europäischen Union.
 
-## 2a. Abschnitt:[^275] Pädiatrische ergänzende Schutzzertifikate für Arzneimittel
+## 2a. Abschnitt:[^276] Pädiatrische ergänzende Schutzzertifikate für Arzneimittel
 
 ### A. Voraussetzungen
 
@@ -1730,7 +1730,7 @@ Für die Verlängerung der Schutzdauer eines Zertifikats ist eine Gebühr zu bez
 
 <sup>1</sup>
 
-Das IGE erteilt für Wirkstoffe oder Wirkstoffzusammensetzungen von Arzneimitteln auf Gesuch hin ein pädiatrisches ergänzendes Schutzzertifikat (pädiatrisches Zertifikat) mit einer Schutzdauer von sechs Monaten ab Ablauf der Höchstdauer des Patents, wenn die Zulassung (Art. 9 HMG[^276]) eines Arzneimittels mit dem Erzeugnis:
+Das IGE erteilt für Wirkstoffe oder Wirkstoffzusammensetzungen von Arzneimitteln auf Gesuch hin ein pädiatrisches ergänzendes Schutzzertifikat (pädiatrisches Zertifikat) mit einer Schutzdauer von sechs Monaten ab Ablauf der Höchstdauer des Patents, wenn die Zulassung (Art. 9 HMG[^277]) eines Arzneimittels mit dem Erzeugnis:
 
 - a. eine Bestätigung enthält, wonach die Arzneimittelinformation die Ergebnisse aller Studien wiedergibt, die in Übereinstimmung mit dem bei der Zulassung berücksichtigten pädiatrischen Prüfkonzept (Art. 11 Abs. 2 Bst. a Ziff. 6 HMG) durchgeführt wurden; und
 - b. spätestens sechs Monate nach dem Gesuch um die erste Zulassung eines Arzneimittels mit dem Erzeugnis im Europäischen Wirtschaftsraum, bei dem die dazugehörende Arzneimittelinformation die Ergebnisse aller Studien wiedergibt, die in Übereinstimmung mit dem bei der Zulassung berücksichtigten pädiatrischen Prüfkonzept durchgeführt wurden, beantragt wurde.
@@ -1788,7 +1788,7 @@ Das pädiatrische Zertifikat ist nichtig, wenn:
 
 Die Artikel 140*a* Absatz 1<sup>bis</sup> und 2, 140*d*, 140*g*, 140*i*, 140*l* Absatz 1 und 140*m* gelten sinngemäss.
 
-## 3. Abschnitt:[^277] Ergänzende Schutzzertifikate für Pflanzenschutzmittel
+## 3. Abschnitt:[^278] Ergänzende Schutzzertifikate für Pflanzenschutzmittel
 
 ###### Art. 140z
 
@@ -1803,27 +1803,27 @@ Wirkstoffe sind Stoffe und Mikroorganismen, einschliesslich Viren, mit allgemein
 - a. gegen Schadorganismen;
 - b. auf Pflanzen, Pflanzenteile oder Pflanzenerzeugnisse.
 
-# Schlusstitel: Schluss- und Übergangsbestimmungen[^278]
+# Schlusstitel: Schluss- und Übergangsbestimmungen[^279]
 
 ## A. Ausführungsmassnahmen
 
-###### Art. 141[^279]
+###### Art. 141[^280]
 
 <sup>1</sup> Der Bundesrat trifft die zur Ausführung dieses Gesetzes nötigen Massnahmen.
 
-<sup>2</sup> Er kann insbesondere Vorschriften aufstellen über die Bildung der Prüfungsstellen und der Einspruchsabteilungen, über deren Geschäftskreis und Verfahren sowie über Fristen und Gebühren.[^280]
+<sup>2</sup> Er kann insbesondere Vorschriften aufstellen über die Bildung der Prüfungsstellen und der Einspruchsabteilungen, über deren Geschäftskreis und Verfahren sowie über Fristen und Gebühren.[^281]
 
 ## B. Übergang vom alten zum neuen Recht
 
 ### I. Patente
 
-###### Art. 142[^281]
+###### Art. 142[^282]
 
-Patente, die beim Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes noch nicht erloschen sind, unterstehen von diesem Zeitpunkt an dem neuen Recht. Die Nichtigkeitsgründe richten sich weiterhin nach dem alten Recht.[^282]
+Patente, die beim Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes noch nicht erloschen sind, unterstehen von diesem Zeitpunkt an dem neuen Recht. Die Nichtigkeitsgründe richten sich weiterhin nach dem alten Recht.[^283]
 
 ### II. Patentgesuche
 
-###### Art. 143[^283]
+###### Art. 143[^284]
 
 <sup>1</sup> Patentgesuche, die beim Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes hängig sind, unterstehen von diesem Zeitpunkt an dem neuen Recht.
 
@@ -1832,31 +1832,31 @@ Patente, die beim Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes 
 - a. die Ausstellungsimmunität;
 - b. die Patentierbarkeit, wenn die Voraussetzungen dafür nach altem Recht günstiger sind.
 
-###### Art. 144[^284]
+###### Art. 144[^285]
 
 ### III. Zivilrechtliche Verantwortlichkeit
 
-###### Art. 145[^285]
+###### Art. 145[^286]
 
 <sup>1</sup> Die zivilrechtliche Verantwortlichkeit richtet sich nach den zur Zeit der Handlung geltenden Bestimmungen.
 
-<sup>2</sup> Die Artikel 75 und 77 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.[^286]
+<sup>2</sup> Die Artikel 75 und 77 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.[^287]
 
 ## C. Ergänzende Schutzzertifikate für Pflanzen-schutzmittel
 
 ### I. Genehmigung vor dem Inkrafttreten
 
-###### Art. 146[^287]
+###### Art. 146[^288]
 
-<sup>1</sup> Das ergänzende Schutzzertifikat kann für jedes Erzeugnis erteilt werden, das beim Inkrafttreten der Änderung vom 9. Oktober 1998[^288] dieses Gesetzes durch ein Patent geschützt ist und für das die Genehmigung für das Inverkehrbringen gemäss Artikel 140*b* nach dem 1. Januar 1985 erteilt wurde.
+<sup>1</sup> Das ergänzende Schutzzertifikat kann für jedes Erzeugnis erteilt werden, das beim Inkrafttreten der Änderung vom 9. Oktober 1998[^289] dieses Gesetzes durch ein Patent geschützt ist und für das die Genehmigung für das Inverkehrbringen gemäss Artikel 140*b* nach dem 1. Januar 1985 erteilt wurde.
 
 <sup>2</sup> Das Gesuch um Erteilung des Zertifikats ist innerhalb von sechs Monaten nach dem Inkrafttreten der Änderung vom 9. Oktober 1998 dieses Gesetzes einzureichen. Wird die Frist nicht eingehalten, so weist das IGE das Gesuch zurück.
 
 ### II. Erloschene Patente
 
-###### Art. 147[^289]
+###### Art. 147[^290]
 
-<sup>1</sup> Zertifikate werden auch aufgrund von Patenten erteilt, die zwischen dem 8. Februar 1997 und dem Inkrafttreten der Änderung vom 9. Oktober 1998[^290] dieses Gesetzes nach Ablauf der Höchstdauer erloschen sind.
+<sup>1</sup> Zertifikate werden auch aufgrund von Patenten erteilt, die zwischen dem 8. Februar 1997 und dem Inkrafttreten der Änderung vom 9. Oktober 1998[^291] dieses Gesetzes nach Ablauf der Höchstdauer erloschen sind.
 
 <sup>2</sup> Die Schutzdauer des Zertifikats berechnet sich nach Artikel 140*e*; seine Wirkungen beginnen jedoch erst mit der Veröffentlichung des Gesuchs um Erteilung des Zertifikats.
 
@@ -1866,23 +1866,23 @@ Patente, die beim Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes 
 
 ## D. Übergangsbestimmung zur Änderung vom 16. Dezember 2005 des Patentgesetzes
 
-###### Art. 148[^291]
+###### Art. 148[^292]
 
-<sup>1</sup> Für europäische Patente, die nicht in einer schweizerischen Amtssprache veröffentlicht werden, braucht keine Übersetzung der Patentschrift nach Artikel 113 Absatz 1[^292] eingereicht zu werden, wenn die Veröffentlichung des Hinweises auf die Patenterteilung im Europäischen Patentblatt oder, im Falle der Aufrechterhaltung des Patents mit geändertem Umfang, die Veröffentlichung des Hinweises auf die Entscheidung über einen Einspruch oder, im Falle der Beschränkung des Patents, die Veröffentlichung des Hinweises auf die Beschränkung weniger als drei Monate vor Inkrafttreten der Änderung vom 16. Dezember 2005 dieses Gesetzes erfolgt.
+<sup>1</sup> Für europäische Patente, die nicht in einer schweizerischen Amtssprache veröffentlicht werden, braucht keine Übersetzung der Patentschrift nach Artikel 113 Absatz 1[^293] eingereicht zu werden, wenn die Veröffentlichung des Hinweises auf die Patenterteilung im Europäischen Patentblatt oder, im Falle der Aufrechterhaltung des Patents mit geändertem Umfang, die Veröffentlichung des Hinweises auf die Entscheidung über einen Einspruch oder, im Falle der Beschränkung des Patents, die Veröffentlichung des Hinweises auf die Beschränkung weniger als drei Monate vor Inkrafttreten der Änderung vom 16. Dezember 2005 dieses Gesetzes erfolgt.
 
-<sup>2</sup> Die Artikel 114[^293] und 116[^294] sind auch nach Inkrafttreten der Änderung vom 16. Dezember 2005 dieses Gesetzes auf Übersetzungen anwendbar, die nach Artikel 112[^295] entweder dem Beklagten zugestellt oder der Öffentlichkeit durch Vermittlung des IGE zugänglich gemacht oder nach Artikel 113[^296] dem IGE eingereicht wurden.
+<sup>2</sup> Die Artikel 114[^294] und 116[^295] sind auch nach Inkrafttreten der Änderung vom 16. Dezember 2005 dieses Gesetzes auf Übersetzungen anwendbar, die nach Artikel 112[^296] entweder dem Beklagten zugestellt oder der Öffentlichkeit durch Vermittlung des IGE zugänglich gemacht oder nach Artikel 113[^297] dem IGE eingereicht wurden.
 
 ## E. Übergangsbestimmungen <br>zur Änderung <br>vom 18. März 2016 des <br>Patentgesetzes
 
-###### Art. 149[^297]
+###### Art. 149[^298]
 
-<sup>1</sup> Für die Dauer von fünf Jahren nach Inkrafttreten der Änderung vom 18. März 2016[^298] dieses Gesetzes kann das Gesuch um Verlängerung der Schutzdauer eines Zertifikats spätestens sechs Monate vor dessen Ablauf gestellt werden.
+<sup>1</sup> Für die Dauer von fünf Jahren nach Inkrafttreten der Änderung vom 18. März 2016[^299] dieses Gesetzes kann das Gesuch um Verlängerung der Schutzdauer eines Zertifikats spätestens sechs Monate vor dessen Ablauf gestellt werden.
 
 <sup>2</sup> Für die Dauer von fünf Jahren nach Inkrafttreten der vorliegenden Änderung kann das Gesuch um Erteilung eines pädiatrischen Zertifikats spätestens sechs Monate vor Ablauf der Höchstdauer des Patents gestellt werden.
 
-<sup>3</sup> Wird die Zulassung (Art. 9 HMG[^299]) eines Arzneimittels mit dem Erzeugnis (Art. 140*n* Abs. 1 Einleitungssatz beziehungsweise 140*t* Abs. 1 Einleitungssatz) innert sechs Monaten nach Inkrafttreten der vorliegenden Änderung beantragt, so finden die Artikel 140*n* Absatz 1 Buchstabe b beziehungsweise 140*t* Absatz 1 Buchstabe b keine Anwendung.
+<sup>3</sup> Wird die Zulassung (Art. 9 HMG[^300]) eines Arzneimittels mit dem Erzeugnis (Art. 140*n* Abs. 1 Einleitungssatz beziehungsweise 140*t* Abs. 1 Einleitungssatz) innert sechs Monaten nach Inkrafttreten der vorliegenden Änderung beantragt, so finden die Artikel 140*n* Absatz 1 Buchstabe b beziehungsweise 140*t* Absatz 1 Buchstabe b keine Anwendung.
 
-Datum des Inkrafttretens: 1. Januar 1956[^300] <br>Art. 89 Abs. 2, 90 Abs. 2 und 3, 91 Abs. 2 und 3, 96 Abs. 1 und 3, 101 Abs. 1, 105 Abs. 3: 1. Oktober 1959[^301]
+Datum des Inkrafttretens: 1. Januar 1956[^301] <br>Art. 89 Abs. 2, 90 Abs. 2 und 3, 91 Abs. 2 und 3, 96 Abs. 1 und 3, 101 Abs. 1, 105 Abs. 3: 1. Oktober 1959[^302]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
 [^2]: SR 101
@@ -2076,112 +2076,113 @@ Datum des Inkrafttretens: 1. Januar 1956[^300] <br>Art. 89 Abs. 2, 90 Abs. 2 und
 [^190]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^191]: Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^192]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^193]: Fassung gemäss Anhang Ziff. 6 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^193]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^194]: Fassung gemäss Anhang Ziff. 6 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^195]: Fassung gemäss Anhang Ziff. 6 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^196]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^197]: Aufgehoben durch Anhang Ziff. 10 des BG vom 4. Okt. 1991, mit Wirkung seit 15. Febr. 1992 (AS 1992 288; BBl 1991 II 465).
-[^198]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 1997: BBl 1976 II 1).
-[^199]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^200]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^201]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^202]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^203]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^204]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^196]: Fassung gemäss Anhang Ziff. 6 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^197]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^198]: Aufgehoben durch Anhang Ziff. 10 des BG vom 4. Okt. 1991, mit Wirkung seit 15. Febr. 1992 (AS 1992 288; BBl 1991 II 465).
+[^199]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 1997: BBl 1976 II 1).
+[^200]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^201]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^202]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^203]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^204]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
 [^205]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
-[^206]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^207]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. Siehe heute: das Europäische Patentübereinkommen, revidiert in München am 29. November 2000 (SR 0.232.142.2).
-[^208]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
-[^209]: Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
-[^210]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^211]: Eingefügt durch Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
-[^212]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^213]: Aufgehoben durch Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung des Übereinkommens über die Anwendung des Artikels 65 des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, mit Wirkung seit 1. Mai 2008 (AS 2008 1739; BBl 2005 3773).
-[^214]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
-[^215]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^206]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^207]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^208]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. Siehe heute: das Europäische Patentübereinkommen, revidiert in München am 29. November 2000 (SR 0.232.142.2).
+[^209]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
+[^210]: Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
+[^211]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^212]: Eingefügt durch Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
+[^213]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^214]: Aufgehoben durch Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung des Übereinkommens über die Anwendung des Artikels 65 des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, mit Wirkung seit 1. Mai 2008 (AS 2008 1739; BBl 2005 3773).
+[^215]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^216]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
-[^217]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Anhang Ziff. 4 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, mit Wirkung seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
-[^218]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Anhang Ziff. 3 des Patentanwaltsgesetzes vom 20. März 2009, mit Wirkung seit 1. Juli 2011 (AS 2011 2259; BBl 2008 407).
-[^219]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^217]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^218]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Anhang Ziff. 4 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, mit Wirkung seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
+[^219]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Anhang Ziff. 3 des Patentanwaltsgesetzes vom 20. März 2009, mit Wirkung seit 1. Juli 2011 (AS 2011 2259; BBl 2008 407).
 [^220]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
-[^221]: Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
-[^222]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^221]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^222]: Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
 [^223]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^224]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^224]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^225]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^226]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^227]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^228]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^229]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
-[^230]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479; BBl 2005 3773).
+[^230]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^231]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479; BBl 2005 3773).
-[^232]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
+[^232]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur Revision des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479; BBl 2005 3773).
 [^233]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^234]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
-[^235]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^235]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997; BBl 1976 II 1).
 [^236]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 [^237]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^238]: SR 0.232.141.1
-[^239]: Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
-[^240]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^238]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^239]: SR 0.232.141.1
+[^240]: Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
 [^241]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 [^242]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^243]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
+[^243]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 [^244]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
-[^245]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^245]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
 [^246]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 [^247]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^248]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^249]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^250]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^251]: Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
-[^252]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
-[^253]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
+[^248]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^249]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^250]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^251]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^252]: Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
+[^253]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
 [^254]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
-[^255]: Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^256]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^257]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^258]: SR 812.21
-[^259]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^260]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
+[^255]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
+[^256]: Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^257]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^258]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^259]: SR 812.21
+[^260]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^261]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
-[^262]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^262]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
 [^263]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^264]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^265]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^266]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^267]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^268]: SR 812.21
-[^269]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^265]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^266]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^267]: Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^268]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^269]: SR 812.21
 [^270]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^271]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
-[^272]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^273]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998 (AS 1999 1363; BBl 1998 1633). Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^274]: SR 812.21
-[^275]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^276]: SR 812.21
-[^277]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^278]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^279]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^280]: Fassung gemäss Anhang Ziff. 23 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^281]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^282]: Zweiter Satz eingefügt durch Anhang Ziff. 3 des Patentanwaltsgesetzes vom 20. März 2009, in Kraft seit 1. Juli 2011 (AS 2011 2259; BBl 2008 407).
-[^283]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^284]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^285]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^286]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^287]: Eingefügt durch Ziff. I des BG vom 3. Febr. 1995 (AS 1995 2879; BBl 1993 III 706). Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
-[^288]: AS 1999 1363
-[^289]: Eingefügt durch Ziff. I des BG vom 3. Febr. 1995 (AS 1995 2879; BBl 1993 III 706). Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
-[^290]: AS 1999 1363; BBl 1998 1633
-[^291]: Eingefügt durch Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung des Übereinkommens über die Anwendung des Artikels 65 des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 1. Mai 2008 (AS 2008 1739; BBl 2005 3773).
-[^292]: AS 1977 1997
-[^293]: AS 1977 1997, 1999 1363
-[^294]: AS 1977 1997
-[^295]: AS 1977 1997, 1999 1363
-[^296]: AS 1977 1997, 1995 2879, 2007 6479
-[^297]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^298]: AS 2017 2745
-[^299]: SR 812.21
-[^300]: BRB vom 18. Okt. 1955
-[^301]: BRB vom 8. Sept. 1959 (AS 1959 861)
+[^271]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^272]: Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
+[^273]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^274]: Eingefügt durch Ziff. I des BG vom 9. Okt. 1998 (AS 1999 1363; BBl 1998 1633). Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^275]: SR 812.21
+[^276]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^277]: SR 812.21
+[^278]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^279]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^280]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^281]: Fassung gemäss Anhang Ziff. 23 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^282]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^283]: Zweiter Satz eingefügt durch Anhang Ziff. 3 des Patentanwaltsgesetzes vom 20. März 2009, in Kraft seit 1. Juli 2011 (AS 2011 2259; BBl 2008 407).
+[^284]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^285]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1). Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^286]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^287]: Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^288]: Eingefügt durch Ziff. I des BG vom 3. Febr. 1995 (AS 1995 2879; BBl 1993 III 706). Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
+[^289]: AS 1999 1363
+[^290]: Eingefügt durch Ziff. I des BG vom 3. Febr. 1995 (AS 1995 2879; BBl 1993 III 706). Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1363; BBl 1998 1633).
+[^291]: AS 1999 1363; BBl 1998 1633
+[^292]: Eingefügt durch Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung des Übereinkommens über die Anwendung des Artikels 65 des Europäischen Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit 1. Mai 2008 (AS 2008 1739; BBl 2005 3773).
+[^293]: AS 1977 1997
+[^294]: AS 1977 1997, 1999 1363
+[^295]: AS 1977 1997
+[^296]: AS 1977 1997, 1999 1363
+[^297]: AS 1977 1997, 1995 2879, 2007 6479
+[^298]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^299]: AS 2017 2745
+[^300]: SR 812.21
+[^301]: BRB vom 18. Okt. 1955
+[^302]: BRB vom 8. Sept. 1959 (AS 1959 861)
