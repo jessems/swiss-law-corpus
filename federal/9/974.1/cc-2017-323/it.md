@@ -4,8 +4,8 @@ sr: "974.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/323"
 title: "Legge federale del 30 settembre 2016 sulla cooperazione con gli Stati dell'Europa dell'Est"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2017-323-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-323-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>sulla cooperazione con gli Stati dell’Europa dell’Est
 
-del 30 settembre 2016 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
+del 30 settembre 2016 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -87,7 +87,7 @@ I provvedimenti possono consistere anche in forme combinate di cooperazione e di
 
 ###### Art. 10
 
-I mezzi necessari per finanziare i provvedimenti secondo la presente legge sono stanziati sotto forma di crediti quadro pluriennali mediante decreto federale semplice.
+I mezzi necessari per finanziare i provvedimenti secondo la presente legge sono stanziati sotto forma di crediti d’impegno[^3] pluriennali mediante decreto federale semplice.
 
 # Sezione 4: Esecuzione
 
@@ -115,11 +115,11 @@ Il Consiglio federale fissa i punti fondamentali e i settori di attività priori
 
 Il Consiglio federale provvede affinché nell’Amministrazione federale la politica concernente l’Europa dell’Est sia coerente e coordinata.
 
-###### Art. 15[^3]
+###### Art. 15[^4]
 
 ###### Art. 16 Commissione consultiva
 
-La Commissione consultiva per la cooperazione internazionale secondo l’articolo 14 della legge federale del 19 marzo 1976[^4] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali presta consulenza al Consiglio federale in particolare in merito agli obiettivi e alle priorità della cooperazione.
+La Commissione consultiva per la cooperazione internazionale secondo l’articolo 14 della legge federale del 19 marzo 1976[^5] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali presta consulenza al Consiglio federale in particolare in merito agli obiettivi e alle priorità della cooperazione.
 
 ###### Art. 17 Valutazioni e rapporti
 
@@ -139,7 +139,7 @@ La Commissione consultiva per la cooperazione internazionale secondo l’articol
 
 ###### Art. 19 Modifica di altri atti normativi
 
-...[^5]
+...[^6]
 
 ###### Art. 20 Referendum, entrata in vigore e durata di validità
 
@@ -151,11 +151,12 @@ La Commissione consultiva per la cooperazione internazionale secondo l’articol
 
 <sup>4</sup> Le modifiche di cui all’articolo 19 n. 2 hanno durata di validità indeterminata.
 
-Data dell’entrata in vigore: 1° giugno 2017[^6]
+Data dell’entrata in vigore: 1° giugno 2017[^7]
 
 [^1]: RS 101
 [^2]: FF 2016 2005
-[^3]: Abrogato dall’all. n. II 4 della LF 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, con effetto dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
-[^4]: RS 974.0
-[^5]: Le mod. possono essere consultate alla RU 2017 3219.
-[^6]: DCF del 17 mag. 2017.
+[^3]: Nuova espr. giusta l’all. n. 13 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^4]: Abrogato dall’all. n. II 4 della LF 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, con effetto dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
+[^5]: RS 974.0
+[^6]: Le mod. possono essere consultate alla RU 2017 3219.
+[^7]: DCF del 17 mag. 2017.
