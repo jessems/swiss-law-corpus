@@ -3,241 +3,127 @@ jurisdiction: "FR"
 number: "114.22.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/26147/de"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/7170/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
-format: "pdf"
+format: "lexwork"
 ---
 
 114.22.1
-Ausführungsgesetz zum Bundesgesetz über die
-Ausländerinnen und Ausländer und über die Integration
+
+Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration
+
 (AGAIG)
-vom 13.11.2007 (Fassung in Kraft getreten am 01.07.2019)
+
+vom 13.11.2007 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
+
 gestützt auf das Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (AIG);
+
 gestützt auf die Botschaft des Staatsrats vom 10. September 2007;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-Art. 1
-Gegenstand
-1
-Dieses Gesetz bezeichnet die zuständigen Behörden im Bereich des Ausländerrechts und regelt das Verfahren für Zwangsmassnahmen.
-2
-Die Integration der Ausländerinnen und Ausländer wird in einem
-Spezialgesetz geregelt.
-Art. 2
-Ergänzendes Recht
-1
-Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zu den dazugehörigen Ausführungsverordnungen.
-2
-Er setzt den Ort und die Bedingungen des Freiheitsentzugs bei Zwangsmassnahmen fest; die einschlägigen interkantonalen Vereinbarungen bleiben
-vorbehalten.
-3
-Er setzt den Tarif der kantonalen Gebühren und Abgaben fest.
-4
-Er kann ein kantonales Büro für Rückkehr- und Wiedereingliederungshilfe
-schaffen.
 
-1
+###### Art. 1 Gegenstand
 
-114.22.1
+<sup>1</sup> Dieses Gesetz bezeichnet die zuständigen Behörden im Bereich des Ausländerrechts und regelt das Verfahren für Zwangsmassnahmen.
 
-Ausländerinnen und Ausländer – G
+<sup>2</sup> Die Integration der Ausländerinnen und Ausländer wird in einem Spezialgesetz geregelt.
 
-Art. 3
-Zuständige Behörden
-1
-Für die Erfüllung ihrer Aufgaben verfügt die für die Fremdenpolizei und die
-ausländischen Arbeitskräfte zuständige Direktion 1) (die Direktion) über ein
-spezialisiertes Amt 2) (das Amt).
-2
-Das Amt übt unter der Aufsicht der Direktion alle in der einschlägigen Bundesgesetzgebung vorgesehenen Befugnisse aus.
-3
-Vorbehalten bleiben die besonderen Aufgaben und Zuständigkeiten, die einem anderen Organ zustehen, insbesondere in den Bereichen der Integration
-der Migrantinnen und Migranten, der Rückkehr- und Wiedereingliederungshilfe und der Zwangsmassnahmen.
-Art. 4
-Zwangsmassnahmen – Zuständige Behörde
-1
-Auf dem Gebiet der Zwangsmassnahmen hat das Zwangsmassnahmengericht folgende Zuständigkeiten:
-a) Sie oder er prüft die Rechtmässigkeit und die Angemessenheit der Haft.
-b) Sie oder er prüft nachträglich die Rechtmässigkeit der kurzfristigen
-Festhaltung.
-c) Sie oder er entscheidet über die Verlängerung der Ausschaffungshaft
-oder der Durchsetzungshaft.
-d) Sie oder er entscheidet über Haftentlassungsgesuche.
-e) Sie oder er prüft die Beschwerden gegen das Verbot, ein zugewiesenes
-Gebiet zu verlassen, und gegen das Verbot, ein bestimmtes Gebiet zu
-betreten.
-f)
-Sie oder er ordnet die Durchsuchung einer Wohnung oder anderer Räume an.
-2
-…
-Art. 5
-Zwangsmassnahmen – Anwendbares Recht
-1
-Unter Vorbehalt der Bundesgesetzgebung richtet sich das Verfahren für die
-Anwendung von Zwangsmassnahmen im Ausländerrecht nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.
-2
-Der inhaftierten mittellosen Person wird jedoch auf Verlangen unverzüglich
-eine Verteidigerin oder ein Verteidiger bestellt. Ausserdem wird einer inhaftierten Person, die noch keine Verteidigung bestellt hat, nach dreissig Tagen
-Haft von Amtes wegen eine Verteidigerin oder ein Verteidiger bestellt.
+###### Art. 2 Ergänzendes Recht
 
-1)
-2)
+<sup>1</sup> Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zu den dazugehörigen Ausführungsverordnungen.
 
-Heute: Sicherheits- und Justizdirektion.
-Heute: Amt für Bevölkerung und Migration.
+<sup>2</sup> Er setzt den Ort und die Bedingungen des Freiheitsentzugs bei Zwangsmassnahmen fest; die einschlägigen interkantonalen Vereinbarungen bleiben vorbehalten.
 
-2
+<sup>3</sup> Er setzt den Tarif der kantonalen Gebühren und Abgaben fest.
 
-114.22.1
+<sup>4</sup> Er kann ein kantonales Büro für Rückkehr- und Wiedereingliederungshilfe schaffen.
 
-Ausländerinnen und Ausländer – G
+###### Art. 3 Zuständige Behörden
 
-Art. 6
-Zwangsmassnahmen – Rechte der inhaftierten Person
-1
-Die Rechte der Personen, die in Anwendung der Zwangsmassnahmen im
-Ausländerrecht inhaftiert sind, dürfen nur soweit beschränkt werden, als es
-der Haftzweck und der geordnete Betriebsablauf der Anstalt erfordern.
-Art. 7
-Verfahren – Im Allgemeinen
-1
-Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten
-werden.
-2
-Beschwerden gegen Entscheide des Amts sind jedoch direkt an das
-Kantonsgericht zu richten.
-Art. 8
-Verfahren – Strafverfahren
-1
-Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-Art. 9
-Aufhebung bisherigen Rechts
-1
-Das Ausführungsgesetz vom 17. November 1933 zum Bundesgesetz vom
-26. März 1931 über Aufenthalt und Niederlassung der Ausländer (SGF
-114.22.1) wird aufgehoben.
-Art. 10
-Inkrafttreten und Referendum
-1
-Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 3)
-2
-Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem
-Finanzreferendum.
+<sup>1</sup> Für die Erfüllung ihrer Aufgaben verfügt die für die Fremdenpolizei und die ausländischen Arbeitskräfte zuständige Direktion[^1] (die Direktion) über ein spezialisiertes Amt[^2] (das Amt).
 
-3)
+<sup>2</sup> Das Amt übt unter der Aufsicht der Direktion alle in der einschlägigen Bundesgesetzgebung vorgesehenen Befugnisse aus.
 
-Datum des Inkrafttretens: 1. Januar 2008 (StRB 08.01.2008).
+<sup>3</sup> Vorbehalten bleiben die besonderen Aufgaben und Zuständigkeiten, die einem anderen Organ zustehen, insbesondere in den Bereichen der Integration der Migrantinnen und Migranten, der Rückkehr- und Wiedereingliederungshilfe und der Zwangsmassnahmen.
 
-3
+###### Art. 4 Zwangsmassnahmen – Zuständige Behörde
 
-114.22.1
+<sup>1</sup> Auf dem Gebiet der Zwangsmassnahmen hat das Zwangsmassnahmengericht folgende Zuständigkeiten:
 
-Ausländerinnen und Ausländer – G
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-13.11.2007
-31.05.2010
-20.12.2010
-19.12.2014
-19.12.2014
-26.06.2019
-26.06.2019
-26.06.2019
+- a) Sie oder er prüft die Rechtmässigkeit und die Angemessenheit der Haft.
+- b) Sie oder er prüft nachträglich die Rechtmässigkeit der kurzfristigen Festhaltung.
+- c) Sie oder er entscheidet über die Verlängerung der Ausschaffungshaft oder der Durchsetzungshaft.
+- d) Sie oder er entscheidet über Haftentlassungsgesuche.
+- e) Sie oder er prüft die Beschwerden gegen das Verbot, ein zugewiesenes Gebiet zu verlassen, und gegen das Verbot, ein bestimmtes Gebiet zu betreten.
+- f) Sie oder er ordnet die Durchsuchung einer Wohnung oder anderer Räume an.
 
-Berührtes Element
-Erlass
-Art. 8
-Art. 4
-Art. 4
-Art. 7
-Erlasstitel
-Ingress
-Art. 2 Abs. 1
+<sup>2</sup> …
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+###### Art. 5 Zwangsmassnahmen – Anwendbares Recht
 
-Inkrafttreten
-01.01.2008
-01.01.2011
-01.01.2011
-01.07.2015
-01.07.2015
-01.07.2019
-01.07.2019
-01.07.2019
+<sup>1</sup> Unter Vorbehalt der Bundesgesetzgebung richtet sich das Verfahren für die Anwendung von Zwangsmassnahmen im Ausländerrecht nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege.
 
-Quelle (ASF seit 2002)
+<sup>2</sup> Der inhaftierten mittellosen Person wird jedoch auf Verlangen unverzüglich eine Verteidigerin oder ein Verteidiger bestellt. Ausserdem wird einer inhaftierten Person, die noch keine Verteidigung bestellt hat, nach dreissig Tagen Haft von Amtes wegen eine Verteidigerin oder ein Verteidiger bestellt.
+
+###### Art. 6 Zwangsmassnahmen – Rechte der inhaftierten Person
+
+<sup>1</sup> Die Rechte der Personen, die in Anwendung der Zwangsmassnahmen im Ausländerrecht inhaftiert sind, dürfen nur soweit beschränkt werden, als es der Haftzweck und der geordnete Betriebsablauf der Anstalt erfordern.
+
+###### Art. 7 Verfahren – Im Allgemeinen
+
+<sup>1</sup> Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+
+<sup>2</sup> Beschwerden gegen Entscheide des Amts sind jedoch direkt an das Kantonsgericht zu richten.
+
+###### Art. 8 Verfahren – Strafverfahren
+
+<sup>1</sup> Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
+
+###### Art. 9 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Ausführungsgesetz vom 17. November 1933 zum Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (SGF 114.22.1) wird aufgehoben.
+
+###### Art. 10 Inkrafttreten und Referendum
+
+<sup>1</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^3]
+
+<sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
+
 2007_106
-2010_066
-2010_164
-2014_103
-2014_103
-2019_055
-2019_055
-2019_055
 
-Inkrafttreten
-01.01.2008
-01.07.2019
-01.07.2019
-01.07.2019
-01.01.2011
-01.07.2015
-01.07.2015
-01.01.2011
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-2007_106
-2019_055
-2019_055
-2019_055
-2010_164
-2014_103
-2014_103
-2010_066
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 13.11.2007 | Erlass | Grunderlass | 01.01.2008 | 2007_106 |
+| 31.05.2010 | Art. 8 | geändert | 01.01.2011 | 2010_066 |
+| 20.12.2010 | Art. 4 | geändert | 01.01.2011 | 2010_164 |
+| 19.12.2014 | Art. 4 | geändert | 01.07.2015 | 2014_103 |
+| 19.12.2014 | Art. 7 | geändert | 01.07.2015 | 2014_103 |
+| 26.06.2019 | Erlasstitel | geändert | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 2 Abs. 1 | geändert | 01.07.2019 | 2019_055 |
+| 06.10.2021 | Art. 8 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Erlasstitel
-Ingress
-Art. 2 Abs. 1
-Art. 4
-Art. 4
-Art. 7
-Art. 8
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 13.11.2007 | 01.01.2008 | 2007_106 |
+| Erlasstitel | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Art. 2 Abs. 1 | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Art. 4 | geändert | 20.12.2010 | 01.01.2011 | 2010_164 |
+| Art. 4 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 7 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 
-Beschluss
-13.11.2007
-26.06.2019
-26.06.2019
-26.06.2019
-20.12.2010
-19.12.2014
-19.12.2014
-31.05.2010
-
-4
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
+[^2]: Heute: Amt für Bevölkerung und Migration.
+[^3]: Datum des Inkrafttretens: 1. Januar 2008 (StRB 08.01.2008).
