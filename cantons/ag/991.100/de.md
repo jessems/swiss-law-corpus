@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.100"
 title: "Gesetz über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/991.100/versions/610/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/991.100/versions/3109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1013"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Vollzug des Strassenverkehrsrechtes
 
-Vom 06.03.1984 (Stand 01.01.2009)
+Vom 06.03.1984 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -37,6 +37,8 @@ beschliesst:
 
 <sup>4</sup> … \*
 
+<sup>5</sup> Sind Verkehrsanordnungen, Signalisationen und Markierungen Teil eines Strassenbauprojekts, können sie gemäss den für das Strassenbauprojekt geltenden Verfahrensvorschriften beschlossen werden. \*
+
 ###### § 3 Strassenreklamen
 
 <sup>1</sup> Das Anbringen und Ändern von Strassenreklamen im Sinne von Art. 6 SVG bedarf einer Bewilligung des Gemeinderates. Der Regierungsrat bezeichnet die Ausnahmen von der Bewilligungspflicht.
@@ -55,7 +57,7 @@ beschliesst:
 
 <sup>3</sup> Die Aufsichtsbehörde hebt rechtswidrige Entscheide auf.
 
-<sup>4</sup> Gemeinden und Private können sich hinsichtlich Verkehrsanordnungen, Signalisationen, Markierungen und Strassenreklamen auf Gemeinde- und Privatstrassen vom Kanton beraten lassen. Der Kanton erhebt hierfür eine kostendeckende Gebühr. \*
+<sup>4</sup> Gemeinden und Private können sich hinsichtlich Verkehrsanordnungen, Signalisationen, Markierungen und Strassenreklamen auf Gemeinde- und Privatstrassen vom Kanton beraten lassen. \*
 
 ###### § 5 Abgabe der Fahrradkennzeichen
 
@@ -151,6 +153,8 @@ Bd. 11 S. 400
 | 04.12.2007 | 01.01.2009 | § 3 Abs. 4 | geändert | 2008 S. 374 |
 | 04.12.2007 | 01.01.2009 | § 6 Abs. 2 | geändert | 2008 S. 374 |
 | 18.03.2008 | 01.01.2009 | § 11 | totalrevidiert | 2008 S. 421 |
+| 15.06.2021 | 01.01.2022 | § 2 Abs. 5 | eingefügt | 2021/18-04 |
+| 15.06.2021 | 01.01.2022 | § 4 Abs. 4 | geändert | 2021/18-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -160,9 +164,11 @@ Bd. 11 S. 400
 | § 1 | 26.06.2007 | 01.01.2008 | totalrevidiert | 2007 S. 337 |
 | § 2 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 374 |
 | § 2 Abs. 4 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 374 |
+| § 2 Abs. 5 | 15.06.2021 | 01.01.2022 | eingefügt | 2021/18-04 |
 | § 3 Abs. 4 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 374 |
 | § 4 | 20.05.2003 | 01.01.2004 | Titel geändert | 2003 S. 291 |
 | § 4 Abs. 4 | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 291 |
+| § 4 Abs. 4 | 15.06.2021 | 01.01.2022 | geändert | 2021/18-04 |
 | § 6 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 374 |
 | § 11 | 18.03.2008 | 01.01.2009 | totalrevidiert | 2008 S. 421 |
 
