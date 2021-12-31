@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "631.32"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192677/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5921"
 format: "pdf"
 ---
 
 631.32
 Verordnung über die Quellensteuer
-vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2021)
+vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 38a, 71–88, 170–173 und 208 des Gesetzes vom
@@ -41,7 +41,6 @@ bei welchen beide Eheleute erwerbstätig sind (Tarif C);
 d) bei Personen, die im vereinfachten Abrechnungsverfahren nach den Artikeln 23–27 besteuert werden (Tarif E);
 e) bei Ersatzeinkünften nach Artikel 3, die nicht über die Arbeitgeber an
 die quellensteuerpflichtigen Personen ausbezahlt werden (Tarif G);
-
 1
 
 631.32
@@ -88,7 +87,6 @@ Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird sie im ordentlic
 Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:
 a) die Vergütung der Leistung von einer in der Schweiz gelegenen
 Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen wird;
-
 2
 
 631.32
@@ -96,7 +94,6 @@ Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen wird;
 Quellensteuer – V
 
 b)
-
 c)
 
 eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktischer Arbeitgeber zu qualifizieren ist;
@@ -201,8 +198,8 @@ Art. 9
 Aufteilung der Steuer
 1
 Die Quellensteuer wird von der Kantonalen Steuerverwaltung nach Abzug
-der direkten Bundessteuer folgendermassen aufgeteilt: 52,5 % für den
-Kanton, 41,1 % für die Gemeinde, 4,4 % für die Pfarrei oder die Kirchgemeinde. Der Saldo von 2 % bildet die Inkassoprovision der Schuldnerin oder
+der direkten Bundessteuer folgendermassen aufgeteilt: 52,1 % für den
+Kanton, 41,7 % für die Gemeinde, 4,2 % für die Pfarrei oder die Kirchgemeinde. Der Saldo von 2 % bildet die Inkassoprovision der Schuldnerin oder
 des Schuldners der steuerbaren Leistung. Wird die Bezugsprovision nach Artikel 5 gekürzt oder gestrichen, so fällt die Differenz dem Kanton zu.
 2
 Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung
@@ -293,16 +290,16 @@ a) die Niederlassungsbewilligung erhält;
 b) eine Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung heiratet.
 2
 Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der Heirat nicht mehr geschuldet. Die an der Quelle
-abgezogene Steuer wird zinslos angerechnet.
+abgezogene Steuer wird zinslos an die von der Kantonalen Steuerverwaltung
+am allgemeinen Fälligkeitstermin erhobenen Steuern angerechnet.
 3
 
 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz
 oder Aufenthalt in der Schweiz
 
 Art. 16
-
 Nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit
-
+1
 Eine Person, die nach Artikel 5 Absatz DStG steuerpflichtig ist und in der
 Regel mindestens 90 % ihrer weltweiten Bruttoeinkünfte, einschliesslich der
 Bruttoeinkünfte des Ehemanns oder der Ehefrau, in der Schweiz versteuert
@@ -315,7 +312,6 @@ Die Kantonale Steuerverwaltung prüft im Veranlagungsverfahren, ob die
 quellensteuerpflichtige Person im Steuerjahr die Voraussetzungen der QuasiAnsässigkeit erfüllt. Dazu ermittelt sie nach den Artikeln 17–24 DStG zuerst
 die weltweiten Bruttoeinkünfte und danach den Anteil der in der Schweiz
 steuerbaren Bruttoeinkünfte.
-1
 
 7
 
@@ -449,32 +445,66 @@ Quellensteuer – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 09.12.2020
+30.11.2021
+30.11.2021
+30.11.2021
 
 Berührtes Element
 Erlass
+Art. 9 Abs. 1
+Art. 15 Abs. 2
+Anhang 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+Inhalt geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
 2020_178
+2021_160
+2021_160
+2021_160
+
+Inkrafttreten
+01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2020_178
+2021_160
+2021_160
+2021_160
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 9 Abs. 1
+Art. 15 Abs. 2
+Anhang 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+Inhalt geändert
 
 Beschluss
 09.12.2020
+30.11.2021
+30.11.2021
+30.11.2021
 
 11
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2021
-2020_178
 
 631.32
 
@@ -482,22 +512,21 @@ Quellensteuer – V
 
 ANHANG 1
 Tarife (Art. 1 Abs. 2)
-Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben.
+Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben.
 Siehe nachstehende Tabelle.
 Tarif B gilt für in rechtlich und tatsächlich ungetrennter Ehe lebende Eheleute, bei welchen der Ehemann oder die Ehefrau erwerbstätig ist.
-Siehe nachstehende Tabelle.
+Siehe nachstehende Tabelle
 Tarif C gilt für in rechtlich und tatsächlich ungetrennter Ehe lebende Eheleute, bei welchen beide Eheleute erwerbstätig sind.
-Siehe nachstehende Tabelle.
+Siehe nachstehende Tabelle
 Tarif E gilt für Personen, die im vereinfachten Abrechnungsverfahren besteuert werden.
 Der Gesamtsteuersatz beträgt 5 %.
 Tarif G gilt für Ersatzeinkünfte, die nicht über die Arbeitgeberin oder den
 Arbeitgeber an die quellensteuerpflichtigen Personen ausbezahlt werden.
-Siehe nachstehende Tabelle.
-Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten.
-Siehe nachstehende Tabelle.
-Tarif I gilt für Liegenschaftsvermittlerinnen und Liegenschaftsvermittler.
+Siehe nachstehende Tabelle
+Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt
+zur Hauptsache bestreiten.
+Siehe nachstehende Tabelle
+Tarif I gilt für Liegenschaftsvermittlerinnen und Liegenschaftsvermittler
 Der Steuersatz beträgt 20 %, wobei die direkte Bundessteuer, die im ordentlichen Verfahren zu erheben ist, nicht berücksichtigt ist.
 Tarif J1 gilt für Kapitalleistungen an alleinstehende Personen ohne Unterhaltspflicht.
 
@@ -526,7 +555,7 @@ für die nächsten
 
 15’000
 
-4,20
+4,35
 
 –
 
@@ -534,7 +563,7 @@ für die nächsten
 
 10’000
 
-6,20
+6,35
 
 –
 
@@ -542,7 +571,7 @@ für die nächsten
 
 25’000
 
-6,55
+6,65
 
 –
 
@@ -550,7 +579,7 @@ für die nächsten
 
 5’000
 
-6,90
+7,30
 
 –
 
@@ -558,7 +587,7 @@ für die nächsten
 
 20’000
 
-8,90
+9,30
 
 –
 
@@ -566,7 +595,7 @@ für die nächsten
 
 25’000
 
-9,25
+9,70
 
 –
 
@@ -596,18 +625,20 @@ für die nächsten
 
 für die nächsten
 
-710’000
+560’000
 
 14,60
 
-Beträgt die Kapitalleistung mehr als 900’000 Franken, so berechnet die
-Kantonale Steuerverwaltung auf Anfrage unverzüglich den Steuerbetrag
-gemäss den gesetzlichen Bestimmungen (Art. 84 Abs. 3 DStG und Anhang
-Ziff. 3 der Verordnung über die Quellensteuer bei der direkten Bundessteuer [QStV]).
+für Beträge über
+
+750’000
+
+14,30
+
 Tarif J2 gilt für Kapitalleistungen an verheiratete, in ungetrennter Ehe lebende Ehegatten oder an verwitwete, getrennte, geschiedene oder ledige
 Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen
-zusammenleben und deren Unterhalt zur Hauptsache bestreiten. Der Quellensteuerbetrag umfasst die direkte Bundessteuer und die übrigen Steuern.
-Der Betrag für die direkte Bundessteuer berechnet sich wie folgt:
+zusammenleben und deren Unterhalt zur Hauptsache bestreiten.
+Der Quellensteuerbetrag berechnet sich wie folgt (auf der Gesamtkapitalleistung, vor dem Sozialabzug von Fr. 5'000 für den Kanton):
 Fr.
 
 %
@@ -616,7 +647,7 @@ Fr.
 
 für die ersten
 
-25’000
+5’000
 
 0,00
 
@@ -624,66 +655,7 @@ für die ersten
 
 für die nächsten
 
-25’000
-
-0,20
-
-–
-
-für die nächsten
-
-25’000
-
-0,55
-
-–
-
-für die nächsten
-
-25’000
-
-0,90
-
-–
-
-für die nächsten
-
-25’000
-
-1,25
-
-–
-
-für die nächsten
-
-25’000
-
-2,00
-
-–
-
-für die nächsten
-
-750’000
-
-2,60
-
-2
-
-631.32
-
-Quellensteuer – V
-
-Der Betrag der übrigen Steuern berechnet sich auf den gesamten Kapitalleistungen, jedoch nach einem Abzug von 5000 Franken, wie folgt:
-Fr.
-
-%
-
-–
-
-für die ersten
-
-40’000
+20’000
 
 4,00
 
@@ -691,23 +663,65 @@ für die ersten
 
 für die nächsten
 
-40’000
+20’000
 
-6,00
-
-–
-
-für die nächsten
-
-50’000
-
-8,00
+4,20
 
 –
 
 für die nächsten
 
-60’000
+5’000
+
+6,20
+
+–
+
+für die nächsten
+
+25’00
+
+6,50
+
+–
+
+für die nächsten
+
+10’000
+
+6,90
+
+–
+
+für die nächsten
+
+15’000
+
+8,90
+
+Fr.
+
+%
+
+2
+
+631.32
+
+Quellensteuer – V
+
+–
+
+für die nächsten
+
+25'000
+
+9,25
+
+–
+
+für die nächsten
+
+10’000
 
 10,00
 
@@ -715,38 +729,60 @@ für die nächsten
 
 für die nächsten
 
-710’000
+15’000
 
 12,00
 
-Beträgt die Kapitalleistung mehr als 900’000 Franken, so berechnet die
-Kantonale Steuerverwaltung auf Anfrage unverzüglich den Steuerbetrag
-gemäss den gesetzlichen Bestimmungen (Art. 84 Abs. 3 und 3bis DStG und
-Anhang Ziff. 3 der Verordnung über die Quellensteuer bei der direkten
-Bundessteuer [QStV]).
-Tarif K gilt für Künstler, Sportler und Referenten.
-Der Steuersatz beträgt:
-– 9,8 %, wenn die täglichen Bruttoeinkünfte nach Abzug der Unkosten
-bei 200 Franken oder weniger liegen;
 –
 
+für die nächsten
+
+45’000
+
+12,60
+
+–
+
+für die nächsten
+
+705’000
+
+14,60
+
+für Beträge über
+
+900’000
+
+14,30
+
+Tarif K gilt für Künstler, Sportler und Referenten.
+Der Steuersatz beträgt:
+–
+–
+
+9,8 %, wenn die täglichen Bruttoeinkünfte nach Abzug der Unkosten bei
+200 Franken oder weniger liegen;
 15,4 %, wenn die täglichen Bruttoeinkünfte nach Abzug der Unkosten
 zwischen 201 und 1000 Franken liegen;
 
 –
 
-23 %, wenn die täglichen Bruttoeinkünfte nach Abzug der Unkosten
-zwischen 1001 und 3000 Franken liegen;
-29 %, wenn die täglichen Bruttoeinkünfte nach Abzug der Unkosten
-über 3000 Franken liegen.
+23 %, wenn die täglichen Bruttoeinkünfte nach Abzug der Unkosten zwischen 1001 und 3000 Franken liegen;
 
 –
+
+29 %, wenn die täglichen Bruttoeinkünfte nach Abzug der Unkosten über
+3000 Franken liegen.
 
 Tarif L gilt für Grenzgängerinnen und Grenzgänger aus Deutschland, welche die Voraussetzungen für den Tarifcode A erfüllen.
 Der Gesamtsteuersatz beträgt 4,5 %.
 Tarif M gilt für Grenzgängerinnen und Grenzgänger aus Deutschland, welche die Voraussetzungen für den Tarifcode B erfüllen.
 Der Gesamtsteuersatz beträgt 4,5 %.
 Tarif N gilt für Grenzgängerinnen und Grenzgänger aus Deutschland, welche die Voraussetzungen für den Tarifcode C erfüllen.
+Der Gesamtsteuersatz beträgt 4,5 %.
+Tarif P gilt für Grenzgängerinnen und Grenzgänger aus Deutschland, welche die Voraussetzungen für den Tarifcode H erfüllen.
+Der Gesamtsteuersatz beträgt 4,5 %.
+Tarif Q gilt für Grenzgängerinnen und Grenzgänger aus Deutschland, welche die Voraussetzungen für den Tarifcode G erfüllen.
 Der Gesamtsteuersatz beträgt 4,5 %.
 
 3
@@ -755,10 +791,6 @@ Der Gesamtsteuersatz beträgt 4,5 %.
 
 Quellensteuer – V
 
-Tarif P gilt für Grenzgängerinnen und Grenzgänger aus Deutschland, welche die Voraussetzungen für den Tarifcode H erfüllen.
-Der Gesamtsteuersatz beträgt 4,5 %.
-Tarif Q gilt für Grenzgängerinnen und Grenzgänger aus Deutschland, welche die Voraussetzungen für den Tarifcode G erfüllen.
-Der Gesamtsteuersatz beträgt 4,5 %.
 Tarif R gilt für Empfängerinnen und Empfänger von Vorsorgeleistungen.
 Für Renten und Pensionen beträgt der Gesamtsteuersatz 10 %.
 Tarif S gilt für Empfängerinnen und Empfänger von Mitarbeiterbeteiligungen.
@@ -775,15 +807,15 @@ Der Gesamtsteuersatz beträgt 21 %.
 Quellensteuer – V
 
 TARIF A
-Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben.
+Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben.
 Monatslohn brutto
 Fr.
 
 Jahreslohn brutto
 Fr.
 
-kein Kind
+kein
+Kind
 %
 
 501
@@ -908,9 +940,9 @@ kein Kind
 
 0,00
 0,00
-0,69
-0,66
-0,63
+0,68
+0,65
+0,62
 
 1 251
 1 301
@@ -948,9 +980,9 @@ kein Kind
 17 400
 18 000
 
-0,61
+0,60
 0,58
-0,56
+0,55
 0,54
 0,52
 
@@ -990,11 +1022,11 @@ kein Kind
 20 400
 21 000
 
-0,59
-0,70
-0,82
-0,97
-1,09
+0,58
+0,69
+0,80
+0,95
+1,08
 
 1 751
 1 801
@@ -1032,11 +1064,11 @@ kein Kind
 23 400
 24 000
 
-1,22
-1,36
-1,50
-1,64
-1,78
+1,21
+1,34
+1,48
+1,62
+1,76
 
 2 001
 2 051
@@ -1074,11 +1106,11 @@ kein Kind
 26 400
 27 000
 
-1,93
-2,08
-2,23
-2,39
-2,55
+1,91
+2,05
+2,20
+2,36
+2,51
 
 2 251
 2 301
@@ -1116,11 +1148,11 @@ kein Kind
 29 400
 30 000
 
-2,70
-2,87
-3,12
-3,30
-3,47
+2,67
+2,83
+3,08
+3,25
+3,43
 
 5
 
@@ -1132,6 +1164,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 2 501
 2 551
@@ -1169,11 +1205,11 @@ Fr.
 32 400
 33 000
 
-3,65
-3,93
-4,11
-4,37
-4,53
+3,60
+3,88
+4,05
+4,31
+4,48
 
 2 751
 2 801
@@ -1211,11 +1247,11 @@ Fr.
 35 400
 36 000
 
-4,74
-4,87
-5,07
-5,20
-5,40
+4,68
+4,80
+5,01
+5,13
+5,33
 
 3 001
 3 051
@@ -1253,11 +1289,11 @@ Fr.
 38 400
 39 000
 
-5,53
-5,73
-5,86
-6,07
-6,19
+5,46
+5,66
+5,78
+5,99
+6,11
 
 3 251
 3 301
@@ -1295,11 +1331,11 @@ Fr.
 41 400
 42 000
 
-6,40
-6,52
-6,73
-6,85
-7,06
+6,31
+6,44
+6,64
+6,76
+6,97
 
 3 501
 3 551
@@ -1337,11 +1373,11 @@ Fr.
 44 400
 45 000
 
-7,18
-7,39
-7,51
-7,72
-7,85
+7,09
+7,30
+7,42
+7,62
+7,74
 
 3 751
 3 801
@@ -1379,11 +1415,11 @@ Fr.
 47 400
 48 000
 
-8,06
-8,21
-8,38
-8,48
-8,65
+7,95
+8,10
+8,27
+8,37
+8,54
 
 4 001
 4 051
@@ -1421,11 +1457,11 @@ Fr.
 50 400
 51 000
 
-8,75
-8,93
-9,02
-9,20
-9,29
+8,64
+8,81
+8,91
+9,08
+9,17
 
 4 251
 4 301
@@ -1463,11 +1499,11 @@ Fr.
 53 400
 54 000
 
-9,47
-9,56
-9,73
-9,83
-10,00
+9,34
+9,44
+9,61
+9,70
+9,87
 
 4 501
 4 551
@@ -1505,11 +1541,11 @@ Fr.
 56 400
 57 000
 
-10,09
-10,19
-10,28
-10,37
-10,48
+9,96
+10,06
+10,15
+10,24
+10,34
 
 4 751
 4 801
@@ -1547,16 +1583,13 @@ Fr.
 59 400
 60 000
 
-10,59
-10,70
-10,80
-10,95
-11,06
+10,45
+10,56
+10,66
+10,81
+10,91
 
 6
-
-kein Kind
-%
 
 631.32
 
@@ -1566,6 +1599,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 5 001
 5 051
@@ -1603,11 +1640,11 @@ Fr.
 62 400
 63 000
 
-11,17
-11,27
-11,38
-11,48
-11,59
+11,02
+11,13
+11,23
+11,33
+11,44
 
 5 251
 5 301
@@ -1645,11 +1682,11 @@ Fr.
 65 400
 66 000
 
-11,69
+11,54
+11,63
+11,71
 11,78
 11,86
-11,94
-12,01
 
 5 501
 5 551
@@ -1687,11 +1724,11 @@ Fr.
 68 400
 69 000
 
-12,08
-12,16
-12,23
-12,30
-12,37
+11,93
+12,00
+12,07
+12,15
+12,22
 
 5 751
 5 801
@@ -1729,11 +1766,11 @@ Fr.
 71 400
 72 000
 
-12,45
-12,49
-12,56
-12,63
-12,70
+12,29
+12,33
+12,40
+12,47
+12,54
 
 6 001
 6 051
@@ -1771,11 +1808,11 @@ Fr.
 74 400
 75 000
 
-12,77
-12,84
-12,92
-12,96
-13,03
+12,61
+12,68
+12,75
+12,79
+12,86
 
 6 251
 6 301
@@ -1813,11 +1850,11 @@ Fr.
 77 400
 78 000
 
-13,10
-13,17
-13,24
-13,31
-13,38
+12,93
+13,00
+13,07
+13,14
+13,21
 
 6 501
 6 551
@@ -1855,11 +1892,11 @@ Fr.
 80 400
 81 000
 
-13,45
-13,49
-13,56
-13,63
-13,70
+13,28
+13,32
+13,39
+13,46
+13,52
 
 6 751
 6 801
@@ -1897,11 +1934,11 @@ Fr.
 83 400
 84 000
 
+13,59
+13,66
+13,73
 13,76
 13,83
-13,90
-13,94
-14,00
 
 7 001
 7 051
@@ -1939,11 +1976,11 @@ Fr.
 86 400
 87 000
 
-14,07
-14,13
-14,20
-14,26
-14,33
+13,89
+13,96
+14,02
+14,08
+14,15
 
 7 251
 7 301
@@ -1981,16 +2018,13 @@ Fr.
 89 400
 90 000
 
-14,39
-14,42
-14,49
-14,55
-14,61
+14,21
+14,24
+14,31
+14,37
+14,43
 
 7
-
-kein Kind
-%
 
 631.32
 
@@ -2000,6 +2034,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 7 501
 7 551
@@ -2037,11 +2075,11 @@ Fr.
 92 400
 93 000
 
-14,68
-14,74
-14,80
-14,84
-14,90
+14,49
+14,56
+14,62
+14,65
+14,71
 
 7 751
 7 801
@@ -2079,11 +2117,11 @@ Fr.
 95 400
 96 000
 
-14,97
-15,05
-15,13
-15,20
-15,28
+14,78
+14,86
+14,94
+15,01
+15,09
 
 8 001
 8 051
@@ -2121,11 +2159,11 @@ Fr.
 98 400
 99 000
 
-15,33
-15,40
-15,48
-15,56
-15,64
+15,14
+15,21
+15,29
+15,37
+15,44
 
 8 251
 8 301
@@ -2163,11 +2201,12 @@ Fr.
 101 400
 102 000
 
-15,71
+15,52
+15,57
+15,63
+15,66
+15,72
 15,77
-15,82
-15,86
-15,91
 
 8 501
 8 551
@@ -2205,12 +2244,6 @@ Fr.
 104 400
 105 000
 
-15,97
-16,02
-16,08
-16,13
-16,19
-
 8 751
 8 801
 8 851
@@ -2247,11 +2280,10 @@ Fr.
 107 400
 108 000
 
-16,22
-16,27
-16,33
-16,38
-16,43
+16,08
+16,13
+16,18
+16,24
 
 9 001
 9 051
@@ -2289,11 +2321,11 @@ Fr.
 110 400
 111 000
 
-16,49
-16,54
-16,59
-16,62
-16,67
+16,29
+16,34
+16,39
+16,42
+16,47
 
 9 251
 9 301
@@ -2331,11 +2363,11 @@ Fr.
 113 400
 114 000
 
+16,53
+16,58
+16,63
+16,68
 16,73
-16,78
-16,83
-16,88
-16,93
 
 9 501
 9 551
@@ -2373,11 +2405,11 @@ Fr.
 116 400
 117 000
 
+16,76
+16,81
+16,86
+16,91
 16,96
-17,01
-17,06
-17,11
-17,16
 
 9 751
 9 801
@@ -2409,16 +2441,19 @@ Fr.
 119 400
 120 000
 
-17,21
-17,26
-17,31
-17,34
-17,38
+17,01
+17,06
+17,10
+17,13
+17,18
 
 8
 
-kein Kind
-%
+15,83
+15,88
+15,94
+15,99
+16,02
 
 631.32
 
@@ -2428,6 +2463,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 10 001
 10 051
@@ -2465,11 +2504,11 @@ Fr.
 122 400
 123 000
 
-17,43
-17,48
-17,53
-17,58
-17,62
+17,23
+17,27
+17,32
+17,37
+17,42
 
 10 251
 10 301
@@ -2507,11 +2546,11 @@ Fr.
 125 400
 126 000
 
-17,65
-17,70
-17,75
-17,80
-17,84
+17,44
+17,49
+17,54
+17,59
+17,63
 
 10 501
 10 551
@@ -2549,11 +2588,11 @@ Fr.
 128 400
 129 000
 
-17,89
-17,94
-17,98
-18,01
-18,05
+17,68
+17,72
+17,77
+17,80
+17,84
 
 10 751
 10 801
@@ -2591,11 +2630,11 @@ Fr.
 131 400
 132 000
 
-18,10
-18,14
-18,19
-18,24
-18,29
+17,89
+17,93
+17,98
+18,03
+18,08
 
 11 001
 11 051
@@ -2633,11 +2672,11 @@ Fr.
 134 400
 135 000
 
+18,11
+18,16
+18,21
+18,27
 18,32
-18,38
-18,43
-18,48
-18,53
 
 11 251
 11 301
@@ -2675,11 +2714,11 @@ Fr.
 137 400
 138 000
 
-18,58
-18,63
-18,68
-18,76
-18,81
+18,37
+18,42
+18,46
+18,54
+18,59
 
 11 501
 11 551
@@ -2717,11 +2756,11 @@ Fr.
 140 400
 141 000
 
-18,85
-18,90
-18,96
-19,00
-19,05
+18,64
+18,68
+18,74
+18,79
+18,83
 
 11 751
 11 801
@@ -2759,11 +2798,11 @@ Fr.
 143 400
 144 000
 
-19,10
-19,15
-19,20
-19,25
-19,29
+18,88
+18,93
+18,98
+19,03
+19,07
 
 12 001
 12 051
@@ -2801,11 +2840,11 @@ Fr.
 146 400
 147 000
 
-19,34
-19,39
-19,44
-19,49
-19,53
+19,12
+19,17
+19,22
+19,26
+19,31
 
 12 251
 12 301
@@ -2843,16 +2882,13 @@ Fr.
 149 400
 150 000
 
-19,58
-19,63
-19,67
-19,74
-19,79
+19,35
+19,41
+19,45
+19,51
+19,56
 
 9
-
-kein Kind
-%
 
 631.32
 
@@ -3071,9 +3107,9 @@ kein Kind 1 Kind
 
 0,00
 0,00
-0,69
-0,66
-0,63
+0,68
+0,65
+0,62
 
 0,00
 0,00
@@ -3147,21 +3183,21 @@ kein Kind 1 Kind
 17 400
 18 000
 
-0,61
+0,60
 0,58
-0,56
+0,55
 0,54
 0,52
 
-0,61
+0,60
 0,58
-0,56
+0,55
 0,54
 0,52
 
 0,00
 0,00
-0,56
+0,55
 0,54
 0,52
 
@@ -3225,41 +3261,41 @@ kein Kind 1 Kind
 20 400
 21 000
 
-0,51
-0,49
-0,49
-0,52
-0,54
-
-0,51
-0,49
+0,50
 0,48
-0,46
-0,45
-
+0,48
 0,51
-0,49
-0,48
-0,46
-0,45
+0,53
 
-0,51
-0,49
+0,50
 0,48
+0,47
 0,46
-0,45
+0,44
+
+0,50
+0,48
+0,47
+0,46
+0,44
+
+0,50
+0,48
+0,47
+0,46
+0,44
 
 0,00
 0,00
-0,48
+0,47
 0,46
-0,45
+0,44
 
 0,00
 0,00
 0,00
 0,00
-0,45
+0,44
 
 0,00
 0,00
@@ -3303,37 +3339,37 @@ kein Kind 1 Kind
 23 400
 24 000
 
-0,57
-0,59
-0,62
-0,64
-0,67
+0,56
+0,58
+0,61
+0,63
+0,66
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
@@ -3381,47 +3417,47 @@ kein Kind 1 Kind
 26 400
 27 000
 
-0,69
-0,71
-0,73
-0,77
-0,84
+0,68
+0,70
+0,72
+0,76
+0,83
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 2 251
 2 301
@@ -3459,46 +3495,46 @@ kein Kind 1 Kind
 29 400
 30 000
 
-0,90
-0,99
-1,04
-1,10
-1,19
+0,89
+0,97
+1,02
+1,09
+1,17
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 10
@@ -3513,6 +3549,13 @@ Jahreslohn brutto
 Fr.
 
 kein Kind 1 Kind
+%
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -3552,43 +3595,43 @@ kein Kind 1 Kind
 32 400
 33 000
 
-1,25
-1,34
-1,40
-1,49
-1,56
+1,23
+1,32
+1,39
+1,47
+1,54
 
-0,31
+0,30
 0,30
 0,31
-0,34
-0,36
+0,33
+0,35
 
-0,31
 0,30
-0,29
-0,29
-0,28
-
-0,31
 0,30
 0,29
 0,29
 0,28
 
-0,31
+0,30
 0,30
 0,29
 0,29
 0,28
 
-0,31
+0,30
 0,30
 0,29
 0,29
 0,28
 
-0,31
+0,30
+0,30
+0,29
+0,29
+0,28
+
+0,30
 0,30
 0,29
 0,29
@@ -3630,11 +3673,11 @@ kein Kind 1 Kind
 35 400
 36 000
 
-1,65
-1,72
-1,81
-1,88
-1,98
+1,63
+1,70
+1,79
+1,86
+1,95
 
 0,37
 0,39
@@ -3642,31 +3685,31 @@ kein Kind 1 Kind
 0,43
 0,45
 
-0,28
 0,27
-0,27
-0,26
-0,26
-
-0,28
 0,27
 0,27
 0,26
 0,26
 
-0,28
 0,27
-0,27
-0,26
-0,26
-
-0,28
 0,27
 0,27
 0,26
 0,26
 
-0,28
+0,27
+0,27
+0,27
+0,26
+0,26
+
+0,27
+0,27
+0,27
+0,26
+0,26
+
+0,27
 0,27
 0,27
 0,26
@@ -3708,45 +3751,45 @@ kein Kind 1 Kind
 38 400
 39 000
 
-2,05
-2,16
-2,25
-2,38
-2,48
+2,02
+2,13
+2,22
+2,34
+2,44
 
-0,47
-0,49
+0,46
+0,48
 0,50
-0,55
-0,61
+0,54
+0,60
 
-0,26
 0,25
 0,25
 0,24
-0,24
-
-0,26
-0,25
-0,25
 0,24
 0,24
 
-0,26
 0,25
 0,25
 0,24
-0,24
-
-0,26
-0,25
-0,25
 0,24
 0,24
 
-0,26
 0,25
 0,25
+0,24
+0,24
+0,24
+
+0,25
+0,25
+0,24
+0,24
+0,24
+
+0,25
+0,25
+0,24
 0,24
 0,24
 
@@ -3786,46 +3829,46 @@ kein Kind 1 Kind
 41 400
 42 000
 
-2,60
-2,70
-2,83
-2,93
-3,06
+2,56
+2,66
+2,79
+2,89
+3,01
 
-0,65
-0,72
-0,76
-0,83
-0,87
+0,64
+0,71
+0,75
+0,82
+0,86
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
+0,22
 0,22
 
 3 501
@@ -3864,47 +3907,47 @@ kein Kind 1 Kind
 44 400
 45 000
 
-3,16
-3,29
-3,39
-3,53
-3,59
+3,12
+3,25
+3,35
+3,48
+3,54
 
-0,92
-0,99
-1,05
-1,12
-1,17
+0,91
+0,98
+1,03
+1,10
+1,16
 
 0,22
-0,22
+0,21
 0,23
 0,25
 0,27
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 3 751
 3 801
@@ -3942,46 +3985,46 @@ kein Kind 1 Kind
 47 400
 48 000
 
-3,75
-3,83
-4,00
-4,07
-4,24
+3,70
+3,78
+3,94
+4,02
+4,18
 
-1,25
-1,30
-1,38
-1,44
-1,52
+1,23
+1,29
+1,36
+1,42
+1,50
 
-0,29
+0,28
 0,30
-0,32
+0,31
 0,33
-0,35
+0,34
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 4 001
@@ -4020,46 +4063,46 @@ kein Kind 1 Kind
 50 400
 51 000
 
-4,38
-4,55
-4,64
-4,82
-4,91
+4,32
+4,49
+4,58
+4,76
+4,84
 
-1,61
-1,69
-1,78
-1,84
-1,97
+1,59
+1,67
+1,76
+1,82
+1,94
 
 0,36
-0,38
-0,40
-0,44
+0,37
+0,39
+0,43
 0,48
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 4 251
@@ -4098,45 +4141,45 @@ kein Kind 1 Kind
 53 400
 54 000
 
-5,09
-5,18
-5,32
-5,36
-5,47
+5,02
+5,11
+5,25
+5,29
+5,40
 
-2,03
-2,15
-2,22
-2,35
-2,41
+2,00
+2,13
+2,19
+2,32
+2,38
 
-0,52
-0,57
-0,61
-0,66
-0,71
+0,51
+0,56
+0,60
+0,65
+0,70
 
-0,18
 0,18
 0,18
 0,17
-0,17
-
-0,18
-0,18
-0,18
 0,17
 0,17
 
 0,18
 0,18
-0,18
+0,17
 0,17
 0,17
 
 0,18
 0,18
+0,17
+0,17
+0,17
+
 0,18
+0,18
+0,17
 0,17
 0,17
 
@@ -4176,46 +4219,46 @@ kein Kind 1 Kind
 56 400
 57 000
 
-5,55
-5,65
-5,73
+5,47
+5,58
+5,66
+5,76
 5,84
-5,91
 
-2,55
-2,61
-2,75
-2,82
-2,95
+2,51
+2,58
+2,71
+2,78
+2,91
 
-0,76
-0,80
-0,85
-0,90
-0,95
-
-0,17
-0,17
-0,17
-0,17
-0,19
+0,75
+0,79
+0,83
+0,89
+0,94
 
 0,17
 0,17
+0,16
+0,17
+0,18
+
 0,17
 0,17
+0,16
+0,16
 0,16
 
 0,17
 0,17
-0,17
-0,17
+0,16
+0,16
 0,16
 
 0,17
 0,17
-0,17
-0,17
+0,16
+0,16
 0,16
 
 4 751
@@ -4254,23 +4297,23 @@ kein Kind 1 Kind
 59 400
 60 000
 
+5,94
 6,02
-6,10
+6,12
 6,20
-6,28
-6,38
+6,30
 
-3,02
-3,08
-3,22
-3,29
-3,43
+2,98
+3,04
+3,18
+3,25
+3,39
 
-1,01
-1,06
-1,12
-1,17
-1,24
+1,00
+1,05
+1,11
+1,16
+1,22
 
 0,20
 0,21
@@ -4281,29 +4324,22 @@ kein Kind 1 Kind
 0,16
 0,16
 0,16
-0,16
-0,16
+0,15
+0,15
 
 0,16
 0,16
 0,16
-0,16
-0,16
+0,15
+0,15
 
 0,16
 0,16
 0,16
-0,16
-0,16
+0,15
+0,15
 
 11
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -4315,6 +4351,13 @@ Jahreslohn brutto
 Fr.
 
 kein Kind 1 Kind
+%
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -4354,26 +4397,26 @@ kein Kind 1 Kind
 62 400
 63 000
 
+6,38
 6,46
-6,55
-6,61
-6,73
-6,79
+6,52
+6,64
+6,70
 
-3,51
-3,65
-3,72
-3,87
-3,94
+3,46
+3,60
+3,67
+3,82
+3,89
 
-1,32
-1,39
-1,47
-1,54
-1,62
+1,30
+1,37
+1,45
+1,52
+1,60
 
 0,26
-0,28
+0,27
 0,29
 0,30
 0,33
@@ -4432,44 +4475,44 @@ kein Kind 1 Kind
 65 400
 66 000
 
-6,91
-6,97
-7,09
-7,14
-7,27
+6,82
+6,87
+7,00
+7,05
+7,17
 
-4,09
-4,16
-4,27
-4,32
-4,40
+4,04
+4,11
+4,21
+4,26
+4,34
 
-1,68
-1,78
-1,84
-1,95
-2,01
+1,65
+1,76
+1,82
+1,92
+1,98
 
-0,36
-0,40
-0,43
+0,35
+0,39
+0,42
 0,47
 0,50
 
-0,15
-0,15
 0,14
 0,14
-0,14
-
-0,15
-0,15
 0,14
 0,14
 0,14
 
-0,15
-0,15
+0,14
+0,14
+0,14
+0,14
+0,14
+
+0,14
+0,14
 0,14
 0,14
 0,14
@@ -4510,47 +4553,47 @@ kein Kind 1 Kind
 68 400
 69 000
 
-7,32
-7,40
-7,44
-7,49
-7,56
+7,23
+7,30
+7,34
+7,39
+7,47
 
-4,47
+4,41
+4,49
 4,56
-4,62
-4,71
-4,78
+4,65
+4,72
 
-2,12
-2,18
-2,30
-2,35
-2,45
+2,09
+2,15
+2,26
+2,32
+2,41
 
-0,55
-0,58
-0,62
+0,54
+0,57
+0,61
 0,66
-0,70
+0,69
 
 0,14
 0,14
 0,14
-0,14
-0,14
+0,13
+0,13
 
 0,14
 0,14
 0,14
-0,14
-0,14
+0,13
+0,13
 
 0,14
 0,14
 0,14
-0,14
-0,14
+0,13
+0,13
 
 5 751
 5 801
@@ -4588,35 +4631,35 @@ kein Kind 1 Kind
 71 400
 72 000
 
-7,62
-7,66
-7,73
-7,78
-7,86
+7,52
+7,56
+7,63
+7,68
+7,76
 
-4,86
-4,91
-5,02
-5,07
-5,15
+4,79
+4,84
+4,95
+5,00
+5,08
 
-2,53
-2,63
-2,68
-2,81
-2,87
+2,49
+2,59
+2,65
+2,77
+2,83
 
-0,74
-0,79
-0,83
-0,88
-0,92
+0,73
+0,78
+0,82
+0,87
+0,90
 
 0,14
 0,15
+0,16
 0,17
-0,17
-0,19
+0,18
 
 0,13
 0,13
@@ -4666,46 +4709,46 @@ kein Kind 1 Kind
 74 400
 75 000
 
-7,90
-7,96
+7,80
+7,85
+7,93
+7,99
 8,04
-8,10
-8,14
 
-5,21
-5,30
-5,34
-5,45
-5,50
+5,14
+5,23
+5,27
+5,38
+5,43
 
-2,99
-3,05
-3,11
-3,24
-3,31
+2,95
+3,01
+3,07
+3,20
+3,26
 
-0,96
-1,02
-1,08
-1,12
-1,21
+0,95
+1,00
+1,07
+1,11
+1,19
 
-0,20
+0,19
+0,21
 0,21
 0,22
-0,23
 0,24
 
 0,13
 0,13
-0,13
-0,13
+0,12
+0,12
 0,12
 
 0,13
 0,13
-0,13
-0,13
+0,12
+0,12
 0,12
 
 6 251
@@ -4744,29 +4787,29 @@ kein Kind 1 Kind
 77 400
 78 000
 
-8,22
-8,28
+8,12
+8,18
+8,25
+8,30
 8,36
-8,41
-8,46
 
-5,61
-5,65
-5,70
-5,80
-5,86
+5,53
+5,57
+5,62
+5,73
+5,78
 
-3,41
-3,50
-3,58
-3,64
-3,71
+3,36
+3,45
+3,53
+3,59
+3,66
 
-1,25
-1,34
-1,38
-1,46
-1,52
+1,24
+1,32
+1,36
+1,44
+1,50
 
 0,25
 0,26
@@ -4822,46 +4865,46 @@ kein Kind 1 Kind
 80 400
 81 000
 
-8,54
-8,60
-8,65
-8,72
-8,78
+8,43
+8,49
+8,53
+8,61
+8,67
 
-5,93
-6,00
-6,05
-6,12
-6,16
+5,85
+5,92
+5,97
+6,04
+6,07
 
-3,76
+3,71
+3,80
 3,85
-3,90
-3,97
-4,03
+3,92
+3,98
 
-1,60
-1,64
-1,74
-1,79
-1,89
+1,58
+1,62
+1,72
+1,77
+1,86
 
-0,38
-0,41
+0,37
+0,40
 0,44
-0,47
-0,50
+0,46
+0,49
 
 0,12
 0,12
 0,12
-0,12
+0,11
 0,11
 
 0,12
 0,12
 0,12
-0,12
+0,11
 0,11
 
 6 751
@@ -4900,41 +4943,41 @@ kein Kind 1 Kind
 83 400
 84 000
 
+8,75
+8,79
 8,86
-8,91
-8,97
-9,06
-9,11
+8,94
+8,99
 
-6,21
-6,27
-6,32
-6,37
-6,45
+6,12
+6,19
+6,24
+6,29
+6,36
 
+4,06
 4,12
-4,18
-4,25
-4,30
-4,40
+4,19
+4,24
+4,34
 
-1,94
-1,99
-2,09
-2,15
-2,23
+1,91
+1,96
+2,06
+2,12
+2,20
 
-0,54
-0,57
-0,60
+0,53
+0,56
+0,59
 0,64
-0,68
+0,67
 
 0,11
 0,11
 0,11
+0,12
 0,13
-0,14
 
 0,11
 0,11
@@ -4978,35 +5021,35 @@ kein Kind 1 Kind
 86 400
 87 000
 
+9,03
+9,10
 9,15
 9,22
-9,27
-9,33
-9,37
+9,25
 
-6,51
-6,61
+6,42
+6,52
+6,57
 6,65
-6,74
-6,82
+6,73
 
-4,45
-4,48
-4,58
-4,63
-4,70
+4,39
+4,42
+4,52
+4,57
+4,64
 
-2,30
-2,39
-2,46
-2,55
-2,61
+2,27
+2,36
+2,43
+2,51
+2,57
 
-0,72
-0,76
-0,79
-0,84
-0,90
+0,71
+0,75
+0,78
+0,83
+0,89
 
 0,14
 0,15
@@ -5056,56 +5099,49 @@ kein Kind 1 Kind
 89 400
 90 000
 
+9,30
+9,37
 9,42
-9,49
-9,54
-9,57
-9,64
+9,45
+9,52
 
-6,91
-6,96
+6,82
+6,87
+6,93
 7,02
-7,11
-7,19
+7,09
 
-4,77
+4,70
+4,79
 4,85
-4,91
-4,99
-5,04
+4,92
+4,97
 
-2,72
-2,78
-2,86
-2,94
-3,02
+2,68
+2,74
+2,82
+2,90
+2,98
 
-0,93
-1,00
-1,04
-1,12
-1,16
+0,92
+0,99
+1,03
+1,10
+1,14
 
 0,19
 0,20
-0,21
+0,20
 0,21
 0,24
 
-0,11
-0,11
+0,10
+0,10
 0,10
 0,10
 0,10
 
 12
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -5117,6 +5153,13 @@ Jahreslohn brutto
 Fr.
 
 kein Kind 1 Kind
+%
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -5156,41 +5199,41 @@ kein Kind 1 Kind
 92 400
 93 000
 
-9,69
-9,75
-9,79
-9,84
-9,90
+9,57
+9,63
+9,67
+9,72
+9,78
 
-7,25
+7,16
+7,24
 7,33
-7,43
-7,49
-7,58
+7,40
+7,48
 
-5,14
-5,18
-5,22
-5,29
-5,33
+5,07
+5,11
+5,15
+5,21
+5,26
 
-3,08
+3,04
+3,10
 3,14
-3,19
+3,23
 3,27
-3,32
 
-1,20
-1,28
-1,32
-1,38
-1,44
+1,18
+1,26
+1,30
+1,36
+1,42
 
 0,26
 0,29
 0,31
-0,34
-0,37
+0,33
+0,36
 
 0,10
 0,10
@@ -5234,40 +5277,40 @@ kein Kind 1 Kind
 95 400
 96 000
 
-9,95
-9,99
-10,05
-10,10
-10,13
+9,83
+9,86
+9,93
+9,97
+10,01
 
-7,64
-7,73
-7,81
-7,87
-7,93
+7,54
+7,63
+7,71
+7,76
+7,83
 
-5,40
-5,44
-5,48
-5,55
-5,60
+5,32
+5,36
+5,41
+5,47
+5,52
 
-3,35
+3,31
+3,39
 3,44
-3,48
-3,57
-3,61
+3,52
+3,56
 
-1,51
-1,57
-1,64
-1,69
-1,78
+1,49
+1,55
+1,62
+1,66
+1,75
 
 0,39
-0,42
+0,41
 0,45
-0,48
+0,47
 0,50
 
 0,10
@@ -5312,41 +5355,41 @@ kein Kind 1 Kind
 98 400
 99 000
 
-10,20
-10,25
-10,31
-10,35
-10,39
+10,07
+10,12
+10,18
+10,22
+10,26
 
-8,01
-8,06
-8,13
-8,19
-8,26
+7,91
+7,96
+8,03
+8,08
+8,16
 
-5,63
-5,70
-5,75
-5,81
-5,85
+5,56
+5,62
+5,67
+5,73
+5,77
 
-3,68
-3,74
-3,81
-3,85
-3,94
+3,63
+3,69
+3,76
+3,80
+3,89
 
-1,83
-1,90
-1,96
-2,04
-2,11
+1,80
+1,87
+1,93
+2,01
+2,08
 
-0,54
-0,57
-0,61
-0,64
-0,67
+0,53
+0,56
+0,60
+0,63
+0,66
 
 0,10
 0,11
@@ -5390,47 +5433,47 @@ kein Kind 1 Kind
 101 400
 102 000
 
-10,46
-10,50
-10,54
-10,60
-10,65
+10,33
+10,37
+10,41
+10,47
+10,52
 
-8,33
-8,37
-8,45
-8,50
-8,58
+8,22
+8,26
+8,34
+8,39
+8,47
 
-5,93
+5,85
+5,92
 6,00
-6,08
-6,12
-6,22
+6,04
+6,14
 
-3,98
-4,07
-4,11
+3,93
+4,02
+4,05
+4,13
 4,19
-4,24
 
-2,18
-2,23
-2,33
-2,38
-2,43
+2,15
+2,20
+2,30
+2,35
+2,40
 
-0,71
-0,74
-0,79
-0,84
-0,89
+0,70
+0,73
+0,78
+0,83
+0,88
 
-0,15
+0,14
 0,15
 0,16
 0,17
-0,18
+0,17
 
 8 501
 8 551
@@ -5468,41 +5511,41 @@ kein Kind 1 Kind
 104 400
 105 000
 
-10,71
-10,75
-10,80
-10,87
-10,92
+10,58
+10,62
+10,67
+10,74
+10,79
 
-8,62
-8,69
-8,76
-8,81
-8,85
+8,51
+8,58
+8,65
+8,70
+8,73
 
-6,27
-6,37
-6,41
-6,51
-6,59
+6,19
+6,29
+6,32
+6,42
+6,50
 
-4,31
-4,36
-4,45
-4,50
-4,53
+4,25
+4,30
+4,39
+4,43
+4,47
 
-2,53
-2,59
+2,50
+2,55
+2,63
 2,66
-2,69
-2,76
+2,72
 
-0,94
-0,99
-1,03
-1,09
-1,13
+0,92
+0,97
+1,01
+1,08
+1,12
 
 0,18
 0,20
@@ -5546,41 +5589,41 @@ kein Kind 1 Kind
 107 400
 108 000
 
-10,96
-11,02
-11,07
-11,14
-11,18
+10,82
+10,89
+10,94
+11,00
+11,04
 
+8,80
+8,85
 8,91
-8,96
-9,02
-9,06
-9,11
+8,95
+9,00
 
-6,69
-6,74
-6,84
+6,60
+6,65
+6,75
+6,81
 6,90
-7,00
 
-4,59
-4,64
-4,70
-4,73
-4,78
+4,53
+4,57
+4,63
+4,67
+4,72
 
-2,81
-2,88
-2,91
+2,77
+2,84
+2,87
+2,95
 2,99
-3,03
 
-1,19
-1,24
-1,30
-1,36
-1,42
+1,17
+1,22
+1,29
+1,34
+1,40
 
 0,28
 0,31
@@ -5624,46 +5667,46 @@ kein Kind 1 Kind
 110 400
 111 000
 
-11,23
-11,29
-11,34
-11,38
-11,44
+11,09
+11,15
+11,20
+11,24
+11,30
 
-9,18
+9,06
+9,10
+9,15
 9,21
 9,26
-9,33
-9,38
 
-7,04
-7,09
-7,19
-7,24
-7,32
+6,95
+7,00
+7,10
+7,15
+7,22
 
-4,84
-4,89
+4,77
+4,82
+4,86
 4,92
-4,98
-5,03
+4,96
 
-3,11
-3,14
-3,21
-3,26
-3,33
+3,07
+3,10
+3,17
+3,22
+3,29
 
-1,46
-1,54
-1,58
-1,62
-1,70
+1,44
+1,52
+1,56
+1,60
+1,68
 
-0,41
-0,43
+0,40
+0,42
 0,46
-0,49
+0,48
 0,52
 
 9 251
@@ -5702,46 +5745,46 @@ kein Kind 1 Kind
 113 400
 114 000
 
-11,49
+11,35
+11,42
+11,45
+11,50
 11,56
-11,59
-11,64
-11,70
 
+9,30
+9,37
 9,42
 9,49
-9,54
-9,61
-9,65
+9,53
 
-7,39
-7,47
-7,54
-7,61
-7,66
+7,29
+7,37
+7,44
+7,51
+7,56
 
-5,09
-5,13
-5,17
-5,27
-5,33
+5,02
+5,06
+5,10
+5,20
+5,26
 
-3,37
-3,45
-3,49
-3,57
-3,61
+3,32
+3,40
+3,44
+3,52
+3,56
 
-1,75
-1,83
-1,87
-1,95
-2,01
+1,72
+1,81
+1,85
+1,92
+1,98
 
-0,55
-0,58
+0,54
+0,57
 0,61
-0,64
+0,63
 0,68
 
 9 501
@@ -5780,47 +5823,47 @@ kein Kind 1 Kind
 116 400
 117 000
 
+11,61
+11,65
+11,71
 11,75
-11,79
-11,85
-11,90
-11,96
+11,82
 
+9,58
+9,65
 9,70
-9,77
-9,82
-9,86
-9,93
+9,74
+9,80
 
-7,76
-7,81
-7,89
-7,95
-8,03
+7,66
+7,71
+7,78
+7,85
+7,93
 
-5,41
-5,47
+5,34
+5,40
+5,50
+5,55
 5,58
-5,62
-5,66
 
-3,65
-3,73
-3,77
+3,60
+3,68
+3,72
+3,78
 3,84
-3,89
 
-2,08
-2,12
-2,21
-2,26
-2,34
+2,05
+2,10
+2,18
+2,23
+2,31
 
-0,72
-0,77
-0,81
-0,86
-0,89
+0,71
+0,76
+0,80
+0,85
+0,88
 
 9 751
 9 801
@@ -5852,56 +5895,49 @@ kein Kind 1 Kind
 119 400
 120 000
 
-12,00
+11,85
+11,90
+11,96
+12,01
 12,04
-12,11
-12,15
-12,19
 
-9,98
-10,04
-10,08
-10,13
-10,20
+9,85
+9,92
+9,96
+10,01
+10,07
 
-8,10
-8,14
-8,19
-8,25
-8,31
+7,99
+8,03
+8,08
+8,15
+8,20
 
-5,76
-5,83
-5,93
-5,97
-6,06
+5,69
+5,75
+5,85
+5,89
+5,98
 
-3,96
+3,91
+3,94
 4,00
-4,05
-4,10
-4,15
+4,04
+4,09
 
-2,37
-2,43
-2,48
-2,54
-2,57
+2,34
+2,40
+2,44
+2,50
+2,53
 
-0,95
-0,99
-1,02
-1,08
-1,12
+0,94
+0,98
+1,01
+1,07
+1,11
 
 13
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -5913,6 +5949,13 @@ Jahreslohn brutto
 Fr.
 
 kein Kind 1 Kind
+%
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -5952,47 +5995,47 @@ kein Kind 1 Kind
 122 400
 123 000
 
+12,11
+12,16
+12,23
 12,26
 12,31
-12,37
-12,41
-12,46
 
-10,25
-10,29
-10,35
-10,40
-10,47
+10,12
+10,16
+10,22
+10,27
+10,34
 
-8,35
-8,42
+8,24
+8,31
+8,36
+8,43
 8,47
-8,53
-8,58
 
+6,01
 6,10
-6,19
+6,13
 6,22
-6,31
-6,37
+6,28
 
-4,19
+4,13
+4,17
 4,23
-4,29
-4,33
-4,36
+4,27
+4,31
 
+2,60
 2,64
-2,68
-2,75
+2,71
+2,74
 2,78
-2,82
 
-1,19
-1,22
-1,28
-1,33
-1,39
+1,17
+1,21
+1,26
+1,31
+1,37
 
 10 251
 10 301
@@ -6030,47 +6073,47 @@ kein Kind 1 Kind
 125 400
 126 000
 
+12,38
+12,43
+12,47
 12,53
 12,58
-12,62
-12,69
-12,73
 
-10,51
-10,56
-10,62
-10,67
-10,71
+10,38
+10,42
+10,49
+10,54
+10,58
 
+8,52
+8,58
 8,63
-8,70
-8,74
-8,79
-8,86
+8,68
+8,75
 
-6,47
-6,51
-6,62
-6,67
-6,77
+6,38
+6,42
+6,53
+6,58
+6,68
 
-4,42
+4,36
+4,40
 4,46
-4,52
-4,56
-4,60
+4,49
+4,54
 
+2,85
 2,89
-2,93
-2,99
-3,04
-3,10
+2,95
+3,00
+3,06
 
-1,43
-1,50
-1,54
-1,62
-1,65
+1,41
+1,48
+1,52
+1,59
+1,63
 
 10 501
 10 551
@@ -6108,47 +6151,47 @@ kein Kind 1 Kind
 128 400
 129 000
 
-12,78
-12,80
-12,84
-12,89
-12,93
+12,62
+12,65
+12,69
+12,73
+12,77
 
-10,77
-10,82
-10,88
-10,92
-10,98
+10,64
+10,69
+10,75
+10,79
+10,84
 
-8,91
+8,80
+8,84
+8,90
 8,95
 9,02
-9,07
-9,13
 
-6,81
-6,91
-6,98
-7,08
-7,13
+6,72
+6,82
+6,88
+6,99
+7,03
 
-4,66
-4,70
+4,59
+4,64
+4,73
 4,79
-4,85
-4,95
+4,89
 
-3,15
-3,21
-3,25
+3,11
+3,16
+3,20
+3,28
 3,32
-3,36
 
-1,72
-1,78
-1,84
-1,88
-1,96
+1,70
+1,75
+1,82
+1,86
+1,94
 
 10 751
 10 801
@@ -6186,47 +6229,47 @@ kein Kind 1 Kind
 131 400
 132 000
 
+12,80
+12,84
+12,88
+12,93
 12,95
-13,00
-13,03
-13,08
-13,11
 
-11,04
-11,10
-11,14
-11,20
-11,25
+10,91
+10,96
+11,00
+11,07
+11,12
 
+9,06
+9,11
 9,17
 9,22
-9,29
-9,34
-9,38
+9,26
 
-7,18
-7,29
-7,35
-7,43
-7,50
+7,09
+7,19
+7,25
+7,34
+7,40
 
-5,01
-5,11
-5,15
-5,27
-5,31
+4,94
+5,04
+5,08
+5,20
+5,24
 
+3,37
 3,42
-3,47
+3,49
 3,54
-3,59
-3,62
+3,57
 
-2,01
+1,98
+2,05
 2,08
-2,11
-2,15
-2,21
+2,12
+2,18
 
 11 001
 11 051
@@ -6264,47 +6307,47 @@ kein Kind 1 Kind
 134 400
 135 000
 
+12,99
+13,03
+13,07
+13,10
 13,14
-13,19
-13,23
-13,25
-13,30
 
-11,32
-11,36
-11,41
-11,48
-11,53
+11,18
+11,22
+11,27
+11,34
+11,39
 
+9,32
+9,37
 9,44
 9,49
-9,56
-9,61
-9,67
+9,55
 
-7,55
-7,62
-7,66
-7,71
-7,78
+7,45
+7,52
+7,56
+7,61
+7,68
 
-5,41
-5,46
-5,55
-5,60
-5,69
+5,33
+5,38
+5,47
+5,52
+5,61
 
+3,61
 3,66
-3,71
-3,75
+3,70
+3,74
 3,79
-3,84
 
-2,24
-2,29
-2,34
-2,39
-2,44
+2,21
+2,26
+2,31
+2,36
+2,40
 
 11 251
 11 301
@@ -6342,47 +6385,47 @@ kein Kind 1 Kind
 137 400
 138 000
 
-13,34
-13,39
-13,43
-13,48
-13,52
+13,18
+13,23
+13,27
+13,32
+13,36
 
-11,60
+11,46
+11,50
+11,55
+11,59
 11,64
-11,69
-11,73
-11,78
 
-9,72
+9,60
+9,64
+9,70
 9,76
-9,83
-9,88
-9,95
+9,82
 
-7,83
-7,89
-7,95
-8,01
-8,06
+7,73
+7,79
+7,84
+7,91
+7,96
 
-5,74
-5,83
+5,66
+5,75
+5,80
 5,88
-5,96
-6,00
+5,92
 
+3,83
 3,88
-3,93
+3,92
 3,97
-4,03
-4,07
+4,01
 
-2,49
-2,54
-2,60
-2,64
-2,70
+2,46
+2,51
+2,56
+2,61
+2,66
 
 11 501
 11 551
@@ -6420,47 +6463,47 @@ kein Kind 1 Kind
 140 400
 141 000
 
-13,57
-13,61
-13,66
-13,70
-13,74
+13,41
+13,45
+13,50
+13,54
+13,58
 
-11,82
-11,85
-11,90
-11,94
-11,99
+11,68
+11,71
+11,76
+11,80
+11,84
 
+9,88
+9,94
 10,00
-10,07
-10,12
-10,19
-10,24
+10,06
+10,11
 
-8,13
-8,18
-8,24
-8,29
-8,34
+8,02
+8,07
+8,14
+8,19
+8,23
 
-6,10
-6,14
-6,26
-6,31
-6,43
+6,02
+6,06
+6,17
+6,22
+6,34
 
-4,12
+4,07
+4,11
 4,16
-4,22
-4,26
-4,31
+4,20
+4,25
 
-2,75
+2,71
+2,76
 2,80
-2,84
+2,87
 2,90
-2,94
 
 11 751
 11 801
@@ -6498,47 +6541,47 @@ kein Kind 1 Kind
 143 400
 144 000
 
+13,62
+13,65
+13,70
+13,74
 13,78
-13,81
-13,86
-13,90
-13,95
 
-12,03
-12,07
-12,12
-12,16
-12,20
+11,88
+11,93
+11,97
+12,02
+12,06
 
-10,31
-10,36
-10,43
-10,48
-10,52
+10,18
+10,23
+10,30
+10,35
+10,39
 
+8,29
+8,34
 8,40
 8,45
-8,51
-8,56
-8,63
+8,52
 
-6,48
-6,60
-6,65
-6,77
-6,82
+6,39
+6,51
+6,57
+6,68
+6,73
 
-4,42
-4,46
-4,57
-4,62
-4,73
+4,36
+4,40
+4,51
+4,55
+4,67
 
+2,97
 3,01
-3,05
-3,12
-3,16
-3,23
+3,08
+3,11
+3,18
 
 12 001
 12 051
@@ -6576,47 +6619,47 @@ kein Kind 1 Kind
 146 400
 147 000
 
-13,98
-14,03
-14,07
-14,12
-14,15
+13,82
+13,87
+13,91
+13,95
+13,99
 
-12,26
-12,30
-12,35
-12,39
-12,44
+12,11
+12,15
+12,20
+12,24
+12,29
 
-10,58
-10,64
-10,70
-10,74
-10,79
+10,45
+10,51
+10,57
+10,61
+10,66
 
+8,57
+8,63
 8,68
-8,74
+8,75
 8,80
-8,86
-8,91
 
-6,94
-7,00
-7,04
-7,10
-7,15
+6,85
+6,91
+6,95
+7,01
+7,06
 
-4,79
-4,90
-4,94
-5,04
-5,09
+4,72
+4,84
+4,87
+4,98
+5,02
 
+3,22
 3,27
 3,31
 3,35
-3,40
-3,44
+3,39
 
 12 251
 12 301
@@ -6654,56 +6697,49 @@ kein Kind 1 Kind
 149 400
 150 000
 
-14,20
-14,24
-14,29
-14,33
-14,39
+14,04
+14,08
+14,13
+14,17
+14,22
 
-12,47
-12,52
-12,56
-12,60
-12,66
+12,32
+12,37
+12,42
+12,45
+12,51
 
-10,83
-10,89
-10,93
-10,98
-11,02
+10,70
+10,75
+10,79
+10,84
+10,88
 
+8,86
+8,92
 8,98
-9,03
+9,04
 9,10
-9,15
-9,22
 
-7,21
-7,27
-7,33
-7,38
-7,44
+7,12
+7,17
+7,23
+7,28
+7,35
 
-5,19
-5,23
-5,33
-5,38
-5,49
+5,12
+5,16
+5,26
+5,31
+5,41
 
+3,42
 3,47
-3,52
+3,51
 3,56
-3,61
-3,65
+3,60
 
 14
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -6922,9 +6958,9 @@ kein Kind 1 Kind
 
 0,00
 0,00
-0,36
-0,41
-0,45
+0,00
+0,38
+0,42
 
 0,00
 0,00
@@ -6998,11 +7034,11 @@ kein Kind 1 Kind
 17 400
 18 000
 
-0,50
-0,54
-0,57
-0,69
-0,81
+0,47
+0,51
+0,53
+0,60
+0,71
 
 0,30
 0,29
@@ -7020,7 +7056,7 @@ kein Kind 1 Kind
 0,00
 0,00
 0,00
-0,26
+0,00
 
 0,00
 0,00
@@ -7076,33 +7112,33 @@ kein Kind 1 Kind
 20 400
 21 000
 
-0,93
-1,06
-1,19
-1,33
-1,44
+0,83
+0,95
+1,08
+1,21
+1,35
 
 0,25
-0,25
 0,24
-0,25
-0,29
+0,23
+0,23
+0,26
 
 0,25
-0,25
 0,24
+0,23
 0,23
 0,22
 
 0,25
-0,25
 0,24
+0,23
 0,23
 0,22
 
 0,00
 0,00
-0,24
+0,23
 0,23
 0,22
 
@@ -7154,47 +7190,47 @@ kein Kind 1 Kind
 23 400
 24 000
 
-1,58
-1,77
-1,96
-2,16
-2,36
+1,49
+1,63
+1,81
+2,00
+2,20
 
-0,31
-0,35
-0,38
-0,41
-0,50
+0,29
+0,33
+0,36
+0,39
+0,45
 
-0,22
 0,21
 0,21
 0,20
 0,20
+0,19
 
-0,22
 0,21
 0,21
 0,20
 0,20
+0,19
 
-0,22
 0,21
 0,21
 0,20
 0,20
+0,19
 
-0,22
 0,21
 0,21
 0,20
 0,20
+0,19
 
 0,00
-0,21
-0,21
+0,00
 0,20
 0,20
+0,19
 
 2 001
 2 051
@@ -7232,44 +7268,44 @@ kein Kind 1 Kind
 26 400
 27 000
 
-2,57
-2,78
-2,99
-3,21
-3,43
+2,40
+2,56
+2,76
+2,97
+3,19
 
-0,59
-0,68
-0,79
-0,89
-1,00
+0,54
+0,63
+0,70
+0,81
+0,91
 
-0,19
 0,19
 0,18
-0,18
-0,19
-
-0,19
-0,19
 0,18
 0,18
 0,17
 
 0,19
-0,19
 0,18
-0,18
-0,17
-
-0,19
-0,19
 0,18
 0,18
 0,17
 
 0,19
+0,18
+0,18
+0,18
+0,17
+
 0,19
+0,18
+0,18
+0,18
+0,17
+
+0,19
+0,18
 0,18
 0,18
 0,17
@@ -7310,47 +7346,47 @@ kein Kind 1 Kind
 29 400
 30 000
 
-3,65
-3,88
-4,00
-4,23
-4,47
+3,41
+3,63
+3,85
+4,07
+4,30
 
-1,12
-1,24
-1,39
-1,55
-1,68
+1,02
+1,13
+1,25
+1,40
+1,56
 
+0,19
 0,22
 0,25
-0,27
+0,28
 0,30
-0,33
 
 0,17
-0,17
 0,16
 0,16
 0,16
+0,15
 
 0,17
-0,17
 0,16
 0,16
 0,16
+0,15
 
 0,17
-0,17
 0,16
 0,16
 0,16
+0,15
 
 0,17
-0,17
 0,16
 0,16
 0,16
+0,15
 
 15
 
@@ -7363,7 +7399,17 @@ Fr.
 Jahreslohn brutto
 Fr.
 
-kein Kind 1 Kind
+kein
+Kind
+%
+
+1 Kind
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -7403,23 +7449,23 @@ kein Kind 1 Kind
 32 400
 33 000
 
-4,63
-4,79
-4,95
-5,11
-5,28
+4,48
+4,64
+4,80
+4,96
+5,08
 
-1,85
-2,02
-2,19
-2,38
-2,56
+1,72
+1,89
+2,06
+2,23
+2,41
 
-0,39
-0,46
-0,54
-0,62
-0,71
+0,35
+0,42
+0,50
+0,58
+0,66
 
 0,15
 0,15
@@ -7481,44 +7527,44 @@ kein Kind 1 Kind
 35 400
 36 000
 
-5,44
-5,60
-5,76
-5,96
-6,14
+5,24
+5,40
+5,56
+5,75
+5,92
 
-2,75
-2,94
-3,14
-3,34
-3,54
+2,56
+2,74
+2,93
+3,12
+3,32
 
-0,80
-0,90
-1,00
-1,13
-1,26
+0,75
+0,84
+0,92
+1,02
+1,14
 
 0,14
-0,15
-0,17
+0,13
+0,16
+0,18
 0,20
-0,22
 
 0,14
-0,14
 0,13
-0,13
-0,13
-
-0,14
-0,14
 0,13
 0,13
 0,13
 
 0,14
+0,13
+0,13
+0,13
+0,13
+
 0,14
+0,13
 0,13
 0,13
 0,13
@@ -7559,44 +7605,44 @@ kein Kind 1 Kind
 38 400
 39 000
 
-6,31
-6,44
-6,57
-6,70
-6,83
+6,09
+6,26
+6,39
+6,52
+6,65
 
-3,72
-3,87
-3,95
-4,09
-4,24
+3,52
+3,68
+3,83
+3,97
+4,12
 
-1,40
-1,54
-1,69
-1,84
-1,97
+1,28
+1,41
+1,55
+1,70
+1,85
 
+0,22
 0,24
-0,27
-0,33
-0,39
-0,46
+0,28
+0,34
+0,41
 
 0,13
-0,13
 0,12
-0,12
-0,12
-
-0,13
-0,13
 0,12
 0,12
 0,12
 
 0,13
+0,12
+0,12
+0,12
+0,12
+
 0,13
+0,12
 0,12
 0,12
 0,12
@@ -7637,44 +7683,44 @@ kein Kind 1 Kind
 41 400
 42 000
 
-6,96
-7,09
-7,22
-7,34
-7,47
+6,78
+6,91
+7,03
+7,12
+7,24
 
-4,39
-4,54
-4,69
-4,84
-4,99
+4,26
+4,41
+4,55
+4,70
+4,81
 
-2,13
-2,29
-2,46
-2,63
-2,81
+2,01
+2,17
+2,33
+2,49
+2,66
 
-0,51
-0,58
-0,66
-0,74
-0,83
+0,47
+0,54
+0,62
+0,70
+0,78
 
-0,12
-0,12
-0,11
-0,12
-0,14
-
-0,12
 0,12
 0,11
 0,11
 0,11
+0,13
 
 0,12
+0,11
+0,11
+0,11
+0,11
+
 0,12
+0,11
 0,11
 0,11
 0,11
@@ -7715,46 +7761,46 @@ kein Kind 1 Kind
 44 400
 45 000
 
-7,60
-7,73
-7,85
-7,98
-8,06
+7,37
+7,49
+7,62
+7,75
+7,87
 
-5,14
-5,29
-5,44
-5,56
-5,67
+4,96
+5,11
+5,26
+5,37
+5,48
 
-2,99
-3,15
-3,28
-3,42
-3,55
+2,80
+2,98
+3,12
+3,25
+3,38
 
-0,94
-1,05
-1,17
-1,29
-1,42
+0,86
+0,97
+1,06
+1,18
+1,30
 
-0,16
-0,18
+0,15
+0,17
+0,19
 0,20
-0,22
-0,27
+0,24
 
 0,11
 0,11
 0,11
-0,11
+0,10
 0,10
 
 0,11
 0,11
 0,11
-0,11
+0,10
 0,10
 
 3 751
@@ -7793,41 +7839,41 @@ kein Kind 1 Kind
 47 400
 48 000
 
-8,18
-8,28
-8,38
-8,48
-8,58
+7,99
+8,09
+8,19
+8,29
+8,39
 
-5,78
-5,86
-5,97
-6,09
-6,20
+5,59
+5,71
+5,82
+5,93
+6,04
 
-3,69
-3,82
-3,90
-4,03
-4,17
+3,52
+3,65
+3,78
+3,92
+4,05
 
-1,55
-1,69
+1,43
+1,56
+1,70
 1,83
-1,94
-2,09
+1,98
 
-0,33
-0,38
-0,44
-0,51
-0,58
+0,29
+0,34
+0,40
+0,46
+0,52
 
 0,10
 0,10
 0,10
 0,10
-0,11
+0,10
 
 0,10
 0,10
@@ -7871,43 +7917,43 @@ kein Kind 1 Kind
 50 400
 51 000
 
-8,70
-8,80
-8,91
-9,02
-9,13
+8,50
+8,57
+8,68
+8,79
+8,90
 
-6,32
-6,43
-6,55
-6,66
-6,77
+6,16
+6,27
+6,34
+6,46
+6,57
 
-4,31
-4,45
-4,59
-4,73
-4,83
+4,19
+4,32
+4,46
+4,60
+4,67
 
-2,24
-2,39
-2,55
+2,12
+2,27
+2,43
+2,58
 2,70
-2,82
 
-0,63
-0,71
-0,80
-0,90
-1,00
+0,59
+0,66
+0,74
+0,83
+0,93
 
-0,12
-0,14
+0,11
+0,13
+0,15
 0,16
 0,18
-0,20
 
-0,10
+0,09
 0,09
 0,09
 0,09
@@ -7949,41 +7995,41 @@ kein Kind 1 Kind
 53 400
 54 000
 
-9,24
+9,00
+9,12
+9,23
 9,35
-9,47
-9,54
-9,66
+9,46
 
+6,68
+6,79
 6,89
-6,98
-7,09
-7,20
-7,28
+7,01
+7,11
 
-4,94
-5,05
-5,16
-5,27
-5,37
+4,78
+4,88
+4,99
+5,10
+5,20
 
-2,94
-3,06
-3,18
-3,30
-3,43
+2,80
+2,91
+3,03
+3,15
+3,27
 
-1,11
-1,24
-1,36
-1,48
-1,61
+1,04
+1,14
+1,26
+1,42
+1,54
 
-0,25
-0,30
-0,36
-0,41
-0,47
+0,23
+0,27
+0,32
+0,37
+0,44
 
 0,09
 0,09
@@ -8027,47 +8073,47 @@ kein Kind 1 Kind
 56 400
 57 000
 
-9,77
-9,89
-10,00
-10,11
-10,22
+9,57
+9,68
+9,79
+9,91
+10,02
 
-7,39
-7,50
-7,61
-7,73
-7,84
+7,22
+7,33
+7,44
+7,56
+7,67
 
-5,48
-5,56
-5,67
-5,78
-5,88
+5,31
+5,42
+5,52
+5,63
+5,74
 
-3,55
-3,68
-3,75
-3,88
-4,00
+3,40
+3,52
+3,64
+3,77
+3,89
 
-1,76
-1,89
-2,03
-2,17
-2,31
+1,66
+1,79
+1,95
+2,09
+2,23
 
-0,53
-0,61
-0,70
-0,79
-0,88
+0,50
+0,56
+0,63
+0,73
+0,82
 
+0,10
 0,11
-0,12
+0,13
 0,14
 0,16
-0,17
 
 4 751
 4 801
@@ -8105,56 +8151,49 @@ kein Kind 1 Kind
 59 400
 60 000
 
-10,33
-10,44
-10,55
-10,66
-10,77
+10,09
+10,20
+10,31
+10,42
+10,52
 
-7,96
-8,08
-8,19
-8,31
-8,42
+7,79
+7,87
+7,98
+8,10
+8,21
 
-5,99
-6,10
+5,84
+5,95
+6,02
+6,11
 6,20
-6,29
-6,38
 
-4,13
-4,23
-4,33
-4,43
-4,54
+4,02
+4,12
+4,22
+4,32
+4,39
 
-2,45
-2,56
-2,67
-2,78
-2,94
+2,35
+2,46
+2,59
+2,69
+2,80
 
-0,98
-1,10
-1,20
-1,31
-1,42
+0,91
+1,01
+1,11
+1,23
+1,34
 
-0,21
-0,27
-0,31
-0,36
-0,41
+0,19
+0,23
+0,28
+0,32
+0,39
 
 16
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -8166,6 +8205,13 @@ Jahreslohn brutto
 Fr.
 
 kein Kind 1 Kind
+%
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -8205,47 +8251,47 @@ kein Kind 1 Kind
 62 400
 63 000
 
-10,88
-10,95
-11,06
-11,18
-11,29
+10,63
+10,74
+10,85
+10,96
+11,08
 
-8,53
+8,32
+8,43
+8,54
 8,65
-8,76
-8,84
-8,95
+8,77
 
-6,47
-6,56
-6,65
-6,74
-6,82
+6,29
+6,38
+6,46
+6,55
+6,66
 
-4,64
-4,74
-4,84
-4,94
-5,05
+4,49
+4,59
+4,69
+4,79
+4,89
 
+2,92
 3,05
 3,17
 3,28
 3,40
-3,54
 
-1,56
-1,68
-1,81
-1,93
-2,09
+1,45
+1,57
+1,74
+1,86
+1,99
 
-0,47
-0,54
-0,60
-0,68
-0,76
+0,44
+0,49
+0,55
+0,64
+0,72
 
 5 251
 5 301
@@ -8283,47 +8329,47 @@ kein Kind 1 Kind
 65 400
 66 000
 
-11,41
-11,52
-11,63
-11,75
-11,84
+11,19
+11,30
+11,42
+11,49
+11,60
 
-9,06
-9,17
+8,88
+8,99
+9,09
+9,20
 9,28
-9,39
-9,50
 
-6,93
-7,04
-7,15
-7,27
-7,38
+6,77
+6,89
+7,00
+7,11
+7,22
 
-5,15
-5,25
-5,39
-5,49
-5,57
+5,02
+5,12
+5,22
+5,32
+5,44
 
+3,51
 3,66
-3,76
-3,85
-3,97
-4,07
+3,75
+3,84
+3,93
 
+2,11
 2,20
-2,30
-2,40
-2,50
-2,63
+2,32
+2,43
+2,53
 
-0,88
-0,98
-1,07
-1,17
-1,27
+0,81
+0,90
+0,99
+1,10
+1,20
 
 5 501
 5 551
@@ -8361,47 +8407,47 @@ kein Kind 1 Kind
 68 400
 69 000
 
+11,68
+11,76
+11,84
 11,92
-12,01
-12,06
-12,14
-12,19
+11,95
 
+9,40
+9,51
 9,62
 9,74
-9,85
-9,93
-10,01
+9,80
 
-7,49
-7,60
-7,71
-7,79
-7,87
+7,33
+7,41
+7,52
+7,63
+7,69
 
-5,66
-5,75
-5,83
-5,95
-6,00
+5,53
+5,61
+5,70
+5,78
+5,85
 
-4,16
-4,26
-4,36
-4,45
-4,53
+4,05
+4,15
+4,24
+4,34
+4,40
 
-2,73
-2,84
-2,95
-3,06
-3,15
+2,63
+2,76
+2,86
+2,97
+3,03
 
-1,40
-1,51
+1,30
+1,41
+1,52
 1,63
-1,74
-1,80
+1,72
 
 5 751
 5 801
@@ -8439,47 +8485,47 @@ kein Kind 1 Kind
 71 400
 72 000
 
-12,23
-12,25
-12,31
-12,35
-12,39
+11,99
+12,04
+12,08
+12,12
+12,16
 
-10,07
-10,13
-10,19
-10,25
-10,33
+9,86
+9,92
+9,98
+10,05
+10,10
 
-7,93
+7,75
+7,81
+7,88
+7,95
 8,00
-8,06
-8,12
-8,20
 
-6,07
-6,12
-6,19
-6,24
-6,31
+5,90
+5,97
+6,02
+6,09
+6,14
 
-4,59
-4,66
+4,47
+4,53
+4,61
+4,67
 4,74
-4,81
-4,88
 
-3,21
-3,30
-3,36
-3,45
-3,51
+3,12
+3,17
+3,26
+3,32
+3,41
 
-1,90
+1,80
+1,89
 1,96
-2,05
-2,11
-2,18
+2,03
+2,09
 
 6 001
 6 051
@@ -8517,47 +8563,47 @@ kein Kind 1 Kind
 74 400
 75 000
 
-12,43
-12,47
-12,53
-12,57
-12,60
+12,20
+12,26
+12,28
+12,33
+12,38
 
-10,37
-10,43
-10,50
-10,56
-10,60
+10,16
+10,23
+10,27
+10,34
+10,40
 
-8,27
-8,32
-8,40
-8,46
-8,54
+8,07
+8,15
+8,22
+8,29
+8,36
 
-6,36
-6,43
-6,49
-6,57
-6,64
+6,20
+6,26
+6,34
+6,40
+6,50
 
-4,95
-5,02
+4,80
+4,87
+4,94
+5,00
 5,08
-5,16
-5,21
 
-3,57
-3,63
-3,71
-3,77
-3,84
+3,47
+3,54
+3,59
+3,66
+3,72
 
-2,24
-2,31
-2,37
-2,44
-2,50
+2,16
+2,22
+2,29
+2,35
+2,42
 
 6 251
 6 301
@@ -8595,47 +8641,47 @@ kein Kind 1 Kind
 77 400
 78 000
 
-12,65
-12,70
-12,74
-12,78
-12,82
+12,43
+12,46
+12,51
+12,55
+12,60
 
+10,46
+10,52
+10,58
+10,63
 10,68
-10,74
-10,79
-10,83
-10,87
 
-8,61
-8,69
-8,75
-8,83
-8,89
+8,44
+8,50
+8,58
+8,64
+8,72
 
-6,72
+6,56
+6,64
+6,70
 6,78
-6,86
-6,92
-7,00
+6,84
 
-5,28
-5,33
-5,39
-5,44
-5,51
+5,13
+5,19
+5,25
+5,32
+5,37
 
-3,90
+3,78
+3,84
+3,91
 3,96
-4,02
-4,09
-4,15
+4,03
 
-2,57
-2,64
-2,72
-2,78
-2,85
+2,48
+2,55
+2,61
+2,68
+2,74
 
 6 501
 6 551
@@ -8673,47 +8719,47 @@ kein Kind 1 Kind
 80 400
 81 000
 
-12,87
-12,92
-12,94
-12,99
-13,03
+12,63
+12,67
+12,72
+12,77
+12,80
 
-10,93
-10,98
-11,01
-11,06
-11,11
+10,71
+10,76
+10,82
+10,86
+10,90
 
+8,78
+8,86
+8,92
 8,99
-9,05
-9,13
-9,20
-9,26
+9,07
 
-7,06
-7,14
+6,92
+6,98
+7,05
+7,12
 7,20
-7,28
-7,36
 
-5,56
-5,62
-5,67
-5,73
-5,78
+5,43
+5,49
+5,55
+5,60
+5,66
 
-4,21
-4,28
-4,34
-4,41
-4,46
+4,10
+4,15
+4,22
+4,29
+4,36
 
-2,91
-2,99
-3,05
-3,12
-3,18
+2,81
+2,87
+2,95
+3,01
+3,08
 
 6 751
 6 801
@@ -8751,47 +8797,47 @@ kein Kind 1 Kind
 83 400
 84 000
 
-13,08
-13,11
-13,15
-13,19
-13,25
+12,84
+12,88
+12,94
+12,96
+13,00
 
-11,16
-11,20
-11,25
-11,31
-11,36
+10,95
+11,00
+11,06
+11,09
+11,14
 
+9,13
+9,20
+9,26
 9,34
 9,40
-9,47
-9,53
-9,61
 
-7,44
-7,52
-7,58
-7,66
-7,72
+7,27
+7,34
+7,41
+7,48
+7,55
 
-5,85
-5,90
-5,96
-6,01
-6,08
+5,71
+5,77
+5,82
+5,88
+5,93
 
+4,41
+4,48
 4,53
-4,59
-4,66
-4,71
-4,78
+4,60
+4,65
 
-3,26
-3,32
-3,39
-3,45
-3,54
+3,14
+3,21
+3,28
+3,36
+3,42
 
 7 001
 7 051
@@ -8829,47 +8875,47 @@ kein Kind 1 Kind
 86 400
 87 000
 
-13,27
-13,32
-13,36
-13,40
-13,43
+13,05
+13,09
+13,11
+13,17
+13,21
 
-11,39
-11,47
-11,52
-11,57
-11,63
+11,20
+11,25
+11,30
+11,36
+11,42
 
-9,67
-9,74
-9,80
-9,87
-9,93
+9,47
+9,55
+9,62
+9,68
+9,75
 
-7,80
-7,86
-7,94
-8,00
-8,08
+7,62
+7,69
+7,76
+7,83
+7,89
 
-6,13
-6,19
-6,24
-6,30
-6,37
+5,99
+6,03
+6,09
+6,15
+6,21
 
+4,72
+4,78
 4,84
 4,90
 4,96
-5,04
-5,10
 
-3,59
-3,65
-3,71
-3,77
-3,82
+3,50
+3,55
+3,61
+3,66
+3,73
 
 7 251
 7 301
@@ -8907,56 +8953,49 @@ kein Kind 1 Kind
 89 400
 90 000
 
-13,47
-13,52
-13,57
-13,60
-13,65
+13,26
+13,28
+13,33
+13,38
+13,42
 
+11,48
+11,53
+11,58
+11,66
 11,70
-11,75
-11,81
-11,87
-11,93
 
+9,81
+9,88
+9,94
 10,01
 10,06
-10,14
-10,19
-10,25
 
-8,14
-8,21
-8,28
-8,35
-8,41
+7,97
+8,04
+8,12
+8,18
+8,25
 
-6,43
-6,50
-6,57
-6,65
-6,71
+6,28
+6,34
+6,42
+6,48
+6,56
 
-5,16
-5,21
-5,27
-5,31
-5,37
+5,02
+5,08
+5,13
+5,19
+5,23
 
-3,88
-3,94
+3,78
+3,84
+3,89
+3,95
 4,00
-4,06
-4,13
 
 17
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -8968,6 +9007,13 @@ Jahreslohn brutto
 Fr.
 
 kein Kind 1 Kind
+%
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -9007,47 +9053,47 @@ kein Kind 1 Kind
 92 400
 93 000
 
-13,70
-13,74
-13,77
-13,82
-13,86
+13,45
+13,50
+13,54
+13,60
+13,62
 
-11,98
-12,04
-12,10
-12,15
-12,20
+11,77
+11,83
+11,87
+11,93
+12,00
 
-10,30
-10,36
-10,43
-10,49
-10,54
+10,12
+10,17
+10,23
+10,28
+10,34
 
-8,49
-8,55
-8,62
-8,68
-8,75
+8,31
+8,39
+8,45
+8,52
+8,58
 
-6,78
-6,85
-6,92
-6,98
-7,06
+6,63
+6,71
+6,77
+6,84
+6,91
 
-5,42
-5,48
-5,53
-5,58
-5,64
+5,29
+5,34
+5,39
+5,45
+5,51
 
+4,07
+4,12
 4,18
-4,24
+4,23
 4,29
-4,36
-4,41
 
 7 751
 7 801
@@ -9085,47 +9131,47 @@ kein Kind 1 Kind
 95 400
 96 000
 
-13,91
-13,93
-13,99
-14,03
-14,05
+13,66
+13,71
+13,74
+13,78
+13,83
 
-12,27
-12,32
-12,36
-12,42
-12,49
+12,04
+12,09
+12,15
+12,21
+12,26
 
-10,59
-10,65
-10,70
-10,76
-10,81
+10,40
+10,45
+10,50
+10,55
+10,61
 
-8,81
-8,88
-8,97
-9,03
-9,10
+8,65
+8,72
+8,78
+8,85
+8,91
 
-7,12
-7,19
-7,26
-7,33
-7,39
+6,98
+7,04
+7,11
+7,17
+7,24
 
-5,69
-5,74
-5,79
-5,85
-5,89
+5,57
+5,61
+5,67
+5,71
+5,77
 
-4,47
+4,34
+4,41
+4,46
 4,52
-4,59
-4,64
-4,70
+4,58
 
 8 001
 8 051
@@ -9163,47 +9209,47 @@ kein Kind 1 Kind
 98 400
 99 000
 
-14,10
-14,14
-14,20
-14,24
-14,29
+13,87
+13,92
+13,96
+14,01
+14,05
 
-12,53
-12,60
-12,65
-12,70
-12,76
+12,33
+12,38
+12,43
+12,48
+12,55
 
-10,86
-10,91
-10,98
-11,04
-11,11
+10,66
+10,71
+10,76
+10,85
+10,90
 
+8,98
+9,03
+9,10
 9,16
-9,23
-9,29
-9,36
-9,42
+9,24
 
-7,46
-7,54
-7,61
-7,67
-7,74
+7,30
+7,38
+7,43
+7,51
+7,56
 
-5,95
-6,00
-6,05
-6,10
-6,16
+5,82
+5,87
+5,92
+5,97
+6,02
 
-4,77
+4,64
+4,71
+4,76
 4,82
-4,88
-4,93
-5,00
+4,87
 
 8 251
 8 301
@@ -9241,47 +9287,47 @@ kein Kind 1 Kind
 101 400
 102 000
 
-14,34
-14,39
-14,43
-14,48
-14,53
+14,10
+14,14
+14,19
+14,24
+14,29
 
-12,83
-12,88
-12,93
-12,97
-13,05
+12,60
+12,65
+12,70
+12,77
+12,82
 
-11,16
-11,23
-11,28
-11,36
-11,40
+10,97
+11,02
+11,09
+11,15
+11,22
 
-9,50
-9,56
-9,63
-9,69
-9,76
+9,30
+9,37
+9,44
+9,51
+9,58
 
-7,81
-7,87
-7,94
-8,00
-8,07
+7,64
+7,71
+7,76
+7,83
+7,89
 
-6,23
-6,30
-6,37
-6,44
-6,50
+6,09
+6,15
+6,22
+6,28
+6,36
 
-5,05
-5,11
-5,15
-5,21
-5,25
+4,93
+4,98
+5,04
+5,09
+5,14
 
 8 501
 8 551
@@ -9319,47 +9365,47 @@ kein Kind 1 Kind
 104 400
 105 000
 
-14,58
-14,62
-14,67
-14,72
-14,76
+14,33
+14,38
+14,43
+14,47
+14,52
 
-13,10
-13,14
-13,20
-13,24
-13,29
+12,88
+12,94
+12,98
+13,03
+13,08
 
-11,47
-11,53
-11,60
-11,64
-11,73
+11,26
+11,33
+11,38
+11,45
+11,50
 
-9,81
-9,87
-9,92
-9,98
-10,02
+9,64
+9,69
+9,75
+9,80
+9,86
 
-8,13
-8,20
-8,26
-8,33
-8,39
+7,96
+8,02
+8,10
+8,16
+8,23
 
-6,57
-6,63
-6,70
-6,77
-6,83
+6,42
+6,48
+6,54
+6,61
+6,68
 
-5,32
-5,36
-5,42
-5,46
-5,51
+5,18
+5,24
+5,28
+5,33
+5,38
 
 8 751
 8 801
@@ -9397,47 +9443,47 @@ kein Kind 1 Kind
 107 400
 108 000
 
-14,81
-14,85
-14,90
-14,94
-14,99
+14,56
+14,63
+14,67
+14,72
+14,76
 
-13,34
-13,39
-13,43
-13,48
-13,53
+13,13
+13,17
+13,22
+13,26
+13,32
 
-11,78
-11,85
-11,91
-11,98
-12,03
+11,57
+11,62
+11,69
+11,75
+11,82
 
-10,08
-10,13
-10,19
-10,26
-10,30
+9,90
+9,96
+10,01
+10,06
+10,12
 
-8,45
-8,51
-8,58
-8,64
-8,71
+8,29
+8,35
+8,41
+8,48
+8,54
 
-6,90
-6,96
-7,03
-7,09
-7,15
+6,74
+6,82
+6,88
+6,95
+7,01
 
-5,56
-5,61
-5,66
-5,71
-5,75
+5,43
+5,47
+5,53
+5,57
+5,62
 
 9 001
 9 051
@@ -9475,47 +9521,47 @@ kein Kind 1 Kind
 110 400
 111 000
 
-15,03
-15,08
-15,12
-15,17
-15,21
+14,81
+14,85
+14,90
+14,93
+14,98
 
-13,59
-13,64
-13,69
-13,73
-13,79
+13,36
+13,41
+13,45
+13,50
+13,55
 
+11,87
+11,93
+11,99
+12,06
 12,10
-12,15
-12,22
-12,27
-12,33
 
-10,36
-10,41
-10,46
-10,53
-10,58
+10,17
+10,22
+10,27
+10,32
+10,40
 
-8,77
-8,85
-8,90
-8,99
-9,05
+8,61
+8,67
+8,74
+8,80
+8,87
 
-7,21
-7,28
-7,34
-7,41
-7,46
+7,07
+7,13
+7,20
+7,25
+7,32
 
-5,81
-5,85
-5,90
-5,96
-6,02
+5,68
+5,73
+5,78
+5,83
+5,89
 
 9 251
 9 301
@@ -9553,47 +9599,47 @@ kein Kind 1 Kind
 113 400
 114 000
 
-15,26
-15,30
-15,36
-15,40
-15,46
+15,02
+15,07
+15,11
+15,16
+15,20
 
-13,84
-13,88
-13,93
-13,98
-14,03
+13,60
+13,65
+13,70
+13,75
+13,79
 
-12,39
-12,46
-12,50
-12,57
-12,62
+12,18
+12,25
+12,30
+12,37
+12,42
 
-10,67
+10,45
+10,53
+10,57
+10,65
 10,71
-10,78
-10,84
-10,92
 
-9,12
+8,93
+9,00
+9,07
+9,13
 9,19
-9,25
-9,32
-9,37
 
-7,53
-7,59
-7,67
-7,72
-7,79
+7,38
+7,44
+7,50
+7,57
+7,62
 
-6,08
+5,95
+6,02
+6,07
 6,14
-6,21
-6,27
-6,33
+6,20
 
 9 501
 9 551
@@ -9631,47 +9677,47 @@ kein Kind 1 Kind
 116 400
 117 000
 
-15,50
-15,55
-15,59
-15,64
-15,69
+15,25
+15,30
+15,35
+15,39
+15,44
 
-14,07
-14,13
-14,17
-14,22
-14,26
+13,84
+13,90
+13,95
+13,99
+14,04
 
-12,69
-12,74
-12,79
-12,83
-12,88
+12,48
+12,54
+12,58
+12,63
+12,68
 
-10,98
+10,79
+10,85
+10,92
+10,97
 11,06
-11,12
-11,19
-11,24
 
-9,44
-9,49
-9,55
-9,59
-9,65
+9,25
+9,32
+9,37
+9,43
+9,48
 
-7,85
-7,92
-7,98
-8,05
-8,11
+7,69
+7,75
+7,82
+7,88
+7,94
 
+6,26
+6,32
 6,39
-6,47
-6,53
-6,59
-6,65
+6,44
+6,51
 
 9 751
 9 801
@@ -9703,56 +9749,49 @@ kein Kind 1 Kind
 119 400
 120 000
 
-15,73
-15,78
-15,82
-15,87
-15,91
+15,49
+15,53
+15,58
+15,63
+15,68
 
-14,31
-14,35
-14,40
-14,44
-14,49
+14,09
+14,14
+14,18
+14,23
+14,27
 
-12,93
-12,99
-13,04
-13,09
-13,15
+12,73
+12,77
+12,82
+12,88
+12,92
 
-11,33
-11,37
-11,44
-11,50
-11,58
+11,10
+11,18
+11,22
+11,30
+11,36
 
-9,70
-9,75
-9,80
-9,85
-9,90
+9,54
+9,58
+9,64
+9,68
+9,74
 
-8,17
-8,24
-8,30
-8,37
-8,43
+8,01
+8,07
+8,14
+8,21
+8,28
 
-6,72
-6,77
-6,84
-6,89
-6,96
+6,56
+6,63
+6,69
+6,75
+6,81
 
 18
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -9764,6 +9803,13 @@ Jahreslohn brutto
 Fr.
 
 kein Kind 1 Kind
+%
+%
+
+2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
+%
+%
+%
 %
 %
 
@@ -9803,47 +9849,47 @@ kein Kind 1 Kind
 122 400
 123 000
 
-15,96
-16,00
-16,05
-16,09
-16,14
+15,72
+15,77
+15,81
+15,86
+15,90
 
-14,53
-14,58
-14,64
-14,69
-14,73
+14,32
+14,36
+14,41
+14,45
+14,50
 
-13,19
-13,25
-13,29
-13,35
-13,39
+12,98
+13,02
+13,07
+13,12
+13,17
 
-11,63
-11,71
-11,76
-11,83
-11,88
+11,44
+11,51
+11,56
+11,64
+11,69
 
-9,95
-10,00
-10,05
-10,10
-10,20
+9,78
+9,84
+9,88
+9,94
+9,99
 
-8,50
-8,55
-8,62
-8,68
-8,75
+8,33
+8,40
+8,46
+8,52
+8,58
 
-7,01
-7,08
-7,13
-7,20
-7,26
+6,87
+6,92
+7,00
+7,05
+7,12
 
 10 251
 10 301
@@ -9881,47 +9927,47 @@ kein Kind 1 Kind
 125 400
 126 000
 
-16,19
-16,24
-16,28
-16,33
-16,38
+15,95
+15,99
+16,04
+16,08
+16,13
 
-14,79
-14,83
-14,88
-14,93
-14,97
+14,54
+14,60
+14,65
+14,69
+14,74
 
-13,44
-13,48
-13,54
-13,58
-13,63
+13,22
+13,27
+13,32
+13,37
+13,42
 
-11,96
-12,01
-12,07
-12,13
-12,21
+11,76
+11,81
+11,89
+11,93
+12,00
 
-10,25
+10,07
+10,12
+10,21
+10,26
 10,34
-10,39
-10,48
-10,53
 
-8,80
-8,87
-8,93
-8,99
-9,06
+8,65
+8,70
+8,77
+8,82
+8,89
 
-7,32
-7,39
-7,45
-7,51
-7,57
+7,18
+7,24
+7,31
+7,36
+7,43
 
 10 501
 10 551
@@ -9959,47 +10005,47 @@ kein Kind 1 Kind
 128 400
 129 000
 
-16,43
-16,48
-16,53
-16,57
-16,63
+16,18
+16,23
+16,27
+16,32
+16,37
 
-15,02
-15,06
-15,12
-15,16
-15,21
+14,78
+14,83
+14,87
+14,94
+14,98
 
-13,67
-13,72
-13,76
-13,82
-13,86
+13,47
+13,51
+13,56
+13,60
+13,65
 
-12,26
-12,34
-12,39
-12,44
-12,50
+12,05
+12,13
+12,18
+12,24
+12,28
 
+10,40
+10,48
+10,53
 10,61
-10,67
-10,74
-10,80
-10,88
+10,66
 
-9,13
-9,18
-9,24
-9,29
-9,34
+8,95
+9,01
+9,07
+9,12
+9,17
 
-7,64
-7,69
-7,76
-7,83
-7,90
+7,49
+7,55
+7,61
+7,68
+7,73
 
 10 751
 10 801
@@ -10037,47 +10083,47 @@ kein Kind 1 Kind
 131 400
 132 000
 
-16,67
-16,72
-16,77
-16,81
-16,87
+16,42
+16,47
+16,51
+16,56
+16,60
 
-15,25
-15,30
-15,35
-15,40
-15,44
+15,03
+15,07
+15,12
+15,17
+15,22
 
-13,91
-13,95
-14,02
-14,06
-14,12
+13,69
+13,75
+13,79
+13,84
+13,89
 
-12,54
-12,60
-12,64
-12,69
-12,74
+12,34
+12,38
+12,43
+12,48
+12,53
 
-10,93
+10,75
+10,84
+10,88
+10,97
 11,01
-11,07
-11,14
-11,20
 
-9,39
-9,44
-9,49
-9,54
-9,60
+9,22
+9,27
+9,32
+9,38
+9,42
 
-7,95
-8,02
-8,07
-8,14
-8,20
+7,80
+7,85
+7,92
+7,97
+8,04
 
 11 001
 11 051
@@ -10115,47 +10161,47 @@ kein Kind 1 Kind
 134 400
 135 000
 
-16,91
-16,96
-17,00
-17,04
-17,09
+16,67
+16,71
+16,77
+16,81
+16,85
 
-15,49
-15,54
-15,59
-15,64
-15,70
+15,26
+15,31
+15,36
+15,41
+15,46
 
-14,17
-14,21
-14,26
-14,31
-14,36
+13,94
+13,99
+14,03
+14,09
+14,14
 
+12,58
+12,63
+12,68
+12,74
 12,79
-12,84
-12,89
-12,93
-13,00
 
+11,10
+11,14
+11,23
 11,27
-11,33
-11,40
-11,47
-11,55
+11,35
 
-9,65
-9,70
-9,75
-9,80
-9,86
+9,49
+9,54
+9,59
+9,64
+9,69
 
-8,26
-8,32
-8,38
-8,45
-8,50
+8,09
+8,16
+8,21
+8,29
+8,35
 
 11 251
 11 301
@@ -10193,47 +10239,47 @@ kein Kind 1 Kind
 137 400
 138 000
 
-17,14
-17,19
-17,22
-17,28
-17,33
+16,90
+16,95
+16,99
+17,03
+17,08
 
-15,75
-15,79
-15,86
-15,91
-15,96
+15,52
+15,57
+15,61
+15,66
+15,73
 
-14,40
-14,47
-14,52
-14,56
-14,62
+14,19
+14,24
+14,29
+14,35
+14,39
 
+12,84
+12,89
+12,94
+12,99
 13,05
-13,10
-13,15
-13,19
-13,26
 
-11,60
+11,42
+11,50
+11,55
+11,64
 11,69
-11,75
-11,83
-11,89
 
-9,95
-10,02
-10,10
-10,16
-10,24
+9,79
+9,84
+9,93
+9,98
+10,08
 
-8,58
-8,64
-8,70
-8,77
-8,83
+8,41
+8,47
+8,55
+8,60
+8,67
 
 11 501
 11 551
@@ -10271,47 +10317,47 @@ kein Kind 1 Kind
 140 400
 141 000
 
-17,37
-17,42
-17,46
-17,52
-17,57
+17,13
+17,18
+17,23
+17,27
+17,32
 
-16,02
-16,07
-16,12
-16,18
-16,23
+15,78
+15,83
+15,88
+15,93
+16,00
 
-14,67
-14,72
-14,78
-14,82
-14,88
+14,45
+14,50
+14,55
+14,61
+14,65
 
+13,09
+13,16
+13,20
+13,25
 13,31
-13,35
-13,41
-13,47
-13,52
 
+11,78
+11,83
+11,91
 11,97
-12,02
-12,11
-12,16
-12,22
+12,03
 
-10,30
-10,39
-10,44
-10,53
-10,59
+10,13
+10,22
+10,27
+10,37
+10,41
 
-8,90
-8,95
-9,02
-9,07
-9,13
+8,72
+8,80
+8,87
+8,92
+8,97
 
 11 751
 11 801
@@ -10349,47 +10395,40 @@ kein Kind 1 Kind
 143 400
 144 000
 
-17,61
-17,65
-17,70
-17,75
-17,80
+17,37
+17,41
+17,46
+17,50
 
-16,28
-16,34
-16,39
-16,46
-16,50
+16,04
+16,10
+16,15
+16,22
 
-14,94
-14,99
-15,04
-15,09
-15,15
+14,71
+14,76
+14,81
+14,87
 
-13,57
-13,62
-13,67
-13,73
-13,78
+13,36
+13,41
+13,46
+13,51
 
-12,27
-12,33
-12,38
-12,43
-12,48
+12,08
+12,12
+12,18
+12,24
 
-10,68
-10,77
-10,82
-10,92
-10,97
+10,51
+10,56
+10,65
+10,70
 
+9,02
+9,09
+9,14
 9,19
-9,24
-9,29
-9,36
-9,40
 
 12 001
 12 051
@@ -10427,47 +10466,54 @@ kein Kind 1 Kind
 146 400
 147 000
 
-17,83
-17,88
-17,93
-17,98
-18,02
+17,56
+17,60
+17,64
+17,69
+17,73
+17,78
 
-16,57
-16,61
-16,66
-16,71
-16,75
+16,27
+16,32
+16,37
+16,44
+16,48
+16,52
 
-15,20
-15,25
-15,31
-15,36
-15,42
+14,91
+14,96
+15,03
+15,08
+15,13
+15,18
 
+13,56
+13,62
+13,67
+13,72
+13,77
 13,83
-13,87
-13,94
-13,99
-14,03
 
-12,53
-12,59
-12,65
-12,69
-12,75
+12,29
+12,34
+12,39
+12,44
+12,50
+12,55
 
-11,06
-11,11
-11,21
-11,27
-11,35
+10,79
+10,85
+10,93
+10,99
+11,07
+11,14
 
-9,46
-9,51
-9,57
-9,62
-9,67
+9,24
+9,30
+9,35
+9,41
+9,45
+9,50
 
 12 251
 12 301
@@ -10505,56 +10551,49 @@ kein Kind 1 Kind
 149 400
 150 000
 
-18,06
-18,11
-18,16
-18,20
-18,25
+17,82
+17,86
+17,91
+17,96
+18,00
 
-16,81
-16,85
-16,90
-16,96
-17,00
+16,56
+16,61
+16,67
+16,71
+16,76
 
-15,47
-15,51
-15,57
-15,64
-15,68
+15,23
+15,29
+15,34
+15,40
+15,46
 
+13,87
+13,93
+13,98
+14,04
 14,09
-14,15
-14,20
-14,25
-14,30
 
-12,80
-12,85
-12,91
-12,95
-13,02
+12,60
+12,65
+12,71
+12,76
+12,81
 
-11,41
-11,50
-11,56
-11,64
-11,69
+11,22
+11,30
+11,36
+11,45
+11,52
 
-9,77
-9,81
-9,92
-9,97
-10,06
+9,57
+9,66
+9,70
+9,80
+9,90
 
 19
-
-2 Kinder 3 Kinder 4 Kinder 5 Kinder 6 Kinder
-%
-%
-%
-%
-%
 
 631.32
 
@@ -10569,7 +10608,8 @@ Fr.
 Jahreslohn brutto
 Fr.
 
-kein Kind
+kein
+Kind
 %
 
 501
@@ -10608,11 +10648,11 @@ kein Kind
 8 400
 9 000
 
-1,47
-1,34
-1,24
-1,15
-1,07
+0,00
+0,00
+0,00
+0,00
+1,05
 
 751
 801
@@ -10650,11 +10690,11 @@ kein Kind
 11 400
 12 000
 
-1,00
-0,94
-0,88
-0,93
-1,09
+0,98
+0,92
+0,87
+0,82
+0,78
 
 1 001
 1 051
@@ -10692,11 +10732,11 @@ kein Kind
 14 400
 15 000
 
-1,25
-1,41
-1,58
-1,75
-1,92
+0,74
+0,71
+0,76
+0,89
+1,03
 
 1 251
 1 301
@@ -10734,11 +10774,11 @@ kein Kind
 17 400
 18 000
 
-2,10
-2,27
-2,45
-2,63
-2,82
+1,17
+1,32
+1,47
+1,63
+1,79
 
 1 501
 1 551
@@ -10776,11 +10816,11 @@ kein Kind
 20 400
 21 000
 
-3,01
-3,22
-3,43
-3,70
-3,91
+1,96
+2,15
+2,34
+2,58
+2,77
 
 1 751
 1 801
@@ -10818,11 +10858,11 @@ kein Kind
 23 400
 24 000
 
-4,11
-4,32
-4,53
-4,74
-4,94
+2,96
+3,15
+3,35
+3,54
+3,73
 
 2 001
 2 051
@@ -10860,11 +10900,11 @@ kein Kind
 26 400
 27 000
 
-5,28
-5,49
-5,74
-5,87
-6,10
+3,92
+4,12
+4,31
+4,51
+4,81
 
 2 251
 2 301
@@ -10902,11 +10942,11 @@ kein Kind
 29 400
 30 000
 
-6,24
-6,47
-6,60
-6,83
-6,96
+5,01
+5,24
+5,37
+5,59
+5,72
 
 20
 
@@ -10918,6 +10958,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 2 501
 2 551
@@ -10955,11 +10999,11 @@ Fr.
 32 400
 33 000
 
-7,19
-7,32
-7,55
-7,68
-7,96
+5,94
+6,07
+6,29
+6,42
+6,68
 
 2 751
 2 801
@@ -10997,11 +11041,11 @@ Fr.
 35 400
 36 000
 
-8,19
-8,31
-8,54
-8,66
-8,89
+6,90
+7,03
+7,25
+7,37
+7,59
 
 3 001
 3 051
@@ -11039,11 +11083,11 @@ Fr.
 38 400
 39 000
 
-9,03
-9,28
-9,43
-9,69
-9,82
+7,73
+7,97
+8,12
+8,37
+8,51
 
 3 251
 3 301
@@ -11081,11 +11125,11 @@ Fr.
 41 400
 42 000
 
-10,03
-10,15
-10,35
-10,47
-10,67
+8,76
+8,90
+9,14
+9,28
+9,48
 
 3 501
 3 551
@@ -11123,11 +11167,11 @@ Fr.
 44 400
 45 000
 
-10,78
-10,98
-11,09
-11,30
-11,40
+9,59
+9,79
+9,90
+10,10
+10,21
 
 3 751
 3 801
@@ -11165,11 +11209,11 @@ Fr.
 47 400
 48 000
 
-11,60
-11,75
-11,95
-12,06
-12,16
+10,40
+10,56
+10,75
+10,86
+11,05
 
 4 001
 4 051
@@ -11207,11 +11251,11 @@ Fr.
 50 400
 51 000
 
-12,27
-12,37
-12,47
-12,57
-12,68
+11,15
+11,35
+11,45
+11,55
+11,66
 
 4 251
 4 301
@@ -11249,11 +11293,11 @@ Fr.
 53 400
 54 000
 
-12,78
-12,88
-12,98
-13,08
-13,18
+11,76
+11,86
+11,97
+12,07
+12,17
 
 4 501
 4 551
@@ -11291,11 +11335,11 @@ Fr.
 56 400
 57 000
 
-13,28
-13,38
-13,48
-13,58
-13,68
+12,27
+12,37
+12,47
+12,57
+12,67
 
 4 751
 4 801
@@ -11333,16 +11377,13 @@ Fr.
 59 400
 60 000
 
-13,75
-13,81
-13,88
-13,98
-14,05
+12,77
+12,87
+12,97
+13,10
+13,17
 
 21
-
-kein Kind
-%
 
 631.32
 
@@ -11352,6 +11393,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 5 001
 5 051
@@ -11389,11 +11434,11 @@ Fr.
 62 400
 63 000
 
-14,12
-14,21
-14,29
-14,38
-14,46
+13,25
+13,33
+13,42
+13,50
+13,59
 
 5 251
 5 301
@@ -11431,11 +11476,11 @@ Fr.
 65 400
 66 000
 
-14,54
-14,62
-14,70
-14,79
-14,87
+13,67
+13,76
+13,84
+13,92
+14,00
 
 5 501
 5 551
@@ -11473,11 +11518,11 @@ Fr.
 68 400
 69 000
 
-14,94
-15,02
-15,10
-15,18
-15,26
+14,09
+14,17
+14,25
+14,33
+14,41
 
 5 751
 5 801
@@ -11515,11 +11560,11 @@ Fr.
 71 400
 72 000
 
-15,34
-15,41
-15,49
-15,57
-15,64
+14,48
+14,53
+14,61
+14,69
+14,76
 
 6 001
 6 051
@@ -11557,11 +11602,11 @@ Fr.
 74 400
 75 000
 
-15,75
-15,83
-15,90
-15,98
-16,05
+14,84
+14,92
+14,99
+15,04
+15,11
 
 6 251
 6 301
@@ -11599,11 +11644,11 @@ Fr.
 77 400
 78 000
 
-16,12
-16,19
-16,26
-16,33
-16,40
+15,19
+15,26
+15,34
+15,41
+15,48
 
 6 501
 6 551
@@ -11641,11 +11686,11 @@ Fr.
 80 400
 81 000
 
-16,47
-16,54
-16,61
-16,67
-16,74
+15,55
+15,59
+15,66
+15,73
+15,80
 
 6 751
 6 801
@@ -11683,11 +11728,11 @@ Fr.
 83 400
 84 000
 
-16,81
-16,88
-16,94
-17,01
-17,08
+15,87
+15,94
+16,01
+16,05
+16,11
 
 7 001
 7 051
@@ -11725,11 +11770,11 @@ Fr.
 86 400
 87 000
 
-17,14
-17,24
-17,31
-17,37
-17,44
+16,18
+16,25
+16,32
+16,38
+16,45
 
 7 251
 7 301
@@ -11767,16 +11812,13 @@ Fr.
 89 400
 90 000
 
-17,50
-17,57
-17,63
-17,70
-17,76
+16,52
+16,55
+16,62
+16,68
+16,75
 
 22
-
-kein Kind
-%
 
 631.32
 
@@ -11786,6 +11828,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 7 501
 7 551
@@ -11823,11 +11869,11 @@ Fr.
 92 400
 93 000
 
-17,84
-17,93
-18,00
-18,06
-18,13
+16,83
+16,91
+17,00
+17,06
+17,15
 
 7 751
 7 801
@@ -11865,11 +11911,11 @@ Fr.
 95 400
 96 000
 
-18,19
-18,25
-18,31
-18,37
-18,44
+17,23
+17,32
+17,40
+17,47
+17,53
 
 8 001
 8 051
@@ -11907,11 +11953,11 @@ Fr.
 98 400
 99 000
 
-18,50
-18,56
-18,62
-18,70
-18,76
+17,57
+17,63
+17,69
+17,75
+17,82
 
 8 251
 8 301
@@ -11949,11 +11995,11 @@ Fr.
 101 400
 102 000
 
-18,82
-18,87
-18,93
-18,99
-19,05
+17,88
+17,94
+18,00
+18,03
+18,09
 
 8 501
 8 551
@@ -11991,11 +12037,11 @@ Fr.
 104 400
 105 000
 
-19,10
-19,16
-19,22
-19,27
-19,33
+18,15
+18,21
+18,27
+18,32
+18,38
 
 8 751
 8 801
@@ -12033,11 +12079,11 @@ Fr.
 107 400
 108 000
 
-19,38
-19,44
-19,49
-19,55
-19,60
+18,41
+18,47
+18,53
+18,58
+18,64
 
 9 001
 9 051
@@ -12075,11 +12121,11 @@ Fr.
 110 400
 111 000
 
-19,65
-19,71
-19,76
-19,81
-19,86
+18,69
+18,75
+18,80
+18,84
+18,89
 
 9 251
 9 301
@@ -12117,11 +12163,11 @@ Fr.
 113 400
 114 000
 
-19,94
-19,99
-20,04
-20,09
-20,15
+18,94
+19,00
+19,05
+19,10
+19,16
 
 9 501
 9 551
@@ -12159,11 +12205,11 @@ Fr.
 116 400
 117 000
 
-20,20
-20,25
-20,30
-20,35
-20,40
+19,19
+19,24
+19,29
+19,34
+19,39
 
 9 751
 9 801
@@ -12195,16 +12241,13 @@ Fr.
 119 400
 120 000
 
-20,45
-20,50
-20,55
-20,60
-20,64
+19,45
+19,50
+19,55
+19,58
+19,63
 
 23
-
-kein Kind
-%
 
 631.32
 
@@ -12214,6 +12257,10 @@ Fr.
 
 Jahreslohn brutto
 Fr.
+
+kein
+Kind
+%
 
 10 001
 10 051
@@ -12251,11 +12298,11 @@ Fr.
 122 400
 123 000
 
-20,70
-20,76
-20,82
-20,88
-20,94
+19,68
+19,75
+19,81
+19,88
+19,94
 
 10 251
 10 301
@@ -12293,11 +12340,11 @@ Fr.
 125 400
 126 000
 
-21,00
-21,06
-21,14
-21,20
-21,26
+19,98
+20,05
+20,11
+20,17
+20,23
 
 10 501
 10 551
@@ -12335,11 +12382,11 @@ Fr.
 128 400
 129 000
 
-21,31
-21,37
-21,43
-21,49
-21,54
+20,29
+20,35
+20,41
+20,45
+20,50
 
 10 751
 10 801
@@ -12377,11 +12424,11 @@ Fr.
 131 400
 132 000
 
-21,60
-21,66
-21,71
-21,77
-21,82
+20,56
+20,62
+20,68
+20,73
+20,79
 
 11 001
 11 051
@@ -12419,11 +12466,11 @@ Fr.
 134 400
 135 000
 
-21,88
-21,93
-21,99
-22,04
-22,09
+20,83
+20,88
+20,94
+20,99
+21,05
 
 11 251
 11 301
@@ -12461,11 +12508,11 @@ Fr.
 137 400
 138 000
 
-22,15
-22,20
-22,26
-22,33
-22,38
+21,11
+21,16
+21,22
+21,29
+21,34
 
 11 501
 11 551
@@ -12503,11 +12550,11 @@ Fr.
 140 400
 141 000
 
-22,43
-22,49
-22,54
-22,59
-22,64
+21,40
+21,45
+21,50
+21,56
+21,61
 
 11 751
 11 801
@@ -12545,11 +12592,11 @@ Fr.
 143 400
 144 000
 
-22,69
-22,74
-22,79
-22,85
-22,90
+21,66
+21,72
+21,77
+21,82
+21,87
 
 12 001
 12 051
@@ -12587,11 +12634,11 @@ Fr.
 146 400
 147 000
 
-22,95
-23,00
-23,05
-23,10
-23,15
+21,92
+21,97
+22,03
+22,08
+22,13
 
 12 251
 12 301
@@ -12629,24 +12676,21 @@ Fr.
 149 400
 150 000
 
-23,19
-23,24
-23,29
-23,36
-23,41
+22,18
+22,23
+22,28
+22,35
+22,40
 
 24
-
-kein Kind
-%
 
 631.32
 
 Quellensteuer – V
 
 TARIF H
-Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten.
+Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt
+zur Hauptsache bestreiten.
 Monatslohn brutto
 Fr.
 
@@ -12853,7 +12897,7 @@ Fr.
 0,00
 0,00
 0,00
-0,63
+0,62
 
 0,00
 0,00
@@ -12921,15 +12965,15 @@ Fr.
 17 400
 18 000
 
-0,61
+0,60
 0,58
-0,56
+0,55
 0,54
 0,52
 
 0,00
 0,58
-0,56
+0,55
 0,54
 0,52
 
@@ -12993,35 +13037,35 @@ Fr.
 20 400
 21 000
 
-0,51
-0,49
+0,50
 0,48
+0,47
 0,46
-0,45
+0,44
 
-0,51
-0,49
+0,50
 0,48
+0,47
 0,46
-0,45
+0,44
 
-0,51
-0,49
+0,50
 0,48
+0,47
 0,46
-0,45
-
-0,00
-0,49
-0,48
-0,46
-0,45
+0,44
 
 0,00
+0,48
+0,47
+0,46
+0,44
+
+0,00
 0,00
 0,00
 0,46
-0,45
+0,44
 
 0,00
 0,00
@@ -13065,37 +13109,37 @@ Fr.
 23 400
 24 000
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
 0,39
 
-0,44
+0,43
 0,42
 0,41
 0,40
@@ -13140,38 +13184,38 @@ Fr.
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 0,38
 0,37
 0,36
-0,36
 0,35
+0,34
 
 2 251
 2 301
@@ -13211,38 +13255,38 @@ Fr.
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 0,34
 0,33
-0,33
 0,32
+0,31
 0,31
 
 25
@@ -13308,37 +13352,37 @@ Fr.
 32 400
 33 000
 
-0,31
+0,30
 0,32
-0,35
-0,37
+0,34
+0,36
 0,39
 
-0,31
+0,30
 0,30
 0,29
 0,29
 0,28
 
-0,31
+0,30
 0,30
 0,29
 0,29
 0,28
 
-0,31
+0,30
 0,30
 0,29
 0,29
 0,28
 
-0,31
+0,30
 0,30
 0,29
 0,29
 0,28
 
-0,31
+0,30
 0,30
 0,29
 0,29
@@ -13383,34 +13427,34 @@ Fr.
 0,41
 0,43
 0,45
-0,47
-0,49
+0,46
+0,48
 
-0,28
 0,27
-0,27
-0,26
-0,26
-
-0,28
 0,27
 0,27
 0,26
 0,26
 
-0,28
 0,27
-0,27
-0,26
-0,26
-
-0,28
 0,27
 0,27
 0,26
 0,26
 
-0,28
+0,27
+0,27
+0,27
+0,26
+0,26
+
+0,27
+0,27
+0,27
+0,26
+0,26
+
+0,27
 0,27
 0,27
 0,26
@@ -13452,39 +13496,39 @@ Fr.
 38 400
 39 000
 
-0,51
-0,54
-0,58
-0,65
-0,71
+0,50
+0,53
+0,57
+0,64
+0,70
 
-0,26
 0,25
 0,25
 0,24
-0,24
-
-0,26
-0,25
-0,25
 0,24
 0,24
 
-0,26
 0,25
 0,25
 0,24
-0,24
-
-0,26
-0,25
-0,25
 0,24
 0,24
 
-0,26
 0,25
 0,25
+0,24
+0,24
+0,24
+
+0,25
+0,25
+0,24
+0,24
+0,24
+
+0,25
+0,25
+0,24
 0,24
 0,24
 
@@ -13524,40 +13568,40 @@ Fr.
 41 400
 42 000
 
-0,76
-0,83
-0,88
-0,95
-1,00
+0,75
+0,81
+0,86
+0,93
+0,99
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
 0,22
+0,22
 
-0,24
 0,23
 0,23
 0,23
+0,22
 0,22
 
 3 501
@@ -13596,41 +13640,41 @@ Fr.
 44 400
 45 000
 
-1,07
-1,13
-1,20
-1,26
-1,33
+1,06
+1,11
+1,18
+1,24
+1,31
 
 0,23
 0,25
 0,27
 0,29
-0,31
+0,30
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 0,22
-0,22
 0,21
 0,21
 0,21
+0,20
 
 3 751
 3 801
@@ -13668,40 +13712,40 @@ Fr.
 47 400
 48 000
 
-1,39
-1,47
-1,53
-1,64
-1,71
+1,37
+1,45
+1,51
+1,62
+1,68
 
 0,32
-0,34
-0,36
+0,33
+0,35
 0,37
-0,39
+0,38
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 0,20
 0,20
 0,20
-0,20
+0,19
 0,19
 
 4 001
@@ -13740,40 +13784,40 @@ Fr.
 50 400
 51 000
 
-1,83
-1,89
-2,01
-2,08
-2,21
+1,80
+1,86
+1,99
+2,05
+2,18
 
-0,41
-0,45
+0,40
+0,44
 0,49
 0,53
 0,58
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 0,19
 0,19
-0,19
-0,19
+0,18
+0,18
 0,18
 
 4 251
@@ -13812,39 +13856,39 @@ Fr.
 53 400
 54 000
 
-2,30
-2,41
-2,50
-2,61
-2,71
+2,27
+2,38
+2,47
+2,58
+2,67
 
 0,62
-0,68
-0,72
-0,78
-0,82
+0,67
+0,71
+0,77
+0,81
 
 0,18
 0,18
-0,18
 0,17
-0,17
-
-0,18
-0,18
-0,18
 0,17
 0,17
 
 0,18
 0,18
-0,18
+0,17
 0,17
 0,17
 
 0,18
 0,18
+0,17
+0,17
+0,17
+
 0,18
+0,18
+0,17
 0,17
 0,17
 
@@ -13884,17 +13928,17 @@ Fr.
 56 400
 57 000
 
-2,82
-2,91
-3,03
-3,12
-3,24
+2,78
+2,87
+2,99
+3,08
+3,20
 
-0,88
-0,93
-0,99
-1,06
-1,11
+0,87
+0,92
+0,98
+1,05
+1,10
 
 0,17
 0,18
@@ -13904,20 +13948,20 @@ Fr.
 
 0,17
 0,17
-0,17
-0,17
+0,16
+0,16
 0,16
 
 0,17
 0,17
-0,17
-0,17
+0,16
+0,16
 0,16
 
 0,17
 0,17
-0,17
-0,17
+0,16
+0,16
 0,16
 
 4 751
@@ -13956,41 +14000,41 @@ Fr.
 59 400
 60 000
 
-3,34
-3,46
-3,55
-3,67
-3,77
+3,29
+3,41
+3,51
+3,63
+3,72
 
-1,18
-1,23
-1,32
-1,38
-1,48
+1,16
+1,21
+1,31
+1,36
+1,46
 
-0,24
+0,23
 0,25
 0,26
-0,28
+0,27
 0,29
 
 0,16
 0,16
 0,16
-0,16
-0,16
+0,15
+0,15
 
 0,16
 0,16
 0,16
-0,16
-0,16
+0,15
+0,15
 
 0,16
 0,16
 0,16
-0,16
-0,16
+0,15
+0,15
 
 26
 
@@ -14055,23 +14099,23 @@ Fr.
 62 400
 63 000
 
-3,90
-4,00
-4,12
-4,22
-4,32
+3,84
+3,94
+4,06
+4,16
+4,27
 
-1,53
-1,64
-1,69
-1,80
-1,86
+1,51
+1,61
+1,67
+1,78
+1,83
 
 0,30
 0,31
 0,35
 0,39
-0,43
+0,42
 
 0,15
 0,15
@@ -14127,38 +14171,38 @@ Fr.
 65 400
 66 000
 
-4,39
-4,48
-4,56
-4,67
-4,72
+4,33
+4,42
+4,50
+4,61
+4,66
 
-1,97
-2,03
-2,14
-2,20
-2,32
+1,94
+2,00
+2,11
+2,17
+2,29
 
-0,47
-0,50
-0,55
-0,58
-0,63
+0,46
+0,49
+0,54
+0,57
+0,62
 
-0,15
-0,15
 0,14
 0,14
-0,14
-
-0,15
-0,15
 0,14
 0,14
 0,14
 
-0,15
-0,15
+0,14
+0,14
+0,14
+0,14
+0,14
+
+0,14
+0,14
 0,14
 0,14
 0,14
@@ -14199,41 +14243,41 @@ Fr.
 68 400
 69 000
 
-4,83
-4,88
-4,99
-5,03
-5,12
+4,76
+4,81
+4,92
+4,96
+5,05
 
-2,38
-2,50
-2,57
-2,69
-2,75
+2,35
+2,47
+2,53
+2,65
+2,72
 
-0,67
-0,72
-0,76
-0,81
-0,84
+0,66
+0,71
+0,75
+0,80
+0,83
 
 0,14
 0,14
 0,14
-0,16
+0,15
 0,17
 
 0,14
 0,14
 0,14
-0,14
-0,14
+0,13
+0,13
 
 0,14
 0,14
 0,14
-0,14
-0,14
+0,13
+0,13
 
 5 751
 5 801
@@ -14271,23 +14315,23 @@ Fr.
 71 400
 72 000
 
-5,19
-5,28
-5,35
-5,44
-5,51
+5,12
+5,21
+5,27
+5,36
+5,43
 
-2,88
-2,94
-3,00
-3,13
-3,19
+2,84
+2,90
+2,96
+3,08
+3,15
 
-0,89
-0,94
-0,98
-1,04
-1,11
+0,87
+0,93
+0,97
+1,03
+1,10
 
 0,18
 0,19
@@ -14343,23 +14387,23 @@ Fr.
 74 400
 75 000
 
-5,59
-5,64
-5,75
-5,80
-5,91
+5,51
+5,56
+5,67
+5,72
+5,83
 
-3,32
-3,39
-3,52
-3,59
-3,69
+3,28
+3,34
+3,48
+3,54
+3,64
 
-1,17
-1,24
-1,28
-1,37
-1,42
+1,15
+1,22
+1,27
+1,35
+1,40
 
 0,23
 0,24
@@ -14369,14 +14413,14 @@ Fr.
 
 0,13
 0,13
-0,13
-0,13
+0,12
+0,12
 0,12
 
 0,13
 0,13
-0,13
-0,13
+0,12
+0,12
 0,12
 
 6 251
@@ -14415,29 +14459,29 @@ Fr.
 77 400
 78 000
 
-5,96
+5,88
+5,98
+6,03
 6,07
-6,12
 6,15
-6,23
 
-3,73
-3,81
-3,87
-3,95
-4,02
+3,67
+3,76
+3,82
+3,90
+3,96
 
-1,51
-1,56
-1,66
-1,71
-1,79
+1,49
+1,54
+1,64
+1,69
+1,76
 
-0,34
+0,33
 0,36
-0,39
-0,43
-0,46
+0,38
+0,42
+0,45
 
 0,12
 0,12
@@ -14487,40 +14531,40 @@ Fr.
 80 400
 81 000
 
+6,21
 6,29
-6,37
-6,44
-6,52
-6,58
+6,35
+6,43
+6,49
 
-4,10
-4,16
-4,24
-4,28
-4,38
+4,04
+4,11
+4,18
+4,23
+4,32
 
-1,86
-1,94
-2,01
-2,10
-2,17
+1,83
+1,91
+1,98
+2,07
+2,14
 
-0,50
-0,53
-0,57
-0,60
-0,63
-
-0,12
-0,12
-0,12
-0,12
-0,12
+0,49
+0,52
+0,56
+0,59
+0,62
 
 0,12
 0,12
 0,12
+0,11
 0,12
+
+0,12
+0,12
+0,12
+0,11
 0,11
 
 6 751
@@ -14559,29 +14603,29 @@ Fr.
 83 400
 84 000
 
-6,63
-6,71
+6,54
+6,62
+6,68
 6,77
-6,86
-6,94
+6,85
 
-4,43
-4,53
-4,58
-4,68
-4,73
+4,37
+4,47
+4,52
+4,61
+4,66
 
-2,26
-2,33
-2,42
-2,48
-2,59
+2,23
+2,30
+2,38
+2,44
+2,55
 
-0,68
-0,71
-0,76
-0,80
-0,84
+0,67
+0,70
+0,75
+0,79
+0,83
 
 0,13
 0,14
@@ -14631,29 +14675,29 @@ Fr.
 86 400
 87 000
 
-7,03
-7,09
-7,19
+6,94
+7,00
+7,10
+7,15
 7,24
-7,34
 
+4,74
 4,80
-4,86
+4,88
 4,95
-5,01
-5,10
+5,03
 
-2,65
-2,76
-2,82
-2,93
-2,99
+2,61
+2,72
+2,78
+2,89
+2,95
 
-0,88
-0,94
-0,99
-1,05
-1,10
+0,87
+0,92
+0,98
+1,04
+1,09
 
 0,18
 0,19
@@ -14703,38 +14747,38 @@ Fr.
 89 400
 90 000
 
+7,33
 7,42
-7,52
+7,49
 7,58
-7,68
-7,76
+7,66
 
-5,16
-5,25
-5,29
-5,35
-5,40
+5,09
+5,18
+5,22
+5,28
+5,33
 
-3,05
-3,13
-3,18
+3,01
+3,09
+3,14
+3,22
 3,26
-3,31
 
-1,17
-1,23
-1,29
-1,35
-1,41
+1,15
+1,21
+1,28
+1,33
+1,40
 
 0,24
 0,26
-0,29
+0,28
 0,31
 0,34
 
-0,11
-0,11
+0,10
+0,10
 0,10
 0,10
 0,10
@@ -14802,35 +14846,35 @@ Fr.
 92 400
 93 000
 
-7,83
-7,91
-8,00
-8,07
-8,15
+7,72
+7,81
+7,90
+7,96
+8,04
 
-5,46
-5,51
-5,58
-5,63
-5,66
+5,39
+5,44
+5,50
+5,55
+5,59
 
-3,40
-3,43
-3,51
-3,57
-3,64
+3,35
+3,39
+3,46
+3,52
+3,59
 
-1,46
-1,55
-1,59
-1,68
-1,73
+1,44
+1,53
+1,57
+1,66
+1,71
 
-0,37
+0,36
 0,40
-0,43
+0,42
 0,45
-0,49
+0,48
 
 0,10
 0,10
@@ -14874,35 +14918,35 @@ Fr.
 95 400
 96 000
 
-8,21
-8,29
-8,33
-8,41
-8,46
+8,11
+8,19
+8,23
+8,30
+8,36
 
-5,73
-5,78
-5,84
-5,89
-5,96
+5,65
+5,70
+5,76
+5,81
+5,88
 
-3,70
+3,65
+3,72
 3,78
-3,83
-3,91
-3,95
+3,86
+3,89
 
-1,82
-1,87
-1,94
-2,01
-2,09
+1,80
+1,84
+1,92
+1,98
+2,06
 
-0,52
-0,56
-0,59
-0,63
-0,66
+0,51
+0,55
+0,58
+0,62
+0,65
 
 0,10
 0,11
@@ -14946,40 +14990,40 @@ Fr.
 98 400
 99 000
 
-8,54
-8,61
-8,69
-8,74
-8,82
+8,43
+8,50
+8,57
+8,63
+8,71
 
-6,00
-6,11
-6,14
-6,23
-6,31
+5,92
+6,02
+6,06
+6,15
+6,22
 
-4,04
-4,08
-4,17
-4,22
-4,31
+3,98
+4,03
+4,12
+4,16
+4,25
 
-2,16
-2,24
-2,31
-2,39
-2,44
+2,13
+2,21
+2,28
+2,36
+2,41
 
-0,69
-0,73
-0,76
-0,83
-0,86
+0,68
+0,72
+0,75
+0,81
+0,85
 
 0,14
 0,15
 0,16
-0,17
+0,16
 0,17
 
 8 251
@@ -15018,35 +15062,35 @@ Fr.
 101 400
 102 000
 
-8,86
-8,92
+8,74
+8,81
+8,88
+8,93
 9,00
-9,05
-9,11
 
-6,41
-6,49
-6,59
+6,32
+6,40
+6,50
+6,58
 6,67
-6,76
 
-4,36
-4,43
-4,49
+4,30
+4,37
+4,42
+4,50
 4,56
-4,62
 
-2,54
-2,60
+2,51
+2,56
+2,65
 2,69
-2,73
-2,81
+2,77
 
-0,93
-0,96
-1,03
-1,07
-1,13
+0,91
+0,95
+1,02
+1,05
+1,11
 
 0,18
 0,19
@@ -15090,35 +15134,35 @@ Fr.
 104 400
 105 000
 
-9,16
-9,23
+9,05
+9,11
+9,15
+9,20
 9,26
-9,31
-9,38
 
-6,82
-6,94
+6,73
+6,85
+6,91
 7,01
-7,11
-7,16
+7,06
 
+4,61
 4,67
-4,73
-4,78
-4,84
-4,87
+4,71
+4,77
+4,81
 
+2,81
 2,85
-2,88
+2,92
 2,96
-3,01
-3,08
+3,04
 
-1,18
-1,24
-1,29
-1,36
-1,41
+1,16
+1,22
+1,27
+1,34
+1,39
 
 0,28
 0,30
@@ -15162,40 +15206,40 @@ Fr.
 107 400
 108 000
 
+9,31
+9,38
 9,43
 9,50
 9,55
-9,62
-9,67
 
-7,26
-7,31
-7,39
-7,45
-7,54
+7,16
+7,22
+7,29
+7,36
+7,44
 
-4,92
-4,98
-5,03
-5,09
-5,14
+4,86
+4,91
+4,96
+5,02
+5,07
 
-3,13
-3,21
-3,25
-3,31
-3,36
+3,08
+3,16
+3,20
+3,27
+3,32
 
-1,47
-1,52
-1,60
-1,64
-1,72
+1,45
+1,49
+1,57
+1,62
+1,70
 
 0,40
-0,43
+0,42
 0,46
-0,49
+0,48
 0,52
 
 9 001
@@ -15234,41 +15278,41 @@ Fr.
 110 400
 111 000
 
+9,59
+9,66
 9,71
 9,78
 9,83
-9,90
-9,95
 
-7,61
-7,69
-7,76
-7,84
-7,88
+7,51
+7,59
+7,66
+7,74
+7,78
 
-5,20
-5,23
-5,28
-5,34
-5,45
+5,13
+5,16
+5,21
+5,27
+5,37
 
-3,43
-3,49
+3,39
+3,44
+3,51
 3,56
-3,61
-3,68
+3,63
 
-1,77
-1,86
-1,90
-1,97
-2,03
+1,75
+1,83
+1,88
+1,95
+2,01
 
-0,55
-0,58
-0,62
-0,65
-0,70
+0,54
+0,57
+0,61
+0,64
+0,69
 
 9 251
 9 301
@@ -15306,41 +15350,41 @@ Fr.
 113 400
 114 000
 
-10,02
-10,07
-10,11
-10,18
-10,23
+9,90
+9,95
+9,99
+10,05
+10,10
 
-7,99
-8,04
-8,14
-8,19
-8,29
+7,88
+7,93
+8,03
+8,08
+8,18
 
-5,49
-5,60
-5,66
-5,76
-5,80
+5,42
+5,52
+5,58
+5,69
+5,72
 
-3,74
-3,80
-3,85
-3,93
-3,97
+3,69
+3,75
+3,79
+3,88
+3,92
 
-2,11
-2,17
-2,25
-2,32
-2,38
+2,08
+2,15
+2,22
+2,29
+2,35
 
-0,73
-0,79
-0,82
-0,85
-0,91
+0,72
+0,78
+0,81
+0,84
+0,90
 
 9 501
 9 551
@@ -15378,41 +15422,41 @@ Fr.
 116 400
 117 000
 
-10,29
-10,35
-10,41
-10,46
-10,53
+10,17
+10,22
+10,28
+10,33
+10,40
 
+8,23
+8,30
 8,34
-8,41
-8,45
-8,51
-8,57
+8,40
+8,46
 
-5,91
-5,95
-6,06
-6,12
-6,21
+5,83
+5,87
+5,98
+6,04
+6,13
 
-4,06
+4,00
+4,05
 4,10
-4,16
-4,19
-4,24
+4,14
+4,18
 
-2,42
+2,38
+2,45
 2,49
-2,52
+2,56
 2,60
-2,63
 
-0,95
-1,01
-1,05
-1,11
-1,15
+0,93
+1,00
+1,03
+1,10
+1,13
 
 9 751
 9 801
@@ -15444,41 +15488,41 @@ Fr.
 119 400
 120 000
 
-10,56
-10,61
-10,68
-10,73
-10,79
+10,43
+10,48
+10,55
+10,60
+10,66
 
-8,63
-8,69
-8,75
-8,81
-8,86
+8,52
+8,58
+8,64
+8,70
+8,74
 
-6,26
-6,36
-6,41
-6,51
-6,58
+6,18
+6,27
+6,32
+6,43
+6,49
 
-4,29
-4,34
-4,39
-4,44
-4,49
+4,24
+4,28
+4,33
+4,38
+4,43
 
+2,67
 2,71
-2,75
-2,82
+2,78
+2,81
 2,85
-2,89
 
-1,20
-1,25
-1,31
-1,36
-1,43
+1,19
+1,24
+1,29
+1,35
+1,41
 
 28
 
@@ -15513,11 +15557,17 @@ Fr.
 10 151
 10 201
 
-– 10 050
-– 10 100
-– 10 150
-– 10 200
-– 10 250
+–
+–
+–
+–
+–
+
+10 050
+10 100
+10 150
+10 200
+10 250
 
 120 001
 120 601
@@ -15537,41 +15587,41 @@ Fr.
 122 400
 123 000
 
-10,84
-10,91
-10,94
-10,99
-11,06
+10,71
+10,77
+10,81
+10,86
+10,92
 
+8,80
+8,86
 8,91
-8,97
+8,98
 9,03
-9,09
-9,14
 
-6,68
-6,73
-6,83
-6,90
-6,98
+6,59
+6,64
+6,74
+6,81
+6,89
 
-4,54
-4,58
-4,63
-4,68
-4,73
+4,48
+4,51
+4,57
+4,61
+4,67
 
+2,92
 2,96
-3,00
+3,04
 3,08
-3,12
-3,19
+3,15
 
-1,48
-1,54
-1,58
-1,66
-1,70
+1,46
+1,52
+1,56
+1,63
+1,68
 
 10 251
 10 301
@@ -15579,11 +15629,17 @@ Fr.
 10 401
 10 451
 
-– 10 300
-– 10 350
-– 10 400
-– 10 450
-– 10 500
+–
+–
+–
+–
+–
+
+10 300
+10 350
+10 400
+10 450
+10 500
 
 123 001
 123 601
@@ -15603,41 +15659,41 @@ Fr.
 125 400
 126 000
 
-11,11
-11,18
-11,23
-11,30
-11,35
+10,97
+11,04
+11,10
+11,16
+11,21
 
-9,21
-9,26
-9,31
-9,37
-9,42
+9,09
+9,14
+9,19
+9,25
+9,30
 
-7,05
-7,16
-7,22
-7,32
-7,39
+6,96
+7,06
+7,12
+7,23
+7,29
 
-4,78
-4,90
-4,94
-4,98
-5,09
+4,71
+4,83
+4,87
+4,91
+5,03
 
-3,23
-3,29
-3,34
+3,18
+3,25
+3,30
+3,36
 3,41
-3,46
 
-1,78
-1,82
-1,91
-1,95
-2,03
+1,76
+1,80
+1,88
+1,92
+2,01
 
 10 501
 10 551
@@ -15645,11 +15701,17 @@ Fr.
 10 651
 10 701
 
-– 10 550
-– 10 600
-– 10 650
-– 10 700
-– 10 750
+–
+–
+–
+–
+–
+
+10 550
+10 600
+10 650
+10 700
+10 750
 
 126 001
 126 601
@@ -15669,41 +15731,41 @@ Fr.
 128 400
 129 000
 
-11,39
-11,46
-11,51
-11,58
-11,63
+11,25
+11,32
+11,37
+11,44
+11,49
 
-9,49
-9,54
-9,60
-9,65
-9,69
+9,37
+9,42
+9,48
+9,53
+9,57
 
-7,50
-7,54
-7,65
-7,70
-7,76
+7,40
+7,44
+7,55
+7,60
+7,66
 
-5,14
-5,26
-5,30
-5,42
-5,47
+5,07
+5,19
+5,23
+5,35
+5,40
 
+3,48
 3,53
-3,58
-3,64
+3,60
+3,63
 3,68
-3,73
 
-2,08
-2,14
-2,18
-2,24
-2,28
+2,05
+2,11
+2,15
+2,21
+2,25
 
 10 751
 10 801
@@ -15711,11 +15773,17 @@ Fr.
 10 901
 10 951
 
-– 10 800
-– 10 850
-– 10 900
-– 10 950
-– 11 000
+–
+–
+–
+–
+–
+
+10 800
+10 850
+10 900
+10 950
+11 000
 
 129 001
 129 601
@@ -15735,41 +15803,41 @@ Fr.
 131 400
 132 000
 
-11,69
-11,74
-11,78
-11,85
-11,90
+11,55
+11,60
+11,64
+11,71
+11,76
 
-9,76
-9,81
-9,87
-9,92
-9,99
+9,63
+9,68
+9,75
+9,80
+9,86
 
-7,82
-7,88
-7,93
-8,00
-8,04
+7,72
+7,78
+7,83
+7,90
+7,94
 
-5,58
-5,61
-5,70
-5,75
-5,85
+5,50
+5,53
+5,63
+5,67
+5,77
 
+3,72
 3,77
-3,82
+3,81
 3,87
-3,92
-3,96
+3,91
 
-2,34
-2,38
-2,43
-2,47
-2,54
+2,31
+2,35
+2,40
+2,44
+2,50
 
 11 001
 11 051
@@ -15777,11 +15845,17 @@ Fr.
 11 151
 11 201
 
-– 11 050
-– 11 100
-– 11 150
-– 11 200
-– 11 250
+–
+–
+–
+–
+–
+
+11 050
+11 100
+11 150
+11 200
+11 250
 
 132 001
 132 601
@@ -15801,41 +15875,41 @@ Fr.
 134 400
 135 000
 
-11,96
+11,82
+11,86
+11,91
+11,95
 12,00
-12,05
-12,09
-12,14
 
-10,04
-10,11
+9,91
+9,98
+10,02
+10,08
 10,15
-10,21
-10,28
 
-8,09
-8,16
-8,21
-8,28
-8,33
+7,99
+8,05
+8,10
+8,17
+8,22
 
-5,89
-5,99
-6,04
-6,14
-6,20
+5,81
+5,91
+5,96
+6,05
+6,12
 
-4,00
-4,05
+3,94
+3,99
+4,04
 4,09
-4,14
-4,19
+4,13
 
-2,57
+2,54
+2,60
 2,64
-2,68
+2,71
 2,74
-2,78
 
 11 251
 11 301
@@ -15843,11 +15917,17 @@ Fr.
 11 401
 11 451
 
-– 11 300
-– 11 350
-– 11 400
-– 11 450
-– 11 500
+–
+–
+–
+–
+–
+
+11 300
+11 350
+11 400
+11 450
+11 500
 
 135 001
 135 601
@@ -15867,41 +15947,41 @@ Fr.
 137 400
 138 000
 
-12,18
-12,23
-12,27
-12,32
-12,36
+12,04
+12,08
+12,12
+12,17
+12,21
 
-10,35
-10,40
-10,47
-10,52
-10,59
+10,22
+10,27
+10,34
+10,39
+10,46
 
-8,39
-8,44
+8,28
+8,33
+8,40
+8,45
 8,51
-8,56
-8,62
 
-6,31
-6,37
-6,48
-6,55
-6,66
+6,22
+6,29
+6,40
+6,46
+6,57
 
-4,24
+4,18
+4,22
 4,28
 4,34
-4,40
-4,51
+4,45
 
+2,81
 2,85
-2,89
+2,92
 2,96
-3,00
-3,07
+3,03
 
 11 501
 11 551
@@ -15909,11 +15989,17 @@ Fr.
 11 651
 11 701
 
-– 11 550
-– 11 600
-– 11 650
-– 11 700
-– 11 750
+–
+–
+–
+–
+–
+
+11 550
+11 600
+11 650
+11 700
+11 750
 
 138 001
 138 601
@@ -15933,41 +16019,41 @@ Fr.
 140 400
 141 000
 
-12,41
-12,45
-12,50
-12,54
-12,59
+12,26
+12,30
+12,35
+12,39
+12,44
 
-10,64
-10,71
-10,76
-10,83
-10,88
+10,51
+10,57
+10,63
+10,69
+10,74
 
-8,67
-8,74
-8,79
-8,87
-8,93
+8,56
+8,63
+8,68
+8,75
+8,82
 
-6,72
-6,83
-6,90
-7,01
-7,07
+6,63
+6,74
+6,81
+6,92
+6,98
 
-4,56
-4,67
-4,73
-4,85
-4,89
+4,49
+4,61
+4,66
+4,78
+4,82
 
-3,11
-3,18
-3,22
-3,29
-3,33
+3,06
+3,13
+3,17
+3,24
+3,28
 
 11 751
 11 801
@@ -15975,11 +16061,17 @@ Fr.
 11 901
 11 951
 
-– 11 800
-– 11 850
-– 11 900
-– 11 950
-– 12 000
+–
+–
+–
+–
+–
+
+11 800
+11 850
+11 900
+11 950
+12 000
 
 141 001
 141 601
@@ -15999,41 +16091,41 @@ Fr.
 143 400
 144 000
 
-12,63
-12,68
-12,75
-12,79
-12,84
+12,48
+12,53
+12,60
+12,64
+12,69
 
-10,94
-10,99
-11,05
-11,09
-11,14
+10,81
+10,86
+10,92
+10,96
+11,00
 
+8,87
+8,94
 8,99
-9,05
+9,06
 9,11
-9,17
-9,23
 
-7,18
-7,24
-7,30
-7,36
-7,41
+7,09
+7,15
+7,20
+7,26
+7,31
 
-5,01
-5,06
-5,16
-5,20
-5,31
+4,94
+4,99
+5,09
+5,13
+5,23
 
+3,33
 3,37
-3,41
+3,42
 3,47
-3,52
-3,56
+3,51
 
 12 001
 12 051
@@ -16041,11 +16133,17 @@ Fr.
 12 151
 12 201
 
-– 12 050
-– 12 100
-– 12 150
-– 12 200
-– 12 250
+–
+–
+–
+–
+–
+
+12 050
+12 100
+12 150
+12 200
+12 250
 
 144 001
 144 601
@@ -16065,41 +16163,41 @@ Fr.
 146 400
 147 000
 
-12,88
-12,93
-12,97
-13,02
-13,06
+12,72
+12,78
+12,82
+12,87
+12,90
 
+11,04
+11,10
+11,14
 11,18
-11,23
-11,27
-11,32
-11,36
+11,22
 
+9,17
+9,23
 9,29
 9,35
 9,41
-9,46
-9,53
 
-7,47
-7,55
-7,60
-7,66
-7,71
+7,38
+7,45
+7,50
+7,56
+7,61
 
-5,35
-5,46
-5,50
-5,60
-5,65
+5,28
+5,39
+5,42
+5,53
+5,57
 
-3,61
+3,56
+3,60
 3,65
-3,70
+3,69
 3,74
-3,79
 
 12 251
 12 301
@@ -16107,11 +16205,17 @@ Fr.
 12 401
 12 451
 
-– 12 300
-– 12 350
-– 12 400
-– 12 450
-– 12 500
+–
+–
+–
+–
+–
+
+12 300
+12 350
+12 400
+12 450
+12 500
 
 147 001
 147 601
@@ -16131,40 +16235,40 @@ Fr.
 149 400
 150 000
 
-13,11
-13,15
-13,20
-13,24
-13,29
+12,95
+12,99
+13,04
+13,08
+13,13
 
-11,41
+11,28
+11,34
+11,38
+11,43
 11,48
-11,52
-11,57
-11,62
 
+9,46
+9,53
 9,58
-9,65
-9,70
-9,76
-9,84
+9,64
+9,72
 
-7,77
-7,83
-7,89
-7,94
-8,01
+7,67
+7,72
+7,79
+7,84
+7,91
 
-5,76
-5,79
-5,90
-5,96
-6,07
+5,68
+5,72
+5,82
+5,88
+5,99
 
+3,78
 3,83
-3,88
+3,87
 3,92
-3,97
-4,01
+3,96
 
 29
