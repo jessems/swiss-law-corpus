@@ -4,8 +4,8 @@ sr: "672.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163"
 title: "Ordonnance du 22 août 1967 relative à l'imputation d'impôts étrangers prélevés à la source"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1129_1169_1163/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1967-1129_1169_1163-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordonnance <br>relative à l’imputation d’impôts étrangers prélevés à la source **<sup>[^1]</sup>**
 
-du 22 août 1967 (Etat le 1<sup>er</sup> janvier 2020)
+du 22 août 1967 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 1 et 2, al. 1, let. e, f et g, de la loi fédérale du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^2],[^3]
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^2],[^3]
 
 arrête:
 
@@ -256,22 +256,9 @@ Le montant des impôts étrangers prélevés à la source et imputables est rép
 
 La revision et la rectification des décisions sur l’imputation d’impôts étrangers prélevés à la source se règlent d’après les art. 59 et 60 de la loi sur l’impôt anticipé[^45].
 
-# V. Dispositions pénales
+# V. …
 
 ###### Art. 23[^46]
-
-<sup>1</sup> Celui qui, intentionnellement ou par négligence, à son propre avantage ou à celui d’un tiers, obtient une imputation d’impôts étrangers prélevés à la source injustifiée est puni conformément à l’art. 61 de la loi sur l’impôt anticipé[^47].
-
-<sup>2</sup> Celui qui, sans remplir les conditions de l’al. 1,
-
-- a. a, dans une demande d’imputation d’impôts étrangers prélevés à la source, donné des indications inexactes ou celé des faits importants ou présenté des pièces justificatives inexactes sur des faits importants,
-- b. a, en qualité de requérant, donné des renseignements inexacts,
-- c. a fait valoir des droits qui ne lui appartiennent pas ou qui ont déjà été satisfaits,
-- d. a rendu plus difficile, empêché ou rendu impossible l’exécution régulière d’un examen des livres ou d’autres contrôles officiels,
-
-est puni conformément à l’art. 62 de la loi sur l’impôt anticipé.
-
-<sup>3</sup> Au surplus, les dispositions des art. 64 et 67 de la loi sur l’impôt anticipé sont applicables par analogie aux infractions.
 
 # VI. Dispositions finales
 
@@ -279,9 +266,9 @@ est puni conformément à l’art. 62 de la loi sur l’impôt anticipé.
 
 ###### Art. 24
 
-<sup>1</sup> Le DFF[^48] édicte les dispositions de procédure nécessaires pour l’imputation d’impôts étrangers prélevés à la source.
+<sup>1</sup> Le DFF[^47] édicte les dispositions de procédure nécessaires pour l’imputation d’impôts étrangers prélevés à la source.
 
-<sup>2</sup> En particulier, il approuve les tarifs cantonaux qui sont applicables aux personnes physiques (art. 9, al. 2) et publie la liste des taux d’impôts perçus en vertu d’une convention dans les États contractants et pour lesquels l’imputation d’impôts étrangers prélevés à la source peut être demandée.[^49]
+<sup>2</sup> En particulier, il approuve les tarifs cantonaux qui sont applicables aux personnes physiques (art. 9, al. 2) et publie la liste des taux d’impôts perçus en vertu d’une convention dans les États contractants et pour lesquels l’imputation d’impôts étrangers prélevés à la source peut être demandée.[^48]
 
 ## 2. Entrée en vigueur
 
@@ -291,11 +278,11 @@ est puni conformément à l’art. 62 de la loi sur l’impôt anticipé.
 
 <sup>2</sup> Elle est applicable aux revenus qui sont échus après le 31 décembre 1966, sauf le cas où une convention prévoit expressément le dégrèvement (art. 1) pour des revenus échus postérieurement à cette date.
 
-<sup>3</sup> …[^50]
+<sup>3</sup> …[^49]
 
-# Disposition finale de la modification du 7 décembre 1981[^51]
+# Disposition finale de la modification du 7 décembre 1981[^50]
 
-# Dispositions finales de la modification du 9 mars 2001[^52]
+# Dispositions finales de la modification du 9 mars 2001[^51]
 
 II
 
@@ -307,17 +294,17 @@ III
 
 <sup>2</sup> Elle entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2001.
 
-# Dispositions transitoires de la modification du 15 octobre 2008[^53]
+# Dispositions transitoires de la modification du 15 octobre 2008[^52]
 
 La présente modification s’applique aux revenus échus après le 31 décembre 2008.
 
-# Disposition transitoire relative à la modification du 13 novembre 2019[^54]
+# Disposition transitoire relative à la modification du 13 novembre 2019[^53]
 
 La présente modification s’applique aux revenus arrivant à échéance après le 31 décembre 2019.
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
 [^2]: RS 672.2
-[^3]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^3]: Nouvelle teneur selon le ch. II 1 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
 [^5]: Introduit par le ch. I de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
 [^6]: Nouvelle expression selon le ch. I al. 1 de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873). Il a été tenu compte de cette mod. dans tout le texte.
@@ -360,12 +347,11 @@ La présente modification s’applique aux revenus arrivant à échéance après
 [^43]: RS 642.11
 [^44]: RS 642.21
 [^45]: RS 642.21
-[^46]: Nouvelle teneur selon le ch. I de l’ACF du 25 nov. 1974, en vigueur depuis le 1er janv. 1975 (RO 1974 1958).
-[^47]: RS 642.21
-[^48]: Nouvelle expression selon le ch. I al. 4 de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
-[^50]: Abrogé par l’art. 12 de l’O du 7 fév. 1973 relative à la convention germano-suisse de double imposition, avec effet au 1er mars 1973 (RO 1973 294).
-[^51]: RO 1981 1996. Abrogée par le ch. IV 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^52]: RO 2001 1060
-[^53]: RO 2008 5073
-[^54]: RO 2019 3873
+[^46]: Abrogé par le ch. II 1 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, avec effet au 1er janv. 2022 (RO 2021 704).
+[^47]: Nouvelle expression selon le ch. I al. 4 de l’O du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3873).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 1060).
+[^49]: Abrogé par l’art. 12 de l’O du 7 fév. 1973 relative à la convention germano-suisse de double imposition, avec effet au 1er mars 1973 (RO 1973 294).
+[^50]: RO 1981 1996. Abrogée par le ch. IV 16 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^51]: RO 2001 1060
+[^52]: RO 2008 5073
+[^53]: RO 2019 3873
