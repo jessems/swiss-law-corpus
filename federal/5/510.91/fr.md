@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA)"
 short: "LSIA"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20170901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-823-20170901-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-823-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les systèmes d’information de l’armée**<sup>[^1]∗<
 
 (LSIA)
 
-du 3 octobre 2008 (Etat le 1<sup>er</sup> septembre 2017)
+du 3 octobre 2008 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -48,7 +48,7 @@ La présente loi règle le traitement des données sensibles et des profils de l
 Les services et personnes visés à l’art. 1, al. 1, peuvent, pour accomplir leurs tâches légales ou contractuelles:
 
 - a. traiter des données, et en particulier les rendre accessibles en ligne, dans la mesure où la présente loi ou une autre loi fédérale le prévoit expressément;
-- b. utiliser le numéro d’assuré de l’assurance vieillesse et survivants (numéro d’assuré AVS) prévu dans la loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants[^5];
+- b. utiliser le numéro AVS[^5] prévu dans la loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants[^6];
 - c. communiquer sous forme électronique les données, pour autant qu’un niveau de protection adéquat contre tout traitement non autorisé soit assuré.
 
 <sup>2</sup> Les services et personnes auprès desquels les données peuvent être collectées sont tenus de les communiquer gratuitement.
@@ -59,7 +59,7 @@ Les services et personnes visés à l’art. 1, al. 1, peuvent, pour accomplir l
 
 <sup>5</sup> Les images qui montrent des personnes en service militaire clairement identifiables ne peuvent être publiées qu’avec leur consentement écrit.
 
-###### Art. 2a[^6] Traitement des données biométriques
+###### Art. 2a[^7] Traitement des données biométriques
 
 <sup>1</sup>
 
@@ -102,7 +102,7 @@ Le Conseil fédéral peut regrouper, remplacer ou supprimer des systèmes d’in
 
 ###### Art. 7 Traitement des données aux fins de contrôle interne et de travaux sur les systèmes d’information
 
-<sup>1</sup> Les services de contrôle internes à l’armée ou à l’administration, ainsi que les services et personnes[^7] internes à l’armée ou à l’administration chargés de vérifier l’application des dispositions sur la protection des données, peuvent traiter des données pour accomplir leurs tâches de contrôle.
+<sup>1</sup> Les services de contrôle internes à l’armée ou à l’administration, ainsi que les services et personnes[^8] internes à l’armée ou à l’administration chargés de vérifier l’application des dispositions sur la protection des données, peuvent traiter des données pour accomplir leurs tâches de contrôle.
 
 <sup>2</sup> Les personnes chargées de la maintenance, de la gestion et de la programmation ne peuvent traiter des données que si elles sont absolument nécessaires à l’accomplissement de leurs tâches et que la sécurité des données est garantie. Il ne doit en résulter aucune modification des données.
 
@@ -136,18 +136,18 @@ Il est interdit de traiter les données sur:
 
 Les profils de la personnalité ne peuvent être conservés au-delà de:
 
-- a. la libération de l’obligation de servir dans l’armée[^8];
+- a. la libération de l’obligation de servir dans l’armée[^9];
 - b. un délai de cinq ans à compter de la fin de l’engagement auprès du Groupement Défense.
 
 # Chapitre 2 Systèmes d’information sur le personnel
 
-## Section 1 Système d’information sur le personnel de l’armée et de la protection civile[^9]
+## Section 1 Système d’information sur le personnel de l’armée et de la protection civile[^10]
 
-###### Art. 12[^10] Organe responsable
+###### Art. 12[^11] Organe responsable
 
 Le Groupement Défense exploite le Système d’information sur le personnel de l’armée et de la protection civile (SIPA).
 
-###### Art. 13[^11] But
+###### Art. 13[^12] But
 
 Le SIPA sert à l’accomplissement des tâches suivantes:
 
@@ -165,7 +165,7 @@ Le SIPA sert à l’accomplissement des tâches suivantes:
 - l. empêcher une utilisation abusive de l’arme personnelle;
 - m. sélectionner les cadres, contrôler la procédure régissant les qualifications et les mutations et contrôler les promotions et les nominations à l’armée et à la protection civile.
 
-###### Art. 14[^12] Données
+###### Art. 14[^13] Données
 
 <sup>1</sup>
 
@@ -183,7 +183,7 @@ Le SIPA contient les données ci-après sur les conscrits, les personnes astrein
 - j. les données fournies volontairement par la personne concernée;
 - k. les données destinées au service responsable des militaires décédés ou disparus;
 - l. les données sur la remise et la reprise des armes personnelles et des armes en prêt ainsi que les décisions relatives à leur reprise préventive et à leur retrait;
-- m. les données sur les procédures pénales menées contre des militaires ou des conscrits et les annonces visées à l’art. 113, al. 7 et 8, de la loi du 3 février 1995 sur l’armée (LAAM)[^13] si des signes ou des indices sérieux laissent présumer que la personne concernée pourrait utiliser son arme personnelle de manière dangereuse, pour elle-même ou pour un tiers.
+- m. les données sur les procédures pénales menées contre des militaires ou des conscrits et les annonces visées à l’art. 113, al. 7 et 8, de la loi du 3 février 1995 sur l’armée (LAAM)[^14] si des signes ou des indices sérieux laissent présumer que la personne concernée pourrait utiliser son arme personnelle de manière dangereuse, pour elle-même ou pour un tiers.
 
 <sup>2</sup>
 
@@ -213,10 +213,10 @@ Il contient les données ci-après sur les personnes astreintes au service de pr
 
 <sup>1</sup>
 
-Le Groupement Défense, les commandants d’arrondissement ainsi que les services fédéraux et cantonaux chargés de la protection civile collectent les données destinées à être versées au SIPA auprès des services et personnes suivants:[^14]
+Le Groupement Défense, les commandants d’arrondissement ainsi que les services fédéraux et cantonaux chargés de la protection civile collectent les données destinées à être versées au SIPA auprès des services et personnes suivants:[^15]
 
 - a. la personne concernée ou ses représentants légaux;
-- b.[^15] les autorités responsables des registres des habitants en vertu de la loi du 23 juin 2006 sur l’harmonisation de registres[^16];
+- b.[^16] les autorités responsables des registres des habitants en vertu de la loi du 23 juin 2006 sur l’harmonisation de registres[^17];
 - c. les commandements militaires;
 - d. les services fédéraux et cantonaux compétents;
 - e. les autorités pénales civiles ou militaires et les autorités chargées du contentieux administratif;
@@ -227,57 +227,57 @@ Le Groupement Défense, les commandants d’arrondissement ainsi que les service
 
 Le SIPA peut être mis en réseau avec les systèmes d’information fédéraux et cantonaux suivants de manière que les services et personnes compétents puissent transférer d’un système à un autre les données dont l’enregistrement est autorisé dans les deux systèmes:
 
-- a. les systèmes de gestion des cours (art. 72, al. 1<sup>bis</sup>, de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^17]);
+- a. les systèmes de gestion des cours (art. 72, al. 1<sup>bis</sup>, de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^18]);
 - b. les systèmes d’information cantonaux utilisés pour les contrôles, la comptabilité et l’alarme dans le cadre de la protection civile;
-- c. les systèmes d’information des communes et des administrations militaires cantonales.[^18]
+- c. les systèmes d’information des communes et des administrations militaires cantonales.[^19]
 
-<sup>3</sup> Le SIPA peut également être mis en réseau avec le registre central des prestations en cours (art. 71, al. 4, let. b, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^19]) de manière que les services et personnes compétents puissent transférer du SIPA à ce registre des données dont l’enregistrement est autorisé dans le registre.[^20]
+<sup>3</sup> Le SIPA peut également être mis en réseau avec le registre central des prestations en cours (art. 71, al. 4, let. b, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^20]) de manière que les services et personnes compétents puissent transférer du SIPA à ce registre des données dont l’enregistrement est autorisé dans le registre.[^21]
 
 ###### Art. 16 Communication des données
 
 <sup>1</sup>
 
-Le Groupement Défense donne accès en ligne aux données du SIPA aux services suivants:[^21]
+Le Groupement Défense donne accès en ligne aux données du SIPA aux services suivants:[^22]
 
 - a. les autorités militaires;
 - b. les commandements militaires;
-- b<sup>bis</sup>.[^22] les services chargés du recrutement;
+- b<sup>bis</sup>.[^23] les services chargés du recrutement;
 - c. les services fédéraux et cantonaux chargés de la perception de la taxe d’exemption de l’obligation de servir;
 - d. la justice militaire;
-- e. l’Office fédéral du service civil (CIVI)[^23];
-- f.[^24] les services fédéraux et les services cantonaux chargés de la protection civile;
-- g.[^25] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
-- h.[^26] la Centrale de compensation, pour empêcher les abus en matière de régime des allocations pour perte de gain;
-- i.[^27] le Service de renseignement de la Confédération, en vue d’identifier les personnes qui, sur la base de renseignements sur les menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let*.*a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^28] pourraient également représenter une menace pour la sécurité de l’armée;
-- j.[^29] l’assurance militaire, lorsque ces données sont nécessaires au traitement des cas d’assurance.
+- e. l’Office fédéral du service civil (CIVI)[^24];
+- f.[^25] les services fédéraux et les services cantonaux chargés de la protection civile;
+- g.[^26] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
+- h.[^27] la Centrale de compensation, pour empêcher les abus en matière de régime des allocations pour perte de gain;
+- i.[^28] le Service de renseignement de la Confédération, en vue d’identifier les personnes qui, sur la base de renseignements sur les menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let*.*a, de la loi fédérale du 25 septembre 2015 sur le renseignement[^29] pourraient également représenter une menace pour la sécurité de l’armée;
+- j.[^30] l’assurance militaire, lorsque ces données sont nécessaires au traitement des cas d’assurance.
 
-<sup>1bis</sup> La Centrale de compensation peut communiquer les données visées à l’al. 1, let. h, aux caisses de compensation de l’AVS compétentes.[^30]
+<sup>1bis</sup> La Centrale de compensation peut communiquer les données visées à l’al. 1, let. h, aux caisses de compensation de l’AVS compétentes.[^31]
 
 <sup>2</sup>
 
-Le Groupement Défense ainsi que les services fédéraux et cantonaux chargés de la protection civile communiquent les données du SIPA relevant de leur domaine aux services et personnes suivants:[^31]
+Le Groupement Défense ainsi que les services fédéraux et cantonaux chargés de la protection civile communiquent les données du SIPA relevant de leur domaine aux services et personnes suivants:[^32]
 
 - a.
   les autorités d’instruction ou de poursuite pénales, dans les cas suivants:
   - 1. ces données sont nécessaires à l’instruction et la gravité ou le caractère du délit en justifient la communication,
-  - 2.[^32] une infraction soumise à la juridiction civile a été commise durant le service militaire ou le service de protection civile;
-- b.[^33] …
-- c. l’Administration fédérale des douanes, lorsque ces données sont nécessaires à l’engagement de militaires dans des missions de soutien;
+  - 2.[^33] une infraction soumise à la juridiction civile a été commise durant le service militaire ou le service de protection civile;
+- b.[^34] …
+- c.[^35] l’Office fédéral de la douane et de la sécurité des frontières, lorsque ces données sont nécessaires à l’engagement de militaires dans des missions de soutien;
 - d. des tiers, lorsque ces données sont nécessaires à l’accomplissement de leurs tâches légales ou contractuelles.
 
 <sup>3</sup>
 
-Le Groupement Défense communique les données ci-après du SIPA aux services et personnes suivants:[^34]
+Le Groupement Défense communique les données ci-après du SIPA aux services et personnes suivants:[^36]
 
 - a. les associations militaires et les sociétés de tir: l’adresse, le grade et l’incorporation des personnes astreintes au service militaire, pour le recrutement de membres ou la souscription d’abonnements, ainsi que pour les activités hors du service;
 - b. les médias: le nom, le grade et l’incorporation en cas de promotion ou de nomination;
-- c.[^35] le service fédéral chargé du casier judiciaire: l’identité des personnes visées par la communication prévue à l’art. 367, al. 2<sup>quater</sup>, du code pénal[^36];
-- d. le service compétent chargé du marquage des uniformes et du matériel personnel: le nom et le prénom, ainsi que, pour le matériel personnel, le numéro d’assuré AVS;
-- e.[^37] l’Office central des armes et les autorités cantonales compétentes: la décision attestant l’existence de motifs qui s’opposent à la remise d’une arme personnelle ou justifient sa reprise préventive ou son retrait.
+- c.[^37] le service fédéral chargé du casier judiciaire: l’identité des personnes visées par la communication prévue à l’art. 367, al. 2<sup>quater</sup>, du code pénal[^38];
+- d. le service compétent chargé du marquage des uniformes et du matériel personnel: le nom et le prénom, ainsi que, pour le matériel personnel, le numéro AVS;
+- e.[^39] l’Office central des armes et les autorités cantonales compétentes: la décision attestant l’existence de motifs qui s’opposent à la remise d’une arme personnelle ou justifient sa reprise préventive ou son retrait.
 
-<sup>3bis</sup> La communication des données visées à l’al. 3, let. e, à la banque de données visée à l’art. 32*a*, al. 1, let. d, de la loi du 20 juin 1997 sur les armes (LArm)[^38] est effectuée par le Système d’information pour la gestion intégrée des ressources (PSN).[^39]
+<sup>3bis</sup> La communication des données visées à l’al. 3, let. e, à la banque de données visée à l’art. 32*a*, al. 1, let. d, de la loi du 20 juin 1997 sur les armes (LArm)[^40] est effectuée par le Système d’information pour la gestion intégrée des ressources (PSN).[^41]
 
-<sup>4</sup> Les militaires peuvent faire interdire en tout temps la communication des données visées à l’al. 3, let. a et b, en déposant une déclaration écrite auprès du Groupement Défense.[^40]
+<sup>4</sup> Les militaires peuvent faire interdire en tout temps la communication des données visées à l’al. 3, let. a et b, en déposant une déclaration écrite auprès du Groupement Défense.[^42]
 
 ###### Art. 17 Conservation des données
 
@@ -285,11 +285,11 @@ Le Groupement Défense communique les données ci-après du SIPA aux services et
 
 Les données du SIPA relatives à des infractions, des décisions ou des mesures pénales peuvent être conservées si elles ont fondé:
 
-- a.[^41] une décision de non-recrutement, d’exclusion ou de dégradation au sens de la LAAM[^42];
+- a.[^43] une décision de non-recrutement, d’exclusion ou de dégradation au sens de la LAAM[^44];
 - b. une décision relative à l’aptitude à la promotion ou à la nomination au sens de la LAAM;
 - c. le refus de délivrer la déclaration de sécurité lors d’un contrôle de sécurité relatif aux personnes ou la délivrance d’une déclaration assortie d’une réserve;
 - d. une décision attestant l’existence de motifs qui empêchent la remise de l’arme personnelle;
-- e.[^43] une décision d’exclusion de la protection civile prise en vertu de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^44].
+- e.[^45] une décision d’exclusion de la protection civile prise en vertu de la loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^46].
 
 <sup>2</sup> Les données relatives aux tirs obligatoires hors du service sont conservées cinq ans à compter de leur enregistrement.
 
@@ -297,15 +297,15 @@ Les données du SIPA relatives à des infractions, des décisions ou des mesures
 
 <sup>4</sup> Les données fournies volontairement sont détruites à la demande de la personne concernée.
 
-<sup>4bis</sup> Les données relatives à la reprise préventive et au retrait de l’arme personnelle ou de l’arme en prêt et aux circonstances qui ont conduit à cette décision sont conservées 20 ans à compter de la libération des obligations militaires.[^45]
+<sup>4bis</sup> Les données relatives à la reprise préventive et au retrait de l’arme personnelle ou de l’arme en prêt et aux circonstances qui ont conduit à cette décision sont conservées 20 ans à compter de la libération des obligations militaires.[^47]
 
-<sup>5</sup> Les autres données du SIPA sont conservées durant cinq ans à compter de la libération de l’obligation de servir dans l’armée ou dans la protection civile.[^46]
+<sup>5</sup> Les autres données du SIPA sont conservées durant cinq ans à compter de la libération de l’obligation de servir dans l’armée ou dans la protection civile.[^48]
 
 ## Section 2 Système d’information sur le recrutement
 
 ###### Art. 18 Organe responsable
 
-Le Groupement Défense[^47] exploite le Système d’information sur le recrutement (SIR).
+Le Groupement Défense[^49] exploite le Système d’information sur le recrutement (SIR).
 
 ###### Art. 19 But
 
@@ -374,11 +374,11 @@ Les données du SIR sont conservées une semaine à compter de la fin du recrute
 
 ###### Art. 24 Organe responsable
 
-Le service responsable du service sanitaire de l’armée exploite le Système d’information médicale de l’armée (MEDISA[^48]).
+Le service responsable du service sanitaire de l’armée exploite le Système d’information médicale de l’armée (MEDISA[^50]).
 
 ###### Art. 25 But
 
-Le MEDISA sert à l’accomplissement des tâches suivantes:[^49]
+Le MEDISA sert à l’accomplissement des tâches suivantes:[^51]
 
 - a. traiter les données fondant l’appréciation de l’aptitude au service et de l’aptitude à faire du service des conscrits et des personnes astreintes au service militaire ou au service de protection civile, ainsi que des civils participant à un engagement de l’armée de durée déterminée;
 - b. assurer la prise en charge médicale des militaires durant leur service et des civils participant à un engagement de l’armée de durée déterminée;
@@ -401,7 +401,7 @@ Les données sanitaires sont:
 
 - a. les réponses au questionnaire médical de la journée d’information;
 - b. les données sur l’état de santé et les caractéristiques psychiques;
-- b<sup>bis</sup>.[^50] les données issues des résultats du contrôle de sécurité et de renseignements sur des motifs empêchant la remise de l’arme personnelle au sens de l’art. 113 LAAM[^51], qui sont nécessaires à l’appréciation de l’aptitude au service militaire et de l’aptitude à faire du service militaire;
+- b<sup>bis</sup>.[^52] les données issues des résultats du contrôle de sécurité et de renseignements sur des motifs empêchant la remise de l’arme personnelle au sens de l’art. 113 LAAM[^53], qui sont nécessaires à l’appréciation de l’aptitude au service militaire et de l’aptitude à faire du service militaire;
 - c. les expertises et certificats médicaux;
 - d. les certificats et avis de spécialistes non-médecins;
 - e. d’autres données concernant l’état de santé, physique et psychique, de la personne qui doit être examinée ou traitée.
@@ -429,13 +429,13 @@ Le service responsable du service sanitaire de l’armée collecte les données 
 
 <sup>1</sup>
 
-Le service responsable du service sanitaire de l’armée donne accès en ligne aux données du MEDISA aux services et personnes suivantes:[^52]
+Le service responsable du service sanitaire de l’armée donne accès en ligne aux données du MEDISA aux services et personnes suivantes:[^54]
 
 - a. le médecin en chef de l’armée;
 - b. les médecins responsables de l’examen de l’aptitude au service et de l’aptitude à faire du service ainsi que des traitements médicaux, de même que leur personnel auxiliaire;
 - c. les collaborateurs du Service psycho-pédagogique (SPP) responsables de la prise en charge psychologique des militaires;
 - d. les médecins chargés des examens de l’Institut de médecine aéronautique et leur personnel auxiliaire;
-- e.[^53] l’assurance militaire, lorsque ces données sont nécessaires au traitement des cas d’assurance.
+- e.[^55] l’assurance militaire, lorsque ces données sont nécessaires au traitement des cas d’assurance.
 
 <sup>2</sup>
 
@@ -443,16 +443,16 @@ Il communique les données sanitaires aux services et personnes suivants:
 
 - a. les médecins traitants ou experts civils, pour autant que la personne concernée y ait consenti par écrit;
 - b. les tribunaux civils et militaires et les autorités de recours agissant dans le cadre de procédures judiciaires ou administratives, pour autant que la procédure prévoie que les médecins ont l’obligation de donner des renseignements;
-- c. les autorités fédérales et cantonales chargées de la perception de la taxe d’exemption, lorsque ces données sont nécessaires à l’exonération de la taxe prévue à l’art. 4, al. 1, let. b, de la loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir[^54];
-- d.[^55] …
-- e. les médecins mandatés par le CIVI, lorsque ces données sont nécessaires aux examens et mesures prévus à l’art. 33 de la loi fédérale du 6 octobre 1995 sur le service civil[^56];
-- f.[^57] l’Office central des armes et les autorités cantonales compétentes: les raisons médicales empêchant la remise d’une arme personnelle ou justifiant sa reprise, sa reprise préventive ou son retrait.
+- c. les autorités fédérales et cantonales chargées de la perception de la taxe d’exemption, lorsque ces données sont nécessaires à l’exonération de la taxe prévue à l’art. 4, al. 1, let. b, de la loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir[^56];
+- d.[^57] …
+- e. les médecins mandatés par le CIVI, lorsque ces données sont nécessaires aux examens et mesures prévus à l’art. 33 de la loi fédérale du 6 octobre 1995 sur le service civil[^58];
+- f.[^59] l’Office central des armes et les autorités cantonales compétentes: les raisons médicales empêchant la remise d’une arme personnelle ou justifiant sa reprise, sa reprise préventive ou son retrait.
 
-<sup>2bis</sup> La communication des données visées à l’al. 2, let. f, à la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^58] est effectuée par le PSN.[^59]
+<sup>2bis</sup> La communication des données visées à l’al. 2, let. f, à la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^60] est effectuée par le PSN.[^61]
 
 <sup>3</sup>
 
-Le service responsable du service sanitaire de l’armée communique aux services et autorités ci-après les décisions concernant l’aptitude au service militaire ou au service de protection civile:[^60]
+Le service responsable du service sanitaire de l’armée communique aux services et autorités ci-après les décisions concernant l’aptitude au service militaire ou au service de protection civile:[^62]
 
 - a. les services fédéraux et cantonaux chargés de la perception de la taxe d’exemption de l’obligation de servir;
 - b. les autorités et commandements militaires chargés des contrôles militaires et de l’instruction;
@@ -467,9 +467,9 @@ Il communique au CIVI:
 
 ###### Art. 29 Conservation des données
 
-<sup>1</sup> Les données du MEDISA sont conservées durant 40 ans à compter de la libération de l’obligation de servir dans l’armée, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans.[^61]
+<sup>1</sup> Les données du MEDISA sont conservées durant 40 ans à compter de la libération de l’obligation de servir dans l’armée, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans.[^63]
 
-<sup>2</sup> Les données sur les civils qui sont pris en charge par la troupe ou qui participent à un engagement de l’armée de durée déterminée sont conservées durant 40 ans à compter de la fin de la prise en charge ou de l’engagement, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans.[^62]
+<sup>2</sup> Les données sur les civils qui sont pris en charge par la troupe ou qui participent à un engagement de l’armée de durée déterminée sont conservées durant 40 ans à compter de la fin de la prise en charge ou de l’engagement, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans.[^64]
 
 <sup>3</sup> Si les al. 1 et 2 s’appliquent à une même personne, les données sanitaires sont conservées jusqu’à l’échéance des deux délais.
 
@@ -523,7 +523,7 @@ Le SPP de l'armée exploite une banque de données cliniques.
 
 ###### Art. 37 But
 
-La banque de données SPP sert à l’accomplissement des tâches suivantes:[^63]
+La banque de données SPP sert à l’accomplissement des tâches suivantes:[^65]
 
 - a. gérer les cas de prise en charge psychologique des militaires durant leur service;
 - b. apprécier l’aptitude des militaires à faire du service;
@@ -579,11 +579,11 @@ Les données de la banque SPP sont conservées cinq ans à compter de la fin de 
 
 ###### Art. 42 Organe responsable
 
-L’Institut de médecine aéronautique (IMA) exploite le Système d’information de médecine aéronautique (MEDIS FA[^64]).
+L’Institut de médecine aéronautique (IMA) exploite le Système d’information de médecine aéronautique (MEDIS FA[^66]).
 
 ###### Art. 43 But
 
-MEDIS FA sert à l’accomplissement des tâches suivantes:[^65]
+MEDIS FA sert à l’accomplissement des tâches suivantes:[^67]
 
 - a. déterminer l’aptitude des candidats à l’instruction aéronautique préparatoire et des candidats à un poste au sein du personnel navigant de l’armée;
 - b. contrôler périodiquement sur le plan médical l’aptitude au vol des candidats et du personnel navigant de l’armée;
@@ -626,7 +626,7 @@ L’IMA donne accès en ligne aux données du MEDIS FA aux personnes ci-après, 
 - a. le médecin en chef de l’armée;
 - b. les médecins responsables de l’appréciation de l’aptitude au service et de l’aptitude à faire du service;
 - c. les médecins responsables du traitement de la personne concernée;
-- d. le personnel auxiliaire des personnes visées aux let. a à c.[^66]
+- d. le personnel auxiliaire des personnes visées aux let. a à c.[^68]
 
 <sup>2</sup> L’IMA autorise les médecins traitants ou experts ainsi que les médecins de l’assurance militaire à consulter les données du MEDIS FA en présence de médecins ou de psychologues de l’institut.
 
@@ -634,15 +634,15 @@ L’IMA donne accès en ligne aux données du MEDIS FA aux personnes ci-après, 
 
 <sup>1</sup> L’IMA conserve les données médicales et les données psychologiques dans des archives distinctes de celles des autres données.
 
-<sup>2</sup> Les données des personnes en service de vol ou astreintes au service militaire sont conservées durant 40 ans à compter de la libération du service concerné, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans. Les données des autres personnes sont conservées durant cinq ans.[^67]
+<sup>2</sup> Les données des personnes en service de vol ou astreintes au service militaire sont conservées durant 40 ans à compter de la libération du service concerné, mais au plus tard jusqu’à ce que la personne concernée atteigne l’âge de 80 ans. Les données des autres personnes sont conservées durant cinq ans.[^69]
 
 ## Section 7 Système d’information sur l’évaluation du détachement de reconnaissance de l’armée
 
 ###### Art. 48 Organe responsable
 
-Le Groupement Défense[^68] exploite le Système d’information sur l’évaluation du détachement de reconnaissance de l’armée (EDRA).
+Le Groupement Défense[^70] exploite le Système d’information sur l’évaluation du détachement de reconnaissance de l’armée (EDRA).
 
-###### Art. 49[^69] But
+###### Art. 49[^71] But
 
 L’EDRA sert à l’accomplissement des tâches suivantes:
 
@@ -650,7 +650,7 @@ L’EDRA sert à l’accomplissement des tâches suivantes:
 - b. évaluer l’aptitude à l’engagement des militaires du détachement de reconnaissance de l’armée;
 - c. évaluer l’aptitude à l’engagement des personnes du commandement des forces spéciales qui doivent appuyer les engagements.
 
-###### Art. 50[^70] Données
+###### Art. 50[^72] Données
 
 L’EDRA contient les données nécessaires à l’évaluation et à l’appréciation de l’aptitude à l’engagement qui ont été recueillies au moyen d’examens, de tests et de questionnaires en vue de l’appréciation, sous l’angle biostatistique, de l’endurance et du risque de défaillance au cours d’un engagement.
 
@@ -661,7 +661,7 @@ Le Groupement Défense collecte les données destinées à être versées à l�
 - a. la personne concernée;
 - b. des tiers, pour autant que la personne concernée y ait consenti.
 
-###### Art. 52[^71] Communication des données
+###### Art. 52[^73] Communication des données
 
 <sup>1</sup> Le Groupement Défense donne accès en ligne aux données de l’EDRA aux psychologues chargés de l’évaluation et au médecin des opérations spéciales.
 
@@ -671,7 +671,7 @@ Le Groupement Défense collecte les données destinées à être versées à l�
 
 <sup>1</sup> Les données des candidats refusés sont conservées jusqu’à l’entrée en force de la décision.
 
-<sup>2</sup> Les données des militaires du détachement de reconnaissance de l’armée et des personnes du commandement des forces spéciales qui appuient les engagements sont conservées jusqu’à ce qu’ils quittent le détachement de reconnaissance de l’armée ou le commandement des forces spéciales.[^72]
+<sup>2</sup> Les données des militaires du détachement de reconnaissance de l’armée et des personnes du commandement des forces spéciales qui appuient les engagements sont conservées jusqu’à ce qu’ils quittent le détachement de reconnaissance de l’armée ou le commandement des forces spéciales.[^74]
 
 ## Section 8 Système d’information pour le domaine social
 
@@ -712,7 +712,7 @@ Le Groupement Défense exploite le Système d’information sur le personnel du 
 
 ###### Art. 61 But
 
-Le SIP DEF sert à l’accomplissement des tâches suivantes:[^73]
+Le SIP DEF sert à l’accomplissement des tâches suivantes:[^75]
 
 - a. recruter et gérer le personnel ainsi que planifier son engagement;
 - b. assurer le développement des cadres et du personnel;
@@ -727,9 +727,9 @@ Le SIP DEF contient:
 - c. les données sur l’engagement dans l’armée et dans la protection civile;
 - d. les données sur le statut militaire et sur l’admission au service civil;
 - e. les données sur la carrière professionnelle;
-- f.[^74] les données sur la formation professionnelle, la formation professionnelle continue et les évaluations;
+- f.[^76] les données sur la formation professionnelle, la formation professionnelle continue et les évaluations;
 - g. les données sur les connaissances linguistiques;
-- g<sup>bis</sup>.[^75] les données sur les projets d’activité professionnelle, de formation et de formation continue;
+- g<sup>bis</sup>.[^77] les données sur les projets d’activité professionnelle, de formation et de formation continue;
 - h. les données sur la planification des prestations, y compris les engagements, les formations et les absences pour cause de vacances;
 - i. les données destinées au calcul des salaires;
 - j. les données fournies volontairement par la personne concernée.
@@ -793,7 +793,7 @@ Le PERETR contient les données suivantes:
 - g. les données relatives aux rapports de travail, notamment le contrat de travail, le descriptif du poste et les décisions reposant sur une évaluation;
 - h. les qualifications acquises auprès d’organisations partenaires;
 - i. les données relatives à l’exécution et au résultat du contrôle de sécurité relatif aux personnes;
-- j. les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^76];
+- j. les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^78];
 - k. les données fournies volontairement par la personne concernée;
 - l. les données destinées au service des militaires décédés ou disparus;
 - m. la confession.
@@ -868,7 +868,7 @@ Il contient les données ci-après sur le personnel médical:
 - a. les données sur la fonction et l’instruction civiles ou militaires;
 - b. les données sur l’engagement dans l’armée et dans la protection civile;
 - c. le statut militaire et les décisions sur l’admission au service civil;
-- d. les données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions médicales[^77] qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
+- d. les données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions médicales[^79] qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
 - e. les données fournies volontairement par la personne concernée.
 
 <sup>4</sup>
@@ -917,38 +917,38 @@ Les données du SIC SSC sont accessibles en ligne aux services et personnes ci-a
 
 ## Section 2 …
 
-###### Art. 78 à 83[^78]
+###### Art. 78 à 83[^80]
 
-## Section 3 Système d’information pour l’administration des prestations[^79]
+## Section 3 Système d’information pour l’administration des prestations[^81]
 
 ###### Art. 84 Organe responsable
 
-Le Groupement Défense exploite le Système d’information pour l’administration des prestations (MIL Office[^80]) et le met à la disposition des commandements militaires.
+Le Groupement Défense exploite le Système d’information pour l’administration des prestations (MIL Office[^82]) et le met à la disposition des commandements militaires.
 
 ###### Art. 85 But
 
-Le MIL Office sert à l’administration et à l’exploitation des écoles et des cours, notamment à l’accomplissement des tâches suivantes:[^81]
+Le MIL Office sert à l’administration et à l’exploitation des écoles et des cours, notamment à l’accomplissement des tâches suivantes:[^83]
 
 - a. actualiser et compléter les données extraites du SIPA;
 - b. gérer les jours de service;
 - c. tenir la comptabilité de la troupe;
-- d.[^82] enregistrer les qualifications et les propositions;
+- d.[^84] enregistrer les qualifications et les propositions;
 - e. remplir automatiquement les formulaires;
-- f.[^83] conduire et gérer les unités;
-- g.[^84] gérer les absences et les services commandés;
-- h.[^85] tenir le registre des sanctions disciplinaires visé à l’art. 205 du code pénal militaire du 13 juin 1927[^86].
+- f.[^85] conduire et gérer les unités;
+- g.[^86] gérer les absences et les services commandés;
+- h.[^87] tenir le registre des sanctions disciplinaires visé à l’art. 205 du code pénal militaire du 13 juin 1927[^88].
 
 ###### Art. 86 Données
 
-Le MIL Office contient les données suivantes:[^87]
+Le MIL Office contient les données suivantes:[^89]
 
 - a. l’incorporation, le grade, la fonction et l’instruction;
-- b.[^88] les données sur les qualifications et les propositions;
+- b.[^90] les données sur les qualifications et les propositions;
 - c. la comptabilisation des soldes et des frais;
 - d. les documents sanitaires relatifs à une limitation de l’aptitude à faire du service;
 - e. les données fournies volontairement par la personne concernée;
-- f.[^89] les données sur les procédures relevant du droit pénal disciplinaire;
-- g.[^90] les données sur les absences et les services commandés.
+- f.[^91] les données sur les procédures relevant du droit pénal disciplinaire;
+- g.[^92] les données sur les absences et les services commandés.
 
 ###### Art. 87 Collecte des données
 
@@ -966,44 +966,44 @@ Les commandements militaires communiquent les données du MIL Office aux service
 - b. l’engagement;
 - c. l’exécution des contrôles militaires.
 
-###### Art. 89[^91] Conservation des données
+###### Art. 89[^93] Conservation des données
 
 Les données du MIL Office sont conservées durant cinq ans; pour les données des procédures relevant du droit pénal disciplinaire, le délai court à partir de la fin de la procédure.
 
-## Section 4 Système d’information pour la gestion des compétences[^92]
+## Section 4 Système d’information pour la gestion des compétences[^94]
 
-###### Art. 90[^93] Organe responsable
+###### Art. 90[^95] Organe responsable
 
 Le Secrétariat général du Département fédéral de la défense, de la protection de la population et des sports (DDPS) exploite le Système d’information pour la gestion des compétences (SIGC) et le met à la disposition des responsables du personnel.
 
 ###### Art. 91 But
 
-Le SIGC sert à l’accomplissement des tâches suivantes:[^94]
+Le SIGC sert à l’accomplissement des tâches suivantes:[^96]
 
-- a.[^95] gérer le développement du personnel du DDPS, en particulier la planification et le développement des cadres;
+- a.[^97] gérer le développement du personnel du DDPS, en particulier la planification et le développement des cadres;
 - b. administrer les postes-clé;
 - c. rechercher et administrer les candidats aux postes-clé.
 
 ###### Art. 92 Données
 
-Le SIGC contient les données suivantes:[^96]
+Le SIGC contient les données suivantes:[^98]
 
 - a. le sexe, la confession et l’état civil;
 - b. la formation scolaire et universitaire;
 - c. les fonctions professionnelles actuelles et passées et les activités extra-professionnelles;
 - d. les connaissances linguistiques;
 - e. l’incorporation, le grade, la fonction, l’instruction et la carrière dans l’armée;
-- f.[^97] les profils des collaborateurs avec mention de leurs compétences personnelles, sociales, techniques et méthodologiques et de leurs compétences de conduite;
+- f.[^99] les profils des collaborateurs avec mention de leurs compétences personnelles, sociales, techniques et méthodologiques et de leurs compétences de conduite;
 - g. les données relatives à la relève et à sa planification.
 
 ###### Art. 93 Collecte des données
 
-Le Secrétariat général et les responsables du personnel du DDPS collectent les données destinées à être versées au SIGC[^98] auprès des personnes suivantes:
+Le Secrétariat général et les responsables du personnel du DDPS collectent les données destinées à être versées au SIGC[^100] auprès des personnes suivantes:
 
 - a. la personne concernée;
 - b. les supérieurs civils ou militaires de la personne concernée.
 
-###### Art. 94[^99] Communication des données
+###### Art. 94[^101] Communication des données
 
 Le Secrétariat général du DDPS donne accès en ligne aux données du SIGC aux personnes du DDPS chargées de la planification et du développement des cadres et de la gestion des compétences ainsi qu’aux responsables hiérarchiques et collaborateurs concernés.
 
@@ -1013,11 +1013,11 @@ Les données du SIGC sont conservées jusqu’à la fin des rapports de travail 
 
 ## Section 5 …
 
-###### Art. 96 à 101[^100]
+###### Art. 96 à 101[^102]
 
 ## Section 6 Système d’information et de conduite des Forces terrestres
 
-###### Art. 102[^101] Organe responsable
+###### Art. 102[^103] Organe responsable
 
 Le Groupement Défense exploite le Système d’information et de conduite des Forces terrestres (SIC FT).
 
@@ -1060,7 +1060,7 @@ Les données du SIC FT sont conservées cinq ans.
 
 ## Section 7 Système d’information et de conduite des Forces aériennes
 
-###### Art. 108[^102] Organe responsable
+###### Art. 108[^104] Organe responsable
 
 Le Groupement Défense exploite le Système d’information et de conduite des Forces aériennes (SIC FA).
 
@@ -1086,7 +1086,7 @@ Le SIC FA contient les données ci-après sur les militaires:
 
 Les services et personnes responsables collectent les données destinées à être versées au SIC FA auprès des militaires concernés.
 
-###### Art. 112[^103] Communication des données
+###### Art. 112[^105] Communication des données
 
 Le Groupement Défense donne accès en ligne aux données du SIC FA aux services et personnes chargés de la conduite des Forces aériennes.
 
@@ -1189,52 +1189,52 @@ Ils communiquent les données aux services et personnes suivants:
 
 <sup>2</sup> Si des militaires s’exercent de manière régulière sur les mêmes simulateurs, les données de leurs entraînements peuvent être conservées cinq ans.
 
-## Section 2 Système d’information pour la gestion de l’instruction[^104]
+## Section 2 Système d’information pour la gestion de l’instruction[^106]
 
-###### Art. 126[^105] Organe responsable
+###### Art. 126[^107] Organe responsable
 
 Le Groupement Défense exploite le Système d’information pour la gestion de l’instruction (LMS DDPS) et le met à la disposition de l’armée et des unités administratives du DDPS.
 
 ###### Art. 127 But
 
-Le LMS DDPS sert à l’accomplissement des tâches suivantes dans l’instruction et la formation continue:[^106]
+Le LMS DDPS sert à l’accomplissement des tâches suivantes dans l’instruction et la formation continue:[^108]
 
 - a. saisir les objectifs de l’instruction;
 - b. planifier et réaliser l’instruction;
 - c. gérer les processus de l’instruction;
 - d. contrôler l’instruction;
 - e. analyser les résultats de l’instruction;
-- f.[^107] assurer le transfert de connaissances;
-- g.[^108] assurer la gestion des compétences.
+- f.[^109] assurer le transfert de connaissances;
+- g.[^110] assurer la gestion des compétences.
 
 ###### Art. 128 Données
 
-Le LMS DDPS contient les données suivantes:[^109]
+Le LMS DDPS contient les données suivantes:[^111]
 
 - a. l’incorporation, le grade, la fonction et les prestations dans l’armée;
-- b.[^110] l’identité et les fonctions des employés du DDPS;
+- b.[^112] l’identité et les fonctions des employés du DDPS;
 - c. les résultats de l’instruction;
 - d. la liste des prestations;
-- e.[^111] les données sur les capacités des employés du DDPS et des militaires.
+- e.[^113] les données sur les capacités des employés du DDPS et des militaires.
 
 ###### Art. 129 Collecte des données
 
-L’armée et les unités administratives du DDPS collectent les données destinées à être versées au LMS DDPS auprès des services et personnes suivants:[^112]
+L’armée et les unités administratives du DDPS collectent les données destinées à être versées au LMS DDPS auprès des services et personnes suivants:[^114]
 
 - a. la personne concernée;
-- b.[^113] les unités administratives compétentes du DDPS;
+- b.[^115] les unités administratives compétentes du DDPS;
 - c. les commandements militaires;
-- d.[^114] les supérieurs militaires et civils de la personne concernée.
+- d.[^116] les supérieurs militaires et civils de la personne concernée.
 
 ###### Art. 130 Communication des données
 
 <sup>1</sup>
 
-L’armée et les unités administratives du DDPS donnent accès en ligne aux données du LMS DDPS aux services et personnes suivants:[^115]
+L’armée et les unités administratives du DDPS donnent accès en ligne aux données du LMS DDPS aux services et personnes suivants:[^117]
 
 - a. les supérieurs de la personne concernée responsables de l’instruction;
 - b. les services chargés du contrôle de l’instruction;
-- c.[^116] la personne concernée.
+- c.[^118] la personne concernée.
 
 <sup>2</sup>
 
@@ -1243,7 +1243,7 @@ Elles communiquent les données aux services et personnes suivants:
 - a. la troupe, sous la forme de classements, pour autant qu’elles soient indispensables à l’établissement du classement;
 - b. les services et personnes chargés de l’acquisition et de la remise de distinctions.
 
-###### Art. 131[^117] Conservation des données
+###### Art. 131[^119] Conservation des données
 
 Les données du LMS DDPS sont conservées:
 
@@ -1254,9 +1254,9 @@ Les données du LMS DDPS sont conservées:
 
 ###### Art. 132 Organe responsable
 
-Le Groupement Défense[^118] exploite le Système d’information de la Pharmacie de l’armée sur la formation (SI PharmA) et le met à la disposition de la Pharmacie de l’armée.
+Le Groupement Défense[^120] exploite le Système d’information de la Pharmacie de l’armée sur la formation (SI PharmA) et le met à la disposition de la Pharmacie de l’armée.
 
-###### Art. 133[^119] But
+###### Art. 133[^121] But
 
 Le SI PharmA sert à planifier, réaliser et documenter la formation et la formation continue des collaborateurs de la Pharmacie de l’armée.
 
@@ -1264,9 +1264,9 @@ Le SI PharmA sert à planifier, réaliser et documenter la formation et la forma
 
 Le SI PharmA contient les données suivantes:
 
-- a. le numéro d’assuré AVS;
+- a. le numéro AVS;
 - b. la profession, la fonction et le domaine d’engagement;
-- c.[^120] la formation et la formation continue.
+- c.[^122] la formation et la formation continue.
 
 ###### Art. 135 Collecte des données
 
@@ -1301,14 +1301,14 @@ Le SIAC poursuit les buts suivants:
 - c. exécuter les mesures administratives en matière de circulation routière;
 - d. convoquer les conducteurs à des examens de contrôle auprès d’un médecin-conseil;
 - e. contrôler l’instruction des élèves conducteurs, des moniteurs de conduite et des experts militaires de la circulation;
-- f. gérer les certificats de formation des conducteurs conformément à l’Accord européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route[^121];
+- f. gérer les certificats de formation des conducteurs conformément à l’Accord européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route[^123];
 - g. établir des évaluations et des statistiques.
 
 ###### Art. 140 Données
 
 Le SIAC contient les données ci-après sur les élèves conducteurs et les personnes autorisées à conduire ainsi que sur les moniteurs de conduite de l’armée et les experts militaires de la circulation:
 
-- a. le numéro d’assuré AVS;
+- a. le numéro AVS;
 - b. l’instruction suivie et les autorisations de conduire militaires délivrées;
 - c. les mesures administratives et les résultats des examens de contrôle.
 
@@ -1335,7 +1335,7 @@ Le Groupement Défense communique les données du SIAC aux services et personnes
 
 Les données du SIAC sont conservées jusqu’à la libération de l’obligation de servir dans l’armée de la personne concernée.
 
-## Section 5[^122] Système d’information pour l’instruction et le perfectionnement aéronautiques
+## Section 5[^124] Système d’information pour l’instruction et le perfectionnement aéronautiques
 
 ###### Art. 143a Organe responsable
 
@@ -1357,7 +1357,7 @@ Le SPHAIR-Expert contient les données suivantes des personnes intéressées, du
 
 - a. l’identité et l’adresse;
 - b. l’état civil;
-- c. le numéro d’assuré AVS;
+- c. le numéro AVS;
 - d. la date et le lieu de naissance;
 - e. la carrière et les données sur l’expérience en matière de vol et de saut en parachute;
 - f. les connaissances linguistiques;
@@ -1399,7 +1399,7 @@ Les données du SPHAIR-Expert sont conservées durant dix ans au plus à compter
 
 ## Section 1 Système d’information sur le contrôle de sécurité relatif aux personnes
 
-###### Art. 144[^123] Organe responsable
+###### Art. 144[^125] Organe responsable
 
 Le service spécialisé chargé des contrôles de sécurité relatifs aux personnes au DDPS (Service spécialisé CSP DDPS) exploite le Système d’information sur le contrôle de sécurité relatif aux personnes (SICSP).
 
@@ -1419,7 +1419,7 @@ Le SICSP contient les données suivantes:
 
 <sup>1</sup>
 
-Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes collectent les données destinées à être versées au SICSP auprès des services et personnes suivants:[^124]
+Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes collectent les données destinées à être versées au SICSP auprès des services et personnes suivants:[^126]
 
 - a. la personne concernée ou ses représentants légaux;
 - b. les commandements militaires;
@@ -1431,21 +1431,21 @@ Les autorités chargées d’effectuer les contrôles de sécurité relatifs à 
 
 <sup>2</sup>
 
-Elles ont accès en ligne aux registres et banques de données ci-après, dans les limites prévues par les dispositions correspondantes:[^125]
+Elles ont accès en ligne aux registres et banques de données ci-après, dans les limites prévues par les dispositions correspondantes:[^127]
 
 - a. l’index national de police;
 - b. le casier judiciaire;
-- c. le système de traitement des données relatives à la protection de l’Etat, sous réserve de l’art. 20, al. 2, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^126].
+- c. le système de traitement des données relatives à la protection de l’État, sous réserve de l’art. 20, al. 2, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^128].
 
-<sup>3</sup> Elles peuvent demander aux organes de sûreté fédéraux ou aux autorités cantonales concernées de leur communiquer des données auxquelles elles n’ont pas accès. Ceux-ci peuvent les autoriser à accéder en ligne à leurs registres et banques de données.[^127]
+<sup>3</sup> Elles peuvent demander aux organes de sûreté fédéraux ou aux autorités cantonales concernées de leur communiquer des données auxquelles elles n’ont pas accès. Ceux-ci peuvent les autoriser à accéder en ligne à leurs registres et banques de données.[^129]
 
 ###### Art. 148 Communication des données
 
 <sup>1</sup>
 
-Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et services suivants:[^128]
+Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et services suivants:[^130]
 
-- a.[^129] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
+- a.[^131] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
 - b. le service responsable de la sécurité industrielle du DDPS;
 - c.
   les services responsables de l’exécution des contrôles de sécurité relatifs aux personnes:
@@ -1456,7 +1456,7 @@ Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et servic
 
 <sup>2</sup>
 
-Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes communiquent le résultat des contrôles de sécurité aux services et personnes suivants:[^130]
+Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes communiquent le résultat des contrôles de sécurité aux services et personnes suivants:[^132]
 
 - a. la personne concernée;
 - b. le service qui a requis le contrôle;
@@ -1465,7 +1465,7 @@ Les autorités chargées d’effectuer les contrôles de sécurité relatifs à 
 
 <sup>3</sup>
 
-Aux fins d’une utilisation ultérieure dans des systèmes de sécurité, le CSP DDPS peut communiquer par voie électronique les données ci-après aux services fédéraux devant recourir aux données du contrôle de sécurité pour leurs activités, pour autant que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:[^131]
+Aux fins d’une utilisation ultérieure dans des systèmes de sécurité, le CSP DDPS peut communiquer par voie électronique les données ci-après aux services fédéraux devant recourir aux données du contrôle de sécurité pour leurs activités, pour autant que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:[^133]
 
 - a. l’identité;
 - b. le niveau de contrôle;
@@ -1475,18 +1475,18 @@ Aux fins d’une utilisation ultérieure dans des systèmes de sécurité, le CS
 
 <sup>1</sup>
 
-Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes détruisent immédiatement:[^132]
+Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes détruisent immédiatement:[^134]
 
 - a. les données qui reposent sur des suppositions ou de simples soupçons;
 - b. les données qui ne correspondent pas au but visé;
 - c. les données dont le traitement n’est pas autorisé pour d’autres raisons;
 - d. les données erronées.
 
-<sup>2</sup> Elles conservent les données dix ans au plus ou aussi longtemps que la personne concernée occupe le poste, exerce la fonction ou exécute le mandat.[^133]
+<sup>2</sup> Elles conservent les données dix ans au plus ou aussi longtemps que la personne concernée occupe le poste, exerce la fonction ou exécute le mandat.[^135]
 
 ## Section 2 Système d’information sur le contrôle de sécurité industrielle
 
-###### Art. 150[^134] Organe responsable
+###### Art. 150[^136] Organe responsable
 
 Le service du DDPS chargé de l’exécution de la procédure visant à la sauvegarde du secret exploite le Système d’information sur le contrôle de la sécurité industrielle (SICSI).
 
@@ -1515,7 +1515,7 @@ Les données du SICSI sont conservées dix ans.
 
 ## Section 3 Système d’information sur les demandes de visite
 
-###### Art. 156[^135] Organe responsable
+###### Art. 156[^137] Organe responsable
 
 Le service du DDPS responsable du traitement des demandes de visite exploite le Système d’information sur les demandes de visite (SIDV).
 
@@ -1554,7 +1554,7 @@ Le Groupement Défense exploite le Système d’information sur le contrôle d�
 
 ###### Art. 163 But
 
-Le SICA sert à l’accomplissement des tâches ci-après, à proximité et à l’intérieur des installations et bâtiments fédéraux, notamment militaires, dignes de protection:[^136]
+Le SICA sert à l’accomplissement des tâches ci-après, à proximité et à l’intérieur des installations et bâtiments fédéraux, notamment militaires, dignes de protection:[^138]
 
 - a. l’identification biométrique et l’isolement des personnes;
 - b. l’autorisation ou le refus d’accès;
@@ -1585,7 +1585,7 @@ Les données du SICA ne peuvent être communiquées qu’à la justice militaire
 
 Les données du SICA sont conservées dix ans à compter de leur dernière utilisation.
 
-## Section 5[^137] Système de journal et de rapport de la Sécurité militaire
+## Section 5[^139] Système de journal et de rapport de la Sécurité militaire
 
 ###### Art. 167a Organe responsable
 
@@ -1593,7 +1593,7 @@ Le Groupement Défense exploite le Système de journal et de rapport de la Sécu
 
 ###### Art. 167b But
 
-Le JORASYS sert à l’accomplissement des tâches visées à l’art. 100, al. 1, LAAM[^138], notamment:
+Le JORASYS sert à l’accomplissement des tâches visées à l’art. 100, al. 1, LAAM[^140], notamment:
 
 - a. tenir le journal des centrales d’engagement du commandement de la police militaire;
 - b. établir les rapports sur les tâches de police judiciaire et de police de sûreté des formations professionnelles du commandement de la police militaire;
@@ -1652,7 +1652,7 @@ Il a accès en ligne:
 Le commandement de la police militaire donne accès en ligne aux données du JORASYS aux personnes suivantes:
 
 - a. le personnel des centrales d’engagement du commandement de la police militaire;
-- b. le personnel du commandement de la police militaire, pour l’accomplissement des tâches visées à l’art. 100 LAAM[^139];
+- b. le personnel du commandement de la police militaire, pour l’accomplissement des tâches visées à l’art. 100 LAAM[^141];
 - c. les personnes chargées d’évaluer la situation militaire sur le plan de la sécurité et d’assurer l’autoprotection de l’armée, pour l’accomplissement des tâches visées à l’art. 100 LAAM.
 
 <sup>2</sup>
@@ -1681,7 +1681,7 @@ Le Secrétariat général du DDPS exploite le Système d’information du servic
 
 Le SI SIN poursuit les buts suivants:
 
-- a. régler les actions en dommages et intérêts conformément aux art. 134 à 139 LAAM[^140];
+- a. régler les actions en dommages et intérêts conformément aux art. 134 à 139 LAAM[^142];
 - b. régler les sinistres impliquant des véhicules de la Confédération;
 - c. statuer sur les recours et les participations aux frais demandés au personnel de la Confédération en cas de sinistre impliquant des véhicules de la Confédération.
 
@@ -1725,7 +1725,7 @@ Le Groupement Défense exploite le Système d’information stratégique de la l
 
 ###### Art. 175 But
 
-Le SISLOG sert à l’accomplissement des tâches suivantes:[^141]
+Le SISLOG sert à l’accomplissement des tâches suivantes:[^143]
 
 - a. établir les données logistiques pour toutes les tâches de la logistique de l’armée;
 - b. établir une base de données pour les besoins en informations logistiques des autres services autorisés;
@@ -1759,7 +1759,7 @@ Le Groupement Défensep donne accès en ligne aux données du SISLOG aux service
 
 Les données du SISLOG sont conservées cinq ans au plus.
 
-## Section 3[^142] Système d’information pour la gestion intégrée des ressources
+## Section 3[^144] Système d’information pour la gestion intégrée des ressources
 
 ###### Art. 179a Organe responsable
 
@@ -1772,7 +1772,7 @@ Le PSN sert à la conduite de la logistique, du personnel et des finances de l�
 - a. garantir la disponibilité matérielle jusqu’au moment de la restitution de l’équipement personnel des militaires et du matériel de corps de la troupe;
 - b. contrôler la remise de matériel de l’armée à des tiers et sa reprise;
 - c. contrôler la remise, la reprise, le dépôt, la reprise préventive et le retrait de l’arme personnelle ou de l’arme en prêt, mais aussi sa cession en propriété;
-- d.[^143] échanger des données avec la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^144];
+- d.[^145] échanger des données avec la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^146];
 - e. administrer, exploiter et classer les données personnelles et les décomptes du personnel civil et du personnel militaire.
 
 ###### Art. 179c Données
@@ -1781,7 +1781,7 @@ Le PSN sert à la conduite de la logistique, du personnel et des finances de l�
 
 Le PSN contient les données ci-après sur les militaires:
 
-- a. l’identité et les données de contrôle, avec l’incorporation, le grade, la fonction, l’instruction militaire, l’engagement et l’équipement ainsi que le statut selon la LAAM[^145];
+- a. l’identité et les données de contrôle, avec l’incorporation, le grade, la fonction, l’instruction militaire, l’engagement et l’équipement ainsi que le statut selon la LAAM[^147];
 - b. la correspondance et le contrôle des affaires;
 - c. les données sur le service militaire accompli;
 - d. les données du service sanitaire nécessaires à l’équipement;
@@ -1795,11 +1795,11 @@ Il contient les données ci-après sur les conscrits et les militaires ainsi que
 - b. les données sur la remise, la reprise, le dépôt, la reprise préventive et le retrait de l’arme personnelle ou de l’arme en prêt;
 - c. les données fournies volontairement par les personnes concernées;
 - d. les données sur la cession en propriété de l’arme personnelle ou sur les motifs éventuels empêchant une telle cession;
-- e. les notifications de l’Office central des armes sur les conscrits et les militaires à qui le droit d’acquérir, de posséder et de porter une arme a été refusé ou retiré en vertu de la LArm[^146].
+- e. les notifications de l’Office central des armes sur les conscrits et les militaires à qui le droit d’acquérir, de posséder et de porter une arme a été refusé ou retiré en vertu de la LArm[^148].
 
 <sup>3</sup> Il contient les données de contrôle relatives à la remise et à la reprise de matériel de l’armée à des tiers ainsi que l’identité de ces derniers.
 
-<sup>4</sup> Il contient les données sur les candidats qui figurent dans le dossier de candidature visé à l’art. 27*b* LPers[^147] et les données sur les employés qui figurent dans le dossier du personnel visé à l’art. 27*c* LPers.
+<sup>4</sup> Il contient les données sur les candidats qui figurent dans le dossier de candidature visé à l’art. 27*b* LPers[^149] et les données sur les employés qui figurent dans le dossier du personnel visé à l’art. 27*c* LPers.
 
 ###### Art. 179d Collecte des données
 
@@ -1809,7 +1809,7 @@ Les unités administratives du Groupement Défense collectent les données desti
 - b. les tiers;
 - c. les candidats;
 - d. les employés et leurs supérieurs hiérarchiques directs;
-- e.[^148] les unités administratives compétentes de la Confédération et des cantons, à partir des systèmes d’information de l’armée, du Système d’information concernant le personnel de l’administration fédérale (BV PLUS) et du fichier visé à l’art. 32*a*, al. 1, let. c, LArm[^149].
+- e.[^150] les unités administratives compétentes de la Confédération et des cantons, à partir des systèmes d’information de l’armée, du Système d’information concernant le personnel de l’administration fédérale (BV PLUS) et du fichier visé à l’art. 32*a*, al. 1, let. c, LArm[^151].
 
 ###### Art. 179e Communication des données
 
@@ -1821,7 +1821,7 @@ Les unités administratives du Groupement Défense donnent accès en ligne aux d
 - b. les unités administratives du Groupement Défense qui sont responsables des données relatives à l’arme personnelle et à l’arme en prêt;
 - c. les employés du Groupement Défense, pour la consultation des données les concernant et pour leur traitement;
 - d. les services spécialisés du personnel, pour le traitement des données concernant les candidats et les employés de leur propre domaine;
-- e. les unités administratives compétentes de la Confédération et des cantons, à partir des systèmes d’information de l’armée, du Système d’information concernant le personnel de l’administration fédérale (BV PLUS) et de la banque de données visée à l’art. 32*a*, al. 1, let. c, LArm[^150].
+- e. les unités administratives compétentes de la Confédération et des cantons, à partir des systèmes d’information de l’armée, du Système d’information concernant le personnel de l’administration fédérale (BV PLUS) et de la banque de données visée à l’art. 32*a*, al. 1, let. c, LArm[^152].
 - f. en cas de transfert de personnel au sein du Groupement Défense, aux nouveaux services spécialisés du personnel et aux nouveaux supérieurs hiérarchiques aux fins visées aux let. d et e.
 
 <sup>2</sup>
@@ -1829,11 +1829,11 @@ Les unités administratives du Groupement Défense donnent accès en ligne aux d
 Elles communiquent les données du PSN aux services et personnes ci-après pour l’accomplissement de leurs tâches légales ou contractuelles:
 
 - a. les commandements et autorités militaires;
-- b. les autorités pénales et les autorités d’exécution des peines compétentes qui en font la demande: l’identité et le numéro d’assuré AVS des détenteurs d’armes personnelles ou d’armes en prêt;
+- b. les autorités pénales et les autorités d’exécution des peines compétentes qui en font la demande: l’identité et le numéro AVS des détenteurs d’armes personnelles ou d’armes en prêt;
 - c.
   l’Office central des armes, dans la procédure automatisée:
-  - 1. l’identité et le numéro d’assuré AVS des militaires à qui l’arme personnelle a été cédée en propriété ainsi que le type et le numéro de l’arme,
-  - 2.[^151] les données du PSN concernant les décisions et les informations sur des motifs empêchant la remise de l’arme personnelle ainsi que sur sa reprise préventive ou son retrait, en vue de leur traitement dans la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^152].
+  - 1. l’identité et le numéro AVS des militaires à qui l’arme personnelle a été cédée en propriété ainsi que le type et le numéro de l’arme,
+  - 2.[^153] les données du PSN concernant les décisions et les informations sur des motifs empêchant la remise de l’arme personnelle ainsi que sur sa reprise préventive ou son retrait, en vue de leur traitement dans la banque de données visée à l’art. 32*a*, al. 1, let. d, LArm[^154].
 - d. le personnel de l’entreprise RUAG habilité à traiter les affaires d’équipement;
 - e. les unités administratives de la Confédération, par une interface avec le système BV PLUS;
 - f. les tiers, lorsque les données concernées sont nécessaires à l’accomplissement de leurs tâches légales ou contractuelles.
@@ -1848,7 +1848,7 @@ Elles communiquent les données du PSN aux services et personnes ci-après pour 
 
 <sup>4</sup> Les données relatives aux employés qui sont contenues dans le dossier personnel sont conservées durant dix ans au plus à compter de la fin des rapports de travail qui les liaient au Groupement Défense. Les résultats des tests de personnalité et des évaluations du potentiel sont conservés durant cinq ans au plus. Les évaluations des prestations et les décisions fondées sur une appréciation sont conservées durant cinq ans, mais au plus tard jusqu’à la fin de la procédure si un litige est en cours.
 
-## Section 4[^153] Système d’information de l’administration des fédérations et des sociétés de tir
+## Section 4[^155] Système d’information de l’administration des fédérations et des sociétés de tir
 
 ###### Art. 179g Organe responsable
 
@@ -1871,7 +1871,7 @@ L’AFS sert à l’administration et à l’exploitation des affaires relatives
 L’AFS contient les données ci-après sur les militaires astreints au tir, les commissaires du tir hors du service, les sociétés de tir reconnues, leurs membres et les tireurs pour assurer le contrôle des tirs obligatoires et des autres tirs au profit de la défense nationale:
 
 - a. l’identité;
-- b. le numéro d’assuré AVS;
+- b. le numéro AVS;
 - c. les données de contrôle militaire, avec l’incorporation, le grade et la fonction;
 - d. les numéros des armes;
 - e. les restrictions en matière de remise de l’arme personnelle ou de l’arme en prêt;
@@ -1999,7 +1999,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^154]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^156]
 
 Annexe
 
@@ -2007,160 +2007,162 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^155]
+…[^157]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2008 2841
 [^4]: RS 235.1
-[^5]: RS 831.10
-[^6]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^7]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
-[^9]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^5]: Nouvelle expression selon l’annexe ch. 14 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: RS 831.10
+[^7]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^8]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
 [^10]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^11]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^12]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^13]: RS 510.10
-[^14]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^13]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^14]: RS 510.10
 [^15]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^16]: RS 431.02
-[^17]: RS 520.1
-[^18]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^19]: RS 831.10
-[^20]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^22]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^23]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^24]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^25]: Introduite par le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-[^26]: Introduite par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
-[^27]: Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^28]: RS 121
-[^29]: Anciennement let. i. Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^30]: Introduit par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^17]: RS 431.02
+[^18]: RS 520.1
+[^19]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^20]: RS 831.10
+[^21]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^22]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^23]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^24]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^25]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^26]: Introduite par le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^27]: Introduite par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
+[^28]: Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^29]: RS 121
+[^30]: Anciennement let. i. Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^31]: Introduit par le ch. II 1 de la LF du 27 sept. 2013, en vigueur depuis le 1er fév. 2015 (RO 2015 187; FF 2013 1875).
 [^32]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^33]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^35]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^36]: RS 311.0
-[^37]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
-[^38]: RS 514.54
-[^39]: Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
-[^40]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^42]: RS 510.10
-[^43]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^44]: RS 520.1
-[^45]: Introduit par le ch. II de la LF du 23 déc. 2011 (RO 2012 4551 6775; FF 2011 4217). Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^46]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^47]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
-[^48]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
-[^49]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^50]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
-[^51]: RS 510.10
-[^52]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^53]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^54]: RS 661
-[^55]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^56]: RS 824.0
-[^57]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
-[^58]: RS 514.54
-[^59]: Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
-[^60]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
-[^61]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^62]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^33]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^34]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^35]: Nouvelle teneur selon le ch. I 12 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^37]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^38]: RS 311.0
+[^39]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^40]: RS 514.54
+[^41]: Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^43]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^44]: RS 510.10
+[^45]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^46]: RS 520.1
+[^47]: Introduit par le ch. II de la LF du 23 déc. 2011 (RO 2012 4551 6775; FF 2011 4217). Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^48]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^49]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
+[^50]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^51]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^52]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^53]: RS 510.10
+[^54]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^55]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^56]: RS 661
+[^57]: Abrogée par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^58]: RS 824.0
+[^59]: Introduite par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^60]: RS 514.54
+[^61]: Introduit par le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
+[^62]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2015 concernant l’amélioration de l’échange d’informations entre les autorités au sujet des armes, en vigueur depuis le 1er juil. 2016 (RO 2016 1831; FF 2014 289).
 [^63]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^64]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^64]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^65]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^66]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^66]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
 [^67]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^68]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
+[^68]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^69]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^70]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^70]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. aux art. mentionnés dans ce RO.
 [^71]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^72]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^73]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^74]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
-[^75]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^76]: RS 172.220.1
-[^77]: RS 811.11
-[^78]: Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^79]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
-[^80]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
-[^81]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^82]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^83]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^84]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^74]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^75]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^76]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^77]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^78]: RS 172.220.1
+[^79]: RS 811.11
+[^80]: Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^81]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^82]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^83]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^85]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^86]: RS 321.0
-[^87]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^88]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^89]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^90]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^91]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^92]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^86]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^87]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^88]: RS 321.0
+[^89]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^90]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^91]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^92]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^93]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^94]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^95]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^96]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^97]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^98]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^98]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^99]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^100]: Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^100]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
 [^101]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^102]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^102]: Abrogés par le ch. I de la LF du 18 mars 2016, avec effet au 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^103]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^104]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^105]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^106]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^107]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^108]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^109]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^110]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^111]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^107]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^108]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^109]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^110]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^111]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^112]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^113]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^113]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^114]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^115]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^116]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^116]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^117]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^118]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
-[^119]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
-[^120]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
-[^121]: RS 0.741.621
-[^122]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^123]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-[^124]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^118]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^119]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^120]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693). Il a été tenu compte de cette mod. dans tout le texte.
+[^121]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^122]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^123]: RS 0.741.621
+[^124]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^125]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-[^126]: RS 120
+[^126]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 [^127]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-[^128]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^128]: RS 120
 [^129]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 [^130]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 [^131]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 [^132]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 [^133]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-[^134]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des informations et des objets au Secrétariat général du DDPS, en vigueur depuis le 1er janv. 2010 (RO 2009 6615).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des informations et des objets au Secrétariat général du DDPS, en vigueur depuis le 1er janv. 2010 (RO 2009 6615).
-[^136]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^137]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^138]: RS 510.10
-[^139]: RS 510.10
+[^134]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^135]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^136]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des informations et des objets au Secrétariat général du DDPS, en vigueur depuis le 1er janv. 2010 (RO 2009 6615).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des informations et des objets au Secrétariat général du DDPS, en vigueur depuis le 1er janv. 2010 (RO 2009 6615).
+[^138]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^139]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^140]: RS 510.10
-[^141]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^142]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^143]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^144]: RS 514.54
-[^145]: RS 510.10
+[^141]: RS 510.10
+[^142]: RS 510.10
+[^143]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^144]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^145]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
 [^146]: RS 514.54
-[^147]: RS 172.220.1
-[^148]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^149]: RS 514.54
-[^150]: RS 514.54
-[^151]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^147]: RS 510.10
+[^148]: RS 514.54
+[^149]: RS 172.220.1
+[^150]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^151]: RS 514.54
 [^152]: RS 514.54
-[^153]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
-[^154]: ACF du 16 déc. 2009
-[^155]: Les mod. peuvent être consultées au RO 2009 6617.
+[^153]: Nouvelle teneur selon le ch. II de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^154]: RS 514.54
+[^155]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4307; FF 2014 6693).
+[^156]: ACF du 16 déc. 2009
+[^157]: Les mod. peuvent être consultées au RO 2009 6617.
