@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206392/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
 
 821.40.53
 Ordonnance pour le soutien à la relance du commerce local
-du 16.11.2020 (version entrée en vigueur le 01.05.2021)
+du 16.11.2020 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 octobre 2020 approuvant les mesures urgentes du Conseil
@@ -121,8 +121,8 @@ Gestion de la plate-forme en ligne
 La gestion et l'exploitation de la plate-forme en ligne utilisée pour la vente
 des bons d'achat est confiée à un tiers par le biais d'un mandat de prestation.
 2
-Sa surveillance relève conjointement du Service de l'agriculture et de la
-PromFR.
+Sa surveillance relève conjointement de la Direction des institutions, de
+l'agriculture et des forêts et de la PromFR.
 Art. 7
 Traitement et transmission des données
 1
@@ -152,17 +152,20 @@ Elément touché
 20.04.2021
 20.04.2021
 20.04.2021
+14.12.2021
 
 Acte
 Art. 5 al. 1
 Art. 5 al. 3
 Art. 8 al. 1
+Art. 6 al. 2
 
 Type de
 modification
 acte de base
 modifié
 abrogé
+modifié
 modifié
 
 Entrée en
@@ -171,6 +174,7 @@ vigueur
 01.05.2021
 01.05.2021
 01.05.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -179,6 +183,7 @@ vigueur
 24.11.2020
 01.05.2021
 01.05.2021
+01.01.2022
 01.05.2021
 
 Source (ROF depuis 2002)
@@ -187,12 +192,14 @@ Source (ROF depuis 2002)
 2021_047
 2021_047
 2021_047
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 5 al. 1
 Art. 5 al. 3
+Art. 6 al. 2
 Art. 8 al. 1
 
 Type de
@@ -201,11 +208,13 @@ acte de base
 modifié
 abrogé
 modifié
+modifié
 
 Adoption
 16.11.2020
 20.04.2021
 20.04.2021
+14.12.2021
 20.04.2021
 
 4
@@ -213,4 +222,5 @@ Adoption
 2020_158
 2021_047
 2021_047
+2021_186
 2021_047

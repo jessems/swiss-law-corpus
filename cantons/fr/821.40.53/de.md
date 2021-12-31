@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206392/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.53
 Verordnung zur Unterstützung der Wiederankurbelung des
 lokalen Handels
-vom 16.11.2020 (Fassung in Kraft getreten am 01.05.2021)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie;
@@ -121,8 +121,8 @@ Betreiben der Online-Plattform
 Die Verwaltung und der Betrieb der für den Verkauf der Gutscheine genutzten Online-Plattform werden anhand eines Leistungsauftrags einem Dritten
 übertragen.
 2
-Das Amt für Landwirtschaft und die WIF nehmen gemeinsam die Aufsicht
-wahr.
+Die Direktion der Institutionen und der Land- und Forstwirtschaft und die
+WIF nehmen gemeinsam die Aufsicht wahr.
 Art. 7
 Datenbearbeitung und -übermittlung
 1
@@ -158,41 +158,48 @@ Beschluss
 20.04.2021
 20.04.2021
 20.04.2021
+14.12.2021
 
 Berührtes Element
 Erlass
 Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 8 Abs. 1
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 aufgehoben
 geändert
+geändert
 
 Inkrafttreten
 24.11.2020
 01.05.2021
 01.05.2021
 01.05.2021
+01.01.2022
 
 Quelle (ASF seit 2002)
 2020_158
 2021_047
 2021_047
 2021_047
+2021_186
 
 Inkrafttreten
 24.11.2020
 01.05.2021
 01.05.2021
+01.01.2022
 01.05.2021
 
 Quelle (ASF seit 2002)
 2020_158
 2021_047
 2021_047
+2021_186
 2021_047
 
 Änderungstabelle – Nach Artikel
@@ -200,6 +207,7 @@ Berührtes Element
 Erlass
 Art. 5 Abs. 1
 Art. 5 Abs. 3
+Art. 6 Abs. 2
 Art. 8 Abs. 1
 
 Änderungstyp
@@ -207,11 +215,13 @@ Grunderlass
 geändert
 aufgehoben
 geändert
+geändert
 
 Beschluss
 16.11.2020
 20.04.2021
 20.04.2021
+14.12.2021
 20.04.2021
 
 5
