@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/5081/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la profession d'avocat
 
 (OAv)
 
-du 01.07.2003 (version entrée en vigueur le 01.07.2015)
+du 01.07.2003 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -227,12 +227,17 @@ Arrête:
 <sup>2</sup> La demande d'admission est adressée au Service de la justice dans les délais suivants:
 
 - a) du 10 au 28 février pour la session commençant en mai;
-- b) du 15 au 30 juin pour la session commençant en septembre;
+- b) du 1<sup>er</sup> au 15 juin pour la session commençant en septembre;
 - c) du 15 au 31 octobre pour la session commençant en janvier.
 
 <sup>3</sup> La personne candidate verse au Service de la justice, dans le délai qui lui est fixé, un émolument qui est affecté au paiement des frais d'examen conformément à l'article 20 al. 1 let. h et i.
 
-<sup>4</sup> Dans les dix jours après la séance d'appréciation constatant son échec, la personne ayant échoué peut se réinscrire pour la prochaine session.
+<sup>4</sup> Après un échec, le délai de réinscription pour les prochaines épreuves est de 10 jours. Le délai commence à courir:
+
+- a) en cas d'échec aux épreuves écrites, le lendemain du jour de la réception du procès-verbal qui contient la motivation de l'échec;
+- b) en cas d'échec à l'épreuve orale, le lendemain du jour de la séance d'appréciation, qui a lieu au terme de l'épreuve. Si dans les 5 jours après la séance d'appréciation, la motivation écrite du résultat est demandée, le délai de réinscription commence à courir le lendemain du jour de la réception de celle-ci.
+
+<sup>5</sup> Une demande de réinscription, pour les prochaines épreuves écrites ou orales, peut toujours être adressée dans les délais mentionnés à l'article 19c al. 2.
 
 ###### Art. 19d Désistement
 
@@ -274,7 +279,9 @@ Arrête:
 
 <sup>1</sup> L'examen écrit est réussi lorsque chaque épreuve écrite est réussie.
 
-<sup>2</sup> La personne qui a subi un échec obtient une motivation écrite succincte insérée dans l'extrait du procès-verbal constatant l'échec et peut obtenir un entretien avec l'auteur-e du thème dans la ou les branches non réussies.
+<sup>1a</sup> Le résultat est communiqué à l'issue de la séance d'appréciation oralement ou en l'absence du candidat par mail.
+
+<sup>2</sup> La personne qui a subi un échec obtient une motivation écrite succincte insérée dans l'extrait du procès-verbal constatant l'échec.
 
 <sup>3</sup> La personne qui a échoué et qui se présente une nouvelle fois à l'examen subit les épreuves qu'elle n'a pas réussies.
 
@@ -309,7 +316,7 @@ La durée d'une interrogation est de quinze minutes en principe.
 
 <sup>4</sup> La personne qui a échoué à l'oral dispose d'un délai de cinq jours dès la communication orale de son échec pour demander une motivation écrite succincte de son résultat. La Commission d'examen lui communique cette motivation dans les cinq jours.
 
-<sup>5</sup> La personne qui a subi un échec peut également obtenir un entretien avec le président ou la présidente de la Commission d'examen.
+<sup>5</sup> …
 
 ###### Art. 19l Brevet
 
@@ -395,6 +402,14 @@ La durée d'une interrogation est de quinze minutes en principe.
 | 11.12.2012 | Art. 20 | modifié | 01.01.2013 | 2012_121 |
 | 22.06.2015 | Art. 6 | modifié | 01.07.2015 | 2015_057 |
 | 22.06.2015 | Art. 9 | modifié | 01.07.2015 | 2015_057 |
+| 14.12.2021 | Art. 19c al. 2, b) | modifié | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c al. 4 | modifié | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c al. 4, a) | introduit | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c al. 4, b) | introduit | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c al. 5 | introduit | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19h al. 1a | introduit | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19h al. 2 | modifié | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19k al. 5 | abrogé | 01.01.2022 | 2021_182 |
 
 # Tableau des modifications – Par article
 
@@ -411,16 +426,24 @@ La durée d'une interrogation est de quinze minutes en principe.
 | Art. 19a | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19b | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19c | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19c al. 2, b) | modifié | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c al. 4 | modifié | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c al. 4, a) | introduit | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c al. 4, b) | introduit | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c al. 5 | introduit | 14.12.2021 | 01.01.2022 | 2021_182 |
 | Art. 19d | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Section 4a.2 | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19e | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19f | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19g | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19h | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19h al. 1a | introduit | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19h al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_182 |
 | Section 4a.3 | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19i | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19j | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19k | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19k al. 5 | abrogé | 14.12.2021 | 01.01.2022 | 2021_182 |
 | Art. 19l | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Section 4a.4 | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19m | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |

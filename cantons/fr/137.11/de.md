@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/5081/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Anwaltsberuf
 
 (AnwV)
 
-vom 01.07.2003 (Fassung in Kraft getreten am 01.07.2015)
+vom 01.07.2003 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -227,12 +227,17 @@ beschliesst:
 <sup>2</sup> Das Zulassungsgesuch muss innert folgender Fristen an das Amt für Justiz gerichtet werden:
 
 - a) vom 10. bis 28. Februar für die im Mai beginnende Session;
-- b) vom 15. bis 30. Juni für die im September beginnende Session;
+- b) vom 1. bis 15. Juni für die im September beginnende Session;
 - c) vom 15. bis 31. Oktober für die im Januar beginnende Session.
 
 <sup>3</sup> Die Person, die das Examen ablegt, überweist dem Amt für Justiz innerhalb der angesetzten Frist die Gebühr, die gemäss Artikel 20 Abs. 1 Bst. h und i für die Bezahlung der Examenskosten vorgesehen ist.
 
-<sup>4</sup> Wer nicht bestanden hat, kann sich innerhalb von zehn Tagen nach der Bewertungssitzung, an welcher der Misserfolg festgestellt wurde, für die nächste Session neu einschreiben.
+<sup>4</sup> Nach einem Misserfolg beträgt die Frist für die Anmeldung zu den nächsten Prüfungen 10 Tage. Die Frist beginnt zu laufen:
+
+- a) bei nicht bestandenen schriftlichen Prüfungen am Tag nach Erhalt des Protokolls, das die Begründung des Misserfolgs enthält;
+- b) bei nicht bestandenen mündlichen Prüfungen am Tag nach der Bewertungssitzung, die am Ende der Prüfung stattfindet. Wenn innert 5 Tagen nach der Bewertungssitzung eine schriftliche Begründung des Resultats verlangt wird, beginnt die Frist für die Neueinschreibung am Tag nach dem Erhalt der schriftlichen Begründung zu laufen.
+
+<sup>5</sup> Gesuche um eine Neueinschreibung für die nächsten schriftlichen oder mündlichen Prüfungen können jederzeit innert der Fristen nach Artikel 19c Abs. 2 eingereicht werden.
 
 ###### Art. 19d Rückzug
 
@@ -274,7 +279,9 @@ beschliesst:
 
 <sup>1</sup> Das schriftliche Examen gilt als bestanden, wenn jede einzelne schriftliche Prüfung bestanden ist.
 
-<sup>2</sup> Wer eine Prüfung nicht bestanden hat, erhält eine kurze Begründung, die im Protokollauszug enthalten ist, in dem der Misserfolg festgestellt wird, und hat Anrecht auf ein Gespräch mit der Verfasserin oder dem Verfasser des Themas der nichtbestandenen Prüfung oder Prüfungen.
+<sup>1a</sup> Das Ergebnis wird am Ende der Bewertungssitzung mündlich oder in Abwesenheit der Kandidatin oder des Kandidaten per E-Mail mitgeteilt.
+
+<sup>2</sup> Wer eine Prüfung nicht bestanden hat, erhält eine kurze Begründung, die im Protokollauszug enthalten ist, in dem der Misserfolg festgestellt wird.
 
 <sup>3</sup> Wer nicht bestanden hat und erneut zum Examen antritt, muss die Prüfungen wiederholen, die als nicht bestanden bewertet worden sind.
 
@@ -309,7 +316,7 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 
 <sup>4</sup> Wer das mündliche Examen nicht bestanden hat, kann innert einer Frist von fünf Tagen nach der mündlichen Mitteilung des Misserfolgs eine kurze schriftliche Begründung des Ergebnisses verlangen. Die Prüfungskommission stellt diese Begründung innerhalb von fünf Tagen zu.
 
-<sup>5</sup> Wer nicht bestanden hat, hat ebenfalls Anrecht auf ein Gespräch mit der Präsidentin oder dem Präsidenten der Prüfungskommission.
+<sup>5</sup> …
 
 ###### Art. 19l Anwaltspatent
 
@@ -395,6 +402,14 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 | 11.12.2012 | Art. 20 | geändert | 01.01.2013 | 2012_121 |
 | 22.06.2015 | Art. 6 | geändert | 01.07.2015 | 2015_057 |
 | 22.06.2015 | Art. 9 | geändert | 01.07.2015 | 2015_057 |
+| 14.12.2021 | Art. 19c Abs. 2, b) | geändert | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c Abs. 4 | geändert | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c Abs. 4, a) | eingefügt | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c Abs. 4, b) | eingefügt | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19c Abs. 5 | eingefügt | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19h Abs. 1a | eingefügt | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19h Abs. 2 | geändert | 01.01.2022 | 2021_182 |
+| 14.12.2021 | Art. 19k Abs. 5 | aufgehoben | 01.01.2022 | 2021_182 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -411,16 +426,24 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 | Art. 19a | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19b | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19c | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19c Abs. 2, b) | geändert | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c Abs. 4 | geändert | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c Abs. 4, a) | eingefügt | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c Abs. 4, b) | eingefügt | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19c Abs. 5 | eingefügt | 14.12.2021 | 01.01.2022 | 2021_182 |
 | Art. 19d | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Abschnitt 4a.2 | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19e | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19f | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19g | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19h | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19h Abs. 1a | eingefügt | 14.12.2021 | 01.01.2022 | 2021_182 |
+| Art. 19h Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_182 |
 | Abschnitt 4a.3 | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19i | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19j | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19k | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19k Abs. 5 | aufgehoben | 14.12.2021 | 01.01.2022 | 2021_182 |
 | Art. 19l | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Abschnitt 4a.4 | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 19m | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
