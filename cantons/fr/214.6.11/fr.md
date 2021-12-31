@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "214.6.11"
 title: "Reglement über die amtliche Vermessung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/22408/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5107"
 format: "pdf"
 ---
 
 214.6.11
 Règlement sur la mensuration officielle (RMO)
-du 22.03.2005 (version entrée en vigueur le 01.04.2019)
+du 22.03.2005 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 7 novembre 2003 sur la mensuration officielle (LMO);
@@ -347,9 +347,9 @@ Lorsque les réclamations sont liquidées, les géomètres font rapport au
 conseil communal et au Service.
 2
 Conformément à l'article 149 de la loi du 30 mai 1990 sur les améliorations
-foncières (LAF), les documents relatifs aux groupements parcellaires agricoles sont soumis à l'approbation du Service de l'agriculture et ceux qui sont
-relatifs aux groupements parcellaires forestiers, à celle du Service des forêts
-et de la nature.
+foncières (LAF), les documents relatifs aux groupements parcellaires agricoles sont soumis à l'approbation de Grangeneuve et ceux qui sont relatifs
+aux groupements parcellaires forestiers, à celle du Service des forêts et de la
+nature.
 Art. 27
 Mise en vigueur (art. 71 LMO)
 1
@@ -501,10 +501,14 @@ Les émoluments perçus pour le contrôle de verbaux sont fixés en fonction
 du nombre d'immeubles concernés, selon l'état résultant du verbal.
 2
 Le barème est le suivant (hors TVA):
-a) de 1 à 3 immeubles: Fr. 120
-b) de 4 à 10 immeubles: Fr. 150
-c) de 11 à 20 immeubles: Fr. 200
-d) plus de 20 immeubles: Fr. 300
+a) de 1 à 3 immeubles:
+Fr. 120
+b) de 4 à 10 immeubles:
+Fr. 150
+c) de 11 à 20 immeubles:
+Fr. 200
+d) plus de 20 immeubles:
+Fr. 300
 3
 Les modifications ultérieures sont facturées au prix de 50 francs (hors
 TVA).
@@ -709,20 +713,31 @@ La part des frais d'investissement varie en fonction de la densité de l'informa
 l'article 3 OTEMO.
 3
 Lorsque la diffusion ne porte que sur une partie des couches de la mensuration, l'émolument est calculé par couches selon le système suivant:
-a) prix de base: 20 %
-b) couche des biens-fonds: 20 %
-c) couche de la couverture du sol: 20 %
+a) prix de base:
+20 %
+b) couche des biens-fonds:
+20 %
+c) couche de la couverture du sol:
+20 %
 14
 
 214.6.11
 
 Mensuration officielle – R
 
-d) couche des points fixes: 10 %
-e) couche des objets divers et éléments linéaires: 10 %
+d)
+e)
 f)
-couche de la nomenclature, y compris les adresses: 10 %
-g) couches des conduites et des divisions administratives: 10 %
+g)
+
+couche des points fixes:
+10 %
+couche des objets divers et éléments linéaires:
+10 %
+couche de la nomenclature, y compris les adresses:
+10 %
+couches des conduites et des divisions administratives:
+10 %
 4
 La diffusion de la couche altimétrie fait l'objet d'une tarification dictée par
 les instructions et tarifs de la Confédération.
@@ -754,7 +769,6 @@ de l'émolument, lorsque la diffusion est utilisée à des fins scolaires ou sci
 2
 Sous réserve des frais perçus en relation avec la diffusion de la couche altimétrique (art. 58 al. 3), sont exonérés de l'émolument:
 a) les services de l'administration générale de la Confédération;
-
 15
 
 214.6.11
@@ -762,7 +776,6 @@ a) les services de l'administration générale de la Confédération;
 Mensuration officielle – R
 
 b)
-
 c)
 4
 4.1
@@ -816,7 +829,6 @@ a) le règlement du 20 décembre 1988 d'exécution de la loi sur la mensuration 
 Mensuration officielle – R
 
 b)
-
 c)
 
 l'arrêté du 19 septembre 1994 définissant le modèle des données et des
@@ -913,6 +925,7 @@ Elément touché
 21.02.2017
 21.02.2017
 02.04.2019
+14.12.2021
 
 Acte
 Art. 26
@@ -956,6 +969,7 @@ Art. 52
 Art. 63
 Art. 63a
 Art. 64
+Art. 26 al. 2
 Art. 26 al. 2
 
 Type de
@@ -1002,6 +1016,7 @@ modifié
 modifié
 introduit
 abrogé
+modifié
 modifié
 
 18
@@ -1051,6 +1066,7 @@ vigueur
 01.04.2017
 01.04.2017
 01.04.2019
+01.01.2022
 
 Source (ROF depuis 2002)
 2005_036
@@ -1096,6 +1112,7 @@ Source (ROF depuis 2002)
 2017_018
 2017_018
 2019_023
+2021_186
 
 214.6.11
 
@@ -1125,6 +1142,7 @@ Art. 22
 Art. 23
 Art. 25
 Art. 26
+Art. 26 al. 2
 Art. 26 al. 2
 Art. 27
 Art. 30
@@ -1164,6 +1182,7 @@ abrogé
 abrogé
 abrogé
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1217,6 +1236,7 @@ Adoption
 21.02.2017
 27.03.2007
 02.04.2019
+14.12.2021
 21.02.2017
 21.02.2017
 21.02.2017
@@ -1265,6 +1285,7 @@ vigueur
 01.04.2017
 01.03.2007
 01.04.2019
+01.01.2022
 01.04.2017
 01.04.2017
 01.04.2017
@@ -1310,6 +1331,7 @@ Source (ROF depuis 2002)
 2017_018
 2007_044
 2019_023
+2021_186
 2017_018
 2017_018
 2017_018

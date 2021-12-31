@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "214.6.11"
 title: "Reglement über die amtliche Vermessung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/22408/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5107"
 format: "pdf"
 ---
 
 214.6.11
 Reglement über die amtliche Vermessung (AVR)
-vom 22.03.2005 (Fassung in Kraft getreten am 01.04.2019)
+vom 22.03.2005 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 7. November 2003 über die amtliche Vermessung (AVG);
@@ -47,7 +47,6 @@ Art. 3
 Kommissionen (Art. 6 und 8 AVG)
 1
 Die Rekurskommission für die Ersterhebung und die Nomenklaturkommissionen haben ihren Sitz beim Amt in Freiburg.
-
 1
 
 214.6.11
@@ -200,7 +199,6 @@ Nummerierung der Grundstücke (Art. 24 AVG)
 Die für die Nummerierung der Grundstücke verfügbaren Nummern werden
 von der Datenbank der Liegenschaftsbeschreibungen zugewiesen. Die für die
 Nummerierung der Stockwerkeigentumsanteile verfügbaren Nummern werden jedoch vom Grundbuchamt vergeben.
-
 4
 
 214.6.11
@@ -361,8 +359,7 @@ Nach Erledigung der Einsprachen erstattet die Geometerin oder der Geometer dem G
 
 Amtliche Vermessung – R
 
-Nach Artikel 149 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen (BVG) müssen die Dokumente von landwirtschaftlichen Flurbereinigungen dem Amt für Landwirtschaft und diejenigen der Flurbereinigungen
-der Forstwirtschaft dem Amt für Wald und Natur zur Genehmigung unterbreitet werden.
+Nach Artikel 149 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen (BVG) müssen die Dokumente von landwirtschaftlichen Flurbereinigungen Grangeneuve und diejenigen der Flurbereinigungen der Forstwirtschaft dem Amt für Wald und Natur zur Genehmigung unterbreitet werden.
 2
 
 Art. 27
@@ -401,17 +398,15 @@ Die Gemeinde nimmt in ihr Budget die Kosten auf, die zu ihren Lasten gehen, name
 a) die Kosten für die Bestimmung und Ausarbeitung des öffentlichen Gebiets und der öffentlichen Durchgänge (Art. 50 Abs. 2 AVG) und die
 Kosten für eine allfällige Bearbeitung von Vereinbarungen (Art. 53
 AVG);
-
+b) die Kosten für die Annahme der Strassennamen und der Gebäudenummerierung (Art. 52 AVG);
 8
 
 214.6.11
 
 Amtliche Vermessung – R
 
-b)
 c)
 
-die Kosten für die Annahme der Strassennamen und der Gebäudenummerierung (Art. 52 AVG);
 ihren Anteil an den Kosten, die sie als Gemeinwesen oder als Privateigentümerin zu tragen hat (Art. 72 AVG).
 
 Art. 30
@@ -522,10 +517,14 @@ Die für die Kontrolle von Verbalen erhobenen Gebühren werden nach der
 Anzahl betroffener Grundstücke, entsprechend dem aus dem Verbal resultierenden Bestand, festgesetzt.
 2
 Es gilt folgender Tarif (ohne MWST):
-a) 1 bis 3 Grundstücke: Fr. 120
-b) 4 bis 10 Grundstücke: Fr. 150
-c) 11 bis 20 Grundstücke: Fr. 200
-d) mehr als 20 Grundstücke: Fr. 300
+a) 1 bis 3 Grundstücke:
+Fr. 120
+b) 4 bis 10 Grundstücke:
+Fr. 150
+c) 11 bis 20 Grundstücke:
+Fr. 200
+d) mehr als 20 Grundstücke:
+Fr. 300
 3
 Nachträgliche Änderungen werden zum Preis von 50 Franken (ohne
 MWST) in Rechnung gestellt.
@@ -740,11 +739,16 @@ Der Anteil der Investitionskosten variiert je nach Dichte der abgegebenen
 Informationen. Er bemisst sich nach den in Artikel 3 TVAV definierten Toleranzstufen.
 3
 Betrifft die Abgabe nur einen Teil der Vermessungsebenen, so wird die Gebühr wie folgt nach Ebenen berechnet:
-a) Grundpreis: 20 %
-b) Liegenschaftsebene: 20 %
-c) Bodenbedeckungsebene: 20 %
-d) Fixpunktebene: 10 %
-e) Ebene Einzelobjekte und Linienelemente: 10 %
+a) Grundpreis:
+20 %
+b) Liegenschaftsebene:
+20 %
+c) Bodenbedeckungsebene:
+20 %
+d) Fixpunktebene:
+10 %
+e) Ebene Einzelobjekte und Linienelemente:
+10 %
 
 15
 
@@ -753,8 +757,10 @@ e) Ebene Einzelobjekte und Linienelemente: 10 %
 Amtliche Vermessung – R
 
 f)
-Ebene Nomenklatur, einschliesslich Adressen: 10 %
-g) Ebene Rohrleitungen und administrative Einteilung: 10 %
+Ebene Nomenklatur, einschliesslich Adressen:
+10 %
+g) Ebene Rohrleitungen und administrative Einteilung:
+10 %
 4
 Für die Abgabe der Ebene Höhen ist die Tarifgestaltung entsprechend den
 Anweisungen und Tarifen des Bundes zwingend.
@@ -931,6 +937,7 @@ Beschluss
 21.02.2017
 21.02.2017
 02.04.2019
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -976,6 +983,7 @@ Art. 63
 Art. 63a
 Art. 64
 Art. 26 Abs. 2
+Art. 26 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1020,6 +1028,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
 geändert
 
 19
@@ -1068,6 +1077,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
 2005_036
@@ -1113,6 +1123,7 @@ Quelle (ASF seit 2002)
 2017_018
 2017_018
 2019_023
+2021_186
 
 214.6.11
 
@@ -1142,6 +1153,7 @@ Art. 22
 Art. 23
 Art. 25
 Art. 26
+Art. 26 Abs. 2
 Art. 26 Abs. 2
 Art. 27
 Art. 30
@@ -1180,6 +1192,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1233,6 +1246,7 @@ Beschluss
 21.02.2017
 27.03.2007
 02.04.2019
+14.12.2021
 21.02.2017
 21.02.2017
 21.02.2017
@@ -1280,6 +1294,7 @@ Inkrafttreten
 01.04.2017
 01.03.2007
 01.04.2019
+01.01.2022
 01.04.2017
 01.04.2017
 01.04.2017
@@ -1325,6 +1340,7 @@ Quelle (ASF seit 2002)
 2017_018
 2007_044
 2019_023
+2021_186
 2017_018
 2017_018
 2017_018
