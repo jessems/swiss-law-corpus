@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/31"
 title: "Federal Act of 18 March 2016 on the Surveillance of Post and Telecommunications (SPTA)"
 short: "SPTA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2018-31-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Surveillance of Post and Telecommunications
 
 (SPTA)
 
-of 18 March 2016 (Status as of 1 January 2021)
+of 18 March 2016 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -290,7 +290,7 @@ Providers of telecommunications services shall supply the Service with the follo
 
 <sup>2</sup> It shall regulate the form and retention of information requests.
 
-<sup>3</sup> It may provide that the data referred to in Articles 21 and 22 be made accessible online to the authorities referred to in Article 15 and that the data shall be supplied free of charge and around the clock.
+<sup>3</sup> It may provide that the data referred to in Articles 21 and 22 be made accessible online at all times to the authorities referred to in Article 15.[^29]
 
 ###### Art. 24 Information before ordering surveillance
 
@@ -422,7 +422,7 @@ A person is considered missing if the following conditions are met:
 - a. his or her whereabouts are unknown or disproportionately difficult to determine; and
 - b. there are serious indications that his or her health or life are in grave danger.
 
-<sup>3</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^29], provided the previous measures for telecommunications surveillance pursuant to Art. 269 CrimPC have been unsuccessful, or a search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Art. 269<sup>bis</sup> CrimPC.
+<sup>3</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^30], provided the previous measures for telecommunications surveillance pursuant to Art. 269 CrimPC have been unsuccessful, or a search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Art. 269<sup>bis</sup> CrimPC.
 
 <sup>4</sup> The competent authority may also inspect data on third parties where this appears necessary in the circumstances in order to find the missing person.
 
@@ -430,34 +430,46 @@ A person is considered missing if the following conditions are met:
 
 <sup>1</sup> Outside criminal proceedings, the competent authority may order surveillance of post and telecommunications in order to find a person on whom a legally binding and enforceable custodial sentence or custodial measure has been imposed, provided the previous search measures have been unsuccessful or if a search would be futile or would be disproportionately difficult in the absence of surveillance.
 
-<sup>2</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^30] and computer programs pursuant to Article 269<sup>ter</sup>CrimPC, provided the previous measures for telecommunications surveillance pursuant to Article 269 CrimPC have been unsuccessful, or the search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Article 269<sup>bis</sup> and 269<sup>ter</sup> CrimPC.
+<sup>2</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^31] and computer programs pursuant to Article 269<sup>ter</sup>CrimPC, provided the previous measures for telecommunications surveillance pursuant to Article 269 CrimPC have been unsuccessful, or the search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Article 269<sup>bis</sup> and 269<sup>ter</sup> CrimPC.
 
 <sup>3</sup> It may also inspect data on third parties, provided the requirements of Article 270 CrimPC are met *mutatis mutandis*.
 
 ###### Art. 37 Procedure
 
-<sup>1</sup> Articles 271, 272 and 274–279 CrimPC[^31] apply *mutatis mutandis* to the procedure.
+<sup>1</sup> Articles 271, 272 and 274–279 CrimPC[^32] apply *mutatis mutandis* to the procedure.
 
 <sup>2</sup> In the case of an emergency search, the persons under surveillance shall be informed as soon as possible in derogation from Article 279 CrimPC.
 
 <sup>3</sup> The Confederation and the cantons shall designate the ordering authority, the approving authority and the appeal body. A surveillance order requires approval by a judicial authority.
 
-# Section 9 Costs and Fees
+# Section 9[^33] Costs
 
-###### Art. 38
+###### Art. 38 Principles
 
-<sup>1</sup> The costs of the facilities required to fulfil the obligations under this Act shall be borne by the entities obliged to cooperate.
+<sup>1</sup> The entities obliged to cooperate shall bear the costs of the facilities required to fulfil their obligations under this Act.
 
-<sup>2</sup> The entities obliged to cooperate shall receive adequate compensation from the Service for the costs of the individual surveillance measure.
+<sup>2</sup> They shall receive adequate compensation from the Service for the costs that they incur in conducting surveillance and providing information pursuant to Articles 21 and 22.
 
-<sup>3</sup>
+<sup>3</sup> The cantons shall contribute the costs incurred by the Service in providing its services and paying compensation to the entities obliged to cooperate.
 
-The ordering authority shall pay the Service a total fee consisting of:
+<sup>4</sup>
 
-- a. a fee for the services provided by the Service;
-- b. compensation for the services provided by the entities obliged to cooperate.
+The Federal Council may provide that:
 
-<sup>4</sup> The Federal Council shall determine the compensation and the fees.
+- a. the entities obliged to cooperate receive no compensation for providing any information or for providing certain information;
+- b. services provided by the Service in connection with the provision of any information or certain information are not taken into account in calculating the cantons' contribution to the costs.
+
+###### Art. 38a Modalities
+
+<sup>1</sup> The Federal Council shall regulate the calculation and disbursement of compensation and the calculation and collection of contributions to costs.
+
+<sup>2</sup> It may provide that the compensation and contributions to costs are calculated on an individual basis or at a flat rate.
+
+<sup>3</sup> It shall specify the tariffs for calculations made on an individual basis.
+
+<sup>4</sup> For calculations made on a flat-rate basis, it shall take account of the extent to which the costs may be attributed to the Confederation or to individual cantons according to the benefit of the information and the surveillance. If the cantons have agreed on the shares of the overall costs that they are each to bear, the allocation of costs shall be based on this agreement.
+
+<sup>5</sup> In the case of flat-rate compensation and contributions to costs, the Service shall provide statements on its services and those of the entities obliged to cooperate showing the amounts that would be incurred in the case of an individual assessment.
 
 # Section 10 Criminal Provisions
 
@@ -480,7 +492,7 @@ shall be liable to a fine not exceeding 100,000 francs.
 
 ###### Art. 40 Jurisdiction
 
-<sup>1</sup> Offences under Article 39 shall be prosecuted and adjudicated in accordance with the Federal Act of 22 March 1974[^32] on Administrative Criminal Law.
+<sup>1</sup> Offences under Article 39 shall be prosecuted and adjudicated in accordance with the Federal Act of 22 March 1974[^34] on Administrative Criminal Law.
 
 <sup>2</sup> The Service is responsible for the prosecution and adjudication.
 
@@ -490,7 +502,7 @@ shall be liable to a fine not exceeding 100,000 francs.
 
 <sup>1</sup> The Service shall oversee compliance with the legislation on surveillance of post and telecommunications.
 
-<sup>2</sup> If it identifies an infringement of the law, it may take the measures referred to in Article 58 paragraph 2 letter a TCA[^33] *mutatis mutandis* against providers of telecommunications services. It may order precautionary measures.
+<sup>2</sup> If it identifies an infringement of the law, it may take the measures referred to in Article 58 paragraph 2 letter a TCA[^35] *mutatis mutandis* against providers of telecommunications services. It may order precautionary measures.
 
 ###### Art. 42 Rights of appeal
 
@@ -522,15 +534,15 @@ The repeal and amendment of other legislation are regulated in the Annex.
 
 ###### Art. 46 Coordination with the Intelligence Service Act of <br>25 September 2015
 
-*Regardless of whether this Act or the Intelligence Service Act of 25 September 2015**[^34]**comes into effect first, the provisions below shall on the commencement of the Act that comes into force later or on commencement of both Acts at the same time be worded as follows:*
+*Regardless of whether this Act or the Intelligence Service Act of 25 September 2015**[^36]**comes into effect first, the provisions below shall on the commencement of the Act that comes into force later or on commencement of both Acts at the same time be worded as follows:*
 
-<sup>1.</sup> Federal Act of 18 March 2016**[^35]** on the Surveillance of Post and Telecommunications
-
-…[^36]
-
-<sup>2.</sup> Intelligence Service Act of 25 September 2015**[^37]**
+<sup>1.</sup> Federal Act of 18 March 2016**[^37]** on the Surveillance of Post and Telecommunications
 
 …[^38]
+
+<sup>2.</sup> Intelligence Service Act of 25 September 2015**[^39]**
+
+…[^40]
 
 ###### Art. 47 Referendum and commencement
 
@@ -538,7 +550,7 @@ The repeal and amendment of other legislation are regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 March 2018[^39]
+Commencement date: 1 March 2018[^41]
 
 Annex
 
@@ -548,13 +560,13 @@ Annex
 
 I
 
-The Federal Act of 6 October 2000[^40] on the Surveillance of Post and Telecommunications is repealed.
+The Federal Act of 6 October 2000[^42] on the Surveillance of Post and Telecommunications is repealed.
 
 II
 
 The legislation below is amended as follows:
 
-…[^41]
+…[^43]
 
 [^1]: SR 101
 [^2]: BBl 2013 2683
@@ -584,16 +596,18 @@ The legislation below is amended as follows:
 [^26]: SR 784.10
 [^27]: See Art. 46 No 1.
 [^28]: See Art. 46 No 1.
-[^29]: SR 312.0
+[^29]: Amended by No I 9 of the FA of 19 March 2021 on Administrative Facilitations and a Relief of the Federal Budget, in force since 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
 [^30]: SR 312.0
 [^31]: SR 312.0
-[^32]: SR 313.0
-[^33]: SR 784.10
-[^34]: SR 121
-[^35]: SR 780.1
-[^36]: These provisions are integrated into the text.
-[^37]: SR 121
-[^38]: The provisions may be consulted under AS 2018 117.
-[^39]: FCD of 15 Nov. 2017.
-[^40]: [AS 2001 3096, 2003 3043 No I 2, 2004 3693, 2007 921 Annex No 3, 2010 1881 Annex 1 No. II 26 3267 Annex No II 14, 2017 4095 Annex No II 12]
-[^41]: The amendments may be consulted under AS 2018 117.
+[^32]: SR 312.0
+[^33]: Amended by No I 9 of the FA of 19 March 2021 on Administrative Facilitations and a Relief of the Federal Budget, in force since 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^34]: SR 313.0
+[^35]: SR 784.10
+[^36]: SR 121
+[^37]: SR 780.1
+[^38]: These provisions are integrated into the text.
+[^39]: SR 121
+[^40]: The provisions may be consulted under AS 2018 117.
+[^41]: FCD of 15 Nov. 2017.
+[^42]: [AS 2001 3096; 2003 3043 No I 2; 2004 3693; 2007 921 Annex No 3; 2010 1881 Annex 1 No II 26, 3267 Annex No II 14; 2017 4095 Annex No II 12]
+[^43]: The amendments may be consulted under AS 2018 117.
