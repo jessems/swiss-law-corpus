@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20170901/de/xml/fedlex-data-admin-ch-eli-cc-2002-29-20170901-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Wahrnehmung kriminalpolizeilicher <br>Aufgaben im Bundesamt für Polizei
 
-vom 30. November 2001 (Stand am 1. September 2017)
+vom 30. November 2001 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -130,7 +130,7 @@ Darüber hinaus kann die Bundeskriminalpolizei Personendaten folgenden Behörden
 f.[^18] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^19], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
 
 - g. der Eidgenössischen Spielbankenkommission zur Unterstützung ihrer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
-- h.[^20] …
+- h.[^20] ...
 - i. den mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt.
 
 <sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^21] auf Verlangen alle Personendaten bekannt gegeben.
@@ -164,9 +164,9 @@ Sie haben insbesondere folgende Aufgaben:
 
 <sup>3</sup> Zur Erfüllung ihrer Aufgaben arbeiten sie im Rahmen von Artikel 13 Absatz 2 ZentG und Artikel 6 Absatz 2 Buchstaben a und b dieser Verordnung mit ausländischen Behörden zusammen. Für die Zusammenarbeit mit inländischen Behörden gelten die Artikel 4–7.
 
-<sup>3bis</sup> Fedpol kann im Einvernehmen mit der Eidgenössischen Zollverwaltung (EZV) Aufgaben der Polizeiverbindungsleute an die Verbindungsleute der EZV delegieren. Die Verbindungleute der EZV sind im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt, soweit dies für die Aufgabenerfüllung erforderlich ist.[^24]
+<sup>3bis</sup> Fedpol kann im Einvernehmen mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^24] Aufgaben der Polizeiverbindungsleute an die Verbindungsleute des BAZG delegieren. Die Verbindungleute des BAZG sind im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt, soweit dies für die Aufgabenerfüllung erforderlich ist.[^25]
 
-<sup>4</sup> Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss von Vereinbarungen mit dem Ausland über die Stationierung von Polizeiverbindungsleuten.[^25]
+<sup>4</sup> Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss von Vereinbarungen mit dem Ausland über die Stationierung von Polizeiverbindungsleuten.[^26]
 
 ###### Art. 9 Meldepflicht im Bereich des organisierten Verbrechens
 
@@ -185,11 +185,11 @@ Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie kri
 
 ###### Art. 10 Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
-<sup>1</sup> Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951[^26] befasst sind.
+<sup>1</sup> Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951[^27] befasst sind.
 
 <sup>2</sup> Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951 eingeleiteten Ermittlungsverfahren und die damit verbundenen technischen Überwachungsmassnahmen. Besteht die Widerhandlung ausschliesslich im Konsum oder Handel mit geringfügigen Mengen von Betäubungsmitteln, so kann sich die meldende Stelle unter Hinweis auf diesen Umstand auf Kurzangaben beschränken.
 
-###### Art. 10a[^27] Finanzhilfe an das Schweizerische Polizeiinstitut
+###### Art. 10a[^28] Finanzhilfe an das Schweizerische Polizeiinstitut
 
 <sup>1</sup> Als Leistungen, für die der Bund dem Schweizerischen Polizeiinstitut (SPI) Finanzhilfen gewährt, gelten namentlich Aus- und Weiterbildungskurse zur inneren Sicherheit, die für Mitarbeiterinnen und Mitarbeiter des Bundes oder kantonaler Sicherheitsorgane durchgeführt werden. Die Finanzhilfe wird aufgrund des Jahresprogramms des SPI pauschal festgelegt.
 
@@ -197,9 +197,9 @@ Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie kri
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 1997[^28] über kriminalpolizeiliche Zentralstellen im Bundesamt für Polizeiwesen wird aufgehoben.
+Die Verordnung vom 19. November 1997[^29] über kriminalpolizeiliche Zentralstellen im Bundesamt für Polizeiwesen wird aufgehoben.
 
-###### Art. 12[^29] Inkrafttreten
+###### Art. 12[^30] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
@@ -226,9 +226,10 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 [^21]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 [^22]: SR 152.1
 [^23]: Fassung gemäss Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^24]: Eingefügt durch Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^25]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^26]: SR 812.121
-[^27]: Eingefügt durch Anhang 4 Ziff. II 5 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^28]: [AS 1998 34, 2000 766 Art. 125 Ziff. 1]
-[^29]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^25]: Eingefügt durch Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^26]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^27]: SR 812.121
+[^28]: Eingefügt durch Anhang 4 Ziff. II 5 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^29]: [AS 1998 34; 2000 766 Art. 125 Ziff. 1]
+[^30]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
