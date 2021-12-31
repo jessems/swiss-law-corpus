@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182621/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "pdf"
 ---
 
 810.21
 Reglement über die Abfallbewirtschaftung (ABR)
-vom 20.01.1998 (Fassung in Kraft getreten am 01.01.2020)
+vom 20.01.1998 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 13. November 1996 über die Abfallbewirtschaftung (ABG);
@@ -165,7 +165,10 @@ Die Direktion entscheidet über die Erteilung oder die Verweigerung der Bewillig
 2
 Die Direktion kann die Bewilligung mit Auflagen oder Bedingungen für
 den Betrieb der Anlage und für die Dauer der Bewilligung versehen.
-3 Strafbestimmungen
+3
+
+…
+
 Art. 13
 
 …
@@ -174,36 +177,18 @@ Art. 14
 
 …
 
-Art. 14a Pauschalbetrag der Ordnungsbussen (Art. 36a Abs. 4 ABG)
-1
-Der Pauschalbetrag der Ordnungsbusse beträgt 50 Franken für kleine isolierte Abfälle wie Zigarettenkippen, Kaugummis, Essensreste, Papier, Verpackungen, Getränkedosen, Flaschen.
-2
-Der Pauschalbetrag der Ordnungsbusse beträgt 150 Franken für eine Ansammlung von kleinen Abfällen wie Zigarettenkippen, Kaugummis, Essensreste, Papier, Verpackungen, Getränkedosen, Flaschen bis zu einem Volumen
-von 17 Litern.
-3
-Gemäss Artikel 24 Abs. 1 des Bundesgesetzes vom 20. Juni 2003 über das
-Jugendstrafrecht und Artikel 4 des Bundesgesetzes vom 22. März 1974 über
-das Verwaltungsstrafrecht gilt dieses Reglement nicht für Jugendliche, die
-das 15. Altersjahr noch nicht vollendet haben.
+Art. 14a
 
-4
+…
 
-810.21
+Art. 14b
 
-Abfallbewirtschaftung – R
+…
 
-Art. 14b Übertragung der Kompetenz – Grundsatz
-1
-Die Kompetenz zur Verhängung von Ordnungsbussen im Sinne des Gesetzes über die Abfallbewirtschaftung und dieses Reglements wird gemäss Beschluss über die Verhängung von Ordnungsbussen durch die Gemeinden, der
-sinngemäss gilt, an die Gemeinden übertragen; die besonderen Bestimmungen dieses Reglements bleiben vorbehalten.
-Art. 14c Übertragung der Kompetenz – Besondere Bestimmungen
-1
-Die Gemeindebeamtinnen und -beamten, die in Anwendung dieses Reglements mit der Erhebung von Ordnungsbussen beauftragt sind, tragen eine
-Dienstuniform oder zumindest ein Kennzeichen.
-2
-Bei der Prüfung der Gesuche der Gemeinden für eine Übertragung der
-Kompetenz hört die Sicherheits- und Justizdirektion die Raumplanungs-,
-Umwelt- und Baudirektion an, bevor sie das Gesuch an den Staatsrat weiterleitet.
+Art. 14c
+
+…
+
 4 Schlussbestimmungen
 Art. 15
 
@@ -214,13 +199,21 @@ Art. 15a
 Übergangsrecht betreffend die Änderung vom 10. Dezember
 2019
 1
-Die Gemeinden, die bei Inkrafttreten der Änderung vom 10. Dezember
-2019 dieses Reglements über eine Kompetenzübertragung gemäss Beschluss
-über die Verhängung von Ordnungsbussen durch die Gemeinden verfügen,
-sind befugt, Ordnungsbussen nach dem Gesetz über die Abfallbewirtschaftung und diesem Reglement zu verhängen.
+Die Gemeinden, die bei Inkrafttreten der Änderung dieses Reglements vom
+10. Dezember 2019 über eine Kompetenzdelegation gemäss KOBG verfügen,
+sind befugt, Ordnungsbussen nach dem Gesetz über die Abfallbewirtschaftung und diesem Reglement zu verhängen, bis die Übertragung der Kompetenz an die Gemeinde erneuert werden muss.
+
+4
+
+810.21
+
+Abfallbewirtschaftung – R
+
+Die mit der Erhebung von Ordnungsbussen betrauten Beamtinnen und Beamten, welche die obligatorische Ausbildung nach Artikel 12 Abs. 1 Bst. b
+KOBG bereits besucht haben, sind von der obligatorischen Ausbildung befreit, bis die Übertragung der Kompetenz an die Gemeinde erneuert werden
+muss.
 2
-Die mit der Erhebung von Ordnungsbussen betrauten Beamtinnen und Beamten, welche die obligatorische Ausbildung nach Artikel 5 Abs. 2 des Beschlusses vom 20. September 1993 über die Verhängung von Ordnungsbussen durch die Gemeinden bereits besucht haben, sind von der obligatorischen
-Schulung befreit, bis die Übertragung der Kompetenz an die Gemeinde erneuert werden muss.
+
 Art. 16
 
 …
@@ -229,13 +222,6 @@ Art. 17
 Aufhebung bisherigen Rechts
 1
 Der Beschluss vom 11. November 1996 über die Gebühr für die Beseitigung von ausser Gebrauch stehenden Fahrzeugen (SGF 812.17) wird aufgehoben.
-
-5
-
-810.21
-
-Abfallbewirtschaftung – R
-
 Art. 18
 Inkrafttreten und Veröffentlichung
 1
@@ -247,7 +233,7 @@ A1
 
 ANHANG 1 ...
 
-6
+5
 
 810.21
 
@@ -275,6 +261,12 @@ Beschluss
 10.12.2019
 10.12.2019
 31.01.2020
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 Berührtes Element
 Erlass
@@ -298,6 +290,12 @@ Art. 14a
 Art. 14b
 Art. 14c
 Art. 15a
+Abschnitt 3
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 15a Abs. 1
+Art. 15a Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -321,6 +319,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 
 Inkrafttreten
 01.02.1998
@@ -344,6 +348,12 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1998 f 25 / d 25
@@ -367,6 +377,12 @@ BL/AGS 1999 f 426 / d 435
 2020_001
 2020_001
 2020_012
+2021_148
+2021_148
+2021_148
+2021_148
+2021_148
+2021_148
 
 Inkrafttreten
 01.02.1998
@@ -382,14 +398,9 @@ Inkrafttreten
 01.01.2010
 01.07.2013
 01.01.2020
+01.01.2022
 01.01.2000
 01.07.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.07.2013
-01.01.2000
 
 Quelle (ASF seit 2002)
 BL/AGS 1998 f 25 / d 25
@@ -405,14 +416,9 @@ BL/AGS 1999 f 426 / d 435
 2009_133
 2013_041
 2020_001
+2021_148
 BL/AGS 1999 f 426 / d 435
 2011_061
-2020_001
-2020_001
-2020_001
-2020_012
-2013_041
-BL/AGS 1999 f 426 / d 435
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -429,14 +435,9 @@ Art. 6
 Art. 9
 Art. 9
 Abschnitt 3
+Abschnitt 3
 Art. 13
 Art. 14
-Art. 14a
-Art. 14b
-Art. 14c
-Art. 15a
-Art. 16
-Abschnitt A1
 
 Änderungstyp
 Grunderlass
@@ -453,11 +454,6 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
 aufgehoben
 
@@ -475,19 +471,78 @@ Beschluss
 01.12.2009
 04.06.2013
 10.12.2019
+23.11.2021
 15.11.1999
 21.06.2011
+
+6
+
+810.21
+
+Abfallbewirtschaftung – R
+Berührtes Element
+Art. 14a
+Art. 14a
+Art. 14b
+Art. 14b
+Art. 14c
+Art. 14c
+Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 16
+Abschnitt A1
+
+Änderungstyp
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+Beschluss
 10.12.2019
+23.11.2021
 10.12.2019
+23.11.2021
 10.12.2019
+23.11.2021
 31.01.2020
+23.11.2021
+23.11.2021
 04.06.2013
 15.11.1999
 
 7
 
-810.21
+Inkrafttreten
+01.01.2020
+01.01.2022
+01.01.2020
+01.01.2022
+01.01.2020
+01.01.2022
+01.01.2020
+01.01.2022
+01.01.2022
+01.07.2013
+01.01.2000
 
-Abfallbewirtschaftung – R
-
-8
+Quelle (ASF seit 2002)
+2020_001
+2021_148
+2020_001
+2021_148
+2020_001
+2021_148
+2020_012
+2021_148
+2021_148
+2013_041
+BL/AGS 1999 f 426 / d 435

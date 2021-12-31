@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182621/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "pdf"
 ---
 
 810.21
 Règlement sur la gestion des déchets (RGD)
-du 20.01.1998 (version entrée en vigueur le 01.01.2020)
+du 20.01.1998 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 13 novembre 1996 sur la gestion des déchets (LGD);
@@ -169,7 +169,7 @@ La Direction décide de l'octroi ou du rejet de l'autorisation.
 Elle peut assortir cette dernière de charges et conditions relatives à l'exploitation et à la durée de l'autorisation.
 3
 
-Dispositions pénales
+…
 
 Art. 13
 
@@ -179,39 +179,18 @@ Art. 14
 
 …
 
-Art. 14a Montant forfaitaire des amendes d'ordre (art. 36a al. 4 LGD)
-1
-Le montant forfaitaire des amendes d'ordre est fixé à 50 francs pour les petits déchets isolés tels que mégot, chewing-gum, reste de repas, papier, emballage, canette, bouteille.
-2
-Le montant forfaitaire des amendes d'ordre est fixé à 150 francs pour un ensemble de petits déchets tels que mégots, chewing-gums, restes de repas, papiers, emballages, canettes, bouteilles, d'un volume total allant jusqu'à
-17 litres.
-3
-Le présent règlement ne s'applique pas aux mineur-e-s de moins de 15 ans
-conformément à l'article 24 al. 1 de la loi fédérale du 20 juin 2003 régissant
-la condition pénale des mineurs et à l'article 4 de la loi fédérale du 22 mars
-1974 sur le droit pénal administratif.
-Art. 14b Délégation de compétence – Principe
-1
-Sous réserve des dispositions particulières prévues par le présent règlement,
-la délégation, aux communes, de la compétence de percevoir des amendes
-d'ordre sur la base de la loi sur la gestion des déchets et du présent règlement
-s'opère selon l'arrêté concernant la délégation, aux communes, de la compétence d'infliger des amendes d'ordre, applicable par analogie.
+Art. 14a
 
-4
+…
 
-810.21
+Art. 14b
 
-Gestion des déchets – R
+…
 
-Art. 14c Délégation de compétence – Dispositions particulières
-1
-Les agents et agentes communaux chargés de percevoir des amendes d'ordre
-en application du présent règlement portent un uniforme ou, à tout le moins,
-un signe distinctif.
-2
-Lors de l'examen des demandes de délégation formulées par les communes,
-la Direction de la sécurité et de la justice consulte la Direction de l'aménagement, de l'environnement et des constructions avant de les transmettre au
-Conseil d'Etat.
+Art. 14c
+
+…
+
 4
 
 Dispositions finales
@@ -223,18 +202,23 @@ Art. 15
 Art. 15a Droit transitoire relatif à la modification du 10 décembre 2019
 1
 Les communes bénéficiant, à la date d'entrée en vigueur de la modification
-du 10 décembre 2019 du présent règlement, d'une délégation de compétence,
-au sens de l'arrêté concernant la délégation, aux communes, de la compétence
-d'infliger des amendes d'ordre, sont habilitées à infliger les amendes d'ordre
-en lien avec la loi sur la gestion des déchets et le présent règlement.
+du 10 décembre 2019 du présent règlement, d'une délégation de compétence
+au sens de la LCAO, sont habilitées à infliger les amendes d'ordre en lien
+avec la loi sur la gestion des déchets et le présent règlement, jusqu'au renouvellement de la délégation octroyée.
 2
 Les agents et agentes préposés à la perception des amendes d'ordre ayant
-déjà suivi la formation obligatoire prévue par l'article 5 al. 2 de l'arrêté du 20
-septembre 1993 concernant la délégation, aux communes, de la compétence
-d'infliger des amendes d'ordre sont dispensés de la formation obligatoire jusqu'au renouvellement de la délégation octroyée.
+déjà suivi la formation obligatoire prévue par l'article 12 al. 1 let. b de la
+LCAO sont dispensés de la formation obligatoire jusqu'au renouvellement de
+la délégation octroyée.
 Art. 16
 
 …
+
+4
+
+810.21
+
+Gestion des déchets – R
 
 Art. 17
 Abrogation
@@ -282,6 +266,12 @@ Elément touché
 10.12.2019
 10.12.2019
 31.01.2020
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 Acte
 Art. 5
@@ -304,6 +294,12 @@ Art. 14a
 Art. 14b
 Art. 14c
 Art. 15a
+Section 3
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 15a al. 1
+Art. 15a al. 2
 
 Type de
 modification
@@ -328,6 +324,12 @@ introduit
 introduit
 introduit
 introduit
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -352,6 +354,12 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -370,13 +378,7 @@ vigueur
 01.01.2010
 01.07.2013
 01.01.2020
-01.01.2000
-01.07.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.07.2013
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -401,6 +403,12 @@ BL/AGS 1999 f 426 / d 435
 2020_001
 2020_001
 2020_012
+2021_148
+2021_148
+2021_148
+2021_148
+2021_148
+2021_148
 
 Tableau des modifications – Par article
 Elément touché
@@ -417,13 +425,7 @@ Art. 6
 Art. 9
 Art. 9
 Section 3
-Art. 13
-Art. 14
-Art. 14a
-Art. 14b
-Art. 14c
-Art. 15a
-Art. 16
+Section 3
 
 Type de
 modification
@@ -441,12 +443,6 @@ modifié
 abrogé
 modifié
 abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-abrogé
 
 Adoption
 20.01.1998
@@ -462,13 +458,7 @@ Adoption
 01.12.2009
 04.06.2013
 10.12.2019
-15.11.1999
-21.06.2011
-10.12.2019
-10.12.2019
-10.12.2019
-31.01.2020
-04.06.2013
+23.11.2021
 
 6
 
@@ -485,25 +475,55 @@ BL/AGS 1999 f 426 / d 435
 2009_133
 2013_041
 2020_001
-BL/AGS 1999 f 426 / d 435
-2011_061
-2020_001
-2020_001
-2020_001
-2020_012
-2013_041
+2021_148
 
 810.21
 
 Gestion des déchets – R
 Elément touché
+Art. 13
+Art. 14
+Art. 14a
+Art. 14a
+Art. 14b
+Art. 14b
+Art. 14c
+Art. 14c
+Art. 15a
+Art. 15a al. 1
+Art. 15a al. 2
+Art. 16
 Section A1
 
 Type de
 modification
 abrogé
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+modifié
+modifié
+abrogé
+abrogé
 
 Adoption
+15.11.1999
+21.06.2011
+10.12.2019
+23.11.2021
+10.12.2019
+23.11.2021
+10.12.2019
+23.11.2021
+31.01.2020
+23.11.2021
+23.11.2021
+04.06.2013
 15.11.1999
 
 7
@@ -511,6 +531,30 @@ Adoption
 Entrée en
 vigueur
 01.01.2000
+01.07.2011
+01.01.2020
+01.01.2022
+01.01.2020
+01.01.2022
+01.01.2020
+01.01.2022
+01.01.2020
+01.01.2022
+01.01.2022
+01.07.2013
+01.01.2000
 
 Source (ROF depuis 2002)
+BL/AGS 1999 f 426 / d 435
+2011_061
+2020_001
+2021_148
+2020_001
+2021_148
+2020_001
+2021_148
+2020_012
+2021_148
+2021_148
+2013_041
 BL/AGS 1999 f 426 / d 435
