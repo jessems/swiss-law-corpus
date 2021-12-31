@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20211001/it/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20211001-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli Uffici centrali di polizia giudiziaria della <br>Confede
 
 (LUC)**[^2]**
 
-del 7 ottobre 1994 (Stato 1° ottobre 2021) (Stato 1° ottobre 2021)
+del 7 ottobre 1994 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -116,7 +116,7 @@ Per ogni ufficio centrale il Consiglio federale disciplina mediante ordinanza a 
 
 <sup>1</sup> Gli agenti di collegamento distaccati presso determinate rappresentanze svizzere all’estero o presso organizzazioni internazionali appoggiano le autorità penali nel perseguimento dei reati penali che rientrano nelle competenze degli uffici centrali. Essi operano, nel quadro delle disposizioni che seguono, come addetti dell’ufficio centrale direttamente con le autorità competenti dello Stato ospitante e di determinati Stati terzi.
 
-<sup>1bis</sup> L’Ufficio federale di polizia (fedpol), d’intesa con l’Amministrazione federale delle dogane (AFD), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’AFD. Nel quadro dei compiti delegati da fedpol, gli agenti di collegamento dell’AFD sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, purché ciò sia necessario per l’adempimento dei compiti.[^13]
+<sup>1bis</sup> L’Ufficio federale di polizia (fedpol), d’intesa con l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’UDSC. Nel quadro dei compiti delegati da fedpol, gli agenti di collegamento dell’UDSC sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, purché ciò sia necessario per l’adempimento dei compiti.[^13]
 
 <sup>2</sup> Gli agenti di collegamento possono intervenire anche in caso di ricerche e indagini per il perseguimento di crimini e delitti per i quali la Svizzera può concedere assistenza giudiziaria.
 
@@ -150,7 +150,7 @@ Per ogni ufficio centrale il Consiglio federale disciplina mediante ordinanza a 
 
 ###### Art. 8 Obblighi d’informazione
 
-<sup>1</sup> Le autorità federali e cantonali preposte al perseguimento penale comunicano all’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260<sup>ter</sup> numero 1 primo comma del Codice penale[^19] o un reato ai sensi dell’articolo 24 CPP[^20], riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta.[^21] Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta. [^22]
+<sup>1</sup> Le autorità federali e cantonali preposte al perseguimento penale comunicano all’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260<sup>ter</sup> numero 1 primo comma del Codice penale[^19] o un reato ai sensi dell’articolo 24 CPP[^20], riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta.[^21] Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta.[^22]
 
 <sup>2</sup> L’Ufficio centrale informa le autorità della Confederazione e dei Cantoni preposte al perseguimento penale in merito a tutti i fatti che concernono le procedure annunciate.
 
@@ -162,7 +162,7 @@ Per ogni ufficio centrale il Consiglio federale disciplina mediante ordinanza a 
 
 <sup>2</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove si svolge secondo le disposizioni del CPP[^23].[^24]
 
-<sup>3</sup> …[^25]
+<sup>3</sup> ...[^25]
 
 ###### Art. 10 Obblighi d’informazione
 
@@ -210,7 +210,7 @@ Data dell’entrata in vigore: 15 marzo 1995[^31]
 [^10]: RS 173.71
 [^11]: RS 312.0
 [^12]: Nuovo testo giusta l’all. n. 16 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
-[^13]: Introdotto dall’all. n. 2 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 ago. 2018 (RU 2018 3161; FF 2017 3561).
+[^13]: Introdotto dall’all. n. 2 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea) (RU 2018 3161; FF 2017 3561). Nuovo testo giusta il n. I 8 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^14]: Introdotto dall’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
 [^15]: RS 311.0
 [^16]: RS 312.0
