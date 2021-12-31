@@ -4,8 +4,8 @@ sr: "173.712.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/651"
 title: "Ordinanza dell'Assemblea federale del 1° ottobre 2010 concernente i rapporti di lavoro e la retribuzione del procuratore generale della Confederazione e dei sostituti procuratori generali"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20150701/it/xml/fedlex-data-admin-ch-eli-cc-2010-651-20150701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-651-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza dell’Assemblea federale<br>concernente i rapporti di lavoro e la retribuzione <br>del procuratore generale della Confederazione e <br>dei sostituti procuratori generali
 
-del 1° ottobre 2010 (Stato 1° luglio 2015) (Stato 1° luglio 2015)
+del 1° ottobre 2010 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 22 capoverso 1 della legge del 19 marzo 2010[^1] sull’organizzazione delle autorità penali (LOAP);<br>visto il rapporto della Commissione degli affari giuridici del Consiglio degli Stati del 20 maggio 2010[^2];<br>visto il parere del Consiglio federale del 4 giugno 2010[^3],
+visto l’articolo 22 capoverso 1 della legge del 19 marzo 2010[^1] sull’organizzazione delle autorità penali (LOAP); <br>visto il rapporto della Commissione degli affari giuridici del Consiglio degli Stati del 20 maggio 2010[^2]; <br>visto il parere del Consiglio federale del 4 giugno 2010[^3],
 
 decreta:
 
@@ -45,7 +45,7 @@ La presente ordinanza disciplina i rapporti di lavoro e la retribuzione del proc
 
 <sup>1</sup> La durata della carica è disciplinata dall’articolo 20 capoverso 3 LOAP.
 
-<sup>2</sup> Il procuratore generale e i sostituti procuratori generali che raggiungono l’età ordinaria di pensionamento secondo le disposizioni in materia di rapporti di lavoro del personale federale lasciano la carica alla fine dell’anno civile.
+<sup>2</sup> Il procuratore generale e i sostituti procuratori generali che compiono 68 anni lasciano la carica alla fine dell’anno civile.[^4]
 
 <sup>3</sup> I seggi divenuti vacanti sono riassegnati per il resto del periodo.
 
@@ -59,11 +59,11 @@ La presente ordinanza disciplina i rapporti di lavoro e la retribuzione del proc
 
 ###### Art. 6 Stipendio
 
-<sup>1</sup> Il procuratore generale della Confederazione è classificato nella classe di stipendio 36 e i sostituti procuratori generali nella classe di stipendio 33 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001[^4] sul personale federale (OPers).
+<sup>1</sup> Il procuratore generale della Confederazione è classificato nella classe di stipendio 36 e i sostituti procuratori generali nella classe di stipendio 33 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001[^5] sul personale federale (OPers).
 
 <sup>2</sup> La Commissione giudiziaria determina lo stipendio iniziale. Al riguardo tiene conto dell’età, della formazione e dell’esperienza professionale e di vita del candidato, nonché della situazione sul mercato del lavoro.
 
-<sup>3</sup> Lo stipendio aumenta il 1° gennaio di ogni anno del tre percento dell’importo massimo della classe di stipendio fino raggiungere tale importo massimo.
+<sup>3</sup> Lo stipendio aumenta il 1° gennaio di ogni anno del tre per cento dell’importo massimo della classe di stipendio fino a raggiungere tale importo massimo.
 
 <sup>4</sup> Non sono versati premi di prestazione secondo l’articolo 49 OPers.
 
@@ -77,7 +77,9 @@ L’indennità di residenza, la compensazione del rincaro, l’assegno familiare
 
 <sup>1</sup> Le prestazioni che il datore di lavoro versa in caso d’impedimento al lavoro dovuto a malattia, infortunio, invalidità, servizio militare, servizio di protezione civile, servizio civile e maternità, nonché le prestazioni che il datore di lavoro versa ai superstiti in caso di decesso, sono disciplinate dalle disposizioni concernenti i rapporti di lavoro del personale federale.
 
-<sup>2</sup> Il procuratore generale e i sostituti procuratori generali sono assicurati presso la cassa di previdenza della Confederazione PUBLICA contro le conseguenze economiche di vecchiaia, invalidità e morte.
+<sup>2</sup> Sino al compimento del 65° anno d’età, il procuratore generale e i sostituti procuratori generali sono assicurati presso la cassa di previdenza della Confederazione PUBLICA contro le conseguenze economiche di vecchiaia, invalidità e morte.[^6]
+
+<sup>3</sup> Su richiesta dell’interessato, la previdenza per la vecchiaia è mantenuta dopo il compimento del 65° anno d’età e sino alla fine del rapporto di lavoro, ma al massimo sino alla fine dell’anno civile in cui egli compie il 68° anno d’età. In tal caso, il Ministero pubblico della Confederazione finanzia i contributi di risparmio del datore di lavoro.[^7]
 
 # Sezione 5: Grado di occupazione, vacanze e congedi
 
@@ -129,9 +131,9 @@ Il procuratore generale e i sostituti procuratori generali devono avere domicili
 
 <sup>1</sup> Il procuratore generale e i sostituti procuratori generali sono tenuti a mantenere il segreto d’ufficio sui fatti di cui sono venuti a conoscenza nell’esercizio della loro funzione.
 
-<sup>2</sup> L’autorità di vigilanza è considerata autorità superiore competente per sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale[^5]).
+<sup>2</sup> L’autorità di vigilanza è considerata autorità superiore competente per sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale[^8]).
 
-# Sezione 7a:[^6] Indennità in caso di risoluzione del rapporto di lavoro
+# Sezione 7a:[^9] Indennità in caso di risoluzione del rapporto di lavoro
 
 ###### Art. 14a
 
@@ -165,6 +167,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2011.
 [^1]: RS 173.71
 [^2]: FF 2010 3601
 [^3]: FF 2010 3629
-[^4]: RS 172.220.111.3
-[^5]: RS 311.0
-[^6]: Introdotta dal n. I 2 dell’O dell’AF del 19 giu. 2015 concernente l’indennità in caso di risoluzione del rapporto di lavoro, in vigore dal 1° lug. 2015 e applicabile per la prima volta alle elezioni a partire dal 2015 (RU 2015 2057; FF 2015 1861 1885).
+[^4]: Nuovo testo giusta il n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 616; FF 2021 997, 1209).
+[^5]: RS 172.220.111.3
+[^6]: Nuovo testo giusta il n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 616; FF 2021 997, 1209).
+[^7]: Introdotto dal n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 616; FF 2021 997, 1209).
+[^8]: RS 311.0
+[^9]: Introdotta dal n. I 2 dell’O dell’AF del 19 giu. 2015 concernente l’indennità in caso di risoluzione del rapporto di lavoro, in vigore dal 1° lug. 2015 e applicabile per la prima volta alle elezioni a partire dal 2015 (RU 2015 2057; FF 2015 1861, 1885).
