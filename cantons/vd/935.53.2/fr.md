@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.53.2"
 title: "RÈGLEMENT sur la répartition du bénéfice net résiduel des loteries et paris sportifs de grande envergure"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2a506bab-9d7f-440d-89ef-f18b2f4ae3f2/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/40f5f080-3aba-4e2c-8940-7a2a505eded1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24232"
 format: "portal-html"
 ---
@@ -251,6 +251,8 @@ arrête
 
 <sup>2</sup> La gestion du Fonds est assurée par le département en charge de la Police cantonale du commerce.
 
+<sup>3</sup> Les frais de gestion du Fonds sont financés par un prélèvement sur le Fonds.
+
 ### Section III Accès au Fonds
 
 #### Sous-Section I Acteurs
@@ -259,17 +261,17 @@ arrête
 
 <sup>1</sup> Peuvent bénéficier d'une contribution du Fonds, toute personne morale dont le projet remplit les conditions prévues dans le présent règlement ainsi qu'aux articles 17 et suivants de la CORJA[^5], d'une part, de même que les fonds culturels institués par la loi sur la vie culturelle et la création artistique (LVCA)[^15], d'autre part.
 
-<sup>2</sup> A titre exceptionnel, des contributions peuvent également être versées à des personnes physiques, notamment dans le domaine sportif, y compris le sport-handicap. De même, des contributions peuvent exceptionnellement être attribuées à des sociétés ou organisations à but lucratif pour des projets spécifiques qui ne poursuivent pas de but lucratif. L'octroi de la contribution peut être assorti de charges et de conditions.
+<sup>2</sup> A titre exceptionnel, des contributions peuvent également être versées à des personnes physiques, notamment dans le domaine sportif, y compris le sport-handicap. De même, des contributions peuvent exceptionnellement être attribuées à des sociétés ou organisations à but lucratif ou à des entités étatiques dotées d'une indépendance organisationnelle pour des projets spécifiques qui ne poursuivent pas de but lucratif. L'octroi de la contribution peut être assorti de charges et de conditions.
 
 ###### Art. 31 Services métier[^16]
 
 <sup>1</sup> Les services de l'administration cantonale vaudoise (ci-après : services métier) sélectionnent, dans leur domaine de compétence respectif les projets éligibles pour une contribution du Fonds.
 
-<sup>2</sup> Chaque service métier a notamment pour missions :
+<sup>2</sup> ...
 
-- a. de transmettre deux fois par année au Secrétariat du Fonds la liste des projets éligibles, accompagnée d'un argumentaire à l'attention du Conseil d'Etat ;
-- b. d'établir la proposition au Conseil d'Etat pour chaque projet retenu par le Conseil d'Etat en vue de l'attribution d'une contribution du Fonds ;
-- c. d'assurer le contrôle de l'utilisation des contributions, conformément aux dispositions de l'article 39 du présent règlement et aux conditions fixées par le Conseil d'Etat dans sa décision d'octroi.
+- a. ...
+- b. ...
+- c. ...
 
 ###### Art. 32 Secrétariat du Fonds[^17]
 
@@ -278,8 +280,8 @@ arrête
 <sup>2</sup> Le Secrétariat a notamment pour missions de :
 
 - a. vérifier l'éligibilité à l'octroi d'une contribution des projets soumis par les<br>services métier ;
-- b. soumettre deux fois par année au Conseil d'Etat la liste consolidée des différents projets susceptibles d'obtenir une contribution ;
-- c. assurer le versement de la contribution au projet ou au fonds concerné une fois la décision d'octroi du Conseil d'Etat rendue ;
+- b. soumettre au Conseil d'Etat la liste consolidée des différents projets susceptibles d'obtenir une contribution ;
+- c. ...
 - d. préparer le rapport annuel à l'attention de l'autorité intercantonale de surveillance des jeux d'argent (GESPA) instituée par le CJA[^4] ;
 - e. préparer le rapport du Conseil d'Etat à la Commission de gestion conformément à l'article 18 de la loi[^6].
 - f. transmettre au département en charge des finances deux fois par année, la liste des engagements futurs.
@@ -310,35 +312,45 @@ arrête
 
 <sup>2</sup> Le Conseil d'Etat peut obtenir des informations de la part des autres organes de répartition sur les projets qu'ils ont soutenus.
 
+###### Art. 35a Restrictions aux contributions[^18]
+
+<sup>1</sup> Les contributions ne revêtent généralement pas un caractère pérenne, mais peuvent cependant, lorsque les circonstances du projet le justifient, être attribuées pour une durée de trois ans au maximum.
+
+<sup>2</sup> A titre exceptionnel et en présence de motifs particuliers, des contributions peuvent être accordées à des projets pour une durée allant jusqu'à cinq ans.
+
+<sup>3</sup> Suite à l'octroi de contributions sur plusieurs années à un même projet , un délai de carence, d'une durée équivalente à celle des contributions, devra être respecté.
+
+<sup>4</sup> Les contributions du Fonds ne peuvent en principe pas être utilisées pour compenser le désengagement de l'Etat d'une subvention qu'il a accordée de manière régulière jusqu'alors. Dans un tel cas, une contribution exceptionnelle du Fonds pourra toutefois être octroyée pour une période transitoire n'excédant pas 2 ans.
+
 #### Sous-Section III Procédure
 
-###### Art. 36 Procédure[^18]
+###### Art. 36 Procédure[^19]
 
-<sup>1</sup> Les différents services métier adressent deux fois par an au Secrétariat du Fonds une liste des projets susceptibles d'obtenir une contribution, accompagnée d'un descriptif sommaire de chaque projet.
+<sup>1</sup> Le Conseil d'Etat précise la procédure applicable aux demandes de contribution du Fonds dans une directive.
 
-<sup>2</sup> Le Secrétariat du Fonds examine si chaque projet est éligible à l'octroi d'une contribution.
+<sup>2</sup> ...
 
-<sup>3</sup> Il transmet deux fois par an au Conseil d'Etat la liste consolidée de tous les projets sélectionnés par les services métier.
+<sup>3</sup> ...
 
-<sup>4</sup> Le Conseil d'Etat établit la liste des projets retenus, qu'il communique ensuite au Secrétariat du Fonds et aux services métier.
+<sup>4</sup> ...
 
-<sup>5</sup> Chaque service métier :
+<sup>5</sup> ...
 
-- a. invite alors chaque bénéficiaire retenu à lui soumettre un dossier complet de demande de contribution ;
-- b. établit à l'attention du Conseil d'Etat la proposition formelle d'attribution d'une contribution du Fonds.
+- a. ...
+- b. ...
 
-<sup>6</sup> Le Conseil d'Etat statue alors sur les demandes en accordant ou en refusant la contribution du Fonds. Il en informe directement chaque service métier.
+<sup>6</sup> ...
 
-###### Art. 37 Contenu de la demande de contribution au Fonds[^19]
+###### Art. 37 ...[^20]
 
-<sup>1</sup> La demande comprend :
+<sup>1</sup> ...
 
-- a. une description précise du projet détaillant notamment les objectifs poursuivis et les impacts attendus ;
-- b. un budget détaillé et un plan de financement ;
-- c. les derniers comptes et bilans révisés de l'organisation demanderesse ;
-- d. cas échéant les statuts de la personne morale soumettant la demande de contribution.
+- a. ...
+- b. ...
+- c. ...
+- d. ...
 
-<sup>2</sup> Le Secrétariat du Fonds peut demander des informations et des documents complémentaires.
+<sup>2</sup> ...
 
 ###### Art. 38 Devoirs du bénéficiaire d'une contribution
 
@@ -376,7 +388,7 @@ arrête
 
 ###### Art. 41 Abrogation
 
-<sup>1</sup> Le règlement du 18 novembre 2009 sur la répartition des bénéfices d'exploitation des grandes loteries (R. RepLo) est abrogé[^20].
+<sup>1</sup> Le règlement du 18 novembre 2009 sur la répartition des bénéfices d'exploitation des grandes loteries (R. RepLo) est abrogé[^21].
 
 ###### Art. 42 Entrée en vigueur
 
@@ -394,11 +406,12 @@ arrête
 [^10]: Code pénal suisse du 21 décembre 1937, RS 311.0
 [^11]: Historique: Modif. 2 du 11.12.2024 (Abrogation tArt; entrée en vigueur au 01.11.2024; Abrogation Al. 1-2; entrée en vigueur au 01.11.2024)
 [^12]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^13]: Historique: Modif. 1 du 08.06.2022 (Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
-[^14]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
+[^13]: Historique: Modif. 1 du 08.06.2022 (Introduction Al. 3; entrée en vigueur au 01.01.2022)
+[^14]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 2; entrée en vigueur au 01.01.2022)
 [^15]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
-[^16]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Abrogation Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
-[^17]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 2, b; entrée en vigueur au 01.01.2022; Abrogation Al. 2, c; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022)
-[^18]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Abrogation Al. 2-6; entrée en vigueur au 01.01.2022)
-[^19]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 35a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022)
-[^20]: Règlement du 18.11.2009 sur la répartition des bénéfices d'exploitation des grandes loteries (BLV 935.53.2)
+[^16]: Historique: Modif. 1 du 08.06.2022 (Abrogation Al. 2; entrée en vigueur au 01.01.2022)
+[^17]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 2, b; entrée en vigueur au 01.01.2022; Abrogation Al. 2, c; entrée en vigueur au 01.01.2022)
+[^18]: Historique: Modif. 1 du 08.06.2022 (Introduction Art. 35a; entrée en vigueur au 01.01.2022)
+[^19]: Historique: Modif. 1 du 08.06.2022 (Modification Al. 1; entrée en vigueur au 01.01.2022; Abrogation Al. 2-6; entrée en vigueur au 01.01.2022)
+[^20]: Historique: Modif. 1 du 08.06.2022 (Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022)
+[^21]: Règlement du 18.11.2009 sur la répartition des bénéfices d'exploitation des grandes loteries (BLV 935.53.2)
