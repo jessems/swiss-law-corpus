@@ -4,16 +4,16 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20200825-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
 946.206
 
-Ordonnance <br>instituant des mesures économiques envers <br>la République d’Irak**[^1]**
+Ordonnance <br>instituant des mesures économiques envers <br>la République d’Irak[^1]
 
-du 7 août 1990 (Etat le 25 août 2020)
+du 7 août 1990 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -94,25 +94,25 @@ Ne peuvent faire l’objet d’un séquestre ou d’une saisie :
 
 <sup>1</sup> Le SECO procède aux contrôles.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^30].
 
-<sup>3</sup> Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de la culture.[^30]
+<sup>3</sup> Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de la culture.[^31]
 
-###### Art. 5[^31] Dispositions pénales
+###### Art. 5[^32] Dispositions pénales
 
-<sup>1</sup> Quiconque aura violé les dispositions des art. 1, 1*a*, 2 ou 3 sera puni conformément à l’art. 9 de la loi sur les embargos.[^32]
+<sup>1</sup> Quiconque aura violé les dispositions des art. 1, 1*a*, 2 ou 3 sera puni conformément à l’art. 9 de la loi sur les embargos.[^33]
 
-<sup>1bis</sup> Quiconque aura violé les dispositions de l’art. 2*a* sera puni conformément à l’art. 10 de la loi sur les embargos.[^33]
+<sup>1bis</sup> Quiconque aura violé les dispositions de l’art. 2*a* sera puni conformément à l’art. 10 de la loi sur les embargos.[^34]
 
 <sup>2</sup> Le SECO est chargé de la poursuite et du jugement des infractions au sens des art. 9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
 
 <sup>3</sup> Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-###### Art. 5a[^34] Reprise automatique des listes des personnes physiques, entreprises et corporations visées par des sanctions
+###### Art. 5a[^35] Reprise automatique des listes des personnes physiques, entreprises et corporations visées par des sanctions
 
 Les listes relatives à des personnes physiques, entreprises et corporations que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
-###### Art. 6[^35]
+###### Art. 6[^36]
 
 ###### Art. 7 Dispositions transitoires et entrée en vigueur
 
@@ -128,9 +128,9 @@ Annexe
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et corporations désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent*[^36]*.
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et corporations désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^37].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies*[^37]*.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^38].
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 11 mars 1991, en vigueur depuis le 12 mars 1991 (RO 1991 784).
 [^2]: RS 946.231
@@ -161,11 +161,12 @@ Annexe
 [^27]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
 [^28]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3959).
 [^29]: Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^33]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
-[^34]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^35]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 2003 1887).
-[^36]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 1518 (Iraq) > Matériaux relatifs à la liste de sanctions.
-[^37]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^30]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^34]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
+[^35]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^36]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 2003 1887).
+[^37]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 1518 (Iraq) > Matériaux relatifs à la liste de sanctions.
+[^38]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
