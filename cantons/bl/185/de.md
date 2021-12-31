@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/191901/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 1
 
 Finanzausgleichsgesetz (FAG)
-Vom 25. Juni 2009 (Stand 1. Januar 2019)
-
+Vom 25. Juni 2009 (Stand 1. Januar 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 135 der Kantonsverfassung vom 17. Mai 19841),
 beschliesst:2)
@@ -64,11 +63,10 @@ GS 36.1176
 
 185
 
-2
-
 Die Konsultativkommission ist aus Vertreterinnen und Vertretern der Verwaltung und der Gemeinden zusammengesetzt und gibt Empfehlungen zu Fragen
 des Finanzausgleichs sowie zur Aufgabenteilung zwischen Kanton und
 Gemeinden ab.
+2
 
 2 Ressourcenausgleich *
 § 4
@@ -114,11 +112,12 @@ GS 36.1176
 185
 
 3
-2
 
 Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl,
 erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten
 Beitrag.
+2
+
 § 6b *
 Zusatz, Reduktion, Ausgleichsfonds
 1
@@ -157,7 +156,6 @@ Der einzelne Gemeindebeitrag beträgt jährlich CHF 10.– pro Einwohner.
 Härtebeitrag *
 1
 Eine Einwohnergemeinde erhält einen Härtebeitrag aus einem Fonds («Härtefonds»), wenn sie sonst alle oder einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -165,10 +163,11 @@ GS 36.1176
 185
 
 4
-2
 
 Voraussetzungen für die Beitragsausrichtung sind eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten sowie ein gemäss der
 Gemeindefinanzverordnung geführtes Rechnungswesen.
+2
+
 § 9*
 
 …
@@ -250,7 +249,9 @@ die Berechnungsgrundlagen und Berechnungsweisen der Lastenabgeltungen.
 4 Kompensationsleistungen *
 § 15a * Leistung der Einwohnergemeinden
 1
-Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000.–. *
+Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme», «Kindes- und Erwachsenenschutzbehörde» und «Ambulante Kinder- und
+Jugendhilfe» leisten die Einwohnergemeinden dem Kanton jährlich
+CHF 8'550'000.–. *
 a. * …
 b. * …
 c. * …
@@ -301,35 +302,35 @@ Förderung
 des
 öffentlichen
 Verkehrs
-18. April 19851) wird wie folgt geändert: ...2)
+18. April 19853) wird wie folgt geändert: ...4)
 
 vom
 
 § 17
 Änderung des Ergänzungsleistungsgesetzes
 1
-Das Ergänzungsleistungsgesetz zur AHV und zur IV vom 15. Februar 19733)
-wird wie folgt geändert: ...4)
+Das Ergänzungsleistungsgesetz zur AHV und zur IV vom 15. Februar 19735)
+wird wie folgt geändert: ...6)
 § 18
 Änderung des Sozialhilfegesetzes
 1
-Das Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 20015) wird wie folgt geändert: ...6)
+Das Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 20017) wird wie folgt geändert: ...8)
 § 19
 Aufhebung bisherigen Rechts
 1
-Das Finanzausgleichsgesetz vom 5. Juni 20037) wird aufgehoben.
+Das Finanzausgleichsgesetz vom 5. Juni 20039) wird aufgehoben.
 § 20
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
 
-1)
-2)
 3)
 4)
 5)
 6)
 7)
+8)
+9)
 
 SGS 480
 GS 36.1180
@@ -378,8 +379,8 @@ GS 36.1176
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -776,7 +777,7 @@ GS 36.1176
 185
 
 9
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -976,6 +977,26 @@ Inhalt geändert
 
 GS 2019.014
 
+16.12.2020
+
+01.01.2022
+
+§ 15a Abs. 1
+
+geändert
+
+GS 2021.077
+
+16.12.2020
+
+01.01.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.077
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -987,7 +1008,7 @@ GS 36.1176
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1384,13 +1405,23 @@ GS 36.1176
 11
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 15a Abs. 1
+
+16.12.2020
+
+01.01.2022
+
+geändert
+
+GS 2021.077
 
 § 15a Abs. 1, lit. a.
 
@@ -1582,9 +1613,21 @@ Inhalt geändert
 
 GS 2019.014
 
+Anhang 1
+
+16.12.2020
+
+01.01.2022
+
+Inhalt geändert
+
+GS 2021.077
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
+
+Vademecum SGS 185
 
 Erlasstitel
 
@@ -1598,98 +1641,75 @@ GS-Nr.
 
 36.1176
 
-Erlassdatum 25. Juni 2009
+Erlassdatum
+
+25.06.2009 (2009/078, Erlass des Finanzausgleichsgesetzes)
+
 In Kraft seit
 
-1. Januar 2010
+01.01.2010
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+16.12.2020 2021.077
 
-27.09.2018
+01.01.2022 2020/469, Ambulante Kinder- und Jugendhilfe
 
-2019.014
+27.09.2018 2019.014
 
-01.01.2019
+01.01.2019 2017/076, Ausgleichsinitiative
 
-LRV 2017-076
+04.03.2018 2018.057
 
-04.03.2018
+05.03.2018 2017/176, Fairness-Initiative
 
-2018.057
+15.06.2017 2017.046
 
-05.03.2018
+01.01.2018 2016/167, EG AHV/IV, Zusatzbeiträge EL
 
-LRV 2017-176 (Fairness-Initiative)
+28.01.2016 2016.003
 
-15.06.2017
+01.01.2016 2015/329, EG AHV/IV, Neuaufteilung EL
 
-2017.046
+24.09.2015 2015.081
 
-01.01.2018
+01.01.2016 2015/161, Gegenvorschlag Gemeindeinitiative
 
-LRV 2016-167
+18.09.2014 2014.119
 
-28.01.2016
-
-2016.003
-
-01.01.2016
-
-LRV 2015/329
-
-24.09.2015
-
-2015.081
-
-01.01.2016
-
-LRV 2015/161
-
-18.09.2014
-
-2014.119
-
-01.01.2015
-
-LRV 2014/089
+01.01.2015 2014/089, Kompensation 6. Primarschuljahr
 
 30.05.2013
 
 38.228
 
-01.01.2013
-
-rückwirkend
+01.01.2013 2012/315, Änderung § 15a
 
 08.03.2012
 
 37.893
 
-01.01.2013
-
-wg. Kindesschutz; EG ZGB
+01.01.2013 2011/295, Rev. EG ZGB betr. Kindesschutz
 
 17.11.2011
 
 37.816
 
-01.01.2012
+01.01.2012 2011/193, Teilrevision wg. Gemeindeinitiative
 
 10.02.2011
 
 37.505
 
-01.08.2011
+01.08.2011 2010/317, Übernahme Sek-Schulbauten
 
-wg. Übernahme Sek-Schulbauten
+1/1
