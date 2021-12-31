@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.1"
 title: "E-Government-Gesetz"
 lang: "fr"
-version: "2021-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/6758/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/7472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33324"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la cyberadministration
 
 (LCyb)
 
-du 18.12.2020 (version entrée en vigueur le 01.03.2021)
+du 18.12.2020 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -205,7 +205,7 @@ Décrète:
 
 <sup>1</sup> Le numéro AVS est protégé contre tout traitement non autorisé par des mesures organisationnelles et techniques appropriées, adaptées à l'évolution des technologies disponibles et conformes aux exigences du droit fédéral.
 
-<sup>2</sup> L'Autorité cantonale de la transparence et de la protection des données est consultée sur le choix des mesures à mettre en place.
+<sup>2</sup> L'Autorité cantonale de la transparence, de la protection des données et de la médiation est consultée sur le choix des mesures à mettre en place.
 
 ###### Art. 22 Référentiel des personnes morales
 
@@ -342,11 +342,13 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 18.12.2020 | Acte | acte de base | 01.03.2021 | 2020_195 |
+| 07.10.2021 | Art. 21 al. 2 | modifié | 01.01.2022 | 2021_121 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2020 | 01.03.2021 | 2020_195 |
+| Art. 21 al. 2 | modifié | 07.10.2021 | 01.01.2022 | 2021_121 |
 
 [^1]: Actuellement: Service de l'informatique et des télécommunications.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.1"
 title: "E-Government-Gesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/6758/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/7472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33324"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ E-Government-Gesetz
 
 (E-GovG)
 
-vom 18.12.2020 (Fassung in Kraft getreten am 01.03.2021)
+vom 18.12.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -205,7 +205,7 @@ beschliesst:
 
 <sup>1</sup> Die AHV-Nummer wird mit geeigneten organisatorischen und technischen Massnahmen, die der Entwicklung der verfügbaren Technologien angepasst sind und den Anforderungen des Bundesrechts entsprechen, gegen jegliches unbewilligte Bearbeiten geschützt.
 
-<sup>2</sup> Die Kantonale Behörde für Öffentlichkeit und Datenschutz wird bei der Wahl der zu treffenden Massnahmen konsultiert.
+<sup>2</sup> Die Kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation wird bei der Auswahl der zu treffenden Massnahmen konsultiert.
 
 ###### Art. 22 Bezugssystem der juristischen Personen
 
@@ -342,11 +342,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 18.12.2020 | Erlass | Grunderlass | 01.03.2021 | 2020_195 |
+| 07.10.2021 | Art. 21 Abs. 2 | geändert | 01.01.2022 | 2021_121 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2020 | 01.03.2021 | 2020_195 |
+| Art. 21 Abs. 2 | geändert | 07.10.2021 | 01.01.2022 | 2021_121 |
 
 [^1]: Heute: Amt für Informatik und Telekommunikation.
