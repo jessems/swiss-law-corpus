@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.11"
 title: "Arbeitsmarktgesetz"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202056/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19984"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le marché du travail (LMT)
-du 23.06.2003 (état au 01.04.2021)
+du 23.06.2003 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 en exécution de l'article 30, alinéa 1, lettre a et de l'article 39 de la Constitution
@@ -123,19 +123,15 @@ Délégation de tâches
 1
 La CCMT peut, aux fins de remplir ses tâches de manière efficace et en
 temps utile,
-a*
+a* …
 b
-c
-d*
-
-…
 constituer des comités spéciaux ou permanents pour examiner des cas
 concernant certaines branches ou certaines régions;
+c
 faire appel à des experts et à des expertes;
-charger le service compétent de la Direction de l’économie, de l’énergie et
+d * charger le service compétent de la Direction de l’économie, de l’énergie et
 de l’environnement de procéder aux éclaircissements nécessaires et à la
 préparation des décisions.
-
 Art. 5
 Composition et organisation
 1
@@ -223,19 +219,17 @@ contrôle et d'exécution compétents en vertu de la loi ou d'une convention col
 Ces données peuvent être communiquées aux autorités et organes suivants
 chargés de l'exécution des dispositions de lutte contre le travail au noir relevant
 de la loi ou de conventions collectives de travail:
-a*
-b
-c
-d
-e
-f
-
-services de l'administration chargés de l'application de la loi du 11 juin
+a * services de l'administration chargés de l'application de la loi du 11 juin
 2002 sur les marchés publics (LCMP)1),
+b
 autorités compétentes en matière d'asile et police des étrangers,
+c
 autorités fiscales et autorités compétentes en matière d'aide sociale,
+d
 organes des assurances sociales,
+e
 membres de la CCMT et personnes et services mandatés par elle,
+f
 services de contrôle compétents en vertu d'une convention collective de
 travail.
 
@@ -271,11 +265,8 @@ Traitement et communication de données *
 Les institutions suivantes sont habilitées à traiter et à se communiquer les
 données personnelles, y compris les données personnelles particulièrement
 dignes de protection, dont elles ont besoin pour définir au cas par cas les mesures de réinsertion adaptées ou le droit aux prestations: *
-a*
-
-les services habilités à verser l’aide sociale matérielle au sens de la législation sur l’aide sociale,
-b * les prestataires d’offres visant l’occupation, le placement et la réinsertion
-professionnelle au sens de la législation sur l’aide sociale,
+a * les services habilités à verser l’aide sociale matérielle au sens de la législation sur l’aide sociale,
+b * les fournisseurs de prestations visant l’occupation, le placement et la réinsertion professionnelle au sens de la législation sur les programmes d’action sociale,
 c * le Service de l’emploi et les caisses de chômage en vertu de la législation
 sur l’assurance-chômage et l’indemnité en cas d’insolvabilité,
 d * les autorités scolaires au sens des législations sur l’école obligatoire et
@@ -326,7 +317,7 @@ doivent toujours viser une coopération efficace avec les institutions publiques
 les institutions privées et celles d'utilité publique qui luttent contre le chômage.
 2
 
-Il convient de contrôler les effets de ces mesures et d'en tenir compte en préparant et en réalisant d'autres mesures.
+Il convient de contrôler les effets de ces mesures et d'en tenir compte en pré parant et en réalisant d'autres mesures.
 
 4.2 … *
 Art. 20–21 *
@@ -466,13 +457,9 @@ Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 Il règle en particulier
 
 a
-b*
-c*
-
 les tâches et la composition de la CCMT,
-le traitement et la communication des données dans le cadre de la CII,
-l'indemnisation de la CCMT.
-
+b * le traitement et la communication des données dans le cadre de la CII,
+c * l'indemnisation de la CCMT.
 Art. 32
 Collaboration
 1
@@ -849,6 +836,7 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+09.03.2021
 
 836.11
 Entrée en vigueur
@@ -882,6 +870,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
 
 Elément
 
@@ -919,6 +908,7 @@ Art. 34 al. 2
 Art. 35 al. 1
 Art. 36 al. 1
 Art. 36 al. 2
+Art. 14 al. 1, b
 
 abrogé
 abrogé
@@ -950,6 +940,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 16-068
 16-068
@@ -981,6 +972,7 @@ modifié
 21-016
 21-016
 21-016
+21-121
 
 836.11
 
@@ -1026,12 +1018,12 @@ Art. 14
 Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 14 al. 1, b
+Art. 14 al. 1, b
 Art. 14 al. 1, c
 Art. 14 al. 1, d
 Art. 14 al. 1, e
 Art. 14 al. 1, f
 Art. 14 al. 1, g
-Art. 14 al. 1, h
 
 23.06.2003
 19.11.2015
@@ -1068,7 +1060,7 @@ Art. 14 al. 1, h
 19.11.2015
 19.11.2015
 19.11.2015
-19.11.2015
+09.03.2021
 19.11.2015
 19.11.2015
 19.11.2015
@@ -1111,7 +1103,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
+01.01.2022
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1157,7 +1149,7 @@ titre modifié
 modifié
 introduit
 introduit
-introduit
+modifié
 introduit
 introduit
 introduit
@@ -1199,7 +1191,7 @@ introduit
 16-068
 16-068
 16-068
-16-068
+21-121
 16-068
 16-068
 16-068
@@ -1214,6 +1206,7 @@ Elément
 
 Décision
 
+Art. 14 al. 1, h
 Art. 14 al. 2
 Art. 15
 Art. 15 al. 1
@@ -1245,6 +1238,7 @@ Art. 35 al. 1
 Art. 36 al. 1
 Art. 36 al. 2
 
+19.11.2015
 19.11.2015
 19.11.2015
 19.11.2015
@@ -1280,6 +1274,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
 01.04.2021
 01.01.2017
 01.01.2017
@@ -1312,6 +1307,7 @@ Modification
 
 Référence ROB
 
+introduit
 modifié
 titre modifié
 modifié
@@ -1343,6 +1339,7 @@ modifié
 modifié
 modifié
 
+16-068
 16-068
 16-068
 16-068
