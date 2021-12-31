@@ -4,12 +4,10 @@ sr: "0.631.112.136.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/33"
 title: "Abkommen vom 7. Dezember 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland zum Vertrag vom 23. November 1964 über die Einbeziehung der Gemeinde Büsingen am Hochrhein in das schweizerische Zollgebiet über die Erhebung und die Ausrichtung eines Anteils der von der Schweiz in ihrem Staatsgebiet und im Gebiet der Gemeinde Büsingen am Hochrhein erhobenen leistungsabhängigen Schwerverkehrsabgabe (LSVA-Abkommen Büsingen) (mit Anlage)"
 lang: "de"
-version: "2008-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/33/20081119/de/xml/fedlex-data-admin-ch-eli-cc-2009-33-20081119-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/33/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-33-20220101-de-xml-2.xml"
 format: "akn"
 ---
-
-0.631.112.136.2 (Stand am 19. November 2008)
 
 0.631.112.136.2
 
@@ -25,7 +23,7 @@ Abgeschlossen am 7. Dezember 2004
 
 In Kraft getreten durch Notenaustausch am 19. November 2008
 
-(Stand am 19. November 2008)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Bundesrepublik Deutschland
 
@@ -49,7 +47,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 2 Elektronisches Erfassungsgerät
 
-In Büsingen amtlich zugelassene Motorfahrzeuge, die der Schwerverkehrsabgabe unterliegen, sowie leichte Sattelschlepper, die zum Ziehen von Transportanhängern zugelassen sind, die der Schwerverkehrsabgabe unterliegen, sind nach den schweizerischen Bestimmungen mit einem von der Eidgenössischen Zollverwaltung zugelassenen elektronischen Gerät zur Erfassung der Fahrleistung auszurüsten.
+In Büsingen amtlich zugelassene Motorfahrzeuge, die der Schwerverkehrsabgabe unterliegen, sowie leichte Sattelschlepper, die zum Ziehen von Transportanhängern zugelassen sind, die der Schwerverkehrsabgabe unterliegen, sind nach den schweizerischen Bestimmungen mit einem von der Eidgenössischen Zollverwaltung[^2] zugelassenen elektronischen Gerät zur Erfassung der Fahrleistung auszurüsten.
 
 ###### Art. 3 Verteilerschlüssel
 
@@ -99,8 +97,8 @@ Dieses Abkommen tritt in Kraft, sobald die Vertragsparteien einander notifiziert
 
 Geschehen zu Bern am 7. Dezember 2004 in zwei Urschriften in deutscher Sprache.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die Regierung der Bundesrepublik Deutschland: |
+| Für den <br>Schweizerischen Bundesrat: Christoph Bubb | Für die Regierung <br>der Bundesrepublik Deutschland: Frank Elbe |
 |---|---|
-| Christoph Bubb | Frank Elbe |
 
 [^1]: SR 0.631.112.136
+[^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
