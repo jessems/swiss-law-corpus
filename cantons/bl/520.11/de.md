@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "520.11"
-title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
+title: "Verordnung über den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume und die Jagd"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/8228/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/252384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2261"
 format: "pdf"
 ---
@@ -14,26 +14,247 @@ format: "pdf"
 520.11
 
 Verordnung
-über die Jagd und den Schutz wildlebender Säugetiere
-und Vögel (Jagdverordnung)
-Vom 30. Oktober 2007 (Stand 1. Januar 2017)
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+über den Schutz der wildlebenden Säugetiere und Vögel
+sowie deren Lebensräume und die Jagd (Wildtier- und
+Jagdverordnung, WJV)
+Vom 16. November 2021 (Stand 1. Januar 2022)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über den Schutz der wildlebenden Säugetiere
+und Vögel sowie deren Lebensräume und die Jagd vom 5. November 20202),
+beschliesst:
 
 1 Allgemeine Bestimmungen
+1.1 Organisation
 § 1
-Zuständigkeit
+Kommission für Wildtiere und Jagd (§ 4 WJG)
 1
-Die zuständige Direktion ist die Volkswirtschafts- und Gesundheitsdirektion
-(kurz: Direktion). *
+In der Kommission vertreten sind:
+a.
+die Gemeinden: 2 Mitglieder;
+b.
+die Jagd: 3 Mitglieder (je 1 Mitglied für das Obere Baselbiet, das Untere
+Baselbiet und das Laufental);
+c.
+die zuständige Dienststelle: 2 Mitglieder;
+d.
+die Landwirtschaft: 2 Mitglieder;
+e.
+der Naturschutz: 1 Mitglied;
+f.
+die Waldwirtschaft: 1 Mitglied;
+g.
+der Forstdienst: 1 Mitglied;
+h.
+der Tierschutz: 1 Mitglied.
 2
-Die zuständige Fachstelle ist das Veterinär-, Jagd- und Fischereiwesen (kurz:
-Fachstelle).
+Die Jagdverwalterin oder der Jagdverwalter präsidiert die Kommission.
+3
+Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Vergütung für die Inhaberinnen und Inhaber von Nebenämtern
+und für Mitglieder von kantonalen Arbeitsgruppen.
+
+1) SGS 100
+2) SGS 520
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
+
+2
+
+520.11
+
 § 2
-Jagdplanung
+Beauftragung von geeigneten Personen (§ 3 Abs. 4 WJG)
+1
+Die Fachstelle kann insbesondere für folgende Aufgaben Personen beauftragen:
+a.
+Wildtiermonitoring, Planung und Koordination;
+b.
+Umgang mit geschützten Arten;
+c.
+Umgang mit Neobiota;
+d.
+Unterstützung beim Umgang mit Wildtieren im Siedlungsraum;
+e.
+Unterstützung der Gemeinden und der Jagenden bei der Erfüllung deren
+Aufgaben;
+f.
+Ausbildung im Bereich Wildtiermanagement, Jagd und Jagdaufsicht.
+
+2 Wildtiere
+2.1 Lebensräume
+§ 3
+Wildruhegebiete (§ 9 WJG)
+1
+Verboten sind:
+a.
+nächtliche Störung durch Lärm oder Licht; ausgenommen ist der unmittelbare jagdliche Einsatz gemäss Weisung der Fachstelle;
+b.
+das Verlassen der Waldstrassen und ausgeschilderten Wanderwege; davon ausgenommen sind forstliche, landwirtschaftliche, hegerische und
+jagdliche Tätigkeiten durch Berechtigte;
+c.
+das Führen von Hunden ohne Leine innerhalb des Wildruhegebiets sowie
+auf den begrenzenden Waldstrassen und den ausgeschilderten Wanderwegen;
+d.
+das Überfliegen mit Drohnen oder sonstigen ferngesteuerten Fluggeräten;
+e.
+das Erstellen jagdlicher Einrichtungen; davon ausgenommen sind kurzzeitige Einrichtungen gemäss Weisung der Fachstelle.
+2
+Erlaubt sind:
+a.
+1 bewilligungspflichtige Freizeitveranstaltung von öffentlichem Interesse
+ausserhalb der Hauptbrut- und Setzzeit pro Jahr, sofern dies nicht zu einer übermässigen Beeinträchtigung des Wildes führt;
+b.
+1 Bewegungsjagd pro Jahr, bei der die Jagdhunde unangeleint geführt
+werden dürfen.
+3
+Ausnahmen können durch die Fachstelle bewilligt werden.
+4
+Die Fachstelle kann insbesondere aus seuchenpolizeilichen Gründen oder
+bei zu grossen Wildtierbeständen eine intensivere Bejagung oder das Anlegen
+von jagdlichen Einrichtungen anordnen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
+
+3
+
+520.11
+
+Die Gemeinden sind zuständig für die angemessene Kennzeichnung der Wildruhegebiete. Die Fachstelle gibt den Gemeinden die Schilder für
+die Kennzeichnung zum Selbstkostenpreis ab.
+5
+
+§ 4
+Wildtierkorridore (§ 10 WJG)
+1
+Die Wildtiere dürfen bei der freien Durchwanderung nicht gestört werden, insbesondere durch freilaufende Hunde, die Jagd oder Veranstaltungen.
+2
+Das Betreten von Anlagen zur Wildtierquerung ist verboten.
+§ 5
+Wildtiermanagement (§ 3 Abs. 3 WJG)
+1
+Die Fachstelle erarbeitet in enger Zusammenarbeit mit den Anspruchsgruppen Konzepte zum Schutz, zur Förderung und zum nachhaltigen Management
+der Wildtierbestände und deren Lebensräume.
+2
+Die Fachstelle erarbeitet insbesondere Konzepte für die grossen Beutegreifer
+sowie Biber und Fischotter.
+3
+Die Jagdgesellschaften wirken bei der Erhebung notwendiger Daten mit.
+2.2 Schutz
+§ 6
+Schonzeiten (§ 3 Abs. 3 Bst. a WJG)
+1
+Für alle Wildtierarten gelten die Schonzeiten der Bundesgesetzgebung.
+2
+Für das Gams- und Rotwild gilt unter Berücksichtigung der Schonzeiten nach
+Bundesgesetzgebung der jeweilige Abschussplan der Fachstelle.
+3
+Die Fachstelle veröffentlicht jährlich zu Beginn des Jagdjahres Bestimmungen
+zur Ausübung der Jagd.
+4
+Hegeabschüsse während der Schonzeit sind beim Gams- und Rotwild der
+Fachstelle unmittelbar zur Kenntnis zu bringen. Der Tierkörper ist vollständig
+für eine Begutachtung durch die Fachstelle zur Verfügung zu halten.
+§ 7
+Geschützte Tiere (§ 5 Abs. 1 WJG)
+1
+Zusätzlich zu den bundesrechtlich geschützten Tieren sind im Kanton folgende Tiere geschützt:
+a.
+Baummarder;
+b.
+Birkhuhn;
+c.
+Rebhuhn;
+d.
+Haselhuhn;
+e.
+Waldschnepfe;
+f.
+Haubentaucher;
+g.
+Blässhuhn;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
+
+520.11
+
+4
+h.
+
+alle Wildenten, ausser der Stockente.
+
+§ 8
+Schutz der Wildtiere (§ 12 WJG)
+1
+Zäune ausserhalb der Bauzone sind wildtierfreundlich zu gestalten. Insbesondere ist darauf zu achten, dass Zäune:
+a.
+jederzeit straff gespannt und gut sichtbar sind;
+b.
+spezifisch wirksam gegen die abzuwehrenden Wildtierarten sind, jedoch
+anderen Wildtieren ein verletzungsfreies Passieren ermöglichen;
+c.
+nicht aus Stacheldraht oder ähnlich verletzendem Material bestehen;
+d.
+welche nicht mehr notwendig sind, innert nützlicher Frist entfernt werden.
+2
+Flexible Weidenetze dürfen nur wenige Tage vor und bis wenige Tage nach
+dem Weidegang aufgestellt werden und sind stets straff gespannt, sichtbar und
+stromführend zu halten.
+3
+Wildtiere sind vor anderen Tieren zu schützen, insbesondere indem:
+a.
+im Wald wildernde bzw. streunende Hunde nach erfolgloser Mahnung der
+Hundehalterin oder des Hundehalters, oder wenn die Besitzverhältnisse
+nicht geklärt werden können, durch die Jagdaufsicht abgeschossen werden können und die Fachstelle sowie die Jagdgesellschaft über den
+Sachverhalt schriftlich orientiert werden;
+b.
+durch Hunde verursachte Schäden am Wildbestand durch die Hundehalterin oder den Hundehalter der zuständigen Jagdgesellschaft zu vergüten
+sind;
+c.
+Hunde bis zur Klärung der Besitzverhältnisse oder des Tatbestandes vorübergehend auf Kosten der Hundehalterin oder des Hundehalters verwahrt werden können;
+d.
+verwilderte Hauskatzen im Wald von der Jagdaufsicht abgeschossen
+werden können.
+4
+Der Einsatz von Wildtierkameras im Wald und am Waldrand erfordert eine
+Bewilligung der Fachstelle.
+5
+Die Fachstelle kann Massnahmen anordnen, um eine Ausbreitung von Neozoen oder Wild- und Nutztieren, die aus einer Haltung entwichen sind, zu verhindern.
+§ 9
+
+Ausnahmen vom Fütterungsverbot für Wildtiere (§ 11 Abs. 2
+WJG)
+1
+Bei Verwendung geeigneter Futtermittel ist erlaubt:
+a.
+das massvolle Füttern von Vögeln im Winter;
+b.
+das massvolle Füttern von Wasserwild wie Enten und Schwäne;
+c.
+das massvolle Ausbringen von Lockfutter an Kirrungen und Luderplätzen.
+2
+Das Füttern von Krähen und wildlebenden sowie verwilderten Tauben ist verboten.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
+
+520.11
+
+5
+3
+
+Die Fachstelle kann das Füttern von Wildtieren anordnen oder verbieten.
+
+3 Jagd
+3.1 Allgemeines
+§ 10
+Jagdkonzepte (§ 3 Abs. 3 Bst. b WJG)
 1
 Die Fachstelle erarbeitet in enger Zusammenarbeit mit den Jagdberechtigten
-Jagdkonzepte zur nachhaltigen Nutzung der Wildtierbestände, insbesondere
-für:
+Konzepte zum nachhaltigen jagdlichen Management der Wildtierbestände, insbesondere für:
 a.
 das Schwarzwild;
 b.
@@ -42,118 +263,107 @@ c.
 das Rehwild;
 d.
 das Rotwild.
-§ 3
-Jagd- und Revierschätzungskommission
-1
-In der Kommission sind vertreten mit:
-a.
-4 Personen die Einwohnergemeinden;
-b.
-1 Person die Bürgergemeinden;
-c.
-2 Personen die Jagdberechtigten;
-d.
-1 Person die Waldwirtschaft;
-e.
-1 Person die Fachorganisationen des Naturschutzes;
-f.
-1 Person die Landwirtschaft;
-g.
-1 Person das Forstamt;
-h.
-1 Person die Fachstelle.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
-
 2
-
-520.11
-
-§ 3a *
-Nachweis der Schiessfertigkeit
-1
-Die Schiessfertigkeit muss jährlich nachgewiesen werden.
-2
-Die Schiessfertigkeit wird nachgewiesen:
-a.
-für die Jagd auf stehende Ziele mit der Kugel;
-b.
-für die Jagd auf bewegliche Ziele mit Schrot.
+Die Fachstelle kann bei Bedarf weitere Anspruchsgruppen in die Erarbeitung
+der Konzepte einbinden.
 3
-Die Schiessfertigkeit gilt als nachgewiesen, wenn:
-a.
-mit der Kugel bei frei wählbarer Stellung auf 100 m Schussdistanz 4 auf einanderfolgende Treffer erzielt werden; als Treffer gelten bei der St. Gallerscheibe Treffer im Trefferfeld, bei der Bockscheibe mit Ringeinteilung
-Treffer von 8 und mehr Punkten;
-b.
-mit Schrot bei stehender Stellung im Jagdanschlag auf 30 bis 35 m
-Schussdistanz 4 aufeinanderfolgende Treffer wechselseitig (links/rechts)
-erzielt werden; als Treffer gelten beim laufende Reh oder laufenden
-Fuchs (Kippscheibe mit 3 Klappen), wenn die vordere und/oder mittlere
-Klappe fällt.
-5
-Nicht abgegebene Schüsse durch Betätigen des falschen Abzuges oder
-Schiessen mit gesicherter Waffe gelten als 0.
-6
-Das Schiessprogramm auf stehende oder bewegliche Ziele kann beliebig oft
-wiederholt werden.
-7
-Gleichwertige ausserkantonale oder ausländische Schiessnachweise werden
-anerkannt.
-§ 3b *
-Jagdberechtigung und Schiessnachweis
-1
-Wer den Schiessnachweis nicht erbringt, wird von der Jagdberechtigung ausgeschlossen.
-2
-Der Schiessnachweis mit Schrot auf bewegliche Ziele berechtigt zur Teilnahme an der lauten Jagd und an Drückjagden.
-3
-Der Schiessnachweis mit der Kugel auf stehende Ziele berechtigt zur Ausübung der Ansitzjagd und Pirsch.
-§ 3c *
-Kontrolle des Schiessnachweises
-1
-Der Schiessnachweis für das kommende Jagdjahr muss der Fachstelle spätestens 2 Monate vor Ablauf des laufenden Jagdjahres belegt werden.
-2
-Der Nachweis erfolgt durch:
-a.
-die Jagdberechtigten selbst durch Zustellen des Schiessprotokolls auf
-dem Postweg oder elektronischem Weg;
-b.
-JagdBaselland auf dem elektronischen Weg in Form einer Tabelle, wenn
-der Schiessnachweis bei JagdBaselland absolviert worden ist.
-3
-JagdBaselland erhält für die Durchführung und Kontrolle des Schiessnachweises für im Kanton Basel-Landschaft Jagdberechtigte eine Vergütung von
-CHF 30.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
-
-3
-
-520.11
-
-§ 4
-Anerkennung ausländischer Jagdprüfungen
-1
-Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind und wenn: *
-a. * ein geeigneter Nachweis eines mindestens 2-jährigen Wohnsitzes im entsprechenden Prüfungsland vor und während der Zeit des Absolvierens
-der ausländischen Jagdprüfung erbracht wird oder
-b. * ein geeigneter Nachweis des Hegejahres gemäss § 4 der Verordnung
-über die Jagdprüfung1) erbracht wird.
-2
-Die Fachstelle führt eine Liste der Länder mit anerkannten Jagdprüfungen.
-3
-Wer eine anerkannte ausländische Jagdprüfung absolviert hat, ist im Kanton
-Basel-Landschaft pachtberechtigt oder berechtigt, einen Jahresjagdpass zu lösen.
+Die Kommission für Wildtiere und Jagd ist vor der Verabschiedung der Konzepte anzuhören.
 4
-Wer eine nicht anerkannte ausländische Jagdprüfung absolviert hat, ist berechtigt, im Kanton Basel-Landschaft Tagesjagdpässe zu lösen.
-§ 5*
-Anerkennung ausserkantonaler Jagdpässe
+Die Wildräume bilden die Grundlage für die Erarbeitung der Konzepte.
+3.2 Jagdberechtigung
+§ 11
+Jagdpässe (§ 24 WJG)
 1
-Als Tagesjagdpass für Gastjägerinnen und Gastjäger sind auf Drückjagden
-und der lauten Jagd persönliche, gültige Jagdpässe aller Kantone anerkannt.
+Die Fachstelle stellt folgende Jagdpässe aus:
+a.
+den Jahresjagdpass; dieser berechtigt zur Jagdausübung im Revier der
+eigenen Jagdgesellschaft und zur Teilnahme an der Jagd als Gastjägerin
+oder Gastjäger in allen Revieren des Kantons;
+b.
+den Tagesjagdpass; dieser berechtigt zur Teilnahme an der Jagd als
+Gastjägerin oder Gastjäger in allen Revieren des Kantons;
+c.
+den Tagesjagdpass für Jagende in Ausbildung; dieser berechtigt zur unmittelbar beaufsichtigten Teilnahme an der Jagd als Gastjägerin oder
+Gastjäger im Ausbildungsrevier.
+2
+Die Ausstellung eines Jahresjagdpasses für ausserkantonale Gastjägerinnen
+und Gastjäger bedingt eine Gegenrechtsvereinbarung.
+3
+Als Tagesjagdpass werden für die Teilnahme an der lauten Jagd alle zum
+Zeitpunkt der Jagdausübung gültigen Jagdpässe und Jagdpatente aus der
+Schweiz für Gastjägerinnen und Gastjäger anerkannt.
 
-2 Jagdbetrieb
-§ 6
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
+
+6
+
+520.11
+
+Die Jagdberechtigten sind verpflichtet, den Jagdpass bei der Jagd auf sich zu
+tragen und auf Verlangen der Jagdaufsicht sowie berechtigten Mitarbeitenden
+der Fachstelle und der Polizei vorzuweisen.
+4
+
+§ 12
+Nachweis der Treffsicherheit (§ 15 Abs. 2 WJG)
+1
+Die Treffsicherheit muss jährlich gemäss dem Standard der Jagd- und Fischereiverwalterkonferenz (JFK) nachgewiesen werden.
+2
+Die Fachstelle kann ergänzende Anforderungen definieren und Ausnahmen
+gewähren.
+3
+Jahresjagdpassinhaberinnen und Jahresjagdpassinhaber müssen den Treffsicherheitsnachweis auf einer nach JFK-Standard anerkannten Jagdschiessanlage erbringen.
+4
+Für die Teilnahme an der lauten Jagd werden gleichwertige ausländische
+Treffsicherheitsnachweise anerkannt.
+5
+Der Treffsicherheitsnachweis ist bei der Ausübung der Jagd auf sich zu tragen und auf Verlangen der Jagdaufsicht sowie berechtigten Mitarbeitenden der
+Fachstelle vorzuweisen.
+§ 13
+Haftpflichtversicherung (§ 27 WJG)
+1
+Die Haftpflichtversicherung deckt Schadensersatzansprüche durch Dritte ab,
+die durch die Jagdberechtigte oder den Jagdberechtigten sowie deren oder
+dessen Jagdhund in Ausübung der Jagd verursacht wurden.
+2
+Die Versicherungssumme muss mindestens CHF 5 Mio. betragen.
+3
+Der Nachweis über die Haftpflichtversicherung ist bei der Ausübung der Jagd
+auf sich zu tragen und auf Verlangen der Jagdaufsicht sowie berechtigten Mitarbeitenden der Fachstelle vorzuweisen.
+3.3 Jagdprüfung
+§ 14
+Anerkennung ausländischer Jagdprüfungen (§ 28 Abs. 1 WJG)
+1
+Anerkannt werden ausländische Jagdprüfungen, wenn die Prüfungsanforderungen mit jenen des Kantons Basel-Landschaft vergleichbar sind und wenn:
+a.
+ein geeigneter Nachweis eines mindestens 2-jährigen Wohnsitzes im entsprechenden Prüfungsland vor und während der Zeit des Absolvierens
+der ausländischen Jagdprüfung erbracht wird oder
+b.
+ein geeigneter Nachweis des Hegejahres gemäss der Verordnung über
+die Jagdprüfung3) erbracht wird.
+2
+Die Fachstelle führt eine Liste mit anerkannten ausländischen Jagdprüfungen.
+3) SGS 521.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
+
+7
+
+520.11
+
+Wer eine anerkannte ausländische Jagdprüfung bestanden hat, ist im Kanton
+Basel-Landschaft pachtberechtigt sowie berechtigt, einen Jahresjagdpass zu
+lösen.
+4
+Wer eine nicht anerkannte ausländische Jagdprüfung bestanden hat, ist berechtigt, im Kanton Basel-Landschaft Tagesjagdpässe zu lösen.
+3
+
+3.4 Jagdbetrieb
+§ 15
 Jagdwaffen
 1
 Als Jagdwaffen dürfen verwendet werden:
@@ -164,1639 +374,687 @@ Repetierkugelgewehre;
 c.
 kombinierte Waffen mit 1 oder 2 Kugel- und Schrotläufen;
 d.
-1- oder mehrläufige Schrotflinten;
+1- und 2-läufige Flinten;
 e.
-2-schüssige, repetierbare und selbstladende Schrotflinten und 2-schüssige, selbstladende Kugelgewehre;
+Selbstladewaffen mit einem Magazin von maximal 2 Patronen;
 f.
 Faustfeuerwaffen, Einsteckläufe und Fangschussgeber für den Fangschuss auf kurze Distanzen.
 2
-Alle Jagdwaffen müssen mit einer Sicherungsmöglichkeit oder Handspannsystem ausgerüstet sein.
-3
-Die Verwendung von Schrotläufen mit grösserem Kaliber als 12 ist verboten.
-
-1) GS 36.0645, SGS 521.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
-
-4
-
-520.11
-
-§ 7
+Alle Jagdwaffen müssen mit einer Sicherungsmöglichkeit oder einem Handspannsystem ausgerüstet sein.
+§ 16
 Munition
 1
-Beim Auftreffen auf das Wild müssen Jagdkugelpatronen folgende Minimalenergien aufweisen:
+Jagdkugelpatronen müssen beim Auftreffen auf den Wildkörper folgende Minimalenergie aufweisen:
 a.
-1700 Joule bei Rot- und Schwarzwild;
+2000 Joule bei Rotwild und das Mindestkaliber 7 mm;
 b.
-1500 Joule bei Gamswild;
+2000 Joule bei Schwarzwild und das Mindestkaliber 6,5 mm;
 c.
-1000 Joule bei Rehwild;
+1500 Joule bei Gamswild;
 d.
-430 Joule bei Dachs, Fuchs, Feldhase, Wildkaninchen, Waschbär, Marderhund und verwilderte Hauskatze;
+1000 Joule bei Rehwild;
 e.
-100 Joule bei den übrigen jagdbaren Tieren.
+450 Joule bei Dachs, Fuchs, Feldhase, Waschbär, Marderhund und verwilderter Hauskatze;
+f.
+100 Joule bei den übrigen jagdbaren Wildtieren.
 2
+Erlaubt ist nur die Verwendung von bleifreien Kugelgeschossen.
+3
 Bei Schrotpatronen haben die Schrote folgende Durchmesser aufzuweisen:
 a.
-2,0 bis 3,0 mm für Jagd auf Flugwild;
+3,0–4,0 mm für Jagd auf Wasservögel;
 b.
-3,0 bis 4,0 mm für die Jagd auf Hase, Fuchs und Reh;
-c. * 4,0 mm für die Jagd auf den Dachs und das Schwarzwild.
-§ 8
+2,5–4,0 mm für die Jagd auf anderes Flugwild;
+c.
+3,5–4,2 mm für die Jagd auf Feldhase, Fuchs, Steinmarder und Rehwild;
+d.
+3,8–4,2 mm für die Jagd auf den Dachs.
+§ 17
 Einschränkungen in der Verwendung der Munition
 1
-Für die Jagd auf Rotwild und Gamswild sind Patronen mit Schrot und Posten
-verboten. *
-2
-Die Verwendung von Flintenlaufgeschossen ist nur für die Jagd auf Schwarzwild erlaubt.
-3
-Beim Rehwild dürfen Patronen mit Schrot nur auf der lauten Jagd eingesetzt
-werden.
-4
-Beim Erlegen von Fallwild und für die Anbringung des Fangschusses dürfen
-Schrot- und Kugelpatronen eingesetzt werden, wenn sichergestellt ist, dass damit das Wild zuverlässig erlegt werden kann.
-5
-Für die Jagd auf Schwarzwild sind erlaubt: *
-a.
-Kugel- und Flintenlaufgeschosse für alle Altersklassen;
-b. * Schrot für gestreifte Frischlinge auf der lauten Jagd und bei Drückjagden.
-§ 9*
-Schussdistanzen
-1
-Die maximalen Schussdistanzen betragen:
-a. * …
-b. * 35 m für den Schrotschuss und für Flintenlaufgeschosse;
-c.
-200 m für den Kugelschuss.
-§ 10 *
-Verwendung von Motorfahrzeugen
-1
-Die Jagd aus dem stehenden oder fahrenden Motorfahrzeug ist verboten.
-
+Für die Jagd auf Rotwild und Gamswild sind nur Kugelgeschosse erlaubt.
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
-
-520.11
-
-5
-
-§ 11
-Ausnahmen vom Verbot der Sonntags- und Nachtjagd
-1
-Die Einzeljagd ist am 1. Mai, am 1. August, am Oster- und Pfingstmontag sowie am Stephanstag erlaubt.
-2
-Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen Ruhetagen gemäss Gesetz vom 10. Juni 20101) über die öffentlichen Ruhetage und den Sonntagsverkauf gestattet. *
-3
-Schwarzwild, Fuchs und Dachs dürfen auch nachts bejagt werden. *
-4
-Schwarzwild darf darüber hinaus in der Nacht von Samstag auf Sonntag bis
-vor Anbruch der Dämmerung und in der Nacht von Sonntag auf Montag ab An bruch der Dämmerung bejagt werden. *
-§ 12 *
-Laute Jagd
-1
-Die laute Jagd ist eine Gesellschaftsjagd, bei der das Wild durch Treiber und
-Hunde zur Flucht veranlasst wird und so vor die Schützen kommt.
-2
-Die laute Jagd darf in der Zeit vom 1. Oktober bis 15. Dezember ausgeübt
-werden.
-§ 12a * Drückjagd
-1
-Die Drückjagd ist eine Gesellschaftsjagd, bei der das Wild durch Treiber mit
-möglichst wenig Beunruhigung vor die Schützen gebracht wird. *
-2
-…*
-3
-Drückjagden dürfen durchgeführt werden:
-a. * ausschliesslich auf Schwarzwild aller Altersklassen, wenn Schwarzwild im
-entsprechenden Revierteil regelmässig vorkommt oder unmittelbar bestätigt wurde;
-b.
-bei Bedarf in landwirtschaftlichen Kulturen, vom 1. Juli bis 30. September;
-c. * höchstens 1-mal pro Kalenderwoche auf dem Feld und im Wald, vom 16.
-Dezember bis Ende Februar;
-4
-In begründeten Fällen kann die Fachstelle mehr als 1 Drückjagd pro Kalenderwoche bewilligen.
-5
-Der Einsatz von Hunden ist bewilligungspflichtig.
-§ 13
-Schonzeiten
-1
-Für das Rehwild gelten die Schonzeiten wie folgt:
-a.
-Rehbock: 1. Januar bis 30. April;
-*
-b.
-Rehgeiss: 1. Januar bis 15. September;
-c. * Rehkitz: 1. Januar bis 31. August;
-d.
-Schmalreh: 1. Januar bis 30. April und 16. Juni bis 14. August;
-e.
-Galtgeissen: 1. Januar bis 14. August.
-1) GS 37.198, SGS 547
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
-
-6
-
-520.11
-
-Für Rotwild und Fasanen gilt eine ganzjährige Schonzeit.
-Für das Gamswild gilt unter Berücksichtigung der Schonzeit nach Bundesgesetzgebung der besondere Abschussplan der Fachstelle. *
-4
-Mit Ausnahme der zusätzlich geschützten Tiere gemäss § 22 gelten für die
-übrigen jagdbaren Tiere die Schonzeiten gemäss der Bundesgesetzgebung.
-2
-3
-
-§ 14
-Aufjagen, Anlocken und Verfolgen von Wild, Hochsitze
-1
-Aufjagen und Anlocken von Wild ausserhalb des Reviers ist untersagt.
-2
-Die zwingende Nachsuche über die Reviergrenze ist gestattet.
-3
-Die Jagdgesellschaften haben die Aneignung von Wild über die Reviergrenzen hinaus schriftlich zu vereinbaren.
-4
-Die Jagdgesellschaften vereinbaren schriftlich den Standort von festen Reviereinrichtungen, wenn diese näher als 100 m an die gemeinsame Reviergrenze zu stehen kommen.
-§ 15
-Einsatz verbotener Hilfsmittel
-1
-Die Fachstelle kann den Einsatz verbotener Hilfsmittel erlauben.
-§ 16
-Einsatz von Hunden auf der Jagd *
-1
-Auf der Jagd dürfen keine Hunde verwendet werden, die das Wild anhaltend
-verfolgen oder hetzen.
-2
-Auf der lauten Jagd dürfen ausser Stöberhunden, Laufhunden, Erdhunden
-und Bracken nur Jagdhunde mit einer Widerristhöhe bis 42 cm verwendet werden.
-3
-Für die Apportier- und Vorsteharbeit, die Baujagd und Drückjagden auf
-Schwarzwild dürfen alle für den vorgesehenen Einsatzzweck geprüften Jagdhunderassen verwendet werden. *
-4
-Erfüllen die aufgeführten Hunde die geforderte Bedingung des Kurzjagens
-nicht, so kann die Jagdaufsicht deren Verwendung auf der Jagd verbieten.
-5
-Der Einsatz von schwarzwildtauglichen Hunden für Drück- und kurze Bewegungsjagden nach Ablauf der lauten Jagd muss von der Fachstelle bewilligt
-werden.
-§ 17
-Kirrungen
-1
-In der Regel darf nicht mehr als 1 Kirrung pro 100 ha Waldfläche angelegt
-werden.
-2
-An den Kirrungen dürfen ausschliesslich einheimische Futtermittel, wie beispielsweise Mais, als Lockfutter ausgebracht werden.
-3
-Die ausgebrachte Futtermenge darf, bezogen auf deren Trockengewicht,
-höchstens 1 kg pro Tag betragen. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
-
-7
-
-520.11
-
-Die Fachstelle kann die Anzahl, Lage und den Betrieb von Kirrungen beschränken.
-5
-Kirrungen dürfen nur betrieben werden, wenn an diesen im Verlauf des Jagdjahres aktiv auf Schwarzwild gejagt wird. *
-4
-
-3 Jagdaufsicht
-§ 18
-Aufgaben der Jagdaufsicht
-1
-Die Jagdaufseherinnen und Jagdaufseher überwachen ihr Jagdrevier. Ihnen
-obliegen insbesondere:
-a.
-die Überwachung der Jagdvorschriften;
-b.
-die Kontrolle der Jagdberechtigung (Jagdpasskontrolle);
-c.
-die Aufsicht über den Jagdbetrieb und die waidgerechte Jagdausübung;
-d.
-die Überwachung der Einhaltung der Schonzeiten der jagdbaren Arten,
-Kontrolle der verwendeten Waffen und der zur Jagd zugelassenen Hunde;
-e.
-die Überwachung des Reviers vor Störungen, wildernden Hunden und
-Katzen;
-f.
-das Erlösen von Fallwild mittels Fangschuss;
-g.
-das Behändigen von Fallwild.
-2
-Die Jagdaufsicht ist verpflichtet, von allen ihnen zur Kenntnis gelangenden
-Jagdvergehen der Fachstelle Anzeige zu machen und diejenigen Massnahmen
-zu ergreifen, die zur Feststellung des Täters oder der Täterin und des Tatbe standes sowie zur Abwehr weiteren Schadens dienlich sind.
-3
-Die Fachstelle kann die Jagdaufsicht bei Bedarf mit besonderen Aufgaben
-beauftragen.
-4
-Die Direktion entscheidet, welche besonderen Aufgaben der Jagdaufsicht vergütet werden.
-§ 19
-Schutz und Strafbarkeit der Jagdaufsicht
-1
-Jagdaufseherinnen und Jagdaufseher, die ihren gesetzlichen Pflichten nachkommen und zum Nachteil der Jagdgesellschaften oder der Jagdberechtigten
-strafrechtliche Handlungen verzeigen, dürfen von der Jagdgesellschaft nicht
-ausgeschlossen werden.
-§ 20
-Befugnisse der Jagdaufsicht
-1
-Die Jagdaufsicht darf:
-a.
-das ganze Jahr das Revier mit der Waffe begehen und, wenn nötig, kranke oder verletzte Tiere erlegen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
+GS 2021.098
 
 8
 
 520.11
 
-b.
-
-zivile Transportfahrzeuge, Rucksäcke, Waidtaschen oder andere Behältnisse bei Verdacht auf eine strafbare Handlung untersuchen sowie verwendete Jagdgeräte sicherstellen;
-c.
-getroffene Wildschadenverhütungsmassnahmen überprüfen.
+Für die Jagd auf Schwarzwild sind nur Kugel- und Flintenlaufgeschosse erlaubt.
+3
+Für die Jagd auf Rehwild ist die Verwendung von Patronen mit Schrot nur auf
+der lauten Jagd erlaubt.
+4
+Für den Fangschuss auf verletztes oder krankes Wild ist die Verwendung
+von Schrot- und Kugelpatronen erlaubt, sofern sichergestellt ist, dass damit
+das Wild zuverlässig erlegt werden kann.
+5
+Die Verwendung von Vollmantelgeschossen ist auf der Jagd verboten.
 2
-Im Interesse der Hege, der Tierseuchenbekämpfung oder der Wildschadenverhütung ist die Jagdaufsicht berechtigt, Haarraubwild, Rabenkrähen, Elstern,
-Eichelhäher und verwilderte Haustauben und verwilderte Katzen im von ihr
-überwachten Revier zu erlegen. Vorbehalten bleiben besondere Weisungen
-der Fachstelle.
-§ 21
-Aus- und Weiterbildung der Jagdaufsicht
-1
-Jagdaufseherinnen und Jagdaufseher werden von der Fachstelle in ihre Aufgaben eingeführt.
-2
-Die Fachstelle führt regelmässig Weiterbildungsveranstaltungen für die Jagdaufsicht durch.
 
-4 Schutz des Wildes vor Störung
-§ 22
-Geschützte Tiere
+§ 18
+Schussdistanzen
 1
-Zusätzlich zu den bundesrechtlich geschützten Tieren sind im Kanton folgende Tiere geschützt:
+Die maximalen Schussdistanzen betragen:
 a.
-Edelmarder;
+35 m für den Schrotschuss und für Flintenlaufgeschosse;
 b.
-Birkhuhn;
-c.
-Rebhuhn;
-d.
-Kolkrabe;
-e.
-Waldschnepfe;
-f.
-Haubentaucher;
-g.
-Blässhuhn;
-*
-h.
-...
-i.
-alle Wildenten, ausser der Stockente.
-§ 23
-Wildruhegebiete
+200 m für den Kugelschuss.
+§ 19
+Verwendung von Motorfahrzeugen
 1
-Als übermässige Aktivitäten in Wildruhegebieten gelten bewilligungspflichtige
-Veranstaltungen im Wald. In der Regel darf nicht mehr als 1-mal pro Jahr eine
-solche Veranstaltung durch ein Wildruhegebiet führen.
+Das Schiessen aus dem Motorfahrzeug ist verboten.
+§ 20
+
+Ausnahmen vom Verbot der Sonntags- und Nachtjagd (§ 14
+Abs. 5 WJG)
+1
+An den hohen Feiertagen ist die Jagd verboten.
 2
-In Wildruhegebieten dürfen die Wege nicht verlassen werden. Davon ausgenommen sind forstliche, landwirtschaftliche, hegerische und jagdliche Tätigkeiten.
-2bis
-... *
+Die Einzeljagd ist am Oster- und Pfingstmontag sowie am Neujahrstag,
+am 1. Mai, am 1. August und am Stephanstag erlaubt, sofern diese Tage nicht
+auf einen Sonntag fallen.
+3
+Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an öffentlichen Ruhetagen gemäss dem Gesetz über die öffentlichen Ruhetage und den
+Sonntagsverkauf vom 10. Juni 20104) erlaubt.
+4
+Die Bejagung von Schwarzwild, Fuchs, Dachs, Steinmarder, Waschbär und
+Marderhund ist auch nachts erlaubt.
+5
+Die Bejagung von Schwarzwild ist darüber hinaus in der Nacht von Samstag
+auf Sonntag bis Anbruch der Morgendämmerung und in der Nacht von Sonntag auf Montag ab Anbruch der Abenddämmerung erlaubt.
+§ 21
+Laute Jagd (§ 35 WJG)
+1
+Die laute Jagd ist eine Gesellschaftsjagd, bei der das Wild durch Treiberinnen, Treiber und Hunde zur Bewegung veranlasst und so vor die Schützen gebracht wird.
+2
+Die laute Jagd darf vom 1. Oktober bis 31. Dezember ausgeübt werden.
+3
+Die Jagdgesellschaften informieren die Gemeinden über die Jagdtage. Die
+Gemeinden geben diese öffentlich bekannt.
+4) SGS 547
+
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 9
 
 520.11
 
-In Wildruhegebieten dürfen keine jagdlichen Einrichtungen erstellt werden.
-Davon ausgenommen sind Salzlecken. *
-4
-... *
+Die Hauptzugänge zum bejagten Gebiet werden durch die Jagdgesellschaft
+deutlich erkennbar mit Warnschildern signalisiert.
 5
-In Wildruhegebieten darf in der Regel pro Jahr höchstens 1 Treibjagd stattfinden. Dabei dürfen die Jagdhunde unangeleint geführt werden. *
-6
-Die Fachstelle kann zum Beispiel aus seuchenpolizeilichen Gründen oder bei
-zu grossen Tierbeständen eine intensivere Bejagung in Wildruhegebieten anordnen oder jagdliche Einrichtungen bewilligen. *
-7
-Die Fachstelle gibt den Gemeinden die Schilder für die Kennzeichnung der
-Wildruhegebiete zum Selbstkostenpreis ab.
-3
-
-§ 24
-Schutz des Wildes vor Hunden
-1
-Unter Wildern versteht man das Jagen, Hetzen und Reissen von Wild durch
-Hunde. Davon ausgenommen ist der Einsatz von Jagdhunden gemäss § 29
-Jagdgesetz.
-2
-Die Jagdaufsicht hat die Hundehalterin bzw. den Hundehalter eines wildernden bzw. streunenden Hundes schriftlich zu verwarnen sowie die Fachstelle
-und die Jagdgesellschaft über den Sachverhalt und die erfolgte Verwarnung
-schriftlich zu orientieren.
-3
-Hunde können bis zur Klärung der Besitzverhältnisse oder Klärung des Tatbestandes vorübergehend auf Kosten der Hundehalterin bzw. des Hundehalters verwahrt werden.
+Im bejagten Gebiet liegende Waldwege können während des Jagdbetriebs
+mit Markierband gesperrt werden.
 4
-Hunde, die nicht eingefangen werden können und deren Besitzerin oder
-Besitzer trotz Bemühungen nicht ausfindig gemacht werden kann, dürfen von
-der Jagdaufsicht abgeschossen werden.
-§ 24a * Ausnahmen vom Fütterungsverbot für Wildtiere
-1
-Nicht unter das Fütterungsverbot fällt das massvolle Füttern von Wasserwild
-wie Enten und Schwäne mit zum Beispiel Brotresten.
-2
-Die Fachstelle kann in begründeten Fällen das Füttern von wildlebenden Säugetieren und Vögeln bewilligen oder anordnen.
 
-5 Wildschadenverhütungsmassnahmen im Wald und
-landwirtschaftlichen Kulturen
-§ 25
-Beiträge für Massnahmen im Wald
+§ 22
+Drückjagd
 1
-Massgebend für die Beitragsleistungen sind die Zaunlänge bei Einzäunungen
-und die Stückzahl beim Einzelschutz.
+Die Drückjagd ist eine Gesellschaftsjagd, bei der das Wild durch Treiberinnen
+und Treiber grundsätzlich ohne Hunde mit möglichst wenig Beunruhigung vor
+die Schützen gebracht wird.
 2
-Der Beitrag pro Laufmeter Zaun oder pro Einzelschutz beträgt CHF 12.
+Drückjagden dürfen durchgeführt werden:
+a.
+ausschliesslich auf Schwarzwild aller Altersklassen, wenn dieses im entsprechenden Revierteil regelmässig vorkommt oder unmittelbar bestätigt
+ist;
+b.
+bei Bedarf in landwirtschaftlichen Kulturen, vom 1. Juli bis 30. September;
+c.
+1-mal pro Kalenderwoche auf dem Feld und im Wald, vom 1. Januar bis
+Ende Februar.
+3
+Die Fachstelle kann mehr als 1 Drückjagd pro Woche bewilligen.
+§ 23
+
+Jagdliche Tätigkeit ausserhalb des Reviers (§ 33 Abs. 1 und 2
+WJG)
+1
+Das Aufjagen, Anlocken, Verfolgen und Erlegen von Wild ausserhalb des Reviers ist vorbehältlich anderslautender Kooperationsvereinbarung unter den jeweiligen Jagdgesellschaften verboten.
+§ 24
+Verletzte und kranke Wildtiere (§ 15 Abs. 1 WJG)
+1
+Die Jagdberechtigten sind ausnahmsweise berechtigt, erheblich verletzte
+oder schwer erkrankte jagdbare Wildtiere ausserhalb ihres Jagdreviers zu erlegen, sofern sich diese innerhalb der Kantonsgrenzen befinden.
+2
+Wird ein Wildtier ausserhalb des eigenen Jagdreviers erlegt, ist die Jagdaufsicht und in Wildschutzgebieten die Fachstelle, unverzüglich zu informieren.
+3
+Seuchenverdächtige oder ausserhalb der Jagdzeit erlegte Wildtiere sind der
+Fachstelle unverzüglich zu melden.
+4
+Hegeabschüsse geschützter Tiere sind durch jagdberechtigte Mitarbeitende
+der Fachstelle durchzuführen oder müssen in deren Auftrag erfolgen.
+§ 25
+Nachsuche (§§ 15 Abs. 3 und 34 WJG)
+1
+Auf jedes beschossene oder verunfallte Wildtier, welches nicht auf Sichtdistanz verendet ist, muss eine fachgerechte Nachsuche mit einem geprüften
+Schweiss- oder Apportierhund durchgeführt werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 10
 
 520.11
 
-Die Beitragshöhe darf den Betrag von CHF 30 je Pachtjahr und Hektare besitzende Waldfläche nicht überschreiten.
-4
-Der diesen Betrag übersteigende Aufwand geht zulasten der Waldeigentümerin oder des Waldeigentümers. Er darf nicht auf das folgende Pachtjahr übertragen werden.
-5
-Für Zäune, die innerhalb von 10 Jahren auf gleicher Fläche ein 2. Mal erstellt
-werden, reduzieren sich die Ansätze um die Hälfte.
+Für Hunde, die für die Nachsuche eingesetzt werden, kann die Fachstelle
+einen Nachweis der Praxistauglichkeit verlangen.
 3
+Die Nachsuche über die Reviergrenze ist erlaubt. Die Jagdaufsicht des Nachbarreviers ist unverzüglich zu informieren.
+2
 
 § 26
-Pflichten der Waldeigentümerin oder des Waldeigentümers
+Einsatz von Hunden auf der Jagd (§ 34 Abs. 2 WJG)
 1
-Die Waldeigentümerin bzw. der Waldeigentümer orientiert vor der Ausführung
-von Wildschadenverhütungsmassnahmen das Forstamt beider Basel und die
-Jagdgesellschaft über Grösse, Ort und Dringlichkeit der vorgesehenen Massnahmen.
+Der Einsatz von Hunden auf der Jagd, die das Wild anhaltend verfolgen oder
+hetzen, ist verboten. Die eingesetzten Hunde müssen kurz und spurlaut jagen.
 2
-Mit dem Bezug von Beiträgen verpflichtet sich die Waldeigentümerin oder der
-Waldeigentümer, die getätigten Wildschadenverhütungsmassnahmen sachgemäss zu unterhalten und zu pflegen.
+Auf der lauten Jagd dürfen ausser Stöberhunden, Laufhunden, Erdhunden
+und Bracken alle Hunde mit einer Risthöhe von maximal 43 cm verwendet werden. Ausnahmen können durch die Fachstelle bei Nachweis der Praxistauglichkeit bewilligt werden.
 3
-Einzäunungen, die nicht mehr notwendig sind, müssen entfernt werden.
+Für die Apportier- und Vorsteharbeit, sowie die Bau- und Drückjagd auf
+Schwarzwild dürfen alle für den vorgesehenen Einsatzzweck geeigneten Jagdhunderassen oder den Einsatzzweck geprüfte Jagdhunde verwendet werden.
+4
+Der Einsatz von Hunden für Drück- und kurze Bewegungsjagden ausserhalb
+der lauten Jagd muss von der Fachstelle bewilligt werden.
+5
+Für die Jagd auf Wasservögel muss ein geprüfter Apportierhund mitgeführt
+werden, sofern dies für die Bergung des beschossenen Flugwilds erforderlich
+ist.
 § 27
-Verfahren
+Baujagd (§ 34 Abs. 3 Bst. c WJG)
 1
-Beitragsgesuche sind der Fachstelle einzureichen.
-2
-Gestützt auf die Verfügung der Fachstelle leisten die Gemeinden und die
-Jagdgesellschaften ihre anteilsmässigen Beiträge den Waldeigentümern, die
-die Wildschadenverhütungsmassnahmen getroffen haben.
-§ 28
-Beiträge für Massnahmen in landwirtschaftlichen Kulturen
-1
-Der Kanton leistet 1-malige Beiträge an Wildschadenverhütungsmassnahmen
-in neu erstellten Halb- und Niederstammanlagen, Rebanlagen und Spezialkulturen wie zum Beispiel Strauchbeeren wenn:
-a. * beim Flächenschutz Obstanlagen mindestens 40 Aren, Rebanlagen und
-Spezialkulturen mindestens 20 Aren Fläche aufweisen;
+Für die Baujagd kann die Fachstelle den Einsatz von Hunden bewilligen:
+a.
+zur Prävention und Bekämpfung von Tierkrankheiten und -seuchen;
 b.
-beim Einzelschutz die Anpflanzungen bei Halb- und Niederstammanlagen
-mindestens 100 Bäume und bei Hochstammanlagen mindestens 50 Bäume umfassen;
+zum Schutz gefährdeter Wildtierarten wie Hasen oder Bodenbrütern;
 c.
-die Zaunanlage der Baugesetzgebung entspricht;
-d.
-die Anlage vom Landwirtschaftlichen Zentrum Ebenrain in empfehlendem
-Sinne begutachtet worden ist.
+zur Schadenabwehr in Siedlungsgebieten und an Infrastrukturen.
+§ 28
+Kirrungen
+1
+An Kirrungen darf frühestens 1 Monat vor Beginn und bis zum Ablauf der
+Jagdzeit für Schwarzwild im Wald Lockfutter ausgebracht werden. Die Fachstelle kann Ausnahmen bewilligen.
 2
-Der Beitrag beträgt pro Laufmeter CHF 3 für den Flächenschutz und CHF 2
-pro Baum für den Einzelschutz.
+Ohne Bewilligung darf nicht mehr als 1 Kirrung pro 100 ha Waldfläche angelegt werden.
+3
+An den Kirrungen dürfen ausschliesslich einheimische Futtermittel gemäss
+Liste der Fachstelle als Lockfutter ausgebracht werden. Die insgesamt vorhandene Lockfuttermenge darf pro Kirrung maximal 1 kg betragen.
+4
+Die Fachstelle kann die Anzahl und den Betrieb von Kirrungen beschränken
+sowie deren Lage bezeichnen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 11
 
 520.11
 
 § 29
-
-Pflichten der Beitragsempfängerin bzw. des Beitragsempfängers
+Verwendung verbotener Hilfsmittel
 1
-Die Beitragsempfängerin bzw. der Beitragsempfänger verpflichtet sich:
-a.
-den Zaun mit Diagonaldrahtgeflecht aus verzinktem Draht mit maximal 50
-mm Maschenweite, 2 mm Drahtstärke und 120 cm Breite oder aus stabilem Knotengitter, das nach unten engmaschiger wird, zu erstellen;
-b.
-bei einem Hasenschutz ein eng am Boden anliegendes Drahtgeflecht zu
-verwenden und darüber zwei Fangdrähte bis zur Gesamthöhe von 150
-cm (kein Stacheldraht) zu installieren;
-c.
-stabiles und dauerhaftes Pfahlmaterial im Abstand von ca. 4 m zu verwenden;
-d.
-keine Änderungen an der Anlage ohne Zustimmung der Fachstelle vorzunehmen, ansonsten die Beiträge ganz oder teilweise zurückzuerstatten
-sind;
-e.
-die Anlage sachgemäss zu unterhalten und zu pflegen.
-2
-Die Einzäunung bzw. die Anlage darf in den ersten 15 Jahren nur auf Antrag
-des Landwirtschaftlichen Zentrums Ebenrain und im Einverständnis mit der
-Fachstelle entfernt werden.
+Die Fachstelle kann die Verwendung verbotener Hilfsmittel gemäss der Bundesgesetzgebung bewilligen.
+3.5 Jagdaufsicht
 § 30
-
-Angemessene Wildschadenverhütungsmassnahmen in landwirtschaftlichen Kulturen
+Aufgaben der Jagdaufsicht (§ 42 WJG)
 1
-Angemessene Verhütungsmassnahmen müssen getroffen werden bei:
-a. * Spezialkulturen;
-b.
-bei Maiskulturen nach einem festgestellten Schaden;
-c.
-auf Anordnung der Fachstelle.
-2
-Angemessene Verhütungsmassnahmen sind: *
+Die Jagdaufseherinnen und Jagdaufseher überwachen ihr Jagdrevier. Ihnen
+obliegen insbesondere:
 a.
-bei Maiskulturen Einzäunungen mit einem ersten Draht zwischen 15 - 25
-cm und einem zweiten Draht zwischen 45 - 50 cm über Boden oder straff
-gespannte Flexinetze und mindestens 4000 Volt Spannung bei beiden
-Einzäunungssystemen;
+die Kontrolle der Jagdberechtigung;
 b.
-bei Spezialkulturen Einzäunungen, die das Eindringen von Wild wirksam
-verhindern.
+die Aufsicht über den Jagdbetrieb und die waidgerechte Jagdausübung;
+c.
+die Überwachung der Einhaltung der Schonzeiten der jagdbaren Arten;
+d.
+die Kontrolle der verwendeten Waffen und der zur Jagd zugelassenen
+Hunde;
+e.
+die Überwachung des Reviers vor Störungen durch übermässige Freizeitnutzung, wildernde Hunde und Katzen;
+f.
+die Kontrolle der Einhaltung der Leinenpflicht;
+g.
+das Erlösen von krankem oder verletztem Wild mittels Fangschuss;
+h.
+das Behändigen von Fallwild;
+i.
+die Überprüfung von Wildschadensverhütungsmassnahmen und Weidezäunen.
+2
+Die Jagdaufsicht hat die Verwendung von Hunden, welche die geforderten
+Bedingungen nicht erfüllen, auf der Jagd zu verbieten.
 3
-Die Einzäunungen müssen fachgerecht unterhalten werden.
-
+Die Jagdaufsicht ist verpflichtet, der Fachstelle alle ihr zur Kenntnis gelangenden Verstösse gegen das Wildtier- und Jagdrecht unverzüglich zu melden.
+4
+Die Fachstelle kann die Jagdaufsicht bei Bedarf mit besonderen Aufgaben
+beauftragen.
+5
+Die zuständige Direktion entscheidet, welche besonderen Aufgaben der
+Jagdaufsicht vergütet werden.
+§ 31
+Befugnisse der Jagdaufsicht (§ 42 Abs. 2 WJG)
+1
+Die Jagdaufsicht darf zivile Transportfahrzeuge, Rucksäcke, Waidtaschen
+oder andere Behältnisse bei Verdacht auf eine strafbare Handlung untersuchen sowie unrechtmässig mitgeführte oder verwendete Jagdgeräte sicherstellen.
+§ 32
+Aus- und Weiterbildung der Jagdaufsicht (§ 42 Abs. 5 WJG)
+1
+Jagdaufseherinnen und Jagdaufseher werden von der Fachstelle in einem
+Grundkurs in ihre Aufgaben eingeführt.
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 12
 
 520.11
 
-6 Selbsthilfemassnahmen
-§ 31
-Angehbare Tiere und Vögel
-1
-Tiere und Vögel, die im Rahmen der Selbsthilfe erlegt oder sonstwie abgewehrt werden können, sind:
-a.
-mit Bewilligung Rabenkrähen, Elstern, Eichelhäher und verwilderte Haustauben;
-*
-b.
-ohne Bewilligung Haarraubwild (Fuchs, Dachs und Marder).
-§ 32
-Hilfsmittel
-1
-Hilfsmittel für die Selbsthilfe sind Kastenfallen, Jagdwaffen und Kleinkalibergewehre.
-2
-Selbsthilfemassnahmen gegen Haarraubwild sind nur innerhalb von Gebäuden und deren unmittelbaren Umgebung zulässig und dürfen die Sicherheit von
-Personen und Eigentum nicht gefährden.
-§ 33
-Berechtigte Personen
-1
-Die Eigentümerin oder der Eigentümer, bei landwirtschaftlichen Betrieben die
-Pächterin oder der Pächter, sind berechtigt, Selbsthilfemassnahmen zu treffen,
-wenn dies zum Schutz seiner Tiere, Liegenschaft oder landwirtschaftlichen Kulturen erforderlich ist.
-
-7 Vergütung von Wildschäden
-§ 34
-Schadenvergütung
-1
-Die Abschätzung von Schäden, welche durch jagdbare Tiere an Wald, land wirtschaftlichen Kulturen und Nutztieren angerichtet werden, erfolgt nach anerkannten Richtlinien der Verbände der Land- und Forstwirtschaft. In besonderen
-Fällen kann die Fachstelle Sachverständige beiziehen.
-2
-Für die Instandstellung von Kulturen setzt sich die Vergütung aus CHF 35 pro
-Person und Stunde und den Maschinenkosten gemäss FAT-Tarif zusammen. *
+Die Fachstelle führt eine praxisorientierte Prüfung zu den wesentlichen Aufgaben der Jagdaufsicht durch.
 3
-Sind die Verhütungsmassnahmen nicht, unvollständig oder nur unzweckmässig getroffen worden, die periodische Wartung unterlassen oder der Wildschaden nicht sofort nach dessen Feststellung gemeldet worden, so wird der angerichtete Schaden zur Hälfte vergütet. *
+Die bestandene Prüfung ist Voraussetzung für die Wahl zur Jagdaufseherin,
+zum Jagdaufseher. Wer die Jagdaufsicht bereits ausübt, ist von der Teilnahme
+am Grundkurs und dem Ablegen der Prüfung befreit.
 4
-Die Vergütung entfällt:
+Die Fachstelle führt in der Regel jährliche Weiterbildungsveranstaltungen für
+die Jagdaufseherinnen und Jagdaufseher durch.
+5
+Für die Wiederwahl als Jagdaufseherin oder Jagdaufseher ist die regelmässige Teilnahme an Weiterbildungsveranstaltungen, im Durchschnitt eine Veranstaltung alle 2 Jahre, Voraussetzung.
+2
+
+3.6 Fehlabschüsse
+§ 33
+Begriff (§ 52 WJG)
+1
+Ein Fehlabschuss ist der versehentliche Abschuss:
 a.
-bei Schäden in Kulturen, die nicht oder nur teilweise geerntet oder eingebracht wurden;
+von führenden Muttertieren, deren Jungtiere noch auf die Fürsorge des
+Muttertieres angewiesen sind;
+b.
+in der Schonzeit, unter Einhaltung der üblichen jagdlichen Vorsichtsmassnahmen.
+2
+Fehlabschüsse sowie der Abschuss von geschützten Tieren sind der Fachstelle innerhalb von 24 Stunden zur Kenntnis zu bringen.
+
+4 Wildschäden
+4.1 Massnahmen
+§ 34
+Grundsatz
+1
+Anlagen zur Verhinderung von Wildschäden sind stets wirksam zu gestalten,
+fachgemäss zu unterhalten und zu pflegen.
+§ 35
+Wildschadenverhütungsmassnahmen (§ 48 Abs. 2 WJG)
+1
+Zumutbare Wildschadenverhütungsmassnahmen sind:
+a.
+die Verwendung von begrannten Getreidesorten, sofern erhältlich;
+b.
+das Verziehen von Kuhfladen nach dem letzten Weidegang, wo dies maschinell möglich ist;
+c.
+Einzäunungen bei Maiskulturen nach einem festgestellten Schaden mit
+einem ersten Draht zwischen 20–25 cm und einem zweiten Draht zwischen 45–50 cm über dem Boden mit mindestens 4'000 V Spannung;
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 13
 
 520.11
 
-b.
-
-bei Feldern und Wiesen, für die eine Schadenvergütung geltend gemacht
-wird, die aber vor der Abschätzung innert der gesetzlichen Frist von 3
-Arbeitstagen wieder hergerichtet oder geerntet wurden;
-c.
-bei Nachfolgekulturen auf einem nicht sauber abgeräumten Maisfeld,
-wenn die Nachfolgekultur nicht angemessen eingezäunt wurde;
 d.
-ab dem 3. Schaden bei derselben Kultur, wenn die angeordneten Verhütungsmassnahmen nicht getroffen worden sind.
-5
-Als Bagatellfälle ohne Entschädigung gelten Schäden, die CHF 125 nicht
-übersteigen. Bei diesen Bagatellfällen wird kein Schätzungsverfahren eingeleitet. *
-6
-Die Kulturschäden werden nach der Wegleitung für die Schätzung von Kulturen zum mittleren Ertragswert vergütet. Bei ertragsschwachen Kulturen bleibt
-ein entsprechender Abzug vorbehalten.
 
-8 Fehlabschüsse
-§ 35
-Begriff
-1
-Ein Fehlabschuss liegt vor, wenn von jagdbaren Tieren:
-a.
-führende Muttertiere versehentlich erlegt worden sind, deren Jungtiere
-noch nicht selbständig sind und auf den Schutz des Muttertieres angewiesen sind (Laktation, Schutz);
-b. * solche in deren Schonzeit, unter Einhaltung der üblichen jagdlichen Vorsichtsmassnahmen, versehentlich erlegt worden sind.
-2
-Der Abschuss von geschützten Tieren gilt nicht als Fehlabschuss und muss
-zur Anzeige gebracht werden.
+bei Spezialkulturen Einzäunungen, die das Eindringen von Wildtieren
+wirksam verhindern;
+das Schaffen jagdlicher Möglichkeiten durch das Anlegen von Schussschneisen und bejagbaren Waldrandabständen oder das Erlauben der
+Errichtung von Hochsitzen;
+im Wald das Anlegen von Freihalteflächen.
+
+e.
+f.
 § 36
-Gebühren
+
+Pflichten der Beitragsempfängerinnen und Beitragsempfänger
+(§ 46 Abs. 3 WJG)
 1
-Die Fachstelle verfügt bei einem Fehlabschuss eine Gebühr von:
-a. * 100% des Verwertungserlöses, wenn innerhalb der letzten 12 Monate
-maximal 1 Fehlabschuss des Jagdberechtigten verzeichnet ist;
+Die Beitragsempfängerinnen und Beitragsempfänger verpflichten sich:
+a.
+den Zaun mit Diagonaldrahtgeflecht aus verzinktem Draht mit maximal
+50 mm Maschenweite, 2 mm Drahtstärke und 120 cm Breite oder aus
+stabilem Knotengitter, das bis 120 cm Höhe eine maximale Maschenweite von 50 mm aufweist, zu erstellen;
 b.
-50% des Verwertungserlöses, wenn innerhalb der letzten 18 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind;
+zum Schutz vor dem Rothirsch den Zaun gemäss Bst. a mit einer Mindesthöhe von 200 cm zu erstellen;
 c.
-20% des Verwertungserlöses, wenn innerhalb der letzten 24 Monate keine weiteren Fehlabschüsse des Jagdberechtigten verzeichnet sind.
+bei einem Hasenschutz ein eng am Boden anliegendes Drahtgeflecht zu
+verwenden und darüber 2 Fangdrähte bis zur Gesamthöhe von 150 cm
+zu installieren;
+d.
+stabiles und dauerhaftes Pfahlmaterial im Abstand von ca. 4 m zu verwenden;
+e.
+keine Änderungen an der Zaunanlage ohne Zustimmung der Fachstelle
+vorzunehmen, ansonsten sind die Beiträge ganz oder teilweise zurückzuerstatten.
 2
-3 und mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige
-gebracht. *
+Die Waldeigentümerinnen und Waldeigentümer orientieren vor der Ausführung von Wildschadenverhütungsmassnahmen das Amt für Wald beider Basel
+und die zuständige Jagdgesellschaft über Art, Umfang, Ort und Dringlichkeit
+der vorgesehenen Massnahmen.
 3
-Keine Gebühr wird erhoben, wenn glaubhaft dargelegt werden kann, dass die
-allgemein üblichen jagdlichen Vorsichtsmassnahmen getroffen worden sind. *
+Mit dem Bezug von Beiträgen verpflichten sich die Waldeigentümerinnen und
+Waldeigentümer, die getätigten Wildschadenverhütungsmassnahmen sachgemäss und wirksam zu unterhalten und zu pflegen sowie nach der Erfüllung des
+Schutzzwecks vollständig zu entfernen.
+4
+Die für das Gebiet zuständige Jagdgesellschaft kann im Wald zur Mitarbeit
+bei Errichtung von Schutzmassnahmen beigezogen werden.
+5
+Die landwirtschaftliche Einzäunung bzw. Anlage darf in den ersten 15 Jahren
+nur mit Genehmigung der Fachstelle entfernt werden. Die Genehmigung der
+Fachstelle für die Entfernung von Anlagen in der Landwirtschaft erfolgt im Einverständnis mit dem Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung, die Entfernung von Anlagen im Wald im Einverständnis mit dem Amt für
+Wald beider Basel.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 14
 
 520.11
 
-9 Gebühren
+4.2 Beiträge
 § 37
-Jagdpassgebühren
+
+Beiträge für Massnahmen in landwirtschaftlichen Kulturen (§ 46
+Abs. 2 WJG)
 1
-Die Gebühren betragen für den: *
+Der Kanton leistet einmalige Beiträge an Wildschadenverhütungsmassnahmen in neu erstellten Intensivobstanlagen, Rebanlagen und Spezialkulturen,
+wenn:
 a.
-Jahresjagdpass
-CHF 80;
+beim Flächenschutz Obstanlagen mindestens 40 a, Rebanlagen und
+Spezialkulturen mindestens 20 a Fläche aufweisen;
 b.
-Tagesjagdpass
-CHF 25.
+beim Einzelschutz die Anpflanzungen bei Intensivobstanlagen mindestens 100 Bäume und bei Hochstammanlagen mindestens 50 Bäume umfassen;
+c.
+die Zaunanlage der Baugesetzgebung entspricht;
+d.
+die Anlage vom Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung beurteilt worden ist.
 2
-Der Beitrag an die Vergütung und Verhütung von Wildschäden und von Dritten getroffenen Wildschutzmassnahmen beträgt beim: *
-a.
-Jahresjagdpass
-CHF 155;
-b.
-Tagesjagdpass
-CHF 25.
-3
-Doppelpächterinnen und Doppelpächter haben, wenn die Reviere jagdlich
-nicht zusammengelegt sind, den Beitrag an die Vergütung und Verhütung von
-Wildschäden für beide Reviere zu entrichten.
-4
-Für nicht oder nur teilweise benützte Jagdpässe kann keine Rückerstattung
-geltend gemacht werden.
-5
-Bei Tagesjagdpässen wird im Verhinderungsfall und Abmeldung vor dem
-betreffenden Jagdtag ein Ersatzdatum gewährt.
+Der Beitrag beträgt pro Laufmeter CHF 6.– für den Flächenschutz und
+CHF 2.– pro Baum für den Einzelschutz.
 § 38
-Bestätigungen und Bewilligungen
+Beiträge für Massnahmen im Wald (§ 46 Abs. 1 WJG)
 1
-Für von den Jagdberechtigten angeforderte Jagdfähigkeitsausweise, Duplikate von Jagdfähigkeitsausweisen, Diplomen und Jagdpässen und Bestätigungen
-wie z.B. der Jagdberechtigung oder einer abgeschlossenen Versicherung beträgt die Gebühr CHF 25.
+Massgebend für die Beitragsleistungen sind die Zaunlänge bei Einzäunungen
+und die Stückzahl beim Einzelschutz.
 2
-Die Gebühr beträgt für die:
-a.
-Abschussbewilligungen für angehbare Vögel
-CHF 25;
-b.
-die Haltebewilligung für geschützte Tiere
-CHF 25 bis 50.
-
-10 Schlussbestimmungen
+Der Beitrag pro Laufmeter Zaun oder pro Einzelschutz beträgt CHF 12.–.
+3
+Die Beitragshöhe darf den Betrag von CHF 30.– je Pachtjahr und Hektar
+besitzende Waldfläche nicht überschreiten. Der diesen Betrag übersteigende
+Aufwand geht zulasten der Waldeigentümerinnen und Waldeigentümer. Er darf
+nicht auf das folgende Pachtjahr übertragen werden.
+4
+In besonderen Fällen kann die Beitragshöhe, auf Basis eines von der Fachstelle genehmigten Wald- und Wildkonzepts, über CHF 30.– liegen.
+5
+Für Zäune, die innerhalb von 10 Jahren auf gleicher Fläche ein zweites Mal
+erstellt werden, reduzieren sich die Ansätze um die Hälfte.
 § 39
-Aufhebung bisherigen Rechts
+Verfahren (§ 46 Abs. 3 WJG)
 1
-Aufgehoben werden:
-a.
-die Jagdverordnung vom 30. März 19931);
-b.
-die Verordnung vom 26. Februar 2002 2) über die Jagdpassgebühren,
-Wildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen,
-Abschuss- und Haltebewilligungen (Jagdgebührenverordnung).
-
-1) GS 31.211, SGS 520.11
-2) GS 34.435, SGS 521.21
+Beitragsgesuche sind der Fachstelle einzureichen.
+2
+Gestützt auf die Verfügung der Fachstelle leisten die Gemeinden und die
+Jagdgesellschaften ihre anteilsmässigen Beiträge für Massnahmen im Wald an
+die zuständigen Waldeigentümerinnen und Waldeigentümer.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 15
 
 520.11
 
+4.3 Vergütung
 § 40
-Inkrafttreten
+Wildschadenvergütung (§ 48 WJG)
 1
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+Die Abschätzung von Schäden, welche durch jagdbare Tiere an Wald, landwirtschaftlichen Kulturen und Nutztieren angerichtet werden, erfolgt nach anerkannten Richtlinien der Verbände der Land- und Forstwirtschaft. In besonderen
+Fällen kann die Fachstelle Sachverständige beiziehen.
+2
+Für die Instandstellung von Kulturen setzt sich die Vergütung aus CHF 35.–
+pro Person und Stunde und den Maschinenkosten gemäss Agroscope zusammen.
+3
+Die Schadenmeldung hat innerhalb von 3 Arbeitstagen nach Feststellung an
+die Fachstelle und die Jagdgesellschaft zu erfolgen. Bei verspäteter Meldung
+kann die Vergütung gekürzt oder gestrichen werden.
+4
+Als Bagatellschadengrenze gelten CHF 150.– bei Wieslandschäden und
+CHF 200.– bei sonstigen Schäden. Bei Nichterreichen der Bagatellschadengrenze wird kein Schätzungsverfahren eingeleitet und keine Entschädigung
+ausgerichtet.
+5
+Die Kulturschäden werden nach der Wegleitung für die Schätzung von Kulturen zum mittleren Ertragswert vergütet. Bei ertragsschwachen Kulturen bleibt
+ein entsprechender Abzug vorbehalten.
+§ 41
 
+Rekurskommission für die Abschätzung von Wildschäden (§ 50
+WJG)
+1
+Die Kommission setzt sich aus Fachpersonen aus der Jagd, der Landwirtschaft und der Forstwirtschaft zusammen.
+2
+Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen.
+4.4 Selbsthilfe
+§ 42
+Berechtigte Personen (§ 47 Abs. 1 WJG)
+1
+Eigentümerinnen und Eigentümer, bei landwirtschaftlichen Betrieben Bewirtschafterinnen und Bewirtschafter, sind berechtigt, Selbsthilfemassnahmen zu
+treffen, wenn dies zum Schutz der Nutztiere, Gebäude oder landwirtschaftlichen Kulturen erforderlich ist.
+§ 43
+Abwehrbare Wildtiere (§ 47 Abs. 1 WJG)
+1
+Wildtiere, die im Rahmen der Selbsthilfe erlegt oder abgewehrt werden können, sind:
+a.
+Saat- und Rabenkrähen,
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
-
-520.11
+GS 2021.098
 
 16
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-30.10.2007
-
-01.01.2008
-
-Erlass
-
-Erstfassung
-
-GS 36.0358
-
-21.10.2008
-
-15.11.2008
-
-§ 7 Abs. 2, lit. c.
-
-geändert
-
-GS 36.793
-
-21.10.2008
-
-15.11.2008
-
-§ 8 Abs. 1
-
-geändert
-
-GS 36.793
-
-21.10.2008
-
-15.11.2008
-
-§ 8 Abs. 5
-
-geändert
-
-GS 36.793
-
-21.10.2008
-
-15.11.2008
-
-§9
-
-totalrevidiert
-
-GS 36.793
-
-21.10.2008
-
-15.11.2008
-
-§ 36 Abs. 3
-
-eingefügt
-
-GS 36.793
-
-14.12.2010
-
-01.01.2011
-
-§ 11 Abs. 2
-
-geändert
-
-GS 37.316
-
-25.01.2011
-
-01.03.2011
-
-§ 1 Abs. 1
-
-geändert
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 12
-
-totalrevidiert
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 12a
-
-eingefügt
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 13 Abs. 1, lit. b.
-
-geändert
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 13 Abs. 1, lit. c.
-
-geändert
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 23 Abs. 6
-
-geändert
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 28 Abs. 1, lit. a.
-
-geändert
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 30 Abs. 1, lit. a.
-
-geändert
-
-GS 37.379
-
-25.01.2011
-
-01.03.2011
-
-§ 34 Abs. 2
-
-geändert
-
-GS 37.379
-
-26.02.2013
-
-01.04.2013
-
-§5
-
-totalrevidiert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 10
-
-totalrevidiert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 12a Abs. 1
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 13 Abs. 3
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 16 Abs. 3
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 17 Abs. 5
-
-eingefügt
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 22 Abs. 1, lit. h.
-
-aufgehoben
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 23 Abs. 2bis
-
-aufgehoben
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 23 Abs. 3
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 23 Abs. 4
-
-aufgehoben
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 23 Abs. 5
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 24a
-
-eingefügt
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 30 Abs. 2
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 31 Abs. 1, lit. b.
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 34 Abs. 3
-
-geändert
-
-GS 38.64
-
-26.02.2013
-
-01.04.2013
-
-§ 34 Abs. 5
-
-geändert
-
-GS 38.64
-
-25.03.2014
-
-01.05.2014
-
-§ 3a
-
-eingefügt
-
-GS 2014.028
-
-25.03.2014
-
-01.05.2014
-
-§ 3b
-
-eingefügt
-
-GS 2014.028
-
-25.03.2014
-
-01.05.2014
-
-§ 3c
-
-eingefügt
-
-GS 2014.028
-
-25.03.2014
-
-01.05.2014
-
-§ 37 Abs. 1
-
-geändert
-
-GS 2014.028
-
-25.03.2014
-
-01.05.2014
-
-§ 37 Abs. 2
-
-geändert
-
-GS 2014.028
-
-06.12.2016
-
-01.01.2017
-
-§ 4 Abs. 1
-
-geändert
-
-GS 2016.069
-
+520.11
+
+b.
+Elstern,
+c.
+Eichelhäher,
+d.
+verwilderte Haustauben,
+e.
+Fuchs,
+f.
+Dachs,
+g.
+Marderhund,
+h.
+Waschbär,
+i.
+Steinmarder.
+2
+Eine gebührenfreie Bewilligung ist vorgängig bei der Fachstelle einzuholen.
+3
+Im Rahmen der Selbsthilfe erlegte Wildtiere sind der Fachstelle innerhalb von
+24 Stunden zu melden.
+4
+Jagdliche Einschränkungen wie Muttertierschutz und die Schonzeiten für
+Wildtiere gelten auch für Selbsthilfemassnahmen.
+§ 44
+Hilfsmittel (§ 47 Abs. 2 WJG)
+1
+Hilfsmittel für die Selbsthilfe sind geschlossene, dunkle Kastenfallen, Jagdwaffen und Kleinkalibergewehre.
+2
+Selbsthilfemassnahmen gegen Fuchs, Dachs, Marderhund, Waschbär und
+Steinmarder sind nur innerhalb von Gebäuden und deren unmittelbaren Umgebung im Umkreis von 50 m zulässig und dürfen die Sicherheit von Personen
+und das Eigentum nicht gefährden.
+3
+Die Fachstelle kann bei Bedarf einen Nachweis zum Umgang mit den Hilfsmitteln und zu den Kenntnissen über die abwehrbaren Wildtiere verlangen.
+4
+Die Fachstelle und die Jagdaufsicht sind berechtigt, die verwendeten Hilfsmittel zu überprüfen.
+
+5 Abgaben
+§ 45
+Jagdpassgebühren und -abgaben (§ 25 WJG)
+1
+Die Gebühren betragen für den:
+a.
+Jahresjagdpass
+CHF 80.–;
+b.
+mehrtägigen Tagesjagdpass
+CHF 80.–;
+c.
+1-tägigen Tagesjagdpass
+CHF 25.–.
+2
+Die Abgabe, insbesondere an die Vergütung und Verhütung von Wildschäden
+und von Dritten getroffenen Wildschutzmassnahmen, beträgt beim:
+a.
+Jahresjagdpass
+CHF 155.–;
+b.
+mehrtägigen Tagesjagdpass
+CHF 70.–;
+c.
+1-tägigen Tagesjagdpass
+CHF 25.–.
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
-
-520.11
+GS 2021.098
 
 17
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-06.12.2016
-
-01.01.2017
-
-§ 4 Abs. 1, lit. a.
-
-eingefügt
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 4 Abs. 1, lit. b.
-
-eingefügt
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 8 Abs. 5, lit. b.
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 9 Abs. 1, lit. a.
-
-aufgehoben
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 9 Abs. 1, lit. b.
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 11 Abs. 3
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 11 Abs. 4
-
-eingefügt
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 12a Abs. 1
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 12a Abs. 2
-
-aufgehoben
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 12a Abs. 3, lit. a.
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 12a Abs. 3, lit. c.
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 16
-
-Titel geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 17 Abs. 3
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 35 Abs. 1, lit. b.
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 36 Abs. 1, lit. a.
-
-geändert
-
-GS 2016.069
-
-06.12.2016
-
-01.01.2017
-
-§ 36 Abs. 2
-
-geändert
-
-GS 2016.069
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0358
 
 520.11
+
+Doppelpächterinnen und Doppelpächter haben, wenn die Reviere jagdlich
+nicht zusammengelegt sind, den Beitrag an die Vergütung und Verhütung von
+Wildschäden für beide Reviere zu entrichten.
+4
+Bei den Jagdpässen für ausserkantonale Jägerinnen und Jäger richten sich
+die Gebühren und Abgaben nach dem jeweiligen Gegenrecht.
+5
+Für nicht oder nur teilweise benützte Jagdpässe erfolgt keine Erstattung. Bei
+Tagesjagdpässen kann im Verhinderungsfall und Abmeldung vor dem betreffenden Jagdtag ein Ersatzdatum gewährt werden.
+3
+
+§ 46
+Bestätigungen und Bewilligungen
+1
+Für von den Jagdberechtigten angeforderte Jagdfähigkeitsausweise und deren Duplikate sowie Duplikate von Diplomen, Jagdpässen und Bestätigungen
+beträgt die Gebühr CHF 25.–.
+2
+Die Bearbeitungsgebühr beträgt für:
+a.
+Haltebewilligungen für geschützte Tiere
+bis CHF 500.–;
+b.
+sonstige Bewilligungen
+bis CHF 200.–.
+§ 47
+Fehlabschüsse (§ 52 WJG)
+1
+Die Fachstelle erhebt bei einem Fehlabschuss eine Gebühr von:
+a.
+100 % des Verwertungserlöses, wenn innerhalb der letzten 12 Monate
+maximal 1 Fehlabschuss der oder des Jagdberechtigten verzeichnet ist;
+b.
+50 % des Verwertungserlöses, wenn innerhalb der letzten 18 Monate keine weiteren Fehlabschüsse der oder des Jagdberechtigten verzeichnet
+sind;
+c.
+20 % des Verwertungserlöses, wenn innerhalb der letzten 24 Monate keine weiteren Fehlabschüsse der oder des Jagdberechtigten verzeichnet
+sind.
+2
+2 oder mehr Fehlabschüsse innerhalb von 12 Monaten werden zur Anzeige
+gebracht.
+3
+Beim Schwarzwild werden 3 oder mehr Fehlabschüsse innerhalb von 12 Monaten zur Anzeige gebracht.
+4
+Die Fachstelle kann auf die Erhebung einer Gebühr verzichten, wenn glaubhaft dargelegt werden kann, dass die allgemein üblichen jagdlichen Vorsichtsmassnahmen getroffen worden sind.
+5
+Die jagdlichen Trophäen sind bei Fehlabschüssen an die Fachstelle abzugeben.
+§ 48
+
+Entschädigung der Jagdaufseherinnen und Jagdaufseher (§ 43
+Abs. 2 und 3 WJG)
+1
+Die pauschale Entschädigung der Jagdaufseherinnen und Jagdaufseher bei
+Wildunfällen im Strassenverkehr beträgt CHF 300.–.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
 
 18
 
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-30.10.2007
-
-01.01.2008
-
-Erstfassung
-
-GS 36.0358
-
-§ 1 Abs. 1
-
-25.01.2011
-
-01.03.2011
-
-geändert
-
-GS 37.379
-
-§ 3a
-
-25.03.2014
-
-01.05.2014
-
-eingefügt
-
-GS 2014.028
-
-§ 3b
-
-25.03.2014
-
-01.05.2014
-
-eingefügt
-
-GS 2014.028
-
-§ 3c
-
-25.03.2014
-
-01.05.2014
-
-eingefügt
-
-GS 2014.028
-
-§ 4 Abs. 1
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 4 Abs. 1, lit. a.
-
-06.12.2016
-
-01.01.2017
-
-eingefügt
-
-GS 2016.069
-
-§ 4 Abs. 1, lit. b.
-
-06.12.2016
-
-01.01.2017
-
-eingefügt
-
-GS 2016.069
-
-§5
-
-26.02.2013
-
-01.04.2013
-
-totalrevidiert
-
-GS 38.64
-
-§ 7 Abs. 2, lit. c.
-
-21.10.2008
-
-15.11.2008
-
-geändert
-
-GS 36.793
-
-§ 8 Abs. 1
-
-21.10.2008
-
-15.11.2008
-
-geändert
-
-GS 36.793
-
-§ 8 Abs. 5
-
-21.10.2008
-
-15.11.2008
-
-geändert
-
-GS 36.793
-
-§ 8 Abs. 5, lit. b.
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§9
-
-21.10.2008
-
-15.11.2008
-
-totalrevidiert
-
-GS 36.793
-
-§ 9 Abs. 1, lit. a.
-
-06.12.2016
-
-01.01.2017
-
-aufgehoben
-
-GS 2016.069
-
-§ 9 Abs. 1, lit. b.
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 10
-
-26.02.2013
-
-01.04.2013
-
-totalrevidiert
-
-GS 38.64
-
-§ 11 Abs. 2
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
-GS 37.316
-
-§ 11 Abs. 3
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 11 Abs. 4
-
-06.12.2016
-
-01.01.2017
-
-eingefügt
-
-GS 2016.069
-
-§ 12
-
-25.01.2011
-
-01.03.2011
-
-totalrevidiert
-
-GS 37.379
-
-§ 12a
-
-25.01.2011
-
-01.03.2011
-
-eingefügt
-
-GS 37.379
-
-§ 12a Abs. 1
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 12a Abs. 1
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 12a Abs. 2
-
-06.12.2016
-
-01.01.2017
-
-aufgehoben
-
-GS 2016.069
-
-§ 12a Abs. 3, lit. a.
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 12a Abs. 3, lit. c.
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 13 Abs. 1, lit. b.
-
-25.01.2011
-
-01.03.2011
-
-geändert
-
-GS 37.379
-
-§ 13 Abs. 1, lit. c.
-
-25.01.2011
-
-01.03.2011
-
-geändert
-
-GS 37.379
-
-§ 13 Abs. 3
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 16
-
-06.12.2016
-
-01.01.2017
-
-Titel geändert
-
-GS 2016.069
-
-§ 16 Abs. 3
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 17 Abs. 3
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 17 Abs. 5
-
-26.02.2013
-
-01.04.2013
-
-eingefügt
-
-GS 38.64
-
-§ 22 Abs. 1, lit. h.
-
-26.02.2013
-
-01.04.2013
-
-aufgehoben
-
-GS 38.64
-
-§ 23 Abs. 2bis
-
-26.02.2013
-
-01.04.2013
-
-aufgehoben
-
-GS 38.64
-
-§ 23 Abs. 3
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 23 Abs. 4
-
-26.02.2013
-
-01.04.2013
-
-aufgehoben
-
-GS 38.64
+520.11
+
+6 Schlussbestimmungen
+§ 49
+Übergangsbestimmungen
+1
+Ab dem 1. April 2024 ist ausschliesslich die Verwendung sogenannter bleifreier Kugelgeschosse erlaubt.
+2
+Bis zum 31. März 2024 bleibt für die Bejagung von Schwarzwild die Verwendung von Jagdkugelpatronen des Kalibers .243 erlaubt.
+3
+Gewählte Jagdaufseherinnen und Jagdaufseher können ihr Amt bis
+31. März 2024 ohne Nachweise gemäss § 32 Abs. 4 und 5 WJV ausüben.
+4
+Bis zum 31. März 2022 nimmt die Jagd- und Revierschätzungskommission
+die Aufgaben gemäss § 4 WJG wahr. Die Kommission für Wildtiere und Jagd
+nimmt ihre Aufgaben ab dem 1. April 2022 wahr.
+5
+Bestehende Zaunanlagen ausserhalb der Bauzone sind spätestens bis Ende 2032 durch tierschutzgerechte Zäune zu ersetzen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
 
 520.11
 
 19
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+16.11.2021
+
+01.01.2022
+
+Erlass
+
+Erstfassung
+
+GS 2021.098
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.098
+
+520.11
+
+20
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -1804,166 +1062,16 @@ Wirkung
 
 Publiziert mit
 
-§ 23 Abs. 5
+Erlass
 
-26.02.2013
+16.11.2021
 
-01.04.2013
+01.01.2022
 
-geändert
+Erstfassung
 
-GS 38.64
-
-§ 23 Abs. 6
-
-25.01.2011
-
-01.03.2011
-
-geändert
-
-GS 37.379
-
-§ 24a
-
-26.02.2013
-
-01.04.2013
-
-eingefügt
-
-GS 38.64
-
-§ 28 Abs. 1, lit. a.
-
-25.01.2011
-
-01.03.2011
-
-geändert
-
-GS 37.379
-
-§ 30 Abs. 1, lit. a.
-
-25.01.2011
-
-01.03.2011
-
-geändert
-
-GS 37.379
-
-§ 30 Abs. 2
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 31 Abs. 1, lit. b.
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 34 Abs. 2
-
-25.01.2011
-
-01.03.2011
-
-geändert
-
-GS 37.379
-
-§ 34 Abs. 3
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 34 Abs. 5
-
-26.02.2013
-
-01.04.2013
-
-geändert
-
-GS 38.64
-
-§ 35 Abs. 1, lit. b.
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 36 Abs. 1, lit. a.
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 36 Abs. 2
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.069
-
-§ 36 Abs. 3
-
-21.10.2008
-
-15.11.2008
-
-eingefügt
-
-GS 36.793
-
-§ 37 Abs. 1
-
-25.03.2014
-
-01.05.2014
-
-geändert
-
-GS 2014.028
-
-§ 37 Abs. 2
-
-25.03.2014
-
-01.05.2014
-
-geändert
-
-GS 2014.028
+GS 2021.098
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 36.0358
+GS 2021.098
