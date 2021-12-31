@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2004-592-20200701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti per uso veterinario
 
 (Ordinanza sui medicamenti veterinari, OMVet)
 
-del 18 agosto 2004 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 18 agosto 2004 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -376,7 +376,15 @@ I detentori di animali da reddito, che trasferiscono in un’altra azienda un an
 
 <sup>2</sup> Se tale conferma non può essere rilasciata, occorre consegnare una copia del giornale dei trattamenti e indicarvi per scritto il tipo di malattia o ferita.
 
-<sup>3</sup> Queste indicazioni devono figurare, nel caso di animali ad unghia fessa, nel Queste indicazioni devono figurare, nel caso di animali ad unghia fessa, nel certificato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 1995[^55] sulle epizoozie e, nel caso di equidi considerati animali da reddito, nel passaporto per equide. Per gli equidi macellati prima del 31 dicembre del rispettivo anno di nascita, queste indicazioni vanno riportate nell’attestato di registrazione di cui all’articolo 22 capoverso 2 dell’ordinanza del 26 ottobre 2011[^56] concernente la banca dati sul traffico di animali (BDTA).[^57]
+<sup>3</sup>
+
+Queste indicazioni devono figurare:
+
+- a. nel caso di animali ad unghia fessa: nel certificato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 1995[^55] sulle epizoozie;
+- b.
+  nel caso di equidi considerati animali da reddito:
+  - 1. nel passaporto per equide,
+  - 2. nell’attestato di registrazione di cui all’articolo 27 capoverso 2 dell’ordinanza del 3 novembre 2021[^56] concernente Identitas AG e la banca dati sul traffico di animali, se l’equide è macellato prima del 31 dicembre dell’anno di nascita.[^57]
 
 ###### Art. 24 Particolari obblighi di diligenza nella produzione di derrate alimentari
 
@@ -922,7 +930,7 @@ I medicamenti contenenti le seguenti sostanze attive antimicrobiche non possono 
 [^54]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 [^55]: RS 916.401
 [^56]: RS 916.404.1
-[^57]: Nuovo testo giusta l’all. 2 n. II 1 dell’O BDTA del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5453).
+[^57]: Nuovo testo giusta l’all. 3 n. II 3 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^58]: [RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201 all. n. II 3. RU 2017 411 art. 62]. Vedi ora la l’O del 16 dic. 2016 (RS 817.190).
 [^59]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
 [^60]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
