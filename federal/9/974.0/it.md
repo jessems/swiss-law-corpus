@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Legge federale del 19 marzo 1976 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20211201/it/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale <br>su la cooperazione allo sviluppo e l’aiuto umanitario <br>internazionali
 
-del 19 marzo 1976 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
+del 19 marzo 1976 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -102,23 +102,23 @@ L’aiuto umanitario può assumere le forme seguenti:
 
 ###### Art. 9
 
-<sup>1</sup> I fondi per la cooperazione allo sviluppo e l’auto umanitario internazionali sono stanziati in forma di crediti quadro pluriennali.
+<sup>1</sup> I fondi per la cooperazione allo sviluppo e l’auto umanitario internazionali sono stanziati in forma di crediti d’impegno[^5] pluriennali.
 
-<sup>2</sup> Nelle domande di crediti quadro è tenuto conto della situazione dell’economia svizzera e delle finanze federali, nonché delle esigenze delle regioni svizzere sfavorite.
+<sup>2</sup> Nelle domande di crediti d’impegno è tenuto conto della situazione dell’economia svizzera e delle finanze federali, nonché delle esigenze delle regioni svizzere sfavorite.
 
-<sup>3</sup> Il Consiglio federale vigila sull’impiego efficace dei fondi stanziati in virtù della presente legge. Esso ne rende conto all’Assemblea federale quando propone nuovi crediti quadro.
+<sup>3</sup> Il Consiglio federale vigila sull’impiego efficace dei fondi stanziati in virtù della presente legge. Esso ne rende conto all’Assemblea federale quando propone nuovi crediti d’impegno.
 
 # Capitolo 5. Attuazione
 
 ###### Art. 10 Accordi internazionali
 
-Per l’impiego dei fondi a carico dei crediti quadro, il Consiglio federale può concludere accordi internazionali circa i provvedimenti previsti nella presente legge riservato l’articolo 89 capoverso 4 della Costituzione federale[^5].
+Per l’impiego dei fondi a carico dei crediti d’impegno, il Consiglio federale può concludere accordi internazionali circa i provvedimenti previsti nella presente legge riservato l’articolo 89 capoverso 4 della Costituzione federale[^6].
 
 ###### Art. 11 Iniziative private
 
 <sup>1</sup> Il Consiglio federale può, nell’ambito dei mezzi a sua disposizione, appoggiare le iniziative di istituzioni private rispondenti ai principi e agli scopi della presente legge. Le istituzioni devono fornire una prestazione adeguata.
 
-<sup>2</sup> Per adempiere gli scopi previsti dalla presente legge, il Consiglio federale può costituire persone giuridiche o decidere la partecipazione della Confederazione a persone giuridiche.[^6]
+<sup>2</sup> Per adempiere gli scopi previsti dalla presente legge, il Consiglio federale può costituire persone giuridiche o decidere la partecipazione della Confederazione a persone giuridiche.[^7]
 
 ###### Art. 12 Cantoni, Comuni e pubbliche istituzioni
 
@@ -128,11 +128,11 @@ Il Consiglio federale può collaborare con Cantoni, Comuni e pubbliche istituzio
 
 Il Consiglio federale coordina all’interno dell’Amministrazione la cooperazione allo sviluppo e l’aiuto umanitario internazionali. A tale scopo istituisce un comitato interdipartimentale.
 
-###### Art. 13a[^7]
+###### Art. 13a[^8]
 
 ###### Art. 14 Organo consultivo
 
-<sup>1</sup> Il Consiglio federale nomina una Commissione consultiva per la cooperazione internazionale[^8].
+<sup>1</sup> Il Consiglio federale nomina una Commissione consultiva per la cooperazione internazionale[^9].
 
 <sup>2</sup> La Commissione esamina segnatamente le finalità e priorità dei provvedimenti. Le questioni inerenti anche alla politica economica esterna sono trattate in sedute comuni con la Commissione consultiva per la politica commerciale.
 
@@ -144,7 +144,7 @@ Il Consiglio federale emana le disposizioni esecutive.
 
 ###### Art. 16 Abrogazione del diritto anteriore
 
-Il decreto federale del 20 dicembre 1962[^9] concernente la conclusione di accordi di cooperazione tecnica e scientifica con i Paesi in via di sviluppo è abrogato.
+Il decreto federale del 20 dicembre 1962[^10] concernente la conclusione di accordi di cooperazione tecnica e scientifica con i Paesi in via di sviluppo è abrogato.
 
 ###### Art. 17 Referendum e entrata in vigore
 
@@ -152,15 +152,16 @@ Il decreto federale del 20 dicembre 1962[^9] concernente la conclusione di accor
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 1977[^10]
+Data dell’entrata in vigore: 1° luglio 1977[^11]
 
 [^1]: [CS 1 3]. Queste disposizioni corrispondono ora agli art. 54, 166, 173 cpv. 1 lett. a, 184 e 185 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta l’all. n. 1 della LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE, in vigore dal 1° set. 2000 (RU 2000 1915; FF 1999 7979).
 [^3]: FF 1973 I 573
 [^4]: FF 1975 I 475
-[^5]: Trattasi del cpv. 4 nel testo del 22 gen. 1939 [CS 1 3]. Ora: cpv. 3. Alla disposizione citata corrisponde ora l’art. 141, cpv. 1 lett. d della Cost. federale del 18 apr. 1999 (RS 101).
-[^6]: Introdotto dall’art. 21 n. 3 della LF del 24 mar. 2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RU 2007 2387; FF 2004 1705). Nuovo testo giusta l’art. 19 n. 2 della LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est, in vigore dal 1° giu. 2017 (RU 2017 3219; FF 2016 2005).
-[^7]: Introdotto dall’all. n. 1 della LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE (RU 2000 1915; FF 1999 7979). Abrogato dall’all. n. II 3 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, con effetto dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
-[^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^9]: [RU 1963 385]
-[^10]: DCF del 29 giu. 1977.
+[^5]: Nuova espr. giusta l’all. n. 12 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^6]: Trattasi del cpv. 4 nel testo del 22 gen. 1939 [CS 1 3]. Ora: cpv. 3. Alla disposizione citata corrisponde ora l’art. 141, cpv. 1 lett. d della Cost. federale del 18 apr. 1999 (RS 101).
+[^7]: Introdotto dall’art. 21 n. 3 della LF del 24 mar. 2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RU 2007 2387; FF 2004 1705). Nuovo testo giusta l’art. 19 n. 2 della LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est, in vigore dal 1° giu. 2017 (RU 2017 3219; FF 2016 2005).
+[^8]: Introdotto dall’all. n. 1 della LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE (RU 2000 1915; FF 1999 7979). Abrogato dall’all. n. II 3 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, con effetto dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
+[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^10]: [RU 1963 385]
+[^11]: DCF del 29 giu. 1977.

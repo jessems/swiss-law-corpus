@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20211201/de/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz <br>über die internationale <br>Entwicklungszusammenarbeit <br>und humanitäre Hilfe
 
-vom 19. März 1976 (Stand am 1. Dezember 2021)
+vom 19. März 1976 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -55,7 +55,9 @@ Der Bund koordiniert seine Massnahmen mit den Anstrengungen der Partner und nach
 
 <sup>1</sup> Die Entwicklungszusammenarbeit unterstützt die Entwicklungsländer im Bestreben, die Lebensbedingungen ihrer Bevölkerung zu verbessern. Sie soll dazu beitragen, dass diese Länder ihre Entwicklung aus eigener Kraft vorantreiben. Langfristig erstrebt sie besser ausgewogene Verhältnisse in der Völkergemeinschaft.
 
-<sup>2</sup> Sie unterstützt in erster Linie die ärmeren Entwicklungsländer, Regionen und Bevölkerungsgruppen. Sie fördert namentlich
+<sup>2</sup>
+
+Sie unterstützt in erster Linie die ärmeren Entwicklungsländer, Regionen und Bevölkerungsgruppen. Sie fördert namentlich:
 
 - a. die Entwicklung ländlicher Gebiete;
 - b. die Verbesserung der Ernährungslage, insbesondere durch die landwirtschaftliche Produktion zur Selbstversorgung;
@@ -65,7 +67,9 @@ Der Bund koordiniert seine Massnahmen mit den Anstrengungen der Partner und nach
 
 ###### Art. 6 Formen
 
-<sup>1</sup> Die Entwicklungszusammenarbeit kann folgende Formen annehmen
+<sup>1</sup>
+
+Die Entwicklungszusammenarbeit kann folgende Formen annehmen:
 
 - a. technische Zusammenarbeit, die im besonderen bezweckt, durch Vermittlung von Wissen und Erfahrung die Entfaltung der Menschen zu fördern und sie zu befähigen, ihre wirtschaftliche, soziale und kulturelle Entwicklung, innerhalb ihrer eigenen Gesellschaft, mitzugestalten;
 - b. Finanzhilfe, die im Besonderen zum Ausbau der wirtschaftlichen und sozialen Infrastruktur der Bestimmungsländer beiträgt;
@@ -98,23 +102,23 @@ Die humanitäre Hilfe kann folgende Formen annehmen:
 
 ###### Art. 9
 
-<sup>1</sup> Die Mittel für die internationale Entwicklungszusammenarbeit und humanitäre Hilfe werden als Rahmenkredite für jeweils mehrere Jahre bewilligt.
+<sup>1</sup> Die Mittel für die internationale Entwicklungszusammenarbeit und humanitäre Hilfe werden als Verpflichtungskredite[^5] für jeweils mehrere Jahre bewilligt.
 
-<sup>2</sup> Bei den Rahmenkreditvorlagen sind die Lage der schweizerischen Wirtschaft und der Bundesfinanzen sowie die Erfordernisse der benachteiligten Gebiete im Inland zu beachten.
+<sup>2</sup> Bei den Verpflichtungskreditvorlagen sind die Lage der schweizerischen Wirtschaft und der Bundesfinanzen sowie die Erfordernisse der benachteiligten Gebiete im Inland zu beachten.
 
-<sup>3</sup> Der Bundesrat wacht über die wirksame Verwendung der nach diesem Gesetz bewilligten Mittel. Er erstattet darüber der Bundesversammlung Bericht, wenn er einen neuen Rahmenkredit beantragt.
+<sup>3</sup> Der Bundesrat wacht über die wirksame Verwendung der nach diesem Gesetz bewilligten Mittel. Er erstattet darüber der Bundesversammlung Bericht, wenn er einen neuen Verpflichtungskredit beantragt.
 
 # 5. Kapitel: Vollzug
 
 ###### Art. 10 Internationale Vereinbarungen
 
-Für die Verwendung der Gelder aus den Rahmenkrediten kann der Bundesrat internationale Vereinbarungen über Massnahmen nach diesem Gesetz abschliessen, unter Vorbehalt von Artikel 89 Absatz 4 der Bundesverfassung[^5].
+Für die Verwendung der Gelder aus den Verpflichtungskrediten kann der Bundesrat internationale Vereinbarungen über Massnahmen nach diesem Gesetz abschliessen, unter Vorbehalt von Artikel 89 Absatz 4 der Bundesverfassung[^6].
 
 ###### Art. 11 Private Bestrebungen
 
 <sup>1</sup> Der Bundesrat kann Bestrebungen privater Institutionen, die den Grundsätzen und Zielen dieses Gesetzes entsprechen, mit den ihm zur Verfügung stehenden Mitteln unterstützen. Die Institutionen haben eine angemessene Eigenleistung zu erbringen.
 
-<sup>2</sup> Er kann zur Erfüllung der Ziele nach diesem Gesetz juristische Personen gründen oder beschliessen, dass der Bund sich an solchen beteiligt.[^6]
+<sup>2</sup> Er kann zur Erfüllung der Ziele nach diesem Gesetz juristische Personen gründen oder beschliessen, dass der Bund sich an solchen beteiligt.[^7]
 
 ###### Art. 12 Kantone, Gemeinden, öffentliche Institutionen
 
@@ -124,11 +128,11 @@ Der Bundesrat kann mit Kantonen, Gemeinden und öffentlichen Institutionen bei V
 
 Der Bundesrat sorgt für die verwaltungsinterne Koordination der internationalen Entwicklungszusammenarbeit und humanitären Hilfe. Er setzt ein interdepartementales Komitee ein.
 
-###### Art. 13a[^7]
+###### Art. 13a[^8]
 
 ###### Art. 14 Beratendes Organ
 
-<sup>1</sup> Der Bundesrat ernennt eine Beratende Kommission für internationale Zusammenarbeit[^8].
+<sup>1</sup> Der Bundesrat ernennt eine Beratende Kommission für internationale Zusammenarbeit[^9].
 
 <sup>2</sup> Die Kommission prüft namentlich Ziele und Rangfolge der Massnahmen. Fragen, die auch die Aussenwirtschaftspolitik berühren, werden an gemeinsamen Sitzungen mit der Konsultativen Kommission für die Handelspolitik beraten.
 
@@ -140,7 +144,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 20. Dezember 1962[^9] über den Abschluss von Vereinbarungen über die technische und wissenschaftliche Zusammenarbeit mit den Entwicklungsländern wird aufgehoben.
+Der Bundesbeschluss vom 20. Dezember 1962[^10] über den Abschluss von Vereinbarungen über die technische und wissenschaftliche Zusammenarbeit mit den Entwicklungsländern wird aufgehoben.
 
 ###### Art. 17 Referendum und Inkrafttreten
 
@@ -148,15 +152,16 @@ Der Bundesbeschluss vom 20. Dezember 1962[^9] über den Abschluss von Vereinbaru
 
 <sup>2</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Datum des Inkrafttretens: 1. Juli 1977[^10]
+Datum des Inkrafttretens: 1. Juli 1977[^11]
 
 [^1]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 54, 166, 173 Abs. 1 Buchstabe a, 184 und 185 Abs. 1 der BV vom 18. April 1999 (SR 101).
 [^2]: Fassung gemäss Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (AS 2000 1915; BBl 1995 9005).
 [^3]: BBl 1973 I 869
 [^4]: BBl 1975 I 487
-[^5]: [BS 1 3; AS 1977 807 2228]. Es handelt sich um Abs. 4 in der Fassung vom 22. Jan. 1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141 der BV vom 18. April 1999 (SR 101).
-[^6]: Eingefügt durch Art. 21 Ziff. 3 des BG vom 24. März 2006 über die Zusammenarbeit mit den Staaten Osteuropas (AS 2007 2387; BBl 2004 1953). Fassung gemäss Art. 19 Ziff. 2 des BG vom 30. Sept. 2016 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2017 (AS 2017 3219; BBl 2016 2333).
-[^7]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von Personendaten im EDA (AS 2000 1915; BBl 1995 9005). Aufgehoben durch Anhang Ziff. II 3 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, mit Wirkung seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
-[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
-[^9]: [AS 1963 371]
-[^10]: BRB vom 29. Juni 1977
+[^5]: Ausdruck gemäss Anhang Ziff. 12 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^6]: [BS 1 3; AS 1977 807 2228]. Es handelt sich um Abs. 4 in der Fassung vom 22. Jan. 1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141 der BV vom 18. April 1999 (SR 101).
+[^7]: Eingefügt durch Art. 21 Ziff. 3 des BG vom 24. März 2006 über die Zusammenarbeit mit den Staaten Osteuropas (AS 2007 2387; BBl 2004 1953). Fassung gemäss Art. 19 Ziff. 2 des BG vom 30. Sept. 2016 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2017 (AS 2017 3219; BBl 2016 2333).
+[^8]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von Personendaten im EDA (AS 2000 1915; BBl 1995 9005). Aufgehoben durch Anhang Ziff. II 3 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, mit Wirkung seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
+[^10]: [AS 1963 371]
+[^11]: BRB vom 29. Juni 1977

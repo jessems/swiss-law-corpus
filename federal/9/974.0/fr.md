@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Loi fédérale du 19 mars 1976 sur la coopération au développement et l'aide humanitaire internationales"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20211201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale <br>sur la coopération au développement et l’aide humanitaire internationales
 
-du 19 mars 1976 (Etat le 1<sup>er</sup> décembre 2021)
+du 19 mars 1976 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -102,23 +102,23 @@ L’aide humanitaire peut revêtir les formes suivantes:
 
 ###### Art. 9
 
-<sup>1</sup> Les moyens nécessaires au financement de la coopération au développement et de l’aide humanitaire internationales sont alloués sous forme de crédits de programme ouverts pour plusieurs années.
+<sup>1</sup> Les moyens nécessaires au financement de la coopération au développement et de l’aide humanitaire internationales sont alloués sous forme de crédits d’engagement[^5] ouverts pour plusieurs années.
 
 <sup>2</sup> Dans les demandes de crédits, on tiendra compte de la situation économique de la Suisse, de l’état des finances fédérales et des besoins des régions suisses désavantagées.
 
-<sup>3</sup> Le Conseil fédéral veille à l’affectation efficace des moyens alloués. Il en rend compte aux Chambres fédérales lorsqu’il propose l’ouverture d’un nouveau crédit de programme.
+<sup>3</sup> Le Conseil fédéral veille à l’affectation efficace des moyens alloués. Il en rend compte aux Chambres fédérales lorsqu’il propose l’ouverture d’un nouveau crédit d’engagement.
 
 # Chapitre 5 Mise en œuvre
 
 ###### Art. 10 Accords internationaux
 
-Pour l’utilisation des crédits de programme, le Conseil fédéral peut conclure des accords internationaux portant sur les mesures prévues par la présente loi, à l’exception des accords définis à l’art. 89, al. 4, de la constitution[^5].
+Pour l’utilisation des crédits d’engagement, le Conseil fédéral peut conclure des accords internationaux portant sur les mesures prévues par la présente loi, à l’exception des accords définis à l’art. 89, al. 4, de la constitution[^6].
 
 ###### Art. 11 Activités privées
 
 <sup>1</sup> Le Conseil fédéral peut, dans le cadre des moyens à sa disposition, soutenir des activités d’institutions privées qui répondent aux buts formulés dans la présente loi. Ces institutions doivent y contribuer par des prestations adéquates.
 
-<sup>2</sup> Il peut constituer des personnes morales ou associer la Confédération à des personnes morales pour atteindre les buts définis dans la présente loi.[^6]
+<sup>2</sup> Il peut constituer des personnes morales ou associer la Confédération à des personnes morales pour atteindre les buts définis dans la présente loi.[^7]
 
 ###### Art. 12 Cantons, communes et institutions publiques
 
@@ -128,11 +128,11 @@ Le Conseil fédéral peut collaborer avec des cantons, des communes et des insti
 
 Le Conseil fédéral veille à la coordination au sein de l’administration fédérale en matière de coopération au développement et d’aide humanitaire internationales. Il institue un comité interdépartemental.
 
-###### Art. 13a[^7]
+###### Art. 13a[^8]
 
 ###### Art. 14 Organe consultatif
 
-<sup>1</sup> Le Conseil fédéral nomme une Commission consultative de la coopération internationale[^8].
+<sup>1</sup> Le Conseil fédéral nomme une Commission consultative de la coopération internationale[^9].
 
 <sup>2</sup> Cette commission se prononce notamment sur les buts et l’ordre de priorité des mesures prévues. Elle examine avec la Commission consultative de la politique commerciale, au cours de séances communes, les questions qui touchent aussi la politique économique extérieure de la Suisse.
 
@@ -144,7 +144,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 16 Abrogation du droit antérieur
 
-L’arrêté fédéral du 20 décembre 1962 concernant la conclusion d’accords de coopération technique et scientifique avec les pays en voie de développement[^9] est abrogé.
+L’arrêté fédéral du 20 décembre 1962 concernant la conclusion d’accords de coopération technique et scientifique avec les pays en voie de développement[^10] est abrogé.
 
 ###### Art. 17 Référendum et entrée en vigueur
 
@@ -152,15 +152,16 @@ L’arrêté fédéral du 20 décembre 1962 concernant la conclusion d’accords
 
 <sup>2</sup> Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1977[^10]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1977[^11]
 
 [^1]: [RS 1 3]. Aux disp. correspondent actuellement les art. 54, 166, 173, al. 1, let. a, 184 et 185, al. 1 de la cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 24 mars 2000 sur le traitement de données personnelles au DFAE, en vigueur depuis le 1er sept. 2000 (RO 2000 1915; FF 1999 8381).
 [^3]: FF 1973 I 835
 [^4]: FF 1975 I 490
-[^5]: [RS 1 3]. A la disp. mentionnée (l’al. 4 de la version primaire était déjà devenu l’al. 3) correspond actuellement l’art. 141 al. 1 let. d de la Cst. du 18 avr. 1999 (RS 101).
-[^6]: Introduit par l’art. 21 ch. 3 de la LF du 24 mars 2006 sur la coopération avec les Etats d’Europe de l’Est (RO 2007 2387; FF 2004 1803). Nouvelle teneur selon l’art. 19 ch. 2 de la LF du 30 sept. 2016 sur la coopération avec les Etats d’Europe de l’Est, en vigueur depuis le 1er juin 2017 (RO 2017 3219; FF 2016 2179).
-[^7]: Introduit par l’annexe ch. 1 de la LF du 24 mars 2000 sur le traitement de données personnelles au DFAE (RO 2000 1915; FF 1999 8381). Abrogé par l’annexe ch. II 3 de la LF du 18 déc. 2020 sur le traitement des données personnelles par le DFAE, avec effet au 1er déc. 2021 (RO 2021 650; FF 2020 1279).
-[^8]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^9]: [RO 1963 367]
-[^10]: ACF du 29 juin 1977
+[^5]: Nouvelle teneur selon l’annexe ch. 12 al. 1 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339). Il a en été tenu compte dans tout le texte.
+[^6]: [RS 1 3]. A la disp. mentionnée (l’al. 4 de la version primaire était déjà devenu l’al. 3) correspond actuellement l’art. 141 al. 1 let. d de la Cst. du 18 avr. 1999 (RS 101).
+[^7]: Introduit par l’art. 21 ch. 3 de la LF du 24 mars 2006 sur la coopération avec les Etats d’Europe de l’Est (RO 2007 2387; FF 2004 1803). Nouvelle teneur selon l’art. 19 ch. 2 de la LF du 30 sept. 2016 sur la coopération avec les Etats d’Europe de l’Est, en vigueur depuis le 1er juin 2017 (RO 2017 3219; FF 2016 2179).
+[^8]: Introduit par l’annexe ch. 1 de la LF du 24 mars 2000 sur le traitement de données personnelles au DFAE (RO 2000 1915; FF 1999 8381). Abrogé par l’annexe ch. II 3 de la LF du 18 déc. 2020 sur le traitement des données personnelles par le DFAE, avec effet au 1er déc. 2021 (RO 2021 650; FF 2020 1279).
+[^9]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^10]: [RO 1963 367]
+[^11]: ACF du 29 juin 1977
