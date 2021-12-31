@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.4.3/versions/6371/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.4.3/versions/8473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht
 
 (AGLPG)
 
-vom 24.02.1987 (Fassung in Kraft getreten am 01.01.2011)
+vom 24.02.1987 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -31,15 +31,15 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieses Gesetz regelt die Anwendung des Bundesgesetzes über die landwirtschaftliche Pacht (im folgenden: Bundesgesetz genannt).
+<sup>1</sup> Dieses Gesetz regelt die Anwendung des Bundesgesetzes über die landwirtschaftliche Pacht[^1] (im folgenden: Bundesgesetz genannt).
 
 ###### Art. 2 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz gilt für die landwirtschaftliche Pacht nach dem Artikel 1 des Bundesgesetzes, unabhängig davon, welcher Nutzungsart die Grundstücke aufgrund der Gesetzgebung über die Raumplanung zugeteilt sind.
+<sup>1</sup> Dieses Gesetz gilt für die landwirtschaftliche Pacht nach dem Artikel 1 des Bundesgesetzes[^2], unabhängig davon, welcher Nutzungsart die Grundstücke aufgrund der Gesetzgebung über die Raumplanung zugeteilt sind.
 
-<sup>2</sup> Die entgeltliche Veräusserung von stehenden Kulturen ist einem Pachtvertrag gleichgestellt, sofern der Veräusserer keine Vorleistungen erbracht hat (LPG Art. 1 Abs. 3).
+<sup>2</sup> Die entgeltliche Veräusserung von stehenden Kulturen ist einem Pachtvertrag gleichgestellt, sofern der Veräusserer keine Vorleistungen erbracht hat (LPG[^3] Art. 1 Abs. 3).
 
-<sup>3</sup> Des weitern ist Artikel 2 Abs. 1 und 3 des Bundesgesetzes anwendbar.
+<sup>3</sup> Des weitern ist Artikel 2 Abs. 1 und 3 des Bundesgesetzes[^4] anwendbar.
 
 ###### Art. 3 Grundsätze
 
@@ -148,7 +148,7 @@ beschliesst:
 
 ###### Art. 19 Ordentliche Gerichtsbarkeit
 
-<sup>1</sup> Streitigkeiten zivilrechtlicher Natur betreffend Pachtverträge werden bei der gemäss dem Justizgesetz zuständigen Zivilgerichtsbehörde anhängig gemacht.
+<sup>1</sup> Streitigkeiten zivilrechtlicher Natur betreffend Pachtverträge werden bei der gemäss dem Justizgesetz[^5] zuständigen Zivilgerichtsbehörde anhängig gemacht.
 
 <sup>2</sup> …
 
@@ -158,7 +158,7 @@ beschliesst:
 
 ###### Art. 21 Zuständige Behörde
 
-<sup>1</sup> Die Kantonale Behörde für Grundstückverkehr entscheidet über alle Fragen, die gemäss Bundesgesetz der Verwaltungsbehörde obliegen.
+<sup>1</sup> Die Kantonale Behörde für Grundstückverkehr entscheidet über alle Fragen, die gemäss Bundesgesetz[^6] der Verwaltungsbehörde obliegen.
 
 <sup>2</sup> Sie entscheidet namentlich über Genehmigungs- und Bewilligungsgesuche sowie über Einsprachen.
 
@@ -187,9 +187,9 @@ beschliesst:
 - a) die Zupacht;
 - b) den Pachtzins für landwirtschaftliche Grundstücke.
 
-<sup>2</sup> Das Amt für Landwirtschaft kann Einsprache erheben.
+<sup>2</sup> Grangeneuve kann Einsprache erheben.
 
-<sup>3</sup> Die Verträge über eine Zupacht oder über den Pachtzins für landwirtschaftliche Grundstücke müssen dem Amt für Landwirtschaft unterbreitet werden.
+<sup>3</sup> Die Verträge über eine Zupacht oder über den Pachtzins für landwirtschaftliche Grundstücke müssen Grangeneuve unterbreitet werden.
 
 ###### Art. 25 Feststellungsverfügung
 
@@ -219,7 +219,7 @@ beschliesst:
 
 <sup>1</sup> Gegen die Entscheide der Kantonalen Behörde für Grundstückverkehr ist die Beschwerde an das Kantonsgericht zulässig.
 
-<sup>2</sup> Verfügungen des Gemeinderats über die Verpachtung von Gemeindeland können gemäss Artikel 153 des Gesetzes vom 25. September 1980 über die Gemeinden mit Beschwerde angefochten werden.
+<sup>2</sup> Verfügungen des Gemeinderats über die Verpachtung von Gemeindeland können gemäss Artikel 153 des Gesetzes vom 25. September 1980 über die Gemeinden[^7] mit Beschwerde angefochten werden.
 
 # 4 Schlussbestimmungen
 
@@ -241,7 +241,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-<sup>2</sup> Er bestimmt das Datum des Inkrafttretens.[^1]
+<sup>2</sup> Er bestimmt das Datum des Inkrafttretens.[^8]
 
 **Genehmigung**
 
@@ -274,6 +274,8 @@ BL/AGS 1987 f 62 / d 63
 | 08.01.2008 | Art. 28 | geändert | 01.01.2008 | 2008_001 |
 | 31.05.2010 | Art. 19 | geändert | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 20 | aufgehoben | 01.01.2011 | 2010_066 |
+| 05.11.2021 | Art. 24 Abs. 2 | geändert | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 24 Abs. 3 | geändert | 01.01.2022 | 2021_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -293,6 +295,8 @@ BL/AGS 1987 f 62 / d 63
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 24 Abs. 2 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 24 Abs. 3 | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 25 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 26 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -301,4 +305,11 @@ BL/AGS 1987 f 62 / d 63
 | Art. 28 | geändert | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 28 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 
-[^1]: Datum des Inkrafttretens: 1. Juli 1987 (StRB 16.06.1987).
+[^1]: SR 221.213.2
+[^2]: SR 221.213.2
+[^3]: SR 221.213.2
+[^4]: SR 221.213.2
+[^5]: SGF 130.1
+[^6]: SR 221.213.2
+[^7]: SGF 140.1
+[^8]: Datum des Inkrafttretens: 1. Juli 1987 (StRB 16.06.1987).

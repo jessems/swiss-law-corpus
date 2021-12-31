@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.4.3/versions/6371/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.4.3/versions/8473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la loi fédérale sur le bail à ferme agricole
 
 (LALBFA)
 
-du 24.02.1987 (version entrée en vigueur le 01.01.2011)
+du 24.02.1987 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -31,15 +31,15 @@ Décrète:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La loi fixe les dispositions d'application de la loi fédérale sur le bail à ferme agricole (ci-après, la loi fédérale).
+<sup>1</sup> La loi fixe les dispositions d'application de la loi fédérale sur le bail à ferme agricole[^1] (ci-après, la loi fédérale).
 
 ###### Art. 2 Champ d'application
 
-<sup>1</sup> La loi s'applique au bail à ferme agricole selon l'article premier de la loi fédérale, quelle que soit l'affectation des biens-fonds selon les dispositions en matière d'aménagement du territoire.
+<sup>1</sup> La loi s'applique au bail à ferme agricole selon l'article premier de la loi fédérale[^2], quelle que soit l'affectation des biens-fonds selon les dispositions en matière d'aménagement du territoire.
 
-<sup>2</sup> L'aliénation à titre onéreux de récoltes sur pied (fleuries) est un contrat analogue à l'affermage, pour autant que l'aliénateur n'ait pas effectué d'avances de cultures (LBFA art. 1 al. 3).
+<sup>2</sup> L'aliénation à titre onéreux de récoltes sur pied (fleuries) est un contrat analogue à l'affermage, pour autant que l'aliénateur n'ait pas effectué d'avances de cultures (LBFA[^3] art. 1 al. 3).
 
-<sup>3</sup> L'article 2 al. 1 et 3 de la loi fédérale est en outre applicable.
+<sup>3</sup> L'article 2 al. 1 et 3 de la loi fédérale[^4] est en outre applicable.
 
 ###### Art. 3 Principes
 
@@ -148,7 +148,7 @@ Décrète:
 
 ###### Art. 19 Juridiction ordinaire
 
-<sup>1</sup> Les litiges de nature civile relatifs au bail à ferme sont portés devant la juridiction civile compétente selon la loi sur la justice.
+<sup>1</sup> Les litiges de nature civile relatifs au bail à ferme sont portés devant la juridiction civile compétente selon la loi sur la justice[^5].
 
 <sup>2</sup> …
 
@@ -158,7 +158,7 @@ Décrète:
 
 ###### Art. 21 Autorité compétente
 
-<sup>1</sup> L'Autorité foncière cantonale est compétente pour statuer sur toutes les questions qui relèvent de l'autorité administrative selon la loi fédérale.
+<sup>1</sup> L'Autorité foncière cantonale est compétente pour statuer sur toutes les questions qui relèvent de l'autorité administrative selon la loi fédérale[^6].
 
 <sup>2</sup> Elle statue notamment sur les demandes d'approbation, d'autorisation, ainsi que sur les oppositions.
 
@@ -187,9 +187,9 @@ Décrète:
 - a) l'affermage complémentaire;
 - b) le fermage d'immeubles agricoles.
 
-<sup>2</sup> Le Service de l'agriculture a qualité pour former opposition.
+<sup>2</sup> Grangeneuve a qualité pour former opposition.
 
-<sup>3</sup> Les contrats portant sur l'affermage complémentaire ainsi que le fermage d'immeubles agricoles doivent être présentés au Service de l'agriculture.
+<sup>3</sup> Les contrats portant sur l'affermage complémentaire ainsi que le fermage d'immeubles agricoles doivent être présentés à Grangeneuve.
 
 ###### Art. 25 Décision en constatation
 
@@ -219,7 +219,7 @@ Décrète:
 
 <sup>1</sup> Les décisions de l'Autorité foncière cantonale sont sujettes à recours au Tribunal cantonal.
 
-<sup>2</sup> Les décisions du conseil communal quant à l'attribution des terres communales sous forme d'affermage sont sujettes à recours conformément à l'article 153 de la loi du 25 septembre 1980 sur les communes.
+<sup>2</sup> Les décisions du conseil communal quant à l'attribution des terres communales sous forme d'affermage sont sujettes à recours conformément à l'article 153 de la loi du 25 septembre 1980 sur les communes[^7].
 
 # 4 Dispositions finales
 
@@ -241,7 +241,7 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de cette loi.
 
-<sup>2</sup> Il fixe la date de son entrée en vigueur.[^1]
+<sup>2</sup> Il fixe la date de son entrée en vigueur.[^8]
 
 **Approbation**
 
@@ -274,6 +274,8 @@ BL/AGS 1987 f 62 / d 63
 | 08.01.2008 | Art. 28 | modifié | 01.01.2008 | 2008_001 |
 | 31.05.2010 | Art. 19 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 20 | abrogé | 01.01.2011 | 2010_066 |
+| 05.11.2021 | Art. 24 al. 2 | modifié | 01.01.2022 | 2021_144 |
+| 05.11.2021 | Art. 24 al. 3 | modifié | 01.01.2022 | 2021_144 |
 
 # Tableau des modifications – Par article
 
@@ -293,6 +295,8 @@ BL/AGS 1987 f 62 / d 63
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
+| Art. 24 al. 2 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
+| Art. 24 al. 3 | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 25 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 26 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 27 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -301,4 +305,11 @@ BL/AGS 1987 f 62 / d 63
 | Art. 28 | modifié | 03.10.2006 | 01.03.2007 | 2006_111 |
 | Art. 28 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 
-[^1]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 1987 (ACE 16.06.1987).
+[^1]: RS 221.213.2
+[^2]: RS 221.213.2
+[^3]: RS 221.213.2
+[^4]: RS 221.213.2
+[^5]: RSF 130.1
+[^6]: RS 221.213.2
+[^7]: RSF 140.1
+[^8]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 1987 (ACE 16.06.1987).
