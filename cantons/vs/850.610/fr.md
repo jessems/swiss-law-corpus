@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.610"
 title: "Verordnung über die Organisation und den Betrieb von La Castalie"
 lang: "fr"
-version: "2013-02-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.610/versions/2182/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.610/versions/2988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19495"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Ordonnance<br>sur l'organisation et le fonctionnement de La Castalie
 
-du 26.10.2011 (état 15.02.2013)
+du 26.10.2011 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l'article 57 alinéa 2 de la Constitution cantonale;
 
-vu l'article 4a de la loi sur l'intégration des personnes handicapées du 31 janvier 1991;
+vu l'article 4a de la loi sur les droits et l'inclusion des personnes en situation de handicap du 31 janvier 1991 (LDIPH);
 
-sur la proposition du Département de la sécurité, des affaires sociales et de l'intégration,
+sur la proposition du Département en charge des affaires sociales, \*
 
 ordonne:
 
@@ -29,17 +29,17 @@ ordonne:
 
 ###### Art. 1 But et champ d'application
 
-<sup>1</sup> La présente ordonnance précise et complète les dispositions de la loi sur l'intégration des personnes handicapées du 31 janvier 1991 (ci-après: LIPH) concernant l'organisation et le fonctionnement de La Castalie.
+<sup>1</sup> La présente ordonnance précise et complète les dispositions de la loi sur les droits et l'inclusion des personnes en situation de handicap (LDIPH) concernant l'organisation et le fonctionnement de La Castalie. \*
 
 # 2 Statut, mission et compétences
 
 ###### Art. 2 Statut
 
-<sup>1</sup> Selon l'article 4a LIPH, La Castalie est un établissement autonome de droit public, doté de la personnalité juridique, dont le siège est à Monthey.
+<sup>1</sup> Selon l'article 4a LDIPH, La Castalie est un établissement autonome de droit public, doté de la personnalité juridique, dont le siège est à Monthey. \*
 
 ###### Art. 3 Mission
 
-<sup>1</sup> La Castalie a pour mission d'offrir à toute personne en situation de handicap mental ou de polyhandicap un cadre de vie adapté et un programme de prise en charge individualisé visant à la fois une activation des ressources et un développement personnel harmonieux.
+<sup>1</sup> La Castalie a pour mission d'offrir à toute personne en situation de handicap mental ou de polyhandicap un cadre de vie adapté et un programme de prise en charge individualisé visant à la fois une activation des ressources et un développement personnel harmonieux. \*
 
 <sup>2</sup> La Castalie ne met aucune limite inférieure concernant la gravité du handicap et assure la prise en charge totale ou partielle des personnes, enfants ou adultes, dont l'état rend difficile, voire impossible, l'intégration en milieu ordinaire ou dans d'autres structures spécialisées.
 
@@ -52,7 +52,7 @@ ordonne:
 - a) mettre à disposition des structures d'accueil adéquates d'hébergement, de formation et d'occupation;
 - b) stimuler le développement et l'épanouissement des personnes prises en charge par la mise en place de programmes pédago-éducatifs individualisés;
 - c) prendre les mesures préventives de santé et pourvoir aux soins médico-thérapeutiques nécessaires, à l'exclusion des traitements hospitaliers;
-- d) favoriser l'intégration familiale, sociale et scolaire;
+- d) \* favoriser l'inclusion familiale, sociale et scolaire;
 - e) fournir le logement et la nourriture;
 - f) assurer l'entretien des locaux, le blanchissage et les mesures d'hygiène courante.
 
@@ -64,7 +64,7 @@ ordonne:
 - d) présenter aux départements concernés les budgets, les comptes et les résultats de son activité et les arrêter définitivement;
 - e) édicter les directives nécessaires à son fonctionnement;
 - f) informer le personnel, les partenaires et le public sur son activité;
-- g) collaborer avec les organismes et structures s'occupant des personnes en situation de handicap.
+- g) \* collaborer avec les organismes et structures s'occupant des personnes en situation de handicap.
 
 <sup>3</sup> La Castalie exerce ses compétences en application des dispositions législatives fédérales et cantonales ainsi que des conventions intercantonales.
 
@@ -80,7 +80,7 @@ ordonne:
 
 ###### Art. 6 Conseil d'administration
 
-<sup>1</sup> Le conseil d'administration est composé de sept membres disposant de compétences spécifiques dans le domaine du handicap mental ou en matière de gestion, dont un représentant des parents ou des proches des personnes handicapées accueillies dans l’établissement.
+<sup>1</sup> Le conseil d'administration est composé de 7 membres disposant de compétences spécifiques dans le domaine du handicap mental ou en matière de gestion, dont un représentant des parents ou des proches des personnes en situation de handicap accueillies dans l’établissement. \*
 
 <sup>2</sup> Le président et les membres du conseil d'administration sont nommés par le Conseil d'Etat pour la durée d'une période administrative et durant trois périodes administratives au maximum.
 
@@ -164,12 +164,12 @@ ordonne:
 <sup>1</sup> Le financement de La Castalie est assuré par:
 
 - a) les taxes d'hébergement et les contributions de l'assurance invalidité pour les mesures thérapeutiques individuelles;
-- b) les contributions des pouvoirs publics selon l'article 31 LIPH;
-- c) la participation cantonale selon les articles 43 et 44 de l'ordonnance sur différentes structures en faveur de la jeunesse du 9 mai 2001;
-- d) les subventions aux frais d'exploitation selon l'article 32 LIPH;
-- e) les subventions aux investissements selon l'article 27 LIPH;
-- f) les contributions de l'Etat selon l'article 31 de la loi sur l'instruction publique du 4 juillet 1962 et en particulier les subventions aux établissements scolaires selon les articles 41 à 45 du règlement concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique du 13 janvier 1988 ainsi que le règlement fixant les normes et directives concernant les constructions scolaires du 23 mars 2005;
-- g) les subventions aux frais d'exploitation selon la loi sur l'enseignement spécialisé du 25 juin 1986;
+- b) \* les contributions des pouvoirs publics selon l'article 31 LDIPH;
+- c) \* la participation cantonale selon les articles 43 et 44 de l'ordonnance sur différentes structures en faveur de la jeunesse;
+- d) \* les subventions aux frais d'exploitation selon l'article 32 LDIPH;
+- e) \* les subventions aux investissements selon l'article 27 LDIPH;
+- f) \* les contributions de l'Etat selon l'article 31 de la loi sur l'instruction publique et en particulier les subventions aux établissements scolaires selon les articles 41 à 45 du règlement concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique ainsi que le règlement fixant les normes et directives concernant les constructions scolaires;
+- g) \* les subventions aux frais d'exploitation selon la loi sur l'enseignement spécialisé;
 - h) les dons et recettes diverses.
 
 ###### Art. 13 Mandats de prestations
@@ -196,7 +196,7 @@ ordonne:
 
 ###### Art. 15 Affectation des résultats
 
-<sup>1</sup> L’affectation des résultats est effectuée conformément aux directives en vigueur au DSSI pour le secteur Adultes et au DECS pour le secteur Enfants.
+<sup>1</sup> L’affectation des résultats est effectuée conformément aux directives en vigueur au département en charge des affaires sociales pour le secteur Adultes et au département en charge de l'éducation pour le secteur Enfants. \*
 
 <sup>2</sup> Au surplus, en cas de perte, le montant cumulé et reporté au bilan ne peut excéder trois pour cent du budget annuel d'exploitation. Au-delà de ce montant, La Castalie doit financer les découverts dès l'exercice suivant.
 
@@ -240,7 +240,7 @@ ordonne:
 
 <sup>1</sup> La Castalie agit comme maître-d'oeuvre pour tous les travaux entrepris sur les infrastructures mises à disposition. Elle finance l'intégralité des frais d'entretien, de transformation et de rénovation des infrastructures mises à disposition par le canton.
 
-<sup>2</sup> Le Canton subventionne ces frais conformément à la LIPH et la loi sur l’instruction publique.
+<sup>2</sup> Le Canton subventionne ces frais conformément à la LDIPH et la loi sur l’instruction publique. \*
 
 # 7 Statut du personnel
 
@@ -328,7 +328,7 @@ ordonne:
 
 ###### Art. 34 Application et entrée en vigueur
 
-<sup>1</sup> Le Département de la sécurité, des affaires sociales et de l'intégration et le Département de l’éducation, de la culture et du sport sont chargés de l'application de la présente ordonnance. Ils émettent les directives utiles à ce sujet.
+<sup>1</sup> Le département en charge des affaires sociales et le département en charge de l’éducation sont chargés de l'application de la présente ordonnance. Ils émettent les directives utiles à ce sujet. \*
 
 <sup>2</sup> La présente ordonnance sera publiée dans le Bulletin officiel et entre en vigueur le 1<sup>er</sup> janvier 2012.
 
@@ -343,13 +343,45 @@ RCV BO/Abl. 45/2011
 | 23.01.2013 | 15.02.2013 | Art. 10 al. 3 | modifié | BO/Abl. 7/2013 |
 | 23.01.2013 | 15.02.2013 | Art. 10 al. 4 | modifié | BO/Abl. 7/2013 |
 | 23.01.2013 | 15.02.2013 | Art. 23 al. 3 | introduit | BO/Abl. 7/2013 |
+| 01.12.2021 | 01.01.2022 | Préambule | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 1 al. 1 | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 2 al. 1 | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 3 al. 1 | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 4 al. 1, d) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 4 al. 2, g) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 6 al. 1 | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 al. 1, b) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 al. 1, c) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 al. 1, d) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 al. 1, e) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 al. 1, f) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 al. 1, g) | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 15 al. 1 | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 21 al. 2 | modifié | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 34 al. 1 | modifié | RO/AGS 2021-161 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 26.10.2011 | 01.01.2012 | première version | BO/Abl. 45/2011 |
+| Préambule | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 1 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 2 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 3 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 4 al. 1, d) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 4 al. 2, g) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 6 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
 | Art. 7 al. 1, j) | 23.01.2013 | 15.02.2013 | modifié | BO/Abl. 7/2013 |
 | Art. 10 al. 3 | 23.01.2013 | 15.02.2013 | modifié | BO/Abl. 7/2013 |
 | Art. 10 al. 4 | 23.01.2013 | 15.02.2013 | modifié | BO/Abl. 7/2013 |
+| Art. 12 al. 1, b) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 12 al. 1, c) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 12 al. 1, d) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 12 al. 1, e) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 12 al. 1, f) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 12 al. 1, g) | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 15 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
+| Art. 21 al. 2 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |
 | Art. 23 al. 3 | 23.01.2013 | 15.02.2013 | introduit | BO/Abl. 7/2013 |
+| Art. 34 al. 1 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-161 |

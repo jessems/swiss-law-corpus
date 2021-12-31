@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.610"
 title: "Verordnung über die Organisation und den Betrieb von La Castalie"
 lang: "de"
-version: "2013-02-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.610/versions/2182/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.610/versions/2988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19495"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation und den Betrieb von La Castalie
 
-vom 26.10.2011 (Stand 15.02.2013)
+vom 26.10.2011 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
 
-eingesehen Artikel 4a des Gesetzes über die Eingliederung behinderter Menschen vom 31. Januar 1991;
+eingesehen Artikel 4a des Gesetzes über die Rechte und die Inklusion von Menschen mit Behinderungen vom 31. Januar 1991 (GRIMB);
 
-auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
+auf Antrag des mit dem Sozialwesen beauftragten Departements, \*
 
 verordnet:
 
@@ -29,17 +29,17 @@ verordnet:
 
 ###### Art. 1 Zweck und Anwendungsbereich
 
-<sup>1</sup> Die vorliegende Verordnung präzisiert und vervollständigt die Bestimmungen des Gesetzes über die Eingliederung behinderter Menschen vom 31. Januar 1991 (nachstehend: GEBM) betreffend die Organisation und den Betrieb von La Castalie.
+<sup>1</sup> Die vorliegende Verordnung präzisiert und vervollständigt die Bestimmungen des Gesetzes über die Rechte und die Inklusion von Menschen mit Behinderungen (GRIMB) betreffend die Organisation und den Betrieb von La Castalie. \*
 
 # 2 Statut, Aufgabe und Zuständigkeiten
 
 ###### Art. 2 Statut
 
-<sup>1</sup> Gemäss Artikel 4a GEBM ist La Castalie eine selbstständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Monthey.
+<sup>1</sup> Gemäss Artikel 4a GRIMB ist La Castalie eine selbstständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Monthey. \*
 
 ###### Art. 3 Aufgabe
 
-<sup>1</sup> La Castalie hat zur Aufgabe, jeder geistig oder mehrfach behinderten Person hinsichtlich einer Aktivierung der Ressourcen und einer harmonischen persönlichen Entwicklung einen angepassten Lebensrahmen und ein individualisiertes Betreuungsprogramm zu bieten.
+<sup>1</sup> La Castalie hat zur Aufgabe, Menschen mit geistigen oder mehrfachen Behinderungen hinsichtlich einer Aktivierung der Ressourcen und einer harmonischen persönlichen Entwicklung einen angepassten Lebensrahmen und ein individualisiertes Betreuungsprogramm zu bieten. \*
 
 <sup>2</sup> La Castalie setzt bezüglich der Schwere der Behinderung keine Untergrenze und gewährleistet die vollständige oder teilweise Betreuung der Personen (Kinder oder Erwachsene), deren Zustand eine Eingliederung im offenen Milieu oder in anderen spezialisierten Strukturen erschwert beziehungsweise verunmöglicht.
 
@@ -52,7 +52,7 @@ verordnet:
 - a) angepasste Beherbergungs-, Ausbildungs- und Beschäftigungsstrukturen zur Verfügung stellen;
 - b) über individuell angepasste pädagogisch-erzieherische Programme die Entwicklung und Entfaltung der betreuten Personen fördern;
 - c) die präventiven Gesundheitsmassnahmen treffen und für die nötige medizinisch-therapeutische Pflege sorgen, mit Ausnahme der Spitalbehandlungen;
-- d) die familiäre, soziale und schulische Eingliederung fördern;
+- d) \* die familiäre, soziale und schulische Inklusion fördern;
 - e) Unterkunft und Verpflegung zur Verfügung stellen;
 - f) den Unterhalt der Räumlichkeiten, das Waschen der Wäsche und die gängigen Hygienemassnahmen gewährleisten.
 
@@ -64,7 +64,7 @@ verordnet:
 - d) den betroffenen Departementen die Budgets, die Rechnungen und die Ergebnisse ihrer Tätigkeit unterbreiten und diese definitiv erstellen;
 - e) die für ihren Betrieb nötigen Richtlinien erlassen;
 - f) das Personal, die Partner und die Öffentlichkeit über ihre Tätigkeit informieren;
-- g) mit Organisationen oder Strukturen, die behinderte Personen beschäftigen, zusammenarbeiten.
+- g) \* mit Organisationen oder Strukturen, die Menschen mit Behinderungen beschäftigen, zusammenarbeiten.
 
 <sup>3</sup> La Castalie übt ihre Zuständigkeiten in Anwendung der eidgenössischen und kantonalen Gesetzesbestimmungen und der interkantonalen Vereinbarungen aus.
 
@@ -80,7 +80,7 @@ verordnet:
 
 ###### Art. 6 Verwaltungsrat
 
-<sup>1</sup> Der Verwaltungsrat setzt sich aus sieben Mitgliedern zusammen, die über spezifische Kompetenzen im Bereich der geistigen Behinderung oder in Sachen Verwaltung verfügen, darunter ein Vertreter der Eltern oder Angehörigen der in der Anstalt aufgenommenen behinderten Menschen.
+<sup>1</sup> Der Verwaltungsrat setzt sich aus 7 Mitgliedern zusammen, die über spezifische Kompetenzen im Bereich der geistigen Behinderung oder in Sachen Verwaltung verfügen, darunter ein Vertreter der Eltern oder Angehörigen der in der Anstalt aufgenommenen Menschen mit Behinderungen. \*
 
 <sup>2</sup> Der Präsident und die Mitglieder des Verwaltungsrats werden vom Staatsrat für die Dauer einer Verwaltungsperiode und während maximal drei Verwaltungsperioden ernannt.
 
@@ -164,12 +164,12 @@ verordnet:
 <sup>1</sup> Die Finanzierung von La Castalie wird gewährleistet durch:
 
 - a) die Beherbergungstaxen und die Beteiligungen der Invalidenversicherung für die individuellen therapeutischen Massnahmen;
-- b) die Beteiligungen der öffentlichen Hand gemäss Artikel 31 GEBM;
-- c) die kantonale Beteiligung gemäss den Artikeln 43 und 44 der Verordnung betreffend verschiedene Einrichtungen für die Jugend vom 9. Mai 2001;
-- d) den Beitrag an die Betriebskosten gemäss Artikel 32 GEBM;
-- e) die Investitionsbeiträge gemäss Artikel 27 GEBM;
-- f) die Beteiligungen des Staates gemäss Artikel 31 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 und insbesondere die Subventionen an die Anstalten gemäss den Artikeln 41 bis 45 des Reglements über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen vom 13. Januar 1988 sowie gemäss dem Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten vom 23. März 2005;
-- g) die Subventionierung der Betriebskosten gemäss dem Gesetz über die Hilfs- und Sonderschulen vom 25. Juni 1986;
+- b) \* die Beteiligungen der öffentlichen Hand gemäss Artikel 31 GRIMB;
+- c) \* die kantonale Beteiligung gemäss den Artikeln 43 und 44 der Verordnung betreffend verschiedene Einrichtungen für die Jugend;
+- d) \* den Beitrag an die Betriebskosten gemäss Artikel 32 GRIMB;
+- e) \* die Investitionsbeiträge gemäss Artikel 27 GRIMB;
+- f) \* die Beteiligungen des Staates gemäss Artikel 31 des Gesetzes über das öffentliche Unterrichtswesen und insbesondere die Subventionen an die Anstalten gemäss den Artikeln 41 bis 45 des Reglements über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen sowie gemäss dem Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten;
+- g) \* die Subventionierung der Betriebskosten gemäss dem Gesetz über die Sonderschulung;
 - h) die verschiedenen Spenden und Erlöse.
 
 ###### Art. 13 Leistungsaufträge
@@ -196,7 +196,7 @@ verordnet:
 
 ###### Art. 15 Zuteilung der Ergebnisse
 
-<sup>1</sup> Die Ergebnisse werden gemäss den geltenden Richtlinien des DSSI für den Sektor Erwachsene und des DEKS für den Sektor Kinder zugeteilt.
+<sup>1</sup> Die Ergebnisse werden gemäss den geltenden Richtlinien des für das Sozialwesen zuständigen Departements für den Sektor Erwachsene und des für die Erziehung zuständigen Departements für den Sektor Kinder zugeteilt. \*
 
 <sup>2</sup> Im Fall von Verlusten darf der kumulierte und in der Bilanz ausgewiesene Betrag drei Prozent des jährlichen Betriebsbudgets nicht überschreiten. Über diesen Betrag hinausgehende Defizite müssen ab dem folgenden Geschäftsjahr von La Castalie finanziert werden.
 
@@ -240,7 +240,7 @@ verordnet:
 
 <sup>1</sup> La Castalie agiert als Bauherrin bei sämtlichen Arbeiten, die an den ihr zur Verfügung gestellten Infrastrukturen getätigt werden. Sie finanziert sämtliche Unterhalts-, Umbau- und Renovationskosten der ihr vom Kanton zur Verfügung gestellten Infrastrukturen.
 
-<sup>2</sup> Der Kanton subventioniert diese Kosten gemäss GEBM und gemäss dem Gesetz über das öffentliche Unterrichtswesen.
+<sup>2</sup> Der Kanton subventioniert diese Kosten gemäss GRIMB und gemäss dem Gesetz über das öffentliche Unterrichtswesen. \*
 
 # 7 Personalstatut
 
@@ -328,7 +328,7 @@ verordnet:
 
 ###### Art. 34 Anwendung und Inkrafttreten
 
-<sup>1</sup> Das Departement für Sicherheit, Sozialwesen und Integration und das Departement für Erziehung, Kultur und Sport sind mit der Anwendung der vorliegenden Verordnung beauftragt. Sie erlassen die diesbezüglichen Richtlinien.
+<sup>1</sup> Das mit dem Sozialwesen beauftragte Departement und das mit der Erziehung beauftragte Departement sind mit der Anwendung der vorliegenden Verordnung beauftragt. Sie erlassen die diesbezüglichen Richtlinien. \*
 
 <sup>2</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2012 in Kraft.
 
@@ -343,13 +343,45 @@ CSW BO/Abl. 45/2011
 | 23.01.2013 | 15.02.2013 | Art. 10 Abs. 3 | geändert | BO/Abl. 7/2013 |
 | 23.01.2013 | 15.02.2013 | Art. 10 Abs. 4 | geändert | BO/Abl. 7/2013 |
 | 23.01.2013 | 15.02.2013 | Art. 23 Abs. 3 | eingefügt | BO/Abl. 7/2013 |
+| 01.12.2021 | 01.01.2022 | Ingress | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 1 Abs. 1 | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 2 Abs. 1 | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 4 Abs. 1, d) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 4 Abs. 2, g) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 6 Abs. 1 | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 Abs. 1, b) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 Abs. 1, c) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 Abs. 1, d) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 Abs. 1, e) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 Abs. 1, f) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 12 Abs. 1, g) | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 15 Abs. 1 | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 21 Abs. 2 | geändert | RO/AGS 2021-161 |
+| 01.12.2021 | 01.01.2022 | Art. 34 Abs. 1 | geändert | RO/AGS 2021-161 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 26.10.2011 | 01.01.2012 | Erstfassung | BO/Abl. 45/2011 |
+| Ingress | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 1 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 2 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 3 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 4 Abs. 1, d) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 4 Abs. 2, g) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 6 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
 | Art. 7 Abs. 1, j) | 23.01.2013 | 15.02.2013 | geändert | BO/Abl. 7/2013 |
 | Art. 10 Abs. 3 | 23.01.2013 | 15.02.2013 | geändert | BO/Abl. 7/2013 |
 | Art. 10 Abs. 4 | 23.01.2013 | 15.02.2013 | geändert | BO/Abl. 7/2013 |
+| Art. 12 Abs. 1, b) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 12 Abs. 1, c) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 12 Abs. 1, d) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 12 Abs. 1, e) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 12 Abs. 1, f) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 12 Abs. 1, g) | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 15 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
+| Art. 21 Abs. 2 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
 | Art. 23 Abs. 3 | 23.01.2013 | 15.02.2013 | eingefügt | BO/Abl. 7/2013 |
+| Art. 34 Abs. 1 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-161 |
