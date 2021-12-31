@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Loi fédérale du 21 juin 1996 sur l'imposition des véhicules automobiles (Limpauto)"
 short: "Limpauto"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’imposition des véhicules automobiles
 
 (Limpauto)
 
-du 21 juin 1996 (Etat le 1<sup>er</sup> janvier 2017)
+du 21 juin 1996 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -38,13 +38,13 @@ Par véhicules automobiles servant au transport de personnes ou de marchandises,
 
 - a.[^4] les véhicules automobiles pouvant transporter 10 personnes ou plus, chauffeur compris, d’un poids unitaire n’excédant pas 1600 kg (numéros 8702.1030, 8702.2010, 8702.3010, 8702.4010 et 8702.9030 du tarif des douanes[^5]);
 - b.[^6] les voitures de tourisme et autres véhicules automobiles principalement conçus pour le transport de personnes (autres que ceux visés à la let. a), y compris les voitures de type «break» et les voitures de course (numéros 8703.1000–9060 du tarif des douanes);
-- c. les véhicules automobiles servant au transport de marchandises, d’un poids unitaire n’excédant pas 1600 kg (numéros 8704.2110 et 2120, 3110 et 3120, 9010 et 9020 du tarif des douanes).
+- c. [^7] les véhicules automobiles servant au transport de marchandises, d’un poids unitaire n’excédant pas 1600 kg (numéros 8704.2110 et 2120, 3110 et 3120, 4110 et 4120, 5110 et 5120, 6010 et 6020, 9010 et 9020 du tarif des douanes).
 
 <sup>2</sup> Ne sont pas considérés comme véhicules automobiles les châssis avec cabine destinés aux véhicules automobiles visés à l’al. 1.
 
-###### Art. 3 Autorité fiscale
+###### Art. 3[^8] Autorité fiscale
 
-L’autorité fiscale est l’Administration fédérale des douanes. Elle exécute toutes les mesures prévues par la présente loi et édicte toutes les instructions requises à cet effet, sauf compétence expressément conférée à une autre autorité.
+L’autorité fiscale est l’Office fédéral de la douane et de la sécurité des frontières (OFDF). Celui-ci exécute toutes les mesures prévues par la présente loi et édicte toutes les instructions requises à cet effet, sauf compétence expressément conférée à une autre autorité.
 
 ###### Art. 4 Contrôles effectués par l’autorité fiscale
 
@@ -74,7 +74,7 @@ Quiconque concourt à l’exécution de la présente loi ou est tenu de renseign
 
 L’impôt est régi par la législation douanière pour autant que la présente loi n’en dispose pas autrement.
 
-###### Art. 8 Emoluments
+###### Art. 8 Émoluments
 
 Des émoluments peuvent être perçus pour les décisions et autres prestations. Le Conseil fédéral en fixe le taux.
 
@@ -86,7 +86,7 @@ Des émoluments peuvent être perçus pour les décisions et autres prestations.
 
 Sont assujettis à l’impôt:
 
-- a.[^7] pour les véhicules automobiles importés: les débiteurs de la dette douanière;
+- a.[^9] pour les véhicules automobiles importés: les débiteurs de la dette douanière;
 - b. pour les véhicules automobiles fabriqués en Suisse: les constructeurs.
 
 <sup>2</sup> Le Conseil fédéral détermine les personnes assujetties à l’impôt pour les importations dans les enclaves douanières suisses.
@@ -124,7 +124,7 @@ Sont exonérées de l’impôt:
 - b. l’importation de véhicules automobiles pour lesquels l’assujettissement au paiement des droits de douane est supprimé à des conditions déterminées;
 - c. la livraison directe à l’étranger de véhicules automobiles fabriqués en Suisse ou la livraison de véhicules automobiles fabriqués en Suisse qui, à l’importation, seraient admis en franchise de droits de douane en vertu de la lettre a;
 - d. l’importation et la livraison de véhicules automobiles exonérés de l’impôt en vertu d’accords internationaux;
-- e.[^8] l’importation et la livraison de véhicules automobiles soumis à la redevance sur le trafic des poids lourds en vertu de la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds<sup>[^9]</sup>.
+- e.[^10] l’importation et la livraison de véhicules automobiles soumis à la redevance sur le trafic des poids lourds en vertu de la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds<sup>[^11]</sup>.
 
 <sup>2</sup> Le Conseil fédéral peut faire bénéficier les véhicules automobiles électriques d’une exonération totale ou partielle de l’impôt.
 
@@ -158,7 +158,7 @@ L’autorité fiscale fixe le montant de l’impôt sur la base de la déclarati
 
 ###### Art. 17 Exigibilité de l’impôt en cas de fabrication en Suisse
 
-<sup>1</sup> A compter du moment où elle a reçu la décision de taxation, la personne assujettie à l’impôt doit en verser le montant à l’autorité fiscale.
+<sup>1</sup> À compter du moment où elle a reçu la décision de taxation, la personne assujettie à l’impôt doit en verser le montant à l’autorité fiscale.
 
 <sup>2</sup> Le Conseil fédéral fixe les délais de paiement.
 
@@ -173,7 +173,7 @@ L’autorité fiscale peut exiger des sûretés:
 - a. si la personne assujettie à l’impôt est en retard dans le paiement de l’impôt;
 - b. si la créance fiscale paraît compromise pour d’autres motifs.
 
-<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^10]; l’opposition à l’ordonnance de séquestre est exclue.
+<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^12]; l’opposition à l’ordonnance de séquestre est exclue.
 
 ###### Art. 19 Perception subséquente et demande de restitution de l’impôt
 
@@ -217,7 +217,7 @@ La Direction générale des douanes peut remettre tout ou partie de l’impôt:
 
 ###### Art. 23 Naissance et exigibilité de la créance fiscale
 
-<sup>1</sup> La créance fiscale naît en même temps que la dette douanière.[^11]
+<sup>1</sup> La créance fiscale naît en même temps que la dette douanière.[^13]
 
 <sup>2</sup> Le Conseil fédéral règle la procédure applicable à l’importation de véhicules automobiles dans les enclaves douanières suisses.
 
@@ -306,27 +306,27 @@ L’autorité fiscale saisit les données nécessaires à l’exécution de la p
 
 <sup>1</sup> Les décisions rendues en première instance par la Direction générale des douanes peuvent faire l’objet d’une réclamation dans un délai de 30 jours. Font exception les décisions de réquisition de sûretés.
 
-<sup>2</sup> Les dispositions de la procédure de recours (art. 51 et s. de la LF du 20 déc. 1968 sur la procédure administrative[^12]) sont applicables par analogie à la procédure de réclamation.
+<sup>2</sup> Les dispositions de la procédure de recours (art. 51 et s. de la LF du 20 déc. 1968 sur la procédure administrative[^14]) sont applicables par analogie à la procédure de réclamation.
 
 ###### Art. 33 Recours auprès des directions d’arrondissement et de la Direction générale des douanes
 
-<sup>1</sup> Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un recours auprès de la direction d’arrondissement dans un délai de 60 jours à compter de l’établissement de la décision de taxation.[^13]
+<sup>1</sup> Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un recours auprès de la direction d’arrondissement dans un délai de 60 jours à compter de l’établissement de la décision de taxation.[^15]
 
-<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^14]
+<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^16]
 
-###### Art. 34[^15]
+###### Art. 34[^17]
 
 ###### Art. 35 Recours contre les décisions de réquisition de sûretés
 
-<sup>1</sup> …[^16]
+<sup>1</sup> ...[^18]
 
 <sup>2</sup> Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspensif.
 
-# Section 8 Dispositions pénales[^17]
+# Section 8 Dispositions pénales[^19]
 
 ###### Art. 36 Mise en péril ou soustraction de l’impôt
 
-<sup>1</sup> Quiconque, lors de la fabrication en Suisse ou lors de l’importation, aura soustrait intentionnellement ou par négligence tout ou partie de l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers un avantage fiscal illicite ou aura mis en péril la taxation en omettant d’annoncer des automobiles, en les dissimulant, en les déclarant inexactement ou de toute autre manière, sera puni d’une amende pouvant aller jusqu’au quintuple de l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^18] est réservée.
+<sup>1</sup> Quiconque, lors de la fabrication en Suisse ou lors de l’importation, aura soustrait intentionnellement ou par négligence tout ou partie de l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers un avantage fiscal illicite ou aura mis en péril la taxation en omettant d’annoncer des automobiles, en les dissimulant, en les déclarant inexactement ou de toute autre manière, sera puni d’une amende pouvant aller jusqu’au quintuple de l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^20] est réservée.
 
 <sup>2</sup>
 
@@ -337,7 +337,7 @@ En cas de circonstances aggravantes, le maximum de l’amende sera augmenté de 
 
 <sup>3</sup> Si le montant de l’impôt soustrait ou mis en péril ne peut être déterminé exactement, il sera évalué par l’autorité fiscale.
 
-<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et, soit une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’Administration des douanes est chargée de poursuivre, soit une infraction douanière, la peine applicable sera celle de l’infraction la plus grave; cette peine pourra être augmentée de manière appropriée.
+<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et, soit une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’OFDF est chargé de poursuivre, soit une infraction douanière, la peine applicable sera celle de l’infraction la plus grave; cette peine peut être augmentée de manière appropriée.[^21]
 
 ###### Art. 37 Recel de l’impôt
 
@@ -353,11 +353,11 @@ Quiconque acquiert, reçoit en don, prend en gage ou sous sa garde d’une quelc
 
 Quiconque aura enfreint intentionnellement ou par négligence une prescription de la présente loi, une disposition d’exécution, une instruction édictée en vertu de telles prescriptions ou une décision individuelle faisant référence à la sanction prévue par le présent article, sans que soit réalisé le fait constitutif d’une soustraction ou d’une mise en péril de l’impôt ni celui d’une violation de l’obligation de tenir des contrôles et de faire rapport, sera puni de l’amende jusqu’à 5000 francs.
 
-###### Art. 40 Relation avec la loi fédérale sur le droit pénal administratif[^19]
+###### Art. 40 Relation avec la loi fédérale sur le droit pénal administratif[^22]
 
 <sup>1</sup> Les infractions sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
 
-<sup>2</sup> L’autorité de poursuite et de jugement est l’Administration fédérale des douanes.
+<sup>2</sup> L’autorité de poursuite et de jugement est l’OFDF.[^23]
 
 # Section 9 Dispositions finales
 
@@ -371,32 +371,36 @@ Est également assujetti à l’impôt le transfert subséquent sur le territoir
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^20]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^24]
 
 Annexe
 
 # Modification du droit en vigueur
 
-…[^21]
+...[^25]
 
 [^1]: RS 101
-[^2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
 [^3]: FF 1995 IV 1629
-[^4]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
+[^4]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
 [^5]: RS 632.10, annexe
-[^6]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
-[^7]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^8]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^9]: RS 641.81
-[^10]: RS 281.1
-[^11]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^12]: RS 172.021
-[^13]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^14]: Nouvelle teneur selon le ch. 54 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^15]: Abrogé par le ch. 54 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^16]: Abrogé par le ch. 54 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^17]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^18]: RS 313.0
-[^19]: RS 313.0
-[^20]: ACF du 20 nov. 1996.
-[^21]: Les mod. peuvent être consultées au RO 1996 3045.
+[^6]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
+[^7]: Nouvelle teneur selon l’annexe 3 ch.1 de l’O du 30 juin 2021 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2022 (RO 2021 445).
+[^8]: Nouvelle teneur selon le ch. I 21 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^9]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^10]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^11]: RS 641.81
+[^12]: RS 281.1
+[^13]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^14]: RS 172.021
+[^15]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^16]: Nouvelle teneur selon l’annexe ch. 54 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^17]: Abrogé par l’annexe ch. 54 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^18]: Abrogé par l’annexe ch. 54 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^19]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^20]: RS 313.0
+[^21]: Nouvelle teneur selon le ch. I 21 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^22]: RS 313.0
+[^23]: Nouvelle teneur selon le ch. I 21 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^24]: ACF du 20 nov. 1996.
+[^25]: Les mod. peuvent être consultées au RO 1996 3045.

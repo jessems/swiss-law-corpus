@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli autoveicoli (LIAut)"
 short: "LIAut"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20170101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20170101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposizione degli autoveicoli
 
 (LIAut)
 
-del 21 giugno 1996 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+del 21 giugno 1996 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -38,13 +38,13 @@ Per autoveicoli destinati al trasporto di persone o di merci a tenore della pres
 
 - a.[^4] gli autoveicoli per il trasporto di 10 persone o più, conducente compreso, di peso unitario non eccedente 1600 kg (voci di tariffa[^5] 8702.1030, 8702.2010, 8702.3010, 8702.4010 e 8702.9030);
 - b.[^6] le autovetture e altre auto principalmente concepite per il trasporto di persone (diverse da quelle menzionate nella lett. a), comprese le vetture tipo «break» e le vetture da corsa (voci di tariffa 8703.1000–9060);
-- c. gli autoveicoli per il trasporto di merci, di peso unitario non eccedente 1600 kg (voci di tariffa 8704.2110 e 2120, 3110 e 3120, 9010 e 9020).
+- c.[^7] gli autoveicoli per il trasporto di merci, di peso unitario non eccedente 1600 kg (voci di tariffa 8704.2110 e 2120, 3110 e 3120, 4110 e 4120, 5110 e 5120, 6010 e 6020, 9010 e 9020).
 
 <sup>2</sup> Non sono reputati autoveicoli a tenore della presente legge i telai cabinati destinati agli autoveicoli citati nel capoverso 1.
 
-###### Art. 3 Autorità fiscale
+###### Art. 3[^8] Autorità fiscale
 
-L’autorità fiscale è l’Amministrazione federale delle dogane. Essa esegue tutti i provvedimenti previsti dalla presente legge e impartisce tutte le istruzioni necessarie a tal riguardo la cui emanazione non è espressamente riservata a un’altra autorità.
+L’autorità fiscale è l’Ufficio federale della dogana e della sicurezza dei confini (UDSC). Esso esegue tutti i provvedimenti previsti dalla presente legge e impartisce tutte le istruzioni necessarie a tal riguardo la cui emanazione non è espressamente riservata a un’altra autorità.
 
 ###### Art. 4 Controlli da parte dell’autorità fiscale
 
@@ -86,7 +86,7 @@ Per le decisioni formali e le prestazioni di servizio possono essere riscosse de
 
 Sono soggetti all’imposta:
 
-- a.[^7] per gli autoveicoli importati: i debitori doganali;
+- a.[^9] per gli autoveicoli importati: i debitori doganali;
 - b. per gli autoveicoli fabbricati in Svizzera: i fabbricanti.
 
 <sup>2</sup> Il Consiglio federale designa le persone soggette all’imposta per le importazioni nelle enclavi doganali svizzere.
@@ -121,10 +121,10 @@ Rispondono solidalmente con la persona soggetta all’imposta o con il successor
 Sono esenti dall’imposta:
 
 - a. l’importazione di autoveicoli ammessi in franchigia di dazio in base a circostanze particolari;
-- b.[^8] l’importazione di autoveicoli per i quali l’obbligo di pagare i tributi doganali è stato soppresso a determinate condizioni;
+- b.[^10] l’importazione di autoveicoli per i quali l’obbligo di pagare i tributi doganali è stato soppresso a determinate condizioni;
 - c. la fornitura diretta a destinazione dell’estero di autoveicoli fabbricati in Svizzera o di autoveicoli che sarebbero ammessi all’importazione in franchigia di dazio a tenore della lettera a;
 - d. l’importazione e la fornitura di autoveicoli in franchigia di dazio in base ad accordi internazionali;
-- e.[^9] l’importazione e la fornitura di autoveicoli che soggiacciono alla tassa sul traffico pesante in conformità della legge del 19 dicembre 1997<sup>[^10]</sup> sul traffico pesante.
+- e.[^11] l’importazione e la fornitura di autoveicoli che soggiacciono alla tassa sul traffico pesante in conformità della legge del 19 dicembre 1997<sup>[^12]</sup> sul traffico pesante.
 
 <sup>2</sup> Il Consiglio federale può decidere un’esenzione totale o parziale degli autoveicoli elettrici.
 
@@ -173,7 +173,7 @@ L’autorità fiscale può esigere una garanzia:
 - a. se la persona soggetta all’imposta è in ritardo con il pagamento dell’imposta o
 - b. se il credito fiscale appare compromesso per altri motivi.
 
-<sup>2</sup> La decisione concernente la prestazione di garanzie è immediatamente esecutoria. Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 1889[^11] sull’esecuzione e sul fallimento; l’opposizione al decreto di sequestro è esclusa.
+<sup>2</sup> La decisione concernente la prestazione di garanzie è immediatamente esecutoria. Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 1889[^13] sull’esecuzione e sul fallimento; l’opposizione al decreto di sequestro è esclusa.
 
 ###### Art. 19 Riscossione posticipata e domanda di restituzione dell’imposta
 
@@ -217,7 +217,7 @@ La Direzione generale delle dogane può condonare integralmente o parzialmente l
 
 ###### Art. 23 Sorgere e esigibilità del credito fiscale
 
-<sup>1</sup> Il credito fiscale sorge contemporaneamente all’obbligazione doganale.[^12]
+<sup>1</sup> Il credito fiscale sorge contemporaneamente all’obbligazione doganale.[^14]
 
 <sup>2</sup> Il Consiglio federale regola la procedura applicabile all’importazione di autoveicoli nelle enclavi doganali svizzere.
 
@@ -306,27 +306,27 @@ L’autorità fiscale rileva i dati necessari per l’esecuzione della presente 
 
 <sup>1</sup> Contro le decisioni in prima istanza della Direzione generale delle dogane può essere fatta opposizione entro 30 giorni. Ne sono escluse le decisioni concernenti la prestazione di garanzie.
 
-<sup>2</sup> Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della L del 20 dic. 1968[^13] sulla procedura amministrativa) si applicano per analogia alla procedura d’opposizione.
+<sup>2</sup> Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della L del 20 dic. 1968[^15] sulla procedura amministrativa) si applicano per analogia alla procedura d’opposizione.
 
 ###### Art. 33 Ricorso alle direzioni di circondario e alla Direzione generale delle dogane
 
-<sup>1</sup> Le decisioni degli uffici doganali possono essere impugnate con ricorso alla direzione di circondario entro 60 giorni dall’allestimento della decisione d’imposizione.[^14]
+<sup>1</sup> Le decisioni degli uffici doganali possono essere impugnate con ricorso alla direzione di circondario entro 60 giorni dall’allestimento della decisione d’imposizione.[^16]
 
-<sup>2</sup> Le decisioni di prima istanza delle direzioni di circondario possono essere impugnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.[^15]
+<sup>2</sup> Le decisioni di prima istanza delle direzioni di circondario possono essere impugnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.[^17]
 
-###### Art. 34[^16]
+###### Art. 34[^18]
 
 ###### Art. 35 Ricorso contro le decisioni concernenti la prestazione di garanzie
 
-<sup>1</sup> ...[^17]
+<sup>1</sup> ...[^19]
 
 <sup>2</sup> Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto sospensivo.
 
 # Sezione 8: Disposizioni penali
 
-###### Art. 36 Messa in pericolo o sottrazione dell’imposta[^18]
+###### Art. 36 Messa in pericolo o sottrazione dell’imposta[^20]
 
-<sup>1</sup> Chiunque, intenzionalmente o per negligenza, all’atto della fabbricazione in Svizzera o dell’importazione, omettendo di denunciare i veicoli, dissimulandoli, facendone una dichiarazione inesatta o in qualsiasi altro modo, sottrae o compromette tutta o parte dell’imposta, ovvero procura o cerca di procurare altrimenti un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14–16 della legge federale del 22 marzo 1974[^19] sul diritto penale amministrativo.
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza, all’atto della fabbricazione in Svizzera o dell’importazione, omettendo di denunciare i veicoli, dissimulandoli, facendone una dichiarazione inesatta o in qualsiasi altro modo, sottrae o compromette tutta o parte dell’imposta, ovvero procura o cerca di procurare altrimenti un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14–16 della legge federale del 22 marzo 1974[^21] sul diritto penale amministrativo.
 
 <sup>2</sup>
 
@@ -337,7 +337,7 @@ In caso di circostanze aggravanti, il massimo della multa comminata è aumentato
 
 <sup>3</sup> Se non può essere accertato esattamente, l’importo dell’imposta sottratto o compromesso è stimato dall’autorità fiscale.
 
-<sup>4</sup> Se un atto costituisce in pari tempo una messa in pericolo o una sottrazione dell’imposta e un’infrazione ad altri disposti federali concernenti tributi, che l’Amministrazione federale delle dogane è tenuta a perseguire, o un’infrazione doganale, si applica la pena corrispondente all’infrazione più grave; la pena può essere adeguatamente aumentata.
+<sup>4</sup> Se un atto costituisce in pari tempo una messa in pericolo o una sottrazione dell’imposta e un’infrazione ad altri disposti federali concernenti tributi, che l’UDSC è tenuto a perseguire o un’infrazione doganale, si applica la pena corrispondente all’infrazione più grave; la pena può essere adeguatamente aumentata.[^22]
 
 ###### Art. 37 Ricettazione fiscale
 
@@ -355,9 +355,9 @@ Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della p
 
 ###### Art. 40 Relazione con la legge federale sul diritto penale amministrativo
 
-<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^20] sul diritto penale amministrativo.
+<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^23] sul diritto penale amministrativo.
 
-<sup>2</sup> L’autorità competente per perseguire e giudicare è l’Amministrazione federale delle dogane.
+<sup>2</sup> L’autorità competente per perseguire e giudicare è l’UDSC.[^24]
 
 # Sezione 9: Disposizioni finali
 
@@ -371,33 +371,37 @@ Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della p
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1997[^21]
+Data dell’entrata in vigore: 1° gennaio 1997[^25]
 
 Allegato
 
 # Modifica del diritto vigente
 
-...[^22]
+...[^26]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^2]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^3]: FF 1995 IV 1543
-[^4]: Nouvo testo giusta il n. 1 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^4]: Nuovo testo giusta il n. 1 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 [^5]: RS 632.10,all.
-[^6]: Nouvo testo giusta il n. 1 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-[^7]: Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^8]: Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^9]: Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^10]: RS 641.81
-[^11]: RS 281.1
-[^12]: Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^13]: RS 172.021
-[^14]: Nuovo testo giusta il n. 2 dell’allegato alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^15]: Nuovo testo giusta il n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^16]: Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^17]: Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^18]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^19]: RS 313.0
-[^20]: RS 313.0
-[^21]: DCF del 20 nov. 1996.
-[^22]: Le mod. possono essere consultate alla RU 1996 3045.
+[^6]: Nuovo testo giusta il n. 1 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^7]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
+[^8]: Nuovo testo giusta il n. I 21 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^9]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^10]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^11]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^12]: RS 641.81
+[^13]: RS 281.1
+[^14]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^15]: RS 172.021
+[^16]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^17]: Nuovo testo giusta il n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^18]: Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^19]: Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^20]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+[^21]: RS 313.0
+[^22]: Nuovo testo giusta il n. I 21 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^23]: RS 313.0
+[^24]: Nuovo testo giusta il n. I 21 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^25]: DCF del 20 nov. 1996.
+[^26]: Le mod. possono essere consultate alla RU 1996 3045.
