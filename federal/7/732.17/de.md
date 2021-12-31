@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/64"
 title: "Verordnung vom 7. Dezember 2007 über den Stilllegungsfonds und den Entsorgungsfonds für Kernanlagen (Stilllegungs- und Entsorgungsfondsverordnung, SEFV)"
 short: "SEFV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2008-64-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-64-20220101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Stilllegungsfonds und den <br>Entsorgungsfonds für Kern
 
 (Stilllegungs- und Entsorgungsfondsverordnung, SEFV)
 
-vom 7. Dezember 2007 (Stand am 1. Januar 2020)
+vom 7. Dezember 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -81,9 +81,13 @@ Zu den Entsorgungskosten gehören namentlich die Kosten für:
 
 <sup>4</sup> Die Kostenstudie wird in Bezug auf die für die Sicherheit relevanten Aspekte vom Eidgenössischen Nuklearsicherheitsinspektorat (ENSI) und in Bezug auf die Kostenberechnung von unabhängigen Fachleuten überprüft. Diese prüfen insbesondere, ob die Kosten und die Zuschläge realistisch eingeschätzt werden.[^6]
 
-<sup>5</sup> Die Kommission stellt gestützt auf die Kostenstudien und die Überprüfung nach Absatz 4 dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) Antrag auf Festlegung der voraussichtlichen Höhe der Stilllegungs- und Entsorgungskosten für jede Kernanlage.
+<sup>4bis</sup> Das Kostenkomitee erstellt aufgrund der Überprüfung nach Absatz 4 einen zusammenfassenden Prüfbericht zuhanden der Kommission. Es beantragt darin die Festlegung der voraussichtlichen Höhe der Stilllegungs- und Entsorgungskosten.[^7]
 
-###### Art. 4a[^7] Vorzeitige Neuberechnung der Stilllegungs- und Entsorgungskosten
+<sup>4ter</sup> Die Kommission ersucht das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK), innerhalb von drei Monaten zu den Kostenstudien und zum Prüfbericht Stellung zu nehmen.[^8]
+
+<sup>5</sup> Die Kommission legt gestützt auf die Kostenstudien, die Überprüfung nach Absatz 4 und den Prüfbericht sowie in Kenntnis der Stellungnahme des UVEK die voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten für jede Kernanlage fest.[^9]
+
+###### Art. 4a[^10] Vorzeitige Neuberechnung der Stilllegungs- und Entsorgungskosten
 
 <sup>1</sup> Die Stilllegungs- und Entsorgungskosten sind schon vor Ablauf der Fünf-Jahresfrist nach Artikel 4 Absatz 1 neu zu berechnen, wenn infolge unvorhergesehener Umstände eine wesentliche Änderung der Kosten zu erwarten ist.
 
@@ -95,8 +99,8 @@ Zu den Entsorgungskosten gehören namentlich die Kosten für:
 
 Als Verwaltungskosten gelten insbesondere:
 
-- a.[^8] die Taggelder und Entschädigungen für die Mitglieder der Kommission sowie der Ausschüsse und Fachgruppen;
-- b.[^9] die Kosten der Geschäfts- und der Revisionsstelle;
+- a.[^11] die Taggelder und Entschädigungen für die Mitglieder der Kommission, des Kommissionsausschusses und der Komitees sowie der Fach- und Arbeitsgruppen;
+- b.[^12] die Kosten der Geschäfts- und der Revisionsstelle;
 - c. die Entschädigung beigezogener Fachleute;
 - d. die Aufwendungen des Bundes für Aufsichtstätigkeiten über den Stilllegungs- und den Entsorgungsfonds;
 - e. sonstige von der Kommission beschlossene, für die Erfüllung ihrer Aufgaben erforderliche Ausgaben;
@@ -125,13 +129,13 @@ Von der Beitragspflicht sind für ihre Kernanlagen befreit:
 - a. die Institutionen aus dem Bereich der Eidgenössischen Technischen Hochschulen;
 - b. die kantonalen Universitäten.
 
-###### Art. 7[^10] Dauer der Beitragspflicht
+###### Art. 7[^13] Dauer der Beitragspflicht
 
 <sup>1</sup> Die Beitragspflicht für den Stilllegungs- und den Entsorgungsfonds beginnt mit der Inbetriebnahme der Kernanlage.
 
 <sup>2</sup> Sie endet mit dem Abschluss der Stilllegung der jeweiligen Kernanlage (Art. 29 Abs. 1 KEG).
 
-###### Art. 8[^11] Massgeblicher Zeitraum für die Beitragszahlung
+###### Art. 8[^14] Massgeblicher Zeitraum für die Beitragszahlung
 
 <sup>1</sup> Die Beiträge sind während der Betriebsdauer bis zur endgültigen Ausserbetriebnahme eines Kernkraftwerks oder einer anderen Kernanlage einzubezahlen. Vorbehalten bleibt die Pflicht, nach endgültiger Ausserbetriebnahme Beiträge einzubezahlen.
 
@@ -142,11 +146,11 @@ Unter endgültiger Ausserbetriebnahme ist zu verstehen:
 - a. bei einem Kernkraftwerk: die endgültige Einstellung des Leistungsbetriebs;
 - b. bei einer anderen Kernanlage: die endgültige Einstellung des Betriebs.
 
-<sup>3</sup> Als Berechnungsgrundlage wird für die Kernkraftwerke eine Betriebsdauer von 50 Jahren angenommen. Kann ein Kernkraftwerk länger betrieben werden, so passt das UVEK die Berechnungsgrundlage an.
+<sup>3</sup> Als Berechnungsgrundlage wird für die Kernkraftwerke eine Betriebsdauer von 50 Jahren angenommen. Die Kommission kann die Berechnungsgrundlage gestützt auf die Stellungnahme des ENSI zum Sicherheitsnachweis für den Langzeitbetrieb nach den Artikeln 34 Absatz 4 und 34*a* der Kernenergieverordnung vom 10. Dezember 2004[^15] anpassen.[^16]
 
 <sup>4</sup> Die für die Entsorgungsanlagen anzunehmende Betriebsdauer ist im Entsorgungsprogramm festzulegen.
 
-###### Art. 8a[^12] Berechnung und Bemessung der Beiträge
+###### Art. 8a[^17] Berechnung und Bemessung der Beiträge
 
 <sup>1</sup> Die Beiträge sind so zu berechnen, dass bei endgültiger Ausserbetriebnahme das jeweilige Fondskapital unter Berücksichtigung der Anlagerendite und der Teuerungsrate die voraussichtlichen Stilllegungs- und Entsorgungskosten decken kann.
 
@@ -163,7 +167,7 @@ Die Höhe der Beiträge bemisst sich nach:
 
 <sup>4</sup> Die Anlagerendite und die Teuerungsrate sind in Anhang 1 festgelegt. Bei wesentlichen Änderungen der Rahmenbedingungen passt das UVEK im Einvernehmen mit dem Eidgenössischen Finanzdepartement und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung den Anhang 1 an.
 
-###### Art. 9 Veranlagung und Zwischenveranlagung bis zur endgültigen <br>Ausserbetriebnahme[^13]
+###### Art. 9 Veranlagung und Zwischenveranlagung bis zur endgültigen <br>Ausserbetriebnahme[^18]
 
 <sup>1</sup> Die Kommission legt zu Beginn einer fünfjährigen Veranlagungsperiode gestützt auf die berechneten Stilllegungs- bzw. Entsorgungskosten die Jahresbeiträge fest.
 
@@ -171,13 +175,13 @@ Die Höhe der Beiträge bemisst sich nach:
 
 Sie nimmt eine Zwischenveranlagung vor, wenn:
 
-- a.[^14] eine Neuberechnung der Stilllegungs- oder Entsorgungskosten eine Abweichung von mehr als 10 Prozent von der letzten Kostenstudie ergibt;
+- a.[^19] eine Neuberechnung der Stilllegungs- oder Entsorgungskosten eine Abweichung von mehr als 10 Prozent von der letzten Kostenstudie ergibt;
 - b. der Ist-Wert des Fondskapitals aufgrund der Entwicklungen auf den Finanzmärkten den Soll-Wert des Fondskapitals an zwei aufeinanderfolgenden Bilanzstichtagen um mehr als 10 Prozent unterschreitet;
-- c. die Bemessungsgrundlagen nach Artikel 8*a* Absatz 2 angepasst werden.[^15]
+- c. die Bemessungsgrundlagen nach Artikel 8*a* Absatz 2 angepasst werden.[^20]
 
-<sup>2bis</sup> Der Ist-Wert und der Soll-Wert des Fondskapitals werden gemäss Anhang 2 ermittelt.[^16]
+<sup>2bis</sup> Der Ist-Wert und der Soll-Wert des Fondskapitals werden gemäss Anhang 2 ermittelt.[^21]
 
-<sup>3</sup> Bei einer Zwischenveranlagung kann die Kommission die Jahresbeiträge für den Rest der Veranlagungsperiode neu festlegen.[^17]
+<sup>3</sup> Bei einer Zwischenveranlagung kann die Kommission die Jahresbeiträge für den Rest der Veranlagungsperiode neu festlegen.[^22]
 
 <sup>4</sup> Die Beiträge werden jährlich erhoben. Die Kommission setzt den Zahlungstermin fest.
 
@@ -185,27 +189,27 @@ Sie nimmt eine Zwischenveranlagung vor, wenn:
 
 <sup>6</sup> Die Beitragspflichtigen können Vorauszahlungen leisten.
 
-###### Art. 9a[^18] Veranlagung und Zwischenveranlagung nach der endgültigen<br>Ausserbetriebnahme
+###### Art. 9a[^23] Veranlagung und Zwischenveranlagung nach der endgültigen<br>Ausserbetriebnahme
 
 <sup>1</sup> Findet die endgültige Ausserbetriebnahme während einer Veranlagungsperiode statt, so nimmt die Kommission für den Rest der Veranlagungsperiode eine Zwischenveranlagung vor.
 
-<sup>2</sup> …[^19]
+<sup>2</sup> …[^24]
 
-<sup>3</sup> Müssen aufgrund einer Veranlagung oder Zwischenveranlagung nach der endgültigen Ausserbetriebnahme Beiträge erhoben werden, so kann die Kommission Zahlungsfristen von bis zu fünf Jahren gewähren.[^20]
+<sup>3</sup> Müssen aufgrund einer Veranlagung oder Zwischenveranlagung nach der endgültigen Ausserbetriebnahme Beiträge erhoben werden, so kann die Kommission Zahlungsfristen von bis zu fünf Jahren gewähren.[^25]
 
 <sup>4</sup> Die Dauer der Veranlagungsperiode bleibt unverändert, auch wenn eine Anlage während dieser Periode endgültig ausser Betrieb genommen wird.
 
 <sup>5</sup> Im Übrigen ist Artikel 9 sinngemäss anwendbar.
 
-###### Art. 9b[^21] Abrechnung am Ende der Beitragspflicht
+###### Art. 9b[^26] Abrechnung am Ende der Beitragspflicht
 
 <sup>1</sup> Am Ende der Beitragspflicht wird zuhanden der Beitragspflichtigen eine Abrechnung erstellt.
 
 <sup>2</sup> Schulden die Beitragspflichtigen am Ende der Beitragspflicht noch Beiträge, so sind diese innert fünf Jahren zu entrichten.
 
-###### Art. 9c[^22] Vorzeitige endgültige Ausserbetriebnahme
+###### Art. 9c[^27] Vorzeitige endgültige Ausserbetriebnahme
 
-<sup>1</sup> Wird ein Kernkraftwerk endgültig ausser Betrieb genommen, bevor es eine Betriebsdauer von 50 Jahren erreicht hat, so gilt für die Artikel 8, 8*a*, 9 und 9*a* als Zeitpunkt der endgültigen Ausserbetriebnahme der Zeitpunkt, in dem eine Betriebsdauer von 50 Jahren erreicht worden wäre.[^23]
+<sup>1</sup> Wird ein Kernkraftwerk endgültig ausser Betrieb genommen, bevor es eine Betriebsdauer von 50 Jahren erreicht hat, so gilt für die Artikel 8, 8*a*, 9 und 9*a* als Zeitpunkt der endgültigen Ausserbetriebnahme der Zeitpunkt, in dem eine Betriebsdauer von 50 Jahren erreicht worden wäre.[^28]
 
 <sup>2</sup> Ist das Kernkraftwerk Eigentum einer Aktiengesellschaft, deren Aktiven nicht ausreichen, um die ausstehenden Beiträge zu decken, so ist Absatz 1 nur dann anwendbar, wenn die Aktiengesellschaft eine entsprechende Sicherstellung ihrer Anteilseignerinnen und -eigner beibringt.
 
@@ -225,7 +229,7 @@ Versicherungsansprüche und Garantien können als Beiträge anerkannt werden, we
 - a. sie den Fonds einen unwiderruflichen und unbedingten Anspruch gewähren;
 - b. der Anspruch der Fonds gegen den Versicherer oder Garanten nicht untergeht, falls der Beitragspflichtige seinen Verpflichtungen gegen den Versicherer oder Garanten nicht nachkommt;
 - c. der Versicherer oder Garant Gewähr für seine längerfristige Zahlungsfähigkeit bietet;
-- d. der Versicherer auf sein Kündigungsrecht nach Artikel 6 des Bundesgesetzes vom 2. April 1908[^24] über den Versicherungsvertrag unwiderruflich verzichtet hat.
+- d. der Versicherer auf sein Kündigungsrecht nach Artikel 6 des Bundesgesetzes vom 2. April 1908[^29] über den Versicherungsvertrag unwiderruflich verzichtet hat.
 
 <sup>2</sup>
 
@@ -264,30 +268,30 @@ Vom angesammelten Kapital werden abgezogen:
 
 <sup>3</sup> Die Erfolgsanteile umfassen Zinsen, Dividenden und weitere Erträge sowie Gewinne und Verluste auf den Fondsvermögen. Sie werden für jeden Eigentümer per 31. Dezember des Rechnungsjahres berechnet und seinem Konto gutgeschrieben bzw. belastet.
 
-<sup>4</sup> …[^25]
+<sup>4</sup> …[^30]
 
-###### Art. 13a[^26] Rückerstattung
+###### Art. 13a[^31] Rückerstattung
 
 Überschüssiges Fondskapital wird den Beitragspflichtigen nach der Schlussabrechnung nach Artikel 78 Absatz 2 KEG zurückerstattet.
 
-###### Art. 14[^27] Kreditrahmen
+###### Art. 14[^32] Kreditrahmen
 
 <sup>1</sup>
 
 Die Kommission legt jeweils den Kreditrahmen für die Auszahlung von Fondsmitteln für die nachfolgende fünfjährige Veranlagungsperiode nach Artikel 9 Absatz 1 fest. Dafür stützt sie sich auf:
 
-- a. die vom UVEK festgelegte voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten;
+- a.[^33] die von ihr festgelegte voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten;
 - b. die Kostenstudie.
 
 <sup>2</sup> Sie kann den zuvor festgelegten Kreditrahmen in Ausnahmefällen anpassen.
 
-###### Art. 14a[^28] Antrag auf Auszahlung von Fondsmitteln
+###### Art. 14a[^34] Antrag auf Auszahlung von Fondsmitteln
 
 <sup>1</sup> Die Eigentümer beantragen die Auszahlung von Fondsmitteln ab dem Zeitpunkt, ab dem für sie Stilllegungs- beziehungsweise Entsorgungskosten entstehen, jährlich mittels Eingabe eines Kostenplans bei der Kommission.
 
 <sup>2</sup> Die Kommission genehmigt den Kostenplan und leistet 80 Prozent der bewilligten Fondsmittel, exklusive Mehrwertsteuer, in Raten an die Eigentümer.
 
-###### Art. 14b[^29] Verfahren zur Auszahlung von Fondsmitteln
+###### Art. 14b[^35] Verfahren zur Auszahlung von Fondsmitteln
 
 <sup>1</sup> Die Eigentümer erstellen jeweils zuhanden der Kommission eine Jahresendabrechnung der aufgelaufenen und von ihnen bezahlten Stilllegungs- und Entsorgungskosten.
 
@@ -305,7 +309,7 @@ Die Kommission legt jeweils den Kreditrahmen für die Auszahlung von Fondsmittel
 
 <sup>1</sup> Die Mittel der Fonds sind so anzulegen, dass ihre Sicherheit sowie eine angemessene Anlagerendite und die Zahlungsbereitschaft je Kernanlage gewährleistet sind.
 
-<sup>1bis</sup> Die beiden Fonds können gemeinsam verwaltet werden.[^30]
+<sup>1bis</sup> Die beiden Fonds können gemeinsam verwaltet werden.[^36]
 
 <sup>2</sup> Für jeden Fonds wird gesondert Rechnung geführt.
 
@@ -331,110 +335,158 @@ Grundlage für die Berechnung der Kosten, der Beiträge und der Ansprüche ist d
 
 <sup>1</sup> Das Rechnungsjahr entspricht dem Kalenderjahr.
 
-<sup>2</sup> Die Fondsrechnungen werden nach den Vorschriften des Obligationenrechts[^31] (OR) über die kaufmännische Buchführung und Rechnungslegung (Art. 957–962*a* OR) geführt. Nicht anwendbar sind die Artikel 961–961*d* OR[^32]. Die Rechnungslegung muss die Vermögenslage und die jährlichen Fondsergebnisse so darstellen, dass sich Dritte ein zuverlässiges Urteil bilden können. Sie muss Aufschluss über die jährlichen Fondsergebnisse geben.[^33]
+<sup>2</sup> Die Fondsrechnungen werden nach den Vorschriften des Obligationenrechts[^37] (OR) über die kaufmännische Buchführung und Rechnungslegung (Art. 957–962*a* OR) geführt. Nicht anwendbar sind die Artikel 961–961*d* OR[^38]. Die Rechnungslegung muss die Vermögenslage und die jährlichen Fondsergebnisse so darstellen, dass sich Dritte ein zuverlässiges Urteil bilden können. Sie muss Aufschluss über die jährlichen Fondsergebnisse geben.[^39]
 
 <sup>3</sup> Wertschriften werden zu Kursen bilanziert, wie sie von den Banken bei der Depotbewertung ermittelt werden.
 
-<sup>4</sup> …[^34]
+<sup>4</sup> …[^40]
 
-# 7. Abschnitt:[^35] Rückstellungen für Entsorgungskosten vor der endgültigen Ausserbetriebnahme der Kernkraftwerke
+# 7. Abschnitt:[^41] Rückstellungen für Entsorgungskosten vor der endgültigen Ausserbetriebnahme der Kernkraftwerke
 
 ###### Art. 19
 
 <sup>1</sup> Die Eigentümer unterbreiten der Kommission für die Entsorgungskosten, die vor der endgültigen Ausserbetriebnahme der Kernkraftwerke anfallen, den Rückstellungsplan zur Genehmigung.
 
+<sup>1bis</sup> Sie berechnen den Rückstellungsplan sinngemäss mit dem finanzmathematischen Modell zur Berechnung der Beiträge unter Berücksichtigung der Parameter nach Anhang 1.[^42]
+
 <sup>2</sup> Sie legen der Kommission zudem den Prüfbericht der Revisionsstelle über die Einhaltung der Rückstellungspläne und die zweckgebundene Verwendung von Rückstellungen vor.
 
 # 8. Abschnitt: Organisation
 
-###### Art. 20[^36] Organe
-
-<sup>1</sup>
+###### Art. 20[^43] Organe
 
 Die Organe der Fonds sind:
 
 - a. die Kommission;
-- b. die Geschäftsstelle;
-- c. die Revisionsstelle.
+- b. der Kommissionsausschuss;
+- c. das Anlagekomitee;
+- d. das Kostenkomitee;
+- e. die Geschäftsstelle;
+- f. die Revisionsstelle.
 
-<sup>2</sup> Die Mitglieder der Kommission und die Revisionsstelle werden vom Bundesrat jeweils für eine Amtsdauer von vier Jahren gewählt. Die Amtsdauer richtet sich nach der Legislaturperiode des Nationalrats. Sie beginnt am 1. Januar und endet am 31. Dezember.
+###### Art. 20a[^44] Wahl und Amtsdauer
 
-<sup>3</sup> Das Mandat von Kommissionsmitgliedern oder der Revisionsstelle, die während der Amtsdauer gewählt werden, endet mit deren Ablauf.
+<sup>1</sup> Die Mitglieder der Kommission und die Revisionsstelle werden vom Bundesrat gewählt.
 
-<sup>4</sup> Für Kommissionsmitglieder gilt sinngemäss die Amtszeitbeschränkung nach Artikel 8*i* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^37] (RVOV).
+<sup>2</sup> Die Mitglieder der Komitees und die Geschäftsstelle werden von der Kommission gewählt.
 
-###### Art. 21[^38] Kommission
+<sup>3</sup> Die Amtsdauer beträgt jeweils vier Jahre und richtet sich nach der Legislaturperiode des Nationalrats. Sie beginnt am 1. Januar und endet am 31. Dezember.
 
-<sup>1</sup> Der Kommission gehören höchstens elf Mitglieder an.
+<sup>4</sup> Das Mandat von Mitgliedern der Kommission und der Komitees sowie der Geschäftsstelle und der Revisionsstelle, die während der Amtsdauer gewählt werden, endet mit deren Ablauf.
 
-<sup>2</sup> Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens aber auf einen Drittel der Kommissionssitze.
+<sup>5</sup> Für Mitglieder der Kommission und der Komitees gilt sinngemäss die Amtszeitbeschränkung nach Artikel 8*i* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^45] (RVOV).
 
-<sup>3</sup> Mitarbeiterinnen und Mitarbeiter des UVEK, des ENSI und von Unternehmen, die im Auftrag des Stilllegungs- und des Entsorgungsfonds bei der Prüfung der Kostenstudien mitgewirkt haben, sind nicht als Mitglieder der Kommission oder der Ausschüsse wählbar.
+###### Art. 20b[^46] Vertretung in der Kommission und in den Komitees
 
-<sup>4</sup> Für die Vertretung der Geschlechter und der Sprachregionen gelten die Artikel 8*c* Absatz 1 und 8*c*<sup>bis</sup> Absatz 1 RVOV[^39] sinngemäss. Von diesen Vorgaben kann aus Gründen der Qualifikation ausnahmsweise abgewichen werden.
+<sup>1</sup> Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens aber auf einen Drittel der Sitze in der Kommission und in den Komitees.
 
-<sup>5</sup> Die Kommission kann Fachleute beiziehen.
+<sup>2</sup> Mitarbeiterinnen und Mitarbeiter des UVEK, des ENSI und von Unternehmen, die im Auftrag des Stilllegungs- und des Entsorgungsfonds bei der Prüfung der Kostenstudien mitgewirkt haben, sind nicht als Mitglieder der Kommission oder der Komitees wählbar.
 
-###### Art. 21a[^40] Unabhängigkeit
+<sup>3</sup> Für die Vertretung der Geschlechter und der Sprachregionen in der Kommission und in den Komitees gelten die Artikel 8*c* Absatz 1 und 8*c*<sup>bis</sup> Absatz 1 RVOV[^47] sinngemäss. Von diesen Vorgaben kann aus Gründen der Qualifikation ausnahmsweise abgewichen werden.
 
-<sup>1</sup> Kommissionsmitglieder, die nicht die Eigentümer vertreten, dürfen zu den Eigentümern in keiner Beziehung stehen, die den Anschein der Voreingenommenheit erwecken kann.
+###### Art. 21[^48] Grösse und Zusammensetzung der Kommission, des Kommissionsausschusses und der Komitees
+
+<sup>1</sup> Die Kommission hat höchstens zehn Mitglieder.
+
+<sup>2</sup>
+
+Der Kommissionsausschuss hat vier Mitglieder und setzt sich zusammen aus:
+
+- a. der Präsidentin oder dem Präsidenten der Kommission;
+- b. einem Kommissionsmitglied, das von den Eigentümern vorgeschlagen wird; und
+- c. den Vorsitzenden des Anlage- und des Kostenkomitees.
+
+<sup>3</sup> Das Anlage- und das Kostenkomitee haben jeweils 8–12 Mitglieder. Beide Komitees setzen sich zusammen aus Kommissionsmitgliedern und weiteren von der Kommission gewählten Fachleuten.
+
+<sup>4</sup> Das Präsidium und das Vizepräsidium der Kommission sowie den Vorsitz des Kommissionaussschusses und der Komitees führt jeweils ein unabhängiges Kommissionsmitglied (Art. 21*a* Abs. 1).
+
+###### Art. 21a[^49] Unabhängigkeit
+
+<sup>1</sup> Mitglieder der Kommission, des Kommissionsausschusses und der Komitees, die nicht die Eigentümer vertreten (unabhängige Mitglieder), dürfen zu den Eigentümern in keiner Beziehung stehen, die den Anschein der Voreingenommenheit erwecken kann.[^50]
 
 <sup>2</sup> Will ein solches Mitglied eine Tätigkeit aufnehmen, die mit seiner Unabhängigkeit unvereinbar sein könnte, so holt es vorgängig die Empfehlung der Kommission ein. In Zweifelsfällen ersucht die Kommission das UVEK um eine Beurteilung.
 
-###### Art. 21b[^41] Verschwiegenheit
+###### Art. 21b[^51] Verschwiegenheit
 
-<sup>1</sup> Die Beratungen der Kommission sowie ihrer Ausschüsse und Fachgruppen sind nicht öffentlich. Die Beratungen und Unterlagen sind vertraulich, soweit die öffentlichen Interessen an deren Geheimhaltung überwiegen.
+<sup>1</sup> Die Beratungen der Kommission, des Kommissionsausschusses, der Komitees sowie der Fach- und Arbeitsgruppen finden unter Ausschluss der Öffentlichkeit statt.
 
-<sup>2</sup> Die Kommissionsmitglieder und die übrigen an Sitzungen teilnehmenden Personen unterstehen den für die Angestellten des Bundes geltenden Vorschriften über die Amtsverschwiegenheit und die Zeugnispflicht.
+<sup>2</sup> Die Mitglieder der Kommission, des Kommissionsausschusses und der Komitees sowie die übrigen an Sitzungen teilnehmenden Personen unterstehen den für die Angestellten des Bundes geltenden Vorschriften über die Amtsverschwiegenheit und die Zeugnispflicht.
 
-<sup>3</sup> Zuständige Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches[^42] ist das UVEK.
+<sup>3</sup> Zuständige Behörde nach Artikel 320 Ziffer 2 des Strafgesetzbuches[^52] ist das UVEK.
 
-<sup>4</sup> Die Pflicht zur Verschwiegenheit bleibt auch für ausgeschiedene Kommissionsmitglieder bestehen.
+<sup>4</sup> Die Pflicht zur Verschwiegenheit bleibt auch für ausgeschiedene Mitglieder bestehen.
 
-###### Art. 21c[^43] Entschädigung der Kommissionsmitglieder
+###### Art. 21c[^53] Entschädigung
 
-<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, richtet sich die Entschädigung sinngemäss nach den Artikeln 8*l*–8*t* RVOV[^44] für marktorientierte Kommissionen der Kategorie M2/A. Bei Teilzeitpensen legt das UVEK den Beschäftigungsgrad fest.
+<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, richtet sich die Entschädigung der Mitglieder der Kommission, des Kommissionsausschusses und der Komitees sinngemäss nach den Artikeln 8*l*–8*t* RVOV[^54] für marktorientierte Kommissionen der Kategorie M2/A. Bei Teilzeitpensen legt das UVEK den Beschäftigungsgrad fest.
 
-<sup>2</sup> Für Vorsitzende von Ausschüssen gelten die Ansätze für eine Präsidentin oder einen Präsidenten.
+<sup>2</sup> Für die Vorsitzenden des Kommissionsausschusses und der Komitees gelten die Ansätze für eine Präsidentin oder einen Präsidenten.
 
 <sup>3</sup> Für unabhängige Mitglieder kann das UVEK die Ansätze höchstens um 50 Prozent erhöhen.
 
-###### Art. 22 Ausschüsse und Fachgruppen[^45]
+###### Art. 21d[^55] Ausstandsgründe
 
-<sup>1</sup> Die Kommission kann aus Kommissionsmitgliedern und beigezogenen Fachleuten zusammengesetzte Ausschüsse und Fachgruppen bilden.[^46]
+<sup>1</sup> Die unabhängigen Mitglieder der Kommission, des Kommissionsausschusses und der Komitees treten in den Ausstand, wenn ein Interessenkonflikt im Zusammenhang mit ihrer Person oder ihren Arbeit- beziehungsweise Auftraggebern besteht.
 
-<sup>1bis</sup> Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens aber auf einen Drittel der Sitze im jeweiligen Ausschuss oder der jeweiligen Fachgruppe.[^47]
+<sup>2</sup>
 
-<sup>2</sup> Den Vorsitz der Ausschüsse führt ein Kommissionsmitglied.
+Die Mitglieder der Kommission, des Kommissionsausschusses und der Komitees, welche die Eigentümer vertreten, treten in den Ausstand, wenn ein Interessenkonflikt besteht:
 
-<sup>3</sup> Die Ausschüsse und Fachgruppen erarbeiten Entscheidungsunterlagen für die Kommission.
+- a. bei Rechtsstreitigkeiten mit Beteiligung der vertretenen Eigentümer und dem Stilllegungs- oder dem Entsorgungsfonds; oder
+- b. im Zusammenhang mit ihrer Person.
 
-###### Art. 23 Aufgaben
+###### Art. 22[^56] Fach- und Arbeitsgruppen
+
+<sup>1</sup> Die Kommission kann Fach- und Arbeitsgruppen bilden, die sich aus Kommissionsmitgliedern, Komiteemitgliedern und beigezogenen Fachleuten zusammensetzen.
+
+<sup>2</sup> Die Eigentümer haben Anspruch auf eine angemessene Vertretung, höchstens aber auf einen Drittel der Sitze in der jeweiligen Fach- und Arbeitsgruppe.
+
+<sup>3</sup> Den Vorsitz der Fach- und Arbeitsgruppen führt jeweils ein unabhängiges Kommissionsmitglied.
+
+<sup>4</sup> Die Fach- und Arbeitsgruppen erarbeiten Entscheidungsgrundlagen für die Kommission.
+
+###### Art. 22a[^57] Gemeinsamer Auftrag
+
+Die Mitglieder der Kommission, des Kommissionsausschusses und der Komitees streben bei der Ausübung ihrer Tätigkeiten eine ausreichende Finanzierung des Stilllegungs- und des Entsorgungsfonds an.
+
+###### Art. 23 Aufgaben der Kommission[^58]
 
 Die Kommission hat insbesondere folgende Aufgaben:
 
-- a.[^48] Sie beantragt dem UVEK die Vorgaben für die Erstellung der Kostenstudie.
-- a<sup>bis</sup>.[^49] Sie leitet und koordiniert die Überprüfung der Kostenstudie.
-- a<sup>ter</sup>.[^50] Sie beantragt dem UVEK die voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten.
+- a.[^59] Sie legt die Vorgaben für die Erstellung der Kostenstudie im Einzelfall fest.
+- a<sup>bis</sup>.[^60] Sie leitet und koordiniert die Überprüfung der Kostenstudie.
+- a<sup>ter</sup>.[^61] Sie legt die voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten im Einzelfall fest.
 - b. Sie legt das finanzmathematische Modell zur Berechnung der Beiträge, den Finanzplan und das Budget für die Stilllegungs- und Entsorgungskosten fest.
 - c. Sie legt die Beiträge der Eigentümer an die Fonds fest.
 - d. Sie beschliesst über die Annahme von Wertschriften, Versicherungsansprüchen und Garantien.
-- e. Sie beschliesst über Höhe und Zeitpunkt des Ausgleichs von Fehlbeträgen und Überschüssen.
+- e.[^62] Sie beschliesst über Höhe und Zeitpunkt des Ausgleichs von Fehlbeträgen.
 - f. Sie gewährt Vorschüsse der Fonds unter sich.
-- g. Sie beantragt dem UVEK[^51] zuhanden des Bundesrates Vorschüsse des Bundes.
+- g. Sie beantragt dem UVEK[^63] zuhanden des Bundesrates Vorschüsse des Bundes.
 - h. Sie stellt fest, dass ein Eigentümer seinen Verpflichtungen vollständig nachgekommen ist.
-- i.[^52] Sie genehmigt den Rückstellungsplan für die vor der endgültigen Ausserbetriebnahme der Kernkraftwerke anfallenden Entsorgungskosten.
+- i.[^64] Sie genehmigt den Rückstellungsplan für die vor der endgültigen Ausserbetriebnahme der Kernkraftwerke anfallenden Entsorgungskosten.
 - j. Sie prüft die angefallenen Stilllegungs-, Entsorgungs- und Verwaltungskosten und belastet sie den Fonds.
 - k. Sie bewilligt die Zahlung von Entsorgungskosten, die bisher nicht Teil der Kostenschätzung waren.
 - l. Sie beschliesst über Höhe und Zeitpunkt von Rückerstattungen gemäss Artikel 78 Absatz 2 des Kernenergiegesetzes vom 21. März 2003.
 - m. Sie legt das Fondsvermögen an.
-- n.[^53] Sie erlässt die Anlagerichtlinien.
+- n.[^65] Sie erlässt die Anlagerichtlinien.
 - o. Sie ernennt die Geschäftsstelle.
 - p. Sie bestimmt die Depotstellen und ernennt die Vermögensverwalter.
-- q. Sie wählt die Mitglieder der Ausschüsse.
-- r. Sie überwacht die Tätigkeiten der Geschäftsstelle und der von ihr eingesetzten Ausschüsse und Fachleute.
-- s.[^54] Sie erteilt dem Bundesamt für Energie (BFE) alle für den Vollzug der Aufsicht erforderlichen Auskünfte.
-- t.[^55] Sie erstellt die Jahresberichte und Jahresrechnungen und unterbreitet die Jahresberichte dem Bundesrat zur Genehmigung.
+- q.[^66] Sie wählt die Mitglieder des Anlage- und des Kostenkomitees.
+- q<sup>bis</sup>.[^67] Sie wählt das Mitglied des Kommissionsausschusses, das von den Eigentümern vorgeschlagen wird (Art. 21 Abs. 2 Bst. b).
+- q<sup>ter</sup>.[^68] Sie zieht bei Bedarf Fachleute bei.
+- r.[^69] Sie überwacht die Tätigkeiten der Geschäftsstelle, des Kommissionsausschusses und der von ihr eingesetzten Komitees sowie Fach- und Arbeitsgruppen.
+- s.[^70] Sie erteilt dem Bundesamt für Energie (BFE) alle für den Vollzug der Aufsicht erforderlichen Auskünfte.
+- t.[^71] Sie erstellt die Jahresberichte und Jahresrechnungen und unterbreitet die Jahresberichte dem Bundesrat zur Genehmigung.
+
+###### Art. 23a[^72] Aufgaben des Kommissionsausschusses und der Komitees
+
+<sup>1</sup> Der Kommissionsausschuss und die Komitees erarbeiten Entscheidungsgrundlagen für die Kommission.
+
+<sup>2</sup> Der Kommissionsausschuss führt insbesondere die laufenden Geschäfte im Auftrag der Kommission und bereitet ihre Beschlüsse vor.
+
+<sup>3</sup> Das Anlagekomitee ist inbesondere zuständig für die Aufsicht über die Vermögensbewirtschaftung und für die Erarbeitung und Umsetzung der Anlagestrategie.
+
+<sup>4</sup> Das Kostenkomitee ist insbesondere zuständig für die Aufsicht über die Erstellung der Kostenstudie und für deren Überprüfung.
 
 ###### Art. 24 Zeichnungsberechtigung
 
@@ -464,7 +516,7 @@ Die Geschäftsstelle hat insbesondere folgende Aufgaben:
 
 <sup>2</sup> Die Kommission kann der Geschäftsstelle weitere Aufgaben zuweisen.
 
-###### Art. 27[^56] Revisionsstelle
+###### Art. 27[^73] Revisionsstelle
 
 <sup>1</sup> Auf die Revisionsstelle und die Revision sind die Vorschriften des Aktienrechts zur ordentlichen Revision sinngemäss anwendbar.
 
@@ -478,11 +530,11 @@ Die Taggelder und Reiseentschädigungen für die Mitglieder der Kommission sowie
 
 # 9. Abschnitt: Aufsicht und Rechtspflege
 
-###### Art. 29[^57] Aufsicht
+###### Art. 29[^74] Aufsicht
 
 Die Fonds unterstehen der Aufsicht des Bundesrats.
 
-###### Art. 29a[^58] Zuständigkeiten
+###### Art. 29a[^75] Zuständigkeiten
 
 <sup>1</sup>
 
@@ -499,9 +551,8 @@ Der Bundesrat hat folgende Zuständigkeiten:
 Das UVEK hat folgende Zuständigkeiten:
 
 - a. Es erlässt ein Reglement über die Organisation der Fonds, die Grundsätze und Ziele der Vermögensanlage sowie über den Anlagerahmen.
-- b. Es legt die Vorgaben für die Erstellung der Kostenstudie im Einzelfall fest.
-- c. Es legt die voraussichtliche Höhe der Stilllegungs- und Entsorgungskosten im Einzelfall fest.
-- d.[^59] Es legt auf Vorschlag der Kommission das Anforderungsprofil für die Mitglieder der Kommission, die Vorsitzenden des Anlage- und des Kostenausschusses sowie für deren Mitglieder fest.
+- b. und c.[^76] *...*
+- d.[^77] Es legt auf Vorschlag der Kommission das Anforderungsprofil für die Mitglieder der Kommission, die Vorsitzenden des Anlage- und des Kostenkomitees und für deren Mitglieder sowie das Mitglied nach Artikel 23 Buchstabe q<sup>bis</sup> fest.
 
 <sup>3</sup> Das BFE ist zuständig für Vorbereitung und Vollzug der Entscheidungen des Bundesrats und des UVEK.
 
@@ -515,24 +566,24 @@ Das Verfahren für den Erlass und die Anfechtung von Verfügungen der Fonds rich
 
 # 10. Abschnitt: Schlussbestimmungen
 
-###### Art. 32[^60]
+###### Art. 32[^78]
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Stilllegungsfondsverordnung vom 5. Dezember 1983[^61];
-- 2. Entsorgungsfondsverordnung vom 6. März 2000[^62];
-- 3. Reglement des UVEK vom 21. Februar 1985[^63] für den Stilllegungsfonds für Kernanlagen;
-- 4. Reglement des UVEK vom 15. Oktober 2001[^64] für den Entsorgungsfonds für Kernkraftwerke.
+- 1. Stilllegungsfondsverordnung vom 5. Dezember 1983[^79];
+- 2. Entsorgungsfondsverordnung vom 6. März 2000[^80];
+- 3. Reglement des UVEK vom 21. Februar 1985[^81] für den Stilllegungsfonds für Kernanlagen;
+- 4. Reglement des UVEK vom 15. Oktober 2001[^82] für den Entsorgungsfonds für Kernkraftwerke.
 
-###### Art. 33a[^65] Übergangsbestimmung zur Änderung vom 25. Juni 2014
+###### Art. 33a[^83] Übergangsbestimmung zur Änderung vom 25. Juni 2014
 
 Die fünfjährige Veranlagungsperiode nach Artikel 9 Absatz 1 wird nach dem Inkrafttreten der Änderung vom 25. Juni 2014 dieser Verordnung weitergeführt.
 
-###### Art. 33b[^66] Änderung anderer Erlasse
+###### Art. 33b[^84] Änderung anderer Erlasse
 
-…[^67]
+…[^85]
 
 ###### Art. 34 Inkrafttreten
 
@@ -540,7 +591,7 @@ Diese Verordnung tritt am 1. Februar 2008 in Kraft.
 
 Anhang 1
 
-(Art. 8*a* Abs. 3)
+(Art. 8*a* Abs. 3 und 19 Abs. 1<sup>bis</sup>)
 
 # Anlagerendite und Teuerungsrate
 
@@ -571,9 +622,10 @@ In dieser Verordnung bedeuten:
 - 1.2 Der Barwert der zukünftigen Kosten wird ermittelt, indem man für jedes zukünftige Kostenelement (= Geldbetrag C<sub>t</sub>) den Barwert gemäss der Formel nach Ziffer 1.1 ermittelt und diese einzelnen Barwerte anschliessend zu einem (Gesamt-)Barwert aufsummiert.
 - 2 *Ist-Wert:* der Wert eines Fondsanteils, der pro Kernanlage und Fonds per Bilanzstichtag ausgewiesen wird.
 - 3 …
-- 4 *Soll-Wert:*
-- 4.1 vor der endgültigen Ausserbetriebnahme: der Wert per Bilanzstichtag, der basierend auf dem Soll-Wert am Ende der vorangehenden Veranlagungsperiode über die angenommene Restbetriebsdauer einer Kernanlage mittels konstanter jährlicher Beiträge (unter Berücksichtigung der Anlagerendite) bis zur Ausserbetriebnahme zum Zielwert führt;
-- 4.2 nach der endgültigen Ausserbetriebnahme: der Barwert der zukünftigen Kosten nach aktueller Kostenstudie am Ende des jeweiligen Kalenderjahres bis zum Abschluss der Stilllegung- oder der Entsorgungsarbeiten, unter Einbezug von Anlagerendite und Teuerungsrate nach Anhang 1.
+- 4
+  *Soll-We**rt:*
+  - 4.1 vor der endgültigen Ausserbetriebnahme: der Wert per Bilanzstichtag, der basierend auf dem Soll-Wert am Ende der vorangehenden Veranlagungsperiode über die angenommene Restbetriebsdauer einer Kernanlage mittels konstanter jährlicher Beiträge (unter Berücksichtigung der Anlagerendite) bis zur Ausserbetriebnahme zum Zielwert führt;
+  - 4.2 nach der endgültigen Ausserbetriebnahme: der Barwert der zukünftigen Kosten nach aktueller Kostenstudie am Ende des jeweiligen Kalenderjahres bis zum Abschluss der Stilllegung- oder der Entsorgungsarbeiten, unter Einbezug von Anlagerendite und Teuerungsrate nach Anhang 1.
 - 5 *Zielwert:* der Wert, der im Zeitpunkt der endgültigen Ausserbetriebnahme einer Kernanlage erreicht sein muss.
 
 [^1]: SR 732.1
@@ -582,64 +634,82 @@ In dieser Verordnung bedeuten:
 [^4]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
 [^5]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
 [^6]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^7]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^8]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^9]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^10]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^11]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^12]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^7]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^8]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^9]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^10]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^11]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^12]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
 [^13]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
 [^14]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^15]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^16]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^17]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^18]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^19]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4213).
-[^20]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^21]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^22]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^23]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^24]: SR 221.229.1
-[^25]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
-[^26]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^27]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^28]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^29]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^30]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^31]: SR 220
-[^32]: Berichtigung vom 12. Aug. 2014 (AS 2014 2487).
-[^33]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^34]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
-[^35]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^36]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^37]: SR 172.010.1
-[^38]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^39]: SR 172.010.1
-[^40]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^41]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^42]: SR 311.0
-[^43]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^44]: SR 172.010.1
-[^45]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^46]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^47]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^48]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^49]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^50]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^51]: Ausdruck gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^52]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^53]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^54]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^55]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^56]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^57]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^58]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^59]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
-[^60]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
-[^61]: [AS 1983 1871, 1996 2782, 2001 78, 2006 4705 Ziff. II 59]
-[^62]: [AS 2000 1027, 2006 4705 Ziff. II 60]
-[^63]: [AS 1985 327, 1994 1757, 1996 3433, 2004 643]
-[^64]: [AS 2002 66, 2004 645]
-[^65]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
-[^66]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
-[^67]: Die Änderung kann unter AS 2015 4043 konsultiert werden.
+[^15]: SR 732.11
+[^16]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^17]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^18]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^19]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^20]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^21]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^22]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^23]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^24]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4213).
+[^25]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^26]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^27]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^28]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^29]: SR 221.229.1
+[^30]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
+[^31]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2231). Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^32]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^33]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^34]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^35]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^36]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^37]: SR 220
+[^38]: Berichtigung vom 12. Aug. 2014 (AS 2014 2487).
+[^39]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^40]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
+[^41]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^42]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^43]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^44]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^45]: SR 172.010.1
+[^46]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^47]: SR 172.010.1
+[^48]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^49]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^50]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^51]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015 (AS 2015 4043). Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^52]: SR 311.0
+[^53]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015 (AS 2015 4043). Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^54]: SR 172.010.1
+[^55]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^56]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^57]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^58]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^59]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^60]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^61]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015 (AS 2015 4043). Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^62]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^63]: Ausdruck gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^64]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^65]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^66]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^67]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^68]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^69]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^70]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^71]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^72]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^73]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4213).
+[^74]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^75]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^76]: Aufgehoben durch Ziff. I der V vom 24. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 821).
+[^77]: Eingefügt durch Ziff. I der V vom 6. Nov. 2019 (AS 2019 4213). Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 821).
+[^78]: Aufgehoben durch Ziff. I der V vom 25. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2231).
+[^79]: [AS 1983 1871, 1996 2782, 2001 78, 2006 4705 Ziff. II 59]
+[^80]: [AS 2000 1027, 2006 4705 Ziff. II 60]
+[^81]: [AS 1985 327, 1994 1757, 1996 3433, 2004 643]
+[^82]: [AS 2002 66, 2004 645]
+[^83]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2231).
+[^84]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4043).
+[^85]: Die Änderung kann unter AS 2015 4043 konsultiert werden.
