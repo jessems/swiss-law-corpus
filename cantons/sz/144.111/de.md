@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/81831/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/219115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
@@ -321,9 +321,9 @@ Der Ausweis über die Spezialfonds enthält die Bezeichnung und den Zweck des Fo
 
 ## B. Bilanzierung und Bewertung
 
-###### § 43 1. Aktivierungs- und Passivierungsgrenzen
+###### § 43[^11] 1. Aktivierungs- und Passivierungsgrenzen
 
-<sup>1</sup> Investitionen bis zu Fr. 100 000.-- werden als Aufwand der Erfolgsrechnung, darüber liegende als Ausgabe der Investitionsrechnung belastet.
+<sup>1</sup> Investitionsausgaben bis zu Fr. 100 000.--, bei Hochbauten bis zu Fr. 300 000.--, werden als Aufwand der Erfolgsrechnung, darüber liegende als Ausgabe der Investitionsrechnung belastet.
 
 <sup>2</sup> Rückstellungen sind ab einem Betrag von Fr. 2 000 000.-- zu passivieren.
 
@@ -337,12 +337,12 @@ Die Buchwerte der Sachanlagen im Finanzvermögen werden alle fünf Jahre überpr
 
 <sup>1</sup> Die Anlagen im Verwaltungsvermögen werden jährlich zu folgenden Sätzen auf dem Restbuchwert abgeschrieben:
 
-| a) | Investitionen der Spezialfinanzierung Strassenwesen | 100% |
-|---|---|---|
-| b) | übrige Verkehrswege, Wasserbauten und Tiefbauten | 10% |
-| c) | Hochbauten | 10% |
-| d) | Mobilien | 40% |
-| e) | immaterielle Anlagen | 40% |
+| a) Investitionen der Spezialfinanzierung Strassenwesen | 100% |
+|---|---|
+| b) übrige Verkehrswege, Wasserbauten und Tiefbauten | 10% |
+| c) Hochbauten | 10% |
+| d) Mobilien | 40% |
+| e) immaterielle Anlagen | 40% |
 
 <sup>2</sup> Die Anlagen im Verwaltungsvermögen werden während der folgenden Anzahl Jahre abgeschrieben und im letzten Jahr vollständig wertberichtigt:
 
@@ -472,63 +472,63 @@ Elektronische Belege und elektronische Unterschriften sind den schriftlichen gle
 
 ###### § 61 1. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt vom 23. Dezember 1986[^11] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt vom 23. Dezember 1986[^12] aufgehoben.
 
 ###### § 62 2. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-# a) Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^12]
+# a) Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^13]
 
-Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^13] beschliesst:
-
-§ 1 Abs. 1
-
-<sup>1</sup> Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds im Sinne von § 44 FHG.
-
-# b) Verordnung über den Fonds zur Förderung des Sports vom 29. November 1994[^14]
-
-Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^15] beschliesst:
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^14] beschliesst:
 
 § 1 Abs. 1
 
-<sup>1</sup> Es besteht ein „Fonds zur Förderung des Sports“ als Spezialfonds im Sinne von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
+<sup>1</sup> Es besteht ein «Fonds zur Förderung der Kultur» (Kulturfonds) als Spezialfonds im Sinne von § 44 FHG.
 
-# c) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^16]
+# b) Verordnung über den Fonds zur Förderung des Sports vom 29. November 1994[^15]
 
-Ersatz von Ausdrücken In § 14 Bst. b wird der Ausdruck „Finanzverwaltung“ durch „Amt für Finanzen“ ersetzt.
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^16] beschliesst:
 
-# d) Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994[^17]
+§ 1 Abs. 1
 
-Ersatz von Ausdrücken In §§ 1, 4 Ziff. 2, 7 Normüberschrift und Einleitungssatz sowie 9 Abs. 1 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
+<sup>1</sup> Es besteht ein «Fonds zur Förderung des Sports» als Spezialfonds im Sinne von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
 
-# e) Steuerbezugsverordnung vom 19. Dezember 2000[^18]
+# c) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^17]
 
-Ersatz von Ausdrücken In §§ 5 Abs. 2 und 6 Abs. 3 wird der Ausdruck „Finanzverwaltung“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
+Ersatz von Ausdrücken In § 14 Bst. b wird der Ausdruck «Finanzverwaltung» durch «Amt für Finanzen» ersetzt.
 
-# f) Grundstückgewinnsteuerverordnung (GGStV) vom 29. Mai 2001[^19]
+# d Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994[^18]
 
-Ersatz von Ausdrücken In §§ 13 Abs. 3, 20, 26 Abs. 1 und 2, 27 Abs. 1 sowie 28 Abs. 1 und 2 werden die Ausdrücke „Kantonale Finanzverwaltung“ und „Finanzverwaltung des Kantons Schwyz“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
+Ersatz von Ausdrücken In §§ 1, 4 Ziff. 2, 7 Normüberschrift und Einleitungssatz sowie 9 Abs. 1 wird der Ausdruck «Kantonale Finanzverwaltung» mit entsprechenden grammatikalischen Anpassungen durch «Amt für Finanzen» ersetzt.
 
-# g) Verordnung zum Enteignungsgesetz vom 30. Dezember 2010[^20]
+# e) Steuerbezugsverordnung vom 19. Dezember 2000[^19]
 
-Ersatz von Ausdrücken In § 21 wird der Ausdruck „Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
+Ersatz von Ausdrücken In §§ 5 Abs. 2 und 6 Abs. 3 wird der Ausdruck «Finanzverwaltung» mit entsprechenden grammatikalischen Anpassungen durch «Amt für Finanzen» ersetzt.
 
-# h) Mittelschulverordnung (MSV) vom 11. August 2009[^21]
+# f) Grundstückgewinnsteuerverordnung (GGStV) vom 29. Mai 2001[^20]
 
-Ersatz von Ausdrücken In § 9 Abs. 2 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
+Ersatz von Ausdrücken In §§ 13 Abs. 3, 20, 26 Abs. 1 und 2, 27 Abs. 1 sowie 28 Abs. 1 und 2 werden die Ausdrücke «Kantonale Finanzverwaltung» und «Finanzverwaltung des Kantons Schwyz» mit entsprechenden grammatikalischen Anpassungen durch «Amt für Finanzen» ersetzt.
 
-# i) Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport vom 4. August 1975[^22]
+# g) Verordnung zum Enteignungsgesetz vom 30. Dezember 2010[^21]
 
-Ersatz von Ausdrücken In § 4 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
+Ersatz von Ausdrücken In § 21 wird der Ausdruck «Finanzverwaltung» mit entsprechender grammatikalischer Anpassung durch «Amt für Finanzen» ersetzt.
+
+# h) Mittelschulverordnung (MSV) vom 11. August 2009[^22]
+
+Ersatz von Ausdrücken In § 9 Abs. 2 wird der Ausdruck «Kantonale Finanzverwaltung» mit entsprechender grammatikalischer Anpassung durch «Amt für Finanzen» ersetzt.
+
+# i) Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport vom 4. August 1975[^23]
+
+Ersatz von Ausdrücken In § 4 wird der Ausdruck «Kantonale Finanzverwaltung» mit entsprechender grammatikalischer Anpassung durch «Amt für Finanzen» ersetzt.
 
 ###### § 63 3. Publikation, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 2016 in Kraft.[^23]
+<sup>2</sup> Sie tritt am 1. Januar 2016 in Kraft.[^24]
 
-# Anhang 1[^24]
+# Anhang 1[^25]
 
 Es gelten folgende Fachempfehlungen des harmonisierten Rechnungslegungsmodells (§ 39):
 
@@ -543,13 +543,12 @@ Es gelten folgende Fachempfehlungen des harmonisierten Rechnungslegungsmodells (
 | 7 | Steuererträge | 25.01.2008 | In den Steuerteilbereichen Direkte Bundessteuern, Quellensteuern, Verrechnungssteuern und Steuern auf Lotteriegewinnen wird das Kassaprinzip angewendet. |
 | 8 | Spezialfinanzierungen und Vorfinanzierung | 25.01.2008 | Aufwände und Erträge bzw. Ausgaben und Einnahmen der Spezialfonds werden ausserhalb der Erfolgs- und Investitionsrechnung erfasst. Der Ausweis erfolgt im Anhang zur Jahresrechnung in komprimierter Form. |
 | 9 | Rückstellungen und Eventualverbindlichkeiten | 25.01.2008 |  |
-| 9.1 |  |  | Für künftige Arbeitgeber-Sanierungsbeiträge im Fall einer Unterdeckung an die Pensionskasse des Kantons Schwyz gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 2014[^25] werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanierungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
+| 9.1 |  |  | Für künftige Arbeitgeber-Sanierungsbeiträge im Fall einer Unterdeckung an die Pensionskasse des Kantons Schwyz gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 2014[^26] werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanierungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
 | 9.2 |  |  | Für wesentliche, ausserordentliche (einmalige) steuerliche Ereignisse mit Auswirkungen auf das Ressourcenpotenzial zur Festlegung der Zahlungen in den Nationalen Finanzausgleich (NFA) werden für die daraus resultierenden späteren NFA-Zahlungen Rückstellungen gebildet. |
 | 10 | Investitionsrechnung | 30.01.2015 |  |
 | 11 | Bilanz | 12.05.2016 |  |
 | 12 | Anlagegüter und Anlagebuchhaltung | 25.01.2008 | Investitionen der Spezialfinanzierung Strassenwesen werden im Jahr der Aktivierung zu 100% abgeschrieben. |
-| 13 | Konsolidierte | 25.01.2008 |  |
-|  | Betrachtungsweise |  |  |
+| 13 | Konsolidierte Betrachtungsweise | 25.01.2008 |  |
 | 14 | Geldflussrechnung | 30.01.2015 |  |
 | 15 | Eigenkapitalnachweis | 25.01.2008 |  |
 | 16 | Anhang zur Jahresrechnung | 25.01.2008 |  |
@@ -574,9 +573,9 @@ Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell der Konferenz der
 | 106 | Vorräte und angefangene Arbeiten | 206 | Langfristige Finanzverbindlichkeiten |
 | 107 | Finanzanlagen | 208 | Langfristige Rückstellungen |
 | 108 | Sachanlagen FV | 209 | Verbindlichkeiten gegenüber Spezialfinanzierungen und Fonds im Fremdkapital |
-| 109 | Forderungen gegenüber Spezialfinanzierungen Fonds im Fremdkapital | und |  |
+| 109 | Forderungen gegenüber Spezialfinanzierungen und Fonds im Fremdkapital |  |  |
 | 14 | Verwaltungsvermögen | 29 | Eigenkapital |
-| 140 | Sachanlagen VV | 290 | Verpflichtungen (+) bzw. Vorschüsse (-) gegenüber Spezialfinanzierungen |
+| 140 | Sachanlagen VV | 290 | Verpflichtungen (+) bzw. Vorschüsse (–) gegenüber Spezialfinanzierungen |
 | 142 | Immaterielle Anlagen | 291 | Fonds |
 | 144 | Darlehen | 296 | Neubewertungsreserve Finanzvermögen |
 | 145 | Beteiligungen, Grundkapitalien | 298 | Übriges Eigenkapital |
@@ -590,16 +589,14 @@ Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell der Konferenz der
 | 31 | Sach- und übriger Betriebsaufwand | 41 | Regalien und Konzessionen |
 | 33 | Abschreibungen Verwaltungsvermögen | 42 | Entgelte |
 | 34 | Finanzaufwand | 43 | Verschiedene Erträge |
-
 | 35 | Einlagen in Fonds und Spezialfinanzierungen | 44 | Finanzertrag |
-|---|---|---|---|
 | 36 | Transferaufwand | 45 | Entnahmen aus Fonds und Spezialfinanzierungen |
 | 37 | Durchlaufende Beiträge | 46 | Transferertrag |
 | 38 | Ausserordentlicher Aufwand | 47 | Durchlaufende Beiträge |
 | 39 | Interne Verrechnungen | 48 | Ausserordentlicher Ertrag |
 |  |  | 49 | Interne Verrechnungen |
 
-  - 3. Investitionsrechnung
+- 3. Investitionsrechnung
 
 | 5 | Investitionsausgaben | 6 | Investitionseinnahmen |
 |---|---|---|---|
@@ -620,7 +617,7 @@ Kosten- und Leistungsrechnungen der Verwaltungseinheiten (§ 23):
 |---|---|
 | Keine |  |
 
-[^1]: GS 24-60 mit Änderungen vom 29. November 2016 (GS 24-84), vom 20. Februar 2018 (GS 25-19) und vom 13. November 2018 (GS 25-30).
+[^1]: GS 24-60 mit Änderungen vom 29. November 2016 (GS 24-84), vom 20. Februar 2018 (GS 25-19), vom 13. November 2018 (GS 25-30) und vom 8. März 2022 (GS 26-71).
 [^2]: SRSZ 144.110.
 [^3]: SRSZ 231.110.
 [^4]: SRSZ 143.111.
@@ -630,18 +627,19 @@ Kosten- und Leistungsrechnungen der Verwaltungseinheiten (§ 23):
 [^8]: Fassung vom 29. November 2016.
 [^9]: Fassung vom 29. November 2016.
 [^10]: Fassung vom 29. November 2016.
-[^11]: GS 17-633.
-[^12]: SRSZ 671.111.
-[^13]: SRSZ 144.110.
-[^14]: SRSZ 681.211.
-[^15]: SRSZ 144.110.
-[^16]: SRSZ 143.111.
-[^17]: SRSZ 171.111.
-[^18]: SRSZ 172.212.
-[^19]: SRSZ 172.213.
-[^20]: SRSZ 470.111.
-[^21]: SRSZ 623.111.
-[^22]: SRSZ 681.111.
-[^23]: Abl 2015 2849; Änderungen vom 29. November 2016 am 1. Dezember 2016 (Abl 2016 2743), vom 20. Februar 2018 am 1. Januar 2018 (Abl 2018 501) und vom 13. November 2018 am 1. Dezember 2018 (Abl 2018 2591) in Kraft getreten.
-[^24]: Nrn. 10 und 11 in der Fassung vom 20. Februar 2018; Nr. 9 in der Fassung vom 13. November 2018.
-[^25]: SRSZ 145.210.
+[^11]: Abs. 1 in der Fassung vom 8. März 2022.
+[^12]: GS 17-633.
+[^13]: SRSZ 671.111.
+[^14]: SRSZ 144.110.
+[^15]: SRSZ 681.211.
+[^16]: SRSZ 144.110.
+[^17]: SRSZ 143.111.
+[^18]: SRSZ 171.111.
+[^19]: SRSZ 172.212.
+[^20]: SRSZ 172.213.
+[^21]: SRSZ 470.111.
+[^22]: SRSZ 623.111.
+[^23]: SRSZ 681.111.
+[^24]: Abl 2015 2849; Änderungen vom 29. November 2016 am 1. Dezember 2016 (Abl 2016 2743), vom 20. Februar 2018 am 1. Januar 2018 (Abl 2018 501), vom 13. November 2018 am 1. Dezember 2018 (Abl 2018 2591) und vom 8. März 2022 am 1. Januar 2022 (Abl 2022 626) in Kraft getreten.
+[^25]: Nrn. 10 und 11 in der Fassung vom 20. Februar 2018; Nr. 9 in der Fassung vom 13. November 2018.
+[^26]: SRSZ 145.210.
