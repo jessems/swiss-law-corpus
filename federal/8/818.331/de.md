@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Verordnung vom 11. April 2018 über die Registrierung von Krebserkrankungen (Krebsregistrierungsverordnung, KRV)"
 short: "KRV"
 lang: "de"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20210315-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Registrierung von Krebserkrankungen
 
 (Krebsregistrierungsverordnung, KRV)
 
-vom 11. April 2018 (Stand am 15. März 2021)
+vom 11. April 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -156,7 +156,7 @@ Bekanntgegeben werden die folgenden Daten:
 - a.
   zur verstorbenen Person:
   - 1. Wohnort,
-  - 2. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^2] über die Alters- und Hinterlassenenversicherung (Versichertennummer),
+  - 2.[^2] AHV-Nummer,
   - 3. Geschlecht,
   - 4. Geburtsdatum,
   - 5. Todesdatum,
@@ -183,14 +183,14 @@ Bekanntgegeben werden die folgenden Daten:
   zur Patientin oder zum Patienten:
   - 1. Name und Vorname,
   - 2. Wohnadresse,
-  - 3. Versichertennummer,
+  - 3. AHV-Nummer[^4],
   - 4. Geschlecht,
   - 5. Geburtsdatum,
   - 6. Eintritts- und Austrittsdatum,
   - 7. Angabe der Haupt- und Nebendiagnosen nach der ICD;
 - b. Bezeichnung der Organisationseinheit des Spitals.
 
-<sup>4</sup> Die Spitäler verwenden für die Bekanntgabe dieselben Datenquellen, die sie für die medizinische Statistik der Krankenhäuser nach Ziffer 62 des Anhangs der Statistikerhebungsverordnung vom 30. Juni 1993[^4] beigezogen haben.
+<sup>4</sup> Die Spitäler verwenden für die Bekanntgabe dieselben Datenquellen, die sie für die medizinische Statistik der Krankenhäuser nach Ziffer 62 des Anhangs der Statistikerhebungsverordnung vom 30. Juni 1993[^5] beigezogen haben.
 
 ###### Art. 12 Daten aus Früherkennungsprogrammen
 
@@ -211,7 +211,7 @@ Bekanntgegeben werden die folgenden Daten:
   zur teilnehmenden Person:
   - 1. Name und Vorname,
   - 2. Wohnadresse,
-  - 3. Versichertennummer,
+  - 3. AHV-Nummer,
   - 4. Geschlecht,
   - 5. Geburtsdatum,
   - 6. Angabe der Haupt- und Nebendiagnosen nach der ICD;
@@ -256,12 +256,12 @@ Der Widerspruch muss folgende Angaben der widersprechenden Person enthalten:
 - a. Name und Vorname;
 - b. Adresse;
 - c. Geburtsdatum;
-- d. Versichertennummer;
+- d. AHV-Nummer;
 - e. Datum und Unterschrift.
 
 ###### Art. 15 Umsetzung des Widerspruchs
 
-<sup>1</sup> Das Register, bei dem der Widerspruch eingereicht wurde, trägt diesen nach der Verifikation der Versichertennummer (Art. 17 Abs. 2 Bst. a) über den Pseudonymisierungsdienst im Informationssystem nach Artikel 26 ein.
+<sup>1</sup> Das Register, bei dem der Widerspruch eingereicht wurde, trägt diesen nach der Verifikation der AHV-Nummer (Art. 17 Abs. 2 Bst. a) über den Pseudonymisierungsdienst im Informationssystem nach Artikel 26 ein.
 
 <sup>2</sup> Es bestätigt der Widerspruch erhebenden Person schriftlich, dass der Widerspruch erfasst wurde, und vernichtet die Daten nach Artikel 14 Absatz 2.
 
@@ -288,13 +288,13 @@ Die kantonalen Krebsregister und das Kinderkrebsregister leiten zur statistische
 
 ###### Art. 17 Karenzfrist
 
-<sup>1</sup> Die kantonalen Krebsregister und das Kinderkrebsregister können die eingehenden Daten zu einer Patientin oder einem Patienten, von der oder dem sie bisher keine Daten registriert haben, registrieren, sofern die Patientin oder der Patient innerhalb von drei Monaten nach der Information nach Artikel 13 Absatz 1 nicht Widerspruch erhoben hat.
+<sup>1</sup> Die kantonalen Krebsregister und das Kinderkrebsregister können die eingehenden Daten zu einer Patientin oder einem Patienten, von der oder dem sie bisher keine Daten registriert haben, registrieren, sofern die Patientin oder der Patient innerhalb von drei Monaten nach Eingang der ersten Meldung einer Krebserkrankung nicht Widerspruch erhoben hat.[^6]
 
 <sup>2</sup>
 
 Bis zum Ablauf der Karenzfrist können folgende Bearbeitungsschritte vorgenommen werden:
 
-- a. Verifikation der Versichertennummer durch einen Abgleich mit den Daten der zentralen Ausgleichsstelle (ZAS);
+- a. Verifikation der AHV-Nummer durch einen Abgleich mit den Daten der zentralen Ausgleichsstelle (ZAS);
 - b. Prüfung, ob bereits Daten registriert worden sind;
 - c. bei Unzuständigkeit: Übermittlung der Daten an ein anderes kantonales Krebsregister oder an das Kinderkrebsregister.
 
@@ -304,7 +304,7 @@ Bis zum Ablauf der Karenzfrist können folgende Bearbeitungsschritte vorgenommen
 
 Die kantonalen Krebsregister und das Kinderkrebsregister sorgen für die Richtigkeit der Registrierung, indem sie:
 
-- a. durch einen Abgleich mit den Daten der ZAS die Versichertennummer nach den Richtlinien der ZAS verifizieren;
+- a. durch einen Abgleich mit den Daten der ZAS die AHV-Nummer nach den Richtlinien der ZAS verifizieren;
 - b. durch eine Abfrage des Informationssystems nach Artikel 26 eine Mehrfachregistrierung ausschliessen;
 - c. eine zweifelhafte Zuständigkeit mit den anderen Krebsregistern oder mit dem Kinderkrebsregister unverzüglich klären;
 - d. vor der Zuweisung der Fallnummer überprüfen, ob die Patientin oder der Patient Widerspruch erhoben hat.
@@ -323,9 +323,9 @@ Die kantonalen Krebsregister und das Kinderkrebsregister sorgen für die Richtig
 
 ###### Art. 20 Bekanntgabe der Todesursachen durch das BFS
 
-<sup>1</sup> Die kantonalen Krebsregister und das Kinderkrebsregister geben dem BFS jeweils bis Ende Februar die Versichertennummern der im Vorjahr verstorbenen Patientinnen und Patienten bekannt.
+<sup>1</sup> Die kantonalen Krebsregister und das Kinderkrebsregister geben dem BFS jeweils bis Ende Februar die AHV-Nummern der im Vorjahr verstorbenen Patientinnen und Patienten bekannt.
 
-<sup>2</sup> Das BFS gibt dem zuständigen kantonalen Krebsregister und dem Kinderkrebsregister jeweils bis 31. Mai die Versichertennummern sowie die Todesursachen, einschliesslich Haupt- und Nebendiagnosen, der im Vorjahr verstorbenen Patientinnen und Patienten bekannt. Es legt die Todesbescheinigung bei.
+<sup>2</sup> Das BFS gibt dem zuständigen kantonalen Krebsregister und dem Kinderkrebsregister jeweils bis 31. Mai die AHV-Nummern sowie die Todesursachen, einschliesslich Haupt- und Nebendiagnosen, der im Vorjahr verstorbenen Patientinnen und Patienten bekannt. Es legt die Todesbescheinigung bei.
 
 ###### Art. 21 Weiterleitung der Daten an die nationale Krebsregistrierungsstelle und Berichtigungen
 
@@ -339,13 +339,13 @@ Die kantonalen Krebsregister und das Kinderkrebsregister sorgen für die Richtig
 
 Die nationale Krebsregistrierungsstelle leitet die für statistische Auswertungen aufbereiteten Basisdaten mit den Fallnummern jeweils bis 31. März des zweiten Jahres nach der Erhebung an das BFS weiter.
 
-# 6. Abschnitt: Pseudonymisierung der Versichertennummer
+# 6. Abschnitt: Pseudonymisierung der AHV-Nummer
 
 ###### Art. 23
 
-<sup>1</sup> Für jede Versichertennummer wird mit einer Einwegverschlüsselung stets das gleiche Pseudonym erstellt.
+<sup>1</sup> Für jede AHV-Nummer wird mit einer Einwegverschlüsselung stets das gleiche Pseudonym erstellt.
 
-<sup>2</sup> Die Versichertennummer darf in Verbindung mit der pseudonymisierten Versichertennummer nur vom Pseudonymisierungsdienst bearbeitet werden.
+<sup>2</sup> Die AHV-Nummer darf in Verbindung mit der pseudonymisierten AHV-Nummer nur vom Pseudonymisierungsdienst bearbeitet werden.
 
 # 7. Abschnitt: Nationale Krebsregistrierungsstelle
 
@@ -403,7 +403,7 @@ Die nationale Krebsregistrierungsstelle betreibt ein Informationssystem, um:
 
 Das Informationssystem enthält folgende Daten:
 
-- a. pseudonymisierte Versichertennummern;
+- a. pseudonymisierte AHV-Nummern;
 - b. Fallnummern;
 - c. Widerspruchstatus.
 
@@ -452,9 +452,7 @@ Die nationale Krebsregistrierungsstelle nimmt insbesondere folgende weitere Aufg
 
 <sup>2</sup> Insbesondere unkenntlich gemacht oder gelöscht werden müssen Name, Wohnadresse und eindeutig kennzeichnende Identifikationsnummern. Das Geburts- und das Todesdatum dürfen nur Monat und Jahr umfassen.
 
-<sup>3</sup> Daten, die nach den Artikeln 23 Absatz 2, 27 und 32 KRG Dritten bekanntgegeben werden, müssen vorgängig aggregiert werden.
-
-<sup>4</sup> Daten, die aggregiert wurden, gelten als anonymisiert, wenn sie mindestens 20 Datensätze umfassen.
+<sup>3</sup> und <sup>4</sup> …[^7]
 
 # 9. Abschnitt: Förderung der Registrierung anderer Krankheiten
 
@@ -598,7 +596,7 @@ Anhang 1
 
 # Zu meldende Krebserkrankungen
 
-Folgende Erkrankungen gemäss der *International Classification of diseases*der WHO in der Fassung von 2010[^5] (ICD-10) müssen gemeldet werden; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe:
+Folgende Erkrankungen gemäss der *International Classification of diseases*der WHO in der Fassung von 2010[^8] (ICD-10) müssen gemeldet werden; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe:
 
 | Code | Bezeichnung | Basisdaten zur Diagnose / Basisdaten zur Erstbehandlung |  | Zusatzdaten |  |
 |---|---|---|---|---|---|
@@ -645,11 +643,14 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^6]
+…[^9]
 
 [^1]: SR 818.33
-[^2]: SR 831.10
+[^2]: Fassung gemäss Anhang Ziff. II 33 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^3]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
-[^4]: SR 431.012.1
-[^5]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
-[^6]: Die Änderungen können unter AS 2018 2019 konsultiert werden.
+[^4]: Ausdruck gemäss Anhang Ziff. II 33 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^5]: SR 431.012.1
+[^6]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 722).
+[^7]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 722).
+[^8]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Nichtübertragbare Krankheiten > Krebs > Krebsregistrierung, sowie unter: www.who.int > Health topics > Classifications of disease.
+[^9]: Die Änderungen können unter AS 2018 2019 konsultiert werden.
