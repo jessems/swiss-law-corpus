@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "255"
 title: "Gesetz über die öffentlichen Beurkundungen"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/255/versions/3004/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/255/versions/3883/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10503"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentlichen Beurkundungen
 
 (Beurkundungsgesetz, BeurkG)
 
-vom 18.09.1973 (Stand 01.06.2015)
+vom 18.09.1973 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -74,7 +74,7 @@ beschliesst:
 <sup>1</sup> Als Notare werden vom Präsidenten der Aufsichtsbehörde ernannt: \*
 
 - a. Anwälte, die im Kanton Luzern ein Anwaltsbüro führen oder ständig in einem solchen tätig sind;
-- b. patentierte, im Amte stehende Gemeindeschreiber und ihre vollamtlichen, patentierten Substituten;
+- b. \* patentierte, im Amte stehende Gemeindeschreiber und ihre voll- oder hauptamtlichen, patentierten Substituten;
 - c. \* mit ganzer oder teilweiser Beurkundungsbefugnis weitere Angestellte mit Gemeindeschreiberfunktionen, sofern ein Bedürfnis besteht.
 
 <sup>2</sup> Voraussetzungen sind:
@@ -82,7 +82,7 @@ beschliesst:
 - a. eine vom Bewerber abgelegte Prüfung über seine Befähigung;
 - b. die Leistung der vorgeschriebenen Sicherheit;
 - c. die Beeidigung als Notar und
-- d. Wohnsitz im Kanton Luzern.
+- d. \* Wohnsitz in der Schweiz.
 
 ###### § 6 b. Prüfung
 
@@ -535,21 +535,43 @@ beschliesst:
 
 ###### § 52 Grundsatz
 
-<sup>1</sup> Die Urkundsperson hat für ihre Tätigkeit Anspruch auf Vergütung. Mehrere Parteien haften hiefür solidarisch.
+<sup>1</sup> Die Urkundsperson bezieht für ihre Tätigkeit eine Gebühr, und sie hat Anspruch auf Ersatz der notwendigen Auslagen. Ist sie auf Begehren mehrerer Personen tätig geworden, haften diese solidarisch für die Gebühren und die Auslagen. \*
 
-<sup>2</sup> Die Vergütung umfasst die Gebühr sowie den Ersatz der notwendigen Auslagen. Einzelheiten sind durch Verordnung zu regeln.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Urkundsperson kann einen angemessenen Vorschuss verlangen.
 
 <sup>4</sup> Die Gemeinden haben mit ihren Notaren gemäss § 5 Abs. 1b und c schriftliche Vereinbarungen über die Abgeltung der Notariatstätigkeit und der damit verbundenen weiteren Tätigkeiten abzuschliessen. Abzugelten sind die vollen Kosten, insbesondere für die Inanspruchnahme von Arbeitszeit, den Beizug von Gemeindepersonal, die Benützung der gemeindeeigenen Infrastruktur und die Verwendung von Büromaterial der Gemeinde. \*
 
+###### § 52a \* Gebühren
+
+<sup>1</sup> Die Gebühr ist das Entgelt für Vorbereitungsarbeiten, den Beurkundungsakt und die Anmeldung eintragungsbedürftiger Geschäfte.
+
+<sup>2</sup> Das Kantonsgericht regelt durch Verordnung, welche Vorbereitungs- und Folgearbeiten mit der Gebühr nicht abgegolten sind und wie diese zu entschädigen sind.
+
+###### § 52b \* Bemessung
+
+<sup>1</sup> Die Gebühr bemisst sich nach festen Ansätzen, nach einem gestaffelten Promilletarif oder nach einem Gebührenrahmen.
+
+<sup>2</sup> Nach festen Ansätzen richtet sich die Gebühr für Beglaubigungen.
+
+<sup>3</sup> Nach dem gestaffelten Promilletarif richtet sich die Gebühr für Beurkundungen von Rechtsgeschäften mit einem Geschäftswert. Die Gebühr beträgt maximal drei Promille des Geschäftswerts, bei Pfandrechten maximal zwei Promille der Pfandsumme. Von dem Geschäftswert, der zehn Millionen Franken überschreitet, wird keine Gebühr erhoben.
+
+<sup>4</sup> Ein Rahmentarif mit einer Mindest- und einer Höchstgebühr gilt für alle übrigen Beurkundungen. Die Gebühr innerhalb des Rahmens bemisst sich nach dem gebotenen Zeitaufwand.
+
+<sup>5</sup> Die Mindestgebühren können in Ausnahmefällen unterschritten werden.
+
+<sup>6</sup> Das Kantonsgericht regelt die Einzelheiten der Gebührenbemessung durch Verordnung.
+
 ###### § 53 Streitige Vergütungen
 
-<sup>1</sup> Die Aufsichtsbehörde entscheidet über streitige Vergütungen und damit zusammenhängende Einreden.
+<sup>1</sup> Die Aufsichtsbehörde entscheidet ohne Rücksicht auf den Wohn- oder Geschäftssitz des Schuldners über alle streitigen Vergütungen und damit zusammenhängenden Einreden. \*
 
-<sup>2</sup> Ihr Entscheid ist einem vollstreckbaren gerichtlichen Urteil nach Art. 80 Abs. 2 SchKG[^5] gleichgestellt.
+<sup>1<sup>bis</sup></sup> Der Präsident der Aufsichtsbehörde entscheidet in Einzelbesetzung, wenn der Streitwert weniger als 20 000 Franken beträgt. \*
 
-<sup>3</sup> Das Verfahren ist durch Verordnung zu regeln.
+<sup>2</sup> Entscheide der Aufsichtsbehörde und des Präsidenten der Aufsichtsbehörde sind einem vollstreckbaren gerichtlichen Urteil nach Art. 80 Abs. 2 SchKG[^5] gleichgestellt. \*
+
+<sup>3</sup> Das Kantonsgericht regelt das Verfahren durch Verordnung. \*
 
 ###### § 54 Zurückbehaltungsrecht
 
@@ -671,7 +693,9 @@ G XVIII 361
 | Erlass | 18.09.1973 | 01.01.1974 | Erstfassung | G XVIII 361 |
 | § 2 Abs. 1, f. | 30.03.1998 | 01.09.1998 | eingefügt | G 1998 252 |
 | § 5 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 275 |
+| § 5 Abs. 1, b. | 25.10.2021 | 01.01.2022 | geändert | G 2022-001 |
 | § 5 Abs. 1, c. | 04.05.2004 | 01.01.2005 | geändert | G 2004 381 |
+| § 5 Abs. 2, d. | 25.10.2021 | 01.01.2022 | geändert | G 2022-001 |
 | § 6 Abs. 3 | 12.02.2001 | 01.06.2001 | geändert | G 2001 99 |
 | § 8 | 28.04.2008 | 01.08.2008 | geändert | G 2008 276 |
 | § 10 Abs. 1, a. | 28.06.1983 | 01.09.1983 | geändert | G 1983 149 |
@@ -693,7 +717,15 @@ G XVIII 361
 | § 37 Abs. 1, a. | 30.03.1998 | 01.09.1998 | geändert | G 1998 252 |
 | § 37 Abs. 1, d. | 30.03.1998 | 01.09.1998 | geändert | G 1998 252 |
 | § 46a | 30.03.1998 | 01.09.1998 | eingefügt | G 1998 252 |
+| § 52 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | G 2022-001 |
+| § 52 Abs. 2 | 25.10.2021 | 01.01.2022 | aufgehoben | G 2022-001 |
 | § 52 Abs. 4 | 30.03.1998 | 01.09.1998 | eingefügt | G 1998 252 |
+| § 52a | 25.10.2021 | 01.01.2022 | eingefügt | G 2022-001 |
+| § 52b | 25.10.2021 | 01.01.2022 | eingefügt | G 2022-001 |
+| § 53 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | G 2022-001 |
+| § 53 Abs. 1<sup>bis</sup> | 25.10.2021 | 01.01.2022 | eingefügt | G 2022-001 |
+| § 53 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | G 2022-001 |
+| § 53 Abs. 3 | 25.10.2021 | 01.01.2022 | geändert | G 2022-001 |
 | § 56 Abs. 2 | 30.03.1998 | 01.09.1998 | geändert | G 1998 252 |
 | § 56 Abs. 3 | 30.03.1998 | 01.09.1998 | geändert | G 1998 252 |
 | Titel 7 | 04.03.2002 | 01.06.2002 | eingefügt | G 2002 129 |
@@ -739,6 +771,16 @@ G XVIII 361
 | 03.11.2014 | 01.06.2015 | § 18 Abs. 1 | geändert | G 2015 1 |
 | 03.11.2014 | 01.06.2015 | § 36a | eingefügt | G 2015 1 |
 | 03.11.2014 | 01.06.2015 | § 61 | aufgehoben | G 2015 1 |
+| 25.10.2021 | 01.01.2022 | § 5 Abs. 1, b. | geändert | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 5 Abs. 2, d. | geändert | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 52 Abs. 1 | geändert | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 52 Abs. 2 | aufgehoben | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 52a | eingefügt | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 52b | eingefügt | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 53 Abs. 1 | geändert | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 53 Abs. 1<sup>bis</sup> | eingefügt | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 53 Abs. 2 | geändert | G 2022-001 |
+| 25.10.2021 | 01.01.2022 | § 53 Abs. 3 | geändert | G 2022-001 |
 
 [^1]: GR 1972 797
 [^2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 6, 8, 9, 12, 15, 16, 56, 60a, 62 und 63 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
