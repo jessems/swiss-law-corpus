@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/786"
 title: "Ordonnance du 23 novembre 2016 sur l'échange international automatique de renseignements en matière fiscale (OEAR)"
 short: "OEAR"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-786-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-786-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’échange international automatique de renseignements en ma
 
 (OEAR)
 
-du 23 novembre 2016 (Etat le 1<sup>er</sup> janvier 2021)
+du 23 novembre 2016 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -279,12 +279,12 @@ Avant l’exécution de la prétention arrivée à échéance, l’institution f
 
 Les cantons communiquent à l’AFC au plus tard deux mois après la fin de chaque année civile:
 
-- a. le numéro d’assuré AVS des personnes physiques assujetties à l’impôt à titre illimité dans leur canton;
+- a. le numéro AVS[^20] des personnes physiques assujetties à l’impôt à titre illimité dans leur canton;
 - b. le numéro d’identification des entreprises des entités assujetties à l’impôt à titre illimité dans leur canton.
 
 <sup>2</sup> L’AFC affecte aux cantons les renseignements transmis automatiquement de l’étranger en se fondant sur ces numéros communiqués ou, au besoin, sur d’autres indications requises pour l’identification selon la convention applicable.
 
-<sup>3</sup> Elle donnel’accès aux renseignements transmis automatiquement de l’étranger aux autorités compétentes pour la taxation et la perception des impôts directs du canton dans lequel la personne devant faire l’objet d’une déclaration est assujettie à l’impôt à titre illimité au moyen d’une procédure d’appel.[^20]
+<sup>3</sup> Elle donnel’accès aux renseignements transmis automatiquement de l’étranger aux autorités compétentes pour la taxation et la perception des impôts directs du canton dans lequel la personne devant faire l’objet d’une déclaration est assujettie à l’impôt à titre illimité au moyen d’une procédure d’appel.[^21]
 
 <sup>4</sup> Les collaborateurs de ces autorités n’ont accès aux renseignements au moyen d’une procédure d’appel que s’ils disposent d’une authentification à deux facteurs, dont l’un doit être un élément d’identification physique, incontestable et infalsifiable.
 
@@ -306,13 +306,13 @@ L’AFC est habilitée à traiter les données personnelles qui lui ont été tr
 
 L’AFC détruit les données au plus tard 20 ans après la fin de l’année civile durant laquelle elle les a obtenues.
 
-# Section 11 Dispositions finales[^21]
+# Section 11 Dispositions finales[^22]
 
-###### Art. 35a[^22] Disposition transitoire relative à la modification du 11 novembre 2020
+###### Art. 35a[^23] Disposition transitoire relative à la modification du 11 novembre 2020
 
-En ce qui concerne les comptes déjà ouverts le jour précédant l’entrée en vigueur de la modification du 11 novembre 2020 et pour lesquels l’institution financière suisse déclarante dispose d’une autocertification ne comportant pas de numéro d’identification fiscale, les règles visées à la section I, par. C, de l’annexe à l’Accord multilatéral du 29 octobre 2014 entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers[^23] sont applicables.
+En ce qui concerne les comptes déjà ouverts le jour précédant l’entrée en vigueur de la modification du 11 novembre 2020 et pour lesquels l’institution financière suisse déclarante dispose d’une autocertification ne comportant pas de numéro d’identification fiscale, les règles visées à la section I, par. C, de l’annexe à l’Accord multilatéral du 29 octobre 2014 entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers[^24] sont applicables.
 
-###### Art. 36 Entrée en vigueur[^24]
+###### Art. 36 Entrée en vigueur[^25]
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 
@@ -341,29 +341,30 @@ Annexe
     - *iii.* *s’agissant d’un compte financier soumis aux procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC), l’institution financière déclarante est autorisée à se conformer à ces procédures pour le compte financier considéré en s’appuyant sur les procédures AML/KYC réalisées pour le compte préexistant visé à l’al. C(9)(a), et*
     - *iv.* *l’ouverture du compte financier n’est pas conditionnée par la fourniture de renseignements nouveaux, supplémentaires ou modifiés concernant le client par le titulaire de compte autres que ceux requis aux fins de la Norme commune de déclaration.»*
 - 3. En ce qui concerne la notion d’«entité liée» utilisée dans la NCD ou dans une convention applicable, on applique les principes suivants:
-- *«Une entité est une «entité liée» à une autre entité si (a) l’une des deux entités contrôle l’autre; (b) ces deux entités sont placées sous un contrôle conjoint; ou (c) ces deux entités sont des entités d’investissement décrites à l’al. A(6)(b), sont placées sous une direction commune, et cette direction s’acquitte des obligations de diligence raisonnable qui sont imposées aux entités d’investissement considérées. À cette fin, le contrôle comprend la détention directe ou indirecte de plus de 50 % des droits de vote ou de la valeur d’une entité.»*
+- *«Une entité est une «entité liée» à une autre entité si (a) l’une des deux entités contrôle l’autre; (b) ces deux entités sont placées sous un contrôle conjoint; ou (c) ces deux entités sont des entités d’investissement décrites à l’al. A(6)(b), sont placées sous une direction commune, et cette direction s’acquitte des obligations de diligence raisonnable qui sont imposées**aux entités d’investissement considérées. À cette fin, le contrôle comprend la détention directe ou indirecte de plus de 50 % des droits de vote ou de la valeur d’une entité.»*
 
 [^1]: RS 653.1
-[^2]: Abrogé par le ch. I de l’O du 7 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4333).
+[^2]: Abrogé par le ch. I de l’O du 7 novembre 2018, avec effet au 1er janvier 2019 (RO 2018 4333).
 [^3]: RS 951.31
 [^4]: RS 958.1
-[^5]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5251).
+[^5]: Abrogé par le ch. I de l’O du 11 novembre 2020, avec effet au 1er janvier 2021 (RO 2020 5251).
 [^6]: RS 0.672.933.63
-[^7]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
 [^8]: RS 211.432.1
 [^9]: RS 210
 [^10]: RS 210
-[^11]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^12]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5251).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^12]: Abrogé par le ch. I de l’O du 11 novembre 2020, avec effet au 1er janvier 2021 (RO 2020 5251).
 [^13]: RS 642.11
 [^14]: RS 961.011
-[^15]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^17]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5251).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^19]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^22]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
-[^23]: RS 0.653.1
-[^24]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5251).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^17]: Abrogé par le ch. I de l’O du 11 novembre 2020, avec effet au 1er janvier 2021 (RO 2020 5251).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^19]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^20]: Nouvelle expression selon l’annexe ch. II 25 de l’O du 17 novembre 2021, en vigueur depuis le 1er janvier 2022 (RO 2021 800).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^23]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).
+[^24]: RS 0.653.1
+[^25]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5251).

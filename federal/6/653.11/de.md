@@ -5,26 +5,26 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/786"
 title: "Verordnung vom 23. November 2016 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAV)"
 short: "AIAV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-786-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-786-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 653.11
 
-Verordnung<br>über den internationalen automatischen<br>Informationsaustausch in Steuersachen
+Verordnung<br>über den internationalen automatischen Informationsaustausch in Steuersachen
 
 (AIAV)
 
-vom 23. November 2016 (Stand am 1. Januar 2021)
+vom 23. November 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Bundesgesetz vom 18. Dezember 2015[^1] über den internationalen automatischen Informationsaustausch im Steuersachen (AIAG),
+gestützt auf das Bundesgesetz vom 18. Dezember 2015[^1] <br>über den internationalen automatischen Informationsaustausch im Steuersachen (AIAG),
 
 verordnet:
 
-# 1. Abschnitt: ...
+# 1. Abschnitt: …
 
 ###### Art. 1[^2]
 
@@ -279,7 +279,7 @@ Das meldende schweizerische Finanzinstitut muss vor Erfüllung des fälligen Ans
 
 Die Kantone melden der ESTV innerhalb von zwei Monaten nach Ende jedes Kalenderjahres:
 
-- a. die AHV-Versichertennummer der im Kanton unbeschränkt steuerpflichtigen natürlichen Personen;
+- a. die AHV-Nummer[^18] der im Kanton unbeschränkt steuerpflichtigen natürlichen Personen;
 - b. die Unternehmens-Identifikationsnummer der im Kanton unbeschränkt steuerpflichtigen Rechtsträger.
 
 <sup>2</sup> Die ESTV ordnet die vom Ausland automatisch übermittelten Informationen aufgrund dieser Meldungen sowie nötigenfalls aufgrund weiterer nach dem anwendbaren Abkommen zur Identifikation erforderlicher Angaben den Kantonen zu.
@@ -306,13 +306,13 @@ Die ESTV kann die ihr gemäss dem anwendbaren Abkommen übermittelten Personenda
 
 Die ESTV vernichtet die Daten spätestens 20 Jahre nach Ablauf des Kalenderjahres, in dem sie diese erhalten hat.
 
-# 11. Abschnitt: Schlussbestimmungen[^18]
+# 11. Abschnitt: Schlussbestimmungen[^19]
 
-###### Art. 35a[^19] Übergangsbestimmung zur Änderung vom 11. November 2020
+###### Art. 35a[^20] Übergangsbestimmung zur Änderung vom 11. November 2020
 
-In Bezug auf Konten, die am Tag vor Inkrafttreten der Änderung vom 11. November 2020 geführt werden und für die dem meldenden schweizerischen Finanzinstitut eine Selbstauskunft vorliegt, die keine Steueridentifikationsnummer enthält, sind die Regeln nach Abschnitt I Unterabschnitt C der Beilage zur multilateralen Vereinbarung vom 29. Oktober 2014[^20] der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten anwendbar.
+In Bezug auf Konten, die am Tag vor Inkrafttreten der Änderung vom 11. November 2020 geführt werden und für die dem meldenden schweizerischen Finanzinstitut eine Selbstauskunft vorliegt, die keine Steueridentifikationsnummer enthält, sind die Regeln nach Abschnitt I Unterabschnitt C der Beilage zur multilateralen Vereinbarung vom 29. Oktober 2014[^21] der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten anwendbar.
 
-###### Art. 36 Inkrafttreten[^21]
+###### Art. 36 Inkrafttreten[^22]
 
 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
@@ -325,7 +325,7 @@ Anhang
 - 1. In Ergänzung zu dem im GMS oder in einem anwendbaren Abkommen festgelegten alternativen Verfahren für Finanzkonten begünstigter natürlicher Personen eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags gilt Folgendes:
 -
   *«Ein meldendes Finanzinstitut kann ein Finanzkonto, das den Anteil eines Mitgliedes an einem rückkaufsfähigen Gruppenversicherungsvertrag oder einem Gruppenrentenversicherungsvertrag darstellt, bis zu dem Zeitpunkt, zu dem die Zahlung eines Betrags an den Arbeitnehmer/Inhaber des Versicherungsscheins oder Begünstigten fällig wird, als ein nicht meldepflichtiges Konto behandeln, sofern das Finanzkonto, das den Anteil eines Mitglieds an einem rückkaufsfähigen Gruppenversicherungsvertrag oder einem Gruppenrentenversicherungsvertrag darstellt, die folgenden Anforderungen erfüllt:*
-  - *a)* *der rückkaufsfähige Gruppenversicherungsvertrag oder der Gruppenrentenversicherungsvertrag ist auf einen Arbeitgeber ausgestellt und erstreckt sich auf mindestens 25 Arbeitnehmer/Versicherungsschein**inhaber;*
+  - *a)* *der r**ückkaufsfähige**Gruppenversicherungsvertrag oder der Gruppenrentenversicherungsvertrag ist auf einen Arbeitgeber ausgestellt und erstreckt**sich auf mindestens 25 Arbeitnehmer/Versicherungsschein**inhaber;*
   - *b)* *die Arbeitnehmer/Versicherungsscheininhaber haben Anspruch auf einen ihrem Anteil entsprechenden Vertragswert und dürfen Begüns**tigte benennen, an die die Leistungen im Falle des Ablebens des Arbeitnehmers zu zahlen sind; und*
   - *c)* *der an einen Arbeitnehmer/Versicherungsscheininhaber oder Begünstigten zu zahlende Gesamtbetrag beträgt höchstens 1 000 000 US-Dol**lar.*
 - *Der Ausdruck «rückkaufsfähiger Gruppenversicherungsvertrag» bedeutet einen rückkaufsfähigen Versicherungsvertrag, der (i) eine Deckung für natürliche Personen vorsieht, die über einen Arbeitgeber, einen Berufsverband, eine Arbeitnehmerorganisation oder eine andere Vereinigung oder Gruppe angeschlossen sind, und (ii) für jedes Mitglied der Gruppe (oder Mitglied einer Kategorie innerhalb dieser Gruppe) die Zahlung eines Versicherungsbeitrags vorsieht, der unabhängig von den Gesundheitsmerkmalen der natürlichen Person – mit Ausnahme von Alter, Geschlecht und Tabakkonsum des Mitglieds (oder der Mitgliederkategorie) der Gruppe – festgelegt wird.*
@@ -344,23 +344,24 @@ Anhang
 - *«Ein Rechtsträger ist ein «verbundener Rechtsträger» eines anderen Rechtsträgers, wenn (i) einer der beiden Rechtsträger den anderen beherrscht, (ii) die beiden Rechtsträger der gleichen Beherrschung unterliegen oder (iii) die beiden Rechtsträger Investmentunternehmen im Sinne des Unterabschnitts A Nummer 6 Buchstabe b sind, eine gemeinsame Geschäftsleitung haben und diese Geschäftsleitung die Sorgfaltspflichten solcher Investmentunternehmen einhält. Für diesen Zweck umfasst Beherrschung unmittelbares oder mittelbares Eigentum an mehr als 50 Prozent der Stimmrechte und des Wertes eines Rechtsträgers.»*
 
 [^1]: SR 653.1
-[^2]: Aufgehoben durch Ziff. I der V vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4333).
+[^2]: Aufgehoben durch Ziff. I der V vom 7. November 2018, mit Wirkung seit 1. Januar 2019 (AS 2018 4333).
 [^3]: SR 951.31
 [^4]: SR 958.1
-[^5]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5251).
+[^5]: Aufgehoben durch Ziff. I der V vom 11. November 2020, mit Wirkung seit 1. Januar 2021 (AS 2020 5251).
 [^6]: SR 0.672.933.63
-[^7]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5251).
+[^7]: Fassung gemäss Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5251).
 [^8]: SR 211.432.1
 [^9]: SR 210
 [^10]: SR 210
-[^11]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5251).
-[^12]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5251).
+[^11]: Fassung gemäss Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5251).
+[^12]: Aufgehoben durch Ziff. I der V vom 11. November 2020, mit Wirkung seit 1. Januar 2021 (AS 2020 5251).
 [^13]: SR 642.11
 [^14]: SR 961.011
-[^15]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5251).
-[^16]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5251).
-[^17]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5251).
-[^18]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5251).
-[^19]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5251).
-[^20]: SR 0.653.1
-[^21]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5251).
+[^15]: Fassung gemäss Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5251).
+[^16]: Aufgehoben durch Ziff. I der V vom 11. November 2020, mit Wirkung seit 1. Januar 2021 (AS 2020 5251).
+[^17]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5251).
+[^18]: Ausdruck gemäss Anhang Ziff. II 25 der V vom 17. November 2021, in Kraft seit 1. Januar 2022 (AS 2021 800).
+[^19]: Fassung gemäss Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5251).
+[^20]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5251).
+[^21]: SR 0.653.1
+[^22]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5251).
