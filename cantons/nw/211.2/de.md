@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.2"
 title: "Gesetz zum Schutz der Persönlichkeit"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.2/versions/835/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.2/versions/959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13428"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zum Schutz der Persönlichkeit \*
 
 (Persönlichkeitsschutzgesetz, PSchG)
 
-vom 25.06.2008 (Stand 01.01.2016)
+vom 25.06.2008 (Stand 01.01.2022)
 
 Der Landrat von Nidwalden,
 
@@ -47,6 +47,10 @@ beschliesst:
 ###### Art. 4 Kantonspolizei
 
 <sup>1</sup> Die Kantonspolizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b Abs. 4 ZGB[^4].
+
+###### Art. 4a \* Amt
+
+<sup>1</sup> Das Amt ist zuständig für den Vollzug einer gerichtlich angeordneten elektronischen Überwachung. Es kann mit Dritten zusammenarbeiten.
 
 # 3 Verfahren
 
@@ -132,6 +136,28 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 <sup>3</sup> Nach Eingang der Mitteilung kontaktiert die Beratungsstelle umgehend je die betroffenen Personen. Lehnen die kontaktierten Personen eine Beratung ab, werden die übermittelten Unterlagen vernichtet.
 
+## 3.4 Elektronische Überwachung \*
+
+###### Art. 15a \* Anordnung
+
+<sup>1</sup> Das Gericht prüft vor Anordnung einer elektronischen Überwachung gemäss Art. 28c ZGB[^8] zusammen mit dem Amt deren Vollziehbarkeit.
+
+<sup>2</sup> Die angeordneten Überwachungsmassnahmen ergehen unter der Strafandrohung gemäss Art. 292 StGB[^9].
+
+<sup>3</sup> Das Gericht stellt dem Amt und der Polizei den rechtskräftigen Anordnungsentscheid zu.
+
+###### Art. 15b \* Meldepflichten bei Verstössen
+
+<sup>1</sup> Das Amt teilt dem die elektronische Überwachung anordnenden Gericht die Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGBB[^10]. beziehungsweise gegen angeordnete Überwachungsmassnahmen gemäss Art. 28c ZGB spätestens am ersten Werktag nach Kenntnisnahme mit.
+
+<sup>2</sup> Das Gericht bringt diese Verstösse bei der Strafverfolgungsbehörde zur Anzeige. Es informiert die Parteien und die Polizei darüber.
+
+###### Art. 15c \* Datenschutz
+
+<sup>1</sup> Die aufgezeichneten Daten über die beteiligten Personen dürfen nur zur Durchsetzung der angeordneten Verbote verwendet werden.
+
+<sup>2</sup> Das Amt sorgt dafür, dass die Daten spätestens zwölf Monate nach Abschluss der angeordneten Überwachungsmassnahme gelöscht werden.
+
 # 4 Beratungsstellen
 
 ###### Art. 16 Bezeichnung
@@ -158,7 +184,7 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 ###### Art. 20 Gerichtsverfahren
 
-<sup>1</sup> Die Verlegung und Bemessung der Prozesskosten richten sich nach Massgabe der ZPO[^8] und dem Prozesskostengesetz[^9]. \*
+<sup>1</sup> Die Verlegung und Bemessung der Prozesskosten richten sich nach Massgabe der ZPO[^11] und dem Prozesskostengesetz[^12]. \*
 
 <sup>2</sup> Das Verfahren nach Art. 10 ist kostenpflichtig. Es besteht keine Kostenvorschusspflicht.
 
@@ -172,7 +198,7 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung vom 29. November 1985 zur Bundesgesetzgebung über den Persönlichkeitsschutz[^10].
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung vom 29. November 1985 zur Bundesgesetzgebung über den Persönlichkeitsschutz[^13].
 
 ###### Art. 23 Inkrafttreten
 
@@ -180,7 +206,7 @@ Die Polizei nimmt der ausgewiesenen Person alle Schlüssel zur Wohnung oder zum 
 
 <sup>2</sup> Es bedarf im Rahmen von Art. 52 Abs. 4 des Schlusstitels zum Zivilgesetzbuch der Genehmigung durch den Bund.
 
-<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^11] fest.
+<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^14] fest.
 
 A 2008, 1421, 1845
 
@@ -203,6 +229,11 @@ A 2008, 1421, 1845
 | 14.12.2011 | 01.01.2013 | Art. 13 | totalrevidiert | A 2011, 1743; A 2012, 558 |
 | 27.05.2015 | 01.01.2016 | Art. 10 Abs. 2 | geändert | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 10 Abs. 3 | geändert | A 2015, 881, 1338 |
+| 29.09.2021 | 01.01.2022 | Art. 4a | eingefügt | A 2021, 1786, 2311 |
+| 29.09.2021 | 01.01.2022 | Titel 3.4 | eingefügt | A 2021, 1786, 2311 |
+| 29.09.2021 | 01.01.2022 | Art. 15a | eingefügt | A 2021, 1786, 2311 |
+| 29.09.2021 | 01.01.2022 | Art. 15b | eingefügt | A 2021, 1786, 2311 |
+| 29.09.2021 | 01.01.2022 | Art. 15c | eingefügt | A 2021, 1786, 2311 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -212,6 +243,7 @@ A 2008, 1421, 1845
 | Erlasstitel | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 | Art. 2 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 3 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
+| Art. 4a | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
 | Art. 5 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 6 | 09.06.2010 | 01.01.2011 | aufgehoben | A 2010, 1031, 1575 |
 | Art. 7 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
@@ -222,6 +254,10 @@ A 2008, 1421, 1845
 | Art. 13 | 14.12.2011 | 01.01.2013 | totalrevidiert | A 2011, 1743; A 2012, 558 |
 | Art. 14 | 09.06.2010 | 01.01.2011 | totalrevidiert | A 2010, 1031, 1575 |
 | Art. 15 Abs. 2 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Titel 3.4 | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
+| Art. 15a | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
+| Art. 15b | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
+| Art. 15c | 29.09.2021 | 01.01.2022 | eingefügt | A 2021, 1786, 2311 |
 | Art. 20 Abs. 1 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 
 [^1]: SR 210
@@ -231,7 +267,10 @@ A 2008, 1421, 1845
 [^5]: SR 272
 [^6]: SR 210
 [^7]: SR 311.0
-[^8]: SR 272
-[^9]: NG 261.2
-[^10]: A 1985, 1291
-[^11]: Datum des Inkrafttretens: 1. Oktober 2008; vom Bund genehmigt am 23. September 2008
+[^8]: SR 210
+[^9]: SR 311.0
+[^10]: SR 210
+[^11]: SR 272
+[^12]: NG 261.2
+[^13]: A 1985, 1291
+[^14]: Datum des Inkrafttretens: 1. Oktober 2008; vom Bund genehmigt am 23. September 2008
