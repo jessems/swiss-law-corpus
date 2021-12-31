@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Ordnungsbussengesetz vom 18. März 2016 (OBG)"
 short: "OBG"
 lang: "de"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20211218-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussengesetz
 
 (OBG)
 
-vom 18. März 2016 (Stand am 18. Dezember 2021)
+vom 18. März 2016 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -50,11 +50,11 @@ Mit Ordnungsbusse wird in einem vereinfachten Verfahren (Ordnungsbussenverfahren
   - 15. Jagdgesetz vom 20. Juni 1986[^20],
   - 16. Bundesgesetz vom 21. Juni 1991[^21] über die Fischerei,
   - 17. Bundesgesetz vom 23. März 2001[^22] über das Gewerbe der Reisenden; oder
-- b. in einer Verordnung aufgeführt ist, die sich auf ein Gesetz nach Buchstabe a Ziffern 1–9 und 11–17 stützt; davon ausgenommen ist Artikel 3*c*Absatz 2 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^23].[^24]
+- b. in einer Verordnung aufgeführt ist, die sich auf ein Gesetz nach Buchstabe a Ziffern 1–9 und 11–17 stützt; ….[^23]
 
 <sup>2</sup> Das Ordnungsbussenverfahren ist nur anwendbar, wenn der betreffende Übertretungstatbestand in den Listen nach Artikel 15 aufgeführt ist.
 
-<sup>3</sup> Es ist nicht anwendbar bei Übertretungen, die nach dem Bundesgesetz vom 22. März 1974[^25] über das Verwaltungsstrafrecht verfolgt und beurteilt werden.
+<sup>3</sup> Es ist nicht anwendbar bei Übertretungen, die nach dem Bundesgesetz vom 22. März 1974[^24] über das Verwaltungsstrafrecht verfolgt und beurteilt werden.
 
 <sup>4</sup> Die Ordnungsbusse beträgt höchstens 300 Franken.
 
@@ -64,7 +64,7 @@ Mit Ordnungsbusse wird in einem vereinfachten Verfahren (Ordnungsbussenverfahren
 
 <sup>1</sup> Ordnungsbussen werden erhoben von Polizeiorganen und Behörden, die für den Vollzug der Gesetze nach Artikel 1 Absatz 1 Buchstabe a und der gestützt darauf erlassenen Verordnungen zuständig sind. Die Kantone bezeichnen die zur Erhebung von Ordnungsbussen zuständigen Organe.
 
-<sup>2</sup> Soweit das Bundesrecht der Eidgenössischen Zollverwaltung (EZV) Kontrollkompetenzen in den Bereichen nach Artikel 1 Absatz 1 Buchstabe a zuweist, ist die EZV ermächtigt, bei Widerhandlungen Ordnungsbussen zu erheben. Sie überweist die Sache an die zuständige Strafverfolgungsbehörde, wenn die Ordnungsbusse nicht sofort bezahlt wird.
+<sup>2</sup> Soweit das Bundesrecht dem Bundesamt für Zoll und Grenzsicherheit (BAZG) Kontrollkompetenzen in den Bereichen nach Artikel 1 Absatz 1 Buchstabe a zuweist, ist das BAZG ermächtigt, bei Widerhandlungen Ordnungsbussen zu erheben. Es überweist die Sache an die zuständige Strafverfolgungsbehörde, wenn die Ordnungsbusse nicht sofort bezahlt wird.[^25]
 
 <sup>3</sup> Die Vertreterin oder der Vertreter des zuständigen Organs muss sich gegenüber der beschuldigten Person entsprechend ausweisen.
 
@@ -245,9 +245,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^20]: SR 922.0
 [^21]: SR 923.0
 [^22]: SR 943.1
-[^23]: SR 818.101.26
-[^24]: Zweiter Teilsatz eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^25]: SR 313.0
+[^23]: Zweiter Teilsatz eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^24]: SR 313.0
+[^25]: Fassung gemäss Ziff. I 7 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^26]: SR 741.01
 [^27]: SR 941.20
 [^28]: SR 812.121
@@ -259,5 +259,5 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^34]: SR 817.0; BBl 2014 5079
 [^35]: Text eingefügt hiervor.
 [^36]: V vom 16. Jan. 2019 (AS 2019 527)
-[^37]: [AS 1972 734, 1996 1075, 2006 3545 Art. 44 Ziff. 4, 2012 6291 Ziff. II, 2013 4669]
+[^37]: [AS 1972 734; 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291 Ziff. II; 2013 4669]
 [^38]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
