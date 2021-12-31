@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsgesetz, FZG)"
 short: "FZG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20220101-de-xml-8.xml"
 format: "akn"
 ---
 
 831.42
 
-Bundesgesetz <br>über die Freizügigkeit in der beruflichen Alters-, <br>Hinterlassenen- und Invalidenvorsorge
+Bundesgesetz <br>über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
 
 (Freizügigkeitsgesetz, FZG)
 
-vom 17. Dezember 1993 (Stand am 1. Januar 2021)
+vom 17. Dezember 1993 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -34,7 +34,7 @@ beschliesst:
 
 <sup>3</sup> Es ist sinngemäss anwendbar auf Ruhegehaltsordnungen, nach denen die Versicherten im Vorsorgefall Anspruch auf Leistungen haben.
 
-# 2. Abschnitt: Rechte und Pflichten der Vorsorgeeinrichtung bei Austritt<br>von Versicherten
+# 2. Abschnitt: Rechte und Pflichten der Vorsorgeeinrichtung bei Austritt von Versicherten
 
 ###### Art. 2 Austrittsleistung
 
@@ -95,7 +95,7 @@ Versicherte können die Barauszahlung der Austrittsleistung verlangen, wenn:
 
 <sup>2</sup> Haben Versicherte infolge einer Leistungsverbesserung Erhöhungsbeiträge zu entrichten, so ist die Austrittsleistung aufgrund der verbesserten Leistungen zu berechnen. Die noch nicht beglichenen Erhöhungsbeiträge können jedoch von der Austrittsleistung abgezogen werden.
 
-###### Art. 7 Vom Arbeitgeber oder von der Arbeitgeberin übernommene <br>Eintrittsleistung
+###### Art. 7 Vom Arbeitgeber oder von der Arbeitgeberin übernommene Eintrittsleistung
 
 <sup>1</sup> Hat der Arbeitgeber oder die Arbeitgeberin die Eintrittsleistung von Versicherten ganz oder teilweise übernommen, so kann die Vorsorgeeinrichtung den entsprechenden Betrag von der Austrittsleistung abziehen.
 
@@ -107,7 +107,7 @@ Versicherte können die Barauszahlung der Austrittsleistung verlangen, wenn:
 
 <sup>2</sup> Die Vorsorgeeinrichtung muss die Versicherten auf alle gesetzlich und reglementarisch vorgesehenen Möglichkeiten der Erhaltung des Vorsorgeschutzes hinweisen; namentlich hat sie die Versicherten darauf aufmerksam zu machen, wie diese den Vorsorgeschutz für den Todes- und Invaliditätsfall beibehalten können.
 
-# 3. Abschnitt: Rechte und Pflichten der Vorsorgeeinrichtung bei Eintritt <br>der Versicherten
+# 3. Abschnitt: Rechte und Pflichten der Vorsorgeeinrichtung bei Eintritt der Versicherten
 
 ###### Art. 9 Aufnahme in die reglementarischen Leistungen
 
@@ -167,9 +167,7 @@ Versicherte können die Barauszahlung der Austrittsleistung verlangen, wenn:
 
 <sup>2</sup> Die erworbenen Leistungen werden wie folgt berechnet:
 
-| versicherte Leistungen × | anrechenbare Versicherungsdauer |
-|---|---|
-|  | mögliche Versicherungsdauer |
+[Bild]
 
 <sup>3</sup> Die versicherten Leistungen sind im Reglement niedergelegt. Sie bestimmen sich aufgrund der möglichen Versicherungsdauer. Temporäre Leistungen gemäss Artikel 17 Absatz 2 können bei der Barwertbestimmung weggelassen werden, wenn sie nicht nach dem Deckungskapitalverfahren finanziert werden.
 
@@ -307,7 +305,7 @@ Für die Berechnung der Austrittsleistung im Zeitpunkt der Eheschliessung anhand
 
 Die Bestimmungen über die Scheidung sind bei gerichtlicher Auflösung einer eingetragenen Partnerschaft sinngemäss anwendbar.
 
-# 6. Abschnitt: Information der Versicherten und Dokumentation im Hinblick <br>auf eine Scheidung[^57]
+# 6. Abschnitt: Information der Versicherten und Dokumentation im Hinblick auf eine Scheidung[^57]
 
 ###### Art. 24
 
@@ -324,20 +322,20 @@ Im Falle der Ehescheidung oder gerichtlichen Auflösung einer eingetragenen Part
 
 <sup>4</sup> Der Bundesrat regelt die weiteren Informationspflichten.[^63]
 
-# 6a. Abschnitt:[^64] Meldepflichten, Zentralstelle 2. Säule
+# 6a. Abschnitt:[^64] Meldepflichten, Zentralstelle 2. Säule, Massnahmen bei Vernachlässigung der Unterhaltspflicht[^65]
 
-###### Art. 24a[^65] Meldepflicht der Einrichtungen
+###### Art. 24a[^66] Meldepflicht der Einrichtungen
 
 Vorsorgeeinrichtungen und Einrichtungen, welche Freizügigkeitskonten oder ‑policen führen, melden der Zentralstelle 2. Säule jährlich bis Ende Januar alle Personen, für die im Dezember des Vorjahres ein Guthaben geführt wurde.
 
-###### Art. 24b[^66]
+###### Art. 24b[^67]
 
 ###### Art. 24c Umfang der Meldepflicht
 
 Die Meldung umfasst:
 
 - a. Name und Vorname des Versicherten;
-- b. seine AHV-Versichertennummer;
+- b. seine AHV-Nummer[^68];
 - c. sein Geburtsdatum;
 - d. Name der Vorsorgeeinrichtung oder der Einrichtung, welche die Freizügigkeitskonten oder ‑policen führt.
 
@@ -371,42 +369,64 @@ Das zuständige Bundesamt kann technische Weisungen erlassen. Diese sind verbind
 
 ###### Art. 24f Aktenaufbewahrung
 
-Die Zentralstelle 2. Säule bewahrt die Meldungen auf. Die Aufbewahrungspflicht erlischt mit Ablauf von zehn Jahren, nachdem der Versicherte das Rentenalter im Sinne von Artikel 13 Absatz 1 BVG[^67] erreicht hat.
+Die Zentralstelle 2. Säule bewahrt die Meldungen auf. Die Aufbewahrungspflicht erlischt mit Ablauf von zehn Jahren, nachdem der Versicherte das Rentenalter im Sinne von Artikel 13 Absatz 1 BVG[^69] erreicht hat.
 
-# 6b. Abschnitt:[^68] Verjährung von Ansprüchen und Aufbewahrung <br>von Vorsorgeunterlagen
+###### Art. 24f<sup>bis</sup>[^70] Massnahmen bei Vernachlässigung der Unterhaltspflicht
+
+<sup>1</sup> Befindet sich eine versicherte Person mit regelmässig zu erbringenden Unterhaltszahlungen im Umfang von mindestens vier monatlichen Zahlungen in Verzug, so kann die vom kantonalen Recht bezeichnete Fachstelle nach den Artikeln 131 Absatz 1 und 290 ZGB[^71] dies der Freizügigkeitseinrichtung melden.
+
+<sup>2</sup> Im Freizügigkeitsfall muss die bisherige Vorsorge- oder Freizügigkeitseinrichtung die Meldung der Fachstelle an die neue Vorsorge- oder Freizügigkeitseinrichtung weiterleiten. Trifft die Meldung ein, nachdem die Austrittsleistung überwiesen wurde, so muss sie innert zehn Arbeitstagen an die neue Vorsorge- oder Freizügigkeitseinrichtung weitergeleitet werden.
+
+<sup>3</sup> Die Meldungen nach den Absätzen 1 und 2 entfalten ihre Wirkung mit Abschluss der Verarbeitung, spätestens jedoch fünf Arbeitstage nach ihrer Zustellung.
+
+<sup>4</sup>
+
+Die Freizügigkeitseinrichtung muss der Fachstelle den Eintritt der Fälligkeit folgender Ansprüche der ihr gemeldeten Versicherten unverzüglich melden:
+
+- a. Auszahlung der Leistung als einmalige Kapitalabfindung in der Höhe von mindestens 1000 Franken;
+- b. Barauszahlung nach Artikel 5 in der Höhe von mindestens 1000 Franken;
+- c. Vorbezug zur Wohneigentumsförderung nach Artikel 30*c* BVG[^72].
+
+<sup>5</sup> Sie muss der Fachstelle auch die Verpfändung von Vorsorgeguthaben dieser Versicherten nach Artikel 30*b* BVG sowie die Pfandverwertung dieses Guthabens melden.
+
+<sup>6</sup> Die Meldungen nach den Absätzen 1, 4 und 5 haben schriftlich durch eingeschriebene Postsendung oder auf andere Weise gegen Empfangsbestätigung zu erfolgen.
+
+<sup>7</sup> Die Freizügigkeitseinrichtung darf eine Überweisung nach Absatz 4 frühestens 30 Tage nach Zustellung der Meldung an die Fachstelle vornehmen.
+
+# 6b. Abschnitt:[^73] Verjährung von Ansprüchen und Aufbewahrung von Vorsorgeunterlagen
 
 ###### Art. 24g
 
-Für die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen gilt Artikel 41 BVG[^69] sinngemäss.
+Für die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen gilt Artikel 41 BVG[^74] sinngemäss.
 
-# 7. Abschnitt: Anwendbarkeit des BVG[^70]
+# 7. Abschnitt: Anwendbarkeit des BVG[^75]
 
-###### Art. 25[^71] Grundsatz
+###### Art. 25[^76] Grundsatz
 
-Die Bestimmungen des BVG[^72] betreffend die systematische Verwendung der Versichertennummer der AHV, die Rechtspflege, das Bearbeiten und die Bekanntgabe von Personendaten, die Akteneinsicht, die Schweigepflicht sowie die Amts- und Verwaltungshilfe sind sinngemäss anwendbar.
+Die Bestimmungen des BVG[^77] betreffend die systematische Verwendung der AHV-Nummer, die Rechtspflege, das Bearbeiten und die Bekanntgabe von Personendaten, die Akteneinsicht, die Schweigepflicht sowie die Amts- und Verwaltungshilfe sind sinngemäss anwendbar.
 
-###### Art. 25a[^73] Verfahren bei Scheidung
+###### Art. 25a[^78] Verfahren bei Scheidung
 
-<sup>1</sup> Kann im Scheidungsverfahren nicht nach Artikel 280 oder 281 ZPO[^74] über den Vorsorgeausgleich entschieden werden, so führt das am Ort der Scheidung nach Artikel 73 Absatz 1 BVG[^75] zuständige Gericht gestützt auf den vom Scheidungsgericht bestimmten Teilungsschlüssel die Teilung von Amtes wegen durch, nachdem ihm die Streitsache überwiesen worden ist (Art. 281 Abs. 3 ZPO). Bei einem Verfahren um Ergänzung eines ausländischen Scheidungsurteils gilt als Ort der Scheidung der Ort des Ergänzungsverfahrens (Art. 64 des BG vom 18. Dez. 1987[^76] über das Internationale Privatrecht).[^77]
+<sup>1</sup> Kann im Scheidungsverfahren nicht nach Artikel 280 oder 281 ZPO[^79] über den Vorsorgeausgleich entschieden werden, so führt das am Ort der Scheidung nach Artikel 73 Absatz 1 BVG[^80] zuständige Gericht gestützt auf den vom Scheidungsgericht bestimmten Teilungsschlüssel die Teilung von Amtes wegen durch, nachdem ihm die Streitsache überwiesen worden ist (Art. 281 Abs. 3 ZPO). Bei einem Verfahren um Ergänzung eines ausländischen Scheidungsurteils gilt als Ort der Scheidung der Ort des Ergänzungsverfahrens (Art. 64 des BG vom 18. Dez. 1987[^81] über das Internationale Privatrecht).[^82]
 
 <sup>2</sup> Die Ehegatten und die Einrichtungen der beruflichen Vorsorge haben in diesem Verfahren Parteistellung. Das Gericht setzt ihnen eine angemessene Frist, um Anträge zu stellen.
 
-# 8. Abschnitt:[^78] Internationale Koordination[^79]
+# 8. Abschnitt:[^83] Internationale Koordination[^84]
 
-###### Art. 25b[^80] Geltungsbereich
+###### Art. 25b[^85] Geltungsbereich
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^81] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^86] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^82];
-- b. Verordnung (EG) Nr. 987/2009[^83];
-- c. Verordnung (EWG) Nr. 1408/71[^84];
-- d. Verordnung (EWG) Nr. 574/72[^85].
+- a. Verordnung (EG) Nr. 883/2004[^87];
+- b. Verordnung (EG) Nr. 987/2009[^88];
+- c. Verordnung (EWG) Nr. 1408/71[^89];
+- d. Verordnung (EWG) Nr. 574/72[^90].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^86] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^91] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -419,40 +439,40 @@ In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit d
 
 ###### Art. 25c Gleichbehandlung
 
-<sup>1</sup> Personen, die in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen und für die Artikel 25*b* Absatz 1 gilt, haben, soweit das Freizügigkeitsabkommen[^87] nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
+<sup>1</sup> Personen, die in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen und für die Artikel 25*b* Absatz 1 gilt, haben, soweit das Freizügigkeitsabkommen[^92] nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
 
-<sup>2</sup> Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und für die Artikel 25*b* Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen[^88] nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
+<sup>2</sup> Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und für die Artikel 25*b* Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen[^93] nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
 
 ###### Art. 25d Verbot von Wohnortsklauseln
 
 Der Anspruch auf Geldleistungen, der nach diesem Gesetz besteht, darf:
 
-- a. soweit das Freizügigkeitsabkommen[^89] nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnt;
-- b. soweit das revidierte EFTA-Abkommen[^90] nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet von Island, Liechtenstein oder Norwegen wohnt.
+- a. soweit das Freizügigkeitsabkommen[^94] nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnt;
+- b. soweit das revidierte EFTA-Abkommen[^95] nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet von Island, Liechtenstein oder Norwegen wohnt.
 
 ###### Art. 25e Leistungsberechnung
 
 Leistungsansprüche im Anwendungsbereich dieses Gesetzes werden ausschliesslich auf Grund der Bestimmungen dieses Gesetzes festgestellt.
 
-###### Art. 25f Einschränkung von Barauszahlungen in die Mitgliedstaaten <br>der Europäischen Gemeinschaft, nach Island, Liechtenstein oder Norwegen
+###### Art. 25f Einschränkung von Barauszahlungen in die Mitgliedstaaten der Europäischen Gemeinschaft, nach Island, Liechtenstein oder Norwegen
 
 <sup>1</sup>
 
-Versicherte können die Barauszahlung nach Artikel 5 Absatz 1 Buchstabe a im Umfang des bis zum Austritt aus der Vorsorgeeinrichtung erworbenen Altersguthabens nach Artikel 15 BVG[^91] nicht verlangen, wenn sie:
+Versicherte können die Barauszahlung nach Artikel 5 Absatz 1 Buchstabe a im Umfang des bis zum Austritt aus der Vorsorgeeinrichtung erworbenen Altersguthabens nach Artikel 15 BVG[^96] nicht verlangen, wenn sie:
 
 - a. nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen Gemeinschaft für die Risiken Alter, Tod und Invalidität weiterhin obligatorisch versichert sind;
 - b. nach den isländischen oder norwegischen Rechtsvorschriften für die Risiken Alter, Tod und Invalidität weiterhin obligatorisch versichert sind;
 - c. in Liechtenstein wohnen.
 
-<sup>2</sup> Absatz 1 Buchstabe a tritt fünf Jahre nach Inkrafttreten des Freizügigkeitsabkommens[^92] in Kraft.
+<sup>2</sup> Absatz 1 Buchstabe a tritt fünf Jahre nach Inkrafttreten des Freizügigkeitsabkommens[^97] in Kraft.
 
-<sup>3</sup> Absatz 1 Buchstabe b tritt fünf Jahre nach Inkrafttreten des revidierten EFTA-Abkommens[^93] in Kraft.
+<sup>3</sup> Absatz 1 Buchstabe b tritt fünf Jahre nach Inkrafttreten des revidierten EFTA-Abkommens[^98] in Kraft.
 
-###### Art. 25g[^94] Anwendbarkeit des ATSG
+###### Art. 25g[^99] Anwendbarkeit des ATSG
 
-Die Artikel 32 Absatz 3 und 75*a*–75*c* des Bundesgesetzes vom 6. Oktober 2000[^95] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind auf die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge anwendbar.
+Die Artikel 32 Absatz 3 und 75*a*–75*c* des Bundesgesetzes vom 6. Oktober 2000[^100] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind auf die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge anwendbar.
 
-# 9. Abschnitt:[^96] Schlussbestimmungen
+# 9. Abschnitt:[^101] Schlussbestimmungen
 
 ###### Art. 26 Vollzug
 
@@ -460,13 +480,13 @@ Die Artikel 32 Absatz 3 und 75*a*–75*c* des Bundesgesetzes vom 6. Oktober 2000
 
 <sup>2</sup> Er setzt den Verzugszinssatz fest und bestimmt einen Zinsrahmen für den technischen Zinssatz von mindestens einem Prozent. Bei der Bestimmung des Zinsrahmens sind die tatsächlich verwendeten technischen Zinssätze zu berücksichtigen.
 
-<sup>3</sup> Der Bundesrat bestimmt den Zinssatz, zu dem die im Zeitpunkt der Eheschliessung erworbenen Austritts- und Freizügigkeitsleistungen und die Einmaleinlagen für die Berechnung der aufzuteilenden Austrittsleistungen nach Artikel 22*a* aufgezinst werden.[^97]
+<sup>3</sup> Der Bundesrat bestimmt den Zinssatz, zu dem die im Zeitpunkt der Eheschliessung erworbenen Austritts- und Freizügigkeitsleistungen und die Einmaleinlagen für die Berechnung der aufzuteilenden Austrittsleistungen nach Artikel 22*a* aufgezinst werden.[^102]
 
 ###### Art. 27 Übergangsbestimmungen
 
 <sup>1</sup> Die Eintritts- und die Austrittsleistung berechnen sich nach dem Recht, das zum Zeitpunkt des Eintritts in eine Vorsorgeeinrichtung beziehungsweise des Austritts aus einer solchen gilt.
 
-<sup>2</sup> und <sup>3</sup> ...[^98]
+<sup>2</sup> und <sup>3</sup> ...[^103]
 
 ###### Art. 28 Referendum und Inkrafttreten
 
@@ -474,31 +494,31 @@ Die Artikel 32 Absatz 3 und 75*a*–75*c* des Bundesgesetzes vom 6. Oktober 2000
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1995[^99]
+Datum des Inkrafttretens: 1. Januar 1995[^104]
 
-# Schlussbestimmung der Änderung vom 18. Dez. 1998[^100]
+# Schlussbestimmung der Änderung vom 18. Dez. 1998[^105]
 
 Die Artikel 24*a* und 24*b* des Freizügigkeitsgesetzes vom 17. Dezember 1993 gelten sinngemäss für Vorsorgeeinrichtungen, die Vorsorge- oder Freizügigkeitsguthaben führen, welche aus der Zeit vor dem Inkrafttreten dieser Änderung des Freizügigkeitsgesetzes stammen.
 
-# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^101]
+# Schlussbestimmungen der Änderung vom 14. Dezember 2001[^106]
 
-<sup>1</sup> Artikel 5*a* Buchstaben a und b Ziffer 1 tritt fünf Jahre nach Inkrafttreten des Freizügigkeitsabkommens[^102] in Kraft.
+<sup>1</sup> Artikel 5*a* Buchstaben a und b Ziffer 1 tritt fünf Jahre nach Inkrafttreten des Freizügigkeitsabkommens[^107] in Kraft.
 
-<sup>2</sup> Artikel 5*a* Buchstaben a und b Ziffer 2 tritt fünf Jahre nach Inkrafttreten des revidierten EFTA-Abkommens[^103] in Kraft.
+<sup>2</sup> Artikel 5*a* Buchstaben a und b Ziffer 2 tritt fünf Jahre nach Inkrafttreten des revidierten EFTA-Abkommens[^108] in Kraft.
 
 Anhang
 
 # Änderung des bisherigen Rechts
 
-...[^104]
+...[^109]
 
-[^1]: [BS 1 3; AS 1973 429]. Den genannten Bestimmungen entsprechen heute die Art. 111–113 und 122 der BV vom 18. April 1999 (SR 101).¶
+[^1]: [BS 1 3; AS 1973 429]. Den genannten Bestimmungen entsprechen heute die Art. 111–113 und 122 der BV vom 18. April 1999 (SR 101).
 [^2]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2693; BBl 2000 255).
 [^3]: BBl 1992 III 533
 [^4]: SR 831.40
-[^5]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5187; BBl 2009 1101 1109).
+[^5]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5187; BBl 2009 1101, 1109).
 [^6]: Eingefügt durch Anhang Ziff. 7 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^7]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5187; BBl 2009 1101 1109).
+[^7]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5187; BBl 2009 1101, 1109).
 [^8]: Eingefügt durch Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
 [^9]: SR 831.40
 [^10]: Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -555,44 +575,49 @@ Anhang
 [^61]: SR 831.40
 [^62]: Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1). Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^63]: Eingefügt durch Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^64]: Eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit. 1. Mai 1999 (AS 1999 1384; BBl 1998 5569).
-[^65]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^66]: Aufgehoben durch Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), mit Wirkung seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^67]: SR 831.40
-[^68]: Eingefügt durch Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
+[^64]: Eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999 (AS 1999 1384; BBl 1998 5569).
+[^65]: Fassung gemäss Anhang Ziff. 4 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2022 (AS 2015 4299; 2020 5; BBl 2014 529).
+[^66]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^67]: Aufgehoben durch Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), mit Wirkung seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^68]: Ausdruck gemäss Anhang Ziff. 30 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^69]: SR 831.40
-[^70]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2693; BBl 2000 255).
-[^71]: Fassung gemäss Anhang Ziff. 10 des BG vom 23. Juni 2006 (Neue AHV-Versicherten-nummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^70]: Eingefügt durch Anhang Ziff. 4 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2022 (AS 2015 4299, 5017; 2020 5; BBl 2014 529).
+[^71]: SR 210
 [^72]: SR 831.40
-[^73]: Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^74]: SR 272
-[^75]: SR 831.40
-[^76]: SR 291
-[^77]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^78]: Eingefügt durch Ziff. I 8 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-[^79]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^80]: Fassung gemäss Anhang Ziff. 5 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
-[^81]: SR 0.142.112.681
-[^82]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, (SR 0.831.109.268.1).
-[^83]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit, (SR 0.831.109.268.11).
-[^84]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^85]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^86]: SR 0.632.31
-[^87]: SR 0.142.112.681
-[^88]: SR 0.632.31
-[^89]: SR 0.142.112.681
-[^90]: SR 0.632.31
-[^91]: SR 831.40
+[^73]: Eingefügt durch Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
+[^74]: SR 831.40
+[^75]: Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2693; BBl 2000 255).
+[^76]: Fassung gemäss Anhang Ziff. 10 des BG vom 23. Juni 2006 (Neue AHV-Versicherten-nummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^77]: SR 831.40
+[^78]: Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^79]: SR 272
+[^80]: SR 831.40
+[^81]: SR 291
+[^82]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^83]: Eingefügt durch Ziff. I 8 des BG vom 8. Okt. 1999 zum Abk. zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
+[^84]: Fassung gemäss Anhang Ziff. 5 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^85]: Fassung gemäss Anhang Ziff. 5 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
+[^86]: SR 0.142.112.681
+[^87]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit, (SR 0.831.109.268.1).
+[^88]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit, (SR 0.831.109.268.11).
+[^89]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121; 2008 4219, 4273; 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^90]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909; 2008 4273; 2009 621, 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^91]: SR 0.632.31
 [^92]: SR 0.142.112.681
 [^93]: SR 0.632.31
-[^94]: Eingefügt durch Anhang Ziff. 5 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^95]: SR 830.1
-[^96]: Ursprünglich 8. Abschn.
-[^97]: Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1). Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^98]: Aufgehoben durch Ziff. II 42 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^99]: BRB vom 3. Okt. 1994
-[^100]: AS 1999 1384; BBl 1998 5569
-[^101]: AS 2002 685; BBl 2001 4963
-[^102]: SR 0.142.112.681
-[^103]: SR 0.632.31
-[^104]: Die Änderungen können unter AS 1994 2386 konsultiert werden.
+[^94]: SR 0.142.112.681
+[^95]: SR 0.632.31
+[^96]: SR 831.40
+[^97]: SR 0.142.112.681
+[^98]: SR 0.632.31
+[^99]: Eingefügt durch Anhang Ziff. 5 des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^100]: SR 830.1
+[^101]: Ursprünglich 8. Abschn.
+[^102]: Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1). Fassung gemäss Anhang Ziff. 5 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^103]: Aufgehoben durch Ziff. II 42 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^104]: BRB vom 3. Okt. 1994
+[^105]: AS 1999 1384; BBl 1998 5569
+[^106]: AS 2002 685; BBl 2001 4963
+[^107]: SR 0.142.112.681
+[^108]: SR 0.632.31
+[^109]: Die Änderungen können unter AS 1994 2386 konsultiert werden.
