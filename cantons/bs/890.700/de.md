@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.700"
 title: "Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/187312/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/240730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4685"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Harmonisierung von Sozialleistungen: Gesetz
 Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen
 Sozialleistungen
 (Harmonisierungsgesetz Sozialleistungen, SoHaG)
-Vom 25. Juni 2008 (Stand 1. Juli 2015)
+Vom 25. Juni 2008 (Stand 1. Januar 2022)
 Der Grosse Rat des Kantons Basel-Stadt,
 in Ausführung der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme
 in den Ratschlag des Regierungsrates Nr. 07.1592.01 vom 16. Oktober 2007 sowie in den Bericht der
@@ -25,21 +25,23 @@ beschliesst:
 
 I. Kapitel: Allgemeine Bestimmungen
 § 1
+1
 
 Zweck
 
-Dieses Gesetz bezweckt die Harmonisierung und Koordination folgender kantonaler und kommunaler bedarfsabhängiger Sozialleistungen:
+Dieses Gesetz regelt insbesondere die Grundsätze für *
 a)
 Alimentenbevorschussung 2);
-b) 3) …
+b) *
+…
 c)
-Mietzinsbeiträge 4);
-d) Prämienverbilligung 5);
-e)
-Betreuungsbeiträge/Tagesbetreuung 6) Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien 7) ;
+Mietzinsbeiträge 3);
+d)
+Prämienverbilligung 4);
+e) *
+Beiträge an die Tagesbetreuung 5), Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien 6) ;
 f)
 Leistungen, für welche einkommensabhängige Vergünstigungen gewährt werden.
-1
 
 Die Sozialleistungen gemäss Abs. 1 lit. a bis e werden nachfolgend als Leistungen, jene nach Abs. 1
 lit. f als Verbilligungen bezeichnet.
@@ -54,41 +56,34 @@ Gegenstand
 Dieses Gesetz regelt insbesondere die Grundsätze für
 a)
 die Definition der massgeblichen wirtschaftlichen Haushaltseinheit;
-b) die Zusammensetzung des massgeblichen Einkommens und die einheitliche Berechnung des
-anrechenbaren Einkommens;
+b)
+die Zusammensetzung des massgeblichen Einkommens und die einheitliche Berechnung
+des anrechenbaren Einkommens;
 c)
-die zentrale Datenbank, die Zugriffsrechte, die Schweigepflicht sowie das für die Datenbank
-zuständige Organ;
-d) das Verfahren;
+die zentrale Datenbank, die Zugriffsrechte, die Schweigepflicht sowie das für die Datenbank zuständige Organ;
+d)
+das Verfahren;
 e)
 den Datenschutz;
-8)
-f)
-die Bekanntgabe von Daten zu statistischen und weiteren nicht personenbezogenen Zwecken.
+f) *
+die Bekanntgabe von Daten zu statistischen und weiteren nicht personenbezogenen
+Zwecken.
 
 1)
 
 SG 111.100.
 Verordnung über das Inkasso und die Bevorschussung von Unterhaltsforderungen (Alimentenbevorschussungsverordnung, ABVV) vom 25. November 2008 (SG 212.200).
-§ 1 lit. b aufgehoben durch GRB vom 11. 1. 2012 (wirksam seit 26. 2. 2012; Geschäftsnr. 11.1785).
 Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern (Mietbeitragsgesetz, MBG) vom 21. November 1990 (SG 890.500).
 Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 (SG 834.400).
-Gesetz betreffend die Tagesbetreuung von Kindern vom 17. September 2003 (SG 815.100). Mit Änderung vom 17. 9. 2015 ist § 10 des Tagesbetreuungsgesetzes per 1. 1. 2016 aufgehoben worden. Diese Bestimmung war Grundlage für die Ausrichtung von Betreuungsbeiträgen, die somit
-seither nicht mehr ausgerichtet werden.
-Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien vom 25. Oktober 1988 (SG 212.470;
-Fussnote in der Fassung von § 27 Abs. 2 lit. q des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG
-212.400; Geschäftsnr. 11.0811).
-§ 2 lit. f in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäfts nr. 13.0634).
+Gesetz betreffend Tagesbetreuung von Kindern vom 8. Mai 2019 (SG 815.100).
+Verordnung über die Beiträge der Kinder, Jugendlichen und Eltern an die Kosten der Unterbringung von Kindern und Jugendlichen in Heimen
+und in Pflegefamilien (Kinderbetreuungsbeitragsverordnung, KBBV) vom 6. Dezember 2016 (SG 212.470)
 
 2)
 3)
 4)
 5)
 6)
-
-7)
-
-8)
 
 1
 
@@ -124,7 +119,8 @@ Vermögensanteile für die Berechnung des massgeblichen Einkommens gemäss § 6 
 Sie umfasst neben der antragstellenden Person:
 a)
 deren Ehegatten bzw. Ehegattin oder registrierten Partner bzw. registrierte Partnerin;
-b) deren Partner oder Partnerin einer gefestigten faktischen Lebensgemeinschaft;
+b)
+deren Partner oder Partnerin einer gefestigten faktischen Lebensgemeinschaft;
 c)
 minderjährige oder volljährige und in Erstausbildung stehende Kinder unter 25 Jahren.
 1
@@ -136,7 +132,8 @@ die Einzelheiten.
 Der Regierungsrat regelt
 a)
 wann eine faktische Lebensgemeinschaft als gefestigt gilt;
-b) welche weiteren Personen der Haushaltseinheit zuzurechnen sind;
+b)
+welche weiteren Personen der Haushaltseinheit zuzurechnen sind;
 c)
 Ausnahmen von der Zurechenbarkeit zur Haushaltseinheit.
 3
@@ -150,64 +147,66 @@ Das massgebliche Einkommen der Haushaltseinheit gemäss § 5 dieses Gesetzes set
 Das massgebliche Einkommen der Haushaltseinheit gemäss § 5 dieses Gesetzes beinhaltet
 a)
 für die Anspruchsermittlung auf Alimentenbevorschussung gemäss § 1 Abs. 1 lit. a dieses
-Gesetzes das anrechenbare Einkommen gemäss § 7 dieses Gesetzes. 9)
-b) 10) …
-c) 11) für die Anspruchsermittlung auf Mietzinsbeiträge gemäss § 1 Abs. 1 lit. c dieses Gesetzes
+Gesetzes das anrechenbare Einkommen gemäss § 7 dieses Gesetzes. 7)
+b) *
+…
+c) *
+für die Anspruchsermittlung auf Mietzinsbeiträge gemäss § 1 Abs. 1 lit. c dieses Gesetzes
 ca)
 das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
 cb)
 nach § 1 Abs. 1 lit. a dieses Gesetzes bezogene Leistungen.
 cc)
 Ausbildungsbeiträge nach dem Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 (nachfolgend Ausbildungsbeiträge).
+cd)
+Gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom 6. Oktober 2006 bezogene Ergänzungsleistungen
+(nachfolgend Ergänzungsleistungen) und gemäss dem Gesetz über die Einführung des
+Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen vom 11. November l987 bezogene Beihilfen (nachfolgend Beihilfen).
 1
 
-9)
-10)
-11)
+7)
 
 § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-§ 6 Abs. 2 lit. b aufgehoben durch GRB vom 11. 1. 2012 (wirksam seit 26. 2. 2012; Geschäftsnr. 11.1785).
-§ 6 Abs. 2 lit. c in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 26. 2. 2012; Geschäftsnr. 11.1785).
 
 2
 
 Harmonisierung von Sozialleistungen: Gesetz
 
+ce)
+
+d) *
+da)
+db)
+dc)
+dd)
+de)
+e) *
+
+ea)
+eb)
+ec)
+ed)
+ee)
+§ 7
+
 890.700
 
-cd)
-
-Gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom 6. Oktober 2006 bezogene Ergänzungsleistungen
-(nachfolgend Ergänzungsleistungen) und gemäss dem Gesetz über die Einführung des
-Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen vom 11. November l987 bezogene Beihilfen (nachfolgend Beihilfen).
-ce)
 Mietzinsbeiträge gemäss Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober
 1974 und dem Bundesgesetz über die Förderung von preisgünstigem Wohnraum vom
 21. März 2003 (nachfolgend Mietzinsbeiträge des Bundes).
-d) 12) für die Anspruchsermittlung auf Prämienverbilligung gemäss § 1 Abs. 1 lit. d dieses Gesetzes
-da)
+für die Anspruchsermittlung auf Prämienverbilligung gemäss § 1 Abs. 1 lit. d dieses Gesetzes
 das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
-db)
 nach § 1 Abs. 1 lit. a bis c dieses Gesetzes bezogene Leistungen;
-dc)
 Ausbildungsbeiträge;
-dd)
 Ergänzungsleistungen und Beihilfen;
-de)
 Mietzinsbeiträge des Bundes.
-e) 13) für die Anspruchsermittlung auf Betreuungsbeiträge und Verbilligungen sowie zur Ermittlung der Elternbeiträge an die Tagesbetreuung und an die Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien gemäss § 1 Abs. 1 lit. e und f dieses Gesetzes
-ea)
+für die Anspruchsermittlung auf Beiträge an die Tagesbetreuung und Verbilligungen sowie an die Unterbringung von Kindern und Jugendlichen in Heimen und Pflegefamilien
+gemäss § 1 Abs. 1 lit. e und f dieses Gesetzes
 das anrechenbare Einkommen gemäss § 7 dieses Gesetzes;
-eb)
 nach § 1 Abs. 1 lit. a bis d dieses Gesetzes bezogene Leistungen;
-ec)
 Ausbildungsbeiträge;
-ed)
 Ergänzungsleistungen und Beihilfen;
-ee)
 Mietzinsbeiträge des Bundes.
-§ 7
-
 Zusammensetzung des anrechenbaren Einkommens
 
 Das anrechenbare Einkommen der Haushaltseinheit gemäss § 5 dieses Gesetzes bildet einen Bestandteil des massgeblichen Einkommens gemäss § 6 dieses Gesetzes und wird für die je Haushaltseinheit
@@ -231,34 +230,25 @@ Begriffsdefinitionen
 
 In Kapitel III und V dieses Gesetzes bedeuten:
 a)
-Datenbank: Organisierte Datensammlung, die einem zentralen Zweck dient und die Organisation der Daten sowie deren Speicherung, Formatierung, Verwaltung, Zugriff, Manipulation
-und Darstellung in konsistenter Form umfasst.
-b) Datenbestand: Grössere Datenmenge aus einem bestimmten in einer Datenbank enthaltenen
-Datenbereich.
+Datenbank: Organisierte Datensammlung, die einem zentralen Zweck dient und die Organisation der Daten sowie deren Speicherung, Formatierung, Verwaltung, Zugriff, Manipulation und Darstellung in konsistenter Form umfasst.
+b)
+Datenbestand: Grössere Datenmenge aus einem bestimmten in einer Datenbank enthaltenen Datenbereich.
 c)
 Datenträger: Medium zur dauerhaften Speicherung von Daten und Informationen.
-
-12)
-13)
-
-§ 6 Abs. 2 lit. d in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 26. 2. 2012; Geschäftsnr. 11.1785).
-§ 6 Abs. 2 lit. e in der Fassung des GRB vom 11. 1. 2012 (wirksam seit 26. 2. 2012; Geschäftsnr 11.1785). Mit Änderung vom 17. 9. 2015 ist §
-10 des Tagesbetreuungsgesetzes per 1. 1. 2016 aufgehoben worden. Diese Bestimmung war Grundlage für die Ausrichtung von Betreuungsbeiträgen, die somit seither nicht mehr ausgerichtet werden.
+d)
+Identifikator: Eine nicht sprechende und unveränderliche Nummer, die als funktionales
+Element in einem Datenbestand die eindeutige Identifikation einer Person oder Sache erlaubt.
+e)
+Merkmal: Eigenschaft einer Person oder Sache, die objektiv erfasst und beschrieben werden kann.
 
 3
 
 Harmonisierung von Sozialleistungen: Gesetz
 
-d)
-e)
-
 § 9
 
 890.700
 
-Identifikator: Eine nicht sprechende und unveränderliche Nummer, die als funktionales Element in einem Datenbestand die eindeutige Identifikation einer Person oder Sache erlaubt.
-Merkmal: Eigenschaft einer Person oder Sache, die objektiv erfasst und beschrieben werden
-kann.
 Zentrale Datenbank
 
 Die zur Erfüllung dieses Gesetzes erforderlichen Daten werden in einer zentralen Datenbank zusam mengefasst und verwaltet.
@@ -275,28 +265,35 @@ gemäss den §§ 6 und 7 dieses Gesetzes.
 2
 Sie enthält für die Haushaltseinheit in ihrer Gesamtheit sowie die einzelnen darunter fallenden Perso nen mindestens die Daten zu den folgenden Identifikatoren und Merkmalen:
 a)
-Versichertennummer gemäss Art. 92a 14) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946;
-b) Name und Vorname;
+Versichertennummer gemäss Art. 92a 8) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946;
+b)
+Name und Vorname;
 c)
 Wohnadresse;
-d) Geburtsdatum;
+d)
+Geburtsdatum;
 e)
 Zivilstand;
 f)
 Nationalität;
-g) Einnahmen;
-h) Anerkannte Abzüge;
+g)
+Einnahmen;
+h)
+Anerkannte Abzüge;
 i)
 Vermögen;
 j)
 Übersicht über die nach § 1 Abs. 1 lit. a bis e dieses Gesetzes beantragten bzw. gewährten
 Leistungen;
-bis 15)
-j ) Angaben über den Bezug von Ausbildungsbeiträgen;
-k) Angaben über den Bezug von Ergänzungsleistungen und Beihilfen;
+bis
+j )*
+Angaben über den Bezug von Ausbildungsbeiträgen;
+k)
+Angaben über den Bezug von Ergänzungsleistungen und Beihilfen;
 l)
 Angaben über den Bezug von Mietzinsbeiträgen des Bundes;
-m) Angaben über die Inanspruchnahme von Sozialhilfeleistungen.
+m)
+Angaben über die Inanspruchnahme von Sozialhilfeleistungen.
 1
 
 Des Weiteren enthält die zentrale Datenbank alle zur Berechnung des massgeblichen Einkommens
@@ -310,40 +307,35 @@ zentrale Datenbank.
 
 Zugriffsrechte
 
-Die Durchführungsorgane von Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes haben Zugriff auf die zentrale Datenbank gemäss § 9 dieses Gesetzes sowie auf weitere zur Erfüllung ihrer Aufgaben notwendigen Daten wie Steuer-, Personen- und Ereignisdaten. 16)
+Die Durchführungsorgane von Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes haben Zugriff auf die zentrale Datenbank gemäss § 9 dieses Gesetzes sowie auf weitere zur Erfüllung ihrer Aufgaben notwendigen Daten wie Steuer-, Personen- und Ereignisdaten. *
 2
 Die Durchführungsorgane von Verbilligungen gemäss § 1 Abs. 1 lit. f dieses Gesetzes haben Zugriff
 auf einzelne zur Erfüllung ihrer Aufgaben notwendigen Daten aus der zentralen Datenbank gemäss § 9
 dieses Gesetzes.
-1
-
-14)
-15)
-16)
-
-§ 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
-§ 10 Abs. 2 lit. jbis) eingefügt durch GRB vom 11. 1. 2012 (wirksam seit 26. 2. 2012; Geschäftsnr. 11.1785).
-§ 11 Abs. 1 in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Ge schäftsnr. 13.0634).
-
-4
-
-Harmonisierung von Sozialleistungen: Gesetz
-
-890.700
-
+3
 Der Regierungsrat regelt die Einzelheiten und legt fest, welche weiteren Behörden oder Dienststellen
 gestützt auf ihren Aufgabenbereich Zugriff auf Daten aus der zentralen Datenbank gemäss § 9 dieses
 Gesetzes haben.
-3
+1
 
 § 12
 
 Schweigepflicht
 
-Personen mit Zugriff auf Daten der zentralen Datenbank gemäss § 9 dieses Gesetzes beziehungsweise auf weitere zur Erfüllung ihrer Aufgaben notwendigen Daten wie Steuer-, Personen- und Ereignis daten, unterstehen bezüglich dieser Daten der Verschwiegenheit gegenüber Dritten.
+Personen mit Zugriff auf Daten der zentralen Datenbank gemäss § 9 dieses Gesetzes beziehungsweise auf weitere zur Erfüllung ihrer Aufgaben notwendigen Daten wie Steuer-, Personen- und Ereignisdaten, unterstehen bezüglich dieser Daten der Verschwiegenheit gegenüber Dritten.
 1
 
+8)
+
+§ 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
+
+4
+
+Harmonisierung von Sozialleistungen: Gesetz
+
 § 13
+
+890.700
 
 Zuständiges Organ
 
@@ -369,7 +361,7 @@ wurde.
 
 Mitwirkung beim Vollzug
 
-Wer Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes beansprucht, muss beim Vollzug unentgeltlich mitwirken und alle Auskünfte erteilen, die zur Abklärung des Anspruchs und zur Festsetzung der Leistungen erforderlich sind.
+Wer Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes beansprucht, muss beim Vollzug un entgeltlich mitwirken und alle Auskünfte erteilen, die zur Abklärung des Anspruchs und zur Festsetzung der Leistungen erforderlich sind.
 1
 
 § 16
@@ -396,17 +388,10 @@ grosse Härte vorliegt.
 2
 Unrechtmässig bezogene Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes können mit offe nen Ansprüchen der berechtigten Person gegenüber der selben Leistung und/oder anderen Leistungen
 gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes verrechnet werden.
-1
-
-5
-
-Harmonisierung von Sozialleistungen: Gesetz
-
-890.700
-
-Der Rückforderungsanspruch erlischt mit dem Ablauf eines Jahres, nachdem das Durchführungsor gan davon Kenntnis erhalten hat, spätestens aber mit dem Ablauf von fünf Jahren nach der Entrichtung
-der einzelnen Leistungen. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergelei tet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
 3
+Der Rückforderungsanspruch erlischt mit dem Ablauf eines Jahres, nachdem das Durchführungsorgan davon Kenntnis erhalten hat, spätestens aber mit dem Ablauf von fünf Jahren nach der Entrichtung
+der einzelnen Leistungen. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergelei tet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
+1
 
 § 18
 1
@@ -414,10 +399,17 @@ der einzelnen Leistungen. Wird der Rückerstattungsanspruch aus einer strafbaren
 Akteneinsicht
 
 Sofern überwiegende Privatinteressen gewahrt bleiben, steht die Akteneinsicht zu:
-a) 17) der antragstellenden oder anspruchsberechtigten Person.
-b) Rechtsmittelinstanzen für die Beurteilung von Verfügungen und Entscheidungen im Zusammenhang mit Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes.
+a) *
+der antragstellenden oder anspruchsberechtigten Person.
+b)
+Rechtsmittelinstanzen für die Beurteilung von Verfügungen und Entscheidungen im Zusammenhang mit Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes.
+5
+
+Harmonisierung von Sozialleistungen: Gesetz
 
 § 19
+
+890.700
 
 Rechtsmittelverfahren
 
@@ -432,11 +424,11 @@ Bearbeiten von Personendaten
 
 Die mit der Durchführung und Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes
 betrauten Organe sind befugt, Personendaten zu bearbeiten oder bearbeiten zu lassen, die sie benötigen
-um namentlich: 18)
+um namentlich: *
 a)
-Leistungs- und Verbilligungsansprüche zu beurteilen sowie Leistungen und Verbilligungen
-gemäss § 1 Abs. 1 lit. a bis f zu berechnen und zu gewähren;
-b) die Aufsicht über die Durchführung dieses Gesetzes auszuüben;
+Leistungs- und Verbilligungsansprüche zu beurteilen sowie Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a bis f zu berechnen und zu gewähren;
+b)
+die Aufsicht über die Durchführung dieses Gesetzes auszuüben;
 c)
 Statistiken zu führen.
 1
@@ -449,7 +441,7 @@ Der Austausch von Datenbeständen zwischen den zuständigen Durchführungsorgane
 Austausch von Datenbeständen in verschlüsselter Form zu erfolgen. Der Regierungsrat regelt die Einzelheiten.
 1
 
-§ 22 19)
+§ 22 *
 
 Bekanntgabe von Personendaten
 
@@ -458,54 +450,43 @@ Die Bekanntgabe von in der zentralen Datenbank gemäss § 9 dieses Gesetzes enth
 
 § 23
 
-Rechte der betroffenen Personen 20)
+Rechte der betroffenen Personen *
 
 Die Rechte der betroffenen Personen, wie insbesondere der Zugang zu den eigenen Personendaten
-und der Schutz der eigenen Personendaten, richten sich nach dem IDG. 21)
-1
-
-17)
-18)
-19)
-20)
-21)
-
-§ 18 lit. a in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäfts nr. 13.0634).
-§ 20 Abs. 1 Einleitungssatz in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1.
-7. 2015; Geschäftsnr. 13.0634).
-§ 22 samt Titel in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Ge schäftsnr. 13.0634).
-§ 23 Titel in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäfts nr. 13.0634).
-§ 23 Abs. 1 in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Ge schäftsnr. 13.0634).
-
-6
-
-Harmonisierung von Sozialleistungen: Gesetz
+und der Schutz der eigenen Personendaten, richten sich nach dem IDG. *
 2
-
-890.700
-
-… 22)
+…*
+1
 
 § 24
 
 Datenschutzrechtliche Ausführungsbestimmungen zur zentralen Datenbank
 
-Der Regierungsrat erlässt die im Zusammenhang mit der zentralen Datenbank gemäss § 9 dieses Ge setzes notwendigen datenschutzrechtlichen Ausführungsbestimmungen. Er regelt dabei insbesondere,
+Der Regierungsrat erlässt die im Zusammenhang mit der zentralen Datenbank gemäss § 9 dieses Gesetzes notwendigen datenschutzrechtlichen Ausführungsbestimmungen. Er regelt dabei insbesondere,
 a)
-die technischen und organisatorischen Schutzmassnahmen gegen unbefugte Zugriffe und unbefugtes Bearbeiten;
-b) die Dauer der Aufbewahrung der Daten;
+die technischen und organisatorischen Schutzmassnahmen gegen unbefugte Zugriffe und
+unbefugtes Bearbeiten;
+b)
+die Dauer der Aufbewahrung der Daten;
 c)
 die Anonymisierung und Vernichtung der Personendaten nach Ablauf der Aufbewahrungsdauer.
 1
 
-VI. Kapitel: Bekanntgabe von Daten für nicht personenbezogene Zwecke 23)
-§ 25 24)
+VI. Kapitel: Bekanntgabe von Daten für nicht personenbezogene Zwecke *
+§ 25 *
 
-Bekanntgabe von Daten aus der zentralen Datenbank für statistische und weitere
-nicht personenbezogene Zwecke
+Bekanntgabe von Daten aus der zentralen Datenbank für statistische und weitere nicht
+personenbezogene Zwecke
 
 Die Bekanntgabe von Daten an die zentrale Statistikstelle des Kantons richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Statistik (StatG) vom 21. Mai 2014.
-2
+1
+
+6
+
+Harmonisierung von Sozialleistungen: Gesetz
+
+890.700
+
 Die Bekanntgabe von Daten für einen nicht personenbezogenen Zweck, namentlich für Planung,
 Wissenschaft und Forschung, an andere öffentliche Organe im Kanton sowie an öffentliche Organe in
 anderen Kantonen oder des Bundes richtet sich nach § 22 IDG.
@@ -514,11 +495,11 @@ Die Bekanntgabe von Daten an Private kann zum Zweck der Wissenschaft und Forschu
 4
 Anfragen für die Bekanntgabe von Daten sind an das für die zentrale Datenbank zuständige Organ
 gemäss § 13 dieses Gesetzes zu richten.
-1
+2
 
-§ 26 25)
+§ 26 *
 
-Veröffentlichung der Daten für Statistik, Forschung und Planung
+…
 
 VII. Kapitel: Übergangs- und Schlussbestimmungen
 § 27
@@ -539,38 +520,21 @@ im Zeitpunkt des Wirksamwerdens dieses Gesetzes bereits bestanden haben, sind in
 Jahren nach Wirksamwerden dieses Gesetzes den Regelungen dieses Gesetzes anzupassen.
 1
 
-22)
-23)
-24)
-25)
-
-§ 23 Abs. 2 aufgehoben durch § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit1. 7. 2015; Ge schäftsnr. 13.0634).
-Titel VI in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäfts nr. 13.0634).
-§ 25 samt Titel in der Fassung von § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Ge schäftsnr. 13.0634).
-§ 26 aufgehoben durch § 19 Ziff. 4 des Gesetzes über die öffentliche Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäftsnr.
-13.0634).
-
-7
-
-Harmonisierung von Sozialleistungen: Gesetz
-
 § 29
 1
 
-890.700
-
 Änderung anderer Erlasse
 
-Die nachfolgenden Erlasse werden wie folgt geändert: 26)
+Die nachfolgenden Erlasse werden wie folgt geändert: 9)
 1.
-Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie an
-Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG) 27) wird wie folgt geändert:
+Das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie
+an Bezüger von Alters- und Invalidenrenten (Mietbeitragsgesetz, MBG) 10) wird wie folgt
+geändert:
 2.
-Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November
-1989 28) wird wie folgt geändert:
+Das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 11) wird wie folgt geändert:
 3.
 Das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17.
-September 2003 29) wird wie folgt geändert:
+September 2003 12) wird wie folgt geändert:
 4.
 Das Gesetz zur Förderung des Baus und der Erneuerung von Wohnungen (Wohnförderungsgesetz, WFG) vom 21. November 1990 wird aufgehoben
 
@@ -579,17 +543,17 @@ Das Gesetz zur Förderung des Baus und der Erneuerung von Wohnungen (Wohnförder
 Referendum und Wirksamkeit
 
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum.
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 30) Er kann
-die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen. 31)
+Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 13) Er kann
+die Ausbildungsbeiträge vorläufig vollständig oder teilweise von der Anwendung dieses Gesetzes ausnehmen. Bei einer definitiven Unterstellung der Ausbildungsbeiträge unter dieses Gesetz kann der Regierungsrat diese von § 5 Abs. 3 ausnehmen. 14)
 1
 2
 
-26)
-27)
-28)
-29)
-30)
-31)
+9)
+10)
+11)
+12)
+13)
+14)
 
 § 29: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
 SG 890.500.
@@ -599,4 +563,462 @@ Wirksam seit 1. 1. 2009.
 § 30 Abs 2: Mit der Gesetzesänderung vom 26. 2. 2012 sind die Ausbildungsbeiträge definitiv von diesem Gesetz ausgenommen worden. § 30
 Abs. 2 ist damit inhaltlich hinfällig geworden.
 
+7
+
+890.700
+
+Harmonisierung von Sozialleistungen: Gesetz
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+25.06.2008
+
+01.01.2009
+
+Erlass
+
+Erstfassung
+
+KB 28.06.2008
+
+11.01.2012
+
+26.02.2012
+
+§ 1 Abs. 1, lit. b)
+
+aufgehoben
+
+-
+
+11.01.2012
+
+26.02.2012
+
+§ 6 Abs. 2, lit. b)
+
+aufgehoben
+
+-
+
+11.01.2012
+
+26.02.2012
+
+§ 6 Abs. 2, lit. c)
+
+geändert
+
+-
+
+11.01.2012
+
+26.02.2012
+
+§ 6 Abs. 2, lit. d)
+
+geändert
+
+-
+
+11.01.2012
+
+26.02.2012
+
+§ 6 Abs. 2, lit. e)
+
+geändert
+
+-
+
+11.01.2012
+
+26.02.2012
+
+§ 10 Abs. 2, lit. j )
+
+eingefügt
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 2 Abs. 1, lit. f)
+
+geändert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 11 Abs. 1
+
+geändert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 18 Abs. 1, lit. a)
+
+geändert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 20 Abs. 1
+
+geändert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 22
+
+totalrevidiert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 23
+
+Titel geändert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 23 Abs. 1
+
+geändert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 23 Abs. 2
+
+aufgehoben
+
+-
+
+21.05.2014
+
+01.07.2015
+
+Titel VI. Kapitel:
+
+geändert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 25
+
+totalrevidiert
+
+-
+
+21.05.2014
+
+01.07.2015
+
+§ 26
+
+aufgehoben
+
+-
+
+08.05.2019
+
+01.01.2022
+
+§ 1 Abs. 1
+
+geändert
+
+KB 11.05.2019
+
+08.05.2019
+
+01.01.2022
+
+§ 1 Abs. 1, lit. e)
+
+geändert
+
+KB 11.05.2019
+
+08.05.2019
+
+01.01.2022
+
+§ 6 Abs. 2, lit. e)
+
+geändert
+
+KB 11.05.2019
+
+bis
+
 8
+
+890.700
+
+Harmonisierung von Sozialleistungen: Gesetz
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+25.06.2008
+
+01.01.2009
+
+Erstfassung
+
+KB 28.06.2008
+
+§ 1 Abs. 1
+
+08.05.2019
+
+01.01.2022
+
+geändert
+
+KB 11.05.2019
+
+§ 1 Abs. 1, lit. b)
+
+11.01.2012
+
+26.02.2012
+
+aufgehoben
+
+-
+
+§ 1 Abs. 1, lit. e)
+
+08.05.2019
+
+01.01.2022
+
+geändert
+
+KB 11.05.2019
+
+§ 2 Abs. 1, lit. f)
+
+21.05.2014
+
+01.07.2015
+
+geändert
+
+-
+
+§ 6 Abs. 2, lit. b)
+
+11.01.2012
+
+26.02.2012
+
+aufgehoben
+
+-
+
+§ 6 Abs. 2, lit. c)
+
+11.01.2012
+
+26.02.2012
+
+geändert
+
+-
+
+§ 6 Abs. 2, lit. d)
+
+11.01.2012
+
+26.02.2012
+
+geändert
+
+-
+
+§ 6 Abs. 2, lit. e)
+
+11.01.2012
+
+26.02.2012
+
+geändert
+
+-
+
+§ 6 Abs. 2, lit. e)
+
+08.05.2019
+
+01.01.2022
+
+geändert
+
+KB 11.05.2019
+
+§ 10 Abs. 2, lit. j )
+
+11.01.2012
+
+26.02.2012
+
+eingefügt
+
+-
+
+§ 11 Abs. 1
+
+21.05.2014
+
+01.07.2015
+
+geändert
+
+-
+
+§ 18 Abs. 1, lit. a)
+
+21.05.2014
+
+01.07.2015
+
+geändert
+
+-
+
+§ 20 Abs. 1
+
+21.05.2014
+
+01.07.2015
+
+geändert
+
+-
+
+§ 22
+
+21.05.2014
+
+01.07.2015
+
+totalrevidiert
+
+-
+
+§ 23
+
+21.05.2014
+
+01.07.2015
+
+Titel geändert
+
+-
+
+§ 23 Abs. 1
+
+21.05.2014
+
+01.07.2015
+
+geändert
+
+-
+
+§ 23 Abs. 2
+
+21.05.2014
+
+01.07.2015
+
+aufgehoben
+
+-
+
+Titel VI. Kapitel:
+
+21.05.2014
+
+01.07.2015
+
+geändert
+
+-
+
+§ 25
+
+21.05.2014
+
+01.07.2015
+
+totalrevidiert
+
+-
+
+§ 26
+
+21.05.2014
+
+01.07.2015
+
+aufgehoben
+
+-
+
+bis
+
+9
