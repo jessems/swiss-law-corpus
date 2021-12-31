@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.326"
 title: "Berufsmaturitätsreglement"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/413.326-101.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/413.326-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22975"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -146,9 +146,14 @@ Zugelassen wird, wer den Abschluss einer beruflichen Grundbildung mit EFZ nachwe
 
 <sup>2</sup> Für den Bildungsgang mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, stützen sich die Prüfungsaufgaben in den Fächern Deutsch, Französisch und Englisch auf das Niveau der Abschlussprüfung Kauffrau/Kaufmann EFZ, Profil erweiterte Grundbildung (E-Profil).
 
-###### § 16 Prüfungsfreie Zulassung – a. Abgebrochene BM 1
+###### § 16[^5] Prüfungsfreie Zulassung – a. Grundsatz
 
-Kandidatinnen und Kandidaten werden, mit Ausnahme des Bildungsgangs mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, ohne Aufnahmeprüfung zugelassen, wenn sie innerhalb der letzten zwei Kalenderjahre den Berufsmaturitätsunterricht während der beruflichen Grundbildung (BM 1) mit gleicher Ausrichtung abgebrochen haben.
+<sup>1</sup> Kandidatinnen und Kandidaten werden prüfungsfrei zugelassen
+
+- a. zum Berufsmaturitätsunterricht mit gleicher Ausrichtung, mit Ausnahme der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, wenn sie innerhalb der letzten zwei Kalenderjahre die BM 1 abgebrochen haben,
+- b. zum Berufsmaturitätsunterricht aller Ausrichtungen, mit Ausnahme der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, wenn sie innerhalb der letzten zwei Kalenderjahre vor Eintritt das eidgenössische Fähigkeitszeugnis (EFZ) mit einer Gesamtnote von mindestens 5,0 erlangt haben.
+
+<sup>2</sup> Liegt im Zeitpunkt über den Entscheid über die prüfungsfreie Zulassung das EFZ nicht vor, wird auf die bis zum Ende des ersten Semesters des letzten Schuljahres vorliegenden schulischen Noten der beruflichen Grundbildung abgestellt. Die Notenberechnung erfolgt analog zum Qualifikationsverfahren.
 
 ###### § 17 b. Bildungsgang mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft
 
@@ -176,7 +181,7 @@ Bei Gruppenarbeiten kann der gemeinschaftliche Teil der Leistung mit einer einhe
 
 ###### § 21 Projektwochen
 
-Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1) mindestens eine Projektwoche zur Förderung des interdisziplinären Arbeitens oder der Fremdsprachenkompetenzen durch. Diese gilt als schulische Präsenzzeit im Sinne von Art. 5 Abs. 3 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^5].
+Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1) mindestens eine Projektwoche zur Förderung des interdisziplinären Arbeitens oder der Fremdsprachenkompetenzen durch. Diese gilt als schulische Präsenzzeit im Sinne von Art. 5 Abs. 3 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^6].
 
 ###### § 22 Unregelmässigkeiten
 
@@ -222,7 +227,7 @@ Die kantonale Berufsmaturitätskommission entscheidet über Dispensationsgesuche
 
 <sup>3</sup> Stört eine Kandidatin oder ein Kandidat trotz Ermahnung durch die mit der Prüfungsaufsicht betraute Person andere Teilnehmende, kann sie oder er von der Prüfung ausgeschlossen werden. Die bis zum Ausschluss erstellte Arbeit wird bewertet.
 
-###### § 28[^6] c. Unregelmässigkeiten und Plagiat bei der interdisziplinären Projektarbeit
+###### § 28[^7] c. Unregelmässigkeiten und Plagiat bei der interdisziplinären Projektarbeit
 
 <sup>1</sup> Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet nach Anhörung der Kandidatin oder des Kandidaten
 
@@ -268,5 +273,6 @@ Der Einsprache unterstehen
 [^2]: Inkrafttreten: 1. Januar 2015.
 [^3]: LS 413.31.
 [^4]: LS 413.325.
-[^5]: SR 412.103.1.
-[^6]: Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172; ABl 2018-03-23). In Kraft seit 1. August 2018.
+[^5]: Fassung gemäss Beschluss des Bildungsrates vom 22. November 2021 (OS 77, 12; ABl 2021-12-03). In Kraft seit 1. Januar 2022.
+[^6]: SR 412.103.1.
+[^7]: Fassung gemäss Beschluss des Bildungsrates vom 12. März 2018 (OS 73, 172; ABl 2018-03-23). In Kraft seit 1. August 2018.
