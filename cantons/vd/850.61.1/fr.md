@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/211204/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/230281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 21.12.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 16.05.2023
 
 RÈGLEMENT
 850.61.1
@@ -797,6 +797,7 @@ approprié au vue des liens étroits que celui-ci entretient hors canton.
 2 Une demande doit être présentée au département, qui se détermine avant toute admission, en tenant
 
 compte de l'indication posée par le dispositif cantonal d'indication, selon l'article 37 RLAIH.
+
 1
 
 Modifié par le règlement du 18.11.2020 entré en vigueur le 01.03.2020
@@ -1051,9 +1052,6 @@ pas 3 % du total des charges nettes (sans déduction des pensions).
 
 département.
 
-L'application de cet article est suspendue du 1er juillet 2016 au 31 décembre 2018 (Voir arrêté
-du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à
-l'article 44 du RLAIH, RL 850.61.1).
 [D] Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de
 
 réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur
@@ -1086,15 +1084,15 @@ partie du déficit.
 
 l'établissement socio-éducatif.
 
-14
-
 4 Les directives du département précisent les autres modalités.
+
+14
 
 Art. 46
 
-Garantie de l'Etat (art. 43c et 44 LAIH)
+Garantie de l'Etat (art. 43c et 44 LAIH) 2
 
-1 Le département peut octroyer sa garantie aux investissements des établissements socio-éducatifs en
+1 L'Etat peut octroyer sa garantie aux investissements des établissements socio-éducatifs en
 
 appliquant le principe de subsidiarité.
 
@@ -1157,6 +1155,10 @@ qui respecte les modalités et conditions prévues dans les directives sur les i
 2 Le département détermine le montant et les modalités du financement cantonal des travaux qu'il
 
 reconnaît.
+
+2
+
+Modifié par le règlement du 15.12.2021 entré en vigueur le 01.01.2022
 
 15
 
