@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/201924/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Organisation des
 Berufsbildungswesens (BbO)
-vom 25. November 2014 (Stand 1. Januar 2018)
+vom 25. November 2014 (Stand 1. Januar 2022)
 
 1. Kantonale Organisation
 § 1
@@ -60,7 +60,7 @@ Beratung des Departementes betreffend Verbesserungs- und Innovationspotential so
 412.211
 § 3
 
-RRV Berufsbildung (BbO)
+BbO
 
 Amt für Berufsbildung und Berufsberatung
 
@@ -105,6 +105,8 @@ Bildungs- und Beratungszentrum Arenenberg in Bildungsgängen, die
 dem Berufsbildungsgesetz unterstellt sind;
 3.6
 Zusammenarbeit mit ausserkantonalen und privaten Anbietern.
+4 Für kantonale Angebote der Berufsbildung und Berufsberatung kann das Amt mit
+Angebotsträgern Vereinbarungen abschliessen. *
 1
 
 § 4
@@ -113,15 +115,15 @@ Amt für Mittel- und Hochschulen
 
 2
 
-RRV Berufsbildung (BbO)
+BbO
 
 412.211
 
 2. Bildungszentren
 § 5
 Aufgaben
-1 Die Bildungszentren führen Bildungsangebote gemäss Artikel 15 und 16 Absatz 2
-litera b des Bundesgesetzes über die Berufsbildung 1) und stellen Angebote für die
+1 Die Bildungszentren führen Bildungsangebote gemäss Art. 15 und Art. 16 Abs. 2
+lit. b des Bundesgesetzes über die Berufsbildung 1) und stellen Angebote für die
 berufliche Weiterbildung bereit.
 2 Das Bildungszentrum für Wirtschaft Weinfelden und das Bildungszentrum für Gesundheit und Soziales Weinfelden führen höhere Fachschulen.
 3 Das Gewerbliche Bildungszentrum Weinfelden und das Bildungszentrum für Technik Frauenfeld führen Brückenangebote. *
@@ -154,7 +156,7 @@ SR 412.10
 
 412.211
 
-RRV Berufsbildung (BbO)
+BbO
 
 Das Departement kann den Berufsfachschulkommissionen weitere Aufgaben zuteilen. *
 4 Der Lehrerkonvent ist mit beratender Stimme in der Kommission vertreten. Die
@@ -204,16 +206,17 @@ Wahl der Lehrervertretung in Kommissionen und Konferenzen;
 
 4
 
-RRV Berufsbildung (BbO)
-
-3. *
-4.
+BbO
 
 412.211
+
+3. *
 
 Vernehmlassung zu Fragen von grundsätzlicher Bedeutung zu Handen der
 Berufsfachschulkommission, soweit sie die gesamte Schule betreffen;
 Vorschläge für Schulanlässe.
+
+4.
 
 § 10
 Lernende
@@ -246,7 +249,7 @@ Aufgabe des Amtes
 412.211
 § 14
 
-RRV Berufsbildung (BbO)
+BbO
 
 Grundangebot
 
@@ -275,11 +278,12 @@ Kosten
 
 412.211
 
-RRV Berufsbildung (BbO)
+BbO
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 3 Abs. 4
 § 5 Abs. 3
 § 5 Abs. 4
 § 5 Abs. 5
@@ -312,6 +316,7 @@ Erlass
 
 Beschluss
 25.11.2014
+21.12.2021
 08.08.2016
 05.12.2017
 05.12.2017
@@ -326,6 +331,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2015
+01.01.2022
 01.08.2016
 01.01.2018
 01.01.2018
@@ -340,6 +346,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -354,6 +361,7 @@ eingefügt
 
 Amtsblatt
 48/2014
+51/2021
 32/2016
 49/2017
 49/2017
