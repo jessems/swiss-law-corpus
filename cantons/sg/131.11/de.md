@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/195165/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 131.11
 
 Geschäftsreglement des Kantonsrates*
-vom 24. Oktober 1979 (Stand 1. Juni 2020)
+vom 24. Oktober 1979 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons St.Gallen
 hat den Bericht des Büros und der Fraktionspräsidenten 1 vom 21. April 19772 und
@@ -987,6 +987,15 @@ Den Mitgliedern des Kantonsrates stehen für die parlamentarische Tätigkeit
 Arbeitsräume zur Verfügung.
 1
 
+Art. 49bis*
+
+Zutritt
+
+Zur Wahrung der Sicherheit, zum Schutz der Gesundheit und zur Sicherstellung
+eines ungestörten Sitzungsbetriebs kann das Präsidium beschliessen, den Zutritt
+zu den Sitzungen des Kantonsrates und seiner Organe an Auflagen zu knüpfen.
+1
+
 II. Verfahren der Kommissionen
 1. Sitzungen
 Art. 50
@@ -1013,6 +1022,9 @@ Eine Mitarbeiterin oder ein Mitarbeiter des parlamentarischen Kommissionsdienste
 ausgenommen die Finanzkommission.*
 1
 
+17
+
+131.11
 Der Kommissionspräsident bezeichnet als Geschäftsführerin oder Geschäftsführer einer nichtständigen Kommission:*
 a)* im Einvernehmen mit der Leiterin oder dem Leiter der Parlamentsdienste
 eine Mitarbeiterin oder einen Mitarbeiter des parlamentarischen Kommissionsdienstes oder
@@ -1020,9 +1032,6 @@ b)* im Einvernehmen mit der Vorsteherin oder dem Vorsteher eine Mitarbeiterin
 oder einen Mitarbeiter des zuständigen Departementes.
 2
 
-17
-
-131.11
 Die Geschäftsführerin oder der Geschäftsführer führt unter Aufsicht des Kommissionspräsidenten das Protokoll, steht ihm für weitere Dienstleistungen zur
 Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben
 und Mitteilungen.*
@@ -1075,6 +1084,9 @@ Das Präsidium kann in besonderen Fällen die Stellvertretung oder den zeitlich
 begrenzten Ersatz von Mitgliedern nicht ständiger Kommissionen vorsehen.*
 4
 
+18
+
+131.11
 Art. 55bis*
 
 Anwesenheit
@@ -1083,9 +1095,6 @@ Die Geschäftsführerin oder der Geschäftsführer führt die Anwesenheitskontro
 der vorberatenden Kommission.*
 1
 
-18
-
-131.11
 Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen. Der
 Kommissionspräsident kann bei längeren Sitzungen die Anwesenheit der Mitglieder ein zweites Mal feststellen lassen.
 2
@@ -1145,18 +1154,14 @@ Vertraulichkeit
 
 Die Kommissionsberatungen dienen der freien Meinungsbildung.
 
+19
+
+131.11
 Nicht bekannt gegeben werden dürfen:*
 a) dem Amtsgeheimnis12 unterstehende Gegenstände der Kommissionsberatungen;
 b) die Urheber einzelner Meinungsäusserungen.
 2
 
-12
-
-Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-
-19
-
-131.11
 3. Anträge und Berichte an den Kantonsrat*
 Art. 60*
 
@@ -1213,12 +1218,16 @@ ihren Präsidenten mündlich Bericht erstatten.
 
 Die Kommission kann einen anderen Berichterstatter bezeichnen.
 
-Der mündliche Bericht beschränkt sich auf eine knappe Darlegung der Kommissionsarbeit, auf Meinungsverschiedenheiten gegenüber der Regierung oder innerhalb der Kommission, auf abweichende und ergänzende Gesichtspunkte der Kommission sowie auf die Änderung von Voraussetzungen der Beschlussfassung.
-3
+12
 
 20
 
+Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+
 131.11
+Der mündliche Bericht beschränkt sich auf eine knappe Darlegung der Kommissionsarbeit, auf Meinungsverschiedenheiten gegenüber der Regierung oder innerhalb der Kommission, auf abweichende und ergänzende Gesichtspunkte der Kommission sowie auf die Änderung von Voraussetzungen der Beschlussfassung.
+3
+
 Art. 64*
 
 Medienorientierung
@@ -1273,6 +1282,9 @@ Die Geschäftsführerin oder der Geschäftsführer lässt das genehmigte Protoko
 verzugslos zustellen.*
 2
 
+21
+
+131.11
 Art. 67*
 
 Zustellung und Einsichtnahme*
@@ -1282,12 +1294,9 @@ Sie werden zugestellt:
 a)* den Mitgliedern der Kommission;
 b)* dem für die Vorlage zuständigen Departement;
 c)* den Fraktionspräsidentinnen und Fraktionspräsidenten;
+d) der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
 1
 
-21
-
-131.11
-d) der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
 Die Protokolle der ständigen Kommissionen werden ausserdem den Präsidentinnen und Präsidenten sowie den Geschäftsführerinnen und Geschäftsführern der
 anderen ständigen Kommissionen zugestellt.*
 a)* …
@@ -1332,6 +1341,9 @@ Der Kantonsrat kann ausserordentliche Sessionen beschliessen.
 Ausserdem versammelt er sich, wenn das Präsidium oder die Regierung es anordnet oder wenn es der Kantonsrat auf Antrag aus seiner Mitte beschliesst.
 2
 
+22
+
+131.11
 Art. 70*
 
 c) Geschäftsverzeichnis
@@ -1342,14 +1354,11 @@ Verfügung.
 
 Es:
 a) gibt einen Überblick über die Session;
-2
-
-22
-
-131.11
 b) informiert über die beim Kantonsrat anhängigen Geschäfte. Nicht behandlungsreife Geschäfte werden gekennzeichnet;
 c) weist auf die bevorstehenden Sessionen wenigstens der nächsten vier Jahre
 hin.
+2
+
 3
 
 Später eingegangene Geschäfte werden nachgetragen.
@@ -1400,6 +1409,9 @@ Die Tagesordnung der weiteren Sitzungstage wird am Vortag im Ratssaal ausgeteilt
 
 Der Präsident bestimmt die Tagesordnung.
 
+23
+
+131.11
 Art. 74
 
 Entschuldigung
@@ -1408,9 +1420,6 @@ Wer an einer Sitzung nicht teilnehmen kann, hat den Grund dem Präsidenten
 wenn möglich schriftlich und im Voraus, spätestens aber zwei Stunden nach Sitzungsbeginn mitzuteilen.
 1
 
-23
-
-131.11
 Art. 75*
 
 Anwesenheit
@@ -1464,13 +1473,15 @@ Zuhörer, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung stö
 3
 
 Art. 79*
+1
 
 Medien
 
-1
-
 Den Vertretern der Medien werden soweit möglich besondere Plätze angewiesen.
 
+24
+
+131.11
 2
 
 Sie haben sich bei den Parlamentsdiensten zu melden.*
@@ -1479,9 +1490,6 @@ Medienvertreter, die regelmässig über die Kantonsratsverhandlungen berichten,
 erhalten die Beratungsunterlagen und die organisatorischen Mitteilungen gleichzeitig mit den Mitgliedern des Kantonsrates.
 3
 
-24
-
-131.11
 Art. 80*
 
 Ausnahmen
@@ -1532,6 +1540,9 @@ Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilun
 zulässig.*
 3
 
+25
+
+131.11
 Art. 83*
 
 Beratungsunterlagen*
@@ -1546,9 +1557,6 @@ b)* 11 Tage vor Sessionsbeginn in gedruckter Form im Besitz der Ratsmitglieder
 sein, soweit sie nicht auf die Zustellung in gedruckter Form verzichten.
 2
 
-25
-
-131.11
 Art. 84*
 
 Anträge a) Anträge in der Sache*
@@ -1597,6 +1605,9 @@ a) Zulassung
 
 Wer sprechen will, hat sich beim Präsidenten anzumelden.
 
+26
+
+131.11
 Der Präsident erteilt das Wort in der Reihenfolge der Anmeldungen. Der Kommissionsberichterstatter und der Vorsteher des zuständigen Departementes haben
 jedoch Vorrang.
 2
@@ -1606,9 +1617,6 @@ er sich beim Vizepräsidenten anzumelden. Mitglieder des Präsidiums sprechen au
 der Mitte des Rates.
 3
 
-26
-
-131.11
 Art. 87*
 
 b) Beschränkungen
@@ -1660,6 +1668,9 @@ Haben die angemeldeten Redner gesprochen oder ist Schluss der Diskussion beschlo
 
 Nachher darf niemand mehr das Wort über den Gegenstand ergreifen.
 
+27
+
+131.11
 b) Vorlagen
 Art. 91*
 
@@ -1671,9 +1682,6 @@ Vorlagen werden aufgrund von Verfassungs- und Gesetzesvorschriften, in Erfüllun
 Regierung eingebracht.*
 1
 
-27
-
-131.11
 Das Präsidium und die ständigen Kommissionen können im Rahmen ihres Auftrags selbständig Vorlagen einbringen. Der Regierung bleibt das Recht gewahrt,
 dazu in einem Bericht Stellung zu nehmen.*
 2
@@ -1721,6 +1729,9 @@ Dem Eintreten folgt die Spezialdiskussion.
 
 In der Spezialdiskussion werden die Bestimmungen der Vorlage einzeln beraten.
 
+28
+
+131.11
 Art. 95
 
 Aufträge
@@ -1730,9 +1741,6 @@ Kantonsrat jährlich Bericht über den Stand der Erfüllung der ihr erteilten Au
 Bearbeitung stellen.*
 1
 
-28
-
-131.11
 Art. 96
 
 Rückkommensanträge
@@ -1781,6 +1789,9 @@ Der Kommissionsberichterstatter kann Anregungen zur Prüfung auf die zweite
 Lesung entgegennehmen.
 3
 
+29
+
+131.11
 Nach der ersten Lesung geht die Vorlage zur weiteren Prüfung an die vorbera tende Kommission.
 4
 
@@ -1794,9 +1805,6 @@ Auf Antrag aus der Mitte des Rates kann der Rat auf andere Bestimmungen der
 Vorlage zurückkommen.*
 1
 
-29
-
-131.11
 2
 
 Verfassungsvorlagen werden in der zweiten Lesung vollständig durchberaten.
@@ -1844,6 +1852,9 @@ Ist keine zweimalige Beratung vorgeschrieben, so wird die Vorlage nach dem
 Eintreten artikel- oder ziffernweise durchberaten.
 1
 
+30
+
+131.11
 Die Gesamtabstimmung wird nach Erledigung von Rückkommensanträgen
 durchgeführt.
 2
@@ -1858,9 +1869,6 @@ Aufgaben- und Finanzplan sowie Budget werden abschnittweise, die Staatsrechnung 
 Am Ende der Beratung wird über die mit der Vorlage verbundenen Anträge abgestimmt.
 2
 
-30
-
-131.11
 Art. 105*
 
 c) Genehmigung von Erlassen
@@ -1908,6 +1916,9 @@ Mehr als drei Erstunterzeichner von Motionen, Postulaten, Interpellationen
 und Einfachen Anfragen sind lediglich in jenen Fällen zulässig, in denen alle Erstunterzeichner einer anderen Fraktion angehören.*
 2bis
 
+31
+
+131.11
 Der Wortlaut samt Liste der Unterzeichner wird spätestens am Ende der Session
 zur Verfügung gestellt.
 3
@@ -1923,9 +1934,6 @@ Stunden nach Sitzungsbeginn gestellt wird.
 In diesem Fall wird die Motion, das Postulat oder die Interpellation in der gleichen Session behandelt.
 2
 
-31
-
-131.11
 Art. 109
 
 c) Rückzug, Umwandlung und Übernahme
@@ -1970,6 +1978,9 @@ umfassen.*
 
 Die Motion kann mit einer kurzen schriftlichen Begründung versehen werden.
 
+32
+
+131.11
 Art. 112*
 
 b) Postulat
@@ -1986,9 +1997,6 @@ c) Einreichung
 
 Die Motion oder das Postulat hat den Auftrag knapp zu umschreiben.
 
-32
-
-131.11
 Der Präsident weist weitschweifige Motionen und Postulate zur Kürzung an den
 Erstunterzeichner zurück.*
 2
@@ -2037,6 +2045,9 @@ Art. 117*
 
 …
 
+33
+
+131.11
 Art. 118*
 
 h) Weiterbehandlung
@@ -2050,16 +2061,11 @@ Der Kantonsrat kann eine Motion abschreiben, wenn:
 a) die Regierung dem Kantonsrat den Entwurf unterbreitet hat;
 b) die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden
 wäre, der bei der Gutheissung der Motion nicht voraussehbar war;
-2
-
-33
-
-131.11
-c)
-
-die Vorlage unverhältnismässig hohe Kosten zur Folge hätte, die bei der Gutheissung der Motion nicht voraussehbar waren;
+c) die Vorlage unverhältnismässig hohe Kosten zur Folge hätte, die bei der Gutheissung der Motion nicht voraussehbar waren;
 d) sich die Verhältnisse seit der Gutheissung der Motion grundlegend verändert
 haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
+2
+
 Der Kantonsrat kann ein Postulat abschreiben, wenn:
 1. die Regierung dem Kantonsrat Bericht erstattet hat;
 2. die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden
@@ -2099,8 +2105,11 @@ Sie kann im Zusammenhang mit der Behandlung einer Vorlage während höchstens f�
 
 Art. 121*
 
+34
+
 …
 
+131.11
 Art. 122*
 
 d) Diskussion
@@ -2120,9 +2129,6 @@ Einfache Anfrage
 Die Einfache Anfrage enthält eine Frage über einen Gegenstand der Staatstätigkeit. Sie wird nur vom Fragesteller unterzeichnet.
 1
 
-34
-
-131.11
 Die Antwort der Regierung soll knapp sein und wird dem Kantonsrat schriftlich
 zugestellt. Sie kann mündlich erfolgen, insbesondere bei der Behandlung des
 Amtsberichts oder einer Interpellation.
@@ -2165,16 +2171,19 @@ Es übernimmt die Begründung des Standesbegehrens in die Standesinitiative.*
 d) Fragestunde
 Art. 125*
 
+(3.2.4.)
+
 …
 
+35
+
+131.11
 Art. 126*
 
 …
 
 e) Eingaben
 Art. 127*
-
-(3.2.4.)
 
 (3.2.5.)
 
@@ -2188,9 +2197,6 @@ Das Präsidium kann die Regierung einladen, dem Kantonsrat einen Bericht zu
 unterbreiten.
 2
 
-35
-
-131.11
 Art. 127bis* Rückweisung
 Der Kommissionspräsident weist weitschweifige oder Sitte und Anstand verletzende Eingaben zur Behebung der Mängel zurück.
 1
@@ -2230,6 +2236,9 @@ Abstimmung.
 Über Einwendungen gegen den Gang der Abstimmung entscheidet der Rat, bevor über die Sache abgestimmt wird.
 2
 
+36
+
+131.11
 Art. 130
 
 Gegenüberstellen von Anträgen
@@ -2246,9 +2255,6 @@ und dann über den Antrag der Regierung oder der Kommission abgestimmt.*
 
 Abweichungen sind zulässig, soweit sie einer klaren Willensbildung dienen.
 
-36
-
-131.11
 Art. 131
 1
 
@@ -2290,6 +2296,9 @@ Der Präsident stimmt nur, wenn Stimmengleichheit festgestellt ist.
 
 Er kann stimmen, wenn eine bestimmte Stimmenzahl vorgeschrieben ist.
 
+37
+
+131.11
 b) Abstimmung mit elektronischer Abstimmungsanlage*
 
 (3.3.2.)
@@ -2306,13 +2315,6 @@ Das Präsidium kann Richtlinien erlassen.
 Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.13
 3
 
-13
-
-Siehe Art. 133quinquies ff. dieses Erlasses.
-
-37
-
-131.11
 Art. 133ter* Bekanntgabe des Ergebnisses
 a) Anzeige
 Abstimmungsergebnis und Abstimmungsverhalten werden auf Bildschirmen
@@ -2353,6 +2355,13 @@ vorsieht.
 Wenn die Stimmenzähler nicht einstimmig erklären, dass die Mehrheit unzweifelhaft vorhanden sei, wird die Abstimmung wiederholt.
 2
 
+13
+
+38
+
+Siehe Art. 133quinquies ff. dieses Erlasses.
+
+131.11
 Art. 135
 
 b) Abzählen
@@ -2365,9 +2374,6 @@ Stimmenanteile;
 c)* …
 1
 
-38
-
-131.11
 Art. 136*
 
 c) Namensaufruf
@@ -2413,6 +2419,9 @@ keine gültige Stimme mehr abgegeben werden. Bei Stimmengleichheit zieht der
 Präsident das Los.*
 2
 
+39
+
+131.11
 Art. 140*
 
 Offene Wahl
@@ -2434,9 +2443,6 @@ Wahlen und Genehmigungen von Wahlen sind geheim, soweit dieses Reglement
 nicht offene Stimmabgabe vorschreibt. Der Präsident stimmt mit.*
 1
 
-39
-
-131.11
 Die Stimmenzähler übergeben den an ihrem Platz anwesenden Mitgliedern den
 Stimmzettel. Der Präsident gibt die Zahl der ausgeteilten Stimmzettel unverzüglich
 bekannt.
@@ -2480,6 +2486,9 @@ einen gültigen Namen enthalten.
 wird nur einmal gezählt.
 3
 
+40
+
+131.11
 Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt der
 Kandidat mit der geringsten Stimmenzahl aus der Wahl. Bei Stimmengleichheit
 zieht der Präsident das Los.
@@ -2490,9 +2499,6 @@ Die vom Kantonsrat gewählten Behördemitglieder leisten bei Amtsantritt vor
 dem Kantonsrat den Pflichteid oder das Handgelübde.
 1
 
-40
-
-131.11
 5. Protokoll und Aufzeichnung*
 Art. 144*
 
@@ -2539,6 +2545,13 @@ Die Parlamentsdienste erstellen das Protokoll in elektronischer Form ohne Verzug
 Über geschlossene Sitzungen nach Art. 80 dieses Reglementes wird eine Kurzfassung ohne Namensnennung erstellt.
 2
 
+14
+
+Art. 7 GGA, sGS 0.1.
+
+41
+
+131.11
 Gedruckte Auszüge des Protokolls werden von den Parlamentsdiensten auf Verlangen zugestellt.*
 3
 
@@ -2552,13 +2565,6 @@ c) Berichtigungen
 Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur Verfügung gestellt wurde, den Parlamentsdiensten schriftlich eingereicht werden.*
 2
 
-14
-
-Art. 7 GGA, sGS 0.1.
-
-41
-
-131.11
 3
 
 Die Berichtigung wird ohne Verzug im Protokoll vorgenommen.
@@ -2604,6 +2610,9 @@ Bei unterjährigem Eintritt in den Rat oder unterjährigem Austritt aus dem Rat
 wird die Grundentschädigung anteilmässig ausgerichtet.
 2
 
+42
+
+131.11
 Art. 150*
 
 Sitzungen
@@ -2620,9 +2629,6 @@ Dauer oder mehr teilnimmt, erhält ein erhöhtes Taggeld.*
 
 …*
 
-42
-
-131.11
 Mitglieder, die ausserhalb des Sitzungsorts wohnen, erhalten je Sitzungstag einen
 Entfernungszuschlag je Strassenkilometer der Hin- und der Rückfahrt von und zu
 ihrem Wohnort. Findet die Sitzung ausserhalb des Kantons St.Gallen statt, wird
@@ -2665,6 +2671,9 @@ gemeinsam bestellten Unterkunft. In diesem Fall wird der Entfernungszuschlag
 oder die Fahrtentschädigung nur einmal ausgerichtet.*
 2
 
+43
+
+131.11
 Art. 154*
 
 Härtefälle
@@ -2677,9 +2686,6 @@ ausgerichtet.
 Die Ausrichtung der zusätzlichen Entschädigung ordnet der Präsident der Fraktion an, der das Mitglied angehört.
 2
 
-43
-
-131.11
 Art. 154bis* Mitglieder der Vertretungen
 Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen entschädigt.
 1
@@ -2720,6 +2726,9 @@ Das Präsidium kann Präsidenten und Berichterstattern von Kommissionen eine
 ausserordentliche Entschädigung zusprechen, wenn sie durch ihre Aufgabe ungewöhnlich beansprucht werden.
 1
 
+44
+
+131.11
 3. Fraktionen
 a) Fraktionssitzungen
 Art. 158*
@@ -2739,9 +2748,6 @@ Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag je Jahr
 entschädigt.
 2
 
-44
-
-131.11
 Zur Vorbereitung der Beratung anspruchsvoller Vorlagen kann das Präsidium
 die Ausrichtung der Entschädigung für eine zusätzliche Fraktionssitzung beschliessen.
 3
@@ -2772,6 +2778,9 @@ wenn die vorbereitende Sitzung wenigstens zwei Stunden dauert.*
 Für die Fort- und Weiterbildung der Fraktion erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates.*
 3
 
+45
+
+131.11
 Für die ausserhalb der Sitzungstage des Kantonsrates stattfindende vorbereitende
 Fraktionsvorstandssitzung erhalten die teilnehmenden Mitglieder des Kantonsrates Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für die Sitzungen des Kantonsrates, sofern nicht am gleichen Tag eine Fraktionssitzung stattfindet.*
 4
@@ -2791,14 +2800,6 @@ Die Vergütung erstreckt sich auf den Personal- und Sachaufwand des Sekretariats
 sowie auf die Beschaffung von Unterlagen für die Fraktionstätigkeit.
 2
 
-15
-
-Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des
-Kantonsrates, sGS 131.12.
-
-45
-
-131.11
 Art. 160*
 
 Festsetzung
@@ -2839,10 +2840,13 @@ Für die vor Vollzugsbeginn dieses Erlasses gutgeheissenen Motionen und Postulat
 Erlasses zu laufen.
 1
 
+15
 16
 
 46
 
+Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des
+Kantonsrates, sGS 131.12.
 nGS 11–11 (sGS 131.11).
 
 131.11
@@ -3543,6 +3547,7 @@ Art. 46bis, Abs. 1, e)
 Art. 46bis, Abs. 1, ebis)
 Art. 48
 Art. 49
+Art. 49bis
 Art. 50, Abs. 1
 Art. 50, Abs. 2
 Art. 51
@@ -3557,7 +3562,6 @@ Art. 51, Abs. 2, b)
 Art. 51, Abs. 2, b)
 Art. 51, Abs. 3
 Art. 51, Abs. 3
-Art. 52, Abs. 1
 
 50
 
@@ -3589,6 +3593,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3600,7 +3605,6 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -3638,6 +3642,7 @@ Erlassdatum Vollzugsbeginn
 2016-036
 37–76
 37–76
+2021-091
 2019-064
 34–1
 43–82
@@ -3669,6 +3674,7 @@ Erlassdatum Vollzugsbeginn
 03.06.2015
 25.09.2002
 25.09.2002
+01.12.2021
 18.09.2019
 03.12.1998
 16.04.2008
@@ -3700,6 +3706,7 @@ keine Angabe
 01.06.2016
 keine Angabe
 keine Angabe
+01.01.2022
 18.09.2019
 keine Angabe
 keine Angabe
@@ -3715,7 +3722,6 @@ keine Angabe
 2019-064
 2016-036
 2019-064
-34–1
 
 03.06.2015
 18.09.2019
@@ -3727,7 +3733,6 @@ keine Angabe
 18.09.2019
 03.06.2015
 18.09.2019
-03.12.1998
 
 01.06.2016
 18.09.2019
@@ -3739,10 +3744,10 @@ keine Angabe
 18.09.2019
 01.06.2016
 18.09.2019
-keine Angabe
 
 131.11
 Bestimmung
+Art. 52, Abs. 1
 Art. 52, Abs. 2
 Art. 52, Abs. 2
 Art. 52, Abs. 2
@@ -3783,9 +3788,9 @@ Art. 65, Abs. 2
 Art. 65, Abs. 2
 Art. 65, Abs. 2, a)
 Art. 65, Abs. 2, b)
-Art. 65, Abs. 2, c)
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -3826,9 +3831,9 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
 
 nGS-Fundstelle
+34–1
 34–1
 2016-036
 2019-064
@@ -3840,6 +3845,7 @@ nGS-Fundstelle
 
 Erlassdatum
 03.12.1998
+03.12.1998
 03.06.2015
 18.09.2019
 03.12.1998
@@ -3849,6 +3855,7 @@ Erlassdatum
 27.11.1986
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 01.06.2016
 18.09.2019
@@ -3950,11 +3957,9 @@ keine Angabe
 2015-002
 2015-002
 2015-002
-2015-002
 
 26.11.2014
 01.12.1994
-26.11.2014
 26.11.2014
 26.11.2014
 26.11.2014
@@ -3964,12 +3969,12 @@ keine Angabe
 26.11.2014
 26.11.2014
 26.11.2014
-26.11.2014
 
 51
 
 131.11
 Bestimmung
+Art. 65, Abs. 2, c)
 Art. 65, Abs. 3
 Art. 65, Abs. 4
 Art. 66
@@ -4010,11 +4015,11 @@ Art. 82
 Art. 82, Abs. 3
 Art. 83
 Art. 83
-Art. 83, Abs. 2, b)
 
 52
 
 Änderungstyp
+eingefügt
 geändert
 eingefügt
 geändert
@@ -4055,9 +4060,9 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
 
 nGS-Fundstelle
+2015-002
 2015-002
 2015-002
 45–83
@@ -4066,10 +4071,12 @@ nGS-Fundstelle
 Erlassdatum
 26.11.2014
 26.11.2014
+26.11.2014
 22.09.2010
 26.11.2014
 
 Vollzugsbeginn
+26.11.2014
 26.11.2014
 26.11.2014
 keine Angabe
@@ -4189,14 +4196,9 @@ keine Angabe
 keine Angabe
 26.11.2014
 
-2019-064
-
-18.09.2019
-
-18.09.2019
-
 131.11
 Bestimmung
+Art. 83, Abs. 2, b)
 Art. 84
 Art. 84
 Art. 84, Abs. 1
@@ -4237,10 +4239,10 @@ Art. 110, Abs. 1
 Art. 111
 Art. 111, Abs. 1
 Art. 112
-Art. 112, Abs. 1
 
 Änderungstyp
 geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -4273,7 +4275,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -4283,13 +4284,18 @@ geändert
 geändert
 
 nGS-Fundstelle
+2019-064
 41–35
 2015-002
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
+18.09.2019
 04.04.2006
-keine Angabe
 26.11.2014
+
+Vollzugsbeginn
+18.09.2019
+keine Angabe
 26.11.2014
 
 2015-002
@@ -4388,7 +4394,6 @@ keine Angabe
 37–76
 2016-054
 37–76
-2016-054
 
 26.04.2016
 25.09.2002
@@ -4402,7 +4407,6 @@ keine Angabe
 25.09.2002
 26.04.2016
 25.09.2002
-26.04.2016
 
 01.06.2016
 keine Angabe
@@ -4416,12 +4420,12 @@ keine Angabe
 keine Angabe
 01.06.2016
 keine Angabe
-01.06.2016
 
 53
 
 131.11
 Bestimmung
+Art. 112, Abs. 1
 Art. 113, Abs. 2
 Art. 114
 Art. 114
@@ -4464,7 +4468,6 @@ Art. 133ter
 Art. 133quater
 Gliederungstitel 3.3.3.
 Art. 133quinquies
-Art. 135, Abs. 1
 
 54
 
@@ -4477,6 +4480,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -4511,9 +4515,9 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
-geändert
 
 nGS-Fundstelle
+2016-054
 30–2
 22–1
 34–1
@@ -4556,9 +4560,9 @@ nGS-Fundstelle
 41–35
 37–1
 37–1
-22–1
 
 Erlassdatum
+26.04.2016
 01.12.1994
 27.11.1986
 03.12.1998
@@ -4601,9 +4605,9 @@ Erlassdatum
 04.04.2006
 29.11.2001
 29.11.2001
-27.11.1986
 
 Vollzugsbeginn
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4646,10 +4650,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 
 131.11
 Bestimmung
+Art. 135, Abs. 1
 Art. 135, Abs. 1, abis)
 Art. 135, Abs. 1, b)
 Art. 135, Abs. 1, c)
@@ -4691,9 +4695,9 @@ Art. 150bis
 Art. 151
 Art. 151
 Art. 151, Abs. 1
-Art. 151, Abs. 2
 
 Änderungstyp
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -4734,10 +4738,10 @@ geändert
 aufgehoben
 geändert
 Artikeltitel geändert
-geändert
 geändert
 
 nGS-Fundstelle
+22–1
 22–1
 30–2
 30–2
@@ -4768,6 +4772,7 @@ nGS-Fundstelle
 2015-002
 
 Erlassdatum
+27.11.1986
 27.11.1986
 01.12.1994
 01.12.1994
@@ -4803,6 +4808,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.06.2016
 keine Angabe
 18.09.2019
@@ -4867,18 +4873,16 @@ keine Angabe
 01.06.2020
 
 2020-038
-2020-038
 
 19.02.2020
-19.02.2020
 
-01.06.2020
 01.06.2020
 
 55
 
 131.11
 Bestimmung
+Art. 151, Abs. 2
 Art. 152
 Art. 152, Abs. 2
 Art. 152, Abs. 2
@@ -4917,6 +4921,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4927,6 +4932,7 @@ aufgehoben
 eingefügt
 
 nGS-Fundstelle
+2020-038
 37–76
 2016-036
 2019-064
@@ -4951,6 +4957,7 @@ nGS-Fundstelle
 2016-054
 
 Erlassdatum
+19.02.2020
 25.09.2002
 03.06.2015
 18.09.2019
@@ -4975,6 +4982,7 @@ Erlassdatum
 26.04.2016
 
 Vollzugsbeginn
+01.06.2020
 keine Angabe
 01.06.2016
 18.09.2019
@@ -5014,7 +5022,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
 14–85
@@ -5049,9 +5056,7 @@ Art. 55
 20.02.1991
 20.02.1991
 20.02.1991
-20.02.1991
 
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -5077,7 +5082,6 @@ Art. 109, Abs. 1, a)
 Art. 109, Abs. 1, b)
 Art. 119, Abs. 1
 Art. 120
-Art. 120
 
 56
 
@@ -5093,7 +5097,6 @@ Art. 120
 26–30
 26–30
 26–30
-26–30
 
 131.11
 Erlassdatum
@@ -5101,6 +5104,7 @@ Erlassdatum
 20.02.1991
 20.02.1991
 20.02.1991
+20.02.1991
 01.12.1994
 01.12.1994
 01.12.1994
@@ -5131,7 +5135,6 @@ Erlassdatum
 03.12.1998
 03.12.1998
 03.12.1998
-29.11.2001
 29.11.2001
 29.11.2001
 29.11.2001
@@ -5187,6 +5190,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 120
 Art. 121
 Art. 121
 Art. 125
@@ -5229,9 +5233,9 @@ Art. 133ter
 Gliederungstitel 3.3.3.
 Art. 133quinquies
 Art. 136
-Gliederungstitel 3.5.
 
 Änderungstyp
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5273,7 +5277,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 
 nGS-Fundstelle
@@ -5281,6 +5284,7 @@ nGS-Fundstelle
 26–30
 26–30
 26–30
+26–30
 30–2
 30–2
 30–2
@@ -5311,7 +5315,6 @@ nGS-Fundstelle
 34–1
 34–1
 34–1
-37–1
 37–1
 37–1
 37–1
@@ -5325,7 +5328,7 @@ nGS-Fundstelle
 
 131.11
 Erlassdatum
-25.09.2002
+29.11.2001
 25.09.2002
 25.09.2002
 25.09.2002
@@ -5417,6 +5420,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Gliederungstitel 3.5.
 Gliederungstitel 1.1.
 Art. 1
 Art. 3
@@ -5459,9 +5463,9 @@ Art. 82
 Art. 91
 Art. 93
 Art. 101
-Art. 105
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -5504,10 +5508,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
-37–76
+37–1
 37–76
 37–76
 37–76
@@ -5570,6 +5573,7 @@ Erlassdatum
 25.09.2002
 25.09.2002
 25.09.2002
+25.09.2002
 26.09.2002
 21.09.2004
 21.09.2004
@@ -5584,7 +5588,6 @@ Erlassdatum
 04.04.2006
 04.04.2006
 04.04.2006
-26.09.2006
 26.09.2006
 26.09.2006
 26.09.2006
@@ -5643,6 +5646,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 105
 Art. 111
 Art. 112
 Art. 123
@@ -5685,7 +5689,6 @@ Art. 150bis
 Art. 156
 Art. 158
 Art. 158bis
-Art. 158ter
 
 Änderungstyp
 geändert
@@ -5693,6 +5696,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -5730,7 +5734,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 37–76
@@ -5751,6 +5754,7 @@ nGS-Fundstelle
 37–76
 37–76
 37–76
+37–76
 39–98
 39–98
 39–98
@@ -5764,7 +5768,6 @@ nGS-Fundstelle
 41–35
 41–35
 41–35
-41–65
 41–65
 41–65
 41–65
@@ -5781,6 +5784,7 @@ nGS-Fundstelle
 
 131.11
 Erlassdatum
+26.09.2006
 16.04.2008
 16.04.2008
 16.04.2008
@@ -5821,7 +5825,6 @@ Erlassdatum
 14.02.2011
 14.02.2011
 28.09.2011
-26.11.2014
 26.11.2014
 26.11.2014
 
@@ -5867,12 +5870,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.06.2012
-26.11.2014
 26.11.2014
 26.11.2014
 
 Bestimmung
+Art. 158ter
 Erlasstitel
 Art. 12
 Art. 16
@@ -5915,21 +5919,21 @@ Art. 106
 Art. 68
 Art. 2, Abs. 1, f)
 Art. 7, Abs. 1, cquater
-Art. 14, Abs. 1, d)
 
 Änderungstyp
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -5960,9 +5964,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 nGS-Fundstelle
+41–65
 43–82
 43–82
 43–82
@@ -6005,10 +6009,12 @@ nGS-Fundstelle
 46–99
 2015-002
 2015-002
-2015-002
 
 131.11
 Erlassdatum Vollzugsbeginn Bestimmung
+26.11.2014
+26.11.2014
+Art. 14, Abs. 1, d)
 26.11.2014
 26.11.2014
 Art. 55
@@ -6122,10 +6128,8 @@ Art. 149bis
 03.06.2015
 03.06.2015
 03.06.2015
-03.06.2015
 
 26.11.2014
-01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -6142,9 +6146,9 @@ Art. 31ter, Abs. 1
 Art. 35
 Art. 41
 Art. 43, Abs. 1
-Art. 43, Abs. 2
 
 Änderungstyp
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -6182,7 +6186,6 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 nGS-Fundstelle
 2015-002
@@ -6215,7 +6218,7 @@ nGS-Fundstelle
 2015-002
 2015-002
 2015-002
-2016-036
+2015-002
 2016-036
 2016-036
 2016-036
@@ -6256,7 +6259,7 @@ Erlassdatum
 03.06.2015
 03.06.2015
 03.06.2015
-26.04.2016
+03.06.2015
 26.04.2016
 26.04.2016
 26.04.2016
@@ -6320,6 +6323,7 @@ Vollzugsbeginn
 01.06.2016
 
 Bestimmung
+Art. 43, Abs. 2
 Art. 45
 Art. 45bis
 Art. 45ter
@@ -6362,52 +6366,51 @@ Art. 16quater
 Art. 18, Abs. 2
 Art. 19, Abs. 1
 Art. 23quater, Abs. 2
-Art. 54
 
 Änderungstyp
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
 aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
 
 nGS-Fundstelle
 2016-036
@@ -6438,7 +6441,7 @@ nGS-Fundstelle
 2016-036
 2016-036
 2016-036
-2016-054
+2016-036
 2016-054
 2016-054
 2016-054
@@ -6459,13 +6462,16 @@ Erlassdatum
 26.04.2016
 26.04.2016
 26.04.2016
+26.04.2016
 
 Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
 
 Bestimmung
+Art. 54
 Art. 62, Abs. 3
 Art. 68, Abs. 1
 Art. 104
@@ -6509,7 +6515,6 @@ Art. 104
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
 
 01.06.2016
 01.06.2016
@@ -6517,7 +6522,6 @@ Art. 104
 01.06.2016
 01.06.2016
 01.06.2016
-18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6591,9 +6595,9 @@ Art. 16, Abs. 1
 Art. 16, Abs. 1, a)
 Art. 16, Abs. 1, b)
 Art. 16, Abs. 1, c)
-Art. 16, Abs. 2
 
 Änderungstyp
+aufgehoben
 geändert
 geändert
 Artikeltitel geändert
@@ -6636,7 +6640,6 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 2016-054
@@ -6648,7 +6651,7 @@ nGS-Fundstelle
 2016-054
 2016-054
 2016-054
-2019-064
+2016-054
 2019-064
 2019-064
 2019-064
@@ -6694,6 +6697,7 @@ Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
 
 Vollzugsbeginn
 18.09.2019
@@ -6703,8 +6707,10 @@ Vollzugsbeginn
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
 
 Bestimmung
+Art. 16, Abs. 2
 Art. 16, Abs. 3
 Art. 16, Abs. 3, a)
 Art. 16, Abs. 3, b)
@@ -6808,9 +6814,7 @@ Art. 67
 18.09.2019
 18.09.2019
 18.09.2019
-18.09.2019
 
-18.09.2019
 18.09.2019
 18.09.2019
 18.09.2019
@@ -6822,11 +6826,11 @@ Art. 67, Abs. 1, b)
 Art. 67, Abs. 1, c)
 Art. 67, Abs. 2
 Art. 67, Abs. 2, a)
-Art. 67, Abs. 2, b)
 
 64
 
 Änderungstyp
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -6865,7 +6869,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 
 nGS-Fundstelle
@@ -6929,6 +6932,7 @@ Erlassdatum
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
 19.02.2020
 19.02.2020
 19.02.2020
@@ -6955,6 +6959,7 @@ Vollzugsbeginn
 18.09.2019
 18.09.2019
 18.09.2019
+18.09.2019
 01.06.2020
 01.06.2020
 01.06.2020
@@ -6964,6 +6969,7 @@ Vollzugsbeginn
 01.06.2020
 
 Bestimmung
+Art. 67, Abs. 2, b)
 Art. 75, Abs. 2
 Art. 83, Abs. 2, b)
 Art. 84, Abs. 2
@@ -7007,9 +7013,7 @@ Art. 151
 20.05.2020
 20.05.2020
 20.05.2020
-20.05.2020
 
-01.06.2020
 01.06.2020
 01.06.2020
 01.06.2020
@@ -7047,9 +7051,9 @@ Art. 43, Abs. 2
 Art. 43, Abs. 3
 Art. 45bis, Abs. 1
 Art. 45bis, Abs. 2, a)
-Art. 45bis, Abs. 2, abis)
 
 Änderungstyp
+aufgehoben
 geändert
 geändert
 geändert
@@ -7092,7 +7096,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 2019-064
@@ -7112,6 +7115,7 @@ nGS-Fundstelle
 2019-064
 2019-064
 2019-064
+2019-064
 2020-038
 2020-038
 2020-038
@@ -7130,7 +7134,6 @@ nGS-Fundstelle
 2020-038
 2020-038
 2020-038
-2020-040
 2020-040
 2020-040
 2020-040
@@ -7142,20 +7145,34 @@ nGS-Fundstelle
 65
 
 131.11
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 20.05.2020
-01.06.2020
-Art. 45bis, Abs. 2, b)
 20.05.2020
-01.06.2020
-Art. 45bis, Abs. 2, c)
+20.05.2020
+01.12.2021
 
 66
 
+Vollzugsbeginn
+01.06.2020
+01.06.2020
+01.06.2020
+01.01.2022
+
+Bestimmung
+Art. 45bis, Abs. 2, abis)
+Art. 45bis, Abs. 2, b)
+Art. 45bis, Abs. 2, c)
+Art. 49bis
+
 Änderungstyp
+eingefügt
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 2020-040
 2020-040
+2020-040
+2021-091
