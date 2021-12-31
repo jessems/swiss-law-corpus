@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193143/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
@@ -154,7 +154,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 3
 
@@ -248,7 +248,7 @@ c. die Differenz zwischen den Budgetkrediten gemäss Leistungsgruppenbudget und 
 d. Abweichungen gegenüber den Begehren der Direktionen und der
 Staatskanzlei sowie die Begründung dieser Abweichungen.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 5
 
@@ -337,7 +337,7 @@ von der Verzinsung ausnehmen.
 5 Die selbstständigen Anstalten des Gesundheitswesens sind von der
 internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.7
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 7
 
@@ -418,13 +418,13 @@ e. betriebliche, personelle und indirekte Folgeaufwendungen und
 -erträge.
 2 In den Erläuterungen zu einem Verpflichtungskredit des Kantonsrates wird zudem darauf hingewiesen, dass der Verpflichtungskredit
 der Zustimmung der Mehrheit aller Kantonsratsmitglieder bedarf.
-§ 34.20 1 Die Zuständigkeit für den Abschluss von Verträgen zur Vergabe
+§ 34.24 1 Die Zuständigkeit für den Abschluss von Verträgen zur Vergabe
 Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
-2 Bei Bauten des Kantons bis 3 Mio. Franken ist die Baudirektion
+2 Bei Bauten des Kantons bis 4 Mio. Franken ist die Baudirektion
 zuständig.
-3 Bei fondsfinanzierten Bauten bis 3 Mio. Franken ist die fondsverantwortliche Direktion zuständig.
+3 Bei fondsfinanzierten Bauten bis 4 Mio. Franken ist die fondsverantwortliche Direktion zuständig.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 9
 
@@ -502,17 +502,15 @@ Vorgaben des Regierungsrates.
 § 42. Die Direktionen und die Staatskanzlei können ihre Kom- Delegation
 petenzen gemäss §§ 34, 39 und 47 im Sinne von § 66 Abs. 2 VOG RR3
 delegieren.
-§ 43. 1 Die Direktionen und die Staatskanzlei holen zu ihren Besondere
-Anträgen an den Regierungsrat mit einmaligen Ausgaben von mehr Stellungnahme
-als 6 Mio. Franken oder mit wiederkehrenden Ausgaben von jährlich
-mehr als Fr. 600 000 vorgängig eine besondere Stellungnahme der
-Finanzdirektion ein, sofern die Ausgaben nicht im Budget oder im
-KEF eingestellt sind.
+§ 43. 1 Die Direktionen und die Staatskanzlei holen zu ihren An- Besondere
+trägen an den Regierungsrat mit einmaligen Ausgaben von mehr als Stellungnahme
+4 Mio. Franken oder mit wiederkehrenden Ausgaben von jährlich mehr
+als Fr. 400 000 vorgängig eine besondere Stellungnahme der Finanzdirektion ein, sofern die Ausgaben nicht im Budget oder im KEF eingestellt sind.24
 2 Die Finanzdirektion nimmt innerhalb von höchstens drei Wochen
 schriftlich Stellung. Sie kann die Stellungnahme im Einzelfall an die
 Finanzverwaltung delegieren.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 11
 
@@ -609,7 +607,7 @@ und Organisationen entspricht derjenigen des Regierungsrates. Das
 oberste Organ kann seine Kompetenzen an unterstellte Einheiten delegieren.
 5 Abweichende Regelungen in der Spezialgesetzgebung bleiben vorbehalten.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 13
 
@@ -679,7 +677,11 @@ seit 1. April 2020.
 seit 1. Januar 2021.
 23 Aufgehoben durch RRB vom 22. April 2020 (OS 75, 307; ABl 2020-04-24). In
 Kraft seit 1. Januar 2021.
-1. 1. 21 - 111
+24 Fassung gemäss RRB vom 30. Juni 2021 (OS 76, 375; ABl 2021-07-09). In Kraft
+seit 1. Januar 2022.
+25 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 654; ABl 2021-10-29). In
+Kraft seit 1. Januar 2022.
+1. 1. 22 - 115
 
 15
 
@@ -801,7 +803,7 @@ Mittelschulgesetz
 – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit
 anderen Kantonen
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 § 34
 
@@ -906,7 +908,7 @@ SR 742.101
 
 LS 832.0121
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 Opernhausgesetz
 – Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur
@@ -987,14 +989,14 @@ LS 851.1
 Sozialhilfegesetz
 – Wirtschaftliche Hilfe (i. V. m. § 17 Sozialhilfeverordnung)
 
-§ 44
+LS 852.225
 
 Gesetz über die Jugendheime und die Pflegekinderfürsorge
 – Beiträge für zürcherische Kinder und
 Jugendliche in ausserkantonalen Heimen
 (i. V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen)
 
-§9b
+LS 855.2
 
 Gesetz über Invalideneinrichtungen für
 erwachsene Personen und den Transport
@@ -1003,10 +1005,8 @@ von mobilitätsbehinderten Personen
 Leistungen von ausserkantonalen Einrichtungen (i. V. m. Art. 19 Interkantonale
 Vereinbarung für soziale Einrichtungen)
 
-§ 16 Abs. 1 lit. b
-
-LS 852.2
-
-LS 855.2
-
 20
+
+§ 44
+
+§ 16 Abs. 1 lit. b
