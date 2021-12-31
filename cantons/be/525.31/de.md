@@ -3,285 +3,220 @@ jurisdiction: "BE"
 number: "525.31"
 title: "Verordnung über die Sportschiessanlagen"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200876/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23174"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Sportschiessanlagen
 
-525.31
-
-Verordnung
-über die Sportschiessanlagen
-vom 25.10.2006 (Stand 01.04.2021)
+vom 25.10.2006 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 23 der eidgenössischen Verordnung vom 15. November
-2004 über die Schiessanlagen für das Schiesswesen ausser Dienst (Schiessanlagen-Verordnung)1),
+
+gestützt auf Artikel 23 der eidgenössischen Verordnung vom 15. November 2004 über die Schiessanlagen für das Schiesswesen ausser Dienst (Schiessanlagen-Verordnung)[^1],
+
 auf Antrag der Polizei- und Militärdirektion,
+
 beschliesst:
 
-1 Gegenstand
-Art. 1
-1
-Diese Verordnung regelt die sicherheitstechnische Genehmigung und Kontrolle von stationären und temporären Schiessanlagen, die nicht dem Schiesswesen ausser Dienst zur Verfügung stehen (sog. Sportschiessanlagen).
+# 1 Allgemeine Bestimmungen \*
 
-2 Fachstelle und kantonale Schiessanlagenexpertin oder
-kantonaler Schiessanlagenexperte
-Art. 2
-1
-Das Amt für Bevölkerungsschutz, Sport und Militär (BSM) der Sicherheitsdirektion ist die Fachstelle für den sicherheitstechnischen Bereich von Sportschiessanlagen. *
-2
+###### Art. 1 Gegenstand \*
 
-Es bezeichnet die kantonale Schiessanlagenexpertin oder den kantonalen
-Schiessanlagenexperten und deren oder dessen Stellvertretung. *
-3
+<sup>1</sup> Diese Verordnung regelt die sicherheitstechnische Genehmigung und Kontrolle von stationären und temporären Schiessanlagen, die nicht dem Schiesswesen ausser Dienst zur Verfügung stehen (sog. Sportschiessanlagen). \*
 
-Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte
-a
+###### Art. 1a \* Definition
 
-1)
+<sup>1</sup> Als Sportschiessanlagen im Sinne dieser Verordnung gelten insbesondere Schiessanlagen für
 
-wirkt im Rahmen des Baubewilligungsverfahrens für Sportschiessanlagen
-als Fachperson in Sicherheitsfragen und erstellt vor Erteilung der Baubewilligung einen Fachbericht,
+- a Vorderlader,
+- b Kleinkaliber,
+- c Armbrust,
+- d Druckluft,
+- e Dynamic-Shooting,
+- f Jagdschiessen,
+- g Bogenschiessen,
+- h Paintball,
+- i Airsoft.
 
-SR 510.512
-* Änderungstabellen am Schluss des Erlasses
-06-115
+# 2 Fachstelle und kantonale Schiessanlagenexpertin oder kantonaler Schiessanlagenexperte
 
-525.31
-b
-c
+###### Art. 2
 
-2
+<sup>1</sup> Das Amt für Bevölkerungsschutz, Sport und Militär (BSM) der Sicherheitsdirektion ist die Fachstelle für den sicherheitstechnischen Bereich von Sportschiessanlagen. \*
 
-prüft die Sportschiessanlagen nach den Richtlinien und Vorschriften der
-Unfallversicherung Schweizerischer Schützenvereine (USS) gemäss den
-nachstehenden Bestimmungen und
-führt das Verzeichnis der Sportschiessanlagen im Kanton Bern, das für
-jede Anlage mindestens folgende Angaben enthält:
-1. Art der Anlage,
-2. zugelassene Disziplinen,
-3. Datum der Abnahme,
-4. Datum der Betriebsgehnemigung,
-5. Datum der durchgeführten Kontrollen,
-6. Datum und Art von Beanstandungen und
-7. Datum der Mängelbeseitigung.
+<sup>2</sup> Es bezeichnet die kantonale Schiessanlagenexpertin oder den kantonalen Schiessanlagenexperten und deren oder dessen Stellvertretung. \*
 
-3 Betriebsgenehmigungsverfahren
-Art. 3
-Abnahme von Sportschiessanlagen
-1
-Neu-, Um- und Erweiterungsbauten von Sportschiessanlagen müssen nach
-der Fertigstellung von der kantonalen Schiessanlagenexpertin oder vom kantonalen Schiessanlagenexperten in sicherheitstechnischer Hinsicht abgenommen
-werden.
-Art. 4
-Abnahmebericht
-1
-Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte erstellt den Abnahmebericht zuhanden des BSM.
-2
+<sup>3</sup> Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte \*
 
-Der Abnahmebericht wird zusätzlich folgenden Stellen sowie Funktionsträgerinnen und Funktionsträgern zur Kenntnisnahme zugestellt:
-a
-b
-c
-d
-e
-f
+- a wirkt im Rahmen des Baubewilligungsverfahrens für Sportschiessanlagen als Fachperson in Sicherheitsfragen und erstellt vor Erteilung der Baubewilligung einen Fachbericht,
+- b \* prüft die Sportschiessanlagen gemäss den Richtlinien und Vorschriften der entsprechenden Verbände sowie den nachstehenden Bestimmungen und
+- c \* führt das Verzeichnis der Sportschiessanlagen im Kanton, das für jede Anlage mindestens folgende Angaben enthält:
+  - 1. Art der Anlage,
+  - 2. zugelassene Disziplinen,
+  - 3. Datum der Abnahme,
+  - 4. \* Datum der Betriebsgenehmigung,
+  - 5. Datum der durchgeführten Kontrollen,
+  - 6. Datum und Art von Beanstandungen und
+  - 7. Datum der Mängelbeseitigung.
 
-der Gesuchstellerin oder dem Gesuchsteller,
-der Betreiberin oder dem Betreiber der Sportschiessanlage,
-der USS,
-der zuständigen Gemeindebehörde,
-der zuständigen Regierungsstatthalterin oder dem zuständigen Regierungsstatthalter und
-den nationalen, kantonalen und regionalen Schiessverbänden.
+# 3 Betriebsgenehmigungsverfahren
 
-Art. 5
-Betriebsgenehmigung
-1
-Sofern der Abnahmebericht die Zweckmässigkeit und die Sicherheit der
-Sportschiessanlage entsprechend den Richtlinien und Vorschriften der USS
-bestätigt und ein Versicherungsnachweis vorliegt, erteilt das BSM die Betriebsgenehmigung.
+###### Art. 3 Abnahme von Sportschiessanlagen
 
-3
+<sup>1</sup> Neu-, Um- und Erweiterungsbauten von Sportschiessanlagen müssen nach der Fertigstellung von der kantonalen Schiessanlagenexpertin oder vom kantonalen Schiessanlagenexperten in sicherheitstechnischer Hinsicht abgenommen werden.
 
-525.31
+###### Art. 4 Abnahmebericht
 
-4 Kontrolle
-Art. 6
-1
-Die Kontrolle bewilligter Sportschiessanlagen erfolgt durch die kantonale
-Schiessanlagenexpertin oder den kantonalen Schiessanlagenexperten von
-Amtes wegen in der Regel alle zwölf Jahre oder auf Ersuchen nachfolgender
-Stellen sowie Funktionsträgerinnen und Funktionsträger:
-a
-b
-c
-d
-e
-f
+<sup>1</sup> Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte erstellt den Abnahmebericht zuhanden des BSM.
 
-der Betreiberin oder des Betreibers der Sportschiessanlage,
-der USS,
-der eidgenössischen Schiessoffizierinnen oder der eidgenössischen
-Schiessoffiziere,
-der eidgenössischen Schiessanlagenexpertin oder des eidgenössischen
-Schiessanlagenexperten,
-der Schiessverbände oder
-der zuständigen Regierungsstatthalterin oder des zuständigen Regierungsstatthalters.
+<sup>2</sup> Der Abnahmebericht wird zusätzlich folgenden Stellen sowie Funktionsträgerinnen und Funktionsträgern zur Kenntnisnahme zugestellt:
 
-5 Sperrung und Aufhebung einer Sportschiessanlage
-Art. 7
-1
-Das BSM kann aus sicherheitstechnischen Gründen die Sperrung, teilweise
-Sperrung oder Aufhebung einer Sportschiessanlage verfügen. Die Sperrung
-kann auf Antrag der Eigentümerin oder des Eigentümers oder von Amtes wegen erfolgen.
+- a der Gesuchstellerin oder dem Gesuchsteller,
+- b der Betreiberin oder dem Betreiber der Sportschiessanlage,
+- c \* der USS Versicherungen Genossenschaft,
+- d der zuständigen Gemeindebehörde,
+- e der zuständigen Regierungsstatthalterin oder dem zuständigen Regierungsstatthalter und
+- f den nationalen, kantonalen und regionalen Schiessverbänden.
 
-6 Pflichten der Betreiberinnen und Betreiber von
-Sportschiessanlagen
-Art. 8
-1
-Betreiberinnen und Betreiber von Sportschiessanlagen sind verantwortlich für
-die Sicherheit ihrer Sportschiessanlagen.
-2
+###### Art. 5 Betriebsgenehmigung
 
-Sie gewährleisten die Einhaltung der Sicherheitsvorschriften ihres Verbandes
-oder bei fehlender Verbandszugehörigkeit die Einhaltung der Sicherheitsvorschriften des Verbandes der entsprechenden Waffengattung.
-3
+<sup>1</sup> Sofern der Abnahmebericht die Zweckmässigkeit und die Sicherheit der Sportschiessanlage gemäss den Richtlinien und Vorschriften der entsprechenden Verbände bestätigt und ein Versicherungsnachweis vorliegt, erteilt das BSM die Betriebsgenehmigung. \*
 
-Sie melden Unfälle auf ihren Sportschiessanlagen unverzüglich der kantonalen Schiessanlagenexpertin oder dem kantonalen Schiessanlagenexperten.
+# 4 Kontrolle
 
-525.31
+###### Art. 6
 
-4
+<sup>1</sup> Die Kontrolle bewilligter Sportschiessanlagen erfolgt durch die kantonale Schiessanlagenexpertin oder den kantonalen Schiessanlagenexperten von Amtes wegen in der Regel alle zwölf Jahre oder auf Ersuchen nachfolgender Stellen sowie Funktionsträgerinnen und Funktionsträger:
 
-7 Pflichten der USS
-Art. 9
-1
-Die USS stellt dem BSM jährlich die Liste ihrer versicherten Betreiberinnen
-und Betreiber von Sportschiessanlagen im Kanton Bern zu.
-2
+- a der Betreiberin oder des Betreibers der Sportschiessanlage,
+- b \* der USS Versicherungen Genossenschaft,
+- c \* der eidgenössischen Schiessoffizierinnen und der eidgenössischen Schiessoffiziere,
+- d der eidgenössischen Schiessanlagenexpertin oder des eidgenössischen Schiessanlagenexperten,
+- e der Schiessverbände oder
+- f der zuständigen Regierungsstatthalterin oder des zuständigen Regierungsstatthalters.
 
-Sie weist ihre Versicherungsnehmerinnen und -nehmer auf das sicherheitstechnische Genehmigungs- und Kontrollwesen hin.
+# 5 Sperrung und Aufhebung einer Sportschiessanlage
 
-8 Neu-, Um- und Erweiterungsbauten im unmittelbaren Umfeld von
-Sportschiessanlagen
-Art. 10
-1
-Die zuständige Baubewilligungsbehörde meldet dem BSM Baubewilligungen
-betreffend Neu-, Um- und Erweiterungsbauten im unmittelbaren Umfeld von
-Sportsschiessanlagen und gewährt ihm auf Ersuchen Akteneinsicht. Zur Festlegung des Umfelds wird das Schema der Gefahrenzonen gemäss Weisungen
-des VBS für die technischen Belange für Schiessanlagen beigezogen.
+###### Art. 7
 
-9 Gebühren
-Art. 11
-1
-Gebühren werden entsprechend der Verordnung vom 22. Februar 1995 über
-die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV) 1) erhoben.
+<sup>1</sup> Das BSM kann aus sicherheitstechnischen Gründen die Sperrung, teilweise Sperrung oder Aufhebung einer Sportschiessanlage verfügen. \*
 
-10 Rechtspflege
-Art. 12
-1
-Beschwerden gegen die Sperrung, teilweise Sperrung oder Aufhebung einer
-Sportschiessanlage haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
-2
+<sup>2</sup> Die Massnahmen gemäss Absatz 1 können auf Antrag der Eigentümerin oder des Eigentümers der Sportschiessanlage oder von Amtes wegen erfolgen. \*
 
-Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG)2).
+# 6 Pflichten der Betreiberinnen und Betreiber von Sportschiessanlagen
 
-1)
-2)
+###### Art. 8
 
-BSG 154.21
-BSG 155.21
+<sup>1</sup> Betreiberinnen und Betreiber von Sportschiessanlagen sind verantwortlich für die Sicherheit ihrer Sportschiessanlagen.
 
-5
+<sup>2</sup> Sie gewährleisten die Einhaltung der Sicherheitsvorschriften ihres Verbandes oder bei fehlender Verbandszugehörigkeit die Einhaltung der Sicherheitsvorschriften des Verbandes der entsprechenden Waffengattung.
 
-525.31
+<sup>3</sup> Sie melden Unfälle auf ihren Sportschiessanlagen unverzüglich der kantonalen Schiessanlagenexpertin oder dem kantonalen Schiessanlagenexperten.
 
-11 Schlussbestimmungen
-Art. 13
-Änderung eines Erlasses
-1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)3) wird wie folgt geändert:
-Art. 14
-Aufhebung von Regierungsratsbeschlüssen
-1
-Die Regierungsratsbeschlüsse Nr. 2825 vom 4. Juli 1941 und Nr. 3189 vom
-24. Mai 1960 werden aufgehoben.
-Art. 15
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+# 7 Pflichten der USS Versicherungen Genossenschaft \*
 
-Bern, 25. Oktober 2006
+###### Art. 9
 
-3)
+<sup>1</sup> Die USS Versicherungen Genossenschaft stellt dem BSM jährlich die Liste ihrer versicherten Betreiberinnen und Betreiber von Sportschiessanlagen im Kanton zu. \*
 
-BSG 154.21
+<sup>2</sup> Sie weist ihre Versicherungsnehmerinnen und -nehmer auf das sicherheitstechnische Genehmigungs- und Kontrollwesen hin.
 
-Im Namen des Regierungsrates
-Der Präsident: Luginbühl
-Der Staatsschreiber: Nuspliger
+# 8 Neu-, Um- und Erweiterungsbauten im unmittelbaren Umfeld von Sportschiessanlagen
 
-525.31
+###### Art. 10
 
-6
+<sup>1</sup> Die zuständige Baubewilligungsbehörde meldet dem BSM Baubewilligungen betreffend Neu-, Um- und Erweiterungsbauten im unmittelbaren Umfeld von Sportsschiessanlagen und gewährt ihm auf Ersuchen Akteneinsicht. \*
+
+<sup>2</sup> Zur Festlegung des Umfelds wird das Schema der Gefahrenzonen gemäss den Weisungen des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) für die technischen Belange für Schiessanlagen beigezogen. \*
+
+# 9 Gebühren
+
+###### Art. 11
+
+<sup>1</sup> Gebühren werden gemäss der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)[^2] erhoben. \*
+
+# 10 Rechtspflege
+
+###### Art. 12
+
+<sup>1</sup> Beschwerden gegen die Sperrung, teilweise Sperrung oder Aufhebung einer Sportschiessanlage haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
+
+<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^3].
+
+# 11 Schlussbestimmungen
+
+###### Art. 13 Änderung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)[^4] wird wie folgt geändert:
+
+###### Art. 14 Aufhebung von Regierungsratsbeschlüssen
+
+<sup>1</sup> Die Regierungsratsbeschlüsse Nr. 2825 vom 4. Juli 1941 und Nr. 3189 vom 24. Mai 1960 werden aufgehoben.
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+
+Bern, 25. Oktober 2006 Im Namen des Regierungsrates Der Präsident: Luginbühl Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-25.10.2006
-24.02.2021
-24.02.2021
 
-Inkrafttreten
-01.01.2007
-01.04.2021
-01.04.2021
-
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-06-115
-21-020
-21-020
-
-7
-
-525.31
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 25.10.2006 | 01.01.2007 | Erlass | Erstfassung | 06-115 |
+| 24.02.2021 | 01.04.2021 | Art. 2 Abs. 1 | geändert | 21-020 |
+| 24.02.2021 | 01.04.2021 | Art. 2 Abs. 2 | geändert | 21-020 |
+| 27.10.2021 | 01.01.2022 | Titel 1 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 1 | Titel geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 1 Abs. 1 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 1a | eingefügt | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 2 Abs. 3 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 2 Abs. 3, b | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 2 Abs. 3, c | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 2 Abs. 3, c, 4. | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 4 Abs. 2, c | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 5 Abs. 1 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 6 Abs. 1, b | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 6 Abs. 1, c | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 7 Abs. 1 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 7 Abs. 2 | eingefügt | 21-096 |
+| 27.10.2021 | 01.01.2022 | Titel 7 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 9 Abs. 1 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 10 Abs. 1 | geändert | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 10 Abs. 2 | eingefügt | 21-096 |
+| 27.10.2021 | 01.01.2022 | Art. 11 Abs. 1 | geändert | 21-096 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 2
 
-Beschluss
-25.10.2006
-24.02.2021
-24.02.2021
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2006 | 01.01.2007 | Erstfassung | 06-115 |
+| Titel 1 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 1 | 27.10.2021 | 01.01.2022 | Titel geändert | 21-096 |
+| Art. 1 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 1a | 27.10.2021 | 01.01.2022 | eingefügt | 21-096 |
+| Art. 2 Abs. 1 | 24.02.2021 | 01.04.2021 | geändert | 21-020 |
+| Art. 2 Abs. 2 | 24.02.2021 | 01.04.2021 | geändert | 21-020 |
+| Art. 2 Abs. 3 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 2 Abs. 3, b | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 2 Abs. 3, c | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 2 Abs. 3, c, 4. | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 4 Abs. 2, c | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 5 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 6 Abs. 1, b | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 6 Abs. 1, c | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 7 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 7 Abs. 2 | 27.10.2021 | 01.01.2022 | eingefügt | 21-096 |
+| Titel 7 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 9 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 10 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
+| Art. 10 Abs. 2 | 27.10.2021 | 01.01.2022 | eingefügt | 21-096 |
+| Art. 11 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 21-096 |
 
-Inkrafttreten
-01.01.2007
-01.04.2021
-01.04.2021
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-06-115
-21-020
-21-020
+[^1]: SR 510.512
+[^2]: BSG 154.21
+[^3]: BSG 155.21
+[^4]: BSG 154.21
