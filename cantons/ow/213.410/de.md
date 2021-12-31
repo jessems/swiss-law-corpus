@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.410"
 title: "Ausführungsbestimmungen über das Grundbuch"
 lang: "de"
-version: "2017-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.410/versions/1212/show_as_json"
+version: "2022-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.410/versions/1672/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12777"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über das Grundbuch
 
-vom 14.03.2017 (Stand 01.06.2017)
+(AB GB)
+
+vom 14.03.2017 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -37,19 +39,15 @@ beschliesst:
 
 # 2. Anlage und Führung des Grundbuchs
 
-###### Art. 3 Grundbuchführung
+###### Art. 3 Informatisiertes Grundbuch \*
 
-<sup>1</sup> Das Grundbuch wird mittels Informatik nach den Bestimmungen der Grundbuchverordnung[^4] geführt (informatisiertes Grundbuch).
+<sup>1</sup> Das Grundbuch wird mittels Informatik nach den Bestimmungen der Grundbuchverordnung[^4] und der Technischen Verordnung des EJPD und des VBS über das Grundbuch[^5] geführt. \*
 
 ###### Art. 4 Verfügbarkeit der Grundbuchdaten
 
 <sup>1</sup> Die Grundbuchdaten können während der ordentlichen Öffnungszeiten beim Grundbuchamt eingesehen werden.
 
-###### Art. 5 Datenübernahme
-
-<sup>1</sup> Die Daten des Papiergrundbuchs werden laufend in das informatisierte Grundbuch übernommen und dort nachgeführt.
-
-<sup>2</sup> Neue Grundstücke des kantonalen Grundbuches sind in das informatisierte Grundbuch einzutragen. Das gilt auch für Übertragungen auf neue Blätter gemäss Art. 24 der Grundbuchverordnung[^5].
+###### Art. 5 \* …
 
 ###### Art. 6 Hilfsregister
 
@@ -163,6 +161,10 @@ Aufgehobene Erlasse:
 - Stichwortverzeichnis der Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen mit Erläuterungen vom 9. Dezember 1986 (ABl 1987, 141, OGS 2007, 26 und 35, OGS 2010, 86)
 - Weisungen über die Errichtung und die Anmeldung von Schuldbriefen vom 05.Dezember 2006 (OGS 2006, 80)
 
+Geändert durch:
+
+- Nachtrag vom 30. November 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 45)
+
 OGS 2017, 28
 
 # Änderungstabelle - Nach Beschluss
@@ -170,16 +172,22 @@ OGS 2017, 28
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.03.2017 | 01.06.2017 | Erlass | Erstfassung | OGS 2017, 28 |
+| 30.11.2021 | 01.01.2022 | Art. 3 | Titel geändert | OGS 2021, 45 |
+| 30.11.2021 | 01.01.2022 | Art. 3 Abs. 1 | geändert | OGS 2021, 45 |
+| 30.11.2021 | 01.01.2022 | Art. 5 | aufgehoben | OGS 2021, 45 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2017 | 01.06.2017 | Erstfassung | OGS 2017, 28 |
+| Art. 3 | 30.11.2021 | 01.01.2022 | Titel geändert | OGS 2021, 45 |
+| Art. 3 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | OGS 2021, 45 |
+| Art. 5 | 30.11.2021 | 01.01.2022 | aufgehoben | OGS 2021, 45 |
 
 [^1]: SR 210
 [^2]: GDB 101.0
 [^3]: GDB 210.1
 [^4]: SR 211.432.1
-[^5]: SR 211.432.1
+[^5]: SR 211.432.11
 [^6]: GDB 213.61
