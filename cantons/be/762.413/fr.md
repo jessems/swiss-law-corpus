@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192545/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales des transports (OCRT)
-du 24.10.2007 (état au 01.01.2021)
+du 24.10.2007 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes
@@ -173,8 +173,8 @@ Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE), Leuzigen, Ligerz,
 Diesse, Port, Radelfingen, Rapperswil (BE) (au plus tard dès le 1.1.2010) 1), Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren,
 Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen (au plus
 tard dès le 1.1.2010)2), Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten, Tschugg, Twann-Tüscherz , Valbirse, Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben *
-Art. A1-2 * Conférence régionale des transports de la Haute-Argovie (CRT
-2) / Conférence régionale de la Haute-Argovie
+Art. A1-2 * Conférence régionale des transports de la Haute-Argovie (CRT 2)
+/ Conférence régionale de la Haute-Argovie
 1
 Communes de la CRT 2 / Conférence régionale de la Haute-Argovie:
 Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
@@ -236,15 +236,15 @@ Allmendingen, Arni (BE) (au plus tard dès le 1.1.2010) 1), Bangerten (au plus
 tard jusqu'au 31.12.2009), Bäriswil, Bätterkinden (au plus tard jusqu'au
 31.12.2009), Belp, Bern, Biglen (au plus tard dès le 1.1.2010) 2), Bolligen, Bowil
 (au plus tard dès le 1.1.2010)3), Bremgarten bei Bern, Brenzikofen (au plus tard
-dès le 1.1.2010)4), Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (au plus tard dès le
-1.1.2010)5), Gerzensee, Grosshöchstetten (au plus tard dès le 1.1.2010) 6),
-Guggisberg, Gurbrü, Häutligen (au plus tard dès le 1.1.2010) 7), Herbligen (au
-plus tard dès le 1.1.2010)8), Hindelbank (au plus tard jusqu'au 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (au plus tard
-jusqu'au 31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen
-(au plus tard jusqu'au 31.12.2009), Krauchthal (au plus tard jusqu'au
-31.12.2009), Kriechenwil, Landiswil (au plus tard dès le 1.1.2010) 9), Laupen,
-Linden (au plus tard dès le 1.1.2010) 10), Mattstetten, Meikirch, Mirchel (au plus
-tard dès le 1.1.2010)11), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard dès le
+dès le 1.1.2010)4), Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm,
+Fraubrunnen, Frauenkappelen, Freimettigen (au plus tard dès le 1.1.2010) 5),
+Gerzensee, Grosshöchstetten (au plus tard dès le 1.1.2010) 6), Guggisberg,
+Gurbrü, Häutligen (au plus tard dès le 1.1.2010)7), Herbligen (au plus tard dès
+le 1.1.2010)8), Hindelbank (au plus tard jusqu'au 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (au plus tard jusqu'au
+31.12.2009), Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen (au plus
+tard jusqu'au 31.12.2009), Krauchthal (au plus tard jusqu'au 31.12.2009), Kriechenwil, Landiswil (au plus tard dès le 1.1.2010) 9), Laupen, Linden (au plus tard
+dès le 1.1.2010)10), Mattstetten, Meikirch, Mirchel (au plus tard dès le
+1.1.2010)11), Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard dès le
 1.1.2010)12), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès le
 1.1.2010)13), Oberhünigen (au plus tard dès le 1.1.2010) 14), Oberthal (au plus
 tard dès le 1.1.2010)15), Oppligen, Ostermundigen, Rapperswil (BE) (au plus
@@ -351,6 +351,7 @@ Décision
 14.10.2020
 14.10.2020
 16.12.2020
+20.10.2021
 
 Entrée en vigueur
 01.01.2008
@@ -382,6 +383,7 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
 
 Elément
 
@@ -418,8 +420,10 @@ Art. A1-5 al. 1
 Art. A1-2 al. 1
 Art. A1-3 al. 1
 Art. A1-4 al. 1
+Art. A1-4 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -478,6 +482,7 @@ modifié
 20-104
 20-104
 20-141
+21-089
 
 9
 
@@ -505,6 +510,7 @@ Art. A1-3 al. 1
 Art. A1-3 al. 1
 Art. A1-3 al. 1
 Art. A1-4
+Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
@@ -544,6 +550,7 @@ Art. A1-6
 28.11.2018
 06.11.2019
 16.12.2020
+20.10.2021
 06.11.2013
 06.11.2019
 06.11.2013
@@ -575,6 +582,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2014
 01.01.2020
 01.01.2014
@@ -584,6 +592,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -639,6 +648,7 @@ modifié
 18-101
 19-068
 20-141
+21-089
 13-98
 19-068
 13-98
