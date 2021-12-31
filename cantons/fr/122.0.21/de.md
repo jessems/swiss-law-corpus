@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/5840/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/7104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausarbeitung der Erlasse
 
 (AER)
 
-vom 24.05.2005 (Fassung in Kraft getreten am 01.01.2019)
+vom 24.05.2005 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -336,7 +336,7 @@ beschliesst:
 
 <sup>2</sup> Die Adressaten sind:
 
-- a) die Direktionen, die Staatskanzlei, das Amt für Gesetzgebung, das Büro für die Gleichstellung von Frau und Mann und für Familienfragen und die Kantonale Behörde für Öffentlichkeit und Datenschutz;
+- a) die Direktionen, die Staatskanzlei, das Amt für Gesetzgebung, das Büro für die Gleichstellung von Frau und Mann und für Familienfragen und die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation;
 - b) und – soweit der Entwurf sie besonders betrifft – die übrigen zentralen Dienste, die Oberamtmännerkonferenz und das Amt für Gemeinden.
 
 <sup>3</sup> Die Direktionen und die Staatskanzlei holen die Stellungnahme ihrer Verwaltungseinheiten und Kommissionen, die vom Entwurf betroffen werden, ein.
@@ -427,6 +427,7 @@ beschliesst:
 | 27.11.2018 | Art. 34 Abs. 2 | eingefügt | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 39 Abs. 1 | geändert | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 39 Abs. 2 | aufgehoben | 01.01.2019 | 2018_110 |
+| 31.01.2022 | Art. 32 Abs. 2, a) | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -451,6 +452,7 @@ beschliesst:
 | Art. 28 | geändert | 16.06.2008 | 01.07.2008 | 2008_062 |
 | Art. 30 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 32 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 32 Abs. 2, a) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 33 Abs. 2 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 34 Abs. 2 | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 39 Abs. 1 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |

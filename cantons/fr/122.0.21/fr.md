@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/5840/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/7104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'élaboration des actes législatifs
 
 (REAL)
 
-du 24.05.2005 (version entrée en vigueur le 01.01.2019)
+du 24.05.2005 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -336,7 +336,7 @@ Arrête:
 
 <sup>2</sup> Les destinataires sont:
 
-- a) les Directions, la Chancellerie d'Etat, le Service de législation, le Bureau de l'égalité hommes-femmes et de la famille et l'Autorité cantonale de la transparence et de la protection des données;
+- a) les Directions, la Chancellerie d'Etat, le Service de législation, le Bureau de l'égalité hommes-femmes et de la famille et l'Autorité cantonale de la transparence, de la protection des données et de la médiation;
 - b) et, dans la mesure où le projet les concerne particulièrement, les autres services centraux, la Conférence des préfets et le Service des communes.
 
 <sup>3</sup> Les Directions et la Chancellerie d'Etat recueillent l'avis de leurs unités et commissions concernées par le projet.
@@ -427,6 +427,7 @@ Arrête:
 | 27.11.2018 | Art. 34 al. 2 | introduit | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 39 al. 1 | modifié | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 39 al. 2 | abrogé | 01.01.2019 | 2018_110 |
+| 31.01.2022 | Art. 32 al. 2, a) | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
@@ -451,6 +452,7 @@ Arrête:
 | Art. 28 | modifié | 16.06.2008 | 01.07.2008 | 2008_062 |
 | Art. 30 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 32 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 32 al. 2, a) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 33 al. 2 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 34 al. 2 | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 39 al. 1 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
