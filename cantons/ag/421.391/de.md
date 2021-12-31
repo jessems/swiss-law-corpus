@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.391"
 title: "Verordnung über den Instrumentalunterricht"
 lang: "de"
-version: "2021-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.391/versions/2972/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.391/versions/3070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/246"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Instrumentalunterricht
 
-Vom 27.06.2001 (Stand 01.08.2021)
+Vom 27.06.2001 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,12 @@ beschliesst:
 
 ###### § 2 Aufteilung der Lektionen
 
-<sup>1</sup> Der Unterricht wird in Gruppen mit drei Schülerinnen oder Schülern mit einer Lektion pro Woche erteilt. Anstelle des Gruppenunterrichts können einzelne Schülerinnen und Schüler in einer Drittelslektion pro Woche unterrichtet werden.
+<sup>1</sup> Der Unterricht wird in Gruppen mit drei Schülerinnen oder Schülern mit einer Lektion pro Woche erteilt. \*
+
+<sup>1<sup>bis</sup></sup> Optional können \*
+
+- a) anstelle des Gruppenunterrichts einzelne Schülerinnen und Schüler in einer Drittelslektion pro Woche unterrichtet werden,
+- b) anstelle des wöchentlichen Unterrichts vierzehntäglich entsprechend längere Unterrichtseinheiten angeboten werden.
 
 <sup>2</sup> Sofern mindestens sechs Schülerinnen oder Schüler teilnehmen, kann überdies eine wöchentliche Zusammenspiellektion oder gemeinsame Lektion Gesang (Ensemble) erteilt werden. Bei mehr als 20 Schülerinnen beziehungsweise Schülern kann das Departement Bildung, Kultur und Sport eine weitere Zusammenspiellektion oder gemeinsame Lektion Gesang bewilligen. \*
 
@@ -37,7 +42,7 @@ beschliesst:
 
 <sup>2</sup> Sie können ein Instrument, für das ein Fachhochschulabschluss oder ein Diplom beim Schweizerischen Musikpädagogischen Verband (SMPV) erworben werden kann, oder Gesang wählen, soweit es die konkreten schulorganisatorischen Umstände ohne unverhältnismässigen Zusatzaufwand erlauben. \*
 
-<sup>3</sup> Die zuständige Schulpflege sorgt nach Möglichkeit für das entsprechende Angebot.
+<sup>3</sup> Der zuständige Gemeinderat sorgt nach Möglichkeit für das entsprechende Angebot. \*
 
 ###### § 4 Zulassung
 
@@ -77,6 +82,9 @@ Pfirter
 | 04.03.2020 | 01.08.2021 | § 1 Abs. 1 | geändert | 2021/04-02 |
 | 04.03.2020 | 01.08.2021 | § 2 Abs. 2 | geändert | 2021/04-02 |
 | 04.03.2020 | 01.08.2021 | § 3 Abs. 2 | geändert | 2021/04-02 |
+| 07.04.2021 | 01.01.2022 | § 2 Abs. 1 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 3 Abs. 3 | geändert | 2021/12-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -85,9 +93,12 @@ Pfirter
 | Erlass | 27.06.2001 | 01.10.2001 | Erstfassung | 2001 S. 215 |
 | § 1 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
 | § 1 Abs. 1 | 04.03.2020 | 01.08.2021 | geändert | 2021/04-02 |
+| § 2 Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
+| § 2 Abs. 1<sup>bis</sup> | 07.04.2021 | 01.01.2022 | eingefügt | 2021/12-18 |
 | § 2 Abs. 2 | 04.03.2020 | 01.08.2021 | geändert | 2021/04-02 |
 | § 3 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
 | § 3 Abs. 2 | 04.03.2020 | 01.08.2021 | geändert | 2021/04-02 |
+| § 3 Abs. 3 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 4 Abs. 1 | 27.06.2012 | 01.08.2014 | geändert | 2014/3-02 |
 | § 5 Abs. 3 | 27.06.2012 | 01.08.2014 | aufgehoben | 2014/3-02 |
 
