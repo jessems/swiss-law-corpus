@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)"
 short: "OCCR"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-296-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-296-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle de la circulation routière
 
 (OCCR)
 
-du 28 mars 2007 (Etat le 1<sup>er</sup> janvier 2020)
+du 28 mars 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -54,13 +54,13 @@ La présente ordonnance règle les contrôles de la circulation ainsi que les me
 
 <sup>2</sup> La police agit de manière à aider et à sensibiliser les usagers de la route, empêche les conducteurs de commettre des infractions, dénonce les contrevenants et inflige des amendes d’ordre conformément à la loi fédérale du 24 juin 1970 sur les amendes d’ordre[^9].
 
-###### Art. 4 Compétence de l’Administration fédérale des douanes[^10]
+###### Art. 4 Compétence de l’OFDF[^10]
 
-<sup>1</sup> L’Administration fédérale des douanes (AFD) est compétente pour effectuer, aux bureaux de douane, le contrôle de police routière des véhicules et des conducteurs qui entrent en Suisse ou qui en sortent. Elle procède à ce contrôle dans le cadre du contrôle douanier des véhicules, de leurs chargements et de leurs voyageurs.[^11]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^11] est compétent pour effectuer, aux bureaux de douane, le contrôle de police routière des véhicules et des conducteurs qui entrent en Suisse ou qui en sortent. Il procède à ce contrôle dans le cadre du contrôle douanier des véhicules, de leurs chargements et de leurs voyageurs.[^12]
 
 <sup>2</sup>
 
-Elle contrôle en particulier:[^12]
+Il contrôle en particulier:[^13]
 
 - a. le permis de conduire, le permis de circulation et les plaques de contrôle;
 - b. l’état des conducteurs;
@@ -74,22 +74,22 @@ Elle contrôle en particulier:[^12]
 
 <sup>3</sup>
 
-Elle est en droit d’ordonner:[^13]
+Il est en droit d’ordonner:[^14]
 
 - a. les mêmes mesures que les organes cantonaux de police lorsqu’ils contrôlent les véhicules et leur chargement;
 - b. l’interdiction de reprendre la route (art. 30) lorsqu’ils contrôlent les conducteurs.
 
-<sup>4</sup> Si l’AFD constate une infraction, elle empêche le conducteur de reprendre la route.[^14]
+<sup>4</sup> Si l’OFDF constate une infraction, il empêche le conducteur de reprendre la route.[^15]
 
-<sup>5</sup> Si ses ordres ne sont pas exécutés ou qu’une infraction ne peut être réprimée dans la procédure de l’amende d’ordre au sens de la loi du 18 mars 2016 sur les amendes d’ordre[^15], elle fait appel au poste le plus proche de la police cantonale.[^16]
+<sup>5</sup> Si ses ordres ne sont pas exécutés ou qu’une infraction ne peut être réprimée dans la procédure de l’amende d’ordre au sens de la loi du 18 mars 2016 sur les amendes d’ordre[^16], il fait appel au poste le plus proche de la police cantonale.[^17]
 
-<sup>6</sup> Si elle ne peut pas entrer en contact avec la police cantonale, elle établit le rapport de dénonciation et le remet avec les moyens de preuve dont elle dispose au commandement de police compétent. Celui-ci ouvre la procédure pénale.[^17]
+<sup>6</sup> Si il ne peut pas entrer en contact avec la police cantonale, il établit le rapport de dénonciation et le remet avec les moyens de preuve dont il dispose au commandement de police compétent. Celui-ci ouvre la procédure pénale.[^18]
 
-<sup>7</sup> L’OFROU règle, en accord avec l’AFD, les modalités de l’exécution des contrôles de police routière. Les conventions allant plus loin et conclues par les cantons avec le Département fédéral des finances en vertu de l’art. 97 de la loi du 18 mars 2005 sur les douanes[^18] sont réservées.[^19]
+<sup>7</sup> L’OFROU règle, en accord avec l’OFDF, les modalités de l’exécution des contrôles de police routière. Les conventions allant plus loin et conclues par les cantons avec le Département fédéral des finances en vertu de l’art. 97 de la loi du 18 mars 2005 sur les douanes[^19] sont réservées.[^20]
 
 ###### Art. 5 Contrôles
 
-<sup>1</sup> Les autorités cantonales concentrent leurs contrôles sur les comportements qui compromettent la sécurité, sur les endroits dangereux et sur le soutien aux efforts visant à atteindre l’objectif de la loi du 19 décembre 2008 sur le transfert du transport de marchandises[^20].[^21]
+<sup>1</sup> Les autorités cantonales concentrent leurs contrôles sur les comportements qui compromettent la sécurité, sur les endroits dangereux et sur le soutien aux efforts visant à atteindre l’objectif de la loi du 19 décembre 2008 sur le transfert du transport de marchandises[^21].[^22]
 
 <sup>2</sup> Les contrôles se font par sondages, de manière systématique ou dans le cadre d’opérations d’envergure. Ils peuvent être coordonnés au niveau supracantonal ou international.
 
@@ -103,7 +103,7 @@ Le contrôle des permis et des autorisations peut se faire en tout temps sur la 
 
 La police peut détourner des véhicules automobiles et des remorques de leur itinéraire afin de les peser sur des balances ou de les soumettre à des contrôles plus complets dans des centres prévus à cet effet.
 
-###### Art. 8[^22]
+###### Art. 8[^23]
 
 ###### Art. 9 Recours à des moyens techniques
 
@@ -119,20 +119,20 @@ Les moyens techniques seront utilisés dans la mesure du possible, en particulie
 - f. des dimensions et des poids;
 - g. du chargement;
 - h. de l’utilisation d’un téléphone sans dispositif «mains libres» pendant la course;
-- i.[^23] du taux d’alcool dans l’haleine.
+- i.[^24] du taux d’alcool dans l’haleine.
 
-<sup>1bis</sup> Les moyens techniques qui servent à mesurer sont régis par l’ordonnance du 15 février 2006 sur les instruments de mesure[^24] et les prescriptions d’exécution du Département fédéral de justice et police relatives à cette ordonnance.[^25]
+<sup>1bis</sup> Les moyens techniques qui servent à mesurer sont régis par l’ordonnance du 15 février 2006 sur les instruments de mesure[^25] et les prescriptions d’exécution du Département fédéral de justice et police relatives à cette ordonnance.[^26]
 
 <sup>2</sup>
 
-Pour les contrôles effectués à l’aide de moyens techniques, l’OFROU fixe, en accord avec l’Institut fédéral de métrologie:[^26]
+Pour les contrôles effectués à l’aide de moyens techniques, l’OFROU fixe, en accord avec l’Institut fédéral de métrologie:[^27]
 
 - a. les modalités d’exécution et la procédure qui s’y rapporte;
 - b. les exigences liées aux systèmes et aux genres de mesures et les marges d’erreur inhérentes aux appareils et aux mesures.
 
 <sup>3</sup> L’OFROU fixe les exigences posées au personnel chargé des contrôles et de l’évaluation.
 
-<sup>4</sup> Pour l’expérimentation de nouveaux outils techniques, l’OFROU peut délivrer un permis d’exploitation temporaire basé sur un rapport d’essai de l’Institut fédéral de métrologie et définir les marges de sécurité en fonction de la technique.[^27]
+<sup>4</sup> Pour l’expérimentation de nouveaux outils techniques, l’OFROU peut délivrer un permis d’exploitation temporaire basé sur un rapport d’essai de l’Institut fédéral de métrologie et définir les marges de sécurité en fonction de la technique.[^28]
 
 # Chapitre 2 Contrôle des conducteurs
 
@@ -148,9 +148,9 @@ Pour les contrôles effectués à l’aide de moyens techniques, l’OFROU fixe,
 
 <sup>4</sup> Il y a lieu de renoncer à d’autres mesures d’investigation lorsque le résultat du test préliminaire est négatif et que la personne contrôlée ne présente aucun signe d’incapacité de conduire.
 
-<sup>5</sup> Si le résultat du test préliminaire révèle la présence d’alcool ou que la police a renoncé à utiliser un appareil de test préliminaire, elle procède à un contrôle de l’alcool dans l’air expiré.[^28]
+<sup>5</sup> Si le résultat du test préliminaire révèle la présence d’alcool ou que la police a renoncé à utiliser un appareil de test préliminaire, elle procède à un contrôle de l’alcool dans l’air expiré.[^29]
 
-###### Art. 10a[^29] Contrôle de l’alcool dans l’air expiré
+###### Art. 10a[^30] Contrôle de l’alcool dans l’air expiré
 
 <sup>1</sup>
 
@@ -161,7 +161,7 @@ Le contrôle de l’alcool dans l’air expiré peut être effectué au moyen:
 
 <sup>2</sup> Si une mesure est effectuée au moyen d’un éthylotest, certaines valeurs peuvent être reconnues par voie de signature (art. 11, al. 3).
 
-###### Art. 11[^30] Contrôle au moyen d’un éthylotest et reconnaissance des valeurs
+###### Art. 11[^31] Contrôle au moyen d’un éthylotest et reconnaissance des valeurs
 
 <sup>1</sup>
 
@@ -177,24 +177,24 @@ Le contrôle effectué au moyen d’un éthylotest peut avoir lieu:
 Le résultat inférieur des deux mesures est déterminant. La personne concernée peut reconnaître celui-ci par sa signature s’il correspond aux concentrations d’alcool dans l’air expiré suivantes:
 
 - a. pour les personnes qui conduisaient un véhicule automobile: 0,25 mg/l ou plus, mais moins de 0,40 mg/l;
-- b. pour les personnes soumises à l’interdiction de conduire sous l’influence de l’alcool visée à l’art. 2*a*, al. 1, OCR[^31]: 0,05 mg/l ou plus, mais moins de 0,40 mg/l;
+- b. pour les personnes soumises à l’interdiction de conduire sous l’influence de l’alcool visée à l’art. 2*a*, al. 1, OCR[^32]: 0,05 mg/l ou plus, mais moins de 0,40 mg/l;
 - c. pour les personnes qui conduisaient un véhicule non motorisé ou un cyclomoteur: 0,25 mg/l ou plus, mais moins de 0,55 mg/l.
 
-<sup>4</sup> Les éthylotests doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^32] et des prescriptions d’exécution du Département fédéral de justice et police.
+<sup>4</sup> Les éthylotests doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^33] et des prescriptions d’exécution du Département fédéral de justice et police.
 
 <sup>5</sup> L’OFROU règle le maniement des éthylotests.
 
-###### Art. 11a[^33] Contrôle au moyen d’un éthylomètre
+###### Art. 11a[^34] Contrôle au moyen d’un éthylomètre
 
 <sup>1</sup> Le contrôle effectué au moyen d’un éthylomètre peut avoir lieu au plus tôt après un délai d’attente de dix minutes.
 
 <sup>2</sup> Si l’éthylomètre décèle la présence d’alcool dans la bouche, il faut attendre au moins cinq minutes supplémentaires pour effectuer le contrôle.
 
-<sup>3</sup> Les éthylomètres doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^34] et des prescriptions d’exécution du Département fédéral de justice et police.
+<sup>3</sup> Les éthylomètres doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^35] et des prescriptions d’exécution du Département fédéral de justice et police.
 
 <sup>4</sup> L’OFROU règle le maniement des éthylomètres.
 
-###### Art. 12[^35] Prise de sang pour déceler la présence d’alcool
+###### Art. 12[^36] Prise de sang pour déceler la présence d’alcool
 
 <sup>1</sup>
 
@@ -210,11 +210,11 @@ Il y a lieu d’ordonner une prise de sang pour déceler la présence d’alcool
 
 <sup>2</sup> Une prise de sang peut être ordonnée lorsqu’il existe des indices laissant présumer une incapacité de conduire et qu’il n’est pas possible de procéder à un contrôle de l’alcool dans l’air expiré ou que celui-ci est inapproprié pour constater l’infraction.
 
-###### Art. 12a[^36] Prise de sang et récolte des urines pour déceler la présence d’autres substances que l’alcool
+###### Art. 12a[^37] Prise de sang et récolte des urines pour déceler la présence d’autres substances que l’alcool
 
 Une prise de sang doit être ordonnée lorsqu’il existe des indices laissant présumer une incapacité de conduire qui n’est pas ou pas uniquement liée à l’influence de l’alcool. Il est en outre possible d’ordonner une récolte des urines.
 
-###### Art. 12b[^37] Personnes à soumettre aux examens
+###### Art. 12b[^38] Personnes à soumettre aux examens
 
 S’il n’est pas possible de déterminer, parmi plusieurs personnes, celle qui conduisait le véhicule, toutes peuvent être soumises aux examens visés aux art. 10 à 12*a*.
 
@@ -225,8 +225,8 @@ S’il n’est pas possible de déterminer, parmi plusieurs personnes, celle qui
 La police est notamment tenue d’informer la personne concernée:
 
 - a. qu’une prise de sang sera ordonnée en cas de refus de coopérer à un test préliminaire ou au contrôle au moyen de l’éthylomètre (art. 55, al. 3, LCR);
-- b.[^38] que la reconnaissance du résultat du contrôle de l’alcool dans l’air expiré selon l’art. 11 entraînera l’introduction d’une procédure administrative et d’une procédure pénale;
-- c.[^39] qu’elle peut exiger une prise de sang.
+- b.[^39] que la reconnaissance du résultat du contrôle de l’alcool dans l’air expiré selon l’art. 11 entraînera l’introduction d’une procédure administrative et d’une procédure pénale;
+- c.[^40] qu’elle peut exiger une prise de sang.
 
 <sup>2</sup> Si la personne concernée refuse de se soumettre à un examen préliminaire, à un contrôle au moyen de l’éthylomètre, à une prise de sang, à une récolte des urines ou à un examen médical, elle sera informée des conséquences de son refus (art. 16*c*, al. 1, let. d, en relation avec l’al. 2 et l’art. 91*a*, al. 1, LCR).
 
@@ -252,7 +252,7 @@ La police est notamment tenue d’informer la personne concernée:
 
 Les résultats de l’analyse du sang et des urines sont soumis à l’appréciation d’experts reconnus, à l’attention de l’autorité compétente, pour la sanction pénale et le retrait du permis, quant à leur portée sur la capacité de conduire, lorsque:
 
-- a. il est prouvé que le sang contient une substance diminuant la capacité de conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR[^40];
+- a. il est prouvé que le sang contient une substance diminuant la capacité de conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR[^41];
 - b. une personne a consommé sur ordonnance médicale une substance visée à l’art. 2, al. 2, OCR, mais qu’il existe des indices accréditant une incapacité de conduire.
 
 <sup>2</sup> L’expert prend en compte les constatations de la police, les résultats de l’examen médical et ceux de l’examen chimique et toxicologique, et motive les conclusions qu’il en tire.
@@ -262,9 +262,9 @@ Les résultats de l’analyse du sang et des urines sont soumis à l’apprécia
 Sur proposition des laboratoires, l’OFROU reconnaît la qualité d’expert aux personnes qui:
 
 - a. possèdent le titre de spécialiste en médecine légale, le titre de «toxicologue forensique SSML» de la Société suisse de médecine légale ou un titre de spécialisation étranger équivalent, et
-- b. justifient de connaissances théoriques et pratiques exhaustives dans l’interprétation de résultats médicaux et toxicologiques quant à leur influence sur la capacité de conduire.[^41]
+- b. justifient de connaissances théoriques et pratiques exhaustives dans l’interprétation de résultats médicaux et toxicologiques quant à leur influence sur la capacité de conduire.[^42]
 
-###### Art. 17[^42] Autre constatation de l’incapacité de conduire
+###### Art. 17[^43] Autre constatation de l’incapacité de conduire
 
 Il est également possible de constater l’ébriété ou l’influence d’une substance diminuant la capacité de conduire, autre que l’alcool, d’après l’état et le comportement de la personne suspectée ou les indications obtenues sur la quantité consommée, notamment lorsque le contrôle au moyen de l’éthylomètre, le test préliminaire en matière de stupéfiants ou de médicaments ou le prélèvement de sang n’ont pas pu être effectués.
 
@@ -278,9 +278,9 @@ Les conducteurs bénéficiant de privilèges ou d’immunités diplomatiques ou 
 
 ## Section 2 Contrôle de la durée du travail, de la conduite et du repos des conducteurs professionnels de véhicules automobiles
 
-###### Art. 20[^43] Contrôles
+###### Art. 20[^44] Contrôles
 
-<sup>1</sup> La durée du travail, de la conduite et du repos des conducteurs de véhicules automobiles soumis à l’OTR 1[^44] et à l’OTR 2[^45] font l’objet de contrôles.
+<sup>1</sup> La durée du travail, de la conduite et du repos des conducteurs de véhicules automobiles soumis à l’OTR 1[^45] et à l’OTR 2[^46] font l’objet de contrôles.
 
 <sup>2</sup> Pour les conducteurs soumis à l’OTR 1, les autorités cantonales veillent à ce que, chaque année, des contrôles soient effectués sur au moins 3 % des jours de travail; au moins 30 % de ces contrôles doivent s’effectuer dans le cadre de contrôles routiers et au moins 50 % lors de contrôles d’entreprise.
 
@@ -311,9 +311,9 @@ Pour détecter rapidement des utilisations abusives ou des manipulations du tach
 - h. dates des remises à l’heure;
 - i. données d’étalonnage, y compris les dates des deux derniers étalonnages;
 - j. numéro de la plaque de contrôle du véhicule;
-- k. vitesse enregistrée par le tachygraphe.[^46]
+- k. vitesse enregistrée par le tachygraphe.[^47]
 
-<sup>3</sup> La police détruit les données télétransmises au plus tard trois heures après leur communication, sauf si elles laissent supposer une possible manipulation ou utilisation abusive du tachygraphe. Les données transmises sont détruites si cette supposition n’est pas confirmée lors de l’étape suivante du contrôle routier.[^47]
+<sup>3</sup> La police détruit les données télétransmises au plus tard trois heures après leur communication, sauf si elles laissent supposer une possible manipulation ou utilisation abusive du tachygraphe. Les données transmises sont détruites si cette supposition n’est pas confirmée lors de l’étape suivante du contrôle routier.[^48]
 
 ###### Art. 22 Contrôles d’entreprise
 
@@ -328,7 +328,7 @@ Des contrôles d’entreprise doivent être effectués notamment:
 
 <sup>3</sup> Les contrôles visés à l’al. 2 sont inclus dans les contrôles visés à l’art. 20.
 
-<sup>4</sup> Au lieu de se dérouler sur place, le contrôle peut se faire sur la base de documents de contrôle. Si l’entreprise saisit toutes les données à l’aide des moyens de contrôle visés à l’art. 13, let. b, c et d, OTR 1[^48] ou à l’art. 16*a* OTR 2[^49], elle peut, en prenant les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.[^50]
+<sup>4</sup> Au lieu de se dérouler sur place, le contrôle peut se faire sur la base de documents de contrôle. Si l’entreprise saisit toutes les données à l’aide des moyens de contrôle visés à l’art. 13, let. b, c et d, OTR 1[^49] ou à l’art. 16*a* OTR 2[^50], elle peut, en prenant les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.[^51]
 
 <sup>5</sup> Si possible, l’évaluation se fonde sur les moyens de contrôle d’au moins un mois.
 
@@ -365,8 +365,8 @@ Au moins une des procédures de contrôle suivantes doit être effectuée:
 - b.
   examen des documents attestant:
   - 1. un contrôle récent de l’état technique du véhicule (al. 4),
-  - 2. le dernier contrôle subséquent effectué selon l’art. 33 OETV[^51] ou la législation étrangère;
-- c. inspection technique visant à déceler les défauts d’entretien concernant un, plusieurs ou l’ensemble des points faisant l’objet du contrôle selon l’annexe I, ch. 10, de la directive 2000/30/CE[^52];
+  - 2. le dernier contrôle subséquent effectué selon l’art. 33 OETV[^52] ou la législation étrangère;
+- c. inspection technique visant à déceler les défauts d’entretien concernant un, plusieurs ou l’ensemble des points faisant l’objet du contrôle selon l’annexe I, ch. 10, de la directive 2000/30/CE[^53];
 - d. inspection définie à l’art. 33, al. 1<sup>bis</sup>, OETV si les défauts d’entretien, notamment une défectuosité des dispositifs de freinage, risquent de compromettre la sécurité.
 
 <sup>2</sup> L’inspection des dispositifs de freinage et des émissions d’échappement doit s’effectuer conformément aux dispositions de l’annexe II de la directive 2000/30/CE.
@@ -379,7 +379,7 @@ Au moins une des procédures de contrôle suivantes doit être effectuée:
 
 ###### Art. 25 Contrôle d’entretien du système antipollution
 
-<sup>1</sup> Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV[^53]), la police contrôle si le détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59*a* OCR[^54] a fait effectuer le service d’entretien du système antipollution.
+<sup>1</sup> Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV[^54]), la police contrôle si le détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59*a* OCR[^55] a fait effectuer le service d’entretien du système antipollution.
 
 <sup>2</sup> Elle peut effectuer des contrôles subséquents des gaz d’échappement selon l’art. 36 OETV sur la route et en collaboration avec l’autorité d’immatriculation.
 
@@ -387,7 +387,7 @@ Au moins une des procédures de contrôle suivantes doit être effectuée:
 
 ###### Art. 26 Contrôles routiers
 
-<sup>1</sup> Le contrôle des transports de marchandises dangereuses doit se faire selon la liste de l’annexe I de la directive 95/50/CE[^55].
+<sup>1</sup> Le contrôle des transports de marchandises dangereuses doit se faire selon la liste de l’annexe I de la directive (UE) 2022/1999[^56].
 
 <sup>2</sup> Les autorités cantonales veillent à ce qu’une proportion représentative des transports routiers de marchandises dangereuses soit soumise à des contrôles.
 
@@ -431,11 +431,11 @@ La police empêche le conducteur de reprendre la route:
 
 - a. s’il n’est pas titulaire du permis de conduire requis ou qu’il a conduit malgré le refus ou le retrait du permis;
 - b. s’il se trouve dans un état qui ne lui permet pas de conduire avec sûreté un véhicule pour lequel le permis de conduire n’est pas nécessaire;
-- c.[^56] s’il présente une concentration d’alcool dans l’air expiré de 0,25 mg/l ou plus;
-- c<sup>bis</sup>.[^57] s’il présente une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus, et s’il est soumis à l’interdiction de conduire sous l’influence de l’alcool visée à l’art. 2*a*, al. 1, OCR[^58];
+- c.[^57] s’il présente une concentration d’alcool dans l’air expiré de 0,25 mg/l ou plus;
+- c<sup>bis</sup>.[^58] s’il présente une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus, et s’il est soumis à l’interdiction de conduire sous l’influence de l’alcool visée à l’art. 2*a*, al. 1, OCR[^59];
 - d. si le conducteur n’observe pas une condition concernant la capacité visuelle;
 - e. s’il n’observe pas une restriction éventuelle inscrite dans le permis de conduire relative à l’utilisation d’un véhicule adapté à son infirmité ou à sa taille;
-- f. s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC[^59], et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
+- f. s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC[^60], et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
 
 ###### Art. 31 Saisie du permis d’élève conducteur ou du permis de conduire
 
@@ -443,7 +443,7 @@ La police empêche le conducteur de reprendre la route:
 
 La police saisit le permis d’élève conducteur ou le permis de conduire sur-le-champ si le conducteur:
 
-- a.[^60] est manifestement pris de boisson ou présente une concentration d’alcool dans l’air expiré de 0,40 mg/l ou plus;
+- a.[^61] est manifestement pris de boisson ou présente une concentration d’alcool dans l’air expiré de 0,40 mg/l ou plus;
 - b. est manifestement incapable de conduire pour d’autres raisons, ou qu’il
 - c. effectue une course d’apprentissage sans être accompagné conformément aux prescriptions.
 
@@ -483,7 +483,7 @@ La police saisit le permis de circulation sur-le-champ:
 
 <sup>1</sup> La saisie du permis de circulation et des plaques, l’interdiction de reprendre la route ou la saisie du véhicule sont admissibles lorsqu’il s’agit de véhicules étrangers qui se trouvent manifestement dans un état non réglementaire.
 
-<sup>2</sup> La saisie de plaques et de permis de circulation étrangers est également admissible si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2<sup>e</sup> phrase, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^61] est réservé.
+<sup>2</sup> La saisie de plaques et de permis de circulation étrangers est également admissible si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2<sup>e</sup> phrase, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^62] est réservé.
 
 <sup>3</sup> Les mesures ordonnées selon l’al. 1 doivent être annulées lorsque le véhicule incriminé se trouve de nouveau dans l’état réglementaire. S’il n’est pas possible de rétablir celui-ci, l’autorité cantonale annule les permis et détruit ou rend caduques les plaques. Elle envoie les permis à l’autorité d’immatriculation en lui annonçant que les plaques ont été détruites ou rendues caduques. Le détenteur peut exiger la restitution des plaques devenues caduques ou une preuve de leur destruction.
 
@@ -499,7 +499,7 @@ La police saisit le permis de circulation sur-le-champ:
 
 ###### Art. 36 Dénonciations
 
-La police communique à l’autorité compétente dans le domaine de la circulation routière du canton de domicile de l’auteur les dénonciations pour cause d’infraction à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations effectuées en vertu de l’art. 6, al. 4, de la loi du 18 mars 2016 sur les amendes d’ordre[^62].[^63]
+La police communique à l’autorité compétente dans le domaine de la circulation routière du canton de domicile de l’auteur les dénonciations pour cause d’infraction à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations effectuées en vertu de l’art. 6, al. 4, de la loi du 18 mars 2016 sur les amendes d’ordre[^63].[^64]
 
 ###### Art. 37 Soupçon d’inaptitude à la conduite
 
@@ -550,7 +550,7 @@ Les cantons communiquent annuellement à l’OFROU:
 - a. les données relevées lors des contrôles des marchandises dangereuses au sens de l’art. 48, let. b, ch. 1;
 - b. les données relevées lors des contrôles techniques au sens de l’art. 48, let. b, ch. 2;
 - c. les données relevées lors des contrôles des périodes de travail, de conduite et de repos au sens de l’art. 48, let. b, ch. 3;
-- d. le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 1[^64], ont été contrôlées;
+- d. le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 1[^65], ont été contrôlées;
 - e. les infractions commises en matière de périodes de travail, de conduite et de repos par les conducteurs étrangers en Suisse et les sanctions infligées ainsi que les sanctions pour les infractions commises par des conducteurs suisses dans un État membre de l’Union européenne.
 
 <sup>2</sup> L’OFROU règle les modalités des communications et la procédure qui s’y rapporte.
@@ -580,7 +580,7 @@ L’OFROU envoie un rapport:
   à la Commission de l’Union européenne:
   - 1. annuellement, concernant les contrôles relatifs aux marchandises dangereuses,
   - 2. tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos et les contrôles techniques;
-- b.[^65] au Forum international des transports de l’Organisation de coordination et de développement économiques, tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos.
+- b.[^66] au Forum international des transports de l’Organisation de coordination et de développement économiques, tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos.
 
 ## Section 3 Traitement des données
 
@@ -593,7 +593,7 @@ L’OFROU envoie un rapport:
 La base de données sert:
 
 - a. à établir les statistiques relatives aux contrôles exécutés conformément à la présente ordonnance;
-- b.[^66] à dresser le rapport à l’intention de la Commission européenne et du Forum international des transports concernant les contrôles exécutés conformément à la présente ordonnance.
+- b.[^67] à dresser le rapport à l’intention de la Commission européenne et du Forum international des transports concernant les contrôles exécutés conformément à la présente ordonnance.
 
 <sup>3</sup> Il est interdit de traiter toute donnée (art. 44 à 46 et 48) qui se rapporte à une personne identifiée ou identifiable.
 
@@ -649,9 +649,9 @@ Sera puni de l’amende quiconque:
 
 ###### Art. 50 Disposition transitoire
 
-En dérogation à l’art. 20, seuls 2 % par année des jours de travail des conducteurs soumis à l’OTR 1[^67] devront être contrôlés en 2008 et en 2009.
+En dérogation à l’art. 20, seuls 2 % par année des jours de travail des conducteurs soumis à l’OTR 1[^68] devront être contrôlés en 2008 et en 2009.
 
-###### Art. 50a[^68]
+###### Art. 50a[^69]
 
 ###### Art. 51 Entrée en vigueur
 
@@ -665,63 +665,64 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 [^6]: Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4929).
 [^7]: RS 822.222
 [^8]: RS 510.710
-[^9]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669. RO 2017 6559 annexe ch. I]. Voir actuellement la L du 18 mars 2016 (RS 314.1).
+[^9]: [RO 1972 742; 1996 1075; 2006 3545 art. 44 ch. 4; 2012 6291 ch. II; 2013 4669. RO 2017 6559 annexe ch. I]. Voir actuellement la L du 18 mars 2016 (RS 314.1).
 [^10]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^11]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^11]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
 [^12]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
 [^13]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
 [^14]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^15]: RS 314.1
-[^16]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^17]: Introduit par l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^18]: RS 631.0
-[^19]: Introduit par l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^20]: RS 740.1
-[^21]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
-[^22]: Abrogé par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4671).
-[^23]: Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 2355).
-[^24]: RS 941.210
-[^25]: Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 2355).
-[^26]: Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
-[^27]: Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 2355). Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^29]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^31]: RS 741.11
-[^32]: RS 941.210
-[^33]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^34]: RS 941.210
-[^35]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^36]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^15]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^16]: RS 314.1
+[^17]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^18]: Introduit par l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^19]: RS 631.0
+[^20]: Introduit par l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^21]: RS 740.1
+[^22]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
+[^23]: Abrogé par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4671).
+[^24]: Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 2355).
+[^25]: RS 941.210
+[^26]: Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 2355).
+[^27]: Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
+[^28]: Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 2355). Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^30]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^32]: RS 741.11
+[^33]: RS 941.210
+[^34]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^35]: RS 941.210
+[^36]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
 [^37]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^39]: Introduite par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^40]: RS 741.11
-[^41]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4929).
-[^44]: RS 822.221
-[^45]: RS 822.222
-[^46]: Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 239).
+[^38]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^40]: Introduite par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^41]: RS 741.11
+[^42]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4929).
+[^45]: RS 822.221
+[^46]: RS 822.222
 [^47]: Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 239).
-[^48]: RS 822.221
-[^49]: RS 822.222
-[^50]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4929).
-[^51]: RS 741.41
-[^52]: Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au contrôle technique routier des véhicules utilitaires circulant dans la Communauté (JO L 203 du 10.8.2000, p. 1; modifiée en dernier lieu par la directive 2003/26/CE, JO L 90 du 8.4.2003, p. 37)
-[^53]: RS 741.41
-[^54]: RS 741.11
-[^55]: Directive 95/50/CE du Conseil du 6 oct. 1995 concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route (JO L 249 du 17.10.1995, p. 35; modifiée en dernier lieu par la directive 2008/54/CE du Parlement européen et du Conseil du 17 juin 2008 (JO L 162 du 21.6.2008, p. 11; voir RO 2009 3139).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^57]: Introduite par le ch. I de l’O du 29 nov. 2013 (RO 2013 4671). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^58]: RS 741.11
-[^59]: RS 741.51
-[^60]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^61]: RS 741.31
-[^62]: RS 314.1
-[^63]: Nouvelle teneur de la phrase selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^64]: RS 822.221
-[^65]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
+[^48]: Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 239).
+[^49]: RS 822.221
+[^50]: RS 822.222
+[^51]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4929).
+[^52]: RS 741.41
+[^53]: Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au contrôle technique routier des véhicules utilitaires circulant dans la Communauté (JO L 203 du 10.8.2000, p. 1; modifiée en dernier lieu par la directive 2003/26/CE, JO L 90 du 8.4.2003, p. 37)
+[^54]: RS 741.41
+[^55]: RS 741.11
+[^56]: Directive (UE) 2022/1999 du Parlement européen et du Conseil du 19 octobre 2022 concernant des procédures uniformes en matière de contrôle des transports de marchandises dangereuses par route (JO L 274 du 24.10.2022, p. 1). Le renvoi a été adapté au 13 nov. 2022 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^58]: Introduite par le ch. I de l’O du 29 nov. 2013 (RO 2013 4671). Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^59]: RS 741.11
+[^60]: RS 741.51
+[^61]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
+[^62]: RS 741.31
+[^63]: RS 314.1
+[^64]: Nouvelle teneur de la phrase selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^65]: RS 822.221
 [^66]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
-[^67]: RS 822.221
-[^68]: Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2; RO 2009 5959). Abrogé par le ch. I de l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
+[^68]: RS 822.221
+[^69]: Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2; RO 2009 5959). Abrogé par le ch. I de l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
