@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "fr"
-version: "2020-11-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/6656/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/7044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement d'exécution du plan cantonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus («Contribution au financement des salaires des apprenti-e-s de première année»)
 
-du 24.11.2020 (version entrée en vigueur le 24.11.2020)
+du 24.11.2020 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -57,7 +57,7 @@ Arrête:
 
 <sup>3</sup> Les demandes doivent parvenir au plus tard, pour chacune des rentrées scolaires, respectivement jusqu'au 31 mars 2021, 31 mars 2022 et 30 novembre 2022.
 
-<sup>4</sup> Les demandes concernant les CFC d'agriculteurs et agricultrices changeant chaque année de formateurs et formatrices en entreprise sont traitées par l'Institut agricole de l'Etat de Fribourg (IAG). En effet, le montant global est réparti par l'IAG entre les entreprises formatrices, proportionnellement à la durée du contrat.
+<sup>4</sup> Les demandes concernant les CFC d'agriculteurs et agricultrices changeant chaque année de formateurs et formatrices en entreprise sont traitées par Grangeneuve. En effet, le montant global est réparti par Grangeneuve entre les entreprises formatrices, proportionnellement à la durée du contrat.
 
 ###### Art. 5
 
@@ -104,9 +104,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Acte | acte de base | 24.11.2020 | 2020_164 |
+| 14.12.2021 | Art. 4 al. 4 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.11.2020 | 24.11.2020 | 2020_164 |
+| Art. 4 al. 4 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |

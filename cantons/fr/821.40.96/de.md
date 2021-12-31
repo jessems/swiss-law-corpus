@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "de"
-version: "2020-11-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/6656/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/7044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)
 
-vom 24.11.2020 (Fassung in Kraft getreten am 24.11.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>3</sup> Das Gesuch ist für das jeweilige Schuljahr bis spätestens am 31. März 2021, 31. März 2022 oder 20. November 2022 einzureichen.
 
-<sup>4</sup> Die Gesuche für Landwirtinnen und Landwirte EFZ, die jedes Jahr den Bildungsbetrieb wechseln, werden vom Landwirtschaftlichen Institut des Kantons Freiburg (LIG) bearbeitet. Der gesamte Betrag des Gutscheins wird vom LIG auf die Lehrbetriebe im Verhältnis zur Dauer des Lehrvertrags aufgeteilt.
+<sup>4</sup> Die Gesuche für Landwirtinnen und Landwirte EFZ, die jedes Jahr den Bildungsbetrieb wechseln, werden von Grangeneuve bearbeitet. Der gesamte Betrag des Gutscheins wird von Grangeneuve auf die Lehrbetriebe im Verhältnis zur Dauer des Lehrvertrags aufgeteilt.
 
 ###### Art. 5
 
@@ -104,9 +104,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Erlass | Grunderlass | 24.11.2020 | 2020_164 |
+| 14.12.2021 | Art. 4 Abs. 4 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.11.2020 | 24.11.2020 | 2020_164 |
+| Art. 4 Abs. 4 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
