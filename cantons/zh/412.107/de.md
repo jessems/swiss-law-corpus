@@ -3,144 +3,160 @@ jurisdiction: "ZH"
 number: "412.107"
 title: "Spitalschulverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/412.107-083.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/412.107-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23948"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Spitalschulverordnung
+Spitalschulverordnung (SpiV)
 
-(vom 28. August 2013)[^1][^2]
+(vom 6. Oktober 2021)[^1][^2]
 
 Der Regierungsrat,
 
-gestützt auf § 14a des Volksschulgesetzes vom 7. Februar 2005[^3],
+gestützt auf §§ 14 a und 62 a des Volksschulgesetzes vom 7. Februar 2005[^3] (VSG), §§ 26 a und 31 a des Mittelschulgesetzes vom 13. Juni 1999[^4] und §§ 18 a und 36 a des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008[^5],
 
 beschliesst:
 
-# A. Unterricht
+# A. Angebot
 
-###### § 1 Voraussetzungen – a. Im Allgemeinen
+###### § 1 Gegenstand und Vollzug
 
-<sup>1</sup> Die Schulen von Spitälern und Kliniken (Spitalschulen) bieten Unterricht für Kinder und Jugendliche im Volksschulalter an, deren Spital- oder Klinikaufenthalt voraussichtlich insgesamt mindestens eine Woche dauert.
+<sup>1</sup> Diese Verordnung regelt das Angebot, die Organisation und die Finanzierung von schulischen Angeboten in Spitälern, in Kliniken und bei bestimmten Heimpflegeangeboten.
 
-<sup>2</sup> Der Unterricht wird auch jenen Kindern und Jugendlichen angeboten, die sich regelmässig nur tagsüber im Spital oder in der Klinik aufhalten.
+<sup>2</sup> Soweit der Vollzug dem Kanton obliegt, wird er vom Volksschulamt (Amt) wahrgenommen.
 
-<sup>3</sup> Der Unterricht beginnt in der Regel mit dem Eintritt in das Spital oder die Klinik.
+###### § 2 Voraussetzungen – a. im Allgemeinen
 
-###### § 2 b. Bei ausserkantonaler Schulpflicht
+<sup>1</sup> Die Schulen von Spitälern und Kliniken (Spitalschulen) bieten Unterricht für Kinder und Jugendliche ab dem Volksschulalter an. Der Unterricht wird auch jenen Kindern und Jugendlichen angeboten, die keine Bildungseinrichtung besuchen.
 
-Der Unterricht für Kinder und Jugendliche, die ausserhalb des Kantons Zürich schulpflichtig sind, setzt eine Kostengutsprache einer Behörde des Kantons voraus, der für die Erfüllung der Schulpflicht verantwortlich ist.
+<sup>2</sup> Bietet die Trägerschaft eines Heimpflegeangebots gemäss § 9 des Kinder- und Jugendheimgesetzes vom 27. November 2017[^6] vorübergehend Unterricht für Kinder und Jugendliche ab dem Volksschulalter an, gilt dieses Unterrichtsangebot als Spitalschulung.
 
-###### § 3 Aufnahme
+<sup>3</sup> Der Unterricht wird auch jenen Kindern und Jugendlichen angeboten, die sich regelmässig nur tagsüber im Spital, in der Klinik oder im Heimpflegeangebot aufhalten.
 
-<sup>1</sup> Die Aufnahme in die Spitalschule erfolgt mit Zustimmung der gesetzlichen Vertretung der Kinder und Jugendlichen.
+<sup>4</sup> Ausnahmsweise kann der Unterricht vor und nach dem Aufenthalt im Spital oder in der Klinik für Schülerinnen und Schüler der Volksschule auch in Form von Einzelunterricht durch die Gemeinde erfolgen, sofern dies medizinisch notwendig ist.
 
-<sup>2</sup> Das Spital oder die Klinik teilt in der Regel umgehend der Schulverwaltung der angestammten Schule die Aufnahme und den Abschluss des Unterrichts an der Spitalschule mit.
+###### § 3 b. Kostengutsprache für Kinder und Jugendliche mit ausserkantonalem Wohnsitz oder Lehrort
 
-###### § 4 Schulbetrieb
+<sup>1</sup> Für Kinder und Jugendliche mit ausserkantonalem Wohnsitz oder Lehrort holt die Spitalschule eine Kostengutsprache des Wohnsitz- oder Lehrortskantons ein.
+
+<sup>2</sup> Nimmt sie Kinder oder Jugendliche ohne Kostengutsprache auf, gehen die Kosten zu ihren Lasten.
+
+###### § 4 Aufnahme
+
+<sup>1</sup> Die Spitalschule holt vor der Aufnahme die Zustimmung der gesetzlichen Vertretung der Kinder und Jugendlichen ein. Bei Spitalschulen gemäss § 2 Abs. 2 kann auf die Zustimmung verzichtet werden, wenn eine Kindes- und Erwachsenenschutzbehörde, ein Gericht oder eine Jugendanwaltschaft die Einweisung in das Heimpflegeangebot angeordnet hat.
+
+<sup>2</sup> Die Spitalschule teilt der Schulverwaltung der angestammten Schule die Aufnahme und den Abschluss des Unterrichts an der Spitalschule in der Regel umgehend mit.
+
+<sup>3</sup> Der Unterricht für Schülerinnen und Schüler der Volksschule beginnt in der Regel mit dem Eintritt in das Spital oder die Klinik, wenn der Aufenthalt voraussichtlich insgesamt mindestens zwei Wochen dauert.
+
+<sup>4</sup> Der Unterricht in Spitalschulen gemäss § 2 Abs. 2 beginnt in der Regel mit dem Eintritt. Diese melden dem Amt die Beschulung von Kindern und Jugendlichen.
+
+###### § 5 Schulbetrieb
 
 <sup>1</sup> Die Spitalschule entscheidet über die Zuteilung der Kinder und Jugendlichen zur Klasse oder Abteilung.
 
-<sup>2</sup> Der Unterricht nimmt auf die betrieblichen Verhältnisse des Spitals oder der Klinik und auf den Gesundheitszustand der Kinder und Jugendlichen Rücksicht.
+<sup>2</sup> Die mit dem Unterricht beauftragten Lehrpersonen nehmen auf die betrieblichen Verhältnisse des Spitals, der Klinik oder des Heimpflegeangebots und auf den Gesundheitszustand der Kinder und Jugendlichen Rücksicht.
 
-<sup>3</sup> Er kann vom ordentlichen Lehrplan gemäss Volksschulgesetzgebung abweichen, namentlich bezüglich Unterrichtszeiten, Lektionentafel und Schulferien.
+<sup>3</sup> Der Unterricht kann vom ordentlichen Lehr- oder Bildungsplan abweichen, insbesondere bezüglich Unterrichtszeiten, Anzahl Lektionen und Schulferien.
 
 <sup>4</sup> Der Unterricht wird auf den Unterricht und anstehende Promotionen an der angestammten Schule abgestimmt.
 
-###### § 5 Sonderpädagogische Massnahmen
+###### § 6 Sonderpädagogische Massnahmen
 
-Therapien gemäss § 9 der Verordnung über die sonderpädagogischen Massnahmen vom 11. Juli 2007 (VSM)[^4] werden weitergeführt, soweit dies organisatorisch möglich ist.
+Therapien gemäss § 9 der Verordnung über die sonderpädagogischen Massnahmen vom 11. Juli 2007 (VSM)[^7] werden soweit möglich weitergeführt.
 
 # B. Bewilligung und Organisation
 
-###### § 6 Bewilligung
+###### § 7 Bewilligung
 
-<sup>1</sup> Spitalschulen benötigen eine Bewilligung des Volksschulamts (Amt).
+<sup>1</sup> Spitalschulen benötigen eine Bewilligung des Amtes.
 
 <sup>2</sup> Diese wird erteilt, wenn
 
 - a. die Spitalschule über ein vom Amt genehmigtes Rahmenkonzept verfügt,
-- b. das an der Spitalschule tätige Personal die Voraussetzungen nach § 8 erfüllt,
+- b. das an der Spitalschule tätige Personal die Voraussetzungen nach § 9 erfüllt,
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen.
 
-<sup>3</sup> Im Übrigen finden §§ 69–71 der Volksschulverordnung vom 28. Juni 2006[^5] sinngemäss Anwendung.
+<sup>3</sup> Im Übrigen finden §§ 69–71 der Volksschulverordnung vom 28. Juni 2006 (VSV)[^8] sinngemäss Anwendung.
 
-###### § 7 Stellenplan und Schulleitung
+###### § 8 Stellenplan
 
-<sup>1</sup> Das Amt legt den Stellenplan fest.
+Das Amt legt den Stellenplan fest.
 
-<sup>2</sup> Bei mehr als drei Mitarbeitenden kann eine Schulleitung eingerichtet werden.
+###### § 9 Anstellung
 
-###### § 8 Anstellung
-
-<sup>1</sup> Das Spital oder die Klinik stellt die Lehr- und Fachpersonen sowie die Schulleitung an.
+<sup>1</sup> Die Trägerschaft der Spitalschule stellt die Lehr- und Fachpersonen sowie die Schulleitung an.
 
 <sup>2</sup> Die Anstellung setzt eine Zulassung zum Schuldienst gemäss den gesetzlichen Bestimmungen über die Lehrerbildung voraus. Die Zulassung berechtigt an den Spitalschulen zur Unterrichtserteilung für sämtliche Stufen.
 
-<sup>3</sup> Für die Schulleitung wird eine entsprechende Ausbildung vorausgesetzt.
+<sup>3</sup> Die Anstellung als Schulleiterin oder als Schulleiter setzt eine Ausbildung gemäss § 29 c der Lehrpersonalverordnung vom 19. Juli 2000[^9] voraus.
 
-<sup>4</sup> Die Anstellung als sonderpädagogische Lehr- und Fachperson setzt eine anerkannte Ausbildung gemäss § 29 VSM[^4] voraus.
+<sup>4</sup> Die Anstellung als sonderpädagogische Lehr- und Fachperson setzt eine Ausbildung gemäss §§ 29 ff. VSM voraus.
 
-<sup>5</sup> Im Übrigen regelt das Spital oder die Klinik die Anstellungsbedingungen.
+<sup>5</sup> Die Bestimmungen des Lehrpersonalgesetzes vom 10. Mai 1999[^10] und der Lehrpersonalverordnung sowie § 29 d VSM sind in Bezug auf die Anstellungsbedingungen, den Berufsauftrag für Lehrpersonen, die Mitteilungspflichten sowie die Mitarbeiterbeurteilung sinngemäss anwendbar.
+
+<sup>6</sup> Im Übrigen regelt die Trägerschaft der Spitalschule die Anstellungsbedingungen.
 
 # C. Finanzierung
 
-###### § 9 Beitragsberechtigte Kosten
+###### § 10 Ausgabenkompetenz
 
-<sup>1</sup> Beitragsberechtigt sind die Kosten für das Personal gemäss Stellenplan, soweit die Löhne gemäss Personalverordnung vom 16. Dezember 1998[^6] und Lehrpersonalverordnung vom 19. Juli 2000[^7] für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
+Das Amt entscheidet über die Leistungsabgeltung der Spitalschulen unabhängig von ihrer Höhe.
 
-<sup>2</sup> Beitragsberechtigt sind weitere Betriebskosten, die für die Spitalschule im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen. Darin eingeschlossen sind Abschreibungen und Zinskosten für Investitionen in Neu- und Umbauten von Unterrichts- und notwendigen Nebenräumen sowie in deren Einrichtung.
+###### § 11 Beitragsberechtigte Kosten
 
-###### § 10 Versorgertaxe
+<sup>1</sup> Beitragsberechtigt sind die Kosten für das Personal gemäss Stellenplan, soweit die Entlöhnung die Löhne gemäss Personalverordnung vom 16. Dezember 1998[^11] und Lehrpersonalverordnung für die entsprechenden Lehr- und Fachpersonen nicht überschreitet.
 
-<sup>1</sup> Die Bildungsdirektion legt für die Schulung von Kindern und Jugendlichen, die im Kanton Zürich schulpflichtig sind, eine Versorgertaxe fest.
+<sup>2</sup> Beitragsberechtigt sind weitere Betriebskosten, die für die Spitalschule im Rahmen einer zweckmässigen und wirtschaftlichen Betriebsführung anfallen. Darin eingeschlossen sind Abschreibungen und Zinsen für Investitionen in Neu- und Umbauten von Unterrichts- und notwendigen Nebenräumen sowie deren Einrichtung.
 
-<sup>2</sup> Die Spitalschule stellt die Versorgertaxe jener Schulbehörde in Rechnung, die für die Erfüllung der Schulpflicht verantwortlich ist. Bei Mittelschülerinnen und Mittelschülern stellt sie die Versorgertaxe dem Mittelschul- und Berufsbildungsamt in Rechnung.
+<sup>3</sup> Das Verfahren für die Anerkennung von Abschreibungen auf Investitionen in Neu- und Umbauten von Unterrichts- und notwendigen Nebenräumen sowie in deren Einrichtung richtet sich nach der Verordnung über die Finanzierung der Sonderschulung vom 6. Oktober 2021[^12].
 
-<sup>3</sup> Die Versorgertaxe wird für jeden Tag erhoben, an dem das Kind bzw. die oder der Jugendliche unterrichtet wird.
+###### § 12 Vollkostentaxe
 
-<sup>4</sup> Die Spitalschule informiert die Schulbehörde nach Möglichkeit vor Beginn des Unterrichts über die voraussichtlichen Kosten.
+<sup>1</sup> Das Amt legt für die Schulung von Kindern und Jugendlichen, die ausserhalb des Kantons schulpflichtig sind, sowie für die Schulung von Jugendlichen, die keine Volksschule besuchen, eine Vollkostentaxe für jede Spitalschule fest.
 
-###### § 11 Vollkostentaxe
+<sup>2</sup> Die Spitalschule stellt die Vollkostentaxe der ausserkantonalen Behörde in Rechnung, welche die Kostengutsprache gemäss § 3 Abs. 1 geleistet hat.
 
-<sup>1</sup> Die Bildungsdirektion legt für die Schulung von Kindern und Jugendlichen, die ausserhalb des Kantons Zürich schulpflichtig sind, eine Vollkostentaxe für jede Spitalschule fest.
+<sup>3</sup> Die Vollkostentaxe wird für jeden Tag erhoben, an dem das Kind oder die oder der Jugendliche unterrichtet wird.
 
-<sup>2</sup> Die Spitalschule stellt die Vollkostentaxe der Behörde in Rechnung, welche die Kostengutsprache gemäss § 2 geleistet hat.
+<sup>4</sup> Bei Angeboten gemäss § 2 Abs. 2 wird die Vollkostentaxe an jedem Tag erhoben, an dem gleichzeitig die Heimpflegeleistung gemäss dem Kinder- und Jugendheimgesetz in Anspruch genommen wird.
 
-<sup>3</sup> Die Vollkostentaxe wird für jeden Tag erhoben, an dem das Kind bzw. die oder der Jugendliche unterrichtet wird.
+###### § 13 Vorfinanzierung
 
-###### § 12 Kostenanteil des Kantons
+<sup>1</sup> Das Amt übernimmt die Vorfinanzierung der Spitalschulen.
 
-<sup>1</sup> Der Kostenanteil wird aufgrund der beitragsberechtigten Kosten gemäss § 9 abzüglich der Taxen gemäss §§ 10 und 11 und Leistungen Dritter berechnet.
+<sup>2</sup> Es leistet für das laufende Jahr jeweils per Ende März und Ende Juli Teilzahlungen höchstens im Umfang der beitragsberechtigten Kosten.
 
-<sup>2</sup> Er wird vom Amt ausgerichtet.
+###### § 14 Kostenanteil der Gemeinden für den Unterricht der Volksschülerinnen und Volksschüler
 
-###### § 13 Berichterstattung
+<sup>1</sup> Der Kostenanteil der Gemeinden gemäss § 62 a Abs. 3 VSG berechnet sich aus den beitragsberechtigten Kosten der Spitalschulen abzüglich der Kostenanteile des Kantons sowie Leistungen Dritter.
 
-<sup>1</sup> Die Spitalschulen erstellen ein Budget und eine Rechnung für den Bereich Spitalschule zuhanden des Amts.
+<sup>2</sup> Der gesetzlich festgelegte Kostenanteil der Gemeinden wird durch die Anzahl Einwohnerinnen und Einwohner im Kanton per 31. Dezember des betroffenen Betriebsjahres dividiert und mit der Anzahl Einwohnerinnen und Einwohner jeder Gemeinde multipliziert.
 
-<sup>2</sup> Das Amt kann bei Bedarf Einsicht in weitere Unterlagen verlangen, wenn dies zur Festlegung der beitragsberechtigten Kosten notwendig ist.
+<sup>3</sup> Der vom Amt berechnete Kostenanteil wird den Gemeinden mit Primarschulaufgaben im Folgejahr per 30. Juni in Rechnung gestellt.
 
-# D. Aufsicht
+<sup>4</sup> Transportkosten im Zusammenhang mit der Spitalschulung richten sich nach § 8 Abs. 3 VSV.
 
-###### § 14 Zuständigkeit
+###### § 15 Berichterstattung
 
-Das Amt übt die Aufsicht über die Spitalschulen aus.
+<sup>1</sup> Die Spitalschulen erstellen ein Budget und eine Rechnung für den Bereich Spitalschule zuhanden des Amtes.
 
-# E. Übergangsbestimmung
+<sup>2</sup> Das Amt kann Einsicht in weitere Unterlagen verlangen, wenn dies zur Festlegung der beitragsberechtigten Kosten notwendig ist.
 
-###### § 15 Übergang der Anstellungsverhältnisse
+<sup>3</sup> Die Spitalschulen erbringen einen Nachweis für die geleisteten Schulungstage.
 
-Die Arbeitsverhältnisse des beim Kanton angestellten Personals bestehender Spitalschulen werden auf das Spital oder die Klinik übertragen. Art. 333 des Obligationenrechts[^8] gilt sinngemäss.
-
-[^1]: OS 68, 511; Begründung siehe ABl 2013-09-06.
-[^2]: Inkrafttreten: 1. Januar 2014.
+[^1]: OS 76, 589; Begründung siehe ABl 2021-10-29.
+[^2]: Inkrafttreten: 1. Januar 2022.
 [^3]: LS 412.100.
-[^4]: LS 412.103.
-[^5]: LS 412.101.
-[^6]: LS 177.11.
-[^7]: LS 412.311.
-[^8]: SR 220.
+[^4]: LS 413.21.
+[^5]: LS 413.31.
+[^6]: LS 852.2.
+[^7]: LS 412.103.
+[^8]: LS 412.101.
+[^9]: LS 412.311.
+[^10]: LS 412.31.
+[^11]: LS 177.11.
+[^12]: LS 412.106.
