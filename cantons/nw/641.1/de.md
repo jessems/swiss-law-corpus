@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "641.1"
 title: "Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210862/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/229403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12574"
 format: "pdf"
 ---
@@ -14,13 +14,12 @@ Gesetz
 über die sparsame Energienutzung und die Förderung
 erneuerbarer Energien
 (Kantonales Energiegesetz, kEnG)
-vom 16. Dezember 2009 (Stand 1. November 2021)
+vom 16. Dezember 2009 (Stand 1. Januar 2022)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 21 und 60 der Kantonsverfassung, in Ausführung von
 Art. 6 und 45–47 des eidgenössischen Energiegesetzes vom 30. September 2016 (EnG)1), *
 beschliesst:
-
 1 Allgemeine Bestimmung
 Art. 1
 
@@ -400,6 +399,14 @@ Die Ersatzabgabe beträgt je nicht realisierte kW-Leistung Fr. 1'000.–.
 Die Bewilligungsbehörde verfügt die Ersatzabgabe mit der Baubewilligung.
 3
 
+Art. 19c *
+
+3. Verwendung
+
+Der Kanton weist die Ersatzabgabe dem Fonds zur Finanzierung des
+Förderprogramms gemäss Art. 27 zu.
+1
+
 7
 
 641.1
@@ -578,6 +585,9 @@ Der Kanton fördert Massnahmen zur sparsamen und rationellen Energienutzung sowi
 
 Der Regierungsrat legt das kantonale Förderprogramm fest.
 
+Der Kanton führt einen Fonds zur Finanzierung des Förderprogramms. *
+3
+
 Art. 28
 
 Förderbeiträge
@@ -617,6 +627,9 @@ Der Regierungsrat berichtet dem Landrat im Rechenschaftsbericht
 über die Verwendung dieser Mittel.
 3
 
+11
+
+641.1
 5 Rechtsschutz, Strafbestimmungen
 Art. 30 *
 
@@ -625,13 +638,6 @@ Rechtsschutz
 Im Rahmen eines Baubewilligungsverfahrens sind die Rechtsschutzbestimmungen der Planungs- und Baugesetzgebung5) anwendbar.
 1
 
-5)
-
-NG 611.1
-
-11
-
-641.1
 Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz6).
 2
 
@@ -681,8 +687,10 @@ Vollzug
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 1
 
+5)
 6)
 
+NG 611.1
 NG 265.1
 
 12
@@ -783,7 +791,6 @@ Datum des Inkrafttretens: 1. Mai 2010
 14
 
 641.1
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1047,6 +1054,16 @@ A 2021, 601, 1239
 
 31.03.2021
 
+01.01.2022
+
+Art. 19c
+
+eingefügt
+
+A 2021, 601, 1239
+
+31.03.2021
+
 01.11.2021
 
 Art. 20
@@ -1117,6 +1134,16 @@ A 2021, 601, 1239
 
 31.03.2021
 
+01.01.2022
+
+Art. 27 Abs. 3
+
+eingefügt
+
+A 2021, 601, 1239
+
+31.03.2021
+
 01.11.2021
 
 Art. 28 Abs. 1
@@ -1124,6 +1151,19 @@ Art. 28 Abs. 1
 geändert
 
 A 2021, 601, 1239
+
+15
+
+641.1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
 
 31.03.2021
 
@@ -1145,19 +1185,6 @@ eingefügt
 
 A 2021, 601, 1239
 
-15
-
-641.1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
 31.03.2021
 
 01.11.2021
@@ -1171,7 +1198,6 @@ A 2021, 601, 1239
 16
 
 641.1
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1403,6 +1429,16 @@ eingefügt
 
 A 2021, 601, 1239
 
+Art. 19c
+
+31.03.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 601, 1239
+
 Art. 20
 
 31.03.2021
@@ -1493,6 +1529,16 @@ geändert
 
 A 2014, 874, 2227, 2228
 
+Art. 27 Abs. 3
+
+31.03.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 601, 1239
+
 Art. 28 Abs. 1
 
 31.03.2021
@@ -1513,6 +1559,19 @@ totalrevidiert
 
 A 2021, 601, 1239
 
+17
+
+641.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 30
 
 27.05.2015
@@ -1532,19 +1591,6 @@ Art. 35a
 eingefügt
 
 A 2021, 601, 1239
-
-17
-
-641.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 35b
 
