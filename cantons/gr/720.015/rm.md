@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "rm"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/211235/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211708/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la legislaziun da taglia
 (DERtLT)
-dals 27-11-2007 (versiun dals 01-07-2021)
+dals 27-11-2007 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 182 al. 4 da la Lescha federala dals 14 da december 1990 davart
 la taglia federala directa (LTFD) 1), sin l'art. 72 al. 3 da la Lescha federala dals 14 da
@@ -244,7 +244,7 @@ attempadas (art. 30 al. 1 lit. o LT)
 Libras da taglia èn las entradas sin basa da la Lescha federala davart las prestaziuns
 transitoricas per ils dischoccupads pli attempads2).
 Art. 11
-6. Daners da sesida (art. 31 al. 2 LT) *
+7. Daners da sesida (art. 31 al. 2 LT) *
 1
 Per activitads en uffizi accessoric a favur da la publicitad vala a partir da la perioda
 fiscala 2008 la suandanta regulaziun:
@@ -256,7 +256,7 @@ per imports che surpassan questa summa valan 50 pertschient, dentant
 maximalmain 1000 francs sco custs pauschals per realisar il gudogn. Custs
 effectivs per realisar il gudogn pli auts ston vegnir cumprovads en total.
 Art. 11a *
-7. Amortisaziuns e retenziuns *
+8. Amortisaziuns e retenziuns *
 1
 Las amortisaziuns tenor l'artitgel 32 alinea 1 litera a respectivamain tenor
 l'artitgel 81 alinea 1 litera b LT e las retenziuns tenor l'artitgel 32 alinea 1 litera b
@@ -272,7 +272,9 @@ CS 837.2
 
 720.015
 Art. 12
-8. Reservas per ils custs da perscrutaziun e da svilup a) princip *
+
+9. Reservas per ils custs da perscrutaziun e da svilup
+a) princip *
 1
 Reservas per la perscrutaziun e per il svilup en il senn da
 l'artitgel 32 alinea 1 litera c respectivamain da l'artitgel 81 alinea 1 litera d LT1) pon
@@ -294,12 +296,46 @@ dat nagins custs da perscrutaziun e da svilup durant la perioda numnada.
 Ils custs da perscrutaziun e da svilup per products u per projects, per ils quals igl è
 vegnida furmada ina reserva, ston vegnir cudeschads a quint da la reserva e na
 dastgan betg vegnir mess a quint als custs.
+Art. 14a *
+10. Sancziuns finanzialas (art. 32 al. 1 lit. h, al. 2 ed al. 3 LT)
+1
+Las persunas cun activitad da gudogn independenta pon deducir ils custs motivads
+da la fatschenta u da la professiun, en spezial las sancziuns che prelevan il gudogn,
+uschenavant ch'ellas n'han betg in intent penal.
+2
+Betg deducibels n'èn en spezial:
+a)
+pajaments da daners da corrupziun en il senn dal dretg penal svizzer;
+b)
+expensas fatgas per pussibilitar malfatgs u sco cuntraprestaziun per commetter
+malfatgs;
+c)
+multas e chastis pecuniars;
+d)
+sancziuns administrativas finanzialas, uschenavant ch'ellas n'han betg in intent
+penal.
+3
+Sche sancziuns tenor l'alinea 2 litera c e litera d èn vegnidas pronunziadas d'ina
+autoritad penala u administrativa da l'exteriur, èn ellas deduciblas, sche:
+a)
+la sancziun violescha l'urden public svizzer; u
+b)
+la pajataglia u il pajataglia cumprova vardaivlamain ch'ella u el ha fatg tut il
+pussaivel per sa cumportar confurm a la lescha.
+
+1)
+
+6
+
+DG 720.000
+
+720.015
 Art. 15
-9. Acquisiziuns cumpensatoricas *
+11. Acquisiziuns cumpensatoricas *
 1
 1 Sin ina dumonda motivada po il termin da dus onns per l'amortisaziun da l'object
 da cumpensaziun en il senn da l'artitgel 33 alinea 3 respectivamain da
-l'artitgel 84 alinea 3 LT2) vegnir prolungà per in ulteriur onn. L'autoritad da taxaziun
+l'artitgel 84 alinea 3 LT1) vegnir prolungà per in ulteriur onn. L'autoritad da taxaziun
 sto decider en chaussa entaifer 60 dis. La decisiun sto vegnir communitgada cun ina
 disposiziun, cunter la quala i po vegnir fatg protesta e recurs.
 2
@@ -307,7 +343,7 @@ Las dumondas che na vegnan betg acceptadas, na suspendan betg il termin da dus
 onns tenor l'artitgel 33 alinea 3 respectivamain tenor l'artitgel 84 alinea 3 LT.
 Art. 16
 
-10. Mantegniment d'immobiglias (art. 35 al. 2 LT)
+12. Mantegniment d'immobiglias (art. 35 al. 2 LT)
 a) deducziun pauschala *
 1
 Per la deducziun dals custs d'administraziun e da mantegniment da bains
@@ -319,33 +355,22 @@ b)
 20 pertschient da la rendita brutta da locaziun respectivamain da la valur da
 l'atgna locaziun per edifizis pli vegls.
 Art. 17
-1)
-2)
-
-6
-
-DG 720.000
-DG 720.000
-
 b) sututilisaziun
-
-720.015
 1
-
 En cas d'ina sututilisaziun sto la pauschala da mantegniment vegnir calculada sin
 basa da la valur da l'atgna locaziun main la deducziun per sututilisaziun.
 Art. 18 *
-11. Deducziun per uffants: concubinat (art. 38 al. 1 lit. d LT) *
+13. Deducziun per uffants: concubinat (art. 38 al. 1 lit. d LT) *
 1
 En relaziuns da concubinat cun uffants communabels vegni supponì ch'il partenari
 da concubinat cun l'entrada netta pli auta procuria principalmain per il
 mantegniment dals uffants.
 Art. 19
-12. Tariffa da pèrs maridads *
+14. Tariffa da pèrs maridads *
 1
 Sche l'uffant viva alternantamain en la chasada da la mamma respectivamain dal
 bab e sche nagin genitur na po deducir aliments per uffants, vegn concedida la
-distgargia en il senn da l'artitgel 39 alinea 3 LT 1) per regla a quel genitur cun
+distgargia en il senn da l'artitgel 39 alinea 3 LT 2) per regla a quel genitur cun
 l'entrada netta pli auta. *
 Art. 20 *
 
@@ -353,19 +378,6 @@ Art. 20 *
 
 1.3. TAGLIA SIN IL GUDOGN TRAS LA VENDITA DA BAINS
 IMMOBIGLIARS
-Art. 21
-Acts giuridics maschadads (art. 43 lit. a LT)
-1
-En cas d'acts giuridics che vegnan indemnisads parzialmain vegn suspendida
-l'imposiziun da taglia mo, sche l'indemnisaziun na surpassa betg la valur
-d'investiziun dal proprietari da fin ussa.
-2
-Per l'acquistader vegn applitgà l'artitgel 46 alinea 2 LT2) en il cas d'ina suspensiun
-fiscala. Autramain vala l'indemnisaziun sco pretsch d'acquist.
-3
-La deducziun per la durada dal possess vegn calculada tenor la durada media da la
-proprietad resguardond las valurs d'investiziun.
-
 1)
 2)
 
@@ -375,6 +387,19 @@ DG 720.000
 7
 
 720.015
+Art. 21
+Acts giuridics maschadads (art. 43 lit. a LT)
+1
+En cas d'acts giuridics che vegnan indemnisads parzialmain vegn suspendida
+l'imposiziun da taglia mo, sche l'indemnisaziun na surpassa betg la valur
+d'investiziun dal proprietari da fin ussa.
+2
+Per l'acquistader vegn applitgà l'artitgel 46 alinea 2 LT1) en il cas d'ina suspensiun
+fiscala. Autramain vala l'indemnisaziun sco pretsch d'acquist.
+3
+La deducziun per la durada dal possess vegn calculada tenor la durada media da la
+proprietad resguardond las valurs d'investiziun.
+
 1.4. VALITAZIUN TEMPORALA
 Art. 22
 
@@ -404,8 +429,43 @@ Art. 23a *
 
 …
 
+Art. 23b *
+1. Sancziuns finanzialas (art. 81 al. 1 lit. a e lit. j, al. 3 ed al. 3bis LT)
+1
+Tar las expensas motivadas da la fatschenta appartegnan en spezial las taglias
+federalas, chantunalas e communalas sco er las sancziuns che prelevan il gudogn,
+uschenavant ch'ellas n'han betg in intent penal.
+
+1)
+
+8
+
+DG 720.000
+
+720.015
+2
+
+Betg tar las expensas motivadas da la fatschenta n'appartegnan en spezial:
+a)
+pajaments da daners da corrupziun en il senn dal dretg penal svizzer;
+b)
+expensas fatgas per pussibilitar malfatgs u sco cuntraprestaziun per commetter
+malfatgs;
+c)
+multas;
+d)
+sancziuns administrativas finanzialas, uschenavant ch'ellas n'han betg in intent
+penal.
+3
+Sche sancziuns tenor l'alinea 2 litera c e litera d èn vegnidas pronunziadas d'ina
+autoritad penala u administrativa da l'exteriur, èn ellas deduciblas, sche:
+a)
+la sancziun violescha l'urden public svizzer; u
+b)
+la pajataglia u il pajataglia cumprova vardaivlamain ch'ella u el ha fatg tut il
+pussaivel per sa cumportar confurm a la lescha.
 Art. 24
-Societads cun entradas passivas *
+2. Societads cun entradas passivas *
 1
 Sco entradas passivas en il senn da l'artitgel 87 alinea 3 LT1) valan en spezial
 retgavs da chapital, taxas da licenzas e da patentas, tschains da fittanza sco er
@@ -419,13 +479,6 @@ Art. 24a *
 
 3. Las taglias a la funtauna *
 3.1. DISPOSIZIUNS GENERALAS *
-1)
-
-8
-
-DG 720.000
-
-720.015
 Art. 25
 1. Tariffas
 1
@@ -443,6 +496,14 @@ c)
 code tariffar C: conjugals che vivan en ina lètg giuridicamain ed effectivamain
 nunseparada, tar ils quals omadus conjugals han in'activitad da gudogn;
 d) * …
+
+1)
+
+DG 720.000
+
+9
+
+720.015
 e) * code tariffar E: persunas che vegnan suttamessas a la taglia en la procedura da
 rendaquint simplifitgada tenor l'artitgel 99a LT;
 f) * code tariffar F: cunfinarias e cunfinaris tenor la Cunvegna dals 3 d'october
@@ -477,17 +538,7 @@ l) * code tariffar P: cunfinarias e cunfinaris tenor la CID-D che adempleschan l
 premissas per il code tariffar H;
 m) * code tariffar Q: cunfinarias e cunfinaris tenor la CID-D che adempleschan las
 premissas per il code tariffar G.
-1)
-2)
-
-CS 0.642.045.43
-CS 0.672.913.62
-
-9
-
-720.015
 1bis
-
 La taglia a la funtauna (incl. part a la vischnanca ed a la baselgia) sin las entradas
 substitutivas cun il code tariffar G importa: *
 a)
@@ -508,7 +559,18 @@ h)
 19,1 % per ils ulteriurs 60 000.– fr.
 i)
 21,2 % per ils ulteriurs 640 000.– fr.
+
+1)
+2)
+
+10
+
+CS 0.642.045.43
+CS 0.672.913.62
+
+720.015
 j)
+
 20,0 % per tut las entradas suttamessas a la taglia, sche quellas
 surpassan 820 000.– fr.
 2
@@ -547,11 +609,8 @@ Per calcular la taglia a la funtauna vala confurm al senn l'artitgel 66 alinea 3
 LT. *
 Art. 27 *
 
-10
-
 …
 
-720.015
 Art. 27a *
 3. Entradas substitutivas
 1
@@ -565,7 +624,12 @@ Art. 27b *
 Sch'ina pajataglia u in pajataglia survegn las bunificaziuns d'ina debitura u d'in
 debitur da la prestaziun suttamessa a la taglia, che n'è betg domiciliada u domicilià
 en Svizra, vegn la pajataglia u il pajataglia taxà en la procedura ordinaria.
+
+11
+
+720.015
 2
+
 Ma en Svizra vegn la pajataglia u il pajataglia taxà a la funtauna, sche:
 a)
 la bunificaziun da la prestaziun vegn surpigliada d'in manaschi situà en Svizra
@@ -604,13 +668,6 @@ conjugals sa divorzieschan u sa separan effectivamain u giuridicamain. *
 5
 En cas da l'obligaziun da pajar taglia per ina part da l'onn vegn l'import minimal
 calculà tenor l'artitgel 66 alinea 3 LT. *
-1)
-
-CS 823.11
-
-11
-
-720.015
 Art. 28a *
 2. Taxaziun ordinaria posteriura sin dumonda (art. 105abis LT)
 1
@@ -621,6 +678,14 @@ Conjugals divorziads sco er separads effectivamain u giuridicamain ch'èn – si
 dumonda – vegnids suttamess ad ina taxaziun ordinaria posteriura tenor
 l'artitgel 105abis LT, vegnan suttamess ad ina taxaziun ordinaria posteriura fin a la fin
 da l'obligaziun da pajar la taglia a la funtauna.
+
+1)
+
+12
+
+CS 823.11
+
+720.015
 Art. 28b *
 3. Regulaziun da cas da direzza
 1
@@ -662,12 +727,7 @@ cun dretg da burgais svizzer u cun permissiun da domicil han per consequenza ch'
 lavuranta estra u in lavurant ester senza permissiun da domicil vegn puspè
 suttamessa u suttamess a la taglia a la funtauna a partir dal cumenzament dal mais
 suandant.
-
-12
-
-720.015
 3
-
 Eventuals pajaments anticipads d'avant la midada a la taxaziun a la funtauna sco er
 las taglias deducidas a la funtauna ston vegnir mess a quint.
 Art. 30 *
@@ -678,6 +738,9 @@ Art. 31 *
 
 …*
 
+13
+
+720.015
 3.3. PERSUNAS NATIRALAS SENZA DOMICIL FISCAL U
 SENZA DIMORA FISCALA EN SVIZRA E PERSUNAS
 GIURIDICAS SENZA SEDIA U SENZA ADMINISTRAZIUN
@@ -718,9 +781,6 @@ relaziuns nuncunvegnentas a favur u a disfavur da la pajataglia u dal pajataglia
 2
 Per introducir ina taxaziun ordinaria posteriura d'uffizi vala l'artitgel 125 LT davart
 la surannaziun da la taxaziun.
-13
-
-720.015
 Art. 34
 4. Artists, sportists e referents (art. 100 LT) *
 1
@@ -730,6 +790,9 @@ divididas cun il dumber dals dis da preschentaziun e da prova. Tar las entradas 
 quintan particularmain: *
 a) * las entradas bruttas inclusiv tut ils supplements e tut las entradas accessoricas
 sco er las prestaziuns en natiralias; e
+14
+
+720.015
 b) * tut las spesas, ils custs e las taglias a la funtauna che vegnan surpigliadas da
 l'organisatura u da l'organisatur.
 2
@@ -768,10 +831,6 @@ La taglia a la funtauna ch'è vegnida incassada vegn restituida tras l'Administr
 chantunala da taglia, sche la retschavidra u il retschavider da la prestaziun da
 chapital: *
 a) * fa ina dumonda correspundenta entaifer 3 onns dapi il pajament; e
-
-14
-
-720.015
 b) * agiuntescha a la dumonda ina conferma da l'autoritad da taglia cumpetenta dal
 stadi da domicil che ha il dretg da survegnir la prestaziun, che l'autoritad saja
 infurmada davart la prestaziun da chapital e che la retschavidra u il
@@ -785,12 +844,16 @@ La deducziun da la taglia a la funtauna croda, sche las entradas ch'èn suttames
 la taglia importan main che:
 a) * 300 francs en total tar artistas ed artists, tar sportistas e sportists e tar
 referentas e referents;
+15
+
+720.015
 b)
+c)
+d)
+
 300 francs durant l'onn chalendar tar commembers da cussegls
 d'administraziun;
-c)
 300 francs durant l'onn chalendar tar crediturs ipotecars;
-d)
 1000 francs durant l'onn chalendar tar retschaviders da prestaziuns da
 prevenziun.
 
@@ -817,16 +880,6 @@ La pajataglia u il pajataglia ubain la debitura u il debitur da la prestaziun ch
 suttamessa a la taglia ston – sin dumonda – infurmar l'administraziun chantunala da
 taglia davart las relaziuns ch'èn decisivas per incassar la taglia a la funtauna.
 L'artitgel 104 sco er ils artitgels 127 fin 132 LT2) valan confurm al senn.
-
-1)
-2)
-
-DG 720.000
-DG 720.000
-
-15
-
-720.015
 Art. 41
 b) obligaziuns spezialas da procedura da la debitura u dal debitur
 1
@@ -844,7 +897,17 @@ La debitura u il debitur da la prestaziun ch'è suttamessa a la taglia sto contr
 sche la tariffa è applitgabla cun u senza taglia da baselgia. Sche la pajataglia u il
 pajataglia na cumprova betg suffizientamain sias relaziuns persunalas en quest
 connex, vegn applitgada la tariffa ensemen cun la taglia da baselgia.
+1)
+2)
+
+16
+
+DG 720.000
+DG 720.000
+
+720.015
 3
+
 Il rendaquint da la taglia a la funtauna sto vegnir fatg mintga mais tras la debitura u
 il debitur da la prestaziun ch'è suttamessa a la taglia. L'Administraziun chantunala da
 taglia po, sin proposta da la debitura u dal debitur da la prestaziun ch'è suttamessa a
@@ -876,12 +939,7 @@ d) represchentanza necessaria
 Las autoritads da taglia pon pretender d'ina pajataglia u d'in pajataglia cun domicil
 u cun sedia a l'exteriur ch'ella u el designeschia ina represchentanta u in
 represchentant en Svizra.
-
-16
-
-720.015
 2
-
 Las persunas che dumondan ina taxaziun ordinaria posteriura tenor l'artitgel 105ater
 LT, ston inoltrar ils documents necessaris e designar in'adressa da consegna en
 Svizra. Sch'i na vegn designada nagina adressa da consegna u sche l'adressa da
@@ -899,6 +957,10 @@ la dimensiun da l'obligaziun da pajar taglia tar l'autoritad da taxaziun fin ils
 mars da l'onn fiscal che suonda la scadenza da la prestaziun, sch'ella u el: *
 a) * n'è betg perencletg cun la deducziun da la taglia a la funtauna tenor
 l'attestaziun tenor l'artitgel 104 LT; u
+
+17
+
+720.015
 b) * n'ha betg survegnì l'attestaziun tenor l'artitgel 104 LT da la patruna u dal
 patrun.
 2
@@ -930,10 +992,6 @@ prestaziun ch'è suttamessa a la taglia e ch'è vegnida pajada n'è betg vegnida
 deducida u n'è betg vegnida deducida cumplettamain per la taglia a la funtauna e
 sch'i n'è betg pussaivel d'incassar posteriuramain da la debitura u dal debitur la
 prestaziun ch'è suttamessa a la taglia. *
-
-17
-
-720.015
 Art. 44
 g) meds legals *
 1
@@ -954,6 +1012,14 @@ Il termin da pajament importa 30 dis dapi la facturaziun. *
 Per pajaments retardads vegn debità in tschains da retard tenor l'artitgel 153 LT. *
 5
 …*
+
+1)
+
+18
+
+DG 720.000
+
+720.015
 Art. 45a *
 5. Sistem da rendaquint simplifitgà (art. 39a LT) *
 1
@@ -981,28 +1047,31 @@ L'administraziun chantunala da taglia relascha directivas cumplementaras per las
 debituras e per ils debiturs da la prestaziun ch'è suttamessa a la taglia ed er per las
 vischnancas.
 
-1)
-
-18
-
-DG 720.000
-
-720.015
 4. Dretg da procedura
 4.1. PRINCIPS GENERALS DA PROCEDURA
 Art. 46a *
-Registraziun ed archivaziun electronica da datas
+1. Registraziun ed archivaziun electronica da datas *
 1
 L'administraziun chantunala da taglia relascha las regulaziuns per la transmissiun,
 per la forza da cumprova, per la durada d'archivar e per l'extincziun da las datas.
 Art. 47
-Posiziun dals conjugals (art. 123a al. 2 LT)
+
+2. Transmissiun electronica senza suttascripziun (art. 123a al. 2
+LT) *
 1
-Il termin per suttascriver la decleraziun da taglia tras l'autra conjugala u tras l'auter
-conjugal vegn da princip fixà tras la publicaziun en il fegl uffizial dal chantun e mo
+L'Administraziun chantunala da taglia relascha las directivas necessarias per la
+transmissiun electronica senza suttascripziun. *
+Art. 47a *
+3. Posiziun dals conjugals (art. 123b al. 2 LT)
+1
+Il termin per suttascriver la decleraziun da taglia tras l'autra conjugala u l'auter
+conjugal vegn da princip fixà tras ina publicaziun en il Fegl uffizial chantunal e mo
 en cas spezials tras ina invitaziun en scrit a la conjugala pertutgada u al conjugal
 pertutgà.
 
+19
+
+720.015
 4.2. PROCEDURA DA TAXAZIUN
 Art. 48
 
@@ -1034,10 +1103,6 @@ respectiv è ils 31 da mars da l'onn che suonda l'onn fiscal.
 4
 Tar imports pli pitschens po l'administraziun da taglia desister da far in quint da
 taglia provisoric.
-
-19
-
-720.015
 Art. 49a *
 2. Facturaziun sin via electronica (art. 152 al. 5 LT)
 1
@@ -1055,6 +1120,10 @@ eventual surpli vegnan bunifitgads respectivamain pajads ora als vendiders.
 Sche d'ina vendita na resulta nagina taglia sin il gudogn tras la vendita da bains
 immobigliars, mabain ina taglia sin las entradas, na vegn il pajament anticipà betg
 tschainsì.
+
+20
+
+720.015
 Art. 50
 
 4. Taxas d'admoniziun e da scussiun (art. 154a al. 2, art. 155 al. 1
@@ -1087,17 +1156,6 @@ Administraziun chantunala da taglia (art. 104 al. 4 LTFD) *
 1
 L'administraziun chantunala da taglia ha l'incumbensa da:
 a) * incassar las taglias a la funtauna tenor la LTFD3);
-1)
-2)
-3)
-
-20
-
-CS 831.30
-DG 546.250
-CS 642.11
-
-720.015
 b) * …
 c)
 persequitar defraudaziuns da taglia e violaziuns d'obligaziuns da procedura
@@ -1113,7 +1171,20 @@ Art. 53
 Las vischnancas èn obligadas da:
 a)
 publitgar las communicaziuns e las invitaziuns prescrittas;
+
+1)
+2)
+3)
+
+CS 831.30
+DG 546.250
+CS 642.11
+
+21
+
+720.015
 b)
+
 far il register da taglia tenor las instrucziuns da l'administraziun chantunala da
 taglia;
 c) * tegnair en salv las actas fiscalas tenor las instrucziuns da l'administraziun
@@ -1141,10 +1212,6 @@ current per l'onn proxim. *
 2
 L'administraziun da taglia po permetter ina quota pli auta en cas spezials motivads,
 sch'ils andaments da la lavur na vegnan betg difficultads tras quai.
-
-21
-
-720.015
 Art. 56
 4. Collavuraziun tar la taxaziun (art. 170 al. 1 LT)
 1
@@ -1162,6 +1229,10 @@ metter a disposiziun a la cumissaria u al cumissari da taglia sco er a sias
 collavuraturas ed a ses collavuraturs locals da lavur adattads cun ina
 infrastructura dad EED sco er il persunal qualifitgà necessari per liquidar las
 lavurs da secretariat.
+
+22
+
+720.015
 Art. 57
 
 5. Indemnisaziun
@@ -1201,12 +1272,7 @@ d)
 60 francs tar 80% dals cas
 e)
 65 francs tar 90% dals cas
-
-22
-
-720.015
 2
-
 La quota procentuala sto vegnir calculada dal total da las pajataglias e dals
 pajataglias main las persunas cun activitad da gudogn independenta.
 3
@@ -1218,6 +1284,14 @@ L'administraziun chantunala da taglia po reducir l'indemnisaziun, sche la persun
 che fa la taxaziun na posseda betg la scolaziun u la furmaziun supplementara en il
 dretg fiscal pretendida, ubain sche la qualitad da la lavur na correspunda betg a las
 pretensiuns dumandadas. *
+
+1)
+
+DG 720.000
+
+23
+
+720.015
 Art. 59a *
 
 6. Gestiun da las datas dal register ed annunzia (art. 171 al. 2 lit. b
@@ -1257,15 +1331,7 @@ sin il gudogn tras la vendita da bains immobigliars.
 2
 La pauschala per cas sto vegnir pajada er tar ina taxaziun nulla e tar in acquist da
 cumpensaziun.
-1)
-
-DG 720.000
-
-23
-
-720.015
 3
-
 Ina pretensiun posteriura en il senn da l'artitgel 52 alinea 2 LT1) na chaschuna
 naginas indemnisaziuns.
 Art. 61a *
@@ -1276,6 +1342,14 @@ indemnisaziun da 2,5 pertschient da la part communala retratga.
 2
 Las baselgias chantunalas ed ils cumins-baselgia indemniseschan l'administraziun
 chantunala da taglia cun 4 pertschient da la part retratga da la baselgia.
+
+1)
+
+24
+
+DG 720.000
+
+720.015
 Art. 61b *
 
 4. Taglia sin il gudogn, taglia sin il chapital e taglia da cultus (art.
@@ -1288,7 +1362,7 @@ incassadas.
 
 5. Taglia anticipada, imputaziun da taglias a la funtauna estras,
 restituziun e scuntrada da la retenziun supplementara da taglia
-USA2) *
+USA1) *
 Art. 62
 
 1. Restituziun
@@ -1308,22 +1382,8 @@ L'administraziun chantunala da taglia po far ina restituziun provisorica tar la 
 anticipada. La decisiun correspundenta na sto betg vegnir motivada e na po betg
 vegnir contestada.
 Art. 64
-
-1)
-2)
-
-24
-
 2. Restituziun u scuntrada (art. 72 LT)
-
-DG 720.000
-guarda art. 73 al. 1 LTA (CS 642.21), art. 15 ss. da l'Ordinaziun davart l'imputaziun da
-taglias a la funtauna estras (CS 672.201) sco er art. 11 ss. da l'Ordinaziun tar la cunvegna
-svizra-americana davart l'imposiziun dubla da taglia (CS 672.933.61)
-
-720.015
 1
-
 La restituziun da las taglias a la funtauna estras imputablas sco er da la retenziun
 supplementara da taglia USA vegn fatga tenor las reglas per la taglia anticipada
 (art. 72 LT). *
@@ -1331,9 +1391,23 @@ Art. 65
 3. Grevezza per il chantun e per las vischnancas
 1
 L'import da las taglias a la funtauna estras imputablas vegn – tenor l'Ordinaziun
-davart l'imputaziun da taglias a la funtauna estras 1) – repartì sin las singulas
+davart l'imputaziun da taglias a la funtauna estras 2) – repartì sin las singulas
 suveranitads fiscalas respectivamain sin ils singuls retschaviders da taglia. *
+
+1)
+
+2)
+
+guarda art. 73 al. 1 LTA (CS 642.21), art. 15 ss. da l'Ordinaziun davart l'imputaziun da
+taglias a la funtauna estras (CS 672.201) sco er art. 11 ss. da l'Ordinaziun tar la cunvegna
+svizra-americana davart l'imposiziun dubla da taglia (CS 672.933.61)
+CS 672.201
+
+25
+
+720.015
 2
+
 L'import che sto vegnir adossà a la Confederaziun vegn reducì per la part
 chantunala da la taglia federala directa. Questa reducziun va sin donn e cust dal
 chantun. *
@@ -1371,22 +1445,17 @@ schaner 2009 tras la vischnanca responsabla. Il medem vala per las decisiuns da
 recurs e da meds legals sco er per autras decisiuns.
 Art. 69b *
 
-1)
-
 c) taglia sin il gudogn tras la vendita da bains immobigliars
 (art. 19 al. 1 LTCTB)
-
-CS 672.201
-
-25
-
-720.015
 1
-
 La taxaziun da la taglia sin la vendita da bains immobigliars da la perioda fiscala
 2008 e da periodas fiscalas anteriuras è vegnida fatga da la vischnanca per las
 persunas giuridicas, da l'autoritad ch'è – tenor la lescha da taglia – cumpetenta per
 las taglias directas per las persunas natiralas.
+
+26
+
+720.015
 Art. 69c *
 d) correctura da la tariffa (art. 191a LT)
 1
@@ -1416,9 +1485,9 @@ disposiziuns executivas dals 13 da favrer 20011) cun resalva da l'artitgel 69.
 
 1)
 
-26
-
 CUL 2001 en il FUC 2001, 914 e midadas tenor il register da la CUL
+
+27
 
 720.015
 
@@ -1485,6 +1554,8 @@ Conclus
 15-10-2013
 15-10-2013
 15-10-2013
+
+28
 
 Entrada en vigur
 01-01-2008
@@ -1678,8 +1749,6 @@ integraziun
 Publicaziun en la CUL
 -
 
-27
-
 720.015
 Conclus
 15-10-2013
@@ -1748,8 +1817,6 @@ Conclus
 09-02-2021
 09-02-2021
 09-02-2021
-
-28
 
 Entrada en vigur
 01-01-2014
@@ -2022,6 +2089,8 @@ Publicaziun en la CUL
 2021-008
 2021-008
 
+29
+
 720.015
 Conclus
 09-02-2021
@@ -2090,6 +2159,8 @@ Conclus
 09-02-2021
 09-02-2021
 09-02-2021
+
+30
 
 Entrada en vigur
 01-01-2021
@@ -2363,30 +2434,98 @@ Publicaziun en la CUL
 2021-008
 2021-008
 
-29
-
 720.015
 Conclus
 09-02-2021
 21-12-2021
-
-30
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
 
 Entrada en vigur
 01-01-2021
 01-07-2021
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 
 Element
 Art. 69c
 Art. 10c
+Art. 11
+Art. 11a
+Art. 12
+Art. 14a
+Art. 15
+Art. 16
+Art. 18
+Art. 19
+Art. 23b
+Art. 24
+Art. 46a
+Art. 47
+Art. 47 al. 1
+Art. 47a
 
 Modificaziun
 integraziun
+integraziun
+midada dal titel
+midada dal titel
+midada dal titel
+integraziun
+midada dal titel
+midada dal titel
+midada dal titel
+midada dal titel
+integraziun
+midada dal titel
+midada dal titel
+midada dal titel
+midada
 integraziun
 
 Publicaziun en la CUL
 2021-008
 2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+2021-053
+
+31
 
 720.015
 
@@ -2407,23 +2546,33 @@ Art. 10b
 Art. 10c
 Art. 11
 Art. 11
+Art. 11
+Art. 11a
 Art. 11a
 Art. 11a
 Art. 12
 Art. 12
+Art. 12
+Art. 14a
+Art. 15
 Art. 15
 Art. 15
 Art. 16
 Art. 16
+Art. 16
 Art. 18
 Art. 18
 Art. 18
+Art. 18
+Art. 19
 Art. 19
 Art. 19
 Art. 19 al. 1
 Art. 20
 Art. 23a
 Art. 23a
+Art. 23b
+Art. 24
 Art. 24
 Art. 24
 Art. 24
@@ -2443,16 +2592,8 @@ Art. 25 al. 1, m)
 Art. 25 al. 1bis
 Art. 25 al. 2
 Art. 25 al. 2
-Art. 25 al. 3
-Art. 25 al. 3
-Art. 25 al. 4
-Art. 25 al. 4
-Art. 26
-Art. 26 al. 2
-Art. 26 al. 3
-Art. 26 al. 4
-Art. 26 al. 5
-Art. 26 al. 6
+
+32
 
 Conclus
 27-11-2007
@@ -2470,26 +2611,36 @@ Conclus
 21-12-2021
 15-02-2016
 11-12-2018
+21-12-2021
 15-02-2016
 11-12-2018
+21-12-2021
 15-02-2016
 11-12-2018
+21-12-2021
+21-12-2021
 15-02-2016
 11-12-2018
+21-12-2021
 15-02-2016
 11-12-2018
+21-12-2021
 18-12-2012
 15-02-2016
 11-12-2018
+21-12-2021
 15-02-2016
 11-12-2018
+21-12-2021
 15-02-2016
 15-10-2013
 11-12-2018
 09-02-2021
+21-12-2021
 22-12-2009
 11-12-2018
 09-02-2021
+21-12-2021
 01-03-2011
 09-02-2021
 15-10-2013
@@ -2505,16 +2656,6 @@ Conclus
 09-02-2021
 09-02-2021
 15-10-2013
-09-02-2021
-15-10-2013
-09-02-2021
-15-10-2013
-09-02-2021
-09-02-2021
-09-02-2021
-09-02-2021
-09-02-2021
-09-02-2021
 09-02-2021
 
 Entrada en vigur
@@ -2533,26 +2674,36 @@ Entrada en vigur
 01-07-2021
 01-01-2016
 01-01-2019
+01-01-2022
 01-01-2016
 01-01-2019
+01-01-2022
 01-01-2016
 01-01-2019
+01-01-2022
+01-01-2022
 01-01-2016
 01-01-2019
+01-01-2022
 01-01-2016
 01-01-2019
+01-01-2022
 01-01-2013
 01-01-2016
 01-01-2019
+01-01-2022
 01-01-2016
 01-01-2019
+01-01-2022
 01-01-2016
 01-01-2014
 01-01-2019
 01-01-2021
+01-01-2022
 01-01-2010
 01-01-2019
 01-01-2021
+01-01-2022
 01-01-2011
 01-01-2021
 01-01-2014
@@ -2568,16 +2719,6 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2014
-01-01-2021
-01-01-2014
-01-01-2021
-01-01-2014
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
-01-01-2021
 01-01-2021
 
 Modificaziun
@@ -2596,8 +2737,14 @@ integraziun
 integraziun
 midada dal titel
 midada dal titel
+midada dal titel
 integraziun
 midada dal titel
+midada dal titel
+midada dal titel
+midada dal titel
+midada dal titel
+integraziun
 midada dal titel
 midada dal titel
 midada dal titel
@@ -2609,39 +2756,33 @@ midada dal titel
 midada dal titel
 midada dal titel
 midada dal titel
+midada dal titel
+midada dal titel
 midada
 aboliziun
 integraziun
 aboliziun
+integraziun
 midada dal titel
 midada dal titel
 midada dal titel
-aboliziun
-midada
-midada
-midada
-midada
-midada
-aboliziun
-midada
-midada
-integraziun
-aboliziun
-midada
-integraziun
-integraziun
-midada
-midada
-midada
-midada
-integraziun
-aboliziun
 midada dal titel
 aboliziun
+midada
+midada
+midada
+midada
+midada
 aboliziun
-aboliziun
-aboliziun
+midada
+midada
 integraziun
+aboliziun
+midada
+integraziun
+integraziun
+midada
+midada
 
 Publicaziun en la CUL
 2020-010
@@ -2656,23 +2797,33 @@ Publicaziun en la CUL
 2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
+2021-053
 2016-002
 2018-019
 2021-008
+2021-053
 2018-019
 2021-008
+2021-053
 2021-008
 2021-008
 2021-008
@@ -2685,19 +2836,19 @@ Publicaziun en la CUL
 2021-008
 2021-008
 2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-
-31
 
 720.015
 Element
+Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 25 al. 4
+Art. 26
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
+Art. 26 al. 6
 Art. 26 al. 7
 Art. 27
 Art. 27 al. 1
@@ -2754,20 +2905,18 @@ Art. 37 al. 1, a)
 Titel 3.4.
 Art. 38 al. 1
 Art. 40
-Art. 41 al. 1, b)
-Art. 41 al. 1, c)
-Art. 41 al. 3
-Art. 41 al. 3
-Art. 41 al. 4
-Art. 41 al. 4
-Art. 41 al. 5
-Art. 41 al. 5
-Art. 41a
-Art. 41b
-
-32
 
 Conclus
+15-10-2013
+09-02-2021
+15-10-2013
+09-02-2021
+09-02-2021
+09-02-2021
+09-02-2021
+09-02-2021
+09-02-2021
+09-02-2021
 09-02-2021
 09-02-2021
 15-02-2016
@@ -2824,18 +2973,18 @@ Conclus
 15-10-2013
 09-02-2021
 15-10-2013
-15-10-2013
-15-10-2013
-15-10-2013
-09-02-2021
-15-10-2013
-09-02-2021
-15-10-2013
-09-02-2021
-09-02-2021
-09-02-2021
 
 Entrada en vigur
+01-01-2014
+01-01-2021
+01-01-2014
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 01-01-2021
 01-01-2021
 01-01-2016
@@ -2892,18 +3041,18 @@ Entrada en vigur
 01-01-2014
 01-01-2021
 01-01-2014
-01-01-2014
-01-01-2014
-01-01-2014
-01-01-2021
-01-01-2014
-01-01-2021
-01-01-2014
-01-01-2021
-01-01-2021
-01-01-2021
 
 Modificaziun
+midada
+midada
+integraziun
+aboliziun
+midada dal titel
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+integraziun
 integraziun
 aboliziun
 midada
@@ -2960,41 +3109,19 @@ midada
 midada
 midada
 revisiun totala
-midada
-aboliziun
-midada
-midada
-integraziun
-aboliziun
-integraziun
-aboliziun
-integraziun
-integraziun
 
 Publicaziun en la CUL
 2021-008
 2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 2016-002
-2016-002
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
-2021-008
 2016-002
 2021-008
 2021-008
@@ -3015,6 +3142,7 @@ Publicaziun en la CUL
 2021-008
 2021-008
 2021-008
+2016-002
 2021-008
 2021-008
 2021-008
@@ -3022,9 +3150,36 @@ Publicaziun en la CUL
 2021-008
 2021-008
 2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+-
+
+33
 
 720.015
 Element
+Art. 41 al. 1, b)
+Art. 41 al. 1, c)
+Art. 41 al. 3
+Art. 41 al. 3
+Art. 41 al. 4
+Art. 41 al. 4
+Art. 41 al. 5
+Art. 41 al. 5
+Art. 41a
+Art. 41b
 Art. 42
 Art. 42
 Art. 42 al. 1
@@ -3049,6 +3204,10 @@ Art. 45b
 Art. 45b al. 1
 Art. 46
 Art. 46a
+Art. 46a
+Art. 47
+Art. 47 al. 1
+Art. 47a
 Art. 48
 Art. 48a
 Art. 48a al. 1
@@ -3077,23 +3236,21 @@ Art. 58 al. 1
 Art. 59 al. 4
 Art. 59a
 Art. 60 al. 3
-Art. 61a
-Art. 61b
-Titel 5.
-Art. 64 al. 1
-Art. 65 al. 1
-Art. 65 al. 2
-Titel 6.
-Art. 66
-Art. 67
-Art. 68
-Art. 69
-Art. 69a
-Art. 69b
-Art. 69c
+
+34
 
 Conclus
 15-10-2013
+15-10-2013
+15-10-2013
+09-02-2021
+15-10-2013
+09-02-2021
+15-10-2013
+09-02-2021
+09-02-2021
+09-02-2021
+15-10-2013
 09-02-2021
 09-02-2021
 09-02-2021
@@ -3117,6 +3274,10 @@ Conclus
 09-02-2021
 15-10-2013
 15-02-2016
+21-12-2021
+21-12-2021
+21-12-2021
+21-12-2021
 18-12-2012
 18-12-2012
 15-02-2016
@@ -3145,23 +3306,19 @@ Conclus
 15-10-2013
 15-10-2013
 15-02-2016
-15-10-2013
-15-02-2016
-17-03-2020
-17-03-2020
-17-03-2020
-17-03-2020
-22-12-2009
-22-12-2009
-22-12-2009
-22-12-2009
-22-12-2009
-22-12-2009
-22-12-2009
-09-02-2021
 
 Entrada en vigur
 01-01-2014
+01-01-2014
+01-01-2014
+01-01-2021
+01-01-2014
+01-01-2021
+01-01-2014
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2014
 01-01-2021
 01-01-2021
 01-01-2021
@@ -3185,6 +3342,10 @@ Entrada en vigur
 01-01-2021
 01-01-2014
 01-01-2016
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 01-01-2013
 01-01-2013
 01-01-2016
@@ -3213,22 +3374,18 @@ Entrada en vigur
 01-01-2014
 01-01-2014
 01-01-2016
-01-01-2014
-01-01-2016
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2020
-01-01-2010
-01-01-2010
-01-01-2010
-01-01-2010
-01-01-2010
-01-01-2010
-01-01-2010
-01-01-2021
 
 Modificaziun
+midada
+aboliziun
+midada
+midada
+integraziun
+aboliziun
+integraziun
+aboliziun
+integraziun
+integraziun
 revisiun totala
 midada dal titel
 midada
@@ -3254,6 +3411,10 @@ midada
 midada dal titel
 integraziun
 midada dal titel
+midada dal titel
+midada
+integraziun
+midada dal titel
 integraziun
 midada
 aboliziun
@@ -3278,20 +3439,6 @@ midada
 midada
 aboliziun
 midada
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-midada
-midada
-integraziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada dal titel
 integraziun
 integraziun
 integraziun
@@ -3306,10 +3453,19 @@ Publicaziun en la CUL
 2021-008
 2021-008
 2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 2016-002
 2016-002
 2021-008
 2016-002
+2021-053
+2021-053
+2021-053
+2021-053
 2016-002
 2016-002
 2016-002
@@ -3323,37 +3479,91 @@ Publicaziun en la CUL
 2016-002
 2016-002
 2016-002
-2016-002
-2020-010
-2020-010
-2020-010
-2020-010
-2021-008
-
-33
 
 720.015
 Element
+Art. 61a
+Art. 61b
+Titel 5.
+Art. 64 al. 1
+Art. 65 al. 1
+Art. 65 al. 2
+Titel 6.
+Art. 66
+Art. 67
+Art. 68
+Art. 69
+Art. 69a
+Art. 69b
+Art. 69c
 Agiunta 1
 Agiunta 2
 
-34
-
 Conclus
+15-10-2013
+15-02-2016
+17-03-2020
+17-03-2020
+17-03-2020
+17-03-2020
+22-12-2009
+22-12-2009
+22-12-2009
+22-12-2009
+22-12-2009
+22-12-2009
+22-12-2009
+09-02-2021
 15-02-2016
 15-02-2016
 
 Entrada en vigur
+01-01-2014
+01-01-2016
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2020
+01-01-2010
+01-01-2010
+01-01-2010
+01-01-2010
+01-01-2010
+01-01-2010
+01-01-2010
+01-01-2021
 01-01-2016
 01-01-2016
 
 Modificaziun
 integraziun
 integraziun
+midada
+midada
+midada
+integraziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada dal titel
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2016-002
+2020-010
+2020-010
+2020-010
+2020-010
+2021-008
 2016-002
+2016-002
+
+35
 
 720.015-A1
 
