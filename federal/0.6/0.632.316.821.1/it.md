@@ -4,8 +4,8 @@ sr: "0.632.316.821.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/606"
 title: "Accordo agricolo del 17 dicembre 2009 tra la Confederazione Svizzera e la Repubblica di Serbia (con allegati)"
 lang: "it"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20170201/it/xml/fedlex-data-admin-ch-eli-cc-2010-606-20170201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-606-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,29 +13,29 @@ format: "akn"
 
 RU **2010** 4159; FF **2010** 393
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo agricolo <br>tra la Confederazione Svizzera e la Repubblica di Serbia
 
-Concluso a Ginevra il 17 dicembre 2009 <br>Approvato dall’Assemblea federale il 15 marzo 2010[^2] <br>Entrato in vigore per la Svizzera il 1° ottobre 2010
+Concluso a Ginevra il 17 dicembre 2009 <br>Approvato dall’Assemblea federale il 15 marzo 2010[^1] <br>Entrato in vigore per la Svizzera il 1° ottobre 2010
 
-(Stato 1° febbraio 2017)
+(Stato 1° gennaio 2022)
 
 ###### Art. 1 Portata e campo d’applicazione
 
-<sup>1.</sup> Il presente Accordo sul commercio di prodotti agricoli tra la Confederazione Svizzera (di seguito denominata «Svizzera») e la Repubblica di Serbia (di seguito denominata «Serbia») è concluso facendo seguito all’Accordo di libero scambio tra gli Stati dell’AELS e la Serbia (di seguito denominato «Accordo di libero scambio»), firmato il 17 dicembre 2009[^3], in particolare ai sensi dell’articolo 6 paragrafo 2 di tale Accordo.
+<sup>1.</sup> Il presente Accordo sul commercio di prodotti agricoli tra la Confederazione Svizzera (di seguito denominata «Svizzera») e la Repubblica di Serbia (di seguito denominata «Serbia») è concluso facendo seguito all’Accordo di libero scambio tra gli Stati dell’AELS e la Serbia (di seguito denominato «Accordo di libero scambio»), firmato il 17 dicembre 2009[^2], in particolare ai sensi dell’articolo 6 paragrafo 2 di tale Accordo.
 
-<sup>2.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein fino a quando il Trattato di unione doganale concluso il 29 marzo 1923[^4] tra la Svizzera e il Principato del Liechtenstein rimane in vigore.
+<sup>2.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein fino a quando il Trattato di unione doganale concluso il 29 marzo 1923[^3] tra la Svizzera e il Principato del Liechtenstein rimane in vigore.
 
 ###### Art. 2 Concessioni tariffarie
 
 La Serbia accorda concessioni tariffarie per i prodotti agricoli originari della Svizzera specificati nell’Allegato 1. La Svizzera accorda concessioni tariffarie per i prodotti agricoli originari della Serbia specificati nell’Allegato 2.
 
-###### Art. 3 Regole d’origine e procedure doganali
+###### Art. 3[^4] Regole di origine e cooperazione amministrativa
 
-<sup>1.</sup> Le regole d’origine e le disposizioni sulla cooperazione in ambito doganale specificate nel Protocollo B dell’Accordo di libero scambio si applicano al presente Accordo, fatte salve le disposizioni di cui al paragrafo 2. In tale Protocollo, ogni riferimento agli «Stati dell’AELS» va inteso come riferito alla Svizzera.
+<sup>1.</sup> I diritti e gli obblighi delle Parti contraenti in relazione alle regole d’origine e alla cooperazione amministrativa tra le autorità doganali delle Parti contraenti sono disciplinati dal Protocollo B dell’Accordo di libero scambio[^5].
 
-<sup>2.</sup> Ai fini del presente Accordo, gli articoli 3 e 4 del Protocollo B dell’Accordo di libero scambio non si applicano a prodotti coperti dal presente Accordo che sono esportati da uno Stato dell’AELS all’altro.
+<sup>2.</sup> Nel Protocollo B, ogni riferimento agli «Stati dell’AELS» va inteso come riferito alla Svizzera.
 
 ###### Art. 4 Dialogo
 
@@ -47,11 +47,11 @@ Le Parti si adoperano per promuovere una progressiva liberalizzazione del commer
 
 ###### Art. 6 Accordo dell’OMC sull’agricoltura
 
-Le Parti riaffermano i loro diritti e i loro obblighi derivanti dall’Accordo dell’OMC sull’agricoltura[^5]*.*
+Le Parti riaffermano i loro diritti e i loro obblighi derivanti dall’Accordo dell’OMC sull’agricoltura[^6]*.*
 
 ###### Art. 7 Disposizioni dell’Accordo di libero scambio
 
-Le disposizioni sul campo d’applicazione territoriale (art. 3), sul governo centrale, regionale e locale (art. 4), sulle restrizioni quantitative (art. 10), sulle misure sanitarie e fitosanitarie (art. 12), sui regolamenti tecnici (art. 13), sulle misure anti-dumping (art. 18) e sulle misure di salvaguardia bilaterali (art. 21), nonché il capitolo 8[^6] sulla composizione delle controversie dell’Accordo di libero scambio si applicano, *mutatis muta**n**dis*, tra le Parti al presente Accordo.
+Le disposizioni sul campo d’applicazione territoriale (art. 3), sul governo centrale, regionale e locale (art. 4), sulle restrizioni quantitative (art. 10), sulle misure sanitarie e fitosanitarie (art. 12), sui regolamenti tecnici (art. 13), sulle misure anti-dumping (art. 18) e sulle misure di salvaguardia bilaterali (art. 21), nonché il capitolo 8[^7] sulla composizione delle controversie dell’Accordo di libero scambio si applicano, *mutatis muta**n**dis*, tra le Parti al presente Accordo.
 
 ###### Art. 8 Entrata in vigore e relazione tra il presente Accordo e l’Accordo <br>di libero scambio
 
@@ -1550,9 +1550,10 @@ Allegato 2
 |  | – – altri: |  |  |  |  |
 | 2403.9930 | – – – acqua di tabacco | 0.00 |  |  |  |
 
-[^1]: Dal testo originale inglese.
-[^2]: Art. 1 cpv. 1 lett. b del DF del 15 mar. 2010 (RU 2010 4135).
-[^3]: RS 0.632.316.821
-[^4]: RS 0.631.112.514
-[^5]: RS 0.632.20, Allegato 1A.3
-[^6]: Nuovo riferimento giusta l’art. 6 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016, in vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
+[^1]: Art. 1 cpv. 1 lett. b del DF del 15 mar. 2010 (RU 2010 4135).
+[^2]: RS 0.632.316.821
+[^3]: RS 0.631.112.514
+[^4]: Nuovo testo giusta l’emendamento del 28 mag. 2021, in vigore per la Svizzera dal 1° gen. 2022 (RU 2022 25).
+[^5]: RS 0.632.316.821
+[^6]: RS 0.632.20, Allegato 1A.3
+[^7]: Nuovo riferimento giusta l’art. 6 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016, in vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
