@@ -4,8 +4,8 @@ sr: "518.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/790"
 title: "Ordinanza del DDPS del 29 novembre 2013 sull'identificazione militare"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2013-790-20190101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-790-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordinanza del DDPS<br>sull’identificazione militare
 
-del 29 novembre 2013 (Stato 1° gennaio 2019)
+del 29 novembre 2013 (Stato 1° gennaio 2022)
 
-Il Dipartimento federale della difesa, della protezione della popolazione e<br>dello sport (DDPS),<br>d’intesa con il Dipartimento federale delle finanze,
+Il Dipartimento federale della difesa, della protezione della popolazione e <br>dello sport (DDPS), <br>d’intesa con il Dipartimento federale delle finanze,
 
 visto l’articolo 1 del decreto del Consiglio federale del 29 agosto 1952[^1] concernente l’applicazione nell’esercito delle Convenzioni di Ginevra,
 
@@ -63,13 +63,13 @@ Il contenuto e la forma delle tessere d’identità e della targhetta di riconos
 
 La tessera d’identità grigia contiene:
 
-- a. il numero d’assicurato come numero di matricola;
+- a. il numero AVS[^10] come numero di matricola;
 - b. il cognome;
 - c. il nome; in caso di più nomi, solo quello usuale;
 - d. la data di nascita con giorno, mese, anno;
 - e. il grado militare o eventualmente la funzione d’ufficiale;
 - f. la firma;
-- g. il bollo del Comando Istruzione[^10].
+- g. il bollo del Comando Istruzione[^11].
 
 <sup>2</sup>
 
@@ -86,7 +86,7 @@ La targhetta di riconoscimento contiene:
 
 - a.
   sul recto:
-  - 1. il numero d’assicurato come numero di matricola,
+  - 1. il numero AVS come numero di matricola,
   - 2. il cognome,
   - 3. il nome; in caso di più nomi, solo quello usuale,
   - 4. la data di nascita con giorno, mese, anno;
@@ -101,7 +101,7 @@ I dati delle tessere d’identità e della targhetta di riconoscimento devono co
 
 ###### Art. 8 Raccolta dei dati
 
-<sup>1</sup> I dati necessari per le tessere d’identità e la targhetta di riconoscimento sono ottenuti dal Sistema di gestione del personale dell’esercito e della protezione civile (PISA). [^11]
+<sup>1</sup> I dati necessari per le tessere d’identità e la targhetta di riconoscimento sono ottenuti dal Sistema di gestione del personale dell’esercito e della protezione civile (PISA).[^12]
 
 <sup>2</sup> I dati di persone non registrate nel PISA sono raccolti presso le aziende militari.
 
@@ -116,7 +116,7 @@ I dati delle tessere d’identità e della targhetta di riconoscimento devono co
 Ricevono la tessera d’identità grigia:
 
 - a. i militari e tutte le altre persone impiegate nell’esercito;
-- b. il personale di imprese private e di stabilimenti e aziende militari per i quali il Consiglio federale, sulla base dell’articolo 81 della legge militare del 3 febbraio 1995[^12] (LM), ha decretato l’esercizio militare;
+- b. il personale di imprese private e di stabilimenti e aziende militari per i quali il Consiglio federale, sulla base dell’articolo 81 della legge militare del 3 febbraio 1995[^13] (LM), ha decretato l’esercizio militare;
 - c. le persone attribuite o assegnate all’esercito secondo l’articolo 6 LM;
 - d. i membri del Corpo delle guardie di confine per i quali il Consiglio federale disciplina, secondo l’articolo 110 capoverso 4 LM, la consegna dell’equipaggiamento personale.
 
@@ -127,7 +127,7 @@ Ricevono la tessera d’identità blu:
 - a. il personale sanitario dell’esercito;
 - b. gli altri militari incorporati in formazioni sanitarie o della Croce Rossa;
 - c. il personale dell’assistenza spirituale dell’esercito;
-- d. gli aiuti sanitari volontari.[^13]
+- d. gli aiuti sanitari volontari.[^14]
 
 <sup>4</sup>
 
@@ -163,11 +163,11 @@ Ricevono una targhetta di riconoscimento:
 
 <sup>2</sup> Il comandante di circondario o l’organo amministrativo competente che procede alla modifica dei dati personali nel libretto di servizio, trasmette le modifiche nonché la vecchia targhetta di riconoscimento e le vecchie tessere d’identità al Comando Istruzione.
 
-<sup>3</sup> I cambiamenti di grado o di funzione d’ufficiale sono iscritti nelle tessere d’identità dall’organo competente per i compiti di controllo secondo gli articoli 102–105 dell’ordinanza del 22 novembre 2017[^14] concernente l’obbligo di prestare servizio militare.[^15]
+<sup>3</sup> I cambiamenti di grado o di funzione d’ufficiale sono iscritti nelle tessere d’identità dall’organo competente per i compiti di controllo secondo gli articoli 102–105 dell’ordinanza del 22 novembre 2017[^15] concernente l’obbligo di prestare servizio militare.[^16]
 
 ###### Art. 12 Perdita
 
-Le tessere d’identità e le targhette di riconoscimento perse o danneggiate sono sostituite. La loro sostituzione deve essere richiesta al Comando Istruzione mediante il modulo 36.003: [^16]
+Le tessere d’identità e le targhette di riconoscimento perse o danneggiate sono sostituite. La loro sostituzione deve essere richiesta al Comando Istruzione mediante il modulo 36.003: [^17]
 
 - a. durante il servizio: per il tramite del comandante sotto i cui ordini è prestato il servizio;
 - b. fuori del servizio: per il tramite del comandante di circondario, del caposezione militare, del centro logistico, del punto di ristabilimento della BLEs o dalla persona interessata.
@@ -208,7 +208,7 @@ Il Comando Istruzione è incaricato dell’esecuzione della presente ordinanza.
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 novembre 1996[^17] sulle tessere d’identità e la targhetta di riconoscimento militari è abrogata.
+L’ordinanza del 28 novembre 1996[^18] sulle tessere d’identità e la targhetta di riconoscimento militari è abrogata.
 
 ###### Art. 17 Entrata in vigore
 
@@ -223,11 +223,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 [^7]: RS 0.518.522
 [^8]: RS 0.518.523
 [^9]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
-[^10]: Nuova espr. giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937). Di detta mod. é tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
-[^12]: RS 510.10
-[^13]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
-[^14]: RS 512.21
-[^15]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
+[^10]: Nuova espr. giusta l’all. n. II 22 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^11]: Nuova espr. giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937). Di detta mod. é tenuto conto in tutto il presente testo.
+[^12]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
+[^13]: RS 510.10
+[^14]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
+[^15]: RS 512.21
 [^16]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
-[^17]: [RU 1997 177]
+[^17]: Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4937).
+[^18]: [RU 1997 177]
