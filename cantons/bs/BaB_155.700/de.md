@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 155.700"
 title: "Reglement über die Verwaltung der Korporationsvermögen"
 lang: "de"
-version: "1998-01-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.700/versions/4511/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.700/versions/5336/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5056"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Verwaltung der Korporationsvermögen
 
 (Verwaltungsordnung)
 
-Vom 20. Februar 1990 (Stand 22. Januar 1998)
+Vom 20. Februar 1990 (Stand 1. Januar 2022)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -29,7 +29,7 @@ erlässt folgendes Reglement über die Vermögensverwaltung der Zünfte der Stad
 
 <sup>1</sup> Das Vermögen der Zünfte, der Vorstadtgesellschaften und der Bürgerkorporation Kleinhüningen wird durch den Gesamtvorstand verwaltet.
 
-<sup>2</sup> Ein aus der Mitte des Vorstandes gewählter Seckelmeister führt die laufenden Verwaltungsgeschäfte.
+<sup>2</sup> Eine oder ein aus der Mitte des Vorstandes gewählte Seckelmeisterin oder gewählter Seckelmeister führt die laufenden Verwaltungsgeschäfte. \*
 
 <sup>3</sup> Finanzdispositionen und Verpflichtungen der Korporation bedürfen der Kollektivunterschrift. Der Vorstand regelt die Unterschriftsberechtigung.
 
@@ -37,7 +37,7 @@ erlässt folgendes Reglement über die Vermögensverwaltung der Zünfte der Stad
 
 <sup>1</sup> Das Vermögen der Drei E. Gesellschaften Kleinbasels wird durch die Aufsichtskommission verwaltet.
 
-<sup>2</sup> Ein von der Allgemeinen Vorgesetztenversammlung aus ihrer Mitte gewählter Verwalter führt die laufenden Verwaltungsgeschäfte.
+<sup>2</sup> Eine oder ein von der Allgemeinen Vorgesetztenversammlung aus ihrer Mitte gewählte Verwalterin oder gewählter Verwalter führt die laufenden Verwaltungsgeschäfte. \*
 
 <sup>3</sup> Finanzdispositionen und Verpflichtungen der Drei E. Gesellschaften bedürfen der Kollektivunterschrift. Die Aufsichtskommission regelt die Unterschriftsberechtigung.
 
@@ -67,9 +67,9 @@ erlässt folgendes Reglement über die Vermögensverwaltung der Zünfte der Stad
 
 ###### § 7 Rechnungsabschluss und Revision
 
-<sup>1</sup> Die Rechnung inklusive Fondsrechnungen umfasst jeweils ein Kalenderjahr und ist vom Seckelmeister bzw. bei den Drei E. Gesellschaften Kleinbasels vom Verwalter auf Jahresende abzuschliessen.
+<sup>1</sup> Die Rechnung inklusive Fondsrechnungen umfasst jeweils ein Kalenderjahr und ist von der Seckelmeisterin oder vom Seckelmeister bzw. bei den Drei E. Gesellschaften Kleinbasels von der Verwalterin oder vom Verwalter auf Jahresende abzuschliessen. \*
 
-<sup>2</sup> Der Vorstand bzw. bei den Drei E. Gesellschaften Kleinbasels die Allgemeine Vorgesetztenversammlung bezeichnet alljährlich zwei bis drei Revisoren, die nicht Vorgesetzte der betreffenden Korporation sein dürfen und die die Verwaltungs- und Vermögensrechnung (inklusive Fonds) zu prüfen und das Vorhandensein der aufgeführten Barbestände und Titel festzustellen haben.
+<sup>2</sup> Der Vorstand bzw. bei den Drei E. Gesellschaften Kleinbasels die Allgemeine Vorgesetztenversammlung bezeichnet alljährlich zwei bis drei Revisorinnen oder Revisoren, die nicht Vorgesetzte der betreffenden Korporation sein dürfen und die die Verwaltungs- und Vermögensrechnung (inklusive Fonds) zu prüfen und das Vorhandensein der aufgeführten Barbestände und Titel festzustellen haben. \*
 
 <sup>3</sup> Die Titelkontrolle hat aufgrund eines von der Depotstelle auf den Tag des Rechnungsabschlusses erstellten Auszuges über den Vermögensbestand zu erfolgen.
 
@@ -77,9 +77,9 @@ erlässt folgendes Reglement über die Vermögensverwaltung der Zünfte der Stad
 
 ###### § 8 Prüfung und Weiterleitung durch den Vorstand
 
-<sup>1</sup> Nachdem die Revisoren die Rechnung geprüft haben, legt der Seckelmeister bzw. der Verwalter sie dem Vorstand bzw. bei den Drei E. Gesellschaften Kleinbasels der Allgemeinen Vorgesetztenversammlung vor zusammen mit dem Bericht der Revisoren.
+<sup>1</sup> Nachdem die Revisorinnen oder Revisoren die Rechnung geprüft haben, legt die Seckelmeisterin oder der Seckelmeister bzw. die Verwalterin oder der Verwalter sie dem Vorstand bzw. bei den Drei E. Gesellschaften Kleinbasels der Allgemeinen Vorgesetztenversammlung zusammen mit dem Revisionsbericht vor. \*
 
-<sup>2</sup> Nach Prüfung und Genehmigung durch den Vorstand bzw. durch die Vorgesetztenversammlung ist die Rechnung bis spätestens 15. März auf vom Bürgerrat vorgeschriebenem Formular diesem einzureichen. Die Rechnung ist vom Meister, vom Seckelmeister sowie den beiden Revisoren zu unterzeichnen, und das Datum der Genehmigung ist auf dem Formular zu erwähnen.
+<sup>2</sup> Nach Prüfung und Genehmigung durch den Vorstand bzw. durch die Vorgesetztenversammlung ist die Rechnung bis spätestens 15. März auf vom Bürgerrat vorgeschriebenem Formular diesem einzureichen. Die Rechnung ist von der Meisterin oder vom Meister, von der Seckelmeisterin oder vom Seckelmeister sowie den beiden Revisorinnen oder Revisoren zu unterzeichnen, und das Datum der Genehmigung ist auf dem Formular zu erwähnen. \*
 
 ###### § 9 Gegenstand der Rechnung
 
@@ -97,7 +97,7 @@ erlässt folgendes Reglement über die Vermögensverwaltung der Zünfte der Stad
 
 ###### § 10 Einsichtnahme durch die Korporationsangehörigen
 
-<sup>1</sup> Nach Genehmigung der Rechnung durch den Vorstand bzw. durch die Allgemeine Vorgesetztenversammlung kann die Rechnung durch jeden Korporationsangehörigen eingesehen werden.
+<sup>1</sup> Nach Genehmigung der Rechnung durch den Vorstand bzw. durch die Allgemeine Vorgesetztenversammlung kann die Rechnung durch die Korporationsangehörigen eingesehen werden. \*
 
 <sup>2</sup> Überdies ist den Korporationsangehörigen bei passender Gelegenheit Mitteilung über die Rechnung und den Vermögensstand zu machen, sei es schriftlich, sei es in einer Versammlung.
 
@@ -118,14 +118,28 @@ KB 11.04.1990
 | 20.02.1990 | 01.07.1990 | Erlass | Erstfassung | KB 11.04.1990 |
 | 06.01.1998 | 22.01.1998 | § 4 Abs. 1 | geändert | - |
 | 06.01.1998 | 22.01.1998 | § 4 Abs. 2 | eingefügt | - |
+| 24.08.2021 | 01.01.2022 | § 1 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 2 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 10 Abs. 1 | geändert | KB 11.09.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.02.1990 | 01.07.1990 | Erstfassung | KB 11.04.1990 |
+| § 1 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 2 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
 | § 4 Abs. 1 | 06.01.1998 | 22.01.1998 | geändert | - |
 | § 4 Abs. 2 | 06.01.1998 | 22.01.1998 | eingefügt | - |
+| § 7 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 8 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 8 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 10 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
 
 [^1]: BaB 172.200.
 [^2]: SG 170.100.
