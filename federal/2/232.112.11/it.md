@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordinanza del DEFR del 15 novembre 2016 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA-DEFR)"
 short: "OIPSDA-DEFR"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-709-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-709-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DEFR <br>sull’utilizzo di indicazioni di provenienza svizzere <b
 
 (OIPSDA-DEFR)
 
-del 15 novembre 2016 (Stato 1° gennaio 2021)
+del 15 novembre 2016 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -45,27 +45,26 @@ Allegato 1
 | Prodotto naturale | Specifica | Termine dell’esclusione |
 |---|---|---|
 | Amido di frumento | Amido di frumento assoluto;<br>per l’utilizzo in farciture e impasti. | 31.12.2022 |
-| Caramello in polvere | Di zucchero, grasso e succedanei del latte. Grasso 22 %, proteine 8 %. Per l’utilizzo nel cioccolato. | 31.12.2021 |
+| Caramello in <br>polvere | Di zucchero, grasso e succedanei del latte. Grasso 22 %, <br>proteine 8 %. Per l’utilizzo nel cioccolato. | 31.12.2022 |
 | Caseinato di sodio in polvere | Caseinato di sodio ottenuto mediante essiccazione per atomizzazione; proteine: min. 93 %; per l’utilizzo in prodotti in polvere da emulsioni di grasso di latte/latte scremato e panna e panna vegetale montate nonché formaggio fuso. | 31.12.2022 |
-| Cialde industriali per cornetti da gelato commestibile | Cialde prodotte industrialmente per cornetti da gelato commestibile. | 31.12.2021 |
-| Concentrato di frutta da albicocche, more, fragole, ciliegie, amarene, ribes rosso e nero | Concentrati di polpa e di succo di frutta; fattore di concentrazione: 3–12; valore Brix: 60°–75°; sostanze di supporto / acidificanti: zucchero, acido citrico; per l’utilizzo come ingredienti di frutta e per aromatizzare e colorare caramelle dure e morbide, dolciumi a base di sostanze gelatinose e bevande istantanee. | 31.12.2021 |
-| Concentrato di succo di frutta di ribes nero | Rapporto concentrato/frutta: ca. 1 a 7; valore Brix: 50°–70°; per l’utilizzo in caramelle. | 31.12.2021 |
+| Cialde industriali per cornetti da gelato commestibile | Cialde prodotte industrialmente per cornetti da gelato commestibile. | 31.12.2022 |
+| Concentrato di frutta da albicocche, more, fragole, ciliegie, amarene, ribes rosso e nero | Concentrati di polpa e di succo di frutta; fattore di concentrazione: 3–12; valore Brix: 60°–75°; sostanze di supporto / acidificanti: zucchero, acido citrico; per l’utilizzo come ingredienti di frutta e per aromatizzare e colorare caramelle dure e morbide, dolciumi a base di sostanze gelatinose e bevande istantanee. | 31.12.2022 |
+| Concentrato di succo di frutta di ribes nero | Rapporto concentrato/frutta: ca. 1 a 7; valore Brix: 50°–70°; per l’utilizzo in caramelle. | 31.12.2022 |
 | Concentrato di proteine di siero <br>di latte, tenore <br>di proteine <br>min. 43 % | Proteine (N x 6,38): 45–92 % nella sostanza secca; lattosio: 3–45 %; grasso: 1,5–6,0 %; ceneri 2,5–5,5 %; tenore di residui di pesticidi relativi ad alimenti per lattanti e <br>di proseguimento: conformemente all’articolo 22 capoverso 4 dell’ordinanza del DFI del 16 dicembre 2016[^2] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali (ODPPE); tenori concernenti agenti contaminanti: melammina: max. 1 mg/kg; piombo: max. 0,05 mg/kg; particolari criteri microbiologici: conformemente all’articolo 69 capoverso 3 dell’ordinanza del DFI del 16 dicembre 2016[^3] sui requisiti igienici (ORI); per l’utilizzo in alimenti per lattanti e di proseguimento e alimenti dietetici a fini medici speciali conformemente all’ODPPE o secondo il corrispondente diritto estero. | 31.12.2022 |
-| Farina di grano tenero per alimenti a base <br>di cereali | Tenore di micotossine conformemente all’ordinanza del <br>16 dicembre 2016[^4] sui contaminanti (OCont) per alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini nella prima infanzia. Per l’utilizzo negli alimenti a base di cereali destinati ai lattanti e ai bambini nella prima infanzia secondo il capitolo 2 sezione 3 dell’ODPPE. | 31.12.2021 |
-| Farina di segale per alimenti a base di cereali | Tenore di micotossine conformemente all’OCont per alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini nella prima infanzia. Per l’utilizzo negli alimenti a base di cereali destinati ai lattanti e ai bambini nella prima infanzia secondo il capitolo 2 sezione 3 dell’ODPPE. | 31.12.2021 |
-| Farina di spelta per alimenti a base di cereali | Tenore di micotossine conformemente all’OCont per alimenti <br>a base di cereali e altri alimenti destinati ai lattanti e ai bambini nella prima infanzia. Per l’utilizzo negli alimenti a base di cereali destinati ai lattanti e ai bambini nella prima infanzia secondo il capitolo 2 sezione 3 dell’ODPPE. | 31.12.2021 |
-| Fecola di patate | Fecola di patate, qualità alimentare. Per l’utilizzo in prodotti di panetteria fine. | 31.12.2021 |
-| Fiocchi di biscotti croccanti | Fiocchi fini, secchi, sbriciolati, a base di farina di frumento <br>e zucchero. Consistenza croccante. Sapore dolce, di biscotto. Per l’utilizzo in prodotti di cioccolato. | 31.12.2021 |
-| Gelatina per la produzione di derrate alimentari contenenti gelatina | Gelatina commestibile da materie prime di bovino e suino conformemente agli articoli 11 e 12 dell’ordinanza del DFI <br>del 16 dicembre 2016[^5] sulle derrate alimentari di origine animale (ODOA); resistenza del gel (Bloom): 100–270 g secondo gli *Official Methods of Analysis of AOAC International* del 2016[^6]; per l’utilizzo in orsetti gommosi e altri prodotti gommosi con una percentuale di gelatina del 4–12 %. | 31.12.2022 |
-| Glassa in polvere, grasso vegetale | Glassa in polvere composta di zucchero, sciroppo di glucosio, grasso vegetale, estratto di malto, panna in polvere, latte scremato in polvere, emulsionanti. Per l’utilizzo in prodotti <br>di panetteria fine. | 31.12.2021 |
-| Glassa in polvere, burro | Glassa in polvere composta di zucchero, sciroppo di glucosio, burro, miele, latte intero in polvere, emulsionanti. Per l’utilizzo in prodotti di panetteria fine. | 31.12.2021 |
+| Estratto di lievito | Concentrato delle componenti liquide di cellule di lievito. Pasta di colore marrone o polvere ottenuta mediante essiccazione per atomizzazione, di colore giallo-marrone, solubile in acqua, con un sapore simile a quello di un brodo di carne. Per l’utilizzo in zuppe, salse, brodi, condimenti, piatti pronti e condimenti per insalate. | 31.12.2022 |
+| Farina di grano tenero per alimenti a base di cereali | Tenore di micotossine conformemente all’ordinanza del <br>16 dicembre 2016[^4] sui contaminanti (OCont) per alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini nella prima infanzia. Per l’utilizzo negli alimenti a base di cereali destinati ai lattanti e ai bambini nella prima infanzia secondo il capitolo 2 sezione 3 dell’ordinanza del DFI del 16 dicembre 2016[^5] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali (ODPPE). | 31.12.2022 |
+| Farina di segale <br>per alimenti a base di cereali | Tenore di micotossine conformemente all’OCont per <br>alimenti a base di cereali e altri alimenti destinati ai lattanti <br>e ai bambini nella prima infanzia. Per l’utilizzo negli alimenti a base di cereali destinati ai lattanti e ai bambini nella prima infanzia secondo il capitolo 2 sezione 3 dell’ODPPE. | 31.12.2022 |
+| Farina di spelta <br>per alimenti a base di cereali | Tenore di micotossine conformemente all’OCont per <br>alimenti a base di cereali e altri alimenti destinati ai lattanti <br>e ai bambini nella prima infanzia. Per l’utilizzo negli alimenti a base di cereali destinati ai lattanti e ai bambini nella prima infanzia secondo il capitolo 2 sezione 3 dell’ODPPE. | 31.12.2022 |
+| Fecola di patate | Fecola di patate, qualità alimentare. Per l’utilizzo in prodotti di panetteria fine, zuppe, salse, brodi, condimenti, piatti pronti e condimenti per insalate. | 31.12.2022 |
+| Fiocchi di biscotti croccanti | Fiocchi fini, secchi, sbriciolati, a base di farina di frumento <br>e zucchero. Consistenza croccante. Sapore dolce, di biscotto. Per l’utilizzo in prodotti di cioccolato. | 31.12.2022 |
+| Gelatina per la produzione di derrate alimentari contenenti gelatina | Gelatina commestibile da materie prime di bovino e suino conformemente agli articoli 11 e 12 dell’ordinanza del DFI <br>del 16 dicembre 2016[^6] sulle derrate alimentari di origine animale (ODOA); resistenza del gel (Bloom): 100–270 g secondo gli *Official Methods of Analysis of AOAC International* del 2016[^7]; per l’utilizzo in orsetti gommosi e altri prodotti gommosi con una percentuale di gelatina del 4–12 %. | 31.12.2022 |
+| Glassa in polvere, burro | Glassa in polvere composta di zucchero, sciroppo di glucosio, burro, miele, latte intero in polvere, emulsionanti. Per l’utilizzo in prodotti di panetteria fine. | 31.12.2022 |
+| Grano tenero con elevato tenore di proteine | Proteine: min. 13 %; glutine umido: min. 28 %; per l’utilizzo in farine per pane e prodotti di panetteria, inclusa la farina che avanza dalla macinazione (prodotti derivati). | 31.12.2022 |
 | Lattosio | Lattosio in forma cristallina; sostanza secca: min. 99 %; per l’utilizzo in formaggio fuso, preparati di formaggio fuso, miglioratori di panetteria a base di latte, panna e panna vegetale montate e da cucina, prodotti di confetteria nonché farce in prodotti di panetteria. | 31.12.2022 |
-| Lattosio per alimenti speciali | Lattosio anidro nella sostanza secca: min. 99 % m/m; tenore di residui di pesticidi: conformemente agli allegati 2, 3 <br>e 4 dell’ordinanza del DFI del 16 dicembre 2016[^7] concernente <br>i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA) e all’articolo 22 dell’ODPPE; melammina: max. 1 mg/kg; piombo: max. 0,05 mg/kg polvere; criteri microbiologici: conformemente all’allegato 1 e all’articolo 69 capoverso 3 dell’ORI; per l’utilizzo in alimenti per persone con particolari esigenze alimentari conformemente all’ODPPE o secondo il corrispondente diritto estero; per l’utilizzo in alimenti speciali con profili dei valori nutritivi prescritti dalla legge secondo l’ordinanza del DFI del 23 novembre 2005[^8] sugli alimenti speciali. | 31.12.2022 <br><br><br><br><br><br><br><br><br><br><br><br><br><br>31.12.2021 |
-| Pectina | Valore pH (soluzione acquosa al 2,5 %, a 20 °C): 4,5-6,1; grado di esterificazione: 55-64 %; contiene E 331 (citrato di sodio) nonché altre sostanze di supporto per la standardizzazione; per l’utilizzo in prodotti gommosi. | 31.12.2021 |
-| Preparato a base di frutta da ribes nero, con pezzettini | Valore Brix: 40°; pezzettini: 45 %; per l’utilizzo nel gelato commestibile conformemente al capitolo 4 dell’ordinanza del DFI del 16 dicembre 2016[^9] <br>sulle derrate alimentari di origine vegetale, i funghi e il sale commestibile (ODOV). | 31.12.2021 |
+| Lattosio per alimenti speciali | Lattosio anidro nella sostanza secca: min. 99 % m/m; tenore di residui di pesticidi: conformemente agli allegati 2, <br>3 e 4 dell’ordinanza del DFI del 16 dicembre 2016[^8] concernente i livelli massimi per i residui di antiparassitari nei o <br>sui prodotti di origine vegetale e animale (OAOVA) e all’articolo 22 dell’ODPPE; melammina: max. 1 mg/kg; piombo: max. 0,05 mg/kg polvere; criteri microbiologici: conformemente all’articolo 69 capoverso 3 e all’allegato 1 dell’ordinanza del DFI del 16 dicembre 2016[^9] sui requisiti igienici (ORI); per l’utilizzo in alimenti per persone con particolari esigenze alimentari conformemente all’ODPPE o secondo il corrispondente diritto estero. | 31.12.2022 |
+| Pectina | Valore pH (soluzione acquosa al 2,5 %, a 20 °C): 4,5–6,1; grado di esterificazione: 55–64 %; contiene E 331 (citrato di sodio) nonché altre sostanze <br>di supporto per la standardizzazione; per l’utilizzo in prodotti gommosi. | 31.12.2022 |
 | Proteina del siero di latte in polvere, tenore di proteine 50 %, tenore <br>di lattosio 35 % | Proteina del siero di latte, in polvere; sostanza secca: max. 85 %; proteine: 50 %; lattosio: 35 %; per l’utilizzo in farce per prodotti di panetteria e preparati <br>di formaggio. | 31.12.2022 |
-| Purea di ribes nero | Purea di ribes nero; saccarosio: max. 10 %; per l’utilizzo nel gelato commestibile conformemente al capitolo 4 dell’ODOV. | 31.12.2021 |
-| Sfoglia di mandorle caramellate, sottilissima | Sfoglia sottilissima di mandorle caramellate a base <br>di zucchero e mandorle. Aroma leggermente tostato, <br>di mandorle e caramello. Spessore < 1 mm. Per l’utilizzo in prodotti di cioccolato. | 31.12.2021 |
+| Sfoglia di <br>mandorle caramellate, sottilissima | Sfoglia sottilissima di mandorle caramellate a base <br>di zucchero e mandorle. Aroma leggermente tostato, <br>di mandorle e caramello. Spessore < 1 mm. Per l’utilizzo in prodotti di cioccolato. | 31.12.2022 |
 | Siero di latte in polvere, tenore di proteine min. 10–13 %, demineralizzato | Proteine (N x 6,38): min. 10–13 %; lattosio: 80–90 %; grasso: < 1,5 %; ceneri: 0,6–3,0 %; tenore di residui di pesticidi: conformemente all’articolo 22 capoverso 4 dell’ODPPE; tenori di altri agenti contaminanti: melammina: max. 1 mg/kg; piombo: max. 0,05 mg/kg; particolari criteri microbiologici conformemente all’articolo 69 capoverso 3 dell’ORI; per l’utilizzo in alimenti per lattanti e di proseguimento conformemente al capitolo 2 sezioni 1 e 2 dell’ODPPE o secondo il corrispondente diritto estero. | 31.12.2022 |
 | Zucchero <br>bianco biologico da barbabietole da zucchero | Zucchero cristallizzato prodotto giusta l’ordinanza del 22 settembre 1997[^10] sull’agricoltura biologica da barbabietole da zucchero, per l’utilizzo in prodotti ottenuti giusta l’ordinanza sull’agricoltura biologica. | 31.12.2022 |
 | Zucchero <br>caramellato in polvere | Polvere igroscopica di colore marrone chiaro, dal sapore dolce <br>e dal tipico odore di zucchero caramellato; sostanza secca: 99 %; valore pH: 3,0–4,5; per l’utilizzo in masse di cioccolato al latte chiare. | 31.12.2022 |
@@ -97,11 +96,11 @@ Allegato 2
 [^2]: RS 817.022.104
 [^3]: RS 817.024.1
 [^4]: RS 817.022.15
-[^5]: RS 817.022.108
-[^6]: I metodi di analisi possono essere consultati previo pagamento sul sito Internet di AOAC International: www.aoac.org > Programs and Services > Publications > Official Methods of Analysis of AOAC INTERNATIONAL (OMA), 20th Edition (2016).
-[^7]: RS 817.021.23
-[^8]: RU 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011 6253, 2013 4919, 2014 405
-[^9]: RS 817.022.17
+[^5]: RS 817.022.104
+[^6]: RS 817.022.108
+[^7]: I metodi di analisi possono essere consultati previo pagamento sul sito Internet di AOAC International: www.aoac.org > Programs and Services > Publications > Official Methods of Analysis of AOAC INTERNATIONAL (OMA), 20th Edition (2016).
+[^8]: RS 817.021.23
+[^9]: RS 817.024.1
 [^10]: RS 910.18
 [^11]: RS 817.022.104
 [^12]: RS 817.021.23
