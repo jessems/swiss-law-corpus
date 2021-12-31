@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/6361/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/8685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'impôt sur les successions et les donations
 
 (LISD)
 
-du 14.09.2007 (version entrée en vigueur le 01.01.2019)
+du 14.09.2007 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -97,13 +97,13 @@ Décrète:
 
 <sup>2</sup> Sont également exonérés de l'impôt sur les successions et les donations:
 
-- a) les personnes morales qui bénéficient de l'exonération fiscale selon l'article 97 al. 1 let. g et h de la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD) en raison des buts de service public, d'utilité publique ou cultuel qu'elles poursuivent;
-- b) les institutions de prévoyance professionnelle aux conditions prévues par l'article 80 al. 2 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP);
-- c) les entreprises de personnes et les personnes morales pour les acquisitions de fortune en cas de restructuration au sens des articles 8 al. 3 et 24 al. 3 et 3<sup>quater</sup> de la loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes;
+- a) les personnes morales qui bénéficient de l'exonération fiscale selon l'article 97 al. 1 let. g et h de la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD)[^1] en raison des buts de service public, d'utilité publique ou cultuel qu'elles poursuivent;
+- b) les institutions de prévoyance professionnelle aux conditions prévues par l'article 80 al. 2 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^2];
+- c) les entreprises de personnes et les personnes morales pour les acquisitions de fortune en cas de restructuration au sens des articles 8 al. 3 et 24 al. 3 et 3<sup>quater</sup> de la loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes[^3];
 - d) les parents pour les acquisitions de fortune tenant lieu de partage total ou partiel, ou consécutives à de telles opérations, lorsqu'elles portent sur des objets provenant de ligne directe. Le conjoint ou la conjointe survivant-e ou le ou la partenaire enregistré-e survivant-e est également exonéré-e lorsqu'il ou elle participe à ces opérations;
 - e) le conjoint ou la conjointe divorcé-e et le ou la partenaire lors de la dissolution du partenariat enregistré si les acquisitions de fortune au sens de la lettre d portent sur des objets acquis sur la base d'un jugement de divorce ou de dissolution du partenariat enregistré;
 - f) le détenteur ou la détentrice de droits de participation revêtant la qualité de personne physique pour les acquisitions d'immeubles d'une société immobilière, en proportion de ses droits et en cas de liquidation totale de la société;
-- g) les bénéficiaires lors de transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service chargé des améliorations foncières[^1] ou le service chargé des forêts et de la faune[^2] ou lors de transferts immobiliers réalisés en vue d'une régularisation peu importante de limites dictée par des raisons cadastrales;
+- g) les bénéficiaires lors de transferts immobiliers déterminés par des opérations d'améliorations foncières et visés par le service qui, selon la législation sur les améliorations foncières, est compétent en la matière[^4] ou lors de transferts immobiliers réalisés en vue d'une régularisation peu importante de limites dictée par des raisons cadastrales;
 - h) les bénéficiaires de droits de superficie sous forme de servitude concédés par une collectivité publique en vue d'une activité sportive, culturelle ou sociale et pouvant être assimilés à des subventions;
 - i) les bénéficiaires dans les cas prévus par d'autres dispositions légales.
 
@@ -119,7 +119,7 @@ Décrète:
 
 <sup>2</sup> Si les conditions auxquelles le privilège fiscal est subordonné ne sont pas respectées, celui-ci est révocable avec effet rétroactif à la date de l'octroi.
 
-<sup>3</sup> La Direction chargée de l'impôt sur les successions et les donations[^3] statue à titre définitif après avoir requis le préavis de la Direction chargée de la promotion économique[^4] et de la commune créancière des centimes additionnels.
+<sup>3</sup> La Direction chargée de l'impôt sur les successions et les donations[^5] statue à titre définitif après avoir requis le préavis de la Direction chargée de la promotion économique[^6] et de la commune créancière des centimes additionnels.
 
 <sup>4</sup> La demande ne suspend pas le délai de réclamation.
 
@@ -143,7 +143,7 @@ Décrète:
 
 ###### Art. 12 En particulier – Immeubles
 
-<sup>1</sup> Pour les immeubles, la base de calcul est donnée par la valeur fiscale fixée en application de la loi sur les impôts cantonaux directs d'après l'état de l'immeuble à la fin de la dernière période fiscale. Est réservée la plus-value depuis le début de la période fiscale en cours jusqu'au moment où naît le droit de taxer.
+<sup>1</sup> Pour les immeubles, la base de calcul est donnée par la valeur fiscale fixée en application de la loi sur les impôts cantonaux directs[^7] d'après l'état de l'immeuble à la fin de la dernière période fiscale. Est réservée la plus-value depuis le début de la période fiscale en cours jusqu'au moment où naît le droit de taxer.
 
 ###### Art. 13 En particulier – Biens mobiliers
 
@@ -203,8 +203,8 @@ Décrète:
 
 <sup>1</sup> Sont déduits de la succession, pour le calcul de l'impôt:
 
-- a) les dettes du défunt ou de la défunte, y compris les dettes hypothécaires et l'indemnité équitable prévue aux articles 334 et 334<sup>bis</sup> du code civil suisse (CC);
-- b) les dettes de la succession, tels les frais funéraires jusqu'à un maximum fixé par le Conseil d'Etat, les frais de la dévolution, les frais d'entretien au sens de l'article 606 CC et les frais d'éducation au sens de l'article 631 al. 2 CC. Sont exclus les frais en relation avec le partage;
+- a) les dettes du défunt ou de la défunte, y compris les dettes hypothécaires et l'indemnité équitable prévue aux articles 334 et 334<sup>bis</sup> du code civil suisse (CC)[^8];
+- b) les dettes de la succession, tels les frais funéraires jusqu'à un maximum fixé par le Conseil d'Etat, les frais de la dévolution, les frais d'entretien au sens de l'article 606 CC[^9] et les frais d'éducation au sens de l'article 631 al. 2 CC[^10]. Sont exclus les frais en relation avec le partage;
 - c) les legs.
 
 <sup>2</sup> Sont déduites de la libéralité les dettes mises à la charge du ou de la légataire et du ou de la donataire.
@@ -234,18 +234,18 @@ Décrète:
 <sup>1</sup> L'impôt dû à l'Etat est calculé aux taux d'imposition suivants:
 
 - a) pour les bénéficiaires issus de la deuxième parentèle:
-  -  Frères et sœurs: 5,25 %
-  -  Neveux et nièces: 8,25 %
-  -  Petits-neveux et petites-nièces: 10,50 %
-  -  Descendants des petits-neveux et petites-nièces: 12,75 %
+  -  Frères et sœurs:
+  -  Neveux et nièces:
+  -  Petits-neveux et petites-nièces:
+  -  Descendants des petits-neveux et petites-nièces:
 - b) pour les bénéficiaires issus de la troisième parentèle:
-  -  Oncles et tantes: 8,25 %
-  -  Cousins et cousines: 12,75 %
-  -  Descendants des cousins et cousines: 17,25 %
+  -  Oncles et tantes:
+  -  Cousins et cousines:
+  -  Descendants des cousins et cousines:
 - c) pour les autres bénéficiaires avec ou sans degré de parenté:
-  -  Enfants du ou de la conjoint-e ou partenaire enregistré-e, enfants placés ou recueillis, et leurs descendants: 7,75 %
-  -  Personnes faisant ménage commun depuis dix ans au moins et ayant le même domicile fiscal: 8,25 %
-  -  Autres bénéficiaires avec ou sans degré de parenté: 22,00 %
+  -  Enfants du ou de la conjoint-e ou partenaire enregistré-e, enfants placés ou recueillis, et leurs descendants:
+  -  Personnes faisant ménage commun depuis dix ans au moins et ayant le même domicile fiscal:
+  -  Autres bénéficiaires avec ou sans degré de parenté:
 
 <sup>2</sup> Pour les personnes faisant ménage commun et ayant le même domicile fiscal, la communauté de vie doit avoir duré pendant dix ans au moins sans discontinuité et exister au moment où naît le droit de taxer. La preuve de la durée du ménage commun incombe aux bénéficiaires.
 
@@ -269,13 +269,13 @@ Décrète:
 
 ###### Art. 29 Direction
 
-<sup>1</sup> La Direction chargée de l'impôt sur les successions et les donations[^5] (ci-après: la Direction) veille à une application uniforme de la présente loi; elle donne les instructions nécessaires aux organes administratifs chargés de l'appliquer et peut procéder à des contrôles.
+<sup>1</sup> La Direction chargée de l'impôt sur les successions et les donations[^11] (ci-après: la Direction) veille à une application uniforme de la présente loi; elle donne les instructions nécessaires aux organes administratifs chargés de l'appliquer et peut procéder à des contrôles.
 
 <sup>2</sup> Elle statue sur les cas de remise prévus à l'article 56 ainsi que sur les cas de privilège fiscal visés par l'article 9.
 
 ###### Art. 30 Service
 
-<sup>1</sup> Le Service compétent en matière d'impôt sur les successions et les donations[^6] (ci-après: le Service) est l'autorité de taxation et de rappel pour l'impôt et les centimes additionnels.
+<sup>1</sup> Le Service compétent en matière d'impôt sur les successions et les donations[^12] (ci-après: le Service) est l'autorité de taxation et de rappel pour l'impôt et les centimes additionnels.
 
 <sup>2</sup> Il statue:
 
@@ -390,7 +390,7 @@ Décrète:
 
 ###### Art. 46 Recours – Procédure
 
-<sup>1</sup> La procédure de recours est régie par le code de procédure et de juridiction administrative, sous réserve des dispositions qui suivent.
+<sup>1</sup> La procédure de recours est régie par le code de procédure et de juridiction administrative[^13], sous réserve des dispositions qui suivent.
 
 ###### Art. 47 Recours – Effet suspensif
 
@@ -478,7 +478,7 @@ Décrète:
 - b) lorsque, en cas de libéralité entre vifs, les parties ont annulé l'opération soumise à prélèvement et que la personne débitrice apporte la preuve que les conditions d'une cause légale de nullité ou d'annulabilité sont réunies;
 - c) lorsque la décision en vertu de laquelle elle a payé est annulée ou modifiée par suite de réclamation, de recours ou de révision;
 - d) lorsque, par erreur, elle a payé ce qu'elle ne devait pas ou plus qu'elle ne devait;
-- e) lorsque les conditions posées par l'article 86 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite sont remplies.
+- e) lorsque les conditions posées par l'article 86 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^14] sont remplies.
 
 <sup>2</sup> La restitution n'a pas lieu lorsqu'il se révèle que l'opération ayant fondé le prélèvement comprend une soustraction commise intentionnellement.
 
@@ -564,7 +564,7 @@ Décrète:
 
 <sup>1</sup> L'infraction visée à l'article 68 al. 1 est de la compétence du ou de la juge pénal-e ordinaire.
 
-<sup>2</sup> Les dispositions générales du code pénal suisse et la loi sur la justice sont applicables, sous réserve des règles spéciales figurant aux articles 75 et 76.
+<sup>2</sup> Les dispositions générales du code pénal suisse[^15] et la loi sur la justice[^16] sont applicables, sous réserve des règles spéciales figurant aux articles 75 et 76.
 
 # 9 Prescription et péremption
 
@@ -642,7 +642,7 @@ Décrète:
 
 ###### Art. 82 Entrée en vigueur et referendum
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^7]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^17]
 
 <sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
@@ -682,6 +682,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 11.10.2017 | Art. 67 | modifié | 01.01.2018 | 2017_086 |
 | 11.10.2017 | Art. 69 | modifié | 01.01.2018 | 2017_086 |
 | 07.11.2018 | Art. 8 al. 5 | introduit | 01.01.2019 | 2018_099 |
+| 05.11.2021 | Art. 8 al. 2, g) | modifié | 01.01.2022 | 2021_144 |
 
 # Tableau des modifications – Par article
 
@@ -689,6 +690,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 |---|---|---|---|---|
 | Acte | acte de base | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 4 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 8 al. 2, g) | modifié | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 8 al. 5 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 27 | modifié | 16.06.2015 | 01.01.2016 | 2015_054 |
 | Art. 27 | abrogé | 11.10.2017 | 01.01.2018 | 2017_086 |
@@ -714,10 +716,20 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 69 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 69 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
 
-[^1]: Actuellement: Service de l'agriculture.
-[^2]: Actuellement: Service des forêts et de la nature.
-[^3]: Actuellement: Direction des finances.
-[^4]: Actuellement: Direction de l'économie et de l'emploi.
+[^1]: RSF 631.1
+[^2]: RS 831.40
+[^3]: RS 642.14
+[^4]: Actuellement: Grangeneuve ou Service des forêts et de la nature.
 [^5]: Actuellement: Direction des finances.
-[^6]: Actuellement: Service cantonal des contributions.
-[^7]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2008 (ACE 06.11.2007).
+[^6]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
+[^7]: RSF 631.1
+[^8]: RS 210
+[^9]: RS 210
+[^10]: RS 210
+[^11]: Actuellement: Direction des finances.
+[^12]: Actuellement: Service cantonal des contributions.
+[^13]: RSF 150.1
+[^14]: RS 281.1
+[^15]: RS 311.0
+[^16]: RSF 130.1
+[^17]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2008 (ACE 06.11.2007).
