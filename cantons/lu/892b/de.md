@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "892b"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/892b/versions/3528/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/892b/versions/3881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Asylverordnung
 
-vom 24.11.2015 (Stand 01.01.2020)
+vom 24.11.2015 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -83,16 +83,16 @@ beschliesst:
 
 | Haushaltgrösse | Betrag pro Person und tatsächlichen Anwesenheitstag |
 |---|---|
-| 1 Person | Fr. 11.10 \* |
-| 2 Personen | Fr. 10.60 \* |
-| 3 Personen | Fr. 9.35 \* |
-| 4 Personen | Fr. 8.25 \* |
-| 5 Personen | Fr. 7.55 \* |
-| 6 Personen | Fr. 7.15 \* |
-| 7 Personen | Fr. 6.75 \* |
-| 8 Personen | Fr. 6.50 \* |
-| 9 Personen | Fr. 6.30 \* |
-| für jede weitere Person | Fr. 4.85 \* |
+| 1 Person | Fr. 11.20 \* |
+| 2 Personen | Fr. 10.70 \* |
+| 3 Personen | Fr. 9.45 \* |
+| 4 Personen | Fr. 8.35 \* |
+| 5 Personen | Fr. 7.65 \* |
+| 6 Personen | Fr. 7.25 \* |
+| 7 Personen | Fr. 6.85 \* |
+| 8 Personen | Fr. 6.60 \* |
+| 9 Personen | Fr. 6.40 \* |
+| für jede weitere Person | Fr. 4.90 \* |
 
 In diesen Ansätzen sind die Kosten für das Einkleiden, die Bettwäsche, das Hygieneset, das Essgeschirr sowie die Transportkosten nicht enthalten. Für diese Aufwandpositionen werden Gutscheine abgegeben oder entsprechende Artikel zur Verfügung gestellt.
 
@@ -100,16 +100,16 @@ In diesen Ansätzen sind die Kosten für das Einkleiden, die Bettwäsche, das Hy
 
 | Haushaltgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr. 13.65 \* |
-| 2 Personen | Fr. 12.70 \* |
-| 3 Personen | Fr. 11.60 \* |
-| 4 Personen | Fr. 10.30 \* |
-| 5 Personen | Fr. 9.55 \* |
-| 6 Personen | Fr. 9.05 \* |
-| 7 Personen | Fr. 8.80 \* |
-| 8 Personen | Fr. 8.50 \* |
-| 9 Personen | Fr. 8.30 \* |
-| für jede weitere Person | Fr. 6.60 \* |
+| 1 Person | Fr. 13.80 \* |
+| 2 Personen | Fr. 12.85 \* |
+| 3 Personen | Fr. 11.70 \* |
+| 4 Personen | Fr. 10.40 \* |
+| 5 Personen | Fr. 9.65 \* |
+| 6 Personen | Fr. 9.15 \* |
+| 7 Personen | Fr. 8.90 \* |
+| 8 Personen | Fr. 8.60 \* |
+| 9 Personen | Fr. 8.40 \* |
+| für jede weitere Person | Fr. 6.70 \* |
 
 ###### § 8 Wohnkosten
 
@@ -315,44 +315,64 @@ G 2015 285
 | § 2 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | G 2016-38 |
 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 20.12.2016 | 01.03.2017 | geändert | G 2016-72 |
 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 10.12.2019 | 01.01.2020 | geändert | G 2019-076 |
+| § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | 03.12.2021 | 01.01.2022 | geändert | G 2021-088 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -400,6 +420,26 @@ G 2015 285
 | 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
 | 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
 | 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
+| 03.12.2021 | 01.01.2022 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2021-088 |
 
 [^1]: SR 142.31
 [^2]: SR 142.20
