@@ -1,17 +1,17 @@
 ---
 jurisdiction: "VD"
 number: "810.01.6"
-title: "RÈGLEMENT sur les conditions de travail applicables au personnel exerçant dans des établissements sanitaires reconnus d'intérêt public et des organisations de soins à domicile admises à pratiquer à charge de l'assurance obligatoire des soins"
+title: "RÈGLEMENT sur les conditions de travail applicables au personnel exerçant dans des établissements sanitaires reconnus d'intérêt public"
 lang: "fr"
-version: "2013-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/487936b0-b997-4385-8c4d-7fb1227279df/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.01.6?id=f0c672aa-6f80-45e3-97c1-9904e9762903"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24303"
 format: "portal-html"
 ---
 
 RÈGLEMENT
 
-sur les conditions de travail applicables au personnel exerçant dans des établissements sanitaires reconnus d'intérêt public et des organisations de soins à domicile admises à pratiquer à charge de l'assurance obligatoire des soins
+sur les conditions de travail applicables au personnel exerçant dans des établissements sanitaires reconnus d'intérêt public
 
 (RCTrLAMal)
 
@@ -32,18 +32,18 @@ arrête
 <sup>1</sup> Le présent règlement fixe les conditions de travail minimales pour les personnes employées par les organismes suivants, lorsque ces derniers n'appliquent pas la Convention collective de travail dans le secteur sanitaire parapublic vaudois (CCT San) ou une convention collective de travail couvrant leur activité et dont le champ d'application a été étendu :
 
 - a. les établissements hospitaliers et médico-sociaux reconnus d'intérêt public et figurant sur la liste vaudoise des établissements admis à pratiquer à la charge de l'assurance obligatoire des soins (ci-après : liste LAMal) ;
-- b. les organisations de soins à domicile autorisées à exercer dans le Canton de Vaud et admises à pratiquer à charge de l'assurance obligatoire des soins.
+- b. ...
 
-<sup>2</sup> Des dispositions particulières prévues par mandat ou contrat de prestations entre le département et les établissements ou organisations susmentionnés sont réservées. Elles ne peuvent aller en-deçà des dispositions du présent règlement.
+<sup>2</sup> Des dispositions particulières prévues par mandat ou contrat de prestations entre le département et les établissements susmentionnés sont réservées. Elles ne peuvent aller en-deçà des dispositions du présent règlement.
 
 <sup>3</sup> Le personnel des établissements créés par des conventions intercantonales n'est pas soumis au présent règlement.
 
 ###### Art. 2 Personnel non soumis[^5]
 
-<sup>1</sup> Les travailleurs suivants, exerçant au sein des établissements et organisations mentionnés à l'article 1, ne sont pas soumis au présent règlement :
+<sup>1</sup> Les travailleurs suivants, exerçant au sein des établissements mentionnés à l'article 1, ne sont pas soumis au présent règlement :
 
 - a. les médecins, y compris les médecins-assistants ;
-- b. les responsables d'établissements et d'organisations, qu'ils soient directeurs, propriétaires ou locataires, de même que les cadres de rang supérieur avec compétences directoriales ;
+- b. les responsables d'établissements, qu'ils soient directeurs, propriétaires ou locataires, de même que les cadres de rang supérieur avec compétences directoriales ;
 - c. les préapprentis, les apprentis, les étudiants et les stagiaires au bénéfice de conventions ou de contrats spéciaux et tripartites ;
 - d. les personnes externes à l'établissement en stage d'orientation professionnelle d'une durée inférieure à quinze jours ;
 - e. les personnes en formation engagées pour effectuer des veilles dites "dormantes" dans des unités psychiatriques d'établissements médico-sociaux ;
@@ -53,29 +53,29 @@ arrête
 
 <sup>1</sup> Les établissements hospitaliers figurant sur la liste LAMal, dont l'activité n'est pas intégralement ou essentiellement reconnue d'intérêt public, peuvent prétendre à ce que leur personnel, qui n'est pas en lien direct ou indirect avec l'activité reconnue d'intérêt public, ne soit pas soumis au présent règlement.
 
-<sup>2</sup> Les organisations de soins à domicile, qui n'ont pas droit à une contribution de l'Etat ou des communes pour leurs coûts de fonctionnement ou liés à des prestations d'aide, peuvent prétendre à ce que leur personnel, qui n'est pas en lien direct ou indirect avec la délivrance de prestations prises en charge par l'assurance obligatoire des soins, ne soit pas soumis au présent règlement.
+<sup>2</sup> ...
 
-<sup>3</sup> Les exemptions doivent être proportionnelles à l'importance de l'activité non reconnue d'intérêt public ou à celle qui n'est pas liée à l'assurance obligatoire des soins par rapport à l'activité totale de l'établissement hospitalier ou de l'organisation de soins à domicile concerné.
+<sup>3</sup> Les exemptions doivent être proportionnelles à l'importance de l'activité non reconnue d'intérêt public ou à celle qui n'est pas liée à l'assurance obligatoire des soins par rapport à l'activité totale de l'établissement hospitalier concerné.
 
 ###### Art. 4 b) Demande[^7]
 
 <sup>1</sup> Les établissements hospitaliers souhaitant bénéficier de l'exemption prévue par l'article 3, alinéa 1 doivent déposer une demande auprès du département en charge de la santé (ci-après : le département)[^3], qui statue sur la base d'une liste du personnel non nominative, fournie par l'établissement. Cette liste mentionne les fonctions qui ne sont pas liées à l'activité reconnue d'intérêt public. La proportion du personnel restant soumis au présent règlement par rapport à l'ensemble du personnel doit, par catégorie professionnelle, être équivalente au rapport entre le nombre de lits reconnus d'intérêt public et le nombre de lits total de l'établissement. L'établissement peut proposer une ou plusieurs mesures équivalentes.
 
-<sup>2</sup> Les organisations de soins à domicile souhaitant bénéficier de l'exemption prévue par l'article 3, alinéa 2 doivent déposer une demande auprès du département, qui statue sur la base d'une liste du personnel non nominative, fournie par l'organisation. Cette liste répertorie l'ensemble des fonctions et indique la nature des prestations délivrées (soins et/ou aide). La proportion du personnel restant soumis au présent règlement doit être équivalente au rapport entre le nombre d'heures de prestations de soins et le nombre d'heures total de prestations. L'organisation de soins à domicile peut proposer une ou plusieurs mesures équivalentes.
+<sup>2</sup> ...
 
 ###### Art. 5 Conditions de travail applicables[^8]
 
 <sup>1</sup> Les dispositions de la CCT San, dans son état au 1er janvier 2013, liées à la rémunération (chiffre 3 et ses annexes) ainsi qu'à la formation continue et au développement des compétences (chiffre 5) sont applicables au personnel des établissements et organisations mentionnés à l'article 1.
 
-<sup>2</sup> Les établissements et organisations peuvent déroger aux dispositions citées à l'alinéa 1, en faveur du personnel.
+<sup>2</sup> Les établissements peuvent déroger aux dispositions citées à l'alinéa 1, en faveur du personnel.
 
 ###### Art. 6 Contrôle[^9]
 
-<sup>1</sup> Les directions des établissements et organisations mentionnés à l'article 1 sont chargées de faire contrôler par les organes de révision le respect du présent règlement. Les résultats des contrôles des organes de révision sont mentionnés dans le rapport d'audit. Les directions informent le service compétent (service en charge de la santé publique ou en charge des assurances sociales et de l'hébergement)[^3] des résultats des contrôles.
+<sup>1</sup> Les directions des établissements mentionnés à l'article 1 sont chargées de faire contrôler par les organes de révision le respect du présent règlement. Les résultats des contrôles des organes de révision sont mentionnés dans le rapport d'audit. Les directions informent le service compétent (service en charge de la santé ou en charge des assurances sociales et de l'hébergement) des résultats des contrôles.
 
 <sup>2</sup> Le service compétent peut effectuer des visites sur site pour vérifier le respect du présent règlement.
 
-<sup>3</sup> Les établissements et organisations mentionnés à l'article 1 doivent fournir au service compétent toutes les informations nécessaires à ce contrôle.
+<sup>3</sup> Les établissements mentionnés à l'article 1 doivent fournir au service compétent toutes les informations nécessaires à ce contrôle.
 
 ###### Art. 7 Sanctions
 
