@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "820.61"
 title: "Verordnung über die Neuordnung der Pflegefinanzierung"
 lang: "de"
-version: "2016-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/5462/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/7504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6454"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung über die Neuordnung der Pflegefinanzierung
 
-vom 25.01.2011 (Fassung in Kraft getreten am 01.09.2016)
+(NPFV)
+
+vom 25.01.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,13 +31,19 @@ beschliesst:
 
 <sup>2</sup> Für die Organisationen für Pflege und Hilfe zu Hause mit Leistungsauftrag nach dem Gesetz über die Hilfe und Pflege zu Hause entsprechen die Pflegekosten den Beträgen nach Artikel 7a Abs. 1 der Verordnung des Eidgenössischen Departements des Innern vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung.
 
-<sup>3</sup> Für die übrigen Organisationen für Pflege und Hilfe zu Hause und für die Pflegefachpersonen werden die Pflegekosten wie folgt festgesetzt (pro Stunde):
+<sup>3</sup> Für die Organisationen für Pflege und Hilfe zu Hause ohne Leistungsauftrag werden die Pflegekosten wie folgt festgesetzt (pro Stunde):
 
-- a) Abklärung, Beratung und Koordination: Fr. 89.15
-- b) Untersuchungen und Behandlungen: Fr. 73.10
-- c) Grundpflege: Fr. 61.00
+- a) Abklärung, Beratung und Koordination:
+- b) Untersuchung und Behandlung:
+- c) Grundpflege:
 
-<sup>4</sup> Die Direktion für Gesundheit und Soziales bestimmt für Pflegefachpersonen die Bedingungen und Fakturierungsmodalitäten von Pflegekosten, die von der obligatorischen Krankenversicherung nicht übernommen werden.
+<sup>3a</sup> Für die Pflegefachpersonen werden die Pflegekosten wie folgt festgesetzt (pro Stunde):
+
+- a) Abklärung, Beratung und Koordination:
+- b) Untersuchung und Behandlung:
+- c) Grundpflege:
+
+<sup>4</sup> Die Direktion für Gesundheit und Soziales bestimmt die Bedingungen und Modalitäten der Fakturierung von Pflegekosten, die von der obligatorischen Krankenversicherung nicht übernommen werden.
 
 ###### Art. 2 Finanzierung der Pflegekosten für Personen, die nicht Bewohnerin oder Bewohner sind
 
@@ -74,11 +82,25 @@ beschliesst:
 | 25.01.2011 | Erlass | Grunderlass | 01.01.2011 | 2011_004 |
 | 01.04.2014 | Art. 1 | geändert | 01.01.2014 | 2014_037 |
 | 23.08.2016 | Art. 1 | geändert | 01.09.2016 | 2016_103 |
+| 14.06.2022 | Erlasstitel | geändert | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 Abs. 3 | geändert | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 Abs. 3, a) | geändert | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 Abs. 3, b) | geändert | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 Abs. 3, c) | geändert | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 Abs. 3a | eingefügt | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 Abs. 4 | geändert | 01.01.2022 | 2022_067 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.01.2011 | 01.01.2011 | 2011_004 |
+| Erlasstitel | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
 | Art. 1 | geändert | 01.04.2014 | 01.01.2014 | 2014_037 |
 | Art. 1 | geändert | 23.08.2016 | 01.09.2016 | 2016_103 |
+| Art. 1 Abs. 3 | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 Abs. 3, a) | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 Abs. 3, b) | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 Abs. 3, c) | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 Abs. 3a | eingefügt | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 Abs. 4 | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
