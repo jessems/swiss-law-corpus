@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/207440/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 842.1.13
 Verordnung über die Verbilligung der
 Krankenkassenprämien (VKP)
-vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2021)
+vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Ausführungsgesetz vom 24. November 1995 zum Bundesgesetz über die Krankenversicherung (KVGG);
@@ -42,8 +42,7 @@ jährliches anrechenbares Einkommen folgende Grenzen nicht erreicht:
 a) 36'000 Franken für alleinstehende Personen;
 b) 43'400 Franken für alleinstehende Personen mit einem oder mehreren
 unterhaltsberechtigten Kindern;
-c) 59'000 Franken für Ehepaare und eingetragene Partnerschaften.
-
+c) 63'000 Franken für Ehepaare und eingetragene Partnerschaften.
 1
 
 842.1.13
@@ -253,6 +252,29 @@ Person geschuldete Nettoprämie der obligatorischen Krankenpflegeversicherung, s
 3
 Die AHV-Kasse ist zuständig, die Einzelheiten der Rückzahlungen zu regeln und entsprechend dem Bundesrecht vom Versicherer die persönlichen
 Angaben der versicherten Personen zu verlangen.
+Art. 8a
+Übergangsbestimmung
+1
+Versicherte, die in der ehemaligen Gemeinde Clavaleyres Wohnsitz haben,
+können für die Jahre 2022 und 2023 bei der AHV-Ausgleichskasse des
+Kantons Freiburg ein Gesuch zur Verbilligung der Krankenkassenprämien
+einreichen.
+2
+Sind die Steuerdaten (Steuerveranlagung oder Quellensteuer) der Kantonalen Steuerverwaltung des Staates Freiburg zum Zeitpunkt der Berechnung
+des Anspruchs noch nicht verfügbar, so erfolgt die Berechnung auf den Besteuerungsgrundlagen des Kantons Bern.
+3
+Für die Berechnung des anrechenbaren Einkommens gelten die Bestimmungen von Artikel 5 Abs. 1, jedoch mit den Zahlen der verfügbaren Veranlagung des Kantons Bern oder des Kantons Freiburg.
+
+6
+
+842.1.13
+
+Krankenversicherung, Prämienverbilligung – V
+
+Für quellensteuerpflichtige Personen gelten die Bestimmungen von Artikel
+5 Abs. 2 unter Berücksichtigung des im Kanton Bern oder im Kanton Freiburg steuerbaren Bruttoeinkommens.
+4
+
 Art. 9
 Aufhebung bisherigen Rechts
 1
@@ -263,30 +285,17 @@ Krankenversicherungsprämien an die Gemeinden (SGF 842.1.112);
 c) die Vereinbarung vom 4. November 1983 zur Durchführung des Gesetzes vom 11. Mai 1982 über die Krankenversicherung (SGF 842.1.12);
 d) der Nachtrag I vom 18. Oktober 1985 zur Vereinbarung über die Krankenversicherung (Anschluss von Amtes wegen) (SGF 842.1.121);
 e) die Verordnung vom 16. Dezember 2008 über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien (SGF 842.1.13);
-
-6
-
-842.1.13
-
-Krankenversicherung, Prämienverbilligung – V
-
 f)
-
-g)
-h)
-
-i)
-
 der Beschluss vom 27. April 1993 über die Beteiligung der Gemeinden
 an der finanziellen Unterstützung an die Krankenkassenprämien (SGF
 842.1.14);
-der Beschluss vom 25. September 1995 über die Registrierung der Ausstandsmeldungen in der Krankenversicherung (SGF 842.1.33);
-der Beschluss vom 29. Juni 1999 über die Zuständigkeit der Direktion
+g) der Beschluss vom 25. September 1995 über die Registrierung der Ausstandsmeldungen in der Krankenversicherung (SGF 842.1.33);
+h) der Beschluss vom 29. Juni 1999 über die Zuständigkeit der Direktion
 für Gesundheit und Soziales für die Regelung des Verfahrens für die finanzielle Beteiligung des Kantons Freiburg an den Behandlungskosten
 bei einem ausserkantonalen Spitalaufenthalt (SGF 842.1.61);
+i)
 die Verordnung vom 19. August 2003 über den Tarif der komplementärmedizinischen Leistungen der Akupunktur, der chinesischen Medizin
 und der Neuraltherapie zu Lasten der obligatorischen Krankenpflegeversicherung (SGF 842.1.82).
-
 Art. 10
 Inkrafttreten
 1
@@ -330,6 +339,8 @@ Beschluss
 28.06.2021
 28.06.2021
 28.06.2021
+14.09.2021
+12.10.2021
 
 Berührtes Element
 Erlass
@@ -358,6 +369,8 @@ Art. 3 Abs. 4
 Art. 5 Abs. 5
 Art. 5 Abs. 6, a)
 Art. 5 Abs. 6, b)
+Art. 8a
+Art. 3 Abs. 1, c)
 
 Änderungstyp
 Grunderlass
@@ -385,6 +398,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 
 Inkrafttreten
@@ -414,6 +429,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2011_111
@@ -442,6 +459,8 @@ Quelle (ASF seit 2002)
 2021_077
 2021_077
 2021_077
+2021_113
+2021_129
 
 Inkrafttreten
 01.01.2012
@@ -449,6 +468,7 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2020
+01.01.2022
 01.01.2017
 01.01.2014
 01.01.2015
@@ -458,9 +478,6 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2013
 
 Quelle (ASF seit 2002)
 2011_111
@@ -468,6 +485,7 @@ Quelle (ASF seit 2002)
 2014_083
 2016_129
 2019_081
+2021_129
 2021_077
 2013_067
 2014_083
@@ -477,9 +495,6 @@ Quelle (ASF seit 2002)
 2014_083
 2016_129
 2021_077
-2021_077
-2021_077
-2012_109
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -487,6 +502,7 @@ Erlass
 Art. 2
 Art. 3
 Art. 3
+Art. 3 Abs. 1, c)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 4
 Art. 4
@@ -497,14 +513,9 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5 Abs. 5
-Art. 5 Abs. 6, a)
-Art. 5 Abs. 6, b)
-Art. 6
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -526,6 +537,7 @@ Beschluss
 04.11.2014
 11.10.2016
 14.10.2019
+12.10.2021
 28.06.2021
 27.08.2013
 04.11.2014
@@ -535,9 +547,6 @@ Beschluss
 04.11.2014
 11.10.2016
 28.06.2021
-28.06.2021
-28.06.2021
-20.11.2012
 
 8
 
@@ -545,6 +554,9 @@ Beschluss
 
 Krankenversicherung, Prämienverbilligung – V
 Berührtes Element
+Art. 5 Abs. 6, a)
+Art. 5 Abs. 6, b)
+Art. 6
 Art. 6
 Art. 6
 Art. 6
@@ -553,6 +565,7 @@ Art. 6 Abs. 2
 Art. 7a
 Art. 7a
 Art. 7a
+Art. 8a
 Anhang 1
 
 Änderungstyp
@@ -561,12 +574,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 
 Beschluss
+28.06.2021
+28.06.2021
+20.11.2012
 27.08.2013
 04.11.2014
 06.10.2015
@@ -575,11 +595,15 @@ Beschluss
 20.11.2012
 27.08.2013
 04.11.2014
+14.09.2021
 11.10.2016
 
 9
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2013
 01.01.2014
 01.01.2015
 01.01.2016
@@ -588,9 +612,13 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2022
 01.01.2017
 
 Quelle (ASF seit 2002)
+2021_077
+2021_077
+2012_109
 2013_067
 2014_083
 2015_100
@@ -599,6 +627,7 @@ Quelle (ASF seit 2002)
 2012_109
 2013_067
 2014_083
+2021_113
 2016_129
 
 842.1.13
