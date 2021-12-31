@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/26277/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 917.11
 Règlement d'exécution de la loi sur les améliorations
 foncières
-du 11.08.1992 (version entrée en vigueur le 01.04.2019)
+du 11.08.1992 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 30 mai 1990 sur les améliorations foncières (LAF);
@@ -26,9 +26,8 @@ Dispositions générales
 Art. 1
 Directives (art. 5 et 7 LAF)
 1
-Le Service de l'agriculture et le Service des forêts et de la nature (ci-après:
-le service compétent) peuvent édicter des directives en matière technique, administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution
-rationnelle de tous les travaux principaux ou annexes.
+Grangeneuve et le Service des forêts et de la nature (ci-après: le service
+compétent) peuvent édicter des directives en matière technique, administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution rationnelle de tous les travaux principaux ou annexes.
 2
 …
 Art. 2
@@ -202,7 +201,6 @@ Dossier d'enquête (art. 48, 53 et 120 al. 1 let. a LAF)
 Le dossier d'enquête contient au moins:
 a) le rapport de la commission de classification;
 b) le plan du périmètre, le cas échéant du ou des sous-périmètres;
-
 4
 
 917.11
@@ -293,8 +291,8 @@ Les modifications effectuées sans l'autorisation nécessaire ne font naître au
 Art. 28
 Coupes (art. 86 LAF)
 1
-L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation du Service de l'agriculture et le nettoyage de lisières à celle du Service
-des forêts et de la nature.
+L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation de Grangeneuve et le nettoyage de lisières à celle du Service des forêts et
+de la nature.
 2
 Le propriétaire doit adresser la demande d'autorisation, par écrit, au service
 compétent, avant le 1er octobre.
@@ -362,8 +360,8 @@ Lorsque la différence entre la surface du remaniement et celle du registre
 foncier dépasse les écarts habituels, la surface du remaniement fait l'objet
 d'une remarque à l'état descriptif du registre foncier.
 3
-Elle est soumise au visa du Service du cadastre et de la géomatique et du
-Service de l'agriculture.
+Elle est soumise au visa du Service du cadastre et de la géomatique et de
+Grangeneuve.
 Art. 34
 Ancien état (art. 91 LAF) – Enquête (art. 120 al. 1 let. b LAF)
 1
@@ -399,7 +397,6 @@ Sous réserve de cas particuliers, la mise à l'enquête du projet de détail de
 chaque étape de construction n'est pas nécessaire si le dossier d'enquête du
 réseau général comprend notamment les pièces suivantes:
 a) le plan du réseau à l'échelle 1:2000 ou 1:5000;
-
 8
 
 917.11
@@ -610,7 +607,6 @@ Art. 57
 Remise en état
 1
 A la fin des travaux, la commission de classification et le maître de l'ouvrage d'intérêt public contrôlent en commun si la remise en état des décharges et des terrains occupés temporairement a été convenablement exécutée.
-
 12
 
 917.11
@@ -708,9 +704,7 @@ La coordination entre les services intéressés doit être assurée.
 Art. 67
 Aliénation avec profit (art. 179 al. 2 et al. 4 LAF)
 1
-Le Service de l'agriculture exige le remboursement total ou partiel des subventions cantonales et fédérales lorsqu'un bâtiment rural, pour lequel une
-subvention publique a été versée, est aliéné avec profit, dans les vingt ans à
-compter du versement du solde de la subvention.
+Grangeneuve exige le remboursement total ou partiel des subventions cantonales et fédérales lorsqu'un bâtiment rural, pour lequel une subvention publique a été versée, est aliéné avec profit, dans les vingt ans à compter du versement du solde de la subvention.
 4
 
 Maintien de l'amélioration foncière
@@ -869,7 +863,7 @@ Art. 85a Indemnisation
 1
 Les membres et le secrétaire de la Commission de recours reçoivent les
 mêmes indemnités que les membres non permanents des autorités judiciaires.
-Le paiement des indemnités dues est ordonnancé par le Service de l'agriculture.
+Le paiement des indemnités dues est ordonnancé par Grangeneuve.
 Art. 86
 Frais et perception
 1
@@ -940,6 +934,12 @@ Elément touché
 27.03.2007
 02.04.2019
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Acte
 Art. 1
@@ -963,6 +963,12 @@ Art. 74
 Art. 85a
 Art. 1 al. 1
 Art. 28 al. 1
+Art. 1 al. 1
+Art. 28 al. 1
+Art. 29 al. 2
+Art. 33 al. 3
+Art. 67 al. 1
+Art. 85a al. 1
 
 Type de
 modification
@@ -988,6 +994,12 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1013,6 +1025,12 @@ vigueur
 01.03.2007
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1023,18 +1041,12 @@ vigueur
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 01.01.2002
 01.01.2003
 01.03.2007
 01.01.2003
 01.01.2002
-01.01.2003
-01.03.2007
-01.04.2019
-01.01.2003
-01.03.2007
-01.04.2005
-01.01.2003
 01.01.2003
 01.03.2007
 
@@ -1062,6 +1074,12 @@ BL/AGS 1992 f 294 / d 294
 2007_044
 2019_023
 2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -1070,6 +1088,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1 al. 1
+Art. 1 al. 1
 Art. 3
 Art. 3
 Art. 3
@@ -1077,13 +1096,6 @@ Art. 8
 Art. 28
 Art. 28
 Art. 28
-Art. 28 al. 1
-Art. 33
-Art. 33
-Art. 47
-Art. 52
-Art. 54
-Art. 67
 
 Type de
 modification
@@ -1094,14 +1106,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1113,18 +1119,12 @@ Adoption
 14.11.2002
 27.03.2007
 02.04.2019
+14.12.2021
 11.12.2001
 14.11.2002
 27.03.2007
 08.04.2003
 11.12.2001
-14.11.2002
-27.03.2007
-02.04.2019
-14.11.2002
-27.03.2007
-22.03.2005
-14.11.2002
 14.11.2002
 27.03.2007
 
@@ -1135,6 +1135,7 @@ BL/AGS 1992 f 294 / d 294
 2002_120
 2007_044
 2019_023
+2021_186
 2002_008
 2002_120
 2007_044
@@ -1142,42 +1143,95 @@ BL/AGS 1992 f 294 / d 294
 2002_008
 2002_120
 2007_044
-2019_023
-2002_120
-2007_044
-2005_036
-2002_120
-2002_120
-2007_044
 
 917.11
 
 Améliorations foncières – R
 Elément touché
+Art. 28 al. 1
+Art. 28 al. 1
+Art. 29 al. 2
+Art. 33
+Art. 33
+Art. 33 al. 3
+Art. 47
+Art. 52
+Art. 54
+Art. 67
+Art. 67 al. 1
 Art. 74
 Art. 85a
 Art. 85a
+Art. 85a al. 1
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 introduit
 modifié
+modifié
 
 Adoption
+02.04.2019
+14.12.2021
+14.12.2021
+14.11.2002
+27.03.2007
+14.12.2021
+22.03.2005
+14.11.2002
+14.11.2002
+27.03.2007
+14.12.2021
 27.03.2007
 22.03.2005
 27.03.2007
+14.12.2021
 
 20
 
 Entrée en
 vigueur
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2003
+01.03.2007
+01.01.2022
+01.04.2005
+01.01.2003
+01.01.2003
+01.03.2007
+01.01.2022
 01.03.2007
 01.04.2005
 01.03.2007
+01.01.2022
 
 Source (ROF depuis 2002)
+2019_023
+2021_186
+2021_186
+2002_120
+2007_044
+2021_186
+2005_036
+2002_120
+2002_120
+2007_044
+2021_186
 2007_044
 2005_036
 2007_044
+2021_186

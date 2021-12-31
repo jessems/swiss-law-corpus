@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/26277/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 917.11
 Ausführungsreglement zum Gesetz über die
 Bodenverbesserungen
-vom 11.08.1992 (Fassung in Kraft getreten am 01.04.2019)
+vom 11.08.1992 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 30. Mai 1990 über die Bodenverbesserungen
@@ -27,8 +27,10 @@ Allgemeine Bestimmungen
 Art. 1
 Weisungen (Art. 5 und 7 BVG)
 1
-Das Amt für Landwirtschaft oder das Amt für Wald und Natur (das zuständige Amt) kann Weisungen in bezug auf den technischen und administrativen
-Bereich, die Honorare, die Buchhaltung usw. erlassen, um die rationelle Ausführung aller Haupt- und Nebenarbeiten zu gewährleisten.
+Grangeneuve oder das Amt für Wald und Natur (das zuständige Amt) kann
+Weisungen in Bezug auf den technischen und administrativen Bereich, die
+Honorare, die Buchhaltung usw. erlassen, um die rationelle Ausführung aller
+Haupt- und Nebenarbeiten zu gewährleisten.
 2
 …
 Art. 2
@@ -305,8 +307,7 @@ von Einzelbäumen und das Beseitigen von Hecken.
 Art. 28
 Holzschläge (Art. 86 BVG)
 1
-Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung des Amtes für Landwirtschaft; für das Säubern von Waldrändern ist die
-Bewilligung des Amtes für Wald und Natur erforderlich.
+Wer Einzelbäume fällen oder Hecken beseitigen will, braucht eine Bewilligung von Grangeneuve; für das Säubern von Waldrändern ist die Bewilligung des Amtes für Wald und Natur erforderlich.
 2
 Der Eigentümer muss sein schriftliches Gesuch um Bewilligung vor dem 1.
 Oktober an das zuständige Amt richten.
@@ -326,7 +327,7 @@ Mal einen Monat später, und
 c) bis zum Ablauf der Frist für die Geltendmachung der Rechte: durch öffentlichen Anschlag in den betroffenen Gemeinden und in den Nachbargemeinden.
 2
 Der Artikel 19 Absatz 4 des Ausführungsreglements vom 9. Dezember 1986
-zum Gesetz über das Grundbuch ist in bezug auf den Inhalt der Bekanntmachung sinngemäss anwendbar.
+zum Gesetz über das Grundbuch ist in Bezug auf den Inhalt der Bekanntmachung sinngemäss anwendbar.
 
 7
 
@@ -367,7 +368,7 @@ Der Geometer der Körperschaft bestimmt die für die Berechnung des Bodenwerts z
 Überschreitet die Differenz zwischen der Fläche gemäss Güterzusammenlegung und der im Grundbuch eingetragenen Fläche die übliche Toleranzgrenze, so ist die Fläche gemäss Güterzusammenlegung in Form einer Bemerkung in der Liegenschaftsbeschreibung des Grundbuchs einzutragen.
 3
 Diese Eintragung untersteht der Genehmigung des Amtes für Vermessung
-und Geomatik und des Amtes für Landwirtschaft.
+und Geomatik und von Grangeneuve.
 
 8
 
@@ -711,8 +712,8 @@ Art. 67
 Gewinnbringende Veräusserung (Art. 179 Abs. 2 und Abs. 4
 BVG)
 1
-Das Amt für Landwirtschaft fordert die vollständige oder teilweise Rückerstattung der eidgenössischen und kantonalen Beiträge, wenn landwirtschaftliche Hochbauten, für die öffentliche Beiträge gewährt wurden, innert zwanzig
-Jahren seit der Auszahlung der letzten Beitragsrate gewinnbringend veräussert werden.
+Grangeneuve fordert die vollständige oder teilweise Rückerstattung der eidgenössischen und kantonalen Beiträge, wenn landwirtschaftliche Hochbauten, für die öffentliche Beiträge gewährt wurden, innert zwanzig Jahren seit
+der Auszahlung der letzten Beitragsrate gewinnbringend veräussert werden.
 
 15
 
@@ -865,7 +866,6 @@ c)
 
 ein Ingenieur-Agronom;
 ein Forstingenieur;
-
 18
 
 917.11
@@ -880,7 +880,7 @@ Art. 85a Entschädigung
 Die Mitglieder und die Sekretärin oder der Sekretär der Rekurskommission
 erhalten die gleichen Entschädigungen wie die nichtständigen Mitglieder der
 Gerichtsbehörden. Die Auszahlung der Entschädigung an die Betroffenen
-wird vom Amt für Landwirtschaft angewiesen.
+wird von Grangeneuve angewiesen.
 Art. 86
 Kosten und Erhebung
 1
@@ -944,6 +944,12 @@ Beschluss
 27.03.2007
 02.04.2019
 02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -968,6 +974,12 @@ Art. 74
 Art. 85a
 Art. 1 Abs. 1
 Art. 28 Abs. 1
+Art. 1 Abs. 1
+Art. 28 Abs. 1
+Art. 29 Abs. 2
+Art. 33 Abs. 3
+Art. 67 Abs. 1
+Art. 85a Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -992,6 +1004,12 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.09.1992
@@ -1016,6 +1034,12 @@ Inkrafttreten
 01.03.2007
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 294 / d 294
@@ -1040,6 +1064,12 @@ BL/AGS 1992 f 294 / d 294
 2007_044
 2019_023
 2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 
 Inkrafttreten
 01.09.1992
@@ -1047,6 +1077,7 @@ Inkrafttreten
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 01.01.2002
 01.01.2003
 01.03.2007
@@ -1055,14 +1086,7 @@ Inkrafttreten
 01.01.2003
 01.03.2007
 01.04.2019
-01.01.2003
-01.03.2007
-01.04.2005
-01.01.2003
-01.01.2003
-01.03.2007
-01.03.2007
-01.04.2005
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 294 / d 294
@@ -1070,6 +1094,7 @@ BL/AGS 1992 f 294 / d 294
 2002_120
 2007_044
 2019_023
+2021_186
 2002_008
 2002_120
 2007_044
@@ -1078,14 +1103,7 @@ BL/AGS 1992 f 294 / d 294
 2002_120
 2007_044
 2019_023
-2002_120
-2007_044
-2005_036
-2002_120
-2002_120
-2007_044
-2007_044
-2005_036
+2021_186
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1094,6 +1112,7 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 Art. 3
 Art. 3
 Art. 3
@@ -1102,14 +1121,7 @@ Art. 28
 Art. 28
 Art. 28
 Art. 28 Abs. 1
-Art. 33
-Art. 33
-Art. 47
-Art. 52
-Art. 54
-Art. 67
-Art. 74
-Art. 85a
+Art. 28 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1119,9 +1131,53 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+11.08.1992
+11.12.2001
+14.11.2002
+27.03.2007
+02.04.2019
+14.12.2021
+11.12.2001
+14.11.2002
+27.03.2007
+08.04.2003
+11.12.2001
+14.11.2002
+27.03.2007
+02.04.2019
+14.12.2021
+
+20
+
+917.11
+
+Bodenverbesserungen – R
+Berührtes Element
+Art. 29 Abs. 2
+Art. 33
+Art. 33
+Art. 33 Abs. 3
+Art. 47
+Art. 52
+Art. 54
+Art. 67
+Art. 67 Abs. 1
+Art. 74
+Art. 85a
+Art. 85a
+Art. 85a Abs. 1
+
+Änderungstyp
 geändert
 geändert
 geändert
@@ -1133,46 +1189,52 @@ geändert
 geändert
 aufgehoben
 eingefügt
-
-Beschluss
-11.08.1992
-11.12.2001
-14.11.2002
-27.03.2007
-02.04.2019
-11.12.2001
-14.11.2002
-27.03.2007
-08.04.2003
-11.12.2001
-14.11.2002
-27.03.2007
-02.04.2019
-14.11.2002
-27.03.2007
-22.03.2005
-14.11.2002
-14.11.2002
-27.03.2007
-27.03.2007
-22.03.2005
-
-20
-
-917.11
-
-Bodenverbesserungen – R
-Berührtes Element
-Art. 85a
-
-Änderungstyp
+geändert
 geändert
 
 Beschluss
+14.12.2021
+14.11.2002
 27.03.2007
+14.12.2021
+22.03.2005
+14.11.2002
+14.11.2002
+27.03.2007
+14.12.2021
+27.03.2007
+22.03.2005
+27.03.2007
+14.12.2021
 
 21
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
+01.01.2022
+01.01.2003
 01.03.2007
+01.01.2022
+01.04.2005
+01.01.2003
+01.01.2003
+01.03.2007
+01.01.2022
+01.03.2007
+01.04.2005
+01.03.2007
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_186
+2002_120
 2007_044
+2021_186
+2005_036
+2002_120
+2002_120
+2007_044
+2021_186
+2007_044
+2005_036
+2007_044
+2021_186
