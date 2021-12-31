@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/201898/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung (RRV BesVO)
-vom 21. September 1999 (Stand 1. Januar 2020)
+vom 21. September 1999 (Stand 1. Januar 2022)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -132,11 +132,11 @@ abgeschlossen ist. Dasselbe gilt für Beförderungen, sofern nicht betriebliche 
 einen anderen Zeitpunkt erfordern. *
 § 8
 Lohnerhöhungen
-1 Lohnerhöhungen setzen sehr gute oder gute Leistungen voraus. *
-2 Als sehr gut oder gut gelten Leistungen, die mit den Prädikaten «A» (mit oder ohne
-Zusatzprädikat «A+») oder «B» beurteilt werden. *
+1 Lohnerhöhungen setzen sehr gut erfüllte oder gut erfüllte Leistungen voraus. *
+2 … *
 3 Der Aufstieg in die Leistungszone IV und Lohnerhöhungen in dieser Zone setzen
-sehr gute Leistungen voraus, welche mit dem Prädikat «A» (mit oder ohne Zusatzprädikat «A+») beurteilt werden. *
+sehr gut erfüllte oder gut erfüllte Leistungen voraus. *
+4 Als Beförderung gilt, wenn Mitarbeiterinnen oder Mitarbeiter in eine höher eingereihte Funktion eingewiesen werden. *
 
 1)
 
@@ -145,21 +145,19 @@ RB 177.22
 3
 
 177.223
+§ 9
 
 RRV BesVO
 
-Als Beförderung gilt, wenn Mitarbeiterinnen oder Mitarbeiter in eine höher eingereihte Funktion eingewiesen werden. *
-4
-
-§ 9
 Lohnsenkungen
-1 Bei erstmals teilweise genügenden Leistungen, die mit dem Prädikat «C» beurteilt
-werden, ist nach einem Bewährungsjahr bei erneut nur teilweise genügenden Leistungen eine Lohnsenkung von 1 % bis 3 % des aktuellen Lohnes vorzunehmen, in
-der Regel 2 %.
-2 Bei ungenügenden Leistungen, welche mit dem Prädikat «D» beurteilt werden, beträgt die Lohnsenkung von 1 % bis 5 % des aktuellen Lohnes, in der Regel 3 %.
+
+Bei erstmals teilweise erfüllten Leistungen ist nach einem Bewährungsjahr bei erneut nur teilweise erfüllten Leistungen eine Lohnsenkung von 1 % bis 3 % des aktuellen Lohnes vorzunehmen, in der Regel 2 %. *
+2 Bei nicht erfüllten Leistungen beträgt die Lohnsenkung von 1 % bis 5 % des aktuellen Lohnes, in der Regel 3 %. *
 3 Beim Ausmass der Lohnsenkung sind allfällige besondere Umstände zu berücksichtigen.
-4 Bei nur teilweise genügenden oder ungenügenden Leistungen sind weitere Massnahmen zu prüfen und einzuleiten.
+4 Bei nur teilweise erfüllten oder nicht erfüllten Leistungen sind weitere Massnahmen zu prüfen und einzuleiten. *
 5 Als Rückstufung gilt, wenn Mitarbeiterinnen oder Mitarbeiter in eine tiefere Lohnklasse eingewiesen werden. *
+1
+
 § 10
 Streitigkeiten
 1 Mitarbeiterinnen und Mitarbeiter können nach der Eröffnung der individuellen Besoldungsanpassung innert 10 Tagen das Gespräch mit ihren Vorgesetzten und der
@@ -177,6 +175,10 @@ Paritätische Begutachtungskommission
 1 Die Kommission setzt sich aus drei Kantons- und drei Personalvertreterinnen oder
 -vertretern zusammen, welche vom Regierungsrat auf Amtsdauer gewählt werden.
 2 Die Wahl der Personalvertretung erfolgt auf Vorschlag des Dachverbandes der Personalverbände. *
+3 Der Vorsitz, welcher gleichmässig zwischen Kantons- und Personalvertretung
+wechselt, wird vom Regierungsrat für jeweils zwei Jahre bestimmt; im übrigen konstituiert die Kommission sich selbst.
+4 Die Kommission fasst ihre Beschlüsse mit einfachem Mehr; bei Stimmengleichheit
+ist eine zweite Sitzung durchzuführen. Dabei zählt die Stimme der vorsitzenden Person doppelt.
 
 4
 
@@ -184,13 +186,9 @@ RRV BesVO
 
 177.223
 
-Der Vorsitz, welcher gleichmässig zwischen Kantons- und Personalvertretung
-wechselt, wird vom Regierungsrat für jeweils zwei Jahre bestimmt; im übrigen konstituiert die Kommission sich selbst.
-4 Die Kommission fasst ihre Beschlüsse mit einfachem Mehr; bei Stimmengleichheit
-ist eine zweite Sitzung durchzuführen. Dabei zählt die Stimme der vorsitzenden Person doppelt.
-5 Das Personalamt führt das Aktuariat, bereitet die Geschäfte vor und wirkt beratend
+Das Personalamt führt das Aktuariat, bereitet die Geschäfte vor und wirkt beratend
 mit.
-3
+5
 
 § 12
 Aufgaben, Verfahren
@@ -200,11 +198,17 @@ Fachpersonen anhören.
 2 Die Kommission erlässt ihre schriftliche Empfehlung, die auch der gesuchstellenden Person mitgeteilt wird, in der Regel innert zwei Monaten.
 3 Das Gesuch um Begutachtung kann jederzeit schriftlich oder während einer Sitzung der Kommission mündlich zurückgezogen werden.
 § 13
-Leistungsprämien
-1 Einmalige Prämien für besondere Einzel- oder Teamleistungen können insbesondere ausgerichtet werden für besonders anforderungs- und erfolgreiche Projektarbeiten,
-für Tätigkeiten, die einen überdurchschnittlichen Aufwand oder ein besonderes Engagement bedingen oder für Tätigkeiten oder Anforderungen, die weit über das Aufgabengebiet gemäss Stellenbeschreibung hinausgehen.
+Leistungs- und Anerkennungsprämien *
+1 Einmalige Leistungsprämien für besondere Einzel- oder Teamleistungen können
+insbesondere ausgerichtet werden für besonders anforderungs- und erfolgreiche
+Projektarbeiten, für Tätigkeiten, die einen überdurchschnittlichen Aufwand oder ein
+besonderes Engagement bedingen oder für Tätigkeiten oder Anforderungen, die weit
+über das Aufgabengebiet gemäss Stellenbeschreibung hinausgehen. *
 2 Die Prämien werden im Rahmen der vom Regierungsrat erlassenen Richtlinien von
 der für die Besoldungsanpassung zuständigen Stelle gesprochen.
+3 Für besonders innovative Ideen von Mitarbeiterinnen und Mitarbeitern, die der
+Verbesserung der betrieblichen Leistungsfähigkeit dienen, können im Rahmen der
+vom Regierungsrat zum Ideenmanagement erlassenen Richtlinien Anerkennungsprämien ausgerichtet werden. *
 
 1.2.3. Dienstaltersgeschenk
 § 14
@@ -409,15 +413,17 @@ Rates1) kann die Wahl- oder Anstellungsinstanz die Besoldung, welche im Zusammen
 § 32
 Anspruch im zweiten Jahr
 1 Für vor Beginn der Arbeitsunfähigkeit in ungekündigtem Dienstverhältnis stehende
-Mitarbeiterinnen und Mitarbeiter sowie bei Berufsunfall oder -krankheit werden
-während des zweiten Jahres Leistungen in der Höhe von 80 % der bisherigen Besoldung ausgerichtet.
+Mitarbeiterinnen und Mitarbeiter werden während des zweiten Jahres Leistungen in
+der Höhe von 80 % der bisherigen Besoldung ausgerichtet. *
 2 Dauert die Dienstaussetzung wegen Krankheit oder Unfall länger als zwölf Monate, ist der Grad der Arbeitsunfähigkeit der anspruchsberechtigten Person monatlich
 dem Lohnbüro zu melden; die aufgrund einer teilweisen Arbeitsfähigkeit auszubezahlende Besoldung, welche 80 % der bisherigen Besoldung übersteigt, wird im Folgemonat ausbezahlt.
 3 Die im zweiten Jahr zu leistenden Pensionskassenbeiträge werden durch das Reglement der Pensionskasse geregelt.
 4 Die Kürzung gemäss § 21 Absatz 1 der Besoldungsverordnung des Grossen Rates
 berücksichtigt die im zweiten Jahr erfolgende Reduktion der Leistungen auf 80 %
 der bisherigen Besoldung.
-
+§ 33
+Arztzeugnis, Vertrauensarzt
+1 Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung der Verwaltungseinheit kann auch bei kürzeren Abwesenheiten ein Arztzeugnis verlangen.
 1)
 
 10
@@ -426,19 +432,14 @@ RB 177.22
 
 RRV BesVO
 
-§ 33
-
 177.223
 
-Arztzeugnis, Vertrauensarzt
-
-Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung der Verwaltungseinheit kann auch bei kürzeren Abwesenheiten ein Arztzeugnis verlangen.
-2 Die Leitung der Verwaltungseinheit kann vertrauensärztliche Untersuchungen anordnen; eine Verweigerung führt zu Kürzung oder Sistierung der Leistungen des
+Die Leitung der Verwaltungseinheit kann vertrauensärztliche Untersuchungen anordnen; eine Verweigerung führt zu Kürzung oder Sistierung der Leistungen des
 Kantons.
 3 Dauert eine Abwesenheit wegen Krankheit oder Unfall länger als drei Monate und
 ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist ein ärztlicher Bericht über die
 künftige Arbeitsfähigkeit einzuholen.
-1
+2
 
 § 34
 Meldepflichten bei Krankheit oder Unfall
@@ -452,7 +453,7 @@ Auskunftspflicht bei Subrogation durch den Kanton
 Schadenersatzansprüche gegenüber einem Dritten ein, hat die Mitarbeiterin oder der
 Mitarbeiter dem Kanton alle nötigen Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen.
 § 36 *
-Wiederherstellung, Härtefälle
+Anspruch bei teilweiser Arbeitsunfähigkeit, Härtefälle *
 1 Der Anspruch auf Lohnfortzahlung im ungekündigten Dienstverhältnis bei Krankheit oder Unfall richtet sich nach § 20 der Besoldungsverordnung des Grossen Rates.
 Bei teilweiser Arbeitsunfähigkeit erfolgt keine anteilsmässige Verlängerung des Anspruchs auf Lohnfortzahlung.
 2 Die Wiederherstellung des Anspruchs erfolgt ausschliesslich unter folgenden Voraussetzungen und in nachstehend erwähnter Weise:
@@ -461,6 +462,12 @@ Erreicht die Mitarbeiterin oder der Mitarbeiter nach einer Phase voller
 Arbeitsunfähigkeit während mindestens 30 aufeinanderfolgenden Tagen wieder die volle Arbeitsfähigkeit oder während mindestens 120 aufeinanderfolgenden Tagen wieder eine teilweise, gleichbleibende oder aufsteigende
 Arbeitsfähigkeit, erfolgt für die Zeit der Arbeitsfähigkeit eine anteilsmässige
 Wiederherstellung.
+2.
+Die Wiederherstellung wird Ende des ersten und zweiten Jahres berechnet und
+das entsprechende Jahr wird um die Dauer der Wiederherstellung bis auf ein
+Monatsende verlängert.
+3.
+Während der Verlängerung erfolgt keine Wiederherstellung des Anspruches.
 
 11
 
@@ -468,15 +475,10 @@ Wiederherstellung.
 
 RRV BesVO
 
-2.
-
-Die Wiederherstellung wird Ende des ersten und zweiten Jahres berechnet und
-das entsprechende Jahr wird um die Dauer der Wiederherstellung bis auf ein
-Monatsende verlängert.
-3.
-Während der Verlängerung erfolgt keine Wiederherstellung des Anspruches.
-3 Der Regierungsrat beschliesst über eine ausnahmsweise Weiterausrichtung gemäss
+Der Regierungsrat beschliesst über eine ausnahmsweise Weiterausrichtung gemäss
 § 20 Absatz 3 Ziffer 4 der Besoldungsverordnung des Grossen Rates1).
+3
+
 § 37
 Berufskrankheit oder -unfall
 1 Im Zusammenhang mit einer Berufskrankheit oder einem Berufsunfall, welche im
@@ -502,6 +504,8 @@ Niederkunft am Tag der Niederkunft. Hiervon kann nur gestützt auf Spezialbestim
 3 Bei Niederkunft vor dem errechneten Termin oder bei Verschiebung des Urlaubs
 Richtung Niederkunft entfällt der Schwangerschaftsurlaub ganz oder teilweise. Am
 Anspruch auf 16 Wochen besoldeten Urlaub ändert nichts.
+4 Bei Niederkunft nach dem errechneten Termin oder bei Vorverschiebung des Urlaubs besteht gleichwohl Anspruch auf 14 Wochen Mutterschaftsurlaub ab der Niederkunft, doch wird die Dauer, die den 16 wöchigen, bezahlten Urlaub übersteigt,
+unbezahlter Urlaub gewährt.
 
 1)
 
@@ -511,17 +515,18 @@ RB 177.22
 
 RRV BesVO
 
+§ 39a *
+
 177.223
 
-Bei Niederkunft nach dem errechneten Termin oder bei Vorverschiebung des Urlaubs besteht gleichwohl Anspruch auf 14 Wochen Mutterschaftsurlaub ab der Niederkunft, doch wird die Dauer, die den 16 wöchigen, bezahlten Urlaub übersteigt,
-unbezahlter Urlaub gewährt.
-4
+Absenzen, Unterbrechung des bezahlten Urlaubs
 
-§ 39a * Absenzen, Unterbrechung des bezahlten Urlaubs
-1 Bis zum Beginn des Schwangerschaftsurlaubs werden bei ärztlich bescheinigter,
+Bis zum Beginn des Schwangerschaftsurlaubs werden bei ärztlich bescheinigter,
 schwangerschaftsbedingter Arbeitsunfähigkeit Leistungen gestützt auf § 20 der Besoldungsverordnung des Grossen Rates1) ausgerichtet.
 2 Ausfälle zufolge Krankheit oder Unfall, Urlaube sowie Feier- und öffentliche Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
 3 … *
+1
+
 § 40 *
 
 Beendigung des Urlaubs, unbezahlter Urlaub, Mutterschaftsentschädigung
@@ -539,6 +544,8 @@ dem Erwerbsersatzgesetz gilt § 21 der Besoldungsverordnung des Grossen Rates an
 Kürzung
 1 Als obligatorischer Militärdienst gilt jede Dienstleistung, zu welcher die Mitarbeiterin oder der Mitarbeiter aufgrund des Bundesrechtes verpflichtet werden kann, einschliesslich Kaderschulen und Beförderungsdienste.
 2 Die Besoldung, ausgenommen die Familienzulage, wird von dem Zeitpunkt an gekürzt, in dem die gesamte während des Dienstverhältnisses im Militärdienst verbrachte Zeit einen Viertel der bisherigen Dauer des Dienstverhältnisses, die Ausbildung eingeschlossen, überschreitet. *
+3 Die Kürzung beträgt für Personen mit Anspruch auf Familienzulage 15 %, für alle
+anderen 30 %. Bei Fortsetzung des Dienstverhältnisses nach Ablauf des Militärdienstes wird der Kürzungsbetrag in Monatsraten nachbezahlt.
 
 1)
 
@@ -549,10 +556,6 @@ RB 177.22
 177.223
 
 RRV BesVO
-
-Die Kürzung beträgt für Personen mit Anspruch auf Familienzulage 15 %, für alle
-anderen 30 %. Bei Fortsetzung des Dienstverhältnisses nach Ablauf des Militärdienstes wird der Kürzungsbetrag in Monatsraten nachbezahlt.
-3
 
 1.3.5. Besoldungsnachgenuss
 § 42
@@ -577,24 +580,29 @@ ausgerichtet werden.
 2 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, der wirtschaftlichen Lage der gesuchstellenden Person, den persönlichen Umständen, der bisherigen Dauer des Dienstverhältnisses und den zukünftigen Erwerbsmöglichkeiten.
 3 Im übrigen ist die Ausrichtung von Leistungen vom Stand des Fonds abhängig.
 
-14
-
-RRV BesVO
-
-177.223
-
 1.4. Besoldungsadministration
 § 45
 Besoldungsanspruch
 1 Der Anspruch auf Besoldung beginnt am ersten Tag des Dienstverhältnisses und
 endet mit dem Tag der Auflösung des Dienstverhältnisses.
 2 Der 13. Monatslohn ist in sämtlichen Jahresgrundbesoldungen inbegriffen.
+
+14
+
+RRV BesVO
+
 § 46
+
+177.223
+
 Stundenlohn
-1 Der Stundenlohn wird basierend auf der Grundbesoldung pro Jahr berechnet; darin
+
+Der Stundenlohn wird basierend auf der Grundbesoldung pro Jahr berechnet; darin
 eingeschlossen sind der 13. Monatslohn und der Anteil für Ferien und Feiertage.
 2 Die geleisteten Arbeitsstunden werden pro Kalendermonat erfasst und im darauffolgenden Monat entschädigt.
 3 Für den ersten Monat kann eine Akontozahlung in der Höhe des monatlichen Besoldungsanspruches ausbezahlt werden.
+1
+
 § 47
 Stundenteiler
 1 Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche betragen die
@@ -613,6 +621,7 @@ Inhaberinnen oder Inhaber einzelner Nebenämter
 Geltung der Besoldungsverordnung
 1 Die Vorschriften der Besoldungsverordnung des Grossen Rates 1) gelten auch für
 die Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter, soweit die folgenden Bestimmungen keine Abweichungen vorsehen.
+2 Es besteht kein Anspruch auf Familienzulage, Dienstaltersgeschenke sowie Besoldung bei Arbeitsverhinderung infolge von Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes. *
 
 1)
 
@@ -624,12 +633,11 @@ RB 177.22
 
 RRV BesVO
 
-Es besteht kein Anspruch auf Familienzulage, Dienstaltersgeschenke sowie Besoldung bei Arbeitsverhinderung infolge von Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes. *
-3 Die voll- oder hauptamtlich vom Kanton beschäftigten Magistratspersonen, Mitarbeiterinnen und Mitarbeiter haben grundsätzlich keinen Anspruch auf zusätzliche
+Die voll- oder hauptamtlich vom Kanton beschäftigten Magistratspersonen, Mitarbeiterinnen und Mitarbeiter haben grundsätzlich keinen Anspruch auf zusätzliche
 Entschädigung für derartige Einsätze. Soweit ihr Einsatz zu Mehrstunden führt, können diese durch Freizeit kompensiert werden. In begründeten Fällen kann eine Entschädigung zugesprochen werden. Die Begrenzung des Beschäftigungsgrades auf
 110 % bei Mehrfachanstellungen ist einzuhalten. *
 4 Das Personalamt führt eine Liste der ständigen Kommissionen, Expertinnen, Experten, Inhaber und Inhaberinnen einzelner Nebenämter. *
-2
+3
 
 § 49
 Besoldung
@@ -674,8 +682,8 @@ Unfall oder obligatorischen Militär-, Schutz- oder Zivildienstes an der Arbeits
 wenn das Dienstverhältnis für mindestens drei Monate eingegangen worden ist oder
 wenn der Endzeitpunkt der Anstellung nicht im Voraus festgelegt werden kann.
 2 Der Besoldungsanspruch verlängert sich für jeden zusätzlichen, tatsächlich geleisteten Dienstmonat um eine Woche.
-3 Er richtet sich unter Vorbehalt von Absatz 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis
-ohne Unterbruch über ein Jahr gedauert hat.
+3 Er richtet sich unter Vorbehalt von Abs. 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis
+ohne Unterbruch über ein Jahr gedauert hat oder wenn es sich im Rahmen einer saisonalen Anstellung um eine wiederkehrende Beschäftigung handelt. *
 4 Der Anspruch auf Lohnfortzahlung für befristet angestellte Mitarbeiterinnen und
 Mitarbeiter nach der Vollendung des 63. Altersjahres beträgt höchstens drei Wochen.
 5 Der Anspruch auf Schwangerschafts- und Mutterschaftsurlaub richtet sich bei befristet angestellten Mitarbeiterinnen nach dem Anspruch für unbefristet angestellte
@@ -948,11 +956,15 @@ Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezemb
 Funktion und der allgemein gültigen Regelung.
 1
 
-§ 91
-Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
+§ 90d * Übergangsrecht Wiederherstellung
+1 Mitarbeiterinnen und Mitarbeitern, die bis zum 31. März 2022 ihren Anspruch auf
+Lohnfortzahlung bei Krankheit oder Unfall gemäss § 36 Abs. 2 anteilsmässig wiederhergestellt haben, wird die Verlängerung des jeweiligen Lohnfortzahlungsjahres
+gewährt.
+§ 91 *
 
 24
+
+…
 
 177.223
 
@@ -972,12 +984,21 @@ Erlass
 §3
 § 7 Abs. 3
 § 8 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 2
 § 8 Abs. 2
 § 8 Abs. 3
 § 8 Abs. 3
+§ 8 Abs. 3
 § 8 Abs. 4
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 4
 § 9 Abs. 5
 § 11 Abs. 2
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 3
 § 14 Abs. 3
 § 16 Abs. 3
 § 18
@@ -995,15 +1016,6 @@ Titel 1.2.4.
 § 21 Abs. 2
 § 22
 § 23 Abs. 1
-§ 23 Abs. 1
-§ 24 Abs. 1
-§ 29 Abs. 2
-§ 35
-§ 36
-§ 38 Abs. 1bis
-§ 39
-§ 39a
-§ 39a Abs. 3
 
 Beschluss
 21.09.1999
@@ -1018,12 +1030,21 @@ Beschluss
 25.05.2004
 25.09.2012
 15.03.2016
+30.11.2021
 15.03.2016
+30.11.2021
 09.11.1999
 15.03.2016
+30.11.2021
 25.09.2012
+30.11.2021
+30.11.2021
+30.11.2021
 05.12.2000
 25.05.2004
+30.11.2021
+30.11.2021
+30.11.2021
 16.01.2006
 16.01.2006
 16.01.2006
@@ -1041,15 +1062,6 @@ Beschluss
 18.11.2008
 28.11.2006
 18.11.2008
-25.09.2018
-05.12.2000
-05.12.2000
-25.05.2004
-28.06.2005
-18.11.2014
-28.06.2005
-28.06.2005
-10.01.2017
 
 Inkrafttreten
 01.01.2000
@@ -1064,12 +1076,21 @@ Inkrafttreten
 01.06.2004
 01.01.2013
 01.01.2018
+01.01.2022
 01.01.2018
+01.01.2022
 01.01.2000
 01.01.2018
+01.01.2022
 01.01.2013
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2001
 01.06.2004
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2006
 01.01.2006
 01.01.2006
@@ -1087,15 +1108,6 @@ Inkrafttreten
 01.01.2009
 01.01.2007
 01.01.2009
-01.01.2019
-01.01.2001
-01.01.2001
-01.06.2004
-01.07.2005
-01.01.2015
-01.07.2005
-01.07.2005
-01.02.2017
 
 Änderung
 Erstfassung
@@ -1112,9 +1124,18 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1132,15 +1153,6 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
 
 Amtsblatt
 ABl. 39/1999
@@ -1155,12 +1167,21 @@ ABl. 39/1999
 21/2004
 40/2012
 11/2016
+48/2021
 11/2016
+48/2021
 45/1999
 11/2016
+48/2021
 40/2012
+48/2021
+48/2021
+48/2021
 49/2000
 21/2004
+48/2021
+48/2021
+48/2021
 3/2006
 3/2006
 3/2006
@@ -1178,20 +1199,22 @@ ABl. 39/1999
 47/2008
 48/2006
 47/2008
-39/2018
-49/2000
-49/2000
-21/2004
-26/2005
-47/2014
-26/2005
-26/2005
-2/2017
 
 25
 
 177.223
 Element
+§ 23 Abs. 1
+§ 24 Abs. 1
+§ 29 Abs. 2
+§ 32 Abs. 1
+§ 35
+§ 36
+§ 36
+§ 38 Abs. 1bis
+§ 39
+§ 39a
+§ 39a Abs. 3
 § 40
 § 41 Abs. 2
 § 43 Abs. 2
@@ -1208,6 +1231,7 @@ Titel 1.5.3.
 § 53
 § 54
 § 54
+§ 54 Abs. 3
 § 54 Abs. 5
 § 55 Abs. 1
 § 55 Abs. 2
@@ -1226,24 +1250,23 @@ Titel 1.5.3.
 § 64 Abs. 1, 1.
 § 65
 § 69
-Titel 2.
-Titel 2.
-§ 70 Abs. 2
-§ 70 Abs. 3
-§ 72
-§ 73
-§ 74
-§ 75
-§ 77
-§ 78
-§ 79
-§ 80
 
 26
 
 RRV BesVO
 
 Beschluss
+25.09.2018
+05.12.2000
+05.12.2000
+30.11.2021
+25.05.2004
+28.06.2005
+30.11.2021
+18.11.2014
+28.06.2005
+28.06.2005
+10.01.2017
 28.06.2005
 18.11.2008
 25.05.2004
@@ -1260,6 +1283,7 @@ Beschluss
 16.01.2006
 25.05.2004
 16.01.2006
+30.11.2021
 28.06.2005
 17.04.2012
 17.04.2012
@@ -1278,20 +1302,19 @@ Beschluss
 20.08.2019
 25.05.2004
 06.12.2005
-23.11.2010
-12.01.2016
-23.11.2010
-05.12.2000
-12.01.2016
-12.01.2016
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-12.01.2016
 
 Inkrafttreten
+01.01.2019
+01.01.2001
+01.01.2001
+01.01.2022
+01.06.2004
+01.07.2005
+01.01.2022
+01.01.2015
+01.07.2005
+01.07.2005
+01.02.2017
 01.07.2005
 01.01.2009
 01.06.2004
@@ -1308,6 +1331,7 @@ Inkrafttreten
 01.01.2006
 01.06.2004
 01.01.2006
+01.01.2022
 01.07.2005
 01.05.2012
 01.05.2012
@@ -1326,20 +1350,19 @@ Inkrafttreten
 01.01.2020
 01.06.2004
 01.01.2006
-01.01.2011
-01.06.2016
-01.01.2011
-01.01.2001
-01.06.2016
-01.06.2016
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.06.2016
 
 Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1352,6 +1375,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1373,20 +1397,20 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 
 Amtsblatt
+39/2018
+49/2000
+49/2000
+48/2021
+21/2004
+26/2005
+48/2021
+47/2014
+26/2005
+26/2005
+2/2017
 26/2005
 47/2008
 21/2004
@@ -1403,6 +1427,7 @@ Amtsblatt
 3/2006
 21/2004
 3/2006
+48/2021
 26/2005
 16/2012
 16/2012
@@ -1421,24 +1446,24 @@ Amtsblatt
 34/2019
 21/2004
 49/2005
-47/2010
-2/2016
-47/2010
-49/2000
-2/2016
-2/2016
-47/2010
-47/2010
-47/2010
-47/2010
-47/2010
-2/2016
 
 177.223
 
 RRV BesVO
 
 Element
+Titel 2.
+Titel 2.
+§ 70 Abs. 2
+§ 70 Abs. 3
+§ 72
+§ 73
+§ 74
+§ 75
+§ 77
+§ 78
+§ 79
+§ 80
 § 81
 § 82 Abs. 2
 § 83 Abs. 1
@@ -1455,9 +1480,23 @@ Element
 § 90a
 § 90b
 § 90c
+§ 90d
+§ 91
 Anhang 1
 
 Beschluss
+23.11.2010
+12.01.2016
+23.11.2010
+05.12.2000
+12.01.2016
+12.01.2016
+23.11.2010
+23.11.2010
+23.11.2010
+23.11.2010
+23.11.2010
+12.01.2016
 12.01.2016
 23.11.2010
 12.01.2016
@@ -1474,9 +1513,23 @@ Beschluss
 28.06.2005
 12.01.2016
 12.01.2016
+30.11.2021
+30.11.2021
 12.01.2016
 
 Inkrafttreten
+01.01.2011
+01.06.2016
+01.01.2011
+01.01.2001
+01.06.2016
+01.06.2016
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.06.2016
 01.06.2016
 01.01.2011
 01.06.2016
@@ -1493,9 +1546,22 @@ Inkrafttreten
 01.07.2005
 01.06.2016
 01.06.2016
+01.01.2022
+01.01.2022
 01.06.2016
 
 Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -1512,9 +1578,23 @@ wieder in Kraft
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
 Inhalt geändert
 
 Amtsblatt
+47/2010
+2/2016
+47/2010
+49/2000
+2/2016
+2/2016
+47/2010
+47/2010
+47/2010
+47/2010
+47/2010
+2/2016
 2/2016
 47/2010
 2/2016
@@ -1531,6 +1611,8 @@ Amtsblatt
 26/2005
 2/2016
 2/2016
+48/2021
+48/2021
 2/2016
 
 27
