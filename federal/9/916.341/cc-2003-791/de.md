@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Verordnung vom 26. November 2003 über den Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)"
 short: "SV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2003-791-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-791-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
 916.341
 
-Verordnung <br>über den Schlachtvieh- und Fleischmarkt
+Verordnung über den Schlachtvieh- und Fleischmarkt
 
 (Schlachtviehverordnung, SV)
 
-vom 26. November 2003 (Stand am 1. Januar 2021)
+vom 26. November 2003 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -47,7 +47,7 @@ Ausgenommen von Absatz 1 sind:
 - c. geschlachtete Tiere der Schweinegattung in Schlachtbetrieben mit weniger als 1200 Schlachteinheiten pro Jahr; und
 - d. geschlachtete Tiere der Rindvieh-, Pferde-, Schaf- und Ziegengattung in Schlachtbetrieben mit weniger als 1200 Schlachteinheiten pro Jahr, bei denen der Lieferant auf eine Qualitätseinstufung verzichtet;
 - e.[^5] Schlachtungen im Auftrag von Produzenten zur Direktvermarktung.
-- f.[^6] ...
+- f.[^6] …
 
 ###### Art. 3 Neutrale Qualitätseinstufung
 
@@ -67,11 +67,11 @@ In folgenden Schlachtbetrieben muss für geschlachtete Tiere eine neutrale Quali
 
 <sup>2</sup> Als Schlachteinheit gelten 1 Kuh, 1 Rind, 2 Kälber, 1 Pferd, 1 Fohlen, 5 Schweine, 10 Schafe, 10 Ziegen, 20 Ferkel, 20 Lämmer und 20 Gitzi.
 
-<sup>3</sup> Die Schlachtbetriebe halten das Ergebnis der neutralen Qualitätseinstufung von geschlachteten Tieren schriftlich auf dem Waagdokument fest und übermitteln die Ergebnisse an die zentrale Datenbank nach Artikel 15*a* Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966[^8]. Nicht übermittelt werden müssen Ergebnisse der Qualitätseinstufung von Tieren der Pferdegattung.[^9]
+<sup>3</sup> Die Schlachtbetriebe halten das Ergebnis der neutralen Qualitätseinstufung von geschlachteten Tieren schriftlich auf dem Waagdokument fest und übermitteln die Ergebnisse an die Identitas AG. Nicht übermittelt werden müssen Ergebnisse der Qualitätseinstufung von Tieren der Pferdegattung.[^8]
 
-<sup>4</sup> Der Lieferant und der Abnehmer können das Ergebnis der neutralen Qualitätseinstufung von geschlachteten Tieren bei der beauftragten Organisation nach Artikel 26 Absatz 1 Buchstabe a beanstanden. Die Beanstandung hat bei Tieren der Schweinegattung bis spätestens sechs, bei den übrigen Tiergattungen bis spätestens 24 Stunden nach der Schlachtung zu erfolgen. Die betreffenden Schlachtkörper müssen so lange im Schlachtbetrieb unzerlegt blockiert werden, bis das Verfahren der Beanstandung abgeschlossen ist.[^10]
+<sup>4</sup> Der Lieferant und der Abnehmer können das Ergebnis der neutralen Qualitätseinstufung von geschlachteten Tieren bei der beauftragten Organisation nach Artikel 26 Absatz 1 Buchstabe a beanstanden. Die Beanstandung hat bei Tieren der Schweinegattung bis spätestens sechs, bei den übrigen Tiergattungen bis spätestens 24 Stunden nach der Schlachtung zu erfolgen. Die betreffenden Schlachtkörper müssen so lange im Schlachtbetrieb unzerlegt blockiert werden, bis das Verfahren der Beanstandung abgeschlossen ist.[^9]
 
-<sup>5</sup> Auf überwachten öffentlichen Märkten muss für lebende Tiere der Rindvieh- und Schafgattung eine neutrale Qualitätseinstufung durch die beauftragte Organisation nach Artikel 26 Absatz 1 Buchstabe a vorgenommen werden.[^11]
+<sup>5</sup> Auf überwachten öffentlichen Märkten muss für lebende Tiere der Rindvieh- und Schafgattung eine neutrale Qualitätseinstufung durch die beauftragte Organisation nach Artikel 26 Absatz 1 Buchstabe a vorgenommen werden.[^10]
 
 ###### Art. 4 Kriterien zur Qualitätseinstufung
 
@@ -81,9 +81,9 @@ In folgenden Schlachtbetrieben muss für geschlachtete Tiere eine neutrale Quali
 
 ###### Art. 5 Einschätzungs- und Klassifizierungssysteme
 
-<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) legt anhand der Kriterien nach Artikel 4 Einschätzungs- und Klassifizierungssysteme fest.[^12]
+<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) legt anhand der Kriterien nach Artikel 4 Einschätzungs- und Klassifizierungssysteme fest.[^11]
 
-<sup>2</sup> Es legt die technischen Geräte für die Qualitätseinstufung von geschlachteten Tieren der Schweinegattung sowie deren Anwendung und Überwachung fest.
+<sup>2</sup> Es kann festlegen, welche technischen Geräte für die Einstufung der Qualität von geschlachteten Tieren eingesetzt werden dürfen, und die Anwendung und Überwachung der Geräte regeln.[^12]
 
 <sup>3</sup> Die Investitions- und Betriebskosten der technischen Geräte werden durch die Schlachtbetriebe getragen.
 
@@ -414,13 +414,18 @@ Gesuche um Kontingentsanteile nach der Zahl der ersteigerten Tiere sind dem BLW 
 
 <sup>7</sup> Für die Berechnung der Kontingentsanteile sind die am 31. August vor Beginn der Kontingentsperiode vorhandenen Angaben in der Tierverkehrsdatenbank und die an diesem Datum eingetragenen TVD-Nummern massgebend.
 
-###### Art. 24a[^52] Geschlachtete Tiere
+###### Art. 24a[^52] Zuteilung zum Teilzollkontingent Nr. 5.7
 
-Für die Fleisch- und Fleischwarenkategorien 5.71–5.75 gilt die Zahl der geschlachteten Tiere der entsprechenden Tiergattung nach Artikel 14 Absatz 2.
+Für die Zuteilung der Anteile am Teilzollkontingent Nr. 5.7 sind die folgenden Zahlen massgebend:
+
+- a. für die Fleisch- und Fleischwarenkategorien 5.71 und 5.72: die Zahl der geschlachteten Tiere der Rindviehgattung;
+- b. für die Fleisch- und Fleischwarenkategorie 5.73: die Zahl der geschlachteten Tiere der Pferdegattung;
+- c. für die Fleisch- und Fleischwarenkategorie 5.74: die Zahl der geschlachteten Tiere der Schafgattung;
+- d. für die Fleisch- und Fleischwarenkategorie 5.75: die Zahl der geschlachteten Tiere der Ziegengattung.
 
 ###### Art. 24b[^53] Gesuche um Kontingentsanteile nach der Zahl der geschlachteten Tiere
 
-<sup>1</sup> Im Gesuch um Kontingentsanteile nach der Zahl der geschlachteten Tiere sind die GEB-Nummer und die TVD-Nummer nach Artikel 2 Buchstabe e beziehungsweise 21 Absatz 5 der TVD-Verordnung vom 26. Oktober 2011[^54] anzugeben.
+<sup>1</sup> Im Gesuch um Kontingentsanteile nach der Zahl der geschlachteten Tiere sind die GEB-Nummer und die TVD-Nummer der Gesuchstellerin nach Artikel 15 Absatz 1 der Verordnung vom 3. November 2021[^54] über die Identitas AG und die Tierverkehrsdatenbank anzugeben.[^55]
 
 <sup>2</sup> Die Gesuche sind bis zum 31. August vor Beginn der Kontingentsperiode über das Internetportal Agate einzureichen.
 
@@ -435,22 +440,22 @@ Für die Fleisch- und Fleischwarenkategorien 5.71–5.75 gilt die Zahl der gesch
 Bei folgenden Produkten der Zollkontingente Nr. 05 und 06 wird auf eine Regelung zur Verteilung von Kontingentsanteilen verzichtet:
 
 - a. Pâté und Terrinen der Tarifnummern 1602.2071, 1602.4910, 1602.5091, 1602.9011;
-- b. Fleischgranulat, Mehl, Pulver und dergleichen der Tarifnummern 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^55]
+- b. Fleischgranulat, Mehl, Pulver und dergleichen der Tarifnummern 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^56]
 
-<sup>2</sup> Bei genusstauglichen Schlachtnebenprodukten für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und ex 0206.4991) des T-K Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet. Die Einfuhren unterliegen den Bestimmungen von Artikel 14 des Zollgesetzes vom 18. März 2005[^56].[^57]
+<sup>2</sup> Bei genusstauglichen Schlachtnebenprodukten für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine (ex 0206.3091, ex 0206.4191 und ex 0206.4991) des T-K Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet. Die Einfuhren unterliegen den Bestimmungen von Artikel 14 des Zollgesetzes vom 18. März 2005[^57].[^58]
 
-## 5. Abschnitt:[^58] Rindfleisch hoher Qualität
+## 5. Abschnitt:[^59] Rindfleisch hoher Qualität
 
 ###### Art. 25a
 
-<sup>1</sup> Rindfleisch hoher Qualität (High Quality Beef) kann im Teilzollkontingent Nr. 5.711 eingeführt werden, wenn die anmeldepflichtige Person nach Artikel 26 des Zollgesetzes vom 18. März 2005[^59] der Zollstelle beim Zollveranlagungsverfahren eine Bescheinigung vorweist.
+<sup>1</sup> Rindfleisch hoher Qualität (High Quality Beef) kann im Teilzollkontingent Nr. 5.711 eingeführt werden, wenn die anmeldepflichtige Person nach Artikel 26 des Zollgesetzes vom 18. März 2005[^60] der Zollstelle beim Zollveranlagungsverfahren eine Bescheinigung vorweist.
 
 <sup>2</sup>
 
 Die Bescheinigung muss:
 
-- a. bestätigen, dass es sich um High Quality Beef nach den Kriterien in Ziffer 5 der Verpflichtung der Schweiz vom 12. April 1979[^60] betreffend den Marktzutritt für Rindfleisch handelt;
-- b. dem Formular in Anhang I der Verordnung (EG) Nr. 810/2008 der Kommission vom 11. August 2008[^61] zur Eröffnung und Verwaltung von Zollkontingenten für hochwertiges frisches, gekühltes oder gefrorenes Rindfleisch und gefrorenes Büffelfleisch (Neufassung) entsprechen;
+- a. bestätigen, dass es sich um High Quality Beef nach den Kriterien in Ziffer 5 der Verpflichtung der Schweiz vom 12. April 1979[^61] betreffend den Marktzutritt für Rindfleisch handelt;
+- b. dem Formular in Anhang I der Verordnung (EG) Nr. 810/2008 der Kommission vom 11. August 2008[^62] zur Eröffnung und Verwaltung von Zollkontingenten für hochwertiges frisches, gekühltes oder gefrorenes Rindfleisch und gefrorenes Büffelfleisch (Neufassung) entsprechen;
 - c. in deutscher, französischer, italienischer oder englischer Sprache abgefasst sein; und
 - d. von der zuständigen Behörde des Lieferlandes unterzeichnet und mit einem amtlichen Stempel versehen sein.
 
@@ -464,12 +469,12 @@ Die Bescheinigung muss:
 
 Das BLW überträgt folgende Aufgaben an eine oder mehrere private Organisationen:
 
-- a.[^62] die Qualitätseinstufung von geschlachteten Tieren der Rindvieh-, Schweine-, Pferde-, Schaf-, und Ziegengattung sowie von lebenden Tieren der Rindvieh- und Schafgattung auf überwachten öffentlichen Märkten;
-- a<sup>bis</sup>.[^63] die Kontrolle der Ermittlung des Schlachtgewichts;
+- a.[^63] die Qualitätseinstufung von geschlachteten Tieren der Rindvieh-, Schweine-, Pferde-, Schaf-, und Ziegengattung sowie von lebenden Tieren der Rindvieh- und Schafgattung auf überwachten öffentlichen Märkten;
+- a<sup>bis</sup>.[^64] die Kontrolle der Ermittlung des Schlachtgewichts;
 - b. die Bezeichnung und Überwachung von öffentlichen Märkten für lebende Tiere der Rindvieh- und Schafgattung sowie die Durchführung der Marktabräumung ab überwachten öffentlichen Märkten; und
 - c. die Organisation von Einlagerungs- und Verbilligungsaktionen.
 
-<sup>2</sup> Die Übertragung der Aufgaben erfolgt nach dem Bundesgesetz vom 16. Dezember 1994[^64] über das öffentliche Beschaffungswesen.[^65]
+<sup>2</sup> Die Übertragung der Aufgaben erfolgt nach dem Bundesgesetz vom 16. Dezember 1994[^65] über das öffentliche Beschaffungswesen.[^66]
 
 ###### Art. 27 Leistungsvereinbarungen
 
@@ -489,19 +494,19 @@ Das BLW vollzieht diese Verordnung, soweit damit nicht andere Behörden betraut 
 
 ###### Art. 29 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 1998[^66] über den Schlachtvieh- und Fleischmarkt wird aufgehoben.
+Die Verordnung vom 7. Dezember 1998[^67] über den Schlachtvieh- und Fleischmarkt wird aufgehoben.
 
-###### Art. 30[^67] Übergangsbestimmungen zur Änderung vom 6. November 2013
+###### Art. 30[^68] Übergangsbestimmungen zur Änderung vom 6. November 2013
 
 <sup>1</sup> Für die Kontingentsperiode 2015 sind für die Zuteilung nach Artikel 22 Absatz 1 Buchstabe a alle auf überwachten öffentlichen Märkten ersteigerten Tiere der Rindviehgattung anrechenbar.
 
 <sup>2</sup> Für die Kontingentsperiode 2015 gilt für die Zuteilung nach Artikel 24 der Zeitraum vom 1. Januar bis zum 30. Juni 2014 als Bemessungsperiode. Für die Zuteilung werden geschlachtete Tiere angerechnet, wenn der Schlachtbetrieb bei der Meldung der Schlachtung in der Tierverkehrsdatenbank seine eigene oder die TVD-Nummer des Abtretungsempfängers oder der Abtretungsempfängerin nach Artikel 24 Absatz 3 angegeben hat.
 
-###### Art. 31–35[^68]
+###### Art. 31–35[^69]
 
-###### Art. 35a<sup>[^69]</sup>
+###### Art. 35a<sup>[^70]</sup>
 
-###### Art. 35b[^70]
+###### Art. 35b[^71]
 
 ###### Art. 36 Inkrafttreten
 
@@ -520,11 +525,11 @@ Anhang
 [^5]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011 (AS 2011 5447). Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Juli 2014 (AS 2013 3977).
 [^6]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011 (AS 2011 5447). Aufgehoben durch Ziff. I der V vom 6. Nov. 2013, mit Wirkung seit 1. Juli 2014 (AS 2013 3977).
 [^7]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6427).
-[^8]: SR 916.40
-[^9]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6427).
+[^8]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^9]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6427).
 [^10]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6427).
-[^11]: Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6427).
-[^12]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
+[^11]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
+[^12]: Fassung ge689mäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 689).
 [^13]: Eingefügt durch Art. 62 Abs. 2 der V vom 16. Dez. 2016 über das Schlachten und die Fleischkontrolle, in Kraft seit 1. Mai 2017 (AS 2017 411).
 [^14]: Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2539).
 [^15]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Juli 2014 (AS 2013 3977).
@@ -564,22 +569,23 @@ Anhang
 [^49]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015 (AS 2013 3977).
 [^50]: SR 916.401
 [^51]: SR 910.91
-[^52]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2015 (AS 2013 3977).
+[^52]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013 (AS 2013 3977). Fassung gemäss Anhang 3 Ziff. II 8 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
 [^53]: Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
 [^54]: SR 916.404.1
-[^55]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
-[^56]: SR 631.0
-[^57]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6427).
-[^58]: Eingefügt durch Anhang 3 Ziff. 3 der V vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (AS 2007 1847). Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6369).
-[^59]: SR 631.0
-[^60]: SR 0.632.231.53
-[^61]: ABl. L 219 vom 14.8.2008, S. 3
-[^62]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
-[^63]: Eingefügt durch Art. 62 Abs. 2 der V vom 16. Dez. 2016 über das Schlachten und die Fleischkontrolle, in Kraft seit 1. Mai 2017 (AS 2017 411).
-[^64]: [AS 1996 508, 1997 2465 Anhang Ziff. 3, 2006 2197 Anhang Ziff. 11, 2007 5635 Art. 25 Ziff. 1, 2011 5659 Anhang Ziff. 1 6515 Art. 26 Ziff. 1, 2012 3655 Ziff. I 2, 2015 773, 2017 7563 Anhang Ziff. II 1, 2019 4101 Art. 1. AS 2020 641 Anhang 7 Ziff. I]. Siehe heute: das BG vom 21. Juni 2019 (SR 172.056.1).
-[^65]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5447).
-[^66]: [AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
-[^67]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
-[^68]: Aufgehoben durch Ziff. IV 72 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^69]: Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2539). Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5447).
-[^70]: Eingefügt durch Ziff. I 2 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020, in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
+[^55]: Fassung gemäss Anhang 3 Ziff. II 8 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^56]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
+[^57]: SR 631.0
+[^58]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6427).
+[^59]: Eingefügt durch Anhang 3 Ziff. 3 der V vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (AS 2007 1847). Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6369).
+[^60]: SR 631.0
+[^61]: SR 0.632.231.53
+[^62]: ABl. L 219 vom 14.8.2008, S. 3
+[^63]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
+[^64]: Eingefügt durch Art. 62 Abs. 2 der V vom 16. Dez. 2016 über das Schlachten und die Fleischkontrolle, in Kraft seit 1. Mai 2017 (AS 2017 411).
+[^65]: [AS 1996 508; 1997 2465 Anhang Ziff. 3; 2006 2197 Anhang Ziff. 11; 2007 5635 Art. 25 Ziff. 1; 2011 5659 Anhang Ziff. 1, 6515 Art. 26 Ziff. 1; 2012 3655 Ziff. I 2; 2015 773; 2017 7563 Anhang Ziff. II 1; 2019 4101 Art. 1. AS 2020 641 Anhang 7 Ziff. I]. Siehe heute: das BG vom 21. Juni 2019 (SR 172.056.1).
+[^66]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5447).
+[^67]: [AS 1999 111; 2000 401; 2001 314, 2091 Anhang Ziff. 18, 2880; 2002 3495]
+[^68]: Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3977).
+[^69]: Aufgehoben durch Ziff. IV 72 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^70]: Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2539). Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 5447).
+[^71]: Eingefügt durch Ziff. I 2 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020, in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).

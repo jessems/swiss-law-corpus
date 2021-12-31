@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato del bestiame da macello e della carne (Ordinanza sul bestiame da macello, OBM)"
 short: "OBM"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2003-791-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-791-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il mercato del bestiame da macello <br>e della carne
 
 (Ordinanza sul bestiame da macello, OBM)
 
-del 26 novembre 2003 (Stato 1° gennaio 2021)
+del 26 novembre 2003 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -67,11 +67,11 @@ Nei macelli seguenti l’organizzazione incaricata effettua una classificazione 
 
 <sup>2</sup> Per unità di macellazione si intendono 1 vacca, 1 manzo, 2 vitelli, 1 cavallo, 1 puledro, 5 maiali, 10 pecore, 10 capre, 20 suinetti, 20 agnelli e 20 capretti.
 
-<sup>3</sup> I macelli riportano l’esito della classificazione neutrale della qualità degli animali macellati in forma scritta sul documento di pesatura e trasmettono i risultati alla banca dati centrale conformemente all’articolo 15*a* capoverso 1 della legge del 1° luglio 1966[^8] sulle epizoozie. I risultati della classificazione della qualità degli animali della specie equina non devono essere trasmessi.[^9]
+<sup>3</sup> I macelli riportano l’esito della classificazione neutrale della qualità degli animali macellati in forma scritta sul documento di pesatura e trasmettono i risultati a Identitas AG. I risultati della classificazione della qualità degli animali della specie equina non devono essere trasmessi.[^8]
 
-<sup>4</sup> Il fornitore e l’acquirente possono contestare l’esito della classificazione neutrale della qualità degli animali macellati presso l’organizzazione incaricata conformemente all’articolo 26 capoverso 1 lettera a. Per gli animali della specie suina la contestazione deve avvenire entro 6 ore, per gli animali delle altre specie entro 24 ore dalla macellazione. Le carcasse interessate rimangono bloccate nel macello, intere, fino a quando la procedura relativa alla contestazione non è conclusa.[^10]
+<sup>4</sup> Il fornitore e l’acquirente possono contestare l’esito della classificazione neutrale della qualità degli animali macellati presso l’organizzazione incaricata conformemente all’articolo 26 capoverso 1 lettera a. Per gli animali della specie suina la contestazione deve avvenire entro 6 ore, per gli animali delle altre specie entro 24 ore dalla macellazione. Le carcasse interessate rimangono bloccate nel macello, intere, fino a quando la procedura relativa alla contestazione non è conclusa.[^9]
 
-<sup>5</sup> Sui mercati pubblici sorvegliati l’organizzazione incaricata effettua una classificazione neutrale della qualità degli animali vivi della specie bovina e ovina conformemente all’articolo 26 capoverso 1 lettera a.[^11]
+<sup>5</sup> Sui mercati pubblici sorvegliati l’organizzazione incaricata effettua una classificazione neutrale della qualità degli animali vivi della specie bovina e ovina conformemente all’articolo 26 capoverso 1 lettera a.[^10]
 
 ###### Art. 4 Criteri per la classificazione della qualità
 
@@ -81,13 +81,13 @@ Nei macelli seguenti l’organizzazione incaricata effettua una classificazione 
 
 ###### Art. 5 Sistemi di valutazione e di classificazione
 
-<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG) disciplina, sulla base dei criteri di cui all’articolo 4, i sistemi di valutazione e di classificazione.[^12]
+<sup>1</sup> L’Ufficio federale dell’agricoltura (UFAG) disciplina, sulla base dei criteri di cui all’articolo 4, i sistemi di valutazione e di classificazione.[^11]
 
-<sup>2</sup> L’UFAG[^13] definisce gli apparecchi tecnici per la classificazione della qualità di animali macellati della specie suina nonché la loro applicazione e il loro controllo.
+<sup>2</sup> Può definire quali apparecchi tecnici possono essere utilizzati per la classificazione della qualità di animali macellati nonché disciplinare l’applicazione e il controllo degli apparecchi.[^12]
 
 <sup>3</sup> Le spese d’investimento e d’esercizio degli apparecchi tecnici sono sostenute dai macelli.
 
-# Capitolo 2a:[^14] Determinazione del peso di macellazione
+# Capitolo 2a:[^13] Determinazione del peso di macellazione
 
 ###### Art. 5a
 
@@ -97,9 +97,9 @@ Nei macelli seguenti l’organizzazione incaricata effettua una classificazione 
 
 # Capitolo 3: Mercati pubblici
 
-###### Art. 6[^15] Designazione
+###### Art. 6[^14] Designazione
 
-<sup>1</sup> L’organizzazione incaricata secondo l’articolo 26 capoverso 1 lettera b designa, per ogni anno civile, i mercati pubblici per gli animali della specie bovina a partire da 161 giorni d’età e per gli animali della specie ovina. La designazione avviene d’intesa con i Cantoni e le organizzazioni contadine e necessita del consenso dell’UFAG.[^16]
+<sup>1</sup> L’organizzazione incaricata secondo l’articolo 26 capoverso 1 lettera b designa, per ogni anno civile, i mercati pubblici per gli animali della specie bovina a partire da 161 giorni d’età e per gli animali della specie ovina. La designazione avviene d’intesa con i Cantoni e le organizzazioni contadine e necessita del consenso dell’UFAG[^15].[^16]
 
 <sup>2</sup> Quali mercati pubblici possono essere designati soltanto i mercati sui quali, tra il 1° luglio e il 30 giugno precedente il rispettivo anno civile, sono stati portati mediamente almeno 50 animali per essere venduti all’asta conformemente all’articolo 7 capoverso 2.
 
@@ -414,13 +414,18 @@ Le domande per l’ottenimento di quote del contingente in base al numero di ani
 
 <sup>7</sup> Per il calcolo delle quote del contingente sono determinanti le informazioni contenute nella banca dati sul traffico di animali il 31 agosto precedente l’inizio del periodo di contingentamento e i numeri BDTA registrati a tale data.
 
-###### Art. 24a[^51] Animali macellati
+###### Art. 24a[^51] Assegnazione del contingente doganale parziale n. 5.7
 
-Per le categorie di carne e di prodotti carnei 5.71–5.75 vale il numero di animali macellati della rispettiva specie animale secondo l’articolo 14 capoverso 2.
+Per l’assegnazione delle quote del contingente doganale parziale n. 5.7 sono determinanti i seguenti numeri:
+
+- a. per le categorie di carne e prodotti carnei 5.71 e 5.72: numero di animali macellati della specie bovina;
+- b. per la categoria di carne e prodotti carnei 5.73: numero di animali macellati della specie equina;
+- c. per la categoria di carne e prodotti carnei 5.74: numero di animali macellati della specie ovina;
+- d. per la categoria di carne e di prodotti carnei 5.75: numero di animali macellati della specie caprina.
 
 ###### Art. 24b[^52] Domande per l’ottenimento di quote del contingente in base al numero di animali macellati
 
-<sup>1</sup> Nella domanda per l’ottenimento di quote del contingente in base al numero di animali macellati vanno indicati il numero di PGI e il numero BDTA di cui all’articolo 2 lettera e rispettivamente all’articolo 21 capoverso 5 dell’ordinanza BDTA del 26 ottobre 2011[^53].
+<sup>1</sup> Nella domanda per l’ottenimento di quote del contingente in base al numero di animali macellati vanno indicati il numero di PGI e il numero BDTA del richiedente di cui all’articolo 15 capoverso 1 dell’ordinanza del 3 novembre 2021[^53] concernente Identitas AG e la banca dati sul traffico di animali.[^54]
 
 <sup>2</sup> Le domande devono essere presentate mediante il portale Internet Agate entro il 31 agosto precedente l’inizio del periodo di contingentamento.
 
@@ -433,22 +438,22 @@ Per le categorie di carne e di prodotti carnei 5.71–5.75 vale il numero di ani
 La ripartizione delle quote del contingente per i seguenti prodotti dei contingenti doganali n. 05 e 06 non è disciplinata:
 
 - a. pâté e terrine delle voci di tariffa 1602.2071, 1602.4910, 1602.5091, 1602.9011;
-- b. granulato di carne, farina, polvere e simili delle voci di tariffa 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^54]
+- b. granulato di carne, farina, polvere e simili delle voci di tariffa 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^55]
 
-<sup>2</sup> La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni dell’articolo 14 della legge del 18 marzo 2005[^55] sulle dogane.[^56]
+<sup>2</sup> La ripartizione delle frattaglie alimentari per l’industria di conserve di alimenti per animali e per la fabbricazione di gelatine (ex 0206.3091, ex 0206.4191 e ex 0206.4991) del CP n. 5.7 non è disciplinata. Le importazioni sottostanno alle disposizioni dell’articolo 14 della legge del 18 marzo 2005[^56] sulle dogane.[^57]
 
-## Sezione 5:[^57] Carne bovina di alta qualità
+## Sezione 5:[^58] Carne bovina di alta qualità
 
 ###### Art. 25a
 
-<sup>1</sup> La carne bovina di alta qualità (High Quality Beef) può essere importata nell’ambito del contingente doganale parziale n. 5.711 se, durante la procedura d’imposizione doganale, la persona soggetta all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^58] sulle dogane esibisce un certificato all’ufficio doganale.
+<sup>1</sup> La carne bovina di alta qualità (High Quality Beef) può essere importata nell’ambito del contingente doganale parziale n. 5.711 se, durante la procedura d’imposizione doganale, la persona soggetta all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^59] sulle dogane esibisce un certificato all’ufficio doganale.
 
 <sup>2</sup>
 
 Il certificato deve:
 
-- a. attestare che si tratta di High Quality Beef secondo i criteri definiti nel numero 5 degli obblighi assunti dalla Svizzera il 12 aprile 1979[^59] in materia d’importazione di carne bovina;
-- b. corrispondere al formulario di cui all’Allegato I del Regolamento (CE) n. 810/2008 della Commissione, dell’11 agosto 2008[^60], recante apertura e modalità di gestione dei contingenti tariffari per le carni bovine di alta qualità, fresche refrigerate o congelate e la carne di bufalo congelata (nuova versione);
+- a. attestare che si tratta di High Quality Beef secondo i criteri definiti nel numero 5 degli obblighi assunti dalla Svizzera il 12 aprile 1979[^60] in materia d’importazione di carne bovina;
+- b. corrispondere al formulario di cui all’Allegato I del Regolamento (CE) n. 810/2008 della Commissione, dell’11 agosto 2008[^61], recante apertura e modalità di gestione dei contingenti tariffari per le carni bovine di alta qualità, fresche refrigerate o congelate e la carne di bufalo congelata (nuova versione);
 - c. essere redatto in tedesco, francese, italiano o inglese; e
 - d. essere firmato dalla competente autorità del Paese fornitore e munito di un timbro ufficiale.
 
@@ -462,12 +467,12 @@ Il certificato deve:
 
 L’UFAG delega i seguenti compiti a una o più organizzazioni private:
 
-- a.[^61] la classificazione della qualità degli animali macellati delle specie bovina, suina, equina, ovina e caprina nonché degli animali vivi delle specie bovina e ovina sui mercati pubblici sorvegliati;
-- a<sup>bis</sup>.[^62] il controllo della determinazione del peso di macellazione;
+- a.[^62] la classificazione della qualità degli animali macellati delle specie bovina, suina, equina, ovina e caprina nonché degli animali vivi delle specie bovina e ovina sui mercati pubblici sorvegliati;
+- a<sup>bis</sup>.[^63] il controllo della determinazione del peso di macellazione;
 - b. la designazione e la sorveglianza dei mercati pubblici per gli animali vivi delle specie bovina e ovina nonché l’esecuzione dello sgombero dei mercati pubblici sorvegliati; e
 - c. l’organizzazione di azioni d’immagazzinamento e di vendita a prezzo ridotto.
 
-<sup>2</sup> La delega dei compiti avviene conformemente alla legge federale del 16 dicembre 1994[^63] sugli acquisti pubblici.[^64]
+<sup>2</sup> La delega dei compiti avviene conformemente alla legge federale del 16 dicembre 1994[^64] sugli acquisti pubblici.[^65]
 
 ###### Art. 27 Accordi di prestazioni
 
@@ -487,19 +492,19 @@ L’UFAG esegue la presente ordinanza, sempreché non ne siano incaricate altre 
 
 ###### Art. 29 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 1998[^65] concernente il mercato del bestiame da macello e della carne è abrogata.
+L’ordinanza del 7 dicembre 1998[^66] concernente il mercato del bestiame da macello e della carne è abrogata.
 
-###### Art. 30[^66] Disposizioni transitorie concernenti la modifica del 6 novembre 2013
+###### Art. 30[^67] Disposizioni transitorie concernenti la modifica del 6 novembre 2013
 
 <sup>1</sup> Per il periodo di contingentamento 2015, al fine dell’assegnazione secondo l’articolo 22 capoverso 1 lettera a sono computabili tutti gli animali della specie bovina acquistati all’asta su mercati pubblici sorvegliati.
 
 <sup>2</sup> Per il periodo di contingentamento 2015, al fine dell’assegnazione secondo l’articolo 24 vale, quale periodo di calcolo, il periodo dal 1° gennaio al 30 giugno 2014. Per l’assegnazione gli animali macellati sono computati, se al momento della notifica della macellazione alla banca dati sul traffico di animali il macello ha indicato il suo numero BDTA o il numero BDTA del beneficiario della cessione secondo l’articolo 24 capoverso 3.
 
-###### Art. 31 a 35[^67]
+###### Art. 31 a 35[^68]
 
-###### Art. 35a[^68]
+###### Art. 35a[^69]
 
-###### Art. 35b[^69]
+###### Art. 35b[^70]
 
 ###### Art. 36 Entrata in vigore
 
@@ -518,14 +523,14 @@ Allegato
 [^5]: Introdotta dal n. I dell’O del 26 ott. 2011 (RU 2011 5447). Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 3977).
 [^6]: Introdotta dal n. I dell’O del 26 ott. 2011 (RU 2011 5447). Abrogata dal n. I dell’O del 6 nov. 2013, con effetto dal 1° lug. 2014 (RU 2013 3977).
 [^7]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
-[^8]: RS 916.40
-[^9]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
+[^8]: Nuovo testo giusta l’all. 3 n. II 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^9]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
 [^10]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
-[^11]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
-[^12]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^13]: Nuova espr. giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
-[^14]: Introdotto dall’art. 62 cpv. 2 dell’O del 16 dic. 2016 concernente la macellazione e il controllo delle carni, in vigore dal 1° mag. 2017 (RU 2017 411).
-[^15]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
+[^11]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^12]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 689).
+[^13]: Introdotto dall’art. 62 cpv. 2 dell’O del 16 dic. 2016 concernente la macellazione e il controllo delle carni, in vigore dal 1° mag. 2017 (RU 2017 411).
+[^14]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
+[^15]: Nuova espr. giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977). Di detta mod. é tenuto conto in tutto il presente testo.
 [^16]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 3977).
 [^17]: Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2539).
 [^18]: RS 912.1
@@ -561,22 +566,23 @@ Allegato
 [^48]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
 [^49]: RS 916.401
 [^50]: RS 910.91
-[^51]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2015 (RU 2013 3977).
+[^51]: Introdotto dal n. I dell’O del 6 nov. 2013 (RU 2013 3977). Nuovo testo giusta l’all. 3 n. II 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^52]: Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
 [^53]: RS 916.404.1
-[^54]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^55]: RS 631.0
-[^56]: Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
-[^57]: Introdotta dall’all. 3 n. 3 dell’O del 18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali (RU 2007 1847). Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6369).
-[^58]: RS 631.0
-[^59]: RS 0.632.231.53
-[^60]: GU L 219 del 14.8.2008, pag. 3
-[^61]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^62]: Introdotta dall’art. 62 cpv. 2 dell’O del 16 dic. 2016 concernente la macellazione e il controllo delle carni, in vigore dal 1° mag. 2017 (RU 2017 411).
-[^63]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 n. I 2, 2015 773, 2017 7563 all. n. II 1, 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
-[^64]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5447).
-[^65]: [RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
-[^66]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
-[^67]: Abrogati dal n. IV 72 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^68]: Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5447).
-[^69]: Introdotto dal n. I 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
+[^54]: Nuovo testo giusta l’all. 3 n. II 8 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^55]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^56]: RS 631.0
+[^57]: Nuovo testo del per. giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6427).
+[^58]: Introdotta dall’all. 3 n. 3 dell’O del 18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali (RU 2007 1847). Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6369).
+[^59]: RS 631.0
+[^60]: RS 0.632.231.53
+[^61]: GU L 219 del 14.8.2008, pag. 3
+[^62]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^63]: Introdotta dall’art. 62 cpv. 2 dell’O del 16 dic. 2016 concernente la macellazione e il controllo delle carni, in vigore dal 1° mag. 2017 (RU 2017 411).
+[^64]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 n. I 2, 2015 773, 2017 7563 all. n. II 1, 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
+[^65]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5447).
+[^66]: [RU 1999 111, 2000 401, 2001 314 2091 all. n. 18 2880, 2002 3495]
+[^67]: Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 3977).
+[^68]: Abrogati dal n. IV 72 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^69]: Introdotto dal n. I dell’O del 9 giu. 2006 (RU 2006 2539). Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5447).
+[^70]: Introdotto dal n. I 2 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
