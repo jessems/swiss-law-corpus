@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.102"
 title: "Verordnung über die Ombudsstelle für das Gesundheitswesen und die sozialen Institutionen"
 lang: "fr"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.102/versions/2901/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.102/versions/2987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32536"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Ordonnance<br>relative à l'Office de l'Ombudsman de la santé et des institutions sociales
 
-du 12.05.2021 (état 01.07.2021)
+du 12.05.2021 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l'article 15 de la loi sur la santé du 12 mars 2020 (LS);
 
-vu la loi sur l'intégration des personnes handicapées du 31 janvier 1991;
+vu la loi sur les droits et l'inclusion des personnes en situation de handicap du 31 janvier 1991 (LDIPH);
 
-sur la proposition du département en charge de la santé,
+sur la proposition du département en charge de la santé, \*
 
 ordonne:
 
@@ -127,9 +127,11 @@ RCV RO/AGS 2021-066
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 12.05.2021 | 01.07.2021 | Acte législatif | première version | RO/AGS 2021-066 |
+| 01.12.2021 | 01.01.2022 | Préambule | modifié | RO/AGS 2021-160 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 12.05.2021 | 01.07.2021 | première version | RO/AGS 2021-066 |
+| Préambule | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-160 |
