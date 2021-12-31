@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20210401-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema d’informazione della Polizia giudiziaria federale
 
 (Ordinanza JANUS)
 
-del 15 ottobre 2008 (Stato 1° aprile 2021)
+del 15 ottobre 2008 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -735,7 +735,7 @@ Allegato 2
 | Giudice istruttore + procuratore cantonali | P | – | G | G | – | – | – | – | – | A | G | – |
 | Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni SCPT (CSI-DFGP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Ufficio federale di giustizia UFG, Ambito direzionale Assistenza giudiziaria internazionale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Amministrazione federale delle dogane** |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Ufficio federale della dogana e della sicurezza dei confini****[^77]** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ambito di comando Operazioni, Cdo CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
 | Centrali d’intervento, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
 | Pianificazione e impiego, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
@@ -896,7 +896,7 @@ Allegato 2
 | Giudice istruttore + procuratore cantonali | P | – | G | G | – | – | – | – | – | A | G | – |
 | Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni SCPT (CSI-DFGP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Ufficio federale di giustizia UFG, Ambito direzionale Assistenza giudiziaria internazionale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Amministrazione federale delle dogane** |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Ufficio federale della dogana e della sicurezza dei confini** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ambito di comando Operazioni, Cdo CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
 | Centrali d’intervento, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
 | Pianificazione e impiego, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
@@ -1048,7 +1048,7 @@ Allegato 2
 | Giudice istruttore + procuratore cantonali | P | – | G | G | – | – | A | G |
 | Sorveglianza della corrispondenza postale e del traffico delle <br>telecomunicazioni SCPT (CSI-DFGP) | – | – | – | – | – | – | A | – |
 | Ufficio federale di giustizia UFG, Ambito direzionale Assistenza giudiziaria internazionale | – | – | – | – | – | – | A | – |
-| **Amministrazione federale delle dogane** |  |  |  |  |  |  |  |  |
+| **Ufficio federale della dogana e della sicurezza dei confini** |  |  |  |  |  |  |  |  |
 | Ambito di comando Operazioni, Cdo CGCF | P | – | – | – | – | – | A | G |
 | Centrali d’intervento, cdi reg CGCF | P | – | – | – | – | – | A | G |
 | Pianificazione e impiego, cdi reg CGCF | P | – | – | – | – | – | A | G |
@@ -1340,3 +1340,4 @@ Allegato 2
 [^74]: RS 120.73
 [^75]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^76]: [RU 2002 96, 2006 941, 2007 6707]
+[^77]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modi. è tenuto conto in tutto il presente testo.
