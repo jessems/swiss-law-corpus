@@ -1,96 +1,138 @@
 ---
 jurisdiction: "ZH"
 number: "412.106.1"
-title: "Reglement über die Aufsicht über die Sonderschulen"
+title: "Verordnung über die Aufsicht über die Sonderschulung"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/412.106.1-077.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/412.106.1-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23705"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Aufsicht über die Sonderschulen
+Verordnung über die Aufsicht über die Sonderschulung
 
-(vom 30. September 2009)[^1]
+(vom 7. Oktober 2021)[^1]
 
 Die Bildungsdirektion,
 
-gestützt auf § 36 Abs. 5 des Volksschulgesetzes vom 7. Februar 2005 (VSG)[^2],
+gestützt auf § 36 Abs. 6 des Volksschulgesetzes vom 7. Februar 2005 (VSG)[^2],
 
 verfügt:
 
-# A. Gegenstand
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1 Gegenstand
 
-<sup>1</sup> Dieses Reglement regelt die Aufsicht über die Sonderschulen und deren Evaluation.
+Diese Verordnung regelt die Aufsicht über alle Formen der Sonderschulung gemäss § 36 VSG und deren Überprüfung.
 
-<sup>2</sup> Sonderschulen sind Tagessonderschulen und Schulheime mit oder ohne Staatsbeitragsberechtigung.
+###### § 2 Aufsicht des Volksschulamtes
 
-###### § 2[^3] Aufsicht des Volksschulamtes und der Internen Revision
+<sup>1</sup> Die Aufsicht über Einrichtungen und Gemeinden, die Unterricht, Therapie, Erziehung und Betreuung sowie Beratung und Unterstützung im Rahmen der Sonderschulung gemäss § 36 Abs. 1 VSG anbieten, obliegt dem Volksschulamt.
 
-Das Volksschulamt und die Interne Revision der Bildungsdirektion sind zuständig für die Aufsicht über die Sonderschuleinrichtungen.
+<sup>2</sup> Bei der integrierten Sonderschulung in der Verantwortung der Regelschule gemäss § 36 Abs. 1 lit. d VSG übt das Volksschulamt die Aufsicht aus, insbesondere
 
-###### § 3 Aufsicht der Gemeinden
+- a. im Zusammenhang mit der Ausrichtung von Kostenanteilen gemäss § 65 a VSG,
+- b. bei Beschwerden oder Hinweisen auf Unstimmigkeiten,
+- c. auf Wunsch der Gemeinde.
 
-<sup>1</sup> Die zuweisenden Gemeinden sind zuständig für die Aufsicht über den Unterricht, die Therapie und die Erziehung und Betreuung einzelner Schülerinnen und Schüler in Sonderschulen.
+<sup>3</sup> Beim Einzelunterricht gemäss § 36 Abs. 1 lit. e VSG übt das Volksschulamt die Aufsicht bei Beschwerden oder Hinweisen auf Unstimmigkeiten aus.
 
-<sup>2</sup> Sie nehmen die Aufsicht über die Sonderschulung in Form von Einzelunterricht wahr.
+###### § 3 Aufsicht der Gemeinde
 
-# B. Aufsicht des Volksschulamtes und der Internen Revision[^3]
+<sup>1</sup> Die zuweisende Gemeinde ist zuständig für die Aufsicht über
 
-###### § 4[^3] Zusammenarbeit
+- a. die Angemessenheit der Sonderschulmassnahmen für die von der Gemeinde zugewiesenen Schülerinnen und Schüler in Angeboten der Sonderschulung gemäss § 36 Abs. 1 lit. a–c VSG,
+- b. den Unterricht, die Therapie, die Erziehung und Betreuung im Rahmen der integrierten Sonderschulung in der Verantwortung der Regelschule gemäss § 36 Abs. 1 lit. d VSG,
+- c. den Einzelunterricht gemäss § 36 Abs. 1 lit. e VSG.
 
-<sup>1</sup> Die Sonderschulen arbeiten mit dem Volksschulamt und der Internen Revision der Bildungsdirektion zusammen.
+<sup>2</sup> Die Gemeinde dokumentiert die Aufsichtstätigkeit.
 
-<sup>2</sup> Die Sonderschulen erteilen dem Volksschulamt und der Internen Revision der Bildungsdirektion Auskünfte und stellen dem Volksschulamt die erforderlichen Unterlagen zur Verfügung. Dazu gehören insbesondere:
+###### § 4 Zusammenarbeit mit den Sonderschulen
 
-- a. das Schulprogramm,
-- b. der Jahresbericht,
-- c. die Unterlagen über die interne Qualitätssicherung,
-- d. die Liste der Lehr- und Fachpersonen mit ihren Ausbildungsvoraussetzungen und Tätigkeiten jährlich per 31. Dezember,
-- e. die Liste der Schülerinnen und Schüler mit Angaben zur Sonderschulung gemäss § 36 VSG[^2], Daten zum Ein- und Austritt sowie mit Angabe der Anschlusslösung bei Austritt.
+<sup>1</sup> Die Sonderschulen arbeiten mit dem Volksschulamt zusammen.
 
-<sup>3</sup> Sonderschulen mit Staatsbeitragsberechtigung stellen zusätzliche Unterlagen gemäss der Verordnung über die Finanzierung der Sonderschulung und den Vorgaben des Volksschulamtes zur Verfügung.
+<sup>2</sup> Die Sonderschulen erteilen dem Volksschulamt die für die Aufgabenerfüllung notwendigen Auskünfte und gewähren Einsicht insbesondere in
+
+- a. konzeptionelle Grundlagen,
+- b. die Berichterstattung über die Leistungserbringung,
+- c. die Unterlagen über die interne und externe Qualitätssicherung,
+- d. die Personal- und Schülerakten.
 
 ###### § 5 Ausübung der Aufsicht
 
-<sup>1</sup> Die mit der Aufsicht betrauten Mitarbeitenden des Volksschulamtes, der Internen Revision der Bildungsdirektion sowie andere beauftragte Stellen können die Sonderschulen jederzeit besuchen.[^3]
+<sup>1</sup> Die mit der Aufsicht betrauten Mitarbeitenden des Volksschulamtes und allfällig beauftragte Stellen können die Sonderschulen jederzeit besuchen und Einsicht in die erforderlichen Unterlagen gemäss § 4 Abs. 2 nehmen.
 
-<sup>2</sup> Das Volksschulamt prüft die Unterlagen gemäss § 4 Abs. 2.
+<sup>2</sup> Das Volksschulamt überprüft im Rahmen der Aufsicht in der Regel alle zwei Jahre
 
-<sup>3</sup> Es überprüft im Rahmen der Aufsicht die Einhaltung der Bewilligungsvoraussetzungen für die Sonderschulung.
+- a. die Einhaltung der rechtlichen Vorgaben,
+- b. die Voraussetzungen für die Bewilligung und die Beitragsberechtigung,
+- c. die Umsetzung des Rahmenkonzepts und der Leistungsvereinbarung,
+- d. die wirtschaftliche und zweckgebundene Mittelverwendung.
 
-<sup>4</sup> Bei Sonderschulen, die Beiträge des Kantons oder der Gemeinden erhalten, überprüft die Interne Revision der Bildungsdirektion zusätzlich die Voraussetzungen der Beitragsberechtigung sowie die wirtschaftliche und zweckgebundene Mittelverwendung.[^3]
+<sup>3</sup> Das Volksschulamt informiert die Sonderschule über die Ergebnisse der Überprüfung.
 
-<sup>5</sup> Das Volksschulamt informiert die Sonderschule über die Prüfungsergebnisse.
-
-###### § 6 Sanktionen
+###### § 6 Auflagen und Sanktionen
 
 <sup>1</sup> Werden im Rahmen der Aufsicht Mängel aufgedeckt, kann das Volksschulamt den Sonderschulen Auflagen machen.
 
-<sup>2</sup> Das Volksschulamt kann den Staatsbeitrag kürzen oder die Bildungsdirektion kann die Betriebsbewilligung entziehen, insbesondere wenn
+<sup>2</sup> Das Volksschulamt kann den Staatsbeitrag kürzen oder die Betriebsbewilligung entziehen sowie die Leistungsvereinbarung anpassen oder kündigen, insbesondere wenn
 
-- a. die Sonderschule die Einsicht in die zur Prüfung notwendigen Unterlagen verweigert,
-- b. die Auflagen nicht innerhalb der gesetzten Frist erfüllt werden oder
-- c. schwerwiegende Mängel vorliegen.
+- a. die Sonderschule die Einsicht in die zur Prüfung erforderlichen Unterlagen verweigert,
+- b. die Bewilligungsvorgaben und die Leistungsvereinbarung nicht umgesetzt werden,
+- c. die Auflagen nicht innerhalb der gesetzten Frist erfüllt werden oder
+- d. schwerwiegende Mängel vorliegen.
 
-# C. Evaluation
+###### § 7 Überprüfung
 
-###### § 7 Durchführung
+<sup>1</sup> Die Fachstelle für Schulbeurteilung überprüft die Sonderschulen in der Regel alle sechs Jahre.
 
-<sup>1</sup> Die Sonderschulen können sich durch die Fachstelle für Schulbeurteilung evaluieren lassen.[^3]
+<sup>2</sup> Die Sonderschulen ergreifen aufgrund der Ergebnisse der Überprüfung der Fachstelle für Schulbeurteilung angemessene Massnahmen und dokumentieren diese in der Mehrjahresplanung.
 
-<sup>2</sup> Die Bestimmungen im Volksschulgesetz[^2] und in der Volksschulverordnung[^4] über die externe Qualitätssicherung gelten sinngemäss.
+<sup>3</sup> Das Volksschulamt kann Auflagen erlassen, wenn bei der Überprüfung der Fachstelle für Schulbeurteilung Mängel festgestellt, die Ergebnisse der Überprüfung in der Mehrjahresplanung ungenügend abgebildet oder Mängel nicht entsprechend behoben werden.
 
-# D. Schlussbestimmung
+<sup>4</sup> Die Bestimmungen im Volksschulgesetz und in der Volksschulverordnung vom 28. Juni 2006[^3] über die externe Qualitätssicherung gelten sinngemäss.
 
-###### § 8 Inkrafttreten
+# 2. Abschnitt: Aufsicht über die integrierte Sonderschulung in der Verantwortung der Regelschule
 
-Dieses Reglement tritt rückwirkend auf den 17. August 2009 in Kraft.
+###### § 8 Zusammenarbeit mit den Gemeinden
 
-[^1]: OS 64, 655.
+<sup>1</sup> Die Gemeinden arbeiten mit dem Volksschulamt zusammen.
+
+<sup>2</sup> Die Gemeinden erteilen dem Volksschulamt die für die Aufgabenerfüllung notwendigen Auskünfte und stellen ihm die erforderlichen Unterlagen zur Verfügung. Dazu gehören insbesondere
+
+- a. konzeptionelle Grundlagen,
+- b. die Unterlagen zur Zuweisung, zur Ausgestaltung der Sonderschulung und zur Förderplanung,
+- c. die Liste der Lehr- und Fachpersonen mit ihren Ausbildungsvoraussetzungen,
+- d. die Dokumentation über die Aufsichtstätigkeit gemäss § 3 Abs. 2,
+- e. die Unterlagen gemäss der Verordnung über die Finanzierung der Sonderschulung vom 6. Oktober 2021[^4].
+
+###### § 9 Ausübung der Aufsicht
+
+<sup>1</sup> Die mit der Aufsicht betrauten Mitarbeitenden des Volksschulamtes und allfällig beauftragte Stellen können die Schulen der Gemeinden jederzeit besuchen und Einsicht in die erforderlichen Unterlagen gemäss § 8 Abs. 2 und die Akten von Schülerinnen und Schülern sowie Mitarbeitenden nehmen.
+
+<sup>2</sup> Sie überprüfen im Rahmen der Aufsicht die Einhaltung der rechtlichen Vorgaben und die Ausgestaltung der Sonderschulung, insbesondere die Angemessenheit der angeordneten Sonderschulmassnahmen.
+
+<sup>3</sup> Richtet der Kanton für die integrierte Sonderschulung in der Verantwortung der Regelschule Kostenanteile gemäss § 65 a VSG aus, überprüft das Volksschulamt die Voraussetzungen der Beitragsberechtigung sowie die wirtschaftliche und zweckgebundene Mittelverwendung.
+
+<sup>4</sup> Das Volksschulamt informiert die Gemeinde über die Ergebnisse der Überprüfung.
+
+###### § 10 Auflagen und Sanktionen
+
+Werden im Rahmen der Aufsicht Mängel aufgedeckt, kann das Volksschulamt den Gemeinden Auflagen machen oder den Kostenanteil an die integrierte Sonderschulung in der Verantwortung der Regelschule kürzen bzw. ganz streichen, insbesondere wenn
+
+- a. die Gemeinde die Einsicht in die zur Prüfung erforderlichen Unterlagen verweigert,
+- b. die gesetzlichen Vorgaben nicht umgesetzt werden,
+- c. die Auflagen nicht innerhalb der gesetzten Frist erfüllt werden oder
+- d. schwerwiegende Mängel vorliegen.
+
+# 3. Abschnitt: Schlussbestimmung
+
+###### § 11 Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2022 in Kraft.
+
+[^1]: OS 76, 599; Begründung siehe ABl 2021-10-29.
 [^2]: LS 412.100.
-[^3]: Fassung gemäss Vfg. vom 20. März 2012 (OS 67, 178; ABl 2012, 728). In Kraft seit 1. August 2012.
-[^4]: LS 412.101.
+[^3]: LS 412.101.
+[^4]: LS 412.106.
