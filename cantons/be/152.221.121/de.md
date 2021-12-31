@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207883/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits-, Sozial- und
 Integrationsdirektion (Organisationsverordnung GSI, OrV GSI)
-vom 30.06.2021 (Stand 01.08.2021)
+vom 30.06.2021 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
-Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)1),
+Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) 1),
 auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion,
 beschliesst:
 
@@ -103,7 +103,7 @@ b
 c
 d
 e
-f
+f*
 g
 h
 i
@@ -115,7 +115,7 @@ Heimkommissionen der kantonalen pädagogischen und sozialpädagogischen Institut
 Kantonale Kommission für den schulärztlichen Dienst,
 Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen,
 Kommission für Sozial-, Existenzsicherungs- und Familienpolitik,
-Spitalversorgungskommission,
+Gesundheitskommission,
 Kantonale Kommission für die Integration der ausländischen Bevölkerung,
 Beirat für medizinische Innovationen,
 Kommission Psychiatrie,
@@ -160,8 +160,8 @@ weitere, die Organisation der Direktion betreffende Fragen.
 3
 Sie oder er genehmigt die Organisationsreglemente des Generalsekretariats
 und der Ämter sowie die Stellenbeschreibungen der Generalsekretärin oder
-des Generalsekretärs, der stellvertretenden Generalsekretärinnen und Generalsekretäre, der Amtsvorsteherinnen und Amtsvorsteher und der Leitungen der
-gleichgestellten Organisationseinheiten.
+des Generalsekretärs, der stellvertretenden Generalsekretärinnen und Generalsekretäre, der Amtsvorsteherinnen und Amtsvorsteher und der Leitungen
+der gleichgestellten Organisationseinheiten.
 Art. 6
 
 Generalsekretärin oder Generalsekretär, Amtsvorsteherinnen und
@@ -213,8 +213,8 @@ selbst oder durch die nachfolgenden Bestimmungen einem Amt übertragen sind,
 die Information der Öffentlichkeit über die Tätigkeit der Direktion,
 die Zusammenarbeit mit den anderen Direktionen, der Staatskanzlei, dem
 Regierungsrat und den Organen des Grossen Rates,
-die Bearbeitung der Antworten auf parlamentarische Vorstösse, die Vorbereitung parlamentarischer Geschäfte und die Überwachung des Vollzugs
-überwiesener Motionen und Postulate,
+die Bearbeitung der Antworten auf parlamentarische Vorstösse, die Vorbereitung parlamentarischer Geschäfte und die Überwachung des
+Vollzugs überwiesener Motionen und Postulate,
 die Rechtsetzung der Direktion und die Durchführung der dazu notwendigen Vernehmlassungs- und Mitberichtsverfahren sowie die Begleitung im
 parlamentarischen Verfahren,
 das Vernehmlassungs- und das Mitberichtsverfahren unter Beizug der
@@ -366,7 +366,8 @@ o
 den Vollzug von Artikel 119 des Schweizerischen Strafgesetzbuches
 (StGB)5),
 p
-die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und Artikel 27 Absatz 2 des Gesundheitsgesetzes vom 2. Dezember 1984
+die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und
+Artikel 27 Absatz 2 des Gesundheitsgesetzes vom 2. Dezember 1984
 (GesG)6),
 q
 die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)7),
@@ -411,9 +412,7 @@ d
 Asylsozialhilfe,
 e
 Behinderung,
-f
-sonderpädagogische Massnahmen, wobei die besonderen Massnahmen
-in der Volksschule ausgenommen sind,
+f * pädagogisch-therapeutische Massnahmen im Vor- und Nachschulbereich,
 g
 Suchthilfe.
 2
@@ -585,7 +584,8 @@ Kantonale Bevölkerungsschutzverordnung vom 22. Oktober 2014
 Verordnung vom 23. Oktober 2002 über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV)5),
 Verordnung vom 20. August 2014 über die Kantonale Ethikkommission für
 die Forschung (KEKV)6),
-Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV)7),
+Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im
+Gesundheitswesen (Gesundheitsverordnung, GesV)7),
 Verordnung vom 27. Oktober 2010 über das Bestattungswesen (Bestattungsverordnung, BestV)8),
 Spitalversorgungsverordnung vom 23. Oktober 2013 (SpVV)9),
 Einführungsverordnung vom 20. Juni 2012 zur eidgenössischen Betäubungsmittelgesetzgebung (EV BetmG)10),
@@ -666,7 +666,7 @@ Verordnung vom 8. Februar 2006 über die kantonalen pädagogischen und
 sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion (PSIV)6),
 Regierungsratsbeschluss vom 10. Dezember 2003 betreffend den Beitritt
 des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)7),
-Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV)8).
+Kantonale Tierseuchenverordnung vom 3. November 1999 (KTSV) 8).
 
 Art. 15
 Aufhebung bisherigen Rechts
@@ -710,18 +710,28 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 30.06.2021
+17.11.2021
+24.11.2021
 
 Inkrafttreten
 01.08.2021
+01.01.2022
+01.01.2022
 
 Element
 Erlass
+Art. 4 Abs. 1, f
+Art. 10 Abs. 1, f
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 21-057
+21-107
+21-123
 
 152.221.121
 
@@ -730,18 +740,28 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1, f
+Art. 10 Abs. 1, f
 
 Beschluss
 30.06.2021
+17.11.2021
+24.11.2021
 
 Inkrafttreten
 01.08.2021
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 21-057
+21-107
+21-123
 
 1
 Anhang 1 zu Artikel 2
