@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle armi, gli accessori di armi e le munizioni
 
 (Ordinanza sulle armi, OArm)
 
-del 2 luglio 2008 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 2 luglio 2008 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1150,17 +1150,17 @@ Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui al
 
 # Capitolo 11: Disposizioni finali
 
-###### Art. 67 Esecuzione da parte dell’Amministrazione delle dogane (art. 40 cpv. 4 LArm)
+###### Art. 67 Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini[^137] (art. 40 cpv. 4 LArm)
 
 <sup>1</sup> L’imposizione doganale è retta dalle disposizioni della legislazione doganale.
 
-<sup>2</sup> L’Amministrazione delle dogane comunica all’autorità che rilascia autorizzazioni lo scarico completo delle autorizzazioni per l’introduzione di armi nel territorio svizzero. Su richiesta, fornisce a tale autorità informazioni sull’introduzione di armi nel territorio svizzero.
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) comunica all’autorità che rilascia autorizzazioni lo scarico completo delle autorizzazioni per l’introduzione di armi nel territorio svizzero. Su richiesta, fornisce a tale autorità informazioni sull’introduzione di armi nel territorio svizzero.
 
-<sup>3</sup> Se nel corso di controlli constata infrazioni secondo l’articolo 33 LArm, l’Amministrazione delle dogane nega il proseguimento del viaggio e si rivolge alla competente polizia cantonale.
+<sup>3</sup> Se nel corso di controlli constata infrazioni secondo l’articolo 33 LArm, l’UDSC nega il proseguimento del viaggio e si rivolge alla competente polizia cantonale.
 
-<sup>4</sup> Se l’intervento della polizia cantonale non è opportuno o possibile, l’Amministrazione delle dogane, d’intesa con la polizia, stende il verbale di accertamento e lo trasmette, insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un procedimento penale.
+<sup>4</sup> Se l’intervento della polizia cantonale non è opportuno o possibile, l’UDSC, d’intesa con la polizia, stende il verbale di accertamento e lo trasmette, insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un procedimento penale.
 
-###### Art. 68[^137] Comunicazioni delle autorità cantonali all’Ufficio centrale Armi (art. 30a, 31 cpv. 4 e 32k LArm)[^138]
+###### Art. 68[^138] Comunicazioni delle autorità cantonali all’Ufficio centrale Armi (art. 30a, 31 cpv. 4 e 32k LArm)[^139]
 
 <sup>1</sup> Le disposizioni cantonali d’esecuzione devono essere comunicate all’Ufficio centrale Armi.
 
@@ -1168,34 +1168,34 @@ Fedpol emana un regolamento sul trattamento dei dati nelle banche dati di cui al
 
 L’autorità competente del Cantone di domicilio comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone cui è stata rifiutata o revocata l’autorizzazione oppure cui è stata confiscata l’arma:
 
-- a. il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la cittadinanza e il numero d’assicurato di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^139] su l’assicurazione per la vecchiaia e per i superstiti (numero d’assicurato AVS), nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o alla confisca dell’arma;
+- a.[^140] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo, la cittadinanza e il numero AVS, nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o alla confisca dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’acquisto;
-- c. la data della registrazione nella banca dati.[^140]
+- c. la data della registrazione nella banca dati.[^141]
 
 <sup>3</sup>
 
 Comunica inoltre all’Ufficio centrale Armi per mezzo di una procedura automatizzata i dati di cui al capoverso 2 lettere a–c relativi alle persone:
 
 - a. senza permesso di domicilio che hanno acquistato in Svizzera un’arma, una parte essenziale di arma o una parte di arma appositamente costruita;
-- b. con domicilio in un altro Stato Schengen che hanno acquistato in Svizzera un’arma da fuoco, una parte essenziale di arma o una parte di arma appositamente costruita.[^141]
+- b. con domicilio in un altro Stato Schengen che hanno acquistato in Svizzera un’arma da fuoco, una parte essenziale di arma o una parte di arma appositamente costruita.[^142]
 
-<sup>4</sup> Il rilascio e la revoca di una patente di commercio di armi vanno comunicati immediatamente all’Ufficio centrale Armi mediante procedura automatizzata. Quest’ultimo informa la Segreteria di Stato dell’economia.[^142]
+<sup>4</sup> Il rilascio e la revoca di una patente di commercio di armi vanno comunicati immediatamente all’Ufficio centrale Armi mediante procedura automatizzata. Quest’ultimo informa la Segreteria di Stato dell’economia.[^143]
 
 ###### Art. 69 Comunicazioni dell’amministrazione militare all’Ufficio centrale Armi (art. 32j cpv. 2 LArm)
 
-Al proscioglimento dell’obbligo militare, la Base logistica dell’esercito comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone che hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di arma appositamente costruita, cui l’arma personale o l’arma in prestito è stata ritirata a titolo cautelare o definitivo oppure cui non è stata consegnata alcuna arma personale o in prestito:[^143]
+Al proscioglimento dell’obbligo militare, la Base logistica dell’esercito comunica all’Ufficio centrale Armi per mezzo di una procedura automatizzata i seguenti dati relativi alle persone che hanno ricevuto in proprietà un’arma, una parte essenziale di arma o una parte di arma appositamente costruita, cui l’arma personale o l’arma in prestito è stata ritirata a titolo cautelare o definitivo oppure cui non è stata consegnata alcuna arma personale o in prestito:[^144]
 
-- a.[^144] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero d’assicurato AVS, nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
+- a.[^145] il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero AVS[^146], nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’alienazione;
 - c. la data della registrazione nella banca dati.
 
-###### Art. 70[^145] Comunicazioni dell’Ufficio centrale Armi (art. 32c cpv. 4 e 5 LArm)
+###### Art. 70[^147] Comunicazioni dell’Ufficio centrale Armi (art. 32c cpv. 4 e 5 LArm)
 
 <sup>1</sup>
 
 L’Ufficio centrale Armi comunica alla Base logistica dell’esercito e allo Stato maggiore di condotta dell’esercito per mezzo di una procedura automatizzata i seguenti dati relativi alle persone cui è stata rifiutata o revocata l’autorizzazione oppure cui è stata sequestrata l’arma:
 
-- a. il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero d’assicurato AVS, nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o al sequestro dell’arma;
+- a. il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero AVS, nonché le circostanze che hanno portato al rifiuto o alla revoca dell’autorizzazione o al sequestro dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’alienazione;
 - c. la data della registrazione nella banca dati.
 
@@ -1203,17 +1203,17 @@ L’Ufficio centrale Armi comunica alla Base logistica dell’esercito e allo St
 
 Comunica all’autorità competente del Cantone di domicilio per mezzo di una procedura automatizzata i seguenti dati relativi alle persone cui l’arma personale o l’arma in prestito è stata ritirata a titolo cautelare o definitivo oppure cui non è stata consegnata alcuna arma personale o in prestito:
 
-- a. il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero d’assicurato AVS, nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
+- a. il cognome, il nome, il cognome alla nascita, la data di nascita, l’indirizzo e il numero AVS, nonché le circostanze che hanno portato al ritiro cautelare, al ritiro definitivo o alla mancata consegna dell’arma;
 - b. il tipo, il fabbricante, la designazione, il calibro, il numero dell’arma, nonché la data dell’alienazione;
 - c. la data della registrazione nella banca dati.
 
-###### Art. 71[^146] Notifica del legittimo possesso di armi da fuoco e conferma (art. 42b cpv. 1 LArm)
+###### Art. 71[^148] Notifica del legittimo possesso di armi da fuoco e conferma (art. 42b cpv. 1 LArm)
 
 <sup>1</sup> La notifica ai sensi dell’articolo 42*b* LArm può essere presentata alla competente autorità cantonale mediante l’apposito modulo. I Cantoni devono inoltre offrire la possibilità di effettuare la notifica elettronicamente.
 
 <sup>2</sup> La competente autorità cantonale conferma il possesso di armi che sono state notificate in virtù dell’articolo 42*b* capoverso 1 LArm o che rientrano nell’eccezione di cui all’articolo 42*b* capoverso 2 LArm. Stabilisce se le conferme sono fornite d’ufficio o su richiesta.
 
-###### Art. 71a[^147] Disposizione transitoria della modifica del 14 giugno 2019
+###### Art. 71a[^149] Disposizione transitoria della modifica del 14 giugno 2019
 
 <sup>1</sup> I permessi d’acquisto di armi rilasciati prima dell’entrata in vigore della modifica del 14 giugno 2019, consentono tuttora di acquistare armi da fuoco d’ordinanza per il tiro a raffica modificate in armi da fuoco semiautomatiche e armi da fuoco di cui all’articolo 5 capoverso 1 lettere c e d LArm. Non possono tuttavia essere prorogati per queste armi.
 
@@ -1227,7 +1227,7 @@ I Cantoni definiscono le modalità della comunicazione elettronica di cui all’
 
 - a. gli annunci ai sensi degli articoli 9*c*, 11 capoverso 3 e 17 capoverso 7 LArm nonché dell’articolo 9*e* della presente ordinanza, entro un termine di 20 giorni invece di 30 giorni;
 - b. le comunicazioni sull’introduzione di armi da fuoco e parti essenziali di armi da fuoco nel territorio svizzero; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui ha sede il titolare della patente di commercio di armi;
-- c. le comunicazioni sulla sostituzione di parti essenziali di arma ai sensi degli articoli 9*d* e 20 capoverso 2; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui è domiciliato l’acquirente.[^148]
+- c. le comunicazioni sulla sostituzione di parti essenziali di arma ai sensi degli articoli 9*d* e 20 capoverso 2; tali comunicazioni devono contenere le indicazioni di cui all’articolo 30*a* capoverso 2 e vanno inviate entro 20 giorni tramite posta elettronica all’autorità competente del Cantone in cui è domiciliato l’acquirente.[^150]
 
 ###### Art. 72 Abrogazione e modifica del diritto vigente
 
@@ -1362,7 +1362,7 @@ vuoto = nessun accesso
 |---|---|---|---|---|---|---|---|
 | Centrale operativa | A |  | A | A |  | A | A |
 
-### Amministrazione federale delle dogane
+### Ufficio federale della dogana e della sicurezza dei confini
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
@@ -1396,14 +1396,14 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 21 settembre 1998[^149] sulle armi, gli accessori di armi e le munizioni;
-- 2. ordinanza del DFGP del 1° febbraio 2002[^150] sulle munizioni vietate.
+- 1. ordinanza del 21 settembre 1998[^151] sulle armi, gli accessori di armi e le munizioni;
+- 2. ordinanza del DFGP del 1° febbraio 2002[^152] sulle munizioni vietate.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^151]
+...[^153]
 
 [^1]: RS 514.54
 [^2]: RS 510.10
@@ -1541,18 +1541,20 @@ Le ordinanze qui appresso sono modificate come segue:
 [^134]: RS 120.73
 [^135]: Nuovo testo giusta l’all. n. 11 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^136]: Introdotto dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^137]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^138]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^139]: RS 831.10
-[^140]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^137]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^138]: Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^139]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^140]: Nuovo testo giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^141]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^142]: Originario cpv. 3.
-[^143]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^142]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^143]: Originario cpv. 3.
 [^144]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
 [^145]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
-[^146]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^147]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
-[^148]: In vigore dal 14 dic. 2019 (RU 2019 2377).
-[^149]: [RU 1998 2549, 2001 1009, 2002 319 n. II 2671, 2003 5143, 2005 2695 n. II 4, 2007 1469 all. 4 n. 11]
-[^150]: [RU 2002 258]
-[^151]: Le mod. possono essere consultate alla RU 2008 5525.
+[^146]: Nuova espr. giusta l’all. n. II 21 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto in tutto il presente testo.
+[^147]: Nuovo testo giusta il n. I dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2117).
+[^148]: Nuovo testo giusta il n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^149]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
+[^150]: In vigore dal 14 dic. 2019 (RU 2019 2377).
+[^151]: [RU 1998 2549, 2001 1009, 2002 319 n. II 2671, 2003 5143, 2005 2695 n. II 4, 2007 1469 all. 4 n. 11]
+[^152]: [RU 2002 258]
+[^153]: Le mod. possono essere consultate alla RU 2008 5525.
