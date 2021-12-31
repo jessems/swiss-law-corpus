@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207866/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 portant introduction de la législation fédérale sur les épidémies (OiLEp)
-du 09.12.2015 (état au 01.08.2021)
+du 09.12.2015 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 75 de la loi fédérale du 28 septembre 2012 sur la lutte contre les
@@ -40,14 +40,11 @@ Obligation de déclarer
 1
 Outre l'ODS, sont également réputées autorités cantonales tenues de déclarer au sens de l'article 12, alinéa 4 LEp *
 a
-b*
-c*
+le Service vétérinaire cantonal,
+b * le Laboratoire cantonal,
+c* …
 
 1)
-
-le Service vétérinaire cantonal,
-le Laboratoire cantonal,
-…
 
 RS 818 101
 RS 818.101.1
@@ -90,8 +87,8 @@ L'ODS veille au respect des priorités en cas d'attribution des produits thérap
 Art. 10
 Autorisation pour le transport international de cadavres
 1
-Les communes sont compétentes pour établir l’autorisation internationale de
-transport des cadavres (laissez-passer pour cadavre).
+La commune du lieu de la pose des scellés sur le cercueil est compétente
+pour établir l’autorisation internationale de transport des cadavres (laissez-passer pour cadavre). *
 Art. 11
 Délégation de tâches
 1
@@ -144,6 +141,7 @@ Décision
 30.06.2021
 30.06.2021
 30.06.2021
+03.11.2021
 
 Entrée en vigueur
 01.01.2016
@@ -154,6 +152,7 @@ Entrée en vigueur
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
 
 Elément
 
@@ -169,6 +168,7 @@ Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 5 al. 1
 Art. 9 al. 1
+Art. 10 al. 1
 
 première version
 titre modifié
@@ -176,6 +176,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 
@@ -187,6 +188,7 @@ modifié
 21-057
 21-057
 21-057
+21-101
 
 5
 
@@ -205,6 +207,7 @@ Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 5 al. 1
 Art. 9 al. 1
+Art. 10 al. 1
 
 09.12.2015
 30.06.2021
@@ -214,6 +217,7 @@ Art. 9 al. 1
 30.06.2021
 30.06.2021
 30.06.2021
+03.11.2021
 
 Entrée en vigueur
 01.01.2016
@@ -224,6 +228,7 @@ Entrée en vigueur
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
 
 Modification
 
@@ -237,6 +242,7 @@ modifié
 abrogé
 modifié
 modifié
+modifié
 
 16-003
 21-057
@@ -246,3 +252,4 @@ modifié
 21-057
 21-057
 21-057
+21-101
