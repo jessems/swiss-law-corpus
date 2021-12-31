@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordonnance du 5 décembre 2008 concernant la gestion de l'immobilier et la logistique de la Confédération (OILC)"
 short: "OILC"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la gestion de l’immobilier et<br>la logistique de la 
 
 (OILC)
 
-du 5 décembre 2008 (Etat le 1<sup>er</sup> avril 2021)
+du 5 décembre 2008 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -184,7 +184,7 @@ Dans le domaine du pilotage tactique des projets, les SCI assument en particulie
 
 Dans le domaine du pilotage opérationnel des projets, les SCI assument en particulier les tâches suivantes:
 
-- a.[^22] *fourniture d’immeubles, désinvestissement et gestion commerciale des**ouvrages**,*comprenant notamment l’acquisition, y compris les coopérations en la matière, la gestion des locaux et des surfaces, la comptabilité des ouvrages et la gestion des contrats. L’OFCL et armasuisse respectent les dispositions relatives au controlling des achats contenues dans l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale[^23];
+- a.[^22] *fourniture d’immeubles, désinvestissement et gestion commerciale des ouvrages,*comprenant notamment l’acquisition, y compris les coopérations en la matière, la gestion des locaux et des surfaces, la comptabilité des ouvrages et la gestion des contrats. L’OFCL et armasuisse respectent les dispositions relatives au controlling des achats contenues dans l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale[^23];
 - b. *gestion technique des bâtiments,*comprenant notamment l’entretien, l’exploitation technique ainsi que la gestion de l’énergie et de la sécurité;
 - c. *gestion de l’infrastructure des bâtiments,*comprenant l’acquisition, la fourniture, la coordination et la surveillance de tous les services nécessaires à l’utilisation quotidienne de l’ouvrage;
 - d. *études préalables et études de projet,*comprenant la direction des phases d’études de faisabilité, de définition de projet, de procédure de sélection, d’avant-projet, de projet de construction, de procédure d’autorisation et de projet de mise à l’enquête; l’optimisation des coûts du cycle de vie du bâtiment doit être prise en compte durant toutes les phases du projet;
@@ -460,12 +460,12 @@ Sur proposition de la KBOB, le DFF édicte, dans le domaine de la gestion de l�
 
 <sup>1</sup>
 
-Le département dont fait partie le SCI demande chaque année, pour tous les projets d’investissement de son SCI dans le domaine de la gestion de l’immobilier, un crédit d’ensemble structuré comme suit:
+Le département dont fait partie le SCI demande chaque année, pour tous les projets d’investissement de son SCI dans le domaine de la gestion de l’immobilier, un crédit d’engagement structuré comme suit:[^35]
 
 - a. un crédit d’engagement pour chaque projet qui entraîne des coûts dépassant 10 millions de francs, avec des explications pour chaque projet;
-- b. un crédit-cadre avec une structure adéquate pour tous les autres projets de construction.
+- b.[^36] un crédit d’engagement avec une structure adéquate pour tous les autres projets de construction.
 
-<sup>2</sup> Le crédit d’ensemble est demandé dans un message sur l’immobilier séparé; pour le domaine des EPF, il est partie intégrante du message sur le budget.
+<sup>2</sup> Le crédit d’engagement est demandé dans un message sur l’immobilier séparé; pour le domaine des EPF, il est partie intégrante du message sur le budget.[^37]
 
 <sup>3</sup> Le département dont fait partie le SCI sollicite par la voie du budget concerné les crédits budgétaires nécessaires pour réaliser les projets prévus et exploiter les immeubles.
 
@@ -485,28 +485,28 @@ Les SCI établissent chaque année pour leur domaine de compétence une planific
 
 # Chapitre 3 Logistique
 
-###### Art. 30[^35] Champ d’application
+###### Art. 30[^38] Champ d’application
 
-<sup>1</sup> Le présent chapitre s’applique à l’administration fédérale au sens des art. 7 et 7*a*, al. 1, let. a et b, OLOGA[^36].
+<sup>1</sup> Le présent chapitre s’applique à l’administration fédérale au sens des art. 7 et 7*a*, al. 1, let. a et b, OLOGA[^39].
 
 <sup>2</sup>
 
 Les bénéficiaires des prestations et les services demandeurs ci-après qui ne relèvent pas de l’al. 1 peuvent, en s’appuyant sur des conventions, obtenir de l’OFCL des produits de ses assortiments et des prestations d’édition à des prix couvrant les coûts:
 
 - a. unités de l’administration fédérale visées à l’art. 7*a*, al. 1, let. c et d, OLOGA;
-- b.[^37] tribunaux fédéraux et Ministère public de la Confédération;
+- b.[^40] tribunaux fédéraux et Ministère public de la Confédération;
 - c. organisations ou personnes extérieures à l’administration visées à l’art. 6, al. 3, première phrase, OLOGA;
 - d. autres administrations publiques.
 
 ###### Art. 31 Tâches et compétences de l’OFCL
 
-<sup>1</sup> L’OFCL est le fournisseur unique de prestations pour l’administration fédérale au sens des art. 7 et 7*a*, al. 1, let. a et b, OLOGA[^38] durant toutes les phases du processus de logistique[^39].
+<sup>1</sup> L’OFCL est le fournisseur unique de prestations pour l’administration fédérale au sens des art. 7 et 7*a*, al. 1, let. a et b, OLOGA[^41] durant toutes les phases du processus de logistique[^42].
 
 <sup>2</sup> Il décide de sa propre production et de ses achats, y compris des coopérations d’achat.
 
-<sup>3</sup> Il constitue un service d’achat central de la Confédération selon l’art. 3 de l’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics de la Confédération[^40].
+<sup>3</sup> Il constitue un service d’achat central de la Confédération selon l’art. 3 de l’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics de la Confédération[^43].
 
-<sup>4</sup> Il fournit les instruments nécessaires au controlling des achats.[^41]
+<sup>4</sup> Il fournit les instruments nécessaires au controlling des achats.[^44]
 
 <sup>5</sup> Il sert de service spécialisé et d’organe de normalisation pour les équipements de bureau et l’aménagement des locaux, ainsi que pour les publications de la Confédération.
 
@@ -564,7 +564,7 @@ Les différends ayant trait au portefeuille immobilier de l’OFCL doivent être
 
 ###### Art. 35 Gestion commerciale des bâtiments (imputation de prestations)
 
-En cas de différend dans la gestion commerciale des bâtiments (imputation de prestations), la procédure d’escalade s’applique conformément aux directives et instructions relatives à la gestion budgétaire et comptable de la Confédération qui sont émises par l’Administration fédérale des finances[^42].
+En cas de différend dans la gestion commerciale des bâtiments (imputation de prestations), la procédure d’escalade s’applique conformément aux directives et instructions relatives à la gestion budgétaire et comptable de la Confédération qui sont émises par l’Administration fédérale des finances[^45].
 
 ###### Art. 36 Exploitation des immeubles
 
@@ -584,7 +584,7 @@ Pour l’élimination des différends dans le domaine de la logistique, sont com
 
 - a. le chef de la division de la distribution, pour les processus liés aux équipements de bureau et aux publications;
 - b. le chef de la division des achats, pour les processus liés à l’acquisition sur mandat;
-- c.[^43] le chef de la division de la production, pour les processus liés à la production sur mandat.
+- c.[^46] le chef de la division de la production, pour les processus liés à la production sur mandat.
 
 <sup>2</sup> Au second niveau, le chef du domaine de la logistique est compétent dans tous les cas.
 
@@ -612,12 +612,12 @@ Sont réservées les procédures de conciliation et d’arbitrage divergentes ap
 
 L’OFCL édicte des instructions pour le domaine de la logistique. Sont réservées:
 
-- a. l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^44];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^45].[^46]
+- a. l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^47];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^48].[^49]
 
 ###### Art. 42 Abrogation du droit en vigueur
 
-L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^47] est abrogée.
+L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^50] est abrogée.
 
 ###### Art. 43 Entrée en vigueur
 
@@ -661,7 +661,7 @@ Légende:
 | 4.1 Octroi de droits de superficie à des tiers pour des utilisations sans rapport avec le mandat de prestations du domaine des EPF | selon besoins |  |  |  | A |  | E/D/P |
 | 4.2 Modèles d’investissement pour les utilisations complémentaires par rapport au mandat de prestations, par exemple logements pour étudiants, hôtel, etc. (utilisations ne répondant pas aux besoins du domaine des EPF, exploitation et entretien assurés par des tiers) | selon besoins |  |  |  | A |  | E/D/P |
 | 4.3 Leasing et PPP (pour les surfaces nécessaires pour remplir le mandat de prestations du domaine des EPF, avec location et/ou amortissement); également sans cession de droits de superficie |  |  |  |  |  |  |  |
-| 4.3.1 Location/leasing d’exploitation (selon la loi du 7 octobre 2005 sur les finances[^48]) | selon besoins |  |  | D2 | D2 | i | E/D1/P |
+| 4.3.1 Location/leasing d’exploitation (selon la loi du 7 octobre 2005 sur les finances[^51]) | selon besoins |  |  | D2 | D2 | i | E/D1/P |
 | 4.3.2 Leasing financier (compris dans le programme des constructions) | selon besoins | A | D4 | K | D2 | D3 | E/D1/P |
 | 4.4 Paiement des charges liées aux opérations susmentionnées et encaissement des revenus | continue |  |  |  |  |  | E |
 | 5. Copropriété / propriété commune | selon besoins |  |  | i | D2 | D2 | E/D1/P |
@@ -800,17 +800,20 @@ Tâches du représentant de l’OU dans les projets de construction (pour les gr
 [^32]: RS 172.220.111.3
 [^33]: Introduite par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
-[^35]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^36]: RS 172.010.1
-[^37]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5049).
-[^38]: RS 172.010.1
-[^39]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^40]: [RO 2006 5613, 2007 2547, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2. RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des marchés publics de l’administration fédérale (RS 172.056.15).
-[^41]: Nouvelle teneur selon le ch. III 1 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4873).
-[^42]: http://intranet.accounting.admin.ch (Intranet de l’Administration fédérale)
-[^43]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
-[^44]: RS 172.010.58
-[^45]: RS 120.73
-[^46]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^47]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]
-[^48]: RS 611.0
+[^35]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^36]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^37]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^38]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^39]: RS 172.010.1
+[^40]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5049).
+[^41]: RS 172.010.1
+[^42]: Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^43]: [RO 2006 5613, 2007 2547, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2. RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des marchés publics de l’administration fédérale (RS 172.056.15).
+[^44]: Nouvelle teneur selon le ch. III 1 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4873).
+[^45]: http://intranet.accounting.admin.ch (Intranet de l’Administration fédérale)
+[^46]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
+[^47]: RS 172.010.58
+[^48]: RS 120.73
+[^49]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^50]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]
+[^51]: RS 611.0
