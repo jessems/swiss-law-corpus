@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20211101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle des biens utilisables à des fins civiles et mili
 
 (Ordonnance sur le contrôle des biens, OCB)
 
-du 3 juin 2016 (Etat le 1<sup>er</sup> novembre 2021)
+du 3 juin 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -184,7 +184,7 @@ La livraison de biens mentionnés aux annexes 2 à 5 à des entrepôts douaniers
 
 <sup>2</sup> S’il s’agit d’une licence générale d’exportation, les documents commerciaux relatifs à l’exportation doivent comporter la mention «Ces biens sont soumis aux contrôles internationaux à l’exportation».
 
-<sup>3</sup> Quiconque exporte des biens relevant des chap. 28, 29, 30 (uniquement les n<sup>os</sup> 3002.1000-9000), 34, 36 à 40, 54 à 56, 59, 62, 65 (uniquement le n<sup>o</sup> 6506.1000), 68 à 76, 79, 81 à 90 et 93 du tarif des douanes[^12], mais qui ne sont pas soumis au régime du permis d’exportation selon l’art. 3, ou en sont exemptés aux termes de l’art. 4, est tenu de faire figurer la mention «exempt de permis» dans la déclaration en douane.
+<sup>3</sup> Quiconque exporte des biens relevant des chap. 28, 29, 30 (uniquement les n<sup>os</sup> 3002.1200-9000), 34, 36 à 40, 54 à 56, 59, 62, 65 (uniquement le n<sup>o</sup> 6506.1000), 68 à 76, 79, 81 à 90 et 93 du tarif des douanes[^12], mais qui ne sont pas soumis au régime du permis d’exportation selon l’art. 3, ou en sont exemptés aux termes de l’art. 4, est tenu de faire figurer la mention «exempt de permis» dans la déclaration en douane.[^13]
 
 ###### Art. 18 Preuve et conservation des documents
 
@@ -232,7 +232,7 @@ Les permis et certificats d’importation sont valables deux ans.
 
 ###### Art. 23 Conditions d’importation particulières
 
-<sup>1</sup> Quiconque veut importer des biens mentionnés à l’annexe 2, partie 1, doit confirmer par écrit à l’OFEN qu’il a connaissance du fait que les biens sont soumis aux obligations internationales.[^13]
+<sup>1</sup> Quiconque veut importer des biens mentionnés à l’annexe 2, partie 1, doit confirmer par écrit à l’OFEN qu’il a connaissance du fait que les biens sont soumis aux obligations internationales.[^14]
 
 <sup>2</sup> L’OFEN peut exiger de l’importateur et du destinataire final de ces biens qu’il fournisse la preuve de l’importation conforme aux prescriptions légales ou de la destination finale.
 
@@ -288,7 +288,7 @@ Les al. 2 et 3 ne sont pas applicables:
 
 <sup>1</sup> Le SECO peut faire appel, pour une expertise technique, à d’autres autorités fédérales, à des associations professionnelles, à des organisations spécialisées et à des experts.
 
-<sup>2</sup> Le personnel des associations professionnelles et des organisations spécialisées, ainsi que les experts sont tenus au secret de fonction au sens de l’art. 320 du code pénal[^14].
+<sup>2</sup> Le personnel des associations professionnelles et des organisations spécialisées, ainsi que les experts sont tenus au secret de fonction au sens de l’art. 320 du code pénal[^15].
 
 # Chapitre 5 Dispositions finales
 
@@ -298,7 +298,7 @@ Le texte des annexes 1 à 3 n’est publié ni au Recueil officiel du droit féd
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance du 25 juin 1997 sur le contrôle des biens[^15] est abrogée.
+L’ordonnance du 25 juin 1997 sur le contrôle des biens[^16] est abrogée.
 
 ###### Art. 31 Modification d’autres actes
 
@@ -330,8 +330,8 @@ Annexe 5
 
 # Biens soumis au régime national de contrôle à l’exportation
 
-- 1. Les armes, les éléments essentiels d’armes, les accessoires d’armes, les munitions et les éléments de munitions au sens de la LArm qui ne sont pas soumis à la législation sur le matériel de guerre ni visés à l’annexe 3. Sont exemptés du trafic à titre non professionnel les couteaux et les poignards selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes[^16].
-- 2. Les matières explosives et la poudre de guerre au sens de la loi du 25 mars 1977 sur les explosifs[^17] qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
+- 1. Les armes, les éléments essentiels d’armes, les accessoires d’armes, les munitions et les éléments de munitions au sens de la LArm qui ne sont pas soumis à la législation sur le matériel de guerre ni visés à l’annexe 3. Sont exemptés du trafic à titre non professionnel les couteaux et les poignards selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes[^17].
+- 2. Les matières explosives et la poudre de guerre au sens de la loi du 25 mars 1977 sur les explosifs[^18] qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
 
 Annexe 6
 
@@ -481,7 +481,7 @@ Annexe 8
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^18]
+...[^19]
 
 [^1]: RS 946.202
 [^2]: RS 514.54
@@ -495,9 +495,10 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^10]: RS 946.201
 [^11]: Nouvelle teneur selon le ch. III 2 de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
 [^12]: Loi fédérale du 9 oct. 1986 sur le tarif des douanes (RS 632.10), annexes 1 et 2. Le tarif des douanes peut être consulté gratuitement à l’adresse suivante: www.afd.admin.ch > Tarif des douanes – Tares.
-[^13]: Erratum du 23 août 2016, ne concerne que le texte italien (RO 2016 2969).
-[^14]: RS 311.0
-[^15]: [RO 1997 1704, 1999 2471, 2000 187 art. 21 ch. 11, 2002 349 ch. II, 2005 601 annexe 7 ch. 4 3537, 2007 1469 annexe 4 ch. 63, 2008 5525 annexe 4 ch. II 3, 2009 6937 annexe 4 ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2507 4553, 2016 493]
-[^16]: RS 514.541
-[^17]: RS 941.41
-[^18]: Les mod. peuvent être consultées au RO 2016 2195.
+[^13]: Nouvelle teneur selon l’annexe 3 ch. 16 de l’O du 30 juin 2021 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2022 (RO 2021 445).
+[^14]: Erratum du 23 août 2016, ne concerne que le texte italien (RO 2016 2969).
+[^15]: RS 311.0
+[^16]: [RO 1997 1704, 1999 2471, 2000 187 art. 21 ch. 11, 2002 349 ch. II, 2005 601 annexe 7 ch. 4 3537, 2007 1469 annexe 4 ch. 63, 2008 5525 annexe 4 ch. II 3, 2009 6937 annexe 4 ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2507 4553, 2016 493]
+[^17]: RS 514.541
+[^18]: RS 941.41
+[^19]: Les mod. peuvent être consultées au RO 2016 2195.

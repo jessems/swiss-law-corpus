@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinanza del 3 giugno 2016 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20211101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo dei beni utilizzabili a fini civili e militari, <br>d
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
 
-del 3 giugno 2016 (Stato 1° novembre 2021)
+del 3 giugno 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -184,7 +184,7 @@ La fornitura di beni di cui agli allegati 2–5 a depositi doganali aperti o a d
 
 <sup>2</sup> Se si tratta di un’autorizzazione generale d’esportazione, sui documenti commerciali relativi all’esportazione dev’essere apposta l’indicazione «Questi beni sottostanno ai controlli internazionali delle esportazioni».
 
-<sup>3</sup> Chiunque esporta beni che sono enumerati nei capitoli della tariffa doganale[^12] 28–29, 30 (solo le voci 3002.1000–9000), 34, 36–40, 54–56, 59, 62, 65 (solo la voce 6506.1000), 68–76, 79, 81–90 e 93, ma che non soggiacciono all’obbligo dell’autorizzazione secondo l’articolo 3 o che sono esentati dall’obbligo dell’autorizzazione d’esportazione secondo l’articolo 4, deve menzionare nella dichiarazione doganale l’indicazione «esente da autorizzazione».
+<sup>3</sup> Chiunque esporta beni che sono enumerati nei capitoli della tariffa doganale[^12] 28–29, 30 (solo le voci 3002.1200–9000), 34, 36–40, 54–56, 59, 62, 65 (solo la voce 6506.1000), 68–76, 79, 81–90 e 93, ma che non soggiacciono all’obbligo dell’autorizzazione secondo l’articolo 3 o che sono esentati dall’obbligo dell’autorizzazione d’esportazione secondo l’articolo 4, deve menzionare nella dichiarazione doganale l’indicazione «esente da autorizzazione».[^13]
 
 ###### Art. 18 Prova e conservazione dei documenti
 
@@ -232,7 +232,7 @@ Le autorizzazioni e i certificati d’importazione sono validi due anni.
 
 ###### Art. 23 Condizioni speciali d’importazione
 
-<sup>1</sup> Chiunque intende importare beni di cui all’allegato 2 parte 1 deve confermare per scritto all’UFE di essere a conoscenza del fatto che i beni sottostanno a obblighi internazionali l’innovazione.[^13]
+<sup>1</sup> Chiunque intende importare beni di cui all’allegato 2 parte 1 deve confermare per scritto all’UFE di essere a conoscenza del fatto che i beni sottostanno a obblighi internazionali l’innovazione.[^14]
 
 <sup>2</sup> L’UFE può esigere dall’importatore e dal destinatario finale di tali beni la prova dell’importazione regolamentare o della destinazione finale.
 
@@ -288,7 +288,7 @@ I capoversi 2 e 3 non si applicano:
 
 <sup>1</sup> Per la consulenza tecnica la SECO può fare appello ad altre autorità federali, associazioni di categoria, organizzazioni competenti e specialisti.
 
-<sup>2</sup> Il personale delle associazioni e delle organizzazioni competenti nonché gli specialisti sono tenuti al segreto d’ufficio in virtù dell’articolo 320 del Codice penale[^14].
+<sup>2</sup> Il personale delle associazioni e delle organizzazioni competenti nonché gli specialisti sono tenuti al segreto d’ufficio in virtù dell’articolo 320 del Codice penale[^15].
 
 # Capitolo 5: Disposizioni finali
 
@@ -298,7 +298,7 @@ Il contenuto degli allegati 1–3 non è pubblicato né nella Raccolta ufficiale
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza del 25 giugno 1997[^15] sul controllo dei beni a duplice impiego è abrogata.
+L’ordinanza del 25 giugno 1997[^16] sul controllo dei beni a duplice impiego è abrogata.
 
 ###### Art. 31 Modifica di altri atti normativi
 
@@ -330,8 +330,8 @@ Allegato 5
 
 # Beni soggetti a controlli nazionali delle esportazioni
 
-- 1. Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di munizioni conformemente alla LArm che non sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3 della presente ordinanza. Fanno eccezione, nel commercio non professionale, coltelli e pugnali conformemente all’articolo 7 dell’ordinanza del 2 luglio 2008[^16] sulle armi.
-- 2. Esplosivi e polvere esplosiva conformemente alla legge federale del 25 marzo 1977[^17] sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e agli allegati 2 e 3 della presente ordinanza.
+- 1. Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di munizioni conformemente alla LArm che non sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3 della presente ordinanza. Fanno eccezione, nel commercio non professionale, coltelli e pugnali conformemente all’articolo 7 dell’ordinanza del 2 luglio 2008[^17] sulle armi.
+- 2. Esplosivi e polvere esplosiva conformemente alla legge federale del 25 marzo 1977[^18] sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e agli allegati 2 e 3 della presente ordinanza.
 
 Allegato 6
 
@@ -481,7 +481,7 @@ Allegato 8
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^18]
+...[^19]
 
 [^1]: RS 946.202
 [^2]: RS 514.54
@@ -493,11 +493,12 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^8]: RS 941.41
 [^9]: RS 732.1
 [^10]: RS 946.201
-[^11]: Nuovo testo gisuta il n. III 2 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^11]: Nuovo testo giusta il n. III 2 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
 [^12]: L del 9 ott. 1986 sulla tariffa delle dogane (RS 632.10), all. 1 e 2. È possibile consultare gratuitamente la tariffa doganale su www.ezv.admin.ch > Tariffa doganale – Tares.
-[^13]: Correzione del 23 ago. 2016 (RU 2016 2969).
-[^14]: RS 311.0
-[^15]: [RU 1997 1704, 1999 2471, 2000 187 art. 21 n. 11, 2002 349 n. II, 2005 601 all. 7 n. 43537, 2007 1469 all. 4 n. 63, 2008 5525 all. 4 n. II 3, 2009 6937 all. 4 n. II 22, 2011 3981, 2012 1703 all. 6 n. II 1 1773 6781 appendice 2 n. 4, 2014 2507 4553 e 2016 493]
-[^16]: RS 514.541
-[^17]: RS 941.41
-[^18]: Le mod. possono essere consultate alla RU 2016 2195.
+[^13]: Nuovo testo giusta l’all. 3 n. 16 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
+[^14]: Correzione del 23 ago. 2016 (RU 2016 2969).
+[^15]: RS 311.0
+[^16]: [RU 1997 1704, 1999 2471, 2000 187 art. 21 n. 11, 2002 349 n. II, 2005 601 all. 7 n. 43537, 2007 1469 all. 4 n. 63, 2008 5525 all. 4 n. II 3, 2009 6937 all. 4 n. II 22, 2011 3981, 2012 1703 all. 6 n. II 1 1773 6781 appendice 2 n. 4, 2014 2507 4553 e 2016 493]
+[^17]: RS 514.541
+[^18]: RS 941.41
+[^19]: Le mod. possono essere consultate alla RU 2016 2195.

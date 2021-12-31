@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2016-352-20211101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-352-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Kontrolle zivil und <br>militärisch verwendbarer Güter
 
 (Güterkontrollverordnung, GKV)
 
-vom 3. Juni 2016 (Stand am 1. November 2021)
+vom 3. Juni 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -184,7 +184,7 @@ Für die Lieferung von Gütern nach den Anhängen 2–5 an offene Zolllager oder
 
 <sup>2</sup> Handelt es sich um eine Generalausfuhrbewilligung, so müssen die Geschäftspapiere, die sich auf die Ausfuhr beziehen, mit dem Hinweis «Diese Güter unterliegen internationalen Exportkontrollen» versehen werden.
 
-<sup>3</sup> Wer Güter ausführt, die unter die Zolltarifkapitel[^12] 28–29, 30 (nur die Tarifnummern 3002.1000–9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer 6506.1000), 68–76, 79, 81–90 und 93 fallen, jedoch nicht der Bewilligungspflicht nach Artikel 3 unterliegen oder nach Artikel 4 von der Ausfuhrbewilligungspflicht ausgenommen sind, muss in der Zollanmeldung den Hinweis «bewilligungsfrei» anbringen.
+<sup>3</sup> Wer Güter ausführt, die unter die Zolltarifkapitel[^12] 28–29, 30 (nur die Tarifnummern 3002.1200–9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer 6506.1000), 68–76, 79, 81–90 und 93 fallen, jedoch nicht der Bewilligungspflicht nach Artikel 3 unterliegen oder nach Artikel 4 von der Ausfuhrbewilligungspflicht ausgenommen sind, muss in der Zollanmeldung den Hinweis «bewilligungsfrei» anbringen.[^13]
 
 ###### Art. 18 Nachweis und Aufbewahrung der Unterlagen
 
@@ -232,7 +232,7 @@ Einfuhrbewilligungen und Einfuhrzertifikate sind zwei Jahre gültig.
 
 ###### Art. 23 Besondere Einfuhrbedingungen
 
-<sup>1</sup> Wer Güter nach Anhang 2 Teil 1 einführen will, muss gegenüber dem BFE schriftlich bestätigen, Kenntnis davon zu haben, dass die Güter internationalen Verpflichtungen unterstehen.[^13]
+<sup>1</sup> Wer Güter nach Anhang 2 Teil 1 einführen will, muss gegenüber dem BFE schriftlich bestätigen, Kenntnis davon zu haben, dass die Güter internationalen Verpflichtungen unterstehen.[^14]
 
 <sup>2</sup> Das BFE kann vom Importeur und Endempfänger dieser Güter den Nachweis über die ordnungsgemässe Einfuhr oder den Endverbleib verlangen.
 
@@ -288,7 +288,7 @@ Die Absätze 2 und 3 sind nicht anwendbar auf:
 
 <sup>1</sup> Das SECO kann zur technischen Beratung andere Bundesbehörden, Branchenverbände, fachkundige Organisationen sowie Fachleute beiziehen.
 
-<sup>2</sup> Das Personal der Verbände und fachkundigen Organisationen sowie die Fachleute sind zur Wahrung des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches[^14] verpflichtet.
+<sup>2</sup> Das Personal der Verbände und fachkundigen Organisationen sowie die Fachleute sind zur Wahrung des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches[^15] verpflichtet.
 
 # 5. Kapitel: Schlussbestimmungen
 
@@ -298,7 +298,7 @@ Der Inhalt der Anhänge 1–3 wird in der Amtlichen Sammlung des Bundesrechts un
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Güterkontrollverordnung vom 25. Juni 1997[^15] wird aufgehoben.
+Die Güterkontrollverordnung vom 25. Juni 1997[^16] wird aufgehoben.
 
 ###### Art. 31 Änderung anderer Erlasse
 
@@ -330,8 +330,8 @@ Anhang 5
 
 # Güter, die nationalen Ausfuhrkontrollen unterliegen
 
-- 1. Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und Munitionsbestandteile nach dem WG, die nicht der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst werden. Ausgenommen sind im nichtgewerbsmässigen Verkehr Messer und Dolche nach Artikel 7 der Waffenverordnung vom 2. Juli 2008[^16].
-- 2. Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März 1977[^17], die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von den Anhängen 2 und 3 erfasst werden.
+- 1. Waffen, wesentliche Waffenbestandteile, Waffenzubehör, Munition und Munitionsbestandteile nach dem WG, die nicht der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst werden. Ausgenommen sind im nichtgewerbsmässigen Verkehr Messer und Dolche nach Artikel 7 der Waffenverordnung vom 2. Juli 2008[^17].
+- 2. Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März 1977[^18], die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von den Anhängen 2 und 3 erfasst werden.
 
 Anhang 6
 
@@ -481,7 +481,7 @@ Anhang 8
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^18]
+...[^19]
 
 [^1]: SR 946.202
 [^2]: SR 514.54
@@ -495,9 +495,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^10]: SR 946.201
 [^11]: Fassung gemäss Ziff. III 2 der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
 [^12]: Zolltarifgesetz vom 9. Oktober 1986 (SR 632.10), Anhänge 1 und 2. Der Zolltarif kann kostenlos eingesehen werden unter www.ezv.admin.ch > Zolltarif – Tares.
-[^13]: Die Berichtigung vom 23. Aug. 2016 betrifft nur den italienischen Text (AS 2016 2969).
-[^14]: SR 311.0
-[^15]: [AS 1997 1704; 1999 2471; 2000 187 Art. 21 Ziff. 11; 2002 349 Ziff. II; 2005 601 Anhang 7 Ziff. 4, 3537; 2007 1469 Anhang 4 Ziff. 63; 2008 5525 Anhang 4 Ziff. II 3; 2009 6937 Anhang 4 Ziff. II 22; 2011 3981; 2012 1703 Anhang 6 Ziff. II 1, 1773, 6781 Beilage 2 Ziff. 4; 2014 2507, 4553; 2016 493]
-[^16]: SR 514.541
-[^17]: SR 941.41
-[^18]: Die Änderungen können unter AS 2016 2195 konsultiert werden.
+[^13]: Fassung gemäss Anhang 3 Ziff. 16 der V vom 30. Juni 2021 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2022 (AS 2021 445).
+[^14]: Die Berichtigung vom 23. Aug. 2016 betrifft nur den italienischen Text (AS 2016 2969).
+[^15]: SR 311.0
+[^16]: [AS 1997 1704; 1999 2471; 2000 187 Art. 21 Ziff. 11; 2002 349 Ziff. II; 2005 601 Anhang 7 Ziff. 4, 3537; 2007 1469 Anhang 4 Ziff. 63; 2008 5525 Anhang 4 Ziff. II 3; 2009 6937 Anhang 4 Ziff. II 22; 2011 3981; 2012 1703 Anhang 6 Ziff. II 1, 1773, 6781 Beilage 2 Ziff. 4; 2014 2507, 4553; 2016 493]
+[^17]: SR 514.541
+[^18]: SR 941.41
+[^19]: Die Änderungen können unter AS 2016 2195 konsultiert werden.
