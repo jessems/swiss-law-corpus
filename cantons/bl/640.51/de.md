@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.51"
 title: "Verordnung über die spezielle Förderung von sportbegabten Jugendlichen"
 lang: "de"
-version: "2018-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.51/versions/2143/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.51/versions/3734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2064"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die spezielle Förderung von sportbegabten Jugendlichen
 
-Vom 31.08.2004 (Stand 01.03.2018)
+Vom 31.08.2004 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 1984[^1] des Kantons Basel-Landschaft, auf § 44 Absatz 3 und § 45 Absatz 5 des Bildungsgesetzes vom 6. Juni 2002[^2] und § 36 Absatz 1 des Gesetzes vom 6. Juni 1983[^3] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], das Bildungsgesetz vom 6. Juni 2002[^2] und das Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) vom 6. Juni 1983[^3],
 
 beschliesst:
 
@@ -122,9 +122,9 @@ beschliesst:
 <sup>1</sup> Die Kommission setzt sich zusammen aus Vertreterinnen und Vertretern:
 
 - a. \* …
-- b. des Sportamtes;
-- c. des Amtes für Berufsbildung und Berufsberatung;
-- d. des Amtes für Volksschulen;
+- b. des Sportamts;
+- c. \* der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen;
+- d. des Amts für Volksschulen;
 - e. der Schulleitungen der Schulen, an denen Sportklassen geführt werden;
 - f. \* …
 - g. weiterer interessierter Kreise.
@@ -137,14 +137,14 @@ beschliesst:
 
 <sup>1</sup> Der Kommission obliegen folgende Aufgaben:
 
-- a. sie koordiniert und begleitet die Sportklasse auf der Sekundarstufe I als Schulrat;
-- b. sie koordiniert die spezielle Förderung der sportbegabten Jugendlichen zusammen mit den zuständigen Dienststellen der Bildungs-, Kultur- und Sportdirektion sowie den beteiligten Schulleitungen, Lehrerinnen und Lehrern, Erziehungsberechtigten, Trainerinnen und Trainern sowie Schülerinnen und Schülern;
-- c. sie trifft die Aufnahmeentscheide in die Sportklassen für die am besten geeigneten Schülerinnen und Schüler im Rahmen der zur Verfügung stehenden Plätze nach schulischen und sportlichen Kriterien;
-- d. sie bezeichnet jene Schülerinnen und Schüler, welche eine Lehrstelle im Rahmen der Trägerschaft «Spitzensport und Berufsbildung» erhalten sollen;
-- e. sie schliesst zusammen mit der Schülerin oder dem Schüler, der Trainerin oder dem Trainer, den Erziehungsberechtigten, dem Lehrbetrieb und den Sportpartnerinnen und -partnern Vereinbarungen ab und entscheidet über das weitere Vorgehen bei Nichterfüllen dieser Vereinbarungen;
-- f. sie entscheidet über die dezentralen Individuallösungen gemäss § 1 Absatz 3 dieser Verordnung;
-- g. sie leitet bei Austritt oder Ausschluss einer Schülerin oder eines Schülers aus einer der Sportklassen oder bei Abbruch der Sportkarriere zusammen mit allen involvierten Stellen die notwendigen Schritte für den Eintritt in die Regelklasse ein;
-- h. bei Berufslehren unterstützt sie bei Ausschluss aus der speziellen Förderung oder bei Abbruch der Sportkarriere zusammen mit dem Lehrbetrieb und der Berufsfachschule die Bestrebungen für die Weiterführung des Lehrverhältnisses.
+- a. Sie koordiniert und begleitet die Sportklasse auf der Sekundarstufe I als Schulrat.
+- b. Sie koordiniert die spezielle Förderung der sportbegabten Jugendlichen zusammen mit den zuständigen Dienststellen der Bildungs-, Kultur- und Sportdirektion sowie den beteiligten Schulleitungen, Lehrerinnen und Lehrern, Erziehungsberechtigten, Trainerinnen und Trainern sowie Schülerinnen und Schülern.
+- c. Sie trifft die Aufnahmeentscheide in die Sportklassen für die am besten geeigneten Schülerinnen und Schüler im Rahmen der zur Verfügung stehenden Plätze nach schulischen und sportlichen Kriterien.
+- d. Sie bezeichnet jene Schülerinnen und Schüler, welche eine Lehrstelle im Rahmen der Trägerschaft «Spitzensport und Berufsbildung» erhalten sollen.
+- e. Sie schliesst zusammen mit der Schülerin oder dem Schüler, der Trainerin oder dem Trainer, den Erziehungsberechtigten, dem Lehrbetrieb und den Sportpartnerinnen und -partnern Vereinbarungen ab und entscheidet über das weitere Vorgehen bei Nichterfüllen dieser Vereinbarungen.
+- f. Sie entscheidet über die dezentralen Individuallösungen gemäss § 1 Abs. 3 dieser Verordnung.
+- g. Sie leitet bei Austritt oder Ausschluss einer Schülerin oder eines Schülers aus einer der Sportklassen oder bei Abbruch der Sportkarriere zusammen mit allen involvierten Stellen die notwendigen Schritte für den Eintritt in die Regelklasse ein.
+- h. Bei Berufslehren unterstützt sie bei Ausschluss aus der speziellen Förderung oder bei Abbruch der Sportkarriere zusammen mit dem Lehrbetrieb und der Berufsfachschule die Bestrebungen für die Weiterführung des Lehrverhältnisses.
 
 <sup>2</sup> Die Kommission kann Aufgaben an Arbeitsgruppen delegieren.
 
@@ -154,13 +154,13 @@ beschliesst:
 
 <sup>1</sup> Für den Besuch ausserkantonaler Sportklassen durch Schüler und Schülerinnen aus dem Kanton Basel-Landschaft steht ab dem Schuljahr 2019/2020 ein Kontingent von maximal 16 ausserkantonalen Sportklassenplätzen zur Verfügung. \*
 
-<sup>2</sup> Bis zum Schuljahr 2019/2020 werden die bisherigen ausserkantonalen Plätze laufend auf die 16 Plätze gemäss Absatz 1 reduziert. \*
+<sup>2</sup> Bis zum Schuljahr 2019/2020 werden die bisherigen ausserkantonalen Plätze laufend auf die 16 Plätze gemäss Abs. 1 reduziert. \*
 
 <sup>3</sup> Die Voraussetzungen für den Besuch ausserkantonaler Sportklassen legt die Kommission Leistungssportförderung fest. \*
 
 <sup>4</sup> Über die Bewilligung eines ausserkantonalen Sportklassenplatzes entscheidet das Generalsekretariat der Bildungs-, Kultur- und Sportdirektion. \*
 
-<sup>5</sup> Über eine ausnahmsweise Überschreitung der Maximalzahl gemäss Absatz 1 entscheidet der Regierungsrat. \*
+<sup>5</sup> Über eine ausnahmsweise Überschreitung der Maximalzahl gemäss Abs. 1 entscheidet der Regierungsrat. \*
 
 <sup>6</sup> Ausserkantonale Schüler und Schülerinnen können in die Sportklassen des Kantons Basel-Landschaft aufgenommen werden, sofern ihr Wohnsitzkanton oder die Erziehungsberechtigten die Kostengutsprache nach den Ansätzen der interkantonalen Schulabkommen leisten und die Schüler und Schülerinnen die Aufnahmekriterien in eine Sportklasse erfüllen. \*
 
@@ -180,7 +180,7 @@ beschliesst:
 - h. vorübergehendes Einziehen von Gegenständen, welche die körperliche, seelische oder geistige Gesundheit der Schüler und Schülerinnen gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 - i. Antrag an den Koordinator oder die Koordinatorin Sportklassen einer Schulstufe auf das Aussprechen einer schriftlichen Verwarnung durch die Kommission Leistungssportförderung.
 
-<sup>2</sup> Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise der Schulleitung der entsprechenden Schulstufe.
+<sup>2</sup> Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichts der Schülerin oder dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise der Schulleitung der entsprechenden Schulstufe.
 
 <sup>3</sup> Für Tatbestände, die dem Strafgesetz unterliegen, gelten die Vorschriften der Strafprozessordnung. Strafbare Handlungen hat die Lehrerin oder der Lehrer dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise der Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu melden.
 
@@ -203,9 +203,9 @@ beschliesst:
 
 ###### § 10d \* Verhältnismässigkeit
 
-<sup>1</sup> Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein. Art und Dauer der Massnahme werden nach dem Verschulden des Schülers oder der Schülerin, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebes festgesetzt.
+<sup>1</sup> Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein. Art und Dauer der Massnahme werden nach dem Verschulden des Schülers oder der Schülerin, nach den Umständen des Falls und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
 
-<sup>2</sup> Die Bestimmungen der Verordnung vom 11. Juni 2013[^4] über die schulische Laufbahn (Laufbahnverordnung) über nicht abgelegte Prüfungen sind zu beachten. \*
+<sup>2</sup> Die Bestimmungen der Verordnung über die schulische Laufbahn (Laufbahnverordnung) vom 11. Juni 2013[^4] über nicht abgelegte Prüfungen sind zu beachten. \*
 
 ###### § 10e \* Disziplinarordnung
 
@@ -215,21 +215,21 @@ beschliesst:
 
 ###### § 10f \* Rechtliches Gehör
 
-<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 7a Buchstaben d und e, § 7b und § 7c vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
+<sup>1</sup> Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 7a Bst. d und e, § 7b und § 7c vorgesehen ist, hat Anspruch darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 
-<sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Kommission Leistungssportförderung gemäss § 10c Buchstabe d sind auch die Erziehungsberechtigten und die Sportverantwortlichen anzuhören.
+<sup>2</sup> Vor der Verfügung von Disziplinarmassnahmen durch die Kommission Leistungssportförderung gemäss § 10c Bst. d sind auch die Erziehungsberechtigten und die Sportverantwortlichen anzuhören.
 
 # 6 Schlussbestimmungen[^5]
 
 ###### § 11 Aufhebung bestehenden Rechts
 
-<sup>1</sup> Die Verordnung vom 9. Juli 2002[^6] über die Sportklassen wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Sportklassen vom 9. Juli 2002[^6] wird aufgehoben.
 
 ###### § 12 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 13. Mai 2003[^7] für die Sekundarschule wird wie folgt geändert: ...[^8]
+<sup>1</sup> Die Verordnung für die Sekundarschule vom 13. Mai 2003[^7] wird wie folgt geändert: ...[^8]
 
-###### § 13 In-Kraft-Treten
+###### § 13 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. August 2004 in Kraft.
 
@@ -287,6 +287,7 @@ GS 35.0233
 | 21.03.2017 | 01.03.2017 | § 10 Abs. 6 | eingefügt | GS 2017.020 |
 | 21.03.2017 | 01.03.2017 | § 10d Abs. 2 | geändert | GS 2017.020 |
 | 27.02.2018 | 01.03.2018 | § 3 Abs. 7 | eingefügt | GS 2018.008 |
+| 14.12.2021 | 01.01.2022 | § 8 Abs. 1, Bst. c. | geändert | GS 2021.118 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -321,6 +322,7 @@ GS 35.0233
 | § 7 Abs. 3 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 7 Abs. 4 | 21.03.2017 | 01.03.2017 | aufgehoben | GS 2017.020 |
 | § 8 Abs. 1, Bst. a. | 28.04.2015 | 01.05.2015 | aufgehoben | GS 2015.028 |
+| § 8 Abs. 1, Bst. c. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 8 Abs. 1, Bst. f. | 28.04.2015 | 01.05.2015 | aufgehoben | GS 2015.028 |
 | § 8 Abs. 2 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.020 |
 | § 8 Abs. 3 | 21.03.2017 | 01.03.2017 | aufgehoben | GS 2017.020 |
@@ -341,11 +343,11 @@ GS 35.0233
 | § 10e | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
 | § 10f | 14.10.2008 | 01.11.2008 | eingefügt | GS 36.786 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 34.637, SGS 640
+[^1]: SGS 100
+[^2]: SGS 640
 [^3]: GS 28.436, SGS 140
-[^4]: GS 38.0147, SGS 640.21
+[^4]: SGS 640.21
 [^5]: Fassung vom 14. Oktober 2008 (GS 36.786), in Kraft seit 1. November 2008.
-[^6]: GS 34.562, SGS 640.51
-[^7]: GS 34.968, SGS 642.11
+[^6]: GS 34.562
+[^7]: SGS 642.11
 [^8]: GS 35.237
