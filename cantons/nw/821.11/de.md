@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/821.11/versions/975/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/821.11/versions/1026/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Landwirtschaftsgesetz
 
 (Kantonale Landwirtschaftsverordnung, kLwV)
 
-vom 22.09.2015 (Stand 01.01.2020)
+vom 22.09.2015 (Stand 01.01.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -76,21 +76,7 @@ beschliesst:
 
 ### 1.1.2 Verminderung von Ammoniakverlusten
 
-###### § 5 \* Grundsatz
-
-<sup>1</sup> Der Kanton fördert das Ausbringen von flüssigem Hof- und Recyclingdünger mittels emissionsmindernder Ausbringverfahren wie dem Schleppschlauchverfahren mit einzelbetrieblichen Beiträgen.
-
-<sup>2</sup> Die Gewährung der Beiträge richtet sich nach der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)[^3].
-
-###### § 6 \* Beitrag
-
-<sup>1</sup> Der Beitrag beträgt Fr. 10.– je Hektare und Güllegabe.
-
-###### § 7 \* Nachweispflicht
-
-<sup>1</sup> Die gesuchstellende Person hat die gemäss Art. 78 Abs. 4 DZV[^4] erforderlichen Aufzeichnungen beim Amt einzureichen.
-
-<sup>2</sup> Das Amt bestimmt, in welcher Form die Eingabe zu erfolgen hat.
+###### § 5–7 \* …
 
 ### 1.1.3 Produktionssysteme
 
@@ -98,7 +84,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton fördert die graslandbasierte Milch- und Fleischproduktion mit Beiträgen.
 
-<sup>2</sup> Die Gewährung der Beiträge richtet sich nach der DZV[^5].
+<sup>2</sup> Die Gewährung der Beiträge richtet sich nach der DZV[^3].
 
 ###### § 9 \* Beitrag
 
@@ -108,19 +94,19 @@ beschliesst:
 
 ###### § 10 Grundsatz
 
-<sup>1</sup> Die Gewährung der Biodiversitätsbeiträge richtet sich nach der DZV[^6].
+<sup>1</sup> Die Gewährung der Biodiversitätsbeiträge richtet sich nach der DZV[^4].
 
 <sup>2</sup> Für die Beurteilung der biologischen und landschaftsästhetischen Aspekte ist im Rahmen des Vollzugs der DZV die Fachstelle für Natur- und Landschaftsschutz zuständig.
 
 ###### § 11 Bewertungsgrundlagen für den Qualitätsbeitrag
 
-<sup>1</sup> Die für den Natur- und Landschaftsschutz zuständige Direktion kann unter Vorbehalt von Art. 59 Abs. 3 DZV[^7] andere Grundlagen für die Bewertung der botanischen Qualitätsstufe II und der für die Biodiversität förderlichen Strukturen festlegen.
+<sup>1</sup> Die für den Natur- und Landschaftsschutz zuständige Direktion kann unter Vorbehalt von Art. 59 Abs. 3 DZV[^5] andere Grundlagen für die Bewertung der botanischen Qualitätsstufe II und der für die Biodiversität förderlichen Strukturen festlegen.
 
 ###### § 12 Vernetzungsbeitrag
 
 <sup>1</sup> Der Kanton gewährt Vernetzungsbeiträge.
 
-<sup>2</sup> Es gelten die Mindestanforderungen des Bundes gemäss Art. 62 sowie Anhang 4 lit. B DZV[^8] an die Vernetzung.
+<sup>2</sup> Es gelten die Mindestanforderungen des Bundes gemäss Art. 62 sowie Anhang 4 lit. B DZV[^6] an die Vernetzung.
 
 <sup>3</sup> Beiträge werden nur gewährt, wenn die Flächen nach einem von der für den Natur- und Landschaftsschutz zuständigen Direktion genehmigten Vernetzungsprojekt angelegt und bewirtschaftet werden. Diese Direktion erlässt auch die kantonalen Mindestanforderungen für die Vernetzungsprojekte.
 
@@ -138,7 +124,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton fördert im Rahmen von Landschaftsqualitätsprojekten Massnahmen zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften.
 
-<sup>2</sup> Die Gewährung von Landschaftsqualitätsbeiträgen richtet sich nach der DZV[^9] sowie der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamtes für Landwirtschaft[^10].
+<sup>2</sup> Die Gewährung von Landschaftsqualitätsbeiträgen richtet sich nach der DZV[^7] sowie der Richtlinie für Landschaftsqualitätsbeiträge des Bundesamtes für Landwirtschaft[^8].
 
 ###### § 15 Landschaftsqualitätsprojekte
 
@@ -162,7 +148,7 @@ beschliesst:
 
 ###### § 18 Grundsatz
 
-<sup>1</sup> Die Direktion gewährt im Rahmen von Art. 11 Abs. 2 und 3 kLwG[^11] Beiträge für die Ausarbeitung und Durchführung von Massnahmen und Projekten zur Förderung des Absatzes von Landwirtschaftsprodukten.
+<sup>1</sup> Die Direktion gewährt im Rahmen von Art. 11 Abs. 2 und 3 kLwG[^9] Beiträge für die Ausarbeitung und Durchführung von Massnahmen und Projekten zur Förderung des Absatzes von Landwirtschaftsprodukten.
 
 <sup>2</sup> Für die gleiche einzelbetriebliche Massnahme und das gleiche einzelbetriebliche Projekt wird pro Betrieb nur einmal ein Beitrag gewährt. Für gleiche gemeinschaftliche Massnahmen und Projekte ist eine wiederkehrende Unterstützung befristet möglich.
 
@@ -212,21 +198,21 @@ beschliesst:
 
 ###### § 24 Sicherung der Milchqualität
 
-<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss Art. 14 der Milchprüfungsverordnung (MiPV)[^12] und verfügt die Milchliefersperre gemäss Art. 15 MiPV.
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss Art. 14 der Milchprüfungsverordnung (MiPV)[^10] und verfügt die Milchliefersperre gemäss Art. 15 MiPV.
 
 ###### § 25 Primärproduktion
 
-<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7 und 8 der Verordnung über die Primärproduktion (VPrP)[^13].
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7 und 8 der Verordnung über die Primärproduktion (VPrP)[^11].
 
 # 2 Soziale Begleitmassnahmen
 
 ###### § 26 Betriebshilfe
 
-<sup>1</sup> Für die Beurteilung der wirtschaftlichen Tragbarkeit gemäss Art. 7 der Verordnung über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)[^14] sowie für die Auflagen sind die §§ 33–36 anwendbar.
+<sup>1</sup> Für die Beurteilung der wirtschaftlichen Tragbarkeit gemäss Art. 7 der Verordnung über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)[^12] sowie für die Auflagen sind die §§ 33–36 anwendbar.
 
 ###### § 27 Betriebsumstellungen, Betriebsaufgaben 1. Grundsatz
 
-<sup>1</sup> Der Kanton leistet im Rahmen von Art. 13 kLwG[^15] Beiträge an die Erarbeitung von Entscheidungsgrundlagen für Betriebsumstellungen oder Betriebsaufgaben.
+<sup>1</sup> Der Kanton leistet im Rahmen von Art. 13 kLwG[^13] Beiträge an die Erarbeitung von Entscheidungsgrundlagen für Betriebsumstellungen oder Betriebsaufgaben.
 
 ###### § 28 2. Voraussetzungen, Rechenschaftspflicht
 
@@ -266,7 +252,7 @@ beschliesst:
 
 <sup>1</sup> Um die erfolgreiche Betriebsführung nachzuweisen, sind mit dem Gesuch für einzelbetriebliche Massnahmen die Buchhaltungsabschlüsse der vergangenen drei Jahre vorzulegen.
 
-<sup>2</sup> Bei grossen Investitionen ist die Zweckmässigkeit mit einem Betriebskonzept gemäss Art. 6 Abs. 2 der Verordnung über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)[^16] zu belegen.
+<sup>2</sup> Bei grossen Investitionen ist die Zweckmässigkeit mit einem Betriebskonzept gemäss Art. 6 Abs. 2 der Verordnung über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV)[^14] zu belegen.
 
 ###### § 34 2. tragbare Belastung
 
@@ -276,7 +262,7 @@ beschliesst:
 
 <sup>3</sup> Sind für den Nachweis der Finanzier- und Tragbarkeit eines Projektes ausserlandwirtschaftliche Einkünfte nötig, müssen diese angemessen belegt werden können.
 
-<sup>4</sup> Ist für Investitionshilfen der Ertragswert der Liegenschaft massgebend, ist eine aktuelle Ertragswertschätzung gemäss Art. 2 der Verordnung über das bäuerliche Bodenrecht (VBB)[^17] vorzulegen. Das Amt kann für die Prüfung von Eintrittskriterien die Berechnung der Finanzier- und Tragbarkeit oder für das Festlegen der Höhe von Investitionshilfen eine Projektschätzung verlangen.
+<sup>4</sup> Ist für Investitionshilfen der Ertragswert der Liegenschaft massgebend, ist eine aktuelle Ertragswertschätzung gemäss Art. 2 der Verordnung über das bäuerliche Bodenrecht (VBB)[^15] vorzulegen. Das Amt kann für die Prüfung von Eintrittskriterien die Berechnung der Finanzier- und Tragbarkeit oder für das Festlegen der Höhe von Investitionshilfen eine Projektschätzung verlangen.
 
 <sup>5</sup> Investitionshilfegesuche für eindeutig unwirtschaftliche oder sehr teure Vorhaben können abgelehnt werden, selbst wenn sowohl deren Finanzier- als auch Tragbarkeit gegeben wären.
 
@@ -300,15 +286,15 @@ beschliesst:
 
 ###### § 37 5. Betrieb der Milchwirtschaft
 
-<sup>1</sup> Betriebe mit mehr als 15'000 kg vermarkteter Kuhmilch gelten als Betriebe der Milchwirtschaft im Sinne von Art. 15 Abs. 2 kLwG[^18].
+<sup>1</sup> Betriebe mit mehr als 15'000 kg vermarkteter Kuhmilch gelten als Betriebe der Milchwirtschaft im Sinne von Art. 15 Abs. 2 kLwG[^16].
 
 ###### § 38 Veröffentlichung der Projekte
 
-<sup>1</sup> Das Amt stellt die Publikation gemäss Art. 97 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG)[^19] sicher. Diese erfolgt in der Regel im Rahmen des Baubewilligungsverfahrens.
+<sup>1</sup> Das Amt stellt die Publikation gemäss Art. 97 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG)[^17] sicher. Diese erfolgt in der Regel im Rahmen des Baubewilligungsverfahrens.
 
 ###### § 39 Vertragliche Landumlegungen
 
-<sup>1</sup> Vertragliche Landumlegungen gemäss Art. 101 LwG[^20] werden durch vertraglich zusammengeschlossene Grundeigentümerinnen und Grundeigentümer eines bestimmten Gebietes durchgeführt.
+<sup>1</sup> Vertragliche Landumlegungen gemäss Art. 101 LwG[^18] werden durch vertraglich zusammengeschlossene Grundeigentümerinnen und Grundeigentümer eines bestimmten Gebietes durchgeführt.
 
 <sup>2</sup> Die beteiligten Parteien haben sich im Vertrag über folgende Punkte zu einigen:
 
@@ -339,7 +325,7 @@ beschliesst:
 
 <sup>2</sup> Das Amt bestimmt, in welcher Form die Eingabe zu erfolgen hat.
 
-<sup>3</sup> Die Gesuchsfristen richten sich unter Vorbehalt abweichender Bestimmungen nach Art. 99 Abs. 1 und 2 DZV[^21].
+<sup>3</sup> Die Gesuchsfristen richten sich unter Vorbehalt abweichender Bestimmungen nach Art. 99 Abs. 1 und 2 DZV[^19].
 
 ###### § 42 Auszahlung der Beiträge
 
@@ -349,19 +335,19 @@ beschliesst:
 
 ###### § 43 Kontrollen und Verwaltungssanktionen
 
-<sup>1</sup> Die Kontrolle zur Einhaltung der Bestimmungen dieser Verordnung und allfällige Kürzungen oder Verweigerungen von Beiträgen richtet sich nach Art. 101 bis 107 DZV[^22].
+<sup>1</sup> Die Kontrolle zur Einhaltung der Bestimmungen dieser Verordnung und allfällige Kürzungen oder Verweigerungen von Beiträgen richtet sich nach Art. 101 bis 107 DZV[^20].
 
-<sup>2</sup> Die Kontrollen werden, soweit möglich, mit den öffentlich-rechtlichen Kontrollen zum Bezug der Direktzahlungen gemäss DZV und der Kontrollkoordinationsverordnung (VKKL)[^23] durchgeführt.
+<sup>2</sup> Die Kontrollen werden, soweit möglich, mit den öffentlich-rechtlichen Kontrollen zum Bezug der Direktzahlungen gemäss DZV und der Kontrollkoordinationsverordnung (VKKL)[^21] durchgeführt.
 
 ###### § 44 Rückerstattung und Verrechnung von Beiträgen
 
-<sup>1</sup> Sind Beiträge gestützt auf Art. 23 kLwG[^24] zurückzuerstatten, können diese mit allfälligen Guthaben von Direktzahlungen verrechnet werden.
+<sup>1</sup> Sind Beiträge gestützt auf Art. 23 kLwG[^22] zurückzuerstatten, können diese mit allfälligen Guthaben von Direktzahlungen verrechnet werden.
 
 # 5 Schlussbestimmung
 
 ###### § 45 Änderung der Regierungsratsverordnung
 
-<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^25] wird wie folgt geändert: …
+<sup>1</sup> Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)[^23] wird wie folgt geändert: …
 
 ###### § 46 Inkrafttreten
 
@@ -381,6 +367,9 @@ A 2015, 1518
 | 19.05.2020 | 01.01.2020 | § 5 | totalrevidiert | A 2020, 1070 |
 | 19.05.2020 | 01.01.2020 | § 6 | totalrevidiert | A 2020, 1070 |
 | 19.05.2020 | 01.01.2020 | § 7 | totalrevidiert | A 2020, 1070 |
+| 25.01.2022 | 01.01.2022 | § 5 | aufgehoben | 2022-005 |
+| 25.01.2022 | 01.01.2022 | § 6 | aufgehoben | 2022-005 |
+| 25.01.2022 | 01.01.2022 | § 7 | aufgehoben | 2022-005 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -389,8 +378,11 @@ A 2015, 1518
 | Erlass | 22.09.2015 | 01.01.2016 | Erstfassung | A 2015, 1518 |
 | § 1 Abs. 1 | 26.06.2018 | 01.08.2018 | geändert | A 2018, 1216 |
 | § 5 | 19.05.2020 | 01.01.2020 | totalrevidiert | A 2020, 1070 |
+| § 5 | 25.01.2022 | 01.01.2022 | aufgehoben | 2022-005 |
 | § 6 | 19.05.2020 | 01.01.2020 | totalrevidiert | A 2020, 1070 |
+| § 6 | 25.01.2022 | 01.01.2022 | aufgehoben | 2022-005 |
 | § 7 | 19.05.2020 | 01.01.2020 | totalrevidiert | A 2020, 1070 |
+| § 7 | 25.01.2022 | 01.01.2022 | aufgehoben | 2022-005 |
 | § 9 | 26.06.2018 | 01.08.2018 | totalrevidiert | A 2018, 1216 |
 | § 32 | 12.12.2017 | 01.01.2018 | totalrevidiert | A 2018, 14 |
 | § 32 Abs. 2 | 26.11.2019 | 01.01.2020 | geändert | A 2019, 2075 |
@@ -402,21 +394,19 @@ A 2015, 1518
 [^5]: SR 910.13
 [^6]: SR 910.13
 [^7]: SR 910.13
-[^8]: SR 910.13
-[^9]: SR 910.13
-[^10]: https://www.blw.admin.ch/blw/de/home/instrumente/direktzahlungen/landschaftsqualitaetsbeitrag.html
-[^11]: NG 821.1
-[^12]: SR 916.351.0
-[^13]: SR 916.020
-[^14]: SR 914.11
-[^15]: NG 821.1
-[^16]: SR 913.1
-[^17]: SR 211.412.110
-[^18]: NG 821.1
-[^19]: SR 910.1
-[^20]: SR 910.1
-[^21]: SR 910.13
-[^22]: SR 910.13
-[^23]: SR 910.15
-[^24]: NG 821.1
-[^25]: NG 152.11
+[^8]: https://www.blw.admin.ch/blw/de/home/instrumente/direktzahlungen/landschaftsqualitaetsbeitrag.html
+[^9]: NG 821.1
+[^10]: SR 916.351.0
+[^11]: SR 916.020
+[^12]: SR 914.11
+[^13]: NG 821.1
+[^14]: SR 913.1
+[^15]: SR 211.412.110
+[^16]: NG 821.1
+[^17]: SR 910.1
+[^18]: SR 910.1
+[^19]: SR 910.13
+[^20]: SR 910.13
+[^21]: SR 910.15
+[^22]: NG 821.1
+[^23]: NG 152.11
