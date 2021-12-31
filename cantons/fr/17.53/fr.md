@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "fr"
-version: "2018-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/6240/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/7463/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement du Tribunal cantonal sur l'information du public en matière judiciai
 
 (RTCInf)
 
-du 21.06.2012 (version entrée en vigueur le 01.03.2018)
+du 21.06.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Tribunal cantonal de l'Etat de Fribourg
 
@@ -79,7 +79,7 @@ Adopte ce qui suit:
 
 - a) la mise des arrêts à la disposition du public;
 - b) la publication sur Internet;
-- c) la publication dans la Revue fribourgeoise de jurisprudence et dans d'autres publications spécialisées;
+- c) la publication dans d'autres publications spécialisées;
 - d) le travail avec les médias;
 - e) les rapports d'activité annuels;
 - f) l'accès aux documents officiels.
@@ -188,7 +188,7 @@ Adopte ce qui suit:
 - a) par le Tribunal cantonal: tous les arrêts finaux et partiels rendus sur le fond et, exceptionnellement, les décisions préjudicielles ou incidentes ainsi que les radiations du rôle désignées par le président ou la présidente de la cour compétente; une directive interne assure la préparation et la mise en ligne uniformes des décisions;
 - b) par les autres autorités judiciaires: les jugements et autres décisions mettant fin à l'instance qui présentent un intérêt public ou juridique particulier.
 
-<sup>3</sup> Les principaux arrêts et les décisions de principe du Tribunal cantonal ainsi que les décisions des autres autorités judiciaires qui présentent un intérêt juridique particulier sont publiés dans la Revue fribourgeoise de jurisprudence et, sur demande, mis à la disposition de revues ou banques de données spécialisées.
+<sup>3</sup> …
 
 ###### Art. 17 Traitement scientifique
 
@@ -214,9 +214,9 @@ Adopte ce qui suit:
 
 ###### Art. 20
 
-<sup>1</sup> Les décisions rendues en application des articles 14 et 18 al. 2 sont sujettes à recours, dans les trente jours, directement auprès du Tribunal cantonal.
+<sup>1</sup> Les décisions rendues en application des articles 14 et 18 al. 2, y compris celles rendues en première instance par l'organe compétent du Tribunal cantonal, sont sujettes à recours dans les trente jours, auprès du Tribunal cantonal.
 
-<sup>2</sup> Les décisions rendues en première instance par l'organe compétent du Tribunal cantonal peuvent faire l'objet d'un recours, dans les trente jours, auprès du Tribunal plénier.
+<sup>2</sup> …
 
 # 6 Dispositions finales
 
@@ -244,13 +244,21 @@ Adopte ce qui suit:
 | 21.06.2012 | Acte | acte de base | 01.09.2012 | 2012_080 |
 | 26.05.2014 | Art. 22 | modifié | 01.01.2014 | 2014_055 |
 | 07.02.2018 | Art. 16 | introduit | 01.03.2018 | 2018_008 |
+| 18.11.2021 | Art. 6 al. 1, c) | modifié | 01.01.2022 | 2022_047 |
+| 18.11.2021 | Art. 16 al. 3 | abrogé | 01.01.2022 | 2022_047 |
+| 18.11.2021 | Art. 20 al. 1 | modifié | 01.01.2022 | 2022_047 |
+| 18.11.2021 | Art. 20 al. 2 | abrogé | 01.01.2022 | 2022_047 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.06.2012 | 01.09.2012 | 2012_080 |
+| Art. 6 al. 1, c) | modifié | 18.11.2021 | 01.01.2022 | 2022_047 |
 | Art. 16 | introduit | 07.02.2018 | 01.03.2018 | 2018_008 |
+| Art. 16 al. 3 | abrogé | 18.11.2021 | 01.01.2022 | 2022_047 |
+| Art. 20 al. 1 | modifié | 18.11.2021 | 01.01.2022 | 2022_047 |
+| Art. 20 al. 2 | abrogé | 18.11.2021 | 01.01.2022 | 2022_047 |
 | Art. 22 | modifié | 26.05.2014 | 01.01.2014 | 2014_055 |
 
 [^1]: Entrée en vigueur: 1<sup>er</sup> mars 2018 (ROF 2018_008).
