@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "175.210"
 title: "Verordnung über die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell"
 lang: "de"
-version: "2007-10-22"
-source: "https://www.lexfind.ch/tolv/1891/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/710"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Verordnung über die Grenzen der Bezirke,
 der Schul- und Kirchgemeinden sowie der
 Feuerschaugemeinde Appenzell
-vom 22. Oktober 2007 (Stand 22. Oktober 2007)
+vom 22. Oktober 2007 (Stand 1. Januar 2022)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 2 der Kantonsverfassung vom 24. Wintermonat
 1872,
@@ -27,7 +27,7 @@ die Grenzbeschriebe der Bezirke des inneren Landesteils vom 29. November 1920, �
 1921, über Grenzbeschriebe der Kirchgemeinden vom 13. September 1921
 und über den Grenzbeschrieb der Feuerschaugemeinde Appenzell vom
 29. November 1962 auf einem elektronischen Datenträger, welcher beim
-Vermessungsamt Appenzell I.Rh. hinterlegt ist und in geeigneter Form publiziert wird, festgehalten.
+kantonalen Amt für Geoinformation hinterlegt ist und in geeigneter Form publiziert wird, festgehalten. *
 1
 
 Änderungen an den Hoheitsgrenzen bedürfen eines Beschlusses des
@@ -74,6 +74,26 @@ Erstfassung
 
 -
 
+25.10.2021
+
+01.01.2022
+
+Art. 1 Abs. 1
+
+geändert
+
+2021-37
+
+25.10.2021
+
+01.01.2022
+
+Anhang Planbeilage 1
+
+Inhalt geändert
+
+2021-37
+
 2
 
 175.210
@@ -101,6 +121,26 @@ Erstfassung
 
 -
 
+Art. 1 Abs. 1
+
+25.10.2021
+
+01.01.2022
+
+geändert
+
+2021-37
+
+Anhang Planbeilage 1
+
+25.10.2021
+
+01.01.2022
+
+Inhalt geändert
+
+2021-37
+
 3
 
 Planbeilage: Hoheitsgrenzen
@@ -108,14 +148,11 @@ Schulgemeinden
 
 Legende
 
-Stand: Dezember
-2017
-Januar 2018
+Stand: 1. Januar 2022
 
 Appenzell
 Meistersrüte
 Schwende
-Steinegg
 
 §
 0
@@ -132,10 +169,10 @@ Steinegg
 
 Kilometer
 
+Steinegg
 Brülisau
 Eggerstanden
-Schlatt
-Haslen
+Schlatt-Haslen
 Gonten
 Vom Bezirk Oberegg aufgenommen
 
