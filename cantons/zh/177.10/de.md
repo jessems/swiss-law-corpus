@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Personalgesetz"
 lang: "de"
-version: "2015-05-01"
-source: "https://zh.odat.ch/cc/177.10-089.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/177.10-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -534,11 +534,27 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Rechte und Freiheiten
 
 <sup>3</sup> Mit der Durchführung einer vertrauensärztlichen Untersuchung aus dienstrechtlichen Gründen kann die zuständige Vorsorgeeinrichtung oder eine andere Stelle schriftlich beauftragt werden.[^4]
 
-# IV. Schlussbestimmungen
+# IV. Administrativuntersuchung[^16]
+
+###### § 55a[^16] Mitwirkungspflicht
+
+Die in eine Administrativuntersuchung einbezogenen Angestellten sind verpflichtet, an der Abklärung des Sachverhalts persönlich mitzuwirken. Die Mitwirkungspflicht entfällt, wenn sie sich dadurch strafrechtlich belasten würden.
+
+###### § 55b[^16] Mitteilungspflichten der Strafbehörden
+
+<sup>1</sup> Strafverfolgungsbehörden teilen den Behörden gemäss § 4 die Eröffnung einer Strafuntersuchung gegen Angestellte mit, wenn diese verdächtigt werden, ein Verbrechen oder Vergehen verübt zu haben,
+
+- a. bei Ausübung ihrer Tätigkeit,
+- b. mit dem der Kanton geschädigt werden kann,
+- c. das mit ihrer Tätigkeit nicht vereinbar erscheint, insbesondere weil es das Ansehen des Arbeitgebers oder das Vertrauen in die ordnungsgemässe Erfüllung öffentlicher Aufgaben erheblich beeinträchtigt.
+
+<sup>2</sup> Strafverfolgungsbehörden und Gerichte stellen den Behörden den rechtskräftigen Entscheid zu.
+
+# V.[^17] Schlussbestimmungen
 
 ###### § 56 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, 17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.[^16]
+<sup>1</sup> Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, 17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.[^18]
 
 <sup>2</sup> Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
 
@@ -558,13 +574,13 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Rechte und Freiheiten
 
 ###### § 58 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^17]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^19]
 
 ###### § 59 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^18].
+<sup>2</sup> Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^20].
 
 [^1]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
 [^2]: OS 54, 752.
@@ -581,8 +597,10 @@ Die nachstehenden Gesetze werden wie folgt geändert: . . .[^17]
 [^13]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 302).
 [^14]: LS 170.4.
 [^15]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^16]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
-[^17]: Text siehe OS 54, 765.
-[^18]: In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^19]: LS 177.21.
-[^20]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
+[^16]: Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^17]: Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^18]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
+[^19]: Text siehe OS 54, 765.
+[^20]: In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^21]: LS 177.21.
+[^22]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
