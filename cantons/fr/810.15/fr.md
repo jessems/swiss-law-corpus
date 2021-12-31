@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/25967/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.15
 Ordonnance sur les études d'impact sur l'environnement et
 les procédures décisives (OEIEP)
-du 02.07.2002 (version entrée en vigueur le 01.04.2019)
+du 02.07.2002 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement;
@@ -130,8 +130,8 @@ l'avant-projet (art. 18a et 18b de la loi sur les améliorations foncières).
 2
 La Direction des institutions, de l'agriculture et des forêts est l'autorité compétente.
 3
-Le Service de l'agriculture est le service de coordination pour les projets de
-type 80.1 de l'annexe OEIE.
+Grangeneuve est considéré comme service de coordination pour les projets
+de type 80.1 de l'annexe OEIE.
 4
 Le Service des forêts et de la nature est le service de coordination pour les
 projets de type 80.2 de l'annexe OEIE.
@@ -279,13 +279,12 @@ Annexe 3:
 
 Annexe 4:
 
-Installations soumises à l’EIE pour lesquelles la procédure décisive dépend de la loi du 2 décembre 2008 sur l’aménagement
+Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 2 décembre 2008 sur l'aménagement
 du territoire et les constructions (art. 5)
-Installations soumises à l’EIE pour lesquelles la procédure décisive dépend de la loi du 15 décembre 1967 sur les routes (art.
+Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 15 décembre 1967 sur les routes (art.
 6)
-Installations soumises à l’EIE pour lesquelles la procédure décisive dépend de la loi du 30 mai 1990 sur les améliorations
-foncières (art. 7)
-Installations soumises à l’EIE pour lesquelles la procédure décisive dépend de la loi du 4 février 1972 sur le domaine public
+Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 30 mai 1990 sur les améliorations foncières (art. 7)
+Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 4 février 1972 sur le domaine public
 (art. 5a)
 
 6
@@ -358,6 +357,7 @@ Annexe 1
 27.02.2018
 27.02.2018
 02.04.2019
+14.12.2021
 
 Annexe 2
 Annexe 3
@@ -373,6 +373,7 @@ Annexe 1
 Annexe 2
 Annexe 4
 Art. 7 al. 4
+Art. 7 al. 3
 
 Type de
 modification
@@ -411,6 +412,7 @@ modifié
 contenu modifié
 contenu modifié
 introduit
+modifié
 modifié
 
 Entrée en
@@ -454,6 +456,7 @@ Source (ROF depuis 2002)
 01.03.2018
 01.03.2018
 01.04.2019
+01.01.2022
 
 2010_041
 2010_041
@@ -469,13 +472,13 @@ Source (ROF depuis 2002)
 2018_014
 2018_014
 2019_023
+2021_186
 
 Entrée en
 vigueur
 01.07.2002
 01.01.2010
 01.03.2018
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -507,12 +510,10 @@ Elément touché
 Acte
 Préambule
 Préambule
-Art. 3
 
 Type de
 modification
 acte de base
-modifié
 modifié
 modifié
 
@@ -520,19 +521,18 @@ Adoption
 02.07.2002
 15.03.2010
 27.02.2018
-14.11.2002
 
 7
 
 2002_077
 2010_041
 2018_014
-2002_120
 
 810.15
 
 Etudes d'impact sur l'environnement – O
 Elément touché
+Art. 3
 Art. 3
 Art. 3
 Art. 3
@@ -545,6 +545,7 @@ Art. 5a
 Art. 6
 Art. 7
 Art. 7
+Art. 7 al. 3
 Art. 7 al. 4
 Art. 8
 Art. 8
@@ -576,7 +577,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -605,6 +608,7 @@ Adoption
 
 Source (ROF depuis 2002)
 
+14.11.2002
 01.12.2009
 15.03.2010
 27.02.2018
@@ -617,6 +621,7 @@ Source (ROF depuis 2002)
 14.11.2002
 14.11.2002
 27.03.2007
+14.12.2021
 02.04.2019
 14.11.2002
 27.02.2018
@@ -635,6 +640,7 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.01.2003
 01.01.2010
 01.01.2010
 01.03.2018
@@ -647,6 +653,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.03.2007
+01.01.2022
 01.04.2019
 01.01.2003
 01.03.2018
@@ -683,6 +690,7 @@ vigueur
 
 8
 
+2002_120
 2009_133
 2010_041
 2018_014
@@ -695,6 +703,7 @@ vigueur
 2002_120
 2002_120
 2007_044
+2021_186
 2019_023
 2002_120
 2018_014

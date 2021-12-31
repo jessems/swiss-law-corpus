@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/25967/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.15
 Verordnung über die Umweltverträglichkeitsprüfungen und
 die massgeblichen Verfahren (UVPVV)
-vom 02.07.2002 (Fassung in Kraft getreten am 01.04.2019)
+vom 02.07.2002 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
@@ -131,7 +131,8 @@ Verfahren (Art. 18a und 18b des Gesetzes über die Bodenverbesserungen).
 2
 Die Direktion der Institutionen und der Land- und Forstwirtschaft ist die zuständige Behörde.
 3
-Das Amt für Landwirtschaft ist die Koordinationsbehörde für Projekte gemäss Ziffer 80.1 des UVPV-Anhangs.
+Grangeneuve ist die Koordinationsbehörde für Projekte gemäss Ziffer 80.1
+des UVPV-Anhangs.
 4
 Das Amt für Wald und Natur ist die Koordinationsbehörde für Projekte gemäss Ziffer 80.2 des UVPV-Anhangs.
 Art. 8
@@ -351,6 +352,7 @@ Anhang 1
 27.02.2018
 27.02.2018
 02.04.2019
+14.12.2021
 
 Anhang 2
 Anhang 3
@@ -366,6 +368,7 @@ Anhang 1
 Anhang 2
 Anhang 4
 Art. 7 Abs. 4
+Art. 7 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -403,6 +406,7 @@ geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
 geändert
 
 Inkrafttreten
@@ -467,6 +471,7 @@ Quelle (ASF seit 2002)
 01.03.2018
 01.03.2018
 01.04.2019
+01.01.2022
 
 2010_041
 2010_041
@@ -482,13 +487,13 @@ Quelle (ASF seit 2002)
 2018_014
 2018_014
 2019_023
+2021_186
 
 Inkrafttreten
 01.07.2002
 01.01.2010
 01.03.2018
 01.01.2003
-01.01.2010
 01.01.2010
 
 Quelle (ASF seit 2002)
@@ -497,7 +502,6 @@ Quelle (ASF seit 2002)
 2018_014
 2002_120
 2009_133
-2010_041
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -506,11 +510,9 @@ Ingress
 Ingress
 Art. 3
 Art. 3
-Art. 3
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 geändert
@@ -522,7 +524,6 @@ Beschluss
 27.02.2018
 14.11.2002
 01.12.2009
-15.03.2010
 
 7
 
@@ -530,6 +531,7 @@ Beschluss
 
 Umweltverträglichkeitsprüfungen – V
 Berührtes Element
+Art. 3
 Art. 3
 Art. 4
 Art. 5
@@ -540,6 +542,7 @@ Art. 5a
 Art. 6
 Art. 7
 Art. 7
+Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 8
 Art. 8
@@ -568,7 +571,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -594,6 +599,7 @@ Inhalt geändert
 eingefügt
 
 Beschluss
+15.03.2010
 27.02.2018
 14.11.2002
 14.11.2002
@@ -604,6 +610,7 @@ Beschluss
 14.11.2002
 14.11.2002
 27.03.2007
+14.12.2021
 02.04.2019
 14.11.2002
 27.02.2018
@@ -621,6 +628,7 @@ Beschluss
 15.03.2010
 
 Inkrafttreten
+01.01.2010
 01.03.2018
 01.01.2003
 01.01.2003
@@ -631,6 +639,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.03.2007
+01.01.2022
 01.04.2019
 01.01.2003
 01.03.2018
@@ -648,6 +657,7 @@ Inkrafttreten
 01.01.2010
 
 Quelle (ASF seit 2002)
+2010_041
 2018_014
 2002_120
 2002_120
@@ -658,6 +668,7 @@ Quelle (ASF seit 2002)
 2002_120
 2002_120
 2007_044
+2021_186
 2019_023
 2002_120
 2018_014
