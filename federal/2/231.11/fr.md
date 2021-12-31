@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Ordonnance du 26 avril 1993 sur le droit d'auteur et les droits voisins (Ordonnance sur le droit d'auteur, ODAu)"
 short: "ODAu"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20220101-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le droit d’auteur et les droits voisins
 
 (Ordonnance sur le droit d’auteur, ODAu)
 
-du 26 avril 1993 (Etat le 1<sup>er</sup> janvier 2018)
+du 26 avril 1993 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 39*b*, 55, al. 2, et 78 de la loi du 9 octobre 1992 sur le droit d’auteur (LDA)[^1],<br>vu l’art. 2, al. 2, de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut Fédéral de la Propriété Intellectuelle[^2],<br>vu l’art. 46*a* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^3],[^4]
+vu les art. 39*b*, 55, al. 2, et 78 de la loi du 9 octobre 1992 sur le droit d’auteur (LDA)[^1], <br>vu l’art. 2, al. 2, de la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut Fédéral de la Propriété Intellectuelle[^2], <br>vu l’art. 46*a* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^3],[^4]
 
 arrête:
 
@@ -163,7 +163,7 @@ Les débours de la Commission arbitrale sont facturés séparément. Ils compren
 
 <sup>3</sup> Dans les cas où cela paraît justifié, la Commission arbitrale peut astreindre les associations représentatives des utilisateurs participant à la procédure au paiement d’une partie des frais.
 
-###### Art. 16c Echéance
+###### Art. 16c Échéance
 
 Les taxes et les débours sont exigibles dès la notification de la décision motivée par écrit.
 
@@ -218,17 +218,17 @@ L’utilisation licite d’un logiciel en vertu de l’art. 12, al. 2, LDA compr
 
 ###### Art. 17a[^23]
 
-# Chapitre 3 Intervention de l’Administration des douanes
+# Chapitre 3 Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^24]
 
-###### Art. 18[^24] Domaine d’application
+###### Art. 18[^25] Domaine d’application
 
-L’Administration des douanes est habilitée à intervenir en cas d’introduction sur le territoire douanier suisse et de sortie dudit territoire de produits lorsqu’il y a lieu de soupçonner que la mise en circulation de ces produits contrevient à la législation suisse régissant le droit d’auteur ou les droits voisins.
+L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à intervenir en cas d’introduction sur le territoire douanier suisse et de sortie dudit territoire de produits lorsqu’il y a lieu de soupçonner que la mise en circulation de ces produits contrevient à la législation suisse régissant le droit d’auteur ou les droits voisins.
 
 ###### Art. 19 Demande d’intervention
 
-<sup>1</sup> Le titulaire des droits d’auteur ou des droits voisins, ou le preneur de licence ayant qualité pour agir (requérant) doit présenter la demande d’intervention à la Direction générale des douanes.[^25]
+<sup>1</sup> Le titulaire des droits d’auteur ou des droits voisins, ou le preneur de licence ayant qualité pour agir (requérant) doit présenter la demande d’intervention à la Direction générale des douanes.[^26]
 
-<sup>1bis</sup> La Direction générale des douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^26]
+<sup>1bis</sup> La Direction générale des douanes douanes rend sa décision sur la demande au plus tard 40 jours après réception de l’intégralité des pièces justificatives.[^27]
 
 <sup>2</sup> La demande est valable deux ans à moins qu’elle ait été déposée pour une période plus courte. Elle peut être renouvelée.
 
@@ -236,45 +236,45 @@ L’Administration des douanes est habilitée à intervenir en cas d’introduct
 
 <sup>1</sup> Lorsque le bureau de douane retient des produits, il en assume la garde moyennant le paiement d’une taxe ou confie cette tâche à un tiers aux frais du requérant.
 
-<sup>2</sup> Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du propriétaire, une description précise et la quantité des produits retenus ainsi que le nom de l’expéditeur en Suisse ou à l’étranger desdits produits.[^27]
+<sup>2</sup> Il transmet au requérant le nom et l’adresse du déclarant, du possesseur ou du propriétaire, une description précise et la quantité des produits retenus ainsi que le nom de l’expéditeur en Suisse ou à l’étranger desdits produits.[^28]
 
-<sup>3</sup> Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2<sup>bis</sup>[^28], LDA, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les produits sont immédiatement libérés.[^29]
+<sup>3</sup> Lorsqu’il est établi, avant l’échéance des délais prévus à l’art. 77, al. 2 et 2<sup>bis</sup>[^29], LDA, que le requérant n’est pas à même d’obtenir des mesures provisionnelles, les produits sont immédiatement libérés.[^30]
 
-###### Art. 20a[^30] Echantillons
+###### Art. 20a[^31] Échantillons
 
-<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou l’inspection des produits retenus. Au lieu d’échantillons, l’Administration des douanes peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
+<sup>1</sup> Le requérant peut présenter une demande pour solliciter la remise ou l’envoi d’échantillons à des fins d’examen ou l’inspection des produits retenus. Au lieu d’échantillons, l’OFDF peut aussi lui remettre des photographies desdits produits si elles lui permettent d’effectuer cet examen.
 
 <sup>2</sup> Le requérant peut présenter cette demande à la Direction générale des douanes en même temps que la demande d’intervention ou, pendant la rétention des produits, directement au bureau de douane qui retient les produits.
 
-###### Art. 20b[^31] Protection des secrets de fabrication et d’affaires
+###### Art. 20b[^32] Protection des secrets de fabrication et d’affaires
 
-<sup>1</sup> L’Administration des douanes informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Elle lui impartit un délai raisonnable pour présenter cette demande.
+<sup>1</sup> L’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité de refuser le prélèvement d’échantillons sur présentation d’une demande motivée. Il lui impartit un délai raisonnable pour présenter cette demande.
 
-<sup>2</sup> Si l’Administration des douanes autorise le requérant à inspecter les produits retenus, elle tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
+<sup>2</sup> Si l’OFDF autorise le requérant à inspecter les produits retenus, il tient compte, pour fixer le moment de l’inspection, de manière appropriée des intérêts du requérant, d’une part, et de ceux du déclarant, du possesseur ou du propriétaire, d’autre part.
 
-###### Art. 20c[^32] Conservation des moyens de preuve en cas de destruction des produits
+###### Art. 20c[^33] Conservation des moyens de preuve en cas de destruction des produits
 
-<sup>1</sup> L’Administration des douanes conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 77, al. 1, LDA. Après expiration de ce délai, elle invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’Administration des douanes détruit les échantillons.
+<sup>1</sup> L’OFDF conserve les échantillons prélevés durant un an à compter de la communication adressée au déclarant, au possesseur ou au propriétaire conformément à l’art. 77, al. 1, LDA. Après expiration de ce délai, il invite le déclarant, le possesseur ou le propriétaire à reprendre possession des échantillons ou à supporter les frais pour la poursuite de leur conservation. Si le déclarant, le possesseur ou le propriétaire ne donne pas suite à cette invitation ou s’il ne fait pas connaître sa décision dans les 30 jours, l’OFDF détruit les échantillons.
 
-<sup>2</sup> Au lieu de prélever des échantillons, l’Administration des douanes peut faire des photographies des produits détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
+<sup>2</sup> Au lieu de prélever des échantillons, l’OFDF peut faire des photographies des produits détruits pour autant que cette mesure permette de garantir la conservation des moyens de preuve.
 
-###### Art. 21[^33] Emoluments
+###### Art. 21[^34] Émoluments
 
-Les émoluments perçus pour l’intervention de l’Administration des douanes sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^34].
+Les émoluments perçus pour l’intervention de l’OFDF sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’ Office fédéral de la douane et de la sécurité des frontières[^35].
 
 # Chapitre 4 …
 
-###### Art. 21a à 21f[^35]
+###### Art. 21a à 21f[^36]
 
-# Chapitre 5[^36] Dispositions finales
+# Chapitre 5[^37] Dispositions finales
 
 ###### Art. 22 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-- a. le règlement d’exécution du 7 février 1941 de la loi fédérale concernant la perception de droits d’auteur[^37];
-- b. l’ordonnance du DFJP du 8 avril 1982 concernant l’octroi d’autorisations pour la perception de droits d’auteur[^38];
-- c. le règlement du 22 mai 1958 de la Commission arbitrale fédérale en matière de perception de droits d’auteur[^39].
+- a. le règlement d’exécution du 7 février 1941 de la loi fédérale concernant la perception de droits d’auteur[^38];
+- b. l’ordonnance du DFJP du 8 avril 1982 concernant l’octroi d’autorisations pour la perception de droits d’auteur[^39];
+- c. le règlement du 22 mai 1958 de la Commission arbitrale fédérale en matière de perception de droits d’auteur[^40].
 
 ###### Art. 23 Entrée en vigueur
 
@@ -303,19 +303,20 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1993.
 [^21]: Abrogés par le ch. I de l’O du 29 sept. 2017, avec effet au 1er janv. 2018 (RO 2017 6213).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6213).
 [^23]: Introduit par le ch. 3 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés (RO 2003 4501). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^25]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^26]: Introduit par le ch. I 1 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
-[^27]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^28]: Actuellement «al.2 et 3»
-[^29]: Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juil. 1995 (RO 1995 1778).
-[^30]: Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
+[^24]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^25]: Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
+[^26]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
+[^27]: Introduit par le ch. I 1 de l’O du 6 juin 2014 sur la fixation de délais d’ordre dans le domaine de l’Administration fédérale des douanes, en vigueur depuis le 1er sept. 2014 (RO 2014 2051).
+[^28]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
+[^29]: Actuellement «al.2 et 3»
+[^30]: Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juil. 1995 (RO 1995 1778).
 [^31]: Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
 [^32]: Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^33]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
-[^34]: RS 631.035
-[^35]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
-[^36]: Anciennement chap. 4.
-[^37]: [RS 2 827; RO 1956 1802,1978 1692,1982 523]
-[^38]: [RO 1982 525]
-[^39]: [RO 1958 279]
+[^33]: Introduit par le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
+[^34]: Nouvelle teneur selon le ch. 1 de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2541).
+[^35]: RS 631.035
+[^36]: Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5152). Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2427).
+[^37]: Anciennement chap. 4.
+[^38]: [RS 2 827; RO 1956 1802,1978 1692,1982 523]
+[^39]: [RO 1982 525]
+[^40]: [RO 1958 279]
