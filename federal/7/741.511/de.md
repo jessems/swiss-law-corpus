@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2019-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20190205/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20190205-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Typengenehmigung von <br>Strassenfahrzeugen
 
 (TGV)
 
-vom 19. Juni 1995 (Stand am 5. Februar 2019)
+vom 19. Juni 1995 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -524,7 +524,7 @@ Anhang 3
 | 1.1 | die administrative Verarbeitung der Unterlagen | 200.–– |
 | 1.2 | die Erteilung der Typengenehmigung bzw. des Datenblattes | 100.–– |
 | 1.3 | Zusatzkarte, Ergänzungen, Nachträge und Korrekturen | 200.–– |
-| 2 | … |  |
+| 2 | ... |  |
 | 3 | Zusatzgebühren für die Typengenehmigung von Fahrzeugen und Fahrgestellen |  |
 |  | Die Zusatzgebühr beträgt je immatrikuliertes Fahrzeug: |  |
 | 3.1 | Motorwagen | 5.50 |
@@ -544,19 +544,6 @@ Anhang 3
 |  | Die Gebühr beträgt für: |  |
 | 6.1 | Konformitätsüberprüfungen von bis zu 4 Stunden Zeitaufwand, pauschal | <br> 500. — |
 | 6.2 | jede weitere angebrochene Arbeitsstunde | 100. — |
-| 7 | … |  |
-| 8 | Übrige Gebühren |  |
-|  | Die Gebühr beträgt für: |  |
-| 8.1 | … |  |
-| 8.2 | Abgabe von Emissions- und Treibstoffverbrauchsdaten auf Liste oder EDV-Trägern |  |
-|  | Pro Liste oder Träger je nach Datenumfang | 20.— <br>bis 100.— |
-| 8.3 | Typengenehmigungsdaten CD-ROM |  |
-|  | Grundgebühr für das Vorbereiten einer kundenspezifischen Datenbank | Nach <br>Zeitaufwand |
-|  |  | Franken |
-|  | Grundgebühr pro CD (inbegriffen max. drei Datenbank-Module), je nach Datenumfang | 120. — bis 180. — |
-|  | jedes weitere Datenbank-Modul, je nach Datenumfang | 40. — <br>bis 60. — |
-| 8.4 | Abgabe von Datensätzen zu den in der Schweiz in Handel gebrachten Fahrzeugtypen an eine kantonale Behörde, pro Jahr (inkl. 6 Updates) | 150.— |
-| 8.5 | Spezielle Auswertungen auf Listen oder Datenträgern | Nach <br>Zeitaufwand |
 
 Anhang 4
 

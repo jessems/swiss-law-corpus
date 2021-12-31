@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2019-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20190205/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20190205-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’approvazione del tipo <br>di veicoli stradali
 
 (OATV)
 
-del 19 giugno 1995 (Stato 5 febbraio 2019) (Stato 5 febbraio 2019)
+del 19 giugno 1995 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -542,19 +542,6 @@ Allegato 3
 | 6 | Emolumenti per l’esame della conformità |  |
 |  | L’emolumento ammonta a: |  |
 | 6.1 | Forfait per esami della conformità della durata fino a 4 ore | 500.– |
-| 7 | … |  |
-| 8 | Altri emolumenti |  |
-|  | L’emolumento ammonta a: |  |
-| 8.1 | … |  |
-| 8.2 | Consegna di dati d’emissione e di consumo di carburante su lista o supporto informatico |  |
-|  | Per lista o supporto di dati, in funzione del loro volume | da 20.– a 100.– |
-| 8.3 |  |  |
-|  | Emolumento di base per l’allestimento di una banca dati specifica del cliente | In funzione del tempo impiegato |
-|  | Emolumento di base per CD (inclusi al massimo tre moduli di banche dati), in funzione del volume dei dati | da 120.– a 180.– |
-|  | Per ogni ulteriore modulo di banca dati, in funzione del volume dei dati | da 40.– a 60.– |
-|  |  | Fr. |
-| 8.4 | Consegna a un’autorità cantonale di dati relativi ai tipi di veicoli messi in commercio in Svizzera, per anno (incl. 6 aggiornamenti) | 150.– |
-| 8.5 | Elaborazioni speciali su liste o supporti di dati | In funzione del tempo impiegato |
 
 Allegato 4
 

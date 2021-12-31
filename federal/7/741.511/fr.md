@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2019-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20190205/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20190205-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réception par type des véhicules routiers
 
 (ORT)
 
-du 19 juin 1995 (Etat le 5 février 2019)
+du 19 juin 1995 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -38,7 +38,7 @@ Au sens de la présente ordonnance, on entend par:
 
 - a.[^5] type: l’échantillon sur lequel se fonde la réception de véhicules, de châssis, de systèmes de véhicules, de composants de véhicules, d’objets d’équipement ou de dispositifs de protection fabriqués en série; un type peut être divisé en variantes et en versions;
 - b. réception par type: l’attestation officielle selon laquelle un type est conforme aux exigences techniques requises en la matière et se prête à l’usage auquel il est destiné;
-- c. réception générale-UE[^6]: la réception par type d’un véhicule, délivrée par une autorité d’un Etat membre de l’UE, conformément au droit de l’UE;
+- c. réception générale-UE[^6]: la réception par type d’un véhicule, délivrée par une autorité d’un État membre de l’UE, conformément au droit de l’UE;
 - d. réception partielle-UE ou CEE-ONU[^7]: la réception par type d’un système de véhicule, d’un composant de véhicule, d’un objet d’équipement ou d’un dispositif de protection délivrée par une autorité, conformément au droit de l’UE ou de la CEE-ONU;
 - e. certificat de conformité de l’UE: la confirmation établie par le constructeur, selon laquelle un véhicule déterminé est en tous points conforme à la réception générale-UE;
 - f.[^8] déclaration de conformité: la déclaration écrite du constructeur, selon laquelle un composant de véhicule, un système de véhicule, un objet d’équipement ou un dispositif de protection satisfait aux exigences techniques spécifiques requises pour l’admission en Suisse;
@@ -71,9 +71,9 @@ Une fiche de données est délivrée en lieu et place d’une réception par typ
 
 <sup>1</sup> Les véhicules et châssis importés pour un usage personnel sont dispensés de la réception par type et peuvent être annoncés directement à l’autorité cantonale d’immatriculation.[^17]
 
-<sup>1bis</sup> …[^18]
+<sup>1bis</sup> ...[^18]
 
-<sup>2</sup> …[^19]
+<sup>2</sup> ...[^19]
 
 <sup>3</sup> En ce qui concerne les constructeurs suisses, sont dispensés de la réception par type, par année, cinq véhicules ou châssis du même type, au maximum, de la même variante ou de la même version émanant de leur propre production.[^20]
 
@@ -154,13 +154,13 @@ La réception par type est délivrée si le type de véhicule présente toutes l
 
 La déclaration de conformité est reconnue lorsque:
 
-- a.[^36] le constructeur dispose de l’infrastructure nécessaire à l’exécution de l’expertise ou qu’il confie cette tâche à un organe d’expertise agréé ou désigné par l’autorité compétente de l’Etat concerné;
+- a.[^36] le constructeur dispose de l’infrastructure nécessaire à l’exécution de l’expertise ou qu’il confie cette tâche à un organe d’expertise agréé ou désigné par l’autorité compétente de l’État concerné;
 - b.[^37] le constructeur effectue un contrôle systématique de qualité dans l’entreprise (attesté p. ex. par un certificat de qualité ISO 9001, resp. EN 29001) et
 - c. l’office fédéral a accès aux données et aux résultats des expertises.
 
 ###### Art. 15 Réception selon le droit étranger ou international
 
-Des réceptions délivrées par des Etats étrangers selon le droit national ou international sont reconnues lorsque les prescriptions appliquées sont équivalentes aux prescriptions suisses[^38]. Le requérant doit en apporter la preuve lors de l’inscription.
+Des réceptions délivrées par des États étrangers selon le droit national ou international sont reconnues lorsque les prescriptions appliquées sont équivalentes aux prescriptions suisses[^38]. Le requérant doit en apporter la preuve lors de l’inscription.
 
 ###### Art. 16 Demande[^39]
 
@@ -204,7 +204,7 @@ Les prescriptions et les documents relatifs aux expertises se fondent sur l’or
 
 <sup>2</sup> Il est responsable de l’état de l’objet à expertiser quant à sa conformité à la série de fabrication et à la sécurité de fonctionnement et, si la formule d’inscription le précise, également de l’arrimage sûr du chargement.
 
-<sup>3</sup> Les véhicules, les châssis et les systèmes de véhicules seront présentés par une personne capable de fournir des renseignements sur leurs caractéristiques techniques et sur l’équipement. …[^54]
+<sup>3</sup> Les véhicules, les châssis et les systèmes de véhicules seront présentés par une personne capable de fournir des renseignements sur leurs caractéristiques techniques et sur l’équipement. ...[^54]
 
 ###### Art. 21[^55] Lieu de l’expertise technique
 
@@ -214,7 +214,7 @@ L’organe d’expertise détermine le lieu de l’expertise. Dans la mesure où
 
 ###### Art. 23 Exécution de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection
 
-<sup>1</sup> A l’occasion de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection, l’organe d’expertise peut conserver un modèle comme pièce justificative ou élément de comparaison.
+<sup>1</sup> À l’occasion de l’expertise technique de composants de véhicules, d’objets d’équipement et de dispositifs de protection, l’organe d’expertise peut conserver un modèle comme pièce justificative ou élément de comparaison.
 
 <sup>2</sup> Aucune indemnité ne peut être requise pour des objets endommagés ou devenus inutilisables lors de l’expertise technique. Sur demande, les objets seront restitués au requérant.
 
@@ -317,7 +317,7 @@ L’office fédéral peut interdire la mise sur le marché de véhicules, de com
 
 Si l’office fédéral constate qu’un type réceptionné ne présente pas toutes les garanties de sécurité, il peut ordonner un rappel ou, dans des cas graves, une interdiction de vente.
 
-# Chapitre 4 Emoluments
+# Chapitre 4 Émoluments
 
 ###### Art. 32[^75] Champ d’application
 
@@ -346,9 +346,9 @@ Lorsque des circonstances particulières le justifient, l’office fédéral peu
 L’office fédéral peut majorer l’émolument, selon le tarif de l’annexe 3, de 50 % au plus, notamment lorsque:
 
 - a.[^77] à la demande dûment motivée du requérant, les actes sont traités exceptionnellement à titre prioritaire;
-- b.[^78] …
+- b.[^78] ...
 - c. le temps consacré au traitement administratif des documents est particulièrement élevé;
-- d.[^79] …
+- d.[^79] ...
 
 ###### Art. 38 Débours
 
@@ -370,9 +370,9 @@ L’office fédéral peut, pour des raisons importantes, réduire ou remettre le
 
 ###### Art. 40 Décision
 
-A la demande de l’assujetti, l’émolument fera l’objet d’une décision formelle.
+À la demande de l’assujetti, l’émolument fera l’objet d’une décision formelle.
 
-###### Art. 41 Echéance
+###### Art. 41 Échéance
 
 <sup>1</sup>
 
@@ -393,7 +393,7 @@ L’émolument est échu:
 
 ###### Art. 43[^82]
 
-###### Art. 44 …[^83]
+###### Art. 44 ...[^83]
 
 Est punie de l’amende, pour autant qu’aucune autre disposition pénale plus sévère ne soit applicable, toute personne qui:[^84]
 
@@ -515,9 +515,9 @@ Annexe 3
 
 (art. 32)
 
-# Emoluments
+# Émoluments
 
-## 1 Emoluments pour la réception par type de véhicules et de châssis
+## 1 Émoluments pour la réception par type de véhicules et de châssis
 
 L’émolument est fixé comme il suit:
 
@@ -527,9 +527,9 @@ L’émolument est fixé comme il suit:
 | 1.2 Pour la délivrance de la réception par type ou de la fiche de données | 100.– |
 | 1.3 Pour une fiche supplémentaire, des compléments, adjonctions et corrections | 200.– |
 
-## 2 …
+## 2 ...
 
-## 3 Emoluments additionnels pour la réception par type de véhicules et de châssis
+## 3 Émoluments additionnels pour la réception par type de véhicules et de châssis
 
 Pour chaque véhicule immatriculé, l’émolument additionnel est fixé comme il suit:
 
@@ -539,7 +539,7 @@ Pour chaque véhicule immatriculé, l’émolument additionnel est fixé comme i
 | 3.3 Pour les cyclomoteurs et les véhicules qui leur sont assimilés | 1.50 |
 | Le justificatif du paiement de l’émolument additionnel perçu pour les véhicules automobiles et les remorques est un timbre de contrôle que le titulaire de la réception par type (selon l’annexe 1, ch. 1.1) doit coller sur les rapports d’expertise des véhicules. Les rapports d’expertise qui n’en sont pas munis sont renvoyés. Dans le cas de réceptions par type délivrées volontairement, il n’est pas nécessaire de coller un timbre de contrôle sur le rapport d’expertise.L’émolument additionnel pour les cyclomoteurs et les véhicules qui leur sont assimilés est perçu par l’organe de réception auprès du titulaire de la réception par type, conformément à des listes ad hoc (art. 92, al. 4, OAC[^92]). L’office fédéral peut consulter la déclaration de douane. |  |
 
-## 4 Emoluments pour la réception par type de composants et de systèmes de véhicules, d’objets d’équipement et de dispositifs de protection
+## 4 Émoluments pour la réception par type de composants et de systèmes de véhicules, d’objets d’équipement et de dispositifs de protection
 
 L’émolument est fixé comme il suit:
 
@@ -547,13 +547,13 @@ L’émolument est fixé comme il suit:
 |---|---|
 | 4.1 Pour les réceptions par type ayant une validité nationale | 100.– |
 | 4.2 Pour les réceptions par type ayant une validité internationale | 300.– |
-| 4.3 Elaboration, parallèlement à la réception par type, d’une fiche de données pour les dispositifs silencieux d’échappement de remplacement et les catalyseurs de remplacement avec une évaluation de conformité, une attestation de conformité ou une réception équivalente selon la loi suisse pour la saisie,pour chaque réception par type | 50.– |
+| 4.3 Élaboration, parallèlement à la réception par type, d’une fiche de données pour les dispositifs silencieux d’échappement de remplacement et les catalyseurs de remplacement avec une évaluation de conformité, une attestation de conformité ou une réception équivalente selon la loi suisse pour la saisie,pour chaque réception par type | 50.– |
 
-## 5 Emoluments en fonction du temps consacré
+## 5 Émoluments en fonction du temps consacré
 
 Pour l’expertise administrative des documents, l’émolument varie entre 70 et 120 francs par heure de travail. Il dépend de l’ampleur et de la difficulté du travail et s’applique aux prestations qui ne correspondent pas à l’étendue ordinaire de l’expertise.
 
-## 6 Emoluments pour la vérification de conformité
+## 6 Émoluments pour la vérification de conformité
 
 L’émolument est fixé comme il suit:
 
@@ -561,22 +561,6 @@ L’émolument est fixé comme il suit:
 |---|---|
 | 6.1 Forfait pour la vérification de conformité, pour une durée de 4 heures au plus | 500.– |
 | 6.2 pour chaque heure ou fraction d’heure supplémentaire | 100.– |
-
-## 7 …
-
-## 8 Autres émoluments
-
-L’émolument est fixé comme il suit:
-
-| 8.1 … |  |
-|---|---|
-| 8.2 Remises de données relatives aux émissions et à la consommation de carburant sur des listes ou des supports informatiquesPar liste ou support de données, en fonction du volume de celles-ci | 20.– à 100.– |
-| 8.3 CD-ROM des données relatives à la réception par type |  |
-| Emolument de base pour la préparation d’une banque de données spécifique du client | Selon le volume de travail |
-| Emolument de base par CD (y compris trois modules de banque de données au max.) en fonction du volume des données | 120.– à 180.– |
-| Pour chaque module de banque de données supplémentaire, en fonction du volume des données | 40.– à 60.– |
-| 8.4 Remise de données relatives aux types de véhicules mis sur le marché helvétique à une autorité cantonale, par année (y compris 6 mises à jour) | 150.– |
-| 8.5 Exploitations spéciales sur des listes ou des supports de données | Selon le volume du travail |
 
 Annexe 4
 
