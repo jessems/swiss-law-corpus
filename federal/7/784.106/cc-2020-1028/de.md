@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1028"
 title: "Verordnung vom 18. November 2020 über die Gebühren im Fernmeldebereich (Fernmeldegebührenverordnung, GebV-FMG)"
 short: "GebV-FMG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren im Fernmeldebereich
 
 (Fernmeldegebührenverordnung, GebV-FMG)
 
-vom 18. November 2020 (Stand am 1. Januar 2021)
+vom 18. November 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -382,7 +382,11 @@ Beim mobilen Landfunk auf Frequenzen der Frequenzklasse A nach Artikel 6 Buchsta
 
 - a.
   für eine landesweite Frequenznutzung mit ortsfesten Funkanlagen:
-  - 1. auf harmonisierten Frequenzen: 50 Franken,
+  - 1.[^9]
+    auf harmonisierten Frequenzen:
+    - – bis zu einer Bandbreite von 20 MHz: 50 Franken
+    - – für zusätzliche Bandbreiten von mehr als 20 MHz bis 200 MHz: 35 Franken
+    - – für zusätzliche Bandbreiten von mehr als 200 MHz: 12.50 Franken,
   - 2. auf nicht harmonisierten Frequenzen: 1680 Franken;
 - b.
   für eine regionale Frequenznutzung mit ortsfesten Funkanlagen pro Region:
@@ -393,13 +397,13 @@ Beim mobilen Landfunk auf Frequenzen der Frequenzklasse A nach Artikel 6 Buchsta
 
 <sup>2</sup> Als harmonisiert gelten Frequenzen, die auf internationaler Ebene unter genau festgelegten Bedingungen einem einheitlichen Verwendungszweck zugewiesen sind.
 
-<sup>3</sup> Werden von 12,5 kHz abweichende Bandbreiten zugeteilt, so wird die Gesamtsumme durch 12,5 kHz geteilt, auf die nächste ganze Zahl aufgerundet und mit den Ansätzen nach Absatz 2 multipliziert.
+<sup>3</sup> Werden von 12,5 kHz abweichende Bandbreiten zugeteilt, so wird die Gesamtsumme durch 12,5 kHz geteilt, auf die nächste ganze Zahl aufgerundet und mit dem entsprechenden Ansatz nach Absatz 1 multipliziert.[^10]
 
 <sup>4</sup> Nutzen mehrere Konzessionärinnen ohne Kundenbeziehung im Fernmeldebereich eine ortsfeste Funkanlage gemeinsam, so ist die Gebühr für die gemeinsam genutzten Duplex-Frequenzen nur einfach zu entrichten. Die Gebühr wird von der Hauptbetreiberin der Anlage geschuldet.
 
 ###### Art. 25 Mobiler Landfunk auf Frequenzen der Klasse B
 
-Beim mobilen Landfunk auf Frequenzen der Klasse B nach Artikel 6 Buchstabe b VNF[^9], inklusive Koordinationskanal, beträgt die Gebühr für die Verwaltung und technische Kontrolle jährlich 72 Franken pro Konzession.
+Beim mobilen Landfunk auf Frequenzen der Klasse B nach Artikel 6 Buchstabe b VNF[^11], inklusive Koordinationskanal, beträgt die Gebühr für die Verwaltung und technische Kontrolle jährlich 72 Franken pro Konzession.
 
 ###### Art. 26 Drahtlose Kameras für die elektronische Berichterstattung
 
@@ -454,11 +458,11 @@ Bei Vorführungen von Funkanlagen beträgt die Gebühr für die Verwaltung und t
 
 ###### Art. 36 Reduktion der Verwaltungsgebühren für die Verbreitung <br>von Radio- und Fernsehprogrammen
 
-<sup>1</sup> Werden Radio- und Fernsehveranstalter mit einem Zugangsrecht nach Artikel 53 Buchstabe b des Bundesgesetzes vom 24. März 2006[^10] über Radio und Fernsehen im Bereich der Verbreitung mittel- oder unmittelbar mit Verwaltungsgebühren für die Ausschreibung, Erteilung, Änderung und Aufhebung von Funkkonzessionen sowie für die Verwaltung und technische Kontrolle des Frequenzspektrums belastet, so reduziert die Behörde diese Verwaltungsgebühren um 60 Prozent.
+<sup>1</sup> Werden Radio- und Fernsehveranstalter mit einem Zugangsrecht nach Artikel 53 Buchstabe b des Bundesgesetzes vom 24. März 2006[^12] über Radio und Fernsehen im Bereich der Verbreitung mittel- oder unmittelbar mit Verwaltungsgebühren für die Ausschreibung, Erteilung, Änderung und Aufhebung von Funkkonzessionen sowie für die Verwaltung und technische Kontrolle des Frequenzspektrums belastet, so reduziert die Behörde diese Verwaltungsgebühren um 60 Prozent.
 
 <sup>2</sup> Bei digitaler Verbreitung gilt die Reduktion für den Teil der Übertragungskapazität, der gemäss der Funkkonzession für die Verbreitung von Programmen mit Zugangsrecht beansprucht wird.
 
-<sup>3</sup> Die Verwaltungsgebühr kann weiter reduziert werden, wenn es sich um Programme von Veranstaltern nach Artikel 79 Absatz 2 der Radio- und Fernsehverordnung vom 9. März 2007[^11] handelt.
+<sup>3</sup> Die Verwaltungsgebühr kann weiter reduziert werden, wenn es sich um Programme von Veranstaltern nach Artikel 79 Absatz 2 der Radio- und Fernsehverordnung vom 9. März 2007[^13] handelt.
 
 ###### Art. 37 Störungsermittlung
 
@@ -521,7 +525,7 @@ Das BAKOM erhebt die Gebühren nach den Artikeln 39–43 im Voraus. Die Gebühre
 
 <sup>3</sup> Für die Zuteilung einer Kurznummer wird die Verwaltungsgebühr nach Zeitaufwand berechnet. Ausgenommen sind die Kurznummern für die freie Wahl der Dienstanbieterin für nationale und internationale Verbindungen.
 
-<sup>4</sup> Sind die Pauschalen nach den Absätzen 1 und 2 für eine sofortige Neuzuteilung von Adressierungselementen nach Artikel 7 Absatz 2 AEFV[^12] unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.
+<sup>4</sup> Sind die Pauschalen nach den Absätzen 1 und 2 für eine sofortige Neuzuteilung von Adressierungselementen nach Artikel 7 Absatz 2 AEFV[^14] unangemessen hoch, so wird die Verwaltungsgebühr stattdessen nach dem Zeitaufwand berechnet.
 
 <sup>5</sup> Für die Zuteilung eines Rufzeichens für die Übertragung von Daten (*Packet Radio*) auf den Frequenzen des Jedermannsfunks beträgt die Verwaltungsgebühr 35 Franken.
 
@@ -554,14 +558,15 @@ Für die Verwaltung von Einzelnummern beträgt die Verwaltungsgebühr ab dem Jah
 
 <sup>7</sup> Für die Verwaltung eines Rufzeichens im Zusammenhang mit Flugfunkanlagen beträgt die Verwaltungsgebühr ab dem Jahr nach der Zuteilung jährlich 50 Franken.
 
-- [tab] <sup>8</sup> Für die Verwaltung eines Rufzeichens im Zusammenhang mit Amateurfunkanlagen beträgt die Verwaltungsgebühr ab dem Jahr nach der Zuteilung jährlich 50 Franken. Für die Erstellung eines Doppels des im Rahmen der Zuteilung des Rufzeichens vergebenen Lichtbildausweises beträgt die Gebühr 50 Franken.
-- [tab] <sup>9</sup> Die in diesem Artikel verwendeten Begriffe und Abkürzungen sind im Anhang der AEFV[^13] erklärt.
+<sup>8</sup> Für die Verwaltung eines Rufzeichens im Zusammenhang mit Amateurfunkanlagen beträgt die Verwaltungsgebühr ab dem Jahr nach der Zuteilung jährlich 50 Franken. Für die Erstellung eines Doppels des im Rahmen der Zuteilung des Rufzeichens vergebenen Lichtbildausweises beträgt die Gebühr 50 Franken.
+
+<sup>9</sup> Die in diesem Artikel verwendeten Begriffe und Abkürzungen sind im Anhang der AEFV[^15] erklärt.
 
 ###### Art. 47 Ausnahmen von der Gebührenerhebung
 
 Keine Verwaltungsgebühren werden erhoben für:
 
-- a. die Verwaltung der Kennzahlen ohne formelle Zuteilung nach Artikel 18 AEFV[^14];
+- a. die Verwaltung der Kennzahlen ohne formelle Zuteilung nach Artikel 18 AEFV[^16];
 - b. die Zuteilung von Nummernblöcken nach Artikel 23*a* Absatz 2 AEFV;
 - c. die Verwaltung der Nummern ohne formelle Zuteilung nach Artikel 24*a* AEFV;
 - d. die Zuteilung und Verwaltung der Kurznummern nach Artikel 28 AEFV;
@@ -569,11 +574,16 @@ Keine Verwaltungsgebühren werden erhoben für:
 
 ###### Art. 48 Zuteilung und Verwaltung von Domain-Namen mit der Endung «.swiss»
 
-- [tab] <sup>1</sup> Dem Registrar von Domain-Namen mit der Endung «.swiss» wird jährlich eine Verwaltungsgebühr von 90 Franken, ohne Mehrwertsteuer, in Rechnung gestellt für die Zuteilung und Verwaltung:
-- a. eines Domain-Namens nach den Artikeln 27 Absatz 2 und 53 Absätze 1 und 3 der Verordnung vom 5. November 2014[^15] über Internet-Domains (VID); oder
+<sup>1</sup>
+
+Dem Registrar von Domain-Namen mit der Endung «.swiss» wird jährlich eine Verwaltungsgebühr von 90 Franken, ohne Mehrwertsteuer, in Rechnung gestellt für die Zuteilung und Verwaltung:
+
+- a. eines Domain-Namens nach den Artikeln 27 Absatz 2 und 53 Absätze 1 und 3 der Verordnung vom 5. November 2014[^17] über Internet-Domains (VID); oder
 - b. eines Domain-Namens, der mittels Namenszuteilungsmandat nach den Artikeln 53 Absatz 1 Buchstabe f und 56 VID zugeteilt wird.
-- [tab] <sup>2</sup> Für die Erstellung eines Namenszuteilungsmandats nach Artikel 56 VID wird den Gesuchstellenden für Domain-Namen mit der Endung «.swiss» eine einmalige Verwaltungsgebühr von 2500 Franken, ohne Mehrwertsteuer, in Rechnung gestellt. Die Gebühr für die Erneuerung des Mandats beträgt 850 Franken, ohne Mehrwertsteuer.
-- [tab] <sup>3</sup> Führt die Erstellung oder Erneuerung eines Namenszuteilungsmandats zu einem übermässigen Aufwand, so werden zusätzlich zu den nach Absatz 2 erhobenen Verwaltungsgebühren Zuschläge nach Zeitaufwand berechnet, ohne Mehrwertsteuer.
+
+<sup>2</sup> Für die Erstellung eines Namenszuteilungsmandats nach Artikel 56 VID wird den Gesuchstellenden für Domain-Namen mit der Endung «.swiss» eine einmalige Verwaltungsgebühr von 2500 Franken, ohne Mehrwertsteuer, in Rechnung gestellt. Die Gebühr für die Erneuerung des Mandats beträgt 850 Franken, ohne Mehrwertsteuer.
+
+<sup>3</sup> Führt die Erstellung oder Erneuerung eines Namenszuteilungsmandats zu einem übermässigen Aufwand, so werden zusätzlich zu den nach Absatz 2 erhobenen Verwaltungsgebühren Zuschläge nach Zeitaufwand berechnet, ohne Mehrwertsteuer.
 
 ###### Art. 49 Übertragung von Aufgaben der Verwaltung von Adressierungselementen
 
@@ -585,12 +595,12 @@ Werden Aufgaben der Verwaltung von Adressierungselementen aufgrund eines Ausschr
 
 Folgende Verordnungen werden aufgehoben:
 
-- a. Verordnung vom 7. Dezember 2007[^16] über die Gebühren im Fernmeldebereich;
-- b. Fernmeldegebührenverordnung UVEK vom 7. Dezember 2007[^17].
+- a. Verordnung vom 7. Dezember 2007[^18] über die Gebühren im Fernmeldebereich;
+- b. Fernmeldegebührenverordnung UVEK vom 7. Dezember 2007[^19].
 
 ###### Art. 51 Übergangsbestimmungen betreffend die Funkkonzessionsgebühren bei analoger Verbreitung von Radioprogrammen
 
-<sup>1</sup> Bis zur Aufgabe der analogen Verbreitung von Radioprogrammen entspricht die Funkkonzessionsgebühr der letztmals beim entsprechenden Veranstalter erhobenen Konzessionsabgabe nach Artikel 22 des Bundesgesetzes vom 24. März 2006<sup>[^18]</sup> über Radio und Fernsehen; sie beträgt mindestens 10 000 Franken.
+<sup>1</sup> Bis zur Aufgabe der analogen Verbreitung von Radioprogrammen entspricht die Funkkonzessionsgebühr der letztmals beim entsprechenden Veranstalter erhobenen Konzessionsabgabe nach Artikel 22 des Bundesgesetzes vom 24. März 2006<sup>[^20]</sup> über Radio und Fernsehen; sie beträgt mindestens 10 000 Franken.
 
 <sup>2</sup> Bei einer starken Reduktion des Verbreitungsgebiets kann eine Reduktion der Funkkonzessionsgebühr vorgesehen werden.
 
@@ -614,13 +624,15 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^6]: SR 748.0
 [^7]: SR 172.041.1
 [^8]: SR 784.102.1
-[^9]: SR 784.102.1
-[^10]: SR 784.40
-[^11]: SR 784.401
-[^12]: SR 784.104
-[^13]: SR 784.104
+[^9]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 749).
+[^10]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 749).
+[^11]: SR 784.102.1
+[^12]: SR 784.40
+[^13]: SR 784.401
 [^14]: SR 784.104
-[^15]: SR 784.104.2
-[^16]: [AS 2007 7091, 2012 6583, 2015 4427, 2017 5931 Anhang Ziff. 2 6333]
-[^17]: [AS 2007 7101, 2009 5851, 2012 6585, 2013 4079, 2014 4379, 2015 2801, 2017 6335]
-[^18]: SR 784.40
+[^15]: SR 784.104
+[^16]: SR 784.104
+[^17]: SR 784.104.2
+[^18]: [AS 2007 7091; 2012 6583; 2015 4427; 2017 5931 Anhang Ziff. 2, 6333]
+[^19]: [AS 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
+[^20]: SR 784.40

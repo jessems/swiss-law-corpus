@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1028"
 title: "Ordinanza del 18 novembre 2020 sulle tasse nel settore delle telecomunicazioni (OTST)"
 short: "OTST"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1028/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1028-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle tasse nel settore delle telecomunicazioni
 
 (OTST)
 
-del 18 novembre 2020 (Stato 1° gennaio 2021)
+del 18 novembre 2020 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -382,7 +382,11 @@ Per le radiocomunicazioni mobili terrestri su frequenze della classe A secondo l
 
 - a.
   per un’utilizzazione delle frequenze a livello nazionale con un impianto di radiocomunicazione fisso:
-  - 1. su frequenze armonizzate: 50 franchi,
+  - 1.[^9]
+    su frequenze armonizzate:
+    - – fino a una larghezza di banda di 20 MHz: 50 franchi,
+    - – per larghezze di banda supplementari superiori ai 20 MHz fino a 200 MHz: 35 franchi,
+    - – per larghezze di banda supplementari superiori ai 200 MHz: 12.50 franchi,
   - 2. su frequenze non armonizzate: 1680 franchi;
 - b.
   per un’utilizzazione delle frequenze a livello regionale con un impianto di radiocomunicazione fisso:
@@ -393,13 +397,13 @@ Per le radiocomunicazioni mobili terrestri su frequenze della classe A secondo l
 
 <sup>2</sup> Sono considerate armonizzate le frequenze attribuite a livello internazionale per un uso univoco a condizioni chiaramente definite.
 
-<sup>3</sup> Se vengono attribuite larghezze di banda diverse da 12,5 kHz, l’intera somma è suddivisa per 12,5 kHz, arrotondata al numero intero superiore e moltiplicata per le tasse di cui al capoverso 2.
+<sup>3</sup> Se vengono attribuite larghezze di banda diverse da 12,5 kHz, l’intera somma è suddivisa per 12,5 kHz, arrotondata al numero intero superiore e moltiplicata per la tassa corrispondente di cui al capoverso 1.[^10]
 
 <sup>4</sup> In caso di coutenza di un impianto di radiocomunicazione fisso da parte di più concessionari senza relazioni con la clientela nel settore delle telecomunicazioni, la tassa per le frequenze duplex utilizzate in comune è versata solo una volta. La tassa è dovuta dal gestore principale dell’impianto.
 
 ###### Art. 25 Radiocomunicazioni mobili terrestri su frequenze della classe B
 
-Per le radiocomunicazioni mobili terrestri su frequenze della classe B secondo l’articolo 6 lettera b OUS[^9], canale di coordinamento incluso, la tassa annuale per la gestione e il controllo tecnico ammonta a 72 franchi per ogni concessione.
+Per le radiocomunicazioni mobili terrestri su frequenze della classe B secondo l’articolo 6 lettera b OUS[^11], canale di coordinamento incluso, la tassa annuale per la gestione e il controllo tecnico ammonta a 72 franchi per ogni concessione.
 
 ###### Art. 26 Telecamere senza filo per il giornalismo elettronico
 
@@ -454,11 +458,11 @@ Per le dimostrazioni d’impianti di radiocomunicazione, la tassa amministrativa
 
 ###### Art. 36 Riduzione delle tasse amministrative per la diffusione di programmi radiofonici e televisivi
 
-<sup>1</sup> Se, nell’ambito della diffusione di programmi, le emittenti radiotelevisive con diritto d’accesso ai sensi dell’articolo 53 lettera b della legge federale del 24 marzo 2006[^10] sulla radiotelevisione vengono direttamente o indirettamente gravate da tasse amministrative per la messa a concorso, il rilascio, la modifica e la revoca di concessioni di radiocomunicazione nonché per la gestione e il controllo tecnico dello spettro delle frequenze, l’autorità riduce queste tasse amministrative del 60 per cento.
+<sup>1</sup> Se, nell’ambito della diffusione di programmi, le emittenti radiotelevisive con diritto d’accesso ai sensi dell’articolo 53 lettera b della legge federale del 24 marzo 2006[^12] sulla radiotelevisione vengono direttamente o indirettamente gravate da tasse amministrative per la messa a concorso, il rilascio, la modifica e la revoca di concessioni di radiocomunicazione nonché per la gestione e il controllo tecnico dello spettro delle frequenze, l’autorità riduce queste tasse amministrative del 60 per cento.
 
 <sup>2</sup> Se la diffusione avviene in digitale, la riduzione è applicata alla parte della capacità trasmissiva che, secondo la concessione di radiocomunicazione, viene richiesta per diffondere programmi con diritto d’accesso.
 
-<sup>3</sup> La tassa amministrativa può essere ulteriormente ridotta per i programmi delle emittenti di cui all’articolo 79 capoverso 2 dell’ordinanza del 9 marzo 2007[^11] sulla radiotelevisione.
+<sup>3</sup> La tassa amministrativa può essere ulteriormente ridotta per i programmi delle emittenti di cui all’articolo 79 capoverso 2 dell’ordinanza del 9 marzo 2007[^13] sulla radiotelevisione.
 
 ###### Art. 37 Localizzazione delle interferenze
 
@@ -521,7 +525,7 @@ L’UFCOM riscuote in anticipo le tasse di cui agli articoli 39–43. Le tasse d
 
 <sup>3</sup> La tassa amministrativa per l’attribuzione di un numero breve è calcolata in funzione del tempo impiegato. È fatta eccezione per i numeri brevi per la libera scelta del fornitore di servizio per i collegamenti nazionali e internazionali.
 
-<sup>4</sup> Per la riattribuzione immediata di elementi d’indirizzo secondo l’articolo 7 capoverso 2 ORAT[^12], la tassa amministrativa è calcolata in funzione del tempo impiegato, se le tasse amministrative calcolate in base ai capoversi 1 e 2 sono eccessive.
+<sup>4</sup> Per la riattribuzione immediata di elementi d’indirizzo secondo l’articolo 7 capoverso 2 ORAT[^14], la tassa amministrativa è calcolata in funzione del tempo impiegato, se le tasse amministrative calcolate in base ai capoversi 1 e 2 sono eccessive.
 
 <sup>5</sup> La tassa amministrativa per l’attribuzione di un indicativo di chiamata per la trasmissione dati a pacchetto (*packet radio*) sulle frequenze di radiocomunicazione a uso generale ammonta a 35 franchi.
 
@@ -556,13 +560,13 @@ La tassa amministrativa annuale per la gestione di un numero attribuito individu
 
 <sup>8</sup> La tassa amministrativa annuale per la gestione di un indicativo di chiamata in relazione con impianti per radioamatori ammonta a 50 franchi, a partire dall’anno successivo all’attribuzione. La tassa per l’allestimento di un duplicato della carta d’identità provvista di fotografia conferita nell’ambito dell’attribuzione dell’indicativo di chiamata ammonta a 50 franchi.
 
-<sup>9</sup> I termini e le abbreviazioni utilizzati nel presente articolo sono spiegati nell’allegato dell’ORAT<sup>[^13]</sup>.
+<sup>9</sup> I termini e le abbreviazioni utilizzati nel presente articolo sono spiegati nell’allegato dell’ORAT<sup>[^15]</sup>.
 
 ###### Art. 47 Eccezioni alla riscossione di tasse amministrative
 
 Non è riscossa alcuna tassa amministrativa per:
 
-- a. la gestione di indicativi utilizzati senza attribuzione formale ai sensi dell’articolo 18 ORAT[^14];
+- a. la gestione di indicativi utilizzati senza attribuzione formale ai sensi dell’articolo 18 ORAT[^16];
 - b. l’attribuzione di serie di numeri ai sensi dell’articolo 23*a* capoverso 2 ORAT;
 - c. la gestione di numeri di chiamata senza attribuzione formale ai sensi dell’articolo 24*a* ORAT;
 - d. l’attribuzione e la gestione di numeri brevi ai sensi dell’articolo 28 ORAT;
@@ -574,7 +578,7 @@ Non è riscossa alcuna tassa amministrativa per:
 
 Una tassa annuale di 90 franchi, IVA esclusa, è fatturata al centro di registrazione dei nomi di dominio subordinati al dominio «.swiss» per l’attribuzione e la gestione:
 
-- a. di un nome di dominio conformemente agli articoli 27 capoverso 2 e 53 capoversi 1 e 3 dell’ordinanza del 5 novembre 2014[^15] sui domini Internet (ODIn); o
+- a. di un nome di dominio conformemente agli articoli 27 capoverso 2 e 53 capoversi 1 e 3 dell’ordinanza del 5 novembre 2014[^17] sui domini Internet (ODIn); o
 - b. di un nome di dominio ottenuto tramite mandato di nominazione conformemente agli articoli 53 capoverso 1 lettera f e 56 ODIn.
 
 <sup>2</sup> Una tassa unica di 2500 franchi, IVA esclusa, è fatturata ai richiedenti dei nomi di dominio subordinati al dominio «.swiss» per la preparazione di un mandato di nominazione secondo l’articolo 56 ODIn. La tassa per il rinnovo del mandato ammonta a 850 franchi, IVA esclusa.
@@ -591,12 +595,12 @@ Se i compiti di gestione degli elementi d’indirizzo sono delegati a terzi sull
 
 Le seguenti ordinanze sono abrogate:
 
-- a. ordinanza del 7 dicembre 2007[^16] sulle tasse nel settore delle telecomunicazioni;
-- b. ordinanza del DATEC del 7 dicembre 2007[^17] sulle tasse amministrative nel settore delle telecomunicazioni.
+- a. ordinanza del 7 dicembre 2007[^18] sulle tasse nel settore delle telecomunicazioni;
+- b. ordinanza del DATEC del 7 dicembre 2007[^19] sulle tasse amministrative nel settore delle telecomunicazioni.
 
 ###### Art. 51 Disposizioni transitorie concernenti le tasse di concessione di radiocomunicazione nella diffusione analogica di programmi radiofonici
 
-<sup>1</sup> Fino all’abbandono della diffusione analogica di programmi radiofonici, la tassa di concessione di radiocomunicazione corrisponde all’ultima tassa di concessione secondo l’articolo 22 della legge federale del 24 marzo 2006[^18] sulla radiotelevisione, riscossa presso la relativa emittente, e ammonta almeno a 10 000 franchi.
+<sup>1</sup> Fino all’abbandono della diffusione analogica di programmi radiofonici, la tassa di concessione di radiocomunicazione corrisponde all’ultima tassa di concessione secondo l’articolo 22 della legge federale del 24 marzo 2006[^20] sulla radiotelevisione, riscossa presso la relativa emittente, e ammonta almeno a 10 000 franchi.
 
 <sup>2</sup> In caso di forte riduzione della zona di diffusione, può essere prevista una riduzione della tassa di concessione di radiocomunicazione.
 
@@ -620,13 +624,15 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^6]: RS 748.0
 [^7]: RS 172.041.1
 [^8]: RS 784.102.1
-[^9]: RS 784.102.1
-[^10]: RS 784.40
-[^11]: RS 784.401
-[^12]: RS 784.104
-[^13]: RS 784.104
+[^9]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 749).
+[^10]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 749).
+[^11]: RS 784.102.1
+[^12]: RS 784.40
+[^13]: RS 784.401
 [^14]: RS 784.104
-[^15]: RS 784.104.2
-[^16]: [RU 2007 7091, 2012 6583, 2015 4427, 2017 5931 all. n. 2 6333]
-[^17]: [RU 2007 7101, 2009 5851, 2012 6585, 2013 4079, 2014 4379, 2015 2801, 2017 6335]
-[^18]: RS 784.40
+[^15]: RS 784.104
+[^16]: RS 784.104
+[^17]: RS 784.104.2
+[^18]: [RU 2007 7091; 2012 6583; 2015 4427; 2017 5931 all. n. 2, 6333]
+[^19]: [RU 2007 7101; 2009 5851; 2012 6585; 2013 4079; 2014 4379; 2015 2801; 2017 6335]
+[^20]: RS 784.40
