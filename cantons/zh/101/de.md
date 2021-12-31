@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2018-02-01"
-source: "https://zh.odat.ch/cc/101-103.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/101-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -268,8 +268,8 @@ Dem Volk werden zur Abstimmung unterbreitet:
 - b. interkantonale und internationale Verträge, deren Inhalt Gesetzesrang hat;
 - c. Beschlüsse des Kantonsrates, die durch Gesetz dem Referendum unterstellt sind;
 - d. Beschlüsse des Kantonsrates über:
-  - 1. neue einmalige Ausgaben von mehr als 6 Millionen Franken,
-  - 2. neue wiederkehrende Ausgaben von jährlich mehr als 600 000 Franken;
+  - 1. [^4] neue einmalige Ausgaben von mehr als 4 Millionen Franken,
+  - 2. [^4] neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 - e. Beschlüsse des Kantonsrates von grundlegender Bedeutung, die langfristige Auswirkungen auf die allgemeinen Lebensgrundlagen haben;
 - f. die Grundzüge der Vernehmlassung des Kantons zu Vorlagen des Bundes, die von grundlegender Bedeutung sind, langfristige Auswirkungen auf die allgemeinen Lebensgrundlagen haben und auf Bundesebene nicht dem Referendum unterstellt sind.
 
@@ -292,7 +292,7 @@ Dem Volk werden zur Abstimmung unterbreitet:
 
 <sup>2</sup> Findet keine Volksabstimmung statt, so gilt die vom Kantonsrat verabschiedete Hauptvorlage.
 
-###### Art. 35[^4]
+###### Art. 35[^5]
 
 ###### Art. 36 Konkurrierende Vorlagen
 
@@ -443,19 +443,19 @@ Die Verhandlungen des Kantonsrates sind öffentlich.
 
 <sup>2</sup> Er beschliesst über die Grundzüge der räumlichen Entwicklung.
 
-###### Art. 56 Finanzbefugnisse
+###### Art. 56[^4] Finanzbefugnisse
 
 <sup>1</sup> Der Kantonsrat beschliesst mit einfachem Mehr über:
 
 - a. das Budget;
 - b. den Steuerfuss für die Staatssteuer;
 - c. die Genehmigung der Staatsrechnung;
-- d. die Veräusserung von Vermögenswerten über 3 Millionen Franken, die öffentlichen Zwecken dienen.
+- d. die Veräusserung von Vermögenswerten über 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 <sup>2</sup> Der Zustimmung der Mehrheit aller Mitglieder bedürfen:
 
-- a. neue einmalige Ausgaben von mehr als 3 Millionen Franken;
-- b. neue wiederkehrende Ausgaben von jährlich mehr als 300 000 Franken;
+- a. neue einmalige Ausgaben von mehr als 4 Millionen Franken;
+- b. neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 - c. Beschlüsse im Rahmen der Budgetberatung, die zu einer höheren Belastung des Kantons gegenüber dem Entwurf des Regierungsrates führen;
 - d. Bestimmungen, die Staatsbeiträge oder Finanzausgleichsbeträge betreffen und Mehrausgaben nach sich ziehen können.
 
@@ -543,17 +543,17 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>2</sup> Er kann Verordnungen über den Vollzug von Gesetzen erlassen.
 
-###### Art. 68 Finanzbefugnisse
+###### Art. 68[^4] Finanzbefugnisse
 
 <sup>1</sup> Der Regierungsrat erarbeitet den Budgetentwurf und die Staatsrechnung.
 
 <sup>2</sup> Er beschliesst im Rahmen des Budgets über:
 
-- a. neue einmalige Ausgaben bis 3 Millionen Franken;
-- b. neue wiederkehrende Ausgaben bis jährlich 300 000 Franken;
+- a. neue einmalige Ausgaben bis 4 Millionen Franken;
+- b. neue wiederkehrende Ausgaben bis jährlich 400 000 Franken;
 - c. gebundene Ausgaben.
 
-<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 3 Millionen Franken, die öffentlichen Zwecken dienen.
+<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 ###### Art. 69 Interkantonale und internationale Zusammenarbeit
 
@@ -599,7 +599,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>3</sup> Unter der Leitung der obersten kantonalen Gerichte verwalten die Gerichte sich selbst. Das Gesetz sieht hierzu gemeinsame Organe der obersten kantonalen Gerichte vor.
 
-###### Art. 74[^5] Grundsätze der Gerichtsorganisation
+###### Art. 74[^6] Grundsätze der Gerichtsorganisation
 
 <sup>1</sup> Die Gerichtsorganisation und das Verfahren gewährleisten eine verlässliche und rasche Rechtsprechung.
 
@@ -611,7 +611,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 <sup>2</sup> Die Mitglieder der übrigen Gerichte werden vom Volk, die Ersatzmitglieder von der übergeordneten Gerichtsinstanz gewählt.
 
-###### Art. 76[^5] Zivil- und Strafrechtspflege
+###### Art. 76[^6] Zivil- und Strafrechtspflege
 
 <sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.
 
@@ -854,7 +854,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
-<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^6]
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^7]
 
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
@@ -1158,7 +1158,7 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^7].
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^8].
 
 # Übergangsbestimmung zur Änderung vom 23. April 2012
 
@@ -1169,7 +1169,8 @@ Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage b
 [^1]: OS 60, 185.
 [^2]: Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005 (BBl 2006, 341; OS 61, 11).
 [^3]: SR 101.
-[^4]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
-[^5]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
-[^6]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
-[^7]: LS 131.1.
+[^4]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
+[^5]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
+[^6]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
+[^7]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
+[^8]: LS 131.1.
