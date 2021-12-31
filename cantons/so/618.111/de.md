@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.111"
 title: "Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/79872/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/215338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16118"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz über die Gebäudeversicherung,
 Brandverhütung, Feuerwehr und
 Elementarschadenhilfe
 (Gebäudeversicherungsgesetz)
-Vom 24. September 1972 (Stand 1. April 2019)
+Vom 24. September 1972 (Stand 1. Januar 2022)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 der Kantonsverfassung vom 23. Oktober 18871)
@@ -161,6 +161,7 @@ allein zuständig.
 …
 
 § 10* Rechtsmittel
+1
 Gegen Verfügungen der Direktion kann der Eigentümer innert 10 Tagen
 schriftlich Verwaltungsgerichtsbeschwerde oder Beschwerde erheben.*
 2
@@ -179,8 +180,6 @@ Die Verwaltungskommission entscheidet über Beschwerden gegen alle
 4
 Entscheide der Verwaltungskommission können nach den Vorschriften
 des Verwaltungsrechtspflegegesetzes an das Verwaltungsgericht weitergezogen werden.
-1
-
 § 11
 Aufsichtsorgane
 Die Gebäudeversicherung untersteht der Aufsicht des Regierungsrates.
@@ -196,6 +195,7 @@ Das Verwaltungsjahr fällt mit dem Kalenderjahr zusammen.
 1.3. Versicherungsleistungen
 § 12
 Ersatzleistungen bei Gebäudeschäden
+1
 Die Gebäudeversicherung leistet Ersatz für Schäden, die an versicherten
 Gebäuden entstehen durch:
 a)*
@@ -215,8 +215,6 @@ Löscharbeiten oder andere Massnahmen, die von zuständigen Organen zur Verhinde
 g)
 Luftfahrzeuge und andere Flugkörper, soweit eine gesetzliche oder
 vertragliche Haftpflicht nicht in Anspruch genommen werden kann.
-1
-
 § 13
 Weitere Entschädigungen
 1
@@ -269,11 +267,9 @@ oder teilweise in die Versicherung einzubeziehen.*
 1.4. Versicherungspflicht
 § 16
 Obligatorium
+1
 Für Gebäude auf dem Gebiet des Kantons Solothurn ist die Versicherung
 obligatorisch.
-
-1
-
 § 17
 Gebäudebegriff
 Als Gebäude im Sinne dieses Gesetzes ist jedes nicht bewegliche Erzeugnis der Bautätigkeit zu betrachten, das einen gedeckten und benützbaren
@@ -295,7 +291,6 @@ Gebäude unter einem von der Verwaltungskommission festgesetzten Versicherungswe
 Gegen Verfügungen der Direktion über Aufnahme oder Nichtaufnahme
 von Bauten in die Versicherung kann innert 10 Tagen Beschwerde an die
 Verwaltungskommission erhoben werden.
-
 1
 
 5
@@ -330,7 +325,6 @@ der Grundpfandgläubiger, soweit sie nicht aus einer anderweitigen Versicherung 
 3
 Bei den in § 13 aufgezeichneten Risiken haftet die Gebäudeversicherung
 subsidiär.
-
 1
 
 1.5. Schätzung und Versicherung der Gebäude
@@ -346,9 +340,10 @@ Im Rahmen der Gebäudeschätzung erarbeiten die Schätzungskommissionen auch die
 Leistungsvereinbarung ab, die durch den Kantonsrat zu genehmigen ist.*
 § 22
 Versicherung während dem Bau
-1
 Ein im Bau, Umbau oder Anbau befindliches Gebäude ist zur Kostenvoranschlagssumme der versicherten Gebäudebestandteile und Gegenstände
 zu versichern.
+1
+
 6
 
 618.111
@@ -426,7 +421,6 @@ werden.
 
 § 28
 Beginn der Versicherung*
-1
 Die Versicherung beginnt:*
 a)*
 bei Vorliegen einer Baubewilligung mit Baubeginn;
@@ -445,6 +439,8 @@ c)*
 mit der Einreichung eines Schätzungsbegehrens;
 d)*
 in den übrigen Fällen mit vollzogener Schätzung.
+1
+
 § 29* Verwaltungsgerichtsbeschwerde
 1
 Der Eigentümer kann gegen die Einschätzungsverfügung der Direktion
@@ -466,14 +462,12 @@ Die Gebäudeversicherung meldet dem Grundbuchamt den Versicherungswert.
 2
 Sie teilt die eingeschätzten Gebäudeversicherungssummen oder deren
 Erhöhung infolge wertvermehrender Änderungen den Einwohnergemeinden mit, welche Gebühren auf dieser Basis erheben.*
-
 1
 
 § 33
 Schätzungskosten
 Das Schätzungsverfahren ist kostenlos. Für das Rekursschätzungsverfahren sind die Grundsätze des Verwaltungsgerichtsverfahrens sinngemäss
 anwendbar (§§ 37ff. Verwaltungsrechtspflegegesetz).
-
 1
 
 8
@@ -493,6 +487,7 @@ Vorschriften über die Brandverhütung beachten.
 1.6. Prämien und Reservefonds
 § 35
 Prämienpflicht
+1
 Der Versicherungsnehmer hat der Gebäudeversicherung für jedes Kalenderjahr vom zutreffenden Versicherungswert inklusive Anpassung nach
 § 26 Prämien zu entrichten. Die Verwaltungskommission kann eine Mindestprämie festsetzen. Besteht die Versicherung nur während eines Teils
 des Jahres, werden die Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll gerechnet. Bei Ausschluss einzelner Risiken
@@ -506,8 +501,6 @@ Ist die Pflicht zur Anzeige von Gefahrenerhöhungen vorsätzlich verletzt
 worden, werden die der Gebäudeversicherung entgangenen Prämien,
 höchstens 5 Jahresprämien, nachgefordert. Bei Gefahrenverminderung ist
 die bisherige Prämie bis zu dem Zeitpunkt zu entrichten, in dem der Versicherungsnehmer der Gebäudeversicherung die Änderung schriftlich anzeigt.*
-1
-
 § 35bis* Monopolabgabe
 1
 Die Gebäudeversicherung leistet jährlich eine Abgabe an die Staatskasse.
@@ -561,14 +554,13 @@ von Artikel 283 des Gesetzes über die Einführung des Schweizerischen Zivilgese
 1.7. Schadenermittlung
 § 40
 Anzeigepflicht Untersuchungsmassnahmen
+1
 Der Eigentümer oder sein Bevollmächtigter ist verpflichtet, den Eintritt
 eines Schadenereignisses sofort der Kantonspolizei oder der Gebäudeversicherung anzuzeigen. Werden Anzeigen aus Verschulden nach mehr als 5
 Tagen seit Entdeckung des Schadens eingereicht, ist die Direktion zur Ablehnung des Entschädigungsanspruches berechtigt.
 2
 Nach Ablauf eines Jahres seit dem Schadenereignis werden keine Anzeigen mehr entgegengenommen und die Haftung der Gebäudeversicherung
 erlischt in jedem Fall.
-
-1
 
 1)
 2)
@@ -589,12 +581,13 @@ der Untersuchung ist der Gebäudeversicherung Bericht zu erstatten.*
 
 § 41
 Schadenabschätzung; Verwaltungsgerichtsbeschwerde*
-1
 Die Schadenabschätzung ist kostenlos.
 2
 Gegen Verfügungen der Direktion betreffend Schadenabschätzungen
 kann der Eigentümer innert 10 Tagen Verwaltungsgerichtsbeschwerde
 erheben.*
+1
+
 § 42
 Nachträgliche Schäden
 Wird ein Schaden festgestellt, der bei der Abschätzung nicht bemerkt
@@ -655,14 +648,13 @@ und auf die Wiederherstellung verzichten.*
 1.8. Schadenvergütung
 § 47
 Grundsatz Teuerungszuschläge
+1
 Soweit das Gesetz nichts anderes bestimmt, vergütet die Gebäudeversicherung den ermittelten Schaden.
 2
 Werden die Wiederherstellungskosten nicht von Gesetzes wegen vergütet (§ 46), wird zur Schadensumme für einen Teuerungsanstieg vom Beginn
 des Schadenjahres bis zum Schadeneintritt ein prozentualer Zuschlag ausgerichtet. Dieser wird berechnet aus der Differenz der im Schadenjahr und
 der im folgenden Jahr in den Versicherungswerten erfassten Baukostenteuerung (§ 26), pro rata der massgebenden Zeit und aufgerundet auf
 ganze Monate.
-1
-
 § 48* Bemessung der weiteren Entschädigungen
 1
 Als Räumungskosten nach § 13 litera a sind die ausgewiesenen Kosten zu
@@ -678,7 +670,6 @@ In besonderen Fällen kann die Direktion höhere Aufräumungskosten vergüten.
 Weitere Entschädigungen nach § 13 werden angemessen festgesetzt.
 § 49
 Verlust des Schadenersatzanspruches
-1
 Ist gerichtlich festgestellt, dass der Eigentümer den Schaden durch eine
 als Verbrechen bezeichnete Handlung verursacht hat oder als Anstifter,
 Gehilfe oder Begünstiger beteiligt gewesen ist, hat er den Entschädigungsanspruch verwirkt.
@@ -688,6 +679,7 @@ ist.
 3
 Er wird der Gebäudeversicherung ersatzpflichtig für sämtliche ihr durch
 sein Verhalten erwachsenen Auslagen.
+1
 
 12
 
@@ -777,7 +769,6 @@ Der Teuerungszuschlag nach § 47 Absatz 2 wird erst nach Ablauf des
 Schadenjahres ausgerichtet.*
 § 55
 b) Rechte der Grundpfandgläubiger
-1
 Die Rechte der Grundpfandgläubiger werden nach Artikel 822 ZGB gewahrt.
 2
 Bei Teilschäden unter 1/5 des Versicherungswertes wird die Entschädigung dem Versicherungsnehmer ausgezahlt.
@@ -786,6 +777,8 @@ Die Auszahlung an die Grundpfandgläubiger erfolgt ihrem Rang nach.
 Bei einem Verzicht eines im Rang vorgehenden Grundpfandgläubigers
 oder bei Bestehen einer leeren Pfandstelle oder bei abbezahlten, aber
 nicht gelöschten Pfandschulden geht der Anspruch auf den nächstfolgenden über.
+1
+
 § 56
 Rückgriff
 1
@@ -804,13 +797,12 @@ Schadenersatzleistung.
 1.9. Leistungen zur Schadenverhütung
 § 58
 Ausrichtung von Beiträgen
+1
 Zur Förderung der Brandverhütung, des Feuerwehrwesens und zur Unterstützung von Massnahmen, mit denen für versicherte Gebäude eine dauernde Verminderung der Feuers- und Elementarschadensgefahr bezweckt
 wird, richtet die Gebäudeversicherung Beiträge aus. Ausgenommen sind
 Beiträge an Uferschutzbauten.
 2
 …*
-
-1
 
 14
 
@@ -832,7 +824,6 @@ Brandverhütungsvorschriften betraut.
 Die Oberaufsicht über das gesamte Brandverhütungswesen übt der Regierungsrat aus.
 § 60
 Allgemeine Pflicht im Umgang mit Feuer und Licht
-1
 Jedermann hat im Umgang mit Feuer und Licht, beim Gebrauche feuerund explosionsgefährlicher Stoffe und bei der Verwendung von Apparaten, Maschinen, Motoren, elektrischen und anderen Einrichtungen die zur
 Vermeidung eines Brandausbruches oder einer Explosion notwendige Vorsicht walten zu lassen.
 2
@@ -842,6 +833,8 @@ die ihnen unterstellten Personen zu sorgen.
 3
 In den Schulen sind die Kinder über die bestehenden Feuersgefahren und
 die notwendigen Verhaltungsmassnahmen aufzuklären.
+1
+
 § 61
 Brandverhütungsvorschriften
 1
@@ -861,7 +854,6 @@ den bundesrechtlichen Bestimmungen umfasst.
 3
 Die Direktion überprüft ihrerseits die bei ihr versicherten elektrischen
 Einrichtungen auf das Bestehen von Brandgefahren.
-
 1
 
 § 63
@@ -882,16 +874,19 @@ Blitzeinschläge sind vom Gebäudeeigentümer der Gebäudeversicherung
 zu melden, auch wenn sie keinen Schaden angerichtet haben.
 
 § 64* Feuerschau
-1
 Die Gebäudeversicherung regelt die Feuerschau in den Gemeinden.
+
+1
+
 § 65
 Verfahren bei Mängeln
-1
 Die Direktion erlässt die erforderlichen Verfügungen zur Behebung der
 Mängel.
 2
 Der Eigentümer ist berechtigt, innert 10 Tagen seit Eröffnung der Verfügung zuhanden der Verwaltungskommission bei der Gebäudeversicherung
 schriftlich Beschwerde einzureichen.
+1
+
 § 66
 Zwangsweise Behebung der Mängel
 Wird die Verfügung innert der festgesetzten Frist nicht befolgt, wird sie
@@ -916,7 +911,6 @@ sind.*
 3
 …*
 § 68* Sicherheitstechnische Wartung*
-1
 Die sicherheitstechnische Wartung hat fachgerecht nach den Regeln der
 Technik zu erfolgen. Sie besteht aus der Kontrolle und wenn nötig der
 Reinigung der Feuerungsanlage.*
@@ -925,6 +919,7 @@ Mit der sicherheitstechnischen Wartung sollen Personensicherheit und
 Brandschutz garantiert werden.*
 3
 Die Gebäudeversicherung kann die nötigen Weisungen erlassen.*
+1
 
 16
 
@@ -939,7 +934,6 @@ und Anlagealter.*
 2
 …*
 § 69bis* Zulassung der Fachperson
-1
 Für die Ausführung der sicherheitstechnischen Wartung von Feuerungsanlagen ist eine Zulassung der Gebäudeversicherung erforderlich.
 2
 Die Zulassung setzt das eidgenössische Diplom als Kaminfegermeister
@@ -958,6 +952,8 @@ Lernende durchgeführt werden.
 5
 Die Gebäudeversicherung führt eine öffentliche Liste der zugelassenen
 Fachpersonen.
+1
+
 § 69ter* Dokumentations-, Mitwirkungs- und Meldepflicht
 1
 Die Anlageneigentümer müssen die sicherheitstechnische Wartung in
@@ -1034,7 +1030,6 @@ und im Ernstfall so rasch wie möglich vom Feuerwehrkommandanten zu
 orientieren.
 3
 Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
-
 1
 
 18
@@ -1186,6 +1181,17 @@ geregelt.
 
 1
 
+§ 81bis* Beschaffung
+Die Gebäudeversicherung kann für die Feuerwehren
+a)
+die persönliche Ausrüstung der Feuerwehrleute beschaffen und zu
+diesem Zweck ein zentrales Lager betreiben;
+b)
+koordinierte Beschaffungen für Material, Gerätschaften und Fahrzeuge durchführen.
+2
+Sie überwälzt ihre Aufwendungen für die Beschaffungen und die Lagerführung auf die Träger der Feuerwehren.
+1
+
 4. Elementarschadenhilfe
 § 82
 Katastrophenhilfe
@@ -1200,13 +1206,6 @@ Hilfe bei nicht versicherbaren Elementarschäden angeschlossen, wofür
 jährlich separat Rechnung abzulegen ist. An diesen Fonds haben sich der
 Staat mit 50%, die Gebäudeversicherung mit 25% und die Einwohnergemeinden mit 25% zu beteiligen. Der Anteil der einzelnen Gemeinden wird
 vom Regierungsrat nach Finanzausgleichsgrundsätzen festgelegt.
-2
-Der Fonds ist durch entsprechende Beiträge der Beteiligten zu äufnen.
-Der Anfangsbestand bei Inkrafttreten des Gesetzes wird auf 150000 Franken festgesetzt. In den folgenden Jahren sind Beiträge in der gleichen Höhe zu entrichten. Erreicht der Fonds einen Bestand von über 600000 Franken, kann der Regierungsrat nach Anhören der beteiligten Kreise die weitere Beitragsleistung reduzieren oder vorübergehend aufheben.
-3
-Ergeben sich wegen ausserordentlicher Katastrophenfälle Fehlbeträge, ist
-der Regierungsrat berechtigt, seitens des Staates Vorschüsse an den Fonds
-zu leisten.
 
 1)
 
@@ -1215,6 +1214,14 @@ BGS 122.151.
 21
 
 618.111
+Der Fonds ist durch entsprechende Beiträge der Beteiligten zu äufnen.
+Der Anfangsbestand bei Inkrafttreten des Gesetzes wird auf 150000 Franken festgesetzt. In den folgenden Jahren sind Beiträge in der gleichen Höhe zu entrichten. Erreicht der Fonds einen Bestand von über 600000 Franken, kann der Regierungsrat nach Anhören der beteiligten Kreise die weitere Beitragsleistung reduzieren oder vorübergehend aufheben.
+3
+Ergeben sich wegen ausserordentlicher Katastrophenfälle Fehlbeträge, ist
+der Regierungsrat berechtigt, seitens des Staates Vorschüsse an den Fonds
+zu leisten.
+2
+
 § 84
 Leistungen des Fonds
 Der Fonds leistet Beiträge zur Linderung von Elementarschäden, soweit
@@ -1254,6 +1261,9 @@ Nicht versicherbare Elementarschäden sind zuhanden des «Schweizerischen Fonds 
 kantonalen Elementarschadenfonds im gleichen Verfahren wie die versicherten Elementarschäden an Gebäuden zu melden.
 1
 
+22
+
+618.111
 § 88
 Abschätzung der Schäden
 1
@@ -1266,12 +1276,10 @@ Die Verwaltungskommission der Gebäudeversicherung setzt die Beiträge
 an die Geschädigten aufgrund der Abschätzungsergebnisse fest. Die Beiträge dürfen unter Anrechnung der Beiträge Dritter und des Schweizerischen Fonds 80% des effektiven Schadens nicht übersteigen.
 1
 
-22
-
-618.111
 5. Strafbestimmungen
 § 90
 Straftatbestände und Strafandrohungen
+1
 Auf Antrag der Direktion ist zu bestrafen:
 a)
 wer als Gebäudeeigentümer Doppelversicherungsverträge abschliesst, mit einer Busse von 20-500 Franken;
@@ -1302,11 +1310,13 @@ i)
 wer vorsätzlich einem Aufgebot zum Besuch eines von der Gebäudeversicherung organisierten Feuerwehrkurses nicht Folge leistet,
 mit einer Busse von 20-100 Franken.
 
-1
+23
 
+618.111
 6. Schlussbestimmungen
 § 91
 Aufhebungsbestimmungen
+1
 Durch dieses Gesetz werden aufgehoben:
 a)
 das Gesetz über die Gebäudeversicherung und Feuerpolizei vom
@@ -1314,9 +1324,6 @@ das Gesetz über die Gebäudeversicherung und Feuerpolizei vom
 Vollzugs- und Ausführungsbestimmungen;
 b)
 allfällige weitere Bestimmungen anderer Gesetze und Verordnungen, die mit diesem Gesetz in Widerspruch stehen.
-
-1
-
 § 92
 Gemeindereglemente
 In Ausführung dieses Gesetzes haben die Gemeinden die erforderlichen
@@ -1326,13 +1333,6 @@ Die Gemeindereglemente und die Reglemente der Betriebsfeuerwehren
 unterliegen der Genehmigung durch das zuständige Departement.*
 1
 
-1)
-
-GS 77, 231.
-
-23
-
-618.111
 § 93
 Vollzugsverordnung
 Der Regierungsrat erlässt eine Vollzugsverordnung.
@@ -1340,7 +1340,6 @@ Der Regierungsrat erlässt eine Vollzugsverordnung.
 1
 
 § 94* Übergangsbestimmungen
-1
 Bei Bedarf erlässt der Regierungsrat weitere Übergangsbestimmungen.
 2
 Für die Schadenvergütung gilt das im Zeitpunkt der Entdeckung des
@@ -1348,13 +1347,19 @@ Schadens geltende Recht.
 3
 Bei Inkrafttreten des Gesetzes bereits erhobene Rechtsmittel sind von der
 nach bisherigem Recht zuständigen Instanz zu beurteilen.
+1
+
 § 95
 Inkrafttreten
 Das Gesetz tritt nach Annahme durch das Volk am 1. Januar 1973 in Kraft.
 
 1
 
+1)
+
 24
+
+GS 77, 231.
 
 618.111
 * Änderungstabelle - Nach Beschluss
@@ -1879,18 +1884,21 @@ Element
 20.03.2019
 20.03.2019
 20.03.2019
+08.12.2021
 
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
 
 § 39 Abs. 1
 § 39 Abs. 2
 § 39 Abs. 3
 § 39 Abs. 4
 § 56 Abs. 1
+§ 81bis
 
 Änderung
 geändert
@@ -1930,6 +1938,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 GS 2019, 7
 GS 2019, 7
@@ -1945,6 +1954,7 @@ GS 2019, 7
 GS 2019, 7
 GS 2019, 7
 GS 2019, 7
+GS 2021, 61
 
 27
 
@@ -2458,6 +2468,7 @@ Element
 § 78 Abs. 6
 § 79
 § 80 Abs. 4
+§ 81bis
 § 92 Abs. 2
 § 94
 
@@ -2487,6 +2498,7 @@ Beschluss
 28.06.2006
 28.11.1993
 28.11.1993
+08.12.2021
 07.12.1986
 07.12.1986
 
@@ -2514,6 +2526,7 @@ Inkrafttreten
 01.01.2007
 01.01.1994
 01.01.1994
+01.01.2022
 01.01.1987
 01.01.1987
 
@@ -2541,8 +2554,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
 geändert
 totalrevidiert
 
 GS Fundstelle
+GS 2021, 61
 -
