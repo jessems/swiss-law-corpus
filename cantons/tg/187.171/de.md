@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.171"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/189351/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18488"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung der Evangelischen Synode des Kantons
 Thurgau über Leistungen der Landeskirche zu Gunsten
 von finanzschwachen Kirchgemeinden
-vom 29. Juni 2009 (Stand 1. Januar 2016)
+vom 29. Juni 2009 (Stand 1. Januar 2022)
 
 1. Zweck und Gegenstand
 § 1
@@ -76,13 +76,16 @@ und Verzinsung der vom Kirchenrat genehmigten Bauten und Renovationen im Verhäl
 Gesamtvolumen
 1 Das Gesamtvolumen, das für Baubeiträge eingesetzt wird, darf im Verhältnis zum
 Gesamtvolumen, das für die Mindestausstattung benötigt wird, einen bestimmten
-Prozentsatz nicht übersteigen. Bei Inkrafttreten der Verordnung liegt dieser Prozentsatz bei 50 %. Die Synode kann diesen Prozentsatz durch Beschluss geänderten Verhältnissen anpassen.
+Prozentsatz nicht übersteigen. Dieser Prozentsatz liegt bei 75 %. Die Synode kann
+diesen Prozentsatz durch Beschluss geänderten Verhältnissen anpassen. *
 § 7
 Höhe
 1 Die massgeblichen Faktoren für die Berechnung der Höhe der Baubeiträge an die
 Gesuch stellende Kirchgemeinde sind insbesondere:
 1.
 Höhe der Bauaufwendungen im Verhältnis zur Steuerkraft
+2.
+voraussichtliche Dauer der überdurchschnittlichen Belastung für Bauaufwendungen
 
 2
 
@@ -90,12 +93,10 @@ V der Evang. Synode - Leistungen der Landeskirche
 
 187.171
 
-2.
-
-voraussichtliche Dauer der überdurchschnittlichen Belastung für Bauaufwendungen
 3.
-Höhe der Schuldenlast der Kirchgemeinde
 4.
+
+Höhe der Schuldenlast der Kirchgemeinde
 Höhe des Kirchensteuerfusses und des Gesamtsteuersatzes in dem die Kirchgemeinde umfassenden Gebiet
 2 Eine kirchenrätliche Verordnung regelt die Einzelheiten.
 § 8
@@ -201,65 +202,58 @@ unterbreitet der Synode eine diesbezügliche Vorlage.
 Bereits beschlossene und ausgeführte Bauten und Renovationen
 1 Bauten und Renovationen, die vor Inkraftsetzung dieser Verordnung unter Einhaltung der Bestimmungen des im Zeitpunkt des Beschlusses geltenden Rechts beschlossen und ausgeführt worden sind, gelten als genehmigt im Sinn von § 8 dieser
 Verordnung.
+§ 22–23 * …
 
 5
 
 187.171
-§ 22
 
 V der Evang. Synode - Leistungen der Landeskirche
-
-Aufhebung bisherigen Rechtes
-
-Die Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen
-aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden vom
-25. Nov. 2002 wird aufgehoben.
-1
-
-§ 23
-Inkrafttreten
-1 Diese Verordnung tritt auf einen durch den Kirchenrat festzulegenden Zeitpunkt in
-Kraft1).
-
-1)
-
-6
-
-In Kraft gesetzt auf den 1. Januar 2011.
-
-V der Evang. Synode - Leistungen der Landeskirche
-
-187.171
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 §3
+§ 6 Abs. 1
 § 12 Abs. 1
 § 12 Abs. 2
+§ 22
+§ 23
+
+6
 
 Beschluss
 29.06.2009
 28.06.2010
+06.12.2021
 24.11.2014
 24.11.2014
+06.12.2021
+06.12.2021
 
 Inkrafttreten
 29.06.2009
 01.01.2011
+01.01.2022
 01.01.2016
 01.01.2016
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
+aufgehoben
+aufgehoben
 
 Amtsblatt
 09/2010
 34/2010
+51/2021
 16/2015
 16/2015
-
-7
+51/2021
+51/2021
