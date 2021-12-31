@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "141.11"
 title: "Vollzugsverordnung zum Publikationsgesetz"
 lang: "de"
-version: "2017-05-15"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/141.11/versions/776/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/141.11/versions/907/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13294"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Publikationsgesetz
 
 (Publikationsverordnung)
 
-vom 19.12.2001 (Stand 15.05.2017)
+vom 19.12.2001 (Stand 01.01.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -161,10 +161,10 @@ beschliesst:
 
 <sup>1</sup> Amtsblatt: \*
 
-- 1. Jahresabonnement:
-- 2. Halbjahresabonnement:
-- 3. Einzelnummer:
-- 4. Jahresabonnement für Auswärtige:
+- 1. \* Jahresabonnement:
+- 2. \* Halbjahresabonnement:
+- 3. \* Einzelnummer:
+- 4. \* Jahresabonnement für Auswärtige:
 - 5. Online-Ausgabe:
 
 <sup>2</sup> Gesetzessammlung:
@@ -204,6 +204,10 @@ A 2000, 1763
 | 25.11.2008 | 01.01.2009 | § A1-1 | totalrevidiert | A 2008, 2321 |
 | 25.11.2008 | 01.01.2009 | § A1-2 | totalrevidiert | A 2008, 2321 |
 | 02.05.2017 | 15.05.2017 | § A1-1 Abs. 1 | geändert | A 2017, 837 |
+| 02.11.2021 | 01.01.2022 | § A1-1 Abs. 1, 1. | geändert | A 2021, 2054 |
+| 02.11.2021 | 01.01.2022 | § A1-1 Abs. 1, 2. | geändert | A 2021, 2054 |
+| 02.11.2021 | 01.01.2022 | § A1-1 Abs. 1, 3. | geändert | A 2021, 2054 |
+| 02.11.2021 | 01.01.2022 | § A1-1 Abs. 1, 4. | geändert | A 2021, 2054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -213,6 +217,10 @@ A 2000, 1763
 | § 4 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | A 2008, 2321 |
 | § A1-1 | 25.11.2008 | 01.01.2009 | totalrevidiert | A 2008, 2321 |
 | § A1-1 Abs. 1 | 02.05.2017 | 15.05.2017 | geändert | A 2017, 837 |
+| § A1-1 Abs. 1, 1. | 02.11.2021 | 01.01.2022 | geändert | A 2021, 2054 |
+| § A1-1 Abs. 1, 2. | 02.11.2021 | 01.01.2022 | geändert | A 2021, 2054 |
+| § A1-1 Abs. 1, 3. | 02.11.2021 | 01.01.2022 | geändert | A 2021, 2054 |
+| § A1-1 Abs. 1, 4. | 02.11.2021 | 01.01.2022 | geändert | A 2021, 2054 |
 | § A1-2 | 25.11.2008 | 01.01.2009 | totalrevidiert | A 2008, 2321 |
 
 [^1]: NG 141.1
