@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3268/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3271/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Pflegefinanzierung
 
-vom 14.12.2010 (Stand 01.10.2021)
+vom 14.12.2010 (Stand 01.01.2022)
 
 Die Regierung des Kantons St.Gallen
 
@@ -54,16 +54,9 @@ als Verordnung:[^2]
 
 ###### Art. 3 b) Bedarfsermittlungssysteme
 
-<sup>1</sup> Die zugelassenen Leistungserbringer wenden zur Erfassung des Pflegebedarfs die Bedarfsermittlungssysteme BESA oder RAI/RUG an.
+<sup>1</sup> Die zugelassenen Leistungserbringer wenden zur Erfassung des Pflegebedarfs die Bedarfsermittlungssysteme BESA LK 2020 oder RAI/RUG (CH-Index 2016 und Index 2016 LTCF) an.\*
 
-###### Art. 4 c) Harmonisierungstabelle
-
-<sup>1</sup> Leistungserbringer und Krankenversicherer vereinbaren die für die Anwendung der Bedarfsermittlungssysteme zu verwendende Harmonisierungstabelle.
-
-<sup>2</sup> Die Regierung:
-
-- a) genehmigt die vereinbarte Harmonisierungstabelle;
-- b) legt die Harmonisierungstabelle fest, wenn keine Vereinbarung zustande kommt.
+###### Art. 4\* …
 
 ###### Art. 4a\* Durchführung a) Heimeintritt
 
@@ -188,6 +181,10 @@ als Verordnung:[^2]
 
 ###### Art. 15 [^19]
 
+###### Art. 15a\* Übergangsbestimmung des VI. Nachtrags vom 28. September 2021
+
+<sup>1</sup> Die Bedarfsermittlung in Pflegeheimen kann bis zum 31. Dezember 2023 nach bisherigem Recht durchgeführt werden.
+
 ###### Art. 16 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Der Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und Übergangspflege vom 30. März 2010[^20] wird aufgehoben.
@@ -234,6 +231,8 @@ nGS 46–8
 | Art. 2, Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "12" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 2 | eingefügt | 2018-041 | 03.04.2018 | 01.07.2018 |
+| Art. 3, Abs. 1 | geändert | 2021-078 | 28.09.2021 | 01.01.2022 |
+| Art. 4 | aufgehoben | 2021-078 | 28.09.2021 | 01.01.2022 |
 | Art. 4a | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 5 | Artikeltitel geändert | 2014–029 | 17.12.2013 | 01.01.2014 |
 | Art. 5, Abs. 2 | eingefügt | 2014–029 | 17.12.2013 | 01.01.2014 |
@@ -262,6 +261,7 @@ nGS 46–8
 | Art. 10, Abs. 1, l) | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10, Abs. 2 | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 10a | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
+| Art. 15a | eingefügt | 2021-078 | 28.09.2021 | 01.01.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -327,6 +327,9 @@ nGS 46–8
 | 25.05.2021 | 01.07.2021 | Art. 10a | eingefügt | 2021-043 |
 | 28.09.2021 | 01.10.2021 | Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | aufgehoben | 2021-078 |
 | 28.09.2021 | 01.10.2021 | Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | aufgehoben | 2021-078 |
+| 28.09.2021 | 01.01.2022 | Art. 3, Abs. 1 | geändert | 2021-078 |
+| 28.09.2021 | 01.01.2022 | Art. 4 | aufgehoben | 2021-078 |
+| 28.09.2021 | 01.01.2022 | Art. 15a | eingefügt | 2021-078 |
 
 [^1]: sGS 331.2.
 [^2]: Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
