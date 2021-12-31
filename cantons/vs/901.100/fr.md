@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/99321/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/243917/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur la loi sur la politique régionale
-du 09.12.2009 (état 01.01.2019)
+du 09.12.2009 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 15, 31 et 38 de la Constitution cantonale;
@@ -41,7 +41,8 @@ Art. 2
 
 Surveillance
 
-Un contrôle périodique des engagements financiers est réalisé conformément à la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980 et à l'aide des outils de controlling disponibles au niveau du service compétent.
+Un contrôle périodique des engagements financiers est réalisé conformément à la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980 et à l'aide des outils de controlling disponibles au niveau
+du service compétent.
 1
 
 * Tableaux des modifications à la fin du document
@@ -49,14 +50,14 @@ Un contrôle périodique des engagements financiers est réalisé conformément 
 1
 
 901.100
-En complément des contrôles périodiques, les régions et autres acteurs
-régionaux établissent pour la fin de chaque année, à l'attention du service
+En complément des contrôles périodiques, les régions et autres acteurs régionaux établissent pour la fin de chaque année, à l'attention du service
 compétent, un rapport d'activité faisant référence au contrat de prestations
 établi avec l'Etat.
 2
 
 Le service compétent s'assure de l'engagement ciblé et coordonné des
-moyens financiers, de leur mise en oeuvre dans le respect des droits fédéral et cantonal, ainsi que de la prise en considération des bases du développement durable.
+moyens financiers, de leur mise en oeuvre dans le respect des droits fédéral
+et cantonal, ainsi que de la prise en considération des bases du développement durable.
 3
 
 Le service compétent informe annuellement le département en charge de
@@ -92,13 +93,10 @@ Le Conseil d'Etat adapte les facteurs précédents en fonction des changements s
 3
 
 Toute commune mentionnée en annexe de cette ordonnance conserve au
-cours de l'ensemble de la période quadriennale en cours son statut de
-commune à problématique spécifique des régions de montagne et du milieu rural, même si au cours de cette période elle fusionnait avec une autre
-commune. *
+cours de l'ensemble de la période quadriennale en cours son statut de commune à problématique spécifique des régions de montagne et du milieu rural, même si au cours de cette période elle fusionnait avec une autre commune. *
 4
 
-Toute commune qui a perdu son statut de commune à problématique spécifique des régions de montagne et du milieu rural depuis la période quadriennale précédente peut encore, sur la base d'une stratégie de développement déjà accordée, percevoir des aides financières cantonales sur la
-période quadriennale en cours. *
+Toute commune qui a perdu son statut de commune à problématique spécifique des régions de montagne et du milieu rural depuis la période quadriennale précédente peut encore, sur la base d'une stratégie de développement déjà accordée, percevoir des aides financières cantonales sur la période quadriennale en cours. *
 5
 
 2
@@ -106,9 +104,8 @@ période quadriennale en cours. *
 901.100
 En matière d'aide au logement, toute demande portant sur un projet situé
 dans une commune qui a perdu son statut de commune à problématique
-spécifique des régions de montagne et du milieu rural depuis la période
-quadriennale précédente est éligible pour percevoir des aides financières
-cantonales au cours des deux premières années de la période quadriennale en cours. *
+spécifique des régions de montagne et du milieu rural depuis la période quadriennale précédente est éligible pour percevoir des aides financières cantonales au cours des deux premières années de la période quadriennale en
+cours. *
 6
 
 3 Mesures de politique régionale cantonale et de coopération
@@ -142,8 +139,8 @@ expertises supplémentaires.
 
 Le département compétent décide des aides à fonds perdu ainsi que des
 prêts de la Confédération et du canton d'un montant ne dépassant pas
-200'000 francs. Il fixe le montant des aides et les conditions auxquelles
-elles sont liées.
+200'000 francs. Il fixe le montant des aides et les conditions auxquelles elles
+sont liées.
 4
 
 Le Conseil d'Etat décide des aides à fonds perdu ainsi que des prêts de la
@@ -159,21 +156,22 @@ Art. 6
 Subventions aux organismes de développement régional
 
 Au sens de l'article 12 de la loi sur la politique régionale du 12 décembre
-2008, les régions, ou les autres acteurs régionaux peuvent recevoir des
-subventions de l'Etat uniquement sur la base d'une convention de prestations établie entre les deux parties. Celles-ci peuvent se monter à un maximum de 80 pour cent du budget annuel de l'entité concernée. Ces dispositions s'appliquent par analogie aux conventions intercantonales et transfrontalières.
+2008, les régions, ou les autres acteurs régionaux peuvent recevoir des subventions de l'Etat uniquement sur la base d'une convention de prestations
+établie entre les deux parties. Celles-ci peuvent se monter à un maximum de
+80 pour cent du budget annuel de l'entité concernée. Ces dispositions s'appliquent par analogie aux conventions intercantonales et transfrontalières.
 1
 
-La convention de prestations spécifie les prestations des cocontractants,
-y compris les conditions de paiement. Il règle également la teneur du rapport que le mandataire établit à l'attention du mandant, la durée de validité
-de ladite convention, ainsi que les conditions d'une possible dénonciation
-de la convention de prestations.
+La convention de prestations spécifie les prestations des cocontractants, y
+compris les conditions de paiement. Il règle également la teneur du rapport
+que le mandataire établit à l'attention du mandant, la durée de validité de ladite convention, ainsi que les conditions d'une possible dénonciation de la
+convention de prestations.
 2
 
 De plus les régions ou les autres acteurs régionaux peuvent recevoir du
-canton des subventions pour des travaux d'étude d'intérêts régionaux ou
-suprarégionaux. En général, la contribution ne doit pas dépasser les 30
-pour cent des coûts effectifs. Une contribution supérieure est de la compétence du Conseil d'Etat. Les demandes d'aide sont à adresser au service
-compétent avant le début des travaux, avec un programme détaillé des travaux, un calendrier, ainsi qu'une prévision des coûts.
+canton des subventions pour des travaux d'étude d'intérêts régionaux ou suprarégionaux. En général, la contribution ne doit pas dépasser les 30 pour
+cent des coûts effectifs. Une contribution supérieure est de la compétence
+du Conseil d'Etat. Les demandes d'aide sont à adresser au service compétent avant le début des travaux, avec un programme détaillé des travaux, un
+calendrier, ainsi qu'une prévision des coûts.
 3
 
 Lors de l'élaboration des programmes d'agglomérations, celles-ci seront
@@ -204,8 +202,8 @@ s'applique par analogie aux prêts fédéraux.
 4
 
 901.100
-Lors de prêts accordés à des personnes morales ou à des particuliers,
-ces derniers fournissent préalablement des garanties.
+Lors de prêts accordés à des personnes morales ou à des particuliers, ces
+derniers fournissent préalablement des garanties.
 4
 
 Art. 8
@@ -243,8 +241,7 @@ et après l'utilisation des fonds propres, et sur présentation d'un décompte
 correspondant aux investissements déjà réalisés.
 1
 
-Le montant versé ne doit pas dépasser le montant des investissements
-déjà réalisés.
+Le montant versé ne doit pas dépasser le montant des investissements déjà réalisés.
 2
 
 Le solde est versé à la fin des travaux de construction et sur présentation
@@ -253,9 +250,9 @@ d'un décompte final et des pièces justificatives originales. Le service compé
 
 Pour toute économie supérieure à 20 pour cent du devis présenté, le
 maître d'oeuvre est tenu de justifier cette différence. Si toutes les parties du
-projet ont été réalisées, et que les offres n'ont pas été exagérées, le montant accordé peut être payé. Si les parties du projet n'ont pas toutes été
-réalisées, si le financement du projet est excessif, ou si les offres établies
-ont été manifestement exagérées, le montant accordé est à réduire proportionnellement à la diminution réalisée.
+projet ont été réalisées, et que les offres n'ont pas été exagérées, le montant
+accordé peut être payé. Si les parties du projet n'ont pas toutes été réalisées, si le financement du projet est excessif, ou si les offres établies ont été
+manifestement exagérées, le montant accordé est à réduire proportionnellement à la diminution réalisée.
 4
 
 5
@@ -278,23 +275,22 @@ Lors de changements extraordinaires sur les marchés des taux d'intérêt et
 des capitaux, le Conseil d'Etat peut, durant les quatre ans, ajuster aux évolutions constatées la limite supérieure de la participation au bénéfice.
 3
 
-Les personnes morales qui versent une participation au bénéfice supérieure à la limite n'ont pas droit à des prêts sans intérêt. Les autres demandes sont examinées individuellement par le service compétent. Dans
-ce cas le demandeur doit faire la démonstration au canton de la nécessité
-d'un prêt sans intérêt.
+Les personnes morales qui versent une participation au bénéfice supérieure à la limite n'ont pas droit à des prêts sans intérêt. Les autres demandes sont examinées individuellement par le service compétent. Dans ce
+cas le demandeur doit faire la démonstration au canton de la nécessité d'un
+prêt sans intérêt.
 4
 
 Si la limite supérieure de la participation au bénéfice actuellement valable
-est franchie au cours de la durée d'un prêt, alors le prêt pour cette durée
-est corrigé d'un taux de même valeur.
+est franchie au cours de la durée d'un prêt, alors le prêt pour cette durée est
+corrigé d'un taux de même valeur.
 5
 
 Art. 12
 
 Aide aux infrastructures pour l'hôtellerie
 
-Les dispositions prévues concernant les prêts sont également valables,
-au niveau cantonal, pour la construction ou la rénovation d'établissements
-d'hébergement publics, ainsi que pour de simples cantonnements.
+Les dispositions prévues concernant les prêts sont également valables, au
+niveau cantonal, pour la construction ou la rénovation d'établissements d'hébergement publics, ainsi que pour de simples cantonnements.
 1
 
 Art. 13
@@ -311,13 +307,12 @@ Abaissement du prix des terrains et des immeubles
 
 Le montant de la subvention ne dépasse pas 50 pour cent de la prestation
 consentie par la collectivité de droit public. Si l'immeuble est bâti, la valeur
-du bâtiment entre en ligne de compte pour le calcul de la prestation
-consentie. *
+du bâtiment entre en ligne de compte pour le calcul de la prestation consentie. *
 1
 
 S'il s'agit de terrains, la subvention n'excède pas le montant de 15 francs
-par mètre carré, ou 1.5 francs par mètre carré pendant dix ans pour un
-droit de superficie.
+par mètre carré, ou 1.5 francs par mètre carré pendant dix ans pour un droit
+de superficie.
 2
 
 6
@@ -337,14 +332,14 @@ problèmes spécifiques des zones de montagne et du milieu rural selon l'article
 
 Des aides à fonds perdu peuvent être attribuées uniquement aux personnes physiques pour les aides au logement. Celles-ci sont versées de
 manière unique, et pour un montant correspondant au maximum aux dix
-pour cent du montant des investissements, mais au maximum 50'000
-francs par dossier. *
+pour cent du montant des investissements, mais au maximum 50'000 francs
+par dossier. *
 2
 
 Des prêts à taux d'intérêt favorable ou sans intérêt peuvent être attribués
 uniquement aux personnes morales pour les aides au logement. Ceux-ci
 portent sur une durée maximale de 20 ans. Les dispositions et conditions
-d'octroi de tels prêts sont réglées à l'article 7 et suivants de la présente or donnance.
+d'octroi de tels prêts sont réglées à l'article 7 et suivants de la présente ordonnance.
 3
 
 Sont soutenus en priorité les projets de rénovation et d'assainissement de
@@ -355,8 +350,8 @@ bâtiments à l'intérieur des zones de vieux villages, ainsi que ceux de nouvea
 
 Les projets de résidences secondaires ne peuvent pas percevoir d'aide.
 
-En cas d'aliénation de l'objet, le canton se réserve le droit de réclamer
-tout ou partie des montants alloués.
+En cas d'aliénation de l'objet, le canton se réserve le droit de réclamer tout
+ou partie des montants alloués.
 6
 
 Art. 16
@@ -364,11 +359,12 @@ Art. 16
 Promesse et paiement des contributions
 
 Conformément aux dispositions de l'article 14 de la présente ordonnance,
-la demande de contribution aux coûts est à adresser directement au service compétent, avant l'achat ou la location des terrains.
+la demande de contribution aux coûts est à adresser directement au service
+compétent, avant l'achat ou la location des terrains.
 1
 
-Les modalités correspondantes (contribution du canton aux coûts, procédure de versement des contributions cantonales aux coûts, durée du
-contrat et entrée en vigueur) sont réglées dans un contrat entre les collectivités publiques et le canton.
+Les modalités correspondantes (contribution du canton aux coûts, procédure de versement des contributions cantonales aux coûts, durée du contrat
+et entrée en vigueur) sont réglées dans un contrat entre les collectivités publiques et le canton.
 2
 
 Les collectivités publiques qui mettent des terrains à disposition s'assurent
@@ -390,8 +386,8 @@ comptable, et le cas échéant à visiter l'objet bénéficiant d'un soutien.
 1
 
 Dans le cas où les informations transmises sont fallacieuses, ou lorsque
-l'aide n'est pas affectée aux fins pour lesquelles elle était destinée, le
-contrat est dénoncé pour la fin d'un mois avec un préavis de deux mois.
+l'aide n'est pas affectée aux fins pour lesquelles elle était destinée, le contrat
+est dénoncé pour la fin d'un mois avec un préavis de deux mois.
 2
 
 Lorsque les conditions et charges ne sont plus remplies, le contrat est dénoncé pour la fin d'un mois avec un préavis de six mois.
@@ -401,8 +397,8 @@ Art. 18
 
 Entrée en vigueur
 
-La présente ordonnance abroge le règlement sur l'aide en matière d'investissements en faveur de l'équipement et le soutien financier de l'industrie et des métiers du 2 septembre 1998 et entre en vigueur au 1 er janvier
-2010.
+La présente ordonnance abroge le règlement sur l'aide en matière d'investissements en faveur de l'équipement et le soutien financier de l'industrie et
+des métiers du 2 septembre 1998 et entre en vigueur au 1er janvier 2010.
 1
 
 A1 Annexe 1 aux articles 3 alinéa 2 et 15
@@ -416,22 +412,21 @@ c)
 d) *
 
 Conches: Bellwald, Lax, Binn, Obergoms, Ernen, Goms;
-Rarogne oriental: Bister, Bettmeralp, Grengiols;
+Rarogne oriental: Bister, Bettmeralp;
 Brigue: Simplon, Zwischbergen;
 Viège: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas
-Almagell, Visperterminen, Saas Balen;
+Almagell, Saas Balen;
 e) * Rarogne occidental: Blatten, Ferden, Eischoll, Kippel;
 f) * Loèche: Albinen, Oberems, Ergisch, Guttet-Feschel, Inden;
 g) * Herens: Evolène, Saint-Martin, Hérémence, Mont-Noble;
 h)
 Martigny: Isérables, Trient;
+i) * Entremont: Bourg-Saint-Pierre, Liddes;
 8
 
 901.100
-i) *
 j) *
 
-Entremont: Bourg-Saint-Pierre, Liddes;
 St-Maurice: Finhaut.
 
 9
@@ -439,24 +434,8 @@ St-Maurice: Finhaut.
 901.100
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
+Adoption
 09.12.2009
-
-Entrée en
-vigueur
-01.01.2010
-
-Acte législatif
-
-BO/Abl. 51/2009
-
 21.12.2011
 21.12.2011
 18.12.2013
@@ -472,7 +451,13 @@ BO/Abl. 51/2009
 20.12.2017
 20.12.2017
 07.11.2018
+26.01.2022
+26.01.2022
 
+10
+
+Entrée en vigueur
+01.01.2010
 01.01.2012
 01.01.2012
 01.01.2014
@@ -488,7 +473,11 @@ BO/Abl. 51/2009
 01.01.2018
 01.01.2018
 01.01.2019
+01.01.2022
+01.01.2022
 
+Elément
+Acte législatif
 Art. 14 al. 1
 Art. 14 al. 3
 Art. 3 al. 4
@@ -504,9 +493,11 @@ Art. A1-1 al. 1, g)
 Art. A1-1 al. 1, i)
 Art. A1-1 al. 1, j)
 Art. 15 al. 2
+Art. A1-1 al. 1, b)
+Art. A1-1 al. 1, d)
 
-première
-version
+Modification
+première version
 modifié
 abrogé
 introduit
@@ -522,9 +513,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
-10
-
+Source publication
+BO/Abl. 51/2009
 BO/Abl. 52/2011
 BO/Abl. 52/2011
 BO/Abl. 3/2014
@@ -540,22 +533,14 @@ BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 RO/AGS 2018-066
+RO/AGS 2022-009
+RO/AGS 2022-009
 
 901.100
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-09.12.2009
-
-Entrée en
-vigueur
-01.01.2010
-
 Art. 3 al. 4
 Art. 3 al. 5
 Art. 3 al. 6
@@ -565,6 +550,8 @@ Art. 15 al. 2
 Art. A1-1 al. 1
 Art. A1-1 al. 1, a)
 Art. A1-1 al. 1, b)
+Art. A1-1 al. 1, b)
+Art. A1-1 al. 1, d)
 Art. A1-1 al. 1, d)
 Art. A1-1 al. 1, e)
 Art. A1-1 al. 1, f)
@@ -572,6 +559,8 @@ Art. A1-1 al. 1, g)
 Art. A1-1 al. 1, i)
 Art. A1-1 al. 1, j)
 
+Adoption
+09.12.2009
 18.12.2013
 18.12.2013
 18.12.2013
@@ -581,13 +570,17 @@ Art. A1-1 al. 1, j)
 20.12.2017
 20.12.2017
 20.12.2017
+26.01.2022
 20.12.2017
+26.01.2022
 20.12.2017
 20.12.2017
 20.12.2017
 20.12.2017
 20.12.2017
 
+Entrée en vigueur
+01.01.2010
 01.01.2014
 01.01.2014
 01.01.2014
@@ -597,7 +590,9 @@ Art. A1-1 al. 1, j)
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2022
 01.01.2018
+01.01.2022
 01.01.2018
 01.01.2018
 01.01.2018
@@ -605,11 +600,7 @@ Art. A1-1 al. 1, j)
 01.01.2018
 
 Modification
-
-Source publication
-
-première
-version
+première version
 introduit
 introduit
 introduit
@@ -625,7 +616,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
+Source publication
 BO/Abl. 51/2009
 BO/Abl. 3/2014
 BO/Abl. 3/2014
@@ -636,7 +630,9 @@ RO/AGS 2018-066
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
+RO/AGS 2022-009
 BO/Abl. 52/2017
+RO/AGS 2022-009
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017

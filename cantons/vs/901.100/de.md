@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/99321/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/243917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesetz über die Regionalpolitik
-vom 09.12.2009 (Stand 01.01.2019)
+vom 09.12.2009 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 15, 31 und 38 der Kantonsverfassung;
@@ -48,14 +48,12 @@ Art. 2
 Aufsicht
 
 Eine regelmässige Kontrolle der finanziellen Engagements wird gemäss
-den Richtlinien des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 und mittels
-der zuständigen Dienststelle verfügbaren Controlling Instrumente vorgenommen.
+den Richtlinien des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 und mittels der
+zuständigen Dienststelle verfügbaren Controlling Instrumente vorgenommen.
 1
 
 Zusätzlich zu den periodischen Kontrollen verfassen die Regionen und die
-anderen regionalen Akteure zuhanden der zuständigen Dienststelle per
-Ende jedes Jahres einen Tätigkeitsbericht, der Bezug auf die mit dem Staat
-abgeschlossene Leistungsvereinbarung nimmt.
+anderen regionalen Akteure zuhanden der zuständigen Dienststelle per Ende jedes Jahres einen Tätigkeitsbericht, der Bezug auf die mit dem Staat abgeschlossene Leistungsvereinbarung nimmt.
 2
 
 Die zuständige Dienststelle überprüft, ob die Gelder zielgerichtet, koordiniert und unter Berücksichtigung der Grundsätze der nachhaltigen Entwicklung eingesetzt wurden und dass bei der Ausführung eidgenössisches und
@@ -87,7 +85,8 @@ Extensivierung/Intensivierung der Bodennutzung;
 Übermässige Entwicklung von Steuerlast und Überbauung;
 Dynamisierung des tertiären Sektors.
 
-Bei diesen Zonen handelt es sich um Gemeindegebiete, welche im Anhang zu dieser Verordnung aufgeführt sind.
+Bei diesen Zonen handelt es sich um Gemeindegebiete, welche im Anhang
+zu dieser Verordnung aufgeführt sind.
 2
 
 Der Staatsrat überprüft diese Faktoren alle vier Jahre anhand der sozioökonomischen Veränderungen.
@@ -99,8 +98,7 @@ Der Staatsrat überprüft diese Faktoren alle vier Jahre anhand der sozioökonom
 Eine im Anhang dieser Verordnung aufgeführte Gemeinde behält während
 der gesamten laufenden Vierjahresperiode ihren Statuts als Gemeinde mit
 spezifischen Problemstellungen des Berggebietes und des ländlichen
-Raums, auch wenn sie während dieser Zeit mit einer anderen Gemeinde
-fusioniert. *
+Raums, auch wenn sie während dieser Zeit mit einer anderen Gemeinde fusioniert. *
 4
 
 Verliert eine Gemeinde ihren Status als Gemeinde mit spezifischen Problemstellungen des Berggebietes und des ländlichen Raums, den sie in der
@@ -108,10 +106,8 @@ vorangegangenen Vierjahresperiode inne hatte, kann sie auf der Grundlage
 einer bereits genehmigten Entwicklungsstrategie noch während der darauffolgenden Vierjahresperiode Finanzhilfen vom Kanton erhalten. *
 5
 
-Wohnbauhilfe für Projekte in einer Gemeinde, die ihren Status als
-Gemeinde mit spezifischen Problemstellungen des Berggebietes und des
-ländlichen Raums, den sie in der vorangegangenen Vierjahresperiode inne
-hatte, verloren hat, kann noch während den ersten beiden Jahren der laufenden Vierjahresperiode weiter gewährt werden. *
+Wohnbauhilfe für Projekte in einer Gemeinde, die ihren Status als Gemeinde mit spezifischen Problemstellungen des Berggebietes und des ländlichen
+Raums, den sie in der vorangegangenen Vierjahresperiode inne hatte, verloren hat, kann noch während den ersten beiden Jahren der laufenden Vierjahresperiode weiter gewährt werden. *
 6
 
 3 Massnahmen der kantonalen Regionalpolitik und der
@@ -138,7 +134,8 @@ die zuständige Dienststelle.
 2
 
 Die zuständige Dienststelle erstellt auf dieser Basis einen Antrag an die
-Entscheidinstanz, nachdem die unmittelbar betroffenen Dienststellen angehört wurden. Im Rahmen dieses Vorgehens kann die zuständige Dienststelle zusätzliche Gutachten verlangen.
+Entscheidinstanz, nachdem die unmittelbar betroffenen Dienststellen angehört wurden. Im Rahmen dieses Vorgehens kann die zuständige Dienststelle
+zusätzliche Gutachten verlangen.
 3
 
 3
@@ -157,12 +154,9 @@ Art. 6
 
 Subventionen an die Organisationen der Regionalentwicklung
 
-Im Sinne von Artikel 12 des Gesetzes über die Regionalpolitik vom 12.
-Dezember 2008 können die Regionen oder andere regionale Akteure nur
-Subventionen vom Kanton empfangen, wenn eine Leistungsvereinbarung
-zwischen den beiden Parteien abgeschlossen wird. Diese betragen maximal 80 Prozent des jährlichen Budgets der entsprechenden Organisation.
-Diese Bestimmungen finden gleichermassen Anwendung auf interkantonale
-und grenzüberschreitende Konventionen.
+Im Sinne von Artikel 12 des Gesetzes über die Regionalpolitik vom 12. Dezember 2008 können die Regionen oder andere regionale Akteure nur Subventionen vom Kanton empfangen, wenn eine Leistungsvereinbarung zwischen den beiden Parteien abgeschlossen wird. Diese betragen maximal 80
+Prozent des jährlichen Budgets der entsprechenden Organisation. Diese Bestimmungen finden gleichermassen Anwendung auf interkantonale und
+grenzüberschreitende Konventionen.
 1
 
 Die Leistungsvereinbarung präzisiert die von beiden Seiten zu erbringenden Leistungen und die Zahlungsmodalitäten. Zudem definiert sie die Form
@@ -174,13 +168,15 @@ Zusätzlich können Regionen oder die anderen regionale Akteure vom
 Kanton Subventionen für Planungsarbeiten von regionalem oder überregionalem Interesse erhalten. Dabei darf der Beitragssatz im allgemeinen 30
 Prozent der effektiven Kosten nicht überschreiten. Ein höherer Beitragssatz
 liegt im Kompetenzbereich des Staatsrates. Die Beitragsgesuche sind vor
-Beginn der Arbeiten mit einem detaillierten Arbeitsprogramm, einem Zeitplan und einem Kostenvoranschlag an die zuständige Dienststelle zu richten.
+Beginn der Arbeiten mit einem detaillierten Arbeitsprogramm, einem Zeitplan
+und einem Kostenvoranschlag an die zuständige Dienststelle zu richten.
 3
 
 Die Agglomerationen werden bei der Erarbeitung der Agglomerationsprogramme beratend von den Dienststellen des Kantons unterstützt.
 4
 
-Die Erarbeitung von Agglomerationsprogrammen kann bis zu deren Einreichung beim Bund und den eventuell daraus resultierenden Anpassungsund Vorbereitungsarbeiten finanziell unterstützt werden.
+Die Erarbeitung von Agglomerationsprogrammen kann bis zu deren Einreichung beim Bund und den eventuell daraus resultierenden Anpassungs- und
+Vorbereitungsarbeiten finanziell unterstützt werden.
 5
 
 4
@@ -212,7 +208,11 @@ Art. 8
 
 Vorzeitiger Baubeginn
 
-Kann der Arbeitsbeginn von der Bauherrschaft nicht aufgeschoben werden, muss bei der zuständigen Region oder bei den anderen regionalen Akteuren vor dem Baubeginn eine Bewilligung zum vorzeitigen Baubeginn eingeholt werden. Eine Kopie dieser Bewilligung wird anschliessend der zuständigen Dienststelle übermittelt.
+Kann der Arbeitsbeginn von der Bauherrschaft nicht aufgeschoben werden,
+muss bei der zuständigen Region oder bei den anderen regionalen Akteuren
+vor dem Baubeginn eine Bewilligung zum vorzeitigen Baubeginn eingeholt
+werden. Eine Kopie dieser Bewilligung wird anschliessend der zuständigen
+Dienststelle übermittelt.
 1
 
 Art. 9
@@ -223,9 +223,7 @@ Ausnahmsweise kann die zuständige Stelle gemäss Artikel 5 dieser Verordnung w�
 verzichten, wenn es die finanzielle Situation des Gesuchstellers erfordert.
 1
 
-Hierfür ist der zuständigen Stelle ein Gesuch einzureichen, in welchem
-dargelegt wird, wie sich die finanzielle Situation präsentiert und welche
-Massnahmen zur Verbesserung dieser Situation ergriffen werden.
+Hierfür ist der zuständigen Stelle ein Gesuch einzureichen, in welchem dargelegt wird, wie sich die finanzielle Situation präsentiert und welche Massnahmen zur Verbesserung dieser Situation ergriffen werden.
 2
 
 Art. 10
@@ -236,7 +234,8 @@ Die Darlehen werden als Baukredit bis maximal 80 Prozent des zugesicherten Betra
 Eigenmittel unter Vorweisen der entsprechenden Übersicht der bereits getätigten Investitionen entrichtet.
 1
 
-Der ausbezahlte Betrag darf den Betrag der bereits getätigten Investitionen nicht übersteigen.
+Der ausbezahlte Betrag darf den Betrag der bereits getätigten Investitionen
+nicht übersteigen.
 2
 
 5
@@ -271,10 +270,9 @@ kann der Staatsrat die Obergrenze der Gewinnbeteiligung auch innerhalb
 dieser vier Jahre den veränderten Verhältnissen anpassen.
 3
 
-Sämtliche juristischen Personen, die eine höhere Gewinnbeteiligung als
-die Obergrenze auszahlen, haben kein Anrecht auf zinslose Darlehen. Die
-übrigen Anfragen werden von der dafür zuständigen Dienststelle fallweise
-überprüft. Dabei muss der Gesuchsteller dem Kanton die Notwendigkeit eines zinslosen Darlehens plausibel darlegen.
+Sämtliche juristischen Personen, die eine höhere Gewinnbeteiligung als die
+Obergrenze auszahlen, haben kein Anrecht auf zinslose Darlehen. Die übrigen Anfragen werden von der dafür zuständigen Dienststelle fallweise überprüft. Dabei muss der Gesuchsteller dem Kanton die Notwendigkeit eines
+zinslosen Darlehens plausibel darlegen.
 4
 
 Wird während der Laufzeit des Darlehens die aktuell gültige Obergrenze
@@ -305,13 +303,12 @@ Art. 14
 
 Senkung der Grundstück- und Immobilienpreise
 
-Der Betrag der Subvention darf 50 Prozent der erbrachten Leistung der
-öffentlich-rechtlichen Körperschaft nicht übersteigen. Handelt es sich um
-erstellte Gebäulichkeiten, wird der Wert des Gebäudes zur Berechnung der
-erbrachten Leistung berücksichtigt. *
+Der Betrag der Subvention darf 50 Prozent der erbrachten Leistung der öffentlich-rechtlichen Körperschaft nicht übersteigen. Handelt es sich um erstellte Gebäulichkeiten, wird der Wert des Gebäudes zur Berechnung der erbrachten Leistung berücksichtigt. *
 1
 
-Handelt es sich um Boden, darf die Subvention den Betrag von 15 Franken pro Quadratmeter nicht übersteigen oder 1.50 Franken pro Quadratmeter während zehn Jahren für ein Baurecht.
+Handelt es sich um Boden, darf die Subvention den Betrag von 15 Franken
+pro Quadratmeter nicht übersteigen oder 1.50 Franken pro Quadratmeter
+während zehn Jahren für ein Baurecht.
 2
 
 3
@@ -326,13 +323,12 @@ Wohnbauhilfe kann in den Gebieten gewährt werden, welche spezifische
 Problemstellungen des Berggebiets und des ländlichen Raums gemäss Artikel 3 der Verordnung aufweisen (Anhang 1).
 1
 
-A fonds perdu-Hilfen für die Wohnbauhilfe können ausschliesslich natürlichen Personen gewährt werden. Diese werden mittels einer einmaligen
-Zahlung vorgenommen und betragen maximal zehn Prozent der Investitionssumme, höchstens aber 50'000 Franken pro Dossier. *
+A fonds perdu-Hilfen für die Wohnbauhilfe können ausschliesslich natürlichen Personen gewährt werden. Diese werden mittels einer einmaligen Zahlung vorgenommen und betragen maximal zehn Prozent der Investitionssumme, höchstens aber 50'000 Franken pro Dossier. *
 2
 
-Darlehen zu günstigen Zinssätzen oder ohne Verzinsung mit einer maximalen Laufzeit von 20 Jahren können ausschliesslich an juristische Personen ausgerichtet werden. Die Voraussetzungen und Bedingungen um in
-den Genuss solcher Darlehen zu kommen sind in Artikel 7 und folgende
-dieser Verordnung geregelt.
+Darlehen zu günstigen Zinssätzen oder ohne Verzinsung mit einer maximalen Laufzeit von 20 Jahren können ausschliesslich an juristische Personen ausgerichtet werden. Die Voraussetzungen und Bedingungen um in den
+Genuss solcher Darlehen zu kommen sind in Artikel 7 und folgende dieser
+Verordnung geregelt.
 3
 
 Pritoritär werden Renovations- und Sanierungsvorhaben innerhalb von alten Dorfteilen sowie Neuzuzüger unterstützt.
@@ -374,11 +370,12 @@ Rückzahlung
 Aufgrund von irreführenden Angaben oder der Nichterfüllung von Auflagen
 und Bedingungen kann das Departement die geleistete Hilfe zurückfordern.
 Es ist während der gesamten Dauer der Hilfe befugt, vom Empfänger der
-Hilfe statistische und buchhalterische Auskünfte einzuverlangen und das
-unterstützte Objekt gegebenenfalls zu besichtigen.
+Hilfe statistische und buchhalterische Auskünfte einzuverlangen und das unterstützte Objekt gegebenenfalls zu besichtigen.
 1
 
-Bei irreführenden Angaben oder wenn die Hilfe nicht für den vorgesehenen Zweck verwendet wird, wird der Vertrag auf Ende eines Monats und einer Frist von zwei Monaten gekündigt.
+Bei irreführenden Angaben oder wenn die Hilfe nicht für den vorgesehenen
+Zweck verwendet wird, wird der Vertrag auf Ende eines Monats und einer
+Frist von zwei Monaten gekündigt.
 2
 
 Wenn die Auflagen und Bedingungen nicht mehr erfüllt sind, so wird der
@@ -389,7 +386,8 @@ Art. 18
 
 Inkraftsetzung
 
-Diese Verordnung ersetzt das Reglement über Investitionshilfe zu Gunsten von Infrastrukturvorhaben und Finanzhilfen zur Industrie- und Gewerbeförderung vom 2. September 1998 und tritt am 1. Januar 2010 in Kraft.
+Diese Verordnung ersetzt das Reglement über Investitionshilfe zu Gunsten
+von Infrastrukturvorhaben und Finanzhilfen zur Industrie- und Gewerbeförderung vom 2. September 1998 und tritt am 1. Januar 2010 in Kraft.
 1
 
 8
@@ -406,10 +404,9 @@ c)
 d) *
 
 Goms: Bellwald, Lax, Binn, Obergoms, Ernen, Goms;
-Östlich Raron: Bister, Bettmeralp, Grengiols;
+Östlich Raron: Bister, Bettmeralp;
 Brig: Simplon, Zwischbergen;
-Visp: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas
-Almagell, Visperterminen, Saas Balen;
+Visp: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas Almagell, Saas Balen;
 e) * Westlich Raron: Blatten, Ferden, Eischoll, Kippel;
 f) * Leuk: Albinen, Oberems, Ergisch, Guttet-Feschel, Inden;
 g) * Herens: Evolène, Saint-Martin, Hérémence, Mont-Noble;
@@ -440,6 +437,8 @@ Beschluss
 20.12.2017
 20.12.2017
 07.11.2018
+26.01.2022
+26.01.2022
 
 10
 
@@ -460,6 +459,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2019
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -478,6 +479,8 @@ Art. A1-1 Abs. 1, g)
 Art. A1-1 Abs. 1, i)
 Art. A1-1 Abs. 1, j)
 Art. 15 Abs. 2
+Art. A1-1 Abs. 1, b)
+Art. A1-1 Abs. 1, d)
 
 Änderung
 Erstfassung
@@ -486,6 +489,8 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -514,6 +519,8 @@ BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 RO/AGS 2018-066
+RO/AGS 2022-009
+RO/AGS 2022-009
 
 901.100
 
@@ -529,6 +536,8 @@ Art. 15 Abs. 2
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1, a)
 Art. A1-1 Abs. 1, b)
+Art. A1-1 Abs. 1, b)
+Art. A1-1 Abs. 1, d)
 Art. A1-1 Abs. 1, d)
 Art. A1-1 Abs. 1, e)
 Art. A1-1 Abs. 1, f)
@@ -547,7 +556,9 @@ Beschluss
 20.12.2017
 20.12.2017
 20.12.2017
+26.01.2022
 20.12.2017
+26.01.2022
 20.12.2017
 20.12.2017
 20.12.2017
@@ -565,7 +576,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2022
 01.01.2018
+01.01.2022
 01.01.2018
 01.01.2018
 01.01.2018
@@ -589,6 +602,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 51/2009
@@ -601,7 +616,9 @@ RO/AGS 2018-066
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
+RO/AGS 2022-009
 BO/Abl. 52/2017
+RO/AGS 2022-009
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
