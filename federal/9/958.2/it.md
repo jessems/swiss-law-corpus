@@ -4,8 +4,8 @@ sr: "958.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/689"
 title: "Ordinanza del 30 novembre 2018 concernente il riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera"
 lang: "it"
-version: "2018-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/689/20181130/it/xml/fedlex-data-admin-ch-eli-cc-2018-689-20181130-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/689/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-689-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>concernente il riconoscimento di sedi di negoziazione estere per il commercio di titoli di partecipazione di società con sede in Svizzera
 
-del 30 novembre 2018 (Stato 30 novembre 2018) (Stato 30 novembre 2018)
+del 30 novembre 2018 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -71,9 +71,12 @@ La presente ordinanza è considerata alla stregua di una legge sui mercati finan
 
 ###### Art. 6 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 30 novembre 2018 alle ore 20.00 con effetto sino al 31 dicembre 2021.
+<sup>1</sup> La presente ordinanza entra in vigore il 30 novembre 2018 alle ore 20.00 con effetto sino al 31 dicembre 2021.
+
+<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2025.[^5]
 
 [^1]: RS 101
 [^2]: RS 958.1
 [^3]: RS 958.1
 [^4]: RS 956.1
+[^5]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 865).
