@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordinanza del 30 novembre 2001 sull'adempimento di compiti di polizia giudiziaria in seno all'Ufficio federale di polizia"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20170901/it/xml/fedlex-data-admin-ch-eli-cc-2002-29-20170901-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’adempimento di compiti di polizia giudiziaria<br>in seno all’Ufficio federale di polizia
 
-del 30 novembre 2001 (Stato 1° settembre 2017) (Stato 1° settembre 2017)
+del 30 novembre 2001 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -162,9 +162,9 @@ Gli agenti di collegamento di fedpol adempiono segnatamente i compiti seguenti:[
 
 <sup>3</sup> Per adempiere i loro compiti gli agenti di collegamento di fedpol collaborano con le autorità estere ai sensi dell’articolo 13 capoverso 2 LUC e dell’articolo 6 capoverso 2 lettere a e b della presente ordinanza.[^28] Per la collaborazione con le autorità svizzere si applicano gli articoli 4–7.
 
-<sup>3bis</sup> Fedpol, d’intesa con l’Amministrazione federale delle dogane (AFD), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’AFD. Nel quadro dei compiti attribuiti da fedpol, gli agenti di collegamento dell’AFD sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, sempreché ciò sia necessario all’adempimento dei compiti.[^29]
+<sup>3bis</sup> Fedpol, d’intesa con l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^29], può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’UDSC. Nel quadro dei compiti attribuiti da fedpol, gli agenti di collegamento dell’UDSC sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, sempreché ciò sia necessario all’adempimento dei compiti.[^30]
 
-<sup>4</sup> La conclusione di accordi con l’estero sullo stazionamento degli agenti di collegamento di fedpol spetta al Dipartimento federale di giustizia e polizia.[^30]
+<sup>4</sup> La conclusione di accordi con l’estero sullo stazionamento degli agenti di collegamento di fedpol spetta al Dipartimento federale di giustizia e polizia.[^31]
 
 ###### Art. 9 Obbligo d’informazione nel settore della criminalità organizzata
 
@@ -183,11 +183,11 @@ Vanno comunicate l’apertura e l’archiviazione di procedure d’investigazion
 
 ###### Art. 10 Obbligo d’informazione nel settore del traffico illegale di stupefacenti
 
-<sup>1</sup> Soggiacciono all’obbligo d’informazione di cui all’articolo 10 LUC le autorità di perseguimento penale, segnatamente i pubblici ministeri, i giudici istruttori, le autorità preposte all’assistenza giudiziaria nonché gli organi della polizia giudiziaria dei Cantoni, incaricati di perseguire le infrazioni alla legge federale del 3 ottobre 1951[^31] sugli stupefacenti.
+<sup>1</sup> Soggiacciono all’obbligo d’informazione di cui all’articolo 10 LUC le autorità di perseguimento penale, segnatamente i pubblici ministeri, i giudici istruttori, le autorità preposte all’assistenza giudiziaria nonché gli organi della polizia giudiziaria dei Cantoni, incaricati di perseguire le infrazioni alla legge federale del 3 ottobre 1951[^32] sugli stupefacenti.
 
 <sup>2</sup> Conformemente all’articolo 10 LUC vanno comunicate tutte le procedure d’investigazione avviate per infrazioni alla legge federale del 3 ottobre 1951 sugli stupefacenti, nonché le relative misure tecniche di vigilanza. Ove l’infrazione riguardi soltanto il consumo e il traffico di esigue quantità di stupefacenti, ci si può limitare, indicando tale circostanza, a fornire informazioni concise.
 
-###### Art. 10a[^32] Sovvenzioni all’Istituto svizzero di polizia
+###### Art. 10a[^33] Sovvenzioni all’Istituto svizzero di polizia
 
 <sup>1</sup> Sono in particolare considerate prestazioni per le quali la Confederazione versa sovvenzioni all’Istituto svizzero di polizia (ISP) i corsi di formazione e di aggiornamento concernenti la sicurezza interna e organizzati per i collaboratori della Confederazione o degli organi cantonali di sicurezza. La sovvenzione è stabilita in modo forfettario in base al programma annuale dell’ISP.
 
@@ -195,9 +195,9 @@ Vanno comunicate l’apertura e l’archiviazione di procedure d’investigazion
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-L’ordinanza del 19 novembre 1997[^33] sugli Uffici centrali di polizia giudiziaria in seno all’Ufficio federale di polizia è abrogata.
+L’ordinanza del 19 novembre 1997[^34] sugli Uffici centrali di polizia giudiziaria in seno all’Ufficio federale di polizia è abrogata.
 
-###### Art. 12[^34] Entrata in vigore
+###### Art. 12[^35] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
@@ -211,7 +211,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 [^8]: RS 0.311.31
 [^9]: RS 0.311.41
 [^10]: RS 351.1
-[^11]: Nuovo testo giusta il n. 14 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^11]: Nuovo testo giusta l’all. n. 14 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
 [^12]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
 [^13]: RS 120
 [^14]: Nuovo testo giusta il n. I 12 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
@@ -220,18 +220,19 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 [^17]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in materia di riciclaggio di denaro.
 [^18]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 [^19]: RS 120
-[^20]: Nuovo testo giusta il n. 4 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^20]: Nuovo testo giusta l’all. 1 n. 4 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
 [^21]: RS 956.1
-[^22]: Abrogata dal n. 4 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
+[^22]: Abrogata dall’all. 1 n. 4 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
 [^23]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 [^24]: RS 152.1
 [^25]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
 [^26]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
 [^27]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
 [^28]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^29]: Introdotto dal n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^30]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^31]: RS 812.121
-[^32]: Introdotto dal n. II 5 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^33]: [RU 1998 34, 2000 766 art. 125 n. 1]
-[^34]: Nuovo testo giusta il n. I 12 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^29]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^30]: Introdotto dal n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^31]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^32]: RS 812.121
+[^33]: Introdotto dall’all. 4 n. II 5 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^34]: [RU 1998 34, 2000 766 art. 125 n. 1]
+[^35]: Nuovo testo giusta il n. I 12 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
