@@ -3,19 +3,19 @@ jurisdiction: "AG"
 number: "585.100"
 title: "Gesetz über den vorbeugenden Brandschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/585.100/versions/645/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/585.100/versions/3097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1219"
 format: "lexwork"
 ---
 
 585.100
 
-Gesetz<br>über den vorbeugenden Brandschutz
+Gesetz<br>über den vorbeugenden Brandschutz \*
 
-(Brandschutzgesetz)
+(Brandschutzgesetz, BSG)
 
-Vom 21.02.1989 (Stand 01.01.2009)
+Vom 21.02.1989 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -113,7 +113,7 @@ beschliesst:
 <sup>2</sup> Ihm obliegen namentlich
 
 - a) die Verfügung der Brandschutzmassnahmen für in seine feuerpolizeiliche Zuständigkeit fallende Bauten im Baubewilligungsverfahren;
-- b) die Durchführung der Feuerschau zur Feststellung von Brandschutzmängeln periodisch oder von Fall zu Fall.
+- b) \* die Durchführung von Abnahmekontrollen und periodischen Kontrollen zur Feststellung von Brandschutzmängeln nach Bedarf.
 
 <sup>3</sup> Der Gemeinderat kann zur Erfüllung seiner Aufgaben im Bereich des Brandschutzes Sachverständige (Kaminfeger, Baufachleute usw.) beiziehen.
 
@@ -124,12 +124,24 @@ beschliesst:
 <sup>1</sup> Die Aargauische Gebäudeversicherung sorgt für die Sicherstellung des Brandschutzes im Kantonsgebiet, namentlich durch
 
 - a) Überwachung des Vollzugs der Brandschutzvorschriften und Erlass der erforderlichen Weisungen,
-- b) Erteilung der in ihre Zuständigkeit fallenden Brandschutzbewilligungen und Durchführung der Abnahmekontrollen,
-- c) periodische Kontrollen der in ihre Bewilligungspflicht fallenden Gebäude, Anlagen und Einrichtungen; in begründeten Fällen können Sachverständige beigezogen oder Kontrollen den Gemeinden übertragen werden,
-- d) Durchführung von Instruktions- und Weiterbildungskursen für die kantonalen und kommunalen Brandschutzbehörden sowie die Kaminfeger,
+- b) \* Erteilung der in ihre Zuständigkeit fallenden Brandschutzbewilligungen,
+- c) \* Durchführung von Abnahmekontrollen und periodischen Kontrollen der in ihre Bewilligungspflicht fallenden Gebäude, Anlagen und Einrichtungen nach Bedarf; in begründeten Fällen können Sachverständige beigezogen werden,
+- d) \* Durchführung von Instruktions- und Weiterbildungskursen für die kantonalen und kommunalen Brandschutzbehörden,
 - e) Beratung von Behörden und Privaten in Brandschutzfragen sowie Aufklärung der Öffentlichkeit über die Brandverhütung.
 
 <sup>2</sup> Die Verwaltungskosten trägt die Aargauische Gebäudeversicherung, der die gestützt auf § 24 Abs. 2 eingehenden Gebühren zufallen.
+
+###### § 13a \* Kantonale und regionale Feuerverbote
+
+<sup>1</sup> Das für den Bevölkerungs- und Zivilschutz zuständige Departement kann bei ausserordentlicher Trockenheit ein kantonales oder regionales Feuerverbot verfügen.
+
+<sup>2</sup> Das Verbot wird auf Antrag des Kantonalen Führungsstabs (KFS) erlassen.
+
+###### § 13b \* Kommunale Feuerverbote
+
+<sup>1</sup> Die Gemeinden können ein von der Kantonsbehörde erlassenes Feuerverbot für ihr Gemeindegebiet verschärfen.
+
+<sup>2</sup> Erlässt der Kanton kein Feuerverbot, können die Gemeinden ein kommunales Feuerverbot verfügen.
 
 ###### § 14 Übertragung von Aufgaben an Dritte
 
@@ -153,59 +165,55 @@ beschliesst:
 
 <sup>3</sup> Ergibt die Nachkontrolle, dass die Mängel nicht behoben wurden, sind die erforderlichen Vollstreckungsmassnahmen nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^2] zu treffen.
 
-# 4. Kaminfegerdienst
+# 4. … \*
 
-###### § 17 Zweck
+###### § 17 \* …
 
-<sup>1</sup> Der Kaminfegerdienst bezweckt
+###### § 18 \* …
 
-- a) die fachmännische und vorschriftsgemässe Reinigung der Feuerungseinrichtungen im Interesse eines umweltfreundlichen und wirtschaftlichen Betriebes und zum Unterhalt der Anlagen;
-- b) die Verhütung von Brandschäden;
-- c) die Beratung im Zusammenhang mit Feuerungsanlagen.
+###### § 19 \* …
 
-<sup>2</sup> Der Regierungsrat erlässt die näheren Vorschriften über den Kaminfegerdienst.
+###### § 20 \* …
 
-###### § 18 Aufsicht
+###### § 21 \* …
 
-<sup>1</sup> Der Gemeinderat sorgt für die gesetzmässige Durchführung des Kaminfegerdienstes.
+###### § 22 \* …
 
-###### § 19 Voraussetzungen zur Berufsausübung
+###### § 23 \* …
 
-<sup>1</sup> Die Ausübung des Kaminfegerberufes im Gemeindegebiet bedarf einer Konzession des Gemeinderates.
+# 4<sup>bis</sup>. Feuerungsanlagen \*
 
-<sup>2</sup> Die Bewerber haben sich auszuweisen über
+###### § 23a \* Unterhaltspflicht
 
-- a) die mit Erfolg bestandene eidgenössische Meisterprüfung;
-- b) einen guten Leumund;
-- c) Wohnsitz im Kanton;
-- d) ausreichende Kenntnisse der Brandschutzvorschriften;
-- e) den Abschluss einer genügenden Berufshaftpflichtversicherung.
+<sup>1</sup> Der Unterhalt von Feuerungsanlagen liegt in der Eigenverantwortung der Eigentümerinnen und Eigentümer.
 
-###### § 20 Konzession der Gemeinde
+<sup>2</sup> Sie sind verpflichtet, ihre Anlagen in zweckmässigen Zeitabständen durch eine registrierte Fachperson sicherheitstechnisch warten zu lassen und allenfalls festgestellte Mängel zu beheben.
 
-<sup>1</sup> Die Konzession zur Berufsausübung wird für das ganze Gemeindegebiet einem Bewerber für die Dauer von vier Jahren erteilt. In grossen Gemeinden ist eine Aufteilung des Gemeindegebietes auf mehrere Kaminfeger zulässig.
+<sup>3</sup> Sie müssen die sicherheitstechnische Wartung sowie gegebenenfalls die Mängelbehebung belegen können.
 
-<sup>2</sup> Bei schwerer oder wiederholter Pflichtverletzung kann die Konzession mit sofortiger Wirkung entzogen werden.
+###### § 23b \* Sicherheitstechnische Wartung
 
-<sup>3</sup> Der Gemeinderat kann die Erteilung der Konzession abhängig machen von der Bereitschaft, Kontrollaufgaben gemäss der Brandschutz- und der Umweltschutzgesetzgebung zu übernehmen, besonders im Bereich des baulichen Brandschutzes, der Feuerschau und der Rauchgaskontrolle.
+<sup>1</sup> Die sicherheitstechnische Wartung hat fachgerecht nach den Regeln der Technik und den Brandschutzvorschriften zu erfolgen. Sie besteht aus
 
-<sup>4</sup> Dem Kaminfeger ist im Übrigen jede weitere Erwerbstätigkeit im Zusammenhang mit der Herstellung, dem Vertrieb oder dem Unterhalt von Feuerungs- und Tankanlagen untersagt.
+- a) der Kontrolle der Feuerungsanlage mit Aufstellungsraum,
+- b) der allenfalls nötigen Reinigung der Anlage.
 
-###### § 21 Kontrollpflicht
+<sup>2</sup> Die Fachperson hat Mängel, die den sicheren Betrieb der Feuerungsanlage gefährden, den Eigentümerinnen und Eigentümern schriftlich mitzuteilen, sofern sie die Mängel nicht gleich mit deren Einverständnis behebt. Nötigenfalls setzt sie ihnen eine angemessene Frist zur Behebung der Mängel.
 
-<sup>1</sup> Bei der Reinigung hat sich der Kaminfeger zu vergewissern, dass die Feuerungsanlagen und Kamine den Brandschutzvorschriften entsprechen.
+<sup>3</sup> Die Fachperson meldet der zuständigen Brandschutzbehörde wesentliche Mängel. Diese führt eine Nachkontrolle durch.
 
-<sup>2</sup> Festgestellte Brandschutzmängel sind dem Eigentümer der Anlage und der Brandschutzbehörde schriftlich zu melden. Dieser trifft die erforderlichen Massnahmen zur Behebung.
+###### § 23c \* Fachperson
 
-###### § 22 Angestellte des Kaminfegers
+<sup>1</sup> Zur selbständigen Ausführung der sicherheitstechnischen Wartung von Feuerungsanlagen ist befugt, wer
 
-<sup>1</sup> Der Kaminfeger kann Angestellten Arbeiten übertragen, für deren Erledigung seine persönliche Anwesenheit oder Mitwirkung nicht erforderlich ist.
+- a) mindestens über die Kompetenzen als Kaminfeger-Vorarbeiterin oder Kaminfeger-Vorarbeiter mit eidgenössischem Fachausweis oder eine gleichwertige Ausbildung verfügt, und
+- b) in der von der Aargauischen Gebäudeversicherung geführten öffentlichen Liste der Fachpersonen registriert ist.
 
-###### § 23 Kaminfegertarif
+<sup>2</sup> Bei schwerwiegender oder wiederholter Pflichtverletzung kann die Aargauische Gebäudeversicherung den Eintrag in der Liste mit sofortiger Wirkung löschen.
 
-<sup>1</sup> Der Gemeinderat legt den Tarif fest, nach dem der Kaminfeger für die ihm übertragenen Reinigungsarbeiten einschliesslich der Kontrollen der Feuerungs- und Rauchabzugsanlagen Rechnung stellen darf.
+###### § 23d \* Angestellte der Fachperson
 
-<sup>2</sup> Der Regierungsrat bestimmt den Höchsttarif, dessen Struktur für die Gemeindetarife verbindlich ist.
+<sup>1</sup> Die Fachperson kann Angestellten Arbeiten übertragen, für deren Erledigung ihre Anwesenheit oder Mitwirkung nicht erforderlich ist.
 
 # 5. Gebühren
 
@@ -213,7 +221,7 @@ beschliesst:
 
 <sup>1</sup> Für die Behandlung von Gesuchen um Erteilung von Bewilligungen und die Ausübung von Kontroll- und Vollstreckungsfunktionen im Sinne dieses Gesetzes kann die Gemeinde Gebühren erheben.
 
-<sup>2</sup> Für kantonale Gebühren erlässt der Regierungsrat einen entsprechenden Tarif im Rahmen des Dekretes über die durch den Staat zu beziehenden Gebühren[^3].
+<sup>2</sup> Die Aargauische Gebäudeversicherung erlässt ​für die Tätigkeiten, die sie gestützt auf dieses Gesetz wahrnimmt, einen Gebührentarif im Rahmen des Dekrets über die durch den Staat zu beziehenden Gebühren[^3]. Sie kann auf die Erhebung von Gebühren ganz oder teilweise verzichten. \*
 
 # 6. Rechtsschutz
 
@@ -229,7 +237,7 @@ beschliesst:
 
 ###### § 26 Strafen, Verfahren
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig diesem Gesetz oder den gestützt darauf ergangenen Ausführungsbestimmungen, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bestraft, soweit nicht eidgenössische Strafbestimmungen zur Anwendung gelangen. \*
+<sup>1</sup> Wer vorsätzlich oder fahrlässig diesem Gesetz oder den gestützt darauf ergangenen Ausführungsbestimmungen, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 10'000.– bestraft, soweit nicht eidgenössische Strafbestimmungen zur Anwendung gelangen. \*
 
 <sup>2</sup> Die Abwandlung erfolgt durch die für Übertretungen zuständigen ordentlichen Strafbehörden in dem hierfür geltenden Verfahren.
 
@@ -277,17 +285,61 @@ Bd. 13 S. 429
 | 19.09.2006 | 01.01.2008 | § 25 | totalrevidiert | 2007 S. 173 |
 | 04.12.2007 | 01.01.2009 | § 25 Abs. 1 | geändert | 2008 S. 367 |
 | 18.03.2008 | 01.01.2009 | § 26 Abs. 1 | geändert | 2008 S. 417 |
+| 08.12.2020 | 01.01.2022 | Erlasstitel | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 12 Abs. 2, lit. b) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13 Abs. 1, lit. b) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13 Abs. 1, lit. c) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13 Abs. 1, lit. d) | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13a | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 13b | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | Titel 4. | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 17 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 18 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 19 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 20 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 21 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 22 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23 | aufgehoben | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | Titel 4<sup>bis</sup>. | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23a | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23b | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23c | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 23d | eingefügt | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 24 Abs. 2 | geändert | AGS 2021/18-02 |
+| 08.12.2020 | 01.01.2022 | § 26 Abs. 1 | geändert | AGS 2021/18-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.02.1989 | 01.01.1992 | Erstfassung | Bd. 13 S. 429 |
+| Erlasstitel | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
 | § 6 | 18.06.1996 | 01.01.1997 | totalrevidiert | 1996 S. 335 |
+| § 12 Abs. 2, lit. b) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
 | § 13 | 19.09.2006 | 01.01.2008 | totalrevidiert | 2007 S. 173 |
+| § 13 Abs. 1, lit. b) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 13 Abs. 1, lit. c) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 13 Abs. 1, lit. d) | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
+| § 13a | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 13b | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| Titel 4. | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 17 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 18 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 19 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 20 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 21 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 22 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| § 23 | 08.12.2020 | 01.01.2022 | aufgehoben | AGS 2021/18-02 |
+| Titel 4<sup>bis</sup>. | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23a | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23b | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23c | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 23d | 08.12.2020 | 01.01.2022 | eingefügt | AGS 2021/18-02 |
+| § 24 Abs. 2 | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
 | § 25 | 19.09.2006 | 01.01.2008 | totalrevidiert | 2007 S. 173 |
 | § 25 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
 | § 26 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 417 |
+| § 26 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | AGS 2021/18-02 |
 
 [^1]: Heute: Aargauische Gebäudeversicherung
 [^2]: SAR 271.200
