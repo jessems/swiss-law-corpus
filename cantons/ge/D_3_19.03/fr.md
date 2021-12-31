@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 3 19.03"
 title: "Règlement fixant les émoluments de l'administration fiscale cantonale"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201286/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213058/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31863"
 format: "pdf"
 ---
 
 rsGE D 3 19.03: Règlement fixant les émoluments de l'administration fiscale cantonale ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement fixant les émoluments
 de l'administration fiscale
@@ -78,15 +79,12 @@ tenue d'une comptabilité simplifiée en vertu de l'article
 recettes et des dépenses, de l'état de la fortune ainsi
 que des prélèvements et apports privés concernant la
 période fiscale, par demande
-2° pour le contribuable propriétaire d'un immeuble, l'état
-locatif annuel pour chaque immeuble locatif, par
-demande
 
 20 francs
 40 francs
 60 francs(1)
 10 francs
-20 francs
+40 francs(2)
 
 10 francs
 10 francs
@@ -97,16 +95,21 @@ demande
 max. l'heure
 
 50 francs
-
-50 francs
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 3 19.03: Règlement fixant les émoluments de l'administration fiscale cantonale ...
+2°
+
+pour le contribuable propriétaire d'un immeuble, l'état
+locatif annuel pour chaque immeuble locatif, par
+demande
 2. Prix des documents
 Formules et publications éditées par l'administration
 fédérale : selon les tarifs fixés par cette dernière.
 
 Chapitre II
+
+50 francs
 
 Dispositions finales et transitoires
 
@@ -124,8 +127,9 @@ Intitulé
 D 3 19.03 R fixant les émoluments de
 l'administration fiscale
 cantonale
-Modification :
+Modifications :
 1. n.t. : 2/a
+2. n.t. : 2/c
 
 Date
 d'adoption
@@ -138,7 +142,9 @@ vigueur
 01.01.2019
 
 28.10.2020
+13.10.2021
 
 01.01.2021
+01.01.2022
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
