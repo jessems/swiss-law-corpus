@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Bundesgesetz vom 21. Juni 2019 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-126-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-126-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über das öffentliche Beschaffungswesen
 
 (BöB)
 
-vom 21. Juni 2019 (Stand am 1. Januar 2021)
+vom 21. Juni 2019 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 173 Absatz 2 der Bundesverfassung[^1], <br>in Ausführung des Protokolls vom 30. März 2012[^2]<br>zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen, <br>der Artikel 3 und 8 des Abkommens vom 21. Juni 1999[^3] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens, <br>von Artikel 3 von Anhang R des Übereinkommens vom 4. Januar 1960[^4] <br>zur Errichtung der Europäischen Freihandelsassoziation <br>sowie weiterer internationaler Übereinkommen, welche Marktzugangsverpflichtungen im Bereich des öffentlichen Beschaffungswesens enthalten, <br>nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 2017[^5],
+gestützt auf Artikel 173 Absatz 2 der Bundesverfassung[^1], <br>in Ausführung des Protokolls vom 30. März 2012[^2] <br>zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen, <br>der Artikel 3 und 8 des Abkommens vom 21. Juni 1999[^3] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens, <br>von Artikel 3 von Anhang R des Übereinkommens vom 4. Januar 1960[^4] <br>zur Errichtung der Europäischen Freihandelsassoziation <br>sowie weiterer internationaler Übereinkommen, welche Marktzugangsverpflichtungen im Bereich des öffentlichen Beschaffungswesens enthalten, <br>nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 2017[^5],
 
 beschliesst:
 
@@ -46,7 +46,7 @@ In diesem Gesetz bedeuten:
 - a. *Anbieterin:* natürliche oder juristische Person des privaten oder öffentlichen Rechts oder Gruppe solcher Personen, die Leistungen anbietet, sich um die Teilnahme an einer öffentlichen Ausschreibung, die Übertragung einer öffentlichen Aufgabe oder die Erteilung einer Konzession bewirbt;
 - b. *öffentliches Unternehmen:* Unternehmen, auf das staatliche Behörden aufgrund von Eigentum, finanzieller Beteiligung oder der für das Unternehmen einschlägigen Vorschriften unmittelbar oder mittelbar einen beherrschenden Einfluss ausüben können; ein beherrschender Einfluss wird vermutet, wenn das Unternehmen mehrheitlich durch den Staat oder durch andere öffentliche Unternehmen finanziert wird, wenn es hinsichtlich seiner Leitung der Aufsicht durch den Staat oder durch andere öffentliche Unternehmen unterliegt oder wenn dessen Verwaltungs-, Leitungs- oder Aufsichtsorgan mehrheitlich aus Mitgliedern besteht, die vom Staat oder von anderen öffentlichen Unternehmen ernannt worden sind;
 - c. *Staatsvertragsbereich:* Geltungsbereich der internationalen Verpflichtungen der Schweiz über das öffentliche Beschaffungswesen;
-- d. *Arbeitsbedingungen:* zwingende Vorschriften des Obligationenrechts[^6] über den Arbeitsvertrag, normative Bestimmungen der Gesamtarbeitsverträge und der Normalarbeitsverträge oder, wo diese fehlen, die orts- und branchenübichen Arbeitsbedingungen;
+- d. *Arbeitsbedingungen:* zwingende Vorschriften des Obligationenrechts[^6] über den Arbeitsvertrag, normative Bestimmungen der Gesamtarbeitsverträge und der Normalarbeitsverträge oder, wo diese fehlen, die orts- und branchenüblichen Arbeitsbedingungen;
 - e. *Arbeitsschutzbestimmungen:* Vorschriften des öffentlichen Arbeitsrechts, einschliesslich der Bestimmungen des Arbeitsgesetzes vom 13. März 1964[^7] und des zugehörigen Ausführungsrechts sowie der Bestimmungen zur Unfallverhütung.
 
 # 2. Kapitel: Geltungsbereich
@@ -1076,7 +1076,7 @@ Anhang 4
 
 ## 1 Schwellenwerte für Beschaffungen im Staatsvertragsbereich
 
-### 1.1 Protokoll vom 30. März 2012 zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen sowie Freihandelsabkommen.
+### 1.1 Protokoll vom 30. März 2012 zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen sowie Freihandelsabkommen
 
 | **Offenes oder selektives Verfahren** |  |  |  |
 |---|---|---|---|
@@ -1180,7 +1180,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^19]: BRB vom 12. Febr. 2020
 [^20]: Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11)
 [^21]: Ohne Schiedsgerichts- und Schlichtungsleistungen.
-[^22]: Die Schwellenwerte in Schweizerfranken gelten für die Jahre 2016 und 2017.
+[^22]: Die Schwellenwerte in Schweizerfranken gelten für die Jahre 2022 und 2023.
 [^23]: SR 0.822.713.9
 [^24]: SR 0.822.719.7
 [^25]: SR 0.822.719.9
@@ -1189,5 +1189,5 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^28]: SR 0.822.721.1
 [^29]: SR 0.822.723.8
 [^30]: SR 0.822.728.2
-[^31]: [AS 1996 508, 1997 2465 Anhang Ziff. 3, 2006 2197 Anhang Ziff. 11, 2007 5635 Art. 25 Ziff. 1, 2011 5659 Anhang Ziff. 1 6515 Art. 26 Ziff. 1, 2012 3655 Ziff. I 2, 2015 773, 2017 7563 Anhang Ziff. II 1, 2019 4101 Art. 1]
+[^31]: [AS 1996 508; 1997 2465 Anhang Ziff. 3; 2006 2197 Anhang Ziff. 11; 2007 5635 Art. 25 Ziff. 1; 2011 5659 Anhang Ziff. 1, 6515 Art. 26 Ziff. 1; 2012 3655 Ziff. I 2; 2015 773; 2017 7563 Anhang Ziff. II 1; 2019 4101 Art. 1]
 [^32]: Die Änderungen können unter AS 2020 641 konsultiert werden.
