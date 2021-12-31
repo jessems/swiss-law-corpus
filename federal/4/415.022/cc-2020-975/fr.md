@@ -4,8 +4,8 @@ sr: "415.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/975"
 title: "Ordonnance du 18 décembre 2020 sur l'octroi aux clubs de sports d'équipe professionnels et semi-professionnels de contributions à fonds perdu et de prêts visant à atténuer les conséquences de l'épidémie de COVID-19 (Ordonnance COVID-19 sports d'équipe)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-975-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-975-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’octroi aux clubs de sports d’équipe professionnels<br>e
 
 (Ordonnance COVID-19 sports d’équipe)
 
-du 18 décembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 décembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -74,15 +74,16 @@ La demande doit comporter toutes les informations nécessaires à l’octroi de 
 Les demandes doivent être déposées:
 
 - a. d’ici au 30 avril 2021 pour les matches joués entre le 1<sup>er</sup> janvier 2021 et le 31 mars 2021;
-- b. d’ici au 31 juillet 2021 pour les matches joués entre le 31 mars 2021 et la fin de la saison 2020/2021.[^6]
+- b. d’ici au 31 juillet 2021 pour les matches joués entre le 31 mars 2021 et la fin de la saison 2020/2021;
+- c.[^6] d’ici au 15 juin 2022 pour les matches de la saison 2021/2022.[^7]
 
-<sup>2</sup> L’OFSPO statue sur les demandes par voie de décision.[^7]
+<sup>2</sup> L’OFSPO statue sur les demandes par voie de décision.[^8]
 
 <sup>3</sup>
 
 Aucune contribution n’est versée:
 
-- a.[^8] ...
+- a.[^9] ...
 - b. pour les matches annulés.
 
 <sup>4</sup> Les contributions pour les matches reportés sont versées pour la période où les matches sont effectivement joués, si les conditions d’octroi des contributions sont encore remplies à ce moment.
@@ -97,15 +98,15 @@ Aucune contribution n’est versée:
 
 <sup>4</sup> L’OFSPO peut, sur demande d’un club, tenir compte du revenu annuel moyen au 13 mars 2020.
 
-<sup>5</sup> Le club doit maintenir le revenu moyen réduit jusqu’au 31 décembre 2021.[^9]
+<sup>5</sup> Le club doit maintenir le revenu moyen réduit jusqu’au 31 décembre 2021.[^10]
 
-###### Art. 6a[^10] Masse salariale globale de la saison 2019/2020
+###### Art. 6a[^11] Masse salariale globale de la saison 2019/2020
 
 <sup>1</sup> Est réputée masse salariale globale d’un club pendant la saison 2019/2020 au sens de l’art. 12*b*, al. 6, let. c, de la loi COVID-19 du 25 septembre 2020 la somme des revenus convenus contractuellement pour cette saison.
 
 <sup>2</sup> Toute modification de la structure du club qui ne concerne pas l’exploitation de l’équipe qui évolue dans une des ligues visées à l’art. 12*b*, al. 1, de la loi COVID-19 entraîne une adaptation correspondante de la masse salariale globale.
 
-###### Art. 7[^11] Augmentation du revenu en cas de promotion dans une ligue supérieure
+###### Art. 7[^12] Augmentation du revenu en cas de promotion dans une ligue supérieure
 
 Les clubs promus dans une ligue supérieure à l’issue de la saison 2019/2020 peuvent augmenter de 50 % au plus leur masse salariale globale au sens de l’art. 12*b*, al. 6, let. c, de la loi COVID-19 du 25 septembre 2020.
 
@@ -113,7 +114,7 @@ Les clubs promus dans une ligue supérieure à l’issue de la saison 2019/2020 
 
 Ont trait à l’encouragement de la relève et à la promotion des femmes toutes les mesures du club, notamment les activités et les libéralités visant à promouvoir le sport auprès des enfants et des jeunes ainsi que des femmes.
 
-###### Art. 8a[^12] Montant des contributions
+###### Art. 8a[^13] Montant des contributions
 
 Les contributions sont allouées en fonction des crédits disponibles et selon le principe de l’égalité de traitement entre tous les requérants.
 
@@ -129,9 +130,9 @@ Durant les cinq années suivant la perception de contributions, le club est tenu
 
 <sup>2</sup> L’OFSPO informe le public des comptes rendus des clubs.
 
-###### Art. 9a[^13] Remboursement des contributions
+###### Art. 9a[^14] Remboursement des contributions
 
-Si un club ne respecte pas les conditions prévues à l’art. 12*b*, al. 6, de la loi COVID-19 du 25 septembre 2020 ou dissimule le fait que ces conditions ne sont pas remplies, les contributions sont réputées allouées indûment. L’OFSPO en réclame le remboursement conformément aux dispositions de la loi du 5 octobre 1990 sur les subventions[^14].
+Si un club ne respecte pas les conditions prévues à l’art. 12*b*, al. 6, de la loi COVID-19 du 25 septembre 2020 ou dissimule le fait que ces conditions ne sont pas remplies, les contributions sont réputées allouées indûment. L’OFSPO en réclame le remboursement conformément aux dispositions de la loi du 5 octobre 1990 sur les subventions[^15].
 
 ###### Art. 10 Remboursement des contributions
 
@@ -148,7 +149,7 @@ Subsidiairement aux contributions à fonds perdu, des prêts peuvent être accor
 
 ###### Art. 12 Prise en compte des prêts déjà octroyés
 
-Les prêts déjà octroyés en vertu de l’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^15] sont pris en compte dans le calcul du montant maximum prévu à l’art. 13, al. 2, de la loi COVID-19 du 25 septembre 2020.
+Les prêts déjà octroyés en vertu de l’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^16] sont pris en compte dans le calcul du montant maximum prévu à l’art. 13, al. 2, de la loi COVID-19 du 25 septembre 2020.
 
 ###### Art. 13 Garanties
 
@@ -198,7 +199,7 @@ L’OFSPO exécute la présente ordonnance.
 
 ###### Art. 17 Abrogation d’un autre acte
 
-L’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^16] est abrogée.
+L’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^17] est abrogée.
 
 ###### Art. 18 Entrée en vigueur et durée de validité
 
@@ -206,19 +207,23 @@ L’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^16] est abrogée.
 
 <sup>2</sup> Elle a effet jusqu’au 31 décembre 2021.
 
+<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin 2022.[^18]
+
 [^1]: RS 818.102
 [^2]: Abrogées par le ch. I de l’O du 31 mars 2021, avec effet au 1er janv. 2021 (RO 2021 181).
 [^3]: Introduite par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
 [^4]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
 [^5]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^6]: Introduite par le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 900).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
-[^8]: Abrogée par le ch. I de l’O du 31 mars 2021, avec effet au 1er janv. 2021 (RO 2021 181).
-[^9]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^9]: Abrogée par le ch. I de l’O du 31 mars 2021, avec effet au 1er janv. 2021 (RO 2021 181).
 [^10]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
-[^12]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^11]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
 [^13]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
-[^14]: RS 616.1
-[^15]: RO 2020 4581
-[^16]: [RO 2020 4581]
+[^14]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^15]: RS 616.1
+[^16]: RO 2020 4581
+[^17]: [RO 2020 4581]
+[^18]: Introduit par le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 900).

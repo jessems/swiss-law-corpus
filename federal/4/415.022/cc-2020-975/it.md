@@ -4,8 +4,8 @@ sr: "415.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/975"
 title: "Ordinanza del 18 dicembre 2020 sulla concessione di contributi a fondo perso e di mutui ai club degli sport di squadra di livello professionistico e semiprofessionistico per l'attenuazione delle conseguenze dell'epidemia di COVID-19 (Ordinanza COVID-19 sport di squadra)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-975-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-975-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla concessione di contributi a fondo perso e di mutui<br>ai club
 
 (Ordinanza COVID-19 sport di squadra)
 
-del 18 dicembre 2020 (Stato 1° gennaio 2021)
+del 18 dicembre 2020 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -74,15 +74,16 @@ La richiesta deve contenere tutte le informazioni necessarie alla concessione de
 Le richieste devono essere presentate:
 
 - a. entro il 30 aprile 2021, per le partite dal 1° gennaio 2021 al 31 marzo 2021;
-- b. entro il 31 luglio 2021, per le partite dal 31 marzo 2021 alla fine della stagione 2020/2021.[^6]
+- b. entro il 31 luglio 2021, per le partite dal 31 marzo 2021 alla fine della stagione 2020/2021.
+- c.[^6] entro il 15 giugno 2022, per le partite della stagione 2021/2022.[^7]
 
-<sup>2</sup> L’UFSPO si pronuncia in merito alle richieste mediante decisione.[^7]
+<sup>2</sup> L’UFSPO si pronuncia in merito alle richieste mediante decisione.[^8]
 
 <sup>3</sup>
 
 Non sono versati contributi:
 
-- a.[^8] ...
+- a.[^9] ...
 - b. per le partite annullate.
 
 <sup>4</sup> I contributi per le partite rinviate sono versati per il periodo in cui la partita è recuperata, a condizione che in quel momento siano ancora soddisfatte le condizioni per la concessione di contributi.
@@ -97,15 +98,15 @@ Non sono versati contributi:
 
 <sup>4</sup> Se un club lo richiede, l’UFSPO può tenere conto del reddito medio annuo al 13 marzo 2020.
 
-<sup>5</sup> Il club deve mantenere il reddito medio ridotto fino al 31 dicembre 2021.[^9]
+<sup>5</sup> Il club deve mantenere il reddito medio ridotto fino al 31 dicembre 2021.[^10]
 
-###### Art. 6a[^10] Massa salariale della stagione 2019/2020
+###### Art. 6a[^11] Massa salariale della stagione 2019/2020
 
 <sup>1</sup> È considerata massa salariale di un club nella stagione 2019/2020 secondo l’articolo 12*b* capoverso 6 lettera c della legge COVID-19 del 25 settembre 2020 la somma dei redditi concordati contrattualmente per quella stagione.
 
 <sup>2</sup> Adeguamenti strutturali nel club, che non concernono l’esercizio della squadra che partecipa a una delle leghe di cui all’articolo 12*b* capoverso 1 della legge COVID-19, comportano un corrispondente adeguamento della massa salariale.
 
-###### Art. 7[^11] Aumento del reddito in caso di promozione in una lega superiore
+###### Art. 7[^12] Aumento del reddito in caso di promozione in una lega superiore
 
 I club che al termine della stagione 2019/2020 sono stati promossi in una lega superiore possono aumentare del 50 per cento al massimo la massa salariale di cui all’articolo 12*b* capoverso 6 lettera c della legge COVID-19 del 25 settembre 2020.
 
@@ -113,7 +114,7 @@ I club che al termine della stagione 2019/2020 sono stati promossi in una lega s
 
 La promozione dei settori giovanili e dello sport femminile comprende tutte le misure del club, in particolare le attività e liberalità nel settore della promozione dello sport di bambini e giovani nonché dello sport femminile.
 
-###### Art. 8a[^12] Determinazione dei contributi
+###### Art. 8a[^13] Determinazione dei contributi
 
 I contributi si basano sui crediti esistenti e sul principio della parità di trattamento di tutti i richiedenti.
 
@@ -129,9 +130,9 @@ Per i cinque anni successivi all’ottenimento di contributi, il club deve prese
 
 <sup>2</sup> L’UFSPO informa il pubblico in merito al rapporto presentato dai club.
 
-###### Art. 9a[^13] Restituzione di contributi
+###### Art. 9a[^14] Restituzione di contributi
 
-Se un club elude le condizioni di cui all’articolo 12*b* capoverso 6 della legge COVID-19 del 25 settembre 2020 o se dissimula l’inosservanza di tali condizioni, i contributi si considerano concessi indebitamente. L’UFSPO chiede la restituzione dei contributi ai sensi della legge sui sussidi del 5 ottobre 1990[^14].
+Se un club elude le condizioni di cui all’articolo 12*b* capoverso 6 della legge COVID-19 del 25 settembre 2020 o se dissimula l’inosservanza di tali condizioni, i contributi si considerano concessi indebitamente. L’UFSPO chiede la restituzione dei contributi ai sensi della legge sui sussidi del 5 ottobre 1990[^15].
 
 **Art. 10** Rimborso dei contributi
 
@@ -148,7 +149,7 @@ Al club che ne fa richiesta possono essere concessi mutui in via sussidiaria ris
 
 ###### Art. 12 Computo dei mutui precedenti
 
-I mutui che sono stati concessi sulla base dell’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^15] sono computati nel calcolo dell’importo massimo secondo l’articolo 13 capoverso 2 della legge COVID-19 del 25 settembre 2020.
+I mutui che sono stati concessi sulla base dell’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^16] sono computati nel calcolo dell’importo massimo secondo l’articolo 13 capoverso 2 della legge COVID-19 del 25 settembre 2020.
 
 ###### Art. 13 Garanzia
 
@@ -198,7 +199,7 @@ L’UFSPO esegue la presente ordinanza.
 
 ###### Art. 17 Abrogazione di un altro atto normativo
 
-L’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^16] è abrogata.
+L’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^17] è abrogata.
 
 ###### Art. 18 Entrata in vigore e durata di validità
 
@@ -206,19 +207,23 @@ L’ordinanza COVID-19 sport di squadra del 4 novembre 2020[^16] è abrogata.
 
 <sup>2</sup> Ha effetto sino al 31 dicembre 2021.
 
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata fino al 30 giugno 2022.[^18]
+
 [^1]: RS 818.102
 [^2]: Abrogate dal n. I dell’O del 31 mar. 2021, con effetto dal 1° gen. 2021 (RU 2021 181).
 [^3]: Introdotta dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
 [^4]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
 [^5]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
-[^6]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^6]: Introdotta dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 900).
 [^7]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
-[^8]: Abrogata dal n. I dell’O del 31 mar. 2021, con effetto dal 1° gen. 2021 (RU 2021 181).
-[^9]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^8]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^9]: Abrogata dal n. I dell’O del 31 mar. 2021, con effetto dal 1° gen. 2021 (RU 2021 181).
 [^10]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
-[^11]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
-[^12]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^11]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^12]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
 [^13]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
-[^14]: RS 616.1
-[^15]: RU 2020 4581
-[^16]: [RU 2020 4581]
+[^14]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 181).
+[^15]: RS 616.1
+[^16]: RU 2020 4581
+[^17]: [RU 2020 4581]
+[^18]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 900).
