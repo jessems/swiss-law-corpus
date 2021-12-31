@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192828/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 betreffend die Einführung des Kindes- und
 Erwachsenenschutzrechts
-vom 3. Mai 2012 (Stand 1. Januar 2021)
+vom 3. Mai 2012 (Stand 1. Januar 2022)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 (Erwachsenenschutz, Personenrecht und Kindesrecht) 1),
 gestützt auf Artikel 62, 63 und 67 des Gesetzes betreffend die Einführung
@@ -70,7 +70,7 @@ Regel mit drei Mitgliedern. Stimmenthaltungen sind unzulässig.
 2
 
 Die Amtsstellenleitung oder deren Stellvertretung kann bei Dringlichkeit
-superprovisorische Massnahmen nach Art. 445 Abs. 2 ZGB 3) anordnen.
+superprovisorische Massnahmen nach Art. 445 Abs. 2 ZGB3) anordnen.
 3
 
 Der Regierungsrat bezeichnet in Ausführungsbestimmungen jene Geschäfte, über die ein Mitglied der Kindes- und Erwachsenenschutzbehörde allein entscheidet.
@@ -264,7 +264,8 @@ Art. 13
 1
 
 Die Kindes- und Erwachsenenschutzbehörde kann die Beiständin oder
-den Beistand oder Dritte ermächtigen, durch geeignete Vorkehren die Einhaltung der Anweisungen zu überprüfen.
+den Beistand oder Dritte ermächtigen, durch geeignete Vorkehren die
+Einhaltung der Anweisungen zu überprüfen.
 2
 
 Sie kann die Beiständin oder den Beistand oder Dritte ermächtigen, zu
@@ -284,10 +285,11 @@ des Kantonsspitals Obwalden angeordnet werden, längstens jedoch für
 sechs Wochen.
 2
 
-Die anordnende Ärztin oder der anordnende Arzt stellt den Unterbringungsentscheid unverzüglich der Kindes- und Erwachsenenschutzbehörde zu.
+…*
+
 3
 
-Die Einrichtung meldet der Kindes- und Erwachsenenschutzbehörde unverzüglich die Entlassung. Sie organisiert mit der Entlassung eine geeignete Nachbetreuung.
+Die Einrichtung organisiert mit der Entlassung eine geeignete Nachbetreuung. *
 
 5
 
@@ -310,8 +312,8 @@ Zurückbehaltung freiwillig Eingetretener
 
 1
 
-Die Bestimmungen in Art. 14 bis 19 dieser Verordnung über die Meldepflichten, die Weiterführung der Unterbringung sowie die Nachbetreuung
-gelten sinngemäss auch für Fälle der Zurückbehaltung freiwillig Eingetretener durch die Einrichtung.
+Die Bestimmungen in Art. 14 bis 19 dieser Verordnung über die Weiterführung der Unterbringung sowie die Nachbetreuung gelten sinngemäss
+auch für Fälle der Zurückbehaltung freiwillig Eingetretener durch die Einrichtung. *
 2.3. Nachbetreuung
 Art. 17
 
@@ -357,7 +359,7 @@ Anwendbares Recht
 1
 
 Unter Vorbehalt besonderer Bestimmungen des kantonalen Rechts und
-des Bundesrechts sind auf das Verfahren die Bestimmungen des Verwaltungs- und Verwaltungsgerichtsverfahrens 4) anwendbar.
+des Bundesrechts sind auf das Verfahren die Bestimmungen des Verwaltungs- und Verwaltungsgerichtsverfahrens4) anwendbar.
 Art. 21
 
 Öffentlichkeit
@@ -447,7 +449,8 @@ Art. 27
 
 Aufsicht über Wohn- und Pflegeeinrichtungen
 
-Wohn- und Pflegeeinrichtungen, in denen minderjährige oder urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des Regierungsrats, soweit nicht durch bundesrechtliche oder kantonalrechtliche Vorschriften bereits eine genügende Aufsicht gewährleistet ist.
+Wohn- und Pflegeeinrichtungen, in denen minderjährige oder urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des Regierungsrats, soweit nicht durch bundesrechtliche oder kantonalrechtliche
+Vorschriften bereits eine genügende Aufsicht gewährleistet ist.
 
 5)
 
@@ -462,8 +465,8 @@ Internationale Abkommen
 
 1
 
-Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde gemäss Art. 12 Abs.
-1 BG-KKE.
+Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde gemäss Art. 12
+Abs. 1 BG-KKE.
 2
 
 Sie ist ferner die zuständige Behörde im Bereich des Schutzes des persönlichen Verkehrs gemäss Art. 21 des Haager Kindesentführungsübereinkommens7), Art. 35 des Haager Kindesschutzübereinkommens 8) sowie
@@ -540,8 +543,10 @@ seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Vorlage des Regierungsrats vom
 Botschaft und Vorlage des Regierungsrats vom 17. Mai 2016, Sitzung
 des Kantonsrats vom 1. Juli 2016 (23.16.04)
 - Nachtrag vom 28. Mai 2020, in Kraft seit 1. Januar 2021 (OGS 2020,
-17), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Sitzung
-des Kantonsrats vom 28. Mai 2020 (32.20.01/ 23.20.02)
+17), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Sitzung des Kantonsrats vom 28. Mai 2020 (32.20.01/ 23.20.02),
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23),
+Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar
+2022 (OGS 2021, 41)
 
 10)
 
@@ -577,6 +582,9 @@ Fundstelle
 28.05.2020
 28.05.2020
 28.05.2020
+25.06.2021
+25.06.2021
+25.06.2021
 
 01.01.2013
 01.01.2015
@@ -589,6 +597,9 @@ Fundstelle
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Erlass
 Art. 2 Abs. 1
@@ -601,6 +612,9 @@ Art. 31 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 16 Abs. 1
 
 Erstfassung
 geändert
@@ -611,6 +625,9 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 
@@ -625,6 +642,9 @@ OGS 2016, 46
 OGS 2020, 17
 OGS 2020, 17
 OGS 2020, 17
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
 
 11
 
@@ -643,6 +663,9 @@ Fundstelle
 
 Erlass
 Art. 2 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 16 Abs. 1
 Art. 22 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 1
@@ -655,6 +678,9 @@ Art. 31 Abs. 1
 
 03.05.2012
 04.12.2014
+25.06.2021
+25.06.2021
+25.06.2021
 03.12.2015
 04.12.2014
 01.07.2016
@@ -667,6 +693,9 @@ Art. 31 Abs. 1
 
 01.01.2013
 01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
 01.02.2016
 01.01.2015
 01.01.2017
@@ -682,6 +711,9 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -691,6 +723,9 @@ geändert
 
 OGS 2012, 30
 OGS 2014, 57
+OGS 2021, 23
+OGS 2021, 23
+OGS 2021, 23
 OGS 2015, 64
 OGS 2014, 57
 OGS 2016, 46
