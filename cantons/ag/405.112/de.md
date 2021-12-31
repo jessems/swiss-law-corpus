@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2020-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/2862/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.08.2020)
+Vom 03.05.2017 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### § 8 Standorte
 
-<sup>1</sup> Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden, Bad Zurzach, Rheinfelden, Wohlen und Zofingen.
+<sup>1</sup> Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden, Bad Zurzach[^4], Rheinfelden, Wohlen und Zofingen.
 
 <sup>2</sup> Das BKS legt das Einzugsgebiet der Regionalstellen fest. Dabei berücksichtigt es die Erreichbarkeit mit öffentlichen Verkehrsmitteln.
 
@@ -98,6 +98,7 @@ beschliesst:
 
 - a) Bereitstellen von Informationen und Auskunftserteilung zum Bildungs- und Berufsangebot,
 - b) Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
+- b<sup>bis</sup>) \* Standortbestimmungen und Potentialabklärungen für Personen ab dem vollendeten 40. Altersjahr im Rahmen des Programms viamia zur Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit,[^5]
 - c) Gruppenberatungen,
 - d) Informationsveranstaltungen.
 
@@ -225,7 +226,7 @@ beschliesst:
 
 <sup>2</sup> Zuständig für die Einsetzung der Schulärztinnen und -ärzte sind
 
-- a) die Schulpflegen und Kreisschulpflegen bei den Volksschulen einschliesslich der von Gemeinden geführten Sonderschulen,
+- a) \* die Gemeinderäte bei den Volksschulen einschliesslich der von Gemeinden geführten Sonderschulen,
 - b) das zuständige Organ der Trägerschaft bei den Privat- und Sonderschulen mit privatrechtlicher Trägerschaft,
 - c) das BKS bei den kantonalen Schulen.
 
@@ -369,6 +370,8 @@ Trivigno
 | 27.02.2019 | 01.05.2019 | § 10 Abs. 3, lit. f) | eingefügt | 2019/2-03 |
 | 27.02.2019 | 01.05.2019 | § 10 Abs. 5 | geändert | 2019/2-03 |
 | 29.04.2020 | 01.08.2020 | § 5 Abs. 1, lit. a) | aufgehoben | 2020/9-07 |
+| 07.04.2021 | 01.01.2022 | § 24 Abs. 2, lit. a) | geändert | 2021/12-18 |
+| 15.09.2021 | 01.01.2022 | § 10 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2021/18-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -378,10 +381,14 @@ Trivigno
 | § 4 Abs. 1 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 5 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 5 Abs. 1, lit. a) | 29.04.2020 | 01.08.2020 | aufgehoben | 2020/9-07 |
+| § 10 Abs. 1, lit. b<sup>bis</sup>) | 15.09.2021 | 01.01.2022 | eingefügt | 2021/18-11 |
 | § 10 Abs. 3, lit. e) | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 10 Abs. 3, lit. f) | 27.02.2019 | 01.05.2019 | eingefügt | 2019/2-03 |
 | § 10 Abs. 5 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
+| § 24 Abs. 2, lit. a) | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 
 [^1]: SAR 401.100
 [^2]: SAR 150.700
 [^3]: SAR 150.711
+[^4]: Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 2020-1646)
+[^5]: Diese Bestimmung gilt vom 1. Januar 2022 bis 31. Dezember 2022.
