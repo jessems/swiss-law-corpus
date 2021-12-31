@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207779/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 1
 
@@ -126,7 +126,7 @@ bewilligt hat,
 g. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
 dem sie das 50. Altersjahr vollenden.
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 3
 
@@ -211,7 +211,7 @@ Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 personen
 2 Der Beschäftigungsgrad einer Lehrperson bestimmt die zu leistende Arbeitszeit.
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 5
 
@@ -315,7 +315,7 @@ auf das nächste
 b. die Lehrperson in Bezug auf die Tätigkeitsbereiche gemäss §§ 10 a Schuljahr
 und 10 b ausserordentliche, nicht vorgesehene Leistungen erbringen muss und darüber die Schulleitung innert zweier Wochen informiert hat.
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 7
 
@@ -402,7 +402,7 @@ ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) od
 schriftlichen Nachweis wie folgt angerechnet:
 a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG5, an Sonderschulen oder in Sonderschulheimen,
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 9
 
@@ -488,7 +488,7 @@ teilweise vergüten.31
 4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Gemeinde
 die Spesen vergüten.50
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 11
 
@@ -573,7 +573,7 @@ Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden
 Volksschulverordnung vom 28. Juni 20066 gewährleistet sind. In Ausnahmefällen kann die Gemeinde von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.50
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 13
 
@@ -660,7 +660,7 @@ b. ein Lehrdiplom für die Sekundarstufe verfügt: um zwei Lohnstufen.
 Ferien während der Schulferien.
 2 . . .51
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 15
 
@@ -743,7 +743,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.17
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 17
 
@@ -814,7 +814,7 @@ Lohneinstufung übernommen. Die weitere Lohnentwicklung wird ausgesetzt, bis die
 3 Hat die Gemeinde eine Lehrperson gegenüber den kantonalen
 Vorgaben betragsmässig tiefer eingestuft, wird die Lehrperson gemäss
 den kantonalen Vorgaben eingestuft.
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 19
 
@@ -892,7 +892,7 @@ seit 16. August 2008.
 Kraft seit 16. August 2008.
 2
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 21
 
@@ -979,8 +979,10 @@ Kraft seit 1. Januar 2021.
 Kraft seit 1. Januar 2021.
 54 Fassung gemäss RRB vom 21. Oktober 2020 (OS 75, 570; ABl 2020-10-30). In
 Kraft seit 1. August 2021.
+55 Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 6; ABl 2021-11-05). In
+Kraft seit 1. Januar 2022.
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 23
 
@@ -988,7 +990,7 @@ Kraft seit 1. August 2021.
 
 Lehrpersonalverordnung (LPVO)
 
-Anhang zur Lehrpersonalverordnung48
+Anhang zur Lehrpersonalverordnung55
 A. Lohnskala (§§ 14–29 d)43
 
 2. Lohnmaximum
@@ -1041,117 +1043,117 @@ in Franken
 2
 1
 
-138 593
-137 226
-135 860
-134 493
-133 127
-131 758
-130 391
-129 023
-127 654
-126 287
-124 922
-123 551
-122 184
-120 818
-119 447
-118 081
-116 713
-114 330
-111 137
-107 947
-104 753
-101 562
-98 373
-95 986
-92 795
-89 602
-86 413
+139 840
+138 461
+137 083
+135 703
+134 325
+132 944
+131 565
+130 184
+128 803
+127 424
+126 046
+124 663
+123 284
+121 905
+120 522
+119 144
+117 763
+115 359
+112 137
+108 919
+105 696
+102 476
+99 258
+96 850
+93 630
+90 408
+87 191
 
-148 077
-146 613
-145 153
-143 692
-142 229
-140 768
+149 410
+147 933
+146 459
+144 985
+143 509
+142 035
+140 563
+139 087
+137 611
+136 139
+134 662
+133 189
+131 712
+130 242
+128 766
+127 292
+125 817
+122 376
+118 935
+115 494
+112 870
+109 430
+105 988
+102 550
+99 109
+96 483
+93 042
+
+159 810
+158 234
+156 658
+155 081
+153 505
+151 925
+150 349
+148 772
+147 193
+145 616
+144 040
+142 464
+140 886
 139 309
-137 846
-136 384
-134 925
-133 461
-132 001
-130 537
-129 080
-127 617
-126 157
-124 695
-121 284
-117 874
-114 464
-111 863
-108 454
-105 043
-101 635
-98 225
-95 622
-92 212
+137 733
+136 156
+134 578
+130 899
+127 217
+123 537
+119 859
+116 179
+113 314
+109 633
+105 956
+102 273
+98 592
 
-158 385
-156 823
-155 261
-153 698
-152 136
-150 570
-149 008
-147 445
-145 880
-144 317
-142 755
-141 193
-139 629
-138 066
-136 504
-134 942
-133 378
-129 731
-126 082
-122 435
-118 790
-115 143
-112 303
-108 655
-105 011
-101 361
-97 713
-
-169 572
-167 899
-166 224
-164 551
-162 878
-161 206
-159 532
-157 858
-156 184
-154 510
-152 838
-151 164
-149 491
-147 819
-146 145
-144 470
-142 796
-138 893
-134 986
-131 084
-127 180
-123 274
-119 369
-115 466
-112 366
-108 464
-104 558
+171 098
+169 410
+167 720
+166 032
+164 344
+162 657
+160 968
+159 279
+157 590
+155 901
+154 214
+152 524
+150 836
+149 149
+147 460
+145 770
+144 081
+140 143
+136 201
+132 264
+128 325
+124 383
+120 443
+116 505
+113 377
+109 440
+105 499
 
 412.311
 
@@ -1160,7 +1162,7 @@ Lehrpersonalverordnung (LPVO)
 B.36
 
 C. Vikariate, Lektionenansatz29
-1 Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:49, 48
+1 Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:49, 55
 
 Anstellung
 
@@ -1186,27 +1188,27 @@ k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogi
 l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 
-1. 7. 21 - 113
+1. 4. 22 - 116
 
 Lohn pro Unterrichtslektion
 in Franken
 
-87.26
-85.25
-90.97
+88.05
+86.01
+91.79
 
-90.97
-90.97
+91.79
+91.79
 
-90.97
+91.79
 
-96.39
-96.39
-96.39
+97.26
+97.26
+97.26
 
-96.39
+97.26
 
-103.15
+104.08
 
 25
 
