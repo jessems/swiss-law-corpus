@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20180101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Lenkungsabgabe auf flüchtigen <br>organischen Verbindun
 
 (VOCV)
 
-vom 12. November 1997 (Stand am 1. Januar 2018)
+vom 12. November 1997 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -55,7 +55,7 @@ Das BAFU:
 - b. unterstützt die Oberzolldirektion beim Vollzug der Bestimmungen über die Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen (Art. 9–9*h*);
 - c. untersucht die Wirkung der Abgabe und der Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen auf die Luftqualität und veröffentlicht die Ergebnisse regelmässig.
 
-<sup>3</sup> Die Eidgenössische Zollverwaltung stellt dem BAFU die benötigten Unterlagen zur Verfügung.
+<sup>3</sup> Das Bundesamt für Zoll und Grenzsicherheit[^3] stellt dem BAFU die benötigten Unterlagen zur Verfügung.
 
 <sup>4</sup>
 
@@ -64,17 +64,17 @@ Die Kantone unterstützen die Vollzugsbehörden, soweit nicht der Bund abgabepfl
 - a. die Massnahmenpläne nach Artikel 9*d* sowie ihre Anpassung (Art. 9*f* und 9*g*);
 - b. die Nachweise nach Artikel 9*h*;
 - c. die VOC-Bilanzen nach Artikel 10;
-- d.[^3] das Gesuch um Fristerstreckung nach Artikel 9*i.*
+- d.[^4] das Gesuch um Fristerstreckung nach Artikel 9*i.*
 
 <sup>5</sup> Die Vollzugsbehörden erhalten zusammen 1,5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für ihren Aufwand.
 
 <sup>6</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) erlässt im Einvernehmen mit dem Eidgenössischen Finanzdepartement Vorschriften über die Abgeltung der Kantone für die Unterstützung des Vollzugs.
 
-###### Art. 5[^4] Fachkommission für die VOC-Lenkungsabgabe
+###### Art. 5[^5] Fachkommission für die VOC-Lenkungsabgabe
 
-<sup>1</sup> Der Bundesrat bestellt eine Fachkommission, in welcher der Bund, die Kantone und die interessierten Kreise vertreten sind, und bestimmt als Präsidenten oder Präsidentin jeweils einen Vertreter oder eine Vertreterin des BAFU[^5]. Die Fachkommission besteht aus höchstens zwölf Mitgliedern.
+<sup>1</sup> Der Bundesrat bestellt eine Fachkommission, in welcher der Bund, die Kantone und die interessierten Kreise vertreten sind, und bestimmt als Präsidenten oder Präsidentin jeweils einen Vertreter oder eine Vertreterin des BAFU[^6]. Die Fachkommission besteht aus höchstens zwölf Mitgliedern.
 
-<sup>2</sup> Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungsabgabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug der Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen.[^6]
+<sup>2</sup> Die Fachkommission berät den Bund und die Kantone in Fragen der Lenkungsabgabe auf VOC, insbesondere zu Änderungen der Anhänge und zum Vollzug der Abgabebefreiung bei Massnahmen zur Verminderung der Emissionen.[^7]
 
 ###### Art. 6 Kontrollen
 
@@ -84,7 +84,7 @@ Die Kantone unterstützen die Vollzugsbehörden, soweit nicht der Bund abgabepfl
 
 # 3. Abschnitt: Abgabesatz
 
-###### Art. 7[^7]
+###### Art. 7[^8]
 
 Der Abgabesatz beträgt 3 Franken je Kilogramm VOC.
 
@@ -103,22 +103,22 @@ VOC in folgenden Gemischen und Gegenständen sind von der Abgabe befreit:
 
 <sup>3</sup> Werden Gemische und Gegenstände nach Absatz 1 Buchstaben a und b im Inland hergestellt, so werden die darin enthaltenen VOC auf Antrag der Hersteller und Herstellerinnen von der Abgabe befreit.
 
-###### Art. 9[^8] Abgabebefreiung bei Massnahmen zur Verminderung <br>der Emissionen
+###### Art. 9[^9] Abgabebefreiung bei Massnahmen zur Verminderung <br>der Emissionen
 
-VOC, die in einer stationären Anlage nach Artikel 2 Absatz 1 und Anhang 1 Ziffer 32 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^9] (LRV) verwendet werden, sind von der Abgabepflicht befreit, wenn:
+VOC, die in einer stationären Anlage nach Artikel 2 Absatz 1 und Anhang 1 Ziffer 32 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^10] (LRV) verwendet werden, sind von der Abgabepflicht befreit, wenn:
 
 - a. die Menge der jährlichen VOC-Emissionen dieser Anlage durch Massnahmen um mindestens 50 Prozent unter die Menge VOC gesenkt wurde, die bei Einhaltung der vorsorglichen Emissionsbegrenzung nach den Artikeln 3 und 4 LRV und bei gleicher Produktion jährlich maximal emittiert werden dürfte;
 - b. die dafür eingesetzte Abluftreinigungsanlage (ALURA) in gutem technischen Zustand und während 95 Prozent der Betriebszeit verfügbar ist; und
 - c. die VOC-Emissionen der stationären Anlage, die nicht über die ALURA geführt werden (diffuse VOC-Emissionen), nach Anhang 3 vermindert werden.
 
-###### Art. 9a[^10] Anlagengruppen
+###### Art. 9a[^11] Anlagengruppen
 
 <sup>1</sup>
 
 Mehrere stationäre Anlagen können auf Gesuch zu einer Anlagengruppe zusammengefasst werden, wenn:
 
 - a. sie von derselben Person betrieben werden; und
-- b. jede Anlage den Anforderungen der LRV genügt.[^11]
+- b. jede Anlage den Anforderungen der LRV genügt.[^12]
 
 <sup>2</sup> Eine Anlagengruppe wird im Hinblick auf die Erfüllung der Befreiungsvoraussetzungen nach Artikel 9 wie eine einzelne stationäre Anlage behandelt.
 
@@ -128,11 +128,11 @@ Die Zusammensetzung einer Anlagengruppe kann während der Laufzeit nach Artikel 
 
 - a. der Ausschluss stillgelegter stationärer Anlagen;
 - b. der nachträgliche Einbezug neu in Betrieb genommener stationärer Anlagen;
-- c. der nachträgliche Einbezug stationärer Anlagen, die bereits den Anforderungen nach Anhang 3 genügen.[^12]
+- c. der nachträgliche Einbezug stationärer Anlagen, die bereits den Anforderungen nach Anhang 3 genügen.[^13]
 
-<sup>4</sup> Werden Laboratorien, deren VOC-Emissionen nicht über eine ALURA geführt werden, in eine Anlagengruppe einbezogen, so müssen diese bereits zum Zeitpunkt ihres Einbezugs den Anforderungen nach Anhang 3 genügen.[^13]
+<sup>4</sup> Werden Laboratorien, deren VOC-Emissionen nicht über eine ALURA geführt werden, in eine Anlagengruppe einbezogen, so müssen diese bereits zum Zeitpunkt ihres Einbezugs den Anforderungen nach Anhang 3 genügen.[^14]
 
-###### Art. 9b[^14] Ausserordentliche Ereignisse und Ersatz der ALURA
+###### Art. 9b[^15] Ausserordentliche Ereignisse und Ersatz der ALURA
 
 <sup>1</sup>
 
@@ -150,18 +150,18 @@ Wurde die nach Artikel 9 Absatz 1 Buchstabe b verlangte Verfügbarkeit der ALURA
 - b. die kantonale Behörde vorgängig über den geplanten Stillstand der ALURA informiert wurde; und
 - c. die Ersatzarbeiten während den Betriebsferien oder in Zeiten mit geringer Produktion durchgeführt wurden.
 
-###### Art. 9c[^15] Verminderung der diffusen VOC-Emissionen
+###### Art. 9c[^16] Verminderung der diffusen VOC-Emissionen
 
 <sup>1</sup>
 
 Artikel 9 Absatz 1 Buchstabe c ist erfüllt, wenn:
 
 - a. die stationäre Anlage den Anforderungen nach Anhang 3 bereits genügt; oder
-- b.[^16] die diffusen VOC-Emissionen nach Massgabe eines von der Oberzolldirektion genehmigten Massnahmenplans so vermindert werden, dass die stationäre Anlage spätestens am 31. Dezember 2022 (Laufzeit) den Anforderungen nach Anhang 3 genügt.
+- b.[^17] die diffusen VOC-Emissionen nach Massgabe eines von der Oberzolldirektion genehmigten Massnahmenplans so vermindert werden, dass die stationäre Anlage spätestens am 31. Dezember 2022 (Laufzeit) den Anforderungen nach Anhang 3 genügt.
 
 <sup>2</sup> Das UVEK passt Anhang 3 sowie die Laufzeit nach Absatz 1 Buchstabe b alle fünf Jahre nach Anhörung der betroffenen Wirtschaftszweige und der Kantone an. Es berücksichtigt dabei die technische Entwicklung.
 
-###### Art. 9d[^17] Massnahmenplan
+###### Art. 9d[^18] Massnahmenplan
 
 <sup>1</sup>
 
@@ -174,7 +174,7 @@ Der Massnahmenplan nach Artikel 9*c* Absatz 1 Buchstabe b enthält:
 
 <sup>2</sup> Er muss vorsehen, dass mindestens die Hälfte der geplanten Emissionsreduktion in den ersten drei Jahren seiner Dauer erbracht wird.
 
-###### Art. 9e[^18] Gesuch um Genehmigung des Massnahmenplans
+###### Art. 9e[^19] Gesuch um Genehmigung des Massnahmenplans
 
 <sup>1</sup> Für eine bestehende stationäre Anlage ist das Gesuch um Genehmigung des Massnahmenplans der kantonalen Behörde spätestens am 30. April des Jahres vor Beginn der Abgabebefreiung einzureichen.
 
@@ -184,32 +184,32 @@ Der Massnahmenplan nach Artikel 9*c* Absatz 1 Buchstabe b enthält:
 
 <sup>4</sup> Betreiber von bestehenden stationären Anlagen, die eine VOC-Bilanz nach Artikel 10 einzureichen haben, müssen diese dem Massnahmenplan beilegen.
 
-###### Art. 9f[^19] Anpassung des Massnahmenplans bei Massnahmen <br>mit gleicher Wirkung
+###### Art. 9f[^20] Anpassung des Massnahmenplans bei Massnahmen <br>mit gleicher Wirkung
 
 <sup>1</sup> Der genehmigte Massnahmenplan kann auf Gesuch angepasst werden, wenn eine oder mehrere Massnahmen durch andere Massnahmen mit mindestens gleicher Wirkung ersetzt werden können.
 
 <sup>2</sup> Das Gesuch um Anpassung ist der kantonalen Behörde spätestens sechs Monate vor Beginn des Geschäftsjahres einzureichen, in dem der angepasste Massnahmenplan umgesetzt werden soll.
 
-###### Art. 9g[^20] Anpassung des Massnahmenplans bei Änderungen <br>an der stationären Anlage
+###### Art. 9g[^21] Anpassung des Massnahmenplans bei Änderungen <br>an der stationären Anlage
 
 <sup>1</sup> Änderungen an der stationären Anlage, die Auswirkungen auf die diffusen VOC-Emissionen haben, sind der kantonalen Behörde unverzüglich zu melden.
 
 <sup>2</sup> Soweit notwendig wird der Massnahmenplan angepasst.
 
-###### Art. 9h[^21] Nachweis für die Abgabebefreiung bei Massnahmen <br>zur Verminderung der Emissionen
+###### Art. 9h[^22] Nachweis für die Abgabebefreiung bei Massnahmen <br>zur Verminderung der Emissionen
 
 <sup>1</sup>
 
 Wer eine Abgabebefreiung im Sinne von Artikel 35*a* Absatz 4 USG beansprucht, muss jährlich nachweisen, dass die Befreiungsvoraussetzungen nach Artikel 9 erfüllt sind. Insbesondere ist nachzuweisen, dass:
 
 - a. die stationäre Anlage den Anforderungen nach Anhang 3 genügt; oder
-- b.[^22] die im genehmigten Massnahmenplan für das betreffende Geschäftsjahr vorgesehenen Massnahmen fristgerecht umgesetzt wurden und die stationäre Anlage den übrigen Anforderungen nach Anhang 3 genügt.
+- b.[^23] die im genehmigten Massnahmenplan für das betreffende Geschäftsjahr vorgesehenen Massnahmen fristgerecht umgesetzt wurden und die stationäre Anlage den übrigen Anforderungen nach Anhang 3 genügt.
 
 <sup>2</sup> Der Nachweis ist gleichzeitig mit der VOC-Bilanz einzureichen.
 
 <sup>3</sup> Kann der Nachweis nicht erbracht werden, so entfällt die Abgabebefreiung für die in der stationären Anlage verwendeten VOC während dem betreffenden Geschäftsjahr.
 
-###### Art. 9i[^23] Fristerstreckung bei Härtefällen
+###### Art. 9i[^24] Fristerstreckung bei Härtefällen
 
 <sup>1</sup> Die Oberzolldirektion kann auf Gesuch hin die Fristen zur Umsetzung der Massnahmen im Massnahmenplan nach Artikel 9*d* bis höchstens zum Ende der Laufzeit verlängern, wenn das Unternehmen, in dem die Anlage betrieben wird, durch die fristgerechte Umsetzung der Massnahmen unverschuldet in seiner Existenz gefährdet werden könnte.
 
@@ -227,7 +227,7 @@ Das Gesuch um Fristerstreckung muss insbesondere folgende Angaben enthalten:
 
 <sup>4</sup> Das Gesuch ist der kantonalen Behörde bis vier Monate vor Ablauf des betreffenden Geschäftsjahres einzureichen.
 
-###### Art. 9j[^24] Zeitpunkt der Befreiung bei neuen stationären Anlagen
+###### Art. 9j[^25] Zeitpunkt der Befreiung bei neuen stationären Anlagen
 
 Neue stationäre Anlagen, welche die Befreiungsvoraussetzungen nach Artikel 9 erfüllen, sind ab folgendem Zeitpunkt von der Abgabe befreit:
 
@@ -236,7 +236,7 @@ Neue stationäre Anlagen, welche die Befreiungsvoraussetzungen nach Artikel 9 er
 
 ###### Art. 10 VOC-Bilanz
 
-<sup>1</sup> Wer eine Abgabebefreiung im Sinne von Artikel 35*a* Absatz 3 Buchstabe c oder Absatz 4 USG oder eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC (Art. 21) beansprucht, muss eine VOC-Buchhaltung führen und eine VOC-Bilanz erstellen.[^25]
+<sup>1</sup> Wer eine Abgabebefreiung im Sinne von Artikel 35*a* Absatz 3 Buchstabe c oder Absatz 4 USG oder eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC (Art. 21) beansprucht, muss eine VOC-Buchhaltung führen und eine VOC-Bilanz erstellen.[^26]
 
 <sup>2</sup>
 
@@ -269,7 +269,7 @@ Die Abgabeforderung entsteht:
 
 ###### Art. 13 Abgabedeklaration
 
-<sup>1</sup> Hersteller und Herstellerinnen, die VOC in Verkehr bringen oder selbst verwenden, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben (Art. 21 Abs. 2), müssen der Oberzolldirektion eine Abgabedeklaration bis zum 25. Tag des Monats einreichen, der auf die Entstehung der Abgabeforderung folgt.[^26]
+<sup>1</sup> Hersteller und Herstellerinnen, die VOC in Verkehr bringen oder selbst verwenden, sowie Personen, die Grosshandel mit VOC betreiben und eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben (Art. 21 Abs. 2), müssen der Oberzolldirektion eine Abgabedeklaration bis zum 25. Tag des Monats einreichen, der auf die Entstehung der Abgabeforderung folgt.[^27]
 
 <sup>2</sup> Personen, die nach Artikel 22 Absatz 2 verpflichtet sind, die Abgabe nachzubezahlen, müssen der kantonalen Behörde eine Abgabedeklaration innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres einreichen.
 
@@ -277,7 +277,7 @@ Die Abgabeforderung entsteht:
 
 <sup>4</sup> Die Deklaration dient als Grundlage für die Festsetzung der Abgabe. Eine amtliche Prüfung bleibt vorbehalten.
 
-<sup>5</sup> Wer die Abgabedeklaration nicht vollständig oder fristgerecht einreicht, muss auf der geschuldeten Abgabe einen Verzugszins bezahlen.[^27]
+<sup>5</sup> Wer die Abgabedeklaration nicht vollständig oder fristgerecht einreicht, muss auf der geschuldeten Abgabe einen Verzugszins bezahlen.[^28]
 
 ###### Art. 14 Abgabeberechnung
 
@@ -314,15 +314,15 @@ Die Verjährung wird unterbrochen:
 
 ###### Art. 18 Voraussetzungen der Rückerstattung
 
-<sup>1</sup> Abgaben werden nur zurückerstattet, wenn die Berechtigten nachweisen, dass die VOC so verwendet wurden, dass diese von der Abgabe befreit sind.[^28]
+<sup>1</sup> Abgaben werden nur zurückerstattet, wenn die Berechtigten nachweisen, dass die VOC so verwendet wurden, dass diese von der Abgabe befreit sind.[^29]
 
 <sup>2</sup> Die Berechtigten müssen alle für die Begründung der Rückerstattung wesentlichen Unterlagen während fünf Jahren seit Einreichung des Rückerstattungsantrages aufbewahren.
 
 <sup>3</sup> Beträgt der Rückerstattungsanspruch weniger als 3000 Franken, so wird er nicht ausbezahlt. Ausgenommen sind Rückerstattungsbeträge von mindestens 300 Franken für die Ausfuhr von VOC.
 
-<sup>3bis</sup> Mehrere Berechtigte können sich zu einer Gruppe zusammenschliessen und gemeinsam einen Rückerstattungsantrag stellen. Die Auszahlung des Rückerstattungsbetrags erfolgt an den von der Gruppe bezeichneten Vertreter.[^29]
+<sup>3bis</sup> Mehrere Berechtigte können sich zu einer Gruppe zusammenschliessen und gemeinsam einen Rückerstattungsantrag stellen. Die Auszahlung des Rückerstattungsbetrags erfolgt an den von der Gruppe bezeichneten Vertreter.[^30]
 
-<sup>4</sup> Die Berechtigten müssen nachweisen, dass die Abgabe entrichtet wurde.[^30]
+<sup>4</sup> Die Berechtigten müssen nachweisen, dass die Abgabe entrichtet wurde.[^31]
 
 <sup>5</sup> Rückerstattungsanträge können, soweit sie nicht die Ausfuhr betreffen, nur nach Abschluss des Geschäftsjahres gestellt werden.
 
@@ -349,18 +349,18 @@ Der Antrag für ausgeführte VOC muss enthalten:
 - b. Fabrikationsrapporte, Muster in Originalverpackungen oder andere Unterlagen, die für die Feststellung der ausgeführten Menge VOC nötig sind;
 - c. weitere für die Berechnung der Rückerstattung erforderliche Angaben, welche die Oberzolldirektion verlangt.
 
-# 7. Abschnitt: Bezug von vorläufig abgabebefreiten VOC (Verpflichtungsverfahren)[^31]
+# 7. Abschnitt: Bezug von vorläufig abgabebefreiten VOC (Verpflichtungsverfahren)[^32]
 
-###### Art. 21[^32] Bewilligung
+###### Art. 21[^33] Bewilligung
 
 <sup>1</sup>
 
 Die Oberzolldirektion kann Personen eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC erteilen, wenn sie sich verpflichten, insgesamt jährlich mindestens 50 t VOC:
 
 - a. so zu verwenden oder so zu behandeln, dass sie nicht in die Umwelt gelangen können; oder
-- b. zu exportieren.[^33]
+- b. zu exportieren.[^34]
 
-<sup>1</sup> *<sup>a</sup>*…[^34]
+<sup>1</sup> *<sup>a</sup>*...[^35]
 
 <sup>1bis</sup>
 
@@ -368,13 +368,13 @@ Sie kann diese Bewilligung auch Personen erteilen, die einen Stoff nach Anhang 1
 
 - a. der Anteil dieses Stoffes an ihrem Gesamtverbrauch von VOC mindestens 55 Prozent beträgt;
 - b. sie jährlich mindestens 1 Tonne dieses Stoffes verwenden; und
-- c. durch verfahrensbedingte chemische Umwandlung bei Verwendung dieses Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt gelangen können.[^35]
+- c. durch verfahrensbedingte chemische Umwandlung bei Verwendung dieses Stoffes im Durchschnitt höchstens 2 Prozent in die Umwelt gelangen können.[^36]
 
-<sup>2</sup> Die Bewilligung kann auch Personen erteilt werden, die Grosshandel mit VOC betreiben und einen durchschnittlichen Lagerbestand von mindestens 25 t VOC oder einen jährlichen Mindestumsatz von 50 t VOC nachweisen.[^36]
+<sup>2</sup> Die Bewilligung kann auch Personen erteilt werden, die Grosshandel mit VOC betreiben und einen durchschnittlichen Lagerbestand von mindestens 25 t VOC oder einen jährlichen Mindestumsatz von 50 t VOC nachweisen.[^37]
 
 <sup>3</sup> Die Verpflichtung oder der Nachweis ist bei der Oberzolldirektion zu hinterlegen.
 
-<sup>4</sup> Die Oberzolldirektion führt ein öffentliches Register der Personen, die eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben.[^37]
+<sup>4</sup> Die Oberzolldirektion führt ein öffentliches Register der Personen, die eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC haben.[^38]
 
 ###### Art. 22 Abrechnung
 
@@ -382,15 +382,15 @@ Sie kann diese Bewilligung auch Personen erteilen, die einen Stoff nach Anhang 1
 
 <sup>2</sup> Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind, muss die Abgabe nachbezahlt werden.
 
-<sup>3</sup> …[^38]
+<sup>3</sup> ...[^39]
 
-<sup>4</sup> Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.[^39]
+<sup>4</sup> Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.[^40]
 
-###### Art. 22a[^40] Berichtigung der Zollanmeldung
+###### Art. 22a[^41] Berichtigung der Zollanmeldung
 
-Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absatz 3 des Zollgesetzes vom 18. März 2005[^41] beantragt, muss nachweisen, dass zum Zeitpunkt der ursprünglichen Zollanmeldung eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC vorhanden war.
+Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absatz 3 des Zollgesetzes vom 18. März 2005[^42] beantragt, muss nachweisen, dass zum Zeitpunkt der ursprünglichen Zollanmeldung eine Bewilligung zum Bezug von vorläufig abgabebefreiten VOC vorhanden war.
 
-###### Art. 22b[^42] Mangelhafte Einreichung der VOC-Bilanz
+###### Art. 22b[^43] Mangelhafte Einreichung der VOC-Bilanz
 
 <sup>1</sup> Wird die VOC-Bilanz nicht vollständig oder nicht fristgerecht eingereicht, so wird die Bewilligung nach Artikel 21 ab Beginn des kommenden Geschäftsjahres für drei Jahre sistiert.
 
@@ -402,7 +402,7 @@ Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absa
 
 # 8. Abschnitt: Verteilung des Abgabeertrages
 
-###### Art. 23[^43] Grundsatz
+###### Art. 23[^44] Grundsatz
 
 <sup>1</sup> Die Versicherer verteilen im Auftrag und unter Aufsicht des BAFU den Abgabeertrag an die Bevölkerung.
 
@@ -414,8 +414,8 @@ Die anmeldepflichtige Person, die eine neue Zollveranlagung nach Artikel 34 Absa
 
 Als Versicherer gelten:
 
-- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^44] über die Krankenversicherung (KVG);
-- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^45] über die Militärversicherung (MVG).
+- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^45] über die Krankenversicherung (KVG);
+- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^46] über die Militärversicherung (MVG).
 
 <sup>5</sup>
 
@@ -424,11 +424,11 @@ Die Versicherer verteilen den Jahresertrag in gleichmässigen Beträgen auf alle
 - a. der Versicherungspflicht nach KVG oder nach Artikel 2 Absatz 1 oder 2 MVG unterstehen; und
 - b. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 
-<sup>6</sup> An Personen, die während dem Verteilungsjahr nur zeitweise bei einem Versicherer versichert sind, werden die Beträge entsprechend dieser Zeitdauer verteilt.[^46]
+<sup>6</sup> An Personen, die während dem Verteilungsjahr nur zeitweise bei einem Versicherer versichert sind, werden die Beträge entsprechend dieser Zeitdauer verteilt.[^47]
 
-<sup>7</sup> Die Versicherer verrechnen die Beträge mit den im Verteilungsjahr fälligen Prämienrechnungen.[^47]
+<sup>7</sup> Die Versicherer verrechnen die Beträge mit den im Verteilungsjahr fälligen Prämienrechnungen.[^48]
 
-###### Art. 23a[^48] Ausrichtung an die Versicherer
+###### Art. 23a[^49] Ausrichtung an die Versicherer
 
 <sup>1</sup> Der Jahresertrag wird den Versicherern jeweils bis zum 30. Juni des Verteilungsjahres anteilsmässig ausgerichtet.
 
@@ -436,7 +436,7 @@ Die Versicherer verteilen den Jahresertrag in gleichmässigen Beträgen auf alle
 
 <sup>3</sup> Die Differenz zwischen dem ausgerichteten Anteil und der Summe der tatsächlich verteilten Beträge wird jeweils im nächsten Jahr ausgeglichen.
 
-###### Art. 23b[^49] Organisation
+###### Art. 23b[^50] Organisation
 
 <sup>1</sup>
 
@@ -447,9 +447,9 @@ Jeder Versicherer meldet dem Bundesamt für Gesundheit bis zum 20. März des Ver
 
 <sup>2</sup> Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr über die Höhe des zu verteilenden Betrags.
 
-###### Art. 23c[^50] Entschädigung der Versicherer
+###### Art. 23c[^51] Entschädigung der Versicherer
 
-Für die Entschädigung der Versicherer gilt Artikel 123 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^51].
+Für die Entschädigung der Versicherer gilt Artikel 123 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^52].
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -461,9 +461,9 @@ Personen, die VOC herstellen, müssen sich innerhalb von drei Monaten seit Inkra
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-<sup>2</sup> Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.[^52]
+<sup>2</sup> Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.[^53]
 
-# Übergangsbestimmung der Änderung vom 27. Juni 2012[^53]
+# Übergangsbestimmung der Änderung vom 27. Juni 2012[^54]
 
 Das Gesuch um Genehmigung des Massnahmenplans im Hinblick auf eine Abgabebefreiung im Jahr 2013 ist spätestens am 30. April 2013 einzureichen.
 
@@ -475,11 +475,11 @@ Anhang 1
 
 ## 1 Stoffe
 
-| Zolltarif-Nr.<sup>[^54]</sup> | Stoff(e) | CAS-Nummer |
+| Zolltarif-Nr.<sup>[^55]</sup> | Stoff(e) | CAS-Nummer |
 |---|---|---|
 | 2914.1100 | Aceton | 67-64-1 |
 | 2707.1090 + 2902.2090 | Benzol | 71-43-2 |
-| ex[^55] 2915.3980 | Benzylacetat | 140-11-4 |
+| ex[^56] 2915.3980 | Benzylacetat | 140-11-4 |
 | 2906.2100 | Benzylalkohol (Phenylmethanol) | 100-51-6 |
 | ex 2909.1999 | **Bis(2-ethoxyethyl)ether**(Diethylenglykoldiethylether, Diethyldiglykol) | 112-36-7 |
 | ex 2909.1999 | **Bis(2-methoxyethyl)ether** (Diethylenglykoldimethylether, Dimethyldiglykol) | 111-96-6 |
@@ -561,7 +561,7 @@ Anhang 1
 
 ## 2 Stoffgruppen
 
-| Zolltarif-Nr.<sup>[^56]</sup> | Stoffgruppe(n) | CAS-Nummer |
+| Zolltarif-Nr.<sup>[^57]</sup> | Stoffgruppe(n) | CAS-Nummer |
 |---|---|---|
 | 2707.5090 | **Aromatische KW-Gemische**(u.a. Solvent Naphtha)* | diverse |
 | ex 2909.4999 | Butoxypropanole (Isomerengemische) | diverse |
@@ -580,7 +580,7 @@ Anhang 2
 
 # Produkte-Positivliste (der Abgabe unterstellte flüchtige <br>organische Verbindungen, VOC)
 
-| Zolltarif-Nr.<sup>[^57]</sup> |  | Produkt(e)/Produktegruppe(n) |
+| Zolltarif-Nr.<sup>[^58]</sup> |  | Produkt(e)/Produktegruppe(n) |
 |---|---|---|
 | ex | 2207. | Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt; zu anderen als zu Trink- oder Genusszwecken |
 |  | 1000 | [tab]– Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol<br>oder mehr |
@@ -618,14 +618,15 @@ Anhang 2
 |  | 1210 | – – – Erzeugnisse gemäss Listen im Teil 1b |
 |  | 1290 | – – – andere |
 |  |  | [tab]– – basische Farbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe: |
-|  | 1310 | – – – Erzeugnisse ge mäss Listen im Teil 1b |
+|  | 1310 | – – – Erzeugnisse gemäss Listen im Teil 1b |
 |  | 1390 | – – – andere |
 |  | 1400 | – – Direktfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
 |  | 1500 | [tab]– – Küpenfarbstoffe (einschliesslich der in diesem Zustand als Pigmentfarben verwendbaren) und Zubereitungen auf der Grundlage dieser Farbstoffe |
 |  | 1600 | – – Reaktivfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
 |  | 1700 | – – Pigmentfarbstoffe und Zubereitungen auf der Grundlage dieser Farbstoffe |
+|  | 1800 | [tab]– Carotinoidfarbstoffe und Zubereitungen auf Grundlage dieser Farbstoffe |
 |  |  | [tab]– – andere, einschliesslich der Mischungen von mindestens zwei Farb-stoffen der Nrn. 3204.11 bis 3204.19: |
-|  | 1910 | – – Erzeugnisse gemäss Listen im Teil 1b |
+|  | 1910 | – – – Erzeugnisse gemäss Listen im Teil 1b |
 |  | 1990 | – – – andere |
 |  | 2000 | [tab]– synthetische organische Erzeugnisse der als fluoreszierende Aufheller verwendeten Art |
 |  |  | – andere: |
@@ -634,11 +635,11 @@ Anhang 2
 |  | 3205.0000 | Farblacke; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen auf der Grundlage dieser Farblacke |
 |  | 3206. | Andere Farbstoffe; in Anmerkung 3 zu diesem Kapitel genannte Zubereitungen, ausgenommen solche der Nrn. 3203, 3204 oder 3205; anorganische Erzeugnisse der als Luminophore verwendeten Art, auch chemisch einheitlich: |
 |  |  | – Pigmente und Zubereitungen auf der Grundlage von Titandioxid: |
-|  | 1100 | [tab]– – 80 % oder mehr Titandioxid enthaltend, auf die Trockensubstanz berechnet |
 |  | 1900 | – – andere |
 
 | Zolltarif-Nr. |  | Produkt(e)/Produktegruppe(n) |
 |---|---|---|
+|  | 1100 | [tab]– – 80 % oder mehr Titandioxid enthaltend, auf die Trockensubstanz berechnet |
 |  | 2000 | – Pigmente und Zubereitungen auf der Grundlage von Chromverbindungen |
 |  |  | – andere Farbstoffe und andere Zubereitungen: |
 |  | 4100 | – – Ultramarin und seine Zubereitungen |
@@ -724,20 +725,20 @@ Anhang 2
 |  | 1100 | – – zur Körperpflege (einschliesslich derjenigen zu medizinischen Zwecken) – – andere: |
 |  | 1990 | – – – andere (als gewöhnliche Seifen) |
 |  | 3000 | – organisch grenzflächenaktive Erzeugnisse und Zubereitungen zum Waschen der Haut, in flüssiger oder dickflüssiger Form, in Aufmachung für den Einzelverkauf, auch Seife enthaltend |
-| ex | 3402. | Organische grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschliesslich Waschhilfsmittel) und zubereitete Reinigungsmittel, auch Seife enthaltend, ausgenommen solche der Nr. 3401; *ausgenommen gebrauchsfertiger Texti**l**waschmittel der Tarifnummer 3402.2000/9000.* |
-|  |  | [tab]– organische grenzflächenaktive Stoffe, auch in Aufmachungen für den Einzelverkauf: |
-|  |  | – – anionaktiv: |
-|  | 1110 | – – – Ölsulfonate |
-|  | 1190 | – – – andere |
-|  |  | – – kationaktiv: |
-|  | 1210 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 1290 | – – – andere |
-|  |  | – – nicht ionogen: |
-|  | 1310 | – – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 1390 | – – – andere |
-|  | 1900 | – – andere |
-|  | 2000 | – Zubereitungen in Aufmachungen für den Einzelverkauf |
-|  | 9000 | – andere |
+| ex | 3402. | Organische grenzflächenaktive Stoffe (ausgenommen Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschliesslich Waschhilfsmittel) und zubereitete Reinigungsmittel, auch Seife enthaltend, ausgenommen solche der Nr. 3401; ausgenommen gebrauchsfertiger Textilwaschmittel der Tarifnummer 3402.5000/9000. |
+|  |  | [tab]– anionaktive organische grenzflächenaktive Stoffe, auch in Aufmachungen für den Einzelverkauf: |
+|  | 3100 | [tab]– – Lineare Alkylbenzol-sulfonsäuren und ihre Salze |
+|  | 3900 | [tab]– – andere |
+|  |  | [tab]– andere grenzflächenaktive Stoffe, auch in Aufmachungen für den Einzelverkauf: |
+|  |  | [tab]– – kationaktiv: |
+|  | 4110 | [tab]– – – Erzeugnisse gemäss Listen im Teil 1b |
+|  | 4190 | [tab]– – – andere |
+|  |  | [tab]– – nicht ionogen: |
+|  | 4210 | [tab]– – – Erzeugnisse gemäss Listen im Teil 1b |
+|  | 4290 | [tab]– – – andere |
+|  | 4900 | [tab]– – andere |
+|  | 5000 | [tab]– Zubereitungen in Aufmachungen für den Einzelverkauf |
+|  | 9000 | [tab]– andere |
 |  | 3403. | Zubereitete Schmiermittel (einschliesslich Schneidöle, Zubereitungen zum Lösen von Schrauben, zubereitete Rostschutz- oder Korrosionsschutzmittel und Formentrennmittel, auf der Grundlage von Schmierstoffen) und Zubereitungen der als Schmälzmittel für Spinnstoffe, Mittel zum Ölen oder Fetten von Leder, Pelzen oder anderen Stoffen verwendeten Art, ausgenommen solche, die als wesentlichen Bestandteil 70 Gewichtsprozent oder mehr Erdöl oder Öl aus bituminösen Mineralien enthalten: |
 |  |  | – Erdöl oder Öl aus bituminösen Mineralien enthaltend: |
 |  | 1100 | [tab]– – Zubereitungen zum Behandeln von Spinnstoffen, Leder, Pelzen oder anderen Stoffen |
@@ -816,16 +817,6 @@ Anhang 2
 |  | 4000 | – zubereitete Additive für Zement, Mörtel oder Beton |
 |  | 5000 | – Mörtel und Beton, nicht feuerfest |
 |  | 6000 | – Sorbit, ausgenommen solches der Nr. 2905.44 |
-|  |  | – Mischungen, die Methan-, Ethan- oder Propan-Halogenderivate enthalten: |
-|  | 7100 | [tab]– – Fluorchlorkohlenwasserstoffe (FCKW) enthaltend, auch teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW), perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend |
-|  | 7200 | [tab]– – Bromchlordifluormethan, Bromtrifluormethan oder Dibromtetrafluorethan enthaltend |
-|  | 7300 | [tab]– – teilhalogenierte Brom-Fluor-Kohlenwasserstoffe (HBFKW) enthaltend |
-|  | 7400 | [tab]– – teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW) enthaltend, auch perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte (KFKW) Kohlenwasserstoffe enthaltend, aber keine Fluorchlorkohlenwasserstoffe (FCKW) enthaltend |
-|  | 7500 | – – Tetrachlorkohlenstoff enthaltend |
-|  | 7600 | – – 1,1,1-Trichlorethan (Methylchloroform) enthaltend |
-|  | 7700 | – – Brommethan (Methylbromid) oder Bromchlormethan enthaltend |
-|  | 7800 | [tab]– – perfluorierte Kohlenwasserstoffe (PFKW) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend, aber keine Fluorchlorkohlenwasserstoffe (FCKW) oder teilhalogenierte Fluorkohlenwasserstoffe (HFCKW) enthaltend |
-|  | 7900 | – – andere |
 |  |  | – in Unternummern-Anmerkung 3 zu diesem Kapitel genannte Waren |
 |  | 8100 | – – Oxiran (Ethylenoxid) enthaltend |
 |  | 8200 | [tab]– – polychlorierte Biphenyle (PCB), polychlorierte Terphenyle (PCT) oder polybromierte Biphenyle (PBB) enthaltend |
@@ -835,8 +826,10 @@ Anhang 2
 |  | 8600 | – – Pentachlorbenzol (ISO) oder Hexachlorbenzol (ISO) enthaltend |
 |  | 8700 | [tab]– – Perfluoroctansulfonsäure, ihre Salze, Perfluoroctansulfonamid oder Perfluoroctansulfonylfluorid enthaltend |
 |  | 8800 | – – Tetra-, Penta-,Hexa-, Hepta-oder Octabromdiphenylether enthaltend |
+|  | 8900 | [tab]– – Kurzkettige Chlorparaffine enthaltend |
 |  |  | – andere: |
 |  | 9100 | – – Mischungen und Zubereitungen hauptsächlich aus (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl-methylmethylphosphonat und Bis [(5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl] methylphosphonat bestehend |
+|  | 9200 | [tab]– – Polyglycolester der Methylphosphonsäure |
 |  |  | – – andere: |
 |  |  | – – – Zubereitungen für pharmazeutischen Gebrauch, Zubereitungen für Lebensmittel: |
 |  | 9911 | – – – – Erzeugnisse gemäss Listen im Teil 1 b |
@@ -860,6 +853,30 @@ Anhang 2
 |  | 9090 | – – andere |
 |  | 3826. | Biodiesel und seine Mischungen, keine Erdöle oder Öle aus bituminösen Mineralien enthaltend oder mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von weniger als 70 %: |
 |  | 0090 | – andere |
+|  | 3827. | Mischungen, die Halogenderivate von Methan, Ethan oder Propan enthalten, anderweit weder genannt noch inbegriffen: |
+|  |  | [tab]– Fluorchlorcarbone (FCC) enthaltend, auch teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW), Perfluorcarbone (PFC) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend; teilhalogenierte Brom-Fluor-Kohlenwasserstoffe (HFBKW) enthaltend; Tetrachlorkohlenstoff enthaltend; 1,1,1-Trichlorethan (Methylchloroform) enthaltend: |
+|  | 1100 | [tab]– – Fluorchlorcarbone (FCC) enthaltend, auch teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW), Perfluorcarbone (PFC) oder teilfluorierte Kohlenwasserstoffe (HFKW) enthaltend |
+|  | 1200 | [tab]– – teilhalogenierte Brom-Fluor-Kohlenwasserstoffe (HFBKW) enthaltend |
+|  | 1300 | [tab]– – Tetrachlorkohlenstoff enthaltend |
+|  | 1400 | [tab]– – 1,1,1-Trichlorethan (Methylchloroform) enthaltend |
+|  | 2000 | [tab]– Bromchlordidfluormethan (Halon-1211), Bromtrifluormethan (Halon-1301) oder 1,2-Dibromtetrafluorethan (Halon-2402) enthaltend |
+|  |  | [tab]– Teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW), auch Perfluorcarbone (PFC) oder teilfluorierte Kohlenwasserstoffe (HFKW), aber keine Fluorchlorcarbone (FCC) enthaltend: |
+|  | 3100 | [tab]– – Stoffe der Nummern 2903.41 bis 2903.48 enthaltend |
+|  | 3200 | [tab]– – andere, Stoffe der Nummern 2903.71 bis 2903.75 enthaltend |
+|  | 3900 | [tab]– – andere |
+|  | 4000 | [tab]– Methylbromid (Brommethan) oder Bromchlormethan enthaltend |
+|  |  | [tab]– Fluoroform (HFC-23) oder Perfluorcarbone (PFC) aber keine Fluorchlorcarbone (FCC) oder teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW) enthaltend: |
+|  | 5100 | [tab]– – Fluoroform (HFC-23) enthaltend |
+|  | 5900 | [tab]– – andere |
+|  |  | [tab]– Teilfluorierte Kohlenwasserstoffe (HFKW) aber keine Fluorchlorcarbone (FCC) oder teilhalogenierte Fluorchlorkohlenwasserstoffe (HFCKW) enthaltend: |
+|  | 6100 | [tab]– – 15 Gewichtsprozent oder mehr 1,1,1-Trifluorethan (HFC-143a) enthaltend |
+|  | 6200 | [tab]– – andere, in der vorstehend erwähnten Unternummer nicht genannt, 55 Gewichtsprozent oder mehr Pentafluorethan (HFC-125) aber keine Fluorderivate von ungesättigten acyclischen Kohlenwasserstoffen (HFO) enthaltend |
+|  | 6300 | [tab]– – andere, in den vorstehend erwähnten Unternummern nicht genannt, 40 Gewichtsprozent oder mehr Pentafluorethan (HFC-125) enthaltend |
+|  | 6400 | [tab]– – andere, in den vorstehend erwähnten Unternummern nicht genannt, 30 Gewichtsprozent oder mehr 1,1,1,2-Tetrafluorethan (HFC-134a) aber keine Fluorderivate von ungesättigten acyclischen Kohlenwasserstoffen (HFO) enthaltend |
+|  | 6500 | [tab]– – andere, in den vorstehend erwähnten Unternummern nicht genannt, 20 Gewichtsprozent oder mehr Difluormethan (HFC-32) und 20 Gewichtsprozent oder mehr Pentafluorethan (HFC-125) enthaltend |
+|  | 6800 | [tab]– – andere, in den vorstehend erwähnten Unternummern nicht genannt, Stoffe der Nummern 2903.41 bis 2903.48 enthaltend |
+|  | 6900 | [tab]– – andere |
+|  | 9000 | [tab]– andere |
 |  | 3901. | Polymere des Ethylens, in Primärformen: |
 |  | 1000 | – Polyethylen mit einer Dichte von weniger als 0,94 |
 |  | 2000 | – Polyethylen mit einer Dichte von 0,94 oder mehr |
@@ -912,13 +929,15 @@ Anhang 2
 |  |  | – andere: |
 |  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
 |  | 9090 | – – andere |
-|  | 3907. | Polyacetale, andere Polyether und Epoxyharze, in Primärformen; Polycarbonate, Alkydharze, Allylpolyester und andere Polyester, in Primärformen: |
+|  | 3907. | Polyacetale, andere Polyether und Epoxidharze, in Primärformen; Polycarbonate, Alkydharze, Allylpolyester und andere Polyester, in Primärformen: |
 |  |  | – Polyacetale: |
 |  | 1010 | – – Erzeugnisse gemäss Listen im Teil 1b |
 |  | 1090 | – – andere |
 |  |  | – andere Polyether: |
-|  | 2010 | – – Erzeugnisse gemäss Listen im Teil 1b |
-|  | 2090 | – – andere |
+|  | 2100 | – – Bis(polyoxyethylen) Methylphosphonat |
+|  |  | – – andere |
+|  | 2910 | [tab]– – – Erzeugnisse gemäss Listen im Teil 1b |
+|  | 2990 | [tab]– – – andere |
 |  |  | – Epoxidharze: |
 |  | 3010 | – – Erzeugnisse gemäss Listen im Teil 1b |
 |  | 3090 | – – andere |
@@ -953,6 +972,7 @@ Anhang 2
 |  |  | [tab]– Petroleumharze, Cumaronharze, Indenharze, Cumaron-Inden-Harze und Polyterpene: |
 |  | 1010 | – – in nicht wässerigen Medien dispergiert oder gelöst |
 |  | 1090 | – – andere |
+|  | 2000 | [tab]– Poly(1,3-phenylenmethyl phosphonat) |
 |  |  | – andere: |
 |  | 9010 | – – Erzeugnisse gemäss Listen im Teil 1b |
 |  | 9090 | – – andere |
@@ -1066,58 +1086,59 @@ Anforderungen nach diesem Anhang können auf Gesuch durch andere Anforderungen e
 
 [^1]: SR 814.01
 [^2]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^3]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^4]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
-[^5]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785). Diese Änd. wurde im ganzen Text vorgenommen.
-[^6]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^7]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^8]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^9]: SR 814.318.142.1
-[^10]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^11]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst.
+[^4]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
+[^5]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
+[^6]: Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785). Diese Änd. wurde im ganzen Text vorgenommen.
+[^7]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^8]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^9]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^10]: SR 814.318.142.1
+[^11]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
 [^12]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
 [^13]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
-[^14]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^14]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 573).
 [^15]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^16]: Fassung gemäss Ziff. I der V des UVEK vom 28. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4923).
-[^17]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^18]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3785). Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^19]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^16]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^17]: Fassung gemäss Ziff. I der V des UVEK vom 28. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4923).
+[^18]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^19]: Eingefügt durch Ziff. I der V vom 27. Juni 2012 (AS 2012 3785). Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
 [^20]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
 [^21]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^22]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^23]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
+[^22]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^23]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
 [^24]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^25]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^26]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^27]: Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^28]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^29]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^30]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
-[^31]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^25]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
+[^26]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^27]: Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^28]: Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^29]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^30]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^31]: Fassung gemäss Ziff. I der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
 [^32]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^33]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3117).
-[^34]: Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3049). Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 3785).
-[^35]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^36]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
-[^37]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
-[^38]: Aufgehoben durch Ziff. I der V vom 2. April 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 1765).
-[^39]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^40]: Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^41]: SR 631.0
-[^42]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Juni 2008 (AS 2008 1765)
-[^43]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012, mit Ausnahme von Abs. 7 erster Satz, in Kraft seit 1. Jan. 2011 (AS 2011 1951).
-[^44]: SR 832.10
-[^45]: SR 833.1
-[^46]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^33]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^34]: Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3117).
+[^35]: Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 3049). Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 3785).
+[^36]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^37]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5953).
+[^38]: Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Jan. 2013 (AS 2012 3785).
+[^39]: Aufgehoben durch Ziff. I der V vom 2. April 2008, mit Wirkung seit 1. Juni 2008 (AS 2008 1765).
+[^40]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^41]: Eingefügt durch Anhang 4 Ziff. 43 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^42]: SR 631.0
+[^43]: Eingefügt durch Ziff. I der V vom 2. April 2008, in Kraft seit 1. Juni 2008 (AS 2008 1765)
+[^44]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012, mit Ausnahme von Abs. 7 erster Satz, in Kraft seit 1. Jan. 2011 (AS 2011 1951).
+[^45]: SR 832.10
+[^46]: SR 833.1
 [^47]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^48]: Eingefügt durch Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^49]: Ursprünglich Art. 23a. Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
-[^50]: Ursprünglich Art. 23b. Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 1951). Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^51]: SR 641.711
-[^52]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^53]: AS 2012 3785
-[^54]: SR 632.10 Anhang
-[^55]: «ex» bedeutet «daraus», d.h. nur die explizit genannten Stoffe dieser Zolltarif-Nummer unterliegen der VOC-Abgabe.
-[^56]: SR 632.10 Anhang
+[^48]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^49]: Eingefügt durch Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^50]: Ursprünglich Art. 23a. Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
+[^51]: Ursprünglich Art. 23b. Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 1951). Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^52]: SR 641.711
+[^53]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^54]: AS 2012 3785
+[^55]: SR 632.10 Anhang
+[^56]: «ex» bedeutet «daraus», d.h. nur die explizit genannten Stoffe dieser Zolltarif-Nummer unterliegen der VOC-Abgabe.
 [^57]: SR 632.10 Anhang
+[^58]: SR 632.10 Anhang
