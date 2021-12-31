@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2021-11-19"
-source: "https://www.lexfind.ch/tolv/210522/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211315/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -2237,22 +2237,12 @@ L
 
 801.100
 
-CdS
-
-Ufficio di sanità coadiuvato dal
-no
-Medico cantonale, salvo i casi di
-particolare gravità, di competenza del
-Ministero pubblico
-
 L
 
 801.100
 
 13 cpv. 1
-contravvenzioni alla legge sulla medicina sulla
 legge
-procreazione
 sanitaria in
 combinazio
 ne con art.
@@ -2261,39 +2251,44 @@ medicina
 sulla
 procreazio
 ne
-23 cpv. 1
-nulla osta per il rilascio del numero RCC per la
-fatturazione LAMal in ambito di moratoria (art. 55a
-LAMal)
-
-DSS
-
-Ufficio di sanità
-
-no
-
-L
-
-801.100
-
-23 cpv. 1, concessione autorizzazioni al libero esercizio di una
+23 cpv. 1,
 55 cpv. 1
-professione medica universitaria
 legge
 sanitaria in
 combinazio
 ne con 34
 LPMed
 
+L
+
+801.100
+
+contravvenzioni alla legge sulla medicina sulla
+procreazione
+
+CdS
+
+Ufficio di sanità coadiuvato dal
+no
+Medico cantonale, salvo i casi di
+particolare gravità, di competenza del
+Ministero pubblico
+
+concessione autorizzazioni al libero esercizio di una
+professione medica universitaria
+
 DSS
 
 Ufficio di sanità
 
 no
 
-L
+DSS
 
-801.100
+DSS, sentito il preavviso della
+Commissione di vigilanza sanitaria
+
+no
 
 23 cpv. 1
 revoca delle autorizzazioni al libero esercizio di una
@@ -2303,13 +2298,6 @@ sanitaria in
 combinazio
 ne con 38
 LPMed
-
-DSS
-
-DSS, sentito il preavviso della
-Commissione di vigilanza sanitaria
-
-no
 
 17
 
@@ -6163,6 +6151,6 @@ BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
-2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339.
+2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360.
 
 41
