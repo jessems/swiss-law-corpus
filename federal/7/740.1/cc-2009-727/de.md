@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/727"
 title: "Bundesgesetz vom 19. Dezember 2008 über die Verlagerung des alpenquerenden Güterschwerverkehrs von der Strasse auf die Schiene (Güterverkehrsverlagerungsgesetz, GVVG)"
 short: "GVVG"
 lang: "de"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20200926/de/xml/fedlex-data-admin-ch-eli-cc-2009-727-20200926-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-727-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Verlagerung des alpenquerenden <br>Güterschwerverkeh
 
 (Güterverkehrsverlagerungsgesetz, GVVG)
 
-vom 19. Dezember 2008 (Stand am 26. September 2020)
+vom 19. Dezember 2008 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -87,7 +87,7 @@ Der Reinertrag der Alpentransitbörse wird insbesondere für Massnahmen zur Erre
 
 <sup>1</sup> Damit das Verlagerungsziel erreicht wird, kann der Bund Förderungsmassnahmen beschliessen. Dabei wird in erster Linie der unbegleitete kombinierte Verkehr über grosse Distanzen gefördert. Diese Massnahmen dürfen keine diskriminierenden Auswirkungen auf die schweizerischen und ausländischen Transportunternehmen im Güterverkehr haben.
 
-<sup>2</sup> Die Höhe der durchschnittlichen Abgeltung pro transportierter Sendung hat von Jahr zu Jahr abzunehmen. Diese Bestimmung ist für die Jahre 2020 und 2021 nicht anwendbar.[^5]
+<sup>2</sup> Die Höhe der durchschnittlichen Abgeltung pro transportierter Sendung hat von Jahr zu Jahr abzunehmen. ...[^5]
 
 <sup>3</sup> Der begleitete kombinierte Verkehr (Rollende Landstrasse) darf nur ergänzend zum unbegleiteten kombinierten Verkehr gefördert werden.
 
