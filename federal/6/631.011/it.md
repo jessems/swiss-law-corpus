@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2007-251-20200701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-251-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle dogane
 
 (OD-DFF)
 
-del 4 aprile 2007 (Stato 1° luglio 2020)
+del 4 aprile 2007 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -127,25 +127,25 @@ L’elenco degli animali deve contenere i seguenti dati:
 
 ###### Art. 14[^7] Controlli (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-L’Amministrazione federale delle dogane (AFD) è abilitata a verificare il registro del bestiame durante il pascolo transfrontaliero.
+L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^8] è abilitato a verificare il registro del bestiame durante il pascolo transfrontaliero.
 
 # Sezione 4: Obbligazione doganale
 
-###### Art. 15[^8] Modalità di pagamento (art. 73 cpv. 2 LD)
+###### Art. 15[^9] Modalità di pagamento (art. 73 cpv. 2 LD)
 
 L’obbligazione doganale può essere pagata come segue:
 
-- a. nell’ambito della procedura accentrata di conteggio dell’AFD (PCD): non in contanti mediante fattura;
+- a. nell’ambito della procedura accentrata di conteggio dell’UDSC (PCD): non in contanti mediante fattura;
 - b. in contanti e in franchi svizzeri;
-- c. in contanti e nelle valute estere accettate dall’AFD al tasso di cambio fissato da quest’ultima;
-- d. mediante carta di debito o credito accettata dall’AFD;
-- e. mediante assegni accettati dall’AFD.
+- c. in contanti e nelle valute estere accettate dall’UDSC al tasso di cambio fissato da quest’ultima;
+- d. mediante carta di debito o credito accettata dall’UDSC;
+- e. mediante assegni accettati dall’UDSC.
 
 ###### Art. 16 Agevolazioni di pagamento (art. 73 cpv. 2 LD)
 
 <sup>1</sup> Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condizione che venga effettuato un deposito in contanti.
 
-<sup>2</sup> L’AFD[^9] può, su richiesta, autorizzare pagamenti rateali se, a causa della situazione del debitore, il pagamento dell’intera obbligazione doganale comporterebbe per esso notevoli difficoltà economiche o sociali.
+<sup>2</sup> L’UDSC può, su richiesta, autorizzare pagamenti rateali se, a causa della situazione del debitore, il pagamento dell’intera obbligazione doganale comporterebbe per esso notevoli difficoltà economiche o sociali.
 
 ###### Art. 17[^10] Interesse di mora e rimunerativo (art. 74 cpv. 2 e 4 LD; art. 187 cpv. 1 e 188 cpv. 2 OD)
 
@@ -157,11 +157,11 @@ L’importo dell’interesse di mora e di quello rimunerativo nonché la deroga 
 
 ###### Art. 19 Avviso d’incanto (art. 87 cpv. 3 LD; art. 221d OD)[^13]
 
-<sup>1</sup> L’AFD annuncia l’incanto di un pegno doganale con bando pubblico.
+<sup>1</sup> L’UDSC annuncia l’incanto di un pegno doganale con bando pubblico.
 
 <sup>2</sup>
 
-Essa informa le seguenti persone per lettera raccomandata in merito alla realizzazione, sempre che esse risultino note all’AFD e siano domiciliate o abbiano un recapito in Svizzera:[^14]
+Essa informa le seguenti persone per lettera raccomandata in merito alla realizzazione, sempre che esse risultino note all’UDSC e siano domiciliate o abbiano un recapito in Svizzera:[^14]
 
 - a. il debitore doganale o il fideiussore;
 - b. il proprietario del pegno doganale;
@@ -171,14 +171,14 @@ Essa informa le seguenti persone per lettera raccomandata in merito alla realizz
 
 <sup>1</sup>
 
-Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso. Esse comprendono:
+Prima di procedere all’incanto, l’UDSC stabilisce le condizioni dello stesso. Esse comprendono:
 
 - a. il modo di chiamata delle merci all’asta (isolatamente o a lotti);
 - b. il prezzo minimo di aggiudicazione;
 - c. il modo di pagamento; e
 - d. l’indicazione che l’incanto ha luogo senza garanzia (art. 234 cpv. 3 del Codice delle obbligazioni, CO[^16]).
 
-<sup>2</sup> L’AFD stabilisce il prezzo minimo di aggiudicazione in modo tale che corrisponda all’importo del credito garantito dal pegno doganale.
+<sup>2</sup> L’UDSC stabilisce il prezzo minimo di aggiudicazione in modo tale che corrisponda all’importo del credito garantito dal pegno doganale.
 
 ###### Art. 21 Modo di procedere (art. 87 cpv. 3 LD; art. 221d OD)[^17]
 
@@ -186,9 +186,9 @@ Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso.
 
 <sup>2</sup> L’incanto può avvenire al più presto dieci giorni dopo l’avviso.
 
-<sup>3</sup> L’ufficio competente per l’incanto aggiudica la merce o la cosa in vendita al maggior offerente, qualora l’offerta raggiunga il prezzo minimo di aggiudicazione. D’intesa con l’AFD, esso può consentire la delibera anche ad un prezzo inferiore se dalle circostanze si può inferire l’improbabilità che un secondo incanto dia miglior risultato.
+<sup>3</sup> L’ufficio competente per l’incanto aggiudica la merce o la cosa in vendita al maggior offerente, qualora l’offerta raggiunga il prezzo minimo di aggiudicazione. D’intesa con l’UDSC, esso può consentire la delibera anche ad un prezzo inferiore se dalle circostanze si può inferire l’improbabilità che un secondo incanto dia miglior risultato.
 
-<sup>4</sup> Detto ufficio deve redigere un verbale dell’incanto e trasmetterne una copia all’AFD.
+<sup>4</sup> Detto ufficio deve redigere un verbale dell’incanto e trasmetterne una copia all’UDSC.
 
 <sup>5</sup> L’incanto può essere impugnato conformemente all’articolo 230 CO[^18].
 
@@ -198,7 +198,7 @@ Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso.
 
 <sup>2</sup> La merce o la cosa aggiudicata non è consegnata se non dopo il pagamento o la prestazione d’una garanzia. La conservazione avviene per conto e a rischio del deliberatario.
 
-<sup>3</sup> Se il deliberatario non osserva i propri impegni, l’AFD può sia rescindere il contratto di vendita sia esigere il prezzo ricorrendo alla garanzia in sue mani.
+<sup>3</sup> Se il deliberatario non osserva i propri impegni, l’UDSC può sia rescindere il contratto di vendita sia esigere il prezzo ricorrendo alla garanzia in sue mani.
 
 ###### Art. 23 Secondo incanto (art. 87 cpv. 3 LD; art. 221d OD)[^21]
 
@@ -214,22 +214,22 @@ Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso.
 
 ###### Art. 26 Vendita di titoli (art. 87 cpv. 3 LD; art. 221d OD)[^23]
 
-<sup>1</sup> Prima di procedere alla vendita dei titoli depositati, l’AFD fissa un termine per il pagamento del debito doganale.
+<sup>1</sup> Prima di procedere alla vendita dei titoli depositati, l’UDSC fissa un termine per il pagamento del debito doganale.
 
 <sup>2</sup>
 
 La vendita di titoli è ammessa soltanto se:
 
-- a. vi è una decisione dell’AFD passata in giudicato; e
+- a. vi è una decisione dell’UDSC passata in giudicato; e
 - b. il termine fissato per il pagamento del debito doganale secondo l’articolo 196 OD è scaduto inutilizzato.
 
-<sup>3</sup> La vendita di titoli viene effettuata dalla Banca nazionale svizzera su ordine dell’AFD.
+<sup>3</sup> La vendita di titoli viene effettuata dalla Banca nazionale svizzera su ordine dell’UDSC.
 
 <sup>4</sup> Per il rimanente si applica per analogia l’articolo 25.
 
-# Sezione 6: Amministrazione federale delle dogane[^24]
+# Sezione 6: Ufficio federale della dogana e della sicurezza dei confini
 
-###### Art. 27 Funzioni e gradi nel Corpo delle guardie di confine (art. 91 cpv. 1 LD; art. 2<sup>21</sup> e cpv. 2 OD)[^25]
+###### Art. 27 Funzioni e gradi nel Corpo delle guardie di confine (art. 91 cpv. 2 LD; art. 221e cpv. 3 OD)[^24]
 
 <sup>1</sup> Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse assegnati figurano nell’allegato 2.
 
@@ -237,11 +237,11 @@ La vendita di titoli è ammessa soltanto se:
 
 <sup>3</sup> In caso di passaggio a una funzione assegnata a un grado inferiore il capo del Corpo delle guardie di confine decide se il grado attuale può essere mantenuto.
 
-<sup>4</sup> Il capo del Corpo delle guardie di confine può assegnare temporaneamente un grado superiore ai membri del Corpo delle guardie di confine che, nell’esercizio della loro funzione, espletano compiti particolarmente impegnativi.[^26]
+<sup>4</sup> Il capo del Corpo delle guardie di confine può assegnare temporaneamente un grado superiore ai membri del Corpo delle guardie di confine che, nell’esercizio della loro funzione, espletano compiti particolarmente impegnativi.[^25]
 
-###### Art. 28[^27]
+###### Art. 28[^26]
 
-###### Art. 29[^28] Circondari doganali e regioni guardie di confine (art. 91 cpv. 1 e 2 LD; art. 221e cpv. 2 OD)
+###### Art. 29[^27] Circondari doganali e regioni guardie di confine (art. 91 cpv. 1 e 2 LD; art. 221e cpv. 2 OD)
 
 <sup>1</sup>
 
@@ -256,7 +256,7 @@ Il territorio svizzero è suddiviso nei seguenti sei circondari doganali:
 
 <sup>2</sup> Il territorio svizzero è suddiviso in sei regioni guardie di confine. Esse corrispondono ai circondari doganali di cui al capoverso 1.
 
-###### Art. 29a[^29]
+###### Art. 29a[^28]
 
 # Sezione 7: Disposizioni finali
 
@@ -292,22 +292,20 @@ Allegato 2
 
 # Funzioni e gradi nel Corpo delle guardie di confine
 
-| Funzioni | Gradi |
+| Funzione | Grado |
 |---|---|
-| Capo del Corpo delle guardie di confine (capo della divisione principale e vicedirettore) | Brigadiere nel Cgcf |
-| Sost. del capo del Corpo delle guardie di confine | Colonnello nel Cgcf |
-| Comandante delle guardie di confine | Colonnello o tenente colonnello nel Cgcf |
-| Capo dell’ambito di comando | Tenente colonnello o maggiore nel Cgcf |
-| Sost. del comandante delle guardie di confine Sost. del capo dell’ambito di comando | Maggiore o capitano nel Cgcf |
-| Capo dell’ambito specializzato Ufficiale d’impiego Capo dell’ambito di servizio Ufficiale di collegamento Ufficiale | Capitano nel Cgcf |
-| Specialista | Primo tenente, tenente, aiutante di stato maggiore, aiutante o sergente maggiore nel Cgcf |
-| Caposervizio | Aiutante nel Cgcf |
-| Capoposto | Primo tenente, tenente o aiutante nel Cgcf |
-| Capo squadra della Formazione speciale (SOFO) | Aiutante nel Cgcf |
-| Sost. del capoposto Capo squadra | Sergente maggiore nel Cgcf |
-| Sost. del capo squadra Capo del traffico turistico | Sergente maggiore o sergente nel Cgcf |
-| Capo impiego Operatore Collaboratore specialista | Sergente nel Cgcf |
-| Guardia di confine Collaboratore specialista | Caporale o appuntato nel Cgcf o guardia di confine |
+| Capo del Corpo delle guardie di confine | Brigadiere nel CGCF |
+| Capo di una regione guardie di confine | Colonnello nel CGCF |
+| Capo dello stato maggiore del Corpo delle guardie di confine | Tenente colonnello nel CGCF |
+| Capo dello stato maggiore della regione guardie di confine<br>Capo posto | Maggiore nel CGCF |
+| Ufficiale d’impiego<br>Agente di collegamento | Capitano nel CGCF |
+| Specialista | Primo tenente, tenente, aiutante di stato maggiore, aiutante, sergente maggiore o sergente nel CGCF |
+| Capo dell’ambito specializzato<br>Capo dell’ambito di servizio | Maggiore, capitano, primo tenente, tenente, aiutante di stato maggiore, aiutante, sergente maggiore nel CGCF |
+| Capo unità | Primo tenente nel CGCF |
+| Capo gruppo | Sergente maggiore nel CGCF |
+| Responsabile tecnico | Aiutante, sergente maggiore <br>o sergente nel CGCF |
+| Capo squadra <br>Collaboratore | Sergente nel CGCF |
+| Guardia di confine<br>Collaboratore | Caporale o appuntato nel CGCF o guardia di confine |
 
 Allegato 3
 
@@ -317,24 +315,24 @@ Allegato 3
 
 I seguenti atti normativi sono abrogati:
 
-- 1. Ordinanza del DFF del 5 ottobre 1959[^30] concernente la regione di Samnaun e di Sampuoir esclusa dal territorio doganale svizzero;
-- 2. Ordinanza del 24 agosto 1973[^31] concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
-- 3. Ordinanza del DFF del 1° marzo 1968[^32] concernente il deposito in transito nei porti renani;
-- 4. Ordinanza del DFF del 31 dicembre 1964[^33] concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
-- 5. Ordinanza del 4 aprile 1972[^34] concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
-- 6. Ordinanza del DFF del 1° febbraio 2002[^35] concernente la tariffa doganale per il traffico viaggiatori;
-- 7. Ordinanza del DFF del 10 dicembre 2002[^36] sulle competenze penali dell’Amministrazione delle dogane;
-- 8. Regolamento del 2 dicembre 1971[^37] concernente l’importazione in franchigia di materiale da guerra della Confederazione.
+- 1. Ordinanza del DFF del 5 ottobre 1959[^29] concernente la regione di Samnaun e di Sampuoir esclusa dal territorio doganale svizzero;
+- 2. Ordinanza del 24 agosto 1973[^30] concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
+- 3. Ordinanza del DFF del 1° marzo 1968[^31] concernente il deposito in transito nei porti renani;
+- 4. Ordinanza del DFF del 31 dicembre 1964[^32] concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
+- 5. Ordinanza del 4 aprile 1972[^33] concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
+- 6. Ordinanza del DFF del 1° febbraio 2002[^34] concernente la tariffa doganale per il traffico viaggiatori;
+- 7. Ordinanza del DFF del 10 dicembre 2002[^35] sulle competenze penali dell’Amministrazione delle dogane;
+- 8. Regolamento del 2 dicembre 1971[^36] concernente l’importazione in franchigia di materiale da guerra della Confederazione.
 
 [^1]: RS 631.0
 [^2]: RS 631.01
-[^3]: [RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1 5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l’O del 17 feb. 2010 (RS 172.215.1).
+[^3]: [RU 2001 267; 2003 1801 art. 19, 2122, 3687 all. n. II 1; 2007 1409; 2008 2181 n. II 1; 5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l’O del 17 feb. 2010 (RS 172.215.1).
 [^4]: Nuovo testo giusta il n. I dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 983).
 [^5]: Abrogato dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
 [^6]: Abrogata dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
 [^7]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
-[^8]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
-[^9]: Nuova espr. giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681). Di detta mod. é tenuto conto in tutto il presente testo.
+[^8]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
 [^10]: Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
 [^11]: RS 641.207.1
 [^12]: Abrogato dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
@@ -349,17 +347,16 @@ I seguenti atti normativi sono abrogati:
 [^21]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
 [^22]: Abrogati dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
 [^23]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
-[^24]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
-[^25]: Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4329).
-[^26]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
-[^27]: Abrogato dal n. I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3681).
-[^28]: Nuovo testo giusta il n. I dell’O del DFF del 25 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2135).
-[^29]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011 (RU 2011 1073). Abrogato dal n. I dell’O del DFF del 25 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2135).
-[^30]: [RU 1959 895]
-[^31]: [RU 1973 1389]
-[^32]: [RU 1968 379]
-[^33]: [RU 1965 40, 1987 2591]
-[^34]: [RU 1972 616]
-[^35]: [RU 2002 335, 2007 35 37]
-[^36]: [RU 2002 4206]
-[^37]: Raccolta del Foglio ufficiale militare (RFM) 88 921.
+[^24]: Nuovo testo giusta il n. I dell’O del DFF I dell’8 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 858).
+[^25]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
+[^26]: Abrogato dal n. I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3681).
+[^27]: Nuovo testo giusta il n. I dell’O del DFF del 25 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2135).
+[^28]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011 (RU 2011 1073). Abrogato dal n. I dell’O del DFF del 25 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2135).
+[^29]: [RU 1959 895]
+[^30]: [RU 1973 1389]
+[^31]: [RU 1968 379]
+[^32]: [RU 1965 40, 1987 2591]
+[^33]: [RU 1972 616]
+[^34]: [RU 2002 335, 2007 35 37]
+[^35]: [RU 2002 4206]
+[^36]: Raccolta del Foglio ufficiale militare (RFM) 88 921.
