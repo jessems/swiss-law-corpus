@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1870/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/2073/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der K
 
 (StKB IPV)
 
-vom 02.04.1996 (Stand 01.01.2021)
+vom 02.04.1996 (Stand 01.01.2022)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -77,7 +77,8 @@ beschliesst:
 - c) Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20% der entsprechenden Erträge übersteigen;
 - d) Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a);
 - e) Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
-- f) sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden.
+- f) \* sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden;
+- g) \* Einkünfte nach Art. 22ter und Art. 23 Abs. 1bis des Steuergesetzes vom 25. April 1999 (StG) werden auf 100% aufgerechnet.
 
 <sup>4</sup> Für die Berechnung eines Gesamtanspruchs werden die massgebenden Gesamteinkommen zusammengezählt. \*
 
@@ -106,13 +107,13 @@ beschliesst:
 
 <sup>1</sup> Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
 
-<sup>2</sup> Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten den tiefsten der folgenden Beträge: \*
+<sup>2</sup> Bezüger von Ergänzungsleistungen erhalten den tiefsten der folgenden Beträge: \*
 
 - a \* Betrag der jährlichen Ergänzungsleistungen;
 - b \* Betrag der regionalen Durchschnittsprämie;
 - c \* Betrag der tatsächlichen Prämie für die obligatorische Krankenversicherung.
 
-Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung
+Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung.
 
 <sup>2<sup>bis</sup></sup> Bezüger von Sozialhilfe erhalten die volle Richtprämie, jedoch maximal die tatsächliche Prämie. Das Sozialamt meldet der zuständigen Amtsstelle jährlich die Bezüger von Sozialhilfeleistungen. \*
 
@@ -219,12 +220,12 @@ Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger vo
 
 ###### Art. A1-1 \*
 
-<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2021 gilt: \*
+<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahr 2022 gilt: \*
 
-- 1. \* Die Richtprämien betragen für das Jahr 2021:
-  -  für Kinder (Jahrgang 2003 und jünger) Fr. 839.--;
-  -  für junge Erwachsene (Jahrgang 1996 bis 2002) Fr. 2'779.--;
-  -  für Erwachsene (Jahrgang 1995 und älter) Fr. 3'487.--.
+- 1. \* Die Richtprämien betragen für das Jahr 2022:
+  -  für Kinder (Jahrgang 2004 und jünger) Fr. 810.--;
+  -  für junge Erwachsene (Jahrgang 1997 bis 2003) Fr. 2'688.--;
+  -  für Erwachsene (Jahrgang 1996 und älter) Fr. 3'654.--.
 - 2. Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
   -  7% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
   -  12% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
@@ -356,6 +357,14 @@ cGS -
 | 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 2., a) | geändert | 2020-45 |
 | 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 2., b) | geändert | 2020-45 |
 | 17.11.2020 | 01.01.2021 | Art. A1-1 Abs. 1, 2., c) | geändert | 2020-45 |
+| 23.11.2021 | 01.01.2022 | Art. 5 Abs. 3, f) | geändert | 2021-38 |
+| 23.11.2021 | 01.01.2022 | Art. 5 Abs. 3, g) | eingefügt | 2021-38 |
+| 23.11.2021 | 01.01.2022 | Art. 6 Abs. 2 | geändert | 2021-38 |
+| 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1 | geändert | 2021-38 |
+| 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, 1. | geändert | 2021-38 |
+| 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, 1., a) | geändert | 2021-38 |
+| 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, 1., b) | geändert | 2021-38 |
+| 23.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, 1., c) | geändert | 2021-38 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -386,6 +395,8 @@ cGS -
 | Art. 5 | 28.01.2014 | 01.01.2014 | geändert | - |
 | Art. 5 Abs. 1<sup>bis</sup> | 01.12.2015 | 01.01.2016 | eingefügt | - |
 | Art. 5 Abs. 2 | 03.11.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 3, f) | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
+| Art. 5 Abs. 3, g) | 23.11.2021 | 01.01.2022 | eingefügt | 2021-38 |
 | Art. 5 Abs. 4 | 03.11.2015 | 01.01.2016 | geändert | - |
 | Art. 5 Abs. 5 | 03.11.2015 | 01.01.2016 | geändert | - |
 | Art. 5 Abs. 5 | 01.12.2015 | 01.01.2016 | geändert | - |
@@ -408,6 +419,7 @@ cGS -
 | Art. 6 | 16.12.2014 | 01.01.2015 | geändert | - |
 | Art. 6 | 08.05.2018 | 01.01.2018 | geändert | - |
 | Art. 6 Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
+| Art. 6 Abs. 2 | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
 | Art. 6 Abs. 2, a | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
 | Art. 6 Abs. 2, b | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
 | Art. 6 Abs. 2, c | 17.11.2020 | 01.01.2021 | eingefügt | 2020-45 |
@@ -463,18 +475,23 @@ cGS -
 | Art. A1-1 Abs. 1 | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1 | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
+| Art. A1-1 Abs. 1 | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
 | Art. A1-1 Abs. 1, 1. | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1. | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1. | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
+| Art. A1-1 Abs. 1, 1. | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
 | Art. A1-1 Abs. 1, 1., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., a) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
+| Art. A1-1 Abs. 1, 1., a) | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
 | Art. A1-1 Abs. 1, 1., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., b) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., b) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
+| Art. A1-1 Abs. 1, 1., b) | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
 | Art. A1-1 Abs. 1, 1., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 1., c) | 05.11.2019 | 01.01.2020 | geändert | 2019-42 |
 | Art. A1-1 Abs. 1, 1., c) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
+| Art. A1-1 Abs. 1, 1., c) | 23.11.2021 | 01.01.2022 | geändert | 2021-38 |
 | Art. A1-1 Abs. 1, 2., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
 | Art. A1-1 Abs. 1, 2., a) | 17.11.2020 | 01.01.2021 | geändert | 2020-45 |
 | Art. A1-1 Abs. 1, 2., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
