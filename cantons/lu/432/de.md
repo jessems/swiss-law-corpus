@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208360/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. September 2021)
+vom 6. Juni 2006 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -279,13 +279,11 @@ Die Massnahmen richten sich nach den Grundsätzen «Bildung vor Arbeit» und «H
 zur Selbsthilfe».
 1
 
-§ 14b *
-
-Case-Management Berufsbildung
-Mittels Case-Managements wird sichergestellt, dass die individuelle Betreuung der Jugendlichen durch die beteiligten Akteurinnen und Akteure über institutionelle und professionelle Grenzen hinweg für die Dauer der Berufswahl, der beruflichen Grundbildung
-und des Übertritts in das Erwerbsleben optimal koordiniert wird.
+§ 14b * Case-Management Berufsbildung
 1
 
+Mittels Case-Managements wird sichergestellt, dass die individuelle Betreuung der Jugendlichen durch die beteiligten Akteurinnen und Akteure über institutionelle und professionelle Grenzen hinweg für die Dauer der Berufswahl, der beruflichen Grundbildung
+und des Übertritts in das Erwerbsleben optimal koordiniert wird.
 2
 
 Alle an den Übergängen zwischen Volksschule und Berufsbildung sowie zwischen
@@ -499,14 +497,12 @@ SRL Nr. 444 (G 2013 296)
 
 Nr. 432
 
-§ 26b *
+§ 26b * Gesundheitsmittelschule
+1
 
-Gesundheitsmittelschule
 Die Ausbildung an der Gesundheitsmittelschule führt zum eidgenössischen Fähigkeitszeugnis Fachfrau Gesundheit / Fachmann Gesundheit mit integrierter Berufsmaturität.
 Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss
 ohne Berufsmaturität bewilligen.
-1
-
 2
 
 Die Ausbildung an der Gesundheitsmittelschule dauert drei Jahre. Während des dritten
@@ -524,23 +520,20 @@ Grafikerin / Grafiker mit integrierter Berufsmaturität. Die Dienststelle Berufs
 Die Ausbildung an der Fachklasse Grafik dauert vier Jahre. Die praktische Ausbildung
 wird in einer Lehrwerkstätte absolviert.
 
-§ 26cbis *
-
-Informatikmittelschule
-Die Ausbildung an der Informatikmittelschule führt zum eidgenössischen Fähigkeitszeugnis Informatikerin / Informatiker, Fachrichtung Applikationsentwicklung, mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
+§ 26cbis * Informatikmittelschule
 1
 
+Die Ausbildung an der Informatikmittelschule führt zum eidgenössischen Fähigkeitszeugnis Informatikerin / Informatiker, Fachrichtung Applikationsentwicklung, mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
 2
 
 Die Ausbildung an der Informatikmittelschule dauert vier Jahre. Während des vierten
 Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
 
-§ 26d *
+§ 26d * Lehrpläne und Wochenstundentafeln
+1
 
-Lehrpläne und Wochenstundentafeln
 An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf
 Antrag der Schule die Dienststelle Berufs- und Weiterbildung. *
-1
 
 § 27 *
 
@@ -1249,13 +1242,13 @@ Datenschutzgesetz) vom 2. Juli 19909. *
 § 73
 
 Kosten
-Die Information und Beratung für Jugendliche und Erwachsene bis zum vollendeten
-25. Altersjahr sowie die Information an Bildungseinrichtungen sind kostenlos. *
+Die Information und Beratung für Jugendliche und Erwachsene sowie die Information
+an Bildungseinrichtungen sind kostenlos. *
 1
 
 2
 
-Erwachsene ab dem vollendeten 25. Altersjahr haben für Angebote die vom Regierungsrat festgelegten Gebühren10 zu entrichten. *
+…*
 
 7.2 Schulberatung (schulpsychologische Dienste) *
 § 73a *
@@ -1290,11 +1283,10 @@ um eine Bildungsbewilligung nachzusuchen.
 
 Die Erteilung, die Verweigerung und der Entzug der Bildungsbewilligung richten sich
 sinngemäss nach den §§ 7 und 8 Absatz 1.
+
 9
-10
 
 SRL Nr. 38
-Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung vom 4. September 2018, SRL Nr. 426.
 
 24
 
@@ -1450,7 +1442,7 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des
 Gesetzes höchstens 50 Prozent der Kosten. Für Angebote zum Erwerb und zum Erhalt
 von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung
-vom 20. Juni 201411 können höhere Beiträge gewährt werden. *
+vom 20. Juni 201410 können höhere Beiträge gewährt werden. *
 
 § 84 *
 
@@ -1472,7 +1464,7 @@ und -experten wird vom Regierungsrat festgelegt. *
 4
 
 Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
-11
+10
 
 SR 419.1
 
@@ -1509,7 +1501,7 @@ gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 1
 
 Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der
-Schulgeldverordnung des Kantons Luzern12.
+Schulgeldverordnung des Kantons Luzern11.
 
 10 Schlussbestimmungen
 § 87a *
@@ -1522,18 +1514,18 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai
-198213,
+198212,
 b.
 Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom
-2. September 198314,
+2. September 198313,
 c.
-Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 15,
+Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 14,
 1
 
+11
 12
 13
 14
-15
 
 SRL Nr. 544
 G 1982 125 (SRL Nr. 425)
@@ -1543,14 +1535,14 @@ G 1998 62 (SRL Nr. 411)
 28
 
 Nr. 432
-Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199416.
+Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
 
 d.
 
 § 89
 1
 
-16
+15
 
 Inkrafttreten
 Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
@@ -1898,6 +1890,8 @@ Titel 7.1
 § 71
 § 72 Abs. 2
 § 73 Abs. 1
+§ 73 Abs. 1
+§ 73 Abs. 2
 § 73 Abs. 2
 Titel 7.2
 § 73a
@@ -1940,7 +1934,9 @@ Beschlussdatum
 05.07.2013
 23.08.2021
 04.09.2018
+09.11.2021
 04.09.2018
+09.11.2021
 19.06.2009
 19.06.2009
 05.06.2018
@@ -1981,7 +1977,9 @@ Inkrafttreten
 01.01.2014
 01.09.2021
 01.10.2018
+01.01.2022
 01.10.2018
+01.01.2022
 01.08.2009
 01.08.2009
 01.08.2018
@@ -2023,6 +2021,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -2063,7 +2063,9 @@ G 2009 189
 G 2013 305
 G 2021-055
 G 2018-053
+G 2021-073
 G 2018-053
+G 2021-073
 G 2009 189
 G 2009 189
 G 2018-037
@@ -2435,6 +2437,8 @@ Beschlussdatum
 18.05.2021
 18.05.2021
 23.08.2021
+09.11.2021
+09.11.2021
 
 Nr. 432
 Inkrafttreten
@@ -2477,6 +2481,8 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.09.2021
+01.01.2022
+01.01.2022
 
 Element
 § 26
@@ -2518,6 +2524,8 @@ Element
 § 69 Abs. 3
 § 87a
 § 72 Abs. 2
+§ 73 Abs. 1
+§ 73 Abs. 2
 
 Änderung
 geändert
@@ -2559,6 +2567,8 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2013 296
@@ -2600,3 +2610,5 @@ G 2021-036
 G 2021-036
 G 2021-036
 G 2021-055
+G 2021-073
+G 2021-073
