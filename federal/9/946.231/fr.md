@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/564"
 title: "Loi fédérale du 22 mars 2002 sur l'application de sanctions internationales (Loi sur les embargos, LEmb)"
 short: "LEmb"
 lang: "fr"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20040801/fr/xml/fedlex-data-admin-ch-eli-cc-2002-564-20040801-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-564-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur l’application de sanctions internationales
 
 (Loi sur les embargos, LEmb)
 
-du 22 mars 2002 (Etat le 1<sup>er</sup> août 2004)
+du 22 mars 2002 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -57,7 +57,7 @@ Quiconque est visé, directement ou indirectement, par des mesures découlant de
 
 <sup>1</sup> Les organes de contrôle sont autorisés, sans préavis, à pénétrer dans les locaux commerciaux des personnes soumises à l’obligation de fournir des renseignements et à les visiter pendant les heures habituelles de travail; ils sont également habilités à consulter tous documents utiles. Ils séquestrent les pièces à conviction.
 
-<sup>2</sup> Ils peuvent faire appel aux organes de police des cantons et des communes ainsi qu’aux organes d’enquête de l’administration des douanes.
+<sup>2</sup> Ils peuvent faire appel aux organes de police des cantons et des communes ainsi qu’aux organes d’enquête de l’Office fédéral de la douane et de la sécurité des frontières.[^3]
 
 <sup>3</sup> Les organes de contrôle et les autorités auxquelles il a été fait appel sont soumis au secret de fonction et prennent, dans les limites de leurs compétences, toutes les précautions propres à empêcher l’espionnage économique.
 
@@ -99,11 +99,11 @@ Les autorités fédérales peuvent communiquer d’office les données visées �
 - b. garantit que les données ne seront traitées qu’à des fins conformes à la présente loi;
 - c. garantit que les données ne seront utilisées dans une procédure pénale que dans les cas où l’entraide judiciaire en matière pénale n’est pas exclue en raison de la nature de l’acte.
 
-<sup>4</sup> L’unité administrative concernée de la Confédération décide, d’entente avec l’office compétent en matière d’entraide judiciaire[^3], si les conditions requises pour l’utilisation de données dans une procédure pénale au sens de l’al. 3, let. c, sont remplies.
+<sup>4</sup> L’unité administrative concernée de la Confédération décide, d’entente avec l’office compétent en matière d’entraide judiciaire[^4], si les conditions requises pour l’utilisation de données dans une procédure pénale au sens de l’al. 3, let. c, sont remplies.
 
 <sup>5</sup> Les autorités fédérales peuvent également communiquer les données en question à des organisations ou à des organismes internationaux, aux conditions énoncées à l’al. 3; ce faisant, elles peuvent renoncer à l’exigence de réciprocité.
 
-<sup>6</sup> En cas d’infractions à la présente loi, l’entraide judiciaire peut être accordée aux autorités étrangères et aux organisations ou organismes internationaux mentionnés à l’al. 1. Ces infractions ne sont pas considérées comme des actes contrevenant à des mesures monétaires, économiques ou commerciales au sens de l’art. 3, al. 3, de la loi du 20 mars 1981 sur l’entraide pénale internationale[^4]; les dispositions procédurales de cette dernière sont applicables.
+<sup>6</sup> En cas d’infractions à la présente loi, l’entraide judiciaire peut être accordée aux autorités étrangères et aux organisations ou organismes internationaux mentionnés à l’al. 1. Ces infractions ne sont pas considérées comme des actes contrevenant à des mesures monétaires, économiques ou commerciales au sens de l’art. 3, al. 3, de la loi du 20 mars 1981 sur l’entraide pénale internationale[^5]; les dispositions procédurales de cette dernière sont applicables.
 
 # Section 4 Voies de droit
 
@@ -111,7 +111,7 @@ Les autorités fédérales peuvent communiquer d’office les données visées �
 
 Les dispositions générales sur la procédure fédérale sont applicables aux recours contre les décisions prises en vertu de la présente loi.
 
-# Section 5 Dispositions pénales et mesures[^5]
+# Section 5 Dispositions pénales et mesures[^6]
 
 ###### Art. 9 Délits
 
@@ -138,23 +138,23 @@ Est puni des arrêts ou d’une amende de 100 000 francs au plus quiconque, inte
 
 ###### Art. 11 Concours de plusieurs dispositions pénales
 
-<sup>1</sup> Si une infraction à la présente loi constitue simultanément une infraction à la loi du 13 décembre 1996 sur le matériel de guerre[^6], à la loi du 13 décembre 1996 sur le contrôle des biens[^7] ou à la loi du 23 décembre 1959 sur l’énergie atomique[^8], seules les dispositions pénales de la loi prévoyant la peine la plus sévère sont applicables.
+<sup>1</sup> Si une infraction à la présente loi constitue simultanément une infraction à la loi du 13 décembre 1996 sur le matériel de guerre[^7], à la loi du 13 décembre 1996 sur le contrôle des biens[^8] ou à la loi du 23 décembre 1959 sur l’énergie atomique[^9], seules les dispositions pénales de la loi prévoyant la peine la plus sévère sont applicables.
 
-<sup>2</sup> Si une infraction à la présente loi constitue simultanément un trafic prohibé aux termes de l’art. 76 de la loi du 1<sup>er</sup> octobre 1925 sur les douanes[^9], seules les dispositions pénales de cette dernière loi sont applicables; l’al. 1 est réservé.
+<sup>2</sup> Si une infraction à la présente loi constitue simultanément un trafic prohibé aux termes de l’art. 76 de la loi du 1<sup>er</sup> octobre 1925 sur les douanes[^10], seules les dispositions pénales de cette dernière loi sont applicables; l’al. 1 est réservé.
 
 ###### Art. 12 Infractions dans les entreprises
 
-L’art. 6 de la loi du 22 mars 1974 sur le droit pénal administratif[^10] est applicable aux infractions commises dans les entreprises.
+L’art. 6 de la loi du 22 mars 1974 sur le droit pénal administratif[^11] est applicable aux infractions commises dans les entreprises.
 
 ###### Art. 13 Confiscation de matériel et de valeurs
 
 <sup>1</sup> Le matériel et les valeurs visés par une mesure de coercition sont confisqués alors même qu’aucune personne déterminée n’est punissable si aucune garantie ne peut être donnée qu’ils seront ultérieurement utilisés conformément au droit.
 
-<sup>2</sup> Le matériel et les valeurs confisqués ainsi que le produit éventuel de leur réalisation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées.[^11]
+<sup>2</sup> Le matériel et les valeurs confisqués ainsi que le produit éventuel de leur réalisation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées.[^12]
 
 ###### Art. 14 Juridiction
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^12] est applicable.
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^13] est applicable.
 
 <sup>2</sup> Si les dispositions pénales de la présente loi sont applicables, le Ministère public de la Confédération peut ouvrir une enquête de police à la demande de l’unité administrative compétente, lorsque l’importance de l’infraction le justifie. Lorsque l’enquête de police est ouverte par le Ministère public de la Confédération, elle relève de la juridiction fédérale.
 
@@ -166,13 +166,13 @@ Le Conseil fédéral informe l’Assemblée fédérale sur l’application de la
 
 ###### Art. 16 Adaptation des annexes des ordonnances
 
-Le département compétent[^13] peut adapter les annexes des ordonnances visées à l’art. 2, al. 3.
+Le département compétent[^14] peut adapter les annexes des ordonnances visées à l’art. 2, al. 3.
 
 ###### Art. 17 Modification du droit en vigueur
 
 Les lois fédérales ci-après sont modifiées comme suit:
 
-...[^14]
+...[^15]
 
 ###### Art. 18 Référendum et entrée en vigueur
 
@@ -180,20 +180,21 @@ Les lois fédérales ci-après sont modifiées comme suit:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2003[^15]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2003[^16]
 
 [^1]: RS 101
 [^2]: FF 2001 1341
-[^3]: Office fédéral de la justice
-[^4]: RS 351.1
-[^5]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
-[^6]: RS 514.51
-[^7]: RS 946.202
-[^8]: RS 732.0
-[^9]: RS 631.0
-[^10]: RS 313.0
-[^11]: Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503).
-[^12]: RS 313.0
-[^13]: Département fédéral de l’économie, de la formation et de la recherche.
-[^14]: Les mod. peuvent être consultées au RO 2002 3673.
-[^15]: ACF du 30 oct. 2002
+[^3]: Nouvelle teneur selon le ch. I 39 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^4]: Office fédéral de la justice
+[^5]: RS 351.1
+[^6]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l'art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+[^7]: RS 514.51
+[^8]: RS 946.202
+[^9]: RS 732.0
+[^10]: RS 631.0
+[^11]: RS 313.0
+[^12]: Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503).
+[^13]: RS 313.0
+[^14]: Département fédéral de l’économie, de la formation et de la recherche.
+[^15]: Les mod. peuvent être consultées au RO 2002 3673.
+[^16]: ACF du 30 oct. 2002
