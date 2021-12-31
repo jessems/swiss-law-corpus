@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’énergie nucléaire
 
 (LENu)
 
-du 21 mars 2003 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 mars 2003 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -620,6 +620,8 @@ Le département associe le canton d’implantation, ainsi que les cantons et Ét
 
 <sup>1bis</sup> Si une expropriation est nécessaire, la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^17] s’applique au surplus.[^18]
 
+<sup>2</sup> L’autorisation couvre toutes les autorisations requises par le droit fédéral.
+
 <sup>3</sup> Aucune autorisation ni aucun plan relevant du droit cantonal n’est requis. Le droit cantonal est pris en compte dans la mesure où il n’entrave pas le projet de manière disproportionnée.
 
 <sup>4</sup> Avant d’octroyer l’autorisation, le département consulte le canton d’implantation. Si le département délivre l’autorisation malgré l’avis contraire du canton, ce dernier a alors qualité pour recourir.
@@ -835,7 +837,7 @@ La CSN conseille l’IFSN, le département et le Conseil fédéral:
 
 <sup>4</sup> Au besoin, elles peuvent séquestrer des articles nucléaires et des déchets radioactifs et éliminer les sources de risques aux frais du détenteur.
 
-<sup>5</sup> Elles peuvent requérir l’appui des polices cantonales et communales et des organes d’enquête de l’administration des douanes. En présence d’indices d’infraction à la présente loi, elles peuvent requérir l’appui des organes de police fédéraux concernés. Le contrôle aux frontières incombe aux organes douaniers.
+<sup>5</sup> Elles peuvent requérir l’appui des polices cantonales et communales et des organes d’enquête de l’Office fédéral de la douane et de la sécurité des frontières. En présence d’indices d’infraction à la présente loi, elles peuvent requérir l’appui des organes de police fédéraux concernés. Le contrôle aux frontières incombe aux organes douaniers.[^40]
 
 <sup>6</sup> Les autorités de surveillance tiennent une comptabilité des matières nucléaires et des déchets radioactifs présents dans les installations nucléaires suisses. La comptabilité inclut également les matières nucléaires et les déchets radioactifs qui se trouvent à l’étranger pour autant qu’ils soient en la possession d’un détenteur d’autorisation suisse. Elle renseigne de manière complète sur leur utilisation, leur traitement et leur lieu de stockage.
 
@@ -853,7 +855,7 @@ La CSN conseille l’IFSN, le département et le Conseil fédéral:
 
 <sup>3</sup> Le secret de fabrication et le secret d’entreprise sont respectés.
 
-###### Art. 74a[^40] Rapports sur le développement de la technologie nucléaire
+###### Art. 74a[^41] Rapports sur le développement de la technologie nucléaire
 
 Le Conseil fédéral fait régulièrement rapport à l’Assemblée fédérale sur le développement de la technologie nucléaire.
 
@@ -867,7 +869,7 @@ Le Conseil fédéral fait régulièrement rapport à l’Assemblée fédérale s
 
 ## Section 7 …
 
-###### Art. 76[^41]
+###### Art. 76[^42]
 
 # Chapitre 7 Garantie du financement de la désaffectation et de l’évacuation des déchets
 
@@ -926,7 +928,7 @@ L’obligation de fournir des versements complémentaires existe également:
 
 ###### Art. 82 Garantie du financement des autres opérations d’évacuation des déchets
 
-<sup>1</sup> Pour financer l’évacuation des déchets qui leur incombe avant la mise hors service des installations nucléaires, les propriétaires de ces installations constituent des provisions en application de l’art. 669 du code des obligations[^42] et en s’appuyant sur les coûts calculés par le fonds d’évacuation des déchets.
+<sup>1</sup> Pour financer l’évacuation des déchets qui leur incombe avant la mise hors service des installations nucléaires, les propriétaires de ces installations constituent des provisions en application de l’art. 669 du code des obligations[^43] et en s’appuyant sur les coûts calculés par le fonds d’évacuation des déchets.
 
 <sup>2</sup>
 
@@ -970,7 +972,7 @@ Les cantons peuvent prélever des émoluments auprès des détenteurs d’instal
 
 <sup>2</sup> Un dédommagement intégral au sens de l’al. 1 doit également être versé lorsque la construction d’une centrale nucléaire entraîne l’utilisation de droits d’eau cantonaux.
 
-<sup>3</sup> Si l’indemnité ne peut être convenue, elle est fixée par la commission d’estimation conformément à l’art. 64 LEx[^43].[^44]
+<sup>3</sup> Si l’indemnité ne peut être convenue, elle est fixée par la commission d’estimation conformément à l’art. 64 LEx[^44].[^45]
 
 ###### Art. 86 Encouragement de la recherche et de la formation de spécialistes
 
@@ -984,7 +986,7 @@ Les cantons peuvent prélever des émoluments auprès des détenteurs d’instal
 
 La Confédération peut verser des contributions à des organisations internationales actives dans le domaine de l’utilisation pacifique de l’énergie nucléaire, notamment en faveur de la non-prolifération des armements nucléaires, de la sécurité, de la santé et de l’environnement et participer à des projets internationaux.
 
-# Chapitre 9 Dispositions pénales[^45]
+# Chapitre 9 Dispositions pénales[^46]
 
 ###### Art. 88 Infractionsaux mesures de sécurité et de sûreté
 
@@ -1008,7 +1010,7 @@ Sera puni de l’emprisonnement ou d’une amende de 1 million de francs au plus
 
 - a. manipule sans autorisation des articles nucléaires ou des déchets radioactifs, ou ne respecte pas les conditions et les charges fixées dans l’autorisation;
 - b. dans une requête, donne des indications fausses ou incomplètes alors qu’elles sont essentielles pour l’octroi de l’autorisation, ou utilise une telle requête rédigée par un tiers;
-- c.[^46] ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
+- c.[^47] ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
 - d. personnellement ou par personne interposée, livre, transmet ou procure à titre d’intermédiaire des articles nucléaires ou des déchets radioactifs à un acquéreur final ou à un lieu de destination autre que celui qui est mentionné dans l’autorisation;
 - e. fait parvenir des articles nucléaires ou des déchets radioactifs à une personne dont il sait ou doit présumer qu’elle les transmettra, directement ou non, à un acquéreur final non autorisé à les recevoir;
 - f. participe aux opérations de paiement d’un trafic d’articles nucléaires ou de déchets radioactifs, ou sert d’intermédiaire dans le financement d’une telle affaire.
@@ -1065,7 +1067,7 @@ Sera puni des arrêts ou d’une amende de 100 000 francs au plus quiconque, int
 
 ###### Art. 94 Infractions commises dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^47] s’applique aux infractions mentionnées dans la présente loi.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^48] s’applique aux infractions mentionnées dans la présente loi.
 
 ###### Art. 95 Acte commis à l’étranger, participation à un tel acte
 
@@ -1077,23 +1079,23 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 Les contraventions à la présente loi se prescrivent par cinq ans. L’action pénale est en tout cas prescrite lorsque le délai ordinaire est dépassé de moitié.
 
-###### Art. 97[^48] Confiscation d’objets
+###### Art. 97[^49] Confiscation d’objets
 
-Indépendamment du fait qu’une personne est punissable ou non, le juge prononce la confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^49].
+Indépendamment du fait qu’une personne est punissable ou non, le juge prononce la confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^50].
 
-###### Art. 98[^50] Confiscation de valeurs ou créances compensatrices
+###### Art. 98[^51] Confiscation de valeurs ou créances compensatrices
 
-Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^51].
+Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^52].
 
 ###### Art. 99 Rapport avec le code pénal
 
-Au surplus, la confiscation au sens des art. 97 et 98 de la présente loi est régie par les art. 58 et 59 du code pénal[^52].
+Au surplus, la confiscation au sens des art. 97 et 98 de la présente loi est régie par les art. 58 et 59 du code pénal[^53].
 
 ###### Art. 100 Juridiction, obligation de dénoncer
 
 <sup>1</sup> La poursuite et le jugement des crimes et délits au sens des art. 88 à 92 relèvent de la juridiction pénale fédérale.
 
-<sup>2</sup> Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La procédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif[^53].
+<sup>2</sup> Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La procédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif[^54].
 
 <sup>3</sup> Les autorités chargées d’accorder les autorisations, les autorités de surveillance, les organes de police des cantons et des communes ainsi que les organes des douanes sont tenus de dénoncer au Ministère public de la Confédération les infractions à la présente loi qu’ils découvrent ou dont ils ont connaissance dans l’exercice de leurs fonctions.
 
@@ -1105,7 +1107,7 @@ Au surplus, la confiscation au sens des art. 97 et 98 de la présente loi est r�
 
 <sup>2</sup> Il peut déléguer au département ou à des services subordonnés la compétence d’édicter des prescriptions, en tenant compte de leur portée.
 
-<sup>3</sup> L’autorité désignée par le Conseil fédéral entretient un service central chargé de rechercher, de traiter et de transmettre les données nécessaires pour exécuter la présente loi et la LRaP[^54], pour prévenir les délits et pour réprimer ceux qui ont été commis.[^55]
+<sup>3</sup> L’autorité désignée par le Conseil fédéral entretient un service central chargé de rechercher, de traiter et de transmettre les données nécessaires pour exécuter la présente loi et la LRaP[^55], pour prévenir les délits et pour réprimer ceux qui ont été commis.[^56]
 
 <sup>4</sup> Les autorités accordant les autorisations et les autorités de surveillance sont tenues au secret de fonction et prennent toutes les précautions nécessaires pour empêcher l’espionnage économique dans leur secteur.
 
@@ -1161,13 +1163,13 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>1</sup> Les installations nucléaires en service qui sont soumises à l’autorisation générale en vertu de la présente loi peuvent continuer d’être exploitées sans cette autorisation aussi longtemps qu’aucune modification exigeant la modification de l’autorisation générale prévue à l’art. 65, al. 1, n’y est apportée.
 
-<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^56]
+<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^57]
 
 <sup>2</sup> Les propriétaires des centrales nucléaires en service doivent prouver dans les dix ans que l’évacuation de leurs déchets radioactifs est assurée si le Conseil fédéral ne considère pas que cette preuve a déjà été apportée. Il peut prolonger le délai de cinq ans dans des cas fondés.
 
 <sup>3</sup> L’autorisation d’exploiter une centrale nucléaire existante peut être transférée à un nouvel exploitant sans autorisation générale. Les art. 13, al. 2, 31, al. 3, et 66, al. 2, sont applicables par analogie.
 
-<sup>4</sup> …[^57]
+<sup>4</sup> …[^58]
 
 ###### Art. 107 Référendum et entrée en vigueur
 
@@ -1177,7 +1179,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^58] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^59]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^59] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^60]
 
 Annexe
 
@@ -1189,14 +1191,14 @@ I
 
 Sont abrogés:
 
-- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^60];
-- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^61].
+- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^61];
+- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^62].
 
 II
 
 Les actes législatifs ci-après sont modifiés comme suit:
 
-…[^62]
+…[^63]
 
 [^1]: RS 101
 [^2]: FF 2001 2529
@@ -1237,26 +1239,27 @@ Les actes législatifs ci-après sont modifiés comme suit:
 [^37]: Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
 [^38]: Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis le 1er janv. 2008 (RO 2007 5635; FF 2006 8383).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019 (Augmentation du nombre de membres de la Commission de sécurité nucléaire), en vigueur depuis le 1er janv. 2020 (RO 2019 4211).
-[^40]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^41]: Abrogé par l’annexe ch. 70 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2005 3875).
-[^42]: RS 220
-[^43]: RS 711
-[^44]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^45]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^46]: Nouvelle teneur selon l’annexe ch. 13 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004517).
-[^47]: RS 313.0
-[^48]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
-[^49]: RS 312.4
-[^50]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
-[^51]: RS 312.4
-[^52]: RS 311.0. Actuellement «art. 69 et 70».
-[^53]: RS 313.0
-[^54]: RS 814.50
-[^55]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^56]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^57]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^58]: O du 10 déc. 2004 (RO 2004 5391).
-[^59]: ACF du 10 nov. 2004.
-[^60]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
-[^61]: [RO 1979 816, 2001 283]
-[^62]: Les mod. peuvent être consultées au RO 2004 4719.
+[^40]: Nouvelle teneur selon le ch. I 26 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^41]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^42]: Abrogé par l’annexe ch. 70 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2005 3875).
+[^43]: RS 220
+[^44]: RS 711
+[^45]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^46]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^47]: Nouvelle teneur selon l’annexe ch. 13 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004517).
+[^48]: RS 313.0
+[^49]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
+[^50]: RS 312.4
+[^51]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
+[^52]: RS 312.4
+[^53]: RS 311.0. Actuellement «art. 69 et 70».
+[^54]: RS 313.0
+[^55]: RS 814.50
+[^56]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^57]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^58]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^59]: O du 10 déc. 2004 (RO 2004 5391).
+[^60]: ACF du 10 nov. 2004.
+[^61]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
+[^62]: [RO 1979 816, 2001 283]
+[^63]: Les mod. peuvent être consultées au RO 2004 4719.

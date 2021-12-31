@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 short: "KEG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2004-723-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-723-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Kernenergiegesetz
 
 (KEG)
 
-vom 21. März 2003 (Stand am 1. Januar 2021)
+vom 21. März 2003 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -837,7 +837,7 @@ Die KNS nimmt zuhanden des ENSI, des Departements und des Bundesrats folgende Be
 
 <sup>4</sup> Wenn nötig, können sie nukleare Güter oder radioaktive Abfälle beschlagnahmen und die Gefahrenquellen auf Kosten des Inhabers beseitigen.
 
-<sup>5</sup> Sie können die Polizei der Kantone und Gemeinden sowie die Untersuchungsorgane der Zollverwaltung beiziehen. Bestehen Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie die zuständigen Polizeiorgane des Bundes beiziehen. Die Kontrolle an der Grenze obliegt den Zollorganen.
+<sup>5</sup> Sie können die Polizei der Kantone und Gemeinden sowie die Untersuchungsorgane des Bundesamtes für Zoll und Grenzsicherheit beiziehen. Bestehen Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie die zuständigen Polizeiorgane des Bundes beiziehen. Die Kontrolle an der Grenze obliegt den Zollorganen.[^40]
 
 <sup>6</sup> Die Aufsichtsbehörden führen eine Buchhaltung über Kernmaterialien und radioaktive Abfälle in schweizerischen Kernanlagen. Diese Buchhaltung umfasst auch Kernmaterialien und radioaktive Abfälle im Ausland, soweit sie sich im Besitz schweizerischer Bewilligungsinhaber befinden. Sie gibt Auskunft über Ort und Zweck ihrer Verwendung, Bearbeitung und Lagerung.
 
@@ -855,7 +855,7 @@ Die KNS nimmt zuhanden des ENSI, des Departements und des Bundesrats folgende Be
 
 <sup>3</sup> Das Fabrikations- und Geschäftsgeheimnis bleibt gewahrt.
 
-###### Art. 74a[^40] Berichterstattung über die Entwicklung der Kerntechnologie
+###### Art. 74a[^41] Berichterstattung über die Entwicklung der Kerntechnologie
 
 Der Bundesrat erstattet der Bundesversammlung regelmässig Bericht über die Entwicklung der Kerntechnologie.
 
@@ -869,7 +869,7 @@ Der Bundesrat erstattet der Bundesversammlung regelmässig Bericht über die Ent
 
 ## 7. Abschnitt: ...
 
-###### Art. 76[^41]
+###### Art. 76[^42]
 
 # 7. Kapitel: Sicherstellung der Finanzierung der Stilllegung und der Entsorgung
 
@@ -928,7 +928,7 @@ Die Nachschusspflicht besteht auch:
 
 ###### Art. 82 Sicherstellung der Finanzierung der übrigen Entsorgungstätigkeiten
 
-<sup>1</sup> Für die vor der Ausserbetriebnahme der Kernanlagen anfallenden Entsorgungskosten müssen die Eigentümer Rückstellungen entsprechend Artikel 669 des Obligationenrechts[^42] und gestützt auf die Berechnung der Entsorgungskosten des Entsorgungsfonds vornehmen.
+<sup>1</sup> Für die vor der Ausserbetriebnahme der Kernanlagen anfallenden Entsorgungskosten müssen die Eigentümer Rückstellungen entsprechend Artikel 669 des Obligationenrechts[^43] und gestützt auf die Berechnung der Entsorgungskosten des Entsorgungsfonds vornehmen.
 
 <sup>2</sup>
 
@@ -972,7 +972,7 @@ Die Kantone können von den Inhabern von Kernanlagen, nuklearen Gütern und radi
 
 <sup>2</sup> Volle Entschädigung nach Absatz 1 ist auch zu bezahlen, wenn durch den Bau eines Kernkraftwerks kantonale Wasserrechte in Anspruch genommen werden.
 
-<sup>3</sup> Kann die Entschädigung nicht vereinbart werden, so wird sie gemäss Artikel 64 des EntG[^43] durch die Schätzungskommission festgelegt.[^44]
+<sup>3</sup> Kann die Entschädigung nicht vereinbart werden, so wird sie gemäss Artikel 64 des EntG[^44] durch die Schätzungskommission festgelegt.[^45]
 
 ###### Art. 86 Förderung der Forschung und der Ausbildung von Fachleuten
 
@@ -986,7 +986,7 @@ Die Kantone können von den Inhabern von Kernanlagen, nuklearen Gütern und radi
 
 Der Bund kann auf dem Gebiet der friedlichen Nutzung der Kernenergie, insbesondere in den Bereichen Nichtverbreitung von Kernwaffen, Sicherheit, Gesundheit und Umwelt, Beiträge an internationale Organisationen ausrichten und sich an internationalen Projekten beteiligen.
 
-# 9. Kapitel: Strafbestimmungen[^45]
+# 9. Kapitel: Strafbestimmungen[^46]
 
 ###### Art. 88 Missachtung von Sicherheits- und Sicherungsmassnahmen
 
@@ -1010,7 +1010,7 @@ Mit Gefängnis oder mit Busse bis zu 1 Million Franken wird bestraft, wer vorsä
 
 - a. ohne entsprechende Bewilligung mit nuklearen Gütern oder radioaktiven Abfällen umgeht oder die in einer Bewilligung festgesetzten Bedingungen oder Auflagen nicht einhält;
 - b. in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
-- c.[^46] nukleare Güter oder radioaktive Abfälle nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
+- c.[^47] nukleare Güter oder radioaktive Abfälle nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
 - d. nukleare Güter oder radioaktive Abfälle an einen anderen als an den in der Bewilligung genannten Enderwerber oder Bestimmungsort liefert, überträgt, vermittelt oder dies tun lässt;
 - e. jemandem nukleare Güter oder radioaktive Abfälle zukommen lässt, von dem er weiss oder annehmen muss, dass er sie direkt oder indirekt an einen Enderwerber weiterleitet, an den dies nicht zulässig wäre;
 - f. bei der finanziellen Abwicklung eines illegalen Geschäfts mit nuklearen Gütern oder radioaktiven Abfällen mitwirkt oder dessen Finanzierung vermittelt.
@@ -1067,7 +1067,7 @@ Mit Haft oder Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 94 Widerhandlungen in Geschäftsbetrieben
 
-Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^47] über das Verwaltungsstrafrecht anwendbar.
+Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^48] über das Verwaltungsstrafrecht anwendbar.
 
 ###### Art. 95 Auslandtat, Teilnahme an einer Auslandtat
 
@@ -1079,23 +1079,23 @@ Auf Widerhandlungen nach diesem Gesetz ist Artikel 6 des Bundesgesetzes vom 22. 
 
 Die Verfolgung von Übertretungen verjährt nach fünf Jahren. Die Verjährung kann durch Unterbrechung nicht um mehr als die Hälfte hinausgeschoben werden.
 
-###### Art. 97[^48] Einziehung von Gegenständen
+###### Art. 97[^49] Einziehung von Gegenständen
 
-Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung der betreffenden Gegenstände, wenn keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Die eingezogenen Gegenstände sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^49] über die Teilung eingezogener Vermögenswerte dem Bund.
+Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung der betreffenden Gegenstände, wenn keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Die eingezogenen Gegenstände sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^50] über die Teilung eingezogener Vermögenswerte dem Bund.
 
-###### Art. 98[^50] Einziehung von Vermögenswerten oder Ersatzforderungen
+###### Art. 98[^51] Einziehung von Vermögenswerten oder Ersatzforderungen
 
-Die eingezogenen Vermögenswerte oder die Ersatzforderungen verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^51] über die Teilung eingezogener Vermögenswerte dem Bund.
+Die eingezogenen Vermögenswerte oder die Ersatzforderungen verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^52] über die Teilung eingezogener Vermögenswerte dem Bund.
 
 ###### Art. 99 Verhältnis zum Strafgesetzbuch
 
-Im Übrigen sind für die Einziehung nach den Artikeln 97 und 98 die Artikel 58 und 59 des Strafgesetzbuches[^52] anwendbar.
+Im Übrigen sind für die Einziehung nach den Artikeln 97 und 98 die Artikel 58 und 59 des Strafgesetzbuches[^53] anwendbar.
 
 ###### Art. 100 Gerichtsbarkeit, Anzeigepflicht
 
 <sup>1</sup> Die Verfolgung und Beurteilung der Verbrechen und Vergehen nach den Artikeln 88–92 unterstehen der Bundesstrafgerichtsbarkeit.
 
-<sup>2</sup> Übertretungen nach Artikel 93 werden vom Bundesamt verfolgt und beurteilt. Für das Verfahren gilt das Bundesgesetz vom 22. März 1974[^53] über das Verwaltungsstrafrecht.
+<sup>2</sup> Übertretungen nach Artikel 93 werden vom Bundesamt verfolgt und beurteilt. Für das Verfahren gilt das Bundesgesetz vom 22. März 1974[^54] über das Verwaltungsstrafrecht.
 
 <sup>3</sup> Die Bewilligungs- und Aufsichtsbehörden, die Polizeiorgane der Kantone und Gemeinden sowie die Zollorgane sind verpflichtet, in ihrer dienstlichen Tätigkeit wahrgenommene oder zur Kenntnis gelangte Widerhandlungen gegen dieses Gesetz der Bundesanwaltschaft anzuzeigen.
 
@@ -1107,7 +1107,7 @@ Im Übrigen sind für die Einziehung nach den Artikeln 97 und 98 die Artikel 58 
 
 <sup>2</sup> Er kann den Erlass von Vorschriften unter Berücksichtigung von deren Tragweite an das Departement oder nachgeordnete Stellen übertragen.
 
-<sup>3</sup> Die vom Bundesrat bezeichnete Behörde unterhält eine Zentralstelle, die Daten beschafft, bearbeitet und weitergibt, soweit es der Vollzug dieses Gesetzes, des StSG[^54], die Deliktsverhütung und die Strafverfolgung erfordern.[^55]
+<sup>3</sup> Die vom Bundesrat bezeichnete Behörde unterhält eine Zentralstelle, die Daten beschafft, bearbeitet und weitergibt, soweit es der Vollzug dieses Gesetzes, des StSG[^55], die Deliktsverhütung und die Strafverfolgung erfordern.[^56]
 
 <sup>4</sup> Die Bewilligungs- und Aufsichtsbehörden sind zur Wahrung des Amtsgeheimnisses verpflichtet und treffen in ihrem Bereich alle zur Verhinderung der Wirtschaftsspionage nötigen Vorsichtsmassnahmen.
 
@@ -1163,13 +1163,13 @@ Aufhebung und Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>1</sup> In Betrieb stehende, nach diesem Gesetz rahmenbewilligungspflichtige Kernanlagen dürfen ohne entsprechende Bewilligung weiter betrieben werden, so lange keine Änderungen vorgenommen werden, die nach Artikel 65 Absatz 1 eine Änderung der Rahmenbewilligung erfordern.
 
-<sup>1bis</sup> Rahmenbewilligungen für Änderungen bestehender Kernkraftwerke dürfen nicht erteilt werden.[^56]
+<sup>1bis</sup> Rahmenbewilligungen für Änderungen bestehender Kernkraftwerke dürfen nicht erteilt werden.[^57]
 
 <sup>2</sup> Die Eigentümer der bestehenden Kernkraftwerke müssen innert zehn Jahren den Nachweis für die Entsorgung der anfallenden radioaktiven Abfälle erbringen, soweit der Bundesrat den Nachweis nicht bereits als erfüllt beurteilt hat. Der Bundesrat kann die Frist in begründeten Fällen um fünf Jahre verlängern.
 
 <sup>3</sup> Die Betriebsbewilligung für ein bestehendes Kernkraftwerk kann ohne Rahmenbewilligung auf einen neuen Inhaber übertragen werden. Die Artikel 13 Absatz 2, 31 Absatz 3 und 66 Absatz 2 sind sinngemäss anwendbar.
 
-<sup>4</sup> ...[^57]
+<sup>4</sup> ...[^58]
 
 ###### Art. 107 Referendum und Inkrafttreten
 
@@ -1179,7 +1179,7 @@ Aufhebung und Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>3</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 2005[^58] <br>mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 2005[^59].
+Datum des Inkrafttretens: 1. Februar 2005[^59] <br>mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 2005[^60].
 
 Anhang
 
@@ -1191,14 +1191,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Atomgesetz vom 23. Dezember 1959[^60]
-- 2. Bundesbeschluss zum Atomgesetz vom 6. Oktober 1978[^61]
+- 1. Atomgesetz vom 23. Dezember 1959[^61]
+- 2. Bundesbeschluss zum Atomgesetz vom 6. Oktober 1978[^62]
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^62]
+...[^63]
 
 [^1]: SR 101
 [^2]: BBl 2001 2665
@@ -1239,26 +1239,27 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^37]: Fassung gemäss Art. 25 Ziff. 2 des BG vom 22. Juni 2007 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2007 5635; BBl 2006 8831).
 [^38]: Fassung gemäss Art. 25 Ziff. 2 des BG vom 22. Juni 2007 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2008 (AS 2007 5635; BBl 2006 8831).
 [^39]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019 (Erhöhung der Mitgliederzahl der Kommission für nukleare Sicherheit), in Kraft seit 1. Jan. 2020 (AS 2019 4211).
-[^40]: Eingefügt durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^41]: Aufgehoben durch Anhang Ziff. 70 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^42]: SR 220
-[^43]: SR 711
-[^44]: Fassung gemäss Anhang Ziff. 11 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^45]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^46]: Fassung gemäss Anhang Ziff. 13 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^47]: SR 313.0
-[^48]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 als Art. 36b des Atomgesetzes vom 23. Dez. 1959 (AS 2004 3503; BBl 2002 441).
-[^49]: SR 312.4
-[^50]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 als Art. 36c des Atomgesetzes vom 23. Dez. 1959 (AS 2004 3503; BBl 2002 441).
-[^51]: SR 312.4
-[^52]: SR 311.0. Heute: die Art. 69 und 70.
-[^53]: SR 313.0
-[^54]: SR 814.50
-[^55]: Fassung gemäss Anhang Ziff. II 10 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^56]: Eingefügt durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^57]: Aufgehoben durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^58]: V vom 10. Nov. 2004 (AS 2004 5391).
-[^59]: BRB vom 10. Nov. 2004
-[^60]: [AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4]
-[^61]: [AS 1979 816, 2001 283]
-[^62]: Die Änderungen können unter AS 2004 4719 konsultiert werden
+[^40]: Fassung gemäss Ziff. I 26 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^41]: Eingefügt durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^42]: Aufgehoben durch Anhang Ziff. 70 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^43]: SR 220
+[^44]: SR 711
+[^45]: Fassung gemäss Anhang Ziff. 11 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^46]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^47]: Fassung gemäss Anhang Ziff. 13 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^48]: SR 313.0
+[^49]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 als Art. 36b des Atomgesetzes vom 23. Dez. 1959 (AS 2004 3503; BBl 2002 441).
+[^50]: SR 312.4
+[^51]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 als Art. 36c des Atomgesetzes vom 23. Dez. 1959 (AS 2004 3503; BBl 2002 441).
+[^52]: SR 312.4
+[^53]: SR 311.0. Heute: die Art. 69 und 70.
+[^54]: SR 313.0
+[^55]: SR 814.50
+[^56]: Fassung gemäss Anhang Ziff. II 10 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^57]: Eingefügt durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^58]: Aufgehoben durch Anhang Ziff. II 7 des Energiegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^59]: V vom 10. Nov. 2004 (AS 2004 5391).
+[^60]: BRB vom 10. Nov. 2004
+[^61]: [AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4]
+[^62]: [AS 1979 816, 2001 283]
+[^63]: Die Änderungen können unter AS 2004 4719 konsultiert werden
