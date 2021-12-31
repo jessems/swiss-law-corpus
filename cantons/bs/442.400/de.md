@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "442.400"
 title: "Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/186435/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/240683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3252"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die
 gemeinsame Trägerschaft der Universität Basel
 1)
 
-Vom 27. Juni 2006 (Stand 1. Januar 2007)
+Vom 27. Juni 2006 (Stand 1. Januar 2022)
 Die Kantone Basel-Landschaft und Basel-Stadt
 vereinbaren:
 
@@ -106,10 +106,12 @@ nach Konsultation dieses Gremiums, in der Regel vierjährige Leistungsaufträge.
 Der Leistungsauftrag legt insbesondere fest:
 a)
 die allgemeine universitätspolitische Zielsetzung;
-b) die von der Universität zu erbringenden Leistungen sowie die Kriterien der Zielerreichung;
+b)
+die von der Universität zu erbringenden Leistungen sowie die Kriterien der Zielerreichung;
 c)
 die zugeteilten Mittel für die Auftragsperiode;
-d) die jährlichen Beiträge;
+d)
+die jährlichen Beiträge;
 e)
 die Modalitäten der Berichterstattung.
 1
@@ -121,6 +123,14 @@ des Leistungsauftrages weiter. Bezüglich Finanzierung gilt § 33 Abs. 5.
 5
 Die Universität kann Angebote im Bereich der Forschung, Lehre oder Dienstleistung im Auftrag ei nes einzelnen Vertragskantons führen.
 3
+
+§ 7a *
+
+Eigentümerstrategie
+
+Die Regierungen beschliessen und veröffentlichen unter Berücksichtigung der jeweiligen kantonalen
+Vorgaben eine gemeinsame Eigentümerstrategie für die Universität.
+1
 
 § 8
 1
@@ -152,22 +162,21 @@ Angehörigen der Universität zum Zwecke der Lehre und Forschung bleibt gewährl
 Basel-Stadt ein Inventar.
 1
 
-§ 10
-1
-
-Öffentliche Bibliothek der Universität
-
-Die Öffentliche Bibliothek der Universität Basel ist Teil der Universität.
-
 2
 
 Gemeinsame Universitätsträgerschaft: Vertrag
 
+§ 10
+
 442.400
 
+Öffentliche Bibliothek der Universität
+
+Die Öffentliche Bibliothek der Universität Basel ist Teil der Universität.
 Bei denjenigen Objekten der Universitätsbibliothek, die vor dem 1. Januar 1996 erworben wurden,
 gelangt § 9 Abs. 3 des vorliegenden Vertrags zur Anwendung. Über spätere Erwerbungen kann die
 Universität im Rahmen des Leistungsauftrags frei verfügen.
+1
 2
 
 § 11
@@ -214,25 +223,30 @@ Gebühren
 
 Die Universität erlässt eine Regelung über die Erhebung von Universitätsgebühren unter Berücksichtigung folgender Grundsätze:
 a)
-Die Gebühren tragen zur Deckung der Kosten der Universität bei und sind so zu bemessen,
-dass sie den Zugang zum Studium nicht beeinträchtigen.
-b) Die Höhe der Gebühren für Studierende orientiert sich an den Gebühren an anderen Hochschulen in der Schweiz. Die Höhe der Studiengebühren darf die gemäss der Interkantonalen
-Universitätsvereinbarung festgesetzte Höchstgrenze für Studiengebühren nicht überschreiten.
+Die Gebühren tragen zur Deckung der Kosten der Universität bei und sind so zu bemessen, dass sie den Zugang zum Studium nicht beeinträchtigen.
+b)
+Die Höhe der Gebühren für Studierende orientiert sich an den Gebühren an anderen
+Hochschulen in der Schweiz. Die Höhe der Studiengebühren darf die gemäss der Interkantonalen Universitätsvereinbarung festgesetzte Höchstgrenze für Studiengebühren
+nicht überschreiten.
 c)
-Für Studierende, die ihren Wohnsitz im Sinne der Interkantonalen Universitätsvereinbarung
-ausserhalb der Vereinbarungskantone haben und für die kein Kanton oder Staat Lastenausgleichszahlungen leistet, kann die Universität höhere Studiengebühren bis hin zur Kostendeckung erheben.
-d) Erfolgt eine Zulassungsbeschränkung durch das Verfahren eines Aufnahme- oder Eignungstests, können dafür von den Studienanwärterinnen und Studienanwärtern Gebühren bis hin
-zur Kostendeckung verlangt werden.
-e)
-Leistungen im Bereich der universitären Aus- und Weiterbildung, Leistungen sozialer und
-kultureller Einrichtungen sowie die Nutzung der Infrastruktur der Universität sind kostendeckend in Rechnung zu stellen. Ausnahmen beschliesst der Universitätsrat.
+Für Studierende, die ihren Wohnsitz im Sinne der Interkantonalen Universitätsvereinbarung ausserhalb der Vereinbarungskantone haben und für die kein Kanton oder Staat Lastenausgleichszahlungen leistet, kann die Universität höhere Studiengebühren bis hin zur
+Kostendeckung erheben.
+d)
+Erfolgt eine Zulassungsbeschränkung durch das Verfahren eines Aufnahme- oder Eignungstests, können dafür von den Studienanwärterinnen und Studienanwärtern Gebühren
+bis hin zur Kostendeckung verlangt werden.
 1
 
 3
 
 Gemeinsame Universitätsträgerschaft: Vertrag
 
+e)
+
 442.400
+
+Leistungen im Bereich der universitären Aus- und Weiterbildung, Leistungen sozialer
+und kultureller Einrichtungen sowie die Nutzung der Infrastruktur der Universität sind
+kostendeckend in Rechnung zu stellen. Ausnahmen beschliesst der Universitätsrat.
 
 Drittes Kapitel: Angehörige der Universität
 § 15
@@ -286,47 +300,49 @@ Parlamente der Vertragskantone
 Die Parlamente der Vertragskantone haben die Oberaufsicht über die Universität. Ihnen obliegen insbesondere folgende Aufgaben:
 a)
 Genehmigung des Leistungsauftrags und des Globalbeitrags;
-b) Kenntnisnahme der Berichterstattung zum Leistungsauftrag;
+b)
+Kenntnisnahme der Berichterstattung zum Leistungsauftrag;
 c)
-Wahl ihrer Mitglieder in der interparlamentarischen Geschäftsprüfungskommission gemäss §
-20.
+Wahl ihrer Mitglieder in der interparlamentarischen Geschäftsprüfungskommission gemäss § 20.
 1
 
 Beschlüsse gemäss Abs. 1 Buchstabe a und b kommen nur zustande, wenn ihnen die Parlamente bei der Vertragskantone zustimmen.
 2
 
 § 20
+1
 
 Interparlamentarische Geschäftsprüfungskommission
 
 Die Vertragskantone setzen eine interparlamentarische Geschäftsprüfungskommission ein.
+
+4
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
+442.400
+
 Die interparlamentarische Geschäftsprüfungskommission ist gemeinsames Organ der Oberaufsicht
 der Vertragskantone.
 3
 Das Parlament jedes Vertragskantons wählt für die Dauer der jeweiligen kantonalen Legislaturperiode sieben Parlamentsmitglieder in die interparlamentarische Geschäftsprüfungskommission.
 4
 Die interparlamentarische Geschäftsprüfungskommission konstituiert sich selbst.
-1
-2
-
-4
-
-Gemeinsame Universitätsträgerschaft: Vertrag
 5
-
-442.400
-
 Die interparlamentarische Geschäftsprüfungskommission hat folgende Aufgaben und Befugnisse:
 a)
 Sie überprüft den Vollzug des Staatsvertrags und erstattet den Parlamenten Bericht.
-b) Sie prüft die Berichterstattung zum Leistungsauftrag und nimmt den Geschäftsbericht und
+b)
+Sie prüft die Berichterstattung zum Leistungsauftrag und nimmt den Geschäftsbericht und
 den Revisionsbericht zur Kenntnis.
 c)
 Sie lässt sich vom Universitätsrat im Rahmen ihrer Zuständigkeiten rechtzeitig und umfassend informieren.
-d) Sie kann die Regierungen ersuchen, den Parlamenten der Vertragskantone Änderungen des
-Staatsvertrags oder besondere oberaufsichtsrechtliche Massnahmen zu beantragen.
+d)
+Sie kann die Regierungen ersuchen, den Parlamenten der Vertragskantone Änderungen
+des Staatsvertrags oder besondere oberaufsichtsrechtliche Massnahmen zu beantragen.
 e)
 Sie kann den Finanzkontrollen der Vertragskantone Aufträge erteilen.
+2
 
 Die Parlamente der Vertragskantone können ihr im Rahmen des Oberaufsichtsrechts gemeinsam weitere Zuständigkeiten und Kompetenzen übertragen.
 6
@@ -338,16 +354,24 @@ Regierungen der Vertragskantone
 Die Regierungen der Vertragskantone stellen die wirksame Aufsicht über die Universität sicher. Ihnen obliegen insbesondere folgende Aufgaben, die sie durch übereinstimmende Beschlüsse wahrnehmen:
 a)
 Beschluss über den Leistungsauftrag zuhanden der Parlamente;
-b) Wahl des Präsidenten bzw. der Präsidentin des Universitätsrats;
+bis
+a )*
+Beschluss über die jährliche Aufteilung des verbleibenden Restdefizits gemäss
+§ 33 Abs. 3;
+b)
+Wahl des Präsidenten bzw. der Präsidentin des Universitätsrats;
 c)
 Festlegen der Vergütung des Universitätsrats;
-d) Kenntnisnahme der Berichterstattung zum Leistungsauftrag;
+d)
+Kenntnisnahme der Berichterstattung zum Leistungsauftrag;
 e)
 Festlegen der Modalitäten und Kenntnisnahme von Jahresabschluss und Geschäftsbericht;
 f)
 Genehmigung der Eckwerte der Anstellungsverhältnisse;
-g) Genehmigung der Zulassungsbeschränkungen;
-h) weitere Aufgaben, die ihnen durch diesen Vertrag zugewiesen sind.
+g)
+Genehmigung der Zulassungsbeschränkungen;
+h)
+weitere Aufgaben, die ihnen durch diesen Vertrag zugewiesen sind.
 1
 
 2
@@ -355,7 +379,8 @@ h) weitere Aufgaben, die ihnen durch diesen Vertrag zugewiesen sind.
 Jede Regierung wählt je vier oder fünf der stimmberechtigten Mitglieder des Universitätsrats.
 a)
 Für ein Mitglied des Universitätsrats besteht ein Vorschlagsrecht der Regenz.
-b) Das Präsidium wird von den beiden Regierungen gemeinsam bestimmt.
+b)
+Das Präsidium wird von den beiden Regierungen gemeinsam bestimmt.
 
 § 22
 
@@ -373,6 +398,12 @@ Zusätzlich unterbreiten die Finanzkontrollen ihren Bericht den Regierungen, dem
 dem Rektorat, den Spitaldirektionen und der Finanzkontrolle des anderen Vertragskantons.
 1
 
+5
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
+442.400
+
 Fünftes Kapitel: Organe der Universität und ihre Aufgaben
 § 23
 1
@@ -382,20 +413,17 @@ Organe
 Obligatorische Organe der Universität sind:
 a)
 der Universitätsrat;
-b) das Rektorat;
+b)
+das Rektorat;
 c)
 die Regenz;
-d) die Fakultäten;
-5
-
-Gemeinsame Universitätsträgerschaft: Vertrag
-
+d)
+die Fakultäten;
 e)
+die Revisionsstelle.
+
 § 24
 
-442.400
-
-die Revisionsstelle.
 Universitätsrat
 
 Der Universitätsrat ist das oberste Entscheidungsorgan der Universität und übt die Aufsicht über sie
@@ -404,7 +432,7 @@ aus. Er wird jeweils für eine Amtsperiode gewählt, die der Dauer der Leistungs
 Er besteht aus neun oder elf stimmberechtigten Mitgliedern und setzt sich zusammen aus Persönlich keiten aus Gesellschaft und Politik, Bildung und Wissenschaft, Wirtschaft sowie Kultur. Sie dürfen
 nicht der Universität angehören. Auf einen angemessenen Frauenanteil ist zu achten. Rektor bzw. Rektorin, Verwaltungsdirektor bzw. Verwaltungsdirektorin und Sekretär bzw. Sekretärin des Universitätsrates sind Mitglieder mit beratender Stimme.
 3
-Aus wichtigen Gründen können die Regierungen der Vertragskantone die von ihnen gewählten Mitglieder des Universitätsrats jederzeit abberufen. Der Präsident bzw. die Präsidentin kann durch über einstimmende Beschlüsse der Regierungen abberufen werden.
+Aus wichtigen Gründen können die Regierungen der Vertragskantone die von ihnen gewählten Mit glieder des Universitätsrats jederzeit abberufen. Der Präsident bzw. die Präsidentin kann durch über einstimmende Beschlüsse der Regierungen abberufen werden.
 1
 
 § 25
@@ -417,12 +445,19 @@ Aufgaben des Universitätsrates
 Der Universitätsrat
 a)
 ist verantwortlich für die Umsetzung des Leistungsauftrags und die Einhaltung des Budgets;
-b) definiert in Absprache mit dem Rektorat und nach Anhörung der betroffenen Fakultäten und
-der Regenz die strategische Ausrichtung und die Entwicklungsschwerpunkte der Universität;
+b)
+definiert in Absprache mit dem Rektorat und nach Anhörung der betroffenen Fakultäten
+und der Regenz die strategische Ausrichtung und die Entwicklungsschwerpunkte der Universität;
+bbis) *
+definiert in Absprache mit dem Immobiliengremium die Immobilienstrategie der Universität;
+bter) *
+ist verantwortlich für die Bauherrenrolle bei Bauprojekten der Universität;
 c)
-regelt die Organisation der Universität in einem Statut, das insbesondere die Zusammensetzung und Kompetenzen der verschiedenen universitären Organe und die Ausgestaltung der
-inneruniversitären Rechtswege festlegt;
-d) legt die Personalpolitik fest und unterbreitet den Regierungen der Vertragskantone die Eckwerte der Anstellungsbedingungen zur Genehmigung;
+regelt die Organisation der Universität in einem Statut, das insbesondere die Zusammensetzung und Kompetenzen der verschiedenen universitären Organe und die Ausgestaltung
+der inneruniversitären Rechtswege festlegt;
+d)
+legt die Personalpolitik fest und unterbreitet den Regierungen der Vertragskantone die
+Eckwerte der Anstellungsbedingungen zur Genehmigung;
 e)
 überwacht die Qualität der Leistungen der Universität;
 f)
@@ -434,40 +469,36 @@ Aufhebung von Extraordinariaten und Ordinariaten; 2)
 fb)
 nach Anhörung der entsprechenden Fakultäten über die Schaffung und Aufhebung von
 Studiengängen;
-g) ist Wahlbehörde für
+g)
+ist Wahlbehörde für
 ga)
 die Ordinarien und Extraordinarien nach Anhörung der Fakultäten und für die Medizinische Fakultät nach der Vorberatung im SAM;
 gb)
 den Verwaltungsdirektor bzw. die Verwaltungsdirektorin auf Antrag des Rektorats;
-gc)
-den Sekretär oder die Sekretärin des Universitätsrats;
-gd)
-die Rekurskommission für Verfügungen aller inneruniversitären Instanzen;
-ge)
-die Revisionsstelle;
-h) kann nach Anhörung der Fakultäten und für die Medizinische Fakultät nach Vorberatung im
-SAM die von ihm gewählten Personen aus wichtigen Gründen abberufen, resp. in der Medizinischen Fakultät die Professur aberkennen;
-i)
-erlässt die notwendigen Ordnungen, insbesondere
-ia)
-eine Personalordnung
-ib)
-eine Ordnung betreffend die Universitätsgebühren
-ic)
-eine Ordnung betreffend die Berufungsverfahren
-id)
-die Zulassungsbeschränkungen nach Anhörung des Rektorates, der betroffenen Fakultäten und der Regenz;
-
 Sofwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
 
 6
 
 Gemeinsame Universitätsträgerschaft: Vertrag
 
+gc)
+gd)
+ge)
+h)
+
+i)
+ia)
+ib)
+ic)
+id)
 j)
+ja)
+jb)
 
+jc)
 k)
-
+ka)
+kb)
 l)
 m)
 n)
@@ -476,24 +507,30 @@ o)
 
 442.400
 
+den Sekretär oder die Sekretärin des Universitätsrats;
+die Rekurskommission für Verfügungen aller inneruniversitären Instanzen;
+die Revisionsstelle;
+kann nach Anhörung der Fakultäten und für die Medizinische Fakultät nach Vorberatung
+im SAM die von ihm gewählten Personen aus wichtigen Gründen abberufen, resp. in der
+Medizinischen Fakultät die Professur aberkennen;
+erlässt die notwendigen Ordnungen, insbesondere
+eine Personalordnung
+eine Ordnung betreffend die Universitätsgebühren
+eine Ordnung betreffend die Berufungsverfahren
+die Zulassungsbeschränkungen nach Anhörung des Rektorates, der betroffenen Fakultäten und der Regenz;
 genehmigt
-ja)
 das Wahlverfahren und die Wahl des Rektors bzw. der Rektorin und der Vizerektoren
 bzw. Vizerektorinnen auf Antrag der Regenz;
-jb)
 den Voranschlag, den Jahresabschluss, den Geschäftsbericht und die Berichterstattung
 zum Leistungsauftrag und bringt diese den Regierungen der Vertragskantone zur
 Kenntnis;
-jc)
 die Studienordnungen sowie die Ordnungen über Weiterbildung, Prüfungen und erforderliche Studienleistungen;
 bestimmt
-ka)
 die Grundsätze für die Zusammenarbeit mit Dritten
-kb)
 die Grundsätze für die sozialen und kulturellen Leistungen
-schliesst Vereinbarungen ab, insbesondere die Vereinbarung über die Aufgaben und Kompetenzen des gemeinsamen Steuerungsausschusses Medizin;
-stellt den Regierungen und den Finanzkontrollen der Vertragskantone den Revisionsbericht
-zu;
+schliesst Vereinbarungen ab, insbesondere die Vereinbarung über die Aufgaben und
+Kompetenzen des gemeinsamen Steuerungsausschusses Medizin;
+stellt den Regierungen und den Finanzkontrollen der Vertragskantone den Revisionsbericht zu;
 erfüllt die weiteren Aufgaben, die ihm durch diesen Vertrag zugewiesen sind.
 Für Entscheide, Beschlüsse und Wahlen im Bereich der Medizin gilt § 31.
 Rektorat
@@ -532,7 +569,13 @@ und erforderliche Studienleistungen unter Vorbehalt der Genehmigung durch den Un
 1
 2
 
+7
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
 § 29
+
+442.400
 
 Revisionsstelle
 
@@ -541,18 +584,14 @@ und stellt Antrag auf Genehmigung oder Rückweisung des Jahresabschlusses.
 2
 Sie prüft im Weiteren
 a)
-die Ordnungsmässigkeit und Richtigkeit der Informationen, die von der Universität über ihre
-Tätigkeit erarbeitet werden;
-b) das richtige und zweckmässige Funktionieren der Planungs-, Kontroll-, Steuerungs- und Berichtssysteme der Universität.
+die Ordnungsmässigkeit und Richtigkeit der Informationen, die von der Universität über
+ihre Tätigkeit erarbeitet werden;
+b)
+das richtige und zweckmässige Funktionieren der Planungs-, Kontroll-, Steuerungs- und
+Berichtssysteme der Universität.
 1
 
-7
-
-Gemeinsame Universitätsträgerschaft: Vertrag
-
 § 30
-
-442.400
 
 Rekurskommission
 
@@ -594,22 +633,32 @@ Finanzierung
 Die Universität finanziert ihre Aufwendungen durch:
 a)
 Beiträge der Vertragskantone;
-b) Beiträge des Bundes;
+b)
+Beiträge des Bundes;
 c)
 Beiträge der Herkunftskantone von Studierenden aus Nicht-Vertragskantonen;
-d) nationale, europäische und andere internationale Förderungsmittel;
+d)
+nationale, europäische und andere internationale Förderungsmittel;
 e)
 Gebühren;
 f)
 Entgelte für Leistungen an Dritte;
-g) Fonds, Schenkungen, Legate und weitere Drittmittel.
+g)
+Fonds, Schenkungen, Legate und weitere Drittmittel.
 
-Für einmalige Investitionen können die Vertragskantone der Universität Darlehen zur Verfügung
-stellen.
-3
+Für einmalige Investitionen können die Vertragskantone der Universität Darlehen oder Garantien zur
+Verfügung stellen. *
+2
+
+8
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
+442.400
+
 Dienstleistungen sind grundsätzlich mindestens kostendeckend und zu branchenüblichen Ansätzen zu
 erbringen.
-2
+3
 
 § 33
 
@@ -620,20 +669,22 @@ Universität.
 2
 Die Vertragskantone finanzieren die Vollkosten ihrer Studierenden.
 3
-Das Restdefizit wird unter Berücksichtigung der Erträge der Universität und eines Standortvorteils
-berechnet und von den Vertragskantonen je zur Hälfte finanziert.
+Das Restdefizit wird auf der Basis der Vollkosten unter Abzug der Erträge der Universität ein schliesslich der Beiträge der Vertragskantone gemäss Abs. 2 berechnet. Die Vertragskantone finanzieren das Restdefizit des jeweiligen Beitragsjahres nach Abzug eines Standortvorteils von 10 % zu Lasten des Kantons Basel-Stadt. Sie teilen das verbleibende Restdefizit im Verhältnis ihrer von der Eidgenössischen Finanzverwaltung (EFV) für das Vorjahr errechneten und publizierten Standardisierten
+Steuererträge (SSE) vor Ressourcenausgleich auf. *
+3bis
+Die Regierungen überprüfen die Höhe des Standortvorteils bei erheblichen und langfristig wirkenden Änderungen der örtlichen Ansiedlung der Universität oder in Folge des Einflusses anderweitiger
+standortbezogener Parameter. *
+3ter
+Sie überprüfen die Aufteilung des verbleibenden Restdefizits aufgrund der SSE, wenn sich der prozentuale Anteil eines Vertragskantons am verbleibenden Restdefizit über eine Leistungsperiode um
+mehr als 5 Prozentpunkte verändert. *
+3quater
+Sie können den Parlamenten mit Vorlage des Berichts zum Globalbeitrag eine Änderung der Höhe
+des Standortvorteils gemäss Abs. 3bis beziehungsweise eine Änderung der Aufteilung des verbleibenden Restdefizits gemäss Abs. 3ter beantragen. *
 4
 Die Regierungen der Vertragskantone einigen sich hinsichtlich der Detailregelungen.
-1
-
-8
-
-Gemeinsame Universitätsträgerschaft: Vertrag
-
-442.400
-
-Wird der Leistungsauftrag nicht rechtzeitig erneuert, entrichten die Vertragskantone den letzten jährlichen Finanzierungsbeitrag bis zum Abschluss der Verhandlungen jeweils für ein weiteres Jahr.
 5
+Wird der Leistungsauftrag nicht rechtzeitig erneuert, entrichten die Vertragskantone den letzten jährlichen Finanzierungsbeitrag bis zum Abschluss der Verhandlungen jeweils für ein weiteres Jahr.
+1
 
 § 34
 
@@ -651,18 +702,20 @@ zusätzliche ausserordentliche Mittel, beantragt sie den Regierungen der Vertrag
 
 Rechnungswesen
 
-Das Rechnungswesen der Universität wird nach anerkannten kaufmännischen Grundsätzen und den
-einschlägigen Regeln der Schweizerischen Universitätskonferenz geführt.
+Die Universität wendet einen allgemein anerkannten Rechnungslegungsstandard an, der ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage vermittelt.
+Dabei beachtet sie die einschlägigen Regeln der Schweizerischen Hochschulkonferenz (SHK). *
 1
 
 § 36
 
 Umgang mit Ertrags- und Aufwandüberschüssen
 
-Erzielt die Universität einen Ertragsüberschuss, so wird dieser im Eigenkapital mittels Rücklagen
-oder freier Reserven auf die Folgejahre vorgetragen.
+Zur Wahrung der Entwicklungs- und Risikofähigkeit bildet und verwendet die Universität Eigenkapital gemäss den Vorgaben der Regierungen der Vertragskantone. *
 2
-Die Leistungsperioden sind jeweils ohne Verlustvortrag abzuschliessen.
+Erzielt die Universität einen Ertragsüberschuss, so wird dieser im Eigenkapital mittels Rücklagen
+oder freier Reserven auf die Folgejahre vorgetragen. *
+3
+Die Leistungsperioden sind grundsätzlich ohne Verlust abzuschliessen. *
 1
 
 § 37
@@ -672,7 +725,13 @@ Steuerfreiheit
 
 Die Universität ist in den Vertragskantonen von allen kantonalen und kommunalen Steuern befreit.
 
+9
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
 § 38
+
+442.400
 
 Vermögensrechtliche Verantwortlichkeit
 
@@ -686,7 +745,7 @@ Kanton Basel-Landschaft keine finanzielle Belastung erwachsen, die über dessen 
 4
 Für per 31. Dezember 2006 vorhandene Mängel an Liegenschaften (zum Beispiel Asbest) bleibt der
 Kanton Basel-Stadt als Eigentümer direkt haftbar, sofern diese nicht durch die übliche Abnutzung oder
-den Gebrauch durch die Universität entstanden sind und es sich nicht um aus dem Immobilienfonds finanzierte Installationen handelt.
+den Gebrauch durch die Universität entstanden sind und es sich nicht um durch die Universität finanzierte Installationen handelt. *
 1
 2
 
@@ -695,48 +754,82 @@ Achtes Kapitel: Immobilien
 
 Liegenschaften
 
-Die Vertragskantone tragen im Rahmen des Gesamtsbudgets der Universität gemeinsam die laufenden Kosten (betrieblicher Raumaufwand, Kosten für Unterhalt und Veränderung) für die von der Universität genutzten Liegenschaften sowie die Mietabgeltung für die von der Universität genutzten Liegenschaften im Eigentum eines Vertragskantons oder von Dritten.
-2
-Neuinvestitionen ausserhalb des Gesamtbudgets der Universität werden von den Kantonen grundsätzlich je zur Hälfte finanziert. Beiträge Dritter werden vor der Kostenaufteilung in Abzug gebracht.
-3
-Der Erwerb, die Veräusserung und der Neubau von Liegenschaften durch die Universität bedürfen
-der Genehmigung der Regierungen der Vertragskantone. Die entsprechenden Kompetenzen der Parlamente bleiben gewährleistet.
 1
 
-9
+Die Vertragskantone tragen im Rahmen des Gesamtbudgets der Universität gemeinsam: *
+a) *
+die Mietabgeltungen für Liegenschaften im Eigentum eines Vertragskantons oder Dritter
+einschliesslich der Aufwendungen der Universität für den Mieterausbau und dessen Unterhalt;
+b) *
+die Kosten des Unterhalts und von Veränderungen in Liegenschaften im Eigentum der
+Universität;
+c) *
+die laufenden Kosten des Betriebs der von der Universität genutzten Liegenschaften und
+der Finanzierung der Liegenschaften im Eigentum der Universität.
+
+2
+
+Investitionen werden grundsätzlich finanziert: *
+a) *
+bei Liegenschaften im Eigentum der Universität durch paritätische Beiträge, im Falle der
+Fremdfinanzierung paritätische Garantien der Vertragskantone;
+b) *
+bei Liegenschaften im Eigentum eines Vertragskantons durch diesen selbst.
+
+Die Regierungen können gemeinsame Investitionen in Liegenschaften für die Universität und Miteigentum der Vertragskantone daran prüfen. *
+3
+Der Erwerb und der Neubau von Liegenschaften durch die Universität ausserhalb des Gesamtbudgets
+sowie die Veräusserung von Liegenschaften durch die Universität bedürfen der Genehmigung der Regierungen der Vertragskantone. Die entsprechenden Kompetenzen der Parlamente bleiben gewährleistet. *
+4
+…*
+5
+Die Regierungen der Vertragskantone schliessen zur Ausgestaltung des Immobilienwesens eine Vereinbarung ab. *
+2bis
+
+§ 40
+
+Mittelverwendung *
+
+Die Universität führt eine separate Immobilienrechnung (Spartenrechnung) über alle Immobilienkosten. Die Immobilienrechnung wird im Jahresbericht ausgewiesen. *
+2
+Die Regierungen der Vertragskantone legen den Anteil des Globalbeitrags, der dem Immobilienwesen zugeführt wird, im Leistungsauftrag fest. *
+3
+Der Universitätsrat entscheidet im Rahmen der strategischen Ausrichtung der Universität über die
+Verwendung der dem Immobilienwesen zugeführten Mittel. Er berücksichtigt dabei die Empfehlungen
+des Immobiliengremiums. *
+4
+…*
+5
+…*
+1
+
+10
 
 Gemeinsame Universitätsträgerschaft: Vertrag
 
 442.400
 
-Die Regierungen der Vertragskantone prüfen Optionen von gemeinsamem Eigentum der Vertragskantone oder der Universität an den von der Universität genutzten Liegenschaften.
-5
-Eine gesonderte Vereinbarung enthält weitere Bestimmungen über die Liegenschaften. Der endgültige Abschluss der Vereinbarung obliegt den Regierungen der Vertragskantone 3).
-4
-
-§ 40
-
-Immobilienfonds
-
-Der Unterhalt und die Veränderungen der Liegenschaften werden vollständig aus einem von der Universität zu führenden, zweckgebundenen Fonds (Immobilienfonds) finanziert. Die Universität führt
-über den Immobilienfonds separat Rechnung und weist diese im Jahresbericht aus.
-2
-Die Regierungen der Vertragskantone legen den Anteil des Globalbeitrags, der dem Immobilienfonds
-zugeführt wird, im Leistungsauftrag fest.
-3
-Der Universitätsrat entscheidet im Rahmen der strategischen Ausrichtung der Universität und der
-Zweckbestimmung des Immobilienfonds über die Verwendung des Fonds.
-4
-Soweit die Mittel nicht für die Finanzierung von Unterhalt und Veränderungen benötigt werden, kann
-der Universitätsrat den Regierungen der Vertragskantone auch Erwerb und Neubau von Liegenschaften aus dem Immobilienfonds beantragen.
-5
-Als beratendes Gremium bestellt der Universitätsrat eine Fachkommission. Deren Zusammensetzung
-und Aufgaben regelt die Vereinbarung gemäss § 39 Abs. 5.
+Subventionen des Bundes für Investitionen der Universität fliessen in die Immobilienrechnung ein. *
+In der Vereinbarung gemäss § 39 Abs. 5 konkretisieren die Regierungen der Vertragskantone die Bestimmungen über die Immobilienrechnung. *
 6
-Subventionen des Bundes für Investitionen der Universität fliessen in den Immobilienfonds, soweit
-die Vorhaben aus den Mitteln des Immobilienfonds finanziert wurden.
 7
-In der Vereinbarung gemäss § 39 Abs. 5 konkretisieren die Regierungen der Vertragskantone die Bestimmungen über den Immobilienfonds.
+
+§ 40a *
+
+Immobiliengremium
+
+Die Regierungen der Vertragskantone setzen gemeinsam mit dem Universitätsrat ein Fachgremium
+Immobilien (Immobiliengremium) ein.
+2
+Das Immobiliengremium setzt sich paritätisch aus mindestens zwei Fachpersonen jedes Vertragskantons und der Universität zusammen. Die Leitung obliegt alternierend den Vertragskantonen.
+3
+Es berät den Universitätsrat und die Regierungen der Vertragskantone in strategie- und kostenrelevanten Immobiliengeschäften der Universität und gibt hierzu Empfehlungen ab. Es geniesst hierfür ein
+umfassendes Einsichtsrecht in sämtliche Immobiliengeschäfte der Universität.
+4
+Es sorgt für die Abstimmung und Koordination der Interessen zwischen den beiden Trägerkantonen
+und der Universität.
+5
+In der Vereinbarung gemäss § 39 Abs. 5 konkretisieren die Regierungen der Vertragskantone die näheren Bestimmungen über das Immobiliengremium.
 1
 
 Neuntes Kapitel: Verwaltungsverfahren und Verwaltungsrechtspflege
@@ -747,7 +840,7 @@ Verwaltungsverfahren und Verwaltungsrechtspflege
 Für das Verwaltungsverfahren, namentlich den Erlass von Verfügungen, gilt das Recht des Kantons
 Basel-Stadt.
 2
-Die Verfügungen der universitären Instanzen können bei der Rekurskommission angefochten wer den.
+Die Verfügungen der universitären Instanzen können bei der Rekurskommission angefochten werden.
 3
 Entscheide der Rekurskommission in Examenssachen sind endgültig. Die übrigen Verfügungen können nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege des Kantons Basel-Stadt
 an dessen Verwaltungsgericht weitergezogen werden.
@@ -773,31 +866,35 @@ Soweit dieser Vertrag und die zu erlassenden Vollziehungsvorschriften keine Rege
 findet subsidiär und sinngemäss das Recht des Sitzkantons Anwendung.
 1
 
-3)
-
-Am 27. 6. 2006 verabschiedeten der Regierungsrat des Kantons Basel-Stadt und der Regierungsrat des Kantons Basel-Landschaft die Vereinba rung über das Immobilienwesen der Universität Basel.
-
-10
-
-Gemeinsame Universitätsträgerschaft: Vertrag
-
 § 44
-
-442.400
 
 Übergangsbestimmungen betreffend Finanzierung
 
-Der Kanton Basel-Landschaft erhält gemäss § 33 Abs. 3 des vorliegenden Vertrags eine standortbe zogene finanzielle Ermässigung zu Lasten des Standortkantons. Diese Ermässigung berechnet sich auf
-der Basis des Restdefizits und beträgt 10%. Nach zehn Jahren reduziert sie sich auf 5%.
-2
-Der Kostenbeitrag des Kantons Basel-Landschaft an die Universität wird für 2007 auf maximal 127,5
-Millionen Franken fixiert.
+…*
+…*
 3
-Das Kostendach gemäss Abs. 2 für den Kanton Basel-Landschaft wird durch einen zeitlich befriste ten, durch Basel-Stadt zu tragenden höheren Anteil am Restdefizit sichergestellt. Die Abfederung dauert sieben Jahre. Sie ist linear abnehmend.
-4
+…*
+1
+2
+
+11
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
+442.400
+
 Zur Vorfinanzierung der Beiträge des Bundes gemäss dem Universitätsförderungsgesetz stellen die
 beiden Trägerkantone der Universität per 1. Januar 2007 ein unverzinsliches Darlehen aus dem Verwaltungsvermögen von je 30 Millionen Franken zur Verfügung. Die Regierungen der Vertragskantone
 schliessen eine Darlehensvereinbarung ab.
+4
+
+§ 44a *
+
+Übergangsbestimmungen betreffend Auflösung des Immobilienfonds
+
+Im Hinblick auf die Auflösung des Immobilienfonds veranlassen die Regierungen der Vertragskantone die Durchführung einer externen Due Diligence-Prüfung bis Ende 2023.
+2
+Über die Zuweisung der Mittel des Immobilienfonds an die Universität und die Vertragskantone entscheiden die Regierungen der Vertragskantone nach Vorliegen der Ergebnisse der Due Diligence-Prüfung.
 1
 
 § 45
@@ -833,7 +930,7 @@ Vertragsbeginn und Ende
 Nach der Genehmigung des Vertrags durch die Parlamente der Vertragskantone und nach Annahme
 in allfälligen Volksabstimmungen sowie nach der Genehmigung des ersten Leistungsauftrags durch
 die Parlamente bestimmen die Regierungen der Vertragskantone im gegenseitigen Einvernehmen den
-Zeitpunkt des Inkrafttretens des Vertrags. 4)
+Zeitpunkt des Inkrafttretens des Vertrags. 3) 4)
 2
 Der Vertrag gilt ab Inkrafttreten für zwei Leistungsauftragsperioden fest. Anschliessend ist er jeweils
 auf das Ende einer Leistungsauftragsperiode kündbar. Einigen sich die Vertragskantone nach Ablauf
@@ -846,17 +943,20 @@ Vertragskantonen aufgeteilt.
 
 Liestal, den 27. Juni 2006
 Im Namen des Regierungsrates des Kantons Basel-Landschaft
+Die Präsidentin: Elsbeth Schneider-Kenel
+3)
 4)
 
 Von den Regierungen auf den 1. Januar 2007 wirksam erklärt.
+Die Teilrevision vom 25. Mai 2021 wurde vom Landrat des Kantons Basel-Landschaft am 21. Oktober 2021 genehmigt und vom Grossen Rat
+des Kantons Basel-Stadt am 27. Oktober 2021 genehmigt.
 
-11
+12
 
 Gemeinsame Universitätsträgerschaft: Vertrag
 
 442.400
 
-Die Präsidentin: Elsbeth Schneider-Kenel
 Der Landschreiber: Walter Mundschin
 Vom Landrat des Kantons Basel-Landschaft genehmigt am 13. Dezember 2006. In der Volksabstim mung vom 11. März 2007 angenommen.
 Basel, den 27. Juni 2006
@@ -864,38 +964,861 @@ Im Namen des Regierungsrates des Kantons Basel-Stadt
 Die Präsidentin: Barbara Schneider
 Der Staatsschreiber: Dr. Robert Heuss
 
-12
+13
+
+442.400
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+27.06.2006
+
+01.01.2007
+
+Erlass
+
+Erstfassung
+
+KB 20.12.2006
+
+25.05.2021
+
+01.01.2022
+
+§ 7a
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 21 Abs. 1, lit. a )
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 25 Abs. 1, lit. bbis)
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 25 Abs. 1, lit. b )
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 32 Abs. 2
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3bis
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3quater
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 35 Abs. 1
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 36 Abs. 1
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 36 Abs. 2
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 36 Abs. 3
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 38 Abs. 4
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1, lit. a)
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1, lit. b)
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1, lit. c)
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2, lit. a)
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2, lit. b)
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 3
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 4
+
+aufgehoben
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 5
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40
+
+Titel geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 1
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 2
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 3
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 4
+
+aufgehoben
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 5
+
+aufgehoben
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 6
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 7
+
+geändert
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 40a
+
+eingefügt
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 44 Abs. 1
+
+aufgehoben
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 44 Abs. 2
+
+aufgehoben
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 44 Abs. 3
+
+aufgehoben
+
+KB 30.10.2021
+
+25.05.2021
+
+01.01.2022
+
+§ 44a
+
+eingefügt
+
+KB 30.10.2021
+
+bis
+
+ter
+
+ter
+
+bis
+
+14
+
+442.400
+
+Gemeinsame Universitätsträgerschaft: Vertrag
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+27.06.2006
+
+01.01.2007
+
+Erstfassung
+
+KB 20.12.2006
+
+§ 7a
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 21 Abs. 1, lit. a )
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 25 Abs. 1, lit. bbis)
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 25 Abs. 1, lit. b )
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 32 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 33 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 33 Abs. 3bis
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 33 Abs. 3
+
+bis
+
+ter
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 33 Abs. 3quater
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 35 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 36 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 36 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 36 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 38 Abs. 4
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 39 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 39 Abs. 1, lit. a)
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 39 Abs. 1, lit. b)
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 39 Abs. 1, lit. c)
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 39 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 39 Abs. 2, lit. a)
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 39 Abs. 2, lit. b)
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 39 Abs. 2
+
+ter
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 39 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 39 Abs. 4
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 30.10.2021
+
+§ 39 Abs. 5
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 40
+
+25.05.2021
+
+01.01.2022
+
+Titel geändert
+
+KB 30.10.2021
+
+§ 40 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 40 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 40 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 40 Abs. 4
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 30.10.2021
+
+§ 40 Abs. 5
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 30.10.2021
+
+§ 40 Abs. 6
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 40 Abs. 7
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+KB 30.10.2021
+
+§ 40a
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+§ 44 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 30.10.2021
+
+§ 44 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 30.10.2021
+
+§ 44 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+KB 30.10.2021
+
+§ 44a
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+KB 30.10.2021
+
+bis
+
+15
 
 Gemeinsame Universitätsträgerschaft: GRB
 
-Anhang
+Anhang 442.400
 
-SG 442.400
-
-Grossratsbeschluss betreffend Staatsvertrag zwischen
-den Kantonen Basel-Stadt und Basel-Landschaft
-über die gemeinsame Trägerschaft der Universität Basel
+Grossratsbeschluss betreffend Staatsvertrag zwischen den Kantonen
+Basel-Stadt und Basel-Landschaft über die gemeinsame Trägerschaft der
+Universität Basel
 Vom 13. Dezember 2006
-Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 06.1043.01 vom 27. Juni 2006 sowie in den
-Bericht der Bildungs- und Kulturkommission Nr. 06.1043.02 vom 13. November 2006 und die Mitberichte der Finanzkommission und der Gesundheits- und Sozialkommission, beschliesst:
-1. Der Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt
-über die gemeinsame Trägerschaft der Universität Basel wird genehmigt.
-2. Der Leistungsauftrag der Regierungen der Kantone Basel-Stadt und
-Basel-Landschaft an die Universität Basel für die Jahre 2007–2009 wird
-genehmigt.
-3. Der Regierungsrat wird ermächtigt, der Universität Basel für die Leistungsperiode 2007–2009 einen Globalbeitrag von gesamthaft CHF
-387'600'000 auszurichten.
-4. Das Gesetz über die Universität Basel vom 8. November 1995 wird zum
-Zeitpunkt der Inkraftsetzung des Staatsvertrags über die gemeinsame Trägerschaft der Universität aufgehoben.
-5. Die Budgetnachträge werden unter der Bedingung genehmigt, dass der
-Staatsvertrag in Kraft tritt.
-6. Im Verwaltungsvermögen des Kantons Basel-Stadt wird per 1. Januar
-2007 ein Darlehen gegenüber der Universität Basel von CHF 60'000'000 als
-nicht erfolgswirksame Bewertungskorrektur berücksichtigt. Zum Zeitpunkt
-der Inkraftsetzung des Staatsvertrags reduziert sich dieses Darlehen aufgrund einer Rückzahlung der Universität auf CHF 30'000'000.
-Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum.1)
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates 06.1043.01 vom 27. Juni 2006 sowie in den Bericht der Bildungs- und Kulturkommission
+06.1043.02 vom 13. November 2006 und die Mitberichte der Finanzkommission und der Gesundheitsund Sozialkommission, beschliesst:
+1. Der Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel wird genehmigt.
+2. Der Leistungsauftrag der Regierungen der Kantone Basel-Stadt und Basel-Landschaft an die Universität Basel für die Jahre 2007-2009 wird genehmigt.
+3. Der Regierungsrat wird ermächtigt, der Universität Basel für die Leistungsperiode 2007-2009 einen
+Globalbeitrag von gesamthaft CHF 387‘600‘000 auszurichten.
+4. Das Gesetz über die Universität Basel vom 8. November 1995 wird zum Zeitpunkt der Inkraftsetzung des Staatsvertrags über die gemeinsame Trägerschaft der Universität aufgehoben.
+5. Die Budgetnachträge werden unter der Bedingung genehmigt, dass der Staatsvertrag in Kraft tritt.
+6. Im Verwaltungsvermögen des Kantons Basel-Stadt wird per 1. Januar 2007 ein Darlehen gegenüber
+der Universität Basel von CHF 60‘000‘000 als nicht erfolgswirksame Bewertungskorrektur berücksichtigt. Zum Zeitpunkt der Inkraftsetzung des Staatsvertrags reduziert sich dieses Darlehen aufgrund
+einer Rückzahlung der Universität auf CHF 30‘000‘000.
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum. 1)
 
 1)
 
 Wirksam seit 1. 2. 2007
+
 1
