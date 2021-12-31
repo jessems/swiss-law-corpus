@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Legge federale del 19 dicembre 2003 su misure di promozione civile della pace e di rafforzamento dei diritti dell'uomo"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2004-253-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-253-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>su misure di promozione civile della pace<br>e di rafforzamento dei diritti dell’uomo
 
-del 19 dicembre 2003 (Stato 1° dicembre 2021)
+del 19 dicembre 2003 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -59,7 +59,7 @@ La Confederazione può accordare aiuti finanziari e prendere altre misure, come:
 
 ###### Art. 4 Finanziamento
 
-I mezzi per finanziare le misure previste dalla presente legge sono stanziati sotto forma di crediti quadro pluriennali.
+I mezzi per finanziare le misure previste dalla presente legge sono stanziati sotto forma di crediti d’impegno[^7] pluriennali.
 
 ###### Art. 5 Valutazione
 
@@ -81,13 +81,13 @@ Il Consiglio federale vigila sull’impiego efficace dei mezzi stanziati. Dispon
 
 Il Consiglio federale può concludere accordi internazionali:
 
-- a. sull’impiego dei fondi provenienti dai crediti quadro;
+- a. sull’impiego dei fondi provenienti dai crediti d’impegno;
 - b. sulla partecipazione a missioni civili di promozione della pace;
 - c. sull’invio di esperti.
 
-###### Art. 9[^7] Trattamento di dati
+###### Art. 9[^8] Trattamento di dati
 
-Gli articoli 18–20 della legge federale del 18 dicembre 2020[^8] sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri si applicano al trattamento di dati inerenti alle misure adottate in applicazione della presente legge.
+Gli articoli 18–20 della legge federale del 18 dicembre 2020[^9] sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri si applicano al trattamento di dati inerenti alle misure adottate in applicazione della presente legge.
 
 ###### Art. 10 Rapporto
 
@@ -95,7 +95,7 @@ Il Consiglio federale riferisce annualmente alle competenti commissioni delle du
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-La legge federale del 15 dicembre 2000[^9] sulla partecipazione e la concessione di aiuti finanziari della Confederazione al Centro Henry Dunant per il Dialogo umanitario è abrogata.
+La legge federale del 15 dicembre 2000[^10] sulla partecipazione e la concessione di aiuti finanziari della Confederazione al Centro Henry Dunant per il Dialogo umanitario è abrogata.
 
 ###### Art. 12 Referendum ed entrata in vigore
 
@@ -103,7 +103,7 @@ La legge federale del 15 dicembre 2000[^9] sulla partecipazione e la concessione
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2004[^10]
+Data dell’entrata in vigore: 1° maggio 2004[^11]
 
 [^1]: RS 101
 [^2]: FF 2002 6779
@@ -111,7 +111,8 @@ Data dell’entrata in vigore: 1° maggio 2004[^10]
 [^4]: Nuovo testo giusta l’art. 19 n. 1 della LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est, in vigore dal 1° giu. 2017 al 31 dic. 2024 (RU 2017 3219; FF 2016 2005).
 [^5]: RS 974.1
 [^6]: RS 510.10
-[^7]: Nuovo testo giusta l’all. n. II 1 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, in vigore dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
-[^8]: RS 235.2
-[^9]: [RU 2002 1896]
-[^10]: DCF del 13 apr. 2004.
+[^7]: Nuova espr. giusta l’all. n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^8]: Nuovo testo giusta l’all. n. II 1 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, in vigore dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
+[^9]: RS 235.2
+[^10]: [RU 2002 1896]
+[^11]: DCF del 13 apr. 2004.
