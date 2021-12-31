@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202001/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 761.111
 
 Strassenverkehrsverordnung (StrVV)
-vom 20.10.2004 (Stand 01.04.2021)
+vom 20.10.2004 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, Artikel 10 Absatz 3, Artikel 11 Absatz 5 und Artikel 19 des Kantonalen Strassenverkehrsgesetzes vom 27. März 2006
@@ -26,8 +26,7 @@ beschliesst:
 Art. 1
 Zweck
 1
-Diese Verordnung regelt den Vollzug des Strassenverkehrsrechts des Bundes
-und des Kantons und legt die Zuständigkeiten fest.
+Diese Verordnung regelt den Vollzug des Strassenverkehrsrechts des Bundes und des Kantons und legt die Zuständigkeiten fest.
 2
 
 Die Strassenbaugesetzgebung des Bundes und des Kantons, die Gesetzgebung über die Strassensignalisation sowie die Polizeigesetzgebung bleiben
@@ -114,14 +113,13 @@ Die Durchführung der Führerprüfungen und Kontrollfahrten richtet sich nach
 den einschlägigen eidgenössischen Vorschriften und interkantonalen Richtlinien.
 3
 
-Die Strassenverkehrsbehörde kann, namentlich aus Gründen der Qualitätssicherung oder Ausbildung, bei praktischen Führerprüfungen oder Kontrollfahrten
-nebst der Kandidatin oder dem Kandidaten und der Verkehrsexpertin oder dem
-Verkehrsexperten weitere Personen teilnehmen lassen. *
+Die Strassenverkehrsbehörde kann, namentlich aus Gründen der Qualitätssicherung oder Ausbildung, bei praktischen Führerprüfungen oder Kontrollfahrten nebst der Kandidatin oder dem Kandidaten und der Verkehrsexpertin oder
+dem Verkehrsexperten weitere Personen teilnehmen lassen. *
 Art. 10
 Theoretische Führerprüfung
 1
-Die theoretische Führerprüfung wird in der Regel elektronisch oder schriftlich
-abgenommen. In besonderen Ausnahmefällen legt die Strassenverkehrsbehörde die mündliche Abnahme einer Prüfung fest.
+Die theoretische Führerprüfung wird in der Regel in Papierform oder in elektronischer Form schriftlich abgenommen. In besonderen Ausnahmefällen legt
+die Strassenverkehrsbehörde die mündliche Abnahme einer Prüfung fest. *
 2
 
 Die Strassenverkehrsbehörde legt die Sprachen fest, in welchen die Theorieprüfungen abgenommen werden. Die Prüfungsabnahme erfolgt mindestens in
@@ -292,24 +290,26 @@ Inspektionen ausserhalb dieser regelmässigen Planung bleiben jederzeit vorbehal
 
 Fahrlehrerinnen und Fahrlehrer, die vorwiegend im Kanton Bern tätig sind,
 haben sich, bevor sie ihre berufliche Tätigkeit aufnehmen oder beenden, bei
-der Strassenverkehrsbehörde zu melden. Standortverlegungen von bestehenden Fahrschullokalitäten oder die Anstellung von Fahrlehrerinnen und Fahrlehrern sind umgehend zu melden.1)
+der Strassenverkehrsbehörde zu melden. Standortverlegungen von bestehenden Fahrschullokalitäten oder die Anstellung von Fahrlehrerinnen und Fahrlehrern sind umgehend zu melden.2)
 Art. 14a * Mitwirkung
 1
 Die Inhaberinnen und Inhaber von Fahrschulen sowie die Fahrlehrerinnen
 und Fahrlehrer können durch die Strassenverkehrsbehörde verpflichtet werden, die von ihnen angebotenen Lektionen für den Verkehrskundeunterricht sowie die praktische Grundschulung zur Planung und Durchführung der Überprüfungsmassnahmen zu melden.
 2
 
-Die Inhaberinnen und Inhaber von Fahrschulen sowie die Fahrlehrerinnen
-und Fahrlehrer sind verpflichtet, kurzfristige Änderungen im Kursangebot der
-Strassenverkehrsbehörde mitzuteilen. Die Mitteilung erfolgt gemäss den Vorgaben der Strassenverkehrsbehörde.
+Sie sind verpflichtet, kurzfristige Änderungen im Kursangebot der Strassenverkehrsbehörde mitzuteilen. Die Mitteilung erfolgt gemäss den Vorgaben der
+Strassenverkehrsbehörde. *
+2a
+
+Für Meldungen und Mitteilungen im Rahmen der Mitwirkungspflichten sowie
+den Informationsaustausch kann die Strassenverkehrsbehörde die Nutzung einer elektronischen Plattform verbindlich erklären. *
 3
 
 Die mit der Aufsicht und der Überprüfungstätigkeit verbundenen Kosten und
 Gebühren sind auch dann geschuldet, wenn die Inhaberinnen und Inhaber von
 Fahrschulen oder die Fahrlehrerinnen und Fahrlehrer ihren Mitwirkungs- und
 Meldepflichten nicht oder ungenügend nachkommen.
-
-1)
+2)
 
 Entspricht dem bisherigen Absatz 3
 
@@ -391,8 +391,7 @@ Im Rahmen der eidgenössischen Vorschriften können mit der Durchführung
 von Fahrzeugprüfungen auch Dritte durch die Strassenverkehrsbehörde beauftragt werden.
 2
 
-Die Übertragung der Aufgabe erfolgt mit Ermächtigung oder aufgrund vertraglicher Vereinbarung. Die Strassenverkehrsbehörde hat mit geeigneten Auflagen
-und Überprüfung der Tätigkeit deren Ordnungsmässigkeit sicherzustellen.
+Die Übertragung der Aufgabe erfolgt mit Ermächtigung oder aufgrund vertraglicher Vereinbarung. Die Strassenverkehrsbehörde hat mit geeigneten Auflagen und Überprüfung der Tätigkeit deren Ordnungsmässigkeit sicherzustellen.
 
 8 Ausweise, Kontrollschilder und Bewilligungen
 Art. 22
@@ -428,9 +427,7 @@ Die Kontrollschilder werden leihweise abgegeben und dürfen weder beschädigt no
 zurückzugeben.
 2
 
-Es besteht kein Anspruch auf Zuteilung einer bestimmten Kontrollschildnummer. Die Kontrollschildnummer ist im Rahmen der Artikel 27 bis 29 übertragbar.
-Im Rahmen von Artikel 26 kann eine spezielle Kontrollschildnummer zugeteilt
-werden. In beiden Fällen bleibt Absatz 3 vorbehalten.
+Es besteht kein Anspruch auf Zuteilung einer bestimmten Kontrollschildnummer. Die Kontrollschildnummer ist im Rahmen der Artikel 27 bis 29 übertragbar. Im Rahmen von Artikel 26 kann eine spezielle Kontrollschildnummer zugeteilt werden. In beiden Fällen bleibt Absatz 3 vorbehalten.
 3
 
 Ist eine Nummernserie für bestimmte Fahrzeuge reserviert, so werden die
@@ -441,10 +438,13 @@ darauf eingelösten Fahrzeuge die Voraussetzungen erfüllen. *
 Die Strassenverkehrsbehörde kann bestimmte Nummernserien oder bestimmte Kontrollschildnummern von der Zuteilung gemäss Artikel 26 ausnehmen und für eine Zuteilung im Rahmen von Versteigerungen vorsehen. Die Zuteilung kann auch mit versteigerungsähnlichen Verfahren über elektronische
 Medien erfolgen.
 Art. 26
+
 2. Verfahren zur Zuteilung einer bestimmten Kontrollschildnummer
 1
-Die Fahrzeughalterin oder der Fahrzeughalter kann die Zuteilung einer bestimmten Kontrollschildnummer beantragen. Das Gesuch ist schriftlich auf amtlichem Formular bei der Strassenverkehrsbehörde einzureichen. Unvollständig
-ausgefüllte Formulare oder solche mit fehlenden Unterlagen werden zurückgewiesen.
+Die Fahrzeughalterin oder der Fahrzeughalter kann die Zuteilung einer bestimmten Kontrollschildnummer beantragen. Das Gesuch ist in Papierform oder
+in elektronischer Form schriftlich auf dem dafür vorgesehenen Formular bei der
+Strassenverkehrsbehörde einzureichen. Unvollständig ausgefüllte Formulare
+oder solche mit fehlenden Unterlagen werden zurückgewiesen. *
 
 11
 
@@ -455,11 +455,11 @@ ausgefüllte Formulare oder solche mit fehlenden Unterlagen werden zurückgewies
 Bei der Zuteilung einer bestimmten Kontrollschildnummer wird neben den ordentlichen Gebühren für die Erstellung eines Fahrzeugausweises und die Ausgabe der Kontrollschilder eine Sonderabgabe für die Zuteilung einer Kontrollschildnummer auf besonderen Wunsch (Art. 11 Abs. 3 KSVG) geschuldet. *
 3
 
-Die Gesuchstellerin oder der Gesuchsteller anerkennt mit ihrer oder seiner
-Unterschrift auf dem Formular oder der Zustimmung zu den Geschäftsbedingungen des Versteigerungsverfahrens ausdrücklich die ordentlichen Gebühren
-und die Sonderabgabe nach Absatz 2. *
+Die Gesuchstellerin oder der Gesuchsteller anerkennt mit folgenden Handlungen ausdrücklich die ordentlichen Gebühren und die Sonderabgabe nach Absatz 2: *
+a * Unterschrift auf dem Formular,
+b * elektronische Übermittlung der Gesuchsunterlagen oder
+c * Zustimmung zu den Geschäftsbedingungen des Versteigerungsverfahrens.
 4
-
 Wenn die Kontrollschilder länger als ein Jahr hinterlegt oder entzogen worden
 sind, wird eine andere Nummer zugeteilt. Die freiwerdende Kontrollschildnummer kann einer neuen Fahrzeughalterin oder einem neuen Fahrzeughalter zugeteilt werden. *
 5
@@ -475,8 +475,6 @@ bestimmten Kontrollschildnummer anhand des nachfolgenden Rahmens fest.
 Sie kann bei der Festlegung namentlich auch das Vorliegen besonderer Zahlenkombinationen berücksichtigen. Die Sonderabgabe beträgt: *
 a
 
-b
-
 für Motorwagen
 1. Kontrollschild mit einstelliger Zahl: CHF 30'000 bis 100'000
 2. Kontrollschild mit zweistelliger Zahlenkombination: CHF 20'000 bis
@@ -488,15 +486,17 @@ für Motorwagen
 5. * Kontrollschild mit fünfstelliger Zahlenkombination: CHF 200 bis 3000
 6. Kontrollschild mit sechsstelliger Zahlenkombination: CHF 100 bis
 3000
-für Motorräder
-1. Kontrollschild mit einstelliger Zahl: CHF 1000 bis 5000
-2. Kontrollschild mit zweistelliger Zahlenkombination: CHF 400 bis 4000
-3. Kontrollschild mit dreistelliger Zahlenkombination: CHF 300 bis 3000
 
 761.111
 
 12
 
+b
+
+für Motorräder
+1. Kontrollschild mit einstelliger Zahl: CHF 1000 bis 5000
+2. Kontrollschild mit zweistelliger Zahlenkombination: CHF 400 bis 4000
+3. Kontrollschild mit dreistelliger Zahlenkombination: CHF 300 bis 3000
 4. Kontrollschild mit vierstelliger Zahlenkombination: CHF 200 bis 2000
 5. * Kontrollschild mit fünfstelliger Zahlenkombination: CHF 50 bis 500
 6. * Kontrollschild mit sechsstelliger Zahlenkombination: CHF 30 bis 300
@@ -511,9 +511,9 @@ Art. 26b *
 Neuzuteilung
 1
 Die Strassenverkehrsbehörde kann eine Kontrollschildnummer zur unbeschränkten Neuzuteilung zurücknehmen und die Kontrollschilder kostenlos gegen solche mit anderer Nummer austauschen. Für die Rücknahme zur unbeschränkten Neuzuteilung kann sie zudem eine Entschädigung bis maximal
-2000 Franken ausrichten. Voraussetzung ist die gegenseitige Einigung über die
-Bedingungen der Rücknahme sowie eine schriftliche Verzichtserklärung der
-Fahrzeughalterin oder des Fahrzeughalters.
+2000 Franken ausrichten. Voraussetzung ist die gegenseitige Einigung über
+die Bedingungen der Rücknahme sowie eine in Papierform oder in elektronischer Form schriftlich eingereichte Verzichtserklärung der Fahrzeughalterin
+oder des Fahrzeughalters. *
 Art. 27
 
 Kontrollschildübertragung
@@ -529,26 +529,29 @@ eines Dritten auf die Kontrollschildnummer verzichten.
 3
 
 Die Echtheit der Unterschrift der verzichtenden Person kann überprüft werden. Die Vertretungsbefugnis ist auf Verlangen nachzuweisen.
+
+13
+
+761.111
+
 Art. 28 *
 2. Fahrzeuge mit besonderen Voraussetzungen
 1
 Wurde die zur Übertragung auf eine neue Fahrzeughalterin oder einen neuen
 Fahrzeughalter bzw. auf ein anderes Fahrzeug beantragte Kontrollschildnummer ursprünglich nur für Fahrzeuge abgegeben, die bestimmte Voraussetzungen erfüllen mussten (z. B. gewerbsmässiger Personentransport), so kann diese Kontrollschildnummer nur auf entsprechende Fahrzeuge übertragen werden. Wechselschilder sind nur möglich, wenn alle darauf eingelösten Fahrzeuge die Voraussetzungen erfüllen. Bei zukünftigen Übertragungen unterliegt die
 neue Fahrzeughalterin oder der neue Fahrzeughalter derselben Einschränkung.
-
-13
-
-761.111
-
 2
 
 Die Strassenverkehrsbehörde kann die Übertragung auf ein Fahrzeug, das
-die Voraussetzungen nach Absatz 1 nicht oder nicht mehr erfüllt, zulassen. Dieser Vorgang wird einer Neuzuteilung gleichgestellt, und die bisherige oder neue
-Halterin, bzw. der bisherige oder neue Halter hat die Sonderabgabe nach Artikel 26a zu bezahlen.
+die Voraussetzungen nach Absatz 1 nicht oder nicht mehr erfüllt, zulassen.
+Dieser Vorgang wird einer Neuzuteilung gleichgestellt, und die bisherige oder
+neue Halterin, bzw. der bisherige oder neue Halter hat die Sonderabgabe nach
+Artikel 26a zu bezahlen.
 Art. 29
 3. Verfahren
 1
-Die Verzichtserklärung ist schriftlich auf amtlichem Formular bei der Strassenverkehrsbehörde einzureichen. Unvollständig ausgefüllte Formulare oder solche mit fehlenden Unterlagen werden zurückgewiesen.
+Die Verzichtserklärung ist in Papierform oder in elektronischer Form schriftlich
+auf dem dafür vorgesehenen Formular bei der Strassenverkehrsbehörde einzureichen. Unvollständig ausgefüllte Formulare oder solche mit fehlenden Unterlagen werden zurückgewiesen. *
 2
 
 Sobald die Übertragung bewilligt worden ist, kann sie vollzogen werden.
@@ -563,7 +566,14 @@ Neben den ordentlichen Gebühren für die Erstellung eines Fahrzeugausweises, di
 Kontrollschildnummer wird bei besonderen Kontrollschildnummern zusätzlich
 eine Sonderabgabe nach Artikel 29a für die Übertragung einer bestimmten
 Kontrollschildnummer geschuldet. Die Gesuchstellerin oder der Gesuchsteller
-anerkennt mit ihrer oder seiner Unterschrift auf dem Formular ausdrücklich diese ordentlichen Gebühren und die Sonderabgabe. *
+anerkennt mit Unterschrift auf dem Formular oder elektronischer Übermittlung
+der Gesuchsunterlagen ausdrücklich diese ordentlichen Gebühren und die
+Sonderabgabe. *
+
+761.111
+
+14
+
 Art. 29a *
 
 4. Sonderabgabe für die Übertragung einer bestimmten Kontrollschildnummer
@@ -582,10 +592,6 @@ für Motorwagen
 für Motorräder
 1. Kontrollschild mit einstelliger Zahl: CHF 200 bis 2000
 2. Kontrollschild mit zweistelliger Zahlenkombination: CHF 100 bis 1000
-
-761.111
-
-14
 
 Art. 30
 Tagesausweise
@@ -611,92 +617,59 @@ Infolge Betriebsübernahme sowie Umwandlung oder Gründung eines Betriebes kann 
 der Händlerschilder gegeben sind.
 Art. 31a * Ersatzfahrzeugbewilligung
 1
-Die Zulassung eines Ersatzfahrzeugs während 72 Stunden kann Inhaberinnen und Inhabern eines Händlerschilds auf dem elektronischen Weg bewilligt
-werden.
+Die Zulassung eines Ersatzfahrzeugs während 72 Stunden kann Inhaberinnen und Inhabern eines Händlerschilds in elektronischer Form bewilligt werden. *
+
+15
+
+761.111
+
 2
 
 Das Gesuch ist zwingend auf der von der Strassenverkehrsbehörde zur Verfügung gestellten Informatikplattform mit allen für die Bewilligung erforderlichen
 Angaben einzureichen.
+3
+
+Auf eine Hinterlegung des Ausweises des Originalfahrzeugs sowie auf eine
+Rückgabe der Bewilligung kann verzichtet werden. Die elektronisch erteilte Bewilligung ist auf der Fahrt für Kontrollzwecke mitzuführen. *
 
 9. Motorfahrräder *
 Art. 32
 Haftpflichtversicherung
 1
 Der Kanton schliesst für Motorfahrräder eine Kollektivhaftpflichtversicherung
-ab. *
+ab. Die Strassenverkehrsbehörde sorgt für den Vollzug der eidgenössischen
+Vorschriften und regelt die Abgabe der Versicherungsvignetten. *
 2
 
 Der Kollektivhaftpflichtversicherung kann jedermann gegen Bezahlung der
 jährlichen Prämien, Gebühren und übrigen Kosten beitreten. *
-
-15
-
-761.111
-
 3
 
 Besteht eine Einzel- oder Verbandsversicherung, so trägt die oder der Versicherungspflichtige nur die von ihr oder ihm verursachten Gebühren und übrigen Kosten.
 4
 
 Für Fahrzeuge, die nach dem 31. Mai in Verkehr gesetzt werden, sind Versicherungsprämien, Gebühren und übrige Kosten voll zu bezahlen.
-Art. 33
-Ausgabe von Kontrollmarken *
-1
-Die Strassenverkehrsbehörde kann mit Dritten Verträge zum Vollzug der eidgenössischen Vorschriften, namentlich zur Organisation der flächendeckenden
-Ausgabe von Kontrollmarken für Motorfahrräder, abschliessen. *
-2
+Art. 33–36 *
 
-Die Gemeinde beantragt die in ihrem Gemeindegebiet zur Ausgabe von
-Motorfahrradkontrollmarken vorgesehenen Stellen.
-3
-
-Die Strassenverkehrsbehörde
-Motorfahrradkontrollmarken.
-
-bezeichnet
-
-die Ausgabestellen
-
-für
-
-die
-
-4
-
-Die Ausgabestellen müssen für die Sicherheit der anvertrauten Gelder und
-Motorfahrradkontrollmarken ausreichende Gewähr bieten. Die Strassenverkehrsbehörde kann die Bezeichnung oder Beibehaltung einer Ausgabestelle
-von entsprechenden Garantien, finanziellen Sicherstellungen und einem geordneten Abrechnungswesen abhängig machen.
-5
-
-Auf die Bezeichnung als Ausgabestelle oder die Beibehaltung einer Ausgabestelle besteht kein Anspruch.
-Art. 34
-Entschädigung
-1
-Den mit der Ausgabe der Motorfahrradkontrollmarken sowie mit der Abrechnung betrauten Stellen wird eine Entschädigung ausgerichtet. *
-2
-
-Die Strassenverkehrsbehörde legt die Höhe der Entschädigung fest.
-
-Art. 35–36 *
-
-…
+…*
 
 10 Datenbearbeitung und Datenweitergabe
 Art. 37
 Datenbearbeitung und Datenweitergabe
 1
 Die Bearbeitung und Weitergabe von Daten aus den Registern des Strassenverkehrs an Dritte richtet sich nach den eidgenössischen Vorschriften über den
-Strassenverkehr sowie der kantonale Datenschutzgesetzgebung. Die Datenweitergabe zu kommerziellen Zwecken, namentlich für die Werbung, ist ausgeschlossen.
+Strassenverkehr sowie der kantonalen Datenschutzgesetzgebung. Die Datenweitergabe zu kommerziellen Zwecken, namentlich für die Werbung, ist ausgeschlossen. *
+Art. 38
+Bekanntgabe von Daten zu polizeilichen Zwecken
+1
+Strafbehörden, Polizeistellen und mit Polizeiaufgaben betraute Bewilligungsbehörden der Gemeinden erhalten für die Kontrolle der Fahrberechtigung der
+Fahrzeuglenkerinnen und Fahrzeuglenker, der Verkehrsberechtigung von
+Fahrzeugen sowie für die Identifikation der Fahrzeughalterinnen und Fahrzeughalter im elektronischen Abrufverfahren Lesezugriff auf die Daten der Strassenverkehrsbehörde. *
 
 761.111
 
 16
 
-Art. 38
-Bekanntgabe von Daten zu polizeilichen Zwecken
-1
-Strafbehörden, Polizeistellen und mit Polizeiaufgaben betraute Bewilligungsbehörden der Gemeinden erhalten für die Kontrolle der Fahrberechtigung der
-Fahrzeuglenkerinnen und Fahrzeuglenker, der Verkehrsberechtigung von Fahrzeugen sowie für die Identifikation der Fahrzeughalterinnen und Fahrzeughalter im elektronischen Abrufverfahren Lesezugriff auf die Daten der Strassenverkehrsbehörde. *
 Art. 38a * Bekanntgabe von Daten an Sozialdienste
 1
 Die Sozialdienste erhalten für die Kontrolle der Berechtigung von Sozialhilfeleistungen im elektronischen Abrufverfahren Lesezugriff auf die Fahrzeugdaten
@@ -726,11 +699,6 @@ Art. 40–42 *
 Art. 42a * Richtlinien
 1
 Die Aufsichtsbehörde erstellt Richtlinien zum Sponsoring und zur Werbung.
-
-17
-
-761.111
-
 Art. 42b * Konzept
 1
 Der Abschluss von Sponsoring- und Werbeverträgen nach Artikel 2 KSVG
@@ -738,17 +706,17 @@ setzt ein schriftliches Konzept voraus, wobei folgende Risikofaktoren vorgängig
 zu beurteilen sind:
 a
 b
-c
-d
-e
-f
-g
-h
-i
 
 Einvernehmlichkeit mit den politischen Zielsetzungen und Vorgaben,
 Einvernehmlichkeit mit den Aufgaben und Zielsetzungen der zuständigen
 Behörde,
+
+17
+
+761.111
+
+c
+
 Auswirkungen auf das Ansehen der zuständigen Behörde und der öffentlichen Verwaltung in der Bevölkerung,
 Einflussnahme auf Entscheidungsträger,
 Schaffung von Abhängigkeitsverhältnissen,
@@ -756,6 +724,13 @@ Gefahr von Bestechlichkeits- und Vorteilsannahmetatbeständen,
 Wettbewerbsneutralität bei der Vergabe,
 Produktebindung oder Bindung im Hinblick auf Folgebeschaffungen,
 Folgekosten.
+
+d
+e
+f
+g
+h
+i
 
 Art. 42c * Vertragsinhalt
 1
@@ -788,10 +763,6 @@ Sponsoring- und Werbeverträge mit erheblichem Leistungsumfang sind im
 Rahmen der Kommentierung des Geschäftsberichtes transparent zu machen.
 Die Aufsichtsbehörde kann im Rahmen von Artikel 42a weiter gehende Vorgaben zur Sicherstellung einer umfassenden Transparenz vorsehen.
 
-761.111
-
-18
-
 11 Tierfuhrwerke
 Art. 43
 Sicherheit
@@ -800,7 +771,12 @@ Einspännige Tierfuhrwerke müssen mit einer Gabel, mehrspännige mit einer
 Deichsel ausgerüstet sein.
 2
 
-Die Verkehrssicherheit gefährdende Tiere dürfen nicht bespannt werden. Bissige Tiere sind mit Maulkorb oder ähnlichen Vorrichtungen zu versehen.
+Die Verkehrssicherheit gefährdende Tiere dürfen nicht bespannt werden. *
+
+761.111
+
+18
+
 3
 
 Zur Lenkung der Zugtiere vom Wagen aus muss bei einspännigen Fuhrwerken ein Leitseil, bei mehrspännigen ein Kreuzzügel verwendet werden. Bei
@@ -808,8 +784,8 @@ zweispännigen Fuhrwerken genügt auf schwach befahrenen Strassen ein
 Leitseil, wenn es sich um zuggewohnte Tiere handelt.
 4
 
-Bei schneebedeckter Fahrbahn ist die Beschirrung mit Glocken oder Schellen
-zu versehen.
+Bei schneebedeckter Fahrbahn ist für Schlittenfuhrwerke die Beschirrung mit
+Glocken oder Schellen zu versehen. *
 Art. 44
 Tierschutz
 1
@@ -836,15 +812,20 @@ Bewilligungspflicht
 Motor- oder radsportliche Veranstaltungen auf öffentlichen oder ausserhalb
 öffentlicher Strassen unterliegen der Bewilligungspflicht. Eine Bewilligung ist
 auch erforderlich für lauf- und marschsportliche Veranstaltungen auf öffentlichen Strassen.
+2
+
+Die Bewilligungen werden durch die Strassenverkehrsbehörde erteilt. Diese
+legt nach Anhörung weiterer interessierter Behörden die erforderlichen Bedingungen und Auflagen fest. *
+2a
+
+Die Gesuchstellerinnen und Gesuchsteller können verpflichtet werden, alle
+Gesuchsunterlagen und weiterführenden Informationen im Zusammenhang mit
+der Bewilligungserteilung in elektronischer Form mit der Strassenverkehrsbehörde auszutauschen. *
 
 19
 
 761.111
 
-2
-
-Die Bewilligungen werden durch die Strassenverkehrsbehörde erteilt. Diese
-legt nach Anhörung weiterer interessierter Behörden die erforderlichen Bedingungen und Auflagen fest.
 3
 
 Sind Gemeindestrassen durch Veranstaltungen und Wettkämpfe betroffen, ist
@@ -883,34 +864,29 @@ wenn keine Ranglisten erstellt werden;
 Veranstaltungen, bei denen Rekordversuche mit Motorfahrzeugen durchgeführt werden;
 Volksradtouren.
 
+Art. 47
+
+Beurteilungskriterien und Bewilligungsverfahren
+
 761.111
 
 20
 
-Art. 47
-Beurteilungskriterien und Bewilligungsverfahren
 1
+
 Die Bewilligungsbehörde berücksichtigt neben den in Artikel 52 Absatz 3 des
-Bundesgesetzes über den Strassenverkehr (SVG 1)) genannten Voraussetzungen bei der Bewilligungserteilung namentlich die Belange des Natur-, Umweltund Heimatschutzes sowie der Gesundheit der Menschen.
+Bundesgesetzes über den Strassenverkehr (SVG)1) genannten Voraussetzungen bei der Bewilligungserteilung namentlich die Belange des Natur-, Umweltund Heimatschutzes sowie der Gesundheit der Menschen. *
 2
 
 Das Bewilligungsverfahren für motor-, rad-, lauf- und marschsportliche Veranstaltungen richtet sich nach Artikel 95 der Verkehrsregelnverordnung vom 13.
-November 1962 (VRV2)) und orientiert sich an den interkantonalen Richtlinien.
-Art. 48
-Motorsportliche Veranstaltungen
-1
-Eine motorsportliche Veranstaltung wird nur bewilligt, wenn sie einen traditionellen Charakter aufweist oder die Verkehrssicherheit oder die Verkehrserziehung zum Inhalt hat.
-2
-
-Als traditionell gilt eine Veranstaltung, wenn sie während mehrerer Jahre periodisch durchgeführt worden ist.
+November 1962 (VRV)2). *
 3
 
-Wird in einem Jahr eine traditionelle Veranstaltung nicht durchgeführt, kann
-an deren Stelle eine andere Veranstaltung bewilligt werden, wenn diese in der
-Dauer mit der traditionellen Veranstaltung vergleichbar ist.
-4
+Übermässig risikobehaftete oder auf Destruktion ausgerichtete Veranstaltungen werden nicht bewilligt. *
+Art. 48 *
 
-Übermässig risikobehaftete oder auf Destruktion ausgerichtete Veranstaltungen werden nicht bewilligt.
+…
+
 Art. 49
 Sportlizenz
 1
@@ -924,17 +900,6 @@ oder dem Veranstalter.
 
 Die Veranstalterin oder der Veranstalter hat alle Angaben beizubringen bezüglich der erforderlichen Lizenzen je zu berechtigende Kategorie und des für
 die Teilnahme festgelegten Mindestalters.
-
-1)
-2)
-
-SR 741.01
-SR 741.11
-
-21
-
-761.111
-
 Art. 50
 Kartveranstaltungen
 1
@@ -949,6 +914,17 @@ Strassenverkehrsbehörde legt die Grundsätze hinsichtlich Sicherheitsmassnahmen
 Nicht lizenzierte Führerinnen und Führer von Kartfahrzeugen müssen mindestens 10 Jahre alt sein und körperlich und geistig zur sicheren Bedienung der
 Karts in der Lage sein. Die Betreiberinnen und Betreiber der Kartbahnen haben
 die Überprüfung dieser Voraussetzungen sicherzustellen.
+
+1)
+2)
+
+SR 741.01
+SR 741.11
+
+21
+
+761.111
+
 4
 
 Die Führerinnen und Führer von Kartfahrzeugen dürfen nur mit der nötigen
@@ -979,11 +955,6 @@ Lauf- und marschsportliche Veranstaltungen
 1
 Für die Bewilligung lauf- und marschsportlicher Veranstaltungen auf Kantonsstrassen ist die Strassenverkehrsbehörde zuständig. Sind andere Strassen
 betroffen, so sind dem Gesuch die Bewilligungen der entsprechenden Gemeinden beizulegen.
-
-761.111
-
-22
-
 2
 
 Die Bewilligung lauf- und marschsportlicher Veranstaltungen auf den übrigen
@@ -994,6 +965,10 @@ Sportliche Veranstaltungen mit fahrzeugähnlichen Geräten
 1
 Für sportliche Veranstaltungen mit fahrzeugähnlichen Geräten gelten sinngemäss die Zuständigkeiten von Artikel 53.
 
+761.111
+
+22
+
 13 Sonderbewilligungen für Fahrzeuge an Umzügen
 Art. 55
 1
@@ -1001,9 +976,9 @@ Bei volkstümlichen Umzügen (Fasnacht usw.) können Fahrzeuge nur bewilligt
 werden, wenn eine hinreichende Gewähr für deren Betriebssicherheit besteht.
 2
 
-a
-
 Sonderbewilligungen sind bis zu den folgenden Höchstmassen zulässig:
+
+a
 
 Die Höhe des Fahrzeugs darf mit dem Aufbau oder der Ladung höchstens
 4,50 Meter betragen. Bei Motorwagen und ihren Anhängern darf sie jedoch das Zweieinhalbfache des Abstandes zwischen den äussersten Reifenenden nicht überschreiten;
@@ -1019,10 +994,6 @@ ab Boden höchstens 110 Prozent des Abstandes zwischen den beiden
 äussersten Reifenenden betragen.
 3
 Sonderbewilligungen für Fahrzeuge an Umzügen werden durch die Strassenverkehrsbehörde erteilt.
-
-23
-
-761.111
 
 14 Verwendung von Fahrzeugen ausserhalb öffentlicher Strassen
 oder auf Strassen, die nicht für den Fahrzeugverkehr bestimmt
@@ -1042,7 +1013,13 @@ a
 
 abgelegene Gebäude nicht auf der öffentlichen Strasse erreicht werden
 können (Zubringer) oder
+
+23
+
+761.111
+
 b
+
 ein Bedürfnis vorliegt und eine andere Beförderungsart unzweckmässig
 ist.
 2
@@ -1063,11 +1040,6 @@ Das Befahren von Grünstreifen oder anderen Flächen, welche nicht für den
 Verkehr mit Motorfahrzeugen vorgesehen sind (z.B. Verkehrsteiler, Wies- und
 Ackerland), sowie das Parkieren auf diesen Flächen ist verboten. Vorbehalten
 bleibt die Genehmigung durch die Landeigentümerin oder den Landeigentümer.
-
-761.111
-
-24
-
 Art. 59
 Pistenbearbeitung
 1
@@ -1082,13 +1054,17 @@ Motorschlitten oder ähnliche Fahrzeuge
 Für die Bewilligung von Motorschlitten oder weiteren Fahrzeugarten (Kleinfahrzeuge, wie z. B. Quads), welche Natur und Umwelt (Lärm, Abgase usw.)
 besonders störend berühren können, kann die Strassenverkehrsbehörde
 einschränkende Bewilligungskriterien festlegen.
+
+761.111
+
+24
+
 Art. 61
 Fahrräder und fahrzeugähnliche Geräte
 1
 Für die Verwendung von Fahrrädern und fahrzeugähnlichen Geräten können
 die Gemeinden in Zusammenarbeit mit den örtlichen Tourismusorganisationen
-Verhaltensrichtlinien erlassen, empfohlene Routen bekannt geben sowie spezielle Routen festlegen und signalisieren. Die betroffenen kantonalen Amtsstellen
-sind anzuhören.
+Verhaltensrichtlinien erlassen, empfohlene Routen bekannt geben sowie spezielle Routen festlegen und signalisieren. Die betroffenen kantonalen Amtsstellen sind anzuhören.
 
 15 Lautsprecher
 Art. 62
@@ -1104,10 +1080,6 @@ Motorlose Fahrzeuge
 1
 Die Bewilligungserteilung von Lautsprechern an motorlosen Fahrzeugen erfolgt durch diejenige Gemeinde, auf deren Gebiet das Fahrzeug verkehren soll.
 
-25
-
-761.111
-
 15a Parkierungserleichterungen *
 Art. 64a *
 
@@ -1122,6 +1094,11 @@ Die zuständigen Behörden der Wohngemeinden unterstützen die Strassenverkehrsb
 
 Die Strassenverkehrsbehörde regelt die Einzelheiten und erlässt die nötigen
 Weisungen.
+
+25
+
+761.111
+
 Art. 64b * 2. Bewilligungsvoraussetzungen und -umfang
 1
 Voraussetzungen und Umfang der Parkierungserleichterungen sowie das
@@ -1142,11 +1119,6 @@ Kontrollverfahren weitere Auskünfte bei der Gesuchstellerin oder dem Gesuchstel
 
 Die Bearbeitung eines Gesuchs erfolgt erst, wenn alle verlangten Unterlagen
 vollständig vorliegen.
-
-761.111
-
-26
-
 Art. 64d *
 
 Parkierungserleichterungen für die medizinische Versorgung von
@@ -1168,6 +1140,10 @@ oder den Bewilligungsnehmer abzuklären.
 Es besteht kein Anspruch auf die Erteilung von Parkierungserleichterungen
 für die medizinische Versorgung von Patientinnen und Patienten in deren
 Haushalt.
+
+761.111
+
+26
 
 16 Über den Gemeingebrauch hinausgehende Inanspruchnahme
 der Strasse
@@ -1191,12 +1167,8 @@ Im übrigen Strassenraum wird die Bewilligung durch die zuständigen Gemeinden e
 
 Unterliegen Veranstaltungen oder Verrichtungen nicht der Bewilligungspflicht
 nach Kapitel 12 dieser Verordnung und werden dabei Motorfahrzeuge ausserhalb der öffentlichen Strasse verwendet, sind diese nur mit Bewilligung der zuständigen Gemeinden gestattet. Diese legen in Zusammenarbeit mit der
-Kantonspolizei die erforderlichen Bedingungen und Auflagen fest. Artikel 48 Absatz 4 bleibt vorbehalten.
-
-27
-
-761.111
-
+Kantonspolizei die erforderlichen Bedingungen und Auflagen fest. Artikel 48
+Absatz 4 bleibt vorbehalten.
 4
 
 Die Bewilligungspflicht entfällt, wenn es sich um sportliche Veranstaltungen
@@ -1213,6 +1185,10 @@ Bauliche Inanspruchnahme
 1
 Für die besondere Inanspruchnahme der Strasse durch Anlagen, Gegenstände und andere Einrichtungen sowie für das Ablagern und Aufbrechen der
 Strasse gilt die Baugesetzgebung.
+
+27
+
+761.111
 
 17 Rechtspflege
 Art. 69
@@ -1232,15 +1208,7 @@ Unter Vorbehalt besonderer gesetzlicher Bestimmungen werden Widerhandlungen gege
 Bewilligung enthaltenen Bedingungen und Auflagen mit Busse bestraft.
 2
 
-1)
-
 Strafbar ist auch die fahrlässige Widerhandlung.
-
-BSG 155.21
-
-761.111
-
-28
 
 18 Schlussbestimmungen
 Art. 71
@@ -1250,8 +1218,8 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV1)):
-Verordnung vom 28. Oktober 1998 über die Besteuerung der Strassenfahrzeuge (BSFV2)):
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV2)):
+Verordnung vom 28. Oktober 1998 über die Besteuerung der Strassenfahrzeuge (BSFV3)):
 
 Art. 72
 Aufhebung von Erlassen
@@ -1272,6 +1240,17 @@ Art. 73
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+1)
+2)
+3)
+
+BSG 155.21
+BSG 154.21
+BSG 761.611.1
+
+761.111
+
+28
 
 T1 Übergangsbestimmung und Inkrafttreten der Änderung vom
 17.05.2006 *
@@ -1287,12 +1266,6 @@ auf den 1. August 2006:die Artikel 4a, 12 bis 12i, 25, 45a, 58a, 64a bis 64d
 auf den 1. Januar 2007:die Artikel 26, 26a, 28, 29, 29a, 42a bis 42d
 
 Bern, 20. Oktober 2004
-
-1)
-2)
-
-BSG 154.21
-BSG 761.611.1
 
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
@@ -1783,6 +1756,31 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
 761.111
 Inkrafttreten
@@ -1805,6 +1803,31 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 12e Abs. 2
@@ -1826,6 +1849,31 @@ Art. 64d Abs. 2
 Ingress
 Art. 3 Abs. 3
 Art. 4a Abs. 1
+Art. 10 Abs. 1
+Art. 14a Abs. 2
+Art. 14a Abs. 2a
+Art. 26 Abs. 1
+Art. 26 Abs. 3
+Art. 26 Abs. 3, a
+Art. 26 Abs. 3, b
+Art. 26 Abs. 3, c
+Art. 26b Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 4
+Art. 31a Abs. 1
+Art. 31a Abs. 3
+Art. 32 Abs. 1
+Art. 33
+Art. 34
+Art. 37 Abs. 1
+Art. 43 Abs. 2
+Art. 43 Abs. 4
+Art. 45 Abs. 2
+Art. 45 Abs. 2a
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 3
+Art. 48
 
 Änderung
 geändert
@@ -1847,6 +1895,31 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
 16-027
@@ -1868,6 +1941,31 @@ BAG-Fundstelle
 21-021
 21-021
 21-021
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
+21-117
 
 761.111
 
@@ -1885,6 +1983,7 @@ Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 8 Abs. 1
 Art. 9 Abs. 3
+Art. 10 Abs. 1
 Art. 11 Abs. 3
 Titel 4
 Art. 12
@@ -1916,7 +2015,6 @@ Art. 12g Abs. 2
 Art. 12h
 Art. 12i
 Art. 12i
-Art. 12k
 
 Beschluss
 20.10.2004
@@ -1929,6 +2027,7 @@ Beschluss
 17.10.2007
 17.10.2007
 16.03.2016
+24.11.2021
 16.03.2016
 16.03.2016
 17.05.2006
@@ -1960,7 +2059,6 @@ Beschluss
 17.05.2006
 17.05.2006
 16.03.2016
-21.09.2011
 
 Inkrafttreten
 01.01.2005
@@ -1973,6 +2071,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.07.2016
+01.01.2022
 01.07.2016
 01.07.2016
 01.08.2006
@@ -2004,7 +2103,6 @@ Inkrafttreten
 01.08.2006
 01.08.2006
 01.07.2016
-01.01.2012
 
 Änderung
 Erstfassung
@@ -2019,6 +2117,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
@@ -2048,7 +2147,6 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
 
 BAG-Fundstelle
 04-84
@@ -2061,6 +2159,7 @@ BAG-Fundstelle
 07-107
 07-107
 16-027
+21-117
 16-027
 16-027
 06-66
@@ -2092,10 +2191,10 @@ BAG-Fundstelle
 06-66
 06-66
 16-027
-11-109
 
 33
 Element
+Art. 12k
 Art. 12k Abs. 1
 Art. 12k Abs. 2
 Art. 12l
@@ -2104,6 +2203,8 @@ Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 14 Abs. 3
 Art. 14a
+Art. 14a Abs. 2
+Art. 14a Abs. 2a
 Art. 15
 Art. 16
 Art. 16 Abs. 1
@@ -2111,8 +2212,13 @@ Art. 16 Abs. 2
 Art. 17a
 Art. 17a
 Art. 25 Abs. 3
+Art. 26 Abs. 1
 Art. 26 Abs. 2
 Art. 26 Abs. 3
+Art. 26 Abs. 3
+Art. 26 Abs. 3, a
+Art. 26 Abs. 3, b
+Art. 26 Abs. 3, c
 Art. 26 Abs. 4
 Art. 26 Abs. 5
 Art. 26a
@@ -2124,26 +2230,19 @@ Art. 26a Abs. 1, b,
 Art. 26a Abs. 1, b,
 6.
 Art. 26b
+Art. 26b Abs. 1
 Art. 28
+Art. 29 Abs. 1
+Art. 29 Abs. 4
 Art. 29 Abs. 4
 Art. 29a
 Art. 31a
-Titel 9.
-Art. 32 Abs. 1
-Art. 32 Abs. 2
-Art. 33
-Art. 33 Abs. 1
-Art. 34 Abs. 1
-Art. 35
-Art. 36
-Art. 38 Abs. 1
-Art. 38a
-Art. 38b
-Art. 38c
-Art. 40
+Art. 31a Abs. 1
+Art. 31a Abs. 3
 
 761.111
 Beschluss
+21.09.2011
 16.03.2016
 16.03.2016
 16.03.2016
@@ -2152,6 +2251,8 @@ Beschluss
 21.09.2011
 21.09.2011
 21.09.2011
+24.11.2021
+24.11.2021
 18.06.2008
 18.06.2008
 16.03.2016
@@ -2159,8 +2260,13 @@ Beschluss
 18.06.2008
 16.03.2016
 17.05.2006
+24.11.2021
 17.05.2006
 17.05.2006
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 17.05.2006
 17.05.2006
 17.05.2006
@@ -2168,6 +2274,7 @@ Beschluss
 21.09.2011
 
 Inkrafttreten
+01.01.2012
 01.07.2016
 01.07.2016
 01.07.2016
@@ -2176,6 +2283,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2022
+01.01.2022
 01.09.2008
 01.09.2008
 01.07.2016
@@ -2183,8 +2292,13 @@ Inkrafttreten
 01.09.2008
 01.07.2016
 01.08.2006
+01.01.2022
 01.01.2007
 01.01.2007
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2007
 01.01.2007
 01.01.2007
@@ -2192,12 +2306,15 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2209,6 +2326,11 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2216,6 +2338,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+11-109
 16-027
 16-027
 16-027
@@ -2224,6 +2347,8 @@ BAG-Fundstelle
 11-109
 11-109
 11-109
+21-117
+21-117
 08-77
 08-77
 16-027
@@ -2231,8 +2356,13 @@ BAG-Fundstelle
 08-77
 16-027
 06-66
+21-117
 06-66
 06-66
+21-117
+21-117
+21-117
+21-117
 06-66
 06-66
 06-66
@@ -2256,83 +2386,68 @@ eingefügt
 11-109
 
 04.04.2007
+24.11.2021
 17.05.2006
+24.11.2021
 17.05.2006
+24.11.2021
 17.05.2006
 16.03.2016
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-04.04.2007
-18.06.2008
-21.09.2011
-16.03.2016
-21.09.2011
+24.11.2021
+24.11.2021
 
 01.07.2007
+01.01.2022
 01.01.2007
+01.01.2022
 01.01.2007
+01.01.2022
 01.01.2007
 01.07.2016
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2007
-01.09.2008
-01.01.2012
-01.05.2016
-01.01.2012
+01.01.2022
+01.01.2022
 
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
 
 07-44
+21-117
 06-66
+21-117
 06-66
+21-117
 06-66
 16-027
-11-109
-11-109
-11-109
-11-109
-11-109
-11-109
-11-109
-11-109
-07-44
-08-77
-11-109
-16-027
-11-109
+21-117
+21-117
 
 761.111
 Element
+Titel 9.
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 33
+Art. 33
+Art. 33 Abs. 1
+Art. 34
+Art. 34 Abs. 1
+Art. 35
+Art. 36
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 38a
+Art. 38b
+Art. 38c
+Art. 40
 Art. 41
 Art. 42
 Titel 10a
@@ -2340,7 +2455,15 @@ Art. 42a
 Art. 42b
 Art. 42c
 Art. 42d
+Art. 43 Abs. 2
+Art. 43 Abs. 4
+Art. 45 Abs. 2
+Art. 45 Abs. 2a
 Art. 45a
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 3
+Art. 48
 Art. 58a
 Titel 15a
 Art. 64a
@@ -2357,12 +2480,37 @@ Art. T1-1
 Beschluss
 21.09.2011
 21.09.2011
+24.11.2021
+21.09.2011
+21.09.2011
+24.11.2021
+21.09.2011
+24.11.2021
+21.09.2011
+21.09.2011
+21.09.2011
+24.11.2021
+04.04.2007
+18.06.2008
+21.09.2011
+16.03.2016
+21.09.2011
+21.09.2011
+21.09.2011
 17.05.2006
 17.05.2006
 17.05.2006
 17.05.2006
 17.05.2006
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 17.05.2006
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 17.05.2006
 17.05.2006
 17.05.2006
@@ -2378,12 +2526,37 @@ Beschluss
 Inkrafttreten
 01.01.2012
 01.01.2012
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2022
+01.07.2007
+01.09.2008
+01.01.2012
+01.05.2016
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2006
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2006
 01.08.2006
 01.08.2006
@@ -2397,14 +2570,39 @@ Inkrafttreten
 01.08.2006
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2420,12 +2618,37 @@ eingefügt
 BAG-Fundstelle
 11-109
 11-109
+21-117
+11-109
+11-109
+21-117
+11-109
+21-117
+11-109
+11-109
+11-109
+21-117
+07-44
+08-77
+11-109
+16-027
+11-109
+11-109
+11-109
 06-66
 06-66
 06-66
 06-66
 06-66
+21-117
+21-117
+21-117
+21-117
 06-66
+21-117
+21-117
+21-117
+21-117
 06-66
 06-66
 06-66
