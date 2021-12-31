@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/19"
 title: "Verordnung vom 25. November 2015 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen (VGSEB)"
 short: "VGSEB"
 lang: "de"
-version: "2017-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20170214/de/xml/fedlex-data-admin-ch-eli-cc-2016-19-20170214-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-19-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Geräte und Schutzsysteme zur Verwendung <br>in explosionsg
 
 (VGSEB)
 
-vom 25. November 2015 (Stand am 14. Februar 2017)
+vom 25. November 2015 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -46,11 +46,17 @@ In dieser Verordnung gelten als:
 
 - a. *Bereitstellung auf dem Markt:* jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Schweizer Markt im Rahmen einer Geschäftstätigkeit;
 - b. *Inverkehrbringen:* die erstmalige Bereitstellung eines Produkts auf dem Schweizer Markt;
-- c. *Wirtschaftsakteurin:*die Herstellerin, die Bevollmächtigte, die Importeurin und die Händlerin.
+- b<sup>bis</sup>.[^5] *Herstellerin:* jede natürliche oder juristische Person, die ein Produkt herstellt oder entwickeln oder herstellen lässt und dieses Produkt unter ihrem eigenen Namen oder ihrer eigenen Handelsmarke in Verkehr bringt;
+- b<sup>ter</sup>.[^6] *bevollmächtigte* *Person*: jede in der Schweiz niedergelassene natürliche oder juristische Person, die von einer Herstellerin schriftlich beauftragt wurde, in ihrem Namen bestimmte Aufgaben wahrzunehmen;
+- b<sup>quater</sup>.[^7] *Importeurin*: jede in der Schweiz niedergelassene natürliche oder juristische Person, die ein Produkt aus dem Ausland in Verkehr bringt;
+- b<sup>quinquies</sup>.[^8] *Händlerin*: jede natürliche oder juristische Person in der Lieferkette, die ein Produkt auf dem Markt bereitstellt, mit Ausnahme der Herstellerin oder der Importeurin;
+- b<sup>sexies</sup>.[^9] *Fulfilment-Dienstleisterin*: jede natürliche oder juristische Person, die im Rahmen einer Geschäftstätigkeit mindestens zwei der folgenden Dienstleistungen anbietet: Lagerhaltung, Verpackung, Adressierung und Versand von Produkten, ohne deren Eigentümerin zu sein; ausgenommen sind Postdienste nach Artikel 2 Buchstabe a des Postgesetzes vom 17. Dezember 2010[^10] und alle sonstigen Warenverkehrsdienstleistungen;
+- b<sup>septies</sup>.[^11] *Anbieterin von Dienstleistungen der Informationsgesellschaft*: jede natürliche oder juristische Person, die, in der Regel gegen Entgelt, über das Internet und auf individuelle Anforderung einer Empfängerin eine Dienstleistung erbringt;
+- c.[^12] Wirtschaftsakteurin*:*die Herstellerin, die bevollmächtigte Person, die Importeurin, die Händlerin und die Fulfilment-Dienstleisterin.
 
 <sup>2</sup> Dem Bereitstellen auf dem Schweizer Markt gleichgestellt ist die Inbetriebnahme von Produkten zu gewerblichen Zwecken im eigenen Betrieb, falls zuvor keine Bereitstellung auf dem Markt stattgefunden hat.
 
-<sup>3</sup> Im Übrigen gelten die Begriffe nach Artikel 2 und dem darin genannten Anhang I der EU-Ex-Geräte-Richtlinie[^5]. Anstelle der in Artikel 2 Ziffern 18–20 der EU-Ex-Geräte-Richtlinie genannten Begriffe gelten die entsprechenden Begriffe der Gesetzgebung über die Produktesicherheit und die Akkreditierung. Zudem gelten die Ausdrucksentsprechungen nach dem Anhang.
+<sup>3</sup> Im Übrigen gelten die Begriffe nach Artikel 2 und dem darin genannten Anhang I der EU-Ex-Geräte-Richtlinie[^13]. Anstelle der in Artikel 2 Ziffern 18–20 der EU-Ex-Geräte-Richtlinie genannten Begriffe gelten die entsprechenden Begriffe der Gesetzgebung über die Produktesicherheit und die Akkreditierung. Zudem gelten die Ausdrucksentsprechungen nach dem Anhang.
 
 ###### Art. 3 Sicherheit
 
@@ -60,7 +66,7 @@ Produkte dürfen bei ordnungsgemässer Installation und Wartung sowie bei bestim
 
 ###### Art. 4 Pflichten
 
-<sup>1</sup> Die Pflichten der Wirtschaftsakteurinnen richten sich nach den Artikeln 6–9 sowie den darin genannten Anhängen II–IX der EU-Ex-Geräte-Richtlinie[^6], soweit sich diese nicht aus der vorliegenden Verordnung ergeben. Die nach diesen Artikeln zuständigen Behörden sind die Vollzugsorgane nach Artikel 17 Absatz 2.
+<sup>1</sup> Die Pflichten der Wirtschaftsakteurinnen richten sich nach den Artikeln 6–9 sowie den darin genannten Anhängen II–IX der EU-Ex-Geräte-Richtlinie[^14], soweit sich diese nicht aus der vorliegenden Verordnung ergeben. Die nach diesen Artikeln zuständigen Behörden sind die Vollzugsorgane nach Artikel 17 Absatz 2.
 
 <sup>2</sup> Die Pflicht, die CE-Kennzeichnung anzubringen, gilt nicht. Soweit die CE-Kennzeichnung in Übereinstimmung mit den Vorschriften der EU bereits angebracht ist, kann sie belassen werden.
 
@@ -73,7 +79,7 @@ Eine Importeurin oder eine Händlerin gilt als Herstellerin im Sinne dieser Vero
 
 ###### Art. 5 Grundlegende Anforderungen
 
-<sup>1</sup> Produkte dürfen nur auf dem Markt bereitgestellt werden, wenn sie den grundlegenden Anforderungen nach Anhang II der EU-Ex-Geräte-Richtlinie[^7] entsprechen. Für die Bestimmung der Gerätegruppen und Gerätekategorien gilt Anhang I dieser Richtlinie.
+<sup>1</sup> Produkte dürfen nur auf dem Markt bereitgestellt werden, wenn sie den grundlegenden Anforderungen nach Anhang II der EU-Ex-Geräte-Richtlinie[^15] entsprechen. Für die Bestimmung der Gerätegruppen und Gerätekategorien gilt Anhang I dieser Richtlinie.
 
 <sup>2</sup>
 
@@ -83,17 +89,26 @@ Auf dem Produkt oder, wenn dies nicht möglich ist, auf der Verpackung oder in d
 - b. Name, Handelsname oder die eingetragene Handelsmarke der Herstellerin und gegebenenfalls der Importeurin;
 - c. die Kontaktadresse der Person nach Buchstabe b.
 
+<sup>2bis</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so müssen auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in den beigefügten Unterlagen zusätzlich der Name, der Handelsname oder die eingetragene Handelsmarke sowie die Kontaktadresse der Fulfilment-Dienstleisterin angebracht werden.[^16]
+
 <sup>3</sup> Für Produkte, die keine Komponenten sind, müssen an der gleichen Stelle die weiteren Kennzeichnungen und Informationen nach Anhang II Nummer 1.0.5 der EU-Ex-Geräte-Richtlinie angebracht werden.
 
 ###### Art. 6 Technische Normen
 
-<sup>1</sup> Die Bezeichnung der technischen Normen[^8], die geeignet sind, die grundlegenden Anforderungen zu konkretisieren, richtet sich nach Artikel 6 des PrSG.
+<sup>1</sup> Die Bezeichnung der technischen Normen[^17], die geeignet sind, die grundlegenden Anforderungen zu konkretisieren, richtet sich nach Artikel 6 des PrSG.
 
 <sup>2</sup> Das Bundesamt für Energie (BFE) ist im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO) zuständig für die Bezeichnung der Normen.
 
 ###### Art. 7 Konformitätserklärung
 
 <sup>1</sup> Wer als Wirtschaftsakteurin ein Produkt nach Artikel 1 auf dem Markt bereitstellt, muss eine Konformitätserklärung vorlegen können, aus der hervorgeht, dass das Produkt den grundlegenden Anforderungen entspricht und die Konformitätsbewertungsverfahren nach Artikel 12 durchgeführt worden sind.
+
+<sup>1bis</sup>
+
+Die Fulfilment-Dienstleisterin unterliegt der Pflicht nach Absatz 1, wenn:
+
+- a. die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet hat; und
+- b. es keine Importeurin gibt.[^18]
 
 <sup>2</sup> Fällt das Produkt unter mehrere Regelungen, die eine Konformitätserklärung verlangen, so ist eine einzige Erklärung auszustellen. Diese muss alle massgebenden Informationen zu den betreffenden Regelungen enthalten.
 
@@ -108,7 +123,9 @@ Die Konformitätserklärung muss in einer schweizerischen Amtssprache oder in En
 - e. gegebenenfalls Namen und Adresse der Prüf- und Konformitätsbewertungsstelle (notifizierte Stelle), mit Angabe der von ihr ausgeführten Bewertung und der von ihr ausgestellten Bescheinigung;
 - f. Namen und Adresse der Person, welche die Konformitätserklärung für die Herstellerin oder ihre in der Schweiz niedergelassene Vertretung unterzeichnet.
 
-<sup>4</sup> Für Komponenten nach Artikel 2 Nummer 3 der EU-Ex-Geräte-Richtlinie[^9] genügt eine schriftliche Konformitätsbescheinigung der Herstellerin. Darin muss dargelegt werden, dass die Komponenten den Vorschriften dieser Verordnung entsprechen. Ferner müssen die Merkmale der Komponenten sowie die Bedingungen für den Einbau angegeben werden, die dazu beitragen, dass die entsprechenden Geräte oder Schutzsysteme die grundlegenden Anforderungen erfüllen.
+<sup>3bis</sup> Sie muss laufend aktuell gehalten werden.[^19]
+
+<sup>4</sup> Für Komponenten nach Artikel 2 Nummer 3 der EU-Ex-Geräte-Richtlinie[^20] genügt eine schriftliche Konformitätsbescheinigung der Herstellerin. Darin muss dargelegt werden, dass die Komponenten den Vorschriften dieser Verordnung entsprechen. Ferner müssen die Merkmale der Komponenten sowie die Bedingungen für den Einbau angegeben werden, die dazu beitragen, dass die entsprechenden Geräte oder Schutzsysteme die grundlegenden Anforderungen erfüllen.
 
 ###### Art. 8 Aufbewahrung der Konformitätserklärung <br>und der Konformitätsbescheinigung
 
@@ -121,6 +138,13 @@ Die Konformitätserklärung bzw. die Konformitätsbescheinigung der Herstellerin
 <sup>2</sup> Werden diese Normen nicht oder nur teilweise angewandt, so muss die Wirtschaftsakteurin nachweisen können, dass die grundlegenden Anforderungen auf andere Weise erfüllt werden.
 
 <sup>3</sup> Sie muss technische Unterlagen zur Verfügung halten, die es den Vollzugsorganen nach Artikel 17 erlauben, die Einhaltung der grundlegenden Anforderungen zu überprüfen.
+
+<sup>4</sup>
+
+Die Fulfilment-Dienstleisterin unterliegt der Pflicht nach Absatz 3, wenn:
+
+- a. die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet hat; und
+- b. es keine Importeurin gibt.[^21]
 
 ###### Art. 10 Dem Produkt beizulegende Informationen
 
@@ -160,10 +184,10 @@ Die technischen Unterlagen müssen in einer schweizerischen Amtssprache oder in 
 
 Die Konformitätsbewertungsverfahren werden für Geräte und, soweit notwendig, für Vorrichtungen nach Artikel 1 Absatz 1 Buchstabe b wie folgt durchgeführt:
 
-- a. Für die Gerätekategorie M 1 und 1 der Gerätegruppen I und II ist die Baumusterprüfung gemäss Anhang III der EU-Ex-Geräte-Richtlinie[^10] anzuwenden und entweder das Verfahren nach Anhang IV oder das Verfahren nach Anhang V dieser Richtlinie.
+- a. Für die Gerätekategorie M 1 und 1 der Gerätegruppen I und II ist die Baumusterprüfung gemäss Anhang III der EU-Ex-Geräte-Richtlinie[^22] anzuwenden und entweder das Verfahren nach Anhang IV oder das Verfahren nach Anhang V dieser Richtlinie.
 - b.
   Für die Gerätekategorie M 2 und 2 der Gerätegruppen I und II ist wie folgt vorzugehen:
-  - 1.[^11] Für Motoren mit innerer Verbrennung und für elektrische Geräte dieser Kategorien und Gruppen ist die Baumusterprüfung gemäss Anhang III der EU-Ex-Geräte-Richtlinie und entweder das Verfahren nach Anhang VI oder das Verfahren nach Anhang VII dieser Richtlinie anzuwenden.
+  - 1.[^23] Für Motoren mit innerer Verbrennung und für elektrische Geräte dieser Kategorien und Gruppen ist die Baumusterprüfung gemäss Anhang III der EU-Ex-Geräte-Richtlinie und entweder das Verfahren nach Anhang VI oder das Verfahren nach Anhang VII dieser Richtlinie anzuwenden.
   - 2. Für die übrigen Geräte dieser Kategorien und Gruppen ist die interne Fertigungskontrolle gemäss Anhang VIII der EU-Ex-Geräte-Richtlinie anzuwenden. Die technischen Unterlagen gemäss Anhang VIII Ziffer 2 der EU-Ex-Geräte-Richtlinie sind einer notifizierten Stelle zu übermitteln, die den Erhalt dieser Unterlagen unverzüglich bestätigt und sie aufbewahrt.
 - c. Für die Gerätekategorie 3 der Gerätegruppe II ist die interne Fertigungskontrolle gemäss Anhang VIII der EU-Ex-Geräte-Richtlinie anzuwenden.
 
@@ -185,7 +209,7 @@ Anstelle der Konformitätserklärung muss die Herstellerin eine schriftliche Kon
 
 - a. die Erklärung, dass die betreffende Komponente mit den Bestimmungen dieser Verordnung konform ist;
 - b. die Beschreibung der Merkmale dieser Komponenten;
-- c. die Bedingungen für ihren Einbau in Geräte und Schutzsysteme, die dazu beitragen, dass die für fertiggestellte Geräte und Schutzsysteme geltenden wesentlichen Gesundheits- und Sicherheitsanforderungen gemäss Anhang II der EU-Ex-Geräte-Richtlinie[^12] erfüllt werden.
+- c. die Bedingungen für ihren Einbau in Geräte und Schutzsysteme, die dazu beitragen, dass die für fertiggestellte Geräte und Schutzsysteme geltenden wesentlichen Gesundheits- und Sicherheitsanforderungen gemäss Anhang II der EU-Ex-Geräte-Richtlinie[^24] erfüllt werden.
 
 ###### Art. 14 Prüf- und Konformitätsbewertungsstellen
 
@@ -193,7 +217,7 @@ Anstelle der Konformitätserklärung muss die Herstellerin eine schriftliche Kon
 
 Prüf- oder Konformitätsbewertungsstellen, die Berichte oder Bescheinigungen aufgrund der Verfahren nach den Artikeln 12 und 13 ausstellen, müssen:
 
-- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^13] akkreditiert sein;
+- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^25] akkreditiert sein;
 - b. von der Schweiz im Rahmen von internationalen Übereinkommen anerkannt sein; oder
 - c. durch das Bundesrecht anderweitig ermächtigt sein.
 
@@ -229,11 +253,15 @@ Produkte, welche die Voraussetzungen für die Bereitstellung auf dem Markt nicht
 Vollzugsorgane sind:
 
 - a. für Produkte mit elektrischen Zündquellen sowie für elektrische Installationen in explosionsgefährdeten Bereichen: die Kontrollstelle nach Artikel 21 EleG;
-- b. für die übrigen Produkte: die Organe nach Artikel 20 der Verordnung vom 19. Mai 2010[^14] über die Produktesicherheit (PrSV).
+- b. für die übrigen Produkte: die Organe nach Artikel 20 der Verordnung vom 19. Mai 2010[^26] über die Produktesicherheit (PrSV).
 
-<sup>3</sup> Sie können von der Zollverwaltung für eine festgesetzte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
+<sup>3</sup> Sie können vom Bundesamt für Zoll und Grenzsicherheit[^27] für eine festgesetzte Dauer Meldungen über die Einfuhr genau bezeichneter Produkte verlangen.
 
 <sup>4</sup> Die Wirtschaftsakteurinnen sind verpflichtet, den Vollzugsorganen alle für den Vollzug der Marktüberwachung notwendigen Informationen innert einer von diesen festgesetzten Frist zur Verfügung zu stellen. Insbesondere sind sie verpflichtet auf Verlangen die Wirtschaftsakteurinnen zu nennen, von denen sie ein Produkt bezogen oder an die sie ein Produkt abgegeben haben.
+
+<sup>5</sup> Die Wirtschaftsakteurinnen sind verpflichtet, bei der Umsetzung von Massnahmen zur Vermeidung oder Minderung von Risiken im Zusammenhang mit Produkten, die von ihnen auf dem Markt bereitgestellt wurden, mit den Vollzugsorganen zusammenzuarbeiten. Diese Pflicht gilt auch für die bevollmächtigte Person für die Produkte, die von ihrem Auftrag erfasst werden.[^28]
+
+<sup>6</sup> Die Anbieterinnen von Dienstleistungen der Informationsgesellschaft sind auf Verlangen eines Vollzugsorgans verpflichtet, bei der Umsetzung von Massnahmen zur Vermeidung oder Minderung von Risiken im Zusammenhang mit Produkten, die über ihre Dienste online zum Verkauf angeboten wurden oder werden, mit dem Vollzugsorgan zusammenzuarbeiten.[^29]
 
 ###### Art. 18 Marktbeobachtung durch die Wirtschaftsakteurinnen
 
@@ -242,6 +270,8 @@ Vollzugsorgane sind:
 <sup>2</sup> Sie erheben gegebenenfalls zu diesem Zweck Stichproben, verfolgen begründete Hinweise, wonach ein Produkt den Vorschriften nicht entspricht und dokumentieren diese zuhanden der Vollzugsorgane und der übrigen Wirtschaftsakteurinnen.
 
 <sup>3</sup> Stellen sie fest, dass ein Produkt den Vorschriften nicht entspricht, so treffen sie die notwendigen Massnahmen und informieren, soweit aufgrund der Risiken notwendig, unverzüglich die Vollzugsorgane über die festgestellten Mängel und die getroffenen Massnahmen.
+
+<sup>4</sup> Hat die Herstellerin weder eine Niederlassung in der Schweiz noch eine bevollmächtigte Person bezeichnet und gibt es keine Importeurin, so informiert die Fulfilment-Dienstleisterin, sofern dies aufgrund der Risiken notwendig ist, unverzüglich das Vollzugsorgan über die festgestellten Mängel und die getroffenen Massnahmen.[^30]
 
 ###### Art. 19 Befugnisse der Vollzugsorgane
 
@@ -266,9 +296,21 @@ Im Rahmen der Marktüberwachung sind die Vollzugsorgane befugt:
 
 <sup>4</sup> Sie trägt zudem die Kosten der Prüfung nach Absatz 1 Buchstaben c, wenn die Unterlagen nicht fristgerecht oder unvollständig eingereicht wurden oder die Prüfung ergibt, dass das Produkt den Anforderungen nicht entspricht.
 
+<sup>5</sup> Sofern es keine anderen Möglichkeiten zur Beseitigung eines ernsten Risikos gibt, ist das Vollzugsorgan zudem befugt, gegenüber der Wirtschaftsakteurin oder der Anbieterin von Dienstleistungen der Informationsgesellschaft die Entfernung von Inhalten zu einem Produkt von einer Online-Schnittstelle anzuordnen.[^31]
+
 ###### Art. 20 Massnahmen
 
 <sup>1</sup> Ergibt die Kontrolle oder die Überprüfung, dass Vorschriften dieser Verordnung verletzt sind, so verfügen die Vollzugsorgane Massnahmen nach Artikel 10 Absätze 2–5 PrSG.
+
+<sup>1bis</sup>
+
+Die Vollzugsorgane können die Bevölkerung über die technische Nichtkonformität eines Produkts informieren, insbesondere wenn es nicht möglich ist, alle Wirtschaftsakteurinnen zu identifizieren oder wenn diese zu zahlreich sind. Sie können insbesondere folgende Informationen veröffentlichen:
+
+- a. die Informationen, die dessen Identifizierung erlauben, insbesondere Herstellerin, Marke und Typ;
+- b. den bestimmungsgemässen Gebrauch des Produkts;
+- c. Fotografien des Produkts und von dessen Verpackung;
+- d. das Datum der Verfügung betreffend Nichtkonformität;
+- e. die getroffenen Massnahmen.[^32]
 
 <sup>2</sup>
 
@@ -278,6 +320,8 @@ Die Vollzugsorgane erheben eine Gebühr und auferlegen den Betroffenen die erwac
 - b. Verfügungen im Zusammenhang mit der Kontrolle von Produkten zur Verwendung in explosionsgefährdeten Bereichen.
 
 <sup>3</sup> Die Vollzugsorgane sind zuständig für die Gewährung der internationalen Amtshilfe im Rahmen von Artikel 22 THG.
+
+<sup>4</sup> Sie können sich an internationalen Datenbanken für den Austausch von Informationen zwischen Marktüberwachungsbehörden beteiligen und darin Informationen gemäss Absatz 1<sup>bis</sup> erfassen.[^33]
 
 ###### Art. 21 Koordination
 
@@ -293,7 +337,7 @@ Der Rechtsschutz gegen Verfügungen der Vollzugsorgane nach Artikel 17 Absatz 2 
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 2. März 1998[^15] über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen wird aufgehoben.
+Die Verordnung vom 2. März 1998[^34] über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmung
 
@@ -363,14 +407,33 @@ Für die korrekte Auslegung der EU Ex-Geräte-Richtlinie auf die in dieser Veror
 [^2]: SR 930.11
 [^3]: SR 946.51
 [^4]: Richtlinie 2014/34/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten für Geräte und Schutzsysteme zur bestimmungsgemässen Verwendung in explosionsgefährdeten Bereichen (Neufassung), Fassung gemäss ABl. L 96 vom 29.03.2014, S. 309.
-[^5]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^6]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^7]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^8]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^9]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^10]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^11]: Die Berichtigung vom 14. Febr. 2017 betrifft nur den italienischen Text (AS 2017 559).
-[^12]: Siehe Fussnote zu Art. 1 Abs. 1.
-[^13]: SR 946.512
-[^14]: SR 930.111
-[^15]: [AS 1998 963, 2007 4477 Ziff. IV 26, 2010 2583 Anhang 4 Ziff. II 2 2749 Ziff. I 2, 2013 3509 Anhang Ziff. 4]
+[^5]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^6]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^7]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^8]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^9]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^10]: SR 783.0
+[^11]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^12]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^13]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^14]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^15]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^16]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^17]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^18]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^19]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^20]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^21]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^22]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^23]: Die Berichtigung vom 14. Febr. 2017 betrifft nur den italienischen Text (AS 2017 559).
+[^24]: Siehe Fussnote zu Art. 1 Abs. 1.
+[^25]: SR 946.512
+[^26]: SR 930.111
+[^27]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^28]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^29]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^30]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^31]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^32]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^33]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 823).
+[^34]: [AS 1998 963, 2007 4477 Ziff. IV 26, 2010 2583 Anhang 4 Ziff. II 2 2749 Ziff. I 2, 2013 3509 Anhang Ziff. 4]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/19"
 title: "Ordinanza del 25 novembre 2015 sugli apparecchi e i sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (OASAE)"
 short: "OASAE"
 lang: "it"
-version: "2017-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20170214/it/xml/fedlex-data-admin-ch-eli-cc-2016-19-20170214-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-19-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli apparecchi e i sistemi di protezione<br>destinati a essere ut
 
 (OASAE)
 
-del 25 novembre 2015 (Stato 14 febbraio 2017)
+del 25 novembre 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -46,11 +46,17 @@ Nella presente ordinanza si intende per:
 
 - a. *messa a disposizione sul mercato*: la fornitura di un prodotto per la distribuzione, il consumo o l’uso sul mercato svizzero nel corso di un’attività commerciale, a titolo oneroso o gratuito;
 - b. *immissione sul mercato*: la prima messa a disposizione sul mercato svizzero di un prodotto;
-- c. *operatore economico:*il fabbricante, il rappresentante autorizzato, l’importatore e il distributore.
+- b<sup>bis</sup>.[^5] *fabbricante*: ogni persona fisica o giuridica che produce un prodotto, o lo fa progettare o produrre, e lo immette in commercio con il proprio nome o marchio;
+- b<sup>ter</sup>.[^6] *rappresentante autorizzato*: ogni persona fisica o giuridica domiciliata in Svizzera che ha ricevuto da un fabbricante un mandato scritto che la autorizza ad agire per suo conto in relazione a determinati compiti;
+- b<sup>quater</sup>.[^7] *importatore*: ogni persona fisica o giuridica domiciliata in Svizzera che immette in commercio un prodotto proveniente dall’estero;
+- b<sup>quinquies</sup>.[^8] *distributore*: ogni persona fisica o giuridica presente nella catena di fornitura, diversa dal fabbricante o dall’importatore, che mette un prodotto a disposizione sul mercato;
+- b<sup>sexies</sup>.[^9] *fornitore di servizi di logistica*: ogni persona fisica o giuridica che nel corso di un’attività commerciale fornisce almeno due dei seguenti servizi: immagazzinamento, imballaggio, indirizzamento e spedizione, senza essere proprietario dei prodotti interessati; sono esclusi i servizi postali di cui all’articolo 2 lettera a della legge del 17 dicembre 2010[^10] sulle poste e tutti gli altri servizi di trasporto merci;
+- b<sup>septies</sup>.[^11] *prestatore di servizi della società dell’informazione*: ogni persona fisica o giuridica che, normalmente dietro retribuzione, fornisce un servizio via Internet e a richiesta individuale di un destinatario di servizi;
+- c.[^12] *operatore economico*: il fabbricante, il rappresentante autorizzato, l’importatore, il distributore e il fornitore di servizi di logistica.
 
 <sup>2</sup> La messa in servizio di prodotti a scopi professionali nella propria impresa è equiparata alla messa a disposizione sul mercato in Svizzera se precedentemente non vi è stata alcuna messa a disposizione sul mercato.
 
-<sup>3</sup> Per il resto, si applicano le definizioni di cui all’articolo 2 e all’allegato I, in esso citato, della direttiva ATEX 2014/34/UE[^5]. Invece delle definizioni di cui all’articolo 2 numeri 18–20 della direttiva ATEX 2014/34/UE, si applicano le corrispondenti definizioni della legislazione in materia di sicurezza dei prodotti e di accreditamento. Inoltre si applicano le definizioni equivalenti di cui all’allegato della presente ordinanza.
+<sup>3</sup> Per il resto, si applicano le definizioni di cui all’articolo 2 e all’allegato I, in esso citato, della direttiva ATEX 2014/34/UE[^13]. Invece delle definizioni di cui all’articolo 2 numeri 18–20 della direttiva ATEX 2014/34/UE, si applicano le corrispondenti definizioni della legislazione in materia di sicurezza dei prodotti e di accreditamento. Inoltre si applicano le definizioni equivalenti di cui all’allegato della presente ordinanza.
 
 ###### Art. 3 Sicurezza
 
@@ -60,7 +66,7 @@ Se installati e ispezionati in modo corretto e utilizzati in modo conforme, i pr
 
 ###### Art. 4 Obblighi
 
-<sup>1</sup> Per gli obblighi degli operatori economici si applicano gli articoli 6–9 e gli allegati II-IX, in essi citati, della direttiva ATEX 2014/34/UE[^6], nella misura in cui tali obblighi non derivino già dalla presente ordinanza. Le autorità competenti ai sensi di questi articoli sono gli organi esecutivi di cui all’articolo 17 capoverso 2.
+<sup>1</sup> Per gli obblighi degli operatori economici si applicano gli articoli 6–9 e gli allegati II-IX, in essi citati, della direttiva ATEX 2014/34/UE[^14], nella misura in cui tali obblighi non derivino già dalla presente ordinanza. Le autorità competenti ai sensi di questi articoli sono gli organi esecutivi di cui all’articolo 17 capoverso 2.
 
 <sup>2</sup> L’obbligo di apporre la marcatura CE non si applica. Se è già stata apposta in conformità alle disposizioni dell’UE, la marcatura CE può essere mantenuta.
 
@@ -73,7 +79,7 @@ Un importatore o distributore è ritenuto un fabbricante ai fini della presente 
 
 ###### Art. 5 Requisiti essenziali
 
-<sup>1</sup> I prodotti possono essere messi a disposizione sul mercato solo se conformi ai requisiti essenziali ai sensi dell’allegato II della direttiva ATEX 2014/34/UE[^7]. Per determinare i gruppi e le categorie di apparecchi, si applica l’allegato I di tale direttiva.
+<sup>1</sup> I prodotti possono essere messi a disposizione sul mercato solo se conformi ai requisiti essenziali ai sensi dell’allegato II della direttiva ATEX 2014/34/UE[^15]. Per determinare i gruppi e le categorie di apparecchi, si applica l’allegato I di tale direttiva.
 
 <sup>2</sup>
 
@@ -83,17 +89,26 @@ Sui prodotti stessi o, se ciò non dovesse essere possibile, sugli imballaggi o 
 - b. nome, denominazione commerciale registrata o marchio registrato del fabbricante ed eventualmente dell’importatore;
 - c. indirizzo della persona di cui alla lettera b;
 
+<sup>2bis</sup> Se il fabbricante non ha designato né un domicilio in Svizzera né un rappresentante autorizzato e non vi è alcun importatore, sul prodotto o, qualora ciò risulti impossibile, sul suo imballaggio o sulla documentazione allegata devono essere indicati anche il nome, la denominazione commerciale o il marchio registrato e l’indirizzo di contatto del fornitore di servizi di logistica.[^16]
+
 <sup>3</sup> Per i prodotti che non sono componenti devono essere riportate, nei medesimi posti, le altre indicazioni e informazioni ai sensi dell’allegato II numero 1.0.5 della direttiva ATEX 2014/34/UE.
 
 ###### Art. 6 Norme tecniche
 
-<sup>1</sup> La designazione delle norme tecniche[^8] atte a concretizzare i requisiti essenziali è effettuata conformemente all’articolo 6 LSPro.
+<sup>1</sup> La designazione delle norme tecniche[^17] atte a concretizzare i requisiti essenziali è effettuata conformemente all’articolo 6 LSPro.
 
 <sup>2</sup> La designazione è di competenza dell’Ufficio federale dell’energia (UFE), d’intesa con la Segreteria di Stato dell’economia (SECO).
 
 ###### Art. 7 Dichiarazione di conformità
 
 <sup>1</sup> Chi, in qualità di operatore economico, mette a disposizione sul mercato un prodotto ai sensi dell’articolo 1 deve essere in grado di presentare una dichiarazione di conformità dalla quale risulti che il prodotto è conforme ai requisiti essenziali e che le procedure di valutazione della conformità ai sensi dell’articolo 12 sono state eseguite.
+
+<sup>1bis</sup>
+
+Il fornitore di servizi di logistica è soggetto all’obbligo di cui al capoverso 1 quando:
+
+- a. il fabbricante non ha designato né un domicilio in Svizzera né un rappresentante autorizzato; e
+- b. non vi è alcun importatore.[^18]
 
 <sup>2</sup> Se il prodotto a bassa tensione è assoggettato a diverse regolamentazioni che esigono una dichiarazione di conformità, deve essere rilasciata una sola dichiarazione. Essa deve contenere tutte le informazioni determinanti relative alle regolamentazioni interessate.
 
@@ -108,7 +123,9 @@ La dichiarazione di conformità deve essere redatta in una lingua ufficiale sviz
 - e. se del caso, nome e indirizzo dell’organo di controllo e di valutazione della conformità (organismo notificato), con indicazione della valutazione da esso effettuata e dell’attestato da esso emesso;
 - f. nome e indirizzo della persona che firma la dichiarazione di conformità per il fabbricante o per il suo rappresentante domiciliato in Svizzera.
 
-<sup>4</sup> Per i componenti ai sensi dell’articolo 2 numero 3 della direttiva ATEX 2014/34/UE[^9] è sufficiente un attestato scritto di conformità del fabbricante. Esso deve attestare che i componenti sono conformi alle prescrizioni della presente ordinanza. Deve inoltre indicare le caratteristiche dei componenti e le condizioni per il montaggio che permettono agli apparecchi o ai sistemi di protezione di soddisfare i requisiti essenziali.
+<sup>3bis</sup> Essa deve essere costantemente aggiornata.[^19]
+
+<sup>4</sup> Per i componenti ai sensi dell’articolo 2 numero 3 della direttiva ATEX 2014/34/UE[^20] è sufficiente un attestato scritto di conformità del fabbricante. Esso deve attestare che i componenti sono conformi alle prescrizioni della presente ordinanza. Deve inoltre indicare le caratteristiche dei componenti e le condizioni per il montaggio che permettono agli apparecchi o ai sistemi di protezione di soddisfare i requisiti essenziali.
 
 ###### Art. 8 Conservazione della dichiarazione di conformità e dell’attestato<br>di conformità
 
@@ -121,6 +138,13 @@ La dichiarazione di conformità o l’attestato di conformità del fabbricante d
 <sup>2</sup> Se tali norme non sono applicate o lo sono solo parzialmente, l’operatore economico deve poter provare che i requisiti essenziali sono adempiuti in altro modo.
 
 <sup>3</sup> L’operatore economico deve essere in grado di fornire la documentazione tecnica che permetta agli organi esecutivi ai sensi dell’articolo 17 di verificare la conformità con i requisiti essenziali.
+
+<sup>4</sup>
+
+Il fornitore di servizi di logistica è soggetto all’obbligo di cui al capoverso 3 quando:
+
+- a. il fabbricante non ha designato né un domicilio in Svizzera né un rappresentante autorizzato; e
+- b. non vi è alcun importatore.[^21]
 
 ###### Art. 10 Informazioni da allegare al prodotto
 
@@ -160,10 +184,10 @@ La documentazione tecnica deve essere redatta in una lingua ufficiale svizzera o
 
 Per valutare la conformità di apparecchi, compresi, se necessario, i dispositivi secondo l’articolo 1 capoverso 1 lettera b, si procede come segue:
 
-- a. per le categorie di apparecchi M 1 e 1 dei gruppi di apparecchi I e II, si applica la procedura di esame del tipo di cui all’allegato III della direttiva ATEX 2014/34/UE[^10], unitamente alla procedura di cui all’allegato IV o alla procedura di cui all’allegato V di tale direttiva;
+- a. per le categorie di apparecchi M 1 e 1 dei gruppi di apparecchi I e II, si applica la procedura di esame del tipo di cui all’allegato III della direttiva ATEX 2014/34/UE[^22], unitamente alla procedura di cui all’allegato IV o alla procedura di cui all’allegato V di tale direttiva;
 - b.
   per le categorie di apparecchi M 2 e 2 dei gruppi di apparecchi I e II si procede come segue:
-  - 1.[^11] in caso di motori a combustione interna e di apparecchi elettrici appartenenti ai suddetti gruppi e categorie, si applica la procedura di esame del tipo di cui all’allegato III della direttiva ATEX 2014/34/UE, unitamente alla procedura di cui all’allegato VI o alla procedura di cui all’allegato VII di tale direttiva;
+  - 1.[^23] in caso di motori a combustione interna e di apparecchi elettrici appartenenti ai suddetti gruppi e categorie, si applica la procedura di esame del tipo di cui all’allegato III della direttiva ATEX 2014/34/UE, unitamente alla procedura di cui all’allegato VI o alla procedura di cui all’allegato VII di tale direttiva;
   - 2. in caso di altri apparecchi appartenenti ai suddetti gruppi e categorie, si applica il controllo interno della produzione previsto dall’allegato VIII della direttiva ATEX 2014/34/UE. La documentazione tecnica indicata all’allegato VIII punto 2 della direttiva ATEX 2014/34/UE deve essere trasmessa a un organismo notificato, che ne accusa quanto prima ricevuta e la conserva;
 - c. per la categoria 3 del gruppo di apparecchi II, si applica il controllo interno della produzione di cui all’allegato VIII della direttiva ATEX 2014/34/UE.
 
@@ -185,7 +209,7 @@ Invece della dichiarazione di conformità, il fabbricante deve rilasciare un att
 
 - a. la dichiarazione che i componenti in questione sono conformi alle disposizioni della presente ordinanza;
 - b. la descrizione delle caratteristiche di tali componenti;
-- c. le modalità con cui devono essere incorporati in apparecchi o sistemi di protezione per contribuire al rispetto dei requisiti essenziali di salute e di sicurezza di cui all’allegato II della direttiva ATEX 2014/34/UE[^12].
+- c. le modalità con cui devono essere incorporati in apparecchi o sistemi di protezione per contribuire al rispetto dei requisiti essenziali di salute e di sicurezza di cui all’allegato II della direttiva ATEX 2014/34/UE[^24].
 
 ###### Art. 14 Organismi di controllo e di valutazione della conformità
 
@@ -193,7 +217,7 @@ Invece della dichiarazione di conformità, il fabbricante deve rilasciare un att
 
 Gli organismi di controllo e di valutazione della conformità che rilasciano rapporti o certificati ai sensi degli articoli 12 e 13 devono:
 
-- a. essere accreditati conformemente all’ordinanza del 17 giugno 1996[^13] sull’accreditamento e sulla designazione;
+- a. essere accreditati conformemente all’ordinanza del 17 giugno 1996[^25] sull’accreditamento e sulla designazione;
 - b. essere riconosciuti dalla Svizzera nell’ambito di convenzioni internazionali; oppure
 - c. essere autorizzati in altro modo dal diritto svizzero.
 
@@ -229,11 +253,15 @@ I prodotti che non adempiono i requisiti per la messa a disposizione sul mercato
 Gli organi esecutivi sono:
 
 - a. per prodotti con fonti di ignizione elettriche come pure per installazioni elettriche in atmosfera potenzialmente esplosiva, l’organo di controllo di cui all’articolo 21 LIE;
-- b. per gli altri prodotti, gli organi di cui all’articolo 20 dell’ordinanza del 19 maggio 2010[^14] sulla sicurezza dei prodotti (OSPr).
+- b. per gli altri prodotti, gli organi di cui all’articolo 20 dell’ordinanza del 19 maggio 2010[^26] sulla sicurezza dei prodotti (OSPr).
 
-<sup>3</sup> Per un periodo definito gli organi esecutivi possono richiedere all’Amministrazione delle dogane informazioni sull’importazione di prodotti designati con precisione.
+<sup>3</sup> Per un periodo definito gli organi esecutivi possono richiedere all’Ufficio federale della dogana e della sicurezza dei confini[^27] informazioni sull’importazione di prodotti designati con precisione.
 
 <sup>4</sup> Gli operatori economici sono tenuti a mettere a disposizione degli organi esecutivi, entro un termine utile, tutte le informazioni necessarie ai fini della sorveglianza del mercato. In particolare sono tenuti, su richiesta, a indicare gli operatori economici dai quali hanno ricevuto o ai quali hanno ceduto un prodotto.
+
+<sup>5</sup> Gli operatori economici sono tenuti a cooperare con gli organi esecutivi nell’adozione di misure volte a eliminare o ridurre i rischi connessi ai prodotti da essi messi a disposizione sul mercato. Tale obbligo vige anche per il rappresentante autorizzato per i prodotti oggetto del suo mandato.[^28]
+
+<sup>6</sup> Su richiesta di un organo esecutivo, i fornitori di servizi della società dell’informazione sono tenuti a cooperare con l’organo esecutivo nell’adozione di misure volte a eliminare o ridurre i rischi connessi ai prodotti messi in vendita online attraverso i loro servizi.[^29]
 
 ###### Art. 18 Monitoraggio del mercato da parte degli operatori economici
 
@@ -242,6 +270,8 @@ Gli organi esecutivi sono:
 <sup>2</sup> Effettuano a questo scopo controlli per campionatura, procedono a una verifica se vi sono indizi fondati di non conformità alle prescrizioni di prodotti e li documentano all’attenzione degli organi esecutivi e degli altri operatori economici.
 
 <sup>3</sup> Se constatano che un prodotto non è conforme alle prescrizioni, adottano le misure necessarie e, se risulta necessario in considerazione dei rischi, informano senza indugio gli organi esecutivi in merito alle carenze riscontrate e alle misure adottate.
+
+<sup>4</sup> Se il fabbricante non ha designato né un domicilio in Svizzera né un rappresentante autorizzato e non vi è alcun importatore, il fornitore di servizi di logistica informa senza indugio l’organo esecutivo in merito alle carenze riscontrate e alle misure adottate, se ciò risulta necessario in considerazione dei rischi.[^30]
 
 ###### Art. 19 Competenze degli organi esecutivi
 
@@ -264,9 +294,21 @@ Gli organi esecutivi sono:
 
 <sup>4</sup> L’operatore economico sostiene inoltre i costi della verifica di cui al capoverso 1 lettera c se la documentazione non è stata presentata entro il termine o risulta incompleta, oppure se dalla verifica risulta che il prodotto non è conforme ai requisiti.
 
+<sup>5</sup> In assenza di altri mezzi efficaci per eliminare un grave rischio, l’organo esecutivo ha anche la facoltà di ordinare all’operatore economico o al prestatore di servizi della società dell’informazione di rimuovere contenuti relativi a un prodotto da un’interfaccia online.[^31]
+
 ###### Art. 20 Misure
 
 <sup>1</sup> Se dal controllo o dalla verifica risulta che le prescrizioni della presente ordinanza sono state violate, gli organi esecutivi dispongono misure secondo l’articolo 10 capoversi 2–5 LSPro.
+
+<sup>1bis</sup>
+
+Gli organi esecutivi possono informare la popolazione della non conformità tecnica di un prodotto, in particolare se non è possibile identificare tutti gli operatori economici o se il numero di questi ultimi è troppo elevato. In particolare, possono pubblicare le informazioni seguenti:
+
+- a. le informazioni che ne permettono l’identificazione, in particolare il fabbricante, il marchio e il tipo;
+- b. l’utilizzo a cui è destinato il prodotto;
+- c. le fotografie del prodotto e del suo imballaggio;
+- d. la data della decisione di non conformità;
+- e. le misure adottate.[^32]
 
 <sup>2</sup>
 
@@ -276,6 +318,8 @@ Conformemente alle disposizioni del regolamento applicabile, gli organi esecutiv
 - b. le decisioni emanate nell’ambito del controllo di prodotti destinati a essere utilizzati in atmosfera potenzialmente esplosiva.
 
 <sup>3</sup> Gli organi esecutivi hanno la competenza di accordare assistenza amministrativa internazionale conformemente all’articolo 22 LOTC.
+
+<sup>4</sup> Possono partecipare a banche dati internazionali per lo scambio di informazioni tra autorità di sorveglianza del mercato e registrarvi informazioni di cui al capoverso 1<sup>bis</sup>. [^33]
 
 ###### Art. 21 Coordinamento
 
@@ -291,7 +335,7 @@ La tutela giurisdizionale contro le decisioni degli organi esecutivi secondo l�
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 marzo 1998[^15] sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi è abrogata.
+L’ordinanza del 2 marzo 1998[^34] sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi è abrogata.
 
 ###### Art. 24 Disposizioni transitorie
 
@@ -361,14 +405,33 @@ Ai fini della corretta interpretazione della direttiva ATEX 2014/34/UE alla qual
 [^2]: RS 930.11
 [^3]: RS 946.51
 [^4]: Direttiva 2014/34/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative agli apparecchi e sistemi di protezione destinati a essere utilizzati in atmosfera potenzialmente esplosiva (rifusione), testo secondo GU L 96 del 29.3.2014, pag. 309.
-[^5]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
-[^6]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
-[^7]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
-[^8]: L’elenco dei titoli di tali norme e il loro testo possono essere ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^9]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
-[^10]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
-[^11]: Correzione del 14 feb. 2017 (RU 2017 559).
-[^12]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
-[^13]: RS 946.512
-[^14]: RS 930.111
-[^15]: [RU 1998 963, 2007 4477 n. IV 26, 2010 2583 all. 4 n. II 2 2749 n. I 2, 2013 3509 all. n. 4]
+[^5]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^6]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^7]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^8]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^9]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^10]: RS 783.0
+[^11]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^12]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^13]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
+[^14]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
+[^15]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
+[^16]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^17]: L’elenco dei titoli di tali norme e il loro testo possono essere ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^18]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^19]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^20]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
+[^21]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^22]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
+[^23]: Correzione del 14 feb. 2017 (RU 2017 559).
+[^24]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1.
+[^25]: RS 946.512
+[^26]: RS 930.111
+[^27]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^28]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^29]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^30]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^31]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^32]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^33]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 823).
+[^34]: [RU 1998 963, 2007 4477 n. IV 26, 2010 2583 all. 4 n. II 2 2749 n. I 2, 2013 3509 all. n. 4]
