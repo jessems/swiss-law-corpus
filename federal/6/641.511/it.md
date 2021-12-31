@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058"
 title: "Ordinanza del 20 novembre 1996 sull'imposizione degli autoveicoli (OIAut)"
 short: "OIAut"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20070501/it/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20070501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposizione degli autoveicoli
 
 (OIAut)
 
-del 20 novembre 1996 (Stato 1° maggio 2007)
+del 20 novembre 1996 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -106,7 +106,7 @@ Il credito fiscale sorge nel momento in cui:
 
 ###### Art. 7 Tasse
 
-La riscossione di tasse è disciplinata dall’appendice all’ordinanza del 22 agosto 1984[^8] sulle tasse dell’amministrazione delle dogane (tariffa delle tasse).
+La riscossione di tasse è disciplinata dall’appendice all’ordinanza del 22 agosto 1984[^8] sulle tasse dell’Amministrazione federale delle dogane (tariffa delle tasse).
 
 ###### Art. 8 Disposizioni transitorie
 
@@ -131,41 +131,16 @@ Sono abrogati:
 - a. il decreto del Consiglio federale del 18 novembre 1952[^9] concernente il montaggio delle automobili;
 - b. il decreto del Consiglio federale del 16 luglio 1929[^10] concernente lo sdoganamento di ambulanze e veicoli affini all’aliquota più bassa.
 
-## 2. L’ordinanza del 27 giugno 1995[^11] sulle aliquote di dazio per le merci<br>nel traffico con gli Stati con cui esistono accordi di libero scambio<br>(escluse l’AELS e la CE) è modificata come segue:
-
-Appendice 2...
-
-## 3. L’ordinanza del 18 ottobre 1989[^12] sulle aliquote di dazio per le merci nel traffico con l’AELS e la CE è modificata come segue:
-
-Appendice 1...
-
-## 4. L’ordinanza del 20 novembre 1959[^13] sull’assicurazione dei veicoli è<br>modificata come segue:
-
-Art. 24 cpv. 5...
-
-## 5. L’ordinanza del 27 ottobre 1976[^14] sull’ammissione alla circolazione<br>di persone e veicoli è modificata come segue:
-
-Art. 2 cpv. 2 terzo, quarto e sesto trattino...
-
-Art. 71 cpv. 1...
-
-Art. 74 cpv. 1...
-
-Art. 76...
-
-Art. 122...
+### 2. a 5.[^11] ...
 
 [^1]: RS 641.51
 [^2]: RS 741.41
 [^3]: RS 631.0
-[^4]: Nuovo testo giusta il n. 28 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+[^4]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^5]: RS 631.0
-[^6]: Nuovo testo giusta il n. 28 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^7]: Nuovo testo giusta il n. 28 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
-[^8]: [RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli emolumenti dell’Amministrazione federale delle dogane (RS 631.035).
+[^6]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^7]: Nuovo testo giusta l’all. 4 n. 28 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^8]: [RU 1984 960, 2003 1126. RU 2007 1691]. Vedi ora l’O del 4 apr. 2007 sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini (RS 631.035).
 [^9]: [RU 1952 929, 1959 1690, 1974 894, 1987 2346]
 [^10]: Non pubblicato nella RU.
-[^11]: RS 632.319. La modifica qui appresso é inserita nell’O menzionata.
-[^12]: RS 632.421.0. La modifica qui appresso é inserita nell’O menzionata.
-[^13]: RS 741.31. Le modifiche qui appresso sono inserite nell’O menzionata.
-[^14]: RS 741.51. Le modifiche qui appresso sono inserite nell’O menzionata.
+[^11]: Le mod. possono essere consultate alla RU 1996 3058.

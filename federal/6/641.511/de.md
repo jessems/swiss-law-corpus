@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058"
 title: "Automobilsteuerverordnung vom 20. November 1996 (AStV)"
 short: "AStV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20070501/de/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20070501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Automobilsteuerverordnung
 
 (AStV)
 
-vom 20. November 1996 (Stand am 1. Mai 2007)
+vom 20. November 1996 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -131,49 +131,16 @@ Die folgenden Bundesratsbeschlüsse werden aufgehoben:
 - a. Bundesratsbeschluss vom 18. November 1952[^9] betreffend die Automobilmontage;
 - b. Bundesratsbeschluss vom 16. Juli 1929[^10] betreffend die Verzollung von Krankenautomobilen und dergleichen Fahrzeuge zum niedrigsten Zollansatz.
 
-## 2. Die Verordnung vom 27. Juni 1995[^11] über die Zollansätze für Waren<br>im Verkehr mit Staaten, mit denen Freihandelsabkommen<br>bestehen (ausgenommen EG und EFTA) wird wie folgt geändert:
-
-Anhang 2...[^12]
-
-## 3. Die Freihandelsverordnung vom 18. Oktober 1989[^13]<br>wird wie folgt geändert:
-
-Anhang 1...[^14]
-
-## 4. Die Verkehrsversicherungsverordnung vom 20. November 1959[^15] wird wie folgt geändert:
-
-Art. 24 Abs. 5...[^16]
-
-## 5. Die Verordnung vom 27. Oktober 1976[^17] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr<br>wird wie folgt geändert:
-
-Art. 2 Abs. 2 dritter, vierter und sechster Strich...[^18]
-
-Art. 71 Abs. 1...[^19]
-
-Art. 74 Abs. 1...[^20]
-
-Art. 76...[^21]
-
-Art. 122...[^22]
+## 2.–5. …[^11]
 
 [^1]: SR 641.51
 [^2]: SR 741.41
 [^3]: SR 631.0
-[^4]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
+[^4]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^5]: SR 631.0
-[^6]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^7]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (SR 631.01).
-[^8]: [AS 1984 960, 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007 (SR 631.035).
+[^6]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^7]: Fassung gemäss Anhang 4 Ziff. 28 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^8]: [AS 1984 960; 2003 1126. AS 2007 1691 Art. 6]. Siehe heute: die V vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit (SR 631.035).
 [^9]: [AS 1952 913, 1959 1637, 1974 894, 1987 2346]
 [^10]: In der AS nicht veröffentlicht.
-[^11]: SR 632.319
-[^12]: Text eingefügt in der genannten V.
-[^13]: SR 632.421.0
-[^14]: Text eingefügt in der genannten V.
-[^15]: SR 741.31
-[^16]: Text eingefügt in der genannten V.
-[^17]: SR 741.51
-[^18]: Text eingefügt in der genannten V.
-[^19]: Text eingefügt in der genannten V.
-[^20]: Text eingefügt in der genannten V.
-[^21]: Text eingefügt in der genannten V.
-[^22]: Text eingefügt in der genannten V.
+[^11]: Die Änderungen können unter AS 1996 3058 konsultiert werden.
