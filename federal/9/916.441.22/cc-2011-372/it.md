@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Ordinanza del 25 maggio 2011 concernente i sottoprodotti di origine animale (OSOAn)"
 short: "OSOAn"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2011-372-20210501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-372-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i sottoprodotti di origine animale
 
 (OSOAn)**[^1]**
 
-del 25 maggio 2011 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
+del 25 maggio 2011 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -555,7 +555,7 @@ I sottoprodotti di origine animale della categoria 3 possono essere utilizzati p
 
 <sup>1</sup> Chi fabbrica o trasforma a titolo professionale prodotti di origine animale è tenuto ad eliminare o a fare eliminare i sottoprodotti che risultano da tale attività.
 
-<sup>2</sup> Chi svolge attività di macellazione o di trasformazione delle carni e affida a terzi l’eliminazione dei sottoprodotti di origine animale è tenuto a dimostrare al Cantone, presentando accordi scritti, che l’eliminazione è garantita per almeno due anni. Gli accordi devono specificare le quantità e le condizioni di recesso.
+<sup>2</sup> Chi svolge attività di macellazione o di trasformazione delle carni e affida a terzi l’eliminazione dei sottoprodotti di origine animale è tenuto a dimostrare al Cantone, presentando accordi scritti, che l’eliminazione è garantita per almeno due anni. Gli accordi devono specificare le quantità e le condizioni di recesso. Il Cantone registra la prova nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione ai sensi dell’ordinanza del 6 giugno 2014[^89] concernente i sistemi dʼinformazione per il servizio veterinario pubblico.[^90]
 
 <sup>3</sup> Gli altri proprietari di sottoprodotti di origine animale devono consegnare questi ultimi al centro di raccolta designato dal Cantone qualora non siano in grado di provvedere alla loro eliminazione.
 
@@ -582,13 +582,13 @@ Ogni Cantone provvede affinché:
 
 <sup>1</sup> Chi esporta sottoprodotti di origine animale deve essere in grado di eliminarli anche in Svizzera, in un impianto autorizzato all’eliminazione di sottoprodotti di origine animale della categoria corrispondente, se il Paese di destinazione ne limita o vieta l’importazione. Sono fatte salve le convenzioni internazionali concernenti l’eliminazione transfrontaliera dei rifiuti.
 
-<sup>2</sup> È necessario provare mediante una garanzia scritta di presa a carico che, in caso di restrizioni all’importazione, i sottoprodotti di origine animale possono essere eliminati in Svizzera. Una garanzia di presa a carico può essere rilasciata solo e fintanto che l’impianto dispone di riserve di capacità. Queste ultime corrispondono alla differenza tra la capacità di trasformazione stabilita nell’autorizzazione per l’impianto e la quantità totale annua eliminata.[^89]
+<sup>2</sup> È necessario provare mediante una garanzia scritta di presa a carico che, in caso di restrizioni all’importazione, i sottoprodotti di origine animale possono essere eliminati in Svizzera. Una garanzia di presa a carico può essere rilasciata solo e fintanto che l’impianto dispone di riserve di capacità. Queste ultime corrispondono alla differenza tra la capacità di trasformazione stabilita nell’autorizzazione per l’impianto e la quantità totale annua eliminata.[^91]
 
-<sup>3</sup> La garanzia di presa a carico non è necessaria se i sottoprodotti di origine animale esportati sono pelli e pelame, resti alimentari, prodotti di cui all’articolo 7 lettera d oppure prodotti derivati immagazzinabili a temperatura ambiente, o se si tratta di una quantità annua totale inferiore a 1000 kg.[^90]
+<sup>3</sup> La garanzia di presa a carico non è necessaria se i sottoprodotti di origine animale esportati sono pelli e pelame, resti alimentari, prodotti di cui all’articolo 7 lettera d oppure prodotti derivati immagazzinabili a temperatura ambiente, o se si tratta di una quantità annua totale inferiore a 1000 kg.[^92]
 
 <sup>4</sup> La quantità di sottoprodotti di origine animale esportati deve essere notificata mensilmente all’USAV.
 
-<sup>5</sup> Per il resto l’esportazione di sottoprodotti di origine animale è disciplinata dall’articolo 27 capoverso 1 dell’ordinanza del 18 novembre 2015[^91] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia e dall’articolo 52 capoverso 1 dell’ordinanza del 18 novembre 2015[^92] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.[^93]
+<sup>5</sup> Per il resto l’esportazione di sottoprodotti di origine animale è disciplinata dall’articolo 27 capoverso 1 dell’ordinanza del 18 novembre 2015[^93] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia e dall’articolo 52 capoverso 1 dell’ordinanza del 18 novembre 2015[^94] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi.[^95]
 
 ###### Art. 40 Costi
 
@@ -618,7 +618,7 @@ Lo stabilimento di eliminazione deve:
 
 # Capitolo 6: Provvedimenti in caso di epizoozia
 
-###### Art. 42[^94] Principio
+###### Art. 42[^96] Principio
 
 I sottoprodotti di origine animale non possono essere trasportati fuori da aree o aziende soggette a restrizioni di polizia sanitaria a causa di epizoozie altamente contagiose. Nel caso suddetto non possono nemmeno essere utilizzati come alimenti per animali o per la fabbricazione di concime o di prodotti tecnici. Sono fatti salvi gli articoli 43 e 44.
 
@@ -631,7 +631,7 @@ Se viene constatata un’epizoozia il veterinario cantonale decide le modalità 
 - a. in quale impianto devono essere eliminati i corpi di animali, nel caso in cui vengano presi in considerazione diversi impianti;
 - b. quali particolari provvedimenti precauzionali devono essere attuati.
 
-<sup>2</sup> Qualora, in seguito alla comparsa di una grave epizoozia o ad altre situazioni impreviste o straordinarie, l’eliminazione di sottoprodotti di origine animale delle categorie 1 e 2 non possa più avvenire negli impianti e nelle aziende a ciò destinati, il veterinario cantonale può consentirne l’eliminazione in un impianto autorizzato per la categoria 3. Se tale impianto riprende a eliminare esclusivamente sottoprodotti di origine animale della categoria 3, esso necessita nuovamente di un’autorizzazione ai sensi dell’articolo 12.[^95]
+<sup>2</sup> Qualora, in seguito alla comparsa di una grave epizoozia o ad altre situazioni impreviste o straordinarie, l’eliminazione di sottoprodotti di origine animale delle categorie 1 e 2 non possa più avvenire negli impianti e nelle aziende a ciò destinati, il veterinario cantonale può consentirne l’eliminazione in un impianto autorizzato per la categoria 3. Se tale impianto riprende a eliminare esclusivamente sottoprodotti di origine animale della categoria 3, esso necessita nuovamente di un’autorizzazione ai sensi dell’articolo 12.[^97]
 
 ###### Art. 44 Provvedimenti ordinati dall’USAV
 
@@ -650,7 +650,7 @@ L’attuazione della presente ordinanza spetta ai Cantoni.
 
 <sup>1</sup> I Cantoni vigilano sull’eliminazione dei sottoprodotti di origine animale. I Cantoni controllano gli impianti almeno una volta all’anno; la frequenza con cui sono controllati gli altri stabilimenti autorizzati e gli stabilimenti registrati dipende dal tipo e dal volume di attività che essi svolgono.
 
-<sup>2</sup> Il controllo della produzione e della messa in commercio di alimenti per animali è inoltre disciplinato dall’ordinanza del 26 ottobre 2011[^96] sugli alimenti per animali.[^97]
+<sup>2</sup> Il controllo della produzione e della messa in commercio di alimenti per animali è inoltre disciplinato dall’ordinanza del 26 ottobre 2011[^98] sugli alimenti per animali.[^99]
 
 # Capitolo 8: Disposizioni finali
 
@@ -675,7 +675,7 @@ Allegato 1a
 # Prodotti derivati che hanno raggiunto il punto finale
 
 - 1 Biodiesel e residui del processo di distillazione, biogas e altri carburanti ottenuti da prodotti derivati.
-- 2 Alimenti finiti per animali da compagnia e articoli da masticare in fusti e imballaggi pronti per l’uso e caratterizzati ai sensi dell’articolo 15 dell’ordinanza del 26 ottobre 2011[^98] sugli alimenti per animali.
+- 2 Alimenti finiti per animali da compagnia e articoli da masticare in fusti e imballaggi pronti per l’uso e caratterizzati ai sensi dell’articolo 15 dell’ordinanza del 26 ottobre 2011[^100] sugli alimenti per animali.
 - 3
   Pelli e pelame di animali ad unghia fessa:
   - a. idonei al consumo umano ma utilizzati per altri scopi,
@@ -687,7 +687,7 @@ Allegato 1a
   Trofei di caccia e altri preparati animali:
   - a. ottenuti da ungulati e uccelli sottoposti a un trattamento tassidermico completo che ne garantisca la conservazione a temperatura ambiente;
   - b. ottenuti da specie diverse dagli ungulati e dagli uccelli provenienti da regioni non soggette a restrizioni per motivi di polizia sanitaria.
-- 5[^99] Lana sottoposta a lavaggio industriale.
+- 5[^101] Lana sottoposta a lavaggio industriale.
 - 6 Piume, parti di piume e piumino sottoposti a lavaggio industriale o trattati con vapore caldo a 100 °C per almeno 30 minuti.
 
 Allegato 1b
@@ -706,11 +706,11 @@ Allegato 1b
 - 8
   Stabilimenti che immagazzinano sottoprodotti di origine animale; per immagazzinare prodotti derivati è necessaria un’autorizzazione solo se sono:
   - a. da eliminare mediante incenerimento;
-  - b. da utilizzare come alimenti per animali e se lo stabilimento non è registrato od omologato ai sensi degli articoli 46–54 dell’ordinanza del 26 ottobre 2011[^100] sugli alimenti per animali;
+  - b. da utilizzare come alimenti per animali e se lo stabilimento non è registrato od omologato ai sensi degli articoli 46–54 dell’ordinanza del 26 ottobre 2011[^102] sugli alimenti per animali;
   - c. destinati alla fabbricazione di concime organico e fertilizzanti.
 - 9 Stabilimenti in cui avvengono le fasi successive della trasformazione dei sottoprodotti di origine animale, in particolare cernita, taglio, riscaldamento, refrigerazione, congelamento e salatura dei sottoprodotti di origine animale, scuoiamento o asportazione del materiale a rischio specificato.
 - 10
-  Stabilimenti alimentari, di trasformazione e di produzione di alimenti per animali di cui all’allegato IV capo V punto A del regolamento (CE) n. 999/2001[^101] in cui:
+  Stabilimenti alimentari, di trasformazione e di produzione di alimenti per animali di cui all’allegato IV capo V punto A del regolamento (CE) n. 999/2001[^103] in cui:
   - a. sono prodotti, trasformati e utilizzati sottoprodotti di origine animale per la fabbricazione di alimenti per animali;
   - b. sono prodotti, trasformati e immagazzinati prima dell’esportazione sottoprodotti di origine animale per l’esportazione di proteine animali trasformate verso Paesi terzi.
 
@@ -783,16 +783,16 @@ Allegato 3
 ### 22 Requisiti degli impianti di incenerimento
 
 - 221 Prima dell’incenerimento i sottoprodotti di origine animale devono essere immagazzinati in recipienti chiusi.
-- 222 Sotto il profilo costruttivo, tecnico e gestionale, gli impianti devono essere concepiti in modo da evitare la diffusione di agenti patogeni; per il resto si applicano gli articoli 26–28 nonché 31 e 32 OPSR[^102] e l’ordinanza del 16 dicembre 1985[^103] contro l’inquinamento atmosferico.
-- 223 I sottoprodotti di origine animale devono essere inceneriti in modo da consentire un’eliminazione dei residui conforme alle disposizioni della OPSR[^104].
+- 222 Sotto il profilo costruttivo, tecnico e gestionale, gli impianti devono essere concepiti in modo da evitare la diffusione di agenti patogeni; per il resto si applicano gli articoli 26–28 nonché 31 e 32 OPSR[^104] e l’ordinanza del 16 dicembre 1985[^105] contro l’inquinamento atmosferico.
+- 223 I sottoprodotti di origine animale devono essere inceneriti in modo da consentire un’eliminazione dei residui conforme alle disposizioni della OPSR[^106].
 - 224 I parametri più importanti in relazione all’incenerimento, in particolare la temperatura e il tempo, devono essere costantemente rilevati e registrati.
 - 225 La corretta installazione e il funzionamento di ogni dispositivo automatico di sorveglianza devono essere sottoposti a controllo e a un test annuale di verifica. La taratura deve essere effettuata mediante misurazioni parallele in base ai metodi di riferimento almeno ogni tre anni.
 
 ### 23 Requisiti degli impianti di produzione di biogas e degli impianti di compostaggio
 
-- 231 I requisiti da adempiere sono menzionati agli articoli 26–28 nonché 33 e 34 OPSR[^105] e all’allegato 2.6 dell’ordinanza del 18 maggio 2005[^106] concernente la riduzione dei rischi inerenti ai prodotti chimici.
+- 231 I requisiti da adempiere sono menzionati agli articoli 26–28 nonché 33 e 34 OPSR[^107] e all’allegato 2.6 dell’ordinanza del 18 maggio 2005[^108] concernente la riduzione dei rischi inerenti ai prodotti chimici.
 - 232 Gli impianti e il loro esercizio devono garantire che tutto il materiale greggio contenente sottoprodotti di origine animale venga trattato conformemente all’allegato 5 numero 4. Il trattamento può avvenire presso l’impianto o essere effettuato da uno stabilimento che raccoglie e pretratta il materiale greggio.
-- 233[^107] L’unità di igienizzazione è obbligatoria e deve essere dotata di installazioni per il controllo e la registrazione dei parametri di processo.
+- 233[^109] L’unità di igienizzazione è obbligatoria e deve essere dotata di installazioni per il controllo e la registrazione dei parametri di processo.
 - 234 L’immagazzinamento e la trasformazione devono per quanto possibile garantire che i sottoprodotti di origine animale greggi non siano accessibili agli animali selvatici, compresi roditori ed uccelli.
 - 235 Mediante l’attuazione di misure costruttive e gestionali si deve garantire che il prodotto finito non possa essere contaminato.
 - 236 L’USAV può prescrivere agli impianti requisiti minimi in materia di capacità e quantità.
@@ -906,7 +906,7 @@ Allegato 5
 
 - 301
   Le proteine animali trasformate di mammiferi utilizzate per la fabbricazione di alimenti per animali devono essere sterilizzate a pressione secondo il numero 1. In deroga, si può utilizzare uno dei seguenti metodi:
-  - a. il sangue di suini o costituenti del sangue di suini possono essere trattati per la fabbricazione di farina di sangue con uno dei metodi 2–5 o 7 di cui all’allegato IV capo III del regolamento (UE) n. 142/2011[^108]. Nell’attuazione del metodo 7 il trattamento termico deve avvenire a una temperatura al centro della massa di 80 °C.
+  - a. il sangue di suini o costituenti del sangue di suini possono essere trattati per la fabbricazione di farina di sangue con uno dei metodi 2–5 o 7 di cui all’allegato IV capo III del regolamento (UE) n. 142/2011[^110]. Nell’attuazione del metodo 7 il trattamento termico deve avvenire a una temperatura al centro della massa di 80 °C.
   - b.
     le proteine animali trasformate possono essere trattate con uno dei metodi 2–5 o 7 di cui all’allegato IV capo III del regolamento (UE) n. 142/2011, se:
     - 1. sono utilizzate esclusivamente per la fabbricazione di alimenti per animali da compagnia,
@@ -1030,7 +1030,7 @@ Allegato 7
 
 ## 1 Ubicazione
 
-- 11 I luoghi previsti per il sotterramento dei corpi di animali non devono trovarsi nelle zone di protezione delle acque sotterranee né nelle aree di protezione delle acque sotterranee. Se il luogo è destinato al sotterramento di grandi quantità di corpi di animali, esso non può essere situato in un settore particolarmente minacciato ai sensi dell’articolo 29 capoverso 1 dell’ordinanza del 28 ottobre 1998[^109] sulla protezione delle acque.
+- 11 I luoghi previsti per il sotterramento dei corpi di animali non devono trovarsi nelle zone di protezione delle acque sotterranee né nelle aree di protezione delle acque sotterranee. Se il luogo è destinato al sotterramento di grandi quantità di corpi di animali, esso non può essere situato in un settore particolarmente minacciato ai sensi dell’articolo 29 capoverso 1 dell’ordinanza del 28 ottobre 1998[^111] sulla protezione delle acque.
 - 12 I luoghi previsti per il sotterramento di corpi di animali non possono trovarsi in aree con suoli umidi né in aree minacciate da inondazioni, cadute di massi, smottamenti o particolarmente esposte ad erosione.
 - 13 I corpi di animali non possono essere sotterrati nei bacini di raccolta di acque sorgive o in aree importanti per la captazione di acqua potabile.
 
@@ -1048,13 +1048,13 @@ Allegato 8
 
 I
 
-L’ordinanza del 23 giugno 2004[^110] concernente l’eliminazione dei sottoprodotti di origine animale è abrogata.
+L’ordinanza del 23 giugno 2004[^112] concernente l’eliminazione dei sottoprodotti di origine animale è abrogata.
 
 II
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^111]
+…[^113]
 
 [^1]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
 [^2]: RS 916.40
@@ -1144,26 +1144,28 @@ Le seguenti ordinanze sono modificate come segue:
 [^86]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
 [^87]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
 [^88]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
-[^89]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
-[^90]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4271).
-[^91]: RS 916.443.11
-[^92]: RS 916.443.10
-[^93]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
-[^94]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
+[^89]: RS 916.408
+[^90]: Nuovo testo giusta l’all. 3 n. II 12 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^91]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
+[^92]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4271).
+[^93]: RS 916.443.11
+[^94]: RS 916.443.10
 [^95]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
-[^96]: RS 916.307
+[^96]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
 [^97]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
 [^98]: RS 916.307
-[^99]: RU 2011 3253
+[^99]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2097).
 [^100]: RS 916.307
-[^101]: Cfr. nota a piè di pagina relativa all’art. 32a.
-[^102]: RS 814.600. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^103]: RS 814.318.142.1
-[^104]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^105]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^106]: RS 814.81
-[^107]: RU 2011 3315
-[^108]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2017/893, del 24 maggio 2017, GU L 138 del 25.5.2017, pag. 92.
-[^109]: RS 814.201
-[^110]: [RU 2004 3079, 2005 709 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008 1189]
-[^111]: Le mod. possono essere consultate alla RU 2011 2699.
+[^101]: RU 2011 3253
+[^102]: RS 916.307
+[^103]: Cfr. nota a piè di pagina relativa all’art. 32a.
+[^104]: RS 814.600. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^105]: RS 814.318.142.1
+[^106]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^107]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^108]: RS 814.81
+[^109]: RU 2011 3315
+[^110]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2017/893, del 24 maggio 2017, GU L 138 del 25.5.2017, pag. 92.
+[^111]: RS 814.201
+[^112]: [RU 2004 3079, 2005 709 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008 1189]
+[^113]: Le mod. possono essere consultate alla RU 2011 2699.
