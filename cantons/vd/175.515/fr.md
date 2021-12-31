@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "175.515"
 title: "DÉCRET fixant les modalités d'application de la loi sur les péréquations intercommunales"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/185577/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19133"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 31.03.2020
+Entrée en vigueur dès le 01.01.2022 (Actuelle)
+Document généré le : 15.03.2022
 
 DÉCRET
 175.515
@@ -22,10 +22,8 @@ LE GRAND CONSEIL DU CANTON DE VAUD
 vu l'article 168 de la Constitution du Canton de Vaud du 14 avril 2003 [A]
 vu l'article 14 de la loi du 15 juin 2010 sur les péréquations intercommunales [B]
 vu le projet de décret présenté par le Conseil d'Etat
-
 décrète
 [A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-
 [B] Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
 
 Art. 1
@@ -71,7 +69,6 @@ entre 9'001 et 12'000 habitants : 850 francs
 f.
 
 entre 12'001 et 15'000 habitants : 1'000 francs
-
 Modifié par le décret du 13.09.2016 entré en vigueur le 01.01.2019
 
 1
@@ -121,7 +118,7 @@ Art. 5
 1 Aucune commune ne pourra voir son effort péréquatif net dépasser l'équivalent de 50 points d'impôt
 
 communaux. L'effort péréquatif net ne tient pas compte du montant prélevé sur les recettes
-conjoncturelles de la commune conformément à l'article 3 LPIC.
+conjoncturelles de la commune conformément à l'article 3 LPIC[B].
 
 2 Un dépassement de ce plafond sera intégralement compensé par le fonds de péréquation horizontale
 
@@ -131,6 +128,7 @@ directe.
 
 communal moyen. Dans ce cas, l'indexation est équivalente à la variation de la facture sociale
 exprimée en points d'impôts communaux.
+[B] Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
 
 Art. 6
 1 Les communes qui verraient leur taux dépasser 85 points peuvent bénéficier d'une aide
@@ -198,31 +196,32 @@ transitoires énoncées aux alinéas suivants.
 
 2 A titre de mesure transitoire et jusqu'au 31 décembre 2018, l'utilisation de la valeur du point d'impôt
 
-écrêté calculée conformément à l'article 5 de la loi sur les péréquations intercommunales (LPIC) dans
+écrêté calculée conformément à l'article 5 de la loi sur les péréquations intercommunales (LPIC)[B] dans
 sa teneur au 31 décembre 2016 est maintenue dans le cadre de l'application des articles 3 et 4 DLPIC,
 avec les adaptations suivantes :
+a.
 
 1
 2
 
-a.
-
 jusqu'au 31 décembre 2017, la déduction sur le rendement communal calculé conformément à
 l'article 2 LPIC s'effectue à raison de 65% du prélèvement progressif ;
-
-b.
-
-jusqu'au 31 décembre 2018, la déduction sur le rendement communal calculé conformément à
-l'article 2 LPIC s'effectue à raison de 50% du prélèvement progressif.
 
 Modifié par le décret du 05.11.2013 entré en vigueur le 01.01.2014
 Modifié par le décret du 13.09.2016 entré en vigueur le 01.01.2019
 
 3
 
+b.
+
+jusqu'au 31 décembre 2018, la déduction sur le rendement communal calculé conformément à
+l'article 2 LPIC s'effectue à raison de 50% du prélèvement progressif.
+
 3 De même, le plafond prévu à l'article 4, alinéa 2 demeure fixé à 4 points d'impôts et celui prévu à
 
 l'article 7, alinéa 1 est fixé à 6,5 points d'impôt jusqu'au 31 décembre 2018.
+
+[B] Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
 [D] Correspond à l'article 2 du décret du 13.09.2016
 
 Art. 9b
@@ -243,6 +242,14 @@ Dispositions transitoires du décret du 18.12.2019 4
 
 48 points d'impôt communaux.
 
+Art. 9d
+
+Dispositions transitoires du décret du 14 décembre 2021 5
+
+1 Pour les années 2022 et 2023, le plafond de l'effort prévu à l'article 5 du présent décret est maintenu à
+
+48 points d'impôt communaux.
+
 Art. 10
 
 2
@@ -257,9 +264,11 @@ l'article 84, alinéa 1, lettre a) de la Constitution cantonale et le mettra en 
 conformément à l'article 10 ci-dessus.
 
 4
+5
 2
 
 Modifié par le décret du 18.12.2019 entré en vigueur le 01.01.2020
+Modifié par le décret du 14.12.2021 entré en vigueur le 01.01.2022
 Modifié par le décret du 13.09.2016 entré en vigueur le 01.01.2019
 
 4
