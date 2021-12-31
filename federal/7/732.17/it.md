@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/64"
 title: "Ordinanza del 7 dicembre 2007 sul Fondo di disattivazione e sul Fondo di smaltimento per gli impianti nucleari (Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento, OFDS)"
 short: "OFDS"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2008-64-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/64/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-64-20220101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Fondo di disattivazione e sul Fondo di smaltimento<br>per gli i
 
 (Ordinanza sul Fondo di disattivazione e sul Fondo di smaltimento, OFDS)
 
-del 7 dicembre 2007 (Stato 1° gennaio 2020)
+del 7 dicembre 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -81,9 +81,13 @@ I costi di smaltimento comprendono in particolare i costi:
 
 <sup>4</sup> Lo studio sui costi è verificato dall’Ispettorato federale della sicurezza nucleare (IFSN) in merito agli aspetti concernenti la sicurezza e da specialisti indipendenti in merito al calcolo dei costi. Questi ultimi verificano, in particolare, se i costi e i supplementi sono stati stimati in modo realistico.[^6]
 
-<sup>5</sup> Sulla base dello studio sui costi e della verifica di cui al capoverso 4, la Commissione chiede al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) di stabilire il prevedibile ammontare dei costi di disattivazione e di smaltimento per ogni impianto nucleare.
+<sup>4bis</sup> Sulla base dela verifica di cui al capoverso 4, il comitato per il controllo dei costi elabora un rapporto di verifica sintetico all’attenzione della Commissione. Nel rapporto chiede la fissazione del prevedibile ammontare dei costi di disattivazione e di smaltimento.[^7]
 
-###### Art. 4a[^7] Nuovo calcolo anticipato dei costi di disattivazione e di smaltimento
+<sup>4ter</sup> La Commissione richiede al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) di esprimere il suo parere sugli studi sui costi e sul rapporto di verifica entro tre mesi.[^8]
+
+<sup>5</sup> Sulla base degli studi sui costi, della verifica di cui al capoverso 4 e del rapporto di verifica e tenuto conto del parere del DATEC, la Commissione stabilisce il prevedibile ammontare dei costi di disattivazione e di smaltimento per ogni impianto nucleare.[^9]
+
+###### Art. 4a[^10] Nuovo calcolo anticipato dei costi di disattivazione e di smaltimento
 
 <sup>1</sup> I costi di disattivazione e di smaltimento devono essere calcolati nuovamente prima della scadenza del termine di cinque anni di cui all’articolo 4 capoverso 1 se, in seguito a circostanze impreviste, occorre prevedere un sostanziale cambiamento dei costi.
 
@@ -95,8 +99,8 @@ I costi di smaltimento comprendono in particolare i costi:
 
 Per costi amministrativi si intendono in particolare:
 
-- a.[^8] le diarie e le indennità per i membri della Commissione nonché per i comitati e i gruppi di specialisti;
-- b.[^9] le spese per l’Ufficio e il Servizio di revisione;
+- a.[^11] le diarie e le indennità per i membri della Commissione, del comitato della Commissione e dei comitati, nonché dei gruppi di specialisti e dei gruppi di lavoro;
+- b.[^12] le spese per l’Ufficio e il Servizio di revisione;
 - c. le indennità corrisposte agli specialisti;
 - d. le spese della Confederazione per le attività di vigilanza sul Fondo di disattivazione e sul Fondo di smaltimento;
 - e. altre spese decise dalla Commissione e necessarie per l’adempimento dei suoi compiti;
@@ -125,13 +129,13 @@ Sono esentati dall’obbligo di contribuire per i loro impianti nucleari:
 - a. gli istituti del settore dei politecnici federali;
 - b. le università cantonali.
 
-###### Art. 7[^10] Durata dell’obbligo di contribuire
+###### Art. 7[^13] Durata dell’obbligo di contribuire
 
 <sup>1</sup> L’obbligo di contribuire al Fondo di disattivazione e al Fondo di smaltimento inizia il giorno in cui l’impianto nucleare è messo in servizio.
 
 <sup>2</sup> Esso termina nel momento in cui la disattivazione dell’impianto in questione è conclusa (art. 29 cpv. 1 LENu).
 
-###### Art. 8[^11] Periodo determinante per il versamento dei contributi
+###### Art. 8[^14] Periodo determinante per il versamento dei contributi
 
 <sup>1</sup> I contributi devono essere versati nel corso della durata d’esercizio fino alla messa fuori servizio definitiva di una centrale nucleare o di un altro impianto nucleare. È fatto salvo l’obbligo di versare contributi dopo la messa fuori servizio definitiva.
 
@@ -142,11 +146,11 @@ Per messa fuori servizio definitiva si intende:
 - a. nel caso di una centrale nucleare, l’interruzione definitiva dell’esercizio produttivo;
 - b. nel caso di un altro impianto nucleare, l’interruzione definitiva dell’esercizio.
 
-<sup>3</sup> I calcoli sono fondati su una durata d’esercizio presunta delle centrali nucleari di 50 anni. Se una centrale nucleare può essere mantenuta in esercizio più a lungo, il DATEC adegua la base di calcolo.
+<sup>3</sup> I calcoli sono fondati su una durata d’esercizio presunta delle centrali nucleari di 50 anni. La Commissione può adeguare la base di calcolo basandosi sul parere dell’IFSN concernente la prova della sicurezza per l’esercizio a lungo termine di cui agli articoli 34 capoverso 4 e 34*a* dell’ordinanza del 10 dicembre 2004[^15] sull’energia nucleare.[^16]
 
 <sup>4</sup> La durata d’esercizio presunta per gli impianti di smaltimento è stabilita nel programma di smaltimento delle scorie.
 
-###### Art. 8a[^12] Calcolo e determinazione dei contributi
+###### Art. 8a[^17] Calcolo e determinazione dei contributi
 
 <sup>1</sup> I contributi sono calcolati in modo tale che, al momento della messa fuori servizio definitiva, il corrispondente capitale accumulato, tenuto conto del reddito del capitale e del tasso di rincaro, possa coprire i prevedibili costi di disattivazione e di smaltimento.
 
@@ -163,7 +167,7 @@ L’importo dei contributi è determinato in base:
 
 <sup>4</sup> Il reddito del capitale e il tasso di rincaro sono fissati nell’allegato 1. In caso di sostanziali modifiche delle condizioni quadro, il DATEC adegua l’allegato 1 d’intesa con il Dipartimento federale delle finanze e il Dipartimento federale dell’economia, della formazione e della ricerca.
 
-###### Art. 9 Tassazione e tassazione intermedia fino alla messa fuori servizio definitiva[^13]
+###### Art. 9 Tassazione e tassazione intermedia fino alla messa fuori servizio definitiva[^18]
 
 <sup>1</sup> All’inizio di un periodo di tassazione di cinque anni, la Commissione fissa i contri-buti annui sulla base dei costi di disattivazione e di smaltimento calcolati.
 
@@ -171,13 +175,13 @@ L’importo dei contributi è determinato in base:
 
 La Commissione effettua una tassazione intermedia se:
 
-- a.[^14] da un nuovo calcolo dei costi di disattivazione e di smaltimento risulta una differenza superiore al 10 per cento rispetto all’ultimo studio sui costi;
+- a.[^19] da un nuovo calcolo dei costi di disattivazione e di smaltimento risulta una differenza superiore al 10 per cento rispetto all’ultimo studio sui costi;
 - b. a causa dell’evoluzione dei mercati finanziari, il valore effettivo del capitale accumulato è inferiore di oltre il 10 per cento al valore teorico in due chiusure di bilancio consecutive;
-- c. le basi di calcolo di cui all’articolo 8*a* capoverso 2 sono adeguate.[^15]
+- c. le basi di calcolo di cui all’articolo 8*a* capoverso 2 sono adeguate.[^20]
 
-<sup>2bis</sup> Il valore effettivo e il valore teorico del capitale accumulato sono determinati conformemente all’allegato 2.[^16]
+<sup>2bis</sup> Il valore effettivo e il valore teorico del capitale accumulato sono determinati conformemente all’allegato 2.[^21]
 
-<sup>3</sup> In caso di tassazione intermedia, la Commissione può fissare nuovi contributi annui per il resto del periodo di tassazione.[^17]
+<sup>3</sup> In caso di tassazione intermedia, la Commissione può fissare nuovi contributi annui per il resto del periodo di tassazione.[^22]
 
 <sup>4</sup> I contributi sono riscossi annualmente. La Commissione stabilisce le scadenze di pagamento.
 
@@ -185,27 +189,27 @@ La Commissione effettua una tassazione intermedia se:
 
 <sup>6</sup> I proprietari tenuti a versare contributi possono corrispondere anticipi.
 
-###### Art. 9a[^18] Tassazione e tassazione intermedia dopo la messa fuori servizio definitiva
+###### Art. 9a[^23] Tassazione e tassazione intermedia dopo la messa fuori servizio definitiva
 
 <sup>1</sup> Se la messa fuori servizio definitiva ha luogo durante un periodo di tassazione, la Commissione effettua una tassazione intermedia per il resto del periodo di tassazione.
 
-<sup>2</sup> ...[^19]
+<sup>2</sup> ...[^24]
 
-<sup>3</sup> Se sulla base di una tassazione o di una tassazione intermedia devono essere versati contributi dopo la messa fuori servizio definitiva, la Commissione può accordare termini di pagamento fino a cinque anni.[^20]
+<sup>3</sup> Se sulla base di una tassazione o di una tassazione intermedia devono essere versati contributi dopo la messa fuori servizio definitiva, la Commissione può accordare termini di pagamento fino a cinque anni.[^25]
 
 <sup>4</sup> La durata del periodo di tassazione resta immutata anche se un impianto viene messo fuori servizio definitivamente durante tale periodo.
 
 <sup>5</sup> Per il resto, si applica per analogia l’articolo 9.
 
-###### Art. 9b[^21] Conteggio al termine dell’obbligo di contribuire
+###### Art. 9b[^26] Conteggio al termine dell’obbligo di contribuire
 
 <sup>1</sup> Al termine dell’obbligo di contribuire, viene inviato un conteggio ai proprietari tenuti a versare contributi.
 
 <sup>2</sup> Se al termine dell’obbligo di contribuire sono ancora dovuti contributi, questi ultimi vanno versati entro cinque anni.
 
-###### Art. 9c[^22] Messa fuori servizio definitiva anticipata
+###### Art. 9c[^27] Messa fuori servizio definitiva anticipata
 
-<sup>1</sup> Se una centrale nucleare viene messa fuori servizio definitivamente prima che abbia raggiunto una durata d’esercizio di 50 anni, ai fini degli articoli 8, 8*a*, 9 e 9*a*, quale data di messa fuori servizio definitiva viene considerato il momento in cui sarebbe stata raggiunta la durata d’esercizio di 50 anni.[^23]
+<sup>1</sup> Se una centrale nucleare viene messa fuori servizio definitivamente prima che abbia raggiunto una durata d’esercizio di 50 anni, ai fini degli articoli 8, 8*a*, 9 e 9*a*, quale data di messa fuori servizio definitiva viene considerato il momento in cui sarebbe stata raggiunta la durata d’esercizio di 50 anni.[^28]
 
 <sup>2</sup> Se la centrale appartiene a una società anonima che non dispone di attivi sufficienti a garantire il pagamento dei contributi ancora dovuti, il capoverso 1 è applicabile solamente se la società anonima fornisce una corrispondente garanzia dei suoi azionisti.
 
@@ -225,7 +229,7 @@ I contratti di assicurazione e le garanzie possono essere considerati alla streg
 - a. garantiscono ai Fondi il diritto incondizionato e irrevocabile di disporne;
 - b. il diritto dei Fondi nei confronti dell’assicuratore o del garante non si estin-gue qualora il proprietario tenuto a versare contributi disattenda i propri obblighi verso l’assicuratore o il garante;
 - c. l’assicuratore o il garante offre garanzia di solvibilità a lungo termine;
-- d. l’assicuratore ha rinunciato irrevocabilmente al diritto di recedere dal contratto, conferitogli dall’articolo 6 della legge federale del 2 aprile 1908[^24] sul contratto d’assicurazione.
+- d. l’assicuratore ha rinunciato irrevocabilmente al diritto di recedere dal contratto, conferitogli dall’articolo 6 della legge federale del 2 aprile 1908[^29] sul contratto d’assicurazione.
 
 <sup>2</sup>
 
@@ -264,30 +268,30 @@ Sono dedotti dal capitale accumulato:
 
 <sup>3</sup> La partecipazione agli utili comprende gli interessi, i dividendi e altri ricavi nonché i profitti e le perdite sul patrimonio dei Fondi. Essa è calcolata per ogni proprietario entro il 31 dicembre dell’anno contabile e versata o addebitata sul suo conto.
 
-<sup>4</sup> ...[^25]
+<sup>4</sup> ...[^30]
 
-###### Art. 13a[^26] Rimborso
+###### Art. 13a[^31] Rimborso
 
 Il capitale accumulato in eccedenza nei Fondi è rimborsato ai proprietari tenuti a versare contributi dopo il conteggio finale secondo l’articolo 78 capoverso 2 LENu.
 
-###### Art. 14[^27] Quadro finanziario
+###### Art. 14[^32] Quadro finanziario
 
 <sup>1</sup>
 
 La Commissione stabilisce un quadro finanziario per il versamento delle risorse dei Fondi per il periodo di tassazione quinquennale successivo, conformemente all’articolo 9 capoverso 1. A tale scopo si basa:
 
-- a. sui costi di disattivazione e di smaltimento prevedibili fissati dal DATEC;
+- a.[^33] sui costi di disattivazione e di smaltimento prevedibili che ha fissato;
 - b. sullo studio sui costi.
 
 <sup>2</sup> In casi eccezionali la Commissione può adeguare il quadro finanziario precedentemente stabilito.
 
-###### Art. 14a[^28] Domanda di versamento delle risorse dei Fondi
+###### Art. 14a[^34] Domanda di versamento delle risorse dei Fondi
 
 <sup>1</sup> I proprietari chiedono alla Commissione il versamento delle risorse dei Fondi a partire dal momento in cui devono sostenere costi di disattivazione e di smaltimento, presentando annualmente un piano dei costi.
 
 <sup>2</sup> La Commissione approva il piano dei costi e versa ratealmente ai proprietari l’80 per cento dei versamenti autorizzati, esclusa l’imposta sul valore aggiunto.
 
-###### Art. 14b[^29] Procedura per il versamento delle risorse dei Fondi
+###### Art. 14b[^35] Procedura per il versamento delle risorse dei Fondi
 
 <sup>1</sup> I proprietari allestiscono, all’attenzione della Commissione, un conteggio finale dei costi di disattivazione e di smaltimento accumulati e da essi coperti.
 
@@ -305,7 +309,7 @@ La Commissione stabilisce un quadro finanziario per il versamento delle risorse 
 
 <sup>1</sup> Le risorse finanziarie dei Fondi devono essere investite in modo che siano garantite la sicurezza, un’equa rimunerazione e una sufficiente liquidità per ogni centrale.
 
-<sup>1bis</sup> I due Fondi possono essere gestiti congiuntamente.[^30]
+<sup>1bis</sup> I due Fondi possono essere gestiti congiuntamente.[^36]
 
 <sup>2</sup> Per ogni Fondo è tenuta una contabilità separata.
 
@@ -331,110 +335,158 @@ I costi, i contributi e le pretese sono calcolati in franchi svizzeri.
 
 <sup>1</sup> L’esercizio contabile corrisponde all’anno civile.
 
-<sup>2</sup> La contabilità dei Fondi è tenuta conformemente alle disposizioni del Codice delle obbligazioni[^31] (CO) concernenti la contabilità commerciale e la presentazione dei conti (art. 957–962*a* CO). Gli articoli 961–961*d* CO non sono applicabili.[^32] I rendiconti devono presentare lo stato patrimoniale e i risultati annui dei Fondi in modo tale che un terzo possa ricavarne una valutazione affidabile. I rendiconti devono informare sui risultati annui dei Fondi.[^33]
+<sup>2</sup> La contabilità dei Fondi è tenuta conformemente alle disposizioni del Codice delle obbligazioni[^37] (CO) concernenti la contabilità commerciale e la presentazione dei conti (art. 957–962*a* CO). Gli articoli 961–961*d* CO non sono applicabili.[^38] I rendiconti devono presentare lo stato patrimoniale e i risultati annui dei Fondi in modo tale che un terzo possa ricavarne una valutazione affidabile. I rendiconti devono informare sui risultati annui dei Fondi.[^39]
 
 <sup>3</sup> I titoli sono esposti a bilancio alla quotazione stabilita dalle banche per la valutazione dei depositi.
 
-<sup>4</sup> ...[^34]
+<sup>4</sup> ...[^40]
 
-# Sezione 7:[^35] Accantonamenti per i costi di smaltimento prima della messa fuori servizio definitiva delle centrali nucleari
+# Sezione 7:[^41] Accantonamenti per i costi di smaltimento prima della messa fuori servizio definitiva delle centrali nucleari
 
 ###### Art. 19
 
 <sup>1</sup> I proprietari sottopongono alla Commissione, per approvazione, il piano di accantonamento per i costi di smaltimento risultanti prima della messa fuori servizio definitiva delle centrali nucleari.
 
+<sup>1bis</sup> Essi calcolano il piano di accantonamento utilizzando per analogia il modello attuariale per il calcolo dei contributi, tenendo conto dei parametri di cui all’allegato 1.[^42]
+
 <sup>2</sup> Essi presentano inoltre alla Commissione il rapporto del Servizio di revisione che attesta il rispetto dei piani di accantonamento e l’utilizzazione a destinazione vincolata di accantonamenti.
 
 # Sezione 8: Organizzazione
 
-###### Art. 20[^36] Organi
-
-<sup>1</sup>
+###### Art. 20[^43] Organi
 
 Gli organi dei Fondi sono:
 
 - a. la Commissione;
-- b. l’Ufficio;
-- c. il Servizio di revisione.
+- b. il comitato della Commissione;
+- c. il comitato per gli investimenti;
+- d. il comitato per il controllo dei costi;
+- e. l’Ufficio;
+- f. il Servizio di revisione.
 
-<sup>2</sup> I membri della Commissione e del Servizio di revisione sono nominati dal Consiglio federale, ogni volta per un quadriennio. La durata del mandato coincide con la legislatura del Consiglio nazionale. Essa inizia il 1° gennaio e termina il 31 dicembre.
+###### Art. 20a[^44] Nomina e durata del mandato
 
-<sup>3</sup> Il mandato dei membri della Commissione e del Servizio di revisione nominati nel corso della legislatura termina alla fine di quest’ultima.
+<sup>1</sup> I membri della Commissione e del Servizio di revisione sono nominati dal Consiglio federale.
 
-<sup>4</sup> Ai membri della Commissione si applica per analogia la limitazione della durata della funzione di cui all’articolo 8*i* dell’ordinanza del 25 novembre 1998[^37] sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
+<sup>2</sup> I membri dei comitati e l’Ufficio sono nominati dalla Commissione.
 
-###### Art. 21[^38] Commissione
+<sup>3</sup> La durata del mandato è di quattro anni e coincide con la legislatura del Consiglio nazionale. Essa inizia il 1° gennaio e termina il 31 dicembre.
 
-<sup>1</sup> La Commissione si compone di undici membri al massimo.
+<sup>4</sup> Il mandato dei membri della Commissione e dei comitati, nonché dell’Ufficio e del Servizio di revisione nominati nel corso della legislatura termina alla fine di quest’ultima.
 
-<sup>2</sup> I proprietari hanno diritto a un’adeguata rappresentanza, ma al massimo a un terzo dei seggi della Commissione.
+<sup>5</sup> Ai membri della Commissione e dei comitati si applica per analogia la limitazione della durata della funzione di cui all’articolo 8*i* dell’ordinanza del 25 novembre 1998[^45] sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
 
-<sup>3</sup> I collaboratori del DATEC, dell’IFSN e di imprese che hanno collaborato alla verifica degli studi sui costi su mandato del Fondo di disattivazione e del Fondo di smaltimento non possono essere nominati come membri della Commissione o dei comitati.
+###### Art. 20b[^46] Rappresentanza in seno alla Commissione e ai comitati
 
-<sup>4</sup> Per la rappresentanza dei sessi e delle comunità linguistiche si applicano per analogia gli articoli 8*c* capoverso 1 e 8*c*<sup>bis</sup> capoverso 1 OLOGA[^39]. È possibile derogare eccezionalmente a queste disposizioni per ragioni concernenti le qualifiche professionali.
+<sup>1</sup> I proprietari hanno diritto a un’adeguata rappresentanza, ma al massimo a un terzo dei seggi nella Commissione e in ciascuno dei comitati.
 
-<sup>5</sup> La Commissione può far capo a specialisti.
+<sup>2</sup> I collaboratori del DATEC, dell’IFSN e di imprese che hanno partecipato alla verifica degli studi sui costi su mandato del Fondo di disattivazione e del Fondo di smaltimento non possono essere nominati come membri della Commissione o dei comitati.
 
-###### Art. 21a[^40] Indipendenza
+<sup>3</sup> Per la rappresentanza dei sessi e delle comunità linguistiche in seno alla Commissione e ai comitati si applicano per analogia gli articoli 8*c* capoverso 1 e 8*c*<sup>bis</sup> capoverso 1 OLOGA[^47]. È possibile derogare eccezionalmente a queste disposizioni per ragioni di qualifiche.
 
-<sup>1</sup> I membri della Commissione che non rappresentano i proprietari non possono intrattenere con questi ultimi relazioni tali da poter far sorgere il sospetto di parzialità.
+###### Art. 21[^48] Dimensioni e composizione della Commissione, del comitato della Commissione e dei comitati
+
+<sup>1</sup> La Commissione si compone di dieci membri al massimo.
+
+<sup>2</sup>
+
+Il comitato della Commissione si compone di quattro membri ed è formato:
+
+- a. dal presidente della Commissione;
+- b. da un membro della Commissione proposto dai proprietari; e
+- c. dai presidenti del comitato per gli investimenti e del comitato per il controllo dei costi.
+
+<sup>3</sup> Il comitato per gli investimenti e il comitato per il controllo dei costi si compongono ciascuno di 8–12 membri. Entrambi i comitati sono composti da membri della Commissione e altri specialisti nominati dalla Commissione.
+
+<sup>4</sup> La presidenza e la vicepresidenza della Commissione, nonché la presidenza del comitato della Commissione e dei comitati, sono esercitate da membri indipendenti della Commissione (art. 21*a* cpv. 1).
+
+###### Art. 21a[^49] Indipendenza
+
+<sup>1</sup> I membri della Commissione, del comitato della Commissione e dei comitati che non rappresentano i proprietari (membri indipendenti) non possono intrattenere con questi ultimi relazioni tali da mettere in dubbio la loro imparzialità.[^50]
 
 <sup>2</sup> Se intende intraprendere un’attività che potrebbe essere incompatibile con l’esigenza di indipendenza, un membro di cui al capoverso precedente deve previamente chiedere la raccomandazione della Commissione. In caso di dubbio, la Commissione chiede una valutazione al DATEC.
 
-###### Art. 21b[^41] Segreto
+###### Art. 21b[^51] Segreto
 
-<sup>1</sup> Le deliberazioni della Commissione, dei suoi comitati e dei gruppi di specialisti non sono pubbliche. Le deliberazioni e i documenti sono confidenziali, sempre che gli interessi pubblici al mantenimento del segreto siano preponderanti.
+<sup>1</sup> Le deliberazioni della Commissione, del comitato della Commissione, dei comitati nonché dei gruppi di specialisti e dei gruppi di lavoro si svolgono a porte chiuse.
 
-<sup>2</sup> I membri della Commissione e le altre persone che partecipano alle sedute sottostanno alle disposizioni valide per gli impiegati della Confederazione in merito al segreto d’ufficio e all’obbligo di testimoniare.
+<sup>2</sup> I membri della Commissione, del comitato della Commissione e dei comitati e le altre persone che partecipano alle sedute sottostanno alle disposizioni vigenti concernenti il segreto d’ufficio e l’obbligo di testimoniare applicabili agli impiegati della Confederazione.
 
-<sup>3</sup> Il DATEC è l’autorità competente ai sensi dell’articolo 320 numero 2 del Codice penale[^42].
+<sup>3</sup> Il DATEC è l’autorità competente ai sensi dell’articolo 320 numero 2 del Codice penale[^52].
 
-<sup>4</sup> L’obbligo di serbare il segreto vige anche per i membri che non fanno più parte della Commissione.
+<sup>4</sup> L’obbligo di serbare il segreto vige anche per i membri uscenti.
 
-###### Art. 21c[^43] Indennizzo dei membri della Commissione
+###### Art. 21c[^53] Indennizzo
 
-<sup>1</sup> Salvo disposizione contraria della presente ordinanza, l’indennità è retta per analogia dagli articoli 8*l*–8*t* OLOGA[^44] per le commissioni di vigilanza sul mercato della categoria M2/A.
+<sup>1</sup> Salvo disposizione contraria della presente ordinanza, l’indennità dei membri della Commissione, del comitato della Commissione e dei comitati è retta per analogia dagli articoli 8*l*–8*t* OLOGA[^54] per le commissioni di vigilanza sul mercato della categoria M2/A. Nel caso di posti a tempo parziale, il grado d’occupazione è stabilito dal DATEC.
 
-<sup>2</sup> Per i presidenti dei comitati si applicano gli stessi importi previsti per i presidenti.
+<sup>2</sup> Per i presidenti del comitato della Commissione e dei comitati si applicano gli stessi importi previsti per i presidenti.
 
 <sup>3</sup> Il DATEC può aumentare gli importi al massimo del 50 per cento per i membri indipendenti.
 
-###### Art. 22 Comitati e gruppi di specialisti[^45]
+###### Art. 21d[^55] Motivi di ricusazione
 
-<sup>1</sup> La Commissione può istituire comitati e gruppi di specialisti composti di membri della Commissione e di specialisti esterni.[^46]
+<sup>1</sup> In caso di conflitti d’interesse in relazione alla propria persona, ai propri datori di lavoro o mandanti, i membri indipendenti della Commissione, del comitato della Commissione e dei comitati si ricusano.
 
-<sup>1bis</sup> I proprietari hanno diritto a un’adeguata rappresentanza, ma al massimo a un terzo dei seggi di ciascun comitato o di ciascun gruppo di specialisti.[^47]
+<sup>2</sup>
 
-<sup>2</sup> Ciascun comitato è presieduto da un membro della Commissione.
+I membri della Commissione, del comitato della Commissione e dei comitati che rappresentano i proprietari si ricusano in caso di conflitti d’interesse:
 
-<sup>3</sup> I comitati e i gruppi di specialisti preparano la documentazione necessaria per le decisioni della Commissione.
+- a. in occasione di controversie legali in cui sono coinvolti i proprietari rappresentati e il Fondo di disattivazione o il Fondo di smaltimento; o
+- b. in relazione alla propria persona.
 
-###### Art. 23 Compiti
+###### Art. 22[^56] Gruppi di specialisti e gruppi di lavoro
+
+<sup>1</sup> La Commissione può istituire gruppi di specialisti e gruppi di lavoro composti di membri della Commissione, membri dei comitati e specialisti esterni.
+
+<sup>2</sup> I proprietari hanno diritto a un’adeguata rappresentanza, ma al massimo a un terzo dei seggi in ciascun gruppo di specialisti e gruppo di lavoro.
+
+<sup>3</sup> I gruppi di specialisti e i gruppi di lavoro sono presieduti ciascuno da un membro indipendente della Commissione.
+
+<sup>4</sup> I gruppi di specialisti e i gruppi di lavoro elaborano basi decisionali per la Commissione.
+
+###### Art. 22a[^57] Mandato in comune
+
+Nello svolgimento delle proprie attività i membri della Commissione, del comitato della Commissione e dei comitati si adoperano per garantire un finanziamento sufficiente del Fondo di disattivazione e del Fondo di smaltimento.
+
+###### Art. 23 Compiti della Commissione[^58]
 
 La Commissione svolge in particolare i seguenti compiti:
 
-- a.[^48] chiede al DATEC di stabilire le prescrizioni per l’allestimento dello studio sui costi;
-- a<sup>bis</sup>.[^49] dirige e coordina la verifica dello studio sui costi;
-- a<sup>ter</sup>.[^50] chiede al DATEC di stabilire il prevedibile ammontare dei costi di disattivazione e di smaltimento;
+- a.[^59] stabilisce nel caso specifico le prescrizioni per allestire lo studio sui costi;
+- a<sup>bis</sup>.[^60] dirige e coordina la verifica dello studio sui costi;
+- a<sup>ter</sup>.[^61] stabilisce nel caso specifico il prevedibile ammontare dei costi di disattivazione e di smaltimento;
 - b. stabilisce il modello attuariale per il calcolo dei contributi, il piano finanzia-rio e il preventivo per i costi di smaltimento;
 - c. stabilisce i contributi dei proprietari ai Fondi;
 - d. decide sull’accettazione di titoli, contratti di assicurazione e altre garanzie;
-- e. fissa l’ammontare e la scadenza delle somme da esigere dai proprietari o da restituire ai medesimi;
+- e.[^62] fissa l’ammontare e la scadenza delle somme da esigere dai proprietari;
 - f. consente la concessione di anticipi fra i Fondi;
-- g. sottopone al DATEC[^51], a destinazione del Consiglio federale, proposte concernenti gli anticipi della Confederazione;
+- g. sottopone al DATEC[^63], a destinazione del Consiglio federale, proposte concernenti gli anticipi della Confederazione;
 - h. constata che i proprietari abbiano adempiuto integralmente i loro obblighi;
-- i.[^52] approva il piano di accantonamento per i costi di smaltimento che precedono la messa fuori servizio definitiva delle centrali nucleari;
+- i.[^64] approva il piano di accantonamento per i costi di smaltimento che precedono la messa fuori servizio definitiva delle centrali nucleari;
 - j. esamina i costi di disattivazione, di smaltimento nonché i costi amministrativi, e li addebita ai Fondi;
 - k. autorizza il pagamento dei costi di smaltimento che non erano inclusi nella stima dei costi;
 - l. fissa l’ammontare e la scadenza delle somme da restituire ai proprietari tenuti a versare contributi conformemente all’articolo 78 capoverso 2 della legge federale del 21 marzo 2003 sull’energia nucleare;
 - m. investe gli averi dei Fondi;
-- n.[^53] emana le direttive relative agli investimenti;
+- n.[^65] emana le direttive relative agli investimenti;
 - o. nomina l’Ufficio;
 - p. sceglie gli uffici di deposito e nomina i gestori patrimoniali;
-- q. sceglie i membri dei comitati;
-- r. vigila sull’operato dell’Ufficio e degli specialisti cui esso ha fatto capo;
-- s.[^54] fornisce all’Ufficio federale dell’energia (UFE) tutte le informazioni necessarie all’esercizio della vigilanza;
-- t.[^55] allestisce i rapporti e i conti annuali e sottopone i rapporti annuali al Consiglio federale per approvazione.
+- q.[^66] nomina i membri del comitato per gli investimenti e del comitato per il controllo dei costi;
+- q<sup>bis</sup>.[^67] nomina il membro del comitato della Commissione proposto dai proprietari (art. 21 cpv. 2 lett. b);
+- q<sup>ter</sup>.[^68] coinvolge specialisti all’occorrenza;
+- r.[^69] vigila sull’operato dell’Ufficio, del comitato della Commissione e dei comitati nonché dei gruppi di specialisti e dei gruppi di lavoro cui essa ha fatto capo;
+- s.[^70] fornisce all’Ufficio federale dell’energia (UFE) tutte le informazioni necessarie all’esercizio della vigilanza;
+- t.[^71] allestisce i rapporti e i conti annuali e sottopone i rapporti annuali al Consiglio federale per approvazione.
+
+###### Art. 23a[^72] Compiti del comitato della Commissione e dei comitati
+
+<sup>1</sup> Il comitato della Commissione e i comitati elaborano basi decisionali per la Commissione.
+
+<sup>2</sup> Il comitato della Commissione gestisce in particolare gli affari correnti su mandato della Commissione e ne prepara le decisioni.
+
+<sup>3</sup> Il comitato per gli investimenti è competente in particolare per la sorveglianza sull’amministrazione del patrimonio e l’elaborazione e attuazione della strategia d’investimento.
+
+<sup>4</sup> Il comitato per il controllo dei costi è competente in particolare per l’allestimento dello studio sui costi e la sua verifica.
 
 ###### Art. 24 Firma
 
@@ -464,7 +516,7 @@ L’Ufficio svolge in particolare i seguenti compiti:
 
 <sup>2</sup> La Commissione può affidare altri compiti all’Ufficio.
 
-###### Art. 27[^56] Servizio di revisione
+###### Art. 27[^73] Servizio di revisione
 
 <sup>1</sup> Al Servizio di revisione e alla revisione si applicano per analogia le disposizioni relative alla revisione ordinaria del diritto della società anonima.
 
@@ -478,11 +530,11 @@ Le diarie e le indennità di viaggio ai membri della Commissione, nonché le spe
 
 # Sezione 9: Vigilanza e rimedi giuridici
 
-###### Art. 29[^57] Vigilanza
+###### Art. 29[^74] Vigilanza
 
 I Fondi sottostanno alla vigilanza del Consiglio federale.
 
-###### Art. 29a[^58] Competenze
+###### Art. 29a[^75] Competenze
 
 <sup>1</sup>
 
@@ -499,9 +551,8 @@ Il Consiglio federale ha le seguenti competenze:
 Il DATEC ha le seguenti competenze:
 
 - a. emana un regolamento sull’organizzazione dei Fondi, i principi e gli obiettivi degli investimenti patrimoniali nonché le relative condizioni;
-- b. stabilisce nel caso specifico le prescrizioni per allestire lo studio sui costi;
-- c. stabilisce nel caso specifico il prevedibile ammontare dei costi di disattivazione e di smaltimento;
-- d.[^59] su proposta della Commissione, definisce il profilo dei requisiti per i membri della Commissione, i presidenti del comitato per gli investimenti e del comitato per il controllo dei costi e per i rispettivi membri.
+- b. e c.[^76] ...
+- d.[^77] su proposta della Commissione, definisce il profilo dei requisiti per i membri della Commissione, i presidenti del comitato per gli investimenti e del comitato per il controllo dei costi e per i rispettivi membri, nonché per il membro di cui all’articolo 23 lettera q<sup>bis</sup>.
 
 <sup>3</sup> L’UFE è competente per la preparazione e l’esecuzione delle decisioni del Consiglio federale e del DATEC.
 
@@ -515,24 +566,24 @@ La procedura per l’emanazione e l’impugnazione di decisioni del Fondo è dis
 
 # Sezione 10: Disposizioni finali
 
-###### Art. 32[^60]
+###### Art. 32[^78]
 
 ###### Art. 33 Diritto previgente: abrogazione
 
 I seguenti atti normativi sono abrogati:
 
-- 1. ordinanza del 5 dicembre 1983[^61] concernente il Fondo di spegnimento;
-- 2. ordinanza del 6 marzo 2000[^62] sul Fondo di smaltimento.
-- 3. regolamento del DATEC del 21 febbraio 1985[^63] concernente il Fondo per lo spegnimento di impianti nucleari;
-- 4. regolamento del DATEC del 15 ottobre 2001[^64] concernente il Fondo per lo smaltimento delle scorie radioattive prodotte dalle centrali nucleari.
+- 1. ordinanza del 5 dicembre 1983[^79] concernente il Fondo di spegnimento;
+- 2. ordinanza del 6 marzo 2000[^80] sul Fondo di smaltimento.
+- 3. regolamento del DATEC del 21 febbraio 1985[^81] concernente il Fondo per lo spegnimento di impianti nucleari;
+- 4. regolamento del DATEC del 15 ottobre 2001[^82] concernente il Fondo per lo smaltimento delle scorie radioattive prodotte dalle centrali nucleari.
 
-###### Art. 33a[^65] Disposizione transitoria della modifica del 25 giugno 2014
+###### Art. 33a[^83] Disposizione transitoria della modifica del 25 giugno 2014
 
 Il periodo di tassazione di cinque anni di cui all’articolo 9 capoverso 1 viene mantenuto dopo l’entrata in vigore della modifica del 25 giugno 2014.
 
-###### Art. 33b[^66] Modifica di altri atti normativi
+###### Art. 33b[^84] Modifica di altri atti normativi
 
-...[^67]
+...[^85]
 
 ###### Art. 34 Entrata in vigore
 
@@ -540,7 +591,7 @@ La presente ordinanza entra in vigore il 1° febbraio 2008.
 
 Allegato 1
 
-(art. 8*a* cpv. 3)
+(art. 8*a* cpv. 3 e 19 cpv. 1<sup>bis</sup>)
 
 # Reddito del capitale e tasso di rincaro
 
@@ -582,64 +633,82 @@ Nella presente ordinanza:
 [^4]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
 [^5]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
 [^6]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^7]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^8]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^9]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^10]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^11]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^12]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2231). Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^7]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^8]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^9]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^10]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^11]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^12]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
 [^13]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
 [^14]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^15]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^16]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2231). Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^17]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^18]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^19]: Abrogato dal n. I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4213).
-[^20]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^21]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^22]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^23]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^24]: RS 221.229.1
-[^25]: Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
-[^26]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2231). Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^27]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^28]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^29]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^30]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^31]: RS 220
-[^32]: Correzione del 12 ago. 2014 (RU 2014 2487).
-[^33]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^34]: Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
-[^35]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^36]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^37]: RS 172.010.1
-[^38]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^39]: RS 172.010.1
-[^40]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^41]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^42]: RS 311.0
-[^43]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^44]: RS 172.010.1
-[^45]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^46]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^47]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2231). Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^48]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^49]: Introdotta dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^50]: Introdotta dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^51]: Nuovo termine giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231). Di detta mod. é tenuto conto in tutto il presente testo.
-[^52]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^53]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^54]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^55]: Introdotta dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^56]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^57]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^58]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^59]: Introdotta dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
-[^60]: Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
-[^61]: [RU 1983 1871, 1996 2782, 2001 78, 2006 4705 n. II 59]
-[^62]: [RU 2000 1027, 2006 4705 n. II 60]
-[^63]: [RU 1985 327, 1994 1757, 1996 3433, 2004 643]
-[^64]: [RU 2002 66, 2004 645]
-[^65]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
-[^66]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
-[^67]: La mod. può essere consultata alla RU 2015 4043.
+[^15]: RS 732.11
+[^16]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^17]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2231). Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^18]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^19]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^20]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^21]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2231). Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^22]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^23]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^24]: Abrogato dal n. I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4213).
+[^25]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^26]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^27]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^28]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^29]: RS 221.229.1
+[^30]: Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
+[^31]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2231). Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^32]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^33]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^34]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^35]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^36]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^37]: RS 220
+[^38]: Correzione del 12 ago. 2014 (RU 2014 2487).
+[^39]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^40]: Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
+[^41]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^42]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^43]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^44]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^45]: RS 172.010.1
+[^46]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^47]: RS 172.010.1
+[^48]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^49]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^50]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^51]: Introdotto dal n. I dell’O del 7 ott. 2015 (RU 2015 4043). Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^52]: RS 311.0
+[^53]: Introdotto dal n. I dell’O del 7 ott. 2015 (RU 2015 4043). Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^54]: RS 172.010.1
+[^55]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^56]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^57]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^58]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^59]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^60]: Introdotta dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^61]: Introdotta dal n. I dell’O del 7 ott. 2015 (RU 2015 4043). Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^62]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^63]: Nuovo termine giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231). Di detta mod. é tenuto conto in tutto il presente testo.
+[^64]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^65]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^66]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^67]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^68]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^69]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^70]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^71]: Introdotta dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^72]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^73]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4213).
+[^74]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^75]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^76]: Abrogate dal n. I dell’O del 24 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 821).
+[^77]: Introdotta dal n. I dell’O del 6 nov. 2019 (RU 2019 4213). Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 821).
+[^78]: Abrogato dal n. I dell’O del 25 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2231).
+[^79]: [RU 1983 1871, 1996 2782, 2001 78, 2006 4705 n. II 59]
+[^80]: [RU 2000 1027, 2006 4705 n. II 60]
+[^81]: [RU 1985 327, 1994 1757, 1996 3433, 2004 643]
+[^82]: [RU 2002 66, 2004 645]
+[^83]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2231).
+[^84]: Introdotto dal n. I dell’O del 7 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4043).
+[^85]: La mod. può essere consultata alla RU 2015 4043.
