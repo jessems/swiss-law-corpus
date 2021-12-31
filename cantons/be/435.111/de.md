@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202012/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Verordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)
-vom 09.11.2005 (Stand 01.11.2020)
+vom 09.11.2005 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 59 des Gesetzes vom 14. Juni 2005 über die Berufsbildung,
-die Weiterbildung und die Berufsberatung (BerG) 1),
+die Weiterbildung und die Berufsberatung (BerG)1),
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 
@@ -31,7 +31,7 @@ Diese Verordnung gilt für alle Leistungsangebote der Grundbildung, der höheren
 Art. 2
 Organisationen der Arbeitswelt
 1
-Pro Berufsfeld ist in der Regel eine Organisation der Arbeitswelt Ansprech partnerin des Kantons. Die Sozialpartner und die Berufsverbände sollen angemessen vertreten sein. Der Kanton kann in Ausnahmefällen nicht vertretene
+Pro Berufsfeld ist in der Regel eine Organisation der Arbeitswelt Ansprechpartnerin des Kantons. Die Sozialpartner und die Berufsverbände sollen angemessen vertreten sein. Der Kanton kann in Ausnahmefällen nicht vertretene
 massgebliche Organisationen zusätzlich anhören.
 2
 
@@ -64,11 +64,8 @@ Berufsbildungsrat (BBR)
 1 Zusammensetzung
 1
 Die Bildungs- und Kulturdirektion ernennt die Mitglieder des Berufsbildungsrats. Er besteht aus 15 Mitgliedern und setzt sich zusammen aus *
-a*
-b*
-
-acht Vertreterinnen und Vertretern von Organisationen der Arbeitswelt,
-zwei Vertreterinnen und Vertretern des Berner Juras oder der französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne,
+a * acht Vertreterinnen und Vertretern von Organisationen der Arbeitswelt,
+b * zwei Vertreterinnen und Vertretern des Berner Juras oder der französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne,
 c
 einer Vertreterin oder einem Vertreter der Berufsfachschulen,
 d
@@ -117,17 +114,14 @@ Art. 6
 1
 Der Berufsbildungsrat hat insbesondere folgende Aufgaben:
 a
-b*
-c
-d
-e*
 
 Er nimmt Stellung zur Bildungsstrategie und zu den Angeboten, Massnahmen und Pilotprojekten in der Berufs- und Weiterbildung und der Berufsberatung.
-Er beantragt der Bildungs- und Kulturdirektion, in welchen Bereichen Anerkennungs- und Validierungsverfahren und andere Qualifikationsverfahren entwickelt und angeboten werden sollen.
+b * Er beantragt der Bildungs- und Kulturdirektion, in welchen Bereichen Anerkennungs- und Validierungsverfahren und andere Qualifikationsverfahren entwickelt und angeboten werden sollen.
+c
 Er nimmt Stellung zu Erlassen und weiteren für die Berufs- und Weiterbildung sowie die Berufsberatung wichtigen Beschlüssen.
+d
 Er nimmt Stellung zur Finanzierung von Pilotprojekten.
-Er kann Anträge an die Bildungs- und Kulturdirektion stellen.
-
+e * Er kann Anträge an die Bildungs- und Kulturdirektion stellen.
 Art. 7
 Fachräte
 1
@@ -245,16 +239,14 @@ Sie bestimmt die Anzahl Klassen und Anbieter von Brückenangeboten im
 Rahmen der verfügbaren Mittel.
 4
 
-Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts legt
-die Einzugsgebiete der Brückenangebote fest. *
+Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts
+legt die Einzugsgebiete der Brückenangebote fest. *
 Art. 14 *
 2 Schulort
 1
 Der ordentliche Schulort für Lernende ist grundsätzlich *
-a*
-
-der ihrem Wohnort zugeteilte Ort, an dem das geeignete berufsvorbereitende Schuljahr angeboten wird, oder
-b * der ihrem Wohnort nächstgelegene Ort, an dem die geeignete Vorlehrklasse angeboten wird.
+a * der ihrem Wohnort zugeteilte Ort, an dem das geeignete berufsvorbereitende Schuljahr angeboten wird, oder
+b * der ihrem Lehrort nächstgelegene Ort, an dem die geeignete Vorlehrklasse angeboten wird.
 2
 Aus wichtigen Gründen kann davon abgewichen werden, insbesondere *
 a * im Interesse von ausgeglichenen Klassenbeständen,
@@ -262,11 +254,8 @@ b * zur Sicherstellung des regionalen Angebots oder
 c * bei Vorliegen bedeutender persönlicher Gründe der oder des Lernenden.
 3
 Den ausserordentlichen Schulort verfügt auf Gesuch hin oder von Amtes wegen *
-a*
-b*
-
-die zuständige Berufsschulinspektorin oder der zuständige Berufsschulinspektor des Mittelschul- und Berufsbildungsamts, wenn der ausserordentliche Schulort an einer anderen Berufsfachschule liegt, oder
-die zuständige Schulleitung, wenn der ausserordentliche Schulort an einem anderen Standort derselben Berufsfachschule liegt.
+a * die zuständige Berufsschulinspektorin oder der zuständige Berufsschulinspektor des Mittelschul- und Berufsbildungsamts, wenn der ausserordentliche Schulort an einer anderen Berufsfachschule liegt, oder
+b * die zuständige Schulleitung, wenn der ausserordentliche Schulort an einem anderen Standort derselben Berufsfachschule liegt.
 
 435.111
 
@@ -317,19 +306,18 @@ zuständig für *
 a
 b
 c
-d
-e
-f
-g*
 
 die Genehmigung und die Aufhebung der Lehr- und Praktikumsverträge,
 die Begleitung und Beratung der Lehrvertragsparteien,
 die Koordination zwischen den an der beruflichen Grundbildung beteiligten Personen und Organisationen,
+d
 die Erteilung und die Aufhebung der Bildungsbewilligungen,
+e
 die Genehmigung der Verlängerung oder Verkürzung der Bildungsdauer,
+f
 den Entscheid betreffend die Überschreitung der bewilligten Höchstzahl
 der Ausbildungsverhältnisse pro Lehrbetrieb in einem Lehrberuf,
-den Entscheid betreffend die Befreiung der Lernenden von Qualifikationsbereichen und dem entsprechenden Berufsfachschulunterricht,
+g * den Entscheid betreffend die Befreiung der Lernenden von Qualifikationsbereichen und dem entsprechenden Berufsfachschulunterricht,
 
 7
 
@@ -404,8 +392,7 @@ Die Bildungsbewilligung wird erteilt, wenn der Lehrbetrieb über Berufsbildnerin
 29 verfügt und die Abklärungen vor Ort ergeben haben, dass die bundesrechtlichen Anforderungen der jeweiligen Bildungsverordnung erfüllt sind.
 2
 
-Sie kann mit Auflagen verbunden werden, insbesondere wenn der Lehrbetrieb
-noch nicht alle Anforderungen erfüllt.
+Sie kann mit Auflagen verbunden werden, insbesondere wenn der Lehrbetrieb noch nicht alle Anforderungen erfüllt.
 3
 
 Sieht die Bildungsverordnung vor, dass für die Berufsbildnerinnen und Berufsbildner ein Abschluss der höheren Berufsbildung erforderlich ist, so kann die
@@ -489,8 +476,8 @@ und sorgt für die Finanzierung des Angebots. Sie stellt den Lehrbetrieben die
 Kurskosten in Rechnung.
 3
 
-Bei besonderen Verhältnissen, wie eine geringe Anzahl Lehrverhältnisse in einem Lehrberuf, kann das Mittelschul- und Berufsbildungsamt andere geeignete
-Lösungen treffen. *
+Bei besonderen Verhältnissen, wie eine geringe Anzahl Lehrverhältnisse in
+einem Lehrberuf, kann das Mittelschul- und Berufsbildungsamt andere geeignete Lösungen treffen. *
 Art. 32
 2 Koordination
 1
@@ -516,7 +503,7 @@ und bildungsökonomische Aspekte im Vordergrund.
 2
 
 Die Standortgemeinde und die betroffenen Organisationen der Arbeitswelt
-sind vor einem Entscheid über die Errichtung oder Aufhebung von Berufsfachschulen anzuhören.
+sind vor einem Entscheid über die Errichtung oder Aufhebung von Berufsfach schulen anzuhören.
 3
 
 Die Bildungs- und Kulturdirektion bestimmt nach Anhörung der Organisationen der Arbeitswelt die Standorte für die einzelnen Lehrberufe. *
@@ -546,9 +533,8 @@ Kursen Erweiterte Allgemeinbildung (EA-Kurse). *
 Art. 37
 Informationstätigkeit der Organisationen der Arbeitswelt
 1
-Den zuständigen Organisationen der Arbeitswelt ist an den Berufsfachschulen
-in geeigneter Form Gelegenheit zur Information über die eigene Tätigkeit zu
-geben.
+Den zuständigen Organisationen der Arbeitswelt ist an den Berufsfachschulen in geeigneter Form Gelegenheit zur Information über die eigene Tätigkeit
+zu geben.
 Art. 38
 Schulreglement
 1
@@ -581,8 +567,7 @@ Es wird von der Bildungs- und Kulturdirektion genehmigt. *
 
 Art. 38a * Vom Kanton subventionierte private Berufsfachschulen
 1
-Vom Kanton subventionierte private Berufsfachschulen können im Schulreglement von den Bestimmungen dieser Verordnung und ihrer Ausführungserlasse
-abweichen hinsichtlich
+Vom Kanton subventionierte private Berufsfachschulen können im Schulreglement von den Bestimmungen dieser Verordnung und ihrer Ausführungserlasse abweichen hinsichtlich
 a
 b
 c
@@ -610,7 +595,8 @@ Art. 40 *
 Schulrat
 1 Ernennung, Zusammensetzung und Organisation
 1
-Die Bildungs- und Kulturdirektion kann einen Schulrat einsetzen. Die Schulleitung und der Schulrat haben ein Antragsrecht. Bei der Beurteilung über die Einsetzung eines Schulrats werden folgende Kriterien berücksichtigt: *
+Die Bildungs- und Kulturdirektion kann einen Schulrat einsetzen. Die Schulleitung und der Schulrat haben ein Antragsrecht. Bei der Beurteilung über die
+Einsetzung eines Schulrats werden folgende Kriterien berücksichtigt: *
 a
 
 Nutzen des Schulrats für die gewünschte Verankerung in der Arbeitswelt
@@ -687,8 +673,10 @@ Schulen
 Das Amt für Landwirtschaft und Natur (LANAT) ernennt für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Schule einen Schulrat. *
 2
 
-Der Schulrat setzt sich zusammen aus Vertreterinnen und Vertretern der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen sowie verwandten Berufsorganisationen, aktiven Landwirtinnen und Landwirten sowie Bäuerinnen, landwirtschaftlichen Berufsbildnerinnen und Berufsbildnern sowie weiteren Fachleuten. Die Direktorin oder der Direktor der Schule sowie eine angemessene
-Vertretung der Lehrkräfte nehmen mit beratender Stimme teil.
+Der Schulrat setzt sich zusammen aus Vertreterinnen und Vertretern der
+landwirtschaftlichen und bäuerlich-hauswirtschaftlichen sowie verwandten
+Berufsorganisationen, aktiven Landwirtinnen und Landwirten sowie Bäuerinnen, landwirtschaftlichen Berufsbildnerinnen und Berufsbildnern sowie weiteren
+Fachleuten. Die Direktorin oder der Direktor der Schule sowie eine angemessene Vertretung der Lehrkräfte nehmen mit beratender Stimme teil.
 3
 
 Den Organisationen gemäss Absatz 2 steht ein Vorschlagsrecht für ihre Vertretung zu.
@@ -853,17 +841,12 @@ nächstgelegene Berufsfachschule mit dem entsprechenden Angebot. *
 2
 
 Aus wichtigen Gründen kann von diesem Grundsatz abgewichen werden, insbesondere *
-a*
-b*
-
-im Interesse von ausgeglichenen Klassenbeständen,
-zur Sicherstellung eines angemessenen regionalen Berufsfachschulangebots oder
+a * im Interesse von ausgeglichenen Klassenbeständen,
+b * zur Sicherstellung eines angemessenen regionalen Berufsfachschulangebots oder
 c * bei Vorliegen bedeutender persönlicher Gründe der oder des Lernenden.
 3
 Den ausserordentlichen Schulort verfügt auf Gesuch hin oder von Amtes wegen *
-a*
-
-die zuständige Berufsschulinspektorin oder der zuständige Berufsschulinspektor des Mittelschul- und Berufsbildungsamts, wenn der ausserordentliche Schulort an einer anderen Berufsfachschule liegt, oder
+a * die zuständige Berufsschulinspektorin oder der zuständige Berufsschulinspektor des Mittelschul- und Berufsbildungsamts, wenn der ausserordentliche Schulort an einer anderen Berufsfachschule liegt, oder
 b * die zuständige Schulleitung, wenn der ausserordentliche Schulort an einem anderen Standort derselben Berufsfachschule liegt.
 4
 …*
@@ -928,8 +911,9 @@ für eine andere zweckmässige Beschäftigung sorgen.
 4
 
 In schwerwiegenden Fällen kann die Schulleitung auch ohne vorhergehenden
-temporären Ausschluss den Ausschluss der oder des Lernenden von der Schule verfügen bzw. der zuständigen Behörde den Entzug der Genehmigung des
-Vorlehrvertrags oder Lehrvertrags beantragen. *
+temporären Ausschluss den Ausschluss der oder des Lernenden von der
+Schule verfügen bzw. der zuständigen Behörde den Entzug der Genehmigung
+des Vorlehrvertrags oder Lehrvertrags beantragen. *
 5
 
 Die Parteien sind vorgängig anzuhören. Allfällige Beschwerden haben keine
@@ -983,10 +967,8 @@ Art. 58
 1
 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts
 verfügt von Amtes wegen oder auf Gesuch hin den ausserkantonalen Schulbesuch, wenn *
-a*
+a * im betreffenden Lehrberuf ein kantonales Angebot fehlt,
 1)
-
-im betreffenden Lehrberuf ein kantonales Angebot fehlt,
 
 BSG 154.21
 
@@ -994,10 +976,7 @@ BSG 154.21
 
 20
 
-b*
-
-überzählige Lernende die Eröffnung einer unterbesetzten Klasse erfordern
-würden oder
+b * überzählige Lernende die Eröffnung einer unterbesetzten Klasse erfordern würden oder
 c * bedeutende persönliche Gründe der oder des Lernenden vorliegen.
 2
 Lernende mit stipendienrechtlichem Wohnsitz im Kanton Bern, die aus bedeutenden persönlichen Gründen eine Vollzeitausbildung gemäss Artikel 63 oder
@@ -1081,13 +1060,9 @@ den Berufsmaturitätsunterricht anbieten. *
 2
 
 Die Vorbereitung auf die Berufsmaturität erfolgt im Rahmen der bundesrechtlichen Vorschriften wie folgt:
-a*
-b*
-
-während der Dauer einer anerkannten beruflichen Grundbildung (BM 1)
+a * während der Dauer einer anerkannten beruflichen Grundbildung (BM 1)
 oder
-nach Erwerb des eidgenössischen Fähigkeitszeugnisses in einem volloder teilzeitlichen Unterricht (BM 2).
-
+b * nach Erwerb des eidgenössischen Fähigkeitszeugnisses in einem volloder teilzeitlichen Unterricht (BM 2).
 Art. 67
 Eidgenössiche Anerkennung
 1
@@ -1145,13 +1120,9 @@ des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheite
 
 Die KBMK setzt sich wie folgt zusammen:
 
-a*
-b*
-c*
-
-vier Vertreterinnen und Vertreter der Fachhochschulen,
-zwei Vertreterinnen und Vertreter der Organisationen der Arbeitswelt,
-zwei Vertreterinnen und Vertreter des Berner Juras und der französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne,
+a * vier Vertreterinnen und Vertreter der Fachhochschulen,
+b * zwei Vertreterinnen und Vertreter der Organisationen der Arbeitswelt,
+c * zwei Vertreterinnen und Vertreter des Berner Juras und der französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne,
 d * zwei Vertreterinnen und Vertreter der KBB,
 e
 eine Vertreterin oder ein Vertreter der Universität Bern,
@@ -1331,7 +1302,8 @@ Die Prüfungen sind nicht öffentlich. Zutritt haben die Prüfungs- und Aufsicht
 
 4
 
-Gesuche um Massnahmen zum Ausgleich von Benachteiligungen müssen zusammen mit der Anmeldung zum Qualifikationsverfahren eingereicht werden. *
+Gesuche um Massnahmen zum Ausgleich von Benachteiligungen müssen
+zusammen mit der Anmeldung zum Qualifikationsverfahren eingereicht werden. *
 Art. 78
 2 Kantonale Prüfungskommissionen *
 1
@@ -1340,7 +1312,8 @@ Prüfungskommissionen ein und bestimmt deren Zuständigkeit. Diese setzen
 sich mindestens wie folgt zusammen: *
 a
 
-sechs Vertreterinnen oder Vertreter der Organisationen der Arbeitswelt sowie
+sechs Vertreterinnen oder Vertreter der Organisationen der Arbeitswelt
+sowie
 b
 eine Vertreterin oder ein Vertreter der Berufsfachschulen.
 2
@@ -1350,7 +1323,6 @@ b
 c
 d
 e
-f*
 
 beaufsichtigen die Prüfungen,
 verfügen über die Prüfungsergebnisse,
@@ -1358,15 +1330,14 @@ verfügen über die Prüfungsergebnisse,
 ernennen die Chefexpertinnen und Chefexperten,
 ziehen Fachpersonen bei, wenn inhaltliche Fragen zu den Prüfungen zu
 klären sind und
-verfügen Massnahmen nach Artikel 83 Absatz 3.
 
 27
-3
 
 435.111
 
+f * verfügen Massnahmen nach Artikel 83 Absatz 3.
+3
 Sie konstituieren sich selbst.
-
 Art. 79
 3 Nicht kantonale Prüfungskommissionen
 1
@@ -1488,9 +1459,7 @@ Vorbereitende Kurse werden in der Regel nicht gefördert. *
 2
 
 Absolventinnen und Absolventen von vorbereitenden Kursen kann in Ergänzung zu den Beiträgen des Bundes ein Beitrag ausgerichtet werden, wenn *
-a*
-
-vom Anbieter nachgewiesen wird, dass der vorbereitende Kurs nicht
+a * vom Anbieter nachgewiesen wird, dass der vorbereitende Kurs nicht
 wirtschaftlich angeboten werden kann und
 b * es sich um einen Berufsabschluss aus einem Fachbereich handelt, der
 gemäss Interkantonaler Vereinbarung vom 3. September 2014 über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) 1) einem erhöhten öffentlichen Interesse entspricht oder
@@ -1585,7 +1554,8 @@ Die Zusammensetzung, Aufgaben und Kompetenzen der Ausbildungs-, Fachoder Prüfun
 Art. 97
 Aufnahmeverfahren bei zu grosser Nachfrage
 1
-Wenn die Nachfrage nach Ausbildungsplätzen grösser ist als das Angebot, erfolgt die Aufnahme aufgrund der Eignung der Lernenden.
+Wenn die Nachfrage nach Ausbildungsplätzen grösser ist als das Angebot,
+erfolgt die Aufnahme aufgrund der Eignung der Lernenden.
 2
 
 Das Studienreglement regelt das Nähere.
@@ -2128,8 +2098,8 @@ Prüfung.
 Art. 130
 Andere Qualifikationsverfahren gemäss Artikel 32 BBV *
 1
-Das Qualifikationsverfahren, das zum EFZ führt, ist für Personen ohne EFZ
-oder Mittelschulabschluss unentgeltlich, sofern sie stipendienrechtlichen Wohnsitz im Kanton Bern haben. Die Materialkosten werden in Rechnung gestellt. *
+Die anderen Qualifikationsverfahren zum EFZ gemäss Artikel 32 BBV sind für
+Personen mit zivilrechtlichem Wohnsitz im Kanton Bern unentgeltlich. Die Materialkosten werden in Rechnung gestellt. *
 2
 
 Die übrigen Kandidatinnen und Kandidaten übernehmen höchstens 60 Prozent der Kosten.
@@ -2142,11 +2112,9 @@ Art. 130a * Vorbereitende Kurse
 1
 Der kantonale Beitrag gemäss Artikel 91a Absatz 2 an Absolventinnen und
 Absolventen von vorbereitenden Kursen wird ausgerichtet, wenn diese nachweisen, dass *
-a*
-b*
-
-ein Bundesbeitrag ausgerichtet wird und
-ihr stipendienrechtlicher Wohnsitz im Kanton Bern liegt.
+a * ein Bundesbeitrag ausgerichtet wird und
+b * ihr stipendienrechtlicher Wohnsitz zum Zeitpunkt der Absolvierung der
+eidgenössischen Prüfung im Kanton Bern liegt.
 
 435.111
 
@@ -2164,6 +2132,10 @@ Der Beitrag wird nach Absolvierung der eidgenössischen Prüfung ausgerichtet, u
 
 …*
 
+3a
+
+Die Abteilung Weiterbildung und Höhere Berufsbildung des Mittelschul- und
+Berufsbildungsamts verfügt auf entsprechendes Gesuch hin. *
 Art. 130b * Höhere Fachschulen
 1
 Den Anbietern von Bildungsgängen an höheren Fachschulen werden Semesterpauschalen pro studierende Person mit stipendienrechtlichem Wohnsitz im
@@ -2264,9 +2236,7 @@ kantonaler Anbieter entsprechen den vollen Kosten,
 
 44
 
-d*
-
-eines Bildungsgangs an einer kantonalen höheren Fachschule oder eines
+d * eines Bildungsgangs an einer kantonalen höheren Fachschule oder eines
 Bildungsgangs gemäss Artikel 94a Absatz 1 entsprechen den vollen
 Kosten nach Abzug des Pauschalbeitrags des Kantons,
 e * eines Bildungsgangs an einer höheren Fachschule gemäss Artikel 94a
@@ -2334,8 +2304,7 @@ d
 e
 
 der Mitglieder von Prüfungskommissionen,
-der Chefexpertinnen und -experten sowie der Prüfungsexpertinnen und
--experten,
+der Chefexpertinnen und -experten sowie der Prüfungsexpertinnen und experten,
 der Hauptexpertinnen und -experten der KBMK sowie der Expertinnen
 und Experten für die Berufsmaturitätsprüfung (BMP),
 der Fachpersonen aus der beruflichen Praxis und
@@ -2572,7 +2541,6 @@ Art. T4-1 *
 1
 Die finanzielle Förderung von vorbereitenden Kursen, die vor dem 31. Juli
 2017 beginnen, richtet sich auslaufend nach bisherigem Recht.
-
 1)
 
 BSG 430.250
@@ -2584,6 +2552,12 @@ BSG 430.250
 Art. T4-2 *
 1
 Der Kanton Bern genehmigt die Aufhebung der Interkantonalen Fachschulvereinbarung auf den 31. Dezember 2016.
+
+T5 Übergangsbestimmung der Änderung vom 24.11.2021 *
+Art. T5-1 *
+1
+Der ordentliche Schulort von Lernenden in Vorlehren, die vor dem 1. Februar
+2022 begonnen haben, richtet sich auslaufend nach bisherigem Recht.
 
 A1 … *
 Art. A1-1–A1-4 *
@@ -2822,8 +2796,15 @@ BAG-Fundstelle
 09-46
 
 435.111
+
+52
+
 Beschluss
 08.04.2009
+
+Inkrafttreten
+01.07.2009
+
 14.10.2009
 20.01.2010
 20.01.2010
@@ -2867,11 +2848,7 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
-29.10.2014
 
-52
-Inkrafttreten
-01.07.2009
 01.01.2010
 01.01.2010
 01.01.2010
@@ -2911,14 +2888,14 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 
 Element
-Art. A1-1 Abs. 2, d
+Art. A1-1 Abs. 2,
+d
 Art. 9
 Titel 6.1
 Art. 112a
@@ -2962,10 +2939,13 @@ Art. 4 Abs. 1
 Art. 4 Abs. 1, f
 Art. 12 Abs. 1
 Art. 13
-Art. 16
 
 Änderung
 aufgehoben
+
+BAG-Fundstelle
+09-46
+
 geändert
 geändert
 eingefügt
@@ -3005,14 +2985,11 @@ geändert
 Titel geändert
 geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
 geändert
 
-BAG-Fundstelle
-09-46
 09-119
 10-20
 10-20
@@ -3052,7 +3029,6 @@ BAG-Fundstelle
 14-31
 14-31
 14-31
-14-104
 14-104
 14-104
 14-104
@@ -3116,13 +3092,13 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 01.01.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3155,6 +3131,7 @@ Inkrafttreten
 01.01.2015
 
 Element
+Art. 16
 Art. 17
 Art. 18
 Art. 18a
@@ -3199,9 +3176,9 @@ Art. 95 Abs. 1
 Art. 99 Abs. 2
 Art. 104 Abs. 1, f
 Art. 104 Abs. 2
-Titel 4.3
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
@@ -3242,7 +3219,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -3325,7 +3301,7 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
-05.07.2017
+29.10.2014
 05.07.2017
 05.07.2017
 05.07.2017
@@ -3345,6 +3321,7 @@ Beschluss
 
 54
 Inkrafttreten
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3389,9 +3366,9 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2017
 
 Element
+Titel 4.3
 Art. 113
 Art. 113 Abs. 1
 Art. 113 Abs. 2
@@ -3436,20 +3413,20 @@ Art. 77 Abs. 1, c
 Art. 77 Abs. 4
 Titel 3.1
 Art. 88
-Titel 3.2
 
 Änderung
-Titel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -3483,7 +3460,6 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
 
 BAG-Fundstelle
 14-104
@@ -3514,7 +3490,7 @@ BAG-Fundstelle
 14-104
 14-104
 14-104
-17-036
+14-104
 17-036
 17-036
 17-036
@@ -3557,6 +3533,7 @@ Beschluss
 05.07.2017
 05.07.2017
 05.07.2017
+05.07.2017
 
 Inkrafttreten
 01.08.2017
@@ -3579,6 +3556,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2017
 
 05.07.2017
 
@@ -3611,7 +3589,6 @@ Inkrafttreten
 23.05.2018
 23.05.2018
 23.05.2018
-23.05.2018
 
 01.08.2017
 01.08.2017
@@ -3622,7 +3599,6 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.07.2018
 01.07.2018
 01.07.2018
 01.07.2018
@@ -3631,6 +3607,7 @@ Inkrafttreten
 01.07.2018
 
 Element
+Titel 3.2
 Art. 91 Abs. 1
 Art. 91a
 Art. 91a Abs. 1
@@ -3675,9 +3652,9 @@ Art. 4 Abs. 2
 Art. 4 Abs. 4
 Art. 40 Abs. 2a
 Art. 40 Abs. 3
-Art. 69 Abs. 1
 
 Änderung
+geändert
 geändert
 Titel geändert
 geändert
@@ -3720,6 +3697,7 @@ BAG-Fundstelle
 17-036
 17-036
 17-036
+17-036
 
 eingefügt
 
@@ -3752,7 +3730,6 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 
 17-036
 17-036
@@ -3763,7 +3740,6 @@ geändert
 17-036
 17-036
 17-036
-18-043
 18-043
 18-043
 18-043
@@ -3778,6 +3754,7 @@ Beschluss
 23.05.2018
 23.05.2018
 23.05.2018
+23.05.2018
 22.08.2018
 22.08.2018
 22.08.2018
@@ -3809,7 +3786,6 @@ Beschluss
 03.07.2019
 03.07.2019
 03.07.2019
-16.09.2020
 16.09.2020
 16.09.2020
 16.09.2020
@@ -3826,6 +3802,7 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.07.2018
 01.10.2018
 01.10.2018
 01.10.2018
@@ -3857,7 +3834,6 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
-01.11.2020
 01.11.2020
 01.11.2020
 01.11.2020
@@ -3868,6 +3844,7 @@ Inkrafttreten
 01.11.2020
 
 Element
+Art. 69 Abs. 1
 Art. 69 Abs. 2, a
 Art. 69 Abs. 2, b
 Art. 69 Abs. 2, c
@@ -3912,7 +3889,6 @@ Art. 6 Abs. 1, e
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3
-Art. 8 Abs. 1
 
 Änderung
 geändert
@@ -3921,22 +3897,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -3948,7 +3925,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -3967,6 +3943,7 @@ BAG-Fundstelle
 18-043
 18-043
 18-043
+18-043
 18-059
 18-059
 18-059
@@ -3998,7 +3975,6 @@ BAG-Fundstelle
 19-044
 19-044
 19-044
-20-098
 20-098
 20-098
 20-098
@@ -4105,6 +4081,7 @@ Inkrafttreten
 01.11.2020
 
 Element
+Art. 8 Abs. 1
 Art. 11 Abs. 2
 Art. 11a Abs. 1
 Art. 11a Abs. 2
@@ -4149,7 +4126,6 @@ Art. 61 Abs. 1
 Art. 64 Abs. 2
 Art. 65 Abs. 2
 Art. 66 Abs. 1
-Art. 67 Abs. 2
 
 Änderung
 geändert
@@ -4342,6 +4318,7 @@ Inkrafttreten
 01.11.2020
 
 Element
+Art. 67 Abs. 2
 Art. 67 Abs. 3
 Art. 68 Abs. 3
 Art. 68a Abs. 2
@@ -4386,7 +4363,6 @@ Art. 118 Abs. 1
 Art. 122 Abs. 1
 Art. 122 Abs. 2
 Art. 125 Abs. 1
-Art. 128 Abs. 3
 
 Änderung
 geändert
@@ -4483,6 +4459,9 @@ BAG-Fundstelle
 20-098
 
 59
+
+435.111
+
 Beschluss
 16.09.2020
 16.09.2020
@@ -4492,8 +4471,11 @@ Beschluss
 16.09.2020
 16.09.2020
 16.09.2020
+16.09.2020
+24.11.2021
+24.11.2021
+24.11.2021
 
-435.111
 Inkrafttreten
 01.11.2020
 01.11.2020
@@ -4503,8 +4485,25 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.11.2020
+01.01.2022
+01.01.2022
+01.01.2022
+
+24.11.2021
+
+01.01.2022
+
+24.11.2021
+24.11.2021
+24.11.2021
+
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
+Art. 128 Abs. 3
 Art. 130a Abs. 2
 Art. 130b Abs. 3
 Art. 131 Abs. 3
@@ -4513,8 +4512,21 @@ Art. 134a Abs. 1
 Art. 138 Abs. 1
 Art. 139a Abs. 1
 Art. 141 Abs. 1
+Art. 14 Abs. 1, b
+Art. 130 Abs. 1
+Art. 130a Abs. 1,
+a
+Art. 130a Abs. 1,
+b
+Art. 130a Abs. 3a
+Titel T5
+Art. T5-1
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4533,6 +4545,22 @@ BAG-Fundstelle
 20-098
 20-098
 20-098
+20-098
+21-116
+21-116
+21-116
+
+geändert
+
+21-116
+
+eingefügt
+eingefügt
+eingefügt
+
+21-116
+21-116
+21-116
 
 435.111
 
@@ -4571,6 +4599,7 @@ Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
 Art. 14 Abs. 2
 Art. 14 Abs. 2, a
 Art. 14 Abs. 2, b
@@ -4581,7 +4610,6 @@ Art. 14 Abs. 3, a
 Art. 14 Abs. 3, b
 Art. 16
 Art. 16 Abs. 1
-Art. 17
 
 Beschluss
 09.11.2005
@@ -4615,6 +4643,7 @@ Beschluss
 22.08.2018
 22.08.2018
 22.08.2018
+24.11.2021
 22.08.2018
 22.08.2018
 22.08.2018
@@ -4625,7 +4654,6 @@ Beschluss
 22.08.2018
 29.10.2014
 16.09.2020
-29.10.2014
 
 Inkrafttreten
 01.01.2006
@@ -4659,6 +4687,7 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.10.2018
+01.01.2022
 01.10.2018
 01.10.2018
 01.10.2018
@@ -4669,7 +4698,6 @@ Inkrafttreten
 01.10.2018
 01.01.2015
 01.11.2020
-01.01.2015
 
 Änderung
 Erstfassung
@@ -4704,6 +4732,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4713,7 +4742,6 @@ geändert
 eingefügt
 geändert
 geändert
-aufgehoben
 
 BAG-Fundstelle
 05-136
@@ -4747,6 +4775,7 @@ BAG-Fundstelle
 18-059
 18-059
 18-059
+21-116
 18-059
 18-059
 18-059
@@ -4757,10 +4786,10 @@ BAG-Fundstelle
 18-059
 14-104
 20-098
-14-104
 
 61
 Element
+Art. 17
 Art. 18
 Art. 18a
 Art. 18a
@@ -4805,10 +4834,10 @@ Art. 40 Abs. 5
 Art. 41 Abs. 1, b
 Art. 41 Abs. 1, b
 Art. 43 Abs. 1
-Art. 43 Abs. 5
 
 435.111
 Beschluss
+29.10.2014
 29.10.2014
 08.04.2009
 29.10.2014
@@ -4853,9 +4882,9 @@ Beschluss
 28.03.2007
 16.09.2020
 28.03.2007
-16.09.2020
 
 Inkrafttreten
+01.01.2015
 01.01.2015
 01.07.2009
 01.01.2015
@@ -4900,9 +4929,9 @@ Inkrafttreten
 01.08.2007
 01.11.2020
 01.08.2007
-01.11.2020
 
 Änderung
+aufgehoben
 aufgehoben
 eingefügt
 Titel geändert
@@ -4947,9 +4976,9 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+14-104
 14-104
 09-46
 14-104
@@ -4994,10 +5023,10 @@ BAG-Fundstelle
 07-57
 20-098
 07-57
-20-098
 
 435.111
 Element
+Art. 43 Abs. 5
 Art. 44
 Art. 45 Abs. 1
 Art. 45 Abs. 3
@@ -5042,10 +5071,10 @@ Art. 58 Abs. 1
 Art. 58 Abs. 1
 Art. 58 Abs. 1, a
 Art. 58 Abs. 1, b
-Art. 58 Abs. 1, c
 
 62
 Beschluss
+16.09.2020
 20.06.2012
 20.06.2012
 20.06.2012
@@ -5090,9 +5119,9 @@ Beschluss
 16.09.2020
 03.07.2019
 03.07.2019
-03.07.2019
 
 Inkrafttreten
+01.11.2020
 01.09.2012
 01.09.2012
 01.09.2012
@@ -5137,9 +5166,9 @@ Inkrafttreten
 01.11.2020
 01.08.2019
 01.08.2019
-01.08.2019
 
 Änderung
+geändert
 aufgehoben
 geändert
 geändert
@@ -5182,11 +5211,11 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+20-098
 12-56
 12-56
 12-56
@@ -5231,10 +5260,10 @@ BAG-Fundstelle
 20-098
 19-044
 19-044
-19-044
 
 63
 Element
+Art. 58 Abs. 1, c
 Art. 58 Abs. 2
 Art. 59 Abs. 1
 Art. 61 Abs. 1
@@ -5279,10 +5308,10 @@ Art. 74 Abs. 1
 Art. 75 Abs. 1
 Art. 75 Abs. 4
 Art. 75 Abs. 4
-Art. 76 Abs. 1
 
 435.111
 Beschluss
+03.07.2019
 03.07.2019
 16.09.2020
 16.09.2020
@@ -5327,9 +5356,9 @@ Beschluss
 16.09.2020
 29.10.2014
 16.09.2020
-16.09.2020
 
 Inkrafttreten
+01.08.2019
 01.08.2019
 01.11.2020
 01.11.2020
@@ -5374,9 +5403,9 @@ Inkrafttreten
 01.11.2020
 01.01.2015
 01.11.2020
-01.11.2020
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -5421,9 +5450,9 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 
 BAG-Fundstelle
+19-044
 19-044
 20-098
 20-098
@@ -5468,10 +5497,10 @@ BAG-Fundstelle
 20-098
 14-104
 20-098
-20-098
 
 435.111
 Element
+Art. 76 Abs. 1
 Art. 77
 Art. 77 Abs. 1
 Art. 77 Abs. 1
@@ -5516,10 +5545,10 @@ Art. 91a Abs. 1, b
 Art. 91a Abs. 2
 Art. 91a Abs. 2, a
 Art. 91a Abs. 2, b
-Art. 91a Abs. 2, c
 
 64
 Beschluss
+16.09.2020
 20.06.2012
 20.06.2012
 05.07.2017
@@ -5557,7 +5586,6 @@ Beschluss
 29.10.2014
 05.07.2017
 29.10.2014
-05.07.2017
 05.07.2017
 05.07.2017
 05.07.2017
@@ -5567,6 +5595,7 @@ Beschluss
 05.07.2017
 
 Inkrafttreten
+01.11.2020
 01.09.2012
 01.09.2012
 01.08.2017
@@ -5604,7 +5633,6 @@ Inkrafttreten
 01.01.2015
 01.08.2017
 01.01.2015
-01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -5614,6 +5642,7 @@ Inkrafttreten
 01.08.2017
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -5656,11 +5685,11 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+20-098
 12-56
 12-56
 17-036
@@ -5698,7 +5727,6 @@ BAG-Fundstelle
 14-104
 17-036
 14-104
-17-036
 17-036
 17-036
 17-036
@@ -5709,6 +5737,7 @@ BAG-Fundstelle
 
 65
 Element
+Art. 91a Abs. 2, c
 Art. 91a Abs. 3
 Art. 91a Abs. 4
 Art. 91a Abs. 4
@@ -5753,10 +5782,10 @@ Art. 107 Abs. 1
 Art. 107 Abs. 2
 Art. 108
 Art. 109
-Art. 110
 
 435.111
 Beschluss
+05.07.2017
 05.07.2017
 05.07.2017
 16.09.2020
@@ -5801,9 +5830,9 @@ Beschluss
 10.01.2013
 08.04.2009
 08.04.2009
-08.04.2009
 
 Inkrafttreten
+01.08.2017
 01.08.2017
 01.08.2017
 01.11.2020
@@ -5848,11 +5877,11 @@ Inkrafttreten
 01.08.2013
 01.07.2009
 01.07.2009
-01.07.2009
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -5894,10 +5923,10 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+17-036
 17-036
 17-036
 20-098
@@ -5942,10 +5971,10 @@ BAG-Fundstelle
 13-9
 09-46
 09-46
-09-46
 
 435.111
 Element
+Art. 110
 Art. 111 Abs. 1
 Art. 111 Abs. 2
 Art. 111 Abs. 3
@@ -5988,13 +6017,14 @@ Art. 128 Abs. 3
 Art. 130
 Art. 130 Abs. 1
 Art. 130 Abs. 1
+Art. 130 Abs. 1
 Art. 130a
-Art. 130a Abs. 1
 
 66
 Beschluss
 08.04.2009
 08.04.2009
+08.04.2009
 16.09.2020
 16.09.2020
 20.01.2010
@@ -6035,12 +6065,13 @@ Beschluss
 20.06.2012
 20.06.2012
 29.10.2014
+24.11.2021
 29.10.2014
-05.07.2017
 
 Inkrafttreten
 01.07.2009
 01.07.2009
+01.07.2009
 01.11.2020
 01.11.2020
 01.01.2010
@@ -6081,10 +6112,11 @@ Inkrafttreten
 01.09.2012
 01.09.2012
 01.01.2015
+01.01.2022
 01.01.2015
-01.08.2017
 
 Änderung
+aufgehoben
 geändert
 geändert
 geändert
@@ -6127,12 +6159,13 @@ geändert
 Titel geändert
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 
 BAG-Fundstelle
 09-46
 09-46
+09-46
 20-098
 20-098
 10-20
@@ -6173,13 +6206,18 @@ BAG-Fundstelle
 12-56
 12-56
 14-104
+21-116
 14-104
-17-036
 
 67
 Element
+Art. 130a Abs. 1
 Art. 130a Abs. 1,
 a
+Art. 130a Abs. 1,
+a
+Art. 130a Abs. 1,
+b
 Art. 130a Abs. 1,
 b
 Art. 130a Abs. 2
@@ -6190,6 +6228,7 @@ a
 Art. 130a Abs. 3,
 b
 Art. 130a Abs. 4
+Art. 130a Abs. 3a
 Art. 130b
 Art. 130b Abs. 3
 Art. 131 Abs. 3
@@ -6218,24 +6257,31 @@ Art. 141 Abs. 1, m
 Art. 141 Abs. 1, o
 Art. 141 Abs. 1, p
 Art. 143
-Art. 144 Abs. 1
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
 
 435.111
 Beschluss
 05.07.2017
+05.07.2017
 
 Inkrafttreten
 01.08.2017
+01.08.2017
 
 Änderung
+geändert
 eingefügt
 
 BAG-Fundstelle
 17-036
+17-036
+
+24.11.2021
+
+01.01.2022
+
+geändert
+
+21-116
 
 05.07.2017
 
@@ -6244,6 +6290,14 @@ BAG-Fundstelle
 eingefügt
 
 17-036
+
+24.11.2021
+
+01.01.2022
+
+geändert
+
+21-116
 
 05.07.2017
 16.09.2020
@@ -6274,6 +6328,7 @@ aufgehoben
 17-036
 
 05.07.2017
+24.11.2021
 29.10.2014
 16.09.2020
 16.09.2020
@@ -6302,13 +6357,9 @@ aufgehoben
 29.10.2014
 29.10.2014
 29.10.2014
-29.10.2014
-08.04.2009
-08.04.2009
-20.01.2010
-20.01.2010
 
 01.08.2017
+01.01.2022
 01.01.2015
 01.11.2020
 01.11.2020
@@ -6337,14 +6388,10 @@ aufgehoben
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2014
-01.07.2009
-01.07.2009
-01.01.2010
-01.01.2010
 
 aufgehoben
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -6372,13 +6419,9 @@ aufgehoben
 geändert
 eingefügt
 aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 17-036
+21-116
 14-104
 20-098
 20-098
@@ -6407,65 +6450,100 @@ eingefügt
 14-104
 14-104
 14-104
-14-104
-09-46
-09-46
-10-20
-10-20
 
 435.111
 Element
+Art. 144 Abs. 1
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
 Titel T4
 Art. T4-1
 Art. T4-2
+Titel T5
+Art. T5-1
 Titel A1
 Art. A1-1
-Art. A1-1 Abs. 2, d
+Art. A1-1 Abs. 2,
+d
 Art. A1-2
 Art. A1-3
 Art. A1-4
 
 68
 Beschluss
+29.10.2014
+08.04.2009
+08.04.2009
+20.01.2010
+20.01.2010
 05.07.2017
 05.07.2017
 05.07.2017
+24.11.2021
+24.11.2021
 29.10.2014
 29.10.2014
 08.04.2009
-29.10.2014
-29.10.2014
-29.10.2014
 
 Inkrafttreten
+01.01.2014
+01.07.2009
+01.07.2009
+01.01.2010
+01.01.2010
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2022
+01.01.2022
 01.08.2015
 01.08.2015
 01.07.2009
-01.08.2015
-01.08.2015
-01.08.2015
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+14-104
+09-46
+09-46
+10-20
+10-20
 17-036
 17-036
 17-036
+21-116
+21-116
 14-104
 14-104
 09-46
+
+29.10.2014
+29.10.2014
+29.10.2014
+
+01.08.2015
+01.08.2015
+01.08.2015
+
+aufgehoben
+aufgehoben
+aufgehoben
+
 14-104
 14-104
 14-104
