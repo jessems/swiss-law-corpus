@@ -4,14 +4,14 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Trattato dell' 11 aprile 2000 tra la Confederazione svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein (con acc.)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2001-112-20210101-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
 0.641.851.41
 
-<sup></sup>RU **2001** 826; FF **2000** 3302
+RU **2001** 826; FF **2000** 3302
 
 Traduzione
 
@@ -19,15 +19,9 @@ Trattato
 
 tra la Confederazione Svizzera e il Principato del Liechtenstein<br>concernente la tassa sul traffico pesante commisurata alle prestazioni<br>nel Principato del Liechtenstein
 
-Concluso l’11 aprile 2000
+Concluso l’11 aprile 2000<br>Approvato dall’Assemblea federale l’11 dicembre 2000[^1]<br>Ratificato con strumenti scambiati il 18 dicembre 2000<br>Entrato in vigore il 1° gennaio 2001
 
-Approvato dall’Assemblea federale l’11 dicembre 2000[^1]
-
-Ratificato con strumenti scambiati il 18 dicembre 2000
-
-Entrato in vigore il 1° gennaio 2001
-
-(Stato 1° gennaio 2021)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza Serenissima il Principe del Liechtenstein,
 
@@ -92,7 +86,7 @@ hanno convenuto le disposizioni seguenti:
 
 <sup>1</sup> Il Principato del Liechtenstein assume nel suo diritto interno le prescrizioni della legislazione svizzera in materia di tassa sul traffico pesante, in conformità delle seguenti disposizioni.
 
-<sup>2</sup> La legislazione concernente la tassa sul traffico pesante determinante nel Principato del Liechtenstein al momento dell’entrata in vigore del presente accordo è menzionata negli allegati I a III. L’Amministrazione federale delle dogane notifica alle autorità del Liechtenstein le modifiche concernenti gli allegati I a III conformemente all’articolo 1 capoverso 3 del trattato.
+<sup>2</sup> La legislazione concernente la tassa sul traffico pesante determinante nel Principato del Liechtenstein al momento dell’entrata in vigore del presente accordo è menzionata negli allegati I a III. L’Amministrazione federale delle dogane[^2] notifica alle autorità del Liechtenstein le modifiche concernenti gli allegati I a III conformemente all’articolo 1 capoverso 3 del trattato.
 
 <sup>3</sup> Per garantire un’applicazione uniforme del diritto relativo alla tassa sul traffico pesante sono previste nel Liechtenstein sanzioni equivalenti almeno a quelle del diritto svizzero per infrazioni analoghe.
 
@@ -104,7 +98,7 @@ Al fine della riscossione della tassa sul traffico pesante, i territori nazional
 
 <sup>1</sup>
 
-L’Amministrazione federale delle dogane applica in nome del Principato del Liechtenstein la legislazione concernente la tassa sul traffico pesante nel territorio dello stesso per quanto concerne:
+L’Amministrazione federale delle dogane[^3] applica in nome del Principato del Liechtenstein la legislazione concernente la tassa sul traffico pesante nel territorio dello stesso per quanto concerne:
 
 - a) i veicoli del Liechtenstein assoggettati alla tassa commisurata alle prestazioni;
 - b) i veicoli esteri che entrano nel Liechtenstein nel territorio comune d’applicazione.
@@ -122,11 +116,11 @@ Essa applica la legislazione del Liechtenstein, ma il diritto procedurale svizze
 
 ###### Art. 4 Veicoli del Liechtenstein
 
-Gli autoveicoli immatricolati nel Principato del Liechtenstein assoggettati alla tassa sul traffico pesante, nonché i trattori a sella leggeri utilizzati per trainare rimorchi di trasporto assoggettati alla tassa sul traffico pesante, devono essere equipaggiati con un apparecchio elettronico per la rilevazione del chilometraggio riconosciuto dall’Amministrazione federale delle dogane conformemente alle disposizione dell’Allegato II.
+Gli autoveicoli immatricolati nel Principato del Liechtenstein assoggettati alla tassa sul traffico pesante, nonché i trattori a sella leggeri utilizzati per trainare rimorchi di trasporto assoggettati alla tassa sul traffico pesante, devono essere equipaggiati con un apparecchio elettronico per la rilevazione del chilometraggio riconosciuto dall’Amministrazione federale delle dogane[^4] conformemente alle disposizione dell’Allegato II.
 
 ###### Art. 5 Provvedimenti edili
 
-D’intesa con le competenti autorità del Liechtenstein, l’Amministrazione federale delle dogane può equipaggiare i valichi di confine con Paesi terzi situati nel territorio del Principato del Liechtenstein con le apparecchiature necessarie all’esecuzione della legislazione concernente la tassa sul traffico pesante.
+D’intesa con le competenti autorità del Liechtenstein, l’Amministrazione federale delle dogane[^5] può equipaggiare i valichi di confine con Paesi terzi situati nel territorio del Principato del Liechtenstein con le apparecchiature necessarie all’esecuzione della legislazione concernente la tassa sul traffico pesante.
 
 ###### Art. 6 Ripartizione dei proventi della tassa
 
@@ -134,11 +128,11 @@ D’intesa con le competenti autorità del Liechtenstein, l’Amministrazione fe
 
 <sup>2</sup> Ogni Stato contraente riceve annualmente dalla casa comune la quotaparte del provento netto della tassa sul traffico pesante determinata secondo il metodo di ripartizione previsto nell’Allegato IV.
 
-<sup>3</sup> È reputato provento netto il provento dopo deduzione delle restituzioni e delle spese annue di gestione dell’Amministrazione federale delle dogane e delle altre autorità esecutive tenendo conto delle spese d’investimento. Per spese di gestione s’intendono tutte le spese per la riscossione della tassa sul traffico pesante.
+<sup>3</sup> È reputato provento netto il provento dopo deduzione delle restituzioni e delle spese annue di gestione dell’Amministrazione federale delle dogane[^6] e delle altre autorità esecutive tenendo conto delle spese d’investimento. Per spese di gestione s’intendono tutte le spese per la riscossione della tassa sul traffico pesante.
 
 ###### Art. 7 Compenso per le prestazioni esecutive
 
-Per le prestazioni relative all’esecuzione della legislazione concernente la tassa sul traffico pesante l’Ufficio della circolazione[^2] del Liechtenstein riceve un compenso analogamente ai Cantoni svizzeri, secondo l’Allegato III.
+Per le prestazioni relative all’esecuzione della legislazione concernente la tassa sul traffico pesante l’Ufficio della circolazione[^7] del Liechtenstein riceve un compenso analogamente ai Cantoni svizzeri, secondo l’Allegato III.
 
 ###### Art. 8 Assistenza reciproca
 
@@ -174,7 +168,7 @@ Per le prestazioni relative all’esecuzione della legislazione concernente la t
 
 ###### Art. 12 Abrogazione del diritto previgente
 
-Lo scambio di note del 22 dicembre 1995/19 febbraio 1996[^3] tra la Svizzera e il Principato del Liechtenstein concernente la riscossione di una tassa sul traffico pesante e di una tassa per l’utilizzazione delle strade nazionali è abrogato, per quanto concerne la riscossione della tassa sul traffico pesante nel territorio del Principato del Liechtenstein.
+Lo scambio di note del 22 dicembre 1995/19 febbraio 1996[^8] tra la Svizzera e il Principato del Liechtenstein concernente la riscossione di una tassa sul traffico pesante e di una tassa per l’utilizzazione delle strade nazionali è abrogato, per quanto concerne la riscossione della tassa sul traffico pesante nel territorio del Principato del Liechtenstein.
 
 ###### Art. 13 Entrata in vigore e durata di validità
 
@@ -219,7 +213,7 @@ Allegato III
 
 Le ordinanze dipartimentali qui appresso che si fondano sull’ordinanza concernente la tassa sul traffico pesante:
 
-Ordinanza del DFF del 1° settembre 2000 concernente le restituzioni della tassa sul traffico pesante per i percorsi iniziali e finali eseguiti nel traffico combinato non accompagnato[^4]*.
+Ordinanza del DFF del 1° settembre 2000 concernente le restituzioni della tassa sul traffico pesante per i percorsi iniziali e finali eseguiti nel traffico combinato non accompagnato[^9]*.
 
 Þ RS **641.811.22**; RU **2000** 2621
 
@@ -270,7 +264,7 @@ Allegato IV
 
 3.4 Rapporto ponderale importazione-esportazione dirette <br>(commercio esterno) (2018)
 
-(Fonte: Statistica dell’Amministrazione federale delle dogane)
+(Fonte: Statistica dell’Amministrazione federale delle dogane*[^10]*)
 
 | Quota Svizzera totale in t |  |  |
 |---|---|---|
@@ -285,6 +279,12 @@ Allegato IV
 | Quota Liechtenstein | 800 289 : 71 017 507 × 100 | 1,127 % |
 
 [^1]: RU 2001 825
-[^2]: Nuova denominazione giusta la comunicazione del Principato del Liechtenstein del 13 dic. 2019, in vigore dal 1° ott. 2019 (RU 2020 143).
-[^3]: RS 0.741.751.4
-[^4]: * La data dell’entrata in vigore dell’O verrà comunicata alle autorità del Liechtenstein per la via diplomatica.
+[^2]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^3]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^4]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^5]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^6]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^7]: Nuova denominazione giusta la comunicazione del Principato del Liechtenstein del 13 dic. 2019, in vigore dal 1° ott. 2019 (RU 2020 143).
+[^8]: RS 0.741.751.4
+[^9]: * La data dell’entrata in vigore dell’O verrà comunicata alle autorità del Liechtenstein per la via diplomatica.
+[^10]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
