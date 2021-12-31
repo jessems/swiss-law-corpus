@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordonnance du 5 décembre 2014 sur les finances et la comptabilité du domaine des EPF"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-770-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-770-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les finances et la comptabilité du domaine des EPF
 
-du 5 décembre 2014 (Etat le 1<sup>er</sup> janvier 2021)
+du 5 décembre 2014 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -48,7 +48,11 @@ Tous les fonds ne provenant pas directement des contributions financières direc
 
 Lorsque l’affectation prévue d’une libéralité (succession, leg ou donation) assortie de charges ne peut plus être réalisée, l’organe compétent pour administrer les fonds statue sur l’utilisation qui en sera faite.
 
-###### Art. 2b[^4]
+###### Art. 2b[^4] Revenus de la vente d’énergie
+
+<sup>1</sup> Lorsque les EPF ou les établissements de recherche vendent de l’énergie dont ils n’ont pas l’usage, 90 % des revenus bruts issus de cette vente sont versés à la caisse fédérale.
+
+<sup>2</sup> Le Conseil des EPF prévoit et motive dans le cadre du budget les revenus escomptés de la vente d’énergie.
 
 # Chapitre 2 Présentation des comptes
 
@@ -508,7 +512,7 @@ Annexe 2
 [^1]: RS 414.110
 [^2]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4987).
 [^3]: Introduit par le ch. I de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3227).
-[^4]: Introduit par le ch. II de l’O du 5 avr. 2017 (RO 2017 2555). Abrogé par le ch. I de l’O du 4 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 4987).
+[^4]: Introduit par le ch. II de l’O du 5 avr. 2017 (RO 2017 2555). Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 605).
 [^5]: www.ifac.org/fr/public-sector
 [^6]: Nouvelle expression selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2555). Il a été tenu compte de cette mod. dans tout le texte.
 [^7]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4987).
