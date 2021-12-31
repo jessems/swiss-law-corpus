@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Federal Act of 20 June 2014 on Foodstuffs and Utility Articles (Foodstuffs Act, FSA)"
 short: "FSA"
 lang: "en"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/en/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2017-62-20220101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Foodstuffs and Utility Articles
 
 (Foodstuffs Act, FSA)
 
-of 20 June 2014 (Status as of 1 May 2021)
+of 20 June 2014 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -396,7 +396,7 @@ The following shall not be made available to the general public:
 
 ###### Art. 26 Self-supervision
 
-<sup>1</sup> Any person who manufactures, handles, stores, transports, places on the market, imports, exports or carries in transit foodstuffs or utility articles must ensure that the statutory requirements are complied with. He or she is obliged to ensure self-supervision..
+<sup>1</sup> Any person who manufactures, handles, stores, transports, places on the market, imports, exports or carries in transit foodstuffs or utility articles must ensure that the statutory requirements are complied with. He or she is obliged to ensure self-supervision.
 
 <sup>2</sup> Official inspection does not imply an exemption from the obligation to carry out self-supervision.
 
@@ -884,7 +884,7 @@ In terms of their statutory duties, the following authorities may process data i
 
 - a. the FSVO: to guarantee the safety of foodstuffs and utility articles, the hygiene of foodstuffs and utility articles, protection against deception, fodder safety, animal welfare, animal protection and faultless primary production;
 - b. the FOAG: to guarantee the safety of foodstuffs and utility articles, the hygiene of foodstuffs and utility articles, protection against deception, fodder safety, animal welfare, animal protection and faultless primary production;
-- c. the Federal Federal Customs Administration (FCA): for the purpose of carrying out its duties under Article 38 paragraph 1;
+- c.[^16] the Federal Office for Customs and Border Security (FOCBS): for the purpose of carrying out its duties under Article 38 paragraph 1;
 - d. the cantonal enforcement authorities: to fulfil their duties in their respective areas of responsibility.
 
 <sup>5</sup>
@@ -893,11 +893,11 @@ In order to fulfil their duties, the following authorities may access the follow
 
 - a. the FSVO: data on the safety of foodstuffs and utility articles, the hygiene of foodstuffs and utility articles, protection against deception, fodder safety, animal welfare, animal protection and primary production;
 - b. the FOAG: data on the safety of foodstuffs and utility articles, the hygiene of foodstuffs and utility articles, protection against deception, fodder safety, animal welfare, animal protection and primary production;
-- c. the FCA: data for the purpose of carrying out its duties under Article 38 paragraph 1;
+- c.[^17] the FOCBS: data for the purpose of carrying out its duties under Article 38 paragraph 1;
 - d. other federal agencies responsible for implementing this Act: data that they require to fulfil the duties assigned to them, provided the Federal Council so provides;
 - e. the cantonal enforcement authorities: data on the safety of foodstuffs and utility articles, the hygiene of foodstuffs and utility articles, protection against deception, fodder safety, animal welfare, animal protection and primary production;
 - f. third parties assigned public duties under Article 55: data that they require to fulfil the duties assigned to them;
-- g. third parties entrusted with public duties under Articles 14–16, 18, 64 and 180 of the Agriculture Act of 29 April 1998[^16]: data that they require to fulfil the duties assigned to them.
+- g. third parties entrusted with public duties under Articles 14–16, 18, 64 and 180 of the Agriculture Act of 29 April 1998[^18]: data that they require to fulfil the duties assigned to them.
 
 <sup>6</sup>
 
@@ -953,19 +953,19 @@ Any person who wilfully:
 - j. contravenes the regulations on the labelling, presentation or advertising of foodstuffs or utility articles;
 - k. contravenes the regulations on self-supervision under Article 26, the obligation to notify under Article 27, traceability under Article 28 or the licensing and the reporting requirements;
 
-shall be liable to a fine not exceeding 40,000 francs.
+shall be liable to a fine not exceeding 40 000 francs.
 
 <sup>2</sup> If the offender acts on a commercial basis or for financial gain, the penalty shall be a fine not exceeding 80 000 francs.
 
 <sup>3</sup> Attempts and complicity are also offences.
 
-<sup>4</sup> If the offender acts through negligence, he shall be liable to a fine not exceeding 20,000 francs.
+<sup>4</sup> If the offender acts through negligence, he shall be liable to a fine not exceeding 20 000 francs.
 
 <sup>5</sup> If the enforcement authorities obtain information on the basis of the obligation to provide support and information in Article 29 paragraph 1, such information is only admissible in criminal proceedings against the person concerned if that person consents or if the information could have been obtained without that person’s cooperation.
 
 ###### Art. 65 Offences in commercial establishments, forgery of documents
 
-The criminal provisions on offences in commercial establishments and on the forgery of documents under Articles 6, 7 and 15 of the Federal Act of 22 March 1974[^17] on Administrative Criminal Law also apply to the cantonal authorities in the field of foodstuffs law.
+The criminal provisions on offences in commercial establishments and on the forgery of documents under Articles 6, 7 and 15 of the Federal Act of 22 March 1974[^19] on Administrative Criminal Law also apply to the cantonal authorities in the field of foodstuffs law.
 
 ###### Art. 66 Prosecution
 
@@ -973,9 +973,9 @@ The criminal provisions on offences in commercial establishments and on the forg
 
 <sup>2</sup> The federal office responsible for supervision on behalf of the federal government may require the cantonal testing authorities to carry out testing.
 
-<sup>3</sup> The FCA and the FSVO shall prosecute and judge offences under this Act and its implementing provisions on import, export and transit that fall within their areas of responsibility.
+<sup>3</sup> The FOCBS and the FSVO shall prosecute and judge offences under this Act and its implementing provisions on import, export and transit that fall within their areas of responsibility.[^20]
 
-<sup>4</sup> Where an offence to be prosecuted by the FCA under paragraph 3 also constitutes a different offence to be prosecuted by the FCA, the FCA shall apply the penalty that the more serious offence carries; it may increase this penalty appropriately.
+<sup>4</sup> Where an offence to be prosecuted by the FOCBS under paragraph 3 also constitutes a different offence to be prosecuted by the FOCBS, the FOCBS shall apply the penalty that the more serious offence carries; it may increase this penalty appropriately.[^21]
 
 ## Section 2 Rights of Appeal
 
@@ -1011,9 +1011,9 @@ The repeal and amendment of other legislation is regulated in the Annex.
 
 ###### Art. 73 Transitional commission
 
-<sup>1</sup> Articles 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 and 47–57 of the Foodstuffs Act of 9 October 1992[^18] as worded prior to the commencement of this Act apply for a maximum of four years from the commencement of this Act to tobacco and other smoking products and to tobacco products until a corresponding special federal act is enacted.
+<sup>1</sup> Articles 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 and 47–57 of the Foodstuffs Act of 9 October 1992[^22] as worded prior to the commencement of this Act apply for a maximum of four years from the commencement of this Act to tobacco and other smoking products and to tobacco products until a corresponding special federal act is enacted.
 
-<sup>2</sup> The period of validity in accordance with paragraph 1 shall be extended until 30 April 2025.[^19]
+<sup>2</sup> The period of validity in accordance with paragraph 1 shall be extended until 30 April 2025.[^23]
 
 ###### Art. 74 Referendum and commencement
 
@@ -1021,7 +1021,7 @@ The repeal and amendment of other legislation is regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall specify the date on which this Act comes into force.
 
-Commencement date: 1 May 2017[^20]
+Commencement date: 1 May 2017[^24]
 
 Annex
 
@@ -1031,13 +1031,13 @@ Annex
 
 I
 
-The Foodstuffs Act of 9 October 1992[^21], subject to Article 73 hereof, is repealed.
+The Foodstuffs Act of 9 October 1992[^25], subject to Article 73 hereof, is repealed.
 
 II
 
 The enactments below are amended as follows:
 
-…[^22]
+…[^26]
 
 [^1]: SR 101
 [^2]: BBl 2011 5571
@@ -1054,10 +1054,14 @@ The enactments below are amended as follows:
 [^13]: [AS 1996 508; 1997 2465 Annex No 3; 2006 2197 Annex No 11; 2007 5635 Art. 25 para. 1; 2011 5659 Annex No 1, 6515 Art. 26 para. 1; 2012 3655 No I 2; 2015 773; 2017 7563 Annex No II 1; 2019 4101 Art. 1. AS 2020 641 Annex 7 No I]. See now: the FA of 21 June 2019 (SR 172.056.1).
 [^14]: SR 946.51
 [^15]: SR 910.1
-[^16]: SR 910.1
-[^17]: SR 313.0
-[^18]: [AS 1995 1469, 1996 1725 Annex No 3, 1998 3033 Annex No 5, 2001 2790 Annex No 5, 2002 775, 2003 4803 Annex No 6, 2005 971, 2006 2197 Annex No 94 2363 No II, 2008 785, 2011 5227 No I 2.8, 2013 3095 Annex 1 No 3]
-[^19]: Inserted by No I of the FA of 18 Dec. 2020 (Extension of the Transitional Arrangement for Tobacco Products), in force since 1 May 2021 (AS 2021 240; BBl 2020 8765, 9317).
-[^20]: FCD of 16 Dec. 2016.
-[^21]: [AS 1995 1469, 1996 1725 Annex No 3, 1998 3033 Annex No 5, 2001 2790 Annex No 5, 2002 775, 2003 4803 Annex No 6, 2005 971, 2006 2197 Annex No 94 2363 No II, 2008 785, 2011 5227 No I 2.8, 2013 3095 Annex 1 No 3]
-[^22]: The amendments may be consulted under AS 2017 249.
+[^16]: Amended by No I 32 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^17]: Amended by No I 32 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^18]: SR 910.1
+[^19]: SR 313.0
+[^20]: Amended by No I 32 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^21]: Amended by No I 32 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^22]: [AS 1995 1469; 1996 1725 Annex No 3; 1998 3033 Annex No 5; 2001 2790 Annex No 5; 2002 775; 2003 4803 Annex No 6; 2005 971; 2006 2197 Annex No 94, 2363 No II; 2008 785; 2011 5227 No I 2.8; 2013 3095 Annex 1 No 3]
+[^23]: Inserted by No I of the FA of 18 Dec. 2020 (Extension of the Transitional Arrangement for Tobacco Products), in force since 1 May 2021 (AS 2021 240; BBl 2020 8765, 9317).
+[^24]: FCD of 16 Dec. 2016.
+[^25]: [AS 1995 1469; 1996 1725 Annex No 3; 1998 3033 Annex No 5; 2001 2790 Annex No 5; 2002 775; 2003 4803 Annex No 6; 2005 971; 2006 2197 Annex No 94, 2363 No II; 2008 785; 2011 5227 No I 2.8; 2013 3095 Annex 1 No 3]
+[^26]: The amendments may be consulted under AS 2017 249.
