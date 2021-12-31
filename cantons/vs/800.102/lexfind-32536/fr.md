@@ -3,276 +3,135 @@ jurisdiction: "VS"
 number: "800.102"
 title: "Verordnung über die Ombudsstelle für das Gesundheitswesen und die sozialen Institutionen"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207318/fr"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.102/versions/2987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32536"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.102
 
-Ordonnance
-relative à l'Office de l'Ombudsman de la santé
-et des institutions sociales
-du 12.05.2021 (état 01.07.2021)
+Ordonnance<br>relative à l'Office de l'Ombudsman de la santé et des institutions sociales
+
+du 12.05.2021 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 15 de la loi sur la santé du 12 mars 2020 (LS);
-vu la loi sur l'intégration des personnes handicapées du 31 janvier 1991;
-sur la proposition du département en charge de la santé,
+
+vu la loi sur les droits et l'inclusion des personnes en situation de handicap du 31 janvier 1991 (LDIPH);
+
+sur la proposition du département en charge de la santé, \*
+
 ordonne:
 
-1 Champ d'application
-Art. 1
+# 1 Champ d'application
 
-Objet
+###### Art. 1 Objet
 
-La présente ordonnance précise les compétences, les tâches et l'organisation de l'Office de l'Ombudsman (ci-après: l'Ombudsman) et les règles de
-procédure.
-1
+<sup>1</sup> La présente ordonnance précise les compétences, les tâches et l'organisation de l'Office de l'Ombudsman (ci-après: l'Ombudsman) et les règles de procédure.
 
-2 Ombudsman
-Art. 2
-1
+# 2 Ombudsman
 
-Organisation
+###### Art. 2 Organisation
 
-L'Ombudsman organise lui-même ses activités et doit être accessible.
+<sup>1</sup> L'Ombudsman organise lui-même ses activités et doit être accessible.
 
-Sur proposition de l'Ombudsman, le département dont relève la santé publique (ci-après: le département) peut lui nommer un ou des adjoint(s).
-2
+<sup>2</sup> Sur proposition de l'Ombudsman, le département dont relève la santé publique (ci-après: le département) peut lui nommer un ou des adjoint(s).
 
-L'Ombudsman peut en outre faire appel à des experts externes ou à des
-mandataires.
-3
+<sup>3</sup> L'Ombudsman peut en outre faire appel à des experts externes ou à des mandataires.
 
-* Tableaux des modifications à la fin du document
+###### Art. 3 Compétences et tâches
 
-1
+<sup>1</sup> L'Ombudsman a les compétences et les tâches suivantes:
 
-800.102
-Art. 3
-1
+- a) il reçoit les préoccupations, les plaintes ou les signalements de dysfonctionnements concernant une institution sanitaire (y compris l'hôpital intercantonal Riviera-Chablais dans la mesure des dispositions pertinentes), une institution sociale située en Valais ou un membre de son personnel, de même que concernant les professionnels de la santé actifs en Valais;
+- b) il examine les demandes, donne des renseignements et informe sur les différentes procédures, en orientant le cas échéant la personne qui s'est adressée à lui vers l'interlocuteur jugé adéquat;
+- c) il propose, sans préjudice dans l'article 8, une médiation s'il estime que le cas s'y prête:
+  -  lorsque le cas concerne un différend avec un professionnel de la santé,
+  -  lorsque le cas concerne un différend ou un dysfonctionnement lié à la prise en charge avec une institution sanitaire (y compris l'hôpital intercantonal Riviera-Chablais dans la mesure des dispositions pertinentes) ou une institution sociale située en Valais ou avec un membre de son personnel;
+- d) il recueille les préoccupations et les plaintes visées à la lettre a qui lui ont été communiqués de façon anonyme ("whistleblowing") et les transmet, si les faits sont suffisamment étayés, aux autorités qu'il juge compétentes;
+- e) il peut faire des recommandations à l'attention du département pour éviter la répétition de problèmes analogues ou pour modifier la législation;
+- f) il rédige un rapport annuel à l'intention du département.
 
-L'Ombudsman a les compétences et les tâches suivantes:
+###### Art. 4 Saisine
 
-a)
+<sup>1</sup> L'Ombudsman reçoit les communications de toute personne physique, notamment des patients et des employés des établissements de santé ou d'une institution sociale.
 
-b)
+<sup>2</sup> L'Ombudsman ne reçoit en principe pas les communications de mandataires professionnels agissant pour une tierce personne.
 
-c)
+<sup>3</sup> L'Ombudsman ne peut être saisi de plaintes concernant uniquement des factures ou des montants d'honoraires.
 
-d)
+<sup>4</sup> L'Ombudsman ne peut être sollicité, respectivement perd sa compétence, en cas de procédure judiciaire ou administrative pendante portant sur la même problématique.
 
-e)
+###### Art. 5 Confidentialité
 
-f)
+<sup>1</sup> L'Ombudsman, son ou ses adjoint(s), les experts externes ou les mandataires auxquels il fait appel sont tenus de garder le secret sur les faits dont ils ont pris connaissance dans l'exercice de leurs fonctions.
 
-Compétences et tâches
+<sup>2</sup> L’Ombudsman obtient le consentement préalable écrit de la personne qui s'est adressée à lui s'il doit obtenir des renseignements auprès de tiers en transmettant des données personnelles la concernant.
 
-il reçoit les préoccupations, les plaintes ou les signalements de dysfonctionnements concernant une institution sanitaire (y compris l'hôpital intercantonal Riviera-Chablais dans la mesure des dispositions
-pertinentes), une institution sociale située en Valais ou un membre de
-son personnel, de même que concernant les professionnels de la
-santé actifs en Valais;
-il examine les demandes, donne des renseignements et informe sur
-les différentes procédures, en orientant le cas échéant la personne
-qui s'est adressée à lui vers l'interlocuteur jugé adéquat;
-il propose, sans préjudice dans l'article 8, une médiation s'il estime
-que le cas s'y prête:
-1.
-lorsque le cas concerne un différend avec un professionnel de la
-santé,
-2.
-lorsque le cas concerne un différend ou un dysfonctionnement
-lié à la prise en charge avec une institution sanitaire (y compris
-l'hôpital intercantonal Riviera-Chablais dans la mesure des dispositions pertinentes) ou une institution sociale située en Valais
-ou avec un membre de son personnel;
-il recueille les préoccupations et les plaintes visées à la lettre a qui lui
-ont été communiqués de façon anonyme ("whistleblowing") et les
-transmet, si les faits sont suffisamment étayés, aux autorités qu'il juge
-compétentes;
-il peut faire des recommandations à l'attention du département pour
-éviter la répétition de problèmes analogues ou pour modifier la législation;
-il rédige un rapport annuel à l'intention du département.
+<sup>3</sup> L'Ombudsman ne peut pas être appelé à témoigner ou à fournir des renseignements sur le contenu d'une procédure de médiation devant une autre autorité.
 
-Art. 4
+<sup>4</sup> Les droits et obligations d'informer certaines autorités prévus par la législation cantonale et fédérale sont réservés.
 
-Saisine
+###### Art. 6 Responsabilité et action récursoire
 
-L'Ombudsman reçoit les communications de toute personne physique, notamment des patients et des employés des établissements de santé ou
-d'une institution sociale.
-1
+<sup>1</sup> La responsabilité de l'Ombudsman est régie par la loi cantonale sur la responsabilité des collectivités publiques et de leurs agents.
 
-L'Ombudsman ne reçoit en principe pas les communications de mandataires professionnels agissant pour une tierce personne.
-2
+<sup>2</sup> L'action récursoire de l'Etat contre les auteurs de dommages est réglée par la même loi.
 
-L'Ombudsman ne peut être saisi de plaintes concernant uniquement des
-factures ou des montants d'honoraires.
-3
+# 3 Médiation
 
-2
+###### Art. 8 Principes
 
-800.102
-L'Ombudsman ne peut être sollicité, respectivement perd sa compétence,
-en cas de procédure judiciaire ou administrative pendante portant sur la
-même problématique.
-4
+<sup>1</sup> Toute personne ayant un différend au sens de l'article 3 peut demander une médiation à l'Ombudsman.
 
-Art. 5
+<sup>2</sup> La médiation vise à restaurer le dialogue entre les intéressés et à les aider à trouver une solution à leur différend.
 
-Confidentialité
+<sup>3</sup> L'indépendance et l'impartialité de l'Ombudsman sont garanties. Il doit se récuser, spontanément ou sur demande d'une partie, s'il existe une raison de douter de son impartialité.
 
-L'Ombudsman, son ou ses adjoint(s), les experts externes ou les mandataires auxquels il fait appel sont tenus de garder le secret sur les faits dont
-ils ont pris connaissance dans l'exercice de leurs fonctions.
-1
+<sup>4</sup> Les parties qui ont accepté la médiation ne peuvent pas se prévaloir devant une autre autorité de ce qui a été dit durant la médiation.
 
-L’Ombudsman obtient le consentement préalable écrit de la personne qui
-s'est adressée à lui s'il doit obtenir des renseignements auprès de tiers en
-transmettant des données personnelles la concernant.
-2
+<sup>5</sup> Les alinéas 2 à 4 de l'article 4 s'appliquent par analogie.
 
-L'Ombudsman ne peut pas être appelé à témoigner ou à fournir des renseignements sur le contenu d'une procédure de médiation devant une autre
-autorité.
-3
+###### Art. 9 Déroulement de la médiation
 
-Les droits et obligations d'informer certaines autorités prévus par la législation cantonale et fédérale sont réservés.
-4
+<sup>1</sup> L'Ombudsman convoque d'abord chaque partie à une séance individuelle et confidentielle.
 
-Art. 6
+<sup>2</sup> Si les deux parties acceptent de poursuivre la médiation, l'Ombudsman les convoque ensemble et les aide à trouver une solution mutuellement acceptable à leur différend.
 
-Responsabilité et action récursoire
+<sup>3</sup> Les parties se présentent personnellement. Elles ne peuvent en principe pas être assistées par un mandataire, mais peuvent se faire accompagner d'un proche.
 
-La responsabilité de l'Ombudsman est régie par la loi cantonale sur la responsabilité des collectivités publiques et de leurs agents.
-1
+<sup>4</sup> Au besoin, l'Ombudsman peut, avec le consentement des deux parties, consulter les dossiers d'un patient pour clarifier les faits.
 
-L'action récursoire de l'Etat contre les auteurs de dommages est réglée
-par la même loi.
-2
+<sup>5</sup> Chaque partie reste libre d'interrompre la médiation en tout temps.
 
-3 Médiation
-Art. 8
+<sup>6</sup> La médiation est gratuite pour les deux parties.
 
-Principes
+###### Art. 10 Aboutissement de la médiation
 
-Toute personne ayant un différend au sens de l'article 3 peut demander
-une médiation à l'Ombudsman.
-1
+<sup>1</sup> Si les parties parviennent à un accord, elles signent un protocole qui en atteste.
 
-La médiation vise à restaurer le dialogue entre les intéressés et à les aider à trouver une solution à leur différend.
-2
+<sup>2</sup> Lorsque l'Ombudsman ne parvient pas à résoudre le différend, il remet aux parties un document constatant l'échec de la médiation et informe sur les possibilités de saisir une autre instance.
 
-L'indépendance et l'impartialité de l'Ombudsman sont garanties. Il doit se
-récuser, spontanément ou sur demande d'une partie, s'il existe une raison
-de douter de son impartialité.
-3
+# 4 Disposition finale
 
-Les parties qui ont accepté la médiation ne peuvent pas se prévaloir devant une autre autorité de ce qui a été dit durant la médiation.
-4
+###### Art. 11
 
-3
+<sup>1</sup> Le département est chargé de l'application de la présente ordonnance.
 
-800.102
-5
+RCV RO/AGS 2021-066
 
-Les alinéas 2 à 4 de l'article 4 s'appliquent par analogie.
+# Tableau des modifications par date de décision
 
-Art. 9
-
-Déroulement de la médiation
-
-L'Ombudsman convoque d'abord chaque partie à une séance individuelle
-et confidentielle.
-1
-
-Si les deux parties acceptent de poursuivre la médiation, l'Ombudsman
-les convoque ensemble et les aide à trouver une solution mutuellement acceptable à leur différend.
-2
-
-Les parties se présentent personnellement. Elles ne peuvent en principe
-pas être assistées par un mandataire, mais peuvent se faire accompagner
-d'un proche.
-3
-
-Au besoin, l'Ombudsman peut, avec le consentement des deux parties,
-consulter les dossiers d'un patient pour clarifier les faits.
-4
-
-5
-
-Chaque partie reste libre d'interrompre la médiation en tout temps.
-
-6
-
-La médiation est gratuite pour les deux parties.
-
-Art. 10
-
-Aboutissement de la médiation
-
-Si les parties parviennent à un accord, elles signent un protocole qui en
-atteste.
-1
-
-Lorsque l'Ombudsman ne parvient pas à résoudre le différend, il remet
-aux parties un document constatant l'échec de la médiation et informe sur
-les possibilités de saisir une autre instance.
-2
-
-4 Disposition finale
-Art. 11
-1
-
-4
-
-Le département est chargé de l'application de la présente ordonnance.
-
-800.102
-
-Tableau des modifications par date de décision
-Décision
-12.05.2021
-
-Entrée en
-vigueur
-01.07.2021
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-RO/AGS 2021-066
-
-5
-
-800.102
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-12.05.2021
-
-6
-
-Entrée en
-vigueur
-01.07.2021
-
-Modification
-
-Source publication
-
-première
-version
-
-RO/AGS 2021-066
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.05.2021 | 01.07.2021 | Acte législatif | première version | RO/AGS 2021-066 |
+| 01.12.2021 | 01.01.2022 | Préambule | modifié | RO/AGS 2021-160 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.05.2021 | 01.07.2021 | première version | RO/AGS 2021-066 |
+| Préambule | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-160 |
