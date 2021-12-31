@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.170"
 title: "Dekret über die Zivilstandskreise"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/193664/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/235064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/118"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Zivilstandskreise
-Vom 4. November 2003 (Stand 1. Januar 2018)
+Vom 4. November 2003 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 7 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
@@ -53,24 +53,29 @@ SAR 210.300
 Beschluss
 20.08.2013
 27.06.2017
+14.09.2021
 
 2
 
 Inkrafttreten
 01.01.2014
 01.01.2018
+01.01.2022
 
 Element
 Anhang 1
 Ingress
+Anhang 1
 
 Änderung
 Inhalt geändert
 geändert
+Inhalt geändert
 
 AGS Fundstelle
 2013/7-07
 2017/9-11
+2021/18-10
 
 210.170
 
@@ -78,27 +83,32 @@ AGS Fundstelle
 Element
 Ingress
 Anhang 1
+Anhang 1
 
 Beschluss
 27.06.2017
 20.08.2013
+14.09.2021
 
 Inkrafttreten
 01.01.2018
 01.01.2014
+01.01.2022
 
 Änderung
 geändert
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 2017/9-11
 2013/7-07
+2021/18-10
 
 3
 
 210.170
-Anhang 1) (Stand 1. Januar 2014)
+Anhang 1) (Stand 1. Januar 2024)
 
 Verzeichnis der Zivilstandskreise
 Name
@@ -126,9 +136,9 @@ Baden
 
 Baden
 
-Baden, Birmenstorf, Ennetbaden, Freienwil,
-Gebenstorf, Obersiggenthal, Turgi,
-Untersiggenthal, Würenlingen
+Baden 2, Birmenstorf, Ennetbaden,
+Freienwil, Gebenstorf, Obersiggenthal,
+Turgi 3, Untersiggenthal, Würenlingen
 
 Bremgarten
 
@@ -144,27 +154,41 @@ Brugg
 
 Brugg
 
-Auenstein, Birr, Birrhard, Bözberg, Bözen,
-Brugg, Effingen, Elfingen, Habsburg,
-Hausen, Lupfig, Mönthal, Mülligen,
-Remigen, Riniken, Rüfenach, Scherz,
-Schinznach, Schinznach-Bad, Thalheim,
-Veltheim, Villigen, Villnachern, Windisch
+Auenstein, Birr, Birrhard, Bözberg, Brugg,
+Habsburg, Hausen, Lupfig, Mönthal,
+Mülligen, Remigen, Riniken, Rüfenach,
+Schinznach, Thalheim, Veltheim, Villigen,
+Villnachern, Windisch
 
 Laufenburg
 
 Laufenburg
 
-Eiken, Frick, Gansingen, Gipf-Oberfrick,
-Herznach, Hornussen, Kaisten, Laufenburg,
+Böztal, Eiken, Frick, Gansingen, GipfOberfrick, Herznach 4, Kaisten, Laufenburg,
 Mettauertal, Münchwilen, Oberhof,
-Oeschgen, Schwaderloch, Sisseln, Ueken,
+Oeschgen, Schwaderloch, Sisseln, Ueken 5,
 Wittnau, Wölflinswil, Zeihen
 
-1)
+1
+
+2
+
+3
+
+4
+
+5
 
 Anhang zum Dekret über die Zivilstandskreise vom 4. November 2003 (SAR 210.170)
 (AGS 2013/7-7)
+Zusammenschluss der Gemeinden Baden und Turgi zur Gemeinde Baden per 1. Januar
+2024, genehmigt durch den Grossen Rat am 12. September 2023 (GRB 2023-1006)
+Zusammenschluss der Gemeinden Baden und Turgi zur Gemeinde Baden per 1. Januar
+2024, genehmigt durch den Grossen Rat am 12. September 2023 (GRB 2023-1006)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
+Zusammenschluss der Gemeinden Herznach und Ueken zur Gemeinde Herznach-Ueken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0462)
 
 1
 
@@ -206,10 +230,10 @@ Menziken
 
 Menziken
 
-Beinwil am See, Birrwil, Burg, Dürrenäsch,
-Gontenschwil, Leimbach, Leutwil,
-Menziken, Oberkulm, Reinach, Teufenthal,
-Unterkulm, Zetzwil
+Beinwil am See, Birrwil, Burg 1,
+Dürrenäsch, Gontenschwil, Leimbach,
+Leutwil, Menziken 2, Oberkulm, Reinach,
+Teufenthal, Unterkulm, Zetzwil
 
 Muri
 
@@ -233,10 +257,10 @@ Schöftland
 
 Schöftland
 
-Attelwil, Hirschthal, Holziken, Kirchleerau,
-Kölliken, Moosleerau, Muhen, Reitnau,
-Schlossrued, Schmiedrued, Schöftland,
-Staffelbach, Uerkheim, Wiliberg
+Hirschthal, Holziken, Kirchleerau, Kölliken,
+Moosleerau, Muhen, Reitnau, Schlossrued,
+Schmiedrued, Schöftland, Staffelbach,
+Uerkheim, Wiliberg
 
 Sins
 
@@ -245,7 +269,16 @@ Sins
 Abtwil, Auw, Dietwil, Mühlau, Oberrüti,
 Sins
 
+1
+
 2
+
+2
+
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
+Zusammenschluss der Gemeinden Burg und Menziken zur Gemeinde Menziken per
+1. Januar 2023, genehmigt durch den Grossen Rat am 14. Juni 2022 (GRB 2022-0563)
 
 210.170
 
@@ -275,14 +308,12 @@ Bottenwil, Brittnau, Murgenthal, Rothrist,
 Safenwil, Strengelbach, Vordemwald,
 Zofingen
 
-Bad Zurzach
+Zurzach
 
 Bad Zurzach
 
-Baldingen, Böbikon, Endingen, Fisibach,
-Kaiserstuhl, Lengnau, Mellikon, Rekingen,
-Rietheim, Rümikon, Schneisingen,
-Siglistorf, Tegerfelden, Wislikofen, Bad
+Endingen, Fisibach, Lengnau, Mellikon,
+Schneisingen, Siglistorf, Tegerfelden,
 Zurzach
 
 Dietikon ZH
