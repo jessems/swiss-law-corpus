@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207909/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
 
 412.0.11
 Règlement sur l'enseignement secondaire supérieur (RESS)
-du 26.05.2021 (version entrée en vigueur le 01.08.2021)
+du 26.05.2021 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 décembre 2018 sur l'enseignement secondaire supérieur
@@ -993,7 +993,7 @@ D'autres données personnelles des élèves peuvent être traitées, avec l'acco
 de la DICS, à des fins statistiques ou de recherches scientifiques. Ces données sont rendues anonymes.
 3
 Le catalogue des données est soumis pour ratification à l'Autorité cantonale
-de la transparence et de la protection des données.
+de la transparence, de la protection des données et de la médiation.
 Art. 69
 Responsables du traitement des données
 1
@@ -1860,38 +1860,48 @@ Adoption
 Elément touché
 
 26.05.2021
+31.01.2022
 
 Acte
+Art. 68 al. 3
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.08.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.08.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2021_056
+2022_010
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 68 al. 3
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 26.05.2021
+31.01.2022
 
 40
 
 2021_056
+2022_010

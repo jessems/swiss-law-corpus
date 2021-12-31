@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207909/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
 
 412.0.11
 Reglement über den Mittelschulunterricht (MSR)
-vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2021)
+vom 26.05.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. Dezember 2018 über den Mittelschulunterricht (MSG);
@@ -1042,7 +1042,7 @@ Schülers.
 Weitere personenbezogene Schülerdaten dürfen, mit Zustimmung der
 EKSD, für statistische Zwecke und wissenschaftliche Studien bearbeitet werden. Diese Daten werden anonymisiert.
 3
-Der Datenkatalog wird der kantonalen Behörde für Öffentlichkeit und Datenschutz zur Genehmigung vorgelegt.
+Der Datenkatalog wird der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation zur Genehmigung vorgelegt.
 Art. 69
 Verantwortliche der Datensammlung
 1
@@ -1928,29 +1928,39 @@ Mittelschulunterricht – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 26.05.2021
+31.01.2022
 
 Berührtes Element
 Erlass
+Art. 68 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.08.2021
 2021_056
+01.01.2022
+2022_010
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 68 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 26.05.2021
+31.01.2022
 
 43
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.08.2021
 2021_056
+01.01.2022
+2022_010
