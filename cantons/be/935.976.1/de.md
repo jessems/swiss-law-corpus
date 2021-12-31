@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "935.976.1"
-title: "Verordnung über das Halten und Führen von Taxis"
+title: "Taxiverordnung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/99459/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19461"
 format: "pdf"
 ---
@@ -13,19 +13,16 @@ format: "pdf"
 
 935.976.1
 
-Verordnung
-über das Halten und Führen von Taxis (Taxiverordnung, TaxiV)
-vom 11.01.2012 (Stand 01.06.2012)
+Taxiverordnung * (TaxiV)
+vom 11.01.2012 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 8 und 25 des Gesetzes vom 4. November 1992 über Handel
-und Gewerbe (HGG)1),
+gestützt auf Artikel 8 und 25 des Gesetzes vom 4. November 1992 über Handel und Gewerbe (HGG)1),
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
+Art. 1 Geltungsbereich
 1
 Diese Verordnung regelt das Halten und Führen von Taxis auf öffentlichen
 Strassen und Plätzen im Sinne der Strassenverkehrsgesetzgebung.
@@ -44,8 +41,7 @@ zum Hotel und umgekehrt dienen.
 
 Sie gilt nicht für Behinderten-, Kranken- und Ambulanztransporte.
 
-Art. 2
-Zuständigkeit
+Art. 2 Zuständigkeit
 1
 Die Gemeinden vollziehen die Vorschriften zum Taxiwesen und überwachen
 deren Einhaltung.
@@ -64,8 +60,7 @@ BSG 930.1
 
 2
 
-Art. 3
-Vorbehalt des Bundesrechts
+Art. 3 Vorbehalt des Bundesrechts
 1
 Für die Zulassung zum Verkehr von berufsmässigen Fahrzeugführerinnen
 und Fahrzeugführern als Taxiführerinnen oder Taxiführer sowie für Bau und
@@ -73,11 +68,11 @@ Ausrüstung der für den gewerbsmässigen Personentransport eingesetzten
 Fahrzeuge gelten die Vorschriften des Bundesrechts.
 
 2 Bewilligungen
-Art. 4
-Taxihalterbewilligung
+Art. 4 Taxihalterbewilligung
 1
-Die Bewilligung zum Halten von Taxis (Taxihalterbewilligung) berechtigt die Inhaberin oder den Inhaber, vom Gebiet der Gemeinde aus, bei welcher das Bewilligungsgesuch gestellt wurde (Standortgemeinde), das Taxigewerbe zu betreiben, Auftragsfahrten ab anderen Gemeinden auszuführen und zu diesem
-Zweck Taxis einzusetzen und Personal zu beschäftigen.
+Die Bewilligung zum Halten von Taxis (Taxihalterbewilligung) berechtigt die
+Inhaberin oder den Inhaber, vom Gebiet der Gemeinde aus, bei der das Bewilligungsgesuch gestellt wurde (Standortgemeinde), das Taxigewerbe zu betreiben, Auftragsfahrten ab anderen Gemeinden auszuführen und zu diesem
+Zweck Taxis einzusetzen und Personal zu beschäftigen. *
 2
 
 Die Taxihalterbewilligung wird auf schriftliches Gesuch einer natürlichen Person hin erteilt oder erneuert, die
@@ -89,83 +84,78 @@ handlungsfähig ist,
 ausländerrechtlich zur Ausübung der Tätigkeit berechtigt ist,
 durch ihr Vorleben und bisheriges Verhalten Gewähr für eine rechtskonforme Ausübung der Tätigkeit bietet,
 d
-über gute Kenntnisse der Amtsprache bzw. der Amtsprachen der
+über gute Kenntnisse der Amtssprache bzw. der Amtssprachen der
 Standortgemeinde verfügt,
 e
 in geordneten finanziellen Verhältnissen lebt,
-f
-nachweist, dass sie für jedes von ihr betriebene Taxi während mindestens
-40 Wochen pro Jahr die Transportbereitschaft aufrechterhält.
+f* …
 3
-Das zuständige Gemeindeorgan kann von der Bestimmung gemäss Absatz 2
-Buchstabe f abweichen, wenn die Grundversorgung im Taxiwesen auf dem
-Gemeindegebiet nicht anders sichergestellt werden kann.
+…*
 4
 
-Einer juristischen Person wird die Taxihalterbewilligung erteilt oder erneuert,
-wenn eine natürliche Person als zeichnungsberechtigtes Mitglied eines Organs
-die Voraussetzungen nach Absatz 2 erfüllt.
+Einer juristischen Person wird die Taxihalterbewilligung auf schriftliches Gesuch hin erteilt oder erneuert, wenn eine natürliche Person als zeichnungsberechtigtes Mitglied eines Organs die Voraussetzungen gemäss Absatz 2 erfüllt. *
 5
 
-Die Bestimmung gemäss Absatz 2 Buchstabe f gilt nicht für Bewilligungsgesuche zum Halten von Pferdekutschen und Fahrradrikschas (mit oder ohne elektrische Tretunterstützung).
-Art. 5
-Taxiführerbewilligung
+…*
+
+Art. 5 Taxiführerbewilligung
 1
 Zuständig zur Erteilung und Erneuerung der Bewilligung zum Führen von Taxis (Taxiführerbewilligung) ist die Standortgemeinde des Taxis.
+2
+
+Die Taxiführerbewilligung wird auf schriftliches Gesuch einer natürlichen Person hin erteilt oder erneuert, die
+a
+
+handlungsfähig ist,
 
 3
 
 935.976.1
 
-2
-
-Die Taxiführerbewilligung wird auf schriftliches Gesuch einer natürlichen Person hin erteilt oder erneuert, die
-a
 b
 c
 
-handlungsfähig ist,
 ausländerrechtlich zur Ausübung der Tätigkeit berechtigt ist,
 durch ihr Vorleben und bisheriges Verhalten Gewähr für eine rechtskonforme Ausübung der Tätigkeit bietet,
 d
-über genügende Kenntnisse der Amtsprache bzw. der Amtsprachen der
+über genügende Kenntnisse der Amtssprache bzw. der Amtssprachen der
 Standortgemeinde verfügt,
-e
-im Besitz eines Ausweises für das Führen der entsprechenden Fahrzeugkategorie ist und seit mehr als drei Jahren ein Motorfahrzeug führt, ohne
-dabei eine verkehrsgefährdende Verletzung der Verkehrsregeln begangen
-zu haben,
-f
-sich an einer theoretischen und praktischen Eignungsprüfung über genügende Ortskenntnisse in der Standortgemeinde und der dazugehörigen
+e * im Besitz eines Ausweises für das Führen der entsprechenden Fahrzeugkategorie ist und in den letzten drei Jahren weder einen Führerausweisentzug gestützt auf Artikel 16c, 16cbis und 16d des Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG)2) noch mehrfach einen Führerausweisentzug gestützt auf Artikel 16a und 16b SVG verzeichnet hat,
+f * sich an einer theoretischen und praktischen Eignungsprüfung über genügende Ortskenntnisse in der Standortgemeinde und der dazugehörigen
 Agglomeration nach Definition des Bundesamtes für Statistik (Stand
-2000) ausweist,
+2012) ausweist,
 g
 sich an einer theoretischen Eignungsprüfung über genügende Kenntnisse
 der kantonalen und kommunalen Bestimmungen zum Taxiwesen ausweist.
 3
 Bewilligungsinhaberinnen und Bewilligungsinhabern wird die Bewilligung auf
-Gesuch hin erneuert, wenn sie nachweislich regelmässig ein Taxi geführt haben. Andernfalls haben sie erneut die Eignungsprüfung gemäss Absatz 2 Buchstaben f und g abzulegen.
+Gesuch hin erneuert, wenn sie nachweislich regelmässig ein Taxi geführt haben. Andernfalls haben sie erneut die Eignungsprüfung gemäss Absatz 2
+Buchstabe f und g abzulegen. *
 4
 
 Die Gemeinden können im Bereich der Eignungsprüfungen zusammenarbeiten und diese gemeinsam durchführen. Die Gemeinden, die nach Definition
-des Bundesamtes für Statistik eine Agglomeration (Stand 2000) bilden, sorgen
-für möglichst einheitliche Eignungsprüfungen.
+des Bundesamtes für Statistik eine Agglomeration (Stand 2012) bilden, sorgen
+für möglichst einheitliche Eignungsprüfungen. *
 5
 
 Verfügt die Gesuchstellerin oder der Gesuchsteller bereits über die Taxiführerbewilligung einer anderen Gemeinde im Kanton Bern, kann die Standortgemeinde auf die theoretische Eignungsprüfung gemäss Absatz 2 Buchstabe g
-verzichten. Bilden die andere Gemeinde und die Standortgemeinde eine Agglomeration nach Definition des Bundesamtes für Statistik (Stand 2000), kann die
-Standortgemeinde zusätzlich auf die theoretische und praktische Eignungsprüfung gemäss Absatz 2 Buchstabe f verzichten.
+verzichten. Bilden die andere Gemeinde und die Standortgemeinde eine Agglomeration nach Definition des Bundesamtes für Statistik (Stand 2012), kann die
+Standortgemeinde zusätzlich auf die theoretische und praktische Eignungsprüfung gemäss Absatz 2 Buchstabe f verzichten. *
 6
 
-Die Bestimmungen gemäss Absatz 2 Buchstaben e, f und g sowie Absatz 3
+Die Bestimmungen gemäss Absatz 2 Buchstabe e, f und g sowie Absatz 3
 gelten nicht für Bewilligungsgesuche zum Führen von Pferdekutschen und
-Fahrradrikschas (mit oder ohne elektrische Tretunterstützung).
+Fahrradrikschas (mit oder ohne elektrische Tretunterstützung). *
+
+2)
+
+SR 741.01
 
 935.976.1
 
 4
 
-Art. 6
-Bewilligungsgesuch
+Art. 6 Bewilligungsgesuch
 1
 Die Gesuchstellerin oder der Gesuchsteller hat dem Bewilligungsgesuch die
 notwendigen Unterlagen beizulegen, insbesondere
@@ -185,45 +175,36 @@ Die einzureichenden Unterlagen dürfen nicht älter als drei Monate sein.
 4
 
 Hängige Strafverfahren und hängige Administrativverfahren im Strassenverkehrsbereich sind zu melden.
-Art. 7
-Persönliche Anforderungen
+Art. 7 Persönliche Anforderungen
 1
 Gewähr für eine rechtskonforme Ausübung der bewilligungspflichtigen Tätigkeiten im Sinne von Artikel 4 Absatz 2 Buchstabe c und Artikel 5 Absatz 2
 Buchstabe c bietet in der Regel nicht,
-a
-
-b
-c
-d
-
-1)
-
-wer in den letzten drei Jahren wiederholt gegen die Bestimmungen über
+a * wer in den letzten drei Jahren wiederholt gegen die Bestimmungen über
 das Taxiwesen oder die Bestimmungen des Bundes über die Arbeits- und
-Ruhezeit der berufsmässigen Motorfahrzeugführer (Artikel 56 des
-Strassenverkehrsgesetzes vom 19. Dezember 1958 [SVG 1)]) verstossen
-hat,
+Ruhezeit der berufsmässigen Motorfahrzeugführer (Art. 56 SVG) verstossen hat,
+b
 wer in den vergangenen fünf Jahren zu einer Freiheitsstrafe von mindestens sechs Monaten oder einer Geldstrafe von mindestens 180 Tagessätzen verurteilt worden ist,
+c
 wer als Arbeitgeberin oder Arbeitgeber wiederholt oder in schwerwiegender Weise gegen Bestimmungen des Arbeits- oder Ausländerrechts verstossen hat,
+d
 wem in den letzten drei Jahren eine Taxihalter- oder Taxiführerbewilligung
 entzogen worden ist.
+2
+Gute bzw. genügende Sprachkenntnisse im Sinne von Artikel 4 Absatz 2
+Buchstabe d und Artikel 5 Absatz 2 Buchstabe d können durch Sprachdiplome
+der Stufen B1 bzw. A2 des Gemeinsamen Europäischen Referenzrahmens für
+Sprachen des Europarates3) oder gleichwertige oder höhere Sprachausbildungen belegt werden. Erfüllt die Gesuchstellerin oder der Gesuchsteller die
+Sprachanforderungen offensichtlich, kann die Bewilligungsbehörde auf den
+Nachweis verzichten. *
+3)
 
-SR 741.01
+http://www.coe.int/t/dg4/linguistic/cadre1_EN.asp?
 
 5
 
 935.976.1
 
-2
-
-Gute bzw. genügende Sprachkenntnisse im Sinne von Artikel 4 Absatz 2
-Buchstabe d und Artikel 5 Absatz 2 Buchstabe d können durch Sprachdiplome
-der Stufen B1 und A2 des Gemeinsamen Europäischen Referenzrahmens für
-Sprachen des Europarates1) oder gleichwertige oder höhere Sprachausbildungen belegt werden. Erfüllt die Gesuchstellerin oder der Gesuchsteller die
-Sprachanforderungen offensichtlich, kann die Bewilligungsbehörde auf den
-Nachweis verzichten.
-Art. 8
-Übertragbarkeit und Geltungsdauer der Bewilligung
+Art. 8 Übertragbarkeit und Geltungsdauer der Bewilligung
 1
 Die Taxihalterbewilligung und die Taxiführerbewilligung sind persönlich und
 nicht übertragbar.
@@ -231,14 +212,11 @@ nicht übertragbar.
 
 Eine Bewilligung gilt für die Dauer von drei Jahren. Spätestens zwei Monate
 vor Ablauf hat die Bewilligungsinhaberin oder der Bewilligungsinhaber schriftlich um Erneuerung zu ersuchen.
-Art. 9
-Gebühren
+Art. 9 Gebühren
 1
 Die Bewilligungsbehörde kann eine Gebühr für die Erteilung, die Erneuerung,
-die Verweigerung, den Widerruf oder den Entzug der Bewilligung sowie für eine
-Verwarnung erheben, sofern dies in einem Reglement vorgesehen ist.
-Art. 10
-Pflichten der Bewilligungsinhaberinnen und Bewilligungsinhaber
+die Verweigerung, den Widerruf oder den Entzug der Bewilligung sowie für eine Verwarnung erheben, sofern dies in einem Reglement vorgesehen ist.
+Art. 10 Pflichten der Bewilligungsinhaberinnen und Bewilligungsinhaber
 1
 Den Taxiführerinnen und Taxiführern ist es untersagt, sich dem Publikum an
 Ort und Stelle durch Zurufe oder in sonstiger Weise anzubieten oder durch
@@ -254,38 +232,56 @@ a
 eine schriftliche Fahrtenkontrolle zuhanden der Taxihalterin oder des Taxihalters zu führen,
 b
 die Taxiführerbewilligung jederzeit im Fahrzeug mitzuführen,
-c
-das Fahrzeug innen und aussen stets sauber zu halten,
-d
-das Fahrzeug täglich auf liegen gelassene Gegenstände zu kontrollieren
+c * das Fahrzeug innen und aussen stets sauber zu halten,
+d * das Fahrzeug täglich auf liegen gelassene Gegenstände zu kontrollieren
 und diese im öffentlichen Fundbüro abzugeben, falls sie dem Fahrgast
-nicht unmittelbar zurückgegeben werden können.
+nicht unmittelbar zurückgegeben werden können,
+e * der Bewilligungsbehörde während der Dauer der Bewilligung rechtskräftige strafrechtliche Verurteilungen gemäss Artikel 7 Absatz 1 Buchstabe a
+und b und rechtskräftige Administrativmassnahmen im Strassenverkehrsbereich gemäss Artikel 5 Absatz 2 Buchstabe e innert 14 Tagen schriftlich
+zu melden.
 3
-Die Taxihalterinnen und Taxihalter sind verpflichtet, die Tarife gut sichtbar aussen am Fahrzeug bekannt zu geben. Sie haben die schriftliche Fahrtenkontrolle gemäss Absatz 2 Buchstabe a mindestens zwei Jahre lang aufzubewahren.
-1)
-
-http://www.coe.int/t/dg4/linguistic/cadre1_EN.asp?
+Die Taxihalterinnen und Taxihalter sind verpflichtet, *
+a * die Tarife gut sichtbar aussen am Fahrzeug bekannt zu geben, sofern mit
+dem Fahrzeug nicht ausschliesslich Fahrten durchgeführt werden, die auf
+Bestellung erfolgen,
+b * die schriftliche Fahrtenkontrolle gemäss Absatz 2 Buchstabe a mindestens zwei Jahre lang aufzubewahren,
 
 935.976.1
 
 6
 
-4
+c*
 
+der Bewilligungsbehörde während der Dauer der Bewilligung rechtskräftige strafrechtliche Verurteilungen gemäss Artikel 7 Absatz 1 Buchstabe a
+und b innert 14 Tagen schriftlich zu melden.
+4
 Die Inhaberinnen und Inhaber von Taxihalter- oder Taxiführerbewilligungen
 haben die kantonalen und kommunalen Behörden bei Kontrollen zu unterstützen und die notwendigen Unterlagen vorzulegen.
-Art. 11
-Ergänzendes Gemeinderecht
+Art. 10a *
+Kennzeichnungspflicht
 1
-Die Gemeinden werden ermächtigt, innerhalb der Schranken der Wirtschaftsfreiheit ergänzende gewerbepolizeiliche Vorschriften in einem Reglement zu erlassen.
+Taxis sind mit einer Taxilampe oder einer Vignette der Standortgemeinde zu
+kennzeichnen; ausgenommen sind Pferdekutschen und Fahrradrikschas (mit
+oder ohne elektrische Tretunterstützung).
+2
+
+Die Nutzung von öffentlichen Standplätzen und Busspuren ist nur gestattet,
+wenn das Fahrzeug über eine Taxilampe verfügt.
+3
+
+Fahrzeuge, mit denen ausschliesslich Fahrten auf Bestellung durchgeführt
+werden und die über keine Taxilampe verfügen, sind mit einer Vignette der
+Standortgemeinde zu kennzeichnen.
+Art. 11 Ergänzendes Gemeinderecht
+1
+Die Gemeinden werden ermächtigt, innerhalb der Schranken der Wirtschaftsfreiheit ergänzende gewerbepolizeiliche Vorschriften in einem Reglement zu
+erlassen.
 2
 
 Sie sind namentlich berechtigt,
 
-a
-
-unter Vorbehalt von besonderen Ablehnungsgründen eine Transport- und
-Bereitschaftspflicht zu statuieren, sofern öffentliche Standplätze zur Verfügung stehen,
+a * unter Vorbehalt von besonderen Ablehnungsgründen eine Transportpflicht
+zu statuieren, sofern öffentliche Standplätze zur Verfügung stehen,
 b
 weitere oder weiter gehende gewerbepolizeiliche Anforderungen an die
 Taxihalterinnen und Taxihalter, die Taxiführerinnen und Taxiführer sowie
@@ -299,9 +295,23 @@ spezielle Auflagen und Bedingungen für Pferdekutschen, Fahrradrikschas
 3
 Sie organisieren die theoretische und praktische Eignungsprüfung für die Taxiführerinnen und Taxiführer.
 
+7
+
+935.976.1
+
+2a Strafbestimmungen *
+Art. 11a *
+Pflichtverletzungen
+1
+Wer gegen die Pflichten gemäss Artikel 6 Absatz 4, Artikel 10 und Artikel 10a
+verstösst, wird mit Busse bestraft.
+2
+
+Von der Strafe gemäss Absatz 1 ausgenommen ist ein Verstoss gegen die
+Pflicht gemäss Artikel 10 Absatz 2 Buchstabe d.
+
 3 Übergangs- und Schlussbestimmungen
-Art. 12
-Übergangsbestimmungen
+Art. 12 Übergangsbestimmungen
 1
 Auf Gesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht worden
 sind, bleibt das bisherige Recht anwendbar.
@@ -311,20 +321,12 @@ Bestehende Bewilligungen zum Halten und Führen von Taxis bleiben gültig
 bis zu deren Widerruf, Entzug oder Erlöschen.
 3
 
-Bisherige Taxiführerinnen und Taxiführer, die um Erneuerung ihrer Bewilligung
-ersuchen und nachweislich regelmässig ein Taxi geführt haben, haben keine
-Eignungsprüfung gemäss Artikel 5 Absatz 2 Buchstaben f und g abzulegen.
-Art. 13
-Aufhebung eines Erlasses
+Bisherige Taxiführerinnen und Taxiführer, die um Erneuerung ihrer Bewilligung ersuchen und nachweislich regelmässig ein Taxi geführt haben, haben
+keine Eignungsprüfung gemäss Artikel 5 Absatz 2 Buchstaben f und g abzulegen.
+Art. 13 Aufhebung eines Erlasses
 1
 Die Verordnung vom 3. November 1993 über das Halten und Führen von Taxis (Taxiverordnung), BSG 935.976.1 wird aufgehoben.
-
-7
-
-935.976.1
-
-Art. 14
-Inkrafttreten
+Art. 14 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2012 in Kraft.
 
@@ -341,18 +343,143 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 11.01.2012
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
 
 Inkrafttreten
 01.06.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
+Erlasstitel
+Art. 4 Abs. 1
+Art. 4 Abs. 2, f
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4 Abs. 5
+Art. 5 Abs. 2, e
+Art. 5 Abs. 2, f
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6
+Art. 7 Abs. 1, a
+Art. 7 Abs. 2
+Art. 10 Abs. 2, c
+Art. 10 Abs. 2, d
+Art. 10 Abs. 2, e
+Art. 10 Abs. 3
+Art. 10 Abs. 3, a
+Art. 10 Abs. 3, b
+Art. 10 Abs. 3, c
+Art. 10a
+Art. 11 Abs. 2, a
+Titel 2a
+Art. 11a
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 12-16
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
 
 9
 
@@ -361,15 +488,140 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 4 Abs. 1
+Art. 4 Abs. 2, f
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 4 Abs. 5
+Art. 5 Abs. 2, e
+Art. 5 Abs. 2, f
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6
+Art. 7 Abs. 1, a
+Art. 7 Abs. 2
+Art. 10 Abs. 2, c
+Art. 10 Abs. 2, d
+Art. 10 Abs. 2, e
+Art. 10 Abs. 3
+Art. 10 Abs. 3, a
+Art. 10 Abs. 3, b
+Art. 10 Abs. 3, c
+Art. 10a
+Art. 11 Abs. 2, a
+Titel 2a
+Art. 11a
 
 Beschluss
 11.01.2012
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
+08.09.2021
 
 Inkrafttreten
 01.06.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 12-16
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
+21-072
