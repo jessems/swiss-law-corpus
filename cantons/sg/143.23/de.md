@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2021"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192848/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2021
-vom 8. Dezember 2020 (Stand 1. Januar 2021)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2022
+vom 7. Dezember 2021 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,16 +25,16 @@ Art. 1
 
 Lohn
 
-Der Lohn des Staatspersonals bemisst sich im Jahr 2021 nach den Ansätzen gemäss Anhang zu diesem Erlass.
+Der Lohn des Staatspersonals bemisst sich im Jahr 2022 nach den Ansätzen gemäss Anhang zu diesem Erlass.
 1
 
 1
 2
 
 sGS 143.1.
-In Vollzug ab 1. Januar 2021.
+In Vollzug ab 1. Januar 2022.
 
-nGS 2020-104
+nGS 2021-094
 
 143.23
 
@@ -46,16 +46,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-104
+2021-094
 
 Erlassdatum Vollzugsbeginn
-08.12.2020
-01.01.2021
+07.12.2021
+01.01.2022
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-08.12.2020
-01.01.2021
+07.12.2021
+01.01.2022
 Erlass
 
 2
@@ -64,14 +64,14 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-104
+2021-094
 
 143.23
 Anhang
 
-Lohntabelle für das Jahr 20211
-nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung der Verordnung über die
-Bemessung des Lohns des Staatspersonals im Jahr 2021 vom 8. Dezember 2020
+Lohntabelle für das Jahr 20221
+nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung der Verordnung über
+die Bemessung des Lohns des Staatspersonals im Jahr 2022.
 Ansätze der Lohnklassen
 Klasse
 
@@ -238,5 +238,5 @@ Fr.
 1
 2
 
-Ansätze gegenüber 2020 unverändert.
+Ansätze gegenüber 2021 unverändert.
 sGS 143.1.
