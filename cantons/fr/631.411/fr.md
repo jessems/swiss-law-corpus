@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.411"
 title: "Verordnung FIND über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "fr"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.411/versions/5299/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.411/versions/7014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5627"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DFIN sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante
 
-du 14.12.2006 (version entrée en vigueur le 01.01.2009)
+du 14.12.2006 (version entrée en vigueur le 01.01.2022)
 
 La Direction des finances
 
@@ -41,7 +41,7 @@ Ordonne:
 
 ###### Art. 2 Justification des frais excédant les déductions forfaitaires
 
-<sup>1</sup> Si, au lieu de la déduction forfaitaire mentionnée aux articles 3 al. 3, 6 al. et 9 al. 1, le contribuable fait valoir des frais plus élevés, il doit justifier la totalité des dépenses effectives ainsi que leur nécessité sur le plan professionnel.
+<sup>1</sup> Si, au lieu de la déduction forfaitaire mentionnée aux articles 3 al. 3, 6 al. 1 et 9 al. 1, le contribuable fait valoir des frais plus élevés, il doit justifier la totalité des dépenses effectives ainsi que leur nécessité sur le plan professionnel.
 
 ###### Art. 3 Frais de déplacement
 
@@ -49,7 +49,7 @@ Ordonne:
 
 <sup>2</sup> La déduction est fixée comme il suit:
 
-- a) lorsque le contribuable utilise les transports publics: les frais effectifs (2<sup>e</sup> classe);
+- a) lorsque le contribuable utilise les transports publics: les frais effectifs;
 - b) s'il utilise un vélo, un cyclomoteur ou un motocycle avec plaque d'immatriculation sur fond jaune: jusqu'à 700 francs par an;
 - c) s'il utilise un motocycle avec plaque d'immatriculation sur fond blanc ou une automobile privée: le montant qu'il aurait dû dépenser en utilisant les transports publics disponibles.
 
@@ -64,6 +64,12 @@ Ordonne:
 La justification de frais professionnels plus élevés est réservée (art. 2).
 
 Pour le trajet d'aller et retour à midi, il ne peut toutefois être compté que 15 francs au maximum par jour ou 3200 francs par an.
+
+###### Art. 3a Utilisation gratuite d'un véhicule de fonction à des fins privées
+
+<sup>1</sup> S'il utilise gratuitement un véhicule de fonction pour des déplacements à des fins privées, le revenu qui en découle, soit la part privée, peut être calculée de façon forfaitaire au lieu d'établir un décompte des frais effectifs de l'utilisation privée. Cette part ne comprend pas les frais de déplacement entre le domicile et le lieu de travail.
+
+<sup>2</sup> Aux fins du calcul forfaitaire de la part privée, 0,9 % du prix d'achat du véhicule est considéré comme un revenu mensuel provenant de cette utilisation.
 
 ###### Art. 4 Surplus des dépenses pour repas
 
@@ -85,15 +91,19 @@ Pour le trajet d'aller et retour à midi, il ne peut toutefois être compté que
 
 ###### Art. 6 Autres frais professionnels
 
-<sup>1</sup> Pour les autres dépenses professionnelles telles que frais pour l'outillage professionnel (y compris le matériel informatique et les logiciels), les ouvrages professionnels, l'utilisation d'une chambre de travail privée, les vêtements professionnels, l'usure exceptionnelle des chaussures et des vêtements, l'exécution de travaux pénibles, le contribuable peut déduire 3 % de son salaire net selon le certificat de salaire, mais au minimum 2000 francs et au maximum 4000 francs par an. La justification de frais plus élevés demeure réservée (art. 2).
+<sup>1</sup> Pour les autres dépenses professionnelles telles que frais pour l'outillage professionnel (y compris le matériel informatique et les logiciels), les ouvrages professionnels, l'utilisation d'une chambre de travail privée, les vêtements professionnels, l'usure exceptionnelle des chaussures et des vêtements, l'exécution de travaux pénibles, le contribuable peut déduire 3 % de son salaire net selon le certificat de salaire, mais au minimum 2000 francs et au maximum 4000 francs par an. La justification de frais plus élevés demeure réservée (art. 2 et 7 al. 4).
 
-<sup>2</sup> Lorsque le contribuable fait valoir les frais effectifs pour les autres dépenses professionnelles en remplacement du forfait, il peut déduire les frais effectifs d'une chambre de travail (loyer, chauffage, etc.) s'il justifie qu'il lui est indispensable d'utiliser régulièrement et à titre principal une chambre de son appartement pour s'acquitter de tâches exclusivement professionnelles. Si la chambre prévue n'est pas adaptée à ce but, si elle est employée également à d'autres fins ou si l'utilisation en est seulement occasionnelle, il n'a pas droit à une déduction.
+<sup>2</sup> …
 
-###### Art. 7 Frais de perfectionnement et de reconversion professionnels
+###### Art. 7 Frais professionnels en cas de télétravail
 
-<sup>1</sup> Peuvent être déduits les frais de perfectionnement professionnel qui sont en rapport direct avec l'activité actuelle du contribuable. Font partie de ces frais les dépenses qui servent à consolider une situation acquise dans le cadre de la profession (p. ex. examen de maîtrise, examen professionnel supérieur) et également celles qui servent à conserver et à élargir des connaissances professionnelles non spécifiques (p. ex. cours de langues), à condition qu'elles aient un rapport avec la profession et qu'elles ne servent pas uniquement des intérêts personnels. Entrent également en considération les frais de cours, livres, matériel, les frais de transport et les frais de nourriture et de logement. Les frais de pure formation professionnelle ne sont pas déductibles.
+<sup>1</sup> Le contribuable qui effectue tout ou partie de son activité professionnelle en télétravail doit l'indiquer dans sa déclaration d'impôt.
 
-<sup>2</sup> Sont également déductibles les frais de reconversion professionnelle engagés par un contribuable en raison du changement de l'activité exercée jusqu'alors et dans le but d'exercer ultérieurement une activité professionnelle principale. En outre, sont déductibles les frais de réinsertion professionnelle incombant au contribuable qui, après une longue période, reprend l'exercice d'une profession qu'il avait apprise à l'origine. Les frais de reconversion professionnelle aussi bien que ceux de réinsertion professionnelle ne sont déductibles que lorsque le contribuable obtient en même temps un revenu pour l'exercice d'une activité lucrative; il s'ensuit que les frais pour des cours suivis avant le début d'une activité lucrative ne sont pas déductibles.
+<sup>2</sup> La déduction des frais prévus aux articles 3, 4, 5 al. 2 et 3 est réduite en proportion des jours télétravaillés. Le calcul est effectué en tenant compte de 220 jours travaillés par année pour un taux d'activité à 100 %.
+
+<sup>3</sup> Le contribuable peut revendiquer la déduction des frais engagés pour l'achat du matériel nécessaire au télétravail s'il n'est pas mis à disposition ou financé par l'employeur et si ce dernier impose le télétravail.
+
+<sup>4</sup> Le contribuable peut déduire les frais effectifs d'une chambre de travail (loyer, chauffage, etc.) s'il justifie qu'il lui est indispensable d'utiliser régulièrement et à titre principal une chambre de son logement pour s'acquitter de tâches exclusivement professionnelles; c'est en particulier le cas lorsque son employeur impose le télétravail. Si la chambre prévue n'est pas adaptée à ce but, si elle est employée également à d'autres fins ou si l'utilisation en est seulement occasionnelle, il n'a pas droit à une déduction.
 
 ###### Art. 8 Frais professionnels particuliers des expatriés
 
@@ -124,13 +134,33 @@ Pour le trajet d'aller et retour à midi, il ne peut toutefois être compté que
 | 14.12.2007 | Art. 9 | modifié | 01.01.2008 | 2008_007 |
 | 17.12.2008 | Art. 3 | modifié | 01.01.2009 | 2008_163 |
 | 17.12.2008 | Art. 6 | modifié | 01.01.2009 | 2008_163 |
+| 22.11.2021 | Art. 2 al. 1 | modifié | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 3 al. 2, a) | modifié | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 3a | introduit | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 6 al. 1 | modifié | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 6 al. 2 | abrogé | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 7 | titre modifié | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 7 al. 1 | modifié | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 7 al. 2 | modifié | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 7 al. 3 | introduit | 01.01.2022 | 2021_173 |
+| 22.11.2021 | Art. 7 al. 4 | introduit | 01.01.2022 | 2021_173 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2006 | 01.01.2007 | 2007_004 |
+| Art. 2 al. 1 | modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 3 | modifié | 17.12.2008 | 01.01.2009 | 2008_163 |
+| Art. 3 al. 2, a) | modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
+| Art. 3a | introduit | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 4 | modifié | 14.12.2007 | 01.01.2008 | 2008_007 |
 | Art. 6 | modifié | 17.12.2008 | 01.01.2009 | 2008_163 |
+| Art. 6 al. 1 | modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
+| Art. 6 al. 2 | abrogé | 22.11.2021 | 01.01.2022 | 2021_173 |
+| Art. 7 | titre modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
+| Art. 7 al. 1 | modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
+| Art. 7 al. 2 | modifié | 22.11.2021 | 01.01.2022 | 2021_173 |
+| Art. 7 al. 3 | introduit | 22.11.2021 | 01.01.2022 | 2021_173 |
+| Art. 7 al. 4 | introduit | 22.11.2021 | 01.01.2022 | 2021_173 |
 | Art. 9 | modifié | 14.12.2007 | 01.01.2008 | 2008_007 |
