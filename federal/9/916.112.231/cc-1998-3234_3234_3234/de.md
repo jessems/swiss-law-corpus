@@ -4,18 +4,18 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20220101-de-xml-11.xml"
 format: "akn"
 ---
 
 916.112.231
 
-Verordnung des WBF <br>über Zollbegünstigungen, <br>Ausbeuteziffern und Standardrezepturen**<sup>[^1]</sup>**
+Verordnung des WBF <br>über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen<sup>[^1]</sup>
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2013)
+vom 7. Dezember 1998 (Stand am 1. Januar 2022)
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)*[^2]*,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^2],
 
 gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 1998[^3] <br>und auf die Artikel 6 Absatz 5 und 28 Absätze 3 und 4 der Agrareinfuhrverordnung vom 26. Oktober 2011[^4],[^5]
 
@@ -41,7 +41,7 @@ Für die Ölsaaten im Anhang 1, die zur Herstellung von Speiseöl, Futteröl ode
 
 <sup>1</sup> Liegt bei einem Verarbeitungsbetrieb im Durchschnitt eines Kalenderjahres die Menge der im Anhang 2 aufgeführten Waren, welche nicht zu Futterzwecken verwendet werden, unter den Ausbeuteziffern, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen Zollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der durchschnittliche im entsprechenden Kalenderjahr gültig gewesene Zollansatz zur Anwendung.[^10]
 
-<sup>2</sup> Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen in den Verarbeitungsbetrieben.
+<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^11] entscheidet über die Nachzahlung auf Grund der Meldungen der Verarbeitungsbetriebe oder der von ihm veranlassten Kontrollen in den Verarbeitungsbetrieben.
 
 ###### Art. 4 Vorbehalt für Zollnachzahlung
 
@@ -49,13 +49,13 @@ Entsteht bei der Verarbeitung ein Minderwert, so wird die Zollnachzahlungspflich
 
 ###### Art. 5 Vollzug
 
-Die Eidgenössische Zollverwaltung vollzieht diese Verordnung.
+Das BAZG vollzieht diese Verordnung.
 
 ###### Art. 6 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 25. Juni 2008[^11]
+# Übergangsbestimmung zur Änderung vom 25. Juni 2008[^12]
 
 Die nach Artikel 2*a* berechneten Zollansätze werden vom 1. Juli 2009 bis zum 30. Juni 2011 um 1 Franken je 100 kg erhöht.
 
@@ -63,11 +63,11 @@ Anhang 1
 
 (Art. 2)
 
-# Ausbeuteziffern von ölhaltigen landwirtschaftlichen <br>Erzeugnissen
+# Ausbeuteziffern von ölhaltigen landwirtschaftlichen Erzeugnissen
 
-| Zolltarifnummer |  | Warenbezeichnung | Belastung beim Import <br>Ausbeute pro 100 kg <br>Rohware in Prozent |  |
+| Zolltarifnummer | Warenbezeichnung | Belastung beim Import <br>Ausbeute pro 100 kg <br>Rohware in Prozent |  |  |
 |---|---|---|---|---|
-|  |  |  | Öl/Fett<br>Basis <br>Raffinat | Extraktionsschrot/ <br>Presskuchen |
+|  |  | Öl/Fett <br>Basis <br>Raffinat | Extraktionsschrot/ <br>Presskuchen |  |
 | 0802. |  | Andere Schalenfrüchte, frisch, getrocknet, auch ohne Schalen oder enthäutet: <br>Haselnüsse: <br>in der Schale: |  |  |
 |  | 2120 | zur Ölgewinnung <br>ohne Schale: |  | 87,5 |
 |  | 2220 | zur Ölgewinnung <br>Walnüsse: in der Schale: |  | 87,5 |
@@ -82,7 +82,7 @@ Anhang 1
 |  |  | andere: |  |  |
 |  | 9026 | durch Extraktion |  | 78 |
 |  | 9027 | durch Pressen |  | 82 |
-| 1202. |  | Erdnüsse, weder geröstet noch auf andere Weise <br>hitzebehandelt, auch geschält oder geschrotet |  |  |
+| 1202. |  | Erdnüsse, weder geröstet noch auf andere Weise hitzebehandelt, auch geschält oder geschrotet |  |  |
 |  |  | in der Schale: |  |  |
 |  |  | zur Ölgewinnung: |  |  |
 |  | 4121 | zu Futterzwecken |  | 55 |
@@ -94,13 +94,13 @@ Anhang 1
 |  | 4127 | durch Pressen |  | 55 |
 |  |  | geschält oder geschrotet: |  |  |
 |  |  | zur Ölgewinnung: |  |  |
-|  | 4221 | zu Futterzwecken |  | 55.5 |
+|  | 4221 | zu Futterzwecken |  | 55,5 |
 |  |  | zur Herstellung von Speiseöl: |  |  |
 |  | 4223 | durch Extraktion | 43 | 52 |
-|  | 4224 | durch Pressen | 39.5 | 55.5 |
+|  | 4224 | durch Pressen | 39.5 | 55,5 |
 |  |  | andere: |  |  |
 |  | 4226 | durch Extraktion |  | 52 |
-|  | 4227 | durch Pressen |  | 55.5 |
+|  | 4227 | durch Pressen |  | 55,5 |
 | 1203. |  | Kopra: |  |  |
 |  |  | zur Ölgewinnung: |  |  |
 |  | 0021 | zu Futterzwecken |  | 41 |
@@ -120,7 +120,7 @@ Anhang 1
 |  | 0026 | durch Extraktion |  | 60 |
 |  | 0027 | durch Pressen |  | 65 |
 | 1205. |  | Rübsen- oder Rapssamen, auch geschrotet: |  |  |
-|  |  | Rübsen- oder Rapssamen mit einem geringen Gehalt <br>an Erucasäure: |  |  |
+|  |  | Rübsen- oder Rapssamen mit einem geringen Gehalt an Erucasäure: |  |  |
 |  |  | Rübsensamen: |  |  |
 |  |  | zur Ölgewinnung: |  |  |
 |  | 1021 | zu Futterzwecken |  | 63 |
@@ -177,7 +177,7 @@ Anhang 1
 |  |  | andere: |  |  |
 |  | 0056 | durch Extraktion |  | 50 |
 |  | 0057 | durch Pressen |  | 55 |
-| 1207. |  | Andere Ölsaaten und ölhaltige Früchte, auch <br>geschrotet: |  |  |
+| 1207. |  | Andere Ölsaaten und ölhaltige Früchte, auch geschrotet: |  |  |
 |  |  | Palmnüsse und Palmkerne: |  |  |
 |  |  | zur Ölgewinnung: |  |  |
 |  | 1021 | zu Futterzwecken |  | 58 |
@@ -273,7 +273,7 @@ Anhang 2
 
 # 1 Ausbeuteziffern von Verarbeitungsprodukten
 
-| Zolltarifnummer |  | Warenbezeichnung | Belastung <br>beim Import <br>in Prozenten <br>des Zollansatzes zu Futterzwecken | Mindestabsatz kg/100 kg zu anderen als <br>zu Futter-<br>zwecken (Ausbeuteziffer) | Unterschreitung mit Ansatz von <br>Zolltarif-Nr. … belasten |
+| Zolltarifnummer | Warenbezeichnung | Belastung <br>beim Import <br>in Prozenten <br>des Zollansatzes <br>zu Futterzwecken | Mindestabsatz kg/100 kg <br>zu anderen als <br>zu Futterzwecken (Ausbeuteziffer) | Unterschreitung mit Ansatz von <br>Zolltarif-Nr. … belasten |  |
 |---|---|---|---|---|---|
 | 0713. |  | Hülsenfrüchte, ganz, unbearbeitet: |  |  |  |
 |  | 1012, 1019 | zu technischen Zwecken | 10 | 75 | 0713.1011 |
@@ -293,19 +293,19 @@ Anhang 2
 | 1002. |  | Roggen: |  |  |  |
 |  | 9040 | zu technischen Zwecken | 10 | 80 | 1002.9039 |
 | 1003. |  | Gerste: |  |  |  |
-|  | 9020 | Spitzmalz oder zur Herstellung <br>von Spitzmalz | 50 | 33 | 1104.2933 |
+|  | 9020 | Spitzmalz oder zur Herstellung von Spitzmalz | 50 | 33 | 1104.2933 |
 |  | 9030 | zur Herstellung von Kaffee-Ersatzmitteln | 3 | 80 | 1003.9059 |
-|  | 9041 | zur menschlichen Ernährung | 23 | 62[^12] | 1003.9059 |
+|  | 9041 | zur menschlichen Ernährung | 23 | 62[^13] | 1003.9059 |
 |  | 9060 | zu technischen Zwecken | 15 | 75 | 1003.9059 |
 | 1004. |  | Hafer: |  |  |  |
-|  | 9021 | zur menschlichen Ernährung | 18 | 50[^13] | 1004.9039 |
+|  | 9021 | zur menschlichen Ernährung | 18 | 50[^14] | 1004.9039 |
 |  | 9040 | zu technischen Zwecken | 25 | 60 | 1004.9039 |
 | 1005. |  | Mais: |  |  |  |
-|  | 9021 | zur menschlichen Ernährung | 25 | 55[^14] | 1005.9039 |
+|  | 9021 | zur menschlichen Ernährung | 25 | 55[^15] | 1005.9039 |
 |  | 9040 | zu technischen Zwecken | 10 | 80 | 1005.9039 |
 | 1006. |  | Reis: |  |  |  |
-|  | 1090 | Reis in Strohhülse (Paddy-Reis) zur industriellen Verarbeitung <br>zu Fertigreis für die menschliche Ernährung |  | 70 | 1006.1029 |
-|  | 2090 | Reis, geschält (Cargo-Reis oder Braunreis) zur industriellen <br>Verarbeitung zu Fertigreis für <br>die menschliche Ernährung |  | 76 | 1006.2029 |
+|  | 1090 | Reis in Strohhülse (Paddy-Reis) zur industriellen Verarbeitung zu Fertigreis für die menschliche Ernährung |  | 70 | 1006.1029 |
+|  | 2090 | Reis, geschält (Cargo-Reis oder Braunreis) zur industriellen Verarbeitung zu Fertigreis für die menschliche Ernährung |  | 76 | 1006.2029 |
 | 1007. |  | Körnersorghum: |  |  |  |
 |  | 9029 | zur menschlichen Ernährung | 50 | 20 | 1007.9039 |
 |  | 9040 | zu technischen Zwecken | 3 | 80 | 1007.9039 |
@@ -318,10 +318,10 @@ Anhang 2
 |  |  | Kanariensaat: |  |  |  |
 |  | 3020 | zur menschlichen Ernährung | 50 | 20 | 1008.3039 |
 |  | 3040 | zu technischen Zwecken | 3 | 80 | 1008.3039 |
-|  |  | Fonio *(Digitaria spp.)*: |  |  |  |
+|  |  | Fonio (*Digitaria spp.*): |  |  |  |
 |  | 4029 | zur menschlichen Ernährung | 50 | 20 | 1008.4039 |
 |  | 4040 | zu technischen Zwecken | 3 | 80 | 1008.4039 |
-|  |  | Quinoa *(Chenopodium quinoa)*: |  |  |  |
+|  |  | Quinoa (*Chenopodium quinoa*): |  |  |  |
 |  | 5029 | zur menschlichen Ernährung | 50 | 20 | 1008.5039 |
 |  | 5040 | zu technischen Zwecken | 3 | 80 | 1008.5039 |
 |  |  | Triticale: |  |  |  |
@@ -338,13 +338,13 @@ Anhang 2
 |  | 1012, 2012 | zur menschlichen Ernährung | 53 | 33 | 1107.1013, 2013 |
 | 1201. |  | Sojabohnen, auch geschrotet: |  |  |  |
 |  | 9091 | zur Herstellung von Nahrungsmitteln | 10 | 75 | 1201.9010 |
-| 1209. |  | Samen, Früchte und Sporen, <br>zu technischen Zwecken: |  |  |  |
+| 1209. |  | Samen, Früchte und Sporen, zu technischen Zwecken: |  |  |  |
 |  | 2912 | von Wicken und Lupinen | 10 | 80 | 1209.2911 |
 |  | 9912 | Tamarindenkerne | 10 | 80 | 1209.9911 |
 
 # 2 Ausbeuteziffern von Getreide zur menschlichen Ernährung
 
-| Zolltarifnummer | Warenbezeichnung | Belastung beim Import <br>in Prozent pro 100 kg <br>Rohware |  |
+| Zolltarifnummer | Warenbezeichnung | Belastung beim Import <br>in Prozent pro 100 kg Rohware |  |
 |---|---|---|---|
 |  |  | Mehl von: |  |
 | 1101. | 0043 | Dinkel | 52.5 |
@@ -361,7 +361,7 @@ Anhang 2
 |  | 1919 | Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 1929 | Hafer | 62.0 |
 |  | 1939 | Reis | 70.0 |
-|  | 1992 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn <br>oder Triticale | 75.0 |
+|  | 1992 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 1999 | anderem Getreide | 75.0 |
 |  |  | Agglomerate in Form von Pellets von: |  |
 |  | 2019 | Weizen | 75.0 |
@@ -371,36 +371,35 @@ Anhang 2
 | 1104. | 1290 | Hafer | 60.0 |
 |  | 1919 | Weizen, Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 1929 | Gerste | 70.0 |
-|  | 1992 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn <br>oder Triticale | 75.0 |
+|  | 1992 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 1999 | anderem Getreide | 75.0 |
-|  |  | anders bearbeitete Körner (z.B. geschält, gerollt, <br>geschnitten oder geschrotet von: |  |
+|  |  | anders bearbeitete Körner (z.B. geschält, gerollt, geschnitten oder geschrotet von: |  |
 |  | 2220 | Hafer | 65.0 |
 |  | 2390 | Mais | 36.0 |
 |  | 2913 | Dinkel | 70.0 |
 |  | 2918 | Weizen, Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 2922 | Hirse | 75.0 |
 |  | 2932 | Gerste | 70.0 |
-|  | 2992 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn <br>oder Triticale | 75.0 |
+|  | 2992 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 2999 | anderem Getreide | 75.0 |
-|  | 3089 | Getreidekeime, ganz, gequetscht, in Flocken oder <br>gemahlen | 75.0 |
+|  | 3089 | Getreidekeime, ganz, gequetscht, in Flocken oder gemahlen | 75.0 |
 |  |  | Malz auch geröstet: |  |
 | 1107. | 1012 | nicht geröstet und nicht zerkleinert | 75.0 |
 |  |  | nicht geröstet von: |  |
-|  | 1092 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn <br>oder Triticale | 75.0 |
+|  | 1092 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 1093 | anderem Getreide | 75.0 |
 |  | 2012 | geröstet, nicht zerkleinert | 75.0 |
-|  | 2092 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn <br>oder Triticale | 75.0 |
+|  | 2092 | Weizen (einschliesslich Dinkel), Roggen, Mengkorn oder Triticale | 75.0 |
 |  | 2093 | geröstet | 75.0 |
 |  | 2099 | anderes | 75.0 |
-| ... |  |  |  |
 
 Anhang 3
 
 (Art. 2*a* Abs. 1 und 2)
 
-# Standardrezeptur für zubereitetes Tierfutter <br>der Tarifnummern 2309.9011/9082/9089
+# Standardrezeptur für zubereitetes Tierfutter der Tarifnummern 2309.9011/9082/9089
 
-| Futtermittel | Tarifnummer | Anteil gemäss <br>Standardrezeptur <br>für Zollbelastung <br>% |
+| Futtermittel | Tarifnummer | Anteil gemäss Standardrezeptur <br>für Zollbelastung % |
 |---|---|---|
 | Eiweisserbsen | 0713.1011 | 2.00 |
 | Weizen | 1001.9939 | 24.00 |
@@ -419,9 +418,9 @@ Anhang 3
 | Stärke | 3505.1010 | 0.50 |
 | Total |  | 100.00 |
 
-# Standardrezeptur für zubereitetes Tierfutter <br>der Tarifnummer 2309.9081
+# Standardrezeptur für zubereitetes Tierfutter der Tarifnummer 2309.9081
 
-| Futtermittel | Tarifnummer | Anteil gemäss <br>Standardrezeptur <br>für Zollbelastung <br>% |
+| Futtermittel | Tarifnummer | Anteil gemäss Standardrezeptur <br>für Zollbelastung % |
 |---|---|---|
 | Magermilchpulver | 0402.1000 | 41.0 |
 | Buttermilchpulver | 0403.9099 | 2.5 |
@@ -437,7 +436,7 @@ Anhang 3
 | Total |  | 100.0 |
 
 [^1]: Fassung gemäss Ziff. I der V des WBF vom 25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827).
-[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^3]: SR 910.1
 [^4]: SR 916.01
 [^5]: Fassung gemäss Ziff. I der V des WBF vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6497).
@@ -446,7 +445,8 @@ Anhang 3
 [^8]: Eingefügt durch Ziff. I der V des WBF vom 9. Juni 2006 (AS 2006 2523). Fassung gemäss Ziff. I der V des WBF vom 25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^9]: SR 632.10 Anhang
 [^10]: Fassung gemäss Ziff. I der V des WBF vom 18. Dez. 2002, in Kraft seit 1. Jan. 2003 (AS 2003 131).
-[^11]: AS 2008 3827
-[^12]: Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 32 Abs. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011 (SR 916.01) der Ausserkontingentszollansatz für Gerste der Tarifnummer 1003.9049 nachzuzahlen.
-[^13]: Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 32 Abs. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011 (SR 916.01) der Ausserkontingentszollansatz für Hafer der Tarifnummer 1004.9029 nachzuzahlen.
-[^14]: Bei einem Mindestabsatz unter 45 Prozent ist für die fehlende Menge gemäss Art. 32 Abs. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011 (SR 916.01) der Ausserkontingentszollansatz für Mais der Tarifnummer 1005.9029 nachzuzahlen.
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^12]: AS 2008 3827
+[^13]: Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 32 Abs. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011 (SR 916.01) der Ausserkontingentszollansatz für Gerste der Tarifnummer 1003.9049 nachzuzahlen.
+[^14]: Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Art. 32 Abs. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011 (SR 916.01) der Ausserkontingentszollansatz für Hafer der Tarifnummer 1004.9029 nachzuzahlen.
+[^15]: Bei einem Mindestabsatz unter 45 Prozent ist für die fehlende Menge gemäss Art. 32 Abs. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011 (SR 916.01) der Ausserkontingentszollansatz für Mais der Tarifnummer 1005.9029 nachzuzahlen.
