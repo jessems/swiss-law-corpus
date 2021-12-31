@@ -1,241 +1,605 @@
 ---
 jurisdiction: "AI"
 number: "414.930"
-title: "Interkantonale Universitätsvereinbarung"
+title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen"
 lang: "de"
-version: "1999-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/414.930/versions/1222/show_as_json"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/244038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1545"
-format: "lexwork"
+format: "pdf"
 ---
+
+Kanton Appenzell Innerrhoden
 
 414.930
 
-Interkantonale Universitätsvereinbarung
+Interkantonale Vereinbarung
+über die Beiträge an die Ausbildungskosten
+von universitären Hochschulen
+(Interkantonale Universitätsvereinbarung,
+IUV)
+vom 27. Juni 2019 (Stand 1. Januar 2022)
 
-vom 20.02.1997 (Stand 01.01.1999)
+I. Allgemeine Bestimmungen
+Art. 1
 
-Angenommen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und der Schweizerischen Konferenz der kantonalen Finanzdirektoren
+Zweck
 
-# I. Allgemeine Bestimmungen
+Die Vereinbarung regelt den gleichberechtigten interkantonalen Zugang zu
+den kantonalen universitären Hochschulen und zu Institutionen im universitären Hochschulbereich sowie die Abgeltung der Kantone an die Trägerkantone.
+1
 
-###### Art. 1 Zweck
+Sie fördert damit den interkantonalen Lastenausgleich sowie die Freizügigkeit für Studierende und ist Teil einer koordinierten schweizerischen Hochschulpolitik.
+2
 
-<sup>1</sup> Die Vereinbarung regelt den gleichberechtigten interkantonalen Zugang zu den Universitäten und die Abgeltung der Kantone an die Universitätskantone.
+Art. 2
 
-<sup>2</sup> Sie trägt damit zu einer koordinierten schweizerischen Hochschulpolitik bei.
+Subsidiarität zu Mitträgervereinbarungen
 
-###### Art. 2 Begriffe
+Interkantonale Vereinbarungen, welche die Mitträgerschaft einer oder mehrerer universitärer Hochschulen und von Institutionen im universitären Hochschulbereich regeln, gehen dieser Vereinbarung vor, sofern sie die Grundsätze gemäss Artikel 3 nicht verletzen.
+1
 
-<sup>1</sup> Vereinbarungskanton ist ein Kanton, welcher der Vereinbarung beigetreten ist. Zahlungspflichtiger Kanton ist ein Vereinbarungskanton, der für seine Kantonsangehörigen Beiträge zu zahlen hat.
+Art. 3
 
-<sup>2</sup> Universitätskanton ist ein Vereinbarungskanton, der Träger einer anerkannten Universität oder einer vom Bund als beitragsberechtigt anerkannten Institution universitärer Lehre im Bereich der Grundausbildung ist.
+Grundsätze
 
-###### Art. 3 Grundsätze
+Die zahlungspflichtigen Kantone leisten den Trägerkantonen universitärer
+Hochschulen (Hochschulträgerkantonen) für ihre Studierenden Beiträge an
+die Kosten des Hochschulstudiums.
+1
 
-<sup>1</sup> Die zahlungspflichtigen Kantone leisten den Universitätskantonen einen jährlichen Beitrag an die Ausbildungskosten ihrer Kantonsangehörigen.
+Die Hochschulträgerkantone müssen für ihre Studierenden mindestens dieselben geldwerten Leistungen erbringen, wie sie die vorliegende Vereinbarung vorsieht.
+2
 
-<sup>2</sup> Die Universitätskantone gewähren den Studierenden, Studienanwärterinnen und Studienanwärtern aus allen Vereinbarungskantonen die gleiche Rechtsstellung wie denjenigen des eigenen Kantons.
+Sie gewähren den Studierenden aus allen Vereinbarungskantonen die gleiche Rechtsstellung.
+3
 
-###### Art. 4 Universitätspolitik
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
-<sup>1</sup> Die Universitätskantone koordinieren ihre Universitätspolitik. Sie beteiligen die Nichtuniversitätskantone in angemessener Weise an ihren Arbeiten und Entscheidungen und gewähren ihnen Einsitz in die gemeinsamen Gremien.
+414.930
 
-<sup>2</sup> Die Universitätskantone arbeiten mit dem Bund zusammen und stimmen ihre Politik mit der Fachhochschulpolitik der Kantone und des Bundes ab.
+Kanton Appenzell Innerrhoden
 
-<sup>3</sup> Gesamtschweizerische Vereinbarungen unter den Universitätskantonen in Ausführung von Absatz 1 sind vorgängig der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) zur Stellungnahme zu unterbreiten.
+II. Beitragsberechtigung
+Art. 4
 
-<sup>4</sup> Die Universitätskantone orientieren periodisch die Kommission Universitätsvereinbarung (Art. 16) und die EDK.
+Beitragsberechtigte Studienangebote
 
-###### Art. 5 Fürstentum Liechtenstein
+Beitragsberechtigt sind Studienangebote von insitutionell akkreditierten öffentlich-rechtlichen kantonalen Hochschulen sowie von akkreditierten öffentlich-rechtlichen Institutionen der Kantone im universitären Hochschulbereich.
+1
 
-<sup>1</sup> Dieser Vereinbarung kann auch das Fürstentum Liechtenstein beitreten. Ihm stehen alle Rechte und Pflichten eines Vereinbarungskantons zu.
+Die Konferenz der Vereinbarungskantone kann universitäre Hochschulen
+und Institutionen im universiären Hochschulbereich, die sich im Akkreditierungsverfahren befinden, als beitragsberechtigt erklären. Sie definiert die dafür massgebenden Kriterien in Richtlinien. Artikel 26 wird vorbehalten.
+2
 
-###### Art. 6 Kantone als Mitträger von Universitäten
+Studienangebote, deren Abschluss den Zugang zu einem geregelten Beruf
+beinhaltet, gelten als beitragsberechtigt, wenn die im massgebenden Recht
+formulierten zusätzlichen Anerkennungsvoraussetzungen erfüllt sind.
+3
 
-<sup>1</sup> Vereinbarungskantone, die finanzielle Mitträger einer Universität sind, haben dem betreffenden Universitätskanton keine Beiträge aufgrund dieser Vereinbarung zu entrichten, sofern ihre finanzielle Leistung die Beiträge nach Abschnitt IV dieser Vereinbarung erreicht oder übersteigt.
+4
 
-###### Art. 7 Zahlungspflichtiger Kanton
+Studienangebote im Sinne der vorhergehenden Absätze sind
 
-<sup>1</sup> Zahlungspflichtig ist der Vereinbarungskanton, in dem Studierende zum Zeitpunkt der Erlangung des Universitätszulassungsausweises gesetzlichen Wohnsitz hatten (Art. 23-26 ZGB).
+a)
+b)
+c)
 
-<sup>2</sup> Für Studierende, die nach Erlangung eines ersten universitären Abschlusses (Lizentiat, Diplom oder ähnliches) ein Zweitstudium aufnehmen, ist der Vereinbarungskanton zahlungspflichtig, in dem diese zum Zeitpunkt der Aufnahme des Zweitstudiums (Semesterbeginn) gesetzlichen Wohnsitz hatten.
+Bachelor- oder Masterstudien,
+Doktoratsstudien unter Berücksichtigung von Artikel 11,
+weitere von der Konferenz der Vereinbarungskantone bezeichnete
+Studienangebote.
 
-# II. Studierende
+Studienvorbereitende Angebote und Angebote der Weiterbildung sind nicht
+beitragsberechtigt.
+5
 
-###### Art. 8 Begriff des Studierenden
+Art. 5
 
-<sup>1</sup> Als Studierende im Sinne dieser Vereinbarung gelten Personen, die an einer Universität oder an einer anderen anerkannten Institution gemäss Art. 2 eines Vereinbarungskantons immatrikuliert sind.
+Beitragsberechtigte Studienangebote privater Institutionen
 
-<sup>2</sup> Für die folgenden Studienstufen werden Beiträge geleistet:
+Studienangebote institutionell akkreditierter privater Hochschulen und von
+akkreditierten privaten Institutionen im universitären Hochschulbereich können von der Konferenz der Vereinbarungskantone als beitragsberechtigt anerkannt werden. Voraussetzung ist, dass der Standortkanton
+1
 
-- a) Stufe vor dem Erstabschluss: Lizentiats- oder Diplomstudiengänge und solche mit einem nichtakademischen Abschluss;
-- b) Stufe Doktorat: Doktoratsstudiengänge.
+a)
+b)
+c)
+d)
 
-<sup>3</sup> Für beurlaubte Studierende werden keine Beiträge geleistet.
+2
 
-###### Art. 9 Ermittlung der Studierendenzahl
+2
 
-<sup>1</sup> Die Studierendenzahl wird nach den Kriterien des Schweizerischen Hochschulinformationssystems des Bundesamts für Statistik ermittelt.
+sich an der privaten Hochschule finanziell beteiligt,
+für seine Studierenden an der privaten Hochschule mindestens dieselben geldwerten Leistungen erbringt, wie es die vorliegende Vereinbarung vorsieht,
+sicherstellt, dass die private Hochschule den Studierenden aus allen
+Vereinbarungskantonen die gleiche Rechtsstellung gewährt und
+im Trägerschaftsorgan der privaten Hochschule vertreten oder in
+anderer Weise an der strategischen Führung der Hochschule beteiligt
+ist.
 
-<sup>2</sup> Die Studierenden werden je einer der drei nachfolgenden Fakultätsgruppen zugeordnet:
+Artikel 4 Absätze 3 und 5 und Artikel 6 gelten auch für private Institutionen.
 
-- a) Fakultätsgruppe l: Studierende der Geistes- und Sozialwissenschaften;
-- b) Fakultätsgruppe II: Studierende der Exakten-, Natur- und technischen Wissenschaften, der Pharmazie, der Ingenieurwissenschaften und der vorklinischen Ausbildung (erstes und zweites Studienjahr) der Human-, Zahn- und Veterinärmedizin;
-- c) Fakultätsgruppe III: Studierende der klinischen Ausbildung der Human-, Zahn- und Veterinärmedizin ab drittem Studienjahr.
+Kanton Appenzell Innerrhoden
+Art. 6
 
-<sup>3</sup> In Zweifelsfällen entscheidet die Kommission Universitätsvereinbarung über die Zuordnung von Studiengängen zu einer Fakultätsgruppe.
+414.930
 
-<sup>4</sup> Den Vereinbarungskantonen wird Einsicht in die Namenslisten der Studierenden gewährt, für welche sie Beiträge leisten.
+Datenbank für beitragsberechtigte Studienangebote
 
-# III. Hochschulzugang und Gleichbehandlung
+Die beitragsberechtigten Studienangebote sind nach Fachbereichen in einer Datenbank erfasst.
+1
 
-###### Art. 10 Gleichbehandlung bei Zulassungsbeschränkungen
+Ergibt sich die Zuordnung einzelner Angebote zu einem Fachbereich nicht
+aus den Merkmalen des Systems oder ist sie strittig, fällt die Kommission
+IUV einen Zuordnungsentscheid.
+2
 
-<sup>1</sup> Im Falle von Zulassungsbeschränkungen geniessen die Studienanwärterinnen, Studienanwärter und Studierenden aus allen Vereinbarungskantonen die gleiche Rechtsstellung wie diejenigen des Universitätskantons.
+Art. 7
 
-<sup>2</sup> Erlässt ein Universitätskanton Zulassungsbeschränkungen, so holt er vorgängig die Stellungnahme der Kommission Universitätsvereinbarung ein.
+Studierende
 
-<sup>3</sup> Wenn in einem Fach die Studienplatzkapazitäten einer oder mehrerer Universitäten ausgeschöpft sind, können Studienanwärterinnen, Studienanwärter und Studierende an andere Universitäten umgeleitet werden, sofern diese freie Studienplätze zur Verfügung stellen. Die Kommission Universitätsvereinbarung bezeichnet die für die Umleitung zuständige Stelle.
+Als Studierende, die einen Beitrag im Sinne dieser Vereinbarung auslösen,
+gelten Personen, die für ein beitragsberechtigtes Studienangebot immatrikuliert sind.
+1
 
-###### Art. 11 Behandlung von Studierenden aus Nichtvereinbarungskantonen
+Für Studierende, die keine Studienleistungen beziehen, werden keine Beiträge geleistet.
+2
 
-<sup>1</sup> Studierende aus Nichtvereinbarungskantonen haben keinen Anspruch auf Gleichbehandlung.
+Die Studierendenzahl wird auf der Grundlage der Studierendenstatistik des
+Bundesamtes für Statistik BFS ermittelt.
+3
 
-<sup>2</sup> Sie werden an eine Universität erst zugelassen, wenn die Studierenden aus Vereinbarungskantonen Aufnahme gefunden haben.
+III. Beitragsbemessung und Zahlungspflicht
+Art. 8
 
-<sup>3</sup> Ihnen werden zusätzliche Gebühren auferlegt, die mindestens den Beiträgen gemäss Art. 12 entsprechen.
+Bemessungsgrundlage
 
-# IV. Beiträge
+Die interkantonalen Beiträge werden als jährlicher Pauschalbeitrag pro Studentin oder Student pro Kostengruppe festgelegt.
+1
 
-###### Art. 12 Beitragshöhe
+Sie werden den zahlungspflichtigen Kantonen auf Grundlage der im
+Herbst- beziehungsweise Frühjahrssemester erhobenen Studierendenzahlen in Rechnung gestellt. Die Kommission IUV entscheidet über die Modalitäten der Rechnungsstellung.
+2
 
-<sup>1</sup> Die Pauschalbeträge pro Studierenden belaufen sich auf:
+Art. 9
 
-| Jahr | Fakultätsgruppe I: | Fakultätsgruppe II: | Fakultätsgruppe III: |
-|---|---|---|---|
-| 1999 | Fr. 9500.-- | Fr. 17700.-- | Fr. 22700.-- |
-| 2000 | Fr. 9500.-- | Fr. 19467.-- | Fr. 30467.-- |
-| 2001 | Fr. 9500.-- | Fr. 21233.-- | Fr. 38233.-- |
-| 2002 | Fr. 9500.-- | Fr. 23000.-- | Fr. 46000.-- |
-| 2003 | Fr. 9500.-- | Fr. 23000.-- | Fr. 46000.-- |
+Grundlagen für die Festlegung der interkantonalen Beiträge
 
-<sup>2</sup> Je die Hälfte der oben erwähnten Beiträge ist für die Studierenden im Wintersemester und im Sommersemester zu entrichten.
+Grundlage für die Bemessung der interkantonalen Beiträge sind die standardisierten Kosten pro Fachbereich. Dieser geben sich aus
+1
 
-###### Art. 13 Abzug für hohe Wanderungsverluste
+a)
 
-<sup>1</sup> Die Beiträge werden für die Kantone Uri, Wallis und Jura um zehn Prozent, für die Kantone Glarus, Graubünden und Tessin um fünf Prozent herabgesetzt.
+den nach Abzug der Drittmittel für die Lehre verbleibenden Betriebskosten für die Lehre zu 100 Prozent sowie
 
-<sup>2</sup> Der Abzug für Wanderungsverluste geht zu Lasten der Universitätskantone. Massgebend ist das Verhältnis der Beiträge, die sie für ausserkantonale Studierende erhalten.
+3
 
-###### Art. 14 Dauer der Zahlungspflicht
+414.930
+b)
 
-<sup>1</sup> Die Zahlungspflicht ist zeitlich begrenzt auf
+Kanton Appenzell Innerrhoden
 
-- a) 12 Semester für immatrikulierte Studierende eines Studienfaches der Fakultätsgruppen l und II;
-- b) 16 Semester für immatrikulierte Studierende eines Studienfaches der Fakultätsgruppe III.
+den Betriebskosten für die Forschung, welche dem Träger nach
+Abzug der Drittmittel für die Forschung verbleiben, zu 85 Prozent.
 
-<sup>2</sup> Berücksichtigt wird die gesamte Immatrikulationsdauer an einer oder mehreren Schweizer Universitäten und Institutionen universitärer Lehre.
+Die Kosten werden auf der Grundlage der Statistik der Hochschulfinanzen
+des Bundesamtes für Statistik BFS ermittelt. Die Infrastrukturkosten werden
+nicht angerechnet.
+Die Definition der Fachbereiche und deren Zuordnung zu einer Kostengruppe erfolgt im Anhang zur Vereinbarung.
+2
 
-<sup>3</sup> Für Zweitstudien nach Erlangung eines universitären Diploms oder Lizentiats (Art. 7 Abs. 2) beginnt die Zählung der Semesterzahlen wieder bei Null. Das Doktorat im gleichen Fach gilt nicht als Zweitstudium.
+Die Konferenz der Vereinbarungskantone kann bei wesentlichen Veränderungen der in Absatz 1 definierten Bemessungsgrundlagen die Zuordnung
+eines Fachbereichs zu einer Kostengruppe ändern, zusätzliche Kostengruppen einrichten und/oder bestehende Kostengruppen aufteilen. In begründeten Fällen kann sie zudem die für die Forschung anzurechnenden Betriebskosten plafonieren.
+3
 
-###### Art. 15 Abzug bei hohen Studiengebühren
+Art. 10
 
-<sup>1</sup> Die Universitätskantone können angemessene individuelle Studiengebühren erheben. Übersteigen diese Gebühren eine von der Kommission Universitätsvereinbarung festgelegte Höchstgrenze, werden die in Art. 12 festgelegten Beiträge an den betreffenden Universitätskanton entsprechend gekürzt.
+Höhe der interkantonalen Beiträge
 
-# V. Vollzug
+Ausgehend von den standardisierten Kosten pro Fachbereich werden die
+Durchschnittskosten pro Kostengruppe errechnet sowie ein Abzug in der Höhe der durchschnittlichen Studiengebühren und der effektiven oder pauschal
+berechneten Bundesbeiträge vorgenommen. Die Beiträge entsprechen 85
+Prozent der so errechneten Kosten.
+1
 
-###### Art. 16 Kommission Universitätsvereinbarung
+Die interkantonalen Beiträge für die Kostengruppe III betragen maixmal
+das Doppelte des Durchschnitts der für die Fachbereiche dieser Kostengruppe ermittelten Kosten für die Lehre gemäss Artikel 9 Abs. 1 litera a. In be gründeten Fällen kann die Konferenz der Vereinbarungskantone die Beiträge für die Kostengruppe III über das definierte Maximum hinaus erhöhen.
+Artikel 26 Absatz 3 wird vorbehalten.
+2
 
-<sup>1</sup> Die Kommission Universitätsvereinbarung überwacht den Vollzug dieser Vereinbarung.
+Für die Festlegung der Beiträge und die Dauer der Gültigkeit ist die Konferenz der Vereinbarungskantone zuständig.
+3
 
-<sup>2</sup> Sie wird paritätisch durch die Erziehungsdirektorenkonferenz (EDK) und die Finanzdirektorenkonferenz (FDK) bestellt; sie setzt sich aus je vier Regierungsvertretern resp. Regierungsvertreterinnen von Universitätskantonen und Nichtuniversitätskantonen zusammen.
+Art. 11
 
-<sup>3</sup> Eine Vertreterin oder ein Vertreter des Bundes nimmt mit beratender Stimme an den Sitzungen teil.
+Dauer der Beitragspflicht
 
-<sup>4</sup> Der Kommission Universitätsvereinbarung obliegen insbesondere die folgenden Aufgaben: Sie
+Interkantonale Beiträge im Sinne der Vereinbarung sind für ein Erst- sowie
+ein allfälliges Zweitstudium zu entrichten. Ein Studium (Erst- oder Zweitstudium) kann Studienangebote auf Bachelor-, Master- sowie allenfalls Doktoratsstufe enthalten. Voraussetzung für die Finanzierung eines Zweitstudiums
+ist ein erster universitärer Abschluss auf Stufe Master.
+1
 
-- a) beaufsichtigt die Tätigkeit der Geschäftsstelle;
-- b) trifft die laufenden Sachentscheide, die sich beim Vollzug der Vereinbarung stellen;
-- c) stellt in wichtigen Fragen Anträge an die Regierungen der Vereinbarungskantone; die Vorstände der EDK und der FDK sind in der Regel vorher anzuhören.
+4
 
-###### Art. 17 Geschäftsstelle
+Kanton Appenzell Innerrhoden
 
-<sup>1</sup> Geschäftsstelle der Vereinbarung ist das Sekretariat der EDK. Sie besorgt die laufenden Geschäfte der Vereinbarung.
+414.930
 
-###### Art. 18 Zahlungstermin
+Die Beitragspflicht ist zeitlich auf 12 Semester für ein Erst- und weitere 12
+Semester für ein Zweitstudium begrenzt. Für Studierende der medizinischen
+Studiengänge verlängert sich die Dauer der Beitragspflicht auf 16 Semester.
+2
 
-<sup>1</sup> Die Kommission Universitätsvereinbarung legt die Termine für die Ein- und Auszahlung der Beiträge fest.
+Die Konferenz der Vereinbarungskantone legt die maximale beitragsberechtigte Dauer für Studienangebote gemäss Artikel 4 Absatz 4 litera c fest.
+3
 
-<sup>2</sup> Sie kann für verspätete Zahlungen einen Verzugszins festlegen. Dieser darf nicht höher sein als derjenige der direkten Bundessteuer.
+Art. 12
 
-###### Art. 19 Verrechnung
+Zahlungspflichtiger Kanton
 
-<sup>1</sup> Beiträge, die ein Vereinbarungskanton zu leisten hat, werden mit seinen Forderungen aus dieser Vereinbarung verrechnet.
+Zahlungspflichtig ist derjenige Vereinbarungskanton, in dem eine Studentin
+oder ein Student zum Zeitpunkt des Erwerbs des Zulassungsausweises zur
+universiären Hochschule zivilrechtlichen Wohnsitz (Artikel 23 ff. ZGB) hatte.
+1
 
-###### Art. 20 Zinsertrag aus den Beiträgen
+Bei Aufnahme eines Zweitstudiums ist derjenige Kanton zahlungspflichtig,
+in dem eine Studentin oder ein Student zum Zeitpunkt der Aufnahme des
+Zweitstudiums (Semesterbeginn) zivilrechtlichen Wohnsitz hat.
+2
 
-<sup>1</sup> Die Kosten des Vollzugs der Vereinbarung werden aus dem Zinsertrag finanziert.
+Art. 13
 
-<sup>2</sup> Die Kommission Universitätsvereinbarung kann beschliessen, den Zinsertrag für weitere Aufgaben zu verwenden, die sich aus dem Vollzug der Vereinbarung ergeben.
+Studiengebühren
 
-# VI. Rechtspflege
+Die Hochschulträgerkantone können angemessene individuelle Studiengebühren erheben. Übersteigt die Summe der Beiträge gemäss Artikel 10 und
+der individuellen Studiengebühren die den Beiträgen zugrunde liegenden
+standardisierten Kosten pro Kostengruppe gemäss Anhang, werden die Beiträge entsprechend gekürzt.
+1
 
-###### Art. 21 Schiedsinstanz
+IV. Hochschulzugang und Gleichbehandlung
+Art. 14
 
-<sup>1</sup> Eine von der Kommission Universitätsvereinbarung eingesetzte Schiedsinstanz entscheidet endgültig über strittige Fragen betreffend die Studierendenzahl, die Zuordnung der Studierenden zu einer der drei Fakultätsgruppen und die Zahlungspflicht eines Kantons.
+Gleichbehandlung bei der Zulassung
 
-###### Art. 22 Bundesgericht
+Die Studienanwärterinnen, die Studienanwärter und die Studierenden aus
+den Vereinbarungskantonen haben bezüglich der Zulassung zum Studium
+die gleiche Rechtsstellung wie diejenigen des Hochschulträgerkantons beziehungsweise der Hochschulträgerkantone. Dies gilt auch bei Vorliegen von
+Zulassungsbeschränkungen.
+1
 
-<sup>1</sup> Das Bundesgericht entscheidet gemäss Art. 83 Absatz 1 Buchstabe b des Bundesgesetzes über die Bundesrechtspflege vom 16. Dezember 1943 auf staatsrechtliche Klage über Streitigkeiten, die sich aus dieser Vereinbarung zwischen Kantonen ergeben können; vorbehalten bleibt Art. 21.
+Art. 15
 
-# VII. Schlussbestimmungen
+Behandlung von Studierenden aus Nichtvereinbarungskantonen
 
-###### Art. 23 Beitritt
+Studierende aus Nichtvereinbarungskantonen haben keinen Anspruch auf
+Gleichbehandlung.
+1
 
-<sup>1</sup> Der Beitritt zu dieser Vereinbarung ist dem Generalsekretariat der EDK mitzuteilen.[^1]
+5
 
-###### Art. 24 Verlängerung und Kündigung
+414.930
 
-<sup>1</sup> Die Vereinbarung kann jeweils auf Ende Jahr, bei einer Kündigungsfrist von zwei Jahren, gekündigt werden.
+Kanton Appenzell Innerrhoden
 
-<sup>2</sup> Erster Kündigungstermin ist der 31. Dezember 2003.
+Sie werden an ein beitragsberechtigtes Studienangebot im Sinne dieser
+Vereinbarung erst zugelassen, wenn die Studierenden aus Vereinbarungskantonen Aufnahme gefunden haben.
+2
 
-<sup>3</sup> Wird die Vereinbarung nicht gekündigt, so gilt sie jeweils als für ein Jahr verlängert.
+Sie leisten für die in Anspruch genommenen Studienangebote Beiträge, die
+mindestens den Beiträgen gemäss Artikel 10 entsprechen.
+3
 
-###### Art. 25 Mindestzahl der Vereinbarungskantone
+V. Vollzug
+Art. 16
 
-<sup>1</sup> Diese Vereinbarung ist nur rechtsgültig, wenn und solange mindestens je die Hälfte der Universitäts- und der Nichtuniversitätskantone ihren Beitritt erklärt haben.
+Die Konferenz der Vereinbarungskantone
 
-###### Art. 26 Anpassung der Beiträge und der Abzüge
+Die Konferenz der Vereinbarungskantone setzt sich aus je einer regierungsrätlichen Vertreterin oder einem regierungsrätlichen Vertreter der
+Kantone zusammen, die der Vereinbarung beigetreten sind.
+1
 
-<sup>1</sup> Die Kommission Universitätsvereinbarung kann
+2
 
-- a) die Höhe der Beiträge nach Massgabe der Entwicklung der Ausbildungkosten anpassen, erstmalig auf den 1. Januar 2004;
-- b) Die Höhe der Abzüge für hohe Wanderungsverluste anpassen, soweit eine massgebliche Situationsveränderung eintritt, erstmalig auf den 1. Januar 2004.
+Ihr obliegen folgende Aufgaben:
 
-<sup>2</sup> Die Anpassung der Beiträge darf die Teuerung nach Massgabe des Landesindexes der Konsumentenpreise nicht überschreiten.
+a)
+b)
+c)
 
-<sup>3</sup> Dem Beschluss müssen mindestens fünf Mitglieder zustimmen.
+d)
+e)
+f)
+g)
+h)
 
-<sup>4</sup> Die Kommission Universitätsvereinbarung hat ihren Beschluss mindestens zweieinhalb Jahre vor dem Inkrafttreten mitzuteilen.
+i)
 
-###### Art. 27 Weiterdauer der Verpflichtungen
+6
 
-<sup>1</sup> Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus dieser Vereinbarung bezüglich der zum Zeitpunkt des Austritts immatrikulierten Studierenden weiter bestehen.
+Festlegung der interkantonalen Beiträge pro Kostengruppe und die
+Dauer von deren Gültigkeit einschliesslich Definition der in Abzug zu
+bringenden Bundesbeiträge (Artikel 10),
+Definition der Fachbereiche und Zuordnung zu einer Kostengruppe
+(Artikel 9 Absatz 2),
+Änderung der Zuordnung eines Fachbereichs zu einer Kostengruppe,
+Einrichtung zusätzlicher Kostengruppen und/oder Aufteilung bestehender Kostengruppen sowie entsprechende Anpassung des Anhangs (Artikel 9 Absatz 3),
+Plafonierung der anzurechnenden Betriebskosten für die Forschung
+in begründeten Fällen (Artikel 9 Absatz 3),
+Erhöhung der Beiträge für die Kostengruppe III über das definierte
+Maximum hinaus (Artikel 10 Absatz 2),
+Definition weiterer Studienangebote (Artikel 4 Absatz 4 litera c) sowie
+die Festlegung der entsprechenden Regelstudiendauer (Artikel 11
+Absatz 3),
+Kürzung von Beiträgen (Artikel 13),
+Entscheid über die Beitragsberechtigung von Studienangeboten von
+Hochschulen im Akkreditierungsverfahren (Artikel 4 Absatz 2), von
+Studienangeboten, deren Abschluss den Zugang zu einem geregelten Beruf beinhaltet (Artikel 4 Absatz 3) sowie von Studienangeboten
+privater Hochschulen (Artikel 5),
+Genehmigung von Budget und Rechnung bezüglich der Vollzugskosten (Artikel 19),
 
-cGS -
+Kanton Appenzell Innerrhoden
+k)
+l)
 
-# Änderungstabelle – Nach Beschluss
+414.930
 
-| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
-|---|---|---|---|---|
-| 20.02.1997 | 01.01.1999 | Erlass | Erstfassung | - |
+Wahl der Mitglieder und des oder der Vorsitzenden der Kommission
+IUV (Artikel 17), und
+Festlegung des Rechnungsjahrs, ab welchem die Beiträge für die
+Kostengruppe III auf Basis der validierten Kosten berechnet werden.
 
-# Änderungstabelle – Nach Artikel
+Die Beschlüsse gemäss Absatz 2 litera a bis g sowie l bedürfen der Mehrheit von zwei Dritteln der Konferenzmitglieder, darunter mindestens die Hälfte der Universitätskantone gemäss Hochschulkondordat. Für die übrigen Beschlüsse gilt das einfache Mehr der anwesenden Konferenzmitglieder.
+3
 
-| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
-|---|---|---|---|---|
-| Erlass | 20.02.1997 | 01.01.1999 | Erstfassung | - |
+Art. 17
 
-[^1]: Inkrafttreten: 1. Januar 1999.
+Kommission IUV
+
+Für den Vollzug wählt die Konferenz der Vereinbarungskantone eine Kommission IUV. Die Amtsdauer beträgt vier Jahre.
+1
+
+Die Kommission IUV setzt sich aus acht regierungsrätlichen Vertretungen
+der Vereinbarungskantone zusammen. Vier Mitglieder der Kommission IUV
+vertreten einen Universitätskanton, vier einen Nichtuniversitätskanton.
+2
+
+Je eine Vertretung des Staatssekretariats für Bildung, Forschung und Innovation SBFI und des Bundesamtes für Statistik BFS nehmen mit beratender
+Stimme an den Sitzungen teil.
+3
+
+4
+
+Der Kommission IUV obliegen insbesondere die folgenden Aufgaben:
+
+a)
+b)
+c)
+d)
+
+Überwachung des Vollzugs, insbesondere auch der Geschäftsstelle,
+Entscheid über die Zuordnung eines Angebots zu einem Fachberech
+in strittigen Fällen (Artikel 6 Absatz 2),
+Antragsstellung an die Konferenz der Vereinbarungskantone für Entscheide gemäss Artikel 16 Absatz 2 litera a bis g und l, sowie
+Regelung der Rechnungslegung, der Beitragszahlung, der Termine
+und Stichdaten sowie des Vorgehens bei allfälligen Verzugszinsen.
+
+Art. 18
+
+Geschäftsstelle
+
+Das Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) ist Geschäftsstelle der Vereinbarung.
+1
+
+2
+
+Sie führt das zentrale Inkasso für die Beitragszahlungen.
+
+7
+
+414.930
+Art. 19
+
+Kanton Appenzell Innerrhoden
+Vollzugskosten
+
+Die Kosten des Vollzugs dieser Vereinbarung sind durch die Vereinbarungskantone nach Massgabe der Zahl ihrer Studierenden zu tragen. Sie
+werden ihnen jährlich in Rechnung gestellt.
+1
+
+Art. 20
+
+Streitbeilegung
+
+Auf Streitigkeiten, die sich aus der vorliegenden Vereinbarung ergeben,
+wird das Streitbeilegungsverfahren gemäss IRV angewendet.
+1
+
+Kann die Streitigkeit nicht beigelegt wrden, entscheidet auf Klage hin das
+Bundesgericht gemäss Artikel 120 Absatz 1 litera b BGG.
+2
+
+VI. Schlussbestimmungen
+Art. 21
+
+Beitritt
+
+Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt.
+1
+
+Mit dem Beitritt zu dieser Vereinbarung erklären die Kantone gleichzeitig
+den Austritt aus der interkantonalen Universitätsvereinbarung vom 20. Februar 1997.
+2
+
+Art. 22
+
+Inkrafttreten
+
+Der Vorstand der Schweizerischen Konferenz der kantoanlen Erziehungsdirektoren setzt die Vereinbarung in Kraft, wenn ihr 18 Kantone beigetreten
+sind.
+1
+
+2
+
+Das Inkrafttreten ist dem Bund zur Kenntnis zu bringen.
+
+Art. 23
+
+Kündigung
+
+Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils
+auf den 31. Dezember durch schriftliche Erklärung an die Konferenz der Vereinbarungskantone gekündigt werden.
+1
+
+8
+
+Kanton Appenzell Innerrhoden
+Art. 24
+
+414.930
+
+Weiterbestehen der Verpflichtungen
+
+Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus
+dieser Vereinbarung für die zum Zeitpunkt des Austritts in Ausbildung befindlichen Studierenden bis zum Ende ihres Studiums bestehen.
+1
+
+Art. 25
+
+Fürstentum Liechtenstein
+
+Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage
+seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten eines Vereinbarungskantons zu.
+1
+
+Art. 26
+
+Übergangsrecht
+
+Die Beitragsberechtigungen gemäss der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 bleiben bis zur Entscheidung über die institutionelle Akkreditierung (Artikel 4 Absatz 2 und Artikel 5 Absatz 1) gemäss HFKG beziehungsweise bis zum Entscheid über die Erfüllung zusätzlicher Anerkennungsvoraussetzungen gemäss Artikel 4 Absatz 3 und Artikel 5
+Absatz 2, längstens aber bis acht Jahre nach Inkrafttreten des HFKG, bestehen.
+1
+
+Die Leistungsabgeltungen derjenigen Kantone, die der IUV nicht oder noch
+nicht beigetreten sind, erfolgen für die Dauer von längstens zwei Jahren
+nach Inkrafttreten der Vereinbarung gestützt auf die Interkantonale Universitätsvereinbarung vom 20. Februar 1997. Nach Ablauf dieser Frist gilt für alle
+Nichtvereinbarungskantone Artikel 15.
+2
+
+Solange betreffend die Ausbildung der Human-, Zahn- und Veterinärmedizin keine validierten Kosten vorliegen, betragen die interkantonalen Beiträge
+für die Kostengruppe III das Doppelte der Beiträge für die Kostengruppe II.
+Die Konferenz der Vereinbarungskantone entscheidet, ab welchem Rechnungsjahr die Beiträge für die Kostengruppe III auf Basis der validierten
+Kosten berechnet werden.
+3
+
+9
+
+414.930
+Art. 27
+
+Kanton Appenzell Innerrhoden
+Berechnung der Beiträge im Übergang von der IUV 1997 auf
+die IUV 2019
+
+Für eine Übergangsphase von drei Jahren nach Inkrafttreten der IUV 2019
+wird für die Berechnung der Kantonsbeiträge wie folgt vorgegangen:
+1
+
+a)
+
+b)
+
+Multiplikation der Differenz zwischen den Beiträgen IUV 2019 und
+IUV 1997 mit dem Faktor 0.25 (erstes Berechnungsjahr), mit dem
+Faktor 0.5 (zweites Berechnungsjahr) beziehungsweise mit dem Faktor 0.75 (drittes Berechnungsjahr) und Festlegung eines entsprechenden Korrekturbetrags für jeden Kanton,
+Berechnung der effektiven Beiträge pro Kanton auf Basis der Beiträge gemäss IUV 1997 zuzüglich des Korrekturbetrags gemäss litera a.
+
+Nach Abschluss dieser dreijährigen Übergangsphase erfolgt die Berechnung der Kantonsbeiträge ausschliesslich basierend auf der IUV 2019.
+2
+
+10
+
+414.930
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+27.06.2019
+
+01.01.2022
+
+Erlass
+
+Erstfassung
+
+2021-25
+
+11
+
+414.930
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+27.06.2019
+
+01.01.2022
+
+Erstfassung
+
+2021-25
+
+12
+
+Kanton Appenzell Innerrhoden
+
+414.930
+
+Anhang Interkantonale
+Universitätsvereinbarung:
+(Stand 03.02.2020)
+
+Bezeichnung der Kostengruppen und Zuordnung der
+Fachbereiche gemäss Artikel 9 Absatz 2 der Vereinbarung
+Die Kostengruppen gemäss Artikel 9 Absatz 2 werden wie folgt definiert:
+
+Kostengruppe I:
+
+Geistes- und Sozialwissenschaften, Wirtschaftswissenschaften und Recht
+
+Kostengruppe II:
+
+Exakte Wissenschaften, Naturwissenschaften, technische Wissenschaften, Pharmazie,
+erstes und zweites Studienjahr der Human-,
+Zahn- und Veterinärmedizin
+
+Kostengruppe III:
+
+Human-, Zahn- und Veterinärmedizin ab
+drittem Studienjahr
+
+1
