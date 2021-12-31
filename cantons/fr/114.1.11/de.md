@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/5850/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/6959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das freiburgische Bürgerrecht
 
 (BRR)
 
-vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2019)
+vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,12 +43,12 @@ beschliesst:
 - d) wenn der Nachweis für die Sprachkompetenzen nicht als erbracht im Sinne von Artikel 6 Abs. 2 BüV gilt:
   -  einen offiziellen Sprachnachweis (z. B. Sprachtests, welche die internationalen Kriterien der «Association of Language Testers in Europe ALTE» erfüllen, wie FIDE) im Sinne von Artikel 6 Abs. 1 BüV;
   -  gegebenenfalls eine Bescheinigung eines Analphabetismus oder Illettrismus im Sinne von Artikel 6 dieses Reglements;
-- e) eine Wohnsitzbestätigung der Gemeinde;
+- e) eine Wohnsitzbestätigung der Gemeinde, auf der das Datum der Niederlassung in der Gemeinde angegeben ist;
 - f) eine Bescheinigung der zuständigen Migrationsbehörden über ihre Aufenthalte in der Schweiz;
 - g) einen aktuellen Originalauszug aus dem Betreibungsregister ihres Wohnorts für die fünf Jahre vor der Einreichung des Gesuchs;
 - h) die Veranlagungsanzeige der letzten Steuerperiode; ist keine solche Veranlagungsanzeige verfügbar, so reicht ein Beleg der Kantonalen Steuerverwaltung aus, namentlich bei Personen, die erst seit Kurzem steuerpflichtig sind;
 - i) eine Kopie ihrer Niederlassungsbewilligung und ihres Passes oder ihrer Identitätskarte;
-- j) wenn möglich einen Auszug aus dem Strafregister oder aus einem gleichwertigen Dokument der zuständigen Behörden ihres Herkunftslands oder der Länder, in denen sie vorher gelebt hat;
+- j) wenn möglich einen Auszug aus dem Strafregister oder ein gleichwertiges Dokument der zuständigen Behörden ihres Herkunftslands oder der Länder, in denen sie vorher gelebt hat;
 - k) für Personen, die in der Schweiz zur Schule gingen, eine Kopie ihrer Schulzeugnisse oder eine Kopie der Schulbesuchs- oder Studienbestätigungen der zuständigen Behörde;
 - l) den Lebenslauf.
 
@@ -109,11 +109,23 @@ beschliesst:
 
 <sup>3</sup> Falls die Bewerberin oder der Bewerber während des laufenden Verfahrens heiratet oder eine eingetragene Partnerschaft eingeht, muss der Erhebungsbericht im Sinne von Artikel 8 Abs. 2 Bst. f BRG ergänzt werden.
 
+###### Art. 8a Erhebungsbericht (Art. 34 BüG;Art. 15 BRG) – Individuelles Gespräch
+
+<sup>1</sup> Der Erhebungsbericht wird aufgrund eines individuellen Gesprächs mit den Bewerberinnen und Bewerbern erstellt.
+
+<sup>2</sup> Das Amt kann die individuellen Gespräche anhand eines Videokonferenzsystems durchführen, wenn:
+
+- a) die Sicherheit der Daten und der Kommunikationen gewährleistet ist;
+- b) die Beweiskraft der Handlung angemessen sichergestellt wird;
+- c) die Bewerberin oder der Bewerber ihr oder sein Einverständnis gegeben hat.
+
+<sup>3</sup> Wird das Gespräch gefilmt und digital gespeichert, so wird die Aufnahme innerhalb eines Jahres nach Abschluss des Verfahrens vernichtet.
+
 ###### Art. 9 Erhebungsbericht (Art. 34 BüG; Art. 15 BRG) – Individuelles Gespräch mit Kindern über 12 Jahren (Art. 30 BüG; Art. 17 Abs. 4 und 19 Abs. 4 BüV)
 
 <sup>1</sup> Das Amt prüft, ob die Integrationsvoraussetzungen und ‑kriterien eines über zwölfjährigen Kindes erfüllt sind, indem es mit ihm grundsätzlich ein individuelles Gespräch führt. Die Modalitäten des Gesprächs werden an das Alter und die Reife des Kindes angepasst.
 
-<sup>2</sup> Das Gespräch mit dem Kind wird gefilmt und digital gespeichert. Die Aufnahme wird innerhalb eines Jahres nach Abschluss des Verfahrens vernichtet.
+<sup>2</sup> Das Gespräch mit dem Kind kann gefilmt und digital gespeichert werden. Die Aufnahme wird innerhalb eines Jahres nach Abschluss des Verfahrens vernichtet.
 
 ###### Art. 10 Unzulässigkeits- oder Nichteintretensentscheid (Art. 16 Abs. 1 und 2 BRG)
 
@@ -183,9 +195,7 @@ beschliesst:
 
 <sup>2</sup> Die Bewerberin oder der Bewerber kann zur Mitwirkung aufgefordert werden. Zudem muss sie oder er die zuständige Behörde über alle Änderungen ihrer oder seiner persönlichen Situation in Kenntnis setzen.
 
-###### Art. 15 Anhörung durch die Einbürgerungskommission des Grossen Rates (Art. 20 Abs. 1 und 42 Abs. 4 BRG)
-
-<sup>1</sup> Die Einbürgerungskommission des Grossen Rates kann darauf verzichten, die Bewerberin oder den Bewerber anzuhören, wenn aus dem Protokoll der Anhörung durch die Gemeindebehörden hervorgeht, dass sie oder er vollkommen integriert ist.
+###### Art. 15 …
 
 ###### Art. 16 Einbürgerungsgebühren (Art. 27 BRG)
 
@@ -231,8 +241,8 @@ beschliesst:
 
 - a) die Personalien;
 - b) die Staatsangehörigkeit;
-- c) den Wohnsitz;
-- d) das Geburtsdatum und den Geburtsort;
+- c) die Wohnsitzgemeinde;
+- d) das Geburtsdatum und das Land, in dem die Bewerberin oder der Bewerber geboren wurde;
 - e) den Zivilstand;
 - f) das Gemeindebürgerrecht;
 - g) die Namen der in das Einbürgerungsgesuch einbezogenen Personen.
@@ -293,23 +303,23 @@ beschliesst:
 
 ###### Art. A1-1
 
-<sup>1</sup> Gemäss Artikel 16 BRR werden in Anwendung des Gesetzes über das freiburgische Bürgerrecht folgende Verwaltungsgebühren erhoben:
+<sup>1</sup> In Anwendung des Gesetzes über das freiburgische Bürgerrecht werden folgende Verwaltungsgebühren erhoben:
 
 - a) Ordentliche Einbürgerung von Ausländerinnen und Ausländern und Schweizerinnen und Schweizern
   -  Einreichung des Gesuchs, Vorprüfung und Erstellung des Dossiers: Fr. 100–250
   -  Unzulässigkeitsentscheid: Fr. 50
   -  Nichteintretensentscheid: Fr. 80–150
-  -  Erstellung des Erhebungsberichts: Fr. 150–250
-  -  Zusätzliche Erhebung: Fr. 50–200
-  -  Überprüfung der Zivilstandsangaben: Fr. 50–150
-  -  Überweisung des Dossiers an die Gemeinde: Fr. 50–100
+  -  Erstellung des Erhebungsberichts: Fr. 150–200 pro Person
+  -  Zusätzliche Erhebung: Fr. 50–200 pro Person
+  -  Überprüfung der Zivilstandsangaben im Sinne von Anhang 2 Ziff. 8 ZStGV: Fr. 75 pro halbe Stunde
+  -  Überweisung des Dossiers an die Gemeinde: Fr. 60
   -  Stellungnahme des Kantons und Überweisung des Dossiers an das Staatssekretariat für Migration: Fr. 100–200
   -  Dekretsentwurf und damit verbundene Arbeiten, Erstellung des Dossiers für die Überweisung an den Staatsrat und an die Einbürgerungskommission des Grossen Rates: Fr. 50
-  -  Prüfung des Dossiers und Anhörung durch die Einbürgerungskommission des Grossen Rates: Fr. 100–200
-  -  Abschluss des Einbürgerungsverfahrens, Registrierung in der Datenbank Infostar, Ausstellung des Einbürgerungsdokuments: Fr. 80–100
-  -  Pauschalbetrag für Postsendungen, Telefonanrufe, Faxe, Nichterscheinen auf eine Vorladung ohne vorgängige Benachrichtigung usw.: Fr. 20–50
+  -  Prüfung des Dossiers durch die Einbürgerungskommission des Grossen Rates: Fr. 100–200 pro Person
+  -  Abschluss des Einbürgerungsverfahrens, Registrierung in der Datenbank Infostar, Ausstellung des Einbürgerungsdokuments: Fr. 100
+  -  Pauschalbetrag für Postsendungen, Telefonanrufe, Telefaxe, Nichterscheinen auf eine Vorladung ohne vorgängige Benachrichtigung usw.: Fr. 30
   -  vom Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen durchgeführter Staatskundekurs: Fr. 30–50
-  -  Anhörung, Feststellung eines besonderen Sachverhalts, besondere juristische Analyse: Fr. 150/Stunde
+  -  Anhörung, Feststellung eines besonderen Sachverhalts, besondere juristische Analyse: Fr. 150 pro angebrochene Stunde
 - b) Wiederaufnahme von Schweizerinnen und Schweizern in das freiburgische Bürgerrecht: Fr. 100–200
 - c) Entlassung aus dem freiburgischen Bürgerrecht in Verbindung mit der Entlassung aus dem Schweizer Bürgerrecht: Fr. 100–250
 - d) Entlassung von Schweizerinnen und Schweizern aus dem freiburgischen Bürgerrecht: Fr. 50–100
@@ -318,7 +328,7 @@ beschliesst:
   -  Ausstellung einer Bestätigung des Bürgerrechts, einer Bestätigung über eine laufende Einbürgerung usw.: Fr. 10–25
   -  Ausfertigung von beglaubigten Abschriften und von Auszügen aus dem Protokoll: Fr. 3–5
   -  Fotokopie, pro A4-Seite: Fr. 0.50
-  -  Massnahmen des Amts für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen zugunsten von Privaten und Rechtsgutachten: Fr. 150/Stunde
+  -  Massnahmen des Amts für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen zugunsten von Privaten und Rechtsgutachten: Fr. 150 pro angebrochene Stunde
 
 2018_018
 
@@ -328,10 +338,44 @@ beschliesst:
 |---|---|---|---|---|
 | 19.03.2018 | Erlass | Grunderlass | 01.01.2018 | 2018_018 |
 | 10.12.2018 | Art. 11a | eingefügt | 01.01.2019 | 2018_114 |
+| 03.11.2021 | Art. 2 Abs. 1, e) | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. 2 Abs. 1, j) | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. 8a | eingefügt | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. 9 Abs. 2 | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. 15 | aufgehoben | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. 18 Abs. 4, c) | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. 18 Abs. 4, d) | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1 | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 4. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 5. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 6. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 7. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 10. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 11. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 12. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, a), 14. | geändert | 01.01.2022 | 2021_135 |
+| 03.11.2021 | Art. A1-1 Abs. 1, f), 4. | geändert | 01.01.2022 | 2021_135 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.03.2018 | 01.01.2018 | 2018_018 |
+| Art. 2 Abs. 1, e) | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. 2 Abs. 1, j) | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. 8a | eingefügt | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. 9 Abs. 2 | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
 | Art. 11a | eingefügt | 10.12.2018 | 01.01.2019 | 2018_114 |
+| Art. 15 | aufgehoben | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. 18 Abs. 4, c) | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. 18 Abs. 4, d) | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1 | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 4. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 5. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 6. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 7. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 10. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 11. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 12. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, a), 14. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
+| Art. A1-1 Abs. 1, f), 4. | geändert | 03.11.2021 | 01.01.2022 | 2021_135 |
