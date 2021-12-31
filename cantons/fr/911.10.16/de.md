@@ -1,29 +1,29 @@
 ---
 jurisdiction: "FR"
 number: "911.10.16"
-title: "Verordnung über die Schulgelder, die Gebühren und die übrigen Kosten im Bereich Bildungsleistungen des Landwirtschaftlichen Instituts des Kantons Freiburg"
+title: "Verordnung über die Schulgelder, die Gebühren und die übrigen Kosten im Bereich Bildungsleistungen von Grangeneuve"
 lang: "de"
-version: "2009-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/911.10.16/versions/5676/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/911.10.16/versions/7445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4792"
 format: "lexwork"
 ---
 
 911.10.16
 
-Verordnung über die Schulgelder, die Gebühren und die übrigen Kosten im Bereich Bildungsleistungen des Landwirtschaftlichen Instituts des Kantons Freiburg
+Verordnung über die Schulgelder, die Gebühren und die übrigen Kosten im Bereich Bildungsleistungen von Grangeneuve
 
-(LIGGebV)
+(GnGebV)
 
-vom 09.02.2009 (Fassung in Kraft getreten am 01.07.2009)
+vom 09.02.2009 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf Artikel 4 Abs. 2 Bst. b des Gesetzes vom 23. Juni 2006 über das Landwirtschaftliche Institut des Kantons Freiburg (LIGG);
+gestützt auf Artikel 4 Abs. 2 Bst. b des Gesetzes vom 23. Juni 2006 über Grangeneuve (GnG);
 
 in Erwägung:
 
-Da verschiedene Ausbildungsgänge Änderungen erfahren haben, müssen die Schulgelder, Gebühren und übrigen Kosten, die den auszubildenden Personen in den Bildungszentren des Landwirtschaftlichen Instituts des Kantons Freiburg in Rechnung gestellt werden, angepasst werden.
+Da verschiedene Ausbildungsgänge Änderungen erfahren haben, müssen die Schulgelder, Gebühren und übrigen Kosten, die den auszubildenden Personen in Rechnung gestellt werden, angepasst werden.
 
 Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
@@ -31,68 +31,68 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Schulgelder, Gebühren und übrigen Kosten, die das Landwirtschaftliche Institut des Kantons Freiburg (das Institut) den auszubildenden Personen in Rechnung stellt, werden unter Vorbehalt anders lautender Bestimmungen des Bundesrechts oder der Spezialgesetzgebung wie folgt festgesetzt:
+<sup>1</sup> Die Schulgelder, Gebühren und übrigen Kosten, die Grangeneuve den auszubildenden Personen in Rechnung stellt, werden unter Vorbehalt anders lautender Bestimmungen des Bundesrechts oder der Spezialgesetzgebung wie folgt festgesetzt:
 
 - I. Bildungszentrum für Naturberufe
 - I.1. Berufsbildungsamt für Landwirtinnen und Landwirte:
-  -  Registrierung des Lehrvertrags: Fr. 50
+  -  Registrierung des Lehrvertrags:
 - I.2. Berufsschulen für Landwirtschaft, Gartenbau und Forstwirtschaft:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Kosten und Material:
 - I.3. Landwirtschaftliche Fachschule:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Jährliche Gebühr für die Nutzung der Werkstätten, pro Werkstätte: Fr. 35
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Jährliche Gebühr für die Nutzung der Werkstätten, pro Werkstätte:
+  -  Kosten und Material:
 - I.4. Vorbereitungskurse für die eidgenössische Berufsprüfung und Diplomprüfung der Landwirtinnen und Landwirte:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Schulgeld, pro Halbtag und Modul: Fr. 20
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Schulgeld, pro Halbtag und Modul:
+  -  Kosten und Material:
   -  Prüfungsgebühren gemäss Beschluss und Rechnungsstellung des SBV für die deutschsprachigen und Agora für die französischsprachigen Personen in Ausbildung.
 - I.5. Höhere Fachschule für Agrokaufleute und Agrotechnikerinnen und -techniker:
-  -  Gebühr für die Aufnahmeprüfung, pro Session: Fr. 50
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Jährliches Schulgeld: Fr. 2500
-  -  Gebühr für die Abschlussprüfung, pro Session: Fr. 100
-  -  Kosten und Material: tatsächliche Kosten
+  -  Gebühr für die Aufnahmeprüfung, pro Session:
+  -  Jährliche Einschreibegebühr:
+  -  Jährliches Schulgeld:
+  -  Gebühr für die Abschlussprüfung, pro Session:
+  -  Kosten und Material:
 - II. Bildungszentrum für Milchwirtschaft und Lebensmitteltechnologie
 - II.1. Berufsschule für Milch- und Lebensmitteltechnologie:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Jahresgebühr für die Benutzung von Laboratorien und Werkstätten (Grundlagenanalysen): Fr. 50
-  -  Jahresgebühr für die Benutzung von Laboratorien und Werkstätten (Vertiefung): Fr. 50
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Jahresgebühr für die Benutzung von Laboratorien und Werkstätten (Grundlagenanalysen):
+  -  Jahresgebühr für die Benutzung von Laboratorien und Werkstätten (Vertiefung):
+  -  Kosten und Material:
 - II.2. Vorbereitungskurse für die eidgenössische Berufsprüfung und Diplomprüfung der Milchtechnologinnen und -technologen:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Gebühr pro Modul: Fr. 120
-  -  Kurse für Berufsbildner in Lernbetrieben, gemäss Verrechnung: tatsächliche Kosten
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Gebühr pro Modul:
+  -  Kurse für Berufsbildner in Lernbetrieben, gemäss Verrechnung:
+  -  Kosten und Material:
 - II.3. Höhere Fachschule für Lebensmitteltechnikerinnen und -techniker:
-  -  Gebühr für die Aufnahmeprüfung, pro Session: Fr. 50
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Jährliches Schulgeld: Fr. 2500
-  -  Gebühr für die Abschlussprüfung, pro Session: Fr. 100
-  -  Kosten und Material: tatsächliche Kosten
+  -  Gebühr für die Aufnahmeprüfung, pro Session:
+  -  Jährliche Einschreibegebühr:
+  -  Jährliches Schulgeld:
+  -  Gebühr für die Abschlussprüfung, pro Session:
+  -  Kosten und Material:
 - III. Bildungszentrum für Hauswirtschaft
 - III.1 Berufschule für Hauswirtschaft – Duale Berufslehre im Unternehmen:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Kosten und Material:
 - III.2 Modulare Ausbildung für Hauswirtschafterinnen und -wirtschafter:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Zulassungskosten (Prüfung, Gespräch, Ausbildungsplan): Fr. 50
-  -  Modulgebühr für 20 Einheiten: Fr. 60
-  -  Modulgebühr für 30 Einheiten: Fr. 100
-  -  Modulgebühr für 40 Einheiten: Fr. 120
-  -  Modulgebühr für 50 Einheiten: Fr. 140
-  -  Modulgebühr Allgemeinbildung: Fr. 620
-  -  Kompetenzen-Nachweis: Fr. 500
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Zulassungskosten (Prüfung, Gespräch, Ausbildungsplan):
+  -  Modulgebühr für 20 Einheiten:
+  -  Modulgebühr für 30 Einheiten:
+  -  Modulgebühr für 40 Einheiten:
+  -  Modulgebühr für 50 Einheiten:
+  -  Modulgebühr Allgemeinbildung:
+  -  Kompetenzen-Nachweis:
+  -  Kosten und Material:
 - III.3 Berufsschule für Hauspflegerinnen und -pfleger:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Jährliches Schulgeld: Fr. 260
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Jährliches Schulgeld:
+  -  Kosten und Material:
 - III.4. Modulare Vorbereitungskurse für die eidgenössische Berufsprüfung der Bäuerinnen:
-  -  Jährliche Einschreibegebühr: Fr. 60
-  -  Schulgeld, pro Halbtag und Modul: Fr. 20
-  -  Kosten und Material: tatsächliche Kosten
+  -  Jährliche Einschreibegebühr:
+  -  Schulgeld, pro Halbtag und Modul:
+  -  Kosten und Material:
 
 ###### Art. 2
 
@@ -111,11 +111,11 @@ beschliesst:
 
 ###### Art. 4
 
-<sup>1</sup> Wenn ausserordentliche Umstände dies rechtfertigen, kann das Institut die verschiedenen Gebühren und Schulgelder herabsetzen.
+<sup>1</sup> Wenn ausserordentliche Umstände dies rechtfertigen, können die verschiedenen Gebühren und Schulgelder herabgesetzt werden.
 
 ###### Art. 5
 
-<sup>1</sup> Die in Anwendung dieser Verordnung erlassenen Entscheide können mit den Rechtsmitteln gemäss den Artikeln 29 ff. LIGG angefochten werden.
+<sup>1</sup> Die in Anwendung dieser Verordnung erlassenen Entscheide können mit den Rechtsmitteln gemäss den Artikeln 29 ff. GnG angefochten werden.
 
 ###### Art. 6
 
@@ -132,9 +132,19 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 09.02.2009 | Erlass | Grunderlass | 01.07.2009 | 2009_010 |
+| 14.12.2021 | Erlasstitel | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Ingress | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 1 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 4 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 5 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.02.2009 | 01.07.2009 | 2009_010 |
+| Erlasstitel | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Ingress | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 1 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 4 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 5 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
