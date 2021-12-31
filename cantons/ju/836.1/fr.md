@@ -3,427 +3,257 @@ jurisdiction: "JU"
 number: "836.1"
 title: "Loi portant introduction à la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/47449/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8910"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-836.1
+Loi portant introduction à la loi fédérale sur les allocations familiales (LiLAFam)
 
-Loi
-portant introduction à la loi fédérale sur les allocations
-familiales (LiLAFam)
 du 25 juin 2008
 
 Le Parlement de la République et Canton du Jura,
-vu la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam)1),
+
+vu la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam)[^1],
+
 arrête :
 
-CHAPITRE PREMIER : Dispositions générales
-But
+# CHAPITRE PREMIER : Dispositions générales
 
-Article premier La présente loi a pour but d'assurer l'application de la
-législation fédérale sur les allocations familiales et de régler les compétences
-dévolues au Canton.
+###### Article premier But
 
-Terminologie
+La présente loi a pour but d'assurer l'application de la législation fédérale sur les allocations familiales et de régler les compétences dévolues au Canton.
 
-Art. 2 Les termes désignant des personnes s'appliquent indifféremment aux
-femmes et aux hommes.
-CHAPITRE II : Allocations familiales
+###### Art. 2 Terminologie
 
-Montants
+Les termes désignant des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 1 L’allocation pour enfant s’élève à 275 francs par mois.14)
-2 L’allocation de formation professionnelle s’élève à 325 francs par mois.14)
+# CHAPITRE II : Allocations familiales
 
-L’allocation de
-1 500 francs.13)
-3
+###### Art. 3 Montants
 
-naissance
+<sup>1</sup> L’allocation pour enfant s’élève à 275 francs par mois.[^2]
 
-et
+<sup>2</sup> L’allocation de formation professionnelle s’élève à 325 francs par mois.[^2]
 
-l’allocation
+<sup>3</sup> L’allocation de naissance et l’allocation d’adoption s’élèvent à 1 500 francs.[^3]
 
-d’adoption
+<sup>4</sup> Le Gouvernement adapte les montants ci-dessus au renchérissement selon le principe arrêté à l’article 5, alinéa 3, LAFam[^1].
 
-s’élèvent
+###### Art. 4 Allocations familiales aux non-actifs
 
-à
+<sup>1</sup> En dérogation à l’article 19, alinéa 2, LAFam[^1], toutes les personnes obligatoirement assurées à l’assurance-vieillesse et survivants (AVS) en tant que personnes sans activité lucrative sont considérées comme sans activité lucrative et ont droit aux allocations familiales indépendamment de leur revenu imposable. Le droit aux allocations familiales ne leur est accordé que si aucune prestation complémentaire à l’AVS/AI n’est perçue.
 
-4 Le Gouvernement adapte les montants ci-dessus au renchérissement selon
+<sup>2</sup> Sont également considérées comme personnes sans activité lucrative au sens de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS)[^4] :
 
-le principe arrêté à l’article 5, alinéa 3, LAFam1).
+- a) …[^5];
+- b) les personnes n’exerçant pas d’activité lucrative qui touchent une rente de vieillesse de l’AVS;
+- c) les personnes au bénéfice d’indemnités journalières de l’assurance-invalidité;
+- d) les jeunes n’exerçant pas d’activité lucrative qui ne sont pas encore soumis à l’obligation de cotiser à l’AVS;
 
-1
+e)[^6] les personnes au chômage, s'agissant du droit à l'allocation de naissance ou à l'allocation d'adoption, lorsque ces dernières ne peuvent pas être versées en application d'une autre base légale.
 
-836.1
+# CHAPITRE III : Caisses de compensation pour allocations familiales
 
-Allocations
-familiales aux
-non-actifs
+## SECTION 1 : Caisse cantonale de compensation pour allocations familiales
 
-Art. 4 1 En dérogation à l’article 19, alinéa 2, LAFam1), toutes les personnes
-obligatoirement assurées à l’assurance-vieillesse et survivants (AVS) en tant
-que personnes sans activité lucrative sont considérées comme sans activité
-lucrative et ont droit aux allocations familiales indépendamment de leur
-revenu imposable. Le droit aux allocations familiales ne leur est accordé que
-si aucune prestation complémentaire à l’AVS/AI n’est perçue.
-2 Sont également considérées comme personnes sans activité lucrative au
+###### Art. 5 Création et gestion
 
-sens de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS)2) :
-a) …11);
-b) les personnes n’exerçant pas d’activité lucrative qui touchent une rente de
-vieillesse de l’AVS;
-c) les personnes au bénéfice d’indemnités journalières de l’assuranceinvalidité;
-d) les jeunes n’exerçant pas d’activité lucrative qui ne sont pas encore
-soumis à l’obligation de cotiser à l’AVS.
-CHAPITRE III : Caisses de compensation pour allocations familiales
-SECTION 1 :
+<sup>1</sup> Sous la désignation de "Caisse d’allocations familiales du canton du Jura" (ci-après : "la Caisse"), il est créé en la forme d’un établissement autonome de droit public une caisse cantonale de compensation pour allocations familiales dont le siège est à Saignelégier.
 
-Création et
-gestion
+<sup>2</sup> La Caisse a la personnalité juridique et dispose de sa fortune propre.
 
-Caisse cantonale de compensation pour allocations
-familiales
+<sup>3</sup> La gestion de la Caisse est confiée à la Caisse de compensation du canton du Jura.
 
-Art. 5 1 Sous la désignation de "Caisse d’allocations familiales du canton du
-Jura" (ci-après : "la Caisse"), il est créé en la forme d’un établissement
-autonome de droit public une caisse cantonale de compensation pour
-allocations familiales dont le siège est à Saignelégier.
-2 La Caisse a la personnalité juridique et dispose de sa fortune propre.
-3 La gestion de la Caisse est confiée à la Caisse de compensation du canton
+<sup>4</sup> L’organisation, l’exécution, la surveillance et la responsabilité sont réglées par la loi portant introduction de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^7], ainsi que par l’ordonnance d’exécution de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur l’assurance-vieillesse et survivants[^8].
 
-du Jura.
-4 L’organisation, l’exécution, la surveillance et la responsabilité sont réglées
+###### Art. 6 Tâches
 
-par la loi portant introduction de la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants3), ainsi que par l’ordonnance d’exécution
-de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur
-l’assurance-vieillesse et survivants4).
+<sup>1</sup> Il incombe en particulier à la Caisse de contrôler l’affiliation de tous les assujettis et de procéder, à titre supplétif, à l’affiliation de ceux qui ne sont pas affiliés à une caisse de compensation pour allocations familiales définie à l’article 7.
 
-2
+<sup>2</sup> La Caisse verse les allocations familiales aux personnes sans activité lucrative mentionnées à l’article 4.
 
-836.1
+<sup>3</sup> La Caisse présente au Département de la Santé et des Affaires sociales, pour approbation, un rapport sur son activité et sur le bouclement des comptes.
 
-Tâches
+## SECTION 2 : Caisses de compensation pour allocations familiales gérées par des caisses de compensation AVS
 
-Art. 6 1 Il incombe en particulier à la Caisse de contrôler l’affiliation de tous
-les assujettis et de procéder, à titre supplétif, à l’affiliation de ceux qui ne sont
-pas affiliés à une caisse de compensation pour allocations familiales définie à
-l’article 7.
-2
+###### Art. 7 Annonce
 
-La Caisse verse les allocations familiales aux personnes sans activité
-lucrative mentionnées à l’article 4.
-3 La Caisse présente au Département de la Santé et des Affaires sociales,
+La caisse de compensation AVS qui entend gérer une caisse de compensation pour allocations familiales remet une attestation dans ce sens à l’Office cantonal des assurances sociales jusqu’au 31 août de l’année précédant le début de son activité dans le Canton. Le commencement de l'activité ne peut intervenir qu'au début de l'année civile.
 
-pour approbation, un rapport sur son activité et sur le bouclement des
-comptes.
-SECTION 2 : Caisses de compensation pour allocations familiales
-gérées par des caisses de compensation AVS
-Annonce
-
-Art. 7 La caisse de compensation AVS qui entend gérer une caisse de
-compensation pour allocations familiales remet une attestation dans ce sens à
-l’Office cantonal des assurances sociales jusqu’au 31 août de l’année
-précédant le début de son activité dans le Canton. Le commencement de
-l'activité ne peut intervenir qu'au début de l'année civile.
+###### Art. 8 Tâches
 
-Tâches
-
-Art. 8 1 Les caisses de compensation pour allocations familiales procèdent à
-l’affiliation de tous les assujettis affiliés à la caisse de compensation AVS dont
-elles dépendent pour leur gestion.
-2 Elles peuvent affilier les assujettis dont la caisse de compensation AVS ne
-
-gère pas de caisse de compensation pour allocations familiales.
-3 Elles communiquent à la Caisse d’allocations familiales du canton du Jura
-
-un état de leurs affiliés et toute modification survenue dans celui-ci.
-Elles tiennent une comptabilité propre à l’exécution de la présente loi
-conformément aux prescriptions comptables de la législation fédérale relative
-à l’AVS.
-4
+<sup>1</sup> Les caisses de compensation pour allocations familiales procèdent à l’affiliation de tous les assujettis affiliés à la caisse de compensation AVS dont elles dépendent pour leur gestion.
 
-5 Elles présentent à l’Office cantonal des assurances sociales, dans les délais
+<sup>2</sup> Elles peuvent affilier les assujettis dont la caisse de compensation AVS ne gère pas de caisse de compensation pour allocations familiales.
 
-impartis, un rapport sur leur activité et sur le bouclement de leurs comptes,
-leurs rapports de révision, ainsi que d’autres renseignements, requis par ce
-dernier.
+<sup>3</sup> Elles communiquent à la Caisse d’allocations familiales du canton du Jura un état de leurs affiliés et toute modification survenue dans celui-ci.
 
-3
+<sup>4</sup> Elles tiennent une comptabilité propre à l’exécution de la présente loi conformément aux prescriptions comptables de la législation fédérale relative à l’AVS.
 
-836.1
-
-Surveillance
+<sup>5</sup> Elles présentent à l’Office cantonal des assurances sociales, dans les délais impartis, un rapport sur leur activité et sur le bouclement de leurs comptes, leurs rapports de révision, ainsi que d’autres renseignements, requis par ce dernier.
 
-Art. 9 1 Le Département de la Santé et des Affaires sociales exerce la
-surveillance des caisses de compensation pour allocations familiales.
-2 En cas de violation grave et répétée des dispositions légales par une caisse,
+###### Art. 9 Surveillance
 
-le Département de la Santé et des Affaires sociales ordonne les mesures
-nécessaires au rétablissement d’une gestion conforme à la loi.
-Responsabilité
+<sup>1</sup> Le Département de la Santé et des Affaires sociales exerce la surveillance des caisses de compensation pour allocations familiales.
 
-Art. 10 1 Les associations fondatrices des caisses répondent, en leur qualité
-de garants de l’activité des organes d’exécution de leur caisse, des
-dommages causés illicitement par leurs organes d’exécution ou par leur
-personnel.
-2 Le Département de la Santé et des Affaires sociales rend une décision sur
-
-les demandes en réparation.
-3 Les personnes agissant en tant qu’organes ou agents d’une caisse, d’un
-
-organe de révision ou de contrôle ou auxquelles sont confiées des tâches
-dans le cadre de la législation sur les allocations familiales, sont soumises à
-la même responsabilité pénale que les membres des organes d’exécution et
-leur personnel selon les dispositions du Code pénal7).
-SECTION 3 : Prescriptions communes
-Tâches
-
-Art. 11 1 Les caisses de compensation pour allocations familiales pourvoient
-aux tâches que leur assignent les prescriptions de droit fédéral en matière
-d’allocations familiales et de la présente loi.
-2 Elles remettent à l’Office cantonal des assurances sociales les statistiques
-
-relatives à leur activité exercée dans le Canton, en particulier celles exigées
-conformément à l’article 27, alinéa 2, LAFam1).
-3
-
-Les caisses fixent un taux de cotisation identique pour tous leurs
-assujettis.12)
-4 Les caisses peuvent assumer d’autres tâches conformément à l’article 17,
+<sup>2</sup> En cas de violation grave et répétée des dispositions légales par une caisse, le Département de la Santé et des Affaires sociales ordonne les mesures nécessaires au rétablissement d’une gestion conforme à la loi.
 
-alinéa 2, lettre l, LAFam1).
+###### Art. 10 Responsabilité
 
-4
+<sup>1</sup> Les associations fondatrices des caisses répondent, en leur qualité de garants de l’activité des organes d’exécution de leur caisse, des dommages causés illicitement par leurs organes d’exécution ou par leur personnel.
 
-836.1
+<sup>2</sup> Le Département de la Santé et des Affaires sociales rend une décision sur les demandes en réparation.
 
-Révision
+<sup>3</sup> Les personnes agissant en tant qu’organes ou agents d’une caisse, d’un organe de révision ou de contrôle ou auxquelles sont confiées des tâches dans le cadre de la législation sur les allocations familiales, sont soumises à la même responsabilité pénale que les membres des organes d’exécution et leur personnel selon les dispositions du Code pénal[^9].
 
-Art. 12 Chaque caisse de compensation pour allocations familiales doit être
-révisée au moins une fois par an. La révision doit s’étendre à la comptabilité
-et à la gestion. Elle doit être effectuée par le bureau de révision chargé
-d’effectuer la révision de la caisse de compensation AVS gérant la caisse de
-compensation pour allocations familiales. Le Département de la Santé et des
-Affaires sociales peut faire procéder, en cas de besoin, à des révisions
-complémentaires à charge de la caisse.
+## SECTION 3 : Prescriptions communes
 
-Contrôle des
-employeurs
+###### Art. 11 Tâches
 
-Art. 13 L’application des dispositions légales par les employeurs affiliés à la
-caisse de compensation pour allocations familiales doit être contrôlée
-périodiquement, conformément aux prescriptions complémentaires du Conseil
-fédéral selon l’article 68, alinéa 4, LAVS2). Le contrôle doit être effectué par un
-bureau de révision remplissant les exigences de l’article 68, alinéa 3, LAVS
-ou par un service spécialisé de la caisse de compensation AVS gérant la
-caisse de compensation pour allocations familiales. Si les contrôles des
-employeurs ne sont pas effectués ou ne le sont pas conformément aux
-prescriptions de la LAVS, le Département de la Santé et des Affaires sociales
-ordonne leur exécution aux frais de la caisse de compensation pour
-allocations familiales en cause.
-CHAPITRE IV : Obligations des assujettis
+<sup>1</sup> Les caisses de compensation pour allocations familiales pourvoient aux tâches que leur assignent les prescriptions de droit fédéral en matière d’allocations familiales et de la présente loi.
 
-Affiliation
+<sup>2</sup> Elles remettent à l’Office cantonal des assurances sociales les statistiques relatives à leur activité exercée dans le Canton, en particulier celles exigées conformément à l’article 27, alinéa 2, LAFam[^1].
 
-Art. 14 Les assujettis affiliés à une caisse de compensation AVS qui ne gère
-pas de caisse de compensation pour allocations familiales, s'affilient à une
-caisse de compensation pour allocations familiales de leur choix, habilitée à
-exercer une activité dans le Canton.
+<sup>3</sup> Les caisses fixent un taux de cotisation identique pour tous leurs assujettis.[^10]
 
-Prise en charge
-des cotisations
+<sup>4</sup> Les caisses peuvent assumer d’autres tâches conformément à l’article 17, alinéa 2, lettre l, LAFam[^1].
 
-Art. 15 Les assujettis prennent en charge les cotisations dues à la caisse de
-compensation pour allocations familiales à laquelle ils sont affiliés.
+###### Art. 12 Révision
 
-5
+Chaque caisse de compensation pour allocations familiales doit être révisée au moins une fois par an. La révision doit s’étendre à la comptabilité et à la gestion. Elle doit être effectuée par le bureau de révision chargé d’effectuer la révision de la caisse de compensation AVS gérant la caisse de compensation pour allocations familiales. Le Département de la Santé et des Affaires sociales peut faire procéder, en cas de besoin, à des révisions complémentaires à charge de la caisse.
 
-836.1
+###### Art. 13 Contrôle des employeurs
 
-CHAPITRE V : Financement
-SECTION 1 : Personnes exerçant une activité lucrative non agricole12)
-Cotisations
+L’application des dispositions légales par les employeurs affiliés à la caisse de compensation pour allocations familiales doit être contrôlée périodiquement, conformément aux prescriptions complémentaires du Conseil fédéral selon l’article 68, alinéa 4, LAVS[^4]. Le contrôle doit être effectué par un bureau de révision remplissant les exigences de l’article 68, alinéa 3, LAVS ou par un service spécialisé de la caisse de compensation AVS gérant la caisse de compensation pour allocations familiales. Si les contrôles des employeurs ne sont pas effectués ou ne le sont pas conformément aux prescriptions de la LAVS, le Département de la Santé et des Affaires sociales ordonne leur exécution aux frais de la caisse de compensation pour allocations familiales en cause.
 
-Art. 16 1 Les cotisations perçues servent uniquement au versement des
-allocations familiales, à la couverture des frais d’administration de la caisse, à
-la constitution d’un fonds de réserve légal ainsi qu’au financement de la
-contribution au fonds de surcompensation découlant de la présente loi.
-Le taux de cotisation des assujettis est d’au maximum 4 pour cent des
-revenus soumis à cotisations dans l’AVS.
-2
+# CHAPITRE IV : Obligations des assujettis
 
-3 Les cotisations nécessaires pour l’accomplissement d’autres tâches doivent
+###### Art. 14 Affiliation
 
-être perçues en sus et clairement identifiées.
-Fonds de
-surcompensation
+Les assujettis affiliés à une caisse de compensation AVS qui ne gère pas de caisse de compensation pour allocations familiales, s'affilient à une caisse de compensation pour allocations familiales de leur choix, habilitée à exercer une activité dans le Canton.
 
-Art. 17 1 La surcompensation entière des dépenses d’allocations familiales
-est instituée entre les diverses caisses de compensation pour allocations
-familiales sur la base des revenus soumis à cotisations dans l’AVS par tous
-les affiliés du Canton à ces caisses.
-2
+###### Art. 15 Prise en charge des cotisations
 
-La gestion du fonds de surcompensation est confiée à la Caisse de
-compensation du canton du Jura. Les frais administratifs engendrés par la
-gestion de ce fonds sont couverts par le fonds.
-3 La surveillance du bon fonctionnement de la surcompensation est exercée
+Les assujettis prennent en charge les cotisations dues à la caisse de compensation pour allocations familiales à laquelle ils sont affiliés.
 
-par la commission consultative en matière d’allocations familiales.
-4
-
-Le Gouvernement fixe, par voie d’ordonnance, les modalités de la
-surcompensation et les tâches y relatives de la commission consultative en
-matière d’allocations familiales.
-SECTION 2 : Personnes sans activité lucrative
-Financement
+# CHAPITRE V : Financement
 
-Art. 18 Les allocations familiales versées aux personnes sans activité
-lucrative sont à la charge de l’Etat.
+## SECTION 1 : Personnes exerçant une activité lucrative non agricole[^10]
 
-Frais
-d’administration
+###### Art. 16
 
-Art. 19 Les frais d’administration résultant, pour la Caisse d’allocations
-familiales du canton du Jura, de l’exécution des tâches pour les allocations
-aux personnes sans activité lucrative sont à la charge de l’Etat.
+<sup>1</sup> Les cotisations perçues servent uniquement au versement des allocations familiales, à la couverture des frais d’administration de la caisse, à la constitution d’un fonds de réserve légal ainsi qu’au financement de la contribution au fonds de surcompensation découlant de la présente loi.
 
-6
+*Cotisations*
 
-836.1
+<sup>2</sup> Le taux de cotisation des assujettis est d’au maximum 4 pour cent des revenus soumis à cotisations dans l’AVS.
 
-Avances
+<sup>3</sup> Les cotisations nécessaires pour l’accomplissement d’autres tâches doivent être perçues en sus et clairement identifiées.
 
-Art. 20 L’Etat avance à la Caisse d’allocations familiales du canton du Jura
-les montants nécessaires au paiement des allocations familiales aux
-personnes sans activité lucrative et à l’accomplissement des tâches
-administratives y relatives.
+###### Art. 17 Fonds de surcompensation
 
-Part des
-communes
+<sup>1</sup> La surcompensation entière des dépenses d’allocations familiales est instituée entre les diverses caisses de compensation pour allocations familiales sur la base des revenus soumis à cotisations dans l’AVS par tous les affiliés du Canton à ces caisses.
 
-Art. 21 Les dépenses de l’Etat relatives aux allocations familiales versées
-aux personnes sans activité lucrative sont réparties entre l’Etat et les
-communes selon les prescriptions de la loi concernant la péréquation
-financière5) applicables à l’action sociale.
-CHAPITRE VI : Dispositions finales
+<sup>2</sup> La gestion du fonds de surcompensation est confiée à la Caisse de compensation du canton du Jura. Les frais administratifs engendrés par la gestion de ce fonds sont couverts par le fonds.
 
-Commission
-consultative
+<sup>3</sup> La surveillance du bon fonctionnement de la surcompensation est exercée par la commission consultative en matière d’allocations familiales.
 
-Art. 22 1 Il est institué une commission consultative en matière d’allocations
-familiales.
-2 La commission consultative est composée de sept membres nommés par le
+<sup>4</sup> Le Gouvernement fixe, par voie d’ordonnance, les modalités de la surcompensation et les tâches y relatives de la commission consultative en matière d’allocations familiales.
 
-Gouvernement pour la législature.10)
-3
+## SECTION 2 : Personnes sans activité lucrative
 
-Les employeurs, comprenant des représentants des caisses de
-compensation pour allocations familiales, et les salariés y sont équitablement
-représentés.
-4 Le gérant de la Caisse d’allocations familiales du canton du Jura préside la
+###### Art. 18 Financement
 
-commission consultative.
-5 La
+Les allocations familiales versées aux personnes sans activité lucrative sont à la charge de l’Etat.
 
-commission est consultée sur les questions liées à l'application de la
-présente législation.
-Droit
-complémentaire
+###### Art. 19 Frais d’administration
 
-Art. 23 Les législations fédérale et cantonale en matière d’assurancevieillesse et survivants s’appliquent à titre complémentaire pour les cas non
-réglés par la présente loi et ses dispositions d’exécution.
+Les frais d’administration résultant, pour la Caisse d’allocations familiales du canton du Jura, de l’exécution des tâches pour les allocations aux personnes sans activité lucrative sont à la charge de l’Etat.
 
-Dispositions
-d’exécution
+###### Art. 20 Avances
 
-Art. 24 Le Gouvernement édicte les dispositions d'exécution nécessaires.
+L’Etat avance à la Caisse d’allocations familiales du canton du Jura les montants nécessaires au paiement des allocations familiales aux personnes sans activité lucrative et à l’accomplissement des tâches administratives y relatives.
 
-Abrogation
+###### Art. 21 Part des communes
 
-Art. 25 La loi du 20 avril 1989 sur les allocations familiales et la loi du 26
-octobre 1978 sur les allocations familiales dans l’agriculture sont abrogées.
+Les dépenses de l’Etat relatives aux allocations familiales versées aux personnes sans activité lucrative sont réparties entre l’Etat et les communes selon les prescriptions de la loi concernant la péréquation financière[^11] applicables à l’action sociale.
 
-7
+# CHAPITRE VI : Dispositions finales
 
-836.1
+###### Art. 22 Commission consultative
 
-Modification du
-droit en vigueur
+<sup>1</sup> Il est institué une commission consultative en matière d’allocations familiales.
 
-Art. 26 La loi du 25 octobre 2006 sur le fonds pour le soutien aux formations
-professionnelles6) est modifiée comme il suit :
-Article 6, alinéa 1
-…8)
-Article 6, alinéa 2
-abrogé
-Article 7, alinéa 4
-…8)
-Article 9
-…8)
-Article 10, alinéa 1
-…8)
-Article 10, alinéa 2
-abrogé
-Article 11
-…8)
-Article 12
-…8)
-Article 19, alinéa 2
-…8)
-Article 20
-…8)
+<sup>2</sup> La commission consultative est composée de sept membres nommés par le Gouvernement pour la législature.[^12]
 
-Référendum
+<sup>3</sup> Les employeurs, comprenant des représentants des caisses de compensation pour allocations familiales, et les salariés y sont équitablement représentés.
 
-Art. 27 La présente loi est soumise au référendum facultatif.
+<sup>4</sup> Le gérant de la Caisse d’allocations familiales du canton du Jura préside la commission consultative.
 
-8
+<sup>5</sup> La commission est consultée sur les questions liées à l'application de la présente législation.
 
-836.1
+###### Art. 23 Droit complémentaire
 
-Entrée en
-vigueur
+Les législations fédérale et cantonale en matière d’assurance-vieillesse et survivants s’appliquent à titre complémentaire pour les cas non réglés par la présente loi et ses dispositions d’exécution.
 
-Art. 28 Le Gouvernement fixe l'entrée en vigueur9) de la présente loi.
+###### Art. 24 Dispositions d’exécution
+
+Le Gouvernement édicte les dispositions d'exécution nécessaires.
+
+###### Art. 25 Abrogation
+
+La loi du 20 avril 1989 sur les allocations familiales et la loi du 26 octobre 1978 sur les allocations familiales dans l’agriculture sont abrogées.
+
+###### Art. 26 Modification du droit en vigueur
+
+La loi du 25 octobre 2006 sur le fonds pour le soutien aux formations professionnelles[^13] est modifiée comme il suit :
+
+Article 6, alinéa 1 …[^14]
+
+Article 6, alinéa 2 abrogé
+
+Article 7, alinéa 4 …[^14]
+
+Article 9 …[^14]
+
+Article 10, alinéa 1 …[^14]
+
+Article 10, alinéa 2 abrogé
+
+Article 11 …[^14]
+
+Article 12 …[^14]
+
+Article 19, alinéa 2 …[^14]
+
+Article 20 …[^14]
+
+###### Art. 27 Référendum
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 28 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^15] de la présente loi.
+
 Delémont, le 25 juin 2008
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : François-Xavier Boillat
-Le secrétaire : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : François-Xavier Boillat Le secrétaire : Jean-Claude Montavon
 
-1)
-
-RS 836.2
-RS 831.10
-3) RSJU 831.10
-4) RSJU 831.101
-5) RSJU 651
-6) RSJU 413.12
-7) RS 311.0
-8) Texte inséré dans ladite loi
-9) Pour l'article 7 : 1er août 2008
-Pour les autres articles : 1er janvier 2009
-10) Nouvelle teneur selon le ch. XXIII de la loi du 1 er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
-11) Abrogée par le ch. I de la loi du 5 septembre 2012, en vigueur depuis le 1 er janvier 2013
-12) Nouvelle teneur selon le ch. I de la loi du 5 septembre 2012, en vigueur depuis le
-1er janvier 2013
-13) Nouvelle teneur selon le ch. I de la loi du 21 juin 2017, en vigueur depuis le 1 er janvier 2018
-14) Nouvelle teneur selon le ch. I de la loi du 4 septembre 2019, en vigueur depuis le
-1er janvier 2020
-2)
-
-9
-
-836.1
-
-10
+[^1]: RS 836.2
+[^2]: Nouvelle teneur selon le ch. I de la loi du 4 septembre 2019, en vigueur depuis le 1er janvier 2020
+[^3]: Nouvelle teneur selon le ch. I de la loi du 21 juin 2017, en vigueur depuis le 1er janvier 2018
+[^4]: RS 831.10
+[^5]: Abrogée par le ch. I de la loi du 5 septembre 2012, en vigueur depuis le 1er janvier 2013
+[^6]: Introduite par le ch. I de la loi du 27 octobre 2021, en vigueur depuis le 1er janvier 2022
+[^7]: RSJU 831.10
+[^8]: RSJU 831.101
+[^9]: RS 311.0
+[^10]: Nouvelle teneur selon le ch. I de la loi du 5 septembre 2012, en vigueur depuis le 1er janvier 2013
+[^11]: RSJU 651
+[^12]: Nouvelle teneur selon le ch. XXIII de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+[^13]: RSJU 413.12
+[^14]: Texte inséré dans ladite loi
+[^15]: Pour l'article 7 : 1er août 2008 Pour les autres articles : 1er janvier 2009
