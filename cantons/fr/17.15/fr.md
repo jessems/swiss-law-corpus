@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.15"
 title: "Reglement über die Sicherheit der Personendaten"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.15/versions/6061/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.15/versions/7109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la sécurité des données personnelles
 
 (RSD)
 
-du 29.06.1999 (version entrée en vigueur le 01.07.2019)
+du 29.06.1999 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -139,7 +139,7 @@ Arrête:
 
 <sup>2</sup> Pour tout ce qui concerne la mise en œuvre de la politique de sécurité des systèmes d'information, les communes peuvent également bénéficier des conseils et de l'assistance du SITel. Celui-ci peut facturer les frais y relatifs.
 
-<sup>3</sup> Le SITel, l'Université et les hautes écoles appartenant à la Haute Ecole spécialisée de Suisse occidentale collaborent dans ce domaine avec l'Autorité cantonale de la transparence et de la protection des données.
+<sup>3</sup> Le SITel, l'Université et les hautes écoles appartenant à la Haute Ecole spécialisée de Suisse occidentale collaborent dans ce domaine avec l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
 ###### Art. 16 Applications et fichiers – Conception
 
@@ -187,7 +187,7 @@ Arrête:
 
 <sup>1</sup> Les dispositions de la présente section s'appliquent aussi au traitement de données effectué sur un réseau de type Internet ou Intranet.
 
-<sup>2</sup> En accord avec l'Autorité cantonale de la transparence et de la protection des données, le SITel et l'Université veillent à fournir aux utilisateurs et utilisatrices qui sont raccordés à ce type de réseau une information générale sur les risques qui y sont liés, notamment en ce qui concerne la messagerie électronique; cette information est également adressée aux communes.
+<sup>2</sup> En accord avec l'Autorité cantonale de la transparence, de la protection des données et de la médiation, le SITel et l'Université veillent à fournir aux utilisateurs et utilisatrices qui sont raccordés à ce type de réseau une information générale sur les risques qui y sont liés, notamment en ce qui concerne la messagerie électronique; cette information est également adressée aux communes.
 
 ###### Art. 23 Appareils périphériques et maintenance
 
@@ -258,6 +258,8 @@ BL/AGS 1999 f 216 / d 219
 | 03.11.2015 | Art. 15 | modifié | 03.11.2015 | 2015_111 |
 | 04.06.2019 | Art. 13 | titre modifié | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 13 al. 1 | modifié | 01.07.2019 | 2019_043 |
+| 31.01.2022 | Art. 15 al. 3 | modifié | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 22 al. 2 | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
@@ -272,7 +274,9 @@ BL/AGS 1999 f 216 / d 219
 | Art. 15 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 15 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 15 | modifié | 03.11.2015 | 03.11.2015 | 2015_111 |
+| Art. 15 al. 3 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 22 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 22 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 22 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 22 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 27 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
