@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordonnance du 19 décembre 1966 sur l'impôt anticipé (OIA)"
 short: "OIA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’impôt anticipé
 
 (OIA)**[^1]**
 
-du 19 décembre 1966 (Etat le 1<sup>er</sup> janvier 2020)
+du 19 décembre 1966 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -711,7 +711,7 @@ L’impôt sur les prestations d’assurances dont la déclaration a fait l’ob
 
 <sup>2</sup> La demande en remboursement doit être adressée à l’Administration fédérale des contributions sur formule officielle.
 
-<sup>3</sup> L’impôt anticipé est remboursé en espèces ou imputé sur l’impôt pour la défense nationale[^69] dû par le requérant.
+<sup>3</sup> ...[^69]
 
 #### 3. Caisses d’assurances et institutions de prévoyance
 
@@ -777,23 +777,21 @@ Ont droit au remboursement de l’impôt anticipé, comme les personnes morales:
 
 ##### b. Procédure
 
-###### Art. 59
+###### Art. 59[^75]
 
-<sup>1</sup> Si, lors du décès, le défunt était assujetti de façon illimitée aux impôts en Suisse, les héritiers doivent demander le remboursement de l’impôt soit en commun, soit par l’intermédiaire d’un représentant commun; la demande doit indiquer le nom et l’adresse de tous les héritiers et leur part dans la succession.
+<sup>1</sup> Si une prestation grevée de l’impôt anticipé est échue avant le jour de l’ouverture d’une succession, une demande en remboursement commune doit être adressée par l’ensemble des héritiers ou par leur représentant commun à l’autorité fiscale qui était compétente pour le remboursement de l’impôt anticipé au défunt.
 
-<sup>2</sup> La demande doit être adressée à l’autorité fiscale cantonale compétente du lieu de la taxation du défunt, avec un double pour chaque canton dans lequel des héritiers faisant partie de la communauté héréditaire sont assujettis à l’impôt. L’autorité transmettra les doubles de la demande, avec ses remarques éventuelles, aux autorités cantonales compétentes pour les héritiers.
+<sup>2</sup> Si une prestation grevée de l’impôt anticipé est échue après le décès du défunt, chaque héritier doit faire valoir son droit au remboursement en fonction de sa part successorale auprès de l’autorité fiscale compétente pour son imposition.
 
-<sup>3</sup> Une réglementation différente de celle des al. 1 et 2 peut être prévue dans les dispositions cantonales d’exécution, lorsque le remboursement de l’impôt anticipé en cas de succession est exclusivement traité par les autorités du même canton.
+<sup>3</sup> Dans les cas prévus à l’al. 2, l’autorité fiscale qui était compétente pour le remboursement de l’impôt anticipé au défunt informe l’autorité fiscale compétente pour l’imposition de l’héritier du nom et de l’adresse des autres héritiers et de leur part successorale respective.
 
-<sup>4</sup> Si, lors du décès, le défunt n’était pas assujetti de façon illimitée aux impôts en Suisse, chaque héritier ayant droit au remboursement selon l’art. 58, al. 2, doit présenter sa demande à l’autorité qui est compétente pour lui personnellement.
-
-#### 4. Pluralité d’ayants droit (club d’investissement, jeux d’argent, jeux d’adresse et loteries destinés à promouvoir les ventes, prestation d’assurance[^75]
+#### 4. Pluralité d’ayants droit (club d’investissement, jeux d’argent, jeux d’adresse et loteries destinés à promouvoir les ventes, prestation d’assurance[^76]
 
 ###### Art. 60
 
 <sup>1</sup> Si vingt personnes au maximum se sont liées entre elles par contrat afin d’effectuer et de gérer en commun des placements en titres (club d’investissement), l’Administration fédérale des contributions peut permettre, à des charges et conditions qu’elle fixera, que le remboursement de l’impôt anticipé déduit du rendement des titres fasse l’objet d’une demande commune présentée à la Confédération.
 
-<sup>2</sup> Si plusieurs personnes ont, par une participation conjointe à des jeux d’argent ou à des jeux d’adresse ou des loteries destinés à promouvoir les ventes, réalisé des gains ayant subi la déduction de l’impôt anticipé, le remboursement est demandé par tous les participants au prorata de leur part au gain; une attestation signée par le porteur de l’attestation originale (art. 3, al. 2) donnant tous les renseignements contenus dans cette dernière et indiquant la part du gain destinée au requérant doit être jointe à la demande. Si tous les participants sont assujettis à l’impôt dans le même canton, l’autorité cantonale compétente peut permettre, moyennant certaines conditions et charges, que le remboursement fasse l’objet d’une demande commune.[^76]
+<sup>2</sup> Si plusieurs personnes ont, par une participation conjointe à des jeux d’argent ou à des jeux d’adresse ou des loteries destinés à promouvoir les ventes, réalisé des gains ayant subi la déduction de l’impôt anticipé, le remboursement est demandé par tous les participants au prorata de leur part au gain; une attestation signée par le porteur de l’attestation originale (art. 3, al. 2) donnant tous les renseignements contenus dans cette dernière et indiquant la part du gain destinée au requérant doit être jointe à la demande. Si tous les participants sont assujettis à l’impôt dans le même canton, l’autorité cantonale compétente peut permettre, moyennant certaines conditions et charges, que le remboursement fasse l’objet d’une demande commune.[^77]
 
 <sup>3</sup> Si plusieurs personnes avaient droit à une prestation d’assurance ayant subi la déduction de l’impôt anticipé et qu’une seule attestation concernant la déduction ait été établie, le remboursement ne peut être demandé que par la personne qui présente l’attestation.
 
@@ -835,19 +833,19 @@ Si le rendement d’un titre faisant l’objet d’une opération à terme en bo
 
 ### III. Remboursements par acomptes
 
-#### 1. Conditions et procédure<sup>[^77]</sup>
+#### 1. Conditions et procédure<sup>[^78]</sup>
 
 ###### Art. 65
 
 <sup>1</sup> Si l’ayant droit établit de façon plausible que son droit au remboursement calculé pour l’année entière porte sur 4000 francs au moins, l’Administration fédérale des contributions lui accorde, à sa demande, des remboursements par acomptes.
 
-<sup>2</sup> ...[^78]
+<sup>2</sup> ...[^79]
 
 <sup>3</sup> Celui qui a obtenu des remboursements par acomptes est tenu, dans les trois mois suivant l’expiration de l’année en cause, de présenter une demande pour la totalité de l’impôt anticipé, en indiquant les acomptes reçus.
 
 #### 2. Calcul
 
-###### Art. 65a[^79]
+###### Art. 65a[^80]
 
 <sup>1</sup> Les remboursements par acomptes sont effectués à la fin de chacun des trois premiers trimestres et sont calculés de manière à correspondre en principe au quart du montant probable à rembourser pour l’année ou l’exercice annuel concerné.
 
@@ -874,7 +872,7 @@ L’Administration fédérale des contributions veille à l’application unifor
 - c. à prendre part à la procédure devant la commission cantonale de recours et à déposer des conclusions;
 - d. à demander la revision d’une procédure close par une décision passée en force.
 
-<sup>3</sup> L’Administration fédérale des contributions a qualité pour recourir devant le Tribunal fédéral.[^80]
+<sup>3</sup> L’Administration fédérale des contributions a qualité pour recourir devant le Tribunal fédéral.[^81]
 
 #### 2. Autorités cantonales
 
@@ -898,14 +896,14 @@ L’Administration fédérale des contributions veille à l’application unifor
 
 <sup>2</sup>
 
-Une attestation concernant la déduction de l’impôt (art. 3, al. 2) doit être jointe spontanément à la demande si l’impôt dont le remboursement est requis a été déduit:[^81]
+Une attestation concernant la déduction de l’impôt (art. 3, al. 2) doit être jointe spontanément à la demande si l’impôt dont le remboursement est requis a été déduit:[^82]
 
-- a.[^82] de gains provenant de jeux d’argent ou de jeux d’adresse ou de loteries destinés à promouvoir les ventes;
+- a.[^83] de gains provenant de jeux d’argent ou de jeux d’adresse ou de loteries destinés à promouvoir les ventes;
 - b. du rendement des placements d’une association d’épargne ou d’une caisse d’épargne d’entreprise, si le remboursement doit être demandé par le déposant (art. 54, al. 2).
 
 #### 2. ...
 
-###### Art. 69[^83]
+###### Art. 69[^84]
 
 # Titre 3 Disposition finale
 
@@ -915,21 +913,25 @@ Une attestation concernant la déduction de l’impôt (art. 3, al. 2) doit êtr
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1967.
 
-<sup>2</sup> Sont abrogées dès cette date les ordonnances du Département fédéral des finances et des douanes concernant l’impôt anticipé, n<sup>o</sup> 1*a* du 20 novembre 1944[^84], n<sup>o</sup> 2 du 30 juin 1944[^85], n<sup>o</sup> 3 du 21 janvier 1946[^86] et n<sup>o</sup> 4*b* du 19 décembre 1951[^87], ainsi que l’ordonnance du 31 août 1945 tendant à garantir les droits du fisc en matière d’assurance[^88].
+<sup>2</sup> Sont abrogées dès cette date les ordonnances du Département fédéral des finances et des douanes concernant l’impôt anticipé, n<sup>o</sup> 1*a* du 20 novembre 1944[^85], n<sup>o</sup> 2 du 30 juin 1944[^86], n<sup>o</sup> 3 du 21 janvier 1946[^87] et n<sup>o</sup> 4*b* du 19 décembre 1951[^88], ainsi que l’ordonnance du 31 août 1945 tendant à garantir les droits du fisc en matière d’assurance[^89].
 
-# Dispositions finales de la modification du 22 novembre 2000[^89]
+# Dispositions finales de la modification du 22 novembre 2000[^90]
 
 <sup>1</sup> Les nouvelles dispositions s’appliquent aux prestations imposables échéant après le 31 décembre 2000. L’art. 24*a* s’applique lorsque le délai de l’art. 4*a*, al. 2, de la loi échoit après le 31 décembre 2000.
 
 <sup>2</sup> L’abrogation de l’art. 14, al. 2 vaut pour les obligations, les cédules hypothécaires et les lettres de rentes émises en série après le 31 décembre 2000.
 
-# Dispositions transitoires de la modification du 15 octobre 2008[^90]
+# Dispositions transitoires de la modification du 15 octobre 2008[^91]
 
 La présente modification s’applique aux prestations imposables échues après le 31 décembre 2008.
 
-# Disposition transitoire de la modification du 18 juin 2010[^91]
+# Disposition transitoire de la modification du 18 juin 2010[^92]
 
 Les dispositions modifiées s’appliquent aux prestations imposables échéant après le 31 juillet 2010.
+
+# Disposition transitoire relative à la modification du 3 février 2021[^93]
+
+La présente modification s’applique aux prestations imposables échues à partir du 1<sup>er</sup> janvier 2022.
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 3471).
 [^2]: RS 642.21
@@ -999,26 +1001,28 @@ Les dispositions modifiées s’appliquent aux prestations imposables échéant 
 [^66]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
 [^67]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
 [^68]: Introduit par l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^69]: Actuellement: impôt fédéral direct.
+[^69]: Abrogé par le ch. I de l’O du 3 fév. 2021, avec effet au 1er janv. 2022 (RO 2021 77).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 3471).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 3471).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2994).
 [^73]: RS 210
 [^74]: RS 952.0
-[^75]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 77).
 [^76]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2994).
-[^78]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2994).
-[^79]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2994).
-[^80]: Nouvelle teneur selon le ch. II 46 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^81]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^77]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2994).
+[^79]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2994).
+[^80]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2994).
+[^81]: Nouvelle teneur selon le ch. II 46 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 [^82]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
-[^83]: Abrogé par l’annexe ch. II 4 de l’O du 14 août 2013 sur le calcul dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
-[^84]: [RS 6 341]
-[^85]: [RS 6 343]
-[^86]: [RS 6 345]
-[^87]: [RO 1951 1282]
-[^88]: [RS 6 350]
-[^89]: RO 2000 2994
-[^90]: RO 2008 5073
-[^91]: RO 2010 2963
+[^83]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 7 nov. 2018 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5155).
+[^84]: Abrogé par l’annexe ch. II 4 de l’O du 14 août 2013 sur le calcul dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+[^85]: [RS 6 341]
+[^86]: [RS 6 343]
+[^87]: [RS 6 345]
+[^88]: [RO 1951 1282]
+[^89]: [RS 6 350]
+[^90]: RO 2000 2994
+[^91]: RO 2008 5073
+[^92]: RO 2010 2963
+[^93]: RO 2021 77

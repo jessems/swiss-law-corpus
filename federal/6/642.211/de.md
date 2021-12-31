@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV)"
 short: "VStV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verrechnungssteuer
 
 (Verrechnungssteuerverordnung, VStV)**<sup>[^1]</sup>**
 
-vom 19. Dezember 1966 (Stand am 1. Januar 2020)
+vom 19. Dezember 1966 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -697,7 +697,7 @@ Die Steuer auf Versicherungsleistungen, gegen deren Meldung Einspruch erhoben wu
 
 <sup>2</sup> Der Antrag auf Rückerstattung ist auf dem amtlichen Formular der Eidgenössischen Steuerverwaltung einzureichen.
 
-<sup>3</sup> Der Anspruch wird in bar oder durch Verrechnung mit der vom Antragsteller zu entrichtenden Wehrsteuer[^69] befriedigt.
+<sup>3</sup> ...[^69]
 
 #### 3. Versicherungskassen und Fürsorgeein- richtungen
 
@@ -757,29 +757,27 @@ Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechn
 
 <sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung bei Lebzeiten des Erblassers fällig geworden, so steht der Anspruch auf Rückerstattung dieser Steuer an seiner Stelle den Erben zu, ohne Rücksicht auf ihren Wohnsitz oder Aufenthalt.
 
-<sup>2</sup> Wird ein der Verrechnungssteuer unterliegender Ertrag eines Erbschaftsgegenstandes nach dem Tode des Erblassers und vor der Teilung der Erbschaft fällig, so steht jedem Erben, soweit er persönlich die Voraussetzungen erfüllt, nach Massgabe seiner Quote an der Erbschaft ein Anspruch auf Rückerstattung dieser Steuer zu.
+<sup>2</sup> Wird ein der Verrechnungssteuer unterliegender Ertrag eines Erbschaftsgegenstandes nach dem Tode des Erblassers und vor der Teilung der Erbschaft fällig, so steht jedem Erben, soweit er persönlich die Voraussetzungen erfüllt, nach Massgabe seines Anteils[^75]an der Erbschaft ein Anspruch auf Rückerstattung dieser Steuer zu.
 
 <sup>3</sup> Ist nach der kantonalen Steuergesetzgebung eine Erbengemeinschaft als solche verpflichtet, auf den der Verrechnungssteuer unterliegenden Einkünften oder auf dem Vermögen, woraus solche Einkünfte fliessen, Einkommens- oder Vermögenssteuern zu entrichten, so findet Absatz 2 sinngemässe Anwendung.
 
 ##### b. Verfahren
 
-###### Art. 59
+###### Art. 59[^76]
 
-<sup>1</sup> War der Erblasser bei seinem Tode im Inland unbeschränkt steuerpflichtig, so haben die Erben die Rückerstattung der Steuer entweder gemeinsam oder durch einen gemeinsamen Vertreter zu beantragen; im Antrag sind die Namen und Adressen aller Erben und ihre Quoten an der Erbschaft anzugeben.
+<sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung zu Lebzeiten des Erblassers fällig geworden, so ist der Antrag auf Rückerstattung dieser Steuer durch alle Erben gemeinsam oder durch deren gemeinsamen Vertreter bei der Steuerbehörde zu stellen, die für die Rückerstattung der Verrechnungssteuer an den Erblasser zuständig war.
 
-<sup>2</sup> Der Antrag ist bei der am Veranlagungsort des Erblassers zuständigen kantonalen Steuerbehörde einzureichen mit je einem Doppel für jeden Kanton, in dem zur Erbengemeinschaft gehörende Erben steuerpflichtig sind. Die Behörde hat die Antragsdoppel mit ihren allfälligen Bemerkungen den für die Erben zuständigen kantonalen Behörden zuzuteilen.
+<sup>2</sup> Ist eine mit der Verrechnungssteuer belastete Leistung nach dem Ableben des Erblassers fällig geworden, so ist der Antrag auf Rückerstattung durch jeden Erben nach Massgabe seines Anteils an der Erbschaft bei der für ihn zuständigen Steuerbehörde zu stellen.
 
-<sup>3</sup> Die Kantone können in ihren Vollzugsvorschriften für die Rückerstattung der Verrechnungssteuer in Erbfällen, mit der sich nur Behörden ihres Kantons zu befassen haben, eine von den Absätzen 1 und 2 abweichende Ordnung vorsehen.
+<sup>3</sup> In den Fällen nach Absatz 2 gibt die für die Rückerstattung der Verrechnungssteuer an den Erblasser zuständige Steuerbehörde der für den Erben zuständigen Steuerbehörde die Namen und Adressen der übrigen Erben und deren Anteile an der Erbschaft bekannt.
 
-<sup>4</sup> War der Erblasser bei seinem Tode im Inland nicht unbeschränkt steuerpflichtig, so hat jeder Erbe, dem nach Artikel 58 Absatz 2 ein Rückerstattungsanspruch zusteht, den Antrag bei der für ihn persönlich zuständigen Behörde einzureichen.
-
-#### 4. Mehrheit von Anspruchsberechtigten (Investment- Klub, Geldspiele, Lotterien und Geschicklichkeitsspiele zur Verkaufsförderung, Versicherungsleistung)[^75]
+#### 4. Mehrheit von Anspruchsberechtigten (Investment- Klub, Geldspiele, Lotterien und Geschicklichkeitsspiele zur Verkaufsförderung, Versicherungsleistung)[^77]
 
 ###### Art. 60
 
 <sup>1</sup> Haben sich nicht mehr als 20 Personen vertragsmässig miteinander verbunden, um gemeinsam Anlagen in Wertpapieren zu tätigen und zu verwalten (Investment-Klub), so kann ihnen die Eidgenössische Steuerverwaltung unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung der Verrechnungssteuer, die vom Ertrag der Wertpapiere abgezogen wurde, durch gemeinsamen Antrag beim Bund geltend zu machen.
 
-<sup>2</sup> Haben mehrere Personen durch gemeinsame Teilnahme einen um die Verrechnungssteuer gekürzten Geldspielgewinn oder Gewinn aus einer Lotterie oder einem Geschicklichkeitsspiel zur Verkaufsförderung erzielt, so ist die Rückerstattung von allen Teilnehmenden nach Massgabe ihres Anteils am Gewinn zu beantragen; dem Antrag ist eine vom Inhaber der Originalbescheinigung (Art. 3 Abs. 2) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers nennt. Sind alle Teilnehmenden im gleichen Kanton steuerpflichtig, so kann ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch gemeinsamen Antrag geltend zu machen.[^76]
+<sup>2</sup> Haben mehrere Personen durch gemeinsame Teilnahme einen um die Verrechnungssteuer gekürzten Geldspielgewinn oder Gewinn aus einer Lotterie oder einem Geschicklichkeitsspiel zur Verkaufsförderung erzielt, so ist die Rückerstattung von allen Teilnehmenden nach Massgabe ihres Anteils am Gewinn zu beantragen; dem Antrag ist eine vom Inhaber der Originalbescheinigung (Art. 3 Abs. 2) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers nennt. Sind alle Teilnehmenden im gleichen Kanton steuerpflichtig, so kann ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch gemeinsamen Antrag geltend zu machen.[^78]
 
 <sup>3</sup> Waren auf eine um die Verrechnungssteuer gekürzte Versicherungsleistung mehrere Personen anspruchsberechtigt, ist aber nur eine Abzugsbescheinigung ausgestellt worden, so kann die Rückerstattung der Steuer nur von demjenigen beantragt werden, der die Abzugsbescheinigung vorlegt.
 
@@ -821,19 +819,19 @@ Wird der Ertrag eines Wertpapiers, das Gegenstand eines an oder ausserhalb der B
 
 ### III. Abschlagsrückerstattungen
 
-#### 1. Voraussetzungen und <br>Verfahren<sup>[^77]</sup>
+#### 1. Voraussetzungen und <br>Verfahren<sup>[^79]</sup>
 
 ###### Art. 65
 
 <sup>1</sup> Macht der Berechtigte glaubhaft, dass sich sein für das ganze Jahr berechneter Rückerstattungsanspruch auf mindestens 4 000 Franken belaufen wird, so gewährt ihm die Eidgenössische Steuerverwaltung auf Antrag Abschlagsrückerstattungen.
 
-<sup>2</sup> …[^78]
+<sup>2</sup> …[^80]
 
 <sup>3</sup> Wer Abschlagsrückerstattungen erhalten hat, ist verpflichtet, innert drei Monaten nach Ablauf des betreffenden Jahres einen vollständigen Rückerstattungsantrag einzureichen und in ihm die erhaltenen Abschlagsrückerstattungen anzugeben.
 
 #### 2. Bemessung
 
-###### Art. 65a[^79]
+###### Art. 65a[^81]
 
 <sup>1</sup> Die Abschlagsrückerstattungen werden jeweils auf das Ende der ersten drei Vierteljahre geleistet und grundsätzlich so bemessen, dass sie annähernd je einem Viertel des voraussichtlichen Rückerstattungsanspruchs des betreffenden Kalender- oder Geschäftsjahres entsprechen.
 
@@ -860,7 +858,7 @@ Die Eidgenössische Steuerverwaltung sorgt für die gleichmässige Handhabung de
 - c. am Verfahren vor der kantonalen Rekurskommission teilzunehmen und Anträge zu stellen;
 - d. ein Begehren um Revision eines rechtskräftig abgeschlossenen Verfahrens zu stellen.
 
-<sup>3</sup> Die Eidgenössische Steuerverwaltung ist zur Beschwerde an das Bundesgericht berechtigt.[^80]
+<sup>3</sup> Die Eidgenössische Steuerverwaltung ist zur Beschwerde an das Bundesgericht berechtigt.[^82]
 
 #### 2. Kantonale Behörden
 
@@ -887,11 +885,11 @@ Die Eidgenössische Steuerverwaltung sorgt für die gleichmässige Handhabung de
 Dem Antrag ist unaufgefordert eine Bescheinigung über den Steuerabzug (Art. 3 Abs. 2) beizulegen, wenn die Steuer, deren Rückerstattung beantragt wird:
 
 - a. aus Geldspielgewinnen oder Gewinnen aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung stammt;
-- b. aus dem Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse stammt, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).[^81]
+- b. aus dem Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse stammt, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).[^83]
 
 #### 2. …
 
-###### Art. 69[^82]
+###### Art. 69[^84]
 
 # Dritter Titel: Schlussbestimmung
 
@@ -901,21 +899,25 @@ Dem Antrag ist unaufgefordert eine Bescheinigung über den Steuerabzug (Art. 3 A
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1967 in Kraft.
 
-<sup>2</sup> Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und Zolldepartements Nr. 1 a vom 20. November 1944<sup>[^83]</sup>, Nr. 2 vom 30. Juni 1944<sup>[^84]</sup>, Nr. 3 vom 21. Januar 1946<sup>[^85]</sup> und Nr. 4 b vom 19. Dezember 1951<sup>[^86]</sup> über die Verrechnungssteuer sowie vom 31. August 1945<sup>[^87]</sup> über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
+<sup>2</sup> Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und Zolldepartements Nr. 1 a vom 20. November 1944<sup>[^85]</sup>, Nr. 2 vom 30. Juni 1944<sup>[^86]</sup>, Nr. 3 vom 21. Januar 1946<sup>[^87]</sup> und Nr. 4 b vom 19. Dezember 1951<sup>[^88]</sup> über die Verrechnungssteuer sowie vom 31. August 1945<sup>[^89]</sup> über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
 
-# Schlussbestimmungen der Änderung vom 22. November 2000[^88]
+# Schlussbestimmungen der Änderung vom 22. November 2000[^90]
 
 <sup>1</sup> Die geänderten Bestimmungen gelten für die nach dem 31. Dezember 2000 fällig werdenden steuerbaren Leistungen. Artikel 24a gilt für Fälle, in denen die Frist nach Artikel 4a Absatz 2 des Gesetzes nach dem 31. Dezember 2000 abläuft.
 
 <sup>2</sup> Die Aufhebung von Artikel 14 Absatz 2 gilt für die nach dem 31. Dezember 2000 neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
 
-# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^89]
+# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^91]
 
 Diese Änderung gilt für die nach dem 31. Dezember 2008 fällig werdenden steuerbaren Leistungen.
 
-# Übergangsbestimmung zur Änderung vom 18. Juni 2010[^90]
+# Übergangsbestimmung zur Änderung vom 18. Juni 2010[^92]
 
 Die geänderten Bestimmungen gelten für die nach dem 31. Juli 2010 fällig werdenden steuerbaren Leistungen.
+
+# Übergangsbestimmung zur Änderung vom 3. Februar 2021[^93]
+
+Diese Änderung ist auf steuerbare Leistungen anwendbar, die ab dem 1. Januar 2022 fällig werden.
 
 [^1]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
 [^2]: SR 642.21
@@ -985,25 +987,28 @@ Die geänderten Bestimmungen gelten für die nach dem 31. Juli 2010 fällig werd
 [^66]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
 [^67]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
 [^68]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^69]: Heute: direkte Bundessteuer
+[^69]: Aufgehoben durch Ziff. I der V vom 3. Febr. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 77).
 [^70]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
 [^71]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
 [^72]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
 [^73]: SR 210
 [^74]: SR 952.0
-[^75]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^76]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^77]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^78]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001 (AS 2000 2994).
-[^79]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^80]: Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^81]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^82]: Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
-[^83]: [BS 6 338]
-[^84]: [BS 6 341]
-[^85]: [BS 6 343]
-[^86]: [AS 1951 1274]
-[^87]: [BS 6 348]
-[^88]: AS 2000 2994
-[^89]: AS 2008 5073
-[^90]: AS 2010 2963
+[^75]: Ausdruck gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
+[^76]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
+[^77]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^78]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^79]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^80]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001 (AS 2000 2994).
+[^81]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^82]: Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^83]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^84]: Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
+[^85]: [BS 6 338]
+[^86]: [BS 6 341]
+[^87]: [BS 6 343]
+[^88]: [AS 1951 1274]
+[^89]: [BS 6 348]
+[^90]: AS 2000 2994
+[^91]: AS 2008 5073
+[^92]: AS 2010 2963
+[^93]: AS 2021 77
