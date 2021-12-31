@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-270-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-270-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de la défense, de 
 
 (Org-DDPS)
 
-du 7 mars 2003 (Etat le 1<sup>er</sup> janvier 2021)
+du 7 mars 2003 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -98,19 +98,20 @@ Sont rattachés administrativement au Secrétariat général:
 - c. le Service spécialisé chargé des contrôles de sécurité relatifs aux personnes au DDPS;
 - d.[^20] l’autorité de surveillance indépendante des activités de renseignement;
 - e.[^21] la Révision interne DDPS;
-- f.[^22] le bureau du délégué du Réseau national de sécurité.
+- f.[^22] le bureau du délégué du Réseau national de sécurité;
+- g.[^23] le Service de médiation de l’armée.
 
-###### Art. 6a[^23]
+###### Art. 6a[^24]
 
 ## Section 2 ...
 
-###### Art. 7[^24]
+###### Art. 7[^25]
 
-## Section 3[^25] Renseignement civil
+## Section 3[^26] Renseignement civil
 
-###### Art. 8[^26] Service de renseignement de la Confédération
+###### Art. 8[^27] Service de renseignement de la Confédération
 
-<sup>1</sup> Le Service de renseignement de la Confédération (SRC) accomplit des tâches selon l’art. 1 de la loi fédérale du 3 octobre 2008 sur le renseignement civil (LFRC)[^27] et selon l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^28].
+<sup>1</sup> Le Service de renseignement de la Confédération (SRC) accomplit des tâches selon l’art. 1 de la loi fédérale du 3 octobre 2008 sur le renseignement civil (LFRC)[^28] et selon l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^29].
 
 <sup>2</sup> Le SRC garantit le service de renseignement intérieur et extérieur conformément aux dispositions légales et aux prescriptions du département.
 
@@ -131,12 +132,12 @@ Pour atteindre ces objectifs, il exerce les fonctions suivantes:
 - b. il appréhende des tâches en vue de garantir la sécurité intérieure;
 - c. il gère le Centre fédéral de situation et veille ainsi à établir une appréciation et une présentation globale de la menace;
 - d. il gère les offices centraux Atome et Matériel de guerre et le service d’information sur le contrôle des biens;
-- e.[^29] il gère le centre de situation et d’analyse de la Centrale d’enregistrement et d’analyse pour la sûreté de l’information MELANI, utilisée à des fins de renseignement;
+- e.[^30] il gère le centre de situation et d’analyse de la Centrale d’enregistrement et d’analyse pour la sûreté de l’information MELANI, utilisée à des fins de renseignement;
 - f. il veille à établir des présentations de la situation en matière de sécurité et à énoncer le bilan de la situation du renseignement dans les événements d’envergure intercantonale, nationale et internationale;
 
 <sup>5</sup> Il est subordonné en qualité d’office fédéral au chef du département.
 
-###### Art. 8a[^30]
+###### Art. 8a[^31]
 
 ## Section 4 Office de l’auditeur en chef
 
@@ -186,7 +187,7 @@ Pour atteindre ces objectifs, il assume les tâches suivantes:
 - e. il dirige la planification militaire globale;
 - f. il confie des mandats au groupement armasuisse.
 
-###### Art. 11[^31] Unités administratives subordonnées et leurs fonctions
+###### Art. 11[^32] Unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés au Groupement Défense avec les fonctions suivantes:
 
@@ -219,9 +220,9 @@ Sont subordonnés au Groupement Défense avec les fonctions suivantes:
   - 3. il est responsable de la gestion de l’engagement et de la carrière, ainsi que de l’instruction des officiers de carrière et des sous-officiers de carrière de l’armée,
   - 4. il édicte des directives dans le domaine Personnel de l’armée concernant les militaires astreints au service.
 
-###### Art. 11a[^32]
+###### Art. 11a[^33]
 
-###### Art. 11b[^33] Médecin en chef de l’armée
+###### Art. 11b[^34] Médecin en chef de l’armée
 
 <sup>1</sup>
 
@@ -236,7 +237,7 @@ Le médecin en chef de l’armée est chargé de surveiller:
 
 <sup>4</sup> Il est responsable de l’appréciation de l’état de santé des officiers généraux ainsi que d’autres personnes, dans la mesure où une telle appréciation est prescrite ou prévue.
 
-## Section 6[^34] Office fédéral de l’armement
+## Section 6[^35] Office fédéral de l’armement
 
 ###### Art. 12 Objectif et tâches
 
@@ -244,7 +245,7 @@ Le médecin en chef de l’armée est chargé de surveiller:
 
 <sup>2</sup>
 
-Pour poursuivre cet objectif en tant que service d’achat central au sens de l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale (Org-OMP)[^35], armasuisse accomplit les tâches suivantes:
+Pour poursuivre cet objectif en tant que service d’achat central au sens de l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale (Org-OMP)[^36], armasuisse accomplit les tâches suivantes:
 
 - a. il appuie l’armée et le DDPS lors de la planification de systèmes et de matériel;
 - b. il assure l’évaluation préliminaire, l’évaluation, la première acquisition, l’acquisition subséquente et l’introduction de systèmes techniques complexes des secteurs de la défense et de la sécurité;
@@ -264,17 +265,17 @@ L’unité administrative armasuisse Sciences et technologie accomplit les tâch
 
 b. elle teste et évalue l’aptitude à l’engagement, l’adéquation de la fonction et des effets ainsi que les exigences en matière de sécurité des systèmes actuels et futurs dans les secteurs de la défense et de la sécurité.
 
-<sup>3</sup> L’unité administrative armasuisse Immobilier assume le rôle des services de la construction et des immeubles pour le portefeuille immobilier du DDPS selon l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^36].
+<sup>3</sup> L’unité administrative armasuisse Immobilier assume le rôle des services de la construction et des immeubles pour le portefeuille immobilier du DDPS selon l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^37].
 
-## Section 6a Office fédéral de topographie[^37]
+## Section 6a Office fédéral de topographie[^38]
 
-###### Art. 13[^38] Unités administratives subordonnées et leurs fonctions
+###### Art. 13[^39] Unités administratives subordonnées et leurs fonctions
 
 <sup>1</sup> Conformément aux directives politiques, l’Office fédéral de topographie (swisstopo) est le centre de compétences national de la Confédération suisse pour la description, la représentation et l’archivage de géodonnées à référence spatiale (géoinformation).
 
 <sup>2</sup>
 
-Pour poursuivre les objectifs fixés dans la loi du 5 octobre 2007 sur la géoinformation (LGéo)[^39], swisstopo assume notamment les tâches suivantes:
+Pour poursuivre les objectifs fixés dans la loi du 5 octobre 2007 sur la géoinformation (LGéo)[^40], swisstopo assume notamment les tâches suivantes:
 
 - a. il organise une mensuration tridimensionnelle nationale moderne fournissant des données ayant l’actualité et la qualité requises;
 - b. il fournit des produits et services géodésiques, topographiques, cartographiques et géologiques adaptés aux besoins des clients civils et militaires;
@@ -287,7 +288,7 @@ Pour poursuivre les objectifs fixés dans la loi du 5 octobre 2007 sur la géoin
 
 ## Section 7 Office fédéral de la protection de la population
 
-###### Art. 14[^40]
+###### Art. 14[^41]
 
 <sup>1</sup>
 
@@ -311,7 +312,7 @@ Pour atteindre ces objectifs, il assume les tâches suivantes:
 
 ## Section 8 Office fédéral du sport
 
-###### Art. 15[^41]
+###### Art. 15[^42]
 
 <sup>1</sup> L’Office fédéral du sport est le centre de compétences de la Confédération en matière de sport. Il encourage, conformément aux directives politiques, le développement durable du sport et de l’activité physique en tant qu’éléments des capacités physiques, de la santé, de la formation, de l’intégration sociale et de la cohésion sociale.
 
@@ -342,7 +343,7 @@ Le DDPS édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
 
 ###### Art. 17 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de la défense, de la protection de la population et des sports[^42] est abrogée.
+<sup>1</sup> L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de la défense, de la protection de la population et des sports[^43] est abrogée.
 
 <sup>2</sup> La modification du droit actuel figure dans l’annexe.
 
@@ -356,7 +357,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^43]
+...[^44]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -380,24 +381,25 @@ Annexe
 [^20]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 16 août 2017 sur la surveillance des activités de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4231).
 [^21]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6549).
 [^22]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6549).
-[^23]: Introduit par le ch. I de l’O du 12 déc. 2008 (RO 2008 6405). Abrogé par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5965).
-[^24]: Abrogée par le ch. I de l’O du 24 juin 2009, avec effet au 1er juil. 2009 (RO 2009 3131).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6401).
-[^26]: Nouvelle teneur selon le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^27]: [RO 2009 6565, 2012 3745 annexe ch. I 5525, 2014 3223]. Voir actuellement la LF du 25 septembre 2015 sur le renseignement (LRens) (RS 121).
-[^28]: [RO 2009 6937, 2010 3865, 2012 3767 5527 art. 15 ch. 2 6731 annexe ch. 1, 2013 3041 ch. I 2, 2014 3231 art. 46, 2016 2577 annexe ch. II 1, 2017 707. RO 2017 4151 annexe 4 ch. I 2]. Voir actuellement l’O du 16 août 2017 sur le Service de renseignement (RS 121.1).
-[^29]: RO 2011 3249
-[^30]: Abrogé par le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, avec effet au 1er janv. 2010 (RO 2009 6937).
-[^31]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 de l’O du 29 mars 2017 sur les structures de l’armée, en vigueur depuis le 1er janv. 2018 (RO 2017 2307).
-[^32]: Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1785).
-[^33]: Introduit par le ch. I de l’annexe 2 à l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6493).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
-[^35]: RS 172.056.15
-[^36]: RS 172.010.21
-[^37]: Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
-[^39]: RS 510.62
-[^40]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
-[^41]: Nouvelle teneur selon l’art. 82 ch. 2 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
-[^42]: [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 app. 2 ch. 1 1453, 2003 237]
-[^43]: La mod. peut être consultée au RO 2003 1808.
+[^23]: Introduite par le ch. II de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
+[^24]: Introduit par le ch. I de l’O du 12 déc. 2008 (RO 2008 6405). Abrogé par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5965).
+[^25]: Abrogée par le ch. I de l’O du 24 juin 2009, avec effet au 1er juil. 2009 (RO 2009 3131).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6401).
+[^27]: Nouvelle teneur selon le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^28]: [RO 2009 6565, 2012 3745 annexe ch. I 5525, 2014 3223]. Voir actuellement la LF du 25 septembre 2015 sur le renseignement (LRens) (RS 121).
+[^29]: [RO 2009 6937, 2010 3865, 2012 3767 5527 art. 15 ch. 2 6731 annexe ch. 1, 2013 3041 ch. I 2, 2014 3231 art. 46, 2016 2577 annexe ch. II 1, 2017 707. RO 2017 4151 annexe 4 ch. I 2]. Voir actuellement l’O du 16 août 2017 sur le Service de renseignement (RS 121.1).
+[^30]: RO 2011 3249
+[^31]: Abrogé par le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, avec effet au 1er janv. 2010 (RO 2009 6937).
+[^32]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 de l’O du 29 mars 2017 sur les structures de l’armée, en vigueur depuis le 1er janv. 2018 (RO 2017 2307).
+[^33]: Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1785).
+[^34]: Introduit par le ch. I de l’annexe 2 à l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6493).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
+[^36]: RS 172.056.15
+[^37]: RS 172.010.21
+[^38]: Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 423).
+[^40]: RS 510.62
+[^41]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 11 nov. 2020 sur la protection de la population, en vigueur depuis le 1er janv. 2021 (RO 2020 5087).
+[^42]: Nouvelle teneur selon l’art. 82 ch. 2 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+[^43]: [RO 2000 330, 2001 124 art. 12 al. 1, 2002 723 app. 2 ch. 1 1453, 2003 237]
+[^44]: La mod. peut être consultée au RO 2003 1808.
