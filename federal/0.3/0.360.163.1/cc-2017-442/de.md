@@ -4,8 +4,8 @@ sr: "0.360.163.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/442"
 title: "Vertrag vom 4. Juni 2012 zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20170701/de/xml/fedlex-data-admin-ch-eli-cc-2017-442-20170701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/442/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-442-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2017** 3753; BBl **2013**755
 
 Originaltext
 
-Vertrag<br>zwischen der Schweizerischen Eidgenossenschaft,<br>der Republik Österreich und dem Fürstentum Liechtenstein über <br>die grenzüberschreitende polizeiliche Zusammenarbeit
+Vertrag<br>zwischen der Schweizerischen Eidgenossenschaft, <br>der Republik Österreich und dem Fürstentum Liechtenstein über <br>die grenzüberschreitende polizeiliche Zusammenarbeit
 
 Abgeschlossen am 4. Juni 2012
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 9. September 2014
 
 In Kraft getreten am 1. Juli 2017
 
-(Stand am 1. Juli 2017)
+(Stand am 1. Januar 2022)
 
 Die Schweizerische Eidgenossenschaft, <br>die Republik Österreich <br>und <br>das Fürstentum Liechtenstein,
 
@@ -73,7 +73,7 @@ auf Seiten der Republik Österreich:
 
 auf Seiten der Schweizerischen Eidgenossenschaft:
 
-- – Das Bundesamt für Polizei, die Eidgenössische Zollverwaltung, inkl. das Grenzwachtkorps und die Polizei- und Fremdenpolizeibehörden der Kantone sowie das Bundesamt für Migration nach Massgabe der innerstaatlichen Kompetenzordnung (nachstehend: Sicherheitsbehörden);
+- – Das Bundesamt für Polizei, die Eidgenössische Zollverwaltung[^10], inkl. das Grenzwachtkorps und die Polizei- und Fremdenpolizeibehörden der Kantone sowie das Bundesamt für Migration nach Massgabe der innerstaatlichen Kompetenzordnung (nachstehend: Sicherheitsbehörden);
 
 auf Seiten des Fürstentums Liechtenstein:
 
@@ -469,7 +469,7 @@ Die Unterrichtung erfolgt:
 - – in der Schweizerischen Eidgenossenschaft: an die Kantonspolizei St. Gallen oder die Kantonspolizei Graubünden;
 - – im Fürstentum Liechtenstein: an die Landespolizei.
 
-###### Art. 22 Unterstellung von Beamten zum Zwecke der Regelung und<br>Sicherung des Verkehrs
+###### Art. 22 Unterstellung von Beamten zum Zwecke der Regelung und <br>Sicherung des Verkehrs
 
 <sup>1</sup> Zur Gewährleistung der Sicherheit und Flüssigkeit des Strassenverkehrs dürfen bei Ereignissen nach Artikel 24 Beamte eines Vertragsstaates den zuständigen Behörden des anderen Vertragsstaates auf dessen Hoheitsgebiet zur Regelung und Sicherung des Verkehrs unterstellt werden. Sie können dabei mit der Wahrnehmung von Vollzugsaufgaben, einschliesslich hoheitlicher Befugnisse, betraut werden.
 
@@ -481,7 +481,7 @@ Die Unterrichtung erfolgt:
 
 Die zuständigen Sicherheitsbehörden der Vertragsstaaten beteiligen sich jeweils auf ihrem Hoheitsgebiet an grenzüberschreitenden Fahndungsaktionen, wie zum Beispiel Ringalarmfahndungen nach flüchtigen Straftätern. In Fällen von überregionaler Bedeutung sind die nationalen Zentralstellen zu beteiligen.
 
-###### Art. 24 Hilfeleistung bei Grossereignissen, Katastrophen und<br>schweren Unglücksfällen
+###### Art. 24 Hilfeleistung bei Grossereignissen, Katastrophen und <br>schweren Unglücksfällen
 
 Die zuständigen Sicherheitsbehörden der Vertragsstaaten unterstützen einander im Rahmen des nationalen Rechts bei Massenveranstaltungen und ähnlichen Grossereignissen, sowie bei Katastrophen und schweren Unglücksfällen, indem sie:
 
@@ -551,7 +551,7 @@ Die zuständigen Behörden der Vertragsstaaten unterstützen einander unter Ber�
 
 <sup>2</sup> Für die Beförderung der Personen von der Staatsgrenze zum Übergabeort auf dem Hoheitsgebiet des anderen Vertragsstaates oder vom Übergabeort auf dem Hoheitsgebiet des anderen Vertragsstaates bis zur Staatsgrenze gilt Artikel 29 Absätze 2–6 sinngemäss.
 
-###### Art. 31 Grenzüberschreitende Massnahmen im Eisenbahn- und<br>Schiffsverkehr
+###### Art. 31 Grenzüberschreitende Massnahmen im Eisenbahn- und <br>Schiffsverkehr
 
 <sup>1</sup> Im grenzüberschreitenden öffentlichen Eisenbahnverkehr sind Beamte der Sicherheitsbehörden befugt, zum Zwecke der Aufrechterhaltung der öffentlichen Sicherheit und Ordnung eine auf dem eigenen Hoheitsgebiet in einem Reisezug begonnene Amtshandlung bis zum ersten fahrplanmässigen Halt auf dem Hoheitsgebiet eines anderen Vertragsstaates nach ihrem nationalen Recht fortzuführen.
 
@@ -625,14 +625,14 @@ Die Beamten der Vertragsstaaten bleiben in Bezug auf ihr Dienst- oder Anstellung
 
 Die Beamten, die nach diesem Vertrag auf dem Hoheitsgebiet eines anderen Vertragsstaates tätig werden, sind in Bezug auf Straftaten, die sie begehen oder die ihnen gegenüber begangen werden, den Beamten des Vertragsstaates gleichgestellt, auf dessen Hoheitsgebiet sie tätig werden.
 
-# Kapitel VI: Zusammenarbeit zur Verfolgung von Zuwiderhandlungen<br>gegen Vorschriften des Strassenverkehrs
+# Kapitel VI: Zusammenarbeit zur Verfolgung von Zuwiderhandlungen <br>gegen Vorschriften des Strassenverkehrs
 
 ###### Art. 39 Begriffsbestimmungen
 
 Als Zuwiderhandlungen gegen Vorschriften des Strassenverkehrs gelten:
 
 - – für die Republik Österreich: Zuwiderhandlungen gegen strassenpolizeiliche und kraftfahrrechtliche Vorschriften;
-- – für die Schweizerische Eidgenossenschaft: Zuwiderhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958[^10] und die entsprechenden Ausführungsbestimmungen;
+- – für die Schweizerische Eidgenossenschaft: Zuwiderhandlungen gegen das Strassenverkehrsgesetz vom 19. Dezember 1958[^11] und die entsprechenden Ausführungsbestimmungen;
 - – für das Fürstentum Liechtenstein: Zuwiderhandlungen gegen Vorschriften des Strassenverkehrs einschliesslich der Verstösse gegen Vorschriften über Lenk- und Ruhezeiten und des Gefahrgutrechts.
 
 ###### Art. 40 Halterausforschungen und Lenkerermittlungen
@@ -685,7 +685,7 @@ Vollstreckungshilfe wird nicht gewährt bei:
 - a) einem Entscheid, der eine Freiheitsstrafe als Hauptstrafe vorsieht; und
 - b) Zuwiderhandlungen gegen Strassenverkehrsvorschriften, die mit Straftaten zusammentreffen, die sich nicht nur auf den Bereich des Strassenverkehrs beziehen, es sei denn, die Zuwiderhandlungen gegen die Strassenverkehrsvorschriften werden gesondert oder ausschliesslich verfolgt.
 
-###### Art. 43 Ablehnungsgründe, Mitteilungspflicht, Umfang und<br>Beendigung der Vollstreckung
+###### Art. 43 Ablehnungsgründe, Mitteilungspflicht, Umfang und <br>Beendigung der Vollstreckung
 
 <sup>1</sup>
 
@@ -810,11 +810,11 @@ Der Verkehr zwischen den zuständigen Behörden der Vertragsstaaten nach diesem 
 
 <sup>1</sup> Dieser Vertrag bedarf der Ratifikation. Die Ratifikationsurkunden werden bei der Regierung der Republik Österreich (Depositar) hinterlegt, welche die Hinterlegung den Regierungen der anderen Vertragsstaaten notifiziert. Der Vertrag tritt am ersten Tag des zweiten Monats in Kraft, der auf den Monat folgt, in dem die letzte Ratifikationsurkunde beim Depositar hinterlegt wurde.
 
-<sup>2</sup> Mit Inkrafttreten dieses Vertrags tritt der Vertrag vom 27. April 1999[^11] zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende Zusammenarbeit der Sicherheits- und Zollbehörden ausser Kraft.
+<sup>2</sup> Mit Inkrafttreten dieses Vertrags tritt der Vertrag vom 27. April 1999[^12] zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende Zusammenarbeit der Sicherheits- und Zollbehörden ausser Kraft.
 
 <sup>3</sup> Der Vertrag wird auf unbestimmte Zeit geschlossen. Er kann von jedem Vertragsstaat durch eine an den Depositar gerichtete Notifikation jederzeit gekündigt werden. Die Kündigung wird den anderen Vertragsstaaten unverzüglich notifiziert. Der Vertrag tritt sechs Monate, nachdem die Kündigung beim Depositär eingetroffen ist, gegenüber dem kündigenden Vertragsstaat ausser Kraft.
 
-<sup>4</sup> Die Registrierung des Vertrages beim Generalsekretariat der Vereinten Nationen nach Artikel 102 der Charta der Vereinten Nationen[^12] wird von der österreichischen Seite wahrgenommen.
+<sup>4</sup> Die Registrierung des Vertrages beim Generalsekretariat der Vereinten Nationen nach Artikel 102 der Charta der Vereinten Nationen[^13] wird von der österreichischen Seite wahrgenommen.
 
 Geschehen zu Vaduz, am 4. Juni 2012, in drei Urschriften in deutscher Sprache.
 
@@ -858,6 +858,7 @@ Als für die Umsetzung von Kapitel VI zuständigen Behörden im Sinne von Artike
 [^7]: SR 0.632.401.02
 [^8]: SR 0.351.926.81
 [^9]: SR 0.631.112.514
-[^10]: SR 741.01
-[^11]: [AS 2002 2732]
-[^12]: SR 0.120
+[^10]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^11]: SR 741.01
+[^12]: [AS 2002 2732]
+[^13]: SR 0.120
