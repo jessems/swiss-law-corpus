@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordonnance du 14 octobre 2009 sur l'imposition du tabac (OITab)"
 short: "OITab"
 lang: "fr"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20150501/fr/xml/fedlex-data-admin-ch-eli-cc-2009-677-20150501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-677-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’imposition du tabac
 
 (OITab)
 
-du 14 octobre 2009 (Etat le 1<sup>er</sup> mai 2015)
+du 14 octobre 2009 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -37,7 +37,7 @@ Sont réputés matières brutes:
 
 ###### Art. 2 Tabacs manufacturés (art. 1, al. 2, LTab)
 
-<sup>1</sup> Sont réputés tabacs manufacturés les produits mentionnés au tarif des douanes sous les numéros[^2] 2402.1000/9000, 2403.1100/1900, 2403.9910 et 2403.9990.[^3]
+<sup>1</sup> Sont réputés tabacs manufacturés les produits mentionnés au tarif des douanes sous les numéros[^2] 2402.1000/9000, 2403.1100/1900, 2403.9910, 2403.9990 et 2404.1100.[^3]
 
 <sup>2</sup> Sont notamment réputés cigares les bouts tournés, bouts, cigarillos, plumes, toscani et virginies, dont l’intérieur se compose en tout ou en partie de tabac avec ou sans sous-cape, et qui sont pourvus d’une couverture en tabac naturel ou homogénéisé, à moins que ces produits ne soient réputés cigarettes au sens de l’al. 3.
 
@@ -151,7 +151,7 @@ La déclaration en douane d’exportation des tabacs manufacturés pour lesquels
 
 La personne assujettie doit demander le remboursement de l’impôt fondé sur l’art. 24, al. 1, LTab à la Direction générale des douanes, sur formulaire officiel, dans les délais suivants:
 
-- a.[^8] tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1<sup>bis</sup>, de la loi du 18 mars 2005 sur les douanes[^9] sous surveillance douanière et via les bureaux de douane désignés par l’administration des douanes: une année à compter de la taxation à l’exportation;
+- a.[^8] tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1<sup>bis</sup>, de la loi du 18 mars 2005 sur les douanes[^9] sous surveillance douanière et via les bureaux de douane désignés par l’Office fédéral de la douane et de la sécurité des frontières[^10] : une année à compter de la taxation à l’exportation;
 - b. tabacs manufacturés qui se trouvent encore chez le fabricant ou l’importateur ou que le fabricant, l’importateur ou l’exploitant retire du marché: délai de deux ans à compter du paiement de l’impôt;
 - c. tabacs manufacturés qui ont été manifestement détruits ou rendus inutilisables, par force majeure ou fortuitement: 30 jours à compter de la constatation du dégât.
 
@@ -260,10 +260,10 @@ L’autorisation d’exploiter un entrepôt fiscal agréé s’éteint:
 
 ###### Art. 21 Devoirs de l’exploitant (art. 26a, al. 2, LTab)
 
-L’exploitant doit mettre gratuitement à disposition de l’administration des douanes:
+L’exploitant doit mettre gratuitement à disposition de l’Office fédéral de la douane et de la sécurité des frontières:
 
 - a. les locaux et installations nécessaires à la surveillance, avec les équipements nécessaires (chauffage, éclairage et eau courante);
-- b. le personnel apte nécessaire au soutien de l’administration des douanes.
+- b. le personnel apte nécessaire au soutien de l’Office fédéral de la douane et de la sécurité des frontières.
 
 ###### Art. 22 Bulletin d’accompagnement (art. 26e LTab)
 
@@ -335,11 +335,11 @@ La procédure prend fin:
 
 <sup>2</sup> La Direction générale des douanes peut en plus imposer cette obligation d’annoncer à l’entreposeur.
 
-###### Art. 29[^10] Entrepôts douaniers ouverts (art. 16, al. 4, LTab)
+###### Art. 29[^11] Entrepôts douaniers ouverts (art. 16, al. 4, LTab)
 
 <sup>1</sup> Quiconque souhaite traiter ou gérer des tabacs manufacturés dans un entrepôt douanier ouvert doit l’annoncer préalablement par écrit à la Direction générale des douanes.
 
-<sup>2</sup> L’entreposeur ou l’entrepositaire doit tenir un inventaire des tabacs manufacturés placés dans un entrepôt douanier ouvert. Cet inventaire est régi par l’art. 184 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^11]. Dans le cas particulier, l’administration des douanes peut exiger que des indications supplémentaires y soient enregistrées si cela est nécessaire au contrôle des marchandises entreposées.
+<sup>2</sup> L’entreposeur ou l’entrepositaire doit tenir un inventaire des tabacs manufacturés placés dans un entrepôt douanier ouvert. Cet inventaire est régi par l’art. 184 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^12]. Dans le cas particulier, l’Office fédéral de la douane et de la sécurité des frontières peut exiger que des indications supplémentaires y soient enregistrées si cela est nécessaire au contrôle des marchandises entreposées.
 
 ###### Art. 30 Traitements non admis pour les tabacs manufacturés (art. 16, al. 4, LTab)
 
@@ -423,37 +423,37 @@ A l’issue de l’année de récolte, la SOTA envoie à la Direction générale
 
 ###### Art. 39 Statistiques
 
-<sup>1</sup> L’administration des douanes peut utiliser les données relatives aux tabacs manufacturés imposés à des fins statistiques. Elle respecte les exigences de la protection des données.
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières peut utiliser les données relatives aux tabacs manufacturés imposés à des fins statistiques. Elle respecte les exigences de la protection des données.
 
 <sup>2</sup> Elle peut publier les statistiques.
 
 ###### Art. 40 Emoluments
 
-La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^12].
+La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^13].
 
 ###### Art. 41 Exceptions à la perception de l’intérêt moratoire (art. 20, al. 3, LTab)
 
 <sup>1</sup> Le Département fédéral des finances fixe le montant jusqu’à concurrence duquel aucun intérêt moratoire n’est perçu.
 
-<sup>2</sup> Sur demande, l’administration des douanes peut renoncer à percevoir l’intérêt moratoire dans les cas où le paiement ne serait pas raisonnablement exigible de la part du fabricant.
+<sup>2</sup> Sur demande, l’Office fédéral de la douane et de la sécurité des frontières peut renoncer à percevoir l’intérêt moratoire dans les cas où le paiement ne serait pas raisonnablement exigible de la part du fabricant.
 
 # Section 9 Commission de perception
 
 ###### Art. 42 (art. 48 LTab)
 
-Pour son travail, l’administration des douanes est indemnisée à raison de 2,5 % des recettes globales (rendement brut).
+Pour son travail, l’Office fédéral de la douane et de la sécurité des frontières est indemnisée à raison de 2,5 % des recettes globales (rendement brut).
 
 # Section 10 Dispositions finales
 
 ###### Art. 43 Abrogation du droit en vigueur
 
-L’ordonnance du 15 décembre 1969 sur l’imposition du tabac[^13] est abrogée.
+L’ordonnance du 15 décembre 1969 sur l’imposition du tabac[^14] est abrogée.
 
 ###### Art. 44 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^14]
+…[^15]
 
 ###### Art. 45 Dispositions transitoires (art. 11, al. 3, LTab)
 
@@ -467,15 +467,16 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
 
 [^1]: RS 641.31
 [^2]: RS 632.10 annexe. Selon l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le texte peut être consulté sur Internet à l’adresse www.ezv.admin.ch. Les mod. sont également reprises dans le tarif douanier, qui peut être consulté sur Internet à l’adresse www.tares.ch.
-[^3]: Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+[^3]: Nouvelle teneur selon l’annexe 3 ch. 12 de l’O du 30 juin 2021 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2022 (RO 2021 445).
 [^4]: Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1249).
 [^5]: Introduit par le ch. I de lֹ’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477)
 [^6]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1751).
 [^9]: RS 631.0
-[^10]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
-[^11]: RS 631.01
-[^12]: RS 631.035
-[^13]: [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
-[^14]: Les mod. peuvent être consultées au RO 2009 5577.
+[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022. Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
+[^12]: RS 631.01
+[^13]: RS 631.035
+[^14]: [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
+[^15]: Les mod. peuvent être consultées au RO 2009 5577.

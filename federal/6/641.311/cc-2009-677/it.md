@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordinanza del 14 ottobre 2009 sull'imposizione del tabacco (OImT)"
 short: "OImT"
 lang: "it"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20150501/it/xml/fedlex-data-admin-ch-eli-cc-2009-677-20150501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-677-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposizione del tabacco
 
 (OImT)
 
-del 14 ottobre 2009 (Stato 1° maggio 2015)
+del 14 ottobre 2009 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -37,7 +37,7 @@ Sono considerati materiale greggio:
 
 ###### Art. 2 Tabacchi manufatti (art. 1 cpv. 2 LImT)
 
-<sup>1</sup> Per «tabacchi manufatti» s’intendono i prodotti menzionati alle voci[^2] 2402.1000/9000, 2403.1100/1900, 2403.9910 e 2403.9990 della tariffa doganale.[^3]
+<sup>1</sup> Per «tabacchi manufatti» s’intendono i prodotti menzionati alle voci[^2] 2402.1000/9000, 2403.1100/1900, 2403.9910, 2403.9990 e 2404.1100 della tariffa doganale.[^3]
 
 <sup>2</sup> Per «sigari» s’intendono i sigari Avana, i sigari spuntati, i cigarillos, i sigari a penna, i Toscani e i Virginia, costituiti interamente o in parte da un ripieno di tabacco, con o senza sottofascia e con fascia esterna composta da foglie di tabacco naturale o omogeneizzato, a condizione che tali prodotti non siano considerati sigarette ai sensi del capoverso 3.
 
@@ -151,7 +151,7 @@ La dichiarazione d’esportazione per tabacchi manufatti, per i quali viene rich
 
 Il contribuente deve presentare le domande di rimborso dell’imposta conformemente all’articolo 24 capoverso 1 LImT alla Direzione generale delle dogane utilizzando il modulo ufficiale e rispettando i seguenti termini:
 
-- a.[^8] per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1<sup>bis</sup> della legge del 18 marzo 2005[^9] sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Amministrazione delle dogane, entro un anno dall’imposizione all’esportazione;
+- a.[^8] per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1<sup>bis</sup> della legge del 18 marzo 2005[^9] sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^10], entro un anno dall’imposizione all’esportazione;
 - b. per i tabacchi manufatti rimasti presso il fabbricante o l’importatore oppure ritirati dal mercato dal fabbricante, dall’importatore o dal gestore di un deposito fiscale autorizzato, entro due anni dal versamento dell’imposta;
 - c. per i tabacchi manufatti per i quali è provato che sono stati distrutti o resi inutilizzabili, accidentalmente o per forza maggiore, nell’azienda del fabbricante o dell’importatore, entro 30 giorni dalla determinazione del danno.
 
@@ -260,10 +260,10 @@ L’autorizzazione per un deposito fiscale autorizzato si estingue con:
 
 ###### Art. 21 Obblighi del gestore (art. 26a cpv. 2 LImT)
 
-Il gestore deve mettere gratuitamente a disposizione dell’Amministrazione delle dogane:
+Il gestore deve mettere gratuitamente a disposizione dell’UDSC:
 
 - a. i locali e gli impianti per l’esecuzione della vigilanza e le infrastrutture necessarie (riscaldamento, illuminazione e acqua corrente);
-- b. il personale idoneo necessario per la cooperazione con l’Amministrazione delle dogane.
+- b. il personale idoneo necessario per la cooperazione con l’UDSC.
 
 ###### Art. 22 Bollettino di scorta (art. 26e LImT)
 
@@ -335,11 +335,11 @@ La procedura termina:
 
 <sup>2</sup> La Direzione generale delle dogane può inoltre imporre l’obbligo di notifica anche al depositario.
 
-###### Art. 29[^10] Depositi doganali aperti (art. 16 cpv. 4 LImT)
+###### Art. 29[^11] Depositi doganali aperti (art. 16 cpv. 4 LImT)
 
 <sup>1</sup> La lavorazione e la gestione di tabacchi manufatti in un deposito doganale aperto devono essere previamente notificate per scritto alla Direzione generale delle dogane.
 
-<sup>2</sup> Il depositario o il depositante deve tenere un inventario dei tabacchi manufatti che si trovano in un deposito doganale aperto. Questo inventario si fonda sull’articolo 184 dell’ordinanza del 1° novembre 2006[^11] sulle dogane. In singoli casi l’Amministrazione delle dogane può esigere il rilevamento di ulteriori indicazioni, se necessario per il controllo della merce immagazzinata..
+<sup>2</sup> Il depositario o il depositante deve tenere un inventario dei tabacchi manufatti che si trovano in un deposito doganale aperto. Questo inventario si fonda sull’articolo 184 dell’ordinanza del 1° novembre 2006[^12] sulle dogane. In singoli casi l’UDSC può esigere il rilevamento di ulteriori indicazioni, se necessario per il controllo della merce immagazzinata..
 
 ###### Art. 30 Trattamenti non ammessi di tabacchi manufatti (art. 16 cpv. 4 LImT)
 
@@ -423,35 +423,35 @@ Al termine dell’annata di raccolta, la SOTA deve trasmettere alla Direzione ge
 
 ###### Art. 39 Statistiche
 
-<sup>1</sup> L’Amministrazione delle dogane può utilizzare a scopi statistici le indicazioni relative ai tabacchi manufatti imposti. Essa tiene conto delle esigenze in materia di protezione dei dati.
+<sup>1</sup> L’UDSC può utilizzare a scopi statistici le indicazioni relative ai tabacchi manufatti imposti. Essa tiene conto delle esigenze in materia di protezione dei dati.
 
 <sup>2</sup> Essa può pubblicare le statistiche.
 
 ###### Art. 40 Emolumenti
 
-La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 2007[^12] sugli emolumenti dell’Amministrazione federale delle dogane.
+La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 2007[^13] sugli emolumenti dell’UDSC.
 
 ###### Art. 41 Eccezioni all’obbligo di pagamento dell’interesse di mora (art. 20 cpv. 3 LImT)
 
 <sup>1</sup> Il Dipartimento federale delle finanze fissa l’importo fino al quale non è riscosso alcun interesse di mora.
 
-<sup>2</sup> Su richiesta, l’Amministrazione delle dogane può rinunciare alla riscossione dell’interesse di mora se per il fabbricante il pagamento è insostenibile.
+<sup>2</sup> Su richiesta, l’UDSC può rinunciare alla riscossione dell’interesse di mora se per il fabbricante il pagamento è insostenibile.
 
 # Sezione 9: Provvigione di riscossione
 
 ###### Art. 42 (art. 48 LImT)
 
-Per le proprie spese l’Amministrazione delle dogane riceve un’indennità pari al 2,5 per cento delle entrate totali (ricavi lordi).
+Per le proprie spese l’UDSC riceve un’indennità pari al 2,5 per cento delle entrate totali (ricavi lordi).
 
 # Sezione 10: Disposizioni finali
 
 ###### Art. 43 Abrogazione del diritto vigente
 
-L’ordinanza del 15 dicembre 1969[^13] sull’imposizione del tabacco è abrogata.
+L’ordinanza del 15 dicembre 1969[^14] sull’imposizione del tabacco è abrogata.
 
 ###### Art. 44 Modifica del diritto vigente
 
-...[^14]
+...[^15]
 
 ###### Art. 45 Disposizioni transitorie (art. 11 cpv. 3 LImT)
 
@@ -465,15 +465,16 @@ La presente ordinanza entra in vigore il 1° gennaio 2010.
 
 [^1]: RS 641.31
 [^2]: RS 632.10, all. Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue mod. non sono pubblicate nella RU. Il testo può essere consultato su Internet all’indirizzo www.dogana.admin.ch Le mod. saranno parimenti riprese nella tariffa doganale, consultabile su Internet all’indirizzo www.tares.ch
-[^3]: Nuovo testo giusta il n. 12 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+[^3]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
 [^4]: Introdotto dal n. I dell’O del 29 apr. 2015, in vigore dal 1° mag. 2015 (RU 2015 1249).
 [^5]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1477).
 [^6]: Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2779).
 [^7]: Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1477).
 [^8]: Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011 (RU 2011 1751).
 [^9]: RS 631.0
-[^10]: Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2779).
-[^11]: RS 631.01
-[^12]: RS 631.035
-[^13]: [RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
-[^14]: Le mod. possono essere consultate alla RU 2009 5577.
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022. Di detta mod. è tenuto conto in tutto il testo.
+[^11]: Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2779).
+[^12]: RS 631.01
+[^13]: RS 631.035
+[^14]: [RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
+[^15]: Le mod. possono essere consultate alla RU 2009 5577.
