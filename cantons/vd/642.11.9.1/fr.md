@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/211154/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/223510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 17.12.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 13.12.2022
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -124,7 +124,7 @@ Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
 
 Art. 4
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
 
 1 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est
 
@@ -172,11 +172,15 @@ fixé à :
 
 -
 
-18% (indice 118) pour les périodes fiscales 2015 à 2018.
+18% (indice 118) pour les périodes fiscales 2015 à 2018 ;
 
 -
 
-19% (indice 119) pour les périodes fiscales 2019 à 2021.
+19% (indice 119) pour les périodes fiscales 2019 à 2021 ;
+
+-
+
+20% (indice 120) pour la période fiscale 2022.
 
 3…
 4…
@@ -207,6 +211,7 @@ Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
 18 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
 19 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 20 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
+21 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 1
 2
 
@@ -220,13 +225,14 @@ Art. 6
 
 1er janvier 2001.
 
-Annexes 11, 16, 19, 20
+Annexes 11, 16, 19, 20, 21
 1. Tableau 3a Coefficient communal
 
 Modifié par le règlement du 09.05.2012 entré en vigueur le 01.05.2012
 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
 19 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 20 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
+21 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 11
 16
 
@@ -243,7 +249,7 @@ Aclens
 Agiez
 Aigle
 Allaman
-Apples
+Apples (jusqu’au 31.12.21)
 Arnex-sur-Nyon
 Arnex-sur-Orbe
 Arrissoules (jusqu’au 31.12.2004)
@@ -266,15 +272,15 @@ Bettens
 Bex
 Bière
 Bioley-Magnoux
-Bioley-Orjulaz
-Blonay
+Bioley-Orjulaz (jusqu’au 31.12.21)
+Blonay (jusqu’au 31.12.21)
+Blonay-Saint-Légier
 Bofflens
 Bogis-Bossey
 Bonvillars
 Borex
 Bottens
 Bougy-Villars
-Boulens
 
 0.72
 0.78
@@ -307,89 +313,94 @@ Boulens
 0.78
 0.98
 1.01
+1.01
 0.77
 1.11
 0.85
 1.15
 1.00
 1.01
-0.80
 
+Boulens
 Bourg-en-Lavaux (dès l'an 2012)
-1.01
 Bournens
-0.99
 Boussens
-0.99
 Bremblens
-1.10
 Brenles (jusqu’au 31.12.16)
-0.77
 Bretigny-sur-Morrens
-1.00
 Bretonnières
-0.77
 Buchillon
-1.07
 Bullet
-0.66
 Bursinel
-1.07
 Bursins
-1.07
 Burtigny
-1.07
 Bussigny-près-Lausanne
-1.10
-Bussigny-sur-Oron (jusqu’au 31. 12.11) 0.92
-Bussy-Chardonney
-1.07
+Bussigny-sur-Oron (jusqu’au 31.12.11)
+Bussy-Chardonney(jusqu’au 31.12.21)
 Bussy-sur-Moudon
-0.87
 Carrouge (jusqu’au 31.12.16)
-0.92
 Cerniaz (jusqu’au 31.12.11)
-0.72
 Chabrey (jusqu’au 31.12.11)
-0.80
 Chamblon
-0.84
 Champagne
-0.81
 Champtauroz
-0.72
 Champvent
-0.84
 Chanéaz (jusqu’au 31.12.12)
-0.78
-Chapelle-sur-Moudon (jusqu’au 31 12.12)0.80
+Chapelle-sur-Moudon (jusqu’au 31.12.12)
 Chardonne
-1.03
 Château-d'Oex
-0.74
 Châtillens (jusqu’au 31.12.11)
-0.92
 La Chaux (Cossonay)
-0.91
 Chavannes-de-Bogis
-1.11
 Chavannes-des-Bois
-1.11
 Chavannes-le-Chêne
-0.78
 Chavannes-le-Veyron
-0.91
 Chavannes-près-Renens
-1.06
 Chavannes-sur-Moudon
-0.87
 Chavornay
-0.91
 Chêne-Paquier
+
+0.80
+1.01
+0.99
+0.99
+1.10
+0.77
+1.00
+0.77
+1.07
+0.66
+1.07
+1.07
+1.07
+1.10
+0.92
+1.07
+0.87
+0.92
+0.72
+0.80
+0.84
+0.81
+0.72
+0.84
 0.78
+0.80
+1.03
+0.74
+0.92
+0.91
+1.11
+1.11
+0.78
+0.91
+1.06
+0.87
+0.91
+0.78
+
 Le Chenit
 0.72
-
 Chesalles-sur-Moudon(jusqu’au 31.12.16) 0.77
 Chesalles-sur-Oron (jusqu’au 31.12.11) 0.92
 Cheseaux-Noréaz
@@ -416,7 +427,7 @@ Coinsins
 1.03
 Colombier (jusqu’au 31.12.11)
 0.99
-Combremont-le-Grand(jusqu’au 31.12.11)0.72
+Combremont-le-Grand(jusqu’au 31.12.11) 0.72
 Combremont-le-Petit (jusqu’au 31.12.11) 0.72
 Commugny
 1.11
@@ -434,7 +445,7 @@ Corcelles-près-Concise
 0.85
 Corcelles-près-Payerne
 0.83
-Corcelles-sur-Chavornay(jusqu’au 31 12.16) 0.91
+Corcelles-sur-Chavornay(jusqu’au 31.12.16) 0.91
 Correvon (jusqu’au 31.12.12)
 0.80
 Corseaux
@@ -443,7 +454,7 @@ Corsier-sur-Vevey
 0.99
 Cossonay
 0.95
-Cottens
+Cottens (jusqu’au 31.12.21)
 0.91
 Crans-près-Céligny
 1.11
@@ -465,91 +476,93 @@ Cudrefin
 0.80
 Cugy
 1.03
-Les Cullayes (jusqu’au 31.12.11)
-0.92
 
+Les Cullayes (jusqu’au 31.12.11)
 Cully (jusqu’au 31.12.11)
-0.99
 Curtilles
-0.77
 Daillens
-0.99
 Démoret
-0.78
 Denens
-1.07
 Denezy (jusqu’au 31.12.12)
-0.77
 Denges
-1.10
 Dizy
-0.95
 Dommartin (jusqu’au 31.12.11)
-1.00
 Dompierre
-0.77
 Donatyre (jusqu’au 31.12.06)
-0.79
 Donneloye
-0.78
 Duillier
-1.15
 Dully
-1.07
 Echallens
-0.99
 Echandens
-1.10
 Echichens
-0.99
 Eclagnens (jusqu’au 31.12.11)
-0.98
 Eclépens
-0.95
 Ecoteaux (jusqu’au 31.12.11)
-0.92
 Ecublens
-1.06
 Epalinges
-1.13
 Ependes
-0.79
 Epesses (jusqu’au 31.12.11)
-1.03
 Essert-Pittet (jusqu’au 31.12.16)
-0.79
-Essert-sous-Champvent(jusqu’au 31.12.11) 0.84
-Essertes
-0.92
+Essert-sous-Champvent(jusqu’au 31.12.11)
+Essertes (jusqu’au 31.12.21)
 Essertines-sur-Rolle
-1.07
 Essertines-sur-Yverdon
-0.85
 Etagnières
-0.98
 Etoy
-1.07
 Eysins
-1.15
 Faoug
-0.79
 Féchy
-1.01
 Ferlens (jusqu’au 31.12.16)
-0.92
 Ferreyres
-0.95
 Fey
-0.85
 Fiez
-0.81
 Fontaines-sur-Grandson
-0.81
 Fontanezier (jusqu’au 31.12.11)
+
+0.92
+0.99
+0.77
+0.99
+0.78
+1.07
+0.77
+1.10
+0.95
+1.00
+0.77
+0.79
+0.78
+1.15
+1.07
+0.99
+1.10
+0.99
+0.98
+0.95
+0.92
+1.06
+1.13
+0.79
+1.03
+0.79
+0.84
+0.92
+1.07
 0.85
+0.98
+1.07
+1.15
+0.79
+1.01
+0.92
+0.95
+0.85
+0.81
+0.81
+0.85
+
 Forel (Lavaux)
 1.03
-
 Forel-sur-Lucens (jusqu’au 31.12.16)
 0.77
 Founex
@@ -594,7 +607,9 @@ Grens
 Gressy (jusqu’au 31.12.11)
 0.79
 Gryon
-0,89
+0.89
+Hautemorges
+0.91
 Henniez
 0.72
 Hermenches
@@ -625,11 +640,11 @@ Le Lieu
 0.72
 Lignerolle
 0.78
+
 Lonay
 1.10
 Longirod
 0.98
-
 Lovatens
 0.77
 Lucens
@@ -706,16 +721,16 @@ Morges
 1.05
 Morrens
 1.00
+
 Moudon
 0.82
 Mur (jusqu’au 31.12.11)
 0.80
-
 Mutrux
 0.85
 Naz (jusqu’au 31.12.11)
 0.85
-Neyruz-sur-Moudon (jusqu’au 31.12.12)0.77
+Neyruz-sur-Moudon (jusqu’au 31.12.12) 0.77
 Novalles
 0.81
 Noville
@@ -757,7 +772,7 @@ Pailly
 0.85
 Palézieux (jusqu’au 31.12.11)
 0.83
-Pampigny
+Pampigny (jusqu’au 31.12.21)
 0.88
 Paudex
 1.08
@@ -785,13 +800,9 @@ Pompaples
 0.95
 Pomy
 0.79
-Prahins (jusqu’au 31.12.11)
-0.78
-Prangins
-1.10
-La Praz
-0.77
 
+Prangins
+La Praz
 Premier
 Préverenges
 Prévonloup
@@ -802,7 +813,7 @@ Pully
 Rances
 Renens
 Rennaz
-Reverolle
+Reverolle (jusqu’au 31.12.21)
 Riex (jusqu’au 31.12.11)
 La Rippe
 Rivaz
@@ -824,13 +835,9 @@ Saint-Cergue
 Saint-Cierges (jusqu’au 31.12.12)
 Saint-George
 Saint-Légier-La Chiesaz
-Saint-Livres
-Saint-Oyens
-Saint-Prex
-Saint-Saphorin (Lavaux)
-Saint-Saphorin-sur-Morges
-(jusqu’au 31.12.11)
 
+1.10
+0.77
 0.77
 1.10
 0.77
@@ -863,18 +870,29 @@ Saint-Saphorin-sur-Morges
 0.80
 0.98
 1.01
+
+Saint-Livres
+Saint-Oyens
+Saint-Prex
+Saint-Saphorin (Lavaux)
+Saint-Saphorin-sur-Morges
+
 1.01
 0.98
 1.17
 1.03
 0.99
 
+Prahins (jusqu’au 31.12.11)
+
+(jusqu’au 31.12.11)
+
+0.78
+
+(jusqu’au 31.12.21)
+
 Saint-Sulpice
 Sainte-Croix
-
-1.10
-0.66
-
 La Sarraz
 Sarzens (jusqu’au 31.12.16)
 Sassel (jusqu’au 31.12.11)
@@ -885,7 +903,7 @@ Seigneux (jusqu’au 31.12.11)
 Senarclens
 Sergey
 Servion
-Sévery
+Sévery (jusqu’au 31.12.21)
 Signy-Avenex
 Sottens (jusqu’au 31.12.11)
 Suchy
@@ -913,10 +931,9 @@ Valeyres-sous-Ursins
 Vallamand (jusqu’au 31.12.11)
 Vallorbe
 Le Vaud
-Vaugondry (jusqu’au 31.12.11)
-Vaulion
-Vaux-sur-Morges
 
+1.10
+0.66
 0.97
 0.77
 0.72
@@ -955,70 +972,75 @@ Vaux-sur-Morges
 0.80
 0.73
 1.03
+
+Vaugondry (jusqu’au 31.12.11)
+Vaulion
+Vaux-sur-Morges
+Vevey
+Veytaux
+Vich
+Villars-Bramard(jusqu’au 31.12.11)
+Villars-Burquin (jusqu’au 31.12.11)
+Villars-Epeney
+Villars-le-Comte
+Villars-le-Grand (jusqu’au 31.12.11)
+Villars-le-Terroir
+Villars-Mendraz (jusqu’au 31.12.11)
+Villars-Sainte-Croix
+Villars-sous-Champvent(jusqu’au 31.12.11)
+Villars-sous-Yens
+Villars-Tiercelin(jusqu’au 31.12.11)
+Villarzel
+Villeneuve
+Villette (jusqu’au 31.12.11)
+Vinzel
+Vuarrens
+Vucherens
+Vufflens-la-Ville
+Vufflens-le-Château
+Vugelles-La-Mothe
+Vuibroye (jusqu’au 31.12.11)
+Vuiteboeuf
+Vulliens
+Vullierens
+Vully-les-lacs (dès l'an 2012)
+Yens
+Yverdon-les-Bains
+Yvonand
+Yvorne
+
 0.81
 0.67
 0.99
-
-Vevey
 0.99
-Veytaux
 0.96
-Vich
 1.03
-Villars-Bramard(jusqu’au 31.12.11)
 0.72
-Villars-Burquin (jusqu’au 31.12.11)
 0.81
-Villars-Epeney
 0.78
-Villars-le-Comte
 0.77
-Villars-le-Grand (jusqu’au 31.12.11)
 0.80
-Villars-le-Terroir
 0.98
-Villars-Mendraz (jusqu’au 31.12.11)
 0.80
-Villars-Sainte-Croix
 1.10
-Villars-sous-Champvent(jusqu’au 31.12.11) 0.84
-Villars-sous-Yens
-1.07
-Villars-Tiercelin(jusqu’au 31.12.11)
-1.00
-Villarzel
-0.72
-Villeneuve
-0.94
-Villette (jusqu’au 31.12.11)
-1.03
-Vinzel
-1.07
-Vuarrens
-0.85
-Vucherens
-0.87
-Vufflens-la-Ville
-1.02
-Vufflens-le-Château
-0.99
-Vugelles-La-Mothe
 0.84
-Vuibroye (jusqu’au 31.12.11)
-0.92
-Vuiteboeuf
-0.78
-Vulliens
-0.92
-Vullierens
-0.99
-Vully-les-lacs (dès l'an 2012)
-0.80
-Yens
 1.07
-Yverdon-les-Bains
+1.00
+0.72
+0.94
+1.03
+1.07
+0.85
+0.87
+1.02
+0.99
+0.84
+0.92
+0.78
+0.92
+0.99
+0.80
+1.07
 0.89
-Yvonand
 0.83
-Yvorne
 0.85
