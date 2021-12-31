@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Ordinanza del 30 novembre 2018 concernente il sistema d'informazione sull'ammissione alla circolazione (OSIAC)"
 short: "OSIAC"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2018-783-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-783-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il sistema d’informazione sull’ammissione<br>alla c
 
 (OSIAC)
 
-del 30 novembre 2018 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 30 novembre 2018 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -66,11 +66,11 @@ Il sottosistema SIAC Veicoli contiene i seguenti dati relativi ai veicoli immatr
 
 <sup>3</sup> Gli organi di polizia nonché gli organi doganali con compiti di polizia stradale trasmettono al SIAC i dati sul blocco e sullo sblocco di veicoli e targhe oggetto di segnalazioni di ricerca, registrati nel sistema di ricerca informatizzato di polizia (RIPOL) ai sensi dell’ordinanza RIPOL del 26 ottobre 2016[^3].
 
-<sup>4</sup> L’Amministrazione federale delle dogane (AFD) trasmette al SIAC i dati necessari per il controllo di sdoganamento e imposizione fiscale secondo la legge federale del 21 giugno 1996[^4] sull’imposizione degli autoveicoli (LIAut). Essa può anche affidare tale compito alle autorità competenti per il rilascio e la revoca delle licenze di circolazione.
+<sup>4</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^4] trasmette al SIAC i dati necessari per il controllo di sdoganamento e imposizione fiscale secondo la legge federale del 21 giugno 1996[^5] sull’imposizione degli autoveicoli (LIAut). Esso può anche affidare tale compito alle autorità competenti per il rilascio e la revoca delle licenze di circolazione.
 
 <sup>5</sup> L’autorità competente in seno al Dipartimento federale della difesa, della protezione della popolazione e dello sport trasmette al SIAC i dati necessari per il razionamento del carburante nonché l’occupazione e il noleggio di veicoli destinati all’esercito, alla protezione civile e all’approvvigionamento economico del Paese.
 
-<sup>6</sup> Gli assicuratori trasmettono al SIAC i dati di cui all’allegato 1 lettera A numero 2 dell’ordinanza del 20 novembre 1959[^5] sull’assicurazione dei veicoli nonché i dati relativi alla sospensione o alla cessazione dell’assicurazione.
+<sup>6</sup> Gli assicuratori trasmettono al SIAC i dati di cui all’allegato 1 lettera A numero 2 dell’ordinanza del 20 novembre 1959[^6] sull’assicurazione dei veicoli nonché i dati relativi alla sospensione o alla cessazione dell’assicurazione.
 
 # Sezione 3: Sottosistema SIAC Persone
 
@@ -100,9 +100,9 @@ Il sottosistema SIAC Persone contiene:
 
 <sup>1</sup> L’USTRA registra nel SIAC i dati relativi alle carte del conducente e alle carte dell’azienda di cui all’allegato 2 numeri 21 e 23 nonché le relative modifiche.
 
-<sup>2</sup> Le autorità cantonali competenti (art. 23 cpv. 1 dell’O del 19 giu. 1995[^6] per gli autisti, OLR 1) trasmettono al SIAC i dati relativi alle carte di controllo di cui all’allegato 2 numero 24 nonché le relative modifiche.
+<sup>2</sup> Le autorità cantonali competenti (art. 23 cpv. 1 dell’O del 19 giu. 1995[^7] per gli autisti, OLR 1) trasmettono al SIAC i dati relativi alle carte di controllo di cui all’allegato 2 numero 24 nonché le relative modifiche.
 
-<sup>3</sup> L’AFD trasmette al SIAC i dati relativi alle carte dell’officina di cui all’allegato 2 numero 22 nonché le relative modifiche.
+<sup>3</sup> L’UDSC trasmette al SIAC i dati relativi alle carte dell’officina di cui all’allegato 2 numero 22 nonché le relative modifiche.
 
 # Sezione 4: Sottosistema SIAC Provvedimenti
 
@@ -143,7 +143,7 @@ Ai fini di cui all’articolo 89*b* lettere h e i LCStr, l’USTRA può:
 - b. collegare i dati del SIAC Valutazione con dati contenuti nel sistema di valutazione del sistema di informazione sugli incidenti stradali e valutarli;
 - c. collegare i dati del SIAC Valutazione con dati tecnici contenuti in altre fonti e valutarli.
 
-<sup>2</sup> Al collegamento con i dati dell’Ufficio federale di statistica (UST) o con dati rilevati nel quadro della legge del 9 ottobre 1992[^7] sulla statistica federale (LStat) si applica l’articolo 14*a* LStat.
+<sup>2</sup> Al collegamento con i dati dell’Ufficio federale di statistica (UST) o con dati rilevati nel quadro della legge del 9 ottobre 1992[^8] sulla statistica federale (LStat) si applica l’articolo 14*a* LStat.
 
 # Sezione 6: Disposizioni comuni
 
@@ -161,10 +161,10 @@ La trasmissione di dati al SIAC deve avvenire attraverso le interfacce e le proc
 
 <sup>1</sup>
 
-Oltre alle autorità di cui all’articolo 89*d*LCStr, anche l’AFD può trattare i dati necessari per:
+Oltre alle autorità di cui all’articolo 89*d*LCStr, anche l’UDSC può trattare i dati necessari per:
 
-- a. il controllo dello sdoganamento e dell’imposizione secondo la LIAut[^8];
-- b. la riscossione della tassa sul traffico pesante commisurata alle prestazioni conformemente alla legge del 19 dicembre 1997[^9] sul traffico pesante.
+- a. il controllo dello sdoganamento e dell’imposizione secondo la LIAut[^9];
+- b. la riscossione della tassa sul traffico pesante commisurata alle prestazioni conformemente alla legge del 19 dicembre 1997[^10] sul traffico pesante.
 
 <sup>2</sup> I servizi che possono accedere ai dati del SIAC mediante procedura di richiamo in virtù dell’articolo 89*e* LCStr designano le persone autorizzate a tal fine.
 
@@ -177,9 +177,9 @@ L’USTRA pubblica annualmente:
 - a. una statistica sulle autorizzazioni a condurre;
 - b. una statistica sui provvedimenti amministrativi.
 
-<sup>2</sup> Ogni anno compila una lista delle officine autorizzate e delle relative carte. Nella lista sono elencate le officine autorizzate all’installazione, all’esame successivo e alla riparazione di tachigrafi conformemente all’articolo 101 dell’ordinanza del 19 giugno 1995<sup>[^10]</sup> concernente le esigenze tecniche per i veicoli stradali.
+<sup>2</sup> Ogni anno compila una lista delle officine autorizzate e delle relative carte. Nella lista sono elencate le officine autorizzate all’installazione, all’esame successivo e alla riparazione di tachigrafi conformemente all’articolo 101 dell’ordinanza del 19 giugno 1995<sup>[^11]</sup> concernente le esigenze tecniche per i veicoli stradali.
 
-<sup>3</sup> L’UST pubblica la statistica dei veicoli conformemente all’articolo 127 dell’ordinanza del 27 ottobre 1976[^11] sull’ammissione alla circolazione.
+<sup>3</sup> L’UST pubblica la statistica dei veicoli conformemente all’articolo 127 dell’ordinanza del 27 ottobre 1976[^12] sull’ammissione alla circolazione.
 
 ###### Art. 18 Comunicazione dei dati
 
@@ -191,13 +191,13 @@ L’USTRA pubblica annualmente:
 
 <sup>4</sup> L’USTRA può rendere accessibili anche al pubblico informazioni anonimizzate o dati tecnici.
 
-<sup>5</sup> La comunicazione di dati a fini statistici o di ricerca è retta dalla LPD e dall’ordinanza del 14 giugno 1993[^12] relativa alla legge federale sulla protezione dei dati, nonché dalla LStat[^13] e dall’ordinanza del 30 giugno 1993[^14] sulle rilevazioni statistiche.
+<sup>5</sup> La comunicazione di dati a fini statistici o di ricerca è retta dalla LPD e dall’ordinanza del 14 giugno 1993[^13] relativa alla legge federale sulla protezione dei dati, nonché dalla LStat[^14] e dall’ordinanza del 30 giugno 1993[^15] sulle rilevazioni statistiche.
 
 ###### Art. 19 Scambio di dati con autorità estere
 
 <sup>1</sup> I dati del SIAC possono essere comunicati ad autorità estere se un trattato internazionale lo prevede.
 
-<sup>2</sup> Per verificare l’unicità della carta del conducente secondo l’articolo 13*b* capoverso 4 OLR 1[^15] è consentito lo scambio di dati con le competenti autorità estere.
+<sup>2</sup> Per verificare l’unicità della carta del conducente secondo l’articolo 13*b* capoverso 4 OLR 1[^16] è consentito lo scambio di dati con le competenti autorità estere.
 
 ###### Art. 20 Sicurezza dei dati
 
@@ -280,7 +280,7 @@ Allegato 1
 ### 16 Altri dati destinati a uno scopo specifico (art. 89b LCStr)
 
 - – blocco
-- – controllo di sdoganamento e imposizione secondo la LIAut[^16]
+- – controllo di sdoganamento e imposizione secondo la LIAut[^17]
 - – riscossione della tassa sul traffico pesante commisurata alle prestazioni
 - – razionamento di carburante nonché requisizione e locazione di veicoli a favore dell’esercito, della protezione civile e dell’approvvigionamento economico del Paese.
 
@@ -536,35 +536,36 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 23 agosto 2000[^17] concernente il registro delle autorizzazioni a condurre;
-- 2. l’ordinanza del 18 ottobre 2000[^18] sul registro ADMAS;
-- 3. l’ordinanza del 3 settembre 2003[^19] sul registro MOFIS;
-- 4. l’ordinanza del 29 marzo 2006[^20] sul registro delle carte per l’odocronografo.
+- 1. l’ordinanza del 23 agosto 2000[^18] concernente il registro delle autorizzazioni a condurre;
+- 2. l’ordinanza del 18 ottobre 2000[^19] sul registro ADMAS;
+- 3. l’ordinanza del 3 settembre 2003[^20] sul registro MOFIS;
+- 4. l’ordinanza del 29 marzo 2006[^21] sul registro delle carte per l’odocronografo.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^21]
+...[^22]
 
 [^1]: RS 741.01
 [^2]: RS 235.1
 [^3]: RS 361.0
-[^4]: RS 641.51
-[^5]: RS 741.31
-[^6]: RS 822.221
-[^7]: RS 431.01
-[^8]: RS 641.51
-[^9]: RS 641.81
-[^10]: RS 741.41
-[^11]: RS 741.51
-[^12]: RS 235.11
-[^13]: RS 431.01
-[^14]: RS 431.012.1
-[^15]: RS 822.221
-[^16]: RS 641.51
-[^17]: [RU 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903]
-[^18]: [RU 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655]
-[^19]: [RU 2003 3376, 2007 109, 2008 4943 I 18, 2010 1657]
-[^20]: [RU 2006 1703, 2011 3911]
-[^21]: Le mod. possono essere consultate alla RU 2018 4997.
+[^4]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: RS 641.51
+[^6]: RS 741.31
+[^7]: RS 822.221
+[^8]: RS 431.01
+[^9]: RS 641.51
+[^10]: RS 641.81
+[^11]: RS 741.41
+[^12]: RS 741.51
+[^13]: RS 235.11
+[^14]: RS 431.01
+[^15]: RS 431.012.1
+[^16]: RS 822.221
+[^17]: RS 641.51
+[^18]: [RU 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2010 1653, 2011 3903]
+[^19]: [RU 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655]
+[^20]: [RU 2003 3376, 2007 109, 2008 4943 I 18, 2010 1657]
+[^21]: [RU 2006 1703, 2011 3911]
+[^22]: Le mod. possono essere consultate alla RU 2018 4997.
