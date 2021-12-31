@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.14"
 title: "Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.14/versions/5466/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.14/versions/7114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6165"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch
 
-vom 24.09.2002 (Fassung in Kraft getreten am 01.01.2017)
+vom 24.09.2002 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -83,7 +83,7 @@ beschliesst:
 
 <sup>1</sup> Gynäkologinnen und Gynäkologen, die einen Schwangerschaftsabbruch durchgeführt haben, müssen dies auf dem amtlichen Formular dem Bundesamt für Statistik mitteilen.
 
-<sup>2</sup> Die Personendaten unterliegen dem Arztgeheimnis. Jede Bearbeitung von Daten zu statistischen Zwecken muss vorgängig der Kantonale Behörde für Öffentlichkeit und Datenschutz zur Stellungnahme unterbreitet werden.
+<sup>2</sup> Die Personendaten unterliegen dem Arztgeheimnis. Jede Bearbeitung von Daten zu statistischen Zwecken muss vorgängig der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation zur Stellungnahme unterbreitet werden.
 
 ###### Art. 12 Inkrafttreten
 
@@ -110,6 +110,7 @@ beschliesst:
 | 04.07.2016 | Art. 6 | geändert | 01.01.2017 | 2016_093 |
 | 04.07.2016 | Art. 9 | geändert | 01.01.2017 | 2016_093 |
 | 04.07.2016 | Art. 11 | geändert | 01.01.2017 | 2016_093 |
+| 31.01.2022 | Art. 11 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -130,3 +131,4 @@ beschliesst:
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 11 | geändert | 04.07.2016 | 01.01.2017 | 2016_093 |
+| Art. 11 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
