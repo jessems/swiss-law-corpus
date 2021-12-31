@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordonnance du Conseil des EPF du 15 mars 2001 sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF, OPers-EPF)"
 short: "OPers-EPF"
 lang: "fr"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20201001/fr/xml/fedlex-data-admin-ch-eli-cc-2001-279-20201001-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-279-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du Conseil des EPF<br>sur le personnel du domaine des écoles polytec
 
 (Ordonnance sur le personnel du domaine des EPF, OPers-EPF)**[^1]**
 
-du 15 mars 2001 (Etat le 1<sup>er</sup> octobre 2020)
+du 15 mars 2001 (Etat le 1<sup>er</sup> janvier 2022)
 
 adoptée par le Conseil fédéral le 25 avril 2001
 
@@ -34,10 +34,10 @@ arrête:
 
 <sup>2</sup> Ne sont pas soumis à cette ordonnance:
 
-a.[^4] les rapports de travail régis par l’art. 17, al. 1, de la loi du 4 octobre 1991 sur les EPF[^5];
+a.[^4] les rapports de travail régis par l’art. 16*b*, al. 1,[^5] de la loi du 4 octobre 1991 sur les EPF[^6];
 
-- a<sup>bis</sup>.[^6] les rapports de travail des professeurs ordinaires, associés, ou assistants des deux EPF, sauf si l’ordonnance du 18 septembre 2003 sur le corps professoral des EPF[^7] renvoie expressément à la présente ordonnance.
-- b. les apprentis, qui relèvent de la loi fédérale du 19 avril 1978 sur la formation professionnelle[^8].
+- a<sup>bis</sup>.[^7] les rapports de travail des professeurs ordinaires, associés, ou assistants des deux EPF, sauf si l’ordonnance du 18 septembre 2003 sur le corps professoral des EPF[^8] renvoie expressément à la présente ordonnance.
+- b. les apprentis, qui relèvent de la loi fédérale du 19 avril 1978 sur la formation professionnelle[^9].
 
 ###### Art. 2 Compétences (art. 3 LPers)
 
@@ -45,17 +45,17 @@ a.[^4] les rapports de travail régis par l’art. 17, al. 1, de la loi du 4 oct
 
 Le Conseil des EPF est responsable de la naissance, de la modification et de la résiliation des rapports de travail ainsi que de toutes les décisions qui en découlent concernant:
 
-- a.[^9] les membres des directions des EPF ou des établissements de recherche, à l’exception des présidents des EPF et des directeurs des établissements de recherche (autres membres des directions des EPF ou des établissements de recherche);
+- a.[^10] les membres des directions des EPF ou des établissements de recherche, à l’exception des présidents des EPF et des directeurs des établissements de recherche (autres membres des directions des EPF ou des établissements de recherche);
 - b. les collaborateurs du Conseil des EPF;
-- c.[^10] les collaborateurs du secrétariat de la Commission de recours interne des EPF; les décisions sont prises d’entente avec le président de la commission.
+- c.[^11] les collaborateurs du secrétariat de la Commission de recours interne des EPF; les décisions sont prises d’entente avec le président de la commission.
 
-<sup>2</sup> Il peut déléguer ses compétences citées à son président ou à son secrétaire général dans les cas visés à l’al. 1, let. b et c.[^11]
+<sup>2</sup> Il peut déléguer ses compétences citées à son président ou à son secrétaire général dans les cas visés à l’al. 1, let. b et c.[^12]
 
-<sup>3</sup> Les directions des EPF et les directeurs des établissements de recherche sont responsables de la naissance, de la modification et de la résiliation des rapports de travail de leurs collaborateurs, ainsi que de toutes les décisions qui en découlent.[^12]
+<sup>3</sup> Les directions des EPF et les directeurs des établissements de recherche sont responsables de la naissance, de la modification et de la résiliation des rapports de travail de leurs collaborateurs, ainsi que de toutes les décisions qui en découlent.[^13]
 
 <sup>4</sup> Le Conseil des EPF est responsable de l’application de la présente ordonnance à ses propres collaborateurs.
 
-<sup>5</sup> …[^13]
+<sup>5</sup> …[^14]
 
 ###### Art. 3 Modalités d’application
 
@@ -96,7 +96,7 @@ Le Conseil des EPF, les deux EPF et les instituts de recherche veillent à:
 
 Les deux EPF et les instituts de recherche établissent des plans de carrière pour les assistants, les premiers assistants et les collaborateurs scientifiques.
 
-###### Art. 7 Entretien d’évaluation et de développement[^14] (art. 4, al. 3, LPers)
+###### Art. 7 Entretien d’évaluation et de développement[^15] (art. 4, al. 3, LPers)
 
 <sup>1</sup> Les supérieurs hiérarchiques ont, au moins une fois par an, un entretien avec leurs collaborateurs. Cet entretien permet de faire le bilan, d’encourager les collaborateurs et d’évaluer leurs prestations, mais il permet également aux collaborateurs de se prononcer sur la façon dont leur supérieur dirige son unité.
 
@@ -107,13 +107,13 @@ Font notamment l’objet d’un bilan et de mesures d’encouragement:
 - a. la définition d’objectifs et le contrôle de ces derniers;
 - b. les conditions de travail;
 - c. les possibilités et les mesures de valorisation des compétences;
-- d.[^15] l’introduction de mesures appropriées en ce qui concerne la fonction ou le contrat de travail.
+- d.[^16] l’introduction de mesures appropriées en ce qui concerne la fonction ou le contrat de travail.
 
 <sup>3</sup> Les prestations des collaborateurs sont évaluées en fonction de critères définis à l’avance.
 
 <sup>4</sup> Les collaborateurs évaluent la façon dont leur supérieur dirige son unité. Les avis exprimés aideront les supérieurs à améliorer l’unité d’organisation.
 
-<sup>5</sup> Si les rapports de travail de durée limitée se prolongent au-delà de cinq ans conformément à l’art. 17*b* de la loi du 4 octobre 1991 sur les EPF[^16], un plan de carrière écrit doit être établi au plus tard après quatre ans. Ce dernier sera revu après trois ans au plus tard.[^17]
+<sup>5</sup> Si les rapports de travail de durée limitée se prolongent au-delà de cinq ans conformément à l’art. 17*b* de la loi du 4 octobre 1991 sur les EPF[^17], un plan de carrière écrit doit être établi au plus tard après quatre ans. Ce dernier sera revu après trois ans au plus tard.[^18]
 
 ###### Art. 8 Développement des capacités de gestion (art. 4, al. 2, let. c, LPers)
 
@@ -165,9 +165,9 @@ Ce rapport portera notamment sur:
 - b. les frais de personnel;
 - c. la satisfaction au travail;
 - d. la tenue de l’entretien d’évaluation;
-- e.[^18] la mise en oeuvre du système salarial.
+- e.[^19] la mise en oeuvre du système salarial.
 
-<sup>4</sup> Le Conseil des EPF évalue les rapports et fait part de ses conclusions au Département fédéral de l’économie, de la formation et de la recherche[^19].
+<sup>4</sup> Le Conseil des EPF évalue les rapports et fait part de ses conclusions au Département fédéral de l’économie, de la formation et de la recherche[^20].
 
 ## Section 4 Participation et partenariat social
 
@@ -185,7 +185,7 @@ Ce rapport portera notamment sur:
 
 ## Section 1 Naissance, modification et résiliation
 
-###### Art. 14[^20] Mise au concours de postes (art. 7 LPers)
+###### Art. 14[^21] Mise au concours de postes (art. 7 LPers)
 
 <sup>1</sup> Les postes vacants font l’objet d’une mise au concours publique dans les moyens de communication appropriés.
 
@@ -200,7 +200,7 @@ Il est possible de renoncer exceptionnellement à une mise au concours publique 
 
 <sup>3</sup> Les directions des deux EPF et des établissements de recherche fixent les modalités et la répartition des compétences qui leur sont propres.
 
-<sup>4</sup> Les postes vacants dans les professions dont le taux de chômage est supérieur à la moyenne au sens de l’art. 53*a* de l’ordonnance du 16 janvier 1991 sur le service de l’emploi et la location de services[^21] doivent être annoncés au service public de l’emploi.
+<sup>4</sup> Les postes vacants dans les professions dont le taux de chômage est supérieur à la moyenne au sens de l’art. 53*a* de l’ordonnance du 16 janvier 1991 sur le service de l’emploi et la location de services[^22] doivent être annoncés au service public de l’emploi.
 
 ###### Art. 15 Conditions d’engagement
 
@@ -228,11 +228,11 @@ Le contrat de travail règle au moins les points suivants:
 
 <sup>1</sup> Toute modification du contrat de travail nécessite la forme écrite.
 
-<sup>2</sup> En cas de modification du contrat de travail, des solutions concertées doivent être recherchées en priorité. Si le collaborateur s’oppose à la modification, celle-ci ne peut être imposée que par voie de résiliation, conformément à l’art. 20*a* OPers-EPF.[^22]
+<sup>2</sup> En cas de modification du contrat de travail, des solutions concertées doivent être recherchées en priorité. Si le collaborateur s’oppose à la modification, celle-ci ne peut être imposée que par voie de résiliation, conformément à l’art. 20*a* OPers-EPF.[^23]
 
 ###### Art. 18 Période d’essai (art. 8, al. 2, LPers)
 
-<sup>1</sup> La période d’essai est en règle générale de trois mois. Elle peut être fixée à six mois au plus pour le personnel scientifique et pour le personnel exerçant des fonctions spéciales dans le domaine du support.[^23]
+<sup>1</sup> La période d’essai est en règle générale de trois mois. Elle peut être fixée à six mois au plus pour le personnel scientifique et pour le personnel exerçant des fonctions spéciales dans le domaine du support.[^24]
 
 <sup>2</sup> En cas de changement de poste à l’intérieur même du domaine des EPF ou de rapports de travail de durée déterminée, la période d’essai peut être réduite voire supprimée.
 
@@ -240,11 +240,11 @@ Le contrat de travail règle au moins les points suivants:
 
 <sup>1</sup> Les rapports de travail sont en principe de durée indéterminée.
 
-<sup>2</sup> …[^24]
+<sup>2</sup> …[^25]
 
-<sup>3</sup> Les contrats de durée déterminée ne peuvent pas être conclus dans le but de contourner les dispositions relatives à la protection contre le licenciement selon l’art. 10 LPers.[^25]
+<sup>3</sup> Les contrats de durée déterminée ne peuvent pas être conclus dans le but de contourner les dispositions relatives à la protection contre le licenciement selon l’art. 10 LPers.[^26]
 
-###### Art. 20[^26] Fin des rapports de travail sans résiliation
+###### Art. 20[^27] Fin des rapports de travail sans résiliation
 
 <sup>1</sup> D’un commun accord, il peut être mis fin à tout moment aux rapports de travail.
 
@@ -253,10 +253,10 @@ Le contrat de travail règle au moins les points suivants:
 Les rapports de travail prennent fin sans résiliation:
 
 - a. à l’expiration d’un contrat à durée déterminée;
-- b. à l’atteinte de la limite d’âge fixée à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^27];
+- b. à l’atteinte de la limite d’âge fixée à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^28];
 - c. au décès du collaborateur.
 
-###### Art. 20a[^28] Délai de résiliation
+###### Art. 20a[^29] Délai de résiliation
 
 <sup>1</sup>
 
@@ -276,7 +276,7 @@ Après la période d’essai, le contrat peut être résilié pour la fin du moi
 
 <sup>4</sup> Dans des cas particuliers, l’employeur peut accorder à l’employé un délai de résiliation plus court si aucun intérêt majeur ne s’y oppose.
 
-###### Art. 20b[^29] Résiliation des rapports de travail en cas d’incapacité de travail pour cause de maladie ou d’accident
+###### Art. 20b[^30] Résiliation des rapports de travail en cas d’incapacité de travail pour cause de maladie ou d’accident
 
 <sup>1</sup>
 
@@ -291,14 +291,22 @@ En dérogation à l’al. 1, le contrat de travail peut être résilié:
 
 - a. lorsque la résiliation intervient pendant la période d’essai;
 - b. lorsque la personne concernée contrevient de manière répétée à son obligation de collaborer selon l’art. 36*a*;
-- c. à l’expiration des périodes figurant à l’art. 336*c*, al. 1, let. b, du code des obligations[^30], pour autant qu’il existait avant le début de l’incapacité de travail un motif de résiliation autre que celui de l’aptitude ou de la capacité insuffisante due à la santé du collaborateur et que l’intention de résilier le contrat ait été communiquée au collaborateur avant le début de l’incapacité de travail, ou
+- c. à l’expiration des périodes figurant à l’art. 336*c*, al. 1, let. b, du code des obligations[^31], pour autant qu’il existait avant le début de l’incapacité de travail un motif de résiliation autre que celui de l’aptitude ou de la capacité insuffisante due à la santé du collaborateur et que l’intention de résilier le contrat ait été communiquée au collaborateur avant le début de l’incapacité de travail, ou
 - d. lorsqu’une incapacité de travail partielle permanente a été constatée par l’assurance-invalidité, à condition que la personne concernée se voie proposer un autre travail pouvant raisonnablement être exigé d’elle; en pareil cas, la résiliation ne peut pas intervenir avant le début du versement de la rente d’invalidité.
 
 <sup>3</sup> En cas de résiliation, les délais prévus à l’art. 20*a* s’appliquent.
 
+###### Art. 20c[^32] Activité allant au-delà de l’âge ordinaire de la retraite (art. 10, al. 2, LPers)
+
+<sup>1</sup> Lorsque les rapports de travail ont pris fin parce que la personne concernée atteint l’âge de la retraite au sens de l’art. 21 de la LAVS[^33], l’autorité compétente en vertu de l’art. 2 peut, en accord avec la personne concernée, prolonger les rapports de travail.
+
+<sup>2</sup> Les collaboratrices dont les rapports de travail ont pris fin parce qu’elles ont atteint l’âge de la retraite au sens de l’art. 21 LAVS ont droit à la prolongation de leurs rapports de travail aux mêmes conditions d’engagement jusqu’à ce qu’elles aient atteint l’âge de 65 ans. La demande doit être faite auprès de l’autorité compétente au plus tard six mois avant que l’âge de 64 ans soit atteint.
+
+<sup>3</sup> Les rapports de travail visés à l’al. 1 prennent fin sans résiliation au plus tard à la fin du mois au cours duquel la personne concernée atteint l’âge de 70 ans.
+
 ## Section 2 Restructurations
 
-###### Art. 21 Mesures en cas de restructuration (art. 10, 19, 31 et 33, LPers)[^31]
+###### Art. 21 Mesures en cas de restructuration (art. 10, 19, 31 et 33, LPers)[^34]
 
 <sup>1</sup> Les deux EPF et les instituts de recherche évitent autant que possible les licenciements lorsqu’ils effectuent des restructurations. Les collaborateurs sont tenus de contribuer à leur mise en oeuvre, notamment en participant activement aux mesures et en prenant des initiatives personnelles.
 
@@ -306,31 +314,69 @@ En dérogation à l’al. 1, le contrat de travail peut être résilié:
 
 Ont priorité sur le licenciement:
 
-- a.[^32] …
+- a.[^35] …
 - b. l’affectation du collaborateur à un autre travail du domaine des EPF pouvant être raisonnablement exigé de lui;
-- c.[^33] le soutien à la réorientation professionnelle ou à la recherche d’un travail à l’extérieur du domaine des EPF, pouvant être raisonnablement exigé du collaborateur;
-- d.[^34] le soutien au perfectionnement professionnel;
+- c.[^36] le soutien à la réorientation professionnelle ou à la recherche d’un travail à l’extérieur du domaine des EPF, pouvant être raisonnablement exigé du collaborateur;
+- d.[^37] le soutien au perfectionnement professionnel;
 - e. la mise à la retraite anticipée.
 
 <sup>3</sup> Les deux EPF et les instituts de recherche veillent à ce que leurs collaborateurs et les partenaires sociaux bénéficient à temps d’une information étendue et transparente.
 
 <sup>4</sup> Le Conseil des EPF est compétent pour l’élaboration et la signature du plan social avec les associations du personnel.
 
-###### Art. 22 Prestations en cas de retraite anticipée (art. 31, al. 5, LPers)
+###### Art. 22[^38] Retraite anticipée pour cause de restructuration (art. 31, al. 5, LPers)
 
-<sup>1</sup> Dans le cadre de restructurations, les collaborateurs peuvent prendre une retraite anticipée au plus tôt à l’âge de 58 ans, pour autant qu’ils n’aient pas refusé un autre travail pouvant être raisonnablement exigé d’eux.[^35]
+<sup>1</sup>
+
+En cas de restructuration, le collaborateur peut prendre une retraite anticipée complète ou partielle si les conditions suivantes sont remplies:
+
+- a. il a atteint l’âge de 60 ans;
+- b. il a travaillé pendant au moins dix ans sans interruption dans une institution du domaine des EPF;
+- c. il ne peut pas être affecté à un autre travail pouvant raisonnablement être exigé de lui et correspondant à son taux d’occupation;
+- d. il n’a pas refusé de travail pouvant raisonnablement être exigé de lui;
+- e. il n’est pas malade et aucune procédure de mise en invalidité n’est en cours ou ne sera bientôt ouverte.
 
 <sup>2</sup>
 
-Le départ à la retraite anticipée est soumis à l’une des conditions suivantes:
+En outre, au moins l’une des conditions suivantes doit être remplie:
 
-- a. que le poste soit supprimé;
-- b. que le secteur d’activités des collaboratrices et des collaborateurs soit modifié d’une façon inacceptable;
-- c. que le poste soit supprimé dans le cadre d’une action de solidarité en faveur des jeunes collaborateurs.
+- a. le poste est supprimé;
+- b. le domaine d’activité du collaborateur subit de fortes modifications et l’initiation à une nouvelle technique, à une nouvelle organisation ou à un nouveau processus ne semble plus rationnelle, pour des raisons objectives ou personnelles;
+- c. la retraite anticipée du collaborateur permet de ne pas supprimer le poste d’une personne plus jeune;
+- d. la succession du collaborateur doit être durablement réglée.
 
-<sup>3</sup> Les collaborateurs ayant pris une retraite anticipée perçoivent une rente de PUBLICA et une rente transitoire non remboursable, conformément à l’art. 64 du règlement de prévoyance de la Caisse de prévoyance du domaine des EPF du 3 décembre 2007 pour le personnel du domaine des EPF (RP-EPF 1)[^36]. Cette rente de vieillesse est calculée selon l’art. 57 RP-EPF 1 au même titre qu’une rente d’invalidité.[^37]
+###### Art. 22a[^39] Prestations en cas de retraite anticipée pour cause de restructuration (art. 31, al. 5, LPers)
 
-<sup>4</sup> Les deux EPF et les instituts de recherche paient à la Caisse fédérale de pensions le capital de couverture manquant du fait de la mise à la retraite anticipée.
+<sup>1</sup> Si le collaborateur a entre 60 et 62 ans au moment de sa retraite anticipée, il perçoit la rente de vieillesse qui lui reviendrait en cas de départ à la retraite à 63 ans révolus, ainsi qu’une rente transitoire intégralement financée par l’employeur selon l’art. 64 du règlement de prévoyance de la Caisse de prévoyance du domaine des EPF du <br>3 décembre 2007 pour le personnel du domaine des EPF (RP-EPF 1)[^40].
+
+<sup>2</sup> Si le collaborateur a au moins 63 ans à cette date, il perçoit, outre sa rente de vieillesse réglementaire, la rente transitoire entièrement financée par l’employeur selon l’art. 64 RP-EPF 1.
+
+<sup>3</sup>
+
+L’autorité compétente en vertu de l’art. 2 peut, pour des raisons pertinentes, fournir les prestations suivantes en sus de la retraite anticipée partielle ou complète:
+
+- a. une participation, à hauteur de 50 % au maximum, aux coûts de maintien de la prévoyance au niveau du dernier gain assuré selon l’art. 33*a* LPP;
+- b. une participation au rachat visant à augmenter la rente de vieillesse selon l’art. 33 RP-EPF 1;
+- c. une prise en charge complète ou partielle des cotisations sur le revenu tiré des rentes selon l’art. 28 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^41], mais au plus tard jusqu’à l’âge donnant droit à une rente de vieillesse au sens de l’art. 21 LAVS[^42].
+
+###### Art. 22b[^43] Prestations en cas de résiliation d’un commun accord des rapports de travail (art. 19, al. 4, LPers)
+
+<sup>1</sup>
+
+L’employeur peut aussi fournir aux collaborateurs âgés de 60 ans révolus les prestations visées à l’art. 22*a*, al. 3, et une participation plus élevée au financement d’une rente transitoire que ce que prévoit l’annexe 5:
+
+- a. si les rapports de travail sont résiliés d’un commun accord pour des raisons d’exploitation ou de politique du personnel, et
+- b. s’il n’existe pas de motif de résiliation selon l’art. 10, al. 3, let. a à d et f, ou al. 4, LPers.
+
+<sup>2</sup>
+
+Des raisons d’exploitation ou de politique du personnel existent notamment si:
+
+- a. la suppression du poste est prévue;
+- b. le règlement durable de la succession du collaborateur l’exige;
+- c. l’initiation à une nouvelle technique, une nouvelle organisation ou un nouveau processus ne semble plus rationnelle, pour des raisons objectives ou personnelles.
+
+<sup>3</sup> Les prestations ne doivent pas excéder au total un salaire annuel.
 
 ###### Art. 23 Prestations supplémentaires de l’employeur (art. 31, al. 3 et 5, LPers)
 
@@ -340,7 +386,7 @@ Afin d’éviter les cas de rigueur, les deux EPF et les instituts de recherche 
 
 ## Section 1 Salaire et allocations
 
-###### Art. 24[^38] Catégories de personnel
+###### Art. 24[^44] Catégories de personnel
 
 <sup>1</sup> Le classement des collaborateurs à un échelon fonctionnel, leur rémunération et la progression de leur salaire sont gérés dans le cadre d’un système uniforme conformément aux dispositions des art. 25 à 34.
 
@@ -348,7 +394,7 @@ Afin d’éviter les cas de rigueur, les deux EPF et les instituts de recherche 
 
 Si on ne peut classer une fonction à un échelon visé à l’art. 25, les EPF et les établissements de recherche peuvent, avec l’accord du Conseil des EPF, fixer la rémunération et la progression du salaire des catégories de personnel suivantes de manière forfaitaire:
 
-- a. les postes à durée déterminée lorsque l’emploi vise pour une part notable la formation des intéressés ou leur entrée dans une carrière scientifique selon l’art. 17*b*, al. 2, let. b, ou c de la loi du 4 octobre 1991 sur les EPF[^39];
+- a. les postes à durée déterminée lorsque l’emploi vise pour une part notable la formation des intéressés ou leur entrée dans une carrière scientifique selon l’art. 17*b*, al. 2, let. b, ou c de la loi du 4 octobre 1991 sur les EPF[^45];
 - b. les postes concernant des projets de recherche d’une durée déterminée, financés par des bailleurs de fonds externes selon l’art. 17*b*, al. 2, let. c, de la loi sur les EPF et qui font suite à la formation;
 - c. les postes concernant des tâches liées aux infrastructures et limitées dans le temps.
 
@@ -356,23 +402,23 @@ Si on ne peut classer une fonction à un échelon visé à l’art. 25, les EPF 
 
 <sup>4</sup> Pour les mandats irréguliers, il est possible de fixer des salaires horaires ou journaliers.
 
-###### Art. 25[^40] Classement dans une catégorie fonctionnelle (art. 15 LPers)
+###### Art. 25[^46] Classement dans une catégorie fonctionnelle (art. 15 LPers)
 
-<sup>1</sup> À l’occasion de l’examen justificatif du contrat de travail ou lors du changement de fonction d’une personne, l’autorité compétente selon l’art. 2, al. 1 à 3, classe le poste de l’intéressé à un échelon fonctionnel dans la grille des fonctions de l’annexe 1. Elle tient compte pour ce faire du profil du poste. L’art. 24, al. 2, est réservé.[^41]
+<sup>1</sup> À l’occasion de l’examen justificatif du contrat de travail ou lors du changement de fonction d’une personne, l’autorité compétente selon l’art. 2, al. 1 à 3, classe le poste de l’intéressé à un échelon fonctionnel dans la grille des fonctions de l’annexe 1. Elle tient compte pour ce faire du profil du poste. L’art. 24, al. 2, est réservé.[^47]
 
 <sup>2</sup> Les collaborateurs contestant ce classement peuvent saisir du cas la commission paritaire de réexamen de l’évaluation des fonctions du domaine des EPF.
 
-###### Art. 26[^42] Salaire initial (art. 15 LPers)
+###### Art. 26[^48] Salaire initial (art. 15 LPers)
 
 <sup>1</sup> L’autorité compétente selon l’art. 2, al. 1 à 3, fixe le salaire initial dans l’échelle de l’annexe 2, entre le minimum et le maximum de l’échelon fonctionnel correspondant.
 
 <sup>2</sup> Le montant du salaire initial tient dûment compte de l’expérience utile et des conditions régnant sur le marché de l’emploi.
 
-<sup>3</sup> Afin d’attirer ou de retenir des collaborateurs particulièrement compétents, il est possible, dans le cas d’espèce et avec l’accord du Conseil des EPF, de dépasser de 10 % au plus le montant maximum de l’échelon fonctionnel concerné.[^43]
+<sup>3</sup> Afin d’attirer ou de retenir des collaborateurs particulièrement compétents, il est possible, dans le cas d’espèce et avec l’accord du Conseil des EPF, de dépasser de 10 % au plus le montant maximum de l’échelon fonctionnel concerné.[^49]
 
-<sup>4</sup> Les al. 1 à 3 ne s’appliquent pas aux catégories de personnel visées à l’art. 24, al. 2. Pour ces dernières, le salaire initial est fixé selon l’art. 24, al. 3.[^44]
+<sup>4</sup> Les al. 1 à 3 ne s’appliquent pas aux catégories de personnel visées à l’art. 24, al. 2. Pour ces dernières, le salaire initial est fixé selon l’art. 24, al. 3.[^50]
 
-###### Art. 27[^45] Progression du salaire (art. 4, al. 3, et 15 LPers)
+###### Art. 27[^51] Progression du salaire (art. 4, al. 3, et 15 LPers)
 
 <sup>1</sup> La progression du salaire repose, dans les limites des ressources disponibles, sur l’évaluation annuelle des prestations de la personne concernée et de son expérience.
 
@@ -385,33 +431,53 @@ Les prestations des collaborateurs sont appréciées comme suit:
 - c. la personne remplit les exigences;
 - d. la personne remplit la plupart des exigences;
 - e. la personne remplit une partie des exigences;
-- f. la personne ne remplit pas les exigences. [^46]
+- f. la personne ne remplit pas les exigences. [^52]
 
 <sup>3</sup> Lorsque le salaire d’une personne est inférieur à celui qui correspondrait à ses prestations, il est relevé si les ressources disponibles le permettent. S’il dépasse celui qui correspondrait à ses prestations, il reste inchangé.
 
-<sup>4</sup> Si un collaborateur ne remplit pas les exigences, son supérieur hiérarchique prend les mesures appropriées en ce qui concerne la fonction ou le contrat de travail de la personne concernée.[^47]
+<sup>4</sup> Si un collaborateur ne remplit pas les exigences, son supérieur hiérarchique prend les mesures appropriées en ce qui concerne la fonction ou le contrat de travail de la personne concernée.[^53]
 
-<sup>5</sup> Sur proposition de l’EPF ou de l’établissement de recherche concerné, le Conseil des EPF peut prévoir pour certains groupes fonctionnels un système de primes fondé sur l’appréciation des prestations. Le salaire maximum de l’échelon fonctionnel correspondant ne doit pas être dépassé.[^48]
+<sup>5</sup> Sur proposition de l’EPF ou de l’établissement de recherche concerné, le Conseil des EPF peut prévoir pour certains groupes fonctionnels un système de primes fondé sur l’appréciation des prestations. Le salaire maximum de l’échelon fonctionnel correspondant ne doit pas être dépassé.[^54]
 
-<sup>6</sup> Les EPF et les établissements de recherche désignent un service interne auquel les collaborateurs peuvent s’adresser en cas de divergence sur l’appréciation des prestations.[^49]
+<sup>6</sup> Les EPF et les établissements de recherche désignent un service interne auquel les collaborateurs peuvent s’adresser en cas de divergence sur l’appréciation des prestations.[^55]
 
-<sup>7</sup> Les al. 1 à 3 ne s’appliquent pas aux catégories de personnel visées à l’art. 24, al. 2. Pour ces dernières, la progression du salaire est fixée selon l’art. 24, al. 3.[^50]
+<sup>7</sup> Les al. 1 à 3 ne s’appliquent pas aux catégories de personnel visées à l’art. 24, al. 2. Pour ces dernières, la progression du salaire est fixée selon l’art. 24, al. 3.[^56]
 
-###### Art. 28[^51] Adaptation de l’échelle des salaires (art. 16 LPers)
+###### Art. 28[^57] Adaptation de l’échelle des salaires (art. 16 LPers)
 
-<sup>1</sup> Le Conseil des EPF examine chaque année avec ses partenaires sociaux les montants et l’échelonnement des salaires de l’annexe 2, et les ajuste au besoin dans les limites des ressources disponibles.
+<sup>1</sup> Après avoir négocié avec les partenaires sociaux, le Conseil des EPF décide chaque année, dans les limites des ressources disponibles, si une compensation du renchérissement ou une augmentation du salaire réel est accordée sur l’échelle des salaires visée à l’annexe 2, et le cas échéant, de quelle manière.
 
-<sup>2</sup> Les ajustements tiennent notamment compte du marché de l’emploi et du renchérissement.
+<sup>2</sup> Les ajustements de l’échelle des salaires tiennent notamment compte du marché de l’emploi et du renchérissement.
 
-###### Art. 29[^52] Indemnité de fonction (art. 15 LPers)
+<sup>3</sup> Si les mesures salariales décidées par le Conseil des EPF ne vont pas au-delà de celles prises par le Conseil fédéral pour le personnel de la Confédération, il est possible de renoncer à une révision partielle de la présente ordonnance.
+
+###### Art. 28a[^58] Compensation du renchérissement (art. 16 LPers)
+
+<sup>1</sup>
+
+La compensation du renchérissement est versée sur:
+
+- a. le salaire;
+- b. les allocations complétant l’allocation familiale.
+
+<sup>2</sup>
+
+Les institutions adaptent les allocations suivantes lorsque le renchérissement enregistré depuis la dernière adaptation le justifie:
+
+- a. les indemnités versées pour le travail effectué le dimanche et le travail de nuit;
+- b. l’indemnité versée pour le service de permanence;
+- c. l’indemnité de fonction;
+- d. l’allocation spéciale.
+
+###### Art. 29[^59] Indemnité de fonction (art. 15 LPers)
 
 <sup>1</sup> Une indemnité de fonction peut être versée à des collaborateurs appelés à accomplir temporairement des tâches particulièrement exigeantes qui ne justifient toutefois pas le reclassement permanent à un échelon fonctionnel supérieur.
 
 <sup>2</sup> Le montant de l’indemnité dépend de l’échelon fonctionnel auquel correspondent ces tâches.
 
-<sup>3</sup> Une indemnité de fonction peut être versée pour la charge exercée en qualité d’autre membre de la direction d’une EPF ou d’un établissement de recherche.[^53]
+<sup>3</sup> Une indemnité de fonction peut être versée pour la charge exercée en qualité d’autre membre de la direction d’une EPF ou d’un établissement de recherche.[^60]
 
-###### Art. 30[^54] Primes spéciales (art. 15 LPers)
+###### Art. 30[^61] Primes spéciales (art. 15 LPers)
 
 <sup>1</sup> Des primes spéciales peuvent être versées en reconnaissance de prestations exceptionnelles de personnes ou d’équipes.
 
@@ -419,11 +485,11 @@ Les prestations des collaborateurs sont appréciées comme suit:
 
 <sup>3</sup> Leur montant ne peut dépasser 10 % du salaire maximum de l’échelon fonctionnel mentionné à l’annexe 2.
 
-###### Art. 31[^55] Allocations temporaires liées au marché de l’emploi
+###### Art. 31[^62] Allocations temporaires liées au marché de l’emploi
 
 Le Conseil des EPF peut, en présence de conditions particulières régnant sur le marché de l’emploi, décider du versement à certaines fonctions d’une allocation temporaire équivalant à 10 % au plus du montant maximum de l’échelon fonctionnel correspondant.
 
-###### Art. 32[^56]
+###### Art. 32[^63]
 
 ###### Art. 33 Bonifications (art. 15 LPers)
 
@@ -432,15 +498,15 @@ Des bonifications peuvent être versées pour:
 - a. le travail du dimanche et le travail de nuit;
 - b. le travail par équipes ou les services de permanence.
 
-###### Art. 34[^57] Emploi à temps partiel (art. 15 LPers)
+###### Art. 34[^64] Emploi à temps partiel (art. 15 LPers)
 
 Le salaire et les allocations des collaborateurs employés à temps partiel sont proportionnels au taux d’occupation, sous réserve des dispositions de l’art. 41*a*.
 
-###### Art. 35[^58]
+###### Art. 35[^65]
 
 ## Section 2 Prestations sociales
 
-###### Art. 36[^59] Droit au maintien du salaire en cas de maladie ou d’accident <br>et imputation des prestations des assurances sociales (art. 29 et 30 LPers)
+###### Art. 36[^66] Droit au maintien du salaire en cas de maladie ou d’accident <br>et imputation des prestations des assurances sociales (art. 29 et 30 LPers)
 
 <sup>1</sup> En cas d’incapacité de travail à la suite d’une maladie ou d’un accident, les collaborateurs ont droit au maintien de leur salaire conformément aux dispositions des art. 36 à 36*c*.
 
@@ -450,7 +516,7 @@ Le salaire et les allocations des collaborateurs employés à temps partiel sont
 
 <sup>4</sup> Les prestations de l’assurance militaire, de la Caisse nationale suisse d’assurance en cas d’accidents (CNA) ou d’une autre assurance-accidents obligatoire sont imputées sur le salaire auquel le collaborateur concerné a droit en cas de maladie ou d’accident. Les rentes et les indemnités journalières de l’assurance-invalidité sont imputées dans la mesure où la somme de ces rentes et indemnités, du salaire et des prestations dues par l’assurance militaire, par la CNA ou par une autre assurance-accidents obligatoire dépasse le salaire auquel l’employé a droit avant réduction.
 
-###### Art. 36a[^60] Obligation du collaborateur de collaborer en cas d’incapacité de travail pour cause de maladie ou d’accident
+###### Art. 36a[^67] Obligation du collaborateur de collaborer en cas d’incapacité de travail pour cause de maladie ou d’accident
 
 <sup>1</sup> En cas d’absence d’une durée supérieure à trois jours ouvrés consécutifs, le collaborateur fait parvenir spontanément un certificat médical au service compétent.
 
@@ -465,7 +531,7 @@ Dans des cas dûment justifiés, ce service peut:
 
 <sup>4</sup> En cas de départ à l’étranger pendant une incapacité de travail, le collaborateur doit communiquer son lieu de résidence en temps utile et par écrit au service visé à l’art. 3 et fournir une attestation de son médecin traitant.
 
-###### Art. 36a<sup>bis</sup>[^61] Durée et étendue du maintien du salaire en cas de maladie <br>ou d’accident
+###### Art. 36a<sup>bis</sup>[^68] Durée et étendue du maintien du salaire en cas de maladie <br>ou d’accident
 
 <sup>1</sup>
 
@@ -483,13 +549,13 @@ Le droit au maintien du salaire en cas d’incapacité de travail à la suite d�
 
 <sup>5</sup> Le salaire auquel a droit un collaborateur rémunéré à l’heure est calculé sur la base du salaire horaire versé pour les heures de travail régulières réglementées par contrat ou sur la base du salaire moyen des douze mois qui précèdent le début de l’incapacité. Si le collaborateur a travaillé moins de douze mois avant son incapacité, c’est le salaire moyen qu’il a perçu durant la période où il a travaillé qui sert de référence.
 
-###### Art. 36b[^62] Réduction ou suppression des prestations
+###### Art. 36b[^69] Réduction ou suppression des prestations
 
 <sup>1</sup> Les prestations peuvent être réduites ou, dans des cas graves, supprimées si le collaborateur ne respecte pas son obligation de collaborer selon l’art. 36*a*, al. 2 à 4, ou s’il n’y satisfait pas pleinement.
 
 <sup>2</sup> En outre, les prestations peuvent être réduites si le collaborateur a provoqué la maladie ou l’accident intentionnellement ou par suite d’une négligence grave, ou qu’il s’est consciemment exposé à un danger extraordinaire ou lancé dans une entreprise téméraire.
 
-###### Art. 36c[^63] Interruption et nouveau délai du maintien du salaire en cas de maladie ou d’accident (art. 29 LPers)
+###### Art. 36c[^70] Interruption et nouveau délai du maintien du salaire en cas de maladie ou d’accident (art. 29 LPers)
 
 <sup>1</sup> Si le collaborateur recommence temporairement à travailler selon son taux d’occupation après le début de l’incapacité de travail, les délais fixés à l’art. 36*a**<sup>bis</sup>*, al. 1, sont prolongés du nombre de jours pendant lesquels il effectue la totalité du temps de travail quotidien réglementaire et satisfait aux exigences fixées dans le descriptif du poste.
 
@@ -507,6 +573,35 @@ Le droit au maintien du salaire en cas d’incapacité de travail à la suite d�
 
 <sup>4</sup> L’accueil d’enfants jusqu’à l’âge de six ans ou d’enfants handicapés en vue de leur adoption donne droit à un congé pleinement rétribué de deux mois. L’al. 3 s’applique par analogie.
 
+###### Art. 37a[^71] Congé de paternité, congé du partenaire enregistré et congé lors de l’adoption (art. 17a LPers)
+
+<sup>1</sup>
+
+Un congé payé pleinement rétribué de 20 jours de travail est accordé:
+
+- a. au père légal lors de la naissance d’un ou de plusieurs de ses enfants;
+- b. en cas de partenariat enregistré, lors de la naissance d’un ou de plusieurs enfants du partenaire;
+- c. au père adoptif lors de l’adoption d’un ou de plusieurs enfants selon l’art. 37, al. 4.
+
+<sup>2</sup> Dix jours de congé doivent être pris dans les six mois qui suivent la naissance ou l’adoption; les dix jours restants doivent être pris dans les douze mois. Le congé peut être pris en bloc ou à la journée.
+
+###### Art. 37b[^72] Congé pour la prise en charge d’un enfant gravement atteint dans sa santé (art. 17a LPers)
+
+<sup>1</sup> En cas d’absence pour cause de prise en charge d’un enfant gravement atteint dans sa santé à la suite d’une maladie ou d’un accident, le salaire intégral et les allocations sociales sont versés au collaborateur pendant 14 semaines au maximum.
+
+<sup>2</sup>
+
+L’enfant est réputé gravement atteint dans sa santé:
+
+- a. s’il a subi un changement majeur de son état physique ou psychique;
+- b. si l’évolution ou l’issue de ce changement est difficilement prévisible ou qu’il faut s’attendre à ce qu’il conduise à une atteinte durable ou croissante à l’état de santé ou au décès;
+- c. si l’enfant présente un besoin accru de prise en charge de la part des parents, et
+- d. si au moins un des deux parents doit interrompre son activité lucrative pour s’occuper de l’enfant.
+
+<sup>3</sup> Le congé de prise en charge doit être pris dans un délai de 18 mois à compter du premier jour de l’absence visée à l’al. 1.
+
+<sup>4</sup> Chaque cas de maladie ou d’accident ne donne droit qu’à un congé. Une rechute survenant après une période continue sans symptômes de 12 mois au minimum est considérée comme un nouveau cas.
+
 ###### Art. 38 Droit au salaire en cas de service militaire, de service de protection civile ou de service civil (art. 29, al. 1, LPers)
 
 <sup>1</sup> Les personnes astreintes au service militaire, à la protection civile et au service civil ont droit à l’intégralité de leur salaire pendant toute la durée de leur absence.
@@ -521,86 +616,97 @@ Le droit au maintien du salaire en cas d’incapacité de travail à la suite d�
 
 <sup>1</sup>
 
-L’invalidité consécutive à un accident professionnel ou à une maladie professionnelle assimilée à un accident professionnel donne droit à:[^64]
+L’invalidité consécutive à un accident professionnel ou à une maladie professionnelle assimilée à un accident professionnel donne droit à:[^73]
 
-- a.[^65] 100 % du salaire déterminant en cas d’incapacité de gain totale, jusqu’à l’âge du départ à la retraite selon l’art. 21 LAVS[^66];
-- b. la part correspondant au degré d’invalidité conformément à la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^67] en cas d’incapacité de gain partielle.
+- a.[^74] 100 % du salaire déterminant en cas d’incapacité de gain totale, jusqu’à l’âge du départ à la retraite selon l’art. 21 LAVS[^75];
+- b. la part correspondant au degré d’invalidité conformément à la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^76] en cas d’incapacité de gain partielle.
 
-<sup>2</sup> …[^68]
+<sup>2</sup> …[^77]
 
 <sup>3</sup> Les prestations d’assurance sont imputées.
 
-###### Art. 39a[^69] Invalidité professionnelle (art. 32j, al. 2, LPers)
+###### Art. 39a[^78]
 
-<sup>1</sup>
-
-Le service compétent selon l’art. 2 demande le versement d’une prestation d’invalidité professionnelle pour un collaborateur conformément au RP-EPF 1[^70] si:[^71]
-
-- a. s’il a atteint l’âge de 50 ans;
-- b.[^72] l’examen effectué par le médecin-conseil à la demande du service compétent selon l’art. 2 révèle que, pour des raisons de santé, le collaborateur est incapable d’exercer ou ne peut exercer que partiellement l’activité qu’il exerçait jusqu’alors ou une autre activité pouvant raisonnablement être exigée de lui;
-- c. si une décision de l’office AI compétent excluant le droit à une rente ou ne prévoyant qu’une rente partielle est entrée en force, et
-- d. si les mesures de réadaptation prises selon l’art. 47*a* n’ont pas eu d’effet, sans qu’il y ait faute du collaborateur.
-
-<sup>2</sup> Les modalités ainsi que le type et le montant de la prestation d’invalidité professionnelle sont fixés en fonction du RP-EPF 1.[^73]
-
-###### Art. 40[^74] Versement du salaire aux survivants (art. 29, al. 2, LPers)
+###### Art. 40[^79] Versement du salaire aux survivants (art. 29, al. 2, LPers)
 
 <sup>1</sup> En cas de décès d’un collaborateur, les survivants ont droit en tout à un sixième du salaire annuel en plus des éventuelles allocations visées aux art. 41 à 41*b*.
 
 <sup>2</sup> Sont considérés comme survivants l’époux ou l’épouse, le ou la partenaire enregistré, les enfants mineurs ou toute personne avec laquelle le défunt a formé une communauté de vie avant son décès. En l’absence de survivants, d’autres personnes envers lesquelles le collaborateur défunt a rempli une obligation d’entretien sont considérées comme telles.
 
-###### Art. 41[^75] Droit à l’allocation familiale (art. 31, al. 1 à 3, LPers)
+###### Art. 41[^80] Droit à l’allocation familiale (art. 31, al. 1 à 3, LPers)
 
-<sup>1</sup> L’allocation familiale est versée jusqu’à la fin du mois au cours duquel l’enfant atteint l’âge de seize ans.
+Le droit à l’allocation familiale est régi par l’art. 3 de la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^81].
 
-<sup>2</sup> Pour les enfants suivant une formation, elle est versée au maximum jusqu’à la fin du mois au cours duquel l’enfant atteint l’âge de 25 ans.
-
-<sup>3</sup> Pour les enfants présentant une incapacité de gain (art. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales[^76]), elle est versée au maximum jusqu’à la fin du mois au cours duquel l’enfant atteint l’âge de 20 ans.
-
-<sup>4</sup> ...[^77]
-
-###### Art. 41a[^78] Allocations complétant l’allocation familiale cantonale (art. 31, al. 1 à 3, LPers)[^79]
+###### Art. 41a[^82] Allocations complétant l’allocation familiale (art. 31, al. 1 à 3, LPers)
 
 <sup>1</sup>
 
-L’autorité compétente en vertu de l’art. 2 verse aux collaborateurs des allocations complétant l’allocation familiale cantonale si celle-ci est inférieure aux montants annuels suivants:[^80]
+L’autorité compétente en vertu de l’art. 2 verse aux collaborateurs des allocations complétant l’allocation familiale. Le montant total de l’allocation familiale selon la LAFam[^83], de l’allocation familiale cantonale et des allocations complétant l’allocation familiale s’élève, par an, au maximum à:
 
 - a. 4519 francs pour le premier enfant donnant droit aux allocations;
-- b. 2919 francs pour tout enfant supplémentaire donnant droit aux allocations;
-- c. 3298 francs pour tout enfant supplémentaire donnant droit aux allocations qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.[^81]
+- b. 2919 francs pour tout enfant supplémentaire donnant droit aux allocations prévues à l’art. 3, al. 1, let. a, LAFam.
+- c. 3298 francs pour tout enfant supplémentaire donnant droit aux allocations prévues à l’art. 3, al. 1, let. b, LAFam.
 
-<sup>2</sup>
+<sup>2</sup> Si la somme de l’allocation familiale selon la LAFam et de l’allocation familiale cantonale dépasse le montant visé à l’al. 1, let. a à c, le collaborateur n’a pas droit aux allocations complétant l’allocation familiale.
 
-Le montant des allocations complétant l’allocation familiale correspond à la différence entre le montant déterminant indiqué à l’al. 1 et le montant minimum fixé dans la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^82]. Sont prises en considération en tant qu’allocations familiales:
+<sup>3</sup>
 
-- a. les allocations familiales perçues pour le même enfant par d’autres personnes en application de la LAFam;
-- b. les allocations familiales, allocations pour enfants, allocations de formation professionnelle ou allocations pour charge d’assistance perçues pour le même enfant par le collaborateur ou par d’autres personnes auprès d’un autre employeur ou d’un autre service compétent.
+Les allocations familiales suivantes sont déduites des allocations complétant l’allocation familiale:
 
-<sup>3</sup> Les collaborateurs dont le taux d’activité est inférieur à 50 % ou qui ne perçoivent pas le salaire minimum donnant droit à des allocations pour enfants (art. 13, al. 3, LAFam) ne reçoivent pas d’allocations complétant l’allocation familiale.
+- a. les allocations familiales perçues pour le même enfant par d’autres personnes en application de la LAFam et des régimes cantonaux des allocations familiales;
+- b. les allocations familiales, allocations pour enfants, allocations de formation ou allocations pour charge d’assistance (obligatoires et surobligatoires) perçues pour le même enfant par le collaborateur ou par d’autres personnes auprès d’un autre employeur ou d’un autre service.
 
-<sup>4</sup> Les allocations complétant l’allocation familiale sont adaptées au renchérissement.
+<sup>4</sup> Les collaborateurs dont le taux d’occupation est inférieur à 50 % ou qui ne perçoivent pas le salaire minimum donnant droit à des allocations pour enfants (art. 13, al. 3, LAFam) reçoivent les allocations complétant l’allocation familiale seulement dans les cas de rigueur. Si plusieurs collaborateurs ont droit à des allocations familiales pour le même enfant, les allocations complétant l’allocation familiale leur sont versées pour autant que leur taux d’occupation total soit d’au moins 50 %.
 
-###### Art. 41b[^83] Allocation pour assistance aux proches parents (art. 31, al. 1 à 3, LPers)
+<sup>5</sup> Les allocations complétant l’allocation familiale sont adaptées au renchérissement.
+
+###### Art. 41b[^84] Allocation pour assistance aux proches parents (art. 31, al. 1 à 3, LPers)
 
 <sup>1</sup> L’autorité compétente en vertu de l’art. 2 peut verser la moitié du montant de l’allocation visée à l’art. 41*a*, al. 1, let. a, aux collaborateurs dont le conjoint ou le partenaire enregistré est empêché durablement d’exercer une activité lucrative pour cause de maladie grave.
 
 <sup>2</sup> L’allocation pour assistance aux proches parents est adaptée au renchérissement.
 
-###### Art. 42[^84] Prévoyance professionnelle (art. 32g, al. 5, LPers)
+###### Art. 42[^85] Prévoyance professionnelle (art. 32g, al. 5, LPers)
 
-<sup>1</sup> Conformément aux dispositions de la LPers et de la loi du 20 décembre 2006 relative à PUBLICA[^85] en matière de prévoyance professionnelle, les collaborateurs du domaine des EPF sont assurés auprès de PUBLICA.
+<sup>1</sup> Conformément aux dispositions de la LPers et de la loi du 20 décembre 2006 relative à PUBLICA[^86] en matière de prévoyance professionnelle, les collaborateurs du domaine des EPF sont assurés auprès de PUBLICA.
 
-<sup>2</sup> Le salaire et les éléments de salaire visés aux art. 24, 26, 27, 29 et 31 constituent le salaire déterminant et sont assurés auprès de PUBLICA dans le cadre des dispositions réglementaires.[^86]
+<sup>2</sup> Le salaire et les éléments de salaire visés aux art. 24, 26, 27, 29 et 31 constituent le salaire déterminant et sont assurés auprès de PUBLICA dans le cadre des dispositions réglementaires.[^87]
 
 <sup>3</sup> L’autorité compétente en vertu de l’art. 2 peut participer au rachat réglementaire si, lors d’un nouvel engagement, la prévoyance semble inadéquate au regard de l’importance de la fonction et des qualifications de la personne à engager.
 
-<sup>4</sup> Pour le reste, les dispositions du RP-EPF 1[^87] sont applicables.
+<sup>4</sup> Pour le reste, les dispositions du RP-EPF 1[^88] sont applicables.
 
-###### Art. 42a[^88] Rente transitoire (art. 32k, al. 2, LPers)
+###### Art. 42a[^89] Participation de l’employeur au financement de la rente transitoire (art. 32k, al. 2, LPers)
 
-<sup>1</sup> Si une personne perçoit une rente transitoire complète ou une demi-rente transitoire conformément au RP-EPF 1[^89], l’employeur assume une partie des coûts de financement de la rente transitoire effectivement perçue. Le montant de la participation de l’employeur est réglé à l’annexe 5.
+<sup>1</sup> Le collaborateur qui prend sa retraite avant l’âge fixé à l’art. 21 LAVS[^90] peut percevoir une rente transitoire réglementaire.
 
-<sup>2</sup> Il n’existe aucun droit à la participation de l’employeur si la durée des rapports de travail précédant immédiatement l’âge de la retraite est inférieure à 5 ans.
+<sup>2</sup>
+
+L’employeur participe au financement de la rente transitoire si le collaborateur:
+
+- a. prend à titre volontaire une retraite complète ou partielle;
+- b. a 62 ans révolus;
+- c. a été employé, immédiatement avant sa retraite, pendant au moins cinq ans auprès d’une institution du domaine des EPF;
+- d. a exercé pendant au moins cinq ans une fonction continuellement très pénible sur le plan physique ou psychique, et
+- e. demande le versement d’une rente transitoire complète ou d’une demi-rente transitoire.
+
+<sup>3</sup>
+
+Les activités visées à l’al. 2, let. d, se présentent notamment dans les cas suivants:
+
+- a. activités en présence d’agents physiques, chimiques ou biologiques qui peuvent représenter un danger pour la santé;
+- b. activités exercées dans des conditions de travail difficiles, notamment avec des températures extrêmes, des conditions climatiques rudes ou de mauvaises conditions de lumière;
+- c. activités avec de lourdes charges pour l’appareil locomoteur;
+- d. activités présentant un risque d’accident accru;
+- e. activités très répétitives, monotones ou émotionnellement difficiles, qui peuvent conduire à un fort stress psychique;
+- f. activités qui, de par leur nature, génèrent un stress psychique important dû à la pression exercée au niveau de la performance, des attentes ou de l’innovation, ou encore à la nécessité permanente de s’adapter à des techniques et technologies très récentes et pas encore éprouvées;
+- g. activités avec des horaires contraignants, telles que des engagements effectués dans le cadre de plans de service fixes ou le travail de nuit;
+
+<sup>4</sup> Le Conseil des EPF détermine, en accord avec les deux écoles polytechniques et les établissements de recherche, les fonctions dont l’exercice donne droit à une participation de l’employeur au financement de la rente transitoire.
+
+<sup>5</sup> La participation en pourcentage de l’employeur au financement de la rente transitoire est réglée à l’annexe 5.
+
+<sup>6</sup> L’autorité compétente pour gérer les rapports de travail en vertu de l’art. 2 examine si les conditions d’octroi d’une rente transitoire sont remplies et calcule le taux d’occupation moyen du collaborateur.
 
 ## Section 3 Autres prestations
 
@@ -610,7 +716,7 @@ Le montant des allocations complétant l’allocation familiale correspond à la
 
 <sup>2</sup> En accord avec les services compétents, les collaborateurs peuvent utiliser leurs propres outils, matériels et vêtements. Une indemnité peut être convenue à cet effet.
 
-<sup>3</sup> ...[^90]
+<sup>3</sup> ...[^91]
 
 ###### Art. 44 Frais (art. 18, al. 2, LPers)
 
@@ -622,11 +728,11 @@ Le montant des allocations complétant l’allocation familiale correspond à la
 
 ###### Art. 45 Prime de fidélité (art. 32, let. b, LPers)
 
-<sup>1</sup> Au terme de la 10<sup>e</sup> et de la 15<sup>e</sup> année d’engagement, une prime de fidélité est octroyée sous la forme d’un demi-mois de vacances payées supplémentaires ou d’un demi-mois de salaire. Au bout de la 20<sup>e</sup> année d’engagement, et ensuite après chaque tranche de cinq années d’engagement, une prime de fidélité correspondant à un mois de vacances payées supplémentaires ou à un mois de salaire est accordée.[^91]
+<sup>1</sup> Au terme de la 10<sup>e</sup> et de la 15<sup>e</sup> année d’engagement, une prime de fidélité est octroyée sous la forme d’un demi-mois de vacances payées supplémentaires ou d’un demi-mois de salaire. Au bout de la 20<sup>e</sup> année d’engagement, et ensuite après chaque tranche de cinq années d’engagement, une prime de fidélité correspondant à un mois de vacances payées supplémentaires ou à un mois de salaire est accordée.[^92]
 
-<sup>2</sup> En cas de rapports de travail de durée indéterminée, une prime de fidélité sous forme d’une semaine de vacances payées est offerte après la 5<sup>e</sup> année d’engagement.
+<sup>2</sup> …[^93]
 
-<sup>3</sup> Ces vacances payées doivent être prises dans les cinq ans, après quoi le droit s’éteint.[^92]
+<sup>3</sup> Ces vacances payées doivent être prises dans les cinq ans, après quoi le droit s’éteint.[^94]
 
 ###### Art. 46 Prestations particulières (art. 32, let. e et g, LPers)
 
@@ -636,11 +742,11 @@ Afin de conserver leur attrait sur le marché de l’emploi, les deux EPF et les
 - b. l’exploitation de restaurants du personnel, de locaux de rafraîchissement et d’autres installations contribuant à maintenir le niveau des prestations;
 - c. des réductions sur certains produits ou prestations.
 
-###### Art. 47[^93] Évaluation par un médecin-conseil
+###### Art. 47[^95] Évaluation par un médecin-conseil
 
 Le Conseil des EPF, les deux EPF et les établissements de recherche veillent à recourir à une évaluation par un médecin-conseil pour les examens médicaux et les mesures relevant de la médecine du travail.
 
-###### Art. 47a[^94] Mesures de réadaptation (art. 4, al. 2, let. g, LPers)
+###### Art. 47a[^96] Mesures de réadaptation (art. 4, al. 2, let. g, LPers)
 
 <sup>1</sup> Le Conseil des EPF, les deux EPF et les établissements de recherche encouragent la réintégration dans le monde du travail. Si un collaborateur est empêché de travailler pour cause de maladie ou d’accident, l’autorité compétente en vertu de l’art. 2 met en œuvre tous les moyens appropriés et raisonnables pour le réintégrer dans le monde du travail (mesures de réadaptation). Elle fait appel à des services spécialisés dans le cadre des clarifications qu’elle effectue à cet effet.
 
@@ -657,7 +763,7 @@ Le Conseil des EPF, les deux EPF et les instituts de recherche remboursent les f
 
 <sup>2</sup> Aussi longtemps que la décision n’a pas été prise, seule une garantie de frais est fournie.
 
-###### Art. 49[^95] Indemnité (art. 19, al. 3 et 5, LPers)
+###### Art. 49[^97] Indemnité (art. 19, al. 3 et 5, LPers)
 
 <sup>1</sup>
 
@@ -684,7 +790,7 @@ Le calcul de l’indemnité à verser doit notamment prendre en compte:
 
 <sup>6</sup> Les collaborateurs réengagés par un employeur au sens de l’art. 3 LPers dans un délai d’un an, doivent rembourser l’indemnité au prorata.
 
-<sup>7</sup> L’indemnité versée aux autres membres des directions des EPF ou des établissements de recherche en cas de résiliation des rapports de travail sans qu’il y ait faute de leur part ou de résiliation d’un commun accord est régie par l’art. 7, al. 4, de l’ordonnance du 19 novembre 2003 sur le domaine des EPF[^96].
+<sup>7</sup> L’indemnité versée aux autres membres des directions des EPF ou des établissements de recherche en cas de résiliation des rapports de travail sans qu’il y ait faute de leur part ou de résiliation d’un commun accord est régie par l’art. 7, al. 4, de l’ordonnance du 19 novembre 2003 sur le domaine des EPF[^98].
 
 ## Section 4 Vacances et congés
 
@@ -698,19 +804,19 @@ Les jours fériés usuels au lieu de service sont des jours chômés.
 
 <sup>2</sup> Le droit aux vacances passe à six semaines l’année où le collaborateur atteint l’âge de 50 ans.
 
-<sup>3</sup> Les jeunes ont droit à six semaines de vacances jusqu’à l’année civile durant laquelle ils atteignent l’âge de 20 ans révolus.[^97]
+<sup>3</sup> Les jeunes ont droit à six semaines de vacances jusqu’à l’année civile durant laquelle ils atteignent l’âge de 20 ans révolus.[^99]
 
 <sup>4</sup> Les supérieurs hiérarchiques fixent la date des vacances d’un commun accord avec leurs collaborateurs en tenant compte des besoins du service.
 
-<sup>5</sup> Le droit aux vacances doit être exercé durant l’année civile où il prend naissance. A condition de tenir compte des intérêts du service et avec l’accord du supérieur hiérarchique, des dérogations sont autorisées.[^98]
+<sup>5</sup> Le droit aux vacances doit être exercé durant l’année civile où il prend naissance. A condition de tenir compte des intérêts du service et avec l’accord du supérieur hiérarchique, des dérogations sont autorisées.[^100]
 
 <sup>6</sup> Les vacances qui n’ont pas été prises ne peuvent être réglées en espèces qu’après la fin des rapports de travail.
 
-<sup>7</sup> En cas d’absences pour cause de service militaire, de protection civile, de service civil, d’accident ou de maladie dépassant au total trois mois sur une année civile, le droit annuel aux vacances est réduit de <sup>1</sup>/<sub>12</sub> pour chaque mois d’absence complet supplémentaire. En cas d’absence prolongée pour cause de maladie ou d’accident, le droit annuel aux vacances est réduit, à partir de la deuxième année civile, de <sup>1</sup>/<sub>12</sub> pour chaque mois d’absence complet supplémentaire. Dans le cas des congés non payés, le droit aux vacances est réduit dès le deuxième mois.[^99]
+<sup>7</sup> En cas d’absences pour cause de service militaire, de protection civile, de service civil, d’accident ou de maladie dépassant au total trois mois sur une année civile, le droit annuel aux vacances est réduit de <sup>1</sup>/<sub>12</sub> pour chaque mois d’absence complet supplémentaire. En cas d’absence prolongée pour cause de maladie ou d’accident, le droit annuel aux vacances est réduit, à partir de la deuxième année civile, de <sup>1</sup>/<sub>12</sub> pour chaque mois d’absence complet supplémentaire. Dans le cas des congés non payés, le droit aux vacances est réduit dès le deuxième mois.[^101]
 
 <sup>8</sup> Pour les emplois à temps partiel, le droit aux vacances est réduit au prorata du degré d’occupation.
 
-###### Art. 52 Congés (art. 17 et 17a, al. 4, LPers)[^100]
+###### Art. 52 Congés (art. 17 et 17a, al. 4, LPers)[^102]
 
 <sup>1</sup> Les collaborateurs peuvent, sur requête motivée, prendre dans certains cas un congé payé, partiellement payé ou non payé, à condition que cela ne compromette pas de manière intolérable le bon déroulement du travail. Le temps de travail rémunéré est fonction du degré d’occupation.
 
@@ -719,27 +825,27 @@ Les jours fériés usuels au lieu de service sont des jours chômés.
 | a. pour son propre mariage |  | 6 jours |
 |---|---|---|
 | b. pour le mariage d’un membre de sa famille |  | 1 jour |
-| c.[^101] pour la naissance de son enfant (congé de paternité) |  | 10 jours |
-| d.[^102] pour les premiers soins et l’organisation de la suite <br>du traitement d’un malade dans son propre ménage ou de ses propres parents si tant est qu’il n’existe aucune autre possibilité de prise en charge |  | le temps nécessaire, jusqu’à 3 jours <br>par événement |
+| c.[^103] … |  |  |
+| d.[^104] pour les premiers soins et l’organisation de la suite <br>du traitement d’un malade dans son propre ménage ou de ses propres parents si tant est qu’il n’existe aucune autre possibilité de prise en charge |  | le temps nécessaire, jusqu’à 3 jours <br>par événement |
 | e. pour des affaires scolaires importantes ou des examens médicaux concernant des enfants de moins de 16 ans, s’il assume l’éducation de ces derniers |  | jusqu’à 5 jours par année civile |
 | f. pour son propre déménagement |  | 1 jour par année civile |
-| g.[^103] pour diriger des cours «Jeunesse et Sport» ou de sport pour personnes handicapées et pour en assurer l’encadrement |  | jusqu’à 5 jours par année civile |
-| h.[^104] pour le recrutement, l’inspection et la remise de matériel militaire |  | le temps nécessaire conformément à l’ordre de marche |
+| g.[^105] pour diriger des cours «Jeunesse et Sport» ou de sport pour personnes handicapées et pour en assurer l’encadrement |  | jusqu’à 5 jours par année civile |
+| h.[^106] pour le recrutement, l’inspection et la remise de matériel militaire |  | le temps nécessaire conformément à l’ordre de marche |
 | i. pour des exercices et des interventions dans le cadre des sapeurs-pompiers |  | le temps nécessaire |
-| j.[^105] en cas de décès d’un parent proche ou dans son propre ménage |  | 5 jours |
-| k.[^106] en cas de décès d’un membre de sa famille ou d’un parent hors de son propre ménage |  | 1 à 3 jours selon le besoin |
-| l.[^107] pour assister aux obsèques d’un proche ou d’un collègue de travail |  | le temps nécessaire, ½ journée au maximum |
+| j.[^107] en cas de décès d’un parent proche ou dans son propre ménage |  | 5 jours |
+| k.[^108] en cas de décès d’un membre de sa famille ou d’un parent hors de son propre ménage |  | 1 à 3 jours selon le besoin |
+| l.[^109] pour assister aux obsèques d’un proche ou d’un collègue de travail |  | le temps nécessaire, ½ journée au maximum |
 | m. pour participer aux réunions ordinaires d’organisations syndicales |  | 6 jours pour deux années civiles |
-| n.[^108] pour des activités au sein des associations du personnel |  | jusqu’à 30 jours après entente avec les partenaires sociaux |
+| n.[^110] pour des activités au sein des associations du personnel |  | jusqu’à 30 jours après entente avec les partenaires sociaux |
 | o. pour l’exercice de fonctions publiques |  | jusqu’à 15 jours par année civile |
 
 <sup>3</sup> Les absences prévisibles ne sont considérées comme du temps de travail que si les activités en question ne peuvent se dérouler durant les loisirs ou dans le cadre d’horaires flexibles. En font partie les visites chez le médecin, les thérapies et les convocations par un service administratif pour une affaire non privée.
 
 <sup>4</sup> Aucun congé payé n’est accordé pour le règlement d’affaires privées.
 
-<sup>5</sup> …[^109]
+<sup>5</sup> …[^111]
 
-###### Art. 52a[^110] Congé non payé ou partiellement payé (art. 17 et 31, al. 5, LPers)
+###### Art. 52a[^112] Congé non payé ou partiellement payé (art. 17 et 31, al. 5, LPers)
 
 <sup>1</sup> Des congés non payés ou partiellement payés peuvent être accordés à condition qu’ils ne compromettent pas le bon déroulement du travail. Ils ne doivent en principe pas dépasser un an.
 
@@ -757,13 +863,13 @@ Les jours fériés usuels au lieu de service sont des jours chômés.
 
 Les collaborateurs sont tenus d’accomplir les tâches spécifiées dans leur contrat de travail de manière compétente et responsable, de se conformer aux directives de l’entreprise et à celles de leurs supérieurs hiérarchiques et de se montrer loyaux et coopératifs avec leurs collègues.
 
-###### Art. 53a[^111] Défense des intérêts de la Confédération, du Conseil des EPF, des deux EPF et des établissements de recherche
+###### Art. 53a[^113] Défense des intérêts de la Confédération, du Conseil des EPF, des deux EPF et des établissements de recherche
 
 <sup>1</sup> Les collaborateurs s’acquittent des tâches qui leur sont confiées indépendamment de leurs intérêts personnels; ils évitent les conflits entre leurs intérêts privés et ceux de la Confédération, du Conseil des EPF, des deux EPF et des établissements de recherche.
 
 <sup>2</sup> Le service compétent selon l’art. 2 s’assure que les collaborateurs mariés, vivant en concubinage, ayant un lien de parenté proche ou de parenté par alliance se voient confier des tâches de manière à ce qu’ils ne travaillent pas directement ensemble ou ne soient pas directement subordonnés l’un à l’autre. Les collaborateurs signalent toute relation de ce type à leur supérieur hiérarchique.
 
-###### Art. 53b[^112] Récusation
+###### Art. 53b[^114] Récusation
 
 <sup>1</sup> Les collaborateurs se récusent lorsqu’ils ont un intérêt personnel dans une affaire ou risquent d’être partiaux pour d’autres motifs. L’apparence de partialité suffit à motiver la récusation.
 
@@ -783,15 +889,15 @@ Sont réputés être des motifs de partialité, notamment:
 
 <sup>2</sup> Les services compétents peuvent convenir d’un aménagement particulier du temps de travail avec les collaborateurs ou les représentants du personnel.
 
-<sup>2bis</sup> En accord avec le service compétent, la prestation de travail peut être fournie en dehors du lieu de travail.[^113]
+<sup>2bis</sup> En accord avec l’autorité compétente, des formes de travail flexibles, en particulier l’exécution de la prestation de travail en dehors du lieu de travail, peuvent être convenues dans la mesure où la nature de l’activité et les besoins du service le permettent. Les deux EPF, les établissements de recherche et le Conseil des EPF peuvent réglementer les formes de travail flexibles admises pour leur personnel et conviennent, le cas échéant, avec leurs collaborateurs du lieu où la prestation de travail est fournie.[^115]
 
-<sup>3</sup> Le temps consacré aux voyages de service en Suisse est considéré comme du temps de travail. En cas de voyages de service à l’étranger, le temps de travail réglementaire convenu est pris en compte.[^114]
+<sup>3</sup> Le temps consacré aux voyages de service en Suisse est considéré comme du temps de travail. En cas de voyages de service à l’étranger, le temps de travail réglementaire convenu est pris en compte.[^116]
 
 <sup>4</sup> Le travail doit être interrompu durant au moins 30 minutes pour la pause de midi. Une pause de 15 minutes le matin et l’après-midi est comptée comme du temps de travail.
 
 <sup>5</sup> Les deux EPF et les instituts de recherche règlent, d’entente avec les représentants du personnel, les modalités concernant le travail par équipes et le service de permanence.
 
-###### Art. 54a[^115] Documentation du temps de travail et des absences (art. 17a LPers)
+###### Art. 54a[^117] Documentation du temps de travail et des absences (art. 17a LPers)
 
 <sup>1</sup> Tous les collaborateurs sont tenus de documenter leurs absences pour cause de vacances, de congé, de maternité, de maladie, d’accident, de service militaire, de protection civile ou de service civil ainsi que les congés payés liés aux primes de fidélité.
 
@@ -799,21 +905,23 @@ Sont réputés être des motifs de partialité, notamment:
 
 ###### Art. 55 Heures d’appoint et heures supplémentaires (art. 17 LPers)
 
-<sup>1</sup> En cas de surcroît de travail extraordinaire ou en raison d’un travail urgent, le service compétent peut ordonner ou autoriser des heures d’appoint ou des heures supplémentaires moyennant un préavis. Le service compétent planifie avec les collaborateurs la compensation des heures d’appoint ou des heures supplémentaires ordonnées ou autorisées.[^116]
+<sup>1</sup> En cas de surcroît de travail extraordinaire ou en raison d’un travail urgent, le service compétent peut ordonner ou autoriser des heures d’appoint ou des heures supplémentaires moyennant un préavis. Le service compétent planifie avec les collaborateurs la compensation des heures d’appoint ou des heures supplémentaires ordonnées ou autorisées.[^118]
 
 <sup>2</sup> Les heures d’appoint sont des heures de travail effectuées au-delà de l’horaire hebdomadaire convenu pour les personnes employées à plein temps ou à temps partiel mais n’excédant pas 45 heures, à savoir la durée maximum égale de la semaine de travail. Au-delà de ces 45 heures, on parle d’heures supplémentaires. Le total de ces dernières ne doit pas dépasser 170 heures par année.
 
-<sup>3</sup> Les heures d’appoint doivent être compensées par des congés de même durée.[^117]
+<sup>3</sup> Les heures d’appoint doivent être compensées par des congés de même durée.[^119]
 
-<sup>4</sup> Si les heures d’appoint ne peuvent pas être compensées, l’employeur est tenu de les payer au tarif habituel, sans supplément.[^118]
+<sup>4</sup> Si les heures d’appoint ne peuvent pas être compensées, l’employeur est tenu de les payer au tarif habituel, sans supplément.[^120]
 
-<sup>4bis</sup> La compensation et la rétribution des heures supplémentaires sont régies par les dispositions de la loi du 13 mars 1964 sur le travail[^119].[^120]
+<sup>4bis</sup> La compensation et la rétribution des heures supplémentaires sont régies par les dispositions de la loi du 13 mars 1964 sur le travail[^121] pour les collaborateurs qui entrent dans son champ d’application. Dans la mesure du possible, un accord doit être trouvé afin que les heures supplémentaires effectuées soient compensées par du temps libre.[^122]
 
-<sup>5</sup> Les deux EPF et les établissements de recherche s’assurent que le nombre d’heures d’appoint rétribuées ne dépasse pas 100 par année et que le nombre d’heures reportées sur l’année suivante n’excède pas 100 au total.[^121]
+<sup>5</sup> Les deux EPF et les établissements de recherche s’assurent que le nombre d’heures d’appoint rétribuées ne dépasse pas 100 par année et que le nombre d’heures reportées sur l’année suivante n’excède pas 100 au total.[^123]
 
-<sup>6</sup> La non-rétribution des heures d’appoint peut être prévue dans le contrat de travail des cadres.[^122]
+<sup>6</sup> La non-rétribution des heures d’appoint peut être prévue dans le contrat de travail des cadres.[^124]
 
-###### Art. 56[^123] Activités accessoires des collaborateurs
+<sup>7</sup> Si le collaborateur a effectué des heures de travail qui n’ont pas été ordonnées et qui n’étaient pas connues de l’autorité compétente au sens de l’art. 2, celles-ci ne peuvent être reconnues comme heures d’appoint et heures supplémentaires que si le collaborateur les fait valoir dans un délai de six mois et qu’une preuve attestant les heures en question est fournie.[^125]
+
+###### Art. 56[^126] Activités accessoires des collaborateurs
 
 <sup>1</sup> Les collaborateurs annoncent à leur supérieur hiérarchique toutes les charges publiques et les activités rétribuées qu’ils exercent en dehors de leurs rapports de travail, notamment les charges d’enseignement extérieures, les activités de conseil, les mandats au sein de conseils d’administration et les autres services.
 
@@ -843,17 +951,17 @@ L’annonce ou la demande d’autorisation doit être soumise à l’échelon hi
 - c. la nature et l’ampleur du recours à l’infrastructure;
 - d. les conflits d’intérêts potentiels.
 
-###### Art. 56a[^124] Activités accessoires des autres membres des directions des EPF ou des établissements de recherche
+###### Art. 56a[^127] Activités accessoires des autres membres des directions des EPF ou des établissements de recherche
 
-<sup>1</sup> L’exercice d’activités accessoires par les autres membres des directions des EPF ou des établissements de recherche, est régi par l’art. 7*a* de l’ordonnance du 19 décembre 2003 sur le domaine des EPF[^125].
+<sup>1</sup> L’exercice d’activités accessoires par les autres membres des directions des EPF ou des établissements de recherche, est régi par l’art. 7*a* de l’ordonnance du 19 décembre 2003 sur le domaine des EPF[^128].
 
-<sup>2</sup> Le Conseil des EPF décide, sur présentation d’une demande, s’il renonce entièrement ou partiellement à se faire remettre la part de revenu provenant d’activités accessoires visée à l’art. 11, al. 5, de l’ordonnance du 19 décembre 2003 sur les salaires des cadres[^126].
+<sup>2</sup> Le Conseil des EPF décide, sur présentation d’une demande, s’il renonce entièrement ou partiellement à se faire remettre la part de revenu provenant d’activités accessoires visée à l’art. 11, al. 5, de l’ordonnance du 19 décembre 2003 sur les salaires des cadres[^129].
 
-###### Art. 56b[^127] Acceptation d’avantages (art. 21, al. 3, LPers)
+###### Art. 56b[^130] Acceptation d’avantages (art. 21, al. 3, LPers)
 
-<sup>1</sup> Dans le cadre de leur activité professionnelle, les collaborateurs n’acceptent de tiers, ni pour eux-mêmes ni pour leurs proches, de dons ou d’autres avantages qui vont au-delà de marques de civilité de faible importance conformes aux usages sociaux ou qui sont susceptibles de créer des liens de dépendance. Par avantage de faible importance, on entend tout don en nature dont la valeur marchande n’excède pas 200 francs.[^128]
+<sup>1</sup> Dans le cadre de leur activité professionnelle, les collaborateurs n’acceptent de tiers, ni pour eux-mêmes ni pour leurs proches, de dons ou d’autres avantages qui vont au-delà de marques de civilité de faible importance conformes aux usages sociaux ou qui sont susceptibles de créer des liens de dépendance. Par avantage de faible importance, on entend tout don en nature dont la valeur marchande n’excède pas 200 francs.[^131]
 
-<sup>2</sup> En cas de doute, la décision appartient à l’échelon hiérarchique supérieur.[^129]
+<sup>2</sup> En cas de doute, la décision appartient à l’échelon hiérarchique supérieur.[^132]
 
 ###### Art. 57 Secret professionnel, secret d’affaires et secret de fonction (art. 22 LPers)
 
@@ -863,13 +971,13 @@ L’annonce ou la demande d’autorisation doit être soumise à l’échelon hi
 
 <sup>3</sup> Dans le cadre d’un interrogatoire ou d’une procédure judiciaire les collaborateurs ne doivent s’exprimer en tant que partie, témoin ou expert, à propos d’observations qu’ils auraient faites dans l’exercice de leur mandat ou de leurs fonctions et qui se rapportent à leurs activités professionnelles, que lorsqu’ils y ont été autorisés par le service compétent.
 
-# Chapitre 5a Manquement aux obligations professionnelles[^130]
+# Chapitre 5a Manquement aux obligations professionnelles[^133]
 
-###### Art. 58[^131] Enquête administrative (art. 25 LPers)
+###### Art. 58[^134] Enquête administrative (art. 25 LPers)
 
-Lorsqu’il y a lieu d’établir si un état de fait exige une intervention d’office pour sauvegarder l’intérêt public, le service compétent selon l’art. 2 ouvre une enquête administrative. Les art. 27*a* à 27*j* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^132] s’appliquent par analogie.
+Lorsqu’il y a lieu d’établir si un état de fait exige une intervention d’office pour sauvegarder l’intérêt public, le service compétent selon l’art. 2 ouvre une enquête administrative. Les art. 27*a* à 27*j* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^135] s’appliquent par analogie.
 
-###### Art. 58a[^133] Enquête disciplinaire (art. 25 LPers)
+###### Art. 58a[^136] Enquête disciplinaire (art. 25 LPers)
 
 <sup>1</sup> Le service compétent selon l’art. 2 ouvre une enquête disciplinaire. Il désigne la personne qui en sera chargée. Il peut confier l’enquête à des personnes extérieures au domaine des EPF.
 
@@ -877,16 +985,16 @@ Lorsqu’il y a lieu d’établir si un état de fait exige une intervention d�
 
 <sup>3</sup>
 
-Pour autant qu’il n’existe aucun motif de résiliation selon l’art. 10, al. 3 et 4, LPers, le service compétent selon l’art. 2 peut, sur la base des résultats de l’enquête, ordonner les mesures suivantes en cas de manquement aux obligations professionnelles:[^134]
+Pour autant qu’il n’existe aucun motif de résiliation selon l’art. 10, al. 3 et 4, LPers, le service compétent selon l’art. 2 peut, sur la base des résultats de l’enquête, ordonner les mesures suivantes en cas de manquement aux obligations professionnelles:[^137]
 
-- a.[^135] par négligence: blâme ou changement du domaine d’activité;
+- a.[^138] par négligence: blâme ou changement du domaine d’activité;
 - b. intentionnellement ou par négligence grave: outre les mesures prévues à la let. a une réduction du salaire de 10 % pendant un an au plus au maximum, un changement des horaires ou du lieu de travail.
 
 <sup>4</sup> Si les mêmes faits donnent lien à une enquête disciplinaire et à une procédure pénale, la décision relative aux mesures disciplinaires peut être ajournée jusqu’à la fin de la procédure pénale.
 
 <sup>5</sup> Toute mesure doit être ordonnée dans un délai d’un an à compter de la découverte du manquement aux obligations professionnelles, mais au plus tard trois ans après le dernier manquement aux dites obligations. La prescription est suspendue pendant la durée de la procédure pénale engagée en raison du même fait ou jusqu’à droit connu sur les recours exercés dans la procédure d’enquête disciplinaire.
 
-###### Art. 58b[^136] Transmission du dossier au Ministère public de la Confédération (art. 25 LPers)
+###### Art. 58b[^139] Transmission du dossier au Ministère public de la Confédération (art. 25 LPers)
 
 Lorsque le manquement aux obligations professionnelles constitue en même temps une infraction aux législations pénales fédérales ou cantonales, le service compétent selon l’art. 2 transmet le dossier de l’enquête et les procès-verbaux interrogatoire au Ministère public de la Confédération.
 
@@ -898,7 +1006,7 @@ Lorsque le manquement aux obligations professionnelles constitue en même temps 
 
 ###### Art. 59 Compétences
 
-<sup>1</sup> Les deux EPF et les instituts de recherche veillent au respect des dispositions prévues par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^137] et l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^138].
+<sup>1</sup> Les deux EPF et les instituts de recherche veillent au respect des dispositions prévues par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^140] et l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^141].
 
 <sup>2</sup>
 
@@ -913,7 +1021,7 @@ Ils déterminent pour leur domaine les services compétents pour le traitement:
 
 <sup>3</sup> Avant l’introduction ou la modification d’un système ou d’un fichier, les employés ou les associations du personnel qui les représentent sont consultés.
 
-<sup>4</sup> Les deux EPF et les instituts de recherche sont tenus de déclarer tous leurs fichiers, avant qu’ils soient rendus publics, au Préposé fédéral à la protection des données et à la transparence[^139] pour enregistrement (art. 11 LPD, art. 3 OLPD).
+<sup>4</sup> Les deux EPF et les instituts de recherche sont tenus de déclarer tous leurs fichiers, avant qu’ils soient rendus publics, au Préposé fédéral à la protection des données et à la transparence[^142] pour enregistrement (art. 11 LPD, art. 3 OLPD).
 
 ###### Art. 60 Principes de traitement
 
@@ -934,14 +1042,14 @@ Les délais suivants sont applicables pour la conservation des données:
 - c. pour les données portant sur des mesures sociales, administratives ou pénales, ainsi que des mesures relatives aux poursuites: cinq ans après la mise en œuvre des mesures;
 - d. pour les profils de la personnalité: cinq ans après le relevé des données, à moins que la personne concernée ait consenti par écrit à une durée de conservation plus longue.
 
-<sup>6</sup> Après expiration du délai de conservation, les art. 21 et 22 LPD[^140] doivent être appliqués. Dans certains cas particuliers, le Conseil des EPF peut, à la demande du service compétent, proroger les délais prévus à l’al. 5.
+<sup>6</sup> Après expiration du délai de conservation, les art. 21 et 22 LPD[^143] doivent être appliqués. Dans certains cas particuliers, le Conseil des EPF peut, à la demande du service compétent, proroger les délais prévus à l’al. 5.
 
 <sup>7</sup>
 
 Les deux EPF et les instituts de recherche règlent les cas particuliers pour leur personnel. Ils fixent les mesures de sécurité applicables aux fichiers électroniques. À l’exception des données personnelles sensibles selon l’art. 3, let. c, LPD, et des profils de la personnalité selon l’art. 3, let. d, LPD, l’accès aux données par procédure d’appel peut être envisagé pour:
 
 - a. la Centrale de compensation de l’assurance-vieillesse et survivants: données nécessaires à la mise à jour des comptes individuels du personnel;
-- b.[^141] …
+- b.[^144] …
 - c. la Caisse de pensions: données nécessaires à la mise à jour des comptes individuels du personnel;
 - d. la Poste Suisse: données nécessaires au versement des salaires du personnel.
 
@@ -957,15 +1065,15 @@ Les deux EPF et les instituts de recherche règlent les cas particuliers pour le
 
 ## Section 2 Recours
 
-###### Art. 62[^142] Organe interne de recours et procédure (art. 37, al. 3, de la loi sur les EPF)[^143]
+###### Art. 62[^145] Organe interne de recours et procédure (art. 37, al. 3, de la loi sur les EPF)[^146]
 
 <sup>1</sup> L’organe interne de recours contre les décisions de première instance rendues par les EPF et les établissements de recherche est la Commission de recours interne des EPF.
 
-<sup>2</sup> Les décisions du Conseil des EPF et de la Commission de recours interne des EPF peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. [^144]
+<sup>2</sup> Les décisions du Conseil des EPF et de la Commission de recours interne des EPF peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. [^147]
 
 ###### Art. 63 Prescription (art. 34 LPers)
 
-Les délais de prescription pour des prétentions qui découlent des rapports de travail se fondent sur les art. 127 et 128 du code des obligations[^145].
+Les délais de prescription pour des prétentions qui découlent des rapports de travail se fondent sur les art. 127 et 128 du code des obligations[^148].
 
 ## Section 3 Modification et abrogation du droit en vigueur
 
@@ -973,19 +1081,23 @@ Les délais de prescription pour des prétentions qui découlent des rapports de
 
 Sont abrogés:
 
-- 1. l’ordonnance du 25 février 1987 sur des rapports de service spéciaux dans les écoles polytechniques fédérales et leurs établissements annexes[^146];
-- 2. l’ordonnance du 23 janvier 1991 sur les assistants des EPF[^147];
-- 3. le règlement du 14 novembre 1969 concernant l’engagement d’assistants aux écoles polytechniques fédérales[^148];
-- 4. l’ordonnance du 31 mars 1993 sur la nomination des agents du domaine des EPF[^149];
-- 5.[^150] l’ordonnance du 19 septembre 2002 relative à l’assurance des employés du domaine des EPF dans la Caisse fédérale de pensions PUBLICA[^151].
+- 1. l’ordonnance du 25 février 1987 sur des rapports de service spéciaux dans les écoles polytechniques fédérales et leurs établissements annexes[^149];
+- 2. l’ordonnance du 23 janvier 1991 sur les assistants des EPF[^150];
+- 3. le règlement du 14 novembre 1969 concernant l’engagement d’assistants aux écoles polytechniques fédérales[^151];
+- 4. l’ordonnance du 31 mars 1993 sur la nomination des agents du domaine des EPF[^152];
+- 5.[^153] l’ordonnance du 19 septembre 2002 relative à l’assurance des employés du domaine des EPF dans la Caisse fédérale de pensions PUBLICA[^154].
 
 ###### Art. 65 Modification du droit en vigueur
 
-…[^152]
+…[^155]
 
-###### Art. 65a[^153] Disposition transitoire concernant la modification du 5 mars 2020
+###### Art. 65a[^156] Disposition transitoire concernant la modification du 5 mars 2020
 
 Les droits relatifs au maintien du salaire en cas de maladie ou d’accident qui ont été constitués avant l’entrée en vigueur de la modification du 5 mars 2020 sont soumis à l’ancien droit.
+
+###### Art. 65b[^157] Dispositions transitoires concernant la modification du 22 septembre 2021
+
+Les collaborateurs qui auront 59 ans révolus avant le 1<sup>er</sup> janvier 2022 et prendront une retraite anticipée d’ici au 1<sup>er</sup> janvier 2025 au plus tard peuvent faire valoir leur droit à une rente transitoire selon l’ancien droit.
 
 ## Section 4 Entrée en vigueur
 
@@ -1132,7 +1244,7 @@ Les salaires minimaux correspondent aux montants annuels bruts suivants:
 | 1. Doctorants <br>(en tenant compte du temps octroyé pour la thèse de doctorat et indépendamment du taux d’occupation; si le salaire est financé par différentes sources, c’est le montant total qui doit atteindre le salaire minimal) | 47 040 francs |
 |---|---|
 | 2. Postdoctorants (à temps plein) | 80 000 francs |
-| 3. Autres collaborateurs[^154] (à temps plein)[tab]a. sans doctorat[tab]b. avec doctorat | [tab][tab]40 000 francs[tab]68 630 francs |
+| 3. Autres collaborateurs[^158] (à temps plein)[tab]a. sans doctorat[tab]b. avec doctorat | [tab][tab]40 000 francs[tab]68 630 francs |
 
 Annexe 4
 
@@ -1142,166 +1254,168 @@ Annexe 5
 
 # Participation de l’employeur au financement de la rente transitoire
 
-| Age de la retraite | Plan standard<br>(échelons fonctionnels) |  |  | Plan pour cadres 1<br>(échelons<br>fonctionnels) | Plan pour cadres 2<br>(échelons fonctionnels) |
+| Âge de la retraite | Plan standard<br>(échelons fonctionnels) |  |  | Plan pour cadres 1<br>(échelons fonctionnels) | Plan pour cadres 2<br>(échelons fonctionnels) |
 |---|---|---|---|---|---|
 |  | 1 à 3 | 4 à 6 | 7 à 9 | 10 à 12 | 13 à 15 |
-| 60 | 80 % | 55 % | 50 % | 50 % | 50 % |
-| 61 | 85 % | 60 % | 50 % | 50 % | 50 % |
-| 62 | 90 % | 70 % | 50 % | 50 % | 50 % |
-| 63 | 95 % | 75 % | 55 % | 50 % | 50 % |
-| 64 | 100 % | 80 % | 60 % | 50 % | 50 % |
+| 62 | 80 % | 60% | 45 % | 40 % | 40 % |
+| 63 | 85 % | 65 % | 50% | 45 % | 45 % |
+| 64 | 90 % | 70 % | 55 % | 50 % | 50 % |
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
 [^2]: RS 172.220.1
 [^3]: RS 172.220.11
 [^4]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^5]: RS 414.110
-[^6]: Introduite par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^7]: RS 172.220.113.40
-[^8]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]. Actuellement: LF du 13 déc. 2002 (RS 412.10).
-[^9]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^10]: Introduite par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^11]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
+[^5]: Le renvoi a été adapté au 1er nov. 2021 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^6]: RS 414.110
+[^7]: Introduite par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
+[^8]: RS 172.220.113.40
+[^9]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]. Actuellement: LF du 13 déc. 2002 (RS 412.10).
+[^10]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^11]: Introduite par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
 [^12]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^13]: Abrogé par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, avec effet au 1er juil. 2004 (RO 2004 3301).
-[^14]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^15]: Introduite par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^16]: RS 414.110
-[^17]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^18]: Introduite par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^19]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^20]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^21]: RS 823.111
-[^22]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^13]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
+[^14]: Abrogé par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, avec effet au 1er juil. 2004 (RO 2004 3301).
+[^15]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^16]: Introduite par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
+[^17]: RS 414.110
+[^18]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^19]: Introduite par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
+[^20]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^21]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^22]: RS 823.111
 [^23]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^24]: Abrogé par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1777).
-[^25]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^26]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^27]: RS 831.10
-[^28]: Introduit par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^29]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^30]: RS 220
-[^31]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^32]: Abrogée par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1777).
-[^33]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^24]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^25]: Abrogé par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1777).
+[^26]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^27]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^28]: RS 831.10
+[^29]: Introduit par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^30]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^31]: RS 220
+[^32]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^33]: RS 831.10
 [^34]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^35]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^36]: RS 172.220.142.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
-[^37]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
-[^38]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^39]: RS 414.110
-[^40]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^41]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^42]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^43]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^44]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^45]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^46]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^47]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^48]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^35]: Abrogée par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1777).
+[^36]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^37]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^38]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^39]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^40]: RS 172.220.142.1
+[^41]: RS 831.101
+[^42]: RS 831.10
+[^43]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^44]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^45]: RS 414.110
+[^46]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
+[^47]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^48]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
 [^49]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
 [^50]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
 [^51]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^52]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^53]: Introduit par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^54]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^55]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
-[^56]: Abrogé par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, avec effet au 1er janv. 2006 (RO 2005 4795).
-[^57]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^58]: Abrogé par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, avec effet au 1er oct. 2020 (RO 2020 3653).
-[^59]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^60]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009 (RO 2009 809). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^61]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^62]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^63]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^64]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^65]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^66]: RS 831.10
-[^67]: RS 832.20
-[^68]: Abrogé par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, avec effet au 1er juil. 2004 (RO 2004 3301).
-[^69]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
-[^70]: RS 172.220.142.1
-[^71]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^72]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^73]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^52]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^53]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^54]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^55]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^56]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^57]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^58]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^59]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
+[^60]: Introduit par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^61]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
+[^62]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
+[^63]: Abrogé par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005, avec effet au 1er janv. 2006 (RO 2005 4795).
+[^64]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^65]: Abrogé par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, avec effet au 1er oct. 2020 (RO 2020 3653).
+[^66]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^67]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009 (RO 2009 809). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^68]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^69]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^70]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^71]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^72]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^73]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
 [^74]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^75]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^76]: RS 830.1
-[^77]: Abrogé par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, avec effet au 1er oct. 2020 (RO 2020 3653).
-[^78]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^75]: RS 831.10
+[^76]: RS 832.20
+[^77]: Abrogé par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, avec effet au 1er juil. 2004 (RO 2004 3301).
+[^78]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008 (RO 2008 2293). Abrogé par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 845).
 [^79]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^80]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^81]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 12 déc. 2019, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 3617).
-[^82]: RS 836.2
-[^83]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^84]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
-[^85]: RS 172.222.1
-[^86]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^87]: RS 172.220.142.1
-[^88]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
-[^89]: RS 172.220.142.1
-[^90]: Abrogé par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, avec effet au 1er oct. 2020 (RO 2020 3653).
-[^91]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^92]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^93]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^94]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008 (RO 2008 2293). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^95]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^96]: RS 414.110.3
-[^97]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^98]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^99]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^100]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^101]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^102]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^103]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^104]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^80]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^81]: RS 836.2
+[^82]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009 (RO 2009 809). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^83]: RS 836.2
+[^84]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^85]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
+[^86]: RS 172.222.1
+[^87]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^88]: RS 172.220.142.1
+[^89]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008 (RO 2008 2293). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^90]: RS 831.10
+[^91]: Abrogé par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, avec effet au 1er oct. 2020 (RO 2020 3653).
+[^92]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^93]: Abrogé par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 845).
+[^94]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^95]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^96]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008 (RO 2008 2293). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^97]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^98]: RS 414.110.3
+[^99]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^100]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^101]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^102]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^103]: Abrogée par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 845).
+[^104]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
 [^105]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 [^106]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 [^107]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 [^108]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^109]: Abrogé par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2293).
-[^110]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
-[^111]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^112]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^109]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^110]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^111]: Abrogé par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2293).
+[^112]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
 [^113]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^114]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^115]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^114]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^115]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020 (RO 2020 3653). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
 [^116]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^117]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^117]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
 [^118]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^119]: RS 822.11
-[^120]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^121]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^122]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^119]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^120]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^121]: RS 822.11
+[^122]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020 (RO 2020 3653). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
 [^123]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^124]: Introduit par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
-[^125]: RS 414.110.3
-[^126]: RS 172.220.12
-[^127]: Anciennement art. 56a. Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^128]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^129]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^130]: Introduit par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^131]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^132]: RS 172.010.1
+[^124]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^125]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^126]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^127]: Introduit par le ch. I de l’O du Conseil des EPF du 6 mars 2013, approuvée par le CF le 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1777).
+[^128]: RS 414.110.3
+[^129]: RS 172.220.12
+[^130]: Anciennement art. 56a. Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^131]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^132]: Introduit par le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
 [^133]: Introduit par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^134]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^135]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^134]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^135]: RS 172.010.1
 [^136]: Introduit par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^137]: RS 235.1
-[^138]: RS 235.11
-[^139]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^137]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^138]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^139]: Introduit par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
 [^140]: RS 235.1
-[^141]: Abrogée par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, avec effet au 1er janv. 2009 (RO 2009 809).
-[^142]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^143]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^144]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^145]: RS 220
-[^146]: [RO 1987 812]
-[^147]: [RO 1991 806]
-[^148]: Non publié au RO.
-[^149]: [RO 1994 2262]
-[^150]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
-[^151]: [RO 2002 4153, 2005 11 4795, 2007 463 art. 6 ch. 3]
-[^152]: Les mod. peuvent être consultées au RO 2001 1789.
-[^153]: Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005. Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^154]: La catégorie «Autres collaborateurs» comprend: les collaborateurs diplômés qui ne souhaitent pas faire de doctorat; les collaborateurs ayant obtenu leur doctorat qui ne remplissent pas les conditions de la catégorie «postdoctorants» en raison de la durée d’engagement et des créneaux temporels; les collaborateurs techniques et le personnel auxiliaire.
+[^141]: RS 235.11
+[^142]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^143]: RS 235.1
+[^144]: Abrogée par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, avec effet au 1er janv. 2009 (RO 2009 809).
+[^145]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
+[^146]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^147]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^148]: RS 220
+[^149]: [RO 1987 812]
+[^150]: [RO 1991 806]
+[^151]: Non publié au RO.
+[^152]: [RO 1994 2262]
+[^153]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
+[^154]: [RO 2002 4153, 2005 11 4795, 2007 463 art. 6 ch. 3]
+[^155]: Les mod. peuvent être consultées au RO 2001 1789.
+[^156]: Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005 (RO 2005 4795). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^157]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^158]: La catégorie «Autres collaborateurs» comprend: les collaborateurs diplômés qui ne souhaitent pas faire de doctorat; les collaborateurs ayant obtenu leur doctorat qui ne remplissent pas les conditions de la catégorie «postdoctorants» en raison de la durée d’engagement et des créneaux temporels; les collaborateurs techniques et le personnel auxiliaire.
