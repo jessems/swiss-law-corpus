@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/200054/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/244170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "pdf"
 ---
@@ -14,13 +14,14 @@ format: "pdf"
 Verordnung
 über die Planung und die Finanzierung der
 Langzeitpflege
-vom 15.10.2014 (Stand 01.04.2019)
+vom 15.10.2014 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis,
-eingesehen das Bundesgesetz über die Krankenversicherung vom 18.
-März 1994 (KVG);
-eingesehen das Bundesgesetz über die Neuordnung der Pflegefinanzierung vom 13. Juni 2008, insbesondere der neu eingeführte Artikel 25a KVG
-mit den entsprechenden Ausführungsbestimmungen;
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
+1994 (KVG);
+eingesehen das Bundesgesetz über die Neuordnung der Pflegefinanzierung
+vom 13. Juni 2008, insbesondere der neu eingeführte Artikel 25a KVG mit
+den entsprechenden Ausführungsbestimmungen;
 eingesehen die Bestimmungen des Gesundheitsgesetzes vom 14. Februar
 2008 (GG);
 eingesehen die Bestimmungen des Gesetzes über die Langzeitpflege vom
@@ -37,8 +38,7 @@ Zweck
 
 Die vorliegende Verordnung ergänzt und präzisiert die Bestimmungen des
 Gesetzes über die Langzeitpflege vom 14. September 2011 (nachfolgend:
-Langzeitpflegegesetz) und des Gesetzes über die Krankenanstalten und
--institutionen vom 13. März 2014 (nachfolgend: GKAI).
+Langzeitpflegegesetz) und des Gesetzes über die Krankenanstalten und institutionen vom 13. März 2014 (nachfolgend: GKAI).
 1
 
 Art. 2
@@ -59,7 +59,6 @@ Pflegeheime (Langzeitbetten und Kurzaufenthaltsbetten);
 805.10
 b)
 c)
-
 d)
 e)
 f)
@@ -75,7 +74,8 @@ von Artikel 35 Langzeitpflegegesetz und Artikel 20 GKAI;
 Leistungserbringer im Sinne von Artikel 49 Absatz 4 und Artikel 50
 KVG (Wartebetten im Spital).
 
-Vorbehalten bleiben die spezifischen Bestimmungen für die Langzeitpflege die von den Institutionen für Personen mit Behinderungen erbracht wird.
+Vorbehalten bleiben die spezifischen Bestimmungen für die Langzeitpflege
+die von den Institutionen für Personen mit Behinderungen erbracht wird.
 2
 
 Art. 3
@@ -123,8 +123,8 @@ h
 
 i)
 
-die Bezahlung der Restbeiträge an die selbständigen Pflegefachpersonen und an die sonstigen Spitex-Organisationen unter Einhaltung
-der Datenschutzbestimmungen;
+die Bezahlung der Restbeiträge an die selbständigen Pflegefachpersonen und an die sonstigen Spitex-Organisationen unter Einhaltung der
+Datenschutzbestimmungen;
 die Subventionierung der Gesundheitseinrichtungen und Gesundheitsinstitutionen, die Langzeitpflegeleistungen erbringen;
 die Bestimmung der für die kantonalen Subventionen berücksichtigten
 Investitionskosten;
@@ -139,11 +139,11 @@ Art. 5
 
 Planung der Langzeitpflege
 
-Der Staatsrat erstellt eine bedarfsorientierte Langzeitpflegeplanung gemäss Artikel 39 KVG, Artikel 6 GKAI und Artikel 12 bis 14 Langzeitpflegege setz.
+Der Staatsrat erstellt eine bedarfsorientierte Langzeitpflegeplanung gemäss Artikel 39 KVG, Artikel 6 GKAI und Artikel 12 bis 14 Langzeitpflegegesetz.
 1
 
-Die Langzeitpflegeplanung wird unter Berücksichtigung des Versorgungsbedarfs der Bevölkerung, des technischen, medizinischen und pflegerischen Fortschritts sowie der Wirksamkeit, Qualität und Wirtschaftlichkeit
-der Leistungen regelmässig aktualisiert.
+Die Langzeitpflegeplanung wird unter Berücksichtigung des Versorgungsbedarfs der Bevölkerung, des technischen, medizinischen und pflegerischen
+Fortschritts sowie der Wirksamkeit, Qualität und Wirtschaftlichkeit der Leistungen regelmässig aktualisiert.
 2
 
 Art. 6
@@ -205,16 +205,15 @@ betroffenen Einrichtung.
 
 Der Staatsrat kann auf Antrag des Departements und nach Einholen der
 Vormeinung der Gesundheitsplanungskommission einen teilweisen oder
-vollständigen Entzug des Leistungsauftrags der betroffenen Einrichtung
-verlangen und die Pflegeheimliste anpassen.
+vollständigen Entzug des Leistungsauftrags der betroffenen Einrichtung verlangen und die Pflegeheimliste anpassen.
 3
 
 Art. 9
 
 Weitere Einrichtungen oder Institutionen der Langzeitpflege
 
-Das Departement weist die durch die Langzeitpflege anerkannten Plätze
-in Tages- und Nachtstrukturen zu.
+Das Departement weist die durch die Langzeitpflege anerkannten Plätze in
+Tages- und Nachtstrukturen zu.
 1
 
 Das Departement legt einen Leistungsauftrag für Spitex-Organisationen
@@ -232,8 +231,8 @@ Art. 10
 
 Gesundheitsplanungskommission
 
-Die Gesundheitsplanungskommission ist im Rahmen der Langzeitpflegeplanung beauftragt, dem Staatsrat insbesondere zu folgenden Punkten
-eine Vormeinung abzugeben:
+Die Gesundheitsplanungskommission ist im Rahmen der Langzeitpflegeplanung beauftragt, dem Staatsrat insbesondere zu folgenden Punkten eine
+Vormeinung abzugeben:
 1
 
 a)
@@ -242,12 +241,12 @@ b)
 Aufnahme auf die Pflegeheimliste;
 Teilweiser oder vollständiger Entzug von Leistungsaufträgen;
 
-Der Präsident oder die Präsidentin beruft die Kommission ein, wenn es
-die Umstände gemäss Artikel 11 GKAI verlangen.
+Der Präsident oder die Präsidentin beruft die Kommission ein, wenn es die
+Umstände gemäss Artikel 11 GKAI verlangen.
 2
 
-Die Kommission erstattet dem Staatsrat jährlich einen Tätigkeitsbericht
-und veröffentlicht diesen.
+Die Kommission erstattet dem Staatsrat jährlich einen Tätigkeitsbericht und
+veröffentlicht diesen.
 3
 
 Art. 11
@@ -270,8 +269,8 @@ Langzeitpflegekommissionen fest.
 Jede regionale Langzeitpflegekommission wird von einem Präfekten bzw.
 einer Präfektin präsidiert, der oder die selber Einsitz nimmt. Sie setzt sich
 mindestens aus Vertreterinnen und Vertretern von Spitälern, Alters- und
-Pflegeheime, sozialmedizinische Zentren, der Ärzteschaft, des Pflegepersonals und der Gemeinden zusammen. Die Kantonale Koordinationsinstanz
-ist ebenfalls regional mit beratender Stimme vertreten.
+Pflegeheime, sozialmedizinische Zentren, der Ärzteschaft, des Pflegepersonals und der Gemeinden zusammen. Die Kantonale Koordinationsinstanz ist
+ebenfalls regional mit beratender Stimme vertreten.
 2
 
 Der Staatsrat ernennt für jede Verwaltungsperiode auf Vorschlag der Präfektinnen und Präfekten die regionalen Langzeitpflegekommissionen.
@@ -284,17 +283,17 @@ eine Vormeinung abzugeben:
 
 a)
 b)
+c)
 
 Bedarfsermittlung für die Langzeitpflegeversorgung der im Wallis
 wohnhaften versicherten Personen;
 Zuteilung der Pflegeheimbetten;
+Zuteilung der Plätze in Tages- und Nachtstrukturen;
 5
 
 805.10
-c)
 d)
 
-Zuteilung der Plätze in Tages- und Nachtstrukturen;
 Anerkennung von sozialmedizinischen betreuten Wohnungen.
 
 Art. 13
@@ -331,31 +330,36 @@ Art. 15
 
 Beteiligung der Versicherten an der Pflege
 
-Gemäss Artikel 19 des Langzeitpflegegesetzes ist das steuerbare Reinvermögen massgebend für die Bestimmung der Beteiligung der Versicherten an der Finanzierung von Pflegeleistungen in Pflegeheimen und in Wartebetten im Spital. Artikel 33 der vorliegenden Verordnung bleibt vorbehalten.
+Gemäss Artikel 19 des Langzeitpflegegesetzes ist das steuerbare Reinvermögen massgebend für die Bestimmung der Beteiligung der Versicherten an
+der Finanzierung von Pflegeleistungen in Pflegeheimen und in Wartebetten
+im Spital. Artikel 33 der vorliegenden Verordnung bleibt vorbehalten.
 1
+
+Für die Hospize für Palliative Care gibt es keine Beteiligung der versicherten Personen. *
+2
 
 6
 
 805.10
 Art. 16
 
-Festlegung des massgebenden steuerbaren Reinvermögens
-für die Pflegefinanzierung
+Festlegung des massgebenden steuerbaren Reinvermögens für
+die Pflegefinanzierung
 
-Das massgebende steuerbare Reinvermögen für die Finanzierung der
-Pflegekosten entspricht dem Eigenvermögen der versicherten Person sowie den Schenkungen und Erbvorbezügen, die in den zehn Jahren vor Eintritt in die Einrichtung erfolgt sind.
+Das massgebende steuerbare Reinvermögen für die Finanzierung der Pflegekosten entspricht dem Eigenvermögen der versicherten Person sowie den
+Schenkungen und Erbvorbezügen, die in den zehn Jahren vor Eintritt in die
+Einrichtung erfolgt sind.
 1
 
-Das Eigenvermögen der versicherten Person entspricht dem für die Festlegung des Steuersatzes massgebenden Reinvermögen, wie es aus der
-letzten Steuereinschätzung hervorgeht.
+Das Eigenvermögen der versicherten Person entspricht dem für die Festlegung des Steuersatzes massgebenden Reinvermögen, wie es aus der letzten Steuereinschätzung hervorgeht.
 2
 
 Für Paare, die gemeinsam eingeschätzt werden, wird das Eigenvermögen
 sowie Schenkungen und Erbvorbezüge mit der Hälfte ihres Wertes mitberücksichtigt.
 3
 
-Seit der Schenkung oder des Erbvorbezuges bis zum Eintritt in die Einrichtung wird ein Pauschalbetrag von 10'000 Franken pro Jahr vom Vermögen abgezogen. Dieser Abzug kann den Gesamtbetrag der Schenkung und
-Erbvorbezuges nicht übersteigen.
+Seit der Schenkung oder des Erbvorbezuges bis zum Eintritt in die Einrichtung wird ein Pauschalbetrag von 10'000 Franken pro Jahr vom Vermögen
+abgezogen. Dieser Abzug kann den Gesamtbetrag der Schenkung und Erbvorbezuges nicht übersteigen.
 4
 
 Art. 17
@@ -373,8 +377,8 @@ Gesundheitswesen erstellt und von der versicherten Person oder ihrem gesetzliche
 Es liegt an der versicherten Person oder ihrem gesetzlichen Vertreter mittels dem in Absatz 2 vorgesehenen Formular, welches von der Wohnsitzgemeinde bestätigt wurde, aufzuzeigen, dass eine reduzierte oder keine Beteiligungspflicht vorliegt.
 3
 
-Der Beteiligungsansatz jeder versicherten Person wird zu Beginn des Aufenthalts festgelegt und gilt für die Dauer von drei Jahren unter Vorbehalt
-von Artikel 18 der vorliegenden Verordnung.
+Der Beteiligungsansatz jeder versicherten Person wird zu Beginn des Aufenthalts festgelegt und gilt für die Dauer von drei Jahren unter Vorbehalt von
+Artikel 18 der vorliegenden Verordnung.
 4
 
 Der Pflegeleistungserbringer stellt die Beteiligung der versicherten Person
@@ -391,29 +395,33 @@ Dienststelle für Gesundheitswesen beanstandet werden, die entscheidet.
 Gegen den Entscheid der Dienststelle für Gesundheitswesen kann innerhalb 30 Tagen nach dessen Bekanntgabe beim Staatsrat Einsprache eingereicht werden.
 7
 
-Jeder Entscheid wird gegebenenfalls im Zusammenhang mit der Beteiligung des Versicherten rückwirkend auf den Beginn der unterstellten Periode angewandt.
+Jeder Entscheid wird gegebenenfalls im Zusammenhang mit der Beteiligung des Versicherten rückwirkend auf den Beginn der unterstellten Periode
+angewandt.
 8
 
 Art. 18
 
 Erhebliche Änderung des Vermögens
 
-Die versicherte Person oder ihr gesetzlicher Vertreter kann beim Leistungserbringer einen begründeten Antrag auf Neueinschätzung der Beteiligung stellen, falls sich das für den Beteiligungssatz massgebende Vermögen während dem Aufenthalt erheblich verändert. Unter einer erheblichen
-Änderung des Vermögens wird eine Abweichung von mehr als 20 Prozent
-des für die Beteiligung massgebenden Vermögens verstanden.
+Die versicherte Person oder ihr gesetzlicher Vertreter kann beim Leistungserbringer einen begründeten Antrag auf Neueinschätzung der Beteiligung
+stellen, falls sich das für den Beteiligungssatz massgebende Vermögen
+während dem Aufenthalt erheblich verändert. Unter einer erheblichen Änderung des Vermögens wird eine Abweichung von mehr als 20 Prozent des für
+die Beteiligung massgebenden Vermögens verstanden.
 1
 
 Die versicherte Person hat ein Jahr nach dem Inkrafttreten der neuen Besteuerung Zeit, sein Recht geltend zu machen. *
 Die Bestimmung kann innerhalb 30 Tage nach dessen Bekanntgabe bei
-der Dienststelle für Gesundheitswesen beanstandet werden. Die Dienststelle für Gesundheitswesen entscheidet über die Beanstandung. Gegen diesen Entscheid kann innerhalb 30 nach dessen Bekanntgabe Tage beim
-Staatsrat Einsprache erhoben werden.
+der Dienststelle für Gesundheitswesen beanstandet werden. Die Dienststelle
+für Gesundheitswesen entscheidet über die Beanstandung. Gegen diesen
+Entscheid kann innerhalb 30 nach dessen Bekanntgabe Tage beim Staatsrat Einsprache erhoben werden.
 2
 
 Art. 19
 
 Ausnahmefälle
 
-Das Departement kann in aussergewöhnlichen, von der vorliegenden Verordnung nicht vorgesehenen Fällen aufgrund einer schriftlichen und begründeten Anfrage der versicherten Person oder ihres gesetzlichen Vertreters entscheiden.
+Das Departement kann in aussergewöhnlichen, von der vorliegenden Verordnung nicht vorgesehenen Fällen aufgrund einer schriftlichen und begründeten Anfrage der versicherten Person oder ihres gesetzlichen Vertreters
+entscheiden.
 1
 
 Art. 20
@@ -421,9 +429,7 @@ Art. 20
 Übergangsbestimmungen für die Beteiligung der versicherten
 Personen
 
-Für Pflegeleistungen in Pflegeheimen und Wartebetten im Spital für versicherte Personen, die vor dem 1. Januar 2015 betreut wurden, wird die
-Bestimmung des Vermögens lediglich aufgrund des Eigenvermögens der
-versicherten Person vorgenommen.
+Für Pflegeleistungen in Pflegeheimen und Wartebetten im Spital für versicherte Personen, die vor dem 1. Januar 2015 betreut wurden, wird die Bestimmung des Vermögens lediglich aufgrund des Eigenvermögens der versicherten Person vorgenommen.
 1
 
 8
@@ -434,8 +440,9 @@ Art. 21
 
 Allgemeine Grundsätze
 
-Für Leistungen der ambulanten Langzeitpflege für im Wallis wohnhafte
-versicherte Personen finanziert die öffentliche Hand (Kanton und Gemeinden) den Restbeitrag, sofern die Leistung auf ärztliche Anordnung und aufgrund eines ausgewiesenen Bedarfs erbracht wurde:
+Für Leistungen der ambulanten Langzeitpflege für im Wallis wohnhafte versicherte Personen finanziert die öffentliche Hand (Kanton und Gemeinden)
+den Restbeitrag, sofern die Leistung auf ärztliche Anordnung und aufgrund
+eines ausgewiesenen Bedarfs erbracht wurde:
 1
 
 a)
@@ -448,17 +455,15 @@ in einer Tages- oder Nachtpflegestruktur;
 von einer Organisation der Krankenpflege und Hilfe zu Hause (SpitexOrganisation);
 von einer zugelassenen Pflegefachpersonen.
 
-Nach Anhörung der Pflegeleistungserbringer bestimmt der Staatsrat jährlich auf dem Beschlussweg die fakturierbaren Kosten für jede Kategorie
-von Leistungserbringern.
+Nach Anhörung der Pflegeleistungserbringer bestimmt der Staatsrat jährlich auf dem Beschlussweg die fakturierbaren Kosten für jede Kategorie von
+Leistungserbringern.
 2
 
 Der Beitrag der Restfinanzierung der Pflegekosten durch die öffentliche
-Hand entspricht den fakturierbaren Kosten, die nicht durch die Krankenversicherer (Beitrag der OKP) und die Beteiligung der versicherten Personen
-gedeckt sind.
+Hand entspricht den fakturierbaren Kosten, die nicht durch die Krankenversicherer (Beitrag der OKP) und die Beteiligung der versicherten Personen gedeckt sind.
 3
 
-Der Staatsrat legt jährlich auf dem Beschlussweg die Höhe des Restbeitrags der öffentlichen Hand fest, der für im Wallis wohnhafte versicherte
-Personen sowie in anderen Kantonen behandelte Walliser Versicherte gilt.
+Der Staatsrat legt jährlich auf dem Beschlussweg die Höhe des Restbeitrags der öffentlichen Hand fest, der für im Wallis wohnhafte versicherte Personen sowie in anderen Kantonen behandelte Walliser Versicherte gilt.
 4
 
 Die Restfinanzierung der Pflegekosten geht zu 70 Prozent zu Lasten des
@@ -469,8 +474,8 @@ Art. 22
 
 Ermittlung der fakturierbaren Kosten
 
-Die fakturierbaren Kosten stellen die anerkannten Kosten dar, die direkt
-mit den Pflegeleistungen verbunden sind.
+Die fakturierbaren Kosten stellen die anerkannten Kosten dar, die direkt mit
+den Pflegeleistungen verbunden sind.
 1
 
 Die Leistungserbringer übermitteln dem Departement die statistischen,
@@ -488,8 +493,7 @@ Art. 23
 
 Instrumente für die Pflegebedarfsermittlung
 
-Die Wahl der Instrumente für die Pflegebedarfsermittlung unterliegt der
-Genehmigung des Departements.
+Die Wahl der Instrumente für die Pflegebedarfsermittlung unterliegt der Genehmigung des Departements.
 1
 
 Art. 24
@@ -532,8 +536,7 @@ Der kantonale und kommunale Anteil der Restbeiträge werden den Tagesoder Nachts
 Kanton ist für die Aufteilung des Gemeindeanteils zuständig.
 3
 
-Die Tages- und Nachtstrukturen unterbreiten dem Departement jährlich
-eine Schlussabrechnung zur Genehmigung.
+Die Tages- und Nachtstrukturen unterbreiten dem Departement jährlich eine Schlussabrechnung zur Genehmigung.
 4
 
 10
@@ -547,12 +550,11 @@ Der Staatsrat legt jährlich auf dem Beschlussweg für jede Pflegekategorie
 einen einheitlichen Restbeitrag fest, der für alle Spitex-Organisationen gilt.
 1
 
-Die Spitex-Organisationen teilen ihre Kosten mit Hilfe einer Leistungserfassung in verständlicher und belegbarer Weise zwischen KVG-pflichtigen
-Pflegeleistungen und sonstigen Leistungen auf.
+Die Spitex-Organisationen teilen ihre Kosten mit Hilfe einer Leistungserfassung in verständlicher und belegbarer Weise zwischen KVG-pflichtigen Pflegeleistungen und sonstigen Leistungen auf.
 2
 
-Der Kontenplan der Finanzbuchhaltung und der Kostenrechnung der Spitex-Organisationen unterliegt der Genehmigung durch das Departement.
-Die Spitex-Organisationen führen eine Kostenrechnung.
+Der Kontenplan der Finanzbuchhaltung und der Kostenrechnung der Spitex-Organisationen unterliegt der Genehmigung durch das Departement. Die
+Spitex-Organisationen führen eine Kostenrechnung.
 3
 
 Der Kantonsanteil der Restbeiträge wird den sozialmedizinischen Zentren
@@ -589,8 +591,7 @@ und sonstigen Spitex-Organisationen wird an die sozialmedizinischen
 Zentren (SMZ) delegiert.
 1
 
-Die Restbeiträge werden den sozialmedizinischen Zentren (SMZ) mit
-quartalsweisen Akontozahlungen überwiesen.
+Die Restbeiträge werden den sozialmedizinischen Zentren (SMZ) mit quartalsweisen Akontozahlungen überwiesen.
 2
 
 3
@@ -612,8 +613,9 @@ Art. 29
 
 Im Wallis wohnhafte versicherte Personen, die in einem anderen Kanton betreut werden
 
-Für im Wallis wohnhafte versicherte Personen, die ausserhalb des
-Kantons betreut werden, belastet der Kanton seinen Anteil der Wohnsitzgemeinde der versicherten Person weiter.
+Für im Wallis wohnhafte versicherte Personen, die ausserhalb des Kantons
+betreut werden, belastet der Kanton seinen Anteil der Wohnsitzgemeinde
+der versicherten Person weiter.
 1
 
 Art. 30
@@ -621,8 +623,8 @@ Art. 30
 Pflegeleistungen für versicherte Personen, die nicht im Wallis
 wohnhaft sind
 
-Die Finanzierungsmodalitäten für Pflegeleistungen für versicherte Personen, die nicht im Wallis wohnhaft sind und die nicht in Vereinbarungen geregelt werden, unterstehen der Kompetenz des Wohnkantons der versicherten Person. Die Pflegeleistungserbringer vereinbaren die Modalitäten
-mit der zuständigen Stelle der öffentlichen Hand.
+Die Finanzierungsmodalitäten für Pflegeleistungen für versicherte Personen, die nicht im Wallis wohnhaft sind und die nicht in Vereinbarungen geregelt werden, unterstehen der Kompetenz des Wohnkantons der versicherten
+Person. Die Pflegeleistungserbringer vereinbaren die Modalitäten mit der zuständigen Stelle der öffentlichen Hand.
 1
 
 4 Finanzierung der Akut- und Übergangspflege
@@ -643,8 +645,8 @@ d)
 
 12
 
-die akuten Gesundheitsprobleme sind bekannt und stabilisiert. Diagnostische und therapeutische Leistungen in einem Akutspital sind
-nicht mehr notwendig;
+die akuten Gesundheitsprobleme sind bekannt und stabilisiert. Diagnostische und therapeutische Leistungen in einem Akutspital sind nicht
+mehr notwendig;
 die versicherte Person benötigt vorübergehend eine qualifizierte fachliche Betreuung, insbesondere durch Pflegepersonal;
 ein Aufenthalt in einer Rehabilitationsklinik ist nicht angezeigt;
 ein Aufenthalt in einer Geriatrieabteilung eines Spitals ist nicht angezeigt;
@@ -667,8 +669,10 @@ Art. 32
 
 Vergütung der Akut- und Übergangspflege
 
-Die von den Pflegeheimen, den Spitex-Organisationen und den zugelassenen Pflegefachpersonen geleisteten Akut- und Übergangspflegeleistungen, die sich im Anschluss an einen Spitalaufenthalt als notwendig erweisen, werden aufgrund von Artikel 25a Absatz 2 KVG von der obligatorischen Krankenpflegeversicherung und von der öffentlichen Hand während
-höchstens zwei Wochen vergütet.
+Die von den Pflegeheimen, den Spitex-Organisationen und den zugelassenen Pflegefachpersonen geleisteten Akut- und Übergangspflegeleistungen,
+die sich im Anschluss an einen Spitalaufenthalt als notwendig erweisen,
+werden aufgrund von Artikel 25a Absatz 2 KVG von der obligatorischen
+Krankenpflegeversicherung und von der öffentlichen Hand während höchstens zwei Wochen vergütet.
 1
 
 Zwischen den Krankenversicherern und den Leistungserbringern werden
@@ -679,15 +683,15 @@ Der Anteil der öffentlichen Hand beläuft sich auf mindestens 55 Prozent.
 Der Staatsrat legt diesen Anteil entsprechend den bundesrechtlichen Bestimmungen für die im Wallis wohnhaften versicherten Personen fest.
 3
 
-Der Anteil der öffentlichen Hand an der Akut- und Übergangspflege geht
-zu 70 Prozent zu Lasten des Kantons und zu 30 Prozent zu Lasten der
+Der Anteil der öffentlichen Hand an der Akut- und Übergangspflege geht zu
+70 Prozent zu Lasten des Kantons und zu 30 Prozent zu Lasten der
 Gemeinden. Die Aufteilung zwischen den Gemeinden wird aufgrund des
 Wohnsitzes der versicherten Person bestimmt. Die Gemeinden können
 andere Kriterien vereinbaren.
 4
 
-Der Anteil der öffentlichen Hand an den Akut- und Übergangspflegeleistungen wird den Leistungserbringern nach denselben Modalitäten vergütet,
-wie sie im dritten Kapitel vorgesehen sind.
+Der Anteil der öffentlichen Hand an den Akut- und Übergangspflegeleistungen wird den Leistungserbringern nach denselben Modalitäten vergütet, wie
+sie im dritten Kapitel vorgesehen sind.
 5
 
 5 Finanzierung der Pflege nach Artikel 49 Absatz 4 und Artikel
@@ -704,8 +708,7 @@ Spitalaufenthalte (Art. 49 Abs. 4 KVG mit Verweis auf Art. 50 KVG).
 
 805.10
 Der Staatsrat legt jährlich auf dem Beschlussweg für jede Pflegestufe die
-Beiträge des Kantons und der Gemeinden für Pflegeleistungen für Patientinnen und Patienten fest, die nach einem Spitalaufenthalt auf einen Platz in
-einem Pflegeheim warten.
+Beiträge des Kantons und der Gemeinden für Pflegeleistungen für Patientinnen und Patienten fest, die nach einem Spitalaufenthalt auf einen Platz in einem Pflegeheim warten.
 2
 
 Die Spitäler teilen ihre Kosten mit Hilfe einer Leistungserfassung in verständlicher und belegbarer Weise zwischen KVG-pflichtigen Pflegeleistungen und sonstigen Leistungen auf.
@@ -751,20 +754,22 @@ Art. 36
 
 Pflegeheime
 
-Der Kanton und die Gemeinden gewähren den Pflegeheimen auf der Liste, die die Bedingungen in Artikel 25 und Artikel 26 des Langzeitpflegegesetzes erfüllen, Subventionen für die berücksichtigten Betriebsausgaben für
-Kurzaufenthaltsbetten, für die Ausbildung von Praktikantinnen und Praktikanten und Lernenden im Pflegebereich sowie für Pflegeausgaben, die
-nicht vom KVG gedeckt sind.
+Der Kanton und die Gemeinden gewähren den Pflegeheimen auf der Liste,
+die die Bedingungen in Artikel 25 und Artikel 26 des Langzeitpflegegesetzes
+erfüllen, Subventionen für die berücksichtigten Betriebsausgaben für Kurzaufenthaltsbetten, für die Ausbildung von Praktikantinnen und Praktikanten
+und Lernenden im Pflegebereich sowie für Pflegeausgaben, die nicht vom
+KVG gedeckt sind.
 1
 
 Art. 37
 
 Organisationen für Hilfe und Pflege zu Hause
 
-Der Kanton und die Gemeinden subventionieren die Betriebsausgaben
-der Spitex-Organisationen, die über einen Leistungsauftrag verfügen, insbesondere der sozialmedizinischen Zentren, die die Bedingungen in Artikel
-25 und Artikel 26 des Langzeitpflegegesetzes erfüllen. Die kantonale Beteiligung beläuft sich auf 70 Prozent des vom Kanton in Verbindung mit dem
-Leistungsauftrag berücksichtigten Ausgabenüberschusses. Der berücksichtigte Ausgabenüberschuss wird auf der Grundlage der normativen Kosten
-berechnet, die die Behandlungsgleichheit zwischen den verschiedenen Regionen gewährleisten. Der Restbetrag wird von den Gemeinden getragen.
+Der Kanton und die Gemeinden subventionieren die Betriebsausgaben der
+Spitex-Organisationen, die über einen Leistungsauftrag verfügen, insbesondere der sozialmedizinischen Zentren, die die Bedingungen in Artikel 25 und
+Artikel 26 des Langzeitpflegegesetzes erfüllen. Die kantonale Beteiligung
+beläuft sich auf 70 Prozent des vom Kanton in Verbindung mit dem Leistungsauftrag berücksichtigten Ausgabenüberschusses. Der berücksichtigte
+Ausgabenüberschuss wird auf der Grundlage der normativen Kosten berechnet, die die Behandlungsgleichheit zwischen den verschiedenen Regionen gewährleisten. Der Restbetrag wird von den Gemeinden getragen.
 1
 
 In Fällen, die nicht in Leistungsverträgen geregelt sind, bestimmt das Departement, ob diese Leistungen von Spitex-Organisationen übernommen
@@ -775,10 +780,10 @@ Art. 38
 
 Tages- oder Nachtpflegestrukturen
 
-Für die Förderung des Wohnens zu Hause subventionieren der Kanton
-und die Gemeinden Tages- oder Nachtstrukturen, die die Planung einhalten
-und die Bedingungen in Artikel 25 und Artikel 26 des Langzeitpflegegesetzes erfüllen. Für betagte Personen zu Hause, die diese Strukturen beanspruchen, legt das Departement eine Pauschale pro Betreuungsperiode
-fest.
+Für die Förderung des Wohnens zu Hause subventionieren der Kanton und
+die Gemeinden Tages- oder Nachtstrukturen, die die Planung einhalten und
+die Bedingungen in Artikel 25 und Artikel 26 des Langzeitpflegegesetzes erfüllen. Für betagte Personen zu Hause, die diese Strukturen beanspruchen,
+legt das Departement eine Pauschale pro Betreuungsperiode fest.
 1
 
 Art. 39
@@ -806,8 +811,8 @@ Die Pflegeheime erhalten für ihre Investitionsausgaben kantonale Subventionen a
 2
 
 Der restliche Betrag der nicht subventionierten Investitionsausgaben und
-die Investitionsausgaben von weniger als 500'000 Franken können aufgrund der Richtlinien des Departements über die Finanzverwaltung der
-Pflegeheime in der Bilanz aktiviert und jährlich amortisiert werden.
+die Investitionsausgaben von weniger als 500'000 Franken können aufgrund
+der Richtlinien des Departements über die Finanzverwaltung der Pflegeheime in der Bilanz aktiviert und jährlich amortisiert werden.
 3
 
 Die Investitionssubventionen werden dem Fortschreiten der Arbeiten entsprechend überwiesen. Der restliche Betrag wird nach der Genehmigung
@@ -839,9 +844,8 @@ kantonale Subventionen ab einem Betrag von 250'000 Franken pro Projekt.
 2
 
 Der restliche Betrag der nicht subventionierten Investitionsausgaben und
-die Investitionsausgaben von weniger als 250'000 Franken können aufgrund der Richtlinien des Departements über die Rechnungsführung der
-Tages- oder Nachtstrukturen in der Bilanz aktiviert und jährlich amortisiert
-werden.
+die Investitionsausgaben von weniger als 250'000 Franken können aufgrund
+der Richtlinien des Departements über die Rechnungsführung der Tagesoder Nachtstrukturen in der Bilanz aktiviert und jährlich amortisiert werden.
 3
 
 16
@@ -874,7 +878,8 @@ der vorliegenden Verordnung beteiligen, soweit nicht bereits andere spezifische 
 1
 
 Der Staatsrat beschliesst im Rahmen der finanziellen Zuständigkeiten und
-des Voranschlags auf Antrag des Departements über den Subventionsanteil und die Modalitäten.
+des Voranschlags auf Antrag des Departements über den Subventionsanteil
+und die Modalitäten.
 2
 
 Art. 43
@@ -882,13 +887,13 @@ Art. 43
 Pilotprojekte
 
 Das Departement kann sich im Rahmen der Gesundheitsplanung, der finanziellen Zuständigkeit und des Voranschlags finanziell an Pilotprojekten
-beteiligen, insbesondere wenn diese die Einführung von Mess- und Analyseinstrumente zur Qualitätssicherung, den Umgang mit der Versorgungsqualität, die Patientensicherheit und die Wirksamkeit der Leistungen sowie
-neue Formen der Betreuung oder Begleitung von betagten Personen in der
+beteiligen, insbesondere wenn diese die Einführung von Mess- und Analyseinstrumente zur Qualitätssicherung, den Umgang mit der Versorgungsqualität, die Patientensicherheit und die Wirksamkeit der Leistungen sowie neue
+Formen der Betreuung oder Begleitung von betagten Personen in der
 Gemeinschaft sowie Gesundheitsförderung und Prävention betreffen.
 1
 
-Das Departement legt nach Rücksprache mit den Einrichtungen und Institutionen die Modalitäten für die Subventionierung der Pilotprojekte fest,
-an denen sich diese Einrichtungen und Institutionen beteiligen müssen.
+Das Departement legt nach Rücksprache mit den Einrichtungen und Institutionen die Modalitäten für die Subventionierung der Pilotprojekte fest, an
+denen sich diese Einrichtungen und Institutionen beteiligen müssen.
 2
 
 3
@@ -913,8 +918,9 @@ Art. 45
 
 Allfällige Zusatzbudgets
 
-Sofern es sich nicht um laufende Ausgaben handelt, deren Entwicklung
-mit der gebotenen Sorgfalt verfolgt werden kann, können die subventionierten Krankenanstalten und -institutionen im laufenden Rechnungsjahr im Bedarfs- oder Notfall oder bei Unvorhersehbarkeit beim Departement ein Zusatzbudget beantragen. Das Departement entscheidet über die Annahme
+Sofern es sich nicht um laufende Ausgaben handelt, deren Entwicklung mit
+der gebotenen Sorgfalt verfolgt werden kann, können die subventionierten
+Krankenanstalten und -institutionen im laufenden Rechnungsjahr im Bedarfs- oder Notfall oder bei Unvorhersehbarkeit beim Departement ein Zusatzbudget beantragen. Das Departement entscheidet über die Annahme
 oder Ablehnung dieser Anträge. Gegebenenfalls übermittelt es sie nach den
 geltenden Verfahren an den Staatsrat oder an den Grossen Rat.
 1
@@ -946,9 +952,9 @@ welche die geforderten Ziele sowie die Modalitäten der Finanzierung, Evaluation
 18
 
 805.10
-Die Statuten der Dachorganisationen beinhalten insbesondere die Pflichten der Mitglieder sowie ihre Vertretung bei den Gemeindebehörden und
-den verschiedenen Ansprechpartnern (Spital Wallis, weitere Dachorganisationen, regionale Gemeindeverbände, Berufsverbände, Versicherer,
-Gewerkschaften, Patientenvertreter usw.).
+Die Statuten der Dachorganisationen beinhalten insbesondere die Pflichten
+der Mitglieder sowie ihre Vertretung bei den Gemeindebehörden und den
+verschiedenen Ansprechpartnern (Spital Wallis, weitere Dachorganisationen, regionale Gemeindeverbände, Berufsverbände, Versicherer, Gewerkschaften, Patientenvertreter usw.).
 6
 
 8 Verschiedenes und Schlussbestimmungen
@@ -987,9 +993,8 @@ Art. 50
 
 Inkrafttreten
 
-Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt
-gleichzeitig mit dem Gesetz über die Langzeitpflege vom 14. September
-2011 in Kraft.
+Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz über die Langzeitpflege vom 14. September 2011 in
+Kraft.
 1
 
 19
@@ -1000,46 +1005,56 @@ gleichzeitig mit dem Gesetz über die Langzeitpflege vom 14. September
 Beschluss
 15.10.2014
 03.04.2019
+24.11.2021
 
 20
 
 Inkrafttreten
 01.01.2015
 01.04.2019
+01.01.2022
 
 Element
 Erlass
 Art. 18 Abs. 1
+Art. 15 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 43/2014
 RO/AGS 2019-039
+RO/AGS 2021-153
 
 805.10
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 15 Abs. 2
 Art. 18 Abs. 1
 
 Beschluss
 15.10.2014
+24.11.2021
 03.04.2019
 
 Inkrafttreten
 01.01.2015
+01.01.2022
 01.04.2019
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 
 Quelle Publikation
 BO/Abl. 43/2014
+RO/AGS 2021-153
 RO/AGS 2019-039
 
 21

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/200054/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/244170/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "pdf"
 ---
@@ -14,13 +14,12 @@ format: "pdf"
 Ordonnance
 sur la planification et le financement des
 soins de longue durée
-du 15.10.2014 (état 01.04.2019)
+du 15.10.2014 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais,
 vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
-vu la loi fédérale sur le nouveau régime de financement des soins du 13
-juin 2008 introduisant en particulier l'article 25a LAMal et ses dispositions
-d'application;
+vu la loi fédérale sur le nouveau régime de financement des soins du 13 juin
+2008 introduisant en particulier l'article 25a LAMal et ses dispositions d'application;
 vu les dispositions de la loi sur la santé du 14 février 2008 (LS);
 vu les dispositions de la loi sur les soins de longue durée du 14 septembre
 2011;
@@ -35,8 +34,9 @@ Art. 1
 
 But
 
-La présente ordonnance a pour but de préciser et de compléter les dispositions de la loi sur les soins de longue durée du 14 septembre 2011 (ciaprès: LSLD) et de la loi sur les établissements et institutions sanitaires du
-13 mars 2014 (ci-après: LEIS).
+La présente ordonnance a pour but de préciser et de compléter les dispositions de la loi sur les soins de longue durée du 14 septembre 2011 (ci-après:
+LSLD) et de la loi sur les établissements et institutions sanitaires du 13 mars
+2014 (ci-après: LEIS).
 1
 
 Art. 2
@@ -48,8 +48,8 @@ La présente ordonnance s'applique:
 
 a)
 
-aux établissements médico-sociaux (EMS) (lits de long séjour et lits
-de court séjour);
+aux établissements médico-sociaux (EMS) (lits de long séjour et lits de
+court séjour);
 
 * Tableaux des modifications à la fin du document
 
@@ -73,9 +73,8 @@ aux autres établissements ou institutions de soins de longue durée au
 sens de l'article 35 LSLD et de l'article 20 LEIS;
 aux établissements fournissant des soins au sens des articles 49 alinéa 4 et 50 de la LAMal (lits d'attente hospitaliers).
 
-Demeurent réservées les dispositions spécifiques pour les soins de
-longue durée promulgués par les Institutions pour personnes en situation
-de handicap.
+Demeurent réservées les dispositions spécifiques pour les soins de longue
+durée promulgués par les Institutions pour personnes en situation de handicap.
 2
 
 Art. 3
@@ -114,8 +113,7 @@ la gestion comptable et financière des EMS, des CMS et des autres
 organisations de soins à domicile;
 les statistiques administratives, financières et analytiques des fournisseurs de soins bénéficiant de la contribution résiduelle, de la part des
 pouvoirs publics aux soins aigus et de transition, de contribution du
-canton pour les lits d’attente hospitaliers ainsi que des subventions
-basées sur la législation cantonale;
+canton pour les lits d’attente hospitaliers ainsi que des subventions basées sur la législation cantonale;
 
 805.10
 e)
@@ -132,7 +130,8 @@ veillant au respect des dispositions sur la protection des données;
 le subventionnement des établissements et institutions sanitaires dispensant des soins de longue durée;
 la détermination des frais retenus au subventionnement cantonal pour
 les investissements;
-les critères portant sur l'accès de tous les patients à des soins appropriés et de qualité ainsi que la proportion de lits de court séjour devant être mis à disposition dans les EMS;
+les critères portant sur l'accès de tous les patients à des soins appro priés et de qualité ainsi que la proportion de lits de court séjour devant
+être mis à disposition dans les EMS;
 la reconnaissance des appartements à encadrement médico-social.
 
 2 Planification des soins de longue durée
@@ -148,15 +147,16 @@ aux articles 12 à 14 LSLD.
 
 La planification des soins de longue durée est régulièrement mise à jour
 en tenant compte des besoins en soins de la population, de l'évolution des
-technologies médicales et des pratiques de soins ainsi que de la pertinence, de la qualité et de l'économicité des prestations.
+technologies médicales et des pratiques de soins ainsi que de la pertinence,
+de la qualité et de l'économicité des prestations.
 2
 
 Art. 6
 
 Etablissement de la liste des EMS
 
-Le Conseil d'Etat établit la liste des EMS sur la base de sa planification.
-La liste intègre les projets reconnus par le canton.
+Le Conseil d'Etat établit la liste des EMS sur la base de sa planification. La
+liste intègre les projets reconnus par le canton.
 1
 
 Les établissements engagés dans une procédure d'inscription sur la liste
@@ -214,8 +214,8 @@ l'établissement concerné.
 
 Le Conseil d'Etat peut procéder, sur proposition du département et après
 préavis de la commission de planification sanitaire, au retrait partiel ou total
-du mandat de prestations de l'établissement concerné et adapter la liste
-des EMS.
+du mandat de prestations de l'établissement concerné et adapter la liste des
+EMS.
 3
 
 Art. 9
@@ -226,13 +226,12 @@ Le département attribue les places en structures de soins de jour ou de
 nuit reconnues dans la planification des soins de longue durée.
 1
 
-Le département établit un mandat de prestations pour les organisations
-de soins et d'aide à domicile subventionnées conformément à la planification des soins de longue durée.
+Le département établit un mandat de prestations pour les organisations de
+soins et d'aide à domicile subventionnées conformément à la planification
+des soins de longue durée.
 2
 
-Le département peut établir des mandats de prestations pour d'autres
-établissements ou institutions de soins de longue durée reconnus dans la
-planification.
+Le département peut établir des mandats de prestations pour d'autres établissements ou institutions de soins de longue durée reconnus dans la planification.
 3
 
 4
@@ -262,11 +261,11 @@ Conseil d'Etat et le rend public.
 3
 
 Art. 11
+1
 
 Publication des statistiques
 
 La publication des statistiques est réglée dans une ordonnance spécifique.
-1
 
 2.2 Commissions régionales des soins de longue durée
 Art. 12
@@ -299,6 +298,7 @@ l'évaluation des besoins en soins de longue durée des assurés valaisans;
 l'attribution des lits d'EMS;
 l'attribution des places en structures de soins de jour ou de nuit;
 la reconnaissance des appartements à encadrement médico-social.
+
 5
 
 805.10
@@ -310,7 +310,8 @@ de longue durée
 En application de l'article 31 LSLD, le canton prend en charge les frais de
 fonctionnement reconnus des commissions régionales des soins de longue
 durée. Les indemnités des membres des commissions régionales des soins
-de longue durée se réfèrent aux arrêtés du Conseil d'Etat sur les indemnités des commissions.
+de longue durée se réfèrent aux arrêtés du Conseil d'Etat sur les indemnités
+des commissions.
 1
 
 Dans le cadre de la planification des soins de longue durée, des compétences financières et des disponibilités budgétaires, le département peut financer des projets et travaux relevant des commissions régionales des
@@ -322,7 +323,7 @@ Art. 14
 
 Contributions fondées sur la LAMal
 
-Le régime de financement des soins au sens de la LAMal repose sur le fi nancement exclusif:
+Le régime de financement des soins au sens de la LAMal repose sur le financement exclusif:
 1
 
 a)
@@ -333,16 +334,24 @@ des assureurs-maladie;
 des assurés (participation des assurés);
 du canton et des communes (contribution résiduelle).
 
-3.1 Participation des assurés pour les soins dispensés en EMS et
-dans les lits d'attente hospitaliers
+3.1 Participation des assurés pour les soins dispensés en EMS et dans
+les lits d'attente hospitaliers
 Art. 15
 
 Participation des assurés pour les soins
 
 La participation pour les soins dispensés en EMS et dans les lits d'attente
-hospitaliers est définie dans l'article 19 LSLD en tenant compte de la fortune nette imposable déterminante pour le financement des soins de l'assuré. L'article 33 de la présente ordonnance demeure réservé.
+hospitaliers est définie dans l'article 19 LSLD en tenant compte de la fortune
+nette imposable déterminante pour le financement des soins de l'assuré.
+L'article 33 de la présente ordonnance demeure réservé.
 1
 
+Pour les hospices de soins palliatifs, il n'y a pas de participation des assurés. *
+2
+
+6
+
+805.10
 Art. 16
 
 Détermination de la fortune nette imposable déterminante pour
@@ -350,13 +359,10 @@ le financement des soins
 
 La fortune nette imposable déterminante pour le financement des soins
 correspond à la fortune propre de l'assuré, ainsi que des donations et des
-avancements d'hoirie effectués dans les dix années précédant l'entrée
-dans l'établissement.
+avancements d'hoirie effectués dans les dix années précédant l'entrée dans
+l'établissement.
 1
 
-6
-
-805.10
 La fortune propre de l'assuré correspond à la fortune nette déterminante
 pour fixer le taux d'imposition telle qu'elle ressort de la dernière taxation fiscale entrée en force.
 2
@@ -388,9 +394,8 @@ base du formulaire prévu à l'alinéa 2 attesté par sa commune de domicile,
 que sa participation est réduite ou nulle.
 3
 
-Le taux de participation de chaque assuré est fixé au début du séjour et
-est valable pour une durée de trois ans, sous réserve de l'article 18 de la
-présente ordonnance.
+Le taux de participation de chaque assuré est fixé au début du séjour et est
+valable pour une durée de trois ans, sous réserve de l'article 18 de la présente ordonnance.
 4
 
 Le fournisseur de soins facture la participation de l'assuré, sur la base du
@@ -422,18 +427,16 @@ pour cent de la fortune déterminant la participation.
 
 L'assuré dispose d'une année depuis l'entrée en force de la nouvelle taxation pour faire valoir son droit. *
 La détermination peut faire l'objet d'une réclamation dans les 30 jours dès
-sa notification auprès du Service de la santé publique. Le Service de la
-santé publique rend sa décision sur réclamation qui peut faire l'objet d'un
-recours auprès du Conseil d'Etat dans un délai de 30 jours dès sa notification.
+sa notification auprès du Service de la santé publique. Le Service de la santé publique rend sa décision sur réclamation qui peut faire l'objet d'un recours auprès du Conseil d'Etat dans un délai de 30 jours dès sa notification.
 2
 
 Art. 19
 
 Cas extraordinaires
 
-Le département est compétent pour statuer sur les cas extraordinaires,
-non prévus dans la présente ordonnance, sur la base d'une demande écrite
-et motivée de l'assuré ou de son représentant légal.
+Le département est compétent pour statuer sur les cas extraordinaires, non
+prévus dans la présente ordonnance, sur la base d'une demande écrite et
+motivée de l'assuré ou de son représentant légal.
 1
 
 Art. 20
@@ -441,7 +444,7 @@ Art. 20
 Disposition transitoire pour la participation des assurés
 
 Pour les soins dispensés en EMS et dans les lits d'attente hospitaliers aux
-assurés pris en charge avant le 1 er janvier 2015, la détermination de la fortune se base uniquement sur la fortune propre de l'assuré.
+assurés pris en charge avant le 1er janvier 2015, la détermination de la fortune se base uniquement sur la fortune propre de l'assuré.
 1
 
 3.2 Contribution résiduelle
@@ -466,8 +469,9 @@ les organisations de soins et d'aide à domicile;
 les infirmières et infirmiers admis.
 
 805.10
-Le Conseil d'Etat, après avoir entendu les fournisseurs de soins, détermine annuellement, par voie d'arrêté, les coûts facturables, pour chaque
-catégorie de fournisseurs de soins.
+Le Conseil d'Etat, après avoir entendu les fournisseurs de soins, détermine
+annuellement, par voie d'arrêté, les coûts facturables, pour chaque catégorie
+de fournisseurs de soins.
 2
 
 La contribution résiduelle des pouvoirs publics représente la différence
@@ -490,23 +494,26 @@ Art. 22
 
 Coûts facturables
 
-Les coûts facturables représentent les coûts reconnus directement liés
-aux prestations de soins.
+Les coûts facturables représentent les coûts reconnus directement liés aux
+prestations de soins.
 1
 
-Les fournisseurs de soins transmettent au département les données statistiques, comptables et analytiques nécessaires à la détermination des
-coûts facturables.
+Les fournisseurs de soins transmettent au département les données statistiques, comptables et analytiques nécessaires à la détermination des coûts
+facturables.
 2
 
 Les coûts effectifs pour les soins excédant les coûts facturables pour les
-soins fixés par le Conseil d'Etat ne peuvent être mis à la charge des assurés et sont pris en charge par le fournisseur de soins, conformément à l'ar ticle 44 LAMal qui garantit la protection tarifaire.
+soins fixés par le Conseil d'Etat ne peuvent être mis à la charge des assurés
+et sont pris en charge par le fournisseur de soins, conformément à l'article
+44 LAMal qui garantit la protection tarifaire.
 3
 
 Art. 23
 
 Outils d'évaluation des soins requis
 
-Le choix des outils d'évaluation des soins requis est soumis à l'approbation du département.
+Le choix des outils d'évaluation des soins requis est soumis à l'approbation
+du département.
 1
 
 Art. 24
@@ -519,8 +526,8 @@ soins.
 1
 
 Les EMS répartissent, à l'aide d'une saisie des prestations, les charges du
-personnel de manière compréhensible et justifiable, entre "soins relevant
-de la LAMal" et "soins ne relevant pas de LAMal et encadrement".
+personnel de manière compréhensible et justifiable, entre "soins relevant de
+la LAMal" et "soins ne relevant pas de LAMal et encadrement".
 2
 
 9
@@ -533,12 +540,11 @@ La part cantonale des contributions résiduelles est payée aux EMS par
 acomptes, à la fin de chaque trimestre.
 4
 
-Les EMS transmettent annuellement au département, pour approbation,
-un décompte final.
+Les EMS transmettent annuellement au département, pour approbation, un
+décompte final.
 5
 
-Le paiement de la part communale des contributions résiduelles est
-convenu avec les communes.
+Le paiement de la part communale des contributions résiduelles est convenu avec les communes.
 6
 
 Art. 25
@@ -549,7 +555,8 @@ Le Conseil d'Etat fixe annuellement, par voie d'arrêté, de manière égale
 pour toutes les structures de soins de jour ou de nuit, les contributions résiduelles pour chaque niveau de soins.
 1
 
-Les structures de soins de jour ou de nuit répartissent, à l'aide d'une saisie des prestations, leurs charges de manière compréhensible et justifiable,
+Les structures de soins de jour ou de nuit répartissent, à l'aide d'une saisie
+des prestations, leurs charges de manière compréhensible et justifiable,
 entre les soins relevant de la LAMal et les autres prestations.
 2
 
@@ -581,16 +588,16 @@ d'aide à domicile est soumis à l'approbation du département. Les organisation
 10
 
 805.10
-La part cantonale des contributions résiduelles est payée aux centres médico-sociaux (CMS) par acomptes, à la fin de chaque trimestre. Le paiement des contributions résiduelles aux autres organisations de soins et
-d'aide à domicile est réglé à l'article 28.
+La part cantonale des contributions résiduelles est payée aux centres médico-sociaux (CMS) par acomptes, à la fin de chaque trimestre. Le paiement
+des contributions résiduelles aux autres organisations de soins et d'aide à
+domicile est réglé à l'article 28.
 4
 
 5
 
 Les CMS transmettent annuellement au département un décompte final.
 
-Le paiement de la part communale des contributions résiduelles est
-convenu avec les communes.
+Le paiement de la part communale des contributions résiduelles est convenu avec les communes.
 6
 
 Art. 27
@@ -609,8 +616,7 @@ les soins relevant de la LAMal et les autres prestations.
 
 Art. 28
 
-Paiement des contributions résiduelles aux infirmières et infirmiers admis et aux autres organisations de soins et d'aide à
-domicile
+Paiement des contributions résiduelles aux infirmières et infirmiers admis et aux autres organisations de soins et d'aide à domicile
 
 Le paiement des contributions résiduelles aux infirmières et infirmiers admis et aux autres organisations de soins et d'aide à domicile est délégué
 aux centres médico-sociaux (CMS).
@@ -624,12 +630,11 @@ acomptes, à la fin de chaque trimestre.
 
 Les CMS transmettent annuellement au département un décompte final.
 
-Les frais de gestion des CMS y relatifs sont pris en charge par le canton
-et les communes.
+Les frais de gestion des CMS y relatifs sont pris en charge par le canton et
+les communes.
 4
 
-Le paiement de la part communale des contributions résiduelles est
-convenu avec les communes.
+Le paiement de la part communale des contributions résiduelles est convenu avec les communes.
 5
 
 Art. 29
@@ -657,9 +662,9 @@ Art. 31
 
 Définition
 
-Les soins aigus et de transition au sens de l'article 25a alinéa 2 LAMal
-sont prescrits par un médecin hospitalier si les conditions suivantes sont
-remplies de manière cumulative:
+Les soins aigus et de transition au sens de l'article 25a alinéa 2 LAMal sont
+prescrits par un médecin hospitalier si les conditions suivantes sont remplies
+de manière cumulative:
 1
 
 a)
@@ -671,14 +676,14 @@ e)
 
 les problèmes de santé aigus sont connus et stabilisés. Des prestations diagnostiques et thérapeutiques dans un hôpital de soins aigus
 ne sont plus nécessaires;
-l'assuré a besoin provisoirement d'un encadrement professionnel
-qualifié, en particulier par du personnel soignant;
+l'assuré a besoin provisoirement d'un encadrement professionnel qualifié, en particulier par du personnel soignant;
 un séjour dans une clinique de réadaptation n'est pas indiqué;
 un séjour dans une unité de gériatrie d'un hôpital n'est pas indiqué;
 les soins aigus et de transition ont pour objectif l'augmentation de la
-compétence de prendre soin de soi-même de sorte que l'assuré
-puisse de nouveau exploiter dans son environnement habituel les aptitudes et les possibilités disponibles avant le séjour hospitalier. Un
-plan de soins est établi.
+compétence de prendre soin de soi-même de sorte que l'assuré puisse
+de nouveau exploiter dans son environnement habituel les aptitudes et
+les possibilités disponibles avant le séjour hospitalier. Un plan de soins
+est établi.
 
 Dans la mesure où un encadrement ou un traitement médical, thérapeutique ou psychosocial sont également nécessaires, ceux-ci peuvent être
 fournis à titre de prestations individuelles en ambulatoire ou en EMS. Ils ne
@@ -690,29 +695,30 @@ Art. 32
 Rémunération des soins aigus et de transition
 
 Les soins aigus et de transition dispensés par les EMS, les organisations
-de soins et d'aide à domicile et les infirmières et infirmiers admis qui se révèlent nécessaires à la suite d'un séjour hospitalier sont rémunérés par
-l'assurance obligatoire des soins et par les pouvoirs publics durant deux semaines au plus conformément à l'article 25a alinéa 2 LAMal.
+de soins et d'aide à domicile et les infirmières et infirmiers admis qui se révèlent nécessaires à la suite d'un séjour hospitalier sont rémunérés par l'assurance obligatoire des soins et par les pouvoirs publics durant deux semaines au plus conformément à l'article 25a alinéa 2 LAMal.
 1
 
-12
-
-805.10
 Des forfaits sont convenus entre les assureurs-maladie et les fournisseurs
 de prestations.
 2
 
-La part des pouvoirs publics se monte à 55 pour cent au moins. Le
-Conseil d'Etat fixe cette part pour les assurés domiciliés en Valais, conformément aux dispositions fédérales.
+12
+
+805.10
+La part des pouvoirs publics se monte à 55 pour cent au moins. Le Conseil
+d'Etat fixe cette part pour les assurés domiciliés en Valais, conformément
+aux dispositions fédérales.
 3
 
 La part des pouvoirs publics aux soins aigus et de transition est répartie à
-raison de 70 pour cent à la charge du canton et 30 pour cent à la charge
-des communes. La répartition entre les communes est basée sur le domicile de l'assuré. Les communes peuvent toutefois convenir d'autres critères.
+raison de 70 pour cent à la charge du canton et 30 pour cent à la charge des
+communes. La répartition entre les communes est basée sur le domicile de
+l'assuré. Les communes peuvent toutefois convenir d'autres critères.
 4
 
-La part des pouvoirs publics aux soins aigus et de transition est versée
-aux fournisseurs de soins selon les mêmes modalités que celles prévues
-au chapitre troisième.
+La part des pouvoirs publics aux soins aigus et de transition est versée aux
+fournisseurs de soins selon les mêmes modalités que celles prévues au
+chapitre troisième.
 5
 
 5 Financement des soins selon les articles 49 alinéa 4 et 50
@@ -721,9 +727,8 @@ Art. 33
 
 Lits d'attente hospitaliers
 
-Les lits d'attente hospitaliers sont régis par les dispositions de la LAMal
-applicables aux séjours hospitaliers (art. 49 al. 4 LAMal avec renvoi à l'art.
-50 LAMal).
+Les lits d'attente hospitaliers sont régis par les dispositions de la LAMal applicables aux séjours hospitaliers (art. 49 al. 4 LAMal avec renvoi à l'art. 50
+LAMal).
 1
 
 Le Conseil d'Etat fixe annuellement, par voie d'arrêté, les contributions du
@@ -731,27 +736,27 @@ canton et des communes pour chaque niveau des soins dispensés aux patients qui 
 2
 
 Les hôpitaux répartissent, à l'aide d'une saisie des prestations, leurs
-charges de manière compréhensible et justifiable, entre les soins relevant
-de la LAMal et les autres prestations.
+charges de manière compréhensible et justifiable, entre les soins relevant de
+la LAMal et les autres prestations.
 3
 
 Les contributions du canton pour les lits d'attente hospitaliers sont payées
-par acomptes aux hôpitaux conformément aux dispositions légales régissant le financement hospitalier. La contribution des communes pour les lits
-d'attente hospitaliers est facturée par l'hôpital à la commune de domicile du
-patient.
+par acomptes aux hôpitaux conformément aux dispositions légales régissant
+le financement hospitalier. La contribution des communes pour les lits d'attente hospitaliers est facturée par l'hôpital à la commune de domicile du patient.
 4
 
-Pour des questions de proportionnalité, il est renoncé à la participation
-des assurés durant les 40 premiers jours pour les soins dispensés dans les
-lits d'attente hospitaliers. Dès le 41ème jour, les hôpitaux appliquent les barèmes de l'article 19 LSLD.
+Pour des questions de proportionnalité, il est renoncé à la participation des
+assurés durant les 40 premiers jours pour les soins dispensés dans les lits
+d'attente hospitaliers. Dès le 41ème jour, les hôpitaux appliquent les barèmes de l'article 19 LSLD.
 5
+
+Pour les lits d'attente hospitaliers en psychiatrie, il n'y a pas de participation
+des assurés.
+6
 
 13
 
 805.10
-Pour les lits d'attente hospitaliers en psychiatrie, il n'y a pas de participation des assurés.
-6
-
 6 Subventions aux établissements et institutions de soins de
 longue durée
 6.1 Généralités
@@ -759,9 +764,11 @@ Art. 34
 
 Conditions de subventionnement
 
-En plus de la contribution résiduelle aux soins relevant de la LAMal, le
-canton et les communes subventionnent les établissements et institutions
-de soins de longue durée qui respectent la planification et qui ne poursuivent pas un but lucratif ou les secteurs d'activités de soins de longue durée sans but lucratif d'établissements et institutions, aux conditions et modalités fixées dans les articles 25 et 26 LSLD.
+En plus de la contribution résiduelle aux soins relevant de la LAMal, le can ton et les communes subventionnent les établissements et institutions de
+soins de longue durée qui respectent la planification et qui ne poursuivent
+pas un but lucratif ou les secteurs d'activités de soins de longue durée sans
+but lucratif d'établissements et institutions, aux conditions et modalités fixées
+dans les articles 25 et 26 LSLD.
 1
 
 Art. 35
@@ -777,15 +784,11 @@ Art. 36
 
 Etablissements médico-sociaux (EMS)
 
-Le canton et les communes accordent aux EMS figurant sur la liste et
-remplissant les conditions fixées aux articles 25 et 26 LSLD une subvention
-aux dépenses d'exploitation retenues portant sur les lits de court séjour, la
-formation des stagiaires et apprentis du secteur des soins et sur les dépenses de soins ne relevant pas de la LAMal.
+Le canton et les communes accordent aux EMS figurant sur la liste et remplissant les conditions fixées aux articles 25 et 26 LSLD une subvention aux
+dépenses d'exploitation retenues portant sur les lits de court séjour, la formation des stagiaires et apprentis du secteur des soins et sur les dépenses
+de soins ne relevant pas de la LAMal.
 1
 
-14
-
-805.10
 Art. 37
 
 Organisations de soins et d'aide à domicile
@@ -793,11 +796,15 @@ Organisations de soins et d'aide à domicile
 Le canton et les communes subventionnent les dépenses d'exploitation
 des organisations de soins et d'aide à domicile ayant obtenu un mandat de
 prestations, notamment les centres médico-sociaux, remplissant les conditions fixées aux articles 25 et 26 LSLD. La participation cantonale s'élève à
-70 pour cent de l'excédent de dépenses retenues par le canton en lien
-avec le mandat de prestations. L'excédent de dépenses retenues est déterminé sur la base de coûts normatifs garantissant l'équité de traitement
-entre les différentes régions. Le solde est pris en charge par les communes.
+70 pour cent de l'excédent de dépenses retenues par le canton en lien avec
+le mandat de prestations. L'excédent de dépenses retenues est déterminé
+sur la base de coûts normatifs garantissant l'équité de traitement entre les
+différentes régions. Le solde est pris en charge par les communes.
 1
 
+14
+
+805.10
 Pour les cas ne relevant pas des mandats de prestations, le département
 détermine si ces prestations peuvent être prises en charge par les organisations de soins et d'aide à domicile et fixe les modalités financières y relatives.
 2
@@ -806,9 +813,7 @@ Art. 38
 
 Structures de soins de jour ou de nuit
 
-Afin de favoriser le maintien à domicile, le canton et les communes subventionnent les structures de soins de jour ou de nuit respectant la planification et remplissant les conditions fixées aux articles 25 et 26 LSLD. Le
-département fixe un forfait par période de prise en charge en faveur des
-personnes âgées à domicile fréquentant ces structures.
+Afin de favoriser le maintien à domicile, le canton et les communes subventionnent les structures de soins de jour ou de nuit respectant la planification et remplissant les conditions fixées aux articles 25 et 26 LSLD. Le département fixe un forfait par période de prise en charge en faveur des personnes âgées à domicile fréquentant ces structures.
 1
 
 Art. 39
@@ -825,17 +830,14 @@ Art. 40
 
 Etablissements médico-sociaux (EMS)
 
-Le canton subventionne les dépenses d'investissements des EMS remplissant les conditions fixées aux articles 25 et 26 LSLD en rapport avec la
-planification sanitaire à hauteur de 20 pour cent des frais retenus.
+Le canton subventionne les dépenses d'investissements des EMS remplissant les conditions fixées aux articles 25 et 26 LSLD en rapport avec la planification sanitaire à hauteur de 20 pour cent des frais retenus.
 1
 
 Les EMS bénéficient, pour leurs dépenses d'investissements, des subventions cantonales à partir d'un montant de 500'000 francs par projet.
 2
 
-15
-
-805.10
-Le solde des dépenses d'investissements non subventionnées et les dépenses d'investissements inférieures à 500'000 francs peuvent être activées au bilan et amorties annuellement selon les directives du département
+Le solde des dépenses d'investissements non subventionnées et les dépenses d'investissements inférieures à 500'000 francs peuvent être activées
+au bilan et amorties annuellement selon les directives du département
 concernant la gestion financière des EMS.
 3
 
@@ -851,6 +853,9 @@ La subvention du canton est augmentée au prorata de la subvention communale. La
 frais retenus.
 6
 
+15
+
+805.10
 Le département définit dans une directive le mode de calcul des frais retenus au subventionnement cantonal.
 7
 
@@ -860,14 +865,17 @@ Structures de soins de jour ou de nuit
 
 Le canton subventionne les dépenses d'investissements des structures de
 soins de jour ou de nuit remplissant les conditions fixées aux articles 25 et
-26 LSLD en rapport avec la planification sanitaire à hauteur de 20 pour
-cent des frais retenus.
+26 LSLD en rapport avec la planification sanitaire à hauteur de 20 pour cent
+des frais retenus.
 1
 
-Les structures de soins de jour ou de nuit bénéficient, pour leurs dépenses d'investissements, des subventions cantonales à partir d'un montant de 250'000 francs par projet.
+Les structures de soins de jour ou de nuit bénéficient, pour leurs dépenses
+d'investissements, des subventions cantonales à partir d'un montant de
+250'000 francs par projet.
 2
 
-Le solde des dépenses d'investissements non subventionnées et les dépenses d'investissements inférieures à 250'000 francs peuvent être activées au bilan et amorties annuellement selon les directives du département
+Le solde des dépenses d'investissements non subventionnées et les dépenses d'investissements inférieures à 250'000 francs peuvent être activées
+au bilan et amorties annuellement selon les directives du département
 concernant la gestion financière des structures de soins de jour ou de nuit.
 3
 
@@ -886,17 +894,15 @@ frais retenus.
 Le département définit dans une directive le mode de calcul des frais retenus au subventionnement cantonal.
 7
 
-16
-
-805.10
 6.4 Autres établissements ou institutions de soins de longue durée et
 projets pilotes
 Art. 42
 
 Autres établissements ou institutions de soins de longue durée
 
-Le canton peut participer aux dépenses retenues des autres établissements ou institutions au sens de l'article 2 lettre f de la présente ordon nance dans la mesure où le subventionnement de ces derniers n'est pas
-régi par d'autres dispositions légales spécifiques.
+Le canton peut participer aux dépenses retenues des autres établissements ou institutions au sens de l'article 2 lettre f de la présente ordonnance
+dans la mesure où le subventionnement de ces derniers n'est pas régi par
+d'autres dispositions légales spécifiques.
 1
 
 Le taux et les modalités de subventionnement sont arrêtés par le Conseil
@@ -904,15 +910,17 @@ d'Etat, sur proposition du département, dans le cadre de ses compétences
 financières et du budget.
 2
 
+16
+
+805.10
 Art. 43
 
 Projets pilotes
 
 Dans le cadre de la planification sanitaire, des compétences financières et
 des disponibilités budgétaires, le département peut octroyer une participation financière pour des projets pilotes concernant notamment l'introduction
-d'instruments de mesure, d'analyse et de gestion de la qualité des soins,
-de la sécurité des patients et de l'adéquation des prestations ainsi que les
-nouvelles formes de prise en charge ou d'accompagnement des personnes
+d'instruments de mesure, d'analyse et de gestion de la qualité des soins, de
+la sécurité des patients et de l'adéquation des prestations ainsi que les nouvelles formes de prise en charge ou d'accompagnement des personnes
 âgées dans la collectivité, la promotion de la santé et la prévention.
 1
 
@@ -937,9 +945,6 @@ Les procédures budgétaires des établissements et institutions sanitaires
 sont précisées dans des directives du département.
 1
 
-17
-
-805.10
 Art. 45
 
 Eventuels budgets supplémentaires
@@ -958,7 +963,9 @@ Organisation faîtière des EMS et organisation faîtière des soins
 et d'aide à domicile
 
 Les EMS subventionnés se réunissent au sein d'une organisation faîtière.
+17
 
+805.10
 Les organisations de soins et d'aide à domicile subventionnées se
 réunissent au sein d'une organisation faîtière.
 2
@@ -979,9 +986,6 @@ Les statuts des organisations faîtières définissent en particulier les obliga
 faîtières, associations régionales de communes, associations professionnelles, assureurs, syndicats, représentation des patients, etc.).
 6
 
-18
-
-805.10
 8 Dispositions diverses et finales
 Art. 47
 
@@ -993,7 +997,7 @@ respect de la planification, des mandats et contrats de prestations, des directi
 1
 
 Sur proposition du département, le Conseil d'Etat réduit, suspend ou supprime le financement au cas où les établissements et institutions sanitaires
-ne respecteraient pas la loi, les ordonnances ou les directives du départe ment.
+ne respecteraient pas la loi, les ordonnances ou les directives du département.
 2
 
 Art. 48
@@ -1003,6 +1007,9 @@ Voies de droit
 Sous réserve de dispositions particulières, la loi sur la procédure et la juridiction administratives (LPJA) s'applique.
 1
 
+18
+
+805.10
 Art. 49
 
 Abrogation
@@ -1024,68 +1031,59 @@ La présente ordonnance sera publiée au Bulletin officiel et entrera en vigueur
 805.10
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
+Adoption
 15.10.2014
-
-Entrée en
-vigueur
-01.01.2015
-
-Acte législatif
-
-BO/Abl. 43/2014
-
 03.04.2019
-
-01.04.2019
-
-Art. 18 al. 1
-
-première
-version
-modifié
+24.11.2021
 
 20
 
+Entrée en vigueur
+01.01.2015
+01.04.2019
+01.01.2022
+
+Elément
+Acte législatif
+Art. 18 al. 1
+Art. 15 al. 2
+
+Modification
+première version
+modifié
+introduit
+
+Source publication
+BO/Abl. 43/2014
 RO/AGS 2019-039
+RO/AGS 2021-153
 
 805.10
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-15.10.2014
-
-Entrée en
-vigueur
-01.01.2015
-
+Art. 15 al. 2
 Art. 18 al. 1
 
+Adoption
+15.10.2014
+24.11.2021
 03.04.2019
 
+Entrée en vigueur
+01.01.2015
+01.01.2022
 01.04.2019
 
 Modification
-
-Source publication
-
-première
-version
+première version
+introduit
 modifié
 
+Source publication
 BO/Abl. 43/2014
+RO/AGS 2021-153
 RO/AGS 2019-039
 
 21
