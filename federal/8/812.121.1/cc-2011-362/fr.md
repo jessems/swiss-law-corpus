@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/362"
 title: "Ordonnance du 25 mai 2011 sur le contrôle des stupéfiants (OCStup)"
 short: "OCStup"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-362-20130101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-362-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle des stupéfiants
 
 (OCStup)
 
-du 25 mai 2011 (Etat le 1<sup>er</sup> janvier 2013)
+du 25 mai 2011 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -56,7 +56,7 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>2</sup>
 
-A cet effet, il établit les tableaux suivants:
+À cet effet, il établit les tableaux suivants:
 
 - a. tableau a: substances soumises à contrôle soumises à toutes les mesures de contrôle;
 - b. tableau b: substances soumises à contrôle soustraites partiellement aux mesures de contrôle;
@@ -351,7 +351,7 @@ L’autorisation unique d’importation est valable quatre mois au plus, l’aut
 
 <sup>2</sup> Le titulaire d’une autorisation générale d’importation est tenu de notifier à l’institut, au plus tard dans les dix jours ouvrables qui suivent la fin de l’année civile, la quantité annuelle de substances soumises à contrôle qu’il a importée.
 
-###### Art. 31 Etablissement des autorisations d’importation
+###### Art. 31 Établissement des autorisations d’importation
 
 <sup>1</sup> L’institut délivre au requérant autant d’exemplaires de l’autorisation unique ou générale d’importation que nécessaire pour lui permettre d’attester son droit d’importation auprès du bureau de douane et de l’autorité compétente du pays d’exportation.
 
@@ -381,7 +381,7 @@ L’autorisation unique d’importation est valable quatre mois au plus, l’aut
 
 <sup>2</sup> Le titulaire d’une autorisation générale d’exportation est tenu de notifier à l’institut, au plus tard dans les dix jours ouvrables qui suivent la fin de l’année civile, la quantité annuelle de substances soumises à contrôle qu’il a exportée.
 
-###### Art. 35 Etablissement de l’autorisation d’exportation
+###### Art. 35 Établissement de l’autorisation d’exportation
 
 <sup>1</sup> L’institut délivre au requérant autant d’exemplaires de l’autorisation d’exportation que nécessaire pour lui permettre d’attester son droit d’exportation auprès du bureau de douane.
 
@@ -401,7 +401,7 @@ L’autorisation unique d’importation est valable quatre mois au plus, l’aut
 
 ###### Art. 37 Point de passage pour l’importation, l’exportation et le transit
 
-L’importation, l’exportation et le transit de substances soumises à contrôle doivent être effectués par les bureaux de douane désignés par l’administration des douanes.
+L’importation, l’exportation et le transit de substances soumises à contrôle doivent être effectués par les bureaux de douane désignés par l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^5].
 
 ###### Art. 38 Dédouanement
 
@@ -423,7 +423,7 @@ L’importation, l’exportation et le transit de substances soumises à contrô
 
 <sup>1</sup> L’Office fédéral de la police établit une attestation d’utilisation conforme pour l’exportation ou l’importation de substances soumises à contrôle qui ont été saisies.
 
-<sup>2</sup> L’Office central de lutte contre le trafic illicite des stupéfiants est habilité, sur demande, à autoriser et à organiser la circulation d’échantillons saisis dans le cadre d’une enquête menée avec un pays étranger. A cet effet, il utilise le formulaire d’Interpol pour l’approbation d’un envoi international de drogues saisies. L’office central reçoit un accusé de réception du service de contrôle.
+<sup>2</sup> L’Office central de lutte contre le trafic illicite des stupéfiants est habilité, sur demande, à autoriser et à organiser la circulation d’échantillons saisis dans le cadre d’une enquête menée avec un pays étranger. À cet effet, il utilise le formulaire d’Interpol pour l’approbation d’un envoi international de drogues saisies. L’office central reçoit un accusé de réception du service de contrôle.
 
 <sup>3</sup> L’office central détermine les indications que doivent livrer les laboratoirescertifiés qui analysent des substances soumises à contrôle.
 
@@ -439,7 +439,7 @@ L’importation, l’exportation et le transit de substances soumises à contrô
 
 <sup>1</sup> Les voyageurs malades peuvent exporter de Suisse, sans autorisation d’exportation, la quantité de médicaments contenant des substances soumises à contrôle, hormis des substances du tableau d, nécessaire à leur traitement pour une durée maximale de 30 jours, si le pays de destination le permet.
 
-<sup>2</sup> Les voyageurs malades se rendant dans un Etat lié par un des accords d’association à Schengen ont le droit d’obtenir de leur médecin traitant un certificat attestant le traitement prescrit. Les accords d’association à Schengen sont énumérés à l’annexe 1.
+<sup>2</sup> Les voyageurs malades se rendant dans un État lié par un des accords d’association à Schengen ont le droit d’obtenir de leur médecin traitant un certificat attestant le traitement prescrit. Les accords d’association à Schengen sont énumérés à l’annexe 1.
 
 <sup>3</sup> Le certificat doit être authentifié par le pharmacien qui remet le médicament contenant des substances soumises à contrôle sur ordonnance médicale. Le pharmacien remet immédiatement une copie du certificat authentifié à l’autorité compétente du canton dans lequel le traitement médical a lieu.
 
@@ -531,7 +531,7 @@ La notification visée à l’art. 11, al. 1<sup>bis</sup>, LStup doit contenir:
 - c. le dosage;
 - d. l’indication.
 
-<sup>2</sup> Les prescriptions et utilisations dans le cadre d’essais cliniques autorisés selon la loi fédérale du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^5] ne sont pas concernées par l’obligation de notifier.
+<sup>2</sup> Les prescriptions et utilisations dans le cadre d’essais cliniques autorisés selon la loi fédérale du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^6] ne sont pas concernées par l’obligation de notifier.
 
 ###### Art. 50 Prescription et remise pour des animaux
 
@@ -772,13 +772,13 @@ Il publie des listes des acteurs suivants autorisés à utiliser des substances 
 
 <sup>1</sup> L’institut peut charger les autorités cantonales compétentes d’effectuer des contrôles particuliers s’il soupçonne des irrégularités ou contrôler le titulaire de l’autorisation en lieu et place des autorités cantonales si celles-ci ne sont pas en mesure d’effectuer les contrôles.
 
-<sup>2</sup> Il contrôle, en collaboration avec les autorités douanières, le respect des dispositions relatives à l’importation, à l’exportation et au transit de substances soumises à contrôle.
+<sup>2</sup> Il contrôle, en collaboration avec l’OFDF, le respect des dispositions relatives à l’importation, à l’exportation et au transit de substances soumises à contrôle.
 
 <sup>3</sup> Il peut prélever gratuitement pour analyse des échantillons de substances susceptibles d’être soumises à contrôle. Il délivre une quittance au propriétaire.
 
 <sup>4</sup> Il est habilité à contrôler à tout moment les substances soumises à contrôle stockées sous surveillance douanière, en particulier celles qui sont placées dans des entrepôts douaniers ouverts, dans des entrepôts de marchandises de grande consommation ou dans des dépôts francs sous douane, et à prendre des mesures en cas d’inexactitudes. Il peut mandater à cet effet les autorités cantonales compétentes.
 
-###### Art. 68 Evaluations
+###### Art. 68 Évaluations
 
 L’institut établit les évaluations annuelles des besoins en substances soumises à contrôle que la Suisse est tenue de fournir en vertu des accords internationaux ratifiés par elle.
 
@@ -792,7 +792,7 @@ L’institut établit les évaluations annuelles des besoins en substances soumi
 
 <sup>3</sup> Les personnes chargées des contrôles ne peuvent pas exercer simultanément une activité comme personne responsable au sens de l’art. 12, al. 1, let. c.
 
-###### Art. 70 Elimination de substances soumises à contrôle
+###### Art. 70 Élimination de substances soumises à contrôle
 
 <sup>1</sup> Les cantons éliminent de façon appropriée les substances soumises à contrôle figurant dans les tableaux a, d et e qui sont altérées, périmées, inutilisées ou saisies.
 
@@ -814,7 +814,7 @@ L’institut établit les évaluations annuelles des besoins en substances soumi
 
 <sup>1</sup> L’OFSP exécute la présente ordonnance en ce qui concerne les substances soumises à contrôle figurant dans le tableau d, dans la mesure où celles-ci ne sont pas utilisées comme principes actifs dans un médicament autorisé.
 
-<sup>2</sup> Dans le domaine du contrôle des stupéfiants, il assume vis-à-vis de l’Organisation des Nations Unies la fonction d’agence nationale de contrôle du cannabis selon l’art. 28 de la Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961[^6].
+<sup>2</sup> Dans le domaine du contrôle des stupéfiants, il assume vis-à-vis de l’Organisation des Nations Unies la fonction d’agence nationale de contrôle du cannabis selon l’art. 28 de la Convention unique sur les stupéfiants du 30 mars 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961[^7].
 
 ## Section 4 Collaboration et transmission des données
 
@@ -850,7 +850,7 @@ L’institut exploite un système interne de conservation des dossiers dans lequ
 
 <sup>2</sup> L’OFSP transmet à l’institut les données complètes relatives à tous les titulaires d’une autorisation qui sont habilités à se procurer, négocier, importer, exporter, cultiver, fabriquer, remettre ou mettre dans le commerce des substances soumises à contrôle figurant dans le tableau d. Il notifie toute modification à l’institut.
 
-###### Art. 79 Echanges internationaux
+###### Art. 79 Échanges internationaux
 
 <sup>1</sup> L’institut veille à ce que les notifications imposées par les accords internationaux parviennent aux organes compétents dans les délais prescrits.
 
@@ -860,20 +860,20 @@ L’institut exploite un système interne de conservation des dossiers dans lequ
 
 Il peut, avec l’accord des organes et autorités ci-dessous, traiter des documents par voie électronique, pour autant que la protection et la sécurité des données soient assurées, émanant:
 
-- a. de l’Organe international de contrôle des stupéfiants (OICS) selon l’art. 1, par. 1, let. a, de la Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961[^7];
-- b. de l’Office des Nations Unies contre la drogue et le crime (UNODC) selon l’art. 29 de la Charte des Nations Unies[^8] du 10 septembre 2002;
+- a. de l’Organe international de contrôle des stupéfiants (OICS) selon l’art. 1, par. 1, let. a, de la Convention unique sur les stupéfiants du 30 mars 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961[^8];
+- b. de l’Office des Nations Unies contre la drogue et le crime (UNODC) selon l’art. 29 de la Charte des Nations Unies[^9] du 10 septembre 2002;
 - c. des autorités compétentes des pays concernés;
 - d. de la Direction générale des douanes.
 
-## Section 5 Emoluments
+## Section 5 Émoluments
 
 ###### Art. 80
 
-<sup>1</sup> Les émoluments perçus par l’institut sont calculés conformément à l’ordonnance du 22 juin 2006 sur les émoluments des produits thérapeutiques[^9].
+<sup>1</sup> Les émoluments perçus par l’institut sont calculés conformément à l’ordonnance du 22 juin 2006 sur les émoluments des produits thérapeutiques[^10].
 
 <sup>2</sup> L’institut peut exonérer des organisations à caractère humanitaire, des organisations internationales et des autorités de l’obligation de verser des émoluments si cela n’a pas été prévu dans l’autorisation du Conseil fédéral.
 
-<sup>3</sup> Les émoluments perçus par le DFI et l’OFSP sont calculés conformément aux art. 38 à 40 de l’OAStup[^10].
+<sup>3</sup> Les émoluments perçus par le DFI et l’OFSP sont calculés conformément aux art. 38 à 40 de l’OAStup[^11].
 
 # Chapitre 8 Organisations nationales et internationales
 
@@ -918,7 +918,7 @@ En application de l’art. 22, al. 1, let. d, LStup, est puni quiconque, intenti
 
 <sup>1</sup> Si des substances soumises à contrôle sont retenues à la douane (art. 40, al. 1) et si l’examen effectué par l’institut (art. 40, al. 2) établit que le soupçon de violation des dispositions de la présente ordonnance est fondé, ou s’il n’est pas possible de prouver que l’envoi a été effectué de manière conforme aux prescriptions du pays de destination au moment de l’entrée de la marchandise sur le territoire douanier suisse, l’institut transmet le dossier à l’autorité cantonale chargée de poursuivre les infractions (art. 28 LStup).
 
-<sup>2</sup> Les substances soumises à contrôle confisquées lors de la poursuite d’infractions (art. 69 du code pénal[^11]) peuvent être utilisées à des fins légales ou être éliminées conformément à l’art. 70.
+<sup>2</sup> Les substances soumises à contrôle confisquées lors de la poursuite d’infractions (art. 69 du code pénal[^12]) peuvent être utilisées à des fins légales ou être éliminées conformément à l’art. 70.
 
 <sup>3</sup> Le produit de la vente éventuelle de substances soumises à contrôle qui ont été confisquées est dévolu à l’autorité chargée du contrôle des stupéfiants, à moins qu’il ne soit attribué à l’ancien propriétaire en vertu de la décision du juge.
 
@@ -928,19 +928,19 @@ En application de l’art. 22, al. 1, let. d, LStup, est puni quiconque, intenti
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. l’ordonnance du 29 mai 1996 sur les stupéfiants[^12];
-- 2. l’ordonnance de Swissmedic du 12 décembre 1996 sur les stupéfiants[^13];
-- 3. l’ordonnance du 29 mai 1996 sur les précurseurs[^14];
-- 4. l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs[^15];
-- 5 l’ordonnance du 13 septembre 1930 concernant la police des stupéfiants dans l’armée[^16];
-- 6. l’arrêté du Conseil fédéral du 5 juillet 1963 concernant les stupéfiants nécessaires à la Croix-Rouge suisse[^17];
-- 7. l’arrêté du Conseil fédéral du 30 décembre 1953 concernant les stupéfiants nécessaires au Comité international de la Croix-Rouge[^18].
+- 1. l’ordonnance du 29 mai 1996 sur les stupéfiants[^13];
+- 2. l’ordonnance de Swissmedic du 12 décembre 1996 sur les stupéfiants[^14];
+- 3. l’ordonnance du 29 mai 1996 sur les précurseurs[^15];
+- 4. l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs[^16];
+- 5 l’ordonnance du 13 septembre 1930 concernant la police des stupéfiants dans l’armée[^17];
+- 6. l’arrêté du Conseil fédéral du 5 juillet 1963 concernant les stupéfiants nécessaires à la Croix-Rouge suisse[^18];
+- 7. l’arrêté du Conseil fédéral du 30 décembre 1953 concernant les stupéfiants nécessaires au Comité international de la Croix-Rouge[^19].
 
 ###### Art. 87 Modifications du droit en vigueur
 
 Les ordonnances ci-après sont modifiées comme suit:
 
-…[^19]
+…[^20]
 
 ###### Art. 88 Dispositions transitoires
 
@@ -962,11 +962,11 @@ Annexe 1
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^20];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^21];
-- c. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^22];
-- d. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^23];
-- e. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^24].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^21];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^22];
+- c. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^23];
+- d. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^24];
+- e. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^25].
 
 Annexe 2
 
@@ -982,23 +982,24 @@ Verso du certificat
 [^2]: RS 0.812.121.03
 [^3]: RO 2011 3715
 [^4]: RS 812.121.6
-[^5]: RS 812.21
-[^6]: RS 0.812.121
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: RS 812.21
 [^7]: RS 0.812.121
-[^8]: RS 0.120
-[^9]: RS 812.214.5
-[^10]: RS 812.121.6
-[^11]: RS 311.0
-[^12]: [RO 1996 1679, 2001 3133, 2004 4037 ch. I 1, 2007 1469 annexe 4 ch. 38, 2008 5577 5583]
-[^13]: [RO 1997 273, 2001 3146, 2005 4961, 2010 4099]
-[^14]: [RO 1996 1705, 2001 3152, 2007 1469 annexe 4 ch. 39]
-[^15]: [RO 1997 211, 2001 3159 3160, 2005 4839, 2010 1293]
-[^16]: [RS 5 326]
-[^17]: [RO 1963 603]
-[^18]: [RO 1953 1338]
-[^19]: Les mod. peuvent être consultées au RO 2011 2561.
-[^20]: RS 0.362.31
-[^21]: RS 0.362.1
-[^22]: RS 0.362.32
-[^23]: RS 0.362.33
-[^24]: RS 0.362.311
+[^8]: RS 0.812.121
+[^9]: RS 0.120
+[^10]: RS 812.214.5
+[^11]: RS 812.121.6
+[^12]: RS 311.0
+[^13]: [RO 1996 1679, 2001 3133, 2004 4037 ch. I 1, 2007 1469 annexe 4 ch. 38, 2008 5577 5583]
+[^14]: [RO 1997 273, 2001 3146, 2005 4961, 2010 4099]
+[^15]: [RO 1996 1705, 2001 3152, 2007 1469 annexe 4 ch. 39]
+[^16]: [RO 1997 211, 2001 3159 3160, 2005 4839, 2010 1293]
+[^17]: [RS 5 326]
+[^18]: [RO 1963 603]
+[^19]: [RO 1953 1338]
+[^20]: Les mod. peuvent être consultées au RO 2011 2561.
+[^21]: RS 0.362.31
+[^22]: RS 0.362.1
+[^23]: RS 0.362.32
+[^24]: RS 0.362.33
+[^25]: RS 0.362.311

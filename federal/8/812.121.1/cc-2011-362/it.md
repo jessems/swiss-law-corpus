@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/362"
 title: "Ordinanza del 25 maggio 2011 sul controllo degli stupefacenti (OCStup)"
 short: "OCStup"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-362-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/362/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-362-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo degli stupefacenti
 
 (OCStup)
 
-del 25 maggio 2011 (Stato 1° gennaio 2013)
+del 25 maggio 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -402,7 +402,7 @@ L’autorizzazione d’importazione unica è valida al massimo quattro mesi, men
 
 ###### Art. 37 Luogo di passaggio per l’importazione, l’esportazione e il transito
 
-L’importazione, l’esportazione e il transito di sostanze controllate devono essere effettuati per il tramite degli uffici doganali designati dall’Amministrazione delle dogane.
+L’importazione, l’esportazione e il transito di sostanze controllate devono essere effettuati per il tramite degli uffici doganali designati dall’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^5].
 
 ###### Art. 38 Imposizione doganale
 
@@ -532,7 +532,7 @@ La notifica ai sensi dell’articolo 11 capoverso 1<sup>bis</sup>LStup deve cont
 - c. il dosaggio;
 - d. l’indicazione.
 
-<sup>2</sup> Le prescrizioni e gli usi nell’ambito di sperimentazioni cliniche autorizzate ai sensi della legge del 15 dicembre 2000[^5] sugli agenti terapeutici (LATer) non sottostanno all’obbligo di notifica.
+<sup>2</sup> Le prescrizioni e gli usi nell’ambito di sperimentazioni cliniche autorizzate ai sensi della legge del 15 dicembre 2000[^6] sugli agenti terapeutici (LATer) non sottostanno all’obbligo di notifica.
 
 ###### Art. 50 Prescrizione e dispensazione per animali
 
@@ -773,7 +773,7 @@ Pubblica elenchi dei seguenti aventi diritto all’impiego di sostanze controlla
 
 <sup>1</sup> L’Istituto può incaricare le autorità cantonali competenti di eseguire speciali controlli in caso di sospetto di irregolarità oppure può controllare direttamente il titolare dell’autorizzazione al posto delle competenti autorità cantonali, se queste ultime non possono farlo.
 
-<sup>2</sup> Controlla, in collaborazione con l’Amministrazione delle dogane, il rispetto delle disposizioni sull’importazione, sull’esportazione e sul transito di sostanze controllate.
+<sup>2</sup> Controlla, in collaborazione con l’UDSC, il rispetto delle disposizioni sull’importazione, sull’esportazione e sul transito di sostanze controllate.
 
 <sup>3</sup> A scopi analitici può prelevare gratuitamente campioni di sostanze che potrebbero essere soggette al controllo. Rilascia una ricevuta al proprietario.
 
@@ -815,7 +815,7 @@ L’Istituto allestisce annualmente le valutazioni del fabbisogno di sostanze co
 
 <sup>1</sup> L’UFSP esegue la presente ordinanza per quanto riguarda le sostanze controllate dell’elenco d, purché esse non siano utilizzate come principi attivi in un medicamento omologato.
 
-<sup>2</sup> Nel settore del controllo degli stupefacenti, esso assume nei confronti dell’Organizzazione delle Nazioni Unite la funzione di agenzia nazionale di controllo della canapa conformemente all’articolo 28 della Convenzione unica sugli stupefacenti del 1961 nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972[^6].
+<sup>2</sup> Nel settore del controllo degli stupefacenti, esso assume nei confronti dell’Organizzazione delle Nazioni Unite la funzione di agenzia nazionale di controllo della canapa conformemente all’articolo 28 della Convenzione unica sugli stupefacenti del 30 marzo 1961[^7] nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972.
 
 ## Sezione 4: Collaborazione e trasmissione dei dati
 
@@ -861,8 +861,8 @@ L’Istituto dispone di un sistema interno di gestione degli affari e di conserv
 
 D’intesa con gli organi e le autorità seguenti, può trattare documenti elettronicamente per quanto la protezione e la sicurezza dei dati siano garantite:
 
-- a. il Comitato internazionale per il controllo dei narcotici (INCB) ai sensi dell’articolo 1 capoverso 1 lettera a della della Convenzione unica sugli stupefacenti del 1961 nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972[^7];
-- b. l’Ufficio delle Nazioni Unite contro la droga e il crimine (UNODC) ai sensi dell’articolo 29 dello Statuto delle Nazioni Unite del 10 settembre 2002[^8];
+- a. il Comitato internazionale per il controllo dei narcotici (INCB) ai sensi dell’articolo 1 capoverso 1 lettera a della della Convenzione unica sugli stupefacenti del 30 marzo 1961[^8] nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972;
+- b. l’Ufficio delle Nazioni Unite contro la droga e il crimine (UNODC) ai sensi dell’articolo 29 dello Statuto delle Nazioni Unite del 10 settembre 2002[^9];
 - c. le autorità competenti dei Paesi interessati;
 - d. la Direzione generale delle dogane.
 
@@ -870,11 +870,11 @@ D’intesa con gli organi e le autorità seguenti, può trattare documenti elett
 
 ###### Art. 80
 
-<sup>1</sup> Gli emolumenti riscossi dall’Istituto sono disciplinati nell’ordinanza del 22 giugno 2006[^9] sugli emolumenti per gli agenti terapeutici.
+<sup>1</sup> Gli emolumenti riscossi dall’Istituto sono disciplinati nell’ordinanza del 22 giugno 2006[^10] sugli emolumenti per gli agenti terapeutici.
 
 <sup>2</sup> L’Istituto può esonerare organizzazioni a carattere umanitario, organizzazioni internazionali e autorità dall’obbligo di pagare emolumenti, per quanto tale obbligo non sia stato disciplinato nell’autorizzazione del Consiglio federale.
 
-<sup>3</sup> Gli emolumenti riscossi dal DFI e dall’UFSP sono disciplinati dagli articoli 38–40 ODStup[^10].
+<sup>3</sup> Gli emolumenti riscossi dal DFI e dall’UFSP sono disciplinati dagli articoli 38–40 ODStup[^11].
 
 # Capitolo 8: Organizzazioni nazionali e internazionali
 
@@ -919,7 +919,7 @@ Conformemente all’articolo 22 capoverso 1 lettera d LStup, è punito chi inten
 
 <sup>1</sup> Se l’ufficio doganale trattiene sostanze controllate (art. 40 cpv. 1) e se gli accertamenti dell’Istituto (art. 40 cpv. 2) rivelano che il sospetto di violazione di disposizioni della presente ordinanza è fondato oppure se, al momento dell’entrata delle sostanze controllate nel territorio doganale svizzero, non può essere provato che la spedizione è stata effettuata in modo conforme alle prescrizioni del Paese di destinazione, l’Istituto trasmette il fascicolo all’autorità cantonale competente per il perseguimento penale delle infrazioni (art. 28 LStup).
 
-<sup>2</sup> Le sostanze controllate confiscate nell’ambito del perseguimento penale di infrazioni (art. 69 del Codice penale[^11]) possono essere riutilizzate in modo legale oppure essere eliminate conformemente alle disposizioni dell’articolo 70.
+<sup>2</sup> Le sostanze controllate confiscate nell’ambito del perseguimento penale di infrazioni (art. 69 del Codice penale[^12]) possono essere riutilizzate in modo legale oppure essere eliminate conformemente alle disposizioni dell’articolo 70.
 
 <sup>3</sup> Il ricavo di un’eventuale vendita di sostanze controllate confiscate è versato all’autorità competente per il controllo, sempre che non sia attribuito al precedente proprietario in seguito a decisione giudiziaria.
 
@@ -929,19 +929,19 @@ Conformemente all’articolo 22 capoverso 1 lettera d LStup, è punito chi inten
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. l’ordinanza del 29 maggio 1996[^12] sugli stupefacenti;
-- 2. l’ordinanza di Swissmedic del 12 dicembre 1996[^13] sugli stupefacenti;
-- 3. l’ordinanza del 29 maggio 1996[^14] sui precursori;
-- 4. l’ordinanza di Swissmedic dell’8 novembre 1996[^15] sui precursori;
-- 5. l’ordinanza del 13 settembre 1930[^16] concernente la polizia degli stupefacenti nell’armata;
-- 6. il decreto del Consiglio federale del 5 luglio 1963[^17] concernente i prodotti stupefacenti per la Croce Rossa svizzera;
-- 7. il decreto del Consiglio federale del 30 dicembre 1953[^18] concernente i prodotti stupefacenti per il Comitato internazionale della Croce Rossa.
+- 1. l’ordinanza del 29 maggio 1996[^13] sugli stupefacenti;
+- 2. l’ordinanza di Swissmedic del 12 dicembre 1996[^14] sugli stupefacenti;
+- 3. l’ordinanza del 29 maggio 1996[^15] sui precursori;
+- 4. l’ordinanza di Swissmedic dell’8 novembre 1996[^16] sui precursori;
+- 5. l’ordinanza del 13 settembre 1930[^17] concernente la polizia degli stupefacenti nell’armata;
+- 6. il decreto del Consiglio federale del 5 luglio 1963[^18] concernente i prodotti stupefacenti per la Croce Rossa svizzera;
+- 7. il decreto del Consiglio federale del 30 dicembre 1953[^19] concernente i prodotti stupefacenti per il Comitato internazionale della Croce Rossa.
 
 ###### Art. 87 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^19]
+...[^20]
 
 ###### Art. 88 Disposizioni transitorie
 
@@ -963,11 +963,11 @@ Allegato 1
 
 Gli Accordi di associazione alla normativa di Schengen comprendono:
 
-- a. l’Accordo del 26 ottobre 2004[^20] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. l’Accordo del 26 ottobre 2004[^21] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. l’Accordo del 17 dicembre 2004[^22] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. l’Accordo del 28 aprile 2005[^23] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. il Protocollo del 28 febbraio 2008[^24] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. l’Accordo del 26 ottobre 2004[^21] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. l’Accordo del 26 ottobre 2004[^22] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. l’Accordo del 17 dicembre 2004[^23] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. l’Accordo del 28 aprile 2005[^24] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. il Protocollo del 28 febbraio 2008[^25] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 2
 
@@ -983,23 +983,24 @@ Verso dell’attestato
 [^2]: RS 0.812.121.03
 [^3]: RU 2011 3715
 [^4]: RS 812.121.6
-[^5]: RS 812.21
-[^6]: RS 0.812.121
+[^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^6]: RS 812.21
 [^7]: RS 0.812.121
-[^8]: RS 0.120
-[^9]: RS 812.214.5
-[^10]: RS 812.121.6
-[^11]: RS 311.0
-[^12]: [RU 1996 1679, 2001 3133, 2004 4037 n. I1, 2007 1469 all. 4 n. 38, 2008 5577 5583]
-[^13]: [RU 1997 273, 2001 3146, 2005 4961, 2010 4099]
-[^14]: [RU 1996 1705, 2001 3152, 2007 1469 all. 4 n. 39]
-[^15]: [RU 1997 211, 2001 3159 3160, 2005 4839, 2010 1293]
-[^16]: [CS 5 310]
-[^17]: [RU 1963 619]
-[^18]: [RU 1953 1382]
-[^19]: Le mod. possono essere consultate alla RU 2011 2561.
-[^20]: RS 0.362.31
-[^21]: RS 0.362.1
-[^22]: RS 0.362.32
-[^23]: RS 0.362.33
-[^24]: RS 0.362.311
+[^8]: RS 0.812.121
+[^9]: RS 0.120
+[^10]: RS 812.214.5
+[^11]: RS 812.121.6
+[^12]: RS 311.0
+[^13]: [RU 1996 1679, 2001 3133, 2004 4037 n. I1, 2007 1469 all. 4 n. 38, 2008 5577 5583]
+[^14]: [RU 1997 273, 2001 3146, 2005 4961, 2010 4099]
+[^15]: [RU 1996 1705, 2001 3152, 2007 1469 all. 4 n. 39]
+[^16]: [RU 1997 211, 2001 3159 3160, 2005 4839, 2010 1293]
+[^17]: [CS 5 310]
+[^18]: [RU 1963 619]
+[^19]: [RU 1953 1382]
+[^20]: Le mod. possono essere consultate alla RU 2011 2561.
+[^21]: RS 0.362.31
+[^22]: RS 0.362.1
+[^23]: RS 0.362.32
+[^24]: RS 0.362.33
+[^25]: RS 0.362.311
