@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/24705/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.93.12
 Règlement concernant la Commission d'acquisition des
 immeubles
-du 28.12.1984 (version entrée en vigueur le 01.07.2019)
+du 28.12.1984 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi d'application du 14 février 1961 de la loi fédérale du 8 mars 1960
@@ -41,8 +41,7 @@ a) des représentants des différents régimes d'exploitation de l'agriculture;
 b) des représentants des milieux de l'aménagement du territoire et de la
 construction;
 c) un juriste au moins;
-d) des représentants du Service de l'agriculture et du Service des ponts et
-chaussées.
+d) des représentants de Grangeneuve et du Service des ponts et chaussées.
 2
 Les représentants de l'administration sont tenus de participer aux séances
 qui traitent de problèmes intéressant leur service.
@@ -265,6 +264,7 @@ Elément touché
 11.12.2017
 02.04.2019
 04.06.2019
+14.12.2021
 
 Acte
 Art. 1
@@ -291,6 +291,7 @@ Art. 2
 Art. 7
 Art. 1 al. 1
 Art. 15 al. 1, e)
+Art. 2 al. 1, d)
 
 Type de
 modification
@@ -302,6 +303,7 @@ modifié
 introduit
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -347,6 +349,7 @@ vigueur
 01.01.2018
 01.04.2019
 01.07.2019
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -364,10 +367,9 @@ vigueur
 01.03.2007
 01.01.2012
 01.01.2018
+01.01.2022
 01.01.2012
 01.01.2003
-01.10.1996
-01.01.2002
 
 Source (ROF depuis 2002)
 
@@ -396,6 +398,7 @@ BL/AGS 1996 f 406 / d 410
 2017_114
 2019_023
 2019_043
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
@@ -411,15 +414,13 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2 al. 1, d)
 Art. 4
 Art. 6
-Art. 7
-Art. 7
 
 Type de
 modification
 acte de base
-modifié
 modifié
 modifié
 modifié
@@ -448,10 +449,9 @@ Adoption
 27.03.2007
 06.12.2011
 11.12.2017
+14.12.2021
 16.11.2010
 28.01.2003
-16.09.1996
-11.12.2001
 
 6
 
@@ -467,15 +467,16 @@ BL/AGS 1996 f 406 / d 410
 2007_044
 2011_135
 2017_114
+2021_186
 2010_127
 2003_027
-BL/AGS 1996 f 406 / d 410
-2002_008
 
 122.93.12
 
 Commission d'acquisition des immeubles – R
 Elément touché
+Art. 7
+Art. 7
 Art. 7
 Art. 8
 Art. 8bis
@@ -490,6 +491,8 @@ Type de
 modification
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 abrogé
@@ -499,6 +502,8 @@ modifié
 modifié
 
 Adoption
+16.09.1996
+11.12.2001
 11.12.2017
 16.09.1996
 16.09.1996
@@ -513,6 +518,8 @@ Adoption
 
 Entrée en
 vigueur
+01.10.1996
+01.01.2002
 01.01.2018
 01.10.1996
 01.10.1996
@@ -524,6 +531,8 @@ vigueur
 01.10.1996
 
 Source (ROF depuis 2002)
+BL/AGS 1996 f 406 / d 410
+2002_008
 2017_114
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
