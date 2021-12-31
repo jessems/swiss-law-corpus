@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordonnance du 10 janvier 2001 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng)"
 short: "OEng"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-105-20190101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la mise en circulation des engrais
 
 (Ordonnance sur les engrais, OEng)
 
-du 10 janvier 2001 (Etat le 1<sup>er</sup> janvier 2019)
+du 10 janvier 2001 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -300,7 +300,7 @@ Sauf exigences spéciales, le dossier accompagnant la demande doit contenir au m
 - b. des indications exhaustives concernant les possibilités d’utilisation du type d’engrais et son mode d’emploi;
 - c. des renseignements précis et complets sur les matières premières, la composition et les propriétés du type d’engrais et sur sa conformité à l’usage prévu;
 - d. la preuve que le type d’engrais, s’il est utilisé conformément à l’usage prévu, ne produit pas d’effets secondaires intolérables ni ne présente de risque pour l’environnement et, partant, pour l’être humain;
-- e.[^48] la classification et l’étiquetage de l’engrais au sens des art. 6 et 7 et 10 à 15 OChim[^49].
+- e.[^48] la classification et l’étiquetage de l’engrais au sens des art. 6, 7 et 10 à 15*a* OChim[^49].
 
 ###### Art. 16 Dossier de la demande d’autorisation
 
@@ -315,7 +315,7 @@ Sauf exigences spéciales, le dossier accompagnant la demande doit contenir au m
 - e. des indications exhaustives concernant les possibilités d’utilisation de l’engrais et son mode d’emploi;
 - f. des renseignements précis et complets sur les matières premières, la composition et les propriétés de l’engrais et sur sa conformité à l’usage prévu;
 - g. la preuve que l’engrais, s’il est utilisé conformément à l’usage prévu, ne produit pas d’effets secondaires intolérables ni ne présente de risque pour l’environnement et, partant, pour l’être humain;
-- h.[^50] la classification et l’étiquetage de l’engrais au sens des art. 6 et 7 et 10 à 15 OChim[^51].
+- h.[^50] la classification et l’étiquetage de l’engrais au sens des art. 6, 7 et 10 à 15*a* OChim[^51].
 
 <sup>2</sup> Pour les additifs aux engrais, les agents de compostage, les amendements, et les autres produits d’origine végétale, animale, microbienne ou minérale, il n’est pas nécessaire de fournir de documents prouvant la conformité à l’usage prévu. L’autorité chargée de l’homologation est habilitée à faire savoir au public que la conformité à l’usage prévu n’a pas été examinée dans le cadre de la procédure d’homologation.[^52]
 
@@ -368,7 +368,7 @@ L’annonce doit contenir les indications suivantes:
 - d. les matières premières et la composition;
 - e. le mode d’emploi;
 - f. l’usage prévu;
-- g.[^63] la classification et l’étiquetage de l’engrais au sens des art. 6 et 7 et 10 à 15 OChim[^64].
+- g.[^63] la classification et l’étiquetage de l’engrais au sens des art. 6, 7 et 10 à 15*a* OChim[^64].
 
 ###### Art. 21 Modifications, échéance
 
@@ -612,6 +612,14 @@ La modification du droit en vigueur est réglée dans l’annexe.
 
 <sup>2</sup> Les autorisations délivrées avant l’entrée en vigueur de la modification du 14 novembre 2007 restent valables jusqu’au 31 décembre 2017.
 
+###### Art. 35a[^108] Dispositions transitoires de la modification <br>du 18 novembre 2020
+
+L’identifiant unique de formulation (UFI) au sens de l’art. 15*a* OChim[^109] peut être transmis à l’OFAG dans la demande selon l’art. 15, dans la demande selon l’art. 16, dans l’annonce pour la mise en circulation selon l’art. 20:
+
+- a. jusqu’au 31 mars 2022 pour les engrais qui disposaient d’un UFI avant le 1<sup>er</sup> janvier 2022;
+- b. jusqu’au 31 décembre 2025 pour les engrais destinés aux utilisateurs professionnels et qui ne disposaient pas d’un UFI avant le 1<sup>er</sup> janvier 2022;
+- c. jusqu’au 31 décembre 2025 pour les engrais destinés aux utilisateurs privés et mis sur le marché avant le 1<sup>er</sup> janvier 2022 et qui ne disposaient pas d’un UFI.
+
 ###### Art. 36 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2001.
@@ -622,7 +630,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^108]
+…[^110]
 
 [^1]: RS 910.1
 [^2]: RS 814.01
@@ -671,9 +679,9 @@ Annexe
 [^45]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4205).
 [^46]: RS 814.911
 [^47]: Nouvelle teneur selon le ch. 12 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-[^48]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon le ch. 7 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^48]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
 [^49]: RS 813.11
-[^50]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon le ch. 7 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^50]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
 [^51]: RS 813.11
 [^52]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^53]: RS 814.911
@@ -686,7 +694,7 @@ Annexe
 [^60]: Abrogé par le ch. II 18 de l’O du 18 mai 2005 , avec effet le 1er août 2005 (RO 2005 2695).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^62]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^63]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon le ch. 7 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+[^63]: Introduite par le ch. II 18 de l’O du 18 mai 2005 (RO 2005 2695). Nouvelle teneur selon l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
 [^64]: RS 813.11
 [^65]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
 [^66]: Introduit par le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
@@ -731,4 +739,6 @@ Annexe
 [^105]: Nouvelle teneur selon le ch. II 18 de l’O du 18 mai 2005 , en vigueur depuis le 1er août 2005 (RO 2005 2695).
 [^106]: [RO 1994 700, 1999 303 ch. I 14 2748 annexe 5 ch. 5]
 [^107]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6295).
-[^108]: Les mod. peuvent être consultées au RO 2001 522.
+[^108]: Introduit par l’annexe ch. 4 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
+[^109]: RS 813.11
+[^110]: Les mod. peuvent être consultées au RO 2001 522.
