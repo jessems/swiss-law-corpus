@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/2982/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/3142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeigesetz, PolG)
 
-Vom 06.12.2005 (Stand 01.07.2021)
+Vom 06.12.2005 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -653,7 +653,7 @@ beschliesst:
 
 <sup>2</sup> Die Herausgabe der Sache kann von der Zahlung der Kosten abhängig gemacht werden. Wird die Zahlung nach Ablauf einer gesetzten Frist nicht geleistet, können die Sache verwertet und die Kosten vom Erlös in Abzug gebracht werden.
 
-###### § 43a \* Berichterstattung[^9]
+###### § 43a \* Berichterstattung \*
 
 <sup>1</sup> Die Kantonspolizei und die Polizeikräfte der Gemeinden erstatten dem Regierungsrat regelmässig Bericht über die durch sie angeordneten polizeilichen Massnahmen.
 
@@ -715,13 +715,13 @@ beschliesst:
 
 <sup>1</sup> Kantonale, regionale und kommunale Behördenmitglieder und Mitarbeitende dürfen der Polizei Gefährdungsmeldungen betreffend Personen erstatten, bei denen eine erhöhte, gegen Drittpersonen gerichtete Gewaltbereitschaft vorliegen könnte.
 
-<sup>2</sup> Das Melderecht gemäss Absatz 1 steht auch Personen zu, die gemäss § 19 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^10] dem Berufsgeheimnis unterstehen.
+<sup>2</sup> Das Melderecht gemäss Absatz 1 steht auch Personen zu, die gemäss § 19 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^9] dem Berufsgeheimnis unterstehen.
 
 <sup>3</sup> Die Polizei prüft die Meldungen gemäss den Absätzen 1 und 2 und ergreift die notwendigen Massnahmen.
 
 ###### § 46c \* Gefährderermahnung
 
-<sup>1</sup> Geben Personen Anlass zur Annahme, dass sie eine schwere Straftat begehen werden, kann die Kantonspolizei sie auf ihr Verhalten ansprechen und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren. Zu diesem Zweck kann sie Personen unter Hinweis auf die Strafandrohung des Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^11] vorladen.
+<sup>1</sup> Geben Personen Anlass zur Annahme, dass sie eine schwere Straftat begehen werden, kann die Kantonspolizei sie auf ihr Verhalten ansprechen und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren. Zu diesem Zweck kann sie Personen unter Hinweis auf die Strafandrohung des Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^10] vorladen.
 
 <sup>2</sup> Die Ermahnung kann auch schriftlich erfolgen.
 
@@ -817,7 +817,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Die Hauptverantwortung für Datenbearbeitungs- und Informationssysteme, die von der Kantonspolizei und den Polizeikräften der Gemeinden gemeinsam betrieben werden, liegt bei der Kantonspolizei. \*
 
-<sup>1<sup>ter</sup></sup> Für den Betrieb von Datenbearbeitungs- und Informationssystemen durch Strafverfolgungs- und Strafvollzugsbehörden sowie weiterer beteiligter Behörden mit gemeinsamer Datenhaltung gilt § 55d des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^12]. \*
+<sup>1<sup>ter</sup></sup> Für den Betrieb von Datenbearbeitungs- und Informationssystemen durch Strafverfolgungs- und Strafvollzugsbehörden sowie weiterer beteiligter Behörden mit gemeinsamer Datenhaltung gilt § 55d des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010[^11]. \*
 
 <sup>2</sup> Die Daten der Kriminalpolizei und des präventiven Staatsschutzes sind getrennt zu halten.
 
@@ -981,19 +981,19 @@ beschliesst:
 
 ###### § 63 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der Kantonspolizei vom 8. März 1955[^13] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Organisation der Kantonspolizei vom 8. März 1955[^12] aufgehoben.
 
 ###### § 64 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^14] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^13] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^15] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^14] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^16] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum Ausländerrecht (EGAR) vom 14. Januar 1997[^15] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1011,7 +1011,7 @@ Schmid
 
 *Angenommen in der Volksabstimmung vom 21. Mai 2006 zusammen mit der Volksinitiative «Mehr Sicherheit für alle!»*
 
-*Inkrafttreten: 1. Januar 2007*[^17]
+*Inkrafttreten: 1. Januar 2007*[^16]
 
 2006 S. 77
 
@@ -1135,6 +1135,7 @@ Schmid
 | 08.12.2020 | 01.07.2021 | § 40 Abs. 1, lit. c) | geändert | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | § 40 Abs. 1, lit. d) | eingefügt | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | § 43a | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.01.2022 | § 43a | Titel geändert | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | § 45 Abs. 1 | geändert | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | § 45 Abs. 1, lit. a) | geändert | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | § 45 Abs. 1, lit. b) | geändert | 2021/07-03 |
@@ -1269,6 +1270,7 @@ Schmid
 | § 40 Abs. 1, lit. c) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 40 Abs. 1, lit. d) | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 43a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 43a | 08.12.2020 | 01.01.2022 | Titel geändert | 2021/07-03 |
 | § 45 Abs. 1 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 45 Abs. 1, lit. a) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 45 Abs. 1, lit. b) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
@@ -1325,12 +1327,11 @@ Schmid
 [^6]: SR 780.1
 [^7]: SR 312.0
 [^8]: SAR 150.700
-[^9]: Inkrafttreten: 1. Januar 2022
-[^10]: SAR 301.100
-[^11]: SR 311.0
-[^12]: SAR 251.200
-[^13]: AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
-[^14]: AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
-[^15]: AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
-[^16]: AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
-[^17]: RRB vom 3. Mai 2006
+[^9]: SAR 301.100
+[^10]: SR 311.0
+[^11]: SAR 251.200
+[^12]: AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
+[^13]: AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
+[^14]: AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
+[^15]: AGS 1997 S. 150; 2005 S. 175, 226; 2006 S. 19
+[^16]: RRB vom 3. Mai 2006
