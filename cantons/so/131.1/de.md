@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4976/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/5168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.01.2021)
+Vom 16.02.1992 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -1178,6 +1178,8 @@ beschliesst:
 
 <sup>2</sup> Für selbständige Gemeindeunternehmen sind eigene Jahresrechnungen zu führen.\*
 
+<sup>3</sup> Das Departement kann im Rahmen des Rechnungslegungsmodells die Bürgergemeinden und die Kirchgemeinden von der Führung der Geldflussrechnung sowie einzelner Elemente des Anhanges in der Jahresrechnung entbinden.\*
+
 ###### § 149 2. Bilanz, Erfolgs-, Investitions- und Geldflussrechnung\*
 
 <sup>1</sup> In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände einander gegenübergestellt.\*
@@ -1820,7 +1822,7 @@ beschliesst:
 
 <sup>1</sup> Für die Bürger- und Kirchgemeinden gelten die bisherigen Bestimmungen (Stand 1. Januar 2010) des sechsten Titels dieses Gesetzes weiterhin.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt, ab welchem die neuen Bestimmungen des sechsten Titels dieses Gesetzes auch für die Bürger- und Kirchgemeinden gelten.
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt, ab welchem die neuen Bestimmungen des sechsten Titels dieses Gesetzes auch für die Bürger- und Kirchgemeinden gelten.[^10]
 
 ## 12.4. Vollzug\*
 
@@ -2045,6 +2047,7 @@ GS 92, 325
 | 30.11.2014 | 01.01.2016 | § 190<sup>bis</sup> Abs. 3 | geändert | GS 2014, 67 |
 | 11.05.2016 | 01.01.2017 | § 31<sup>bis</sup> | eingefügt | GS 2016, 17 |
 | 12.09.2018 | 01.01.2019 | § 175 Abs. 4 | eingefügt | GS 2018, 20 |
+| 01.07.2020 | 01.01.2022 | § 148 Abs. 3 | eingefügt | GS 2020, 41 |
 | 27.09.2020 | 01.01.2021 | § 90 Abs. 2 | geändert | GS 2020, 57 |
 | 27.09.2020 | 01.01.2021 | § 93<sup>bis</sup> | eingefügt | GS 2020, 57 |
 
@@ -2156,6 +2159,7 @@ GS 92, 325
 | § 148 Abs. 1, d) | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 148 Abs. 1, e) | 05.11.2014 | 01.01.2016 | eingefügt | GS 2014, 61 |
 | § 148 Abs. 2 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
+| § 148 Abs. 3 | 01.07.2020 | 01.01.2022 | eingefügt | GS 2020, 41 |
 | § 149 | 05.11.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 61 |
 | § 149 Abs. 1 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 149 Abs. 2 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
@@ -2263,3 +2267,4 @@ GS 92, 325
 [^7]: BGS 131.73; 131.731.
 [^8]: BGS 124.11.
 [^9]: GS 78 Beilage nach 67; GS 85, 1090.
+[^10]: Gemäss RRB Nr. 2021/679 vom 18. Mai 2021, Ziffer 2.1 gelten die neuen Bestimmungen des sechsten Titels des Gemeindegesetzes (KRB Nr. RG 084/2024 vom 5. November 2014) ab 1. Januar 2022 auch für die Bürger- und Kirchgemeinden.
