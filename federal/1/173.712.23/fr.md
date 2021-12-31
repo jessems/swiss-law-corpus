@@ -4,20 +4,20 @@ sr: "173.712.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/651"
 title: "Ordonnance de l'Assemblée fédérale du 1<sup>er</sup> octobre 2010 concernant les rapports de travail et le traitement du procureur général de la Confédération et des procureurs généraux suppléants"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20150701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-651-20150701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-651-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 173.712.23
 
-Ordonnance de l’Assemblée fédérale*<br>*concernant les rapports de travail et<br>le traitement du procureur général de la Confédération <br>et des procureurs généraux suppléants
+Ordonnance de l’Assemblée fédérale*<br>*concernant les rapports de travail et <br>le traitement du procureur général de la Confédération <br>et des procureurs généraux suppléants
 
-du 1<sup>er</sup> octobre 2010 (Etat le 1<sup>er</sup> juillet 2015)
+du 1<sup>er</sup> octobre 2010 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 22, al. 1, de la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)[^1],<br>vu le rapport de la Commission des affaires juridiques du Conseil des Etats<br>du 20 mai 2010[^2],<br>vu l’avis du Conseil fédéral du 4 juin 2010[^3],
+vu l’art. 22, al. 1, de la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)[^1], <br>vu le rapport de la Commission des affaires juridiques du Conseil des États <br>du 20 mai 2010[^2], <br>vu l’avis du Conseil fédéral du 4 juin 2010[^3],
 
 arrête:
 
@@ -45,7 +45,7 @@ La présente ordonnance régit les rapports de travail et le traitement du procu
 
 <sup>1</sup> La période de fonction est régie par l’art. 20, al. 3, de la LOAP.
 
-<sup>2</sup> Lorsque le procureur général et ses suppléants atteignent l’âge ordinaire de la retraite prévu par les dispositions sur les rapports de travail du personnel de la Confédération, leur période de fonction s’achève à la fin de l’année civile.
+<sup>2</sup> Lorsque le procureur général et ses suppléants atteignent l’âge de 68 ans, leur période de fonction s’achève à la fin de l’année civile.[^4]
 
 <sup>3</sup> Les sièges vacants sont repourvus pour le reste de la période.
 
@@ -59,7 +59,7 @@ La présente ordonnance régit les rapports de travail et le traitement du procu
 
 ###### Art. 6 Salaire
 
-<sup>1</sup> Le traitement du procureur général correspond à la classe 36, celui des procureurs généraux suppléants à la classe 33, prévues à l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^4].
+<sup>1</sup> Le traitement du procureur général correspond à la classe 36, celui des procureurs généraux suppléants à la classe 33, prévues à l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^5].
 
 <sup>2</sup> La Commission judiciaire fixe le traitement initial. Elle tient compte de l’âge, de la formation et de l’expérience professionnelle et extraprofessionnelle de la personne à élire, ainsi que du marché de l’emploi.
 
@@ -77,7 +77,9 @@ L’indemnité de résidence, la compensation du renchérissement, les allocatio
 
 <sup>1</sup> Les prestations dues par l’employeur en cas d’incapacité de travailler pour cause de maladie, d’accident, d’invalidité, de service militaire, de protection civile ou de service civil et de maternité ainsi que les prestations de l’employeur à verser aux survivants en cas de décès sont accordées selon les dispositions sur les rapports de travail du personnel de la Confédération.
 
-<sup>2</sup> Le procureur général et ses suppléants sont assurés auprès de la caisse de pensions PUBLICA, à savoir la Caisse de prévoyance de la Confédération, contre les conséquences économiques de la vieillesse, de l’invalidité et du décès.
+<sup>2</sup> Le procureur général et ses suppléants sont assurés auprès de la caisse de pensions PUBLICA, à savoir la caisse de prévoyance de la Confédération, jusqu’à l’âge de 65 ans contre les conséquences économiques de la vieillesse, de l’invalidité et du décès.[^6]
+
+<sup>3</sup> Sur demande du procureur général ou de ses suppléants, la prévoyance vieillesse est maintenue au-delà de l’âge de 65 ans jusqu’à la cessation des rapports de travail mais, au plus tard, jusqu’à la fin de l’année au cours de laquelle l’âge de 68 ans est atteint. Dans ce cas, le Ministère public de la Confédération finance les cotisations d’épargne de l’employeur.[^7]
 
 # Section 5 Taux d’occupation, vacances et congés
 
@@ -129,9 +131,9 @@ Le procureur général et ses suppléants doivent être domiciliés en Suisse.
 
 <sup>1</sup> Le procureur général et ses suppléants sont tenus de garder le secret de fonction sur les faits qui parviennent à leur connaissance dans l’exercice de leur activité officielle.
 
-<sup>2</sup> L’autorité de surveillance fait office d’autorité supérieure ayant la compétence de lever le secret de fonction (art. 320, ch. 2, du code pénal[^5]).
+<sup>2</sup> L’autorité de surveillance fait office d’autorité supérieure ayant la compétence de lever le secret de fonction (art. 320, ch. 2, du code pénal[^8]).
 
-# Section 7a[^6] Indemnité en cas de dissolution des rapports de travail
+# Section 7a[^9] Indemnité en cas de dissolution des rapports de travail
 
 ###### Art. 14a
 
@@ -144,7 +146,7 @@ Le procureur général et ses suppléants doivent être domiciliés en Suisse.
 L’octroi d’une indemnité est exclu lorsque le procureur ou son suppléant:
 
 - a. quitte ses fonctions parce qu’il a atteint l’âge ordinaire de la retraite;
-- b. est révoqué ou n’est plus réélu pour avoir violé gravement ses devoirs de fonction; ou
+- b. est révoqué ou n’est plus réélu pour avoir violé gravement ses devoirs de fonction, ou
 - c. de sa propre initiative, a résilié les rapports de travail ou ne se porte pas candidat à sa réélection.
 
 <sup>4</sup> L’indemnité est allouée sous forme de prestation en capital.
@@ -153,7 +155,7 @@ L’octroi d’une indemnité est exclu lorsque le procureur ou son suppléant:
 
 Le bénéficiaire doit restituer tout ou partie de l’indemnité:
 
-- a. s’il renoue des rapports de travail dans un délai d’une année après la dissolution des rapports de travail; et
+- a. s’il renoue des rapports de travail dans un délai d’une année après la dissolution des rapports de travail, et
 - b. si l’autorité de surveillance l’exige; celle-ci tient compte du montant de l’indemnité, du nombre de mois sans rapports de travail et du montant du nouveau salaire.
 
 # Section 8 Entrée en vigueur
@@ -165,6 +167,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2011.
 [^1]: RS 173.71
 [^2]: FF 2010 3737
 [^3]: FF 2010 3763
-[^4]: RS 172.220.111.3
-[^5]: RS 311.0
-[^6]: Introduite par le ch. I 2 de l’O de l’Ass. féd. du 19 juin 2015 concernant l’indemnité versée en cas de dissolution des rapports de travail, en vigueur depuis le 1er juil. 2015, applicable pour la 1er fois aux élections à partir de 2015 (RO 2015 2057; FF 2015 2047 2069).
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 616; FF 2021 997, 1209).
+[^5]: RS 172.220.111.3
+[^6]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 616; FF 2021 997, 1209).
+[^7]: Introduit par le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 616; FF 2021 997, 1209).
+[^8]: RS 311.0
+[^9]: Introduite par le ch. I 2 de l’O de l’Ass. féd. du 19 juin 2015 concernant l’indemnité versée en cas de dissolution des rapports de travail, en vigueur depuis le 1er juil. 2015, applicable pour la 1er fois aux élections à partir de 2015 (RO 2015 2057; FF 2015 2047 2069).

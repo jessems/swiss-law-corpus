@@ -4,8 +4,8 @@ sr: "173.712.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/651"
 title: "Verordnung der Bundesversammlung vom 1. Oktober 2010 über das Arbeitsverhältnis und die Besoldung des Bundesanwalts oder der Bundesanwältin sowie der Stellvertretenden Bundesanwälte oder Bundesanwältinnen"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20150701/de/xml/fedlex-data-admin-ch-eli-cc-2010-651-20150701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-651-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung der Bundesversammlung <br>über das Arbeitsverhältnis und die Besoldung <br>des Bundesanwalts oder der Bundesanwältin sowie der Stellvertretenden Bundesanwälte oder Bundesanwältinnen
 
-vom 1. Oktober 2010 (Stand am 1. Juli 2015)
+vom 1. Oktober 2010 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -45,7 +45,7 @@ Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung des Bundesanwal
 
 <sup>1</sup> Die Amtsdauer richtet sich nach Artikel 20 Absatz 3 StBOG.
 
-<sup>2</sup> Der Bundesanwalt oder die Bundesanwältin sowie die Stellvertretenden Bundesanwälte oder Bundesanwältinnen scheiden am Ende des Jahres aus ihrem Amt, in dem sie das ordentliche Rücktrittsalter nach den Bestimmungen über das Arbeitsverhältnis des Bundespersonals erreichen.
+<sup>2</sup> Der Bundesanwalt oder die Bundesanwältin sowie die Stellvertretenden Bundesanwälte oder Bundesanwältinnen scheiden am Ende des Jahres aus ihrem Amt aus, in dem sie das 68. Altersjahr vollenden.[^4]
 
 <sup>3</sup> Frei gewordene Stellen werden für den Rest der Amtsdauer wieder besetzt.
 
@@ -59,7 +59,7 @@ Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung des Bundesanwal
 
 ###### Art. 6 Lohn
 
-<sup>1</sup> Der Bundesanwalt oder die Bundesanwältin wird in der Lohnklasse 36 nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 2001[^4] (BPV) eingereiht; die Stellvertretenden Bundesanwälte oder Bundesanwältinnen werden in der Lohnklasse 33 eingereiht.
+<sup>1</sup> Der Bundesanwalt oder die Bundesanwältin wird in der Lohnklasse 36 nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 2001[^5] (BPV) eingereiht; die Stellvertretenden Bundesanwälte oder Bundesanwältinnen werden in der Lohnklasse 33 eingereiht.
 
 <sup>2</sup> Die Gerichtskommission bestimmt den Anfangslohn. Dabei berücksichtigt sie das Alter, die Ausbildung und die Berufs- und Lebenserfahrung der zu wählenden Person sowie die Lage auf dem Arbeitsmarkt.
 
@@ -77,7 +77,9 @@ Der Ortszuschlag, der Teuerungsausgleich, die Familienzulage und die Zulage für
 
 <sup>1</sup> Die Leistungen des Arbeitgebers bei Arbeitsverhinderung wegen Krankheit, Unfall, Invalidität, Militär-, Zivilschutz- und Zivildienst und bei Mutterschaft sowie die Leistungen des Arbeitgebers an die Hinterbliebenen im Todesfall richten sich nach den Bestimmungen des Bundespersonalrechts.
 
-<sup>2</sup> Der Bundesanwalt oder die Bundesanwältin sowie die Stellvertretenden Bundesanwälte oder Bundesanwältinnen sind im Rahmen des Vorsorgewerks Bund bei der Pensionskasse des Bundes PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert.
+<sup>2</sup> Der Bundesanwalt oder die Bundesanwältin sowie die Stellvertretenden Bundesanwälte oder Bundesanwältinnen sind bis zum vollendeten 65. Altersjahr im Rahmen des Vorsorgewerks Bund bei der Pensionskasse des Bundes PUBLICA gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert.[^6]
+
+<sup>3</sup> Wird das Arbeitsverhältnis nach dem vollendeten 65. Altersjahr fortgesetzt, so wird auf Verlangen des Bundesanwaltes oder der Bundesanwältin sowie der Stellvertretenden Bundesanwälte oder Bundesanwältinnen die Altersvorsorge bis zur Beendigung des Arbeitsverhältnisses, höchstens aber bis zum Ende des Jahres, in dem sie oder er das 68. Altersjahr vollendet, weitergeführt. Die Bundesanwaltschaft finanziert die Sparbeiträge des Arbeitgebers.[^7]
 
 # 5. Abschnitt: Beschäftigungsgrad, Ferien und Urlaub
 
@@ -129,9 +131,9 @@ Der Bundesanwalt oder die Bundesanwältin sowie die Stellvertretenden Bundesanw�
 
 <sup>1</sup> Der Bundesanwalt oder die Bundesanwältin sowie die Stellvertretenden Bundesanwälte oder Bundesanwältinnen sind verpflichtet, das Amtsgeheimnis über Tatsachen zu wahren, die ihnen bei der Ausübung ihres Amtes zur Kenntnis gelangen.
 
-<sup>2</sup> Die Aufsichtsbehörde gilt als vorgesetzte Behörde, die für die Entbindung vom Amtsgeheimnis zuständig ist (Art. 320 Ziff. 2 des Strafgesetzbuches[^5]).
+<sup>2</sup> Die Aufsichtsbehörde gilt als vorgesetzte Behörde, die für die Entbindung vom Amtsgeheimnis zuständig ist (Art. 320 Ziff. 2 des Strafgesetzbuches[^8]).
 
-# 7a. Abschnitt:[^6] Entschädigung bei Auflösung des Arbeitsverhältnisses
+# 7a. Abschnitt:[^9] Entschädigung bei Auflösung des Arbeitsverhältnisses
 
 ###### Art. 14a
 
@@ -165,6 +167,9 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 [^1]: SR 173.71
 [^2]: BBl 2010 4101
 [^3]: BBl 2010 4133
-[^4]: SR 172.220.111.3
-[^5]: SR 311.0
-[^6]: Eingefügt durch Ziff. I 2 der V der BVers vom 19. Juni 2015 über Entschädigungen bei Auflösung des Arbeitsverhältnisses, in Kraft seit 1. Juli 2015 und erstmals gültig für die Wahlen ab 2015 (AS 2015 2057; BBl 2015 2211 2235).
+[^4]: Fassung gemäss Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 616; BBl 2021 997, 1209).
+[^5]: SR 172.220.111.3
+[^6]: Fassung gemäss Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 616; BBl 2021 997, 1209).
+[^7]: Eingefügt durch Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 616; BBl 2021 997, 1209).
+[^8]: SR 311.0
+[^9]: Eingefügt durch Ziff. I 2 der V der BVers vom 19. Juni 2015 über Entschädigungen bei Auflösung des Arbeitsverhältnisses, in Kraft seit 1. Juli 2015 und erstmals gültig für die Wahlen ab 2015 (AS 2015 2057; BBl 2015 2211, 2235).
