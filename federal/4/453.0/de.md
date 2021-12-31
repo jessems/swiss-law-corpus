@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Verordnung vom 4. September 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten (VCITES)"
 short: "VCITES"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2013-601-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-601-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Verkehr mit Tieren und Pflanzen <br>geschützter Arten
 
 (VCITES)
 
-vom 4. September 2013 (Stand am 1. Januar 2020)
+vom 4. September 2013 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -65,9 +65,9 @@ Wer Exemplare nach Artikel 1 Absatz 1 ein-, durch- oder ausführt, ist für die 
 
 <sup>1</sup> Das Eidgenössische Departement des Innern (EDI) legt in einer Verordnung fest, welche Exemplare nach Artikel 1 Absatz 1 Buchstaben a und b bei der Ein-, Durch- und Ausfuhr anzumelden sind. Jagdbare Tiere nach dem JSG, die ausgesetzt werden sollen, müssen nur bei der Einfuhr angemeldet werden.
 
-<sup>2</sup> Die Exemplare sind der Eidgenössischen Zollverwaltung (EZV) mit der Anmeldung nach der Zollgesetzgebung anzumelden. Werden die Exemplare in ein Zollausschlussgebiet eingeführt, durch ein Zollausschlussgebiet durchgeführt oder aus einem Zollausschlussgebiet ausgeführt, so ist die Anmeldung bei einer vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^6] bezeichneten Stelle vorzunehmen.
+<sup>2</sup> Die Exemplare sind dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^6] mit der Anmeldung nach der Zollgesetzgebung anzumelden. Werden die Exemplare in ein Zollausschlussgebiet eingeführt, durch ein Zollausschlussgebiet durchgeführt oder aus einem Zollausschlussgebiet ausgeführt, so ist die Anmeldung bei einer vom Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^7] bezeichneten Stelle vorzunehmen.
 
-<sup>3</sup> Mit der Anmeldung müssen der EZV oder der vom BLV bezeichneten Stelle die notwendigen Bewilligungen nach dem BGCITES und dem JSG sowie die notwendigen Bewilligungen und Bescheinigungen nach Artikel 3 vorgelegt werden.
+<sup>3</sup> Mit der Anmeldung müssen dem BAZG oder der vom BLV bezeichneten Stelle die notwendigen Bewilligungen nach dem BGCITES und dem JSG sowie die notwendigen Bewilligungen und Bescheinigungen nach Artikel 3 vorgelegt werden.
 
 ###### Art. 6 Anmeldepflichtige Personen
 
@@ -75,7 +75,7 @@ Wer Exemplare nach Artikel 1 Absatz 1 ein-, durch- oder ausführt, ist für die 
 
 Anmeldepflichtig sind:
 
-- a. Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^7] (ZG);
+- a. Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^8] (ZG);
 - b.
   Personen, die Exemplare:
   - 1. in ein Zollausschlussgebiet einführen,
@@ -86,7 +86,7 @@ Anmeldepflichtig sind:
 
 Die anmeldepflichtige Person muss:
 
-- a. dafür sorgen, dass anzumeldende Exemplare bei der EZV oder der vom BLV bezeichneten Stelle angemeldet werden;
+- a. dafür sorgen, dass anzumeldende Exemplare beim BAZG oder der vom BLV bezeichneten Stelle angemeldet werden;
 - b. die notwendigen Dokumente vorlegen und auf Verlangen Auskünfte über die Identität und die Herkunft der Exemplare erteilen;
 - c. die Sendungen dem zuständigen Kontrollorgan zur Kontrolle vorlegen;
 - d. bei der physischen Kontrolle für das Auspacken, Bereitstellen und Vorlegen der Sendungen für die Kontrolle sowie für das Wiederverpacken und Verladen der kontrollierten Sendungen sorgen; und
@@ -94,7 +94,7 @@ Die anmeldepflichtige Person muss:
 
 ###### Art. 7 Erfassung von Daten zur Einfuhr im Informationssystem
 
-Wer Exemplare von Arten nach den Anhängen I–III CITES[^8] gewerbsmässig einführt, die wiederausgeführt werden, muss die Daten zu den Einfuhren im Informationssystem nach Artikel 21 BGCITES erfassen und verwalten.
+Wer Exemplare von Arten nach den Anhängen I–III CITES[^9] gewerbsmässig einführt, die wiederausgeführt werden, muss die Daten zu den Einfuhren im Informationssystem nach Artikel 21 BGCITES erfassen und verwalten.
 
 # 3. Kapitel: Bewilligungen
 
@@ -102,7 +102,7 @@ Wer Exemplare von Arten nach den Anhängen I–III CITES[^8] gewerbsmässig einf
 
 ###### Art. 8 Allgemeine Bewilligungsvoraussetzungen
 
-<sup>1</sup> Eine Bewilligung für die Ein-, Durch- oder Ausfuhr von Exemplaren von Arten nach den Anhängen I–III CITES[^9] wird nur erteilt, wenn die Voraussetzungen nach den Artikeln III–VI CITES erfüllt sind. Die zuständigen Behörden sind in den Artikeln 40 Absatz 1 und 42 bezeichnet.
+<sup>1</sup> Eine Bewilligung für die Ein-, Durch- oder Ausfuhr von Exemplaren von Arten nach den Anhängen I–III CITES[^10] wird nur erteilt, wenn die Voraussetzungen nach den Artikeln III–VI CITES erfüllt sind. Die zuständigen Behörden sind in den Artikeln 40 Absatz 1 und 42 bezeichnet.
 
 <sup>2</sup> Für Exemplare einer Tierart nach Anhang I CITES, die für Handelszwecke in Gefangenschaft gezüchtet wurden, und für Exemplare einer Pflanzenart nach Anhang I CITES, die für Handelszwecke künstlich vermehrt wurden, gelten gestützt auf Artikel VII Absatz 4 CITES die Voraussetzungen nach Artikel IV CITES.
 
@@ -112,9 +112,9 @@ Wer Exemplare von Arten nach den Anhängen I–III CITES[^8] gewerbsmässig einf
 
 ###### Art. 9 Zusätzliche Voraussetzungen für Einfuhrbewilligungen
 
-Eine Bewilligung für die Einfuhr von Exemplaren von Arten nach den Anhängen <br>I–III CITES[^10] wird erteilt, wenn zusätzlich zu Artikel 8 die folgenden Voraussetzungen erfüllt sind:
+Eine Bewilligung für die Einfuhr von Exemplaren von Arten nach den Anhängen <br>I–III CITES[^11] wird erteilt, wenn zusätzlich zu Artikel 8 die folgenden Voraussetzungen erfüllt sind:
 
-- a. Für die Einfuhr lebender Tiere, deren Haltung nur mit einer Bewilligung nach Artikel 7 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 2005[^11] (TSchG) oder nach Artikel 10 JSG zulässig ist, muss eine solche Haltebewilligung vorliegen.
+- a. Für die Einfuhr lebender Tiere, deren Haltung nur mit einer Bewilligung nach Artikel 7 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 2005[^12] (TSchG) oder nach Artikel 10 JSG zulässig ist, muss eine solche Haltebewilligung vorliegen.
 - b. Für die Einfuhr von der Natur entnommenen, lebenden Tieren von Arten nach Anhang I CITES müssen die Einrichtungen für die Unterbringung bei der Empfängerin oder beim Empfänger den Empfehlungen des Fachgremiums (Art. 42) entsprechen.
 - c. Für die Einfuhr von Kaviar muss nachgewiesen werden, dass die Ausfuhr aus dem Ursprungsland nicht länger als 18 Monate zurückliegt.
 
@@ -122,7 +122,7 @@ Eine Bewilligung für die Einfuhr von Exemplaren von Arten nach den Anhängen <b
 
 <sup>1</sup>
 
-Eine Bewilligung für die Ausfuhr von Exemplaren von Arten nach den Anhängen I–III CITES[^12] wird erteilt, wenn zusätzlich zu Artikel 8 nachgewiesen wird, dass:
+Eine Bewilligung für die Ausfuhr von Exemplaren von Arten nach den Anhängen I–III CITES[^13] wird erteilt, wenn zusätzlich zu Artikel 8 nachgewiesen wird, dass:
 
 - a. die Exemplare rechtmässig erworben wurden;
 - b. die Exemplare Nachkommen von Exemplaren sind, die rechtmässig im Verkehr sind oder waren.
@@ -133,7 +133,7 @@ Eine Bewilligung für die Ausfuhr von Exemplaren von Arten nach den Anhängen I�
 
 ###### Art. 11 Vorerwerb
 
-<sup>1</sup> Für Exemplare nach den Anhängen I–III CITES[^13], die erworben wurden, bevor das CITES auf sie Anwendung fand (Vorerwerb), wird eine Einfuhrbewilligung erteilt, wenn eine Vorerwerbsbescheinigung der CITES-Vollzugsbehörde des Herkunftslandes vorliegt.
+<sup>1</sup> Für Exemplare nach den Anhängen I–III CITES[^14], die erworben wurden, bevor das CITES auf sie Anwendung fand (Vorerwerb), wird eine Einfuhrbewilligung erteilt, wenn eine Vorerwerbsbescheinigung der CITES-Vollzugsbehörde des Herkunftslandes vorliegt.
 
 <sup>2</sup> Für die Wiederausfuhr solcher Exemplare wird eine Bescheinigung ausgestellt, wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass bei der Einfuhr eine Vorerwerbsbescheinigung der CITES-Vollzugsbehörde des Herkunftslandes vorlag.
 
@@ -156,7 +156,7 @@ Das BLV erteilt die Dauerbewilligung, wenn die Gesuchstellerin oder der Gesuchst
 
 Das BLV stellt für mehrmalige Grenzübertritte Bescheinigungen aus:
 
-- a. über den persönlichen Besitz von lebenden Tieren nach den Anhängen I–III CITES[^14] (certificate of ownership), wenn die Tiere im Haushalt der Gesuchstellerin oder des Gesuchstellers leben und individuell gekennzeichnet sind;
+- a. über den persönlichen Besitz von lebenden Tieren nach den Anhängen I–III CITES[^15] (certificate of ownership), wenn die Tiere im Haushalt der Gesuchstellerin oder des Gesuchstellers leben und individuell gekennzeichnet sind;
 - b.
   für lebende Tiere nach den Anhängen I–III CITES, die zu einem Zirkus gehören, wenn die Tiere individuell gekennzeichnet sind und:
   - 1. im Vorerwerb erworben wurden, oder
@@ -180,11 +180,11 @@ Das BLV stellt für mehrmalige Grenzübertritte Bescheinigungen aus:
 
 ###### Art. 14 Bescheinigungen ausländischer CITES-Vollzugsbehörden <br>für mehrmalige Grenzübertritte
 
-Bescheinigungen einer ausländischen CITES-Vollzugsbehörde für mehrmalige Grenzübertritte gelten als Bewilligungen für die Ein-, Durch- und Ausfuhr von Exemplaren von Arten nach den Anhängen I–III CITES[^15].
+Bescheinigungen einer ausländischen CITES-Vollzugsbehörde für mehrmalige Grenzübertritte gelten als Bewilligungen für die Ein-, Durch- und Ausfuhr von Exemplaren von Arten nach den Anhängen I–III CITES[^16].
 
 ###### Art. 15 Vereinfachtes Bewilligungsverfahren <br>für die Aus- und Wiederausfuhr
 
-Für Exemplare von Arten nach den Anhängen I–III CITES[^16] kann das BLV ein vereinfachtes Bewilligungsverfahren für die Ausfuhr und die Wiederausfuhr vorsehen, wenn:
+Für Exemplare von Arten nach den Anhängen I–III CITES[^17] kann das BLV ein vereinfachtes Bewilligungsverfahren für die Ausfuhr und die Wiederausfuhr vorsehen, wenn:
 
 - a. der Verkehr mit diesen Exemplaren keine oder vernachlässigbare negative Auswirkungen auf die Erhaltung der betroffenen Art hat; und
 - b. die Gesuchstellerin oder der Gesuchsteller beim BLV registriert ist.
@@ -193,7 +193,7 @@ Für Exemplare von Arten nach den Anhängen I–III CITES[^16] kann das BLV ein 
 
 ###### Art. 16
 
-Für die Einfuhr lebender Exemplare nicht domestizierter Arten von Säugetieren, Vögeln, Reptilien und Amphibien, deren Haltung nur mit einer Bewilligung nach Artikel 7 Absatz 3 TSchG[^17] oder nach Artikel 10 JSG zulässig ist, werden Bewilligungen nach Artikel 7 Absatz 1 Buchstabe b BGCITES erteilt, wenn eine solche Haltebewilligung vorliegt.
+Für die Einfuhr lebender Exemplare nicht domestizierter Arten von Säugetieren, Vögeln, Reptilien und Amphibien, deren Haltung nur mit einer Bewilligung nach Artikel 7 Absatz 3 TSchG[^18] oder nach Artikel 10 JSG zulässig ist, werden Bewilligungen nach Artikel 7 Absatz 1 Buchstabe b BGCITES erteilt, wenn eine solche Haltebewilligung vorliegt.
 
 ## 3. Abschnitt: Bewilligungen für die Ein-, Durch- und Ausfuhr nach dem JSG und dem BGF
 
@@ -205,9 +205,9 @@ Die Gesuche um Bewilligungen nach Artikel 9 Absatz 1 Buchstaben a und c JSG und 
 
 <sup>1</sup> Bewilligungen für die Ein-, Durch- und Ausfuhr von einheimischen Tieren geschützter Arten nach dem JSG sowie von Teilen davon oder daraus hergestellten Erzeugnissen (Art. 9 Abs. 1 Bst. a JSG) werden erteilt, wenn eine Bescheinigung der zuständigen Jagd- und Naturschutzbehörde des Ursprungslandes vorliegt, die den rechtmässigen Erwerb nachweist.
 
-<sup>2</sup> Für die Einfuhr lebender Tiere, die zur Haltung bestimmt sind und deren Haltung nur mit einer Bewilligung nach Artikel 7 Absatz 3 TSchG[^18] oder nach Artikel 10 JSG zulässig ist, muss zusätzlich zu Absatz 1 eine solche Haltebewilligung vorliegen.
+<sup>2</sup> Für die Einfuhr lebender Tiere, die zur Haltung bestimmt sind und deren Haltung nur mit einer Bewilligung nach Artikel 7 Absatz 3 TSchG[^19] oder nach Artikel 10 JSG zulässig ist, muss zusätzlich zu Absatz 1 eine solche Haltebewilligung vorliegen.
 
-<sup>3</sup> Für die Einfuhr lebender Tiere, die zum Aussetzen bestimmt sind, muss zusätzlich zu Absatz 1 eine Bestätigung des Bundesamts für Umwelt (BAFU) vorliegen, dass die Voraussetzungen zur Aussetzung nach Artikel 8 Absatz 1 der Jagdverordnung vom 29. Februar 1988[^19] erfüllt sind.
+<sup>3</sup> Für die Einfuhr lebender Tiere, die zum Aussetzen bestimmt sind, muss zusätzlich zu Absatz 1 eine Bestätigung des Bundesamts für Umwelt (BAFU) vorliegen, dass die Voraussetzungen zur Aussetzung nach Artikel 8 Absatz 1 der Jagdverordnung vom 29. Februar 1988[^20] erfüllt sind.
 
 ###### Art. 19 Bewilligungen für die Einfuhr jagdbarer Exemplare, <br>die dem JSG unterliegen
 
@@ -221,7 +221,7 @@ Die Einfuhr einheimischer jagdbarer Tiere nach JSG, die zum Aussetzen bestimmt s
 
 ###### Art. 20 Bewilligungen für die Einfuhr landesfremder Fische und Krebse einschliesslich ihrer Eier
 
-Die Einfuhr von Fischen und Krebsen einschliesslich ihrer Eier, die nach Artikel 6 Absatz 1 der Verordnung vom 24. November 1993[^20] zum Bundesgesetz über die Fischerei (VBGF) als landesfremd gelten und die nicht nach Artikel 8 Absatz 1 VBGF von der Bewilligungspflicht befreit sind, wird bewilligt, wenn das BAFU bestätigt, dass die Voraussetzungen nach Artikel 6 Absatz 2 BGF erfüllt sind.
+Die Einfuhr von Fischen und Krebsen einschliesslich ihrer Eier, die nach Artikel 6 Absatz 1 der Verordnung vom 24. November 1993[^21] zum Bundesgesetz über die Fischerei (VBGF) als landesfremd gelten und die nicht nach Artikel 8 Absatz 1 VBGF von der Bewilligungspflicht befreit sind, wird bewilligt, wenn das BAFU bestätigt, dass die Voraussetzungen nach Artikel 6 Absatz 2 BGF erfüllt sind.
 
 ## 4. Abschnitt: Entzug von Bewilligungen und Bescheinigungen
 
@@ -247,7 +247,7 @@ Das BLV kann eine Bewilligung, eine Dauerbewilligung oder eine Bescheinigung ent
 
 Die Ausnahme nach Absatz 1 gilt nicht:
 
-- a. für Exemplare von Arten nach Anhang I CITES[^21], wenn die Eigentümerin oder der Eigentümer sie ausserhalb des Staates ihres oder seines gewöhnlichen Aufenthaltes erworben hat und die Exemplare in diesen Staat eingeführt werden;
+- a. für Exemplare von Arten nach Anhang I CITES[^22], wenn die Eigentümerin oder der Eigentümer sie ausserhalb des Staates ihres oder seines gewöhnlichen Aufenthaltes erworben hat und die Exemplare in diesen Staat eingeführt werden;
 - b.
   für Exemplare von Arten nach Anhang II CITES, wenn:
   - 1. die Eigentümerin oder der Eigentümer sie ausserhalb des Staates ihres oder seines gewöhnlichen Aufenthaltes erworben hat,
@@ -263,7 +263,7 @@ Die Ausnahme nach Absatz 1 gilt nicht:
 
 <sup>1</sup>
 
-Keine Bewilligungen nach Artikel 7 Absatz 1 Buchstabe a BGCITES, keine Bewilligungen und Bescheinigungen nach Artikel 3 und keine Anmeldungen nach Artikel 5 sind erforderlich für das nichtgewerbliche Verleihen, Verschenken oder Tauschen von konservierten Tier- und Pflanzenexemplaren und von lebenden Pflanzenexemplaren nach den Anhängen I–III CITES[^22] zwischen wissenschaftlichen Einrichtungen nach Artikel VII Absatz 6 CITES, wenn:
+Keine Bewilligungen nach Artikel 7 Absatz 1 Buchstabe a BGCITES, keine Bewilligungen und Bescheinigungen nach Artikel 3 und keine Anmeldungen nach Artikel 5 sind erforderlich für das nichtgewerbliche Verleihen, Verschenken oder Tauschen von konservierten Tier- und Pflanzenexemplaren und von lebenden Pflanzenexemplaren nach den Anhängen I–III CITES[^23] zwischen wissenschaftlichen Einrichtungen nach Artikel VII Absatz 6 CITES, wenn:
 
 - a. die beteiligten wissenschaftlichen Einrichtungen vom BLV anerkannt sind; und
 - b. die Exemplare mit einer von der zuständigen CITES-Vollzugsbehörde ausgegebenen Etikette versehen sind.
@@ -284,7 +284,7 @@ Das BLV anerkennt als wissenschaftliche Einrichtungen:
 
 Für eine Anerkennung müssen die folgenden Voraussetzungen erfüllt sein:
 
-- a. Die Einrichtung muss über eine ständige Sammlung von Tier- oder Pflanzenexemplaren nach den Anhängen I–III CITES[^23] verfügen.
+- a. Die Einrichtung muss über eine ständige Sammlung von Tier- oder Pflanzenexemplaren nach den Anhängen I–III CITES[^24] verfügen.
 - b. Die Sammlung muss in erster Linie Forschungs- oder Lehrzwecken dienen und dafür allgemein zugänglich sein.
 - c. Die Rechtmässigkeit des Verkehrs mit Exemplaren von Arten nach den Anhängen I–III CITES muss auf Etiketten, in Katalogen oder in anderen Aufzeichnungen nachgewiesen werden. Werden solche Exemplare für eine bestimmte oder unbestimmte Zeit abgegeben, so muss darüber eine Kontrolle geführt werden.
 
@@ -300,11 +300,11 @@ Für eine Anerkennung müssen die folgenden Voraussetzungen erfüllt sein:
 
 <sup>1</sup> Ausländische Einrichtungen, die bei der zuständigen CITES-Vollzugsbehörde registriert sind, gelten als anerkannt.
 
-<sup>2</sup> Einrichtungen in Nichtvertragsstaaten des CITES[^24] können vom BLV nach Rücksprache mit dem Sekretariat des CITES anerkannt werden.
+<sup>2</sup> Einrichtungen in Nichtvertragsstaaten des CITES[^25] können vom BLV nach Rücksprache mit dem Sekretariat des CITES anerkannt werden.
 
 ###### Art. 27 Ausnahmen von der Bewilligungspflicht für Arten <br>nach den Anhängen II und III CITES
 
-Das EDI kann unter den Voraussetzungen von Artikel 8 Absatz 2 BGCITES Ausnahmen von der Bewilligungspflicht für die Ein- und Durchfuhr von Exemplaren von Arten nach den Anhängen II und III CITES[^25] vorsehen.
+Das EDI kann unter den Voraussetzungen von Artikel 8 Absatz 2 BGCITES Ausnahmen von der Bewilligungspflicht für die Ein- und Durchfuhr von Exemplaren von Arten nach den Anhängen II und III CITES[^26] vorsehen.
 
 # 5. Kapitel: Vollzug
 
@@ -320,11 +320,11 @@ Das EDI kann unter den Voraussetzungen von Artikel 8 Absatz 2 BGCITES Ausnahmen 
 
 ## 2. Abschnitt: Kontrollen und Massnahmen bei der Ein-, Durch- und Ausfuhr
 
-###### Art. 29 Aufgaben der EZV und der vom BLV bezeichneten Stelle
+###### Art. 29 Aufgaben des BAZG und der vom BLV bezeichneten Stelle
 
 <sup>1</sup>
 
-Die EZV:
+Das BAZG:
 
 - a. meldet Einfuhrsendungen an das zuständige Kontrollorgan, soweit eine Kontrolle nach Artikel 30 Absatz 1 vorgeschrieben ist; und
 - b. erhebt die Gebühren für die angemeldeten Einfuhrsendungen, ausgenommen die Gebühren für die Kontrolle lebender Pflanzen aus der Europäischen Union (Art. 40 Abs. 2 Bst. c).
@@ -343,9 +343,9 @@ Bei der Ein-, Durch- oder Ausfuhr über ein Zollausschlussgebiet nimmt die vom B
 
 <sup>2</sup> Sendungen, die nicht auf dem Amtsplatz kontrolliert werden, sind dem zuständigen Kontrollorgan innert zwei Arbeitstagen nach Anmeldung vorzulegen, wenn dies vom BLV angeordnet wird. Die Sendungen dürfen vor der Durchführung der Kontrolle nur so weit verändert werden, wie es für das Wohlergehen lebender Tiere und lebender Pflanzen notwendig ist.
 
-<sup>3</sup> Das BLV kann mit zugelassenen Empfängerinnen und Empfängern nach Artikel 101 der Zollverordnung vom 1. November 2006[^26] und mit Lagerhalterinnen und Lagerhaltern nach Artikel 52 Absatz 1 ZG[^27] die durchzuführenden Kontrollen und den Ort der Kontrolle vereinbaren. In der Vereinbarung ist festzulegen, wie die Exemplare bis zur Kontrolle gelagert oder untergebracht werden und welche Aufzeichnungen erforderlich sind.
+<sup>3</sup> Das BLV kann mit zugelassenen Empfängerinnen und Empfängern nach Artikel 101 der Zollverordnung vom 1. November 2006[^27] und mit Lagerhalterinnen und Lagerhaltern nach Artikel 52 Absatz 1 ZG[^28] die durchzuführenden Kontrollen und den Ort der Kontrolle vereinbaren. In der Vereinbarung ist festzulegen, wie die Exemplare bis zur Kontrolle gelagert oder untergebracht werden und welche Aufzeichnungen erforderlich sind.
 
-<sup>4</sup> Das BLV kann die Kontrolle von Dokumenten und Sendungen im Einvernehmen mit der EZV den Zollorganen übertragen.
+<sup>4</sup> Das BLV kann die Kontrolle von Dokumenten und Sendungen im Einvernehmen mit dem BAZG den Zollorganen übertragen.
 
 ###### Art. 31 Kontrolle der Durchfuhrsendungen
 
@@ -353,7 +353,7 @@ Die Kontrollorgane kontrollieren Durchfuhrsendungen stichprobenweise sowie im Ve
 
 ###### Art. 32 Kontrolle der Ausfuhrsendungen
 
-<sup>1</sup> Die EZV führt bei Ausfuhrsendungen eine Dokumentenkontrolle durch. Sie bescheinigt die Ausfuhr, wenn diese als ordnungsgemäss befunden wird.
+<sup>1</sup> Das BAZG führt bei Ausfuhrsendungen eine Dokumentenkontrolle durch. Sie bescheinigt die Ausfuhr, wenn diese als ordnungsgemäss befunden wird.
 
 <sup>2</sup> Bei der Ausfuhr aus dem Zollausschlussgebiet wird die Dokumentenkontrolle durch die vom BLV bezeichnete Stelle durchgeführt.
 
@@ -363,11 +363,11 @@ Die Kontrollorgane kontrollieren Durchfuhrsendungen stichprobenweise sowie im Ve
 
 <sup>1</sup> Sendungen, die aus dem Ausland in Zollfreilager oder offene Zolllager eingelagert werden, werden nach den Bestimmungen für die Einfuhr kontrolliert.
 
-<sup>2</sup> Die anmeldepflichtige Person muss die Sendungen der EZV bei der Einlagerung unter Vorlage der notwendigen Bewilligungen und Bescheinigungen anmelden.
+<sup>2</sup> Die anmeldepflichtige Person muss die Sendungen dem BAZG bei der Einlagerung unter Vorlage der notwendigen Bewilligungen und Bescheinigungen anmelden.
 
 <sup>3</sup> Die Kontrollorgane kontrollieren eingelagerte oder auszulagernde Sendungen stichprobenweise sowie im Verdachtsfall. Die Kontrollen können eine Dokumentenkontrolle, eine Identitätskontrolle und eine physische Kontrolle umfassen.
 
-<sup>4</sup> Für Sendungen, die aus Zollfreilagern oder offenen Zolllagern ins Ausland verbracht werden, gilt Artikel 32 Absätze 1 und 3. Die anmeldepflichtige Person muss der EZV bei der Anmeldung zum Transitverfahren die notwendigen Bewilligungen und Bescheinigungen vorlegen.
+<sup>4</sup> Für Sendungen, die aus Zollfreilagern oder offenen Zolllagern ins Ausland verbracht werden, gilt Artikel 32 Absätze 1 und 3. Die anmeldepflichtige Person muss dem BAZG bei der Anmeldung zum Transitverfahren die notwendigen Bewilligungen und Bescheinigungen vorlegen.
 
 ###### Art. 34 Beanstandungen
 
@@ -390,7 +390,7 @@ Die Kontrollorgane beschlagnahmen Exemplare:
 - a. in den Fällen nach Artikel 15 Absatz 1 Buchstaben a–e BGCITES;
 - b. wenn die nach dem JSG erforderliche Bewilligung fehlt und eine Rückweisung aus Gründen des Tierschutzes nicht vertretbar ist oder wenn die Exemplare nicht angemeldet oder den Kontrollorganen nicht vorgelegt wurden.
 
-<sup>2</sup> Bei der Durchfuhr über Landesflughäfen beschlagnahmen sie Exemplare nach Anhang I CITES[^28] oder lebende Tiere, wenn diese beanstandet werden.
+<sup>2</sup> Bei der Durchfuhr über Landesflughäfen beschlagnahmen sie Exemplare nach Anhang I CITES[^29] oder lebende Tiere, wenn diese beanstandet werden.
 
 <sup>3</sup> Sie können der verantwortlichen Person eine angemessene Frist zur Behebung des beanstandeten Mangels setzen.
 
@@ -418,19 +418,19 @@ Das BLV zieht beschlagnahmte Exemplare ein:
 Eingezogene Exemplare werden vom BLV:
 
 - a. nach Anhören des Ausfuhrstaates auf dessen Kosten an ihn zurückgesandt;
-- b. in eine von ihm bestimmte Einrichtung oder an einen anderen Ort gebracht, der geeignet und mit den Zwecken des CITES[^29] vereinbar ist;
+- b. in eine von ihm bestimmte Einrichtung oder an einen anderen Ort gebracht, der geeignet und mit den Zwecken des CITES[^30] vereinbar ist;
 - c. veräussert, soweit es das CITES zulässt; oder
 - d. entsorgt, wenn eine Rücksendung an den Ausfuhrstaat oder eine Veräusserung nicht möglich sind und eine Lagerung oder Unterbringung unzweckmässig oder nicht möglich ist.
 
 <sup>4</sup> Werden eingezogene Exemplare veräussert, so ist der Erlös zur Unterstützung von Forschungs- und Umsetzungsprojekten für die Erreichung der Ziele des CITES, wenn möglich in den Ursprungsländern der betroffenen Exemplare, einzusetzen.
 
-<sup>5</sup> Müssen beschlagnahmte oder eingezogene Exemplare entsorgt werden, so ist die Verordnung vom 25. Mai 2011[^30] über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
+<sup>5</sup> Müssen beschlagnahmte oder eingezogene Exemplare entsorgt werden, so ist die Verordnung vom 25. Mai 2011[^31] über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
 
 ## 4. Abschnitt: Vollzugsorganisation
 
 ###### Art. 40 BLV
 
-<sup>1</sup> Vollzugsbehörde nach Artikel IX Absatz 1 Buchstabe a CITES[^31] ist das BLV.
+<sup>1</sup> Vollzugsbehörde nach Artikel IX Absatz 1 Buchstabe a CITES[^32] ist das BLV.
 
 <sup>2</sup>
 
@@ -450,7 +450,7 @@ Das BLV:
 - f. informiert die Öffentlichkeit über die Umsetzung des CITES und fördert durch seine Information das Bewusstsein der Öffentlichkeit für die Belange des Artenschutzes im internationalen Verkehr; und
 - g. kann Expertinnen und Experten bezeichnen, die von den Kontrollorganen im Einzelfall beigezogen werden können.
 
-<sup>3</sup> Weisungen an den Eidgenössischen Pflanzenschutzdienst nach Artikel 102 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^32] erlässt das BLV im Einvernehmen mit dem Bundesamt für Landwirtschaft.[^33]
+<sup>3</sup> Weisungen an den Eidgenössischen Pflanzenschutzdienst nach Artikel 102 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^33] erlässt das BLV im Einvernehmen mit dem Bundesamt für Landwirtschaft.[^34]
 
 ###### Art. 41 Kontrollorgane
 
@@ -460,10 +460,10 @@ Kontrollorgane sind:
 
 - a. das BLV;
 - b. der Eidgenössische Pflanzenschutzdienst;
-- c. die EZV;
+- c. das BAZG;
 - d. kantonale Veterinärämter, Tierärztinnen und Tierärzte sowie weitere Organisationen oder Personen des privaten oder des öffentlichen Rechts, die vom EDI mit Vollzugsaufgaben betraut werden.
 
-<sup>2</sup> Die EZV kann für den Vollzug die anderen Kontrollorgane nach Absatz 1 beiziehen.
+<sup>2</sup> Das BAZG kann für den Vollzug die anderen Kontrollorgane nach Absatz 1 beiziehen.
 
 ###### Art. 42 Fachgremium
 
@@ -475,7 +475,7 @@ Kontrollorgane sind:
 
 ###### Art. 43 Gebühren
 
-Die Gebühren richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^34].
+Die Gebühren richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^35].
 
 ###### Art. 44 Kosten für Massnahmen nach Beanstandungen
 
@@ -523,7 +523,7 @@ Die Daten im Informationssystem werden erfasst:
 - a. vom BLV;
 - b. vom Eidgenössischen Pflanzenschutzdienst;
 - c. von den mit Vollzugsaufgaben betrauten Organisationen und Personen des privaten oder des öffentlichen Rechts;
-- d. von Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^35] einführen, die wiederausgeführt werden;
+- d. von Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^36] einführen, die wiederausgeführt werden;
 - e. von Personen und Unternehmen, die Gesuche um Wiederausfuhrbewilligungen über das Informationssystem einreichen.
 
 ###### Art. 49 Daten im Zusammenhang mit der Ein- und Durchfuhr
@@ -548,7 +548,7 @@ Das Informationssystem enthält folgende Daten im Zusammenhang mit der Ein- und 
 
 <sup>3</sup> Die mit dem Vollzug des BGCITES betrauten Mitarbeiterinnen und Mitarbeiter des Eidgenössischen Pflanzenschutzdienstes und die mit Vollzugsaufgaben betrauten Organisationen und Personen des privaten oder des öffentlichen Rechts können die Daten nach Absatz 1 Buchstabe b, die sie zur Erfüllung ihrer Aufgaben benötigen, im Abrufverfahren einsehen. Sie können im Zusammenhang mit der Kontrolle von Ein- und Durchfuhrsendungen im Informationssystem Verfügungen erfassen und diese im Abrufverfahren einsehen.
 
-<sup>4</sup> Die Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^36] einführen, die wiederausgeführt werden, können die von ihnen erfassten Daten nach Absatz 1 Buchstabe e im Abrufverfahren einsehen.
+<sup>4</sup> Die Personen und Unternehmen, die gewerbsmässig Exemplare nach den Anhängen I–III CITES[^37] einführen, die wiederausgeführt werden, können die von ihnen erfassten Daten nach Absatz 1 Buchstabe e im Abrufverfahren einsehen.
 
 ###### Art. 50 Daten im Zusammenhang mit der Aus- und Wiederausfuhr
 
@@ -607,7 +607,7 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 54 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im Informationssystem Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^37] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im Informationssystem Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^38] über den Datenschutz.
 
 <sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
 
@@ -617,11 +617,11 @@ Für die Berichtigung unrichtiger Daten sorgt, wer diese Daten ins Informationss
 
 ###### Art. 56 Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^38].
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^39].
 
 ###### Art. 57 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^39].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^40].
 
 <sup>2</sup> Die Daten zu erteilten Bewilligungen und zu eingezogenen Exemplaren werden nicht gelöscht. Die Daten zu abgelehnten Gesuchen und zu Verfügungen über Verwaltungsmassnahmen werden nach 30 Jahren gelöscht.
 
@@ -649,52 +649,53 @@ Anhang
 
 I
 
-Die Artenschutzverordnung vom 18. April 2007[^40] wird aufgehoben.
+Die Artenschutzverordnung vom 18. April 2007[^41] wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^41]
+...[^42]
 
 [^1]: SR 453
 [^2]: SR 922.0
 [^3]: SR 923.0
 [^4]: SR 0.453
 [^5]: SR 0.453
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^7]: SR 631.0
-[^8]: SR 0.453
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^8]: SR 631.0
 [^9]: SR 0.453
 [^10]: SR 0.453
-[^11]: SR 455
-[^12]: SR 0.453
+[^11]: SR 0.453
+[^12]: SR 455
 [^13]: SR 0.453
 [^14]: SR 0.453
 [^15]: SR 0.453
 [^16]: SR 0.453
-[^17]: SR 455
+[^17]: SR 0.453
 [^18]: SR 455
-[^19]: SR 922.01
-[^20]: SR 923.01
-[^21]: SR 0.453
+[^19]: SR 455
+[^20]: SR 922.01
+[^21]: SR 923.01
 [^22]: SR 0.453
 [^23]: SR 0.453
 [^24]: SR 0.453
 [^25]: SR 0.453
-[^26]: SR 631.01
-[^27]: SR 631.0
-[^28]: SR 0.453
+[^26]: SR 0.453
+[^27]: SR 631.01
+[^28]: SR 631.0
 [^29]: SR 0.453
-[^30]: SR 916.441.22
-[^31]: SR 0.453
-[^32]: SR 916.20
-[^33]: Fassung gemäss Anhang 8 Ziff. 1 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^34]: SR 916.472
-[^35]: SR 0.453
+[^30]: SR 0.453
+[^31]: SR 916.441.22
+[^32]: SR 0.453
+[^33]: SR 916.20
+[^34]: Fassung gemäss Anhang 8 Ziff. 1 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+[^35]: SR 916.472
 [^36]: SR 0.453
-[^37]: SR 235.1
-[^38]: SR 172.010.58
-[^39]: SR 152.1
-[^40]: [AS 2007 2661, 2008 4619, 2011 553]
-[^41]: Die Änd. können unter AS 2013 3111 konsultiert werden.
+[^37]: SR 0.453
+[^38]: SR 235.1
+[^39]: SR 172.010.58
+[^40]: SR 152.1
+[^41]: [AS 2007 2661, 2008 4619, 2011 553]
+[^42]: Die Änd. können unter AS 2013 3111 konsultiert werden.
