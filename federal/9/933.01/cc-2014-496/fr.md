@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/496"
 title: "Ordonnance du 27 août 2014 sur les produits de construction (OPCo)"
 short: "OPCo"
 lang: "fr"
-version: "2014-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20141209/fr/xml/fedlex-data-admin-ch-eli-cc-2014-496-20141209-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/496/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-496-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance*<br>*sur les produits de construction
 
 (OPCo)
 
-du 27 août 2014 (Etat le 9 décembre 2014)
+du 27 août 2014 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 35, al. 1, de la loi fédérale du 21 mars 2014 sur les produits de construction (LPCo)[^1],<br>en exécution de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^2] (ARM[^3]), <br>en exécution de l’annexe I de la Convention du 4 janvier 1960 instituant l’Association européenne de Libre-Echange[^4] (Convention AELE),
+vu l’art. 35, al. 1, de la loi fédérale du 21 mars 2014 <br>sur les produits de construction (LPCo)[^1],<br>en exécution de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^2] (ARM[^3]), <br>en exécution de l’annexe I de la Convention du 4 janvier 1960 <br>instituant l’Association européenne de Libre-Échange[^4] (Convention AELE),
 
 arrête:
 
@@ -34,7 +34,7 @@ Les exigences fondamentales applicables aux ouvrages de construction sont préci
 
 <sup>1</sup>
 
-Après consultation du Secrétariat d’Etat à l’économie (SECO) et de la Commission fédérale des produits de construction (art. 30 LPCo), l’Office fédéral des constructions et de la logistique (OFCL) désigne les actes de l’Union européenne (UE) qui:
+Après consultation du Secrétariat d’État à l’économie (SECO) et de la Commission fédérale des produits de construction (art. 30 LPCo), l’Office fédéral des constructions et de la logistique (OFCL) désigne les actes de l’Union européenne (UE) qui:
 
 - a. fixent les caractéristiques essentielles d’un produit de construction pour lesquelles le fabricant doit dans tous les cas déclarer les performances conformément à l’art. 8, al. 3, LPCo;
 - b. fixent les niveaux seuils visés à l’art. 8, al. 3, LPCo applicables aux performances des caractéristiques essentielles d’un produit de construction.
@@ -76,7 +76,7 @@ Le fabricant peut établir sa déclaration des performances sur la base de l’e
 
 - a. si son produit de construction est couvert par une spécification technique harmonisée désignée;
 - b. si ce produit de construction est un système constitué de composants que le fabricant a assemblés en suivant rigoureusement les instructions précises du fournisseur dudit système ou d’un de ses composants;
-- c. si le fournisseur dudit système ou d’un de ses composants a déjà soumis à des essais ce système ou composant en ce qui concerne une ou plusieurs de ses caractéristiques essentielles, conformément à la spécification technique harmonisée applicable; et
+- c. si le fournisseur dudit système ou d’un de ses composants a déjà soumis à des essais ce système ou composant en ce qui concerne une ou plusieurs de ses caractéristiques essentielles, conformément à la spécification technique harmonisée applicable, et
 - d. si le fabricant a obtenu du fournisseur l’autorisation d’utiliser les résultats de ces essais.
 
 <sup>5</sup> Dans le cas prévu à l’al. 4, le fournisseur continue de répondre de l’exactitude, de la fiabilité et de la stabilité des résultats des essais.
@@ -131,9 +131,9 @@ La déclaration des performances comprend en outre:
 - d. le cas échéant, les performances du produit de construction, exprimées par niveau ou par classe ou au moyen d’une description et, si nécessaire, sur la base d’un calcul, correspondant aux caractéristiques essentielles déterminées conformément à l’art. 2, al. 1, et
 - e. les lettres «NPD» («No Performance Determined» / performance non déterminée) pour les caractéristiques essentielles qui figurent sur la liste et pour lesquelles les performances ne sont pas déclarées.
 
-<sup>3</sup> Au surplus, la déclaration des performances indique les performances des caractéristiques essentielles du produit de construction relatives aux usages prévus pour lesquels les dispositions des organes compétents de la Confédération, des cantons ou des Etats partenaires parties à l’ARM et à la Convention-AELE doivent être respectées à l’endroit où le fabricant entend mettre le produit à disposition sur le marché.
+<sup>3</sup> Au surplus, la déclaration des performances indique les performances des caractéristiques essentielles du produit de construction relatives aux usages prévus pour lesquels les dispositions des organes compétents de la Confédération, des cantons ou des États partenaires parties à l’ARM et à la Convention-AELE doivent être respectées à l’endroit où le fabricant entend mettre le produit à disposition sur le marché.
 
-<sup>4</sup> Si une évaluation technique européenne (ETE) a été délivrée pour un produit de construction, les performances de toutes les caractéristiques essentielles de ce produit mentionnées dans l'ETE doivent être déclarées en les exprimant par niveau ou par classe ou au moyen d’une description.
+<sup>4</sup> Si une évaluation technique européenne (ETE) a été délivrée pour un produit de construction, les performances de toutes les caractéristiques essentielles de ce produit mentionnées dans l’ETE doivent être déclarées en les exprimant par niveau ou par classe ou au moyen d’une description.
 
 <sup>5</sup> La déclaration des performances est établie au moyen du modèle figurant à l’annexe 3.
 
@@ -347,9 +347,9 @@ Aux fins de l’évaluation des performances de certaines caractéristiques esse
 
 <sup>1</sup> L’OFCL désigne le titre et la source des DEE dans la Feuille fédérale et actualise régulièrement la liste.
 
-<sup>2</sup> A compter de la date de désignation des DEE, les OET établis en Suisse n’ont plus le droit de délivrer des agréments techniques nationaux ou des évaluations techniques comparables dans le domaine des DEE désignés.
+<sup>2</sup> À compter de la date de désignation des DEE, les OET établis en Suisse n’ont plus le droit de délivrer des agréments techniques nationaux ou des évaluations techniques comparables dans le domaine des DEE désignés.
 
-###### Art. 20 Evaluation technique européenne (art. 13, al. 4, LPCo)
+###### Art. 20 Évaluation technique européenne (art. 13, al. 4, LPCo)
 
 <sup>1</sup>
 
@@ -450,7 +450,7 @@ En cas de retrait, de restriction ou de suspension de la désignation ou lorsque
 
 <sup>1</sup>
 
-A la demande du fabricant et lorsque des raisons techniques, économiques ou logistiques le justifient, les organismes désignés peuvent décider d’effectuer les essais visés à l’annexe 2 pour les systèmes d’évaluation et de vérification de la constance des performances 1+, 1 et 3 ou de les faire effectuer sous leur supervision:
+À la demande du fabricant et lorsque des raisons techniques, économiques ou logistiques le justifient, les organismes désignés peuvent décider d’effectuer les essais visés à l’annexe 2 pour les systèmes d’évaluation et de vérification de la constance des performances 1+, 1 et 3 ou de les faire effectuer sous leur supervision:
 
 - a. dans les établissements de fabrication à l’aide des équipements d’essai du laboratoire interne du fabricant, ou
 - b. avec l’accord préalable du fabricant, dans un laboratoire externe, à l’aide des équipements d’essai de celui-ci.
@@ -536,7 +536,7 @@ Les OET suisses reçoivent une indemnité pour la défense des intérêts de la 
 
 <sup>1</sup>
 
-A la demande d’une autorité compétente d’un Etat membre de l’UE ou de l’AELE ou d’un agent économique, le point de contact produit pour la construction fournit des informations sur:
+À la demande d’une autorité compétente d’un État membre de l’UE ou de l’AELE ou d’un agent économique, le point de contact produit pour la construction fournit des informations sur:
 
 - a. les prescriptions techniques applicables à un produit de construction type donné;
 - b. les coordonnées des organes compétents pour l’exécution des prescriptions techniques;
@@ -565,11 +565,11 @@ A la demande d’une autorité compétente d’un Etat membre de l’UE ou de l�
 
 <sup>2</sup> Ils annoncent à l’OFCL et aux organes de surveillance cités à l’art. 37, al. 1, tout produit dont on sait ou suppose qu’il présente un défaut.
 
-<sup>3</sup> Les organes de surveillance peuvent demander à l’Administration fédérale des douanes de leur fournir, pendant une durée limitée, des informations sur l’importation de produits clairement désignés.
+<sup>3</sup> Les organes de surveillance peuvent demander à l’Office fédéral de la douane et de la sécurité des frontières[^14] de leur fournir, pendant une durée limitée, des informations sur l’importation de produits clairement désignés.
 
 ###### Art. 39 Procédures des organes de surveillance (art. 34, al. 1, LPCo)
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative[^14] s’applique également aux organes de surveillance non soumis au droit public.
+La loi fédérale du 20 décembre 1968 sur la procédure administrative[^15] s’applique également aux organes de surveillance non soumis au droit public.
 
 ###### Art. 40 Coordination et information des organes de surveillance (art. 29 LPCo)
 
@@ -596,7 +596,7 @@ L’OFCL coordonne les tâches d’exécution des organes de surveillance, notam
 
 <sup>4</sup> Elle peut faire appel à des experts indépendants pour l’exécution de ses tâches.
 
-###### Art. 42 Emoluments (art. 33 LPCo)
+###### Art. 42 Émoluments (art. 33 LPCo)
 
 <sup>1</sup>
 
@@ -633,7 +633,7 @@ Les autorités et les organisations privées chargées de tâches de surveillanc
 
 ###### Art. 45 Applicabilité de l’ordonnance générale sur les émoluments (art. 33 LPCo)
 
-<sup>1</sup> A moins que la présente ordonnance n’en dispose autrement, l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^15] est applicable.
+<sup>1</sup> À moins que la présente ordonnance n’en dispose autrement, l’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)[^16] est applicable.
 
 <sup>2</sup> Les art. 2 et 6 à 14 OGEmol s’appliquent par analogie aux contrôles et aux décisions des organes de surveillance cités à l’art. 37, al. 1.
 
@@ -641,7 +641,7 @@ Les autorités et les organisations privées chargées de tâches de surveillanc
 
 ###### Art. 46 Abrogation d’un autre acte
 
-L’ordonnance du 27 novembre 2000 sur les produits de construction[^16] est abrogée.
+L’ordonnance du 27 novembre 2000 sur les produits de construction[^17] est abrogée.
 
 ###### Art. 47 Entrée en vigueur
 
@@ -676,7 +676,7 @@ Les ouvrages de construction doivent être conçus et construits de manière à 
 
 ## 3. Hygiène, santé et environnement
 
-Les ouvrages de construction doivent être conçus et construits de manière à ne pas constituer, tout au long de leur cycle de vie[^17], une menace pour l’hygiène ou la santé et la sécurité des travailleurs, des occupants ou des voisins et à ne pas avoir d’impact excessif sur la qualité de l’environnement, ni sur le climat tout au long de leur cycle de vie, que ce soit au cours de leur construction, de leur usage ou de leur démolition, du fait notamment:
+Les ouvrages de construction doivent être conçus et construits de manière à ne pas constituer, tout au long de leur cycle de vie[^18], une menace pour l’hygiène ou la santé et la sécurité des travailleurs, des occupants ou des voisins et à ne pas avoir d’impact excessif sur la qualité de l’environnement, ni sur le climat tout au long de leur cycle de vie, que ce soit au cours de leur construction, de leur usage ou de leur démolition, du fait notamment:
 
 - a. d’un dégagement de gaz toxiques;
 - b. de l’émission, à l’intérieur ou à l’extérieur, de substances dangereuses, de composés organiques volatils (COV), de gaz à effet de serre ou de particules dangereuses;
@@ -696,7 +696,7 @@ Les ouvrages de construction doivent être conçus et construits de manière à 
 
 Les ouvrages de construction doivent être conçus et construits de manière à ce que le bruit perçu par les occupants ou par des personnes se trouvant à proximité soit maintenu à un niveau tel que leur santé ne soit pas menacée et qui leur permette de dormir, de se reposer et de travailler dans des conditions satisfaisantes.
 
-## 6. Economie d’énergie et isolation thermique
+## 6. Économie d’énergie et isolation thermique
 
 Les ouvrages de construction ainsi que leurs installations de chauffage, de refroidissement, d’éclairage et d’aération doivent être conçus et construits de manière à ce que la consommation d’énergie qu’ils requièrent pour leur utilisation reste modérée compte tenu des conditions climatiques locales, sans qu’il soit pour autant porté atteinte au confort thermique des occupants. Ils doivent également être efficaces sur le plan énergétique en utilisant le moins d’énergie possible au cours de leur montage et démontage.
 
@@ -758,7 +758,7 @@ Le fabricant établit la déclaration des performances et détermine le produit 
 ### 1.4 Système 3
 
 - a. Le fabricant effectue un contrôle de la production en usine.
-- b. Le laboratoire d'essais désigné ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo évalue les performances du produit sur la base d’essais (reposant sur l’échantillonnage réalisé par le fabricant), de calculs, de valeurs issues de tableaux ou de la documentation descriptive du produit.
+- b. Le laboratoire d’essais désigné ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo évalue les performances du produit sur la base d’essais (reposant sur l’échantillonnage réalisé par le fabricant), de calculs, de valeurs issues de tableaux ou de la documentation descriptive du produit.
 
 ### 1.5 Système 4
 
@@ -778,7 +778,7 @@ Pour ce qui est de la fonction des organismes désignés ou reconnus conforméme
 
 - 1. l’organisme de certification du produit: organisme désigné conformément à la section 4 aux fins de la certification de la constance des performances ou reconnu pour cette activité conformément à l’art. 6, al. 2, let. b, LPCo;
 - 2. l’organisme de certification du contrôle de la production en usine: organisme désigné conformément à la section 4 aux fins de la certification du contrôle de la production en usine ou reconnu pour cette activité conformément à l’art. 6, al. 2, let. b, LPCo;
-- 3. le laboratoire d'essais: organisme désigné conformément à la section 4 ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo qui mesure, examine, teste, calcule ou détermine de toute autre manière les performances des produits de construction.
+- 3. le laboratoire d’essais: organisme désigné conformément à la section 4 ou reconnu conformément à l’art. 6, al. 2, let. b, LPCo qui mesure, examine, teste, calcule ou détermine de toute autre manière les performances des produits de construction.
 
 Annexe 3
 
@@ -803,7 +803,7 @@ N<sup>o</sup>
 -
 - 6. b) Document d’évaluation européen:
 -
-- Evaluation technique européenne:
+- Évaluation technique européenne:
 -
 - Organisme d’évaluation technique:
 - Organisme(s) désigné(s) conformément à la section 4 ou reconnu(s) conformément à l’art. 6, al. 2, let. b, LPCo:
@@ -818,7 +818,7 @@ Signé par le fabricant et en son nom par:
 
 [nom]
 
-A [lieu de délivrance] , le [date de délivrance]
+À [lieu de délivrance] , le [date de délivrance]
 
 [signature]
 
@@ -881,7 +881,7 @@ Annexe 5
 |---|---|
 | 1 | Produits préfabriqués en béton de granulats courants, en béton de granulats légers ou en béton cellulaire autoclave aéré |
 | 2 | Portes, fenêtres, volets, portails et quincailleries associées |
-| 3 | Membranes, y compris kits sous forme de liquide appliqué (à des fins d’étanchéité ou de pare-vapeur) |
+| 3 | Membranes, y compris kits sous forme de liquide appliqué (à des fins d’étanchéité ou de pare‑vapeur) |
 | 4 | Produits d’isolation thermique |
 |  | Kits/systèmes mixtes pour isolation |
 | 5 | Appareils d’appui structuraux |
@@ -890,9 +890,9 @@ Annexe 5
 | 7 | Produits de gypse |
 | 8 | Géotextiles, géomembranes et produits connexes |
 | 9 | Murs-rideaux/revêtement mural extérieur/vitrages extérieurs collés |
-| 10 | Equipements fixes de lutte contre l’incendie (avertisseurs d’incendie, détecteurs d’incendie, équipements fixes de lutte contre l’incendie, produits de lutte contre l’incendie et la fumée et produits de protection en cas d’explosion) |
+| 10 | Équipements fixes de lutte contre l’incendie (avertisseurs d’incendie, détecteurs d’incendie, équipements fixes de lutte contre l’incendie, produits de lutte contre l’incendie et la fumée et produits de protection en cas d’explosion) |
 | 11 | Appareils sanitaires |
-| 12 | Equipements fixes de circulation: matériel routier |
+| 12 | Équipements fixes de circulation: matériel routier |
 | 13 | Produits/éléments de bois de charpente et produits connexes |
 | 14 | Panneaux et éléments à base de bois |
 | 15 | Ciments, chaux de construction et autres liants hydrauliques |
@@ -903,7 +903,8 @@ Annexe 5
 | 18 | Produits d’assainissement |
 | 19 | Revêtements de sols |
 | 20 | Produits de construction métallique et produits connexes |
-| 21 | Finitions intérieures et extérieures des murs et des plafonds Kits de cloisonnement intérieur |
+| 21 | Finitions intérieures et extérieures des murs et des plafonds |
+|  | Kits de cloisonnement intérieur |
 | 22 | Toitures, lanterneaux, lucarnes et produits connexes |
 |  | Kits de toiture |
 | 23 | Produits pour la construction de routes |
@@ -928,14 +929,14 @@ Annexe 6
 
 # Exigences applicables aux organismes d’évaluation technique (OET)
 
-| Compétence | Description de la compétence | Exigence |
-|---|---|---|
-| 1. Analyse des risques | Déterminer les risques et avantages possibles liés à l’utilisation de produits de construction innovants en l’absence d’informations techniques établies/ consolidées sur leurs performances, lorsqu’ils sont installés dans des ouvrages de construction. | Un OET doit avoir une personnalité juridique. Il doit être indépendant des parties concernées et de tout intérêt particulier. L’OET doit en outre disposer d’un personnel possédant:a) l’objectivité requise et un solide jugement technique;b) une connaissance approfondie des dispositions réglementaires et des autres exigences en vigueur dans les domaines de produits pour lesquels l’organisme d’évaluation technique doit être désigné;c) une compréhension générale des pratiques de construction et une connaissance technique approfondie dans les domaines de produits pour lesquels l’organisme d’évaluation technique doit être désigné;d) une connaissance approfondie des risques particuliers et des aspects techniques du processus de construction;e) une connaissance approfondie des normes harmonisées désignées et des méthodes d’essai en vigueur dans les domaines de produits pour lesquels l’organisme d’évaluation technique doit être désigné;f) des connaissances linguistiques appropriées. La rémunération du personnel de l’OET ne dépend pas du nombre d’évaluations effectuées ni des résultats de celles-ci. |
-| 2. Fixation de critères techniques | Traduire le résultat de l’analyse des risques dans des critères techniques permettant d’évaluer le comportement et les performances des produits de construction du point de vue du respect des exigences applicables. Fournir les informations techniques nécessaires aux personnes qui participent au processus de construction en tant qu’utilisateurs potentiels des produits de construction (fabricants, concepteurs, entrepreneurs, installateurs). |  |
-| 3. Définition des méthodes d’évaluation | Concevoir et valider des méthodes appropriées (essais ou calculs) pour évaluer les performances correspondant aux caractéristiques essentielles des produits de construction, compte tenu de l’état de la technique. |  |
-| 4. Détermination du contrôle spécifique de la production en usine | Comprendre et évaluer le procédé de fabrication du produit concerné pour déterminer des mesures appropriées garantissant la constance du produit tout au long de ce procédé. | Un OET dispose de personnel possédant une connaissance appropriée de la relation qui existe entre les procédés de fabrication et les caractéristiques du produit du point de vue du contrôle de la production en usine. |
-| 5. Evaluation du produit | Evaluer les performances correspondant aux caractéristiques essentielles des produits de construction sur la base de méthodes harmonisées et en fonction de critères harmonisés. | Outre les exigences énoncées aux points 1, 2 et 3, un OET a accès aux moyens et équipements nécessaires à l’évaluation des performances des produits de construction correspondant aux caractéristiques essentielles, dans les domaines de produits pour lesquels il doit être désigné. |
-| 6. Gestion <br>générale | Assurer la cohérence, la fiabilité, l’objectivité et la traçabilité par l’application constante de méthodes de gestion appropriées. | Un OET a:a) une tradition attestée de bon comportement administratif;b) une politique, reposant sur des procédures, de respect de la confidentialité des informations sensibles au sein de l’OET et chez tous ses partenaires;c) un système de gestion documentaire garantissant l’enregistrement, la traçabilité, la conservation et l’archivage de tous les documents pertinents;d) un mécanisme d’audit interne et de contrôle de la gestion permettant le contrôle régulier du respect des méthodes de gestion appropriées;e) une procédure permettant de traiter objectivement les recours et les plaintes. |
+| Compétence | Description de la compétence |  | Exigence |
+|---|---|---|---|
+| 1. Analyse des risques | Déterminer les risques et avantages possibles liés à l’utilisation de produits de construction innovants en l’absence d’informations techniques établies/consolidées sur leurs performances, lorsqu’ils sont installés dans des ouvrages de construction. |  | Un OET doit avoir une personnalité juridique. Il doit être indépendant des parties concernées et de tout intérêt particulier. L’OET doit en outre disposer d’un personnel possédant:a) l’objectivité requise et un solide jugement technique;b) une connaissance approfondie des dispositions réglementaires et des autres exigences en vigueur dans les domaines de produits pour lesquels l’organisme d’évaluation technique doit être désigné;c) une compréhension générale des pratiques de construction et une connaissance technique approfondie dans les domaines de produits pour lesquels l’organisme d’évaluation technique doit être désigné;d) une connaissance approfondie des risques particuliers et des aspects techniques du processus de construction;e) une connaissance approfondie des normes harmonisées désignées et des méthodes d’essai en vigueur dans les domaines de produits pour lesquels l’organisme d’évaluation technique doit être désigné;f) des connaissances linguistiques appropriées. La rémunération du personnel de l’OET ne dépend pas du nombre d’évaluations effectuées ni des résultats de celles-ci. |
+| 2. Fixation de critères techniques | Traduire le résultat de l’analyse des risques dans des critères techniques permettant d’évaluer le comportement et les performances des produits de construction du point de vue du respect des exigences applicables. Fournir les informations techniques nécessaires aux personnes qui participent au processus de construction en tant qu’utilisateurs potentiels des produits de construction (fabricants, concepteurs, entrepreneurs, installateurs). |  |  |
+| 3. Définition des méthodes d’évaluation | Concevoir et valider des méthodes appropriées (essais ou calculs) pour évaluer les performances correspondant aux caractéristiques essentielles des produits de construction, compte tenu de l’état de la technique. |  |  |
+| 4. Détermination du contrôle spécifique de la production en usine | Comprendre et évaluer le procédé de fabrication du produit concerné pour déterminer des mesures appropriées garantissant la constance du produit tout au long de ce procédé. |  | Un OET dispose de personnel possédant une connaissance appropriée de la relation qui existe entre les procédés de fabrication et les caractéristiques du produit du point de vue du contrôle de la production en usine. |
+| 5. Évaluation du produit | Évaluer les performances correspondant aux caractéristiques essentielles des produits de construction sur la base de méthodes harmonisées et en fonction de critères harmonisés. |  | Outre les exigences énoncées aux points 1, 2 et 3, un OET a accès aux moyens et équipements nécessaires à l’évaluation des performances des produits de construction correspondant aux caractéristiques essentielles, dans les domaines de produits pour lesquels il doit être désigné. |
+| 6. Gestion générale | Assurer la cohérence, la fiabilité, l’objectivité et la traçabilité par l’application constante de méthodes de gestion appropriées. |  | Un OET a:a) une tradition attestée de bon comportement administratif;b) une politique, reposant sur des procédures, de respect de la confidentialité des informations sensibles au sein de l’OET et chez tous ses partenaires;c) un système de gestion documentaire garantissant l’enregistrement, la traçabilité, la conservation et l’archivage de tous les documents pertinents;d) un mécanisme d’audit interne et de contrôle de la gestion permettant le contrôle régulier du respect des méthodes de gestion appropriées;e) une procédure permettant de traiter objectivement les recours et les plaintes. |
 
 [^1]: RS 933.0
 [^2]: RS 0.946.526.81
@@ -950,7 +951,8 @@ Annexe 6
 [^11]: RS 946.512
 [^12]: RS 946.512
 [^13]: RS 822.11
-[^14]: RS 172.021
-[^15]: RS 172.041.1
-[^16]: [RO 2001 100, 2006 4291 IV, 2010 2631 annexe ch. 4]
-[^17]: Au sens de l’art. 2, ch. 28, du règlement (UE) no 305/2011 du Parlement européen et du Conseil du 9 mars 2011 établissant des conditions harmonisées de commercialisation pour les produits de construction et abrogeant la directive 89/106/CEE du Conseil, version du JO L 88 du 4.4.2011, p. 5, on entend par cycle de vie «les étapes successives et interdépendantes de la vie d’un produit de construction, depuis l’acquisition des matières premières ou leur génération à partir de ressources naturelles jusqu’à l’élimination finale».
+[^14]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^15]: RS 172.021
+[^16]: RS 172.041.1
+[^17]: [RO 2001 100, 2006 4291 IV, 2010 2631 annexe ch. 4]
+[^18]: Au sens de l’art. 2, ch. 28, du règlement (UE) no 305/2011 du Parlement européen et du Conseil du 9 mars 2011 établissant des conditions harmonisées de commercialisation pour les produits de construction et abrogeant la directive 89/106/CEE du Conseil, version du JO L 88 du 4.4.2011, p. 5, on entend par cycle de vie «les étapes successives et interdépendantes de la vie d’un produit de construction, depuis l’acquisition des matières premières ou leur génération à partir de ressources naturelles jusqu’à l’élimination finale».
