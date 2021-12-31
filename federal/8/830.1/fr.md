@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)"
 short: "LPGA"
 lang: "fr"
-version: "2021-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20211110/fr/xml/fedlex-data-admin-ch-eli-cc-2002-510-20211110-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-510-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur la partie générale du droit des assurances sociales
 
 (LPGA)
 
-du 6 octobre 2000 (Etat le 10 novembre 2021)
+du 6 octobre 2000 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 112, al. 1, 114, al. 1, et 117, al. 1, de la Constitution[^1], <br>vu le rapport d’une commission du Conseil des États du 27 septembre 1990[^2], <br>vu les avis du Conseil fédéral des 17 avril 1991[^3], 17 août 1994[^4] et 26 mai 1999[^5], <br>vu le rapport de la Commission de la sécurité sociale et de la santé publique <br>du Conseil national du 26 mars 1999[^6],
+vu les art. 112, al. 1, 114, al. 1, et 117, al. 1, de la Constitution[^1], <br>vu le rapport d’une commission du Conseil des États du 27 septembre 1990[^2], <br>vu les avis du Conseil fédéral des 17 avril 1991[^3], 17 août 1994[^4] et 26 mai 1999[^5], <br>vu le rapport de la Commission de la sécurité sociale et de la santé publique du Conseil national du 26 mars 1999[^6],
 
 arrête:
 
@@ -35,7 +35,7 @@ La présente loi coordonne le droit fédéral des assurances sociales:
 - c. en harmonisant les prestations des assurances sociales;
 - d. en réglant le droit de recours des assurances sociales envers les tiers.
 
-###### Art. 2 Champ d’application et rapports avec les lois spéciales <br>sur les assurances sociales
+###### Art. 2 Champ d’application et rapports avec les lois spéciales sur les assurances sociales
 
 Les dispositions de la présente loi sont applicables aux assurances sociales régies par la législation fédérale, si et dans la mesure où les lois spéciales sur les assurances sociales le prévoient.
 
@@ -125,7 +125,12 @@ Pour évaluer le taux d’invalidité, le revenu que l’assuré aurait pu obten
 
 ###### Art. 17 Révision de la rente d’invalidité et d’autres prestations durables
 
-<sup>1</sup> Si le taux d’invalidité du bénéficiaire de la rente subit une modification notable, la rente est, d’office ou sur demande, révisée pour l’avenir, à savoir augmentée ou réduite en conséquence, ou encore supprimée.
+<sup>1</sup>
+
+La rente d’invalidité est, d’office ou sur demande, révisée pour l’avenir, à savoir augmentée, réduite ou supprimée, lorsque le taux d’invalidité de l’assuré:
+
+- a. subit une modification d’au moins 5 points de pourcentage, ou
+- b. atteint 100 %.[^19]
 
 <sup>2</sup> De même, toute prestation durable accordée en vertu d’une décision entrée en force est, d’office ou sur demande, augmentée ou réduite en conséquence, ou encore supprimée si les circonstances dont dépendait son octroi changent notablement.
 
@@ -158,7 +163,7 @@ L’assureur peut verser tout ou partie des prestations en espèces à un tiers 
 
 ###### Art. 21
 
-<sup>1</sup> Si l’assuré a aggravé le risque assuré ou en a provoqué la réalisation intentionnellement ou en commettant intentionnellement un crime ou un délit, les prestations en espèces[^19] peuvent être temporairement ou définitivement réduites ou, dans les cas particulièrement graves, refusées.
+<sup>1</sup> Si l’assuré a aggravé le risque assuré ou en a provoqué la réalisation intentionnellement ou en commettant intentionnellement un crime ou un délit, les prestations en espèces[^20] peuvent être temporairement ou définitivement réduites ou, dans les cas particulièrement graves, refusées.
 
 <sup>2</sup> Les prestations en espèces dues aux proches ou aux survivants de l’assuré ne sont réduites ou refusées que si ceux-ci ont provoqué la réalisation du risque intentionnellement ou en commettant intentionnellement un crime ou un délit.
 
@@ -166,7 +171,7 @@ L’assureur peut verser tout ou partie des prestations en espèces à un tiers 
 
 <sup>4</sup> Les prestations peuvent être réduites ou refusées temporairement ou définitivement si l’assuré se soustrait ou s’oppose, ou encore ne participe pas spontanément, dans les limites de ce qui peut être exigé de lui, à un traitement ou à une mesure de réinsertion professionnelle raisonnablement exigible et susceptible d’améliorer notablement sa capacité de travail ou d’offrir une nouvelle possibilité de gain. Une mise en demeure écrite l’avertissant des conséquences juridiques et lui impartissant un délai de réflexion convenable doit lui avoir été adressée. Les traitements et les mesures de réadaptation qui présentent un danger pour la vie ou pour la santé ne peuvent être exigés.
 
-<sup>5</sup> Si l’assuré exécute une peine ou une mesure, le paiement des prestations pour perte de gain peut être partiellement ou totalement suspendu durant la durée de la peine. S’il se soustrait à l’exécution d’une peine ou d’une mesure, le paiement des prestations pour perte de gain est suspendu à partir du moment où la peine ou la mesure aurait dû être exécutée. Les prestations destinées à l’entretien des proches visées à l’al. 3 sont exceptées.[^20]
+<sup>5</sup> Si l’assuré exécute une peine ou une mesure, le paiement des prestations pour perte de gain peut être partiellement ou totalement suspendu durant la durée de la peine. S’il se soustrait à l’exécution d’une peine ou d’une mesure, le paiement des prestations pour perte de gain est suspendu à partir du moment où la peine ou la mesure aurait dû être exécutée. Les prestations destinées à l’entretien des proches visées à l’al. 3 sont exceptées.[^21]
 
 ## Section 4 Dispositions particulières
 
@@ -179,7 +184,7 @@ L’assureur peut verser tout ou partie des prestations en espèces à un tiers 
 Les prestations accordées rétroactivement par l’assureur social peuvent en revanche être cédées:
 
 - a. à l’employeur ou à une institution d’aide sociale publique ou privée dans la mesure où ceux-ci ont consenti des avances;
-- b. à l’assureur qui a pris provisoirement à sa charge des prestations[^21].
+- b. à l’assureur qui a pris provisoirement à sa charge des prestations[^22].
 
 ###### Art. 23 Renonciation à des prestations
 
@@ -199,7 +204,7 @@ Les prestations accordées rétroactivement par l’assureur social peuvent en r
 
 <sup>1</sup> Les prestations indûment touchées doivent être restituées. La restitution ne peut être exigée lorsque l’intéressé était de bonne foi et qu’elle le mettrait dans une situation difficile.
 
-<sup>2</sup> Le droit de demander la restitution s’éteint trois ans après le moment où l’institution d’assurance a eu connaissance du fait, mais au plus tard cinq ans après le versement de la prestation.[^22] Si la créance naît d’un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
+<sup>2</sup> Le droit de demander la restitution s’éteint trois ans après le moment où l’institution d’assurance a eu connaissance du fait, mais au plus tard cinq ans après le versement de la prestation.[^23] Si la créance naît d’un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
 
 <sup>3</sup> Le remboursement de cotisations payées en trop peut être demandé. Le droit s’éteint une année après que le cotisant a eu connaissance de ses paiements trop élevés, mais au plus tard cinq ans après la fin de l’année civile au cours de laquelle les cotisations ont été payées.
 
@@ -209,7 +214,7 @@ Les prestations accordées rétroactivement par l’assureur social peuvent en r
 
 <sup>2</sup> Des intérêts moratoires sont dus pour toute créance de prestations d’assurances sociales à l’échéance d’un délai de 24 mois à compter de la naissance du droit, mais au plus tôt douze mois à partir du moment où l’assuré fait valoir ce droit, pour autant qu’il se soit entièrement conformé à l’obligation de collaborer qui lui incombe.
 
-<sup>3</sup> Aucun intérêt moratoire n’est dû lorsque des assureurs étrangers sont à l’origine des retards.[^23]
+<sup>3</sup> Aucun intérêt moratoire n’est dû lorsque des assureurs étrangers sont à l’origine des retards.[^24]
 
 <sup>4</sup>
 
@@ -217,7 +222,7 @@ N’ont pas droit à des intérêts moratoires:
 
 - a. la personne ayant droit aux prestations ou ses héritiers, lorsque les prestations sont versées rétroactivement à des tiers;
 - b. les tiers qui ont consenti des avances ou provisoirement pris en charge des prestations au sens de l’art. 22, al. 2, et auxquels les prestations accordées rétroactivement ont été cédées;
-- c. les autres assurances sociales qui ont provisoirement pris en charge des prestations au sens de l’art. 70.[^24]
+- c. les autres assurances sociales qui ont provisoirement pris en charge des prestations au sens de l’art. 70.[^25]
 
 # Chapitre 4 Dispositions générales de procédure
 
@@ -235,9 +240,9 @@ N’ont pas droit à des intérêts moratoires:
 
 <sup>1</sup> Les assurés et les employeurs doivent collaborer gratuitement à l’exécution des différentes lois sur les assurances sociales.
 
-<sup>2</sup> Quiconque fait valoir son droit à des prestations doit fournir gratuitement tous les renseignements nécessaires pour établir ce droit, fixer les prestations dues et faire valoir les prétentions récursoires.[^25]
+<sup>2</sup> Quiconque fait valoir son droit à des prestations doit fournir gratuitement tous les renseignements nécessaires pour établir ce droit, fixer les prestations dues et faire valoir les prétentions récursoires.[^26]
 
-<sup>3</sup> Le requérant est tenu d’autoriser dans le cas d’espèce les personnes et institutions concernées, notamment les employeurs, les médecins, les assurances et les organes officiels, à fournir les renseignements nécessaires pour établir le droit aux prestations et faire valoir les prétentions récursoires.[^26] Ces personnes et institutions sont tenues de donner les renseignements requis.
+<sup>3</sup> Le requérant est tenu d’autoriser dans le cas d’espèce les personnes et institutions concernées, notamment les employeurs, les médecins, les assurances et les organes officiels, à fournir les renseignements nécessaires pour établir le droit aux prestations et faire valoir les prétentions récursoires.[^27] Ces personnes et institutions sont tenues de donner les renseignements requis.
 
 ###### Art. 29 Exercice du droit aux prestations
 
@@ -263,14 +268,16 @@ Tous les organes de mise en œuvre des assurances sociales ont l’obligation d�
 
 Les autorités administratives et judiciaires de la Confédération, des cantons, des districts, des circonscriptions et des communes fournissent gratuitement aux organes des assurances sociales, dans des cas particuliers et sur demande écrite et motivée, les données qui leur sont nécessaires pour:
 
-- a.[^27] fixer ou modifier des prestations, ou encore en réclamer la restitution;
+- a.[^28] fixer ou modifier des prestations, ou encore en réclamer la restitution;
 - b. prévenir des versements indus;
 - c. fixer et percevoir les cotisations;
 - d. faire valoir une prétention récursoire contre le tiers responsable.
 
 <sup>2</sup> Les organes des assurances sociales se prêtent mutuellement assistance aux mêmes conditions.
 
-<sup>3</sup> Les organismes visés à l’art. 75*a*se communiquent les données nécessaires pour accomplir les tâches qui leur sont assignées en vertu de l’annexe II de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^28] (accord sur la libre circulation des personnes) et d’autres traités internationaux en matière de sécurité sociale.[^29]
+<sup>2bis</sup> Si les organes d’une assurance sociale ou les autorités administratives et judiciaires de la Confédération, des cantons, des districts, des arrondissements ou des communes apprennent dans l’exercice de leurs fonctions qu’un assuré perçoit des prestations indues, ils peuvent en informer les organes des assurances sociales concernées ainsi que ceux des institutions de prévoyance touchées.[^29]
+
+<sup>3</sup> Les organismes visés à l’art. 75*a*se communiquent les données nécessaires pour accomplir les tâches qui leur sont assignées en vertu de l’annexe II de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^30] (accord sur la libre circulation des personnes) et d’autres traités internationaux en matière de sécurité sociale.[^31]
 
 ###### Art. 33 Obligation de garder le secret
 
@@ -312,9 +319,9 @@ Ont qualité de parties les personnes dont les droits ou obligations résultent 
 
 <sup>2</sup> S’il ne doit pas être communiqué aux parties, il commence à courir le lendemain de l’événement qui le déclenche.
 
-<sup>2bis</sup> Une communication qui n’est remise que contre la signature du destinataire ou d’un tiers habilité est réputée reçue au plus tard sept jours après la première tentative infructueuse de distribution.[^30]
+<sup>2bis</sup> Une communication qui n’est remise que contre la signature du destinataire ou d’un tiers habilité est réputée reçue au plus tard sept jours après la première tentative infructueuse de distribution.[^32]
 
-<sup>3</sup> Lorsque le délai échoit un samedi, un dimanche ou un jour férié selon le droit fédéral ou cantonal, son terme est reporté au premier jour ouvrable qui suit. Le droit cantonal déterminant est celui du canton où la partie ou son mandataire a son domicile ou son siège.[^31]
+<sup>3</sup> Lorsque le délai échoit un samedi, un dimanche ou un jour férié selon le droit fédéral ou cantonal, son terme est reporté au premier jour ouvrable qui suit. Le droit cantonal déterminant est celui du canton où la partie ou son mandataire a son domicile ou son siège.[^33]
 
 <sup>4</sup>
 
@@ -322,7 +329,7 @@ Les délais en jours ou en mois fixés par la loi ou par l’autorité ne couren
 
 - a. du 7<sup>e</sup> jour avant Pâques au 7<sup>e</sup> jour après Pâques inclusivement;
 - b. du 15 juillet au 15 août inclusivement;
-- c.[^32] du 18 décembre au 2 janvier inclusivement.
+- c.[^34] du 18 décembre au 2 janvier inclusivement.
 
 ###### Art. 39 Observation des délais
 
@@ -338,7 +345,7 @@ Les délais en jours ou en mois fixés par la loi ou par l’autorité ne couren
 
 <sup>3</sup> Le délai fixé par l’assureur peut être prolongé pour des motifs pertinents si la partie en fait la demande avant son expiration.
 
-###### Art. 41[^33] Restitution du délai
+###### Art. 41[^35] Restitution du délai
 
 Si le requérant ou son mandataire a été empêché, sans sa faute, d’agir dans le délai fixé, celui-ci est restitué pour autant que, dans les 30 jours à compter de celui où l’empêchement a cessé, le requérant ou son mandataire ait déposé une demande motivée de restitution et ait accompli l’acte omis.
 
@@ -350,11 +357,13 @@ Les parties ont le droit d’être entendues. Il n’est pas nécessaire de les 
 
 <sup>1</sup> L’assureur examine les demandes, prend d’office les mesures d’instruction nécessaires et recueille les renseignements dont il a besoin. Les renseignements donnés oralement doivent être consignés par écrit.
 
+<sup>1bis</sup> L’assureur détermine la nature et l’étendue de l’instruction nécessaire.[^36]
+
 <sup>2</sup> L’assuré doit se soumettre à des examens médicaux ou techniques si ceux-ci sont nécessaires à l’appréciation du cas et qu’ils peuvent être raisonnablement exigés.
 
-<sup>3</sup> Si l’assuré ou d’autres requérants refusent de manière inexcusable de se conformer à leur obligation de renseigner ou de collaborer à l’instruction, l’assureur peut se prononcer en l’état du dossier ou clore l’instruction et[^34] décider de ne pas entrer en matière. Il doit leur avoir adressé une mise en demeure écrite les avertissant des conséquences juridiques et leur impartissant un délai de réflexion convenable.
+<sup>3</sup> Si l’assuré ou d’autres requérants refusent de manière inexcusable de se conformer à leur obligation de renseigner ou de collaborer à l’instruction, l’assureur peut se prononcer en l’état du dossier ou clore l’instruction et[^37] décider de ne pas entrer en matière. Il doit leur avoir adressé une mise en demeure écrite les avertissant des conséquences juridiques et leur impartissant un délai de réflexion convenable.
 
-###### Art. 43a[^35] Observation
+###### Art. 43a[^38] Observation
 
 <sup>1</sup>
 
@@ -376,7 +385,7 @@ L’assuré ne peut être observé que dans les cas suivants:
 
 <sup>5</sup> Une observation peut avoir lieu sur 30 jours au maximum au cours d’une période de six mois à compter du premier jour d’observation. Cette période peut être prolongée de six mois au maximum si des motifs suffisants le justifient.
 
-<sup>6</sup> L’assureur peut confier l’observation à des spécialistes externes. Ces derniers sont soumis au devoir de garder le secret conformément à l’art. 33 et ont l’interdiction d’utiliser à d’autres fins les informations recueillies dans le cadre de leur mandat. L’assureur peut exploiter le matériel recueilli lors d’une observation réalisée par un autre assureur au sens de la présente loi ou d’un assureur au sens de la loi du 17 décembre 2004 sur la surveillance des assurances[^36] ou réalisée sur mandat de ceux-ci, pour autant que cette observation ait respecté les conditions prévues aux al. 1 à 5.
+<sup>6</sup> L’assureur peut confier l’observation à des spécialistes externes. Ces derniers sont soumis au devoir de garder le secret conformément à l’art. 33 et ont l’interdiction d’utiliser à d’autres fins les informations recueillies dans le cadre de leur mandat. L’assureur peut exploiter le matériel recueilli lors d’une observation réalisée par un autre assureur au sens de la présente loi ou d’un assureur au sens de la loi du 17 décembre 2004 sur la surveillance des assurances[^39] ou réalisée sur mandat de ceux-ci, pour autant que cette observation ait respecté les conditions prévues aux al. 1 à 5.
 
 <sup>7</sup> L’assureur informe la personne concernée du motif, de la nature et de la durée de l’observation, au plus tard avant de rendre la décision qui porte sur la prestation.
 
@@ -395,7 +404,7 @@ Le Conseil fédéral règle:
 - b. la conservation et la destruction du matériel recueilli;
 - c. les exigences à l’endroit des spécialistes chargés de l’observation.
 
-###### Art. 43b[^37] Observation: Autorisation du recours à des instruments techniques de localisation
+###### Art. 43b[^40] Observation: Autorisation du recours à des instruments techniques de localisation
 
 <sup>1</sup>
 
@@ -419,9 +428,33 @@ Le tribunal compétent est:
 - a. le tribunal cantonal des assurances du canton de domicile de l’assuré;
 - b. le Tribunal administratif fédéral pour les assurés domiciliés à l’étranger.
 
-###### Art. 44 Expertise
+###### Art. 44[^41] Expertise
 
-Si l’assureur doit recourir aux services d’un expert indépendant pour élucider les faits, il donne connaissance du nom de celui-ci aux parties. Celles-ci peuvent récuser l’expert pour des raisons pertinentes et présenter des contre-propositions.
+<sup>1</sup>
+
+Si l’assureur juge une expertise nécessaire dans le cadre de mesures d’instruction médicale, il en fixe le type selon les exigences requises; trois types sont possibles:
+
+- a. expertise monodisciplinaire;
+- b. expertise bidisciplinaire;
+- c. expertise pluridisciplinaire.
+
+<sup>2</sup> Si l’assureur doit recourir aux services d’un ou de plusieurs experts indépendants pour élucider les faits dans le cadre d’une expertise, il communique leur nom aux parties. Les parties peuvent récuser les experts pour les motifs indiqués à l’art. 36, al. 1, et présenter des contre-propositions dans un délai de dix jours.
+
+<sup>3</sup> Lorsqu’il communique le nom des experts, l’assureur soumet aussi aux parties les questions qu’il entend poser aux experts et leur signale qu’elles ont la possibilité de remettre par écrit des questions supplémentaires dans le même délai. L’assureur décide en dernier ressort des questions qui sont posées aux experts.
+
+<sup>4</sup> Si, malgré la demande de récusation, l’assureur maintient son choix du ou des experts pressentis, il en avise les parties par une décision incidente.
+
+<sup>5</sup> Les disciplines médicales sont déterminées à titre définitif par l’assureur pour les expertises visées à l’al. 1, let. a et b, et par le centre d’expertises pour les expertises visées à l’al. 1, let. c.
+
+<sup>6</sup> Sauf avis contraire de l’assuré, les entretiens entre l’assuré et l’expert font l’objet d’enregistrements sonores, lesquels sont conservés dans le dossier de l’assureur.
+
+<sup>7</sup>
+
+Le Conseil fédéral:
+
+- a. peut régler la nature de l’attribution du mandat à un centre d’expertises, pour les expertises visées à l’al. 1;
+- b. édicte des critères pour l’admission des experts médicaux et des experts en neuropsychologie, pour les expertises visées à l’al. 1;
+- c. crée une commission réunissant des représentants des différentes assurances sociales, des centres d’expertises, des médecins, des neuropsychologues, des milieux scientifiques, ainsi que des organisations d’aide aux patients et aux personnes en situation de handicap qui veille au contrôle de l’accréditation, du processus, et du résultat des expertises médicales. Elle émet des recommandations publiques.
 
 ###### Art. 45 Frais de l’instruction
 
@@ -431,7 +464,7 @@ Si l’assureur doit recourir aux services d’un expert indépendant pour éluc
 
 <sup>3</sup> Les frais peuvent être mis à la charge de la partie qui empêche ou entrave l’instruction de manière inexcusable après sommation et indication des conséquences.
 
-<sup>4</sup> Si l’assuré a obtenu ou a tenté d’obtenir une prestation en fournissant sciemment des indications fausses ou d’une autre manière illicite, l’assureur peut mettre à la charge de l’assuré les frais supplémentaires que lui a occasionnés le recours à des spécialistes chargés d’effectuer des observations pour lutter contre la perception indue de prestations.[^38]
+<sup>4</sup> Si l’assuré a obtenu ou a tenté d’obtenir une prestation en fournissant sciemment des indications fausses ou d’une autre manière illicite, l’assureur peut mettre à la charge de l’assuré les frais supplémentaires que lui a occasionnés le recours à des spécialistes chargés d’effectuer des observations pour lutter contre la perception indue de prestations.[^42]
 
 ###### Art. 46 Gestion des documents
 
@@ -464,7 +497,7 @@ Une pièce dont la consultation a été refusée à une partie ne peut être uti
 
 <sup>4</sup> L’assureur qui rend une décision touchant l’obligation d’un autre assureur d’allouer des prestations est tenu de lui en communiquer un exemplaire. Cet autre assureur dispose des mêmes voies de droit que l’assuré.
 
-<sup>5</sup> Dans sa décision, l’assureur peut priver toute opposition ou tout recours de l’effet suspensif, même si cette décision porte sur une prestation en espèces. Les décisions ordonnant la restitution de prestations versées indûment sont exceptées.[^39]
+<sup>5</sup> Dans sa décision, l’assureur peut priver toute opposition ou tout recours de l’effet suspensif, même si cette décision porte sur une prestation en espèces. Les décisions ordonnant la restitution de prestations versées indûment sont exceptées.[^43]
 
 ###### Art. 50 Transaction
 
@@ -488,9 +521,9 @@ Une pièce dont la consultation a été refusée à une partie ne peut être uti
 
 <sup>3</sup> La procédure d’opposition est gratuite. En règle générale, il ne peut être alloué de dépens.
 
-<sup>4</sup> Dans sa décision sur opposition, l’assureur peut priver tout recours de l’effet suspensif, même si cette décision porte sur une prestation en espèces. Les décisions sur opposition ordonnant la restitution de prestations versées indûment sont exceptées.[^40]
+<sup>4</sup> Dans sa décision sur opposition, l’assureur peut priver tout recours de l’effet suspensif, même si cette décision porte sur une prestation en espèces. Les décisions sur opposition ordonnant la restitution de prestations versées indûment sont exceptées.[^44]
 
-###### Art. 52a[^41] Suspension à titre provisionnel des prestations
+###### Art. 52a[^45] Suspension à titre provisionnel des prestations
 
 L’assureur peut suspendre à titre provisionnel le versement de prestations si l’assuré a manqué à son obligation de l’aviser dans les cas visés à l’art. 31, al. 1, s’il n’a pas présenté dans les délais le certificat de vie ou d’état civil demandé, ou si l’assureur a de sérieuses raisons de penser que l’assuré perçoit une prestation à laquelle il n’a pas droit.
 
@@ -512,13 +545,13 @@ Les décisions et les décisions sur opposition sont exécutoires lorsque:
 - b. l’opposition ou le recours n’a pas d’effet suspensif;
 - c. l’effet suspensif attribué à une opposition ou à un recours a été retiré.
 
-<sup>2</sup> Les décisions et les décisions sur opposition exécutoires qui portent condamnation à payer une somme d’argent ou à fournir des sûretés sont assimilées aux jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^42].
+<sup>2</sup> Les décisions et les décisions sur opposition exécutoires qui portent condamnation à payer une somme d’argent ou à fournir des sûretés sont assimilées aux jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^46].
 
 ###### Art. 55 Règles particulières de procédure
 
-<sup>1</sup> Les points de procédure qui ne sont pas réglés de manière exhaustive aux art. 27 à 54 de la présente loi ou par les dispositions des lois spéciales sont régis par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^43].
+<sup>1</sup> Les points de procédure qui ne sont pas réglés de manière exhaustive aux art. 27 à 54 de la présente loi ou par les dispositions des lois spéciales sont régis par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^47].
 
-<sup>1bis</sup> Le Conseil fédéral peut déclarer applicables aux procédures régies par la présente loi les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative relatives à la communication électronique avec les autorités.[^44]
+<sup>1bis</sup> Le Conseil fédéral peut déclarer applicables aux procédures régies par la présente loi les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative relatives à la communication électronique avec les autorités.[^48]
 
 <sup>2</sup> La procédure devant une autorité fédérale est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative, sauf lorsqu’il s’agit de prestations, créances et injonctions relevant du droit des assurances sociales.
 
@@ -554,22 +587,22 @@ Quiconque est touché par la décision ou la décision sur opposition et a un in
 
 ###### Art. 61 Procédure
 
-Sous réserve de l’art. 1, al. 3, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^45], la procédure devant le tribunal cantonal des assurances est réglée par le droit cantonal. Elle doit satisfaire aux exigences suivantes:
+Sous réserve de l’art. 1, al. 3, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^49], la procédure devant le tribunal cantonal des assurances est réglée par le droit cantonal. Elle doit satisfaire aux exigences suivantes:
 
-- a.[^46] elle doit être simple, rapide et en règle générale publique;
+- a.[^50] elle doit être simple, rapide et en règle générale publique;
 - b. l’acte de recours doit contenir un exposé succinct des faits et des motifs invoqués, ainsi que les conclusions; si l’acte n’est pas conforme à ces règles, le tribunal impartit un délai convenable au recourant pour combler les lacunes, en l’avertissant qu’en cas d’inobservation le recours sera écarté;
 - c. le tribunal établit avec la collaboration des parties les faits déterminants pour la solution du litige; il administre les preuves nécessaires et les apprécie librement;
 - d. le tribunal n’est pas lié par les conclusions des parties; il peut réformer, au détriment du recourant, la décision attaquée ou accorder plus que le recourant n’avait demandé; il doit cependant donner aux parties l’occasion de se prononcer ou de retirer le recours;
 - e. si les circonstances le justifient, les parties peuvent être convoquées aux débats;
 - f. le droit de se faire assister par un conseil doit être garanti; lorsque les circonstances le justifient, l’assistance judiciaire gratuite est accordée au recourant;
-- f<sup>bis</sup>.[^47] pour les litiges en matière de prestations, la procédure est soumise à des frais judiciaires si la loi spéciale le prévoit; si la loi spéciale ne prévoit pas de frais judiciaires pour de tels litiges, le tribunal peut en mettre à la charge de la partie qui agit de manière téméraire ou fait preuve de légèreté;
+- f<sup>bis</sup>.[^51] pour les litiges en matière de prestations, la procédure est soumise à des frais judiciaires si la loi spéciale le prévoit; si la loi spéciale ne prévoit pas de frais judiciaires pour de tels litiges, le tribunal peut en mettre à la charge de la partie qui agit de manière téméraire ou fait preuve de légèreté;
 - g. le recourant qui obtient gain de cause a droit au remboursement de ses frais et dépens dans la mesure fixée par le tribunal; leur montant est déterminé sans égard à la valeur litigieuse d’après l’importance et la complexité du litige;
 - h. les jugements contiennent les motifs retenus, l’indication des voies de recours ainsi que les noms des membres du tribunal et sont notifiés par écrit;
 - i. les jugements sont soumis à révision si des faits ou des moyens de preuve nouveaux sont découverts ou si un crime ou un délit a influencé le jugement.
 
-###### Art. 62[^48] Tribunal fédéral
+###### Art. 62[^52] Tribunal fédéral
 
-<sup>1</sup> Les jugements rendus par les tribunaux cantonaux des assurances peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^49].
+<sup>1</sup> Les jugements rendus par les tribunaux cantonaux des assurances peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^53].
 
 <sup>1bis</sup> Le Conseil fédéral règle la qualité pour recourir devant le Tribunal fédéral des organes d’exécution des assurances sociales.
 
@@ -622,7 +655,7 @@ Les rentes et indemnités en capital sont, selon les dispositions de la loi spé
 
 - a. l’AVS ou l’AI;
 - b. l’assurance militaire ou l’assurance-accidents;
-- c. la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^50].
+- c. la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^54].
 
 <sup>3</sup>
 
@@ -635,7 +668,7 @@ Les allocations pour impotents sont, selon les dispositions de la loi spéciale 
 
 <sup>1</sup> Lorsque le bénéficiaire d’indemnités journalières ou d’une rente séjourne aux frais de l’assurance sociale dans un établissement hospitalier, l’assureur social tenu de prendre en charge le traitement peut, compte tenu des charges familiales de l’assuré, déduire un montant fixe pour les frais de pension dans l’établissement hospitalier. Cette déduction peut être opérée sur l’indemnité journalière ou sur la rente.
 
-<sup>2</sup> Si le bénéficiaire d’une allocation pour impotent séjourne dans un établissement hospitalier aux frais de l’assurance sociale, le droit à l’allocation est supprimé pour chaque mois civil entier passé dans l’établissement.[^51]
+<sup>2</sup> Si le bénéficiaire d’une allocation pour impotent séjourne dans un établissement hospitalier aux frais de l’assurance sociale, le droit à l’allocation est supprimé pour chaque mois civil entier passé dans l’établissement.[^55]
 
 ###### Art. 68 Indemnités journalières et rentes
 
@@ -658,9 +691,9 @@ Sous réserve de surindemnisation, les indemnités journalières et les rentes d
 Sont tenues de prendre provisoirement le cas à leur charge:
 
 - a. l’assurance-maladie, pour les prestations en nature et les indemnités journalières dont la prise en charge par l’assurance-maladie, l’assurance-accidents, l’assurance militaire ou l’AI est contestée;
-- b.[^52] l’assurance-chômage, pour les prestations dont la prise en charge par l’assurance-chômage, l’assurance-maladie, l’assurance-accidents, l’assurance militaire ou l’AI est contestée;
+- b.[^56] l’assurance-chômage, pour les prestations dont la prise en charge par l’assurance-chômage, l’assurance-maladie, l’assurance-accidents, l’assurance militaire ou l’AI est contestée;
 - c. l’assurance-accidents, pour les prestations dont la prise en charge par l’assurance-accidents ou l’assurance militaire est contestée;
-- d. la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la LPP[^53], pour les rentes dont la prise en charge par l’assurance-accidents ou l’assurance militaire ou par la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la LPP est contestée.
+- d. la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la LPP[^57], pour les rentes dont la prise en charge par l’assurance-accidents ou l’assurance militaire ou par la prévoyance professionnelle vieillesse, survivants et invalidité au sens de la LPP est contestée.
 
 <sup>3</sup> L’ayant droit adresse sa demande aux institutions d’assurances sociales entrant en ligne de compte.
 
@@ -676,7 +709,7 @@ L’assureur tenu de prendre provisoirement le cas à sa charge alloue les prest
 
 <sup>2</sup> Lorsqu’il y a plusieurs responsables, ceux-ci répondent solidairement à l’égard de l’assureur.
 
-<sup>3</sup> Les délais de prescription applicables aux droits de la personne lésée sont également applicables aux droits qui ont passé à l’assureur. Pour les prétentions récursoires de l’assureur, les délais relatifs ne commencent toutefois pas à courir avant que celui-ci ait eu connaissance des prestations qu’il doit allouer ainsi que du responsable.[^54]
+<sup>3</sup> Les délais de prescription applicables aux droits de la personne lésée sont également applicables aux droits qui ont passé à l’assureur. Pour les prétentions récursoires de l’assureur, les délais relatifs ne commencent toutefois pas à courir avant que celui-ci ait eu connaissance des prestations qu’il doit allouer ainsi que du responsable.[^58]
 
 <sup>4</sup> Lorsque la personne lésée dispose d’un droit direct contre l’assureur en responsabilité civile, ce droit passe également à l’assureur subrogé. Les exceptions fondées sur le contrat d’assurance qui ne peuvent pas être opposées à la personne lésée ne peuvent non plus l’être aux prétentions récursoires de l’assureur.
 
@@ -686,7 +719,7 @@ L’assureur tenu de prendre provisoirement le cas à sa charge alloue les prest
 
 <sup>1</sup> L’assureur n’est subrogé aux droits de l’assuré et de ses survivants que dans la mesure où les prestations qu’il alloue, jointes à la réparation due pour la même période par le tiers responsable, excèdent le dommage causé par celui-ci.
 
-<sup>2</sup> Toutefois, si l’assureur a réduit ses prestations au sens de l’art. 21, al. 1, 2 ou 4, les droits de l’assuré ou de ses survivants passent à l’assureur dans la mesure où les prestations non réduites, jointes à la réparation due pour la même période par le tiers, excèdent le montant du dommage.[^55]
+<sup>2</sup> Toutefois, si l’assureur a réduit ses prestations au sens de l’art. 21, al. 1, 2 ou 4, les droits de l’assuré ou de ses survivants passent à l’assureur dans la mesure où les prestations non réduites, jointes à la réparation due pour la même période par le tiers, excèdent le montant du dommage.[^59]
 
 <sup>3</sup> Les droits qui ne passent pas à l’assureur restent acquis à l’assuré ou à ses survivants. Si seule une partie de l’indemnité due par le tiers responsable peut être récupérée, l’assuré ou ses survivants ont un droit préférentiel sur cette partie.
 
@@ -700,12 +733,12 @@ Sont notamment des prestations de même nature:
 
 - a. le remboursement des frais de traitement et de réadaptation par l’assureur et par le tiers responsable;
 - b. l’indemnité journalière et l’indemnisation pour l’incapacité de travail;
-- c.[^56] les rentes d’invalidité ou les rentes de vieillesse allouées à leur place, l’indemnisation pour incapacité de gain et l’indemnisation pour dommage de rente;
-- d.[^57] les prestations pour impotence, la contribution d’assistance et le remboursement des frais liés aux soins et des autres frais dus à l’impotence;
+- c.[^60] les rentes d’invalidité ou les rentes de vieillesse allouées à leur place, l’indemnisation pour incapacité de gain et l’indemnisation pour dommage de rente;
+- d.[^61] les prestations pour impotence, la contribution d’assistance et le remboursement des frais liés aux soins et des autres frais dus à l’impotence;
 - e. l’indemnité pour atteinte à l’intégrité et l’indemnité à titre de réparation morale;
 - f. les rentes de survivants et les indemnités pour perte de soutien;
 - g. les frais funéraires et les autres frais liés au décès;
-- h.[^58] les frais engagés pour l’instruction et l’évaluation du dommage.
+- h.[^62] les frais engagés pour l’instruction et l’évaluation du dommage.
 
 ###### Art. 75 Limitation du droit de recours
 
@@ -713,13 +746,13 @@ Sont notamment des prestations de même nature:
 
 <sup>2</sup> Si les prétentions récursoires découlent d’un accident professionnel, la même limitation est applicable à l’employeur de l’assuré, aux membres de sa famille et aux travailleurs de son entreprise.
 
-<sup>3</sup> Il n’y a pas de limitation du droit de recours de l’assureur dans la mesure où la personne contre laquelle le recours est formé est couverte par une assurance responsabilité civile obligatoire.[^59]
+<sup>3</sup> Il n’y a pas de limitation du droit de recours de l’assureur dans la mesure où la personne contre laquelle le recours est formé est couverte par une assurance responsabilité civile obligatoire.[^63]
 
-# Chapitre 5a[^60] Exécution de traités internationaux en matière de sécurité sociale
+# Chapitre 5a[^64] Exécution de traités internationaux en matière de sécurité sociale
 
 ###### Art. 75a Organismes responsables
 
-Le Conseil fédéral désigne les organismes chargés d’accomplir les tâches assignées aux diverses assurances sociales, notamment en qualité d’autorité compétente, d’organisme de liaison ou d’institution compétente, en vertu des actes pertinents dans la version qui lie la Suisse de l’annexe II de l’accord sur la libre circulation des personnes[^61] et en vertu d’autres traités internationaux en matière de sécurité sociale.
+Le Conseil fédéral désigne les organismes chargés d’accomplir les tâches assignées aux diverses assurances sociales, notamment en qualité d’autorité compétente, d’organisme de liaison ou d’institution compétente, en vertu des actes pertinents dans la version qui lie la Suisse de l’annexe II de l’accord sur la libre circulation des personnes[^65] et en vertu d’autres traités internationaux en matière de sécurité sociale.
 
 ###### Art. 75b Infrastructure pour l’exécution
 
@@ -731,7 +764,7 @@ Le Conseil fédéral désigne les organismes chargés d’accomplir les tâches 
 
 <sup>1</sup> Les services de la Confédération visés à l’art. 75*b* perçoivent auprès des institutions compétentes visées à l’art. 75*a* des émoluments pour le raccordement à l’infrastructure destinée à l’échange électronique des données avec l’étranger et l’utilisation de celle-ci.
 
-<sup>2</sup> Le Conseil fédéral fixe les émoluments conformément à l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^62]. Il consulte au préalable les organismes concernés. Il tient compte de l’étendue de l’utilisation de l’infrastructure lors du calcul des émoluments.
+<sup>2</sup> Le Conseil fédéral fixe les émoluments conformément à l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^66]. Il consulte au préalable les organismes concernés. Il tient compte de l’étendue de l’utilisation de l’infrastructure lors du calcul des émoluments.
 
 # Chapitre 6 Dispositions diverses
 
@@ -751,19 +784,19 @@ Les assureurs sociaux sont tenus de fournir aux autorités de surveillance tous 
 
 <sup>2</sup> L’autorité compétente rend une décision sur les demandes en réparation.
 
-<sup>3</sup> La responsabilité subsidiaire de la Confédération pour les institutions indépendantes de l’administration ordinaire de la Confédération est régie par l’art. 19 de la loi du 14 mars 1958 sur la responsabilité[^63].
+<sup>3</sup> La responsabilité subsidiaire de la Confédération pour les institutions indépendantes de l’administration ordinaire de la Confédération est régie par l’art. 19 de la loi du 14 mars 1958 sur la responsabilité[^67].
 
 <sup>4</sup> Les dispositions de la présente loi s’appliquent à la procédure prévue aux al. 1 et 3. Il n’y a pas de procédure d’opposition. Les art. 3 à 9, 11, 12, 20, al. 1, 21 et 23 de la loi du 14 mars 1958 sur la responsabilité sont applicables par analogie.
 
-<sup>5</sup> Les personnes agissant en tant qu’organes ou agents d’un assureur, d’un organe de révision ou de contrôle ou auxquelles sont confiées des tâches dans le cadre des lois spéciales, sont soumises à la même responsabilité pénale que les membres des autorités et les fonctionnaires, selon les dispositions du code pénal[^64].
+<sup>5</sup> Les personnes agissant en tant qu’organes ou agents d’un assureur, d’un organe de révision ou de contrôle ou auxquelles sont confiées des tâches dans le cadre des lois spéciales, sont soumises à la même responsabilité pénale que les membres des autorités et les fonctionnaires, selon les dispositions du code pénal[^68].
 
 ###### Art. 79 Dispositions pénales
 
-<sup>1</sup> La partie générale du CP[^65] ainsi que l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^66] sont applicables.[^67]
+<sup>1</sup> La partie générale du CP[^69] ainsi que l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^70] sont applicables.[^71]
 
 <sup>2</sup> La poursuite pénale incombe aux cantons.
 
-<sup>3</sup> En cas de procédure pénale pour violation de l’art. 148*a* CP ou de l’art. 87 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^68], l’assureur peut exercer les droits d’une partie plaignante.[^69]
+<sup>3</sup> En cas de procédure pénale pour violation de l’art. 148*a* CP ou de l’art. 87 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^72], l’assureur peut exercer les droits d’une partie plaignante.[^73]
 
 ###### Art. 80 Exonération fiscale des assureurs
 
@@ -781,9 +814,9 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>1</sup> Les dispositions matérielles de la présente loi ne sont pas applicables aux prestations en cours et aux créances fixées avant son entrée en vigueur. Sur demande, les rentes d’invalidité ou de survivants réduites ou refusées en raison d’une faute de l’assuré seront cependant réexaminées et, si nécessaire, fixées à nouveau conformément à l’art. 21, al. 1 et 2, au plus tôt à compter de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> ...[^70]
+<sup>2</sup> …[^74]
 
-###### Art. 82a[^71] Disposition transitoire de la modification du 21 juin 2019
+###### Art. 82a[^75] Disposition transitoire de la modification du 21 juin 2019
 
 Les recours pendants devant le tribunal de première instance à l’entrée en vigueur de la modification du 21 juin 2019 sont régis par l’ancien droit.
 
@@ -801,13 +834,13 @@ Les recours pendants devant le tribunal de première instance à l’entrée en 
 
 <sup>3</sup> L’art. 83, al. 2, entre en vigueur, en l’absence de référendum, le premier jour du deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le jour de l’acceptation de la présente loi par le peuple.
 
-Date de l’entrée en vigueur:[^72] 1<sup>er</sup> janvier 2003 <br>Art. 83, al. 2: 1<sup>er</sup> mars 2001
+Date de l’entrée en vigueur:[^76] 1<sup>er</sup> janvier 2003 <br>Art. 83, al. 2: 1<sup>er</sup> mars 2001
 
 Annexe
 
 # Modification du droit en vigueur
 
-...[^73]
+…[^77]
 
 [^1]: RS 101
 [^2]: FF 1991 II 181
@@ -827,58 +860,62 @@ Annexe
 [^16]: RS 210
 [^17]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^18]: Introduit par l’annexe ch. 28 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^19]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^20]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^21]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^23]: Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+[^19]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^20]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^22]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
 [^24]: Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^25]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^25]: Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 [^26]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^27]: Erratum de la CdR de l’Ass. féd. du 3 nov. 2021, publié le 10 nov. 2021, ne concerne que le texte italien (RO 2021 658).
-[^28]: RS 0.142.112.681
-[^29]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^30]: Introduit par l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^31]: Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^32]: Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^28]: Erratum de la CdR de l’Ass. féd. du 3 nov. 2021, publié le 10 nov. 2021, ne concerne que le texte italien (RO 2021 658).
+[^29]: Introduit par l’annexe ch. 1 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^30]: RS 0.142.112.681
+[^31]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^32]: Introduit par l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 [^33]: Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^34]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^35]: Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
-[^36]: RS 961.01
-[^37]: Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
-[^38]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^39]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^40]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^41]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^42]: RS 281.1
-[^43]: RS 172.021
-[^44]: Introduit par l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^45]: RS 172.021
-[^46]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^47]: Introduite par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^48]: Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^49]: RS 173.110
-[^50]: RS 831.40
-[^51]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^52]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^53]: RS 831.40
-[^54]: Nouvelle teneur de la phrase selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^34]: Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^35]: Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^36]: Introduit par l’annexe ch. 1 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^37]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^38]: Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
+[^39]: RS 961.01
+[^40]: Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
+[^41]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^42]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^43]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^44]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^45]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^46]: RS 281.1
+[^47]: RS 172.021
+[^48]: Introduit par l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^49]: RS 172.021
+[^50]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^51]: Introduite par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^52]: Nouvelle teneur selon l’annexe ch. 106 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^53]: RS 173.110
+[^54]: RS 831.40
+[^55]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 [^56]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^57]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2011 (6e révision AI, premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-[^58]: Introduite par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^59]: Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^60]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^61]: RS 0.142.112.681
-[^62]: RS 172.010
-[^63]: RS 170.32
-[^64]: RS 311.0
-[^65]: RS 311.0
-[^66]: RS 313.0
-[^67]: Nouvelle teneur selon le ch. II 28 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^68]: RS 831.10
-[^69]: Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
-[^70]: Abrogé par le ch. II 38 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^71]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597). Erratum de la CdR de l’Ass.féd. du 19 mai 2021, publié le 18 juin 2021 (RO 2021 358).
-[^72]: ACF du 11 sept. 2002
-[^73]: Les mod. peuvent être consultées au RO 2002 3371 3453 3472 3475.
+[^57]: RS 831.40
+[^58]: Nouvelle teneur de la phrase selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^60]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^61]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2011 (6e révision AI, premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+[^62]: Introduite par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^63]: Introduit par l’annexe ch. 2 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+[^64]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^65]: RS 0.142.112.681
+[^66]: RS 172.010
+[^67]: RS 170.32
+[^68]: RS 311.0
+[^69]: RS 311.0
+[^70]: RS 313.0
+[^71]: Nouvelle teneur selon le ch. II 28 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^72]: RS 831.10
+[^73]: Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
+[^74]: Abrogé par le ch. II 38 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^75]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597). Erratum de la CdR de l’Ass. féd. du 19 mai 2021, publié le 18 juin 2021 (RO 2021 358).
+[^76]: ACF du 11 sept. 2002
+[^77]: Les mod. peuvent être consultées au RO 2002 3371 3453 3472 3475.
