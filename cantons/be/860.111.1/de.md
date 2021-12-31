@@ -3,332 +3,229 @@ jurisdiction: "BE"
 number: "860.111.1"
 title: "Direktionsverordnung über die Bemessung von situationsbedingten Leistungen"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/133869/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23899"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über die Bemessung von situationsbedingten Leistungen (SILDV)
 
-860.111.1
-
-Direktionsverordnung
-über die Bemessung von situationsbedingten Leistungen (SILDV)
-vom 28.08.2015 (Stand 01.05.2016)
+vom 28.08.2015 (Stand 01.01.2022)
 
 Der Gesundheits- und Fürsorgedirektor des Kantons Bern,
-gestützt auf Artikel 8i Absatz 4 der Verordnung vom 24. Oktober 2001 über die
-öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV) 1),
+
+gestützt auf Artikel 8i Absatz 4 der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV) [^1],
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Gegenstand
-1
-Diese Direktionsverordnung regelt den Maximalbetrag bestimmter situationsbedingter Leistungen im Rahmen der individuellen Sozialhilfe.
-Art. 2
-Umfang der Kostenübernahme
-1
-Die Kosten von situationsbedingten Leistungen werden innerhalb der Maximalbeträge dieser Verordnung grundsätzlich im Umfang des mit Quittung belegten Betrages übernommen.
+# 1 Allgemeines
 
-2 Unterbringungskosten
-Art. 3
-Voraussetzungen für Kostenübernahme
-1
-Der Maximalbetrag für Unterbringungskosten wird ausgerichtet, wenn die Unterbringung
-a
-b
-c
-d
+###### Art. 1 Gegenstand
 
-1)
+<sup>1</sup> Diese Direktionsverordnung regelt den Maximalbetrag bestimmter situationsbedingter Leistungen im Rahmen der individuellen Sozialhilfe.
 
-einvernehmlich und dauerhaft ist,
-unabdingbar für das Wohl des oder der bedürftigen Minderjährigen ist,
-die Erziehung, die Unterstützung und die Betreuung von Minderjährigen
-anstelle ihrer gesetzlichen Vertreter bezweckt und
-in einer Institution mit einer Betriebsbewilligung der zuständigen Behörde
-oder in einer Pflegefamilie mit einer Bewilligung gemäss der eidgenössischen Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)2) erfolgt.
+###### Art. 2 Umfang der Kostenübernahme
 
-BSG 860.111
-SR 211.222.338
-* Änderungstabellen am Schluss des Erlasses
-15-58
-2)
+<sup>1</sup> Die Kosten von situationsbedingten Leistungen werden innerhalb der Maximalbeträge dieser Verordnung grundsätzlich im Umfang des mit Quittung belegten Betrages übernommen.
 
-860.111.1
+# 2 Unterbringungskosten
 
-2
+## 2.1 Grundlagen \*
 
-Art. 4
-Maximalbetrag
-1
-Pro Tag, den die Minderjährigen in der Institution oder der Pflegefamilie verbringen, werden grundsätzlich unabhängig von der Unterbringungsart Unterbringungskosten bis maximal 300 Franken übernommen.
-2
+###### Art. 2a \*
 
-Bei einer kurzfristigen Abwesenheit des oder der Minderjährigen wird derjenige Betrag bezahlt, der im Zeitpunkt der Unterbringung zwischen Sozialdienst
-und Institution oder Pflegefamilie für solche Abwesenheiten vereinbart wurde.
-Art. 5
-Gedeckte Aufwände
-1
-Die Unterbringungskosten umfassen den Pflege- und Betreuungsaufwand
-des oder der Minderjährigen durch die Institution oder die Pflegefamilie (Art. 6)
-sowie den Sachaufwand (Art. 7).
-2
+<sup>1</sup> Im Falle einer einvernehmlichen Unterbringung einer oder eines bedürftigen Minderjährigen in einer Institution oder Pflegefamilie richtet sich die Zuständigkeit der Kostenübernahme oder Vorfinanzierung der Unterbringungskosten
 
-Nebenkosten (Art. 8) sind nicht Bestandteil der Unterbringungskosten.
+- a nach den Bestimmungen des Gesetzes vom 3. Dezember 2020 über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf (KFSG)[^2], sofern die Unterbringung von einem Sozialdienst vermittelt worden ist, oder
+- b nach den nachfolgenden Bestimmungen, sofern die Unterbringung von einer gestützt auf Artikel 10 Absatz 1 des Gesetzes vom 3. Dezember 2019 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)[^3] beauftragten Trägerschaft vermittelt worden ist.
 
-Art. 6
-Pflege- und Betreuungsaufwand
-1
-Als Pflege- und Betreuungsaufwand gelten sämtliche Kosten, welche direkt
-durch die Pflege, die Erziehung und die Betreuung entstehen.
-2
+<sup>2</sup> Nebenkosten (Art. 8) sind nicht Bestandteil der Unterbringungskosten.
 
-Nicht Bestandteil der Pflege- und Betreuungskosten bilden insbesondere
-Kosten für
-a
-b
+## 2.2 Kostenübernahme in der Flüchtlingssozialhilfe \*
 
-die Vermittlung eines Platzes in einer Pflegefamilie und
-den schulischen Unterricht anstelle des Besuchs einer öffentlichen Volksschule.
+###### Art. 3 Voraussetzungen für Kostenübernahme
 
-Art. 7
-Sachaufwand
-1
-Zum Sachaufwand gehören Kosten für
-a
-b
-c
+<sup>1</sup> Die Maximalbeträge für Unterbringungskosten werden ausgerichtet, wenn die von einer Trägerschaft gemäss Artikel 10 Absatz 1 SAFG vermittelte Unterbringung \*
 
-Ernährung,
-Unterkunft,
-gemeinsame Freizeitaktivitäten der Institution oder der Pflegefamilie sowie insbesondere Auslagen für Sportgeräte, Spiele, Bücher, Zeitschriften
-und Bastelmaterial.
+- a \* einvernehmlich ist,
+- b \* unabdingbar für das Wohl der oder des bedürftigen Minderjährigen ist,
+- c \* die Erziehung, die Unterstützung und die Betreuung von Minderjährigen anstelle ihrer gesetzlichen Vertreter bezweckt,
+- d \* in einer Institution mit einer Betriebsbewilligung der zuständigen Behörde oder in einer Pflegefamilie mit einer Bewilligung gemäss der eidgenössischen Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)[^4] erfolgt und
+- e \* bei Familienpflege ein schriftlicher Pflegevertrag zwischen den Pflegeeltern und der gesetzlichen Vertretung des Pflegekindes abgeschlossen wurde, der insbesondere regelt:
+  - 1 den Zeitpunkt des Beginns des Pflegekinderverhältnisses.
+  - 2 das Pflegegeld (Abgeltung für Betreuung, Unterkunft und Verpflegung).
+  - 3 die Auslagen, die nicht durch das Pflegegeld abgegolten werden (Nebenkosten).
 
-Art. 8
-Nebenkosten
-1
-Als Nebenkosten gelten insbesondere folgende Aufwände:
-a
-b
-c
-d
+###### Art. 4 Maximalbeträge \*
 
-medizinische Grundversorgung,
-Bekleidung und Schuhe,
-Verkehrsauslagen für Schulweg, Ausbildung oder Arbeit,
-individuelle Freizeitaktivitäten,
+<sup>1</sup> Pro Tag, den die Minderjährigen in der Pflegefamilie verbringen, werden Unterbringungskosten im Umfang des vereinbarten Pflegegeldes übernommen, höchstens aber bis zu den Maximalbeträgen gemäss Artikel 26 bis 28 der Verordnung vom 30. Juni 2021 über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf (KFSV)[^5]. \*
 
-3
-e
-f
+<sup>1a</sup> Wird die Unterbringung von einer Institution erbracht, die einen Leistungsvertrag oder eine Leistungsvereinbarung gemäss Artikel 15 KFSG abgeschlossen hat, richtet sich die Kostenübernahme nach der gemäss Artikel 13 und 14 KFSV vertraglich festgelegten monatlichen Pauschale und dem Tagestarif pro betreutem Kind. \*
 
-860.111.1
-Taschengeld,
-weitere Nebenkosten, die bei Bedarf anfallen.
+<sup>1b</sup> Wird die Unterbringung in einer Institution ohne Leistungsvertrag gemäss Artikel 15 KFSG erbracht, werden grundsätzlich Unterbringungskosten bis maximal 300 Franken pro Tag übernommen. \*
 
-Art. 9
-Schulbildung
-1
-Schulkosten für Minderjährige, die dem Unterricht in der öffentlichen Volksschule nicht folgen können, nach Artikel 18 des Volksschulgesetzes vom 19.
-März 1992 (Volksschulgesetz, VSG)1) ausgeschult sind und deren Schulkosten
-gemäss der Verordnung vom 8. Mai 2013 über die sonderpädagogischen
-Massnahmen (Sonderpädagogikverordnung, SPMV)2) nicht übernommen werden, werden bis zum Maximalbetrag von 150 Franken pro Schultag übernommen.
+<sup>2</sup> Bei Unterbringungen gemäss Absatz 1b wird bei einer kurzfristigen Abwesenheit der oder des Minderjährigen derjenige Betrag bezahlt, der im Zeitpunkt der Unterbringung zwischen Trägerschaft gemäss Artikel 10 Absatz 1 SAFG und Institution für solche Abwesenheiten vereinbart worden ist. \*
 
-3 Weitere situationsbedingte Leistungen mit Maximalbetrag
-Art. 10
-Transportkosten
-1
-Eine bedürftige Person hat ihren Umzug inkl. Transport, Entsorgung und Reinigung grundsätzlich selbstständig durchzuführen.
-2
+###### Art. 5–7 \*…
 
-Es werden Mietkosten für einen Personenwagen oder Kleinlaster inkl. Versicherung und Benzin für einen Umzug innerhalb des Kantons Bern bis zum
-Maximalbetrag von 250 Franken übernommen.
-3
+## 2.3 Nebenkosten \*
 
-Bei einem Wegzug aus dem Kanton Bern kann der Maximalbetrag gemäss
-Absatz 2 angemessen erhöht werden.
-Art. 11
-Umzugskosten
-1
-Ist eine bedürftige Person aus besonderen Gründen nicht in der Lage, einen
-Umzug selbstständig zu erledigen, können für einen Umzug innerhalb des
-Kantons Bern Umzugskosten inkl. Transport übernommen werden von bis zu:
-a
-b
-c
-d
-e
+###### Art. 8 \*
 
-800 Franken für einen Einpersonenhaushalt,
-1000 Franken für einen Zweipersonenhaushalt,
-1200 Franken für einen Dreipersonenhaushalt,
-1400 Franken für einen Vierpersonenhaushalt,
-1500 Franken für einen Haushalt ab fünf Personen.
-2
-Als besondere Gründe im Sinne von Absatz 1 gelten insbesondere
-a
-b
-1)
-2)
+<sup>1</sup> Als Nebenkosten gelten insbesondere folgende Aufwände:
 
-bereits bekannte gesundheitliche Einschränkungen,
-ein nicht vorhandener Führerausweis oder eine eingeschränkte Fahrtauglichkeit.
-BSG 432.210
-BSG 432.281
+- a medizinische Grundversorgung,
+- b Bekleidung und Schuhe,
+- c Verkehrsauslagen für Schulweg, Ausbildung oder Arbeit,
+- d individuelle Freizeitaktivitäten,
+- e Taschengeld,
+- f weitere Nebenkosten, die bei Bedarf anfallen.
 
-860.111.1
+###### Art. 9 \*…
 
-4
+# 3 Weitere situationsbedingte Leistungen mit Maximalbetrag
 
-3
+###### Art. 10 Transportkosten
 
-Bei einem Wegzug aus dem Kanton Bern kann der Maximalbetrag gemäss
-Absatz 1 angemessen erhöht werden.
-Art. 12
-Reinigungskosten
-1
-Ist eine bedürftige Person aus besonderen Gründen nicht in der Lage, die
-Umzugsreinigung selbstständig zu erledigen, können Reinigungskosten übernommen werden von bis zu:
-a
-b
-c
-d
-e
+<sup>1</sup> Eine bedürftige Person hat ihren Umzug inkl. Transport, Entsorgung und Reinigung grundsätzlich selbstständig durchzuführen.
 
-600 Franken für einen Einpersonenhaushalt,
-700 Franken für einen Zweipersonenhaushalt ,
-800 Franken für einen Dreipersonenhaushalt,
-900 Franken für einen Vierpersonenhaushalt,
-1000 Franken für einen Haushalt ab fünf Personen.
-2
-Als besondere Gründe im Sinne von Absatz 1 gelten insbesondere bereits bekannte gesundheitliche Einschränkungen.
-Art. 13
-Mobiliar
-1
-Der Maximalbetrag für eine Erstausstattung für einen Einpersonenhaushalt
-beträgt 1500 Franken. Für jede weitere Person im gleichen Haushalt wird ein
-Betrag von 500 Franken angerechnet.
-2
+<sup>2</sup> Es werden Mietkosten für einen Personenwagen oder Kleinlaster inkl. Versicherung und Benzin für einen Umzug innerhalb des Kantons Bern bis zum Maximalbetrag von 250 Franken übernommen.
 
-a
-b
-c
-d
-e
-f
-g
-h
-i
-k
+<sup>3</sup> Bei einem Wegzug aus dem Kanton Bern kann der Maximalbetrag gemäss Absatz 2 angemessen erhöht werden.
 
-Für Ersatzanschaffungen gelten folgende Maximalbeträge bis zu:
-300 Franken pro Person für eine Matratze inkl. Molton und Lieferung,
-250 Franken pro Person für ein Bettgestell inkl. Lattenrost und Lieferung,
-100 Franken pro Person für eine Bettdecke inkl. Bettwäsche,
-50 Franken pro Person für ein Kopfkissen inkl. Überzug,
-200 Franken für ein Sofa,
-150 Franken für einen Schrank,
-200 Franken für einen Esstisch,
-40 Franken für einen Stuhl,
-100 Franken für ein Büchergestell,
-80 Franken für einen Staubsauger.
+###### Art. 11 Umzugskosten
 
-Art. 14 *
+<sup>1</sup> Ist eine bedürftige Person aus besonderen Gründen nicht in der Lage, einen Umzug selbstständig zu erledigen, können für einen Umzug innerhalb des Kantons Bern Umzugskosten inkl. Transport übernommen werden von bis zu:
 
-…
+- a 800 Franken für einen Einpersonenhaushalt,
+- b 1000 Franken für einen Zweipersonenhaushalt,
+- c 1200 Franken für einen Dreipersonenhaushalt,
+- d 1400 Franken für einen Vierpersonenhaushalt,
+- e 1500 Franken für einen Haushalt ab fünf Personen.
 
-Art. 15
-Freizeitaktivitäten Minderjähriger
-1
-Ausserschulische Freizeitaktivitäten werden für Minderjährige bis zur Vollendung des 16. Lebensjahres übernommen, wenn diese Freizeitaktivitäten zur
-Entwicklung, zur Integration, aus präventiver Hinsicht oder aus gesundheitlichen Gründen zum Wohl des oder der Minderjährigen zwingend erforderlich
-sind.
+<sup>2</sup> Als besondere Gründe im Sinne von Absatz 1 gelten insbesondere
 
-5
-2
+- a bereits bekannte gesundheitliche Einschränkungen,
+- b ein nicht vorhandener Führerausweis oder eine eingeschränkte Fahrtauglichkeit.
 
-860.111.1
-Pro Jahr wird ein Maximalbetrag von bis zu 600 Franken übernommen.
+<sup>3</sup> Bei einem Wegzug aus dem Kanton Bern kann der Maximalbetrag gemäss Absatz 1 angemessen erhöht werden.
 
-4 Übergangs- und Schlussbestimmungen
-Art. 16
-Einführung des Maximalbetrags
-1
-Für bestehende Unterbringungsverhältnisse gilt der Maximalbetrag gemäss
-Artikel 4 Absatz 1 spätestens ab 1. Oktober 2016.
-2
+###### Art. 12 Reinigungskosten
 
-Für bestehende Schulverhältnisse gilt der Maximalbetrag gemäss Artikel 9
-spätestens ab 1. Oktober 2016. *
-Art. 17
-Inkrafttreten
-1
-Diese Direktionsverordnung tritt am 1. Oktober 2015 in Kraft.
+<sup>1</sup> Ist eine bedürftige Person aus besonderen Gründen nicht in der Lage, die Umzugsreinigung selbstständig zu erledigen, können Reinigungskosten übernommen werden von bis zu:
 
-Bern, 28. August 2015
+- a 600 Franken für einen Einpersonenhaushalt,
+- b 700 Franken für einen Zweipersonenhaushalt ,
+- c 800 Franken für einen Dreipersonenhaushalt,
+- d 900 Franken für einen Vierpersonenhaushalt,
+- e 1000 Franken für einen Haushalt ab fünf Personen.
 
-Der Gesundheits- und Fürsorgedirektor:
-Perrenoud
+<sup>2</sup> Als besondere Gründe im Sinne von Absatz 1 gelten insbesondere bereits bekannte gesundheitliche Einschränkungen.
 
-860.111.1
+###### Art. 13 Mobiliar
 
-6
+<sup>1</sup> Der Maximalbetrag für eine Erstausstattung für einen Einpersonenhaushalt beträgt 1500 Franken. Für jede weitere Person im gleichen Haushalt wird ein Betrag von 500 Franken angerechnet.
+
+<sup>2</sup> Für Ersatzanschaffungen gelten folgende Maximalbeträge bis zu:
+
+- a 300 Franken pro Person für eine Matratze inkl. Molton und Lieferung,
+- b 250 Franken pro Person für ein Bettgestell inkl. Lattenrost und Lieferung,
+- c 100 Franken pro Person für eine Bettdecke inkl. Bettwäsche,
+- d 50 Franken pro Person für ein Kopfkissen inkl. Überzug,
+- e 200 Franken für ein Sofa,
+- f 150 Franken für einen Schrank,
+- g 200 Franken für einen Esstisch,
+- h 40 Franken für einen Stuhl,
+- i 100 Franken für ein Büchergestell,
+- k 80 Franken für einen Staubsauger.
+
+###### Art. 14 \*…
+
+###### Art. 15 Freizeitaktivitäten Minderjähriger \*
+
+<sup>1</sup> Ausserschulische Freizeitaktivitäten werden für Minderjährige bis zur Vollendung des 16. Lebensjahres übernommen, wenn diese Freizeitaktivitäten zur Entwicklung, zur Integration, aus präventiver Hinsicht oder aus gesundheitlichen Gründen zum Wohl des oder der Minderjährigen zwingend erforderlich sind. \*
+
+<sup>2</sup> Pro Jahr wird ein Maximalbetrag von bis zu 600 Franken übernommen.
+
+# 4 Übergangs- und Schlussbestimmungen
+
+###### Art. 16 Einführung des Maximalbetrags
+
+<sup>1</sup> Für bestehende Unterbringungsverhältnisse gilt der Maximalbetrag gemäss Artikel 4 Absatz 1 spätestens ab 1. Oktober 2016.
+
+<sup>2</sup> … \*
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Diese Direktionsverordnung tritt am 1. Oktober 2015 in Kraft.
+
+Bern, 28. August 2015 Der Gesundheits- und Fürsorgedirektor: Perrenoud
 
 Änderungstabelle - nach Beschluss
-Beschluss
-28.08.2015
-18.04.2016
-18.04.2016
 
-Inkrafttreten
-01.10.2015
-01.05.2016
-01.05.2016
-
-Element
-Erlass
-Art. 14
-Art. 16 Abs. 2
-
-Änderung
-Erstfassung
-aufgehoben
-eingefügt
-
-BAG-Fundstelle
-15-58
-16-032
-16-032
-
-7
-
-860.111.1
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 28.08.2015 | 01.10.2015 | Erlass | Erstfassung | 15-58 |
+| 18.04.2016 | 01.05.2016 | Art. 14 | aufgehoben | 16-032 |
+| 18.04.2016 | 01.05.2016 | Art. 16 Abs. 2 | eingefügt | 16-032 |
+| 17.11.2021 | 01.01.2022 | Titel 2.1 | eingefügt | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 2a | eingefügt | 21-129 |
+| 17.11.2021 | 01.01.2022 | Titel 2.2 | eingefügt | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 3 Abs. 1 | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 3 Abs. 1, a | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 3 Abs. 1, b | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 3 Abs. 1, c | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 3 Abs. 1, d | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 3 Abs. 1, e | eingefügt | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 4 | Titel geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 4 Abs. 1 | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 4 Abs. 1a | eingefügt | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 4 Abs. 1b | eingefügt | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 4 Abs. 2 | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 5 | aufgehoben | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 6 | aufgehoben | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 7 | aufgehoben | 21-129 |
+| 17.11.2021 | 01.01.2022 | Titel 2.3 | eingefügt | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 8 | Titel geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 9 | aufgehoben | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 15 | Titel geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 15 Abs. 1 | geändert | 21-129 |
+| 17.11.2021 | 01.01.2022 | Art. 16 Abs. 2 | aufgehoben | 21-129 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 14
-Art. 16 Abs. 2
 
-Beschluss
-28.08.2015
-18.04.2016
-18.04.2016
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.08.2015 | 01.10.2015 | Erstfassung | 15-58 |
+| Titel 2.1 | 17.11.2021 | 01.01.2022 | eingefügt | 21-129 |
+| Art. 2a | 17.11.2021 | 01.01.2022 | eingefügt | 21-129 |
+| Titel 2.2 | 17.11.2021 | 01.01.2022 | eingefügt | 21-129 |
+| Art. 3 Abs. 1 | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 3 Abs. 1, a | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 3 Abs. 1, b | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 3 Abs. 1, c | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 3 Abs. 1, d | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 3 Abs. 1, e | 17.11.2021 | 01.01.2022 | eingefügt | 21-129 |
+| Art. 4 | 17.11.2021 | 01.01.2022 | Titel geändert | 21-129 |
+| Art. 4 Abs. 1 | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 4 Abs. 1a | 17.11.2021 | 01.01.2022 | eingefügt | 21-129 |
+| Art. 4 Abs. 1b | 17.11.2021 | 01.01.2022 | eingefügt | 21-129 |
+| Art. 4 Abs. 2 | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 5 | 17.11.2021 | 01.01.2022 | aufgehoben | 21-129 |
+| Art. 6 | 17.11.2021 | 01.01.2022 | aufgehoben | 21-129 |
+| Art. 7 | 17.11.2021 | 01.01.2022 | aufgehoben | 21-129 |
+| Titel 2.3 | 17.11.2021 | 01.01.2022 | eingefügt | 21-129 |
+| Art. 8 | 17.11.2021 | 01.01.2022 | Titel geändert | 21-129 |
+| Art. 9 | 17.11.2021 | 01.01.2022 | aufgehoben | 21-129 |
+| Art. 14 | 18.04.2016 | 01.05.2016 | aufgehoben | 16-032 |
+| Art. 15 | 17.11.2021 | 01.01.2022 | Titel geändert | 21-129 |
+| Art. 15 Abs. 1 | 17.11.2021 | 01.01.2022 | geändert | 21-129 |
+| Art. 16 Abs. 2 | 18.04.2016 | 01.05.2016 | eingefügt | 16-032 |
+| Art. 16 Abs. 2 | 17.11.2021 | 01.01.2022 | aufgehoben | 21-129 |
 
-Inkrafttreten
-01.10.2015
-01.05.2016
-01.05.2016
-
-Änderung
-Erstfassung
-aufgehoben
-eingefügt
-
-BAG-Fundstelle
-15-58
-16-032
-16-032
+[^1]: BSG 860.111
+[^2]: BSG 213.319
+[^3]: BSG 861.1
+[^4]: SR 211.222.338
+[^5]: BSG 213.319.1
