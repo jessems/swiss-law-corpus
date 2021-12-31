@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194209/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über den Vollzug des Einführungsgesetzes
 zum Bundesgesetz über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung *
 (Ergänzungsleistungsverordnung, ELV)
-Vom 27. November 2007 (Stand 1. Januar 2021)
+Vom 27. November 2007 (Stand 1. Januar 2022)
 
 Der Regierungsrat,
 gestützt auf die Artikel 2, 4, 6 und 7 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1), *
@@ -434,7 +434,7 @@ Stufe 1
 8.35 Franken;
 2. *
 Stufe 2
-15.30 Franken;
+15.15 Franken;
 3. *
 ab Stufe 3
 23.04 Franken.
@@ -478,7 +478,7 @@ Stufe 1
 8.35 Franken;
 2. *
 Stufe 2
-15.30 Franken;
+15.15 Franken;
 3.
 ab Stufe 3
 23.04 Franken.
@@ -1695,6 +1695,26 @@ geändert
 
 SBE 2020 42
 
+09.11.2021
+
+01.01.2022
+
+Art. A1-1 Abs. 1, c., 2.
+
+geändert
+
+SBE 2021 26
+
+09.11.2021
+
+01.01.2022
+
+Art. A1-1a Abs. 1, c., 2.
+
+geändert
+
+SBE 2021 26
+
 14
 
 VIII D/13/2
@@ -2546,6 +2566,16 @@ geändert
 
 SBE 2020 42
 
+Art. A1-1 Abs. 1, c., 2.
+
+09.11.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 26
+
 Art. A1-1 Abs. 1, c., 3.
 
 01.10.2019
@@ -2645,6 +2675,16 @@ Art. A1-1a Abs. 1, c., 2.
 geändert
 
 SBE 2020 42
+
+Art. A1-1a Abs. 1, c., 2.
+
+09.11.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 26
 
 Art. A1-1a Abs. 2
 
