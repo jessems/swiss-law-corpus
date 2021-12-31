@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/21721/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4954"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 785.1
 Loi d'application de la législation fédérale sur la navigation
 intérieure (LALNI)
-du 07.02.1991 (version entrée en vigueur le 01.05.2016)
+du 07.02.1991 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI);
-Vu l'ordonnance fédérale du 8 novembre 1978 sur la navigation dans les
-eaux suisses (ONI);
+Vu l'ordonnance fédérale du 8 novembre 1978 sur la navigation dans les eaux
+suisses (ONI);
 Vu le message du Conseil d'Etat du 9 octobre 1990;
 Sur la proposition de cette autorité,
 
@@ -31,9 +31,9 @@ Art. 1
 La présente loi régit l'application, dans les eaux publiques du canton, de la
 législation fédérale sur la navigation intérieure.
 2
-Les dispositions légales qui régissent l'utilisation du domaine public,
-l'aménagement des eaux, l'aménagement du territoire et les constructions, la
-pêche, la chasse, la protection de la nature et du paysage ainsi que la protec tion des eaux contre la pollution sont réservées.
+Les dispositions légales qui régissent l'utilisation du domaine public, l'aménagement des eaux, l'aménagement du territoire et les constructions, la pêche,
+la chasse, la protection de la nature et du paysage ainsi que la protection des
+eaux contre la pollution sont réservées.
 3
 L'imposition des bateaux est régie par la législation spéciale en la matière.
 2
@@ -46,10 +46,9 @@ Conseil d'Etat
 Le Conseil d'Etat exerce la haute surveillance en matière de navigation.
 2
 Il exerce en outre les attributions suivantes:
-a) il arrête, dans la mesure où le requiert l'intérêt public ou la protection
-de droits importants, les prescriptions nécessaires pour interdire ou
-restreindre la navigation ou, encore, limiter le nombre des bateaux admis sur une voie d'eau (art. 3 al. 2 LNI);
-
+a) il arrête, dans la mesure où le requiert l'intérêt public ou la protection de
+droits importants, les prescriptions nécessaires pour interdire ou restreindre la navigation ou, encore, limiter le nombre des bateaux admis
+sur une voie d'eau (art. 3 al. 2 LNI);
 1
 
 785.1
@@ -58,34 +57,33 @@ Navigation intérieure – L
 
 b)
 
-il arrête les prescriptions particulières pour régler des questions de ca ractère local en vue d'assurer la sécurité de la navigation ou la protec tion de l'environnement (art. 25 al. 3 LNI);
+il arrête les prescriptions particulières pour régler des questions de caractère local en vue d'assurer la sécurité de la navigation ou la protection de l'environnement (art. 25 al. 3 LNI);
 c) il conclut, dans les limites de sa compétence, les accords nécessaires
 lorsqu'une voie d'eau touche le territoire d'autres cantons (art. 4 al. 1
 LNI);
 d) il arrête le tarif des émoluments dus en matière de navigation;
 e) il arrête les dispositions d'exécution de la présente loi.
 3
-Avant d'arrêter les prescriptions en matière de navigation, il prend l'avis
-des communes riveraines et des organisations concernées.
+Avant d'arrêter les prescriptions en matière de navigation, il prend l'avis des
+communes riveraines et des organisations concernées.
 Art. 3
 Direction
 1
 La Direction en charge de l'admission des personnes et des véhicules à la
 navigation 1) a les attributions suivantes:
-a) elle délivre les autorisations complémentaires lorsque le nombre de
-bateaux admis sur une voie d'eau est limité (art. 13 al. 3 LNI);
+a) elle délivre les autorisations complémentaires lorsque le nombre de bateaux admis sur une voie d'eau est limité (art. 13 al. 3 LNI);
 b) elle statue sur les demandes de dérogations prévues à l'article 163 al. 1
 let. a à e ONI;
-c) elle prend les décisions et les mesures qui ne sont pas expressément
-attribuées, par la présente loi ou ses dispositions d'exécution, à une
-autre autorité.
+c) elle prend les décisions et les mesures qui ne sont pas expressément attribuées, par la présente loi ou ses dispositions d'exécution, à une autre
+autorité.
 Art. 4
 Service
 1
 Le Service de l'environnement a les attributions suivantes:
 a) il veille au maintien de la navigabilité sur les voies d'eau (art. 5 al. 1
 LNI);
-b) il fait placer et entretient les signaux nécessaires, y compris les si gnaux d'avis de tempête (art. 5 al. 1 LNI; art. 36 al. 2 ONI);
+b) il fait placer et entretient les signaux nécessaires, y compris les signaux
+d'avis de tempête (art. 5 al. 1 LNI; art. 36 al. 2 ONI);
 c) il délivre les autorisations pour l'exploitation d'installations portuaires,
 d'installations de transbordement et de débarcadères (art. 8 al. 1 LNI).
 Art. 5
@@ -97,7 +95,7 @@ b) il organise les examens des conducteurs et les inspections des bateaux;
 
 1)
 
-Actuellement: Direction de la sécurité et de la justice.
+Actuellement: Direction de la sécurité, de la justice et du sport.
 
 2
 
@@ -109,10 +107,10 @@ c)
 d)
 e)
 
-il autorise la signalisation particulière des bateaux affectés à des
-tâches spéciales (art. 28 et 33 ONI);
-il statue sur les demandes de dérogations prévues à l'article 163 al. 1
-let. f à i ONI;
+il autorise la signalisation particulière des bateaux affectés à des tâches
+spéciales (art. 28 et 33 ONI);
+il statue sur les demandes de dérogations prévues à l'article 163 al. 1 let.
+f à i ONI;
 il délivre et retire les autorisations pour les manifestations nautiques et
 les courses d'essai, les transports spéciaux, les transports de personnes
 sur des bateaux à marchandises, le louage de bateaux et l'exploitation
@@ -130,13 +128,13 @@ en cas de danger imminent ou lorsque ni le détenteur ni le propriétaire
 ne peuvent être atteints (art. 6 LNI);
 d) elle participe, lorsqu'elle se trouve sur le plan d'eau, au sauvetage des
 personnes et des biens, en collaboration avec les sociétés de sauvetage;
-e) elle peut être chargée de collaborer aux examens des conducteurs et
-aux inspections des bateaux.
+e) elle peut être chargée de collaborer aux examens des conducteurs et aux
+inspections des bateaux.
 Art. 7
 Gardes-faune
 1
-Les gardes-faune collaborent à la surveillance de la navigation sur les lacs
-et les cours d'eau.
+Les gardes-faune collaborent à la surveillance de la navigation sur les lacs et
+les cours d'eau.
 2
 Ils exercent en outre les compétences qui leur sont dévolues par la législation spéciale.
 3
@@ -165,12 +163,12 @@ dans les ports et de 15 km/h sur les rivières et les canaux.
 Art. 10
 Stationnement des bateaux
 1
-La délivrance d'un permis de navigation pour un bateau qui stationne sur
-le domaine public est subordonnée à la production d'une attestation d'amar rage.
+La délivrance d'un permis de navigation pour un bateau qui stationne sur le
+domaine public est subordonnée à la production d'une attestation d'amarrage.
 2
-Cette attestation établit que le requérant dispose d'une place d'amarrage
-dans un port concessionné ou est dûment autorisé par l'autorité à utiliser le
-domaine public ou encore qu'il dispose d'une place de stationnement du bateau à sec sur terrain privé et s'engage à l'utiliser après chaque sortie.
+Cette attestation établit que le requérant dispose d'une place d'amarrage dans
+un port concessionné ou est dûment autorisé par l'autorité à utiliser le domaine public ou encore qu'il dispose d'une place de stationnement du bateau à
+sec sur terrain privé et s'engage à l'utiliser après chaque sortie.
 3
 Si le bateau ne stationne pas sur le plan d'eau, le requérant doit indiquer à
 l'autorité le lieu de stationnement en fournissant les attestations nécessaires.
@@ -180,24 +178,21 @@ Mise en fourrière – Cas
 Sont mis en fourrière par la police cantonale, aux risques et périls de leur
 détenteur:
 a) tout bateau entreposé sans droit ou sans numéro de contrôle sur le domaine public;
-b) tout bateau échoué, coulé, inapte à la navigation ainsi que tout objet
-qui entrave ou met en danger la navigation, enlevés en application de
-l'article 6 LNI, pour autant qu'ils ne soient pas détruits.
+b) tout bateau échoué, coulé, inapte à la navigation ainsi que tout objet qui
+entrave ou met en danger la navigation, enlevés en application de l'article 6 LNI, pour autant qu'ils ne soient pas détruits.
 2
 Les bateaux et les objets qui ont été abandonnés par leur propriétaire sont
 détruits s'ils n'ont manifestement aucune valeur.
 Art. 12
 Mise en fourrière – Procédure
 1
-Le détenteur est informé de la mise en fourrière et est sommé de retirer
-immédiatement le bateau ou l'objet. Si cette sommation reste sans effet ou
-si le détenteur est inconnu ou ne peut être atteint, une nouvelle sommation a
-lieu dans la Feuille officielle.
+Le détenteur est informé de la mise en fourrière et est sommé de retirer immédiatement le bateau ou l'objet. Si cette sommation reste sans effet ou si le
+détenteur est inconnu ou ne peut être atteint, une nouvelle sommation a lieu
+dans la Feuille officielle.
 2
 Trente jours au plus tôt après la sommation par voie édictale, le bateau ou
 l'objet peut être vendu de gré à gré ou aux enchères. Le solde actif, après
-paiement des frais de fourrière, est consigné pendant cinq ans et, passé ce
-délai, dévolu à l'Etat.
+paiement des frais de fourrière, est consigné pendant cinq ans et, passé ce délai, dévolu à l'Etat.
 3
 Le bateau ou l'objet qui n'a pas trouvé acquéreur sera détruit.
 4
@@ -238,7 +233,7 @@ Art. 15
 Poursuite et jugement
 1
 La poursuite et le jugement des infractions ont lieu conformément à la loi
-sur la justice.
+sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 Art. 16
 Mesures probatoires
 1
@@ -246,9 +241,8 @@ Les mesures probatoires et la compétence pour les ordonner sont régies par
 le code de procédure pénale et la loi sur la justice.
 2
 Les articles 10 à 19 de l'ordonnance du 28 mars 2007 sur le contrôle de la
-circulation routière et les articles 17 à 34 de l'ordonnance du 22 mai 2008
-de l'Office fédéral des routes concernant l'ordonnance sur le contrôle de la
-circulation routière sont, pour le surplus, applicables par analogie.
+circulation routière et les articles 17 à 34 de l'ordonnance du 22 mai 2008 de
+l'Office fédéral des routes concernant l'ordonnance sur le contrôle de la circulation routière sont, pour le surplus, applicables par analogie.
 6
 
 Dispositions finales
@@ -257,10 +251,8 @@ Art. 17
 Abrogations
 1
 Sont abrogés:
-a) la loi du 18 novembre 1870 concernant les mesures à prendre en vue
-de réglementer la navigation dans les eaux fribourgeoises des lacs et
-rivières;
-
+a) la loi du 18 novembre 1870 concernant les mesures à prendre en vue de
+réglementer la navigation dans les eaux fribourgeoises des lacs et rivières;
 5
 
 785.1
@@ -288,7 +280,6 @@ Date d'entrée en vigueur: 1er janvier 1992 (ACE 28.05.1991).
 785.1
 
 Navigation intérieure – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -305,6 +296,7 @@ Elément touché
 31.05.2010
 31.05.2010
 12.09.2016
+06.10.2021
 
 Acte
 Art. 14
@@ -317,6 +309,7 @@ Art. 7
 Art. 15
 Art. 16
 Art. 4
+Art. 15 al. 1
 
 Type de
 modification
@@ -331,6 +324,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -345,6 +339,7 @@ vigueur
 01.01.2011
 01.01.2011
 01.05.2016
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -359,6 +354,7 @@ vigueur
 01.01.1992
 01.12.1998
 01.01.2011
+01.01.2022
 01.12.1998
 01.01.2011
 
@@ -375,6 +371,7 @@ BL/AGS 1997 f 376 / d 383
 2010_066
 2010_066
 2016_111
+2021_120
 
 Tableau des modifications – Par article
 Elément touché
@@ -387,12 +384,14 @@ Art. 7
 Art. 14
 Art. 15
 Art. 15
+Art. 15 al. 1
 Art. 16
 Art. 16
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -414,6 +413,7 @@ Adoption
 25.09.1991
 18.09.1997
 31.05.2010
+06.10.2021
 18.09.1997
 31.05.2010
 
@@ -428,5 +428,6 @@ BL/AGS 1991 f 57 / d 57
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1997 f 376 / d 383
 2010_066
+2021_120
 BL/AGS 1997 f 376 / d 383
 2010_066

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "785.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/21721/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4954"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 785.1
 Ausführungsgesetz zur Bundesgesetzgebung über die
 Binnenschifffahrt (AGBSG)
-vom 07.02.1991 (Fassung in Kraft getreten am 01.05.2016)
+vom 07.02.1991 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG);
-gestützt auf die Verordnung des Bundesrates vom 8. November 1978 über
-die Schifffahrt auf schweizerischen Gewässern (BSV);
+gestützt auf die Verordnung des Bundesrates vom 8. November 1978 über die
+Schifffahrt auf schweizerischen Gewässern (BSV);
 nach Einsicht in die Botschaft des Staatsrates vom 9. Oktober 1990;
 auf Antrag dieser Behörde,
 
@@ -28,18 +28,14 @@ Anwendungsbereich
 
 Art. 1
 1
-Dieses Gesetz regelt die Anwendung der Bundesgesetzgebung über die
-Binnenschifffahrt auf den öffentlichen Gewässern des Kantons.
+Dieses Gesetz regelt die Anwendung der Bundesgesetzgebung über die Binnenschifffahrt auf den öffentlichen Gewässern des Kantons.
 2
-Die rechtlichen Bestimmungen über die Benützung der öffentlichen Sachen, den Wasserbau, die Raumplanung und die Bauten, die Fischerei, die
-Jagd, den Natur- und Landschaftsschutz sowie den Schutz der Gewässer vor
-Verunreinigung bleiben vorbehalten.
+Die rechtlichen Bestimmungen über die Benützung der öffentlichen Sachen,
+den Wasserbau, die Raumplanung und die Bauten, die Fischerei, die Jagd,
+den Natur- und Landschaftsschutz sowie den Schutz der Gewässer vor Verunreinigung bleiben vorbehalten.
 3
-Die Besteuerung der Schiffe wird durch die entsprechende Spezialgesetz gebung geregelt.
-2
-
-Behörden und Organe
-
+Die Besteuerung der Schiffe wird durch die entsprechende Spezialgesetzgebung geregelt.
+2 Behörden und Organe
 Art. 2
 Staatsrat
 1
@@ -50,13 +46,11 @@ Der Staatsrat übt die Oberaufsicht auf dem Gebiet der Schifffahrt aus.
 785.1
 
 Binnenschifffahrt – G
-2
 
 Er hat ausserdem folgende Befugnisse:
 a) Er erlässt, soweit das öffentliche Interesse oder der Schutz wichtiger
 Rechtsgüter dies erfordert, die Vorschriften, die nötig sind, um die
-Schifffahrt zu verbieten oder einzuschränken oder die Zahl der auf einem Gewässer zugelassenen Schiffe zu begrenzen (Art. 3 Abs. 2
-BSG).
+Schifffahrt zu verbieten oder einzuschränken oder die Zahl der auf einem Gewässer zugelassenen Schiffe zu begrenzen (Art. 3 Abs. 2 BSG).
 b) Er erlässt die besonderen örtlichen Vorschriften, um die Sicherheit der
 Schifffahrt und den Umweltschutz zu gewährleisten (Art. 25 Abs. 3
 BSG).
@@ -66,11 +60,14 @@ d) Er erlässt den Gebührentarif über die Schifffahrt.
 e) Er erlässt die Ausführungsbestimmungen zu diesem Gesetz.
 3
 Bevor er Vorschriften im Bereich der Schifffahrt erlässt, hört er die Ufergemeinden und die betroffenen Organisationen an.
+2
+
 Art. 3
 Direktion
 1
 Die für die Zulassung von Personen und Fahrzeugen zur Schifffahrt zuständige Direktion 1) hat folgende Befugnisse:
-a) Sie erteilt die zusätzlichen Bewilligungen, wenn die Zahl der auf ei nem Gewässer zugelassenen Schiffe begrenzt ist (Art. 13 Abs. 3 BSG).
+a) Sie erteilt die zusätzlichen Bewilligungen, wenn die Zahl der auf einem
+Gewässer zugelassenen Schiffe begrenzt ist (Art. 13 Abs. 3 BSG).
 b) Sie entscheidet über die Ausnahmebewilligungen zu den bundesrechtlichen Vorschriften (Art. 163 Abs. 1 Bst. a-e BSV).
 c) Sie trifft die Entscheide und Massnahmen, welche dieses Gesetz oder
 dessen Ausführungsbestimmungen nicht ausdrücklich einer anderen
@@ -86,7 +83,7 @@ BSV).
 c) Es erteilt die Bewilligungen für den Betrieb von Hafen-, Umschlagsund Landungsanlagen (Art. 8 Abs. 1 BSG).
 1)
 
-Heute: Sicherheits- und Justizdirektion.
+Heute: Sicherheits-, Justiz- und Sportdirektion.
 
 2
 
@@ -104,21 +101,20 @@ Schiffe.
 c) Es bewilligt die speziellen Sicht- und Schallzeichen für Schiffe in besonderem Einsatz (Art. 28 und 33 BSV).
 d) Es entscheidet über die Gesuche betreffend Ausnahmen im Sinne von
 Artikel 163 Abs. 1 Bst. f-i BSV.
-e) Es erteilt und entzieht die Bewilligungen für nautische Veranstaltungen und Versuchsfahrten, für Sondertransporte, für den Personentransport auf Güterschiffen, für die Vermietung von Schiffen und für den
-Betrieb von Schifffahrschulen (Art. 27 Abs. 1 BSG; Art. 72-74 BSV).
+e) Es erteilt und entzieht die Bewilligungen für nautische Veranstaltungen
+und Versuchsfahrten, für Sondertransporte, für den Personentransport
+auf Güterschiffen, für die Vermietung von Schiffen und für den Betrieb
+von Schifffahrschulen (Art. 27 Abs. 1 BSG; Art. 72-74 BSV).
 Art. 6
 Kantonspolizei
 1
 Die Kantonspolizei hat folgende Befugnisse:
 a) Sie übt die Schifffahrtspolizei aus.
-b) Sie beschränkt oder verbietet die Schifffahrt vorübergehend, um die
-Sicherheit der Schiffsführer und der Badenden zu gewährleisten; sie
+b) Sie beschränkt oder verbietet die Schifffahrt vorübergehend, um die Sicherheit der Schiffsführer und der Badenden zu gewährleisten; sie
 bringt die entsprechende Signalisation an.
-c) Sie entfernt Schifffahrtshindernisse und ergreift Massnahmen, wenn
-unmittelbare Gefahr droht oder weder der Halter noch der Eigentümer
-erreicht werden kann (Art. 6 BSG).
+c) Sie entfernt Schifffahrtshindernisse und ergreift Massnahmen, wenn unmittelbare Gefahr droht oder weder der Halter noch der Eigentümer erreicht werden kann (Art. 6 BSG).
 d) Ist sie zu Wasser, so hilft sie in Zusammenarbeit mit den Rettungsgesellschaften bei der Bergung von Personen und Gütern.
-e) Sie kann beauftragt werden, bei den Führerprüfungen und den amtli chen Schiffsprüfungen mitzuarbeiten.
+e) Sie kann beauftragt werden, bei den Führerprüfungen und den amtlichen Schiffsprüfungen mitzuarbeiten.
 Art. 7
 Wildhüter-Fischereiaufseher
 1
@@ -133,10 +129,7 @@ Sie üben zudem die Befugnisse aus, die ihnen aufgrund der Spezialgesetzgebung z
 
 Binnenschifffahrt – G
 
-3
-
-Besondere Bestimmungen
-
+3 Besondere Bestimmungen
 Art. 8
 Schifffahrt auf den Flüssen und Kanälen
 1
@@ -153,14 +146,13 @@ in den Häfen 5 km/Std. und auf Flüssen und Kanälen 15 km/Std.
 Art. 10
 Standort der Schiffe
 1
-Ein Schiffsausweis für ein Schiff, das auf öffentlichem Grund stationiert
-ist, wird nur erteilt, wenn eine Anlegeplatzbestätigung vorgelegt wird.
+Ein Schiffsausweis für ein Schiff, das auf öffentlichem Grund stationiert ist,
+wird nur erteilt, wenn eine Anlegeplatzbestätigung vorgelegt wird.
 2
-Diese Bestätigung weist nach, dass der Gesuchsteller über einen Anlegeplatz in einem konzessionierten Hafen verfügt oder von der Behörde ermächtigt ist, den öffentlichen Grund zu benützen, oder dass er für das Schiff
-über einen Standort an Land auf privatem Grund verfügt und sich verpflichtet, diesen nach jedem Verlassen des Wassers zu benützen.
+Diese Bestätigung weist nach, dass der Gesuchsteller über einen Anlegeplatz in einem konzessionierten Hafen verfügt oder von der Behörde ermächtigt ist, den öffentlichen Grund zu benützen, oder dass er für das Schiff über
+einen Standort an Land auf privatem Grund verfügt und sich verpflichtet, diesen nach jedem Verlassen des Wassers zu benützen.
 3
-Befindet sich der Anlegeplatz nicht auf dem Wasser, so muss der Gesuchsteller der Behörde den Standort angeben und die nötigen Bestätigungen
-vorweisen.
+Befindet sich der Anlegeplatz nicht auf dem Wasser, so muss der Gesuchsteller der Behörde den Standort angeben und die nötigen Bestätigungen vorweisen.
 Art. 11
 Sicherstellung – Fälle
 1
@@ -185,7 +177,8 @@ Sicherstellung – Verfahren
 1
 Der Halter wird über die Sicherstellung informiert und aufgefordert, das
 Schiff oder den Gegenstand unverzüglich abzuholen. Bleibt diese Aufforderung ohne Wirkung oder ist der Halter unbekannt oder kann er nicht erreicht
-werden, wird er durch eine öffentliche Bekanntmachung im Amtsblatt erneut dazu aufgefordert.
+werden, wird er durch eine öffentliche Bekanntmachung im Amtsblatt erneut
+dazu aufgefordert.
 2
 Frühestens dreissig Tage nach der öffentlichen Aufforderung kann das
 Schiff oder der Gegenstand freihändig verkauft oder versteigert werden. Der
@@ -209,47 +202,39 @@ b) mit den Bedingungen der Schifffahrt in der Region vertraut ist, in der
 seine Schiffe der Öffentlichkeit zur Verfügung stehen.
 3
 Die Bewilligung wird für ein Jahr erteilt. Sie wird auf Gesuch hin erneuert.
-4
-
-Beschwerden
-
+4 Beschwerden
 Art. 14
 1
 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
-5
-
-Strafbestimmungen
-
+5 Strafbestimmungen
 Art. 15
 Verfolgung und Beurteilung
 1
 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-Art. 16
-Beweismassnahmen
-1
-Die Beweismassnahmen und die Zuständigkeit für deren Anordnung richten sich nach der Strafprozessordnung und dem Justizgesetz.
+Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
+
 5
 
 785.1
 
 Binnenschifffahrt – G
-2
 
+Art. 16
+Beweismassnahmen
+1
+Die Beweismassnahmen und die Zuständigkeit für deren Anordnung richten
+sich nach der Strafprozessordnung und dem Justizgesetz.
+2
 Im Übrigen gelten die Artikel 10–19 der Verordnung vom 28. März 2007
 über die Kontrolle des Strassenverkehrs und die Artikel 17–34 der Verordnung des Bundesamts für Strassen vom 22. Mai 2008 zur Strassenverkehrskontrollverordnung sinngemäss.
-6
-
-Schlussbestimmungen
-
+6 Schlussbestimmungen
 Art. 17
 Aufhebungen
 1
 Es werden aufgehoben:
 a) das Gesetz vom 18. November 1870 betreffend die zu ergreifenden
-Massregeln zur Ordnung der Schifffahrt auf den freiburgischen
-Gewässern der Seen und Flüsse;
-b) der Beschluss vom 5. Juli 1963 betreffend die Polizeifunktionen der
-Fischereiaufseher in Sachen Schifffahrtspolizei.
+Massregeln zur Ordnung der Schifffahrt auf den freiburgischen Gewässern der Seen und Flüsse;
+b) der Beschluss vom 5. Juli 1963 betreffend die Polizeifunktionen der Fischereiaufseher in Sachen Schifffahrtspolizei.
 Art. 18
 Inkrafttreten
 1
@@ -266,7 +251,6 @@ Datum des Inkrafttretens: 1. Januar 1992 (StRB 28.05.1991).
 785.1
 
 Binnenschifffahrt – G
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 07.02.1991
@@ -280,6 +264,7 @@ Beschluss
 31.05.2010
 31.05.2010
 12.09.2016
+06.10.2021
 
 Berührtes Element
 Erlass
@@ -293,6 +278,7 @@ Art. 7
 Art. 15
 Art. 16
 Art. 4
+Art. 15 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -306,6 +292,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.1992
@@ -319,6 +306,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.05.2016
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1991 f 57 / d 57
@@ -332,6 +320,7 @@ BL/AGS 1997 f 376 / d 383
 2010_066
 2010_066
 2016_111
+2021_120
 
 Inkrafttreten
 01.01.1992
@@ -343,6 +332,7 @@ Inkrafttreten
 01.01.1992
 01.12.1998
 01.01.2011
+01.01.2022
 01.12.1998
 01.01.2011
 
@@ -356,6 +346,7 @@ BL/AGS 1991 f 57 / d 57
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1997 f 376 / d 383
 2010_066
+2021_120
 BL/AGS 1997 f 376 / d 383
 2010_066
 
@@ -370,11 +361,13 @@ Art. 7
 Art. 14
 Art. 15
 Art. 15
+Art. 15 Abs. 1
 Art. 16
 Art. 16
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -396,6 +389,7 @@ Beschluss
 25.09.1991
 18.09.1997
 31.05.2010
+06.10.2021
 18.09.1997
 31.05.2010
 
