@@ -4,20 +4,20 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 837.174
 
-Ordinanza<br>sulla previdenza professionale obbligatoria<br>dei disoccupati
+Ordinanza<br>sulla previdenza professionale obbligatoria dei disoccupati
 
-del 3 marzo 1997 (Stato 1° gennaio 2021)
+del 3 marzo 1997 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 22*a*capoverso 3 della legge del 25 giugno 1982[^1] sull’assicurazione contro la disoccupazione (LADI) e l’articolo 97 capoverso 1 della legge federale del 25 giugno 1982[^2] sulla previdenza professionale per la vecchiaia, i superstiti e<br>l’invalidità (LPP),
+visto l’articolo 22*a*capoverso 3 della legge del 25 giugno 1982[^1] <br>sull’assicurazione contro la disoccupazione (LADI) <br>e l’articolo 97 capoverso 1 della legge federale del 25 giugno 1982[^2] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP),
 
 ordina:
 
@@ -40,13 +40,7 @@ Sono assicurati obbligatoriamente per i rischi morte e invalidità i disoccupati
 
 ###### Art. 3 Principi per determinare il salario coordinato
 
-<sup>1</sup> Gli importi limite secondo gli articoli 2, 7 e 8 LPP sono divisi per 260,4 (importi limite giornalieri). Per le persone parzialmente invalide ai sensi della legge federale del 19 giugno 1959[^5] sull’assicurazione per l’invalidità, gli importi limite fissati negli articoli 2, 7 e 8 capoverso 1 LPP sono ridotti come segue:
-
-| Diritto alla rendita in frazioni di una rendita intera | Riduzione degli importi limite |
-|---|---|
-| ¼ | ¼ |
-| ½ | ½ |
-| ¾ | ¾.[^6] |
+<sup>1</sup> Gli importi limite secondo gli articoli 2, 7 e 8 LPP sono divisi per 260,4 (importi limite giornalieri). Per le persone parzialmente invalide ai sensi della legge federale del 19 giugno 1959[^5] sull’assicurazione per l’invalidità, gli importi limite fissati negli articoli 2, 7 e 8 capoverso 1 LPP sono ridotti in misura corrispondente alla percentuale di rendita cui hanno diritto.[^6]
 
 <sup>2</sup> I salari provenienti da guadagni intermedi (art. 24 LADI) e da un’occupazione a tempo parziale (art. 10 cpv. 2 lett. b LADI) percepiti durante un periodo di controllo sono divisi per il numero di giorni controllati corrispondenti a un periodo di controllo (salario giornaliero).[^7]
 
@@ -114,7 +108,7 @@ La presente ordinanza entra in vigore il 1° luglio 1997.
 [^3]: Nuovo testo giusta il n. II dell’O del 29 gen. 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
 [^4]: Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° mar. 2006 (RU 2006 739).
 [^5]: RS 831.20
-[^6]: Nuovo testo del per. giusta l’all. n. 3 dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
+[^6]: Nuovo testo giusta l’all. n. 7 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^7]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
 [^8]: Introdotto dal n. 3 dell’all. all’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
 [^9]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
