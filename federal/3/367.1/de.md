@@ -4,8 +4,8 @@ sr: "367.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1053"
 title: "Vereinbarung vom 2. September 2020 zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz (PTI-Vereinbarung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1053/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1053-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1053/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1053-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Vereinbarung<br>zwischen dem Bund und den Kantonen über die Harmonisierung <br>
 
 (PTI-Vereinbarung)
 
-vom 2. September 2020 (Stand am 1. Januar 2021)
+vom 2. September 2020 (Stand am 1. Januar 2022)
 
 Die Kantone Zürich, Luzern, Uri, Schwyz, Obwalden, Glarus, Zug, Freiburg, Solothurn, Basel-Stadt, Basel-Landschaft, Schaffhausen, Appenzell Ausserrhoden, St. Gallen, Graubünden, Aargau, Thurgau, Tessin, Waadt, Wallis, Neuenburg und Jura,<br>handelnd durch ihre Justiz- und Polizeidirektorinnen und -direktoren, <br>und der Bund, <br>handelnd durch die Vorsteherin des Eidgenössischen Justiz- und Polizeidepartements (EJPD),
 
@@ -144,7 +144,7 @@ Ihre Mitglieder sind:
 - b. die Kommandantin oder der Kommandant der Stadtpolizei Zürich, sofern der Kanton Zürich Partei dieser Vereinbarung ist;
 - c. die Präsidentin oder der Präsident der Schweizerischen Vereinigung Städtischer Polizeichefs (SVSP);
 - d. die Direktorin oder der Direktor des Schweizerischen Polizei-Instituts (SPI);
-- e. die Direktorinnen oder Direktoren des Bundesamts für Polizei (fedpol), des Bundesamts für Bevölkerungsschutz (BABS) und der Eidgenössischen Zollverwaltung (EZV).
+- e. die Direktorinnen oder Direktoren des Bundesamts für Polizei (fedpol), des Bundesamts für Bevölkerungsschutz (BABS) und des Bundesamts für Zoll und Grenzsicherheit (BAZG)[^1].
 
 <sup>3</sup> Hat dieselbe Person zwei Rollen nach Absatz 2, so vertritt sie in der operativen Versammlung nur eine von beiden Behörden. Die strategische Versammlung wählt eine andere Person zur Vertretung der anderen Behörde.
 
@@ -188,7 +188,7 @@ Er setzt sich zusammen aus:
 
 ###### Art. 11 Revisionsstelle
 
-<sup>1</sup> Die Revisionsstelle führt eine ordentliche Revision unter sinngemässer Anwendung der diesbezüglichen Vorschriften des Obligationenrechts[^1] durch.
+<sup>1</sup> Die Revisionsstelle führt eine ordentliche Revision unter sinngemässer Anwendung der diesbezüglichen Vorschriften des Obligationenrechts[^2] durch.
 
 <sup>2</sup> Sie wird von der strategischen Versammlung gewählt.
 
@@ -304,7 +304,7 @@ Die Versammlung, die für den Entscheid über die Lancierung eines Projekts zust
 
 <sup>6</sup> Die zuständigen Fachgruppen werden in allen Phasen einbezogen.
 
-<sup>7</sup> Die Projektabwicklung richtet sich nach anerkannten Standards. Insbesondere ist im Rahmen der Projektabwicklung ein ISDS[^2]-Konzept zu erarbeiten, das die Grundlage für die Festlegung der Massnahmen für die Informationssicherheit und den Datenschutz bildet.
+<sup>7</sup> Die Projektabwicklung richtet sich nach anerkannten Standards. Insbesondere ist im Rahmen der Projektabwicklung ein ISDS[^3]-Konzept zu erarbeiten, das die Grundlage für die Festlegung der Massnahmen für die Informationssicherheit und den Datenschutz bildet.
 
 <sup>8</sup> Der Leistungserbringer unternimmt frühzeitig die nötigen Schritte, um eine Zusammenarbeit der Datenschutzaufsichtsstellen von Bund und Kantonen im Rahmen des für die Parteien anwendbaren Rechts zu unterstützen.
 
@@ -360,7 +360,7 @@ PTI Schweiz strebt keinen Gewinn an und baut Vermögen nur so weit auf, als es n
 
 <sup>3</sup> Für jedes an einem Produkt teilnehmende Gemeinwesen wird in der Bilanz pro Produkt ein eigenes Konto geführt. Gutschriften aus Einkaufsbeiträgen (Art. 21 Abs. 2) werden auf diesen Konten verbucht. Über allfällige Guthaben entscheidet jedes Gemeinwesen gemäss seinem Recht.
 
-<sup>4</sup> Die Rechnungslegung richtet sich nach einem der anerkannten Standards zur Rechnungslegung nach Artikel 962*a* des Obligationenrechts[^3].
+<sup>4</sup> Die Rechnungslegung richtet sich nach einem der anerkannten Standards zur Rechnungslegung nach Artikel 962*a* des Obligationenrechts[^4].
 
 <sup>5</sup> Das Geschäftsjahr ist das Kalenderjahr.
 
@@ -383,7 +383,7 @@ Auf die mit dem Betrieb von PTI Schweiz verbundenen Rechtsfragen ist unter Vorbe
 
 <sup>4</sup> Wird Personal von einem Gemeinwesen gestellt, so bleibt auf die Arbeitsverhältnisse und die damit verbundenen Fragen unter Vorbehalt von Artikel 10 Absatz 3 dessen Recht anwendbar.
 
-<sup>5</sup> Für Staatshaftungsansprüche nach bernischem Recht haftet PTI Schweiz mit ihrem Vermögen. Die Ausfallhaftung des Kantons Bern (Art. 101 Abs. 2 des bernischen Personalgesetzes vom 16. Sept. 2004[^4]) gilt nicht; an ihre Stelle treten die Beitragsverpflichtungen nach dieser Vereinbarung.
+<sup>5</sup> Für Staatshaftungsansprüche nach bernischem Recht haftet PTI Schweiz mit ihrem Vermögen. Die Ausfallhaftung des Kantons Bern (Art. 101 Abs. 2 des bernischen Personalgesetzes vom 16. Sept. 2004[^5]) gilt nicht; an ihre Stelle treten die Beitragsverpflichtungen nach dieser Vereinbarung.
 
 <sup>6</sup>
 
@@ -420,7 +420,7 @@ Sieht das bernische Recht einen Entscheid durch Verfügung vor, so erlässt dies
 
 <sup>4</sup>
 
-Beschliesst der Verein HPI[^5] Applikationen seine Auflösung und die Übertragung seines Vermögens auf PTI Schweiz, so:
+Beschliesst der Verein HPI[^6] Applikationen seine Auflösung und die Übertragung seines Vermögens auf PTI Schweiz, so:
 
 - a. übernimmt diese es vollständig;
 - b. führt diese die im Verein geführten Produkte weiter;
@@ -481,7 +481,7 @@ Für ausgetretene Parteien gelten in Bezug auf die Beteiligung an Projekten und 
 
 ###### Art. 36 Streitbeilegung
 
-Streitigkeiten unter Parteien dieser Vereinbarung, Projektteilnehmern und Leistungsbezügern ohne Parteistatus und PTI Schweiz werden nach Möglichkeit durch Verhandlung und Vermittlung beigelegt (Art. 44 Abs. 3 der Bundesverfassung[^6]).
+Streitigkeiten unter Parteien dieser Vereinbarung, Projektteilnehmern und Leistungsbezügern ohne Parteistatus und PTI Schweiz werden nach Möglichkeit durch Verhandlung und Vermittlung beigelegt (Art. 44 Abs. 3 der Bundesverfassung[^7]).
 
 Beschluss der Gründungsversammlung über das Inkrafttreten
 
@@ -491,9 +491,10 @@ Am 14. November 2020 wurde die Zahl von 18 Signatarkantonen erreicht
 
 Am 11. Dezember 2020 hat zudem der Bund die Vereinbarung unterzeichnet. Die Vereinbarung tritt am 1. Januar 2021 in Kraft.
 
-[^1]: SR 220
-[^2]: ISDS = Informationssicherheit und Datenschutz
-[^3]: SR 220
-[^4]: BSG 153.01
-[^5]: HPI = Harmonisierung der Schweizer Polizeiinformatik
-[^6]: SR 101
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^2]: SR 220
+[^3]: ISDS = Informationssicherheit und Datenschutz
+[^4]: SR 220
+[^5]: BSG 153.01
+[^6]: HPI = Harmonisierung der Schweizer Polizeiinformatik
+[^7]: SR 101

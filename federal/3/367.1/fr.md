@@ -4,8 +4,8 @@ sr: "367.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1053"
 title: "Convention du 2 septembre 2020 entre la Confédération et les cantons sur l'harmonisation et la mise à disposition commune de la technique et de l'informatique policières en Suisse (Convention TIP)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1053/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1053-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1053/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1053-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Convention<br>entre la Confédération et les cantons sur l’harmonisation <br>
 
 (Convention TIP)
 
-du 2 septembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 2 septembre 2020 (État le 1<sup>er</sup> janvier 2022)
 
 Les cantons de Zurich, de Lucerne, d’Uri, de Schwyz, d’Obwald, de Glaris, de Zoug, de Fribourg, de Soleure, de Bâle-Ville, de Bâle-Campagne, de Schaffhouse, d’Appenzell Rhodes-Extérieures, de Saint-Gall, des Grisons, d’Argovie, de Thurgovie, du Tessin, de Vaud, du Valais, de Neuchâtel et du Jura,<br>agissant par l’entremise de leurs directeurs de départements de justice et police,<br>et la Confédération, <br>agissant par l’entremise de la cheffe du Département fédéral de justice et police (DFJP),
 
@@ -144,7 +144,7 @@ Elle se compose:
 - b. du commandant de la police municipale de Zurich, pour autant que le canton de Zurich soit partie à la présente convention;
 - c. du président de la Société des chefs de police des villes de Suisse (SCPVS);
 - d. du directeur de l’Institut Suisse de Police (ISP);
-- e. des directeurs de l’Office fédéral de la police (fedpol), de l’Office fédéral de la protection de la population (OFPP) et de l’Administration fédérale des douanes (AFD).
+- e. des directeurs de l’Office fédéral de la police (fedpol), de l’Office fédéral de la protection de la population (OFPP) et de l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^1].
 
 <sup>3</sup> Si une même personne exerce deux fonctions citées à l’al. 2, elle ne représente à l’assemblée opérationnelle qu’une des deux autorités concernées. L’assemblée stratégique élit le représentant de l’autre autorité.
 
@@ -188,7 +188,7 @@ Il se compose:
 
 ###### Art. 11 Organe de révision
 
-<sup>1</sup> L’organe de révision effectue le contrôle ordinaire en appliquant par analogie les règles du code des obligations[^1] y relatives.
+<sup>1</sup> L’organe de révision effectue le contrôle ordinaire en appliquant par analogie les règles du code des obligations[^2] y relatives.
 
 <sup>2</sup> Il est élu par l’assemblée stratégique.
 
@@ -304,7 +304,7 @@ L’assemblée compétente pour décider du lancement d’un projet définit, se
 
 <sup>6</sup> Les groupes spécialisés sont impliqués à chaque étape du projet.
 
-<sup>7</sup> Le développement de projets se conforme aux normes reconnues. En particulier, un concept SIPD[^2] doit être développé dans le cadre du développement du projet et servir de base à la définition des mesures en matière de sécurité de l’information et de protection des données.
+<sup>7</sup> Le développement de projets se conforme aux normes reconnues. En particulier, un concept SIPD[^3] doit être développé dans le cadre du développement du projet et servir de base à la définition des mesures en matière de sécurité de l’information et de protection des données.
 
 <sup>8</sup> Le prestataire de services prend rapidement les mesures nécessaires pour soutenir la coopération entre les autorités de protection des données de la Confédération et des cantons conformément au droit applicable aux parties.
 
@@ -360,7 +360,7 @@ TIP Suisse n’a pas de but lucratif et ne constitue de patrimoine que pour assu
 
 <sup>3</sup> Pour chaque produit, il est établi au bilan un compte distinct pour chaque collectivité qui y participe. Les crédits provenant de contributions de rachat (art. 21, al. 2) y sont comptabilisés. Chaque collectivité décide de l’affectation d’éventuels soldes positifs selon le droit qui lui est applicable.
 
-<sup>4</sup> Les comptes sont présentés selon une norme comptable reconnue au sens de l’art. 962*a* du code des obligations[^3].
+<sup>4</sup> Les comptes sont présentés selon une norme comptable reconnue au sens de l’art. 962*a* du code des obligations[^4].
 
 <sup>5</sup> L’année d’exercice correspond à l’année civile.
 
@@ -383,7 +383,7 @@ Les questions juridiques en lien avec l’exploitation de TIP Suisse sont soumis
 
 <sup>4</sup> Si une collectivité publique met du personnel à disposition, son droit s’applique aux relations de travail et aux questions connexes, à l’exception de l’art. 10, al. 3.
 
-<sup>5</sup> TIP Suisse répond sur son patrimoine de toute action en responsabilité de l’État fondée sur le droit bernois. La responsabilité subsidiaire du canton de Berne (art. 101, al. 2 de la loi bernoise du 16 septembre 2004 sur le personnel[^4]) est exclue; les obligations de contribution au sens de la présente convention sont applicables.
+<sup>5</sup> TIP Suisse répond sur son patrimoine de toute action en responsabilité de l’État fondée sur le droit bernois. La responsabilité subsidiaire du canton de Berne (art. 101, al. 2 de la loi bernoise du 16 septembre 2004 sur le personnel[^5]) est exclue; les obligations de contribution au sens de la présente convention sont applicables.
 
 <sup>6</sup>
 
@@ -420,7 +420,7 @@ Les décisions administratives prévues par le droit bernois sont rendues:
 
 <sup>4</sup>
 
-Si l’association Applications HIP[^5] décide de sa dissolution et du transfert de son patrimoine à TIP Suisse, alors:
+Si l’association Applications HIP[^6] décide de sa dissolution et du transfert de son patrimoine à TIP Suisse, alors:
 
 - a. celle-ci le reprend intégralement;
 - b. celle-ci poursuit les produits menés au sein l’association;
@@ -481,7 +481,7 @@ Les règles applicables aux bénéficiaires de prestations non-parties (art. 18 
 
 ###### Art. 36 Règlement des différends
 
-Les différends entre les parties à la présente convention, les participants aux projets, et bénéficiaires de prestations non-parties et TIP Suisse sont, autant que possible, réglés par la négociation ou par la médiation (art. 44, al. 3, de la Constitution[^6]).
+Les différends entre les parties à la présente convention, les participants aux projets, et bénéficiaires de prestations non-parties et TIP Suisse sont, autant que possible, réglés par la négociation ou par la médiation (art. 44, al. 3, de la Constitution[^7]).
 
 Décision de l’assemblée constitutive sur l’entrée en vigueur
 
@@ -491,9 +491,10 @@ En date du 14 novembre 2020, le nombre de 18 cantons signataires a été atteint
 
 La Confédération a par ailleurs signé la présente convention en date du 11 décembre 2020. La convention entre en vigueur le 1<sup>er</sup> janvier 2021.
 
-[^1]: RS 220
-[^2]: SIPD = Sécurité de l’information et protection des données.
-[^3]: RS 220
-[^4]: RSB 153.01
-[^5]: HIP = Harmonisation de l’informatique Policière Suisse
-[^6]: RS 101
+[^1]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^2]: RS 220
+[^3]: SIPD = Sécurité de l’information et protection des données.
+[^4]: RS 220
+[^5]: RSB 153.01
+[^6]: HIP = Harmonisation de l’informatique Policière Suisse
+[^7]: RS 101

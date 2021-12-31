@@ -4,18 +4,18 @@ sr: "367.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1053"
 title: "Convenzione del 2 settembre 2020 tra la Confederazione e i Cantoni sull'armonizzazione e la messa a disposizione congiunta della tecnica e dell'informatica di polizia in Svizzera (Convenzione TIP)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1053/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1053-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1053/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1053-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
 367.1
 
-Convenzione<br>tra la Confederazione e i Cantoni sull’armonizzazione e la messa <br>a disposizione congiunta della tecnica e dell’informatica di polizia <br>in Svizzera
+Convenzione<br>tra la Confederazione e i Cantoni sull’armonizzazione e la messa a disposizione congiunta della tecnica e dell’informatica di polizia <br>in Svizzera
 
 (Convenzione TIP)
 
-del 2 settembre 2020 (Stato 1° gennaio 2021)
+del 2 settembre 2020 (Stato 1° gennaio 2022)
 
 I Cantoni di Zurigo, Lucerna, Uri, Svitto, Obvaldo, Glarona, Zugo, Friburgo, Soletta, Basilea Città, Basilea Campagna, Sciaffusa, Appenzello Esterno, San Gallo, Grigioni, Argovia, Turgovia, Ticino, Vaud, Vallese, Neuchâtel e Giura,<br>rappresentati dai direttori dei dipartimenti cantonali di giustizia e polizia, <br>e la Confederazione, <br>rappresentata dal capo del Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -144,7 +144,7 @@ Essa è costituita:
 - b. dal comandante della polizia della città di Zurigo, sempre che il Cantone di Zurigo sia parte nella presente convenzione;
 - c. dal presidente della Società dei capi di polizia delle città svizzere (SCPCS);
 - d. dal direttore dell’Istituto svizzero di polizia (ISP);
-- e. dai direttori dell’Ufficio federale di polizia (fedpol), dell’Ufficio federale della protezione della popolazione (UFPP) e dell’Amministrazione federale delle dogane (AFD).
+- e. dai direttori dell’Ufficio federale di polizia (fedpol), dell’Ufficio federale della protezione della popolazione (UFPP) e Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^1].
 
 <sup>3</sup> Una stessa persona che esercita due funzioni di cui al capoverso 2 rappresenta nell’assemblea operativa soltanto una delle due autorità. L’assemblea strategica elegge un’altra persona in rappresentanza dell’altra autorità.
 
@@ -188,7 +188,7 @@ Essa è costituita:
 
 ###### Art. 11 Organo di revisione
 
-<sup>1</sup> L’organo di revisione effettua una revisione ordinaria applicando, per analogia, le pertinenti disposizioni del Codice delle obbligazioni[^1].
+<sup>1</sup> L’organo di revisione effettua una revisione ordinaria applicando, per analogia, le pertinenti disposizioni del Codice delle obbligazioni[^2].
 
 <sup>2</sup> Esso è eletto dall’assemblea strategica.
 
@@ -304,7 +304,7 @@ L’assemblea competente per la decisione in merito all’avvio di un progetto s
 
 <sup>6</sup> I gruppi specialistici competenti sono coinvolti in tutte le fasi.
 
-<sup>7</sup> L’attuazione dei progetti si basa su norme riconosciute. In particolare, nell’ambito dell’attuazione dei progetti occorre elaborare un piano SIPD[^2] che funga da base per la definizione delle misure in materia di sicurezza delle informazioni e di protezione dei dati.
+<sup>7</sup> L’attuazione dei progetti si basa su norme riconosciute. In particolare, nell’ambito dell’attuazione dei progetti occorre elaborare un piano SIPD[^3] che funga da base per la definizione delle misure in materia di sicurezza delle informazioni e di protezione dei dati.
 
 <sup>8</sup> Il fornitore di prestazioni intraprende tempestivamente quanto necessario per sostenere la collaborazione tra i servizi preposti alla protezione dei dati della Confederazione e dei Cantoni conformemente al diritto applicabile alle parti contraenti.
 
@@ -360,7 +360,7 @@ TIP Svizzera non ambisce al conseguimento di un utile e costituisce un patrimoni
 
 <sup>3</sup> Per ciascun ente pubblico che partecipa a un prodotto è riportato nel bilancio un conto separato per prodotto. Gli accrediti da contributi di riscatto (art. 21 cpv. 2) sono contabilizzati su questi conti. Ciascun ente pubblico decide secondo il proprio diritto in merito a eventuali averi.
 
-<sup>4</sup> La presentazione dei conti è retta da una delle norme contabili riconosciute in virtù dell’articolo 962*a* del Codice delle obbligazioni[^3].
+<sup>4</sup> La presentazione dei conti è retta da una delle norme contabili riconosciute in virtù dell’articolo 962*a* del Codice delle obbligazioni[^4].
 
 <sup>5</sup> L’esercizio finanziario coincide con l’anno civile.
 
@@ -383,7 +383,7 @@ Fatti salvi i capoversi 4 e 5, le questioni giuridiche connesse all’esercizio 
 
 <sup>4</sup> Se un ente pubblico mette a disposizione personale, il suo diritto rimane applicabile ai rapporti di lavoro e alle questioni connesse, fatto salvo l’articolo 10 capoverso 3.
 
-<sup>5</sup> TIP Svizzera risponde con il suo patrimonio in caso di pretese concernenti la responsabilità dello Stato fondate sul diritto bernese. La responsabilità sussidiaria del Cantone di Berna (art. 101 cpv. 2 della legge cantonale del 16 settembre 2004[^4] sul personale) è esclusa; è sostituita dagli impegni contributivi previsti nella presente convenzione.
+<sup>5</sup> TIP Svizzera risponde con il suo patrimonio in caso di pretese concernenti la responsabilità dello Stato fondate sul diritto bernese. La responsabilità sussidiaria del Cantone di Berna (art. 101 cpv. 2 della legge cantonale del 16 settembre 2004[^5] sul personale) è esclusa; è sostituita dagli impegni contributivi previsti nella presente convenzione.
 
 <sup>6</sup>
 
@@ -420,7 +420,7 @@ Se il diritto bernese prevede l’emanazione di una decisione, questa è emanata
 
 <sup>4</sup>
 
-Qualora l’associazione Applicazioni AiP[^5] decida di sciogliersi e di cedere il suo patrimonio a TIP Svizzera, allora:
+Qualora l’associazione Applicazioni AiP[^6] decida di sciogliersi e di cedere il suo patrimonio a TIP Svizzera, allora:
 
 - a. quest’ultima lo riprende integralmente;
 - b. quest’ultima porta avanti i prodotti gestiti dall’associazione;
@@ -481,7 +481,7 @@ Alle parti che hanno denunciato la convenzione si applicano, per quanto riguarda
 
 ###### Art. 36 Composizione delle controversie
 
-Le controversie tra parti contraenti, partecipanti ai progetti, beneficiari di prestazioni senza statuto di parte e TIP Svizzera vanno composte per quanto possibile con il negoziato e la mediazione (art. 44 cpv. 3 Costituzione federale[^6]).
+Le controversie tra parti contraenti, partecipanti ai progetti, beneficiari di prestazioni senza statuto di parte e TIP Svizzera vanno composte per quanto possibile con il negoziato e la mediazione (art. 44 cpv. 3 Costituzione federale[^7]).
 
 Deliberazione dell’assemblea costituente sull’entrata in vigore
 
@@ -491,9 +491,10 @@ In data 14 novembre 2020 è stato raggiunto il quorum di 18 Cantoni firmatari
 
 In data 11 dicembre 2020 la convenzione è stata sottoscritta anche dalla Confederazione. La presente convenzione entra in vigore il 1° gennaio 2021.
 
-[^1]: RS 220
-[^2]: SIPD = sicurezza delle informazioni e protezione dei dati
-[^3]: RS 220
-[^4]: BSG 153.01
-[^5]: AiP = Armonizzazione dell’informatica di polizia svizzera
-[^6]: RS 101
+[^1]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^2]: RS 220
+[^3]: SIPD = sicurezza delle informazioni e protezione dei dati
+[^4]: RS 220
+[^5]: BSG 153.01
+[^6]: AiP = Armonizzazione dell’informatica di polizia svizzera
+[^7]: RS 101
