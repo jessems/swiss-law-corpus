@@ -1,51 +1,100 @@
 ---
 jurisdiction: "BL"
 number: "331.2"
-title: "Dekret über den Steuerfuss 2015"
+title: "Dekret über den Steuerfuss"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331.2/versions/1032/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331.2/versions/3196/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2742"
 format: "lexwork"
 ---
 
 331.2
 
-Dekret<br>über den Steuerfuss 2015
+Dekret<br>über den Steuerfuss
 
-Vom 11.12.2014 (Stand 01.01.2015)
+(Steuerfussdekret BL)
+
+Vom 16.12.2021 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf § 19<sup>bis</sup> des Gesetzes vom 7. Februar 1974[^1] über die Staats- und Gemeindesteuern (Steuergesetz) sowie gestützt auf § 32b Absatz 3 des Finanzhaushaltsgesetzes vom 18. Juni 1987[^2],
+gestützt auf § 19<sup>bis</sup> Abs. 1 des Gesetzes vom 7. Februar 1974[^1] über die Staats- und Gemeindesteuern (Steuergesetz),
 
 beschliesst:
 
-###### § 1 Steuerfuss 2015
+###### § 1 Steuerfuss 2009
 
-<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2015 beträgt 100%.
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2009 beträgt 100 %.
 
-###### § 2 Inkrafttreten
+###### § 2 Steuerfuss 2010
 
-<sup>1</sup> Dieses Dekret tritt am 1. Januar 2015 in Kraft.
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2010 beträgt 100 %.
 
-GS 2014.115
+###### § 3 Steuerfuss 2011
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2011 beträgt 100 %.
+
+###### § 4 Steuerfuss 2012
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2012 beträgt 100 %.
+
+###### § 5 Steuerfuss 2013
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2013 beträgt 100 %.
+
+###### § 6 Steuerfuss 2014
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2014 beträgt 100 %.
+
+###### § 7 Steuerfuss 2015
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2015 beträgt 100 %.
+
+###### § 8 Steuerfuss 2016
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2016 beträgt 100 %.
+
+###### § 9 Steuerfuss 2017
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2017 beträgt 100 %.
+
+###### § 10 Steuerfuss 2018
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2018 beträgt 100 % der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+
+###### § 11 Steuerfuss 2019
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2019 beträgt 100 % der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+
+###### § 12 Steuerfuss 2020
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2020 beträgt 100 % der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+
+###### § 13 Steuerfuss 2021
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2021 beträgt 100 % der normalen Staatsteuer vom Einkommen der natürlichen Personen.
+
+###### § 14 Steuerfuss 2022
+
+<sup>1</sup> Der kantonale Einkommenssteuerfuss für das Steuerjahr 2022 beträgt 100 % der normalen Staatssteuer vom Einkommen der natürlichen Personen.
+
+GS 2022.001
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/601)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11320)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| 11.12.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014.115 |
+| 16.12.2021 | 01.01.2022 | Erlass | Erstfassung | GS 2022.001 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| Erlass | 11.12.2014 | 01.01.2015 | Erstfassung | GS 2014.115 |
+| Erlass | 16.12.2021 | 01.01.2022 | Erstfassung | GS 2022.001 |
 
-[^1]: GS 25.427, SGS 331
-[^2]: GS 29.492, SGS 310
+[^1]: SGS 331
