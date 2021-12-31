@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Ordinanza del 20 aprile 2016 concernente il controllo della provenienza legale dei prodotti della pesca marittima importati"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-272-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-272-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente il controllo della provenienza legale dei prodotti della pesca marittima importati
 
-del 20 aprile 2016 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 20 aprile 2016 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -157,7 +157,7 @@ Per la notifica preventiva, la persona responsabile deve registrare le scansioni
 
 ###### Art. 13 Organi di controllo
 
-L’USAV e l’Amministrazione federale delle dogane (AFD) sono gli organi di controllo responsabili dell’applicazione della presente ordinanza.
+L’USAV e l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^5] gli organi di controllo responsabili dell’applicazione della presente ordinanza.
 
 ###### Art. 14 Controlli
 
@@ -175,7 +175,7 @@ Gli organi di controllo contestano le partite che non provengono dagli Stati di 
 
 ###### Art. 16 Provvedimenti
 
-<sup>1</sup> L’AFD trattiene nell’ufficio doganale o nel posto di ispezione frontaliero le partite per le quali manca il numero di rilascio oppure per le quali vi è il sospetto che le condizioni di importazione non siano rispettate. Informa l’USAV, che decide la procedura da seguire.
+<sup>1</sup> L’UDSC trattiene nell’ufficio doganale o nel posto di ispezione frontaliero le partite per le quali manca il numero di rilascio oppure per le quali vi è il sospetto che le condizioni di importazione non siano rispettate. Informa l’USAV, che decide la procedura da seguire.
 
 <sup>2</sup> L’USAV nega il rilascio delle partite contestate.
 
@@ -187,7 +187,7 @@ Le infrazioni degli articoli 4, 8, 11 e 12 sono punibili ai sensi dell’articol
 
 ###### Art. 18
 
-<sup>1</sup> La riscossione di tasse e la fatturazione di spese sono rette dall’ordinanza del 30 ottobre 1985[^5] sulle tasse dell’USAV.
+<sup>1</sup> La riscossione di tasse e la fatturazione di spese sono rette dall’ordinanza del 30 ottobre 1985[^6] sulle tasse dell’USAV.
 
 <sup>2</sup> Per l’esame delle partite notificate preventivamente l’USAV emette alla persona responsabile una fattura di 60 franchi per ciascuna partita.
 
@@ -195,7 +195,7 @@ Le infrazioni degli articoli 4, 8, 11 e 12 sono punibili ai sensi dell’articol
 
 ###### Art. 19 Scambio di informazioni tra gli organi di controllo
 
-L’USAV e l’AFD si scambiano le informazioni necessarie all’adempimento dei loro compiti.
+L’USAV e l’UDSC si scambiano le informazioni necessarie all’adempimento dei loro compiti.
 
 ###### Art. 20 Dati del sistema d’informazione
 
@@ -225,7 +225,7 @@ Per tutte le altre partite, nel sistema d’informazione vengono registrati i da
 
 <sup>1</sup> Le persone responsabili inseriscono i dati di cui all’articolo 20 capoverso 1 lettere a–f nel sistema d’informazione.
 
-<sup>2</sup> I dati di cui all’articolo 20 capoverso 1 lettere a–c già registrati nel sistema d’informazione veterinario TRACES in conformità con la decisione 2004/292/CE[^6] vengono automaticamente ripresi nel sistema d’informazione.
+<sup>2</sup> I dati di cui all’articolo 20 capoverso 1 lettere a–c già registrati nel sistema d’informazione veterinario TRACES in conformità con la decisione 2004/292/CE[^7] vengono automaticamente ripresi nel sistema d’informazione.
 
 <sup>3</sup> Se per motivi tecnici le persone responsabili non hanno accesso al sistema d’informazione, i collaboratori dell’USAV inseriscono i dati di cui all’articolo 20 capoverso 1 lettere a–f nel sistema d’informazione.
 
@@ -250,13 +250,13 @@ Se sussistono dubbi sulla provenienza legale di una partita, le scansioni dei do
 - e. organizzazioni internazionali per la nutrizione e la pesca;
 - f. organi di polizia nazionali e internazionali.
 
-###### Art. 24[^7] Sicurezza informatica
+###### Art. 24[^8] Sicurezza informatica
 
-I provvedimenti volti a garantire la sicurezza informatica sono retti dall’ordinanza del 27 maggio 2020[^8] sui ciber-rischi.
+I provvedimenti volti a garantire la sicurezza informatica sono retti dall’ordinanza del 27 maggio 2020[^9] sui ciber-rischi.
 
 ###### Art. 25 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^9] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^10] sull’archiviazione.
 
 <sup>2</sup> I dati sono cancellati al più tardi dopo dieci anni.
 
@@ -515,7 +515,6 @@ Allegato 1
 |  | ex 1999 |
 |  | ex 2010 |
 |  | ex 2090 |
-| Voce di tariffa |  |
 | 1605 |  |
 |  | ex 1000 |
 |  | ex 2100 |
@@ -644,8 +643,9 @@ Allegato 5
 [^2]: RS 631.0
 [^3]: Regolamento (CE) n. 282/2004 della Commissione, del 18 febbraio 2004, che adotta un documento per la dichiarazione ed il controllo veterinario degli animali che provengono dai paesi terzi e sono introdotti nella Comunità, GU L 49 del 19.2.2004, pag. 11; modificato da ultimo dal regolamento (CE) n. 585/2004, GU L 91 del 30.3.2004, pag. 17.
 [^4]: Regolamento (CE) n. 136/2004 della Commissione, del 22 gennaio 2004, che fissa le modalità dei controlli veterinari da effettuare ai posti d’ispezione frontalieri della Comunità sui prodotti importati da paesi terzi, GU L 21 del 28.1.2004, pag. 11; modificato da ultimo dal regolamento di esecuzione (UE) n. 494/2014, GU L 139 del 14.5.2014, pag. 11.
-[^5]: RS 916.472
-[^6]: Decisione 2004/292/CE della Commissione, del 30 marzo 2004, relativa all’applicazione del sistema TRACES recante modifica della decisione 92/486/CEE, GU L 94 del 31.3.2004, pag. 63; modificata da ultimo dalla decisione 2005/515/CE, GU L 187 del 19.7.2005, pag. 29.
-[^7]: Nuovo testo giusta l’all. n. 27 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^8]: RS 120.73
-[^9]: RS 152.1
+[^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^6]: RS 916.472
+[^7]: Decisione 2004/292/CE della Commissione, del 30 marzo 2004, relativa all’applicazione del sistema TRACES recante modifica della decisione 92/486/CEE, GU L 94 del 31.3.2004, pag. 63; modificata da ultimo dalla decisione 2005/515/CE, GU L 187 del 19.7.2005, pag. 29.
+[^8]: Nuovo testo giusta l’all. n. 27 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^9]: RS 120.73
+[^10]: RS 152.1

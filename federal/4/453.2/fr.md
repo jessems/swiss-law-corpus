@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Ordonnance du 20 avril 2016 sur le contrôle de l'origine licite des produits de la pêche maritime importés"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-272-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-272-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le contrôle de l’origine licite des produits de la pêche maritime importés
 
-du 20 avril 2016 (Etat le 1<sup>er</sup> avril 2021)
+du 20 avril 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -157,7 +157,7 @@ Pour la notification préalable, la personne responsable doit enregistrer dans l
 
 ###### Art. 13 Organes de contrôle
 
-L’OSAV et l’Administration fédérale des douanes (AFD) sont compétents pour l’exécution de la présente ordonnance en tant qu’organes de contrôle.
+L’OSAV et l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^5] sont compétents pour l’exécution de la présente ordonnance en tant qu’organes de contrôle.
 
 ###### Art. 14 Contrôles
 
@@ -175,7 +175,7 @@ Les organes de contrôle contestent les lots qui ne proviennent pas des États d
 
 ###### Art. 16 Mesures
 
-<sup>1</sup> L’AFD retient au bureau de douane ou au poste d’inspection frontalier les lots dépourvus du numéro de mainlevée ou qui ne semblent pas remplir les conditions d’importation. Elle informe l’OSAV, qui décide de la suite à donner.
+<sup>1</sup> L’OFDF retient au bureau de douane ou au poste d’inspection frontalier les lots dépourvus du numéro de mainlevée ou qui ne semblent pas remplir les conditions d’importation. Il informe l’OSAV, qui décide de la suite à donner.
 
 <sup>2</sup> L’OSAV refuse la mainlevée des lots contestés.
 
@@ -187,7 +187,7 @@ Les infractions aux art. 4, 8, 11 et 12 sont punies conformément à l’art. 26
 
 ###### Art. 18
 
-<sup>1</sup> La perception des émoluments et des débours est régie par l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^5].
+<sup>1</sup> La perception des émoluments et des débours est régie par l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^6].
 
 <sup>2</sup> L’OSAV facture à la personne responsable un émolument de 60 francs pour le contrôle des lots préalablement notifiés.
 
@@ -195,7 +195,7 @@ Les infractions aux art. 4, 8, 11 et 12 sont punies conformément à l’art. 26
 
 ###### Art. 19 Échange d’informations entre les organes de contrôle
 
-L’OSAV et l’AFD échangent toutes les informations nécessaires à l’accomplissement de leurs tâches.
+L’OSAV et l’OFDF échangent toutes les informations nécessaires à l’accomplissement de leurs tâches.
 
 ###### Art. 20 Données du système d’information
 
@@ -225,7 +225,7 @@ Pour tous les autres lots, les données suivantes sont saisies dans le système 
 
 <sup>1</sup> Les personnes responsables saisissent les données visées à l’art. 20, al. 1, let. a à f, dans le système d’information.
 
-<sup>2</sup> Les données visées à l’art. 20, al. 1, let. a à c, qui sont déjà saisies dans le système d’information vétérinaire TRACES conformément à la décision 2004/292/CE[^6], sont automatiquement reprises dans le système d’information.
+<sup>2</sup> Les données visées à l’art. 20, al. 1, let. a à c, qui sont déjà saisies dans le système d’information vétérinaire TRACES conformément à la décision 2004/292/CE[^7], sont automatiquement reprises dans le système d’information.
 
 <sup>3</sup> Si les personnes responsables n’ont pas accès au système d’information pour des raisons techniques, ce sont les collaborateurs de l’OSAV qui saisissent les données visées à l’art. 20, al. 1, let. a à f, dans le système d’information.
 
@@ -250,13 +250,13 @@ S’il existe des doutes sur l’origine licite d’un lot et pour autant que le
 - e. les organisations internationales de l’alimentation et de la pêche;
 - f. les organes policiers nationaux et internationaux.
 
-###### Art. 24[^7] Sécurité informatique
+###### Art. 24[^8] Sécurité informatique
 
-Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^8].
+Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^9].
 
 ###### Art. 25 Archivage et suppression des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^9].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^10].
 
 <sup>2</sup> Les données sont supprimées au plus tard après dix ans.
 
@@ -641,8 +641,9 @@ Annexe 5
 [^2]: RS 631.0
 [^3]: Règlement (CE) no 282/2004 de la Commission du 18 février 2004 relatif à l’établissement d’un document pour la déclaration et le contrôle vétérinaire des animaux en provenance des Etats tiers et introduits dans la Communauté, JO L 49 du 19.2.2004, p. 11; modifié en dernier lieu par le règlement (CE) no 585/2004, JO L 91 du 30.3.2004, p. 17.
 [^4]: Règlement (CE) no 136/2004 de la Commission du 22 janvier 2004 fixant les procédures des contrôles vétérinaires aux postes d’inspection frontaliers de la Communauté lors de l’importation des produits en provenance de pays tiers, JO L 21 du 28.1.2004, p. 11; modifié en dernier lieu par le règlement d’exécution (UE) no 494/2014, JO L 139 du 14.5.2014, p. 11.
-[^5]: RS 916.472
-[^6]: Décision 2004/292/CE de la Commission du 30 mars 2004 relative à la mise en application du système TRACES et modifiant la décision 92/486/CEE, JO L 94 du 31.3.2004, p. 63; modifiée en dernier lieu par la décision 2005/515/CE, JO L 187 du 19.7.2005, p. 29.
-[^7]: Nouvelle teneur selon l’annexe ch. 27 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^8]: RS 120.73
-[^9]: RS 152.1
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: RS 916.472
+[^7]: Décision 2004/292/CE de la Commission du 30 mars 2004 relative à la mise en application du système TRACES et modifiant la décision 92/486/CEE, JO L 94 du 31.3.2004, p. 63; modifiée en dernier lieu par la décision 2005/515/CE, JO L 187 du 19.7.2005, p. 29.
+[^8]: Nouvelle teneur selon l’annexe ch. 27 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^9]: RS 120.73
+[^10]: RS 152.1
