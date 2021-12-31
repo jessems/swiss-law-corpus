@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2021-04-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/1915/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/2098/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 01.04.2021)
+vom 03.04.2001 (Stand 01.01.2022)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -105,7 +105,7 @@ beschliesst:
 
 - a) Departementssekretariat
 - b) Landesbuchhaltung
-- c) Finanzcontrolling
+- c) \* Finanzkontrolle
 - d) Amt für Informatik
 - e) Schatzungsamt
 - f) Steuerverwaltung
@@ -117,6 +117,7 @@ beschliesst:
   -  für landwirtschaftliche Grundstücke
   -  für nichtlandwirtschaftliche Grundstücke
 - b) Informatikstrategiekommission
+- c) \* Schätzungskommission für Marktwert und Bodenmehrwert
 
 <sup>3</sup> Weitere Aufgaben:
 
@@ -133,7 +134,7 @@ beschliesst:
 - a) Departementssekretariat
 - b) Gesundheitsamt
 - c) Interkantonales Labor (extern)
-- d) Kantonsarzt
+- d) \* ...
 - e) Sozialamt
 - f) \* Sekretariat Kindes- und Erwachsenenschutz
 
@@ -142,7 +143,7 @@ beschliesst:
 - a) Aufsichtsbehörde der Ausgleichskasse
 - b) Asylkommission
 - c) \* …
-- d) Heimkommission Torfnest
+- d) \* ...
 - e) \* Verwaltungsrat des Gesundheitszentrums Appenzell
 - f) Kommission für Gesundheitsförderung
 
@@ -171,9 +172,9 @@ beschliesst:
 - c) Kantonspolizei
 - d) Verwaltungspolizei
 - e) Amt für Ausländerfragen
-- f) \* Amt für Militär
+- f) \* Amt für Militär und Bevölkerungsschutz
 - g) Zivilstandsamt
-- h) \* Amt für Bevölkerungsschutz
+- h) \* ...
 - i) \* …
 - j) Gerichtskanzlei
 - k) \* …
@@ -263,12 +264,18 @@ beschliesst:
 - d) Kommunikationsstelle
 - e) Landesarchiv
 - f) Kantonsbibliothek
+- g) \* Beauftragte oder Beauftragter digitale Verwaltung
 
 <sup>2</sup> Kommissionen:
 
 - a) Schlichtungsstelle für Mietverhältnisse
-- b) Stiftungsrat "Landammann Dr. Albert Broger"
-- c) \* Stiftungsrat "Pro Innerrhoden" mit Museum Appenzell
+- b) \* ...
+- c) \* ...
+
+<sup>3</sup> Weitere Aufgaben: \*
+
+- a) Stiftung Pro Innerrhoden
+- b) Stiftung Landammann Dr. Albert Broger
 
 ###### Art. 10 \*
 
@@ -347,6 +354,16 @@ cGS -
 | 23.06.2020 | 01.07.2020 | Art. 9 Abs. 2, c) | geändert | 2020-17 |
 | 01.09.2020 | 01.04.2021 | Art. 8 Abs. 1, h) | geändert | 2021-7 |
 | 01.09.2020 | 01.04.2021 | Art. 8 Abs. 1, i) | geändert | 2021-7 |
+| 28.09.2021 | 01.01.2022 | Art. 4 Abs. 1, c) | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 4 Abs. 2, c) | eingefügt | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 5 Abs. 1, d) | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 5 Abs. 2, d) | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 6 Abs. 1, f) | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 6 Abs. 1, h) | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 9 Abs. 1, g) | eingefügt | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 9 Abs. 2, b) | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 9 Abs. 2, c) | geändert | 2021-29 |
+| 28.09.2021 | 01.01.2022 | Art. 9 Abs. 3 | eingefügt | 2021-29 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -375,13 +392,17 @@ cGS -
 | Art. 3 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | - |
 | Art. 3 Abs. 4, a) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 4 | 03.05.2011 | 03.05.2011 | geändert | - |
+| Art. 4 Abs. 1, c) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
+| Art. 4 Abs. 2, c) | 28.09.2021 | 01.01.2022 | eingefügt | 2021-29 |
 | Art. 4 Abs. 3, a) | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 4 Abs. 4 | 22.01.2019 | 22.01.2019 | eingefügt | 1-2019 |
 | Art. 5 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 5 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
+| Art. 5 Abs. 1, d) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 5 Abs. 1, f) | 01.12.2015 | 01.01.2016 | geändert | - |
 | Art. 5 Abs. 1, f) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 5 Abs. 2, c) | 05.12.2017 | 01.01.2018 | aufgehoben | -- |
+| Art. 5 Abs. 2, d) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 5 Abs. 2, e) | 05.12.2017 | 01.01.2018 | geändert | -- |
 | Art. 5 Abs. 3 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 5 Abs. 3, a) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
@@ -395,7 +416,9 @@ cGS -
 | Art. 6 | 01.07.2003 | 01.07.2003 | geändert | - |
 | Art. 6 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 6 Abs. 1, f) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
+| Art. 6 Abs. 1, f) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 6 Abs. 1, h) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
+| Art. 6 Abs. 1, h) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 6 Abs. 1, i) | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 6 Abs. 1, i) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 6 Abs. 1, k) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
@@ -416,8 +439,12 @@ cGS -
 | Art. 9 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 9 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 9 Abs. 1, c) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
+| Art. 9 Abs. 1, g) | 28.09.2021 | 01.01.2022 | eingefügt | 2021-29 |
+| Art. 9 Abs. 2, b) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
 | Art. 9 Abs. 2, c) | 05.12.2017 | 01.01.2018 | eingefügt | - |
 | Art. 9 Abs. 2, c) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
+| Art. 9 Abs. 2, c) | 28.09.2021 | 01.01.2022 | geändert | 2021-29 |
+| Art. 9 Abs. 3 | 28.09.2021 | 01.01.2022 | eingefügt | 2021-29 |
 | Art. 10 | 01.07.2003 | 01.07.2003 | geändert | - |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
