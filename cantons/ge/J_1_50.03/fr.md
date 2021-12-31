@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201574/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218671/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
 
 rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Contrat-type de travail avec
 salaires minimaux impératifs de
@@ -70,13 +71,16 @@ de l’article 34d du règlement sur l'assurance-vieillesse et survivants, du 31
 k) aux secrétaires personnels, assistants administratifs employés par des personnes physiques ou ménages
 privés.(3)
 Art. 2
+
 Dérogations
-1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en
-italiques.
-2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
-silgeneve, 1
+
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
+1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en
+
+italiques.
+2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
 
 Chapitre II
 
@@ -130,36 +134,83 @@ Obligations de l’employeur
 
 Art. 10
 Salaires (art. 322, 322c et 360a CO)
-1 Les salaires minimaux sont les suivants :
-fr./mois
-a) Jardinier et jardinière qualifiés avec CFC ou
-4 909 fr.
-porteurs d’un titre ou d’une expérience équivalents
-b) Employé qualifié avec CFC ou, dans les métiers
-ci-après, porteur d’un titre ou d’une expérience de
-4 512 fr.
+1 Les salaires minimaux bruts sont les suivants :
+Catégories salariales
+fr. x 12
+Jardinier et jardinière porteurs
+d'un CFC ou d’un titre ou d’une
+expérience équivalents
+Employé porteur d'un CFC ou,
+dans les métiers ci-après, d’un
+titre ou d’une expérience de
 5 ans équivalents :
-– cuisiniers/cuisinières et chauffeurs
-– maîtres d'hôtel et gouvernantes
-4 512 fr.
-c) Employé qualifié avec AFP
-4 512 fr.
-d) Employé qualifié porteur d’un autre titre
-e) Employé non qualifié avec au moins 4 ans
-4 512 fr.
-d’expérience professionnelle utile au poste
-4 512 fr.(5)
-f) Employé non qualifié
-1bis Entre 20 h 00 et 07 h 00, le travailleur perçoit du salaire minimum visé à l'alinéa 1 :
-silgeneve, 2
+– cuisiniers, cuisinières et
+chauffeurs
+
+fr. x 13
+
+fr./h.
+
+4 939,35
+
+4 559,40
+
+25,33
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
+– maîtres d'hôtel et
+gouvernantes
+Employé porteur d'un AFP
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Employé porteur d’un autre
+titre
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Employé non qualifié avec
+4 ans d’expérience
+professionnelle utile au poste
+
+4 537,65
+
+4 188,60
+
+23,27
+
+Employé non qualifié
+
+4 537,65
+
+4 188,60
+
+23,27(6)
+
+1bis Entre 20 h 00 et 07 h 00, le travailleur perçoit du salaire minimum visé à l'alinéa 1 :
+
 a) 60%, pour les veilles de nuit accomplies sans interruption;
 b) 80%, pour chaque nuit de veille nécessitant une intervention de sa part;
 c) 125%, pour les nuits de veille nécessitant plus d'une intervention de sa part;
 d) 125%, pour le travail de nuit.(5)
-2 Le travailleur ne peut prétendre à sa collocation dans l’une des deux premières catégories (a et b) qu’à partir
-du jour où il a remis à l’employeur toutes les attestations nécessaires.
+2 L'employé peut prétendre à sa collocation dans une catégorie salariale à partir du jour où il a remis à
+l'employeur les attestations correspondantes.(6)
 3 Les montants ci-dessus comprennent le salaire en nature pour le logement et pour la nourriture. S’il est logé
 ou nourri par l’employeur, le travailleur reçoit en espèces la différence entre ces montants et la valeur du
 logement ou de la nourriture selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type.
@@ -196,29 +247,19 @@ Art. 12
 Absence de l’employeur
 En cas d’absence de l’employeur, le travailleur a droit à son salaire en espèces et en nature; à sa demande,
 l’employeur lui verse une indemnité de nourriture calculée au minimum selon les normes AVS en vigueur.
-Art. 13
-Maladie (art. 324a CO)
+Art. 13(6) Maladie (art. 324a CO)
 1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant
 720 jours dans une période de 900 jours. Les primes sont payées paritairement chaque mois, sauf accord écrit
-mettant la totalité des primes à la charge de l’employeur.(1)
-2 En l’absence d’assurance, lorsque les rapports de travail ont duré plus de 3 mois ou ont été conclus pour plus
-de 3 mois, l’employeur verse au travailleur le salaire pour un temps limité s’il est empêché de travailler pour un
-motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
-a) 3 semaines au cours de la première année de service chez le même employeur;
-b) 1 mois, dès 1 an de service chez le même employeur;(4)
-c) 2 mois, dès 2 ans de service chez le même employeur;(4)
-d) 3 mois, dès 5 ans de service chez le même employeur;(4)
-e) 4 mois, dès 10 ans de service chez le même employeur.(4)
-3 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas
-responsable du défaut d’assurance.
-Art. 14
-
-Accidents (art. 324b CO)
-silgeneve, 3
+mettant la totalité des primes à la charge de l’employeur.
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
-1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins
+2 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas
 
+responsable du défaut d’assurance.
+Art. 14
+Accidents (art. 324b CO)
+1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins
 8 heures par semaine, contre les accidents non professionnels.
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents
 non professionnels à la charge de l’employé.
@@ -274,13 +315,13 @@ s’applique aux travailleurs payés à l’heure et qui travaillent le 1 er ao�
 Art. 20
 Absences justifiées (art. 329 al. 3 CO)
 1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 a) 3 jours de congé en cas de mariage du travailleur ou d’enregistrement de partenariat;
 b) 3 jours de congé lors de la naissance d’un enfant;
 c) 3 jours de congé en cas de décès du conjoint, d'un partenaire enregistré, d’un père, d’une mère ou d’un
 enfant;
-silgeneve, 4
-
-rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 d) 2 jours de congé en cas de décès d’un frère, d’une sœur ou de leur conjoint, des grands-parents, ainsi que
 des beaux-parents;
 e) 1 jour de congé en cas de décès d’un oncle ou d’une tante.
@@ -290,6 +331,10 @@ supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
 vigueur.
 4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
+5 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
+(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
+(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
+maternité et d'adoption, du 21 avril 2005.(6)
 Art. 21
 Vacances (art. 329a et 329d CO)
 1 La durée des vacances annuelles payées obligatoires est de :
@@ -336,7 +381,11 @@ surveillance.
 2 Ils sont chargés notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes
 gens et des personnes en formation ainsi que la sécurité des installations.
 Art. 25
+
 Juridiction
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent
 contrat-type.
 
@@ -348,18 +397,14 @@ Art. 26
 Clause abrogatoire
 Le contrat-type de travail pour les travailleurs de l'économie domestique à temps complet et à temps partiel, du
 30 mars 2004, est abrogé.
-silgeneve, 5
-
-rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
 Art. 27
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe(3)
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse
-suivante :
-http://www.ge.ch/legislation/rsg/f/rsg_j1_50p03.html
+l'adresse suivante :
+https://silgeneve.ch/legis
 L'ordonnance fédérale du 6 juin 2011 sur les domestiques privés peut être téléchargée à l'adresse Internet
 suivante :
 http://www.admin.ch/ch/f/rs/1/192.126.fr.pdf
@@ -372,17 +417,13 @@ Par jour
 – logement
 Total journalier
 
+RSG
+
 3,50 fr.
 10,00 fr.
 8,00 fr.
 11,50 fr.
 33,00 fr.(4)
-
-Le salaire horaire minimum brut, sans les suppléments et indemnités, s’obtient en divisant le salaire mensuel
-minimum brut par les 195 heures travaillées par mois correspondant à un horaire hebdomadaire de 45 heures
-(ex. : employé non qualifié : 4 512 francs/mois : 195 heures = 23,14 francs/heure).(5)
-
-RSG
 
 Intitulé
 
@@ -407,10 +448,6 @@ n.t. : 1/4d, 10/1, 10/8, 13/2b, 13/2c,
 13/2d, 13/2e, annexe (paragraphe 4),
 annexe (paragraphe 5);
 a. : 1/4l, annexe (paragraphe 6)
-5. n.t. : 1/2, 1/4d, 1/4h, 7 (note), 10/1,
-10/1bis, 10/8, 10bis/4, 17, 24, annexe
-(paragraphe 4);
-a. : 7/3
 
 Date
 d'adoption
@@ -434,8 +471,23 @@ vigueur
 
 01.01.2018
 
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
+5. n.t. : 1/2, 1/4d, 1/4h, 7 (note), 10/1,
+10/1bis, 10/8, 10bis/4, 17, 24, annexe
+(paragraphe 5);
+a. : 7/3
+6. n. : 20/5;
+n.t. : 10/1, 10/2, 13;
+a. : annexe (paragraphe 5)
+
 15.12.2020
 
 01.01.2021
 
-silgeneve, 6
+17.12.2021
+
+01.01.2022
+
+Source SILGENEVE PUBLIC, 7
