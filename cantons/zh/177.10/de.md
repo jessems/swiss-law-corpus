@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Personalgesetz"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/124418/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ sehen ist.
 2 Aufsichtsbehörden sind der Regierungsrat und die Vorsteherinnen und Vorsteher seiner Direktionen, die Staatsschreiberin oder der
 Staatsschreiber, das Obergericht, das Verwaltungsgericht, das Sozialversicherungsgericht, die Ombudsperson, die Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.15
 
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 1
 
@@ -125,7 +125,7 @@ weise über die berufliche Ausbildung und die bisherige Tätigkeit vorzulegen.
 und zusätzliche Personendaten einholen, soweit dies für die Beurteilung der Eignung, der Leistung und des Verhaltens erforderlich ist.
 3 Der Regierungsrat regelt die Einzelheiten.
 
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 3
 
@@ -232,7 +232,7 @@ ab dem 3. Dienstjahr sechs Monate. Der Regierungsrat bezeichnet die
 entsprechenden Funktionen.
 3 Vorbehalten bleibt im Einzelfall die Abkürzung oder Verlängerung der Kündigungsfrist im gegenseitigen Einvernehmen.
 
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 5
 
@@ -340,7 +340,7 @@ im Falle einer betrieblichen Restrukturierung nach Vollendung des
 d. Die Entlassung ist nicht auf ein Verschulden der oder des Angestellten zurückzuführen.
 e. Den Angestellten kann keine zumutbare Stelle angeboten oder vermittelt werden.
 2 Die Fristen und Termine gemäss § 17 gelten sinngemäss.
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 7
 
@@ -428,7 +428,7 @@ b. ein längerer Arbeitsweg und eine Herabsetzung des Bruttogehalts
 aufgrund der persönlichen Verhältnisse der oder des Angestellten
 vertretbar sind.
 
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 9
 
@@ -521,7 +521,7 @@ III. Rechte und Pflichten der Angestellten
 A. Rechte
 § 39. 1 Der Kanton17 achtet die Persönlichkeit der Angestellten Schutz der
 und schützt sie. Er nimmt auf deren Gesundheit gebührend Rücksicht. Persönlichkeit
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 11
 
@@ -618,7 +618,7 @@ Arbeitszeugnis
 über die Art und die Dauer des Arbeitsverhältnisses sowie über ihre
 Leistungen und ihr Verhalten Auskunft gibt.
 
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 13
 
@@ -706,7 +706,7 @@ b. aus dienstrechtlichen Gründen.
 3 Mit der Durchführung einer vertrauensärztlichen Untersuchung
 aus dienstrechtlichen Gründen kann die zuständige Vorsorgeeinrichtung oder eine andere Stelle schriftlich beauftragt werden.16
 
-1. 7. 15 - 89
+1. 1. 22 - 115
 
 15
 
@@ -714,7 +714,26 @@ aus dienstrechtlichen Gründen kann die zuständige Vorsorgeeinrichtung oder ein
 
 Personalgesetz (PG)
 
-IV. Schlussbestimmungen
+IV. Administrativuntersuchung21
+Mitwirkungspflicht
+
+§ 55 a.21 Die in eine Administrativuntersuchung einbezogenen Angestellten sind verpflichtet, an der Abklärung des Sachverhalts persönlich mitzuwirken. Die Mitwirkungspflicht entfällt, wenn sie sich dadurch
+strafrechtlich belasten würden.
+
+Mitteilungspflichten der
+Strafbehörden
+
+§ 55 b.21 1 Strafverfolgungsbehörden teilen den Behörden gemäss
+§ 4 die Eröffnung einer Strafuntersuchung gegen Angestellte mit, wenn
+diese verdächtigt werden, ein Verbrechen oder Vergehen verübt zu haben,
+a. bei Ausübung ihrer Tätigkeit,
+b. mit dem der Kanton geschädigt werden kann,
+c. das mit ihrer Tätigkeit nicht vereinbar erscheint, insbesondere weil
+es das Ansehen des Arbeitgebers oder das Vertrauen in die ordnungsgemässe Erfüllung öffentlicher Aufgaben erheblich beeinträchtigt.
+2 Strafverfolgungsbehörden und Gerichte stellen den Behörden den
+rechtskräftigen Entscheid zu.
+
+V.22 Schlussbestimmungen
 Vollzug
 
 § 56. 1 Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3,
@@ -731,9 +750,14 @@ Regierungsrat und bereitet personalrechtliche Erlasse vor. Es wirkt
 auf den rechtsgleichen und einheitlichen Vollzug des Personalrechts
 der Gesamtverwaltung hin und unterstützt darin die Direktionen.
 
-Übergangsbestimmungen
+16
 
-§ 57. 1 Für alle beim Inkrafttreten dieses Gesetzes bereits bestehenden Arbeitsverhältnisse gelten ab diesem Zeitpunkt das Personalgesetz und seine Ausführungserlasse. Soweit bisherige Anstellungsverhältnisse mit dem neuen Personalrecht nicht übereinstimmen, gehen
+Personalgesetz (PG)
+
+177.10
+
+§ 57. 1 Für alle beim Inkrafttreten dieses Gesetzes bereits beste- Übergangshenden Arbeitsverhältnisse gelten ab diesem Zeitpunkt das Personal- bestimmungen
+gesetz und seine Ausführungserlasse. Soweit bisherige Anstellungsverhältnisse mit dem neuen Personalrecht nicht übereinstimmen, gehen
 dessen Bestimmungen vor. Vorbehalten bleiben Abs. 2 bis 4.
 2 Die beim Inkrafttreten dieses Gesetzes auf Amtsdauer gewählten
 Beamtinnen und Beamten gelten ab diesem Zeitpunkt als unbefristet
@@ -743,16 +767,7 @@ beibehalten wird.
 3 Für ohne Vorbehalt gewählte Beamtinnen und Beamte gilt bis
 zum Ablauf der Amtsdauer für die Beendigung des Arbeitsverhältnisses das alte Recht.
 4 Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
-
-Änderung bisherigen Rechts
-
-§ 58. Die nachstehenden Gesetze werden wie folgt geändert: . . .8
-
-16
-
-Personalgesetz (PG)
-
-177.10
+§ 58. Die nachstehenden Gesetze werden wie folgt geändert: . . .8 Änderung bisherigen Rechts
 
 § 59. 1 Dieses Gesetz untersteht der Volksabstimmung.
 Inkrafttreten
@@ -773,7 +788,19 @@ In Kraft seit 1. Juli 1999 (OS 55, 62).
 302).
 10 Fassung gemäss G vom 26. September 2005 (OS 60, 517; ABl 2005, 4). In Kraft
 seit 1. Januar 2006.
-11 Fassung gemäss G über die Verselbstständigung der Versicherungskasse für
+2
+
+1. 1. 22 - 115
+
+17
+
+177.10
+
+11
+
+Personalgesetz (PG)
+
+Fassung gemäss G über die Verselbstständigung der Versicherungskasse für
 das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft
 seit 1. Mai 2007 (OS 62, 152).
 12 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
@@ -797,8 +824,9 @@ Kraft seit 1. Mai 2015.
 Kraft seit 1. Mai 2015.
 20 Aufgehoben durch G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In
 Kraft seit 1. Mai 2015.
-2
+21 Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021
+(OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+22 Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021
+(OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
 
-1. 7. 15 - 89
-
-17
+18
