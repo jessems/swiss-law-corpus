@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20210526/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20210526-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les médicaments et les dispositifs médicaux[^1]*
 
 (Loi sur les produits thérapeutiques, LPTh)
 
-du 15 décembre 2000 (Etat le 26 mai 2021)
+du 15 décembre 2000 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1146,11 +1146,11 @@ Le Conseil fédéral édicte les dispositions d’exécution régissant:
 
 ###### Art. 62b[^151] Collaboration avec le secteur privé
 
-<sup>1</sup> Suite à une pesée des intérêts, l’institut et l’Administration fédérale des douanes (AFD) sont habilités à communiquer dans le cas d’espèce au titulaire d’une autorisation d’exploitation ou de mise sur le marché d’un médicament ou à quiconque met sur le marché un dispositif médical, des données confidentielles collectées en vertu de la présente loi, y compris des données sensibles au sens de l’art. 3, let. c, ch. 4, de la loi fédérale du 19 juin 1992 sur la protection des données[^152], si cette mesure paraît nécessaire pour mettre au jour et combattre un trafic illégal suspecté de produits thérapeutiques.
+<sup>1</sup> Suite à une pesée des intérêts, l’institut et l’Office fédéral de la douane et de la sécurité des frontières (OFDF) sont habilités à communiquer dans le cas d’espèce au titulaire d’une autorisation d’exploitation ou de mise sur le marché d’un médicament ou à quiconque met sur le marché un dispositif médical, des données confidentielles collectées en vertu de la présente loi, y compris des données sensibles au sens de l’art. 3, let. c, ch. 4, de la loi fédérale du 19 juin 1992 sur la protection des données[^152], si cette mesure paraît nécessaire pour mettre au jour et combattre un trafic illégal suspecté de produits thérapeutiques.[^153]
 
 <sup>2</sup> Les données personnelles de patients ne peuvent pas être communiquées.
 
-###### Art. 62c[^153] Système d’information sur les dispositifs médicaux
+###### Art. 62c[^154] Système d’information sur les dispositifs médicaux
 
 <sup>1</sup> L’institut exploite un système d’information sur les dispositifs médicaux pour accomplir ses tâches; celui-ci vise notamment à garantir la sécurité et la surveillance des dispositifs médicaux ainsi que la vigilance dans ce domaine.
 
@@ -1175,9 +1175,9 @@ Le Conseil fédéral fixe les modalités concernant:
 
 <sup>2</sup> Le Conseil fédéral peut prévoir la communication de données à d’autres autorités ou organisations pour autant que cela soit nécessaire pour exécuter la présente loi.
 
-<sup>3</sup> Il peut prévoir que l’institut communique des données à d’autres autorités fédérales si cela est nécessaire à l’exécution des lois fédérales régissant le domaine sanitaire.[^154]
+<sup>3</sup> Il peut prévoir que l’institut communique des données à d’autres autorités fédérales si cela est nécessaire à l’exécution des lois fédérales régissant le domaine sanitaire.[^155]
 
-###### Art. 64[^155] Conditions à la communication de données et d’informations à l’étranger
+###### Art. 64[^156] Conditions à la communication de données et d’informations à l’étranger
 
 <sup>1</sup>
 
@@ -1215,7 +1215,7 @@ Dans le cadre des déclarations et de l’enregistrement d’effets indésirable
 - a. des informations non accessibles au public ainsi que des données personnelles relatives à la santé, notamment les initiales, le sexe et l’année de naissance des personnes concernées;
 - b. un rapport sur les effets indésirables.
 
-###### Art. 64a[^156] Contrôles à caractère international
+###### Art. 64a[^157] Contrôles à caractère international
 
 <sup>1</sup>
 
@@ -1228,9 +1228,9 @@ Les autorités étrangères compétentes sont habilitées à contrôler, après 
 
 <sup>2</sup> L’institut peut accompagner l’autorité étrangère lors du contrôle.
 
-<sup>3</sup> En accord avec les autorités compétentes, l’institut peut contrôler à l’étranger des établissements actifs dans le domaine des produits thérapeutiques si cela s’avère nécessaire pour garantir la protection de la santé. Il peut en outre prendre part à des contrôles effectués par les autorités étrangères compétentes.[^157]
+<sup>3</sup> En accord avec les autorités compétentes, l’institut peut contrôler à l’étranger des établissements actifs dans le domaine des produits thérapeutiques si cela s’avère nécessaire pour garantir la protection de la santé. Il peut en outre prendre part à des contrôles effectués par les autorités étrangères compétentes.[^158]
 
-## Section 4a[^158] Système d’information sur les antibiotiques en médecine vétérinaire
+## Section 4a[^159] Système d’information sur les antibiotiques en médecine vétérinaire
 
 ###### Art. 64b Traitement de données personnelles
 
@@ -1261,7 +1261,7 @@ Le système d’information «Antibiotiques» contient des données personnelles
 Le système d’information «Antibiotiques» intègre:
 
 - a. des données d’autres applications du système d’information central commun couvrant toute la chaîne alimentaire visé à l’art. 64*c*, al. 2;
-- b. des données personnelles tirées du registre des professions médicales universitaires prévu aux art. 51 à 54 de la loi du 23 juin 2006 sur les professions médicales[^159].
+- b. des données personnelles tirées du registre des professions médicales universitaires prévu aux art. 51 à 54 de la loi du 23 juin 2006 sur les professions médicales[^160].
 
 ###### Art. 64e Accès au système d’information «Antibiotiques»
 
@@ -1277,7 +1277,7 @@ Dans le cadre de leur mandat légal, les autorités suivantes peuvent traiter en
 Dans le cadre de leur mandat légal, les autorités ou les personnes suivantes peuvent consulter en ligne des données contenues dans le système d’information «Antibiotiques»:
 
 - a. l’OSAV et les autorités cantonales d’exécution: les données sur la distribution, la prescription, la remise et l’utilisation d’antibiotiques;
-- b. l’OFAG: les données sur la distribution, la prescription, la remise et l’utilisation d’antibiotiques, pour remplir les tâches qui lui ont été assignées par la loi du 29 avril 1998 sur l’agriculture[^160];
+- b. l’OFAG: les données sur la distribution, la prescription, la remise et l’utilisation d’antibiotiques, pour remplir les tâches qui lui ont été assignées par la loi du 29 avril 1998 sur l’agriculture[^161];
 - c. les détenteurs d’animaux: les données les concernant;
 - d. les vétérinaires ainsi que les autres personnes soumises à l’obligation de déclarer visées à l’art. 64*f*, let. h: les données les concernant et les données qu’ils ont déclarées.
 
@@ -1293,37 +1293,37 @@ S’agissant du système d’information «Antibiotiques», le Conseil fédéral
 - f. les délais de conservation et de destruction des données;
 - g. l’archivage;
 - h. l’obligation de déclarer à laquelle sont soumises les personnes qui distribuent, prescrivent, remettent ou utilisent des antibiotiques; les détenteurs d’animaux ne sont pas soumis à cette obligation;
-- i. l’obtention de données concernant le corps vétérinaire tirées du registre des professions médicales universitaires prévu aux art. 51 à 54 de la loi du 23 juin 2006 sur les professions médicales[^161].
+- i. l’obtention de données concernant le corps vétérinaire tirées du registre des professions médicales universitaires prévu aux art. 51 à 54 de la loi du 23 juin 2006 sur les professions médicales[^162].
 
 ###### Art. 64g Utilisation du système d’information «Antibiotiques» par les cantons
 
 Les cantons qui utilisent le système d’information «Antibiotiques» pour leurs propres tâches d’exécution sont tenus de prévoir des dispositions équivalentes en matière de protection des données pour leur domaine et de désigner un organe qui surveille le respect de cette réglementation.
 
-## Section 5 Émoluments et taxe de surveillance[^162]
+## Section 5 Émoluments et taxe de surveillance[^163]
 
 ###### Art. 65
 
 <sup>1</sup> L’institut et les autres autorités chargées de l’exécution de la présente loi perçoivent des émoluments pour les autorisations qu’ils délivrent, les contrôles qu’ils effectuent et les prestations de service qu’ils fournissent. En outre, l’institut peut percevoir des émoluments pour la réception des déclarations.
 
-<sup>2</sup> Pour financer, dans le domaine des médicaments, les coûts non couverts par les émoluments mentionnés à l’al. 1 ou par l’indemnisation fédérale visée à l’art. 77, al. 2, let. a, l’institut perçoit une taxe de surveillance auprès des titulaires d’une autorisation.[^163]
+<sup>2</sup> Pour financer, dans le domaine des médicaments, les coûts non couverts par les émoluments mentionnés à l’al. 1 ou par l’indemnisation fédérale visée à l’art. 77, al. 2, let. a, l’institut perçoit une taxe de surveillance auprès des titulaires d’une autorisation.[^164]
 
-<sup>3</sup> La taxe de surveillance est prélevée sur le prix de fabrique des médicaments prêts à l’emploi autorisés et vendus en Suisse. Le taux de la taxe ne doit pas excéder 15 ‰ du prix de fabrique. Les recettes découlant de la taxe ne doivent pas excéder, au total, 10 ‰ du produit de la vente des médicaments durant l’année de taxation.[^164]
+<sup>3</sup> La taxe de surveillance est prélevée sur le prix de fabrique des médicaments prêts à l’emploi autorisés et vendus en Suisse. Le taux de la taxe ne doit pas excéder 15 ‰ du prix de fabrique. Les recettes découlant de la taxe ne doivent pas excéder, au total, 10 ‰ du produit de la vente des médicaments durant l’année de taxation.[^165]
 
-<sup>4</sup> Le Conseil fédéral règle les modalités régissant la taxe de surveillance, notamment le taux à appliquer aux différentes catégories de prix.[^165]
+<sup>4</sup> Le Conseil fédéral règle les modalités régissant la taxe de surveillance, notamment le taux à appliquer aux différentes catégories de prix.[^166]
 
-<sup>5</sup> Le conseil de l’institut fixe ses émoluments au sens de l’al. 1 dans l’ordonnance sur les émoluments de l’institut. Cette dernière doit être approuvée par le Conseil fédéral.[^166]
+<sup>5</sup> Le conseil de l’institut fixe ses émoluments au sens de l’al. 1 dans l’ordonnance sur les émoluments de l’institut. Cette dernière doit être approuvée par le Conseil fédéral.[^167]
 
-<sup>6</sup> Dans le cadre des objectifs stratégiques, le Conseil fédéral peut demander à l’institut de renoncer à percevoir tout ou partie des émoluments pour certaines autorisations ou prestations de service ou certains contrôles.[^167]
+<sup>6</sup> Dans le cadre des objectifs stratégiques, le Conseil fédéral peut demander à l’institut de renoncer à percevoir tout ou partie des émoluments pour certaines autorisations ou prestations de service ou certains contrôles.[^168]
 
 ## Section 6 Mesures administratives
 
 ###### Art. 66 Généralités
 
-<sup>1</sup> L’institut et les autres autorités chargées de l’exécution de la présente loi peuvent, dans les limites de leurs attributions, prendre toutes les mesures administratives nécessaires pour exécuter la présente loi.[^168]
+<sup>1</sup> L’institut et les autres autorités chargées de l’exécution de la présente loi peuvent, dans les limites de leurs attributions, prendre toutes les mesures administratives nécessaires pour exécuter la présente loi.[^169]
 
 <sup>2</sup>
 
-Ils peuvent en particulier:[^169]
+Ils peuvent en particulier:[^170]
 
 - a. intervenir en cas de non-conformité et fixer un délai approprié au rétablissement de l’état de droit;
 - b. suspendre ou révoquer des autorisations;
@@ -1338,42 +1338,42 @@ Ils peuvent en particulier:[^169]
 Ils peuvent commander auprès d’une personne des produits thérapeutiques sous un nom d’emprunt:
 
 - a. si la personne concernée est soupçonnée d’infraction aux dispositions régissant la fabrication, l’importation, l’exportation ou la mise sur le marché des produits thérapeutiques, et
-- b. si les vérifications effectuées n’ont donné aucun résultat, ou si de nouvelles vérifications n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.[^170]
+- b. si les vérifications effectuées n’ont donné aucun résultat, ou si de nouvelles vérifications n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.[^171]
 
-<sup>4</sup> Les organes douaniers sont habilités à retenir les envois de produits thérapeutiques à la frontière, dans un dépôt franc sous douane ou un entrepôt douanier si le destinataire ou l’expéditeur de l’envoi en Suisse est soupçonné d’infraction aux dispositions régissant l’importation, la fabrication, la mise sur le marché ou l’exportation des produits thérapeutiques.[^171]
+<sup>4</sup> Les organes douaniers sont habilités à retenir les envois de produits thérapeutiques à la frontière, dans un dépôt franc sous douane ou un entrepôt douanier si le destinataire ou l’expéditeur de l’envoi en Suisse est soupçonné d’infraction aux dispositions régissant l’importation, la fabrication, la mise sur le marché ou l’exportation des produits thérapeutiques.[^172]
 
-<sup>5</sup> Ils peuvent faire appel aux autorités d’exécution. Celles-ci mènent l’enquête et prennent les mesures nécessaires. Elles peuvent notamment demander aux prestatai-res de services postaux le nom et l’adresse du titulaire d’une case postale. Les pres-tataires sont alors tenus de fournir les renseignements demandés.[^172]
+<sup>5</sup> Ils peuvent faire appel aux autorités d’exécution. Celles-ci mènent l’enquête et prennent les mesures nécessaires. Elles peuvent notamment demander aux prestatai-res de services postaux le nom et l’adresse du titulaire d’une case postale. Les pres-tataires sont alors tenus de fournir les renseignements demandés.[^173]
 
 <sup>6</sup>
 
 Au plus tard à l’achèvement de la procédure, les autorités d’exécution informent la personne concernée:
 
 - a. de la commande effectuée sous un nom d’emprunt;
-- b. de l’obtention de renseignements et du motif de la demande.[^173]
+- b. de l’obtention de renseignements et du motif de la demande.[^174]
 
 ###### Art. 67 Information du public
 
-<sup>1</sup> L’institut veille à ce que le public soit informé des événements particuliers en relation avec les produits thérapeutiques présentant un danger pour la santé, et à ce qu’il reçoive des recommandations sur le comportement à adopter. Il publie les informations d’intérêt général en rapport avec les produits thérapeutiques, notamment les décisions d’autorisation de mise sur le marché et de révocation ainsi que les constatations faites dans le cadre de la surveillance du marché.[^174]
+<sup>1</sup> L’institut veille à ce que le public soit informé des événements particuliers en relation avec les produits thérapeutiques présentant un danger pour la santé, et à ce qu’il reçoive des recommandations sur le comportement à adopter. Il publie les informations d’intérêt général en rapport avec les produits thérapeutiques, notamment les décisions d’autorisation de mise sur le marché et de révocation ainsi que les constatations faites dans le cadre de la surveillance du marché.[^175]
 
-<sup>1bis</sup> Tous les principes actifs et les excipients contenus dans un médicament sont mentionnés dans les informations destinées aux professionnels.[^175]
+<sup>1bis</sup> Tous les principes actifs et les excipients contenus dans un médicament sont mentionnés dans les informations destinées aux professionnels.[^176]
 
 <sup>2</sup> Les services compétents de la Confédération peuvent informer le public sur l’utilisation correcte des produits thérapeutiques aux fins de protéger la santé et de lutter contre leur usage abusif.
 
-<sup>3</sup> Les titulaires d’une autorisation, les représentants des professions médicales intéressées, les personnes ayant le droit de remettre de leur propre chef des médicaments en vertu de l’art. 25 ainsi que les patients ou leurs associations dirigent conjointement une institution sous la forme d’une fondation; celle-ci est chargée de gérer une liste électronique présentant le contenu, prescrit par la loi, des informations sur les médicaments utilisés en médecine humaine ou vétérinaire.[^176]
+<sup>3</sup> Les titulaires d’une autorisation, les représentants des professions médicales intéressées, les personnes ayant le droit de remettre de leur propre chef des médicaments en vertu de l’art. 25 ainsi que les patients ou leurs associations dirigent conjointement une institution sous la forme d’une fondation; celle-ci est chargée de gérer une liste électronique présentant le contenu, prescrit par la loi, des informations sur les médicaments utilisés en médecine humaine ou vétérinaire.[^177]
 
-<sup>4</sup> L’institution publie dans la liste électronique visée à l’al. 3, de manière structurée, appropriée et aux frais des titulaires de l’autorisation, l’intégralité du contenu actualisé des informations sur les médicaments fournies par lesdits titulaires. Une simple liste contenant toutes les informations actualisées sur les médicaments est mise gratuitement à la disposition du public.[^177]
+<sup>4</sup> L’institution publie dans la liste électronique visée à l’al. 3, de manière structurée, appropriée et aux frais des titulaires de l’autorisation, l’intégralité du contenu actualisé des informations sur les médicaments fournies par lesdits titulaires. Une simple liste contenant toutes les informations actualisées sur les médicaments est mise gratuitement à la disposition du public.[^178]
 
-<sup>5</sup> Les titulaires d’une autorisation livrent à l’institution le contenu, prescrit par la loi, des informations sur les médicaments dans la forme prévue à cet effet. S’ils ne satisfont pas à cette obligation, l’institution effectue la mise en forme structurée à leurs frais.[^178]
+<sup>5</sup> Les titulaires d’une autorisation livrent à l’institution le contenu, prescrit par la loi, des informations sur les médicaments dans la forme prévue à cet effet. S’ils ne satisfont pas à cette obligation, l’institution effectue la mise en forme structurée à leurs frais.[^179]
 
-<sup>6</sup> En collaboration avec l’institut et les personnes ayant le droit de remettre des médicaments de leur propre chef en vertu de l’art. 25, l’institution fixe les exigences quant à l’étendue et à la structure des données visées à l’al. 4 et quant à leur livraison en vertu de l’al. 5. Pour cela, elle tient compte autant que possible des normes internationales pertinentes.[^179]
+<sup>6</sup> En collaboration avec l’institut et les personnes ayant le droit de remettre des médicaments de leur propre chef en vertu de l’art. 25, l’institution fixe les exigences quant à l’étendue et à la structure des données visées à l’al. 4 et quant à leur livraison en vertu de l’al. 5. Pour cela, elle tient compte autant que possible des normes internationales pertinentes.[^180]
 
-<sup>7</sup> Les services fédéraux compétents peuvent rendre accessibles, par l’intermédiaire de la liste électronique, d’autres informations publiées par les autorités.[^180]
+<sup>7</sup> Les services fédéraux compétents peuvent rendre accessibles, par l’intermédiaire de la liste électronique, d’autres informations publiées par les autorités.[^181]
 
-<sup>8</sup> Si l’institution n’accomplit pas ses tâches, l’institut publie le contenu, prescrit par la loi, des informations sur les médicaments sous la forme d’une liste électronique, aux frais des titulaires d’une autorisation. L’institut peut confier l’établissement et l’exploitation de la liste à des tiers.[^181]
+<sup>8</sup> Si l’institution n’accomplit pas ses tâches, l’institut publie le contenu, prescrit par la loi, des informations sur les médicaments sous la forme d’une liste électronique, aux frais des titulaires d’une autorisation. L’institut peut confier l’établissement et l’exploitation de la liste à des tiers.[^182]
 
-<sup>9</sup> Dès qu’il a obtenu la demande d’autorisation d’un médicament, l’institut publie l’indication et le ou les principes actifs de ce médicament ainsi que le nom et l’adresse du requérant, pour autant qu’aucun intérêt digne de protection au maintien du secret ne s’y oppose.[^182]
+<sup>9</sup> Dès qu’il a obtenu la demande d’autorisation d’un médicament, l’institut publie l’indication et le ou les principes actifs de ce médicament ainsi que le nom et l’adresse du requérant, pour autant qu’aucun intérêt digne de protection au maintien du secret ne s’y oppose.[^183]
 
-###### Art. 67a[^183] Information sur l’usage des médicaments dans certains groupes de la population
+###### Art. 67a[^184] Information sur l’usage des médicaments dans certains groupes de la population
 
 <sup>1</sup> Pour améliorer la sécurité quant à l’usage des médicaments en pédiatrie, le Conseil fédéral peut prévoir la collecte, l’harmonisation, l’évaluation et la publication de données relatives à la prescription, à la remise et à l’administration de médicaments.
 
@@ -1390,7 +1390,7 @@ Le Conseil fédéral:
 
 <sup>5</sup> Le Conseil fédéral peut étendre les activités visées aux al. 1 et 2 à d’autres groupes spécifiques de la population. Il peut prévoir l’institution de commissions spécialisées consultatives ou d’experts.
 
-###### Art. 67b[^184] Publication des résultats d’essais cliniques
+###### Art. 67b[^185] Publication des résultats d’essais cliniques
 
 <sup>1</sup> Le Conseil fédéral peut prévoir, compte tenu des réglementations reconnues sur le plan international, que les résultats d’essais cliniques menés en vue de développer un médicament à usage humain sont publiés suite à l’octroi de l’autorisation de mise sur le marché.
 
@@ -1422,21 +1422,21 @@ Le Conseil fédéral:
 
 <sup>5</sup> Il peut instituer des commissions consultatives et mandater des experts.
 
-## Section 2 Tâches et objectifs stratégiques[^185]
+## Section 2 Tâches et objectifs stratégiques[^186]
 
 ###### Art. 69 Tâches
 
-<sup>1</sup> L’institut accomplit les tâches qui lui sont assignées par la présente loi et par d’autres lois fédérales.[^186]
+<sup>1</sup> L’institut accomplit les tâches qui lui sont assignées par la présente loi et par d’autres lois fédérales.[^187]
 
-<sup>1bis</sup> Le Conseil fédéral peut confier à l’institut, contre indemnité, d’autres tâches qui ont un rapport étroit avec celles qui lui sont assignées par la loi et n’entravent pas l’exécution de ces dernières.[^187]
+<sup>1bis</sup> Le Conseil fédéral peut confier à l’institut, contre indemnité, d’autres tâches qui ont un rapport étroit avec celles qui lui sont assignées par la loi et n’entravent pas l’exécution de ces dernières.[^188]
 
-<sup>2</sup> Dans le cadre des activités qu’il exerce en vertu de la présente loi, l’institut peut, contre rémunération, fournir des prestations de service à d’autres autorités ainsi qu’à des organisations internationales, dans la mesure où ces prestations ne nuisent pas à son indépendance.[^188]
+<sup>2</sup> Dans le cadre des activités qu’il exerce en vertu de la présente loi, l’institut peut, contre rémunération, fournir des prestations de service à d’autres autorités ainsi qu’à des organisations internationales, dans la mesure où ces prestations ne nuisent pas à son indépendance.[^189]
 
 <sup>3</sup> Le Conseil fédéral peut lui donner le mandat de participer à la préparation d’actes législatifs touchant le domaine des produits thérapeutiques.
 
-<sup>4</sup> L’institut est le service central et le point de contact national au sens des art. 17, al. 3, et 22, al. 2, de la Convention du Conseil de l’Europe du 28 octobre 2011 sur la contrefaçon des produits médicaux et les infractions similaires menaçant la santé publique[^189]. Il communique avec les points de contact étrangers désignés.[^190]
+<sup>4</sup> L’institut est le service central et le point de contact national au sens des art. 17, al. 3, et 22, al. 2, de la Convention du Conseil de l’Europe du 28 octobre 2011 sur la contrefaçon des produits médicaux et les infractions similaires menaçant la santé publique[^190]. Il communique avec les points de contact étrangers désignés.[^191]
 
-###### Art. 70[^191] Objectifs stratégiques
+###### Art. 70[^192] Objectifs stratégiques
 
 <sup>1</sup> Sur proposition du conseil de l’institut, le Conseil fédéral approuve les objectifs stratégiques de l’institut pour une période de quatre ans.
 
@@ -1444,7 +1444,7 @@ Le Conseil fédéral:
 
 ## Section 3 Organes et attributions
 
-###### Art. 71[^192] Organes
+###### Art. 71[^193] Organes
 
 <sup>1</sup>
 
@@ -1458,7 +1458,7 @@ Les organes de l’institut sont:
 
 <sup>3</sup> Le Conseil fédéral peut, pour des motifs importants, révoquer un ou plusieurs membres siégeant au sein du conseil de l’institut.
 
-###### Art. 71a[^193] Déclaration des liens d’intérêts des membres du conseil de l’institut
+###### Art. 71a[^194] Déclaration des liens d’intérêts des membres du conseil de l’institut
 
 <sup>1</sup> Tout candidat au conseil de l’institut déclare ses liens d’intérêts au Conseil fédéral avant sa nomination.
 
@@ -1468,11 +1468,11 @@ Les organes de l’institut sont:
 
 <sup>4</sup> L’institut tient un registre à jour et publie les liens d’intérêts.
 
-<sup>5</sup> Le secret professionnel au sens du code pénal[^194] est réservé.
+<sup>5</sup> Le secret professionnel au sens du code pénal[^195] est réservé.
 
 <sup>6</sup> Peut être révoqué le membre du conseil de l’institut qui n’a pas déclaré ses liens d’intérêts dans leur intégralité lors de sa nomination ou qui n’a pas communiqué un changement de liens d’intérêts survenu pendant la durée de son mandat et qui ne s’exécute toujours pas après avoir été invité à le faire par le Département fédéral de l’intérieur.
 
-###### Art. 72[^195] Composition et nomination du conseil de l’institut
+###### Art. 72[^196] Composition et nomination du conseil de l’institut
 
 <sup>1</sup> Le conseil de l’institut comprend sept membres au plus.
 
@@ -1480,7 +1480,7 @@ Les organes de l’institut sont:
 
 <sup>3</sup> Les membres sont nommés pour un mandat de quatre ans. Le mandat est renouvelable deux fois.
 
-###### Art. 72a[^196] Fonction et tâches du conseil de l’institut
+###### Art. 72a[^197] Fonction et tâches du conseil de l’institut
 
 <sup>1</sup>
 
@@ -1504,7 +1504,7 @@ Le conseil de l’institut est l’organe stratégique de l’institut, dont il 
 
 <sup>2</sup> Les membres du conseil de l’institut remplissent leurs tâches et leurs obligations avec diligence et veillent fidèlement aux intérêts de l’institut. Le conseil de l’institut adopte les mesures d’organisation qui s’imposent afin de préserver les intérêts de l’institut et d’éviter les conflits d’intérêts.
 
-###### Art. 73[^197] Direction
+###### Art. 73[^198] Direction
 
 <sup>1</sup> La direction est l’organe opérationnel de l’institut. Elle a à sa tête un directeur.
 
@@ -1522,11 +1522,11 @@ Elle assume les tâches suivantes:
 
 <sup>3</sup> Le règlement d’organisation fixe les modalités.
 
-###### Art. 74[^198] Organe de révision
+###### Art. 74[^199] Organe de révision
 
 <sup>1</sup> Le Conseil fédéral désigne l’organe de révision pour une durée de quatre ans. La fonction peut être reconduite à chaque fois pour une même période.
 
-<sup>2</sup> Les dispositions du code des obligations[^199] relatives à l’organe de révision des sociétés anonymes s’appliquent par analogie.
+<sup>2</sup> Les dispositions du code des obligations[^200] relatives à l’organe de révision des sociétés anonymes s’appliquent par analogie.
 
 <sup>3</sup> L’organe de révision effectue une révision ordinaire et présente au Conseil fédéral et au conseil de l’institut un rapport complet sur les résultats de son contrôle.
 
@@ -1536,29 +1536,29 @@ Elle assume les tâches suivantes:
 
 ## Section 4 Personnel
 
-###### Art. 75 Indemnités versées au conseil de l’institut et conditions d’engagement[^200]
+###### Art. 75 Indemnités versées au conseil de l’institut et conditions d’engagement[^201]
 
-<sup>1</sup> L’institut engage son personnel en tant qu’employeur de droit public. Dans des cas justifiés, il peut conclure des contrats selon le code des obligations[^201].
+<sup>1</sup> L’institut engage son personnel en tant qu’employeur de droit public. Dans des cas justifiés, il peut conclure des contrats selon le code des obligations[^202].
 
-<sup>2</sup> Le conseil de l’institut édicte l’ordonnance sur le personnel de l’institut sous réserve de l’approbation par le Conseil fédéral.[^202]
+<sup>2</sup> Le conseil de l’institut édicte l’ordonnance sur le personnel de l’institut sous réserve de l’approbation par le Conseil fédéral.[^203]
 
-<sup>3</sup> L’art. 6*a*, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération[^203] s’applique par analogie au salaire et aux autres conditions contractuelles convenues avec les membres de la direction et les autres membres du personnel qui sont rémunérés de manière comparable.[^204]
+<sup>3</sup> L’art. 6*a*, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération[^204] s’applique par analogie au salaire et aux autres conditions contractuelles convenues avec les membres de la direction et les autres membres du personnel qui sont rémunérés de manière comparable.[^205]
 
-<sup>4</sup> Le Conseil fédéral fixe les indemnités versées aux membres du conseil de l’institut. L’art. 6*a*, al. 1 à 5, de la loi sur le personnel de la Confédération s’applique aux honoraires versés aux membres du conseil de l’institut et aux autres conditions contractuelles convenues avec ces personnes.[^205]
+<sup>4</sup> Le Conseil fédéral fixe les indemnités versées aux membres du conseil de l’institut. L’art. 6*a*, al. 1 à 5, de la loi sur le personnel de la Confédération s’applique aux honoraires versés aux membres du conseil de l’institut et aux autres conditions contractuelles convenues avec ces personnes.[^206]
 
-###### Art. 75a[^206] Obligation de dénoncer, droit de signaler et protection
+###### Art. 75a[^207] Obligation de dénoncer, droit de signaler et protection
 
 <sup>1</sup> Les employés sont tenus de dénoncer aux autorités de poursuite pénale, à leurs supérieurs, au conseil de l’institut ou au Contrôle fédéral des finances tous les crimes et délits poursuivis d’office dont ils ont eu connaissance ou qui leur ont été signalés dans l’exercice de leur fonction.
 
 <sup>2</sup> Les obligations de dénoncer prévues par d’autres lois fédérales sont réservées.
 
-<sup>3</sup> Les personnes qui ont le droit de refuser de déposer ou de témoigner selon les art. 113, al. 1, 168 et 169 du code de procédure pénale (CPP)[^207] ne sont pas soumises à l’obligation de dénoncer.
+<sup>3</sup> Les personnes qui ont le droit de refuser de déposer ou de témoigner selon les art. 113, al. 1, 168 et 169 du code de procédure pénale (CPP)[^208] ne sont pas soumises à l’obligation de dénoncer.
 
 <sup>4</sup> Les employés ont le droit de signaler à leurs supérieurs, au conseil de l’institut ou au Contrôle fédéral des finances les autres irrégularités dont ils ont eu connaissance ou qui leur ont été signalées dans l’exercice de leur fonction.
 
 <sup>5</sup> Nul ne doit subir un désavantage sur le plan professionnel pour avoir, de bonne foi, dénoncé une infraction ou signalé une irrégularité ou pour avoir déposé comme témoin.
 
-###### Art. 75b[^208] Traitement des données
+###### Art. 75b[^209] Traitement des données
 
 <sup>1</sup>
 
@@ -1597,13 +1597,13 @@ Il édicte des dispositions d’exécution concernant:
 
 <sup>6</sup> Il peut prévoir la communication en ligne de données non sensibles à des tiers. Il édicte les dispositions d’exécution.
 
-###### Art. 76[^209] Caisse de pensions
+###### Art. 76[^210] Caisse de pensions
 
 Le personnel de l’institut est assuré à la Caisse fédérale de pensions.
 
-## Section 5 Budget et rapport de gestion[^210]
+## Section 5 Budget et rapport de gestion[^211]
 
-###### Art. 77[^211] Ressources financières
+###### Art. 77[^212] Ressources financières
 
 <sup>1</sup> La Confédération et les cantons peuvent allouer un capital de dotation à l’institut; ce capital ne porte pas d’intérêts.
 
@@ -1611,7 +1611,7 @@ Le personnel de l’institut est assuré à la Caisse fédérale de pensions.
 
 L’institut finance ses dépenses notamment par:
 
-- a.[^212] l’indemnisation versée par la Confédération pour les tâches visées à l’art. 69, al. 1, dans la mesure où leur coût n’est pas couvert par des taxes ou des émoluments;
+- a.[^213] l’indemnisation versée par la Confédération pour les tâches visées à l’art. 69, al. 1, dans la mesure où leur coût n’est pas couvert par des taxes ou des émoluments;
 - b. les taxes et les émoluments prévus à l’art. 65;
 - c. la rémunération des prestations de service fournies à d’autres autorités ou à des organisations internationales conformément à l’art 69, al 2.
 
@@ -1621,13 +1621,13 @@ Les tâches et activités suivantes de l’institut sont financées en totalité
 
 - a. élaboration de la législation;
 - b. exécution des dispositions de droit pénal;
-- c. surveillance des dispositifs médicaux.[^213]
+- c. surveillance des dispositifs médicaux.[^214]
 
-<sup>3</sup> L’utilisation des moyens visés à l’al. 2, let. a et b, et la compensation en cas d’excédent ou de sous-financement en relation avec les tâches et activités visées à l’al. 2<sup>bis</sup> sont fixées dans le cadre de l’approbation des objectifs stratégiques.[^214]
+<sup>3</sup> L’utilisation des moyens visés à l’al. 2, let. a et b, et la compensation en cas d’excédent ou de sous-financement en relation avec les tâches et activités visées à l’al. 2<sup>bis</sup> sont fixées dans le cadre de l’approbation des objectifs stratégiques.[^215]
 
 <sup>4</sup> Les amendes et le produit des autres pénalités pécuniaires reviennent à la Confédération.
 
-###### Art. 78[^215] Établissement des comptes
+###### Art. 78[^216] Établissement des comptes
 
 <sup>1</sup> Les comptes de l’institut présentent l’état réel de la fortune, des finances et des revenus.
 
@@ -1637,7 +1637,7 @@ Les tâches et activités suivantes de l’institut sont financées en totalité
 
 <sup>4</sup> Le Conseil fédéral peut édicter, à l’intention de l’institut, des prescriptions relatives à l’établissement des comptes.
 
-###### Art. 78a[^216] Rapport de gestion
+###### Art. 78a[^217] Rapport de gestion
 
 <sup>1</sup> Le rapport de gestion se compose des comptes annuels de l’établissement, de l’attestation relative à la révision des comptes annuels et du rapport annuel.
 
@@ -1645,13 +1645,13 @@ Les tâches et activités suivantes de l’institut sont financées en totalité
 
 <sup>3</sup> L’organe de révision contrôle les comptes annuels.
 
-###### Art. 79[^217] Réserves
+###### Art. 79[^218] Réserves
 
 <sup>1</sup> Dans la mesure où l’institut constitue des réserves, il les utilise pour financer ses investissements futurs ou pour compenser d’éventuelles pertes.
 
 <sup>2</sup> Si les réserves excèdent le montant d’un budget annuel, les taxes et les émoluments sont revus à la baisse.
 
-###### Art. 79a[^218] Trésorerie
+###### Art. 79a[^219] Trésorerie
 
 <sup>1</sup> À la demande de l’institut, l’Administration fédérale des finances peut gérer les liquidités de ce dernier dans le cadre de sa trésorerie centrale.
 
@@ -1659,9 +1659,9 @@ Les tâches et activités suivantes de l’institut sont financées en totalité
 
 <sup>3</sup> L’Administration fédérale des finances et l’institut fixent d’un commun accord les modalités de cette coopération.
 
-###### Art. 80[^219] Responsabilité
+###### Art. 80[^220] Responsabilité
 
-<sup>1</sup> La responsabilité de l’institut, de ses organes, de son personnel et des personnes qu’il a mandatées est régie par la loi du 14 mars 1958 sur la responsabilité[^220], sous réserve de l’al. 2.
+<sup>1</sup> La responsabilité de l’institut, de ses organes, de son personnel et des personnes qu’il a mandatées est régie par la loi du 14 mars 1958 sur la responsabilité[^221], sous réserve de l’al. 2.
 
 <sup>2</sup>
 
@@ -1681,7 +1681,7 @@ Est réservé le droit fédéral régissant:
 - a. la taxe sur la valeur ajoutée portant sur les rémunérations;
 - b. l’impôt anticipé et les droits de timbre.
 
-## Section 6[^221] Indépendance et surveillance
+## Section 6[^222] Indépendance et surveillance
 
 ###### Art. 81a
 
@@ -1709,13 +1709,13 @@ Le Conseil fédéral exerce sa fonction de surveillance et de contrôle, notamme
 
 ###### Art. 82 Confédération
 
-<sup>1</sup> Le Conseil fédéral et l’institut exécutent les tâches qui sont attribuées par la présente loi à la Confédération. L’institut est l’autorité d’exécution pour les produits visés à l’art. 2*a*. L’exécution du chapitre 4, section 2*a*, incombe à l’OFSP. Le Conseil fédéral peut déléguer à d’autres autorités certaines tâches de l’institut ou de l’OFSP.[^222]
+<sup>1</sup> Le Conseil fédéral et l’institut exécutent les tâches qui sont attribuées par la présente loi à la Confédération. L’institut est l’autorité d’exécution pour les produits visés à l’art. 2*a*. L’exécution du chapitre 4, section 2*a*, incombe à l’OFSP. Le Conseil fédéral peut déléguer à d’autres autorités certaines tâches de l’institut ou de l’OFSP.[^223]
 
 <sup>2</sup> Le Conseil fédéral édicte les dispositions d’exécution pour autant que la présente loi ne déclare pas l’institut compétent ou qu’il n’a pas confié à celui-ci la compétence d’édicter des prescriptions de nature technique et d’importance mineure.
 
-<sup>3</sup> Le Conseil fédéral peut prévoir que certains actes délégués et certains actes d’exécution de la Commission européenne dans le domaine des dispositifs médicaux s’appliquent également en Suisse dans la version qui s’applique aux États membres de l’Union européenne, pour autant qu’il s’agisse de modalités techniques ou administratives dont la réglementation est adaptée régulièrement et en général à court terme.[^223]
+<sup>3</sup> Le Conseil fédéral peut prévoir que certains actes délégués et certains actes d’exécution de la Commission européenne dans le domaine des dispositifs médicaux s’appliquent également en Suisse dans la version qui s’applique aux États membres de l’Union européenne, pour autant qu’il s’agisse de modalités techniques ou administratives dont la réglementation est adaptée régulièrement et en général à court terme.[^224]
 
-###### Art. 82a[^224] Coopération internationale
+###### Art. 82a[^225] Coopération internationale
 
 <sup>1</sup> Les services de la Confédération chargés de l’exécution de la présente loi coopèrent avec les autorités étrangères ainsi qu’avec les organisations internationales.
 
@@ -1739,21 +1739,21 @@ Les cantons accomplissent les tâches d’exécution:
 
 # Chapitre 7 Procédure administrative et voies de droit
 
-###### Art. 84 ...[^225]
+###### Art. 84 ...[^226]
 
-<sup>1</sup> À moins que la présente loi n’en dispose autrement, la procédure administrative et les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^226], par la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^227] et par la loi du 17 juin 2005 sur le Tribunal fédéral<sup>[^228]</sup>.<sup>[^229]</sup>
+<sup>1</sup> À moins que la présente loi n’en dispose autrement, la procédure administrative et les voies de droit sont régies par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^227], par la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^228] et par la loi du 17 juin 2005 sur le Tribunal fédéral<sup>[^229]</sup>.<sup>[^230]</sup>
 
-<sup>1bis</sup> Dans la procédure administrative de l’institut, le nom des rapporteurs et des experts scientifiques ne peut être communiqué aux parties que s’ils donnent leur accord.[^230]
+<sup>1bis</sup> Dans la procédure administrative de l’institut, le nom des rapporteurs et des experts scientifiques ne peut être communiqué aux parties que s’ils donnent leur accord.[^231]
 
-<sup>2</sup> L’institut est habilité à utiliser les voies de recours du droit cantonal et du droit fédéral contre les décisions rendues par les autorités cantonales et le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.[^231]
+<sup>2</sup> L’institut est habilité à utiliser les voies de recours du droit cantonal et du droit fédéral contre les décisions rendues par les autorités cantonales et le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.[^232]
 
-<sup>3</sup> Il est en outre habilité à former un recours contre les décisions rendues par les dernières instances cantonales en application de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^232] (art. 89, al. 2, let. a, de la loi du 17 juin 2005 sur le Tribunal fédéral[^233]).[^234]
+<sup>3</sup> Il est en outre habilité à former un recours contre les décisions rendues par les dernières instances cantonales en application de la loi du 30 septembre 2011 relative à la recherche sur l’être humain[^233] (art. 89, al. 2, let. a, de la loi du 17 juin 2005 sur le Tribunal fédéral[^234]).[^235]
 
-###### Art. 85[^235]
+###### Art. 85[^236]
 
 # Chapitre 8 Dispositions pénales
 
-###### Art. 86[^236] Crimes et délits
+###### Art. 86[^237] Crimes et délits
 
 <sup>1</sup>
 
@@ -1762,43 +1762,43 @@ Est passible d’une peine privative de liberté de trois ans au plus ou d’une
 - a. fabrique, met sur le marché, utilise, prescrit, importe ou exporte des médicaments ou en fait le commerce à l’étranger sans l’autorisation nécessaire, en enfreignant les exigences et conditions liés à l’autorisation obtenue ou en enfreignant les devoirs de diligence visés aux art. 3, 7, 21, 22, 26, 29 et 42;
 - b. recourt à des antibiotiques sans respecter les restrictions ou interdictions découlant de l’art. 42*a*, al. 2;
 - c. contrevient, lorsqu’il effectue une opération en rapport avec le sang ou des produits sanguins, aux dispositions sur l’aptitude à donner du sang, sur l’obligation de faire un test, sur l’obligation d’enregistrer et d’archiver, néglige son devoir de diligence au sens de l’art. 37 ou omet de prendre les mesures de protection ou de sécurité requises;
-- d.[^237] met sur le marché, exporte ou utilise des dispositifs médicaux qui ne satisfont pas aux exigences de la présente loi, ou utilise des dispositifs médicaux sans que les conditions relatives aux qualifications professionnelles et à l’exploitation soient remplies;
+- d.[^238] met sur le marché, exporte ou utilise des dispositifs médicaux qui ne satisfont pas aux exigences de la présente loi, ou utilise des dispositifs médicaux sans que les conditions relatives aux qualifications professionnelles et à l’exploitation soient remplies;
 - e. contrevient au devoir de diligence visé à l’art. 48 ou néglige son obligation d’assurer la maintenance des dispositifs médicaux;
 - f. effectue ou fait effectuer sur l’être humain un essai clinique qui ne satisfait pas aux exigences de la présente loi;
 - g. contrefait, falsifie ou désigne de manière inexacte des médicaments ou des dispositifs médicaux ou s’il met sur le marché, utilise, importe ou exporte des médicaments ou des dispositifs médicaux contrefaits, falsifiés ou désignés de manière inexacte ou en fait le commerce à l’étranger;
 - h. contrevient à l’une des interdictions visée à l’art. 55;
-- i.[^238] met sur le marché des produits qui ne satisfont pas aux exigences fixées par le Conseil fédéral en vertu de l’art. 2*a*;
-- j.[^239] propose, octroie, exige ou accepte un avantage pécuniaire ou un autre avantage pour le don de tissus humains ou des cellules humaines ou utilise de tels tissus ou cellules pour fabriquer les produits visés à l’art. 2*a*;
-- k.[^240] prélève ou utilise des tissus humains ou des cellules humaines pour fabriquer les produits visés à l’art. 2*a* en l’absence de consentement au prélèvement.
+- i.[^239] met sur le marché des produits qui ne satisfont pas aux exigences fixées par le Conseil fédéral en vertu de l’art. 2*a*;
+- j.[^240] propose, octroie, exige ou accepte un avantage pécuniaire ou un autre avantage pour le don de tissus humains ou des cellules humaines ou utilise de tels tissus ou cellules pour fabriquer les produits visés à l’art. 2*a*;
+- k.[^241] prélève ou utilise des tissus humains ou des cellules humaines pour fabriquer les produits visés à l’art. 2*a* en l’absence de consentement au prélèvement.
 
-<sup>2</sup> Est passible d’une peine privative de liberté de dix ans au plus, à laquelle peut s’ajouter une peine pécuniaire, ou d’une peine pécuniaire, quiconque, dans les cas prévus à l’al. 1, let. a à g et i à k:[^241]
+<sup>2</sup> Est passible d’une peine privative de liberté de dix ans au plus, à laquelle peut s’ajouter une peine pécuniaire, ou d’une peine pécuniaire, quiconque, dans les cas prévus à l’al. 1, let. a à g et i à k:[^242]
 
 a. sait ou ne peut ignorer que cette infraction met concrètement en danger la santé humaine;
 
 - b. ayant agi par métier, réalise un chiffre d’affaires élevé ou un gain important.
 
-<sup>3</sup> Est passible d’une peine privative de liberté de dix ans au plus, à laquelle peut s’ajouter une peine pécuniaire, ou d’une peine pécuniaire, quiconque, dans les cas prévus à l’al. 1, let. a, c, d, f, g et i à k, agit en tant que membre d’une bande se livrant de manière systématique au trafic illicite de produits thérapeutiques.[^242]
+<sup>3</sup> Est passible d’une peine privative de liberté de dix ans au plus, à laquelle peut s’ajouter une peine pécuniaire, ou d’une peine pécuniaire, quiconque, dans les cas prévus à l’al. 1, let. a, c, d, f, g et i à k, agit en tant que membre d’une bande se livrant de manière systématique au trafic illicite de produits thérapeutiques.[^243]
 
-<sup>4</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire. Dans les cas de peu de gravité, une amende peut être prononcée.[^243]
+<sup>4</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire. Dans les cas de peu de gravité, une amende peut être prononcée.[^244]
 
-###### Art. 87 Autres infractions[^244]
+###### Art. 87 Autres infractions[^245]
 
 <sup>1</sup>
 
-Est passible d’une amende de 50 000 francs au plus, quiconque, intentionnellement:[^245]
+Est passible d’une amende de 50 000 francs au plus, quiconque, intentionnellement:[^246]
 
 - a. fabrique, met sur le marché, importe ou exporte des produits thérapeutiques ou des excipients non conformes aux exigences figurant dans la Pharmacopée, ou en fait le commerce à l’étranger;
 - b. contrevient aux dispositions sur la publicité pour les médicaments;
-- c.[^246] contrevient aux obligations de déclarer, d’enregistrer ou de publier prévues par la présente loi;
+- c.[^247] contrevient aux obligations de déclarer, d’enregistrer ou de publier prévues par la présente loi;
 - d. contrevient à l’obligation d’étiqueter, de tenir un registre, d’archiver ou de collaborer;
-- e. enfreint l’obligation de garder le secret, à moins qu’il y ait infraction aux art. 162, 320 ou 321 du code pénal[^247];
-- f.[^248] commet une infraction visée à l’art. 86, al. 1, let. a à g, si son infraction concerne un produit thérapeutique destiné à son usage personnel, des médicaments en vente libre ou des dispositifs médicaux entrant dans la classe I selon l’annexe IX de la directive 93/42/CEE[^249];
-- g.[^250] ne se conforme pas à une décision qui lui a été signifiée avec indication de la peine prévue au présent article;
-- h.[^251] contrevient à l’obligation de transparence au sens de l’art. 56.
+- e. enfreint l’obligation de garder le secret, à moins qu’il y ait infraction aux art. 162, 320 ou 321 du code pénal[^248];
+- f.[^249] commet une infraction visée à l’art. 86, al. 1, let. a à g, si son infraction concerne un produit thérapeutique destiné à son usage personnel, des médicaments en vente libre ou des dispositifs médicaux entrant dans la classe I selon l’annexe IX de la directive 93/42/CEE[^250];
+- g.[^251] ne se conforme pas à une décision qui lui a été signifiée avec indication de la peine prévue au présent article;
+- h.[^252] contrevient à l’obligation de transparence au sens de l’art. 56.
 
-<sup>2</sup> Si l’auteur agit par métier, dans les cas prévus à l’al. 1, let. a, b, e et f, il est puni d’une peine pécuniaire.[^252]
+<sup>2</sup> Si l’auteur agit par métier, dans les cas prévus à l’al. 1, let. a, b, e et f, il est puni d’une peine pécuniaire.[^253]
 
-<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une amende de 20 000 francs au plus.[^253]
+<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une amende de 20 000 francs au plus.[^254]
 
 <sup>4</sup> La tentative et la complicité sont punissables.
 
@@ -1808,17 +1808,17 @@ Est passible d’une amende de 50 000 francs au plus, quiconque, intentionnellem
 
 ###### Art. 88 Application d’autres dispositions pénales
 
-Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^254] s’appliquent aux faux, aux constatations fausses, à l’obtention frauduleuse de constatations fausses, à l’utilisation d’attestations fausses ou inexactes, à l’établissement non autorisé de déclarations de conformité, à l’apposition et à l’utilisation non autorisées de signes de conformité ainsi qu’aux avantages patrimoniaux acquis de façon illicite au sens des art. 23 à 29 de ladite loi.
+Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^255] s’appliquent aux faux, aux constatations fausses, à l’obtention frauduleuse de constatations fausses, à l’utilisation d’attestations fausses ou inexactes, à l’établissement non autorisé de déclarations de conformité, à l’apposition et à l’utilisation non autorisées de signes de conformité ainsi qu’aux avantages patrimoniaux acquis de façon illicite au sens des art. 23 à 29 de ladite loi.
 
-###### Art. 89[^255] Infractions commises dans une entreprise
+###### Art. 89[^256] Infractions commises dans une entreprise
 
-<sup>1</sup> Si l’amende prévisible ne dépasse pas 20 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^256] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
+<sup>1</sup> Si l’amende prévisible ne dépasse pas 20 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^257] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
 
 <sup>2</sup> Les art. 6 et 7 DPA sont également applicables en cas de poursuite pénale par les autorités cantonales.
 
-###### Art. 90[^257] Poursuite pénale
+###### Art. 90[^258] Poursuite pénale
 
-<sup>1</sup> La poursuite pénale dans le domaine d’exécution de la Confédération est assurée par l’institut et par l’OFSP, conformément aux dispositions de la DPA[^258]. Toute infraction aux dispositions sur l’importation, l’exportation ou le transit de produits thérapeutiques qui constitue simultanément une infraction à la loi du 18 mars 2005 sur les douanes[^259] ou à la loi du 12 juin 2009 sur la TVA[^260] est poursuivie et jugée par l’AFD.
+<sup>1</sup> La poursuite pénale dans le domaine d’exécution de la Confédération est assurée par l’institut et par l’OFSP, conformément aux dispositions de la DPA[^259]. Toute infraction aux dispositions sur l’importation, l’exportation ou le transit de produits thérapeutiques qui constitue simultanément une infraction à la loi du 18 mars 2005 sur les douanes[^260] ou à la loi du 12 juin 2009 sur la TVA[^261] est poursuivie et jugée par l’OFDF[^262].
 
 <sup>2</sup> Si, en vertu de la présente loi ou d’une autre loi fédérale, la poursuite pénale relève de la compétence de plusieurs autorités fédérales, celles-ci peuvent convenir de la jonction des procédures devant une autorité pour autant qu’il s’agisse des mêmes faits ou qu’il existe un rapport étroit entre ceux-ci.
 
@@ -1826,25 +1826,25 @@ Les dispositions pénales de la loi fédérale du 6 octobre 1995 sur les entrave
 
 <sup>4</sup> Lorsqu’une affaire de droit pénal relative à la présente loi relève à la fois de la compétence fédérale et de la compétence cantonale, les autorités compétentes peuvent convenir de la jonction des procédures auprès de la Confédération ou du canton.
 
-###### Art. 90a[^261] Mesures de surveillance secrètes
+###### Art. 90a[^263] Mesures de surveillance secrètes
 
-<sup>1</sup> L’institut ou l’AFD peut ordonner des mesures de surveillance secrètes au sens des art. 282 et 283 ou 298*a* à 298*d* CPP[^262].
+<sup>1</sup> L’institut ou l’OFDF peut ordonner des mesures de surveillance secrètes au sens des art. 282 et 283 ou 298*a* à 298*d* CPP[^264].
 
 <sup>2</sup> La poursuite, au-delà de 30 jours, d’une mesure fondée sur l’al. 1 est soumise à autorisation du directeur de l’autorité qui l’a ordonnée.
 
 <sup>3</sup> Au plus tard lors de la clôture de l’instruction, l’autorité qui a ordonné la mesure communique à la personne concernée les motifs, le mode et la durée de la surveillance secrète.
 
-<sup>4</sup> Lorsque des mesures de surveillance secrètes au sens des art. 269 à 281 ou 284 à 298 CPP sont nécessaires dans une procédure, l’institut ou l’AFD en informe immédiatement le Ministère public de la Confédération.
+<sup>4</sup> Lorsque des mesures de surveillance secrètes au sens des art. 269 à 281 ou 284 à 298 CPP sont nécessaires dans une procédure, l’institut ou l’OFDF en informe immédiatement le Ministère public de la Confédération.
 
-<sup>5</sup> Dans les cas visés à l’al. 4, l’institut ou l’AFD, avec l’accord du Ministère public de la Confédération, saisit le tribunal des mesures de contraintes. Si ce dernier autorise les mesures, le Ministère public de la Confédération reprend la procédure en application du CPP.
+<sup>5</sup> Dans les cas visés à l’al. 4, l’institut ou l’OFDF, avec l’accord du Ministère public de la Confédération, saisit le tribunal des mesures de contraintes. Si ce dernier autorise les mesures, le Ministère public de la Confédération reprend la procédure en application du CPP.
 
-###### Art. 90b[^263] Infractions commises à l’étranger et procédures complexes
+###### Art. 90b[^265] Infractions commises à l’étranger et procédures complexes
 
-Si la procédure conduite par l’institut ou l’AFD concerne principalement des infractions commises à l’étranger ou qu’elle s’avère si complexe ou si exigeante en ressources que ces autorités ne peuvent la mener à terme en temps utile avec les moyens à leur disposition, lesdites autorités peuvent demander au Ministère public de la Confédération de poursuivre cette procédure. Ce dernier la mène en application du CPP[^264].
+Si la procédure conduite par l’institut ou l’OFDF concerne principalement des infractions commises à l’étranger ou qu’elle s’avère si complexe ou si exigeante en ressources que ces autorités ne peuvent la mener à terme en temps utile avec les moyens à leur disposition, lesdites autorités peuvent demander au Ministère public de la Confédération de poursuivre cette procédure. Ce dernier la mène en application du CPP[^266].
 
-###### Art. 90c[^265] Appel à des tiers
+###### Art. 90c[^267] Appel à des tiers
 
-L’institut et l’OFSP peuvent charger des spécialistes indépendants de sécuriser, de sauvegarder, d’analyser et de stocker des données séquestrées au cours d’une procédure pénale administrative. Dans le cadre de leur activité pour l’institut ou l’OFSP, ces spécialistes sont soumis aux obligations incombant au personnel de l’institut ou au personnel de l’administration fédérale. Leur rémunération constitue des débours mentionnés à l’art. 94, al. 1, DPA[^266].
+L’institut et l’OFSP peuvent charger des spécialistes indépendants de sécuriser, de sauvegarder, d’analyser et de stocker des données séquestrées au cours d’une procédure pénale administrative. Dans le cadre de leur activité pour l’institut ou l’OFSP, ces spécialistes sont soumis aux obligations incombant au personnel de l’institut ou au personnel de l’administration fédérale. Leur rémunération constitue des débours mentionnés à l’art. 94, al. 1, DPA[^268].
 
 # Chapitre 9 Dispositions finales
 
@@ -1862,7 +1862,7 @@ L’institut et l’OFSP peuvent charger des spécialistes indépendants de séc
 
 <sup>2</sup> Le Département fédéral de l’intérieur procède à la première nomination des autres membres de la direction. Leur nomination sera confirmée par le conseil de l’institut conformément à l’art. 72, let. h, dans un délai de 18 mois au plus après que l’institut aura commencé son activité.
 
-<sup>3</sup> Les rapports de service du personnel de l’OFSP[^267] et de l’Office intercantonal de contrôle des médicaments transféré à l’institut seront soumis au statut du personnel de l’institut dès lors que celui-ci aura commencé son activité.
+<sup>3</sup> Les rapports de service du personnel de l’OFSP[^269] et de l’Office intercantonal de contrôle des médicaments transféré à l’institut seront soumis au statut du personnel de l’institut dès lors que celui-ci aura commencé son activité.
 
 ###### Art. 93 Découvert auprès de la Caisse fédérale de pensions
 
@@ -1870,7 +1870,7 @@ Dès la création de l’institut, la Confédération reprend le déficit de la 
 
 ###### Art. 94 Procédures pendantes
 
-<sup>1</sup> Les procédures qui, à l’entrée en vigueur de la présente loi, sont pendantes devant l’OFSP, l’OSAV[^268], l’Office intercantonal de contrôle des médicaments, les organes de l’Union intercantonale de contrôle des médicaments ainsi que devant les autorités cantonales administratives de première instance sont menées à chef conformément à la présente loi et par les autorités qu’elle désigne.
+<sup>1</sup> Les procédures qui, à l’entrée en vigueur de la présente loi, sont pendantes devant l’OFSP, l’OSAV[^270], l’Office intercantonal de contrôle des médicaments, les organes de l’Union intercantonale de contrôle des médicaments ainsi que devant les autorités cantonales administratives de première instance sont menées à chef conformément à la présente loi et par les autorités qu’elle désigne.
 
 <sup>2</sup> Les actes de procédure des autorités qui étaient compétentes avant l’entrée en vigueur de la présente loi restent valables pour autant qu’ils ne soient pas contraires aux dispositions matérielles de celle-ci.
 
@@ -1880,7 +1880,7 @@ Dès la création de l’institut, la Confédération reprend le déficit de la 
 
 <sup>2</sup>
 
-Les autorisations cantonales de médicaments sont valables jusqu’au 31 décembre 2017; les médicaments peuvent être autorisés par l’institut dans les deux ans suivant l’échéance du délai transitoire.[^269] Sont réservés:
+Les autorisations cantonales de médicaments sont valables jusqu’au 31 décembre 2017; les médicaments peuvent être autorisés par l’institut dans les deux ans suivant l’échéance du délai transitoire.[^271] Sont réservés:
 
 - a. la révocation d’une autorisation par le canton;
 - b. le remplacement, sur demande, d’une autorisation cantonale par une autorisation de mise sur le marché délivrée par l’institut.
@@ -1895,11 +1895,11 @@ Les autorisations cantonales de médicaments sont valables jusqu’au 31 décemb
 
 <sup>7</sup> Les mesures administratives prises par l’institut et visées à l’art. 66 sont réservées.
 
-###### Art. 95a[^270] Disposition transitoire de la modification du 13 juin 2008
+###### Art. 95a[^272] Disposition transitoire de la modification du 13 juin 2008
 
 Dans le cas des médicaments qui sont déjà autorisés à l’entrée en vigueur de la modification du 13 juin 2008, les délais prévus à l’art. 16*a*, al. 1, commencent à courir dès la date de l’entrée en vigueur de la présente modification.
 
-###### Art. 95b[^271] Disposition transitoire de la modification du 18 mars 2016
+###### Art. 95b[^273] Disposition transitoire de la modification du 18 mars 2016
 
 Tant qu’une liste électronique au sens de l’art. 67, al. 3 et 4, n’est pas établie, l’institut publie les informations sur les médicaments sous la forme d’une liste électronique, aux frais des titulaires de l’autorisation. Il peut confier l’élaboration et la gestion de la liste à des tiers.
 
@@ -1911,7 +1911,7 @@ Tant qu’une liste électronique au sens de l’art. 67, al. 3 et 4, n’est pa
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^272] 1<sup>er</sup> janv. 2002<br>art. 71 et 72: 1<sup>er</sup> oct. 2001
+Date de l’entrée en vigueur:[^274] 1<sup>er</sup> janv. 2002<br>art. 71 et 72: 1<sup>er</sup> oct. 2001
 
 Annexe
 
@@ -1919,13 +1919,13 @@ Annexe
 
 I
 
-La loi du 6 octobre 1989 sur la pharmacopée[^273] est abrogée.
+La loi du 6 octobre 1989 sur la pharmacopée[^275] est abrogée.
 
 II
 
 Le droit en vigueur est modifié comme suit:
 
-... [^274]
+... [^276]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -2079,16 +2079,16 @@ Le droit en vigueur est modifié comme suit:
 [^150]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^151]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
 [^152]: RS 235.1
-[^153]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^154]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^155]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^156]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2745; FF 2013 1).
-[^157]: Phrase introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^158]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^159]: RS 811.11
-[^160]: RS 910.1
-[^161]: RS 811.11
-[^162]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^153]: Nouvelle teneur selon le ch. I 30 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^154]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^155]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^156]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^157]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2745; FF 2013 1).
+[^158]: Phrase introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^159]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^160]: RS 811.11
+[^161]: RS 910.1
+[^162]: RS 811.11
 [^163]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^164]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^165]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
@@ -2098,10 +2098,10 @@ Le droit en vigueur est modifié comme suit:
 [^169]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^170]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^171]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^172]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^172]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^173]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^174]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^175]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^174]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^175]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^176]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^177]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^178]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
@@ -2109,95 +2109,97 @@ Le droit en vigueur est modifié comme suit:
 [^180]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^181]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^182]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^183]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2745; FF 2013 1).
-[^184]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^185]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^183]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^184]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 2745; FF 2013 1).
+[^185]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^186]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^187]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^188]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^189]: RS 0.812.41; FF 2017 2993
-[^190]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
-[^191]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^187]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^188]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^189]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^190]: RS 0.812.41; FF 2017 2993
+[^191]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
 [^192]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^193]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^194]: RS 311.0
-[^195]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^196]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^197]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^193]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^194]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^195]: RS 311.0
+[^196]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^197]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^198]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^199]: RS 220
-[^200]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^201]: RS 220
-[^202]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^203]: RS 172.220.1
-[^204]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^199]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^200]: RS 220
+[^201]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^202]: RS 220
+[^203]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^204]: RS 172.220.1
 [^205]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^206]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
-[^207]: RS 312.0
-[^208]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^209]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-[^210]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^206]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^207]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
+[^208]: RS 312.0
+[^209]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^210]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
 [^211]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^212]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^213]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^214]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^215]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^216]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^217]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^218]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^219]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^220]: RS 170.32
-[^221]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^222]: Nouvelle teneur selon le ch. III de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^223]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^212]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^213]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^214]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^215]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^216]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^217]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^218]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^219]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^220]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^221]: RS 170.32
+[^222]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^223]: Nouvelle teneur selon le ch. III de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^224]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^225]: Abrogé par l’annexe ch. 89 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^226]: RS 172.021
-[^227]: RS 173.32
-[^228]: RS 173.110
-[^229]: Nouvelle teneur selon l’annexe ch. 89 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^230]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^231]: Nouvelle teneur selon le ch. I 12 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
-[^232]: RS 810.30
-[^233]: RS 173.110
-[^234]: Introduit par l’annexe ch. 6 de la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
-[^235]: Abrogé par l’annexe ch. 89 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^236]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019, sous réserve de l’al. 1, let. h, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2018 3575, 2019 1393; FF 2013 1).
-[^237]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^238]: Introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^225]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^226]: Abrogé par l’annexe ch. 89 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^227]: RS 172.021
+[^228]: RS 173.32
+[^229]: RS 173.110
+[^230]: Nouvelle teneur selon l’annexe ch. 89 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^231]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^232]: Nouvelle teneur selon le ch. I 12 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
+[^233]: RS 810.30
+[^234]: RS 173.110
+[^235]: Introduit par l’annexe ch. 6 de la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259).
+[^236]: Abrogé par l’annexe ch. 89 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^237]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019, sous réserve de l’al. 1, let. h, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2018 3575, 2019 1393; FF 2013 1).
+[^238]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^239]: Introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^240]: Introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^241]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^241]: Introduite par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^242]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^243]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^244]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^244]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^245]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^246]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^247]: RS 311.0
-[^248]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^249]: Directive 93/42/CEE du Conseil, du 14 juin 1993, relative aux dispositifs médicaux, JO L 169 du 12.7.1993, p. 1; modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
-[^250]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^251]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^252]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
-[^253]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^254]: RS 946.51
-[^255]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^256]: RS 313.0
-[^257]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
-[^258]: RS 313.0
-[^259]: RS 631.0
-[^260]: RS 641.20
-[^261]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
-[^262]: RS 312.0
+[^246]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^247]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^248]: RS 311.0
+[^249]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^250]: Directive 93/42/CEE du Conseil, du 14 juin 1993, relative aux dispositifs médicaux, JO L 169 du 12.7.1993, p. 1; modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^251]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^252]: Introduite par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^253]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^254]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^255]: RS 946.51
+[^256]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^257]: RS 313.0
+[^258]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
+[^259]: RS 313.0
+[^260]: RS 631.0
+[^261]: RS 641.20
+[^262]: Nouvelle expression selon le ch. I 30 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
 [^263]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
 [^264]: RS 312.0
 [^265]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
-[^266]: RS 313.0
-[^267]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1). Il a été tenu compte de cette mod. dans tout le texte.
-[^268]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1). Il a été tenu compte de cette mod. aux disp. mentionnées dans ce RO.
-[^269]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4137; FF 2013 2885 2893).
-[^270]: Introduit par le ch. I de la LF du 13 juin 2008, en vigueur depuis le 1er oct. 2010 (RO 2008 4873, 2010 4027; FF 2007 2245).
-[^271]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^272]: ACF du 28 sept. 2001
-[^273]: [RO 1990 570]
-[^274]: Les mod. peuvent être consultées au RO 2001 2790.
+[^266]: RS 312.0
+[^267]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
+[^268]: RS 313.0
+[^269]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1). Il a été tenu compte de cette mod. dans tout le texte.
+[^270]: Nouvelle expression selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1). Il a été tenu compte de cette mod. aux disp. mentionnées dans ce RO.
+[^271]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4137; FF 2013 2885 2893).
+[^272]: Introduit par le ch. I de la LF du 13 juin 2008, en vigueur depuis le 1er oct. 2010 (RO 2008 4873, 2010 4027; FF 2007 2245).
+[^273]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
+[^274]: ACF du 28 sept. 2001
+[^275]: [RO 1990 570]
+[^276]: Les mod. peuvent être consultées au RO 2001 2790.
