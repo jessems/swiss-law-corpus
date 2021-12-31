@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.1"
 title: "Gesetz über die Fachhochschule Westschweiz//Freiburg"
 lang: "de"
-version: "2015-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.1/versions/7192/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.1/versions/8562/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6600"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Fachhochschule Westschweiz//Freiburg
 
 (HES-SO//FRG)
 
-vom 15.05.2014 (Fassung in Kraft getreten am 01.01.2015)
+vom 15.05.2014 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg[^1]
 
@@ -54,9 +54,9 @@ beschliesst:
 - c) der Hochschule für Gesundheit Freiburg (HfG-FR);
 - d) der Hochschule für Soziale Arbeit Freiburg (HSA-FR).
 
-<sup>4</sup> Sie ist im Rahmen des Gesetzes und der interkantonalen Vereinbarung der Fachhochschule Westschweiz (HES-SO-Vereinbarung) autonom.
+<sup>4</sup> Sie ist im Rahmen des Gesetzes und der interkantonalen Vereinbarung der Fachhochschule Westschweiz[^2] (HES-SO-Vereinbarung) autonom.
 
-<sup>5</sup> Gestützt auf die vierjährige Zielvereinbarung zwischen dem Regierungsausschuss und der HES-SO übt sie die Fachhochschul-Aufgaben aus, die ihr gemäss der HES-SO-Vereinbarung in Form eines Leistungsauftrags übertragen werden.
+<sup>5</sup> Gestützt auf die vierjährige Zielvereinbarung zwischen dem Regierungsausschuss und der HES-SO übt sie die Fachhochschul-Aufgaben aus, die ihr gemäss der HES-SO-Vereinbarung[^3] in Form eines Leistungsauftrags übertragen werden.
 
 <sup>6</sup> Der Staatsrat kann ihr weitere Aufgaben übertragen. Diese sind Gegenstand eines Vertrags und werden zusätzlich finanziert.
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### Art. 3 Aufsicht
 
-<sup>1</sup> Die HES-SO//FR steht unter der Oberaufsicht des Staatsrats. Dieser übt die Aufsicht durch die Direktion aus, die für die Ausbildung auf Fachhochschulstufe zuständig ist[^2] (die Direktion).
+<sup>1</sup> Die HES-SO//FR steht unter der Oberaufsicht des Staatsrats. Dieser übt die Aufsicht durch die Direktion aus, die für die Ausbildung auf Fachhochschulstufe zuständig ist[^4] (die Direktion).
 
 <sup>2</sup> Fallen die Aufgaben einer Schule der HES-SO//FR in das Zuständigkeitsgebiet einer anderen Direktion des Staatsrats, so wird diese Direktion auf geeignete Weise einbezogen.
 
@@ -110,7 +110,7 @@ beschliesst:
 
 ###### Art. 9 Grundsätze im Zusammenhang mit den Aufgaben – Im Allgemeinen
 
-<sup>1</sup> Bei der Erfüllung ihrer Aufgaben anerkennen die Schulen der HES-SO//FR die allgemeinen Grundsätze des Betriebs, die in der Interkantonalen Vereinbarung über die HES-SO verankert sind (akademische Freiheit, Ausgewogenheit, Gleichbehandlung, Mitwirkung), und die Grundsätze gemäss den folgenden Artikeln und wenden sie an.
+<sup>1</sup> Bei der Erfüllung ihrer Aufgaben anerkennen die Schulen der HES-SO//FR die allgemeinen Grundsätze des Betriebs, die in der Interkantonalen Vereinbarung über die HES-SO[^5] verankert sind (akademische Freiheit, Ausgewogenheit, Gleichbehandlung, Mitwirkung), und die Grundsätze gemäss den folgenden Artikeln und wenden sie an.
 
 ###### Art. 10 Grundsätze im Zusammenhang mit den Aufgaben – Werte
 
@@ -136,7 +136,7 @@ beschliesst:
 
 ###### Art. 13 Grundsätze im Zusammenhang mit den Aufgaben – Qualitätsmanagement
 
-<sup>1</sup> Im Rahmen der nach HES-SO-Vereinbarung vorgesehenen Qualitätssicherungsmassnahmen wendet die HES-SO//FR ein Qualitätsmanagementsystem (QMS) an, das in allen ihren Schulen unter der Verantwortung der Schuldirektion umgesetzt wird.
+<sup>1</sup> Im Rahmen der nach HES-SO-Vereinbarung[^6] vorgesehenen Qualitätssicherungsmassnahmen wendet die HES-SO//FR ein Qualitätsmanagementsystem (QMS) an, das in allen ihren Schulen unter der Verantwortung der Schuldirektion umgesetzt wird.
 
 <sup>2</sup> Die Generaldirektion der HES-SO//FR ist im Einvernehmen mit dem Direktionsausschuss für die Weiterentwicklung des QMS verantwortlich und sorgt dafür, dass es dem sich ständig verändernden Aufgabenbereich und Umfeld angepasst wird.
 
@@ -162,7 +162,7 @@ beschliesst:
 
 ###### Art. 15 Direktion
 
-<sup>1</sup> Die Direktion, der die HES-SO//FR administrativ zugewiesen ist[^3], fördert deren Entwicklung.
+<sup>1</sup> Die Direktion, der die HES-SO//FR administrativ zugewiesen ist[^7], fördert deren Entwicklung.
 
 <sup>2</sup> Sie nimmt zum kantonalen Absichtsplan Stellung und legt ihn dem Staatsrat zur Genehmigung vor.
 
@@ -252,7 +252,7 @@ beschliesst:
 
 ###### Art. 23 Generaldirektion – Grundsätze
 
-<sup>1</sup> Gestützt auf die HES-SO-Vereinbarung ist die Generaldirektorin oder der Generaldirektor gegenüber dem Rektorat der HES-SO für die Erfüllung des Leistungsauftrags verantwortlich.
+<sup>1</sup> Gestützt auf die HES-SO-Vereinbarung[^8] ist die Generaldirektorin oder der Generaldirektor gegenüber dem Rektorat der HES-SO für die Erfüllung des Leistungsauftrags verantwortlich.
 
 <sup>2</sup> Die Verantwortlichen der zentralen technischen Dienste und die für die Qualitätssicherung verantwortliche Person der HES-SO//FR sind der Generaldirektion direkt unterstellt.
 
@@ -266,7 +266,7 @@ beschliesst:
 <sup>2</sup> Sie oder er hat ferner folgende Befugnisse: Sie oder er
 
 - a) stellt die Schuldirektorinnen und Schuldirektoren auf Antrag einer Ad-hoc-Nominierungskommission an, die von der Generaldirektorin oder vom Generaldirektor präsidiert wird und sich namentlich aus Vertretenden des Schulrats der HES-SO//FR und des Fachrats der betreffenden Schulen zusammensetzt. Vertretende der Direktion oder anderer Organe der HES-SO//FR können ebenfalls beigezogen werden;
-- b) stellt das Personal nach Artikel 34 an und zieht dazu die HES-SO gemäss der HES-SO-Vereinbarung bei;
+- b) stellt das Personal nach Artikel 34 an und zieht dazu die HES-SO gemäss der HES-SO-Vereinbarung[^9] bei;
 - c) leitet die zentralen technischen Dienste;
 - d) überwacht das QMS;
 - e) sorgt für die Umsetzung der Entscheidungen des Direktionsausschusses;
@@ -337,7 +337,7 @@ beschliesst:
 
 <sup>4</sup> Jede Schule setzt einen Leitungsausschuss ein, für dessen Organisation sie selber zuständig ist. Die Organisation, welche die Schule beantragt, wird von der Generaldirektion genehmigt.
 
-<sup>5</sup> Jede Schule verfügt über ein oder mehrere Organe, mit denen im Sinne der HES-SO-Vereinbarung die Mitwirkung der Studierenden und des Personals der Schulen der HES-SO//FR sichergestellt wird. Diese Organe arbeiten ihr eigenes internes Reglement aus, das von der Schuldirektion genehmigt wird.
+<sup>5</sup> Jede Schule verfügt über ein oder mehrere Organe, mit denen im Sinne der HES-SO-Vereinbarung[^10] die Mitwirkung der Studierenden und des Personals der Schulen der HES-SO//FR sichergestellt wird. Diese Organe arbeiten ihr eigenes internes Reglement aus, das von der Schuldirektion genehmigt wird.
 
 ###### Art. 32 Befugnisse der Schuldirektionen
 
@@ -385,7 +385,7 @@ beschliesst:
 
 <sup>3</sup> Die Kategorien des Lehrkörpers und des Mittelbaus werden von der HES-SO gestützt auf die HES-SO-Vereinbarung festgelegt.
 
-<sup>4</sup> Das Personal der HES-SO//FR untersteht der Gesetzgebung über das Staatspersonal unter Vorbehalt besonderer Vorschriften dieses Gesetzes und von Artikel 48 der HES-SO-Vereinbarung.
+<sup>4</sup> Das Personal der HES-SO//FR untersteht der Gesetzgebung über das Staatspersonal unter Vorbehalt besonderer Vorschriften dieses Gesetzes und von Artikel 48 der HES-SO-Vereinbarung[^11].
 
 <sup>5</sup> Die HES-SO//FR stellt ein vom Staatsrat genehmigtes Personalreglement auf.
 
@@ -399,7 +399,7 @@ beschliesst:
 
 <sup>1</sup> Das Personal in Lehre und Forschung erfüllt die Aufgaben nach den Artikeln 4–6. Es kann mit weiteren Aufgaben im Zusammenhang mit den FH-Aufgaben oder dem Betrieb der Schulen betraut werden.
 
-<sup>2</sup> Die bei der Anstellung verlangten Qualifikationen, die Funktionen und die Aufgaben des Lehrkörpers und des Mittelbaus werden von der HES-SO gestützt auf die HES-SO-Vereinbarung festgelegt.
+<sup>2</sup> Die bei der Anstellung verlangten Qualifikationen, die Funktionen und die Aufgaben des Lehrkörpers und des Mittelbaus werden von der HES-SO gestützt auf die HES-SO-Vereinbarung[^12] festgelegt.
 
 <sup>3</sup> Wenn es die Art ihrer Aufgaben erfordert, werden bestimmte Personalkategorien befristet angestellt.
 
@@ -427,7 +427,7 @@ beschliesst:
 
 ###### Art. 39 Geistiges Eigentum und Nutzungsrecht
 
-<sup>1</sup> Die Frage des geistigen Eigentums und des Nutzungsrechts wird gemäss Artikel 15 der HES-SO-Vereinbarung geregelt.
+<sup>1</sup> Die Frage des geistigen Eigentums und des Nutzungsrechts wird gemäss Artikel 15 der HES-SO-Vereinbarung[^13] geregelt.
 
 <sup>2</sup> Einnahmen aus Erfindungen und Innovationen gehen an die HES-SO//FR. Sie werden grundsätzlich der betreffenden Schule übertragen.
 
@@ -482,7 +482,7 @@ beschliesst:
 
 ###### Art. 47 Gebühren und besondere Beiträge
 
-<sup>1</sup> Der Regierungsausschuss der HES-SO setzt die Höhe der Studiengebühr gestützt auf Artikel 19 Bst. l der HES-SO-Vereinbarung fest.
+<sup>1</sup> Der Regierungsausschuss der HES-SO setzt die Höhe der Studiengebühr gestützt auf Artikel 19 Bst. l der HES-SO-Vereinbarung[^14] fest.
 
 <sup>2</sup> Die Gebühren für Nachdiplomausbildungen und berufliche Weiterbildungskurse werden von den Schulen festgelegt.
 
@@ -494,7 +494,7 @@ beschliesst:
 
 <sup>2</sup> Die Diplome nach Absatz 1 sind geschützt.
 
-<sup>3</sup> Wer gegen diese Bestimmung verstösst, wird gemäss der Spezialgesetzgebung mit Busse bestraft. Vorbehalten bleiben die Bestimmungen des schweizerischen Strafgesetzbuchs.
+<sup>3</sup> Wer gegen diese Bestimmung verstösst, wird gemäss der Spezialgesetzgebung mit Busse bestraft. Vorbehalten bleiben die Bestimmungen des schweizerischen Strafgesetzbuchs[^15].
 
 ###### Art. 49 Studien- und Prüfungsreglemente
 
@@ -559,18 +559,22 @@ beschliesst:
 
 ###### Art. 56 Fonds für Forschung und Entwicklung – Grundsätze
 
-<sup>1</sup> Die Schulen der HES-SO//FR können je über einen Fonds für Forschung und Entwicklung (der Fonds) verfügen, dessen Kapital und Erträge für die Finanzierung der aF&E bestimmt sind.
+<sup>1</sup> Die Schulen und die Generaldirektion der HES-SO//FR können je über einen Fonds für Forschung und Entwicklung (der Fonds) verfügen, dessen Kapital und Erträge für die Finanzierung der aF&E bestimmt sind.
 
 <sup>2</sup> Diese Fonds werden gespeist durch:
 
-- a) einen Teil der allfälligen Ertragsüberschüsse aus den Aktivitäten der Schulen in den Bereichen aF&E sowie Dienstleistungen für Dritte;
-- b) andere Beiträge im Sinne von Artikel 53 Abs. 1 Bst. c und d der HES-SO-Vereinbarung.
+- a) die im Haushalt der Schulen oder der für die Verwaltung der Mittel zuständigen Generaldirektion ausgewiesenen Beträge und durch einen Teil der allfälligen Ertragsüberschüsse, die aus allen Aktivitäten der Schulen in Ausführung ihrer Aufträge resultieren;
+- b) andere Beiträge im Sinne von Artikel 53 Abs. 1 Bst. c und d der HES-SO-Vereinbarung[^16].
 
-<sup>3</sup> Die Fonds dienen insbesondere zur Deckung eines Teils der Kosten für die Lancierung von aF&E- Projekten.
+<sup>2a</sup> Der Staatsrat kann ebenfalls einen Teil des Finanzierungsüberschusses, der bei Abschluss der Staatsrechnung resultiert, den Fonds der Hochschulen und/oder der Generaldirektion zuweisen.
+
+<sup>3</sup> Die Fonds dienen zur Deckung der Kosten für Aktivitäten gemäss Absatz 1, sofern diese der kantonalen Strategie im Sinne von Artikel 53 Abs. 3 Bst. b der HES-SO-Vereinbarung[^17] entsprechen.
 
 ###### Art. 57 Fonds für Forschung und Entwicklung – Verwaltung und Kontrolle
 
 <sup>1</sup> Jeder Fonds wird von einem Verwaltungsausschuss verwaltet. Diesem gehören die Schuldirektorin oder der Schuldirektor, die oder der den Fonds präsidiert, die Person, die für die Finanzen der HES-SO//FR verantwortlich ist, drei Vertretende, die vom Leitungsausschuss der Schule bezeichnet werden, sowie eine vertretende Person des Fachrats der Schule an.
+
+<sup>1a</sup> Dem Verwaltungsausschuss des Fonds der Generaldirektion gehören die Generaldirektorin oder der Generaldirektor, die Direktorinnen und Direktoren der vier Hochschulen und die Person, die für die Finanzen der HES-SO//FR verantwortlich ist, an.
 
 <sup>2</sup> Die Verwaltung der Fonds wird vom Finanzinspektorat kontrolliert.
 
@@ -586,7 +590,7 @@ beschliesst:
 
 ###### Art. 59 Grundsätze
 
-<sup>1</sup> Die Finanzierung der HES-SO//FR richtet sich nach dem Finanzmodell, das in der HES-SO-Vereinbarung festgelegt ist.
+<sup>1</sup> Die Finanzierung der HES-SO//FR richtet sich nach dem Finanzmodell, das in der HES-SO-Vereinbarung[^18] festgelegt ist.
 
 <sup>2</sup> Der Kanton stellt die Finanzierung der HES-SO//FR sicher, indem er einen Beitrag an das Finanzsystem der HES-SO und einen Beitrag in Form eines Globalbudgets an die HES-SO//FR leistet.
 
@@ -629,11 +633,11 @@ beschliesst:
 
 ###### Art. 63 Buchhaltung
 
-<sup>1</sup> Das Buchhaltungssystem der HES-SO//FR ist gestützt auf Artikel 51 Abs. 3 der HES-SO-Vereinbarung von der kantonalen Buchhaltung unabhängig.
+<sup>1</sup> Das Buchhaltungssystem der HES-SO//FR ist gestützt auf Artikel 51 Abs. 3 der HES-SO-Vereinbarung[^19] von der kantonalen Buchhaltung unabhängig.
 
 <sup>2</sup> Die analytische Buchhaltung richtet sich nach den Weisungen der HES-SO und des Bundes.
 
-<sup>3</sup> Die Finanzbuchhaltung richtet sich nach den Anforderungen von Artikel 51 der HES-SO-Vereinbarung und insbesondere nach:
+<sup>3</sup> Die Finanzbuchhaltung richtet sich nach den Anforderungen von Artikel 51 der HES-SO-Vereinbarung[^20] und insbesondere nach:
 
 - a) dem einheitlichen Finanz- und Buchhaltungssystem;
 - b) den gemeinsamen Verfahren;
@@ -669,11 +673,11 @@ beschliesst:
 
 <sup>2</sup> Verfügungen im Zusammenhang mit der Beurteilung der Arbeitsleistung, der Fähigkeiten und des Verhaltens einer Person werden von der Beschwerdebehörde zurückhaltend geprüft.
 
-<sup>3</sup> Die Verfügungen der Beschwerdebehörde sind gestützt auf Artikel 35 der HES-SO-Vereinbarung innerhalb von dreissig Tagen mit Beschwerde bei der Beschwerdekommission der HES-SO anfechtbar.
+<sup>3</sup> Die Verfügungen der Beschwerdebehörde sind gestützt auf Artikel 35 der HES-SO-Vereinbarung[^21] innerhalb von dreissig Tagen mit Beschwerde bei der Beschwerdekommission der HES-SO anfechtbar.
 
 ###### Art. 69 Andere Verfügungen
 
-<sup>1</sup> Andere Verfügungen, die in Anwendung dieses Gesetzes erlassen werden, unterstehen dem Beschwerdeverfahren nach dem Gesetz über die Verwaltungsrechtspflege. Davon ausgenommen sind die in Artikel 71 erwähnten Verfügungen.
+<sup>1</sup> Andere Verfügungen, die in Anwendung dieses Gesetzes erlassen werden, unterstehen dem Beschwerdeverfahren nach dem Gesetz über die Verwaltungsrechtspflege[^22]. Davon ausgenommen sind die in Artikel 71 erwähnten Verfügungen.
 
 ###### Art. 70 Aufsichtsbeschwerde
 
@@ -683,7 +687,7 @@ beschliesst:
 
 <sup>3</sup> Wird eine Aufsichtsbeschwerde leichtfertig oder missbräuchlich erhoben, so können die Verfahrenskosten der beschwerdeführenden Person auferlegt werden.
 
-<sup>4</sup> Der Entscheid über eine Aufsichtsbeschwerde gilt als ein Entscheid der HES-SO//FR; er kann gestützt auf das Gesetz über die Verwaltungsrechtspflege angefochten werden.
+<sup>4</sup> Der Entscheid über eine Aufsichtsbeschwerde gilt als ein Entscheid der HES-SO//FR; er kann gestützt auf das Gesetz über die Verwaltungsrechtspflege[^23] angefochten werden.
 
 ###### Art. 71 Gesuche, Beschwerden und Aufsichtsbeschwerden in Personalfragen
 
@@ -707,7 +711,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
-<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^4]
+<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^24]
 
 2014_049
 
@@ -716,14 +720,44 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 15.05.2014 | Erlass | Grunderlass | 01.01.2015 | 2014_049 |
+| 13.12.2022 | Art. 56 Abs. 1 | geändert | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 56 Abs. 2, a) | geändert | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 56 Abs. 2a | eingefügt | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 56 Abs. 3 | geändert | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 57 Abs. 1a | eingefügt | 01.01.2022 | 2022_141 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 15.05.2014 | 01.01.2015 | 2014_049 |
+| Art. 56 Abs. 1 | geändert | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 56 Abs. 2, a) | geändert | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 56 Abs. 2a | eingefügt | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 56 Abs. 3 | geändert | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 57 Abs. 1a | eingefügt | 13.12.2022 | 01.01.2022 | 2022_141 |
 
 [^1]: Erlass bis 31.12.2015 unter 428.21 eingeordnet.
-[^2]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
-[^3]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
-[^4]: Datum des Inkrafttretens: 1. Januar 2015 (StRB 08.07.2014).
+[^2]: SGF 432.11.1
+[^3]: SGF 432.11.1
+[^4]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
+[^5]: SGF 432.11.1
+[^6]: SGF 432.11.1
+[^7]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
+[^8]: SGF 432.11.1
+[^9]: SGF 432.11.1
+[^10]: SGF 432.11.1
+[^11]: SGF 432.11.1
+[^12]: SGF 432.11.1
+[^13]: SGF 432.11.1
+[^14]: SGF 432.11.1
+[^15]: SR 311.0
+[^16]: SGF 432.11.1
+[^17]: SGF 432.11.1
+[^18]: SGF 432.11.1
+[^19]: SGF 432.11.1
+[^20]: SGF 432.11.1
+[^21]: SGF 432.11.1
+[^22]: SGF 150.1
+[^23]: SGF 150.1
+[^24]: Datum des Inkrafttretens: 1. Januar 2015 (StRB 08.07.2014).
