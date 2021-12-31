@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Ordinanza del 14 febbraio 2007 sulla tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA)"
 short: "OTeA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20090101/it/xml/fedlex-data-admin-ch-eli-cc-2007-101-20090101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-101-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla tessera d’assicurato per l’assicurazione obbligatoria de
 
 (OTeA)**[^1]**
 
-del 14 febbraio 2007 (Stato 1° gennaio 2009)
+del 14 febbraio 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -55,7 +55,7 @@ La tessera d’assicurato contiene un microprocessore che consenta le operazioni
 L’assicuratore indica i dati seguenti sulla tessera d’assicurato:
 
 - a. cognome e nome dell’assicurato;
-- b. numero di assicurato dell’assicurazione vecchiaia e superstiti (AVS);
+- b.[^4] numero AVS;
 - c. data di nascita dell’assicurato;
 - d. sesso dell’assicurato;
 - e. nome e numero d’identificazione dell’assicuratore (numero UFSP);
@@ -82,13 +82,13 @@ L’assicuratore può inoltre memorizzare sulla tessera d’assicurato, sotto fo
 - f. dati della tessera europea d’assicurazione malattia.
 - [tab] <sup>3</sup> L’assicuratore non può influenzare la decisione dell’assicurato di memorizzare o meno le indicazioni sulle assicurazioni complementari secondo il capoverso 2 lettera e concedendogli vantaggi né penalizzandolo.
 
-###### Art. 5 Numero d’assicurato AVS[^4]
+###### Art. 5[^5] Numero AVS
 
-<sup>1</sup> Prima di rilasciare la tessera d’assicurato, l’assicuratore verifica il numero di assicurato AVS presso il servizio competente e, se del caso, ne dispone l’attribuzione.
+<sup>1</sup> Prima di rilasciare la tessera d’assicurato, l’assicuratore verifica il numero AVS presso il servizio competente e, se del caso, ne dispone l’attribuzione.
 
-<sup>2</sup> L’assicuratore prende le misure di garanzia di cui all’articolo 50*g* della legge federale del 20 dicembre 1946[^5] sull’assicurazione vecchiaia e superstiti al fine di proteggere il numero d’assicurato.
+<sup>2</sup> Adotta le misure tecniche e organizzative di cui all’articolo 153*d* della legge federale del 20 dicembre 1946[^6] sull’assicurazione per la vecchiaia e i superstiti al fine di proteggere il numero AVS.
 
-<sup>3</sup> I fornitori di prestazioni annunciano all’Ufficio centrale di compensazione dell’AVS l’utilizzazione sistematica del numero d’assicurato conformemente all’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^6] sull’assicurazione per la vecchiaia e i superstiti. Possono designare un servizio incaricato di adempiere questo compito sotto forma di annuncio collettivo.[^7]
+<sup>3</sup> I fornitori di prestazioni annunciano all’Ufficio centrale di compensazione dell’AVS l’utilizzazione sistematica del numero AVS conformemente all’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^7] sull’assicurazione per la vecchiaia e per i superstiti. Possono designare un servizio incaricato di procedere a un annuncio collettivo.
 
 # Sezione 4: Dati ai sensi dell’articolo 42a capoverso 4 LAMal
 
@@ -271,10 +271,10 @@ Allegato
 [^1]: RU 2007 1069
 [^2]: RS 832.10
 [^3]: RS 832.102
-[^4]: Nuovo testo giusta il n. 2 dell’all. all’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-[^5]: RS 831.10
-[^6]: RS 831.101
-[^7]: Introdotto dal n. 2 dell’all. all’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^4]: Nuovo testo giusta l’all. n. II 37 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^5]: Nuovo testo giusta l’all. n. II 37 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^6]: RS 831.10
+[^7]: RS 831.101
 [^8]: La mod. può essere consultata alla RU 2007 497.
 [^9]: Abrogato dal n. I dell’O del 26 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6145).
 [^10]: Introdotto dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6145).
