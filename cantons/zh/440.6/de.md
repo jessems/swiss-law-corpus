@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/440.6-103.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/440.6-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,7 +24,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton Zürich tritt der Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen vom 1. Juli 2003 bei.
 
-<sup>2</sup> Die von den Regierungen der Kantone Zürich, Luzern, Schwyz und Zug angenommene Vereinbarung hat folgenden Wortlaut:
+<sup>2</sup> Die von den Regierungen der Kantone Zürich, Luzern, Schwyz[^3] und Zug angenommene Vereinbarung hat folgenden Wortlaut:
 
 # Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen I. Allgemeines
 
@@ -152,7 +152,7 @@ Die Regierung jedes Vereinbarungskantons kann die Vereinbarung unter Einhaltung 
 
 ###### Art. 16 Anwendbares Recht
 
-<sup>1</sup> Auf diese Vereinbarung sind ergänzend die Bestimmungen der Interkantonalen Rahmenvereinbarung (IRV)[^3] anwendbar.
+<sup>1</sup> Auf diese Vereinbarung sind ergänzend die Bestimmungen der Interkantonalen Rahmenvereinbarung (IRV)[^4] anwendbar.
 
 <sup>2</sup> Solange die IRV nicht in Kraft getreten ist, bezeichnen die Vereinbarungskantone bei Streitigkeiten eine Schlichtungsstelle, bevor sie den Rechtsweg beschreiten. Können sie sich nicht auf eine Schlichtungsstelle einigen, wird sie vom Präsidenten des Bundesgerichts bestimmt.
 
@@ -188,7 +188,7 @@ Die Kantone Luzern und Zug erklären zu Art. 2 Abs. 3 Folgendes:
 
 In Berücksichtigung des eigenen Angebotes im Theater Casino Zug hat der Kanton Zug nur für 60% der vorgesehenen 80% (= 100%) des kulturellen Angebotes des KKL mit überregionaler Ausstrahlung Abgeltungen zu leisten.
 
-# Anhang 3[^4] Zusatzprotokoll der Kantone Zürich und Aargau
+# Anhang 3[^5] Zusatzprotokoll der Kantone Zürich und Aargau
 
 Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
 
@@ -196,21 +196,15 @@ Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
 
 <sup>2</sup> Nach Abschluss der 5. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
-# Anhang 4[^5] Zusatzprotokoll der Kantone Zürich und Uri
+# Anhang 4[^6] Zusatzprotokoll der Kantone Zürich und Uri
 
 Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
 
 <sup>1</sup> Aufgrund des überregional bedeutenden Angebots im Theater(uri) reduziert sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15% auf 85%.
 
-<sup>2</sup> Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+<sup>2</sup> Nach Abschluss der 6. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
-# Anhang 5[^6] Zusatzprotokoll der Kantone Zürich und Schwyz
-
-Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
-
-<sup>1</sup> Aufgrund des Kulturangebots des Kantons Schwyz, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7,3%.
-
-<sup>2</sup> Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+# Anhang 5[^3]
 
 ###### § 2
 
@@ -226,8 +220,10 @@ Der Regierungsrat regelt die Einzelheiten über den Vollzug der Vereinbarung.
 
 [^1]: OS 64, 714.
 [^2]: ABl 2004, 595.
-[^3]: LS 615.
-[^4]: Fassung gemäss RRB vom 26. September 2018 (OS 73, 582).
-[^5]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 103).
-[^6]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 104).
+[^3]: Der Regierungsrat des Kantons Schwyz hat die Vereinbarung auf den 31. Dezember 2021 gekündigt.
+[^4]: LS 615.
+[^5]: Fassung gemäss RRB vom 26. September 2018 (OS 73, 582).
+[^6]: Fassung gemäss RRB vom 25. August 2021 (OS 76, 492).
 [^7]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 102).
+[^8]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 103).
+[^9]: Obsolet.
