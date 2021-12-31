@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207285/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/259365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -15,15 +15,15 @@ format: "pdf"
 
 Loi
 sur l'école obligatoire (LEO)
-du 19.03.1992 (état au 01.07.2021)
+du 19.03.1992 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
-vu l'article 87 de la Constitution du canton de Berne 1),
+vu l'article 87 de la Constitution du canton de Berne1),
 sur proposition du Conseil-exécutif,
 arrête:
 
-1 Champ d'application
-Art. 1
+1 Champ d'application et objet *
+Art. 1 Champ d'application *
 1
 La présente loi réglemente la scolarité obligatoire, qui comprend l’école enfantine, le degré primaire et le degré secondaire I. *
 2
@@ -31,28 +31,28 @@ La présente loi réglemente la scolarité obligatoire, qui comprend l’école 
 La présente loi ne s’applique à la première année de la formation gymnasiale
 dispensée dans les gymnases cantonaux que si elle-même et ses dispositions
 d’exécution ou la législation sur les écoles moyennes le prévoient expressément. *
-
-2 Ecole obligatoire
-Art. 2
-
-Missions de l’école obligatoire
-1 En général *
+Art. 1a * Objet
 1
-L'école obligatoire seconde la famille dans l'éducation des enfants.
-2
+La présente loi règle
+a
+b
+c
 
-Elle favorise le développement harmonieux des capacités des jeunes êtres
-humains dans le respect de la tradition chrétienne et démocratique de la civili sation occidentale. *
-3
+l’offre de l’école obligatoire,
+l’enseignement privé,
+d’autres domaines ayant trait à l’école obligatoire.
 
-Elle favorise le bien-être corporel, mental et social des élèves et protège leur
-intégrité psychique et physique. Elle veille au maintien d’un climat de respect et
-de confiance. *
-4
+2 Offre de l'école obligatoire *
+Art. 1b * Offre de l'école obligatoire
+1
+L’offre de l’école obligatoire se compose
+a
+b
 
-Elle fait naître en eux la volonté de tolérance, le sens de la responsabilité active à l'égard d'autrui et de l'environnement et le respect des autres langues et
-des autres cultures. *
 1)
+
+de l’offre générale de l’école obligatoire,
+de l’offre complémentaire de l’école obligatoire.
 
 Abrogée par la Constitution du canton de Berne du 6.6.1993; RSB 101.1
 * Tableaux des modifications à la fin du document
@@ -62,17 +62,83 @@ Abrogée par la Constitution du canton de Berne du 6.6.1993; RSB 101.1
 
 2
 
+Art. 1c * Offre générale de l’école obligatoire
+1
+L’offre générale de l’école obligatoire se compose
+a
+b
+
+de l’offre ordinaire de l’école obligatoire,
+de l’offre spécialisée de l’école obligatoire.
+2
+L’offre ordinaire de l’école obligatoire comprend en particulier
+a
+b
+c
+d
+e
+
+l’enseignement ordinaire,
+les mesures de pédagogie spécialisée ordinaires,
+les mesures de soutien,
+le transport d’élèves,
+le service médical scolaire et le service dentaire scolaire.
+3
+L’offre spécialisée de l’école obligatoire comprend en particulier
+a
+b
+c
+d
+e
+
+l’enseignement spécialisé,
+les mesures de pédagogie spécialisée renforcées,
+l’enseignement avec prise en charge renforcée,
+le transport d'élèves,
+le service médical scolaire et le service dentaire scolaire.
+
+Art. 1d * Offre complémentaire de l’école obligatoire
+1
+L’offre complémentaire de l’école obligatoire comprend en particulier
+a
+b
+c
+
+les écoles à journée continue,
+le travail social en milieu scolaire,
+la prise en charge durant les vacances scolaires.
+
+Art. 2 Missions de l’école obligatoire
+1 En général *
+1
+L'école obligatoire seconde la famille dans l'éducation des enfants.
+2
+
+Elle favorise le développement harmonieux des capacités des jeunes êtres
+humains dans le respect de la tradition chrétienne et démocratique de la civilisation occidentale. *
+3
+
+Elle favorise le bien-être corporel, mental et social des élèves et protège leur
+intégrité psychique et physique. Elle veille au maintien d’un climat de respect et
+de confiance. *
+4
+
+Elle fait naître en eux la volonté de tolérance, le sens de la responsabilité active à l'égard d'autrui et de l'environnement et le respect des autres langues et
+des autres cultures. *
+
+3
+
+432.210
+
 5
 
 L'école obligatoire transmet à l'élève les connaissances et aptitudes propres à
 lui permettre d'accéder à une formation professionnelle, de suivre l'enseignement délivré par les écoles qui font suite à l'école obligatoire et de s'engager
 dans une formation permanente.
-Art. 2a *
-2 Mission de l’école enfantine
+Art. 2a * 2 Mission de l’école enfantine
 1
 L’école enfantine a pour but de favoriser le développement de l’élève, de l’introduire dans une communauté élargie et ainsi de faciliter son passage au degré primaire.
-Art. 3
-Structure; définitions
+Art. 3 Structure; définitions
 1
 La scolarité obligatoire dure en règle générale onze ans. *
 2
@@ -90,32 +156,30 @@ organisationnel.
 5
 
 L’école enfantine et le degré primaire correspondent au degré primaire au
-sens de l’article 6 de l’Accord intercantonal du 27 septembre 2009 sur l’harmonisation de la scolarité obligatoire (concordat HarmoS) 1) et de l’article 5 de la
-Convention scolaire romande du 8 septembre 2008 2). *
-Art. 4
-Libertés individuelles et droits des parents
+sens de l’article 6 de l’Accord intercantonal du 27 septembre 2009 sur l’harmonisation de la scolarité obligatoire (concordat HarmoS)2) et de l’article 5 de la
+Convention scolaire romande du 8 septembre 20083). *
+Art. 4 Libertés individuelles et droits des parents
 1
 L'école obligatoire publique observe une stricte neutralité confessionnelle.
 Elle ne doit porter atteinte ni à la liberté de croyance et de conscience ni aux
-droits conférés aux parents par le Code civil3).
-Art. 5
-Collectivités responsables
+droits conférés aux parents par le Code civil4).
+Art. 5 Collectivités responsables
 1
 L'instruction obligatoire relève conjointement des communes municipales, des
 communes mixtes et du canton. Les communes veillent à ce que tout enfant
 puisse accomplir sa scolarité obligatoire.
 
-1)
 2)
 3)
+4)
 
 RSB 439.6
 RSB 439.61
 RS 210
 
-3
-
 432.210
+
+4
 
 2
 
@@ -126,9 +190,11 @@ de communes.
 3
 
 Les collectivités responsables de la scolarité obligatoire sont dénommées ciaprès communes.
-Art. 6–6a * …
-Art. 7 *
-Lieu de scolarisation
+Art. 6–6a *
+
+…
+
+Art. 7 * Lieu de scolarisation
 1
 L'enfant fréquente l'école publique de la localité où il réside. Les communes
 peuvent conclure entre elles des accords dérogeant à cette règle. *
@@ -146,33 +212,77 @@ sur la mise en place de cet enseignement. *
 
 Les communes responsables d’établissements francophones de la scolarité
 obligatoire réglementent l’organisation de la première année de la formation
-gymnasiale. Si une commune ne propose pas la première année de la formation gymnasiale, elle réglemente par contrat l’accès des élèves à un autre éta blissement communal de la scolarité obligatoire ou, dans des cas particuliers, à
+gymnasiale. Si une commune ne propose pas la première année de la formation gymnasiale, elle réglemente par contrat l’accès des élèves à un autre établissement communal de la scolarité obligatoire ou, dans des cas particuliers, à
 un gymnase cantonal. *
 5–6
 
 …*
 
+5
+
 432.210
 
-4
-
-Art. 7a *
-Formations spécifiques destinées aux élèves surdoués
+Art. 7a * Encouragement des talents *
 1
-Ne sont admis aux formations spécifiques destinées aux élèves surdoués selon les dispositions de l’accord intercantonal du 20 février 2003 sur les écoles
-offrant des formations spécifiques aux élèves surdoués 1) que les élèves qui disposent d’une garantie de prise en charge des frais délivrée par la commune
-bernoise où se trouve leur domicile civil.
+Les élèves possédant des talents particuliers qui disposent d’une garantie de
+prise en charge des frais émise par le service compétent de la Direction de
+l’instruction publique et de la culture sont admis aux formations extracantonales ou privées spécifiques visées par les dispositions de l’accord intercantonal du 20 février 2003 sur les écoles offrant des formations spécifiques aux
+élèves surdoués5). La prise en charge des frais se fonde sur l’article 24e de la
+loi du 27 novembre 2000 sur la péréquation financière et la compensation des
+charges (LPFC)6). *
 2
 
-La commune de domicile de l’élève délivre une garantie de prise en charge
-des frais si la formation spécifique permet de concilier plus favorablement la
-formation scolaire et l’encouragement de l’élève surdoué que la formation publique ordinaire proposée sur le lieu de résidence et si l’élève présente une attestation de sa surdouance délivrée par un organe qualifié.
+Les élèves possédant des talents particuliers qui disposent d’une autorisation
+émise par le service compétent de la Direction de l’instruction publique et de la
+culture sont admis aux programmes d’encouragement intracantonaux particuliers ou aux formations intracantonales spécifiques qui leur sont destinés. La
+prise en charge des frais se fonde sur l’article 24g LPFC7). *
+2a
+
+Une autorisation est délivrée *
+
+a
+
+si le programme d’encouragement particulier ou la formation spécifique
+permet de concilier plus favorablement la formation scolaire et l’encouragement de l’élève que la formation proposée à l’école publique ordinaire
+et
+b
+si l’élève présente une attestation de son talent particulier délivrée par un
+organe qualifié.
+2b
+Les éventuels frais liés au transport d'élèves pour la fréquentation d’un programme d’encouragement particulier ou d’une formation spécifique au sens
+des alinéas 1 et 2 sont pris en charge par les parents. *
+2c
+
+La Direction de l’instruction publique et de la culture institue une commission
+dans le domaine de l’encouragement intracantonal des talents. *
+2d
+
+Le Conseil-exécutif règle par voie d’ordonnance le détail des conditions d’admission aux programmes d’encouragement intracantonaux particuliers et aux
+formations spécifiques intracantonales destinés aux élèves possédant des talents particuliers. Il porte une attention particulière à la proximité entre la formation scolaire et l’encouragement du talent. *
+
+5)
+6)
+7)
+
+RSB 439.38-1
+RSB 631.1
+RSB 631.1
+
+432.210
+
+6
+
+2e
+
+Le Conseil-exécutif règle la procédure par voie d’ordonnance. S’il semble
+que l’autorisation visée à l’alinéa 2 ne pourra pas être délivrée, le partenaire
+chargé de l’encouragement du talent est impliqué de manière appropriée dans
+la procédure. *
 3
 
 …*
 
-Art. 8
-Année scolaire, semaines de classe et vacances *
+Art. 8 Année scolaire, semaines de classe et vacances *
 1
 Au plan administratif, l'année scolaire commence le 1er août. *
 2
@@ -186,12 +296,8 @@ La Direction de l’instruction publique et de la culture fixe les dates des vac
 
 Au surplus, la commission scolaire répartit les semaines de classe et les vacances librement dans les limites fixées par les plans d’études, par les dates
 de vacances fixées et par la présente loi. *
-Art. 8a *
-
-…
-
-Art. 9
-Formes et exigences de l'enseignement
+Art. 8a * …
+Art. 9 Formes et exigences de l'enseignement
 1
 L’école enfantine associe des activités ludiques à l’apprentissage systématique. Elle tient compte des acquis, des capacités et du rythme d’apprentissage
 des élèves. *
@@ -206,19 +312,19 @@ Dans la perspective de la préparation à l’enseignement dispensé au degré
 secondaire I et de la préparation aux écoles moyennes et aux formations professionnelles faisant suite à l’enseignement dispensé au degré secondaire I,
 les contenus d’enseignement sont définis par concertation entre les différents
 degrés scolaires. *
-1)
+4
 
-RSB 439.38
+Il utilise des formes d'apprentissage de nature à permettre aux élèves d'acquérir la capacité d'effectuer un travail et un apprentissage autonomes et la capacité de collaborer.8)
 
-5
+8)
+
+Ancien alinéa 3
+
+7
 
 432.210
 
-4
-
-Il utilise des formes d'apprentissage de nature à permettre aux élèves d'acquérir la capacité d'effectuer un travail et un apprentissage autonomes et la capacité de collaborer.1)
-Art. 9a *
-Langue d’enseignement
+Art. 9a * Langue d’enseignement
 1
 La langue d’enseignement est
 a
@@ -240,44 +346,31 @@ langue d’enseignement dans certaines disciplines si le corps enseignant dispos
 La Direction de l’instruction publique et de la culture fixe dans le plan d’études
 les conditions générales applicables à l’enseignement dispensé dans l’autre
 langue nationale. *
-Art. 10
-Enseignement obligatoire et enseignement facultatif
+Art. 10 Enseignement obligatoire et enseignement facultatif
 1
 L’enseignement obligatoire dispensé aux degrés primaire et secondaire I
 porte sur les domaines suivants: *
-a*
-b*
-
-c*
-d*
-
-1)
-
-langues: une solide culture linguistique dans la langue locale (maîtrise
+a * langues: une solide culture linguistique dans la langue locale (maîtrise
 orale et écrite) et des compétences essentielles dans une deuxième
 langue nationale et dans une autre langue étrangère au moins;
-mathématiques et sciences naturelles: une culture mathématique et
+b * mathématiques et sciences naturelles: une culture mathématique et
 scientifique, permettant de maîtriser les notions et les procédures mathématiques essentielles ainsi que de saisir les fondements des sciences naturelles et techniques;
-sciences humaines et sociales: une culture scientifique permettant de
+c * sciences humaines et sociales: une culture scientifique permettant de
 connaître et de comprendre les fondements de l’environnement physique,
 humain, social et politique;
-musique, arts et activités créatrices: une culture artistique théorique et
+d * musique, arts et activités créatrices: une culture artistique théorique et
 pratique diversifiée, orientée sur le développement de la créativité, de
 l’habileté manuelle et du sens esthétique, ainsi que sur l’acquisition de
 connaissances relatives au patrimoine artistique et culturel;
-
-Ancien alinéa 3
-
-432.210
-
-6
-
-e*
-
-mouvement et santé: une éducation au mouvement ainsi qu’une éducation à la santé axées sur le développement des capacités motrices et des
+e * mouvement et santé: une éducation au mouvement ainsi qu’une éducation à la santé axées sur le développement des capacités motrices et des
 aptitudes physiques et favorisant l’épanouissement physique et psychique.
 2–3
 …*
+
+432.210
+
+8
+
 4
 
 L’enseignement facultatif vise à consolider, approfondir et élargir les compétences acquises dans le cadre de l’enseignement obligatoire. *
@@ -285,20 +378,19 @@ L’enseignement facultatif vise à consolider, approfondir et élargir les comp
 
 …*
 
-Art. 11
-Cours à niveaux et cours d'approfondissement
+Art. 11 Cours à niveaux et cours d'approfondissement
 1
 Au degré secondaire I, les formes d’enseignement ci-après peuvent être introduites dans certaines disciplines sur proposition des communes: *
 a
+b
 
 cours à niveaux: cours organisés en groupes aux niveaux d'exigences différents entre lesquels les élèves sont répartis en fonction de leurs dons et
 de leurs possibilités;
 cours d'approfondissement: cours destinés aux élèves aptes à accéder à
 un cours de niveau supérieur ou à passer de l'école ou d'une classe générale à l'école ou à une classe secondaire.
 
-b
-
-Art. 11a * Horaires blocs
+Art. 11a *
+Horaires blocs
 1
 L’enseignement a lieu du lundi au vendredi.
 2
@@ -317,30 +409,26 @@ Les horaires blocs sont les mêmes au sein d’une commune.
 
 La commission scolaire peut accorder des dérogations concernant les horaires blocs dans les cas suivants:
 a
-b
-c
-d*
 
 à l’occasion de jours fériés locaux ou de jours servant à prolonger des
 week-ends comprenant un ou plusieurs jours feriés;
+b
 à certaines occasions particulières comme la formation continue du collège des enseignants et des enseignantes;
+c
 si le transport des élèves l’exige;
-au degré secondaire I.
-
-7
-
-432.210
-
-Art. 12 *
-
-Plans d’études pour les établissements germanophones de la
-scolarité obligatoire
+d * au degré secondaire I.
+Art. 12 * Plans d’études pour les établissements germanophones de la scolarité obligatoire
 1
 Dans les plans d’études destinés aux établissements germanophones de la
 scolarité obligatoire, le Conseil-exécutif définit les disciplines, les objectifs et
 les contenus de l’enseignement dans le cadre des articles 9 à 11. Il tient
 compte des résultats de la collaboration intercantonale relative aux plans
 d’études. *
+
+9
+
+432.210
+
 2
 
 Il édicte les parties complémentaires des plans d’études nécessaires dans le
@@ -356,7 +444,12 @@ l’enseignement et l’apprentissage,
 le temps consacré à l’enseignement des domaines.
 3
 …*
-Art. 12a * Plan d’études pour la partie francophone du canton
+4
+
+Il rend les décisions visées aux alinéas 1 et 2 dans les limites des dépenses
+arrêtées par l’organe compétent ainsi que du budget et du plan intégré mission-financement. *
+Art. 12a *
+Plan d’études pour la partie francophone du canton
 1
 Le contenu du plan d’études destiné aux établissements francophones de la
 scolarité obligatoire et les compétences pour édicter celui-ci sont régis par les
@@ -373,9 +466,10 @@ l’enseignement obligatoire et l’enseignement facultatif,
 l’organisation des cours,
 l’enseignement et l’apprentissage,
 le temps consacré à l’enseignement des domaines.
-
-Art. 13
-Gratuité
+3
+Il rend les décisions visées à l’alinéa 2 dans les limites des dépenses arrêtées
+par l’organe compétent ainsi que du budget et du plan intégré mission-financement. *
+Art. 13 Gratuité
 1
 L'enseignement dispensé à l'école obligatoire publique est gratuit.
 2
@@ -384,9 +478,7 @@ La commune délivre gratuitement aux élèves les moyens d'enseignement et
 les fournitures scolaires destinés à leur usage personnel. Elle est également
 chargée d'acquérir et de fournir aux écoles le matériel didactique général et les
 appareils nécessaires à l'enseignement.
-Art. 14 *
-
-Moyens d'enseignement et supports pédagogiques
+Art. 14 * Moyens d'enseignement et supports pédagogiques
 1 Eventail
 1
 Le canton veille à ce que les écoles publiques du canton de Berne disposent
@@ -394,29 +486,32 @@ d'un éventail suffisant et adéquat de moyens d'enseignement. *
 
 432.210
 
-8
+10
 
 2
 
-Pour cela, il peut notamment prendre des participations dans des maisons
-d'édition, conclure des contrats avec des tiers ou évaluer et primer des moyens
-d'enseignement. *
+Pour cela, il peut conclure des contrats avec des tiers ou évaluer et primer
+des moyens d'enseignement. *
 3
 
 La Direction de l'instruction publique et de la culture arrête les mesures nécessaires. Les compétences ordinaires en matière d'autorisations de dépense
 sont réservées. *
-Art. 14a * 2 Utilisation
+Art. 14a *
+2 Utilisation
 1
-La Direction de l'instruction publique et de la culture peut imposer l'usage de
-certains moyens d'enseignement lorsque les idées et les objectifs du plan
-d'études ou la coordination l'exigent. *
+Si les idées et les objectifs du plan d’études ou la coordination l’exigent, la Direction de l’instruction publique et de la culture peut imposer l’usage de certains moyens d’enseignement, tout en laissant une liberté de choix aussi
+grande que possible aux écoles. Les motifs justifiant l’exclusion d’un moyen
+d’enseignement de la liste des moyens d’enseignement admis sont fixés de
+manière exhaustive à l’alinéa 2. Les dispositions intercantonales s’appliquent à
+la partie francophone du canton. *
 2
 
+La Direction de l'instruction publique et de la culture peut exclure l'usage de
+certains moyens d'enseignement lorsque ceux-ci *
 a
 b
 c
 
-Elle peut exclure l'usage de certains moyens d'enseignement lorsque ceux-ci
 dérogent aux principes didactiques ou pédagogiques établis;
 contredisent les idées et les objectifs du plan d'études ou
 entravent considérablement la coordination intercantonale.
@@ -425,7 +520,9 @@ Art. 14b *
 
 …
 
-Art. 14c * Commissions des moyens d'enseignement et des plans d'études
+Art. 14c *
+Commissions des moyens d'enseignement et des plans
+d'études
 1
 La Direction de l'instruction publique et de la culture institue une commission
 des moyens d'enseignement et des plans d'études pour chaque partie linguistique du canton. *
@@ -439,31 +536,29 @@ d'études. *
 La Direction de l'instruction publique et de la culture nomme les membres des
 commissions et définit leurs tâches. *
 Art. 14d *
-
 Ecoles à journée continue
 1 Offre
 1
 Les modules d’école à journée continue participent à l’accomplissement de la
 mission de l’école obligatoire. *
+
+11
 2
+
+432.210
+
+Sont considérés comme modules d’école à journée continue *
 
 a
 b
 c
 d
 
-Sont considérés comme modules d’école à journée continue *
 la prise en charge des élèves le matin,
 la prise en charge des élèves à midi et les repas de midi,
 les devoirs surveillés,
 la prise en charge des élèves l’après-midi.
-
-9
-
-432.210
-
 3
-
 Les communes sont tenues de gérer au moins les modules d’école à journée
 continue pour lesquels la demande est suffisante. *
 4
@@ -473,11 +568,17 @@ Elles peuvent déléguer en partie ou en totalité la gestion des modules d’é
 direction d’école soit garantie. *
 5
 
-Le Conseil-exécutif règle par voie d’ordonnance le seuil à partir duquel la demande est suffisante au sens de l’alinéa 3. Il édicte en outre des prescriptions
-minimales régissant les normes de qualité relatives notamment à la formation
-du personnel et aux locaux ainsi que des prescriptions régissant la gestion de
-la qualité. *
-Art. 14e * 2 Coûts
+Le Conseil-exécutif *
+
+a * règle par voie d’ordonnance le seuil à partir duquel la demande est suffisante au sens de l’alinéa 3;
+b * édicte des prescriptions minimales régissant les normes de qualité relatives notamment à la formation du personnel et aux locaux ainsi que des
+prescriptions minimales régissant la gestion de la qualité;
+c * peut prescrire par voie d’ordonnance l’utilisation d’une application en ligne
+pour l’administration.
+6
+Les articles 56, 57 et 112 de la loi du 9 mars 2021 sur les programmes d’action sociale (LPASoc)9) s’appliquent par analogie pour l'utilisation de l'application en ligne. *
+Art. 14e *
+2 Coûts
 1
 Les coûts de traitements normatifs sont pris en charge conjointement par le
 canton et les communes conformément à la compensation des charges des
@@ -486,13 +587,23 @@ traitements du corps enseignant, après déduction des revenus imputables.
 
 Le Conseil-exécutif fixe les coûts de traitements normatifs et les revenus imputables par voie d’ordonnance. Il peut fixer d’autres barèmes pour les modules d’école à journée continue dont le niveau d’exigences pédagogiques est
 peu élevé.
+
+9)
+
+RSB 860.2
+
+432.210
+
+12
+
 3
 
 Afin de garantir l’équilibre des finances, le Conseil-exécutif peut plafonner
-l’étendue de l’offre de modules d’école à journée continue qui doit être propo sée par les communes et qui est financée au titre de la compensation des
+l’étendue de l’offre de modules d’école à journée continue qui doit être proposée par les communes et qui est financée au titre de la compensation des
 charges. Il veille à ce que l’accomplissement de la mission et l’organisation de
 l’école obligatoire soient efficaces et les meilleurs possibles.
-Art. 14f * 3 Restriction de l’offre
+Art. 14f *
+3 Restriction de l’offre
 1
 Si la demande dépasse l’offre proposée de modules d’école à journée continue financée au titre de la compensation des charges (art. 14e, al. 3), la commune peut restreindre l’admission.
 2
@@ -501,26 +612,22 @@ Si l’admission doit être restreinte, sont favorisés les enfants dont l’int
 à l’école obligatoire peut manifestement être encouragée par la fréquentation
 de modules d’école à journée continue ou dont les parents
 a
-b
-c
 
 sont tributaires de l’offre proposée de modules d’école à journée continue
 pour assurer leur existence ou
+b
 exercent une activité professionnelle ou
+c
 suivent une formation initiale.
-
-432.210
 3
-
-10
-
 Au surplus, le Conseil-exécutif règle l’admission par voie d’ordonnance.
-
-Art. 14g * 4 Fréquentation facultative
+Art. 14g *
+4 Fréquentation facultative
 1
 La fréquentation des modules d’école à journée continue est facultative et
 laissée à l’appréciation des parents.
-Art. 14h * 5 Emoluments
+Art. 14h *
+5 Emoluments
 1
 Les communes prélèvent des émoluments auprès des parents pour la fréquentation des modules d’école à journée continue.
 2
@@ -531,14 +638,17 @@ du revenu et de la fortune des parents ainsi que de la taille de la famille.
 
 Le Conseil-exécutif règle les émoluments par voie d’ordonnance.
 
-Art. 15
-Mesures d'aide sociale, préparation au choix d'une profession
+Art. 15 Mesures d'aide sociale, préparation au choix d'une profession
 1
 Le Conseil-exécutif peut réglementer par ordonnance la participation de
 l'école à la mise en œuvre de mesures d'aide sociale et sa collaboration avec
 les services d'orientation professionnelle.
-Art. 16
-Enseignement religieux
+
+13
+
+432.210
+
+Art. 16 Enseignement religieux
 1
 L'horaire des leçons de la dernière année pendant laquelle l'enseignement religieux est assuré est établi de telle façon que deux leçons par semaine soient
 réservées à cet enseignement pendant les heures de classe. Cependant, le
@@ -553,11 +663,6 @@ entente ne peut être trouvée, le service compétent de la Direction de l’ins
 Au besoin, les communes fournissent des locaux aux églises nationales reconnues afin qu’elles puissent assurer leur enseignement religieux. En cas de
 différend, le service compétent de la Direction de l’instruction publique et de la
 culture statue. *
-
-11
-
-432.210
-
 4
 
 A la demande des autorités ecclésiastiques compétentes, la direction d'école
@@ -570,43 +675,48 @@ congés perturberont le moins possible l'enseignement. *
 
 …*
 
-Art. 16a * Cours de langue et de culture d’origine
+Art. 16a *
+Cours de langue et de culture d’origine
 1
 Le canton et les communes soutiennent les cours de langue et de culture
 d’origine au sens de l’article 4, alinéa 4 du concordat HarmoS au moyen de
 mesures organisationnelles et de conseils.
 
 3…*
-Art. 17
-Intégration et mesures particulières
+Art. 17 Intégration et mesures de pédagogie spécialisée ordinaires *
 1
 En règle générale, il convient d'offrir aux élèves qui présentent des troubles
 ou des handicaps de nature à perturber leur formation scolaire, aux élèves qui
 sont aux prises avec des difficultés d'intégration linguistique et culturelle ainsi
-qu'aux élèves qui ont des dons extraordinaires la possibilité de suivre l'enseignement dans des classes régulières. *
+qu'aux élèves qui ont des dons extraordinaires la possibilité de suivre l'enseignement dans des classes ordinaires. *
+
+432.210
+
+14
+
+1a
+
+Si des élèves qui présentent des troubles ou des handicaps de nature à perturber leur formation scolaire ou des élèves qui sont aux prises avec des difficultés d’intégration linguistique et culturelle suivent l’enseignement dans des
+classes ordinaires, il convient de garantir que les élèves performants soient
+aussi pris en charge de manière appropriée. *
 2
 
-Au besoin, des mesures particulières comme l'enseignement spécialisé, l'appui pédagogique ou la scolarisation de l'élève dans une classe spéciale généralement intégrée à une école régulière seront adoptées si les objectifs de formation ne peuvent être atteints d'une autre manière.
+Au besoin, des mesures de pédagogie spécialisée ordinaires comme les mesures de soutien spécialisé, l'appui pédagogique ou la scolarisation de l'élève
+dans une classe spéciale généralement intégrée à une école comportant des
+classes ordinaires seront adoptées si les objectifs de formation ne peuvent être
+atteints d'une autre manière. *
 3
 
 Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance, en particulier *
-a*
-b*
-c*
-
-l'organisation de l'enseignement spécialisé et des classes spéciales,
-les mesures compensatoires et les mesures destinées à favoriser le développement d'aptitudes,
-les procédures concernant la scolarisation dans une classe spéciale.
-
-Art. 17a * Classes de préparation au retour *
+a * l'organisation des mesures de soutien spécialisé et des classes spéciales,
+b * les mesures compensatoires et les mesures destinées à favoriser le développement d'aptitudes,
+c * les procédures d'admission.
+Art. 17a *
+Classes de préparation au retour *
 1
 Pour de justes motifs, la Direction de l'instruction publique et de la culture
 peut autoriser les communes à exploiter des classes supplémentaires pour accueillir des enfants en âge scolaire relevant du domaine de l'asile et des réfugiés ou à prendre d'autres mesures d'ordre scolaire selon que ces enfants resteront en Suisse ou qu'ils devront rentrer dans leur pays. *
-
-432.210
 2
-
-12
 
 L'autorisation est accordée pour une durée limitée.
 
@@ -620,96 +730,369 @@ aide d'urgence est apportée ou en confier l'exploitation à des tiers. *
 Pour les classes selon les alinéas 1 et 3, le Conseil-exécutif peut, par voie
 d'ordonnance, prévoir des dérogations aux dispositions de la présente loi en
 particulier concernant la date de début de l'année scolaire, le nombre de semaines de classe, la langue d'enseignement, l'enseignement obligatoire et l'enseignement facultatif, le plan d'études et l'évaluation. *
+
+15
+
+432.210
+
 5
 
 Les coûts de traitements du corps enseignant sont pris en charge par le canton et les communes conformément à la compensation des charges des traitements du corps enseignant, déduction faite des contributions fédérales selon
-l'article 80, alinéa 4 de la loi fédérale du 26 juin 1998 sur l'asile (LAsi) 1). Les
+l'article 80, alinéa 4 de la loi fédérale du 26 juin 1998 sur l'asile (LAsi)10). Les
 autres coûts sont supportés par le canton. *
-Art. 18
-Autres formes de scolarisation
+Art. 18–20a * …
+
+4…*
+Art. 21 * …
+
+4a Offre spécialisée de l’école obligatoire *
+4a.1 Principes *
+Art. 21a *
 1
-L'enfant qui ne peut être scolarisé ni dans une classe régulière ni dans une
-classe spéciale doit soit être envoyé dans un foyer ou une école spécialisée,
-soit recevoir sous une autre forme les soins, l'éducation et l'assistance nécessaires ainsi qu'une formation appropriée.
+Les enfants qui ne peuvent pas recevoir un enseignement suffisant dans le
+cadre de l’offre ordinaire de l’école obligatoire fréquentent l’offre spécialisée de
+l’école obligatoire.
 2
 
-L'inspection scolaire régionale autorise une autre forme de scolarisation ou
-d'appui après avoir consulté les parents, l'enseignant ou l'enseignante et la direction d'école et en se fondant sur le préavis, motivé, du service psychologique pour enfants et, le cas échéant, du service de pédopsychiatrie ou du service médical scolaire. *
+Leur admission à l’offre spécialisée de l’école obligatoire s’effectue au cas par
+cas.
 3
 
-La commission scolaire veille à ce que les parents de l'enfant prennent en
-temps utile les mesures nécessaires. S'ils n'y pourvoient pas, elle avise l'autorité de protection de l’enfant et de l’adulte. *
-Art. 19
-Dispositions particulières, législation sur les œuvres sociales
+L’offre spécialisée de l’école obligatoire est suivie de manière intégrée dans
+une école comportant des classes ordinaires ou de manière séparée dans un
+établissement particulier de la scolarité obligatoire.
+
+4a.2 Pilotage *
+Art. 21b *
 1
-L'enseignement délivré dans les écoles spécialisées et dans les foyers, la nomination des enseignants et enseignantes qui l'assurent et la surveillance desdits foyers et écoles sont régis par des ordonnances édictées par le Conseilexécutif. Au surplus, les foyers et les écoles spécialisées sont soumis à la législation sur les œuvres sociales.
-1)
+Le canton fixe les contenus, les objectifs et les conditions générales de l’offre
+spécialisée de l’école obligatoire.
+2
+
+Il veille à la fourniture, à la coordination et à l’évaluation des prestations.
+
+3
+
+Il favorise le transfert de savoir-faire et l’échange d’expériences entre les
+écoles proposant une démarche intégrative et les écoles proposant une démarche séparative. Il veille à assurer le bon fonctionnement des écoles en mettant à leur disposition des prestations de conseil et d’accompagnement ou
+toute autre mesure de soutien.
+
+10)
 
 RS 142.31
 
-13
+432.210
+
+16
+
+4a.3 Procédure d'admission *
+Art. 21c *
+Evaluation des besoins
+1
+Les besoins d’un enfant en matière d'offre spécialisée de l’école obligatoire,
+en particulier de mesures de pédagogie spécialisée renforcées, sont en règle
+générale évalués selon une procédure standardisée.
+2
+
+Ils sont réévalués si les circonstances évoluent.
+
+3
+
+Le Conseil-exécutif règle par voie d'ordonnance la procédure d’évaluation
+standardisée (PES), en particulier les compétences et l’accès à cette procédure.
+Art. 21d *
+Collaboration
+1
+Le service compétent de la Direction de l’instruction publique et de la culture
+collabore avec les personnes actives dans les domaines scolaire, thérapeutique, médical et social, les établissements publics et privés, les autorités administratives ainsi qu’avec toutes les autorités judiciaires pénales et civiles pour
+évaluer les besoins de l’enfant en matière d’offre spécialisée de l’école obligatoire, pour autant que ceux-ci et celles-ci soient en contact avec l’enfant
+concerné.
+2
+
+Ces autorités, établissements et personnes sont tenus de fournir les informations demandées. Le secret professionnel est réservé.
+3
+
+La communication de données est régie par la législation sur la protection des
+données. De plus, les autorités, établissements et personnes visés à l’alinéa 1
+ainsi que le service compétent de la Direction de l’instruction publique et de la
+culture peuvent échanger au cas par cas des données personnelles, y compris
+des données particulièrement dignes de protection pouvant en particulier porter
+sur la santé ainsi que sur l'environnement familial, social et scolaire, si celles-ci
+sont impérativement nécessaires à l'accomplissement de la tâche légale
+concernée. Les obligations particulières de garder le secret sont réservées.
+Art. 21e *
+Admission, 1. Principe
+1
+Après consultation des parents, le service compétent de la Direction de l’instruction publique et de la culture statue au cas par cas sur l’admission des enfants à l’offre spécialisée de l’école obligatoire sur la base des conclusions de
+la PES.
+
+17
 
 432.210
 
-Art. 20
-Enseignement dispensé aux enfants hospitalisés
+Art. 21f *
+2. Cas particuliers
 1
-Les maisons de repos, les sanatoriums et les hôpitaux qui accueillent des enfants pour une période relativement longue doivent leur offrir un enseignement
-adapté à leur état.
+Si les besoins d’un enfant en matière d’offre spécialisée de l’école obligatoire
+et de placement dans un établissement particulier de la scolarité obligatoire
+avec hébergement sont établis et que les parents sont d’accord avec le placement, le service compétent de la Direction de l’instruction publique et de la
+culture statue sur l’offre spécialisée de l’école obligatoire et pourvoit au placement de l'enfant dans un établissement particulier de la scolarité obligatoire
+avec hébergement conformément à la loi du 3 décembre 2020 sur les prestations particulières d'encouragement et de protection destinées aux enfants
+(LPEP)11).
 2
 
-Le canton prend les frais de cet enseignement à sa charge dans les limites du
-budget de la Direction dont dépend l'institution considérée.
+Au surplus, l’admission de l’enfant à l’offre spécialisée de l’école obligatoire
+ainsi que son placement sont ordonnés
+a
+
+par l’autorité de protection de l’enfant et de l’adulte ou par un tribunal si le
+placement ne peut pas se faire d'un commun accord;
+b
+par l'autorité pénale des mineurs si des mesures relevant du droit pénal
+des mineurs ont été prononcées.
 3
+Si un enfant nécessite des soins hospitaliers de longue durée, il est admis
+d’office à l’offre spécialisée de l’école obligatoire.
+4
 
-Le canton peut gérer une école pour enfants hospitalisés à l’Hôpital de l’Ile. *
+Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance.
 
-Art. 20a * Travail social en milieu scolaire
+4a.4 Parcours scolaire *
+Art. 21g *
 1
-Le canton de Berne verse aux communes des subventions aux frais du travail
-social en milieu scolaire.
+Le temps nécessaire aux élèves ayant besoin de mesures de pédagogie spécialisée renforcées pour parcourir la scolarité obligatoire dépend de leur développement personnel et de la formation postobligatoire qu’ils suivront. La scolarité obligatoire prend fin au plus tard lorsque l’élève atteint l’âge de vingt ans.
 2
 
-Les subventions s’élèvent au maximum à 30 pour cent des coûts de traitements. Elles peuvent être versées de manière forfaitaire.
+Des rapports d’évaluation sont délivrés régulièrement aux élèves. Ils servent
+de base de décision pour la suite de la scolarité.
 3
 
-Il n’est pas versé de subventions pour de faibles montants.
+Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance.
+
+4a.5 Enseignement dispensé dans les hôpitaux *
+Art. 21h *
+1
+Les hôpitaux accueillant des enfants pour des séjours de longue durée proposent un enseignement adapté aux circonstances particulières.
+11)
+
+RSB 213.319
+
+432.210
+
+18
+
+4a.6 Délégation des tâches *
+Art. 21i *
+Organisme responsable
+1
+Le canton peut charger des organismes publics ou privés de fournir l’offre
+spécialisée de l’école obligatoire.
+2
+
+Ce faisant, il tient compte des prestations offertes dans la région ainsi que de
+la qualité et du prix des offres proposées.
+3
+
+Les prescriptions relatives aux marchés publics ne sont pas applicables.
 
 4
 
-Le Conseil-exécutif est seul compétent pour statuer sur les moyens mis à disposition pour les subventions aux frais du travail social en milieu scolaire des
-communes. Le service compétent de la Direction de l’instruction publique et de
-la culture statue sur le versement de chaque subvention dans la limite des
-moyens accordés. *
+Le service compétent de la Direction de l’instruction publique et de la culture
+fait preuve de transparence, d’objectivité et d’impartialité lors de la délégation
+des tâches. Il évite les conflits d’intérêts, traite les prestataires sur un pied
+d'égalité et respecte le principe d'économicité propre au droit sur les marchés
+publics.
 5
 
-Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
-
-4…*
-Art. 21 *
-
-…
-
-5 Elèves
-Art. 22
-Age d’entrée à l’école et obligation scolaire *
+Le canton ou l’organisme responsable assume les tâches attribuées aux communes par la loi, hormis le contrôle du respect de l'obligation scolaire.
+Art. 21k *
+Effets et modalités de la délégation
 1
-Tout enfant qui a quatre ans révolus au 31 juillet entre à l’école enfantine le 1 er
-août suivant. *
+Par la délégation des tâches, l’école gérée par l’organisme public ou privé devient un établissement particulier de la scolarité obligatoire.
 2
 
-Les parents peuvent faire entrer leur enfant en première année d’école enfantine un an plus tard. *
-Art. 23 *
+L'établissement particulier de la scolarité obligatoire est tenu d’accueillir les
+enfants qui lui sont affectés.
+3
 
-…
+La délégation des tâches se fonde sur une convention de prestations conclue
+entre le canton et l’organisme mandaté.
+4
+
+Elle s’accompagne d’une délégation des pouvoirs relevant de la puissance
+publique à l’égard des enfants affectés.
+Art. 21l *
+Conditions présidant à la conclusion de conventions de prestations
+1
+Le service compétent de la Direction de l’instruction publique et de la culture
+peut conclure une convention de prestations avec un organisme responsable
+pour autant que celui-ci
+a
+
+remplisse les conditions d’octroi d’une autorisation de gérer une école privée définies à l’article 66;
+
+19
 
 432.210
 
-14
+b
 
-Art. 24
+offre aux enseignants et aux enseignantes des conditions d’engagement
+qui correspondent à celles prévues par la législation sur le statut du corps
+enseignant concernant le mandat professionnel, le salaire et la progression salariale, le temps de travail, les délais et termes de résiliation des
+rapports de travail et la formation continue;
+c
+soit affilié à la Caisse de pension bernoise (CPB) ou à la Caisse d’assurance du corps enseignant bernois (CACEB) ou, en cas de changement
+de caisse, s’affilie à l’une d’entre elles;
+d
+possède un organe stratégique et un organe opérationnel indépendants
+l'un de l'autre quant à leur composition;
+e
+dispose d’un règlement approuvé par la Direction de l’instruction publique
+et de la culture qui régisse en particulier les horaires blocs, les mesures
+disciplinaires et les restrictions applicables à l’école à journée continue.
+2
+Pour de justes motifs, une convention de prestations peut exceptionnellement
+être conclue même si les conditions ne sont pas toutes remplies.
+Art. 21m *
+Contenu de la convention de prestations
+1
+La convention de prestations régit en particulier
+a
+b
+c
+d
+e
+f
+g
+h
+i
+k
+l
+m
+n
 
-Libération de l'obligation scolaire avant la fin de la scolarité obligatoire, année scolaire supplémentaire
+la nature, le volume et la rétribution des prestations;
+les exigences en termes de qualité;
+les objectifs d’effet et de prestations;
+les modalités de présentation de rapports;
+la langue d’enseignement;
+les moyens d’enseignement et supports pédagogiques employés;
+les coûts de l’école à journée continue;
+les mesures d’aide sociale;
+la préparation au choix professionnel;
+l’enseignement religieux;
+le travail social en milieu scolaire;
+l’organisation des classes;
+les instruments mis en place pour simplifier ou uniformiser l’exécution des
+tâches déléguées;
+o
+le transport d’élèves;
+p
+le service médical scolaire et le service dentaire scolaire.
+2
+Le Conseil-exécutif règle les exigences en matière de qualité par voie d’ordonnance.
+
+432.210
+
+20
+
+4a.7 Surveillance et voies de droit *
+Art. 21n *
+1
+Les inspections scolaires régionales assurent la surveillance des établissements particuliers de la scolarité obligatoire.
+2
+
+Elles statuent sur les recours formés contre les décisions rendues par les établissements particuliers de la scolarité obligatoire en vertu de la présente loi.
+
+4a.8 Financement *
+Art. 21o *
+Prise en charge des coûts
+1
+Les coûts suivants sont portés à la compensation des charges du secteur social:
+a
+b
+
+les coûts liés à l’offre spécialisée de l’école obligatoire et
+les coûts imputables aux écoles à journée continue de l’offre spécialisée
+de l’école obligatoire.
+2
+En cas de placement ordonné par l’autorité de protection de l’enfant et de
+l’adulte, l’autorité pénale des mineurs ou un tribunal, le canton assume les
+coûts liés à l’offre spécialisée de l’école obligatoire.
+3
+
+Si un enfant nécessitant des mesures de pédagogie spécialisée renforcées
+est scolarisé dans le cadre de l'offre ordinaire de l'école obligatoire, les traitements du corps enseignant correspondants sont supportés conformément à
+l'article 24, alinéa 1 LPFC12).
+4
+
+Le Conseil-exécutif édicte par voie d'ordonnance des dispositions détaillées
+sur les coûts imputables.
+Art. 21p *
+Autorisation de dépenses
+1
+Le Conseil-exécutif est seul compétent pour autoriser les dépenses visées à
+l’article 21o, alinéa 1, sous réserve des compétences de la Direction de l’instruction publique et de la culture en la matière.
+Art. 21q *
+Subventions cantonales
+1
+Le montant des subventions cantonales est déterminé en fonction des coûts
+qui résultent de l’accomplissement correct, efficient et efficace des prestations.
+2
+
+Ces subventions peuvent être versées sous forme de forfaits ou de montants
+différenciés, fondés en particulier sur des coûts normatifs.
+12)
+
+RSB 631.1
+
+21
+3
+
+432.210
+
+Le Conseil-exécutif règle les principes du calcul par voie d’ordonnance.
+
+4a.9 Fréquentation scolaire intercantonale *
+Art. 21r *
+1
+La fréquentation scolaire intercantonale est régie par les conventions intercantonales.
+2
+
+Le Conseil-exécutif règle par voie d’ordonnance les modalités de la fréquentation intercantonale de l’offre spécialisée de l’école obligatoire.
+
+4a.10 Champ d'application et applicabilité *
+Art. 21s *
+Champ d’application de la présente section
+1
+Les dispositions de la présente loi s’appliquent à l’offre spécialisée de l’école
+obligatoire à moins que les dispositions contenues dans la présente section, dans les conventions de prestations ou dans les règlements d’école des
+établissements particuliers de la scolarité obligatoire en matière d'horaires
+blocs, de mesures disciplinaires et de restrictions applicables à l'école à journée continue n'y dérogent.
+Art. 21t *
+Dispositions non applicables
+1
+Les articles 7 et 24 ne s’appliquent pas à l’offre spécialisée de l’école obligatoire.
+2
+
+Les articles 34 à 47 et les articles 48a à 49a2 ne s'appliquent pas aux établissements particuliers de la scolarité obligatoire.
+
+5 Elèves
+Art. 22 Age d’entrée à l’école et obligation scolaire *
+1
+Tout enfant qui a quatre ans révolus au 31 juillet entre à l’école enfantine le
+1er août suivant. *
+2
+
+Les parents peuvent faire entrer leur enfant en première année d’école enfantine un an plus tard. *
+Art. 23 * …
+
+432.210
+
+22
+
+Art. 24 Libération de l'obligation scolaire avant la fin de la scolarité obligatoire, année scolaire supplémentaire
 1
 Si des raisons impérieuses l’exigent, la commission scolaire peut libérer
 l’élève de l’obligation scolaire dès la fin de l’avant-dernière année scolaire à la
@@ -723,8 +1106,7 @@ année de la scolarité obligatoire, que l’année scolaire ait débuté ou non
 
 …*
 
-Art. 25
-Parcours scolaire *
+Art. 25 Parcours scolaire *
 1
 Le temps nécessaire pour parcourir la scolarité obligatoire dépend du développement personnel de chaque élève. Il peut, à titre exceptionnel, être prolongé ou raccourci d’une ou au maximum de deux années. *
 2
@@ -735,10 +1117,9 @@ sont déterminants pour son orientation. Ils comportent aussi des notes à parti
 de la troisième année du degré primaire. *
 3
 
-Le Conseil-exécutif fixe les dispositions de détail 1).
+Le Conseil-exécutif fixe les dispositions de détail13).
 
-Art. 26
-Admission au degré secondaire I, perméabilité
+Art. 26 Admission au degré secondaire I, perméabilité
 1
 Pour être admis au degré secondaire I, l’élève doit remplir les conditions suivantes:
 a
@@ -752,26 +1133,27 @@ c * admission dans les classes à enseignements coordonnés visées à l'article
 de la procédure d'admission.
 2
 Les classes secondaires accueillent des élèves présumés satisfaire, justification à l'appui, aux exigences élevées de l'enseignement qui y est dispensé.
-1)
+13)
 
 Ancien alinéa 2
 
-15
+23
 
 432.210
 
 3
 
-La procédure d'admission appliquée dans le canton est uniforme. Le Conseilexécutif arrête les dispositions de détail, notamment celles qui régissent la collaboration des parents, la participation des enseignants et enseignantes de
-l'école ou de la classe dont vient l'élève et de celle qui l'accueille à l'évaluation
-de ses aptitudes, et la procédure qui préside à la décision d'admission. *
+La procédure d'admission appliquée dans le canton est uniforme. Le Conseilexécutif *
+a * fixe les dispositions de détail par voie d'ordonnance, notamment celles qui
+régissent la collaboration des parents, la participation des enseignants et
+des enseignantes de l'école ou de la classe dont provient l'élève et de
+celle qui l'accueille à l'évaluation des aptitudes, et la procédure qui préside à la décision d'admission;
+b * est seul compétent pour autoriser les dépenses.
 4
-
 Le Conseil-exécutif règlemente le changement de type d’école et l’admission
 aux cours préparant au degré secondaire II. La législation sur les écoles
 moyennes est réservée. *
-Art. 27
-Absences, dispenses
+Art. 27 Absences, dispenses
 1
 L'élève doit respecter l'horaire des leçons.
 2
@@ -794,8 +1176,7 @@ justifient. *
 6
 
 Le Conseil-exécutif règle les absences et les dispenses par voie d’ordonnance. *
-Art. 28
-Discipline, mesures disciplinaires
+Art. 28 Discipline, mesures disciplinaires
 1
 L'école veille à assurer le bon fonctionnement de l'enseignement et à créer un
 climat favorisant le développement des élèves. Les élèves doivent se soumettre aux règles en vigueur à l'école pour la vie en communauté ainsi qu'aux
@@ -805,16 +1186,16 @@ instructions du corps enseignant et de la direction d'école. *
 L’enseignant ou l’enseignante et la direction d’école ont le droit de prendre à
 l'encontre de l'élève en faute les mesures disciplinaires qu'exige la bonne
 marche de l'école. *
+
+432.210
+
+24
+
 3
 
 L'école informe la commission scolaire en temps utile et consulte un service
 spécialisé. Si nécessaire, des mesures telles que le transfert de l'élève dans
 une autre classe, dans une autre école ou dans une école d'une autre commune sont ordonnées. *
-
-432.210
-
-16
-
 4
 
 Si les manquements à la discipline sont graves ou répétés, la commission
@@ -837,8 +1218,7 @@ qu'un éventuel recours contre une telle décision n'a pas d'effet suspensif. *
 
 La dignité de l'élève et les droits des parents seront respectés.
 
-Art. 29
-Négligence dans l'éducation et les soins donnés à l'enfant
+Art. 29 Négligence dans l'éducation et les soins donnés à l'enfant
 1
 Si des signes de négligence apparaissent dans l’éducation ou les soins donnés à l’élève ou si ce dernier semble être menacé de toute autre manière, l’enseignant, l’enseignante ou la direction d’école le signale aux parents. *
 2
@@ -846,28 +1226,24 @@ Si des signes de négligence apparaissent dans l’éducation ou les soins donn�
 Au besoin, la commission scolaire avise l'autorité de protection de l’enfant et
 de l’adulte. Exceptionnellement, l'autorité tutélaire peut être avisée sans que
 les parents aient été préalablement informés si l'intérêt de l'enfant l'exige. *
-Art. 30 *
-
-…
+Art. 30 * …
 
 6 Parents
-Art. 31
-Collaboration et consultation des parents
+Art. 31 Collaboration et consultation des parents
 1
 Les droits et devoirs conférés aux parents par la présente loi sont exercés par
-les personnes désignées dans le Code civil suisse 1) et conformément aux principes qui y sont définis.
-2
-
-La commission scolaire, la direction d’école, le corps enseignant et les parents sont tenus de collaborer. *
-
-1)
+les personnes désignées dans le Code civil suisse14) et conformément aux principes qui y sont définis.
+14)
 
 RS 210
 
-17
+25
 
 432.210
 
+2
+
+La commission scolaire, la direction d’école, le corps enseignant et les parents sont tenus de collaborer. *
 3
 
 L'école informera les parents régulièrement et sous une forme appropriée des
@@ -882,21 +1258,19 @@ obligatoire.
 
 La commune peut prévoir d'autres formes de collaboration et de consultation
 des parents. *
-Art. 32
-Fréquentation de l'école: responsabilité
+Art. 32 Fréquentation de l'école: responsabilité
 1
 Les parents sont tenus d’envoyer leur enfant à l’école. *
 2
 
-Toute personne qui contrevient par sa faute à l'obligation qui lui est faite d'en voyer l'enfant à l'école s'expose à des sanctions pénales. En pareil cas, la
+Toute personne qui contrevient par sa faute à l'obligation qui lui est faite d'envoyer l'enfant à l'école s'expose à des sanctions pénales. En pareil cas, la
 commission scolaire dénoncera ladite personne au juge après avoir entendu
 les intéressés. *
 3
 
 Les parents participent à la création de conditions propices à l’apprentissage,
 en particulier en envoyant leur enfant à l’école nourri et reposé. *
-Art. 33
-Peine encourue en cas d'absence de l'élève, mesures
+Art. 33 Peine encourue en cas d'absence de l'élève, mesures
 1
 La peine encourue si l’élève manque l’école est l’amende. Le juge en fixe le
 montant conformément aux principes généraux de la mesure de la peine en tenant compte, notamment, des heures d’enseignement manquées. *
@@ -907,15 +1281,14 @@ commission scolaire et à la direction d’école. Les amendes perçues sont ver
 3
 
 Si le tribunal constate que l'enfant est en danger ou moralement abandonné,
-il en informe l'autorité de protection de l’enfant et de l’adulte et signale sa dé marche à la commission scolaire et la direction d’école compétente. *
+il en informe l'autorité de protection de l’enfant et de l’adulte et signale sa démarche à la commission scolaire et la direction d’école compétente. *
 
 432.210
 
-18
+26
 
 7 Organisation et conduite des écoles *
-Art. 34 *
-Organisation
+Art. 34 * Organisation
 1
 Les communes définissent les écoles comme les unités administratives chargées d’accomplir la mission de l’école obligatoire. *
 2
@@ -929,8 +1302,7 @@ communales des tâches et des compétences attribuées par la législation sur
 l’école obligatoire ou par la législation sur le statut du corps enseignant aux
 commissions scolaires. Elles tiennent compte néanmoins de la séparation
 entre les activités de surveillance exercées par les autorités politiques communales et la conduite pédagogique ainsi que la direction des tâches d’exploitation des écoles exercées par les directions d’école. *
-Art. 35 *
-Commissions scolaires
+Art. 35 * Commissions scolaires
 1
 Les commissions scolaires assurent la bonne gestion des écoles. *
 2
@@ -948,8 +1320,7 @@ accomplissent les autres tâches et compétences définies par la législation
 sur l’école obligatoire, la législation sur le statut du corps enseignant et les
 dispositions communales.
 
-Art. 36
-Directions d’école *
+Art. 36 Directions d’école *
 1
 Les directions d’école assument la conduite pédagogique et la direction des
 tâches d’exploitation des écoles. *
@@ -957,8 +1328,7 @@ Art. 37–42 *
 
 …
 
-Art. 43
-Corps enseignant *
+Art. 43 Corps enseignant *
 1
 Par son activité, le corps enseignant contribue de manière décisive à l’accomplissement de la mission de l’école obligatoire. *
 2
@@ -969,12 +1339,11 @@ acte législatif communal. *
 
 …*
 
-19
+27
 
 432.210
 
-Art. 44
-Conférences du corps enseignant *
+Art. 44 Conférences du corps enseignant *
 1
 Les conférences du corps enseignant conseillent et soutiennent les directions
 d’école. *
@@ -988,12 +1357,8 @@ Elles peuvent prendre position sur les propositions soumises par la direction
 d’école à la commission scolaire. *
 
 8…*
-Art. 45 *
-
-…
-
-Art. 46
-Classes *
+Art. 45 * …
+Art. 46 Classes *
 1
 L'enseignement est donné dans des classes d’école enfantine et des classes
 primaires, d'une part, dans des classes générales et des classes secondaires
@@ -1016,7 +1381,8 @@ du degré secondaire I dans une même classe pour tout ou partie de l’enseigne
 Au degré secondaire I, la préparation aux écoles qui font suite à la scolarité
 obligatoire est assurée dans des classes spéciales ou par un enseignement
 complémentaire. L’organisation de la première année de la formation gymnasiale est régie par la législation sur les écoles moyennes. *
-Art. 46a * Basisstufe et cycle élémentaire
+Art. 46a *
+Basisstufe et cycle élémentaire
 1
 Les communes peuvent décider de réunir les élèves de l’école enfantine et
 des deux premières années du degré primaire dans une même classe pour
@@ -1028,7 +1394,7 @@ période prolongée;
 
 432.210
 
-20
+28
 
 b
 c
@@ -1048,13 +1414,10 @@ Afin de garantir l’équilibre des finances du canton, le Conseil-exécutif peu
 contingenter les ressources en personnel allouées pour l’enseignement commun au sens de l’alinéa 1. Il fixe les critères régissant la distribution de ces ressources en veillant à ce que les élèves soient scolarisés près de leur domicile,
 à ce que l’organisation des écoles soit optimisée et à ce que les offres soient
 bien réparties entre les régions.
-Art. 47 *
-Décisions des communes
+Art. 47 * Décisions des communes
 1
 Les communes statuent sur *
-a*
-
-la création ou la suppression de classes d’école enfantine et de classes
+a * la création ou la suppression de classes d’école enfantine et de classes
 primaires, générales ou secondaires,
 b
 la mise en place ou la suppression d'un enseignement facultatif,
@@ -1081,7 +1444,7 @@ La Direction de l'instruction publique et de la culture peut statuer en lieu et
 place de la commune si les décisions prises en vertu du premier alinéa ne sont
 pas conformes aux directives. *
 
-21
+29
 
 432.210
 
@@ -1090,8 +1453,7 @@ pas conformes aux directives. *
 Le service compétent de la Direction de l'instruction publique et de la culture
 statue, sur proposition de la commune, sur la mise en place ou la suppression
 de cours d'approfondissement ou de cours à niveaux au degré secondaire I. *
-Art. 48
-Installations scolaires
+Art. 48 Installations scolaires
 1
 Les communes pourvoient à la construction, à l'entretien, au fonctionnement
 et à l'équipement des installations scolaires. Les écoles disposeront d'équipements appropriés pour l'éducation physique.
@@ -1111,15 +1473,15 @@ en est faite soit appropriée.
 
 …*
 
-Art. 48a * Secrétariat scolaire
+Art. 48a *
+Secrétariat scolaire
 1
 Les communes mettent à la disposition des établissements de la scolarité
 obligatoire des ressources destinées à la tenue de secrétariats.
 
 9 Subventions cantonales
 9.1 Bibliothèques et médiathèques scolaires *
-Art. 49
-*
+Art. 49 *
 1
 Le canton peut octroyer aux communes des subventions destinées au financement des bibliothèques et des médiathèques. Le Conseil-exécutif fixe les
 modalités de détail par voie d'ordonnance. *
@@ -1133,10 +1495,11 @@ d'autorisation de dépenses. *
 
 432.210
 
-22
+30
 
 9.2 Transport d’élèves *
-Art. 49a * *
+Art. 49a *
+*
 1
 Le canton peut allouer des subventions aux communes qui supportent des
 charges particulièrement lourdes pour le transport d’élèves. Il tient compte en
@@ -1166,7 +1529,8 @@ de la culture en matière d’autorisation de dépenses. *
 Il règle le droit aux subventions, le calcul de celles-ci et les modalités d’exécution par voie d’ordonnance.
 
 9.3 Prise en charge durant les vacances scolaires *
-Art. 49a1 * Conditions de subventionnement
+Art. 49a1 *
+Conditions de subventionnement
 1
 Le canton de Berne peut verser des subventions aux frais des communes
 prestataires pour la prise en charge des enfants en âge scolaire durant les vacances scolaires si
@@ -1181,7 +1545,7 @@ du canton et
 la commune prestataire prélève des émoluments auprès des parents pour
 la prise en charge de leurs enfants.
 
-23
+31
 
 432.210
 
@@ -1191,20 +1555,19 @@ Les subventions sont versées pour les enfants en âge scolaire ayant leur domic
 3
 
 Les subventions peuvent également être accordées aux communes qui collaborent entre elles ou qui délèguent en partie ou en totalité la prise en charge à
-des organismes privés, en particulier à des parents de jour ou à des associa tions, pour autant que ces communes assurent la surveillance des offres proposées.
+des organismes privés, en particulier à des parents de jour ou à des associations, pour autant que ces communes assurent la surveillance des offres proposées.
 4
 
 Le Conseil-exécutif définit par voie d'ordonnance les prescriptions à respecter, en particulier dans le domaine de la qualité.
-Art. 49a2 * Montant des subventions et compétences
+Art. 49a2 *
+Montant des subventions et compétences
 1
 Les subventions sont versées sous la forme de forfaits, qui s'élèvent au maximum à 30 pour cent des coûts normatifs.
 2
 
 Le Conseil-exécutif
 
-a*
-
-est seul compétent pour autoriser l’octroi des subventions, sous réserve
+a * est seul compétent pour autoriser l’octroi des subventions, sous réserve
 des compétences de la Direction de l’instruction publique et de la culture
 en matière d’autorisation de dépenses, et
 b
@@ -1214,10 +1577,12 @@ Le service compétent de la Direction de l’instruction publique et de la cultu
 octroie les subventions cantonales à chaque commune. *
 
 9a Ecole cantonale de langue française *
-Art. 49b * Principe
+Art. 49b *
+Principe
 1
 Le canton gère l’Ecole cantonale de langue française de Berne.
-Art. 49c * But
+Art. 49c *
+But
 1
 L’Ecole cantonale de langue française contribue au renforcement du bilinguisme du canton et au plurilinguisme de la Confédération.
 2
@@ -1231,9 +1596,10 @@ Confédération, ainsi qu’à ceux des collaborateurs et collaboratrices des or
 
 432.210
 
-24
+32
 
-Art. 49d * Mission
+Art. 49d *
+Mission
 1
 L’Ecole cantonale de langue française assure une scolarité obligatoire en
 langue française. *
@@ -1241,7 +1607,8 @@ langue française. *
 
 Elle fournit d’autres prestations à l’appui de cette mission.
 
-Art. 49e * Admission
+Art. 49e *
+Admission
 1
 L’Ecole cantonale de langue française admet les enfants de parents de
 langue française, italienne ou romanche dans la limite des places disponibles.
@@ -1253,7 +1620,8 @@ lorsque le nombre de places est insuffisant. Il tient compte en particulier des
 rapports de service des parents avec le canton ou avec la Confédération ainsi
 que des attaches des enfants avec la langue française et avec leur particularité
 culturelle.
-Art. 49f * Organisation
+Art. 49f *
+Organisation
 1
 Le Conseil-exécutif règle les principes régissant l’organisation de l’Ecole cantonale de langue française par voie d’ordonnance. Il lui accorde une autonomie
 appropriée.
@@ -1261,7 +1629,8 @@ appropriée.
 
 Les détails concernant l’organisation ainsi que les tâches et les compétences
 des organes scolaires sont réglés dans un règlement de l’école devant être approuvé par la Direction de l’instruction publique et de la culture. *
-Art. 49g * Commission scolaire
+Art. 49g *
+Commission scolaire
 1
 La Direction de l’instruction publique et de la culture institue une commission
 scolaire en tenant compte de manière appropriée des intérêts de la Confédération. *
@@ -1284,7 +1653,7 @@ fixe l’orientation stratégique en approuvant notamment le projet d’établis
 nomme et dirige la direction d’école;
 garantit le cycle de pilotage;
 
-25
+33
 
 432.210
 
@@ -1293,11 +1662,13 @@ g
 assume les autres tâches et compétences définies par le règlement de
 l’école.
 
-Art. 49h * Direction d’école
+Art. 49h *
+Direction d’école
 1
 La direction d’école assume la conduite pédagogique et la direction des
 tâches d’exploitation de l’école.
-Art. 49i * Détermination des besoins, planification et offre
+Art. 49i *
+Détermination des besoins, planification et offre
 1
 Le service compétent de la Direction de l’instruction publique et de la culture
 constate et analyse régulièrement le nombre de places de formation nécessaires. *
@@ -1305,7 +1676,8 @@ constate et analyse régulièrement le nombre de places de formation nécessaire
 
 La Direction de l’instruction publique et de la culture détermine le nombre de
 places de formation disponibles. *
-Art. 49k * Convention de prestations
+Art. 49k *
+Convention de prestations
 1
 Le service compétent de la Direction de l’instruction publique et de la culture
 conclut une convention de prestations avec l’Ecole cantonale de langue française et veille à ce que les rapports soient établis régulièrement et le controlling
@@ -1315,7 +1687,8 @@ effectué. *
 La convention de prestations règle les prestations à fournir au niveau de la
 formation, les prescriptions à respecter en termes de qualité et les ressources
 financières qui en découlent, ainsi que les responsabilités.
-Art. 49l * Financement
+Art. 49l *
+Financement
 1
 Les coûts de traitements du corps enseignant sont pris en charge par le canton et les communes conformément à la compensation des charges des traitements du corps enseignant, déduction faite des contributions fédérales.
 2
@@ -1328,22 +1701,26 @@ Les frais de transport d’élèves sont pris en charge, le cas échéant, par l
 
 432.210
 
-26
+34
 
 10 Pilotage, compétences, surveillance et communication *
 10.1 Pilotage *
-Art. 50 *
-Canton
+Art. 50 * Canton
 1
 Le canton fixe les contenus, les objectifs et les conditions générales de l’école
 obligatoire et veille à ce que l’offre de scolarité obligatoire soit équivalente dans
 toutes les communes. *
 2
 
-Il peut mettre à la disposition des communes des instruments pour simplifier
-ou uniformiser l’application de la présente loi. *
-Art. 51
-Commune *
+Afin de simplifier ou d’uniformiser l’application de la présente loi, il peut *
+
+a * mettre des instruments à la disposition des communes;
+b * fournir des prestations informatiques à concurrence de leur prix de revient
+ou confier à des tiers le mandat de fournir ce type de prestations.
+3
+Le Conseil-exécutif est seul compétent pour autoriser les dépenses résultant de l'alinéa 2, sous réserve des compétences de la Direction de l’instruction
+publique et de la culture en la matière. *
+Art. 51 Commune *
 1
 La commune assure l’offre de scolarité obligatoire prévue par la législation. *
 2
@@ -1356,7 +1733,8 @@ c * est responsable de la mise en œuvre;
 d * contrôle les résultats et prend les mesures nécessaires.
 3
 Elle présente régulièrement au canton un rapport structuré sur les conclusions du contrôle des résultats et les mesures prises. *
-Art. 51a * Assurance de la qualité
+Art. 51a *
+Assurance de la qualité
 1
 Le canton évalue les résultats présentés dans le rapport de la commune et informe celle-ci des conclusions de son évaluation.
 2
@@ -1367,10 +1745,16 @@ Il peut proposer des mesures visant à améliorer la qualité. Au surplus, l’a
 
 Il peut collecter des données dans les communes ou consulter leurs données.
 
-Art. 51b * Evaluation cantonale
+Art. 51b *
+Evaluation cantonale
 1
 Le canton peut évaluer la qualité des tâches accomplies par la commune et
 par les différentes écoles.
+
+35
+
+432.210
+
 2
 
 Il présente un rapport à la commune sur les résultats de son évaluation et
@@ -1378,31 +1762,24 @@ propose, le cas échéant, des mesures visant à améliorer l’accomplissement
 des tâches.
 
 10.2 Compétences, surveillance et communication *
-
-27
-
-432.210
-
-Art. 52 *
-Conseil et assurance de la qualité *
+Art. 52 * Conseil et assurance de la qualité *
 1
 Les inspections scolaires régionales conseillent les communes et sont responsables de l’assurance de la qualité.
-Art. 52a * Surveillance cantonale
+Art. 52a *
+Surveillance cantonale
 1
 Les inspections scolaires régionales assurent la surveillance cantonale des
 communes en matière de scolarité obligatoire.
 2
 
 Au surplus, les articles 85 à 91 de la loi du 16 mars 1998 sur les communes
-(LCo)1) sont applicables.
-Art. 53
-Exécution *
+(LCo)15) sont applicables.
+Art. 53 Exécution *
 1
 Le service compétent de la Direction de l’instruction publique et de la culture
 assure l’exécution de la législation sur l’école obligatoire, pour autant que la
 présente loi n’en dispose pas autrement. *
-Art. 54
-Communication et organe de publication officiel *
+Art. 54 Communication et organe de publication officiel *
 1
 Le canton informe les communes et les écoles régulièrement, en particulier
 des développements récents dans le domaine de l’école obligatoire et des
@@ -1412,20 +1789,10 @@ offres de soutien cantonales. *
 Il peut éditer un organe de publication officiel pour le système de formation.
 Le Conseil-exécutif est compétent pour autoriser les dépenses nécessaires au
 financement de l’organe de publication officiel. *
-Art. 55 *
+Art. 55 * 16)
 
-2)
-
-Art. 56
-Expériences pédagogiques
-1
-La Direction de l'instruction publique et de la culture peut autoriser ou mettre
-en œuvre des expériences pédagogiques destinées notamment à expérimenter de nouveaux moyens d'enseignement, de nouvelles méthodes, de nouvelles disciplines ou de nouvelles structures scolaires. *
-2
-
-Le canton prend à sa charge les frais supplémentaires engendrés par les expériences pédagogiques mises en œuvre par la Direction de l'instruction publique et de la culture. Par ailleurs, il alloue des subventions pour les frais supplémentaires occasionnés par la réalisation d'expériences pédagogiques autorisées. *
-1)
-2)
+15)
+16)
 
 RSB 170.11
 Les articles 55 et 55a de la modification du 16 juin 1997 de la loi du 19 mars 1992 sur l’école
@@ -1434,8 +1801,15 @@ loi.
 
 432.210
 
-28
+36
 
+Art. 56 Expériences pédagogiques
+1
+La Direction de l'instruction publique et de la culture peut autoriser ou mettre
+en œuvre des expériences pédagogiques destinées notamment à expérimenter de nouveaux moyens d'enseignement, de nouvelles méthodes, de nouvelles disciplines ou de nouvelles structures scolaires. *
+2
+
+Le canton prend à sa charge les frais supplémentaires engendrés par les expériences pédagogiques mises en œuvre par la Direction de l'instruction publique et de la culture. Par ailleurs, il alloue des subventions pour les frais supplémentaires occasionnés par la réalisation d'expériences pédagogiques autorisées. *
 3
 
 Le Conseil-exécutif statue définitivement sur la prise en charge des frais supplémentaires dans les limites du budget, sous réserve des compétences financières attribuées à la Direction de l'instruction publique et de la culture. *
@@ -1447,15 +1821,14 @@ La Direction de l'instruction publique et de la culture suit les expériences p�
 11.1 Collaboration avec des tiers
 Art. 57
 1
-Le canton peut adhérer à des conventions intercantonales contribuant à l'harmonisation des conditions de formation et collaborer à cette fin avec des insti tutions privées ou publiques.
+Le canton peut adhérer à des conventions intercantonales contribuant à l'harmonisation des conditions de formation et collaborer à cette fin avec des institutions privées ou publiques.
 2
 
 Dans l'intérêt de la collaboration intercantonale, le Conseil-exécutif peut, par
 voie d'ordonnance, prévoir pour la partie francophone du canton des dérogations aux dispositions de la présente loi. *
 
 11.2 Fréquentation scolaire intercantonale *
-Art. 58
-Principes *
+Art. 58 Principes *
 1
 La fréquentation scolaire intercantonale est régie par les conventions intercantonales et à titre complémentaire par les dispositions ci-après. *
 2
@@ -1464,6 +1837,11 @@ Le service compétent de la Direction de l’instruction publique et de la cultu
 peut, pour de justes motifs, autoriser la fréquentation d’un établissement de la
 scolarité obligatoire situé dans un autre canton et émettre une garantie de prise
 en charge pour les contributions aux écolages demandées. *
+
+37
+
+432.210
+
 3
 
 Il peut autoriser des élèves ayant leur domicile civil en dehors du canton à fréquenter un établissement de la scolarité obligatoire dans la limite des places
@@ -1472,15 +1850,10 @@ disponibles s’il est établi que le canton de domicile prend en charge les con
 
 La fréquentation d’un établissement de la scolarité obligatoire par des enfants
 placés qui résident dans le canton de Berne en raison de mesures de protection de l’enfant ne nécessite pas d’autorisation ni de versement de contributions aux écolages. *
-
-29
-
-432.210
-
 5
 
 Le montant des contributions aux écolages pour les élèves ayant leur domicile civil en dehors du canton de Berne est conforme aux tarifs fixés dans la
-Convention scolaire régionale du 23 novembre 2007 concernant l’accueil réciproque d’élèves et le versement de contributions (CSR 2009) 1). Il peut être réduit pour correspondre au montant que le canton de domicile demande de son
+Convention scolaire régionale du 23 novembre 2007 concernant l’accueil réciproque d’élèves et le versement de contributions (CSR 2009)17). Il peut être réduit pour correspondre au montant que le canton de domicile demande de son
 côté pour accueillir dans ses établissements les élèves bernois. *
 6
 
@@ -1491,14 +1864,14 @@ charges. *
 
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. *
 
-Art. 58a * Conventions sur les écolages
+Art. 58a *
+Conventions sur les écolages
 1
 Le Conseil-exécutif peut conclure avec d’autres cantons des conventions sur
 les contributions aux écolages.
 
 11.3 Services de santé et services de conseil
-Art. 59
-Service médical scolaire
+Art. 59 Service médical scolaire
 1
 Le service médical scolaire dépend des communes. Il contrôle les conditions
 sanitaires des écoles publiques et privées qui offrent un enseignement relevant
@@ -1509,33 +1882,32 @@ personnel à un examen médical destiné à contrôler leur état de santé. *
 
 Le Conseil-exécutif fixe les dispositions de détail par ordonnance.
 
-Art. 60
-Service dentaire scolaire
+Art. 60 Service dentaire scolaire
 1
 Le service dentaire scolaire a pour but de prévenir la détérioration de la dentition et d'en assurer le traitement à des coûts avantageux. *
+17)
+
+RSB 439.14
+
+432.210
+
+38
+
 2
 
 Les communes organisent le service dentaire scolaire des écoles publiques
 et des écoles privées. *
 3
 
+Il incombe au service dentaire scolaire *
+
 a
 
-1)
-
-Il incombe au service dentaire scolaire *
 d'assurer la prévention nécessaire
 1. en organisant un contrôle dentaire annuel;
-2. * en prenant régulièrement des mesures préventives à l'école avec
-l'assistance d'un personnel compétent;
-RSB 439.14
-
-432.210
-
-30
-
+2. * en prenant régulièrement des mesures préventives dans les écoles
+publiques avec l'assistance d'un personnel compétent;
 b
-
 de garantir le traitement à des coûts avantageux en cas de déficience ou
 d'anomalie de la dentition
 1. en désignant des dentistes scolaires;
@@ -1547,31 +1919,54 @@ contributions aux frais de traitement. *
 5
 
 La Direction de l'instruction publique et de la culture édicte des recommandations. *
-Art. 61
-
-Services psychologiques pour enfants et service de pédopsychiatrie
+Art. 60a *
+Travail social en milieu scolaire
 1
-La création et la gestion des services psychologiques régionaux pour enfants
-et du service de pédopsychiatrie incombent au canton.
+Le canton de Berne verse aux communes des subventions aux frais du travail
+social en milieu scolaire.
 2
 
-Les services psychologiques pour enfants pourvoient aux besoins qui relèvent des domaines de la psychologie de l’enfant et de l’adolescent et de la
-psychologie scolaire à l’école obligatoire, dans les écoles professionnelles et
-dans les écoles moyennes. Ils encouragent toutes les mesures visant à améliorer les conditions d’éducation, de scolarisation et de développement de l’enfant. *
+Les subventions s’élèvent au maximum à 30 pour cent des coûts de traitements. Elles peuvent être fixées de manière forfaitaire.
 3
 
-Le service de pédopsychiatrie fournit ses prestations en complément à celles
-des services de pédopsychiatrie privés. *
+Il n’est pas versé de subventions pour de faibles montants.
+
 4
 
-Les services psychologiques pour enfants et le service de pédopsychiatrie
-épaulent, par des conseils et des instructions, les parents, les familles, le corps
-enseignant, d'autres personnes assumant des tâches éducatives, les autorités
-et les institutions. *
+Le Conseil-exécutif est seul compétent pour statuer sur les moyens attribués
+pour les subventions aux frais du travail social en milieu scolaire supportés par
+les communes. Le service compétent de la Direction de l’instruction publique et
+de la culture statue sur le versement de chaque subvention dans la limite des
+moyens accordés.
 5
 
-Les consultations, les examens et les traitements des services psychologiques pour enfants et du service de pédopsychiatrie sont gratuits pour les parents. Les franchises usuelles ou celles éventuellement convenues entre les
-parents et les caisses maladie sont exceptées. *
+Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance.
+
+Art. 61 Services psychologiques pour enfants et adolescents *
+1
+La création et la gestion des services psychologiques régionaux pour enfants
+et adolescents incombent au canton. *
+
+39
+
+432.210
+
+2
+
+Les services psychologiques pour enfants et adolescents pourvoient aux besoins qui relèvent des domaines de la psychologie de l’enfant et de l’adolescent et de la psychologie scolaire à l’école obligatoire, dans les écoles professionnelles et dans les écoles moyennes. Ils encouragent toutes les mesures visant à améliorer les conditions d’éducation, de scolarisation et de développement de l’enfant ou de l’adolescent. *
+3
+
+…*
+
+4
+
+Les services psychologiques pour enfants et adolescents épaulent, par des
+conseils et des instructions, les parents, les familles, le corps enseignant,
+d'autres personnes assumant des tâches éducatives, les autorités et les institutions. *
+5
+
+Les consultations, les évaluations et les traitements réalisés par les services
+psychologiques pour enfants et adolescents sont gratuits pour les parents. *
 6
 
 …*
@@ -1579,31 +1974,30 @@ parents et les caisses maladie sont exceptées. *
 7
 
 Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance, en particulier *
-a
-
-les tâches, l'organisation et la collaboration entre les services psychologiques pour enfants et le service de pédopsychiatrie,
-
-31
-
-432.210
-
+a * les tâches et l'organisation des services psychologiques pour enfants et
+adolescents,
 b
-
 la formation et la remise des diplômes des conseillers et des conseillères
 d'éducation,
-les conditions d'engagement des conseillers et des conseillères d'éducation.
-…
-
 c
-d*
-
-Art. 61a * Exemption de l’obligation de dénoncer *
+les conditions d'engagement des conseillers et des conseillères d'éducation.
+d* …
+Art. 61a *
+Exemption de l’obligation de dénoncer *
 1
 Lorsque le bien de l’enfant l’exige, les services de santé et les services de
 conseil ainsi que le corps enseignant et ses autorités de surveillance sont
 exemptés de l’obligation de dénoncer à l’autorité de poursuite pénale compétente les crimes poursuivis d’office conformément à l’article 48 de la loi du 11
 juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
-(LiCPM)1). *
+(LiCPM)18). *
+
+18)
+
+RSB 271.1
+
+432.210
+
+40
 
 11.4 Actions de formation périscolaires
 Art. 62
@@ -1619,20 +2013,15 @@ Il peut prendre à sa charge tout ou partie des droits d'auteur dus par les
 
 Il favorise en particulier la fréquentation d'écoles francophones par des élèves
 germanophones et vice-versa. *
+4
+
+Dans le domaine de l’encouragement des élèves possédant des talents particuliers dans une discipline sportive ou artistique, il assure ou finance la coordination et finance le soutien scolaire. *
 
 11.5 Ecoles suisses à l'étranger
 Art. 63
 1
 Le canton peut seconder les écoles suisses à l'étranger qu'il patronne en leur
 allouant des subventions ou en leur prodiguant une assistance.
-
-1)
-
-RSB 271.1
-
-432.210
-
-32
 
 12 Enseignement privé
 12.1 Principe
@@ -1642,53 +2031,64 @@ L'instruction obligatoire peut être donnée dans une école privée ou sous
 forme d'instruction privée. *
 
 12.2 Ecoles privées
-Art. 65 *
-Autorisation
+Art. 65 * Autorisation
 1
 Les écoles privées dans lesquelles les élèves accomplissent leur scolarité
 obligatoire doivent être autorisées par la Direction de l’instruction publique et
 de la culture. *
-Art. 66
-Conditions requises pour l’octroi d’une autorisation *
-1
-L’autorisation de gérer une école privée est accordée si l’école garantit *
-a*
-b*
-
-qu’elle accomplit la mission définie à l’article 2 ou à l’article 2a;
-que les personnes qui dispensent l’enseignement sont guidées dans leur
-travail et contrôlées par des personnes dotées des qualifications pédagogiques requises;
-c * qu’elle dispose d’équipements suffisants;
-d * qu’elle transmet les contenus et atteint les objectifs d’enseignement assignés aux classes d’école enfantine, aux classes primaires ou aux classes
-générales publiques dans les niveaux d’enseignement correspondants et
-e * que la langue d’enseignement est déterminée, sous réserve de l’alinéa 2,
-en fonction de la langue officielle de la région concernée.
 2
-L’école privée peut être autorisée à dispenser dans certaines disciplines l’enseignement dans une autre langue si elle garantit que les personnes qui enseignent ont les qualifications requises. *
-Art. 66a *
 
-Conditions requises pour l’octroi d’une autorisation aux écoles privées spéciales
-1
-Toute école privée à vocation internationale qui accueille des enfants dont l’intégration ne s’impose pas se voit octroyer une autorisation si l’école garantit
-a*
-b
-c
+Le Conseil-exécutif fixe par voie d'ordonnance le nombre minimal d’élèves
+que doit compter une école privée ainsi que la procédure de demande. *
 
-qu’elle accomplit la mission définie à l’article 2 ou à l’article 2a;
-que la responsabilité de l’enseignement est assumée par des personnes
-dotées des qualifications pédagogiques requises;
-qu’elle dispose d’équipements suffisants et
-
-33
+41
 
 432.210
 
-d
+Art. 66 Conditions requises pour l’octroi d’une autorisation *
+1
+L’autorisation de gérer une école privée est accordée si l’école garantit *
+a * qu’elle accomplit la mission définie à l’article 2 ou à l’article 2a;
+b * que les personnes qui dispensent l’enseignement sont guidées dans leur
+travail et contrôlées par des personnes dotées des qualifications pédagogiques requises;
+c * qu’elle dispose d’équipements suffisants;
+d * qu’elle transmet les contenus d'enseignement et atteint les objectifs d’enseignement assignés aux classes d’école enfantine, aux classes primaires ou aux classes générales publiques dans les niveaux d’enseignement correspondants;
+e * que la langue d’enseignement est déterminée, sous réserve de l’alinéa 2,
+en fonction de la langue officielle de la région concernée;
+f * que les relations qu’elle entretient avec des associations à but idéel sont
+rendues publiques;
+g * que les élèves nécessitant des mesures de pédagogie spécialisée renforcées reçoivent une formation adaptée et que l'école a pour objectif de leur
+permettre de prendre part à la vie sociale de manière autodéterminée et
+indépendante.
+2
+L’école privée peut être autorisée à dispenser dans certaines disciplines l’enseignement dans une autre langue si elle garantit que les personnes qui enseignent ont les qualifications requises. *
+Art. 66a *
+Conditions requises pour l’octroi d’une autorisation aux écoles
+privées spéciales
+1
+Toute école privée à vocation internationale qui accueille des enfants dont
+l’intégration ne s’impose pas se voit octroyer une autorisation si l’école garantit
+a * qu’elle accomplit la mission définie à l’article 2 ou à l’article 2a;
+b
+que la responsabilité de l’enseignement est assumée par des personnes
+dotées des qualifications pédagogiques requises;
+c * qu’elle dispose d’équipements suffisants;
+d * que les contenus et les objectifs d’enseignement permettent aux élèves
+d’accéder aux filières de formation publiques d’Etats tiers;
+e * que les relations que l'école entretient avec des associations à but idéel
+sont rendues publiques;
 
-que les contenus et les objectifs d’enseignement permettent aux élèves
-d’accéder aux filières de formation publiques d’Etats tiers.
+432.210
+f*
 
-Art. 66b * Surveillance et révocation de l’autorisation
+42
+
+que les élèves nécessitant des mesures de pédagogie spécialisée renforcées reçoivent une formation adaptée et que l'école a pour objectif de leur
+permettre de prendre part à la vie sociale de manière autodéterminée et
+indépendante.
+
+Art. 66b *
+Surveillance et révocation de l’autorisation
 1
 Les écoles privées sont placées sous la surveillance du service compétent de
 la Direction de l’instruction publique et de la culture. *
@@ -1703,45 +2103,41 @@ de surveillance, de lui donner accès aux dossiers ainsi qu’aux équipements
 scolaires et de la soutenir dans tous les domaines, pour autant que ces mesures soient nécessaires à l’exercice de sa surveillance. Elles ne peuvent invoquer aucune obligation légale de garder le secret vis-à-vis de l’autorité de surveillance.
 4
 
-Si les conditions d’autorisation ne sont pas remplies ou si l’obligation de ren seigner ou de communiquer n’est pas respectée, la Direction de l’instruction
+Si les conditions d’autorisation ne sont pas remplies ou si l’obligation de renseigner ou de communiquer n’est pas respectée, la Direction de l’instruction
 publique et de la culture révoque l’autorisation. *
-Art. 67
-Subventions
+Art. 67 Subventions
 1
 Le canton peut allouer des subventions aux écoles privées, pour autant que
 celles-ci *
-a*
-
-admettent les élèves sans les exclure notamment en raison de leur origine culturelle ou religieuse;
+a * admettent les élèves sans les exclure notamment en raison de leur origine culturelle ou religieuse;
 b * ne soient pas axées sur le profit;
 c * appliquent les prescriptions à respecter en termes de qualité et
 d * remplissent les conditions énoncées à l’alinéa 2.
 2
 Les subventions ne sont octroyées qu’aux écoles privées *
-a*
-
-qui renforcent de manière décisive l’attractivité du canton comme lieu
+a * qui renforcent de manière décisive l’attractivité du canton comme lieu
 d’implantation d’entreprises internationales ou
 b * qui ont une taille appropriée et sont établies depuis longtemps, et peuvent
 ainsi justifier d’une demande durable.
 3
 Les subventions sont des aides financières au sens de la législation sur les
 subventions cantonales. *
+
+43
+
+432.210
+
 4
 
 Les subventions sont versées sous la forme de forfaits par élève et ne
 peuvent dépasser 20 pour cent des frais correspondants applicables aux
 écoles publiques. *
-
-432.210
-
-34
-
 5
 
 Le Conseil-exécutif est seul compétent pour autoriser l’octroi des subventions, sous réserve des compétences de la Direction de l’instruction publique et
 de la culture en matière d’autorisation de dépenses. *
-Art. 67a * Contrats de prestations
+Art. 67a *
+Contrats de prestations
 1
 Le service compétent de la Direction de l’instruction publique et de la culture
 conclut des contrats de prestations avec les écoles privées ayant droit à des
@@ -1750,13 +2146,34 @@ subventions. *
 
 Les contrats de prestations règlent les prestations à fournir, les prescriptions
 à respecter en termes de qualité, ainsi que les rapports à établir et le controlling.
-Art. 68
-Contrôle de la présence de l'élève
+Art. 67b *
+Subventions pour des interventions de psychomotricité, de logopédie et de soutien pédagogique spécialisé
+1
+Le canton peut, pour des élèves qui accomplissent leur scolarité obligatoire dans une école privée et dont les besoins en mesures de pédagogie spécialisée renforcées sont attestés, participer aux coûts générés en particulier par
+les interventions de psychomotricité et de logopédie hautement spécialisées et
+par les interventions de soutien pédagogique spécialisé.
+2
+
+a
+b
+
+Le Conseil-exécutif
+est seul compétent pour autoriser l’octroi des subventions, sous réserve
+des compétences de la Direction de l’instruction publique et de la culture
+en matière d’autorisation de dépenses;
+règle les modalités de détail par voie d’ordonnance, en particulier les
+conditions à remplir pour bénéficier des subventions et leur montant.
+
+Art. 68 Contrôle de la présence de l'élève
 1
 La présence de l'élève est contrôlée, à l'école privée comme à l'école publique, par la direction de l'école. Elle signale à la commission scolaire compétente les absences inexcusées et répréhensibles. Au surplus, les articles 32 et
 33 s'appliquent à l'école privée.
-Art. 69
-Admission et renvoi
+
+432.210
+
+44
+
+Art. 69 Admission et renvoi
 1
 Tous les ans, le propriétaire de l'école privée fournit la liste des enfants qui
 fréquentent son école à la commission scolaire de la commune dans laquelle
@@ -1771,56 +2188,55 @@ un délai d'une semaine. *
 3
 
 Le propriétaire de l'école privée répond de toute violation des présentes dispositions.
-Art. 70
-Exploitation et fréquentation d'une école non autorisée
+Art. 70 Exploitation et fréquentation d'une école non autorisée
 1
-Toute personne qui gère une école privée sans autorisation est passible d’une
-amende de 40'000 francs au plus. *
+Toute personne qui gère une école privée sans autorisation est passible
+d’une amende de 40'000 francs au plus. *
 2
 
 Les parents qui envoient fautivement leur enfant dans une classe ou une
 école dont la gestion n'a pas été autorisée, sont passibles des peines fixées
 aux articles 32 et 33.
 
-35
-
-432.210
-
 12.3 Instruction privée
-Art. 71 *
-Autorisation
+Art. 71 * Autorisation
 1
 Les parents qui instruisent eux-mêmes leurs enfants ou qui leur font donner
 une instruction privée doivent obtenir une autorisation du service compétent de
 la Direction de l’instruction publique et de la culture. *
-Art. 71a * Conditions d’autorisation
+Art. 71a *
+Conditions d’autorisation
 1
 L’autorisation est octroyée si les parents garantissent
-a*
+a * que la mission définie à l’article 2 ou à l’article 2a est accomplie;
 b
-
-que la mission définie à l’article 2 ou à l’article 2a est accomplie;
 que les personnes qui dispensent l’enseignement sont guidées dans leur
 travail par des personnes dotées des qualifications pédagogiques requises;
 c
 qu’ils disposent d’équipements suffisants;
 d * que les contenus et les objectifs d’enseignement assignés aux classes
 d’école enfantine, aux classes primaires ou aux classes générales publiques dans les niveaux d’enseignement correspondants sont respectivement transmis et atteints et
+
+45
+
+432.210
+
 e
+
 que la langue d’enseignement est déterminée, sous réserve de l’alinéa 2,
 en fonction de la langue officielle de la région concernée.
 2
 Les parents peuvent être autorisés à dispenser l’enseignement dans une
 autre langue s’ils garantissent que les personnes qui enseignent disposent des
 qualifications requises.
-Art. 71b * Surveillance et révocation de l’autorisation
+Art. 71b *
+Surveillance et révocation de l’autorisation
 1
 L’article 66b s’applique par analogie à la surveillance de l’instruction privée et
 à la révocation de l’autorisation.
 
 13 Voies de droit et protection des données *
-Art. 72
-Voies de droit *
+Art. 72 Voies de droit *
 1
 Les inspections scolaires régionales statuent sur les recours formés contre
 les décisions rendues par les autorités communales en vertu de la présente
@@ -1829,11 +2245,6 @@ loi. *
 
 La Direction de l’instruction publique et de la culture statue sur les recours formés contre les décisions et les décisions sur recours émanant des inspections
 scolaires régionales. *
-
-432.210
-
-36
-
 3
 
 L'inspection scolaire tranche sans retard les recours concernant le passage
@@ -1844,9 +2255,8 @@ Un recours formé contre des notes de bulletin ou le résultat d’un examen ne
 peut invoquer qu’une violation du droit. *
 5
 
-Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1) est applicable. *
-Art. 73 *
-Protection des données
+Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)19) est applicable. *
+Art. 73 * Protection des données
 1
 Le traitement et la communication des données personnelles d’élèves sont
 régis par la législation sur la protection des données. *
@@ -1856,6 +2266,15 @@ De plus, les personnes chargées de l’exécution de la présente loi peuvent s
 communiquer au cas par cas les données d’élèves, y compris les données particulièrement dignes de protection, qui sont impérativement nécessaires pour
 l’accomplissement des différentes tâches légales. Les obligations particulières
 de garder le secret sont réservées. *
+
+19)
+
+RSB 155.21
+
+432.210
+
+46
+
 3
 
 De plus, les personnes chargées de l’exécution de la présente loi peuvent
@@ -1871,93 +2290,82 @@ Le Conseil-exécutif règle par voie d’ordonnance le traitement des données
 personnelles qui ne sont pas particulièrement dignes de protection. *
 
 14 Dispositions transitoires et finales
-Art. 74
-Exécution
+Art. 74 Exécution
 1
 Le Conseil-exécutif arrête les dispositions d'exécution nécessaires.
-
-1)
-
-RSB 155.21
-
-37
-
-432.210
-
 2
 
 Il peut déléguer à la Direction de l’instruction publique et de la culture tout ou
 partie des compétences qui lui sont attribuées par l’article 12, alinéas 1 et 2,
-l’article 12a, alinéa 2, l’article 17, alinéa 3, l’article 17a, alinéa 4, l’article 25, alinéa 3, l’article 26, alinéas 3 et 4, l’article 27, alinéa 6, l’article 46, alinéa 4, l’article 46a, alinéa 3, l’article 47, alinéas 3 et 4, l’article 49a, alinéa 6, l’article
-49a1, alinéa 4, l’article 49a2, alinéa 2, l’article 49f, alinéa 1, l’article 54, alinéa 2
-ainsi que l’article 61, alinéa 7. *
-Art. 75
-Dispositions transitoires
+l’article 12a, alinéa 2, l’article 17, alinéa 3, l’article 21p, l’article 25, alinéa 3,
+l’article 26, alinéas 3 et 4, l’article 27, alinéa 6, l’article 46, alinéa 4, l’article 46a,
+alinéa 3, l’article 47, alinéas 3 et 4, l’article 49a, alinéas 5 et 6, l’article 49a1,
+alinéa 4, l’article 49a2, alinéa 2, l’article 49f, alinéa 1, l’article 54, alinéa 2, l'article 60a, alinéa 4, l’article 61, alinéa 7, l’article 65, alinéa 2, l’article 67, alinéa 5
+ainsi que l’article 67b, alinéa 2. *
+Art. 75 Dispositions transitoires
 1
 Le Conseil-exécutif édicte les dispositions transitoires nécessaires, qui se
 fondent entre autres sur les principes suivants:
-a*
-
-b*
-
-c*
-
-d
-
-e*
-
-Les titulaires d'un brevet d'enseignement primaire délivré par le canton de
+a * Les titulaires d'un brevet d'enseignement primaire délivré par le canton de
 Berne ou d'un certificat d'éligibilité permettant d'enseigner à l'école primaire peuvent être engagés pour une durée indéterminée dans les
 classes primaires et dans les classes générales. Les titulaires d'un brevet
 d'enseignement secondaire délivré par le canton de Berne ou d'un titre reconnu équivalent peuvent être engagés pour une durée indéterminée
 dans les classes secondaires, dans les classes générales et dans les cinquième et sixième années primaires.
-Les enseignants et enseignantes qui étaient nommés définitivement dans
+
+47
+
+432.210
+
+b * Les enseignants et enseignantes qui étaient nommés définitivement dans
 un type d'école de la scolarité obligatoire peuvent exceptionnellement être
 engagés pour une durée indéterminée dans un autre type d'école de la
 scolarité obligatoire, auquel cas les deux postes réunis ne doivent pas représenter un degré d'occupation de plus de 100 pour cent. Leur traitement
 est régi par les dispositions fixées aux lettres d et e.
-Les titulaires d'un brevet d'enseignement primaire ou d'un brevet d'enseignement secondaire délivrés par le canton de Berne peuvent être engagés pour une durée indéterminée dans les classes qui réunissent des
+c * Les titulaires d'un brevet d'enseignement primaire ou d'un brevet d'enseignement secondaire délivrés par le canton de Berne peuvent être engagés pour une durée indéterminée dans les classes qui réunissent des
 élèves d'école générale et des élèves d'école secondaire. Exceptionnellement, la Direction de l'instruction publique peut autoriser des personnes
 au bénéfice d'un autre diplôme ou brevet d'enseignement à être engagées pour une durée indéterminée.
+d
 Les traitements sont régis par les dispositions applicables en la matière.
 Si l'enseignement relève de l'article 46, 3 e alinéa, c'est-à-dire si les élèves
 d'école générale et les élèves d'école secondaire sont réunis dans une
 même classe, les traitements sont déterminés en fonction de la formation
 de l'enseignant ou de l'enseignante.
-…
-
-432.210
-
-38
-
+e* …
 2
-
 Les commissions d'école secondaire font le nécessaire, en concertation avec
 les commissions d'école primaire concernées, pour que les enseignants et enseignantes qui ne peuvent plus exercer leur activité dans une école secondaire
 puissent continuer à enseigner dans une autre école. Dans les cas de rigueur,
 la Direction de l'instruction publique prend les mesures de nature à assurer une
 activité professionnelle aux enseignants et enseignantes qui ne peuvent plus
 enseigner.
-Art. 76
-Modification de textes législatifs
+Art. 76 Modification de textes législatifs
 1
 Les textes législatifs ci-après sont modifiés comme il suit:
 1.
 2.
 
-Loi du 3 mars 1957 sur les écoles moyennes1)
-Loi du 23 novembre 1983 sur les jardins d'enfants2)
+Loi du 3 mars 1957 sur les écoles moyennes20)
+Loi du 23 novembre 1983 sur les jardins d'enfants21)
 
-Art. 77
-Abrogation de textes législatifs
+Art. 77 Abrogation de textes législatifs
 1
 Les textes législatifs ci-après sont abrogés:
 1.
+
+20)
+21)
+
+loi du 24 juin 1856 sur l'organisation de l'instruction publique dans le canton de Berne;
+Abrogée, actuellement L du 27.3.2007 sur les écoles moyennes (LEM); RSB 433.12
+Abrogée par la modification du 21.3.2012 sur l'école obligatoire (LEO); RSB 432.210
+
+432.210
 2.
 3.
 4.
 
-loi du 24 juin 1856 sur l'organisation de l'instruction publique dans le canton de Berne;
+48
+
 loi du 2 décembre 1951 sur l'école primaire;
 décret du 16 novembre 1971 sur les contributions aux frais d'instruction
 d'enfants placés dans des foyers ou dans des établissements hospitaliers
@@ -1965,10 +2373,9 @@ et d'enfants handicapés;
 décret du 7 novembre 1989 réglant l'adoption de formes d'enseignement
 particulières dans les cinquième et sixième années de l'école primaire.
 
-Art. 78
-Entrée en vigueur
+Art. 78 Entrée en vigueur
 1
-La date d'entrée en vigueur de la présente loi sera fixée par le Conseil-exécu tif. Au besoin, la loi entrera en vigueur par étapes.
+La date d'entrée en vigueur de la présente loi sera fixée par le Conseil-exécutif. Au besoin, la loi entrera en vigueur par étapes.
 2
 
 Si la loi entre en vigueur par étapes, le Conseil-exécutif précisera, dans l'arrêté fixant la date d'entrée en application, quels articles de la loi sur l'école primaire et de la loi sur les écoles moyennes sont abrogés.
@@ -1978,15 +2385,6 @@ Art. T1-1 *
 1
 Pour les demandes de subventions qui ont été déposées avant l'abrogation
 du décret sur les constructions scolaires, le montant de la subvention est calculé selon les dispositions légales qui ont été abrogées.
-1)
-2)
-
-Abrogée, actuellement L du 27.3.2007 sur les écoles moyennes (LEM); RSB 433.12
-Abrogée par la modification du 21.3.2012 sur l'école obligatoire (LEO); RSB 432.210
-
-39
-
-432.210
 
 T2 Dispositions transitoires de la modification du 29.01.2008 *
 Art. T2-1 *
@@ -2006,6 +2404,11 @@ Les communes instituent les horaires blocs au sens de la présente modification 
 
 Les communes adaptent leurs dispositions à la présente modification d'ici au
 1er août 2010 au plus tard, sous réserve du alinéa 5.
+
+49
+
+432.210
+
 5
 
 Les communes peuvent instituer des modules d'école à journée continue au
@@ -2016,20 +2419,15 @@ modification, gèrent une école à journée continue, une cantine ou une école
 gardienne à temps complet en vertu des dispositions de la législation sur l'aide
 sociale instaurent des modules d'école à journée continue au sens de la législation sur l'école obligatoire au début d'une année scolaire, mais au plus tôt au
 1er août 2009. Les autorisations délivrées par la Direction de la santé publique
-et de la prévoyance sociale et valables à la date d'entrée en vigueur de la pré sente modification ne peuvent être dénoncées que pour la fin d'une année scolaire. La dénonciation doit être annoncée six mois à l'avance à la Direction de
+et de la prévoyance sociale et valables à la date d'entrée en vigueur de la présente modification ne peuvent être dénoncées que pour la fin d'une année scolaire. La dénonciation doit être annoncée six mois à l'avance à la Direction de
 la santé publique et de la prévoyance sociale. Les autorisations non dénoncées arrivent à échéance le 31 juillet 2010. L'ouverture ou l'extension d'écoles
 à journée continue, de cantines ou d'écoles gardiennes à temps complet en
 vertu de la législation sur l'aide sociale n'est plus autorisée dès l'entrée en vigueur de la présente modification.
 6
 
-Les écoles privées au bénéfice d'une autorisation selon l'ancien droit présentent d'ici au 31 juillet 2009 une demande d'autorisation au sens de la présente modification. Les subventions ne peuvent être versées qu'à partir du 1 er
+Les écoles privées au bénéfice d'une autorisation selon l'ancien droit présentent d'ici au 31 juillet 2009 une demande d'autorisation au sens de la présente modification. Les subventions ne peuvent être versées qu'à partir du 1er
 août 2009 et seulement aux écoles privées autorisées au sens de la présente
 modification.
-
-432.210
-
-40
-
 7
 
 Les procédures pendantes sont réglées par l'autorité compétente en vertu de
@@ -2044,6 +2442,11 @@ Art. T3-1 *
 1
 Les communes sont tenues de proposer l'école enfantine de deux ans à partir
 de l'entrée en vigueur de la présente modification.
+
+432.210
+
+50
+
 2
 
 Les 1er août 2013 et 2014, les enfants ayant atteint l'âge de quatre ans révolus avant le 1er mai de l'année considérée entrent à l'école enfantine. Les enfants ayant atteint l'âge de quatre ans révolus avant le 31 juillet peuvent entrer
@@ -2052,15 +2455,86 @@ Les 1er août 2013 et 2014, les enfants ayant atteint l'âge de quatre ans révo
 
 Les écoles privées doivent obtenir d'ici au 31 juillet 2014 l'autorisation de gérer une école enfantine au sens de la présente modification.
 
+T4 Dispositions transitoires de la modification du 10.06.2021 *
+Art. T4-1 *
+Admission
+1
+Les enfants qui, selon l’ancien droit, sont scolarisés dans une école comprenant des classes ordinaires ou dans une école spécialisée ou un foyer financés
+par le canton sont considérés, à l’entrée en vigueur de la présente modification, comme ayant été admis à l’offre spécialisée de l’école obligatoire.
+Art. T4-2 *
+Procédures pendantes
+1
+Les procédures administratives concernant une procédure d’admission, le
+versement d’une subvention d’investissement ou l’examen de faits pertinents
+en droit de la surveillance qui sont pendantes à la date d’entrée en vigueur de
+la présente modification sont menées et liquidées selon le nouveau droit par
+l’autorité compétente selon ce droit.
+2
+
+Les procédures de recours pendantes à la date d’entrée en vigueur de la présente modification sont menées et liquidées selon l’ancien droit par l’autorité
+compétente selon ce droit.
+Art. T4-3 *
+Conventions de prestations en vigueur
+1
+Les conventions de prestations conclues selon l’ancien droit ainsi que les tarifs applicables selon l’ancien droit conservent leur validité à l’entrée en vigueur
+de la présente modification et jusqu’à la conclusion d’une convention de prestations selon les modalités fixées aux articles 21k à 21m, au plus toutefois jusqu’à la date d’expiration prévue initialement.
+2
+
+Les établissements particuliers de la scolarité obligatoire sont investis de la
+puissance publique à l’égard des enfants qui leur sont affectés à compter de la
+date indiquée dans la convention de prestations.
+
+51
+
+432.210
+
+Art. T4-4 *
+Remboursement de subventions d’investissement accordées
+selon l’ancien droit
+1
+Une durée d’amortissement de 25 ans à compter de la date d’octroi du crédit
+par l’autorité alors compétente s’applique aux subventions d’investissement octroyées aux prestataires avant l’entrée en vigueur de la présente modification.
+2
+
+Les subventions d’investissement selon l’alinéa 1 doivent être remboursées
+au prorata de la durée d’amortissement non encore écoulée à la date d’entrée
+en vigueur de la présente modification.
+3
+
+Les prestataires peuvent choisir de rembourser les sommes visées à l’alinéa
+2 à l’entrée en vigueur de la présente modification ou d’habiliter le service compétent de la Direction de l’instruction publique et de la culture à réduire la rétribution prévue dans la convention de prestations au maximum du montant de la
+part prévue pour l’infrastructure jusqu’à ce que le montant à restituer selon l’alinéa 2 ait été entièrement remboursé.
+4
+
+Dans les cas de rigueur, le Conseil-exécutif peut libérer partiellement les
+prestataires de l'obligation de rembourser.
+Art. T4-5 *
+Mise en conformité des écoles privées avec les conditions
+d’octroi d’une autorisation de gérer une école privée
+1
+Les écoles privées qui ne concluent pas de convention de prestations avec le
+canton ont deux ans à compter de l'entrée en vigueur de la présente modification pour satisfaire aux conditions d'octroi d'une autorisation de gérer une école
+privée et pour en fournir la preuve.
+Art. T4-6 *
+Exécution
+1
+Le Conseil-exécutif édicte les dispositions d'exécution nécessaires pour garantir la transition.
+2
+
+Il fixe la date du passage au mode de financement prévu par la présente modification.
+Art. T4-7 *
+Compensation des transferts de charges
+1
+Les transferts de charge entre le canton et les communes résultant de la présente modification sont imputés à la compensation des charges conformément
+à l’article 29b LPFC à partir du moment où ils interviennent.
+
+432.210
 Berne, le 10 juin 2014
 
+52
 Au nom du Grand Conseil,
 la présidente: Struchen
 le secrétaire général: Trees
-
-41
-
-432.210
 
 ACE n° 1940 du 19 mai 1993:
 1. La loi du 19 mars 1992 sur l'école obligatoire (LEO) entrera en vigueur
@@ -2084,9 +2558,9 @@ b le 1er août 1994: les articles 13 à 13b, 14b, 14e à 18, 22, 27 à 32, 37 à
 c le 1er août 1996: les articles 1, 10, 14c, 14d, 20, 21, 23 à 26, 33 à 36, 68, 69,
 71 à 74.
 
-432.210
+53
 
-42
+432.210
 
 Tableau des modifications par date de décision
 Décision
@@ -2307,7 +2781,7 @@ introduit
 97-137
 97-137
 
-43
+432.210
 Décision
 16.06.1997
 16.06.1997
@@ -2354,7 +2828,7 @@ Décision
 05.09.2001
 05.09.2001
 
-432.210
+54
 Entrée en vigueur
 01.01.1998
 01.01.1998
@@ -2542,7 +3016,7 @@ modifié
 02-22
 02-22
 
-432.210
+55
 Décision
 05.09.2001
 05.09.2001
@@ -2589,7 +3063,7 @@ Décision
 29.01.2008
 29.01.2008
 
-44
+432.210
 Entrée en vigueur
 01.01.2002
 01.01.2002
@@ -2777,7 +3251,7 @@ modifié
 08-75
 08-75
 
-45
+432.210
 Décision
 29.01.2008
 29.01.2008
@@ -2824,7 +3298,7 @@ Décision
 29.01.2008
 29.01.2008
 
-432.210
+56
 Entrée en vigueur
 01.08.2008
 01.08.2008
@@ -3012,7 +3486,7 @@ abrogé
 08-75
 08-75
 
-432.210
+57
 Décision
 29.01.2008
 29.01.2008
@@ -3059,7 +3533,7 @@ Décision
 29.01.2008
 29.01.2008
 
-46
+432.210
 Entrée en vigueur
 01.08.2008
 01.08.2008
@@ -3186,8 +3660,8 @@ modifié
 introduit
 introduit
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 titre modifié
 modifié
@@ -3247,7 +3721,7 @@ introduit
 08-75
 08-75
 
-47
+432.210
 Décision
 29.01.2008
 29.01.2008
@@ -3294,7 +3768,7 @@ Décision
 01.02.2012
 21.03.2012
 
-432.210
+58
 Entrée en vigueur
 01.08.2008
 01.08.2008
@@ -3482,7 +3956,7 @@ modifié
 12-47
 12-61
 
-432.210
+59
 Décision
 21.03.2012
 21.03.2012
@@ -3529,7 +4003,7 @@ Décision
 21.03.2012
 21.03.2012
 
-48
+432.210
 Entrée en vigueur
 01.08.2013
 01.08.2013
@@ -3717,7 +4191,7 @@ introduit
 12-61
 12-61
 
-49
+432.210
 Décision
 21.03.2012
 21.03.2012
@@ -3764,7 +4238,7 @@ Décision
 21.03.2012
 21.03.2012
 
-432.210
+60
 Entrée en vigueur
 01.08.2013
 01.08.2013
@@ -3952,10 +4426,10 @@ modifié
 12-61
 12-61
 
-432.210
+61
 Décision
 
-50
+432.210
 Elément
 
 Modification
@@ -4187,7 +4661,7 @@ Kindergartenoder Schuljahres
 20-055
 20-055
 
-51
+432.210
 Décision
 29.01.2020
 29.01.2020
@@ -4232,8 +4706,9 @@ Décision
 29.01.2020
 29.01.2020
 07.03.2021
+10.06.2021
 
-432.210
+62
 Entrée en vigueur
 01.03.2020
 01.03.2020
@@ -4278,6 +4753,7 @@ Entrée en vigueur
 01.03.2020
 01.03.2020
 01.07.2021
+01.01.2022
 
 Elément
 
@@ -4328,6 +4804,7 @@ Art. 71 al. 1
 Art. 72 al. 2
 Art. 74 al. 2
 Art. 48 al. 5
+Titre 1
 
 modifié
 modifié
@@ -4372,6 +4849,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 
 20-015
 20-015
@@ -4416,10 +4894,556 @@ abrogé
 20-015
 20-015
 21-044
+21-102
+
+63
+Décision
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+
+432.210
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 1
+Art. 1a
+Titre 2
+Art. 1b
+Art. 1c
+Art. 1d
+Art. 7a
+Art. 7a al. 1
+Art. 7a al. 2
+Art. 7a al. 2a
+Art. 7a al. 2b
+Art. 7a al. 2c
+Art. 7a al. 2d
+Art. 7a al. 2e
+Art. 12 al. 4
+Art. 12a al. 3
+Art. 14 al. 2
+Art. 14a al. 1
+Art. 14a al. 2
+Art. 14d al. 5
+Art. 14d al. 5, a
+Art. 14d al. 5, b
+Art. 14d al. 5, c
+Art. 14d al. 6
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 1a
+Art. 17 al. 2
+Art. 17 al. 3, a
+Art. 17 al. 3, c
+Art. 18
+Art. 19
+Art. 20
+Art. 20a
+Titre 4a
+Titre 4a.1
+Art. 21a
+Titre 4a.2
+Art. 21b
+Titre 4a.3
+Art. 21c
+Art. 21d
+Art. 21e
+Art. 21f
+
+titre modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+
+432.210
+Décision
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+
+64
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Titre 4a.4
+Art. 21g
+Titre 4a.5
+Art. 21h
+Titre 4a.6
+Art. 21i
+Art. 21k
+Art. 21l
+Art. 21m
+Titre 4a.7
+Art. 21n
+Titre 4a.8
+Art. 21o
+Art. 21p
+Art. 21q
+Titre 4a.9
+Art. 21r
+Titre 4a.10
+Art. 21s
+Art. 21t
+Art. 26 al. 3
+Art. 26 al. 3, a
+Art. 26 al. 3, b
+Art. 50 al. 2
+Art. 50 al. 2, a
+Art. 50 al. 2, b
+Art. 50 al. 3
+Art. 60 al. 3, a, 2.
+Art. 60a
+Art. 61
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 61 al. 3
+Art. 61 al. 4
+Art. 61 al. 5
+Art. 61 al. 7, a
+Art. 62 al. 4
+Art. 65 al. 2
+Art. 66 al. 1, d
+Art. 66 al. 1, e
+Art. 66 al. 1, f
+Art. 66 al. 1, g
+Art. 66a al. 1, c
+Art. 66a al. 1, d
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+
+65
+Décision
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+
+432.210
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 66a al. 1, e
+Art. 66a al. 1, f
+Art. 67b
+Art. 74 al. 2
+Titre T4
+Art. T4-1
+Art. T4-2
+Art. T4-3
+Art. T4-4
+Art. T4-5
+Art. T4-6
+Art. T4-7
+
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
 
 432.210
 
-52
+66
 
 Tableau des modifications par disposition
 Elément
@@ -4427,9 +5451,16 @@ Elément
 Décision
 
 Texte législatif
+Titre 1
+Art. 1
 Art. 1 al. 1
 Art. 1 al. 1
 Art. 1 al. 2
+Art. 1a
+Titre 2
+Art. 1b
+Art. 1c
+Art. 1d
 Art. 2
 Art. 2 al. 2
 Art. 2 al. 3
@@ -4456,22 +5487,22 @@ Art. 7 al. 5
 Art. 7 al. 6
 Art. 7 al. 6
 Art. 7a
-Art. 7a al. 3
-Art. 8
-Art. 8
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 2
-Art. 8 al. 2
-Art. 8 al. 3
-Art. 8 al. 3
-Art. 8 al. 4
-Art. 8 al. 4
+Art. 7a
+Art. 7a al. 1
+Art. 7a al. 2
+Art. 7a al. 2a
 
 19.03.1992
+10.06.2021
+10.06.2021
 07.06.2000
 21.03.2012
 10.06.2014
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
 21.03.2012
 05.09.2001
 05.09.2001
@@ -4498,23 +5529,23 @@ Art. 8 al. 4
 29.01.2008
 01.02.2011
 29.01.2008
-01.02.2011
-29.01.2008
-21.03.2012
-21.03.2012
-16.06.1997
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2020
-29.01.2008
-21.03.2012
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
 
 Entrée en vigueur
 01.08.1993
+01.01.2022
+01.01.2022
 01.08.2001
 01.08.2013
 01.08.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2013
 01.08.2002
 01.08.2002
@@ -4541,17 +5572,10 @@ Entrée en vigueur
 01.08.2008
 01.08.2012
 01.08.2008
-01.08.2012
-01.08.2008
-01.08.2013
-01.08.2013
-01.01.1998
-01.08.2008
-01.08.2013
-01.08.2008
-01.03.2020
-01.08.2008
-01.08.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Modification
 
@@ -4559,7 +5583,14 @@ Référence ROB
 
 première version
 modifié
+titre modifié
 modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
 introduit
 titre modifié
 modifié
@@ -4587,22 +5618,22 @@ abrogé
 modifié
 abrogé
 introduit
-abrogé
-titre modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 
 1992 d 80 | f 82
+21-102
+21-102
 00-137
 12-61
 15-12
+21-102
+21-102
+21-102
+21-102
+21-102
 12-61
 02-22
 02-22
@@ -4629,19 +5660,12 @@ modifié
 08-75
 11-105 | 12-11
 08-74
-11-105 | 12-11
-08-75
-12-61
-12-61
-97-137
-08-75
-12-61
-08-75
-20-015
-08-75
-12-61
+21-102
+21-102
+21-102
+21-102
 
-53
+67
 
 432.210
 
@@ -4649,6 +5673,21 @@ Elément
 
 Décision
 
+Art. 7a al. 2b
+Art. 7a al. 2c
+Art. 7a al. 2d
+Art. 7a al. 2e
+Art. 7a al. 3
+Art. 8
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 2
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 8 al. 4
 Art. 8a
 Art. 8a
 Art. 9 al. 1
@@ -4678,22 +5717,22 @@ Art. 12 al. 1
 Art. 12 al. 1
 Art. 12 al. 2
 Art. 12 al. 2
-Art. 12 al. 2
-Art. 12 al. 3
-Art. 12 al. 3
-Art. 12a
-Art. 14
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 14a
-Art. 14a
-Art. 14a al. 1
-Art. 14b
-Art. 14b
-Art. 14c
 
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+01.02.2011
+29.01.2008
+21.03.2012
+21.03.2012
+16.06.1997
+29.01.2008
+21.03.2012
+29.01.2008
+29.01.2020
+29.01.2008
+21.03.2012
 05.09.2001
 29.01.2008
 21.03.2012
@@ -4723,23 +5762,23 @@ Art. 14c
 21.03.2012
 05.09.2001
 27.03.2007
-21.03.2012
-27.03.2007
-10.06.2014
-21.03.2012
-06.06.2002
-16.06.1997
-21.03.2012
-16.06.1997
-29.01.2020
-16.06.1997
-06.06.2002
-29.01.2020
-16.06.1997
-06.06.2002
-16.06.1997
 
 Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2012
+01.08.2008
+01.08.2013
+01.08.2013
+01.01.1998
+01.08.2008
+01.08.2013
+01.08.2008
+01.03.2020
+01.08.2008
+01.08.2013
 01.08.2002
 01.08.2008
 01.08.2013
@@ -4769,27 +5808,27 @@ Entrée en vigueur
 01.08.2013
 01.08.2002
 01.08.2008
-01.08.2013
-01.08.2008
-01.08.2017
-01.08.2013
-01.01.2003
-01.05.1998
-01.08.2013
-01.05.1998
-01.03.2020
-01.05.1998
-06.06.2002
-01.03.2020
-01.05.1998
-01.07.2002
-01.05.1998
 
 Modification
 
 Référence ROB
 
 introduit
+introduit
+introduit
+introduit
+abrogé
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 abrogé
 modifié
 modifié
@@ -4818,22 +5857,22 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
-abrogé
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-introduit
-abrogé
-introduit
 
+21-102
+21-102
+21-102
+21-102
+11-105 | 12-11
+08-75
+12-61
+12-61
+97-137
+08-75
+12-61
+08-75
+20-015
+08-75
+12-61
 02-22
 08-75
 12-61
@@ -4863,30 +5902,35 @@ introduit
 12-61
 02-22
 08-7
-12-61
-08-7
-15-12
-12-61
-02-70
-97-137
-12-61
-97-137
-20-015
-97-137
-01.08.2002
-20-015
-97-137
-01.08.2002
-97-137
 
 432.210
 
-54
+68
 
 Elément
 
 Décision
 
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 3
+Art. 12 al. 4
+Art. 12a
+Art. 12a al. 3
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 14a
+Art. 14a
+Art. 14a al. 1
+Art. 14a al. 1
+Art. 14a al. 2
+Art. 14b
+Art. 14b
+Art. 14c
 Art. 14c
 Art. 14c al. 1
 Art. 14c al. 2
@@ -4897,6 +5941,11 @@ Art. 14d al. 2
 Art. 14d al. 3
 Art. 14d al. 4
 Art. 14d al. 5
+Art. 14d al. 5
+Art. 14d al. 5, a
+Art. 14d al. 5, b
+Art. 14d al. 5, c
+Art. 14d al. 6
 Art. 14e
 Art. 14f
 Art. 14g
@@ -4906,32 +5955,27 @@ Art. 16 al. 2
 Art. 16 al. 3
 Art. 16 al. 3
 Art. 16 al. 4
-Art. 16 al. 4
-Art. 16 al. 5
-Art. 16a
-Titre 3
-Art. 17 al. 1
-Art. 17 al. 3
-Art. 17 al. 3, a
-Art. 17 al. 3, b
-Art. 17 al. 3, c
-Art. 17a
-Art. 17a
-Art. 17a al. 1
-Art. 17a al. 3
-Art. 17a al. 4
-Art. 17a al. 5
-Art. 18 al. 2
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 20 al. 3
-Art. 20a
-Art. 20a al. 4
-Titre 4
-Art. 21
-Art. 22
-Art. 22 al. 1
 
+21.03.2012
+27.03.2007
+10.06.2014
+10.06.2021
+21.03.2012
+10.06.2021
+06.06.2002
+16.06.1997
+21.03.2012
+16.06.1997
+10.06.2021
+29.01.2020
+16.06.1997
+06.06.2002
+29.01.2020
+10.06.2021
+10.06.2021
+16.06.1997
+06.06.2002
+16.06.1997
 06.06.2002
 29.01.2020
 29.01.2020
@@ -4942,6 +5986,11 @@ Art. 22 al. 1
 29.01.2008
 29.01.2008
 29.01.2008
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
 29.01.2008
 29.01.2008
 29.01.2008
@@ -4951,33 +6000,28 @@ Art. 22 al. 1
 29.01.2008
 29.01.2020
 29.01.2008
-21.03.2012
-16.06.1997
-21.03.2012
-05.09.2001
-05.09.2001
-05.09.2001
-05.09.2001
-05.09.2001
-05.09.2001
-05.09.2001
-09.12.2019
-09.12.2019
-09.12.2019
-09.12.2019
-09.12.2019
-05.09.2001
-29.01.2008
-01.02.2012
-21.03.2012
-21.03.2012
-29.01.2020
-07.06.2000
-07.06.2000
-21.03.2012
-21.03.2012
 
 Entrée en vigueur
+01.08.2013
+01.08.2008
+01.08.2017
+01.01.2022
+01.08.2013
+01.01.2022
+01.01.2003
+01.05.1998
+01.08.2013
+01.05.1998
+01.01.2022
+01.03.2020
+01.05.1998
+06.06.2002
+01.03.2020
+01.01.2022
+01.01.2022
+01.05.1998
+01.07.2002
+01.05.1998
 06.06.2002
 01.03.2020
 01.03.2020
@@ -4988,6 +6032,11 @@ Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2008
 01.08.2008
 01.08.2008
@@ -4997,81 +6046,76 @@ Entrée en vigueur
 01.08.2008
 01.03.2020
 01.08.2008
-01.08.2013
-01.01.1998
-01.08.2013
-01.08.2002
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2002
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.08.2002
-01.08.2008
-01.01.2013
-01.08.2013
-01.08.2013
-01.03.2020
-01.08.2001
-01.08.2001
-01.08.2013
-01.08.2013
 
 Modification
 
 Référence ROB
 
 modifié
-modifié
-modifié
-modifié
 introduit
-modifié
+abrogé
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-introduit
-introduit
 introduit
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+introduit
+introduit
 introduit
 introduit
 modifié
-abrogé
-abrogé
-titre modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 
+12-61
+08-7
+15-12
+21-102
+12-61
+21-102
+02-70
+97-137
+12-61
+97-137
+21-102
+20-015
+97-137
+01.08.2002
+20-015
+21-102
+21-102
+97-137
+01.08.2002
+97-137
 01.08.2002
 20-015
 20-015
@@ -5082,6 +6126,11 @@ modifié
 08-75
 08-75
 08-75
+21-102
+21-102
+21-102
+21-102
+21-102
 08-75
 08-75
 08-75
@@ -5091,33 +6140,8 @@ modifié
 08-75
 20-015
 08-75
-12-61
-97-137
-12-61
-02-22
-02-22 | 07-104
-02-22 | 07-104
-02-22 | 07-104
-02-22 | 07-104
-02-22 | 07-104
-02-22
-20-055
-20-055
-20-055
-20-055
-20-055
-02-22
-08-75
-12-47
-12-61
-12-61
-20-015
-00-137
-00-137
-12-61
-12-61
 
-55
+69
 
 432.210
 
@@ -5125,6 +6149,265 @@ Elément
 
 Décision
 
+Art. 16 al. 4
+Art. 16 al. 5
+Art. 16a
+Titre 3
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 1
+Art. 17 al. 1a
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 3, a
+Art. 17 al. 3, a
+Art. 17 al. 3, b
+Art. 17 al. 3, c
+Art. 17 al. 3, c
+Art. 17a
+Art. 17a
+Art. 17a al. 1
+Art. 17a al. 3
+Art. 17a al. 4
+Art. 17a al. 5
+Art. 18
+Art. 18 al. 2
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 19
+Art. 20
+Art. 20 al. 3
+Art. 20a
+Art. 20a
+Art. 20a al. 4
+Titre 4
+Art. 21
+Titre 4a
+Titre 4a.1
+Art. 21a
+Titre 4a.2
+Art. 21b
+Titre 4a.3
+Art. 21c
+Art. 21d
+Art. 21e
+Art. 21f
+Titre 4a.4
+
+21.03.2012
+16.06.1997
+21.03.2012
+05.09.2001
+10.06.2021
+05.09.2001
+10.06.2021
+10.06.2021
+10.06.2021
+05.09.2001
+05.09.2001
+10.06.2021
+05.09.2001
+05.09.2001
+10.06.2021
+05.09.2001
+09.12.2019
+09.12.2019
+09.12.2019
+09.12.2019
+09.12.2019
+10.06.2021
+05.09.2001
+29.01.2008
+01.02.2012
+10.06.2021
+10.06.2021
+21.03.2012
+21.03.2012
+10.06.2021
+29.01.2020
+07.06.2000
+07.06.2000
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+
+Entrée en vigueur
+01.08.2013
+01.01.1998
+01.08.2013
+01.08.2002
+01.01.2022
+01.01.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2008
+01.01.2008
+01.01.2022
+01.01.2008
+01.01.2008
+01.01.2022
+01.08.2002
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.01.2022
+01.08.2002
+01.08.2008
+01.01.2013
+01.01.2022
+01.01.2022
+01.08.2013
+01.08.2013
+01.01.2022
+01.03.2020
+01.08.2001
+01.08.2001
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+introduit
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+introduit
+abrogé
+modifié
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+12-61
+97-137
+12-61
+02-22
+21-102
+02-22 | 07-104
+21-102
+21-102
+21-102
+02-22 | 07-104
+02-22 | 07-104
+21-102
+02-22 | 07-104
+02-22 | 07-104
+21-102
+02-22
+20-055
+20-055
+20-055
+20-055
+20-055
+21-102
+02-22
+08-75
+12-47
+21-102
+21-102
+12-61
+12-61
+21-102
+20-015
+00-137
+00-137
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+
+432.210
+
+70
+
+Elément
+
+Décision
+
+Art. 21g
+Titre 4a.5
+Art. 21h
+Titre 4a.6
+Art. 21i
+Art. 21k
+Art. 21l
+Art. 21m
+Titre 4a.7
+Art. 21n
+Titre 4a.8
+Art. 21o
+Art. 21p
+Art. 21q
+Titre 4a.9
+Art. 21r
+Titre 4a.10
+Art. 21s
+Art. 21t
+Art. 22
+Art. 22 al. 1
 Art. 22 al. 2
 Art. 22 al. 2
 Art. 23
@@ -5139,12 +6422,209 @@ Art. 25 al. 1
 Art. 25 al. 2
 Art. 26 al. 1, c
 Art. 26 al. 3
+Art. 26 al. 3
+Art. 26 al. 3, a
+Art. 26 al. 3, b
 Art. 26 al. 4
 Art. 26 al. 4
 Art. 26 al. 4
 Art. 27 al. 2
 Art. 27 al. 2
 Art. 27 al. 3
+
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+21.03.2012
+21.03.2012
+05.09.2001
+21.03.2012
+05.09.2001
+29.01.2008
+21.03.2012
+29.01.2008
+21.03.2012
+21.03.2012
+29.01.2008
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+16.06.1997
+10.06.2021
+10.06.2021
+10.06.2021
+16.06.1997
+27.03.2007
+21.03.2012
+29.01.2008
+21.03.2012
+21.03.2012
+
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2013
+01.08.2013
+01.08.2002
+01.08.2013
+01.08.2002
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.1998
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.1998
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2013
+01.08.2013
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+12-61
+12-61
+02-22
+12-61
+02-22
+08-75
+12-61
+08-75
+12-61
+12-61
+08-75
+12-61
+12-61
+12-61
+12-61
+97-137
+21-102
+21-102
+21-102
+97-137
+08-7
+12-61
+08-75
+12-61
+12-61
+
+71
+
+432.210
+
+Elément
+
+Décision
+
 Art. 27 al. 4
 Art. 27 al. 5
 Art. 27 al. 6
@@ -5169,27 +6649,27 @@ Art. 30
 Art. 31 al. 2
 Art. 31 al. 3
 Art. 31 al. 5
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 32 al. 3
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33 al. 3
+Titre 7
+Titre 7
+Art. 34
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35
+Art. 35
+Art. 35 al. 1
+Art. 36
+Art. 36
+Art. 36 al. 1
 
-05.09.2001
-21.03.2012
-05.09.2001
-29.01.2008
-21.03.2012
-29.01.2008
-21.03.2012
-21.03.2012
-29.01.2008
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-16.06.1997
-16.06.1997
-27.03.2007
-21.03.2012
-29.01.2008
-21.03.2012
-21.03.2012
 21.03.2012
 29.01.2008
 29.01.2008
@@ -5214,28 +6694,28 @@ Art. 31 al. 5
 29.01.2008
 21.03.2012
 23.06.2004
+21.03.2012
+21.03.2012
+21.03.2012
+14.12.2004
+29.01.2008
+29.01.2008
+01.02.2012
+29.01.2008
+29.01.2008
+25.09.2005
+29.01.2008
+21.03.2012
+21.03.2012
+21.03.2012
+05.09.2001
+29.01.2008
+21.03.2012
+20.01.1993
+29.01.2008
+20.01.1993
 
 Entrée en vigueur
-01.08.2002
-01.08.2013
-01.08.2002
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.01.1998
-01.01.1998
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2013
-01.08.2013
 01.08.2013
 01.08.2008
 01.08.2008
@@ -5260,12 +6740,48 @@ Entrée en vigueur
 01.08.2008
 01.08.2013
 01.05.2005
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2007
+01.08.2008
+01.08.2008
+01.01.2013
+01.08.2008
+01.08.2013
+01.08.2007
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2002
+01.08.2008
+01.08.2013
+01.08.1994
+01.08.2008
+01.08.1994
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -5273,63 +6789,27 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 titre modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
 
-02-22
-12-61
-02-22
-08-75
-12-61
-08-75
-12-61
-12-61
-08-75
-12-61
-12-61
-12-61
-12-61
-97-137
-97-137
-08-7
-12-61
-08-75
-12-61
-12-61
 12-61
 08-75
 08-75
@@ -5354,35 +6834,35 @@ modifié
 08-75
 12-61
 05-14
+12-61
+12-61
+12-61
+06-129
+08-75
+08-75
+12-47
+08-75
+12-61
+07-53
+08-75
+12-61
+12-61
+12-61
+02-22
+08-75
+12-61
+94-47
+08-75
+94-47
 
 432.210
 
-56
+72
 
 Elément
 
 Décision
 
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 32 al. 3
-Art. 33 al. 1
-Art. 33 al. 2
-Art. 33 al. 3
-Art. 33 al. 3
-Titre 7
-Titre 7
-Art. 34
-Art. 34
-Art. 34 al. 1
-Art. 34 al. 2
-Art. 34 al. 3
-Art. 35
-Art. 35
-Art. 35 al. 1
-Art. 36
-Art. 36
-Art. 36 al. 1
 Art. 36 al. 1
 Art. 36 al. 1
 Art. 37
@@ -5407,200 +6887,6 @@ Art. 45
 Art. 45
 Art. 46
 Art. 46 al. 1
-
-21.03.2012
-21.03.2012
-21.03.2012
-14.12.2004
-29.01.2008
-29.01.2008
-01.02.2012
-29.01.2008
-29.01.2008
-25.09.2005
-29.01.2008
-21.03.2012
-21.03.2012
-21.03.2012
-05.09.2001
-29.01.2008
-21.03.2012
-20.01.1993
-29.01.2008
-20.01.1993
-29.01.2008
-21.03.2012
-20.01.1993
-20.01.1993
-20.01.1993
-20.01.1993
-20.01.1993
-20.01.1993
-29.01.2008
-20.01.1993
-29.01.2008
-23.06.2004
-29.01.2008
-20.01.1993
-05.09.2001
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-23.06.2004
-29.01.2008
-21.03.2012
-21.03.2012
-
-Entrée en vigueur
-01.08.2013
-01.08.2013
-01.08.2013
-01.01.2007
-01.08.2008
-01.08.2008
-01.01.2013
-01.08.2008
-01.08.2013
-01.08.2007
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2002
-01.08.2008
-01.08.2013
-01.08.1994
-01.08.2008
-01.08.1994
-01.08.2008
-01.08.2013
-01.08.1994
-01.08.1994
-01.08.1994
-01.08.1994
-01.08.1994
-01.08.1994
-01.08.2008
-01.08.1994
-01.08.2008
-01.05.2005
-01.08.2008
-01.08.1994
-01.08.2002
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.05.2005
-01.08.2008
-01.08.2013
-01.08.2013
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-titre modifié
-modifié
-
-12-61
-12-61
-12-61
-06-129
-08-75
-08-75
-12-47
-08-75
-12-61
-07-53
-08-75
-12-61
-12-61
-12-61
-02-22
-08-75
-12-61
-94-47
-08-75
-94-47
-08-75
-12-61
-94-47
-94-47
-94-47
-94-47
-94-47
-94-47
-08-75
-94-47
-08-75
-05-14
-08-75
-94-47
-02-22
-08-75
-08-75
-08-75
-08-75
-08-75
-05-14
-08-75
-12-61
-12-61
-
-57
-
-432.210
-
-Elément
-
-Décision
-
 Art. 46 al. 3
 Art. 46 al. 4
 Art. 46 al. 5
@@ -5621,6 +6907,200 @@ Art. 48 al. 2
 Art. 48 al. 2
 Art. 48 al. 2
 Art. 48 al. 3
+
+29.01.2008
+21.03.2012
+20.01.1993
+20.01.1993
+20.01.1993
+20.01.1993
+20.01.1993
+20.01.1993
+29.01.2008
+20.01.1993
+29.01.2008
+23.06.2004
+29.01.2008
+20.01.1993
+05.09.2001
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+23.06.2004
+29.01.2008
+21.03.2012
+21.03.2012
+21.03.2012
+27.03.2007
+10.06.2014
+21.03.2012
+29.01.2020
+01.02.2011
+20.01.1993
+05.09.2001
+21.03.2012
+01.02.2011
+16.06.1997
+29.01.2020
+21.03.2012
+29.01.2020
+29.01.2008
+29.01.2020
+16.06.1997
+05.09.2001
+29.01.2008
+05.09.2001
+
+Entrée en vigueur
+01.08.2008
+01.08.2013
+01.08.1994
+01.08.1994
+01.08.1994
+01.08.1994
+01.08.1994
+01.08.1994
+01.08.2008
+01.08.1994
+01.08.2008
+01.05.2005
+01.08.2008
+01.08.1994
+01.08.2002
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.05.2005
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2008
+01.08.2017
+01.08.2013
+01.03.2020
+01.01.2012
+01.08.1994
+01.08.2002
+01.08.2013
+01.08.2012
+01.01.1998
+01.03.2020
+01.08.2013
+01.03.2020
+01.08.2008
+01.03.2020
+01.01.1998
+01.01.2002
+01.08.2008
+01.01.2002
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+
+08-75
+12-61
+94-47
+94-47
+94-47
+94-47
+94-47
+94-47
+08-75
+94-47
+08-75
+05-14
+08-75
+94-47
+02-22
+08-75
+08-75
+08-75
+08-75
+08-75
+05-14
+08-75
+12-61
+12-61
+12-61
+08-7
+15-12
+12-61
+20-015
+11-105
+94-47
+02-22
+12-61
+11-105 | 12-11
+97-137
+20-015
+12-61
+20-015
+08-75
+20-015
+97-137
+02-22
+08-75
+02-22
+
+73
+
+432.210
+
+Elément
+
+Décision
+
 Art. 48 al. 5
 Art. 48 al. 5
 Art. 48a
@@ -5645,27 +7125,27 @@ Art. 49a1
 Art. 49a2
 Art. 49a2 al. 2, a
 Art. 49a2 al. 3
+Titre 9a
+Art. 49b
+Art. 49c
+Art. 49d
+Art. 49d al. 1
+Art. 49e
+Art. 49f
+Art. 49f al. 2
+Art. 49g
+Art. 49g al. 1
+Art. 49g al. 2, c
+Art. 49h
+Art. 49i
+Art. 49i al. 1
+Art. 49i al. 2
+Art. 49k
+Art. 49k al. 1
+Art. 49l
+Titre 10
+Titre 10.1
 
-21.03.2012
-27.03.2007
-10.06.2014
-21.03.2012
-29.01.2020
-01.02.2011
-20.01.1993
-05.09.2001
-21.03.2012
-01.02.2011
-16.06.1997
-29.01.2020
-21.03.2012
-29.01.2020
-29.01.2008
-29.01.2020
-16.06.1997
-05.09.2001
-29.01.2008
-05.09.2001
 29.01.2008
 07.03.2021
 21.03.2012
@@ -5690,28 +7170,28 @@ Art. 49a2 al. 3
 29.03.2018
 29.01.2020
 29.01.2020
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
+29.01.2008
+29.01.2008
+29.01.2020
+29.01.2008
+29.01.2020
+29.01.2020
+29.01.2008
+29.01.2008
+29.01.2020
+29.01.2020
+29.01.2008
+29.01.2020
+29.01.2008
+29.01.2008
+29.01.2008
 
 Entrée en vigueur
-01.08.2013
-01.08.2008
-01.08.2017
-01.08.2013
-01.03.2020
-01.01.2012
-01.08.1994
-01.08.2002
-01.08.2013
-01.08.2012
-01.01.1998
-01.03.2020
-01.08.2013
-01.03.2020
-01.08.2008
-01.03.2020
-01.01.1998
-01.01.2002
-01.08.2008
-01.01.2002
 01.08.2008
 01.07.2021
 01.08.2013
@@ -5736,32 +7216,32 @@ Entrée en vigueur
 01.01.2019
 01.03.2020
 01.03.2020
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2008
+01.03.2020
+01.03.2020
+01.08.2008
+01.08.2008
+01.03.2020
+01.03.2020
+01.08.2008
+01.03.2020
+01.08.2008
+01.08.2008
+01.08.2008
 
 Modification
 
 Référence ROB
 
 introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 abrogé
 introduit
 introduit
@@ -5782,30 +7262,30 @@ modifié
 modifié
 introduit
 introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
 introduit
 modifié
 modifié
 
-12-61
-08-7
-15-12
-12-61
-20-015
-11-105
-94-47
-02-22
-12-61
-11-105 | 12-11
-97-137
-20-015
-12-61
-20-015
-08-75
-20-015
-97-137
-02-22
-08-75
-02-22
 08-75
 21-044
 12-61
@@ -5830,39 +7310,43 @@ modifié
 18-064
 20-015
 20-015
+08-75
+08-75
+08-75
+08-75
+12-61
+08-75
+08-75
+20-015
+08-75
+20-015
+20-015
+08-75
+08-75
+20-015
+20-015
+08-75
+20-015
+08-75
+08-75
+08-75
 
 432.210
 
-58
+74
 
 Elément
 
 Décision
 
-Titre 9a
-Art. 49b
-Art. 49c
-Art. 49d
-Art. 49d al. 1
-Art. 49e
-Art. 49f
-Art. 49f al. 2
-Art. 49g
-Art. 49g al. 1
-Art. 49g al. 2, c
-Art. 49h
-Art. 49i
-Art. 49i al. 1
-Art. 49i al. 2
-Art. 49k
-Art. 49k al. 1
-Art. 49l
-Titre 10
-Titre 10.1
 Art. 50
 Art. 50
 Art. 50 al. 1
 Art. 50 al. 2
+Art. 50 al. 2
+Art. 50 al. 2, a
+Art. 50 al. 2, b
+Art. 50 al. 3
 Art. 51
 Art. 51 al. 1
 Art. 51 al. 1
@@ -5883,200 +7367,6 @@ Art. 52a
 Art. 53
 Art. 53 al. 1
 Art. 53 al. 1
-
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-29.01.2020
-29.01.2008
-29.01.2020
-29.01.2020
-29.01.2008
-29.01.2008
-29.01.2020
-29.01.2020
-29.01.2008
-29.01.2020
-29.01.2008
-29.01.2008
-29.01.2008
-23.06.2004
-29.01.2008
-21.03.2012
-21.03.2012
-29.01.2008
-23.06.2004
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-16.06.1997
-05.09.2001
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2020
-
-Entrée en vigueur
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.03.2020
-01.08.2008
-01.03.2020
-01.03.2020
-01.08.2008
-01.08.2008
-01.03.2020
-01.03.2020
-01.08.2008
-01.03.2020
-01.08.2008
-01.08.2008
-01.08.2008
-01.05.2005
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2008
-01.05.2005
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.01.1998
-01.08.2002
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.03.2020
-
-Modification
-
-Référence ROB
-
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-titre modifié
-introduit
-titre modifié
-modifié
-modifié
-
-08-75
-08-75
-08-75
-08-75
-12-61
-08-75
-08-75
-20-015
-08-75
-20-015
-20-015
-08-75
-08-75
-20-015
-20-015
-08-75
-20-015
-08-75
-08-75
-08-75
-05-14
-08-75
-12-61
-12-61
-08-75
-05-14
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-97-137
-02-22
-08-75
-08-75
-08-75
-08-75
-08-75
-20-015
-
-59
-
-432.210
-
-Elément
-
-Décision
-
 Art. 54
 Art. 54
 Art. 54 al. 1
@@ -6093,35 +7383,35 @@ Titre 11.2
 Art. 58
 Art. 58 al. 1
 Art. 58 al. 2
-Art. 58 al. 2
-Art. 58 al. 2
-Art. 58 al. 3
-Art. 58 al. 4
-Art. 58 al. 5
-Art. 58 al. 6
-Art. 58 al. 7
-Art. 58a
-Art. 59 al. 1
-Art. 60 al. 1
-Art. 60 al. 2
-Art. 60 al. 2
-Art. 60 al. 3
-Art. 60 al. 3, a, 2.
-Art. 60 al. 4
-Art. 60 al. 5
-Art. 60 al. 5
-Art. 61 al. 2
-Art. 61 al. 2
-Art. 61 al. 3
-Art. 61 al. 4
-Art. 61 al. 4
-Art. 61 al. 5
-Art. 61 al. 6
-Art. 61 al. 6
-Art. 61 al. 7
-Art. 61 al. 7, d
-Art. 61a
 
+23.06.2004
+29.01.2008
+21.03.2012
+21.03.2012
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+29.01.2008
+23.06.2004
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+16.06.1997
+05.09.2001
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2020
 29.01.2008
 21.03.2012
 29.01.2008
@@ -6138,36 +7428,36 @@ Art. 61a
 21.03.2012
 21.03.2012
 16.06.1997
-21.03.2012
-29.01.2020
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-21.03.2012
-05.09.2001
-05.09.2001
-21.03.2012
-05.09.2001
-21.03.2012
-05.09.2001
-05.09.2001
-29.01.2020
-27.03.2007
-21.03.2012
-05.09.2001
-05.09.2001
-25.09.2005
-05.09.2001
-05.09.2001
-21.03.2012
-05.09.2001
-21.03.2012
-16.06.1997
 
 Entrée en vigueur
+01.05.2005
+01.08.2008
+01.08.2013
+01.08.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2008
+01.05.2005
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.01.1998
+01.08.2002
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.03.2020
 01.08.2008
 01.08.2013
 01.08.2008
@@ -6184,39 +7474,39 @@ Entrée en vigueur
 01.08.2013
 01.08.2013
 01.01.1998
-01.08.2013
-01.03.2020
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.01.2002
-01.01.2002
-01.08.2013
-01.01.2002
-01.08.2013
-01.01.2002
-01.01.2002
-01.03.2020
-01.08.2008
-01.08.2013
-01.01.2002
-01.01.2002
-01.08.2007
-01.01.2002
-01.01.2002
-01.08.2013
-01.01.2002
-01.08.2013
-01.01.1998
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+introduit
+titre modifié
+modifié
+modifié
 titre modifié
 titre modifié
 modifié
@@ -6233,35 +7523,35 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-abrogé
-introduit
-abrogé
-introduit
 
+05-14
+08-75
+12-61
+12-61
+21-102
+21-102
+21-102
+21-102
+08-75
+05-14
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+97-137
+02-22
+08-75
+08-75
+08-75
+08-75
+08-75
+20-015
 08-75
 12-61
 08-75
@@ -6278,134 +7568,52 @@ introduit
 12-61
 12-61
 97-137
-12-61
-20-015
-12-61
-12-61
-12-61
-12-61
-12-61
-12-61
-12-61
-02-22
-02-22
-12-61
-02-22
-12-61
-02-22
-02-22
-20-015
-08-7
-12-61
-02-22
-02-22
-07-53
-02-22
-02-22
-12-61
-02-22
-12-61
-97-137
+
+75
 
 432.210
-
-60
 
 Elément
 
 Décision
 
-Modification
-
-Référence ROB
-
-11.06.2009
-25.09.2005
-11.06.2009
-21.03.2012
-21.03.2012
-16.06.1997
-05.09.2001
-21.03.2012
-29.01.2008
-21.03.2012
-29.01.2020
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2020
-29.01.2020
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2020
-29.01.2008
-29.01.2020
-21.03.2012
-21.03.2012
-
-Entrée en vigueur
-01.01.2011
-01.08.2007
-01.01.2011
-01.08.2013
-01.08.2013
-01.01.1998
-01.08.2002
-01.08.2013
-01.08.2008
-01.08.2013
-01.03.2020
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.03.2020
-01.03.2020
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.03.2020
-01.08.2008
-01.03.2020
-01.08.2013
-01.08.2013
-
+Art. 58 al. 2
+Art. 58 al. 2
+Art. 58 al. 3
+Art. 58 al. 4
+Art. 58 al. 5
+Art. 58 al. 6
+Art. 58 al. 7
+Art. 58a
+Art. 59 al. 1
+Art. 60 al. 1
+Art. 60 al. 2
+Art. 60 al. 2
+Art. 60 al. 3
+Art. 60 al. 3, a, 2.
+Art. 60 al. 3, a, 2.
+Art. 60 al. 4
+Art. 60 al. 5
+Art. 60 al. 5
+Art. 60a
+Art. 61
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 61 al. 2
+Art. 61 al. 2
+Art. 61 al. 3
+Art. 61 al. 3
+Art. 61 al. 4
+Art. 61 al. 4
+Art. 61 al. 4
+Art. 61 al. 5
+Art. 61 al. 5
+Art. 61 al. 6
+Art. 61 al. 6
+Art. 61 al. 7
+Art. 61 al. 7, a
+Art. 61 al. 7, d
+Art. 61a
 Art. 61a
 Art. 61a al. 1
 Art. 61a al. 1
@@ -6413,10 +7621,206 @@ Art. 62 al. 1
 Art. 62 al. 2
 Art. 62 al. 3
 Art. 62 al. 3
+
+21.03.2012
+29.01.2020
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+21.03.2012
+05.09.2001
+05.09.2001
+21.03.2012
+05.09.2001
+21.03.2012
+10.06.2021
+05.09.2001
+05.09.2001
+29.01.2020
+10.06.2021
+10.06.2021
+10.06.2021
+27.03.2007
+21.03.2012
+10.06.2021
+05.09.2001
+10.06.2021
+05.09.2001
+25.09.2005
+10.06.2021
+05.09.2001
+10.06.2021
+05.09.2001
+21.03.2012
+05.09.2001
+10.06.2021
+21.03.2012
+16.06.1997
+11.06.2009
+25.09.2005
+11.06.2009
+21.03.2012
+21.03.2012
+16.06.1997
+05.09.2001
+
+Entrée en vigueur
+01.08.2013
+01.03.2020
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2002
+01.01.2002
+01.08.2013
+01.01.2002
+01.08.2013
+01.01.2022
+01.01.2002
+01.01.2002
+01.03.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2008
+01.08.2013
+01.01.2022
+01.01.2002
+01.01.2022
+01.01.2002
+01.08.2007
+01.01.2022
+01.01.2002
+01.01.2022
+01.01.2002
+01.08.2013
+01.01.2002
+01.01.2022
+01.08.2013
+01.01.1998
+01.01.2011
+01.08.2007
+01.01.2011
+01.08.2013
+01.08.2013
+01.01.1998
+01.08.2002
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
+introduit
+modifié
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+
+12-61
+20-015
+12-61
+12-61
+12-61
+12-61
+12-61
+12-61
+12-61
+02-22
+02-22
+12-61
+02-22
+12-61
+21-102
+02-22
+02-22
+20-015
+21-102
+21-102
+21-102
+08-7
+12-61
+21-102
+02-22
+21-102
+02-22
+07-53
+21-102
+02-22
+21-102
+02-22
+12-61
+02-22
+21-102
+12-61
+97-137
+09-148
+07-53
+09-148
+12-61
+12-61
+97-137
+02-22
+
+432.210
+
+76
+
+Elément
+
+Décision
+
+Art. 62 al. 4
 Art. 64 al. 1
 Art. 65
 Art. 65 al. 1
 Art. 65 al. 1
+Art. 65 al. 2
 Art. 66
 Art. 66 al. 1
 Art. 66 al. 1, a
@@ -6425,10 +7829,18 @@ Art. 66 al. 1, b
 Art. 66 al. 1, c
 Art. 66 al. 1, d
 Art. 66 al. 1, d
+Art. 66 al. 1, d
 Art. 66 al. 1, e
+Art. 66 al. 1, e
+Art. 66 al. 1, f
+Art. 66 al. 1, g
 Art. 66 al. 2
 Art. 66a
 Art. 66a al. 1, a
+Art. 66a al. 1, c
+Art. 66a al. 1, d
+Art. 66a al. 1, e
+Art. 66a al. 1, f
 Art. 66b
 Art. 66b al. 1
 Art. 66b al. 4
@@ -6446,32 +7858,129 @@ Art. 67 al. 5
 Art. 67 al. 5
 Art. 67a
 Art. 67a al. 1
-Art. 69 al. 1
-Art. 69 al. 2
+Art. 67b
 
+10.06.2021
+21.03.2012
+29.01.2008
+21.03.2012
+29.01.2020
+10.06.2021
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
+10.06.2021
+29.01.2008
+10.06.2021
+10.06.2021
+10.06.2021
+29.01.2008
+29.01.2008
+21.03.2012
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+29.01.2008
+29.01.2020
+29.01.2020
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2020
+29.01.2008
+29.01.2020
+10.06.2021
+
+Entrée en vigueur
+01.01.2022
+01.08.2013
+01.08.2008
+01.08.2013
+01.03.2020
+01.01.2022
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
+01.01.2022
+01.08.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2008
+01.08.2008
+01.08.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2008
+01.03.2020
+01.03.2020
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2008
+01.03.2020
+01.01.2022
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
 titre modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
 introduit
 modifié
 introduit
 introduit
 introduit
 modifié
+modifié
+introduit
+modifié
+introduit
 introduit
 modifié
 introduit
 modifié
+modifié
+modifié
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -6489,26 +7998,14 @@ introduit
 modifié
 introduit
 modifié
-modifié
-modifié
+introduit
 
-14.12.2004
-
-01.01.2007
-
-modifié
-
-09-148
-07-53
-09-148
-12-61
-12-61
-97-137
-02-22
+21-102
 12-61
 08-75
 12-61
 20-015
+21-102
 08-75
 08-75
 08-75
@@ -6517,10 +8014,18 @@ modifié
 08-75
 08-75
 12-61
+21-102
 08-75
+21-102
+21-102
+21-102
 08-75
 08-75
 12-61
+21-102
+21-102
+21-102
+21-102
 08-75
 20-015
 20-015
@@ -6538,13 +8043,9 @@ modifié
 20-015
 08-75
 20-015
-12-61
-Kindergartenoder Schuljahres
-06-129
+21-102
 
-Art. 70 al. 1
-
-61
+77
 
 432.210
 
@@ -6552,6 +8053,194 @@ Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+21.03.2012
+21.03.2012
+
+Entrée en vigueur
+01.08.2013
+01.08.2013
+
+Art. 69 al. 1
+Art. 69 al. 2
+
+modifié
+modifié
+
+14.12.2004
+29.01.2008
+29.01.2008
+29.01.2020
+29.01.2008
+21.03.2012
+21.03.2012
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2020
+05.09.2001
+21.03.2012
+29.01.2008
+29.01.2008
+20.01.1993
+29.01.2008
+21.03.2012
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+16.06.1997
+05.09.2001
+29.01.2008
+01.02.2011
+21.03.2012
+29.03.2018
+09.12.2019
+29.01.2020
+10.06.2021
+20.01.1993
+20.01.1993
+20.01.1993
+20.01.1993
+25.09.2005
+05.09.2001
+05.09.2001
+
+01.01.2007
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.03.2020
+01.08.2002
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.1994
+01.08.2008
+01.08.2013
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.1998
+01.01.2002
+01.08.2008
+01.08.2012
+01.08.2013
+01.01.2019
+01.07.2020
+01.03.2020
+01.01.2022
+01.08.1994
+01.08.1994
+01.08.1994
+01.08.1994
+01.08.2007
+01.01.2002
+01.01.2002
+
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+
+12-61
+Kindergartenoder Schuljahres
+06-129
+08-75
+08-75
+20-015
+08-75
+12-61
+12-61
+08-75
+08-75
+08-75
+08-75
+08-75
+20-015
+02-22
+12-61
+08-75
+08-75
+94-47
+08-75
+12-61
+16-068
+16-068
+16-068
+16-068
+16-068
+97-137
+02-22
+08-75
+11-105 | 12-11
+12-61
+18-064
+20-055
+20-015
+21-102
+94-47
+94-47
+94-47
+94-47
+07-53
+02-22
+02-22
+
+Art. 70 al. 1
 Art. 70 al. 1
 Art. 71
 Art. 71 al. 1
@@ -6584,6 +8273,7 @@ Art. 74 al. 2
 Art. 74 al. 2
 Art. 74 al. 2
 Art. 74 al. 2
+Art. 74 al. 2
 Art. 75 al. 1, a
 Art. 75 al. 1, b
 Art. 75 al. 1, c
@@ -6591,141 +8281,65 @@ Art. 75 al. 1, e
 Art. 75 al. 1, e
 Titre T1
 Art. T1-1
+
+432.210
+
+78
+
+Elément
+
+Décision
+
 Titre T2
 Art. T2-1
 Titre T3
 Art. T3-1
+Titre T4
+Art. T4-1
+Art. T4-2
+Art. T4-3
+Art. T4-4
+Art. T4-5
+Art. T4-6
+Art. T4-7
 
 29.01.2008
 29.01.2008
-29.01.2020
-29.01.2008
 21.03.2012
 21.03.2012
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2020
-05.09.2001
-21.03.2012
-29.01.2008
-29.01.2008
-20.01.1993
-29.01.2008
-21.03.2012
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-16.06.1997
-05.09.2001
-29.01.2008
-01.02.2011
-21.03.2012
-29.03.2018
-09.12.2019
-29.01.2020
-20.01.1993
-20.01.1993
-20.01.1993
-20.01.1993
-25.09.2005
-05.09.2001
-05.09.2001
-29.01.2008
-29.01.2008
-21.03.2012
-21.03.2012
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
+10.06.2021
 
 Entrée en vigueur
 01.08.2008
 01.08.2008
-01.03.2020
-01.08.2008
 01.08.2013
 01.08.2013
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.03.2020
-01.08.2002
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.1994
-01.08.2008
-01.08.2013
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.1998
-01.01.2002
-01.08.2008
-01.08.2012
-01.08.2013
-01.01.2019
-01.07.2020
-01.03.2020
-01.08.1994
-01.08.1994
-01.08.1994
-01.08.1994
-01.08.2007
-01.01.2002
-01.01.2002
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -6735,44 +8349,13 @@ introduit
 
 08-75
 08-75
-20-015
-08-75
 12-61
 12-61
-08-75
-08-75
-08-75
-08-75
-08-75
-20-015
-02-22
-12-61
-08-75
-08-75
-94-47
-08-75
-12-61
-16-068
-16-068
-16-068
-16-068
-16-068
-97-137
-02-22
-08-75
-11-105 | 12-11
-12-61
-18-064
-20-055
-20-015
-94-47
-94-47
-94-47
-94-47
-07-53
-02-22
-02-22
-08-75
-08-75
-12-61
-12-61
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
+21-102
