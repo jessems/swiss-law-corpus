@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.010"
 title: "Schulverordnung"
 lang: "de"
-version: "2017-10-23"
-source: "https://www.lexfind.ch/tolv/2000/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/731"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Schulverordnung
 (SchV)
-vom 21. Juni 2004 (Stand 23. Oktober 2017)
+vom 21. Juni 2004 (Stand 1. Januar 2022)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 71 des Schulgesetzes vom 25. April 2004 (SchG), *
 beschliesst:
@@ -33,10 +33,10 @@ a)
 b)
 c)
 d)
-e)
+e) *
 f)
 g)
-h)
+h) *
 i)
 j)
 
@@ -44,10 +44,9 @@ Appenzell
 Brülisau
 Eggerstanden
 Gonten
-Haslen
 Meistersrüte
 Oberegg
-Schlatt
+Schlatt-Haslen
 Schwende
 Steinegg
 
@@ -1040,7 +1039,42 @@ aufgehoben
 
 -
 
+25.10.2021
+
+01.01.2022
+
+Art. 1 Abs. 1, e)
+
+geändert
+
+2021-37
+
 12
+
+411.010
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+25.10.2021
+
+01.01.2022
+
+Art. 1 Abs. 1, h)
+
+geändert
+
+2021-37
+
+13
 
 411.010
 
@@ -1096,6 +1130,26 @@ Art. 1
 geändert
 
 -
+
+Art. 1 Abs. 1, e)
+
+25.10.2021
+
+01.01.2022
+
+geändert
+
+2021-37
+
+Art. 1 Abs. 1, h)
+
+25.10.2021
+
+01.01.2022
+
+geändert
+
+2021-37
 
 Art. 2 Abs. 3
 
@@ -1347,6 +1401,21 @@ Titel geändert
 
 -
 
+14
+
+411.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 30
 
 23.10.2017
@@ -1357,4 +1426,4 @@ aufgehoben
 
 -
 
-13
+15
