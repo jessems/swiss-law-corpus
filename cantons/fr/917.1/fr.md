@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27329/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
 
 917.1
 Loi sur les améliorations foncières (LAF)
-du 30.05.1990 (version entrée en vigueur le 01.04.2019)
+du 30.05.1990 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr) et ses ordonnances
@@ -79,8 +79,8 @@ sont réservées.
 Art. 5
 Attributions – Services
 1
-Le Service de l'agriculture est le service chargé des améliorations foncières
-agricoles et viticoles et le Service des forêts et de la nature, celui à qui incombent les améliorations forestières.
+Grangeneuve est considéré comme le service chargé des améliorations foncières agricoles et viticoles et le Service des forêts et de la nature, celui à qui
+incombent les améliorations forestières.
 2
 Ils collaborent étroitement, lorsque les deux domaines sont touchés.
 3
@@ -179,9 +179,9 @@ Elle décide s'il y a lieu de verser une indemnité et en fixe le montant.
 Art. 14
 Coordination
 1
-Lors de l'élaboration de projets d'améliorations foncières, le Service de
-l'agriculture ou le Service des forêts et de la nature assure la coordination
-avec les services et les commissions cantonales que concernent ces projets.
+Lors de l'élaboration de projets d'améliorations foncières, Grangeneuve ou
+le Service des forêts et de la nature assure la coordination avec les services et
+les commissions cantonales que concernent ces projets.
 2
 …
 Art. 15
@@ -348,7 +348,6 @@ Assemblée constitutive – Décision de constitution et réalisation
 du projet
 1
 L'assemblée décide de la constitution du syndicat et de la réalisation du projet à la majorité des propriétaires ou des surfaces de terrain.
-
 7
 
 917.1
@@ -1614,9 +1613,9 @@ Est considéré notamment comme amélioration alpestre l'aménagement de
 chemins qui permettent une meilleure exploitation des alpages et des forêts
 en montagne.
 2
-Les chemins alpestres sont aménagés sous la surveillance du Service de
-l'agriculture ou du Service des forêts et de la nature, selon qu'ils desservent
-de manière prépondérante des alpages ou des forêts.
+Les chemins alpestres sont aménagés sous la surveillance de Grangeneuve
+ou du Service des forêts et de la nature, selon qu'ils desservent de manière
+prépondérante des alpages ou des forêts.
 Art. 153 Projet
 1
 Le maître de l'ouvrage fait établir le projet d'entente avec le service compétent.
@@ -1786,7 +1785,6 @@ a) Principe
 Tant que le syndicat demeure constitué, les frais d'entretien des ouvrages ne
 passant pas au domaine public communal sont répartis selon un tableau établi
 par la commission de classification.
-
 37
 
 917.1
@@ -1985,7 +1983,7 @@ Le Conseil d'Etat fixe les autres conditions d'octroi et les taux maximaux
 des subventions.
 Art. 193 Procédure
 1
-La demande de subvention est adressée au Service de l'agriculture.
+La demande de subvention est adressée à Grangeneuve.
 2
 La subvention est décidée par la Direction. Celle-ci peut déléguer cette
 tâche pour les aides de moindre importance.
@@ -1993,12 +1991,13 @@ tâche pour les aides de moindre importance.
 Les ouvrages entrepris avant la décision de la Direction ne peuvent être subventionnés que s'ils ont été autorisés par le service compétent.
 Art. 194 Versement
 1
-La subvention est versée après la reconnaissance des travaux et la vérification du décompte final par le Service de l'agriculture.
+La subvention est versée après la reconnaissance des travaux et la vérification du décompte final par Grangeneuve.
 2
 Des acomptes peuvent être versés selon l'avancement des travaux.
 Art. 195 Mention
 1
-En principe, le Service de l'agriculture requiert une mention au registre foncier ou la modification d'une mention existante.
+En principe, Grangeneuve requiert une mention au registre foncier ou la
+modification d'une mention existante.
 2
 La mention peut être, au besoin, remplacée par une déclaration de garantie.
 Art. 196 Remboursement
@@ -2143,13 +2142,14 @@ Autres voies de droit
 
 Art. 208 Principe
 1
-Les décisions qui ne peuvent pas faire l'objet d'une opposition (art.197) ou
-d'un recours à la Commission (art. 203) peuvent être attaquées conformément
-au code de procédure et de juridiction administrative.
+Les décisions qui ne peuvent pas faire l'objet d'une opposition (art. 197) ou
+d'un recours à la Commission (art. 203) sont sujettes à recours auprès de la
+Direction.
 2
-Sont en particulier susceptibles d'un recours au Tribunal cantonal, dans les
-trente jours suivant l'assemblée, les décisions de l'assemblée constitutive et de
-l'assemblée générale d'un syndicat.
+Sont susceptibles d'un recours au Tribunal cantonal, dans les trente jours
+suivant l'assemblée, les décisions de l'assemblée constitutive et de l'assemblée générale d'un syndicat.
+3
+Pour le surplus, la procédure est réglée par code de procédure et de juridiction administrative.
 Art. 209 Cas particuliers
 1
 …
@@ -2250,8 +2250,8 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 Il fixe la date de son entrée en vigueur. 2)
 
 Approbation
-La modification du 08.09.2011 a été approuvée par le Département fédéral
-de justice et police le 21.12.2011.
+La modification du 08.09.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 2)
 
@@ -2318,6 +2318,7 @@ Elément touché
 14.11.2002
 
 Acte
+Art. 212-222
 Art. 3
 Art. 59
 Art. 78
@@ -2344,7 +2345,6 @@ Art. 209
 Art. 210
 Art. 211
 Section 6.4
-Art. 212-222
 Art. 188
 Art. 190
 Art. 160
@@ -2370,32 +2370,32 @@ Art. 14
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2475,33 +2475,33 @@ vigueur
 
 Source (ROF depuis 2002)
 BL/AGS 1990 f 241 / d 242
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
 BL/AGS 1990 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
 BL/AGS 1993 f 449 / d 452
 BL/AGS 1993 f 449 / d 452
 BL/AGS 1994 f 58 / d 59
@@ -2814,6 +2814,16 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Art. 198
 Art. 190
@@ -2824,6 +2834,16 @@ Art. 138 al. 1
 Art. 140 al. 1
 Art. 145 al. 1
 Art. 152 al. 2
+Art. 5 al. 1
+Art. 5 al. 3
+Art. 14 al. 1
+Art. 152 al. 2
+Art. 193 al. 1
+Art. 194 al. 1
+Art. 195 al. 1
+Art. 208 al. 1
+Art. 208 al. 2
+Art. 208 al. 3
 
 Type de
 modification
@@ -2836,6 +2856,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -2848,6 +2878,16 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -2863,6 +2903,8 @@ vigueur
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
+01.01.2022
 01.03.2007
 01.01.2003
 01.01.2003
@@ -2870,23 +2912,11 @@ vigueur
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 01.01.1997
 01.01.1997
 01.01.1997
 01.03.2007
-01.01.2003
-01.01.2003
-01.02.2004
-01.01.2003
-01.04.2019
-01.01.1992
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2011
-01.01.2003
-01.01.1992
 
 Source (ROF depuis 2002)
 
@@ -2899,6 +2929,16 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
 
 Tableau des modifications – Par article
 Elément touché
@@ -2912,6 +2952,8 @@ Art. 4
 Art. 5
 Art. 5
 Art. 5 al. 1
+Art. 5 al. 1
+Art. 5 al. 3
 Art. 6
 Art. 7
 Art. 13
@@ -2919,23 +2961,11 @@ Art. 14
 Art. 14
 Art. 14
 Art. 14 al. 1
+Art. 14 al. 1
 Art. 16
 Art. 18a
 Art. 18b
 Art. 18b
-Art. 19
-Art. 21
-Art. 51
-Art. 54
-Art. 54 al. 4
-Art. 59
-Art. 67
-Art. 67
-Art. 69
-Art. 69
-Art. 70
-Art. 75
-Art. 78
 
 Type de
 modification
@@ -2957,21 +2987,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
 modifié
 
 Adoption
@@ -2985,6 +3005,8 @@ Adoption
 14.11.2002
 03.10.2006
 02.04.2019
+05.11.2021
+05.11.2021
 03.10.2006
 14.11.2002
 14.11.2002
@@ -2992,23 +3014,11 @@ Adoption
 14.11.2002
 03.10.2006
 02.04.2019
+05.11.2021
 12.11.1996
 12.11.1996
 12.11.1996
 03.10.2006
-14.11.2002
-14.11.2002
-07.11.2003
-14.11.2002
-02.04.2019
-25.09.1991
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-31.05.2010
-14.11.2002
-25.09.1991
 
 50
 
@@ -3022,6 +3032,8 @@ BL/AGS 1991 f 448 / d 455
 2002_120
 2006_111
 2019_023
+2021_144
+2021_144
 2006_111
 2002_120
 2002_120
@@ -3029,28 +3041,29 @@ BL/AGS 1996 f 562 / d 567
 2002_120
 2006_111
 2019_023
+2021_144
 BL/AGS 1996 f 562 / d 567
 BL/AGS 1996 f 562 / d 567
 BL/AGS 1996 f 562 / d 567
 2006_111
-2002_120
-2002_120
-2003_161
-2002_120
-2019_023
-BL/AGS 1991 f 448 / d 455
-2011_107
-2012_016
-2011_107
-2012_016
-2010_066
-2002_120
-BL/AGS 1991 f 448 / d 455
 
 917.1
 
 Améliorations foncières – L
 Elément touché
+Art. 19
+Art. 21
+Art. 51
+Art. 54
+Art. 54 al. 4
+Art. 59
+Art. 67
+Art. 67
+Art. 69
+Art. 69
+Art. 70
+Art. 75
+Art. 78
 Art. 80
 Art. 84
 Art. 115
@@ -3066,6 +3079,7 @@ Art. 148
 Art. 149
 Art. 152
 Art. 152
+Art. 152 al. 2
 Art. 152 al. 2
 Art. 155
 Art. 160
@@ -3086,22 +3100,8 @@ Art. 190
 Art. 190
 Art. 193
 Art. 193
+Art. 193 al. 1
 Art. 194
-Art. 195
-Section 6
-Section 6.1
-Art. 197
-Art. 197
-Art. 198
-Art. 198
-Art. 198
-Art. 199
-Art. 200
-Art. 201
-Art. 202
-Art. 202a
-Section 6.2
-Art. 203
 
 Type de
 modification
@@ -3115,6 +3115,20 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3140,24 +3154,23 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 
 Adoption
+14.11.2002
+14.11.2002
+07.11.2003
+14.11.2002
+02.04.2019
+25.09.1991
+08.09.2011
+10.02.2012
+08.09.2011
+10.02.2012
+31.05.2010
+14.11.2002
+25.09.1991
 25.09.1991
 07.11.2003
 25.09.1991
@@ -3174,6 +3187,7 @@ Adoption
 14.11.2002
 03.10.2006
 02.04.2019
+05.11.2021
 07.11.2003
 11.01.1994
 11.01.1994
@@ -3193,27 +3207,26 @@ Adoption
 15.03.2016
 14.11.2002
 03.10.2006
+05.11.2021
 03.10.2006
-03.10.2006
-25.09.1991
-25.09.1991
-25.09.1991
-14.11.2002
-25.09.1991
-14.11.2002
-12.09.2012
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
-25.09.1991
 
 51
 
 Entrée en
 vigueur
+01.01.2003
+01.01.2003
+01.02.2004
+01.01.2003
+01.04.2019
+01.01.1992
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2011
+01.01.2003
+01.01.1992
 01.01.1992
 01.02.2004
 01.01.1992
@@ -3230,6 +3243,7 @@ vigueur
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 01.02.2004
 01.01.1994
 01.01.1994
@@ -3249,24 +3263,23 @@ vigueur
 01.01.2018
 01.01.2003
 01.03.2007
+01.01.2022
 01.03.2007
-01.03.2007
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.2003
-01.01.1992
-01.01.2003
-01.01.2014
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
-01.01.1992
 
 Source (ROF depuis 2002)
+2002_120
+2002_120
+2003_161
+2002_120
+2019_023
+BL/AGS 1991 f 448 / d 455
+2011_107
+2012_016
+2011_107
+2012_016
+2010_066
+2002_120
+BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2003_161
 BL/AGS 1991 f 448 / d 455
@@ -3283,6 +3296,7 @@ BL/AGS 1991 f 448 / d 455
 2002_120
 2006_111
 2019_023
+2021_144
 2003_161
 BL/AGS 1994 f 58 / d 59
 BL/AGS 1994 f 58 / d 59
@@ -3302,27 +3316,30 @@ BL/AGS 1993 f 449 / d 452
 2016_050
 2002_120
 2006_111
+2021_144
 2006_111
-2006_111
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2002_120
-BL/AGS 1991 f 448 / d 455
-2002_120
-2012_084
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1996 f 562 / d 567
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
 
 917.1
 
 Améliorations foncières – L
 Elément touché
+Art. 194 al. 1
+Art. 195
+Art. 195 al. 1
+Section 6
+Section 6.1
+Art. 197
+Art. 197
+Art. 198
+Art. 198
+Art. 198
+Art. 199
+Art. 200
+Art. 201
+Art. 202
+Art. 202a
+Section 6.2
+Art. 203
 Art. 203
 Art. 204
 Art. 204
@@ -3339,6 +3356,9 @@ Art. 207a
 Section 6.3
 Art. 208
 Art. 208
+Art. 208 al. 1
+Art. 208 al. 2
+Art. 208 al. 3
 Art. 209
 Art. 209
 Art. 209
@@ -3359,6 +3379,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -3371,11 +3396,43 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 abrogé
 
 Adoption
+05.11.2021
+03.10.2006
+05.11.2021
+25.09.1991
+25.09.1991
+25.09.1991
+14.11.2002
+25.09.1991
+14.11.2002
+12.09.2012
+25.09.1991
+25.09.1991
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
+25.09.1991
 12.11.1996
 25.09.1991
 17.09.1998
@@ -3392,6 +3449,9 @@ Adoption
 25.09.1991
 25.09.1991
 08.01.2008
+05.11.2021
+05.11.2021
+05.11.2021
 25.09.1991
 12.11.1996
 17.09.1998
@@ -3405,6 +3465,23 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2022
+01.03.2007
+01.01.2022
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.2003
+01.01.1992
+01.01.2003
+01.01.2014
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
+01.01.1992
 01.01.1997
 01.01.1992
 01.01.1999
@@ -3421,6 +3498,9 @@ vigueur
 01.01.1992
 01.01.1992
 01.01.2008
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.1992
 01.01.1997
 01.01.1999
@@ -3431,6 +3511,23 @@ vigueur
 01.01.1992
 
 Source (ROF depuis 2002)
+2021_144
+2006_111
+2021_144
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2002_120
+BL/AGS 1991 f 448 / d 455
+2002_120
+2012_084
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1996 f 562 / d 567
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
 BL/AGS 1996 f 562 / d 567
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 462 / d 469
@@ -3447,6 +3544,9 @@ BL/AGS 1998 f 462 / d 469
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2008_001
+2021_144
+2021_144
+2021_144
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1996 f 562 / d 567
 BL/AGS 1998 f 462 / d 469

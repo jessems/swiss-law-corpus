@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27329/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
 
 917.1
 Gesetz über die Bodenverbesserungen (BVG)
-vom 30.05.1990 (Fassung in Kraft getreten am 01.04.2019)
+vom 30.05.1990 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
@@ -78,14 +78,12 @@ Die durch die Spezialgesetzgebung andern Direktionen zugewiesenen Kompetenzen bl
 Art. 5
 Zuständigkeit – Ämter
 1
-Das Amt für Landwirtschaft ist zuständig für die landwirtschaftlichen und
-rebbaulichen Bodenverbesserungen, das Amt für Wald und Natur für die
-forstwirtschaftlichen Bodenverbesserungen.
+Grangeneuve wird als für die landwirtschaftlichen und rebbaulichen Bodenverbesserungen zuständig betrachtet, das Amt für Wald und Natur ist für die
+forstwirtschaftlichen Bodenverbesserungen zuständig.
 2
 Sind beide Bereiche betroffen, so arbeiten beide Ämter eng zusammen.
 3
-Das Meliorationsamt und das Forstamt haben, jedes in seinem Bereich, die
-folgenden Aufgaben:
+Beide Ämter haben in ihrem jeweiligen Bereich die folgenden Aufgaben:
 a) sie wachen darüber, dass die verschiedenen beabsichtigten Operationen
 gesetzeskonform erfolgen;
 b) sie beraten und erlassen die dazu notwendigen Anordnungen und Weisungen;
@@ -181,9 +179,9 @@ fest.
 Art. 14
 Koordination
 1
-Bei der Ausarbeitung von Bodenverbesserungsprojekten stellt das Amt für
-Landwirtschaft oder das Amt für Wald und Natur die Koordination mit den
-von den Projekten betroffenen Diensten und kantonalen Kommissionen sicher.
+Bei der Ausarbeitung von Bodenverbesserungsprojekten stellt Grangeneuve
+oder das Amt für Wald und Natur die Koordination mit den von den
+Projekten betroffenen Diensten und kantonalen Kommissionen sicher.
 2
 …
 Art. 15
@@ -1630,9 +1628,9 @@ Art. 152 Alpwege
 1
 Als Alpverbesserung gilt namentlich die Anlage von Wegen, die eine bessere Bewirtschaftung der Alpweiden und der Bergwälder gestatten.
 2
-Die Alpwege werden unter der Aufsicht des Amts für Landwirtschaft oder
-des Amtes für Wald und Natur angelegt, je nachdem, ob sie vorwiegend die
-Alpweiden oder die Bergwälder erschliessen.
+Die Alpwege werden unter der Aufsicht von Grangeneuve oder des Amtes
+für Wald und Natur angelegt, je nachdem, ob sie vorwiegend die Alpweiden
+oder die Bergwälder erschliessen.
 Art. 153 Projekt
 1
 Der Bauherr erstellt das Projekt im Einvernehmen mit dem zuständigen
@@ -1966,7 +1964,6 @@ b) die Gewährung von Beiträgen an landwirtschaftliche Bodenverbesserungen von 
 nach Massgabe der Unternehmensart und der finanziellen Lage des Gesuchstellers oder der Klassifikation, wenn es sich um eine Gemeinde
 handelt;
 c) die Unterstützung von freiwilligen landwirtschaftlichen Flurbereinigungen;
-
 42
 
 917.1
@@ -1992,8 +1989,7 @@ Der Staatsrat bestimmt die übrigen Gewährungsbedingungen und die
 Höchstsätze der Beiträge.
 Art. 193 Verfahren
 1
-Das Gesuch um Beitragsgewährung ist an das Amt für Landwirtschaft zu
-senden.
+Das Gesuch um Beitragsgewährung ist an Grangeneuve zu senden.
 2
 Über die Gewährung des Beitrages entscheidet die Direktion. Für weniger
 bedeutende Hilfen kann sie diese Aufgabe delegieren.
@@ -2002,13 +1998,13 @@ Für Werke, die vor dem Entscheid der Direktion begonnen wurden, können
 nur dann Beiträge gewährt werden, wenn dazu vom zuständigen Amt eine Ermächtigung vorlag.
 Art. 194 Überweisung
 1
-Der Beitrag wird nach der Werkabnahme und nach der Prüfung der Schlussabrechnung durch das Amt für Landwirtschaft überwiesen.
+Der Beitrag wird nach der Werkabnahme und nach der Prüfung der Schlussabrechnung von Grangeneuve überwiesen.
 2
 Anzahlungen können gemäss dem jeweiligen Stand der Arbeiten überwiesen werden.
 Art. 195 Anmerkung
 1
-In der Regel verlangt das Amt für Landwirtschaft eine Anmerkung im
-Grundbuch oder die Änderung einer bestehenden Anmerkung.
+In der Regel verlangt Grangeneuve eine Anmerkung im Grundbuch oder die
+Änderung einer bestehenden Anmerkung.
 2
 Gegebenenfalls kann die Anmerkung durch eine Garantieerklärung ersetzt
 werden.
@@ -2149,8 +2145,8 @@ Andere Rechtsmittel
 Art. 208 Grundsatz
 1
 Entscheide, gegen die nicht Einsprache (Art. 197) oder Beschwerde an die
-Kommission (Art. 203) erhoben werden kann, sind mit Beschwerde gemäss
-dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
+Kommission (Art. 203) erhoben werden kann, können bei der Direktion
+angefochten werden.
 
 46
 
@@ -2158,8 +2154,11 @@ dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
 
 Bodenverbesserungen – G
 
-Insbesondere kann gegen Beschlüsse der Gründungsversammlung und der
-Generalversammlung einer Körperschaft innert dreissig Tagen seit der Versammlung beim Kantonsgericht Beschwerde geführt werden.
+Gegen Beschlüsse der Gründungsversammlung und der Generalversammlung einer Körperschaft kann innert dreissig Tagen seit der Versammlung
+beim Kantonsgericht Beschwerde geführt werden.
+3
+Im Übrigen wird das Verfahren im Gesetz über die Verwaltungsrechtspflege
+geregelt.
 2
 
 Art. 209 Sonderfälle
@@ -2325,6 +2324,7 @@ Beschluss
 
 Berührtes Element
 Erlass
+Art. 212-222
 Art. 3
 Art. 59
 Art. 78
@@ -2351,7 +2351,6 @@ Art. 209
 Art. 210
 Art. 211
 Abschnitt 6.4
-Art. 212-222
 Art. 188
 Art. 190
 Art. 160
@@ -2377,32 +2376,32 @@ Art. 19
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2483,33 +2482,33 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 241 / d 242
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
 BL/AGS 1990 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
 BL/AGS 1993 f 449 / d 452
 BL/AGS 1993 f 449 / d 452
 BL/AGS 1994 f 58 / d 59
@@ -2819,6 +2818,16 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
+05.11.2021
 
 Berührtes Element
 Art. 5 Abs. 1
@@ -2828,6 +2837,16 @@ Art. 138 Abs. 1
 Art. 140 Abs. 1
 Art. 145 Abs. 1
 Art. 152 Abs. 2
+Art. 5 Abs. 1
+Art. 5 Abs. 3
+Art. 14 Abs. 1
+Art. 152 Abs. 2
+Art. 193 Abs. 1
+Art. 194 Abs. 1
+Art. 195 Abs. 1
+Art. 208 Abs. 1
+Art. 208 Abs. 2
+Art. 208 Abs. 3
 
 Änderungstyp
 geändert
@@ -2837,6 +2856,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.04.2019
@@ -2846,6 +2875,16 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2019_023
@@ -2855,6 +2894,16 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
+2021_144
 
 Inkrafttreten
 01.01.1991
@@ -2867,6 +2916,8 @@ Inkrafttreten
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
+01.01.2022
 01.03.2007
 01.01.2003
 01.01.2003
@@ -2874,6 +2925,7 @@ Inkrafttreten
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 01.01.1997
 01.01.1997
 01.01.1997
@@ -2882,19 +2934,6 @@ Inkrafttreten
 01.01.2003
 01.02.2004
 01.01.2003
-01.04.2019
-01.01.1992
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2011
-01.01.2003
-01.01.1992
-01.01.1992
-01.02.2004
-01.01.1992
-01.02.2004
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 241 / d 242
@@ -2907,6 +2946,8 @@ BL/AGS 1991 f 448 / d 455
 2002_120
 2006_111
 2019_023
+2021_144
+2021_144
 2006_111
 2002_120
 2002_120
@@ -2914,6 +2955,7 @@ BL/AGS 1996 f 562 / d 567
 2002_120
 2006_111
 2019_023
+2021_144
 BL/AGS 1996 f 562 / d 567
 BL/AGS 1996 f 562 / d 567
 BL/AGS 1996 f 562 / d 567
@@ -2922,19 +2964,6 @@ BL/AGS 1996 f 562 / d 567
 2002_120
 2003_161
 2002_120
-2019_023
-BL/AGS 1991 f 448 / d 455
-2011_107
-2012_016
-2011_107
-2012_016
-2010_066
-2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2003_161
-BL/AGS 1991 f 448 / d 455
-2003_161
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2948,12 +2977,15 @@ Art. 4
 Art. 5
 Art. 5
 Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 3
 Art. 6
 Art. 7
 Art. 13
 Art. 14
 Art. 14
 Art. 14
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 16
 Art. 18a
@@ -2963,19 +2995,6 @@ Art. 19
 Art. 21
 Art. 51
 Art. 54
-Art. 54 Abs. 4
-Art. 59
-Art. 67
-Art. 67
-Art. 69
-Art. 69
-Art. 70
-Art. 75
-Art. 78
-Art. 80
-Art. 84
-Art. 115
-Art. 135
 
 Änderungstyp
 Grunderlass
@@ -2996,21 +3015,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -3028,6 +3037,8 @@ Beschluss
 14.11.2002
 03.10.2006
 02.04.2019
+05.11.2021
+05.11.2021
 03.10.2006
 14.11.2002
 14.11.2002
@@ -3035,6 +3046,7 @@ Beschluss
 14.11.2002
 03.10.2006
 02.04.2019
+05.11.2021
 12.11.1996
 12.11.1996
 12.11.1996
@@ -3043,19 +3055,6 @@ Beschluss
 14.11.2002
 07.11.2003
 14.11.2002
-02.04.2019
-25.09.1991
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-31.05.2010
-14.11.2002
-25.09.1991
-25.09.1991
-07.11.2003
-25.09.1991
-07.11.2003
 
 52
 
@@ -3063,6 +3062,19 @@ Beschluss
 
 Bodenverbesserungen – G
 Berührtes Element
+Art. 54 Abs. 4
+Art. 59
+Art. 67
+Art. 67
+Art. 69
+Art. 69
+Art. 70
+Art. 75
+Art. 78
+Art. 80
+Art. 84
+Art. 115
+Art. 135
 Art. 138
 Art. 138 Abs. 1
 Art. 140
@@ -3074,6 +3086,7 @@ Art. 148
 Art. 149
 Art. 152
 Art. 152
+Art. 152 Abs. 2
 Art. 152 Abs. 2
 Art. 155
 Art. 160
@@ -3094,27 +3107,13 @@ Art. 190
 Art. 190
 Art. 193
 Art. 193
+Art. 193 Abs. 1
 Art. 194
+Art. 194 Abs. 1
 Art. 195
+Art. 195 Abs. 1
 Abschnitt 6
 Abschnitt 6.1
-Art. 197
-Art. 197
-Art. 198
-Art. 198
-Art. 198
-Art. 199
-Art. 200
-Art. 201
-Art. 202
-Art. 202a
-Abschnitt 6.2
-Art. 203
-Art. 203
-Art. 204
-Art. 204
-Art. 204
-Art. 205
 
 Änderungstyp
 geändert
@@ -3123,6 +3122,20 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3148,20 +3161,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -3171,6 +3170,19 @@ geändert
 geändert
 
 Beschluss
+02.04.2019
+25.09.1991
+08.09.2011
+10.02.2012
+08.09.2011
+10.02.2012
+31.05.2010
+14.11.2002
+25.09.1991
+25.09.1991
+07.11.2003
+25.09.1991
+07.11.2003
 14.11.2002
 02.04.2019
 14.11.2002
@@ -3183,6 +3195,7 @@ Beschluss
 14.11.2002
 03.10.2006
 02.04.2019
+05.11.2021
 07.11.2003
 11.01.1994
 11.01.1994
@@ -3202,31 +3215,30 @@ Beschluss
 15.03.2016
 14.11.2002
 03.10.2006
+05.11.2021
 03.10.2006
+05.11.2021
 03.10.2006
+05.11.2021
 25.09.1991
-25.09.1991
-25.09.1991
-14.11.2002
-25.09.1991
-14.11.2002
-12.09.2012
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
-25.09.1991
-12.11.1996
-25.09.1991
-17.09.1998
-11.05.2007
 25.09.1991
 
 53
 
 Inkrafttreten
+01.04.2019
+01.01.1992
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2011
+01.01.2003
+01.01.1992
+01.01.1992
+01.02.2004
+01.01.1992
+01.02.2004
 01.01.2003
 01.04.2019
 01.01.2003
@@ -3239,6 +3251,7 @@ Inkrafttreten
 01.01.2003
 01.03.2007
 01.04.2019
+01.01.2022
 01.02.2004
 01.01.1994
 01.01.1994
@@ -3258,29 +3271,28 @@ Inkrafttreten
 01.01.2018
 01.01.2003
 01.03.2007
+01.01.2022
 01.03.2007
+01.01.2022
 01.03.2007
+01.01.2022
 01.01.1992
-01.01.1992
-01.01.1992
-01.01.2003
-01.01.1992
-01.01.2003
-01.01.2014
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
-01.01.1992
-01.01.1997
-01.01.1992
-01.01.1999
-01.01.2008
 01.01.1992
 
 Quelle (ASF seit 2002)
+2019_023
+BL/AGS 1991 f 448 / d 455
+2011_107
+2012_016
+2011_107
+2012_016
+2010_066
+2002_120
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2003_161
+BL/AGS 1991 f 448 / d 455
+2003_161
 2002_120
 2019_023
 2002_120
@@ -3293,6 +3305,7 @@ Quelle (ASF seit 2002)
 2002_120
 2006_111
 2019_023
+2021_144
 2003_161
 BL/AGS 1994 f 58 / d 59
 BL/AGS 1994 f 58 / d 59
@@ -3312,10 +3325,184 @@ BL/AGS 1993 f 449 / d 452
 2016_050
 2002_120
 2006_111
+2021_144
 2006_111
+2021_144
 2006_111
+2021_144
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
+
+917.1
+
+Bodenverbesserungen – G
+Berührtes Element
+Art. 197
+Art. 197
+Art. 198
+Art. 198
+Art. 198
+Art. 199
+Art. 200
+Art. 201
+Art. 202
+Art. 202a
+Abschnitt 6.2
+Art. 203
+Art. 203
+Art. 204
+Art. 204
+Art. 204
+Art. 205
+Art. 205
+Art. 205
+Art. 206
+Art. 207
+Art. 207a
+Art. 207a
+Art. 207a
+Art. 207a
+Abschnitt 6.3
+Art. 208
+Art. 208
+Art. 208 Abs. 1
+Art. 208 Abs. 2
+Art. 208 Abs. 3
+Art. 209
+Art. 209
+Art. 209
+Art. 209
+Art. 210
+Art. 211
+Abschnitt 6.4
+Art. 212-222
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+Beschluss
+25.09.1991
+14.11.2002
+25.09.1991
+14.11.2002
+12.09.2012
+25.09.1991
+25.09.1991
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
+25.09.1991
+12.11.1996
+25.09.1991
+17.09.1998
+11.05.2007
+25.09.1991
+14.11.2002
+11.05.2007
+25.09.1991
+25.09.1991
+17.09.1998
+08.01.2008
+09.09.2009
+31.05.2010
+25.09.1991
+25.09.1991
+08.01.2008
+05.11.2021
+05.11.2021
+05.11.2021
+25.09.1991
+12.11.1996
+17.09.1998
+08.01.2008
+25.09.1991
+25.09.1991
+25.09.1991
+25.09.1991
+
+54
+
+Inkrafttreten
+01.01.1992
+01.01.2003
+01.01.1992
+01.01.2003
+01.01.2014
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
+01.01.1992
+01.01.1997
+01.01.1992
+01.01.1999
+01.01.2008
+01.01.1992
+01.01.2003
+01.01.2008
+01.01.1992
+01.01.1992
+01.01.1999
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.1992
+01.01.1992
+01.01.2008
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.1992
+01.01.1997
+01.01.1999
+01.01.2008
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.1992
+
+Quelle (ASF seit 2002)
 BL/AGS 1991 f 448 / d 455
 2002_120
 BL/AGS 1991 f 448 / d 455
@@ -3333,97 +3520,6 @@ BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 462 / d 469
 2007_060
 BL/AGS 1991 f 448 / d 455
-
-917.1
-
-Bodenverbesserungen – G
-Berührtes Element
-Art. 205
-Art. 205
-Art. 206
-Art. 207
-Art. 207a
-Art. 207a
-Art. 207a
-Art. 207a
-Abschnitt 6.3
-Art. 208
-Art. 208
-Art. 209
-Art. 209
-Art. 209
-Art. 209
-Art. 210
-Art. 211
-Abschnitt 6.4
-Art. 212-222
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-Beschluss
-14.11.2002
-11.05.2007
-25.09.1991
-25.09.1991
-17.09.1998
-08.01.2008
-09.09.2009
-31.05.2010
-25.09.1991
-25.09.1991
-08.01.2008
-25.09.1991
-12.11.1996
-17.09.1998
-08.01.2008
-25.09.1991
-25.09.1991
-25.09.1991
-25.09.1991
-
-54
-
-Inkrafttreten
-01.01.2003
-01.01.2008
-01.01.1992
-01.01.1992
-01.01.1999
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.1992
-01.01.1992
-01.01.2008
-01.01.1992
-01.01.1997
-01.01.1999
-01.01.2008
-01.01.1992
-01.01.1992
-01.01.1992
-01.01.1992
-
-Quelle (ASF seit 2002)
 2002_120
 2007_060
 BL/AGS 1991 f 448 / d 455
@@ -3435,6 +3531,9 @@ BL/AGS 1998 f 462 / d 469
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2008_001
+2021_144
+2021_144
+2021_144
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1996 f 562 / d 567
 BL/AGS 1998 f 462 / d 469
