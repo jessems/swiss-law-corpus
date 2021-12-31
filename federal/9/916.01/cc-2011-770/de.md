@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Dezember 2021)
+vom 26. Oktober 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177 <br>und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG), <br>Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom <br>21. März 1997[^2], <br>die Artikel 15 Absatz 2 und 130 des Zollgesetzes vom 18. März 2005[^3] <br>und die Artikel 4 Absatz 3 Buchstabe c sowie 10 Absätze 1 und 3 <br>des Zolltarifgesetzes vom 9. Oktober 1986[^4],
+gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, <br>177 und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG), <br>die Artikel 15 Absatz 2 und 130 des Zollgesetzes vom 18. März 2005[^2] <br>und die Artikel 4 Absatz 3 Buchstabe c sowie 10 Absätze 1 und 3 des Zolltarifgesetzes vom 9. Oktober 1986[^3],[^4]
 
 verordnet:
 
@@ -199,7 +199,7 @@ Wird durch die Zuteilung die ausgeschriebene Zollkontingentsmenge nicht voll aus
 
 <sup>2</sup> 2 Die Zahlungsfrist beträgt 90 Tage ab dem Ausstelldatum der Verfügung.
 
-<sup>3</sup> und <sup>4</sup> ...[^24]
+<sup>3</sup> und <sup>4</sup> …[^24]
 
 <sup>5</sup> Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen geregelt.
 
@@ -329,7 +329,7 @@ Das BLW berechnet die Zollansätze für die in Anhang 2 bezeichneten Erzeugnisse
 
 <sup>3</sup> Erreicht ein Verarbeitungsbetrieb die in Artikel 30 Absatz 2 festgelegten Mindestausbeuten aus qualitativen Gründen nicht, so ist auf der Differenzmenge der im Zeitpunkt der Entstehung der Zollschuld gültige Zollansatz der Tarifnummer 1101.0059 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, so wird der höchste im entsprechenden Kalenderquartal angewendete Zollansatz verrechnet.
 
-<sup>4</sup> Die EZV entscheidet über die Nachzahlung aufgrund der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen in den Verarbeitungsbetrieben.
+<sup>4</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^42] entscheidet über die Nachzahlung aufgrund der Meldungen der Verarbeitungsbetriebe oder der von ihm veranlassten Kontrollen in den Verarbeitungsbetrieben.
 
 ###### Art. 33 Reduktion der Zollnachzahlung
 
@@ -346,11 +346,11 @@ Die Bestimmungen dieses Abschnitts gelten für:
 
 ###### Art. 35 Zuteilung der Anteile an den Teilzollkontingenten
 
-<sup>1</sup> Anteile am Teilzollkontingent Nr. 07.1 werden nach dem Reglement vom 22. Dezember 1933[^42] über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz an die Kontingentsanteilsberechtigten zugeteilt.
+<sup>1</sup> Anteile am Teilzollkontingent Nr. 07.1 werden nach dem Reglement vom 22. Dezember 1933[^43] über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz an die Kontingentsanteilsberechtigten zugeteilt.
 
-<sup>2</sup> Das Teilzollkontingent Nr. 07.2 wird in zwei Tranchen versteigert, die erste Tranche von 100 Tonnen zur Einfuhr innerhalb der ganzen Kontingentsperiode, die zweite Tranche von 200 Tonnen zur Einfuhr innerhalb des zweiten Semesters der Kontingentsperiode.
+<sup>2</sup> Das Teilzollkontingent Nr. 07.2 wird versteigert.[^44]
 
-<sup>3</sup> Anteile am Teilzollkontingent Nr. 07.3 werden nach der Reihenfolge des Eingangs der Gesuche zugeteilt.[^43]
+<sup>3</sup> Anteile am Teilzollkontingent Nr. 07.3 werden nach der Reihenfolge des Eingangs der Gesuche zugeteilt.[^45]
 
 <sup>4</sup> Das Teilzollkontingent Nr. 07.4 von 100 Tonnen wird versteigert. Butter im Rahmen des Teilzollkontingents Nr. 07.4 darf nur in Grossgebinden von mindestens 25 Kilogramm eingeführt werden.
 
@@ -360,7 +360,7 @@ Die Bestimmungen dieses Abschnitts gelten für:
 
 <sup>7</sup> Beim Zollkontingent Nr. 08 wird auf eine Regelung zur Verteilung verzichtet.
 
-###### Art. 35a[^44] Einfuhr von Waren des Teilzollkontingents Nr. 07.3
+###### Art. 35a[^46] Einfuhr von Waren des Teilzollkontingents Nr. 07.3
 
 <sup>1</sup> Kontingentsanteile werden nur Personen mit Unternehmens-Identifikationsnummer (UID) zugeteilt.
 
@@ -370,13 +370,13 @@ Die Bestimmungen dieses Abschnitts gelten für:
 
 <sup>4</sup> Produkte, die innerhalb des Teilzollkontingents Nr. 07.3 eingeführt werden, dürfen nur zur menschlichen Ernährung verwendet werden.
 
-###### Art. 36[^45] Erhöhung des Teilzollkontingents Nr. 07.4
+###### Art. 36[^47] Erhöhung des Teilzollkontingents Nr. 07.4
 
 Das BLW kann das Teilzollkontingent Nr. 07.4 bei ungenügender Versorgung des inländischen Markts nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 
-## 4. Abschnitt:[^46] Einfuhr von Kartoffeln und Kartoffelprodukten
+## 4. Abschnitt:[^48] Einfuhr von Kartoffeln und Kartoffelprodukten
 
-###### Art. 36a[^47] Teilzollkontingente des Zollkontingents Nr. 14
+###### Art. 36a[^49] Teilzollkontingente des Zollkontingents Nr. 14
 
 <sup>1</sup>
 
@@ -397,9 +397,8 @@ Das Zollkontingent Nr. 14 für Kartoffeln und Kartoffelprodukte wird in folgende
 
 Es teilt das Teilzollkontingent Nr. 14.4 (Kartoffelprodukte) in folgende Warenkategorien auf:
 
-- a. Halbfabrikate zur Herstellung von Produkten der Tarifnummern 2103.9000 und 2104.1000;
-- b. andere Halbfabrikate;
-- c. Fertigprodukte.
+- a. Halbfabrikate;
+- b. Fertigprodukte.[^50]
 
 <sup>3</sup> Die Zuordnung der Tarifnummern zu den einzelnen Warenkategorien des Teilzollkontingents Nr. 14.4 ist in Anhang 1 Ziffer 9 geregelt.
 
@@ -426,9 +425,14 @@ Anteile am Teilzollkontingent Nr. 14.3 (Speisekartoffeln) werden wie folgt verte
 
 <sup>4</sup> Vorübergehende Erhöhungen des Teilzollkontingents Nr. 14.3 (Speisekartoffeln) werden gemäss den Marktanteilen der Berechtigten zugeteilt.
 
-<sup>5</sup> Der Marktanteil einer Kontingentsanteilsberechtigten ist ihr prozentualer Anteil an der Summe aus den Einfuhrmengen zum KZA und zum AKZA und den rechtmässig geltend gemachten Inlandleistungen aller Kontingentsanteilsberechtigten während der Bemessungsperiode nach Artikel 41 Absatz 2.[^48]
+<sup>5</sup> Der Marktanteil einer Kontingentsanteilsberechtigten ist ihr prozentualer Anteil an der Summe aus den Einfuhrmengen zum KZA und zum AKZA und den rechtmässig geltend gemachten Inlandleistungen aller Kontingentsanteilsberechtigten während der Bemessungsperiode nach Artikel 41 Absatz 2.[^51]
 
-<sup>6</sup> Anteile am Teilzollkontingent Nr. 14.4 (Kartoffelprodukte) werden versteigert. Für Halbfabrikate nach Artikel 37 Absatz 2 Buchstabe a sind nur Personen kontingentsanteilsberechtigt, die diese Produkte im eigenen Betrieb weiterverarbeiten.
+<sup>6</sup>
+
+Anteile am Teilzollkontingent Nr. 14.4 werden wie folgt zugeteilt:
+
+- a. für Halbfabrikate (Art. 37 Abs. 2 Bst. a): nach der Reihenfolge der Annahme der Zollanmeldung;
+- b. für Fertigprodukte (Art. 37 Abs. 2 Bst. b): durch Versteigerung.[^52]
 
 ###### Art. 41 Inlandleistung
 
@@ -442,7 +446,7 @@ Als Inlandleistung gilt:
 
 <sup>2</sup> Als Bemessungsperiode gilt der Zeitraum zwischen dem 18. Monat (Juli) und dem 7. Monat (Juni) vor der betreffenden Kontingentsperiode.
 
-###### Art. 42[^49] Gesuche
+###### Art. 42[^53] Gesuche
 
 Die Gesuche um Anteile an den Teilzollkontingenten Nr. 14.1 (Saatkartoffeln), Nr. 14.2 (Veredelungskartoffeln) und Nr. 14.3 (Speisekartoffeln) müssen bis spätestens am letzten Werktag im September vor Beginn der Kontingentsperiode eintreffen.
 
@@ -454,13 +458,13 @@ Aufgehoben
 
 ## 1. Abschnitt: Landwirtschaftliche Erzeugnisse ohne Zollkontingent
 
-###### Art. 44[^50] Ausnahmen im Handelsverkehr
+###### Art. 44[^54] Ausnahmen im Handelsverkehr
 
 Bei landwirtschaftlichen Erzeugnissen, für die es kein Zollkontingent nach Anhang 3 gibt, können Mengen bis 20 Kilogramm brutto ohne GEB eingeführt werden.
 
-###### Art. 45[^51] Ausnahmen im Reiseverkehr
+###### Art. 45[^55] Ausnahmen im Reiseverkehr
 
-Waren des Reiseverkehrs nach Artikel 16 Absatz 2 des Zollgesetzes vom 18. März 2005[^52] können ohne GEB eingeführt werden.
+Waren des Reiseverkehrs nach Artikel 16 Absatz 2 des Zollgesetzes vom 18. März 2005[^56] können ohne GEB eingeführt werden.
 
 ## 2. Abschnitt: Landwirtschaftliche Erzeugnisse mit Zollkontingent
 
@@ -477,15 +481,15 @@ Das BLW kann auf Gesuch hin einmalige Einfuhren in geringen Mengen und aufgrund 
 
 <sup>3</sup> Die Einfuhren nach Absatz 2 werden nicht an die zu verteilende Zollkontingentsmenge angerechnet.
 
-<sup>4</sup> Das BLW kann im Einvernehmen mit der EZV die Kompetenz für die Erteilung von Bewilligungen nach Absatz 2 ganz oder teilweise an die Zollstellen delegieren.
+<sup>4</sup> Das BLW kann im Einvernehmen mit dem BAZG die Kompetenz für die Erteilung von Bewilligungen nach Absatz 2 ganz oder teilweise an die Zollstellen delegieren.
 
-###### Art. 47[^53] Ausnahmen im Reiseverkehr
+###### Art. 47[^57] Ausnahmen im Reiseverkehr
 
-<sup>1</sup> Landwirtschaftliche Erzeugnisse mit Zollkontingent nach Anhang 3 können ohne GEB eingeführt werden, wenn es sich um Waren des Reiseverkehrs nach Artikel 16 Absatz 2 des Zollgesetzes vom 18. März 2005[^54] handelt.
+<sup>1</sup> Landwirtschaftliche Erzeugnisse mit Zollkontingent nach Anhang 3 können ohne GEB eingeführt werden, wenn es sich um Waren des Reiseverkehrs nach Artikel 16 Absatz 2 des Zollgesetzes vom 18. März 2005[^58] handelt.
 
 <sup>2</sup> Die Einfuhren nach Absatz 1 werden nicht an die zu verteilende Zollkontingentsmenge angerechnet.
 
-###### Art. 48[^55]
+###### Art. 48[^59]
 
 # 6. Kapitel: Datenerhebung, Gebühren und Schutzmassnahmen
 
@@ -495,13 +499,11 @@ Das BLW kann auf Gesuch hin einmalige Einfuhren in geringen Mengen und aufgrund 
 
 <sup>2</sup> Die Daten müssen den zum Erhebungszeitpunkt vorliegenden Tatsachen entsprechen und für die mit dem Massnahmenvollzug beauftragten Amtsstellen kontrollierbar sein.
 
-###### Art. 50[^56] Gebührenpflicht und Gebührensätze
-
-Einfuhren mit GEB sind gebührenpflichtig. Es gelten die Gebührensätze nach Anhang 6.
+###### Art. 50[^60]
 
 ###### Art. 51 Schutzmassnahmen
 
-<sup>1</sup> Das WBF trifft im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EZV) die erforderlichen organisatorischen Massnahmen für eine rechtzeitige und wirksame Anwendung der Schutzklauseln aus internationalen Abkommen im Agrarbereich.
+<sup>1</sup> Das WBF trifft im Einvernehmen mit dem Eidgenössischen Finanzdepartement (dem BAZG) die erforderlichen organisatorischen Massnahmen für eine rechtzeitige und wirksame Anwendung der Schutzklauseln aus internationalen Abkommen im Agrarbereich.
 
 <sup>2</sup> Fällt aus Gründen der zeitlichen Dringlichkeit die Einholung des Entscheids des Bundesrats ausser Betracht, so entscheidet das WBF über die Anwendung.
 
@@ -515,27 +517,27 @@ Einfuhren mit GEB sind gebührenpflichtig. Es gelten die Gebührensätze nach An
 
 <sup>1</sup> Das BLW vollzieht diese Verordnung, soweit damit nicht andere Behörden beauftragt sind.
 
-<sup>2</sup> Die EZV vollzieht diese Verordnung an der Grenze und stellt dem BLW die Daten über die eingeführten Mengen landwirtschaftlicher Erzeugnisse zur Verfügung.
+<sup>2</sup> Das BAZG vollzieht diese Verordnung an der Grenze und stellt dem BLW die Daten über die eingeführten Mengen landwirtschaftlicher Erzeugnisse zur Verfügung.
 
 ###### Art. 53 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Agrareinfuhrverordnung vom 7. Dezember 1998[^57] wird aufgehoben.
+<sup>1</sup> Die Agrareinfuhrverordnung vom 7. Dezember 1998[^61] wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird in Anhang 7 geregelt.
 
-###### Art. 54[^58]
+###### Art. 54[^62]
 
-###### Art. 54a[^59]
+###### Art. 54a[^63]
 
-###### Art. 54b[^60]
+###### Art. 54b[^64]
 
-###### Art. 54c[^61]
+###### Art. 54c[^65]
 
 ###### Art. 55 Inkrafttreten und Befristung
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-<sup>2</sup> Artikel 36[^62] gilt bis zum 31. Dezember 2018*.*[^63]
+<sup>2</sup> Artikel 36[^66] gilt bis zum 31. Dezember 2018*.*[^67]
 
 Anhang 1
 
@@ -570,13 +572,13 @@ Das Zollkontingent wird nach der Reihenfolge der Annahme der Zollanmeldungen zug
 
 ## 2. Marktordnung Zucht- und Nutztiere und Samen von Stieren
 
-Für die Einfuhr der aufgeführten Tiere und für Rindersperma ist eine GEB erforderlich. Ausnahmen sind in Artikel 31 der Tierzuchtverordnung vom 31. Oktober 2012 (TZV; SR *916.310*) geregelt.
+Für die Einfuhr der aufgeführten Tiere ist eine GEB erforderlich. Ausnahmen sind in Artikel 31 der Tierzuchtverordnung vom 31. Oktober 2012 (TZV; SR *916.310*) geregelt. Für die Einfuhr von Samen von Stieren ist keine GEB erforderlich.
 
 Marktordnungsspezifische Vorschriften wie die Verteilung der Zollkontingente sind in der TZV geregelt.
 
 [1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
-| Tarifnummer | Zollansatz<br>**[1]**(CHF) |  | Anzahl Stück/<br>Dosen ohne GEB-Pflicht | (Teil-) Zollkontingent <br>(Nr) |
+| Tarifnummer | Zollansatz<br>**[1]**(CHF) |  | Anzahl Stück ohne GEB-Pflicht | (Teil-)Zollkontingent <br>(Nr) |
 |---|---|---|---|---|
 |  | je Stück: |  |  |  |
 | 0102.2110 |  |  | 0 | 02 |
@@ -597,8 +599,7 @@ Marktordnungsspezifische Vorschriften wie die Verteilung der Zollkontingente sin
 | 0104.1010 | **5.00** |  | 0 | 04.1 |
 | 0104.2010 | **3.00** |  | 0 | 04.2 |
 |  | je Dose/Anwendungseinheit: |  |  |  |
-| 0511.1010 |  |  | 0 | 12 |
-| 0511.1090 |  |  | 0 |  |
+| 0511.1010 |  |  | keine GEB-Pflicht | 12 |
 
 ## 3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-, Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
 
@@ -980,40 +981,38 @@ Marktordnungsspezifische Vorschriften wie die Verteilung der Zoll- und Teilzollk
 
 [4-3] Produkte, die innerhalb des Teilzollkontingents Nr. 07.3 eingeführt werden, dürfen ausschliesslich zur menschlichen Ernährung verwendet werden.
 
-[4-4] Für anderes als Säurekasein ist keine GEB erforderlich.
-
-| Tarifnummer |  | Zollansatz <br>je 100 kg brutto<br>**[1]**(CHF) |  | Anzahl kg brutto<br>ohne GEB-Pflicht | (Teil-)Zollkontingent<br>(Nr) | Ergänzungen |
+| Tarifnummer |  | Zollansatz <br>je 100 kg brutto<br>**[1]**(CHF) |  | Anzahl kg brutto<br>ohne GEB-Pflicht | (Teil-)Zollkontingent<br>(Nr.) | Ergänzungen |
 |---|---|---|---|---|---|---|
 | 0401.1010 |  |  |  | 0 | 07.1 |  |
 | 0401.2010 |  |  |  | 0 | 07.1 |  |
-| 0401.4000 |  |  |  | 20 | 07.6 |  |
-| 0401.5010 |  |  |  | 20 | 07.6 |  |
-| 0401.5020 |  | **1340.00** |  | 20 | 07.6 |  |
-| 0402.1000 |  |  |  | 20 | 07.6 |  |
+| 0401.4000 |  |  |  | keine GEB-Pflicht | 07.6 |  |
+| 0401.5010 |  |  |  | keine GEB-Pflicht | 07.6 |  |
+| 0401.5020 |  | **1340.00** |  | keine GEB-Pflicht | 07.6 |  |
+| 0402.1000 |  |  |  | keine GEB-Pflicht | 07.6 |  |
 | 0402.2111 |  |  |  | 0 | 07.2 |  |
-| 0402.2120 |  | **1340.00** |  | 20 | 07.6 |  |
+| 0402.2120 |  | **1340.00** |  | keine GEB-Pflicht | 07.6 |  |
 | 0402.2911 |  |  |  | 0 | 07.2 |  |
-| 0402.2920 |  | **1340.00** |  | 20 | 07.6 |  |
-| 0402.9110 |  | **223.00** |  | 20 | 07.6 |  |
-| 0402.9120 |  | **1340.00** |  | 20 | 07.6 |  |
-| 0402.9910 |  | **223.00** |  | 20 | 07.6 |  |
-| 0402.9920 |  |  |  | 20 | 07.6 |  |
-| 0403.1020 |  | bT [4-1] |  | keine GEB-Pflicht | 07.6 |  |
-| 0403.1091 |  |  |  | 0 | 07.3 | [4-3] |
-| 0403.9031 |  | bT [4-1] |  | 20 | 07.6 |  |
-| 0403.9039 |  |  |  | 20 | 07.6 |  |
+| 0402.2920 |  | **1340.00** |  | keine GEB-Pflicht | 07.6 |  |
+| 0402.9110 |  | **223.00** |  | keine GEB-Pflicht | 07.6 |  |
+| 0402.9120 |  | **1340.00** |  | keine GEB-Pflicht | 07.6 |  |
+| 0402.9910 |  | **223.00** |  | keine GEB-Pflicht | 07.6 |  |
+| 0402.9920 |  |  |  | keine GEB-Pflicht | 07.6 |  |
+| 0403.2011 |  |  |  | 0 | 07.3 | [4-3] |
+| 0403.2099 |  | bT [4-1] |  | keine GEB-Pflicht | 07.6 |  |
+| 0403.9031 |  | bT [4-1] |  | keine GEB-Pflicht | 07.6 |  |
+| 0403.9039 |  |  |  | keine GEB-Pflicht | 07.6 |  |
 | 0403.9041 |  | bT [4-1] |  | 0 | 07.3 | [4-3] |
 | 0403.9051 |  |  |  | 0 | 07.3 | [4-3] |
-| 0403.9061 |  | bT [4-1] |  | 20 | 07.6 |  |
-| 0403.9069 |  |  |  | 20 | 07.6 |  |
-| 0403.9072 |  | bT [4-1] |  | 20 | 07.6 |  |
-| 0403.9079 |  | bT [4-1] |  | 20 | 07.6 |  |
+| 0403.9061 |  | bT [4-1] |  | keine GEB-Pflicht | 07.6 |  |
+| 0403.9069 |  |  |  | keine GEB-Pflicht | 07.6 |  |
+| 0403.9072 |  | bT [4-1] |  | keine GEB-Pflicht | 07.6 |  |
+| 0403.9079 |  | bT [4-1] |  | keine GEB-Pflicht | 07.6 |  |
 | 0403.9091 |  | **18.00** |  | 0 | 07.3 | [4-3] |
-| 0404.1000 |  | **170.00** |  | 20 | 07.6 |  |
-| 0404.9011 |  |  |  | 20 | 07.6 |  |
-| 0404.9019 |  |  |  | 20 | 07.6 |  |
+| 0404.1000 |  | **170.00** |  | keine GEB-Pflicht | 07.6 |  |
+| 0404.9011 |  |  |  | keine GEB-Pflicht | 07.6 |  |
+| 0404.9019 |  |  |  | keine GEB-Pflicht | 07.6 |  |
 | 0404.9081 |  |  |  | 0 | 07.3 | [4-3] |
-| 0404.9099 |  |  |  | 20 | 07.6 |  |
+| 0404.9099 |  |  |  | keine GEB-Pflicht | 07.6 |  |
 | 0405.1011 |  |  |  | 0 | 07.4 |  |
 | 0405.1091 |  |  |  | 0 | 07.4 |  |
 | 0405.2011 |  | bT [4-1] |  | 0 | 07.3 | [4-3] |
@@ -1045,7 +1044,7 @@ Marktordnungsspezifische Vorschriften wie die Verteilung der Zoll- und Teilzollk
 | 0406.9060 |  |  |  | keine GEB-Pflicht | 07.6 |  |
 | 0406.9091 |  |  |  | keine GEB-Pflicht | 07.6 |  |
 | 0406.9099 |  |  |  | keine GEB-Pflicht | 07.6 |  |
-| 3501.1010 |  | bT [4-1] |  | 0 | 08 | [4-4] |
+| 3501.1010 |  | bT [4-1] |  | keine GEB-Pflicht | 08 |  |
 | 3501.9011 |  | bT [4-1] |  | keine GEB-Pflicht | 08 |  |
 | 3501.9019 |  | bT [4-1] |  | keine GEB-Pflicht | 08 |  |
 
@@ -1117,7 +1116,7 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich. Markt
 
 [1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.
 
-[7-1] 60 000 Stück können innerhalb des Zollkontingents Nr. 104 nach Freihadelsverordnung 1 vom 18. Juni 2008 (SR *632.421.0*) zum Nullzoll eingeführt werden. Das präferenzielle Zollkontingent wird gestaffelt freigegeben (Art. 18*a* VEAGOG) und nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
+[7-1] 60 000 Stück können innerhalb des Zollkontingents Nr. 104 nach Anhang 3 der Freihandelsverordnung 1 vom 18. Juni 2008 (SR *632.421.0*) zum Nullzoll eingeführt werden. Das präferenzielle Zollkontingent wird gestaffelt freigegeben (Art. 18*a* VEAGOG) und nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
 
 | Tarifnummer | Zollansatz je 100 kg brutto **[1]**(CHF) |  | Zollkontingent<br>(Nr) |
 |---|---|---|---|
@@ -1141,22 +1140,22 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 - **[1]** Aufgeführt sind vom Generaltarif abweichende Zollansätze. **Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
-- [8-1] Auf eine Regelung zur Verteilung des Zollkontingents Nr. 13 wird verzichtet, jede Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 12 VEAGOG [SR *916.121.10*]). Das Zollkontingent Nr. 105 nach Anhang 2 der Freihandelsverordnung 1 vom 18. Juni 2008 (SR *632.421.0*) wird nach der Reihenfolge der Annahme der Zollanmeldungen zugeteilt.
+- [8-1] Auf eine Regelung zur Verteilung des Zollkontingents Nr. 13 wird verzichtet, jede Einfuhr wird zum KZA zugelassen (Art. 26 AEV; Art. 12 VEAGOG [SR *916.121.10*]).
 
 | Tarifnummer | Zollansatz je 100 kg brutto **[1]**(CHF) |  | Zollkontingent (Nr.) [8-1] |
 |---|---|---|---|
-| 0603.1110 | **12.50** |  | 13, 105 |
+| 0603.1110 | **12.50** |  | 13 |
 | 0603.1120 | **12.50** |  |  |
-| 0603.1210 |  |  | 13, 105 |
+| 0603.1210 |  |  | 13 |
 | 0603.1220 | **25.00** |  |  |
-| 0603.1310 |  |  | 13, 105 |
+| 0603.1310 |  |  | 13 |
 | 0603.1320 | **25.00** |  |  |
-| 0603.1410 |  |  | 13, 105 |
+| 0603.1410 |  |  | 13 |
 | 0603.1420 | **25.00** |  |  |
-| 0603.1510 |  |  | 13, 105 |
+| 0603.1510 |  |  | 13 |
 | 0603.1520 | **25.00** |  |  |
-| 0603.1911 |  |  | 13, 105 |
-| 0603.1918 |  |  | 13, 105 |
+| 0603.1911 |  |  | 13 |
+| 0603.1918 |  |  | 13 |
 | 0603.1921 | **25.00** |  |  |
 | 0603.1928 | **25.00** |  |  |
 
@@ -1274,6 +1273,9 @@ Die Tarifnummern-Gruppe nach Artikel 4 VEAGOG ist in der 5. Spalte angegeben.
 | 0704.1020 |  |  |  | 20 | 15 |  |
 | 0704.1021 |  |  |  | 0 | 15 |  |
 | 0704.1029 |  |  |  | 20 |  |  |
+| 0704.1030 |  |  |  | 20 | 15 |  |
+| 0704.1031 |  |  |  | 0 | 15 |  |
+| 0704.1039 |  | **120.00** |  | 20 |  | **bei Vollversorgung** |
 | 0704.1090 |  |  |  | 20 | 15 |  |
 | 0704.1091 |  |  |  | 0 | 15 |  |
 | 0704.1099 |  | **120.00** |  | 20 |  | **bei Vollversorgung** |
@@ -1449,7 +1451,10 @@ Die Tarifnummern-Gruppe nach Artikel 4 VEAGOG ist in der 5. Spalte angegeben.
 | 0709.9120 |  |  |  | 0 | 15 |  |
 | 0709.9130 |  |  |  | 20 |  |  |
 | 0709.9200 |  |  |  | keine GEB-Pflicht | 15 | [10-4] |
-| 0709.9300 |  |  |  | keine GEB-Pflicht | 15 | [10-4] |
+| 0709.9310 |  |  |  | 20 | 15 |  |
+| 0709.9320 |  |  |  | 0 | 15 |  |
+| 0709.9330 |  | **130.00** |  | 20 |  | **bei Vollversorgung** |
+| 0709.9390 |  |  |  | keine GEB-Pflicht | 15 | [10-4] |
 | 0709.9911 |  |  |  | 20 | 15 |  |
 | 0709.9918 |  |  |  | 0 | 15 |  |
 | 0709.9919 |  |  |  | 20 |  |  |
@@ -1462,9 +1467,6 @@ Die Tarifnummern-Gruppe nach Artikel 4 VEAGOG ist in der 5. Spalte angegeben.
 | 0709.9940 |  |  |  | 20 | 15 |  |
 | 0709.9941 |  |  |  | 0 | 15 |  |
 | 0709.9949 |  | **300.00** |  | 20 |  | **bei Vollversorgung** |
-| 0709.9950 |  |  |  | 20 | 15 |  |
-| 0709.9951 |  |  |  | 0 | 15 |  |
-| 0709.9959 |  | **130.00** |  | 20 |  | **bei Vollversorgung** |
 | 0709.9960 |  |  |  | 20 | 15 |  |
 | 0709.9961 |  |  |  | 0 | 15 |  |
 | 0709.9969 |  | **150.00** |  | 20 |  | **bei Vollversorgung** |
@@ -1576,45 +1578,27 @@ Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR *916.121.10*) gereg
 
 **[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
-| Tarifnummer | Zollansatz<br>je 100 kg brutto<br>**[1]**(CHF) |  | Anzahl kg brutto <br>ohne GEB-Pflicht | Zollkontingente (Nr) | Ergänzungen |
+| Tarifnummer | Zollansatz<br>je 100 kg brutto<br>**[1]**(CHF) |  | Anzahl kg brutto <br>ohne GEB-Pflicht | Zollkontingent (Nr.) | Ergänzungen |
 |---|---|---|---|---|---|
-| 0808.1011 | **2.00** |  | 0 | 20 |  |
-| 0808.1019 |  |  | 20 |  |  |
-| 0808.3011 | **2.00** |  | 0 | 20 |  |
-| 0808.3019 |  |  | 20 |  |  |
+| 0808.1011 | **2.00** |  | keine GEB-Pflicht | 20 |  |
+| 0808.3011 | **2.00** |  | keine GEB-Pflicht | 20 |  |
 | 0808.4011 | **2.00** |  | keine GEB-Pflicht | 20 | [13-1] |
 | 2009.7111 |  |  | 0 | 21 |  |
-| 2009.7119 |  |  | 20 |  |  |
 | 2009.7121 |  |  | 0 | 21 |  |
-| 2009.7129 |  |  | 20 |  |  |
 | 2009.7910 |  |  | 0 | 21 |  |
-| 2009.7990 |  |  | 20 |  |  |
 | 2009.8921 |  |  | 0 | 21 |  |
-| 2009.8929 |  |  | 20 |  |  |
 | 2009.8931 |  |  | 0 | 21 |  |
-| 2009.8939 |  |  | 20 |  |  |
 | 2009.8941 |  |  | 0 | 21 |  |
-| 2009.8949 |  |  | 20 |  |  |
 | 2009.9011 |  |  | 0 | 21 |  |
-| 2009.9019 |  |  | 20 |  |  |
 | 2009.9031 |  |  | 0 | 21 |  |
-| 2009.9039 |  |  | 20 |  |  |
 | 2009.9041 |  |  | 0 | 21 |  |
-| 2009.9049 |  |  | 20 |  |  |
 | 2009.9051 |  |  | 0 | 21 |  |
-| 2009.9059 |  |  | 20 |  |  |
 | 2009.9071 |  |  | 0 | 21 |  |
-| 2009.9079 |  |  | 20 |  |  |
 | 2009.9081 |  |  | 0 | 21 |  |
-| 2009.9089 |  |  | 20 |  |  |
 | 2202.9921 |  |  | 0 | 21 |  |
-| 2202.9929 |  |  | 20 |  |  |
 | 2202.9951 |  |  | 0 | 21 |  |
-| 2202.9959 |  |  | 20 |  |  |
 | 2202.9971 |  |  | 0 | 21 |  |
-| 2202.9979 |  |  | 20 |  |  |
 | 2206.0011 |  |  | 0 | 21 |  |
-| 2206.0019 |  |  | 20 |  |  |
 
 ## 14. Marktordnungen Saatgetreide, Futtermittel, Ölsaaten sowie Waren, bei deren Verarbeitung Futtermittel anfallen
 
@@ -1999,9 +1983,12 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1508.1010 | Gruppe 6 | 62.00 | [14-6] |
 | 1508.9011 | Gruppe 6 | 59.00 | [14-6] |
 | 1508.9091 | Gruppe 6 | 59.00 | [14-6] |
-| 1509.1010 | Gruppe 6 | 62.00 | [14-6] |
+| 1509.2010 | Gruppe 6 | 62.00 | [14-6] |
+| 1509.3010 | Gruppe 6 | 62.00 | [14-6] |
+| 1509.4010 | Gruppe 6 | 62.00 | [14-6] |
 | 1509.9010 | Gruppe 6 | 62.00 | [14-6] |
-| 1510.0010 | Gruppe 6 | 62.00 | [14-6] |
+| 1510.1010 | Gruppe 6 | 62.00 | [14-6] |
+| 1510.9010 | Gruppe 6 | 62.00 | [14-6] |
 | 1511.1010 | Gruppe 6 | 56.00 | [14-6] |
 | 1511.9011 | Gruppe 6 | 54.00 | [14-6] |
 | 1511.9091 | Gruppe 6 | 54.00 | [14-6] |
@@ -2027,12 +2014,14 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1515.3010 | Gruppe 6 | 59.00 | [14-6] |
 | 1515.5011 | Gruppe 6 | 62.00 | [14-6] |
 | 1515.5020 | Gruppe 6 | 59.00 | [14-6] |
+| 1515.6010 | Gruppe 6 | 59.00 | [14-6] |
 | 1515.9011 | Gruppe 6 | 62.00 | [14-6] |
 | 1515.9021 | Gruppe 6 | 62.00 | [14-6] |
 | 1515.9031 | Gruppe 6 | 59.00 | [14-6] |
 | 1515.9091 | Gruppe 6 | 59.00 | [14-6] |
 | 1516.1010 | Gruppe 6 | 54.00 | [14-6] |
 | 1516.2010 | Gruppe 6 | 59.00 | [14-6] |
+| 1516.3010 | Gruppe 6 | 59.00 | [14-6] |
 | 1517.1010 | Gruppe 6 | 54.00 | [14-6] |
 | 1517.9010 | Gruppe 6 | 61.00 | [14-6] |
 | 1518.0011 | Gruppe 6 | 62.00 | [14-6] |
@@ -2170,11 +2159,11 @@ Für die Einfuhr der aufgeführten Waren ist keine GEB erforderlich.
 
 ## 15. Marktordnung Getreide und verschiedene Samen und Früchte<br>zur menschlichen Ernährung
 
-Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB des BLW oder eine GEB nach den Bestimmungen des LVG (SR *531*) erforderlich. Einfuhren aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR *0.631.256.934.953*) unterstehen keiner GEB-Pflicht. Weitere Ausnahmen sind in der 3. und 5. Spalte vermerkt.
+Für die Einfuhr der mit [15-2] bezeichneten Erzeugnisse ist eine GEB nach den Bestimmungen des LVG (SR *531*) erforderlich. Für die Einfuhr der anderen Erzeugnisse, einschliesslich Einfuhren aus Freizonen nach dem Reglement vom 1. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR *0.631.256.934.953*) ist keine GEB erforderlich.
 
 Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
-Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln<br>28–33 und die Festlegung der Zollansätze der betroffenen Tarifnummern in Artikel 4 beziehungsweise in Artikel 6 geregelt. Für die Tarifnummern aus dem 12. Kapitel des Zolltarifs bestehen keine spezifischen Vorschriften.
+Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln 28–33 und die Festlegung der Zollansätze der betroffenen Tarifnummern in Artikel 4 beziehungsweise in Artikel 6 geregelt. Für die Tarifnummern aus dem 12. Kapitel des Zolltarifs bestehen keine spezifischen Vorschriften.
 
 **[1] Aufgeführt sind vom Generaltarif abweichende Zollansätze. <br>Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze einsehbar.**
 
@@ -2186,63 +2175,63 @@ Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln
 |---|---|---|---|---|---|
 | 1001.1921 | **1.00** |  | [15-2] | 26 |  |
 | 1001.1929 | **30.00** |  | keine GEB-Pflicht |  |  |
-| 1001.9921 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1001.9921 | **7.60** |  | [15-4] | 27 | [15-1] |
 | 1001.9929 | **40.00** |  | keine GEB-Pflicht |  |  |
-| 1002.9021 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1002.9021 | **7.60** |  | [15-4] | 27 | [15-1] |
 | 1002.9029 | **40.00** |  | keine GEB-Pflicht |  |  |
-| 1003.9041 | Anhang 2 |  | 0 | 28 | [15-1] |
+| 1003.9041 | Anhang 2 |  | keine GEB-Pflicht | 28 | [15-1] |
 | 1003.9049 | **20.00** |  | keine GEB-Pflicht |  |  |
-| 1004.9021 | Anhang 2 |  | 0 | 28 | [15-1] |
+| 1004.9021 | Anhang 2 |  | keine GEB-Pflicht | 28 | [15-1] |
 | 1004.9029 | **20.00** |  | keine GEB-Pflicht |  |  |
-| 1005.9021 | Anhang 2 |  | 0 | 28 | [15-1] |
+| 1005.9021 | Anhang 2 |  | keine GEB-Pflicht | 28 | [15-1] |
 | 1005.9029 | **20.00** |  | keine GEB-Pflicht |  |  |
-| 1007.9021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.1021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.2921 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.4021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.5021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.6031 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1007.9021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.1021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.2921 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.4021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.5021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.6031 | **7.60** |  | [15-4] | 27 | [15-1] |
 | 1008.6039 | **40.00** |  | keine GEB-Pflicht |  |  |
-| 1008.9023 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1101.0043 | **55.40** |  | keine GEB-Pflicht |  | [15-1] |
-| 1101.0048 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1008.9023 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1101.0043 | **42.10** |  | keine GEB-Pflicht |  | [15-1] |
+| 1101.0048 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1102.2010 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1102.9011 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1102.9044 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1102.9011 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1102.9044 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1102.9051 | **25.60** |  | keine GEB-Pflicht |  | [15-1] |
-| 1102.9061 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1102.9061 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1103.1119 | **23.40** |  | keine GEB-Pflicht |  |  |
-| 1103.1199 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1199 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1103.1390 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1919 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1919 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1103.1929 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
 | 1103.1939 | **26.10** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1992 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1999 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.2019 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.2029 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.2099 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1992 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1999 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.2019 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.2029 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.2099 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1104.1290 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1919 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1919 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1104.1929 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1992 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1999 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1992 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1999 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1104.2220 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
 | 1104.2390 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2913 | **46.60** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2918 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2922 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2913 | **36.60** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2918 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2922 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1104.2932 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2992 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2999 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.3089 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.1012 | **44.80** |  | [15-2] |  | [15-1] |
-| 1107.1092 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.1093 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.2012 | **44.80** |  | [15-2] |  | [15-1] |
-| 1107.2092 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.2093 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.2099 | **44.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2992 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2999 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.3089 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.1012 | **35.50** |  | [15-2] |  | [15-1] |
+| 1107.1092 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.1093 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.2012 | **35.50** |  | [15-2] |  | [15-1] |
+| 1107.2092 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.2093 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.2099 | **35.50** |  | keine GEB-Pflicht |  | [15-1] |
 | 1201.9099 | **0.10** |  | keine GEB-Pflicht |  |  |
 | 1202.4199 | **0.10** |  | keine GEB-Pflicht |  |  |
 | 1202.4299 | **0.10** |  | keine GEB-Pflicht |  |  |
@@ -2324,11 +2313,18 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB nach den Bestimmunge
 | 1508.9098 | **138.25** |  |  |
 | 1508.9099 | **149.10** |  |  |
 | 1509.1091 | **88.15** |  |  |
+| 1509.2091 | **88.15** |  |  |
+| 1509.2099 | **134.25** |  |  |
+| 1509.3091 | **88.15** |  |  |
+| 1509.3099 | **134.25** |  |  |
+| 1509.4091 | **88.15** |  |  |
+| 1509.4099 | **134.25** |  |  |
 | 1509.1099 | **134.25** |  |  |
 | 1509.9091 | **92.15** |  |  |
 | 1509.9099 | **138.25** |  |  |
-| 1510.0091 | **127.20** |  |  |
-| 1510.0099 | **138.25** |  |  |
+| 1510.1090 | **127.20** |  |  |
+| 1510.9091 | **127.20** |  |  |
+| 1510.9099 | **138.25** |  |  |
 | 1511.1090 | **116.05** |  |  |
 | 1511.9018 | **157.25** |  |  |
 | 1511.9019 | **168.10** |  |  |
@@ -2369,6 +2365,8 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB nach den Bestimmunge
 | 1515.5019 | **127.20** |  |  |
 | 1515.5091 | **138.25** |  |  |
 | 1515.5099 | **149.10** |  |  |
+| 1515.6091 | **138.25** |  |  |
+| 1515.6099 | **149.10** |  |  |
 | 1515.9013 | **124.40** |  |  |
 | 1515.9018 | **138.25** |  |  |
 | 1515.9019 | **149.10** |  |  |
@@ -2384,6 +2382,8 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB nach den Bestimmunge
 | 1516.2093 | **157.25** |  |  |
 | 1516.2097 | **175.95** |  | keine GEB-Pflicht |
 | 1516.2098 | **168.10** |  |  |
+| 1516.3093 | **157.25** |  |  |
+| 1516.3099 | **168.10** |  |  |
 | 1517.1063 | **149.15** |  |  |
 | 1517.1068 | **157.30** |  |  |
 | 1517.1073 | **130.50** |  |  |
@@ -2393,8 +2393,6 @@ Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB nach den Bestimmunge
 | 1517.1093 | **80.80** |  |  |
 | 1517.1098 | **83.50** |  |  |
 | 1517.9020 | **1.00** |  | keine GEB-Pflicht |
-| 1517.9063 | **237.65** |  |  |
-| 1517.9068 | **236.70** |  |  |
 | 1517.9071 | **218.25** |  |  |
 | 1517.9079 | **231.30** |  |  |
 | 1517.9081 | **196.95** |  |  |
@@ -2525,7 +2523,7 @@ Anhang 2
 
 (Art. 4 und 28)
 
-# Zollansätze der Marktordnungen Saatgetreide, Futtermittel, Ölsaaten, Zollansätze von Waren, bei deren Verarbeitung <br>Futtermittel anfallen, sowie Zollansätze von Grobgetreide zur menschlichen Ernährung
+# Zollansätze der Marktordnungen Saatgetreide, Futtermittel, Ölsaaten, Zollansätze von Waren, bei deren Verarbeitung<br>Futtermittel anfallen, sowie Zollansätze von Grobgetreide zur menschlichen Ernährung
 
 | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  | Tarifnummer | Zollansatz <br>je 100 kg <br>brutto <br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2546,11 +2544,11 @@ Anhang 2
 | 0802.2210 | 1.70 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 1.70 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 4.70 |  | 0813.5021 | 4.70 |  | 0813.5081 | 0.00 |  | 0813.5092 | 4.70 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 8.00 |  | 1001.1939 | 3.00 | * |
-| 1001.1940 | 0.30 | * | 1001.9100 | 40.00 |  | 1001.9931 | 8.00 |  | 1001.9939 | 3.00 | * |
-| 1001.9940 | 0.30 | * | 1002.1000 | 55.00 |  | 1002.9031 | 8.00 |  | 1002.9039 | 8.00 |  |
-| 1002.9040 | 0.80 |  | 1003.1000 | 51.50 |  | 1003.9020 | 1.00 | * | 1003.9030 | 0.05 | * |
-| 1003.9041 | 0.45 | * | 1003.9051 | 8.00 |  | 1003.9059 | 2.00 | * | 1003.9060 | 0.30 | * |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 8.00 |  | 1001.1939 | 1.00 | * |
+| 1001.1940 | 0.10 | * | 1001.9100 | 40.00 |  | 1001.9931 | 8.00 |  | 1001.9939 | 1.00 | * |
+| 1001.9940 | 0.10 | * | 1002.1000 | 55.00 |  | 1002.9031 | 8.00 |  | 1002.9039 | 8.00 |  |
+| 1002.9040 | 0.80 |  | 1003.1000 | 51.50 |  | 1003.9020 | 0.50 | * | 1003.9030 | 0.05 |  |
+| 1003.9041 | 0.25 | * | 1003.9051 | 8.00 |  | 1003.9059 | 1.00 | * | 1003.9060 | 0.15 | * |
 | 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 8.00 |  | 1004.9039 | 0.00 |  |
 | 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 0.75 |  | 1005.9031 | 8.00 |  |
 | 1005.9039 | 3.00 |  | 1005.9040 | 0.30 |  | 1006.1021 | 8.00 |  | 1006.1029 | 0.00 |  |
@@ -2558,21 +2556,21 @@ Anhang 2
 | 1006.4021 | 8.00 |  | 1006.4029 | 0.00 |  | 1007.9031 | 8.00 |  | 1007.9039 | 8.00 |  |
 | 1007.9040 | 0.25 |  | 1008.1031 | 8.00 |  | 1008.1039 | 4.00 |  | 1008.1040 | 0.10 |  |
 | 1008.2931 | 8.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 8.00 |  |
-| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 8.00 |  | 1008.4039 | 3.00 | * |
-| 1008.4040 | 0.10 | * | 1008.5031 | 8.00 |  | 1008.5039 | 3.00 | * | 1008.5040 | 0.10 | * |
-| 1008.6010 | 57.00 |  | 1008.6041 | 8.00 |  | 1008.6049 | 5.00 | * | 1008.6050 | 0.50 | * |
-| 1008.9035 | 8.00 |  | 1008.9037 | 3.00 | * | 1008.9040 | 0.10 | * | 1101.0051 | 10.00 | * |
-| 1101.0059 | 14.00 | * | 1102.2010 | 21.05 |  | 1102.2020 | 9.00 |  | 1102.9013 | 16.00 | * |
-| 1102.9045 | 14.00 |  | 1102.9046 | 12.00 |  | 1102.9052 | 2.70 |  | 1102.9062 | 14.00 | * |
-| 1103.1112 | 13.00 | * | 1103.1192 | 11.00 | * | 1103.1320 | 10.00 |  | 1103.1390 | 21.50 |  |
-| 1103.1912 | 17.00 |  | 1103.1922 | 16.00 | * | 1103.1929 | 20.00 |  | 1103.1932 | 0.70 |  |
-| 1103.1993 | 11.00 | * | 1103.2012 | 10.00 | * | 1103.2022 | 14.00 |  | 1103.2092 | 10.00 | * |
-| 1104.1220 | 17.00 | * | 1104.1290 | 20.00 |  | 1104.1912 | 11.00 | * | 1104.1922 | 11.00 | * |
-| 1104.1929 | 20.65 | * | 1104.1993 | 11.00 | * | 1104.2220 | 20.00 |  | 1104.2230 | 16.00 | * |
-| 1104.2320 | 7.00 | * | 1104.2390 | 22.10 |  | 1104.2912 | 11.00 | * | 1104.2923 | 1.70 |  |
-| 1104.2932 | 20.65 | * | 1104.2933 | 10.00 | * | 1104.2993 | 9.00 | * | 1104.3070 | 3.70 |  |
+| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 8.00 |  | 1008.4039 | 1.00 | * |
+| 1008.4040 | 0.05 | * | 1008.5031 | 8.00 |  | 1008.5039 | 1.00 | * | 1008.5040 | 0.05 | * |
+| 1008.6010 | 57.00 |  | 1008.6041 | 8.00 |  | 1008.6049 | 5.00 |  | 1008.6050 | 0.50 |  |
+| 1008.9035 | 8.00 |  | 1008.9037 | 1.00 | * | 1008.9040 | 0.05 | * | 1101.0051 | 8.00 | * |
+| 1101.0059 | 12.00 | * | 1102.2010 | 21.05 |  | 1102.2020 | 9.00 |  | 1102.9013 | 16.00 |  |
+| 1102.9045 | 14.00 |  | 1102.9046 | 12.00 |  | 1102.9052 | 2.70 |  | 1102.9062 | 12.00 | * |
+| 1103.1112 | 11.00 | * | 1103.1192 | 9.00 | * | 1103.1320 | 10.00 |  | 1103.1390 | 21.50 |  |
+| 1103.1912 | 17.00 |  | 1103.1922 | 16.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 0.70 |  |
+| 1103.1993 | 9.00 | * | 1103.2012 | 8.00 | * | 1103.2022 | 14.00 |  | 1103.2092 | 8.00 | * |
+| 1104.1220 | 17.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 9.00 | * | 1104.1922 | 10.00 | * |
+| 1104.1929 | 20.35 | * | 1104.1993 | 9.00 | * | 1104.2220 | 20.00 |  | 1104.2230 | 16.00 |  |
+| 1104.2320 | 7.00 |  | 1104.2390 | 22.10 |  | 1104.2912 | 9.00 | * | 1104.2923 | 1.70 |  |
+| 1104.2932 | 20.35 | * | 1104.2933 | 9.00 | * | 1104.2993 | 7.00 | * | 1104.3070 | 3.70 |  |
 | 1104.3081 | 3.70 |  | 1104.3093 | 0.00 |  | 1105.1021 | 9.70 |  | 1105.2021 | 11.70 |  |
-| 1106.1010 | 0.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
+| 1106.1010 | 0.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
 | 1107.1094 | 2.70 |  | 1107.2013 | 2.70 |  | 1107.2094 | 2.70 |  | 1108.1120 | 0.00 |  |
 | 1108.1220 | 0.00 |  | 1108.1320 | 0.00 |  | 1108.1420 | 2.70 |  | 1108.1912 | 4.70 |  |
 | 1108.1992 | 4.70 |  | 1108.2020 | 5.70 |  | 1201.9010 | 0.00 |  | 1201.9021 | 0.10 |  |
@@ -2618,31 +2616,32 @@ Anhang 2
 | 1503.0010 | 0.00 |  | 1504.1091 | 0.00 |  | 1504.2010 | 0.00 |  | 1504.3010 | 0.00 |  |
 | 1505.0011 | 0.00 |  | 1505.0091 | 0.00 |  | 1506.0011 | 0.00 |  | 1506.0012 | 0.00 |  |
 | 1506.0019 | 0.00 |  | 1507.1010 | 0.00 |  | 1507.9011 | 0.00 |  | 1507.9091 | 0.00 |  |
-| 1508.1010 | 0.00 |  | 1508.9011 | 0.00 |  | 1508.9091 | 0.00 |  | 1509.1010 | 0.00 |  |
-| 1509.9010 | 0.00 |  | 1510.0010 | 0.00 |  | 1511.1010 | 0.00 |  | 1511.9011 | 0.00 |  |
-| 1511.9091 | 0.00 |  | 1512.1110 | 0.00 |  | 1512.1911 | 0.00 |  | 1512.1991 | 0.00 |  |
-| 1512.2110 | 0.00 |  | 1512.2910 | 0.00 |  | 1513.1110 | 0.00 |  | 1513.1911 | 0.00 |  |
-| 1513.1991 | 0.00 |  | 1513.2110 | 0.00 |  | 1513.2911 | 0.00 |  | 1513.2991 | 0.00 |  |
-| 1514.1110 | 0.00 |  | 1514.1910 | 0.00 |  | 1514.9110 | 0.00 |  | 1514.9910 | 0.00 |  |
-| 1515.1110 | 0.00 |  | 1515.1910 | 0.00 |  | 1515.2110 | 0.00 |  | 1515.2910 | 0.00 |  |
-| 1515.3010 | 0.00 |  | 1515.5011 | 0.00 |  | 1515.5020 | 0.00 |  | 1515.9011 | 0.00 |  |
+| 1508.1010 | 0.00 |  | 1508.9011 | 0.00 |  | 1508.9091 | 0.00 |  | 1509.2010 | 0.00 |  |
+| 1509.3010 | 0.00 |  | 1509.4010 | 0.00 |  | 1509.9010 | 0.00 |  | 1510.1010 | 0.00 |  |
+| 1510.9010 | 0.00 |  | 1511.1010 | 0.00 |  | 1511.9011 | 0.00 |  | 1511.9091 | 0.00 |  |
+| 1512.1110 | 0.00 |  | 1512.1911 | 0.00 |  | 1512.1991 | 0.00 |  | 1512.2110 | 0.00 |  |
+| 1512.2910 | 0.00 |  | 1513.1110 | 0.00 |  | 1513.1911 | 0.00 |  | 1513.1991 | 0.00 |  |
+| 1513.2110 | 0.00 |  | 1513.2911 | 0.00 |  | 1513.2991 | 0.00 |  | 1514.1110 | 0.00 |  |
+| 1514.1910 | 0.00 |  | 1514.9110 | 0.00 |  | 1514.9910 | 0.00 |  | 1515.1110 | 0.00 |  |
+| 1515.1910 | 0.00 |  | 1515.2110 | 0.00 |  | 1515.2910 | 0.00 |  | 1515.3010 | 0.00 |  |
+| 1515.5011 | 0.00 |  | 1515.5020 | 0.00 |  | 1515.6010 | 0.00 |  | 1515.9011 | 0.00 |  |
 | 1515.9021 | 0.00 |  | 1515.9031 | 0.00 |  | 1515.9091 | 0.00 |  | 1516.1010 | 0.00 |  |
-| 1516.2010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  | 1518.0011 | 0.00 |  |
-| 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  | 1702.3033 | 0.00 |  |
-| 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  | 1703.9091 | 7.00 | * |
-| 1802.0010 | 0.00 |  | 1905.9021 | 1.00 |  | 2102.1091 | 0.00 |  | 2102.2011 | 0.00 |  |
-| 2102.2021 | 0.00 |  | 2103.3011 | 9.70 |  | 2301.1011 | 0.00 |  | 2301.1019 | 0.00 |  |
-| 2301.2010 | 0.00 |  | 2302.1010 | 16.00 |  | 2302.3020 | 4.00 |  | 2302.4030 | 5.00 |  |
-| 2302.4091 | 5.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  | 2303.1012 | 0.00 |  |
-| 2303.1018 | 0.00 |  | 2303.2010 | 1.00 |  | 2303.3010 | 0.00 |  | 2304.0010 | 0.00 |  |
-| 2305.0010 | 0.00 |  | 2306.1010 | 0.70 |  | 2306.2010 | 0.00 |  | 2306.3010 | 0.00 |  |
-| 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  | 2306.6010 | 0.00 |  |
-| 2306.9011 | 12.70 |  | 2306.9021 | 0.00 |  | 2308.0020 | 3.70 |  | 2308.0030 | 0.00 |  |
-| 2308.0040 | 9.70 |  | 2308.0050 | 3.00 | * | 2308.0060 | 0.00 |  | 2309.9011 | 1.15 | * |
-| 2309.9041 | 0.00 |  | 2309.9081 | 161.70 | * | 2309.9082 | 1.15 | * | 2309.9089 | 1.15 | * |
-| 3505.1010 | 0.00 |  | 3505.2010 | 12.70 |  | 3809.1010 | 18.70 |  | 3823.1110 | 0.00 |  |
-| 3823.1210 | 4.70 |  | 3823.1910 | 0.00 |  |  |  |  |  |  |  |
-| **[1]**Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet. |  |  |  |  |  |  |  |  |  |  |  |
+| 1516.2010 | 0.00 |  | 1516.3010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  |
+| 1518.0011 | 0.00 |  | 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  |
+| 1702.3033 | 0.00 |  | 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  |
+| 1703.9091 | 6.00 | * | 1802.0010 | 0.00 |  | 1905.9021 | 1.00 |  | 2102.1091 | 0.00 |  |
+| 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 9.70 |  | 2301.1011 | 0.00 |  |
+| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 16.00 |  | 2302.3020 | 4.00 |  |
+| 2302.4030 | 5.00 |  | 2302.4091 | 5.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
+| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 1.00 |  | 2303.3010 | 0.00 |  |
+| 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.70 |  | 2306.2010 | 0.00 |  |
+| 2306.3010 | 0.00 |  | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  |
+| 2306.6010 | 0.00 |  | 2306.9011 | 12.70 |  | 2306.9021 | 0.00 |  | 2308.0020 | 3.70 |  |
+| 2308.0030 | 0.00 |  | 2308.0040 | 9.70 |  | 2308.0050 | 0.00 | * | 2308.0060 | 0.00 |  |
+| 2309.9011 | 0.40 | * | 2309.9041 | 0.00 |  | 2309.9081 | 161.60 | * | 2309.9082 | 0.40 | * |
+| 2309.9089 | 0.40 | * | 3505.1010 | 0.00 |  | 3505.2010 | 12.70 |  | 3809.1010 | 18.70 |  |
+| 3823.1110 | 0.00 |  | 3823.1210 | 4.70 |  |  |  |  |  |  |  |
+| **[1]** Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet. |  |  |  |  |  |  |  |  |  |  |  |
 
 Anhang 3
 
@@ -2730,7 +2729,7 @@ Anhang 3
 |  |  | [4] |
 | 07.6 | Übrige Milchprodukte | **[5]** |
 | 08 | Kasein | 697<br>**[5]** |
-| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt**[2] ohne 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.1010<br>(Bundesgesetz vom 13. Dezember 1974 über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten; SR *632.111.72*), 0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019, 0405.1099, 0405.2091, 0405.2099, 0405.9090[3] in Milchäquivalenten: 23 360 Tonnen pro Jahr[4] in Milchäquivalenten: 26 240 Tonnen**[5]****Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
+| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt**[2] ohne 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.2091<br>(Bundesgesetz vom 13. Dezember 1974 über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten; SR *632.111.72*), 0403.2029, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019, 0405.1099, 0405.2091, 0405.2099, 0405.9090[3] in Milchäquivalenten: 23 360 Tonnen pro Jahr[4] in Milchäquivalenten: 26 240 Tonnen**[5]****Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
 
 ## 5. Marktordnung Eier und Eiprodukte
 
@@ -2759,16 +2758,16 @@ Anhang 3
 | Nummer des Zollkontingents | Erzeugnis | Umfang des Zollkontingents (Tonnen) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| 14 | Kartoffeln und Kartoffelprodukte, davon: | **23 750** |
-| 14.1 | Saatkartoffeln | **4 000** |
-| 14.1.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: 1. Oktober bis 31. Dezember 2021 | **2000** |
-| 14.2 | Veredelungskartoffeln | **9 250** |
-| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: 15. September bis 31. Dezember 2021 | **20 000** |
-| 14.3 | Speisekartoffeln | **6 500** |
-| 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: 15. Mai bis 30. Juni 2021 | 5 000 |
-| 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2021: 1. bis 31. Juli 2021 | 5 000 |
-| 14.4 | Kartoffelprodukte | **4 000** |
-| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Frei****zonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR** *0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
+| 14 | Kartoffeln und Kartoffelprodukte, in Kartoffeläquivalenten, davon: | **23 750** |
+| 14.1 | Saatkartoffeln | **4000** |
+| 14.1.1 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 1. Januar bis 31. Dezember 2022 | 3000 |
+| 14.2 | Veredelungskartoffeln | **9250** |
+| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 1. Januar bis 30. Juni 2022 | 25 000 |
+| 14.3 | Speisekartoffeln | **6500** |
+| 14.4 | Kartoffelprodukte, davon: | **4000** |
+| 14.4.1 | Warenkategorie Halbfabrikate | **1500** |
+| 14.4.2 | Warenkategorie Fertigprodukte | **2500** |
+| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
 
 ## 8. Marktordnung Frisches Gemüse
 
@@ -2837,33 +2836,15 @@ Anhang 4
 
 | Zollkontingentsteilmenge | Periode für die Einfuhr zum KZA |
 |---|---|
-| 10 000 t brutto | 5. Januar – 31. Dezember |
-| 10 000 t brutto | 2. März – 31. Dezember |
+| 30 000 t brutto | 5. Januar – 31. Dezember |
+| 20 000 t brutto | 2. März – 31. Dezember |
 | 10 000 t brutto | 4. Mai – 31. Dezember |
-| 10 000 t brutto | 6. Juli – 31. Dezember |
-| 15 000 t brutto | 1. September – 31. Dezember |
-| 15 000 t brutto | 3. November – 31. Dezember |
+| 5000 t brutto | 1. September – 31. Dezember |
+| 5000 t brutto | 3. November – 31. Dezember |
 
 Anhang 5
 
 Anhang 6
-
-(Art. 50)
-
-# Gebührensätze im Warenverkehr mit dem Ausland
-
-Für Einfuhren mit GEB werden folgende Verwaltungsgebühren erhoben:
-
-| Warengruppe | Gebühr je veranlagte Warenpartie<br>(CHF) |
-|---|---|
-| a. Früchte und Gemüse, inklusive Tiefkühlgemüse und Setzzwiebeln | 5.– |
-| b. Früchte zu Most- und Brennzwecken, inklusive Obstprodukte | 5.– |
-| c. Kartoffeln, inklusive Saatkartoffeln und Kartoffelprodukte | 5.– |
-| d. ... |  |
-| e. Milchprodukte (ohne Käse und Quark) | 5.– |
-| f. Geflügel, Geflügelfleisch inklusive Zubereitungen | 5.– |
-| g. Lebende Tiere der Rindvieh-, Schweine-, Schaf- und Ziegengattung<br>Samen der Rindviehgattung, Fleisch und Schlachtnebenprodukte, <br>sowie Wurstwaren und ähnliche Erzeugnisse, inklusive Trockenfleisch, Fleischkonserven usw. | <br><br><br>5.– |
-| h. Weiss- und Rotwein sowie Traubensaft | 3.– |
 
 Anhang 7
 
@@ -2873,18 +2854,18 @@ Anhang 7
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^64]
+…[^68]
 
 [^1]: SR 910.1
-[^2]: SR 172.010
-[^3]: SR 631.0
-[^4]: SR 632.10
+[^2]: SR 631.0
+[^3]: SR 632.10
+[^4]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 696).
 [^5]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3617).
 [^6]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5521).
 [^7]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3931).
 [^8]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3931).
 [^9]: SR 531
-[^10]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft vom 1. Okt. 2021 bis zum 31. Dez. 2021 (AS 2021 513).
+[^10]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft vom 1. Okt. 2021 bis zum 28. Febr. 2022 (AS 2021 513, 679).
 [^11]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3931).
 [^12]: Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juni 2017 angepasst.
 [^13]: SR 531
@@ -2916,26 +2897,30 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^39]: SR 631.01
 [^40]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4545).
 [^41]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4545).
-[^42]: SR 0.631.256.934.953
-[^43]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6107).
-[^44]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6107).
-[^45]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5521).
-[^46]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017, mit Ausnahme von Art. 40 Abs. 3–5 und 41 Abs. 1 Bst. c, in Kraft seit 1. Jan. 2018 (AS 2016 4083).
-[^47]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5521).
-[^48]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5521).
-[^49]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3617).
-[^50]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6107).
-[^51]: Fassung gemäss Anhang der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-[^52]: SR 631.0
-[^53]: Fassung gemäss Anhang der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
-[^54]: SR 631.0
-[^55]: Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 979).
-[^56]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4693).
-[^57]: [AS 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 Anhang Ziff. 14 2583, 2002 1482 1789 2506 3486, 2003 529 Anhang Ziff. 6 5397, 2004 3055, 2005 503 Anhang Ziff. 5, 2006 867 Anhang Ziff. 5 889 2507 2995 Anhang 4 Ziff. II 11 4845, 2007 1469 Anhang 4 Ziff. 49 2327 3417 Ziff. III 2 4477 Ziff. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317]
-[^58]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
-[^59]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016 (AS 2016 4083). Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
-[^60]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6107). Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
-[^61]: Eingefügt durch Ziff. I 1 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020, in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
-[^62]: Dieser Art. hat eine neue Fassung (AS 2020 5521).
-[^63]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4083).
-[^64]: Die Änderungen können unter AS 2011 5325 konsultiert werden.
+[^42]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^43]: SR 0.631.256.934.953
+[^44]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5521).
+[^45]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6107).
+[^46]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6107).
+[^47]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5521).
+[^48]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017, mit Ausnahme von Art. 40 Abs. 3–5 und 41 Abs. 1 Bst. c, in Kraft seit 1. Jan. 2018 (AS 2016 4083).
+[^49]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5521).
+[^50]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5521).
+[^51]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5521).
+[^52]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5521).
+[^53]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3617).
+[^54]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6107).
+[^55]: Fassung gemäss Anhang der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
+[^56]: SR 631.0
+[^57]: Fassung gemäss Anhang der V vom 2. April 2014, in Kraft seit 1. Juli 2014 (AS 2014 979).
+[^58]: SR 631.0
+[^59]: Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014 (AS 2014 979).
+[^60]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 696).
+[^61]: [AS 1998 3125; 1999 3628; 2000 384, 2838; 2001 299, 2091 Anhang Ziff. 14, 2583; 2002 1482, 1789, 2506, 3486; 2003 529 Anhang Ziff. 6, 5397; 2004 3055; 2005 503 Anhang Ziff. 5; 2006 867 Anhang Ziff. 5, 889, 2507, 2995 Anhang 4 Ziff. II 11, 4845; 2007 1469 Anhang 4 Ziff. 49, 2327, 3417 Ziff. III 2, 4477 Ziff. IV 62, 4631, 4971, 6225; 2008 3559, 3817; 2009 1265, 2585, 5871; 2010 727, 2323, 3565, 5539; 2011 2395, 4389, 4463, 4773, 5313, 5317]
+[^62]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
+[^63]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016 (AS 2016 4083). Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
+[^64]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6107). Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3617).
+[^65]: Eingefügt durch Ziff. I 1 der COVID-19-Verordnung Landwirtschaft vom 1. April 2020, in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1141).
+[^66]: Dieser Art. hat eine neue Fassung (AS 2020 5521).
+[^67]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4083).
+[^68]: Die Änderungen können unter AS 2011 5325 konsultiert werden.
