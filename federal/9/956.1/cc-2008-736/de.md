@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG)"
 short: "FINMAG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2008-736-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-736-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Eidgenössische Finanzmarktaufsicht
 
 (Finanzmarktaufsichtsgesetz, FINMAG)
 
-vom 22. Juni 2007 (Stand am 1. Januar 2020)
+vom 22. Juni 2007 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -56,7 +56,7 @@ Der Finanzmarktaufsicht unterstehen:
 
 - a. die Personen, die nach den Finanzmarktgesetzen eine Bewilligung, eine Anerkennung, eine Zulassung oder eine Registrierung der Finanzmarktaufsichtsbehörde benötigen; und
 - b. die kollektiven Kapitalanlagen;
-- c.[^17] ...
+- c.[^17] …
 
 ###### Art. 4[^18] Ziele der Finanzmarktaufsicht
 
@@ -234,7 +234,7 @@ Sie erlässt Ausführungsbestimmungen über:
 
 Die Aufsichtsabgabe wird nach folgenden Kriterien bemessen:
 
-- a.[^30] ...
+- a.[^30] …
 - a<sup>bis</sup>.[^31] Für die Beaufsichtigten nach Artikel 1a des Bankengesetzes vom 8. November 1934[^32], nach Artikel 2 Absatz 1 Buchstabe e des Finanzinstitutsgesetzes vom 15. Juni 2018[^33] und nach dem Pfandbriefgesetz vom 25. Juni 1930[^34] sind Bilanzsumme und Effektenumsatz massgebend; für die Beaufsichtigten nach Artikel 2 Absatz 1 Buchstaben c und d des Finanzinstitutsgesetzes sind die Höhe des verwalteten Vermögens, der Bruttoertrag und die Betriebsgrösse massgebend; für die Beaufsichtigten nach Artikel 1*b* des Bankengesetzes sind Bilanzsumme und Bruttoertrag massgebend.
 - a<sup>ter</sup>.[^35] Für die Beaufsichtigten nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^36] sind Bilanzsumme und Effektenumsatz oder, wenn keine Effekten umgesetzt werden, der Bruttoertrag massgebend.
 - b. Für die Beaufsichtigten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^37] sind die Höhe des verwalteten Vermögens, der Bruttoertrag und die Betriebsgrösse massgebend.
@@ -606,23 +606,23 @@ Als Niederlassungen gelten:
 - a. Tochtergesellschaften, Zweigniederlassungen und Vertretungen von Beaufsichtigten oder ausländischen Instituten; und
 - b. andere Unternehmungen, soweit ihre Tätigkeit von einer Finanzmarktaufsichtsbehörde in die konsolidierte Aufsicht einbezogen wird.
 
-# 3. Titel:[^80] Aufsicht über Vermögensverwalter, Trustees und Handelsprüfer
+# 3. Titel:[^80] Aufsicht über Vermögensverwalter und Trustees[^81]
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
 ###### Art. 43a Aufsichtsorganisation
 
-<sup>1</sup> Die laufende Aufsicht über Vermögensverwalter und Trustees nach Artikel 17 des Finanzinstitutsgesetzes vom 15. Juni 2018[^81] und über Handelsprüfer nach Artikel 42<sup>bis</sup> des Edelmetallkontrollgesetzes vom 20. Juni 1933[^82] wird von einer oder mehreren Aufsichtsorganisationen mit Sitz in der Schweiz ausgeübt.
+<sup>1</sup> Die laufende Aufsicht über Vermögensverwalter und Trustees nach Artikel 17 des Finanzinstitutsgesetzes vom 15. Juni 2018[^82] wird von einer oder mehreren Aufsichtsorganisationen mit Sitz in der Schweiz ausgeübt.[^83]
 
 <sup>2</sup> Die Aufsichtsorganisation bedarf vor der Aufnahme ihrer Aufsichtstätigkeit einer Bewilligung der FINMA und wird von ihr beaufsichtigt.
 
-<sup>3</sup> Die Aufsichtsorganisation kann auch Finanzintermediäre nach Artikel 2 Absatz 3 des Geldwäschereigesetzes vom 10. Oktober 1997[^83] (GwG) hinsichtlich der Einhaltung der Pflichten nach GwG beaufsichtigen, sofern sie über eine Anerkennung als Selbstregulierungsorganisation nach Artikel 24 GwG verfügt.
+<sup>3</sup> Die Aufsichtsorganisation kann auch Finanzintermediäre nach Artikel 2 Absatz 3 des Geldwäschereigesetzes vom 10. Oktober 1997[^84] (GwG) hinsichtlich der Einhaltung der Pflichten nach GwG beaufsichtigen, sofern sie über eine Anerkennung als Selbstregulierungsorganisation nach Artikel 24 GwG verfügt.
 
 <sup>4</sup> Ist sie nach Absatz 3 auch als Selbstregulierungsorganisation tätig, sorgt sie dafür, dass dies gegen aussen jederzeit erkennbar ist.
 
 ###### Art. 43b Laufende Aufsicht
 
-<sup>1</sup> Die Aufsichtsorganisation überprüft laufend, ob die Vermögensverwalter und Trustees nach Artikel 17 des Finanzinstitutsgesetzes vom 15. Juni 2018[^84] und Handelsprüfer nach Artikel 42<sup>bis</sup> des Edelmetallkontrollgesetzes vom 20. Juni 1933[^85] die für sie massgeblichen Finanzmarktgesetze einhalten.
+<sup>1</sup> Die Aufsichtsorganisation überprüft laufend, ob die Vermögensverwalter und Trustees nach Artikel 17 des Finanzinstitutsgesetzes vom 15. Juni 2018[^85] die für sie massgeblichen Finanzmarktgesetze einhalten.[^86]
 
 <sup>2</sup> Stellt die Aufsichtsorganisation Verletzungen aufsichtsrechtlicher Bestimmungen oder sonstige Missstände fest, so setzt sie der oder dem geprüften Beaufsichtigten eine angemessene Frist zur Herstellung des ordnungsgemässen Zustandes. Wird die Frist nicht eingehalten, so informiert sie unverzüglich die FINMA.
 
@@ -660,7 +660,7 @@ Als Niederlassungen gelten:
 
 <sup>4</sup> Die Mitglieder der Geschäftsleitung müssen von den durch die Aufsichtsorganisation Beaufsichtigten unabhängig sein.
 
-<sup>5</sup> Die mit der Aufsicht betrauten Personen müssen von den durch sie Beaufsichtigten unabhängig sein. Die Aufgaben einer Aufsichtsorganisation nach diesem Gesetz und diejenigen einer Selbstregulierungsorganisation nach dem GwG[^86] können durch dieselben Personen geleitet und durch dasselbe Personal wahrgenommen werden.
+<sup>5</sup> Die mit der Aufsicht betrauten Personen müssen von den durch sie Beaufsichtigten unabhängig sein. Die Aufgaben einer Aufsichtsorganisation nach diesem Gesetz und diejenigen einer Selbstregulierungsorganisation nach dem GwG[^87] können durch dieselben Personen geleitet und durch dasselbe Personal wahrgenommen werden.
 
 ###### Art. 43f Finanzierung und Reserven
 
@@ -714,7 +714,7 @@ Artikel 23 gilt sinngemäss.
 
 Die Aufsichtsorganisation kann die Prüfung der von ihr Beaufsichtigten selbst ausführen oder sie durch Prüfgesellschaften ausführen lassen, die:
 
-- a. von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^87] zugelassen sind;
+- a. von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^88] zugelassen sind;
 - b. für diese Prüfung ausreichend organisiert sind; und
 - c. keine andere nach den Finanzmarktgesetzen bewilligungspflichtige Tätigkeit ausüben.
 
@@ -735,37 +735,37 @@ Bei Prüfungen durch eine Prüfgesellschaft nach Absatz 1 müssen leitende Prüf
 
 <sup>2</sup> Die Beaufsichtigten und die Prüfgesellschaften, die bei ihnen Prüfungen durchführen, müssen der Aufsichtsorganisation zudem unverzüglich Vorkommnisse melden, die für die Aufsicht von wesentlicher Bedeutung sind.
 
-# 4. Titel: Strafbestimmungen[^88]
+# 4. Titel: Strafbestimmungen[^89]
 
-###### Art. 44 Tätigkeit ohne Bewilligung, Anerkennung, Zulassung, Registrierung oder Anschluss an eine Selbstregulierungsorganisation[^89]
+###### Art. 44 Tätigkeit ohne Bewilligung, Anerkennung, Zulassung, Registrierung oder Anschluss an eine Selbstregulierungsorganisation[^90]
 
-<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich ohne Bewilligung, Anerkennung, Zulassung, Registrierung oder Anschluss an eine Selbstregulierungsorganisation nach Artikel 24 Absatz 1 GwG[^90] eine nach den Finanzmarktgesetzen bewilligungs-, anerkennungs-, zulassungs- oder registrierungspflichtige Tätigkeit oder eine Tätigkeit, die den Anschluss an eine Selbstregulierungsorganisation voraussetzt, ausübt.[^91]
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich ohne Bewilligung, Anerkennung, Zulassung, Registrierung oder Anschluss an eine Selbstregulierungsorganisation nach Artikel 24 Absatz 1 GwG[^91] eine nach den Finanzmarktgesetzen bewilligungs-, anerkennungs-, zulassungs- oder registrierungspflichtige Tätigkeit oder eine Tätigkeit, die den Anschluss an eine Selbstregulierungsorganisation voraussetzt, ausübt.[^92]
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> ...[^92]
+<sup>3</sup> …[^93]
 
 ###### Art. 45 Erteilen falscher Auskünfte
 
-<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich der FINMA, einer Prüfgesellschaft, einer Aufsichtsorganisation, einer Selbstregulierungsorganisation, einer oder einem Beauftragten falsche Auskünfte erteilt.[^93]
+<sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich der FINMA, einer Prüfgesellschaft, einer Aufsichtsorganisation, einer Selbstregulierungsorganisation, einer oder einem Beauftragten falsche Auskünfte erteilt.[^94]
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> ...[^94]
+<sup>3</sup> …[^95]
 
-###### Art. 46 Pflichtverletzungen der Beauftragten[^95]
+###### Art. 46 Pflichtverletzungen der Beauftragten[^96]
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich als Beauftragte oder Beauftragter die aufsichtsrechtlichen Bestimmungen grob verletzt, indem sie oder er:[^96]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich als Beauftragte oder Beauftragter die aufsichtsrechtlichen Bestimmungen grob verletzt, indem sie oder er:[^97]
 
-- a.[^97] im Bericht wesentliche falsche Angaben macht oder wesentliche Tatsachen verschweigt;
+- a.[^98] im Bericht wesentliche falsche Angaben macht oder wesentliche Tatsachen verschweigt;
 - b. eine vorgeschriebene Meldung an die FINMA nicht erstattet; oder
 - c. eine Aufforderung nach Artikel 27 an die oder den geprüften Beaufsichtigten unterlässt.
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> ...[^98]
+<sup>3</sup> …[^99]
 
 ###### Art. 47 Prüfung der Jahresrechnung
 
@@ -773,27 +773,27 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-- a.[^99] die nach den Finanzmarktgesetzen vorgeschriebene Jahresrechnung nicht durch eine zugelassene Prüfgesellschaft prüfen oder eine von der FINMA oder einer Aufsichtsorganisation angeordnete Prüfung nicht vornehmen lässt;
+- a.[^100] die nach den Finanzmarktgesetzen vorgeschriebene Jahresrechnung nicht durch eine zugelassene Prüfgesellschaft prüfen oder eine von der FINMA oder einer Aufsichtsorganisation angeordnete Prüfung nicht vornehmen lässt;
 - b. die Pflichten, die ihm oder ihr gegenüber der Prüfgesellschaft oder gegenüber der oder dem Beauftragten obliegen, nicht erfüllt.
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> ...[^100]
+<sup>3</sup> …[^101]
 
-###### Art. 48 Missachten von Verfügungen[^101]
+###### Art. 48 Missachten von Verfügungen[^102]
 
 Mit Busse bis zu 100 000 Franken wird bestraft, wer einer von der FINMA unter Hinweis auf die Strafdrohung dieses Artikels ergangenen rechtskräftigen Verfügung oder einem Entscheid der Rechtsmittelinstanzen vorsätzlich nicht Folge leistet.
 
 ###### Art. 49 Widerhandlungen in Geschäftsbetrieben
 
-Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7 des BG vom 22. März 1974[^102] über das Verwaltungsstrafrecht), wenn:
+Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7 des BG vom 22. März 1974[^103] über das Verwaltungsstrafrecht), wenn:
 
 - a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, welche im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
 - b. für die Widerhandlungen gegen die Strafbestimmungen dieses Gesetzes oder der Finanzmarktgesetze eine Busse von höchstens 50 000 Franken in Betracht fällt.
 
 ###### Art. 50 Zuständigkeit
 
-<sup>1</sup> Für die Widerhandlungen gegen die Strafbestimmungen dieses Gesetzes oder der Finanzmarktgesetze ist das Bundesgesetz vom 22. März 1974[^103] über das Verwaltungsstrafrecht anwendbar, soweit das vorliegende Gesetz oder die Finanzmarktgesetze nichts anderes bestimmen. Verfolgende und urteilende Behörde ist das EFD.
+<sup>1</sup> Für die Widerhandlungen gegen die Strafbestimmungen dieses Gesetzes oder der Finanzmarktgesetze ist das Bundesgesetz vom 22. März 1974[^104] über das Verwaltungsstrafrecht anwendbar, soweit das vorliegende Gesetz oder die Finanzmarktgesetze nichts anderes bestimmen. Verfolgende und urteilende Behörde ist das EFD.
 
 <sup>2</sup> Ist die gerichtliche Beurteilung verlangt worden oder hält das EFD die Voraussetzungen für eine Freiheitsstrafe oder eine freiheitsentziehende Massnahme für gegeben, so untersteht die strafbare Handlung der Bundesgerichtsbarkeit. In diesem Fall überweist das EFD die Akten der Bundesanwaltschaft zuhanden des Bundesstrafgerichts. Die Überweisung gilt als Anklage. Die Artikel 73–83 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht gelten sinngemäss.
 
@@ -809,11 +809,11 @@ Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Ste
 
 Die Verfolgung von Übertretungen dieses Gesetzes und der Finanzmarktgesetze verjährt nach sieben Jahren.
 
-# 5. Titel: Verfahren und Rechtsschutz[^104]
+# 5. Titel: Verfahren und Rechtsschutz[^105]
 
 ###### Art. 53 Verwaltungsverfahren
 
-Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^105] über das Verwaltungsverfahren.
+Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^106] über das Verwaltungsverfahren.
 
 ###### Art. 54 Rechtsschutz
 
@@ -821,11 +821,11 @@ Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Deze
 
 <sup>2</sup> Die FINMA ist zur Beschwerde an das Bundesgericht berechtigt.
 
-# 6. Titel: Schlussbestimmungen[^106]
+# 6. Titel: Schlussbestimmungen[^107]
 
-## 1. Kapitel: Vollzug[^107]
+## 1. Kapitel: Vollzug[^108]
 
-###### Art. 55[^108] Ausführungsbestimmungen
+###### Art. 55[^109] Ausführungsbestimmungen
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen. Dabei berücksichtigt er die Regulierungsgrundsätze nach Artikel 7 Absatz 2 und richtet seine Regulierung grundsätzlich auf die Mehrheit der jeweiligen Beaufsichtigten aus. Vorbehalten bleiben höhere Anforderungen insbesondere bei Risiken für die Stabilität des Finanzsystems.
 
@@ -835,15 +835,15 @@ Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 20. Deze
 
 Die FINMA ist zuständig für den Vollzug dieses Gesetzes und der Finanzmarktgesetze.
 
-## 2. Kapitel: Änderung anderer Erlasse[^109]
+## 2. Kapitel: Änderung anderer Erlasse[^110]
 
 ###### Art. 57
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-## 3. Kapitel: Übergangsbestimmungen[^110]
+## 3. Kapitel: Übergangsbestimmungen[^111]
 
-###### Art. 58[^111] Übergangsbestimmung zur Änderung vom 15. Juni 2018
+###### Art. 58[^112] Übergangsbestimmung zur Änderung vom 15. Juni 2018
 
 Bewilligungsgesuche nach Artikel 43*c*Absatz 1 sind innert sechs Monaten nach Inkrafttreten der Änderung vom 15. Juni 2018 einzureichen. Die FINMA entscheidet innert sechs Monaten nach Eingang eines Bewilligungsgesuchs.
 
@@ -868,7 +868,7 @@ Die FINMA gilt als zuständige Arbeitgeberin für die Rentenbezügerinnen und �
 
 <sup>2</sup> Liegt der Beginn der Arbeitsunfähigkeit, deren Ursache zu einem späteren Zeitpunkt zur Invalidität führt, vor dem Inkrafttreten dieses Gesetzes und beginnt die Rente erst nach seinem Inkrafttreten zu laufen, so gilt die FINMA ebenfalls als zuständige Arbeitgeberin.
 
-## 4. Kapitel: Referendum und Inkrafttreten[^112]
+## 4. Kapitel: Referendum und Inkrafttreten[^113]
 
 ###### Art. 61
 
@@ -876,7 +876,7 @@ Die FINMA gilt als zuständige Arbeitgeberin für die Rentenbezügerinnen und �
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^113] <br>Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20, <br>21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4; Anhang Ziffer 4 <br>(Verwaltungsgerichtsgesetz), Gliederungstitel vor Artikel 31 und 33 Buchstabe b: <br>1. Februar 2008 <br>Übrige Bestimmungen: 1. Januar 2009
+Datum des Inkrafttretens:[^114] <br>Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20, <br>21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4; Anhang Ziffer 4 <br>(Verwaltungsgerichtsgesetz), Gliederungstitel vor Artikel 31 und 33 Buchstabe b: <br>1. Februar 2008 <br>Übrige Bestimmungen: 1. Januar 2009
 
 Anhang
 
@@ -886,7 +886,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^114]
+…[^115]
 
 [^1]: SR 101
 [^2]: BBl 2006 2829
@@ -968,37 +968,38 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^78]: Eingefügt durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^79]: Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^80]: Eingefügt durch Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^81]: SR 954.1
-[^82]: SR 941.31
-[^83]: SR 955.0
-[^84]: SR 954.1
-[^85]: SR 941.31
-[^86]: SR 955.0
-[^87]: SR 221.302
-[^88]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^81]: Fassung gemäss Anhang 1 Ziff. 4 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^82]: SR 954.1
+[^83]: Fassung gemäss Anhang 1 Ziff. 4 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^84]: SR 955.0
+[^85]: SR 954.1
+[^86]: Fassung gemäss Anhang 1 Ziff. 4 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^87]: SR 955.0
+[^88]: SR 221.302
 [^89]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^90]: SR 955.0
-[^91]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^92]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^93]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^94]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^95]: Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^90]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^91]: SR 955.0
+[^92]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^93]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^94]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^95]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^96]: Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^97]: Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^98]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^99]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^100]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^101]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^102]: SR 313.0
+[^98]: Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^99]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^100]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^101]: Aufgehoben durch Anhang Ziff. 13 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^102]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^103]: SR 313.0
-[^104]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^105]: SR 172.021
-[^106]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^104]: SR 313.0
+[^105]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^106]: SR 172.021
 [^107]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^108]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^109]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^110]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^111]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^112]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^113]: AS 2008 5205
-[^114]: Die Änderungen können unter AS 2008 5207 konsultiert werden.
+[^113]: Fassung gemäss Anhang Ziff. II 16 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^114]: AS 2008 5205
+[^115]: Die Änderungen können unter AS 2008 5207 konsultiert werden.
