@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Verordnung vom 22. September 1997 über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die biologische Landwirtschaft <br>und die Kennzeichnung bi
 
 (Bio-Verordnung)
 
-vom 22. September 1997 (Stand am 1. Januar 2021)
+vom 22. September 1997 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -310,7 +310,7 @@ In Absprache mit der Zertifizierungsstelle können jedoch angebunden gehalten we
 - a. einzelne Tiere für begrenzte Zeit aus Sicherheits- bzw. Tierschutzgründen;
 - b.[^75] Tiere der Rindergattung, sofern die Bestimmungen über den regelmässigen Auslauf im Freien nach Artikel 75 DZV[^76] eingehalten werden.
 
-<sup>3</sup> ...[^77]
+<sup>3</sup> …[^77]
 
 ###### Art. 15b[^78] Sömmerung
 
@@ -393,7 +393,7 @@ Für die Verwendung von Tierarzneimitteln in der biologischen Tierhaltung gelten
 
 <sup>6</sup> Bei bestehender Gefährdung der Tiergesundheit sind Impfungen und Entwurmungen erlaubt.
 
-<sup>7</sup> ...[^95]
+<sup>7</sup> …[^95]
 
 <sup>8</sup> Die Wartezeit zwischen der letzten Verabreichung eines chemisch-synthetischen allopathischen Tierarzneimittels unter normalen Anwendungsbedingungen und der Gewinnung von einem solchen Tier stammenden Lebensmitteln aus biologischer Landwirtschaft muss doppelt so lang sein wie die gesetzlich vorgeschriebene Zeit. Dies gilt nicht für die Verabreichung von Mitteln zur Trockenstellung von Kühen mit Euterproblemen.
 
@@ -439,7 +439,7 @@ Nutztiere, die nicht aus Biobetrieben stammen, und die nach dem Beginn der Umste
 - d. Geflügel für die Fleischerzeugung, das eingestallt wurde, bevor es drei Tage alt war, während mindestens 56 Tagen;
 - e. Geflügel für die Eiererzeugung während mindestens 6 Wochen.
 
-<sup>3</sup> ...[^105]
+<sup>3</sup> …[^105]
 
 <sup>4</sup> Sind zur Ergänzung der natürlichen Bestandesvergrösserung oder zur Bestandeserneuerung Tiere aus Biobetrieben nicht in ausreichender Menge verfügbar, so dürfen in Absprache mit der Zertifizierungsstelle nullipare weibliche Jungtiere alljährlich in einem Umfang von bis zu 10 Prozent des Bestands an ausgewachsenen Tieren der Pferde- oder Rindergattung, einschliesslich der Bubalus- und Bison-Arten, oder bis zu 20 Prozent des Bestands an ausgewachsenen Schweinen, Schafen oder Ziegen aus nicht biologischen Betrieben eingestallt werden. Für Biobetriebe mit weniger als 10 Tieren der Rinder- oder der Pferdegattung oder mit weniger als fünf Schweinen, Schafen oder Ziegen ist die Erneuerung auf ein Tier im Jahr beschränkt.
 
@@ -506,7 +506,7 @@ Verarbeitete biologische Lebensmittel müssen folgende Anforderungen erfüllen:
 - b.[^112] Es dürfen nur Zusatzstoffe, Verarbeitungshilfsstoffe, Aromastoffe, Wasser, Salz, Zubereitungen aus Mikroorganismen und Enzymen, Mineralstoffe (einschliesslich Spurenelemente), Vitamine sowie Aminosäuren und andere Mikronährstoffe in Lebensmitteln verwendet werden, wenn sie nach Artikel 16*k* für die Verwendung in der biologischen Produktion zugelassen worden sind.
 - c. Nicht biologische Zutaten landwirtschaftlichen Ursprungs[^113] dürfen nur verwendet werden, wenn sie nach Artikel 16*k* zugelassen worden sind.
 - d. Eine biologische Zutat darf nicht zusammen mit der gleichen nicht biologischen oder im Rahmen der Umstellung erzeugten Zutat verwendet werden.
-- e.[^114] ...
+- e.[^114] …
 - f. Das Erzeugnis und seine Zutaten dürfen nicht mit ionisierenden Strahlen behandelt werden.
 
 <sup>3</sup> Es dürfen keine Stoffe verwendet werden und keine Verfahren zur Anwendung kommen, die bei der Verarbeitung und Lagerung biologischer Lebensmittel verloren gegangene Eigenschaften wiederherstellen, das Ergebnis nachlässiger Verarbeitung korrigieren oder anderweitig in Bezug auf die tatsächliche Beschaffenheit dieser Erzeugnisse irreführend sein könnten.
@@ -577,11 +577,11 @@ Erzeugnisse, die nicht zum Verzehr bestimmt sind, dürfen nur dann als biologisc
 - a. sich die Kennzeichnung eindeutig auf die landwirtschaftliche Erzeugung bezieht;
 - b. sie biologisch produziert oder aufbereitet oder nach Artikel 22 eingeführt wurden;
 - c.[^123] sie von einem Unternehmen produziert, aufbereitet, eingeführt, gelagert oder vermarktet wurden, das einem Kontrollsystem nach dem 5. Kapitel unterliegt;
-- d.[^124] ...
+- d.[^124] …
 
 <sup>2</sup> Das WBF kann zusätzliche Vorschriften für Futtermittel, vegetatives Vermehrungsmaterial und Saatgut für den Anbau erlassen.[^125]
 
-<sup>3</sup> ...[^126]
+<sup>3</sup> …[^126]
 
 ###### Art. 18[^127] Verarbeitete Lebensmittel
 
@@ -646,7 +646,7 @@ Die Angaben nach Artikel 21*a* müssen folgende Anforderungen erfüllen:
 
 - a. Sie dürfen durch Farbe, Format oder Schriftstil des Futtermittels nicht stärker hervorgehoben sein als die Beschreibung oder die Bezeichnung des Futtermittels.
 - b. Sie müssen im selben Sichtfeld, bezogen auf die organische Substanz, den prozentualen Anteil an Futtermitteln, die auf biologischen Flächen und Futtermitteln, die auf Umstellungsflächen produziert wurden, angeben.
-- c.[^137] ...
+- c.[^137] …
 - d. Sie müssen mit einer Auflistung der Bezeichnungen der Futtermittel-Ausgangsprodukte aus biologischem Landbau oder aus Umstellungsproduktion versehen sein.
 
 ###### Art. 21c[^138] Gemeinsame Kennzeichnungsbestimmungen
@@ -815,7 +815,7 @@ Die Zertifizierungsstellen müssen für ihre Tätigkeit gemäss dieser Verordnun
 Die Zertifizierungsstellen haben insbesondere:
 
 - a.[^168] die Anforderungen und Auflagen nach Artikel 28 zu erfüllen;
-- b.[^169] ...
+- b.[^169] …
 - c. die betreffende schweizerische Gesetzgebung zu kennen.
 
 <sup>3</sup> Mit dem Anerkennungsgesuch ist darzulegen, dass die Anforderungen nach den Absätzen 1 und 2 erfüllt werden.
@@ -920,7 +920,7 @@ In folgenden Fällen informiert die Zertifizierungsstelle unverzüglich das BLW 
 
 <sup>6</sup> Das BLW und das zuständige Organ der kantonalen Lebensmittelkontrolle können bei der Zertifizierungsstelle jede weitere Information über Unregelmässigkeiten oder Verstösse anfordern. Die Zertifizierungsstelle übermittelt diese Informationen unverzüglich.
 
-# 6. und 7. Kapitel:[^181] ...
+# 6. und 7. Kapitel:[^181] …
 
 # 8. Kapitel: Schlussbestimmungen
 
@@ -955,7 +955,7 @@ Die Überwachungstätigkeit des BLW umfasst insbesondere:
 
 <sup>3</sup> Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anforderungen nach den Artikeln 28 und 29 Absatz 2 erfüllt sind.
 
-<sup>4</sup> ...[^184]
+<sup>4</sup> …[^184]
 
 <sup>5</sup> Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfassen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen bei Unregelmässigkeiten.
 
@@ -1014,7 +1014,7 @@ Das WBF regelt ausserdem insbesondere:
 
 ###### Art. 35
 
-...[^191]
+…[^191]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
@@ -1030,7 +1030,7 @@ Das WBF regelt ausserdem insbesondere:
 
 <sup>1bis</sup> Betriebe, die gestützt auf die Übergangsbestimmung nach Absatz 1 im Jahr 2008 einzelne Parzellen im Weinbau unabhängig vom Rest des Betriebes biologisch bewirtschafteten, können diese Parzellen unter denselben Voraussetzungen noch bis zum 31. Dezember 2011 biologisch bewirtschaften.[^198]
 
-<sup>2</sup> ...[^199]
+<sup>2</sup> …[^199]
 
 <sup>3</sup> Die Zertifizierungsstelle trifft geeignete Kontrollmassnahmen, insbesondere bezüglich der Warenflüsse und der Rückstände unzulässiger Hilfsstoffe. Das WBF kann Mindestanforderungen für diese Kontrollmassnahmen erlassen.
 
@@ -1055,7 +1055,7 @@ Ziegen dürfen bis zum 31. Dezember 2022 in bereits vor dem 1. Januar 2001 beste
 - a. die Vorschriften über den regelmässigen Auslauf im Freien eingehalten werden; und
 - b. die Tiere auf reichlich mit Einstreu versehenen Flächen gehalten und individuell betreut werden.
 
-<sup>2</sup> ...[^206]
+<sup>2</sup> …[^206]
 
 ###### Art. 39e[^207]
 
@@ -1206,7 +1206,7 @@ Die Tiere müssen dauerhaft mit einer artgerechten Kennzeichnung versehen sein, 
 
 ## 3.3 Aufzeichnungen
 
-Nach der TVD-Verordnung vom 26. Oktober 2011[^218] führt jeder Tierhalter und jede Tierhalterin ein Verzeichnis der Tiere der Rinder- und Schweinegattung und der Equiden, die auf dem Betrieb gehalten werden. Für die übrigen Tiere wird ein Verzeichnis in Form eines Registers geführt; es muss der Zertifizierungsstelle am Betriebssitz ständig zugänglich gehalten werden. Folgende Aufzeichnungen, die lückenlos Aufschluss über die Bestands- oder Herdenführung geben müssen, gelten für alle Tierarten und müssen zumindest die folgenden Angaben umfassen:
+Jeder Tierhalter und jede Tierhalterin muss ein Verzeichnis der Tiere auf der Tierhaltung führen, das lückenlos Aufschluss über die Bestandsführung geben muss. Bei Tieren der Rindergattung, Büffeln und Bisons, Equiden sowie bei Tieren der Schaf- und der Ziegengattung kann dieses Verzeichnis durch die Auflistung aus der Tierverkehrsdatenbank nach Artikel 36 Absatz 1 Buchstabe b der Verordnung vom 3. November 2021[^218] über die Identitas AG und die Tierverkehrsdatenbank ersetzt werden. Das Verzeichnis muss der Zertifizierungsstelle zugänglich gehalten werden. Das Verzeichnis muss zumindest die folgenden Angaben umfassen:
 
 - a. Tierzugänge: Herkunft und Zeitpunkt des Zugangs, Umstellungszeitraum, Kennzeichen, tierärztliche Vorgeschichte;
 - b. Tierabgänge: Alter, Anzahl der Tiere, Gewicht im Fall der Schlachtung, Kennzeichen und Empfänger;

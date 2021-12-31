@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinance of 22 September 1997 on Organic Farming and the Labelling of Organically Produced Products and Foodstuffs (Organic Farming Ordinance)"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Organic Farming and the Labelling of<br>Organically Produced Pro
 
 (Organic Farming Ordinance)
 
-of 22 September 1997 (Status as of 1 January 2021)
+of 22 September 1997 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -1050,7 +1050,7 @@ Until stockfarming regulations laid down in Article 15 paragraph 3 are enacted, 
 
 <sup>1</sup>
 
-Goats may be tethered until 31 December 2018 in buildings that already existed before 1 January 2001 provided that:[^205]
+Goats may be tethered until 31 December 2022 in buildings that already existed before 1 January 2001 provided that:[^205]
 
 - a. the regulations governing regular outdoor exercise are complied with; and
 - b. animals are kept in comfortably littered areas and individually managed.
@@ -1206,7 +1206,7 @@ The livestock shall be identified permanently using techniques adapted to each s
 
 ## 3.3 Records
 
-Under the Ordinance on the Trade in Livestock Database of 26 October 2011[^218], every stockfarmer shall keep a list of animals of the bovine and pig species and equidae which are kept on the holding. An inventory in the form of a register shall be kept for all other livestock; it must be kept available to the certification body at all times at the address of the holding. The following records, which are to provide a full description of the herd or flock management system, apply to all species of livestock and shall comprise at least the following information:
+Every stockfarmer shall maintain a register of animals kept as livestock that provides a full description of the herd management system. In the case of animals of the bovine or pig species, buffalo and bison, equidae and animals of the ovine and caprine species, this register may be replaced by the list from the Animal Tracing Database in accordance with Article 36 paragraph 1 letter b of the Ordinance of 3 November 2021[^218] on Identitas AG and the Animal Tracing Database. The register must be made available to the certification body. The register must contain at least the following information:
 
 - a. as regards livestock arriving at the holding: origin and date of arrival, conversion period, identification mark, veterinary record;
 - b. as regards livestock leaving the holding: age, number of head, weight in case of slaughter, identification mark and destination;
@@ -1376,7 +1376,7 @@ Annex 2
 [^24]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
 [^25]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
 [^26]: Inserted by No I of the O of 8 Nov. 2006, in force since 1 Jan. 2007 (AS 2006 4831).
-[^27]: [AS 1981 562, 1991 2345, 1995 1469 Art. 59 No 1, 2003 4181 4803 Annex No 3, 2003 4181, 2006 2197 Annex No 45. AS 2008 2965 Art. 43]. See now: the FA of 16 Dec. 2005 (SR 455).
+[^27]: [AS 1981 562; 1991 2345; 1995 1469 Art. 59 No 1; 2003 4181, 4803 Annex No 3; 2003 4181; 2006 2197 Annex No 45. AS 2008 2965 Art. 43]. See now: the FA of 16 Dec. 2005 (SR 455).
 [^28]: SR 814.20
 [^29]: SR 814.01
 [^30]: SR 451
@@ -1405,7 +1405,7 @@ Annex 2
 [^53]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
 [^54]: Term in accordance with Annex 2 No 6 of the Plant Protection Products Act of 23 June 1999, in force since 1 Aug. 1999 (AS 1999 2045). This modification has been made throughout the text.
 [^55]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^56]: [AS 2005 3035 4097 5211, 2006 4851, 2007 821 No III 1469 Annex 4 No 54 1843 4541 6291, 2008 2155 4377 Annex 5 No 11 5271, 2009 401 Annex No 3 2845, 2010 2101. AS 2010 2331 Art. 84]. See now: the O of 12 May 2010 (SR 916.161).
+[^56]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 No III, 1469 Annex 4 No 54, 1843 4541, 6291, 2008 2155, 4377 Annex 5 No 11, 527; 2009 401 Annex No 3 2845; 2010 2101. AS 2010 2331 Art. 84]. See now: the O of 12 May 2010 (SR 916.161).
 [^57]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
 [^58]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
 [^59]: SR 910.13

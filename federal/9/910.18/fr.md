@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordonnance du 22 septembre 1997 sur l'agriculture biologique et la désignation des produits et des denrées alimentaires biologiques (Ordonnance sur l'agriculture biologique)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’agriculture biologique et la désignation des produits et 
 
 (Ordonnance sur l’agriculture biologique)
 
-du 22 septembre 1997 (Etat le 1<sup>er</sup> janvier 2021)
+du 22 septembre 1997 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1204,7 +1204,7 @@ Les animaux sont identifiés de façon permanente au moyen de techniques adapté
 
 ## 3.3 Enregistrements
 
-En vertu de l’ordonnance du 26 octobre 2011 sur la BDTA[^219], tout détenteur d’animaux doit tenir une liste des bovins, des porcins et des équidés qui sont gardés dans son exploitation. Pour les autres animaux, une liste doit être établie sous la forme d’un registre et rester en tout temps accessible à l’organisme de certification au siège de l’exploitation. Les enregistrements concernés, qui doivent donner une description complète du système de gestion du cheptel ou du troupeau, s’appliquent à toutes les espèces animales et doivent contenir au moins les indications suivantes:
+Tout détenteur d’animaux doit tenir une liste des animaux qui sont gardés dans son exploitation, laquelle doit fournir des informations complètes sur la gestion des effectifs. En ce qui concerne les bovins, buffles,bisons, équidés, ovins et caprins, cette liste peut être établie sur la base de la liste de la banque de données sur le trafic des animaux visée à l’art. 32, al. 1, let. b, de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^219]. Cette liste doit rester accessible à l’organisme de certification. La liste doit contenir au moins les indications suivantes:
 
 - a. en ce qui concerne les entrées d’animaux: origine et date d’entrée, période de reconversion, marque d’identification, antécédents vétérinaires;
 - b. en ce qui concerne les sorties d’animaux: l’âge, le nombre de têtes, le poids en cas d’abattage, la marque d’identification et la destination;
