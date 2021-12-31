@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/69e5f3d8-400e-41dc-aed3-31f08136eff9/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4448c115-a145-4305-9b34-9db30fc57b33/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "portal-html"
 ---
@@ -467,8 +467,6 @@ arrête
 
 <sup>5</sup> Un éventuel solde disponible après les versements effectués selon les alinéas 2 et 4 sera restitué au département.
 
-L'application de cet article est suspendue du 1er juillet 2016 au 31 décembre 2018 (Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à l'article 44 du RLAIH, RL 850.61.1).
-
 ###### Art. 45 Traitement des excédents de charges et de produits des établissements socio-éducatifs - Surveillance (art. 43b et 44a LAIH)
 
 <sup>1</sup> Le département s'assure de la bonne affectation des versements et prélèvements sur le Fonds d'égalisation des résultats et sur les Fonds de réserve affectés.
@@ -484,7 +482,7 @@ L'application de cet article est suspendue du 1er juillet 2016 au 31 décembre 2
 
 ###### Art. 46 Garantie de l'Etat (art. 43c et 44 LAIH)[^8]
 
-<sup>1</sup> Le département peut octroyer sa garantie aux investissements des établissements socio-éducatifs en appliquant le principe de subsidiarité.
+<sup>1</sup> L'Etat peut octroyer sa garantie aux investissements des établissements socio-éducatifs en appliquant le principe de subsidiarité.
 
 <sup>2</sup> Les établissements socio-éducatifs sollicitent la garantie de l'Etat pour couvrir leurs investissements lorsque le service de la dette est financé par une convention de subventionnement conclue avec le département.
 
