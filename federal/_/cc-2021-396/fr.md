@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Ordonnance du 18 juin 2021 sur les systèmes d’information consulaires du Département fédéral des affaires étrangères"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-396-20210801-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-396-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
 852.12
 
-Ordonnance <br>sur les systèmes d’information consulaires du <br>Département fédéral des affaires étrangères
+Ordonnance <br>sur les systèmes d’information consulaires du Département fédéral des affaires étrangères
 
-du 18 juin 2021 (Etat le 1<sup>er</sup> août 2021)
+du 18 juin 2021 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^1],<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement <br>et de l’administration[^2],
+vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^1],<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],
 
 arrête:
 
@@ -58,7 +58,7 @@ Le système EDAssist+ se compose de quatre modules:
 
 Le module hotline contient des données sur les personnes suivantes:
 
-- a. les personnes visées à l’art.4, al.1 et 2, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères qui sont portées disparues;
+- a. les personnes visées à l’art. 4, al. 1 et 2, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères qui sont portées disparues;
 - b. les personnes ayant déposé un avis de recherche.
 
 ###### Art. 6 Contenu du module helpline
@@ -283,7 +283,6 @@ Annexe 1
 - 3.14 Numéro(s) de téléphone
 - 3.15 Numéro(s) de fax
 - 3.16 Adresse(s) électronique(s)
-- [tab]
 
 ## 4. Aide sociale
 
@@ -320,8 +319,6 @@ Annexe 1
 | Dettes | x | x | x | x | x | x | x |  |  |
 | Lien avec les personnes de référence |  |  |  |  |  |  |  |  | x |
 
-- [tab]
-
 Annexe 2
 
 (art. 9, al. 3)
@@ -330,7 +327,7 @@ Annexe 2
 
 | Système d’information | Données personnelles |
 |---|---|
-| E-VERA | a. Nom(s)b. Prénom(s)c. Adresse et moyens de communication: coordonnéesd. Date de naissancee. Sexef. Langue(s)g. Lieu(x) d’origineh. Nationalité(s)i. Numéro d’assuréj. Numéro de personne[tab] |
+| E-VERA | a. Nom(s)b. Prénom(s)c. Adresse et moyens de communication: coordonnéesd. Date de naissancee. Sexef. Langue(s)g. Lieu(x) d’origineh. Nationalité(s)i. Numéro AVSj. Numéro de personne |
 | Travel Admin | a. Nom(s)b. Prénom(s)c. Date de naissanced. Coordonnéese. Numéro(s) de téléphonef. Nationalité(s) |
 
 Annexe 3

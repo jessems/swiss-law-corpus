@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Ordinanza del 18 giugno 2021 sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2021-396-20210801-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-396-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 852.12
 
-Ordinanza<br>sui sistemi d’informazione consolare<br>del Dipartimento federale degli affari esteri
+Ordinanza<br>sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri
 
-del 18 giugno 2021 (Stato 1° agosto 2021)
+del 18 giugno 2021 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 6 della legge federale del 24 marzo 2000[^1] sul trattamento<br>di dati personali in seno al Dipartimento federale degli affari esteri;<br>visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,
+visto l’articolo 6 della legge federale del 24 marzo 2000[^1] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri;<br>visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^2] <br>sull’organizzazione del Governo e dell’Amministrazione,
 
 ordina:
 
@@ -224,7 +224,7 @@ Allegato 1
 
 - 1.1.1 Cognomi
 - 1.1.2 Nomi
-- 1.1.3 Numero d’assicurato (AVS)
+- 1.1.3 Numero AVS
 - 1.1.4 Stato: sconosciuto, deceduto, ferito, malato, in buona salute
 - 1.1.5 Lingue
 - 1.1.6 Sesso
@@ -275,7 +275,7 @@ Allegato 1
 - 3.6 Nazionalità
 - 3.7 Luoghi d’origine
 - 3.8 Stato civile
-- 3.9 Numero d’assicurato (AVS)
+- 3.9 Numero AVS
 - 3.10 Stato: sconosciuto, deceduto, ferito, malato, in buona salute
 - 3.11 Data della morte
 - 3.12 Dati sul dossier: titolo, numero di riferimento, evento, tipo, Paese, competenza (rappresentanza e collaboratore specializzato)
@@ -283,7 +283,6 @@ Allegato 1
 - 3.14 Numeri di telefono
 - 3.15 Numeri di fax
 - 3.16 E-mail
-- [tab]
 
 ## 4. Aiuto sociale
 
@@ -320,8 +319,6 @@ Allegato 1
 | Debiti | x | x | x | x | x | x | x |  |  |
 | Tipo di relazione con le persone di riferimento |  |  |  |  |  |  |  |  | x |
 
-- [tab]
-
 Allegato 2
 
 (art. 9 cpv. 3)
@@ -330,7 +327,7 @@ Allegato 2
 
 | Sistema d’informazione | Dati personali |
 |---|---|
-| E-VERA | a. Cognomib. Nomic. Indirizzo, mezzi di comunicazione: dati di contattod. Data di nascitae. Sessof. Lingueg. Luoghi d’origineh. Nazionalitài. Numero d’assicurato (AVS)j. Numero personale[tab] |
+| E-VERA | a. Cognomib. Nomic. Indirizzo, mezzi di comunicazione: dati di contattod. Data di nascitae. Sessof. Lingueg. Luoghi d’origineh. Nazionalitài. Numero AVSj. Numero personale |
 | Travel Admin | a. Cognomib. Nomic. Data di nascitad. Dati di contattoe. Numeri di telefonof. Nazionalità |
 
 Allegato 3
@@ -348,8 +345,8 @@ Allegato 3
 - 7. Sesso
 - 8. Appellativo
 - 9. Nazionalità
-- 10. Dati sui compagni di viaggio: appellativo, cognomi, nomi, data di nascita, nazionalità, luogo di domicilio, Paese, e-mail, numeri di telefono
-- 11. Indirizzo di emergenza: appellativo, cognomi, nomi, luogo di domicilio, Paese, e-mail, numeri di telefono
+- 10. Dati sui compagni di viaggio: appellativo, cognomi, nomi, data di nascita, nazionalità, luogo di domicilio, Paese, e‑mail, numeri di telefono
+- 11. Indirizzo di emergenza: appellativo, cognomi, nomi, luogo di domicilio, Paese, e‑mail, numeri di telefono
 - 12. Dettagli relativi all’itinerario/destinazione: longitudine/latitudine, città, indirizzo, codice Paese, codice regionale
 - 13. Informazioni aggiuntive sulla destinazione
 - 14. Informazioni sulla durata del viaggio/del soggiorno

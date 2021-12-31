@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Verordnung vom 18. Juni 2021 über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2021-396-20210801-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-396-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten
 
-vom 18. Juni 2021 (Stand am 1. August 2021)
+vom 18. Juni 2021 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -327,7 +327,7 @@ Anhang 2
 
 | Informationssystem | Personendaten |
 |---|---|
-| E-VERA | a. Namenb. Vornamenc. Adressdaten und Kommunikationsmittel: Kontaktangabend. Geburtsdatume. Geschlechtf. Spracheng. Heimatorteh. Staatsangehörigkeiteni. Versichertennummerj. Personennummer[tab] |
+| E-VERA | a. Namenb. Vornamenc. Adressdaten und Kommunikationsmittel: Kontaktangabend. Geburtsdatume. Geschlechtf. Spracheng. Heimatorteh. Staatsangehörigkeiteni. AHV-Nummerj. Personennummer |
 | Travel Admin | a. Namenb. Vornamenc. Geburtsdatumd. Kontaktangabene. Telefonnummernf. Staatsangehörigkeiten |
 
 Anhang 3
@@ -345,8 +345,8 @@ Anhang 3
 - 7. Geschlecht
 - 8. Anrede
 - 9. Nationalitäten
-- 10. Angaben zu Mitreisenden: Anrede, Name, Vorname, Geburtsdatum, Nationalitäten, Wohnort, Land, E-Mail, Telefonnummern
-- 11. Notfalladresse: Anrede, Name, Vorname, Wohnort, Land, E-Mail, Telefonnummern
+- 10. Angaben zu Mitreisenden: Anrede, Name, Vorname, Geburtsdatum, Nationalitäten, Wohnort, Land, E‑Mail, Telefonnummern
+- 11. Notfalladresse: Anrede, Name, Vorname, Wohnort, Land, E‑Mail, Telefonnummern
 - 12. Angaben zu Reiseroute/-ort: Längen-/Breitengrad, Stadt, Adresse, Ländercode, Regionalcode
 - 13. Zusatzinformation zum Reiseort
 - 14. Angaben zur Dauer der Reisen / der Aufenthalte
