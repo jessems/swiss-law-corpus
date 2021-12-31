@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.51"
 title: "Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/5765/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/7105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4338"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'information sur les activités du Conseil d'Etat et de 
 
 (OInf)
 
-du 14.12.2010 (version entrée en vigueur le 01.01.2011)
+du 14.12.2010 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -129,9 +129,9 @@ Arrête:
 
 <sup>3</sup> Les dispositions d'organisation prises par les Directions ou par les unités rattachées administrativement en application de l'article 71 al. 2 et 3 LOCEA sont réservées.
 
-###### Art. 11 Autorité de la transparence et de la protection des données
+###### Art. 11 Autorité de la transparence, de la protection des données et de la médiation
 
-<sup>1</sup> L'Autorité cantonale de la transparence et de la protection des données assure, conformément à la législation y relative, la surveillance sur la protection et la sécurité des données personnelles dans le contexte de l'information du public.
+<sup>1</sup> L'Autorité cantonale de la transparence, de la protection des données et de la médiation assure, conformément à la législation y relative, la surveillance sur la protection et la sécurité des données personnelles dans le contexte de l'information du public.
 
 <sup>2</sup> Elle édicte au besoin des directives relatives à la protection des données personnelles sur Internet.
 
@@ -304,7 +304,7 @@ Arrête:
 
 ###### Art. 31 Réserve
 
-<sup>1</sup> Les dispositions de la présente section 2.4 ne sont applicables à l'Autorité cantonale de la transparence et de la protection des données que dans la mesure compatible avec son statut d'indépendance.
+<sup>1</sup> Les dispositions de la présente section 2.4 ne sont applicables à l'Autorité cantonale de la transparence, de la protection des données et de la médiation que dans la mesure compatible avec son statut d'indépendance.
 
 # 3 Information directe
 
@@ -428,9 +428,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.12.2010 | Acte | acte de base | 01.01.2011 | 2010_143 |
+| 31.01.2022 | Art. 11 | titre modifié | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 11 al. 1 | modifié | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 31 al. 1 | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2010 | 01.01.2011 | 2010_143 |
+| Art. 11 | titre modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 11 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 31 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
