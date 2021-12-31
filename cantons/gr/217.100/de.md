@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.100"
 title: "Verordnung über das Grundbuch im Kanton Graubünden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48966/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9239"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über das Grundbuch im Kanton Graubünden
 (KGBV)
-Vom 20. Oktober 2014 (Stand 1. Januar 2015)
+Vom 20. Oktober 2014 (Stand 1. Januar 2022)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 20. Oktober 2014
@@ -28,11 +28,11 @@ Fachstelle ist das Grundbuchinspektorat und Handelsregister.
 Art. 2
 Vereinigung mehrerer Gemeinden zu einem Grundbuchkreis
 1
-Das Gesuch um Vereinigung mehrerer Gemeinden zu einem Grundbuchkreis ist bei
-der Fachstelle einzureichen.
+Das Gesuch um Vereinigung mehrerer Gemeinden zu einem Grundbuchkreis ist
+bei der Fachstelle einzureichen.
 2
 Die Fachstelle koordiniert den entsprechenden Beschluss mit der Genehmigung der
-Statuten nach Gemeindegesetz 2).
+Statuten nach Gemeindegesetz2).
 Art. 3
 Mitteilung der Wahl
 1
@@ -67,8 +67,7 @@ Gesuche um Anerkennung gleichwertiger Ausweise sind rechtzeitig bei der Fachstel
 Art. 6
 Kurse
 1
-Die Grundbuchkreise haben auf ihre Kosten die Grundbuchverwalterinnen und
--verwalter sowie die Stellvertretung zu Instruktionskursen der Fachstelle abzuordnen.
+Die Grundbuchkreise haben auf ihre Kosten die Grundbuchverwalterinnen und verwalter sowie die Stellvertretung zu Instruktionskursen der Fachstelle abzuordnen.
 
 2. Grundbuchführung
 Art. 7
@@ -93,31 +92,37 @@ Art. 9
 1
 Die Fachstelle erstellt eine Liste der Anmerkungstatbestände des kantonalen und
 des kommunalen Rechts nach Artikel 962 des Schweizerischen Zivilgesetzbuchs
-(ZGB)1) und teilt diese dem Bund mit.
-
-1)
+(ZGB)3) und teilt diese dem Bund mit.
+Art. 10
+Versicherung
+1
+Der Kanton versichert sich und die Angestellten der Grundbuchkreise gegen Schadenersatzansprüche aus fehlerhafter Grundbuchführung. Die Versicherungskosten
+werden anteilsmässig auf die Grundbuchkreise überwälzt.
+3)
 
 2
 
 SR 210
 
 217.100
-Art. 10
-Versicherung
-1
-Der Kanton versichert sich und die Angestellten der Grundbuchkreise gegen Schadenersatzansprüche aus fehlerhafter Grundbuchführung. Die Versicherungskosten
-werden anteilsmässig auf die Grundbuchkreise überwälzt.
-
 3. Informatisiertes Grundbuch
+Art. 10a *
+Elektronischer öffentlicher Zugang
+1
+Der elektronische öffentliche Zugang der ohne Interessensnachweis einsehbaren
+Daten des Hauptbuchs erfolgt ausschliesslich über die kantonale Geodatendrehscheibe.
+2
+Der Schutz vor Serienabfragen erfolgt im Allgemeinen über eine Sicherheitsabfrage sowie eine Beschränkung auf zehn grundstücksbezogene Abfragen pro Tag.
+3
+Erfolgen die Abfragen nach einer Authentisierung, so gilt eine Beschränkung von
+maximal 50 grundstücksbezogenen Abfragen pro Tag.
 Art. 11
 Elektronischer Geschäftsverkehr
 1
 Die Fachstelle koordiniert die Einführung des elektronischen Geschäftsverkehrs
 unter Berücksichtigung der Interessen der Grundbuchkreise.
 2
-Bei elektronischen Eingaben sind die für den Vollzug des Geschäfts nötigen Belege
-zuhanden des Grundbuchamts, mit Ausnahme der Papier-Schuldbriefe, vollständig
-elektronisch zu übermitteln.
+Bei elektronischen Eingaben sind die für den Vollzug des Geschäfts nötigen Belege zuhanden des Grundbuchamts, mit Ausnahme der Papier-Schuldbriefe, vollständig elektronisch zu übermitteln.
 
 4. Einführung des eidgenössischen Grundbuchs
 Art. 12
@@ -145,12 +150,13 @@ Bereinigung
 1
 Das Grundbuchamt erledigt zusammen mit den am Rechtsverhältnis Beteiligten die
 eingegangenen Anmeldungen.
-2
-Bedürfen bestehende Einträge einer Erneuerung, Änderung oder Ergänzung, fordert das Grundbuchamt die am Rechtsverhältnis Beteiligten zur Bereinigung auf.
 
 3
 
 217.100
+2
+
+Bedürfen bestehende Einträge einer Erneuerung, Änderung oder Ergänzung, fordert das Grundbuchamt die am Rechtsverhältnis Beteiligten zur Bereinigung auf.
 Art. 15
 2. Übertragung
 1
@@ -188,7 +194,7 @@ derjenigen Person, die ein im Grundbuch eingetragenes Recht ganz oder teilweise 
 Die Aufsichtsstelle setzt mit der Zuweisung der Klägerrolle eine angemessene Frist
 an, um die Sache beim zuständigen Gericht anhängig zu machen.
 4
-Bei unbenütztem Fristablauf wird der Fall entsprechend der Zuweisung der Kläger rolle behandelt.
+Bei unbenütztem Fristablauf wird der Fall entsprechend der Zuweisung der Klägerrolle behandelt.
 5
 In der Fristansetzung ist für den Fall der Klageerhebung auf die Sicherungsmöglichkeit durch vorläufige Eintragung gemäss Artikel 961 ZGB hinzuweisen.
 Art. 18
@@ -196,18 +202,19 @@ Publikation der Fertigstellung
 1
 Das Grundbuchamt veröffentlicht die Fertigstellung der Grundbuchanlage zweimal
 nacheinander im Kantonsamtsblatt.
+
+4
+
+217.100
 2
+
 In der Publikation ist darauf hinzuweisen, dass:
 a)
 das bereinigte Grundbuch während zweier Monate zur öffentlichen Einsicht
 aufliegt, und
 b)
 innert der Auflagefrist beim Grundbuchamt Einsprache erhoben werden kann.
-4
-
-217.100
 3
-
 Die Publikation kann unabhängig von der ausstehenden gerichtlichen Beurteilung
 einzelner Fälle erfolgen.
 Art. 19
@@ -239,7 +246,7 @@ Der Fähigkeitsausweis für Grundbuchverwalterinnen und -verwalter und deren
 Stellvertretung wird durch Ablegen und Bestehen einer Prüfung erlangt.
 2
 Die Prüfung soll den Nachweis erbringen, dass die Kandidatin oder der Kandidat
-die zur Ausübung des Berufs als Grundbuchverwalterin oder verwalter erforderli chen Kenntnisse und Fähigkeiten besitzt.
+die zur Ausübung des Berufs als Grundbuchverwalterin oder verwalter erforderlichen Kenntnisse und Fähigkeiten besitzt.
 3
 Die Durchführung der Prüfung wird einer Prüfungskommission übertragen.
 Art. 22
@@ -249,12 +256,13 @@ Die Aufsichtsstelle wählt die Präsidentin oder den Präsidenten, zwei Mitglied
 und drei Personen als Stellvertretung.
 2
 Die Aufsichtsstelle kann zusätzlich eine Sekretärin oder einen Sekretär der Prüfungskommission wählen.
-3
-Die Mitglieder der Prüfungskommission werden nach Zeitaufwand gemäss Verordnung über die Gebühren der Grundbuchämter entschädigt.
 
 5
 
 217.100
+3
+
+Die Mitglieder der Prüfungskommission werden nach Zeitaufwand gemäss Verordnung über die Gebühren der Grundbuchämter entschädigt.
 Art. 23
 Zulassungsvoraussetzungen
 1
@@ -297,16 +305,17 @@ Prüfungsablauf
 1
 Die schriftliche Prüfung dauert insgesamt mindestens acht Stunden und besteht in
 der Bearbeitung mehrerer praktischer Fälle.
+
+6
+
+217.100
 2
+
 Die Prüfungskommission regelt den Ablauf und bezeichnet die zulässigen Hilfsmittel.
 3
 Elektronische Hilfsmittel werden zur Verfügung gestellt. Deren missbräuchliche
 Verwendung führt zum unverzüglichen Prüfungsausschluss.
-6
-
-217.100
 4
-
 Die mündliche Prüfung dauert höchstens zwei Stunden. Die Mitglieder der Prüfungskommission nehmen die Prüfung nach einer von ihnen festgesetzten Verteilung
 der Fächer ab.
 Art. 28
@@ -344,16 +353,12 @@ beim Verwaltungsgericht erhoben werden.
 Art. 30
 Aufhebung bisherigen Rechts
 1
-Die Verordnung über den Fähigkeitsausweis der Grundbuchverwalter vom 3. September 1990 wird aufgehoben 1).
+Die Verordnung über den Fähigkeitsausweis der Grundbuchverwalter vom 3. September 1990 wird aufgehoben4).
 2
-Die Verordnung betreffend Anlage und Führung von Verzeichnissen über Korporationsteilrechte vom 20. Mai 1997 wird aufgehoben 2).
-Art. 31
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+Die Verordnung betreffend Anlage und Führung von Verzeichnissen über Korporationsteilrechte vom 20. Mai 1997 wird aufgehoben5).
 
-1)
-2)
+4)
+5)
 
 AGS 1990, 2367
 AGS 1997, 3876
@@ -361,41 +366,57 @@ AGS 1997, 3876
 7
 
 217.100
+Art. 31
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+
+8
+
+217.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.10.2014
-
-8
+30.11.2021
 
 Inkrafttreten
 01.01.2015
+01.01.2022
 
 Element
 Erlass
+Art. 10a
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
--
+2021-043
+
+9
 
 217.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 10a
+
+10
 
 Beschluss
 20.10.2014
+30.11.2021
 
 Inkrafttreten
 01.01.2015
+01.01.2022
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
--
-
-9
+2021-043
