@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 164.110"
 title: "Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/187339/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4914"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohnreglement
 Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der
 Gemeinde Riehen
 (Lohnreglement)
-Vom 9. Dezember 2008 (Stand 1. Januar 2020)
+Vom 9. Dezember 2008 (Stand 1. Januar 2022)
 Der Gemeinderat Riehen,
 gestützt auf die Lohnordnung vom 24. September 2008 1),
 erlässt folgendes Reglement:
@@ -49,10 +49,16 @@ Entscheid betreffend die Zuordnung der Stellen und die Lohnfestsetzung 3)
 Die Leitung Fachbereich Personal ist zuständig für
 4)
 
-a) 5) die Zuordnung der einzelnen Stellen zu einem bestimmten Anforderungsniveau,
-b) 6) die Lohnfestsetzung bei Neueintritt oder internem Stellenwechsel und
-c) 7) die Überprüfung bzw. die Einreihung einer Stelle, wenn sich die Anforderungen an die
-betreffende Funktion erheblich geändert haben, namentlich bei Veränderung mehrerer Anforderungskriterien.
+a) 5)
+b) 6)
+c) 7)
+
+die Zuordnung der einzelnen Stellen zu einem bestimmten Anforderungsniveau,
+die Lohnfestsetzung bei Neueintritt oder internem Stellenwechsel und
+die Überprüfung bzw. die Einreihung einer Stelle, wenn sich die Anforderungen an die
+betreffende Funktion erheblich geändert haben, namentlich bei Veränderung mehrerer
+Anforderungskriterien.
+
 Sie trifft ihren Entscheid in Absprache mit der zuständigen Anstellungsinstanz bzw. mit der Verwaltungsleiterin oder dem Verwaltungsleiter, wenn der Gemeinderat Anstellungsinstanz ist. Im Schulbereich erfolgt die Absprache mit der zuständigen Abteilungsleitung. 8)
 3
 Den Entscheid eröffnet sie der betroffenen Mitarbeiterin oder dem betroffenen Mitarbeiter mittels re kursfähiger Verfügung. 9)
@@ -126,9 +132,8 @@ Bei Neueintritt oder internem Stellenwechsel werden folgende Faktoren für die B
 a)
 die Anforderungen der betreffenden Stelle, einschliesslich der für die Funktion verlangten
 Ausbildung;
-b) die bisherigen beruflichen und ausserberuflichen Tätigkeiten, soweit die dadurch erworbenen
-Erfahrungen dazu beitragen, die Hauptaufgaben der betreffenden Stelle besser erfüllen zu
-können.
+b)
+die bisherigen beruflichen und ausserberuflichen Tätigkeiten, soweit die dadurch erworbenen Erfahrungen dazu beitragen, die Hauptaufgaben der betreffenden Stelle besser erfüllen zu können.
 1
 
 In Teilzeitstellen erworbene nutzbare berufliche Erfahrungen werden entsprechend dem Pensum
@@ -202,10 +207,11 @@ Wechsel auf eine höhere oder niedrigere Lohnkurve. Massgebend ist der Durchschn
 Aufgrund der Leistungsbeurteilung entwickelt sich der Lohn alle zwei Jahre jeweils auf Beginn eines
 Kalenderjahrs wie folgt:
 a)
-Bestätigung der bisherigen Leistung: Verbleib auf der aktuellen Lohnkurve und Anstieg um 1
-Erfahrungsstufe.
-b) Höhere durchschnittliche Beurteilung als aktuelle Lohnkurve: Anstieg um 1 Lohnkurve und 1
-Erfahrungsstufe.
+Bestätigung der bisherigen Leistung: Verbleib auf der aktuellen Lohnkurve und Anstieg
+um 1 Erfahrungsstufe.
+b)
+Höhere durchschnittliche Beurteilung als aktuelle Lohnkurve: Anstieg um 1 Lohnkurve
+und 1 Erfahrungsstufe.
 c)
 Tiefere durchschnittliche Beurteilung als aktuelle Lohnkurve: Gewährung des frankenmässigen Besitzstands.
 1
@@ -275,11 +281,12 @@ Erfolgte eine tiefere Einstufung, weil die Leistungsfähigkeit der Mitarbeiterin
 nicht klar eingeschätzt werden konnte, wird aufgrund der ersten jährlichen Leistungsbeurteilung seit
 dem Stellenantritt oder dem Funktionswechsel eine Neubeurteilung vorgenommen.
 a)
-Erfüllt die Mitarbeiterin oder der Mitarbeiter die vereinbarten Erwartungen, so wird sie oder
-er auf der mittleren Lohnkurve (C) eingereiht.
-b) Entspricht die Leistungsfähigkeit weiterhin noch nicht den vereinbarten Erwartungen, bleibt
-sie oder er bis zur nächsten Leistungsbeurteilung auf der tieferen Lohnkurve. Es werden im
-Rahmen des Mitarbeiterförderungssystems zusätzliche Massnahmen vereinbart.
+Erfüllt die Mitarbeiterin oder der Mitarbeiter die vereinbarten Erwartungen, so wird sie
+oder er auf der mittleren Lohnkurve (C) eingereiht.
+b)
+Entspricht die Leistungsfähigkeit weiterhin noch nicht den vereinbarten Erwartungen,
+bleibt sie oder er bis zur nächsten Leistungsbeurteilung auf der tieferen Lohnkurve. Es
+werden im Rahmen des Mitarbeiterförderungssystems zusätzliche Massnahmen vereinbart.
 1
 
 § 12
@@ -384,10 +391,12 @@ Wird die Treueprämie in bezahlte Ferientage umgewandelt, so betragen sie bei ei
 von:
 a)
 einem Viertel des Monatslohns: 1 Ferienwoche;
-b) einem halben Monatslohn: 2 Ferienwochen;
+b)
+einem halben Monatslohn: 2 Ferienwochen;
 c)
 einem Monatslohn: 4 Ferienwochen;
-d) zwei Monatslöhnen: 8 Ferienwochen.
+d)
+zwei Monatslöhnen: 8 Ferienwochen.
 1
 
 Es kann auch nur ein Teil der Treueprämie in Form von bezahlten Ferientagen bezogen werden. Die
@@ -416,9 +425,10 @@ Mitarbeiterinnen und Mitarbeiter, welche infolge ordentlicher, frühzeitiger ode
 die entsprechenden Dienstjahre nicht erreichen, haben unter folgenden Voraussetzungen Anspruch auf
 die Ausrichtung eines Teilbetrags:
 a)
-Fehlen bis zur Erreichung der massgebenden Dienstzeit weniger als 6 Monate, so besteht ein
-Anspruch auf 75% der entsprechenden Treueprämie.
-b) Fehlen bis zu 12 Monate, so beträgt der Anspruch 50%.
+Fehlen bis zur Erreichung der massgebenden Dienstzeit weniger als 6 Monate, so besteht
+ein Anspruch auf 75% der entsprechenden Treueprämie.
+b)
+Fehlen bis zu 12 Monate, so beträgt der Anspruch 50%.
 1
 
 2
@@ -506,9 +516,11 @@ FamZG) vom 4. Juni 2008. 24)
 2
 Ein Anspruch auf eine pauschale Unterhaltszulage für die Unterstützung einer verwandten Person gemäss § 22 Abs. 2 der Lohnordnung entsteht, wenn 25)
 a)
-die Voraussetzungen für eine Verwandtenunterstützung gemäss Art. 328 ZGB erfüllt sind,
-und
-b) die unterstützte Person im gleichen Haushalt wie die Mitarbeiterin oder der Mitarbeiter lebt.
+die Voraussetzungen für eine Verwandtenunterstützung gemäss Art. 328 ZGB erfüllt
+sind, und
+b)
+die unterstützte Person im gleichen Haushalt wie die Mitarbeiterin oder der Mitarbeiter
+lebt.
 1
 
 Zu den verwandten Personen zählen Eltern und Grosseltern sowie ein erwachsenes Kind, für welches
@@ -540,11 +552,6 @@ In jedem Fall erlischt der Anspruch auf eine pauschale und altersabhängige Unte
 Wegfall des Lohnanspruchs. 29)
 1
 
-§ 28
-Die Unterhaltszulagen werden jeweils noch für den ganzen Monat, in welchem der Anspruch erlischt,
-ausgerichtet. 30)
-1
-
 23)
 24)
 25)
@@ -552,9 +559,7 @@ ausgerichtet. 30)
 27)
 28)
 29)
-30)
 
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
@@ -569,6 +574,11 @@ RiE 164.110
 
 Lohnreglement
 
+§ 28
+Die Unterhaltszulagen werden jeweils noch für den ganzen Monat, in welchem der Anspruch erlischt,
+ausgerichtet. 30)
+1
+
 § 29
 
 Nachweis der Anspruchsberechtigung
@@ -579,7 +589,8 @@ Ist das Kind über 16 Jahre alt, erfolgt der Nachweis jährlich.
 Sofort mitzuteilen sind der Lohnadministration Veränderungen
 a)
 bezüglich Kinder (Geburt, Erreichen des massgeblichen Alters usw.);
-b) in der Situation der Eltern (Wohnsitz, Einkommen des anderen Elternteils);
+b)
+in der Situation der Eltern (Wohnsitz, Einkommen des anderen Elternteils);
 c)
 im Haushalt der gemäss § 26 Abs. 2 Anspruchsberechtigten.
 1
@@ -631,22 +642,14 @@ der Kinder und Jugendlichen in Ausbildung abgestuft. 34)
 3
 Ab einem 50%-Pensum der Anspruchsberechtigten wird eine ganze pauschale Unterhaltszulage ausgerichtet. Bei Alleinerziehenden liegt die Grenze für eine ganze Zulage bei einem Beschäftigungsgrad
 von 25%. 35)
-4
-Bei den übrigen Mitarbeiterinnen und Mitarbeitern mit einem kleineren Pensum als 50% entspricht
-die Höhe der pauschalen Unterhaltszulage dem effektiven Beschäftigungsgrad. Vorbehalten bleibt
-§ 26 Abs. 4 dieses Reglements. 36)
-5
-Sind die Voraussetzungen für eine altersabhängige Unterhaltszulage erfüllt, so besteht unabhängig
-vom Pensum ein Anspruch auf eine volle Zulage. 37)
 1
 
+30)
 31)
 32)
 33)
 34)
 35)
-36)
-37)
 
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
@@ -654,13 +657,20 @@ Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
-Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 
 8
 
 RiE 164.110
 
 Lohnreglement
+
+Bei den übrigen Mitarbeiterinnen und Mitarbeitern mit einem kleineren Pensum als 50% entspricht
+die Höhe der pauschalen Unterhaltszulage dem effektiven Beschäftigungsgrad. Vorbehalten bleibt
+§ 26 Abs. 4 dieses Reglements. 36)
+5
+Sind die Voraussetzungen für eine altersabhängige Unterhaltszulage erfüllt, so besteht unabhängig
+vom Pensum ein Anspruch auf eine volle Zulage. 37)
+4
 
 § 34
 Der Arbeitsverdienst oder der Erwerbsersatz der Ehegattin oder des Ehegatten des unterstützten Kin des wird bei der Berechnung der Höhe des Arbeitsverdienstes oder Erwerbsersatzes des Kindes voll umfänglich angerechnet.
@@ -709,10 +719,12 @@ Ausführungsrichtlinien
 Die Verwaltungsleiterin oder der Verwaltungsleiter legt gemeinsam mit der Leitung Fachbereich Personal weitere Richtlinien fest. Diese regeln insbesondere 38)
 a)
 das Mitarbeiterförderungssystem;
-b) die Aufbewahrung der Leistungsbeurteilungen und Akteneinsicht;
+b)
+die Aufbewahrung der Leistungsbeurteilungen und Akteneinsicht;
 c)
 die Ausrichtung von Anerkennungsprämien für betriebliche Verbesserungsvorschläge;
-d) die Vergünstigung der Dienstwohnungen.
+d)
+die Vergünstigung der Dienstwohnungen.
 1
 
 VI. Rechtsmittel und Verfahren
@@ -725,21 +737,12 @@ Der Gemeinderat entscheidet gemäss § 32 Lohnordnung über Rekurse oder Einspra
 Die Rekurse oder Einsprachen haben keine aufschiebende Wirkung.
 1
 
-§ 40
-
-Konstituierung des Beirats in Lohnsachen
-
-Der Gemeinderat konstituiert gemäss § 33 Lohnordnung den Beirat in Lohnsachen.
-Die Personalverbände delegieren je eine Delegierte oder einen Delegierten sowie eine Stellvertretung
-für den Beirat.
-3
-Der Gemeinderat ernennt seinerseits als Vertretung der Arbeitgeberin zwei Delegierte sowie zwei
-Stellvertretungen für den Beirat. Mitglieder des Gemeinderats können nicht Einsitz nehmen.
-1
-2
-
+36)
+37)
 38)
 
+Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
+Eingefügt am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 04.01.2020)
 Fassung vom 21. Juni 2016, wirksam seit 1. Juli 2016 (KB 29.06.2016)
 
 9
@@ -748,9 +751,22 @@ RiE 164.110
 
 Lohnreglement
 
+§ 40
+
+Konstituierung des Beirats in Lohnsachen
+
+Der Gemeinderat konstituiert gemäss § 33 Lohnordnung den Beirat in Lohnsachen, in welchem beide
+Geschlechter ausgeglichen vertreten sein sollen. 39)
+2
+Die Personalverbände delegieren je eine Delegierte oder einen Delegierten sowie eine Stellvertretung
+für den Beirat.
+3
+Der Gemeinderat ernennt seinerseits als Vertretung der Arbeitgeberin zwei Delegierte sowie zwei
+Stellvertretungen für den Beirat. Mitglieder des Gemeinderats können nicht Einsitz nehmen.
+4
 Der Gemeinderat ernennt in Absprache mit den Personalverbänden eine neutrale Leitung sowie deren
 Stellvertretung.
-4
+1
 
 § 41
 
@@ -812,6 +828,16 @@ Das Anhörungsrecht gilt auch bei Einsprachen.
 Das Anhörungsrecht vor dem Gemeinderat wird durch die Anhörung vor dem Beirat nicht tangiert.
 1
 
+39)
+
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+
+10
+
+RiE 164.110
+
+Lohnreglement
+
 § 46
 
 Akteneinsicht
@@ -824,12 +850,6 @@ anordnen.
 Die Akteneinsicht der rekurrierenden oder einsprechenden Mitarbeiterinnen und Mitarbeiter richtet
 sich nach dem kantonalen Datenschutzrecht.
 1
-
-10
-
-RiE 164.110
-
-Lohnreglement
 
 § 47
 
@@ -854,7 +874,7 @@ Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit verpflichtet.
 
 VII. Übergangs- und Schlussbestimmungen
 VII. 1. Übergangsregelung
-a) Neue Lohnordnung per 1.1.2009 39)
+a) Neue Lohnordnung per 1.1.2009 40)
 § 49
 
 Erstmalige Einreihung
@@ -880,6 +900,16 @@ Das konkrete Vorgehen und die Berechnung der nutzbaren Erfahrung werden in der g
 4 zu erlassenden Richtlinie geregelt.
 1
 
+40)
+
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+
+11
+
+RiE 164.110
+
+Lohnreglement
+
 § 51
 
 Erste lohnwirksame Leistungsbeurteilung
@@ -899,41 +929,37 @@ Bei Mitarbeiterinnen und Mitarbeitern, deren Gehalt erst ab dem 1. Juli 2009 nac
 berechnet wird, wird das Kalenderjahr 2009 für den Zuwachs an Erfahrungsstufen voll angerechnet.
 1
 
-39)
-
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-
-11
-
-RiE 164.110
-
-Lohnreglement
-
 § 53
 
 Treueprämie und Besitzstand Jubiläumsgeschenk
 
 Mitarbeiterinnen und Mitarbeitern, welche am 31. Dezember 2008 in einem Anstellungsverhältnis
 bei der Gemeinde Riehen sind und zehn oder mehr Dienstjahre haben, wird nebst der Treueprämie gemäss § 18 der Lohnordnung zusätzlich der Besitzstand auf das altrechtliche Jubiläumsgeschenk gemäss § 41 Lohnordnung wie folgt gewährt:
-Mitarbeiterinnen und Mitarbeiter 40)
-a) 41) mit 10 bis 14 Dienstjahren erhalten beim Erreichen des 15. Dienstjahrs zusätzlich einen Viertel Monatslohn und beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils
-einen Monatslohn;
-42)
-b) mit 15 bis 19 Dienstjahren erhalten beim Erreichen des 20. Dienstjahrs zusätzlich einen halben Monatslohn und beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils
-einen Monatslohn;
-c) 43) mit 20 bis 24 Dienstjahren erhalten beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils einen Monatslohn;
-d) 44) mit 25 bis 29 Dienstjahren erhalten beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils einen Monatslohn;
+Mitarbeiterinnen und Mitarbeiter 41)
+a) 42)
+mit 10 bis 14 Dienstjahren erhalten beim Erreichen des 15. Dienstjahrs zusätzlich einen
+Viertel Monatslohn und beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils einen Monatslohn;
+b) 43)
+mit 15 bis 19 Dienstjahren erhalten beim Erreichen des 20. Dienstjahrs zusätzlich einen
+halben Monatslohn und beim Erreichen des 30. sowie 35. Dienstaltersjahrs zusätzlich jeweils einen Monatslohn;
+44)
+c)
+mit 20 bis 24 Dienstjahren erhalten beim Erreichen des 30. sowie 35. Dienstaltersjahrs
+zusätzlich jeweils einen Monatslohn;
 45)
+d)
+mit 25 bis 29 Dienstjahren erhalten beim Erreichen des 30. sowie 35. Dienstaltersjahrs
+zusätzlich jeweils einen Monatslohn;
+46)
 e)
-mit 30 bis 34 Dienstaltersjahren erhalten beim Erreichen des 35. Dienstaltersjahrs zusätzlich
-einen Monatslohn.
+mit 30 bis 34 Dienstaltersjahren erhalten beim Erreichen des 35. Dienstaltersjahrs zusätzlich einen Monatslohn.
 1
 
 2
 3
 
-… 46)
 … 47)
+… 48)
 
 § 54
 
@@ -953,19 +979,6 @@ Bislang gewährte altrechtliche Haushaltzulagen werden gemäss § 36 Abs. 2 Lohn
 Zulage von CHF 194 pro Monat wird dem Überführungslohn als fester Betrag (nicht indexiert) zugeschlagen.
 1
 
-b) Neueinreihung der pädagogischen Funktionen ohne Leistungslohnkomponente per 1.8.2015 48)
-§ 55a 49)
-
-Gehalt auf Erfahrungsstufe 25
-
-Das Gehalt von Mitarbeitenden, welches am 31. Dezember 2014 gemäss bisheriger Regelung auf der
-Erfahrungsstufe 25 lag, wird auf die spezielle Lohnkurve überführt. Dabei wird der Zuwachs an effek tiv erworbenen Erfahrungsjahren bei den Gemeindeschulen, welcher gemäss bisheriger Regelung
-nicht angerechnet wurde, per 1. August 2015 nachträglich für die neue Erfahrungsstufe berücksichtigt. 50)
-2
-Das Gehalt wächst ab 1. Januar 2016 jährlich um je eine Erfahrungsstufe gemäss dem Lohnkurven verlauf in Anhang 2A der Lohnordnung weiter an.
-1
-
-40)
 41)
 42)
 43)
@@ -974,8 +987,6 @@ Das Gehalt wächst ab 1. Januar 2016 jährlich um je eine Erfahrungsstufe gemäs
 46)
 47)
 48)
-49)
-50)
 
 Fassung vom 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
 Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
@@ -985,9 +996,6 @@ Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
 Eingefügt am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
 Aufgehoben am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
 Aufgehoben am 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Fassung vom 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
 
 12
 
@@ -995,7 +1003,19 @@ RiE 164.110
 
 Lohnreglement
 
-§ 55b 51)
+b) Neueinreihung der pädagogischen Funktionen ohne Leistungslohnkomponente per 1.8.2015 49)
+§ 55a 50)
+
+Gehalt auf Erfahrungsstufe 25
+
+Das Gehalt von Mitarbeitenden, welches am 31. Dezember 2014 gemäss bisheriger Regelung auf der
+Erfahrungsstufe 25 lag, wird auf die spezielle Lohnkurve überführt. Dabei wird der Zuwachs an effek tiv erworbenen Erfahrungsjahren bei den Gemeindeschulen, welcher gemäss bisheriger Regelung
+nicht angerechnet wurde, per 1. August 2015 nachträglich für die neue Erfahrungsstufe berücksichtigt. 51)
+2
+Das Gehalt wächst ab 1. Januar 2016 jährlich um je eine Erfahrungsstufe gemäss dem Lohnkurven verlauf in Anhang 2A der Lohnordnung weiter an.
+1
+
+§ 55b 52)
 
 Befristete Anstellungen
 
@@ -1007,7 +1027,7 @@ Arbeitsvertrag überführt. Für die Überführung gelten die Regelungen des Neu
 ebenfalls die Regelungen des Neueintritts.
 1
 
-§ 55c 52)
+§ 55c 53)
 
 Ausbildungen ohne EDK-Anerkennung
 
@@ -1018,7 +1038,7 @@ gemäss § 11 Abs. 4 der Lohnordnung auf die entsprechende spezielle Lohnkurve �
 Sobald die oder der betroffene Mitarbeitende die notwendige Anerkennung oder Gleichwertigkeitsankerkennung der EDK nachweist, erfolgt zu Beginn des folgenden Semesters ein Zuwachs der Erfahrungsstufe.
 1
 
-§ 55d 53)
+§ 55d 54)
 
 Anstellungen «ad personam»
 
@@ -1026,7 +1046,7 @@ Das Gehalt von Lehr- und Fachpersonen, welche mit Bewilligung des Kantons «ad p
 die betroffenen Lehr- und Fachpersonen am 31. Juli 2015 ausüben.
 1
 
-§ 55e 54)
+§ 55e 55)
 
 Pensionierungen im 2015
 
@@ -1038,7 +1058,29 @@ Der Abbau der Guthaben aus dem Urlaubs- und Einzellektionen bzw. das Gehalt basi
 Pensionierung weiterhin auf der bisherigen Entlöhnungsregelung.
 1
 
-§ 55f 55)
+49)
+50)
+51)
+52)
+53)
+54)
+55)
+
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Fassung vom 11. Juli 2017, in Kraft seit 24. Juli 2017 (KB 19.07.2017)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+
+13
+
+RiE 164.110
+
+Lohnreglement
+
+§ 55f 56)
 
 Nachqualifikation für Kindergartenlehrpersonen
 
@@ -1056,31 +1098,13 @@ Die Leitung Gemeindeschulen regelt die Anforderungen der Nachqualifikation, das 
 die Zuständigkeiten in einem Weiterbildungskonzept, welches vom Gemeinderat genehmigt wird.
 1
 
-51)
-52)
-53)
-54)
-55)
-
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
-
-13
-
-Lohnreglement
-
-RiE 164.110
-
-VII. 2. Änderungen anderer Erlasse 56)
+VII. 2. Änderungen anderer Erlasse 57)
 § 56
-Das Personalreglement vom 16. Juli 2002 57) wird wie folgt geändert:
-2
+Das Personalreglement vom 16. Juli 2002 58) wird wie folgt geändert:
 Das Reglement des Kindergartenwesens der Gemeinde Riehen (Kindergartenreglement) vom 25. Juni
-2002 58) wird wie folgt geändert:
+2002 59) wird wie folgt geändert:
 1
+2
 
 VII. 3. Aufhebung bisherigen Rechts
 § 57
@@ -1088,12 +1112,12 @@ VII. 3. Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 a)
-Reglement betreffend die Ausrichtung von Kinderzulagen an die Beamten und Angestellten
-der Gemeinde Riehen vom 9. August 1994.
-b) Reglement betreffend Zulagen für spezielle Erschwernisse und Belastungen für alle Mitarbeiter vom 12. Dezember 1989.
+Reglement betreffend die Ausrichtung von Kinderzulagen an die Beamten und Angestellten der Gemeinde Riehen vom 9. August 1994.
+b)
+Reglement betreffend Zulagen für spezielle Erschwernisse und Belastungen für alle Mitarbeiter vom 12. Dezember 1989.
 c)
-Reglement betreffend Entschädigung der Stellvertretung bei Abwesenheit von Beamten und
-Angestellten vom 9. August 1994.
+Reglement betreffend Entschädigung der Stellvertretung bei Abwesenheit von Beamten
+und Angestellten vom 9. August 1994.
 
 VII. 4. Publikation und Wirksamkeit
 § 58
@@ -1104,7 +1128,9 @@ Dieses Reglement wird publiziert; es wird am 1. Januar 2009 wirksam.
 56)
 57)
 58)
+59)
 
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
 Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
 RiE 162.110.
 RiE 412.210.
