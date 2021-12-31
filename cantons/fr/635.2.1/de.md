@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/6361/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/8685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Erbschafts- und Schenkungssteuer
 
 (ESchG)
 
-vom 14.09.2007 (Fassung in Kraft getreten am 01.01.2019)
+vom 14.09.2007 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -97,13 +97,13 @@ beschliesst:
 
 <sup>2</sup> Ebenfalls nicht erbschafts- und schenkungssteuerpflichtig sind:
 
-- a) die juristischen Personen, die nach Artikel 97 Abs. 1 Bst. g und h des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG) aufgrund der öffentlichen, gemeinnützigen oder Kultuszwecke, die sie verfolgen, von der Steuer befreit sind;
-- b) die Einrichtungen der beruflichen Vorsorge nach Artikel 80 Abs. 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG);
-- c) Personenunternehmungen und juristische Personen für den Vermögenserwerb bei Umstrukturierung im Sinne der Artikel 8 Abs. 3 und 24 Abs. 3 und 3<sup>quater</sup> des Bundesgesetzes vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG);
+- a) die juristischen Personen, die nach Artikel 97 Abs. 1 Bst. g und h des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG)[^1] aufgrund der öffentlichen, gemeinnützigen oder Kultuszwecke, die sie verfolgen, von der Steuer befreit sind;
+- b) die Einrichtungen der beruflichen Vorsorge nach Artikel 80 Abs. 2 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^2];
+- c) Personenunternehmungen und juristische Personen für den Vermögenserwerb bei Umstrukturierung im Sinne der Artikel 8 Abs. 3 und 24 Abs. 3 und 3<sup>quater</sup> des Bundesgesetzes vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG)[^3];
 - d) Verwandte für den Vermögenserwerb, der einer vollständigen oder teilweisen Teilung gleichkommt oder deren Folge ist, sofern Vermögenswerte aus gerader Linie übertragen werden. Die Ehegattin oder der Ehegatte und die eingetragene Partnerin oder der eingetragene Partner sind ebenfalls von der Steuerpflicht befreit, wenn sie an solchen Rechtsgeschäften beteiligt sind;
 - e) die geschiedene Ehegattin oder der geschiedene Ehegatte und die Partnerin oder der Partner nach Auflösung der eingetragenen Partnerschaft, wenn Vermögenswerte im Sinne von Buchstabe d auf der Grundlage eines Scheidungs- oder Auflösungsurteils erworben werden;
 - f) die Inhaberinnen und Inhaber von Beteiligungsrechten, denen die Eigenschaft von natürlichen Personen zukommt, für den Erwerb von Grundstücken einer Immobiliengesellschaft im Verhältnis ihrer Rechte und im Falle der vollständigen Auflösung der Gesellschaft;
-- g) die Begünstigten bei Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die von dem für die Meliorationen zuständigen Amt[^1] oder dem für Wald, Wild und Fischerei zuständigen Amt[^2] visiert wurden, oder bei Grundstücksübertragungen im Zusammenhang mit katastertechnisch begründeten Grenzbereinigungen von geringer Bedeutung;
+- g) die Begünstigten bei Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom Amt, das nach der Gesetzgebung über die Bodenverbesserungen in diesem Bereich zuständig ist[^4], visiert wurden, oder bei Grundstücksübertragungen im Zusammenhang mit katastertechnisch begründeten Grenzbereinigungen von geringer Bedeutung;
 - h) die Begünstigten von Baurechten in Form einer Dienstbarkeit, die von einem Gemeinwesen für eine sportliche, kulturelle oder soziale Tätigkeit abgetreten werden und Subventionen gleichgesetzt werden können;
 - i) die Begünstigten in den Fällen, die in anderen gesetzlichen Bestimmungen vorgesehen sind.
 
@@ -119,7 +119,7 @@ beschliesst:
 
 <sup>2</sup> Werden die Auflagen für die Steuererleichterung nicht eingehalten, so kann diese rückwirkend auf den Zeitpunkt, an dem sie gewährt wurde, widerrufen werden.
 
-<sup>3</sup> Die für die Erbschafts- und Schenkungssteuern zuständige Direktion[^3] entscheidet endgültig, nachdem sie die Stellungnahmen der Direktion, die für die Wirtschaftsförderung zuständig ist[^4], und der Gemeinde, der die Zusatzabgabe geschuldet wird, eingeholt hat.
+<sup>3</sup> Die für die Erbschafts- und Schenkungssteuern zuständige Direktion[^5] entscheidet endgültig, nachdem sie die Stellungnahmen der Direktion, die für die Wirtschaftsförderung zuständig ist[^6], und der Gemeinde, der die Zusatzabgabe geschuldet wird, eingeholt hat.
 
 <sup>4</sup> Das Gesuch hemmt den Lauf der Einsprachefrist nicht.
 
@@ -143,7 +143,7 @@ beschliesst:
 
 ###### Art. 12 Im Besonderen – Grundstücke
 
-<sup>1</sup> Für Grundstücke gilt als Bemessungsgrundlage der Steuerwert, der in Anwendung des Gesetzes über die direkten Kantonssteuern nach dem Wert des Grundstücks am Ende der letzten Steuerperiode festgesetzt wurde. Vorbehalten bleibt der Mehrwert ab Beginn der laufenden Steuerperiode bis zum Zeitpunkt, in dem der Steueranspruch entsteht.
+<sup>1</sup> Für Grundstücke gilt als Bemessungsgrundlage der Steuerwert, der in Anwendung des Gesetzes über die direkten Kantonssteuern[^7] nach dem Wert des Grundstücks am Ende der letzten Steuerperiode festgesetzt wurde. Vorbehalten bleibt der Mehrwert ab Beginn der laufenden Steuerperiode bis zum Zeitpunkt, in dem der Steueranspruch entsteht.
 
 ###### Art. 13 Im Besonderen – Bewegliche Vermögenswerte
 
@@ -203,8 +203,8 @@ beschliesst:
 
 <sup>1</sup> Von der Erbschaft können für die Steuerberechnung abgezogen werden:
 
-- a) Erbschaftsschulden einschliesslich Hypothekarschulden und die angemessene Entschädigung nach den Artikeln 334 und 334<sup>bis</sup> des Schweizerischen Zivilgesetzbuchs (ZGB);
-- b) Erbgangsschulden wie die Beerdigungskosten bis zu einem vom Staatsrat festgesetzten Höchstbetrag, die Erbgangskosten, die Unterhaltsansprüche nach Artikel 606 ZGB und die Erziehungskosten nach Artikel 631 Abs. 2 ZGB. Davon ausgeschlossen sind die Kosten in Zusammenhang mit der Erbteilung;
+- a) Erbschaftsschulden einschliesslich Hypothekarschulden und die angemessene Entschädigung nach den Artikeln 334 und 334<sup>bis</sup> des Schweizerischen Zivilgesetzbuchs (ZGB)[^8];
+- b) Erbgangsschulden wie die Beerdigungskosten bis zu einem vom Staatsrat festgesetzten Höchstbetrag, die Erbgangskosten, die Unterhaltsansprüche nach Artikel 606 ZGB[^9] und die Erziehungskosten nach Artikel 631 Abs. 2 ZGB[^10]. Davon ausgeschlossen sind die Kosten in Zusammenhang mit der Erbteilung;
 - c) Vermächtnisse.
 
 <sup>2</sup> Von der Zuwendung können die der Vermächtnisnehmerin oder dem Vermächtnisnehmer und der beschenkten Person auferlegten Schulden abgezogen werden.
@@ -234,18 +234,18 @@ beschliesst:
 <sup>1</sup> Die Steuer bemisst sich nach den folgenden Sätzen:
 
 - a) Begünstigte des zweiten Stammes:
-  -  Geschwister: 5,25 %
-  -  Neffen und Nichten: 8,25 %
-  -  Grossneffen und Grossnichten: 10,50 %
-  -  Nachkommen von Grossneffen und Grossnichten: 12,75 %
+  -  Geschwister:
+  -  Neffen und Nichten:
+  -  Grossneffen und Grossnichten:
+  -  Nachkommen von Grossneffen und Grossnichten:
 - b) Begünstigte des dritten Stammes:
-  -  Onkel und Tanten: 8,25 %
-  -  Cousins und Cousinen: 12,75 %
-  -  Nachkommen von Cousins und Cousinen: 17,25 %
+  -  Onkel und Tanten:
+  -  Cousins und Cousinen:
+  -  Nachkommen von Cousins und Cousinen:
 - c) übrige verwandte oder nicht verwandte Begünstige:
-  -  Stiefkinder oder Kinder der eingetragenen Partnerin oder des eingetragenen Partners, Pflegekinder und ihre Nachkommen: 7,75 %
-  -  Personen, die seit mindestens zehn Jahren in Wohngemeinschaft mit gleichem steuerrechtlichen Wohnsitz gelebt haben: 8,25 %
-  -  Andere verwandte oder nicht verwandte Begünstigte: 22,00 %
+  -  Stiefkinder oder Kinder der eingetragenen Partnerin oder des eingetragenen Partners, Pflegekinder und ihre Nachkommen:
+  -  Personen, die seit mindestens zehn Jahren in Wohngemeinschaft mit gleichem steuerrechtlichen Wohnsitz gelebt haben:
+  -  Andere verwandte oder nicht verwandte Begünstigte:
 
 <sup>2</sup> Bei Personen, die in Wohngemeinschaft mit gleichem steuerrechtlichen Wohnsitz leben, muss die Lebensgemeinschaft mindestens 10 Jahre ohne Unterbruch gedauert haben und zum Zeitpunkt, in dem der Steueranspruch entsteht, noch andauern. Die Begünstigten müssen den Nachweis der Dauer der Wohngemeinschaft erbringen.
 
@@ -269,13 +269,13 @@ beschliesst:
 
 ###### Art. 29 Direktion
 
-<sup>1</sup> Die für die Erbschafts- und Schenkungssteuern zuständige Direktion[^5] (die Direktion) sorgt für den einheitlichen Vollzug dieses Gesetzes. Sie erteilt den mit dem Vollzug dieses Gesetzes beauftragten Verwaltungsorganen die nötigen Weisungen und kann Kontrollen durchführen.
+<sup>1</sup> Die für die Erbschafts- und Schenkungssteuern zuständige Direktion[^11] (die Direktion) sorgt für den einheitlichen Vollzug dieses Gesetzes. Sie erteilt den mit dem Vollzug dieses Gesetzes beauftragten Verwaltungsorganen die nötigen Weisungen und kann Kontrollen durchführen.
 
 <sup>2</sup> Sie entscheidet über den Erlass der Steuern in den Fällen nach Artikel 56 sowie über die Steuererleichterungen in den Fällen nach Artikel 9.
 
 ###### Art. 30 Amt
 
-<sup>1</sup> Das für die Erbschafts- und Schenkungssteuer zuständige Amt[^6] (das Amt) ist Veranlagungs- und Nachsteuerbehörde für die Steuer und die Zusatzabgabe..
+<sup>1</sup> Das für die Erbschafts- und Schenkungssteuer zuständige Amt[^12] (das Amt) ist Veranlagungs- und Nachsteuerbehörde für die Steuer und die Zusatzabgabe..
 
 <sup>2</sup> Es entscheidet:
 
@@ -390,7 +390,7 @@ beschliesst:
 
 ###### Art. 46 Beschwerde – Verfahren
 
-<sup>1</sup> Das Beschwerdeverfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege; die folgenden Bestimmungen bleiben vorbehalten.
+<sup>1</sup> Das Beschwerdeverfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^13]; die folgenden Bestimmungen bleiben vorbehalten.
 
 ###### Art. 47 Beschwerde – Aufschiebende Wirkung
 
@@ -478,7 +478,7 @@ beschliesst:
 - b) die Parteien bei Zuwendungen unter Lebenden das der Steuerpflicht unterliegende Geschäft rückgängig gemacht haben und die Schuldnerin oder der Schuldner den Nachweis erbringt, dass die Voraussetzungen für einen gesetzlichen Nichtigkeits- oder Aufhebungsgrund erfüllt sind;
 - c) der Entscheid, auf Grund dessen die Zahlung erfolgt ist, infolge einer Einsprache, einer Beschwerde oder einer Revision aufgehoben oder abgeändert wird;
 - d) sie oder er irrtümlicherweise einen nicht geschuldeten Betrag oder mehr als den geschuldeten Betrag bezahlt hat;
-- e) die Voraussetzungen nach Artikel 86 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs erfüllt sind.
+- e) die Voraussetzungen nach Artikel 86 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs[^14] erfüllt sind.
 
 <sup>2</sup> Eine Rückerstattung wird nicht gewährt, wenn sich herausstellt, dass im Rahmen des der Steuer unterliegenden Geschäfts vorsätzlich Steuern hinterzogen wurden.
 
@@ -564,7 +564,7 @@ beschliesst:
 
 <sup>1</sup> Für die strafbare Handlung nach Artikel 68 Abs. 1 ist die ordentliche Strafrichterin oder der ordentliche Strafrichter zuständig.
 
-<sup>2</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches und das Justizgesetz gelten unter Vorbehalt der besonderen Bestimmungen in den Artikeln 75 und 76.
+<sup>2</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^15] und das Justizgesetz[^16] gelten unter Vorbehalt der besonderen Bestimmungen in den Artikeln 75 und 76.
 
 # 9 Verjährung und Verwirkung
 
@@ -642,7 +642,7 @@ beschliesst:
 
 ###### Art. 82 Inkrafttreten und Referendum
 
-<sup>1</sup> Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest.[^7]
+<sup>1</sup> Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest.[^17]
 
 <sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
 
@@ -682,6 +682,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 11.10.2017 | Art. 67 | geändert | 01.01.2018 | 2017_086 |
 | 11.10.2017 | Art. 69 | geändert | 01.01.2018 | 2017_086 |
 | 07.11.2018 | Art. 8 Abs. 5 | eingefügt | 01.01.2019 | 2018_099 |
+| 05.11.2021 | Art. 8 Abs. 2, g) | geändert | 01.01.2022 | 2021_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -689,6 +690,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 4 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 8 Abs. 2, g) | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 8 Abs. 5 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 27 | geändert | 16.06.2015 | 01.01.2016 | 2015_054 |
 | Art. 27 | aufgehoben | 11.10.2017 | 01.01.2018 | 2017_086 |
@@ -714,10 +716,20 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 69 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 69 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
 
-[^1]: Heute: Amt für Landwirtschaft.
-[^2]: Heute: Amt für Wald und Natur.
-[^3]: Heute: Finanzdirektion.
-[^4]: Heute: Volkswirtschaftsdirektion.
+[^1]: SGF 631.1
+[^2]: SR 831.40
+[^3]: RS 642.14
+[^4]: Heute: Grangeneuve oder Amt für Wald und Natur.
 [^5]: Heute: Finanzdirektion.
-[^6]: Heute: Kantonale Steuerverwaltung.
-[^7]: Datum des Inkrafttretens: 1. Januar 2008 (StRB 06.11.2007).
+[^6]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
+[^7]: SGF 631.1
+[^8]: SR 210
+[^9]: SR 210
+[^10]: SR 210
+[^11]: Heute: Finanzdirektion.
+[^12]: Heute: Kantonale Steuerverwaltung.
+[^13]: SGF 150.1
+[^14]: SR 281.1
+[^15]: SR 311.0
+[^16]: SGF 130.1
+[^17]: Datum des Inkrafttretens: 1. Januar 2008 (StRB 06.11.2007).
