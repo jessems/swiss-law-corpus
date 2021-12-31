@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH)"
 short: "PVO-ETH"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20201001/de/xml/fedlex-data-admin-ch-eli-cc-2001-279-20201001-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-279-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des ETH-Rates <br>über das Personal im Bereich der Eidgenössischen 
 
 (Personalverordnung ETH-Bereich, PVO-ETH)**<sup>[^1]</sup>**
 
-vom 15. März 2001 (Stand am 1. Oktober 2020)
+vom 15. März 2001 (Stand am 1. Januar 2022)
 
 vom Bundesrat genehmigt am 25. April 2001
 
@@ -36,9 +36,9 @@ verordnet:
 
 Dieser Verordnung sind nicht unterstellt:
 
-- a.[^4] die Arbeitsverhältnisse nach Artikel 17 Absatz 1 des ETH-Gesetzes vom 4. Oktober 1991[^5];
-- a<sup>bis</sup>.[^6] die Arbeitsverhältnisse der ordentlichen und ausserordentlichen Professorinnen und Professoren sowie der Assistenzprofessorinnen und Assistenzprofessoren der beiden ETH, soweit in der Professorenverordnung ETH vom 18. September 2003[^7] nicht auf die vorliegende Verordnung verwiesen wird;
-- b. die Lehrlinge, die dem Bundesgesetz vom 19. April 1978[^8] über die Berufsbildung unterstehen.
+- a.[^4] die Arbeitsverhältnisse nach Artikel 16*b* Absatz 1[^5] des ETH-Gesetzes vom 4. Oktober 1991[^6];
+- a<sup>bis</sup>.[^7] die Arbeitsverhältnisse der ordentlichen und ausserordentlichen Professorinnen und Professoren sowie der Assistenzprofessorinnen und Assistenzprofessoren der beiden ETH, soweit in der Professorenverordnung ETH vom 18. September 2003[^8] nicht auf die vorliegende Verordnung verwiesen wird;
+- b. die Lehrlinge, die dem Bundesgesetz vom 19. April 1978[^9] über die Berufsbildung unterstehen.
 
 ###### Art. 2 Zuständigkeiten (Art. 3 BPG)
 
@@ -46,17 +46,17 @@ Dieser Verordnung sind nicht unterstellt:
 
 Der ETH-Rat ist zuständig für die Begründung, Änderung und Beendigung der Arbeitsverhältnisse sowie für sämtliche mit den Arbeitsverhältnissen zusammenhängenden Entscheide betreffend:
 
-- a.[^9] die Mitglieder der Anstaltsleitungen, ausgenommen die Schulpräsidenten und Schulpräsidentinnen sowie die Direktoren und Direktorinnen der Forschungsanstalten (übrige Mitglieder der Anstaltsleitungen);
+- a.[^10] die Mitglieder der Anstaltsleitungen, ausgenommen die Schulpräsidenten und Schulpräsidentinnen sowie die Direktoren und Direktorinnen der Forschungsanstalten (übrige Mitglieder der Anstaltsleitungen);
 - b. die Mitarbeiterinnen und Mitarbeiter des ETH-Rates;
-- c.[^10] die Mitarbeiterinnen und Mitarbeiter des Sekretariats der ETH-Beschwerdekommission; die Entscheide werden im Einvernehmen mit der Präsidentin oder dem Präsidenten der Kommission getroffen.
+- c.[^11] die Mitarbeiterinnen und Mitarbeiter des Sekretariats der ETH-Beschwerdekommission; die Entscheide werden im Einvernehmen mit der Präsidentin oder dem Präsidenten der Kommission getroffen.
 
-<sup>2</sup> Er kann die Befugnis nach Absatz 1 Buchstaben b und c an seine Präsidentin beziehungsweise seinen Präsidenten oder an seine Generalsekretärin beziehungsweise seinen Generalsekretär abtreten.[^11]
+<sup>2</sup> Er kann die Befugnis nach Absatz 1 Buchstaben b und c an seine Präsidentin beziehungsweise seinen Präsidenten oder an seine Generalsekretärin beziehungsweise seinen Generalsekretär abtreten.[^12]
 
-<sup>3</sup> Die Schulleitungen der ETH und die Direktorinnen und Direktoren der Forschungsanstalten sind zuständig für die Begründung, Änderung und Beendigung der Arbeitsverhältnisse ihrer Mitarbeiterinnen und Mitarbeiter sowie für sämtliche mit diesen Arbeitsverhältnissen zusammenhängenden Entscheide.[^12]
+<sup>3</sup> Die Schulleitungen der ETH und die Direktorinnen und Direktoren der Forschungsanstalten sind zuständig für die Begründung, Änderung und Beendigung der Arbeitsverhältnisse ihrer Mitarbeiterinnen und Mitarbeiter sowie für sämtliche mit diesen Arbeitsverhältnissen zusammenhängenden Entscheide.[^13]
 
 <sup>4</sup> Der ETH-Rat ist zuständig für den Vollzug dieser Verordnung für seine eigenen Mitarbeiterinnen und Mitarbeiter.
 
-<sup>5</sup> ...[^13]
+<sup>5</sup> …[^14]
 
 ###### Art. 3 Regelung von Einzelheiten
 
@@ -97,7 +97,7 @@ Der ETH-Rat, die beiden ETH und die Forschungsanstalten sorgen für:
 
 Die beiden ETH und die Forschungsanstalten erstellen Laufbahnkonzepte für die Assistentinnen und Assistenten, Oberassistentinnen und Oberassistenten sowie für die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter.
 
-###### Art. 7 Personal- und Fördergespräch[^14]
+###### Art. 7 Personal- und Fördergespräch[^15]
 
 <sup>1</sup> Die Vorgesetzten führen mit ihren Mitarbeiterinnen und Mitarbeitern mindestens einmal jährlich ein Personalgespräch. Dieses dient der Standortbestimmung und Förderung der Mitarbeiterinnen und Mitarbeiter und der Beurteilung ihrer Leistung und bietet Gelegenheit für Rückmeldungen zum Führungsverhalten der Vorgesetzten.
 
@@ -108,13 +108,13 @@ Gegenstand der Standortbestimmung und Förderung sind insbesondere:
 - a. die Vereinbarung von Zielen und deren Überprüfung;
 - b. die Arbeitssituation;
 - c. die Entwicklungsmöglichkeiten und -massnahmen;
-- d.[^15] die Einleitung angemessener Massnahmen bezüglich der Funktion oder des Arbeitsverhältnisses.
+- d.[^16] die Einleitung angemessener Massnahmen bezüglich der Funktion oder des Arbeitsverhältnisses.
 
 <sup>3</sup> Die Leistung der Mitarbeiterinnen und Mitarbeiter wird nach festgelegten Kriterien beurteilt.
 
 <sup>4</sup> Die Mitarbeiterinnen und Mitarbeiter äussern sich zum Führungsverhalten der Vorgesetzten. Die Rückmeldungen dienen den Vorgesetzten für die Entwicklung der Organisationseinheit.
 
-<sup>5</sup> Mit Mitarbeiterinnen und Mitarbeitern, die nach Artikel 17*b* des ETH-Gesetzes vom 4. Oktober 1991[^16] länger als fünf Jahre befristet angestellt sind, ist nach spätestens vier Jahren eine schriftliche Laufbahnplanung zu erstellen. Diese ist nach spätestens drei Jahren zu überarbeiten.[^17]
+<sup>5</sup> Mit Mitarbeiterinnen und Mitarbeitern, die nach Artikel 17*b* des ETH-Gesetzes vom 4. Oktober 1991[^17] länger als fünf Jahre befristet angestellt sind, ist nach spätestens vier Jahren eine schriftliche Laufbahnplanung zu erstellen. Diese ist nach spätestens drei Jahren zu überarbeiten.[^18]
 
 ###### Art. 8 Managemententwicklung (Art. 4 Abs. 2 Bst. c BPG)
 
@@ -166,9 +166,9 @@ Die Berichterstattung umfasst insbesondere:
 - b. die Personalkosten;
 - c. die Arbeitszufriedenheit;
 - d. die Durchführung des Personalgesprächs;
-- e.[^18] die Anwendung des Lohnsystems.
+- e.[^19] die Anwendung des Lohnsystems.
 
-<sup>4</sup> Der ETH-Rat wertet die Berichte aus und erstattet darüber dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^19] Bericht.
+<sup>4</sup> Der ETH-Rat wertet die Berichte aus und erstattet darüber dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^20] Bericht.
 
 ## 4. Abschnitt: Mitwirkung und Sozialpartnerschaft
 
@@ -186,7 +186,7 @@ Die Berichterstattung umfasst insbesondere:
 
 ## 1. Abschnitt: Entstehung, Änderung und Aufhebung
 
-###### Art. 14[^20] Stellenausschreibung (Art. 7 BPG)
+###### Art. 14[^21] Stellenausschreibung (Art. 7 BPG)
 
 <sup>1</sup> Offene Stellen werden in geeigneten Medien ausgeschrieben.
 
@@ -201,7 +201,7 @@ Von einer öffentlichen Ausschreibung kann in den folgenden Fällen ausnahmsweis
 
 <sup>3</sup> Die Leitungen der beiden ETH und der Forschungsanstalten regeln für ihren Bereich die Einzelheiten und die Kompetenzordnung.
 
-<sup>4</sup> Offene Stellen in Berufsarten mit einer über dem Durchschnitt liegenden Arbeitslosigkeit im Sinne von Artikel 53*a* der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^21] sind der öffentlichen Arbeitsvermittlung zu melden.
+<sup>4</sup> Offene Stellen in Berufsarten mit einer über dem Durchschnitt liegenden Arbeitslosigkeit im Sinne von Artikel 53*a* der Arbeitsvermittlungsverordnung vom 16. Januar 1991[^22] sind der öffentlichen Arbeitsvermittlung zu melden.
 
 ###### Art. 15 Anstellungsvoraussetzungen
 
@@ -229,11 +229,11 @@ Im Arbeitsvertrag sind mindestens zu regeln:
 
 <sup>1</sup> Jede Vertragsänderung bedarf der schriftlichen Form.
 
-<sup>2</sup> Bei Vertragsänderungen werden grundsätzlich einvernehmliche Lösungen angestrebt. Lehnt die Mitarbeiterin oder der Mitarbeiter die Vertragsänderung ab, so kann die Änderung nur auf dem Wege der Kündigung nach Artikel 20*a* vorgenommen werden.[^22]
+<sup>2</sup> Bei Vertragsänderungen werden grundsätzlich einvernehmliche Lösungen angestrebt. Lehnt die Mitarbeiterin oder der Mitarbeiter die Vertragsänderung ab, so kann die Änderung nur auf dem Wege der Kündigung nach Artikel 20*a* vorgenommen werden.[^23]
 
 ###### Art. 18 Probezeit (Art. 8 Abs. 2 BPG)
 
-<sup>1</sup> Die Probezeit beträgt in der Regel drei Monate. Sie kann für wissenschaftliches Personal und Personal mit Spezialfunktionen im Supportbereich auf höchstens sechs Monate festgesetzt werden.[^23]
+<sup>1</sup> Die Probezeit beträgt in der Regel drei Monate. Sie kann für wissenschaftliches Personal und Personal mit Spezialfunktionen im Supportbereich auf höchstens sechs Monate festgesetzt werden.[^24]
 
 <sup>2</sup> Bei einem Stellenwechsel innerhalb des ETH-Bereiches sowie bei befristeten Arbeitsverhältnissen kann auf eine Probezeit verzichtet oder eine kürzere Probezeit vereinbart werden.
 
@@ -241,11 +241,11 @@ Im Arbeitsvertrag sind mindestens zu regeln:
 
 <sup>1</sup> Das Arbeitsverhältnis ist grundsätzlich unbefristet.
 
-<sup>2</sup> ...[^24]
+<sup>2</sup> …[^25]
 
-<sup>3</sup> Befristete Arbeitsverhältnisse dürfen nicht zur Umgehung des Kündigungsschutzes nach Artikel 10 BPG abgeschlossen werden.[^25]
+<sup>3</sup> Befristete Arbeitsverhältnisse dürfen nicht zur Umgehung des Kündigungsschutzes nach Artikel 10 BPG abgeschlossen werden.[^26]
 
-###### Art. 20[^26] Auflösung des Arbeitsverhältnisses ohne Kündigung
+###### Art. 20[^27] Auflösung des Arbeitsverhältnisses ohne Kündigung
 
 <sup>1</sup> Im gegenseitigen Einvernehmen kann das Arbeitsverhältnis auf jeden Zeitpunkt beendet werden.
 
@@ -254,10 +254,10 @@ Im Arbeitsvertrag sind mindestens zu regeln:
 Das Arbeitsverhältnis endet ohne Kündigung:
 
 - a. bei befristeten Verträgen mit Ablauf der Vertragsdauer;
-- b. mit Erreichen der Altersgrenze nach Artikel 21 des Bundesgesetz vom 20. Dezember 1946[^27] über die Alters- und Hinterlassenenversicherung (AHVG);
+- b. mit Erreichen der Altersgrenze nach Artikel 21 des Bundesgesetz vom 20. Dezember 1946[^28] über die Alters- und Hinterlassenenversicherung (AHVG);
 - c. durch den Tod der Mitarbeiterin oder des Mitarbeiters.
 
-###### Art. 20a[^28] Kündigungsfristen
+###### Art. 20a[^29] Kündigungsfristen
 
 <sup>1</sup>
 
@@ -277,7 +277,7 @@ Nach Ablauf der Probezeit kann das Arbeitsverhältnis auf Ende jedes Monats orde
 
 <sup>4</sup> Der Arbeitgeber kann den Angestellten im Einzelfall eine kürzere Kündigungsfrist zugestehen, wenn keine wesentlichen Interessen entgegenstehen.
 
-###### Art. 20b[^29] Auflösung des Arbeitsverhältnisses bei Arbeitsunfähigkeit infolge Krankheit oder Unfall
+###### Art. 20b[^30] Auflösung des Arbeitsverhältnisses bei Arbeitsunfähigkeit infolge Krankheit oder Unfall
 
 <sup>1</sup>
 
@@ -292,14 +292,22 @@ In Abweichung von Absatz 1 kann das Arbeitsverhältnis aufgelöst werden:
 
 - a. wenn die Kündigung während der Probezeit erfolgt;
 - b. wenn die betroffene Person ihre Mitwirkungspflichten nach Artikel 36*a* wiederholt verletzt;
-- c. nach Ablauf der Sperrfristen nach Artikel 336*c* Absatz 1 Buchstabe b des Obligationenrechts[^30], sofern schon vor Beginn der Arbeitsunfähigkeit ein Kündigungsgrund ausser jenem der gesundheitlich bedingten mangelnden Eignung oder Tauglichkeit bestand und die Kündigungsabsicht der angestellten Person vor der Arbeitsunfähigkeit bekanntgegeben wurde; oder
+- c. nach Ablauf der Sperrfristen nach Artikel 336*c* Absatz 1 Buchstabe b des Obligationenrechts[^31], sofern schon vor Beginn der Arbeitsunfähigkeit ein Kündigungsgrund ausser jenem der gesundheitlich bedingten mangelnden Eignung oder Tauglichkeit bestand und die Kündigungsabsicht der angestellten Person vor der Arbeitsunfähigkeit bekanntgegeben wurde; oder
 - d. wenn durch die Invalidenversicherung eine dauernde Teilarbeitsunfähigkeit festgestellt wurde, sofern der betroffenen Person eine zumutbare Arbeit angeboten wird; in diesem Fall kann die Kündigung frühestens auf den Zeitpunkt des Beginns der Auszahlung der Invalidenrente erfolgen.
 
 <sup>3</sup> Die Kündigung erfolgt unter Einhaltung der Kündigungsfristen nach Artikel 20*a.*
 
+###### Art. 20c[^32] Beschäftigung über das ordentliche Rücktrittsalter hinaus (Art. 10 Abs. 2 BPG)
+
+<sup>1</sup> Die zuständige Stelle nach Artikel 2 kann nach Beendigung des Arbeitsverhältnisses infolge Erreichens der Altersgrenze nach Artikel 21 AHVG[^33] im Einvernehmen mit der betroffenen Person das Arbeitsverhältnis weiterführen.
+
+<sup>2</sup> Mitarbeiterinnen haben nach Beendigung des Arbeitsverhältnisses infolge Erreichens der Altersgrenze nach Artikel 21 AHVG den Anspruch, das Arbeitsverhältnis zu den gleichen Anstellungsbedingungen bis längstens zur Vollendung des 65. Altersjahrs weiterzuführen. Der Anspruch ist spätestens sechs Monate vor Vollendung des 64. Altersjahrs bei der zuständigen Stelle geltend zu machen.
+
+<sup>3</sup> Die Arbeitsverhältnisse nach Absatz 1 enden ohne Kündigung spätestens am Ende des Monats, in dem die Mitarbeiterin oder der Mitarbeiter das 70. Altersjahr vollendet.
+
 ## 2. Abschnitt: Umstrukturierungen
 
-###### Art. 21 Massnahmen bei Umstrukturierungen (Art. 10, 19, 31 und 33 BPG)[^31]
+###### Art. 21 Massnahmen bei Umstrukturierungen (Art. 10, 19, 31 und 33 BPG)[^34]
 
 <sup>1</sup> Die beiden ETH und die Forschungsanstalten führen Umstrukturierungen sozialverträglich durch. Die Mitarbeiterinnen und Mitarbeiter tragen das Ihre zur erfolgreichen Verwirklichung von Umstrukturierungen bei, insbesondere durch aktive Mitarbeit an den Massnahmen und das Entwickeln von Eigeninitiative.
 
@@ -307,31 +315,69 @@ In Abweichung von Absatz 1 kann das Arbeitsverhältnis aufgelöst werden:
 
 Gegenüber der Entlassung haben Vorrang:
 
-- a.[^32] ...
+- a.[^35] …
 - b. die Weiterbeschäftigung der Mitarbeiterinnen und Mitarbeiter auf einer andern zumutbaren Stelle im ETH-Bereich;
-- c.[^33] die Unterstützung bei der beruflichen Neuorientierung oder bei der Suche nach einer zumutbaren Stelle ausserhalb des ETH-Bereichs;
-- d.[^34] die Unterstützung bei der beruflichen Weiterbildung;
+- c.[^36] die Unterstützung bei der beruflichen Neuorientierung oder bei der Suche nach einer zumutbaren Stelle ausserhalb des ETH-Bereichs;
+- d.[^37] die Unterstützung bei der beruflichen Weiterbildung;
 - e. die vorzeitige Pensionierung.
 
 <sup>3</sup> Die beiden ETH und die Forschungsanstalten informieren ihre Mitarbeiterinnen und Mitarbeiter sowie die Sozialpartner offen, umfassend und rechtzeitig.
 
 <sup>4</sup> Zuständig für die Ausarbeitung und die Unterzeichnung des Sozialplanes mit den Personalverbänden ist der ETH-Rat.
 
-###### Art. 22 Leistungen bei vorzeitiger Pensionierung (Art. 31 Abs. 5 BPG)
+###### Art. 22[^38] Vorzeitige Pensionierung als Folge von Umstrukturierungen (Art. 31 Abs. 5 BPG)
 
-<sup>1</sup> Im Rahmen von Umstrukturierungen können Mitarbeiterinnen und Mitarbeiter frühestens mit vollendetem 58. Altersjahr vorzeitig pensioniert werden, sofern sie keine andere zumutbare Stelle abgelehnt haben.[^35]
+<sup>1</sup>
+
+Im Falle von Umstrukturierungen können Mitarbeiterinnen und Mitarbeiter unter den folgenden Bedingungen vorzeitig ganz oder teilweise pensioniert werden:
+
+- a. Die angestellte Person hat das 60. Altersjahr vollendet.
+- b. Sie weist mindestens zehn ununterbrochene Anstellungsjahre bei einer Institution des ETH-Bereichs auf.
+- c. Sie kann nicht auf einer zumutbaren Stelle entsprechend ihrem bisherigen Beschäftigungsgrad weiterbeschäftigt werden.
+- d. Sie hat keine zumutbare Stelle abgelehnt.
+- e. Sie ist nicht krank, es läuft kein Invalidisierungsverfahren und es steht auch kein solches unmittelbar bevor.
 
 <sup>2</sup>
 
-Für die vorzeitige Pensionierung muss eine der folgenden Voraussetzungen erfüllt sein:
+Zudem muss mindestens eine der folgenden Bedingungen erfüllt sein:
 
 - a. Die Stelle wird aufgehoben.
-- b. Das Aufgabengebiet der Mitarbeiterin oder des Mitarbeiters müsste in unzumutbarer Weise verändert werden.
-- c. Die Stelle wird im Rahmen einer Solidaritätsaktion zugunsten jüngerer Mitarbeiterinnen und Mitarbeitern aufgehoben.
+- b. Das Aufgabengebiet der Mitarbeiterin oder des Mitarbeiters wird stark verändert und die Einführung in eine neue Technik, eine neue Organisation oder einen neuen Prozess erscheint aus sachlichen und persönlichen Gründen als nicht mehr wirtschaftlich.
+- c. Durch die vorzeitige Pensionierung muss die Stelle einer jüngeren Person nicht aufgehoben werden.
+- d. Es soll eine nachhaltige Nachfolgeregelung umgesetzt werden.
 
-<sup>3</sup> Den Mitarbeiterinnen und Mitarbeitern wird eine Rente von PUBLICA und eine nicht rückzahlbare Überbrückungsrente nach Artikel 64 des Vorsorgereglements des Vorsorgewerks ETH-Bereich vom 3. Dezember 2007[^36] für die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs (VR-ETH 1)[^37] ausgerichtet. Diese Altersrente wird wie eine Invalidenrente nach Artikel 57 VR-ETH 1 berechnet.[^38]
+###### Art. 22a[^39] Leistungen bei vorzeitiger Pensionierung als Folge <br>von Umstrukturierungen (Art. 31 Abs. 5 BPG)
 
-<sup>4</sup> Die beiden ETH und die Forschungsanstalten bezahlen der Pensionskasse des Bundes die durch die vorzeitige Pensionierung entstandene Deckungslücke.
+<sup>1</sup> Ist die angestellte Person im Zeitpunkt ihrer vorzeitigen Pensionierung 60 bis 62 Jahre alt, so erhält sie die Altersrente, die ihr im Falle einer Pensionierung bei Vollendung des 63. Altersjahres zustünde, sowie eine vom Arbeitgeber vollständig finanzierte Überbrückungsrente nach Artikel 64 des Vorsorgereglements des Vorsorgewerks ETH-Bereich vom 3. Dezember 2007[^40] für die Mitarbeiterinnen und Mitarbeiter des ETH-Bereichs (VR-ETH 1).
+
+<sup>2</sup> Ist die angestellte Person in diesem Zeitpunkt mindestens 63 Jahre alt, so erhält sie neben ihrer reglementarischen Altersrente die vom Arbeitgeber vollständig finanzierte Überbrückungsrente nach Artikel 64 VR-ETH 1.
+
+<sup>3</sup>
+
+Die zuständige Stelle nach Artikel 2 kann aus triftigen Gründen zusätzlich zur vorzeitigen Teil- oder Vollpensionierung die folgenden Leistungen erbringen:
+
+- a. eine höchstens hälftige Beteiligung an den Kosten für die Weiterversicherung des bisherigen versicherten Verdienstes nach Art. 33*a* BVG;
+- b. eine Beteiligung am Einkauf zur Erhöhung der Altersrente nach Artikel 33 VR-ETH 1;
+- c. eine vollständige oder teilweise Übernahme der auf das Renteneinkommen entfallenden Beiträge nach Artikel 28 der Verordnung vom 31. Oktober 1947[^41] über die Alters- und Hinterlassenenversicherung, längstens aber bis zum Erreichen der Altersgrenze nach Artikel 21 AHVG[^42].
+
+###### Art. 22b[^43] Leistungen bei einvernehmlicher Auflösung des Arbeitsverhältnisses (Art. 19 Abs. 4 BPG)
+
+<sup>1</sup>
+
+Der Arbeitgeber kann der angestellten Person, die das 60. Altersjahr vollendet hat, die Leistungen nach Artikel 22*a* Absatz 3 sowie eine höhere Beteiligung an der Finanzierung der Überbrückungsrente, als nach Anhang 5 vorgesehen ist, auch dann erbringen, wenn:
+
+- a. das Arbeitsverhältnis aus betrieblichen oder personalpolitischen Gründen einvernehmlich aufgelöst wird; und
+- b. kein Kündigungsgrund nach Artikel 10 Absatz 3 Buchstaben a–d und f oder Absatz 4 BPG vorliegt.
+
+<sup>2</sup>
+
+Betriebliche oder personalpolitische Gründe bestehen namentlich dann, wenn:
+
+- a. beabsichtigt wird, die Stelle aufzuheben;
+- b. eine nachhaltige Nachfolgeregelung umgesetzt werden soll;
+- c. die Einführung in eine neue Technik, Organisation oder einen neuen Prozess aus sachlichen und persönlichen Gründen als nicht mehr wirtschaftlich erscheint.
+
+<sup>3</sup> Die Leistungen dürfen insgesamt einen Jahreslohn nicht übersteigen.
 
 ###### Art. 23 Zusätzliche Leistungen des Arbeitgebers (Art. 31 Abs. 3 und 5 BPG)
 
@@ -341,7 +387,7 @@ Zur Verhinderung von Härtefällen können die beiden ETH und die Forschungsanst
 
 ## 1. Abschnitt: Lohn und Zulagen
 
-###### Art. 24[^39] Personalkategorien
+###### Art. 24[^44] Personalkategorien
 
 <sup>1</sup> Die Zuordnung zu einer Funktionsstufe, die Entlöhnung und die Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter erfolgt nach einem einheitlichen System gemäss den Bestimmungen in den Artikeln 25–34.
 
@@ -349,7 +395,7 @@ Zur Verhinderung von Härtefällen können die beiden ETH und die Forschungsanst
 
 Ist eine Zuordnung zu einer Funktionsstufe nach Artikel 25 nicht möglich, so können die ETH und die Forschungsanstalten mit Zustimmung des ETH-Rates die Entlöhnung und die Lohnentwicklung für folgende Personalkategorien abweichend pauschal festlegen:
 
-- a. befristete Anstellungen, deren wesentlicher Zweck in der Ausbildung oder im Einstieg in eine wissenschaftliche Laufbahn liegt nach Artikel 17*b* Absatz 2 Buchstaben b oder c des ETH-Gesetzes vom 4. Oktober 1991[^40];
+- a. befristete Anstellungen, deren wesentlicher Zweck in der Ausbildung oder im Einstieg in eine wissenschaftliche Laufbahn liegt nach Artikel 17*b* Absatz 2 Buchstaben b oder c des ETH-Gesetzes vom 4. Oktober 1991[^45];
 - b. Anstellungen in befristeten Forschungsprojekten mit externen Mittelgebern nach Artikel 17*b* Absatz 2 Buchstabe c des ETH-Gesetzes, die an die Ausbildung anschliessen;
 - c. Anstellungen für befristete Infrastrukturaufgaben.
 
@@ -357,23 +403,23 @@ Ist eine Zuordnung zu einer Funktionsstufe nach Artikel 25 nicht möglich, so k�
 
 <sup>4</sup> Bei unregelmässigem Einsatz können Tages- oder Stundenlöhne festgelegt werden.
 
-###### Art. 25[^41] Funktionszuordnung (Art. 15 BPG)
+###### Art. 25[^46] Funktionszuordnung (Art. 15 BPG)
 
-<sup>1</sup> Die zuständige Stelle nach Artikel 2 Absätze 1–3 ordnet die Stelle einer Mitarbeiterin oder eines Mitarbeiters bei der Begründung des Arbeitsverhältnisses oder bei einem Funktionswechsel einer Funktionsstufe im Funktionsraster nach Anhang 1 zu. Sie berücksichtigt dabei das Anforderungsprofil der Funktion. Vorbehalten bleibt Artikel 24 Absatz 2.[^42]
+<sup>1</sup> Die zuständige Stelle nach Artikel 2 Absätze 1–3 ordnet die Stelle einer Mitarbeiterin oder eines Mitarbeiters bei der Begründung des Arbeitsverhältnisses oder bei einem Funktionswechsel einer Funktionsstufe im Funktionsraster nach Anhang 1 zu. Sie berücksichtigt dabei das Anforderungsprofil der Funktion. Vorbehalten bleibt Artikel 24 Absatz 2.[^47]
 
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter, die mit der Zuordnung nicht einverstanden sind, können die paritätische Überprüfungskommission für Funktionsbewertungen im ETH-Bereich anrufen.
 
-###### Art. 26[^43] Anfangslohn (Art. 15 BPG)
+###### Art. 26[^48] Anfangslohn (Art. 15 BPG)
 
 <sup>1</sup> Die zuständige Stelle nach Artikel 2 Absätze 1–3 setzt den Anfangslohn gemäss der Lohnskala nach Anhang 2 zwischen dem Minimal- und dem Maximalbetrag der Funktionsstufe fest.
 
 <sup>2</sup> Bei der Festsetzung des Anfangslohns werden die Erfahrung und der Arbeitsmarkt angemessen berücksichtigt.
 
-<sup>3</sup> Mit Zustimmung des ETH-Rates darf zur Gewinnung oder zur Erhaltung besonders qualifizierter Mitarbeiterinnen und Mitarbeiter der Maximallohn der Funktionsstufe im Einzelfall um höchstens 10 Prozent überschritten werden.[^44]
+<sup>3</sup> Mit Zustimmung des ETH-Rates darf zur Gewinnung oder zur Erhaltung besonders qualifizierter Mitarbeiterinnen und Mitarbeiter der Maximallohn der Funktionsstufe im Einzelfall um höchstens 10 Prozent überschritten werden.[^49]
 
-<sup>4</sup> Von den Absätzen 1–3 ausgenommen sind Personalkategorien nach Artikel 24 Absatz 2. In diesem Fall wird der Anfangslohn nach Artikel 24 Absatz 3 festgelegt.[^45]
+<sup>4</sup> Von den Absätzen 1–3 ausgenommen sind Personalkategorien nach Artikel 24 Absatz 2. In diesem Fall wird der Anfangslohn nach Artikel 24 Absatz 3 festgelegt.[^50]
 
-###### Art. 27[^46] Lohnentwicklung (Art. 4 Abs. 3 und Art. 15 BPG)
+###### Art. 27[^51] Lohnentwicklung (Art. 4 Abs. 3 und Art. 15 BPG)
 
 <sup>1</sup> Die Lohnentwicklung beruht im Rahmen der verfügbaren Mittel auf einer jährlichen Beurteilung der Leistung und auf der Erfahrung.
 
@@ -386,33 +432,53 @@ Die Leistungen der Mitarbeiterinnen und Mitarbeiter werden wie folgt beurteilt:
 - c. erfüllt die Anforderungen;
 - d. erfüllt die Anforderungen mehrheitlich;
 - e. erfüllt die Anforderungen teilweise;
-- f. erfüllt die Anforderungen nicht.[^47]
+- f. erfüllt die Anforderungen nicht.[^52]
 
 <sup>3</sup> Liegt der individuelle Lohn tiefer als der Lohn, welcher der aktuellen Leistung der Mitarbeiterin oder des Mitarbeiters entspricht, so wird er im Rahmen der verfügbaren Mittel angehoben. Liegt er höher als dieser Lohn, so bleibt er unverändert.
 
-<sup>4</sup> Erfüllt eine Mitarbeiterin oder ein Mitarbeiter die Anforderungen nicht, so leitet die vorgesetzte Person angemessene Massnahmen bezüglich der Funktion oder des Arbeitsverhältnisses ein.[^48]
+<sup>4</sup> Erfüllt eine Mitarbeiterin oder ein Mitarbeiter die Anforderungen nicht, so leitet die vorgesetzte Person angemessene Massnahmen bezüglich der Funktion oder des Arbeitsverhältnisses ein.[^53]
 
-<sup>5</sup> Der ETH-Rat kann auf Antrag der zuständigen ETH oder Forschungsanstalt für ausgewählte Funktionsgruppen ein Bonussystem auf der Grundlage der Leistungsbeurteilung vorsehen. Der Maximalbetrag der jeweiligen Funktionsstufe darf nicht überschritten werden.[^49]
+<sup>5</sup> Der ETH-Rat kann auf Antrag der zuständigen ETH oder Forschungsanstalt für ausgewählte Funktionsgruppen ein Bonussystem auf der Grundlage der Leistungsbeurteilung vorsehen. Der Maximalbetrag der jeweiligen Funktionsstufe darf nicht überschritten werden.[^54]
 
-<sup>6</sup> Die beiden ETH und die Forschungsanstalten bezeichnen eine interne Anlaufstelle, an die sich die Mitarbeiterinnen und Mitarbeiter bei Meinungsverschiedenheiten über die Leistungsbeurteilung wenden können.[^50]
+<sup>6</sup> Die beiden ETH und die Forschungsanstalten bezeichnen eine interne Anlaufstelle, an die sich die Mitarbeiterinnen und Mitarbeiter bei Meinungsverschiedenheiten über die Leistungsbeurteilung wenden können.[^55]
 
-<sup>7</sup> Die Absätze 1–3 gelten nicht für Personalkategorien nach Artikel 24 Absatz 2. In diesem Fall richtet sich die Lohnentwicklung nach Artikel 24 Absatz 3.[^51]
+<sup>7</sup> Die Absätze 1–3 gelten nicht für Personalkategorien nach Artikel 24 Absatz 2. In diesem Fall richtet sich die Lohnentwicklung nach Artikel 24 Absatz 3.[^56]
 
-###### Art. 28[^52] Anpassung der Lohnskala (Art. 16 BPG)
+###### Art. 28[^57] Anpassung der Lohnskala (Art. 16 BPG)
 
-<sup>1</sup> Der ETH-Rat prüft gemeinsam mit den Sozialpartnern jährlich die Beträge und die Abstufung der Lohnskala nach Anhang 2 und passt diese bei Bedarf im Rahmen der verfügbaren Mittel an.
+<sup>1</sup> Der ETH-Rat beschliesst nach Verhandlungen mit den Sozialpartnern im Rahmen der verfügbaren Mittel jährlich, ob und wie auf der Lohnskala nach Anhang 2 die Teuerung ausgeglichen oder eine Reallohnerhöhung gewährt wird.
 
 <sup>2</sup> Bei einer Anpassung der Lohnskala werden insbesondere der Arbeitsmarkt und die Teuerung berücksichtigt.
 
-###### Art. 29[^53] Funktionszulagen (Art. 15 BPG)
+<sup>3</sup> Entsprechen die vom ETH-Rat beschlossenen Lohnmassnahmen höchstens denjenigen des Bundesrats für das Bundespersonal, so kann auf eine Teilrevision dieser Verordnung verzichtet werden.
+
+###### Art. 28a[^58] Teuerungsausgleich (Art. 16 BPG)
+
+<sup>1</sup>
+
+Der Teuerungsausgleich wird ausgerichtet auf:
+
+- a. den Lohn;
+- b. die ergänzenden Leistungen zur Familienzulage.
+
+<sup>2</sup>
+
+Die Institutionen passen folgende Zulagen an, wenn die seit der letzten Anpassung aufgelaufene Teuerung dies rechtfertigt:
+
+- a. die Vergütungen für Sonntags- und Nachtarbeit;
+- b. die Vergütungen für Pikettdienst;
+- c. die Funktionszulagen;
+- d. die Sonderzulagen.
+
+###### Art. 29[^59] Funktionszulagen (Art. 15 BPG)
 
 <sup>1</sup> Bei vorübergehenden Einsätzen mit besonderen Anforderungen oder Beanspruchungen, die keine Abgeltung über eine dauerhafte Einreihung auf einer höheren Funktionsstufe rechtfertigen, können Funktionszulagen ausgerichtet werden.
 
 <sup>2</sup> Die Höhe der Zulage richtet sich nach der Funktionsstufe, die der besonderen Anforderung oder Beanspruchung entspricht.
 
-<sup>3</sup> Für die Ausübung der Aufgabe als übriges Mitglied einer Anstaltsleitung kann eine Funktionszulage ausgerichtet werden.[^54]
+<sup>3</sup> Für die Ausübung der Aufgabe als übriges Mitglied einer Anstaltsleitung kann eine Funktionszulage ausgerichtet werden.[^60]
 
-###### Art. 30[^55] Sonderprämien (Art. 15 BPG)
+###### Art. 30[^61] Sonderprämien (Art. 15 BPG)
 
 <sup>1</sup> Für ausserordentliche Leistungen von einzelnen Mitarbeiterinnen und Mitarbeitern oder von Arbeitsgruppen können Sonderprämien ausgerichtet werden.
 
@@ -420,11 +486,11 @@ Die Leistungen der Mitarbeiterinnen und Mitarbeiter werden wie folgt beurteilt:
 
 <sup>3</sup> Ihr Wert darf 10 Prozent des Maximalbetrages der Funktionsstufe nach Anhang 2 nicht übersteigen.
 
-###### Art. 31[^56] Befristete Arbeitsmarktzulage
+###### Art. 31[^62] Befristete Arbeitsmarktzulage
 
 Um besondere Verhältnisse auf dem Arbeitsmarkt zu berücksichtigen, kann der ETH-Rat für bestimmte Funktionen eine befristete Arbeitsmarktzulage von höchstens 10 Prozent des Maximalbetrages der Funktionsstufe festlegen.
 
-###### Art. 32[^57]
+###### Art. 32[^63]
 
 ###### Art. 33 Vergütungen (Art. 15 BPG)
 
@@ -433,15 +499,15 @@ Vergütungen können ausgerichtet werden für:
 - a. Sonntags- und Nachtarbeit;
 - b. Schicht- und Pikettdienst.
 
-###### Art. 34[^58] Teilzeitbeschäftigung (Art. 15 BPG)
+###### Art. 34[^64] Teilzeitbeschäftigung (Art. 15 BPG)
 
 Bei teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern entsprechen der Lohn und die Zulagen unter Vorbehalt von Artikel 41*a* dem Beschäftigungsgrad.
 
-###### Art. 35[^59]
+###### Art. 35[^65]
 
 ## 2. Abschnitt: Sozialleistungen
 
-###### Art. 36[^60] Anspruch auf Lohnfortzahlung bei Krankheit oder Unfall und Anrechnung von Leistungen der Sozialversicherungen (Art. 29 und 30 BPG)
+###### Art. 36[^66] Anspruch auf Lohnfortzahlung bei Krankheit oder Unfall und Anrechnung von Leistungen der Sozialversicherungen (Art. 29 und 30 BPG)
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die infolge von Krankheit oder Unfall arbeitsunfähig sind, haben Anspruch auf Lohnfortzahlung nach den Bestimmungen in den Artikeln 36–36*c*.
 
@@ -451,7 +517,7 @@ Bei teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern entsprechen der Loh
 
 <sup>4</sup> Auf den Lohnanspruch bei Krankheit und Unfall werden Leistungen der Militärversicherung, der Schweizerischen Unfallversicherungsanstalt (SUVA) oder einer anderen obligatorischen Unfallversicherung angerechnet. Die Renten und die Taggelder der Invalidenversicherung werden so weit angerechnet, als diese zusammen mit dem Lohn, einschliesslich der angerechneten Leistungen der Militärversicherung, der SUVA oder einer anderen obligatorischen Unfallversicherung, den ungekürzten Lohn übersteigen.
 
-###### Art. 36a[^61] Mitwirkungspflicht der Mitarbeiterinnen und Mitarbeiter bei krankheits- oder unfallbedingter Arbeitsunfähigkeit
+###### Art. 36a[^67] Mitwirkungspflicht der Mitarbeiterinnen und Mitarbeiter bei krankheits- oder unfallbedingter Arbeitsunfähigkeit
 
 <sup>1</sup> Bei Abwesenheiten, die länger als drei aufeinanderfolgende Absenztage dauern, reichen die Mitarbeiterinnen und Mitarbeiter der zuständigen Stelle unaufgefordert ein Arztzeugnis ein.
 
@@ -466,7 +532,7 @@ In begründeten Fällen kann die zuständige Stelle:
 
 <sup>4</sup> Während einer Arbeitsunfähigkeit muss rechtzeitig vor der Abreise ins Ausland eine schriftliche Mitteilung unter Angabe des Aufenthaltsortes an die nach Artikel 3 bezeichnete Stelle erfolgen unter Beilage einer Bescheinigung der behandelnden Ärztin oder des behandelnden Arztes.
 
-###### Art. 36a<sup>bis</sup>[^62] Dauer und Umfang der Lohnfortzahlung bei Krankheit oder Unfall
+###### Art. 36a<sup>bis</sup>[^68] Dauer und Umfang der Lohnfortzahlung bei Krankheit oder Unfall
 
 <sup>1</sup>
 
@@ -484,13 +550,13 @@ Der Anspruch auf Lohnfortzahlung bei Arbeitsunfähigkeit infolge von Krankheit o
 
 <sup>5</sup> Bei Mitarbeiterinnen und Mitarbeitern im Stundenlohn richtet sich die Lohnfortzahlung nach dem Stundenlohn der vertraglich geregelten regelmässigen Arbeitszeiten, andernfalls nach dem durchschnittlichen Lohn der letzten zwölf Monate vor Beginn der Arbeitsunfähigkeit. War die Mitarbeiterin oder der Mitarbeiter vor der Arbeitsunfähigkeit weniger als zwölf Monate beschäftigt, so gilt als Basis der durchschnittliche Lohn während der bisherigen Beschäftigungsdauer.
 
-###### Art. 36b[^63] Kürzung oder Wegfall der Leistungen
+###### Art. 36b[^69] Kürzung oder Wegfall der Leistungen
 
 <sup>1</sup> Kommt eine Mitarbeiterin oder ein Mitarbeiter den Mitwirkungspflichten nach Artikel 36*a* Absätze 2–4 nicht oder nur teilweise nach, so können die Leistungen gekürzt oder in schweren Fällen eingestellt werden.
 
 <sup>2</sup> Die Leistungen können zudem gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter eine Krankheit oder einen Unfall absichtlich oder grob fahrlässig herbeigeführt hat, sich bewusst einer aussergewöhnlichen Gefahr ausgesetzt hat oder ein Wagnis eingegangen ist.
 
-###### Art. 36c[^64] Unterbruch und Neubeginn der Lohnfortzahlung bei Krankheit oder Unfall (Art. 29 BPG)
+###### Art. 36c[^70] Unterbruch und Neubeginn der Lohnfortzahlung bei Krankheit oder Unfall (Art. 29 BPG)
 
 <sup>1</sup> Arbeitet eine Mitarbeiterin oder ein Mitarbeiter nach Beginn der Arbeitsunfähigkeit zwischenzeitlich wieder entsprechend dem Beschäftigungsgrad, so verlängern sich die Fristen nach Artikel 36*a*<sup>bis</sup> Absatz 1 um die Anzahl Tage, an denen die ganze tägliche Sollarbeitszeit geleistet und die Anforderungen gemäss Stellenbeschrieb erfüllt werden.
 
@@ -508,6 +574,35 @@ Der Anspruch auf Lohnfortzahlung bei Arbeitsunfähigkeit infolge von Krankheit o
 
 <sup>4</sup> Zur Aufnahme von Kindern bis zum sechsten Altersjahr und von behinderten Kindern zur späteren Adoption besteht Anspruch auf Arbeitsaussetzung bei voller Lohnfortzahlung während zwei Monaten. Absatz 3 ist sinngemäss anwendbar.
 
+###### Art. 37a[^71] Vaterschaftsurlaub, Urlaub der eingetragenen Partnerin <br>oder des eingetragenen Partners und Adoptionsurlaub (Art. 17a BPG)
+
+<sup>1</sup>
+
+Ein Anspruch auf einen bezahlten Urlaub von zwanzig Arbeitstagen bei voller Lohnfortzahlung besteht:
+
+- a. für den rechtlichen Vater bei der Geburt eines oder mehrerer eigener Kinder;
+- b. in einer eingetragenen Partnerschaft für die Partnerin oder den Partner bei der Geburt eines oder mehrerer Kinder der anderen Partnerin oder des anderen Partners;
+- c. für den Adoptivvater bei einer Adoption eines oder mehrerer Kinder nach Artikel 37 Absatz 4.
+
+<sup>2</sup> Zehn Tage des Urlaubs sind in den ersten sechs Monaten nach der Geburt oder der Adoption zu beziehen, die restlichen zehn Tage innerhalb von zwölf Monaten. Der Urlaub kann tageweise oder kumuliert bezogen werden.
+
+###### Art. 37b[^72] Urlaub für die Betreuung eines gesundheitlich schwer beeinträchtigten Kindes (Art. 17a BPG)
+
+<sup>1</sup> Bei einer Arbeitsaussetzung für die Betreuung eines Kindes, das wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, werden der Mitarbeiterin oder dem Mitarbeiter während höchstens 14 Wochen der volle Lohn und die Sozialzulagen ausgerichtet.
+
+<sup>2</sup>
+
+Ein Kind ist gesundheitlich schwer beeinträchtigt, wenn:
+
+- a. eine einschneidende Veränderung seines körperlichen oder psychischen Zustandes eingetreten ist;
+- b. der Verlauf oder der Ausgang dieser Veränderung schwer vorhersehbar ist oder mit einer bleibenden oder zunehmenden Beeinträchtigung oder dem Tod zu rechnen ist;
+- c. ein erhöhter Bedarf an Betreuung durch die Eltern besteht; und
+- d. mindestens ein Elternteil die Erwerbstätigkeit für die Betreuung des Kindes unterbrechen muss.
+
+<sup>3</sup> Der Betreuungsurlaub ist innerhalb von 18 Monaten seit dem ersten Tag der Arbeitsaussetzung nach Absatz 1 zu beziehen.
+
+<sup>4</sup> Pro Krankheitsfall oder Unfall entsteht nur ein Anspruch. Ein Rückfall, der nach einer mindestens 12 Monate dauernden beschwerdefreien Zeit eintritt, gilt als neues Ereignis.
+
 ###### Art. 38 Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst (Art. 29 Abs. 1 BPG)
 
 <sup>1</sup> Bei Arbeitsaussetzung wegen obligatorischen schweizerischen Militär- und Zivilschutzdienstes und während der Dauer des zivilen Ersatzdienstes haben die Dienstpflichtigen Anspruch auf Fortzahlung des vollen Lohns.
@@ -522,64 +617,49 @@ Der Anspruch auf Lohnfortzahlung bei Arbeitsunfähigkeit infolge von Krankheit o
 
 <sup>1</sup>
 
-Bei Invalidität als Folge eines Berufsunfalls oder einer gleichzustellenden Berufskrankheit besteht ein Anspruch auf:[^65]
+Bei Invalidität als Folge eines Berufsunfalls oder einer gleichzustellenden Berufskrankheit besteht ein Anspruch auf:[^73]
 
-- a.[^66] 100 Prozent des massgebenden Lohnes bei gänzlicher Erwerbsunfähigkeit bis zum Erreichen der Altersgrenze nach Artikel 21 AHVG[^67];
-- b. bei teilweiser Erwerbsunfähigkeit der dem Invaliditätsgrad gemäss Bundesgesetz vom 20. März 1981[^68] über die Unfallversicherung entsprechende Anteil.
+- a.[^74] 100 Prozent des massgebenden Lohnes bei gänzlicher Erwerbsunfähigkeit bis zum Erreichen der Altersgrenze nach Artikel 21 AHVG[^75];
+- b. bei teilweiser Erwerbsunfähigkeit der dem Invaliditätsgrad gemäss Bundesgesetz vom 20. März 1981[^76] über die Unfallversicherung entsprechende Anteil.
 
-<sup>2</sup> ...[^69]
+<sup>2</sup> …[^77]
 
 <sup>3</sup> Versicherungsleistungen werden angerechnet.
 
-###### Art. 39a[^70] Berufsinvalidität (Art. 32j Abs. 2 BPG)
+###### Art. 39a[^78]
 
-<sup>1</sup>
-
-Die zuständige Stelle nach Artikel 2 beantragt für Mitarbeiterinnen und Mitarbeiter die Ausrichtung einer Berufsinvalidenleistung nach dem VR-ETH 1[^71], wenn:[^72]
-
-- a. sie das 50. Altersjahr vollendet haben;
-- b.[^73] die auf Antrag der zuständigen Stelle nach Artikel 2 durchgeführte vertrauensärztliche Abklärung ergibt, dass jemand aus gesundheitlichen Gründen nicht oder nur noch teilweise fähig ist, die bisherige oder eine andere zumutbare Beschäftigung auszuüben;
-- c. ein rechtskräftiger Entscheid der zuständigen IV-Stelle vorliegt, wonach kein Anspruch oder nur ein Teilanspruch auf eine Rente besteht; und
-- d. Eingliederungsmassnahmen nach Artikel 47*a* ohne ihr Verschulden erfolglos geblieben sind.
-
-<sup>2</sup> Die Einzelheiten der Berufsinvalidenleistung sowie deren Art und Höhe richten sich nach dem Vorsorgereglement VR-ETH 1.[^74]
-
-###### Art. 40[^75] Lohnfortzahlung im Todesfall (Art. 29 Abs. 2 BPG)
+###### Art. 40[^79] Lohnfortzahlung im Todesfall (Art. 29 Abs. 2 BPG)
 
 <sup>1</sup> Im Falle des Todes einer Mitarbeiterin oder eines Mitarbeiters erhalten die Hinterbliebenen einen Betrag in der Höhe von insgesamt einem Sechstel des Jahreslohnes zuzüglich allfälliger Zulagen nach den Artikeln 41–41*b*.
 
 <sup>2</sup> Als Hinterbliebene gelten die Ehegattin, der Ehegatte, die eingetragene Partnerin, der eingetragene Partner, minderjährige Kinder oder eine Person, mit der die verstorbene Person vor ihrem Tod eine Lebensgemeinschaft geführt hat. Fehlen diese Hinterbliebenen, so gelten als Hinterbliebene andere Personen, denen gegenüber die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter eine Unterstützungspflicht erfüllt hat.
 
-###### Art. 41[^76] Anspruch auf Familienzulage (Art. 31 Abs. 1–3 BPG)
+###### Art. 41[^80] Anspruch auf Familienzulage (Art. 31 Abs. 1–3 BPG)
 
-<sup>1</sup> Die Familienzulage wird bis zum Ende des Monats ausgerichtet, in dem das Kind das 16. Altersjahr vollendet hat.
+Der Anspruch auf Familienzulage richtet sich nach Artikel 3 des Familienzulagengesetzes vom 24. März 2006[^81] (FamZG).
 
-<sup>2</sup> Für in Ausbildung stehende Kinder wird sie längstens bis zum Ende des Monats ausgerichtet, in dem das 25. Altersjahr vollendet ist.
-
-<sup>3</sup> Für erwerbsunfähige Kinder (Art. 7 des BG vom 6. Okt. 2000[^77] über den Allgemeinen Teil des Sozialversicherungsrechts) wird sie längstens bis zum Ende des Monats ausgerichtet, in dem das 20. Altersjahr vollendet ist.
-
-<sup>4</sup> ...[^78]
-
-###### Art. 41a[^79] Ergänzende Leistungen zur kantonalen Familienzulage (Art. 31 Abs. 1–3 BPG)[^80]
+###### Art. 41a[^82] Ergänzende Leistungen zur Familienzulage (Art. 31 Abs. 1−3 BPG)
 
 <sup>1</sup>
 
-Die zuständige Stelle nach Artikel 2 richtet den Mitarbeiterinnen und Mitarbeitern ergänzende Leistungen zur kantonalen Familienzulage aus, sofern diese tiefer ist als jährlich:[^81]
+Die zuständige Stelle nach Artikel 2 richtet den Mitarbeiterinnen und Mitarbeitern ergänzende Leistungen zur Familienzulage aus. Der Gesamtbetrag aus den Familienzulagen nach FamZG[^83], den kantonalen Familienzulagen und der ergänzenden Leistung beträgt jährlich höchstens:
 
 - a. 4519 Franken für das erste zulagenberechtigte Kind;
-- b. 2919 Franken für jedes weitere zulagenberechtigte Kind;
-- c. 3298 Franken für jedes weitere zulagenberechtigte Kind, welches das 16. Altersjahr vollendet hat und in Ausbildung steht oder erwerbsunfähig ist.[^82]
+- b. 2919 Franken für jedes weitere zulagenberechtigte Kind, für welches ein Anspruch nach Artikel 3 Absatz 1 Buchstabe a FamZG besteht.
+- c. 3298 Franken für jedes weitere zulagenberechtigte Kind, für welches ein Anspruch nach Artikel 3 Absatz 1 Buchstabe b FamZG besteht.
 
-<sup>2</sup>
+<sup>2</sup> Sind die Familienzulagen nach FamZG und die kantonalen Familienzulagen zusammen höher als der Betrag nach Absatz 1 Buchstaben a–c, so besteht kein Anspruch auf eine ergänzende Leistung.
 
-Die Höhe der ergänzenden Leistungen entspricht der Differenz zwischen dem massgebenden Betrag nach Absatz 1 und den im Familienzulagengesetz vom 24. März 2006[^83] (FamZG) festgehaltenen Mindestansätzen. Dabei werden zur Familienzulage hinzugerechnet:
+<sup>3</sup>
 
-- a. von anderen Personen für das selbe Kind geltend gemachte Familienzulagen nach dem FamZG;
-- b. von der Mitarbeiterin, dem Mitarbeiter oder anderen Personen für das selbe Kind bei anderen Arbeitgebern oder einer anderen zuständigen Stelle geltend gemachte Familien-, Kinder-, Ausbildungs- oder Betreuungszulagen.
+Von der ergänzenden Leistung werden folgende Familienzulagen abgezogen:
 
-<sup>3</sup> Mitarbeiterinnen und Mitarbeiter mit einem Beschäftigungsgrad von weniger als 50 Prozent oder welche den Mindestlohn für Kinderzulagen (Art. 13 Abs. 3 FamZG) nicht erreichen, erhalten keine ergänzenden Leistungen.
+- a. von anderen Personen für dasselbe Kind geltend gemachte Familienzulagen nach FamZG und den kantonalen Familienzulagenordnungen;
+- b. von der Mitarbeiterin, dem Mitarbeiter oder anderen Personen für dasselbe Kind bei anderen Arbeitgebern oder einer anderen Stelle geltend gemachte obligatorische und überobligatorische Familien-, Kinder-, Ausbildungs- oder Betreuungszulagen.
 
-<sup>4</sup> Die ergänzenden Leistungen zur Familienzulage werden an die Teuerung angepasst.
+<sup>4</sup> Mitarbeiterinnen und Mitarbeiter mit einem Beschäftigungsgrad von weniger als 50 Prozent oder welche den Mindestlohn für Kinderzulagen (Art. 13 Abs. 3 FamZG) nicht erreichen, erhalten die ergänzenden Leistungen nur bei Vorliegen eines Härtefalls. Haben mehrere angestellte Personen für das gleiche Kind Anspruch auf Familienzulagen, so werden ihnen die ergänzenden Leistungen ausbezahlt, wenn der Beschäftigungsgrad insgesamt mindestens 50 Prozent beträgt.
+
+<sup>5</sup> Die ergänzenden Leistungen zur Familienzulage werden an die Teuerung angepasst.
 
 ###### Art. 41b[^84] Zulage für Verwandtschaftsunterstützung (Art. 31 Abs. 1–3 BPG)
 
@@ -597,11 +677,37 @@ Die Höhe der ergänzenden Leistungen entspricht der Differenz zwischen dem mass
 
 <sup>4</sup> Im Übrigen gelten die Bestimmungen des VR-ETH 1[^88].
 
-###### Art. 42a[^89] Überbrückungsrente (Art. 32k Abs. 2 BPG)
+###### Art. 42a[^89] Beteiligung des Arbeitgebers an der Finanzierung der Überbrückungsrente (Art. 32k Abs. 2 BPG)
 
-<sup>1</sup> Bezieht eine Person eine ganze oder halbe Überbrückungsrente nach dem VR‑ETH 1[^90], so übernimmt der Arbeitgeber einen Teil der Kosten zur Finanzierung der effektiv bezogenen Überbrückungsrente. Die Höhe der Arbeitgeberbeteiligung richtet sich nach Anhang 5.
+<sup>1</sup> Personen, die sich vor dem Rentenalter nach Artikel 21 AHVG[^90] pensionieren lassen, können eine reglementarische Überbrückungsrente beziehen.
 
-<sup>2</sup> Kein Anspruch auf die Arbeitgeberbeteiligung besteht, wenn das Arbeitsverhältnis unmittelbar vor dem Altersrücktritt weniger als fünf Jahre gedauert hat.
+<sup>2</sup>
+
+Der Arbeitgeber beteiligt sich an der Finanzierung der Überbrückungsrente, wenn die angestellte Person:
+
+- a. freiwillig ganz oder teilweise pensioniert wird;
+- b. das 62. Altersjahr vollendet hat;
+- c. unmittelbar vor der Pensionierung mindestens fünf Jahre für eine Institution des ETH-Bereichs gearbeitet hat;
+- d. in einer Funktion tätig war, die während mindestens fünf Jahren mit einer andauernd hohen physischen oder psychischen Belastung verbunden ist; und
+- e. die Ausrichtung einer ganzen oder halben Überbrückungsrente verlangt.
+
+<sup>3</sup>
+
+Tätigkeiten nach Absatz 2 Buchstabe d liegen namentlich in den folgenden Fällen vor:
+
+- a. Tätigkeiten mit physikalischen, chemischen oder biologischen Einflüssen, die zu einer Gesundheitsgefährdung führen können;
+- b. Tätigkeiten in einer schwierigen Arbeitsumgebung, namentlich bei extremen Temperaturen, rauen klimatischen Bedingungen oder schlechten Lichtverhältnissen;
+- c. Tätigkeiten mit erhöhten Belastungen für den Bewegungsapparat;
+- d. Tätigkeiten mit einer erhöhten Unfallgefahr;
+- e. stark repetitive, einseitige oder emotional belastende Tätigkeiten, die zu einer hohen psychischen Belastung führen können;
+- f. Tätigkeiten, die aufgrund ihrer Ausrichtung mit starker psychischer Belastung verbunden sind, die sich aus hohem Leistungs-, Erwartungs- oder Innovationsdruck oder aus der steten Notwendigkeit zur Anpassung an neuste, wenig erprobte Technologien und Techniken ergibt;
+- g. Tätigkeiten mit belastenden Arbeitszeiten, wie Einsätze im Rahmen von festen Dienstplänen oder Nachtarbeit.
+
+<sup>4</sup> Der ETH-Rat legt im Einvernehmen mit den beiden Hochschulen und den Forschungsanstalten die Funktionen fest, bei deren Ausübung ein Anspruch auf Beteiligung des Arbeitgebers an der Finanzierung der Überbrückungsrente besteht.
+
+<sup>5</sup> Die prozentuale Beteiligung des Arbeitgebers an der Finanzierung der Überbrückungsrente richtet sich nach Anhang 5.
+
+<sup>6</sup> Die für das Arbeitsverhältnis zuständige Stelle nach Artikel 2 prüft die Anspruchsvoraussetzungen und berechnet den durchschnittlichen Beschäftigungsgrad dieser Person.
 
 ## 3. Abschnitt: Weitere Leistungen
 
@@ -611,7 +717,7 @@ Die Höhe der ergänzenden Leistungen entspricht der Differenz zwischen dem mass
 
 <sup>2</sup> Im Einvernehmen mit der zuständigen Stelle können die Mitarbeiterinnen und Mitarbeiter eigene Geräte, Materialien und Schutzkleider verwenden. Es kann dafür eine Entschädigung vereinbart werden.
 
-<sup>3</sup> ...[^91]
+<sup>3</sup> …[^91]
 
 ###### Art. 44 Auslagen (Art. 18 Abs. 2 BPG)
 
@@ -625,9 +731,9 @@ Die Höhe der ergänzenden Leistungen entspricht der Differenz zwischen dem mass
 
 <sup>1</sup> Nach dem 10. und dem 15. Anstellungsjahr wird eine Treueprämie im Umfang eines halben Monats bezahlten Urlaubs oder eines halben Monatslohns ausgerichtet. Nach dem 20. Anstellungsjahr und nach je fünf weiteren Anstellungsjahren wird eine Treueprämie im Umfang eines Monats bezahlten Urlaubs oder eines Monatslohns ausgerichtet.
 
-<sup>2</sup> Bei unbefristeten Anstellungsverhältnissen wird nach dem 5. Anstellungsjahr eine Treueprämie im Umfang einer Woche bezahlten Urlaubs ausgerichtet.
+<sup>2</sup> …[^92]
 
-<sup>3</sup> Der bezahlte Urlaub ist innerhalb von fünf Jahren zu beziehen danach verfällt der Anspruch.[^92]
+<sup>3</sup> Der bezahlte Urlaub ist innerhalb von fünf Jahren zu beziehen danach verfällt der Anspruch.[^93]
 
 ###### Art. 46 Besondere Dienstleistungen (Art. 32 Bst. e und g BPG)
 
@@ -637,11 +743,11 @@ Zur Erhaltung der Attraktivität auf dem Arbeitsmarkt können die beiden ETH und
 - b. der Betrieb von Personalrestaurants, Erfrischungsräumen und anderen leistungserhaltenden Einrichtungen;
 - c. Vergünstigungen auf Leistungen und Produkten.
 
-###### Art. 47[^93] Vertrauensärztliche Überprüfung
+###### Art. 47[^94] Vertrauensärztliche Überprüfung
 
 Der ETH-Rat, die beiden ETH und die Forschungsanstalten stellen für medizinische Abklärungen und arbeitsmedizinische Massnahmen eine vertrauensärztliche Überprüfung sicher.
 
-###### Art. 47a[^94] Eingliederungsmassnahmen (Art. 4 Abs. 2 Bst. g BPG)
+###### Art. 47a[^95] Eingliederungsmassnahmen (Art. 4 Abs. 2 Bst. g BPG)
 
 <sup>1</sup> Der ETH-Rat, die beiden ETH und die Forschungsanstalten unterstützen die Wiedereingliederung in den Arbeitsprozess. Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer Mitarbeiterin oder eines Mitarbeiters schöpft die zuständige Stelle nach Artikel 2 alle sinnvollen und zumutbaren Möglichkeiten aus, um die Mitarbeiterin oder den Mitarbeiter wieder in den Arbeitsprozess einzugliedern (Eingliederungsmassnahmen). Sie bezieht geeignete Fachstellen in ihre Abklärungen mit ein.
 
@@ -658,7 +764,7 @@ Der ETH-Rat, die beiden ETH und die Forschungsanstalten vergüten Mitarbeiterinn
 
 <sup>2</sup> Solange der Entscheid offen ist, werden nur Kostengutsprachen geleistet.
 
-###### Art. 49[^95] Entschädigung (Art. 19 Abs. 3 und 5 BPG)
+###### Art. 49[^96] Entschädigung (Art. 19 Abs. 3 und 5 BPG)
 
 <sup>1</sup>
 
@@ -685,7 +791,7 @@ Bei der Bemessung der Entschädigung sind insbesondere zu berücksichtigen:
 
 <sup>6</sup> Mitarbeiterinnen und Mitarbeiter, die innerhalb von einem Jahr von einem Arbeitgeber nach Artikel 3 BPG angestellt werden, müssen die Entschädigung anteilmässig zurückzahlen.
 
-<sup>7</sup> Für die übrigen Mitglieder der Anstaltsleitungen gilt bei unverschuldeter Auflösung des Arbeitsverhältnisses und bei Beendigung im gegenseitigen Einvernehmen Artikel 7 Absatz 4 der Verordnung ETH-Bereich vom 19. November 2003[^96].
+<sup>7</sup> Für die übrigen Mitglieder der Anstaltsleitungen gilt bei unverschuldeter Auflösung des Arbeitsverhältnisses und bei Beendigung im gegenseitigen Einvernehmen Artikel 7 Absatz 4 der Verordnung ETH-Bereich vom 19. November 2003[^97].
 
 ## 4. Abschnitt: Ferien und Urlaub
 
@@ -699,19 +805,19 @@ Die ortsüblichen Feiertage sind arbeitsfrei.
 
 <sup>2</sup> Der Ferienanspruch erhöht sich im Jahr des vollendeten 50. Altersjahrs auf sechs Wochen.
 
-<sup>3</sup> Der Ferienanspruch beträgt für Jugendliche bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sechs Wochen.[^97]
+<sup>3</sup> Der Ferienanspruch beträgt für Jugendliche bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sechs Wochen.[^98]
 
 <sup>4</sup> Die Vorgesetzten vereinbaren den Zeitpunkt der Ferien mit den Mitarbeiterinnen und Mitarbeitern nach Massgabe der betrieblichen Bedürfnisse.
 
-<sup>5</sup> Die Ferien sind grundsätzlich im Kalenderjahr zu beziehen, in dem der Ferienanspruch entsteht. Unter Berücksichtigung der Betriebsinteressen und mit dem Einverständnis der oder des Vorgesetzten kann eine Abweichung vereinbart werden.[^98]
+<sup>5</sup> Die Ferien sind grundsätzlich im Kalenderjahr zu beziehen, in dem der Ferienanspruch entsteht. Unter Berücksichtigung der Betriebsinteressen und mit dem Einverständnis der oder des Vorgesetzten kann eine Abweichung vereinbart werden.[^99]
 
 <sup>6</sup> Nicht bezogene Ferien dürfen nur nach Beendigung des Arbeitsverhältnisses ausbezahlt werden.
 
-<sup>7</sup> Bei Absenzen wegen Militärdienst, Zivilschutzdienst, zivilem Einsatzdienst, Unfall oder Krankheit, die innert eines Kalenderjahres gesamthaft länger als drei Monate dauern, wird der jährliche Ferienanspruch für jeden weiteren vollen Absenzenmonat um je <sup>1</sup>/<sub>12</sub> gekürzt. Bei andauernder Absenz wegen Krankheit oder Unfall wird ab dem zweiten Kalenderjahr der Ferienanspruch für jeden vollen Absenzenmonat um je <sup>1</sup>/<sub>12</sub> gekürzt. Bei unbezahltem Urlaub wird der Ferienanspruch vom zweiten Monat an gekürzt.[^99]
+<sup>7</sup> Bei Absenzen wegen Militärdienst, Zivilschutzdienst, zivilem Einsatzdienst, Unfall oder Krankheit, die innert eines Kalenderjahres gesamthaft länger als drei Monate dauern, wird der jährliche Ferienanspruch für jeden weiteren vollen Absenzenmonat um je <sup>1</sup>/<sub>12</sub> gekürzt. Bei andauernder Absenz wegen Krankheit oder Unfall wird ab dem zweiten Kalenderjahr der Ferienanspruch für jeden vollen Absenzenmonat um je <sup>1</sup>/<sub>12</sub> gekürzt. Bei unbezahltem Urlaub wird der Ferienanspruch vom zweiten Monat an gekürzt.[^100]
 
 <sup>8</sup> Bei Teilzeitbeschäftigten entspricht der Ferienanspruch dem Beschäftigungsgrad.
 
-###### Art. 52 Urlaub (Art. 17 und 17a Abs. 4 BPG)<sup>[^100]</sup>
+###### Art. 52 Urlaub (Art. 17 und 17a Abs. 4 BPG)<sup>[^101]</sup>
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeitern kann in besonderen Fällen auf begründetes Gesuch hin bezahlter, teilweise bezahlter oder unbezahlter Urlaub gewährt werden, sofern der betriebliche Ablauf nicht in unzumutbarer Weise beeinträchtigt wird. Die bezahlte Arbeitszeit richtet sich nach dem jeweiligen Beschäftigungsgrad.
 
@@ -720,27 +826,27 @@ Die ortsüblichen Feiertage sind arbeitsfrei.
 | a. für die eigene Heirat | 6 Tage |
 |---|---|
 | b. für die Heirat von Familienangehörigen | 1 Tag |
-| c.[^101] bei Geburt eines eigenen Kindes (Vaterschaftsurlaub) | 10 Tage |
-| d.[^102] für die erste Pflege und die Organisation der weiteren Pflege von Kranken im eigenen Haushalt oder der eigenen Eltern, sofern keine andere Betreuungsmöglichkeit vorhanden ist | die erforderliche Zeit bis 3 Tage pro Ereignis |
+| c.[^102] … |  |
+| d.[^103] für die erste Pflege und die Organisation der weiteren Pflege von Kranken im eigenen Haushalt oder der eigenen Eltern, sofern keine andere Betreuungsmöglichkeit vorhanden ist | die erforderliche Zeit bis 3 Tage pro Ereignis |
 | e. für die Erledigung wichtiger schulischer Angelegenheiten und medizinischer Abklärungen für Kinder unter 16 durch Erziehende | bis 5 Tage <br>pro Kalenderjahr |
 | f. für den Wohnungswechsel | 1 Tag <br>pro Kalenderjahr |
-| g.[^103] für die Leitung und Begleitung von Kursen im Rahmen von Jugend und Sport oder von Behindertensport | bis 5 Tage <br>pro Kalenderjahr |
-| h.[^104] für die militärische Aushebung, Inspektion und Abgabe | die erforderliche Zeit gemäss Marschbefehl |
+| g.[^104] für die Leitung und Begleitung von Kursen im Rahmen von Jugend und Sport oder von Behindertensport | bis 5 Tage <br>pro Kalenderjahr |
+| h.[^105] für die militärische Aushebung, Inspektion und Abgabe | die erforderliche Zeit gemäss Marschbefehl |
 | i. für Feuerwehreinsätze und Übungen | die erforderliche Zeit |
-| j.[^105] bei Todesfall im engen Familienkreis oder im eigenen Haushalt | 5 Tage |
-| k.[^106] bei Todesfall in der Familie und Verwandtschaft ausserhalb des eigenen Haushalts | 1–3 Tage nach Aufwand |
-| l.[^107] für die Teilnahme an der Bestattung einer nahestehenden Person, einer Arbeitskollegin oder eines Arbeitskollegen | die erforderliche Zeit, maximal ½ Tag |
+| j.[^106] bei Todesfall im engen Familienkreis oder im eigenen Haushalt | 5 Tage |
+| k.[^107] bei Todesfall in der Familie und Verwandtschaft ausserhalb des eigenen Haushalts | 1–3 Tage nach Aufwand |
+| l.[^108] für die Teilnahme an der Bestattung einer nahestehenden Person, einer Arbeitskollegin oder eines Arbeitskollegen | die erforderliche Zeit, maximal ½ Tag |
 | m. für die Teilnahme an gewerkschaftlichen Bildungsveranstaltungen | 6 Tage in <br>2 Kalenderjahren |
-| n.[^108] für Tätigkeiten in Personalverbänden | bis 30 Tage nach Absprache mit den Sozialpartnern |
+| n.[^109] für Tätigkeiten in Personalverbänden | bis 30 Tage nach Absprache mit den Sozialpartnern |
 | o. für die Ausübung öffentlicher Ämter | bis 15 Tage pro Kalenderjahr. |
 
 <sup>3</sup> Planbare Absenzen gelten nur als Arbeitszeit, wenn die Erledigung nicht in der arbeitsfreien Zeit oder im Rahmen der flexiblen Arbeitszeit erfolgen kann. Dazu gehören: Arztbesuch, Therapien, Vorladungen einer Behörde in einer nicht privaten Angelegenheit.
 
 <sup>4</sup> Für die Erledigung privater Angelegenheiten wird kein bezahlter Urlaub gewährt.
 
-<sup>5</sup> ...[^109]
+<sup>5</sup> …[^110]
 
-###### Art. 52a[^110] Unbezahlter und teilweise bezahlter Urlaub (Art. 17 und 31 Abs. 5 BPG)
+###### Art. 52a[^111] Unbezahlter und teilweise bezahlter Urlaub (Art. 17 und 31 Abs. 5 BPG)
 
 <sup>1</sup> Unbezahlter oder teilweise bezahlter Urlaub kann im Rahmen der betrieblichen und organisatorischen Möglichkeiten bewilligt werden. Er soll in der Regel ein Jahr nicht überschreiten.
 
@@ -758,13 +864,13 @@ Die ortsüblichen Feiertage sind arbeitsfrei.
 
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, die im Arbeitsvertrag festgelegten Aufgaben kompetent und verantwortungsbewusst zu erfüllen, sich an die betrieblichen Weisungen und an die Anordnungen der Vorgesetzten zu halten und sich gegenüber den Kolleginnen und Kollegen kooperativ und loyal zu verhalten.
 
-###### Art. 53a[^111] Wahrung der Interessen des Bundes, des ETH-Rates, <br>der beiden ETH und der Forschungsanstalten
+###### Art. 53a[^112] Wahrung der Interessen des Bundes, des ETH-Rates, <br>der beiden ETH und der Forschungsanstalten
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter erfüllen die Aufgaben unabhängig von persönlichen Interessen und vermeiden Konflikte zwischen ihren privaten Interessen und jenen des Bundes, des ETH-Rates, der beiden ETH und der Forschungsanstalten.
 
 <sup>2</sup> Die zuständige Stelle nach Artikel 2 sorgt dafür, dass Mitarbeiterinnen und Mitarbeiter, die miteinander verheiratet sind, in einer Partnerschaft leben, eng verwandt oder verschwägert sind, so beschäftigt werden, dass sie nicht unmittelbar miteinander arbeiten oder in direktem Unterstellungsverhältnis stehen. Wer in einer solchen Beziehung steht, hat dies der oder dem Vorgesetzten zu melden.
 
-###### Art. 53b[^112] Ausstand
+###### Art. 53b[^113] Ausstand
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter treten in den Ausstand, wenn sie aus einem persönlichen Interesse in einer Sache oder aus anderen Gründen befangen sein könnten. Der Anschein der Befangenheit genügt als Ausstandsgrund.
 
@@ -784,15 +890,15 @@ Als Befangenheitsgründe gelten namentlich:
 
 <sup>2</sup> Die zuständigen Stellen können mit den Mitarbeiterinnen und Mitarbeitern oder mit deren Personalvertretungen eine spezifische Gestaltung der Arbeitszeit vereinbaren.
 
-<sup>2bis</sup> Im Einvernehmen mit der zuständigen Stelle kann die Arbeitsleistung ausserhalb des Arbeitsplatzes erbracht werden.[^113]
+<sup>2bis</sup> Im Einvernehmen mit der zuständigen Stelle können flexible Arbeitsformen, namentlich die Erbringung der Arbeitsleistung ausserhalb des Arbeitsplatzes, vereinbart werden, soweit es die Art der Tätigkeit und die betrieblichen Bedürfnisse zulassen. Die beiden ETH, die Forschungsanstalten und der ETH-Rat können für ihr Personal die flexiblen Arbeitsformen regeln; sie vereinbaren gegebenenfalls mit ihren Mitarbeiterinnen und Mitarbeitern den Ort, an dem die Arbeitsleistung erbracht wird.[^114]
 
-<sup>3</sup> Reisezeiten bei Dienstreisen im Inland gelten als Arbeitszeit. Bei Auslanddienstreisen wird die vereinbarte Soll-Arbeitszeit angerechnet.[^114]
+<sup>3</sup> Reisezeiten bei Dienstreisen im Inland gelten als Arbeitszeit. Bei Auslanddienstreisen wird die vereinbarte Soll-Arbeitszeit angerechnet.[^115]
 
 <sup>4</sup> Über Mittag muss die Arbeit für mindestens 30 Minuten unterbrochen werden. Als Arbeitszeit gelten hingegen eine Pause von je 15 Minuten am Vormittag und am Nachmittag.
 
 <sup>5</sup> Die beiden ETH und die Forschungsanstalten regeln den Schicht- und Pikettdienst in Absprache mit den Personalvertretungen.
 
-###### Art. 54a[^115] Dokumentation der Arbeitszeit und der Abwesenheiten (Art. 17a BPG)
+###### Art. 54a[^116] Dokumentation der Arbeitszeit und der Abwesenheiten (Art. 17a BPG)
 
 <sup>1</sup> Alle Mitarbeiterinnen und Mitarbeiter sind verpflichtet, ihre Abwesenheiten aufgrund von Ferien, Urlaub, Mutterschaft, Krankheit, Unfall, Militär-, Schutz- und Zivildienst sowie den Bezug von als bezahlten Urlaub gewährten Treueprämien zu dokumentieren.
 
@@ -804,17 +910,19 @@ Als Befangenheitsgründe gelten namentlich:
 
 <sup>2</sup> Überstunden sind geleistete Arbeitsstunden, die über das wöchentlich festgesetzte Pensum bei Vollzeit- oder Teilzeitbeschäftigten hinausgehen, jedoch die gesetzliche Höchstarbeitszeit von 45 Stunden pro Woche nicht überschreiten. Überzeit liegt dann vor, wenn die gesetzliche Höchstarbeitszeit von 45 Stunden pro Woche überschritten wird. Pro Jahr können höchstens 170 Stunden Überzeit geleistet werden.
 
-<sup>3</sup> Geleistete Überstunden sind durch Freizeit von gleicher Dauer zu kompensieren.[^116]
+<sup>3</sup> Geleistete Überstunden sind durch Freizeit von gleicher Dauer zu kompensieren.[^117]
 
-<sup>4</sup> Können Überstunden nicht kompensiert werden, so hat der Arbeitgeber dafür den Normallohn ohne Zuschlag zu entrichten.[^117]
+<sup>4</sup> Können Überstunden nicht kompensiert werden, so hat der Arbeitgeber dafür den Normallohn ohne Zuschlag zu entrichten.[^118]
 
-<sup>4bis</sup> Für die Kompensation und die Auszahlung der Überzeit gelten die Bestimmungen des Arbeitsgesetzes vom 13. März 1964[^118].[^119]
+<sup>4bis</sup> Für die Kompensation und die Auszahlung der Überzeit gelten die Bestimmungen des Arbeitsgesetzes vom 13. März 1964[^119] für Mitarbeiterinnen und Mitarbeiter, die in dessen persönlichen Geltungsbereich fallen. Nach Möglichkeit ist eine Vereinbarung für die Kompensation von geleisteter Überzeit durch Freizeit zu suchen.[^120]
 
-<sup>5</sup> Die beiden ETH und die Forschungsanstalten sorgen dafür, dass pro Kalenderjahr höchstens 100 Überstunden ausbezahlt und auf das folgende Kalenderjahr höchstens 100 Stunden übertragen werden.[^120]
+<sup>5</sup> Die beiden ETH und die Forschungsanstalten sorgen dafür, dass pro Kalenderjahr höchstens 100 Überstunden ausbezahlt und auf das folgende Kalenderjahr höchstens 100 Stunden übertragen werden.[^121]
 
-<sup>6</sup> Bei Angehörigen des Kaders kann die Auszahlung von Überstunden im Arbeitsvertrag wegbedungen werden.[^121]
+<sup>6</sup> Bei Angehörigen des Kaders kann die Auszahlung von Überstunden im Arbeitsvertrag wegbedungen werden.[^122]
 
-###### Art. 56[^122] Nebenbeschäftigungen der Mitarbeiterinnen und Mitarbeiter
+<sup>7</sup> Hat eine Mitarbeiterin oder ein Mitarbeiter ohne Anordnung und Wissen der zuständigen Stelle nach Artikel 2 Arbeitszeit geleistet, so kann diese nur dann als Überstunden und Überzeit anerkannt werden, wenn sie von der angestellten Person innerhalb von sechs Monaten geltend gemacht und ein entsprechender Nachweis dafür erbracht wird.[^123]
+
+###### Art. 56[^124] Nebenbeschäftigungen der Mitarbeiterinnen und Mitarbeiter
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter melden ihrer vorgesetzten Stelle sämtliche öffentlichen Ämter und gegen Entgelt ausgeübten Tätigkeiten, die sie ausserhalb ihres Arbeitsverhältnisses ausüben, insbesondere externe Lehrverpflichtungen, Beratungstätigkeiten, Verwaltungsratsmandate und andere Dienstleistungen.
 
@@ -844,17 +952,17 @@ Die Mitteilung oder das Bewilligungsgesuch ist rechtzeitig vor Beginn der Tätig
 - c. die Art und den Umfang der Beanspruchung der Infrastruktur;
 - d. mögliche Interessenkonflikte.
 
-###### Art. 56a[^123] Nebenbeschäftigungen der übrigen Mitglieder der Anstaltsleitungen
+###### Art. 56a[^125] Nebenbeschäftigungen der übrigen Mitglieder der Anstaltsleitungen
 
-<sup>1</sup> Für die übrigen Mitglieder der Anstaltsleitungen gilt für die Ausübung von Nebenbeschäftigungen Artikel 7*a* der Verordnung ETH-Bereich vom 19. November 2003[^124].
+<sup>1</sup> Für die übrigen Mitglieder der Anstaltsleitungen gilt für die Ausübung von Nebenbeschäftigungen Artikel 7*a* der Verordnung ETH-Bereich vom 19. November 2003[^126].
 
-<sup>2</sup> Der ETH-Rat entscheidet auf Gesuch hin über den ganzen oder teilweisen Verzicht auf Ablieferung des Einkommens aus Nebenbeschäftigungen gemäss Artikel 11 Absatz 5 der Kaderlohnverordnung vom 19. Dezember 2003[^125].
+<sup>2</sup> Der ETH-Rat entscheidet auf Gesuch hin über den ganzen oder teilweisen Verzicht auf Ablieferung des Einkommens aus Nebenbeschäftigungen gemäss Artikel 11 Absatz 5 der Kaderlohnverordnung vom 19. Dezember 2003[^127].
 
-###### Art. 56b[^126] Vorteilsannahme (Art. 21 Abs. 3 BPG)
+###### Art. 56b[^128] Vorteilsannahme (Art. 21 Abs. 3 BPG)
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter dürfen im Zusammenhang mit ihrer beruflichen Tätigkeit weder für sich selbst noch für ihre Angehörigen von Dritten Geschenke annehmen oder sich andere Vorteile einräumen lassen, die geringfügige, sozial übliche Gesten übersteigen oder zu einer gewissen Abhängigkeit führen können. Als geringfügige Vorteile gelten Naturalgeschenke, deren Marktwert 200 Franken nicht übersteigt.[^127]
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter dürfen im Zusammenhang mit ihrer beruflichen Tätigkeit weder für sich selbst noch für ihre Angehörigen von Dritten Geschenke annehmen oder sich andere Vorteile einräumen lassen, die geringfügige, sozial übliche Gesten übersteigen oder zu einer gewissen Abhängigkeit führen können. Als geringfügige Vorteile gelten Naturalgeschenke, deren Marktwert 200 Franken nicht übersteigt.[^129]
 
-<sup>2</sup> In Zweifelsfällen entscheidet die vorgesetzte Stelle.[^128]
+<sup>2</sup> In Zweifelsfällen entscheidet die vorgesetzte Stelle.[^130]
 
 ###### Art. 57 Berufs-, Geschäfts- und Amtsgeheimnis (Art. 22 BPG)
 
@@ -864,13 +972,13 @@ Die Mitteilung oder das Bewilligungsgesuch ist rechtzeitig vor Beginn der Tätig
 
 <sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter dürfen sich bei Einvernahmen und in Gerichtsverfahren als Partei, Zeuge oder Sachverständiger über Wahrnehmungen, die sie aufgrund ihrer Aufgabe oder in Ausübung ihrer Funktion gemacht haben und die sich auf ihre dienstlichen Aufgaben beziehen, nur äussern, wenn sie von der zuständigen Stelle dazu ermächtigt worden sind.
 
-# 5a. Kapitel: Verletzung arbeitsrechtlicher Pflichten[^129]
+# 5a. Kapitel: Verletzung arbeitsrechtlicher Pflichten[^131]
 
-###### Art. 58[^130] Administrativuntersuchung (Art. 25 BPG)
+###### Art. 58[^132] Administrativuntersuchung (Art. 25 BPG)
 
 Soll abgeklärt werden, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse ein Einschreiten von Amtes wegen erfordert, so führt die zuständige Stelle nach Artikel 2 eine Administrativuntersuchung durch. Die Artikel 27*a*–27*j* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 sind sinngemäss anwendbar.
 
-###### Art. 58a[^131] Disziplinaruntersuchung (Art. 25 BPG)
+###### Art. 58a[^133] Disziplinaruntersuchung (Art. 25 BPG)
 
 <sup>1</sup> Die zuständige Stelle nach Artikel 2 eröffnet die Disziplinaruntersuchung. Sie bezeichnet die Person, die sie mit der Untersuchung beauftragt. Sie kann Personen ausserhalb des ETH-Bereichs mit der Untersuchung beauftragen.
 
@@ -878,16 +986,16 @@ Soll abgeklärt werden, ob ein Sachverhalt vorliegt, der im öffentlichen Intere
 
 <sup>3</sup>
 
-Sofern kein Kündigungsgrund nach Artikel 10 Absätze 3 und 4 BPG vorliegt, kann die zuständige Stelle nach Artikel 2 gestützt auf das Ergebnis des Verfahrens die folgenden Massnahmen verfügen:[^132]
+Sofern kein Kündigungsgrund nach Artikel 10 Absätze 3 und 4 BPG vorliegt, kann die zuständige Stelle nach Artikel 2 gestützt auf das Ergebnis des Verfahrens die folgenden Massnahmen verfügen:[^134]
 
-- a.[^133] bei fahrlässig begangenen Pflichtverletzungen: Verweis oder Änderung des Aufgabenkreises;
+- a.[^135] bei fahrlässig begangenen Pflichtverletzungen: Verweis oder Änderung des Aufgabenkreises;
 - b. bei vorsätzlich oder grobfahrlässig begangenen Pflichtverletzungen: Massnahmen nach Buchstabe a und überdies eine Lohnkürzung bis zu 10 Prozent während längstens eines Jahres, eine Änderung der Arbeitszeit oder des Arbeitsortes.
 
 <sup>4</sup> Führt der gleiche Sachverhalt zu einer Disziplinaruntersuchung und zu einem Strafverfahren, so kann der Entscheid über Massnahmen bis zur Beendigung des Strafverfahrens aufgeschoben werden.
 
 <sup>5</sup> Nach Ablauf eines Jahres nach Entdeckung der Verletzung der arbeitsrechtlichen Pflichten, spätestens jedoch 3 Jahre nach der letzten Pflichtverletzung, können keine Massnahmen mehr angeordnet werden. Die Verjährung ruht, solange wegen des gleichen Sachverhalts ein Strafverfahren durchgeführt wird oder solange über Rechtsmittel noch nicht entschieden ist, die in der Disziplinaruntersuchung ergriffen wurden.
 
-###### Art. 58b[^134] Überweisung der Akten an die Bundesanwaltschaft (Art. 25 BPG)
+###### Art. 58b[^136] Überweisung der Akten an die Bundesanwaltschaft (Art. 25 BPG)
 
 Kommt bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbestand einer strafbaren Handlung nach eidgenössischem oder kantonalem Strafrecht in Betracht, so überweist die zuständige Stelle nach Artikel 2 die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft.
 
@@ -897,7 +1005,7 @@ Kommt bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbest
 
 ###### Art. 59 Zuständigkeiten
 
-<sup>1</sup> Die beiden ETH und die Forschungsanstalten sorgen für die Einhaltung der Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^135] über den Datenschutz (DSG) und der Verordnung vom 14. Juni 1993[^136] zum Bundesgesetz über den Datenschutz (VDSG).
+<sup>1</sup> Die beiden ETH und die Forschungsanstalten sorgen für die Einhaltung der Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^137] über den Datenschutz (DSG) und der Verordnung vom 14. Juni 1993[^138] zum Bundesgesetz über den Datenschutz (VDSG).
 
 <sup>2</sup>
 
@@ -912,7 +1020,7 @@ Die beiden ETH und die Forschungsanstalten bestimmen für ihren Bereich die zust
 
 <sup>3</sup> Die Angestellten oder die Personalverbände, die sie vertreten, werden vorgängig zur Einführung oder zu einer Änderung eines Systems oder einer Datensammlung angehört.
 
-<sup>4</sup> Die beiden ETH und die Forschungsanstalten melden sämtliche Datensammlungen vor deren Eröffnung selbständig beim Datenschutz- und Öffentlichkeitsbeauftragten[^137] zur Registrierung an (Art. 11 DSG, Art. 3 VDSG).
+<sup>4</sup> Die beiden ETH und die Forschungsanstalten melden sämtliche Datensammlungen vor deren Eröffnung selbständig beim Datenschutz- und Öffentlichkeitsbeauftragten[^139] zur Registrierung an (Art. 11 DSG, Art. 3 VDSG).
 
 ###### Art. 60 Bearbeitungsgrundsätze
 
@@ -933,14 +1041,14 @@ Für die Aufbewahrung der Daten gelten folgende Fristen:
 - c. für Daten über Sozialmassnahmen, administrative, betreibungs- und strafrechtliche Massnahmen: fünf Jahre nach Umsetzung der Massnahme;
 - d. für Persönlichkeitsprofile: fünf Jahre nach Erhebung der Daten wenn die betroffene Person nicht einer längeren Aufbewahrung schriftlich zugestimmt hat.
 
-<sup>6</sup> Nach Ablauf der Aufbewahrungsfrist ist nach den Artikeln 21 und 22 DSG[^138] zu verfahren. In begründeten Einzelfällen kann der ETH-Rat auf Antrag der zuständigen Stelle die Fristen nach Absatz 5 verlängern.
+<sup>6</sup> Nach Ablauf der Aufbewahrungsfrist ist nach den Artikeln 21 und 22 DSG[^140] zu verfahren. In begründeten Einzelfällen kann der ETH-Rat auf Antrag der zuständigen Stelle die Fristen nach Absatz 5 verlängern.
 
 <sup>7</sup>
 
 Die beiden ETH und die Forschungsanstalten regeln für ihr Personal die Einzelheiten. Sie legen die Sicherheitsmassnahmen für die elektronischen Datensammlungen fest. Dabei kann mit Ausnahme von besonders schützenswerten Personendaten im Sinne von Artikel 3 Buchstabe c DSG und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d DSG der Datenzugriff im Abrufverfahren vorgesehen werden für:
 
 - a. die Zentrale Ausgleichsstelle der Alters- und Hinterlassenenversicherung zwecks Aktualisierung der individuellen Konten;
-- b.[^139] ...
+- b.[^141] …
 - c. die Pensionskasse des Bundes zwecks Aktualisierung der individuellen Konten des Personals;
 - d. die Post zwecks Überweisung der Löhne des Personals.
 
@@ -956,15 +1064,15 @@ Die beiden ETH und die Forschungsanstalten regeln für ihr Personal die Einzelhe
 
 ## 2. Abschnitt: Beschwerden
 
-###### Art. 62[^140] Interne Beschwerdeinstanz und Verfahren (Art. 37 Abs. 3 ETH-Gesetz)[^141]
+###### Art. 62[^142] Interne Beschwerdeinstanz und Verfahren (Art. 37 Abs. 3 ETH-Gesetz)[^143]
 
 <sup>1</sup> Interne Beschwerdeinstanz für erstinstanzliche Verfügungen der beiden ETH und der Forschungsanstalten ist die ETH-Beschwerdekommission.
 
-<sup>2</sup> Gegen Verfügungen des ETH-Rates und Entscheide der ETH-Beschwerdekommission kann Beschwerde beim Bundesverwaltungsgericht geführt werden.[^142]
+<sup>2</sup> Gegen Verfügungen des ETH-Rates und Entscheide der ETH-Beschwerdekommission kann Beschwerde beim Bundesverwaltungsgericht geführt werden.[^144]
 
 ###### Art. 63 Verjährung (Art. 34 BPG)
 
-Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach den Artikeln 127 und 128 des Obligationenrechts[^143].
+Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach den Artikeln 127 und 128 des Obligationenrechts[^145].
 
 ## 3. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 
@@ -972,21 +1080,25 @@ Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich 
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 25. Februar 1987[^144] über besondere Dienstverhältnisse an den Eidgenössischen Technischen Hochschulen und ihren Annexanstalten
-- 2. ETH-Assistenten-Verordnung vom 23. Januar 1991[^145]
-- 3. Reglement vom 14. November 1969[^146] über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
-- 4. Verordnung vom 31. März 1993[^147] über die Wahl der Bediensteten des ETH-Bereiches
-- 5.[^148] Verordnung vom 19. September 2002[^149] über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA.
+- 1. Verordnung vom 25. Februar 1987[^146] über besondere Dienstverhältnisse an den Eidgenössischen Technischen Hochschulen und ihren Annexanstalten
+- 2. ETH-Assistenten-Verordnung vom 23. Januar 1991[^147]
+- 3. Reglement vom 14. November 1969[^148] über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
+- 4. Verordnung vom 31. März 1993[^149] über die Wahl der Bediensteten des ETH-Bereiches
+- 5.[^150] Verordnung vom 19. September 2002[^151] über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA.
 
 ###### Art. 65 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^150]
+…[^152]
 
-###### Art. 65a[^151] Übergangsbestimmung zur Änderung vom 5. März 2020
+###### Art. 65a[^153] Übergangsbestimmung zur Änderung vom 5. März 2020
 
 Ansprüche auf Lohnfortzahlung bei Krankheit oder Unfall, die vor dem Inkrafttreten der Änderung vom 5. März 2020 entstanden sind, richten sich nach dem bisherigen Recht.
+
+###### Art. 65b[^154] Übergangsbestimmung zur Änderung vom 22. September 2021
+
+Mitarbeiterinnen und Mitarbeiter, die vor dem 1. Januar 2022 das 59. Altersjahr vollendet haben und sich spätestens am 1. Januar 2025 vorzeitig pensionieren lassen, können die Überbrückungsrente nach bisheriger Regelung in Anspruch nehmen.
 
 ## 4. Abschnitt: Inkrafttreten
 
@@ -1133,7 +1245,7 @@ Es gelten folgende Jahresbruttolöhne als Minimallöhne:
 | 1. Doktorandinnen und Doktoranden <br>(unter Berücksichtigung der für die eigene Doktorarbeit gewährten Zeit und unabhängig vom Beschäftigungsgrad; wird der Lohn durch verschiedene Quellen finanziert, muss der Mindestlohn insgesamt erreicht sein) | Fr. 47 040 |
 |---|---|
 | 2. Postdoktorandinnen und Postdoktoranden <br>(bei vollem Beschäftigungsgrad) | Fr. 80 000 |
-| 3. Weitere Mitarbeiterinnen und Mitarbeiter[^152]<br>(bei vollem Beschäftigungsgrad)[tab]a) ohne Promotion[tab]b) mit Promotion | [tab]<br>[tab]Fr. 40 000[tab]Fr. 68 630 |
+| 3. Weitere Mitarbeiterinnen und Mitarbeiter[^155]<br>(bei vollem Beschäftigungsgrad)[tab]a) ohne Promotion[tab]b) mit Promotion | [tab]<br>[tab]Fr. 40 000[tab]Fr. 68 630 |
 
 Anhang 4
 
@@ -1141,166 +1253,167 @@ Anhang 5
 
 (Art. 42*a*)
 
-# Beteiligung des Arbeitgebers an der Finanzierung <br>der Überbrückungsrente
+# Beteiligung des Arbeitgebers an der Finanzierung der Überbrückungsrente
 
-| Alter bei Rücktritt | Standardplan <br>(Funktionsstufen) |  |  | Kaderplan 1 <br>(Funktionsstufen) | Kaderplan 2 <br>(Funktionsstufen) |
+| Alter bei Rücktritt | Standardplan (Funktionsstufen) |  |  | Kaderplan 1<br>(Funktionsstufen) | Kaderplan 2<br>(Funktionsstufen) |
 |---|---|---|---|---|---|
 |  | 1 bis 3 | 4 bis 6 | 7 bis 9 | 10 bis 12 | 13 bis 15 |
-| 60 | 80 % | 55 % | 50 % | 50 % | 50 % |
-| 61 | 85 % | 60 % | 50 % | 50 % | 50 % |
-| 62 | 90 % | 70 % | 50 % | 50 % | 50 % |
-| 63 | 95 % | 75 % | 55 % | 50 % | 50 % |
-| 64 | 100 % | 80 % | 60 % | 50 % | 50 % |
+| 62 | 80 % | 60% | 45 % | 40 % | 40 % |
+| 63 | 85 % | 65 % | 50% | 45 % | 45 % |
+| 64 | 90 % | 70 % | 55 % | 50 % | 50 % |
 
 [^1]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
 [^2]: SR 172.220.1
 [^3]: SR 172.220.11
 [^4]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^5]: SR 414.110
-[^6]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^7]: SR 172.220.113.40
-[^8]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Anhang Ziff. 1 und Art. 25 Abs. 2, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2]. Siehe heute: das BG vom 13. Dez. 2002 (SR 412.10).
-[^9]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^10]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^11]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2021 angepasst.
+[^6]: SR 414.110
+[^7]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^8]: SR 172.220.113.40
+[^9]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Anhang Ziff. 1 und Art. 25 Abs. 2, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2]. Siehe heute: das BG vom 13. Dez. 2002 (SR 412.10).
+[^10]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^11]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
 [^12]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^13]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
-[^14]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^15]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^16]: SR 414.110
-[^17]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^18]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^19]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^20]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^21]: SR 823.111
-[^22]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^13]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^14]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
+[^15]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^16]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+[^17]: SR 414.110
+[^18]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^19]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+[^20]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^21]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^22]: SR 823.111
 [^23]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^24]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und mit Wirkung seit 1. Juli 2013 (AS 2013 1777).
-[^25]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^26]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^27]: SR 831.10
-[^28]: Eingefügt durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^29]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^30]: SR 220
-[^31]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^32]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und mit Wirkung seit 1. Juli 2013 (AS 2013 1777).
-[^33]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^24]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^25]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und mit Wirkung seit 1. Juli 2013 (AS 2013 1777).
+[^26]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^27]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^28]: SR 831.10
+[^29]: Eingefügt durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^30]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^31]: SR 220
+[^32]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^33]: SR 831.10
 [^34]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^35]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^36]: SR 172.220.142.1
-[^37]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^38]: Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
-[^39]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^40]: SR 414.110
-[^41]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^42]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^43]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+[^35]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und mit Wirkung seit 1. Juli 2013 (AS 2013 1777).
+[^36]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^37]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^38]: Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^39]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^40]: SR 172.220.142.1
+[^41]: SR 831.101
+[^42]: SR 831.10
+[^43]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
 [^44]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^45]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^45]: SR 414.110
 [^46]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^47]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^48]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^47]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^48]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
 [^49]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^50]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^51]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^52]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^53]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^54]: Eingefügt durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^55]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^56]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
-[^57]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und mit Wirkung seit 1. Jan. 2006 (AS 2005 4795).
-[^58]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^59]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und mit Wirkung seit 1. Okt. 2020 (AS 2020 3653).
-[^60]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^61]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008 (AS 2009 809). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^62]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^63]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^64]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^65]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^50]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^51]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+[^52]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^53]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^54]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^55]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^56]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^57]: Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^58]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^59]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+[^60]: Eingefügt durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^61]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+[^62]: Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4795).
+[^63]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 und mit Wirkung seit 1. Jan. 2006 (AS 2005 4795).
+[^64]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^65]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und mit Wirkung seit 1. Okt. 2020 (AS 2020 3653).
 [^66]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^67]: SR 831.10
-[^68]: SR 832.20
-[^69]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
-[^70]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
-[^71]: SR 172.220.142.1
-[^72]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^73]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^74]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^75]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^76]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^77]: SR 830.1
-[^78]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und mit Wirkung seit 1. Okt. 2020 (AS 2020 3653).
-[^79]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^80]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^81]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^82]: Fassung gemäss Ziff. I der V des ETH-Rates vom 12. Dez. 2019, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Jan. 2020 (AS 2020 3617).
+[^67]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008 (AS 2009 809). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^68]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^69]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^70]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^71]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^72]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^73]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^74]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^75]: SR 831.10
+[^76]: SR 832.20
+[^77]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und mit Wirkung seit 1. Juli 2004 (AS 2004 3301).
+[^78]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 (AS 2008 2293). Aufgehoben durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und mit Wirkung seit 1. Jan. 2022 (AS 2021 845).
+[^79]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^80]: Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^81]: SR 836.2
+[^82]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 (AS 2009 809). Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
 [^83]: SR 836.2
 [^84]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 [^85]: Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
 [^86]: SR 172.222.1
 [^87]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
 [^88]: SR 172.220.142.1
-[^89]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
-[^90]: SR 172.220.142.1
+[^89]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 (AS 2008 2293). Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^90]: SR 831.10
 [^91]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und mit Wirkung seit 1. Okt. 2020 (AS 2020 3653).
-[^92]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^93]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^94]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007 (AS 2008 2293). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^95]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^96]: SR 414.110.3
-[^97]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^92]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und mit Wirkung seit 1. Jan. 2022 (AS 2021 845).
+[^93]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^94]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^95]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007 (AS 2008 2293). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^96]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^97]: SR 414.110.3
 [^98]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^99]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^100]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^99]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^100]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 [^101]: Fassung gemäss Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^102]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^103]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^102]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und mit Wirkung seit 1. Jan. 2022 (AS 2021 845).
+[^103]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
 [^104]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 [^105]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 [^106]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 [^107]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 [^108]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^109]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2293).
-[^110]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
-[^111]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^109]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^110]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2293).
+[^111]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
 [^112]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
 [^113]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^114]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^115]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^116]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^114]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 (AS 2020 3653). Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^115]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^116]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
 [^117]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^118]: SR 822.11
-[^119]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^120]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^118]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 (AS 2020 3653). Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^119]: SR 822.11
+[^120]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 (AS 2020 3653). Fassung gemäss Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
 [^121]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
 [^122]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^123]: Eingefügt durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
-[^124]: SR 414.110.3
-[^125]: SR 172.220.12
-[^126]: Ursprünglich Art. 56a. Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^127]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^128]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^129]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^130]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^123]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^124]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^125]: Eingefügt durch Ziff. I der V des ETH-Rates vom 6. März 2013, vom BR genehmigt am 14. Juni 2013 und in Kraft seit 1. Juli 2013 (AS 2013 1777).
+[^126]: SR 414.110.3
+[^127]: SR 172.220.12
+[^128]: Ursprünglich Art. 56a. Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^129]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^130]: Eingefügt durch Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
 [^131]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^132]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^133]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^134]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^135]: SR 235.1
-[^136]: SR 235.11
-[^137]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^138]: SR 235.1
-[^139]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und mit Wirkung seit 1. Jan. 2009 (AS 2009 809).
-[^140]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^141]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^142]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^143]: SR 220
-[^144]: [AS 1987 812]
-[^145]: [AS 1991 806]
-[^146]: In der AS nicht veröffentlicht.
-[^147]: [AS 1994 2262]
-[^148]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
-[^149]: [AS 2002 4153, 2005 11 2163 4795 Ziff. II, 2007 463 Art. 6 Ziff. 3]
-[^150]: Die Änderungen können unter AS 2001 1789 konsultiert werden.
-[^151]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 (AS 2005 4795). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^152]: Die Kategorie «Weitere Mitarbeiterinnen und Mitarbeiter» umfasst: diplomierte Mitarbeiterinnen und Mitarbeiter, die keine Promotion anstreben; promovierte Mitarbeiterinnen und Mitarbeiter, die die Bedingungen der Kategorie «Postdocs» bezüglich Anstellungsdauer und Zeitfenster nicht erfüllen; technische Mitarbeiterinnen und Mitarbeiter sowie Hilfskräfte.
+[^132]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^133]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^134]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^135]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^136]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^137]: SR 235.1
+[^138]: SR 235.11
+[^139]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^140]: SR 235.1
+[^141]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und mit Wirkung seit 1. Jan. 2009 (AS 2009 809).
+[^142]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^143]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^144]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^145]: SR 220
+[^146]: [AS 1987 812]
+[^147]: [AS 1991 806]
+[^148]: In der AS nicht veröffentlicht.
+[^149]: [AS 1994 2262]
+[^150]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+[^151]: [AS 2002 4153; 2005 11, 2163, 4795 Ziff. II; 2007 463 Art. 6 Ziff. 3]
+[^152]: Die Änderungen können unter AS 2001 1789 konsultiert werden.
+[^153]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 (AS 2005 4795). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^154]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^155]: Die Kategorie «Weitere Mitarbeiterinnen und Mitarbeiter» umfasst: diplomierte Mitarbeiterinnen und Mitarbeiter, die keine Promotion anstreben; promovierte Mitarbeiterinnen und Mitarbeiter, die die Bedingungen der Kategorie «Postdocs» bezüglich Anstellungsdauer und Zeitfenster nicht erfüllen; technische Mitarbeiterinnen und Mitarbeiter sowie Hilfskräfte.
