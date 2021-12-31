@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Verordnung vom 7. November 2007 über die Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA, GebV-ASTRA)"
 short: "GebV-ASTRA"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2007-786-20190101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-786-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes für Strassen
 
 (Gebührenverordnung ASTRA, GebV-ASTRA)
 
-vom 7. November 2007 (Stand am 1. Januar 2019)
+vom 7. November 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -124,9 +124,13 @@ Anhang
 | 2.2 | Dauerbewilligung | 400 |
 | 3 | Bekanntgabe von Daten aus Informationssystemen des ASTRA |  |
 | 3.1 | Informationssystem Verkehrszulassung |  |
-| 3.1.1 | Halterangaben im Ordnungsbussenverfahren, pro Adressangabe | 2 |
+| 3.1.1 | Lieferung von Halterangaben im Ordnungsbussenverfahren: |  |
+| 3.1.1.1 | Pauschalgebühr für bis zu 800 Adressangaben pro Jahr und Datenempfänger | 200 |
+| 3.1.1.2 | jede weitere Adressangabe | 0.25 |
 | 3.1.2 | Datenlieferung für Fahrzeugrückruf | 280 |
-| 3.1.3 | Erstellen einer Leistungs- und Datenschutzvereinbarung | 280 |
+| 3.1.3 | Erstellen einer Leistungs- und Datenschutzvereinbarung: |  |
+| 3.1.3.1 | für die Lieferung von Halterangaben im Ordnungsbussenverfahren | kostenlos |
+| 3.1.3.2 | in allen anderen Fällen | 280 |
 | 3.1.4 | Abgabe eines bestehenden Datensatzes, pro Datenlieferung | 110 |
 | 3.1.5 | Erstellen von kundenspezifischen Datensätzen, Auswertungen und Analysen nach Zeitaufwand, pro Arbeitsstunde | 140 |
 | 3.1.6 | Erteilen einer Zugriffsberechtigung auf die gesamtschweizerischen, aus dem Subsystem IVZ-Personen übernommenen Daten im Subsystem IVZ-Auswertung, für die Dauer eines Jahres, pro Zugriffsberechtigung | 2000 |
@@ -136,7 +140,6 @@ Anhang
 | 3.2.2 | Abgabe eines bestehenden Datensatzes, pro Datenlieferung | 110 |
 | 3.2.3 | Erstellen von kundenspezifischen Datensätzen, Auswertungen und Analysen nach Zeitaufwand, pro Arbeitsstunde | 140 |
 | 3.2.4 | Erteilen einer Zugriffsberechtigung auf die gesamtschweizerischen Daten im Auswertungssystem, für die Dauer eines Jahres, pro Zugriffsberechtigung | 2000 |
-| 3.2.5 | Erteilen einer Zugriffsberechtigung auf die mit weiteren Daten verknüpften gesamtschweizerischen Daten im Auswertungssystem, für die Dauer eines Jahres pro Zugriffsberechtigung | 10 000 |
 | 3.3 | Verkehrsmonitoring |  |
 |  | Erteilen einer Zugriffsberechtigung auf die gesamtschweizerischen Daten über das Verkehrsmonitoring, für die Dauer eines Jahres, pro Zugriffsberechtigung | 2000 |
 | 4 | Herausgabe von Fahrtschreiberkarten |  |
