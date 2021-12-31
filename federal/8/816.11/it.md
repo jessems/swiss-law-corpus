@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Ordinanza del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP)"
 short: "OCIP"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20190401/it/xml/fedlex-data-admin-ch-eli-cc-2017-204-20190401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-204-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla cartella informatizzata del paziente
 
 (OCIP)
 
-del 22 marzo 2017 (Stato 1° aprile 2019) (Stato 1° aprile 2019)
+del 22 marzo 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -84,7 +84,7 @@ La comunità di riferimento comunica all’UCC i seguenti dati per l’attribuzi
 - b. nomi;
 - c. sesso;
 - d. data di nascita;
-- e. numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^2] su l’assicurazione per la vecchiaia e per i superstiti.
+- e.[^2] numero AVS.
 
 <sup>3</sup> Se i dati comunicati non sono sufficienti per l’attribuzione, l’UCC può richiedere dati aggiuntivi alla comunità di riferimento.
 
@@ -489,7 +489,7 @@ Il servizio di ricerca di dati degli OID gestisce gli OID delle comunità, delle
 La presente ordinanza entra in vigore il 15 aprile 2017.
 
 [^1]: RS 816.1
-[^2]: RS 831.10
+[^2]: Nuovo testo giusta l’all. n. II 32 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^3]: La norma menzionata può essere richiesta a pagamento presso l’Associazione svizzera di normalizzazione (SNV, www.snv.ch) o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 [^4]: RS 143.1
 [^5]: RS 142.20
