@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP)"
 short: "LPP"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla previdenza professionale per la vecchiaia,<br>i supersti
 
 (LPP)
 
-del 25 giugno 1982 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 25 giugno 1982 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -274,18 +274,11 @@ Hanno diritto alle prestazioni d’invalidità le persone che:
 - b. in seguito a un’infermità congenita presentavano un’incapacità al lavoro compresa fra il 20 e il 40 per cento all’inizio dell’attività lucrativa ed erano assicurate allorché l’incapacità al lavoro la cui causa ha portato all’invalidità si è aggravata raggiungendo almeno il 40 per cento;
 - c. diventate invalide quando erano minorenni (art. 8 cpv. 2 LPGA[^64]), presentavano un’incapacità al lavoro compresa fra il 20 e il 40 per cento all’inizio dell’attività lucrativa ed erano assicurate allorché l’incapacità al lavoro la cui causa ha portato all’invalidità si è aggravata raggiungendo almeno il 40 per cento.
 
-###### Art. 24[^65] Ammontare della rendita
+###### Art. 24[^65] Calcolo della rendita intera d’invalidità[^66]
 
-<sup>1</sup>
+<sup>1</sup> ... [^67]
 
-L’assicurato ha diritto:
-
-- a. alla rendita intera d’invalidità se, nel senso dell’AI, è invalido per almeno il 70 per cento;
-- b. a tre quarti di rendita se è invalido per almeno il 60 per cento;
-- c. a una mezza rendita se è invalido per almeno il 50 per cento;
-- d. a un quarto di rendita se è invalido per almeno il 40 per cento.
-
-<sup>2</sup> La rendita d’invalidità è calcolata secondo l’aliquota di conversione valida per la rendita di vecchiaia all’età di 65 anni[^66]. Agli assicurati della generazione di transizione si applica l’aliquota di conversione stabilita dal Consiglio federale secondo la lettera b delle disposizioni transitorie della modifica della presente legge del 3 ottobre 2003.
+<sup>2</sup> La rendita d’invalidità è calcolata secondo l’aliquota di conversione valida per la rendita di vecchiaia all’età di 65 anni[^68]. Agli assicurati della generazione di transizione si applica l’aliquota di conversione stabilita dal Consiglio federale secondo la lettera b delle disposizioni transitorie della modifica della presente legge del 3 ottobre 2003.
 
 <sup>3</sup>
 
@@ -296,55 +289,82 @@ L’avere di vecchiaia determinante per il calcolo consta:
 
 <sup>4</sup> Gli accrediti di vecchiaia per gli anni mancanti sono calcolati sul salario coordinato dell’assicurato durante l’ultimo anno d’assicurazione nell’istituto di previdenza.
 
-<sup>5</sup> La rendita d’invalidità è adeguata se nell’ambito del conguaglio della previdenza professionale è trasferito un importo secondo l’articolo 124 capoverso 1 CC[^67]. Il Consiglio federale disciplina il calcolo di tale adeguamento.[^68]
+<sup>5</sup> La rendita d’invalidità è adeguata se nell’ambito del conguaglio della previdenza professionale è trasferito un importo secondo l’articolo 124 capoverso 1 CC[^69]. Il Consiglio federale disciplina il calcolo di tale adeguamento.[^70]
+
+###### Art. 24a[^71] Graduazione della rendita d’invalidità in base al grado d’invalidità
+
+<sup>1</sup> L’ammontare della rendita d’invalidità è determinato quale quota percentuale di una rendita intera.
+
+<sup>2</sup> Se il grado d’invalidità nel senso dell’AI è compreso tra il 50 e il 69 per cento, la quota percentuale corrisponde al grado d’invalidità.
+
+<sup>3</sup> Se il grado d’invalidità nel senso dell’AI è uguale o superiore al 70 per cento, l’assicurato ha diritto a una rendita intera.
+
+<sup>4</sup> Se il grado d’invalidità nel senso dell’AI è inferiore al 50 per cento, si applicano le quote percentuali seguenti:
+
+| Grado d’invalidità | Quota percentuale |
+|---|---|
+| 49 % | 47,5 % |
+| 48 % | 45 % |
+| 47 % | 42,5 % |
+| 46 % | 40 % |
+| 45 % | 37,5 % |
+| 44 % | 35 % |
+| 43 % | 32,5 % |
+| 42 % | 30 % |
+| 41 % | 27,5 % |
+| 40 % | 25 % |
+
+###### Art. 24b[^72] Revisione della rendita d’invalidità
+
+Una volta stabilita, la rendita d’invalidità è aumentata, ridotta o soppressa se il grado d’invalidità subisce una modificazione secondo l’articolo 17 capoverso 1 LPGA[^73].
 
 ###### Art. 25 Rendita per i figli
 
 <sup>1</sup> Gli assicurati cui spetta una rendita d’invalidità hanno diritto a una rendita complementare per ogni figlio che, alla loro morte, potrebbe pretendere una rendita per orfani; l’ammontare della rendita per i figli è uguale a quello della rendita per orfani. La rendita per i figli è calcolata secondo le norme applicabili alla rendita d’invalidità.
 
-<sup>2</sup> Il diritto a una rendita per i figli che sussiste al momento del promovimento della procedura di divorzio rimane intatto nel conguaglio della previdenza professionale secondo gli articoli 124 e 124*a*CC[^69].[^70]
+<sup>2</sup> Il diritto a una rendita per i figli che sussiste al momento del promovimento della procedura di divorzio rimane intatto nel conguaglio della previdenza professionale secondo gli articoli 124 e 124*a*CC[^74].[^75]
 
 ###### Art. 26 Nascita e estinzione del diritto alle prestazioni
 
-<sup>1</sup> Per la nascita del diritto alle prestazioni d’invalidità sono applicabili per analogia le pertinenti disposizioni della legge federale del 19 giugno 1959[^71] sull’assicurazione per l’invalidità (art. 29 LAI).[^72]
+<sup>1</sup> Per la nascita del diritto alle prestazioni d’invalidità sono applicabili per analogia le pertinenti disposizioni della legge federale del 19 giugno 1959[^76] sull’assicurazione per l’invalidità (art. 29 LAI).[^77]
 
 <sup>2</sup> L’istituto di previdenza può stabilire nelle sue disposizioni regolamentari che il diritto alle prestazioni sia differito fintanto che l’assicurato riscuote il salario completo.
 
-<sup>3</sup> Il diritto alle prestazioni si estingue con la morte dell’avente diritto o, fatto salvo l’articolo 26*a*, con la cessazione dell’invalidità.[^73] Per gli assicurati che sottostanno all’assicurazione obbligatoria giusta l’articolo 2 capoverso 3 o che continuano volontariamente la loro previdenza in virtù dell’articolo 47 capoverso 2, la rendita d’invalidità si estingue al più tardi al sorgere del diritto a una prestazione di vecchiaia (art. 13 cpv. 1).[^74]
+<sup>3</sup> Il diritto alle prestazioni si estingue con la morte dell’avente diritto o, fatto salvo l’articolo 26*a*, con la cessazione dell’invalidità.[^78] Per gli assicurati che sottostanno all’assicurazione obbligatoria giusta l’articolo 2 capoverso 3 o che continuano volontariamente la loro previdenza in virtù dell’articolo 47 capoverso 2, la rendita d’invalidità si estingue al più tardi al sorgere del diritto a una prestazione di vecchiaia (art. 13 cpv. 1).[^79]
 
-<sup>4</sup> Se, nel momento in cui è sorto il diritto alle prestazioni, l’assicurato non era affiliato all’istituto di previdenza tenuto a versargliele, l’ultimo istituto di previdenza al quale era affiliato da ultimo è tenuto ad anticipargliele. Se è stabilito quale sia l’istituto di previdenza tenuto a versare le prestazioni, l’istituto di previdenza tenuto ad anticiparle può esercitare il regresso su di esso.[^75]
+<sup>4</sup> Se, nel momento in cui è sorto il diritto alle prestazioni, l’assicurato non era affiliato all’istituto di previdenza tenuto a versargliele, l’ultimo istituto di previdenza al quale era affiliato da ultimo è tenuto ad anticipargliele. Se è stabilito quale sia l’istituto di previdenza tenuto a versare le prestazioni, l’istituto di previdenza tenuto ad anticiparle può esercitare il regresso su di esso.[^80]
 
-###### Art. 26a[^76] Proroga provvisoria del rapporto di assicurazione e mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’AI
+###### Art. 26a[^81] Proroga provvisoria del rapporto di assicurazione e mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’AI
 
-<sup>1</sup> Se la rendita dell’AI è ridotta o soppressa in seguito all’abbassamento del grado d’invalidità, l’assicurato continua per tre anni a essere affiliato, alle stesse condizioni, all’istituto di previdenza tenuto a versargli prestazioni d’invalidità, sempre che prima della riduzione o della soppressione della rendita abbia partecipato ai provvedimenti d’integrazione di cui all’articolo 8*a* LAI[^77] o che la rendita gli sia stata ridotta o soppressa in seguito alla ripresa dell’attività lucrativa o dell’aumento del grado di occupazione.
+<sup>1</sup> Se la rendita dell’AI è ridotta o soppressa in seguito all’abbassamento del grado d’invalidità, l’assicurato continua per tre anni a essere affiliato, alle stesse condizioni, all’istituto di previdenza tenuto a versargli prestazioni d’invalidità, sempre che prima della riduzione o della soppressione della rendita abbia partecipato ai provvedimenti d’integrazione di cui all’articolo 8*a* LAI[^82] o che la rendita gli sia stata ridotta o soppressa in seguito alla ripresa dell’attività lucrativa o dell’aumento del grado di occupazione.
 
 <sup>2</sup> La protezione assicurativa e il diritto alle prestazioni continuano a sussistere fintantoché l’assicurato percepisce una prestazione transitoria secondo l’articolo 32 LAI.
 
 <sup>3</sup> Per il periodo in cui il rapporto di assicurazione e il diritto alle prestazioni continuano a sussistere, l’istituto di previdenza può ridurre la rendita d’invalidità fino a concorrenza dell’importo corrispondente al grado di invalidità ridotto, ma solo nella misura in cui tale riduzione sia compensata da un reddito supplementare dell’assicurato.
 
-###### Art. 26b[^78] Sospensione cautelare del versamento della rendita
+###### Art. 26b[^83] Sospensione cautelare del versamento della rendita
 
-L’istituto di previdenza sospende a titolo cautelare il versamento della rendita d’invalidità dal momento in cui prende atto della decisione dell’ufficio AI di sospendere a titolo cautelare il versamento della rendita d’invalidità conformemente all’articolo 52*a* LPGA[^79].
+L’istituto di previdenza sospende a titolo cautelare il versamento della rendita d’invalidità dal momento in cui prende atto della decisione dell’ufficio AI di sospendere a titolo cautelare il versamento della rendita d’invalidità conformemente all’articolo 52*a* LPGA[^84].
 
-### Capitolo 4: Prestazione di libero passaggio e promozione della proprietà d’abitazioni[^80]
+### Capitolo 4: Prestazione di libero passaggio e promozione della proprietà d’abitazioni[^85]
 
-#### Sezione 1: Prestazione di libero passaggio[^81]
+#### Sezione 1: Prestazione di libero passaggio[^86]
 
-###### Art. 27[^82]
+###### Art. 27[^87]
 
-La LFLP[^83] si applica alle prestazioni di libero passaggio.
+La LFLP[^88] si applica alle prestazioni di libero passaggio.
 
-###### Art. 28 a 30[^84]
+###### Art. 28 a 30[^89]
 
-#### Sezione 2:[^85] Promozione della proprietà d’abitazioni
+#### Sezione 2:[^90] Promozione della proprietà d’abitazioni
 
 ###### Art. 30a Definizione
 
-Per istituto di previdenza ai sensi della presente sezione s’intende l’istituto che è iscritto nel registro della previdenza professionale o che assicura sotto un’altra forma la protezione previdenziale giusta l’articolo 1 della LFLP[^86] nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+Per istituto di previdenza ai sensi della presente sezione s’intende l’istituto che è iscritto nel registro della previdenza professionale o che assicura sotto un’altra forma la protezione previdenziale giusta l’articolo 1 della LFLP[^91] nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 ###### Art. 30b Costituzione in pegno
 
-L’assicurato può costituire in pegno il diritto alle prestazioni di previdenza o un importo a concorrenza della sua prestazione di libero passaggio conformemente all’articolo 331*d*CO[^87] [^88].
+L’assicurato può costituire in pegno il diritto alle prestazioni di previdenza o un importo a concorrenza della sua prestazione di libero passaggio conformemente all’articolo 331*d*CO[^92] [^93].
 
 ###### Art. 30c Prelievo anticipato
 
@@ -356,9 +376,9 @@ L’assicurato può costituire in pegno il diritto alle prestazioni di previdenz
 
 <sup>4</sup> Il prelievo comporta in pari tempo una riduzione delle prestazioni di previdenza, calcolata in base ai rispettivi regolamenti di previdenza e alle basi tecniche degli istituti di previdenza. Per evitare che la copertura sia ridotta in seguito alla diminuzione delle prestazioni in caso di decesso o d’invalidità, l’istituto di previdenza stesso offre un’assicurazione complementare o si presta quale intermediario per la stipulazione di un’assicurazione di tal genere.
 
-<sup>5</sup> Per gli assicurati coniugati o vincolati da un’unione domestica registrata il prelievo e ciascuna successiva costituzione di un pegno immobiliare sono ammessi soltanto con il consenso scritto del coniuge o del partner registrato. Se il consenso non può essere ottenuto o è negato, l’assicurato può rivolgersi al giudice civile.[^89]
+<sup>5</sup> Per gli assicurati coniugati o vincolati da un’unione domestica registrata il prelievo e ciascuna successiva costituzione di un pegno immobiliare sono ammessi soltanto con il consenso scritto del coniuge o del partner registrato. Se il consenso non può essere ottenuto o è negato, l’assicurato può rivolgersi al giudice civile.[^94]
 
-<sup>6</sup> Se i coniugi divorziano o vi è scioglimento giudiziale dell’unione domestica registrata prima del sopraggiungere di un caso di previdenza, il prelievo anticipato è considerato una prestazione di libero passaggio ed è diviso secondo l’articolo 123 CC[^90], gli articoli 280 e 281 del Codice di procedura civile[^91] e gli articoli 22−22*b*LFLP[^92].[^93]
+<sup>6</sup> Se i coniugi divorziano o vi è scioglimento giudiziale dell’unione domestica registrata prima del sopraggiungere di un caso di previdenza, il prelievo anticipato è considerato una prestazione di libero passaggio ed è diviso secondo l’articolo 123 CC[^95], gli articoli 280 e 281 del Codice di procedura civile[^96] e gli articoli 22−22*b*LFLP[^97].[^98]
 
 <sup>7</sup> Se il prelievo anticipato o la costituzione in pegno pregiudicano le liquidità dell’istituto di previdenza, quest’ultimo può differire il disbrigo delle relative domande. L’istituto di previdenza fissa nel suo regolamento un ordine delle priorità per il differimento di questi prelievi anticipati o di queste costituzioni in pegno. Il Consiglio federale disciplina i particolari.
 
@@ -378,7 +398,7 @@ L’importo prelevato dev’essere rimborsato dall’assicurato o dai suoi eredi
 
 Il rimborso è autorizzato:
 
-- a.[^94] fino alla nascita del diritto regolamentare alle prestazioni per la vecchiaia;
+- a.[^99] fino alla nascita del diritto regolamentare alle prestazioni per la vecchiaia;
 - b. fino al verificarsi di un altro caso di previdenza;
 - c. fino al pagamento in contanti della prestazione di libero passaggio.
 
@@ -386,7 +406,7 @@ Il rimborso è autorizzato:
 
 <sup>5</sup> In caso d’alienazione della proprietà dell’abitazione, l’obbligo di rimborso si limita all’ammontare del ricavato. Per ricavato si intende il prezzo di vendita, detratti i debiti ipotecari e i tributi legali cui è soggetto il venditore.
 
-<sup>6</sup> Gli importi rimborsati sono ripartiti tra l’avere di vecchiaia ai sensi dell’articolo 15 e gli altri averi, nella stessa proporzione applicata al momento del prelievo anticipato.[^95]
+<sup>6</sup> Gli importi rimborsati sono ripartiti tra l’avere di vecchiaia ai sensi dell’articolo 15 e gli altri averi, nella stessa proporzione applicata al momento del prelievo anticipato.[^100]
 
 ###### Art. 30e Garanzia dello scopo di previdenza
 
@@ -398,7 +418,7 @@ Il rimborso è autorizzato:
 
 La menzione può essere cancellata:
 
-- a.[^96] alla nascita del diritto regolamentare alle prestazioni per la vecchiaia;
+- a.[^101] alla nascita del diritto regolamentare alle prestazioni per la vecchiaia;
 - b. in seguito al verificarsi di un altro caso di previdenza;
 - c. in caso di pagamento in contanti della prestazione di libero passaggio;
 - d. se è dimostrato che l’importo investito nella proprietà dell’abitazione è stato trasferito secondo l’articolo 30*d*all’istituto di previdenza dell’assicurato o ad un istituto di libero passaggio.
@@ -407,15 +427,15 @@ La menzione può essere cancellata:
 
 <sup>5</sup> L’assicurato domiciliato all’estero deve dimostrare, prima del prelievo anticipato o della costituzione in pegno dell’avere di previdenza, che utilizza i fondi della previdenza professionale per la proprietà della sua abitazione.
 
-<sup>6</sup> L’obbligo e il diritto di rimborso sussistono fino alla nascita del diritto regolamentare alle prestazioni per la vecchiaia, fino al verificarsi di un altro caso di previdenza o al pagamento in contanti.[^97]
+<sup>6</sup> L’obbligo e il diritto di rimborso sussistono fino alla nascita del diritto regolamentare alle prestazioni per la vecchiaia, fino al verificarsi di un altro caso di previdenza o al pagamento in contanti.[^102]
 
-###### Art. 30f[^98] Restrizioni durante un periodo di copertura insufficiente
+###### Art. 30f[^103] Restrizioni durante un periodo di copertura insufficiente
 
 <sup>1</sup> L’istituto di previdenza può prevedere nel suo regolamento che durante un periodo di copertura insufficiente le possibilità di costituire in pegno il diritto alle prestazioni, di prelevare anticipatamente un dato importo e di rimborsare l’importo prelevato siano limitate temporaneamente e quantitativamente oppure negate.
 
 <sup>2</sup> Il Consiglio federale stabilisce le condizioni per le restrizioni di cui al capoverso 1 e ne determina l’entità.
 
-###### Art. 30g[^99] Disposizioni d’esecuzione
+###### Art. 30g[^104] Disposizioni d’esecuzione
 
 Il Consiglio federale determina:
 
@@ -437,9 +457,9 @@ Fanno parte della generazione d’entrata le persone che, al momento in cui entr
 
 <sup>2</sup> Per le prestazioni, l’istituto di previdenza può tenere conto dei diritti spettanti agli assicurati in virtù di rapporti previdenziali esistenti all’entrata in vigore della legge.
 
-###### Art. 33[^100]
+###### Art. 33[^105]
 
-### Capitolo 5a:[^101] Agevolazione della partecipazione al mercato del lavoro dei lavoratori anziani
+### Capitolo 5a:[^106] Agevolazione della partecipazione al mercato del lavoro dei lavoratori anziani
 
 ###### Art. 33a Mantenimento della previdenza al livello del precedente guadagno assicurato
 
@@ -447,7 +467,7 @@ Fanno parte della generazione d’entrata le persone che, al momento in cui entr
 
 <sup>2</sup> La previdenza può essere mantenuta al livello del precedente guadagno assicurato al più tardi fino al raggiungimento dell’età ordinaria di pensionamento stabilita dal regolamento.
 
-<sup>3</sup> La parità dei contributi di cui all’articolo 66 capoverso 1 della presente legge e all’articolo 331 capoverso 3 CO[^102] non è applicabile ai contributi destinati al mantenimento della previdenza al livello del precedente guadagno assicurato. Il regolamento può prevedere contributi del datore di lavoro destinati al mantenimento della previdenza al livello del precedente guadagno assicurato soltanto con il consenso del datore di lavoro.
+<sup>3</sup> La parità dei contributi di cui all’articolo 66 capoverso 1 della presente legge e all’articolo 331 capoverso 3 CO[^107] non è applicabile ai contributi destinati al mantenimento della previdenza al livello del precedente guadagno assicurato. Il regolamento può prevedere contributi del datore di lavoro destinati al mantenimento della previdenza al livello del precedente guadagno assicurato soltanto con il consenso del datore di lavoro.
 
 ###### Art. 33b Esercizio di un’attività lucrativa dopo il raggiungimento dell’età ordinaria di pensionamento
 
@@ -461,20 +481,20 @@ Nel suo regolamento l’istituto di previdenza può prevedere la possibilità pe
 
 Il Consiglio federale disciplina il calcolo delle prestazioni in casi speciali, segnatamente se:
 
-- a.[^103] l’anno d’assicurazione determinante secondo l’articolo 24 capoverso 4 è incompleto o, durante questo periodo, l’assicurato non fruiva della sua completa capacità di guadagno;
+- a.[^108] l’anno d’assicurazione determinante secondo l’articolo 24 capoverso 4 è incompleto o, durante questo periodo, l’assicurato non fruiva della sua completa capacità di guadagno;
 - b. l’assicurato, allorché si verifica il nuovo evento assicurato, riceve già una rendita d’invalidità o ha già ricevuto una prestazione d’invalidità in virtù della presente legge.
 
-<sup>2</sup> ...[^104]
+<sup>2</sup> ...[^109]
 
-###### Art. 34a[^105] Coordinamento e prestazione anticipata
+###### Art. 34a[^110] Coordinamento e prestazione anticipata
 
-<sup>1</sup> L’istituto di previdenza può ridurre le prestazioni per i superstiti o quelle d’invalidità nella misura in cui, aggiunte ad altre prestazioni di natura e scopo affine e ad altri redditi conteggiabili, superano il 90 per cento del guadagno presumibilmente perso dall’assicurato.[^106]
+<sup>1</sup> L’istituto di previdenza può ridurre le prestazioni per i superstiti o quelle d’invalidità nella misura in cui, aggiunte ad altre prestazioni di natura e scopo affine e ad altri redditi conteggiabili, superano il 90 per cento del guadagno presumibilmente perso dall’assicurato.[^111]
 
-<sup>2</sup> Se vi è concorso fra le prestazioni previste dalla presente legge e prestazioni analoghe di altre assicurazioni sociali è applicabile l’articolo 66 capoverso 2 LPGA. Le prestazioni della presente legge non possono essere ridotte se l’assicurazione militare versa rendite per coniugi o per orfani in caso di prestazioni previdenziali insufficienti giusta l’articolo 54 della legge federale 19 giugno 1992[^107] sull’assicurazione militare.
+<sup>2</sup> Se vi è concorso fra le prestazioni previste dalla presente legge e prestazioni analoghe di altre assicurazioni sociali è applicabile l’articolo 66 capoverso 2 LPGA. Le prestazioni della presente legge non possono essere ridotte se l’assicurazione militare versa rendite per coniugi o per orfani in caso di prestazioni previdenziali insufficienti giusta l’articolo 54 della legge federale 19 giugno 1992[^112] sull’assicurazione militare.
 
 <sup>3</sup> La prestazione anticipata è retta dagli articoli 70 e 71 LPGA.
 
-<sup>4</sup> La riduzione di altre prestazioni al raggiungimento dell’età ordinaria di pensionamento e la riduzione o il rifiuto di altre prestazioni per colpa dell’assicurato non devono essere compensati.[^108]
+<sup>4</sup> La riduzione di altre prestazioni al raggiungimento dell’età ordinaria di pensionamento e la riduzione o il rifiuto di altre prestazioni per colpa dell’assicurato non devono essere compensati.[^113]
 
 <sup>5</sup>
 
@@ -482,9 +502,9 @@ Il Consiglio federale disciplina:
 
 - a. le prestazioni e i redditi conteggiabili nonché il guadagno presumibilmente perso;
 - b. il calcolo della riduzione delle prestazioni di cui al capoverso 1, se vengono ridotte altre prestazioni secondo il capoverso 4;
-- c. il coordinamento con le indennità giornaliere in caso di malattia.[^109]
+- c. il coordinamento con le indennità giornaliere in caso di malattia.[^114]
 
-###### Art. 34b[^110] Surrogazione
+###### Art. 34b[^115] Surrogazione
 
 Al momento dell’insorgere dell’evento, l’istituto di previdenza è surrogato, sino all’importo delle prestazioni legali, nei diritti che l’assicurato, i suoi superstiti e altri beneficiari di cui all’articolo 20*a* hanno contro un terzo responsabile dell’evento assicurato.
 
@@ -492,13 +512,13 @@ Al momento dell’insorgere dell’evento, l’istituto di previdenza è surroga
 
 Se l’AVS/AI riduce, revoca o rifiuta una prestazione, perché l’avente diritto ha cagionato la morte o l’invalidità per colpa grave oppure si oppone a un provvedimento d’integrazione dell’AI, l’istituto di previdenza può ridurre le sue prestazioni in misura corrispondente.
 
-###### Art. 35a[^111] Restituzione delle prestazioni ricevute indebitamente
+###### Art. 35a[^116] Restituzione delle prestazioni ricevute indebitamente
 
 <sup>1</sup> Le prestazioni ricevute indebitamente devono essere restituite. Si può prescindere dalla restituzione se l’interessato era in buona fede e la restituzione comporta per lui un onere troppo grave.
 
-<sup>2</sup> Il diritto di chiedere la restituzione si estingue tre anni dopo che l’istituto di previdenza ha avuto conoscenza del fatto, ma al più tardi cinque anni dopo il versamento della singola prestazione.[^112] Se il diritto di chiedere la restituzione nasce da un reato per il quale la legge penale prevede un termine di prescrizione più lungo, quest’ultimo è determinante.
+<sup>2</sup> Il diritto di chiedere la restituzione si estingue tre anni dopo che l’istituto di previdenza ha avuto conoscenza del fatto, ma al più tardi cinque anni dopo il versamento della singola prestazione.[^117] Se il diritto di chiedere la restituzione nasce da un reato per il quale la legge penale prevede un termine di prescrizione più lungo, quest’ultimo è determinante.
 
-###### Art. 36[^113] Adeguamento all’evoluzione dei prezzi
+###### Art. 36[^118] Adeguamento all’evoluzione dei prezzi
 
 <sup>1</sup> Dopo tre anni di decorrenza, le rendite per i superstiti e d’invalidità sono adeguate all’evoluzione dei prezzi fino al compimento dell’età ordinaria di pensionamento, conformemente alle prescrizioni del Consiglio federale.
 
@@ -506,13 +526,13 @@ Se l’AVS/AI riduce, revoca o rifiuta una prestazione, perché l’avente dirit
 
 <sup>3</sup> L’istituto di previdenza presenta nel suo conto annuale o nel suo rapporto annuale le decisioni di cui al capoverso 2.
 
-<sup>4</sup> L’articolo 65*d* capoverso 3 lettera b è applicabile agli adattamenti all’evoluzione dei prezzi che l’organo paritetico dell’istituto di previdenza decide tenuto conto della situazione finanziaria dell’istituto medesimo.[^114]
+<sup>4</sup> L’articolo 65*d* capoverso 3 lettera b è applicabile agli adattamenti all’evoluzione dei prezzi che l’organo paritetico dell’istituto di previdenza decide tenuto conto della situazione finanziaria dell’istituto medesimo.[^119]
 
-###### Art. 37[^115] Forma delle prestazioni
+###### Art. 37[^120] Forma delle prestazioni
 
 <sup>1</sup> Le prestazioni di vecchiaia, per superstiti e d’invalidità sono di regola assegnate come rendite.
 
-<sup>2</sup> L’assicurato può chiedere che un quarto del suo avere di vecchiaia determinante per il calcolo delle prestazioni di vecchiaia effettivamente percepite (art. 13 e 13*a*[^116]) gli sia versato come liquidazione in capitale.
+<sup>2</sup> L’assicurato può chiedere che un quarto del suo avere di vecchiaia determinante per il calcolo delle prestazioni di vecchiaia effettivamente percepite (art. 13 e 13*a*[^121]) gli sia versato come liquidazione in capitale.
 
 <sup>3</sup> L’istituto di previdenza può assegnare una liquidazione in capitale in luogo della rendita se quest’ultima risulta inferiore al 10 per cento della rendita minima di vecchiaia dell’AVS, nel caso di una rendita di vecchiaia o d’invalidità, al 6 per cento nel caso di una rendita vedovile e al 2 per cento nel caso di una rendita per orfani.
 
@@ -523,9 +543,9 @@ L’istituto di previdenza può prevedere nel suo regolamento che gli aventi dir
 - a. possono optare per una liquidazione in capitale in luogo di una rendita di vecchiaia, per superstiti o di invalidità;
 - b. devono rispettare un determinato termine per far valere la liquidazione in capitale.
 
-<sup>5</sup> ...[^117]
+<sup>5</sup> ...[^122]
 
-###### Art. 37a[^118] Consenso alla liquidazione in capitale
+###### Art. 37a[^123] Consenso alla liquidazione in capitale
 
 <sup>1</sup> Per gli assicurati coniugati o vincolati da un’unione domestica registrata il versamento della liquidazione in capitale secondo l’articolo 37 capoversi 2 e 4 è ammesso soltanto con il consenso scritto del coniuge o del partner registrato. Se il consenso non può essere ottenuto o è negato, l’assicurato può rivolgersi al giudice civile.
 
@@ -537,21 +557,39 @@ Di regola, le rendite sono pagate mese per mese. Per il mese in cui il diritto s
 
 ###### Art. 39 Cessione, costituzione in pegno e compensazione
 
-<sup>1</sup> Il diritto alle prestazioni non può essere ceduto né costituito in pegno prima dell’esigibilità. È fatto salvo l’articolo 30*b*.[^119]
+<sup>1</sup> Il diritto alle prestazioni non può essere ceduto né costituito in pegno prima dell’esigibilità. È fatto salvo l’articolo 30*b*.[^124]
 
 <sup>2</sup> Il diritto alle prestazioni può essere compensato con crediti che il datore di lavoro ha ceduto all’istituto di previdenza soltanto se questi si riferiscono a contributi che non sono stati dedotti dal salario.
 
 <sup>3</sup> I negozi giuridici che contraddicono alle presenti disposizioni sono nulli.
 
-###### Art. 40[^120]
+###### Art. 40[^125] Misure in caso d’inosservanza dell’obbligo di mantenimento
 
-###### Art. 41[^121] Prescrizione dei diritti e conservazione di documenti
+<sup>1</sup> Se un assicurato è in ritardo di almeno quattro mensilità nel pagamento periodico di alimenti, l’ufficio specializzato designato dal diritto cantonale di cui agli articoli 131 capoverso 1 e 290 del Codice civile[^126] lo può notificare all’istituto di previdenza.
+
+<sup>2</sup> Le notifiche hanno effetto a contare dalla loro trattazione, ma al più tardi cinque giorni lavorativi dopo la loro trasmissione.
+
+<sup>3</sup>
+
+L’istituto di previdenza annuncia senza indugio all’ufficio specializzato l’esigibilità delle seguenti pretese degli assicurati che gli sono stati notificati:
+
+- a. il versamento di una liquidazione in capitale unica di importo pari ad almeno 1000 franchi;
+- b. il pagamento in contanti, secondo l’articolo 5 LFLP[^127], di un importo pari ad almeno 1000 franchi;
+- c. il prelievo anticipato nell’ambito della promozione della proprietà d’abitazioni secondo l’articolo 30*c* della presente legge e l’articolo 331*e* CO[^128].
+
+<sup>4</sup> L’istituto di previdenza annuncia all’ufficio specializzato anche la costituzione in pegno secondo l’articolo 30*b* delle prestazioni di previdenza di questi assicurati nonché la realizzazione del pegno.
+
+<sup>5</sup> Gli annunci e le notifiche di cui ai capoversi 1, 3 e 4 devono essere effettuati, per scritto, mediante invio postale raccomandato o in altro modo contro ricevuta.
+
+<sup>6</sup> L’istituto di previdenza può effettuare uno dei versamenti di cui al capoverso 3 al più presto 30 giorni dopo la notifica all’ufficio specializzato.
+
+###### Art. 41[^129] Prescrizione dei diritti e conservazione di documenti
 
 <sup>1</sup> I diritti alle prestazioni non si prescrivono purché gli assicurati non abbiano lasciato l’istituto di previdenza all’insorgere dell’evento assicurato.
 
-<sup>2</sup> I crediti che riguardano contributi o prestazioni periodici si prescrivono in cinque anni, gli altri in dieci anni. Gli articoli 129–142 CO[^122] sono applicabili.
+<sup>2</sup> I crediti che riguardano contributi o prestazioni periodici si prescrivono in cinque anni, gli altri in dieci anni. Gli articoli 129–142 CO[^130] sono applicabili.
 
-<sup>3</sup> Dopo dieci anni dall’età ordinaria di pensionamento (art. 13), gli averi depositati su conti o polizze di libero passaggio conformemente all’articolo 10 dell’ordinanza del 3 ottobre 1994[^123] sul libero passaggio sono trasferiti al fondo di garanzia LPP; il fondo li impiega per finanziare l’Ufficio centrale del 2° pilastro.
+<sup>3</sup> Dopo dieci anni dall’età ordinaria di pensionamento (art. 13), gli averi depositati su conti o polizze di libero passaggio conformemente all’articolo 10 dell’ordinanza del 3 ottobre 1994[^131] sul libero passaggio sono trasferiti al fondo di garanzia LPP; il fondo li impiega per finanziare l’Ufficio centrale del 2° pilastro.
 
 <sup>4</sup> Se non è possibile determinare la data di nascita esatta dell’assicurato, gli averi di libero passaggio per i quali gli istituti che li amministrano non hanno, per dieci anni, ricevuto alcuna notizia dell’assicurato o dei suoi eredi continuano a essere amministrati da tali istituti fino al 2010. Dopo di che sono trasferiti al fondo di garanzia; il fondo ne dispone conformemente al capoverso 3.
 
@@ -595,7 +633,7 @@ Se gli indipendenti sono obbligatoriamente assicurati per i rischi vecchiaia, mo
 
 ###### Art. 46 Attività lucrativa al servizio di vari datori di lavoro
 
-<sup>1</sup> Il lavoratore non assicurato obbligatoriamente, al servizio di vari datori di lavoro e il cui salario complessivo supera i 21 510 franchi[^124] può farsi assicurare facoltativamente presso l’istituto collettore o presso l’istituto di previdenza a cui è affiliato uno dei suoi datori di lavoro, sempre che le disposizioni regolamentari interne lo prevedano.[^125]
+<sup>1</sup> Il lavoratore non assicurato obbligatoriamente, al servizio di vari datori di lavoro e il cui salario complessivo supera i 21 510 franchi[^132] può farsi assicurare facoltativamente presso l’istituto collettore o presso l’istituto di previdenza a cui è affiliato uno dei suoi datori di lavoro, sempre che le disposizioni regolamentari interne lo prevedano.[^133]
 
 <sup>2</sup> Il lavoratore già assicurato obbligatoriamente presso un istituto di previdenza può farsi assicurare a titolo suppletivo per il salario che riscuote dagli altri datori di lavoro, sia presso il medesimo istituto di previdenza, se ciò non è escluso dalle disposizioni regolamentari interne, sia presso l’istituto collettore.
 
@@ -603,13 +641,13 @@ Se gli indipendenti sono obbligatoriamente assicurati per i rischi vecchiaia, mo
 
 <sup>4</sup> Ad istanza del lavoratore, l’istituto di previdenza provvede all’incasso nei confronti dei datori di lavoro.
 
-###### Art. 47[^126] Cessazione dell’assicurazione obbligatoria
+###### Art. 47[^134] Cessazione dell’assicurazione obbligatoria
 
 <sup>1</sup> L’assicurato che cessa d’essere assoggettato all’assicurazione obbligatoria può continuare l’intera previdenza o la sola previdenza per la vecchiaia nella stessa estensione presso il medesimo istituto di previdenza, se il regolamento interno lo consente, o presso l’istituto collettore.
 
-<sup>2</sup> L’assicurato che cessa di essere assoggettato all’assicurazione obbligatoria secondo l’articolo 2 capoverso 3 può continuare nella stessa estensione la previdenza contro i rischi morte e invalidità presso l’istituto collettore.[^127]
+<sup>2</sup> L’assicurato che cessa di essere assoggettato all’assicurazione obbligatoria secondo l’articolo 2 capoverso 3 può continuare nella stessa estensione la previdenza contro i rischi morte e invalidità presso l’istituto collettore.[^135]
 
-###### Art. 47a[^128] Cessazione dell’assicurazione obbligatoria dopo i 58 anni
+###### Art. 47a[^136] Cessazione dell’assicurazione obbligatoria dopo i 58 anni
 
 <sup>1</sup> L’assicurato che cessa d’essere assoggettato all’assicurazione obbligatoria dopo il compimento dei 58 anni a causa dello scioglimento del rapporto di lavoro da parte del datore di lavoro può continuare la sua assicurazione conformemente all’articolo 47 o chiederne la continuazione nella stessa estensione e presso il medesimo istituto di previdenza conformemente ai capoversi 2–7.
 
@@ -629,50 +667,51 @@ Se gli indipendenti sono obbligatoriamente assicurati per i rischi vecchiaia, mo
 
 ## Titolo primo: Istituti di previdenza
 
-###### Art. 48 Principi[^129]
+###### Art. 48 Principi[^137]
 
 <sup>1</sup> Gli istituti di previdenza che intendono partecipare all’attuazione dell’assicurazione obbligatoria devono farsi iscrivere nel registro della previdenza professionale presso l’autorità di vigilanza loro preposta (art. 61).
 
-<sup>2</sup> Gli istituti di previdenza registrati devono rivestire la forma della fondazione o essere istituzioni di diritto pubblico dotate di personalità giuridica.[^130] Devono effettuare le prestazioni secondo le prescrizioni sull’assicurazione obbligatoria ed essere organizzati, finanziati e amministrati secondo la presente legge.
+<sup>2</sup> Gli istituti di previdenza registrati devono rivestire la forma della fondazione o essere istituzioni di diritto pubblico dotate di personalità giuridica.[^138] Devono effettuare le prestazioni secondo le prescrizioni sull’assicurazione obbligatoria ed essere organizzati, finanziati e amministrati secondo la presente legge.
 
 <sup>3</sup>
 
 Un istituto di previdenza è radiato dal registro se:
 
 - a. non soddisfa più le condizioni legali per la registrazione e non provvede agli adeguamenti necessari entro il termine impartito dall’autorità di vigilanza;
-- b. rinuncia alla registrazione.[^131]
+- b. rinuncia alla registrazione.[^139]
 
-<sup>4</sup> Gli istituti di previdenza registrati e i terzi coinvolti nella previdenza professionale da essi attuata sono autorizzati a utilizzare sistematicamente, per adempiere i loro compiti legali, il numero d’assicurato dell’AVS conformemente alle disposizioni della LAVS[^132].[^133]
+<sup>4</sup> Gli istituti di previdenza registrati e i terzi coinvolti nella previdenza professionale da essi attuata sono autorizzati a utilizzare sistematicamente, per adempiere i loro compiti legali, il numero AVS[^140] conformemente alle disposizioni della LAVS[^141].[^142]
 
-###### Art. 49[^134] Libertà operativa
+###### Art. 49[^143] Libertà operativa
 
 <sup>1</sup> Nell’ambito della presente legge, gli istituti di previdenza possono strutturare liberamente le prestazioni, il finanziamento di queste e l’organizzazione. Possono prevedere nel regolamento che le prestazioni superiori ai minimi legali siano versate solo fino all’età del pensionamento.
 
 <sup>2</sup>
 
-Se un istituto di previdenza concede prestazioni superiori a quelle minime, alla previdenza più estesa si applicano soltanto le prescrizioni concernenti:[^135]
+Se un istituto di previdenza concede prestazioni superiori a quelle minime, alla previdenza più estesa si applicano soltanto le prescrizioni concernenti:[^144]
 
-- 1.[^136] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*);
-- 2. gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13*a* cpv. 8[^137]);
+- 1.[^145] la definizione e i principi della previdenza professionale e del salario o reddito assicurabile (art. 1, 33*a* e 33*b*);
+- 2. gli acquisti supplementari per il prelievo anticipato della prestazione di vecchiaia (art. 13*a* cpv. 8[^146]);
 - 3. i beneficiari di prestazioni per i superstiti (art. 20*a*);
-- 3*a*.[^138] l’adeguamento della rendita d’invalidità dopo il conguaglio della previdenza professionale (art. 24 cpv. 5);
-- 3b.[^139] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’AI (art. 26*a*);
+- 3*a*.[^147] l’adeguamento della rendita d’invalidità dopo il conguaglio della previdenza professionale (art. 24 cpv. 5);
+- 3b.[^148] la proroga provvisoria del rapporto di assicurazione e il mantenimento del diritto alle prestazioni in caso di riduzione o soppressione della rendita dell’AI (art. 26*a*);
 - 4. la restituzione delle prestazioni ricevute indebitamente (art. 35*a*);
-- 5.[^140] l’adeguamento all’evoluzione dei prezzi (art. 36 cpv. 2–4);
-- 5*a*.<sup>[^141]</sup> il consenso alla liquidazione in capitale (art. 37*a*);
+- 5.[^149] l’adeguamento all’evoluzione dei prezzi (art. 36 cpv. 2–4);
+- 5*a*.<sup>[^150]</sup> il consenso alla liquidazione in capitale (art. 37*a*);
+- 5*b*.<sup>[^151]</sup> le misure in caso d’inosservanza dell’obbligo di mantenimento (art. 40);
 - 6. la prescrizione dei diritti e la conservazione di documenti (art. 41);
-- 6*a*.[^142] la cessazione dell’assicurazione obbligatoria dopo i 58 anni (art. 47*a*);
-- 6*b*.[^143] l’utilizzazione sistematica del numero d’assicurato dell’AVS (art. 48 cpv. 4);
-- 7.[^144] l’amministrazione paritetica e i compiti dell’organo supremo dell’istituto di previdenza (art. 51 e 51*a*);
+- 6*a*.[^152] la cessazione dell’assicurazione obbligatoria dopo i 58 anni (art. 47*a*);
+- 6*b*.[^153] l’utilizzazione sistematica del numero AVS (art. 48 cpv. 4);
+- 7.[^154] l’amministrazione paritetica e i compiti dell’organo supremo dell’istituto di previdenza (art. 51 e 51*a*);
 - 8. la responsabilità (art. 52);
-- 9.[^145] l’abilitazione e i compiti degli organi di controllo (art. 52*a*–52*e*);
-- 10.[^146] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*) [^147];
+- 9.[^155] l’abilitazione e i compiti degli organi di controllo (art. 52*a*–52*e*);
+- 10.[^156] l’integrità e la lealtà dei responsabili, i negozi giuridici con persone vicine e i conflitti d’interesse (art. 51*b*, 51*c* e 53*a*) [^157];
 - 11. la liquidazione parziale o totale (art. 53*b*–53*d*);
-- 12.[^148] lo scioglimento dei contratti (art. 53*e* e 53*f*);
+- 12.[^158] lo scioglimento dei contratti (art. 53*e* e 53*f*);
 - 13. il fondo di garanzia (art. 56 cpv. 1 lett. c e cpv. 2–5, 56*a*, 57 e 59);
-- 14.[^149] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*);
-- 15.[^150] ...
-- 16.[^151] la sicurezza finanziaria (art. 65, 65*c*, 65*d* cpv. 1, 2 e 3 lett. a, secondo periodo, e b, 65*e*, 66 cpv. 4, 67 e 72*a*–72*g*);
+- 14.[^159] la vigilanza e l’alta vigilanza (art. 61–62*a* e 64–64*c*);
+- 15.[^160] ...
+- 16.[^161] la sicurezza finanziaria (art. 65, 65*c*, 65*d* cpv. 1, 2 e 3 lett. a, secondo periodo, e b, 65*e*, 66 cpv. 4, 67 e 72*a*–72*g*);
 - 17. la trasparenza (art. 65*a*);
 - 18. le riserve (art. 65*b*);
 - 19. i contratti assicurativi tra istituti di previdenza e istituti d’assicurazione (art. 68 cpv. 3 e 4);
@@ -682,8 +721,8 @@ Se un istituto di previdenza concede prestazioni superiori a quelle minime, alla
 - 23. le disposizioni penali (art. 75–79);
 - 24. il riscatto (art. 79*b*);
 - 25. il salario assicurabile e il reddito assicurabile (art. 79*c*);
-- [tab] 25*a*.[^152] il trattamento dei dati per assegnare o verificare il numero d’assicurato dell’AVS (art. 85*a* lett. f);
-- [tab] 25*b*.[^153] la comunicazione dei dati per assegnare o verificare il numero d’assicurato dell’AVS (art. 86*a* cpv. 2 lett. b<sup>bis</sup>);
+- [tab] 25*a*.[^162] il trattamento dei dati per assegnare o verificare il numero AVS (art. 85*a* lett. f);
+- [tab] 25*b*.[^163] la comunicazione dei dati per assegnare o verificare il numero AVS (art. 86*a* cpv. 2 lett. b<sup>bis</sup>);
 - 26. l’informazione degli assicurati (art. 86*b*).
 
 ###### Art. 50 Disposizioni regolamentari
@@ -698,13 +737,13 @@ Gli istituti di previdenza emanano disposizioni su:
 - d. il controllo;
 - e. il rapporto con i datori di lavoro, gli assicurati e gli aventi diritto.
 
-<sup>2</sup> Tali disposizioni possono essere contenute nell’atto di fondazione, negli statuti o nel regolamento. Se si tratta di un istituto di diritto pubblico, le disposizioni sulle prestazioni o quelle sul finanziamento possono essere emanate dall’ente di diritto pubblico interessato.[^154]
+<sup>2</sup> Tali disposizioni possono essere contenute nell’atto di fondazione, negli statuti o nel regolamento. Se si tratta di un istituto di diritto pubblico, le disposizioni sulle prestazioni o quelle sul finanziamento possono essere emanate dall’ente di diritto pubblico interessato.[^164]
 
 <sup>3</sup> Le prescrizioni della presente legge sono poziori alle disposizioni emanate dall’istituto di previdenza. Tuttavia, se l’istituto di previdenza poteva presumere in buona fede che una sua disposizione regolamentare fosse conforme alla legge, quest’ultima non è applicabile retroattivamente.
 
 ###### Art. 51 Amministrazione paritetica
 
-<sup>1</sup> I lavoratori e i datori di lavoro hanno il diritto di designare lo stesso numero di rappresentanti nell’organo supremo dell’istituto di previdenza.[^155]
+<sup>1</sup> I lavoratori e i datori di lavoro hanno il diritto di designare lo stesso numero di rappresentanti nell’organo supremo dell’istituto di previdenza.[^165]
 
 <sup>2</sup>
 
@@ -715,15 +754,15 @@ L’istituto di previdenza deve garantire il buon funzionamento dell’amministr
 - c. l’amministrazione paritetica del patrimonio;
 - d. la procedura in caso di parità di voti.
 
-<sup>3</sup> Gli assicurati designano i loro rappresentanti direttamente o mediante delegati. Se la struttura dell’istituto di previdenza, in particolare in caso di fondazioni collettive, non lo consente, l’autorità di vigilanza può ammettere altre forme di rappresentanza. La presidenza dell’organo paritetico è assunta a turno da un rappresentante dei lavoratori e dei datori di lavoro. L’organo paritetico può tuttavia disciplinare diversamente l’attribuzione della presidenza.[^156]
+<sup>3</sup> Gli assicurati designano i loro rappresentanti direttamente o mediante delegati. Se la struttura dell’istituto di previdenza, in particolare in caso di fondazioni collettive, non lo consente, l’autorità di vigilanza può ammettere altre forme di rappresentanza. La presidenza dell’organo paritetico è assunta a turno da un rappresentante dei lavoratori e dei datori di lavoro. L’organo paritetico può tuttavia disciplinare diversamente l’attribuzione della presidenza.[^166]
 
 <sup>4</sup> Se la procedura applicabile in caso di parità di voti non è ancora disciplinata, la decisione spetta a un arbitro neutrale, designato di comune intesa. Mancando l’intesa, l’arbitro è designato dall’autorità di vigilanza.
 
-<sup>5</sup> ...[^157]
+<sup>5</sup> ...[^167]
 
-<sup>6</sup> e <sup>7</sup> ...[^158]
+<sup>6</sup> e <sup>7</sup> ...[^168]
 
-###### Art. 51a[^159] Compiti dell’organo supremo dell’istituto di previdenza
+###### Art. 51a[^169] Compiti dell’organo supremo dell’istituto di previdenza
 
 <sup>1</sup> L’organo supremo dell’istituto di previdenza ne assume la direzione generale, provvede all’adempimento dei suoi compiti legali e ne stabilisce gli obiettivi e principi strategici, nonché i mezzi necessari alla loro realizzazione. Definisce l’organizzazione dell’istituto di previdenza, provvede alla sua stabilità finanziaria e ne sorveglia la gestione.
 
@@ -752,17 +791,17 @@ Adempie i compiti intrasmissibili e inalienabili seguenti:
 
 <sup>4</sup> Stabilisce un’indennità adeguata per la partecipazione dei suoi membri a sedute e corsi di formazione.
 
-<sup>5</sup> Negli istituti di previdenza che rivestono la forma della società cooperativa i compiti di cui ai capoversi 1–4 possono essere assunti dall’amministrazione, purché non si tratti di poteri intrasmissibili dell’assemblea generale secondo l’articolo 879 CO[^160].
+<sup>5</sup> Negli istituti di previdenza che rivestono la forma della società cooperativa i compiti di cui ai capoversi 1–4 possono essere assunti dall’amministrazione, purché non si tratti di poteri intrasmissibili dell’assemblea generale secondo l’articolo 879 CO[^170].
 
 <sup>6</sup> È fatto salvo l’articolo 50 capoverso 2, secondo periodo.
 
-###### Art. 51b[^161] Integrità e lealtà dei responsabili
+###### Art. 51b[^171] Integrità e lealtà dei responsabili
 
 <sup>1</sup> Le persone incaricate della gestione o amministrazione di un istituto di previdenza o dell’amministrazione del suo patrimonio devono godere di una buona reputazione e garantire un’attività irreprensibile.
 
-<sup>2</sup> Sono soggette al dovere fiduciario della diligenza e tenute a svolgere la loro attività nell’interesse degli assicurati dell’istituto di previdenza. A questo scopo provvedono affinché non sorgano conflitti d’interesse a causa della loro situazione personale e professionale[^162].
+<sup>2</sup> Sono soggette al dovere fiduciario della diligenza e tenute a svolgere la loro attività nell’interesse degli assicurati dell’istituto di previdenza. A questo scopo provvedono affinché non sorgano conflitti d’interesse a causa della loro situazione personale e professionale[^172].
 
-###### Art. 51c[^163] Negozi giuridici con persone vicine
+###### Art. 51c[^173] Negozi giuridici con persone vicine
 
 <sup>1</sup> I negozi giuridici degli istituti di previdenza devono essere conclusi alle usuali condizioni di mercato.
 
@@ -772,27 +811,27 @@ Adempie i compiti intrasmissibili e inalienabili seguenti:
 
 <sup>4</sup> Nel rapporto annuale devono essere indicati il nome e la funzione dei periti, consulenti in investimenti e gestori di investimenti che collaborano con l’istituto di previdenza.
 
-###### Art. 52[^164] Responsabilità
+###### Art. 52[^174] Responsabilità
 
-<sup>1</sup> Le persone incaricate dell’amministrazione o della gestione dell’istituto di previdenza nonché i periti in materia di previdenza professionale rispondono del danno che essi gli arrecano intenzionalmente o per negligenza.[^165]
+<sup>1</sup> Le persone incaricate dell’amministrazione o della gestione dell’istituto di previdenza nonché i periti in materia di previdenza professionale rispondono del danno che essi gli arrecano intenzionalmente o per negligenza.[^175]
 
-<sup>2</sup> Il diritto al risarcimento del danno si prescrive in cinque anni dal giorno in cui la persona lesa ha avuto conoscenza del danno e della persona tenuta a risarcirlo, ma in ogni caso in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.[^166]
+<sup>2</sup> Il diritto al risarcimento del danno si prescrive in cinque anni dal giorno in cui la persona lesa ha avuto conoscenza del danno e della persona tenuta a risarcirlo, ma in ogni caso in dieci anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.[^176]
 
 <sup>3</sup> Qualsiasi organo di un istituto di previdenza tenuto a risarcire un danno deve informare gli altri organi tenuti a esercitare il regresso. Il termine di prescrizione di cinque anni per l’esercizio del diritto di regresso secondo il presente capoverso decorre dal momento in cui il danno è risarcito.
 
-<sup>4</sup> Per la responsabilità dell’ufficio di revisione si applica per analogia l’articolo 755 CO[^167].[^168]
+<sup>4</sup> Per la responsabilità dell’ufficio di revisione si applica per analogia l’articolo 755 CO[^177].[^178]
 
-###### Art. 52a[^169] Verifica
+###### Art. 52a[^179] Verifica
 
 <sup>1</sup> Per la verifica l’istituto di previdenza designa un ufficio di revisione e un perito in materia di previdenza professionale.
 
 <sup>2</sup> L’organo supremo dell’istituto di previdenza trasmette il rapporto dell’ufficio di revisione all’autorità di vigilanza e al perito in materia di previdenza professionale e lo tiene a disposizione degli assicurati.
 
-###### Art. 52b[^170] Abilitazione di uffici di revisione per la previdenza professionale
+###### Art. 52b[^180] Abilitazione di uffici di revisione per la previdenza professionale
 
-Possono esercitare la funzione di ufficio di revisione le persone fisiche e le imprese di revisione abilitate dall’Autorità federale di sorveglianza dei revisori a esercitare quale perito revisore conformemente alla legge del 16 dicembre 2005[^171] sui revisori.
+Possono esercitare la funzione di ufficio di revisione le persone fisiche e le imprese di revisione abilitate dall’Autorità federale di sorveglianza dei revisori a esercitare quale perito revisore conformemente alla legge del 16 dicembre 2005[^181] sui revisori.
 
-###### Art. 52c[^172] Compiti dell’ufficio di revisione
+###### Art. 52c[^182] Compiti dell’ufficio di revisione
 
 <sup>1</sup>
 
@@ -800,7 +839,7 @@ L’ufficio di revisione verifica se:
 
 - a. il conto annuale e i conti di vecchiaia sono conformi alle prescrizioni legali;
 - b. l’organizzazione, la gestione e l’investimento patrimoniale sono conformi alle disposizioni legali e regolamentari;
-- c. sono stati presi i necessari provvedimenti per garantire la lealtà nell’amministrazione del patrimonio e il rispetto dei doveri di lealtà è controllato in misura sufficiente dall’organo supremo[^173];
+- c. sono stati presi i necessari provvedimenti per garantire la lealtà nell’amministrazione del patrimonio e il rispetto dei doveri di lealtà è controllato in misura sufficiente dall’organo supremo[^183];
 - d. i fondi liberi o le partecipazioni alle eccedenze risultanti da contratti d’assicurazione sono stati impiegati conformemente alle disposizioni legali e regolamentari;
 - e. in caso di copertura insufficiente l’istituto di previdenza ha preso le misure necessarie al ripristino della copertura integrale;
 - f. le indicazioni e le notifiche richieste dalla legge sono state trasmesse all’autorità di vigilanza;
@@ -810,7 +849,7 @@ L’ufficio di revisione verifica se:
 
 <sup>3</sup> Se necessario, l’ufficio di revisione commenta i risultati della verifica all’attenzione dell’organo supremo dell’istituto di previdenza.
 
-###### Art. 52d[^174] Abilitazione dei periti in materia di previdenza professionale
+###### Art. 52d[^184] Abilitazione dei periti in materia di previdenza professionale
 
 <sup>1</sup> I periti in materia di previdenza professionale devono essere abilitati dalla Commissione di alta vigilanza.
 
@@ -824,7 +863,7 @@ Per ottenere l’abilitazione i periti devono:
 
 <sup>3</sup> La Commissione di alta vigilanza può precisare i requisiti per l’abilitazione.
 
-###### Art. 52e[^175] Compiti del perito in materia di previdenza professionale[^176]
+###### Art. 52e[^185] Compiti del perito in materia di previdenza professionale[^186]
 
 <sup>1</sup>
 
@@ -842,16 +881,16 @@ Il perito sottopone all’organo supremo dell’istituto di previdenza raccomand
 
 <sup>3</sup> Se l’organo supremo non si attiene alle sue raccomandazioni e la sicurezza dell’istituto di previdenza ne sembra minacciata, il perito in materia di previdenza professionale ne informa l’autorità di vigilanza.
 
-###### Art. 53[^177]
+###### Art. 53[^187]
 
-###### Art. 53a[^178] Disposizioni d’esecuzione
+###### Art. 53a[^188] Disposizioni d’esecuzione
 
 Il Consiglio federale emana disposizioni:
 
-- a. sulla liceità degli affari trattati per conto proprio da persone incaricate dell’amministrazione del patrimonio[^179];
+- a. sulla liceità degli affari trattati per conto proprio da persone incaricate dell’amministrazione del patrimonio[^189];
 - b. sulla liceità e l’obbligo di dichiarazione di vantaggi patrimoniali acquisiti nel contesto dell’attività svolta per l’istituto di previdenza.
 
-###### Art. 53b[^180] Liquidazione parziale
+###### Art. 53b[^190] Liquidazione parziale
 
 <sup>1</sup>
 
@@ -863,17 +902,17 @@ Gli istituti di previdenza disciplinano nei loro regolamenti le condizioni e la 
 
 <sup>2</sup> Le prescrizioni regolamentari concernenti le condizioni e la procedura per la liquidazione parziale devono essere approvate dall’autorità di vigilanza.
 
-###### Art. 53c[^181] Liquidazione totale
+###### Art. 53c[^191] Liquidazione totale
 
 In caso di scioglimento dell’istituto di previdenza (liquidazione totale), l’autorità di vigilanza decide se le condizioni e la procedura sono adempiute e approva il piano di ripartizione.
 
-###### Art. 53d[^182] Procedura in caso di liquidazione parziale o totale
+###### Art. 53d[^192] Procedura in caso di liquidazione parziale o totale
 
 <sup>1</sup> La liquidazione parziale o totale dell’istituto di previdenza ha luogo tenendo conto del principio della parità di trattamento e secondo i principi tecnici riconosciuti. Il Consiglio federale definisce questi principi.
 
 <sup>2</sup> I fondi liberi devono essere calcolati in funzione del patrimonio valutato secondo il valore di realizzo.
 
-<sup>3</sup> Gli istituti di previdenza possono dedurre proporzionalmente i disavanzi tecnici, sempre che non ne risulti una riduzione dell’avere di vecchiaia (art. 15).[^183]
+<sup>3</sup> Gli istituti di previdenza possono dedurre proporzionalmente i disavanzi tecnici, sempre che non ne risulti una riduzione dell’avere di vecchiaia (art. 15).[^193]
 
 <sup>4</sup>
 
@@ -886,11 +925,11 @@ L’organo paritetico designato o l’organo competente stabilisce nell’ambito
 
 <sup>5</sup> L’istituto di previdenza informa tempestivamente e in modo esaustivo gli assicurati e i beneficiari di rendite in merito alla liquidazione parziale o totale. Deve in particolare concedere loro il diritto di consultare i piani di ripartizione.
 
-<sup>6</sup> Gli assicurati e i beneficiari di rendite hanno il diritto di far verificare dalla competente autorità di vigilanza le condizioni, la procedura e i piani di ripartizione e di esigere una decisione in merito. Un ricorso contro la decisione dell’autorità di vigilanza ha effetto sospensivo soltanto se lo decide il presidente della competente corte del Tribunale amministrativo federale o il giudice dell’istruzione, d’ufficio o su richiesta del ricorrente. In assenza dell’effetto sospensivo, la decisione del Tribunale amministrativo federale ha effetto soltanto a vantaggio o a scapito del ricorrente.[^184]
+<sup>6</sup> Gli assicurati e i beneficiari di rendite hanno il diritto di far verificare dalla competente autorità di vigilanza le condizioni, la procedura e i piani di ripartizione e di esigere una decisione in merito. Un ricorso contro la decisione dell’autorità di vigilanza ha effetto sospensivo soltanto se lo decide il presidente della competente corte del Tribunale amministrativo federale o il giudice dell’istruzione, d’ufficio o su richiesta del ricorrente. In assenza dell’effetto sospensivo, la decisione del Tribunale amministrativo federale ha effetto soltanto a vantaggio o a scapito del ricorrente.[^194]
 
-###### Art. 53e[^185] Scioglimento dei contratti
+###### Art. 53e[^195] Scioglimento dei contratti
 
-<sup>1</sup> In caso di scioglimento dei contratti tra gli istituti di assicurazione e gli istituti di previdenza che soggiacciono alla LFLP[^186] vi è il diritto alla riserva matematica.
+<sup>1</sup> In caso di scioglimento dei contratti tra gli istituti di assicurazione e gli istituti di previdenza che soggiacciono alla LFLP[^196] vi è il diritto alla riserva matematica.
 
 <sup>2</sup> Il diritto di cui all’articolo 1 è aumentato di una partecipazione proporzionale alle eccedenze ed è diminuito dei costi di riscatto. L’istituto di assicurazione deve presentare all’istituto di previdenza un conteggio dettagliato e comprensibile.
 
@@ -898,7 +937,7 @@ L’organo paritetico designato o l’organo competente stabilisce nell’ambito
 
 <sup>4</sup> Se il datore di lavoro scioglie il contratto d’affiliazione con il suo istituto di previdenza, il vecchio e il nuovo istituto di previdenza devono accordarsi sul mantenimento dei beneficiari di rendite nell’attuale istituto di previdenza o sul loro trasferimento presso il nuovo istituto di previdenza, per quanto il contratto d’affiliazione non preveda altrimenti. Se il contratto non prevede altrimenti o se non si giunge a un accordo tra il vecchio e il nuovo istituto di previdenza, i beneficiari di rendite rimangono affiliati all’istituto attuale.
 
-<sup>4bis</sup> Se il contratto di affiliazione prevede che in caso di suo scioglimento i beneficiari di rendite lascino l’attuale istituto di previdenza, il datore di lavoro può disdire il contratto soltanto se un nuovo istituto di previdenza ha confermato per scritto che riprende i beneficiari di rendite alle stesse condizioni.[^187]
+<sup>4bis</sup> Se il contratto di affiliazione prevede che in caso di suo scioglimento i beneficiari di rendite lascino l’attuale istituto di previdenza, il datore di lavoro può disdire il contratto soltanto se un nuovo istituto di previdenza ha confermato per scritto che riprende i beneficiari di rendite alle stesse condizioni.[^197]
 
 <sup>5</sup> Se l’istituto di previdenza scioglie il contratto d’affiliazione con il datore di lavoro, il vecchio e il nuovo istituto di previdenza devono accordarsi sul mantenimento dei beneficiari di rendite nell’attuale istituto di previdenza o sul loro trasferimento presso il nuovo istituto di previdenza. Se non si giunge a un accordo, i beneficiari di rendite rimangono affiliati all’istituto attuale.
 
@@ -908,7 +947,7 @@ L’organo paritetico designato o l’organo competente stabilisce nell’ambito
 
 <sup>8</sup> Il Consiglio federale disciplina i particolari, segnatamente le esigenze in materia di giustificazione dei costi e il calcolo della riserva matematica.
 
-###### Art. 53f[^188] Diritto legale di disdetta
+###### Art. 53f[^198] Diritto legale di disdetta
 
 <sup>1</sup> Le modifiche sostanziali apportate dall’istituto di previdenza o dall’impresa di assicurazione a un contratto di affiliazione o di assicurazione devono essere annunciate per scritto all’altra parte contraente almeno sei mesi prima che entrano in vigore.
 
@@ -927,11 +966,11 @@ Sono modifiche sostanziali di un contratto di affiliazione o di assicurazione ai
 
 <sup>5</sup> Le modifiche di cui al capoverso 4 non sono considerate essenziali se sono conseguenti alla modifica di una base giuridica.
 
-## Titolo secondo:[^189] Fondazioni d’investimento
+## Titolo secondo:[^199] Fondazioni d’investimento
 
 ###### Art. 53g Scopo e diritto applicabile
 
-<sup>1</sup> Per investire e amministrare in comune fondi di previdenza possono essere costituite fondazioni ai sensi degli articoli 80–89*a* CC[^190].[^191]
+<sup>1</sup> Per investire e amministrare in comune fondi di previdenza possono essere costituite fondazioni ai sensi degli articoli 80–89*a* CC[^200].[^201]
 
 <sup>2</sup> Le fondazioni d’investimento sono istituti dediti alla previdenza professionale. Esse sono soggette alla presente legge. Nella misura in cui la presente legge e le sue ordinanze d’esecuzione non prevedono disposizioni applicabili alle fondazioni d’investimento, si applicano sussidiariamente le disposizioni generali del diritto in materia di fondazioni.
 
@@ -947,7 +986,7 @@ Sono modifiche sostanziali di un contratto di affiliazione o di assicurazione ai
 
 <sup>1</sup> Il patrimonio complessivo della fondazione d’investimento comprende il patrimonio di base e il patrimonio d’investimento. L’assemblea degli investitori emana disposizioni sull’investimento di questi patrimoni. Gli statuti possono disporre che questa facoltà venga esercitata dal consiglio di fondazione.
 
-<sup>2</sup> Il patrimonio d’investimento è composto dai mezzi versati dagli investitori a scopo d’investimento patrimoniale collettivo. Tale patrimonio costituisce un gruppo d’investimento o è strutturato in più gruppi d’investimento. I gruppi d’investimento sono contabilizzati separatamente e sono economicamente indipendenti gli uni dagli altri[^192].
+<sup>2</sup> Il patrimonio d’investimento è composto dai mezzi versati dagli investitori a scopo d’investimento patrimoniale collettivo. Tale patrimonio costituisce un gruppo d’investimento o è strutturato in più gruppi d’investimento. I gruppi d’investimento sono contabilizzati separatamente e sono economicamente indipendenti gli uni dagli altri[^202].
 
 <sup>3</sup> Un gruppo d’investimento è costituito di diritti uguali e senza valore nominale appartenenti a uno o più investitori.
 
@@ -975,11 +1014,11 @@ Il Consiglio federale emana disposizioni relative:
 
 - a. alla cerchia degli investitori;
 - b. all’alimentazione e all’impiego del patrimonio di base;
-- c. alla costituzione, all’organizzazione e allo scioglimento[^193];
+- c. alla costituzione, all’organizzazione e allo scioglimento[^203];
 - d. agli investimenti, alla contabilità, al rendiconto e alla revisione;
 - e. ai diritti degli investitori.
 
-## Titolo terzo:[^194] Fondo di garanzia e istituto collettore
+## Titolo terzo:[^204] Fondo di garanzia e istituto collettore
 
 ### Capitolo 1: Titolari
 
@@ -996,7 +1035,7 @@ Il Consiglio federale incarica tali fondazioni:
 
 <sup>3</sup> Se una fondazione non può essere costituita per il tramite delle organizzazioni mantello, la costituzione è curata dal Consiglio federale.
 
-<sup>4</sup> Le fondazioni sono autorità nel senso dell’articolo 1 capoverso 2 lettera e della legge federale del 20 dicembre 1968[^195] sulla procedura amministrativa.
+<sup>4</sup> Le fondazioni sono autorità nel senso dell’articolo 1 capoverso 2 lettera e della legge federale del 20 dicembre 1968[^205] sulla procedura amministrativa.
 
 ###### Art. 55 Consigli di fondazione
 
@@ -1010,24 +1049,24 @@ Il Consiglio federale incarica tali fondazioni:
 
 ### Capitolo 2: Fondo di garanzia
 
-###### Art. 56[^196] Compiti
+###### Art. 56[^206] Compiti
 
 <sup>1</sup>
 
 Il fondo di garanzia:
 
 - a. versa sovvenzioni agli istituti di previdenza la cui struttura d’età sia sfavorevole;
-- b.[^197] garantisce le prestazioni legali degli istituti di previdenza divenuti insolvibili o liquidati trattandosi di averi dimenticati;
-- c. garantisce le prestazioni regolamentari più estese degli istituti di previdenza divenuti insolvibili, in quanto queste prestazioni si fondino su relazioni previdenziali per le quali è applicabile la LFLP[^198];
-- d.[^199] indennizza l’istituto collettore per le spese della sua attività giusta gli articoli 11 capoverso 3<sup>bis</sup> e 60 capoverso 2 della presente legge, nonché 4 capoverso 2 LFLP e che non possono essere addossate a chi le ha causate;
+- b.[^207] garantisce le prestazioni legali degli istituti di previdenza divenuti insolvibili o liquidati trattandosi di averi dimenticati;
+- c. garantisce le prestazioni regolamentari più estese degli istituti di previdenza divenuti insolvibili, in quanto queste prestazioni si fondino su relazioni previdenziali per le quali è applicabile la LFLP[^208];
+- d.[^209] indennizza l’istituto collettore per le spese della sua attività giusta gli articoli 11 capoverso 3<sup>bis</sup> e 60 capoverso 2 della presente legge, nonché 4 capoverso 2 LFLP e che non possono essere addossate a chi le ha causate;
 - e. copre, in caso di liquidazione totale o parziale durante i cinque anni che seguono l’entrata in vigore della LFLP, l’ammanco di capitale di copertura risultante dall’applicazione di tale legge;
-- f.[^200] funge da Ufficio centrale del 2° pilastro per il coordinamento, la trasmissione e la conservazione dei dati conformemente agli articoli 24*a*–24*f* LFLP;
-- g.[^201] assume, per l’applicazione dell’articolo 89*a*, il compito di organismo di collegamento con gli Stati membri della Comunità europea[^202] o dell’Associazione europea di libero scambio. Il Consiglio federale emana le disposizioni d’esecuzione;
-- h.[^203] indennizza la cassa di compensazione dell’AVS per le spese che le derivano dal suo operato secondo l’articolo 11 e che non possono essere riversate su chi le ha causate.
+- f.[^210] funge da Ufficio centrale del 2° pilastro per il coordinamento, la trasmissione e la conservazione dei dati conformemente agli articoli 24*a*–24*f* LFLP;
+- g.[^211] assume, per l’applicazione dell’articolo 89*a*, il compito di organismo di collegamento con gli Stati membri della Comunità europea[^212] o dell’Associazione europea di libero scambio. Il Consiglio federale emana le disposizioni d’esecuzione;
+- h.[^213] indennizza la cassa di compensazione dell’AVS per le spese che le derivano dal suo operato secondo l’articolo 11 e che non possono essere riversate su chi le ha causate.
 
-<sup>2</sup> Le garanzie di cui al capoverso 1 lettera c comprendono al massimo le prestazioni calcolate sulla base di un salario determinante secondo la LAVS[^204], pari a una volta e mezza l’importo limite superiore giusta l’articolo 8 capoverso 1 della presente legge.[^205]
+<sup>2</sup> Le garanzie di cui al capoverso 1 lettera c comprendono al massimo le prestazioni calcolate sulla base di un salario determinante secondo la LAVS[^214], pari a una volta e mezza l’importo limite superiore giusta l’articolo 8 capoverso 1 della presente legge.[^215]
 
-<sup>3</sup> Se più datori di lavoro che non hanno fra loro strette relazioni economiche o finanziarie o più associazioni sono affiliati al medesimo istituto di previdenza, la cassa pensioni insolvibile di ciascun datore di lavoro o di ciascuna associazione è in linea di massima parificata agli istituti di previdenza insolvibili. L’insolvibilità delle casse pensioni affiliate è valutata singolarmente. Il Consiglio federale disciplina i dettagli.[^206]
+<sup>3</sup> Se più datori di lavoro che non hanno fra loro strette relazioni economiche o finanziarie o più associazioni sono affiliati al medesimo istituto di previdenza, la cassa pensioni insolvibile di ciascun datore di lavoro o di ciascuna associazione è in linea di massima parificata agli istituti di previdenza insolvibili. L’insolvibilità delle casse pensioni affiliate è valutata singolarmente. Il Consiglio federale disciplina i dettagli.[^216]
 
 <sup>4</sup> Il Consiglio federale disciplina i presupposti per le prestazioni.
 
@@ -1035,17 +1074,17 @@ Il fondo di garanzia:
 
 <sup>6</sup> Il fondo di garanzia tiene una contabilità separata per ciascun compito.
 
-###### Art. 56a[^207] Regresso e rimborso
+###### Art. 56a[^217] Regresso e rimborso
 
-<sup>1</sup> Nei confronti delle persone a cui è imputabile l’insolvibilità dell’istituto di previdenza o della cassa pensioni affiliata, il fondo di garanzia può subentrare nelle pretese dell’istituto di previdenza fino a concorrenza delle prestazioni garantite.[^208]
+<sup>1</sup> Nei confronti delle persone a cui è imputabile l’insolvibilità dell’istituto di previdenza o della cassa pensioni affiliata, il fondo di garanzia può subentrare nelle pretese dell’istituto di previdenza fino a concorrenza delle prestazioni garantite.[^218]
 
 <sup>2</sup> Le prestazioni ottenute illecitamente devono essere rimborsate al fondo di garanzia.
 
 <sup>3</sup> Il diritto al rimborso di cui al capoverso 2 si prescrive in un anno a decorrere dal giorno in cui il fondo di garanzia ne ha avuto conoscenza, ma al più tardi nel termine di cinque anni dal pagamento della prestazione. Se il diritto al rimborso deriva da un reato per il quale il diritto penale stabilisce una prescrizione più lunga, si applica quest’ultima.
 
-###### Art. 57[^209] Affiliazione al fondo di garanzia
+###### Art. 57[^219] Affiliazione al fondo di garanzia
 
-Gli istituti di previdenza che sottostanno alla LFLP[^210] sono affiliati al fondo di garanzia.
+Gli istituti di previdenza che sottostanno alla LFLP[^220] sono affiliati al fondo di garanzia.
 
 ###### Art. 58 Sovvenzioni in caso di sfavorevole struttura d’età
 
@@ -1064,19 +1103,19 @@ Per il calcolo delle sovvenzioni, è tenuto conto degli indipendenti soltanto se
 - a. nell’anno successivo all’entrata in vigore della legge o all’assunzione dell’attività lucrativa indipendente;
 - b. immediatamente dopo essere stati sottoposti per almeno sei mesi all’assicurazione obbligatoria.
 
-###### Art. 59[^211] Finanziamento
+###### Art. 59[^221] Finanziamento
 
 <sup>1</sup> Il fondo di garanzia è finanziato dagli istituti di previdenza ad esso affiliati.
 
 <sup>2</sup> IL Consiglio federale disciplina i dettagli.
 
-<sup>3</sup> Il Consiglio federale disciplina il finanziamento dei compiti assunti dal fondo di garanzia conformemente all’articolo 56 capoverso 1 lettera f.[^212]
+<sup>3</sup> Il Consiglio federale disciplina il finanziamento dei compiti assunti dal fondo di garanzia conformemente all’articolo 56 capoverso 1 lettera f.[^222]
 
-<sup>4</sup> In caso di mancanza di liquidità per finanziare le prestazioni d’insolvibilità ai sensi dell’articolo 56 capoverso 1 lettere b, c e d, la Confederazione può concedere al fondo di garanzia prestiti alle condizioni di mercato. La concessione di tali prestiti può essere vincolata a condizioni.[^213]
+<sup>4</sup> In caso di mancanza di liquidità per finanziare le prestazioni d’insolvibilità ai sensi dell’articolo 56 capoverso 1 lettere b, c e d, la Confederazione può concedere al fondo di garanzia prestiti alle condizioni di mercato. La concessione di tali prestiti può essere vincolata a condizioni.[^223]
 
 ### Capitolo 3: Istituto collettore
 
-###### Art. 60 Compiti[^214]
+###### Art. 60 Compiti[^224]
 
 <sup>1</sup> L’istituto collettore è un istituto di previdenza.
 
@@ -1088,20 +1127,20 @@ Esso è obbligato:
 - b. ad affiliare i datori di lavoro che ne facciano richiesta;
 - c. ad ammettere assicurati facoltativi;
 - d. a effettuare le prestazioni previste nell’articolo 12;
-- e.[^215] ad affiliare l’assicurazione contro la disoccupazione e ad attuare l’assicurazione obbligatoria per i beneficiari d’indennità giornaliere annunciati dall’assicurazione;
-- f.[^216] ad ammettere il beneficiario di un conguaglio della previdenza professionale intervenuto in seguito a un divorzio (art. 60*a*).
+- e.[^225] ad affiliare l’assicurazione contro la disoccupazione e ad attuare l’assicurazione obbligatoria per i beneficiari d’indennità giornaliere annunciati dall’assicurazione;
+- f.[^226] ad ammettere il beneficiario di un conguaglio della previdenza professionale intervenuto in seguito a un divorzio (art. 60*a*).
 
-<sup>2bis</sup> L’istituto collettore può emanare decisioni per adempiere i compiti di cui al capoverso 2 lettere a e b e all’articolo 12 capoverso 2. Tali decisioni sono parificate alle sentenze esecutive di cui all’articolo 80 della legge federale dell’11 aprile 1889[^217] sulla esecuzione e sul fallimento.[^218]
+<sup>2bis</sup> L’istituto collettore può emanare decisioni per adempiere i compiti di cui al capoverso 2 lettere a e b e all’articolo 12 capoverso 2. Tali decisioni sono parificate alle sentenze esecutive di cui all’articolo 80 della legge federale dell’11 aprile 1889[^227] sulla esecuzione e sul fallimento.[^228]
 
 <sup>3</sup> All’istituto collettore non possono essere concesse facilitazioni che falsino la concorrenza.
 
 <sup>4</sup> L’istituto collettore istituisce agenzie regionali.
 
-<sup>5</sup> L’istituto collettore gestisce conti di libero passaggio giusta l’articolo 4 capoverso 2 della LFLP[^219]. Tiene una contabilità separata per quanto concerne detta attività.[^220]
+<sup>5</sup> L’istituto collettore gestisce conti di libero passaggio giusta l’articolo 4 capoverso 2 della LFLP[^229]. Tiene una contabilità separata per quanto concerne detta attività.[^230]
 
-<sup>6</sup> L’istituto collettore non è tenuto a riprendere obblighi relativi a rendite in corso.[^221]
+<sup>6</sup> L’istituto collettore non è tenuto a riprendere obblighi relativi a rendite in corso.[^231]
 
-###### Art. 60a[^222] Prestazione d’uscita o rendita vitalizia versata in seguito al divorzio
+###### Art. 60a[^232] Prestazione d’uscita o rendita vitalizia versata in seguito al divorzio
 
 <sup>1</sup> Chi non può depositare in un istituto di previdenza la prestazione d’uscita o la rendita vitalizia assegnatagli in seguito al divorzio, può chiederne il versamento all’istituto collettore.
 
@@ -1111,7 +1150,7 @@ Esso è obbligato:
 
 <sup>4</sup> L’articolo 37 capoverso 3 si applica per analogia.
 
-###### Art. 60b[^223] Investimento temporaneo di fondi di libero passaggio presso la Tesoreria federale
+###### Art. 60b[^233] Investimento temporaneo di fondi di libero passaggio presso la Tesoreria federale
 
 <sup>1</sup> Se il suo grado di copertura nel settore del libero passaggio è inferiore al 105 per cento, l’istituto collettore può investire presso l’Amministrazione federale delle finanze (AFF) i fondi dei conti di libero passaggio da esso gestiti, fino a un importo massimo di 10 miliardi di franchi.
 
@@ -1119,35 +1158,35 @@ Esso è obbligato:
 
 <sup>3</sup> L’AFF e l’istituto collettore disciplinano i dettagli in un contratto di diritto pubblico.
 
-## Titolo quarto: Vigilanza e alta vigilanza[^224]
+## Titolo quarto: Vigilanza e alta vigilanza[^234]
 
-### Capitolo 1: Vigilanza[^225]
+### Capitolo 1: Vigilanza[^235]
 
-###### Art. 61[^226] Autorità di vigilanza[^227]
+###### Art. 61[^236] Autorità di vigilanza[^237]
 
-<sup>1</sup> I Cantoni designano l’autorità competente per la vigilanza sugli istituti di previdenza e istituti dediti alla previdenza professionale con sede sul territorio cantonale.[^228]
+<sup>1</sup> I Cantoni designano l’autorità competente per la vigilanza sugli istituti di previdenza e istituti dediti alla previdenza professionale con sede sul territorio cantonale.[^238]
 
 <sup>2</sup> I Cantoni possono costituire regioni comuni di vigilanza e designare l’autorità di vigilanza competente.
 
-<sup>3</sup> L’autorità di vigilanza è un istituto di diritto pubblico dotato di personalità giuridica. Nell’esercizio della sua attività non è vincolata a istruzioni. [^229]
+<sup>3</sup> L’autorità di vigilanza è un istituto di diritto pubblico dotato di personalità giuridica. Nell’esercizio della sua attività non è vincolata a istruzioni. [^239]
 
 ###### Art. 62 Compiti dell’autorità di vigilanza
 
 <sup>1</sup>
 
-L’autorità di vigilanza veglia affinché gli istituti di previdenza, gli uffici di revisione per la previdenza professionale, i periti in materia di previdenza professionale e gli istituti dediti alla previdenza professionale osservino le prescrizioni legali e affinché il patrimonio di previdenza sia impiegato secondo gli scopi previsti; in particolare:[^230]
+L’autorità di vigilanza veglia affinché gli istituti di previdenza, gli uffici di revisione per la previdenza professionale, i periti in materia di previdenza professionale e gli istituti dediti alla previdenza professionale osservino le prescrizioni legali e affinché il patrimonio di previdenza sia impiegato secondo gli scopi previsti; in particolare:[^240]
 
-- a.[^231] verifica se le disposizioni statutarie e regolamentari degli istituti di previdenza e degli istituti dediti alla previdenza professionale sono conformi alle prescrizioni legali;
-- b.[^232] esige dagli istituti di previdenza e dagli istituti dediti alla previdenza professionale un rapporto annuale, segnatamente sulla loro attività;
+- a.[^241] verifica se le disposizioni statutarie e regolamentari degli istituti di previdenza e degli istituti dediti alla previdenza professionale sono conformi alle prescrizioni legali;
+- b.[^242] esige dagli istituti di previdenza e dagli istituti dediti alla previdenza professionale un rapporto annuale, segnatamente sulla loro attività;
 - c. prende visione dei rapporti dell’organo di controllo e del perito in materia di previdenza professionale;
 - d. prende provvedimenti per eliminare i difetti accertati;
-- e.[^233] giudica le controversie relative al diritto dell’assicurato di essere informato conformemente agli articoli 65*a* e 86*b* capoverso 2; di norma, tale procedimento è gratuito per gli assicurati.
+- e.[^243] giudica le controversie relative al diritto dell’assicurato di essere informato conformemente agli articoli 65*a* e 86*b* capoverso 2; di norma, tale procedimento è gratuito per gli assicurati.
 
-<sup>2</sup> Trattandosi di fondazioni, essa assume anche i compiti di cui agli articoli 85−86*b*CC[^234].[^235]
+<sup>2</sup> Trattandosi di fondazioni, essa assume anche i compiti di cui agli articoli 85−86*b*CC[^244].[^245]
 
-<sup>3</sup> Il Consiglio federale può emanare disposizioni sull’approvazione di fusioni, scissioni e trasformazioni di istituti di previdenza da parte delle autorità di vigilanza, nonché sull’esercizio della vigilanza in caso di liquidazione e di liquidazione parziale.[^236]
+<sup>3</sup> Il Consiglio federale può emanare disposizioni sull’approvazione di fusioni, scissioni e trasformazioni di istituti di previdenza da parte delle autorità di vigilanza, nonché sull’esercizio della vigilanza in caso di liquidazione e di liquidazione parziale.[^246]
 
-###### Art. 62a[^237] Strumenti di vigilanza
+###### Art. 62a[^247] Strumenti di vigilanza
 
 <sup>1</sup> Nell’adempimento dei suoi compiti l’autorità di vigilanza si basa sui rapporti dei periti in materia di previdenza professionale e degli uffici di revisione.
 
@@ -1156,7 +1195,7 @@ L’autorità di vigilanza veglia affinché gli istituti di previdenza, gli uffi
 Se necessario, l’autorità di vigilanza può:
 
 - a. esigere in qualsiasi momento che l’organo supremo dell’istituto di previdenza, il perito in materia di previdenza professionale o l’ufficio di revisione le forniscano informazioni o le consegnino documenti utili alla sua attività;
-- b. nel singolo caso, impartire istruzioni all’organo supremo, all’ufficio di revisione o al perito in materia di previdenza professionale[^238];
+- b. nel singolo caso, impartire istruzioni all’organo supremo, all’ufficio di revisione o al perito in materia di previdenza professionale[^248];
 - c. ordinare perizie;
 - d. annullare decisioni dell’organo supremo dell’istituto di previdenza;
 - e. ordinare esecuzioni d’ufficio;
@@ -1167,13 +1206,13 @@ Se necessario, l’autorità di vigilanza può:
 
 <sup>3</sup> Le spese per i provvedimenti di vigilanza sono a carico dell’istituto di previdenza o dell’istituto dedito alla previdenza professionale che ne è all’origine. Le spese per le revoche di cui al capoverso 2 lettera h sono a carico dell’ufficio di revisione o del perito in materia di previdenza professionale in questione.
 
-###### Art. 63[^239]
+###### Art. 63[^249]
 
-###### Art. 63a[^240]
+###### Art. 63a[^250]
 
-### Capitolo 2: Alta vigilanza[^241]
+### Capitolo 2: Alta vigilanza[^251]
 
-###### Art. 64[^242] Alta vigilanza
+###### Art. 64[^252] Alta vigilanza
 
 <sup>1</sup> Il Consiglio federale nomina una Commissione di alta vigilanza composta da sette a nove membri. Ne designa il presidente e il vicepresidente. I membri devono essere esperti indipendenti. Le parti sociali hanno diritto a un rappresentante ciascuna. La durata del mandato è di quattro anni.
 
@@ -1181,9 +1220,9 @@ Se necessario, l’autorità di vigilanza può:
 
 <sup>3</sup> La Confederazione risponde del comportamento della Commissione di alta vigilanza e della sua segreteria soltanto se sono stati violati doveri d’ufficio essenziali e i danni non sono riconducibili a violazioni di obblighi da parte di un’autorità o di un istituto sottoposti a vigilanza secondo l’articolo 64*a*.
 
-<sup>4</sup> Per il resto si applica la legge del 14 marzo 1958[^243] sulla responsabilità.
+<sup>4</sup> Per il resto si applica la legge del 14 marzo 1958[^253] sulla responsabilità.
 
-###### Art. 64a[^244] Compiti[^245]
+###### Art. 64a[^254] Compiti[^255]
 
 <sup>1</sup>
 
@@ -1201,13 +1240,13 @@ La Commissione di alta vigilanza vigila sulle autorità di vigilanza. I suoi com
 
 <sup>3</sup> Presenta annualmente un rapporto d’attività al Consiglio federale e corrisponde con lo stesso per il tramite del Dipartimento federale dell’interno.
 
-###### Art. 64b[^246] Segreteria
+###### Art. 64b[^256] Segreteria
 
 <sup>1</sup> La Commissione dispone di una segreteria permanente aggregata amministrativamente all’Ufficio federale delle assicurazioni sociali.
 
 <sup>2</sup> La segreteria svolge i compiti che le sono attribuiti dal regolamento di organizzazione e di gestione della Commissione.
 
-###### Art. 64c[^247] Spese
+###### Art. 64c[^257] Spese
 
 <sup>1</sup>
 
@@ -1220,30 +1259,30 @@ Le spese della Commissione e della sua segreteria sono coperte da:
 
 La tassa di vigilanza annuale è riscossa:
 
-- a.[^248] presso le autorità di vigilanza, in funzione del numero di istituti di previdenza soggetti alla vigilanza nonché del numero degli assicurati attivi e del numero delle rendite versate;
-- b. presso il fondo di garanzia, l’istituto collettore e le fondazioni d’investimento, in base al patrimonio e, se del caso, al numero di patrimoni separati[^249].
+- a.[^258] presso le autorità di vigilanza, in funzione del numero di istituti di previdenza soggetti alla vigilanza nonché del numero degli assicurati attivi e del numero delle rendite versate;
+- b. presso il fondo di garanzia, l’istituto collettore e le fondazioni d’investimento, in base al patrimonio e, se del caso, al numero di patrimoni separati[^259].
 
 <sup>3</sup> Il Consiglio federale definisce i costi di vigilanza computabili e stabilisce i particolari della procedura di calcolo e la tariffa degli emolumenti.
 
-<sup>4</sup> Le autorità di vigilanza addossano agli istituti di previdenza soggetti alla loro vigilanza le tasse dovute secondo il capoverso 2 lettera a.[^250]
+<sup>4</sup> Le autorità di vigilanza addossano agli istituti di previdenza soggetti alla loro vigilanza le tasse dovute secondo il capoverso 2 lettera a.[^260]
 
 # Parte quarta: Finanziamento degli istituti di previdenza
 
-## Titolo primo: Disposizioni generali[^251]
+## Titolo primo: Disposizioni generali[^261]
 
 ###### Art. 65 Principio
 
 <sup>1</sup> Gli istituti di previdenza devono offrire in ogni tempo garanzia di potere adempiere gli impegni assunti.
 
-<sup>2</sup> Essi disciplinano il sistema contributivo e il finanziamento in modo che le prestazioni nell’ambito della presente legge possano essere effettuate quando sono esigibili. A tal proposito possono tenere conto soltanto dell’effettivo di assicurati e di beneficiari di rendite esistente (principio del bilancio in cassa chiusa). Sono fatti salvi gli articoli 72*a*–72*g*.[^252]
+<sup>2</sup> Essi disciplinano il sistema contributivo e il finanziamento in modo che le prestazioni nell’ambito della presente legge possano essere effettuate quando sono esigibili. A tal proposito possono tenere conto soltanto dell’effettivo di assicurati e di beneficiari di rendite esistente (principio del bilancio in cassa chiusa). Sono fatti salvi gli articoli 72*a*–72*g*.[^262]
 
-<sup>2bis</sup> Tutti gli impegni dell’istituto di previdenza devono essere coperti dal patrimonio di previdenza (principio della capitalizzazione integrale). Sono fatti salvi gli articoli 65*c* e 72*a*–72*g*.[^253]
+<sup>2bis</sup> Tutti gli impegni dell’istituto di previdenza devono essere coperti dal patrimonio di previdenza (principio della capitalizzazione integrale). Sono fatti salvi gli articoli 65*c* e 72*a*–72*g*.[^263]
 
-<sup>3</sup> Le spese di amministrazione devono essere iscritte nel conto d’esercizio. Il Consiglio federale emana le disposizioni relative alle spese di amministrazione e alle modalità di scritturazione.[^254]
+<sup>3</sup> Le spese di amministrazione devono essere iscritte nel conto d’esercizio. Il Consiglio federale emana le disposizioni relative alle spese di amministrazione e alle modalità di scritturazione.[^264]
 
-<sup>4</sup> Il Consiglio federale stabilisce il patrimonio iniziale di cui devono disporre e le garanzie che devono offrire le fondazioni collettive e comuni nuovamente costituite soggette alla LFLP[^255], indipendentemente dalla loro forma giuridica o amministrativa. Questa disposizione non si applica agli istituti di previdenza di associazioni e agli istituti di previdenza che assicurano più datori di lavoro in strette relazioni economiche o finanziarie.[^256]
+<sup>4</sup> Il Consiglio federale stabilisce il patrimonio iniziale di cui devono disporre e le garanzie che devono offrire le fondazioni collettive e comuni nuovamente costituite soggette alla LFLP[^265], indipendentemente dalla loro forma giuridica o amministrativa. Questa disposizione non si applica agli istituti di previdenza di associazioni e agli istituti di previdenza che assicurano più datori di lavoro in strette relazioni economiche o finanziarie.[^266]
 
-###### Art. 65a[^257] Trasparenza
+###### Art. 65a[^267] Trasparenza
 
 <sup>1</sup> Gli istituti di previdenza devono rispettare il principio della trasparenza nel disciplinare il sistema contributivo, nel finanziamento, negli investimenti di capitale e nella contabilità.
 
@@ -1262,7 +1301,7 @@ La trasparenza implica che:
 
 <sup>5</sup> Il Consiglio federale emana disposizioni sulle modalità con cui la trasparenza deve essere garantita. Emana a tal fine disposizioni contabili e definisce le esigenze per la trasparenza a livello di costi e di rendimento.
 
-###### Art. 65b[^258] Disposizioni d’esecuzione del Consiglio federale
+###### Art. 65b[^268] Disposizioni d’esecuzione del Consiglio federale
 
 Il Consiglio federale emana disposizioni minime concernenti la costituzione:
 
@@ -1270,7 +1309,7 @@ Il Consiglio federale emana disposizioni minime concernenti la costituzione:
 - b. di altre riserve volte a garantire la sicurezza del finanziamento;
 - c. delle riserve di fluttuazione.
 
-###### Art. 65c[^259] Copertura insufficiente temporanea
+###### Art. 65c[^269] Copertura insufficiente temporanea
 
 <sup>1</sup>
 
@@ -1281,7 +1320,7 @@ Il Consiglio federale emana disposizioni minime concernenti la costituzione:
 
 <sup>2</sup> In caso di copertura insufficiente, l’istituto di previdenza deve informare l’autorità di vigilanza, il datore di lavoro, gli assicurati e i beneficiari di rendite in merito all’entità e alle cause di tale insufficienza e alle misure prese.
 
-###### Art. 65d[^260] Misure in caso di copertura insufficiente
+###### Art. 65d[^270] Misure in caso di copertura insufficiente
 
 <sup>1</sup> L’istituto di previdenza deve provvedere da sé a sanare la copertura insufficiente. Il fondo di garanzia interviene solo se l’istituto di previdenza è insolvente.
 
@@ -1296,7 +1335,7 @@ Qualora altre misure non consentano di raggiungere l’obiettivo, l’istituto d
 
 <sup>4</sup> Sempre che le misure di cui al capoverso 3 si rivelino insufficienti, l’istituto di previdenza può, durante il periodo di copertura insufficiente, ma per cinque anni al massimo, applicare un tasso d’interesse inferiore a quello minimo previsto nell’articolo 15 capoverso 2. La riduzione del tasso d’interesse non può essere di oltre lo 0,5 per cento.
 
-###### Art. 65e[^261] Riserva dei contributi del datore di lavoro con rinuncia all’utilizzazione in caso di copertura insufficiente
+###### Art. 65e[^271] Riserva dei contributi del datore di lavoro con rinuncia all’utilizzazione in caso di copertura insufficiente
 
 <sup>1</sup> L’istituto di previdenza può prevedere nel suo regolamento che, in caso di copertura insufficiente, il datore di lavoro sia autorizzato a effettuare versamenti su un conto speciale a titolo di riserva dei contributi del datore di lavoro gravata da rinuncia all’utilizzazione (RCDL con rinuncia all’utilizzazione), come pure a trasferirvi fondi della riserva ordinaria dei suoi contributi.
 
@@ -1319,7 +1358,7 @@ Il Consiglio federale disciplina i particolari, segnatamente:
 
 <sup>3</sup> Il datore di lavoro deduce dal salario la quota del lavoratore stabilita nelle disposizioni regolamentari dell’istituto di previdenza.
 
-<sup>4</sup> Il datore di lavoro versa all’istituto di previdenza i contributi del lavoratore e i suoi propri contributi al più tardi alla fine del primo mese seguente l’anno civile o l’anno assicurativo per il quale i contributi sono dovuti.[^262]
+<sup>4</sup> Il datore di lavoro versa all’istituto di previdenza i contributi del lavoratore e i suoi propri contributi al più tardi alla fine del primo mese seguente l’anno civile o l’anno assicurativo per il quale i contributi sono dovuti.[^272]
 
 ###### Art. 67 Copertura dei rischi
 
@@ -1331,18 +1370,18 @@ Il Consiglio federale disciplina i particolari, segnatamente:
 
 <sup>1</sup> Gli istituti di assicurazione che intendono assumere la copertura dei rischi per istituti di previdenza registrati secondo la presente legge devono includere nelle loro offerte tariffe che coprano soltanto i rischi morte e invalidità legalmente prescritti. Il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> ...[^263]
+<sup>2</sup> ...[^273]
 
-<sup>3</sup> Gli istituti di assicurazione devono fornire agli istituti di previdenza le indicazioni necessarie affinché questi ultimi possano garantire la trasparenza richiesta dall’articolo 65*a*.[^264]
+<sup>3</sup> Gli istituti di assicurazione devono fornire agli istituti di previdenza le indicazioni necessarie affinché questi ultimi possano garantire la trasparenza richiesta dall’articolo 65*a*.[^274]
 
 <sup>4</sup>
 
 Rientrano in particolare in queste indicazioni anche:
 
 - a. un conteggio annuo comprensibile concernente la partecipazione alle eccedenze; il conteggio deve mostrare in particolare su quale base è stata calcolata la partecipazione alle eccedenze e secondo quali principi è stata suddivisa;
-- b. una distinta delle spese di amministrazione; il Consiglio federale emana le disposizioni relative alle modalità di scritturazione.[^265]
+- b. una distinta delle spese di amministrazione; il Consiglio federale emana le disposizioni relative alle modalità di scritturazione.[^275]
 
-###### Art. 68a[^266] Partecipazione alle eccedenze risultanti dai contratti d’assicurazione
+###### Art. 68a[^276] Partecipazione alle eccedenze risultanti dai contratti d’assicurazione
 
 <sup>1</sup> Dopo che è stata presa la decisione di adeguare le rendite all’evoluzione dei prezzi conformemente all’articolo 36 capoversi 2 e 3, le partecipazioni alle eccedenze risultanti dai contratti d’assicurazione sono accreditate all’avere di risparmio degli assicurati.
 
@@ -1353,15 +1392,15 @@ Deroghe al capoverso 1 sono ammesse soltanto se:
 - a. nelle casse pensioni affiliate a fondazioni collettive, la commissione di previdenza della cassa pensioni decide espressamente altrimenti e comunica questa decisione alla fondazione collettiva;
 - b. negli istituti di previdenza che non sono gestiti in forma di fondazione collettiva, l’organo paritetico decide espressamente altrimenti e comunica questa decisione all’istituto d’assicurazione.
 
-###### Art. 69[^267]
+###### Art. 69[^277]
 
-###### Art. 70[^268]
+###### Art. 70[^278]
 
 ###### Art. 71 Amministrazione del patrimonio
 
 <sup>1</sup> Gli istituti di previdenza amministrano il loro patrimonio in modo da garantire la sicurezza e la sufficiente redditività degli investimenti, un’adeguata ripartizione dei rischi, come pure la copertura del prevedibile fabbisogno di liquidità.
 
-<sup>2</sup> L’istituto di previdenza non può costituire in pegno né gravare altrimenti i suoi diritti derivanti da un contratto collettivo di assicurazione sulla vita o da un contratto di riassicurazione.[^269]
+<sup>2</sup> L’istituto di previdenza non può costituire in pegno né gravare altrimenti i suoi diritti derivanti da un contratto collettivo di assicurazione sulla vita o da un contratto di riassicurazione.[^279]
 
 ###### Art. 72 Finanziamento dell’istituto collettore
 
@@ -1369,9 +1408,9 @@ Deroghe al capoverso 1 sono ammesse soltanto se:
 
 <sup>2</sup> Le spese che insorgono per l’istituto collettore secondo l’articolo 12 sono a carico del fondo di garanzia giusta l’articolo 56 capoverso 1 lettera b.
 
-<sup>3</sup> Le spese che insorgono all’istituto collettore in seguito alla sua attività giusta l’articolo 60 capoverso 2 della presente legge nonché l’articolo 4 capoverso 2 della LFLP[^270] e che non possono essere addossate a chi le ha causate, sono a carico del fondo di garanzia.[^271]
+<sup>3</sup> Le spese che insorgono all’istituto collettore in seguito alla sua attività giusta l’articolo 60 capoverso 2 della presente legge nonché l’articolo 4 capoverso 2 della LFLP[^280] e che non possono essere addossate a chi le ha causate, sono a carico del fondo di garanzia.[^281]
 
-## Titolo secondo:[^272] Finanziamento degli istituti di previdenza degli enti di diritto pubblico gestiti secondo il sistema della capitalizzazione parziale
+## Titolo secondo:[^282] Finanziamento degli istituti di previdenza degli enti di diritto pubblico gestiti secondo il sistema della capitalizzazione parziale
 
 ###### Art. 72a Sistema della capitalizzazione parziale
 
@@ -1380,8 +1419,8 @@ Deroghe al capoverso 1 sono ammesse soltanto se:
 Gli istituti di previdenza degli enti di diritto pubblico che al momento dell’entrata in vigore della modifica del 17 dicembre 2010 non soddisfano le esigenze della capitalizzazione integrale e beneficiano della garanzia dello Stato secondo l’articolo 72*c* possono, con il consenso dell’autorità di vigilanza, derogare al principio della capitalizzazione integrale (sistema della capitalizzazione parziale) se dispongono di un piano di finanziamento che assicuri a lungo termine il loro equilibrio finanziario. Il piano di finanziamento garantisce segnatamente che:
 
 - a. gli impegni nei confronti dei beneficiari di rendite siano integralmente coperti;
-- b.[^273] fino al passaggio al sistema della capitalizzazione integrale, il grado di copertura dell’insieme degli impegni dell’istituto di previdenza e quello dei suoi impegni nei confronti degli assicurati attivi siano mantenuti almeno al loro valore iniziale;
-- c.[^274] il grado di copertura di tutti gli impegni nei confronti dei beneficiari di rendite e degli assicurati attivi sia almeno pari all’80 per cento;
+- b.[^283] fino al passaggio al sistema della capitalizzazione integrale, il grado di copertura dell’insieme degli impegni dell’istituto di previdenza e quello dei suoi impegni nei confronti degli assicurati attivi siano mantenuti almeno al loro valore iniziale;
+- c.[^284] il grado di copertura di tutti gli impegni nei confronti dei beneficiari di rendite e degli assicurati attivi sia almeno pari all’80 per cento;
 - d. qualsiasi aumento delle prestazioni sia integralmente finanziato mediante capitalizzazione.
 
 <sup>2</sup> L’autorità di vigilanza esamina il piano di finanziamento e approva la prosecuzione della gestione dell’istituto di previdenza secondo il sistema della capitalizzazione parziale. Provvede affinché il piano di finanziamento preveda il mantenimento dei gradi di copertura esistenti.
@@ -1432,34 +1471,34 @@ Ogni dieci anni il Consiglio federale riferisce all’Assemblea federale sulla s
 
 ## Titolo primo: Contenzioso
 
-###### Art. 73 Controversie e pretese in materia di responsabilità[^275]
+###### Art. 73 Controversie e pretese in materia di responsabilità[^285]
 
 <sup>1</sup>
 
 Ogni Cantone designa un tribunale che, in ultima istanza cantonale, decide sulle controversie tra istituti di previdenza, datori di lavoro e aventi diritto. Tale tribunale è pure competente per:
 
-- a. le controversie con gli istituti che garantiscono il mantenimento della previdenza ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 LFLP[^276];
+- a. le controversie con gli istituti che garantiscono il mantenimento della previdenza ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 LFLP[^286];
 - b. le controversie, con istituti, risultanti dall’applicazione dell’articolo 82 capoverso 2;
 - c. le pretese fondate sulla responsabilità secondo l’articolo 52;
-- d. il regresso di cui all’articolo 56*a* capoverso 1.[^277]
+- d. il regresso di cui all’articolo 56*a* capoverso 1.[^287]
 
 <sup>2</sup> I Cantoni prevedono una procedura semplice, spedita e di regola gratuita; il giudice accerta d’ufficio i fatti.
 
 <sup>3</sup> Il foro è nella sede o nel domicilio svizzeri del convenuto o nel luogo dell’azienda presso la quale l’assicurato fu assunto.
 
-<sup>4</sup> ...[^278]
+<sup>4</sup> ...[^288]
 
-###### Art. 74[^279] Particolarità dei rimedi giuridici
+###### Art. 74[^289] Particolarità dei rimedi giuridici
 
 <sup>1</sup> Le decisioni dell’autorità di vigilanza possono essere impugnate mediante ricorso al Tribunale amministrativo federale.
 
 <sup>2</sup> La procedura di ricorso contro le decisioni di cui all’articolo 62 capoverso 1 lettera e è gratuita per gli assicurati salvo che essi procedano in modo temerario o sconsiderato.
 
-<sup>3</sup> Un ricorso contro una decisione dell’autorità di vigilanza ha effetto sospensivo soltanto se il Tribunale amministrativo federale lo decide su richiesta di una parte[^280].[^281]
+<sup>3</sup> Un ricorso contro una decisione dell’autorità di vigilanza ha effetto sospensivo soltanto se il Tribunale amministrativo federale lo decide su richiesta di una parte[^290].[^291]
 
-<sup>4</sup> La Commissione di alta vigilanza è legittimata a ricorrere al Tribunale federale contro le decisioni del Tribunale amministrativo federale in materia di previdenza professionale.[^282]
+<sup>4</sup> La Commissione di alta vigilanza è legittimata a ricorrere al Tribunale federale contro le decisioni del Tribunale amministrativo federale in materia di previdenza professionale.[^292]
 
-## Titolo secondo: Disposizioni penali[^283]
+## Titolo secondo: Disposizioni penali[^293]
 
 ###### Art. 75 Contravvenzioni
 
@@ -1469,7 +1508,7 @@ chiunque si oppone a un controllo ordinato dall’autorità competente, o lo imp
 
 chiunque non riempie i moduli prescritti, o li riempie in modo non conforme al vero,
 
-è punito con l’arresto o con la multa fino 10 000 franchi se non si tratta di un delitto per il quale il Codice penale[^284] commina una pena più grave.[^285]
+è punito con l’arresto o con la multa fino 10 000 franchi se non si tratta di un delitto per il quale il Codice penale[^294] commina una pena più grave.[^295]
 
 <sup>2.</sup> In casi di lieve entità, si può prescindere dal procedimento penale.
 
@@ -1479,17 +1518,17 @@ Chiunque, mediante indicazioni inveritiere o incomplete, oppure in altro modo, o
 
 chiunque, mediante indicazioni inveritiere o incomplete, oppure in altro modo, si sottrae all’obbligo di pagare i contributi a un istituto di previdenza o al fondo di garanzia,
 
-chiunque, nella sua qualità di datore di lavoro, deduce i contributi dal salario di un lavoratore e li destina a uno scopo diverso da quello per cui sono previsti,[^286]
+chiunque, nella sua qualità di datore di lavoro, deduce i contributi dal salario di un lavoratore e li destina a uno scopo diverso da quello per cui sono previsti,[^296]
 
 chiunque viola l’obbligo del segreto oppure, nell’applicazione della presente legge, abusa della sua posizione di organo o funzionario a danno di terzi o a suo vantaggio,
 
 chiunque, nella sua qualità di titolare o membro di un ufficio di controllo oppure di perito riconosciuto in materia di previdenza professionale, viola in modo grave i doveri secondo l’articolo 53,
 
-chiunque tratta per conto proprio affari non autorizzati, viola l’obbligo di dichiarazione fornendo indicazioni inveritiere o incomplete o agisce in maniera altrimenti gravemente lesiva degli interessi dell’istituto di previdenza,[^287]
+chiunque tratta per conto proprio affari non autorizzati, viola l’obbligo di dichiarazione fornendo indicazioni inveritiere o incomplete o agisce in maniera altrimenti gravemente lesiva degli interessi dell’istituto di previdenza,[^297]
 
-chiunque non dichiara o trattiene per sé vantaggi patrimoniali o retrocessioni in relazione con l’amministrazione del patrimonio, a meno che questi siano espressamente quantificati come indennità nel contratto di amministrazione patrimoniale, [^288]
+chiunque non dichiara o trattiene per sé vantaggi patrimoniali o retrocessioni in relazione con l’amministrazione del patrimonio, a meno che questi siano espressamente quantificati come indennità nel contratto di amministrazione patrimoniale, [^298]
 
-è punito con la detenzione fino a sei mesi o con la multa fino a 30 000 franchi se non si tratta di un delitto o di un crimine per cui il Codice penale[^289] commina una pena più grave.[^290]
+è punito con la detenzione fino a sei mesi o con la multa fino a 30 000 franchi se non si tratta di un delitto o di un crimine per cui il Codice penale[^299] commina una pena più grave.[^300]
 
 ###### Art. 77 Infrazioni commesse nell’azienda
 
@@ -1499,27 +1538,27 @@ chiunque non dichiara o trattiene per sé vantaggi patrimoniali o retrocessioni 
 
 <sup>3</sup> Se il padrone d’azienda, il datore di lavoro, il mandante o la persona rappresentata è una persona giuridica, una società in nome collettivo o in accomandita, una ditta individuale o una comunità di persone senza personalità giuridica, il capoverso 2 si applica agli organi, ai membri degli organi, ai soci preposti alla gestione, alle persone effettivamente dirigenti o ai liquidatori colpevoli.
 
-<sup>4</sup> Se la multa applicabile non supera i 4000 franchi e se la determinazione delle persone punibili secondo i capoversi 1–3 esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa la persona giuridica, la società in nome collettivo o in accomandita o la ditta individuale.[^291]
+<sup>4</sup> Se la multa applicabile non supera i 4000 franchi e se la determinazione delle persone punibili secondo i capoversi 1–3 esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa la persona giuridica, la società in nome collettivo o in accomandita o la ditta individuale.[^301]
 
-###### Art. 78[^292] Perseguimento e giudizio
+###### Art. 78[^302] Perseguimento e giudizio
 
 Il perseguimento e il giudizio incombono ai Cantoni.
 
 ###### Art. 79 Inosservanza di prescrizioni d’ordine
 
-<sup>1</sup> Chiunque, nonostante diffida con comminatoria della pena prevista nel presente articolo, non ottempera in tempo utile a una decisione della competente autorità di vigilanza è da questa punito con una multa disciplinare fino a 4000 franchi.[^293] Le infrazioni di poca entità possono formare oggetto di ammonimento.
+<sup>1</sup> Chiunque, nonostante diffida con comminatoria della pena prevista nel presente articolo, non ottempera in tempo utile a una decisione della competente autorità di vigilanza è da questa punito con una multa disciplinare fino a 4000 franchi.[^303] Le infrazioni di poca entità possono formare oggetto di ammonimento.
 
-<sup>2</sup> Le decisioni in materia di multe possono essere impugnate con ricorso al Tribunale amministrativo federale.[^294]
+<sup>2</sup> Le decisioni in materia di multe possono essere impugnate con ricorso al Tribunale amministrativo federale.[^304]
 
-# Parte sesta: Entità delle prestazioni, diritto fiscale e disposizioni particolari[^295]
+# Parte sesta: Entità delle prestazioni, diritto fiscale e disposizioni particolari[^305]
 
-## Titolo primo: Entità delle prestazioni[^296]
+## Titolo primo: Entità delle prestazioni[^306]
 
-###### Art. 79a[^297] Campo d’applicazione
+###### Art. 79a[^307] Campo d’applicazione
 
 Le disposizioni del presente titolo si applicano a tutti i rapporti di previdenza indipendentemente dal fatto che l’istituto di previdenza sia iscritto o no nel registro della previdenza professionale.
 
-###### Art. 79b[^298] Riscatto
+###### Art. 79b[^308] Riscatto
 
 <sup>1</sup> L’istituto di previdenza può permettere il riscatto soltanto fino all’ammontare delle prestazioni regolamentari.
 
@@ -1527,13 +1566,13 @@ Le disposizioni del presente titolo si applicano a tutti i rapporti di previdenz
 
 <sup>3</sup> Le prestazioni risultanti dal riscatto non possono essere versate sotto forma di capitale dagli istituti di previdenza prima della scadenza di un termine di tre anni. Se sono stati accordati versamenti anticipati a titolo di promozione della proprietà abitativa, i riscatti volontari possono essere effettuati soltanto dopo il rimborso dei versamenti anticipati.
 
-<sup>4</sup> La limitazione di cui al capoverso 2 non si applica agli acquisti in caso di divorzio o di scioglimento giudiziale dell’unione domestica registrata secondo l’articolo 22*c* LFLP[^299].[^300]
+<sup>4</sup> La limitazione di cui al capoverso 2 non si applica agli acquisti in caso di divorzio o di scioglimento giudiziale dell’unione domestica registrata secondo l’articolo 22*c* LFLP[^309].[^310]
 
-###### Art. 79c[^301] Salario assicurabile e reddito assicurabile
+###### Art. 79c[^311] Salario assicurabile e reddito assicurabile
 
 Il salario assicurabile del lavoratore o il reddito assicurabile dell’indipendente secondo il regolamento dell’istituto di previdenza è limitato al decuplo dell’importo limite superiore secondo l’articolo 8 capoverso 1.
 
-## Titolo secondo: Trattamento fiscale della previdenza[^302]
+## Titolo secondo: Trattamento fiscale della previdenza[^312]
 
 ###### Art. 80 Istituti di previdenza
 
@@ -1547,13 +1586,13 @@ Il salario assicurabile del lavoratore o il reddito assicurabile dell’indipend
 
 ###### Art. 81 Deduzione dei contributi
 
-<sup>1</sup> I contributi dei datori di lavoro agli istituti di previdenza e i versamenti nelle riserve dei contributi del datore di lavoro, compresi quelli di cui all’articolo 65*e*, sono considerati oneri dell’azienda per quanto concerne le imposte dirette federali, cantonali e comunali.[^303]
+<sup>1</sup> I contributi dei datori di lavoro agli istituti di previdenza e i versamenti nelle riserve dei contributi del datore di lavoro, compresi quelli di cui all’articolo 65*e*, sono considerati oneri dell’azienda per quanto concerne le imposte dirette federali, cantonali e comunali.[^313]
 
 <sup>2</sup> I contributi dei salariati e degli indipendenti agli istituti di previdenza, secondo la legge o le disposizioni regolamentari, possono essere dedotti per le imposte dirette federali, cantonali e comunali.
 
 <sup>3</sup> I contributi dedotti dal salario dei lavoratori assicurati devono essere indicati nel certificato di salario; gli altri contributi devono essere attestati dall’istituto di previdenza.
 
-###### Art. 81a[^304] Deduzione del contributo dei beneficiari di rendite
+###### Art. 81a[^314] Deduzione del contributo dei beneficiari di rendite
 
 Il contributo dei beneficiari di rendite destinato a sanare la copertura insufficiente di cui all’articolo 65*d* capoverso 3 lettera b è deducibile dalle imposte dirette federali, cantonali e comunali.
 
@@ -1567,7 +1606,7 @@ Il contributo dei beneficiari di rendite destinato a sanare la copertura insuffi
 
 Le prestazioni degli istituti di previdenza e delle forme previdenziali secondo gli articoli 80 e 82 sono imponibili totalmente come reddito per le imposte dirette federali, cantonali e comunali.
 
-###### Art. 83a[^305] Trattamento fiscale della promozione della proprietà d’abitazioni
+###### Art. 83a[^315] Trattamento fiscale della promozione della proprietà d’abitazioni
 
 <sup>1</sup> Il prelievo anticipato e il ricavato della realizzazione del pegno sull’avere di previdenza è imponibile in quanto prestazione in capitale derivante dalla previdenza.
 
@@ -1583,7 +1622,7 @@ Le prestazioni degli istituti di previdenza e delle forme previdenziali secondo 
 
 Prima di essere esigibili, le pretese verso istituti di previdenza e forme previdenziali giusta gli articoli 80 e 82 sono esenti dalle imposte dirette federali, cantonali e comunali.
 
-## Titolo terzo: Disposizioni particolari[^306]
+## Titolo terzo: Disposizioni particolari[^316]
 
 ###### Art. 85 Commissione federale della previdenza professionale
 
@@ -1591,18 +1630,18 @@ Prima di essere esigibili, le pretese verso istituti di previdenza e forme previ
 
 <sup>2</sup> La commissione dà parere al Consiglio federale sulle questioni relative all’attuazione e all’ulteriore sviluppo della previdenza professionale.
 
-###### Art. 85a[^307] Trattamento di dati personali
+###### Art. 85a[^317] Trattamento di dati personali
 
-Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di particolare protezione e profili della personalità, di cui necessitano per adempiere i compiti conferiti loro dalla presente legge, segnatamente per:[^308]
+Gli organi incaricati di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono trattare o far trattare dati personali, compresi dati degni di particolare protezione e profili della personalità, di cui necessitano per adempiere i compiti conferiti loro dalla presente legge, segnatamente per:[^318]
 
 - a. calcolare e riscuotere i contributi assicurativi;
 - b. stabilire il diritto alle prestazioni, nonché calcolarle, versarle e coordinarle con quelle di altre assicurazioni sociali;
 - c. far valere una pretesa di regresso nei confronti di terzi responsabili;
 - d. sorvegliare l’esecuzione della presente legge;
 - e. allestire statistiche;
-- f.[^309] assegnare o verificare il numero d’assicurato dell’AVS.
+- f.[^319] assegnare o verificare il numero AVS.
 
-###### Art. 85b[^310] Consultazione degli atti
+###### Art. 85b[^320] Consultazione degli atti
 
 <sup>1</sup>
 
@@ -1616,23 +1655,24 @@ Purché rimangano tutelati interessi privati preponderanti, possono consultare g
 
 <sup>2</sup> Nel caso di dati relativi alla salute, la cui comunicazione potrebbe ripercuotersi negativamente sulla salute della persona autorizzata a consultare gli atti, questa può essere tenuta a designare un medico che glieli comunichi.
 
-###### Art. 86[^311] Obbligo del segreto
+###### Art. 86[^321] Obbligo del segreto
 
 Le persone incaricate di applicare la presente legge nonché di controllarne e sorvegliarne l’esecuzione devono mantenere il segreto nei confronti di terzi.
 
-###### Art. 86a[^312] Comunicazione di dati
+###### Art. 86a[^322] Comunicazione di dati
 
 <sup>1</sup>
 
 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su richiesta scritta e motivata i dati possono essere comunicati:
 
 - a. alle autorità d’assistenza sociale, qualora ne necessitino per determinare o modificare prestazioni, chiederne la restituzione o prevenire pagamenti indebiti;
+- a<sup>bis</sup>.[^323] all’ufficio specializzato designato dal diritto cantonale (art. 40), qualora ne necessiti per riscuotere alimenti non pagati o garantire il versamento di alimenti futuri;
 - b. ai tribunali civili, qualora ne necessitino per decidere di una controversia relativa al diritto di famiglia o successorio;
 - c. ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un crimine o un delitto;
-- d. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della legge federale dell’11 aprile 1889[^313] sulla esecuzione e sul fallimento;
+- d. agli uffici d’esecuzione, conformemente agli articoli 91, 163 e 222 della legge federale dell’11 aprile 1889[^324] sulla esecuzione e sul fallimento;
 - e. alle autorità fiscali, qualora riguardino il versamento di prestazioni della previdenza professionale e siano necessari per l’applicazione delle leggi in materia fiscale;
-- f.[^314] alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile[^315];
-- g.[^316] ...
+- f.[^325] alle autorità di protezione dei minori e degli adulti, conformemente all’articolo 448 capoverso 4 del Codice civile[^326];
+- g.[^327] ...
 
 <sup>2</sup>
 
@@ -1640,14 +1680,14 @@ Purché nessun interesse privato preponderante vi si opponga, i dati possono ess
 
 - a. ad altri organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione, qualora ne necessitino per adempiere gli obblighi conferiti loro dalla presente legge;
 - b. agli organi di altre assicurazioni sociali, qualora l’obbligo di comunicazione sia sancito da una legge federale;
-- [tab] b<sup>bis</sup>.[^317] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero d’assicurato dell’AVS;
-- c. alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990[^318] sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
-- d. agli organi della statistica federale, conformemente alla legge federale del 9 ottobre 1992[^319] sulla statistica federale;
+- [tab] b<sup>bis</sup>.[^328] agli organi di un’altra assicurazione sociale per assegnare o verificare il numero AVS;
+- c. alle autorità competenti per l’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990[^329] sull’imposta federale diretta, nonché alle rispettive disposizioni cantonali;
+- d. agli organi della statistica federale, conformemente alla legge federale del 9 ottobre 1992[^330] sulla statistica federale;
 - e. alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
-- f.[^320] all’ufficio AI competente per il rilevamento tempestivo conformemente all’articolo 3*b* LAI[^321] o nell’ambito della collaborazione interistituzionale secondo l’articolo 68<sup>bis</sup> LAI e agli istituti d’assicurazione privati secondo l’articolo 68<sup>bis</sup> capoverso 1 lettera b LAI;
-- g.[^322] al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^323] sulle attività informative.
+- f.[^331] all’ufficio AI competente per il rilevamento tempestivo conformemente all’articolo 3*b* LAI[^332] o nell’ambito della collaborazione interistituzionale secondo l’articolo 68<sup>bis</sup> LAI e agli istituti d’assicurazione privati secondo l’articolo 68<sup>bis</sup> capoverso 1 lettera b LAI;
+- g.[^333] al Servizio delle attività informative della Confederazione (SIC) o agli organi di sicurezza dei Cantoni a destinazione del SIC, qualora sussista una minaccia concreta per la sicurezza interna o esterna secondo l’articolo 19 capoverso 2 della legge federale del 25 settembre 2015[^334] sulle attività informative.
 
-<sup>3</sup> I dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre 1965[^324] sull’imposta preventiva.
+<sup>3</sup> I dati possono altresì essere comunicati alle competenti autorità fiscali nell’ambito della procedura di notifica di cui all’articolo 19 della legge federale del 13 ottobre 1965[^335] sull’imposta preventiva.
 
 <sup>4</sup> I dati d’interesse generale in relazione all’applicazione della presente legge possono essere pubblicati. L’anonimato degli assicurati è garantito.
 
@@ -1664,7 +1704,7 @@ Negli altri casi i dati possono essere comunicati a terzi alle condizioni seguen
 
 <sup>8</sup> I dati sono di norma comunicati per scritto e gratuitamente. Il Consiglio federale può prevedere la riscossione di un emolumento qualora sia necessario un particolare dispendio di lavoro.
 
-###### Art. 86b[^325] Informazione degli assicurati
+###### Art. 86b[^336] Informazione degli assicurati
 
 <sup>1</sup>
 
@@ -1676,11 +1716,13 @@ L’istituto di previdenza informa ogni anno in modo adeguato gli assicurati su:
 
 <sup>2</sup> Su domanda, il conto annuale e il rapporto annuale devono essere consegnati agli assicurati. L’istituto di previdenza è tenuto inoltre, su domanda, a fornire loro informazioni sulla redditività del capitale, sull’evoluzione del rischio attuariale, sulle spese di amministrazione, sul calcolo della riserva matematica, sulla costituzione di riserve e sul grado di copertura.
 
-<sup>3</sup> Su domanda, gli istituti collettivi e comuni devono informare l’organo paritetico sui contributi arretrati del datore di lavoro. L’istituto di previdenza deve, di moto proprio, informare l’organo paritetico qualora i contributi regolamentari non siano ancora stati versati entro tre mesi dal termine di scadenza convenuto.[^326]
+<sup>3</sup> Su domanda, gli istituti collettivi e comuni devono informare l’organo paritetico sui contributi arretrati del datore di lavoro. L’istituto di previdenza deve, di moto proprio, informare l’organo paritetico qualora i contributi regolamentari non siano ancora stati versati entro tre mesi dal termine di scadenza convenuto.[^337]
 
-<sup>4</sup> L’articolo 75 è applicabile.[^327]
+<sup>4</sup> L’articolo 75 è applicabile.[^338]
 
-###### Art. 87[^328] Assistenza amministrativa
+###### Art. 87[^339] Assistenza amministrativa
+
+<sup>1</sup>
 
 Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, dei distretti, dei circoli e dei Comuni, nonché gli organi delle altre assicurazioni sociali forniscono nel singolo caso gratuitamente agli organi incaricati dell’esecuzione della presente legge, su richiesta scritta e motivata, i dati necessari per:
 
@@ -1690,26 +1732,30 @@ Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, dei
 - d. fissare e riscuotere i contributi;
 - e. intraprendere azioni di regresso contro terzi responsabili.
 
-###### Art. 88[^329]
+<sup>2</sup> L’istituto di previdenza che, nello svolgimento delle sue funzioni, apprende che un assicurato percepisce prestazioni indebite, può informarne gli organi dell’assicurazione sociale interessata.[^340]
 
-###### Art. 89[^330]
+###### Art. 88[^341] Notifica di prestazioni percepite indebitamente
 
-# Parte settima:[^331] Coordinamento internazionale[^332]
+L’istituto di previdenza che, nello svolgimento delle sue funzioni, constata che una persona ha percepito prestazioni indebitamente, è legittimato a notificarlo agli organi dell’assicurazione sociale e degli istituti di previdenza interessati.
 
-###### Art. 89a[^333] Campo d’applicazione
+###### Art. 89[^342]
+
+# Parte settima:[^343] Coordinamento internazionale[^344]
+
+###### Art. 89a[^345] Campo d’applicazione
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^334] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^346] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^335];
-- b. regolamento (CE) n. 987/2009[^336];
-- c. regolamento (CEE) n. 1408/71[^337];
-- d. regolamento (CEE) n. 574/72[^338].
+- a. regolamento (CE) n. 883/2004[^347];
+- b. regolamento (CE) n. 987/2009[^348];
+- c. regolamento (CEE) n. 1408/71[^349];
+- d. regolamento (CEE) n. 574/72[^350].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o sul territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^339] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o sul territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^351] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -1722,26 +1768,26 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 ###### Art. 89b Parità di trattamento
 
-<sup>1</sup> Le persone alle quali si applica l’articolo 89*a* capoverso 1, residenti in Svizzera o nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione[^340] non disponga altrimenti.
+<sup>1</sup> Le persone alle quali si applica l’articolo 89*a* capoverso 1, residenti in Svizzera o nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione[^352] non disponga altrimenti.
 
-<sup>2</sup> Le persone alle quali si applica l’articolo 89*a* capoverso 2, residenti in Svizzera o nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo AELS emendato[^341] non disponga altrimenti.
+<sup>2</sup> Le persone alle quali si applica l’articolo 89*a* capoverso 2, residenti in Svizzera o nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo AELS emendato[^353] non disponga altrimenti.
 
 ###### Art. 89c Divieto di clausole di residenza
 
 Il diritto alle prestazioni in danaro pretese sul fondamento della presente legge non può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che l’avente diritto risiede:
 
-- a. nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione[^342] non disponga altrimenti;
-- b. nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché l’Accordo AELS emendato[^343] non disponga altrimenti.
+- a. nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione[^354] non disponga altrimenti;
+- b. nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché l’Accordo AELS emendato[^355] non disponga altrimenti.
 
 ###### Art. 89d Calcolo delle prestazioni
 
 Le prestazioni comprese nel campo d’applicazione della presente legge sono calcolate esclusivamente secondo le disposizioni della medesima.
 
-###### Art. 89e[^344] Applicabilità della LPGA
+###### Art. 89e[^356] Applicabilità della LPGA
 
-Gli articoli 32 capoverso 3 e 75*a*–75*c* LPGA[^345] sono applicabili alla previdenza professionale.
+Gli articoli 32 capoverso 3 e 75*a*–75*c* LPGA[^357] sono applicabili alla previdenza professionale.
 
-# Parte ottava:[^346] Disposizioni finali
+# Parte ottava:[^358] Disposizioni finali
 
 ## Titolo primo: Modificazione di leggi federali
 
@@ -1755,7 +1801,7 @@ Le modificazioni del diritto federale sinora in vigore sono date nell’allegato
 
 La presente legge non tocca i diritti acquisiti dagli assicurati prima della sua entrata in vigore.
 
-###### Art. 92 a 94[^347]
+###### Art. 92 a 94[^359]
 
 ###### Art. 95 Ordinamento transitorio per gli accrediti di vecchiaia
 
@@ -1769,9 +1815,9 @@ Durante i primi due anni dopo l’entrata in vigore della legge, le seguenti ali
 | 45–54 | 42–51 | 11 |
 | 55–65 | 52–62 | 13 |
 
-###### Art. 96[^348]
+###### Art. 96[^360]
 
-###### Art. 96a[^349]
+###### Art. 96a[^361]
 
 ## Titolo terzo: Attuazione ed entrata in vigore
 
@@ -1779,11 +1825,11 @@ Durante i primi due anni dopo l’entrata in vigore della legge, le seguenti ali
 
 <sup>1</sup> Il Consiglio federale sorveglia l’applicazione della legge e prende misure per l’attuazione della previdenza professionale.
 
-<sup>1bis</sup> Il Consiglio federale emana prescrizioni sull’esecuzione di indagini e sulla pubblicazione di informazioni utili ai fini del controllo dell’applicazione e della valutazione degli effetti della presente legge. In particolare vanno analizzati l’organizzazione e il finanziamento degli istituti di previdenza, le prestazioni e i rispettivi beneficiari nonché il contributo della previdenza professionale al mantenimento del tenore di vita usuale.[^350]
+<sup>1bis</sup> Il Consiglio federale emana prescrizioni sull’esecuzione di indagini e sulla pubblicazione di informazioni utili ai fini del controllo dell’applicazione e della valutazione degli effetti della presente legge. In particolare vanno analizzati l’organizzazione e il finanziamento degli istituti di previdenza, le prestazioni e i rispettivi beneficiari nonché il contributo della previdenza professionale al mantenimento del tenore di vita usuale.[^362]
 
-<sup>2</sup> I Cantoni emanano le disposizioni esecutive. ...[^351]
+<sup>2</sup> I Cantoni emanano le disposizioni esecutive. ...[^363]
 
-<sup>3</sup> I Cantoni comunicano le loro disposizioni esecutive al Dipartimento federale dell’interno.[^352]
+<sup>3</sup> I Cantoni comunicano le loro disposizioni esecutive al Dipartimento federale dell’interno.[^364]
 
 ###### Art. 98 Entrata in vigore
 
@@ -1800,11 +1846,11 @@ L’articolo 83 non è applicabile alle rendite e alle liquidazioni in capitale 
 - a. decorrono o divengono esigibili prima dell’entrata in vigore dell’articolo 83, o
 - b. decorrono o divengono esigibili entro 15 anni dall’entrata in vigore dell’articolo 83 e poggiano su un rapporto di previdenza già esistente al momento dell’entrata in vigore.
 
-Data dell’entrata in vigore: [^353] 1° gennaio 1985<br>Art. 54, 55, 61, 63, 64, 97: 1° luglio 1983<sup><br></sup>Art. 48, 93: 1° gennaio 1984<sup><br></sup>Art. 60: 1° luglio 1984<sup><br></sup>Art. 81 cpv. 2 e 3, 82, 83: 1° gennaio 1987
+Data dell’entrata in vigore: [^365] 1° gennaio 1985<br>Art. 54, 55, 61, 63, 64, 97: 1° luglio 1983<sup><br></sup>Art. 48, 93: 1° gennaio 1984<sup><br></sup>Art. 60: 1° luglio 1984<sup><br></sup>Art. 81 cpv. 2 e 3, 82, 83: 1° gennaio 1987
 
-# Disposizioni transitorie della modifica del 21 giugno 1996[^354]
+# Disposizioni transitorie della modifica del 21 giugno 1996[^366]
 
-# Disposizioni transitorie della modifica del 3 ottobre 2003 (1<sup>a</sup> revisione della LPP)[^355]
+# Disposizioni transitorie della modifica del 3 ottobre 2003 (1<sup>a</sup> revisione della LPP)[^367]
 
 ## a. Rendite di vecchiaia, per i superstiti e d’invalidità in corso
 
@@ -1827,7 +1873,7 @@ Data dell’entrata in vigore: [^353] 1° gennaio 1985<br>Art. 54, 55, 61, 63, 6
 
 ## c. Accrediti di vecchiaia
 
-Per il calcolo degli accrediti di vecchiaia, l’aliquota del 18 per cento è applicabile per le seguenti età di pensionamento delle donne[^356]:
+Per il calcolo degli accrediti di vecchiaia, l’aliquota del 18 per cento è applicabile per le seguenti età di pensionamento delle donne[^368]:
 
 | Anni dopo l’entrata in vigore | Età di pensionamento della donna |
 |---|---|
@@ -1837,7 +1883,7 @@ Per il calcolo degli accrediti di vecchiaia, l’aliquota del 18 per cento è ap
 
 ## d. Lacune nella copertura
 
-Entro cinque anni dall’entrata in vigore della presente modifica, il fondo di garanzia colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP[^357], la lacuna di copertura che risulti dall’applicazione della presente modifica e che non possa essere colmata in altro modo a causa delle struttura finanziaria particolare dell’istituto di previdenza.
+Entro cinque anni dall’entrata in vigore della presente modifica, il fondo di garanzia colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP[^369], la lacuna di copertura che risulti dall’applicazione della presente modifica e che non possa essere colmata in altro modo a causa delle struttura finanziaria particolare dell’istituto di previdenza.
 
 ## e. Coordinamento con l’11a revisione dell’AVS
 
@@ -1847,35 +1893,35 @@ Per quanto concerne l’aumento dell’età ordinaria di pensionamento delle don
 
 <sup>1</sup> Le rendite d’invalidità in corso prima dell’entrata in vigore della presente modifica sono rette dal diritto anteriore.
 
-<sup>2</sup> Per un periodo di due anni dall’entrata in vigore della presente modifica le rendite d’invalidità saranno fondate sul diritto che era in vigore secondo l’articolo 24 nel tenore del 25 giugno 1982[^358].
+<sup>2</sup> Per un periodo di due anni dall’entrata in vigore della presente modifica le rendite d’invalidità saranno fondate sul diritto che era in vigore secondo l’articolo 24 nel tenore del 25 giugno 1982[^370].
 
 <sup>3</sup> Se il grado d’invalidità diminuisce con la revisione di una rendita in corso, a quest’ultima è applicabile il diritto anteriore.
 
-<sup>4</sup> I tre quarti di rendita d’invalidità saranno introdotti soltanto dopo l’entrata in vigore della 4<sup>a</sup> revisione della LAI del 21 marzo 2003[^359].
+<sup>4</sup> I tre quarti di rendita d’invalidità saranno introdotti soltanto dopo l’entrata in vigore della 4<sup>a</sup> revisione della LAI del 21 marzo 2003[^371].
 
 <sup>5</sup> Le rendite sorte dopo due anni dall’entrata in vigore della presente modifica e che sono ancora rendite intere sulla base del capoverso 4 saranno trasformate in tre quarti di rendita al momento dell’entrata in vigore della 4<sup>a</sup> revisione della LAI se vi sarà trasformazione in tre quarti di rendita anche nell’assicurazione invalidità.
 
-# Disposizioni transitorie della modifica dell’11 dicembre 2009[^360]
+# Disposizioni transitorie della modifica dell’11 dicembre 2009[^372]
 
 Coordinamento dell’età di pensionamento
 
-<sup>1</sup> Se l’11<sup>a</sup> revisione dell’AVS[^361] non entra in vigore al più tardi contemporaneamente alla presente modifica, il Consiglio federale procede agli adeguamenti necessari in relazione all’età di pensionamento nonché alla riscossione anticipata e al rinvio della prestazione di vecchiaia.
+<sup>1</sup> Se l’11<sup>a</sup> revisione dell’AVS[^373] non entra in vigore al più tardi contemporaneamente alla presente modifica, il Consiglio federale procede agli adeguamenti necessari in relazione all’età di pensionamento nonché alla riscossione anticipata e al rinvio della prestazione di vecchiaia.
 
-<sup>2</sup> Se la modifica del 19 dicembre 2008[^362] della LPP (Aliquota minima di conversione) non entra in vigore al più tardi contemporaneamente alla presente modifica, il Consiglio federale procede agli adeguamenti necessari in relazione all’età di pensionamento.
+<sup>2</sup> Se la modifica del 19 dicembre 2008[^374] della LPP (Aliquota minima di conversione) non entra in vigore al più tardi contemporaneamente alla presente modifica, il Consiglio federale procede agli adeguamenti necessari in relazione all’età di pensionamento.
 
-# Disposizione transitoria della modifica del 19 marzo 2010 (Riforma strutturale)[^363]
+# Disposizione transitoria della modifica del 19 marzo 2010 (Riforma strutturale)[^375]
 
 Gli istituti di previdenza che al momento dell’entrata in vigore della presente modifica sottostanno alla vigilanza della Confederazione possono rimanere assoggettati alla vigilanza della Confederazione per tre anni al massimo a partire da tale data.
 
-# Disposizioni transitorie della modifica del 17 dicembre 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico)[^364]
+# Disposizioni transitorie della modifica del 17 dicembre 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico)[^376]
 
 ## a. Determinazione dei gradi di copertura iniziali
 
 Entro due anni dall’entrata in vigore della presente modifica, l’organo supremo dell’istituto di previdenza determina i gradi di copertura iniziali ai sensi dell’articolo 72*a* capoverso 1 lettera b.
 
-## b.[^365] Forma giuridica degli istituti di previdenza
+## b.[^377] Forma giuridica degli istituti di previdenza
 
-Gli istituti di previdenza registrati che al momento dell’entrata in vigore della presente modifica rivestono la forma della società cooperativa possono proseguire la loro attività sotto questa forma fino al loro scioglimento o alla loro trasformazione in una fondazione. A questi istituti si applicano a titolo sussidiario le disposizioni sulla società cooperativa di cui agli articoli 828–926 CO[^366].
+Gli istituti di previdenza registrati che al momento dell’entrata in vigore della presente modifica rivestono la forma della società cooperativa possono proseguire la loro attività sotto questa forma fino al loro scioglimento o alla loro trasformazione in una fondazione. A questi istituti si applicano a titolo sussidiario le disposizioni sulla società cooperativa di cui agli articoli 828–926 CO[^378].
 
 ## c. Grado di copertura insufficiente
 
@@ -1883,21 +1929,35 @@ Gli istituti di previdenza registrati che al momento dell’entrata in vigore de
 
 <sup>2</sup> Se il grado di copertura è inferiore al 60 per cento dal 1° gennaio 2020 e al 75 per cento dal 1° gennaio 2030, gli enti di diritto pubblico versano ai loro istituti di previdenza, sulla differenza, gli interessi di cui all’articolo 15 capoverso 2.
 
-# Disposizione finale della modifica del 18 marzo 2011 (6<sup>a</sup> revisione AI, primo pacchetto di misure)[^367]
+# Disposizione finale della modifica del 18 marzo 2011 (6<sup>a</sup> revisione AI, primo pacchetto di misure)[^379]
 
 Riesame delle rendite assegnate sulla base di una sindrome senza patogenesi o eziologia chiare e senza causa organica comprovata
 
-Se una rendita dell’AI è ridotta o soppressa in applicazione della lettera *a*delle disposizioni finali della modifica del 18 marzo 2011 della LAI[^368], il diritto dell’assicurato alle prestazioni d’invalidità della previdenza professionale si riduce o si estingue, in deroga all’articolo 26 capoverso 3 della presente legge, nel momento in cui l’assicurato non percepisce più alcuna rendita dell’AI o tale rendita è ridotta. Questa disposizione si applica a tutti i rapporti di previdenza ai sensi dell’articolo 1 capoverso 2 LFLP[^369]. Al momento della riduzione o della soppressione della rendita d’invalidità l’assicurato ha diritto a una prestazione d’uscita secondo l’articolo 2 capoverso 1<sup>ter</sup> LFLP.
+Se una rendita dell’AI è ridotta o soppressa in applicazione della lettera *a*delle disposizioni finali della modifica del 18 marzo 2011 della LAI[^380], il diritto dell’assicurato alle prestazioni d’invalidità della previdenza professionale si riduce o si estingue, in deroga all’articolo 26 capoverso 3 della presente legge, nel momento in cui l’assicurato non percepisce più alcuna rendita dell’AI o tale rendita è ridotta. Questa disposizione si applica a tutti i rapporti di previdenza ai sensi dell’articolo 1 capoverso 2 LFLP[^381]. Al momento della riduzione o della soppressione della rendita d’invalidità l’assicurato ha diritto a una prestazione d’uscita secondo l’articolo 2 capoverso 1<sup>ter</sup> LFLP.
 
-# Disposizione transitoria della modifica del 22 marzo 2019[^370]<br>(art. 47a)[^371]
+# Disposizione transitoria della modifica del 22 marzo 2019 (art. 47a)[^382]
 
-L’assicurato che cessa d’essere assoggettato all’assicurazione obbligatoria posteriormente al 31 luglio 2020 e dopo il compimento dei 58 anni a causa dello scioglimento del rapporto di lavoro da parte del datore di lavoro può chiedere, a partire dal 1° gennaio 2021, la continuazione dell’assicurazione conformemente all’articolo 47*a*.
+# Disposizioni transitorie della modifica del 19 giugno 2020<br>(Ulteriore sviluppo dell’AI)[^383]
+
+a. Adeguamento delle rendite correnti per i beneficiari che non hanno ancora 55 anni compiuti
+
+<sup>1</sup> I beneficiari di rendita il cui diritto alla rendita è nato prima dell’entrata in vigore della presente modifica e che all’entrata in vigore della presente modifica non hanno ancora 55 anni compiuti continuano ad avere diritto alla rendita precedente fintantoché il loro grado d’invalidità non subisca una modificazione secondo l’articolo 17 capoverso 1 LPGA[^384].
+
+<sup>2</sup> Essi continuano ad avere diritto alla rendita precedente anche dopo una modificazione del grado d’invalidità secondo l’articolo 17 capoverso 1 LPGA se l’applicazione dell’articolo 24*a* della presente legge comporta una diminuzione della rendita precedente in caso di aumento del grado d’invalidità o un suo aumento in caso di riduzione del grado d’invalidità.
+
+<sup>3</sup> Per i beneficiari di rendita il cui diritto alla rendita è nato prima dell’entrata in vigore della presente modifica e che all’entrata in vigore della presente modifica non hanno ancora 30 anni compiuti, la regolamentazione del diritto alla rendita secondo l’articolo 24*a* della presente legge è applicata al più tardi dieci anni dopo l’entrata in vigore della presente modifica. Se ne risulta un ammontare della rendita inferiore a quello precedente, all’assicurato viene versato l’importo precedente fintantoché il suo grado d’invalidità non subisca una modificazione secondo l’articolo 17 capoverso 1 LPGA.
+
+<sup>4</sup> L’applicazione dell’articolo 24*a*è differita per il periodo in cui il rapporto di assicurazione continua a sussistere conformemente all’articolo 26*a*.
+
+b. Non adeguamento delle rendite correnti per i beneficiari che hanno 55 anni compiuti
+
+Ai beneficiari di rendita il cui diritto alla rendita è nato prima dell’entrata in vigore della presente modifica e che all’entrata in vigore della presente modifica hanno 55 anni compiuti continua ad applicarsi il diritto anteriore.
 
 Allegato
 
 # Modifica di leggi federali
 
-...[^372]
+...[^385]
 
 [^1]: [CS 1 3; RU 1973 429]. A queste disp. corrispondono ora gli art. 111 a 113 e 196 n. 10 e 11 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
@@ -1964,310 +2024,323 @@ Allegato
 [^63]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
 [^64]: RS 830.1
 [^65]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^66]: Dal 1° gen. 2005: 64 anni per le donne (art. 62a cpv. 2 lett. c dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 – RU 2004 4279 4653).
-[^67]: RS 210
-[^68]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^66]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^67]: Abrogato dall’all. n. 3 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), con effetto dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^68]: Dal 1° gen. 2005: 64 anni per le donne (art. 62a cpv. 2 lett. c dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 – RU 2004 4279 4653).
 [^69]: RS 210
 [^70]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^71]: RS 831.20. Ora: art. 28 cpv. 1 e 29 cpv. 1−3 LAI.
-[^72]: Nuovo testo giusta il n. II 3 della LF del 9 ott. 1986 (2a revisione dell’AI), in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
-[^73]: Nuovo testo giusta dall’all. n. 6 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^74]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199). Vedi anche la disp. fin. della mod. del 18 mar. 2011 alla fine del presente testo.
-[^75]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^76]: Introdotto dall’all. n. 6 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^77]: RS 831.20
-[^78]: Introdotto dall’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^79]: RS 830.1
-[^80]: Nuovo testo giusta il n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209)
-[^81]: Introdotto dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209).
-[^82]: Nuovo testo giusta l’all. n. 3 della L del 17 dic. 1993 sul libero passaggio, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^83]: RS 831.42
-[^84]: Abrogati dall’all. n. 3 della L del 17 dic. 1993 sul libero passaggio con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^85]: Introdotta dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372 2378; FF 1992 VI 209).
-[^86]: RS 831.42
-[^87]: RS 220
-[^88]: Nuova espr. giusta il n. I 6 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381). Di detta mod. é tenuto conto in tutto il presente testo.
-[^89]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^90]: RS 210
-[^91]: RS 272
-[^92]: RS 831.42
-[^93]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^94]: Nuovo testo giusta il n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^95]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^96]: Nuovo testo giusta il n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^97]: Nuovo testo giusta il n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^98]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^99]: Originario art. 30f.
-[^100]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^101]: Introdotto dal n. I della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
-[^102]: RS 220
-[^103]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^104]: Abrogato dall’all. n. 10 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^105]: Introdotto dall’all. n. 10 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^106]: Nuovo testo giusta l’all. n. 2 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
-[^107]: RS 833.1
-[^108]: Introdotto dall’all. n. 2 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
-[^109]: Introdotto dall’all. n. 2 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
-[^110]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^111]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^112]: Nuovo testo giusta l’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^113]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^114]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^115]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^116]: L’art. 13a era previsto dall’11a revisione dell’AVS del 3 ott. 2003 che é stata respinta nella votazione popolare del 16 mag. 2004 (vedi FF 2004 3529).
-[^117]: Abrogato dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), con effetto dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^118]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^119]: Nuovo testo del per. giusta il n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209)
-[^120]: Abrogato dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, con effetto dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209).
-[^121]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^122]: RS 220
-[^123]: RS 831.425
-[^124]: Nuovo importo giusta l’art. 5 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, nel testo della mod. del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4621).
-[^125]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^126]: Nuovo testo giusta l’art. 117a della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° lug. 1997 (RU 1982 2184; FF 1980 III 469).
-[^127]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^128]: Introdotto dal n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^129]: Nuovo testo giusta l’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^130]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2014 (RU 2011 3385, 2013 2253; FF 2008 7339).
-[^131]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^132]: RS 831.10
-[^133]: Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^134]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 per il cpv. 2 n. 7 a 9, 12 a 14, 16 (ad accezione dell’art. 66, cpv. 4), 17, 19 a 23 e 26, dal 1° gen. 2005 per i cpv. 1 e 2 n. 3 a 6, 10, 11, 15, 16 (art. 66 cpv. 4), 18, dal 1° gen. 2006 per il cpv. 2 n. 1, 24 e 25 (RU 2004 1677; FF 2000 2341).
-[^135]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^136]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
-[^137]: L’art. 13a è privo d’oggetto in seguito al rigetto dell’11a revisione dell’AVS del 3 ott. 2003 (FF 2004 3529).
-[^138]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^139]: Originaria lett. 3a. Introdotto dall’all. n. 6 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^140]: Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^141]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^142]: Introdotto dal n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^143]: Originario 6a. Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^144]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^145]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^146]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^147]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^148]: Nuovo testo giusta il n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
-[^149]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^150]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^151]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^152]: Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^153]: Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^154]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2015 (RU 2011 3385, 2013 2253; FF 2008 7339).
-[^155]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^156]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^157]: Abrogato dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), con effetto dal 1° gen. 2015 (RU 2011 3385, 2013 2253; FF 2008 7339).
-[^158]: Introdotti dal n. I della LF del 3 ott. 2003 (1a revisione della LPP) (RU 2004 1677; FF 2000 2341). Abrogati dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^159]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012, con eccezione del cpv. 6 che entra in vigore il 1° gen. 2015 (RU 2011 3385, 2013 2253; FF 2008 7339).
-[^160]: RS 220
-[^161]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
-[^162]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^163]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
-[^164]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^165]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^166]: Nuovo testo giusta l’all. n. 22 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^167]: RS 220
-[^168]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^169]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^170]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^171]: RS 221.302
-[^172]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
-[^173]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^174]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^175]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^176]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^177]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^178]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP (RU 2004 1677; FF 2000 2341). Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
-[^179]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^180]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^181]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^182]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^183]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^184]: Nuovo testo giusta il n. I 14 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale (RU 2006 5599; FF 2006 7109).
-[^185]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^186]: RS 831.42
-[^187]: Introdotto dal n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
-[^188]: Introdotto dal n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
-[^189]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^190]: RS 210
-[^191]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^192]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^193]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^194]: Originario Tit. secondo.
-[^195]: RS 172.021
-[^196]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
-[^197]: Nuovo testo giusta il n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
-[^198]: RS 831.42
-[^199]: Nuovo testo giusta il n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
-[^200]: Introdotta dal n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
-[^201]: Introdotta dal n. I 7 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I 6 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
-[^202]: Ora: Unione europea
-[^203]: Introdotta dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^204]: RS 831.10
-[^205]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^206]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^207]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
-[^208]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^209]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
-[^210]: RS 831.42
-[^211]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1998 (RU 1996 3067 1998 1573; FF 1996 I 493 509).
-[^212]: Introdotto dal n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
-[^213]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^214]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^215]: Introdotta dall’art. 117a della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° lug. 1997 (RU 1982 2184; FF 1980 III 469).
-[^216]: Introdotta dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^217]: RS 281.1
-[^218]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^219]: RS 831.42
-[^220]: Introdotto dall’all. n. 3 della L sul libero passaggio del 17 dic. 1993, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
-[^221]: Introdotto dal n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
-[^222]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^223]: Introdotto dal n. I della LF del 25 set. 2020, in vigore dal 26 set. 2020 al 25 set. 2023 (RU 2020 3845; FF 2020 5631).
-[^224]: Originario Tit. terzo. Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^225]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^226]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^227]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^228]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^229]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^230]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^231]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^232]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^233]: Introdotta dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^234]: RS 210
-[^235]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^236]: Introdotto dall’all. n. 10 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
-[^237]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^238]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^239]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^240]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP) (RU 2004 1677; FF 2000 2341). Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^241]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^242]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012, il cpv. 1 entra in vigore il 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
-[^243]: RS 170.32
-[^244]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^245]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^246]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^71]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191). Vedi anche le disp trans. alla fine del presente testo.
+[^72]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^73]: RS 830.1
+[^74]: RS 210
+[^75]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^76]: RS 831.20. Ora: art. 28 cpv. 1 e 29 cpv. 1−3 LAI.
+[^77]: Nuovo testo giusta il n. II 3 della LF del 9 ott. 1986 (2a revisione dell’AI), in vigore dal 1° gen. 1988 (RU 1987 447; FF 1985 I 17).
+[^78]: Nuovo testo giusta dall’all. n. 6 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^79]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199). Vedi anche la disp. fin. della mod. del 18 mar. 2011 alla fine del presente testo.
+[^80]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^81]: Introdotto dall’all. n. 6 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^82]: RS 831.20
+[^83]: Introdotto dall’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^84]: RS 830.1
+[^85]: Nuovo testo giusta il n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209)
+[^86]: Introdotto dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209).
+[^87]: Nuovo testo giusta l’all. n. 3 della L del 17 dic. 1993 sul libero passaggio, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^88]: RS 831.42
+[^89]: Abrogati dall’all. n. 3 della L del 17 dic. 1993 sul libero passaggio con effetto dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^90]: Introdotta dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372 2378; FF 1992 VI 209).
+[^91]: RS 831.42
+[^92]: RS 220
+[^93]: Nuova espr. giusta il n. I 6 della LF del 20 dic. 2019 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4525; FF 2019 3381). Di detta mod. é tenuto conto in tutto il presente testo.
+[^94]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^95]: RS 210
+[^96]: RS 272
+[^97]: RS 831.42
+[^98]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^99]: Nuovo testo giusta il n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^100]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^101]: Nuovo testo giusta il n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^102]: Nuovo testo giusta il n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^103]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^104]: Originario art. 30f.
+[^105]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^106]: Introdotto dal n. I della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
+[^107]: RS 220
+[^108]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^109]: Abrogato dall’all. n. 10 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^110]: Introdotto dall’all. n. 10 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^111]: Nuovo testo giusta l’all. n. 2 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
+[^112]: RS 833.1
+[^113]: Introdotto dall’all. n. 2 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
+[^114]: Introdotto dall’all. n. 2 della LF del 25 set. 2015 (Assicurazione contro gli infortuni e prevenzione degli infortuni), in vigore dal 1° gen. 2017 (RU 2016 4375; FF 2008 4703, 2014 6835).
+[^115]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^116]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^117]: Nuovo testo giusta l’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^118]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
+[^119]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^120]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^121]: L’art. 13a era previsto dall’11a revisione dell’AVS del 3 ott. 2003 che é stata respinta nella votazione popolare del 16 mag. 2004 (vedi FF 2004 3529).
+[^122]: Abrogato dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), con effetto dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^123]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^124]: Nuovo testo del per. giusta il n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209)
+[^125]: Nuovo testo giusta l’all. n. 3 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 (RU 2015 4299 5017, 2020 5; FF 2014 489).
+[^126]: RS 210
+[^127]: RS 831.42
+[^128]: RS 220
+[^129]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^130]: RS 220
+[^131]: RS 831.425
+[^132]: Nuovo importo giusta l’art. 5 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, nel testo della mod. del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4621).
+[^133]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^134]: Nuovo testo giusta l’art. 117a della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° lug. 1997 (RU 1982 2184; FF 1980 III 469).
+[^135]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^136]: Introdotto dal n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^137]: Nuovo testo giusta l’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^138]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2014 (RU 2011 3385, 2013 2253; FF 2008 7339).
+[^139]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^140]: Nuova espr. giusta l’all. n. 29 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto in tutto il presente testo.
+[^141]: RS 831.10
+[^142]: Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^143]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 per il cpv. 2 n. 7 a 9, 12 a 14, 16 (ad accezione dell’art. 66, cpv. 4), 17, 19 a 23 e 26, dal 1° gen. 2005 per i cpv. 1 e 2 n. 3 a 6, 10, 11, 15, 16 (art. 66 cpv. 4), 18, dal 1° gen. 2006 per il cpv. 2 n. 1, 24 e 25 (RU 2004 1677; FF 2000 2341).
+[^144]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^145]: Nuovo testo giusta il n. I della LF dell’11 dic. 2009 (Misure per agevolare la partecipazione al mercato del lavoro dei lavoratori anziani), in vigore dal 1° gen. 2011 (RU 2010 4427; FF 2007 5199).
+[^146]: L’art. 13a è privo d’oggetto in seguito al rigetto dell’11a revisione dell’AVS del 3 ott. 2003 (FF 2004 3529).
+[^147]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^148]: Originaria lett. 3a. Introdotto dall’all. n. 6 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^149]: Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^150]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^151]: Introdotta dall’all. n. 3 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 (RU 2015 4299 5017, 2020 5; FF 2014 489).
+[^152]: Introdotto dal n. II 2 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^153]: Originario 6a. Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^154]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^155]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^156]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^157]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^158]: Nuovo testo giusta il n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^159]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^160]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^161]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^162]: Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^163]: Introdotto dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^164]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2015 (RU 2011 3385, 2013 2253; FF 2008 7339).
+[^165]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^166]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^167]: Abrogato dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), con effetto dal 1° gen. 2015 (RU 2011 3385, 2013 2253; FF 2008 7339).
+[^168]: Introdotti dal n. I della LF del 3 ott. 2003 (1a revisione della LPP) (RU 2004 1677; FF 2000 2341). Abrogati dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^169]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012, con eccezione del cpv. 6 che entra in vigore il 1° gen. 2015 (RU 2011 3385, 2013 2253; FF 2008 7339).
+[^170]: RS 220
+[^171]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
+[^172]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^173]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
+[^174]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^175]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^176]: Nuovo testo giusta l’all. n. 22 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^177]: RS 220
+[^178]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^179]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^180]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^181]: RS 221.302
+[^182]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
+[^183]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^184]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^185]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^186]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^187]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^188]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP (RU 2004 1677; FF 2000 2341). Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
+[^189]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^190]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^191]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^192]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^193]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^194]: Nuovo testo giusta il n. I 14 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale (RU 2006 5599; FF 2006 7109).
+[^195]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^196]: RS 831.42
+[^197]: Introdotto dal n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^198]: Introdotto dal n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^199]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^200]: RS 210
+[^201]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^202]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^203]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^204]: Originario Tit. secondo.
+[^205]: RS 172.021
+[^206]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
+[^207]: Nuovo testo giusta il n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
+[^208]: RS 831.42
+[^209]: Nuovo testo giusta il n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^210]: Introdotta dal n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
+[^211]: Introdotta dal n. I 7 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I 6 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
+[^212]: Ora: Unione europea
+[^213]: Introdotta dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^214]: RS 831.10
+[^215]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^216]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^217]: Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
+[^218]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^219]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
+[^220]: RS 831.42
+[^221]: Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1998 (RU 1996 3067 1998 1573; FF 1996 I 493 509).
+[^222]: Introdotto dal n. II 1 della LF del 18 dic. 1998, in vigore dal 1° mag. 1999 (RU 1999 1384; FF 1998 4409).
+[^223]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^224]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^225]: Introdotta dall’art. 117a della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione, in vigore dal 1° lug. 1997 (RU 1982 2184; FF 1980 III 469).
+[^226]: Introdotta dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^227]: RS 281.1
+[^228]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^229]: RS 831.42
+[^230]: Introdotto dall’all. n. 3 della L sul libero passaggio del 17 dic. 1993, in vigore dal 1° gen. 1995 (RU 1994 2386; FF 1992 III 477).
+[^231]: Introdotto dal n. I della LF del 20 dic. 2006 (Cambiamento dell’istituto di previdenza), in vigore dal 1° mag. 2007 (RU 2007 1803; FF 2005 5283 5295).
+[^232]: Introdotto dall’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^233]: Introdotto dal n. I della LF del 25 set. 2020, in vigore dal 26 set. 2020 al 25 set. 2023 (RU 2020 3845; FF 2020 5631).
+[^234]: Originario Tit. terzo. Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^235]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^236]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^237]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^238]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^239]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^240]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^241]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^242]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^243]: Introdotta dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^244]: RS 210
+[^245]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^246]: Introdotto dall’all. n. 10 della LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 [^247]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^248]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 6337; FF 2016 6149 7331).
-[^249]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^250]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 6337; FF 2016 6149 7331).
-[^251]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^252]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^253]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^254]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^255]: RS 831.42
+[^248]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^249]: Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^250]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP) (RU 2004 1677; FF 2000 2341). Abrogato dal n. I della LF del 19 mar. 2010 (Riforma strutturale), con effetto dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^251]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^252]: Nuovo testo giusta il n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012, il cpv. 1 entra in vigore il 1° ago. 2011 (RU 2011 3393; FF 2007 5199).
+[^253]: RS 170.32
+[^254]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^255]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 [^256]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^257]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^258]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^259]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^260]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^261]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^262]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^263]: Abrogato dall’all. n. II 3 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
-[^264]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^265]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^266]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
-[^267]: Abrogato dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), con effetto dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^268]: Abrogato dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), con effetto dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^269]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^270]: RS 831.42
-[^271]: Introdotto dall’all. n. 3 della L sul libero passaggio del 17 dic. 1993 (RU 1994 2386; FF 1992 III 477). Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
-[^272]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
-[^273]: Vedi anche la disp. trans. della mod. del 17 dic. 2010 alla fine del presente testo.
-[^274]: Vedi anche la disp. trans. della mod. del 17 dic. 2010 alla fine del presente testo.
-[^275]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^276]: RS 831.42
-[^277]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^278]: Abrogato dall’all. n. 109 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^279]: Nuovo testo giusta il n. I 14 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale (RU 2006 5599; FF 2006 7109).
-[^280]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-[^281]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^282]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^283]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^284]: RS 311.0
+[^257]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^258]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 6337; FF 2016 6149 7331).
+[^259]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^260]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 6337; FF 2016 6149 7331).
+[^261]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^262]: Nuovo testo giusta il n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^263]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^264]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^265]: RS 831.42
+[^266]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^267]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^268]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^269]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^270]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^271]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^272]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^273]: Abrogato dall’all. n. II 3 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+[^274]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^275]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^276]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° apr. 2004 (RU 2004 1677; FF 2000 2341).
+[^277]: Abrogato dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), con effetto dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^278]: Abrogato dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), con effetto dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^279]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^280]: RS 831.42
+[^281]: Introdotto dall’all. n. 3 della L sul libero passaggio del 17 dic. 1993 (RU 1994 2386; FF 1992 III 477). Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° gen. 1997 (RU 1996 3067; FF 1996 I 493 509).
+[^282]: Introdotto dal n. I della LF del 17 dic. 2010 (Finanziamento degli istituti di previdenza degli enti di diritto pubblico), in vigore dal 1° gen. 2012 (RU 2011 3385; FF 2008 7339).
+[^283]: Vedi anche la disp. trans. della mod. del 17 dic. 2010 alla fine del presente testo.
+[^284]: Vedi anche la disp. trans. della mod. del 17 dic. 2010 alla fine del presente testo.
 [^285]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^286]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^287]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^288]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
-[^289]: RS 311.0
-[^290]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^291]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^292]: Nuovo testo giusta l’all. 1 n. II 29 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^293]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^294]: Nuovo testo giusta l’all. n. 109 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^295]: Nuovo testo giusta il n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
-[^296]: Nuovo testo giusta il n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
-[^297]: Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998 (RU 1999 2374; FF 1999 3). Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2341).
-[^298]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2341).
-[^299]: RS 831.42. Ora: art. 22d LFLP.
-[^300]: Nuovo testo giusta l’all. n. 29 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^301]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2341).
-[^302]: Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
-[^303]: Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^304]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
-[^305]: Introdotto dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209).
-[^306]: Originario Tit. secondo.
-[^307]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
-[^308]: Nuovo testo giusta l’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^309]: Introdotta dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^310]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
-[^311]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
-[^312]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
-[^313]: RS 281.1
-[^314]: Introdotto dall’all. n. 27 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
-[^315]: RS 210
-[^316]: Introdotta dall’all. n. 10 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogata dall’all. n. II 16 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^317]: Introdotta dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
-[^318]: RS 642.11
-[^319]: RS 431.01
-[^320]: Introdotta dall’all. n. 5 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^321]: RS 831.20
-[^322]: Introdotto dall’all. n. 10 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 16 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^323]: RS 121
-[^324]: RS 642.21
-[^325]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 e dal 1° apr. 2004 per il cpv. 2 (RU 2004 1677; FF 2000 2341).
-[^326]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^327]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^328]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
-[^329]: Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^330]: Abrogato dall’all. n. 10 della LF del 9 ott. 1992 sulla statistica federale, con effetto dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
-[^331]: Introdotta dal n. I 7 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^332]: Nuovo testo giusta l’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^333]: Nuovo testo giusta l’all. n. 4 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^334]: RS 0.142.112.681
-[^335]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^336]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^337]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^338]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modali-tà di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^339]: RS 0.632.31
-[^340]: RS 0.142.112.681
-[^341]: RS 0.632.31
-[^342]: RS 0.142.112.681
-[^343]: RS 0.632.31
-[^344]: Introdotto dall’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^345]: RS 830.1
-[^346]: Originaria Parte settima.
-[^347]: Abrogati dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^348]: Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^349]: Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998 (RU 1999 2374; FF 1999 3). Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^350]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
-[^351]: Per. abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^352]: Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^353]: Art. 1 dell’O del 29 giu. 1983 (RU 1983 827).
-[^354]: RU 1996 3067. Abrogate dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^355]: RU 2004 1677; FF 2000 2341
-[^356]: Dal 1° gen. 2005: entro l’età di 55–64 anni per le donne (art. 62a cpv. 2 lett. b dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 – RU 2004 4279 4653).
-[^357]: RS 831.42
-[^358]: RU 1983 797
-[^359]: RS 831.20
-[^360]: RU 2010 4427; FF 2007 5199
-[^361]: Nuova versione, primo messaggio, FF 2006 1823
-[^362]: FF 2009 19
-[^363]: RU 2011 3393; FF 2007 5199
-[^364]: RU 2011 3385; FF 2008 7339
-[^365]: RU 2011 3385,2013 2253; FF 2008 7339
-[^366]: RS 220
-[^367]: RU 2011 5659; FF 2010 1603
-[^368]: RS 831.20
+[^286]: RS 831.42
+[^287]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^288]: Abrogato dall’all. n. 109 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^289]: Nuovo testo giusta il n. I 14 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale (RU 2006 5599; FF 2006 7109).
+[^290]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^291]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^292]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^293]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+[^294]: RS 311.0
+[^295]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^296]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^297]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^298]: Introdotto dal n. I della LF del 19 mar. 2010 (Riforma strutturale), in vigore dal 1° gen. 2012 (RU 2011 3393; FF 2007 5199).
+[^299]: RS 311.0
+[^300]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^301]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^302]: Nuovo testo giusta l’all. 1 n. II 29 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^303]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^304]: Nuovo testo giusta l’all. n. 109 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^305]: Nuovo testo giusta il n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+[^306]: Nuovo testo giusta il n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+[^307]: Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998 (RU 1999 2374; FF 1999 3). Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2341).
+[^308]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2341).
+[^309]: RS 831.42. Ora: art. 22d LFLP.
+[^310]: Nuovo testo giusta l’all. n. 29 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^311]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2006 (RU 2004 1677; FF 2000 2341).
+[^312]: Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+[^313]: Nuovo testo giusta il n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^314]: Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 4635; FF 2003 5557).
+[^315]: Introdotto dal n. I della LF del 17 dic. 1993 sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal 1° gen. 1995 (RU 1994 2372; FF 1992 VI 209).
+[^316]: Originario Tit. secondo.
+[^317]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
+[^318]: Nuovo testo giusta l’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^319]: Introdotta dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^320]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
+[^321]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
+[^322]: Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
+[^323]: Introdotta dall’all. n. 3 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2022 (RU 2015 4299 5017, 2020 5; FF 2014 489).
+[^324]: RS 281.1
+[^325]: Introdotto dall’all. n. 27 della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), in vigore dal 1° gen. 2013 (RU 2011 725; FF 2006 6391).
+[^326]: RS 210
+[^327]: Introdotta dall’all. n. 10 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Abrogata dall’all. n. II 16 della LF del 25 set. 2015 sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^328]: Introdotta dall’all. n. 9 della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^329]: RS 642.11
+[^330]: RS 431.01
+[^331]: Introdotta dall’all. n. 5 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^332]: RS 831.20
+[^333]: Introdotto dall’all. n. 10 della LF del 23 dic. 2011 (RU 2012 3745; FF 2007 4613, 2010 6923). Nuovo testo giusta l’all. n. II 16 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^334]: RS 121
+[^335]: RS 642.21
+[^336]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 e dal 1° apr. 2004 per il cpv. 2 (RU 2004 1677; FF 2000 2341).
+[^337]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^338]: Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^339]: Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2689; FF 2000 205).
+[^340]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^341]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Ulteriore sviluppo dell’AI), in vigore dal 1° gen. 2022 (RU 2021 705; FF 2017 2191).
+[^342]: Abrogato dall’all. n. 10 della LF del 9 ott. 1992 sulla statistica federale, con effetto dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
+[^343]: Introdotta dal n. I 7 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^344]: Nuovo testo giusta l’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^345]: Nuovo testo giusta l’all. n. 4 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^346]: RS 0.142.112.681
+[^347]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^348]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^349]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^350]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modali-tà di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^351]: RS 0.632.31
+[^352]: RS 0.142.112.681
+[^353]: RS 0.632.31
+[^354]: RS 0.142.112.681
+[^355]: RS 0.632.31
+[^356]: Introdotto dall’all. n. 4 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^357]: RS 830.1
+[^358]: Originaria Parte settima.
+[^359]: Abrogati dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^360]: Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^361]: Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998 (RU 1999 2374; FF 1999 3). Abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^362]: Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal 1° gen. 2005 (RU 2004 1677; FF 2000 2341).
+[^363]: Per. abrogato dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^364]: Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^365]: Art. 1 dell’O del 29 giu. 1983 (RU 1983 827).
+[^366]: RU 1996 3067. Abrogate dal n. II 41 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^367]: RU 2004 1677; FF 2000 2341
+[^368]: Dal 1° gen. 2005: entro l’età di 55–64 anni per le donne (art. 62a cpv. 2 lett. b dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 – RU 2004 4279 4653).
 [^369]: RS 831.42
-[^370]: RU 2020 585
-[^371]: RU 2020 3835; FF 2020 5797
-[^372]: Le mod. possono essere consultate alla RU 1983 797.
+[^370]: RU 1983 797
+[^371]: RS 831.20
+[^372]: RU 2010 4427; FF 2007 5199
+[^373]: Nuova versione, primo messaggio, FF 2006 1823
+[^374]: FF 2009 19
+[^375]: RU 2011 3393; FF 2007 5199
+[^376]: RU 2011 3385; FF 2008 7339
+[^377]: RU 2011 3385,2013 2253; FF 2008 7339
+[^378]: RS 220
+[^379]: RU 2011 5659; FF 2010 1603
+[^380]: RS 831.20
+[^381]: RS 831.42
+[^382]: RU 2020 5853835; FF 2020 5797 (in vigore fino al 31 dic. 2021).
+[^383]: RU 2021 705; FF 2017 2191
+[^384]: RS 830.1
+[^385]: Le mod. possono essere consultate alla RU 1983 797.
