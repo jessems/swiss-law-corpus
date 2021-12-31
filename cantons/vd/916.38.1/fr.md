@@ -3,92 +3,75 @@ jurisdiction: "VD"
 number: "916.38.1"
 title: "RÈGLEMENT fixant le tarif des indemnités dues aux inspecteurs des ruchers"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/209766/fr"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/916.38.1?id=5e2dcd87-7f7e-4a72-8f72-123233dd2483"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20372"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.05.2005 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 15.10.2021
-
 RÈGLEMENT
-916.38.1
+
 fixant le tarif des indemnités dues aux inspecteurs des ruchers
+
 (Ri-IR)
+
 du 27 avril 2005
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 25 mai 1970 d'application de la législation fédérale sur les épizooties [A] et son
-règlement d'exécution du 15 juin 1970 [B]
+
+vu la loi du 25 mai 1970 d'application de la législation fédérale sur les épizooties[^1] et son règlement d'exécution du 15 juin 1970[^2]
+
 vu le préavis du Département de l'économie
+
 arrête
-[A] Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
-[B] Règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
 
-Art. 1
-1 Les inspecteurs des ruchers reçoivent les indemnités ci-après (frais de repas compris) :
+###### Art. 1[^3]
 
-a.
-
-b.
-
-c.
+<sup>1</sup> Les inspecteurs des ruchers reçoivent les indemnités ci-après (frais de repas compris) :
 
 Par journée de 8 heures :
-1.
 
-inspecteur cantonal : fr. 225.-
-
-2.
-
-inspecteur régional : Fr. 187.50
+| a) | inspecteur cantonal ou inspecteur cantonal suppléant | Fr. 263.- |
+|---|---|---|
+| b) | inspecteur régional | Fr. 234.- |
 
 Par demi-journée de 4 heures :
-1.
 
-inspecteur cantonal : Fr. 120.-
+| a) | inspecteur cantonal ou inspecteur cantonal suppléant | Fr. 140.- |
+|---|---|---|
+| b) | inspecteur régional | Fr. 131.- |
 
-2.
+Par heure si la durée du travail est inférieure à 4 heures ou par heure supplémentaire si elle est supérieure à 8 heures ou supérieure à la durée de la demi-journée mais inférieure à celle de la journée entière :
 
-inspecteur régional : Fr. 105.-
+| a) | inspecteur cantonal ou inspecteur cantonal suppléant | Fr. 45.- |
+|---|---|---|
+| b) | inspecteur régional | Fr. 40.- |
 
-Par heure si la durée du travail est inférieure à 4 heures ou par heure supplémentaire si elle est
-supérieure à 8 heures ou supérieure à la durée de la demi-journée mais inférieure à celle de la journée
-entière :
-1.
+###### Art. 2[^4]
 
-inspecteur cantonal : Fr. 37.50
+<sup>1</sup> Les inspecteurs des ruchers reçoivent en outre, pour leurs déplacements, une indemnité de transport de 70 centimes par kilomètre, dès leur domicile.
 
-2.
+<sup>2</sup> Lorsque plusieurs vacations ont lieu dans la même journée, l'indemnité de transport est calculée sur la base du circuit le plus court.
 
-inspecteur régional : Fr. 30.-
+###### Art. 3[^5]
 
-Art. 2
-1 L'inspecteur cantonal et les inspecteurs régionaux reçoivent en outre, pour leurs déplacements, une
+<sup>1</sup> Les frais de formation, y compris les frais de transport et de déplacement sont à la charge du service vétérinaire.
 
-indemnité de transport de 64 centimes par kilomètre, dès leur domicile.
+###### Art. 4[^6]
 
-1
+<sup>1</sup> Au 30 juin et au 30 septembre, les inspecteurs des ruchers remettent leurs notes de vacation au service vétérinaire pour paiement.
 
-2 Lorsque plusieurs vacations ont lieu dans la même journée, l'indemnité de transport est calculée sur
+###### Art. 5
 
-la base du circuit le plus court.
+<sup>1</sup> Le règlement du 7 décembre 1990 sur le même objet est abrogé.
 
-Art. 3
-1 Pour la formation de base et les cours de perfectionnement, seule l'indemnité de transport est payée.
+###### Art. 6
 
-Art. 4
-1 Au 30 juin et au 30 septembre, les inspecteurs régionaux remettent leurs notes de vacations à
+<sup>1</sup> Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2005.
 
-l'inspecteur cantonal qui, après contrôle et visa, les transmet accompagnées de ses propres vacations
-au Service vétérinaire pour paiement.
-
-Art. 5
-1 Le règlement du 7 décembre 1990 sur le même objet est abrogé.
-
-Art. 6
-1 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le
-
-1er mai 2005.
-
-2
+[^1]: Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
+[^2]: Règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^3]: Historique: Modif. 1 du 06.10.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
+[^4]: Historique: Modif. 1 du 06.10.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
+[^5]: Historique: Modif. 1 du 06.10.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
+[^6]: Historique: Modif. 1 du 06.10.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
