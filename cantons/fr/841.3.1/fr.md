@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/6719/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/7067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
 
-du 16.11.1965 (version entrée en vigueur le 01.01.2021)
+du 16.11.1965 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -143,7 +143,7 @@ Décrète:
 
 ###### Art. 22 Disposition transitoire
 
-<sup>1</sup> Jusqu'au 31 décembre 2021, l'Etat prend en charge 100 % de la contribution prévue à l'article 14 al. 1 let. b.
+<sup>1</sup> Jusqu'à l'entrée en vigueur du premier paquet du désenchevêtrement des tâches entre l'Etat et les communes (DETTEC), l'Etat prend en charge 100 % de la contribution prévue à l'article 14 al. 1 let. b.
 
 <sup>2</sup> Durant cette période, l'application des dispositions de l'article 15 est suspendue.
 
@@ -222,6 +222,7 @@ BL/AGS 1965 f 192 / d 195
 | 18.09.2020 | Art. 2 al. 2 | introduit | 01.01.2021 | 2020_122 |
 | 18.09.2020 | Art. 12a | introduit | 01.01.2021 | 2020_122 |
 | 18.09.2020 | Art. 13 al. 2<sup>bis</sup> | modifié | 01.01.2021 | 2020_122 |
+| 02.11.2021 | Art. 22 al. 1 | modifié | 01.01.2022 | 2021_137 |
 
 # Tableau des modifications – Par article
 
@@ -280,5 +281,6 @@ BL/AGS 1965 f 192 / d 195
 | Art. 22 | modifié | 11.11.2010 | 01.01.2011 | 2010_123 |
 | Art. 22 | modifié | 17.11.2015 | 01.01.2016 | 2015_113 |
 | Art. 22 al. 1 | modifié | 13.12.2018 | 01.01.2019 | 2018_123 |
+| Art. 22 al. 1 | modifié | 02.11.2021 | 01.01.2022 | 2021_137 |
 
 [^1]: Actuellement: Direction de la santé et des affaires sociales.
