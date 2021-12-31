@@ -1,46 +1,42 @@
 ---
 jurisdiction: "VD"
 number: "221.315.1"
-title: "ARRÊTÉ sur l'obligation de l'utilisation de la formule officielle au changement de locataire"
+title: "ARRÊTÉ sur l'obligation de l'utilisation de la formule officielle au changement de locataire pour l'année 2022"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200713/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18465"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 24.03.2021
+Entrée en vigueur dès le 01.01.2022 (Actuelle)
+Document généré le : 25.01.2022
 
 ARRÊTÉ
 221.315.1
 sur l'obligation de l'utilisation de la formule officielle au
-changement de locataire
+changement de locataire pour l'année 2022
 (ALFOCL)
-du 16 décembre 2020
+du 19 janvier 2022
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 4 de la loi du 7 mars 1993 sur l'utilisation d'une formule officielle au changement de
-locataire [A]
+locataire
 vu le préavis du Département des institutions et du territoire
 arrête
-[A] Loi du 07.03.1993 sur l'utilisation d'une formule officielle au changement de locataire (BLV
-
-221.315)
-
 Art. 1
 
 Formule officielle
 
-1 Pour l'année civile 2021, l'utilisation de la formule officielle au changement de locataire dûment
+1 Pour l'année civile 2022, l'utilisation de la formule officielle au changement de locataire dûment
 
-agréée par le canton, au contenu conforme au spécimen annexé, est obligatoire dans tous les districts,
-sauf dans ceux d'Aigle et de Broye-Vully.
+agréée par le canton, au contenu conforme au spécimen annexé, n'est pas obligatoire dans les districts
+d'Aigle, de Broye-Vully et du Jura-Nord vaudois, à l'exclusion de la Commune d'Yverdon-les-Bains.
 
 Art. 2
 
 Abrogation
 
-1 L'arrêté du 26 mars 2014 sur l'obligation de l'utilisation de la formule officielle au changement de
+1 L'arrêté du 16 décembre 2020 sur l'obligation de l'utilisation de la formule officielle au changement de
 
 locataire est abrogé.
 
@@ -50,7 +46,7 @@ Exécution
 
 1 Le Département des institutions et du territoire est chargé de l'exécution du présent arrêté qui entre
 
-en vigueur le 1er janvier 2021.
+en vigueur le 1er janvier 2022.
 
 Annexes
 1. Spécimen de formule officielle au changement de locataire
