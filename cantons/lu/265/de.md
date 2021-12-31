@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/3081/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/3869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Ve
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.07.2017)
+vom 26.03.2013 (Stand 01.01.2022)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -330,8 +330,13 @@ beschliesst:
 <sup>1</sup> Es werden folgende Gebühren verrechnet:
 
 - a. nachträgliche Akteneinsicht
-- b. Abgabe eines anonymisierten Urteils/Entscheids
-- c. Abgabe eines nicht anonymisierten Urteils/Entscheids
+- b. \* Abgabe eines anonymisierten Urteils/Entscheids
+  -  Seite 1–5
+  -  Seite 6–50
+  -  ab Seite 51
+- c. \* Abgabe eines nicht anonymisierten Urteils/Entscheids
+  -  Seite 1–50
+  -  ab Seite 51
 - d. Rechtskrafts- bzw. Vollstreckbarkeitsbescheinigungen (mehr als 3 Monate nach Zustellung Urteil/Entscheid)
 - e. Kopieren von Schriftstücken
   -  A4-Kopie schwarz-weiss
@@ -376,6 +381,13 @@ G 2013 116
 | § 23 | 12.06.2017 | 01.07.2017 | Titel geändert | G 2017-069 |
 | § 23 Abs. 5 | 12.06.2017 | 01.07.2017 | eingefügt | G 2017-069 |
 | § 32 Abs. 4 | 12.06.2017 | 01.07.2017 | eingefügt | G 2017-069 |
+| § 36 Abs. 1, b. | 23.11.2021 | 01.01.2022 | geändert | G 2021-081 |
+| § 36 Abs. 1, b., 1. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
+| § 36 Abs. 1, b., 2. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
+| § 36 Abs. 1, b., 3. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
+| § 36 Abs. 1, c. | 23.11.2021 | 01.01.2022 | geändert | G 2021-081 |
+| § 36 Abs. 1, c., 1. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
+| § 36 Abs. 1, c., 2. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -389,6 +401,13 @@ G 2013 116
 | 12.06.2017 | 01.07.2017 | § 23 | Titel geändert | G 2017-069 |
 | 12.06.2017 | 01.07.2017 | § 23 Abs. 5 | eingefügt | G 2017-069 |
 | 12.06.2017 | 01.07.2017 | § 32 Abs. 4 | eingefügt | G 2017-069 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b. | geändert | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b., 1. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b., 2. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b., 3. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c. | geändert | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 1. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 2. | eingefügt | G 2021-081 |
 
 [^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189)
 [^2]: SRL Nr. 40
