@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20211001-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-461-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung von Sport und Bewegung
 
 (Sportförderungsverordnung, SpoFöV)
 
-vom 23. Mai 2012 (Stand am 1. Oktober 2021)
+vom 23. Mai 2012 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -261,7 +261,7 @@ J+S-Expertinnen und -Experten bilden J+S-Leiterinnen und -Leiter, J+S-Coaches so
 
 <sup>3</sup> Fällt die Anerkennung eines J+S-Kadermitglieds während eines laufenden J+S-Angebots dahin, so kann dieses bis zum Ende bereits begonnener Kurse oder Lager eingesetzt bleiben; handelt es sich beim betroffenen Kadermitglied um einen J+S-Coach, so kann dieser bis zum Ende des Angebots eingesetzt bleiben.
 
-<sup>4</sup> J+S-Kadermitglieder, deren Anerkennung gemäss Absatz 1 dahinfallen würde, bleiben vorläufig berechtigt, J+S-Angebote und Angebote der Kaderbildung durchzuführen.[^24]
+<sup>4</sup> J+S-Leiterinnen und -Leiter, die zuletzt im Jahr 2019 eine J+S-Aus- oder -Weiterbildung erfolgreich absolviert haben, bleiben vorläufig berechtigt, J+S-Angebote durchzuführen.[^24]
 
 ###### Art. 21 Sistierung und Entzug von Anerkennungen
 
@@ -352,7 +352,7 @@ Zusätzliche Beiträge können ausgerichtet werden an:
 
 <sup>1</sup> Die Beiträge für J+S-Coaches richten sich nach dem Umfang der Beiträge für die Durchführung der J+S-Angebote. Sie beträgt höchstens 10 Prozent der Gesamtsumme.
 
-<sup>2</sup> Zuschläge nach Artikel 23 Absätze 2 und 3 werden für die Berechnung der Gesamtsumme nicht berücksichtigt. …[^33]
+<sup>2</sup> Zuschläge nach Artikel 23 Absätze 2 und 3 werden für die Berechnung der Gesamtsumme nicht berücksichtigt. ...[^33]
 
 <sup>3</sup> Das VBS legt den Umfang der Beiträge fest.
 
@@ -506,7 +506,7 @@ Das BASPO entzieht die Anerkennung von Kadermitgliedern bei:
 - a. einer strafrechtlichen Verurteilung, welche begründete Zweifel an der Fähigkeit des ESA-Kadermitglieds hinterlässt, weiter seine Aufgaben korrekt wahrnehmen zu können;
 - b. wiederholten Verstössen gegen die Pflichten nach Artikel 35.
 
-<sup>4</sup> ESA-Kadermitglieder, die sich zur Erfüllung ihrer Weiterbildungspflicht fristgerecht zu einem Weiterbildungsmodul angemeldet haben, das wegen der Massnahmen des Bundes zur Bekämpfung des Coronavirus nicht durchgeführt werden kann, bleiben anerkannt.[^42]
+<sup>4</sup> ...[^42]
 
 ### 2. Abschnitt: Weitere Massnahmen der Sport- und Bewegungsförderung[^43]
 
@@ -524,7 +524,7 @@ Das BASPO entzieht die Anerkennung von Kadermitgliedern bei:
 
 ## 4. Kapitel: Nationale Sportverbände
 
-###### Art. 41 Beiträge an den Dachverband des Schweizer Sports[^47]
+###### Art. 41 ...[^47]
 
 <sup>1</sup> Der Dachverband des Schweizer Sports erhält einen jährlichen Beitrag zur Förderung, Entwicklung und Unterstützung des Schweizer Sports.
 
@@ -854,15 +854,13 @@ Die EHSM kann Weiterbildungsstudiengänge anbieten, die zu einem der folgenden A
 
 <sup>4</sup> Das VBS regelt die Ausrichtung und die Studienleistungen der Weiterbildungsstudiengänge sowie die Anforderungen an die Abschlüsse gemäss den Ausführungsbestimmungen zum Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^73].
 
-###### Art. 63a[^74] Anpassungen der Studiengänge während der Covid-19-Pandemie
+###### Art. 63a[^74] Anpassungen der Studiengänge während der Covid-19-Epidemie
 
 <sup>1</sup> Die EHSM kann Studiengänge, Weiterbildungen und Kompetenznachweise, die als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus nicht nach den Vorgaben des jeweils gültigen Modulhandbuchs durchgeführt werden können, bezüglich Inhalt, Zeitpunkt, Form und Umfang in anderer geeigneter Weise, die der Zielsetzung des Studiengangs entspricht, durchführen. Sie kann die Eignungsabklärungen zur Aufnahme ins Studium anpassen.
 
-<sup>2</sup> Die Studienleitung kann die Wiederholung eines bereits wiederholten und ungenügend bewerteten Kompetenznachweises zulassen, wenn der Kompetenznachweis oder die dazugehörige Lehrveranstaltung nach Absatz 1 angepasst wurde.
+<sup>2</sup> Müssen Studierende als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus Lehrveranstaltungen oder Kompetenznachweise verschieben oder absagen, sich von ihnen abmelden oder ihnen fernbleiben, so ergeben sich für sie keine Gebührenfolgen.
 
-<sup>3</sup> Müssen Studierende als Folge der Massnahmen des Bundes zur Bekämpfung des Coronavirus Lehrveranstaltungen oder Kompetenznachweise verschieben oder absagen, sich von ihnen abmelden oder ihnen fernbleiben, so ergeben sich für sie keine Gebührenfolgen.
-
-<sup>4</sup> Studierende, die als Folge eines angeordneten Militär-, Zivilschutz- oder Zivildiensteinsatzes zur Bekämpfung des Coronavirus während mehr als drei Wochen dem Unterricht fernbleiben mussten, haben das Recht, sich nachträglich für das Studiensemester beurlauben zu lassen. Geleistete Studiengebühren werden rückerstattet.
+<sup>3</sup> Studierende, die als Folge eines angeordneten Militär-, Zivilschutz- oder Zivildiensteinsatzes zur Bekämpfung des Coronavirus während mehr als drei Wochen dem Unterricht fernbleiben mussten, haben das Recht, sich nachträglich für das Studiensemester beurlauben zu lassen. Geleistete Studiengebühren werden rückerstattet.
 
 ###### Art. 64[^75]
 
@@ -1160,9 +1158,7 @@ Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember
 
 J+S-Angebote von Organisatoren, die zwischen dem 1. Oktober 2018 und dem 30. September 2021 ein J+S-Angebot abgeschlossen haben, werden bis zum 31. Dezember 2023 auch dann bewilligt, wenn die Organisatoren nicht nach Artikel 10*a* registriert sind.
 
-###### Art. 83d[^100] Übergangsbestimmung zur Änderung vom 20. Mai 2020
-
-Artikel 20 Absatz 4 gilt sinngemäss für J+S-Kadermitglieder, deren Anerkennung gemäss Artikel 20 Absatz 1 zwischen dem 1. Januar 2019 und dem 31. Mai 2020 dahingefallen ist.
+###### Art. 83d[^100]
 
 ###### Art. 84 Inkrafttreten
 
@@ -1273,8 +1269,8 @@ Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gü
 [^21]: Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 3701).
 [^22]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6589).
 [^23]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
-[^24]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
-[^25]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^24]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
+[^25]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
 [^26]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
 [^27]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6589).
 [^28]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1513).
@@ -1323,7 +1319,7 @@ Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gü
 [^71]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
 [^72]: Fassung gemäss Ziff. I der V vom 11. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 498).
 [^73]: SR 414.20
-[^74]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft vom 1. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 1757).
+[^74]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 1757). Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft vom 1. Jan. 2022 bis zum 31. Dez. 2022 (AS 2021 417).
 [^75]: Aufgehoben durch Ziff. I der V vom 11. Aug. 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 498).
 [^76]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
 [^77]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1513).
