@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Ordinanza del 9 marzo 2007 sulla radiotelevisione (ORTV)"
 short: "ORTV"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2007-151-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-151-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla radiotelevisione
 
 (ORTV)
 
-del 9 marzo 2007 (Stato 1° gennaio 2021)
+del 9 marzo 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -826,7 +826,7 @@ Importo del canone annuo:
 
 <sup>1</sup> L’organo di riscossione del canone può riscuotere i seguenti emolumenti:
 
-|  | Franchi |
+|  | franchi |
 |---|---|
 | a. un supplemento per ogni fattura trimestrale in formato cartaceo | 2.– |
 | b. per un sollecito di pagamento | 5.– |
@@ -921,7 +921,7 @@ Il DFAE mette a disposizione dell’organo di riscossione i seguenti dati proven
 - b. indirizzo di domicilio;
 - c. data di nascita;
 - d. dati relativi alla carta di legittimazione;
-- e. numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^79] sull’assicurazione per la vecchiaia e per i superstiti (LAVS).
+- e.[^79] numero AVS.
 
 <sup>2</sup> I dati vanno forniti all’organo di riscossione mensilmente entro i primi tre giorni lavorativi di ogni mese tramite la piattaforma informatica e di comunicazione della Confederazione. Ogni fornitura contiene l’intera raccolta di dati relativi a ogni specificità. L’UFCOM determina in una direttiva gli standard applicabili alla fornitura dei dati e alla rettifica di forniture di dati lacunose.
 
@@ -1769,7 +1769,7 @@ Nella lingua della rispettiva regione linguistica:
 [^76]: RS 220
 [^77]: RS 220
 [^78]: RS 431.02
-[^79]: RS 831.10
+[^79]: Nuovo testo giusta l’all. n. II 26 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^80]: Nuovo testo giusto il n. I dell’O del 18 ott. 2017, in vigore dal 1° nov. 2017 (RU 2017 5519).
 [^81]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 1° gen. 2021 (RU 2020 1461).
 [^82]: RS 641.20
