@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>gegen den unlauteren Wettbewerb
 
 (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. Januar 2021)
+vom 19. Dezember 1986 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -81,23 +81,35 @@ Unlauter handelt insbesondere, wer:
 
 <sup>2</sup> Absatz 1 Buchstabe s findet keine Anwendung auf die Sprachtelefonie und auf Verträge, die ausschliesslich durch den Austausch von elektronischer Post oder durch vergleichbare individuelle Kommunikation geschlossen werden.[^18]
 
+###### Art. 3a[^19] Diskriminierung im Fernhandel
+
+<sup>1</sup>
+
+Unlauter handelt insbesondere, wer im Fernhandel ohne sachliche Rechtfertigung einen Kunden in der Schweiz aufgrund seiner Nationalität, seines Wohnsitzes, des Ortes seiner Niederlassung, des Sitzes seines Zahlungsdienstleisters oder des Ausgabeorts seines Zahlungsmittels:
+
+- a. beim Preis oder bei den Zahlungsbedingungen diskriminiert;
+- b. ihm den Zugang zu einem Online-Portal blockiert beziehungsweise beschränkt; oder
+- c. ihn ohne sein Einverständnis zu einer anderen als der ursprünglich aufgesuchten Version des Online-Portals weiterleitet.
+
+<sup>2</sup> Diese Bestimmung findet keine Anwendung auf nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse; Dienstleistungen im Finanzbereich; Dienstleistungen der elektronischen Kommunikation; Dienstleistungen des öffentlichen Verkehrs; Dienstleistungen von Leiharbeitsagenturen; Gesundheitsdienstleistungen; Glücksspiele, die einen geldwerten Einsatz verlangen, einschliesslich Lotterien, Glücksspiele in Spielbanken und Wetten; private Sicherheitsdienste; soziale Dienstleistungen aller Art; Dienstleistungen, die mit der Ausübung hoheitlicher Gewalt verbunden sind; Tätigkeiten von Notaren sowie von Gerichtsvollziehern, die durch staatliche Stellen bestellt werden; audiovisuelle Dienste.
+
 ###### Art. 4 Verleitung zu Vertragsverletzung oder -auflösung
 
 Unlauter handelt insbesondere, wer:
 
 - a. Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag abschliessen zu können;
-- b.[^19] ...
+- b.[^20] ...
 - c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
-- d.[^20] einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag abzuschliessen.
+- d.[^21] einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag abzuschliessen.
 
-###### Art. 4a[^21] Bestechen und sich bestechen lassen
+###### Art. 4a[^22] Bestechen und sich bestechen lassen
 
 <sup>1</sup>
 
 Unlauter handelt, wer:
 
 - a. einem Arbeitnehmer, einem Gesellschafter, einem Beauftragten oder einer anderen Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit dessen dienstlicher oder geschäftlicher Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung zu dessen Gunsten oder zu Gunsten eines Dritten einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt;
-- b.[^22] als Arbeitnehmer, als Gesellschafter, als Beauftragter oder als andere Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit seiner dienstlichen oder geschäftlichen Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt.
+- b.[^23] als Arbeitnehmer, als Gesellschafter, als Beauftragter oder als andere Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit seiner dienstlichen oder geschäftlichen Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt.
 
 <sup>2</sup> Keine nicht gebührenden Vorteile sind vertraglich vom Dritten genehmigte sowie geringfügige, sozial übliche Vorteile.
 
@@ -117,13 +129,13 @@ Unlauter handelt insbesondere, wer Fabrikations- oder Geschäftsgeheimnisse, die
 
 Unlauter handelt insbesondere, wer Arbeitsbedingungen nicht einhält, die durch Rechtssatz oder Vertrag auch dem Mitbewerber auferlegt, oder berufs- oder ortsüblich sind.
 
-###### Art. 8[^23] Verwendung missbräuchlicher Geschäftsbedingungen
+###### Art. 8[^24] Verwendung missbräuchlicher Geschäftsbedingungen
 
 Unlauter handelt insbesondere, wer allgemeine Geschäftsbedingungen verwendet, die in Treu und Glauben verletzender Weise zum Nachteil der Konsumentinnen und Konsumenten ein erhebliches und ungerechtfertigtes Missverhältnis zwischen den vertraglichen Rechten und den vertraglichen Pflichten vorsehen.
 
-## 2. Abschnitt: Prozessrechtliche Bestimmungen[^24]
+## 2. Abschnitt: Prozessrechtliche Bestimmungen[^25]
 
-###### Art. 9 Klageberechtigung[^25]
+###### Art. 9 Klageberechtigung[^26]
 
 <sup>1</sup>
 
@@ -135,9 +147,9 @@ Wer durch unlauteren Wettbewerb in seiner Kundschaft, seinem Kredit oder berufli
 
 <sup>2</sup> Er kann insbesondere verlangen, dass eine Berichtigung oder das Urteil Dritten mitgeteilt oder veröffentlicht wird.
 
-<sup>3</sup> Er kann ausserdem nach Massgabe des Obligationenrechts[^26] auf Schadenersatz und Genugtuung sowie auf Herausgabe eines Gewinnes entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag klagen.
+<sup>3</sup> Er kann ausserdem nach Massgabe des Obligationenrechts[^27] auf Schadenersatz und Genugtuung sowie auf Herausgabe eines Gewinnes entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag klagen.
 
-###### Art. 10 Klageberechtigung von Kunden und Organisationen sowie <br>des Bundes[^27]
+###### Art. 10 Klageberechtigung von Kunden und Organisationen sowie <br>des Bundes[^28]
 
 <sup>1</sup> Die Klagen gemäss Artikel 9 stehen ebenso den Kunden zu, die durch unlauteren Wettbewerb in ihren wirtschaftlichen Interessen bedroht oder verletzt sind.
 
@@ -147,34 +159,34 @@ Ferner können nach Artikel 9 Absätze 1 und 2 klagen:
 
 - a. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind;
 - b. Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen;
-- c.[^28] ...
+- c.[^29] ...
 
 <sup>3</sup>
 
 Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum Schutz des öffentlichen Interesses als nötig erachtet, namentlich wenn:
 
 - a. das Ansehen der Schweiz im Ausland bedroht oder verletzt ist und die in ihren wirtschaftlichen Interessen betroffenen Personen im Ausland ansässig sind; oder
-- b. die Interessen mehrerer Personen oder einer Gruppe von Angehörigen einer Branche oder andere Kollektivinteressen bedroht oder verletzt sind.[^29]
+- b. die Interessen mehrerer Personen oder einer Gruppe von Angehörigen einer Branche oder andere Kollektivinteressen bedroht oder verletzt sind.[^30]
 
-<sup>4</sup> Sofern der Schutz des öffentlichen Interesses es erfordert, kann der Bundesrat unter Nennung der entsprechenden Firmen die Öffentlichkeit über unlautere Verhaltensweisen informieren. Bei Wegfall des öffentlichen Interesses werden entsprechende Publikationen gelöscht.[^30]
+<sup>4</sup> Sofern der Schutz des öffentlichen Interesses es erfordert, kann der Bundesrat unter Nennung der entsprechenden Firmen die Öffentlichkeit über unlautere Verhaltensweisen informieren. Bei Wegfall des öffentlichen Interesses werden entsprechende Publikationen gelöscht.[^31]
 
-<sup>5</sup> Bei Klagen des Bundes ist dieses Gesetz im Sinne von Artikel 18 des Bundesgesetzes vom 18. Dezember 1987[^31] über das internationale Privatrecht zwingend anzuwenden.[^32]
+<sup>5</sup> Bei Klagen des Bundes ist dieses Gesetz im Sinne von Artikel 18 des Bundesgesetzes vom 18. Dezember 1987[^32] über das internationale Privatrecht zwingend anzuwenden.[^33]
 
 ###### Art. 11 Klagen gegen den Geschäftsherrn
 
 Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch gegen den Geschäftsherrn nach Artikel 9 Absätze 1 und 2 geklagt werden.
 
-###### Art. 12 und 13[^33]
+###### Art. 12 und 13[^34]
 
-###### Art. 13a[^34] Beweislastumkehr
+###### Art. 13a[^35] Beweislastumkehr
 
 <sup>1</sup> Der Richter kann vom Werbenden den Beweis für die Richtigkeit von in der Werbung enthaltenen Tatsachenbehauptungen verlangen, wenn dies unter Berücksichtigung der berechtigten Interessen des Werbenden und anderer am Verfahren beteiligter Personen im Einzelfall angemessen erscheint.
 
-<sup>2</sup> ...[^35]
+<sup>2</sup> ...[^36]
 
-###### Art. 14 und 15[^36]
+###### Art. 14 und 15[^37]
 
-# 3. Kapitel: Verwaltungsrechtliche Bestimmungen[^37]
+# 3. Kapitel: Verwaltungsrechtliche Bestimmungen[^38]
 
 ###### Art. 16 Pflicht zur Preisbekanntgabe
 
@@ -182,9 +194,9 @@ Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei di
 
 <sup>2</sup> Der Bundesrat regelt die Bekanntgabe von Preisen und Trinkgeldern.
 
-<sup>3</sup> ...[^38]
+<sup>3</sup> ...[^39]
 
-###### Art. 16a[^39] Grundpreisbekanntgabe für messbare Waren und Dienstleistungen
+###### Art. 16a[^40] Grundpreisbekanntgabe für messbare Waren und Dienstleistungen
 
 <sup>1</sup> Für messbare Waren und Dienstleistungen, die dem Konsumenten zum Kauf angeboten werden, sind Menge und Preis anzugeben und deren Vergleichbarkeit durch Grundpreisbekanntgabe zu gewährleisten.
 
@@ -215,9 +227,9 @@ Der Auskunftspflicht unterstehen:
 - c. Organisationen der Wirtschaft;
 - d. Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen.
 
-<sup>3</sup> Die Auskunftspflicht entfällt, wenn nach Artikel 42 des Bundesgesetzes über den Bundeszivilprozess[^40] die Aussage verweigert werden kann.
+<sup>3</sup> Die Auskunftspflicht entfällt, wenn nach Artikel 42 des Bundesgesetzes über den Bundeszivilprozess[^41] die Aussage verweigert werden kann.
 
-<sup>4</sup> Die Bestimmungen der Strafprozessordnung vom 5. Oktober 2007[^41] sowie die Bestimmungen der Kantone über das Verwaltungsverfahren bleiben vorbehalten.[^42]
+<sup>4</sup> Die Bestimmungen der Strafprozessordnung vom 5. Oktober 2007[^42] sowie die Bestimmungen der Kantone über das Verwaltungsverfahren bleiben vorbehalten.[^43]
 
 ###### Art. 20 Vollzug
 
@@ -225,7 +237,7 @@ Der Auskunftspflicht unterstehen:
 
 <sup>2</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-# 3a. Kapitel:[^43] Zusammenarbeit mit ausländischen Aufsichtsbehörden
+# 3a. Kapitel:[^44] Zusammenarbeit mit ausländischen Aufsichtsbehörden
 
 ###### Art. 21 Zusammenarbeit
 
@@ -249,19 +261,19 @@ Die für den Vollzug dieses Gesetzes zuständigen Bundesbehörden können im Rah
 - c. die finanzielle Abwicklung des Geschäfts;
 - d. die Sperrung von Postfächern.
 
-<sup>2</sup> Sie können die Daten bekannt geben, wenn die Datenempfänger zusichern, dass sie Gegenrecht halten und die Daten nur zur Bekämpfung unlauteren Geschäftsgebarens bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 1992[^44] über den Datenschutz bleibt vorbehalten.
+<sup>2</sup> Sie können die Daten bekannt geben, wenn die Datenempfänger zusichern, dass sie Gegenrecht halten und die Daten nur zur Bekämpfung unlauteren Geschäftsgebarens bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 1992[^45] über den Datenschutz bleibt vorbehalten.
 
 <sup>3</sup> Handelt es sich beim Datenempfänger um eine internationale Organisation oder ein internationales Gremium, so können sie die Daten auch ohne Gegenrecht bekannt geben.
 
 # 4. Kapitel: Strafbestimmungen
 
-###### Art. 23[^45] Unlauterer Wettbewerb
+###### Art. 23[^46] Unlauterer Wettbewerb
 
-<sup>1</sup> Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 5 oder 6 begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^46]
+<sup>1</sup> Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 5 oder 6 begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^47]
 
 <sup>2</sup> Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt ist.
 
-<sup>3</sup> Der Bund hat im Verfahren die Rechte eines Privatklägers.[^47]
+<sup>3</sup> Der Bund hat im Verfahren die Rechte eines Privatklägers.[^48]
 
 ###### Art. 24 Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten
 
@@ -269,23 +281,23 @@ Die für den Vollzug dieses Gesetzes zuständigen Bundesbehörden können im Rah
 
 Wer vorsätzlich:
 
-- a.[^48] die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe (Art. 16*a*) verletzt;
+- a.[^49] die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe (Art. 16*a*) verletzt;
 - b. den Vorschriften über die Preisbekanntgabe in der Werbung (Art. 17) zuwiderhandelt;
 - c. in irreführender Weise Preise bekannt gibt (Art. 18);
 - d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt;
-- e.[^49] den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe oder die Grundpreisbekanntgabe (Art. 16, 16*a* und 20) zuwiderhandelt,
+- e.[^50] den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe oder die Grundpreisbekanntgabe (Art. 16, 16*a* und 20) zuwiderhandelt,
 
-wird mit Busse bis zu 20 000 Franken bestraft.[^50]
+wird mit Busse bis zu 20 000 Franken bestraft.[^51]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-###### Art. 25[^51]
+###### Art. 25[^52]
 
 ###### Art. 26 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^52] anwendbar.
+Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^53] anwendbar.
 
-###### Art. 26a[^53] Widerruf und Sperrung von Domain-Namen und Telefonnummern
+###### Art. 26a[^54] Widerruf und Sperrung von Domain-Namen und Telefonnummern
 
 <sup>1</sup>
 
@@ -300,13 +312,13 @@ Wenn für eine strafbare Handlung nach Artikel 23 in Verbindung mit Artikel 3 od
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der Bundesanwaltschaft und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^54] mit.[^55]
+<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der Bundesanwaltschaft und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^55] mit.[^56]
 
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. September 1943[^56] über den unlauteren Wettbewerb wird aufgehoben.
+Das Bundesgesetz vom 30. September 1943[^57] über den unlauteren Wettbewerb wird aufgehoben.
 
 ###### Art. 29 Referendum und Inkrafttreten
 
@@ -314,7 +326,7 @@ Das Bundesgesetz vom 30. September 1943[^56] über den unlauteren Wettbewerb wir
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 1988[^57]
+Datum des Inkrafttretens: 1. März 1988[^58]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
@@ -334,42 +346,43 @@ Datum des Inkrafttretens: 1. März 1988[^57]
 [^16]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^17]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^18]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^19]: Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-[^20]: Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
-[^21]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-[^22]: Die Berichtigung der RedK der BVers vom 10. Dez. 2015, veröffentlicht am 31. Dez. 2015, betrifft nur den italienischen Text (AS 2015 5999).
-[^23]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Juli 2012 (AS 2011 4909; BBl 2009 6151).
-[^24]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^19]: Eingefügt durch Ziff. II des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 576; BBl 2019 4877).
+[^20]: Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+[^21]: Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
+[^22]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+[^23]: Die Berichtigung der RedK der BVers vom 10. Dez. 2015, veröffentlicht am 31. Dez. 2015, betrifft nur den italienischen Text (AS 2015 5999).
+[^24]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Juli 2012 (AS 2011 4909; BBl 2009 6151).
 [^25]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^26]: SR 220
-[^27]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^28]: Eingefügt durch Ziff. I des BG vom 20. März 1992 (AS 1992 1514; BBl 1992 I 355). Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^29]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
+[^26]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^27]: SR 220
+[^28]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^29]: Eingefügt durch Ziff. I des BG vom 20. März 1992 (AS 1992 1514; BBl 1992 I 355). Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
 [^30]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^31]: SR 291
-[^32]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^33]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^34]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375; BBl 1993 I 805).
-[^35]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^31]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
+[^32]: SR 291
+[^33]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
+[^34]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^35]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375; BBl 1993 I 805).
 [^36]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^37]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^38]: Aufgehoben durch Art. 26 des Messgesetzes vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^39]: Eingefügt durch Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^40]: SR 273
-[^41]: SR 312.0
-[^42]: Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^43]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^44]: SR 235.1
-[^45]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-[^46]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 3591).
-[^47]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^48]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^37]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^38]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
+[^39]: Aufgehoben durch Art. 26 des Messgesetzes vom 17. Juni 2011, mit Wirkung seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^40]: Eingefügt durch Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^41]: SR 273
+[^42]: SR 312.0
+[^43]: Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^44]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
+[^45]: SR 235.1
+[^46]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+[^47]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 3591).
+[^48]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
 [^49]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^50]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^51]: Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
-[^52]: SR 313.0
-[^53]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^54]: Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-[^55]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^56]: [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
-[^57]: BRB vom 14. Dez. 1987
+[^50]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^51]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^52]: Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
+[^53]: SR 313.0
+[^54]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^55]: Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+[^56]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
+[^57]: [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
+[^58]: BRB vom 14. Dez. 1987
