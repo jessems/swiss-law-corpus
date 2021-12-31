@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/210320/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2013 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 11.11.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 30.06.2025 (Actuelle)
+Document généré le : 24.06.2025
 
 LOI
 142.21
@@ -54,9 +54,15 @@ la transmission de données entre les autorités et organismes d'application de 
 
 Art. 2
 
-Champ d'application personnel
+Champ d'application personnel 5
 
 1 La présente loi s'applique
+
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+1
 
 1.
 
@@ -66,8 +72,6 @@ fédérale;
 2.
 
 aux personnes au bénéfice d'une admission provisoire;
-
-1
 
 3.
 
@@ -80,6 +84,12 @@ aux personnes séjournant illégalement sur territoire vaudois;
 5.
 
 aux mineurs non accompagnés au sens de l'article 3 de la présente loi.
+
+6.
+
+aux ressortissants des Etats membres de l'UE ou de l'AELE qui ne peuvent prétendre à l'aide sociale
+en vertu de l'article 61a, alinéa 3 de la loi fédérale du 16 décembre 2016 sur les étrangers et
+l'intégration (LEI).
 
 2 Elle ne s'applique pas aux personnes dont le statut de réfugié a été reconnu.
 
@@ -133,9 +143,11 @@ Grand Conseil
 
 requérants d'asile (ci-après : l'établissement) dans le cadre du budget de l'Etat.
 
+2
+
 Art. 5
 
-Conseil d'Etat
+Conseil d'Etat 5
 
 1 Le Conseil d'Etat :
 
@@ -152,11 +164,14 @@ nomme le directeur et l'organe de révision de l'établissement;
 conclut une convention de subventionnement avec l'établissement, conformément au titre VII de la
 présente loi;
 
-2
-
 -
 
 approuve le budget et les comptes de l'établissement.
+
+-
+
+En cas de besoin, et à condition d'en informer le Grand Conseil, peut confier à l'établissement
+d'autres tâches liées à la politique migratoire que celles prévues par la loi.
 
 Art. 6
 
@@ -208,6 +223,12 @@ charge médico-sanitaire des personnes visées par la présente loi.
 
 l'assurance obligatoire des soins.
 
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+3
+
 3 Il conclut des conventions avec les assureurs pour la couverture des risques maladie et accident des
 
 demandeurs d'asile, totalement ou partiellement assistés.
@@ -229,8 +250,6 @@ par un règlement.
 
 les réformes qui s'imposent.
 
-3
-
 Chapitre II
 
 Etablissement cantonal pour l'accueil des requérants d'asile
@@ -247,12 +266,14 @@ Forme juridique
 
 Art. 10
 
-Missions
+Missions 5
 
 1 L'établissement octroie l'assistance aux demandeurs d'asile et aux mineurs non accompagnés.
 2 Il exécute les décisions du département relatives à l'aide d'urgence aux personnes séjournant
 
 illégalement sur territoire vaudois.
+
+3 Il exécute les autres tâches liées à la politique migratoire que le Conseil d'Etat lui confie.
 
 Section II
 Art. 11
@@ -277,6 +298,13 @@ Directeur
 1 Le directeur est l'organe suprême de l'établissement.
 2 Il est nommé par le Conseil d'Etat, qui fixe ses conditions d'engagement et son cahier des charges.
 3 Il représente l'établissement vis-à-vis des tiers.
+
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+4
+
 4 Le directeur exerce les compétences décisionnelles attribuées à l'établissement par la présente loi. Il
 
 peut les déléguer aux cadres supérieurs de l'établissement. Il en informe le département.
@@ -292,8 +320,6 @@ Organe de révision
 5 Il remet son rapport au Conseil d'Etat, en même temps que celui-ci est nanti des comptes de
 
 l'établissement.
-
-4
 
 Section III
 Art. 14
@@ -339,10 +365,30 @@ Règlement de l'établissement
 1 L'établissement pourvoit à sa propre organisation.
 2 Il adopte pour ce faire un ou plusieurs règlements internes [H] , approuvés par le Conseil d'Etat.
 
+5
+
 [H] Il s'agit d'un règlement du 7 janvier 2010 d'organisation de l'Etablissement vaudois d'accueil
 
 des migrants, approuvé par le Conseil d'Etat dans sa séance du 17 mars 2010 et disponiible
 auprès du Service de la population.
+
+Section V
+Art. 18a
+
+Patrimoine immobilier 5
+Patrimoine immobilier 5
+
+1 L'établissement gère un patrimoine immobilier dans le cadre de l'exercice de ses missions et veille à
+
+son entretien courant dans le cadre de son budget.
+
+2 Avant toute aliénation, acquisition ou construction de biens immobiliers, ainsi qu'avant toute mise en
+
+gage de ses actifs, l'établissement requiert l'accord du chef du département.
+
+3 Il en est de même pour les travaux de rénovation ou transformation dont le coût est susceptible de
+
+dépasser le montant du seuil par objet fixé par le Conseil d'Etat.
 
 Titre III
 
@@ -359,9 +405,6 @@ Conditions
 1 L'établissement octroie l'assistance aux demandeurs d'asile attribués au canton de Vaud et qui
 
 remplissent les conditions posées par l'article 81 LAsi [A] .
-
-5
-
 [A] Loi sur l’asile du 26.06.1998 (RS 142.31)
 
 Art. 20
@@ -394,23 +437,98 @@ Art. 21
 Critères de fixation
 
 1 Les normes d'assistance fixent les principes relatifs au contenu de l'assistance.
+
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+6
+
 2 Sur cette base, le département édicte des directives permettant d'établir l'assistance octroyée dans
 
 chaque cas, en tenant compte de la situation du bénéficiaire.
 
 Art. 22
 
-Obligation de renseigner
+Obligation de renseigner 5
 
-1 Les bénéficiaires de l'assistance sont tenus de fournir des renseignements complets sur leur
+1 La personne qui sollicite de l'assistance ou qui en bénéficie déjà, son représentant légal, ou chaque
 
-situation personnelle et financière et d'autoriser l'autorité compétente à prendre des informations à leur
-sujet. Ils doivent signaler sans retard tout changement de leur situation pouvant entraîner la réduction
-ou la suppression de l'assistance.
+membre du ménage aidé fournit, sur demande, des renseignements complets sur sa situation
+personnelle et financière.
+
+1bis Toute personne visée à l'alinéa premier autorise les personnes et instances qu'elle signale à
+
+l'établissement, celles détenant des informations relatives à sa situation financière, ainsi que les
+établissements bancaires ou postaux dans lesquels elle détient des avoirs sous quelque forme que ce
+soit, les sociétés d'assurance avec lesquelles elle a contracté et les organismes d'assurances sociales
+qui lui octroient des prestations, à fournir les renseignements et documents nécessaires à établir son
+droit à l'assistance.
+1ter En cas de doute sur la situation financière de la personne qui sollicite de l'assistance ou qui en
+
+bénéficie déjà, l'établissement peut exiger de cette dernière qu'elle autorise des personnes ou
+instances nommément désignées à fournir tout renseignement relatif à établir son droit à l'assistance.
+1quater La personne qui sollicite de l'assistance ou qui en bénéficie déjà signale sans retard tout
+
+changement de sa situation pouvant entraîner la modification ou la cessation de son droit à
+l'assistance.
+
 2 Les autorités administratives communales et cantonales, les employeurs et les organismes
 
 s'occupant des bénéficiaires fournissent gratuitement à l'établissement les renseignements et pièces
 nécessaires à la détermination de l'assistance.
+3 Pour fixer la prestation financière, l'administration fiscale fournit au moyen d'une procédure d'appel à
+
+l'établissement les renseignements nécessaires concernant la personne sollicitant de l'assistance. Elle
+lui fournit également les renseignements nécessaires concernant la personne ayant obtenu des
+prestations d'assistance dans le cadre de procédures de remboursement. Le secret fiscal est
+expressément levé à cet effet.
+4 Sur demande de l'établissement, l'administration fiscale fournit les certificats de salaire en sa
+
+possession concernant les bénéficiaires de l'assistance. Le secret fiscal est expressément levé à cet
+effet.
+
+Art. 22a
+
+Enquête sur la situation du bénéficiaire 5
+
+1 Une enquête peut être ordonnée lorsque l'établissement s'estime insuffisamment renseigné sur la
+
+situation financière ou personnelle d'un bénéficiaire de prestations.
+
+2 L'enquête est menée par un collaborateur spécialisé et assermenté par un préfet.
+3 L'enquêteur décide des moyens d'investigation, lesquels sont proportionnés aux objectifs poursuivis.
+
+Il a accès à l'entier du dossier. Il peut exiger toutes les pièces utiles notamment du bénéficiaire, des
+employeurs ou d'autres tiers susceptibles de détenir des informations.
+
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+7
+
+4 Les résultats de l'enquête sont consignés dans un rapport. Avant de prendre une décision,
+
+l'établissement communique les conclusions de l'enquête au bénéficiaire, en lui impartissant un délai
+pour lui permettre de se déterminer. Le rapport d'enquête est versé au dossier du bénéficiaire.
+5 Pour le surplus, les dispositions sur les enquêtes contenues dans la Loi sur l'action sociale
+
+s'appliquent par analogie, à l'exception de celles relatives aux missions et enquêtes transversales
+ordonnées par le département en charge des affaires sociales.
+
+Art. 22b
+
+Obligation de collaborer 5
+
+1 Le bénéficiaire d'une aide doit collaborer avec l'établissement.
+2 Les demandeurs d'asile doivent tout mettre en œuvre pour améliorer leur situation et ne plus
+
+dépendre de l'aide dispensée en espèces ou en nature par l'établissement sous peine de s'exposer,
+après avertissement, à une sanction au sens de l'article 69 de la présente loi.
+3 L'établissement veillera, conformément aux articles 38 et 39 de la présente loi, à aider les demandeurs
+
+d'asile et bénéficiaires d'une aide à accomplir une formation et trouver un travail rémunéré.
 
 Art. 23
 
@@ -435,8 +553,6 @@ une situation financière difficile.
 
 restituer et le réclame, par voie de décision, auprès de la personne concernée.
 
-6
-
 4 La décision entrée en force de l'établissement est assimilée à un jugement exécutoire au sens de
 
 l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite [I] .
@@ -445,16 +561,27 @@ l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite [I
 
 Art. 25
 
-Prescription
+Prescription 5
 
 1 L'obligation de restitution se prescrit par dix ans à compter du jour où la dernière prestation a été
 
 fournie.
 
-2 Lorsqu'un demandeur d'asile a induit en erreur l'autorité compétente sur sa situation financière, le
+2 Lorsqu'un bénéficiaire a induit en erreur l'autorité compétente sur sa situation financière, le droit au
 
-délai de prescription court dès que l'erreur a été découverte. Toutefois la prescription est acquise dans
-tous les cas après vingt ans à compter du jour où la dernière prestation a été fournie.
+remboursement se prescrit par un an à compter du jour où l'autorité compétente en a eu connaissance,
+mais dans tous les cas par dix ans à partir de l'octroi de la prestation indue.
+
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+8
+
+3 Lorsque le bénéficiaire a induit en erreur de manière continue ou répétée l'autorité compétente sur sa
+
+situation financière, le droit au remboursement se prescrit par dix ans à compter du jour où la dernière
+prestation indue a été fournie.
 
 Art. 26
 1 ...
@@ -482,15 +609,54 @@ Hébergement
 
 Art. 28
 
-Principe
+Principe 5
 
 1 Les demandeurs d'asile sont en principe hébergés dans des centres d'accueil ou dans des
 
 appartements.
 
-2 En cas d'afflux massif et inattendu de demandeurs d'asile, le département peut ordonner l'ouverture
+2 En cas d'afflux massif et inattendu de demandeurs d'asile, le département en charge de l'asile peut
 
-d'abris de protection civile afin d'héberger temporairement les personnes visées à l'article 2.
+ordonner l'ouverture d'abris de protection civile afin d'héberger les personnes visées à l'article 2. En
+principe, les demandeurs d'asile ne doivent pas séjourner plus de six mois dans une telle structure.
+
+3 Si les mesures prévues à l'alinéa 2 ne suffisent pas, le département en charge de l'asile peut en outre
+
+installer ou construire des centres d'accueils temporaires. Dans ce cas, le permis de construire est
+délivré par le département en charge de l'aménagement du territoire. Les dispositions de la loi sur
+l'aménagement du territoire et les constructions relatives au permis de construire sont au surplus
+applicables.
+4 Dans les cas prévus à l'alinéa 3, le département en charge de l'aménagement du territoire peut, si
+
+nécessaire, admettre des dérogations temporaires d'une année au maximum, renouvelables, aux
+dispositions de la LATC, à ses dispositions d'application et aux règlements communaux concernant :
+a.
+
+l'affectation des bâtiments existants ;
+
+b.
+
+les normes constructives.
+
+5 Les décisions prises en vertu des alinéas 3 et 4 veillent à assurer la sécurité des personnes et la
+
+salubrité.
+
+6 Le département en charge de l'aménagement du territoire délivre le permis d'habiter.
+
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+9
+
+7 Le département en charge de l'aménagement du territoire consulte au préalable les parties
+
+concernées, en particulier les communes.
+
+8 Les décisions du département en charge de l'aménagement du territoire sont susceptibles de recours.
+
+L'effet suspensif est retiré à un éventuel recours.
 
 Art. 29
 
@@ -509,14 +675,11 @@ Art. 30
 Relation d'hébergement
 
 1 L'hébergement des demandeurs d'asile fait l'objet d'une décision de l'établissement.
-
-7
-
 2 La décision fixe le lieu, le début et la fin de l'hébergement, ainsi que ses modalités.
 
 Art. 31
 
-Prolongation de l'hébergement et expulsion
+Prolongation de l'hébergement et expulsion 5
 
 1 Lorsque l'assistance prend fin, l'établissement peut, par décision et moyennant indemnité, prolonger
 
@@ -525,6 +688,10 @@ la durée de l'hébergement jusqu'à trois mois.
 2 L'établissement peut expulser les personnes qui demeurent dans ses locaux malgré la fin de la
 
 relation d'hébergement. Il peut faire appel à la force publique si nécessaire.
+
+3 Pendant toute la durée de l'occupation des locaux, la relation entre l'EVAM et l'occupant reste régie
+
+par la présente loi.
 
 Art. 32
 
@@ -551,6 +718,11 @@ tiers.
 
 qu'il met à disposition, l'établissement peut faire appel à la force publique pour constater les faits et
 rétablir l'ordre.
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+10
 
 Section II
 
@@ -575,18 +747,16 @@ autorisés à pratiquer dans le canton au sens de l'article 13 de la loi fédér
 
 [K] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-8
-
 Art. 35
 
-Mutations et annonces de sinistres
+Mutations et annonces de sinistres 5
 
 1 L'établissement représente les demandeurs d'asile dans le système d'affiliation de l'assurance-
 
 maladie obligatoire. A ce titre, il doit veiller à ce que ces derniers soient assurés et annoncer à
 l'assureur ou au tiers désigné conformément à l'article précédent toutes les mutations des situations
 ayant un impact sur les conditions d'assurance, ainsi que les cas d'accident survenus au sein de la
-population qu'elle assiste.
+population qu'il assiste.
 
 Sous-section II
 Art. 36
@@ -619,6 +789,12 @@ Principe
 1 L'établissement assure l'accompagnement social des demandeurs d'asile.
 2 A ce titre, il offre notamment les prestations suivantes :
 
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+11
+
 -
 
 information sur les droits et devoirs des demandeurs d'asile dès leur arrivée dans le canton;
@@ -646,8 +822,6 @@ d'asile.
 2 Ces derniers y participent en fonction de leurs besoins et aptitudes, ainsi que des disponibilités
 
 offertes par les programmes d'occupation et de formation.
-
-9
 
 Section IV
 Art. 40
@@ -691,6 +865,8 @@ Dessaisissement
 
 prestation financière ou n'obtenir que des prestations réduites.
 
+12
+
 Titre IV
 Art. 44
 
@@ -710,12 +886,6 @@ Hébergement 4
 droits de l'enfant [L] , des structures adaptées à la prise en charge des mineurs non accompagnés
 placés par l'Office des curatelles et tutelles professionnelles, quel que soit leur statut.
 [L] Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
-
-4
-
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-
-10
 
 Art. 46
 
@@ -745,16 +915,25 @@ Loi sur la protection des mineurs
 [N] Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
 
 Titre V
-
 Art. 49
 
-Aide aux personnes séjournant illégalement sur territoire
-vaudois
-Principe
+Aide d'urgence 5
+Principe 5
 
-1 Les personnes séjournant illégalement sur territoire vaudois ont droit à l'aide d'urgence, si elles se
+1 Les personnes séjournant illégalement sur territoire vaudois, les requérants d'asile visés aux articles
 
-trouvent dans une situation de détresse et ne sont pas en mesure de subvenir à leur entretien.
+111b et 111c de la loi du 26 juin 1998 sur l'asile (LAsi), ainsi que les ressortissants des Etats membres
+de l'UE ou de l'AELE qui ne peuvent prétendre à l'aide sociale en vertu de l'article 61a alinéa 3 de la loi
+fédérale du 16 décembre 2016 sur les étrangers et l'intégration (LEI) ont droit à l'aide d'urgence si ils
+sont dans une situation de détresse et ne sont pas en mesure de subvenir à leur entretien.
+
+4
+5
+
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+13
 
 Art. 50
 
@@ -772,6 +951,12 @@ Identification
 
 empreintes digitales.
 
+Art. 51a
+
+Dispositions générales 5
+
+1 Les articles 22 à 27 LARA s'appliquent par analogie à l'aide d'urgence.
+
 Titre VI
 Art. 52
 
@@ -779,13 +964,6 @@ Aide au retour
 Compétence
 
 1 Le département exécute les mesures d'aide au retour décidées par la Confédération.
-
-4
-
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-
-11
-
 2 Il peut en outre mettre sur pied des programmes cantonaux ou participer au nom du canton à des
 
 programmes intercantonaux dans ce domaine.
@@ -822,6 +1000,13 @@ autorités fédérales.
 
 entre les différentes entités qui accomplissent les tâches pour lesquelles les subventions sont
 octroyées.
+
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+14
+
 [A] Loi sur l’asile du 26.06.1998 (RS 142.31)
 
 Chapitre II
@@ -865,8 +1050,6 @@ par l'établissement;
 
 les frais de fonctionnement de l'établissement.
 
-12
-
 Art. 57
 
 Forme
@@ -904,6 +1087,8 @@ nombre prévisible de demandeurs d'asile et des normes d'assistance.
 
 d'entente avec l'établissement, notamment au regard des derniers comptes de celui-ci.
 
+15
+
 4 L'établissement est tenu de fournir tout renseignement et document utile à l'examen de sa
 
 proposition par le département.
@@ -937,8 +1122,6 @@ particulier le taux de variation au-delà duquel une adaptation est exigée et l
 avoir lieu.
 4 La subvention relative aux frais visés à l'article 56, 3e tiret n'est pas adaptée en cours d'année.
 
-13
-
 Art. 62
 
 Bénéfice/déficit
@@ -963,6 +1146,12 @@ Participation des communes 3
 d'urgence au titre de la présente loi sont répartis entre l'Etat et les communes selon les principes
 établis dans la loi sur l'organisation et le financement de la politique sociale [O] .
 [O] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+
+3
+
+Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+
+16
 
 Titre VIII
 Art. 64
@@ -1005,36 +1194,159 @@ Suppression, réduction et restitution de la subvention cantonale
 
 l'établissement.
 
-3
-
-Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
-
-14
-
 [P] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Titre IX
 Art. 67
 
 Transmission de données personelles
-Accès
+... 5
 
-1 Dans le cadre de l'exécution des tâches qui lui sont confiées par la présente loi, l'établissement a
-
-accès aux données gérées par les autorités fédérales et cantonales concernant les personnes
-auxquelles il apporte aide d'urgence ou assistance.
-2 Ces données demeurent la propriété exclusive des autorités dont elles émanent.
+1 ...
+2 ...
 
 Art. 68
 
-Traitement des données
+... 5
 
-1 Les données transmises à l'établissement en vertu de l'article 67 sont traitées confidentiellement.
-2 Pour le surplus, la loi sur les fichiers informatiques et la protection des données personnelles [Q] est
+1 ...
+2 ...
 
-applicable au traitement des données transmises à l'établissement.
+5
 
-[Q] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+17
+
+Art. 68a
+
+Traitement et collecte des données 5
+
+1 Pour accomplir les tâches qui lui incombent de par la présente loi, l'établissement peut traiter ou faire
+
+traiter les données personnelles nécessaires à l'accomplissement de ses tâches, y compris des
+données sensibles et des profils de la personnalité.
+
+2 Pour accomplir les tâches qui lui incombent de par la présente loi, l'établissement a accès aux
+
+données nécessaires traitées par les autorités fédérales et cantonales concernant les personnes
+auxquelles il apporte aide d'urgence ou assistance, y compris des données sensibles et des profils de
+la personnalité.
+3 L'établissement peut traiter et collecter les données sensibles suivantes, uniquement dans la mesure
+
+utile à l'accomplissement des tâches qui lui incombent selon la présente loi :
+a.
+
+données liées à la procédure d'asile ;
+
+b.
+
+données se rapportant à la sphère intime de la personne, soit les données qu'une personne ne
+divulgue qu'à ses proches, en raison de leur grande connotation affective ;
+
+c.
+
+données se rapportant aux poursuites ;
+
+d.
+
+données se rapportant à la poursuite, à la perpétration et à la répression d'infractions, ainsi qu'aux
+sanctions pénales ou administratives ;
+
+e.
+
+données se rapportant aux mesures et aides individuelles découlant des législations sociales ;
+
+f.
+
+données liées à l'origine ethnique ;
+
+g.
+
+données relatives aux activités politiques ou religieuses ;
+
+h.
+
+données liées à l'état psychique, mental ou physique du bénéficiaire ;
+
+i.
+
+données relatives à des mesures de tutelle, de curatelle ou de placement.
+
+4 Le règlement d'application de la présente loi fixe des dispositions d'exécution. Il définit en particulier :
+
+5
+
+a.
+
+les catégories de données personnelles traitées ;
+
+b.
+
+les droits d'accès ;
+
+c.
+
+les mesures de sécurité techniques et organisationnelles destinées à empêcher le traitement des
+données par un tiers non autorisé ;
+
+d.
+
+les délais de conservation des données ;
+
+e.
+
+l'archivage et l'effacement des données ;
+
+f.
+
+les modalités d'accès de l'EVAM aux données prévues à l'alinéa 2.
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+18
+
+Art. 68b
+
+Communication des données 5
+
+1 L'établissement communique aux autorités fédérales et cantonales de police des étrangers et d'asile
+
+les données nécessaires à l'accomplissement de leurs tâches légales, y compris des données
+sensibles et des profils de la personnalité.
+
+2 Il transmet aux autres autorités cantonales et communales s'occupant des bénéficiaires les données
+
+nécessaires à l'accomplissement de leurs tâches, y compris des données sensibles et des profils de la
+personnalité.
+3 L'accès par procédure d'appel aux données informatisées gérées par l'établissement peut être
+
+accordé aux autorités précitées.
+
+4 Les données sensibles qui peuvent être communiquées par l'établissement sont énumérées à l'article
+
+68a alinéa 3 de la présente loi.
+
+5 Le règlement d'application de la présente loi définit les autorités cantonales et communales
+
+mentionnées à l'alinéa 2 et règle les modalités d'application de la procédure d'appel.
+
+Art. 68c
+
+Information aux personnes concernées 5
+
+1 L'établissement n'est pas tenu d'informer les personnes concernées de la communication et du
+
+traitement des données visées aux articles 68a et 68b de la présente loi.
+
+Art. 68d
+
+Confidentialité 5
+
+1 Les données sont traitées confidentiellement.
+2 Pour le surplus, la loi sur la protection des données personnelles est applicable au traitement des
+
+données par l'établissement.
 
 Titre X
 
@@ -1061,19 +1373,21 @@ Compétence
 
 1 L'établissement est compétent pour prononcer les sanctions prévues à l'article précédent.
 
+5
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+
+19
+
 Art. 71
 
-Contravention
+Dispositions pénales 5
 
 1 Celui qui contrevient aux dispositions de la présente loi ou de ses dispositions d'exécution est
 
-passible d'une amende de dix mille francs au plus.
-
-2 Ces infractions sont réprimées conformément à la loi sur les contraventions [R] .
-
-[R] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-
-15
+passible d'une amende de dix mille francs au plus, à moins qu'il s'agisse d'un crime ou d'un délit frappé
+d'une peine plus lourde.
+2 Ces infractions sont réprimées conformément à la loi sur les contraventions et au Code pénal.
 
 Chapitre II
 Art. 72
@@ -1101,11 +1415,11 @@ Art. 74
 
 Procédure 1, 2
 
-1 Au surplus, la loi sur la procédure administrative [S] est applicable aux décisions rendues en vertu de la
+1 Au surplus, la loi sur la procédure administrative [Q] est applicable aux décisions rendues en vertu de la
 
 présente loi, ainsi qu'aux recours contre dites décisions.
 
-[S] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[Q] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Titre XI
 Art. 75
@@ -1122,6 +1436,17 @@ d'asile (FAREAS) au 1er janvier 2008.
 exercées par la FAREAS.
 
 3 Durant cette période, l'article 17, les titres VII à X de la présente loi sont applicables à la FAREAS.
+
+5
+2
+1
+
+Modifié par la loi du 26.11.2019 entrée en vigueur le 01.01.2022
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+
+20
+
 4 Le Conseil d'Etat nomme le directeur de la FAREAS, organe suprême de cette dernière.
 
 Art. 76
@@ -1129,14 +1454,6 @@ Art. 76
 Evaluation
 
 1 La présente loi fait l'objet d'une évaluation dans les 5 ans dès son entrée en vigueur.
-
-2
-1
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-
-16
 
 Art. 77
 
@@ -1147,4 +1464,4 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-17
+21
