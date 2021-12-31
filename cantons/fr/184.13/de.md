@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "de"
-version: "2021-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/6772/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/7110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den E-Government-Schalter des Staates
 
 (E-GovSchV)
 
-vom 15.05.2017 (Fassung in Kraft getreten am 01.03.2021)
+vom 15.05.2017 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### Art. 3 Änderung der Nutzungsbedingungen (Art. 14 E-GovG)
 
-<sup>1</sup> Jede bedeutende Änderung der allgemeinen Nutzungsbedingungen muss zunächst auf Stellungnahme der Behörde für Öffentlichkeit und Datenschutz von der E-Governmentkommission genehmigt werden.
+<sup>1</sup> Jede bedeutende Änderung der allgemeinen Nutzungsbedingungen muss zunächst auf Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation von der E-Governmentkommission genehmigt werden.
 
 <sup>2</sup> Bei einer bedeutenden Änderung der allgemeinen Nutzungsbedingungen wird jede Person, die eine Zugangsberechtigung erhalten hat, auf elektronischem Weg informiert und aufgefordert, die neuen Bedingungen anzunehmen. Solange die neuen Bedingungen nicht angenommen wurden, kann die Nutzung des virtuellen Schalters eingeschränkt oder gesperrt werden.
 
@@ -173,6 +173,7 @@ beschliesst:
 | 09.02.2021 | Art. 11 | Titel geändert | 01.03.2021 | 2021_017 |
 | 09.02.2021 | Art. 12 | Titel geändert | 01.03.2021 | 2021_017 |
 | 09.02.2021 | Art. 15 | Titel geändert | 01.03.2021 | 2021_017 |
+| 31.01.2022 | Art. 3 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -183,6 +184,7 @@ beschliesst:
 | Art. 1 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 2 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 3 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 3 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 4 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 5 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 6 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |

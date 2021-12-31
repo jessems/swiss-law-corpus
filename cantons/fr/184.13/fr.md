@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "fr"
-version: "2021-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/6772/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/7110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur le guichet de cyberadministration de l'Etat
 
 (OGCyb)
 
-du 15.05.2017 (version entrée en vigueur le 01.03.2021)
+du 15.05.2017 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,7 +39,7 @@ Arrête:
 
 ###### Art. 3 Changement des conditions d'utilisation (art. 14 LCyb)
 
-<sup>1</sup> Tout changement important des conditions générales d'utilisation est préalablement validé par la Commission de la cyberadministration, sur le préavis de l'Autorité cantonale de la transparence et de la protection des données.
+<sup>1</sup> Tout changement important des conditions générales d'utilisation est préalablement validé par la Commission de la cyberadministration, sur le préavis de l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
 <sup>2</sup> En cas de changement important des conditions générales d'utilisation, chaque personne ayant reçu une autorisation d'accès en est informée par voie électronique et est invitée à accepter les nouvelles conditions. Tant que les nouvelles conditions n'ont pas été acceptées, l'utilisation du guichet peut être restreinte ou bloquée.
 
@@ -173,6 +173,7 @@ Arrête:
 | 09.02.2021 | Art. 11 | titre modifié | 01.03.2021 | 2021_017 |
 | 09.02.2021 | Art. 12 | titre modifié | 01.03.2021 | 2021_017 |
 | 09.02.2021 | Art. 15 | titre modifié | 01.03.2021 | 2021_017 |
+| 31.01.2022 | Art. 3 al. 1 | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
@@ -183,6 +184,7 @@ Arrête:
 | Art. 1 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 2 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 3 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 3 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 4 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 5 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 6 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
