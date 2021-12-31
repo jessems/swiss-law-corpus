@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Ordonnance du 31 octobre 2018 concernant le système d'information sur les antibiotiques en médecine vétérinaire (O-SI ABV)"
 short: "O-SI ABV"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20191001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20191001-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant le système d’information sur les antibiotiques en m
 
 (O-SI ABV)
 
-du 31 octobre 2018 (Etat le 1<sup>er</sup> octobre 2019)
+du 31 octobre 2018 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -85,7 +85,7 @@ Les services et les personnes suivants peuvent consulter en ligne les données d
 - c. les vétérinaires; les données sur l’utilisation relatives à leur cabinet ou clinique vétérinaire;
 - d. les titulaires de l’AMM: les données sur la distribution qui les concernent.
 
-<sup>3</sup> Les détenteurs d’animaux de rente peuvent consulter en ligne les données visées à l’art. 2, al. 1, let. b, ch.1, relatives à leur utilisation d’antibiotiques via la banque de données sur le trafic des animaux (BDTA) au sens de l’ordonnance du 26 octobre 2011 sur la BDTA[^5]. S’ils n’ont pas un accès en ligne à la BDTA, ils peuvent demander obtenir les données à l’OSAV.
+<sup>3</sup> Les détenteurs d’animaux de rente peuvent consulter en ligne les données visées à l’art. 2, al. 1, let. b, ch.1, relatives à leur utilisation d’antibiotiques via la banque de données sur le trafic des animaux (BDTA) au sens de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^5]. S’ils n’ont pas un accès en ligne à la BDTA, ils peuvent demander obtenir les données à l’OSAV.[^6]
 
 ###### Art. 4 Obligations de déclarer
 
@@ -116,9 +116,9 @@ L’Institut suisse des produits thérapeutiques transmet à l’OSAV:
 
 ###### Art. 5 Données tirées d’autres systèmes d’information
 
-<sup>1</sup> Les données sur le titulaire de l’AMM et celles sur le cabinet ou la clinique vétérinaire peuvent être tirées du registre IDE visé dans l’ordonnance du 26 janvier 2011 sur le numéro d’identification des entreprises[^6].
+<sup>1</sup> Les données sur le titulaire de l’AMM et celles sur le cabinet ou la clinique vétérinaire peuvent être tirées du registre IDE visé dans l’ordonnance du 26 janvier 2011 sur le numéro d’identification des entreprises[^7].
 
-<sup>2</sup> Les données sur les unités d’élevage d’animaux de rente auxquels des antibiotiques ont été remis et sur les animaux à qui des antibiotiques ont été administrés peuvent être tirées de la BDTA. Si ces données ne sont pas contenues dans la BDTA, elles peuvent être tirées du système d’information sur les données relatives aux exploitations, aux structures et aux contributions visé dans l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^7].
+<sup>2</sup> Les données sur les unités d’élevage d’animaux de rente auxquels des antibiotiques ont été remis et sur les animaux à qui des antibiotiques ont été administrés peuvent être tirées de la BDTA. Si ces données ne sont pas contenues dans la BDTA, elles peuvent être tirées du système d’information sur les données relatives aux exploitations, aux structures et aux contributions visé dans l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^8].
 
 <sup>3</sup> Les données sur les antibiotiques autorisés peuvent être tirées de la liste électronique visée à l’art. 67, al. 3, LPTh.
 
@@ -162,7 +162,7 @@ Les données non sensibles concernant les tâches d’exécution coordonnées da
 
 <sup>2</sup> Il peut, sur demande, communiquer les données du SI ABV sous forme anonymisée à des fins de recherche.
 
-<sup>3</sup> Il communique les données en respectant les conditions fixées par la loi du 9 octobre 1992 sur la statistique fédérale[^8].
+<sup>3</sup> Il communique les données en respectant les conditions fixées par la loi du 9 octobre 1992 sur la statistique fédérale[^9].
 
 ###### Art. 11 Communication des données à d’autres personnes et à des organisations
 
@@ -174,7 +174,7 @@ L’OSAV veille au respect des dispositions sur la protection des données. Il f
 
 ###### Art. 13 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le SI ABV, notamment les droits d’accès et de destruction sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^9].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans le SI ABV, notamment les droits d’accès et de destruction sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^10].
 
 <sup>2</sup> Si une personne veut faire valoir ses droits, elle doit prouver son identité et déposer une demande écrite à l’OSAV.
 
@@ -188,11 +188,11 @@ L’OSAV veille au respect des dispositions sur la protection des données. Il f
 
 ###### Art. 15 Sécurité informatique
 
-Les mesures pour garantir la sécurité informatique sont définies dans les directives édictées par le Conseil fédéral sur la base de l’art. 14, let. e, de l’ordonnance du 9 décembre 2011 sur l’informatique de l’administration fédérale[^10].
+Les mesures pour garantir la sécurité informatique sont définies dans les directives édictées par le Conseil fédéral sur la base de l’art. 14, let. e, de l’ordonnance du 9 décembre 2011 sur l’informatique de l’administration fédérale[^11].
 
 ###### Art. 16 Archivage et destruction des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^11].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^12].
 
 <sup>2</sup> Les données sont détruites au plus tard 30 ans après leur saisie.
 
@@ -213,7 +213,7 @@ L’OSAV édicte des directives techniques concernant notamment:
 
 ###### Art. 18 Obtention de données du SI ABV
 
-Le système d’information ASAN visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^12] peut tirer des données du SI ABV.
+Le système d’information ASAN visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^13] peut tirer des données du SI ABV.
 
 ###### Art. 19 Modification de l’annexe
 
@@ -221,7 +221,7 @@ Le Département fédéral de l’intérieur peut apporter des modifications tech
 
 ###### Art. 20 Modification d’autres actes
 
-…[^13]
+…[^14]
 
 ###### Art. 21 Entrée en vigueur
 
@@ -386,7 +386,7 @@ Annexe
 - – Titulaire de l’AMM
 - – Nom commercial de la préparation
 - – Numéro de l’AMM
-- – Code ATC-vet[^14]
+- – Code ATC-vet[^15]
 - – Espèce animale cible
 - – Forme galénique
 - – Quantité de principe actif par unité
@@ -409,12 +409,13 @@ Annexe
 [^3]: RS 910.1
 [^4]: RS 916.40
 [^5]: RS 916.404.1
-[^6]: RS 431.031
-[^7]: RS 919.117.71
-[^8]: RS 431.01
-[^9]: RS 235.1
-[^10]: RS 172.010.58
-[^11]: RS 152.1
-[^12]: RS 916.408
-[^13]: Les mod. peuvent être consultées au RO 2018 4353.
-[^14]: Le code ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peut être consulté en anglais (version officielle) sur le site Internet du WHO Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
+[^6]: Nouvelle teneur selon l’annexe 3 ch. II 4 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^7]: RS 431.031
+[^8]: RS 919.117.71
+[^9]: RS 431.01
+[^10]: RS 235.1
+[^11]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1. RO 2020 5871 art. 35 al. 1]. Voir actuellement l’O du 25 nov. 2020 sur la transformation numérique et l’informatique (RS 172.010.58).
+[^12]: RS 152.1
+[^13]: RS 916.408
+[^14]: Les mod. peuvent être consultées au RO 2018 4353.
+[^15]: Le code ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peut être consulté en anglais (version officielle) sur le site Internet du WHO Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.

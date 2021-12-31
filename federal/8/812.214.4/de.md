@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Verordnung vom 31. Oktober 2018 über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V)"
 short: "ISABV-V"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20191001/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20191001-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Informationssystem Antibiotika <br>in der Veterinärmed
 
 (ISABV-V)
 
-vom 31. Oktober 2018 (Stand am 1. Oktober 2019)
+vom 31. Oktober 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -85,7 +85,7 @@ Im Rahmen ihrer gesetzlichen Aufgaben können folgende Stellen und Personen Date
 - c. die Tierärztinnen und Tierärzte: Verbrauchsdaten, die ihre Tierarztpraxis oder -klinik betreffen;
 - d. die Zulassungsinhaberinnen: Vertriebsdaten, die sie selbst betreffen.
 
-<sup>3</sup> Die Nutztierhalterinnen und Nutztierhalter können die Verbrauchsdaten nach Artikel 2 Absatz 1 Buchstabe b Ziffer 1, die sie selbst betreffen, online über die Tierverkehrsdatenbank (TVD) nach der TVD-Verordnung vom 26. Oktober 2011[^5] abrufen. Nutztierhalterinnen und Nutztierhalter ohne Zugang zur TVD können die Daten vom BLV beziehen.
+<sup>3</sup> Die Nutztierhalterinnen und Nutztierhalter können die Verbrauchsdaten nach Artikel 2 Absatz 1 Buchstabe b Ziffer 1, die sie selbst betreffen, online über die Tierverkehrsdatenbank (TVD) nach der der Verordnung vom 3. November 2021[^5] über die Identitas AG und die Tierverkehrsdatenbank abrufen. Nutztierhalterinnen und Nutztierhalter ohne Zugang zur TVD können die Daten vom BLV beziehen.[^6]
 
 ###### Art. 4 Meldepflichten
 
@@ -116,9 +116,9 @@ Das Schweizerische Heilmittelinstitut übermittelt dem BLV:
 
 ###### Art. 5 Daten aus anderen Informationssystemen
 
-<sup>1</sup> Die Daten über die Zulassungsinhaberinnen und über die Tierarztpraxen und ‑kliniken können aus dem UID-Register nach der Verordnung vom 26. Januar 2011[^6] über die Unternehmens-Identifikationsnummer bezogen werden.
+<sup>1</sup> Die Daten über die Zulassungsinhaberinnen und über die Tierarztpraxen und ‑kliniken können aus dem UID-Register nach der Verordnung vom 26. Januar 2011[^7] über die Unternehmens-Identifikationsnummer bezogen werden.
 
-<sup>2</sup> Die Daten über die Nutztierhaltungen, denen Antibiotika abgegeben werden, und über die Tiere, denen Antibiotika verabreicht werden, können aus der TVD bezogen werden. Sind diese Daten in der TVD nicht enthalten, so können sie aus dem Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach der Verordnung vom 23. Oktober 2013[^7] über Informationssysteme im Bereich der Landwirtschaft bezogen werden.
+<sup>2</sup> Die Daten über die Nutztierhaltungen, denen Antibiotika abgegeben werden, und über die Tiere, denen Antibiotika verabreicht werden, können aus der TVD bezogen werden. Sind diese Daten in der TVD nicht enthalten, so können sie aus dem Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach der Verordnung vom 23. Oktober 2013[^8] über Informationssysteme im Bereich der Landwirtschaft bezogen werden.
 
 <sup>3</sup> Die Daten zu den zugelassenen Antibiotika können aus dem elektronischen Verzeichnis nach Artikel 67 Absatz 3 HMG bezogen werden.
 
@@ -162,7 +162,7 @@ Für den koordinierten Vollzug in den Bereichen Tiergesundheit, Tierschutz, Heil
 
 <sup>2</sup> Auf Gesuch hin kann es die Daten aus dem IS ABV in anonymisierter Form für Forschungszwecke zur Verfügung stellen.
 
-<sup>3</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^8].
+<sup>3</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^9].
 
 ###### Art. 11 Bekanntgabe von Daten an weitere Personen und Organisationen
 
@@ -174,7 +174,7 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 13 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im IS ABV Daten bearbeitet werden, insbesondere das Auskunfts- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^9] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im IS ABV Daten bearbeitet werden, insbesondere das Auskunfts- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^10] über den Datenschutz.
 
 <sup>2</sup> Will eine Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
 
@@ -188,11 +188,11 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 15 Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach den vom Bundesrat gestützt auf Artikel 14 Buchstabe e der Bundesinformatikverordnung vom 9. Dezember 2011[^10] erlassenen Weisungen.
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach den vom Bundesrat gestützt auf Artikel 14 Buchstabe e der Bundesinformatikverordnung vom 9. Dezember 2011[^11] erlassenen Weisungen.
 
 ###### Art. 16 Archivierung und Vernichtung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^11].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^12].
 
 <sup>2</sup> Die Vernichtung der Daten erfolgt nach spätestens 30 Jahren.
 
@@ -213,7 +213,7 @@ Das BLV erlässt technische Weisungen namentlich betreffend:
 
 ###### Art. 18 Bezug von Daten aus dem IS ABV
 
-Das Informationssystem ASAN nach der Verordnung vom 6. Juni 2014[^12] über die Informationssysteme für den öffentlichen Veterinärdienst kann Daten aus dem IS ABV beziehen.
+Das Informationssystem ASAN nach der Verordnung vom 6. Juni 2014[^13] über die Informationssysteme für den öffentlichen Veterinärdienst kann Daten aus dem IS ABV beziehen.
 
 ###### Art. 19 Änderung des Anhangs
 
@@ -221,7 +221,7 @@ Das Eidgenössische Departement des Innern kann nach Anhörung der interessierte
 
 ###### Art. 20 Änderung anderer Erlasse
 
-…[^13]
+…[^14]
 
 ###### Art. 21 Inkrafttreten
 
@@ -386,7 +386,7 @@ Anhang
 - – Zulassungsinhaberin
 - – Handelsname des Präparats
 - – Zulassungsnummer
-- – ATCvet-Code[^14]
+- – ATCvet-Code[^15]
 - – Zieltierart
 - – Galenische Form
 - – Wirkstoffmenge pro Einheit
@@ -409,12 +409,13 @@ Anhang
 [^3]: SR 910.1
 [^4]: SR 916.40
 [^5]: SR 916.404.1
-[^6]: SR 431.031
-[^7]: SR 919.117.71
-[^8]: SR 431.01
-[^9]: SR 235.1
-[^10]: SR 172.010.58
-[^11]: SR 152.1
-[^12]: SR 916.408
-[^13]: Die Änderungen können unter AS 2018 4353 konsultiert werden.
-[^14]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
+[^6]: Fassung gemäss Anhang 3 Ziff. II 4 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^7]: SR 431.031
+[^8]: SR 919.117.71
+[^9]: SR 431.01
+[^10]: SR 235.1
+[^11]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]. Siehe heute: die V vom 25. Nov. 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (SR 172.010.58).
+[^12]: SR 152.1
+[^13]: SR 916.408
+[^14]: Die Änderungen können unter AS 2018 4353 konsultiert werden.
+[^15]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
