@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Bundesgesetz vom 28. September 2012 über die internationale Amtshilfe in Steuersachen (Steueramtshilfegesetz, StAhiG)"
 short: "StAhiG"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20191101/de/xml/fedlex-data-admin-ch-eli-cc-2013-31-20191101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-31-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die internationale Amtshilfe in Steuersachen
 
 (Steueramtshilfegesetz, StAhiG)
 
-vom 28. September 2012 (Stand am 1. November 2019)
+vom 28. September 2012 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -55,25 +55,33 @@ In diesem Gesetz gelten als:
 
 ###### Art. 4 Grundsätze
 
-<sup>1</sup> …[^11]
+<sup>1</sup> ...[^11]
 
 <sup>2</sup> Das Amtshilfeverfahren wird zügig durchgeführt.
 
 <sup>3</sup> Die Übermittlung von Informationen zu Personen, die nicht betroffene Personen sind, ist unzulässig, wenn diese Informationen für die Beurteilung der Steuersituation der betroffenen Person nicht voraussichtlich relevant sind oder wenn berechtigte Interessen von Personen, die nicht betroffene Personen sind, das Interesse der ersuchenden Seite an der Übermittlung der Informationen überwiegen.[^12]
 
+###### Art. 4a[^13] Elektronische Verfahren
+
+<sup>1</sup> Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung.
+
+<sup>2</sup> Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher.
+
+<sup>3</sup> Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die eingebende Person anerkennen.
+
 ###### Art. 5 Anwendbares Verfahrensrecht
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, ist das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^13] (VwVG) anwendbar.
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, ist das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^14] (VwVG) anwendbar.
 
 <sup>2</sup> Artikel 22*a* Absatz 1 VwVG über den Stillstand der Fristen ist nicht anwendbar.
 
-###### Art. 5a[^14] Vereinbarungen über den Datenschutz
+###### Art. 5a[^15] Vereinbarungen über den Datenschutz
 
-Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem Schutzniveau des Bundesgesetzes vom 19. Juni 1992[^15] über den Datenschutz entsprechen.
+Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem Schutzniveau des Bundesgesetzes vom 19. Juni 1992[^16] über den Datenschutz entsprechen.
 
-# 2. Kapitel: Informationsaustausch auf Ersuchen[^16]
+# 2. Kapitel: Informationsaustausch auf Ersuchen[^17]
 
-## 1. Abschnitt: Ausländische Amtshilfeersuchen[^17]
+## 1. Abschnitt: Ausländische Amtshilfeersuchen[^18]
 
 ###### Art. 6 Ersuchen
 
@@ -91,9 +99,9 @@ Enthält das anwendbare Abkommen keine Bestimmungen über den Inhalt eines Ersuc
 - f. die Erklärung, dass das Ersuchen den gesetzlichen und reglementarischen Vorgaben sowie der Verwaltungspraxis des ersuchenden Staates entspricht, sodass die ersuchende Behörde diese Informationen, wenn sie sich in ihrer Zuständigkeit befinden würden, in Anwendung ihres Rechts oder im ordentlichen Rahmen ihrer Verwaltungspraxis erhalten könnte;
 - g. die Erklärung, welche präzisiert, dass der ersuchende Staat die nach seinem innerstaatlichen Steuerverfahren üblichen Auskunftsquellen ausgeschöpft hat.
 
-<sup>2bis</sup> Der Bundesrat bestimmt den erforderlichen Inhalt eines Gruppenersuchens.[^18]
+<sup>2bis</sup> Der Bundesrat bestimmt den erforderlichen Inhalt eines Gruppenersuchens.[^19]
 
-<sup>3</sup> Sind die Voraussetzungen nach den Absätzen 1 und 2 nicht erfüllt, so teilt die ESTV dies der ersuchenden Behörde schriftlich mit und gibt ihr Gelegenheit, ihr Ersuchen schriftlich zu ergänzen.[^19]
+<sup>3</sup> Sind die Voraussetzungen nach den Absätzen 1 und 2 nicht erfüllt, so teilt die ESTV dies der ersuchenden Behörde schriftlich mit und gibt ihr Gelegenheit, ihr Ersuchen schriftlich zu ergänzen.[^20]
 
 ###### Art. 7 Nichteintreten
 
@@ -103,7 +111,7 @@ Auf das Ersuchen wird nicht eingetreten, wenn:
 - b. Informationen verlangt werden, die von den Amtshilfebestimmungen des anwendbaren Abkommens nicht erfasst sind; oder
 - c. es den Grundsatz von Treu und Glauben verletzt, insbesondere wenn es auf Informationen beruht, die durch nach schweizerischem Recht strafbare Handlungen erlangt worden sind.
 
-## 2. Abschnitt: Informationsbeschaffung[^20]
+## 2. Abschnitt: Informationsbeschaffung[^21]
 
 ###### Art. 8 Grundsätze
 
@@ -117,7 +125,7 @@ Auf das Ersuchen wird nicht eingetreten, wenn:
 
 <sup>5</sup> Die Kosten aus der Informationsbeschaffung werden nicht erstattet.
 
-<sup>6</sup> Anwältinnen und Anwälte, die nach dem Anwaltsgesetz vom 23. Juni 2000[^21] (BGFA) zur Vertretung vor schweizerischen Gerichten berechtigt sind, können die Herausgabe von Unterlagen und Informationen verweigern, die durch das Anwaltsgeheimnis geschützt sind.
+<sup>6</sup> Anwältinnen und Anwälte, die nach dem Anwaltsgesetz vom 23. Juni 2000[^22] (BGFA) zur Vertretung vor schweizerischen Gerichten berechtigt sind, können die Herausgabe von Unterlagen und Informationen verweigern, die durch das Anwaltsgeheimnis geschützt sind.
 
 ###### Art. 9 Beschaffung von Informationen bei der betroffenen Person
 
@@ -129,7 +137,7 @@ Auf das Ersuchen wird nicht eingetreten, wenn:
 
 <sup>4</sup> Die ESTV führt Verwaltungsmassnahmen wie Buchprüfungen oder Augenscheine durch, soweit dies für die Beantwortung des Ersuchens erforderlich ist. Sie informiert die für die Veranlagung der betroffenen Person zuständige kantonale Steuerverwaltung über die Massnahmen und gibt ihr Gelegenheit, an deren Durchführung teilzunehmen.
 
-<sup>5</sup> …[^22]
+<sup>5</sup> ...[^23]
 
 ###### Art. 10 Beschaffung von Informationen bei der Informationsinhaberin<br>oder dem Informationsinhaber
 
@@ -139,7 +147,7 @@ Auf das Ersuchen wird nicht eingetreten, wenn:
 
 <sup>3</sup> Die Informationsinhaberin oder der Informationsinhaber muss alle relevanten Informationen herausgeben, die sich in eigenem Besitz oder unter eigener Kontrolle befinden.
 
-<sup>4</sup> …[^23]
+<sup>4</sup> ...[^24]
 
 ###### Art. 11 Beschaffung von Informationen im Besitz <br>der kantonalen Steuerverwaltungen
 
@@ -147,7 +155,7 @@ Auf das Ersuchen wird nicht eingetreten, wenn:
 
 <sup>2</sup> Sie übermittelt den kantonalen Steuerverwaltungen den vollständigen Inhalt des Ersuchens und setzt für die Übermittlung der Informationen eine Frist.
 
-###### Art. 12 Beschaffung von Informationen im Besitz<br>anderer schweizerischer Behörden
+###### Art. 12 Beschaffung von Informationen im Besitz <br>anderer schweizerischer Behörden
 
 <sup>1</sup> Die ESTV verlangt von den Behörden des Bundes, der Kantone und der Gemeinden die Übermittlung der Informationen, die voraussichtlich für die Beantwortung des Ersuchens erforderlich sind.
 
@@ -178,13 +186,13 @@ Die ESTV kann zur Beschaffung von Informationen ausschliesslich folgende Zwangsm
 
 <sup>6</sup> Die betroffenen kantonalen Steuerverwaltungen können an der Durchführung der Zwangsmassnahmen teilnehmen.
 
-<sup>7</sup> Im Übrigen sind die Artikel 42 sowie 45–50 Absätze 1 und 2 des Bundesgesetzes vom 22. März 1974[^24] über das Verwaltungsstrafrecht anwendbar.
+<sup>7</sup> Im Übrigen sind die Artikel 42 sowie 45–50 Absätze 1 und 2 des Bundesgesetzes vom 22. März 1974[^25] über das Verwaltungsstrafrecht anwendbar.
 
 ###### Art. 14 Information der beschwerdeberechtigten Personen
 
-<sup>1</sup> Die ESTV informiert die betroffene Person über die wesentlichen Teile des Ersuchens.[^25]
+<sup>1</sup> Die ESTV informiert die betroffene Person über die wesentlichen Teile des Ersuchens.[^26]
 
-<sup>2</sup> Sie informiert die weiteren Personen, von deren Beschwerdeberechtigung nach Artikel 19 Absatz 2 sie aufgrund der Akten ausgehen muss, über das Amtshilfeverfahren.[^26]
+<sup>2</sup> Sie informiert die weiteren Personen, von deren Beschwerdeberechtigung nach Artikel 19 Absatz 2 sie aufgrund der Akten ausgehen muss, über das Amtshilfeverfahren.[^27]
 
 <sup>3</sup> Ist eine Person nach Absatz 1 oder 2 (beschwerdeberechtigte Person) im Ausland ansässig, so ersucht die ESTV die Informationsinhaberin oder den Informationsinhaber, diese Person aufzufordern, in der Schweiz eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist.
 
@@ -193,11 +201,11 @@ Die ESTV kann zur Beschaffung von Informationen ausschliesslich folgende Zwangsm
 Sie kann die im Ausland ansässige beschwerdeberechtigte Person direkt informieren, wenn:
 
 - a. es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen; oder
-- b. die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.[^27]
+- b. die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.[^28]
 
-<sup>5</sup> Kann eine beschwerdeberechtigte Person nicht erreicht werden, so informiert die ESTV sie auf dem Weg der ersuchenden Behörde oder durch Veröffentlichung im Bundesblatt über das Ersuchen. Sie fordert sie auf, eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist von zehn Tagen.[^28]
+<sup>5</sup> Kann eine beschwerdeberechtigte Person nicht erreicht werden, so informiert die ESTV sie auf dem Weg der ersuchenden Behörde oder durch Veröffentlichung im Bundesblatt über das Ersuchen. Sie fordert sie auf, eine zur Zustellung bevollmächtigte Person zu bezeichnen. Sie setzt hierfür eine Frist von zehn Tagen.[^29]
 
-###### Art. 14a[^29] Information bei Gruppenersuchen
+###### Art. 14a[^30] Information bei Gruppenersuchen
 
 <sup>1</sup> Auf Verlangen der ESTV muss die Informationsinhaberin oder der Informationsinhaber die von einem Gruppenersuchen betroffenen Personen identifizieren.
 
@@ -210,14 +218,14 @@ Sie kann die im Ausland ansässige beschwerdeberechtigte Person direkt informier
 Sie kann die im Ausland ansässige beschwerdeberechtigte Person direkt informieren, wenn:
 
 - a. es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen; oder
-- b. die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.[^30]
+- b. die ersuchende Behörde diesem Vorgehen im Einzelfall ausdrücklich zustimmt.[^31]
 
 <sup>4</sup>
 
 Sie informiert zudem die vom Gruppenersuchen betroffenen Personen ohne Namensnennung durch Publikation im Bundesblatt:
 
 - a. über den Eingang und den Inhalt des Ersuchens;
-- b.[^31]
+- b.[^32]
   über ihre Pflicht, der ESTV eine der folgenden Adressen anzugeben:
   - 1. ihre inländische Adresse, sofern sie ihren Sitz oder Wohnsitz in der Schweiz haben,
   - 2. ihre ausländische Adresse, sofern es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen, oder
@@ -225,7 +233,7 @@ Sie informiert zudem die vom Gruppenersuchen betroffenen Personen ohne Namensnen
 - c. über das vereinfachte Verfahren nach Artikel 16; und
 - d. darüber, dass eine Schlussverfügung für jede beschwerdeberechtigte Person erlassen wird, sofern diese nicht dem vereinfachten Verfahren zugestimmt hat.
 
-<sup>5</sup> Die Frist zur Angabe der Adresse nach Absatz 4 Buchstabe b beträgt 20 Tage. Sie beginnt am Tag nach der Publikation im Bundesblatt zu laufen.[^32]
+<sup>5</sup> Die Frist zur Angabe der Adresse nach Absatz 4 Buchstabe b beträgt 20 Tage. Sie beginnt am Tag nach der Publikation im Bundesblatt zu laufen.[^33]
 
 <sup>6</sup> Kann die ESTV eine Schlussverfügung den beschwerdeberechtigten Personen nicht zustellen, so notifiziert sie diesen die Verfügung ohne Namensnennung durch Mitteilung im Bundesblatt. Die Beschwerdefrist beginnt am Tag nach der Notifikation im Bundesblatt zu laufen.
 
@@ -233,9 +241,9 @@ Sie informiert zudem die vom Gruppenersuchen betroffenen Personen ohne Namensnen
 
 <sup>1</sup> Die beschwerdeberechtigten Personen können sich am Verfahren beteiligen und Einsicht in die Akten nehmen.
 
-<sup>2</sup> Soweit die ausländische Behörde Geheimhaltungsgründe hinsichtlich gewisser Aktenstücke glaubhaft macht, kann die ESTV einer beschwerdeberechtigten Person die Einsicht in die entsprechenden Aktenstücke nach Artikel 27 VwVG[^33] verweigern.[^34]
+<sup>2</sup> Soweit die ausländische Behörde Geheimhaltungsgründe hinsichtlich gewisser Aktenstücke glaubhaft macht, kann die ESTV einer beschwerdeberechtigten Person die Einsicht in die entsprechenden Aktenstücke nach Artikel 27 VwVG[^34] verweigern.[^35]
 
-## 3. Abschnitt: Verfahren[^35]
+## 3. Abschnitt: Verfahren[^36]
 
 ###### Art. 16 Vereinfachtes Verfahren
 
@@ -251,7 +259,7 @@ Sie informiert zudem die vom Gruppenersuchen betroffenen Personen ohne Namensnen
 
 <sup>2</sup> Informationen, die voraussichtlich nicht erheblich sind, dürfen nicht übermittelt werden. Sie werden von der ESTV ausgesondert oder unkenntlich gemacht.
 
-<sup>3</sup> Einer im Ausland ansässigen beschwerdeberechtigten Person eröffnet die ESTV die Schlussverfügung über die zur Zustellung bevollmächtigte Person oder direkt, sofern es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen. Andernfalls eröffnet sie die Verfügung durch Veröffentlichung im Bundesblatt.[^36]
+<sup>3</sup> Einer im Ausland ansässigen beschwerdeberechtigten Person eröffnet die ESTV die Schlussverfügung über die zur Zustellung bevollmächtigte Person oder direkt, sofern es zulässig ist, Schriftstücke im betreffenden Staat durch die Post zuzustellen. Andernfalls eröffnet sie die Verfügung durch Veröffentlichung im Bundesblatt.[^37]
 
 <sup>4</sup> Über den Erlass und den Inhalt der Schlussverfügung informiert sie gleichzeitig die betroffenen kantonalen Steuerverwaltungen.
 
@@ -268,7 +276,7 @@ Die ESTV kann Kosten, die ihr im Zusammenhang mit dem Informationsaustausch erwa
 
 <sup>3</sup> Der Bundesrat umschreibt die Voraussetzungen nach Absatz 2 näher und regelt die Einzelheiten.
 
-###### Art. 18a[^37] Verstorbene Personen
+###### Art. 18a[^38] Verstorbene Personen
 
 Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnachfolgerinnen und Rechtsnachfolger erhalten Parteistellung.
 
@@ -276,7 +284,7 @@ Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnac
 
 <sup>1</sup> Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit der Schlussverfügung angefochten werden.
 
-<sup>2</sup> Zur Beschwerde berechtigt sind die betroffene Person sowie weitere Personen unter den Voraussetzungen von Artikel 48 VwVG[^38].
+<sup>2</sup> Zur Beschwerde berechtigt sind die betroffene Person sowie weitere Personen unter den Voraussetzungen von Artikel 48 VwVG[^39].
 
 <sup>3</sup> Die Beschwerde hat aufschiebende Wirkung. Artikel 55 Absätze 2–4 VwVG ist anwendbar.
 
@@ -290,7 +298,7 @@ Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnac
 
 <sup>2</sup> Sie weist die ersuchende Behörde auf die Einschränkung der Verwendbarkeit der übermittelten Informationen sowie auf die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens hin.
 
-<sup>3</sup> Sieht das anwendbare Abkommen vor, dass die im Rahmen des Amtshilfeverfahrens erhaltenen Informationen auch für andere Zwecke als für Steuerzwecke verwendet oder an einen Drittstaat weitergeleitet werden dürfen, sofern die zuständige Behörde des ersuchten Staates dieser Verwendung oder Weiterleitung zustimmt, so erteilt die ESTV nach entsprechender Prüfung ihre Zustimmung.[^39] Sollen die erhaltenen Informationen an Strafbehörden weitergeleitet werden, so erteilt die ESTV die Zustimmung im Einvernehmen mit dem Bundesamt für Justiz.
+<sup>3</sup> Sieht das anwendbare Abkommen vor, dass die im Rahmen des Amtshilfeverfahrens erhaltenen Informationen auch für andere Zwecke als für Steuerzwecke verwendet oder an einen Drittstaat weitergeleitet werden dürfen, sofern die zuständige Behörde des ersuchten Staates dieser Verwendung oder Weiterleitung zustimmt, so erteilt die ESTV nach entsprechender Prüfung ihre Zustimmung.[^40] Sollen die erhaltenen Informationen an Strafbehörden weitergeleitet werden, so erteilt die ESTV die Zustimmung im Einvernehmen mit dem Bundesamt für Justiz.
 
 ###### Art. 21 Verwendung der Informationen zur Durchsetzung <br>des schweizerischen Steuerrechts
 
@@ -300,7 +308,7 @@ Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnac
 
 <sup>3</sup> Wurden die Informationen aufgrund der Mitwirkungspflicht einer Person erlangt, so dürfen sie in einem Strafverfahren gegen diese Person nur verwendet werden, wenn die Person zustimmt oder die Informationen auch ohne ihre Mitwirkung hätten erlangt werden können.
 
-###### Art. 21a[^40] Verfahren mit nachträglicher Information der beschwerdeberechtigten Personen[^41]
+###### Art. 21a[^41] Verfahren mit nachträglicher Information der beschwerdeberechtigten Personen[^42]
 
 <sup>1</sup> Die ESTV informiert die beschwerdeberechtigten Personen ausnahmsweise erst nach Übermittlung der Informationen mittels Verfügung über ein Ersuchen, wenn die ersuchende Behörde glaubhaft macht, dass der Zweck der Amtshilfe und der Erfolg ihrer Untersuchung durch die vorgängige Information vereitelt würden.
 
@@ -308,9 +316,9 @@ Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnac
 
 <sup>3</sup> Die ESTV informiert die Informationsinhaberinnen, Informationsinhaber und Behörden, denen das Ersuchen zur Kenntnis gebracht wurde, über den Informationsaufschub. Diese Personen und Behörden dürfen die beschwerdeberechtigten Personen bis zu deren nachträglicher Information nicht über das Ersuchen informieren.
 
-<sup>4</sup> und <sup>5</sup> …[^42]
+<sup>4</sup> und <sup>5</sup> ...[^43]
 
-## 4. Abschnitt: Schweizerische Amtshilfeersuchen[^43]
+## 4. Abschnitt: Schweizerische Amtshilfeersuchen[^44]
 
 ###### Art. 22
 
@@ -324,13 +332,13 @@ Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnac
 
 <sup>5</sup> Die ESTV leitet die aus dem Ausland erhaltenen Informationen an die interessierten Steuerbehörden weiter und verweist gleichzeitig auf die Einschränkungen bei deren Verwendung und die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren Abkommens.
 
-<sup>5bis</sup> Die ESTV prüft, ob die aus dem Ausland erhaltenen Informationen für weitere schweizerische Behörden von Interesse sind, und leitet die Informationen an diese weiter, sofern dies nach dem anwendbaren Abkommen zulässig und nach schweizerischem Recht vorgesehen ist. Sie holt gegebenenfalls die Zustimmung der zuständigen Behörde des ersuchten Staates ein.[^44]
+<sup>5bis</sup> Die ESTV prüft, ob die aus dem Ausland erhaltenen Informationen für weitere schweizerische Behörden von Interesse sind, und leitet die Informationen an diese weiter, sofern dies nach dem anwendbaren Abkommen zulässig und nach schweizerischem Recht vorgesehen ist. Sie holt gegebenenfalls die Zustimmung der zuständigen Behörde des ersuchten Staates ein.[^45]
 
 <sup>6</sup> Amtshilfeersuchen zu Bankinformationen dürfen nur gestellt werden, soweit diese Informationen nach schweizerischem Recht beschafft werden könnten.
 
-<sup>7</sup> Absatz 6 gilt nicht in Bezug auf Staaten, von denen die Schweiz Informationen ohne vorgängiges Ersuchen erhalten kann.[^45]
+<sup>7</sup> Absatz 6 gilt nicht in Bezug auf Staaten, von denen die Schweiz Informationen ohne vorgängiges Ersuchen erhalten kann.[^46]
 
-# 3. Kapitel:[^46] Spontaner Informationsaustausch
+# 3. Kapitel:[^47] Spontaner Informationsaustausch
 
 ###### Art. 22a Grundsätze
 
@@ -346,7 +354,7 @@ Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnac
 
 ###### Art. 22b Information der beschwerdeberechtigten Personen
 
-<sup>1</sup> Die ESTV informiert die betroffene Person und weitere Personen, von deren Beschwerdeberechtigung nach Artikel 48 VwVG[^47] sie aufgrund der Akten ausgehen muss, über den vorgesehenen spontanen Informationsaustausch.
+<sup>1</sup> Die ESTV informiert die betroffene Person und weitere Personen, von deren Beschwerdeberechtigung nach Artikel 48 VwVG[^48] sie aufgrund der Akten ausgehen muss, über den vorgesehenen spontanen Informationsaustausch.
 
 <sup>2</sup> Sie informiert diese Personen ausnahmsweise erst nach dem spontanen Informationsaustausch über dessen Durchführung, wenn der Zweck der Amtshilfe und der Erfolg einer Untersuchung durch die vorgängige Information vereitelt würden. Im Übrigen gilt Artikel 21*a* Absätze 2 und 3 sinngemäss.
 
@@ -366,7 +374,7 @@ Für die Verfahren gelten die Artikel 16, 17, 19 und 20 sinngemäss.
 
 <sup>2</sup> Sie leitet die von einem anderen Staat spontan übermittelten Informationen weiteren schweizerischen Behörden, für die die Informationen von Interesse sind, weiter, sofern dies nach dem anwendbaren Abkommen zulässig und nach schweizerischem Recht vorgesehen ist. Sie holt gegebenenfalls die Zustimmung der zuständigen Behörde des informierenden Staates ein.
 
-# 4. Kapitel:[^48] Datenbearbeitung, Schweigepflicht und Statistik
+# 4. Kapitel:[^49] Datenbearbeitung, Schweigepflicht und Statistik
 
 ###### Art. 22f Datenbearbeitung
 
@@ -389,7 +397,7 @@ Das Informationssystem dient der ESTV zur Erfüllung ihrer Aufgaben nach den anw
 - e. die Begehung von Steuerdelikten zu bekämpfen;
 - f. Statistiken zu erstellen.
 
-<sup>3bis</sup> Die ESTV kann den schweizerischen Steuerbehörden, denen sie vom Ausland spontan übermittelte Informationen weiterleitet, im Abrufverfahren Zugriff auf die Daten im Informationssystem gewähren, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.[^49]
+<sup>3bis</sup> Die ESTV kann den schweizerischen Steuerbehörden, denen sie vom Ausland spontan übermittelte Informationen weiterleitet, im Abrufverfahren Zugriff auf die Daten im Informationssystem gewähren, die diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.[^50]
 
 <sup>4</sup>
 
@@ -419,13 +427,13 @@ Keine Geheimhaltungspflicht besteht:
 
 <sup>2</sup> Es besteht kein Recht auf Zugang zu weiter gehenden als den nach Absatz 1 veröffentlichten Informationen.
 
-# 4a. Kapitel:[^50] Transparenz von Rechtseinheiten mit Hauptsitz im Ausland und tatsächlicher Verwaltung in der Schweiz
+# 4a. Kapitel:[^51] Transparenz von Rechtseinheiten mit Hauptsitz im Ausland und tatsächlicher Verwaltung in der Schweiz
 
 ###### Art. 22i<sup>bis</sup>
 
 Hat eine Rechtseinheit mit Hauptsitz im Ausland ihre tatsächliche Verwaltung in der Schweiz, so muss sie am Ort der tatsächlichen Verwaltung ein Verzeichnis ihrer Inhaberinnen und Inhaber führen. Das Verzeichnis muss den Vor- und den Nachnamen oder die Firma sowie die Adresse dieser Personen enthalten.
 
-# 5. Kapitel:[^51] Strafbestimmungen
+# 5. Kapitel:[^52] Strafbestimmungen
 
 ###### Art. 22j Widerhandlungen gegen behördliche Anordnungen
 
@@ -437,11 +445,11 @@ Mit Busse bis zu 10 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
 
 ###### Art. 22l Verfahren
 
-<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das Bundesgesetz vom 22. März 1974[^52] über das Verwaltungsstrafrecht anwendbar.
+<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das Bundesgesetz vom 22. März 1974[^53] über das Verwaltungsstrafrecht anwendbar.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist die ESTV.
 
-# 6. Kapitel: Schlussbestimmungen[^53]
+# 6. Kapitel: Schlussbestimmungen[^54]
 
 ###### Art. 23 Änderung bisherigen Rechts
 
@@ -449,9 +457,9 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### Art. 24 Übergangsbestimmung
 
-Die Ausführungsbestimmungen, die sich auf den Bundesbeschluss vom 22. Juni 1951[^54] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung stützen, gelten weiter für die Amtshilfeersuchen, die beim Inkrafttreten dieses Gesetzes bereits eingereicht waren.
+Die Ausführungsbestimmungen, die sich auf den Bundesbeschluss vom 22. Juni 1951[^55] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung stützen, gelten weiter für die Amtshilfeersuchen, die beim Inkrafttreten dieses Gesetzes bereits eingereicht waren.
 
-###### Art. 24a[^55] Übergangsbestimmungen zur Änderung vom 21. März 2014
+###### Art. 24a[^56] Übergangsbestimmungen zur Änderung vom 21. März 2014
 
 <sup>1</sup> Die Artikel 6 Absatz 2<sup>bis</sup> und 14*a* gelten für Gruppenersuchen, die seit dem 1. Februar 2013 eingereicht worden sind.
 
@@ -463,7 +471,7 @@ Die Ausführungsbestimmungen, die sich auf den Bundesbeschluss vom 22. Juni 1951
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 2013[^56]
+Datum des Inkrafttretens: 1. Februar 2013[^57]
 
 Anhang
 
@@ -473,7 +481,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…*[^57]*
+...*[^58]*
 
 [^1]: SR 101
 [^2]: BBl 2011 6193
@@ -487,48 +495,49 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^10]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^11]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^12]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^13]: SR 172.021
-[^14]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^15]: SR 235.1
-[^16]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^17]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^18]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^19]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^20]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^21]: SR 935.61
-[^22]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^13]: Eingefügt durch Ziff. I 6 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^14]: SR 172.021
+[^15]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^16]: SR 235.1
+[^17]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^18]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^19]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^20]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^21]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^22]: SR 935.61
 [^23]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^24]: SR 313.0
-[^25]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^24]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^25]: SR 313.0
 [^26]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^27]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^28]: Fassung des dritten Satzes gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^29]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^30]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^31]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^27]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^28]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^29]: Fassung des dritten Satzes gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^30]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^31]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^32]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^33]: SR 172.021
-[^34]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^35]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^33]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^34]: SR 172.021
+[^35]: Fassung gemäss Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
 [^36]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^37]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^38]: SR 172.021
-[^39]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^40]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^41]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^42]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^43]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^44]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die ge-genseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^45]: Eingefügt durch Art. 40 des BG vom 18. Dez. 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AS 2016 1297; BBl 2015 5437). Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^46]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^47]: SR 172.021
-[^48]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^49]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^37]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^38]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^39]: SR 172.021
+[^40]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^41]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^42]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^43]: Aufgehoben durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, mit Wirkung seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^44]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^45]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die ge-genseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^46]: Eingefügt durch Art. 40 des BG vom 18. Dez. 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AS 2016 1297; BBl 2015 5437). Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^47]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^48]: SR 172.021
+[^49]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^50]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^51]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^52]: SR 313.0
-[^53]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^54]: SR 672.2
-[^55]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^56]: BRB vom 16. Jan. 2013
-[^57]: Die Änderungen können unter AS 2013 231 konsultiert werden.
+[^51]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^52]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^53]: SR 313.0
+[^54]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^55]: SR 672.2
+[^56]: Eingefügt durch Ziff. I des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^57]: BRB vom 16. Jan. 2013
+[^58]: Die Änderungen können unter AS 2013 231 konsultiert werden.
