@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.1"
 title: "Gesetz über die Einwohnerkontrolle"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.1/versions/6199/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.1/versions/8129/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le contrôle des habitants
 
 (LCH)
 
-du 23.05.1986 (version entrée en vigueur le 01.01.2013)
+du 23.05.1986 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -62,7 +62,7 @@ Décrète:
 
 <sup>2</sup> La personne qui séjourne dans une commune doit être annoncée dans les quatorze jours qui suivent son arrivée ou, en cas de périodes de séjour non consécutives, dès qu'il est prévisible que le séjour dépassera trois mois.
 
-###### Art. 6 Déclaration d'arrivée – Lieu et forme de l'annonce
+###### Art. 6 Déclaration d'arrivée – Annonce par les personnes concernées
 
 <sup>1</sup> Les ressortissants suisses ainsi que les ressortissants étrangers déjà en établissement ou en séjour dans une commune du canton s'annoncent auprès du préposé au contrôle des habitants (ci-après: le préposé).
 
@@ -73,6 +73,18 @@ Décrète:
 <sup>4</sup> Les ressortissants étrangers en provenance de l'étranger ou d'un autre canton s'annoncent lors de leur arrivée auprès du service chargé des questions de population et de migration[^1].
 
 <sup>5</sup> Le Conseil d'Etat règle les modalités de l'annonce des personnes vivant dans les ménages collectifs visés à l'article 2 let.a<sup>bis</sup> de l'ordonnance fédérale du 21 novembre 2007 sur l'harmonisation de registres (OHR).
+
+###### Art. 6a Déclaration d'arrivée – Obligation d'annonce de tiers
+
+<sup>1</sup> Toute personne telle que bailleur, gérant d'immeubles ou logeur, qui loge un tiers contre rémunération pour une durée de plus de trois mois, est tenue d'annoncer l'arrivée de ce tiers dans les quatorze jours.
+
+###### Art. 6b Déclaration d'arrivée – Modalités
+
+<sup>1</sup> Les tiers soumis à l'obligation d'annonce selon l'article 6a peuvent le faire par correspondance ou par voie électronique, auprès du préposé au contrôle des habitants.
+
+<sup>2</sup> Les informations transmises par les personnes soumises à l'obligation d'annonce au sens de l'article 6a sont les suivantes: nom, prénom, date de naissance, sexe, adresse de domicile, commune de domicile, date de déménagement et, pour autant que possible, identificateur du bâtiment (EGID) et identificateur de logement (EWID).
+
+<sup>3</sup> L'annonce faite par un tiers ne dispense pas la personne concernée des formalités qu'elle doit accomplir personnellement, et réciproquement.
 
 ###### Art. 7 Déclaration d'arrivée – Organisation
 
@@ -86,7 +98,7 @@ Décrète:
 
 ###### Art. 8 Déclaration d'arrivée – Production et dépôt des documents
 
-<sup>1</sup> Toute personne tenue de s'annoncer communique, de façon conforme à la vérité, les données nécessaires à la tenue des registres des habitants.
+<sup>1</sup> Toute personne astreinte à l'obligation d'annoncer au sens des articles 6 et 6a communique, de façon conforme à la vérité, les données nécessaires à la tenue des registres des habitants.
 
 <sup>2</sup> Les ressortissants suisses qui s'établissent dans la commune y déposent leur acte d'origine ou, à défaut, un document équivalent délivré par les autorités compétentes de l'état civil. Ceux qui sont astreints à s'annoncer pour un séjour déposent une attestation d'établissement délivrée par la commune d'établissement.
 
@@ -96,13 +108,13 @@ Décrète:
 
 <sup>5</sup> Les personnes qui résident dans un logement loué ou qui déménagent au sein d'un même immeuble locatif doivent produire, lors de l'annonce ou lors du changement d'appartement, leur contrat de bail. Le préposé relève le numéro de logement sans conserver le document.
 
-###### Art. 8a Obligation de renseigner
+###### Art. 8a Obligation de renseigner sur demande
 
 <sup>1</sup> Lorsque les personnes tenues de s'annoncer ne s'acquittent pas de leur obligation ou ne le font que de manière incomplète, les personnes suivantes communiquent sur demande au préposé les données nécessaires à la tenue du registre des habitants:
 
 - a) les employeurs, pour leurs employés;
-- b) les bailleurs et gérants d'immeubles, pour les locataires qui habitent leurs immeubles, qui y emménagent ou qui les quittent;
-- c) les logeurs, pour les personnes habitant dans leur ménage.
+- b) …
+- c) les logeurs, pour les personnes habitant dans leur ménage à titre gratuit.
 
 <sup>2</sup> Les services industriels et les autres services tenant des registres officiels communiquent sur demande au préposé les données nécessaires pour déterminer et mettre à jour l'identificateur de logement d'une personne.
 
@@ -118,13 +130,15 @@ Décrète:
 
 ###### Art. 10 Changement de situation
 
-<sup>1</sup> Tout changement des données relatives à l'identité et à l'adresse d'une personne établie ou en séjour (art. 6 let. a et e à g LHR et art. 4 al. 2 let. a de la présente loi), doit être communiqué par elle dans les trente jours.
+<sup>1</sup> Tout changement des données relatives à l'identité et à l'adresse d'une personne établie ou en séjour (art. 6 let. a et e à g LHR et art. 4 al. 2 let. a de la présente loi) doit être communiqué dans les trente jours par toute personne astreinte à l'obligation d'annonce au sens des articles 6 et 6a.
 
 <sup>2</sup> Les personnes qui deviennent majeures remplissent les mêmes formalités qu'un nouvel arrivant.
 
 ###### Art. 11 Déclaration de départ
 
 <sup>1</sup> La personne qui quitte la commune doit annoncer son départ au préposé sans délai et indiquer sa destination.
+
+<sup>2</sup> Cette obligation incombe également à toute personne désignée à l'article 6a, à l'exception toutefois de l'obligation d'indiquer la destination de la personne qui quitte le logement.
 
 # 3 Organisation
 
@@ -166,9 +180,9 @@ Décrète:
 - b) il livre à l'Office fédéral de la statistique les données conformément à la législation fédérale (art. 14 LHR);
 - c) il exerce les autres tâches qui lui sont dévolues par la législation sur le contrôle des habitants.
 
-###### Art. 15b Service de la statistique
+###### Art. 15b Service de la statistique et de la donnée
 
-<sup>1</sup> Le Service de la statistique est l'autorité compétente au sens de l'article 9 LHR. Il exerce toutes les tâches qui lui sont dévolues à ce titre par la législation fédérale.
+<sup>1</sup> Le Service de la statistique et de la donnée est l'autorité compétente au sens de l'article 9 LHR. Il exerce toutes les tâches qui lui sont dévolues à ce titre par la législation fédérale.
 
 # 4 Communication et protection des données
 
@@ -191,6 +205,7 @@ Décrète:
 <sup>2</sup> Selon que leurs tâches exigent un accès régulier ou ponctuel aux données de la plate-forme, ces autorités et administrations bénéficient:
 
 - a) d'un accès direct à certaines données de la plate-forme informatique, par le biais d'une procédure d'appel;
+- a<sup>bis</sup>) de la possibilité d'adresser électroniquement à la plate-forme informatique une requête tendant à la communication de certaines données;
 - b) de la possibilité de demander au service chargé des questions de population et de migration des données relatives aux habitants de plusieurs communes.
 
 <sup>3</sup> Le Conseil d'Etat règle la procédure d'autorisation et les modalités du droit d'accès, en prenant en considération les exigences de la protection des données.
@@ -213,7 +228,9 @@ Décrète:
 
 ###### Art. 17a Communication à des personnes privées – Communication aux personnes privées chargées d'une tâche publique
 
-<sup>1</sup> L'article 16a al. 1 et al. 2 let. b est applicable aux particuliers et organisations privées chargés de l'exécution d'une tâche publique ou qui sont au bénéfice d'un mandat de prestations et/ou subventionnés par l'Etat.
+<sup>1</sup> L'article 16a est applicable aux particuliers et organisations privées chargés de l'exécution d'une tâche publique ou qui sont au bénéfice d'un mandat de prestations et/ou subventionnés par l'Etat.
+
+<sup>2</sup> L'organe compétent pour autoriser les accès à la plate-forme informatique s'assure, au moyen d'un contrat, que la sécurité des données transmises est garantie.
 
 ###### Art. 18 Communication à des personnes privées – Blocage
 
@@ -354,6 +371,18 @@ BL/AGS 1986 f 169 / d 171
 | 16.11.2009 | Art. 25 | abrogé | 01.07.2010 | 2009_121 |
 | 16.11.2009 | Art. 26 | abrogé | 01.07.2010 | 2009_121 |
 | 15.06.2012 | Art. 6 | modifié | 01.01.2013 | 2012_052 |
+| 06.10.2021 | Art. 6 | titre modifié | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 6a | introduit | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 6b | introduit | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8 al. 1 | modifié | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8a | titre modifié | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8a al. 1, b) | abrogé | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 8a al. 1, c) | modifié | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 10 al. 1 | modifié | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 11 al. 2 | introduit | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 16a al. 2, a<sup>bis</sup>) | introduit | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 17a al. 1 | modifié | 01.01.2022 | 2021_119 |
+| 06.10.2021 | Art. 17a al. 2 | introduit | 01.01.2022 | 2021_119 |
 
 # Tableau des modifications – Par article
 
@@ -369,14 +398,23 @@ BL/AGS 1986 f 169 / d 171
 | Art. 6 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 6 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 6 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 6 | titre modifié | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 6a | introduit | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 6b | introduit | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 7 | modifié | 24.06.2003 | 01.01.2004 | 2003_084 |
 | Art. 7 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 7 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 8 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 8 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 8 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 8a | introduit | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 8a | titre modifié | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 8a al. 1, b) | abrogé | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 8a al. 1, c) | modifié | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 10 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 10 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 11 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 11 al. 2 | introduit | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 13 | modifié | 24.06.2003 | 01.01.2004 | 2003_084 |
 | Art. 13 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 14 | abrogé | 16.11.2009 | 01.07.2010 | 2009_121 |
@@ -390,9 +428,12 @@ BL/AGS 1986 f 169 / d 171
 | Art. 16 | modifié | 14.09.2004 | 01.01.2004 | 2004_096 |
 | Art. 16 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 16a | introduit | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 16a al. 2, a<sup>bis</sup>) | introduit | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 16b | introduit | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 17 | modifié | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 17a | introduit | 16.11.2009 | 01.07.2010 | 2009_121 |
+| Art. 17a al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_119 |
+| Art. 17a al. 2 | introduit | 06.10.2021 | 01.01.2022 | 2021_119 |
 | Art. 18 | modifié | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 | Art. 18 | modifié | 16.11.2009 | 01.07.2010 | 2009_121 |
 | Art. 18a | introduit | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
@@ -411,6 +452,6 @@ BL/AGS 1986 f 169 / d 171
 | Art. 26 | abrogé | 16.11.2009 | 01.07.2010 | 2009_121 |
 
 [^1]: Actuellement: Service de la population et des migrants.
-[^2]: Actuellement: Direction de la sécurité et de la justice.
+[^2]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^3]: Actuellement: Service de la population et des migrants.
 [^4]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1987 (ACE 09.09.1986).
