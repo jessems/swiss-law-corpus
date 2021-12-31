@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.511"
 title: "Richtlinie SK über die Information und die Kommunikation"
 lang: "fr"
-version: "2015-04-28"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/5002/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/7106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Directives CHA relatives à l'information et à la communication
 
 (DirInf)
 
-du 30.03.2015 (version entrée en vigueur le 28.04.2015)
+du 30.03.2015 (version entrée en vigueur le 01.01.2022)
 
 La Chancellerie d'Etat du canton de Fribourg
 
@@ -44,7 +44,7 @@ Adopte ce qui suit:
 
 <sup>2</sup> Sont toutefois réservés:
 
-- a) de manière générale, le statut d'indépendance de l'Autorité cantonale de la transparence et de la protection des données (art. 31 OInf);
+- a) de manière générale, le statut d'indépendance de l'Autorité cantonale de la transparence, de la protection des données et de la médiation (art. 31 OInf);
 - b) pour les règles relatives aux sites Internet, les dérogations découlant de la situation particulière des entités qui ne sont pas soumises à l'obligation d'administrer leurs sites à l'aide du système de gestion de contenu de l'Etat (CMS) (art. 35 al. 2 OInf) ou qui ne sont pas soumises aux exigences relatives à l'identité visuelle (art. 3 al. 1 OIV).
 
 ###### Art. 3 Champ d'application – Situations particulières
@@ -378,12 +378,14 @@ Les présentes directives ont été approuvées par le Conseil d'Etat le 28.04.2
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 30.03.2015 | Acte | acte de base | 28.04.2015 | 2015_041 |
+| 31.01.2022 | Art. 2 al. 2, a) | modifié | 01.01.2022 | 2022_010 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 30.03.2015 | 28.04.2015 | 2015_041 |
+| Art. 2 al. 2, a) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 
 [^1]: Conformément à l'article 39 al. 3 DirInf, cette annexe peut être consultée sur le site Internet de la Chancellerie d'Etat (www.fr.ch/cha) ou auprès du Bureau de l'information.
 [^2]: Conformément à l'article 39 al. 3 DirInf, cette annexe peut être consultée sur le site Internet de la Chancellerie d'Etat (www.fr.ch/cha) ou auprès du Bureau de l'information.
