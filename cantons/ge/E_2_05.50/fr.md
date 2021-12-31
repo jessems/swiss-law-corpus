@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 2 05.50"
 title: "Règlement du personnel du pouvoir judiciaire"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201345/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/222499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33282"
 format: "pdf"
 ---
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 
-Texte en vigueur
-Nouveau règlement
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement du personnel du
 pouvoir judiciaire
@@ -71,11 +72,12 @@ de garder le secret de fonction sur toutes les informations que la loi ne me per
 de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun
 présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 Art. 4
+
 Service au public
-1 Les membres du personnel exercent leur fonction avec dignité et humanité.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
+1 Les membres du personnel exercent leur fonction avec dignité et humanité.
 2 Ils établissent des contacts empreints de tact et de courtoisie avec les justiciables et le public. Ils veillent en
 
 particulier à la qualité de l'accueil. Ils font preuve de disponibilité et d'esprit d'initiative.
@@ -136,7 +138,7 @@ Art. 10
 Collaboration
 1 Les membres du personnel entretiennent des relations dignes et courtoises avec leurs collègues, la hiérarchie
 et les magistrat·e·s.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Ils font preuve de solidarité, favorisent la collaboration et s'entraident. Ils se suppléent notamment lors de
@@ -199,12 +201,12 @@ La hiérarchie directe conduit le processus de recrutement du personnel dont ell
 supervision de la direction de la juridiction ou du service.
 Art. 16
 Comité de sélection
-1 Le processus de recrutement des directrices ou directeurs de juridiction, de services et de leurs adjoint·e s est
+1 Le processus de recrutement des directrices ou directeurs de juridiction, de services et de leurs adjoint·e·s est
 conduit par un comité de sélection.
 2 Le comité de sélection est présidé par la future hiérarchie directe. Il comprend au moins deux autres membres,
 dont la directrice ou le directeur des ressources humaines ou un·e responsable des ressources humaines
 délégué·e.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 3 Lorsque le processus porte sur des postes de directrices et directeurs de juridiction ou de directrices et
@@ -270,7 +272,7 @@ confidentialité.
 Art. 25
 Renseignements
 1 La ou le candidat·e pressenti·e produit un extrait de casier judiciaire.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Le pouvoir judiciaire procède à un contrôle auprès de la police ainsi que, moyennant le consentement de la
@@ -342,7 +344,7 @@ Accueil
 2 La hiérarchie fournit, dès l'entrée en fonction, toutes les informations et les outils nécessaires à la prise de
 fonction.
 3 Elle organise sans tarder la prestation de serment devant l'autorité compétente.
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 Art. 33
@@ -415,7 +417,7 @@ Art. 39
 Principes
 1 Le pouvoir judiciaire offre aux membres du personnel les conditions de travail et les outils nécessaires à
 l'accomplissement de leurs activités professionnelles.
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Les membres du personnel portent un soin particulier aux outils confiés et aux locaux mis à leur disposition.
@@ -485,7 +487,7 @@ contraintes de la juridiction ou du service et les intérêts des membres du per
 Art. 46
 
 Durée du travail
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 1 La durée ordinaire du travail est de 40 heures par semaine en moyenne.
@@ -545,7 +547,7 @@ du retour comptent comme temps de travail pour une durée maximale de 60 minutes
 Art. 51
 
 Taux d'activité partiel
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 1 Le pouvoir judiciaire favorise le passage à temps partiel du membre du personnel qui en fait la demande, dans
@@ -612,7 +614,7 @@ Art. 58
 
 Réduction
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 1 Le droit aux vacances est réduit si, au cours d'une année civile, le membre du personnel totalise plus de 150
@@ -659,32 +661,34 @@ partenaire enregistré·e ou de la
 personne avec laquelle il mène de
 fait une vie de couple
 b) Décès
-1° décès de la ou du conjoint·e, de la ou 5 jours
-du partenaire enregistré·e ou de la
+1° décès de la ou du conjoint·e, de la ou 5 jours
+du partenaire enregistré·e ou de la
 personne avec laquelle il mène de
 fait une vie de couple
-2° décès d’un·e parent·e ascendant·e
+2° décès d’un·e parent·e ascendant·e
 5 jours
-ou descendant·e au 1er degré
-3° décès d’un·e parent·e ascendant·e
+ou descendant·e au 1er degré
+3° décès d’un·e parent·e ascendant·e
 3 jours
-ou descendant·e au 2e degré, d’une
+ou descendant·e au 2e degré, d’une
 sœur ou d’un frère
-4° décès d’un·e parent·e ascendant·e
+4° décès d’un·e parent·e ascendant·e
 2 jours
-ou descendant·e au 1er degré de la
-ou du conjoint·e, de la ou du
-partenaire enregistré·e ou de la
+ou descendant·e au 1er degré de la
+ou du conjoint·e, de la ou du
+partenaire enregistré·e ou de la
 personne avec laquelle il mène de
 fait une vie de couple, d’une bellesœur ou d'un beau-frère, d’une bru
 ou d’un gendre
-5° décès d'une ou d’un autre parent·e,
+5° décès d’une tante, d'un oncle, d'une
+1 jour
+nièce ou d'un neveu
+6° décès d'une ou d’un autre parent·e,
 le temps
-allié·e ou proche
+allié·e ou proche
 nécessaire pour
 participer aux
-obsèques mais au
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 
@@ -693,15 +697,16 @@ d)
 
 Déménagement
 Maladie
-en cas de maladie ou d'accident d'un·e
-enfant, mère, père, conjoint·e, partenaire
-enregistré·e, d'une personne avec
-laquelle il mène de fait une vie de couple
-ou en faveur de laquelle le membre du
-personnel remplit un devoir d'assistance
+en cas de maladie ou d'accident d'un·e
+enfant, mère, père, belle-mère, beaupère, sœur, frère, conjoint·e, partenaire
+enregistré·e, d'une personne avec
+laquelle le membre du personnel mène de
+fait une vie de couple ou en faveur de
+laquelle il remplit un devoir d'assistance
 
+obsèques mais au
 maximum une
-demi-journée
+demi-journée.(1)
 2 jours
 le temps
 nécessaire à la
@@ -716,7 +721,7 @@ mais au maximum
 15 jours par
 année civile. Un
 certificat médical
-peut être requis.
+peut être requis.(1)
 
 e)
 
@@ -733,20 +738,25 @@ information utile permettant d’organiser son remplacement.
 4 Le droit aux congés spéciaux est calculé proportionnellement au taux d’activité.
 Art. 62
 Modalités
-1 Les jours de congé spéciaux sont pris de manière consécutive, à l'exception des jours accordés en cas de
-décès.
+1 Sauf dérogation accordée par la hiérarchie, les jours de congé spéciaux sont pris de manière consécutive au
+moment de l'évènement qui les justifie.(1)
 2 Si une cause de congé spécial survient pendant une période de vacances, le droit au congé ne naît pas, à
 l'exception des congés prévus à l'article 61, alinéa 1, lettre b, chiffres 1 à 4.
 3 Les causes de congé qui surviennent pendant un congé maternité ou adoption ou un empêchement de
 travailler, notamment pour maladie, accident et service obligatoire, ne donnent pas lieu à compensation.
+Art. 62A(1) Congé de prise en charge d'un enfant gravement atteint dans sa santé
+1 Si le membre du personnel doit prendre en charge de manière intensive son enfant mineur gravement atteint
+dans sa santé, en raison d’une maladie ou d’un accident, et qui a de ce fait un grand besoin d'assistance et de
+soins, il a droit à un congé spécial de prise en charge de 14 semaines au plus.
+2 Ce congé doit être pris dans un délai-cadre de 18 mois. Le délai-cadre commence à courir le premier jour de
+l'absence visée à l'alinéa 1.
+3 Chaque cas de maladie ou d’accident ne donne droit qu’à un congé.
 Art. 63
 Congé maternité
 1 En cas de maternité, les mères ont droit à un congé avec rémunération pleine à compter de leur
 accouchement.
 2 La durée de ce congé est fixée :
-a) pendant les 6 premiers mois de service, à 8 semaines. Demeurent réservées les dispositions de la loi
-fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952,
-et de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;
+a) pendant les 6 premiers mois de service, à 16 semaines;(1)
 b) au-delà du 6e mois, à 20 semaines.
 3 Si, pour des raisons médicales attestées par certificat médical, l’absence doit durer plus de 20 semaines, les
 dispositions relatives à la maladie sont applicables dès le 1 er jour d’absence qui suit la fin du congé maternité.
@@ -754,20 +764,18 @@ dispositions relatives à la maladie sont applicables dès le 1 er jour d’abse
 de la rémunération moyenne perçue durant les 12 derniers mois ou, à défaut, depuis le début de l’activité.
 5 Toute absence en raison d'un congé maternité doit, dans la mesure du possible, faire l'objet d'un
 remplacement.
-Art. 64
-Hospitalisation de l'enfant après l'accouchement
-En cas d'hospitalisation de l'enfant d'une durée de 3 semaines consécutives ou plus survenant dans les 3 mois
-suivant l'accouchement, attestée par certificat médical, le congé maternité est prolongé d'une durée équivalente
-à l’hospitalisation mais n’excédant pas 3 mois, avec versement de la rémunération pleine.
-Art. 65
-
-Congé paternité ou du parent social
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
-1 Le père ou le parent social a droit, durant les 9 mois qui suivent la naissance, à 4 semaines de congé avec
-
-rémunération pleine.
+Art. 64(1) Hospitalisation de l'enfant après l'accouchement
+En cas d'hospitalisation de l'enfant d'une durée de 2 semaines consécutives au moins survenant dans les 3
+mois suivant l'accouchement, attestée par certificat médical, le congé maternité est prolongé d'une durée
+équivalente à l’hospitalisation mais n’excédant pas 3 mois, avec versement de la rémunération pleine.
+Art. 65
+Congé paternité ou du parent social
+1 Durant les 9 mois qui suivent la naissance, le père ou le parent social a droit à 4 semaines de congé avec
+rémunération pleine, étant précisé que 2 semaines au moins doivent être prises de manière consécutive dans
+les 6 premiers mois.(1)
 2 Il peut prendre cette période en bloc ou de manière fractionnée, d'entente avec la hiérarchie.
 3 Durant l'année qui suit la naissance, le père ou le parent social a droit à un congé supplémentaire de 4
 semaines en principe consécutives, non rémunéré et planifié d'entente avec la hiérarchie.
@@ -823,6 +831,9 @@ b) à intervalles réguliers pendant la durée des rapports de service de l’au
 fixe;
 c) pendant les 1re et 2e années de service du membre du personnel employé, lors d’entretiens d’évaluation,
 conduits à 9 et 20 mois à compter de l’engagement;
+Source SILGENEVE PUBLIC, 12
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 d) en cas de prolongation de la période probatoire du membre du personnel employé, lors d’entretiens
 d’évaluation tous les 6 mois à compter de la dernière évaluation et, dans tous les cas, 3 mois avant la fin
 de la période probatoire;
@@ -830,11 +841,7 @@ e) après la nomination du membre du personnel fonctionnaire, lors d’entretien
 f) pendant les 1re et 2e années de service du membre du personnel agent spécialisé, lors d’entretiens
 d’évaluation conduits à 9 et 20 mois à compter de l’engagement et, dès la 3 e année de service, lors
 d’entretiens d’évaluation annuels.
-silgeneve, 12
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Pendant toute la durée des rapports de service, des entretiens d’évaluation additionnels peuvent avoir lieu en
-
 tout temps, si la situation ou les prestations du membre du personnel l’exigent.
 Art. 72
 Contenu de l'entretien
@@ -890,6 +897,9 @@ Modification et recours
 1 Le membre du personnel peut demander la modification de son certificat de travail dans un délai de 30 jours
 civils à compter de sa réception.
 2 Le refus total ou partiel des modifications sollicitées fait l’objet d’une décision sujette à recours.
+Source SILGENEVE PUBLIC, 13
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 
 Titre VII
 
@@ -899,11 +909,7 @@ Art. 80
 Décision de nomination
 1 Est nommé fonctionnaire le membre du personnel employé qui a rempli ses tâches à satisfaction durant la
 période probatoire.
-silgeneve, 13
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 La nomination peut exceptionnellement intervenir avant la fin de la période probatoire si les circonstances le
-
 justifient.
 3 Elle intervient également pour l'auxiliaire ayant occupé un poste sans interruption pendant 3 ans.
 Art. 81
@@ -966,18 +972,15 @@ Une personne n’ayant pas le titre requis pour la fonction peut toutefois être
 de sa rémunération, laquelle peut être fixée au maximum 2 classes en dessous de la classe prévue pour la
 fonction.
 2 Le membre du personnel accède à la classe prévue pour sa fonction :
+Source SILGENEVE PUBLIC, 14
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 a) dès l’obtention du titre requis ou, à défaut,
 b) au terme de la période probatoire ou, en cas de défaut du titre requis dans le cadre d'un changement de
 fonction après la nomination, au plus tard à la fin d’une période de 2 ans à compter du changement.
 Art. 87
-
 Calcul des annuités
-
-silgeneve, 14
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 1 Le nombre d’annuités auxquelles donnent droit les années d’expérience professionnelle est fixé en tenant
-
 compte du taux d’activité de chaque expérience et de son degré d’utilité pour le poste concerné, notamment en
 fonction de la connexité avec le domaine d’activité et du niveau de responsabilités exercé.
 2 Les années d’expérience acquises dans le cadre d’une formation ne sont pas prises en considération.
@@ -1037,16 +1040,17 @@ au-dessus de la fonction antérieure et le passage dans la nouvelle classe.
 3 Pour le personnel déjà membre de la fonction publique cantonale au 31 décembre 2008 bénéficiant d’un solde
 de compensation, le calcul s’effectue conformément à l’article 117, alinéa 5.
 Art. 94
+
 Changement de fonction dans une classe de traitement inférieure
+Source SILGENEVE PUBLIC, 15
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 1 Lorsqu’un membre du personnel postule dans une fonction moins bien classée que celle qu’il occupe et que
+
 sa candidature est retenue, ou lorsqu’un membre du personnel est affecté dans une fonction moins bien classée
 que celle qu’il occupe dans le cadre d’un reclassement comme alternative au licenciement pour motif fondé,
 son nouveau traitement est fixé conformément aux normes de fixation du traitement initial.
-silgeneve, 15
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Pour le personnel déjà membre de la fonction publique cantonale au 31 décembre 2008 bénéficiant d’un solde
-
 de compensation, le calcul s’effectue conformément à l’article 117, alinéa 5.
 Art. 95
 Réévaluation de fonction
@@ -1107,12 +1111,13 @@ civil et protection civile obligatoires, y compris pendant les périodes d’ava
 Art. 103 Raisons médicales liées à la grossesse
 L'employée, la fonctionnaire, l'auxiliaire percevant une rémunération fixe ou l'agente spécialisée empêchée de
 travailler pour raison médicale liée à la grossesse continue à percevoir sa rémunération pleine.
+Source SILGENEVE PUBLIC, 16
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
+
 Art. 104 Maladie non professionnelle
 La rémunération pleine est versée au membre du personnel employé, fonctionnaire, auxiliaire percevant une
 rémunération fixe ou agent spécialisé empêché de travailler pour cause de maladie non professionnelle tant
-silgeneve, 16
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 que la période limitée de droit à la rémunération n'est pas écoulée, une prime mensuelle étant prélevée à cet
 effet.
 Art. 105 Accident et maladie professionnelle
@@ -1172,23 +1177,20 @@ Art. 111 Rente complémentaire en cas d’invalidité
 1 Dans les cas d’invalidité complète suite à un accident professionnel, reconnue par l’assurance, et en cas de
 rémunération supérieure au gain maximum assuré selon l’article 15 de la loi fédérale sur l'assurance-accidents,
 du 20 mars 1981 (LAA – RS 832.20), le pouvoir judiciaire verse au membre du personnel, à l’exclusion des
+Source SILGENEVE PUBLIC, 17
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 auxiliaires et des stagiaires, une rente complémentaire à la rente prévue par les articles 18 et suivants LAA, à
 concurrence de 75% de cette rémunération.
 2 Si l’invalidité n’est que partielle, la rente complémentaire subit une réduction proportionnelle.
-Art. 112
-
-Allocation pour personne impotente
-silgeneve, 17
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
+Art. 112 Allocation pour personne impotente
 1 Le pouvoir judiciaire peut compléter l’allocation pour personne impotente, versée par l’assurance selon les
-
 articles 26 et 27 LAA à la suite d’un accident professionnel d’un membre du personnel, à l’exclusion des
-auxiliaires et des stagiaires, jusqu’à concurrence du montant de la rémunération en cas d’absence prévue aux
-articles 105.
+auxiliaires et des stagiaires, jusqu’à concurrence du montant de la rémunération en cas d’absence prévue à
+l'article 105.(1)
 2 Le montant de la rente complémentaire prévue à l’article 111 est pris en considération.
 Art. 113 Prestations aux survivant·e·s
-Lors du décès d’un membre du personnel, l’allocation aux personnes survivantes correspond à 3/12es du
+Lors du décès d’un membre du personnel, l’allocation aux personnes survivantes correspond à 3/12 es du
 montant du traitement annuel.
 Art. 114 Prestations complémentaires à la ou au conjoint·e ou partenaire enregistré·e survivant·e
 1 Lors du décès des suites d’un accident professionnel d’un membre du personnel, à l’exclusion des auxiliaires
@@ -1231,15 +1233,16 @@ incluant un treizième salaire;
 c) l'écart entre l'ancien et le nouveau système de rémunération est calculé annuellement, en tenant compte
 des décisions du Conseil d'Etat relatives à l'indexation et en appliquant la progression régulière de la prime
 de fidélité à l’ancien système.
+Source SILGENEVE PUBLIC, 18
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Si l'écart annuel ainsi défini est d'emblée défavorable au membre du personnel, celui-ci reçoit mensuellement
+
 1/12e de ce montant jusqu'à la fin des rapports de service.
 3 Si l'écart annuel ainsi défini n'est pas d'emblée défavorable mais qu'il le devient ultérieurement, le membre du
 personnel reçoit un montant compensatoire selon les modalités suivantes :
 a) le solde de compensation est l’addition des écarts cumulés entre le nouveau et l'ancien système, calculé
 pour chaque membre du personnel au 31 décembre 2008, pour ses années de service antérieures, comme
-silgeneve, 18
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 si le nouveau système était en vigueur depuis son engagement, en tenant compte des décisions du Grand
 Conseil et du Conseil d’Etat concernant les annuités, la progression de la prime de fidélité et l’indexation;
 b) le calcul du solde de compensation est effectué sur la base du salaire équivalent à un plein temps, puis
@@ -1291,22 +1294,24 @@ Art. 121 Transports publics
 1 Le pouvoir judiciaire participe à l’achat d’un abonnement annuel des transports publics genevois à raison de
 80 francs par année.
 2 Il prend en charge les frais de déplacement professionnel à concurrence du prix d'un billet de 2 e classe en
-transports publics et, pour les cadres, à concurrence du prix d'un billet de 1 re classe en transports publics.
+transports publics et, pour les cadres, à concurrence du prix d'un billet de 1re classe en transports publics.
 3 Il participe à l'achat d'un abonnement CFF demi-tarif, par tranches correspondant au coût des déplacements
 professionnels effectués avec ledit abonnement, à concurrence du prix du renouvellement dudit abonnement.
 4 Il prend en charge les montants prévus aux alinéas 2 et 3, à titre de participation au coût de l'abonnement
 général CFF, à concurrence du prix du renouvellement de l'abonnement CFF demi-tarif.
-Art. 122 Véhicule privé ou taxi
+Art. 122
+
+Véhicule privé ou taxi
+Source SILGENEVE PUBLIC, 19
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 1 L'usage du véhicule privé ou d'un taxi n'est indemnisé ou pris en charge qu'à la condition que le déplacement
+
 en transports publics soit impossible en raison d'une desserte insuffisante.
 2 L'usage du véhicule privé est indemnisé à raison de 0,70 franc/km pour les voitures et à raison de
 0,40 franc/km pour les motocycles.
 3 Les frais de stationnement ne sont pas pris en charge, sous réserve des mesures spécifiques adoptées pour
 les membres du personnel de permanence.
-silgeneve, 19
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
-
 Art. 123 Avion
 1 Le pouvoir judiciaire prend en charge, sur la base d'un billet en classe économique, les frais de déplacement
 professionnel par avion lorsque ce moyen de transport est le plus approprié en fonction de la distance.
@@ -1324,7 +1329,7 @@ le petit-déjeuner.
 2 Le pouvoir judiciaire prend en charge les frais d’hébergement liés à une formation :
 a) lorsque celle-ci se déroule sur plus d’un jour et que le trajet en train, de gare à gare, aller-retour, est
 supérieur à 2 heures 30;
-b) à la demande du membre du personnel, à concurrence d’un billet CFF en 2e classe, aller-retour, si la
+b) à la demande du membre du personnel, à concurrence d’un billet CFF en 2 e classe, aller-retour, si la
 formation a lieu à moins de 2 heures 30 de trajet (de gare à gare, aller-retour);
 c) la nuit précédant la formation si le début de la formation est prévu jusqu'à 9 h et que le trajet pour s’y rendre
 (de gare à gare) est supérieur à 2 heures.
@@ -1360,16 +1365,17 @@ d) la procédure n'est pas initiée par ou contre un autre membre du pouvoir jud
 4 La prise en charge des frais de procédure et des honoraires d'avocat·e est subsidiaire à leur couverture par
 une éventuelle assurance du pouvoir judiciaire ou du membre du personnel concerné, par un syndicat ou une
 association professionnelle ou par un autre tiers.
+Source SILGENEVE PUBLIC, 20
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 5 Dans les procédures pénales, la prise en charge ne peut excéder le montant alloué à titre d’indemnité par
+
 l'autorité judiciaire. Le membre du personnel doit le cas échéant rembourser le trop-perçu en fin de procédure.
 Dans tous les cas, une éventuelle indemnité due en fin de procédure au membre du personnel est acquise au
 pouvoir judiciaire.
 6 A la demande du membre du personnel, des avances peuvent lui être versées. Le membre du personnel doit
 rembourser le trop-perçu et, en cas de refus de prise en charge subséquent pour faute intentionnelle ou
 négligence grave, l'intégralité des montants avancés par le pouvoir judiciaire.
-silgeneve, 20
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 
 Titre XI
 
@@ -1418,18 +1424,18 @@ si la personne concernée y consent.
 Art. 135 Médecin-conseil
 1 La direction des ressources humaines peut solliciter l'avis médical d'un·e médecin-conseil en cas de doute sur
 l'incapacité de travail attestée par certificat médical.
+Source SILGENEVE PUBLIC, 21
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Suite à l’examen médical, la ou le médecin-conseil communique au membre du personnel et à la direction des
+
 ressources humaines une détermination écrite portant sur la capacité de travail, l’aptitude à exercer la fonction,
 voire les limitations fonctionnelles.
 Art. 136 Obligations du membre du personnel
 1 Le membre du personnel annonce le plus tôt possible son absence pour raisons de santé. Il fournit toute
 information utile permettant d’assurer son remplacement.
 2 Il signale sans retard tout accident à la direction des ressources humaines.
-silgeneve, 21
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 3 Durant son absence, le membre du personnel informe régulièrement sa hiérarchie des perspectives de retour
-
 au travail.
 4 Il produit le certificat médical établi par sa ou son médecin traitant. La production d'un certificat médical est
 obligatoire pour les cas d'absence de longue durée. La hiérarchie peut en outre exiger la production d’un
@@ -1481,7 +1487,11 @@ cesser les atteintes à la personnalité.
 personnalité les impliquant, la hiérarchie directement supérieure est compétente ainsi que, le cas échéant, la
 direction de la juridiction ou du service.
 3 La direction de la juridiction informe la ou le président·e de juridiction lorsqu’un·e magistrat·e est concerné·e.
+Source SILGENEVE PUBLIC, 22
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 4 La direction des ressources humaines intervient sur demande ou d'office dans les cas individuels ou collectifs,
+
 tant en matière de prévention que dans les processus de gestion des conflits ou des atteintes à la personnalité.
 Elle peut être sollicitée en tout temps par les membres du personnel ou les hiérarchies.
 Art. 141 Groupe de confiance
@@ -1489,11 +1499,7 @@ Art. 141 Groupe de confiance
 rencontrer d'importantes difficultés dans leur relation de travail avec d'autres personnes, en particulier en cas
 de harcèlement psychologique ou sexuel. Le groupe de confiance peut également être saisi par la hiérarchie et
 la direction des ressources humaines.
-silgeneve, 22
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 2 Les articles 8 à 30 du règlement relatif à la protection de la personnalité à l'Etat de Genève, du 12 décembre
-
 2012 (RPPers – B 5 05.10), sont, le cas échéant, applicables par analogie.
 Art. 142 Protection des auteurs de signalements
 1 Le membre du personnel ne viole pas son secret de fonction et n'encourt aucun désavantage professionnel
@@ -1547,7 +1553,12 @@ Formation continue
 Art. 148 But
 1 La formation continue permet notamment aux membres du personnel de :
 a) se perfectionner;
-b) s'adapter aux évolutions intervenant dans leur domaine d'activité et dans leur environnement
+Source SILGENEVE PUBLIC, 23
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
+b)
+
+s'adapter aux évolutions intervenant dans leur domaine d'activité et dans leur environnement
 professionnel;
 c) développer des compétences en vue d'une évolution professionnelle au pouvoir judiciaire.
 2 Sont déterminants, en matière de formation et de prise en charge des frais induits, les besoins de l’institution
@@ -1556,10 +1567,6 @@ charges, ainsi que son statut.
 Art. 149 Responsabilité conjointe
 La formation continue du personnel relève de la responsabilité conjointe du membre du personnel, de la
 hiérarchie et de la direction des ressources humaines.
-silgeneve, 23
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
-
 Art. 150 Responsabilités du membre du personnel
 1 Le membre du personnel veille au maintien et au développement de ses compétences à un niveau conforme
 aux exigences du poste.
@@ -1606,17 +1613,18 @@ ou favoriser le transfert de connaissances et la compréhension mutuelle des env
 une mesure compatible avec le bon fonctionnement des juridictions et services concernés.
 2 Une convention définissant les modalités et objectifs est signée entre les intéressé∙e∙s, les hiérarchies et la
 direction des ressources humaines.
+Source SILGENEVE PUBLIC, 24
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 3 La durée de l'échange n'excède pas 1 année.
 4 Une attestation est établie au terme de l'échange à l'attention de chaque membre du personnel.
+
 Art. 157 Mission temporaire
 1 Un membre du personnel peut être affecté temporairement, totalement ou partiellement, à la même fonction
 dans une autre juridiction ou service ou à une autre fonction en adéquation avec ses aptitudes et compétences
 pour répondre aux besoins de la juridiction ou du service.
 2 Lorsque la durée de la mission temporaire le justifie, les conditions de l'aide sont définies dans une convention
 signée par le membre du personnel, les deux hiérarchies et la direction des ressources humaines.
-silgeneve, 24
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 3 Une attestation est établie au terme de la mission.
 
 Titre XIV
@@ -1634,9 +1642,12 @@ service, durant 90 jours civils de la 2e à la 5e année de service et durant 18
 année de service;
 c) pendant que le membre du personnel participe, avec l'accord du pouvoir judiciaire, à un service d'aide à
 l'étranger ordonné par l'autorité fédérale.
-2 Il est interdit de licencier une femme pendant la grossesse et au cours des 16 semaines qui suivent
-l’accouchement ou des 20 semaines en cas d’allaitement.
+2 Il est interdit de licencier une femme pendant la grossesse, au cours des 20 semaines qui suivent
+l’accouchement et, le cas échéant, durant la prolongation du congé maternité en raison de l'hospitalisation de
+l'enfant d'une durée de 3 mois au plus.(1)
 3 Il est également interdit de licencier un membre du personnel durant un congé paternité ou du parent social.
+Il en va de même pendant le congé de prise en charge d'un enfant gravement atteint dans sa santé, pour une
+période maximale de 6 mois à compter du jour où le délai-cadre commence à courir.(1)
 4 Le congé donné pendant une des périodes prévues aux alinéas précédents est nul; si le congé a été donné
 avant l'une de ces périodes et si le délai de congé n'a pas expiré avant cette période, ce délai est suspendu et
 ne continue à courir qu'après la fin de la période.
@@ -1665,20 +1676,19 @@ demander la résiliation des rapports de service pour motif fondé et lui en com
 peut se faire accompagner par une personne de son choix. La ou le fonctionnaire bénéficie, pour exprimer son
 point de vue par écrit, d’un délai de 10 jours civils à compter de la réception du compte rendu de l’entretien.
 2 Lorsqu'un entretien ne peut se dérouler dans les locaux du pouvoir judiciaire en raison, notamment, de
-l’empêchement de travailler du membre du personnel pour cause de maladie ou d’accident ou de sa noncomparution alors qu’elle ou il a été dûment convoqué·e, la hiérarchie lui communique ces éléments par écrit.
+l’empêchement de travailler du membre du personnel pour cause de maladie ou d’accident ou de sa nonSource SILGENEVE PUBLIC, 25
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
+comparution alors qu’elle ou il a été dûment convoqué·e, la hiérarchie lui communique ces éléments par écrit.
 Elle lui impartit un délai de 20 jours civils pour exprimer son point de vue par écrit.
 Art. 161 Libération de l’obligation de travailler
-1 La ou le secrétaire général·e peut libérer le membre du personnel de son obligation de travailler pendant le
-délai de congé.
+1 La ou le secrétaire général·e peut libérer le membre du personnel de son obligation de travailler en cas de
+résiliation des rapports de service.(1)
 2 La commission de gestion peut le libérer temporairement de cette obligation avant même la décision de
 résiliation des rapports de service lorsque les circonstances le justifient. La ou le secrétaire général·e statue le
 cas échéant à titre provisionnel.
 3 Les jours de vacances, les heures supplémentaires et le solde positif de la balance horaire sont en principe
 réputés avoir été pris ou compensés pendant la période de libération de l’obligation de travailler.
-
-silgeneve, 25
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 Art. 162
 
 Reclassement du membre personnel fonctionnaire comme alternative au licenciement pour
@@ -1726,6 +1736,9 @@ interdite et l'envoi de courriers électroniques soumis à des modalités défin
 3 Les organisations du personnel transmettent les informations à la direction des ressources humaines.
 4 Le personnel reçoit l’autorisation de se réunir en dehors des heures de travail dans des locaux du pouvoir
 judiciaire. Le pouvoir judiciaire met une salle de réunion à disposition.
+Source SILGENEVE PUBLIC, 26
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 Art. 167 Calcul des années de service
 1 Le taux d’activité n’a pas d’incidence sur le calcul des années de service.
 2 Les congés non rémunérés d’une durée supérieure à 6 mois, à l'exclusion du congé parental et du congé
@@ -1735,15 +1748,12 @@ Titre XVI
 
 Dispositions particulières aux cadres
 
-Art. 168 Définitions
-Sont des cadres les membres du personnel :
-a) assumant des responsabilités hiérarchiques; ou
-b) contribuant par leur expertise à la conduite de l’entité à laquelle elles ou ils sont rattaché·e·s ou de
+Art. 168(1) Définitions
+Sont des cadres les membres du personnel désignés comme tels dans une décision parce qu'ils :
+a) assument des responsabilités hiérarchiques;
+b) participent à l’encadrement du personnel sans avoir de responsabilités hiérarchiques; ou
+c) contribuent par leur expertise à la conduite de l’entité à laquelle elles ou ils sont rattaché·e·s ou de
 l’institution.
-silgeneve, 26
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
-
 Art. 169 Exemplarité
 1 Les cadres font, en tout temps, preuve d'un sens élevé de l'intérêt public et de la mission du pouvoir judiciaire.
 2 Elles ou ils respectent scrupuleusement les devoirs du personnel, en particulier les devoirs de fidélité, de
@@ -1772,6 +1782,9 @@ du personnel, par exemple à l’égard de l’orientation sexuelle ou de l’id
 Art. 172 Gestion du temps
 1 Les dispositions portant sur les horaires, les heures supplémentaires, le travail du soir, de nuit, du week-end
 et des jours de congés ordinaires ainsi que le service de piquet ne s'appliquent pas aux cadres.
+1bis L'alinéa premier n'est pas applicable aux cadres qui participent à l'encadrement sans avoir de
+responsabilités hiérarchiques, lorsqu'ils accomplissent des heures de permanence ou de piquet le week-end et
+les jours de congés ordinaires.(1)
 2 La durée du travail ne peut dépasser 11 heures par jour, sous réserve de situations exceptionnelles. La totalité
 des heures travaillées ne doit pas dépasser la durée de travail ordinaire de plus de 15% par année civile.
 3 Les cadres ont droit à 6 semaines de vacances par année civile. La ou le secrétaire général·e peut autoriser
@@ -1782,6 +1795,9 @@ de travail effectuées par les cadres ne donnent pas lieu à une rémunération.
 ordinaire de travail par année civile sont mis·es au bénéfice d’une indemnité forfaitaire :
 a) correspondant à 2% du traitement annuel de base, à l’exclusion de toute majoration, lorsque le nombre
 d’heures supplémentaires ne dépasse pas 200 heures par année civile;
+Source SILGENEVE PUBLIC, 27
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 b) correspondant à 3% du traitement annuel de base, à l’exclusion de toute majoration, lorsque le nombre
 d’heures supplémentaires effectuées est supérieur.
 6 Ces taux peuvent être majorés pour tenir compte de circonstances exceptionnelles.
@@ -1799,9 +1815,6 @@ Art. 174 Devoirs
 requises par l’école et par le pouvoir judiciaire. Elle ou il met tout en œuvre pour assurer le bon déroulement de
 sa formation.
 2 L’apprenti·e suit, en plus des cours professionnels, les cours organisés à son intention par le pouvoir judiciaire.
-silgeneve, 27
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 Art. 175 Période d’essai
 La période d'essai est de 3 mois, sous réserve de sa prolongation d’entente entre les parties, avec l’accord de
 l’office chargé de la formation des apprenti·e·s.
@@ -1829,14 +1842,19 @@ L’apprenti·e n’effectue pas d’heures supplémentaires.
 Art. 180 Rémunération
 1 La rémunération mensuelle est fixée en tenant compte des éventuelles recommandations de l'office en charge
 de la formation des apprenti·e·s.
-2 L’apprenti·e perçoit un 13 e salaire.
+2 L’apprenti·e perçoit un 13e salaire.
 Art. 181 Empêchement non fautif de travailler
 L’apprenti·e en congé maternité ou adoption ou empêché·e de travailler pour raison médicale liée à la grossesse
 ou pour cause de maladie, d’accident ou de service obligatoire perçoit sa rémunération tant que dure le contrat
 d’apprentissage.
 Art. 182 Absence
 Toute absence de l'apprenti·e mineur·e doit être justifiée par son ou sa représentant·e légal·e.
-Art. 183 Transports publics
+Art. 183
+
+Transports publics
+Source SILGENEVE PUBLIC, 28
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 Le pouvoir judiciaire participe financièrement à l’achat d’un abonnement annuel des transports publics genevois
 à raison de 220 francs par année.
 
@@ -1859,9 +1877,6 @@ Stages rémunérés
 Art. 185 Durée
 La durée du stage rémunéré est de 1 an au maximum, les exigences spécifiques des instituts de formation
 étant réservées.
-silgeneve, 28
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 Art. 186 Décision d’engagement
 La décision d’engagement de la ou du stagiaire mentionne :
 a) les objectifs de formation;
@@ -1901,6 +1916,9 @@ professionnelle.
 professionnels.
 Art. 193 Stages à des fins de réinsertion ou de réadaptation
 Le pouvoir judiciaire offre, dans la mesure du possible, des stages à des fins de réinsertion ou de réadaptation.
+Source SILGENEVE PUBLIC, 29
+
+rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 
 Titre XIX
 
@@ -1920,11 +1938,7 @@ Incompatibilités et autres activités
 l'annoncer immédiatement à la ou au secrétaire général·e et de régulariser sa situation dans les 3 mois suivant
 l'entrée en vigueur du présent règlement. Sur demande motivée, la commission de gestion du pouvoir judiciaire
 peut prolonger le délai.
-silgeneve, 29
-
-rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 3 Le membre du personnel exerçant une activité incompatible au sens de l'article 11, alinéa 2, à l’entrée en
-
 vigueur du présent règlement peut siéger jusqu’au terme de son mandat.
 4 Le membre du personnel exerçant une activité soumise à autorisation en vertu de l'article 12 doit solliciter une
 telle autorisation dans les 3 mois suivant l’entrée en vigueur du présent règlement.
@@ -1959,6 +1973,9 @@ judiciaire
 Modifications et commentaire :
 a. ad 47, 48, 49 : (autre date d’entrée en
 vigueur)
+1. n. : 62A, 172/1bis;
+n.t. : 61/1b, 61/1d, 62/1, 63/2a, 64, 65/1,
+112/1, 158/2, 158/3, 161/1, 168
 
 Date
 d'adoption
@@ -1974,4 +1991,8 @@ vigueur
 
 01.07.2021
 
-silgeneve, 30
+16.12.2021
+
+01.01.2022
+
+Source SILGENEVE PUBLIC, 30
