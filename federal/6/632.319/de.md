@@ -4,18 +4,18 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20211101/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20211101-de-xml-6.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 632.319
 
-Verordnung<br>über die Zollansätze für Waren im Verkehr mit <br>Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten)
+Verordnung <br>über die Zollansätze für Waren im Verkehr mit <br>Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten)
 
 (Freihandelsverordnung 2)<sup>[^1]</sup>
 
-vom 27. Juni 1995 (Stand am 1. November 2021)
+vom 27. Juni 1995 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -40,25 +40,25 @@ Die Präferenzbehandlung im Sinne der in Anhang 1 genannten Abkommen und Vereinb
 
 <sup>1</sup> Waren, für die beschränkte präferenzielle Einfuhrmengen (Zollkontingente) gelten, sind mit den betreffenden Mengen in Anhang 2 beziehungsweise für das Vereinigte Königreich in Anhang 6 festgele.[^15]
 
-<sup>2</sup> Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elektronischer Datenverarbeitung zu erfolgen. Die Eidgenössische Zollverwaltung kann im Einvernehmen mit dem Bundesamt für Landwirtschaft Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Zollanmeldung gestatten.
+<sup>2</sup> Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elektronischer Datenverarbeitung zu erfolgen. Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^16] kann im Einvernehmen mit dem Bundesamt für Landwirtschaft Ausnahmen, wie bei Kleinsendungen und gelegentlichen Einfuhren, von der elektronischen Zollanmeldung gestatten.
 
-<sup>3</sup> Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach Anhang 2 beziehungsweise 6 in der Reihenfolge der Annahme der Einfuhrzollanmeldungen gewährt, bis das entsprechende Kontingent ausgeschöpft ist. Vorbehalten bleiben besondere Bestimmungen nach der Agrareinfuhrverordnung vom 26. Oktober 2011[^16] (AEV) und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.[^17]
+<sup>3</sup> Für Einfuhren im Rahmen der Zollkontingente wird der Präferenz-Zollansatz nach Anhang 2 beziehungsweise 6 in der Reihenfolge der Annahme der Einfuhrzollanmeldungen gewährt, bis das entsprechende Kontingent ausgeschöpft ist. Vorbehalten bleiben besondere Bestimmungen nach der Agrareinfuhrverordnung vom 26. Oktober 2011[^17] (AEV) und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung.[^18]
 
 <sup>4</sup> Sind besondere Bestimmungen nach Absatz 3 anwendbar, so werden Zollkontingentsanteile im Rahmen der Zollkontingente nur zugeteilt, wenn ein Zollkontingentsanteil nach der AEV und den entsprechenden Marktordnungen der Landwirtschaftsgesetzgebung zugeteilt worden ist.
 
-<sup>5</sup> Bei Ausschöpfung eines Zollkontingents nach der AEV gestattet das Bundesamt für Landwirtschaft die Einfuhr zum Präferenz-Zollansatz nach Anhang 2 beziehungsweise 6, sofern vertragliche Verpflichtungen dies vorsehen, bis das entsprechende Zollkontingent ebenfalls ausgeschöpft ist.[^18]
+<sup>5</sup> Bei Ausschöpfung eines Zollkontingents nach der AEV gestattet das Bundesamt für Landwirtschaft die Einfuhr zum Präferenz-Zollansatz nach Anhang 2 beziehungsweise 6, sofern vertragliche Verpflichtungen dies vorsehen, bis das entsprechende Zollkontingent ebenfalls ausgeschöpft ist.[^19]
 
-<sup>6</sup> Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung der Zollkontingente periodisch auf elektronischem Weg.
+<sup>6</sup> Das BAZG veröffentlicht den Stand der Ausschöpfung der Zollkontingente periodisch auf elektronischem Weg.
 
-###### Art. 2 und 3[^19]
+###### Art. 2 und 3[^20]
 
-###### Art. 4[^20] Ursprungsbestimmungen
+###### Art. 4[^21] Ursprungsbestimmungen
 
 Die Zollansätze nach den Anhängen dieser Verordnung sind nur auf Waren anwendbar, die den Ursprungsbedingungen der in Anhang 1 genannten Abkommen und Vereinbarungen entsprechen.
 
-###### Art. 4a[^21] Zollpräferenzen für Waren je nach Verwendungszweck
+###### Art. 4a[^22] Zollpräferenzen für Waren je nach Verwendungszweck
 
-Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 2006[^22] anwendbar.
+Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 2006[^23] anwendbar.
 
 ###### Art. 5 Änderung dieser Verordnung
 
@@ -68,15 +68,15 @@ Die Anhänge können vom Eidgenössischen Departement für Wirtschaft, Bildung u
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 25. März 1992[^23] über die Zollansätze für Waren im Verkehr mit der Türkei;
-- b. die Verordnung vom 24. Juni 1992[^24] über die Zollansätze für Waren im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik;
-- c. die Verordnung vom 14. Dezember 1992[^25] über die Zollansätze für Waren im Verkehr mit Israel;
-- d. die Verordnung vom 31. März 1993[^26] über die Zollansätze für Waren im Verkehr mit den Baltischen Staaten (Estland, Lettland, Litauen);
-- e. die Verordnung vom 26. April 1993[^27] über die Zollansätze für Waren im Verkehr mit Rumänien;
-- f. die Verordnung vom 14. Juni 1993[^28] über die Zollansätze für Waren im Verkehr mit Bulgarien;
-- g. die Verordnung vom 30. September 1993[^29] über die Zollansätze für Waren im Verkehr mit Ungarn;
-- h. die Verordnung vom 12. November 1993[^30] über die Zollansätze für Waren im Verkehr mit Polen;
-- i. die Verordnung vom 14. März 1994[^31] über die Zollansätze für Waren aus den Färöer-Inseln.
+- a. die Verordnung vom 25. März 1992[^24] über die Zollansätze für Waren im Verkehr mit der Türkei;
+- b. die Verordnung vom 24. Juni 1992[^25] über die Zollansätze für Waren im Verkehr mit der Tschechischen und Slowakischen Föderativen Republik;
+- c. die Verordnung vom 14. Dezember 1992[^26] über die Zollansätze für Waren im Verkehr mit Israel;
+- d. die Verordnung vom 31. März 1993[^27] über die Zollansätze für Waren im Verkehr mit den Baltischen Staaten (Estland, Lettland, Litauen);
+- e. die Verordnung vom 26. April 1993[^28] über die Zollansätze für Waren im Verkehr mit Rumänien;
+- f. die Verordnung vom 14. Juni 1993[^29] über die Zollansätze für Waren im Verkehr mit Bulgarien;
+- g. die Verordnung vom 30. September 1993[^30] über die Zollansätze für Waren im Verkehr mit Ungarn;
+- h. die Verordnung vom 12. November 1993[^31] über die Zollansätze für Waren im Verkehr mit Polen;
+- i. die Verordnung vom 14. März 1994[^32] über die Zollansätze für Waren aus den Färöer-Inseln.
 
 ###### Art. 7 Inkrafttreten
 
@@ -88,40 +88,40 @@ Anhang 1
 
 # Liste der Abkommen und der Vereinbarungen <br>in Form von Briefwechseln
 
-- 1. Freihandelsabkommen vom 25. Juni 2018[^32] zwischen den EFTA-Staaten und der Türkei (Art. 2.3–2.6) sowie Landwirtschaftsabkommen vom 25. Juni 2018[^33] zwischen der Schweiz und der Türkei,
-- 2. Abkommen vom 17. September 1992[^34] zwischen den EFTA-Staaten und Israel (Art. 3–6) sowie Landwirtschaftsabkommen vom 22. November 2018[^35] zwischen der Schweiz und Israel,
-- 3. Abkommen vom 12. Januar 1994[^36] zwischen der Schweizerischen Regierung einerseits und der Regierung von Dänemark und der Landesregierung der Färöer andererseits über den Freihandel zwischen der Schweiz und den Färöern (Art. 3–4),
-- 4. Abkommen vom 19. Juni 1997[^37] zwischen den EFTA-Staaten und dem Königreich Marokko (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 19. Juni 1997[^38] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über Abmachungen im Agrarbereich,
-- 5. Interimsabkommen vom 30. November 1998[^39] zwischen den EFTA-Staaten und der PLO, handelnd zu Gunsten der Palästinensischen Behörde (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 30. November 1998[^40] zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich,
-- 6. Abkommen vom 19. Juni 2000[^41] zwischen den EFTA-Staaten und der Republik Mazedonien (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 19. Juni 2000[^42] zwischen der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über Abmachungen im Agrarbereich,
-- 7. Freihandelsabkommen vom 27. November 2000[^43] zwischen den EFTA-Staaten und den Vereinigten Mexikanischen Staaten (Art. 3–7) sowie Landwirtschaftsabkommen vom 27. November 2000[^44] zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten,
-- 8. ...
-- 9. Freihandelsabkommen vom 21. Juni 2001[^45] zwischen den EFTA-Staaten und dem Haschemitischen Königreich Jordanien (Art. 4–8) sowie Vereinbarung in Form eines Briefwechsels vom 21. Juni 2001[^46] zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien über den Handel mit Agrarprodukten,
-- 10. Freihandelsabkommen vom 26. Juni 2002[^47] zwischen den EFTA-Staaten und der Republik Singapur (Art. 3–11) sowie Landwirtschaftsabkommen vom 26. Juni 2002[^48] zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur,
-- 11. Freihandelsabkommen vom 26. Juni 2003[^49] zwischen den EFTA-Staaten und der Republik Chile (Art. 4–15) sowie Zusatzabkommen vom 26. Juni 2003[^50] über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile,
-- 12. Freihandelsabkommen vom 17. Dezember 2004[^51] zwischen den EFTA-Staaten und der Republik Tunesien (Art. 2–10) sowie Vereinbarung in Form eines Briefwechsels vom 17. Dezember 2004[^52] zwischen der Schweiz und der Republik Tunesien über den Handel mit Agrarprodukten,
-- 13. Freihandelsabkommen vom 24. Juni 2004[^53] zwischen den EFTA-Staaten und der Republik Libanon (Art. 2–10) sowie Landwirtschaftsabkommen vom 24. Juni 2004[^54] zwischen der Schweiz und Libanon,
-- 14. Freihandelsabkommen vom 15. Dezember 2005[^55] zwischen den EFTA-Staaten und der Republik Korea (Art. 1.3 und 1.5–2.6) sowie Landwirtschaftsabkommen vom 15. Dezember 2005[^56] zwischen der Schweizerischen Eidgenossenschaft und der Republik Korea,
-- 15. Freihandelsabkommen vom 7. August 2006[^57] zwischen den EFTA-Staaten und den SACU-Staaten (Art. 2–10) sowie Landwirtschaftsabkommen vom 7. August 2006[^58] zwischen der Schweiz und den SACU-Staaten,
-- 16. Freihandelsabkommen vom 27. Januar 2007[^59] zwischen den EFTA-Staaten und der Arabischen Republik Ägypten (Art. 2–10) sowie Vereinbarung vom 27. Januar 2007[^60] zwischen der Schweiz und Ägypten über den Handel mit landwirtschaftlichen Erzeugnissen,
-- 17. Freihandelsabkommen vom 26. Januar 2008[^61] zwischen den EFTA-Staaten und Kanada (Art. 2–11) sowie Landwirtschaftsabkommen vom 26. Januar 2008[^62] zwischen der Schweiz und Kanada,
-- 18. Abkommen vom 19. Februar 2009[^63] über Freihandel und wirtschaftliche Partnerschaft zwischen der Schweizerischen Eidgenossenschaft und Japan (Art. 2–23),
-- 19. Freihandelsabkommen vom 22. Juni 2009[^64] zwischen den EFTA-Staaten und den Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten (Art. 1.2–2.3) sowie Landwirtschaftsabkommen vom 22. Juni 2009[^65] zwischen der Schweiz und den GCC-Mitgliedstaaten,
-- 20. Freihandelsabkommen vom 25. November 2008[^66] zwischen der Republik Kolumbien (Art. 1.3–2.10) und den EFTA-Staaten sowie Abkommen vom 25. November 2008[^67] über die Landwirtschaft zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien,
-- 21. Freihandelsabkommen vom 17. Dezember 2009[^68] zwischen den EFTA-Staaten und der Republik Albanien (Art. 2–9) sowie Landwirtschaftsabkommen vom 17. Dezember 2009[^69] zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien,
-- 22. Freihandelsabkommen vom 17. Dezember 2009[^70] zwischen den EFTA-Staaten und der Republik Serbien (Art. 2–10) sowie Landwirtschaftsabkommen vom 17. Dezember 2009[^71] zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien,
-- 23. Freihandelsabkommen vom 14. Juli 2010[^72] zwischen den EFTA-Staaten und der Republik Peru (Art. 2.1–2.12) sowie Landwirtschaftsabkommen vom 14. Juli 2010[^73] zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru,
-- 24. Freihandelsabkommen vom 24. Juni 2010[^74] zwischen den EFTA-Staaten und der Ukraine (Art. 2.1–2.7 und 2.10–2.11) sowie Landwirtschaftsabkommen vom 24. Juni 2010[^75] zwischen der Schweizerischen Eidgenossenschaft und der Ukraine.
-- 25. Freihandelsabkommen vom 14. November 2011[^76] zwischen den EFTA-Staaten und Montenegro (Art. 2–10) sowie Landwirtschaftsabkommen vom 14. November 2011[^77] zwischen der Schweizerischen Eidgenossenschaft und Montenegro.
-- 26. Freihandelsabkommen vom 21. Juni 2011[^78] zwischen den EFTA-Staaten und Hongkong, China (Art. 1.2–2.4) sowie Landwirtschaftsabkommen vom 21. Juni 2011[^79] zwischen der Schweizerischen Eidgenossenschaft und Hongkong, China.
-- 27. Freihandelsabkommen vom 24. Juni 2013<sup>[^80]</sup> zwischen den EFTA-Staaten und Bosnien und Herzegowina (Art. 7–12) sowie Landwirtschaftsabkommen vom 24. Juni 2013<sup>[^81]</sup> zwischen der Schweizerischen Eidgenossenschaft und Bosnien und Herzegowina.
-- 28. Freihandelsabkommen vom 6. Juli 2013<sup>[^82]</sup> zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China (Art. 2.1–2.5).
-- 29. Freihandelsabkommen vom 24. Juni 2013[^83] zwischen den EFTA-Staaten und den zentralamerikanischen Staaten (abgeschlossen mit Costa Rica und Panama) (Art. 1.3–3.2) sowie Protokoll vom 22. Juni 2015[^84] über den Beitritt der Republik Guatemala zum Freihandelsabkommen zwischen den EFTA-Staaten und den zentralamerikanischen Staaten.
-- 30. Freihandelsabkommen vom 27. Juni 2016[^85] zwischen den EFTA-Staaten und Georgien (Art. 1.2–3.2).
-- 31. Freihandelsabkommen vom 28. April 2016[^86] zwischen den EFTA-Staaten und den Philippinen (Art. 1.3–3.2).
-- 32. Umfassendes Wirtschaftspartnerschaftsabkommen vom 25. Juni 2018[^87] zwischen den EFTA-Staaten und Ecuador (Art. 1.2–2.22).
-- 33. Handelsabkommen vom 11. Februar 2019[^88] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (mit Anhängen).
-- 34. Umfassendes Wirtschaftspartnerschaftsabkommen vom 16. Dezember 2018[^89] zwischen den EFTA-Staaten und Indonesien (Art. 1.3–2.23).
+- 1. Freihandelsabkommen vom 25. Juni 2018[^33] zwischen den EFTA-Staaten und der Türkei (Art. 2.3–2.6) sowie Landwirtschaftsabkommen vom 25. Juni 2018[^34] zwischen der Schweiz und der Türkei,
+- 2. Abkommen vom 17. September 1992[^35] zwischen den EFTA-Staaten und Israel (Art. 3–6) sowie Landwirtschaftsabkommen vom 22. November 2018[^36] zwischen der Schweiz und Israel,
+- 3. Abkommen vom 12. Januar 1994[^37] zwischen der Schweizerischen Regierung einerseits und der Regierung von Dänemark und der Landesregierung der Färöer andererseits über den Freihandel zwischen der Schweiz und den Färöern (Art. 3–4),
+- 4. Abkommen vom 19. Juni 1997[^38] zwischen den EFTA-Staaten und dem Königreich Marokko (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 19. Juni 1997[^39] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über Abmachungen im Agrarbereich,
+- 5. Interimsabkommen vom 30. November 1998[^40] zwischen den EFTA-Staaten und der PLO, handelnd zu Gunsten der Palästinensischen Behörde (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 30. November 1998[^41] zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich,
+- 6. Abkommen vom 19. Juni 2000[^42] zwischen den EFTA-Staaten und der Republik Mazedonien (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels vom 19. Juni 2000[^43] zwischen der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über Abmachungen im Agrarbereich,
+- 7. Freihandelsabkommen vom 27. November 2000[^44] zwischen den EFTA-Staaten und den Vereinigten Mexikanischen Staaten (Art. 3–7) sowie Landwirtschaftsabkommen vom 27. November 2000[^45] zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten,
+- 8. …
+- 9. Freihandelsabkommen vom 21. Juni 2001[^46] zwischen den EFTA-Staaten und dem Haschemitischen Königreich Jordanien (Art. 4–8) sowie Vereinbarung in Form eines Briefwechsels vom 21. Juni 2001[^47] zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien über den Handel mit Agrarprodukten,
+- 10. Freihandelsabkommen vom 26. Juni 2002[^48] zwischen den EFTA-Staaten und der Republik Singapur (Art. 3–11) sowie Landwirtschaftsabkommen vom 26. Juni 2002[^49] zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur,
+- 11. Freihandelsabkommen vom 26. Juni 2003[^50] zwischen den EFTA-Staaten und der Republik Chile (Art. 4–15) sowie Zusatzabkommen vom 26. Juni 2003[^51] über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile,
+- 12. Freihandelsabkommen vom 17. Dezember 2004[^52] zwischen den EFTA-Staaten und der Republik Tunesien (Art. 2–10) sowie Vereinbarung in Form eines Briefwechsels vom 17. Dezember 2004[^53] zwischen der Schweiz und der Republik Tunesien über den Handel mit Agrarprodukten,
+- 13. Freihandelsabkommen vom 24. Juni 2004[^54] zwischen den EFTA-Staaten und der Republik Libanon (Art. 2–10) sowie Landwirtschaftsabkommen vom 24. Juni 2004[^55] zwischen der Schweiz und Libanon,
+- 14. Freihandelsabkommen vom 15. Dezember 2005[^56] zwischen den EFTA-Staaten und der Republik Korea (Art. 1.3 und 1.5–2.6) sowie Landwirtschaftsabkommen vom 15. Dezember 2005[^57] zwischen der Schweizerischen Eidgenossenschaft und der Republik Korea,
+- 15. Freihandelsabkommen vom 7. August 2006[^58] zwischen den EFTA-Staaten und den SACU-Staaten (Art. 2–10) sowie Landwirtschaftsabkommen vom 7. August 2006[^59] zwischen der Schweiz und den SACU-Staaten,
+- 16. Freihandelsabkommen vom 27. Januar 2007[^60] zwischen den EFTA-Staaten und der Arabischen Republik Ägypten (Art. 2–10) sowie Vereinbarung vom 27. Januar 2007[^61] zwischen der Schweiz und Ägypten über den Handel mit landwirtschaftlichen Erzeugnissen,
+- 17. Freihandelsabkommen vom 26. Januar 2008[^62] zwischen den EFTA-Staaten und Kanada (Art. 2–11) sowie Landwirtschaftsabkommen vom 26. Januar 2008[^63] zwischen der Schweiz und Kanada,
+- 18. Abkommen vom 19. Februar 2009[^64] über Freihandel und wirtschaftliche Partnerschaft zwischen der Schweizerischen Eidgenossenschaft und Japan (Art. 2–23),
+- 19. Freihandelsabkommen vom 22. Juni 2009[^65] zwischen den EFTA-Staaten und den Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten (Art. 1.2–2.3) sowie Landwirtschaftsabkommen vom 22. Juni 2009[^66] zwischen der Schweiz und den GCC-Mitgliedstaaten,
+- 20. Freihandelsabkommen vom 25. November 2008[^67] zwischen der Republik Kolumbien (Art. 1.3–2.10) und den EFTA-Staaten sowie Abkommen vom 25. November 2008[^68] über die Landwirtschaft zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien,
+- 21. Freihandelsabkommen vom 17. Dezember 2009[^69] zwischen den EFTA-Staaten und der Republik Albanien (Art. 2–9) sowie Landwirtschaftsabkommen vom 17. Dezember 2009[^70] zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien,
+- 22. Freihandelsabkommen vom 17. Dezember 2009[^71] zwischen den EFTA-Staaten und der Republik Serbien (Art. 2–10) sowie Landwirtschaftsabkommen vom 17. Dezember 2009[^72] zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien,
+- 23. Freihandelsabkommen vom 14. Juli 2010[^73] zwischen den EFTA-Staaten und der Republik Peru (Art. 2.1–2.12) sowie Landwirtschaftsabkommen vom 14. Juli 2010[^74] zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru,
+- 24. Freihandelsabkommen vom 24. Juni 2010[^75] zwischen den EFTA-Staaten und der Ukraine (Art. 2.1–2.7 und 2.10–2.11) sowie Landwirtschaftsabkommen vom 24. Juni 2010[^76] zwischen der Schweizerischen Eidgenossenschaft und der Ukraine.
+- 25. Freihandelsabkommen vom 14. November 2011[^77] zwischen den EFTA-Staaten und Montenegro (Art. 2–10) sowie Landwirtschaftsabkommen vom 14. November 2011[^78] zwischen der Schweizerischen Eidgenossenschaft und Montenegro.
+- 26. Freihandelsabkommen vom 21. Juni 2011[^79] zwischen den EFTA-Staaten und Hongkong, China (Art. 1.2–2.4) sowie Landwirtschaftsabkommen vom 21. Juni 2011[^80] zwischen der Schweizerischen Eidgenossenschaft und Hongkong, China.
+- 27. Freihandelsabkommen vom 24. Juni 2013<sup>[^81]</sup> zwischen den EFTA-Staaten und Bosnien und Herzegowina (Art. 7–12) sowie Landwirtschaftsabkommen vom 24. Juni 2013<sup>[^82]</sup> zwischen der Schweizerischen Eidgenossenschaft und Bosnien und Herzegowina.
+- 28. Freihandelsabkommen vom 6. Juli 2013<sup>[^83]</sup> zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China (Art. 2.1–2.5).
+- 29. Freihandelsabkommen vom 24. Juni 2013[^84] zwischen den EFTA-Staaten und den zentralamerikanischen Staaten (abgeschlossen mit Costa Rica und Panama) (Art. 1.3–3.2) sowie Protokoll vom 22. Juni 2015[^85] über den Beitritt der Republik Guatemala zum Freihandelsabkommen zwischen den EFTA-Staaten und den zentralamerikanischen Staaten.
+- 30. Freihandelsabkommen vom 27. Juni 2016[^86] zwischen den EFTA-Staaten und Georgien (Art. 1.2–3.2).
+- 31. Freihandelsabkommen vom 28. April 2016[^87] zwischen den EFTA-Staaten und den Philippinen (Art. 1.3–3.2).
+- 32. Umfassendes Wirtschaftspartnerschaftsabkommen vom 25. Juni 2018[^88] zwischen den EFTA-Staaten und Ecuador (Art. 1.2–2.22).
+- 33. Handelsabkommen vom 11. Februar 2019[^89] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (mit Anhängen).
+- 34. Umfassendes Wirtschaftspartnerschaftsabkommen vom 16. Dezember 2018[^90] zwischen den EFTA-Staaten und Indonesien (Art. 1.3–2.23).
 
 Anhang 2
 
@@ -416,7 +416,7 @@ Anhang 2
 |  | 9951 |  | 3.— | CN |  |
 |  | 9981 |  | 3.— | CN |  |
 |  | 9990 | frei |  | SACU | von Wild: jährliches Zollkontingent von 20 t (Tarif-Nrn. 0210.2010 und ex9990) |
-| 0301. | 1100/ 0308.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 0301. | 1100/ 0309.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 0401. | 1010 | 16.20 |  | CN |  |
 |  |  | frei |  | ID |  |
 |  | 2010 | 16.20 |  | CN |  |
@@ -427,14 +427,14 @@ Anhang 2
 |  |  | frei |  | ID |  |
 |  | 2911 | 45.— |  | CN, ID |  |
 |  | 9110 |  | 5.— | CO, ID, PE |  |
-| 0403. | 1010 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+| 0403. | 2011 | 16.20 |  | CN |  |
+|  |  | frei |  | ID |  |
+|  | 2091 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 10.— | CN, TR |  |
 |  |  |  | 12.— | ID |  |
-|  | 1020 | 100.— |  | JO, MA, TN |  |
+|  | 2099 | 100.— |  | JO, MA, TN |  |
 |  |  | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
-|  | 1091 | 16.20 |  | CN |  |
-|  |  | frei |  | ID |  |
 |  | 9031 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
 |  | 9041 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
@@ -528,7 +528,7 @@ Anhang 2
 |  |  | 26.— |  | CA |  |
 |  |  | frei |  | GE, GT |  |
 |  |  | 8.— |  | AL, BA, ME, RS, SACU | Akazienhonig |
-| 0410. | 0000 | frei |  | BA, CAS, CL, CN, CO, EC, GCC, GE, ID, JP, KR, ME, MX, PE, SACU, SG |  |
+| 0410. | 1000/9000 | frei |  | BA, CAS, CL, CN, CO, EC, GCC, GE, ID, JP, KR, ME, MX, PE, SACU, SG |  |
 | 0501. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0502. | 1000/9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0504. | 0010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
@@ -744,6 +744,7 @@ Anhang 2
 | 0704. | 1010 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 1011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 1020/1021 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 1030/1031 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 |  | 1090/1091 | frei |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, UA |  |
 |  | 2010/2011 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE, ID |  |
@@ -751,8 +752,6 @@ Anhang 2
 |  | 9020/9021 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
 |  | 9030/9031 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
 |  | 9040/9041 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
-|  | 9050 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
-|  | 9051 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 |  | 9060 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 9061 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
@@ -885,8 +884,9 @@ Anhang 2
 |  | 4090/4091 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
 |  |  | frei |  | BA, CN, EC, EG, GE, ID, IL, ME, PH |  |
 |  | 5100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
-|  | 5900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
-|  |  | frei |  | SACU | andere als Trüffeln |
+|  | 5200/5500 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 5600 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
+|  | 5900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 6011 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 6012 | 5.— |  | AL, BA, CAS, CO, JO, JP, MA, ME, MK, MX, RS |  |
 |  |  |  | 8.60 | EC, GE, PH, UA |  |
@@ -904,7 +904,10 @@ Anhang 2
 |  | 9200 |  | 5.— | MA, TN, TR |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE, ID, IL |  |
-|  | 9300 | 3.50 |  | AL, BA, CL, CO, CR, JP, KR, LB, ME, PA, PE, RS, SACU, UA |  |
+|  | 9310/9320 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, UA |  |
+|  |  | frei |  | JO | von Typ Baladi |
+|  |  | frei |  | CN, EC, EG, GE, GT, ID, IL, PH, TR |  |
+|  | 9390 | 3.50 |  | AL, BA, CL, CO, CR, JP, KR, LB, ME, PA, PE, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE, GT, ID, IL |  |
 |  | 9911 | frei |  | CN, ID |  |
 |  | 9918 | frei |  | CN, CO, EC, ID, IL, PE |  |
@@ -913,9 +916,6 @@ Anhang 2
 |  | 9931 | frei |  | CN, ID |  |
 |  | 9940/9941 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
 |  |  | frei |  | CN, EC, EG, GE, ID, IL, PH |  |
-|  | 9950/9951 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, UA |  |
-|  |  | frei |  | JO | Typ Baladi |
-|  |  | frei |  | CN, EC, EG, GE, GT, ID, IL, PH, TR |  |
 |  | 9960/9961 | frei |  | CN, ID |  |
 |  | 9970/9971 | frei |  | CN, ID |  |
 |  | 9980 |  | 5.— | MA |  |
@@ -967,7 +967,7 @@ Anhang 2
 |  | 3100 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 3200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 3300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3400/3900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9021 | 10.— |  | AL, BA, CL, CN, CO, EC, EG, GE, IL, KR, MK, PE, PH, RS, SACU |  |
 |  |  |  | 10.— | MA, TN |  |
 |  |  | frei |  | ID |  |
@@ -1096,8 +1096,8 @@ Anhang 2
 |  | 4100/4200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 5100/5200 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  |  | frei |  | MA | für die menschliche Ernährung |
-|  | 6100/9030 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 9090 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 6100/8000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9100/9900 | frei |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 | 0803. | 1000 | frei |  | CN, CO, CR, EC, GCC, GE, GT, ID, MX, PE, PH |  |
 |  | 9000 | frei |  | CAS, CN, CO, EC, GCC, GE, ID, MX, PE, PH |  |
 | 0804. | 1000 | frei |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
@@ -1640,6 +1640,7 @@ Anhang 2
 | 1211. | 2000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 3000/4000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 5000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, ID, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 6000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | frei |  | MA | andere als Süssholzwurzeln |
 | 1212. | 2100 | frei |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
@@ -1720,26 +1721,78 @@ Anhang 2
 |  | 9018/9019 | frei |  | AL, BA, CO, CR, GE, HK, ID, KR, ME, PE, RS, TR | zu technischen Zwecken |
 |  | 9098 | frei |  | AL, BA, CO, CR, GE, HK, ID, KR, ME, PE, RS, TR | zu technischen Zwecken |
 |  | 9099 | frei |  | AL, BA, CO, CR, EC, GE, HK, ID, KR, ME, PE, RS, TR | zu technischen Zwecken |
-| 1509. | 1010 |  | 5.50 | JO, JP, MA, PS |  |
+| 1509. | 2010 |  | 5.50 | JO, JP, MA, PS |  |
 |  |  | frei |  | ID |  |
-|  | 1091 | frei |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
+|  | 2091 | frei |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | JO | für die menschliche Ernährung: jährliches Zollkontingent von 200 t |
 |  |  | frei |  | AL | für die menschliche Ernährung: jährliches Zollkontingent von 500 t |
 |  |  | frei |  | TN | für die menschliche Ernährung: jährliches Zollkontingent von 1000 t |
 |  |  | frei |  | LB | nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t |
 |  |  | frei |  | EG | jährliches Zollkontingent von 500 t |
 |  |  | frei |  | ME | für die menschliche Ernährung: jährliches Zollkontingent von 100 t |
-|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.1091 und 1099) |
+|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.2091, 2099, 3091, 3099, 4091 und 4099) |
 |  |  |  | 5.50 | IL, JO, MA | nicht zu technischen Zwecken |
 |  |  |  | 5.50 | PS |  |
 |  |  | 60.60 |  | CL |  |
 |  |  |  | 40.60 | GE, ID, JP, KR, PH, SACU |  |
 |  |  | 61.— |  | CO, PE |  |
 |  |  |  | 18.60 | CN |  |
-|  | 1099 | frei |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
+|  | 2099 | frei |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | EG | nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t |
 |  |  | frei |  | AL | für die menschliche Ernährung: jährliches Zollkontingent von 500 t |
-|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.1091 und 1099) |
+|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.2091, 2099, 3091, 3099, 4091 und 4099) |
+|  |  |  | 5.50 | IL, JO, LB, MA, TN | nicht zu technischen Zwecken |
+|  |  |  | 5.50 | PS |  |
+|  |  | 86.70 |  | CL |  |
+|  |  |  | 57.30 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 87.— |  | CO, PE |  |
+|  |  |  | 28.30 | CN |  |
+|  | 3010 |  | 5.50 | JO, JP, MA, PS |  |
+|  |  | frei |  | ID |  |
+|  | 3091 | frei |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
+|  |  | frei |  | JO | für die menschliche Ernährung: jährliches Zollkontingent von 200 t |
+|  |  | frei |  | AL | für die menschliche Ernährung: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | TN | für die menschliche Ernährung: jährliches Zollkontingent von 1000 t |
+|  |  | frei |  | LB | nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | EG | jährliches Zollkontingent von 500 t |
+|  |  | frei |  | ME | für die menschliche Ernährung: jährliches Zollkontingent von 100 t |
+|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.2091, 2099, 3091, 3099, 4091 und 4099) |
+|  |  |  | 5.50 | IL, JO, MA | nicht zu technischen Zwecken |
+|  |  |  | 5.50 | PS |  |
+|  |  | 60.60 |  | CL |  |
+|  |  |  | 40.60 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 61.— |  | CO, PE |  |
+|  |  |  | 18.60 | CN |  |
+|  | 3099 | frei |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
+|  |  | frei |  | EG | nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | AL | für die menschliche Ernährung: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.2091, 2099, 3091, 3099, 4091 und 4099) |
+|  |  |  | 5.50 | IL, JO, LB, MA, TN | nicht zu technischen Zwecken |
+|  |  |  | 5.50 | PS |  |
+|  |  | 86.70 |  | CL |  |
+|  |  |  | 57.30 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 87.— |  | CO, PE |  |
+|  |  |  | 28.30 | CN |  |
+|  | 4010 |  | 5.50 | JO, JP, MA, PS |  |
+|  |  | frei |  | ID |  |
+|  | 4091 | frei |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
+|  |  | frei |  | JO | für die menschliche Ernährung: jährliches Zollkontingent von 200 t |
+|  |  | frei |  | AL | für die menschliche Ernährung: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | TN | für die menschliche Ernährung: jährliches Zollkontingent von 1000 t |
+|  |  | frei |  | LB | nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | EG | jährliches Zollkontingent von 500 t |
+|  |  | frei |  | ME | für die menschliche Ernährung: jährliches Zollkontingent von 100 t |
+|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.2091, 2099, 3091, 3099, 4091 und 4099) |
+|  |  |  | 5.50 | IL, JO, MA | nicht zu technischen Zwecken |
+|  |  |  | 5.50 | PS |  |
+|  |  | 60.60 |  | CL |  |
+|  |  |  | 40.60 | GE, ID, JP, KR, PH, SACU |  |
+|  |  | 61.— |  | CO, PE |  |
+|  |  |  | 18.60 | CN |  |
+|  | 4099 | frei |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | zu technischen Zwecken |
+|  |  | frei |  | EG | nicht zu technischen Zwecken: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | AL | für die menschliche Ernährung: jährliches Zollkontingent von 500 t |
+|  |  | frei |  | TR | jährliches Zollkontingent von 2000 t (Tarif-Nrn. 1509.2091, 2099, 3091, 3099, 4091 und 4099) |
 |  |  |  | 5.50 | IL, JO, LB, MA, TN | nicht zu technischen Zwecken |
 |  |  |  | 5.50 | PS |  |
 |  |  | 86.70 |  | CL |  |
@@ -1762,17 +1815,20 @@ Anhang 2
 |  |  |  | 57.30 | GE, ID, JP, KR, SACU |  |
 |  |  | 87.— |  | CO, PE |  |
 |  |  |  | 29.10 | CN |  |
-| 1510. | 0010 | frei |  | ID |  |
-|  | 0091 | frei |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
+| 1510. | 1010 | frei |  | ID |  |
+|  | 1090 | frei |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 13.40 | CN, ID |  |
-|  | 0099 | frei |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
+|  | 9010 | frei |  | ID |  |
+|  | 9091 | frei |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
+|  |  |  | 13.40 | CN, ID |  |
+|  | 9099 | frei |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | zu technischen Zwecken |
 |  |  |  | 14.55 | CN, ID |  |
 | 1511. | 1010 | frei |  | ID |  |
 |  | 1090 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
-|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  | frei |  | GT | zur Herstellung von Produkten der Tarifnummer 2104.1000 |
-|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 oder 2104.1000 |
 |  |  | frei |  | GT | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
+|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
+|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummern 2103.9000 oder 2104.1000 |
 |  |  |  | 36.70 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «A» (Tarif-Nrn. ex 1511.1090, 9019, 9098 und 9099) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur menschlichen Ernährung, in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l und gebrauchsfertig: jährliches Zollkontingent «D» von 100 t (Tarif-Nrn. ex 1511.1090, 9019, 9098 und 9099) |
 |  | 9011 | frei |  | ID |  |
@@ -1780,7 +1836,7 @@ Anhang 2
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  |  | 65.80 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «B1» im Umfang von: – 1.11.–31.12.2021: 833,3 t – 1.1.–31.12.2022: 5250 t – 1.1.–31.12.2023: 5500 t – 1.1.–31.12.2024: 5750 t – 1.1.–31.12.2025: 6000 t – Ab 1.1.2026: 6250 t |
 |  |  |  | 32.90 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «B2» im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
-|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 oder 2104.1000 |
+|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummern 2103.9000 oder 2104.1000 |
 |  | 9019 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  |  | 52.80 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «A» (Tarif-Nrn. ex 1511.1090, 9019, 9098 und 9099) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
@@ -1789,9 +1845,9 @@ Anhang 2
 |  | 9091 | frei |  | ID |  |
 |  | 9098 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
-|  |  |  | 43.70 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «A» (Tarif-Nrn. ex 1511.1090, 9019, 9098 und 9099) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31. 2.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
+|  |  |  | 43.70 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «A» (Tarif-Nrn. ex 1511.1090, 9019, 9098 und 9099) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur menschlichen Ernährung, in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l und gebrauchsfertig: jährliches Zollkontingent «D» von 100 t (Tarif-Nrn. ex 1511.1090, 9019, 9098 und 9099) |
-|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 oder 2104.1000 |
+|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummern 2103.9000 oder 2104.1000 |
 |  | 9099 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  |  | 47.10 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «A» (Tarif-Nrn. ex 1511.1090, 9019, 9098 und 9099) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
@@ -1822,14 +1878,14 @@ Anhang 2
 |  |  | frei |  | ID, PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
 |  | 2110 | frei |  | ID |  |
 |  | 2190 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
-|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  | frei |  | GT, PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
+|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
 |  |  |  | 51.30 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «C1» (Tarif-Nrn. ex 1513.2190, 2918, 2919, 2998 und 2999) im Umfang von: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – Ab 1.1.2026: 2500 t |
 |  |  |  | 25.60 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «C2» (Tarif-Nrn. ex 1513.2190, 2918, 2919, 2998 und 2999) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
 |  | 2918 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
-|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  | frei |  | PH | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
+|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
 |  |  |  | 65.80 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «C1» (Tarif-Nrn. ex 1513.2190, 2918, 2919, 2998 und 2999) im Umfang von: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – Ab 1.1.2026: 2500 t |
 |  |  |  | 32.90 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «C2» (Tarif-Nrn. ex 1513.2190, 2918, 2919, 2998 und 2999) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
@@ -1844,8 +1900,8 @@ Anhang 2
 |  |  |  | 30.50 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «C2» (Tarif-Nrn. ex 1513.2190, 2918, 2919, 2998 und 2999) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
 |  | 2999 | frei |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | zu technischen Zwecken |
-|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  | frei |  | GT | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
+|  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zu technischen Zwecken |
 |  |  | frei |  | ID | mit Nachhaltigkeitsnachweis, zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 |
 |  |  |  | 65.60 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «C1» (Tarif-Nrn. ex 1513.2190, 2918, 2919, 2998 und 2999) im Umfang von: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – Ab 1.1.2026: 2500 t |
 |  |  |  | 32.80 | ID | mit Nachhaltigkeitsnachweis, in Behältnissen von nicht mehr als 22 t: jährliches Zollkontingent «C2» (Tarif-Nrn. ex 1513.2190, 2918, 2919, 2998 und 2999) im Umfang von: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – Ab 1.1.2026: 1250 t |
@@ -1872,6 +1928,10 @@ Anhang 2
 |  |  |  | 14.55 | CN, ID |  |
 |  | 5099 | frei |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 15.70 | CN, ID |  |
+|  | 6091 | frei |  | AL, BA, CAS, CO, EG, GE, ID, IL, JP, KR, LB, ME, PE, RS, <br>TR | zu technischen Zwecken |
+|  |  |  | 14.55 | CN, EC, ID |  |
+|  | 6099 | frei |  | AL, BA, CAS, CO, EG, GE, ID, IL, JP, KR, LB, ME, PE, PH, <br>RS, TR, UA | zu technischen Zwecken |
+|  |  |  | 15.70 | CN, EC, ID |  |
 |  | 9011 | frei |  | ID |  |
 |  | 9013 | frei |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | zu technischen Zwecken |
 |  |  |  | 13.10 | CN, EC |  |
@@ -1915,6 +1975,7 @@ Anhang 2
 |  | 2097 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 2098 | frei |  | AL, BA, CAS, CO, EC, EG, GE, ID, JP, KR, LB, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 |  |  | frei |  | ID, KR | Perilla-Öl, in galenischer Form aufgemacht |
+|  | 3093/3099 | frei |  | AL, BA, CAS, CO, EC, EG, GE, ID, JP, KR, LB, ME, PE, PH, RS, TR, UA | zu technischen Zwecken |
 | 1517. | 1062 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
 |  | 1067 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
@@ -1941,11 +2002,8 @@ Anhang 2
 |  | 9020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9062 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
-|  | 9063 |  | 24.50 | CN, EC, ID |  |
 |  | 9067 | bT |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, ID, TR |  |
-|  | 9068 |  | 24.45 | CN, EC, ID |  |
-|  |  | frei |  | EC | zu technischen Zwecken |
 |  | 9071 |  | 22.55 | CN, EC, ID |  |
 |  |  | frei |  | EC | zu technischen Zwecken |
 |  | 9079 |  | 23.90 | CN, EC, ID |  |
@@ -1980,7 +2038,7 @@ Anhang 2
 |  |  | 60.— |  | AL, KR, LB, ME, SACU |  |
 |  |  | frei |  | ID |  |
 |  | 0039 | 803.70 |  | ID |  |
-|  | 0049 | 110.— |  | AL, CL, CN, CO, EC, GE, ID, KR, LB, ME, PE, RS, SACU, UA |  |
+|  | 0048 | 110.— |  | AL, CL, CN, CO, EC, GE, ID, KR, LB, ME, PE, RS, SACU, UA |  |
 | 1602. | 1010 | 42.50 |  | IL |  |
 |  |  |  | 42.50 | CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  | frei |  | ID |  |
@@ -2014,7 +2072,7 @@ Anhang 2
 |  | 9011 | 90.— |  | CN |  |
 |  |  | frei |  | ID |  |
 |  | 9019 | 574.20 |  | ID |  |
-|  | 9089 | 90.— |  | ID |  |
+|  | 9088 | 90.— |  | ID |  |
 | 1603. | 0000 | frei |  | CN, EC, GE, HK, ID, KR, MX, PH |  |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, IL, JO, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, TR, UA | Extrakte und Säfte aus Fleisch von Walen, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren |
 |  |  | frei |  | JP | vollständig aus Fischen hergestellt |
@@ -2882,9 +2940,9 @@ Anhang 2
 |  | 5011/6020 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 7000 | frei |  | MA, TN | gezuckert oder Eier enthaltend |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9010/9022 | frei |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, MX, PA, PE, PS, RS, SACU, SG, UA |  |
+|  | 9010/9022 | frei |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, MX, PA, PE, PS, RS, SACU, SG, TR, UA |  |
 |  | 9091 | 451.80 |  | CN, ID |  |
-|  | 9099 | frei |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, PA, PE, PS, RS, SACU, SG, UA |  |
+|  | 9099 | frei |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, PA, PE, PS, RS, SACU, SG, TR, UA |  |
 |  |  | 45.— |  | MA, TN | gesüsste, auch aromatisierte gebrannte Wasser: gezuckert oder Eier enthaltend |
 | 2209. | 0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2301. | 1090 | frei |  | CA, CR, FO, GT, JO, LB, MA, MK, PS, TN, TR, UA | von Walen |
@@ -2975,6 +3033,14 @@ Anhang 2
 |  | 9930 | frei |  | AL, BA, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, SG |  |
 |  | 9940 | frei |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 9990 | 497.70 |  | CN, ID |  |
+| 2404 | 1100/1210 | 497.70 |  | CN, ID |  |
+|  | 1290 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1910 | 497.70 |  | CN, ID |  |
+|  | 1990 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9110 | 497.70 |  | CN, ID |  |
+|  | 9190 | 7.30 |  | IL, JO, JP, MA, TN |  |
+|  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9200/9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2501. | 0010/ 2904.9900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2905. | 1110/4200 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 4300/4500 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3016,7 +3082,7 @@ Anhang 2
 | 3809. | 1010 |  | 4.50 | FO, MA |  |
 |  | 1090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9100/9300 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3810. | 1000/ 3822.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3810. | 1000/ 3822.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3823. | 1110 | frei |  | ID |  |
 |  | 1190 |  | 1.— | IL |  |
 |  |  | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3027,13 +3093,13 @@ Anhang 2
 | 3824. | 1010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 1090/5000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 6000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 7100/9920 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 8100/9920 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9991 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9999 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3825. | 1000/6900 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9010 | frei |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3826. | 0010/0090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3826. | 0010/ 3827.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3901. | 1000/ 4017.0090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4101. | 2000/ 4103.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4104. | 1100/ 4206.0090 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -3046,7 +3112,7 @@ Anhang 2
 | 5201. | 0010/ 5203.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5204. | 1100/ 5212.2500 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5301. | 1000/ 5302.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5303. | 1000/ 9706.0000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5303. | 1000/ 9706.9000 | frei |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 
 Anhang 3
 
@@ -3090,7 +3156,9 @@ Die genannten zusätzlichen Zollansätze werden für Waren mit Ursprung in den n
 | 1502. 10 91/10 99 | frei |  | CO, PE | zu technischen Zwecken |
 | 90 91/90 99 | frei |  | CO, PE | zu technischen Zwecken |
 | 1505. 00 99 | frei |  | CO, PE |  |
-| 1509. 10 91/10 99 | frei |  | CO, PE | zu technischen Zwecken |
+| 1509. 20 91/20 99 | frei |  | CO, PE | zu technischen Zwecken |
+| 30 91/30 99 | frei |  | CO, PE | zu technischen Zwecken |
+| 40 91/40 99 | frei |  | CO, PE | zu technischen Zwecken |
 | 90 91/90 99 | frei |  | CO, PE | zu technischen Zwecken |
 | 1515. 90 38/90 39 | frei |  | CO, PE | zu technischen Zwecken |
 | 1516. 10 91/10 99 | frei |  | CO, PE | zu technischen Zwecken |
@@ -3145,7 +3213,7 @@ Anhang 4
 |  | 1515.90 99 |  |  |
 | ex1516. | 10 10/10 99 | frei | Waren dieser Nummern, ausgenommen solche von Fischen oder Meeressäugetieren |
 | 1516. | 20 10/ | frei |  |
-|  | 1602.90 89 |  |  |
+|  | 1602.90 88 |  |  |
 | ex1603. | 00 00 | frei | Waren dieser Nummer, ausgenommen solche von Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren |
 | 1701. | 12 00/ | frei |  |
 |  | 2209.00 00 |  |  |
@@ -3153,7 +3221,7 @@ Anhang 4
 | 2302. | 10 10/ | frei |  |
 |  | 2309.90 30 |  |  |
 | 2309. | 90 81/ | frei |  |
-|  | 2403.99 90 |  |  |
+|  | 2404.99 00 |  |  |
 | 2905. | 43 00/44 00 | frei |  |
 | 3301. | 12 00/90 90 | frei |  |
 | 3501. | 10 10/ | frei |  |
@@ -3185,7 +3253,7 @@ Anhang 6
 
 # Einfuhrzölle für das Vereinigte Königreich: Waren, Zollansätze und Zollkontingente
 
-- 1. Basierend auf dem in Anhang 1 Ziffer 32 genannten Abkommen gilt für Waren aus dem Vereinigten Königreich die in Anhang 2 der Freihandelsverordnung 1 vom 18. Juni 2008[^90] genannte Präferenzbehandlung für Waren aus der Europäischen Union.
+- 1. Basierend auf dem in Anhang 1 Ziffer 32 genannten Abkommen gilt für Waren aus dem Vereinigten Königreich die in Anhang 2 der Freihandelsverordnung 1 vom 18. Juni 2008[^91] genannte Präferenzbehandlung für Waren aus der Europäischen Union.
 - 2. Für Waren aus dem Vereinigten Königreich gelten folgende Zollkontingente:
 
 | Nr. des Zollkontingents | Tarif-Nr. | Bezeichnung der Ware | Umfang des<br>Zollkontingents |
@@ -3283,7 +3351,7 @@ Anhang 6
 [^4]: SR 632.10
 [^5]: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 605).
 [^6]: Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095), seit 1. Nov. 2010 für Albanien (AS 2010 4609) und seit 1. Juli 2014 für die Mitgliedstaaten des GCC (AS 2014 1463).
-[^7]: Fassung gemäss Ziff. I der V vom 24. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 596).
+[^7]: Fassung gemäss Ziff. I der V vom 24. Sept. 2021, in Kraft seit 1. Nov. 2021, mit Ausnahme von Guatemala (AS 2021 596;2020 4191 ).
 [^8]: Botsuana, Lesotho, Namibia, Südafrika, Swasiland.
 [^9]: Bahrain, Katar, Kuwait, Oman, Saudi-Arabien, Vereinigte Arabische Emirate.
 [^10]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020, mit Ausnahme von Guatemala (AS 2020 4191).
@@ -3292,78 +3360,79 @@ Anhang 6
 [^13]: Eingefügt durch Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 605).
 [^14]: Eingefügt durch Ziff. I der V vom 22. Aug. 2001, in Kraft seit 1. Okt. 2001 (AS 2001 2130). Fassung gemäss Ziff. I der V vom 2. April 2008 (AS 2008 1661).
 [^15]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6433).
-[^16]: SR 916.01
-[^17]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6433).
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^17]: SR 916.01
 [^18]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6433).
-[^19]: Aufgehoben durch Ziff. I der V vom 7. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 605).
-[^20]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3483).
-[^21]: Eingefügt durch Ziff. III 1 der V vom 18. Aug. 2004 (AS 2004 4599). Fassung gemäss Anhang 4 Ziff. 20 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^22]: SR 631.01
-[^23]: [AS 1992 823 1315 Art. 5 Ziff. 3, 1994 1430 Art. 5]
-[^24]: [AS 1992 1315, 1994 1430 Art. 7]
-[^25]: [AS 1993 18, 1994 1430 Art. 6]
-[^26]: [AS 1993 1319, 1994 1430 Art. 7, 1995 1466]
-[^27]: [AS 1993 1482, 1994 1430 Art. 7]
-[^28]: [AS 1993 2272, 1994 1430 Art. 7]
-[^29]: [AS 1993 2773, 1994 1430 Art. 7]
-[^30]: [AS 1993 2970, 1994 1430 Art. 7]
-[^31]: [AS 1994 670]
-[^32]: SR 0.632.317.631
-[^33]: SR 0.632.317.631.1
-[^34]: SR 0.632.314.491
-[^35]: SR 0.632.314.491.1
-[^36]: SR 0.946.293.142
-[^37]: SR 0.632.315.491
-[^38]: SR 0.632.315.491.1
-[^39]: SR 0.632.316.251
-[^40]: SR 0.632.316.251.1
-[^41]: SR 0.632.315.201.1
-[^42]: SR 0.632.315.201.11
-[^43]: SR 0.632.315.631.1
-[^44]: SR 0.632.315.631.11
-[^45]: SR 0.632.314.671
-[^46]: SR 0.632.314.671.1
-[^47]: SR 0.632.316.891.1
-[^48]: SR 0.632.316.891.11
-[^49]: SR 0.632.312.451
-[^50]: SR 0.632.312.451.1
-[^51]: SR 0.632.317.581
-[^52]: SR 0.632.317.581.1
-[^53]: SR 0.632.314.891
-[^54]: SR 0.632.314.891.1
-[^55]: SR 0.632.312.811
-[^56]: SR 0.632.312.811.1
-[^57]: SR 0.632.311.181
-[^58]: SR 0.632.311.181.1
-[^59]: SR 0.632.313.211
-[^60]: SR 0.632.313.211.1
-[^61]: SR 0.632.312.32
-[^62]: SR 0.632.312.321
-[^63]: SR 0.946.294.632
-[^64]: SR 0.632.311.491
-[^65]: SR 0.632.311.491.1
-[^66]: SR 0.632.312.631
-[^67]: SR 0.632.312.631.1
-[^68]: SR 0.632.311.231
-[^69]: SR 0.632.311.231.1
-[^70]: SR 0.632.316.821
-[^71]: SR 0.632.316.821.1
-[^72]: SR 0.632.316.421
-[^73]: SR 0.632.316.421.1
-[^74]: SR 0.632.317.671
-[^75]: SR 0.632.317.671.1
-[^76]: SR 0.632.315.731
-[^77]: SR 0.632.315.731.1
-[^78]: SR 0.632.314.161
-[^79]: SR 0.632.314.161.1
-[^80]: SR 0.632.311.911
-[^81]: SR 0.632.311.911.1
-[^82]: SR 0.946.292.492
-[^83]: SR 0.632.312.851
-[^84]: SR…; BBl 2016 958
-[^85]: SR 0.632.313.601
-[^86]: SR 0.632.316.451
-[^87]: SR 0.632.313.271
-[^88]: SR 0.946.293.671
-[^89]: SR 632.314.271; BBl 2019 5285
-[^90]: SR 632.421.0
+[^19]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6433).
+[^20]: Aufgehoben durch Ziff. I der V vom 7. März 2014, mit Wirkung seit 1. April 2014 (AS 2014 605).
+[^21]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3483).
+[^22]: Eingefügt durch Ziff. III 1 der V vom 18. Aug. 2004 (AS 2004 4599). Fassung gemäss Anhang 4 Ziff. 20 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^23]: SR 631.01
+[^24]: [AS 1992 823, 1315 Art. 5 Ziff. 3; 1994 1430 Art. 5]
+[^25]: [AS 1992 1315; 1994 1430 Art. 7]
+[^26]: [AS 1993 18; 1994 1430 Art. 6]
+[^27]: [AS 1993 1319; 1994 1430 Art. 7; 1995 1466]
+[^28]: [AS 1993 1482; 1994 1430 Art. 7]
+[^29]: [AS 1993 2272; 1994 1430 Art. 7]
+[^30]: [AS 1993 2773; 1994 1430 Art. 7]
+[^31]: [AS 1993 2970; 1994 1430 Art. 7]
+[^32]: [AS 1994 670]
+[^33]: SR 0.632.317.631
+[^34]: SR 0.632.317.631.1
+[^35]: SR 0.632.314.491
+[^36]: SR 0.632.314.491.1
+[^37]: SR 0.946.293.142
+[^38]: SR 0.632.315.491
+[^39]: SR 0.632.315.491.1
+[^40]: SR 0.632.316.251
+[^41]: SR 0.632.316.251.1
+[^42]: SR 0.632.315.201.1
+[^43]: SR 0.632.315.201.11
+[^44]: SR 0.632.315.631.1
+[^45]: SR 0.632.315.631.11
+[^46]: SR 0.632.314.671
+[^47]: SR 0.632.314.671.1
+[^48]: SR 0.632.316.891.1
+[^49]: SR 0.632.316.891.11
+[^50]: SR 0.632.312.451
+[^51]: SR 0.632.312.451.1
+[^52]: SR 0.632.317.581
+[^53]: SR 0.632.317.581.1
+[^54]: SR 0.632.314.891
+[^55]: SR 0.632.314.891.1
+[^56]: SR 0.632.312.811
+[^57]: SR 0.632.312.811.1
+[^58]: SR 0.632.311.181
+[^59]: SR 0.632.311.181.1
+[^60]: SR 0.632.313.211
+[^61]: SR 0.632.313.211.1
+[^62]: SR 0.632.312.32
+[^63]: SR 0.632.312.321
+[^64]: SR 0.946.294.632
+[^65]: SR 0.632.311.491
+[^66]: SR 0.632.311.491.1
+[^67]: SR 0.632.312.631
+[^68]: SR 0.632.312.631.1
+[^69]: SR 0.632.311.231
+[^70]: SR 0.632.311.231.1
+[^71]: SR 0.632.316.821
+[^72]: SR 0.632.316.821.1
+[^73]: SR 0.632.316.421
+[^74]: SR 0.632.316.421.1
+[^75]: SR 0.632.317.671
+[^76]: SR 0.632.317.671.1
+[^77]: SR 0.632.315.731
+[^78]: SR 0.632.315.731.1
+[^79]: SR 0.632.314.161
+[^80]: SR 0.632.314.161.1
+[^81]: SR 0.632.311.911
+[^82]: SR 0.632.311.911.1
+[^83]: SR 0.946.292.492
+[^84]: SR 0.632.312.851
+[^85]: SR…; BBl 2016 958
+[^86]: SR 0.632.313.601
+[^87]: SR 0.632.316.451
+[^88]: SR 0.632.313.271
+[^89]: SR 0.946.293.671
+[^90]: SR 632.314.271; BBl 2019 5285
+[^91]: SR 632.421.0
