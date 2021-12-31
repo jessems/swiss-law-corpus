@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/1839/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/1946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über die Familienzulagen \*
 
 (TG FamZV)
 
-vom 11.11.2008 (Stand 01.01.2021)
+vom 11.11.2008 (Stand 01.01.2022)
 
 ###### § 1 Pflichten des Arbeitgebers
 
@@ -31,7 +31,7 @@ vom 11.11.2008 (Stand 01.01.2021)
 
 ###### § 3 Anerkennung von Familienausgleichskassen
 
-<sup>1</sup> Gesuche um Anerkennung sind mit dem kantonalen Formular und den darin aufgeführten Unterlagen beim Departement für Inneres und Volkswirtschaft einzureichen.
+<sup>1</sup> Gesuche um Anerkennung sind beim Departement für Finanzen und Soziales einzureichen. \*
 
 <sup>2</sup> Mit der Anerkennung einer Familienausgleichskasse übernimmt der Kanton keine Garantie für die Erfüllung ihrer Verpflichtungen.
 
@@ -61,7 +61,7 @@ vom 11.11.2008 (Stand 01.01.2021)
 
 ###### § 7a \* Finanzierung der Familienzulagen für Nichterwerbstätige
 
-<sup>1</sup> Nichterwerbstätige haben einen Anteil von 34 % ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^1] übersteigen. \*
+<sup>1</sup> Nichterwerbstätige haben einen Anteil von 34 % ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^1] übersteigen. \*
 
 ###### § 8 Vergütung
 
@@ -77,6 +77,7 @@ ABl. 47/2008
 |---|---|---|---|---|
 | Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | ABl. 47/2008 |
 | Erlasstitel | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
+| § 3 Abs. 1 | 26.10.2021 | 01.01.2022 | geändert | 43/2021 |
 | § 7 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 18/2011 |
 | § 7 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 7 Abs. 1 | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
