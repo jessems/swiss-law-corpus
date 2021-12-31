@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/564"
 title: "Bundesgesetz vom 22. März 2002 über die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG)"
 short: "EmbG"
 lang: "de"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20040801/de/xml/fedlex-data-admin-ch-eli-cc-2002-564-20040801-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-564-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Durchsetzung von internationalen Sanktionen
 
 (Embargogesetz, EmbG)
 
-vom 22. März 2002 (Stand am 1. August 2004)
+vom 22. März 2002 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -57,7 +57,7 @@ Wer von Massnahmen nach diesem Gesetz unmittelbar oder mittelbar betroffen ist, 
 
 <sup>1</sup> Die Kontrollorgane sind befugt, die Geschäftsräume der auskunftspflichtigen Personen während der üblichen Arbeitszeit ohne Voranmeldung zu betreten und zu besichtigen sowie die einschlägigen Unterlagen einzusehen. Sie stellen belastendes Material sicher.
 
-<sup>2</sup> Sie können die Polizei der Kantone und Gemeinden sowie die Untersuchungs-organe der Zollverwaltung beiziehen.
+<sup>2</sup> Sie können die Polizei der Kantone und Gemeinden sowie die Untersuchungs-organe des Bundesamtes für Zoll und Grenzsicherheit beiziehen.[^3]
 
 <sup>3</sup> Die Kontrollorgane sowie die beigezogenen Behörden sind zur Wahrung des Amtsgeheimnisses verpflichtet und treffen in ihrem Bereich die Vorsichtsmassnahmen, die zur Verhinderung von Wirtschaftsspionage erforderlich sind.
 
@@ -99,11 +99,11 @@ Die Bundesbehörden können die Daten nach Absatz 2 von sich aus oder auf Ersuch
 - b. zusichert, dass die Daten nur für Zwecke nach diesem Gesetz bearbeitet werden; und
 - c. zusichert, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht wegen der Art der Tat ausgeschlossen wäre.
 
-<sup>4</sup> Die betroffene Verwaltungseinheit des Bundes entscheidet im Einvernehmen mit dem für Rechtshilfe zuständigen Bundesamt[^3], ob die Voraussetzungen für die Ver-wendung von Daten in einem Strafverfahren nach Absatz 3 Buchstabe c erfüllt sind.
+<sup>4</sup> Die betroffene Verwaltungseinheit des Bundes entscheidet im Einvernehmen mit dem für Rechtshilfe zuständigen Bundesamt[^4], ob die Voraussetzungen für die Ver-wendung von Daten in einem Strafverfahren nach Absatz 3 Buchstabe c erfüllt sind.
 
 <sup>5</sup> Die Bundesbehörden können die Daten unter den Voraussetzungen von Absatz 3 auch internationalen Organisationen oder Gremien bekannt geben; sie können dabei auf das Erfordernis des Gegenrechts verzichten.
 
-<sup>6</sup> In Fällen von Verstössen gegen dieses Gesetz kann den ausländischen Behörden, internationalen Organisationen oder Gremien nach Absatz 1 Rechtshilfe geleistet werden. Solche Verstösse gelten nicht als währungs‑, handels- oder wirtschaftspolitische Delikte im Sinne von Artikel 3 Absatz 3 des Rechtshilfegesetzes vom 20. März 1981[^4]; dessen Verfahrensbestimmungen bleiben anwendbar.
+<sup>6</sup> In Fällen von Verstössen gegen dieses Gesetz kann den ausländischen Behörden, internationalen Organisationen oder Gremien nach Absatz 1 Rechtshilfe geleistet werden. Solche Verstösse gelten nicht als währungs‑, handels- oder wirtschaftspolitische Delikte im Sinne von Artikel 3 Absatz 3 des Rechtshilfegesetzes vom 20. März 1981[^5]; dessen Verfahrensbestimmungen bleiben anwendbar.
 
 # 4. Abschnitt: Rechtsschutz
 
@@ -111,7 +111,7 @@ Die Bundesbehörden können die Daten nach Absatz 2 von sich aus oder auf Ersuch
 
 Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-# 5. Abschnitt: Strafbestimmungen und Massnahmen[^5]
+# 5. Abschnitt: Strafbestimmungen und Massnahmen[^6]
 
 ###### Art. 9 Vergehen
 
@@ -138,23 +138,23 @@ Mit Haft oder mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 11 Zusammentreffen mehrerer Strafbestimmungen
 
-<sup>1</sup> Erfüllt ein Verstoss gegen dieses Gesetz zugleich den Tatbestand eines Verstosses gegen das Kriegsmaterialgesetz vom 13. Dezember 1996[^6], das Güterkontrollgesetz vom 13. Dezember 1996[^7] oder das Atomgesetz vom 23. Dezember 1959[^8], so gelten ausschliesslich die Strafbestimmungen desjenigen Gesetzes, welche die schwerste Strafe vorsehen.
+<sup>1</sup> Erfüllt ein Verstoss gegen dieses Gesetz zugleich den Tatbestand eines Verstosses gegen das Kriegsmaterialgesetz vom 13. Dezember 1996[^7], das Güterkontrollgesetz vom 13. Dezember 1996[^8] oder das Atomgesetz vom 23. Dezember 1959[^9], so gelten ausschliesslich die Strafbestimmungen desjenigen Gesetzes, welche die schwerste Strafe vorsehen.
 
-<sup>2</sup> Erfüllt ein Verstoss gegen dieses Gesetz zugleich den Tatbestand eines Bannbruchs nach Artikel 76 des Zollgesetzes vom 1. Oktober 1925[^9], so sind ausschliesslich dessen Strafbestimmungen anwendbar; Absatz 1 bleibt vorbehalten.
+<sup>2</sup> Erfüllt ein Verstoss gegen dieses Gesetz zugleich den Tatbestand eines Bannbruchs nach Artikel 76 des Zollgesetzes vom 1. Oktober 1925[^10], so sind ausschliesslich dessen Strafbestimmungen anwendbar; Absatz 1 bleibt vorbehalten.
 
 ###### Art. 12 Verstösse in Geschäftsbetrieben
 
-Auf Verstösse in Geschäftsbetrieben ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^10] über das Verwaltungsstrafrecht anwendbar.
+Auf Verstösse in Geschäftsbetrieben ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^11] über das Verwaltungsstrafrecht anwendbar.
 
 ###### Art. 13 Einziehung von Gegenständen und Vermögenswerten
 
 <sup>1</sup> Die einer Zwangsmassnahme unterliegenden Gegenstände und Vermögenswerte werden ohne Rücksicht auf die Strafbarkeit einer bestimmten Person eingezogen, wenn die rechtmässige weitere Verwendung nicht gewährleistet ist.
 
-<sup>2</sup> Die eingezogenen Gegenstände und Vermögenswerte sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^11] über die Teilung eingezogener Vermögenswerte dem Bund.[^12]
+<sup>2</sup> Die eingezogenen Gegenstände und Vermögenswerte sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^12] über die Teilung eingezogener Vermögenswerte dem Bund.[^13]
 
 ###### Art. 14 Gerichtsbarkeit
 
-<sup>1</sup> Das Bundesgesetz vom 22. März 1974[^13] über das Verwaltungsstrafrecht ist anwendbar.
+<sup>1</sup> Das Bundesgesetz vom 22. März 1974[^14] über das Verwaltungsstrafrecht ist anwendbar.
 
 <sup>2</sup> Finden die Strafbestimmungen dieses Gesetzes Anwendung, so kann die Bundes-anwaltschaft auf Ersuchen der betroffenen Verwaltungseinheit ein Ermittlungsverfahren eröffnen, wenn die besondere Bedeutung der Straftat dies rechtfertigt. Die Eröffnung des Ermittlungsverfahrens durch die Bundesanwaltschaft begründet Bundesgerichtsbarkeit.
 
@@ -166,13 +166,13 @@ Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses Gesetz
 
 ###### Art. 16 Nachführung von Verordnungsanhängen
 
-Das zuständige Departement[^14] kann die Anhänge von Verordnungen nach Artikel 2 Absatz 3 nachführen.
+Das zuständige Departement[^15] kann die Anhänge von Verordnungen nach Artikel 2 Absatz 3 nachführen.
 
 ###### Art. 17 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^15]
+...[^16]
 
 ###### Art. 18 Referendum und Inkrafttreten
 
@@ -180,21 +180,22 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2003[^16]
+Datum des Inkrafttretens: 1. Januar 2003[^17]
 
 [^1]: SR 101
 [^2]: BBl 2001 1433
-[^3]: Zurzeit Bundesamt für Justiz
-[^4]: SR 351.1
-[^5]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-[^6]: SR 514.51
-[^7]: SR 946.202
-[^8]: SR 732.0
-[^9]: SR 631.0
-[^10]: SR 313.0
-[^11]: SR 312.4
-[^12]: Fassung gemäss Anhang Ziff. 7 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503).
-[^13]: SR 313.0
-[^14]: Zurzeit das Eidgenössische Departement für Wirtschaft, Bildung und Forschung.
-[^15]: Die Änd. können unter AS 2002 3673 konsultiert werden.
-[^16]: BRB vom 30. Okt. 2002
+[^3]: Fassung gemäss Ziff. I 39 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^4]: Zurzeit Bundesamt für Justiz
+[^5]: SR 351.1
+[^6]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+[^7]: SR 514.51
+[^8]: SR 946.202
+[^9]: SR 732.0
+[^10]: SR 631.0
+[^11]: SR 313.0
+[^12]: SR 312.4
+[^13]: Fassung gemäss Anhang Ziff. 7 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503).
+[^14]: SR 313.0
+[^15]: Zurzeit das Eidgenössische Departement für Wirtschaft, Bildung und Forschung.
+[^16]: Die Änd. können unter AS 2002 3673 konsultiert werden.
+[^17]: BRB vom 30. Okt. 2002
