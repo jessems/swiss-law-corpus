@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/208083/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -550,11 +550,13 @@ Zusatzbeitrag Erstinstallation Wärmeverteilsystem für die Module M-02 bis M-07
 
 Förderbeitrag Energieberatung gemäss § 33
 
-IM-12: Beitrag an die Energieberatung mit Bericht und Begehung vor Ort Für Ein- und Doppeleinfamilienhäuser Fr. 800.-- Für alle anderen Gebäudekategorien Fr. 1100.--
+IM-07: Beratungsbericht GEAK-Plus und Begehung vor Ort Für Ein- und Doppeleinfamilienhäuser Fr. 1000.-- Für alle anderen Gebäudekategorien Fr. 1500.--
 
-IM-17: Impulsberatung «erneuerbar heizen» Fr. 500.--
+IM-17: Impulsberatung EFH oder kleines MFH bis 6 Wohneinheiten «erneuerbar heizen» Fr. 500.--
 
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j) und vom 22. Dezember 2020 (GS 26-36).
+IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen» Fr. 800.--
+
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j), vom 22. Dezember 2020 (GS 26-36) und vom 14. Dezember 2021 (GS 26-63).
 [^2]: SRSZ 420.100.
 [^3]: Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
 [^4]: Abs. 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der Fassung vom 22. Dezember 2020.
@@ -564,6 +566,6 @@ IM-17: Impulsberatung «erneuerbar heizen» Fr. 500.--
 [^8]: Abs. 3 in der Fassung vom 20. Dezember 2016; Abs. 1 und 2 in der Fassung vom 22. Dezember 2020.
 [^9]: Abs. 2 in der Fassung vom 3. Juni 2020.
 [^10]: SRSZ 420.111.
-[^11]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4) in Kraft getreten.
+[^11]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4) und vom 14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396) in Kraft getreten.
 [^12]: Fassung vom 22. Dezember 2020.
-[^13]: Fassung vom 22. Dezember 2020.
+[^13]: Fassung vom 14. Dezember 2021.
