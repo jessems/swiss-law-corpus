@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "641.11"
 title: "Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210864/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/229405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12573"
 format: "pdf"
 ---
@@ -14,13 +14,12 @@ Vollzugsverordnung
 zum Gesetz über die sparsame Energienutzung und die
 Förderung erneuerbarer Energien
 (Kantonale Energieverordnung, kEnV)
-vom 22. Juni 2021 (Stand 1. November 2021)
+vom 22. Juni 2021 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 33
 des Gesetzes vom 16. Dezember 2009 über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonales Energiegesetz, kEnG)1),
 beschliesst:
-
 1 Organisation
 § 1
 
@@ -782,9 +781,30 @@ Im Gesuch um Erleichterung, beziehungsweise Befreiung von energierechtlichen Anf
 wenn möglich eine angemessene Ersatzmassnahme vorzuschlagen.
 1
 
+§ 41 *
+
+Fonds zur Finanzierung des Förderprogramms
+
+Dem Fonds zur Finanzierung des Förderprogramms gemäss Art. 27
+kEnG18) werden zugewiesen:
+1.
+die Globalbeiträge und Finanzhilfen des Bundes zur Förderung
+von Massnahmen gemäss Art. 47 ff. des eidgenössischen Energiegesetzes (EnG)19);
+2.
+die Ersatzabgaben gemäss Art. 19b kEnG;
+3.
+die vom Landrat bereitgestellten Mittel;
+4.
+die freiwilligen Zuwendungen an das Förderprogramm durch Personen des öffentlichen oder privaten Rechts.
+1
+
 § 42
 
 1. Grundsatz
+
+Die Förderbeiträge gemäss Art. 28 kEnG20) werden mit den Mitteln des
+Fonds zur Finanzierung des Förderprogramms finanziert. *
+1
 
 Die Förderbedingungen, die Bemessung der Förderbeiträge sowie die
 Anforderungen an die entsprechenden Gesuche stützen sich auf das
@@ -806,6 +826,18 @@ Gesuche sind vor Baubeginn zusammen mit den notwendigen Unterlagen der Energiefa
 Auf Gesuche, welche erst später eingereicht werden, wird nicht eingetreten.
 2
 
+NG 641.1
+NG 641.1
+19)
+SR 730.0
+20)
+NG 641.1
+17)
+18)
+
+15
+
+641.11
 Zugesicherte Beiträge werden ausbezahlt, wenn:
 1.
 die Arbeiten abgeschlossen sind;
@@ -817,13 +849,6 @@ die Anlage abgenommen ist; und
 die mit der Beitragszusicherung verbundenen Auflagen und Bedingungen erfüllt sind, soweit dies bereits möglich ist.
 3
 
-17)
-
-NG 641.1
-
-15
-
-641.11
 4 Schlussbestimmungen
 § 44
 
@@ -831,7 +856,7 @@ NG 641.1
 1. elektrische Widerstandsheizungen
 
 Für elektrische Widerstandsheizungen besteht keine Sanierungspflicht
-gemäss Art. 35b kEnG18), wenn:
+gemäss Art. 35b kEnG21), wenn:
 1.
 sie als Zusatzheizungen zu Wärmepumpen oder als Notheizungen eingebaut sind; beim Ersatz des ganzen Systems oder wesentlicher Teile davon, insbesondere der Wärmepumpen oder der
 elektrischen Widerstandsheizung, ist die Anlage an die Anforderungen des Gesetzes anzupassen; oder
@@ -844,8 +869,8 @@ die Voraussetzungen gemäss § 21 Abs. 4 erfüllt sind.
 2. erhöhter und zertifizierter Qualitätsstandard
 
 Bis zum gemeindeweisen Inkrafttreten des Gesetzes über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz,
-PBG)19) gelten MINERGIE-P und MINERGIE-A als erhöhte und zertifizierte Qualitätsstandards gemäss Art. 184 des Gesetzes über die
-Raumplanung und das öffentliche Baurecht (Baugesetz, BauG) 20).
+PBG)22) gelten MINERGIE-P und MINERGIE-A als erhöhte und zertifizierte Qualitätsstandards gemäss Art. 184 des Gesetzes über die
+Raumplanung und das öffentliche Baurecht (Baugesetz, BauG) 23).
 1
 
 § 46
@@ -853,37 +878,36 @@ Raumplanung und das öffentliche Baurecht (Baugesetz, BauG) 20).
 Aufhebung bisherigen Rechts
 
 Die Vollzugsverordnung vom 20. April 2010 zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien
-(Kantonale Energieverordnung, kEnV)21) wird aufgehoben.
+(Kantonale Energieverordnung, kEnV)24) wird aufgehoben.
 1
 
 § 47
+1
 
 Inkrafttreten
 
-1
-
 Diese Verordnung tritt am 1. November 2021 in Kraft.
-
-2
-
-§ 41 und § 42 Abs. 1 treten am 1. Januar 2022 in Kraft.
 
 NG 641.1
 NG 611.1
-20)
+23)
 NG 611.01
-21)
+24)
 A 2010, 747
-18)
-19)
+21)
+22)
 
 16
 
 641.11
+2
+
+§ 41 und § 42 Abs. 1 treten am 1. Januar 2022 in Kraft.
+
 A1 Anhang 1: Stand der Technik
 § A1-1
 Folgende Normen und Vollzugshilfen definieren den Stand der Technik
-gemäss Art. 10 kEnG22):
+gemäss Art. 10 kEnG25):
 1.
 Norm SIA Nr. 180 «Wärmeschutz, Feuchtschutz und Raumklima
 in Gebäuden», Ausgabe 2014;
@@ -920,7 +944,7 @@ Gebäudetechnik», Ausgabe 2015;
 17. Merkblatt SIA 2028 «Klimadaten für Bauphysik, Energie- und Gebäudetechnik», Ausgabe 2010.
 1
 
-22)
+25)
 
 NG 641.1
 
@@ -1013,7 +1037,8 @@ Auf eine Klimakorrektur der Grenzwerte bei Einzelbauteilen wird verzichtet.
 641.11
 § A2-2
 
-Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen
+Einzelbauteilgrenzwerte bei Umbauten und
+Umnutzungen *
 
 Grenzwerte bei der Raumtemperatur von 20°C bei Standardnutzung
 (Grenzwert Uli in W/(m²K):
@@ -1061,7 +1086,8 @@ Auf eine Klimakorrektur der Grenzwerte bei Einzelbauteilen wird verzichtet.
 
 § A2-3
 
-Grenzwerte für den Heizwärmebedarf je Jahr von Neubauten, Umbauten und Umnutzungen
+Grenzwerte für den Heizwärmebedarf je Jahr
+von Neubauten, Umbauten und Umnutzungen *
 
 Grenzwerte für den Heizwärmebedarf je Jahr bei 9.4°C Jahresmitteltemperatur und die spezifische Heizleistung bei -8°C Auslegungstemperatur:
 1
@@ -1076,8 +1102,8 @@ für Neubauten: ΔQH,li
 kWh/m²
 
 Grenzwerte
-für Neubauten: PH,li W/
-m²
+für Neubauten: PH,li
+W/m²
 
 Grenzwerte
 für Umbauten und Umnutzungen:
@@ -1138,8 +1164,8 @@ für Neubauten: ΔQH,li
 kWh/m²
 
 Grenzwerte
-für Neubauten: PH,li W/
-m²
+für Neubauten: PH,li
+W/m²
 
 Grenzwerte
 für Umbauten und Umnutzungen:
@@ -1224,8 +1250,8 @@ der
 1.5 x QH,li
 
 Für Standorte unter 800 m ü. M. sind die Daten der Klimastation Luzern zu verwenden. Für Standorte über 800 m ü. M. ist die Klimastation
-Engelberg massgebend. Der mit den Tabellenwerten errechnete Grenzwert gilt für eine Jahresmitteltemperatur 𝛩e,avg von 9.4°C. Er wird um
-6 Prozent je K tiefere Jahresmitteltemperatur erhöht.
+Engelberg massgebend. Der mit den Tabellenwerten errechnete Grenzwert gilt für eine Jahresmitteltemperatur 𝛩e,avg von 9.4°C. Er wird um 6
+Prozent je K tiefere Jahresmitteltemperatur erhöht.
 2
 
 Der Grenzwert Ph,li wird für die Klimastation Engelberg gemäss Rechenverfahren Norm SIA 384.201 (Anhang ND.1) angepasst.
@@ -1293,14 +1319,13 @@ Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei
 Warmwasserleitungen:
 1
 
-Rohrnennweite Zoll
-[DN]
+Rohrnennweite [DN] Zoll
 
-bei λ > 0.03 W/mK bis
-λ ≤ 0.05 W/mK
+bei λ > 0.03 W/mK
+bis λ ≤ 0.05 W/mK
 
-bei λ ≤ 0.03 W/
-mK
+bei
+λ ≤ 0.03 W/mK
 
 10–15
 
@@ -1455,8 +1480,8 @@ Warmwasser, Lüftung und Klimatisierung in Neubauten darf den folgenden Wert nic
 
 Gebäudekategorie
 
-Grenzwerte für Neubauten EHLWK.li in kWh/
-m²a
+Grenzwerte für Neubauten EHLWK.li in
+kWh/m²a
 
 I Wohnen MFH
 
@@ -1595,7 +1620,7 @@ folgenden Standardlösungskombinationen aus Gebäudehülle und Wärmeerzeugung f
 
 Kombination Anforderungen
 
-A23) B24) C25) D26) E27) F28) G29)
+A26) B27) C28) D29) E30) F31) G32)
 
 1
 
@@ -1639,18 +1664,18 @@ X
 
 A = Wärmeerzeugung: Elektrische Wärmepumbe (Erdsonde oder Wasser)
 B = Wärmeerzeugung: Automatische Holzfeuerung
-25)
-C = Wärmeerzeugung: Fernmwärme aus KVA, ARA oder erneuerbaren Energien
-26)
-D = Wärmeerzeugung: Elektrische Wärmepumpe (Aussenluft)
-27)
-E = Wärmeerzeugung: Stückholzfeuerung
 28)
-F = Wärmeerzeugung: Gasbetriebene Wärmepumpe
+C = Wärmeerzeugung: Fernmwärme aus KVA, ARA oder erneuerbaren Energien
 29)
+D = Wärmeerzeugung: Elektrische Wärmepumpe (Aussenluft)
+30)
+E = Wärmeerzeugung: Stückholzfeuerung
+31)
+F = Wärmeerzeugung: Gasbetriebene Wärmepumpe
+32)
 G = Wärmeerzeugung: Fosslier Wärmeerzeuger
-23)
-24)
+26)
+27)
 
 25
 
@@ -1733,7 +1758,6 @@ Bei einem Anschluss an ein Netz mit Wärme aus KVA, ARA oder erneuerbarer Energi
 26
 
 641.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1755,10 +1779,49 @@ Erstfassung
 
 A 2021, 1240
 
+22.06.2021
+
+01.01.2022
+
+§ 41
+
+eingefügt
+
+A 2021, 1240
+
+22.06.2021
+
+01.01.2022
+
+§ 42 Abs. 1
+
+eingefügt
+
+A 2021, 1240
+
+22.06.2021
+
+01.01.2022
+
+§ A2-2
+
+Titel geändert
+
+A 2021, 1240
+
+22.06.2021
+
+01.01.2022
+
+§ A2-3
+
+Titel geändert
+
+A 2021, 1240
+
 27
 
 641.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1777,6 +1840,46 @@ Erlass
 01.11.2021
 
 Erstfassung
+
+A 2021, 1240
+
+§ 41
+
+22.06.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 1240
+
+§ 42 Abs. 1
+
+22.06.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 1240
+
+§ A2-2
+
+22.06.2021
+
+01.01.2022
+
+Titel geändert
+
+A 2021, 1240
+
+§ A2-3
+
+22.06.2021
+
+01.01.2022
+
+Titel geändert
 
 A 2021, 1240
 
