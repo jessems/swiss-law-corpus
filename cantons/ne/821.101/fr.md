@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.101"
 title: "Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200557/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/226232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10311"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi d'introduction de la loi fédérale sur
 l'assurance-maladie (RALILAMal)
 
 Etat au
-1er janvier 2021
+1er janvier 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -34,53 +34,56 @@ arrête:
 
 CHAPITRE PREMIER
 Organisation
-Département de Article premier 1Le Département de l'économie et de l'action sociale (ci-après:
-l'économie et de le département) est chargé de l’application de la législation fédérale et cantonale
-l'action sociale
+Département de Article premier5) 1Le Département de l’emploi et de la cohésion sociale (cil’emploi et de la après: le département) est chargé de l’application de la législation fédérale et
+cohésion sociale
 
-en matière d’assurance-maladie obligatoire des soins.
+cantonale en matière d’assurance-maladie obligatoire des soins.
 
 2Il veille notamment à ce que les personnes soumises à l’assurance obligatoire
 
 soient affiliées auprès d’un assureur et pourvoit à la réduction des primes par
 les subsides des pouvoirs publics.
-Office de
-l'assurancemaladie
-
-Art. 2 1L'office de l’assurance-maladie (ci-après: l'office) est l’autorité
-d’exécution du département.
+Office chargé de Art. 26) 1L'office chargé de l’assurance-maladie (ci-après: l'office) est l’autorité
+l'assuranced’exécution du département.
+maladie
 2Il
 
 veille à ce que les assureurs, les employeurs, les assurés, les services
 administratifs cantonaux et communaux se conforment aux dispositions légales
 fédérales et cantonales. Il édicte à cet effet les directives nécessaires.
+3L'office
+
 peut procéder à toutes investigations utiles aux fins d’établir la
 soumission à l’obligation d’assurance ou la justification de la classification. Les
 services de l’administration cantonale, les services communaux, les
 employeurs, les assureurs et les assurés sont tenus de fournir à l'office tous les
-renseignements utiles à l’exécution de ses tâches ou propres à justifier une
-révision de la classification.
-3L'office
-
-4L'office
-
-évalue chaque année les incidences financières des normes de
-classification. Il compare les normes de classification avec celles d’autres
 FO 2013 No 51
 1) RS 832.10
 2) RS 832.102
 3) RSN 821.10
-4) RSN 831.4
+4) RSN 821.4
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+6) Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1er janvier 2022
 
 1
 
 821.101
+renseignements utiles à l’exécution de ses tâches ou propres à justifier une
+révision de la classification.
+4L'office
+
+évalue chaque année les incidences financières des normes de
+classification. Il compare les normes de classification avec celles d’autres
 régimes sociaux et rédige tous rapports utiles et donne son préavis à l’intention
 du-de la- chef(fe) du département.
 Service chargé
 des contrôles
 
-Art. 2a5) Le service de l'emploi est le service chargé d'effectuer des contrôles
+Art. 2a7) Le service de l'emploi est le service chargé d'effectuer des contrôles
 portant sur les conditions d'octroi des subsides ou sur les conditions d'un
 remboursement des subsides fournis (art. 28a LILAMal).
 
@@ -90,7 +93,7 @@ a) en matière
 d'affiliation
 
 Art. 3 1Pour les personnes soumises à la loi fédérale sur l'asile, du 26 juin
-19986), le service des migrations (ci-après: SMIG) est compétent pour l’affiliation
+19988), le service des migrations (ci-après: SMIG) est compétent pour l’affiliation
 des personnes titulaires des permis N, F ou S et les bénéficiaires de l’aide
 d’urgence.
 
@@ -102,7 +105,7 @@ primes
 
 Assureurs
 
-Art. 47) 1Seuls peuvent pratiquer l’assurance-maladie sociale dans le canton
+Art. 49) 1Seuls peuvent pratiquer l’assurance-maladie sociale dans le canton
 les assureurs autorisés au sens de la législation fédérale et dont le champ
 d’activité s’étend au canton.
 2Abrogé.
@@ -112,7 +115,7 @@ Abrogé.
 
 Art. 5 à 8
 
-8)
+10)
 
 CHAPITRE 2
 Affiliation
@@ -139,26 +142,23 @@ l'assurance
 suisse sur
 requête
 
-Art. 109) 1Les assureurs communiquent à l'office les admissions et démissions
+Art. 1011) 1Les assureurs communiquent à l'office les admissions et démissions
 des personnes soumises à l’assurance sur requête au sens des articles 3 et 6,
 alinéa 1, OAMal.
 Les personnes concernées ne peuvent pas bénéficier d’un subside au sens de
 l’article 9 LILAMal.
 2
 
-5)
-6)
 7)
-8)
-9)
-
-2
 
 Introduit par A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
 RS 142.31
-Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-Abrogés par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
-Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+9) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+10) Abrogés par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+11) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+8)
+
+2
 
 821.101
 c) personnes
@@ -173,7 +173,7 @@ OAMal, sont tenues de l’annoncer à leur assureur.
 2L’assureur est seul responsable du contrôle de l’affiliation dans le temps et du
 
 respect des règles légales relatives au changement d’assureur.
-Affiliation d'office Art. 1210) 1L'office prononce d’office l’affiliation lorsque celle-ci n’est pas
+Affiliation d'office Art. 1212) 1L'office prononce d’office l’affiliation lorsque celle-ci n’est pas
 a) décision
 prouvée dans le délai prévu à l'article 9 du présent règlement et fixe la date à
 
@@ -242,7 +242,7 @@ franchise et de la quote-part indiqué par l'assureur et de le verser à celui-c
 défaut du paiement des primes, de la franchise et de la quote-part.
 3Le SMIG attire l'attention des employeurs sur leurs obligations.
 
-10)
+12)
 
 Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 
@@ -317,24 +317,23 @@ d) la prise en charge des frais de soins dans un établissement médico-social.
 réserves, la dispense est refusée.
 c) délai
 
+d) durée
+
+4
+
 Art. 21 La demande de dispense doit être présentée dans les trois mois dès
 l'arrivée dans le canton, accompagnée de l’attestation prévue à l’article 20 du
 présent règlement.
 
-d) durée
-
+821.101
 Art. 22 1Lorsque les conditions d’octroi sont remplies, l'office délivre une
 dispense qui en précise la durée de validité.
-
-4
-
-821.101
 2A l’échéance de la dispense, l'office examine si les conditions d’octroi d’une
 
 nouvelle dispense sont remplies.
 Séjour temporaire
 
-Art. 2311) Les personnes domiciliées à l’étranger, résidant temporairement
+Art. 2313) Les personnes domiciliées à l’étranger, résidant temporairement
 dans le canton à des fins de stage ou de formation, ainsi que les membres de
 leur famille qui les accompagnent (au sens de l’art. 2, al. 4 OAMal), sont
 soumises à l’obligation d’assurance. Elles peuvent en être dispensées aux
@@ -348,7 +347,7 @@ ne sont plus remplies sont tenues de s’affilier sans délai conformément à l
 Communications
 des assureurs
 
-Art. 2512) 1Les assureurs annoncent immédiatement à l'office toute admission
+Art. 2514) 1Les assureurs annoncent immédiatement à l'office toute admission
 et démission d’assurés, le type de couverture de l’assuré et sa modification.
 2Conformément à l’article 64a LAMal les assureurs communiquent à l'office les
 
@@ -362,7 +361,7 @@ Système
 d’information
 a) généralités
 
-Art. 2613) 1L’office exploite un système d’information pour l’affiliation, la
+Art. 2615) 1L’office exploite un système d’information pour l’affiliation, la
 réduction des primes et le contentieux.
 A l’égard des assureurs et des personnes soumises à l’obligation d’assurance,
 les données du système d’information de l’office font foi.
@@ -373,7 +372,7 @@ les données du système d’information de l’office font foi.
 leurs tâches.
 b) accès
 
-Art. 26a14) 1Ont accès en ligne au système d’information et peuvent traiter ses
+Art. 26a16) 1Ont accès en ligne au système d’information et peuvent traiter ses
 données personnelles:
 a) les guichets sociaux régionaux;
 b) le service en charge d’appliquer la législation concernant l’harmonisation et
@@ -391,29 +390,32 @@ de la facturation aux assureurs.
 
 Le tableau en annexe précise pour chaque entité qui a accès au système
 d’information et les modalités de cet accès
-c) données
-traitées
-11)
+
+13)
 
 Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-13) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
-14) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-12)
+15) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+16) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
+14)
 
 5
 
 821.101
-Art. 26b15) Le catalogue de données se compose des données nécessaires:
+c) données
+traitées
+
+Art. 26b17) Le catalogue de données se compose des données nécessaires:
 a) relatives à la personne selon les registres des habitants;
 b) contenues dans les registres des impôts;
 c) portant sur les revenus et la fortune;
 d) relatives aux décisions et prestations des assurances sociales et assurances
 privées;
 e) portant sur la situation au regard du logement.
+
 d) responsabilité
 
-Art. 26c16) 1L’office est l’organe de gestion et d’organisation du système
+Art. 26c18) 1L’office est l’organe de gestion et d’organisation du système
 d’information.
 Il surveille l’application conforme des règles régissant le système et notamment:
 
@@ -428,7 +430,7 @@ d) autorise la communication de données à des fins statistiques.
 e) utilisateurs et
 utilisatrices
 
-Art. 26d17) L’office de même que toutes les entités ayant accès aux données
+Art. 26d19) L’office de même que toutes les entités ayant accès aux données
 du système d’information sont soumis aux obligations suivantes:
 a) n’utiliser les données que dans le but pour lequel leur consultation a été
 accordée;
@@ -447,39 +449,40 @@ données du système d’information.
 f) protection et
 sécurité
 
-Art. 26e18) Le SIEN garantit la protection et la sécurité des données.
+Art. 26e20) Le SIEN garantit la protection et la sécurité des données.
 
 g) conservation
 
-Art. 26f19) Les données sont conservées dans le fichier aussi longtemps
+Art. 26f21) Les données sont conservées dans le fichier aussi longtemps
 qu’elles sont nécessaires.
 
-h) archivage et
-destruction
-15)
+17)
 
 Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
-17) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-18) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-19) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-16)
+Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+19) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
+20) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+21) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+18)
 
 6
 
 821.101
-Art. 26g20) 1A l’échéance de leur conservation, les données énumérées à
+h) archivage et
+destruction
+
+Art. 26g22) 1A l’échéance de leur conservation, les données énumérées à
 l’article 26b sont proposées à l’office des archives de l’Etat (OAEN)
-conformément à l’article 7 de la loi sur l’archivage (LArch), du 22 février 201121).
+conformément à l’article 7 de la loi sur l’archivage (LArch), du 22 février 201123).
 Les données proposées à l’OAEN sont ensuite éliminées du fichier par
 effacement irréversible.
 2
 
 i) règles
 
-Art. 26h22) Pour le surplus, la convention intercantonale relative à la protection
+Art. 26h24) Pour le surplus, la convention intercantonale relative à la protection
 des données et à la transparence dans les Cantons du Jura et de Neuchâtel
-(CPDT-JUNE), du 9 mai 201223), s’applique.
+(CPDT-JUNE), du 9 mai 201225), s’applique.
 
 CHAPITRE 3
 Réduction des primes; subsides
@@ -512,7 +515,7 @@ la date à laquelle l’aide sociale prend fin.
 et à la fin de l’aide sociale matérielle. Le département peut prévoir des
 exceptions.
 b) personnes
-Art. 2924) 1Les personnes bénéficiaires de prestations complémentaires à
+Art. 2926) 1Les personnes bénéficiaires de prestations complémentaires à
 bénéficiaires de l'AVS/AI sont classifiées d'office dans la classification des bénéficiaires dont la
 prestations
 complémentaire prime est subsidiée au maximum à concurrence du montant fixé chaque année
@@ -531,15 +534,15 @@ date de début de subside coïncide avec le début des prestations
 complémentaires. Le cas échéant, l’assureur restitue à l’assuré les primes déjà
 versées par celui-ci. Le décompte avec l’assureur s’effectue sur l’exercice
 courant.
-20)
+22)
 
 Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 RSN 442.20
-22) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
-23) RSN 150.30
-24) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
+24) Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+25) RSN 150.30
+26) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-21)
+23)
 
 7
 
@@ -553,22 +556,22 @@ c) bénéficiaires
 d'aides
 individuelles
 
-Art. 29a25) Ont droit au subside de leur prime jusqu'à concurrence du montant
+Art. 29a27) Ont droit au subside de leur prime jusqu'à concurrence du montant
 fixé chaque année par le Conseil d’Etat, sur la base du montant fixé par le
 Département fédéral de l’intérieur, les personnes qui:
 - vivent en permanence pour une longue période dans un EMS autorisé au
-sens de la loi de santé (LS), du 6 février 199526), et
+sens de la loi de santé (LS), du 6 février 199528), et
 - disposent d’un revenu déterminant supérieur aux dépenses reconnues selon
 la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI (LPC), du
-6 octobre 200627), mais sont au bénéfice d'une aide individuelle annuelle, au
-sens de l'article 23 de la loi sur le financement des établissements médicauxsociaux (LFinEMS), du 28 septembre 201028), qui est supérieure à la prime
+6 octobre 200629), mais sont au bénéfice d'une aide individuelle annuelle, au
+sens de l'article 23 de la loi sur le financement des établissements médicauxsociaux (LFinEMS), du 28 septembre 201030), qui est supérieure à la prime
 moyenne cantonale pour le groupe d'âge considéré de l'année en question.
 
 d) personnes de
 condition
 indépendante
 
-Art. 3029) 1Les assurés de condition indépendante au sens du recensement
+Art. 3031) 1Les assurés de condition indépendante au sens du recensement
 fiscal perçoivent un subside chaque année sur demande conformément à
 l'article 17, alinéa 1, 2e phrase, LILAMal.
 2L'office
@@ -599,21 +602,21 @@ a) taxation
 ordinaire;
 principe
 
-Art. 3130) 1La décision de taxation ordinaire de l'année courante est
+Art. 3132) 1La décision de taxation ordinaire de l'année courante est
 déterminante pour l'établissement de la classification annuelle. Est réputée
 ordinaire la décision de taxation portant sur une période annuelle de 360 jours.
 L'article 32 est réservé.
 
-25)
+27)
 
 Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017 et modifié par
 A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
-26) RSN 800.1
-27) RS 831.30
-28) 832.30
-29) Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017 et A du 22
+28) RSN 800.1
+29) RS 831.30
+30) 832.30
+31) Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017 et A du 22
 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-30) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
+32) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 
 8
@@ -644,7 +647,7 @@ d’octroi des subsides conformément à l’article 28a LILAMal.
 b) date d'effet de
 la classification
 
-Art. 3231) 1Lorsque la déclaration fiscale de l'année courante a été déposée par
+Art. 3233) 1Lorsque la déclaration fiscale de l'année courante a été déposée par
 l'assuré dans le délai ordinaire prescrit par le service compétent pour la taxation,
 la classification prend effet au 1er janvier de l'année courante si elle est en sa
 faveur, au 1er du mois suivant la notification de la décision de classification si
@@ -673,7 +676,7 @@ c) absence de
 taxation
 ordinaire
 
-Art. 3332) 1L'assuré qui ne fait pas l'objet d'une taxation ordinaire peut
+Art. 3334) 1L'assuré qui ne fait pas l'objet d'une taxation ordinaire peut
 demander auprès du GSR la révision de sa classification selon la procédure
 prévue pour la classification intermédiaire au sens de l'article 18 LILAMal.
 2Lorsque la taxation fiscale
@@ -686,11 +689,11 @@ l'année de notification de la taxation.
 La nouvelle taxation peut prendre effet au 1er janvier de l'année de référence si
 l'assuré établit que le retard ne lui est pas imputable.
 
-31)
+33)
 
 Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
-22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-32) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
+34) Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
 
 9
 
@@ -712,7 +715,7 @@ intermédiaire au sens de l'article 18 LILAMal.
 Classification
 familiale
 
-Art. 3533) 1La classification familiale comprend les assurés faisant partie de la
+Art. 3535) 1La classification familiale comprend les assurés faisant partie de la
 même unité économique de référence (UER) au sens de la loi sur
 l’harmonisation et la coordination des prestations sociales (LHaCoPS), du 23
 février 2005.
@@ -741,20 +744,25 @@ Art. 37 Exceptionnellement, lorsque les circonstances le justifient, l'office pe
 même en l’absence de revenu, classifier l’enfant mineur pour lui-même,
 notamment en raison d’un placement ou lorsque l’enfant est pourvu d’un tuteur.
 
-Personnes en
-Art. 3834) 1Abrogé.
-formation initiale
-a) Jeunes adultes 2L’assuré majeur est classifié personnellement, sur sa demande écrite auprès
-en formation
-du GSR. L'office peut procéder à une classification d'office lorsqu'il constate que
-âgés de 19 à 25
-ans et adultes les conditions sont réunies.
-en formation
-3
-Le droit au subside est établi en fonction du revenu déterminant de l’UER dont
-dès 26 ans
+Personnes
+majeures en
+formation
+a) formation
+initiale
 
+Art. 3836)
+
+1Abrogé.
+
+L’assuré majeur en formation initiale est classifié personnellement, sur sa
+demande écrite auprès du GSR. L'office peut procéder à une classification
+d'office lorsqu'il constate que les conditions sont réunies.
+2
+
+Le droit au subside est établi en fonction du revenu déterminant de l’UER dont
 fait partie la personne en formation.
+3
+
 4
 
 En principe, le droit au subside arrêté par le Conseil d'Etat est accordé lorsque
@@ -769,19 +777,18 @@ celui prévu pour l'enfant suivant.
 
 Abrogé.
 
-Lorsque l’assuré majeur en formation a sa propre UER au motif qu’il est marié,
-en partenariat enregistré, séparé, divorcé, veuf, a un-e partenaire au sens de
-7
-
-33)
-34)
+35)
+36)
 
 10
 
-Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
 Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021 et A
+du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
 821.101
+Lorsque l’assuré majeur en formation a sa propre UER au motif qu’il est marié,
+en partenariat enregistré, séparé, divorcé, veuf, a un-e partenaire au sens de
 l’article 18, alinéa 1, chiffre 4 du règlement d'exécution de la loi sur
 l'harmonisation et la coordination des prestations sociales (RELHaCoPS), du 18
 décembre 2013, et qu’il ne partage pas à nouveau le domicile de ses parents,
@@ -792,6 +799,8 @@ n’avait pas sa propre UER. Sont réservés les cas où les contributions des
 parents ont été fixées par décision judiciaire ou promesse juridiquement valable,
 lorsqu’elles correspondent manifestement aux capacités contributives actuelles
 des intéressés.
+7
+
 Lorsque l’assuré majeur en formation a sa propre UER pour d’autres motifs,
 l’office calcule en principe son droit au subside comme s’il était dans l’UER de
 ses parents, ou du parent auquel il aurait été rattaché sur la base de l’article 20
@@ -803,10 +812,19 @@ contributives actuelles des intéressés.
 
 8Les cas de rigueur sont réservés.
 
-b) Procédure
+b) deuxième
+formation
+
+Art. 38a37) 1Le droit au subside est établi en fonction du revenu déterminant de
+l’UER dont fait partie la personne en deuxième formation.
+L’article 23 LILAMal est réservé.
+
+2
+
+c) procédure
 d'octroi
 
-Art. 3935) 1La date de la demande est déterminante pour l’octroi du subside
+Art. 3938) 1La date de la demande est déterminante pour l’octroi du subside
 conformément à l’article 18, alinéa 3 LILAMal.
 2
 
@@ -817,15 +835,7 @@ L’office peut prolonger l’octroi du subside, lorsque la formation s’étend
 plusieurs années.
 3
 
-Personne en
-deuxième
-formation
-
-Art. 4036) 1L’assuré majeur qui suit une formation mais qui n’est pas en
-formation initiale n’a pas droit au subside.
-2Les cas de rigueur sont réservés. Cas échéant, le subside correspond à celui
-
-arrêté par le Conseil d'Etat.
+Art. 4039)
 Classification
 extraordinaire
 
@@ -836,27 +846,33 @@ indépendamment du revenu déterminant. Il en fixe le début, la fin et, le cas
 Classification
 intermédiaire
 
-Art. 42 La classification initiale ou annuelle peut sur demande être révisée au
-cours de l'année lorsque:
+Art. 4240) 1La classification initiale ou annuelle peut être révisée au cours de
+l’année, sur demande ou d’office, lorsque:
 a) l’assuré prend ou reprend domicile dans le canton;
 b) la situation familiale de l’assuré se modifie;
-c) les revenus de l’assuré se modifient durablement, notamment par suite de la
-perte d’un emploi ou d’un changement d’orientation professionnelle, pour
-autant que la modification entraîne une diminution de revenus d’au moins
-20%.
-2Une
 
-période de chômage partiel ne donne pas droit à une classification
-intermédiaire.
-35)
-36)
+37)
 
-Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018
-Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+Introduit par A du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er janvier 2018 et A du
+20 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+39) Abrogé par A du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+40) Teneur selon A du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+38)
 
 11
 
 821.101
+c) les revenus de l’assuré se modifient durablement, notamment par suite de la
+perte d’un emploi ou d’un changement d’orientation professionnelle, pour
+autant que la modification entraîne une diminution ou une augmentation du
+revenu déterminant d’au moins 20%;
+d) le revenu déterminant diminue ou augmente durablement d’au moins 20%
+pour d’autres motifs.
+2Une
+
+période de chômage partiel ne donne pas droit à une classification
+intermédiaire.
 3La classification intermédiaire se fonde sur les revenus actuels des assurés. En
 
 principe, la fortune est prise en compte en son état au 31 décembre de l’année
@@ -887,7 +903,7 @@ ou de formation
 Déclaration de
 prise en charge
 
-Art. 45a37) 1Les assurés qui sont au bénéfice d’une déclaration de prise en
+Art. 45a41) 1Les assurés qui sont au bénéfice d’une déclaration de prise en
 charge n’ont pas droit au subside.
 Sont réservés les subsides versés aux personnes bénéficiaires de l’aide
 sociale.
@@ -911,6 +927,14 @@ classification.
 2Il informe les bénéficiaires des conséquences de l’inobservation de l’obligation
 
 d’informer.
+
+41)
+
+12
+
+Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+
+821.101
 3Doivent notamment être portés à la connaissance du GSR, les modifications de
 
 la composition familiale et tous les éléments financiers nouveaux par rapport à
@@ -925,15 +949,8 @@ restitution
 
 Art. 48
 
-37)
-
-12
-
 1L'office exige de l'assuré la restitution des subsides indûment perçus.
 
-Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
-
-821.101
 2L'étendue de l'obligation de restituer est fixée par une décision.
 3L'office indique la possibilité d'une remise dans la décision de restitution.
 
@@ -953,7 +970,7 @@ dans les trente jours à compter de l'entrée en force de la décision de restit
 
 Situation difficile
 
-Art. 5038) 1Il y a situation difficile lorsque les dépenses reconnues selon l'alinéa
+Art. 5042) 1Il y a situation difficile lorsque les dépenses reconnues selon l'alinéa
 2 sont supérieures aux revenus déterminants calculés selon l'alinéa 3.
 2
 
@@ -979,6 +996,13 @@ activité lucrative;
 b) les autres éléments de revenus prévus à l'article 11, alinéa 1, lettres b à h,
 LPC.
 
+42)
+
+Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1 er janvier 2021
+
+13
+
+821.101
 Section 3: Droits et obligations des assureurs
 Etablissement des
 décomptes avec
@@ -997,14 +1021,6 @@ conventionnés
 
 Art. 52 1En cours d’année, l'office verse aux assureurs conventionnés des
 acomptes sur la base de prévisions budgétaires.
-
-38)
-
-Teneur selon A du 22 février 2021 (FO 2021 N° 8) avec effet rétroactif au 1er janvier 2021
-
-13
-
-821.101
 2Il peut adapter les acomptes sur la base du contrôle mensuel des estimations
 
 budgétaires.
@@ -1070,6 +1086,9 @@ Art. 58 Lorsque l’assuré reçoit une aide sociale matérielle, les autorités
 compétentes peuvent exiger des assureurs qu’ils versent leurs prestations en
 leurs mains ou celles de tiers.
 
+14
+
+821.101
 Remboursement
 du contentieux
 
@@ -1083,9 +1102,6 @@ l’exécution forcée.
 
 procédure d’exécution forcée.
 
-14
-
-821.101
 CHAPITRE IV
 Dispositions finales
 Dispositions
@@ -1094,19 +1110,19 @@ modifiées
 Art. 60 Sont modifiés dès l’entrée en vigueur du présent règlement:
 a) la directive relative à l'assurance-maladie des requérants d'asile, des
 personnes admises à titre provisoire et des personnes à protéger, du 23
-décembre 200539)
+décembre 200543)
 Préambule
 Vu le règlement d'application de la loi fédérale sur l'assurance-maladie
 (RALILAMal), du 18 décembre 2013
 b) l'Arrêté d'application de l'ordonnance fédérale relative au relèvement des
-limites de revenu introduit dans la LAMal, du 10 septembre 199640)
+limites de revenu introduit dans la LAMal, du 10 septembre 199644)
 Article 2 alinéa 2
 Sous réserve de l'article 29 RALILAMal
 
 Abrogation
 
 Art. 61 Le Règlement d'application de la loi d'introduction de la loi fédérale sur
-l'assurance-maladie (RALILAMal), du 31 janvier 199641), est abrogé.
+l'assurance-maladie (RALILAMal), du 31 janvier 199645), est abrogé.
 
 Entrée en vigueur
 
@@ -1118,20 +1134,20 @@ Art. 62
 
 neuchâteloise.
 
-Disposition transitoire à la modification du 22 février 202142)
+Disposition transitoire à la modification du 22 février 202146)
 La modification des articles 38 et 40 s’applique pour la première fois aux
 subsides en matière d’assurance-maladie obligatoire des soins pour l’année
 2021.
 La modification de l’article 50 s’applique aux demandes de remise pendantes au
 1er janvier 2021, à l’exception de son alinéa 2, lettre b, 2ème phrase.
 
-39)
+43)
 
 RSN 132.092
 RSN 821.106
-41) FO 1996 N° 10
-42) FO 2021 N° 8
-40)
+45) FO 1996 N° 10
+46) FO 2021 N° 8
+44)
 
 15
 
@@ -1141,11 +1157,11 @@ Règlement d’application de la loi d’introduction de la loi fédérale sur
 l’assurance-maladie (RALILAMal)
 Articles
 CHAPITRE PREMIER – Organisation
-Département de l’économie et de l’action sociale ……………….…………
+Département de l’emploi et de la cohésion sociale ……………….………..
 
 1
 
-Office de l’assurance-maladie ……………………………………….……….
+Office chargé de l’assurance-maladie ……………………………………….
 
 2
 
@@ -1320,14 +1336,15 @@ Classification personnelle des mineurs …………………………………�
 
 37
 
-Personnes en formation initiale ……………………………………………….
-a) jeunes adultes en formation âgés de 19 à 25 ans et adultes en formation
-dès 26 ans …………………………………….…….………………………..
-b) procédure d’octroi …………………………………………………………...
+Personnes majeures en formation ………………..…………………………..
+a) formation initiale ..………..………………….…….…………………………
+b) deuxième formation ………………………………………………………....
+c) procédure d’octroi …………………………………………………………...
 
 38
+38a
 
-Personnes en deuxième formation ……………………..…………………….
+Abrogé ……………………………………………………..…………………….
 
 40
 
@@ -1365,7 +1382,6 @@ Information aux bénéficiaires …………………………………………
 
 47
 
-38
 39
 
 Section 2 : Restitution de subsides indûment perçus
@@ -1386,7 +1402,7 @@ Situation difficile ……………..……………………………………�
 50
 
 Section 3 : Droits et obligations des assureurs
-Établissement des décomptes avec les assureurs ……………..…………..
+Etablissement des décomptes avec les assureurs ……………..…………..
 Versement des subsides aux assureurs conventionnés …………………...
 
 51
@@ -1439,65 +1455,48 @@ Entrée en vigueur ……………………………………………………�
 
 821.101
 
-ANNEXE
+ANNEXE47)
 Accès aux données du système d'information DIOCAM (art. 26a RALILAMal)
 Sigles et abréviations :
-OCAM - Office cantonal de l'assurance-maladie SASO - Service cantonal de l'action sociale SIEN - Service informatique de l'entité neuchâteloise
 
 O = Oui
 N = Non
 
-GSR - Guichets sociaux régionaux OCBE - Office cantonal des bourses SEMP - Service de l'emploi SCCO - Service des contributions
+OCAB - Office cantonal de l'assurance-maladie et des bourses d’études SASO - Service cantonal de l'action sociale
+SIEN - Service informatique de l'entité neuchâteloise
+GSR - Guichets sociaux régionaux SEMP - Service de l'emploi SCCO - Service des contributions
 Entités facturation - Entités en charge de la facturation (notamment les hôpitaux et les services d'ambulances)
 
+OCAB
+
 SASO
-Type d'accès au
-système
-d'information
-DIOCAM (SI) ou
-à ses fichiers de
-données
-
-OCAM
-(maître du SI)
-
-(service en
-charge
-d'appliquer la
-législation
-concernant
-l'harmonisation
-et la
-coordination
-des prestations
-sociales)
 
 SIEN
 
-(organe
-d'exploitation
-du SI)
-
 GSR
-(pour l'analyse
-et l'orientation
-des DPS,
-demandes de
-prestations
-sociales)
-
-OCBE
 
 SEMP
 
 SCCO
 
-(pour la prise
-en compte des
-primes dans le
-calcul des
-bourses
-d'études)
+(maître du SI)
+
+(service en charge
+d'appliquer la
+législation concernant
+l'harmonisation et la
+coordination des
+prestations sociales)
+
+(organe
+d'exploitation
+du SI)
+
+(pour l'analyse et
+l'orientation des
+DPS, demandes
+de prestations
+sociales)
 
 (pour les
 contrôles au
@@ -1511,39 +1510,31 @@ de procédure et
 la soustraction
 fiscale)
 
-Entités
-facturation
-
-1Consultation
-
 DIOCAM :
 - Modules A, R
 et C
+
+O
+
+N
+
+O
+
+N
+
+N
+
+N
+
+N
+
 - Modules A et R
 
-O
-
 N
 
 O
 
 N
-
-N
-
-N
-
-N
-
-N
-
-N
-
-O
-
-N
-
-O
 
 O
 
@@ -1554,8 +1545,6 @@ O
 N
 
 - Module A seul
-
-N
 
 N
 
@@ -1588,7 +1577,17 @@ N
 
 N
 
-N
+Type d'accès au
+système
+d'information
+DIOCAM (SI) ou
+à ses fichiers de
+données
+
+Entités
+facturation
+
+1Consultation
 
 1
 
@@ -1596,6 +1595,10 @@ Structure de DIOCAM :
 
 - Module A : données d'affiliation.
 - Module R : réduction des primes (subsides).
-- Module C : contentieux
+- Module C : contentieux.
+
+47)
+
+Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1 er janvier 2022
 
 19
