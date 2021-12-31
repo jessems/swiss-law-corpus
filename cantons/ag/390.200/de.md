@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "390.200"
 title: "Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/390.200/versions/2222/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/390.200/versions/3648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1396"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Tierseuchengesetz
 
 (EG TSG)
 
-Vom 06.05.2008 (Stand 01.01.2016)
+Vom 06.05.2008 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -51,7 +51,7 @@ beschliesst:
 - b) bei Tierseuchen gemäss den Bestimmungen des Bundesrechts, für die der Regierungsrat eine Entschädigungspflicht vorsieht,
 - c) in Härtefällen.
 
-<sup>2</sup> Anspruch auf Entschädigung gemäss Absatz 1 lit. b und c besteht nur, wenn Tierhalterbeiträge entrichtet werden.
+<sup>2</sup> Anspruch auf Entschädigung gemäss Absatz 1 lit. b und c hat, wer Tierhalterbeiträge entrichtet. Ebenso Anspruch haben Imkerinnen und Imker, an deren Stelle der Kanton die Tierhalterbeiträge entrichtet. \*
 
 <sup>3</sup> Der Regierungsrat regelt die Bemessung der Entschädigungen und das Verfahren.
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 5 Tierhalterbeiträge
 
-<sup>1</sup> Halterinnen und Halter von Nutztieren leisten jährlich einen Tierhalterbeitrag.
+<sup>1</sup> Halterinnen und Halter von Nutztieren leisten jährlich einen Tierhalterbeitrag. Für Bienenvölker leistet der Kanton den Beitrag. \*
 
 <sup>2</sup> Als Nutztiere gelten
 
@@ -79,7 +79,7 @@ beschliesst:
 
 - a) legt im Rahmen der grundsätzlichen Lastenverteilung gemäss § 4 die Höhe des Tierhalterbeitrags pro GVE fest,
 - b) legt in Anlehnung an Absatz 3 die Bemessungsgrundlagen für Nutztiere, die sich nicht als GVE abbilden lassen, fest,
-- c) legt fest, unter welchen Voraussetzungen auf einen Mindestbeitrag für Bienenvölker verzichtet werden kann,
+- c) \* …
 - d) kann für die Beitragspflicht einen Mindestbestand an Nutztieren festlegen,
 - e) legt die Modalitäten für den zur Beitragsberechnung massgebenden Tierbestand fest,
 - f) kann weitere Nutztiere der Beitragspflicht unterstellen.
@@ -101,8 +101,10 @@ beschliesst:
 <sup>1</sup> Die zweckgebundenen Erträge werden verwendet für \*
 
 - a) Entschädigung bei Nutztierverlusten gemäss § 3,
-- b) Kosten der Entsorgung infolge einer Tierseuche umgestandener Tiere,
-- c) \* Entschädigungen an Personen, die zur Bekämpfung von Tierseuchen eingesetzt werden,
+- b) \* Kosten der Entsorgung infolge einer Tierseuche umgestandener oder zur Seuchenbekämpfung getöteter Tiere,
+- b<sup>bis</sup>) \* Kosten der Direktabholung toter Nutztiere gemäss § 11 Abs. 4,
+- c) \* Kosten des Einsatzes aller zur Bekämpfung von Tierseuchen tätigen Personen; der Regierungsrat kann durch Verordnung pauschale Ansätze pro Arbeitsstunde festlegen,
+- c<sup>bis</sup>) \* Kosten der tierseuchenspezifischen Fort- und Weiterbildung der in diesem Bereich tätigen Personen,
 - d) Probeerhebungen und Laboruntersuchungen,
 - e) Fahrzeuge, Geräte und weiteres Material, die für die Bekämpfung von Tierseuchen benötigt werden,
 - f) aus dem Vertrag mit einer Entsorgungsfirma vom Kanton zu übernehmende Kosten, soweit sie nicht von Gemeinden oder Dritten getragen werden müssen,
@@ -143,6 +145,8 @@ beschliesst:
 <sup>2</sup> Sie können verursachergerechte Gebühren erheben.
 
 <sup>3</sup> Sie vergüten dem Kanton die ihm aus der Vereinbarung mit einer Entsorgungsfirma entstandenen Entsorgungskosten nach Massgabe des verursachten Aufwands. Der Regierungsrat regelt hierzu die Einzelheiten. Er kann die Transportkosten ganz oder teilweise auf die Gemeinden nach Einwohnerzahl verteilen.
+
+<sup>4</sup> Der Kanton trägt die Kosten der zwingenden Direktabholung toter Nutztiere. Ausgenommen von der Kostentragung ist die Direktabholung von Heimtieren gemäss Art. 3 Abs. 1 lit. b der Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004[^4] sowie von Tieren, die aus rein wirtschaftlichen Gründen getötet werden. \*
 
 ###### § 12 Entsorgungsvereinbarung
 
@@ -200,7 +204,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 20. Oktober 2008*
 
-*Inkrafttreten: 1. Januar 2009*[^4]
+*Inkrafttreten: 1. Januar 2009*[^5]
 
 2008 S. 438
 
@@ -227,21 +231,38 @@ Schmid
 | 24.06.2015 | 01.01.2016 | § 6 | aufgehoben | 2016/2-03 |
 | 24.06.2015 | 01.01.2016 | § 9 Abs. 1, lit. a) | geändert | 2016/2-03 |
 | 24.06.2015 | 01.01.2016 | § 9 Abs. 1, lit. c) | aufgehoben | 2016/2-03 |
+| 22.06.2021 | 01.01.2022 | § 3 Abs. 2 | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 5 Abs. 1 | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 5 Abs. 4, lit. c) | aufgehoben | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. b) | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. c) | geändert | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 8 Abs. 1, lit. c<sup>bis</sup>) | eingefügt | 2021/18-07 |
+| 22.06.2021 | 01.01.2022 | § 11 Abs. 4 | eingefügt | 2021/18-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2008 | 01.01.2009 | Erstfassung | 2008 S. 438 |
+| § 3 Abs. 2 | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
 | § 4 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | 2016/2-03 |
+| § 5 Abs. 1 | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 5 Abs. 4, lit. c) | 22.06.2021 | 01.01.2022 | aufgehoben | 2021/18-07 |
 | § 6 | 24.06.2015 | 01.01.2016 | aufgehoben | 2016/2-03 |
 | § 7 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
 | § 7 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 7 Abs. 1 | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
 | § 7 Abs. 2 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 7 Abs. 3 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 8 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
 | § 8 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 8 Abs. 1, lit. b) | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 8 Abs. 1, lit. b<sup>bis</sup>) | 22.06.2021 | 01.01.2022 | eingefügt | 2021/18-07 |
 | § 8 Abs. 1, lit. c) | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 8 Abs. 1, lit. c) | 22.06.2021 | 01.01.2022 | geändert | 2021/18-07 |
+| § 8 Abs. 1, lit. c<sup>bis</sup>) | 22.06.2021 | 01.01.2022 | eingefügt | 2021/18-07 |
 | § 8 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 9 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
 | § 9 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
@@ -249,10 +270,12 @@ Schmid
 | § 9 Abs. 1, lit. c) | 24.06.2015 | 01.01.2016 | aufgehoben | 2016/2-03 |
 | § 9 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 9 Abs. 3 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 11 Abs. 4 | 22.06.2021 | 01.01.2022 | eingefügt | 2021/18-07 |
 | § 16 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 17 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 
 [^1]: SR 916.40
 [^2]: SR 916.441.22
 [^3]: SAR 612.300
-[^4]: RRB vom 19. November 2008 (AGS 2008 S. 446)
+[^4]: SR 812.212.27
+[^5]: RRB vom 19. November 2008 (AGS 2008 S. 446)
