@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/19"
 title: "Ordonnance du 25 novembre 2015 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (OSPEX)"
 short: "OSPEX"
 lang: "fr"
-version: "2017-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20170214/fr/xml/fedlex-data-admin-ch-eli-cc-2016-19-20170214-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/19/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-19-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les appareils et les systèmes de protection destinés<br>à �
 
 (OSPEX)
 
-du 25 novembre 2015 (Etat le 14 février 2017)
+du 25 novembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -46,11 +46,17 @@ Dans la présente ordonnance, on entend par:
 
 - a. *mise à disposition sur le marché:* toute fourniture, à titre onéreux ou gratuit, d’un produit destiné à être distribué, consommé ou utilisé sur le marché suisse dans le cadre d’une activité commerciale;
 - b. *mise sur le marché:* la première mise à disposition d’un produit sur le marché suisse;
-- c. *opérateur économique:*le fabricant, le mandataire, l’importateur et le distributeur.
+- b<sup>bis</sup>.[^5] *fabricant:* toute personne physique ou morale qui fabrique ou fait concevoir ou fabriquer un produit et met sur le marché ce produit sous son propre nom ou sa propre marque;
+- b<sup>ter</sup>.[^6] *mandataire:* toute personne physique ou morale établie en Suisse ayant reçu mandat écrit du fabricant pour agir en son nom aux fins de l’accomplissement de tâches déterminées;
+- b<sup>quater</sup>.[^7] *importateur:* toute personne physique ou morale établie en Suisse qui effectue la mise sur le marché suisse d’un produit provenant de l’étranger;
+- b<sup>quinquies</sup>.[^8] *distributeur:* toute personne physique ou morale faisant partie de la chaîne d’approvisionnement, autre que le fabricant ou l’importateur, qui met un produit à disposition sur le marché;
+- b<sup>sexies</sup>.[^9] *prestataire de services d’exécution des commandes:* toute personne physique ou morale qui propose, dans le cadre d’une activité commerciale, au moins deux des services suivants: entreposage, conditionnement, étiquetage et expédition, sans être propriétaire des produits concernés, à l’exclusion des services postaux au sens de l’art. 2, let. a, de la loi du 17 décembre 2010 sur la poste[^10] et de tout autre service de transport de marchandises;
+- b<sup>septies</sup>.[^11] *prestataire de services de la société de l’information:* toute personne physique ou morale qui fournit, en général contre rémunération, un service sur Internet et à la demande individuelle d’un destinataire de services;
+- c.[^12] *opérateur économique:* le fabricant, le mandataire, l’importateur, le distributeur ou le prestataire de services d’exécution des commandes.
 
 <sup>2</sup> La mise en service de produits à des fins professionnelles dans l’entreprise est assimilée à une mise à disposition sur le marché suisse, si cette dernière n’a pas déjà eu lieu.
 
-<sup>3</sup> Au surplus, les définitions qui figurent à l’art. 2 de la directive UE «ATEX» et dans l’annexe I qui y est mentionnée sont applicables[^5]. Les définitions qui figurent à l’art. 2, aux numéros 18 à 20, de la directive UE «ATEX» sont remplacées par les définitions correspondantes de la législation sur la sécurité des produits et par celles relatives à l’accréditation. Les équivalences terminologiques répertoriées en annexe de la présente ordonnance sont également applicables.
+<sup>3</sup> Au surplus, les définitions qui figurent à l’art. 2 de la directive UE «ATEX» et dans l’annexe I qui y est mentionnée sont applicables[^13]. Les définitions qui figurent à l’art. 2, aux numéros 18 à 20, de la directive UE «ATEX» sont remplacées par les définitions correspondantes de la législation sur la sécurité des produits et par celles relatives à l’accréditation. Les équivalences terminologiques répertoriées en annexe de la présente ordonnance sont également applicables.
 
 ###### Art. 3 Sécurité
 
@@ -60,7 +66,7 @@ Les produits installés et entretenus de façon appropriée ne doivent mettre en
 
 ###### Art. 4 Obligations
 
-<sup>1</sup> Les obligations des opérateurs économiques sont régies par les art. 6 à 9 de la directive UE «ATEX» ainsi que par les annexes II à IX qui y sont mentionnées[^6], dans la mesure où ces obligations ne découlent pas de la présente ordonnance. Les organes d’exécution visés à l’art. 17, al. 2, sont les autorités compétentes en vertu de ces articles.
+<sup>1</sup> Les obligations des opérateurs économiques sont régies par les art. 6 à 9 de la directive UE «ATEX» ainsi que par les annexes II à IX qui y sont mentionnées[^14], dans la mesure où ces obligations ne découlent pas de la présente ordonnance. Les organes d’exécution visés à l’art. 17, al. 2, sont les autorités compétentes en vertu de ces articles.
 
 <sup>2</sup> L’obligation d’apposer le marquage «CE» ne s’applique pas. Si le marquage «CE» est déjà apposé en conformité avec les prescriptions de l’UE, il n’est pas nécessaire de l’enlever.
 
@@ -73,7 +79,7 @@ Un importateur ou un distributeur est considéré comme un fabricant au sens de 
 
 ###### Art. 5 Exigences essentielles
 
-<sup>1</sup> Les produits ne peuvent être mis à disposition sur le marché que s’ils répondent aux exigences essentielles figurant à l’annexe II de la directive UE «ATEX»[^7]. L’annexe I de la directive UE «ATEX» s’applique pour déterminer les groupes et les catégories d’appareils.
+<sup>1</sup> Les produits ne peuvent être mis à disposition sur le marché que s’ils répondent aux exigences essentielles figurant à l’annexe II de la directive UE «ATEX»[^15]. L’annexe I de la directive UE «ATEX» s’applique pour déterminer les groupes et les catégories d’appareils.
 
 <sup>2</sup>
 
@@ -83,17 +89,26 @@ Les informations suivantes doivent figurer sur les produits, voire sur l’embal
 - b. le nom, le nom commercial ou la marque déposée du fabricant et le cas échéant de l’importateur;
 - c. l’adresse de contact de la personne visée à la lettre b.
 
+<sup>2bis</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le nom, la raison sociale ou la marque déposée ainsi que les coordonnées du prestataire de services d’exécution des commandes doivent également figurer sur le produit, ou, si cela n’est pas possible, sur son emballage ou dans la documentation d’accompagnement.[^16]
+
 <sup>3</sup> Pour les produits qui ne sont pas des composants, les autres marques distinctives et informations visées à l’annexe II, numéro 1.0.5 de la directive UE «ATEX» doivent figurer sur les produits voire sur l’emballage ou dans les documents joints.
 
 ###### Art. 6 Normes techniques
 
-<sup>1</sup> Les normes techniques appropriées[^8] pour concrétiser les exigences essentielles sont désignées conformément à l’art. 6 LSPro.
+<sup>1</sup> Les normes techniques appropriées[^17] pour concrétiser les exigences essentielles sont désignées conformément à l’art. 6 LSPro.
 
-<sup>2</sup> L’Office fédéral de l’énergie (OFEN) désigne les normes techniques appropriées, d’entente avec le Secrétariat d’Etat à l’économie (SECO).
+<sup>2</sup> L’Office fédéral de l’énergie (OFEN) désigne les normes techniques appropriées, d’entente avec le Secrétariat d’État à l’économie (SECO).
 
 ###### Art. 7 Déclaration de conformité
 
 <sup>1</sup> Tout opérateur économique qui met à disposition sur le marché un produit en vertu de l’art. 1 doit pouvoir présenter une déclaration de conformité attestant que le produit répond aux exigences essentielles et que les procédures d’évaluation de la conformité visées à l’art. 12 ont été effectuées.
+
+<sup>1bis</sup>
+
+Le prestataire de services d’exécution des commandes est soumis à l’obligation visée à l’al. 1 si les conditions suivantes sont remplies:
+
+- a. le fabricant n’est pas établi en Suisse et n’a pas désigné de mandataire;
+- b. il n’y a pas d’importateur.[^18]
 
 <sup>2</sup> Il y a lieu d’établir une seule déclaration lorsque le produit relève de plusieurs réglementations exigeant une déclaration de conformité. Cette déclaration doit présenter toutes les informations déterminantes relatives aux réglementations concernées.
 
@@ -108,7 +123,9 @@ La déclaration de conformité doit être rédigée dans une des langues officie
 - e. le cas échéant, les nom et adresse de l’organe d’essai et d’attestation de conformité (organisme notifié) avec indication de l’évaluation effectuée et de l’attestation établie par ledit organisme;
 - f. les nom et adresse de la personne qui signe la déclaration de conformité pour le fabricant ou pour son représentant établi en Suisse.
 
-<sup>4</sup> Pour les composants selon l’art. 2, numéro 3 de la directive UE «ATEX»[^9], il suffit d’une attestation écrite de conformité du fabricant. Elle doit montrer que les composants sont conformes aux prescriptions de la présente ordonnance. Elle doit aussi indiquer les caractéristiques des composants ainsi que les conditions d’incorporation dans un appareil ou un système de protection qui contribuent à ce que ceux-ci répondent aux exigences essentielles.
+<sup>3bis</sup> Elle doit être mise à jour en continu.[^19]
+
+<sup>4</sup> Pour les composants selon l’art. 2, numéro 3 de la directive UE «ATEX»[^20], il suffit d’une attestation écrite de conformité du fabricant. Elle doit montrer que les composants sont conformes aux prescriptions de la présente ordonnance. Elle doit aussi indiquer les caractéristiques des composants ainsi que les conditions d’incorporation dans un appareil ou un système de protection qui contribuent à ce que ceux-ci répondent aux exigences essentielles.
 
 ###### Art. 8 Conservation de la déclaration de conformité et de l’attestation de conformité
 
@@ -121,6 +138,13 @@ La déclaration de conformité et l’attestation de conformité du fabricant do
 <sup>2</sup> Si ces normes ne sont pas appliquées ou ne le sont que partiellement, l’opérateur économique doit pouvoir démontrer qu’ils répondent d’une autre façon aux exigences essentielles.
 
 <sup>3</sup> L’opérateur économique doit pouvoir présenter à l’organe d’exécution visé à l’art. 17 un dossier technique permettant à ce dernier de vérifier que les exigences essentielles sont respectées.
+
+<sup>4</sup>
+
+Le prestataire de services d’exécution des commandes est soumis aux obligations visées à l’al. 3 si les conditions suivantes sont remplies:
+
+- a. le fabricant n’est pas établi en Suisse et n’a pas désigné de mandataire;
+- b. il n’y a pas d’importateur.[^21]
 
 ###### Art. 10 Informations à joindre au produit
 
@@ -160,10 +184,10 @@ Le dossier technique doit être rédigé dans une des langues officielles de la 
 
 Les procédures d’évaluation de conformité sont effectuées comme suit pour les appareils et, dans la mesure où cela est nécessaire, pour les dispositifs visés à l’art. 1, al. 1, let. b:
 
-- a. Pour la catégorie d’appareils M 1 et 1 des groupes d’appareils I et II, on procédera à l’examen de type prévu à l’annexe III de la directive UE «ATEX»[^10] et l’on suivra la procédure prévue à l’annexe IV de la directive UE «ATEX» ou celle qui est prévue à l’annexe V de la directive UE «ATEX»;
+- a. Pour la catégorie d’appareils M 1 et 1 des groupes d’appareils I et II, on procédera à l’examen de type prévu à l’annexe III de la directive UE «ATEX»[^22] et l’on suivra la procédure prévue à l’annexe IV de la directive UE «ATEX» ou celle qui est prévue à l’annexe V de la directive UE «ATEX»;
 - b.
   Pour la catégorie d’appareils M 2 et 2 des groupes d’appareils I et II, on procédera comme suit:
-  - 1.[^11] pour les moteurs à combustion interne et pour les appareils électriques de ces catégories et de ces groupes, on procédera à l’examen de type prévu à l’annexe III de la directive UE «ATEX» et l’on suivra la procédure prévue à l’annexe VI de la directive UE «ATEX» ou celle qui est prévue à l’annexe VII de la directive UE «ATEX»,
+  - 1.[^23] pour les moteurs à combustion interne et pour les appareils électriques de ces catégories et de ces groupes, on procédera à l’examen de type prévu à l’annexe III de la directive UE «ATEX» et l’on suivra la procédure prévue à l’annexe VI de la directive UE «ATEX» ou celle qui est prévue à l’annexe VII de la directive UE «ATEX»,
   - 2. pour les autres appareils de ces catégories et de ces groupes, on procédera au contrôle interne de la production prévu à l’annexe VIII de la directive UE «ATEX», le dossier technique prévu à l’annexe VIII, numéro 2 de la directive UE «ATEX» devant être transmis à un organisme notifié qui confirmera immédiatement la réception de ces documents et qui les conservera;
 - c. Pour la catégorie d’appareils 3 du groupe d’appareils II, on procédera au contrôle interne de la production prévu à l’annexe VIII de la directive UE «ATEX».
 
@@ -185,7 +209,7 @@ Le fabricant doit établir une attestation écrite de conformité au lieu de la 
 
 - a. une déclaration selon laquelle les composants sont conformes aux prescriptions de la présente ordonnance;
 - b. une description des caractéristiques des composants;
-- c. les conditions d’incorporation dans un appareil ou un système de protection qui contribuent au respect des exigences essentielles de l’annexe II de la directive UE «ATEX»[^12] s’appliquant pour les appareils ou systèmes de protection achevés en ce qui concerne la santé et la sécurité.
+- c. les conditions d’incorporation dans un appareil ou un système de protection qui contribuent au respect des exigences essentielles de l’annexe II de la directive UE «ATEX»[^24] s’appliquant pour les appareils ou systèmes de protection achevés en ce qui concerne la santé et la sécurité.
 
 ###### Art. 14 Laboratoires d’essais et organismes d’attestation de conformité
 
@@ -193,7 +217,7 @@ Le fabricant doit établir une attestation écrite de conformité au lieu de la 
 
 Les laboratoires d’essais et les organismes d’attestation de conformité qui émettent des rapports ou des attestations selon les procédures visées aux art. 12 et 13 doivent:
 
-- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^13];
+- a. être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^25];
 - b. être reconnus en Suisse en vertu d’accords internationaux, ou
 - c. être habilités à un autre titre par le droit suisse.
 
@@ -222,18 +246,22 @@ Les produits qui ne répondent pas aux exigences requises pour la mise sur le ma
 
 ###### Art. 17 Surveillance du marché par l’organe de contrôle
 
-<sup>1</sup> Les organes d’exécution s’assurent que les produits mis à disposition sur le marché répondent aux prescriptions de la présente ordonnance. A cet effet, ils procèdent par sondages et examinent les indices qui permettent raisonnablement de penser qu’un produit ne correspond pas aux prescriptions.
+<sup>1</sup> Les organes d’exécution s’assurent que les produits mis à disposition sur le marché répondent aux prescriptions de la présente ordonnance. À cet effet, ils procèdent par sondages et examinent les indices qui permettent raisonnablement de penser qu’un produit ne correspond pas aux prescriptions.
 
 <sup>2</sup>
 
 Les organes d’exécution sont:
 
 - a. l’organe de contrôle selon l’art. 21 LIE pour les produits à allumage électrique ainsi que pour les installations électriques placées dans des zones à l’atmosphère explosible;
-- b. les organes au sens de l’art. 20 de l’ordonnance du 19 mai 2010 sur la sécurité des produits (OSPro)[^14].
+- b. les organes au sens de l’art. 20 de l’ordonnance du 19 mai 2010 sur la sécurité des produits (OSPro)[^26].
 
-<sup>3</sup> Les organes d’exécution peuvent demander à l’Administration des douanes de leur fournir, pendant un temps déterminé, des renseignements sur les importations de produits clairement désignés.
+<sup>3</sup> Les organes d’exécution peuvent demander à l’Office fédéral de la douane et de la sécurité des frontières[^27] de leur fournir, pendant un temps déterminé, des renseignements sur les importations de produits clairement désignés.
 
 <sup>4</sup> Les opérateurs économiques sont tenus de mettre à disposition des organes d’exécution, dans les délais prescrits par ces derniers, toutes les informations nécessaires à l’exécution de la surveillance du marché. Ils doivent notamment désigner sur demande les opérateurs économiques auxquels ils ont acheté ou remis un produit.
+
+<sup>5</sup> Les opérateurs économiques ont l’obligation de coopérer avec les organes d’exécution dans la mise en œuvre de mesures destinées à éliminer ou à réduire les risques présentés par les produits que ces opérateurs ont mis à disposition sur le marché. Cette obligation incombe également au mandataire pour les produits relevant de son mandat.[^28]
+
+<sup>6</sup> Sur demande d’un organe d’exécution, les prestataires de services de la société de l’information ont l’obligation de coopérer avec lui dans la mise en œuvre de mesures destinées à éliminer ou à réduire les risques présentés par les produits qui ont ou ont été proposés à la vente en ligne par l’intermédiaire de leurs services.[^29]
 
 ###### Art. 18 Suivi du marché par les opérateurs économiques
 
@@ -242,6 +270,8 @@ Les organes d’exécution sont:
 <sup>2</sup> Ils procèdent le cas échéant par sondages, examinent les indices qui permettent raisonnablement de penser qu’un produit ne correspond pas aux prescriptions et documentent leurs démarches à l’intention des organes d’exécution et des autres opérateurs économiques.
 
 <sup>3</sup> Lorsqu’ils constatent qu’un produit ne répond aux prescriptions, ils prennent les mesures qui s’imposent et informent sans tarder les organes d’exécution des défauts constatés et des mesures prises, pour autant que les risques l’exigent.
+
+<sup>4</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le prestataire de services d’exécution des commandes informe sans tarder l’organe d’exécution des défauts constatés et des mesures prises, pour autant que les risques l’exigent.[^30]
 
 ###### Art. 19 Compétences des organes d’exécution
 
@@ -266,9 +296,21 @@ Dans le cadre de la surveillance du marché, les organes d’exécution sont hab
 
 <sup>4</sup> Les frais occasionnés par les essais visés à l’al. 1, let. c, sont mis à la charge de l’opérateur économique si les documents ne sont pas remis dans le délai imparti, s’ils sont incomplets ou encore si l’essai révèle que le produit n’est pas conforme aux exigences requises.
 
+<sup>5</sup> Lorsqu’il n’existe pas d’autre moyen d’éliminer un risque grave, l’organe d’exécution est en outre habilité à ordonner à l’opérateur économique ou au prestataire de services de la société de l’information de retirer le contenu d’une interface en ligne qui mentionne le produit concerné.[^31]
+
 ###### Art. 20 Mesures
 
 <sup>1</sup> Si le contrôle ou l’essai révèle une violation des dispositions de la présente ordonnance, les organes d’exécution prennent des mesures conformément à l’art. 10, al. 2 à 5, LSPro.
+
+<sup>1bis</sup>
+
+Les organes d’exécution peuvent informer la population de la non-conformité technique d’un produit, notamment lorsqu’il n’est pas possible d’identifier tous les opérateurs économiques ou que ceux-ci sont trop nombreux. Ils peuvent publier en particulier les informations suivantes:
+
+- a. les informations permettant son identification, notamment le fabricant, la marque et le type;
+- b. l’usage auquel le produit est destiné;
+- c. des photographies du produit et de son emballage;
+- d. la date de la décision de non-conformité;
+- e. les mesures prises.[^32]
 
 <sup>2</sup>
 
@@ -278,6 +320,8 @@ Conformément aux dispositions du règlement des émoluments applicable, les org
 - b. pour les décisions prises dans le cadre du contrôle des produits destinés à être utilisés en atmosphères explosibles.
 
 <sup>3</sup> Les organes d’exécution sont compétents pour accorder l’entraide administrative internationale dans les limites de l’art. 22 LETC.
+
+<sup>4</sup> Ils peuvent participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 1<sup>bis</sup>.[^33]
 
 ###### Art. 21 Coordination
 
@@ -293,7 +337,7 @@ Les recours contre les décisions des organes d’exécution visés à l’art. 
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles[^15] est abrogée.
+L’ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles[^34] est abrogée.
 
 ###### Art. 24 Disposition transitoire
 
@@ -309,9 +353,9 @@ Annexe
 
 (art. 2)
 
-# Equivalences terminologiques
+# Équivalences terminologiques
 
-Pour interpréter correctement la directive UE «ATEX»[^16], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement la directive UE «ATEX»[^35], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 - a. Termes allemands
 
@@ -329,7 +373,7 @@ Pour interpréter correctement la directive UE «ATEX»[^16], à laquelle renvoi
 
 | UE | Suisse |
 |---|---|
-| Etat membre | Suisse |
+| État membre | Suisse |
 | national | suisse |
 | déclaration UE de conformité | déclaration de conformité |
 | attestation d’examen UE de type | attestation d’examen de type |
@@ -355,15 +399,34 @@ Pour interpréter correctement la directive UE «ATEX»[^16], à laquelle renvoi
 [^2]: RS 930.11
 [^3]: RS 946.51
 [^4]: Directive du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des États membres concernant les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles (refonte), version du JO L 96 du 29.03.2014, p. 309.
-[^5]: Voir note de bas de page concernant l’art. 1, al. 1.
-[^6]: Voir note de bas de page concernant l’art. 1, al. 1.
-[^7]: Voir note de bas de page concernant l’art. 1, al. 1.
-[^8]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
-[^9]: Voir note de bas de page concernant l’art. 1, al. 1.
-[^10]: Voir note de bas de page concernant l’art. 1, al. 1.
-[^11]: Erratum du 14 fév. 2017, ne concerne que le texte italien (RO 2017 559).
-[^12]: Voir note de bas de page concernant l’art. 1, al. 1.
-[^13]: RS 946.512
-[^14]: RS 930.111
-[^15]: [RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509 annexe ch. 4]
-[^16]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^5]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^6]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^7]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^8]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^9]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^10]: RS 783.0
+[^11]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^13]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^14]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^15]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^16]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^17]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^18]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^19]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^20]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^21]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^22]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^23]: Erratum du 14 fév. 2017, ne concerne que le texte italien (RO 2017 559).
+[^24]: Voir note de bas de page concernant l’art. 1, al. 1.
+[^25]: RS 946.512
+[^26]: RS 930.111
+[^27]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^28]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^29]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^30]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^31]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^32]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^33]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 823).
+[^34]: [RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509 annexe ch. 4]
+[^35]: Voir note de bas de page concernant l’art. 1, al. 1.
