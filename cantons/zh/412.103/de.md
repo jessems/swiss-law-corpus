@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/412.103-109.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/412.103-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -77,7 +77,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>1</sup> Therapien im Sinne von § 34 Abs. 3 VSG[^4] sind die logopädische Therapie, die psychomotorische Therapie und die Psychotherapie.
 
-<sup>2</sup> Als Therapien gelten auch die audiopädagogischen Angebote.
+<sup>2</sup> Als Therapien gelten auch Beratungs- und Unterstützungsangebote durch Förderlehrpersonen gemäss § 29 Abs. 1 lit. b in den Bereichen Hör-, Seh-, Hörseh- und Körperbeeinträchtigung.[^10]
 
 ###### § 10 Zusammenarbeit mit den Lehrpersonen
 
@@ -98,9 +98,9 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>2</sup> Eine Therapieeinheit dauert 45 Minuten.
 
-## C. Unterricht in Deutsch als Zweitsprache[^10]
+## C. Unterricht in Deutsch als Zweitsprache[^11]
 
-###### § 12[^10] Allgemeines – a. Gegenstand
+###### § 12[^11] Allgemeines – a. Gegenstand
 
 <sup>1</sup> Deutsch als Zweitsprache (DaZ) wird fremdsprachigen Schülerinnen und Schülern vermittelt, die nicht über die notwendigen Deutschkompetenzen für den Unterricht in der Regelklasse verfügen.
 
@@ -108,11 +108,11 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 ###### § 13 b. Form
 
-<sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss §§ 16 und 16 a.[^11]
+<sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss §§ 16 und 16 a.[^12]
 
 <sup>2</sup> Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe Deutschkompetenzen verfügen.
 
-###### § 14[^10] c. Umfang
+###### § 14[^11] c. Umfang
 
 <sup>1</sup> Für eine Schülerin oder einen Schüler mit Anspruch auf DaZ-Unterricht beträgt die Unterrichtszeit in DaZ mindestens
 
@@ -128,7 +128,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Die Schulleitung teilt, ausgehend von der durch die Schulpflege festgelegten Gesamtzahl, die Lektionen den Klassen und Gruppen zu. Sie bestimmt die Grösse der Gruppen und die Anzahl Wochenlektionen, die eine Schülerin oder ein Schüler erhält, wobei die in Abs. 1 festgelegte Unterrichtszeit nicht unterschritten werden darf.
 
-###### § 15[^10] Aufnahmeunterricht
+###### § 15[^11] Aufnahmeunterricht
 
 <sup>1</sup> Der DaZ-Unterricht wird auf der Kindergartenstufe in der Regel in den Kindergartenbetrieb integriert.
 
@@ -136,7 +136,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Der Anfangsunterricht dauert längstens ein Jahr.
 
-###### § 16[^10] Aufnahmeklassen
+###### § 16[^11] Aufnahmeklassen
 
 <sup>1</sup> Die Gemeinden können in der 2.–6. Klasse der Primarstufe und auf der Sekundarstufe Aufnahmeklassen gemäss § 34 Abs. 1 und 5 VSG führen.
 
@@ -151,7 +151,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 - a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
 - b. eine angemessene Schulung gleichwohl gewährleistet ist.
 
-###### § 16a[^12] Aufnahmeklassen Asyl
+###### § 16a[^13] Aufnahmeklassen Asyl
 
 <sup>1</sup> Die Gemeinden können für alle Stufen Aufnahmeklassen führen, in denen ausschliesslich Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende beschult werden (Aufnahmeklassen Asyl). Die Schulpflege ordnet die Aufnahmeklassen Asyl in der Regel einer Schule zu.
 
@@ -188,40 +188,61 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 ## E. Sonderschulung
 
-###### § 20 Arten
+###### § 20[^10] Bewilligung
 
-Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als Einzelunterricht statt.
+<sup>1</sup> Öffentliche und private Einrichtungen, die Sonderschulung gemäss § 36 Abs. 1 lit. a–c VSG[^4] anbieten, benötigen eine Bewilligung des Volksschulamtes.
 
-###### § 21 Bewilligung
+<sup>2</sup> Diese wird der Trägerschaft erteilt, wenn
 
-<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung des Volksschulamts.[^8]
+- a. die Sonderschule Leistungen gemäss § 21 anbietet und diese für die kantonale Versorgung notwendig sind,
+- b. die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
+- c. das an der Sonderschule tätige Personal über die zur Erfüllung ihrer Aufgaben notwendige Ausbildung gemäss §§ 29–29 c verfügt,
+- d. die Räumlichkeiten samt Nebeneinrichtungen den Anforderungen gemäss Anhang 1 der Verordnung über die Finanzierung der Sonderschulung vom 6. Oktober 2021[^14] entsprechen,
+- e. die Trennung zwischen operativer und strategischer Leitung personell und organisatorisch gewährleistet ist.
 
-<sup>2</sup> Diese wird erteilt, wenn
+<sup>3</sup> Im Übrigen finden §§ 69–71 der Volksschulverordnung vom 28. Juni 2006[^15] Anwendung.
 
-- a. [^8] die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
-- b. das an der Sonderschule tätige Personal über die zur Erfüllung ihrer Aufgaben notwendige Ausbildung verfügt,
-- c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
-- d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
+###### § 21[^10] Leistungsangebot der Sonderschulen
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^13] Anwendung.
+<sup>1</sup> Das Leistungsangebot der Sonderschulen umfasst Schultypen für
 
-###### § 21a[^14] Versorgungsplanung
+- a. Beeinträchtigungen in den Bereichen Verhalten, Lernen oder Sprache (Sonderschultyp A),
+- b. Körper-, Sinnes- oder Mehrfachbeeinträchtigungen ohne kognitive Beeinträchtigung (Sonderschultyp B1) und mit kognitiver Beeinträchtigung (Sonderschultyp B2),
+- c. kognitive Beeinträchtigungen (Sonderschultyp C).
+
+<sup>2</sup> Jede Sonderschule ordnet ihr Angebot im Rahmenkonzept einem Schultyp gemäss Abs. 1 zu. Das Volksschulamt kann Ausnahmen bewilligen, wenn dies für die kantonale Versorgung notwendig ist.
+
+<sup>3</sup> In den Sonderschulen der Typen A und B1 ist der Unterricht nach dem Lehrplan gemäss § 21 VSG verbindlich.
+
+<sup>4</sup> In den Sonderschulen der Typen B2 und C orientiert sich der Unterricht an den Kompetenzen und Fachbereichen des Lehrplans gemäss § 21 VSG.
+
+###### § 21a[^16] Versorgungsplanung
 
 <sup>1</sup> Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen Bedarf und die Entwicklung der Gesamtschülerzahl.
 
 <sup>2</sup> Es teilt die gemäss Versorgungsplan notwendigen Plätze den bewilligten Sonderschulen zu.
 
-###### § 22[^15] Integrierte Sonderschulung
+<sup>3</sup> Jede Sonderschule ist verpflichtet, Schülerinnen und Schüler im Rahmen ihres Schultyps gemäss § 21 Abs. 1 aus der zugewiesenen Versorgungsregion aufzunehmen, sofern die Platzzahl dies erlaubt und sie eine angemessene Schulung sicherstellen kann.[^17]
 
-<sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
+<sup>4</sup> Schülerinnen und Schüler aus anderen Versorgungsregionen oder aus anderen Kantonen können berücksichtigt werden, sofern die Belegung dies erlaubt.[^17]
 
-<sup>2</sup> Die Schülerinnen und Schüler werden administrativ einer Sonder- oder Regelschule zugeteilt. Im zweiten Fall erfolgt die Zuteilung an jene Schule, welche die betroffene Schülerin oder der betroffene Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen würde.
+###### § 22[^10] Integrierte Sonderschulung
 
-<sup>3</sup> Die nach Abs. 2 zuständige Schule trägt die Verantwortung für die Durchführung der Sonderschulung und sorgt insbesondere für die erforderliche Tagesstruktur.
+<sup>1</sup> Die Schülerinnen und Schüler werden administrativ einer Sonder- oder Regelschule zugeteilt. Im zweiten Fall erfolgt die Zuteilung an jene Schule, welche die betroffene Schülerin oder der betroffene Schüler bisher besuchte oder ohne Sonderschulbedürftigkeit besuchen würde.
 
-<sup>4</sup> Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen. Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in Zusammenarbeit mit der Regelschule.
+<sup>2</sup> Die nach Abs. 1 zuständige Schule trägt die Verantwortung für eine angemessene Schulung und Tagesstruktur. Sie legt die Einzelheiten schriftlich fest.
 
-<sup>5</sup> Das Volksschulamt regelt die Einzelheiten.[^8]
+<sup>3</sup> Eine schulische Heilpädagogin oder ein schulischer Heilpädagoge mit einer Ausbildung gemäss § 29 Abs. 1 trägt die Verantwortung für die interdisziplinäre Förderplanung.
+
+<sup>4</sup> Ist eine Regelschule für die integrierte Sonderschulung verantwortlich, entscheidet sie über die sonderpädagogischen Massnahmen. Sie nimmt Beratung und Unterstützung einer Sonderschule in Anspruch, falls sie nicht über das zusätzlich notwendige Fachwissen verfügt.
+
+<sup>5</sup> Ist eine Sonderschule für die integrierte Sonderschulung verantwortlich, entscheidet sie in Zusammenarbeit mit der Regelschule über die sonderpädagogischen Massnahmen.
+
+<sup>6</sup> Das Volksschulamt regelt die Einzelheiten.[^8]
+
+###### § 22a[^17] Teilintegrierte Sonderschulung
+
+Sonderschulung kann auch teilintegriert angeboten werden. Die Verantwortung trägt die Sonderschule.
 
 ###### § 23 Einzelunterricht
 
@@ -237,7 +258,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.[^8]
 
-###### § 25 Abklärung
+###### § 25[^10] Abklärung
 
 <sup>1</sup> Eine schulpsychologische Abklärung wird durchgeführt, wenn:
 
@@ -249,11 +270,11 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>3</sup> Er veranlasst eine Abklärung durch Fachleute, wenn besondere, vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
 
-<sup>4</sup> Der schulpsychologische Dienst verfasst einen Bericht mit einer Empfehlung über Art und Umfang einer allfälligen Massnahme.[^1]
+<sup>4</sup> Er verfasst einen Bericht und gibt bei Bedarf eine Empfehlung für eine sonderpädagogische Massnahme ab. Separative Massnahmen müssen besonders begründet werden.
 
-<sup>5</sup> Steht eine stationäre Massnahme zur Diskussion, sind in der Regel die Organe der Jugendfürsorge einzubeziehen.
+<sup>5</sup> Abklärungen zur Prüfung der Zuweisung zu einer Sonderschulung erfolgen mit dem standardisierten Abklärungsverfahren (SAV) nach Art. 6 Abs. 3 der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik vom 25. Oktober 2007[^18].
 
-<sup>6</sup> Das Volksschulamt bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.[^8]
+<sup>6</sup> Das Volksschulamt kann Fachleute für die Abklärungen gemäss Abs. 3 bezeichnen.
 
 ###### § 26 Entscheidung
 
@@ -273,7 +294,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^15]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^19]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -281,29 +302,64 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 # 4. Abschnitt: Ausbildungsanforderungen
 
-###### § 29[^1] Ausbildung
+###### § 29[^10] Ausbildung
 
-<sup>1</sup> Lehrpersonen an Einschulungs- und Kleinklassen, Förderlehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik.
+<sup>1</sup> Ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik benötigen
 
-<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder Aufnahmeklassen Asyl unterrichten, benötigen[^11]
+- a. Lehrpersonen mit Klassenverantwortung an Einschulungs- und Kleinklassen,
+- b. Förderlehrpersonen,
+- c. Lehrpersonen mit Klassenverantwortung in Sonderschulen und
+- d. verantwortliche Lehrpersonen in der integrierten Sonderschulung.
 
-- a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
-- b. [^10] einen Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
+<sup>2</sup> Lehrpersonen mit einem von der EDK anerkannten Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik können auf allen Schulstufen alle Fachbereiche unterrichten.
 
-<sup>3</sup> Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
+<sup>3</sup> Lehrpersonen ohne Klassenverantwortung in Sonderschulen verfügen über ein von der EDK anerkanntes Lehrdiplom oder ein Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik.
 
-<sup>4</sup> Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
+<sup>4</sup> Das Volksschulamt kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination mit Berufserfahrung als genügende Ausbildung anerkennen.
 
-<sup>5</sup> Das Volksschulamt kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination mit Berufserfahrung als genügende Ausbildung anerkennen.
+<sup>5</sup> Das Volksschulamt kann im Einzelfall einer Person die Zulassung zu einer Unterrichtstätigkeit in einem Teilbereich erteilen, sofern sie die für diese Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung kann mit Auflagen und Bedingungen verbunden werden.
 
-<sup>6</sup> Das Volksschulamt kann im Einzelfall einer Person die Zulassung zu einer Unterrichtstätigkeit in einem Teilbereich erteilen, sofern sie die für diese Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung kann mit Auflagen und Bedingungen verbunden werden.
-
-<sup>7</sup> Das Volksschulamt kann einer Person eine befristete Zulassung zu einer Unterrichtstätigkeit erteilen, sofern folgende Voraussetzungen erfüllt sind:
+<sup>6</sup> Das Volksschulamt kann einer Person eine befristete Zulassung zu einer Unterrichtstätigkeit erteilen, sofern folgende Voraussetzungen erfüllt sind:
 
 - a. abgeschlossene Grundausbildung und
 - b. Anmeldung zur notwendigen Zusatzausbildung oder deren Absolvierung.
 
-<sup>8</sup> Die befristete Zulassung gemäss Abs. 7 darf die Dauer bis zum ordentlichen Abschluss der Zusatzausbildung nicht überschreiten. In begründeten Fällen kann die Frist verlängert werden.
+<sup>7</sup> Die befristete Zulassung gemäss Abs. 6 darf längstens bis zum ordentlichen Abschluss der Zusatzausbildung dauern. In begründeten Fällen kann die Frist verlängert werden.
+
+###### § 29a[^17] DaZ-Lehrpersonen
+
+Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder an Aufnahmeklassen Asyl unterrichten, benötigen
+
+- a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
+- b. den Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
+
+###### § 29b[^17] Übrige Lehr- und Fachpersonen
+
+Die übrigen in der Sonderpädagogik tätigen Lehr- und Fachpersonen verfügen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Staatssekretariat für Bildung, Forschung und Innovation anerkannte Ausbildung.
+
+###### § 29c[^17] Schulleitungen in Sonderschulen
+
+<sup>1</sup> Die Schulleiterinnen und Schulleiter in Sonderschulen verfügen bei der Anstellung über einen der folgenden Ausbildungsabschlüsse:
+
+- a. von der EDK anerkanntes Lehrdiplom als Regel- oder Fachlehrperson (Kindergarten, Primarstufe, Sekundarstufe I, Maturitätsschulen),
+- b. von der EDK anerkanntes Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik,
+- c. von der EDK anerkanntes Diplom im pädagogisch-therapeutischen Bereich,
+- d. Diplom als Sozialpädagogin bzw. Sozialpädagoge FH oder Fachhochschuldiplom in Sozialer Arbeit,
+- e. Universitätsabschluss in Sozialer Arbeit oder klinischer Heilpädagogik (mindestens 60 Kreditpunkte bzw. grosses oder mittleres Nebenfach) oder Hochschulabschluss in Erziehungswissenschaft oder Psychologie (mindestens 60 Kreditpunkte bzw. grosses oder mittleres Nebenfach),
+- f. vom Volksschulamt als gleichwertig anerkannter Abschluss.
+
+<sup>2</sup> Die Schulleitungen verfügen über ausreichendes Fachwissen in Personal- und Betriebsführung, das mindestens im Rahmen einer abgeschlossenen Führungsausbildung oder Weiterbildung im Umfang eines Certificate of Advanced Studies (CAS) erworben wurde. Fehlt eine solche, muss sie während des ersten Anstellungsjahres begonnen und spätestens drei Jahre nach Anstellungsbeginn abgeschlossen werden.
+
+<sup>3</sup> Die Trägerschaft der Sonderschule ist dafür verantwortlich, dass die Schulleiterinnen und Schulleiter die Ausbildungsanforderungen erfüllen.
+
+###### § 29d[^17] Prüf- und Meldepflichten
+
+<sup>1</sup> Die Sonderschulen überprüfen vor der Anstellung aller Mitarbeitenden folgende Auszüge aus dem Strafregister:
+
+- a. aktueller Strafregisterauszug und Sonderprivatauszug bei volljährigen Mitarbeitenden,
+- b. aktueller Sonderprivatauszug bei minderjährigen Mitarbeitenden.
+
+<sup>2</sup> Die Sonderschulen überprüfen neue Lehr- und Leitungspersonen auf Einträge in der von der EDK geführten Liste über Lehrpersonen, denen im Rahmen eines kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde.
 
 # 5. Abschnitt: Schlussbestimmung
 
@@ -311,7 +367,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^16] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^20] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -327,10 +383,14 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^7]: LS 412.31. Heute: Lehrpersonalgesetz.
 [^8]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
 [^9]: Eingefügt durch RRB vom 29. Januar 2020 (OS 75, 242; ABl 2020-02-07). In Kraft seit 1. August 2020.
-[^10]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^11]: Fassung gemässs RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.^
-[^12]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
-[^13]: LS 412.101.
-[^14]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^15]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^16]: LS 412.100.2.
+[^10]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 567; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^11]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^12]: Fassung gemässs RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
+[^13]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
+[^14]: LS 412.106.
+[^15]: LS 412.101.
+[^16]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^17]: Eingefügt durch RRB vom 6. Oktober 2021 (OS 76, 567; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^18]: LS 410.32.
+[^19]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^20]: LS 412.100.2.
