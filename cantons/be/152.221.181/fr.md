@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/202040/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211453/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'instruction publique et
 de la culture * (Ordonnance d'organisation INC, OO INC)
-du 27.11.2002 (état au 01.01.2020)
+du 27.11.2002 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre
@@ -94,7 +94,7 @@ Art. 5
 Conférence de coordination francophone
 1
 La Conférence de coordination francophone est l’organe consultatif pour
-toutes les affaires qui concernent principalement la partie francophone du can ton. Elle est l’unité administrative francophone au sens de l’article 48, alinéa 2
+toutes les affaires qui concernent principalement la partie francophone du canton. Elle est l’unité administrative francophone au sens de l’article 48, alinéa 2
 de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
 minorité francophone du district bilingue de Bienne (loi sur le statut particulier,
 LStP)1). *
@@ -121,13 +121,10 @@ RSB 102.1
 
 Il ou elle règle les détails de l’organisation et de la gestion de la Direction, en
 particulier *
-a*
+a * le comité directeur,
 b
-c*
-
-le comité directeur,
 la Conférence de coordination francophone,
-la subdivision du Secrétariat général et des offices en états-majors, en
+c * la subdivision du Secrétariat général et des offices en états-majors, en
 sections et en autres unités administratives,
 d
 les tâches et les compétences des organes consultatifs,
@@ -189,34 +186,27 @@ Art. 9
 Secrétariat général (SG INC) *
 1
 Le Secrétariat général
-a*
-b*
-c
-
-d
-e
-f*
-
-g*
-h
-
-conseille et seconde le directeur ou la directrice dans l'exécution de ses
+a * conseille et seconde le directeur ou la directrice dans l'exécution de ses
 tâches et veille, avec les offices compétents, à traiter tous les problèmes
 de fond que pose la politique de la formation et de la culture;
-examine toutes les propositions et tous les projets soumis au directeur ou
+b * examine toutes les propositions et tous les projets soumis au directeur ou
 à la directrice par les offices;.
+c
 coordonne l'activité des offices, leur assigne les dossiers, désigne l'office
 responsable des travaux intéressant plusieurs offices et traite les dossiers
 qui ne relèvent de la compétence d'aucun d'entre eux ou d'aucune autre
 unité administrative;
+d
 surveille la préparation des affaires parlementaires et pourvoit à leur exécution;
+e
 assure la liaison avec le Conseil-exécutif, la Chancellerie d'Etat et les Directions et s'occupe de l'établissement des corapports en collaboration
 avec les offices;
-fournit, en collaboration avec les autres unités administratives compétentes pour l'ensemble du canton, un soutien dans les domaines de la
+f * fournit, en collaboration avec les autres unités administratives compétentes pour l'ensemble du canton, un soutien dans les domaines de la
 communication, de l'égalité, des finances et du controlling, de la gestion
 des ressources humaines, de la planification et de la coordination des
 constructions, de la coordination intercantonale ainsi que dans les questions générales de planification et d'organisation de la Direction de l'instruction publique et de la culture;
-...
+g * ...
+h
 assure le conseil juridique de la Direction et des offices qui ne disposent
 pas de leur propre service juridique;
 
@@ -254,9 +244,7 @@ Art. 10
 Office de l’école obligatoire et du conseil (OECO) *
 1
 L’Office de l’école obligatoire et du conseil *
-a*
-
-est responsable de l'exécution des tâches attribuées à la Direction de
+a * est responsable de l'exécution des tâches attribuées à la Direction de
 l'instruction publique et de la culture dans les domaines du jardin d'enfants et de l'école obligatoire;
 b
 assure la surveillance des jardins d'enfants et des établissements de la
@@ -268,8 +256,7 @@ d * est responsable de l'exécution des tâches attribuées à la Direction de
 l'instruction publique et de la culture dans le domaine de l'encouragement
 des écoles de musique;
 e * dirige les services psychologiques pour enfants,
-f* …
-g * assure la gestion de l’école pour enfants hospitalisés de l’Hôpital de l’Ile.
+f–g * …
 2
 Il administre la convention de prestations conclue avec l’Ecole cantonale de
 langue française et assure le controlling. *
@@ -287,9 +274,7 @@ Office des écoles moyennes et de la formation professionnelle
 (OMP) *
 1
 L'Office des écoles moyennes et de la formation professionnelle *
-a*
-
-est responsable de l’exécution des tâches attribuées à la Direction de
+a * est responsable de l’exécution des tâches attribuées à la Direction de
 l’instruction publique et de la culture dans le domaine de la formation en
 école moyenne, de la formation professionnelle initiale, de la formation
 professionnelle supérieure, de la formation continue et de l’orientation
@@ -318,9 +303,7 @@ Art. 12
 Office de l'enseignement supérieur (OENS)
 1
 L'Office de l'enseignement supérieur
-a*
-
-est responsable de l’exécution des tâches attribuées à la Direction de
+a * est responsable de l’exécution des tâches attribuées à la Direction de
 l’instruction publique et de la culture dans le domaine de l'enseignement
 supérieur;
 
@@ -328,9 +311,7 @@ supérieur;
 
 152.221.181
 
-b*
-
-exerce la surveillance de l’Université, des hautes écoles spécialisées et
+b * exerce la surveillance de l’Université, des hautes écoles spécialisées et
 des hautes écoles pédagogiques;
 c * conseille et informe les membres des hautes écoles;
 d–e *
@@ -345,9 +326,7 @@ Art. 13 *
 Office de la culture (OC)
 1
 L'Office de la culture
-a*
-
-est responsable de l’exécution des tâches attribuées à la Direction de
+a * est responsable de l’exécution des tâches attribuées à la Direction de
 l’instruction publique et de la culture dans le domaine de la culture;
 b
 soutient les institutions culturelles et développe les activités culturelles
@@ -367,38 +346,34 @@ Art. 15
 Office des services centralisés (OSC INC) *
 1
 L'Office des services centralisés
-a*
-b*
-
-est responsable de l'exécution des tâches attribuées à la Direction de
+a * est responsable de l'exécution des tâches attribuées à la Direction de
 l'instruction publique et de la culture dans le domaine des subsides de formation;
-est responsable du traitement des salaires versés au corps enseignant
+b * est responsable du traitement des salaires versés au corps enseignant
 des communes ainsi qu'au corps enseignant et au personnel des écoles
 moyennes et des écoles et institutions de la formation professionnelle,
 pour autant que cette tâche ne soit pas déléguée à un autre office ou à
 une autre unité administrative;
 
 152.221.181
-c
-d
-e
-f
-g*
-h*
 
 8
 
+c
+
 est responsable des autres prestations intéressant le personnel, pour autant que cette tâche ne soit pas déléguée à un autre office ou à une autre
 unité administrative;
+d
 est responsable de la répartition des charges pour les traitements du
 corps enseignant;
+e
 gère les finances et la comptabilité des offices et du Secrétariat général,
 pour autant que cette tâche ne soit pas déléguée à un autre office ou à
 une autre unité administrative;
+f
 coordonne la clôture des comptes annuelle de la Direction et veille à l'établissement correct de la comptabilité;
-est responsable de l'infrastructure et de la logistique, pour autant que
+g * est responsable de l'infrastructure et de la logistique, pour autant que
 cette tâche ne soit pas déléguée à un autre office ou à une autre unité administrative;
-fournit des prestations informatiques aux écoles de la scolarité obligatoire.
+h * fournit des prestations informatiques aux écoles de la scolarité obligatoire.
 
 5 Personnel
 Art. 16
@@ -532,9 +507,9 @@ Abrogée par O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
 3)
 Abrogée, actuellement O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
 4)
-Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orienta tion professionnelle (OFOP), RSB 435.111
+Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP), RSB 435.111
 5)
-Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orienta tion professionnelle (OFOP), RSB 435.111
+Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP), RSB 435.111
 6)
 n'est plus valable (jusqu' au 31. 12. 2005)
 7)
@@ -649,7 +624,7 @@ Entrée en vigueur
 01.06.2011
 01.06.2011
 01.06.2011
-31.07.2015
+01.06.2011
 
 Elément
 
@@ -739,7 +714,7 @@ modifié
 modifié
 modifié
 modifié
-abrogé
+modifié
 
 03-5
 03-88
@@ -811,7 +786,7 @@ Décision
 23.10.2019
 
 Entrée en vigueur
-01.06.2011
+31.07.2015
 01.06.2011
 01.06.2011
 01.06.2011
@@ -929,7 +904,7 @@ Art. 9 al. 1, r
 Art. 9 al. 1, s
 Art. 9 al. 1, t
 
-modifié
+abrogé
 modifié
 abrogé
 abrogé
@@ -1039,6 +1014,7 @@ Décision
 23.10.2019
 23.10.2019
 23.10.2019
+10.11.2021
 
 14
 Entrée en vigueur
@@ -1060,6 +1036,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
 
 Elément
 
@@ -1085,6 +1062,7 @@ Art. 15 al. 1, a
 Art. 15 al. 1, g
 Art. 15 al. 1, h
 Annexe 1
+Art. 10 al. 1, g
 
 titre modifié
 modifié
@@ -1104,6 +1082,7 @@ modifié
 modifié
 introduit
 Contenu modifié
+abrogé
 
 19-056
 19-056
@@ -1123,6 +1102,7 @@ Contenu modifié
 19-056
 19-056
 19-056
+21-112
 
 15
 
@@ -1378,6 +1358,7 @@ Art. 10 al. 1, d
 Art. 10 al. 1, e
 Art. 10 al. 1, f
 Art. 10 al. 1, g
+Art. 10 al. 1, g
 Art. 10 al. 2
 Art. 10 al. 2
 Art. 10 al. 3
@@ -1398,7 +1379,6 @@ Art. 11 al. 3
 Art. 12 al. 1, a
 Art. 12 al. 1, a
 Art. 12 al. 1, b
-Art. 12 al. 1, c
 
 25.05.2011
 30.06.2004
@@ -1423,6 +1403,7 @@ Art. 12 al. 1, c
 05.03.2008
 15.02.2017
 10.01.2013
+10.11.2021
 28.05.2008
 23.10.2019
 28.05.2008
@@ -1443,7 +1424,6 @@ Art. 12 al. 1, c
 05.03.2008
 23.10.2019
 05.03.2008
-23.10.2019
 
 Entrée en vigueur
 01.06.2011
@@ -1469,6 +1449,7 @@ Entrée en vigueur
 01.05.2008
 01.08.2017
 01.08.2013
+01.01.2022
 01.08.2008
 01.01.2020
 01.08.2008
@@ -1489,7 +1470,6 @@ Entrée en vigueur
 01.05.2008
 01.01.2020
 01.05.2008
-01.01.2020
 
 Modification
 
@@ -1518,6 +1498,7 @@ modifié
 modifié
 abrogé
 introduit
+abrogé
 modifié
 modifié
 introduit
@@ -1535,7 +1516,6 @@ abrogé
 modifié
 modifié
 abrogé
-modifié
 modifié
 modifié
 modifié
@@ -1563,6 +1543,7 @@ modifié
 08-32
 17-010
 13-9
+21-112
 08-63
 19-056
 08-63
@@ -1583,7 +1564,6 @@ modifié
 08-32
 19-056
 08-32
-19-056
 
 17
 
@@ -1593,6 +1573,7 @@ Elément
 
 Décision
 
+Art. 12 al. 1, c
 Art. 12 al. 1, d
 Art. 12 al. 1, e
 Art. 12 al. 2
@@ -1612,6 +1593,7 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+23.10.2019
 05.03.2008
 05.03.2008
 05.03.2008
@@ -1632,6 +1614,7 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.01.2020
 01.05.2008
 01.05.2008
 01.05.2008
@@ -1655,6 +1638,7 @@ Modification
 
 Référence ROB
 
+modifié
 abrogé
 abrogé
 modifié
@@ -1674,6 +1658,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+19-056
 08-32
 08-32
 08-32
