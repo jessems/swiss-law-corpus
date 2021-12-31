@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210623/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.12.2021)
+du 05.06.2012 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale 1) et vu
@@ -2480,8 +2480,7 @@ Bäriswil,
 Bolligen,
 4
 Bremgarten bei Bern,
-5
-Clavaleyres,
+5* …
 6
 Deisswil bei Münchenbuchsee,
 7
@@ -2882,6 +2881,7 @@ Entrée en vigueur
 08.03.2021
 08.03.2021
 07.04.2021
+20.10.2021
 
 01.01.2020
 01.01.2020
@@ -2908,6 +2908,7 @@ Entrée en vigueur
 01.12.2021
 01.12.2021
 01.07.2021
+01.01.2022
 
 Elément
 
@@ -2952,6 +2953,7 @@ Art. 136 al. 2
 Art. 155 al. 1
 Art. 156 al. 4
 Art. 58 al. 2, c
+Art. A1-1 al. 1, 5
 
 modifié
 titre modifié
@@ -3002,6 +3004,7 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 
 19-067
 19-067
@@ -3028,6 +3031,7 @@ modifié
 21-094
 21-094
 21-033
+21-088
 
 141.1
 
@@ -3288,6 +3292,7 @@ Référence ROB
 08.03.2021
 19.11.2018
 19.11.2018
+20.10.2021
 28.11.2018
 05.06.2012
 05.06.2012
@@ -3317,6 +3322,7 @@ Entrée en vigueur
 01.12.2021
 01.07.2019
 01.07.2019
+01.01.2022
 01.01.2019
 01.11.2013
 01.11.2013
@@ -3345,6 +3351,7 @@ Art. 155 al. 1
 Art. 156 al. 4
 Titre T1
 Art. T1-1
+Art. A1-1 al. 1, 5
 Art. A1-1 al. 1, 11
 Art. A1-1 al. 1, 25
 Art. A1-1 al. 1, 29
@@ -3386,6 +3393,7 @@ introduit
 abrogé
 abrogé
 abrogé
+abrogé
 introduit
 
 19-035
@@ -3411,6 +3419,7 @@ introduit
 21-094
 19-035
 19-035
+21-088
 18-100
 13-68
 13-68
