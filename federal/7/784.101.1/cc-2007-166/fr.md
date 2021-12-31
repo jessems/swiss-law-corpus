@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20210901-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les services de télécommunication
 
 (OST)
 
-du 9 mars 2007 (Etat le 1<sup>er</sup> septembre 2021)
+du 9 mars 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -487,11 +487,11 @@ Les fournisseurs du service téléphonique public doivent garantir l’acheminem
 
 <sup>3</sup> Les fournisseurs du service téléphonique public supportent les coûts d’investissement et d’exploitation engendrés par la mise à disposition du service de localisation.
 
-<sup>4</sup> ...[^55]
+<sup>4</sup> Les coûts récurrents engendrés par la fourniture du service doivent être indemnisés entre les fournisseurs du service téléphonique public au niveau du marché de gros en fonction du nombre d’appels d’urgence attendus par année.
 
 <sup>5</sup> Les centrales d’alarme supportent uniquement les coûts de l’utilisation du service de localisation.
 
-###### Art. 30[^56] Dispositions particulières sur les appels d’urgence
+###### Art. 30[^55] Dispositions particulières sur les appels d’urgence
 
 <sup>1</sup> Tant que, pour la transmission de la parole par le protocole Internet, l’acheminement et la localisation corrects des appels d’urgence ne sont pas techniquement réalisables pour tous les emplacements, ils ne doivent être assurés que pour les appels provenant de l’emplacement principal indiqué dans le contrat.
 
@@ -499,7 +499,7 @@ Les fournisseurs du service téléphonique public doivent garantir l’acheminem
 
 <sup>3</sup> Les appels d’urgence ne peuvent pas être interrompus par des services de télécommunication prioritaires dans le cadre des prestations de sécurité (art. 90, al. 2).
 
-###### Art. 31[^57] Modalités de mise à disposition des données d’annuaire
+###### Art. 31[^56] Modalités de mise à disposition des données d’annuaire
 
 <sup>1</sup> Les fournisseurs du service téléphonique public sont tenus de fournir aux ayants droit selon l’art. 21, al. 2, LTC aussi bien l’accès en ligne que le transfert en bloc des données d’annuaire minimales de leurs clients avec options de mises à jour au minimum quotidiennes.
 
@@ -511,11 +511,11 @@ Les fournisseurs du service téléphonique public doivent garantir l’acheminem
 
 <sup>1</sup>
 
-Les fournisseurs du service téléphonique public doivent assurer aux utilisateurs de ce service la capacité de communiquer entre eux (art. 21*a*, al. 1, LTC). À cet effet, ils doivent garantir l’interconnexion soit directement, soit indirectement. Ils doivent respecter les dispositions sur:[^58]
+Les fournisseurs du service téléphonique public doivent assurer aux utilisateurs de ce service la capacité de communiquer entre eux (art. 21*a*, al. 1, LTC). À cet effet, ils doivent garantir l’interconnexion soit directement, soit indirectement. Ils doivent respecter les dispositions sur:[^57]
 
 - a. la transparence de l’offre de base (art. 53, al. 1, 2 et 4);
 - b. l’indication des conditions techniques et commerciales à l’égard des fournisseurs demandant l’interconnexion (art. 61);
-- c.[^59] les interfaces (art. 55).
+- c.[^58] les interfaces (art. 55).
 
 <sup>2</sup> La procédure pour la résolution des litiges en matière d’interopérabilité est régie par analogie par les art. 70 à 74.
 
@@ -527,13 +527,13 @@ Les fournisseurs du service téléphonique public doivent assurer aux utilisateu
 
 <sup>2</sup> Les prix des communications facturés aux malentendants, aux malvoyants et aux personnes à mobilité réduite dans le cadre de ces services doivent être non discriminatoires par rapport aux autres tarifs.
 
-# Chapitre 4a Portabilité des numéros[^60]
+# Chapitre 4a Portabilité des numéros[^59]
 
-###### Art. 34[^61] Application
+###### Art. 34[^60] Application
 
-Les art. 34*a* à 34*e* s’appliquent à la portabilité des numéros du plan de numérotation E.164[^62], à l’exclusion des services de radiomessagerie.
+Les art. 34*a* à 34*e* s’appliquent à la portabilité des numéros du plan de numérotation E.164[^61], à l’exclusion des services de radiomessagerie.
 
-###### Art. 34a[^63] Portabilité des numéros entre fournisseurs de services <br>de télécommunication
+###### Art. 34a[^62] Portabilité des numéros entre fournisseurs de services <br>de télécommunication
 
 <sup>1</sup> Les fournisseurs de services de télécommunication doivent offrir à leurs clients la possibilité de garder leurs numéros lorsqu’ils changent de fournisseur à l’intérieur d’une même catégorie de services de télécommunication.
 
@@ -549,7 +549,7 @@ Sont considérées comme catégories:
 
 <sup>4</sup> L’OFCOM édicte les prescriptions techniques et administratives nécessaires.
 
-###### Art. 34b[^64] Coûts
+###### Art. 34b[^63] Coûts
 
 <sup>1</sup> Les fournisseurs de services de télécommunication obligés d’assurer la portabilité des numéros supportent les coûts liés aux mesures à prendre pour la réaliser.
 
@@ -557,15 +557,15 @@ Sont considérées comme catégories:
 
 <sup>3</sup> Les fournisseurs règlent dans leurs accords d’interconnexion la couverture des coûts qui sont liés à l’acheminement des communications à destination de numéros portés.
 
-###### Art. 34c[^65] Changement du lieu de raccordement
+###### Art. 34c[^64] Changement du lieu de raccordement
 
 Les fournisseurs de services de télécommunication peuvent offrir à leurs clients la possibilité de garder leur numéro lorsque ceux-ci changent de lieu de raccordement.
 
-###### Art. 34d[^66] Garantie de la transmission
+###### Art. 34d[^65] Garantie de la transmission
 
 Les fournisseurs de services de télécommunication offrant la portabilité des numéros doivent assurer la transmission du numéro selon l’art. 26*a*, al. 2.
 
-###### Art. 34e[^67] Accès aux informations
+###### Art. 34e[^66] Accès aux informations
 
 Les fournisseurs de services de télécommunication ayant l’obligation d’assurer la portabilité des numéros doivent donner aux autres fournisseurs l’accès aux informations qui permettent l’acheminement correct des communications vers les numéros portés.
 
@@ -575,7 +575,7 @@ Les fournisseurs de services de télécommunication ayant l’obligation d’ass
 
 <sup>5</sup> L’OFCOM édicte les prescriptions techniques sur les interfaces et la qualité des services.
 
-# Chapitre 4b[^68] <br>Libre choix du fournisseur des liaisons nationales et internationales
+# Chapitre 4b[^67] <br>Libre choix du fournisseur des liaisons nationales et internationales
 
 ###### Art. 34f
 
@@ -587,7 +587,7 @@ Les fournisseurs de services de télécommunication ayant l’obligation d’ass
 
 # Chapitre 5 Services à valeur ajoutée
 
-###### Art. 35[^69] Application
+###### Art. 35[^68] Application
 
 <sup>1</sup> Dans le présent chapitre, seuls les art. 39*a* et 39*b*, al. 2, s’appliquent aux services à valeur ajoutée qui sont fournis par l’intermédiaire de ressources d’adressage du plan de numérotation E.164 de type 0800 (numéros gratuits), 00800 (numéros gratuits internationaux) et 084x (numéros à coûts partagés).
 
@@ -597,17 +597,17 @@ Les fournisseurs de services de télécommunication ayant l’obligation d’ass
 
 <sup>1</sup> Les services à valeur ajoutée doivent pouvoir être clairement reconnaissables par les utilisateurs.
 
-<sup>2</sup> Les services à valeur ajoutée offerts par l’intermédiaire de ressources d’adressage du plan de numérotation E.164 ne peuvent être fournis que par les numéros attribués individuellement au sens des art. 24*b* à 24*i* ORAT[^70] et par les numéros courts au sens des art. 29 à 32 et 54 ORAT.[^71]
+<sup>2</sup> Les services à valeur ajoutée offerts par l’intermédiaire de ressources d’adressage du plan de numérotation E.164 ne peuvent être fournis que par les numéros attribués individuellement au sens des art. 24*b* à 24*i* ORAT[^69] et par les numéros courts au sens des art. 29 à 32 et 54 ORAT.[^70]
 
 <sup>3</sup> Les services à valeur ajoutée offerts par l’intermédiaire de services SMS ou MMS ne peuvent être fournis que par les numéros courts pour services SMS et MMS au sens des art. 15*a* à 15*f* ORAT.
 
-<sup>3bis</sup> Les titulaires de numéros au sens des al. 2 et 3 sont considérés comme fournisseurs de services à valeur ajoutée même lorsqu’ils ne les offrent pas eux-mêmes.[^72]
+<sup>3bis</sup> Les titulaires de numéros au sens des al. 2 et 3 sont considérés comme fournisseurs de services à valeur ajoutée même lorsqu’ils ne les offrent pas eux-mêmes.[^71]
 
 <sup>4</sup> Les services à valeur ajoutée qui ne sont fournis ni au moyen d’une ressource d’adressage du plan de numérotation E.164, ni par SMS ou MMS doivent être clairement et expressément désignés comme tels.
 
 <sup>5</sup> Les services à valeur ajoutée à caractère érotique ou pornographique doivent faire l’objet d’une catégorie à part, clairement identifiable par le client.
 
-###### Art. 37[^73] Obligation de siège ou d’établissement
+###### Art. 37[^72] Obligation de siège ou d’établissement
 
 Les fournisseurs de services à valeur ajoutée doivent avoir un siège ou un établissement en Suisse.
 
@@ -628,7 +628,7 @@ Aussi longtemps qu’ils peuvent contester la facture, les clients peuvent exige
 
 <sup>4</sup> Lorsqu’un client conteste la facture portant sur des services à valeur ajoutée, le fournisseur de services de télécommunication ne peut pas bloquer le raccordement ou résilier le contrat pour ce motif avant la résolution du litige. Cela vaut également lorsque le service à valeur ajoutée n’est pas fourni, mais seulement offert par le biais d’un service de télécommunication. Le fournisseur de services de télécommunication peut toutefois bloquer l’accès aux services à valeur ajoutée.
 
-###### Art. 39 Prix plafonds des services à valeur ajoutée en général[^74]
+###### Art. 39 Prix plafonds des services à valeur ajoutée en général[^73]
 
 <sup>1</sup> Ni les taxes de base ni les taxes fixes perçues pour les services à valeur ajoutée ne peuvent excéder 100 francs.
 
@@ -638,23 +638,23 @@ Aussi longtemps qu’ils peuvent contester la facture, les clients peuvent exige
 
 <sup>4</sup> La somme de toutes les taxes (taxe de base, taxes fixes et taxes calculées en fonction du temps d’utilisation du service) ne peut pas excéder 400 francs par communication ou par inscription.
 
-###### Art. 39a[^75] Prix plafonds des services à valeur ajoutée de type 084x, 0800 <br>et 00800[^76]
+###### Art. 39a[^74] Prix plafonds des services à valeur ajoutée de type 084x, 0800 <br>et 00800[^75]
 
-<sup>1</sup> Pour les communications vers des numéros de type 084x, les fournisseurs de services de télécommunication ne peuvent facturer à leurs clients qu’une taxe en fonction de la durée de l’appel s’élevant à 7,5 centimes au maximum par minute (TVA non comprise). La communication est facturée à la seconde près. Le montant final peut être arrondi aux 10 centimes supérieurs.[^77]
+<sup>1</sup> Pour les communications vers des numéros de type 084x, les fournisseurs de services de télécommunication ne peuvent facturer à leurs clients qu’une taxe en fonction de la durée de l’appel s’élevant à 7,5 centimes au maximum par minute (TVA non comprise). La communication est facturée à la seconde près. Le montant final peut être arrondi aux 10 centimes supérieurs.[^76]
 
 <sup>2</sup> Pour les communications vers des numéros de type 0800 et 00800, les fournisseurs de services de télécommunication ne peuvent facturer aucune taxe à leurs clients.
 
-###### Art. 39b[^78] Transparence des prix des services à valeur ajoutée
+###### Art. 39b[^77] Transparence des prix des services à valeur ajoutée
 
-<sup>1</sup> Pour les communications vers des numéros de type 084x et 090x et vers des numéros courts au sens des art. 29 à 32 et 54 ORAT[^79], les fournisseurs de services de télécommunication ne peuvent facturer à leurs clients que le prix qui est convenu pour un appel sur le numéro entre le titulaire du numéro et le fournisseur auprès duquel le numéro est en service et qui est indiqué selon les art. 11*a* et 13*a* OIP[^80]. Le montant final peut être arrondi aux 10 centimes supérieurs. Pour les communications vers des numéros de type 090x, les taxes doivent être facturées à la seconde près en fonction de la durée de l’appel.
+<sup>1</sup> Pour les communications vers des numéros de type 084x et 090x et vers des numéros courts au sens des art. 29 à 32 et 54 ORAT[^78], les fournisseurs de services de télécommunication ne peuvent facturer à leurs clients que le prix qui est convenu pour un appel sur le numéro entre le titulaire du numéro et le fournisseur auprès duquel le numéro est en service et qui est indiqué selon les art. 11*a* et 13*a* OIP[^79]. Le montant final peut être arrondi aux 10 centimes supérieurs. Pour les communications vers des numéros de type 090x, les taxes doivent être facturées à la seconde près en fonction de la durée de l’appel.
 
 <sup>2</sup> Aucun supplément ne peut être perçu en sus des prix réglés à l’al. 1 et à l’art. 39*a* pour les communications vers des numéros de type 0800, 00800, 084x et 090x ainsi que vers des numéros courts au sens des art. 29 à 32 et 54 ORAT.
 
 ###### Art. 40 Blocage de l’accès aux services à valeur ajoutée
 
-<sup>1</sup> Les fournisseurs de services de télécommunication permettent à leurs clients de bloquer les appels sortants vers les numéros de type 0900, 0901 et 0906, séparément pour chaque type.[^81]
+<sup>1</sup> Les fournisseurs de services de télécommunication permettent à leurs clients de bloquer les appels sortants vers les numéros de type 0900, 0901 et 0906, séparément pour chaque type.[^80]
 
-<sup>2</sup> Les fournisseurs de services de télécommunication qui offrent l’accès aux numéros courts pour services SMS et MMS (art. 15*a* à 15*f* ORAT[^82]) donnent à leurs clients la possibilité de bloquer l’accès à tous les services SMS et MMS ou seulement aux services à caractère érotique ou pornographique. Cette possibilité doit comprendre le blocage de la réception des services SMS et MMS correspondants.[^83]
+<sup>2</sup> Les fournisseurs de services de télécommunication qui offrent l’accès aux numéros courts pour services SMS et MMS (art. 15*a* à 15*f* ORAT[^81]) donnent à leurs clients la possibilité de bloquer l’accès à tous les services SMS et MMS ou seulement aux services à caractère érotique ou pornographique. Cette possibilité doit comprendre le blocage de la réception des services SMS et MMS correspondants.[^82]
 
 <sup>3</sup> Les fournisseurs de services de télécommunication donnent à leurs clients la possibilité de bloquer l’accès à l’ensemble des services à valeur ajoutée au sens de l’art. 35, al. 2, ou seulement aux services à valeur ajoutée à caractère érotique ou pornographique.
 
@@ -662,11 +662,11 @@ Aussi longtemps qu’ils peuvent contester la facture, les clients peuvent exige
 
 <sup>5</sup> Les fournisseurs de services de télécommunication visés aux al. 1, 2 et 3 signalent ces possibilités de blocage à leurs clients lors de la conclusion du contrat, puis au moins une fois par année.
 
-###### Art. 41[^84] Protection des mineurs
+###### Art. 41[^83] Protection des mineurs
 
 <sup>1</sup> Les fournisseurs de services de télécommunication bloquent l’accès aux services à valeur ajoutée aussi longtemps que le client ou l’utilisateur principal est âgé de moins de 16 ans, pour autant qu’ils aient connaissance de cette information.
 
-<sup>2</sup> L’accès aux services mentionnés aux art. 25 à 34 ORAT[^85] doit rester garanti.
+<sup>2</sup> L’accès aux services mentionnés aux art. 25 à 34 ORAT[^84] doit rester garanti.
 
 <sup>3</sup> Les fournisseurs ne débloquent l’accès qu’avec le consentement d’un représentant légalement habilité.
 
@@ -700,7 +700,7 @@ Il peut charger un délégataire d’exercer la tâche incombant à l’organe d
 - c. s’engage à exercer sa tâche de manière indépendante, impartiale, transparente et efficace, et s’assure en particulier que les personnes à qui il confie le soin de régler les litiges disposent des compétences professionnelles requises;
 - d. garantit la transparence de son activité à l’égard de l’OFCOM et de l’ensemble de la collectivité, et s’engage en particulier à publier chaque année un rapport d’activité.
 
-<sup>3</sup> L’OFCOM désigne le délégataire pour une durée déterminée. Il peut le faire en lançant un appel d’offres public qui n’est pas soumis aux art. 32 ss de l’ordonnance du 11 décembre 1995 sur les marchés publics[^86].
+<sup>3</sup> L’OFCOM désigne le délégataire pour une durée déterminée. Il peut le faire en lançant un appel d’offres public qui n’est pas soumis aux art. 32 ss de l’ordonnance du 11 décembre 1995 sur les marchés publics[^85].
 
 <sup>4</sup> La délégation doit revêtir la forme d’un contrat de droit administratif.
 
@@ -749,25 +749,25 @@ Une requête en conciliation est recevable uniquement:
 
 <sup>2</sup> Les fournisseurs de services de télécommunication et les fournisseurs de services à valeur ajoutée communiquent sur demande à l’organe de conciliation les données relatives au trafic des télécommunications et les autres données personnelles de leurs clients qui se révèlent nécessaires à la résolution d’un litige, pour autant qu’ils en disposent.
 
-<sup>3</sup> Les fournisseurs de services de télécommunication informent leurs clients de l’existence de l’organe de conciliation sur chaque facture. Ils sont tenus de le faire lors de chaque recharge pour leurs clients titulaires d’un raccordement avec prépaiement des frais de communication. Chaque information doit signaler que l’organe de conciliation connaît également des différends en matière de services à valeur ajoutée.[^87]
+<sup>3</sup> Les fournisseurs de services de télécommunication informent leurs clients de l’existence de l’organe de conciliation sur chaque facture. Ils sont tenus de le faire lors de chaque recharge pour leurs clients titulaires d’un raccordement avec prépaiement des frais de communication. Chaque information doit signaler que l’organe de conciliation connaît également des différends en matière de services à valeur ajoutée.[^86]
 
 ###### Art. 48 Protection des données
 
-<sup>1</sup> L’organe de conciliation peut traiter les données personnelles concernant les parties à un litige si cela est nécessaire à l’accomplissement de sa tâche et à l’obtention du paiement dû par les parties. Il peut conserver ces données au maximum pendant cinq ans après la fin d’une procédure de conciliation.[^88]
+<sup>1</sup> L’organe de conciliation peut traiter les données personnelles concernant les parties à un litige si cela est nécessaire à l’accomplissement de sa tâche et à l’obtention du paiement dû par les parties. Il peut conserver ces données au maximum pendant cinq ans après la fin d’une procédure de conciliation.[^87]
 
-<sup>2</sup> Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont tenues au secret de fonction au sens de l’art. 320 du code pénal[^89].[^90]
+<sup>2</sup> Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont tenues au secret de fonction au sens de l’art. 320 du code pénal[^88].[^89]
 
 <sup>3</sup> L’organe de conciliation peut demander à l’OFCOM de lui transmettre des informations personnelles qui se révèlent nécessaires pour résoudre un litige. Il peut en particulier lui demander des informations sur l’ouverture d’une procédure administrative et sur les sanctions ou mesures administratives prises à l’encontre d’un fournisseur de services de télécommunication ou de services à valeur ajoutée.
 
 <sup>4</sup> L’organe de conciliation peut publier intégralement ou partiellement ses propositions de conciliation sur Internet, à l’exception du nom et d’autres indications permettant d’identifier les parties. Il publie un résumé non nominatif de ses principales propositions.
 
-<sup>4bis</sup> Il peut publier des statistiques sur le nombre de cas par fournisseurs de services de télécommunication et de services à valeur ajoutée.[^91]
+<sup>4bis</sup> Il peut publier des statistiques sur le nombre de cas par fournisseurs de services de télécommunication et de services à valeur ajoutée.[^90]
 
-<sup>5</sup> Il est tenu de communiquer gratuitement à un nouveau délégataire ou à l’OFCOM les données personnelles qu’il détient au moment où il cesse ses activités de conciliation.[^92]
+<sup>5</sup> Il est tenu de communiquer gratuitement à un nouveau délégataire ou à l’OFCOM les données personnelles qu’il détient au moment où il cesse ses activités de conciliation.[^91]
 
 ###### Art. 49 Financement
 
-<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) ou le délégataire détermine les émoluments de procédure et les autres sources de revenus destinés à assurer le financement de l’organe de conciliation.[^93]
+<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) ou le délégataire détermine les émoluments de procédure et les autres sources de revenus destinés à assurer le financement de l’organe de conciliation.[^92]
 
 <sup>2</sup> L’émolument de procédure demandé aux clients doit être modique, sous réserve des procédures de conciliation ouvertes de manière manifestement abusive par un client.
 
@@ -798,7 +798,7 @@ S’il constate que le délégataire ne respecte pas ses obligations, l’OFCOM 
 
 ## Section 1 Dispositions générales
 
-###### Art. 51[^94] Ayants droit
+###### Art. 51[^93] Ayants droit
 
 Les ayants droit à l’accès aux ressources et aux services du fournisseur occupant une position dominante sur le marché sont tous les fournisseurs de services de télécommunication.
 
@@ -806,9 +806,9 @@ Les ayants droit à l’accès aux ressources et aux services du fournisseur occ
 
 <sup>1</sup> Tout fournisseur occupant une position dominante sur le marché fournit aux autres fournisseurs un accès à ses ressources et à ses services ainsi qu’aux informations y relatives de manière non discriminatoire.
 
-<sup>2</sup> Les autres fournisseurs doivent bénéficier au moins des mêmes conditions que les services commerciaux, les filiales et les autres partenaires du fournisseur occupant une position dominante sur le marché.[^95]
+<sup>2</sup> Les autres fournisseurs doivent bénéficier au moins des mêmes conditions que les services commerciaux, les filiales et les autres partenaires du fournisseur occupant une position dominante sur le marché.[^94]
 
-<sup>2bis</sup> La différence entre les prix d’accès proposés par le fournisseur occupant une position dominante sur le marché et ses prix de détail doit permettre à un fournisseur efficace comparable de réaliser des recettes couvrant les coûts.[^96]
+<sup>2bis</sup> La différence entre les prix d’accès proposés par le fournisseur occupant une position dominante sur le marché et ses prix de détail doit permettre à un fournisseur efficace comparable de réaliser des recettes couvrant les coûts.[^95]
 
 <sup>3</sup> Le fournisseur occupant une position dominante sur le marché ne peut constituer que les réserves techniques nécessaires à l’exploitation, à l’entretien et au remplacement actuels de ses propres installations. Sur demande, il doit permettre aux autres fournisseurs la visite de ses installations et, le cas échéant, justifier par écrit l’insuffisance de capacités.
 
@@ -826,7 +826,7 @@ Les ayants droit à l’accès aux ressources et aux services du fournisseur occ
 
 <sup>5</sup> Le fournisseur occupant une position dominante publie périodiquement une statistique sur ses prestations en matière d’accès et de colocalisation comprenant des informations pertinentes sur la demande, la disponibilité effective et les délais de mise à disposition. Pour les prestations semblables, il compare les informations sur ses propres clients avec celles valables pour d’autres fournisseurs.
 
-###### Art. 54[^97] Alignement des prix sur les coûts: principe
+###### Art. 54[^96] Alignement des prix sur les coûts: principe
 
 <sup>1</sup> Les prix d’accès doivent correspondre au maximum aux coûts causés par la garantie de l’accès à des services et à des ressources au sens de l’art. 11, al. 1, LTC (*relevant costs*).
 
@@ -836,12 +836,12 @@ Sauf disposition contraire, le calcul repose sur les coûts incombant à un four
 
 - a. les coûts correspondent aux investissements de renouvellement d’une infrastructure moderne équivalente (*modern equivalent assets, MEA*);
 - b. sont pris en compte les coûts additionnels à long terme des composants de réseau pris en considération ainsi que les coûts additionnels à long terme découlant exclusivement de la fourniture d’une prestation en matière d’accès (*long run incremental costs, LRIC*);
-- c.[^98] sont ajoutés les coûts joints proportionnels pertinents et un supplément constant pour les frais généraux;
+- c.[^97] sont ajoutés les coûts joints proportionnels pertinents et un supplément constant pour les frais généraux;
 - d. est prise en compte dans le calcul la rémunération, conforme aux usages en vigueur dans le secteur, du capital utilisé pour les investissements.
 
 <sup>3</sup> Les prestations en matière d’accès doivent être calculées et facturées séparément des autres services.
 
-###### Art. 54a[^99] Alignement des prix sur les coûts: évaluation des canalisations de câbles
+###### Art. 54a[^98] Alignement des prix sur les coûts: évaluation des canalisations de câbles
 
 <sup>1</sup> Les coûts des canalisations de câbles sont déterminés sur la base des coûts de maintien et d’aménagement des canalisations de câbles consentis par le fournisseur occupant une position dominante sur le marché.
 
@@ -856,17 +856,17 @@ Le capital investi correspond au capital moyen immobilisé, déterminé selon le
 - a. la première année, le capital moyen immobilisé se calcule en soustrayant la charge pour le maintien et l’adaptation de l’infrastructure de la moitié des investissements de renouvellement consentis dans l’infrastructure de canalisations de câbles par un fournisseur efficace, puis en ajoutant au résultat obtenu les investissements consentis l’année précédente par le fournisseur occupant une position dominante sur le marché;
 - b. les années suivantes, le capital moyen immobilisé se calcule en indexant la valeur de l’année précédente à l’aide d’un indice pondéré des coûts de production dans les catégories des conduites industrielles et du revêtement, dans un rapport de 7 à 3; ensuite, on soustrait de la valeur ainsi obtenue la charge pour le maintien et l’adaptation de l’infrastructure, puis on ajoute les investissements consentis l’année précédente par le fournisseur occupant une position dominante sur le marché.
 
-###### Art. 54b[^100] Alignement des prix sur les coûts: prix plancher
+###### Art. 54b[^99] Alignement des prix sur les coûts: prix plancher
 
 <sup>1</sup> Les prix d’accès calculés sur la base des art. 54 et 54*a* sont soumis à un prix plancher.
 
 <sup>2</sup> Le prix plancher correspond aux coûts incombant à un fournisseur efficace; ils se composent des coûts additionnels à court terme des composants de réseau pris en considération, des coûts additionnels à court terme découlant exclusivement de la fourniture d’une prestation en matière d’accès ainsi que des coûts joints et des frais généraux (*short run incremental costs plus, SRIC+*).
 
-###### Art. 54c[^101] Alignement des prix sur les coûts: discrimination par les prix
+###### Art. 54c[^100] Alignement des prix sur les coûts: discrimination par les prix
 
 Si, en application des art. 54 à 54*b*, il n’est pas possible d’obtenir des recettes couvrant les coûts au sens de l’art. 52, al. 2<sup>bis</sup>, les prix d’accès concernés se calculent en soustrayant du chiffre d’affaires, enregistré sur le marché de détail par le fournisseur occupant une position dominante sur le marché au moyen des services fournis sur la base d’une forme d’accès spécifique, les coûts en aval consentis pour la mise à disposition de ces services, puis en ramenant le résultat obtenu à une unité (*retail minus*).
 
-###### Art. 55[^102] Interfaces
+###### Art. 55[^101] Interfaces
 
 <sup>1</sup> L’OFCOM publie un catalogue des interfaces recommandées en matière d’accès et leurs spécifications techniques. Ce faisant, il doit privilégier les interfaces harmonisées à l’échelle internationale.
 
@@ -926,11 +926,11 @@ Si, pour la fixation des coûts de renouvellement d’une infrastructure moderne
 - a. la différence de valeur entre les infrastructures est établie d’après la différence des recettes qui peuvent être obtenues sur le marché de détail, compte tenu des différents coûts variables en aval (*variable downstream costs*);
 - b. les différentes possibilités de recettes et les coûts variables en aval se réfèrent aux services et aux bouquets de services offerts au moyen des différentes infrastructures;
 - c. un quotient est formé sur la base des différentes valeurs obtenues; il se compose, dans le numérateur, de la valeur de l’infrastructure basée sur la paire torsadée métallique et, dans le dénominateur, de la valeur de l’infrastructure moderne équivalente (méthode du quotient);
-- d. les coûts de renouvellement s’obtiennent en multipliant le quotient par les coûts de renouvellement de l’infrastructure moderne équivalente.[^103]
+- d. les coûts de renouvellement s’obtiennent en multipliant le quotient par les coûts de renouvellement de l’infrastructure moderne équivalente.[^102]
 
-<sup>4</sup> En cas d’accès à une partie de la boucle locale, le fournisseur occupant une position dominante sur le marché peut réserver la place qui lui est nécessaire dans ses répartiteurs pour satisfaire la demande de ses propres clients, attendue dans un proche avenir, en matière de services fournis par l’intermédiaire de ces répartiteurs. Sur demande, il fournit les informations et les justifications nécessaires sur la demande attendue et les réserves prévues.[^104]
+<sup>4</sup> En cas d’accès à une partie de la boucle locale, le fournisseur occupant une position dominante sur le marché peut réserver la place qui lui est nécessaire dans ses répartiteurs pour satisfaire la demande de ses propres clients, attendue dans un proche avenir, en matière de services fournis par l’intermédiaire de ces répartiteurs. Sur demande, il fournit les informations et les justifications nécessaires sur la demande attendue et les réserves prévues.[^103]
 
-###### Art. 59 et 60[^105]
+###### Art. 59 et 60[^104]
 
 ###### Art. 61 Interconnexion
 
@@ -950,7 +950,7 @@ Le fournisseur du service téléphonique public occupant une position dominante 
 - c. l’accès aux services à valeur ajoutée 08xx et 09xx;
 - d. la liaison physique entre les installations de télécommunication de différents fournisseurs, nécessaire à la liaison des services.
 
-<sup>3</sup> Le fournisseur occupant une position dominante sur le marché offre des prix d’accès non seulement à la minute et par appel, mais également basés sur la capacité (*capacity based charges*), en fonction de la largeur de bande maximale demandée par le partenaire d’interconnexion.[^106]
+<sup>3</sup> Le fournisseur occupant une position dominante sur le marché offre des prix d’accès non seulement à la minute et par appel, mais également basés sur la capacité (*capacity based charges*), en fonction de la largeur de bande maximale demandée par le partenaire d’interconnexion.[^105]
 
 <sup>4</sup>
 
@@ -958,7 +958,7 @@ Si, pour la fixation des coûts de renouvellement d’une infrastructure moderne
 
 - a. la première année, les coûts définis à l’art. 54, al. 2, correspondent pour deux tiers à ceux de l’infrastructure précédente utilisée pour la dernière fois et pour un tiers à ceux de la nouvelle infrastructure;
 - b. l’année d’après, les coûts définis à l’art. 54, al. 2, correspondent pour un tiers à ceux de l’infrastructure précédente utilisée pour la dernière fois et pour deux tiers à ceux de la nouvelle infrastructure;
-- c. les années suivantes, les coûts définis à l’art. 54, al. 2, correspondent à ceux de la nouvelle infrastructure.[^107]
+- c. les années suivantes, les coûts définis à l’art. 54, al. 2, correspondent à ceux de la nouvelle infrastructure.[^106]
 
 ###### Art. 62 Lignes louées
 
@@ -976,7 +976,7 @@ Si, pour la fixation des coûts de renouvellement d’une infrastructure moderne
 
 - a. la première année, les coûts définis à l’art. 54, al. 2, correspondent pour deux tiers à ceux de l’infrastructure précédente utilisée pour la dernière fois et pour un tiers à ceux de la nouvelle infrastructure;
 - b. l’année d’après, les coûts définis à l’art. 54, al. 2, correspondent pour un tiers à ceux de l’infrastructure précédente utilisée pour la dernière fois et pour deux tiers à ceux de la nouvelle infrastructure;
-- c. les années suivantes, les coûts définis à l’art. 54, al. 2, correspondent à ceux de la nouvelle infrastructure.[^108]
+- c. les années suivantes, les coûts définis à l’art. 54, al. 2, correspondent à ceux de la nouvelle infrastructure.[^107]
 
 ###### Art. 63 Accès aux canalisations de câbles
 
@@ -997,7 +997,7 @@ Le système en ligne du fournisseur occupant une position dominante donne aux au
 
 ## Section 3 Accords en matière d’accès et procédure
 
-###### Art. 63a[^109] Application
+###### Art. 63a[^108] Application
 
 Les art. 64 à 68 ne s’appliquent qu’aux accords en matière d’accès conclus avec un fournisseur occupant une position dominante sur le marché.
 
@@ -1042,7 +1042,7 @@ Est exceptée l’utilisation des informations indiquant qu’un client a choisi
 
 Sur demande, l’OFCOM permet la consultation des accords et des décisions en matière d’accès.
 
-###### Art. 69[^110]
+###### Art. 69[^109]
 
 ###### Art. 70 Demande de décision en matière d’accès
 
@@ -1052,10 +1052,10 @@ Toute demande de décision en matière d’accès doit comprendre les données s
 
 - a. les conclusions;
 - b. les faits principaux;
-- c.[^111] le formulaire de l’OFCOM, si la demande est motivée par la position dominante de la partie intimée et que celle-ci conteste le fait qu’elle occupe une position dominante.
-- d.[^112] …
+- c.[^110] le formulaire de l’OFCOM, si la demande est motivée par la position dominante de la partie intimée et que celle-ci conteste le fait qu’elle occupe une position dominante.
+- d.[^111] …
 
-<sup>2</sup> …[^113]
+<sup>2</sup> …[^112]
 
 <sup>3</sup> L’OFCOM instruit la demande. S’il la juge incomplète ou pas claire, il impartit au requérant un court délai supplémentaire pour la régulariser. Il l’avise que si les défauts ne sont pas corrigés dans ce délai, il proposera à la ComCom de la déclarer irrecevable.
 
@@ -1079,7 +1079,7 @@ Dans le cadre de l’instruction, l’OFCOM peut mener des négociations en vue 
 
 <sup>3</sup> Lorsque le fournisseur occupant une position dominante ne peut prouver qu’il respecte le principe de l’alignement sur les coûts, la ComCom décide sur la base de valeurs comparables conformes aux usages du marché et du secteur en question. Elle peut également fixer les prix sur la base de ses propres modélisations des prix et des coûts ou d’autres méthodes appropriées, en particulier lorsqu’aucune valeur comparable n’est disponible.
 
-# Chapitre 8 Utilisation de terrains du domaine public, autres raccordements et <br>co-utilisation[^114]
+# Chapitre 8 Utilisation de terrains du domaine public, autres raccordements et <br>co-utilisation[^113]
 
 ###### Art. 75 Coordination avec d’autres projets de construction
 
@@ -1118,21 +1118,21 @@ Les coûts du déplacement sont généralement supportés par le fournisseur. Ce
 
 <sup>4</sup> L’art. 76, al. 2, let. a, n’est pas applicable aux routes, à l’exception des routes d’accès.
 
-###### Art. 78a[^115] Co-utilisation d’installations de raccordement d’immeuble existantes
+###### Art. 78a[^114] Co-utilisation d’installations de raccordement d’immeuble existantes
 
 L’obligation incombant au propriétaire de tolérer d’autres raccordements par câble au sens de l’art. 35*a*, al. 1, LTC ainsi que de garantir l’accès au point d’introduction au bâtiment et de tolérer la co-utilisation d’installations domestiques existantes au sens de l’art. 35*b*, al. 1, LTC comprend aussi:
 
 - a. dans la mesure où les capacités disponibles sont suffisantes: l’obligation de tolérer la co-utilisation des canalisations de câbles existantes qui servent au raccordement de l’immeuble;
 - b. dans la mesure où les capacités disponibles ne sont pas suffisantes: l’obligation de tolérer l’aménagement d’autres installations qui servent au raccordement de l’immeuble.
 
-###### Art. 78b[^116] Co-utilisation d’installations de bâtiment existantes
+###### Art. 78b[^115] Co-utilisation d’installations de bâtiment existantes
 
 L’obligation incombant aux propriétaires et aux fournisseurs de services de télécommunication de tolérer la co-utilisation d’installations domestiques existantes au sens de l’art. 35*b*, al. 1, LTC comprend aussi l’obligation de tolérer:
 
 - a. la co-utilisation des raccordements électriques;
 - b. la mise en place d’installations destinées à la fourniture de services de télécommunication.
 
-###### Art. 78c[^117] Règles communes pour la co-utilisation d’installations de raccordement d’immeuble et d’installations de bâtiment existantes
+###### Art. 78c[^116] Règles communes pour la co-utilisation d’installations de raccordement d’immeuble et d’installations de bâtiment existantes
 
 <sup>1</sup> Si un fournisseur de services de télécommunication veut co-utiliser des installations de raccordement d’immeuble ou des installations de bâtiment existantes pour fournir ses propres services de télécommunication, il doit en informer le propriétaire ainsi que les fournisseurs préexistants.
 
@@ -1146,13 +1146,13 @@ L’obligation incombant aux propriétaires et aux fournisseurs de services de t
 
 <sup>6</sup> La procédure en cas de litiges concernant l’accès au point d’introduction au bâtiment et la co-utilisation d’installations domestiques est régie par analogie par les art. 70 à 74.
 
-###### Art. 79[^118] Co-utilisation d’installations au sens de l’art. 36, al. 2, LTC
+###### Art. 79[^117] Co-utilisation d’installations au sens de l’art. 36, al. 2, LTC
 
 Est réputée dédommagement approprié pour la co-utilisation d’installations d’autres fournisseurs au sens de l’art. 36, al. 2, LTC la part correspondante des coûts totaux.
 
-# Chapitre 9 <br>Secret des télécommunications, protection des données et protection des enfants et des jeunes[^119]
+# Chapitre 9 <br>Secret des télécommunications, protection des données et protection des enfants et des jeunes[^118]
 
-###### Art. 80[^120] Traitement des données relatives au trafic
+###### Art. 80[^119] Traitement des données relatives au trafic
 
 <sup>1</sup>
 
@@ -1165,21 +1165,21 @@ Les fournisseurs de services de télécommunication peuvent traiter les données
 
 <sup>2</sup> Ils ne peuvent traiter les données relatives au trafic à d’autres fins que si les clients concernés ont donné leur consentement ou si les données ont été rendues anonymes.
 
-###### Art. 81 Communication des données utilisées pour la facturation[^121]
+###### Art. 81 Communication des données utilisées pour la facturation[^120]
 
-<sup>1</sup> Aussi longtemps qu’ils ont la possibilité de contester la facture, les clients peuvent exiger de leur fournisseur de services de télécommunication qu’il leur communique, ponctuellement ou de manière permanente à l’occasion de l’établissement de chaque facture, toutes les données utilisées pour la facturation. Si les numéros d’appel de raccordements appelants sont utilisés pour la facturation, ils doivent être indiqués sans les quatre derniers chiffres.[^122]
+<sup>1</sup> Aussi longtemps qu’ils ont la possibilité de contester la facture, les clients peuvent exiger de leur fournisseur de services de télécommunication qu’il leur communique, ponctuellement ou de manière permanente à l’occasion de l’établissement de chaque facture, toutes les données utilisées pour la facturation. Si les numéros d’appel de raccordements appelants sont utilisés pour la facturation, ils doivent être indiqués sans les quatre derniers chiffres.[^121]
 
-<sup>2</sup> Les données ne doivent pas être communiquées en cas d’appels au service de secours téléphonique pour les enfants et les jeunes au sens de l’art. 28, let. f, ORAT[^123].[^124]
+<sup>2</sup> Les données ne doivent pas être communiquées en cas d’appels au service de secours téléphonique pour les enfants et les jeunes au sens de l’art. 28, let. f, ORAT[^122].[^123]
 
 <sup>3</sup> Les données doivent être fournies sur demande pour les raccordements avec prépaiement des frais de communications pendant un mois à compter de la comptabilisation du prix.
 
 <sup>4</sup> Lorsque les clients contestent ou ne paient pas dans les délais la facture d’un service à valeur ajoutée, le fournisseur de services de télécommunication peut communiquer au fournisseur de services à valeur ajoutée concerné les données personnelles de ces clients dont il dispose et qui sont nécessaires à l’obtention du paiement des sommes dues.
 
-###### Art. 82[^125] Communication des données en cas de communications abusives et de publicité déloyale
+###### Art. 82[^124] Communication des données en cas de communications abusives et de publicité déloyale
 
 <sup>1</sup>
 
-Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a reçu des communications abusives ou de la publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)[^126], le fournisseur de services de télécommunication doit lui communiquer les données suivantes, pour autant qu’il en dispose:
+Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a reçu des communications abusives ou de la publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)[^125], le fournisseur de services de télécommunication doit lui communiquer les données suivantes, pour autant qu’il en dispose:
 
 - a. la date, l’heure et la durée des communications ou la date et l’heure des messages;
 - b. les ressources d’adressage ainsi que le nom et l’adresse des titulaires des raccordements ayant servi à établir les communications ou à envoyer la publicité déloyale.
@@ -1188,9 +1188,9 @@ Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a re�
 
 <sup>3</sup> Lorsque les communications abusives ou les envois de publicité déloyale proviennent d’un client d’un autre fournisseur, tous les fournisseurs impliqués dans la communication doivent livrer les informations requises au fournisseur assujetti à l’obligation de renseigner selon l’al. 1.
 
-###### Art. 83[^127] Lutte contre la publicité déloyale
+###### Art. 83[^126] Lutte contre la publicité déloyale
 
-<sup>1</sup> Les fournisseurs de services de télécommunication sont tenus de protéger leurs clients contre l’envoi de publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, LCD[^128], pour autant que cela soit techniquement possible.
+<sup>1</sup> Les fournisseurs de services de télécommunication sont tenus de protéger leurs clients contre l’envoi de publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, LCD[^127], pour autant que cela soit techniquement possible.
 
 <sup>2</sup> Pour ce faire, ils exploitent et mettent à la disposition de leurs clients un moyen approprié. Ils les informent lors de la conclusion du contrat ainsi qu’une fois par année des avantages et des désavantages de ce moyen. Les clients doivent pouvoir désactiver et réactiver ce moyen gratuitement et à tout moment.
 
@@ -1212,7 +1212,7 @@ Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a re�
 
 <sup>2</sup> Ils doivent indiquer expressément à leurs clients cette possibilité lors de la souscription d’un abonnement.
 
-<sup>3</sup> Dans tous les cas, ils doivent assurer l’affichage du numéro de l’appelant pour les appels dont la localisation doit être garantie conformément aux art. 29, al. 1, et 90, al. 5, et pour ceux destinés au service de transcription pour malentendants selon l’art. 15, al. 1, let. e. Sauf pour les appels destinés à leur propre service d’enregistrement des dérangements, ils ne peuvent offrir à aucun autre client l’affichage du numéro des appelants ayant opté pour le service de suppression de l’affichage du numéro.[^129]
+<sup>3</sup> Dans tous les cas, ils doivent assurer l’affichage du numéro de l’appelant pour les appels dont la localisation doit être garantie conformément aux art. 29, al. 1, et 90, al. 5, et pour ceux destinés au service de transcription pour malentendants selon l’art. 15, al. 1, let. e. Sauf pour les appels destinés à leur propre service d’enregistrement des dérangements, ils ne peuvent offrir à aucun autre client l’affichage du numéro des appelants ayant opté pour le service de suppression de l’affichage du numéro.[^128]
 
 ###### Art. 85 Identification de la ligne connectée
 
@@ -1232,21 +1232,21 @@ Lorsque cela est techniquement réalisable à des conditions raisonnables, les f
 
 ###### Art. 88 Annuaires
 
-<sup>1</sup> Les clients figurant dans un annuaire ont le droit d’y faire mentionner clairement qu’ils ne souhaitent pas recevoir de messages publicitaires de personnes avec lesquelles ils n’entretiennent aucune relation commerciale, et que les données les concernant ne peuvent pas être communiquées à des fins de prospection publicitaire directe.[^130]
+<sup>1</sup> Les clients figurant dans un annuaire ont le droit d’y faire mentionner clairement qu’ils ne souhaitent pas recevoir de messages publicitaires de personnes avec lesquelles ils n’entretiennent aucune relation commerciale, et que les données les concernant ne peuvent pas être communiquées à des fins de prospection publicitaire directe.[^129]
 
-<sup>2</sup> et <sup>3</sup> …[^131]
+<sup>2</sup> et <sup>3</sup> …[^130]
 
 <sup>4</sup> Le fournisseur d’un annuaire en ligne doit prendre les mesures techniques et organisationnelles appropriées pour empêcher que le contenu d’un enregistrement ou d’une partie de l’annuaire soit modifié ou effacé par une personne non autorisée.
 
 ###### Art. 89 Législation sur la protection des données
 
-Dans la mesure où la présente ordonnance ne contient pas de disposition particulière, la loi fédérale du 19 juin 1992 sur la protection des données[^132] est applicable.
+Dans la mesure où la présente ordonnance ne contient pas de disposition particulière, la loi fédérale du 19 juin 1992 sur la protection des données[^131] est applicable.
 
-###### Art. 89a[^133] Informations relatives à la protection des enfants et des jeunes
+###### Art. 89a[^132] Informations relatives à la protection des enfants et des jeunes
 
 Les fournisseurs d’accès à Internet informent leurs clients des possibilités de protéger les enfants et les jeunes sur Internet. Ils les soutiennent individuellement dans l’utilisation des moyens de protection concrets.
 
-###### Art. 89b[^134] Pornographie interdite
+###### Art. 89b[^133] Pornographie interdite
 
 <sup>1</sup> Les fournisseurs d’accès à Internet veillent à ce qu’ils puissent recevoir les notifications de l’Office fédéral de la police selon l’art. 46*a*, al. 3, première phrase, LTC. Ils mettent immédiatement en place dans leurs systèmes les mesures nécessaires découlant de ces notifications.
 
@@ -1254,9 +1254,9 @@ Les fournisseurs d’accès à Internet informent leurs clients des possibilité
 
 # Chapitre 10 Intérêts nationaux importants
 
-## Section 1 Prestations de sécurité[^135]
+## Section 1 Prestations de sécurité[^134]
 
-###### Art. 90[^136] Prestations
+###### Art. 90[^135] Prestations
 
 <sup>1</sup>
 
@@ -1273,17 +1273,17 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>5</sup> Sur demande des organismes habilités, l’OFCOM désigne les numéros pour lesquels la localisation des appels doit être garantie. Pour les numéros ainsi désignés, ces organismes ont accès au service mentionné à l’art. 29*b*.
 
-###### Art. 91[^137]
+###### Art. 91[^136]
 
 ###### Art. 92 Désignation des fournisseurs
 
-<sup>1</sup> En principe, les organismes visés à l’art. 47, al. 1, LTC commandent, sur une base contractuelle, les prestations dont ils ont besoin auprès du fournisseur de services de télécommunication de leur choix.[^138]
+<sup>1</sup> En principe, les organismes visés à l’art. 47, al. 1, LTC commandent, sur une base contractuelle, les prestations dont ils ont besoin auprès du fournisseur de services de télécommunication de leur choix.[^137]
 
-<sup>2</sup> Si, dans le cadre d’un appel d’offres public, aucune offre n’est déposée, ils peuvent demander à l’OFCOM, en lui communiquant les documents de l’appel d’offres, de contraindre un fournisseur à leur offrir les prestations dont ils ont besoin.[^139]
+<sup>2</sup> Si, dans le cadre d’un appel d’offres public, aucune offre n’est déposée, ils peuvent demander à l’OFCOM, en lui communiquant les documents de l’appel d’offres, de contraindre un fournisseur à leur offrir les prestations dont ils ont besoin.[^138]
 
 <sup>3</sup> Le Conseil fédéral peut obliger les fournisseurs de services de télécommunication dont les installations ou les services sont essentiels dans des situations extraordinaires à s’organiser en prévision de telles situations.
 
-###### Art. 93[^140] Indemnisation
+###### Art. 93[^139] Indemnisation
 
 <sup>1</sup> L’indemnisation des fournisseurs de services de télécommunication pour leurs prestations est réglée par contrat avec les organismes visés à l’art. 47, al. 1, LTC. À cet égard, il convient en principe de tenir compte des prix courants des prestations sollicitées.
 
@@ -1295,7 +1295,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 ## Section 2 Restrictions des télécommunications
 
-###### Art. 94[^141] Mesures
+###### Art. 94[^140] Mesures
 
 <sup>1</sup> Pour autant que la technique choisie le permette, le DETEC peut ordonner, dans des situations extraordinaires, que les télécommunications civiles soient limitées aux organismes visés à l’art. 47, al. 1, LTC.
 
@@ -1303,19 +1303,19 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>3</sup> Les fournisseurs de services de télécommunication peuvent limiter les télécommunications civiles en faveur des organismes visés à l’art. 47, al. 1, LTC pour 36 heures au maximum lorsqu’ils constatent une surcharge de leur réseau. Ils en informent l’OFCOM immédiatement.
 
-###### Art. 95[^142] Mesures préparatoires
+###### Art. 95[^141] Mesures préparatoires
 
 <sup>1</sup> La Commission fédérale de la télématique dans le domaine du sauvetage et de la sécurité prépare les mesures prévues à l’art. 94, al. 1 et 2, en collaboration avec les fournisseurs de services de télécommunication.
 
 <sup>2</sup> La Confédération prend en charge les frais des mesures préparatoires pour autant que les limitations prévues à l’art. 94 n’apportent pas d’avantages commerciaux aux fournisseurs.
 
-## Section 3 Sécurité[^143]
+## Section 3 Sécurité[^142]
 
 ###### Art. 96
 
 <sup>1</sup> Les fournisseurs de services de télécommunication doivent annoncer immédiatement à l’OFCOM toute perturbation de l’exploitation de leurs réseaux touchant un nombre élevé de clients.
 
-<sup>2</sup> L’OFCOM peut édicter des prescriptions de sécurité techniques et administratives et déclarer contraignantes des normes de sécurité techniques harmonisées au niveau international.[^144]
+<sup>2</sup> L’OFCOM peut édicter des prescriptions de sécurité techniques et administratives et déclarer contraignantes des normes de sécurité techniques harmonisées au niveau international.[^143]
 
 # Chapitre 11 Statistique officielle sur les télécommunications
 
@@ -1325,7 +1325,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>2</sup> Il assure la collecte et le traitement des données, ainsi que l’ensemble des travaux statistiques dans le cadre de l’al. 1.
 
-<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^145].
+<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^144].
 
 ###### Art. 98 Données collectées par l’OFCOM
 
@@ -1388,9 +1388,9 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 104
 
-<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^146] (Convention de l’UIT).
+<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^145] (Convention de l’UIT).
 
-<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^147]
+<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^146]
 
 # Chapitre 13 Dispositions finales
 
@@ -1406,25 +1406,25 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 106 Abrogation du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^148] est abrogée.
+L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^147] est abrogée.
 
-###### Art. 106a[^149] Abrogation d’un autre acte
+###### Art. 106a[^148] Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^150] est abrogée.
+L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^149] est abrogée.
 
 ###### Art. 107 Modification du droit en vigueur
 
-…[^151]
+…[^150]
 
 ## Section 3 Dispositions transitoires
 
-###### Art. 108[^152]
+###### Art. 108[^151]
 
-###### Art. 108a[^153] Disposition transitoire relative à la modification du 2 décembre 2016
+###### Art. 108a[^152] Disposition transitoire relative à la modification du 2 décembre 2016
 
 Jusqu’au 31 décembre 2021, le concessionnaire du service universel doit fournir à tout client qui le demande une interface analogique ou une interface RNIS (réseau numérique à intégration de services) au point de terminaison du réseau. Il ne peut pas facturer de frais pour cela.
 
-###### Art. 108b[^154] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 108b[^153] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les fournisseurs de services à valeur ajoutée qui n’ont ni leur siège ni un établissement en Suisse au moment de l’entrée en vigueur de la présente ordonnance doivent indiquer un siège ou un établissement en Suisse dans un délai de six mois.
 
@@ -1490,105 +1490,104 @@ Les fournisseurs de services à valeur ajoutée qui n’ont ni leur siège ni un
 [^50]: RS 784.104
 [^51]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^52]: RS 784.104
-[^53]: Entre en vigueur le 1er janv. 2022 (RO 2020 6183).
-[^54]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021, sous réserve de l’al. 4, en vigueur depuis le 1er janv. 2022 (RO 2020 6183).
-[^55]: Entre en vigueur le 1er janv. 2022 (RO 2020 6183).
+[^53]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2022 (RO 2020 6183; 2021 724).
+[^54]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021, sous réserve de l’al. 4, en vigueur depuis le 1er janv. 2022 (RO 2020 6183; 2021 724).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^58]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^60]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^62]: Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève.
+[^59]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^61]: Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union internationale des télécommunications, Place des Nations, 1211 Genève.
+[^62]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^63]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^64]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^65]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^66]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^67]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^68]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021, sous réserve de l’al. 2, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
-[^70]: RS 784.104
-[^71]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^72]: Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
-[^75]: Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er juil. 2015 (RO 2014 4161).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021, sous réserve de l’al. 2, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
+[^69]: RS 784.104
+[^70]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^71]: Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
+[^74]: Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er juil. 2015 (RO 2014 4161).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^78]: Introduit par le ch. I de l’O du 5 nov. 2014 (RO 2014 4161). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^79]: RS 784.104
-[^80]: RS 942.211
-[^81]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
-[^82]: RS 784.104
-[^83]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
-[^85]: RS 784.104
-[^86]: RS 172.056.11
+[^77]: Introduit par le ch. I de l’O du 5 nov. 2014 (RO 2014 4161). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^78]: RS 784.104
+[^79]: RS 942.211
+[^80]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
+[^81]: RS 784.104
+[^82]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
+[^84]: RS 784.104
+[^85]: RS 172.056.11
+[^86]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
 [^87]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
-[^88]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
-[^89]: RS 311.0
-[^90]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
-[^91]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^92]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
+[^88]: RS 311.0
+[^89]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
+[^90]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^91]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^93]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^96]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^97]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
+[^95]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^98]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
 [^99]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
 [^100]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^101]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
 [^102]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^105]: Abrogés par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^106]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^104]: Abrogés par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
+[^106]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
 [^107]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^108]: Introduit par le ch. I de l’O du 14 mars 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 729).
-[^109]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^110]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
-[^112]: Abrogée par le ch. I de l’O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
-[^113]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
-[^114]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^108]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^109]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
+[^111]: Abrogée par le ch. I de l’O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
+[^112]: Abrogé par le ch. I de l’O du 4 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5821).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^114]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^115]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^116]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^117]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^117]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^118]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^119]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^120]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^121]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^122]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
-[^123]: RS 784.104
-[^124]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^125]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
-[^126]: RS 241
-[^127]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
-[^128]: RS 241
+[^121]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
+[^122]: RS 784.104
+[^123]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
+[^125]: RS 241
+[^126]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
+[^127]: RS 241
+[^128]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^129]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^130]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^131]: Abrogés par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4161).
-[^132]: RS 235.1
+[^130]: Abrogés par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4161).
+[^131]: RS 235.1
+[^132]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^133]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^134]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^135]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^136]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^137]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^136]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^138]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^139]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^140]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^141]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^142]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^143]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^144]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^145]: RS 431.011
-[^146]: RS 0.784.02
-[^147]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^148]: [RO 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
-[^149]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^150]: [RO 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^151]: La mod. peut être consultée au RO 2007 945.
-[^152]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^153]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^154]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^144]: RS 431.011
+[^145]: RS 0.784.02
+[^146]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^147]: [RO 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+[^148]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
+[^149]: [RO 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^150]: La mod. peut être consultée au RO 2007 945.
+[^151]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^152]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
+[^153]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).

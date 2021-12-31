@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20210901-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi di telecomunicazione
 
 (OST)
 
-del 9 marzo 2007 (Stato 1° settembre 2021) (Stato 1° settembre 2021)
+del 9 marzo 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -204,7 +204,7 @@ I fornitori di servizi di telecomunicazione devono:
 Per ciascuno dei servizi offerti devono almeno:
 
 - a. misurare e pubblicare la velocità effettiva di trasmissione dei dati, la latenza, e per i collegamenti di radiocomunicazione mobile la potenza del segnale;
-- b. misurare e pubblicare la velocità di trasmissione dei dati stipulata per contratto, le variazioni nella latenza e la perdita di pacchetti di dati durante la trasmissione. [^25]
+- b. misurare e pubblicare la velocità di trasmissione dei dati stipulata per contratto, le variazioni nella latenza e la perdita di pacchetti di dati durante la trasmissione.[^25]
 
 <sup>3</sup> Le informazioni sulla qualità devono consentire confronti tra le offerte dei vari fornitori. Devono essere pubblicate sotto forma di carte geografiche.
 
@@ -503,11 +503,11 @@ I fornitori del servizio telefonico pubblico devono garantire l’istradamento d
 
 <sup>3</sup> I fornitori del servizio telefonico pubblico assumono i costi di investimento e d’esercizio del servizio di localizzazione.
 
-<sup>4</sup> ...[^56]
+<sup>4</sup> I costi ricorrenti per la messa a disposizione del servizio vanno compensati tra i fornitori del servizio telefonico pubblico a livello di mercato all’ingrosso in funzione del numero di chiamate d’emergenza previste annualmente.
 
 <sup>5</sup> Le centrali d’allarme assumono unicamente i costi per l’utilizzazione del servizio di localizzazione.
 
-###### Art. 30[^57] Disposizioni particolari per le chiamate d’emergenza
+###### Art. 30[^56] Disposizioni particolari per le chiamate d’emergenza
 
 <sup>1</sup> Finché non sarà tecnicamente possibile istradare e localizzare correttamente per tutte le ubicazioni la trasmissione vocale mediante il protocollo Internet, questo servizio va garantito solo per le chiamate d’emergenza provenienti dall’ubicazione principale indicata nel contratto d’abbonamento.
 
@@ -515,7 +515,7 @@ I fornitori del servizio telefonico pubblico devono garantire l’istradamento d
 
 <sup>3</sup> Le chiamate d’emergenza non possono essere interrotte da servizi di telecomunicazione aventi priorità nell’ambito della comunicazione di sicurezza (art. 90 cpv. 2).
 
-###### Art. 31[^58] Modalità per la messa a disposizione dei dati elenco
+###### Art. 31[^57] Modalità per la messa a disposizione dei dati elenco
 
 <sup>1</sup> I fornitori del servizio telefonico pubblico sono tenuti a mettere a disposizione degli aventi diritto secondo l’articolo 21 capoverso 2 LTC tanto l’accesso online ai dati elenco dei loro clienti, quanto la trasmissione dei dati in blocco, con l’opzione di aggiornamenti almeno quotidiani.
 
@@ -527,11 +527,11 @@ I fornitori del servizio telefonico pubblico devono garantire l’istradamento d
 
 <sup>1</sup>
 
-I fornitori del servizio telefonico pubblico devono garantire la capacità di comunicazione di questo servizio (art. 21*a* cpv. 1 LTC). A tale scopo devono garantire, direttamente o indirettamente, l’interconnessione. Devono in particolare applicare le disposizioni in materia di:[^59]
+I fornitori del servizio telefonico pubblico devono garantire la capacità di comunicazione di questo servizio (art. 21*a* cpv. 1 LTC). A tale scopo devono garantire, direttamente o indirettamente, l’interconnessione. Devono in particolare applicare le disposizioni in materia di:[^58]
 
 - a. trasparenza dell’offerta di base (art. 53 cpv. 1, 2 e 4);
 - b. indicazione delle condizioni tecniche e commerciali ai fornitori che chiedono un’interconnessione (art. 61);
-- c.[^60] interfacce (art. 55).
+- c.[^59] interfacce (art. 55).
 
 <sup>2</sup> La procedura per la composizione di controversie in materia di interoperabilità è disciplinata per analogia dagli articoli 70–74.
 
@@ -543,13 +543,13 @@ I fornitori del servizio telefonico pubblico devono garantire la capacità di co
 
 <sup>2</sup> Le tariffe di collegamento fatturate ad audiolesi, ipovedenti e persone con difficoltà motorie per questi servizi non devono essere discriminatorie rispetto alle altre tariffe.
 
-# Capitolo 4a: Portabilità dei numeri[^61]
+# Capitolo 4a: Portabilità dei numeri[^60]
 
-###### Art. 34[^62] Applicazione
+###### Art. 34[^61] Applicazione
 
-Gli articoli 34*a*‒34*e* si applicano alla portabilità dei numeri del piano di numerazione E. 164[^63], escluso il servizio di radiochiamata.
+Gli articoli 34*a*‒34*e* si applicano alla portabilità dei numeri del piano di numerazione E. 164[^62], escluso il servizio di radiochiamata.
 
-###### Art. 34a[^64] Portabilità dei numeri tra fornitori di servizi di telecomunicazione
+###### Art. 34a[^63] Portabilità dei numeri tra fornitori di servizi di telecomunicazione
 
 <sup>1</sup> I fornitori di servizi di telecomunicazione devono offrire ai loro clienti la possibilità di mantenere i loro numeri, se essi cambiano fornitore all’interno della stessa categoria di servizi di telecomunicazione.
 
@@ -565,7 +565,7 @@ Sono considerate categorie:
 
 <sup>4</sup> L’UFCOM emana le prescrizioni tecniche e amministrative necessarie.
 
-###### Art. 34b[^65] Costi
+###### Art. 34b[^64] Costi
 
 <sup>1</sup> I fornitori di servizi di telecomunicazione che hanno l’obbligo di assicurare la portabilità dei numeri si assumono i relativi costi.
 
@@ -573,19 +573,19 @@ Sono considerate categorie:
 
 <sup>3</sup> I fornitori disciplinano nei loro contratti di interconnessione la copertura dei costi legati all’istradamento delle comunicazioni a destinazione dei numeri trasferiti.
 
-###### Art. 34c[^66] Cambiamento dell’ubicazione del collegamento
+###### Art. 34c[^65] Cambiamento dell’ubicazione del collegamento
 
 I fornitori di servizi di telecomunicazione possono offrire ai loro clienti la possibilità di mantenere il loro numero in caso di cambiamento dell’ubicazione del collegamento.
 
-###### Art. 34d[^67] Garanzia della trasmissione
+###### Art. 34d[^66] Garanzia della trasmissione
 
 I fornitori di servizi di telecomunicazione che offrono la portabilità dei numeri devono garantire la trasmissione del numero conformemente all’articolo 26*a* capoverso 2.
 
-###### Art. 34e[^68] Accesso alle informazioni
+###### Art. 34e[^67] Accesso alle informazioni
 
 I fornitori di servizi di telecomunicazione che hanno l’obbligo di assicurare la portabilità dei numeri devono consentire agli altri fornitori l’accesso alle informazioni necessarie a garantire un istradamento corretto delle comunicazioni a destinazione dei numeri trasferiti.
 
-# Capitolo 4b:[^69] Libera scelta dei fornitori per i collegamenti nazionali e internazionali
+# Capitolo 4b:[^68] Libera scelta dei fornitori per i collegamenti nazionali e internazionali
 
 ###### Art. 34f
 
@@ -597,7 +597,7 @@ I fornitori di servizi di telecomunicazione che hanno l’obbligo di assicurare 
 
 # Capitolo 5: Servizi a valore aggiunto
 
-###### Art. 35[^70] Applicazione
+###### Art. 35[^69] Applicazione
 
 <sup>1</sup> Nell’ambito del presente capitolo, ai servizi a valore aggiunto forniti mediante elementi d’indirizzo del piano di numerazione E.164 del tipo 0800 (numeri gratuiti), 00800 (numeri gratuiti internazionali), 084x (numeri a costi suddivisi) si applicano soltanto gli articoli 39*a* e 39*b* capoverso 2.
 
@@ -607,17 +607,17 @@ I fornitori di servizi di telecomunicazione che hanno l’obbligo di assicurare 
 
 <sup>1</sup> Agli utenti va data la possibilità di riconoscere in modo chiaro i servizi a valore aggiunto.
 
-<sup>2</sup> I servizi a valore aggiunto offerti mediante elementi d’indirizzo del piano di numerazione E.164 possono essere forniti solo con i numeri di chiamata attribuiti individualmente ai sensi degli articoli 24*b*–24*i* ORAT[^71] e con i numeri brevi ai sensi degli articoli 29–32 e 54 ORAT.[^72]
+<sup>2</sup> I servizi a valore aggiunto offerti mediante elementi d’indirizzo del piano di numerazione E.164 possono essere forniti solo con i numeri di chiamata attribuiti individualmente ai sensi degli articoli 24*b*–24*i* ORAT[^70] e con i numeri brevi ai sensi degli articoli 29–32 e 54 ORAT.[^71]
 
 <sup>3</sup> I servizi a valore aggiunto offerti mediante SMS o MMS possono essere forniti solo con i numeri brevi di cui agli articoli 15*a* – 15*f* ORAT.
 
-<sup>3bis</sup> I titolari dei numeri di cui ai capoversi 2 e 3 sono considerati fornitori di servizi a valore aggiunto anche quando non sono essi stessi ad offrirli.[^73]
+<sup>3bis</sup> I titolari dei numeri di cui ai capoversi 2 e 3 sono considerati fornitori di servizi a valore aggiunto anche quando non sono essi stessi ad offrirli.[^72]
 
 <sup>4</sup> I servizi a valore aggiunto che non sono forniti né mediante elementi d’indirizzo del piano di numerazione E.164, né mediante SMS o MMS, vanno designati chiaramente ed esplicitamente come tali.
 
 <sup>5</sup> I servizi a valore aggiunto a carattere erotico o pornografico devono essere compresi in una categoria separata, chiaramente identificabile dal cliente.
 
-###### Art. 37[^74] Obbligo di sede o di stabile organizzazione
+###### Art. 37[^73] Obbligo di sede o di stabile organizzazione
 
 I fornitori di servizi a valore aggiunto devono avere una sede o una stabile organizzazione in Svizzera.
 
@@ -638,33 +638,33 @@ Finché sussiste la possibilità di contestare la fattura, i clienti possono chi
 
 <sup>4</sup> Se un cliente contesta una fattura che concerne i servizi a valore aggiunto, il fornitore di servizi di telecomunicazione non può bloccare il collegamento o rescindere il contratto per tale motivo, prima che la controversia sia stata composta. Questo vale anche se il servizio a valore aggiunto non è fornito, ma solo offerto attraverso un servizio di telecomunicazione. Il fornitore di servizi di telecomunicazione può però bloccare l’accesso ai servizi a valore aggiunto.
 
-###### Art. 39 Limiti massimi dei prezzi di servizi a valore aggiunto in generale[^75]
+###### Art. 39 Limiti massimi dei prezzi di servizi a valore aggiunto in generale[^74]
 
 <sup>1</sup> Le tariffe di base e le tariffe fisse per servizi a valore aggiunto non possono superare i 100 franchi.
 
 <sup>2</sup> La tariffa al minuto di servizi a valore aggiunto non può mai superare i 10 franchi.
 
-<sup>3</sup> Nel caso di servizi a valore aggiunto che richiedono la preventiva iscrizione del cliente e possono implicare la trasmissione di diverse singole informazioni, la tariffa per informazione singola e la somma delle tariffe delle informazioni singole fornite nel lasso di un minuto non possono superare i 5 franchi.[^76]
+<sup>3</sup> Nel caso di servizi a valore aggiunto che richiedono la preventiva iscrizione del cliente e possono implicare la trasmissione di diverse singole informazioni, la tariffa per informazione singola e la somma delle tariffe delle informazioni singole fornite nel lasso di un minuto non possono superare i 5 franchi.[^75]
 
 <sup>4</sup> Per i servizi a valore aggiunto, la somma di tutte le tariffe (tariffa di base, tariffa fissa e tariffa determinata dal tempo) non può superare i 400 franchi per collegamento o abbonamento.
 
-###### Art. 39a[^77] Limiti massimi dei prezzi di servizi a valore aggiunto del tipo 084x, 0800 e 00800[^78]
+###### Art. 39a[^76] Limiti massimi dei prezzi di servizi a valore aggiunto del tipo 084x, 0800 e 00800[^77]
 
-<sup>1</sup> Per le comunicazioni verso i numeri del tipo 084x, i fornitori di servizi di telecomunicazione possono fatturare ai loro clienti soltanto una tassa determinata dal tempo, non superiore a 7,5 centesimi al minuto (IVA esclusa). La comunicazione è fatturata al secondo. L’importo finale può essere arrotondato ai successivi 10 centesimi.[^79]
+<sup>1</sup> Per le comunicazioni verso i numeri del tipo 084x, i fornitori di servizi di telecomunicazione possono fatturare ai loro clienti soltanto una tassa determinata dal tempo, non superiore a 7,5 centesimi al minuto (IVA esclusa). La comunicazione è fatturata al secondo. L’importo finale può essere arrotondato ai successivi 10 centesimi.[^78]
 
 <sup>2</sup> Per le comunicazioni verso i numeri del tipo 0800 e 00800, i fornitori di servizi di telecomunicazione non possono fatturare ai loro clienti alcun genere di tassa.
 
-###### Art. 39b[^80] Trasparenza dei prezzi dei servizi a valore aggiunto
+###### Art. 39b[^79] Trasparenza dei prezzi dei servizi a valore aggiunto
 
-<sup>1</sup> Per le comunicazioni verso i numeri del tipo 084x e 090x e verso i numeri brevi di cui agli articoli 29–32 e 54 ORAT[^81], i fornitori di servizi di telecomunicazione possono fatturare ai loro clienti soltanto il prezzo che è convenuto tra il titolare del numero e il fornitore presso cui il numero è attivo, e che è indicato in conformità agli articoli 11*a* e 13*a* OIP[^82]. L’importo finale può essere arrotondato ai successivi 10 centesimi. Per le comunicazioni verso i numeri del tipo 090x le tasse determinate dal tempo devono essere fatturate al secondo.
+<sup>1</sup> Per le comunicazioni verso i numeri del tipo 084x e 090x e verso i numeri brevi di cui agli articoli 29–32 e 54 ORAT[^80], i fornitori di servizi di telecomunicazione possono fatturare ai loro clienti soltanto il prezzo che è convenuto tra il titolare del numero e il fornitore presso cui il numero è attivo, e che è indicato in conformità agli articoli 11*a* e 13*a* OIP[^81]. L’importo finale può essere arrotondato ai successivi 10 centesimi. Per le comunicazioni verso i numeri del tipo 090x le tasse determinate dal tempo devono essere fatturate al secondo.
 
 <sup>2</sup> Per le comunicazioni verso i numeri del tipo 0800, 00800, 084x, 090x e verso i numeri brevi di cui agli articoli 29–32 e 54 ORAT non può essere riscosso alcun supplemento oltre ai prezzi regolamentati nel capoverso 1 e nell’articolo 39*a*.
 
 ###### Art. 40 Blocco dell’accesso ai servizi a valore aggiunto
 
-<sup>1</sup> I fornitori di servizi di telecomunicazione garantiscono ai loro clienti la possibilità di bloccare l’accesso a tutti i numeri del tipo 0900, 0901 o 0906, singolarmente per ogni tipo.[^83]
+<sup>1</sup> I fornitori di servizi di telecomunicazione garantiscono ai loro clienti la possibilità di bloccare l’accesso a tutti i numeri del tipo 0900, 0901 o 0906, singolarmente per ogni tipo.[^82]
 
-<sup>2</sup> I fornitori di servizi di telecomunicazione che offrono l’accesso ai numeri brevi per servizi SMS e MMS (art. 15*a–*15*f* ORAT[^84]) consentono ai loro clienti di bloccare l’accesso a tutti i servizi SMS e MMS o soltanto a quelli a carattere erotico o pornografico. Questa possibilità deve comprendere il blocco della ricezione di questi servizi SMS e MMS.[^85]
+<sup>2</sup> I fornitori di servizi di telecomunicazione che offrono l’accesso ai numeri brevi per servizi SMS e MMS (art. 15*a–*15*f* ORAT[^83]) consentono ai loro clienti di bloccare l’accesso a tutti i servizi SMS e MMS o soltanto a quelli a carattere erotico o pornografico. Questa possibilità deve comprendere il blocco della ricezione di questi servizi SMS e MMS.[^84]
 
 <sup>3</sup> I fornitori di servizi di telecomunicazione riservano ai loro clienti la possibilità di bloccare l’accesso a tutti i servizi a valore aggiunto di cui all’articolo 35 capoverso 2 o solo a quelli a carattere erotico o pornografico.
 
@@ -672,11 +672,11 @@ Finché sussiste la possibilità di contestare la fattura, i clienti possono chi
 
 <sup>5</sup> I fornitori di servizi di telecomunicazione di cui ai capoversi 1, 2 e 3 segnalano ai loro clienti la possibilità di bloccare i servizi a valore aggiunto al momento in cui concludono il contratto e, in seguito, almeno una volta all’anno.
 
-###### Art. 41[^86] Tutela dei minorenni
+###### Art. 41[^85] Tutela dei minorenni
 
 <sup>1</sup> I fornitori di servizi di telecomunicazione bloccano l’accesso ai servizi a valore aggiunto ai clienti o agli utenti principali che non hanno ancora compiuto 16 anni, a condizione che siano a conoscenza della loro età.
 
-<sup>2</sup> L’accesso ai servizi di cui agli articoli 25–34 ORAT[^87] deve continuare a essere garantito.
+<sup>2</sup> L’accesso ai servizi di cui agli articoli 25–34 ORAT[^86] deve continuare a essere garantito.
 
 <sup>3</sup> I fornitori sbloccano l’accesso soltanto previo consenso di una persona autorizzata a esercitare la rappresentanza legale.
 
@@ -710,7 +710,7 @@ Può incaricare un delegato di esercitare il compito che spetta all’organo di 
 - c. si impegni a esercitare il suo compito in modo indipendente, imparziale, trasparente ed efficace; in particolare garantisce che le persone a cui affida la composizione delle controversie dispongano delle necessarie competenze professionali;
 - d. garantisca la trasparenza della sua attività di fronte all’UFCOM e a tutta la collettività; in particolare si impegna a pubblicare annualmente un rapporto sul suo operato.
 
-<sup>3</sup> L’UFCOM designa il delegato per una durata determinata. A tale scopo può indire una pubblica gara che non soggiace agli articoli 32 e seguenti dell’ordinanza dell’11 dicembre 1995[^88] sugli acquisti pubblici.
+<sup>3</sup> L’UFCOM designa il delegato per una durata determinata. A tale scopo può indire una pubblica gara che non soggiace agli articoli 32 e seguenti dell’ordinanza dell’11 dicembre 1995[^87] sugli acquisti pubblici.
 
 <sup>4</sup> La delega deve essere fatta sotto forma di contratto di diritto amministrativo.
 
@@ -759,25 +759,25 @@ Una richiesta di conciliazione può essere accolta solo se:
 
 <sup>2</sup> Su richiesta, i fornitori di servizi di telecomunicazione o di servizi a valore aggiunto trasmettono all’organo di conciliazione i dati relativi al traffico delle telecomunicazioni e gli altri dati personali dei loro clienti necessari per comporre la controversia, purché ne siano in possesso.
 
-<sup>3</sup> I fornitori di servizi di telecomunicazione informano i loro clienti dell’esistenza dell’organo di conciliazione su ogni fattura. Nel caso delle comunicazioni prepagate, sono tenuti a farlo ad ogni ricarica effettuata dal cliente titolare del collegamento. Devono sempre segnalare che l’organo di conciliazione è competente anche per controversie in materia di servizi a valore aggiunto.[^89]
+<sup>3</sup> I fornitori di servizi di telecomunicazione informano i loro clienti dell’esistenza dell’organo di conciliazione su ogni fattura. Nel caso delle comunicazioni prepagate, sono tenuti a farlo ad ogni ricarica effettuata dal cliente titolare del collegamento. Devono sempre segnalare che l’organo di conciliazione è competente anche per controversie in materia di servizi a valore aggiunto.[^88]
 
 ###### Art. 48 Protezione dei dati
 
-<sup>1</sup> L’organo di conciliazione può trattare i dati personali concernenti le parti della controversia purché sia necessario all’adempimento dei compiti affidatigli e all’ottenimento del pagamento dovuto dalle parti. Può conservare i dati in questione al massimo per cinque anni dopo la conclusione della procedura di conciliazione.[^90]
+<sup>1</sup> L’organo di conciliazione può trattare i dati personali concernenti le parti della controversia purché sia necessario all’adempimento dei compiti affidatigli e all’ottenimento del pagamento dovuto dalle parti. Può conservare i dati in questione al massimo per cinque anni dopo la conclusione della procedura di conciliazione.[^89]
 
-<sup>2</sup> Le persone incaricate dall’organo di conciliazione di svolgere un compito sono tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale[^91].[^92]
+<sup>2</sup> Le persone incaricate dall’organo di conciliazione di svolgere un compito sono tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale[^90].[^91]
 
 <sup>3</sup> L’organo di conciliazione può chiedere all’UFCOM di trasmettergli le informazioni personali necessarie per comporre la controversia. Può in particolare chiedergli informazioni riguardanti l’apertura di una procedura amministrativa e le sanzioni o misure amministrative decise nei confronti di un fornitore di servizi di telecomunicazione o di servizi a valore aggiunto.
 
 <sup>4</sup> L’organo di conciliazione può pubblicare le sue proposte di conciliazione su Internet, integralmente o in parte, ad eccezione del nome e di altre indicazioni sull’identità delle parti. Pubblica un compendio delle sue principali proposte.
 
-<sup>4bis</sup> Può pubblicare statistiche sul numero di casi suddivisi per fornitore di servizi di telecomunicazione o di servizi a valore aggiunto.[^93]
+<sup>4bis</sup> Può pubblicare statistiche sul numero di casi suddivisi per fornitore di servizi di telecomunicazione o di servizi a valore aggiunto.[^92]
 
-<sup>5</sup> Esso è tenuto a comunicare gratuitamente a un nuovo delegato o all’UFCOM i dati personali in suo possesso al momento in cui cessa le sue attività di conciliazione.[^94]
+<sup>5</sup> Esso è tenuto a comunicare gratuitamente a un nuovo delegato o all’UFCOM i dati personali in suo possesso al momento in cui cessa le sue attività di conciliazione.[^93]
 
 ###### Art. 49 Finanziamento
 
-<sup>1</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) o il delegato determina le tasse di procedura e le altre fonti di reddito volte a garantire il finanziamento dell’organo di conciliazione.[^95]
+<sup>1</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) o il delegato determina le tasse di procedura e le altre fonti di reddito volte a garantire il finanziamento dell’organo di conciliazione.[^94]
 
 <sup>2</sup> Le tasse di procedura chieste al cliente devono essere modiche, salvo che egli abbia aperto la procedura di conciliazione in modo palesemente abusivo.
 
@@ -808,7 +808,7 @@ Se accerta che il delegato non rispetta i suoi obblighi, l’UFCOM può:
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 51[^96] Aventi diritto
+###### Art. 51[^95] Aventi diritto
 
 Hanno diritto di accedere alle risorse e ai servizi del fornitore che detiene una posizione dominante sul mercato tutti i fornitori di servizi di telecomunicazione.
 
@@ -816,13 +816,13 @@ Hanno diritto di accedere alle risorse e ai servizi del fornitore che detiene un
 
 <sup>1</sup> Il fornitore di servizi di telecomunicazione che detiene una posizione dominante sul mercato garantisce ad altri fornitori, senza discriminazioni, un accesso ai suoi impianti e servizi e alle relative informazioni.
 
-<sup>2</sup> Ogni fornitore deve beneficiare delle medesime condizioni riservate alle unità aziendali, alle filiali e agli altri partner del fornitore che detiene una posizione dominante sul mercato.[^97]
+<sup>2</sup> Ogni fornitore deve beneficiare delle medesime condizioni riservate alle unità aziendali, alle filiali e agli altri partner del fornitore che detiene una posizione dominante sul mercato.[^96]
 
-<sup>2bis</sup> La differenza tra i prezzi di accesso proposti dal fornitore che detiene una posizione dominante sul mercato e i prezzi che questi applica al dettaglio deve permettere a un analogo fornitore efficace di realizzare ricavi a copertura dei costi.[^98]
+<sup>2bis</sup> La differenza tra i prezzi di accesso proposti dal fornitore che detiene una posizione dominante sul mercato e i prezzi che questi applica al dettaglio deve permettere a un analogo fornitore efficace di realizzare ricavi a copertura dei costi.[^97]
 
 <sup>3</sup> Il fornitore che detiene una posizione dominante sul mercato può costituire solo le riserve tecniche necessarie alla gestione, alla manutenzione corrente e alla sostituzione dei suoi impianti. Se gli altri fornitori lo richiedono, deve consentire loro di visitare i suoi impianti e, se del caso, deve giustificare per iscritto l’insufficienza di capacità.
 
-<sup>4</sup> Esso tratta sollecitamente le ordinazioni degli altri fornitori nell’ordine di arrivo. Può rifiutare un’ordinazione se vi sono dubbi fondati che corrisponda all’effettivo bisogno del fornitore richiedente.[^99]
+<sup>4</sup> Esso tratta sollecitamente le ordinazioni degli altri fornitori nell’ordine di arrivo. Può rifiutare un’ordinazione se vi sono dubbi fondati che corrisponda all’effettivo bisogno del fornitore richiedente.[^98]
 
 ###### Art. 53 Trasparenza
 
@@ -836,7 +836,7 @@ Hanno diritto di accedere alle risorse e ai servizi del fornitore che detiene un
 
 <sup>5</sup> Il fornitore che detiene una posizione dominante sul mercato pubblica periodicamente una statistica sulle prestazioni di accesso e di collocazione che comprende informazioni rilevanti in merito alla domanda, alle effettive disponibilità e ai termini di messa a disposizione. Per le prestazioni simili, paragona le informazioni sui propri clienti con quelle valide per altri fornitori.
 
-###### Art. 54[^100] Formazione dei prezzi in funzione dei costi: principio
+###### Art. 54[^99] Formazione dei prezzi in funzione dei costi: principio
 
 <sup>1</sup> I prezzi di accesso devono corrispondere al massimo ai costi causati dalla concessione dell’accesso a servizi e dispositivi secondo l’articolo 11 capoverso 1 LTC (*relevant costs*).
 
@@ -846,12 +846,12 @@ Se non è specificato altrimenti, il computo si fonda sui costi che un fornitore
 
 - a. i costi corrispondono ai costi di riacquisto di impianti moderni funzionalmente equivalenti (*modern equivalent assets, MEA*);
 - b. si considerano i costi supplementari a lungo termine delle componenti di rete utilizzate e quelli che derivano esclusivamente dalla fornitura di una prestazione di accesso (*long run incremental costs, LRIC*);
-- c.[^101] occorre aggiungere i costi congiunti proporzionali rilevanti e un supplemento costante per i costi comuni;
+- c.[^100] occorre aggiungere i costi congiunti proporzionali rilevanti e un supplemento costante per i costi comuni;
 - d. vi si aggiunge un reddito del capitale, usuale nel settore, per gli investimenti effettuati.
 
 <sup>3</sup> Le prestazioni di accesso devono essere calcolate e fatturate separatamente dagli altri servizi.
 
-###### Art. 54a[^102] Formazione dei prezzi in funzione dei costi: valutazione delle canalizzazioni di cavi
+###### Art. 54a[^101] Formazione dei prezzi in funzione dei costi: valutazione delle canalizzazioni di cavi
 
 <sup>1</sup> I costi delle canalizzazioni di cavi sono determinati sulla base dei costi sostenuti dal fornitore che detiene una posizione dominante sul mercato per la manutenzione e l’ampliamento delle canalizzazioni di cavi.
 
@@ -866,17 +866,17 @@ Per capitale impiegato si intende il capitale vincolato medio; esso è calcolato
 - a. nel primo anno contabile il capitale vincolato medio si calcola sottraendo il tasso per la manutenzione e l’ampliamento dell’infrastruttura dalla metà dell’investimento di riacquisto che un fornitore efficace ha effettuato nell’infrastruttura di canalizzazione di cavi e aggiungendo al risultato ottenuto gli investimenti effettuati l’anno precedente dal fornitore che detiene una posizione dominante sul mercato;
 - b. negli anni successivi il capitale vincolato medio è calcolato indicizzando il valore ottenuto l’anno precedente con l’indice medio dei costi di produzione nelle categorie di lavoro delle condotte industriali e pavimentazioni in un rapporto pari a 7:3; in seguito si sottrae dal valore ottenuto il tasso per la manutenzione e l’ampliamento dell’infrastruttura e si aggiungono gli investimenti effettuati l’anno precedente dal fornitore che detiene una posizione dominante sul mercato.
 
-###### Art. 54b[^103] Formazione dei prezzi in funzione dei costi: prezzo soglia
+###### Art. 54b[^102] Formazione dei prezzi in funzione dei costi: prezzo soglia
 
 <sup>1</sup> Per i prezzi di accesso calcolati secondo gli articoli 54 e 54*a* si applica un prezzo soglia.
 
 <sup>2</sup> Il prezzo soglia corrisponde ai costi di un fornitore efficace, che si compongono dei costi supplementari a breve termine delle componenti di rete utilizzate, dei costi supplementari a breve termine generati esclusivamente dalle prestazioni di accesso, nonché dai costi congiunti e dai costi comuni (*short run incremental costs plus,**SRIC+*).
 
-###### Art. 54c[^104] Formazione dei prezzi in funzione dei costi: prezzi discriminanti
+###### Art. 54c[^103] Formazione dei prezzi in funzione dei costi: prezzi discriminanti
 
 Se con l’applicazione degli articoli 54-54*b* non è possibile realizzare ricavi a copertura dei costi ai sensi dell’articolo 52 capoverso 2<sup>bis</sup>, i relativi prezzi di accesso sono calcolati sottraendo, dalla cifra d’affari che il fornitore che detiene una posizione dominante sul mercato consegue fornendo ai clienti finali servizi basati su una determinata forma d’accesso, i costi a valle per la fornitura di tali servizi e in seguito riportando il risultato ottenuto a un’unità (*retail minus*).
 
-###### Art. 55[^105] Interfacce
+###### Art. 55[^104] Interfacce
 
 <sup>1</sup> L’UFCOM pubblica un catalogo delle interfacce raccomandate per l’accesso e i relativi dati tecnici. In questo caso deve dare la precedenza alle interfacce armonizzate a livello internazionale.
 
@@ -936,11 +936,11 @@ Se, per determinare i costi di riacquisto di un impianto moderno funzionalmente 
 - a. il differente valore degli impianti risulta dai differenti ricavi che possono essere realizzati sul mercato dei clienti finali, considerando i differenti costi variabili a valle (*variable downstream costs*);
 - b. le differenti possibilità di realizzare ricavi e i costi variabili a valle si riferiscono ai servizi e ai pacchetti di servizi proposti con i differenti impianti;
 - c. con i differenti valori si forma un quoziente composto, al numeratore, dal valore di un impianto basato sulla coppia elicoidale metallica e, al denominatore, dal valore di un impianto moderno funzionalmente equivalente (metodo del quoziente);
-- d. i costi di riacquisto si ottengono moltiplicando il quoziente con i costi di riacquisto di un impianto moderno funzionalmente equivalente. [^106]
+- d. i costi di riacquisto si ottengono moltiplicando il quoziente con i costi di riacquisto di un impianto moderno funzionalmente equivalente. [^105]
 
-<sup>4</sup> In caso di accesso a una parte della rete locale, il fornitore che detiene una posizione dominante sul mercato può riservare nei suoi ripartitori il posto di cui ha bisogno per soddisfare la domanda dei propri clienti, prevista in un prossimo futuro, in materia di servizi forniti mediante tali ripartitori. Su richiesta fornisce le informazioni sulla domanda e sulle riserve previste e le relative giustificazioni.[^107]
+<sup>4</sup> In caso di accesso a una parte della rete locale, il fornitore che detiene una posizione dominante sul mercato può riservare nei suoi ripartitori il posto di cui ha bisogno per soddisfare la domanda dei propri clienti, prevista in un prossimo futuro, in materia di servizi forniti mediante tali ripartitori. Su richiesta fornisce le informazioni sulla domanda e sulle riserve previste e le relative giustificazioni.[^106]
 
-###### Art. 59 e 60[^108]
+###### Art. 59 e 60[^107]
 
 ###### Art. 61 Interconnessione
 
@@ -960,7 +960,7 @@ Il fornitore del servizio telefonico pubblico che detiene una posizione dominant
 - c. accesso ai servizi a valore aggiunto 08xx e 09xx;
 - d. connessione fisica tra gli impianti di telecomunicazione di diversi fornitori indispensabile alla connessione dei servizi.
 
-<sup>3</sup> Oltre ai prezzi di accesso basati sui minuti e sulle chiamate, il fornitore che detiene una posizione dominante sul mercato propone prezzi di accesso basati sulla capacità (*capacity based charges*), in funzione delle larghezze di banda massime richieste dal partner d’interconnessione.[^109]
+<sup>3</sup> Oltre ai prezzi di accesso basati sui minuti e sulle chiamate, il fornitore che detiene una posizione dominante sul mercato propone prezzi di accesso basati sulla capacità (*capacity based charges*), in funzione delle larghezze di banda massime richieste dal partner d’interconnessione.[^108]
 
 <sup>4</sup>
 
@@ -968,7 +968,7 @@ Se, per determinare i costi di riacquisto di un impianto moderno funzionalmente 
 
 - a. il primo anno, i costi secondo l’articolo 54 capoverso 2 sono stabiliti per due terzi sulla base dell’impianto precedente usato per l’ultima volta e per un terzo sulla base del nuovo impianto;
 - b. l’anno successivo, i costi secondo l’articolo 54 capoverso 2 sono stabiliti per un terzo sulla base dell’impianto precedente usato per l’ultima volta e per due terzi sulla base del nuovo impianto;
-- c. negli anni successivi, i costi secondo l’articolo 54 capoverso 2 sono stabiliti interamente sulla base del nuovo impianto. [^110]
+- c. negli anni successivi, i costi secondo l’articolo 54 capoverso 2 sono stabiliti interamente sulla base del nuovo impianto. [^109]
 
 ###### Art. 62 Linee affittate
 
@@ -986,7 +986,7 @@ Se, per determinare i costi di riacquisto di un impianto moderno funzionalmente 
 
 - a. il primo anno, i costi secondo l’articolo 54 capoverso 2 sono stabiliti per due terzi sulla base dell’impianto precedente usato per l’ultima volta e per un terzo sulla base del nuovo impianto;
 - b. l’anno successivo, i costi secondo l’articolo 54 capoverso 2 sono stabiliti per un terzo sulla base dell’impianto precedente usato per l’ultima volta e per due terzi sulla base del nuovo impianto;
-- c. negli anni successivi, i costi secondo l’articolo 54 capoverso 2 sono stabiliti interamente sulla base del nuovo impianto.[^111]
+- c. negli anni successivi, i costi secondo l’articolo 54 capoverso 2 sono stabiliti interamente sulla base del nuovo impianto.[^110]
 
 ###### Art. 63 Accesso alle canalizzazioni di cavi
 
@@ -1007,7 +1007,7 @@ Il sistema online del fornitore che detiene una posizione dominante sul mercato 
 
 ## Sezione 3: Accordi in materia d’accesso e procedure
 
-###### Art. 63a[^112] Applicazione
+###### Art. 63a[^111] Applicazione
 
 Gli articoli 64–68 si applicano soltanto agli accordi in materia d’accesso stipulati con un fornitore che detiene una posizione dominante sul mercato.
 
@@ -1052,7 +1052,7 @@ L’indicazione che un cliente ha scelto liberamente un fornitore per le sue com
 
 Su richiesta, l’UFCOM consente la consultazione di accordi e decisioni in materia di accesso.
 
-###### Art. 69[^113]
+###### Art. 69[^112]
 
 ###### Art. 70 Richiesta di decisione in materia di accesso
 
@@ -1062,10 +1062,10 @@ Le domande di decisione in materia di accesso devono comprendere i dati seguenti
 
 - a. le conclusioni;
 - b. i fatti essenziali;
-- c.[^114] il formulario dell’UFCOM, se la domanda è motivata dalla posizione dominante della controparte e se quest’ultima contesta il fatto di occupare una posizione dominante;
-- d.[^115] ...
+- c.[^113] il formulario dell’UFCOM, se la domanda è motivata dalla posizione dominante della controparte e se quest’ultima contesta il fatto di occupare una posizione dominante;
+- d.[^114] ...
 
-<sup>2</sup> ... [^116]
+<sup>2</sup> ... [^115]
 
 <sup>3</sup> L’UFCOM è incaricato dell’istruzione. Se ritiene che la richiesta presentata sia incompleta o poco chiara, concede al richiedente un breve termine supplementare per regolarizzarla, avvisandolo che se le lacune non saranno debitamente colmate entro tale termine, proporrà alla ComCom di dichiarare la richiesta irricevibile.
 
@@ -1089,7 +1089,7 @@ Nel quadro dell’istruzione, l’UFCOM può aprire un’udienza di conciliazion
 
 <sup>3</sup> Se il fornitore che detiene una posizione dominante sul mercato non è in grado di provare che rispetta il principio di formazione dei prezzi in funzione dei costi, la ComCom decide sulla base dei valori paragonabili usuali nel mercato o nel settore in questione. Può anche fissare i prezzi ricorrendo a modelizzazioni di prezzi e costi, o sulla base di altri metodi appropriati, in particolare se non sono disponibili valori paragonabili.
 
-# Capitolo 8: Utilizzazione di fondi di uso comune, altri collegamenti e coutenza[^117]
+# Capitolo 8: Utilizzazione di fondi di uso comune, altri collegamenti e coutenza[^116]
 
 ###### Art. 75 Coordinamento con altri progetti di costruzione
 
@@ -1128,21 +1128,21 @@ Di norma, i costi dello spostamento sono assunti dal fornitore. Tuttavia, il pro
 
 <sup>4</sup> L’articolo 76 capoverso 2 lettera a non si applica alle strade, ad eccezione delle strade di accesso.
 
-###### Art. 78a[^118] Coutenza di impianti di raccordo all’immobile preesistenti
+###### Art. 78a[^117] Coutenza di impianti di raccordo all’immobile preesistenti
 
 L’obbligo dei proprietari dell’immobile di tollerare altri collegamenti via cavo secondo l’articolo 35*a* capoverso 1 LTC nonché di concedere l’accesso al punto d’entrata nell’edificio e di tollerare la coutenza di impianti domestici preesistenti secondo l’articolo 35*b* capoverso 1 LTC comprende anche:
 
 - a. se le capacità sono sufficienti: l’obbligo di tollerare la coutenza delle canalizzazioni di cavi preesistenti che servono per il raccordo all’immobile;
 - b. se le capacità sono insufficienti: l’obbligo di tollerare la realizzazione di ulteriori impianti che servono per il raccordo all’immobile.
 
-###### Art. 78b[^119] Coutenza di impianti dell’edificio preesistenti
+###### Art. 78b[^118] Coutenza di impianti dell’edificio preesistenti
 
 L’obbligo dei proprietari dell’immobile e dei fornitori di servizi di telecomunicazione di tollerare la coutenza di impianti domestici preesistenti secondo l’articolo 35*b* capoverso 1 LTC comprende anche l’obbligo di tollerare:
 
 - a. la coutenza degli allacciamenti elettrici;
 - b. l’installazione di impianti che consentono a un fornitore che li coutilizza di fornire i propri servizi di telecomunicazione.
 
-###### Art. 78c[^120] Regole comuni per la coutenza di impianti di raccordo all’immobile e di impianti dell’edificio preesistenti
+###### Art. 78c[^119] Regole comuni per la coutenza di impianti di raccordo all’immobile e di impianti dell’edificio preesistenti
 
 <sup>1</sup> Se, per fornire i propri servizi di telecomunicazione, un fornitore di servizi di telecomunicazione vuole utilizzare in comune impianti di raccordo all’immobile o impianti dell’edificio preesistenti, è tenuto a informare il proprietario dell’immobile e i fornitori preesistenti.
 
@@ -1156,13 +1156,13 @@ L’obbligo dei proprietari dell’immobile e dei fornitori di servizi di teleco
 
 <sup>6</sup> La procedura per la composizione di controversie sull’accesso al punto d’entrata nell’edificio e la coutenza di impianti domestici è disciplinata per analogia dagli articoli 70–74.
 
-###### Art. 79[^121] Coutenza di impianti secondo l’articolo 36 capoverso 2 LTC
+###### Art. 79[^120] Coutenza di impianti secondo l’articolo 36 capoverso 2 LTC
 
 È considerato un rimborso adeguato per la coutenza di impianti di altri fornitori secondo l’articolo 36 capoverso 2 LTC la parte corrispondente dei costi totali.
 
-# Capitolo 9: Segreto delle telecomunicazioni, protezione dei dati e protezione<br>dei bambini e dei giovani[^122]
+# Capitolo 9: Segreto delle telecomunicazioni, protezione dei dati e protezione<br>dei bambini e dei giovani[^121]
 
-###### Art. 80[^123] Trattamento dei dati relativi al traffico
+###### Art. 80[^122] Trattamento dei dati relativi al traffico
 
 <sup>1</sup>
 
@@ -1175,21 +1175,21 @@ I fornitori di servizi di telecomunicazione possono trattare i dati relativi al 
 
 <sup>2</sup> Per altri scopi possono trattare i dati relativi al traffico soltanto in forma anonima e previo consenso dei clienti in questione.
 
-###### Art. 81 Comunicazione dei dati impiegati per l’allestimento della fattura[^124]
+###### Art. 81 Comunicazione dei dati impiegati per l’allestimento della fattura[^123]
 
-<sup>1</sup> Finché sussiste la possibilità di contestare la fattura, i clienti possono chiedere al loro fornitore di servizi di telecomunicazione che comunichi loro, su singola richiesta o regolarmente a ogni fattura, tutti i dati utilizzati per la fatturazione. Se sono impiegati per la fatturazione, i numeri di chiamata dei collegamenti entranti devono essere indicati senza le ultime quattro cifre.[^125]
+<sup>1</sup> Finché sussiste la possibilità di contestare la fattura, i clienti possono chiedere al loro fornitore di servizi di telecomunicazione che comunichi loro, su singola richiesta o regolarmente a ogni fattura, tutti i dati utilizzati per la fatturazione. Se sono impiegati per la fatturazione, i numeri di chiamata dei collegamenti entranti devono essere indicati senza le ultime quattro cifre.[^124]
 
-<sup>2</sup> I dati non possono essere comunicati in caso di chiamate all’assistenza telefonica per bambini e giovani ai sensi dell’articolo 28 lettera f ORAT[^126].[^127]
+<sup>2</sup> I dati non possono essere comunicati in caso di chiamate all’assistenza telefonica per bambini e giovani ai sensi dell’articolo 28 lettera f ORAT[^125].[^126]
 
 <sup>3</sup> Per le comunicazioni prepagate, i dati devono essere forniti, su richiesta, durante un mese dopo l’addebito del rimborso.
 
 <sup>4</sup> Se un cliente contesta la fattura di un servizio a valore aggiunto oppure non la paga entro i termini stabiliti, il fornitore di servizi di telecomunicazione può comunicare al fornitore del servizio in questione i dati personali del cliente che ha a disposizione e che sono necessari a far valere il credito.
 
-###### Art. 82[^128] Comunicazione dei dati in caso di chiamate abusive e di pubblicità sleale
+###### Art. 82[^127] Comunicazione dei dati in caso di chiamate abusive e di pubblicità sleale
 
 <sup>1</sup>
 
-Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente oppure che ha ricevuto pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettere o, u o v della legge federale del 19 dicembre 1986[^129] contro la concorrenza sleale (LCSl), il fornitore di servizi di telecomunicazione è tenuto a comunicargli i dati seguenti, purché siano in suo possesso:
+Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente oppure che ha ricevuto pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettere o, u o v della legge federale del 19 dicembre 1986[^128] contro la concorrenza sleale (LCSl), il fornitore di servizi di telecomunicazione è tenuto a comunicargli i dati seguenti, purché siano in suo possesso:
 
 - a. data, ora e durata delle comunicazioni, oppure data e ora dei messaggi;
 - b. gli elementi d’indirizzo nonché i nomi e gli indirizzi dei titolari dei collegamenti dai quali sono pervenute le chiamate abusive oppure la pubblicità sleale.
@@ -1198,9 +1198,9 @@ Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente 
 
 <sup>3</sup> Se le chiamate abusive o la pubblicità sleale provengono da collegamenti di clienti di un altro fornitore, tutti i fornitori che partecipano alla comunicazione devono fornire le informazioni necessarie al fornitore tenuto a comunicare i dati secondo il capoverso 1.
 
-###### Art. 83[^130] Lotta contro la pubblicità sleale
+###### Art. 83[^129] Lotta contro la pubblicità sleale
 
-<sup>1</sup> Purché la tecnica lo consenta, i fornitori di servizi di telecomunicazione devono proteggere i loro clienti dalla pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettera o, u o v LCSl[^131].
+<sup>1</sup> Purché la tecnica lo consenta, i fornitori di servizi di telecomunicazione devono proteggere i loro clienti dalla pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettera o, u o v LCSl[^130].
 
 <sup>2</sup> A questo scopo, gestiscono e mettono a disposizione dei clienti un mezzo appropriato. Al momento della conclusione del contratto e una volta l’anno informano i clienti in merito ai vantaggi e agli svantaggi di tale mezzo. I clienti devono poter disattivare e riattivare gratuitamente e in qualsiasi momento tale mezzo.
 
@@ -1222,7 +1222,7 @@ Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente 
 
 <sup>2</sup> Al momento di concludere il contratto di abbonamento, i fornitori di servizi di telecomunicazione devono indicare esplicitamente ai loro clienti tale possibilità.
 
-<sup>3</sup> In ogni caso, essi devono garantire l’indicazione del numero chiamante per le chiamate di cui va garantita la localizzazione ai sensi degli articoli 29 capoverso 1 e 90 capoverso 5, e per le chiamate al servizio di trascrizione per audiolesi conformemente all’articolo 15 capoverso 1 lettera e. Eccezion fatta per il proprio servizio guasti, i fornitori non devono consentire a nessun altro cliente di conoscere il numero chiamante dei clienti che hanno scelto il servizio di soppressione dell’indicazione.[^132]
+<sup>3</sup> In ogni caso, essi devono garantire l’indicazione del numero chiamante per le chiamate di cui va garantita la localizzazione ai sensi degli articoli 29 capoverso 1 e 90 capoverso 5, e per le chiamate al servizio di trascrizione per audiolesi conformemente all’articolo 15 capoverso 1 lettera e. Eccezion fatta per il proprio servizio guasti, i fornitori non devono consentire a nessun altro cliente di conoscere il numero chiamante dei clienti che hanno scelto il servizio di soppressione dell’indicazione.[^131]
 
 ###### Art. 85 Indicazione del numero chiamato
 
@@ -1242,31 +1242,31 @@ Se tecnicamente possibile a costi ragionevoli, i fornitori di servizi di telecom
 
 ###### Art. 88 Elenchi telefonici
 
-<sup>1</sup> I clienti che figurano in un elenco hanno il diritto di far indicare chiaramente che non desiderano ricevere messaggi pubblicitari da parte di persone con cui non intrattengono una relazione commerciale, e che i loro dati non possono essere comunicati ai fini della pubblicità diretta.[^133]
+<sup>1</sup> I clienti che figurano in un elenco hanno il diritto di far indicare chiaramente che non desiderano ricevere messaggi pubblicitari da parte di persone con cui non intrattengono una relazione commerciale, e che i loro dati non possono essere comunicati ai fini della pubblicità diretta.[^132]
 
-<sup>2</sup> e <sup>3</sup> ...[^134]
+<sup>2</sup> e <sup>3</sup> ...[^133]
 
 <sup>4</sup> Il fornitore di un elenco online deve adottare i provvedimenti tecnici e organizzativi adeguati per impedire che il contenuto di un’iscrizione o di una parte dell’elenco sia modificato o soppresso da una persona non autorizzata.
 
 ###### Art. 89 Legislazione sulla protezione dei dati
 
-Per quanto la presente ordinanza non disponga altrimenti, è applicabile la legge federale del 19 giugno 1992[^135] sulla protezione dei dati.
+Per quanto la presente ordinanza non disponga altrimenti, è applicabile la legge federale del 19 giugno 1992[^134] sulla protezione dei dati.
 
-###### Art. 89a[^136] Informazioni sulla protezione dei bambini e dei giovani
+###### Art. 89a[^135] Informazioni sulla protezione dei bambini e dei giovani
 
 I fornitori di servizi d’accesso a Internet informano i loro clienti sulle possibili misure di protezione dei bambini e dei giovani in Internet. Offrono ai propri clienti un sostegno individuale nell’applicazione di misure concrete di protezione.
 
-###### Art. 89b[^137] Pornografia vietata
+###### Art. 89b[^136] Pornografia vietata
 
 <sup>1</sup> I fornitori di servizi d’accesso a Internet fanno in modo di poter ottenere le segnalazioni dell’Ufficio federale di polizia di cui all’articolo 46*a*capoverso 3 primo periodo LTC. Applicano immediatamente nei propri sistemi le misure necessarie a seguito delle segnalazioni*.*
 
 <sup>2</sup> Provvedono affinché terzi possano segnalare loro per scritto dei casi conformemente all’articolo 46*a* capoverso 3 secondo periodo LTC. Segnalano immediatamente all’Ufficio federale di polizia tutti i casi sospetti.
 
-# Capitolo 10: Interessi nazionali importanti[^138]
+# Capitolo 10: Interessi nazionali importanti[^137]
 
-## Sezione 1: Comunicazione a garanzia della sicurezza[^139]
+## Sezione 1: Comunicazione a garanzia della sicurezza[^138]
 
-###### Art. 90[^140] Prestazioni
+###### Art. 90[^139] Prestazioni
 
 <sup>1</sup>
 
@@ -1283,17 +1283,17 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>5</sup> Su richiesta degli organi autorizzati, l’UFCOM designa i numeri per i quali deve essere garantito il servizio di localizzazione delle chiamate. Per tali numeri gli organi hanno accesso al servizio di cui all’articolo 29*b*.
 
-###### Art. 91[^141]
+###### Art. 91[^140]
 
 ###### Art. 92 Designazione dei fornitori
 
-<sup>1</sup> In linea di principio, gli organi di cui all’articolo 47 capoverso 1 LTC ordinano le prestazioni necessarie presso un fornitore di servizi di telecomunicazione di loro scelta, sulla base di un contratto.[^142]
+<sup>1</sup> In linea di principio, gli organi di cui all’articolo 47 capoverso 1 LTC ordinano le prestazioni necessarie presso un fornitore di servizi di telecomunicazione di loro scelta, sulla base di un contratto.[^141]
 
-<sup>2</sup> Se la pubblica gara è stata infruttuosa, dietro presentazione dei documenti della pubblica gara possono chiedere all’UFCOM di obbligare un fornitore a mettere a disposizione i servizi necessari.[^143]
+<sup>2</sup> Se la pubblica gara è stata infruttuosa, dietro presentazione dei documenti della pubblica gara possono chiedere all’UFCOM di obbligare un fornitore a mettere a disposizione i servizi necessari.[^142]
 
 <sup>3</sup> Il Consiglio federale può obbligare i fornitori di servizi di telecomunicazione i cui impianti o servizi sono importanti in situazioni straordinarie ad organizzarsi in previsione di simili situazioni.
 
-###### Art. 93[^144] Indennità
+###### Art. 93[^143] Indennità
 
 <sup>1</sup> L’indennità spettante ai fornitori di servizi di telecomunicazione per le loro prestazioni è stipulata in un contratto con gli organi di cui all’articolo 47 capoverso 1 LTC. Per l’indennità vanno considerati in linea di principio i prezzi di mercato correnti delle prestazioni richieste.
 
@@ -1305,7 +1305,7 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 ## Sezione 2: Limitazione del traffico delle telecomunicazioni
 
-###### Art. 94[^145] Provvedimenti
+###### Art. 94[^144] Provvedimenti
 
 <sup>1</sup> Purché la tecnica impiegata lo consenta, il DATEC può ordinare che, in situazioni straordinarie, si effettuino restrizioni al traffico civile delle telecomunicazioni a favore degli organi di cui all’articolo 47 capoverso 1 LTC.
 
@@ -1313,19 +1313,19 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>3</sup> I fornitori di servizi di telecomunicazione possono effettuare restrizioni al traffico civile delle telecomunicazioni a favore degli organi di cui all’articolo 47 capoverso 1 LTC per 36 ore al massimo, se constatano un sovraccarico della propria rete. Ne informano senza indugio l’UFCOM.
 
-###### Art. 95[^146] Provvedimenti preparatori
+###### Art. 95[^145] Provvedimenti preparatori
 
 <sup>1</sup> In collaborazione con i fornitori di servizi di telecomunicazione, la Commissione federale per la telematica in ambito di salvataggio e sicurezza prende i provvedimenti di cui all’articolo 94 capoversi 1 e 2.
 
 <sup>2</sup> Nella misura in cui le restrizioni di cui all’articolo 94 non comportino vantaggi commerciali per i fornitori, la Confederazione assume i costi dei provvedimenti preparatori.
 
-## Sezione 3: Sicurezza[^147]
+## Sezione 3: Sicurezza[^146]
 
 ###### Art. 96
 
 <sup>1</sup> I fornitori di servizi di telecomunicazione sono tenuti a segnalare senza indugio all’UFCOM le interferenze nell’esercizio della loro rete che toccano un numero rilevante di clienti.
 
-<sup>2</sup> L’UFCOM può emanare prescrizioni tecniche e amministrative sulla sicurezza e può dichiarare applicabili norme tecniche armonizzate a livello internazionale concernenti la sicurezza.[^148]
+<sup>2</sup> L’UFCOM può emanare prescrizioni tecniche e amministrative sulla sicurezza e può dichiarare applicabili norme tecniche armonizzate a livello internazionale concernenti la sicurezza.[^147]
 
 # Capitolo 11: Statistica ufficiale sulle telecomunicazioni
 
@@ -1335,7 +1335,7 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>2</sup> Garantisce la raccolta e il trattamento dei dati, nonché tutti i lavori statistici nell’ambito del capoverso 1.
 
-<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 giugno 1993[^149] sull’organizzazione della statistica federale.
+<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 giugno 1993[^148] sull’organizzazione della statistica federale.
 
 ###### Art. 98 Dati raccolti dall’UFCOM
 
@@ -1398,9 +1398,9 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 104
 
-<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^150] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
+<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^149] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
 
-<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^151]
+<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^150]
 
 # Capitolo 13: Disposizioni finali
 
@@ -1416,25 +1416,25 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 106 Diritto previgente: abrogazione
 
-L’ordinanza del 31 ottobre 2001[^152] sui servizi di telecomunicazione è abrogata.
+L’ordinanza del 31 ottobre 2001[^151] sui servizi di telecomunicazione è abrogata.
 
-###### Art. 106a[^153] Abrogazione di un altro atto normativo
+###### Art. 106a[^152] Abrogazione di un altro atto normativo
 
-L’ordinanza del DATEC del 15 dicembre 1997[^154] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
+L’ordinanza del DATEC del 15 dicembre 1997[^153] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
 
 ###### Art. 107 Modifica del diritto vigente
 
-...[^155]
+...[^154]
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 108[^156]
+###### Art. 108[^155]
 
-###### Art. 108a[^157] Disposizioni transitorie relative alla modifica del 2 dicembre 2016
+###### Art. 108a[^156] Disposizioni transitorie relative alla modifica del 2 dicembre 2016
 
 Sino al 31 dicembre 2021 il concessionario del servizio universale deve fornire ai clienti che lo richiedono un’interfaccia analogica o un’interfaccia ISDN (*Integrated Services Digital Network*) al punto terminale di rete. In tale caso non può addebitare alcun costo.
 
-###### Art. 108b[^158] Disposizione transitoria relativa alla modifica del 18 novembre 2020
+###### Art. 108b[^157] Disposizione transitoria relativa alla modifica del 18 novembre 2020
 
 I fornitori di servizi a valore aggiunto che, all’entrata in vigore della presente ordinanza, non hanno né sede né stabile organizzazione in Svizzera devono indicare entro sei mesi una sede o una stabile organizzazione in Svizzera.
 
@@ -1472,7 +1472,7 @@ I fornitori di servizi a valore aggiunto che, all’entrata in vigore della pres
 [^22]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
 [^23]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
 [^24]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^25]: In vigore il 1° set. 2021, ma le informazioni devono essere pubblicate soltanto dal 1° gennaio 2022 (RU 2020 6183).
+[^25]: Nuovo testo giusta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183). Il tenore del cpv. 2 lett. a deve essere pubblicate soltanto il 1° gen. 2022 (RU 2020 6183).
 [^26]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^27]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^28]: RS 942.211
@@ -1501,108 +1501,107 @@ I fornitori di servizi a valore aggiunto che, all’entrata in vigore della pres
 [^51]: RS 784.104
 [^52]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^53]: RS 784.104
-[^54]: In vigore il 1° gen. 2022 (RU 2020 6183).
-[^55]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^56]: In vigore il 1° gen. 2022 (RU 2020 6183).
+[^54]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2022 (RU 2020 6183; 2021 724).
+[^55]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021, il cpv. 4 dal 1° gen. 2022 (RU 2020 6183; 2021 724).
+[^56]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^57]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^58]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^59]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^60]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^61]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^62]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^63]: Raccomandazione dell’UIT-T. Tale raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra.
+[^60]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^61]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^62]: Raccomandazione dell’UIT-T. Tale raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra.
+[^63]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^64]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^65]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^66]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^67]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^68]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^69]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^70]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021, il cpv. 2 dal 1° lug 2021 (RU 2020 6183).
-[^71]: RS 784.104
-[^72]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^73]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^74]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^75]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^76]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-[^77]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
+[^69]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021, il cpv. 2 dal 1° lug 2021 (RU 2020 6183).
+[^70]: RS 784.104
+[^71]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^72]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^73]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^74]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^75]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+[^76]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
+[^77]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^78]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^79]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^80]: Introdotto dal n. I dell’O del 5 nov. 2014 (RU 2014 4161). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^81]: RS 784.104
-[^82]: RS 942.211
-[^83]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
-[^84]: RS 784.104
-[^85]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^86]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
-[^87]: RS 784.104
-[^88]: RS 172.056.11
+[^79]: Introdotto dal n. I dell’O del 5 nov. 2014 (RU 2014 4161). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^80]: RS 784.104
+[^81]: RS 942.211
+[^82]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
+[^83]: RS 784.104
+[^84]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^85]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
+[^86]: RS 784.104
+[^87]: RS 172.056.11
+[^88]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 [^89]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-[^90]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-[^91]: RS 311.0
-[^92]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^93]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^94]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+[^90]: RS 311.0
+[^91]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^92]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^93]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+[^94]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^95]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^96]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^97]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^98]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+[^96]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+[^97]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+[^98]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
 [^99]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^100]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^101]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^100]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^101]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
 [^102]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
 [^103]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^104]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+[^104]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
 [^105]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^106]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^107]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^108]: Abrogati dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
-[^109]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+[^106]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^107]: Abrogati dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^108]: Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
+[^109]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
 [^110]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^111]: Introdotto dal n. I dell’O del 14 mar. 2014, in vigore dal 1° lug. 2014 (RU 2014 729).
-[^112]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^113]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
-[^114]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-[^115]: Abrogata dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
-[^116]: Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
-[^117]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^111]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^112]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^113]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+[^114]: Abrogata dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
+[^115]: Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 5821).
+[^116]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^117]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^118]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^119]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^120]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^120]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^121]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^122]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^123]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^124]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^125]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^126]: RS 784.104
-[^127]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^128]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
-[^129]: RS 241
-[^130]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
-[^131]: RS 241
+[^124]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^125]: RS 784.104
+[^126]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^127]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
+[^128]: RS 241
+[^129]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
+[^130]: RS 241
+[^131]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^132]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^133]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^134]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4161).
-[^135]: RS 235.1
+[^133]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4161).
+[^134]: RS 235.1
+[^135]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^136]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^137]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^137]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^138]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^139]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^140]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^141]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^140]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^141]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^142]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^143]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^144]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^145]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^146]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^147]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^148]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^149]: RS 431.011
-[^150]: RS 0.784.02
-[^151]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^152]: [RU 2001 2759 3170, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
-[^153]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
-[^154]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^155]: Le mod. possono essere consultate alla RU 2007 945.
-[^156]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
-[^157]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
-[^158]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^148]: RS 431.011
+[^149]: RS 0.784.02
+[^150]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^151]: [RU 2001 2759 3170, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+[^152]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
+[^153]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^154]: Le mod. possono essere consultate alla RU 2007 945.
+[^155]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^156]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
+[^157]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
