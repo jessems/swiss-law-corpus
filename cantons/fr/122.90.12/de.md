@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.12"
 title: "Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.12/versions/5957/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.12/versions/8387/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5820"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung
 
-vom 29.06.2010 (Fassung in Kraft getreten am 01.04.2019)
+vom 29.06.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,11 +29,11 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die folgenden Verwaltungseinheiten haben bereits eine Bewilligung für die leistungsorientierte Führung im Sinne von Artikel 59 SVOG und Abschnitt 5a des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates (FHG):
+<sup>1</sup> Die folgenden Verwaltungseinheiten haben bereits eine Bewilligung für die leistungsorientierte Führung im Sinne von Artikel 59 SVOG[^1] und Abschnitt 5a des Gesetzes vom 25. November 1994 über den Finanzhaushalt des Staates (FHG)[^2]:
 
 - a) das Amt für Kulturgüter (KGA);
 - b) das Amt für Wald und Natur (WNA);
-- c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
+- c) Grangeneuve;
 - d) das Tiefbauamt (TBA);
 - e) das Amt für Archäologie (AAFR);
 - f) die Finanzverwaltung (FinV);
@@ -58,6 +58,7 @@ beschliesst:
 |---|---|---|---|---|
 | 29.06.2010 | Erlass | Grunderlass | 29.06.2010 | 2010_078 |
 | 02.04.2019 | Art. 1 Abs. 1, b) | geändert | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 1 Abs. 1, c) | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -65,3 +66,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.06.2010 | 29.06.2010 | 2010_078 |
 | Art. 1 Abs. 1, b) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 1, c) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+
+[^1]: RSF 122.0.1
+[^2]: SGF 610.1
