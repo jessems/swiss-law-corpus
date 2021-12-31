@@ -4,8 +4,8 @@ sr: "946.231.148.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/659"
 title: "Verordnung vom 1. November 2006 über Massnahmen betreffend Libanon"
 lang: "de"
-version: "2006-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/659/20061102/de/xml/fedlex-data-admin-ch-eli-cc-2006-659-20061102-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/659/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-659-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen betreffend Libanon
 
-vom 1. November 2006 (Stand am 7. November 2006)
+vom 1. November 2006 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -40,7 +40,7 @@ Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zust
 
 <sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 1.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^5].
 
 ###### Art. 3 Strafbestimmungen
 
@@ -56,3 +56,4 @@ Diese Verordnung tritt am 2. November 2006 in Kraft.
 [^2]: S/RES/1701 (2006); abrufbar unter folgender Internet-Adresse der UNO: www.un.org/documents/scres.htm
 [^3]: SR 946.202
 [^4]: SR 514.51
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).

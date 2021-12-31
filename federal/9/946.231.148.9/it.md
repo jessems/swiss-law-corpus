@@ -4,18 +4,16 @@ sr: "946.231.148.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/659"
 title: "Ordinanza del 1° novembre 2006 che istituisce misure riguardanti il Libano"
 lang: "it"
-version: "2006-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/659/20061102/it/xml/fedlex-data-admin-ch-eli-cc-2006-659-20061102-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/659/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-659-20220101-it-xml-2.xml"
 format: "akn"
 ---
-
-946.231.148.9 (Stato 7 novembre 2006)
 
 946.231.148.9
 
 Ordinanza<br>che istituisce misure riguardanti il Libano
 
-del 1° novembre 2006 (Stato 7 novembre 2006)
+del 1° novembre 2006 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -41,7 +39,7 @@ D’intesa con gli uffici competenti del Dipartimento federale degli affari este
 
 <sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
 
-<sup>2</sup> Il controllo al confine spetta all’Amministrazione federale delle dogane.
+<sup>2</sup> Il controllo al confine spetta all’Ufficio federale della dogana e della sicurezza dei confini[^5].
 
 ###### Art. 3 Disposizioni penali
 
@@ -51,9 +49,10 @@ D’intesa con gli uffici competenti del Dipartimento federale degli affari este
 
 ###### Art. 4 Entrata in vigore
 
-La presente ordinanza entra in vigore il 2 novembre 2006.
+- [tab] La presente ordinanza entra in vigore il 2 novembre 2006.
 
 [^1]: RS 946.231
 [^2]: S/RES/1701 (2006); disponibile al seguente indirizzo internet dell’ONU: www.un.org/documents/scres.htm
 [^3]: RS 946.202
 [^4]: RS 514.51
+[^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
