@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-592-20200701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments vétérinaires
 
 (OMédV)
 
-du 18 août 2004 (Etat le 1<sup>er</sup> juillet 2020)
+du 18 août 2004 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -377,7 +377,15 @@ Les détenteurs qui déplacent dans une autre exploitation un animal domestiqué
 
 <sup>2</sup> Si une telle confirmation ne peut être établie, il y a lieu de joindre une copie du journal des traitements et d’y consigner la maladie ou la blessure dont il s’agit.
 
-<sup>3</sup> S’agissant des animaux à onglons, ces données doivent être consignées dans le document d’accompagnement au sens de l’art. 12 de l’ordonnance du 27 juin 1995 sur les épizooties[^55]; s’agissant des équidés, considérés comme animaux de rente, elles doivent être consignées dans le passeport équin. Pour les équidés qui sont abattus avant le 31 décembre de leur année de naissance, ces indications doivent figurer dans la confirmation d’enregistrement visée à l’art. 22, al. 2, de l’ordonnance du 26 octobre 2011 relative à la banque de données sur le trafic des animaux (BDTA)[^56].[^57]
+<sup>3</sup>
+
+Ces données doivent être consignées comme suit:
+
+- a. pour les animaux à onglons: dans le document d’accompagnement au sens de l’art. 12 de l’ordonnance du 27 juin 1995 sur les épizooties[^55];
+- b.
+  pour les équidés considérés comme animaux de rente:
+  - 1. dans le passeport équin,
+  - 2. dans la confirmation d’enregistrement visée à l’art. 27, al. 2, de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^56] pour les équidés qui sont abattus avant le 31 décembre de leur année de naissance.[^57]
 
 ###### Art. 24 Devoirs de diligence particuliers pour l’obtention de denrées alimentaires
 
@@ -923,7 +931,7 @@ Il est interdit de remettre à titre de stocks des médicaments qui contiennent 
 [^54]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
 [^55]: RS 916.401
 [^56]: RS 916.404.1
-[^57]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 26 oct. 2011 relative à la BDTA, en vigueur depuis le 1er janv. 2012 (RO 2011 5453).
+[^57]: Nouvelle teneur selon l’annexe 3 ch. II 3 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
 [^58]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 ch. II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe 3 ch. II 6, 2015 3629 5201 annexe ch. II 3. AS 2017 411 art. 62 al. 1]. Voir actuellement l’O du 16 déc. 2016 (RS 817.190).
 [^59]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).
 [^60]: Nouvelle teneur selon l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, en vigueur depuis le 1er janv. 2006 (RO 2005 5451).

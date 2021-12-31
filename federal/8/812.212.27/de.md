@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2004-592-20200701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Tierarzneimittel
 
 (Tierarzneimittelverordnung, TAMV)
 
-vom 18. August 2004 (Stand am 1. Juli 2020)
+vom 18. August 2004 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -57,7 +57,7 @@ Im Sinne dieser Verordnung gelten als:
   *Heimtiere*:
   - 1. Tiere von Arten, die nicht für die Lebensmittelproduktion zugelassen sind,
   - 2. Tiere der folgenden Arten, wenn sie nicht der Lebensmittelgewinnung dienen werden, sondern aus Interesse am Tier oder als Gefährte im Haushalt gehalten werden oder für eine solche Haltung vorgesehen sind: Equiden, Hausgeflügel, Hauskaninchen, in Gehegen gehaltenes Wild, Frösche, Zuchtreptilien, Fische, Krebstiere, Weichtiere und Stachelhäuter;
-- c.[^6] ...
+- c.[^6] …
 - d.[^7]
   *orale Gruppentherapie:* Behandlung einer Tiergruppe mit einer Arzneimittel-Vormischung über das Futter oder mit einem Fütterungsarzneimittel. Als Richtwert für eine Gruppe gilt:
   - 1. bei Kälbern: mindestens 10 Tiere,
@@ -150,7 +150,7 @@ Eine Medizinalperson darf verwendungsfertige Arzneimittel für Tiere, die in der
 
 <sup>3</sup> Abgabeberechtigt sind auch die kantonalen Bieneninspektorate.
 
-<sup>4</sup> Das Institut legt die Arzneimittel fest, die abgegeben werden dürfen. ...[^22]
+<sup>4</sup> Das Institut legt die Arzneimittel fest, die abgegeben werden dürfen. …[^22]
 
 ## 2. Abschnitt: Verschreibung und Abgabe von Tierarzneimitteln für Nutztiere
 
@@ -209,7 +209,7 @@ Besteht eine TAM-Vereinbarung, so darf die Tierärztin oder der Tierarzt für ei
 Für Nutztiere dürfen nur Arzneimittel umgewidmet werden:
 
 - a.[^31] die ausschliesslich Wirkstoffe enthalten, für die das EDI gestützt auf Artikel 10 Absatz 4 Buchstabe e LGV[^32] eine zulässige Höchstkonzentration für Rückstände pharmakologisch wirksamer Stoffe festgelegt oder eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat; oder
-- b.[^33] ...
+- b.[^33] …
 - c. deren Wirkstoffe, im Falle von homöopathischen und anthroposophischen Arzneimitteln, in einer Potenzierung von D6 oder höher vorliegen.
 
 <sup>2</sup> Verbotene Stoffe und Zubereitungen (Art. 10*c*) sind von einer Umwidmung ausgeschlossen.
@@ -377,7 +377,15 @@ Nutztierhalterinnen und Nutztierhalter, die ein domestiziertes Tier der zoologis
 
 <sup>2</sup> Kann die Bestätigung nicht ausgestellt werden, so ist eine Kopie des Behandlungsjournals abzugeben und darauf festzuhalten, um welche Krankheit oder Verletzung es sich handelt.
 
-<sup>3</sup> Diese Angaben sind für Klauentiere im Begleitdokument nach Artikel 12 der Tierseuchenverordnung vom 27. Juni 1995[^57] zu machen und für Equiden, die als Nutztiere gelten, im Equidenpass. Bei Equiden, die vor dem 31. Dezember ihres Geburtsjahres geschlachtet werden, sind diese Angaben in der Aufnahmebestätigung nach Artikel 22 Absatz 2 der Verordnung vom 26. Oktober 2011[^58] über die Tierverkehrsdatenbank (TVD-Verordnung) zu machen.[^59]
+<sup>3</sup>
+
+Diese Angaben sind wie folgt zu machen:
+
+- a. für Klauentiere: im Begleitdokument nach Artikel 12 der Tierseuchenverordnung vom 27. Juni 1995[^57];
+- b.
+  für Equiden, die als Nutztiere gelten:
+  - 1. im Equidenpass,
+  - 2. in der Aufnahmebestätigung nach Artikel 27 Absatz 2 der Verordnung vom 3. November 2021[^58] über die Identitas AG und die Tierverkehrsdatenbank für Equiden, die vor dem 31. Dezember ihres Geburtsjahres geschlachtet werden.[^59]
 
 ###### Art. 24 Besondere Sorgfaltspflichten beim Gewinnen von Lebensmitteln
 
@@ -527,7 +535,7 @@ Auf Verlangen des BLV haben zur Verfügung zu stellen:
 - b. fachtechnisch verantwortliche Tierärztinnen und Tierärzte, die Fütterungsarzneimittel oder Arzneimittel-Vormischungen verschreiben: die Angaben, die sie im elektronischen Rezeptformular festgehalten haben;
 - c. Behörden und Organisationen: die Daten, die für den Vollzug dieser Verordnung erforderlich sind.
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> …[^80]
 
 ###### Art. 36 Datensammlung
 
@@ -553,11 +561,11 @@ Das EDI passt den Anhang 2 und, in Absprache mit dem Eidgenössischen Departemen
 
 ###### Art. 39 Übergangsbestimmungen
 
-<sup>1</sup> ...[^85]
+<sup>1</sup> …[^85]
 
 <sup>2</sup> Die Kontrollorgane haben die Anforderungen nach Artikel 34 bis spätestens fünf Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
 
-<sup>3</sup> ...[^86]
+<sup>3</sup> …[^86]
 
 <sup>4</sup> Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19 Bst. c), dürfen bis 1. Januar 2007 verwendet werden.
 
@@ -841,7 +849,7 @@ Anhang 3
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^90]
+…[^90]
 
 Anhang 4
 
@@ -869,7 +877,7 @@ Arzneimittel, die folgende antimikrobiellen Wirkstoffe enthalten, dürfen nicht 
 - c. Fluorochinolone.
 
 [^1]: SR 812.21
-[^2]: [AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94 2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das Lebensmittelgesetz vom 20. Juni 2014 (SR 817.0).
+[^2]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das Lebensmittelgesetz vom 20. Juni 2014 (SR 817.0).
 [^3]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
 [^4]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
 [^5]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2311).
@@ -926,8 +934,8 @@ Arzneimittel, die folgende antimikrobiellen Wirkstoffe enthalten, dürfen nicht 
 [^56]: Fassung gemäss Anhang 4 Ziff. II 3 der V über die Produktesicherheit vom 19. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2583).
 [^57]: SR 916.401
 [^58]: SR 916.404.1
-[^59]: Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5453).
-[^60]: [AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169, 2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691 Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
+[^59]: Fassung gemäss Anhang 3 Ziff. II 3 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^60]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
 [^61]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
 [^62]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
 [^63]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
