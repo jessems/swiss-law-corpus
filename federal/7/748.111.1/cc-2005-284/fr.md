@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/284"
 title: "Ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l'espace aérien (OSS)"
 short: "OSS"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-284-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-284-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la sauvegarde de la souveraineté sur l’espace aérien
 
 (OSS)
 
-du 23 mars 2005 (Etat le 1<sup>er</sup> janvier 2018)
+du 23 mars 2005 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -34,7 +34,7 @@ La présente ordonnance fixe les mesures de sauvegarde de la souveraineté sur l
 
 Dans la présente ordonnance, on entend par:
 
-- a. *Souveraineté sur l’espace* *aérien:*droit d’un Etat de réglementer de manière contraignante l’utilisation de l’espace aérien au-dessus de son territoire et de faire appliquer cette réglementation.
+- a. *Souveraineté sur l’espace* *aérien:*droit d’un État de réglementer de manière contraignante l’utilisation de l’espace aérien au-dessus de son territoire et de faire appliquer cette réglementation.
 - b. *Navigation aérienne non restreinte:*libre utilisation de l’espace aérien conformément aux prescriptions internationales et au droit fédéral.
 - c. *Navigation aérienne restreinte:*restriction de la libre utilisation de l’espace aérien décidée par le Conseil fédéral.
 - d. *Période de tension accrue:*période pendant laquelle règne une situation de crise, sans que la navigation aérienne soit restreinte.
@@ -52,11 +52,11 @@ Dans la présente ordonnance, on entend par:
 
 <sup>2</sup> L’Office fédéral de l’aviation civile (OFAC) et les Forces aériennes agissent de concert et s’assistent mutuellement pour la mise en oeuvre de ces mesures.
 
-###### Art. 4[^6] Aéronefs militaires et autres aéronefs d’Etat étrangers
+###### Art. 4[^6] Aéronefs militaires et autres aéronefs d’État étrangers
 
-<sup>1</sup> Le survol du territoire suisse par des aéronefs militaires et d’autres aéronefs d’Etat étrangers ainsi que leur atterrissage sur territoire suisse requièrent une autorisation (diplomatic clearance).
+<sup>1</sup> Le survol du territoire suisse par des aéronefs militaires et d’autres aéronefs d’État étrangers ainsi que leur atterrissage sur territoire suisse requièrent une autorisation (diplomatic clearance).
 
-<sup>2</sup> Sous réserve de l’al. 4, l’OFAC délivre les autorisations pour les survols et les atterrissages conformément à l’annexe. Il les délivre en accord avec la Direction du droit international public, les Forces aériennes et le Secrétariat d’Etat à l’économie si ces services sont concernés.
+<sup>2</sup> Sous réserve de l’al. 4, l’OFAC délivre les autorisations pour les survols et les atterrissages conformément à l’annexe. Il les délivre en accord avec la Direction du droit international public, les Forces aériennes et le Secrétariat d’État à l’économie si ces services sont concernés.
 
 <sup>3</sup> Les Forces aériennes délivrent, en lieu et place de l’OFAC, les autorisations en dehors des heures de bureau. Les autorisations sont octroyées conformément aux conditions définies à l’al. 2. Les Forces aériennes décident dans les cas qui ne peuvent être reportés et informent immédiatement les services concernés selon l’al. 2.
 
@@ -85,7 +85,7 @@ Dans la présente ordonnance, on entend par:
 Lorsque les vols bénéficient des prestations du Service du contrôle de la circulation aérienne, les services de la navigation aérienne veillent notamment:
 
 - a. au respect des autorisations délivrées, afin de prévenir le survol de régions où se déroulent des opérations militaires;
-- b. au respect des conditions liées aux droits de survol accordés aux aéronefs d’Etat immatriculés à l’étranger.
+- b. au respect des conditions liées aux droits de survol accordés aux aéronefs d’État immatriculés à l’étranger.
 
 ###### Art. 7 Mesures de police aérienne
 
@@ -129,7 +129,7 @@ Les Forces aériennes prennent les mesures qui s’imposent en cas de violations
 
 <sup>1</sup> Lorsque, en vertu de l’art. 7 LA, le Conseil fédéral a restreint ou interdit l’usage de l’espace aérien suisse, l’utilisation de ce dernier requiert une autorisation du commandement des Forces aériennes.
 
-<sup>2</sup> Le commandement des Forces aériennes fixe, dans l’autorisation, les modalités de l’utilisation de l’espace aérien et des aérodromes. Il consulte au préalable la DDIP, l’OFAC, l’Office des transports de l’approvisionnement économique du pays et l’Administration fédérale des douanes.
+<sup>2</sup> Le commandement des Forces aériennes fixe, dans l’autorisation, les modalités de l’utilisation de l’espace aérien et des aérodromes. Il consulte au préalable la DDIP, l’OFAC, l’Office des transports de l’approvisionnement économique du pays et l’Office fédéral de la douane et de la sécurité des frontières[^11].
 
 <sup>3</sup> Les interdictions et les restrictions ne sont pas applicables aux aéronefs militaires suisses.
 
@@ -141,7 +141,7 @@ Les Forces aériennes prennent les mesures qui s’imposent en cas de violations
 
 <sup>3</sup> Le commandement des Forces aériennes fait part de la décision au requérant et en informe les services fédéraux intéressés.
 
-###### Art. 14[^11]
+###### Art. 14[^12]
 
 # Section 5 Rapports et information
 
@@ -165,8 +165,8 @@ Les Forces aériennes prennent les mesures qui s’imposent en cas de violations
 
 Sont abrogées:
 
-- a. l’ordonnance du 17 octobre 1984 sur la sauvegarde de la souveraineté sur l’espace aérien (OSS)[^12];
-- b. l’ordonnance du 8 novembre 1989 concernant la sauvegarde de la souveraineté sur l’espace aérien en cas de navigation aérienne non restreinte[^13].
+- a. l’ordonnance du 17 octobre 1984 sur la sauvegarde de la souveraineté sur l’espace aérien (OSS)[^13];
+- b. l’ordonnance du 8 novembre 1989 concernant la sauvegarde de la souveraineté sur l’espace aérien en cas de navigation aérienne non restreinte[^14].
 
 ###### Art. 18 Entrée en vigueur
 
@@ -176,17 +176,17 @@ Annexe
 
 (art. 4, al. 2)
 
-# Autorisations des survols et des atterrissages par des aéronefs militaires et d’autres aéronefs d’Etat étrangers
+# Autorisations des survols et des atterrissages par des aéronefs militaires et d’autres aéronefs d’État étrangers
 
 | Type d’autorisation | Conditions et restrictions | Accord requis | Information simultanée |
 |---|---|---|---|
 | 1. Survols et atterrissages de personnes, y compris de militaires non armés, ainsi que transports de matériel autre que des armes, munitions ou autre matériel de guerre, avec des aéronefs de transport. |  | – | DDPS/FA |
 | 2. Autorisations à l’année pour les survols et les atterrissages de personnes, y compris de militaires non armés, ainsi que transports de matériel autre que des armes, munitions ou autre matériel de guerre, en vue d’effectuer des vols d’instruction et des vols à but humanitaire. | 1. Les autorisations à l’année peuvent être octroyées pour autant que le nombre de vols le justifie.2. L’autorisation est octroyée uniquement pour les aéronefs mentionnés dans la demande. | – | DDPS/FA DFAE/DDIP |
 | 3. Survols et atterrissages d’aéronefs de transport qui ne peuvent pas bénéficier d’une autorisation conformément au ch. 1, notamment lors de mesures de maintien de la paix. |  | DDPS/FA DFAE/DDIP | SG-DDPS (Sipol) |
-| 4. Transports d’armes, de munitions ou d’autre matériel de guerre. | 1. Seules des autorisations uniques sont octroyées.2. L’autorisation est uniquement octroyée si le permis d’importation, d’exportation ou de transit correspondant a été délivré et si les exigences en matière de sécurité, conformément aux instructions techniques de l’Organisation de l’aviation civile internationale (OACI)[^14] relatives au transport aérien de marchandises dangereuses, sont remplies. | DEFR/SECO DDPS/FA DFAE/DDIP | – |
-| 5. Survols et atterrissages d’aéronefs militaires étrangers appartenant à une catégorie particulière tels que les aéronefs de reconnaissance et les aéronefs de combat non armés, notamment ceux qui participent à des meetings aériens, à des échanges de pilotes et à des compétitions. | 1. Seules des autorisations uniques sont octroyées.2. Les demandes doivent contenir les informations exigées dans la Publication aéronautique suisse (AIP)[^15] chap. GEN 1.2 1, ch. 5. | – | DDPS/FA |
+| 4. Transports d’armes, de munitions ou d’autre matériel de guerre. | 1. Seules des autorisations uniques sont octroyées.2. L’autorisation est uniquement octroyée si le permis d’importation, d’exportation ou de transit correspondant a été délivré et si les exigences en matière de sécurité, conformément aux instructions techniques de l’Organisation de l’aviation civile internationale (OACI)[^15] relatives au transport aérien de marchandises dangereuses, sont remplies. | DEFR/SECO DDPS/FA DFAE/DDIP | – |
+| 5. Survols et atterrissages d’aéronefs militaires étrangers appartenant à une catégorie particulière tels que les aéronefs de reconnaissance et les aéronefs de combat non armés, notamment ceux qui participent à des meetings aériens, à des échanges de pilotes et à des compétitions. | 1. Seules des autorisations uniques sont octroyées.2. Les demandes doivent contenir les informations exigées dans la Publication aéronautique suisse (AIP)[^16] chap. GEN 1.2 1, ch. 5. | – | DDPS/FA |
 | 6. Aéronefs militaires étrangers appartenant à une catégorie particulière tels que les aéronefs de reconnaissance et les aéronefs de combat non armés qui volent notamment à des fins d’entraînement. | 1. Seules des autorisations uniques sont octroyées.2. Les demandes doivent contenir les informations exigées dans le manuel sur la navigation aérienne (AIP)<sup>6</sup> chap. GEN 1.2 1, ch. 5. | DDPS/FA DFAE/DDIP | – |
-| 7. Autorisations à l’année pour les survols et les atterrissages d’aéronefs non armés, indépendamment du type d’aéronef, en mission pour l’ONU, l’OSCE et des Etats membres de l’OSCE dans le cadre d’activités de l’OSCE à titre de mesures diplomatiques et de maintien de la paix, telles que la mise en œuvre de mesures de confiance et de sécurité (MDCS), et en vertu d’accords à ciel ouvert (*Open Skies*[^16]). | Les autorisations à l’année peuvent être octroyées pour autant que le nombre de vols le justifie. | DDPS/FA DFAE/DDIP | SG-DDPS (Sipol) |
+| 7. Autorisations à l’année pour les survols et les atterrissages d’aéronefs non armés, indépendamment du type d’aéronef, en mission pour l’ONU, l’OSCE et des États membres de l’OSCE dans le cadre d’activités de l’OSCE à titre de mesures diplomatiques et de maintien de la paix, telles que la mise en œuvre de mesures de confiance et de sécurité (MDCS), et en vertu d’accords à ciel ouvert (*Open Skies*[^17]). | Les autorisations à l’année peuvent être octroyées pour autant que le nombre de vols le justifie. | DDPS/FA DFAE/DDIP | SG-DDPS (Sipol) |
 
 [^1]: RS 748.0
 [^2]: RS 510.10
@@ -198,9 +198,10 @@ Annexe
 [^8]: Les annexes ne sont pas publiées dans le RO. Elles peuvent être consultées ou obtenues à l’Office fédéral de l’aviation civile, 3003 Berne.
 [^9]: RS 0.748.0
 [^10]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7561).
-[^11]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7561).
-[^12]: [RO 1984 1195, 1997 814, 2001 509, 2003 253]
-[^13]: [RO 1989 2360, 2001 511]
-[^14]: Les prescriptions techniques sont publiées sous www.bazl.admin.ch > Documentation > Bases légales. Elles peuvent être consultées gratuitement en langue française ou anglaise auprès de l’OFAC et des services d’information des aéroports nationaux.
-[^15]: L’AIP (Aeronautical Information Publication) peut être obtenue contre paiement auprès de Skyguide, CP 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Elle peut également être consultée gratuitement auprès de l’OFAC, Mühlestrasse 2, 3063 Ittigen.
-[^16]: www.osce.org/fr/library/14128
+[^11]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^12]: Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7561).
+[^13]: [RO 1984 1195; 1997 814; 2001 509; 2003 253]
+[^14]: [RO 1989 2360; 2001 511]
+[^15]: Les prescriptions techniques sont publiées sous www.bazl.admin.ch > Documentation > Bases légales. Elles peuvent être consultées gratuitement en langue française ou anglaise auprès de l’OFAC et des services d’information des aéroports nationaux.
+[^16]: L’AIP (Aeronautical Information Publication) peut être obtenue contre paiement auprès de Skyguide, CP 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Elle peut également être consultée gratuitement auprès de l’OFAC, Mühlestrasse 2, 3063 Ittigen.
+[^17]: www.osce.org/fr/library/14128

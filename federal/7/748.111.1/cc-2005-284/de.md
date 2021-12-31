@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/284"
 title: "Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit (VWL)"
 short: "VWL"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2005-284-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-284-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Wahrung der Lufthoheit
 
 (VWL)
 
-vom 23. März 2005 (Stand am 1. Januar 2018)
+vom 23. März 2005 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -129,7 +129,7 @@ Kommt es zu einer Verletzung von Luftverkehrsregeln oder der Lufthoheit, so trif
 
 <sup>1</sup> Hat der Bundesrat gestützt auf Artikel 7 LFG die Benützung des schweizerischen Luftraums eingeschränkt oder verboten, so ist für die Benützung dieses Luftraums eine Bewilligung des Kommandos der Luftwaffe erforderlich.
 
-<sup>2</sup> Das Kommando der Luftwaffe bestimmt in der Bewilligung die Einzelheiten der Benützung des Luftraumes und der Flugplätze. Es hört vorher die Direktion für Völkerrecht, das BAZL, das Transportamt der wirtschaftlichen Landesversorgung und die Eidgenössische Zollverwaltung an.
+<sup>2</sup> Das Kommando der Luftwaffe bestimmt in der Bewilligung die Einzelheiten der Benützung des Luftraumes und der Flugplätze. Es hört vorher die Direktion für Völkerrecht, das BAZL, das Transportamt der wirtschaftlichen Landesversorgung und das Bundesamt für Zoll und Grenzsicherheit[^11] an.
 
 <sup>3</sup> Die Verbote und Einschränkungen gelten nicht für schweizerische Militärluftfahrzeuge.
 
@@ -141,7 +141,7 @@ Kommt es zu einer Verletzung von Luftverkehrsregeln oder der Lufthoheit, so trif
 
 <sup>3</sup> Das Kommando der Luftwaffe gibt dem Gesuchsteller den Entscheid bekannt und unterrichtet die interessierten Bundesstellen.
 
-###### Art. 14[^11]
+###### Art. 14[^12]
 
 # 5. Abschnitt: Berichterstattung und Information
 
@@ -165,8 +165,8 @@ Kommt es zu einer Verletzung von Luftverkehrsregeln oder der Lufthoheit, so trif
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 17. Oktober 1984[^12] über die Wahrung der Lufthoheit (VWL);
-- b. die Verordnung vom 8. November 1989[^13] über die Wahrung der Lufthoheit bei nicht eingeschränktem Luftverkehr.
+- a. die Verordnung vom 17. Oktober 1984[^13] über die Wahrung der Lufthoheit (VWL);
+- b. die Verordnung vom 8. November 1989[^14] über die Wahrung der Lufthoheit bei nicht eingeschränktem Luftverkehr.
 
 ###### Art. 18 Inkrafttreten
 
@@ -183,10 +183,10 @@ Anhang
 | 1. | Überflüge und Landungen von Personen, einschliesslich unbewaffneten Militärpersonen, sowie Transporte von anderem Material als Waffen, Munition und sonstigem Kriegsmaterial mit Transportluftfahrzeugen. |  |  |  | – | VBS/LW |
 | 2. | Jahresbewilligungen für Überflüge und Landungen von Personen, einschliesslich unbewaffneten Militärpersonen, sowie Transporte von anderem Material als Waffen, Munition und sonstigem Kriegsmaterial, für Ausbildungsflüge und für humanitäre Flüge. |  | 1. Jahresbewilligungen können erteilt werden, sofern die Anzahl Flüge dies rechtfertigt. 2. Die Bewilligung wird nur für die im Gesuch aufgeführten Luftfahrzeuge erteilt. |  | – | VBS/LW<br>EDA/DV |
 | 3. | Überflüge und Landungen von Transportluftfahrzeugen, die nicht nach Ziffer 1 bewilligt werden können, insbesondere für friedenssichernde Massnahmen. |  |  |  | VBS/LW<br>EDA/DV | GS-VBS (Sipol) |
-| 4. | Transporte von Waffen, Munition oder sonstigem Kriegsmaterial. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Die Bewilligung wird nur erteilt, sofern die entsprechenden Ein-, Ausfuhr- oder Transitbewilligungen vorhanden sind und die Sicherheitsanforderungen gemäss den technischen Vorschriften der Internationalen Zivilluftfahrt-Organisation (ICAO) für die Beförderung gefährlicher Güter <br>mit Luftfahrzeugen[^14] erfüllt werden. |  | WBF/SECO<br>VBS/LW<br>EDA/DV | – |
-| 5. | Überflüge und Landungen ausländischer Militärluftfahrzeuge besonderer Kategorie wie Aufklärungs- und nicht bewaffnete Kampfluftfahrzeuge, insbesondere für die Teilnahme an Flugschauen, Fliegeraustauschen oder Wettkämpfen. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Gesuche müssen die Angaben gemäss Luftfahrthandbuch (AIP)[^15] Kapitel GEN 1.2 1, Ziffer 5 enthalten. |  | – | VBS/LW |
+| 4. | Transporte von Waffen, Munition oder sonstigem Kriegsmaterial. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Die Bewilligung wird nur erteilt, sofern die entsprechenden Ein-, Ausfuhr- oder Transitbewilligungen vorhanden sind und die Sicherheitsanforderungen gemäss den technischen Vorschriften der Internationalen Zivilluftfahrt-Organisation (ICAO) für die Beförderung gefährlicher Güter <br>mit Luftfahrzeugen[^15] erfüllt werden. |  | WBF/SECO<br>VBS/LW<br>EDA/DV | – |
+| 5. | Überflüge und Landungen ausländischer Militärluftfahrzeuge besonderer Kategorie wie Aufklärungs- und nicht bewaffnete Kampfluftfahrzeuge, insbesondere für die Teilnahme an Flugschauen, Fliegeraustauschen oder Wettkämpfen. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Gesuche müssen die Angaben gemäss Luftfahrthandbuch (AIP)[^16] Kapitel GEN 1.2 1, Ziffer 5 enthalten. |  | – | VBS/LW |
 | 6. | Überflüge und Landungen ausländischer Militärluftfahrzeuge besonderer Kategorie wie Aufklärungs- und nicht bewaffnete Kampfluftfahrzeuge, insbesondere zu Trainingszwecken. |  | 1. Es werden nur Einzelbewilligungen erteilt.2. Gesuche müssen die Angaben gemäss Luftfahrthandbuch (AIP) Kapitel GEN 1.2 1, Ziffer 5 enthalten. |  | VBS/LW<br>EDA/DV | – |
-| 7. | Jahresbewilligungen für unbewaffnete Überflüge und Landungen, ungeachtet des Luftfahrzeugtyps, die von der UNO, der OSZE und OSZE-Teilnehmerstaaten im Rahmen von OSZE-Aktivitäten als diplomatische und friedenserhaltende Massnahmen wie die Durchführung von vertrauens- und sicherheitsbildenden Massnahmen (VSBM) und im Rahmen von Open-Sky-Abkommen[^16] erfolgen. |  | Jahresbewilligungen können erteilt werden, sofern die Anzahl Flüge dies rechtfertigt. |  | VBS/LW<br>EDA/DV | GS-VBS (Sipol) |
+| 7. | Jahresbewilligungen für unbewaffnete Überflüge und Landungen, ungeachtet des Luftfahrzeugtyps, die von der UNO, der OSZE und OSZE-Teilnehmerstaaten im Rahmen von OSZE-Aktivitäten als diplomatische und friedenserhaltende Massnahmen wie die Durchführung von vertrauens- und sicherheitsbildenden Massnahmen (VSBM) und im Rahmen von Open-Sky-Abkommen[^17] erfolgen. |  | Jahresbewilligungen können erteilt werden, sofern die Anzahl Flüge dies rechtfertigt. |  | VBS/LW<br>EDA/DV | GS-VBS (Sipol) |
 
 [^1]: SR 748.0
 [^2]: SR 510.10
@@ -198,9 +198,10 @@ Anhang
 [^8]: Die Anhänge sind in der AS nicht veröffentlicht. Sie können beim Bundesamt für Zivilluftfahrt, 3003 Bern eingesehen oder bezogen werden.
 [^9]: SR 0.748.0
 [^10]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7561).
-[^11]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7561).
-[^12]: [AS 1984 1195, 1997 814, 2001 509, 2003 253]
-[^13]: [AS 1989 2360, 2001 511]
-[^14]: Die technischen Vorschriften sind abrufbar unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen. Sie können beim BAZL und bei den Informationsstellen der Landesflughäfen in französischer und englischer Sprache kostenlos eingesehen werden.
-[^15]: Das AIP (Aeronautical Information Publication) kann gegen Bezahlung bei Skyguide, Postfach 23, 8602 Wangen bei Dübendorf, www.skyguide.ch bezogen oder kostenlos beim BAZL, Mühlestrasse 2, 3063 Ittigen eingesehen werden.
-[^16]: www.osce.org/de/library/14129
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^12]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7561).
+[^13]: [AS 1984 1195, 1997 814, 2001 509, 2003 253]
+[^14]: [AS 1989 2360, 2001 511]
+[^15]: Die technischen Vorschriften sind abrufbar unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen. Sie können beim BAZL und bei den Informationsstellen der Landesflughäfen in französischer und englischer Sprache kostenlos eingesehen werden.
+[^16]: Das AIP (Aeronautical Information Publication) kann gegen Bezahlung bei Skyguide, Postfach 23, 8602 Wangen bei Dübendorf, www.skyguide.ch bezogen oder kostenlos beim BAZL, Mühlestrasse 2, 3063 Ittigen eingesehen werden.
+[^17]: www.osce.org/de/library/14129

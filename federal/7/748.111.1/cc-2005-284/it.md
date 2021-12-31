@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/284"
 title: "Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS)"
 short: "OSS"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2005-284-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-284-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la salvaguardia della sovranità<br>sullo spazio aereo
 
 (OSS)
 
-del 23 marzo 2005 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 23 marzo 2005 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -129,7 +129,7 @@ In caso di violazione delle norme sulla navigazione aerea o della sovranità sul
 
 <sup>1</sup> Se, in virtù dell’articolo 7 LNA, il Consiglio federale ha limitato o vietato l’uso dello spazio aereo, per l’utilizzazione di tale spazio aereo è necessaria un’autorizzazione del Comando delle Forze aeree.
 
-<sup>2</sup> Il Comando delle Forze aeree stabilisce nell’autorizzazione i dettagli dell’utilizzazione dello spazio aereo e degli aerodromi. Consulta dapprima la Direzione del diritto internazionale pubblico, l’UFAC, l’Ufficio dei trasporti dell’approvvigionamento economico del Paese e l’Amministrazione federale delle dogane.
+<sup>2</sup> Il Comando delle Forze aeree stabilisce nell’autorizzazione i dettagli dell’utilizzazione dello spazio aereo e degli aerodromi. Consulta dapprima la Direzione del diritto internazionale pubblico, l’UFAC, l’Ufficio dei trasporti dell’approvvigionamento economico del Paese e l’Ufficio federale della dogana e della sicurezza dei confini[^11].
 
 <sup>3</sup> I divieti e le limitazioni non si applicano agli aeromobili militari svizzeri.
 
@@ -141,7 +141,7 @@ In caso di violazione delle norme sulla navigazione aerea o della sovranità sul
 
 <sup>3</sup> Il Comando delle Forze aeree notifica la decisione al richiedente e ne informa i servizi federali interessati.
 
-###### Art. 14[^11]
+###### Art. 14[^12]
 
 # Sezione 5: Rapporti e informazione
 
@@ -165,8 +165,8 @@ In caso di violazione delle norme sulla navigazione aerea o della sovranità sul
 
 Sono abrogate:
 
-- a. l’ordinanza del 17 ottobre 1984[^12] concernente la salvaguardia della sovranità dello spazio aereo;
-- b. l’ordinanza dell’8 novembre 1989[^13] concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata.
+- a. l’ordinanza del 17 ottobre 1984[^13] concernente la salvaguardia della sovranità dello spazio aereo;
+- b. l’ordinanza dell’8 novembre 1989[^14] concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata.
 
 ###### Art. 18 Entrata in vigore
 
@@ -183,10 +183,10 @@ Allegato
 | 1. | Sorvoli e atterraggi di persone, compresi militari non armati nonché trasporti di materiale diverso da armi, munizioni e altro materiale bellico con aeromobili da trasporto |  | – | DDPS/FA |
 | 2. | Autorizzazioni annuali per sorvoli e atterraggi di persone, compresi militari non armati nonché trasporti di materiale diverso da armi, munizioni e altro materiale bellico, per voli d’istruzione e voli a scopo umanitario | 1. Le autorizzazioni annuali possono essere rilasciate, se il numero di voli lo giustifica.2. L’autorizzazione è rilasciata soltanto per gli aeromobili menzionati nella domanda. | – | DDPS/FA DFAE/ DDIP |
 | 3. | Sorvoli e atterraggi di aeromobili da trasporto, che non possono essere autorizzati secondo il numero 1, segnatamente per misure di mantenimento della pace |  | DDPS/FA DFAE/DDIP | SG-DDPS (Sipol) |
-| 4. | Trasporti di armi, munizioni o altro materiale bellico | 1. Sono rilasciate soltanto autorizzazioni singole.2. L’autorizzazione è rilasciata soltanto se sono disponibili le relative autorizzazioni per l’importazione, l’esportazione o il transito e i requisiti in materia di sicurezza sono soddisfatti conformemente alle prescrizioni tecniche dell’Organizzazione dell’aviazione civile internazionale (ICAO)[^14]. | DEFR/SECODDPS/FA DFAE/DDIP | – |
-| 5. | Sorvoli e atterraggi di aeromobili militari stranieri appartenenti a determinate categorie, come gli aeromobili di ricognizione e gli aeromobili da combattimento non armati, segnatamente per la partecipazione ad airshow, lo scambio di piloti o la partecipazione a gare | 1. Sono rilasciate soltanto autorizzazioni singole.2. Le domande devono contenere i dati previsti dalla Pubblicazione svizzera d’informazioni aeronautiche (AIP)[^15], capitolo GEN 1.2 1, numero 5. | – | DDPS/FA |
+| 4. | Trasporti di armi, munizioni o altro materiale bellico | 1. Sono rilasciate soltanto autorizzazioni singole.2. L’autorizzazione è rilasciata soltanto se sono disponibili le relative autorizzazioni per l’importazione, l’esportazione o il transito e i requisiti in materia di sicurezza sono soddisfatti conformemente alle prescrizioni tecniche dell’Organizzazione dell’aviazione civile internazionale (ICAO)[^15]. | DEFR/SECODDPS/FA DFAE/DDIP | – |
+| 5. | Sorvoli e atterraggi di aeromobili militari stranieri appartenenti a determinate categorie, come gli aeromobili di ricognizione e gli aeromobili da combattimento non armati, segnatamente per la partecipazione ad airshow, lo scambio di piloti o la partecipazione a gare | 1. Sono rilasciate soltanto autorizzazioni singole.2. Le domande devono contenere i dati previsti dalla Pubblicazione svizzera d’informazioni aeronautiche (AIP)[^16], capitolo GEN 1.2 1, numero 5. | – | DDPS/FA |
 | 6. | Sorvoli e atterraggi di aeromobili militari stranieri appartenenti a determinate categorie, come gli aeromobili di ricognizione e gli aeromobili da combattimento non armati, segnatamente per scopi d’allenamento | 1. Sono rilasciate soltanto autorizzazioni singole.2. Le domande devono contenere i dati previsti dalla Pubblicazione svizzera d’informazioni aeronautiche (AIP), capitolo GEN 1.2 1, numero 5. | DDPS/FA DFAE/DDIP | – |
-| 7. | Autorizzazioni annuali per sorvoli non armati e atterraggi, indipendentemente dal tipo di aeromobile, che avvengono da parte dell’ONU, dell’OSCE e degli Stati membri dell’OSCE nel quadro di attività dell’OSCE quali misure a carattere diplomatico e misure per il mantenimento della pace come l’esecuzione di misure miranti a rafforzare la fiducia e la sicurezza (CSBM) e nel quadro dell’accordo *O**pen Sky*[^16] | Le autorizzazioni annuali possono essere rilasciate, se il numero di voli lo giustifica. | DDPS/FA DFAE/DDIP | SG-DDPS (Sipol) |
+| 7. | Autorizzazioni annuali per sorvoli non armati e atterraggi, indipendentemente dal tipo di aeromobile, che avvengono da parte dell’ONU, dell’OSCE e degli Stati membri dell’OSCE nel quadro di attività dell’OSCE quali misure a carattere diplomatico e misure per il mantenimento della pace come l’esecuzione di misure miranti a rafforzare la fiducia e la sicurezza (CSBM) e nel quadro dell’accordo *O**pen Sky*[^17] | Le autorizzazioni annuali possono essere rilasciate, se il numero di voli lo giustifica. | DDPS/FA DFAE/DDIP | SG-DDPS (Sipol) |
 
 [^1]: RS 748.0
 [^2]: RS 510.10
@@ -198,9 +198,10 @@ Allegato
 [^8]: Gli all. non sono pubblicati nella RU. Possono essere consultati od ottenuti presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
 [^9]: RS 0.748.0
 [^10]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto da 1° gen. 2018 (RU 2017 7561).
-[^11]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto da 1° gen. 2018 (RU 2017 7561).
-[^12]: [RU 1984 1195, 1997 814, 2001 509, 2003 253]
-[^13]: [RU 1989 2360, 2001 511]
-[^14]: Le prescrizioni tecniche possono essere consultate online sul sito dell’UFAC all’indirizzo www.bazl.admin.ch>Documentazione>Basi legali oppure presso l’UFAC e i servizi d’informazione degli aeroporti nazionali nelle lingue francese o inglese.
-[^15]: L’AIP (Aeronautical Information Publication) può essere ottenuta, dietro pagamento, presso Skyguide, Casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch oppure può essere consultata gratuitamente presso l’UFAC, Mühlestrasse 2, 3063 Ittigen.
-[^16]: www.osce.org/de/library/14129
+[^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^12]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto da 1° gen. 2018 (RU 2017 7561).
+[^13]: [RU 1984 1195, 1997 814, 2001 509, 2003 253]
+[^14]: [RU 1989 2360, 2001 511]
+[^15]: Le prescrizioni tecniche possono essere consultate online sul sito dell’UFAC all’indirizzo www.bazl.admin.ch>Documentazione>Basi legali oppure presso l’UFAC e i servizi d’informazione degli aeroporti nazionali nelle lingue francese o inglese.
+[^16]: L’AIP (Aeronautical Information Publication) può essere ottenuta, dietro pagamento, presso Skyguide, Casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch oppure può essere consultata gratuitamente presso l’UFAC, Mühlestrasse 2, 3063 Ittigen.
+[^17]: www.osce.org/de/library/14129
