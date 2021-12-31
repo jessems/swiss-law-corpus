@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea"
 lang: "de"
-version: "2021-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20210907/de/xml/fedlex-data-admin-ch-eli-cc-2010-117-20210907-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-117-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Guinea
 
-vom 24. Februar 2010 (Stand am 7. September 2021)
+vom 24. Februar 2010 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -56,7 +56,7 @@ In dieser Verordnung bedeuten:
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^6].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
@@ -68,21 +68,21 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 7 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^6]
+<sup>1</sup> Wer gegen Artikel 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^7]
 
 <sup>2</sup> Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Veröffentlichung und Inkrafttreten[^7]
+# 3. Abschnitt: Veröffentlichung und Inkrafttreten[^8]
 
-###### Art. 7a[^8] Veröffentlichung
+###### Art. 7a[^9] Veröffentlichung
 
 Der Inhalt von Anhang 2 wird in der Amtlichen Sammlung des Bundesrechts (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 
 ###### Art. 8 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. Dezember 2009[^9] über Massnahmen gegenüber Guinea wird aufgehoben.
+Die Verordnung vom 16. Dezember 2009[^10] über Massnahmen gegenüber Guinea wird aufgehoben.
 
 ###### Art. 9 Inkrafttreten
 
@@ -94,15 +94,16 @@ Anhang 2
 
 (Art. 2 und 4)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^10]
+# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^11]
 
 [^1]: SR 946.231
 [^2]: Aufgehoben gemäss Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Dez. 2014 (AS 2014 3709).
 [^3]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^5]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3709).
-[^6]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3709).
-[^7]: Fassung gemäss Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^8]: Eingefügt durch Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^9]: [AS 2009 6863]
-[^10]: In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussen-wirtschaft > Sanktionen/Embargos eingesehen werden.
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^7]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3709).
+[^8]: Fassung gemäss Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^9]: Eingefügt durch Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^10]: [AS 2009 6863]
+[^11]: In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussen-wirtschaft > Sanktionen/Embargos eingesehen werden.
