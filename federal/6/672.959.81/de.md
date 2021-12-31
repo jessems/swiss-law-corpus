@@ -4,8 +4,8 @@ sr: "672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/662"
 title: "Verordnung vom 19. Oktober 2005 zum schweizerisch-norwegischen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20070101/de/xml/fedlex-data-admin-ch-eli-cc-2005-662-20070101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-662-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>zum schweizerisch-norwegischen<br>Doppelbesteuerungsabkommen
 
-vom 19. Oktober 2005 (Stand am 1. Januar 2007)
+vom 19. Oktober 2005 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung<br>von zwischenstaatlichen Abkommen des Bundes zur Vermeidung <br>der Doppelbesteuerung,<br>in Ausführung des Abkommens vom 7. September 1987[^2]<br>zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen<br>zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern<br>vom Einkommen und vom Vermögen (Abkommen),
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich, <br>in Ausführung des Abkommens vom 7. September 1987[^2] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Abkommen),[^3]
 
 verordnet:
 
@@ -29,7 +29,7 @@ verordnet:
 
 <sup>2</sup> Über Anstände, die sich wegen der Erteilung solcher Auskünfte ergeben, entscheidet die Eidgenössische Steuerverwaltung.
 
-<sup>3</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^3]
+<sup>3</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^4]
 
 # 2. Abschnitt: Informationsaustausch bei Steuerbetrug
 
@@ -73,7 +73,7 @@ verordnet:
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Austausch von Auskünften stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^4] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^5] über das Verwaltungsstrafrecht.
 
 ###### Art. 7 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -109,23 +109,13 @@ verordnet:
 
 <sup>3</sup> Jede der Schlussverfügung vorangehende Verfügung, einschliesslich einer Verfügung über Zwangsmassnahmen, ist sofort vollstreckbar und kann nur zusammen mit der Schlussverfügung angefochten werden.
 
-<sup>4</sup> ...
+<sup>4</sup> …
 
 # 3. Abschnitt: Schlussbestimmungen
 
 ###### Art. 11 Koordination mit dem Verwaltungsgerichtsgesetz
 
-Ab Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^5] lauten die Artikel 1 Absatz 3 und 10 Absätze 1, 3 und 4 wie folgt:
-
-### Art. 1 Abs. 3[^6]
-
-...
-
-### Art. 10 Abs. 1, 3 und 4
-
-... [^7]
-
-<sup>4</sup> *Aufgehoben*
+…[^6]
 
 ###### Art. 12 Inkrafttreten
 
@@ -133,8 +123,7 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 [^1]: SR 672.2
 [^2]: SR 0.672.959.81
-[^3]: Fassung gemäss Ziff. II 55 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^4]: SR 313.0
-[^5]: SR 173.32. In Kraft seit 1. Jan. 2007.
-[^6]: Diese Bestimmung hat heute eine neue Fassung.
-[^7]: Die hiernach aufgeführten Änd. sind eingefügt in der vorliegenden V.
+[^3]: Fassung gemäss Ziff. II 13 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^4]: Fassung gemäss Ziff. II 55 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^5]: SR 313.0
+[^6]: Die Koordinationsbestimmungen können unter AS 2005 4915 konsultiert werden.

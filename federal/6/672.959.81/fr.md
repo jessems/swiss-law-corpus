@@ -4,8 +4,8 @@ sr: "672.959.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/662"
 title: "Ordonnance du 19 octobre 2005 relative à la convention de double imposition conclue entre la Suisse et la Norvège"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-662-20070101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/662/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-662-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 Ordonnance<br>relative à la convention de double imposition conclue entre la Suisse et la Norvège
 
-du 19 octobre 2005 (Etat le 1<sup>er</sup> janvier 2007)
+du 19 octobre 2005 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^1],<br>en application de la Convention du 7 septembre 1987 entre la Confédération suisse et le Royaume de Norvège en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (Convention)[^2],
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1], <br>en application de la Convention du 7 septembre 1987 entre la Confédération suisse et le Royaume de Norvège en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (Convention)[^2],[^3]
 
 arrête:
 
-# Section 1 Echange de renseignements en général
+# Section 1 Échange de renseignements en général
 
 ###### Art. 1
 
@@ -29,9 +29,9 @@ arrête:
 
 <sup>2</sup> L’Administration fédérale des contributions statue sur les contestations élevées au sujet de la communication de ces renseignements.
 
-<sup>3</sup> La décision de l’Administration fédérale des contributions est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^3]
+<sup>3</sup> La décision de l’Administration fédérale des contributions est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^4]
 
-# Section 2 Echange de renseignements en cas de fraude fiscale
+# Section 2 Échange de renseignements en cas de fraude fiscale
 
 ###### Art. 2 Examen préliminaire des demandes norvégiennes
 
@@ -73,7 +73,7 @@ arrête:
 
 <sup>1</sup> Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les objets, documents ou pièces en relation avec la demande d’échange de renseignements s’y trouvent.
 
-<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^4].
+<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^5].
 
 ###### Art. 7 Saisie d’objets, de documents et de pièces
 
@@ -115,15 +115,15 @@ arrête:
 
 ###### Art. 11 Coordination avec la loi sur le Tribunal administratif fédéral
 
-Dès l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^5], les art. 1, al. 3, et 10, al. 1, 3 et 4, sont modifiés comme suit:
+Dès l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^6], les art. 1, al. 3, et 10, al. 1, 3 et 4, sont modifiés comme suit:
 
-### Art. 1, al. 3[^6]
+### Art. 1, al. 3[^7]
 
-...
+…
 
 ### Art. 10, al. 1, 3 et 4
 
-... [^7]
+…[^8]
 
 <sup>4</sup> *Abrogé*
 
@@ -133,8 +133,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2006.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.959.81
-[^3]: Nouvelle teneur selon le ch. II 55 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^4]: RS 313.0
-[^5]: RS 173.32. En vigueur depuis le 1er janv. 2007.
-[^6]: Cette disp. a actuellement une nouvelle teneur.
-[^7]: Texte inséré dans ledit article.
+[^3]: Nouvelle teneur selon le ch. II 13 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^4]: Nouvelle teneur selon le ch. II 55 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^5]: RS 313.0
+[^6]: RS 173.32. En vigueur depuis le 1er janv. 2007.
+[^7]: Cette disp. a actuellement une nouvelle teneur.
+[^8]: Texte inséré dans ledit article.
