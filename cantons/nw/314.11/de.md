@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/210798/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/229330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum Gesetz über die kantonale Mittelschule *
 (Mittelschulverordnung, MSV)
-vom 12. Juni 2007 (Stand 1. August 2020)
+vom 12. Juni 2007 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -21,7 +21,6 @@ von Art. 21 Abs. 2 und Art. 22 Abs. 2 des Gesetzes vom 7. Februar
 2007 über die kantonale Mittelschule (Mittelschulgesetz) 1) und von
 Art. 26 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)2),
 beschliesst:
-
 1 Aufnahme
 1.1 Voraussetzungen
 § 1
@@ -34,16 +33,9 @@ In die 1. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen,
 In die 3. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen, welche die 3. Klasse der Orientierungsschule abgeschlossen haben.
 2
 
-§ 2
-
-Aufnahmekriterien
-1. allgemein
-
-Voraussetzung für die Aufnahme in die Mittelschule ist der Nachweis
-der erforderlichen Fähigkeiten, um dem Unterricht an der Mittelschule
-folgen zu können. Als Nachweis gelten die im Zeugnis ausgewiesene
-Leistungsbeurteilung sowie die Aufnahmeempfehlung der Klassenlehrperson.
-1
+Im Rahmen der Begabtenförderung kann der Übertritt aus der Orientierungsstufe mit Zustimmung der Bildungsdirektion abweichend von
+Abs.2 erfolgen. *
+3
 
 1)
 2)
@@ -56,6 +48,17 @@ NG 311.1
 1
 
 314.11
+§ 2
+
+Aufnahmekriterien
+1. allgemein
+
+Voraussetzung für die Aufnahme in die Mittelschule ist der Nachweis
+der erforderlichen Fähigkeiten, um dem Unterricht an der Mittelschule
+folgen zu können. Als Nachweis gelten die im Zeugnis ausgewiesene
+Leistungsbeurteilung sowie die Aufnahmeempfehlung der Klassenlehrperson.
+1
+
 § 3
 
 2. Leistungsbeurteilung
@@ -93,6 +96,9 @@ empfehlen, wenn der für den Übertritt massgebende Notendurchschnitt
 nicht erreicht wird.
 3
 
+2
+
+314.11
 1.2 Verfahren
 § 5
 
@@ -106,13 +112,6 @@ die Schulleitung;
 eine Lehrperson, die von der Lehrerkonferenz der Bildungsdirektion zur Wahl vorgeschlagen wird.
 1
 
-3)
-
-2
-
-NG 312.11
-
-314.11
 § 6
 
 Anmeldetermin
@@ -147,6 +146,13 @@ Für Schülerinnen und Schüler der Orientierungsschule erfolgt die Anmeldung du
 die Aufnahmeempfehlung beizulegen.
 2
 
+3)
+
+NG 312.11
+
+3
+
+314.11
 § 9
 
 Stellungnahme der Übertrittskommission
@@ -163,13 +169,6 @@ Aufnahmeempfehlung gemäss § 4 verfügen, aber den erforderlichen Notendurchsch
 § 64 und § 68 der Volksschulverordnung4) sind sinngemäss anwendbar.
 2
 
-4)
-
-NG 312.11
-
-3
-
-314.11
 § 10
 
 Aufnahmeentscheid
@@ -204,6 +203,13 @@ Schülerinnen und Schüler ausserkantonaler Primarschulen richten ihre
 Anmeldung direkt an die Schulleitung der Mittelschule. Im Übrigen finden die Aufnahmekriterien und das Aufnahmeverfahren dieser Verordnung sinngemäss Anwendung.
 1
 
+4)
+
+4
+
+NG 312.11
+
+314.11
 Für Schülerinnen und Schüler ausserkantonaler Schulen der Sekundarstufe I findet diese Verordnung sinngemäss Anwendung, sofern die
 Schulverhältnisse vergleichbar sind.
 2
@@ -222,9 +228,6 @@ schweizerisch anerkannter Maturität werden zu den Promotionsbedingungen aufgeno
 Es werden in der Regel keine Schülerinnen und Schüler aus ausserkantonalen Mittelschulen in das letzte Schuljahr der Mittelschule aufgenommen.
 2
 
-4
-
-314.11
 2 Schulbesuch
 2.1 Schulzeit
 § 14 *
@@ -260,6 +263,9 @@ Die wöchentliche Unterrichtszeit beträgt zwischen 34 und 38 Lektionen. *
 
 Eine Lektion dauert in der Regel 45 Minuten.
 
+5
+
+314.11
 2.2 Absenzen
 § 18
 1
@@ -285,9 +291,6 @@ minderjährigen Schülerinnen und Schülern muss diese von den Eltern
 unterzeichnet sein. *
 3
 
-5
-
-314.11
 § 20
 
 Vorhersehbare Absenzen
@@ -330,6 +333,9 @@ Werden gesundheitliche Gründe geltend gemacht, ist ein ärztliches
 Zeugnis vorzulegen.
 2
 
+6
+
+314.11
 Bei Sportdispensen hat die Schülerin oder der Schüler grundsätzlich in
 der Sportstunde anwesend zu sein; die Sportlehrperson entscheidet
 über die Teilnahme.
@@ -349,13 +355,10 @@ Die Schülerin oder der Schüler ist verpflichtet, den versäumten Unterrichtsst
 § 23
 1
 
-6
-
 Absenzenkontrolle
 
 Die Schulleitung regelt die Absenzenkontrolle.
 
-314.11
 § 24
 
 Unentschuldigte Absenzen
@@ -386,6 +389,13 @@ die Mittelschule, ist sie oder er dadurch nicht von der Schulpflicht befreit.
 
 Die Schulleitung teilt den Austritt der zuständigen Schulbehörde mit.
 
+5)
+
+NG 314.1
+
+7
+
+314.11
 3 Unterricht
 3.1 Grundsätze
 § 26
@@ -405,26 +415,17 @@ Obligatorische Fächer sind:
 die Grundlagenfächer gemäss Art. 9 Abs. 2 des Reglements der
 EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)6), wobei die Fächer Bildnerisches Gestalten und Musik
 unterreichtet werden;
-1
-
-5)
-6)
-
-NG 314.1
-https://edudoc.ch/record/38112/files/VO_MAR_d.pd
-
-7
-
-314.11
 2.
-3.
-
 das Grundlagenfach Philosophie gemäss Art. 9 Abs. 2 bis MAR;
+3.
 ein Schwerpunktfach gemäss Art. 9 Abs. 3 MAR, im Rahmen von
 § 28;
+4.
 ein Ergänzungsfach gemäss Art. 9 Abs. 3 MAR, im Rahmen von
 § 34;
+5.
 die obligatorischen Fächer gemäss Art. 9 Abs. 5 bis MAR;
+6.
 die weiteren Pflichtfächer:
 a)
 Sport;
@@ -440,10 +441,7 @@ f)
 Medien und Informatik;
 g)
 Wahlpflichtfächer gemäss §§ 38 ff.
-
-4.
-5.
-6.
+1
 
 Im Grundlagenbereich werden folgende Sprachen bestimmt:
 1.
@@ -454,6 +452,13 @@ zweite Landessprache: Französisch;
 dritte Sprache: Englisch.
 2
 
+6)
+
+8
+
+https://edudoc.ch/record/38112/files/VO_MAR_d.pd
+
+314.11
 3.2 Schwerpunktfächer
 § 28
 
@@ -483,13 +488,6 @@ Die Schülerinnen und Schüler besuchen dasselbe Schwerpunktfach.
 Wird dieses nicht geführt, wählen sie aus den durchgeführten Schwerpunktfächern eines aus und erarbeiten sich den fehlenden Unterrichtsstoff selbständig.
 2
 
-7)
-
-8
-
-https://edudoc.ch/record/38112/files/VO_MAR_d.pdf
-
-314.11
 § 31
 1
 
@@ -511,12 +509,23 @@ Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
 4
 
 § 32
-1
 
 4. bei nicht bestandener Maturitätsprüfung
 
+1
+
 Die Maturitätsverordnung8) regelt die Wiederholung.
 
+7)
+
+https://edudoc.ch/record/38112/files/VO_MAR_d.pdf
+NG 314.12
+
+8)
+
+9
+
+314.11
 § 33
 
 Austauschschülerinnen und -schüler
@@ -553,15 +562,6 @@ Repetition eines Schuljahres
 Die Schülerinnen und Schüler wählen unter den zustande gekommenen Ergänzungsfächern der 5. Klasse eines aus.
 1
 
-8)
-9)
-
-NG 314.12
-https://edudoc.ch/record/38112/files/VO_MAR_d.pdf
-
-9
-
-314.11
 § 36
 1
 
@@ -582,6 +582,13 @@ Massgebend für die Promotion und die Maturität sind in jedem Fall die
 zuletzt erzielten Noten der beiden Semester der 6. Klasse.
 3
 
+9)
+
+https://edudoc.ch/record/38112/files/VO_MAR_d.pdf
+
+10
+
+314.11
 Wird das gewählte Ergänzungsfach in der 5. Klasse nicht geführt und
 ist eine der oben genannten Voraussetzungen nicht erfüllt, müssen die
 Schülerinnen und Schüler aus den durchgeführten Ergänzungsfächern
@@ -618,9 +625,6 @@ Eine repetitionsbedingt verminderte Zahl an Wochenlektionen ist durch
 Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
 5
 
-10
-
-314.11
 3.4 Wahlpflichtfächer
 § 38
 
@@ -643,6 +647,9 @@ bei Wahlpflichtfächern, die von zwei Lehrpersonen unterrichtet
 werden: 12 Schülerinnen und Schüler.
 1
 
+11
+
+314.11
 Bei den Wahlpflichtfächern Chor, Orchester und Blasmusik werden die
 ebenfalls teilnehmenden Schülerinnen und Schüler der 1. bis 3. Klasse
 mitgezählt.
@@ -685,9 +692,6 @@ Ein Ergänzungsfach, das als Wahlpflichtfach belegt wird, kann auch
 nur während eines einzelnen Schuljahres besucht werden.
 1
 
-11
-
-314.11
 § 43
 
 Öffentlichkeit von Wahlpflichtfächern
@@ -711,6 +715,9 @@ Chor, Orchester und Blasmusik besuchen, wird der Einzelunterricht zu
 wöchentlich 45 Minuten unentgeltlich erteilt.
 2
 
+12
+
+314.11
 Wird dieser Einzelunterricht an einer anderen Musikschule besucht,
 übernimmt die Mittelschule die Kosten ganz oder teilweise.
 3
@@ -747,9 +754,6 @@ Bei einer Repetition nach dem 1. Semester der 5. Klasse erstellen die
 Schülerinnen und Schüler die Maturaarbeit im gleichen zeitlichen Rahmen, der für die neue Klasse gilt.
 1
 
-12
-
-314.11
 Bei einer Repetition nach dem 2. Semester der 5. Klasse kann die Maturaarbeit wahlweise mit der alten oder der neuen Klasse erstellt werden.
 2
 
@@ -771,6 +775,9 @@ angenommen.
 Die Ausführungsbestimmungen des Mittelschulrates können für Härtefälle Ausnahmen vorsehen.
 2
 
+13
+
+314.11
 § 48 *
 1
 
@@ -808,9 +815,6 @@ Dauer und Zeitpunkt
 Der Aufenthalt dauert in der Regel 21 aufeinander folgende Tage, Hinund Rückreise inbegriffen. Die Schulleitung kann auf Gesuch hin in begründeten Fällen eine Aufteilung des Aufenthalts in zwei Teile von jeweils 14 aufeinander folgenden Tagen bewilligen.
 1
 
-13
-
-314.11
 Der Aufenthalt muss zwischen dem Abschluss der 2. und vor Beginn
 der 6. Klasse absolviert werden.
 2
@@ -833,6 +837,9 @@ Ausführungsbestimmungen
 
 Die Schulleitung erlässt die Ausführungsbestimmungen.
 
+14
+
+314.11
 4 Beurteilung und Promotion
 4.1 Zeugnis und Zwischenberichte
 § 53
@@ -872,15 +879,11 @@ Bedeutung der Noten:
 3 = ungenügend
 5.
 2 = schwach
+6.
+1 = sehr schwach
 2
 
-14
-
-314.11
-6.
 3
-
-1 = sehr schwach
 
 In den Wahlpflichtfächern kann auf eine Benotung verzichtet werden.
 
@@ -895,6 +898,9 @@ schwach).
 Liegt lediglich der Verdacht einer Unregelmässigkeit vor, hat die Schülerin oder der Schüler die Prüfung mit neuen Aufgaben zu wiederholen.
 2
 
+15
+
+314.11
 § 56
 
 Beurteilung von Einsatz und Betragen
@@ -931,9 +937,6 @@ das Pflichtfach Naturlehre gemäss § 27 Abs. 1 Ziff. 6 lit. b.
 Im ersten Semester der 6. Klasse wird auch die Bewertung der Maturaarbeit für die Promotion berücksichtigt.
 2
 
-15
-
-314.11
 § 59 *
 
 Definitive Promotion
@@ -960,6 +963,9 @@ Während der 1. und 2. Klasse kann eine Schülerin oder ein Schüler
 nur einmal, während der 3. bis 6. Klasse höchstens zweimal provisorisch befördert werden.
 2
 
+16
+
+314.11
 § 61 *
 
 Repetition
@@ -997,9 +1003,6 @@ Promotion noch für eine Repetition erfüllt, wird vom weiteren Besuch
 der Mittelschule ausgeschlossen.
 1
 
-16
-
-314.11
 5 Lehrpersonen
 § 63 *
 
@@ -1025,6 +1028,9 @@ Schüler in schulischen und persönlichen Fragen.
 
 Sie kann die Lehrpersonen ihrer Klasse zu Besprechungen einladen.
 
+17
+
+314.11
 § 65
 
 Fachberatung
@@ -1061,13 +1067,6 @@ weitere Kommissionen und Arbeitsgruppen.
 
 Sie regelt das Promotionsverfahren.
 
-10)
-
-NG 314.1
-
-17
-
-314.11
 § 75
 1
 
@@ -1096,6 +1095,13 @@ Fachschaft
 Die Fachschaft besteht aus allen Lehrpersonen eines Fachs. Sie konstituiert sich selbst und tritt mindestens einmal je Semester zusammen.
 1
 
+10)
+
+NG 314.1
+
+18
+
+314.11
 Die Fachschaft nimmt die Interessen ihres Fachgebiets insbesondere
 in der Unterrichtsgestaltung und in schulischen Belangen wahr.
 2
@@ -1134,9 +1140,6 @@ der Schularzt in Zusammenarbeit mit der Klassenlehrperson während
 einer Doppellektion eine Gesundheitsberatung durch.
 1
 
-18
-
-314.11
 Die Schülerinnen und Schüler haben nachfolgend die Möglichkeit eines Individualgesprächs mit der Schulärztin oder dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher
 Probleme oder persönlicher Fragen.
 2
@@ -1160,6 +1163,13 @@ Im 3. Schuljahr der kantonalen Mittelschule erhalten die Schülerinnen
 und Schüler eine Vergütung für eine schulzahnärztliche Untersuchung.
 1
 
+11)
+
+NG 312.11
+
+19
+
+314.11
 Diese Untersuchung umfasst eine Bestandsaufnahme und zwei Röntgenbilder. Die Schülerinnen und Schüler erhalten für die Untersuchung
 einen Gutschein, welcher bei einer Zahnarztpraxis ihrer Wahl binnen
 6 Monaten eingelöst werden kann.
@@ -1189,15 +1199,6 @@ Entlöhnung
 Die Entlöhnung der in der Weiterbildung für Erwachsene tätigen Lehrpersonen richtet sich nach der Lehrpersonalverordnung 12).
 1
 
-11)
-12)
-
-NG 312.11
-NG 165.117
-
-19
-
-314.11
 9 Qualitätssicherung und -entwicklung
 § 82
 
@@ -1226,6 +1227,13 @@ Die Anforderungen sind für alle Beteiligten verbindlich, realisierbar und
 überprüfbar.
 2
 
+12)
+
+NG 165.117
+
+20
+
+314.11
 § 84
 
 Verfahren
@@ -1265,13 +1273,6 @@ werden dokumentiert.
 
 Das Konzept regelt den Zugang zu den Dokumenten.
 
-13)
-
-NG 165.1, 165.111
-
-20
-
-314.11
 10 Anlässe und Veranstaltungen
 § 87
 
@@ -1286,6 +1287,13 @@ Exkursionen;
 sportliche, gesellschaftliche und kulturelle Anlässe.
 1
 
+13)
+
+NG 165.1, 165.111
+
+21
+
+314.11
 11 Straf-, Übergangs- und Schlussbestimmungen
 § 88 *
 
@@ -1324,13 +1332,6 @@ Schülerinnen und Schüler, die im Schuljahr 2020/2021 die 3. bis
 Abs. 1 Ziff. 1 gemäss dem bisherigen Recht.
 1
 
-14)
-
-NG 314.1
-
-21
-
-314.11
 § 90
 
 Aufhebung bisherigen Rechts
@@ -1345,9 +1346,23 @@ kantonale Mittelschule (Mittelschul-Aufnahmereglement)16);
 3.
 das Reglement vom 28. Mai 1997 betreffend den Klassenübertritt
 in die kantonale Mittelschule (Mittelschul-Promotionsreglement)17);
-4.
-das Reglement vom 20. Mai 2005 betreffend den Séjour linguistique et culturel18).
 1
+
+NG 314.1
+A 1988, 1365
+16)
+A 1997, 989
+17)
+A 1997, 995; 2001, 1527; 2003, 845
+14)
+15)
+
+22
+
+314.11
+4.
+
+das Reglement vom 20. Mai 2005 betreffend den Séjour linguistique et culturel18).
 
 § 91
 1
@@ -1356,19 +1371,13 @@ Inkrafttreten
 
 Diese Verordnung tritt auf den 1. August 2007 in Kraft.
 
-A 1988, 1365
-A 1997, 989
-17)
-A 1997, 995; 2001, 1527; 2003, 845
 18)
-A 2005, 1020
-15)
-16)
 
-22
+A 2005, 1020
+
+23
 
 314.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1730,7 +1739,7 @@ geändert
 
 A 2019, 1770
 
-23
+24
 
 314.11
 Beschluss
@@ -1773,10 +1782,29 @@ eingefügt
 
 A 2019, 2120
 
-24
+16.11.2021
+
+01.01.2022
+
+§ 1 Abs. 3
+
+eingefügt
+
+A 2021, 2107
+
+16.11.2021
+
+01.01.2021
+
+§ 1 Abs. 3
+
+eingefügt
+
+A 2021, 2107
+
+25
 
 314.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1807,6 +1835,26 @@ Erlasstitel
 geändert
 
 A 2010, 1383
+
+§ 1 Abs. 3
+
+16.11.2021
+
+01.01.2021
+
+eingefügt
+
+A 2021, 2107
+
+§ 1 Abs. 3
+
+16.11.2021
+
+01.01.2022
+
+eingefügt
+
+A 2021, 2107
 
 § 3 Abs. 1
 
@@ -2118,6 +2166,19 @@ aufgehoben
 
 A 2008, 1527
 
+26
+
+314.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 79a
 
 03.12.2019
@@ -2137,19 +2198,6 @@ A 2019, 2120
 totalrevidiert
 
 A 2014, 1279
-
-25
-
-314.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 89
 
@@ -2181,4 +2229,4 @@ eingefügt
 
 A 2019, 1770
 
-26
+27
