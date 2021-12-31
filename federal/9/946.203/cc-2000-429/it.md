@@ -4,16 +4,16 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2000-429-20200825-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2000-429-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
 946.203
 
-Ordinanza<br>che istituisce provvedimenti nei confronti<br>delle persone e delle organizzazioni legate a<br>Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban**[^1]**
+Ordinanza<br>che istituisce provvedimenti nei confronti<br>delle persone e delle organizzazioni legate a<br>Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban[^1]
 
-del 2 ottobre 2000 (Stato 25 agosto 2020) (Stato 25 agosto 2020)
+del 2 ottobre 2000 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -81,9 +81,9 @@ Nella presente ordinanza si intendono per:
 
 <sup>1</sup> La SECO effettua i controlli.
 
-<sup>2</sup> Il controllo al confine compete all’Amministrazione federale delle dogane.
+<sup>2</sup> Il controllo al confine compete all’Ufficio federale della dogana e della sicurezza dei confini[^25].
 
-###### Art. 6[^25] Disposizioni penali
+###### Art. 6[^26] Disposizioni penali
 
 <sup>1</sup> Chiunque viola gli articoli 1, 3 e 4*a* della presente ordinanza è punito conformemente all’articolo 9 della legge sugli embarghi.
 
@@ -93,13 +93,13 @@ Nella presente ordinanza si intendono per:
 
 <sup>4</sup> Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-###### Art. 7[^26] Recepimento automatico di liste di persone, gruppi e organizzazioni soggetti alle sanzioni
+###### Art. 7[^27] Recepimento automatico di liste di persone, gruppi e organizzazioni soggetti alle sanzioni
 
 Le liste delle persone fisiche e giuridiche, persone, gruppi o organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato 2), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato 2 non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 8 a 10[^27]
+###### Art. 8 a 10[^28]
 
-###### Art. 11[^28] Entrata in vigore
+###### Art. 11[^29] Entrata in vigore
 
 La presente ordinanza entra in vigore il 3 ottobre 2000.
 
@@ -113,9 +113,9 @@ Allegato 2
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche, gruppi e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite*[^29]*.
+1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche, gruppi e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^30].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite*[^30]*.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^31].
 
 Allegato 3
 
@@ -143,9 +143,10 @@ Allegato 3
 [^22]: Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
 [^23]: Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
 [^24]: Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
-[^25]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
-[^26]: Nuovo testo giusta il n. I 1 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^27]: Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3955).
-[^28]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
-[^29]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > ISIL (Da’esh) & Al-Qaida Sanctions Committee > Sanctions List Materials, sowie www.un.org/en/sc > Subsidiary Organs > Sanctions > 1988 Sanctions Committee > Sanctions List Materials.
-[^30]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all'esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^25]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^26]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
+[^27]: Nuovo testo giusta il n. I 1 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^28]: Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3955).
+[^29]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
+[^30]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > ISIL (Da’esh) & Al-Qaida Sanctions Committee > Sanctions List Materials, sowie www.un.org/en/sc > Subsidiary Organs > Sanctions > 1988 Sanctions Committee > Sanctions List Materials.
+[^31]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all'esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
