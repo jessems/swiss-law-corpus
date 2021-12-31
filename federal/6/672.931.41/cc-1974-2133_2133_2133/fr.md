@@ -4,42 +4,36 @@ sr: "672.931.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133"
 title: "Ordonnance du 18 décembre 1974 relative à la convention de double imposition conclue entre la Suisse et le Danemark (Impôts sur le revenu et la fortune)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2133_2133_2133-20070101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2133_2133_2133/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2133_2133_2133-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
-[^1]¶ (Etat le 5 décembre 2006)
-
-672.931.41<br><br><br><br><br><br>
-
 672.931.41
 
-Ordonnance<br>relative à la convention de double imposition<br>conclue entre la Suisse et le Danemark
+Ordonnance <br>relative à la convention de double imposition conclue entre la Suisse et le Danemark<br>(Impôts sur le revenu et sur la fortune)
 
-(Impôts sur le revenu et sur la fortune)
-
-du 18 décembre 1974 (Etat le 5 décembre 2006)
+du 18 décembre 1974 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’arrêté fédéral du 22 juin 1951[^2] concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions,
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1],[^2]
 
 arrête:
 
-# 1 Impôt anticipé suisse perçu sur les dividendes et<br>les intérêts
+# 1 Impôt anticipé suisse perçu sur les dividendes et les intérêts
 
 ###### Art. 1 Dégrèvement par voie de remboursement
 
-<sup>1</sup> Le dégrèvement des impôts sur les dividendes et les intérêts, que prévoient les art. 10 et 11 de la convention du 23 novembre 1973[^3] conclue entre la Confédération suisse et le Royaume du Danemark en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune, est accordé par la Suisse sous forme de remboursement entier de l’impôt anticipé.
+<sup>1</sup> Le dégrèvement des impôts sur les dividendes et les intérêts, que prévoient les art. 10 et 11 de la Convention du 23 novembre 1973[^3] conclue entre la Confédération suisse et le Royaume du Danemark en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune, est accordé par la Suisse sous forme de remboursement de l’impôt anticipé.[^4]
 
 <sup>2</sup> La présente ordonnance n’est pas applicable au remboursement de l’impôt anticipé auquel des résidents du Danemark peuvent prétendre en vertu de la législation fédérale suisse.
 
 ###### Art. 2 Requête
 
-<sup>1</sup> L’ayant droit qui réside au Danemark doit demander le remboursement de l’impôt anticipé sur formule R 89.
+<sup>1</sup> L’ayant droit qui réside au Danemark doit demander le remboursement de l’impôt anticipé à l’aide de la formule prévue à cet effet. Le droit au remboursement s’éteint si la demande n’est pas présentée à l’Administration fédérale des contributions dans les trois ans après l’expiration de l’année civile au cours de laquelle la prestation est échue.[^5]
 
-<sup>2</sup> Le requérant doit remettre la demande en deux exemplaires, dans les trois ans après l’expiration de l’année civile en laquelle les dividendes ou intérêts sont échus, au Ministère danois des finances (Skattedepartementet) ou à l’autorité désignée par lui.
+<sup>2</sup> Le requérant doit remettre la demande en deux exemplaires au Ministère danois des finances (Skattedepartementet) ou à l’autorité désignée par lui.[^6]
 
 <sup>3</sup> Si plusieurs droits au remboursement prennent naissance au cours d’une année civile, ils doivent être exercés dans une seule demande. Les droits afférents à trois années peuvent être réunis dans une seule demande.
 
@@ -49,13 +43,13 @@ arrête:
 
 <sup>1</sup> L’Administration fédérale des contributions vérifie le bien-fondé et l’exactitude de la demande. Elle s’adresse directement au requérant pour obtenir les renseignements et les preuves complémentaires dont elle a besoin.
 
-<sup>2</sup> L’Administration fédérale des contributions notifie sa décision par écrit au requérant et transmet, à l’adresse indiquée dans la demande, le montant qu’elle doit rembourser.
+<sup>2</sup> Si l’Administration fédérale des contributions rejette la demande en tout ou en partie, elle le communique au requérant.[^7]
 
-<sup>3</sup> Si une demande est rejetée en tout ou en partie, la décision est notifiée par lettre recommandée avec indication des motifs et des voies de droit.
+<sup>3</sup> Si le requérant n’est pas d’accord avec la communication de l’Administration fédérale des contributions et si le différend ne peut pas être levé d’une autre manière, il peut demander à l’Administration fédérale des contributions de rendre une décision.[^8]
 
-<sup>4</sup> La décision de l’Administration fédérale des contributions est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^4]
+<sup>4</sup> La décision de l’Administration fédérale des contributions est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^9]
 
-###### Art. 4[^5] Prescriptions de forme
+###### Art. 4[^10] Prescriptions de forme
 
 L’Administration fédérale des contributions accepte les lettres des requérants qui résident au Danemark dans l’une des langues nationales suisses (allemand, français, italien, romanche) ainsi qu’en langue anglaise.
 
@@ -63,7 +57,7 @@ L’Administration fédérale des contributions accepte les lettres des requéra
 
 ###### Art. 5 Demande et examen
 
-<sup>1</sup> Les résidents de Suisse peuvent demander le remboursement entier de l’impôt danois perçu sur les dividendes en utilisant la formule R-DK/U 31 CH.
+<sup>1</sup> Les résidents de Suisse peuvent demander le remboursement entier de l’impôt danois perçu sur les dividendes en utilisant la formule prévue à cet effet.[^11]
 
 <sup>2</sup> Le requérant doit remettre la demande en trois exemplaires, dans les trois ans après l’expiration de l’année civile en laquelle les dividendes sont échus, à l’autorité fiscale cantonale compétente. Une formule distincte doit être utilisée pour chaque débiteur.
 
@@ -75,7 +69,7 @@ L’Administration fédérale des contributions accepte les lettres des requéra
 
 ###### Art. 6 Abrogation du droit en vigueur
 
-<sup>1</sup> L’arrêté du Conseil fédéral du 20 septembre 1957[^6] concernant l’exécution de la convention entre la Suisse et le Danemark en vue d’éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune est abrogé.
+<sup>1</sup> L’arrêté du Conseil fédéral du 20 septembre 1957[^12] concernant l’exécution de la convention entre la Suisse et le Danemark en vue d’éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune est abrogé.
 
 <sup>2</sup>
 
@@ -90,9 +84,15 @@ Les dispositions de cet arrêté s’appliquent pour la dernière fois:
 
 <sup>2</sup> Elle est applicable aux impôts suisses et danois perçus par voie de retenue à la source sur les dividendes et les intérêts échus après le 31 décembre 1973.
 
-[^1]: RO 1974 2133
-[^2]: RS 672.2
+[^1]: RS 672.2
+[^2]: Nouvelle teneur selon le ch. II 7 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
 [^3]: RS 0.672.931.41
-[^4]: Nouvelle teneur selon le ch. II 52 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^5]: Nouvelle teneur selon le ch. II 52 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^6]: [RO 1957 783, 1970 254]
+[^4]: Nouvelle teneur selon le ch. II 7 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^5]: Nouvelle teneur selon le ch. II 7 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^6]: Nouvelle teneur selon le ch. II 7 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^7]: Nouvelle teneur selon le ch. II 7 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^8]: Nouvelle teneur selon le ch. II 7 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^9]: Nouvelle teneur selon le ch. II 52 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^10]: Nouvelle teneur selon le ch. II 52 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^11]: Nouvelle teneur selon le ch. II 7 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^12]: [RO 1957 783, 1970 254]
