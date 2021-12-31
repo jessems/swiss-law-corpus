@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20200825/de/xml/fedlex-data-admin-ch-eli-cc-2002-154-20200825-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-154-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Simbabwe
 
-vom 19. März 2002 (Stand am 25. August 2020)
+vom 19. März 2002 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -62,9 +62,9 @@ In dieser Verordnung bedeuten:
 
 <sup>1</sup> Das SECO führt die Kontrollen durch.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^8].
 
-###### Art. 6[^8] Strafbestimmungen
+###### Art. 6[^9] Strafbestimmungen
 
 <sup>1</sup> Wer gegen die Artikel 1, 2 und 4 dieser Verordnung verstösst, wird nach Artikel 9 des Embargogesetzes bestraft.
 
@@ -74,13 +74,13 @@ In dieser Verordnung bedeuten:
 
 <sup>4</sup> Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-###### Art. 7[^9] Veröffentlichung
+###### Art. 7[^10] Veröffentlichung
 
 Der Inhalt von Anhang 2 wird in der Amtlichen Sammlung des Bundesrechts (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 
-###### Art. 8–10[^10]
+###### Art. 8–10[^11]
 
-###### Art. 11[^11] Inkrafttreten
+###### Art. 11[^12] Inkrafttreten
 
 Diese Verordnung tritt am 20. März 2002 in Kraft.
 
@@ -90,7 +90,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^12] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^13] (GKV)[^14] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^13] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^14] (GKV)[^15] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders <br> konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -155,10 +155,11 @@ Anhang 2
 [^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
 [^6]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^7]: Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
-[^8]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
-[^9]: Fassung gemäss Ziff. I 4 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^10]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3976).
-[^11]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
-[^12]: SR 514.511
-[^13]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse des SECO: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^14]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^9]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
+[^10]: Fassung gemäss Ziff. I 4 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^11]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3976).
+[^12]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3976).
+[^13]: SR 514.511
+[^14]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse des SECO: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^15]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
