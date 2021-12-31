@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2021-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2800/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur la profession d'avocat
 
 (RLPAv)
 
-du 20.02.2002 (état 01.02.2021)
+du 20.02.2002 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -56,7 +56,7 @@ arrête:
 
 <sup>1</sup> Les maîtres de stage se concertent entre eux afin de coordonner au mieux l'engagement et la formation des stagiaires. \*
 
-<sup>2</sup> Les avocats maîtres de stage doivent être inscrits au registre cantonal des avocats comme indépendants, associés ou collaborateurs.
+<sup>2</sup> Les avocats maîtres de stage doivent être inscrits à un registre cantonal des avocats comme indépendants, associés ou collaborateurs, depuis 2 années consécutives au moins. \*
 
 <sup>3</sup> Le maître de stage ne peut se charger, simultanément, que de la formation de deux stagiaires au maximum.
 
@@ -113,10 +113,10 @@ arrête:
 
 <sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages de l'article 6 et versement de l'émolument suivant: \*
 
-- a) \* 900 francs pour les épreuves écrites;
-- b) \* 900 francs pour les épreuves orales.
+- a) \* 800 francs pour les épreuves écrites;
+- b) \* 800 francs pour les épreuves orales.
 
-<sup>4</sup> La délivrance du brevet donne par ailleurs droit à la perception d'un émolument de 160 francs. \*
+<sup>4</sup> L’émolument d’examen au sens de l’alinéa 3 comprend la délivrance du brevet. \*
 
 ###### Art. 11 Commission des examens d'avocat a) Récusation
 
@@ -293,6 +293,12 @@ arrête:
 
 <sup>1</sup> Le présent acte législatif produit ses effets la première fois pour la session d'examen du printemps 2020.
 
+# T3 Disposition transitoire de la modification du 1<sup>er</sup> décembre 2021 \*
+
+###### Art. T3-1 \*
+
+<sup>1</sup> Les avocats maîtres de stage qui, au 1<sup>er</sup> janvier 2022, forment des stagiaires, peuvent en achever la formation même s'ils ne remplissent pas la condition prévue par l'article 4 alinéa 2 relative à la durée de pratique.
+
 RCV BO/Abl. 19/2002
 
 # Tableau des modifications par date de décision
@@ -342,6 +348,12 @@ RCV BO/Abl. 19/2002
 | 13.01.2021 | 01.02.2021 | Art. 18 al. 3, b) | modifié | RO/AGS 2021-003 |
 | 13.01.2021 | 01.02.2021 | Art. 23 al. 2, d) | abrogé | RO/AGS 2021-003 |
 | 13.01.2021 | 01.02.2021 | Art. 23 al. 3 | modifié | RO/AGS 2021-003 |
+| 13.10.2021 | 01.01.2022 | Art. 10 al. 3, a) | modifié | RO/AGS 2021-130 |
+| 13.10.2021 | 01.01.2022 | Art. 10 al. 3, b) | modifié | RO/AGS 2021-130 |
+| 01.12.2021 | 01.01.2022 | Art. 4 al. 2 | modifié | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. 10 al. 4 | modifié | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Titre T3 | introduit | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. T3-1 | introduit | RO/AGS 2021-163 |
 
 # Tableau des modifications par disposition
 
@@ -356,6 +368,7 @@ RCV BO/Abl. 19/2002
 | Art. 2 al. 2, d) | 04.12.2013 | 01.03.2014 | abrogé | BO/Abl. 9/2014 |
 | Art. 3 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 4 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 4 al. 2 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-163 |
 | Art. 9 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
 | Art. 10 al. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | introduit | BO/Abl. 47/2006 |
 | Art. 10 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
@@ -363,8 +376,11 @@ RCV BO/Abl. 19/2002
 | Art. 10 al. 3 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 10 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
 | Art. 10 al. 3, a) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. 10 al. 3, a) | 13.10.2021 | 01.01.2022 | modifié | RO/AGS 2021-130 |
 | Art. 10 al. 3, b) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
+| Art. 10 al. 3, b) | 13.10.2021 | 01.01.2022 | modifié | RO/AGS 2021-130 |
 | Art. 10 al. 4 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
+| Art. 10 al. 4 | 01.12.2021 | 01.01.2022 | modifié | RO/AGS 2021-163 |
 | Art. 12 al. 1 | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, a) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 1, b) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
@@ -390,3 +406,5 @@ RCV BO/Abl. 19/2002
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
 | Titre T2 | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-005 |
 | Art. T2-1 | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-005 |
+| Titre T3 | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-163 |
+| Art. T3-1 | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-163 |

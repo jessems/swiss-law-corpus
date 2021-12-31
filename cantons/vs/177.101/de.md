@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2021-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2800/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>betreffend das Gesetz über den Anwaltsberuf
 
 (RAnwG)
 
-vom 20.02.2002 (Stand 01.02.2021)
+vom 20.02.2002 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -56,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Damit die Anstellung und die Ausbildung der Praktikanten möglichst gut aufeinander abgestimmt werden können, verständigen sich die Praktikumsmeister untereinander. \*
 
-<sup>2</sup> Die Praktikumsmeister der Anwaltschaft müssen im kantonalen Anwaltsregister als Unabhängige, Partner oder Mitarbeiter eingetragen sein.
+<sup>2</sup> Die Praktikumsmeister der Anwaltschaft müssen im kantonalen Anwaltsregister als Unabhängige, Partner oder Mitarbeiter seit mindestens 2 aufeinanderfolgenden Jahren eingetragen sein. \*
 
 <sup>3</sup> Ein Praktikumsmeister darf höchstens zwei Praktikanten gleichzeitig ausbilden.
 
@@ -113,10 +113,10 @@ beschliesst:
 
 <sup>3</sup> Sie werden nur zugelassen, wenn mittels Überprüfung festgestellt wurde, dass die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von Artikel 6 erfüllt sind und die folgende Gebühr gezahlt wurde: \*
 
-- a) \* 900 Franken für die schriftlichen Prüfungen;
-- b) \* 900 Franken für die mündlichen Prüfungen.
+- a) \* 800 Franken für die schriftlichen Prüfungen;
+- b) \* 800 Franken für die mündlichen Prüfungen.
 
-<sup>4</sup> Die Erteilung des Diploms berechtigt andererseits zur Erhebung einer Gebühr von 160 Franken. \*
+<sup>4</sup> Für die Erteilung des Diploms wird keine zusätzliche Gebühr erhoben, diese ist in der Prüfungsgebühr gemäss Absatz 3 enthalten. \*
 
 ###### Art. 11 Anwaltsprüfungskommission a) Ausstand
 
@@ -293,6 +293,12 @@ beschliesst:
 
 <sup>1</sup> Der vorliegende Rechtserlass gilt erstmals für die Prüfungssession im Frühling 2020.
 
+# T3 Übergangsbestimmung der Änderung vom 1. Dezember 2021 \*
+
+###### Art. T3-1 \*
+
+<sup>1</sup> Die Praktikumsmeister, die am 1. Januar 2022 Praktikanten ausbilden, können dies bis zu deren Abschluss des Praktikums tun, auch wenn sie die in Artikel 4 Absatz 2 genannte Voraussetzung der Berufserfahrung nicht erfüllen.
+
 CSW BO/Abl. 19/2002
 
 # Änderungstabelle - Nach Beschluss
@@ -342,6 +348,12 @@ CSW BO/Abl. 19/2002
 | 13.01.2021 | 01.02.2021 | Art. 18 Abs. 3, b) | geändert | RO/AGS 2021-003 |
 | 13.01.2021 | 01.02.2021 | Art. 23 Abs. 2, d) | aufgehoben | RO/AGS 2021-003 |
 | 13.01.2021 | 01.02.2021 | Art. 23 Abs. 3 | geändert | RO/AGS 2021-003 |
+| 13.10.2021 | 01.01.2022 | Art. 10 Abs. 3, a) | geändert | RO/AGS 2021-130 |
+| 13.10.2021 | 01.01.2022 | Art. 10 Abs. 3, b) | geändert | RO/AGS 2021-130 |
+| 01.12.2021 | 01.01.2022 | Art. 4 Abs. 2 | geändert | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. 10 Abs. 4 | geändert | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Titel T3 | eingefügt | RO/AGS 2021-163 |
+| 01.12.2021 | 01.01.2022 | Art. T3-1 | eingefügt | RO/AGS 2021-163 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -356,6 +368,7 @@ CSW BO/Abl. 19/2002
 | Art. 2 Abs. 2, d) | 04.12.2013 | 01.03.2014 | aufgehoben | BO/Abl. 9/2014 |
 | Art. 3 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 4 Abs. 1 | 04.12.2013 | 01.03.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 4 Abs. 2 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-163 |
 | Art. 9 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
 | Art. 10 Abs. 1<sup>bis</sup> | 15.11.2006 | 01.01.2007 | eingefügt | BO/Abl. 47/2006 |
 | Art. 10 Abs. 2 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
@@ -363,8 +376,11 @@ CSW BO/Abl. 19/2002
 | Art. 10 Abs. 3 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
 | Art. 10 Abs. 3 | 16.10.2019 | 01.12.2019 | geändert | RO/AGS 2019-089 |
 | Art. 10 Abs. 3, a) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. 10 Abs. 3, a) | 13.10.2021 | 01.01.2022 | geändert | RO/AGS 2021-130 |
 | Art. 10 Abs. 3, b) | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
+| Art. 10 Abs. 3, b) | 13.10.2021 | 01.01.2022 | geändert | RO/AGS 2021-130 |
 | Art. 10 Abs. 4 | 18.06.2014 | 01.01.2015 | geändert | BO/Abl. 26/2014 |
+| Art. 10 Abs. 4 | 01.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-163 |
 | Art. 12 Abs. 1 | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, a) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
 | Art. 12 Abs. 1, b) | 07.09.2005 | 01.01.2006 | geändert | BO/Abl. 46/2005 |
@@ -390,3 +406,5 @@ CSW BO/Abl. 19/2002
 | Art. T1-1 | 16.10.2019 | 01.12.2019 | eingefügt | RO/AGS 2019-089 |
 | Titel T2 | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-005 |
 | Art. T2-1 | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-005 |
+| Titel T3 | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-163 |
+| Art. T3-1 | 01.12.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-163 |
