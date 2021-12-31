@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.11"
 title: "Ausführungsreglement zum Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/6326/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.11/versions/7049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement d'exécution de la loi sur les améliorations foncières
 
-du 11.08.1992 (version entrée en vigueur le 01.04.2019)
+du 11.08.1992 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 ###### Art. 1 Directives (art. 5 et 7 LAF)
 
-<sup>1</sup> Le Service de l'agriculture et le Service des forêts et de la nature (ci-après: le service compétent) peuvent édicter des directives en matière technique, administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution rationnelle de tous les travaux principaux ou annexes.
+<sup>1</sup> Grangeneuve et le Service des forêts et de la nature (ci-après: le service compétent) peuvent édicter des directives en matière technique, administrative, d'honoraires, de comptabilité, etc., afin d'assurer une exécution rationnelle de tous les travaux principaux ou annexes.
 
 <sup>2</sup> …
 
@@ -213,7 +213,7 @@ Arrête:
 
 ###### Art. 28 Coupes (art. 86 LAF)
 
-<sup>1</sup> L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation du Service de l'agriculture et le nettoyage de lisières à celle du Service des forêts et de la nature.
+<sup>1</sup> L'abattage d'arbres isolés et la suppression de haies sont soumis à l'autorisation de Grangeneuve et le nettoyage de lisières à celle du Service des forêts et de la nature.
 
 <sup>2</sup> Le propriétaire doit adresser la demande d'autorisation, par écrit, au service compétent, avant le 1<sup>er</sup> octobre.
 
@@ -255,7 +255,7 @@ Arrête:
 
 <sup>2</sup> Lorsque la différence entre la surface du remaniement et celle du registre foncier dépasse les écarts habituels, la surface du remaniement fait l'objet d'une remarque à l'état descriptif du registre foncier.
 
-<sup>3</sup> Elle est soumise au visa du Service du cadastre et de la géomatique et du Service de l'agriculture.
+<sup>3</sup> Elle est soumise au visa du Service du cadastre et de la géomatique et de Grangeneuve.
 
 ###### Art. 34 Ancien état (art. 91 LAF) – Enquête (art. 120 al. 1 let. b LAF)
 
@@ -474,7 +474,7 @@ Arrête:
 
 ###### Art. 67 Aliénation avec profit (art. 179 al. 2 et al. 4 LAF)
 
-<sup>1</sup> Le Service de l'agriculture exige le remboursement total ou partiel des subventions cantonales et fédérales lorsqu'un bâtiment rural, pour lequel une subvention publique a été versée, est aliéné avec profit, dans les vingt ans à compter du versement du solde de la subvention.
+<sup>1</sup> Grangeneuve exige le remboursement total ou partiel des subventions cantonales et fédérales lorsqu'un bâtiment rural, pour lequel une subvention publique a été versée, est aliéné avec profit, dans les vingt ans à compter du versement du solde de la subvention.
 
 # 4 Maintien de l'amélioration foncière
 
@@ -579,7 +579,7 @@ Arrête:
 
 ###### Art. 85a Indemnisation
 
-<sup>1</sup> Les membres et le secrétaire de la Commission de recours reçoivent les mêmes indemnités que les membres non permanents des autorités judiciaires. Le paiement des indemnités dues est ordonnancé par le Service de l'agriculture.
+<sup>1</sup> Les membres et le secrétaire de la Commission de recours reçoivent les mêmes indemnités que les membres non permanents des autorités judiciaires. Le paiement des indemnités dues est ordonnancé par Grangeneuve.
 
 ###### Art. 86 Frais et perception
 
@@ -634,6 +634,12 @@ BL/AGS 1992 f 294 / d 294
 | 27.03.2007 | Art. 85a | modifié | 01.03.2007 | 2007_044 |
 | 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 28 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 1 al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 28 al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 29 al. 2 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 33 al. 3 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 67 al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 85a al. 1 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -644,6 +650,7 @@ BL/AGS 1992 f 294 / d 294
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 3 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | abrogé | 27.03.2007 | 01.03.2007 | 2007_044 |
@@ -652,12 +659,17 @@ BL/AGS 1992 f 294 / d 294
 | Art. 28 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 28 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 28 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 28 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 29 al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 33 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 33 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 33 al. 3 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 47 | modifié | 22.03.2005 | 01.04.2005 | 2005_036 |
 | Art. 52 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 54 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 67 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 67 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 74 | abrogé | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 85a | introduit | 22.03.2005 | 01.04.2005 | 2005_036 |
 | Art. 85a | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 85a al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
