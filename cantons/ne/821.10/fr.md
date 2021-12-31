@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194354/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi d'introduction
 de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
-1er janvier 2021
+1er janvier 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -112,23 +112,23 @@ l'application de la loi de toute personne soumise à l'obligation d'assurance.
 
 b) assureurs
 
-Art. 67) 1Sur demande de l'OCAM, les assureurs communiquent gratuitement
-à celui-ci, pour l'année en cours, les données personnelles au sens de l'article
+Art. 67) 1Sur demande de l’office, les assureurs communiquent gratuitement à
+celui-ci, pour l'année en cours, les données personnelles au sens de l'article
 105g de l'Ordonnance fédérale du 27 juin 1995 sur l'assurance-maladie
 (OAMal), et celles relatives à la franchise annuelle, au groupe tarifaire, et au
 nom du produit pour l'effectif total de leurs assurés neuchâtelois.
 2
 
-Les assureurs annoncent d'office à l'OCAM toute modification des données
+Les assureurs annoncent d'office à l'office toute modification des données
 mentionnées à l'alinéa 1 des assurés qui bénéficient d'un subside.
 3
 
-L'OCAM règle les modalités administratives de cette communication par voie
-de directive.
+L'office règle les modalités administratives de cette communication par voie de
+directive.
 c) échange de
 données
 
-Art. 6a8) L'OCAM met en place un dispositif d'échange de données avec les
+Art. 6a8) L'office met en place un dispositif d'échange de données avec les
 assureurs en matière d’affiliation, de réduction des primes de l'assurance
 obligatoire des soins et du non-paiement des primes et des participations aux
 coûts, conformément aux articles 64a, alinéa 8 et 65, alinéa 2, LAMal.
@@ -137,7 +137,7 @@ Système
 d’informations
 a) généralités
 
-Art. 6b9) 1L’OCAM exploite un système d’information pour l’affiliation, la
+Art. 6b9) 1L’office exploite un système d’information pour l’affiliation, la
 réduction des primes et le remboursement du contentieux.
 2
 
@@ -168,7 +168,7 @@ sont accordées;
 RS 832.102
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011 N°
 50) avec effet au 1er janvier 2012
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012 et du 5
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012 et du 5
 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012 et du 5
 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
@@ -184,7 +184,7 @@ traite aussi les personnes insolvables.
 La base de données traite de même les données nécessaires contenues dans
 les registres des impôts, dans la base de données des personnes et dans la
 base centralisée de données sociales (BaCeDoS).
-L’OCAM est le maître de la base centralisée.
+L’office est le maître de la base centralisée.
 
 4
 
@@ -247,7 +247,7 @@ L'assureur est choisi selon une répartition équitable tenant compte, le cas
 11)
 
 Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
 
 3
 
@@ -587,12 +587,12 @@ concernées, soumises à la loi fédérale sur l'asile, du 26 juin 1998.
 
 Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 Abrogés par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-28) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
+28) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 29) Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 30) Teneur selon L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 er janvier 2006, L
 du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014 et L du 24 juin 2020 (FO
 2020 N° 28) avec effet au 1er janvier 2021
-31) Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 er janvier 2006 et L
+31) Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1er janvier 2006 et L
 du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 32) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 33) Introduit par L du 2 septembre 2003 (FO 2003 N° 69) et modifié par L du 7 décembre 2011
@@ -687,9 +687,9 @@ Si le droit naît d'un acte punissable pour lequel la loi pénale prévoit un d�
 prescription plus long, ce délai est déterminant.
 34)
 
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012 et L du 5
-novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
 36) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 37) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 38) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
@@ -856,7 +856,7 @@ janvier 2012
 49) RS 830.1
 50) RSN 152.130
 51) Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
-86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 52) Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 53) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 
@@ -940,7 +940,7 @@ Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 56) RS 961.01
 57) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-58) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+58) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 55)
 
 11
@@ -980,7 +980,7 @@ L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 RLN VII 318
 RLN XI 386
 61) RLN VII 835
-62) Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013 et L du 18
+62) Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1er janvier 2013 et L du 18
 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015
 63) RSN 831.0
 60)
