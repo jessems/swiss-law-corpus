@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/170.010/versions/1863/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/170.010/versions/2158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Behördenverordnung \*
 
 (BehV)
 
-vom 15.06.1998 (Stand 01.01.2021)
+vom 15.06.1998 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -34,6 +34,16 @@ beschliesst:
 ###### Art. 2 Amtserfüllung
 
 <sup>1</sup> Die Behördenmitglieder haben ihre amtlichen Obliegenheiten getreu und gewissenhaft zu erfüllen. Sie haben alles zu tun, was die Interessen des Kantons fördert, und alles zu unterlassen, was sie beeinträchtigt.
+
+###### Art. 2a \* Private Erwerbstätigkeit und Mandate der Standeskommission
+
+<sup>1</sup> Die Standeskommissionsmitglieder sind im Rahmen ihrer zeitlichen Kapazitäten berechtigt, einer privaten Erwerbstätigkeit nachzugehen oder private Mandate zu versehen.
+
+<sup>2</sup> Die Standeskommission veröffentlicht auf der Internetseite des Kantons eine Liste mit den privaten Erwerbstätigkeiten und privaten Mandaten ihrer Mitglieder.
+
+<sup>3</sup> Bestehen wegen einer privaten Tätigkeit Konflikte mit Interessen des Kantons, versucht die Standeskommission, den Konflikt einvernehmlich zu lösen.
+
+<sup>4</sup> Ergibt sich keine einvernehmliche Lösung, ordnet sie im Rahmen der gesetzlichen Möglichkeiten die notwendigen Massnahmen zur Entschärfung von Interessenskonflikten an.
 
 ###### Art. 3 Amtsgeheimnis
 
@@ -125,7 +135,7 @@ beschliesst:
 
 <sup>1</sup> Weitere Entschädigungen werden durch die Standeskommission geregelt.
 
-<sup>2</sup> Sie kann für Kommission, für die sie Wahlorgan ist, die Entschädigungen näher regeln. \*
+<sup>2</sup> Sie kann für Kommissionen, für die sie Wahlorgan ist, die Entschädigungen näher regeln. \*
 
 ###### Art. 10 \* Inkrafttreten
 
@@ -188,6 +198,7 @@ cGS -
 | 19.10.2020 | 01.01.2021 | Art. 6 Abs. 1, 2., b) | aufgehoben | 2020-39 |
 | 19.10.2020 | 01.01.2021 | Art. 6 Abs. 3 | geändert | 2020-39 |
 | 19.10.2020 | 01.01.2021 | Art. 8 Abs. 2 | geändert | 2020-39 |
+| 06.12.2021 | 01.01.2022 | Art. 2a | eingefügt | 2021-45 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -197,6 +208,7 @@ cGS -
 | Erlasstitel | 02.12.2019 | 01.01.2020 | geändert | 2019-45 |
 | Ingress | 23.06.2003 | 23.06.2003 | geändert | - |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 2a | 06.12.2021 | 01.01.2022 | eingefügt | 2021-45 |
 | Art. 3 Abs. 3 | 03.12.2012 | 01.01.2013 | eingefügt | - |
 | Art. 6 | 23.06.2003 | 23.06.2003 | geändert | - |
 | Art. 6 | 25.10.2004 | 01.01.2005 | geändert | - |
