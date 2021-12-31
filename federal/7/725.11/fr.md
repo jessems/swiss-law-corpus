@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Loi fédérale du 8 mars 1960 sur les routes nationales (LRN)"
 short: "LRN"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les routes nationales
 
 (LRN**[^1]**)
 
-du 8 mars 1960 (Etat le 1<sup>er</sup> janvier 2021)
+du 8 mars 1960 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -148,11 +148,11 @@ La planification sera établie par l’office compétent (office), en collaborat
 
 ###### Art. 11a[^19]
 
-<sup>1</sup> Les routes nationales sont aménagées progressivement dans le cadre d’un programme de développement stratégique. A cet égard, le Conseil fédéral tient compte en particulier des modules 1 à 4 du programme[^20] d’élimination des goulets d’étranglement du réseau des routes nationales.
+<sup>1</sup> Les routes nationales sont aménagées progressivement dans le cadre d’un programme de développement stratégique. À cet égard, le Conseil fédéral tient compte en particulier des modules 1 à 4 du programme[^20] d’élimination des goulets d’étranglement du réseau des routes nationales.
 
 <sup>2</sup> Tous les quatre ans, le Conseil fédéral présente à l’Assemblée fédérale un rapport sur l’avancement de l’aménagement, sur les adaptations requises du programme de développement stratégique et sur la prochaine étape d’aménagement prévue.
 
-### I<sup>ter</sup>. Etapes d’aménagement du réseau des routes nationales
+### I<sup>ter</sup>. Étapes d’aménagement du réseau des routes nationales
 
 ###### Art. 11b[^21]
 
@@ -160,7 +160,7 @@ La planification sera établie par l’office compétent (office), en collaborat
 
 <sup>2</sup> Dans les messages relatifs aux étapes d’aménagement, le Conseil fédéral présente en particulier les coûts subséquents.
 
-### II. Etablissement des projets généraux
+### II. Établissement des projets généraux
 
 #### 1. Objet
 
@@ -176,7 +176,7 @@ Les projets généraux sont établis par l’office[^22], en collaboration avec 
 
 #### 3. Libre disposition des terrains nécessaires à la construction
 
-##### a. Etablissement des zones réservées
+##### a. Établissement des zones réservées
 
 ###### Art. 14
 
@@ -244,7 +244,7 @@ Les projets généraux sont établis par l’office[^22], en collaboration avec 
 
 ## B. Projets définitifs
 
-### 1. Etablissement des projets définitifs
+### 1. Établissement des projets définitifs
 
 ###### Art. 21[^36]
 
@@ -341,7 +341,7 @@ La demande d’approbation des plans doit être adressée au département avec l
 
 <sup>3</sup> ...[^51]
 
-#### d. Avis personnel
+#### d. …
 
 ###### Art. 27c[^52]
 
@@ -355,7 +355,7 @@ La demande d’approbation des plans doit être adressée au département avec l
 
 <sup>3</sup> Les communes font valoir leurs intérêts par voie d’opposition.
 
-#### f. Elimination des divergences au sein de l’administration fédérale
+#### f. Élimination des divergences au sein de l’administration fédérale
 
 ###### Art. 27e[^58]
 
@@ -434,7 +434,7 @@ Les mesures à prendre dans la procédure de remembrement peuvent consister:
 
 #### 4. Prescriptions particulières concernant la procédure de remaniements parcellaires de bien-fonds et de forêts
 
-##### a. Etablissement d’avant-projets de remembrement
+##### a. Établissement d’avant-projets de remembrement
 
 ###### Art. 33
 
@@ -696,9 +696,11 @@ L’office peut fournir des prestations commerciales à des tiers pour autant qu
 
 <sup>2</sup> Les prestations commerciales sont fournies à des prix permettant au moins de couvrir les coûts calculés sur la base d’une comptabilité analytique. Le département peut autoriser des dérogations pour certaines prestations à condition qu’elles n’entrent pas en concurrence avec le secteur privé.
 
+<sup>3</sup> Les revenus réalisés sont attribués au fonds pour les routes nationales et pour le trafic d’agglomération.[^112]
+
 ## II. Dispositions transitoires relatives à la modification du 18 juin 1999
 
-###### Art. 62[^112]
+###### Art. 62[^113]
 
 <sup>1</sup> Les demandes qui ont été mises à l’enquête avant l’entrée en vigueur de la présente modification sont régies par les anciennes règles de procédure.
 
@@ -706,9 +708,9 @@ L’office peut fournir des prestations commerciales à des tiers pour autant qu
 
 ## IIa. Dispositions transitoires relatives à la modification du 6 octobre 2006
 
-###### Art. 62a[^113]
+###### Art. 62a[^114]
 
-<sup>1</sup> La propriété des routes nationales est transférée sans indemnisation à la Confédération à l’entrée en vigueur de la modification du 6 octobre 2006[^114].
+<sup>1</sup> La propriété des routes nationales est transférée sans indemnisation à la Confédération à l’entrée en vigueur de la modification du 6 octobre 2006[^115].
 
 <sup>2</sup> Le Conseil fédéral détermine les biens-fonds et désigne les droits réels limités, les conventions de droit public, les obligations contractuelles et les décisions qui sont transférés à la Confédération à l’entrée en vigueur de la modification du 6 octobre 2006. Le département peut rectifier cette répartition par voie de décision dans un délai de 15 ans à compter de l’entrée en vigueur de la modification du 6 octobre 2006.
 
@@ -716,7 +718,7 @@ L’office peut fournir des prestations commerciales à des tiers pour autant qu
 
 <sup>4</sup> Les droits de propriété immobilière et les droits réels limités transférés à la Confédération sont immatriculés au registre foncier ou passent à la Confédération sans qu’aucun émolument ne soit perçu.
 
-<sup>5</sup> Le Conseil fédéral désigne les tronçons à construire dans le cadre de l’achèvement du réseau des routes nationales tel qu’il a été décidé[^115]. Les cantons restent propriétaires de ces tronçons jusqu’à ce qu’ils soient ouverts à la circulation.
+<sup>5</sup> Le Conseil fédéral désigne les tronçons à construire dans le cadre de l’achèvement du réseau des routes nationales tel qu’il a été décidé[^116]. Les cantons restent propriétaires de ces tronçons jusqu’à ce qu’ils soient ouverts à la circulation.
 
 <sup>6</sup> Lors du transfert de propriété, les cantons remettent à la Confédération les documents, plans et banques de données correspondant à l’état d’exécution atteint. Les cantons archivent les actes historiques pour une durée indéterminée et les justificatifs comptables conformément aux dispositions légales.
 
@@ -724,21 +726,21 @@ L’office peut fournir des prestations commerciales à des tiers pour autant qu
 
 ## Disposition transitoire relative à la modification du 30 septembre 2016
 
-###### Art. 63[^116]
+###### Art. 63[^117]
 
-Les autorisations de construire relatives aux projets repris par la Confédération, à savoir le contournement de Näfels de la N 17 Niederurnen–Glarus et les contournements du Locle et de La Chaux-de-Fonds de la N 20 Le Locle (Frontière)–La Chaux-de-Fonds–Tunnel de la Vue des Alpes–Neuchâtel et Thielle–Murten sont considérées comme valables, en dérogation à l’art. 28, al. 3, même si leur durée de validité a expiré au moment de l’entrée en vigueur de l’arrêté fédéral du 10 décembre 2012 sur le réseau des routes nationales[^117].
+Les autorisations de construire relatives aux projets repris par la Confédération, à savoir le contournement de Näfels de la N 17 Niederurnen–Glarus et les contournements du Locle et de La Chaux-de-Fonds de la N 20 Le Locle (Frontière)–La Chaux-de-Fonds–Tunnel de la Vue des Alpes–Neuchâtel et Thielle–Murten sont considérées comme valables, en dérogation à l’art. 28, al. 3, même si leur durée de validité a expiré au moment de l’entrée en vigueur de l’arrêté fédéral du 10 décembre 2012 sur le réseau des routes nationales[^118].
 
 ## III. Modification de lois
 
 ###### Art. 64
 
-…[^118]
+…[^119]
 
 ## IV. Récusation des membres et suppléants des commissions d’estimation
 
 ###### Art. 65
 
-L’art. 22, al. 1, let. *c,* de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^119] n’est pas applicable à la récusation des membres et des suppléants des commissions d’estimation.
+L’art. 22, al. 1, let. *c,* de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^120] n’est pas applicable à la récusation des membres et des suppléants des commissions d’estimation.
 
 ## V. Entrée en vigueur
 
@@ -746,7 +748,7 @@ L’art. 22, al. 1, let. *c,* de la loi fédérale d’organisation judiciaire d
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 21 juin 1960[^120]
+Date de l’entrée en vigueur: 21 juin 1960[^121]
 
 [^1]: Abréviation introduite par le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^2]: Cette disp. correspond à l’art. 23 de la Cst du 29 mai 1874 (RS 1 3).
@@ -822,7 +824,7 @@ Date de l’entrée en vigueur: 21 juin 1960[^120]
 [^72]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
 [^73]: Abrogé par l’annexe ch. 9 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
 [^74]: Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^75]: Anciennement avant l'art. 41. Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^75]: Anciennement avant l’art. 41. Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^76]: Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^77]: Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
 [^78]: Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
@@ -858,13 +860,14 @@ Date de l’entrée en vigueur: 21 juin 1960[^120]
 [^108]: Nouvelle teneur selon le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^109]: 2e phrase abrogée par le ch. II 32 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
 [^110]: Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^111]: Introduit par l'annexe ch. 3 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003 5011; FF 2009 6525).
-[^112]: Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^113]: Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^114]: RO 2007 5779
-[^115]: Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
-[^116]: Nouvelle teneur selon l’annexe ch. II 4 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
-[^117]: FF 2013 2343, 2016 8119
-[^118]: Les mod. peuvent être consultées au RO 1960 569.
-[^119]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1].
-[^120]: ACF du 13 juin 1960
+[^111]: Introduit par l’annexe ch. 3 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003 5011; FF 2009 6525).
+[^112]: Introduit par l’annexe ch. 5 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^113]: Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^114]: Introduit par le ch. II 16 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^115]: RO 2007 5779
+[^116]: Conformément à l’AF du 21 juin 1960 sur le réseau des routes nationales, dans ses dernières versions faisant foi (RO 1960 872, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) et à l’art. 197, ch. 3, Cst. (RS 101).
+[^117]: Nouvelle teneur selon l’annexe ch. II 4 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2018 (RO 2017 6825; FF 2015 1899).
+[^118]: FF 2013 2343, 2016 8119
+[^119]: Les mod. peuvent être consultées au RO 1960 569.
+[^120]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1].
+[^121]: ACF du 13 juin 1960
