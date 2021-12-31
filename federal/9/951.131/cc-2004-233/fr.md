@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-233-20210101-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-233-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi fédérale sur la Banque nationale suisse
 
 (Ordonnance de la Banque nationale, OBN)
 
-du 18 mars 2004 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 mars 2004 (État le 1<sup>er</sup> janvier 2022)
 
 La Banque nationale suisse,
 
@@ -149,7 +149,7 @@ Si la Banque nationale confie l’exécution d’enquêtes à des tiers, ces tie
 
 <sup>2</sup> Il ne peut être dérogé à ces obligations sans l’approbation écrite de la Banque nationale.
 
-<sup>3</sup> Les tiers doivent démontrer qu’ils ont pris toutes les mesures techniques et organisationnelles nécessaires pour traiter ces données conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^31].
+<sup>3</sup> Les tiers doivent démontrer qu’ils ont pris toutes les mesures techniques et organisationnelles nécessaires pour traiter ces données conformément à l’ordonnance du 31 août 2022 sur la protection des données[^31].
 
 ###### Art. 10 Mode de communication des données
 
@@ -884,9 +884,9 @@ Annexe
 
 | Désignation de l’enquête: | Enquêtes en vue de dresser la balance des transactions courantes |
 |---|---|
-| Objet de l’enquête: | négoce transfrontière de marchandises (hors commerce extérieur, déjà recensé par l’Administration fédérale des douanes) et de services, commerce de transit, négoce en rapport avec les services de production manufacturière et la production à l’étranger, revenus transfrontières de facteurs (travail et capitaux) et transferts selon les règles du Fonds monétaire international (FMI) et les exigences de l’Union européenne (UE) telles qu’elles ressortent de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique[^87]; ventilation par pays, selon le genre de transaction et selon le secteur économique |
+| Objet de l’enquête: | négoce transfrontière de marchandises (hors commerce extérieur, déjà recensé par l’Office fédéral de la douane et de la sécurité des frontières[^87]) et de services, commerce de transit, négoce en rapport avec les services de production manufacturière et la production à l’étranger, revenus transfrontières de facteurs (travail et capitaux) et transferts selon les règles du Fonds monétaire international (FMI) et les exigences de l’Union européenne (UE) telles qu’elles ressortent de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique[^88]; ventilation par pays, selon le genre de transaction et selon le secteur économique |
 | Type d’enquête: | enquêtes partielles |
-| Établissements tenus de renseigner: | personnes morales et sociétés dont le montant des transactions dépasse 100 000 francs par objet |
+| Établissements tenus de <br>renseigner: | personnes morales et sociétés dont le montant des transactions dépasse 100 000 francs par objet |
 | Niveau de consolidation: | – |
 | Fréquence: | trimestrielle ou annuelle |
 | Délai de remise des données à compter de la date de référence de l’enquête: | enquête trimestrielle: 1 mois enquête annuelle: 3 mois |
@@ -894,7 +894,7 @@ Annexe
 
 | Désignation de l’enquête: | Enquêtes sur les relations financières avec l’étranger |
 |---|---|
-| Objet de l’enquête: | mouvements transfrontières de capitaux (transactions), encours (actifs à l’étranger et passifs envers l’étranger) et revenus de capitaux selon les règles du Fonds monétaire international (FMI) et les exigences de l’Union européenne (UE) telles qu’elles ressortent de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique[^88]. L’enquête porte sur les relations aussi bien au sein d’un groupe (investissements directs) qu’avec des tiers; les investisseurs directs fournissent également des données opérationnelles sur les participations majoritaires à l’étranger (effectifs, chiffre d’affaires, nombre d’entreprises); les entreprises d’investissements directs déclarent en outre leurs effectifs en Suisse. Ventilation par pays, selon le type de capitaux, la monnaie et la branche économique |
+| Objet de l’enquête: | mouvements transfrontières de capitaux (transactions), encours (actifs à l’étranger et passifs envers l’étranger) et revenus de capitaux selon les règles du Fonds monétaire international (FMI) et les exigences de l’Union européenne (UE) telles qu’elles ressortent de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique[^89]. L’enquête porte sur les relations aussi bien au sein d’un groupe (investissements directs) qu’avec des tiers; les investisseurs directs fournissent également des données opérationnelles sur les participations majoritaires à l’étranger (effectifs, chiffre d’affaires, nombre d’entreprises); les entreprises d’investissements directs déclarent en outre leurs effectifs en Suisse. Ventilation par pays, selon le type de capitaux, la monnaie et la branche économique |
 | Type d’enquête: | enquêtes partielles |
 | Établissements tenus de renseigner: | personnes morales et sociétés dont le montant des transactions dépasse 1 million de francs par objet ou dont les actifs à l’étranger ou les passifs envers l’étranger dépassent 10 millions de francs par objet au moment de l’enquête |
 | Niveau de consolidation: | – |
@@ -902,7 +902,7 @@ Annexe
 | Délai de remise des données à compter de la date de référence de l’enquête: | enquête trimestrielle: 1 mois enquête annuelle: 3 mois |
 | Dispositions particulières: | L’obligation de fournir des données est également remplie lorsque la banque participant au trafic des paiements ou chargée de conserver des actifs à l’étranger transmet elle-même les informations requises. |
 
-| <br><br><br>Désignation de l’enquête: | Paiements sans numéraire – Systèmes de paiement |
+| <br><br>Désignation de l’enquête: | Paiements sans numéraire – Systèmes de paiement |
 |---|---|
 | Objet de l’enquête: | montant et nombre des transactions exécutées, avec ventilation selon la monnaie; nombre de participants directs |
 | Type d’enquête: | enquête partielle |
@@ -972,7 +972,7 @@ Annexe
 [^28]: Nouvelle teneur selon le ch. I de l’O de la BNS du 2 juil. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4627).
 [^29]: Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5307).
 [^30]: Abrogé par le ch. I de l’O de la BNS du 10 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1987).
-[^31]: RS 235.11
+[^31]: RS 235.11. Le renvoi a été adapté au 1er sept. 2023 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^32]: RS 152.1
 [^33]: Nouvelle teneur selon le ch. I de l’O de la BNS du 7 mai 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3023).
 [^34]: Abrogée par le ch. I de l’O de la BNS du 31 oct. 2019, avec effet au 1er janv. 2020 (RO 2019 3909).
@@ -1028,5 +1028,6 @@ Annexe
 [^84]: Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne (RS 952.02).
 [^85]: O de la FINMA du 31 octobre 2019 sur les comptes (RS 952.024.1) et circulaire-FINMA 2020/1 du 31 octobre 2019 «Comptabilité ‒ banques».
 [^86]: RS 951.31
-[^87]: RS 0.431.026.81
+[^87]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^88]: RS 0.431.026.81
+[^89]: RS 0.431.026.81
