@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/259"
 title: "Loi fédérale du 18 décembre 2015 sur l'échange international automatique de renseignements en matière fiscale (LEAR)"
 short: "LEAR"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-259-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-259-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’échange international automatique<br>de renseignement
 
 (LEAR)
 
-du 18 décembre 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 décembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -51,12 +51,12 @@ Dans la présente loi, on entend par:
   - 1. une institution financière résidente de Suisse, à l’exclusion de toute succursale de cette institution établie en dehors de la Suisse, ou
   - 2. une succursale d’une institution financière non résidente de Suisse si cette succursale est établie en Suisse;
 - e. *compte non documenté:* un compte préexistant d’une personne physique pour lequel une institution financière suisse déclarante n’est pas en mesure de déterminer la résidence fiscale du titulaire du compte selon les dispositions de la convention applicable;
-- f. *numéro d’identification fiscale suisse pour les personnes physiques:* le numéro d’assuré AVS au sens de la loi fédérale du 20 décembre 1946 sur l’assurance-viellesse et survivants[^4];
-- g. *numéro d’identification fiscale suisse pour les entités (IDE):* le numéro d’identification des entreprises selon la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^5];
+- f. *numéro d’identification fiscale suisse pour les personnes physiques:* le numéro AVS[^4] au sens de la loi fédérale du 20 décembre 1946 sur l’assurance-viellesse et survivants[^5];
+- g. *numéro d’identification fiscale suisse pour les entités (IDE):* le numéro d’identification des entreprises selon la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^6];
 - h. *numéro d’identification fiscale étranger:* le numéro d’identification fiscale d’un contribuable selon le droit de l’État ou du territoire dans lequel il a sa résidence fiscale;
-- i.[^6] *compte préexistant:* un compte financier auprès d’une institution financière suisse déclarante déjà ouvert le jour précédant l’applicabilité de l’échange automatique de renseignements avec un État partenaire;
-- j.[^7] *nouveau compte:* un compte financier ouvert auprès d’une institution financière suisse déclarante le jour de l’applicabilité de l’échange automatique de renseignements avec un État partenaire ou ultérieurement;
-- k. *compte de faible valeur:* un compte de personne physique préexistant dont le solde total ou la valeur totale au 31 décembre de l’année précédant l’applicabilité de l’échange automatique de renseignements avec un État partenaire ne dépasse pas un million de dollars américains[^8];
+- i.[^7] *compte préexistant:* un compte financier auprès d’une institution financière suisse déclarante déjà ouvert le jour précédant l’applicabilité de l’échange automatique de renseignements avec un État partenaire;
+- j.[^8] *nouveau compte:* un compte financier ouvert auprès d’une institution financière suisse déclarante le jour de l’applicabilité de l’échange automatique de renseignements avec un État partenaire ou ultérieurement;
+- k. *compte de faible valeur:* un compte de personne physique préexistant dont le solde total ou la valeur totale au 31 décembre de l’année précédant l’applicabilité de l’échange automatique de renseignements avec un État partenaire ne dépasse pas un million de dollars américains[^9];
 - l. *compte de valeur élevée:* un compte de personne physique préexistant dont le solde total ou la valeur totale au 31 décembre de l’année précédant l’applicabilité de l’échange automatique de renseignements avec un État partenaire ou au 31 décembre d’une année suivante dépasse un million de dollars américains.
 
 <sup>2</sup> Le Conseil fédéral peut, pour une durée déterminée, définir la notion de «juridiction partenaire» utilisée dans les conventions applicables de manière plus large que ces dernières.
@@ -76,7 +76,7 @@ Sont notamment réputées institutions financières non déclarantes qui constit
 Sont notamment réputées institutions financières non déclarantes qui constituent des organisations internationales:
 
 - a. les organisations partenaires d’un accord de siège conclu avec la Confédération suisse;
-- b. les missions diplomatiques, les missions permanentes ou autres représentations auprès d’organisations internationales, les représentations consulaires ou les missions spéciales dont le statut, les privilèges et les immunités relèvent de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques[^9], de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^10] ou de la Convention du 8 décembre 1969 sur les missions spéciales[^11].
+- b. les missions diplomatiques, les missions permanentes ou autres représentations auprès d’organisations internationales, les représentations consulaires ou les missions spéciales dont le statut, les privilèges et les immunités relèvent de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques[^10], de la Convention de Vienne du 24 avril 1963 sur les relations consulaires[^11] ou de la Convention du 8 décembre 1969 sur les missions spéciales[^12].
 
 <sup>3</sup> Sont notamment réputées institutions financières non déclarantes qui constituent une banque centrale la Banque nationale suisse et les établissements qu’elle détient intégralement.
 
@@ -86,8 +86,8 @@ Sont notamment réputées institutions financières non déclarantes qui constit
 
 Sont notamment réputées institutions financières non déclarantes qui constituent une caisse de retraite à large participation, une caisse de retraite à participation étroite, un fonds de pension d’une entité publique, d’une organisation internationale ou d’une banque centrale ou une autre entité qui présente un faible risque d’être utilisée dans un but de fraude fiscale et affiche des caractéristiques substantiellement similaires à celles des institutions financières non déclarantes au sens de la convention applicable, les institutions de prévoyance professionnelle suivantes:
 
-- a.[^12] les institutions de prévoyance ou les autres formes de prévoyance établies en Suisse conformément aux art. 48 et 49 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^13], à l’art. 89*a*, al. 6 ou 7, du code civil (CC)[^14] ou à l’art. 331, al. 1, du code des obligations (CO)[^15];
-- b. les institutions de libre passage établies en application des art. 4, al. 1, et 26, al. 1, de la loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (LFLP)[^16];
+- a.[^13] les institutions de prévoyance ou les autres formes de prévoyance établies en Suisse conformément aux art. 48 et 49 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^14], à l’art. 89*a*, al. 6 ou 7, du code civil (CC)[^15] ou à l’art. 331, al. 1, du code des obligations (CO)[^16];
+- b. les institutions de libre passage établies en application des art. 4, al. 1, et 26, al. 1, de la loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (LFLP)[^17];
 - c. l’institution supplétive au sens de l’art. 60 LPP;
 - d. le fonds de garantie au sens des art. 56 à 59 LPP;
 - e. les institutions des autres formes reconnues de prévoyance au sens de l’art. 82 LPP;
@@ -95,7 +95,7 @@ Sont notamment réputées institutions financières non déclarantes qui constit
 
 <sup>6</sup> Si la convention applicable ne prévoit pas d’échéance, un émetteur de cartes de crédit est réputé émetteur de cartes de crédit homologué et, donc, institution financière non déclarante, s’il remplit, au moment de l’entrée en vigueur de la présente loi, les conditions fixées dans la convention applicable. S’il débute son activité commerciale ultérieurement, il sera réputé institution financière non déclarante s’il remplit, dans un délai de six mois au plus suivant le début de l’activité, les conditions prévues par la convention applicable.
 
-<sup>7</sup> Sont notamment réputées institutions financières non déclarantes qui constituent un organisme de placement collectif dispensé, les placements collectifs de capitaux suisses régis par la loi du 23 juin 2006 sur les placements collectifs[^17] et qui remplissent les conditions fixées dans la convention applicable concernant les participations à l’organisme de placement collectif ainsi que celles concernant les parts sociales conçues comme des papiers-valeurs au nom du porteur. Le Conseil fédéral fixe les critères selon lesquels les organismes de placement collectif sont réputés institutions financières non déclarantes. Il désigne ces organismes.
+<sup>7</sup> Sont notamment réputées institutions financières non déclarantes qui constituent un organisme de placement collectif dispensé, les placements collectifs de capitaux suisses régis par la loi du 23 juin 2006 sur les placements collectifs[^18] et qui remplissent les conditions fixées dans la convention applicable concernant les participations à l’organisme de placement collectif ainsi que celles concernant les parts sociales conçues comme des papiers-valeurs au nom du porteur. Le Conseil fédéral fixe les critères selon lesquels les organismes de placement collectif sont réputés institutions financières non déclarantes. Il désigne ces organismes.
 
 <sup>8</sup>
 
@@ -106,7 +106,7 @@ Si la convention applicable ne prévoit pas d’échéance, les organismes de pl
 
 <sup>9</sup> Si la convention applicable le prévoit, un trust est réputé institution financière non déclarante dans la mesure où son administrateur fiduciaire (*trustee*) est une institution financière déclarante et communique toutes les informations requises en vertu de la convention applicable concernant l’ensemble des comptes déclarables du trust.
 
-<sup>10</sup> ...[^18]
+<sup>10</sup> ...[^19]
 
 <sup>11</sup> Le Conseil fédéral peut désigner d’autres entités en tant qu’institutions financières non déclarantes lorsqu’elles présentent un faible risque d’être utilisées dans un but de fraude fiscale et qu’elles affichent des caractéristiques substantiellement similaires à celles des institutions financières non déclarantes au sens de la convention applicable. Il fixe les critères selon lesquels d’autres entités sont réputées institutions financières non déclarantes.
 
@@ -116,16 +116,16 @@ Si la convention applicable ne prévoit pas d’échéance, les organismes de pl
 
 Sont notamment réputés comptes exclus qui constituent un compte de retraite ou de pension ou un autre compte qui présente un faible risque d’être utilisé dans un but de fraude fiscale et affiche des caractéristiques substantiellement similaires à celles des comptes exclus au sens de la convention applicable, les comptes suivants:
 
-- a.[^19] les comptes liés à la prévoyance professionnelle, y compris les contrats d’assurance de groupe, ouverts auprès d’une ou plusieurs institutions financières suisses non déclarantes ou détenus par celles-ci;
-- b. les formes admises de maintien de la prévoyance, les polices et comptes de libre passage fondés sur les art. 4, al. 1, et 26, al. 1, LFLP[^20];
-- c.[^21] les contrats de prévoyance liée conclus avec les établissements d’assurances et les conventions de prévoyance liée conclues avec les fondations bancaires en tant que formes reconnues de prévoyance au sens de l’art. 82, al. 2, LPP[^22].
+- a.[^20] les comptes liés à la prévoyance professionnelle, y compris les contrats d’assurance de groupe, ouverts auprès d’une ou plusieurs institutions financières suisses non déclarantes ou détenus par celles-ci;
+- b. les formes admises de maintien de la prévoyance, les polices et comptes de libre passage fondés sur les art. 4, al. 1, et 26, al. 1, LFLP[^21];
+- c.[^22] les contrats de prévoyance liée conclus avec les établissements d’assurances et les conventions de prévoyance liée conclues avec les fondations bancaires en tant que formes reconnues de prévoyance au sens de l’art. 82, al. 2, LPP[^23].
 
 <sup>2</sup>
 
 Sont notamment réputés comptes exclus qui constituent un autre compte qui présente un faible risque d’être utilisé dans un but de fraude fiscale et affiche des caractéristiques substantiellement similaires à celles des comptes exclus au sens de la convention applicable, les comptes suivants:
 
-- a.[^23] les comptes ouverts auprès d’une ou plusieurs institutions financières suisses non déclarantes ou détenus par celles-ci;
-- b. les comptes de garantie de loyer au sens de l’art. 257*e* CO[^24].
+- a.[^24] les comptes ouverts auprès d’une ou plusieurs institutions financières suisses non déclarantes ou détenus par celles-ci;
+- b. les comptes de garantie de loyer au sens de l’art. 257*e* CO[^25].
 
 <sup>3</sup> Le Conseil fédéral peut désigner d’autres comptes en tant que comptes exclus lorsqu’ils présentent un faible risque d’être utilisés dans un but de fraude fiscale et qu’ils affichent des caractéristiques substantiellement similaires à celles des comptes exclus au sens de la convention applicable. Il fixe les critères selon lesquels d’autres comptes sont réputés compte exclus.
 
@@ -141,7 +141,7 @@ Les institutions financières qui n’ont aucune résidence fiscale dans un Éta
 - b. ont leur direction, y compris leur administration effective, en Suisse, ou
 - c. sont assujetties à la surveillance suisse des marchés financiers.
 
-<sup>3</sup> Une institution financière résidente de Suisse et dans un ou plusieurs autres États ou territoires est réputée institution financière suisse pour les comptes financiers ouverts auprès d’elle en Suisse.[^25]
+<sup>3</sup> Une institution financière résidente de Suisse et dans un ou plusieurs autres États ou territoires est réputée institution financière suisse pour les comptes financiers ouverts auprès d’elle en Suisse.[^26]
 
 <sup>4</sup> Une institution financière sous forme de trust est réputée résider en Suisse aux fins de l’application de la convention applicable et de la présente loi si au moins l’un de ses administrateurs fiduciaires (*trustees*) réside en Suisse. La résidence de l’administrateur fiduciaire (*trustee*) se détermine conformément aux al. 1 à 3.
 
@@ -149,13 +149,13 @@ Les institutions financières qui n’ont aucune résidence fiscale dans un Éta
 
 ###### Art. 6 Accords sur la protection des données
 
-Si la convention applicable prévoit que l’autorité qui transmet les renseignements peut définir des dispositions en matière de protection des données devant être respectées par l’autorité qui reçoit les renseignements, le Conseil fédéral peut conclure des accords en la matière. Ces dispositions doivent offrir au moins le même niveau de protection que la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^26] et la présente loi.
+Si la convention applicable prévoit que l’autorité qui transmet les renseignements peut définir des dispositions en matière de protection des données devant être respectées par l’autorité qui reçoit les renseignements, le Conseil fédéral peut conclure des accords en la matière. Ces dispositions doivent offrir au moins le même niveau de protection que la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^27] et la présente loi.
 
 # Section 2 Norme commune de déclaration
 
 ###### Art. 7 Application et développement de l’accord EAR
 
-<sup>1</sup> Dans le cadre de la mise en œuvre de l’accord EAR[^27], les droits et les obligations des institutions financières suisses déclarantes sont régis par l’annexe à l’accord EAR et par la présente loi.
+<sup>1</sup> Dans le cadre de la mise en œuvre de l’accord EAR[^28], les droits et les obligations des institutions financières suisses déclarantes sont régis par l’annexe à l’accord EAR et par la présente loi.
 
 <sup>2</sup> Le Conseil fédéral peut intégrer des modifications de la NCD dans l’annexe à l’accord EAR lorsque la portée de ces modifications est limitée. Il soumet les autres modifications à l’Assemblée fédérale pour approbation.
 
@@ -190,7 +190,7 @@ Les institutions financières suisses déclarantes peuvent:
 
 ###### Art. 10 Précisions concernant les obligations générales de déclaration
 
-<sup>1</sup> Pour déterminer le solde ou la valeur d’un compte financier ou tout autre montant, l’institution financière suisse déclarante doit convertir le montant en dollars américains, en appliquant le taux au comptant.[^28] Pour la déclaration d’un compte, l’institution financière suisse déclarante établit le taux au comptant applicable le dernier jour de l’année civile ou d’une autre période de déclaration appropriée au titre de laquelle le compte est déclaré.
+<sup>1</sup> Pour déterminer le solde ou la valeur d’un compte financier ou tout autre montant, l’institution financière suisse déclarante doit convertir le montant en dollars américains, en appliquant le taux au comptant.[^29] Pour la déclaration d’un compte, l’institution financière suisse déclarante établit le taux au comptant applicable le dernier jour de l’année civile ou d’une autre période de déclaration appropriée au titre de laquelle le compte est déclaré.
 
 <sup>2</sup>
 
@@ -216,17 +216,17 @@ L’examen des comptes de personnes physiques préexistants doit avoir lieu à p
 
 <sup>4</sup> L’institution financière suisse déclarante peut appliquer les délais prévus aux al. 2 et 3 à compter de l’entrée en vigueur de la présente loi.
 
-<sup>5</sup> ...[^29]
+<sup>5</sup> ...[^30]
 
 <sup>6</sup>
 
 Dans le cadre de la procédure de l’adresse de résidence, l’adresse qui figure dans les dossiers de l’institution financière suisse déclarante est réputée adresse actuelle pour les comptes de personnes physiques préexistants suivants:
 
-- a. pour les comptes réputés en déshérence selon l’art. 37*l*, al. 4 de la loi du 8 novembre 1934 sur les banques[^30];
+- a. pour les comptes réputés en déshérence selon l’art. 37*l*, al. 4 de la loi du 8 novembre 1934 sur les banques[^31];
 - b.
   pour les autres comptes qui ne sont pas des contrats de rente:
   - 1. lorsque le titulaire du compte n’a pas effectué, pendant les trois dernières années, de transaction au titre de ce compte ou de tout autre compte qu’il détient auprès de l’institution financière suisse déclarante,
-  - 2.[^31] lorsque le titulaire du compte n’a pas été en contact, pendant les six dernières années, avec l’institution financière suisse déclarante auprès de laquelle le compte est ouvert, à propos dudit compte ou de tout autre compte qu’il détient auprès de cette institution, et
+  - 2.[^32] lorsque le titulaire du compte n’a pas été en contact, pendant les six dernières années, avec l’institution financière suisse déclarante auprès de laquelle le compte est ouvert, à propos dudit compte ou de tout autre compte qu’il détient auprès de cette institution, et
   - 3. s’il s’agit d’un contrat d’assurance avec valeur de rachat: lorsque l’institution financière suisse déclarante n’a pas été en contact, pendant les six dernières années, avec le titulaire du compte, à propos du compte ou de tout autre compte qu’il détient auprès de cette institution.
 
 <sup>7</sup> Les institutions financières suisses déclarantes doivent prendre des dispositions organisationnelles appropriées qui garantissent qu’elles disposent de tous les renseignements qui doivent être relevés en vertu de la convention applicable et de la présente loi dans le cadre de l’ouverture d’un nouveau compte, en particulier que l’autocertification soit obtenue.
@@ -236,17 +236,17 @@ Dans le cadre de la procédure de l’adresse de résidence, l’adresse qui fig
 Une institution financière suisse déclarante ne peut ouvrir un nouveau compte sans disposer d’une autocertification du titulaire du compte que dans les cas suivants:
 
 - a. le titulaire du compte est une entité et l’institution établit avec une certitude suffisante, sur la base de renseignements en sa possession ou qui sont accessibles au public, que le titulaire du compte n’est pas une personne devant faire l’objet d’une déclaration, ou
-- b. une autre exception l’autorise; l’institution doit alors se procurer l’autocertification et en confirmer la vraisemblance dans un délai de 90 jours; le Conseil fédéral définit les exceptions.[^32]
+- b. une autre exception l’autorise; l’institution doit alors se procurer l’autocertification et en confirmer la vraisemblance dans un délai de 90 jours; le Conseil fédéral définit les exceptions.[^33]
 
-<sup>9</sup> Si, dans les 90 jours qui suivent l’ouverture du nouveau compte, elle ne dispose pas des renseignements nécessaires en vertu de la convention applicable et de la présente loi pour confirmer la vraisemblance de l’autocertification ou, dans le cas d’une exception au sens de l’al. 8, let. b, qu’elle ne dispose pas de l’autocertification, l’institution financière suisse déclarante doit le clôturer ou bloquer les entrées et sorties de fonds liées à ce compte jusqu’à ce qu’elle reçoive tous les renseignements nécessaires. Elle dispose d’un droit extraordinaire de résiliation. Les cas visés à l’art. 9 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^33] sont réservés.[^34]
+<sup>9</sup> Si, dans les 90 jours qui suivent l’ouverture du nouveau compte, elle ne dispose pas des renseignements nécessaires en vertu de la convention applicable et de la présente loi pour confirmer la vraisemblance de l’autocertification ou, dans le cas d’une exception au sens de l’al. 8, let. b, qu’elle ne dispose pas de l’autocertification, l’institution financière suisse déclarante doit le clôturer ou bloquer les entrées et sorties de fonds liées à ce compte jusqu’à ce qu’elle reçoive tous les renseignements nécessaires. Elle dispose d’un droit extraordinaire de résiliation. Les cas visés à l’art. 9 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^34] sont réservés.[^35]
 
-<sup>10</sup> ...[^35]
+<sup>10</sup> ...[^36]
 
 ###### Art. 12 Précisions concernant les règles de diligence raisonnable particulières
 
 <sup>1</sup> Un compte affichant un solde négatif ou une valeur négative est réputé égal à zéro.
 
-<sup>2</sup> à <sup>4</sup>...[^36]
+<sup>2</sup> à <sup>4</sup>...[^37]
 
 # Section 3 Obligation d’enregistrement faite aux institutions financières suisses déclarantes
 
@@ -265,7 +265,7 @@ Dans son inscription, l’institution financière suisse déclarante est tenue d
 
 <sup>3</sup> Lorsque sa qualité d’institution financière suisse déclarante au sens d’une convention selon l’art. 1, al. 1, et au sens de la présente loi prend fin ou lorsqu’elle cesse son activité commerciale, l’institution financière est tenue d’en informer spontanément l’AFC.
 
-<sup>4</sup> L’administrateur fiduciaire (*trustee)* doit inscrire un trust au sens de l’art. 3, al. 9. Le Conseil fédéral règle les modalités de l’inscription.[^37]
+<sup>4</sup> L’administrateur fiduciaire (*trustee)* doit inscrire un trust au sens de l’art. 3, al. 9. Le Conseil fédéral règle les modalités de l’inscription.[^38]
 
 # Section 4 Obligation d’informer faite aux institutions financières suisses déclarantes
 
@@ -279,7 +279,7 @@ Les institutions financières suisses déclarantes donnent aux personnes devant 
 - b. les conventions visées à l’art. 1, al. 1, et leur contenu, en particulier les renseignements à échanger en vertu des conventions;
 - c. la liste des États partenaires de la Suisse et le lieu de publication de cette liste mise à jour;
 - d. l’utilisation autorisée des renseignements en application des conventions visées à l’art. 1, al. 1;
-- e. les droits dont disposent, en vertu de la LPD[^38] et en vertu de la présente loi, des personnes devant faire l’objet d’une déclaration.
+- e. les droits dont disposent, en vertu de la LPD[^39] et en vertu de la présente loi, des personnes devant faire l’objet d’une déclaration.
 
 <sup>2</sup> En ce qui concerne les comptes déclarables qui ont été clôturés, les informations sont envoyées une seule fois à la dernière adresse connue. Il n’y a pas d’obligation d’informer en ce qui concerne les comptes visés à l’art. 11, al. 6, let. a ou b.
 
@@ -291,7 +291,7 @@ Les institutions financières suisses déclarantes donnent aux personnes devant 
 
 ###### Art. 15 Transmission et utilisation des renseignements
 
-<sup>1</sup> Les institutions financières suisses déclarantes transmettent tous les ans à l’AFC, par voie électronique, les renseignements désignés dans la convention applicable et les renseignements sur leurs comptes non documentés, dans un délai de six mois à compter de la fin de l’année civile concernée. L’institution financière suisse auprès de laquelle aucun compte déclarable n’est ouvert le signale à l’AFC dans le même délai.[^39]
+<sup>1</sup> Les institutions financières suisses déclarantes transmettent tous les ans à l’AFC, par voie électronique, les renseignements désignés dans la convention applicable et les renseignements sur leurs comptes non documentés, dans un délai de six mois à compter de la fin de l’année civile concernée. L’institution financière suisse auprès de laquelle aucun compte déclarable n’est ouvert le signale à l’AFC dans le même délai.[^40]
 
 <sup>2</sup> L’AFC transmet aux autorités compétentes des États partenaires les renseignements désignés dans la convention applicable qu’elle a reçus des institutions financières suisses déclarantes, dans les délais fixés par la convention applicable.
 
@@ -313,11 +313,11 @@ Les institutions financières suisses déclarantes donnent aux personnes devant 
 
 Si un trust est réputé institution financière déclarante dans un autre État selon le droit de cet État, tout administrateur fiduciaire (*trustee*) résidant en Suisse est habilité à faire, pour ce trust, la déclaration à l’autorité compétente de cet État.
 
-# Section 5a[^40] Obligation de conserver incombant aux institutions <br>financières suisses déclarantes
+# Section 5a[^41] Obligation de conserver incombant aux institutions <br>financières suisses déclarantes
 
 ###### Art. 17a
 
-Les institutions financières suisses déclarantes doivent conserver les documents qu’elles ont établis et les pièces justificatives qu’elles se sont procurées pour remplir les obligations visées dans l’annexe à l’accord EAR[^41] et dans la présente loi selon les prescriptions de l’art. 958*f*CO[^42].
+Les institutions financières suisses déclarantes doivent conserver les documents qu’elles ont établis et les pièces justificatives qu’elles se sont procurées pour remplir les obligations visées dans l’annexe à l’accord EAR[^42] et dans la présente loi selon les prescriptions de l’art. 958*f*CO[^43].
 
 # Section 6 Droits et obligations des personnes devant faire l’objet d’une déclaration
 
@@ -327,9 +327,9 @@ En cas de changements de circonstances, une personne qui a délivré une autocer
 
 ###### Art. 19 Prétentions et procédures en matière de protection des données
 
-<sup>1</sup> Pour ce qui est des renseignements collectés par l’institution financière suisse déclarante et de leur transmission aux autorités compétentes de l’État partenaire, les personnes devant faire l’objet d’une déclaration disposent des droits définis dans la LPD[^43].
+<sup>1</sup> Pour ce qui est des renseignements collectés par l’institution financière suisse déclarante et de leur transmission aux autorités compétentes de l’État partenaire, les personnes devant faire l’objet d’une déclaration disposent des droits définis dans la LPD[^44].
 
-<sup>2</sup> Les personnes devant faire l’objet d’une déclaration ne peuvent faire valoir auprès de l’AFC que leur droit d’accès et ne peuvent demander que la rectification de données inexactes en raison d’une erreur de transmission. Si la transmission de données entraîne pour la personne devant faire l’objet d’une déclaration un préjudice déraisonnable par manque de garanties de l’État de droit, les prétentions visées à l’art. 25*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^44] sont applicables.
+<sup>2</sup> Les personnes devant faire l’objet d’une déclaration ne peuvent faire valoir auprès de l’AFC que leur droit d’accès et ne peuvent demander que la rectification de données inexactes en raison d’une erreur de transmission. Si la transmission de données entraîne pour la personne devant faire l’objet d’une déclaration un préjudice déraisonnable faute de garanties de l’état de droit, les prétentions prévues à l’art. 25*a* de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)<sup>[^45]</sup> sont applicables.[^46]
 
 <sup>3</sup> Lorsque des renseignements transmis à l’autorité compétente de l’État partenaire sont rectifiés suite à un arrêt entré en force, l’institution financière suisse déclarante transmet ces renseignements rectifiés à l’AFC. Celle-ci transmet les renseignements rectifiés à l’autorité concernée.
 
@@ -337,7 +337,7 @@ En cas de changements de circonstances, une personne qui a délivré une autocer
 
 ###### Art. 20 Utilisation du numéro d’identification fiscale suisse pour les personnes physiques
 
-Les institutions financières déclarantes et les autorités compétentes d’un État partenaire sont tenues d’utiliser le numéro d’assuré AVS lors de la transmission de renseignements concernant les personnes physiques qui sont requis dans le cadre de l’échange automatique de renseignements.
+Les institutions financières déclarantes et les autorités compétentes d’un État partenaire sont tenues d’utiliser le numéro AVS lors de la transmission de renseignements concernant les personnes physiques qui sont requis dans le cadre de l’échange automatique de renseignements.
 
 ###### Art. 21 Transfert de renseignements
 
@@ -440,9 +440,17 @@ Sur demande, l’AFC rend une décision en constatation sur:
 - a. la qualité d’institution financière au sens des conventions applicables et de la présente loi;
 - b. le contenu des déclarations selon les conventions applicables et la présente loi.
 
-###### Art. 29 Droit de procédure applicable
+###### Art. 28a[^47] Procédures électroniques
 
-Pour autant que la présente loi n’en dispose pas autrement, la loi fédérale du 20 décembre 1968 sur la procédure administrative[^45] est applicable.
+<sup>1</sup> Le Conseil fédéral peut prescrire l’exécution par voie électronique des procédures prévues par la présente loi. Il arrête les modalités de cette exécution.
+
+<sup>2</sup> Lorsqu’une procédure est exécutée par voie électronique, l’AFC assure l’authenticité et l’intégrité des données transmises.
+
+<sup>3</sup> Lorsqu’un écrit dont la signature est prescrite par la loi est déposé par voie électronique, l’AFC peut reconnaître, en lieu et place de la signature électronique qualifiée, une autre forme de confirmation électronique des données par la personne qui les transmet.
+
+###### Art. 29[^48] Procédure applicable
+
+Si la présente loi n’en dispose pas autrement, la PA[^49] est applicable.
 
 ###### Art. 30 Voies de droit
 
@@ -465,7 +473,7 @@ L’autorité suisse compétente ne peut agir qu’avec l’assentiment du Conse
 - a. suspendre ou dénoncer l’échange automatique de renseignements avec un État partenaire;
 - b. dénoncer la convention applicable.
 
-<sup>2</sup> Elle suspend l’échange automatique de renseignements avec un État partenaire de sa propre compétence aussi longtemps que l’État partenaire ne remplit pas les exigences de l’OCDE en matière de confidentialité et de sécurité des données.[^46]
+<sup>2</sup> Elle suspend l’échange automatique de renseignements avec un État partenaire de sa propre compétence aussi longtemps que l’État partenaire ne remplit pas les exigences de l’OCDE en matière de confidentialité et de sécurité des données.[^50]
 
 # Section 10 Dispositions pénales
 
@@ -484,7 +492,7 @@ Est puni d’une amende de 50 000 francs au plus, quiconque ne donne pas suite i
 
 ###### Art. 34 Infractions commises dans une entreprise
 
-Lorsque l’amende entrant en ligne de compte ne dépasse pas 50 000 francs et que les mesures d’instruction contre les personnes visées à l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^47] seraient hors de proportion avec la peine encourue, il est loisible de renoncer à poursuivre ces personnes et de condamner l’entreprise à leur place au paiement de l’amende (art. 7 DPA).
+Lorsque l’amende entrant en ligne de compte ne dépasse pas 50 000 francs et que les mesures d’instruction contre les personnes visées à l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^51] seraient hors de proportion avec la peine encourue, il est loisible de renoncer à poursuivre ces personnes et de condamner l’entreprise à leur place au paiement de l’amende (art. 7 DPA).
 
 ###### Art. 35 Autocertification incorrecte
 
@@ -504,7 +512,7 @@ L’auteur qui dénonce spontanément la violation de ses obligations n’encour
 
 ###### Art. 37 Procédure
 
-<sup>1</sup> La DPA[^48] est applicable à la poursuite et au jugement des infractions à la présente loi.
+<sup>1</sup> La DPA[^52] est applicable à la poursuite et au jugement des infractions à la présente loi.
 
 <sup>2</sup> L’AFC est l’autorité de poursuite et de jugement.
 
@@ -518,18 +526,18 @@ Le Conseil fédéral analyse les dispositions applicables en matière de protect
 
 L’Assemblée fédérale approuve par voie d’arrêté fédéral simple:
 
-- a. l’inscription d’un État sur la liste prévue à la section 7, par. 1, let. f, de l’accord EAR[^49];
+- a. l’inscription d’un État sur la liste prévue à la section 7, par. 1, let. f, de l’accord EAR[^53];
 - b. les traités internationaux de son ressort conclus avec des États devant être ajoutés sur la liste et concernant l’accès au marché pour les prestataires de services financiers et la régularisation de la situation fiscale de contribuables.
 
 ###### Art. 40 Modification d’un autre acte
 
-...[^50]
+...[^54]
 
 ###### Art. 41 Coordination avec la modification du 25 septembre 2015 du CC (Fondations de prévoyance en faveur du personnel)
 
-À l’entrée en vigueur de la modification du 25 septembre 2015*[^51]* du CC*[^52]* (Fondations de prévoyance en faveur du personnel), l’art. 3, al. 5, let. a, de la présente loi aura la teneur suivante:
+À l’entrée en vigueur de la modification du 25 septembre 2015*[^55]* du CC*[^56]* (Fondations de prévoyance en faveur du personnel), l’art. 3, al. 5, let. a, de la présente loi aura la teneur suivante:
 
-...*[^53]*
+...*[^57]*
 
 ###### Art. 42 Référendum et entrée en vigueur
 
@@ -537,59 +545,63 @@ L’Assemblée fédérale approuve par voie d’arrêté fédéral simple:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^54] 1<sup>er</sup> janvier 2017<br>Art. 39 : 27 mai 2016.
+Date de l’entrée en vigueur:[^58] 1<sup>er</sup> janvier 2017<br>Art. 39 : 27 mai 2016.
 
 [^1]: RS 101
 [^2]: FF 2015 4975
 [^3]: RS 0.653.1; FF 2015 5063
-[^4]: RS 831.10
-[^5]: RS 431.03
-[^6]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^4]: Nouvelle expression selon l’annexe ch. 21 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^5]: RS 831.10
+[^6]: RS 431.03
 [^7]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^8]: Nouvelle expression selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^9]: RS 0.191.01
-[^10]: RS 0.191.02
-[^11]: RS 0.191.2
-[^12]: Voir art. 41.
-[^13]: RS 831.40
-[^14]: RS 210
-[^15]: RS 220
-[^16]: RS 831.42
-[^17]: RS 951.31
-[^18]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^20]: RS 831.42
-[^21]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^22]: RS 831.40
-[^23]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^24]: RS 220
-[^25]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^26]: RS 235.1
-[^27]: RS 0.653.1; FF 2015 5063
-[^28]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^29]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^30]: RS 952.0
-[^31]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^9]: Nouvelle expression selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^10]: RS 0.191.01
+[^11]: RS 0.191.02
+[^12]: RS 0.191.2
+[^13]: Voir art. 41.
+[^14]: RS 831.40
+[^15]: RS 210
+[^16]: RS 220
+[^17]: RS 831.42
+[^18]: RS 951.31
+[^19]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^21]: RS 831.42
+[^22]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^23]: RS 831.40
+[^24]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^25]: RS 220
+[^26]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^27]: RS 235.1
+[^28]: RS 0.653.1; FF 2015 5063
+[^29]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^30]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^31]: RS 952.0
 [^32]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^33]: RS 955.0
-[^34]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^35]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^36]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^37]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^38]: RS 235.1
-[^39]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^40]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^41]: RS 0.653.1
-[^42]: RS 220
-[^43]: RS 235.1
-[^44]: RS 172.021
+[^33]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^34]: RS 955.0
+[^35]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^36]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^37]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^38]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^39]: RS 235.1
+[^40]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^41]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^42]: RS 0.653.1
+[^43]: RS 220
+[^44]: RS 235.1
 [^45]: RS 172.021
-[^46]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
-[^47]: RS 313.0
-[^48]: RS 313.0
-[^49]: RS 0.653.1; FF 2015 5063
-[^50]: La mod. peut être consultée au RO 2016 1297.
-[^51]: RO 2016 935
-[^52]: RS 210
-[^53]: Inséré ci-devant.
-[^54]: ACF du 20 avr. 2016
+[^46]: Nouvelle teneur de la phrase selon le ch. I 7 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^47]: Introduit par le ch. I 7 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^48]: Nouvelle teneur selon le ch. I 7 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2022 (RO 2021 673; FF 2020 4579).
+[^49]: RS 172.021
+[^50]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5247; FF 2019 7693).
+[^51]: RS 313.0
+[^52]: RS 313.0
+[^53]: RS 0.653.1; FF 2015 5063
+[^54]: La mod. peut être consultée au RO 2016 1297.
+[^55]: RO 2016 935
+[^56]: RS 210
+[^57]: Inséré ci-devant.
+[^58]: ACF du 20 avr. 2016
