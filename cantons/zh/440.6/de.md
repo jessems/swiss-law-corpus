@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/133127/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ nach Einsichtnahme in die gleich lautenden Anträge des Regierungsrates vom 26. 
 vom 24. August 2004,
 beschliesst:
 § 1. 1 Der Kanton Zürich tritt der Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen vom 1. Juli 2003 bei.
-2 Die von den Regierungen der Kantone Zürich, Luzern, Schwyz
+2 Die von den Regierungen der Kantone Zürich, Luzern, Schwyz8
 und Zug angenommene Vereinbarung hat folgenden Wortlaut:
 
 Vereinbarung
@@ -43,7 +43,7 @@ eine professionelle künstlerische Nutzung bestimmt ist.
 – Im Stammhaus treten regelmässig ein eigenes professionelles
 Ensemble oder international anerkannte ausländische Ensembles
 auf.
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 1
 
@@ -131,7 +131,7 @@ die Kultureinrichtung der vorangegangenen zehn Jahre. Die Abschreibung und Verzi
 jeweils ab einer neuen Abgeltungsperiode anzurechnen.
 6 Die Standortkantone haben über die anzurechnenden Investitionen und ihre Abschreibung anhand einer Anlagebuchhaltung Aufschluss
 zu geben.
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 3
 
@@ -214,7 +214,7 @@ Kultur- und Kongresszentrum Luzern (KKL)
 Luzerner Theater
 Luzerner Sinfonieorchester
 
-1. 1. 19 - 103
+1. 1. 22 - 115
 
 5
 
@@ -239,35 +239,20 @@ Abgeltung um 16%.
 2 Nach Abschluss der 5. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
 Reduktion neu verhandelt.
 
+Anhang 49
+Zusatzprotokoll der Kantone Zürich und Uri
+Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
+1 Aufgrund des überregional bedeutenden Angebots im Theater(uri)
+reduziert sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15% auf 85%.
+2 Nach Abschluss der 6. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
+Reduktion neu verhandelt.
 6
 
 Interkantonale Kulturlastenvereinbarung
 
 440.6
 
-Anhang 45
-Zusatzprotokoll der Kantone Zürich und Uri
-Die Kantone Zürich und Uri erklären zu Art. 11 Folgendes:
-1 Aufgrund des überregional bedeutenden Angebots im Theater(uri)
-reduziert sich die für das Schauspielhaus Zürich errechnete Urner Abgeltung um 15% auf 85%.
-2 Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
-Reduktion neu verhandelt.
-
-Anhang 56
-Zusatzprotokoll der Kantone Zürich und Schwyz
-Die Kantone Zürich und Schwyz erklären zu Art. 11 Folgendes:
-1 Aufgrund des Kulturangebots des Kantons Schwyz, das auch von
-Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Abgeltung um 7,3%.
-2 Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten
-Reduktion neu verhandelt.
-
-1. 1. 19 - 103
-
-7
-
-440.6
-
-Interkantonale Kulturlastenvereinbarung
+Anhang 58
 
 § 2. Der Regierungsrat regelt die Einzelheiten über den Vollzug
 der Vereinbarung.
@@ -286,8 +271,12 @@ ABl 2004, 595.
 3 LS 615.
 4 Fassung gemäss RRB vom 11. März 2015 (OS 70, 102).
 5 Fassung gemäss RRB vom 11. März 2015 (OS 70, 103).
-6 Fassung gemäss RRB vom 11. März 2015 (OS 70, 104).
+6 Obsolet.
 7 Fassung gemäss RRB vom 26. September 2018 (OS 73, 582).
+8 Der Regierungsrat des Kantons Schwyz hat die Vereinbarung auf den 31. Dezember 2021 gekündigt.
+9 Fassung gemäss RRB vom 25. August 2021 (OS 76, 492).
 2
 
-8
+1. 1. 22 - 115
+
+7
