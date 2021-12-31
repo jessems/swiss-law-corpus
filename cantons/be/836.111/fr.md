@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/201982/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le marché du travail (OMT)
-du 29.10.2003 (état au 01.04.2021)
+du 29.10.2003 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 41, alinéa 2 de la loi fédérale du 6 octobre 1989 sur le service de
@@ -258,6 +258,37 @@ Le service sollicité pour gérer un cas recueille une déclaration de consentem
 
 Les institutions visées à l'article 14 LMT ne transmettent que les données personnelles nécessaires pour l'examen au service sollicité pour gérer le cas.
 
+2.1b Service public de l'emploi *
+Art. 17e * Enregistrement des entretiens avec la clientèle
+1
+A des fins d'assurance-qualité et de formation de ses collaborateurs et collaboratrices, l'OAC peut procéder à des enregistrements vidéo et audio des entretiens menés avec la clientèle.
+2
+
+L'enregistrement d'un entretien n'est autorisé qu'avec le consentement exprès
+de toutes les personnes qui y participent.
+Art. 17f * Consentement
+1
+L'OAC recueille le consentement écrit de toutes les personnes participantes
+avant d'enregistrer l'entretien.
+2
+
+Avant tout enregistrement d'un entretien, les clients et les clientes concernés
+sont informés qu'ils sont libres de donner ou refuser leur consentement et qu'ils
+peuvent le révoquer à tout moment.
+3
+
+Les personnes participantes n'encourent aucun préjudice si elles ne
+consentent pas à l'enregistrement ou qu'elles révoquent leur consentement.
+Art. 17g * Suppression des enregistrements
+1
+Les enregistrements doivent être supprimés
+a
+b
+
+dans un délai de six mois à compter de leur réalisation,
+immédiatement, dès que les personnes y ayant participé révoquent leur
+consentement.
+
 2.2 Placement privé et location de services
 Art. 18
 Examens
@@ -266,25 +297,25 @@ L'OEC est notamment habilité à *
 a
 b
 c*
-d*
 
 demander la présentation des livres,
 procéder à des inspections,
 …
-solliciter la collaboration de la police cantonale et de la police locale à des
-fins d'enquêtes et d'examens.
 
+836.111
+
+6
+
+d * solliciter la collaboration de la police cantonale et de la police locale à des
+fins d'enquêtes et d'examens.
 Art. 19
 Caution
 1
 La caution due conformément aux dispositions fédérales doit être déposée,
 selon la forme choisie:
-a*
-b*
-
-auprès de l'OEC pour les cautionnements, les assurances de garantie et
+a * auprès de l'OEC pour les cautionnements, les assurances de garantie et
 les assurances de cautionnement,
-auprès d'une banque opérant en Suisse, avec attestation correspondante
+b * auprès d'une banque opérant en Suisse, avec attestation correspondante
 à l'attention de l'OEC, pour les obligations de caisse ou les versements en
 numéraire.
 
@@ -301,11 +332,6 @@ Les dispositions fédérales régissant les coûts et la durée de mesures de ma
 
 Des exceptions sont admises dans la mesure où celles-ci sont nécessaires à
 la réinsertion professionnelle.
-
-836.111
-
-6
-
 Art. 21
 Subventions aux organisations et entreprises
 1
@@ -322,13 +348,16 @@ aux entreprises pour des mesures internes de reconversion professionnelle en vue
 2
 Nul ne peut prétendre à une subvention.
 3
+4
 
 Les subventions peuvent être assorties de charges et de conditions.
 
-4
-
 En principe, les subventions périodiques sont versées sur la base d'un contrat
 de prestations.
+
+7
+
+836.111
 
 4 Oppositions, contrats de collaboration, mention du compte
 Art. 22 *
@@ -360,17 +389,6 @@ ordonnance tombent sous le coup du nouveau droit.
 La délégation de compétences selon l'article 5 de l'ordonnance du 3 mars
 1982 sur l'admission de travailleurs étrangers 2) aux communes de Berne,
 Bienne et Thoune reste effective au plus tard jusqu'au 31 décembre 2004.
-
-1)
-2)
-
-RSB 836.11
-RSB 122.27
-
-7
-
-836.111
-
 Art. 26
 Abrogation d'actes législatifs
 1
@@ -390,15 +408,24 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 A1 *
 Berne, le 29 octobre 2003
 
+1)
+2)
+
+RSB 836.11
+RSB 122.27
+
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
+836.111
 Approuvée par le Département fédéral de l'économie le 1er décembre 2003
 
-836.111
-
 8
+
+9
+
+836.111
 
 Tableau des modifications par date de décision
 Décision
@@ -619,7 +646,7 @@ modifié
 19-016
 21-016
 
-9
+836.111
 Décision
 17.02.2021
 17.02.2021
@@ -633,8 +660,12 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
 
-836.111
+10
 Entrée en vigueur
 01.04.2021
 01.04.2021
@@ -648,6 +679,10 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -667,6 +702,10 @@ Art. 18 al. 1
 Art. 19 al. 1, a
 Art. 19 al. 1, b
 Art. 23 al. 1
+Titre 2.1b
+Art. 17e
+Art. 17f
+Art. 17g
 
 modifié
 modifié
@@ -680,6 +719,10 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
 
 21-016
 21-016
@@ -693,10 +736,14 @@ modifié
 21-016
 21-016
 21-016
+21-105
+21-105
+21-105
+21-105
+
+11
 
 836.111
-
-10
 
 Tableau des modifications par disposition
 Elément
@@ -918,14 +965,18 @@ introduit
 16-069
 16-069
 
-11
-
 836.111
+
+12
 
 Elément
 
 Décision
 
+Titre 2.1b
+Art. 17e
+Art. 17f
+Art. 17g
 Art. 18 al. 1
 Art. 18 al. 1, c
 Art. 18 al. 1, d
@@ -939,6 +990,10 @@ Art. 24
 Art. 25 al. 2
 Titre A1
 
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
 17.02.2021
 14.10.2009
 26.10.2016
@@ -953,6 +1008,10 @@ Titre A1
 12.09.2012
 
 Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2021
 01.01.2010
 01.01.2017
@@ -970,6 +1029,10 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+introduit
 modifié
 abrogé
 modifié
@@ -983,6 +1046,10 @@ abrogé
 abrogé
 abrogé
 
+21-105
+21-105
+21-105
+21-105
 21-016
 09-119
 16-069
