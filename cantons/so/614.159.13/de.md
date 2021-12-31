@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "614.159.13"
-title: "Steuerverordnung Nr. 13 - Abzüge für Berufskosten"
+title: "Steuerverordnung Nr. 13: Abzüge für Berufskosten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/76091/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15203"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.159.13
 Steuerverordnung Nr. 13: Abzüge für
 Berufskosten*
-Vom 19. Mai 1987 (Stand 1. Januar 2016)
+Vom 19. Mai 1987 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 32 Buchstabe f, 33, 41 Absatz 1 Buchstaben c und d, 118
@@ -20,24 +20,25 @@ Absatz 2 sowie 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern v
 beschliesst:
 § 1
 1. Allgemein
-1
 Bei unselbständiger Erwerbstätigkeit können als Berufskosten jene Aufwendungen vom Einkommen abgezogen werden, die für die Erzielung des
 Einkommens erforderlich sind und in einem direkten ursächlichen Zusammenhang dazu stehen, nämlich2)*
 a)
-die notwendigen Kosten für Fahrten zwischen Wohn- und
-Arbeitsstätte;
+die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
 b)
 die notwendigen Mehrkosten für Verpflegung ausserhalb der
 Wohnstätte und bei Schichtarbeit im Rahmen von §§ 4 und 5 dieser
 Verordnung;
 c)
 die übrigen für die Berufsausübung erforderlichen Kosten;
-d)* …
+d)*
+…
 2
 …*
 3
 Die Berufskosten können nur abgezogen werden, soweit der Arbeitgeber
 die entsprechenden Auslagen nicht vergütet.*
+1
+
 § 2
 II. Pauschalabzüge
 1
@@ -47,9 +48,7 @@ fest. Die Pauschalabzüge werden ohne besonderen Nachweis gewährt.*
 …*
 3
 Die Pauschalabzüge, die nicht im Verhältnis zum Einkommen festgesetzt
-werden, sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres, als Teilzeitarbeit oder
-im Nebenberuf ausgeübt wird. Für die Dauer der Arbeitslosigkeit wird der
-Abzug nach § 6 dieser Verordnung nicht gekürzt.*
+werden, sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres, als Teilzeitarbeit oder im Nebenberuf ausgeübt wird. Für die Dauer der Arbeitslosigkeit wird der Abzug nach § 6 dieser Verordnung nicht gekürzt.*
 4
 Anstelle des Pauschalabzuges können die Steuerpflichtigen die übrigen
 für die Berufsausübung erforderlichen Kosten nach § 1 Absatz 1 Buchstabe
@@ -69,8 +68,8 @@ GS 90, 865
 614.159.13
 5
 
-Die Pauschalabzüge gelten auch für den unselbständigerwerbenden Ehegatten. Bei Mitarbeit im Beruf oder im Betrieb des Ehegatten sind die
-Abzüge aber nur zulässig, wenn ein Arbeitsverhältnis nachgewiesen werden kann, das den Rahmen der ehelichen Beistandspflicht eindeutig übersteigt.
+Die Pauschalabzüge gelten auch für den unselbständigerwerbenden Ehegatten. Bei Mitarbeit im Beruf oder im Betrieb des Ehegatten sind die Abzüge aber nur zulässig, wenn ein Arbeitsverhältnis nachgewiesen werden
+kann, das den Rahmen der ehelichen Beistandspflicht eindeutig übersteigt.
 § 3
 
 III. Berufskosten
@@ -78,21 +77,20 @@ III. Berufskosten
 1
 Als Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können abgezogen werden:1)
 a)
-bei Benützung eines öffentlichen Verkehrsmittels (Bahn, Tram, Autobus usw.) oder eines Verkehrsmittels, das von einem Dritten geführt
-wird (Mitfahrt): die tatsächlichen Kosten;
+bei Benützung eines öffentlichen Verkehrsmittels (Bahn, Tram, Autobus usw.) oder eines Verkehrsmittels, das von einem Dritten geführt wird (Mitfahrt): die tatsächlichen Kosten;
 b)*
 bei Benützung eines Fahrrades bis 700 Franken;
 c)*
-bei Benützung eines Motorfahrrades oder eines Motorrades mit gelbem Kontrollschild, wenn die Entfernung zwischen Wohn- und
+bei Benützung eines Motorfahrrades oder eines Motorrades mit
+gelbem Kontrollschild, wenn die Entfernung zwischen Wohn- und
 Arbeitsstätte mindestens 1 km (einfache Wegstrecke) beträgt: bis
 700 Franken;
 d)
 bei Benützung eines Motorrades oder eines Privatautos, wenn die
-Entfernung zwischen Wohn- und Arbeitsstätte mindestens 1 km (einfache Wegstrecke) beträgt: der Betrag, den der Steuerpflichtige bei
-Benützung des zur Verfügung stehenden öffentlichen Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung oder
-kann dessen Benützung dem Steuerpflichtigen aus beachtlichen
-Gründen nicht zugemutet werden (z.B. wegen Gebrechlichkeit, beachtenswerter Entfernung der Wohn- oder Arbeitsstätte von der
-nächsten Haltestelle; ungünstigen Fahrplanes usw.) so können abgezogen werden:
+Entfernung zwischen Wohn- und Arbeitsstätte mindestens 1 km
+(einfache Wegstrecke) beträgt: der Betrag, den der Steuerpflichtige
+bei Benützung des zur Verfügung stehenden öffentlichen Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen aus beachtlichen Gründen nicht zugemutet werden (z.B. wegen Gebrechlichkeit, beachtenswerter Entfernung der Wohn- oder Arbeitsstätte
+von der nächsten Haltestelle; ungünstigen Fahrplanes usw.) so können abgezogen werden:
 1.*
 für Motorräder mit weissem Kontrollschild: 40 Rappen/km;
 2.
@@ -112,6 +110,13 @@ den Ansätzen von Absatz 1 Buchstabe d abgezogen werden, soweit die
 Kosten nicht vom Arbeitgeber vergütet werden.
 4
 …*
+5
+Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für
+Fahrten zwischen Wohn- und Arbeitsstätte sowie für weitere private Zwecke, so kann anstelle der Abrechnung über die tatsächlichen Kosten der
+privaten Nutzung und des Fahrkostenabzugs eine pauschale Fahrkostenabrechnung vorgenommen werden.*
+6
+Bei der pauschalen Fahrkostenabrechnung gelten 0.9 Prozent des Kaufpreises des Fahrzeugs als monatliches Einkommen aus dieser Nutzung,
+mindestens aber 150 Franken pro Monat.*
 
 1)
 
@@ -124,31 +129,35 @@ Die Aufzählungen wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 2. Mehrkosten für Verpflegung und bei Schichtarbeit
 1
 Als Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei
-Schichtarbeit können, wenn der Steuerpflichtige wegen grosser Entfernung zwischen Wohn- und Arbeitsstätte oder bei sehr kurz bemessener Essenspause aus beruflichen Gründen eine Hauptmahlzeit nicht zu Hause
+Schichtarbeit können, wenn der Steuerpflichtige wegen grosser Entfernung zwischen Wohn- und Arbeitsstätte oder bei sehr kurz bemessener
+Essenspause aus beruflichen Gründen eine Hauptmahlzeit nicht zu Hause
 einnehmen kann, abgezogen werden:1)*
 a)*
 Mehrkosten für eine Hauptmahlzeit (in der Regel nur für Mittagessen): 15 Franken, höchstens 3'200 Franken im Jahr;
-b)* der halbe Abzug nach Buchstabe a (7.50 Franken bzw. 1'600 Franken
+b)*
+der halbe Abzug nach Buchstabe a (7.50 Franken bzw. 1'600 Franken
 im Jahr) ist zulässig, wenn Hauptmahlzeiten vom Arbeitgeber durch
 Beiträge in bar oder die Abgabe von Gutscheinen verbilligt oder
 wenn sie in einer Kantine, einem Personalrestaurant oder einer
 Gaststätte des Arbeitgebers eingenommen werden. Wer wegen kurzer Essenspausen gezwungen ist, mindestens einmal pro Tag eine
-Hauptmahlzeit beim Arbeitgeber einzunehmen (wie z. B. im Gastgewerbe), kann pro Tag (allenfalls pro Jahr) einen halben Abzug vornehmen. Die Einnahme weiterer Mahlzeiten beim Arbeitgeber gibt
-keinen Anspruch auf mehr als diesen halben Abzug.
+Hauptmahlzeit beim Arbeitgeber einzunehmen (wie z. B. im Gastgewerbe), kann pro Tag (allenfalls pro Jahr) einen halben Abzug
+vornehmen. Die Einnahme weiterer Mahlzeiten beim Arbeitgeber
+gibt keinen Anspruch auf mehr als diesen halben Abzug.
 2
 Kein Abzug ist mangels Mehrkosten zulässig, wenn die Hauptmahlzeiten
-den Steuerpflichtigen auf weniger als 10 Franken zu stehen kommen beziehungsweise wenn der Arbeitgeber bei der Bewertung allfälliger Naturalbezüge folgende Werte unterschreitet: Mittagessen 10 Franken,
-Abendessen 8 Franken oder 21.50 Franken pro Tag für Morgen-, Mittagund Abendessen.*
+den Steuerpflichtigen auf weniger als 10 Franken zu stehen kommen beziehungsweise wenn der Arbeitgeber bei der Bewertung allfälliger Naturalbezüge folgende Werte unterschreitet: Mittagessen 10 Franken, Abendessen 8 Franken oder 21.50 Franken pro Tag für Morgen-, Mittag- und
+Abendessen.*
 3
-Für jeden ausgewiesenen Tag mit durchgehender, mindestens achtstündiger Schicht- oder Nachtarbeit wird für die Mehrkosten gegenüber der normalen Verpflegung zu Hause ein Abzug von 15 Franken, bei ganzjähriger
-Schicht- oder Nachtarbeit ein Abzug von 3'200 Franken im Jahr gewährt.
-Der Schichtarbeit wird die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zuhause eingenommen werden können. Der Abzug für Schicht- oder Nachtarbeit kann
-nicht zusätzlich zum Abzug für auswärtige Verpflegung (Abs. 1 oder § 5
-hienach) beansprucht werden.*
+Für jeden ausgewiesenen Tag mit durchgehender, mindestens achtstündiger Schicht- oder Nachtarbeit wird für die Mehrkosten gegenüber der
+normalen Verpflegung zu Hause ein Abzug von 15 Franken, bei ganzjähriger Schicht- oder Nachtarbeit ein Abzug von 3'200 Franken im Jahr gewährt. Der Schichtarbeit wird die gestaffelte (unregelmässige) Arbeitszeit
+gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zuhause eingenommen werden können. Der Abzug für Schicht- oder Nachtarbeit kann nicht zusätzlich zum Abzug für auswärtige Verpflegung (Abs.
+1 oder § 5 hienach) beansprucht werden.*
 § 5
 3. Mehrkosten bei Wochenaufenthalt
-1
-Steuerpflichtige, die sich während der Woche am Arbeitsort aufhalten, jedoch regelmässig über das Wochenende nach Hause zurückkehren und daher dort steuerpflichtig bleiben, können die beruflich notwendigen Mehrkosten wie folgt abziehen:2)
+Steuerpflichtige, die sich während der Woche am Arbeitsort aufhalten,
+jedoch regelmässig über das Wochenende nach Hause zurückkehren und
+daher dort steuerpflichtig bleiben, können die beruflich notwendigen
+Mehrkosten wie folgt abziehen:2)
 a)
 für die Mehrkosten der auswärtigen Verpflegung, soweit für diese
 Mahlzeiten am Arbeitsort keine Kochgelegenheit zur Verfügung
@@ -161,8 +170,9 @@ wenn das Mittagessen durch den Arbeitgeber verbilligt wird
 (Kantine, Kostenbeitrag, Naturalleistung des Arbeitgebers), so
 wird für diese Mahlzeit nur der halbe Abzug (7.50 Franken)
 gewährt, somit gesamthaft 22.50 Franken im Tag und 4'800
-Franken im Jahr; in den Fällen von § 4 Absatz 2 wird kein
-Abzug gewährt;
+Franken im Jahr; in den Fällen von § 4 Absatz 2 wird kein Abzug gewährt;
+1
+
 1)
 2)
 
@@ -174,36 +184,38 @@ Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 614.159.13
 b)*
 
-für die Kosten der Unterkunft: die tatsächlichen Kosten für ein auswärtiges Zimmer oder eine auswärtige Wohnung, höchstens aber für
-zwei Raumeinheiten;
-für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrtkosten, in der Regel die Kosten des öffentlichen Verkehrsmittels.
+für die Kosten der Unterkunft: die tatsächlichen Kosten für ein auswärtiges Zimmer oder eine auswärtige Wohnung, höchstens aber
+für zwei Raumeinheiten;
+für die Kosten der wöchentlichen Heimkehr: die notwendigen
+Fahrtkosten, in der Regel die Kosten des öffentlichen Verkehrsmittels.
 
 c)
 
 § 6*
 4. Übrige Berufskosten
-1
 Als übrige für die Ausübung des Berufes erforderliche Kosten können
 pauschal 3 % des Nettolohnes, mindestens 2'000 Franken und höchstens
 4'000 Franken, abgezogen werden.*
 2
-Als übrige Berufskosten, die in der Pauschale enthalten sind, gelten insbesondere die Auslagen für Berufswerkzeuge (inkl. EDV-Hard- und Software),
-Fachliteratur, privates Arbeitszimmer, Berufskleider, besonderen Schuhund Kleiderverschleiss sowie die Mehrauslagen bei Schwerarbeit.
+Als übrige Berufskosten, die in der Pauschale enthalten sind, gelten insbesondere die Auslagen für Berufswerkzeuge (inkl. EDV-Hard- und Software), Fachliteratur, privates Arbeitszimmer, Berufskleider, besonderen
+Schuh- und Kleiderverschleiss sowie die Mehrauslagen bei Schwerarbeit.
 3
 Die Kosten des privaten Arbeitszimmers können Steuerpflichtige abziehen, die nachweisbar ein Zimmer ihrer Privatwohnung hauptsächlich und
 regelmässig für ihre Berufsarbeit benützen müssen, weil am Arbeitsort
-kein entsprechender Raum zur Verfügung steht. Abziehbar sind die Aufwendungen für Miete beziehungsweise der Anteil Mietwert sowie die
-Kosten für Heizung, Beleuchtung und Reinigung.*
+kein entsprechender Raum zur Verfügung steht. Abziehbar sind die Aufwendungen für Miete beziehungsweise der Anteil Mietwert sowie die Kosten für Heizung, Beleuchtung und Reinigung.*
+1
+
 § 6bis*
 
 …
 
 § 7
 IV. Unkosten bei Nebenerwerb
-1
 Vom Einkommen aus unselbständiger Nebenerwerbstätigkeit können
-20% der rohen Einkünfte aus dieser Tätigkeit, mindestens 800 Franken, gesamthaft aber höchstens 2'400 Franken) im Jahr abgezogen werden. Belaufen sich die Einkünfte auf weniger als 800 Franken im Jahr, so kann nur
-dieser niedrigere Betrag abgezogen werden.*
+20% der rohen Einkünfte aus dieser Tätigkeit, mindestens 800 Franken,
+gesamthaft aber höchstens 2'400 Franken) im Jahr abgezogen werden.
+Belaufen sich die Einkünfte auf weniger als 800 Franken im Jahr, so kann
+nur dieser niedrigere Betrag abgezogen werden.*
 2
 Dieser Abzug umfasst sämtliche durch die Nebenerwerbstätigkeit bedingten Berufsauslagen, also alle Kosten gemäss § 33 Absatz 1 des Gesetzes;
 der Nachweis höherer Kosten bleibt aber vorbehalten.
@@ -214,15 +226,16 @@ eine Erwerbstätigkeit, die neben einer Haupterwerbstätigkeit ausgeübt wird;
 b)
 eine bloss gelegentliche und unregelmässige Erwerbstätigkeit.
 4
-Nicht zulässig ist dieser Pauschalabzug für Einkommen aus einer regelmässig, aber nur teilzeitlich (z.B. halbtags, tageweise) ausgeübten Erwerbstätigkeit. Handelt es sich hierbei um eine selbständige Tätigkeit, so
-kommt der Abzug der tatsächlichen Kosten in Betracht; bei unselbständiger Tätigkeit dagegen sind die angemessen gekürzten Abzüge nach §§ 3–6
-dieser Verordnung anzuwenden.*
+Nicht zulässig ist dieser Pauschalabzug für Einkommen aus einer regelmässig, aber nur teilzeitlich (z.B. halbtags, tageweise) ausgeübten Erwerbstätigkeit. Handelt es sich hierbei um eine selbständige Tätigkeit, so kommt
+der Abzug der tatsächlichen Kosten in Betracht; bei unselbständiger Tätigkeit dagegen sind die angemessen gekürzten Abzüge nach §§ 3–6 dieser
+Verordnung anzuwenden.*
 5
 Der Pauschalabzug ist ebenfalls nicht zulässig für Einkommen aus der
 Tätigkeit im Verwaltungsrat einer Kapitalgesellschaft oder Genossenschaft,
 da die damit verbundenen Unkosten in der Regel gesondert vergütet werden.
-§ 8*
+1
 
+§ 8*
 1)
 
 4
@@ -242,10 +255,9 @@ Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 
 § 11
 VIII. Inkrafttreten
+Diese Verordnung tritt rückwirkend am 1. Januar 1987 in Kraft. Sie ersetzt für die Steuerjahre 1987 und folgende die Steuerverordnung Nr. 13
+vom 28. Januar 19861).
 1
-Diese Verordnung tritt rückwirkend am 1. Januar 1987 in Kraft. Sie ersetzt
-für die Steuerjahre 1987 und folgende die Steuerverordnung Nr. 13 vom
-28. Januar 19861).
 
 1)
 
@@ -328,6 +340,8 @@ Inkrafttreten
 31.08.2015
 31.08.2015
 31.08.2015
+21.09.2021
+21.09.2021
 
 01.01.2009
 01.01.2016
@@ -338,6 +352,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2022
+01.01.2022
 
 6
 
@@ -382,6 +398,8 @@ Erlasstitel
 § 3 Abs. 4
 § 6 Abs. 3
 § 6bis
+§ 3 Abs. 5
+§ 3 Abs. 6
 
 Änderung
 geändert
@@ -433,6 +451,8 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+eingefügt
+eingefügt
 
 GS 2015, 39
 GS 2015, 39
@@ -442,6 +462,8 @@ GS 2015, 39
 GS 2015, 39
 GS 2015, 39
 GS 2015, 39
+GS 2021, 44
+GS 2021, 44
 
 614.159.13
 * Änderungstabelle - Nach Artikel
@@ -465,6 +487,8 @@ Erlasstitel
 § 3 Abs. 2
 § 3 Abs. 4
 § 3 Abs. 4
+§ 3 Abs. 5
+§ 3 Abs. 6
 § 4 Abs. 1
 § 4 Abs. 1, a)
 § 4 Abs. 1, b)
@@ -551,6 +575,8 @@ geändert
 23.09.1997
 22.08.2000
 31.08.2015
+21.09.2021
+21.09.2021
 22.08.2000
 30.10.2006
 30.10.2006
@@ -561,6 +587,8 @@ geändert
 01.01.1998
 01.01.2001
 01.01.2016
+01.01.2022
+01.01.2022
 01.01.2001
 01.01.2007
 01.01.2007
@@ -571,6 +599,8 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -579,6 +609,8 @@ geändert
 geändert
 
 GS 2015, 39
+GS 2021, 44
+GS 2021, 44
 -
 
 30.10.2006
