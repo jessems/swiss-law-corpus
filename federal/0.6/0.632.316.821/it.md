@@ -4,8 +4,8 @@ sr: "0.632.316.821"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/605"
 title: "Accordo di libero scambio del 17 dicembre 2009 tra gli Stati dell'AELS e la Repubblica di Serbia (con allegati, protocolli e dich.)"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2010-605-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-605-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo di libero scambio <br>tra gli Stati dell’AELS e la Repubblica di Serbia
 
-Concluso a Ginevra il 17 dicembre 2009
+Concluso a Ginevra il 17 dicembre 2009<br>Approvato dall’Assemblea federale il 15 marzo 2010[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 15 aprile 2010<br>Entrato in vigore per la Svizzera il 1°ottobre 2010
 
-Approvato dall’Assemblea federale il 15 marzo 2010[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 15 aprile 2010
-
-Entrato in vigore per la Svizzera il 1°ottobre 2010
-
-(Stato 1° luglio 2021)
+(Stato 1° gennaio 2022)
 
 *Preambolo*[^2]
 
@@ -711,6 +705,7 @@ Art. 55 Depositario
 | No 2-18 | Amending Annex IV |
 | No 1-18 | Amending Protocol B |
 | No 1-12 | Rules of Procedure |
+| No 1-21 | Amending Protocol B |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 15 mar. 2010 (RU 2010 4135).
 [^2]: Nuovo testo giusta l’art. 1 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016, in vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
@@ -747,4 +742,4 @@ Art. 55 Depositario
 [^33]: Nuovo riferimento giusta l’art. 4 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016, in vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
 [^34]: Ai fini del presente capitolo, i termini «Parte», «Parte alla controversia», sono usati a prescindere dal fatto che in una controversia siano coinvolte due o più Parti.
 [^35]: RS 0.632.20, All. 2
-[^36]: Non pubblicati nella RU (RU 2019 5057; 2021 335). Possono essere ottenute in versione originale inglese presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile sul sito Internet del Segretariato dell’AELS: www.efta.int/free-trade/Free-Trade-Agreement/Serbia.
+[^36]: Non pubblicati nella RU (RU 2019 5057; 2021 335, 867). Possono essere ottenute in versione originale inglese presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile sul sito Internet del Segretariato dell’AELS all’indirizzo seguente: www.efta.int > Global Trade relations > Free Trade Agreements > Serbia.
