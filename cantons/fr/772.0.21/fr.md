@@ -3,190 +3,283 @@ jurisdiction: "FR"
 number: "772.0.21"
 title: "Reglement über die Elektrizitätsversorgung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/220265/fr"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/772.0.21/versions/7729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6561"
-format: "pdf"
+format: "lexwork"
 ---
 
 772.0.21
+
 Règlement sur l'approvisionnement en énergie électrique
+
 (RAEE)
-du 25.11.2014 (version entrée en vigueur le 01.01.2015)
+
+du 25.11.2014 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 11 septembre 2003 sur l'approvisionnement en énergie électrique
-(LAEE);
+
+Vu la loi du 11 septembre 2003 sur l'approvisionnement en énergie électrique (LAEE);
+
 Sur la proposition de la Direction de l'économie et de l'emploi,
 
 Arrête:
-Art. 1
-Champ d'application
-1
-Le présent règlement s'applique aux entreprises d'approvisionnement en
-énergie électrique desservant le territoire cantonal.
-Art. 2
-Autorité d'exécution
-1
-Le Service de l'énergie est chargé de l'application du présent règlement.
-Art. 3
-Répartition des aires de desserte
-1
-Les entreprises d'approvisionnement opérant sur le territoire cantonal se
-voient attribuer les aires de desserte comme il suit:
 
-1
+###### Art. 1 Champ d'application
 
-772.0.21
+<sup>1</sup> Le présent règlement s'applique aux entreprises d'approvisionnement en énergie électrique desservant le territoire cantonal.
 
-Approvisionnement en énergie électrique – R
-Entreprises
+###### Art. 2 Autorité d'exécution
 
-Communes
+<sup>1</sup> Le Service de l'énergie est chargé de l'application du présent règlement.
 
-Groupe E SA
+###### Art. 3 Répartition des aires de desserte
 
-Alterswil, Arconciel, Attalens, Auboranges, Autafond, Autigny, Avry, Barberêche, Bas-Intyamon,
-Bas-Vully, Belfaux, Billens-Hennens, Bösingen,
-Bossonnens, La Brillaz, Broc, Brünisried, Bussy,
-Châbles, Chapelle (Glâne), Le Châtelard, ChâtelSaint-Denis, Châtillon, Châtonnaye, Cheiry, Chénens, Chésopelloz, Cheyres, Corminbœuf, Corpataux-Magnedens, Corserey, Cottens, Courgevaux,
-Courlevon, Courtepin, Cressier, Cugy, Delley-Portalban, Domdidier, Dompierre, Düdingen, Ecublens,
-Ependes, Estavayer-le-Lac, Farvagny, Ferpicloz, Fétigny, Le Flon, Fräschels, Fribourg/Freiburg, Galmiz,
-Gempenach, Giffers, Givisiez, Le Glèbe, Gletterens,
-Grandvillard, Granges, Granges-Paccot, Grangettes,
-Greng, Grolley, Gruyères, Gurmels (sans Wallenbuch), Hauterive (FR), Hauteville, Haut-Intyamon,
-Haut-Vully, Heitenried, Jeuss, Kerzers, Kleinbösingen, La Folliaz, Léchelles, Lully, Lurtigen, Marly,
-Marsens, Massonnens, Matran, Ménières, Mézières,
-Misery-Courtion, Montagny, Montet, Les Montets,
-Morens, Le Mouret, Murist, Neyruz, Noréaz, Nuvilly, Oberschrot, Le Pâquier, Pierrafortscha, Plaffeien, Plasselb, Pont-en-Ogoz, Ponthaux, Pont-laVille, Prez-vers-Noréaz, Rechthalten, Remaufens,
-Ried bei Kerzers, La Roche, Romont, Rossens, Rue,
-Rueyres-les-Prés, Russy, Saint-Aubin, Saint-Martin,
-Sâles, Salvenach, St. Antoni, St. Silvester, St. Ursen,
-Schmitten, Semsales, Senèdes, Sévaz, Siviriez, La
-Sonnaz, Sorens, Surpierre, Tafers, Tentlingen, Torny,
-Treyvaux, Ueberstorf, Ulmiz, Ursy, Vallon, Vaulruz,
-Vernay, La Verrerie, Villarepos, Villarsel-sur-Marly,
-Villars-sur-Glâne, Villaz-Saint-Pierre, Villeneuve,
-Villorsonnens, Vuadens, Vuisternens-devant-Romont, Vuisternens-en-Ogoz, Wallenried, WünnewilFlamatt, Zumholz
+<sup>1</sup> Les entreprises d'approvisionnement opérant sur le territoire cantonal se voient attribuer les aires de desserte conformément à l'Annexe 1.
 
-Gruyère Energie SA
+<sup>2</sup> Les zones d'exception répertoriées au sens de l'article 8 LAEE restent réservées.
 
-Botterens, Bulle, Châtel-sur-Montsalvens, Corbières,
-Crésuz, Echarlens, Morlon, Riaz, Val-de-Charmey
+###### Art. 4 Prestations à fournir par l'entreprise d'approvisionnement
 
-Services industriels de Morat Meyriez, Muntelier, Murten/Morat
-EW Jaun Energie AG
+<sup>1</sup> L'attribution de l'aire de desserte à une entreprise d'approvisionnement est assortie du mandat de prestations suivant:
 
-Jaun
+- a) L'entreprise d'approvisionnement prend les mesures requises pour pouvoir fournir en tout temps aux consommateurs finals avec approvisionnement de base la quantité d'électricité qu'ils désirent, au niveau de qualité requis et à des tarifs équitables.
+- b) Dans son aire de desserte, l'entreprise d'approvisionnement est tenue de raccorder au réseau électrique tous les consommateurs finals se trouvant en zone à bâtir, les biens-fonds et les groupes d'habitations occupés à l'année situés en dehors de cette zone ainsi que les producteurs d'électricité.
+- c) L'entreprise d'approvisionnement est tenue d'exploiter son réseau de manière non discriminatoire.
+- d) L'entreprise d'approvisionnement accomplit sa tâche dans le respect des principes de proportionnalité et d'égalité de traitement.
 
-Romande Energie SA
+###### Art. 5 Conditions générales
 
-Prévondavaux, Vuissens
+<sup>1</sup> Les entreprises d'approvisionnement édictent des conditions générales concernant:
 
-BKW FMB Energie SA
+- a) le raccordement au réseau, en particulier les modalités et les principes de la contribution aux frais y relatifs;
+- b) l'utilisation du réseau ainsi que les équipements de mesure;
+- c) la fourniture d'énergie électrique;
+- d) la sécurité des installations;
+- e) l'interruption et la limite de l'approvisionnement.
 
-Wallenbuch (commune de Gurmels)
-2
+<sup>2</sup> Les entreprises d'approvisionnement veillent, dans la mesure du possible, à harmoniser leurs conditions générales.
 
-772.0.21
+<sup>3</sup> Le Conseil d'Etat se réserve la possibilité d'intervenir auprès des entreprises d'approvisionnement s'il estime que les conditions générales ne sont pas suffisamment harmonisées au sens de l'article 5 al. 2.
 
-Approvisionnement en énergie électrique – R
+###### Art. 6 Rapports juridiques
 
-Les zones d'exception répertoriées au sens de l'article 8 LAEE restent réservées.
-2
+<sup>1</sup> Les rapports juridiques entre une entreprise d'approvisionnement et ses clients sont régis par les conditions générales de l'entreprise d'approvisionnement, y compris le catalogue des tarifs et les prescriptions techniques, dans la mesure où les parties n'y dérogent pas par contrat.
 
-Art. 4
-Prestations à fournir par l'entreprise d'approvisionnement
-1
-L'attribution de l'aire de desserte à une entreprise d'approvisionnement est
-assortie du mandat de prestations suivant:
-a) L'entreprise d'approvisionnement prend les mesures requises pour pouvoir fournir en tout temps aux consommateurs finals avec approvisionnement de base la quantité d'électricité qu'ils désirent, au niveau de qualité requis et à des tarifs équitables.
-b) Dans son aire de desserte, l'entreprise d'approvisionnement est tenue de
-raccorder au réseau électrique tous les consommateurs finals se trouvant
-en zone à bâtir, les biens-fonds et les groupes d'habitations occupés à
-l'année situés en dehors de cette zone ainsi que les producteurs d'électricité.
-c) L'entreprise d'approvisionnement est tenue d'exploiter son réseau de
-manière non discriminatoire.
-d) L'entreprise d'approvisionnement accomplit sa tâche dans le respect des
-principes de proportionnalité et d'égalité de traitement.
-Art. 5
-Conditions générales
-1
-Les entreprises d'approvisionnement édictent des conditions générales
-concernant:
-a) le raccordement au réseau, en particulier les modalités et les principes
-de la contribution aux frais y relatifs;
-b) l'utilisation du réseau ainsi que les équipements de mesure;
-c) la fourniture d'énergie électrique;
-d) la sécurité des installations;
-e) l'interruption et la limite de l'approvisionnement.
-2
-Les entreprises d'approvisionnement veillent, dans la mesure du possible, à
-harmoniser leurs conditions générales.
-3
-Le Conseil d'Etat se réserve la possibilité d'intervenir auprès des entreprises
-d'approvisionnement s'il estime que les conditions générales ne sont pas suffisamment harmonisées au sens de l'article 5 al. 2.
+###### Art. 7 Entrée en vigueur
 
-3
+<sup>1</sup> Ce règlement entre en vigueur le 1<sup>er</sup> janvier 2015.
 
-772.0.21
+# A1 ANNEXE 1 – Répartition des aires de desserte (art. 3)
 
-Approvisionnement en énergie électrique – R
+###### Art. A1-1
 
-Art. 6
-Rapports juridiques
-1
-Les rapports juridiques entre une entreprise d'approvisionnement et ses
-clients sont régis par les conditions générales de l'entreprise d'approvisionnement, y compris le catalogue des tarifs et les prescriptions techniques, dans la
-mesure où les parties n'y dérogent pas par contrat.
-Art. 7
-Entrée en vigueur
-1
-Ce règlement entre en vigueur le 1er janvier 2015.
+<sup>1</sup> L'aire de desserte de Groupe E SA se compose des communes et secteurs suivants:
 
-4
+| Groupe E SA |
+|---|
+| Alterswil (commune de Tafers) |
+| Arconciel (commune de Bois-d'Amont) |
+| Attalens |
+| Auboranges |
+| Autafond (commune de Belfaux) |
+| Autigny |
+| Avry |
+| Barberêche (Commune de Courtepin) |
+| Bas-Intyamon |
+| Bas-Vully (commune de Mont-Vully) |
+| Belfaux (sans Autafond) |
+| Billens-Hennens |
+| Bösingen |
+| Bossonnens |
+| Broc |
+| Brünisried |
+| Bussy (commune d'Estavayer) |
+| Châbles (commune de Cheyres-Châbles) |
+| Chapelle |
+| Châtel-Saint-Denis |
+| Châtillon |
+| Châtonnaye |
+| Cheiry (commune de Surpierre) |
+| Chénens |
+| Chésopelloz (commune de Corminboeuf) |
+| Cheyres (commune de Cheyres-Châbles) |
+| Clavaleyres (commune de Murten) |
+| Corminboeuf (sans Chésopelloz) |
+| Corpataux-Magnedens (commune de Gibloux) |
+| Corserey (commune de Prez) |
+| Cottens |
+| Courgevaux |
+| Courlevon (commune de Murten) |
+| Courtepin (sans Barberêche, Villarepos, Wallenried) |
+| Cressier |
+| Cugy |
+| Delley-Portalban |
+| Domdidier (commune de Belmont-Broye) |
+| Dompierre (commune de Belmont-Broye) |
+| Düdingen |
+| Ecublens |
+| Ependes (commune de Bois-d'Amont) |
+| Estavayer-le-Lac (commune d'Estavayer) |
+| Farvagny (commune de Gibloux) |
+| Ferpicloz |
+| Fétigny |
+| Fräschels |
+| Fribourg |
+| Galmiz (commune de Murten) |
+| Gempenach (commune de Murten) |
+| Giffers |
+| Givisiez |
+| Gletterens |
+| Grandvillard |
+| Granges |
+| Granges-Paccot |
+| Grangettes |
+| Greng |
+| Grolley |
+| Gruyères |
+| Gurmels (sans Wallenbuch) |
+| Hauterive |
+| Hauteville |
+| Haut-Intyamon |
+| Haut-Vully (commune de Mont-Vully) |
+| Heitenried |
+| Jaun |
+| Jeuss (commune de Murten) |
+| Kerzers |
+| Kleinbösingen |
+| La Brillaz |
+| La Folliaz (commune de Villaz) |
+| La Roche |
+| La Sonnaz |
+| La Verrerie |
+| Le Châtelard |
+| Le Flon |
+| Le Glèbe (commune de Gibloux) |
+| Le Mouret |
+| Le Pâquier |
+| Léchelles (commune de Belmont-Broye) |
+| Les Montets |
+| Lully |
+| Lurtigen (commune de Murten) |
+| Marly |
+| Marsens |
+| Massonnens |
+| Matran |
+| Ménières |
+| Mézières |
+| Misery-Courtion |
+| Montagny |
+| Montet |
+| Morens (commune d'Estavayer) |
+| Murist (commune d'Estavayer) |
+| Neyruz |
+| Noréaz (commune de Prez) |
+| Nuvilly |
+| Oberschrot (commune de Plaffeien) |
+| Pierrafortscha |
+| Plaffeien (sans Oberschrot, Zumholz) |
+| Plasselb |
+| Pont-en-Ogoz |
+| Ponthaux |
+| Pont-la-Ville |
+| Prez-vers-Noréaz (commune de Prez) |
+| Rechthalten |
+| Remaufens |
+| Ried bei Kerzers |
+| Romont |
+| Rossens (commune de Gibloux) |
+| Rue |
+| Rueyres-les-Prés (commune d'Estavayer) |
+| Russy (commune de Belmont-Broye) |
+| Saint-Aubin |
+| Saint-Martin |
+| Sâles |
+| Salvenach (commune de Murten) |
+| Schmitten |
+| Semsales |
+| Senèdes (commune de Bois-d'Amont) |
+| Sévaz |
+| Siviriez |
+| Sorens |
+| St. Antoni (commune de Tafers) |
+| St. Silvester |
+| St. Ursen |
+| Surpierre (sans Cheiry, Villeneuve) |
+| Tafers (sans Alterswil, St. Antoni) |
+| Tentlingen |
+| Torny |
+| Treyvaux |
+| Ueberstorf |
+| Ulmiz |
+| Ursy |
+| Vallon |
+| Vaulruz |
+| Vernay (commune d'Estavayer) |
+| Villarepos (commune de Courtepin) |
+| Villarsel-sur-Marly |
+| Villars-sur-Glâne |
+| Villaz-Saint-Pierre (commune de Villaz) |
+| Villeneuve (commune de Surpierre) |
+| Villorsonnens |
+| Vuadens |
+| Vuisternens-devant-Romont |
+| Vuisternens-en-Ogoz (commune de Gibloux) |
+| Wallenried (commune de Courtepin) |
+| Wünnewil-Flamatt |
+| Zumholz (commune de Plaffeien) |
 
-772.0.21
+<sup>2</sup> L'aire de desserte de Gruyère Energie SA se compose des communes et secteurs suivants:
 
-Approvisionnement en énergie électrique – R
-Tableau des modifications – Par date d'adoption
-Adoption
+| Gruyère Energie SA |
+|---|
+| Botterens |
+| Bulle |
+| Châtel-sur-Montsalvens |
+| Corbières |
+| Crésuz |
+| Echarlens |
+| Morlon |
+| Riaz |
+| Val-de-Charmey |
 
-Elément touché
+<sup>3</sup> L'aire de desserte de Industrielle Betriebe Murten se compose des communes et secteurs suivants:
 
-25.11.2014
+| Industrielle Betriebe Murten |
+|---|
+| Meyriez |
+| Muntelier |
+| Murten (sans Clavaleyres, Courlevon, Galmiz, Gempenach, Jeuss, Lurtigen, Salvenach) |
 
-Acte
+<sup>4</sup> L'aire de desserte de Romande Energie SA se compose des communes et secteurs suivants:
 
-Type de
-modification
-acte de base
+| Romande Energie SA |
+|---|
+| Prévondavaux |
+| Vuissens (commune d'Estavayer) |
 
-Entrée en
-vigueur
-01.01.2015
+<sup>5</sup> L'aire de desserte de BKW Energie SA se compose du secteur suivant:
 
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2015
-
-Source (ROF depuis 2002)
+| BKW Energie SA |
+|---|
+| Wallenbuch (commune de Gurmels) |
 
 2014_090
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 25.11.2014 | Acte | acte de base | 01.01.2015 | 2014_090 |
+| 06.02.2023 | Art. 3 | modifié | 01.01.2022 | 2023_010 |
+| 06.02.2023 | Section A1 | introduit | 01.01.2022 | 2023_010 |
+| 06.02.2023 | Art. A1-1 | introduit | 01.01.2022 | 2023_010 |
 
-Adoption
-25.11.2014
+# Tableau des modifications – Par article
 
-5
-
-2014_090
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 25.11.2014 | 01.01.2015 | 2014_090 |
+| Art. 3 | modifié | 06.02.2023 | 01.01.2022 | 2023_010 |
+| Section A1 | introduit | 06.02.2023 | 01.01.2022 | 2023_010 |
+| Art. A1-1 | introduit | 06.02.2023 | 01.01.2022 | 2023_010 |
