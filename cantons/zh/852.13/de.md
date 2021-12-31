@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.13"
 title: "Verordnung über die Alimentenhilfe"
 lang: "de"
-version: "2016-04-01"
-source: "https://zh.odat.ch/cc/852.13-092.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/852.13-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23917"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,71 +26,51 @@ beschliesst:
 
 Diese Verordnung regelt die Inkassohilfe der Jugendhilfestellen und die finanziellen Leistungen der Gemeinden gemäss §§ 16 und 21–27 KJHG.
 
-###### § 2 Pflichten der gesuchstellenden Person – a. Auskünfte und Unterlagen
+###### § 1a[^5] Gesuchstellende Person
+
+Zur Gesuchstellung ist berechtigt:
+
+- a. bei Unterhaltsbeiträgen für ein minderjähriges Kind der nicht verpflichtete Elternteil, wenn die Unterhaltspflicht gemäss Art. 289 Abs. 1 ZGB[^6] durch Leistung an diesen zu erfüllen ist,
+- b. in den übrigen Fällen die unterhaltsberechtigte Person.
+
+###### § 2[^7] Pflichten der gesuchstellenden Person – a. Auskünfte und Unterlagen
 
 <sup>1</sup> Die gesuchstellende Person erteilt die nötigen Auskünfte.
 
-<sup>2</sup> Sie reicht die für die Abklärung des Gesuchs nötigen Unterlagen ein. Fehlende Unterlagen reicht sie innert der von der Jugendhilfestelle angesetzten Frist nach. Bei Säumnis wird auf das Gesuch nicht eingetreten.
+<sup>2</sup> Sie reicht die für die Abklärung des Gesuchs nötigen Unterlagen ein. Fehlende Unterlagen reicht sie innert der von der Jugendhilfestelle angesetzten Frist nach. Bei Säumnis wird das Gesuch abgewiesen.
 
-<sup>3</sup> Sie reicht die für die Überprüfung gemäss § 15 nötigen Unterlagen innert der von der Jugendhilfestelle angesetzten Frist ein. Bei Säumnis werden die Leistungen eingestellt.
+<sup>3</sup> Bei einer Überprüfung des Anspruchs gemäss § 15 reicht die gesuchstellende Person die dafür nötigen Unterlagen innert der von der Jugendhilfestelle angesetzten Frist ein. Bei Säumnis werden die Leistungen rückwirkend eingestellt
+
+- a. auf den Zeitpunkt, ab dem sie bei der letzten ordentlichen Überprüfung zugesprochen wurden,
+- b. falls noch keine ordentliche Überprüfung stattgefunden hat, auf den Zeitpunkt, ab dem sie erstmals zugesprochen wurden.
 
 ###### § 3 b. Veränderungen
 
 Die gesuchstellende Person teilt der Jugendhilfestelle Veränderungen, die sich auf die Leistungen auswirken können, unverzüglich mit.
 
-###### § 4 Kosten
+###### § 4[^7] Kosten
 
-<sup>1</sup> Bei der Inkassohilfe trägt die gesuchstellende Person und bei der Bevorschussung die Gemeinde die folgenden Kosten:
+<sup>1</sup> Die Jugendhilfestelle bevorschusst Leistungen Dritter gemäss Art. 18 der Verordnung vom 6. Dezember 2019 über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (InkHV)[^8].
 
-- a. Barauslagen der Jugendhilfestelle,
-- b. uneinbringliche Vollstreckungskosten.
+<sup>2</sup> Die berechtigte Person verfügt nicht über die erforderlichen Mittel gemäss Art. 19 Abs. 2 InkHV, wenn sie Bevorschussung von Unterhaltsbeiträgen erhält oder Anspruch auf unentgeltliche Rechtspflege gemäss § 16 des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^9] hat.
 
-<sup>2</sup> Die Jugendhilfestelle kann von der gesuchstellenden Person einen Kostenvorschuss verlangen.
+<sup>3</sup> Bei der Bevorschussung trägt die Gemeinde die Barauslagen der Jugendhilfestelle und die uneinbringlichen Vollstreckungskosten.
 
-<sup>3</sup> Verfahrensentschädigungen stehen der Jugendhilfestelle zu.
+<sup>4</sup> Verfahrensentschädigungen stehen der Jugendhilfestelle zu.
 
 # 2. Abschnitt: Inkassohilfe
 
-###### § 5 Voraussetzung
+§§ 5–7.[^10]
 
-Inkassohilfe wird geleistet, wenn gestützt auf einen Rechtstitel eine laufende Unterhaltsverpflichtung besteht.
+###### § 8[^7] Aufgaben der Jugendhilfestelle
 
-###### § 6 Rechtstitel
+<sup>1</sup> Die Jugendhilfestelle fällt alle Entscheide im Zusammenhang mit der Inkassohilfe, die nicht ausdrücklich einer anderen Stelle vorbehalten sind.
 
-<sup>1</sup> Rechtstitel sind:
-
-- a. vollstreckbare gerichtliche Entscheide über den Unterhalt von Kindern und Eltern,
-- b. vollstreckbare aussergerichtliche, durch die Kindes- und Erwachsenenschutzbehörde genehmigte Unterhaltsvereinbarungen,
-- c. schriftliche Unterhaltsvereinbarungen des volljährigen Kindes mit einem oder beiden Elternteilen.
-
-<sup>2</sup> Bei einem Auslandbezug erfolgt die Inkassohilfe gestützt auf die anwendbaren internationalen Vereinbarungen.
-
-###### § 7 Unterlagen und Auskünfte
-
-<sup>1</sup> Die gesuchstellende Person reicht insbesondere folgende Unterlagen ein:
-
-- a. Rechtstitel,
-- b. Wohnsitzbestätigung,
-- c. Nummer der Alters-, Hinterlassenen- und Invalidenversicherung (AHV/IV) der unterhaltsberechtigten Kinder,
-- d. Aufstellung über ausstehende Unterhaltsbeiträge und Familienzulagen.
-
-<sup>2</sup> Sie teilt die Adressen der unterhaltspflichtigen Person und deren Arbeitgeberin oder Arbeitgeber mit, wenn sie diese ausfindig machen kann.
-
-###### § 8 Aufgaben der Jugendhilfestelle
-
-<sup>1</sup> Die Jugendhilfestelle erfüllt im Rahmen der Inkassohilfe insbesondere folgende Aufgaben:
-
-- a. Sie erteilt Auskünfte und berät die unterhaltsberechtigte Person bei der Vollstreckung der laufenden Unterhaltsansprüche.
-- b. Sie führt Vergleichsgespräche mit der unterhaltspflichtigen Person und erarbeitet Vergleichsvorschläge.
-- c. Sie leitet Vollstreckungsverfahren für laufende Unterhaltsansprüche unter Einschluss von Familienzulagen ein und vertritt die unterhaltsberechtigte Person in diesen Verfahren.
-- d. Sie reicht Strafanträge wegen Vernachlässigung von Unterstützungspflichten gemäss Art. 217 StGB[^5] und § 168 GOG[^6] ein und zieht diese allenfalls zurück.
-- e. Sie nimmt Zahlungen für die unterhaltsberechtigte Person oder das Gemeinwesen entgegen, soweit der Unterhaltsanspruch auf dieses übergegangen ist, und leitet diese weiter.
-
-<sup>2</sup> Die Jugendhilfestelle fällt alle Entscheide im Zusammenhang mit der Inkassohilfe, die nicht ausdrücklich einer anderen Stelle vorbehalten sind.
+<sup>2</sup> Sie erteilt Auskünfte bei Fragen zum Inkasso von Unterhaltsforderungen.
 
 ###### § 9 Verwendung eingehender Zahlungen
 
-<sup>1</sup> Wird Inkassohilfe zugunsten mehrerer Personen geleistet, werden die Zahlungen der unterhaltspflichtigen Person vorab auf die von dieser geschuldeten Familienzulagen angerechnet. Der Restbetrag der Zahlungen wird im Verhältnis der Unterhaltsforderungen auf die unterhaltsberechtigten Personen aufgeteilt.
+<sup>1</sup> Wird Inkassohilfe zugunsten mehrerer Personen geleistet, werden die Zahlungen der unterhaltspflichtigen Person im Verhältnis der Unterhaltsforderungen auf die unterhaltsberechtigten Personen aufgeteilt.[^7]
 
 <sup>2</sup> Zahlungen, die gestützt auf ein Betreibungsverfahren eingehen, werden nach Abzug der Betreibungskosten im Verhältnis der betriebenen Forderungen auf die unterhaltsberechtigten Personen aufgeteilt.
 
@@ -102,15 +82,11 @@ Inkassohilfe wird geleistet, wenn gestützt auf einen Rechtstitel eine laufende 
 
 Gesuche um finanzielle Leistungen sind schriftlich zu stellen.
 
-###### § 11 b. Unterlagen
+###### § 11[^7] b. Unterlagen
 
-<sup>1</sup> Die gesuchstellende Person reicht insbesondere folgende Unterlagen ein:
+<sup>1</sup> Die gesuchstellende Person reicht mit dem Gesuch Unterlagen zur Ermittlung der anrechenbaren Einnahmen und des anrechenbaren Vermögens der massgebenden Personen gemäss §§ 21–25 ein.
 
-- a. Wohnsitzbestätigung,
-- b. AHV/IV-Nummern der massgebenden Personen,
-- c. Unterlagen zur Ermittlung der anrechenbaren Einnahmen und des anrechenbaren Vermögens der massgebenden Personen gemäss §§ 21–25.
-
-<sup>2</sup> Sind die Erwerbseinnahmen aus unselbstständiger Erwerbstätigkeit einer massgebenden Person unregelmässig, reicht die gesuchstellende Person deren Lohnabrechnungen für die letzten drei Monate unaufgefordert vierteljährlich ein. Bei Säumnis werden die Leistungen eingestellt.
+<sup>2</sup> Die Jugendhilfestelle kann von der gesuchstellenden Person jederzeit weitere Angaben und Unterlagen verlangen, die sie zur Erfüllung ihrer Aufgabe benötigt.
 
 ###### § 12 Geltendmachung von Einkommensansprüchen
 
@@ -129,22 +105,23 @@ Ein Anspruch auf finanzielle Leistungen besteht, wenn
 
 Die finanziellen Leistungen entsprechen der Differenz zwischen den anerkannten Lebenskosten und dem Gesamtbetrag der anrechenbaren Einnahmen.
 
-###### § 15 c. Überprüfung
+###### § 15[^7] c. Überprüfung
 
-<sup>1</sup> Die Jugendhilfestelle nimmt jährlich eine ordentliche Überprüfung des Anspruchs vor.
+<sup>1</sup> Die Jugendhilfestelle nimmt jährlich mindestens eine ordentliche Überprüfung des Anspruchs vor.
 
 <sup>2</sup> Bei Veränderungen der Verhältnisse und bei Verdacht auf unkorrekte Angaben nimmt sie eine ausserordentliche Überprüfung vor.
+
+<sup>3</sup> Während der ausserordentlichen Überprüfung kann sie die Auszahlung der finanziellen Leistungen ganz oder teilweise sistieren.
 
 ###### § 16 d. Massgebende Verhältnisse
 
 <sup>1</sup> Für die erstmalige Ermittlung des Anspruchs und dessen ordentliche Überprüfung sind das anrechenbare Vermögen und die anrechenbaren Einnahmen im jeweiligen Zeitpunkt massgebend.
 
-<sup>2</sup> Bei einer ausserordentlichen Überprüfung werden die Leistungen wie folgt angepasst:
+<sup>2</sup> Bei einer ausserordentlichen Überprüfung werden die Leistungen wie folgt angepasst:[^7]
 
 - a. bei einer Erhöhung der anrechenbaren Einnahmen um mindestens 10%, ab dem Zeitpunkt dieser Erhöhung,
 - b. bei einer Verminderung der anrechenbaren Einnahmen um mindestens 10% auf Antrag, ab dem Zeitpunkt der Antragstellung,
-- c. bei einer Erhöhung oder Verminderung von unregelmässigen Erwerbseinnahmen aus unselbstständiger Erwerbstätigkeit um mindestens 10%, ab den Zeitpunkten gemäss § 11 Abs. 2,
-- d. bei einer Änderung anderer für die Bemessung der Leistungen massgebender Faktoren, insbesondere bei einer Änderung der familiären Verhältnisse oder einem Vermögensanfall, ab dem Zeitpunkt der Änderung.
+- c. bei einer Änderung anderer für die Bemessung der Leistungen massgebender Faktoren, insbesondere bei einer Änderung der familiären Verhältnisse oder einem Vermögensanfall, ab dem Zeitpunkt der Änderung.
 
 ###### § 17 Sonderfälle
 
@@ -155,9 +132,9 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - c. aufgrund von Ausbildungskosten,
 - d. bei illiquiden Vermögenswerten.
 
-###### § 18[^1] Massgebende Personen
+###### § 18[^7] Massgebende Personen
 
-<sup>1</sup> Bei Gesuchen um Bevorschussung oder Überbrückungshilfe sind für die Ermittlung des anrechenbaren Vermögens, der anrechenbaren Einnahmen und der anerkannten Lebenskosten massgebend:
+<sup>1</sup> Für die Ermittlung des anrechenbaren Vermögens, der anrechenbaren Einnahmen und der anerkannten Lebenskosten sind massgebend:
 
 - a. das anspruchsberechtigte Kind, wenn es bevormundet ist,
 - b. die volljährige Person gemäss § 23 Abs. 1 KJHG, die mit keinem Elternteil im gleichen Haushalt lebt,
@@ -165,29 +142,29 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 
 <sup>2</sup> Massgebend sind zusätzlich folgende Personen, wenn sie mit einer Person gemäss Abs. 1 im gleichen Haushalt leben:
 
-- a. Kinder und Enkelkinder der Personen gemäss Abs. 1,
-- b. Ehegatten bzw. eingetragene Partnerinnen und Partner der Personen gemäss Abs. 1 lit. c,
-- c. Personen, die mit einer Person gemäss Abs. 1 lit. c im selben Haushalt leben, ab der Geburt eines gemeinsamen Kindes,
-- d. Kinder und Enkelkinder der Personen gemäss lit. b und c.
+- a. Kinder und Enkelkinder der Personen gemäss Abs. 1 bis zum Eintritt der Volljährigkeit oder solange sie sich in einer Ausbildung gemäss Art. 277 Abs. 2 ZGB befinden,
+- b. Ehegatten bzw. eingetragene Partnerinnen und Partner der Personen gemäss Abs. 1 lit. b und c,
+- c. Personen, mit denen eine Person gemäss Abs. 1 ein gemeinsames Kind hat, ab dessen Geburt,
+- d. Kinder und Enkelkinder der Personen gemäss lit. b und c bis zum Eintritt der Volljährigkeit oder solange sie sich in einer Ausbildung gemäss Art. 277 Abs. 2 ZGB befinden.
 
-###### § 19[^1] Vermögensgrenzen
+###### § 19 Vermögensgrenzen
 
-<sup>1</sup> Die Vermögensgrenze beträgt:
+<sup>1</sup> Die Vermögensgrenze beträgt:[^7]
 
-- a. Fr. 120 000, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+- a. Fr. 120 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
 - c. Fr. 75 000 in den übrigen Fällen.
 
 <sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 000 für jedes Kind und Enkelkind gemäss § 18 Abs. 2.
 
-###### § 19a[^7]
+###### § 19a[^11]
 
-###### § 20[^1] Anerkannte Lebenskosten
+###### § 20 Anerkannte Lebenskosten
 
-<sup>1</sup> Die anerkannten Lebenskosten betragen:
+<sup>1</sup> Die anerkannten Lebenskosten betragen:[^7]
 
-- a. Fr. 57 300 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
-- b. Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+- a. Fr. 57 300 pro Jahr, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- b. Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
 - c. Fr. 41 500 pro Jahr in den übrigen Fällen.
 
 <sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
@@ -196,7 +173,7 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - b. Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind gemäss § 18 Abs. 2,
 - c. Fr. 5800 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 2.
 
-###### § 20a[^7]
+###### § 20a[^11]
 
 ###### § 21 Anrechenbare Einnahmen – a. Erwerbseinnahmen
 
@@ -207,7 +184,7 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - c. gemäss kantonalem Steuerrecht abzugsfähige Berufskosten und geschäfts- oder berufsmässig begründete Kosten,
 - d. Kosten für die Betreuung von weniger als 15 Jahre alten Kindern durch Drittpersonen gemäss kantonalem Steuerrecht.
 
-<sup>2</sup> Bei unregelmässigen Einkünften aus unselbstständiger Erwerbstätigkeit wird der Durchschnitt der letzten drei Monate angerechnet.
+<sup>2</sup> Bei unregelmässigen Einkünften aus unselbstständiger Erwerbstätigkeit ist das Durchschnittseinkommen der letzten zwölf Monate massgebend. Ist das Einkommen seit weniger als zwölf Monaten unregelmässig, wird es gestützt auf die vorliegenden Angaben ermittelt.[^7]
 
 <sup>3</sup> Soweit die Abzüge die Einkünfte übersteigen, werden sie nicht berücksichtigt.
 
@@ -221,34 +198,36 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - b. Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
 - c. Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, abzüglich der einkommensabhängigen Beiträge an die obligatorischen Sozialversicherungen,
 - d. gemäss kantonalem Recht steuerbare Erträge aus beweglichem Vermögen,
-- e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5 des Steuergesetzes vom 8. Juni 1997 (StG)[^8] und der geleisteten Hypothekarzinsen,
+- e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5 des Steuergesetzes vom 8. Juni 1997 (StG)[^12] und der geleisteten Hypothekarzinsen,
 - f. familienrechtliche Unterhaltsbeiträge, deren Bevorschussung weder beantragt noch zugesprochen wurde,
 - g. Zahlungen an Rückstände von familienrechtlichen Unterhaltsbeiträgen,
 - h. weitere nach kantonalem Recht steuerbare Einkünfte, mit Ausnahme von Kapitalabfindungen.
 
-<sup>2</sup> Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach Art. 285 Abs. 2<sup>bis</sup> ZGB[^9] vermindert.
+<sup>2</sup> Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach Art. 285 a Abs. 3 ZGB vermindert.[^7]
 
-<sup>3</sup> ...[^7]
+<sup>3</sup> ...[^11]
 
-###### § 23[^1] c. Vermögensverzehr
+###### § 23 c. Vermögensverzehr
 
-<sup>1</sup> Als Einnahme angerechnet wird <sup>1</sup>⁄<sub>15</sub> des anrechenbaren Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:
+<sup>1</sup> Als Einnahme angerechnet wird <sup>1</sup>⁄<sub>15</sub> des anrechenbaren Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:[^7]
 
-- a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
-- b. Fr. 60 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 1 lit. c eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
+- a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b ohne zusätzlich massgebende Person gemäss § 18 Abs. 2 lit. b oder c,
+- b. Fr. 60 000, wenn zusätzlich zu einer Person gemäss § 18 Abs. 1 eine Person gemäss § 18 Abs. 2 lit. b oder c massgebend ist,
 - c. Fr. 37 500 in den übrigen Fällen.
 
 <sup>2</sup> Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 000 für jedes Kind oder Enkelkind gemäss § 18 Abs. 2.
 
-###### § 24 d. Abzüge
+###### § 24[^7] d. Abzüge
 
 <sup>1</sup> Von den anrechenbaren Einnahmen werden abgezogen:
 
 - a. Unterhaltsbeiträge, welche die massgebende Person aufgrund eines rechtskräftigen Unterhaltstitels für den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden Ehegatten bzw. die eingetragene Partnerin oder den eingetragenen Partner bezahlt,
-- b. Kinderunterhaltsbeiträge, welche die massgebende Person aufgrund eines rechtskräftigen Unterhaltstitels oder einer schriftlichen Unterhaltsvereinbarung gemäss § 6 Abs. 1 lit. c bezahlt, vorbehältlich einer Überprüfung gemäss § 34 Abs. 2,
+- b. Kinderunterhaltsbeiträge, welche die massgebende Person aufgrund eines Unterhaltstitels gemäss Art. 4 InkHV bezahlt, vorbehältlich einer Überprüfung gemäss § 34 a,
 - c. bezahlte Elternbeiträge an die Kosten der Platzierung von Kindern ausserhalb der eigenen Familie.
 
 <sup>2</sup> Gelten massgebende Personen gemäss der Gesetzgebung des Bundes zur AHV/IV als nichterwerbstätig, werden bezahlte Beiträge an die AHV/IV, die Arbeitslosenversicherung, die Erwerbsersatzordnung und die obligatorische Unfallversicherung abgezogen.
+
+<sup>3</sup> Bei einem Bezug von Arbeitslosenentschädigung werden die Kosten gemäss § 21 Abs. 1 lit. d abgezogen, soweit die Betreuung für den Nachweis der Vermittlungsfähigkeit notwendig ist.
 
 ###### § 25 Anrechenbares Vermögen
 
@@ -258,7 +237,7 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - b. Verwandtenunterstützungsbeiträge und Schenkungen, soweit sie den Betrag von Fr. 5000 übersteigen,
 - c. Erbvorbezüge und Erbschaften.
 
-<sup>2</sup> In Abweichung von § 46 StG[^8] werden nur Hypothekarschulden der massgebenden Person abgezogen. Sie werden höchstens bis zur Summe der Beträge gemäss Abs. 1 berücksichtigt.
+<sup>2</sup> In Abweichung von § 46 StG[^12] werden nur Hypothekarschulden der massgebenden Person abgezogen. Sie werden höchstens bis zur Summe der Beträge gemäss Abs. 1 berücksichtigt.
 
 ###### § 26 Teuerungsausgleich
 
@@ -270,30 +249,23 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 
 ###### § 27 Aufgaben der Jugendhilfestelle
 
-<sup>1</sup> Die Jugendhilfestelle erfüllt insbesondere folgende Aufgaben:
+<sup>1</sup> Die Jugendhilfestelle erfüllt insbesondere folgende Aufgaben:[^7]
 
 - a. [^1] Sie prüft die Voraussetzungen für den Bezug von Leistungen gemäss §§ 23 und 24 KJHG.
 - b. Sie ermittelt die Höhe der Leistungen.
 - c. Sie stellt den zuständigen Gemeindeorganen Antrag.
 - d. Sie zahlt die festgelegten Leistungen zulasten der Gemeinde aus.
-- e. Sie übernimmt das Inkasso gemäss §§ 5 ff. der bevorschussten Unterhaltsbeiträge und der geleisteten Überbrückungshilfen.
-- f. Sie übernimmt das Inkasso bei Rückforderungen gestützt auf § 27 Abs. 2 KJHG.
-- g. Sie reicht Strafanträge wegen Vernachlässigung von Unterstützungspflichten gemäss Art. 217 StGB[^5] und § 168 GOG[^6] ein und zieht diese allenfalls zurück.
-- h. Sie erstattet der bevorschussenden Gemeinde jährlich einen Rechenschaftsbericht über die im Einzelfall ergriffenen Inkassomassnahmen.
+- e. Sie übernimmt das Inkasso der bevorschussten Unterhaltsbeiträge, der geleisteten Überbrückungshilfen und der Rückforderungen gemäss § 27 KJHG[^4].
+- f. Sie nimmt Zahlungen für das Gemeinwesen entgegen und leitet diese weiter.
+- g. Sie erstattet der bevorschussenden Gemeinde jährlich einen Rechenschaftsbericht über die im Einzelfall ergriffenen Inkassomassnahmen.
 
 <sup>2</sup> Sie fällt die Entscheide im Zusammenhang mit den finanziellen Leistungen, die nicht ausdrücklich einer anderen Stelle übertragen sind.
 
-###### § 28 Zuständige Gemeindebehörde
+###### § 28[^7] Zuständige Gemeindebehörde
 
-<sup>1</sup> Die Fürsorgebehörde der Gemeinde entscheidet über die Ausrichtung von finanziellen Leistungen. Die Gemeinde kann eine andere Behörde als zuständig bezeichnen.
+<sup>1</sup> Die für die Ausrichtung von Sozialhilfe zuständige Behörde entscheidet über die Ausrichtung von finanziellen Leistungen sowie die Genehmigung des Rechenschaftsberichts gemäss § 27 Abs. 1 lit. g und der Rechnung gemäss § 30 Abs. 1.
 
-<sup>2</sup> Die zuständige Behörde genehmigt den Rechenschaftsbericht gemäss § 27 lit. h und die Rechnung gemäss § 30 Abs. 1. Ohne Widerspruch innert 30 Tagen gelten diese als genehmigt.
-
-<sup>3</sup> Die zuständige Behörde kann Entscheide an ein Mitglied delegieren. Ausgenommen sind Entscheide über
-
-- a. die Ablehnung von Gesuchen um finanzielle Leistungen,
-- b. die Rückforderung zu Unrecht ausgerichteter Leistungen gemäss § 27 Abs. 2 KJHG,
-- c. die Genehmigung des Rechenschaftsberichts und der Rechnung.
+<sup>2</sup> Die Gemeinde kann eine andere Behörde als zuständig erklären.
 
 ###### § 29 Auszahlung
 
@@ -301,20 +273,28 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 
 <sup>2</sup> Kommen Dritte für den Unterhalt des Kindes auf, kann die Bevorschussung oder die Überbrückungshilfe direkt diesen ausbezahlt werden.
 
-###### § 30 Rechnungsstellung
+###### § 30[^7] Gemeindeabrechnung und Rechenschaftsbericht
 
-<sup>1</sup> Die Jugendhilfestelle stellt den leistungspflichtigen Gemeinden vierteljährlich Rechnung für die ausgerichteten Leistungen und die uneinbringlichen Vollstreckungskosten und Barauslagen gemäss § 4 Abs. 1. Sie berücksichtigt Zahlungseingänge gemäss §§ 9 und 37.
+<sup>1</sup> Die Jugendhilfestelle stellt den leistungspflichtigen Gemeinden vierteljährlich Rechnung für die ausgerichteten Leistungen sowie die Barauslagen und die uneinbringlichen Vollstreckungskosten gemäss § 4 Abs. 3. Sie berücksichtigt Zahlungseingänge gemäss §§ 9 und 37.
 
-<sup>2</sup> Die Gemeinden bezahlen die geschuldeten Beträge innert 30 Tagen.
+<sup>2</sup> Rechnungen gemäss Abs. 1 und Rechenschaftsberichte gemäss § 27 Abs. 1 lit. g gelten ohne Widerspruch innert 30 Tagen als genehmigt.
 
-###### § 31 Rückerstattungsforderungen
+<sup>3</sup> Die Gemeinden bezahlen die geschuldeten Beträge innert 30 Tagen.
 
-<sup>1</sup> Rückerstattungsforderungen gemäss § 27 Abs. 2 KJHG sind unverzinslich.
+###### § 31[^7] Rückerstattungsforderungen – a. Unverzins-lichkeit
 
-<sup>2</sup> Sie verjähren
+Rückerstattungsforderungen sind unverzinslich.
+
+###### § 31a[^5] b. Verjährungsfrist für die Festsetzung
+
+Das Recht, unrechtmässig bezogene Leistungen zurückzufordern, verjährt
 
 - a. ein Jahr, nachdem die Jugendhilfestelle Kenntnis erhalten hat, dass die Leistungen zu Unrecht ausgerichtet wurden, und
 - b. spätestens fünf Jahre, nachdem die Leistungen letztmals zu Unrecht ausgerichtet wurden.
+
+###### § 31b[^5] c. Vollstreckungsverjährung
+
+Rückforderungen unrechtmässig bezogener Leistungen verjähren 20 Jahre nach Eintritt der Rechtskraft des Rückforderungsentscheids.
 
 ###### § 32 Wohnsitzänderung innerhalb des Kantons
 
@@ -325,21 +305,33 @@ Wechselt die anspruchsberechtigte Person ihren Wohnsitz innerhalb des Kantons, g
 
 ###### § 33 Einstellung der Inkassomassnahmen
 
-<sup>1</sup> Die Jugendhilfestelle stellt erfolglose Inkassomassnahmen gemäss § 27 Abs. 1 lit. e vier Jahre nach Auszahlung der letzten Bevorschussung oder Überbrückungshilfe ein.
+<sup>1</sup> Die Jugendhilfestelle stellt Inkassomassnahmen gemäss § 27 Abs. 1 lit. e ein, wenn sie während vier Jahren erfolglos waren, frühestens aber vier Jahre nach Auszahlung der letzten Bevorschussung oder Überbrückungshilfe oder der Rechtskraft des Rückforderungsentscheids.[^7]
 
 <sup>2</sup> Im Einvernehmen mit der zuständigen Gemeinde können die Inkassomassnahmen früher eingestellt werden.
 
 ## B. Bevorschussung von Unterhaltsbeiträgen
 
-###### § 34 Voraussetzung
+###### § 34[^7] Voraussetzungen – a. Allgemein
 
-<sup>1</sup> Unterhaltsbeiträge werden bevorschusst, wenn gestützt auf einen Rechtstitel eine laufende Unterhaltsverpflichtung besteht.
+<sup>1</sup> Unterhaltsbeiträge werden bevorschusst, wenn gestützt auf einen Unterhaltstitel gemäss Art. 4 InkHV eine laufende Unterhaltsverpflichtung besteht.
 
-<sup>2</sup> Bei Unterhaltsvereinbarungen gemäss § 6 Abs. 1 lit. c kann die Leistungsfähigkeit der unterhaltsverpflichteten Personen überprüft werden. Entspricht diese nicht den vereinbarten Unterhaltsbeiträgen, oder ist eine Überprüfung nur mit übermässigem Aufwand möglich, kann die Leistung verweigert werden.
+<sup>2</sup> Die Erfüllung von Bedingungen und die Fälligkeit der Unterhaltsbeiträge müssen durch die gesuchstellende Person belegt werden.
 
-###### § 35 Zusätzliche Unterlagen und Auskünfte
+###### § 34a[^5] b. Unterhaltsbeiträge für volljährige Kinder
 
-Die gesuchstellende Person reicht zusätzlich die Unterlagen gemäss § 7 Abs. 1 lit. a und d ein und erteilt die Auskünfte gemäss § 7 Abs. 2.
+<sup>1</sup> Bei Unterhaltsverträgen gemäss Art. 4 Bst. c InkHV sowie Vergleichen, Klageanerkennungen und Urteilen betreffend Unterhaltsbeiträge für volljährige Kinder kann die Leistungsfähigkeit der unterhaltsverpflichteten Personen überprüft werden.
+
+<sup>2</sup> Entspricht die Leistungsfähigkeit nicht den festgesetzten oder vereinbarten Unterhaltsbeiträgen oder ist ihre Überprüfung nur mit übermässigem Aufwand möglich, kann die Leistung verweigert werden.
+
+###### § 35[^7] Zusätzliche Unterlagen und Auskünfte
+
+Die gesuchstellende Person reicht zusätzlich die Unterlagen gemäss Art. 9 Abs. 1 InkHV ein.
+
+###### § 35a[^5] Zahlungen an die gesuchstellende Person
+
+<sup>1</sup> Die gesuchstellende Person ist verpflichtet, während der Bevorschussung keine eigenen Inkassomassnahmen zu ergreifen.
+
+<sup>2</sup> Erhält die gesuchstellende Person Zahlungen der unterhaltspflichtigen Person, die auf den Unterhalt gemäss § 37 lit. a und c anzurechnen sind, leitet sie diese an die Jugendhilfestelle weiter.
 
 ###### § 36 Beginn und Ende des Anspruchs
 
@@ -378,10 +370,10 @@ Die gesuchstellende Person reicht zusätzlich zu den Unterlagen gemäss § 11 di
 
 <sup>2</sup> Er erlischt
 
-- a. am Tag, an dem ein vollstreckbarer Unterhaltstitel gemäss § 6 lit. a oder b vorliegt,
+- a. [^7] am Tag, an dem ein vollstreckbarer Unterhaltstitel gemäss Art. 4 Bst. a oder b InkHV vorliegt,
 - b. am Ende des Monats, in dem eine andere Voraussetzung für die Ausrichtung wegfällt.
 
-§§ 40–43.[^7]
+§§ 40–43.[^11]
 
 ## Übergangsbestimmung zur Änderung vom 7. Januar 2014
 
@@ -395,12 +387,25 @@ Bei Gesuchen um Kleinkinderbetreuungsbeiträge, die vor dem 1. Januar 2014 geste
 
 Gesuche werden nach dem bisherigen Recht behandelt, wenn der Anspruch vor dem 1. April 2016 entstanden ist und bis zum 30. April 2016 geltend gemacht wurde. Beiträge werden längstens bis zum 30. September 2016 ausgerichtet.
 
+## Übergangsbestimmungen zur Änderung vom 6. Oktober 2021
+
+(OS 76, 657)
+
+<sup>1</sup> Für Verfahren betreffend Inkassohilfe und finanzielle Leistungen, die bei Inkrafttreten dieser Änderung hängig sind, gilt ab dem Inkrafttreten der Änderung das neue Recht.
+
+<sup>2</sup> Die Verjährungsfrist gemäss § 31 b gilt für alle Forderungen, die im Zeitpunkt des Inkrafttretens der Änderung noch nicht verjährt sind.
+
 [^1]: Fassung gemäss RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In Kraft seit 1. April 2016.
 [^2]: OS 67, 644; Begründung siehe ABl 2012-11-30.
 [^3]: Inkrafttreten: 1. Januar 2013.
 [^4]: LS 852.1.
-[^5]: SR 311.0.
-[^6]: LS 211.1.
-[^7]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In Kraft seit 1. April 2016.
-[^8]: LS 631.1.
-[^9]: SR 210.
+[^5]: Eingefügt durch RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22). In Kraft seit 1. Januar 2022.
+[^6]: SR 210.
+[^7]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22). In Kraft seit 1. Januar 2022.
+[^8]: SR 211.214.32.
+[^9]: LS 175.2.
+[^10]: Aufgehoben durch RRB vom 6. Oktober 2021 (OS 76, 657; ABl 2021-10-22). In Kraft seit 1. Januar 2022.
+[^11]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 111; ABl 2016-03-18). In Kraft seit 1. April 2016.
+[^12]: LS 631.1.
+[^13]: LS 211.1.
+[^14]: SR 311.0.
