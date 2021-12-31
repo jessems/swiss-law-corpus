@@ -4,8 +4,8 @@ sr: "0.631.112.514.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3829_3829_3829"
 title: "Accordo del 2 novembre 1994 tra la Confederazione Svizzera e il Liechtenstein relativo al Trattato di unione doganale concluso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein"
 lang: "it"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3829_3829_3829/20070927/it/xml/fedlex-data-admin-ch-eli-cc-1995-3829_3829_3829-20070927-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3829_3829_3829/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-3829_3829_3829-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RU **1995** 3829; FF **1994** V 601
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e il Liechtenstein<br>relativo al Trattato di unione doganale concluso il 29 marzo 1923<br>tra la Confederazione Svizzera e il Principato del Liechtenstein
 
-Concluso il 2 novembre 1994<br>Approvato dall’Assemblea federale il 12 dicembre 1994[^2]<br>Ratificato con strumenti scambiati il 25 aprile 1995<br>Entrato in vigore il 1° maggio 1995
+Concluso il 2 novembre 1994<br>Approvato dall’Assemblea federale il 12 dicembre 1994[^1]<br>Ratificato con strumenti scambiati il 25 aprile 1995<br>Entrato in vigore il 1° maggio 1995
 
-(Stato 27 settembre 2007)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza il Principe regnante di Liechtenstein,
 
 desiderosi di consentire l’adesione del Principato del Liechtenstein allo Spazio economico europeo conformemente all’Accordo del 2 maggio 1992 sullo Spazio economico europeo, adeguato mediante relativo protocollo del 17 marzo 1993, di seguito denominato «Accordo SEE»,
 
-desiderosi di continuare ad intrattenere rapporti amichevoli, basati sul Trattato di unione doganale concluso il 29 marzo 1923[^3] tra la Confederazione Svizzera e il Principato del Liechtenstein, di seguito denominato «Trattato doganale»,
+desiderosi di continuare ad intrattenere rapporti amichevoli, basati sul Trattato di unione doganale concluso il 29 marzo 1923[^2] tra la Confederazione Svizzera e il Principato del Liechtenstein, di seguito denominato «Trattato doganale»,
 
 ritenendo di comune accordo che il diritto derivante dal Trattato doganale e il diritto dello SEE debbano applicarsi parallelamente mantenendo l’apertura della frontiera interna conformemente all’articolo 1 capoverso 2 del Trattato doganale,
 
@@ -136,15 +136,14 @@ Esso può essere denunciato in ogni momento da ciascuno Stato contraente con un 
 
 Fatto a Berna, in doppio esemplare in lingua tedesca, il 2 novembre 1994.
 
-| Per la<br>Confederazione Svizzera: | Per il<br>Principato del Liechtenstein: |
+| Per la<br>Confederazione Svizzera: Flavio Cotti | Per il<br>Principato del Liechtenstein: Mario Frick |
 |---|---|
-| Flavio Cotti | Mario Frick |
 
 Allegato I
 
 (art. 4 dell’Accordo)
 
-# Misure di sorveglianza del mercato e di controllo tese <br>ad evitare traffici di aggiramento con determinate merci
+# Misure di sorveglianza del mercato e di controllo tese ad evitare traffici di aggiramento con determinate merci
 
 ## 1 Obiettivi
 
@@ -163,7 +162,7 @@ Il campo d’applicazione del SSMC deve essere adattato periodicamente alla risp
 ## 3 Misure
 
 - 31 Notifiche d’importazione
-- Tutte le importazioni nel Liechtenstein vengono segnalate all’Ufficio per il commercio e il trasporto del Liechtenstein da parte dell’Amministrazione federale delle dogane (notifiche d’importazione).
+- Tutte le importazioni nel Liechtenstein vengono segnalate all’Ufficio per il commercio e il trasporto del Liechtenstein da parte dell’Amministrazione federale delle dogane[^3] (notifiche d’importazione).
 - 32 Merci con potenziale di rischio
 - Per le merci SEE con un determinato potenziale di rischio vigono, in termini di salvaguardia della sicurezza pubblica e della protezione dei consumatori, premesse identiche a quelle che devono soddisfare le rispettive merci secondo il diritto svizzero.
 - 33 Sanzioni
@@ -198,7 +197,7 @@ Allegato III
 
 (art. 7 dell’Accordo)
 
-# Misure amministrative eseguite dalla Confederazione Svizzera<br>per conto del Principato del Liechtenstein
+# Misure amministrative eseguite dalla Confederazione Svizzera per conto del Principato del Liechtenstein
 
 ## 1 In generale
 
@@ -228,7 +227,7 @@ Gli uffici doganali esaminano, timbrano e vistano i certificati di circolazione 
 
 ### 33 Verifiche, rilascio successivo di certificati di circolazione<br>delle merci EUR.1, rilascio di duplicati, inchieste
 
-Questi compiti sono eseguiti dall’Amministrazione federale delle dogane (AFD all’indirizzo dell’Ufficio delle dogane del Liechtenstein (AZW).
+Questi compiti sono eseguiti dall’Amministrazione federale delle dogane (AFD)[^4] all’indirizzo dell’Ufficio delle dogane del Liechtenstein (AZW).
 
 ## 4 Procedura di autorizzazione
 
@@ -236,7 +235,7 @@ Le autorità competenti svizzere rilasciano automaticamente agli operatori del L
 
 ## 5 Assistenza amministrativa reciproca in materie di dogane (protocollo 11 dell’Accordo SEE)
 
-L’AFD sostiene l’AZW nei seguenti ambiti:
+L’AFD[^5] sostiene l’AZW nei seguenti ambiti:
 
 - – assistenza amministrativa su richiesta di uno Stato SEE;
 - – assistenza amministrativa senza richiesta di uno Stato SEE;
@@ -244,11 +243,11 @@ L’AFD sostiene l’AZW nei seguenti ambiti:
 
 ## 6 Sistema di comunicazione
 
-L’AFD comunica all’AZW gli invii importati da destinatari del Liechtenstein e che sottostanno all’obbligo della notifica.
+L’AFD[^6] comunica all’AZW gli invii importati da destinatari del Liechtenstein e che sottostanno all’obbligo della notifica.
 
 ## 7 Trasporti di merci e di persone
 
-L’AFD si adopera affinché le formalità doganali in materia di:
+L’AFD[^7] si adopera affinché le formalità doganali in materia di:
 
 - – *circolazione delle merci* (riguarda il cabotaggio secondo il diritto dello SEE nonché i disciplinamenti speciali nell’ambito di accordi bilaterali sul traffico stipulati dalla Svizzera con Stati SEE e altri Stati terzi) e
 - – *circolazione delle persone* (riguarda il cabotaggio secondo il diritto dello SEE nonché la prassi da adottare in materia di autorizzazioni, conformemente allo SEE)
@@ -257,14 +256,17 @@ siano sbrigate in modo conforme alle disposizioni dello SEE.
 
 ## 8 Servizi competenti
 
-| – da parte della Svizzera: | Direzione generale delle dogane (DGD) |
-|---|---|
-| – da parte del Liechtenstein: | Ufficio delle dogane (AZW). |
+- – da parte della Svizzera: Direzione generale delle dogane (DGD)
+- – da parte del Liechtenstein: Ufficio delle dogane (AZW).
 
 ## 9 Accordo amministrativo
 
 La DGD e l’AZW sono autorizzate a disciplinare in un accordo amministrativo i dettagli risultanti dal presente allegato.
 
-[^1]: Il testo originale è pubblicato nell’ediz. ted. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 lett. b del DF del 12 dic. 1994 (RU 1995 3813).
-[^3]: RS 0.631.112.514
+[^1]: Art. 1 cpv. 1 lett. b del DF del 12 dic. 1994 (RU 1995 3813).
+[^2]: RS 0.631.112.514
+[^3]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^4]: Ora: Ufficio federale della dogana e della sicurezza dei confini (UDSC) (vedi RU 2021 589).
+[^5]: Ora: UDSC (vedi RU 2021 589).
+[^6]: Ora: UDSC (vedi RU 2021 589).
+[^7]: Ora: UDSC (vedi RU 2021 589).
