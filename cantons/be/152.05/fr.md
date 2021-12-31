@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210620/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les fichiers centralisés de données personnelles (LFDP)
-du 10.03.2020 (état au 01.12.2021)
+du 10.03.2020 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 8, alinéas 2 à 4, 10, alinéa 1, 12, alinéa 1 et 21, alinéa 1 de la loi
@@ -835,10 +835,9 @@ et sur l'assurance militaire (LiLAMAM; RSB 842.11)
 
 35.
 
-Loi sur l'aide sociale (LASoc;
-RSB 860.1)
+... *
 
-d, e, f
+... *
 
 36.
 
@@ -913,10 +912,18 @@ entrée en vigueur le 1er mars 2021
 Tableau des modifications par date de décision
 Décision
 10.03.2020
-15.06.2021
+09.03.2021
 
 Entrée en vigueur
 01.03.2021
+01.01.2022
+
+09.03.2021
+
+01.01.2022
+
+15.06.2021
+
 01.12.2021
 
 15.06.2021
@@ -931,6 +938,12 @@ Référence ROB
 
 Texte législatif
 Art. A1-1 al. 2,
+Tableau, "35." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "35." /
+"Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
 Tableau, "37." /
 "Loi"
 Art. A1-1 al. 2,
@@ -941,6 +954,14 @@ première version
 modifié
 
 21-005
+21-121
+
+modifié
+
+21-121
+
+modifié
+
 21-100
 
 modifié
@@ -961,13 +982,19 @@ Modification
 Référence ROB
 
 10.03.2020
-15.06.2021
+09.03.2021
 
 Entrée en vigueur
 01.03.2021
-01.12.2021
+01.01.2022
 
 Texte législatif
+Art. A1-1 al. 2,
+Tableau, "35." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "35." /
+"Données, catégories de données et fonctionnalités (al. 1)"
 Art. A1-1 al. 2,
 Tableau, "37." /
 "Loi"
@@ -979,6 +1006,22 @@ première version
 modifié
 
 21-005
+21-121
+
+09.03.2021
+
+01.01.2022
+
+modifié
+
+21-121
+
+15.06.2021
+
+01.12.2021
+
+modifié
+
 21-100
 
 15.06.2021
