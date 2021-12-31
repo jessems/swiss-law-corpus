@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.1"
 title: "Gesetz über die Fachhochschule Westschweiz//Freiburg"
 lang: "fr"
-version: "2015-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.1/versions/7192/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.1/versions/8562/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6600"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la Haute Ecole spécialisée de Suisse occidentale//Fribourg
 
 (LHES-SO//FR)
 
-du 15.05.2014 (version entrée en vigueur le 01.01.2015)
+du 15.05.2014 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg[^1]
 
@@ -54,9 +54,9 @@ Décrète:
 - c) la Haute Ecole de santé de Fribourg (HEdS-FR);
 - d) la Haute Ecole de travail social de Fribourg (HETS-FR).
 
-<sup>4</sup> Elle est autonome dans les limites de la loi et de la Convention intercantonale sur la Haute Ecole spécialisée de Suisse occidentale (ci-après: Convention HES-SO).
+<sup>4</sup> Elle est autonome dans les limites de la loi et de la Convention intercantonale sur la Haute Ecole spécialisée de Suisse occidentale[^2] (ci-après: Convention HES-SO).
 
-<sup>5</sup> En se fondant sur la convention d'objectifs quadriennale passée entre le comité gouvernemental et la HES-SO, elle réalise les missions HES qui lui sont attribuées, aux termes de la Convention HES-SO, via le mandat de prestations.
+<sup>5</sup> En se fondant sur la convention d'objectifs quadriennale passée entre le comité gouvernemental et la HES-SO, elle réalise les missions HES qui lui sont attribuées, aux termes de la Convention HES-SO[^3] , via le mandat de prestations.
 
 <sup>6</sup> Le Conseil d'Etat peut lui attribuer des tâches supplémentaires. Celles-ci font l'objet d'un contrat et d'un financement additionnel.
 
@@ -64,7 +64,7 @@ Décrète:
 
 ###### Art. 3 Surveillance
 
-<sup>1</sup> La HES-SO//FR est placée sous la haute surveillance du Conseil d'Etat, qui l'exerce par l'intermédiaire de la Direction chargée de la formation de niveau HES[^2] (ci-après: la Direction).
+<sup>1</sup> La HES-SO//FR est placée sous la haute surveillance du Conseil d'Etat, qui l'exerce par l'intermédiaire de la Direction chargée de la formation de niveau HES[^4] (ci-après: la Direction).
 
 <sup>2</sup> Dans la mesure où les missions des écoles de la HES-SO//FR s'inscrivent dans les domaines qui sont de la compétence des autres Directions du Conseil d'Etat, celles-ci sont associées de manière adéquate.
 
@@ -110,7 +110,7 @@ Décrète:
 
 ###### Art. 9 Principes liés aux missions – En général
 
-<sup>1</sup> Dans l'accomplissement de leurs missions, les écoles de la HES-SO//FR reconnaissent et appliquent les principes de fonctionnement ancrés dans la Convention intercantonale sur la HES-SO (liberté académique, équité, égalité, participation) ainsi que les principes généraux décrits aux articles suivants.
+<sup>1</sup> Dans l'accomplissement de leurs missions, les écoles de la HES-SO//FR reconnaissent et appliquent les principes de fonctionnement ancrés dans la Convention intercantonale sur la HES-SO[^5] (liberté académique, équité, égalité, participation) ainsi que les principes généraux décrits aux articles suivants.
 
 ###### Art. 10 Principes liés aux missions – Valeurs
 
@@ -136,7 +136,7 @@ Décrète:
 
 ###### Art. 13 Principes liés aux missions – Gestion par la qualité
 
-<sup>1</sup> Dans le cadre des mesures en matière d'assurance qualité prévues aux termes de la Convention HES-SO, la HES-SO//FR applique un système de gestion par la qualité, mis en œuvre dans chaque école, sous la responsabilité du directeur ou de la directrice.
+<sup>1</sup> Dans le cadre des mesures en matière d'assurance qualité prévues aux termes de la Convention HES-SO[^6], la HES-SO//FR applique un système de gestion par la qualité, mis en œuvre dans chaque école, sous la responsabilité du directeur ou de la directrice.
 
 <sup>2</sup> La direction générale de la HES-SO//FR, en accord avec le comité de direction, assure le développement de ce système et veille à son adéquation par rapport à l'évolution de ses tâches et de son environnement.
 
@@ -162,7 +162,7 @@ Décrète:
 
 ###### Art. 15 Direction
 
-<sup>1</sup> La Direction à laquelle la HES-SO//FR est rattachée administrativement[^3] en favorise le développement.
+<sup>1</sup> La Direction à laquelle la HES-SO//FR est rattachée administrativement[^7] en favorise le développement.
 
 <sup>2</sup> Elle préavise le plan d'intention cantonal et le soumet pour approbation au Conseil d'Etat.
 
@@ -252,7 +252,7 @@ Décrète:
 
 ###### Art. 23 Direction générale – Principes
 
-<sup>1</sup> Au sens de la Convention HES-SO, le directeur général ou la directrice générale est le garant ou la garante de la réalisation du mandat de prestations envers le Rectorat de la HES-SO.
+<sup>1</sup> Au sens de la Convention HES-SO[^8], le directeur général ou la directrice générale est le garant ou la garante de la réalisation du mandat de prestations envers le Rectorat de la HES-SO.
 
 <sup>2</sup> Les responsables des services techniques centraux et le ou la responsable qualité de la HES-SO//FR lui sont directement subordonnés.
 
@@ -266,7 +266,7 @@ Décrète:
 <sup>2</sup> Il ou elle exerce en outre les compétences suivantes:
 
 - a) il ou elle engage les directeurs ou directrices des écoles, sur la proposition d'une commission de nomination ad hoc présidée par le directeur général ou la directrice générale et composée en particulier de personnes représentant le conseil de la HES-SO//FR et le conseil spécialisé de l'école concernée; des personnes représentant la Direction ou d'autres organes de la HES-SO//FR peuvent y être associées;
-- b) il ou elle engage le personnel mentionné à l'article 34 en y associant la HES-SO conformément aux dispositions de la Convention HES-SO;
+- b) il ou elle engage le personnel mentionné à l'article 34 en y associant la HES-SO conformément aux dispositions de la Convention HES-SO[^9];
 - c) il ou elle dirige les services techniques centraux;
 - d) il ou elle contrôle le bon fonctionnement du système de gestion par la qualité;
 - e) il ou elle veille à la mise en œuvre des décisions du comité de direction;
@@ -337,7 +337,7 @@ Décrète:
 
 <sup>4</sup> Chaque école se dote d'un comité de direction dont l'organisation est de son ressort. L'organisation proposée par l'école est approuvée par la direction générale.
 
-<sup>5</sup> Au sens de la Convention HES-SO, chaque école se dote d'un ou plusieurs organes visant à assurer la participation des étudiants et étudiantes et des personnels au sein des écoles de la HES-SO//FR. Ces organes s'organisent eux-mêmes par un règlement interne approuvé par la direction de l'école.
+<sup>5</sup> Au sens de la Convention HES-SO[^10], chaque école se dote d'un ou plusieurs organes visant à assurer la participation des étudiants et étudiantes et des personnels au sein des écoles de la HES-SO//FR. Ces organes s'organisent eux-mêmes par un règlement interne approuvé par la direction de l'école.
 
 ###### Art. 32 Compétences des directions d'école
 
@@ -385,7 +385,7 @@ Décrète:
 
 <sup>3</sup> Les catégories des corps professoral et intermédiaire sont définies par la HES-SO, sur la base de la Convention HES-SO.
 
-<sup>4</sup> Le personnel de la HES-SO//FR est régi par la législation sur le personnel de l'Etat, sous réserve de dispositions particulières de la présente loi et de l'article 48 de la Convention HES-SO.
+<sup>4</sup> Le personnel de la HES-SO//FR est régi par la législation sur le personnel de l'Etat, sous réserve de dispositions particulières de la présente loi et de l'article 48 de la Convention HES-SO[^11].
 
 <sup>5</sup> La HES-SO//FR se dote d'un règlement sur son personnel, approuvé par le Conseil d'Etat.
 
@@ -399,7 +399,7 @@ Décrète:
 
 <sup>1</sup> Le personnel d'enseignement et de recherche accomplit les missions définies dans les articles 4 à 6. Il peut être amené à effectuer d'autres tâches, en lien avec les missions HES ou avec le fonctionnement des écoles.
 
-<sup>2</sup> Les qualifications à l'engagement, les fonctions et les missions du corps professoral et du corps intermédiaire sont définies par la HES-SO sur la base de la Convention HES-SO.
+<sup>2</sup> Les qualifications à l'engagement, les fonctions et les missions du corps professoral et du corps intermédiaire sont définies par la HES-SO sur la base de la Convention HES-SO[^12].
 
 <sup>3</sup> La nature des tâches de certaines catégories de personnel peut entraîner un engagement par contrat de durée déterminée.
 
@@ -427,7 +427,7 @@ Décrète:
 
 ###### Art. 39 Propriété intellectuelle et droit d'usage
 
-<sup>1</sup> La question de la propriété intellectuelle et du droit d'usage est traitée conformément à l'article 15 de la Convention HES-SO.
+<sup>1</sup> La question de la propriété intellectuelle et du droit d'usage est traitée conformément à l'article 15 de la Convention HES-SO[^13].
 
 <sup>2</sup> Les recettes perçues en relation avec les inventions ou innovations entrent dans les ressources de la HES-SO//FR. Elles sont en principe attribuées à l'école concernée.
 
@@ -482,7 +482,7 @@ Décrète:
 
 ###### Art. 47 Taxes et contributions particulières
 
-<sup>1</sup> Le montant de la taxe d'études est arrêté par le comité gouvernemental de la HES-SO, conformément à l'article 19 let. l de la Convention HES-SO.
+<sup>1</sup> Le montant de la taxe d'études est arrêté par le comité gouvernemental de la HES-SO, conformément à l'article 19 let. l de la Convention HES-SO[^14].
 
 <sup>2</sup> Les taxes des offres de formations postgrades et de perfectionnement professionnel sont fixées par les écoles.
 
@@ -494,7 +494,7 @@ Décrète:
 
 <sup>2</sup> Les titres mentionnés à l'alinéa 1 sont protégés.
 
-<sup>3</sup> Quiconque enfreint cette disposition est puni d'une amende, en vertu de la législation spéciale. Les dispositions du code pénal suisse sont réservées.
+<sup>3</sup> Quiconque enfreint cette disposition est puni d'une amende, en vertu de la législation spéciale. Les dispositions du code pénal suisse[^15] sont réservées.
 
 ###### Art. 49 Règlements d'études et d'examens
 
@@ -559,18 +559,22 @@ Décrète:
 
 ###### Art. 56 Fonds de recherche et de développement – Principes
 
-<sup>1</sup> Les écoles de la HES-SO//FR peuvent chacune disposer d'un fonds de recherche et de développement (ci-après: le fonds), dont le capital et les revenus sont affectés au financement des activités de Ra&D.
+<sup>1</sup> Les écoles et la direction générale de la HES-SO//FR peuvent chacune disposer d'un fonds de recherche et de développement (ci-après: le(s) fonds), dont le capital et les revenus sont affectés au financement des activités de Ra&D.
 
 <sup>2</sup> Le cas échéant, les fonds sont alimentés par:
 
-- a) une partie des excédents de recettes éventuelles découlant de l'activité des écoles menée dans les domaines de Ra&D et des prestations à des tiers;
-- b) d'autres contributions, au sens de l'article 53 al. 1 let. c et d de la Convention HES-SO.
+- a) les montants inscrits au budget des écoles ou de la direction générale en charge de la gestion des fonds et par une partie des excédents de recettes éventuelles découlant de l'activité des écoles menée sur l'ensemble de leurs missions;
+- b) d'autres contributions, au sens de l'article 53 al. 1 let. c et d de la Convention HES-SO[^16].
 
-<sup>3</sup> Les fonds servent à couvrir notamment une partie des frais de lancement des projets de Ra&D.
+<sup>2a</sup> Le Conseil d'Etat peut également affecter une partie de l'excédent de financement constaté dans les comptes de l'Etat aux fonds des écoles et/ou de la direction générale.
+
+<sup>3</sup> Les fonds servent à couvrir des frais liés aux activités au sens de l'alinéa 1 du présent article pour autant qu'elles s'inscrivent dans la stratégie cantonale au sens de l'article 53 al. 3 let. b de la Convention HES-SO[^17].
 
 ###### Art. 57 Fonds de recherche et de développement – Gestion et contrôle
 
 <sup>1</sup> Chacun des fonds créés est géré par un comité de gestion formé du directeur ou de la directrice de l'école qui le préside, du responsable financier ou de la responsable financière de la HES-SO//FR, de trois représentants ou représentantes désignés par le comité de direction de l'école et d'une personne représentant le conseil spécialisé de l'école.
+
+<sup>1a</sup> Le comité de gestion du fonds de la direction générale est composé du directeur ou de la directrice générale, des directeurs et/ou directrices des quatre écoles et du responsable financier ou de la responsable financière de la HES-SO//FR.
 
 <sup>2</sup> La gestion des fonds fait l'objet d'un contrôle de l'Inspection des finances.
 
@@ -586,7 +590,7 @@ Décrète:
 
 ###### Art. 59 Principes
 
-<sup>1</sup> Le financement de la HES-SO//FR s'inscrit dans le modèle financier défini dans le cadre de la Convention HES-SO.
+<sup>1</sup> Le financement de la HES-SO//FR s'inscrit dans le modèle financier défini dans le cadre de la Convention HES-SO[^18].
 
 <sup>2</sup> L'Etat assure le financement de la HES-SO//FR par la contribution du canton au système financier de la HES-SO et par l'attribution à la HES-SO//FR d'une enveloppe budgétaire globale.
 
@@ -629,11 +633,11 @@ Décrète:
 
 ###### Art. 63 Comptabilité
 
-<sup>1</sup> Le système comptable de la HES-SO//FR est indépendant de la comptabilité cantonale, conformément à l'article 51 al. 3 de la Convention HES-SO.
+<sup>1</sup> Le système comptable de la HES-SO//FR est indépendant de la comptabilité cantonale, conformément à l'article 51 al. 3 de la Convention HES-SO[^19].
 
 <sup>2</sup> La comptabilité analytique est établie conformément aux directives de la HES-SO et de la Confédération.
 
-<sup>3</sup> La comptabilité financière doit répondre aux exigences des dispositions financières de l'article 51 de la Convention HES-SO, notamment se conformer à:
+<sup>3</sup> La comptabilité financière doit répondre aux exigences des dispositions financières de l'article 51 de la Convention HES-SO[^20], notamment se conformer à:
 
 - a) son système financier et comptable unifié;
 - b) ses procédures communes;
@@ -669,11 +673,11 @@ Décrète:
 
 <sup>2</sup> L'autorité de recours examine avec retenue les décisions relatives à l'évaluation du travail, des aptitudes et du comportement d'une personne.
 
-<sup>3</sup> La décision de l'autorité de recours peut, dans les trente jours, faire l'objet d'un recours à la Commission de recours de la HES-SO, conformément à l'article 35 de la Convention HES-SO.
+<sup>3</sup> La décision de l'autorité de recours peut, dans les trente jours, faire l'objet d'un recours à la Commission de recours de la HES-SO, conformément à l'article 35 de la Convention HES-SO[^21].
 
 ###### Art. 69 Autres décisions
 
-<sup>1</sup> Les autres décisions prises en application de la présente loi, à l'exception de celle qui est mentionnée à l'article 71, sont sujettes à recours conformément au code de procédure et de juridiction administrative.
+<sup>1</sup> Les autres décisions prises en application de la présente loi, à l'exception de celle qui est mentionnée à l'article 71, sont sujettes à recours conformément au code de procédure et de juridiction administrative[^22].
 
 ###### Art. 70 Plainte
 
@@ -683,7 +687,7 @@ Décrète:
 
 <sup>3</sup> Les frais de procédure peuvent être mis à la charge de l'auteur-e d'une plainte téméraire ou abusive.
 
-<sup>4</sup> La décision rendue sur plainte est réputée celle de la HES-SO//FR; elle est sujette à recours conformément au code de procédure et de juridiction administrative.
+<sup>4</sup> La décision rendue sur plainte est réputée celle de la HES-SO//FR; elle est sujette à recours conformément au code de procédure et de juridiction administrative[^23].
 
 ###### Art. 71 Requêtes, plaintes et recours relatifs aux questions de personnel
 
@@ -707,7 +711,7 @@ Décrète:
 
 <sup>1</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
 
-<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^4]
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^24]
 
 2014_049
 
@@ -716,14 +720,44 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 15.05.2014 | Acte | acte de base | 01.01.2015 | 2014_049 |
+| 13.12.2022 | Art. 56 al. 1 | modifié | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 56 al. 2, a) | modifié | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 56 al. 2a | introduit | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 56 al. 3 | modifié | 01.01.2022 | 2022_141 |
+| 13.12.2022 | Art. 57 al. 1a | introduit | 01.01.2022 | 2022_141 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 15.05.2014 | 01.01.2015 | 2014_049 |
+| Art. 56 al. 1 | modifié | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 56 al. 2, a) | modifié | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 56 al. 2a | introduit | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 56 al. 3 | modifié | 13.12.2022 | 01.01.2022 | 2022_141 |
+| Art. 57 al. 1a | introduit | 13.12.2022 | 01.01.2022 | 2022_141 |
 
 [^1]: Acte classé sous 428.21 jusqu'au 31.12.2015.
-[^2]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
-[^3]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
-[^4]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2015 (ACE 08.07.2014).
+[^2]: RSF 432.11.1
+[^3]: RSF 432.11.1
+[^4]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
+[^5]: RSF 432.11.1
+[^6]: RSF 432.11.1
+[^7]: Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
+[^8]: RSF 432.11.1
+[^9]: RSF 432.11.1
+[^10]: RSF 432.11.1
+[^11]: RSF 432.11.1
+[^12]: RSF 432.11.1
+[^13]: RSF 432.11.1
+[^14]: RSF 432.11.1
+[^15]: RS 311.0
+[^16]: RSF 432.11.1
+[^17]: RSF 432.11.1
+[^18]: RSF 432.11.1
+[^19]: RSF 432.11.1
+[^20]: RSF 432.11.1
+[^21]: RSF 432.11.1
+[^22]: RSF 150.1
+[^23]: RSF 150.1
+[^24]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2015 (ACE 08.07.2014).
