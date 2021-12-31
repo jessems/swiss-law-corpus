@@ -3,434 +3,212 @@ jurisdiction: "OW"
 number: "817.11"
 title: "Verordnung über Friedhöfe und Bestattungen"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/68933/de"
+version: "2022-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/817.11/versions/1550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13467"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.11
-Verordnung
-über Friedhöfe und Bestattungen
-vom 24. Oktober 1991 (Stand 1. Februar 2016)
+
+Verordnung<br>über Friedhöfe und Bestattungen
+
+vom 24.10.1991 (Stand 01.01.2022)
+
 Der Kantonsrat des Kantons Obwalden erlässt,
-gestützt auf Artikel 63 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 20151), *
+
+gestützt auf Artikel 63 Absatz 3 des Gesundheitsgesetzes vom 3. Dezember 2015[^1], \*
+
 als Verordnung:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Friedhofreglement
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Friedhofreglement
 
-Die Einwohnergemeinde erlässt ein Reglement über die Bezeichnung
-und die Benützung der Friedhofanlagen.
-2
+<sup>1</sup> Die Einwohnergemeinde erlässt ein Reglement über die Bezeichnung und die Benützung der Friedhofanlagen.
 
-Das Reglement bedarf der Genehmigung des Regierungsrates.
+<sup>2</sup> Das Reglement bedarf der Genehmigung des Regierungsrates.
 
-Art. 2
+###### Art. 2 Kosten
 
-Kosten
+<sup>1</sup> Die Erd- oder Urnenbestattung am letzten Wohnsitz des Verstorbenen ist kostenlos.
 
-1
+<sup>2</sup> Die Kosten für die Einäscherung von Verstorbenen mit letztem Wohnsitz im Kanton trägt die betreffende Einwohnergemeinde.
 
-Die Erd- oder Urnenbestattung am letzten Wohnsitz des Verstorbenen
-ist kostenlos.
-2
+<sup>3</sup> Für die Benützung besonderer Gräber, wie beispielsweise Hallen- oder Familiengräber, sowie für die Bestattung von Verstorbenen, die nicht in der betreffenden Gemeinde Wohnsitz hatten, kann eine Gebühr erhoben werden.
 
-Die Kosten für die Einäscherung von Verstorbenen mit letztem Wohnsitz
-im Kanton trägt die betreffende Einwohnergemeinde.
-3
+###### Art. 3 Verzeichnis der Bestattungen
 
-Für die Benützung besonderer Gräber, wie beispielsweise Hallen- oder
-Familiengräber, sowie für die Bestattung von Verstorbenen, die nicht in
-der betreffenden Gemeinde Wohnsitz hatten, kann eine Gebühr erhoben
-werden.
-Art. 3
-1
+<sup>1</sup> Die Einwohnergemeinde führt über die Bestattungen ein Verzeichnis, das folgende Angaben enthalten muss:
 
-Verzeichnis der Bestattungen
+- a. die Nummer des Grabes;
+- b. die Personalien des Verstorbenen;
+- c. das Datum des Todes und der Bestattung.
 
-Die Einwohnergemeinde führt über die Bestattungen ein Verzeichnis,
-das folgende Angaben enthalten muss:
-a.
-die Nummer des Grabes;
-1)
+###### Art. 4 Gemeinschaftsbestattungen
 
-GDB 810.1
+<sup>1</sup> Bei Gemeinschaftsbestattungen in ausserordentlichen Fällen kann von den Vorschriften dieser Verordnung unter Beachtung der Pietät und der Gesundheitsvorschriften abgewichen werden.
 
-OGS 1991, 83
+# 2. Friedhofanlagen
 
-817.11
-b.
-c.
+###### Art. 5 Friedhöfe
 
-die Personalien des Verstorbenen;
-das Datum des Todes und der Bestattung.
+<sup>1</sup> Die Einwohnergemeinde hat genügend eingefriedete Begräbnisstätten zur Verfügung zu stellen und diese in gepflegtem Zustand zu halten.
 
-Art. 4
+###### Art. 6 Gestaltung
 
-Gemeinschaftsbestattungen
+<sup>1</sup> Die Einwohnergemeinde kann Vorschriften über die Gestaltung der Anlagen und der Gräber erlassen.
 
-1
+###### Art. 7 Privatfriedhöfe
 
-Bei Gemeinschaftsbestattungen in ausserordentlichen Fällen kann von
-den Vorschriften dieser Verordnung unter Beachtung der Pietät und der
-Gesundheitsvorschriften abgewichen werden.
-2. Friedhofanlagen
-Art. 5
+<sup>1</sup> Bestehende Privatfriedhöfe, sofern sie den Vorschriften dieser Verordnung genügen, sowie Kloster- und Kirchengruften dürfen weitergeführt werden.
 
-Friedhöfe
+###### Art. 8 Anforderungen
 
-1
+<sup>1</sup> Der Boden der Friedhöfe soll lehmfrei, trocken, gut durchlüftet und durchlässig sein. Es ist für eine geeignete Entwässerung zu sorgen.
 
-Die Einwohnergemeinde hat genügend eingefriedete Begräbnisstätten
-zur Verfügung zu stellen und diese in gepflegtem Zustand zu halten.
-Art. 6
+###### Art. 9 Neuerstellung und Umbau
 
-Gestaltung
+<sup>1</sup> Die Eröffnung neuer sowie der Umbau oder die Erweiterung bestehender Friedhöfe bedürfen einer Bewilligung des zuständigen Departementes.
 
-1
+<sup>2</sup> Das zuständige Departement kann Fachstellen für die Begutachtung beiziehen. Die daraus entstehenden Kosten gehen zu Lasten des Gesuchstellers.
 
-Die Einwohnergemeinde kann Vorschriften über die Gestaltung der Anlagen und der Gräber erlassen.
-Art. 7
+###### Art. 10 Aufhebung
 
-Privatfriedhöfe
+<sup>1</sup> Vor Ablauf der Grabesruhe dürfen keine Gräber und keine Friedhöfe aufgehoben werden.
 
-1
+<sup>2</sup> Aus wichtigen Gründen kann das zuständige Departement Ausnahmen bewilligen.
 
-Bestehende Privatfriedhöfe, sofern sie den Vorschriften dieser Verordnung genügen, sowie Kloster- und Kirchengruften dürfen weitergeführt
-werden.
-Art. 8
+# 3. Bestattungen
 
-Anforderungen
+###### Art. 11 Eintrag in das Todesregister
 
-1
+<sup>1</sup> Eine Bestattung oder Einäscherung darf erst vorgenommen werden, wenn der Ausweis über die erfolgte Eintragung des Todes oder des Leichenfundes in das Todesregister nach den Vorschriften der Zivilstandsverordnung[^2] vorliegt.
 
-Der Boden der Friedhöfe soll lehmfrei, trocken, gut durchlüftet und
-durchlässig sein. Es ist für eine geeignete Entwässerung zu sorgen.
-Art. 9
+<sup>2</sup> Der Einwohnergemeindepräsident kann in Ausnahmefällen die Bestattung, die Einäscherung oder die Ausstellung eines Leichenpasses vor der Eintragung des Todes bewilligen.
 
-Neuerstellung und Umbau
+###### Art. 12 \* Ausserordentliche Todesfälle
 
-1
+<sup>1</sup> … \*
 
-Die Eröffnung neuer sowie der Umbau oder die Erweiterung bestehender Friedhöfe bedürfen einer Bewilligung des zuständigen Departementes.
-2
+<sup>2</sup> Bei ausserordentlichen Todesfällen darf die Bestattung erst nach Zustimmung der Staatsanwaltschaft erfolgen.
 
-Das zuständige Departement kann Fachstellen für die Begutachtung
-beiziehen. Die daraus entstehenden Kosten gehen zu Lasten des Gesuchstellers.
-2
+###### Art. 13 Wartefrist
 
-817.11
-Art. 10
+<sup>1</sup> Leichen sollen frühestens 48 Stunden, spätestens aber 120 Stunden, nach Eintritt des Todes bestattet oder kremiert werden.
 
-Aufhebung
+<sup>2</sup> Vorbehalten bleiben Anordnungen der Staatsanwaltschaft oder des Kantonsarztes, insbesondere bei Gefahr übertragbarer Krankheiten. \*
 
-1
+###### Art. 14 Erdbestattung und Einäscherung
 
-Vor Ablauf der Grabesruhe dürfen keine Gräber und keine Friedhöfe aufgehoben werden.
-2
+<sup>1</sup> Die Wahl zwischen Erd- oder Urnenbestattung steht dem Verstorbenen oder den Angehörigen zu.
 
-Aus wichtigen Gründen kann das zuständige Departement Ausnahmen
-bewilligen.
-3. Bestattungen
-Art. 11
+<sup>2</sup> Besteht kein ausdrücklicher Wille oder ist es aus gesundheitspolizeilichen Gründen notwendig, so wird der Leichnam eingeäschert.
 
-Eintrag in das Todesregister
+<sup>3</sup> Die Einäscherung hat in einem Krematorium zu erfolgen, welches über die notwendigen Bewilligungen verfügt. \*
 
-1
+###### Art. 15 Gräber
 
-Eine Bestattung oder Einäscherung darf erst vorgenommen werden,
-wenn der Ausweis über die erfolgte Eintragung des Todes oder des Leichenfundes in das Todesregister nach den Vorschriften der Zivilstandsverordnung2) vorliegt.
-2
+<sup>1</sup> Für jeden Sarg und jede Urne ist in der Regel ein eigenes Grab herzurichten.
 
-Der Einwohnergemeindepräsident kann in Ausnahmefällen die Bestattung, die Einäscherung oder die Ausstellung eines Leichenpasses vor der
-Eintragung des Todes bewilligen.
-Art. 12 *
+<sup>2</sup> Die Einwohnergemeinde kann ein Gemeinschaftsgrab bereitstellen.
 
-Ausserordentliche Todesfälle
+<sup>3</sup> Vorbehalten bleiben Gemeinschaftsbestattungen in ausserordentlichen Fällen.
 
-1
+<sup>4</sup> Die Einwohnergemeinde kann die Bestattung in Familiengräbern und die Beisetzung von Urnen in bestehenden Urnen- oder Erdgräbern erlauben.
 
-Ist der Tod gewaltsam durch Verbrechen, Selbsttötung, Unglücksfall oder
-ohne sichtbare Ursache eingetreten, so meldet der Arzt den Fall der
-Staatsanwaltschaft oder der Polizei.
-2
+###### Art. 16 \* …
 
-Bei ausserordentlichen Todesfällen darf die Bestattung erst nach Zustimmung der Staatsanwaltschaft erfolgen.
-Art. 13
+###### Art. 17 Beschaffenheit der verwendeten Materialien
 
-Wartefrist
+<sup>1</sup> Für Erdbestattungen sind Särge aus rasch und vollständig verrottenden Weichholzarten zu verwenden. Der Sargschmuck muss aus Material sein, das sich im Boden abbaut. Der Leichnam ist mit Stoffen einzukleiden, die sich im Boden zersetzen.
 
-1
+<sup>2</sup> Für Urnenbestattungen dürfen nur Urnen verwendet werden aus gebrannter Erde oder solche, die sich im Boden abbauen.
 
-Leichen sollen frühestens 48 Stunden, spätestens aber 120 Stunden,
-nach Eintritt des Todes bestattet oder kremiert werden.
-2
+###### Art. 18 Grösse der Gräber
 
-Vorbehalten bleiben Anordnungen der Staatsanwaltschaft oder des Kantonsarztes, insbesondere bei Gefahr übertragbarer Krankheiten. *
-Art. 14
+<sup>1</sup> Die Masse der Gräber betragen wenigstens:
 
-Erdbestattung und Einäscherung
+- a. Länge und Breite:
+  -  210 cm x 80 cm für Erwachsene,
+  -  100 cm x 50 cm für Kinder unter sechs Jahren,
+  -  80 cm x 60 cm für Urnengräber,
+  -  60 cm x 40 cm für Urnennischen;
+- b. Tiefe bei Erdbestattungen 120 cm;
+- c. Tiefe bei Urnenbestattung 60 cm;
+- d. Tiefe bei Doppelgräbern 220 cm. Dabei muss der untere Sarg mit mindestens 50 cm Erde überdeckt werden.
 
-1
+###### Art. 19 Grabesruhe
 
-Die Wahl zwischen Erd- oder Urnenbestattung steht dem Verstorbenen
-oder den Angehörigen zu.
-2)
+<sup>1</sup> Die Grabesruhe beträgt bei Erdbestattung von Erwachsenen wenigstens 20 Jahre, von Kindern bis zehn Jahren wenigstens 15 Jahre, bei Urnenbestattungen wenigstens zehn Jahre.
 
-SR 211.112.1
-3
+<sup>2</sup> Wird ein Grab neu belegt, so sind allfällige Überreste früher bestatteter Leichen oder die Leichenasche in schicklicher Weise im gleichen Grab tiefer einzugraben oder an anderer Stelle im Friedhof zu beerdigen.
 
-817.11
-2
+###### Art. 20 Exhumierung
 
-Besteht kein ausdrücklicher Wille oder ist es aus gesundheitspolizeilichen Gründen notwendig, so wird der Leichnam eingeäschert.
-3
+<sup>1</sup> Die Exhumierung ist nur mit Bewilligung des zuständigen Departementes gestattet. Richterliche Anordnungen bleiben vorbehalten.
 
-Die Einäscherung hat in einem Krematorium zu erfolgen, welches über
-die notwendigen Bewilligungen verfügt. *
-Art. 15
+# 4. Schlussbestimmungen
 
-Gräber
+###### Art. 21 Aufhebung bisherigen Rechts
 
-1
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die ihr widersprechenden Bestimmungen aufgehoben, insbesondere:
 
-Für jeden Sarg und jede Urne ist in der Regel ein eigenes Grab herzurichten.
-2
+- a. die Verordnung über das Friedhof- und Begräbniswesen und die Leichenschau vom 6. August 1934[^3];
+- b. der Regierungsratsbeschluss über die Benutzung von Hallengräbern vom 21. Januar 1948[^4].
 
-Die Einwohnergemeinde kann ein Gemeinschaftsgrab bereitstellen.
+###### Art. 22 Übergangsbestimmungen
 
-3
+<sup>1</sup> Bestehende Friedhofanlagen oder Gräberfelder sind vor einer Neubelegung den Vorschriften dieser Verordnung entsprechend herzurichten.
 
-Vorbehalten bleiben Gemeinschaftsbestattungen in ausserordentlichen
-Fällen.
-4
+<sup>2</sup> Friedhofreglemente, die in Widerspruch zu dieser Verordnung stehen, sind durch die zuständigen Organe innert zwei Jahren anzupassen.
 
-Die Einwohnergemeinde kann die Bestattung in Familiengräbern und die
-Beisetzung von Urnen in bestehenden Urnen- oder Erdgräbern erlauben.
-Art. 16 *
+###### Art. 23 Vollzug
 
-…
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-Art. 17
+###### Art. 24 Inkrafttreten
 
-Beschaffenheit der verwendeten Materialien
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^5]
 
-1
+**Informationen zum Erlass**
 
-Für Erdbestattungen sind Särge aus rasch und vollständig verrottenden
-Weichholzarten zu verwenden. Der Sargschmuck muss aus Material sein,
-das sich im Boden abbaut. Der Leichnam ist mit Stoffen einzukleiden, die
-sich im Boden zersetzen.
-2
-
-Für Urnenbestattungen dürfen nur Urnen verwendet werden aus gebrannter Erde oder solche, die sich im Boden abbauen.
-Art. 18
-1
-
-Grösse der Gräber
-
-Die Masse der Gräber betragen wenigstens:
-a.
-Länge und Breite:
-1.
-210 cm x 80 cm für Erwachsene,
-2.
-100 cm x 50 cm für Kinder unter sechs Jahren,
-3.
-80 cm x 60 cm für Urnengräber,
-4.
-60 cm x 40 cm für Urnennischen;
-b.
-Tiefe bei Erdbestattungen 120 cm;
-c.
-Tiefe bei Urnenbestattung 60 cm;
-
-4
-
-817.11
-d.
-
-Tiefe bei Doppelgräbern 220 cm. Dabei muss der untere Sarg mit
-mindestens 50 cm Erde überdeckt werden.
-
-Art. 19
-
-Grabesruhe
-
-1
-
-Die Grabesruhe beträgt bei Erdbestattung von Erwachsenen wenigstens
-20 Jahre, von Kindern bis zehn Jahren wenigstens 15 Jahre, bei Urnenbestattungen wenigstens zehn Jahre.
-2
-
-Wird ein Grab neu belegt, so sind allfällige Überreste früher bestatteter
-Leichen oder die Leichenasche in schicklicher Weise im gleichen Grab
-tiefer einzugraben oder an anderer Stelle im Friedhof zu beerdigen.
-Art. 20
-
-Exhumierung
-
-1
-
-Die Exhumierung ist nur mit Bewilligung des zuständigen Departementes gestattet. Richterliche Anordnungen bleiben vorbehalten.
-4. Schlussbestimmungen
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-1
-
-Mit dem Inkrafttreten dieser Verordnung werden die ihr widersprechenden Bestimmungen aufgehoben, insbesondere:
-a.
-die Verordnung über das Friedhof- und Begräbniswesen und die Leichenschau vom 6. August 19343);
-b.
-der Regierungsratsbeschluss über die Benutzung von Hallengräbern
-vom 21. Januar 19484).
-Art. 22
-
-Übergangsbestimmungen
-
-1
-
-Bestehende Friedhofanlagen oder Gräberfelder sind vor einer Neubelegung den Vorschriften dieser Verordnung entsprechend herzurichten.
-2
-
-Friedhofreglemente, die in Widerspruch zu dieser Verordnung stehen,
-sind durch die zuständigen Organe innert zwei Jahren anzupassen.
-Art. 23
-1
-
-3)
-4)
-
-Vollzug
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-OGS 1943, 23, OGS 1971, 130
-OGS 1950, 68
-5
-
-817.11
-Art. 24
-1
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 5)
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1991, 83
+
 geändert durch
+
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33),
-- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft
-seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03)
-
-5)
-
-6
-
-Vom Regierungsrat auf 1. Januar 1992 in Kraft gesetzt
-
-817.11
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-24.10.1991
-21.05.2010
-21.05.2010
-03.12.2015
-03.12.2015
-03.12.2015
-
-01.01.1992
-01.01.2011
-01.01.2011
-01.02.2016
-01.02.2016
-01.02.2016
-
-Erlass
-Art. 12
-Art. 13 Abs. 2
-Ingress
-Art. 14 Abs. 3
-Art. 16
-
-Erstfassung
-totalrevidiert
-geändert
-geändert
-eingefügt
-aufgehoben
+- Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Antrag des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
 
 OGS 1991, 83
-OGS 2010, 33
-OGS 2010, 33
-OGS 2015, 64
-OGS 2015, 64
-OGS 2015, 64
 
-7
+# Änderungstabelle - Nach Beschluss
 
-817.11
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.10.1991 | 01.01.1992 | Erlass | Erstfassung | OGS 1991, 83 |
+| 21.05.2010 | 01.01.2011 | Art. 12 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 13 Abs. 2 | geändert | OGS 2010, 33 |
+| 03.12.2015 | 01.02.2016 | Ingress | geändert | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 14 Abs. 3 | eingefügt | OGS 2015, 64 |
+| 03.12.2015 | 01.02.2016 | Art. 16 | aufgehoben | OGS 2015, 64 |
+| 25.06.2021 | 01.01.2022 | Art. 12 Abs. 1 | aufgehoben | OGS 2021, 23 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.10.1991 | 01.01.1992 | Erstfassung | OGS 1991, 83 |
+| Ingress | 03.12.2015 | 01.02.2016 | geändert | OGS 2015, 64 |
+| Art. 12 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 12 Abs. 1 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
+| Art. 13 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 14 Abs. 3 | 03.12.2015 | 01.02.2016 | eingefügt | OGS 2015, 64 |
+| Art. 16 | 03.12.2015 | 01.02.2016 | aufgehoben | OGS 2015, 64 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Ingress
-Art. 12
-Art. 13 Abs. 2
-Art. 14 Abs. 3
-Art. 16
-
-24.10.1991
-03.12.2015
-21.05.2010
-21.05.2010
-03.12.2015
-03.12.2015
-
-01.01.1992
-01.02.2016
-01.01.2011
-01.01.2011
-01.02.2016
-01.02.2016
-
-Erstfassung
-geändert
-totalrevidiert
-geändert
-eingefügt
-aufgehoben
-
-OGS 1991, 83
-OGS 2015, 64
-OGS 2010, 33
-OGS 2010, 33
-OGS 2015, 64
-OGS 2015, 64
-
-8
+[^1]: GDB 810.1
+[^2]: SR 211.112.1
+[^3]: OGS 1943, 23, OGS 1971, 130
+[^4]: OGS 1950, 68
+[^5]: Vom Regierungsrat auf 1. Januar 1992 in Kraft gesetzt
