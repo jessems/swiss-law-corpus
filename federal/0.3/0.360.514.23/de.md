@@ -4,8 +4,8 @@ sr: "0.360.514.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/80"
 title: "Vereinbarung vom 3. Dezember 2008 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die polizeiliche Zusammenarbeit im Grenzraum (mit Anhang)"
 lang: "de"
-version: "2011-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/80/20111219/de/xml/fedlex-data-admin-ch-eli-cc-2012-80-20111219-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/80/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-80-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Vorläufig angewendet ab 12. Dezember 2008[^1]
 
 In Kraft getreten am 19. Dezember 2011[^2]
 
-(Stand am 19. Dezember 2011)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein,
 
@@ -33,7 +33,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 1 Zweck und Gegenstand
 
-Diese Vereinbarung regelt die Zusammenarbeit zwischen der Eidgenössischen Zollverwaltung (EZV), der liechtensteinischen Landespolizei und dem liechtensteinischen Ausländer- und Passamt (APA). Sie legt insbesondere den polizeilichen Auftrag der EZV auf dem Staatsgebiet Liechtensteins und die an diese übertragenen Polizeibefugnisse näher fest.
+Diese Vereinbarung regelt die Zusammenarbeit zwischen der Eidgenössischen Zollverwaltung (EZV)[^4], der liechtensteinischen Landespolizei und dem liechtensteinischen Ausländer- und Passamt (APA). Sie legt insbesondere den polizeilichen Auftrag der EZV auf dem Staatsgebiet Liechtensteins und die an diese übertragenen Polizeibefugnisse näher fest.
 
 ###### Art. 2 Ausübung polizeilicher Befugnisse
 
@@ -136,7 +136,7 @@ Ausländergesetzgebung
 
 Strassenverkehrsrecht auf den Zollamtsplätzen
 
-- 1. ausgewählte SVG[^4]-Widerhandlungen nach Ordnungsbussengesetz[^5]
+- 1. ausgewählte SVG[^5]-Widerhandlungen nach Ordnungsbussengesetz[^6]
 - 2. Beanstandungsrapporte
 - 3. Radarwarngeräte
 
@@ -175,5 +175,6 @@ Barmittelkontrollen
 [^1]: AS 2009 977
 [^2]: Mit dem Rahmenvertrag, aufgrund der Notifikation Liechtensteins vom 13. Dez. 2011 und der schweizerischen Notifikation vom 23. Nov. 2009, sowie des Inkrafttretens des Schengen-Besitzstands für beide Vertragsparteien (für Liechtenstein am 19. Dez. 2011).
 [^3]: SR 0.360.514.2
-[^4]: Strassenverkehrsgesetz vom 19. Dezember 1958 (SR 741.01).
-[^5]: Ordnungsbussengesetz vom 24. Juni 1970 (SR 741.03).
+[^4]: Seit 1. Jan.2022: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^5]: Strassenverkehrsgesetz vom 19. Dezember 1958 (SR 741.01).
+[^6]: Ordnungsbussengesetz vom 24. Juni 1970 (SR 741.03).

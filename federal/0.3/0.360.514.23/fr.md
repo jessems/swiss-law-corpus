@@ -4,8 +4,8 @@ sr: "0.360.514.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/80"
 title: "Accord du 3 décembre 2008 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein sur la coopération policière dans la zone frontalière (avec annexe)"
 lang: "fr"
-version: "2011-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/80/20111219/fr/xml/fedlex-data-admin-ch-eli-cc-2012-80-20111219-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/80/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-80-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 RO **2012** 521
 
-Traduction*[^1]*
+Traduction[^1]
 
 Accord<br>entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein sur la coopération policière dans la zone frontalière
 
@@ -23,7 +23,7 @@ Appliqué provisoirement dès le 12 décembre 2008[^2]
 
 Entré en vigueur le 19 décembre 2011[^3]
 
-(Etat le 19 décembre 2011)
+(État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse<br>et <br>le Gouvernement de la Principauté de Liechtenstein,
 
@@ -33,7 +33,7 @@ sont convenus des dispositions suivantes:
 
 ###### Art. 1 But et objet
 
-Le présent accord règle la coopération entre l’Administration fédérale des douanes (AFD), la police nationale de la Principauté du Liechtenstein (ci-après dénommée «police liechtensteinoise») et l’Office liechtensteinois des étrangers et des passeports (APA). Il précise notamment la mission de police de l’AFD sur le territoire liechtensteinois ainsi que les compétences de police qui lui sont déléguées.
+Le présent accord règle la coopération entre l’Administration fédérale des douanes (AFD)[^5], la police nationale de la Principauté du Liechtenstein (ci-après dénommée «police liechtensteinoise») et l’Office liechtensteinois des étrangers et des passeports (APA). Il précise notamment la mission de police de l’AFD sur le territoire liechtensteinois ainsi que les compétences de police qui lui sont déléguées.
 
 ###### Art. 2 Exercice des compétences de police
 
@@ -128,7 +128,7 @@ Législation sur les étrangers
 - 3. Séjour illégal
 - 4. Frontalier: exercice d’une activité lucrative salariée non autorisée sans être titulaire d’une autorisation frontalière
 - 5. Prestataire de services de l’UE/AELE: travailleur indépendant
-- 6. Travailleur détaché provenant d’un Etat UE/AELE
+- 6. Travailleur détaché provenant d’un État UE/AELE
 - 7. Réadmission du titulaire d’un livret pour étranger N, F ou S
 - 8. Remise/réadmission de personnes
 - 9. Renvoi sans décision formelle
@@ -136,7 +136,7 @@ Législation sur les étrangers
 
 Droit de la circulation routière aux emplacements douaniers
 
-- 1. Sélection d’infractions à la LCR[^5] au sens de la loi sur les amendes d’ordre[^6]
+- 1. Sélection d’infractions à la LCR[^6] au sens de la loi sur les amendes d’ordre[^7]
 - 2. Constats
 - 3. Détecteurs de radar
 
@@ -162,7 +162,7 @@ Législation sur les étrangers
 - 3. Séjour illégal
 - 4. Frontalier: exercice d’une activité lucrative salariée non autorisée sans être titulaire d’une autorisation frontalière
 - 5. Prestataire de services de l’UE/AELE: travailleur indépendant
-- 6. Travailleur détaché provenant d’un Etat UE/AELE
+- 6. Travailleur détaché provenant d’un État UE/AELE
 - 7. Réadmission du titulaire d’un livret pour étranger N, F ou S
 - 8. Remise/réadmission de personnes
 - 9. Renvoi sans décision formelle
@@ -176,5 +176,6 @@ Contrôle des liquidités
 [^2]: RO 2009 977
 [^3]: Avec l’Ac.-cadre, sur la base de la notification du Liechtenstein du 13 déc. 2011 ainsi que de la notification suisse du 23 nov. 2009 et puisque l’acquis de Schengen a été mis en application par les deux Parties contractantes (le 19 déc. 2011 pour le Liechtenstein).
 [^4]: RS 0.360.514.2
-[^5]: Loi fédérale du 19 déc. 1958 sur la circulation routière (RS 741.01).
-[^6]: Loi du 24 juin 1970 sur les amendes d’ordre (RS 741.03).
+[^5]: Depuis le 1er janv. 2022: Office fédéral de la douane et de la sécurité des frontières (OFDF) (voir RO 2021 589).
+[^6]: LF du 19 déc. 1958 sur la circulation routière (RS 741.01).
+[^7]: L du 24 juin 1970 sur les amendes d’ordre (RS 741.03).
