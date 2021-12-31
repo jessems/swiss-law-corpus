@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/611-111.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/611-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -331,7 +331,7 @@ Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher
 
 Die Ausgabenbewilligung erfolgt
 
-- a. bei neuen einmaligen Ausgaben für einen bestimmten Zweck über 3 Millionen Franken und für neue wiederkehrende Ausgaben über 300 000 Franken durch Verpflichtungskredit des Kantonsrates,
+- a. [^9] bei neuen einmaligen Ausgaben für einen bestimmten Zweck über 4 Millionen Franken und für neue wiederkehrende Ausgaben über 400 000 Franken durch Verpflichtungskredit des Kantonsrates,
 - b. in den übrigen Bereichen durch Beschluss des Regierungsrates.
 
 ###### § 37[^3] Neue und gebundene Ausgaben
@@ -342,8 +342,8 @@ Die Ausgabenbewilligung erfolgt
 
 - a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwingend erforderlich ist und namentlich der Beschaffung und Erneuerung der für die Verwaltungstätigkeit erforderlichen personellen und sachlichen Mittel dient,
 - b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
-- c. [^9] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
-- d. [^10] sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 3 Millionen Franken betrifft.
+- c. [^10] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
+- d. [^9] sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 4 Millionen Franken betrifft.
 
 ###### § 38[^3] Verpflichtungskredit – a. Zweck
 
@@ -599,8 +599,8 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^6]: Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 [^7]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 [^8]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
-[^9]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-[^10]: Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
+[^9]: Fassung gemäss G vom 17. August 2020 (OS 76, 373; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
+[^10]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
 [^11]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
 [^12]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
 [^13]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
@@ -618,3 +618,4 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^25]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
 [^26]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
 [^27]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
+[^28]: Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
