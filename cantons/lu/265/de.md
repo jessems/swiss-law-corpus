@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/184859/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/237024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Verordnung
 über die Kosten in Zivil-, Straf- und
 verwaltungsgerichtlichen Verfahren
 (Justiz-Kostenverordnung, JusKV)
-vom 26. März 2013 (Stand 1. Juli 2017)
+vom 26. März 2013 (Stand 1. Januar 2022)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf § 94 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai
-20101, § 194 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 2
+20101, § 194 Absatz 2 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19722
 und § 13 Absatz 3 des Gebührengesetzes vom 14. September 19933,
 beschliesst:
 
@@ -61,8 +61,7 @@ In besonders einfachen Fällen, bei vorzeitigem Dahinfallen des Verfahrens oder 
 
 Bei Entscheiden, die nach Artikel 239 Absatz 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 20084 (ZPO) und Artikel 82 Absatz 1 der Schweizerischen
 Strafprozessordnung vom 5. Oktober 20075 (StPO) ohne schriftliche Begründung eröffnet werden, kann die ordentliche Gebühr um höchstens die Hälfte herabgesetzt werden.
-Bei Entscheiden, die nach § 111 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege
-vom 3. Juli 19726 (VRG) ohne schriftliche Begründung eröffnet werden, kann auf die
+Bei Entscheiden, die nach § 111 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19726 (VRG) ohne schriftliche Begründung eröffnet werden, kann auf die
 Erhebung von Gebühren ganz oder teilweise verzichtet werden.
 
 § 2
@@ -118,7 +117,8 @@ Verrechnungsforderungen werden mit der Klageforderung zusammengerechnet, soweit
 sie beurteilt werden.
 3
 
-Im Rechtsmittelverfahren gilt in Streitsachen mit Vermögensinteresse der in zweiter Instanz noch streitige Betrag als Streitwert.
+Im Rechtsmittelverfahren gilt in Streitsachen mit Vermögensinteresse der in zweiter
+Instanz noch streitige Betrag als Streitwert.
 
 § 4
 
@@ -281,7 +281,8 @@ In erstinstanzlichen Verfahren beträgt die Gebühr 300 bis 4000 Franken.
 
 2
 
-In Verfahren vor der Schätzungskommission gemäss Enteignungsgesetz beträgt die Gebühr 300 bis 20 000 Franken. *
+In Verfahren vor der Schätzungskommission gemäss Enteignungsgesetz beträgt die
+Gebühr 300 bis 20 000 Franken. *
 
 § 14
 
@@ -432,8 +433,9 @@ der tatsächliche Erwerbsausfall entschädigt werden. Ausserordentlich hoher Erw
 4
 
 Zeuginnen und Zeugen werden für Reisen die Fahrtkosten öffentlicher Verkehrsmittel
-ersetzt. Wenn kein öffentliches Verkehrsmittel zur Verfügung steht oder dessen Verwendung nicht zumutbar oder nicht zweckmässig ist, werden bei Verwendung eines eigenen
-Motorfahrzeugs eine Kilometerentschädigung nach dem Ansatz für die Mitglieder staatlicher Kommissionen, in den übrigen Fällen die tatsächlichen Transportkosten ersetzt.
+ersetzt. Wenn kein öffentliches Verkehrsmittel zur Verfügung steht oder dessen Verwendung nicht zumutbar oder nicht zweckmässig ist, werden bei Verwendung eines
+eigenen Motorfahrzeugs eine Kilometerentschädigung nach dem Ansatz für die Mitglieder staatlicher Kommissionen, in den übrigen Fällen die tatsächlichen Transportkosten
+ersetzt.
 5
 
 Für Auskunftspersonen gelten diese Bestimmungen sinngemäss. *
@@ -479,8 +481,8 @@ werden die Auslagen ersetzt.
 § 27
 
 Vertreter oder Vertreterin des Kindes
-Die Entschädigung für den Vertreter oder die Vertreterin des Kindes nach Artikel 299 f.
-ZPO beträgt 100 bis 3000 Franken.
+Die Entschädigung für den Vertreter oder die Vertreterin des Kindes nach Artikel
+299 f. ZPO beträgt 100 bis 3000 Franken.
 1
 
 § 28
@@ -573,7 +575,8 @@ Ersetzt werden die für die Prozessführung notwendigen Auslagen.
 
 2
 
-Die Auslagen sind nach ihrer Art getrennt auszuweisen, soweit sie 100 Franken übersteigen. Fehlt eine ausreichende, nachvollziehbare Aufstellung, kann ein pauschaler Auslagenersatz nach Ermessen des Gerichts zugesprochen werden.
+Die Auslagen sind nach ihrer Art getrennt auszuweisen, soweit sie 100 Franken übersteigen. Fehlt eine ausreichende, nachvollziehbare Aufstellung, kann ein pauschaler
+Auslagenersatz nach Ermessen des Gerichts zugesprochen werden.
 3
 
 Für Fahrtkosten gilt § 23 Absatz 4.
@@ -584,16 +587,14 @@ Nr. 265
 
 4
 
-Fotokopien werden mit 30 Rappen pro Stück vergütet. Das Kopieren der eigenen Akten
-(Rechtsschriften, Korrespondenzen u.Ä.) wird nicht entschädigt; bei berufsmässigen
+Fotokopien werden mit 30 Rappen pro Stück vergütet. Das Kopieren der eigenen Akten (Rechtsschriften, Korrespondenzen u.Ä.) wird nicht entschädigt; bei berufsmässigen
 Vertreterinnen und Vertretern zählt dies zu den Kanzleiarbeiten im Sinn von § 30 Absatz 1.
 
 2 Verwaltungskosten
 § 34
 
 Grundsatz
-Das Kantonsgericht und die ihm unterstellten Gerichte und Dienststellen stellen für
-ihre Amtshandlungen sowie für die Inanspruchnahme ihrer Einrichtungen Gebühren und
+Das Kantonsgericht und die ihm unterstellten Gerichte und Dienststellen stellen für ihre Amtshandlungen sowie für die Inanspruchnahme ihrer Einrichtungen Gebühren und
 Auslagen in Rechnung.
 1
 
@@ -621,12 +622,18 @@ Es werden folgende Gebühren verrechnet:
 a.
 nachträgliche Akteneinsicht
 Fr. 20.– bis Fr. 100.–
-b.
-Abgabe eines anonymisierten Urteils/Entscheids
+b. * Abgabe eines anonymisierten Urteils/Entscheids
+1. * Seite 1–5
 Fr. 5.– pro Seite
-c.
-Abgabe eines nicht anonymisierten Urteils/Entscheids
+2. * Seite 6–50
 Fr. 1.– pro Seite
+3. * ab Seite 51
+Fr. 0.50 pro Seite
+c. * Abgabe eines nicht anonymisierten Urteils/Entscheids
+1. * Seite 1–50
+Fr. 1.– pro Seite
+2. * ab Seite 51
+Fr. 0.50 pro Seite
 d.
 Rechtskrafts- bzw. Vollstreckbarkeitsbescheinigungen (mehr als 3 Monate nach
 Zustellung Urteil/Entscheid)
@@ -648,13 +655,15 @@ effektive Kosten
 g.
 andere Dienstleistungen
 Fr. 20.– bis Fr. 500.–
-2
-Die Gebühr kann bis zu 50 Prozent erhöht werden, wenn die Dienstleistung auf Ersuchen hin dringlich verrichtet wird.
 1
 
 Nr. 265
 
 11
+
+2
+
+Die Gebühr kann bis zu 50 Prozent erhöht werden, wenn die Dienstleistung auf Ersuchen hin dringlich verrichtet wird.
 
 § 37
 1
@@ -717,6 +726,13 @@ Erlass
 § 23
 § 23 Abs. 5
 § 32 Abs. 4
+§ 36 Abs. 1, b.
+§ 36 Abs. 1, b., 1.
+§ 36 Abs. 1, b., 2.
+§ 36 Abs. 1, b., 3.
+§ 36 Abs. 1, c.
+§ 36 Abs. 1, c., 1.
+§ 36 Abs. 1, c., 2.
 
 Beschlussdatum
 26.03.2013
@@ -727,6 +743,13 @@ Beschlussdatum
 12.06.2017
 12.06.2017
 12.06.2017
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 Inkrafttreten
 01.06.2013
@@ -737,6 +760,13 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
@@ -745,6 +775,13 @@ geändert
 geändert
 geändert
 Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -757,6 +794,13 @@ G 2017-069
 G 2017-069
 G 2017-069
 G 2017-069
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
 
 Nr. 265
 
@@ -772,6 +816,13 @@ Beschlussdatum
 12.06.2017
 12.06.2017
 12.06.2017
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 Inkrafttreten
 01.06.2013
@@ -782,6 +833,13 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -792,6 +850,13 @@ Erlass
 § 23
 § 23 Abs. 5
 § 32 Abs. 4
+§ 36 Abs. 1, b.
+§ 36 Abs. 1, b., 1.
+§ 36 Abs. 1, b., 2.
+§ 36 Abs. 1, b., 3.
+§ 36 Abs. 1, c.
+§ 36 Abs. 1, c., 1.
+§ 36 Abs. 1, c., 2.
 
 Änderung
 Erstfassung
@@ -800,6 +865,13 @@ geändert
 geändert
 geändert
 Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -812,3 +884,10 @@ G 2017-069
 G 2017-069
 G 2017-069
 G 2017-069
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
+G 2021-081
