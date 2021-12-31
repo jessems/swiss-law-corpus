@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821"
 title: "Verordnung vom 26. April 1993 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsverordnung, URV)"
 short: "URV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20180101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1821_1821_1821/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1821_1821_1821-20220101-de-xml-10.xml"
 format: "akn"
 ---
 
 231.11
 
-Verordnung<br>über das Urheberrecht und verwandte<br>Schutzrechte
+Verordnung<br>über das Urheberrecht und verwandte <br>Schutzrechte
 
 (Urheberrechtsverordnung, URV)
 
-vom 26. April 1993 (Stand am 1. Januar 2018)
+vom 26. April 1993 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -140,7 +140,7 @@ Die beteiligten Parteien haben das Recht auf mündliche Anhörung.
 
 <sup>4</sup> Im Entscheid werden die Mitglieder der Spruchkammer sowie der juristische Sekretär oder die juristische Sekretärin mit Namen genannt; der juristische Sekretär oder die juristische Sekretärin unterzeichnet den Entscheid neben dem Präsidenten oder der Präsidentin.
 
-## 3. Abschnitt[^16]: Gebühren
+## 3. Abschnitt:[^16] Gebühren
 
 ###### Art. 16a Gebühren und Auslagen
 
@@ -171,7 +171,7 @@ Die Gebühren und Auslagen werden mit der Zustellung des schriftlich begründete
 
 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^18].
 
-# 1a. Kapitel[^19]: Beobachtungsstelle für technische Massnahmen
+# 1a. Kapitel:[^19] Beobachtungsstelle für technische Massnahmen
 
 ###### Art. 16e Organisation
 
@@ -218,63 +218,63 @@ Der nach Artikel 12 Absatz 2 URG zulässige Gebrauch eines Computerprogramms umf
 
 ###### Art. 17a[^23]
 
-# 3. Kapitel: Hilfeleistung der Zollverwaltung
+# 3. Kapitel: Hilfeleistung des Bundesamts für Zoll und Grenzsicherheit[^24]
 
-###### Art. 18[^24] Bereich
+###### Art. 18[^25] Bereich
 
-Die Hilfeleistung der Zollverwaltung erstreckt sich auf das Verbringen von Waren, bei denen der Verdacht besteht, dass ihre Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, ins oder aus dem Zollgebiet.
+Die Hilfeleistung des Bundesamts für Zoll und Grenzsicherheit (BAZG) erstreckt sich auf das Verbringen von Waren, bei denen der Verdacht besteht, dass ihre Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, ins oder aus dem Zollgebiet.
 
 ###### Art. 19 Antrag auf Hilfeleistung
 
-<sup>1</sup> Die Inhaber und Inhaberinnen von Urheber- oder von verwandten Schutzrechten oder die klageberechtigten Lizenznehmer und Lizenznehmerinnen (Antragsteller und Antragstellerinnen) müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.[^25]
+<sup>1</sup> Die Inhaber und Inhaberinnen von Urheber- oder von verwandten Schutzrechten oder die klageberechtigten Lizenznehmer und Lizenznehmerinnen (Antragsteller und Antragstellerinnen) müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion stellen.[^26]
 
-<sup>1bis</sup> Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.[^26]
+<sup>1bis</sup> Die Oberzolldirektion entscheidet spätestens 40 Tage nach Erhalt der vollständigen Unterlagen über den Antrag.[^27]
 
 <sup>2</sup> Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer gestellt wird. Er kann erneuert werden.
 
 ###### Art. 20 Zurückbehalten von Waren
 
-<sup>1</sup> Behält die Zollstelle Waren zurück, so verwahrt sie diese gegen Gebühr selbst oder gibt sie auf Kosten der Antragsteller oder der Antragstellerinnen einer Drittperson in Verwahrung.[^27]
+<sup>1</sup> Behält die Zollstelle Waren zurück, so verwahrt sie diese gegen Gebühr selbst oder gibt sie auf Kosten der Antragsteller oder der Antragstellerinnen einer Drittperson in Verwahrung.[^28]
 
-<sup>2</sup> Sie teilt dem Antragsteller oder der Antragstellerin Name und Adresse der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der zurückbehaltenen Ware mit.[^28]
+<sup>2</sup> Sie teilt dem Antragsteller oder der Antragstellerin Name und Adresse der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers, eine genaue Beschreibung, die Menge sowie den Absender im In- oder Ausland der zurückbehaltenen Ware mit.[^29]
 
-<sup>3</sup> Steht schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise Absatz 2<sup>bis</sup>[^29] URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Waren sogleich freigegeben.[^30]
+<sup>3</sup> Steht schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise Absatz 2<sup>bis</sup>[^30] URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Waren sogleich freigegeben.[^31]
 
-###### Art. 20a[^31] Proben oder Muster
+###### Art. 20a[^32] Proben oder Muster
 
-<sup>1</sup> Der Antragsteller oder die Antragstellerin kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Ware beantragen. Anstelle von Proben oder Mustern kann die Zollverwaltung dem Antragsteller oder der Antragstellerin auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung durch den Antragsteller oder die Antragstellerin ermöglichen.
+<sup>1</sup> Der Antragsteller oder die Antragstellerin kann die Übergabe oder Zusendung von Proben oder Mustern zur Prüfung oder die Besichtigung der Ware beantragen. Anstelle von Proben oder Mustern kann das BAZG dem Antragsteller oder der Antragstellerin auch Fotografien der zurückbehaltenen Ware übergeben, wenn diese eine Prüfung durch den Antragsteller oder die Antragstellerin ermöglichen.
 
 <sup>2</sup> Der Antrag kann zusammen mit dem Antrag auf Hilfeleistung bei der Oberzolldirektion oder während des Zurückbehaltens der Ware direkt bei der Zollstelle gestellt werden, welche die Ware zurückbehält.
 
-###### Art. 20b[^32] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 20b[^33] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
-<sup>1</sup> Die Zollverwaltung weist die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer der Ware auf die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von Proben oder Mustern zu stellen. Sie setzt ihr oder ihm für die Stellung des Antrags eine angemessene Frist.
+<sup>1</sup> Das BAZG weist die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer der Ware auf die Möglichkeit hin, einen begründeten Antrag auf Verweigerung der Entnahme von Proben oder Mustern zu stellen. Es setzt ihr oder ihm für die Stellung des Antrags eine angemessene Frist.
 
-<sup>2</sup> Gestattet die Zollverwaltung dem Antragsteller oder der Antragstellerin die Besichtigung der zurückbehaltenen Ware, so nimmt sie bei der Festlegung des Zeitpunkts auf die Interessen des Antragstellers oder der Antragstellerin und der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
+<sup>2</sup> Gestattet das BAZG dem Antragsteller oder der Antragstellerin die Besichtigung der zurückbehaltenen Ware, so nimmt es bei der Festlegung des Zeitpunkts auf die Interessen des Antragstellers oder der Antragstellerin und der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers angemessen Rücksicht.
 
-###### Art. 20c[^33] Aufbewahrung von Beweismitteln bei Vernichtung der Ware
+###### Art. 20c[^34] Aufbewahrung von Beweismitteln bei Vernichtung der Ware
 
-<sup>1</sup> Die Zollverwaltung bewahrt die entnommenen Proben oder Muster während eines Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 77 Absatz 1 URG auf. Nach Ablauf dieser Frist fordert sie die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt sie beziehungsweise er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet die Zollverwaltung die Proben oder Muster.
+<sup>1</sup> Das BAZG bewahrt die entnommenen Proben oder Muster während eines Jahres ab der Benachrichtigung der Anmelderin, Besitzerin oder Eigentümerin beziehungsweise des Anmelders, Besitzers oder Eigentümers nach Artikel 77 Absatz 1 URG auf. Nach Ablauf dieser Frist fordert es die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise den Anmelder, Besitzer oder Eigentümer auf, die Proben oder Muster in ihren beziehungsweise seinen Besitz zu nehmen oder die Kosten der weiteren Aufbewahrung zu tragen. Ist die Anmelderin, Besitzerin oder Eigentümerin beziehungsweise der Anmelder, Besitzer oder Eigentümer dazu nicht bereit oder lässt sie beziehungsweise er sich innerhalb von 30 Tagen nicht vernehmen, so vernichtet das BAZG die Proben oder Muster.
 
-<sup>2</sup> Die Zollverwaltung kann anstelle der Entnahme von Proben oder Mustern Fotografien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von Beweismitteln gewährleistet ist.
+<sup>2</sup> Das BAZG kann anstelle der Entnahme von Proben oder Mustern Fotografien der vernichteten Ware erstellen, soweit damit der Zweck der Sicherung von Beweismitteln gewährleistet ist.
 
-###### Art. 21[^34] Gebühren
+###### Art. 21[^35] Gebühren
 
-Die Gebühren für die Hilfeleistung der Zollverwaltung richten sich nach der Verordnung vom 4. April 2007[^35] über die Gebühren der Zollverwaltung.
+Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung vom 4. April 2007[^36] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
 
 # 4. Kapitel: …
 
-###### Art. 21a–21f[^36]
+###### Art. 21a–21f[^37]
 
-# 5. Kapitel:[^37] Schlussbestimmungen
+# 5. Kapitel:[^38] Schlussbestimmungen
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-- a. die Vollziehungsverordnung vom 7. Februar 1941[^38] zum Bundesgesetz betreffend die Verwertung von Urheberrechten;
-- b. die Verordnung des EJPD vom 8. April 1982[^39] über die Erteilung von Bewilligungen zur Verwertung von Urheberrechten;
-- c. das Reglement vom 22. Mai 1958[^40] der Eidgenössischen Schiedskommission betreffend Verwertung von Urheberrechten.
+- a. die Vollziehungsverordnung vom 7. Februar 1941[^39] zum Bundesgesetz betreffend die Verwertung von Urheberrechten;
+- b. die Verordnung des EJPD vom 8. April 1982[^40] über die Erteilung von Bewilligungen zur Verwertung von Urheberrechten;
+- c. das Reglement vom 22. Mai 1958[^41] der Eidgenössischen Schiedskommission betreffend Verwertung von Urheberrechten.
 
 ###### Art. 23 Inkrafttreten
 
@@ -292,10 +292,10 @@ Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 [^10]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5152).
 [^11]: Aufgehoben durch Ziff. I der V vom 25. Okt. 1995, mit Wirkung seit 1. Jan. 1996 (AS 1995 5152).
 [^12]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5152).
-[^13]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5152).
+[^13]: Fassung gemäss bei Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5152).
 [^14]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5152).
 [^15]: Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5152).
-[^16]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2427).
+[^16]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2427)
 [^17]: SR 172.041.0
 [^18]: SR 172.041.1
 [^19]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2427).
@@ -303,20 +303,21 @@ Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 [^21]: Aufgehoben durch Ziff. I der V vom 29. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6213).
 [^22]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6213).
 [^23]: Eingefügt durch Anhang 2 Ziff. 3 der Behindertengleichstellungsverordnung vom 19. Nov. 2003 (AS 2003 4501). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2427).
-[^24]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
+[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^25]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
-[^26]: Eingefügt durch Ziff. I 1 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
-[^27]: Fassung gemäss Anhang 4 Ziff. 1 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^28]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
-[^29]: Heute: Abs. 2 und 3
-[^30]: Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995 (AS 1995 1778).
-[^31]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
+[^26]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
+[^27]: Eingefügt durch Ziff. I 1 der V vom 6. Juni 2014 über die Ordnungsfristen im Zuständigkeitsbereich der Eidgenössischen Zollverwaltung, in Kraft seit 1. Sept. 2014 (AS 2014 2051).
+[^28]: Fassung gemäss Anhang 4 Ziff. 1 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^29]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
+[^30]: Heute: Abs. 2 und 3
+[^31]: Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995 (AS 1995 1778).
 [^32]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
 [^33]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
-[^34]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
-[^35]: SR 631.035
-[^36]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 1778). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2427).
-[^37]: Ursprünglich 4. Kapitel
-[^38]: [BS 2 836; AS 1956 1692, 1978 1692, 1982 523]
-[^39]: [AS 1982 525]
-[^40]: [AS 1958 273]
+[^34]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
+[^35]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2541).
+[^36]: SR 631.035
+[^37]: Eingefügt durch Ziff. I der V vom 17. Mai 1995 (AS 1995 1778). Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2427).
+[^38]: Ursprünglich 4. Kapitel
+[^39]: [BS 2 836; AS 1956 1692; 1978 1692; 1982 523]
+[^40]: [AS 1982 525]
+[^41]: [AS 1958 273]
