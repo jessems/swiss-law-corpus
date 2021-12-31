@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/857_857_857"
 title: "Bundesgesetz vom 5. Oktober 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz, SuG)"
 short: "SuG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/857_857_857/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1991-857_857_857-20220101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Finanzhilfen und Abgeltungen
 
 (Subventionsgesetz, SuG)
 
-vom 5. Oktober 1990 (Stand am 1. Januar 2021)
+vom 5. Oktober 1990 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,7 +36,7 @@ Dieses Gesetz stellt sicher, dass Finanzhilfen und Abgeltungen im gesamten Berei
 - b. ihren Zweck auf wirtschaftliche und wirkungsvolle Art erreichen;
 - c. einheitlich und gerecht geleistet werden;
 - d. nach finanzpolitischen Erfordernissen ausgestaltet werden;
-- e.[^3] …
+- e.[^3] ...
 
 <sup>2</sup> Es stellt Grundsätze für die Rechtsetzung auf und formuliert allgemeine Bestimmungen über die einzelnen Finanzhilfe- und Abgeltungsverhältnisse.
 
@@ -231,7 +231,9 @@ Finanzhilfen werden nur auf Gesuch hin gewährt.
 
 <sup>2</sup> Die Pflichten nach Absatz 1 bestehen auch nach der Gewährung von Finanzhilfen oder der Übertragung von Bundesaufgaben, damit die zuständige Behörde die notwendigen Kontrollen durchführen und Rückforderungsansprüche abklären kann.
 
-###### Art. 16[^22] Rechtsform
+<sup>3</sup> Sie bestehen nach der Gewährung von Finanzhilfen und Abgeltungen auch für Dritte, soweit diese vom Empfänger für die Aufgabenerfüllung beigezogen werden.[^22]
+
+###### Art. 16[^23] Rechtsform
 
 <sup>1</sup> Finanzhilfen und Abgeltungen werden in der Regel durch Verfügung gewährt.
 
@@ -267,7 +269,7 @@ Erlässt die Behörde eine Verfügung, bevor der Empfänger seine Aufgabe erfül
 - b. den Zeitraum, in dem die Aufgabe erfüllt werden muss;
 - c. alle Auflagen, um sicherzustellen, dass die Leistung zweckentsprechend verwendet und die Aufgabe kostengünstig, zeit- und zweckgerecht erfüllt wird.
 
-<sup>4</sup> Bestehen Anhaltspunkte dafür, dass der Empfänger einer Finanzhilfe Waren, Dienstleistungen oder Bauleistungen beschafft, die zu mehr als 50 Prozent der Gesamtkosten mit Finanzhilfen des Bundes finanziert werden, so kann die Behörde ihn verpflichten, einen angemessenen Wettbewerb sicherzustellen. In der Regel sind zu diesem Zweck mindestens drei Offerten einzuholen.[^23]
+<sup>4</sup> Bestehen Anhaltspunkte dafür, dass der Empfänger einer Finanzhilfe Waren, Dienstleistungen oder Bauleistungen beschafft, die zu mehr als 50 Prozent der Gesamtkosten mit Finanzhilfen des Bundes finanziert werden, so kann die Behörde ihn verpflichten, einen angemessenen Wettbewerb sicherzustellen. In der Regel sind zu diesem Zweck mindestens drei Offerten einzuholen.[^24]
 
 ###### Art. 18 Verfügungen: b. Nachträgliche Festsetzung des endgültigen Betrages der Leistung
 
@@ -277,19 +279,19 @@ Erlässt die Behörde eine Verfügung, bevor der Empfänger seine Aufgabe erfül
 
 ###### Art. 19 Verträge: a. Grundsatz
 
-<sup>1</sup> Der Vertrag bedarf zu seiner Gültigkeit der schriftlichen Form. Vorbehalten bleibt Artikel 16 Absatz 3[^24].
+<sup>1</sup> Der Vertrag bedarf zu seiner Gültigkeit der schriftlichen Form. Vorbehalten bleibt Artikel 16 Absatz 3[^25].
 
-<sup>2</sup> Nach den Vertragsverhandlungen stellt die Behörde dem Gesuchsteller einen befristeten Antrag, dessen Inhalt sich nach Artikel 17 oder 20*a* richtet. Bezieht sich der Antrag auf eine Programmvereinbarung und berührt er die Interessen von Gemeinden, so unterbreitet der Kanton ihn diesen Gemeinden zur Stellungnahme.[^25]
+<sup>2</sup> Nach den Vertragsverhandlungen stellt die Behörde dem Gesuchsteller einen befristeten Antrag, dessen Inhalt sich nach Artikel 17 oder 20*a* richtet. Bezieht sich der Antrag auf eine Programmvereinbarung und berührt er die Interessen von Gemeinden, so unterbreitet der Kanton ihn diesen Gemeinden zur Stellungnahme.[^26]
 
 <sup>3</sup> Die Behörde eröffnet den Antrag auch den beschwerdeberechtigten Dritten. Diese sowie der Gesuchsteller können innert 30 Tagen eine anfechtbare Verfügung verlangen.
 
 ###### Art. 20 Verträge: b. Inhalt des Antrages; nachträgliche Festsetzung<br>des endgültigen Betrages der Leistung
 
-<sup>1</sup> Für den Inhalt des Antrages und des Vertrages gilt Artikel 17.[^26]
+<sup>1</sup> Für den Inhalt des Antrages und des Vertrages gilt Artikel 17.[^27]
 
 <sup>2</sup> Für die nachträgliche Festsetzung des endgültigen Betrages gilt Artikel 18. Anstelle der Verfügung nach Artikel 18 Absatz 2 nimmt die Behörde eine Änderung oder Ergänzung des Vertrags nach dem in Artikel 19 vorgesehenen Verfahren vor.
 
-###### Art. 20a[^27] Programmvereinbarungen
+###### Art. 20a[^28] Programmvereinbarungen
 
 <sup>1</sup> Die Programmvereinbarungen legen die gemeinsam zu erreichenden strategischen Programmziele fest und regeln die Beitragsleistung des Bundes sowie, im Einvernehmen mit der Eidgenössischen Finanzkontrolle, die Einzelheiten der Finanzaufsicht.
 
@@ -321,16 +323,22 @@ Die zuständige Behörde erlässt Richtlinien für die Erstellung der Abrechnung
 
 Hat die zuständige Behörde die Finanzhilfe oder Abgeltung dem Empfänger nicht innert 60 Tagen nach deren Fälligkeit bezahlt, so schuldet sie ihm von diesem Zeitpunkt an einen Verzugszins von jährlich 5 Prozent.
 
-###### Art. 25 Überprüfung der Aufgabenerfüllung
+###### Art. 25[^29] Überprüfung der Aufgabenerfüllung
 
-<sup>1</sup> Die zuständige Behörde prüft, ob der Empfänger die Aufgabe gesetzmässig und nach den ihm auferlegten Bedingungen erfüllt hat.
+<sup>1</sup> Die zuständige Behörde überprüft, ob die Empfänger ihre Aufgaben gesetzmässig und zu den ihnen auferlegten Bedingungen erfüllen.
 
-<sup>2</sup>
+<sup>2</sup> Sie erstellt dazu risikoorientiert ausgestaltete Überprüfungskonzepte.
 
-Sie kann sich auf vereinfachte Prüfung oder auf Stichproben beschränken:
+<sup>3</sup>
 
-- a. wenn andere Instanzen, insbesondere kantonale Behörden, massgebliche Elemente prüfen oder
-- b. wenn es sich um periodisch wiederkehrende, globale oder umfangmässig beschränkte Leistungen handelt.
+In diesen Konzepten ist insbesondere festzulegen:
+
+- a. inwieweit Stichprobenkontrollen oder vertiefte Prüfungen vorzunehmen sind;
+- b. wer die Überprüfung nach welchen Methoden vornimmt;
+- c. wie die Überprüfung mit Prüfungstätigkeiten anderer, insbesondere kantonaler Behörden, zu koordinieren ist;
+- d. wie das Ergebnis der Überprüfung zu dokumentieren ist.
+
+<sup>4</sup> Für finanziell unbedeutende Leistungen, Pflichtbeiträge an internationale Organisationen und Leistungen an Empfänger, die einer umfassenden Aufsicht durch Bundesbehörden unterstehen, kann auf die Erstellung von Überprüfungskonzepten verzichtet werden.
 
 ###### Art. 26 Baubeginn und Anschaffungen
 
@@ -373,11 +381,11 @@ Sie verzichtet auf den Widerruf, wenn:
 - a. der Empfänger aufgrund der Verfügung Massnahmen getroffen hat, die nicht ohne unzumutbare finanzielle Einbussen rückgängig gemacht werden können;
 - b. die Rechtsverletzung für ihn nicht leicht erkennbar war;
 - c. eine allfällig unrichtige oder unvollständige Feststellung des Sachverhalts nicht auf schuldhaftes Handeln des Empfängers zurückzuführen ist.
-- [tab] <sup>2bis</sup> Finanzhilfen können ganz oder teilweise entzogen oder zurückgefordert werden, wenn der Empfänger bei der Verwendung dieser Mittel gegen beschaffungsrechtliche Vorgaben verstösst.[^28]
+- [tab] <sup>2bis</sup> Finanzhilfen können ganz oder teilweise entzogen oder zurückgefordert werden, wenn der Empfänger bei der Verwendung dieser Mittel gegen beschaffungsrechtliche Vorgaben verstösst.[^30]
 
 <sup>3</sup> Mit dem Widerruf fordert die Behörde die bereits ausgerichteten Leistungen zurück. Hat der Empfänger schuldhaft gehandelt, so erhebt sie zudem einen Zins von jährlich 5 Prozent seit der Auszahlung.
 
-<sup>4</sup> Vorbehalten bleiben Rückforderungen nach Artikel 12 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^29].
+<sup>4</sup> Vorbehalten bleiben Rückforderungen nach Artikel 12 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^31].
 
 ###### Art. 31 Rücktritt von Finanzhilfe- und Abgeltungsverträgen
 
@@ -389,17 +397,17 @@ Artikel 30 gilt sinngemäss für Finanzhilfe- und Abgeltungsverträge. Anstelle 
 
 <sup>1</sup> Forderungen aus Finanzhilfe- und Abgeltungsverhältnissen verjähren nach fünf Jahren.
 
-<sup>2</sup> Der Anspruch auf Rückerstattung von Finanzhilfen und Abgeltungen verjährt innert drei Jahren, nachdem die verfügende oder den Vertrag abschliessende Behörde vom Anspruch Kenntnis erhalten hat, in jedem Falle aber zehn Jahre nach der Entstehung des Anspruchs.[^30]
+<sup>2</sup> Der Anspruch auf Rückerstattung von Finanzhilfen und Abgeltungen verjährt innert drei Jahren, nachdem die verfügende oder den Vertrag abschliessende Behörde vom Anspruch Kenntnis erhalten hat, in jedem Falle aber zehn Jahre nach der Entstehung des Anspruchs.[^32]
 
 <sup>3</sup> Hat der Empfänger die in Artikel 29 Absatz 3 vorgeschriebene Meldung unterlassen und ist für ein Objekt eine zehn Jahre übersteigende Verwendungsdauer festgelegt, so endet die absolute Verjährungsfrist mit Ablauf der Verwendungsdauer, frühestens jedoch zehn Jahre nach der Entstehung des Anspruchs.
 
-<sup>4</sup> Hat der Empfänger durch sein Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Rückerstattung frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^31]
+<sup>4</sup> Hat der Empfänger durch sein Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Rückerstattung frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^33]
 
-###### Art. 33[^32]
+###### Art. 33[^34]
 
-###### Art. 34[^33]
+###### Art. 34[^35]
 
-###### Art. 35[^34] Rechtsschutz
+###### Art. 35[^36] Rechtsschutz
 
 <sup>1</sup> Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -418,7 +426,7 @@ Gesuche um Finanzhilfen und Abgeltungen werden beurteilt nach:
 
 ###### Art. 37 Vergehen
 
-Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung, Unterdrückung von Urkunden und Begünstigungen gelten die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^35].
+Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung, Unterdrückung von Urkunden und Begünstigungen gelten die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^37].
 
 ###### Art. 38 Erschleichung eines Vorteils
 
@@ -426,15 +434,15 @@ Wer vorsätzlich in einem Finanzhilfe- oder einem Abgeltungsverfahren unrichtige
 
 ###### Art. 39 Strafverfolgung
 
-<sup>1</sup> Widerhandlungen nach den Artikeln 37 und 38 werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974[^36] vom zuständigen Bundesamt verfolgt und beurteilt. Der Bundesrat kann eine andere Verwaltungseinheit des Bundes als zuständig bezeichnen.
+<sup>1</sup> Widerhandlungen nach den Artikeln 37 und 38 werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974[^38] vom zuständigen Bundesamt verfolgt und beurteilt. Der Bundesrat kann eine andere Verwaltungseinheit des Bundes als zuständig bezeichnen.
 
 <sup>2</sup> Organisationen und kantonale Stellen, die Finanzhilfe- und Abgeltungserlasse des Bundes vollziehen, müssen die zuständige Behörde des Bundes sofort benachrichtigen, wenn sie von Widerhandlungen nach Artikel 37 oder 38 Kenntnis erhalten.
 
 ###### Art. 40 Verwaltungsrechtliche Sanktionen bei Finanzhilfen
 
-<sup>1</sup> Verletzt der Gesuchsteller oder Empfänger die Auskunftspflicht nach Artikel 11 Absätze 2 und 3[^37], so kann die zuständige Behörde die Zusicherung oder Ausrichtung von Finanzhilfen ablehnen oder bereits erbrachte Leistungen samt einem Zins von jährlich 5 Prozent seit der Auszahlung zurückfordern.
+<sup>1</sup> Verletzt der Gesuchsteller oder Empfänger die Auskunftspflicht nach Artikel 11 Absätze 2 und 3[^39], so kann die zuständige Behörde die Zusicherung oder Ausrichtung von Finanzhilfen ablehnen oder bereits erbrachte Leistungen samt einem Zins von jährlich 5 Prozent seit der Auszahlung zurückfordern.
 
-<sup>2</sup> Wird ein Straftatbestand dieses Abschnittes erfüllt oder die Auskunftspflicht nach Artikel 11 Absatz 3[^38] verletzt, so kann die zuständige Behörde fehlbare natürliche Personen oder von ihnen vertretene juristische Personen für eine bestimmte Dauer von Finanzhilfen ausschliessen.
+<sup>2</sup> Wird ein Straftatbestand dieses Abschnittes erfüllt oder die Auskunftspflicht nach Artikel 11 Absatz 3[^40] verletzt, so kann die zuständige Behörde fehlbare natürliche Personen oder von ihnen vertretene juristische Personen für eine bestimmte Dauer von Finanzhilfen ausschliessen.
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -454,13 +462,13 @@ Wer vorsätzlich in einem Finanzhilfe- oder einem Abgeltungsverfahren unrichtige
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1991[^39]
+Datum des Inkrafttretens: 1. April 1991[^41]
 
 Anhang
 
 # Änderung von Bundeserlassen
 
-…[^40]
+...[^42]
 
 [^1]: [BS 1 3]
 [^2]: BBl 1987 I 369
@@ -483,22 +491,24 @@ Anhang
 [^19]: SR 172.056.1
 [^20]: SR 170.512
 [^21]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
-[^22]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2007 über den Übergang zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
-[^23]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
-[^24]: Heute: Art. 16 Abs. 4.
-[^25]: Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^26]: Fassung gemäss Anhang 7 Ziff. II 1 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
-[^27]: Eingefügt durch Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^28]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
-[^29]: SR 313.0
-[^30]: Fassung gemäss Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^31]: Fassung gemäss Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^32]: Aufgehoben durch Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), mit Wirkung seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^33]: Aufgehoben durch Anhang Ziff. 49 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
-[^34]: Fassung gemäss Anhang Ziff. 49 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
-[^35]: SR 313.0
-[^36]: SR 313.0
-[^37]: Dieser Art. ist aufgehoben. Siehe heute: Art. 15c (AS 2020 641; BBl 2017 1851).
-[^38]: Dieser Art. ist aufgehoben. Siehe heute: Art. 15c Abs. 2 (AS 2020 641; BBl 2017 1851).
-[^39]: BRB vom 28. März 1991
-[^40]: Die Änderungen können unter AS 1991 857 konsultiert werden.
+[^22]: Eingefügt durch Ziff. I 4 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^23]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2007 über den Übergang zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
+[^24]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^25]: Heute: Art. 16 Abs. 4.
+[^26]: Fassung gemäss Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^27]: Fassung gemäss Anhang 7 Ziff. II 1 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^28]: Eingefügt durch Ziff. II 10 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^29]: Fassung gemäss Ziff. I 4 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^30]: Eingefügt durch Anhang 7 Ziff. II 4 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^31]: SR 313.0
+[^32]: Fassung gemäss Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^33]: Fassung gemäss Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^34]: Aufgehoben durch Anhang Ziff. 9 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), mit Wirkung seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^35]: Aufgehoben durch Anhang Ziff. 49 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
+[^36]: Fassung gemäss Anhang Ziff. 49 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
+[^37]: SR 313.0
+[^38]: SR 313.0
+[^39]: Dieser Art. ist aufgehoben. Siehe heute: Art. 15c (AS 2020 641; BBl 2017 1851).
+[^40]: Dieser Art. ist aufgehoben. Siehe heute: Art. 15c Abs. 2 (AS 2020 641; BBl 2017 1851).
+[^41]: BRB vom 28. März 1991
+[^42]: Die Änderungen können unter AS 1991 857 konsultiert werden.
