@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2021-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/3014/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/3770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (Gebäudeversicherungsgesetz, GebVG)
 
-Vom 19.09.2006 (Stand 01.09.2021)
+Vom 19.09.2006 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -364,28 +364,28 @@ beschliesst:
 
 <sup>1</sup> Die Gebäudeversicherung führt je einen Fonds zur
 
-- a) Verhütung und Bekämpfung von Feuerschäden,
-- b) Verhütung von Elementarschäden.
+- a) \* Verhütung von Feuer- und Elementarschäden (Präventionsfonds),
+- b) \* Bekämpfung von Feuer- und Elementarschäden (Interventionsfonds).
 
 <sup>2</sup> Der Verwaltungsrat legt die Präventionsabgaben, die in die beiden Fonds eingelegt werden, zusammen mit dem jährlichen Voranschlag fest. \*
 
-<sup>3</sup> Der Regierungsrat legt im Rahmen des Bundesrechts durch Verordnung die Beiträge fest, welche die Versicherungsunternehmen, die im Kanton Aargau Fahrhabe gegen Feuer versichern, als jährlichen Beitrag zu leisten haben.
+<sup>3</sup> Versicherungsunternehmen, die im Kanton Aargau Fahrhabe gegen Feuer versichern, haben im Rahmen des Bundesrechts als jährlichen Beitrag 0.05 ‰ ihres aargauischen Versicherungsbestandes zu leisten. Der Verwaltungsrat legt die Zuteilung der Beiträge auf die Fonds fest. \*
 
 ###### § 38 Unterstützung des vorbeugenden Brandschutzes
 
-<sup>1</sup> Beiträge aus dem Fonds zur Verhütung und Bekämpfung von Feuerschäden können geleistet werden an die Kosten von Massnahmen, die zu einer Verbesserung der Brandsicherheit führen, die über die gesetzlichen Anforderungen hinausgeht.
+<sup>1</sup> Beiträge aus dem Präventionsfonds können geleistet werden an die Kosten von Massnahmen, die zu einer Verbesserung der Brandsicherheit führen, die über die gesetzlichen Anforderungen hinausgeht. \*
 
 ###### § 39 Unterstützung des bekämpfenden Brand- und Elementarschadenschutzes
 
-<sup>1</sup> Beiträge aus dem Fonds zur Verhütung und Bekämpfung von Feuerschäden werden an die Kosten der Wasserversorgungsanlagen sowie der Ausrüstung, Ausbildung und Versicherung der Feuerwehren geleistet, sofern die unterstützten Massnahmen einem Bedürfnis entsprechen und zu einer Verbesserung der Einsatzbereitschaft führen.
+<sup>1</sup> Beiträge aus dem Interventionsfonds werden an die Kosten der Wasserversorgungsanlagen, Feuerwehrlokale sowie der Ausrüstung, Ausbildung und Versicherung der Feuerwehren geleistet, sofern die unterstützten Massnahmen einem Bedürfnis entsprechen und zu einer Verbesserung der Einsatzbereitschaft führen. \*
 
 <sup>2</sup> Bei der Festsetzung der Beiträge an die Ausrüstung der Feuerwehren sind die Möglichkeiten der Rationalisierung des Feuerwehrwesens angemessen zu berücksichtigen.
 
-<sup>3</sup> Die Beiträge können pauschal festgelegt werden, wenn dadurch der Beitragszweck nicht gefährdet wird.
+<sup>3</sup> Die Beiträge können pauschal festgelegt oder zur Finanzierung von zentralen Beschaffungen oder Beschaffungsmöglichkeiten eingesetzt werden, wenn dadurch der Beitragszweck nicht gefährdet wird. \*
 
 ###### § 40 Unterstützung der Elementarschadenverhütung
 
-<sup>1</sup> Beiträge aus dem Fonds zur Verhütung von Elementarschäden können ausgerichtet werden an die Kosten
+<sup>1</sup> Beiträge aus dem Präventionsfonds können ausgerichtet werden an die Kosten \*
 
 - a) der Erarbeitung von Grundlagen der Raumplanung, soweit sie dazu dienen, das Elementarrisiko für Gebäude zu verringern,
 - b) von baulichen Schutzmassnahmen für einzelne bestehende Gebäude, sofern sie konstruktiv einwandfrei und ordnungsgemäss unterhalten sind und durch die Massnahmen weitgehend vor drohenden Elementarschäden geschützt werden.
@@ -587,6 +587,13 @@ Schmid
 | 17.09.2019 | 01.09.2021 | § 48 Abs. 1 | aufgehoben | 2021/09-01 |
 | 17.09.2019 | 01.09.2021 | § 49a | eingefügt | 2021/09-01 |
 | 17.09.2019 | 01.09.2021 | § 49b | eingefügt | 2021/09-01 |
+| 08.12.2020 | 01.01.2022 | § 37 Abs. 1, lit. a) | geändert | 2021/12-06 |
+| 08.12.2020 | 01.01.2022 | § 37 Abs. 1, lit. b) | geändert | 2021/12-06 |
+| 08.12.2020 | 01.01.2022 | § 37 Abs. 3 | geändert | 2021/12-06 |
+| 08.12.2020 | 01.01.2022 | § 38 Abs. 1 | geändert | 2021/12-06 |
+| 08.12.2020 | 01.01.2022 | § 39 Abs. 1 | geändert | 2021/12-06 |
+| 08.12.2020 | 01.01.2022 | § 39 Abs. 3 | geändert | 2021/12-06 |
+| 08.12.2020 | 01.01.2022 | § 40 Abs. 1 | geändert | 2021/12-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -614,7 +621,14 @@ Schmid
 | § 32 Abs. 1 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
 | § 32 Abs. 2 | 15.11.2011 | 01.07.2012 | eingefügt | 2012/3-06 |
 | § 36 Abs. 3 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
+| § 37 Abs. 1, lit. a) | 08.12.2020 | 01.01.2022 | geändert | 2021/12-06 |
+| § 37 Abs. 1, lit. b) | 08.12.2020 | 01.01.2022 | geändert | 2021/12-06 |
 | § 37 Abs. 2 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
+| § 37 Abs. 3 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-06 |
+| § 38 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-06 |
+| § 39 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-06 |
+| § 39 Abs. 3 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-06 |
+| § 40 Abs. 1 | 08.12.2020 | 01.01.2022 | geändert | 2021/12-06 |
 | § 40 Abs. 2 | 15.11.2011 | 01.07.2012 | eingefügt | 2012/3-06 |
 | § 44a | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-10 |
 | § 45 Abs. 1 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
