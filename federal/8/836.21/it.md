@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordinanza del 31 ottobre 2007 sugli assegni familiari (OAFami)"
 short: "OAFami"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2008-52-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-52-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli assegni familiari
 
 (OAFami)
 
-del 31 ottobre 2007 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 31 ottobre 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -213,8 +213,8 @@ I Cantoni possono stabilire regolamentazioni più favorevoli per gli aventi diri
 
 Il registro degli assegni familiari contiene i seguenti dati:
 
-- a.[^40] numero d’assicurato, cognome, nome, data di nascita, sesso e Stato di domicilio del figlio che dà diritto all’assegno familiare;
-- b. numero d’assicurato, cognome, nome, data di nascita e sesso dell’avente diritto;
+- a.[^40] numero AVS[^41], cognome, nome, data di nascita, sesso e Stato di domicilio del figlio che dà diritto all’assegno familiare;
+- b. numero AVS, cognome, nome, data di nascita e sesso dell’avente diritto;
 - c. la relazione intercorrente tra il figlio e l’avente diritto;
 - d. la situazione occupazionale dell’avente diritto;
 - e. il servizio competente per il calcolo e il versamento dell’assegno conformemente all’articolo 21*c* LAFam;
@@ -234,7 +234,7 @@ I seguenti servizi sono autorizzati ad accedere al registro degli assegni famili
 - b. i servizi svizzeri competenti per il coordinamento degli assegni familiari nelle relazioni internazionali;
 - c. le autorità cantonali che esercitano la vigilanza conformemente all’articolo 17 capoverso 2 LAFam;
 - d. l’UFAS, nell’esercizio delle funzioni di cui all’articolo 27 capoverso 2 LAFam e all’articolo 72 capoverso 1 primo periodo LAVS;
-- e. la Segreteria di Stato dell’economia, nell’esercizio delle funzioni di cui all’articolo 83 capoverso 1 della legge del 25 giugno 1982[^41] sull’assicurazione contro la disoccupazione.
+- e. la Segreteria di Stato dell’economia, nell’esercizio delle funzioni di cui all’articolo 83 capoverso 1 della legge del 25 giugno 1982[^42] sull’assicurazione contro la disoccupazione.
 
 ###### Art. 18c Eccezioni al pubblico accesso
 
@@ -276,9 +276,9 @@ I seguenti servizi sono autorizzati ad accedere al registro degli assegni famili
 
 La protezione dei dati e la sicurezza informatica sono retti:
 
-- a. dall’ordinanza del 14 giugno 1993[^42] relativa alla legge federale sulla protezione dei dati;
-- b.[^43] l’ordinanza del 27 maggio 2020[^44] sui ciber-rischi ;
-- c.[^45] ...
+- a. dall’ordinanza del 14 giugno 1993[^43] relativa alla legge federale sulla protezione dei dati;
+- b.[^44] l’ordinanza del 27 maggio 2020[^45] sui ciber-rischi ;
+- c.[^46] ...
 
 <sup>2</sup> L’Ufficio centrale di compensazione, i servizi di cui all’articolo 21*c* LAFam e i datori di lavoro adottano le misure organizzative e tecniche necessarie a garantire la sicurezza dei dati.
 
@@ -300,13 +300,13 @@ La protezione dei dati e la sicurezza informatica sono retti:
 
 ###### Art. 20
 
-<sup>1</sup> Per gli assegni familiari è allestita una statistica nazionale. Sono prese in considerazione tutte le prestazioni ai sensi della LAFam in favore dei salariati, dei lavoratori indipendenti e delle persone prive di attività lucrativa.[^46]
+<sup>1</sup> Per gli assegni familiari è allestita una statistica nazionale. Sono prese in considerazione tutte le prestazioni ai sensi della LAFam in favore dei salariati, dei lavoratori indipendenti e delle persone prive di attività lucrativa.[^47]
 
 <sup>2</sup>
 
 I dati contenuti nella statistica concernono in particolare:
 
-- a.[^47] le casse di compensazione per assegni familiari, i datori di lavoro e i lavoratori indipendenti affiliati e i redditi soggetti all’obbligo di contribuzione;
+- a.[^48] le casse di compensazione per assegni familiari, i datori di lavoro e i lavoratori indipendenti affiliati e i redditi soggetti all’obbligo di contribuzione;
 - b. il finanziamento degli assegni familiari e delle spese amministrative;
 - c. l’importo delle prestazioni versate;
 - d. gli aventi diritto e i figli.
@@ -315,7 +315,7 @@ I dati contenuti nella statistica concernono in particolare:
 
 # Sezione 7: Disposizioni finali
 
-###### Art. 21[^48] Esecuzione e vigilanza
+###### Art. 21[^49] Esecuzione e vigilanza
 
 <sup>1</sup> L’UFAS ha il compito di eseguire la presente ordinanza, fatti salvi gli articoli 15 e 23 capoverso 2.
 
@@ -331,13 +331,13 @@ La modifica del diritto vigente è disciplinata nell’Allegato.
 
 <sup>2</sup> Entro tre anni dall’entrata in vigore della presente ordinanza, la cassa di compensazione per assegni familiari della CFC rimborsa alla Confederazione le spese per la propria istituzione più un interesse conforme al mercato. La cassa addossa le spese ai datori di lavoro.
 
-###### Art. 23a[^49] Disposizioni transitorie della modifica dell’8 settembre 2010
+###### Art. 23a[^50] Disposizioni transitorie della modifica dell’8 settembre 2010
 
 <sup>1</sup> Il registro degli assegni familiari entra in funzione nel corso del 2011. L’UFAS stabilisce la data d’intesa con l’Ufficio centrale di compensazione e ne informa i servizi di cui all’articolo 21*c*LAFam con almeno due mesi d’anticipo.
 
 <sup>2</sup> Entro il 15 del mese precedente l’entrata in funzione del registro degli assegni familiari i servizi di cui all’articolo 21*c*LAFam comunicano all’Ufficio centrale di compensazione i dati secondo l’articolo 18*a* capoverso 1 per tutti gli assegni familiari versati a partire dalla data d’entrata in funzione del registro.
 
-###### Art. 23b[^50] Disposizione transitoria della modifica del 19 giugno 2020
+###### Art. 23b[^51] Disposizione transitoria della modifica del 19 giugno 2020
 
 La ripartizione degli Stati di domicilio secondo l’articolo 8 capoverso 3 è effettuata la prima volta al momento dell’entrata in vigore della presente modifica.
 
@@ -353,7 +353,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^51]
+...[^52]
 
 [^1]: RS 836.2
 [^2]: Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
@@ -395,14 +395,15 @@ Le ordinanze qui appresso sono modificate come segue:
 [^38]: RS 642.11
 [^39]: Introdotta dal n. I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
 [^40]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^41]: RS 837.0
-[^42]: RS 235.11
-[^43]: Nuovo testo giusta l’all. n. 18 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^44]: RS 120.73
-[^45]: Abrogata dall’all. n. 32 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^46]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^41]: Nuova espr. giusta l’all. n. II 40 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^42]: RS 837.0
+[^43]: RS 235.11
+[^44]: Nuovo testo giusta l’all. n. 18 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^45]: RS 120.73
+[^46]: Abrogata dall’all. n. 32 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
 [^47]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
-[^48]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^49]: Introdotto dal n. I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
-[^50]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
-[^51]: Le mod. possono essere consultate alla RU 2008 145.
+[^48]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2013 (RU 2011 4951).
+[^49]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^50]: Introdotto dal n. I dell’O dell’8 set. 2010, in vigore dal 15 ott. 2010 (RU 2010 4495).
+[^51]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 2779).
+[^52]: Le mod. possono essere consultate alla RU 2008 145.

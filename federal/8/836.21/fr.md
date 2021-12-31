@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordonnance du 31 octobre 2007 sur les allocations familiales (OAFam)"
 short: "OAFam"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-52-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-52-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les allocations familiales
 
 (OAFam)
 
-du 31 octobre 2007 (Etat le 1<sup>er</sup> avril 2021)
+du 31 octobre 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -214,7 +214,7 @@ Les cantons peuvent édicter des dispositions plus avantageuses pour les bénéf
 Le registre des allocations familiales contient les données suivantes:
 
 - a.[^37] le numéro AVS, le nom de famille, les prénoms, la date de naissance, le sexe et le pays de domicile de l’enfant donnant droit aux allocations familiales;
-- b. le numéro AVS, le nom de famille, les prénoms, la date de naissance et le sexe de l’ayant droit;
+- b. le numéro AVS[^38], le nom de famille, les prénoms, la date de naissance et le sexe de l’ayant droit;
 - c. le lien de l’enfant donnant droit aux allocations familiales avec l’ayant droit;
 - d. le statut professionnel de l’ayant droit;
 - e. le service compétent selon l’art. 21*c* LAFam pour fixer et verser les allocations familiales;
@@ -234,7 +234,7 @@ Les services suivants ont accès au registre des allocations familiales par une 
 - b. les services suisses compétents pour la coordination des allocations familiales dans les relations internationales;
 - c. les autorités cantonales pour l’exercice de leur fonction de surveillance selon l’art. 17, al. 2, LAFam;
 - d. l’OFAS, dans la mesure où il exécute les tâches prévues aux art. 27, al. 2, LAFam et 72, al. 1, première phrase, LAVS;
-- e. le Secrétariat d’état à l’économie, dans la mesure où il exécute les tâches prévues à l’art. 83, al. 1, de la loi sur l’assurance-chômage du 25 juin 1982[^38].
+- e. le Secrétariat d’état à l’économie, dans la mesure où il exécute les tâches prévues à l’art. 83, al. 1, de la loi sur l’assurance-chômage du 25 juin 1982[^39].
 
 ###### Art. 18c Exceptions à l’accessibilité au public
 
@@ -276,9 +276,9 @@ Les services suivants ont accès au registre des allocations familiales par une 
 
 La protection des données et la sécurité informatique sont régies par les dispositions suivantes:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^39];
-- b.[^40] l’ordonnance du 27 mai 2020 sur les cyberrisques[^41];
-- c.[^42] …
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^40];
+- b.[^41] l’ordonnance du 27 mai 2020 sur les cyberrisques[^42];
+- c.[^43] …
 
 <sup>2</sup> La Centrale de compensation, les services cités à l’art. 21*c* LAFam et les employeurs prennent les mesures organisationnelles et techniques nécessaires pour sécuriser les données.
 
@@ -300,22 +300,22 @@ La protection des données et la sécurité informatique sont régies par les di
 
 ###### Art. 20
 
-<sup>1</sup> Une statistique sur les allocations familiales est établie pour l’ensemble de la Suisse. Sont collectées des informations sur les prestations versées au sens de la LAFam aux salariés, aux indépendants et aux personnes sans activité lucrative.[^43]
+<sup>1</sup> Une statistique sur les allocations familiales est établie pour l’ensemble de la Suisse. Sont collectées des informations sur les prestations versées au sens de la LAFam aux salariés, aux indépendants et aux personnes sans activité lucrative.[^44]
 
 <sup>2</sup>
 
 La statistique contient en particulier des données concernant:
 
-- a.[^44] les caisses de compensation pour allocations familiales, les employeurs et les indépendants qui leur sont affiliés, ainsi que les revenus soumis à cotisations;
+- a.[^45] les caisses de compensation pour allocations familiales, les employeurs et les indépendants qui leur sont affiliés, ainsi que les revenus soumis à cotisations;
 - b. le financement des allocations familiales et des frais administratifs;
-- c.[^45] le montant des prestations versées;
+- c.[^46] le montant des prestations versées;
 - d. les ayants droit et les enfants.
 
 <sup>3</sup> Les cantons collectent les données auprès des caisses de compensation pour allocations familiales. L’OFAS édicte des directives sur la collecte des données et leur présentation et traitement par canton.
 
 # Section 7 Dispositions finales
 
-###### Art. 21[^46] Exécution et surveillance
+###### Art. 21[^47] Exécution et surveillance
 
 <sup>1</sup> L’OFAS est chargé de l’exécution de la présente ordonnance sous réserve des art. 15 et 23, al. 2.
 
@@ -331,13 +331,13 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> La caisse de compensation pour allocations familiales de la CFC rembourse à la Confédération les coûts engendrés par sa création, rémunérés d’un intérêt conforme à celui du marché, dans un délai de trois ans à partir de l’entrée en vigueur de la présente ordonnance. Elle répercute ces coûts sur les employeurs.
 
-###### Art. 23a[^47] Dispositions transitoires de la modification du 8 septembre 2010
+###### Art. 23a[^48] Dispositions transitoires de la modification du 8 septembre 2010
 
 <sup>1</sup> Le registre des allocations familiales sera mis en service au cours de l’année 2011. L’OFAS en fixe la date en accord avec la Centrale de compensation et informe les services cités à l’art. 21*c* LAFam au moins deux mois à l’avance.
 
 <sup>2</sup> Les services cités à l’art. 21*c* LAFam communiquent à la Centrale de compensation, jusqu’au 15 du mois précédant la mise en service, les données selon l’art. 18*a*, al. 1, pour toutes les allocations familiales versées à compter de la date de la mise en service.
 
-###### Art. 23b[^48] Disposition transitoire de la modification du 19 juin 2020
+###### Art. 23b[^49] Disposition transitoire de la modification du 19 juin 2020
 
 L’attribution des pays de domicile selon l’art. 8, al. 3, est effectuée pour la première fois à la date de l’entrée en vigueur de la présente modification.
 
@@ -353,7 +353,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^49]
+...[^50]
 
 [^1]: RS 836.2
 [^2]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
@@ -392,15 +392,16 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^35]: RS 642.11
 [^36]: Introduite par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^38]: RS 837.0
-[^39]: RS 235.11
-[^40]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^41]: RS 120.73
-[^42]: Abrogée par l’annexe ch. 32 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^38]: La nouvelle expression, selon l’annexe ch. II 40 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022, ne concerne que les textes allemand et italien (RO 2021 800).
+[^39]: RS 837.0
+[^40]: RS 235.11
+[^41]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^42]: RS 120.73
+[^43]: Abrogée par l’annexe ch. 32 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
 [^44]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^47]: Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
-[^48]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
-[^49]: Les mod. peuvent être consultées au RO 2008 145.
+[^46]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 4951).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^48]: Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4495).
+[^49]: Introduit par le ch. I de l’O du 19 juin 2020, en vigueur depuis le 1er août 2020 (RO 2020 2779).
+[^50]: Les mod. peuvent être consultées au RO 2008 145.
