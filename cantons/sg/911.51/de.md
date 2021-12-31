@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.51"
 title: "Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/71052/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/238159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14071"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
-vom 28. Juni 1979 (Stand 1. April 2019)
+vom 28. Juni 1979 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. Juli 19781 Kenntnis genommen
@@ -31,38 +31,80 @@ Art. 1*
 (1.)
 
 Zuständigkeit
+a) innerstaatliche Inkassohilfe*
 
-Die politische Gemeinde leistet Inkassohilfe zur Vollstreckung des Unterhaltsanspruchs:
-a) des Kindes;
-b) der aus Scheidungs-, Trennungs- oder Auflösungsurteil berechtigten Person.
+Die politische Gemeinde bezeichnet die Fachstelle für innerstaatliche Inkassohilfe bei der Durchsetzung von Unterhaltsansprüchen nach Art. 3 Abs. 1 und 2 der
+eidgenössischen Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen vom 6. Dezember 20195. Die Fachstelle ist zuständig für Fälle, bei
+denen die verpflichtete und die berechtigte Person den zivilrechtlichen Wohnsitz
+in der Schweiz haben.*
+a)* …
+b)* …
 1
 
-Zuständig ist die politische Gemeinde am zivilrechtlichen Wohnsitz 5 des Kindes
-oder der berechtigten Person.
+Zuständig ist die Fachstelle am zivilrechtlichen Wohnsitz6 des Kindes oder der
+berechtigten Person.*
 2
-
-Die politischen Gemeinden können das Inkasso gemeinsam durchführen oder es
-öffentlichen oder privaten Beratungsstellen übertragen.
-3
 
 1
 2
 3
 4
 5
+6
 
 ABl 1978, 1135.
 Fassung gemäss Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, in
 Kraft ab 1. Januar 2000 (AS 1999, 1118 ff.).
 SR 210.
 Abgekürzt GIVU. Vom Grossen Rat erlassen am 9. Mai 1979; nach unbenützter Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1. Januar 1980.
+SR 211.214.32.
 Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 
 nGS 34–118
 
 911.51
+Die politischen Gemeinden können den Betrieb der Fachstelle durch Vereinbarung gemeinsam regeln oder die Aufgabe mit Leistungsvereinbarung einer privaten Organisation übertragen.*
+3
 
-II. Vorschüsse6
+Art. 1bis*
+
+b) grenzüberschreitende Inkassohilfe
+
+Die Regierung bezeichnet die Fachstelle für grenzüberschreitende Inkassohilfe.
+Diese ist zuständig für die Durchsetzung von Unterhaltsansprüchen nach Massgabe der anwendbaren Amtshilfeübereinkommen und Gegenseitigkeitserklärungen, wenn grenzüberschreitende Verhältnisse sowie anwendbare Amtshilfeübereinkommen oder Gegenseitigkeitserklärungen vorliegen.
+1
+
+Art. 1ter*
+
+Anspruchsvoraussetzungen
+
+Die Fachstelle leistet Inkassohilfe bei nicht verjährten Unterhaltsansprüchen seit
+Wohnsitznahme in der Gemeinde, sowohl bei monatlichen als auch bei einmaligen ausstehenden Zahlungen.
+1
+
+Art. 1quater* Unterstützende Massnahmen
+Die Regierung beauftragt für unterstützende Massnahmen eine Organisation.
+Diese:
+a) erlässt Richtlinien zur Inkassohilfe;
+b) bietet den Fachstellen Weiterbildungen in Fragen der Inkassohilfe an;
+c) berät die Fachstellen in Einzelfällen.
+1
+
+Die Umsetzung der Inkassohilfe orientiert sich an den Richtlinien der von der
+Regierung beauftragten Organisation. Die Regierung erklärt diese Richtlinien für
+allgemeinverbindlich, wenn sie von der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten anerkannt sind und:
+a) wenigstens zwei Drittel der Räte der politischen Gemeinden dies beantragen
+oder
+b) die Räte von politischen Gemeinden, die zusammen wenigstens zwei Drittel
+der Wohnbevölkerung des Kantons umfassen, dies beantragen oder
+c) wenigstens ein Zehntel der politischen Gemeinden die Richtlinien nicht anwendet.
+2
+
+2
+
+911.51
+
+II. Vorschüsse7
 Art. 2*
 
 (2.)
@@ -75,7 +117,7 @@ vollendeten 25. Altersjahr, Anspruch auf Vorschüsse für elterliche Unterhaltsb
 a)* in einem vollstreckbaren Urteil nach Art. 285 des Schweizerischen Zivilgesetzbuches oder in einem Unterhaltsvertrag nach Art. 287 des Schweizerischen
 Zivilgesetzbuches festgesetzt sind. Der Unterhaltsbeitrag umfasst Bar- und
 Betreuungsunterhalt;
-b) trotz angemessener Inkassoversuche nicht rechtzeitig eingehen.
+b)* nicht rechtzeitig eingehen.
 1
 
 Bevorschusst werden Unterhaltsbeiträge, die:
@@ -102,16 +144,16 @@ e)* …
 f) die Eltern zusammenwohnen;
 g)* die erforderlichen Auskünfte vorenthalten werden;
 h)* wenn das Kind dauernd nicht bei den Eltern lebt und die nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni
-19777 zuständige Gemeinde für den Unterhalt des Kindes aufkommt.
+19778 zuständige Gemeinde für den Unterhalt des Kindes aufkommt.
 1
 
-6
 7
-
-2
+8
 
 Art. 293 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 SR 851.1.
+
+3
 
 911.51
 Art. 4*
@@ -119,7 +161,7 @@ Art. 4*
 Höhe
 a) Grundsatz
 
-Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung 8 bevorschusst:*
+Der Unterhaltsbeitrag wird bis zum Betrag der höchsten Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung9 bevorschusst:*
 a) wenn das anrechenbare Einkommen das Mindesteinkommen nicht übersteigt;
 b) teilweise, wenn das anrechenbare Einkommen die Bevorschussungsgrenze
 nicht übersteigt.
@@ -129,7 +171,7 @@ Art. 4bis*
 
 b) anrechenbares Einkommen
 
-Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners. 9
+Anrechenbar ist das Einkommen des obhutsberechtigten Elternteils, des Konkubinatspartners, des Stiefelternteils und des eingetragenen Partners.10
 1
 
 Als Einkommen werden angerechnet:
@@ -162,17 +204,17 @@ für Alleinstehende massgebenden allgemeinen Lebensbedarfs für ordentliche
 Ergänzungsleistungen, erhöht um einen Zwanzigstel;
 1
 
-8
 9
+10
+
+4
 
 Art. 25 und 37 Abs. 1 des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
 2004, SR 211.231.
 
-3
-
 911.51
-b) beim verheirateten, in einer eingetragenen Partnerschaft 10 oder im Konkubinat lebenden obhutsberechtigten Elternteil dem doppelten Betrag des für Ehepaare und für eingetragene Partner massgebenden allgemeinen Lebensbedarfs
+b) beim verheirateten, in einer eingetragenen Partnerschaft11 oder im Konkubinat lebenden obhutsberechtigten Elternteil dem doppelten Betrag des für Ehepaare und für eingetragene Partner massgebenden allgemeinen Lebensbedarfs
 für ordentliche Ergänzungsleistungen, erhöht um einen Zwanzigstel.
 Leben Kinder, für die eine Unterhaltspflicht der Eltern besteht, mit dem obhutsberechtigten Elternteil im gleichen Haushalt, wird das Mindesteinkommen erhöht
 für das erste Kind um einen Viertel, für das zweite Kind um einen Fünftel und für
@@ -198,7 +240,7 @@ Art. 5
 Zuständigkeit
 
 Die Vorschusspflicht obliegt der politischen Gemeinde am zivilrechtlichen
-Wohnsitz11 des Kindes.
+Wohnsitz12 des Kindes.
 1
 
 Sie kann die Durchführung der Bevorschussung einer öffentlichen oder privaten
@@ -208,31 +250,33 @@ Gemeindebehörde durch Verfügung.
 
 Art. 6
 
-Inkassovollmacht und Abtretung
+Inkasso- und Prozessvollmacht*
 
-Die politische Gemeinde kann die Bevorschussung davon abhängig machen, dass
-der gesetzliche Vertreter des Kindes sie zum Inkasso der gesamten Unterhaltsbeiträge ermächtigt oder ihr die Unterhaltsbeiträge im Umfang der Vorschüsse abtritt.
+Die gesetzliche Vertretung des Kindes reicht bei der politischen Gemeinde bei
+der Bevorschussung der Unterhaltsbeiträge eine Inkasso- und Prozessvollmacht
+ein.*
 1
 
-10
 11
-
-4
+12
 
 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
 2004, SR 211.231.
 Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+
+5
 
 911.51
 Art. 7
 
 Rückerstattung
 
-Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge, so sind die Vorschüsse
-zurückzuerstatten.
+Bezahlt die verpflichtete Person der ehemals berechtigten Person bevorschusste
+Unterhaltsbeiträge, so sind die Vorschüsse der politischen Gemeinde zurückzuerstatten.*
 1
 
-Solange sie nicht zurückerstattet sind, entfällt der Anspruch auf weitere Vorschüsse.
+Solange sie nicht zurückerstattet sind, hat die politische Gemeinde das Recht,
+diese mit zukünftigen Bevorschussungen zu verrechnen.*
 2
 
 Art. 7bis*
@@ -247,11 +291,11 @@ stunden.
 III. Schlussbestimmungen
 Art. 8
 
-12
+13
 
 Art. 9
 
-13
+14
 
 Art. 10
 
@@ -261,7 +305,7 @@ Vollzugsvorschriften
 
 (3.)
 
-Der Regierungsrat erlässt durch Verordnung Vorschriften über das Verfahren. 14
+Der Regierungsrat erlässt durch Verordnung Vorschriften über das Verfahren.15
 
 Art. 11
 
@@ -273,19 +317,19 @@ Der Regierungsrat kann mit anderen Kantonen Gegenrechtsvereinbarungen abschliess
 Art. 12
 1
 
-Vollzugsbeginn
-
 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-12
 13
 14
+15
+
+6
+
+Vollzugsbeginn
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 VV zum GIVU, sGS 911.511.
-
-5
 
 911.51
 
@@ -294,9 +338,19 @@ Bestimmung
 Erlass
 Ingress
 Art. 1
+Art. 1
+Art. 1, Abs. 1
+Art. 1, Abs. 1, a)
+Art. 1, Abs. 1, b)
+Art. 1, Abs. 2
+Art. 1, Abs. 3
+Art. 1bis
+Art. 1ter
+Art. 1quater
 Art. 2
 Art. 2, Abs. 1, a)
 Art. 2, Abs. 1, a)
+Art. 2, Abs. 1, b)
 Art. 2, Abs. 3
 Art. 3, Abs. 1, c)
 Art. 3, Abs. 1, e)
@@ -309,12 +363,26 @@ Art. 4ter
 Art. 4quater
 Art. 4quater
 Art. 4quinquies
+Art. 6
+Art. 6, Abs. 1
+Art. 7, Abs. 1
+Art. 7, Abs. 2
 Art. 7bis
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -330,15 +398,42 @@ geändert
 eingefügt
 geändert
 eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
 34–118
 34–117
 42–55
+2022-012
+
+Erlassdatum
+28.06.1979
+11.11.1999
+23.01.2007
+25.01.2022
+
+Vollzugsbeginn
+01.01.1980
+keine Angabe
+keine Angabe
+01.01.2022
+
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
 26–25
 33–104
 2019-024
+2022-012
 47–149
 26–25
 26–25
@@ -351,15 +446,20 @@ nGS-Fundstelle
 26–25
 34–117
 26–25
-34–117
+2022-012
 
-Erlassdatum
-28.06.1979
-11.11.1999
-23.01.2007
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
 10.01.1991
 27.09.1998
 29.01.2019
+25.01.2022
 24.04.2012
 10.01.1991
 10.01.1991
@@ -372,15 +472,20 @@ Erlassdatum
 10.01.1991
 11.11.1999
 10.01.1991
-11.11.1999
+25.01.2022
 
-Vollzugsbeginn
-01.01.1980
-keine Angabe
-keine Angabe
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 keine Angabe
 keine Angabe
 01.04.2019
+01.01.2022
 keine Angabe
 keine Angabe
 keine Angabe
@@ -393,47 +498,39 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2022
+
+2022-012
+2022-012
+2022-012
+34–117
+
+25.01.2022
+25.01.2022
+25.01.2022
+11.11.1999
+
+01.01.2022
+01.01.2022
+01.01.2022
 keine Angabe
 
 Änderungstyp
 Grunderlass
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 34–118
-26–25
-26–25
-26–25
-26–25
-26–25
-26–25
-33–104
-34–117
-34–117
-34–117
-34–117
-42–55
-42–55
-42–55
-47–149
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 28.06.1979
+01.01.1980
+Erlass
+
+7
+
+911.51
+Erlassdatum
 10.01.1991
 10.01.1991
 10.01.1991
@@ -449,11 +546,12 @@ Erlassdatum
 23.01.2007
 23.01.2007
 24.04.2012
-
-6
+25.04.2017
+25.04.2017
+29.01.2019
+25.01.2022
 
 Vollzugsbeginn
-01.01.1980
 keine Angabe
 keine Angabe
 keine Angabe
@@ -469,9 +567,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2018
+01.01.2018
+01.04.2019
+01.01.2022
 
 Bestimmung
-Erlass
 Art. 2
 Art. 3, Abs. 1, c)
 Art. 3, Abs. 1, e)
@@ -487,31 +588,122 @@ Art. 1
 Art. 4bis
 Art. 4ter
 Art. 2, Abs. 3
-
-911.51
-Erlassdatum
-25.04.2017
-25.04.2017
-29.01.2019
-
-Vollzugsbeginn
-01.01.2018
-01.01.2018
-01.04.2019
-
-Bestimmung
 Art. 3, Abs. 1, g)
 Art. 3, Abs. 1, h)
 Art. 2, Abs. 1, a)
+Art. 1
+
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Art. 1, Abs. 1
+Art. 1, Abs. 1, a)
+Art. 1, Abs. 1, b)
+Art. 1, Abs. 2
+Art. 1, Abs. 3
+Art. 1bis
+Art. 1ter
+Art. 1quater
+Art. 2, Abs. 1, b)
+Art. 6
+
+25.01.2022
+25.01.2022
+25.01.2022
+
+01.01.2022
+01.01.2022
+01.01.2022
+
+Art. 6, Abs. 1
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+
+8
 
 Änderungstyp
 geändert
+aufgehoben
+aufgehoben
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
+26–25
+26–25
+26–25
+26–25
+26–25
+26–25
+33–104
+34–117
+34–117
+34–117
+34–117
+42–55
+42–55
+42–55
+47–149
 2017-064
 2017-064
 2019-024
-
-7
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
+2022-012
