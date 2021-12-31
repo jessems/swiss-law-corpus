@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/780"
 title: "Verordnung vom 14. November 2018 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung, NFSV)"
 short: "NFSV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/780/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-780-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Notfallschutz in der Umgebung von Kernanlagen
 
 (Notfallschutzverordnung, NFSV)
 
-vom 14. November 2018 (Stand am 1. Januar 2021)
+vom 14. November 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -323,9 +323,7 @@ Bezeichnungen der Kernkraftwerke:
 | Auenstein | Brugg | AG | G |  | X | X |  |  |  |  |
 | Avenches | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
 | Bachs | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
-| Bad Zurzach | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Baden | Baden | AG | B/L |  |  | X | X |  |  |  |
-| Baldingen | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Bargen (BE) | Seeland | BE | M |  |  |  |  | X | X | X |
 | Belfaux (nur Cutterwil) | La Sarine | FR | M |  |  |  | X | X |  |  |
 | Bellmund | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
@@ -340,7 +338,6 @@ Bezeichnungen der Kernkraftwerke:
 | Birr | Brugg | AG | G |  | X | X |  |  |  |  |
 | Birrhard | Brugg | AG | B/L |  |  | X | X |  |  |  |
 | Birrwil | Kulm | AG | G |  | X | X |  |  |  |  |
-| Böbikon | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Böckten | Sissach | BL | G |  |  |  |  |  | X | X |
 | Bolligen | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Boningen | Olten | SO | G |  |  |  |  | X | X |  |
@@ -351,12 +348,12 @@ Bezeichnungen der Kernkraftwerke:
 | Bözberg | Brugg | AG | G |  | X |  |  |  |  | X |
 | Bottenwil | Zofingen | AG | G |  |  | X | X |  |  |  |
 | Böttstein | Zurzach | AG | B/L | X |  |  |  |  |  |  |
-| Bözen | Brugg | AG | B/L |  |  |  | X | X |  |  |
-| Bözen | Brugg | AG | G |  | X |  |  |  |  | X |
+| Böztal[^11] | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
+| Böztal[^12] | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Bremgarten bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Brittnau | Zofingen | AG | G |  |  | X | X | X |  |  |
-| Brugg[^11] | Brugg | AG | B/L |  |  | X | X<sup>2</sup> | X<sup>2</sup> |  |  |
-| Brugg (nur ehem. <br>Gde. Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
+| Brugg[^13] | Brugg | AG | B/L |  |  | X | X | X |  |  |
+| Brugg (nur ehem. Gde. Schinznach-Bad) | Brugg | AG | G |  | X |  |  |  |  | X |
 | Brügg | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Brunegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
 | Brunegg | Lenzburg | AG | G |  | X | X |  |  |  |  |
@@ -368,7 +365,6 @@ Bezeichnungen der Kernkraftwerke:
 | Bühl | Seeland | BE | M |  |  |  |  |  | X | X |
 | Büron | Sursee | LU | G |  |  | X | X |  |  |  |
 | Buus | Sissach | BL | G |  |  |  |  |  | X | X |
-| Clavaleyres | Bern-Mittelland | BE | M |  |  |  | X | X |  |  |
 | Cornaux | Littoral | NE | M |  |  |  |  | X | X |  |
 | Courgevaux | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Courtepin | See / du Lac | FR | M |  |  |  | X | X |  |  |
@@ -390,15 +386,11 @@ Bezeichnungen der Kernkraftwerke:
 | Düdingen | Sense | FR | M |  |  | X | X |  |  |  |
 | Dulliken | Olten | SO | G | X |  |  |  |  |  |  |
 | Dürrenäsch | Kulm | AG | G |  | X | X |  |  |  |  |
-| Effingen | Brugg | AG | B/L |  |  |  | X | X |  |  |
-| Effingen | Brugg | AG | G |  | X |  |  |  |  | X |
 | Egerkingen | Gäu | SO | G |  |  |  |  | X | X |  |
 | Egliswil | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Ehrendingen | Baden | AG | B/L |  | X | X | X |  |  |  |
 | Eiken | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Eiken | Laufenburg | AG | G |  | X |  |  |  |  | X |
-| Elfingen | Brugg | AG | B/L |  |  |  | X | X |  |  |
-| Elfingen | Brugg | AG | G |  | X |  |  |  |  | X |
 | Endingen | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Ennetbaden | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Eppenberg-Wöschnau | Olten | SO | G |  | X | X | X |  |  | X |
@@ -410,7 +402,7 @@ Bezeichnungen der Kernkraftwerke:
 | Erlinsbach (SO) (nur ehem. Gde. Obererlinsbach) | Gösgen | SO | G |  | X | X |  |  | X | X |
 | Evilard / Leubringen | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
 | Faoug | La Broye-Vully | VD | M |  |  |  | X | X |  |  |
-| Ferenbalm (nur Weiler Haselhof) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Ferenbalm <br>(nur Weiler Haselhof) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
 | Ferenbalm <br>(ohne Weiler Haselhof) | Bern-Mittelland | BE | M |  |  | X | X | X | X |  |
 | Finsterhennen | Seeland | BE | M |  |  |  |  | X | X |  |
 | Fisibach | Zurzach | AG | B/L |  | X | X |  |  |  |  |
@@ -423,13 +415,11 @@ Bezeichnungen der Kernkraftwerke:
 | Frick | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Fulenbach | Olten | SO | G |  |  |  |  | X | X |  |
 | Full-Reuenthal | Zurzach | AG | B/L | X |  |  |  |  |  |  |
-| Galmiz | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Gals | Seeland | BE | M |  |  |  |  | X | X |  |
 | Gampelen | Seeland | BE | M |  |  |  |  | X | X |  |
 | Gansingen | Laufenburg | AG | B/L |  |  |  | X | X | X |  |
 | Gebenstorf | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Gelterkinden | Sissach | BL | G |  |  |  |  |  | X | X |
-| Gempenach | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Gipf-Oberfrick | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Gipf-Oberfrick | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Gontenschwil | Kulm | AG | G |  |  | X | X |  |  |  |
@@ -464,8 +454,6 @@ Bezeichnungen der Kernkraftwerke:
 | Holderbank (SO) | Thal | SO | G |  |  |  |  | X | X |  |
 | Hölstein | Waldenburg | BL | G |  |  |  |  | X | X |  |
 | Holziken | Kulm | AG | G |  | X | X | X |  |  |  |
-| Hornussen | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
-| Hornussen | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Hunzenschwil | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Iffwil | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Ins | Seeland | BE | M |  |  |  |  | X | X |  |
@@ -474,7 +462,6 @@ Bezeichnungen der Kernkraftwerke:
 | Ittigen | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Jegenstorf (nur ehem. Gde. Ballmoos u. Scheunen) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Jens | Seeland | BE | M |  |  |  |  |  | X | X |
-| Kaiserstuhl | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Kaisten | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Kaisten | Laufenburg | AG | G |  | X |  |  |  |  | X |
 | Kallnach (nur ehem. Gde Kallnach) | Seeland | BE | M |  |  |  |  | X | X | X |
@@ -533,7 +520,7 @@ Bezeichnungen der Kernkraftwerke:
 | Merzligen | Seeland | BE | M |  |  |  |  |  | X | X |
 | Messen | Bucheggberg | SO | M |  | X |  |  |  |  | X |
 | Mettauertal (nur ehem. Gde. Wil) | Laufenburg | AG | B/L | X |  |  |  |  |  |  |
-| Mettauertal <br>(ohne ehem. Gde. Wil) | Laufenburg | AG | B/L |  |  |  | X | X | X |  |
+| Mettauertal (ohne ehem. Gde. Wil) | Laufenburg | AG | B/L |  |  |  | X | X | X |  |
 | Meyriez | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Misery-Courtion | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Mönthal | Brugg | AG | B/L |  |  |  | X | X |  |  |
@@ -544,8 +531,8 @@ Bezeichnungen der Kernkraftwerke:
 | Möriken-Wildegg | Lenzburg | AG | B/L |  |  | X | X | X |  |  |
 | Möriken-Wildegg | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Muhen | Aarau | AG | G |  | X | X | X |  |  |  |
-| Mühleberg <br>(nördlich der Bahnlinie) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Mühleberg <br>(südlich der Bahnlinie) | Bern-Mittelland | BE | M |  | X | X | X | X |  |  |
+| Mühleberg (nördlich der Bahnlinie) | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Mühleberg (südlich der Bahnlinie) | Bern-Mittelland | BE | M |  | X | X | X | X |  |  |
 | Mülligen | Brugg | AG | B/L |  |  | X | X |  |  |  |
 | Münchenbuchsee | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Münchenwiler | Bern-Mittelland | BE | M |  |  |  | X | X |  |  |
@@ -555,7 +542,7 @@ Bezeichnungen der Kernkraftwerke:
 | Müntschemier | Seeland | BE | M |  |  |  |  | X | X |  |
 | Murgenthal | Zofingen | AG | G |  |  |  | X | X |  |  |
 | Muri bei Bern | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
-| Murten | See / du Lac | FR | M |  |  |  | X | X |  |  |
+| Murten[^14] | See / du Lac | FR | M |  |  |  | X | X |  |  |
 | Nebikon | Willisau | LU | G |  |  | X | X |  |  |  |
 | Neerach | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
 | Neuendorf | Gäu | SO | G |  |  |  |  | X | X |  |
@@ -597,19 +584,17 @@ Bezeichnungen der Kernkraftwerke:
 | Pfaffnau | Willisau | LU | G |  |  |  | X | X |  |  |
 | Plateau de Diesse (nur ehem. Gde. Prêles) | Berner Jura | BE | M |  |  |  |  | X | X |  |
 | Port | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
-| Radelfingen (nur Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M | X |  |  |  |  |  |  |
-| Radelfingen (ohne <br>Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M |  | X |  |  | X | X | X |
+| Radelfingen <br>(nur Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M | X |  |  |  |  |  |  |
+| Radelfingen (ohne Matzwil, Oberruntigen, Oltigen, Talmatt) | Seeland | BE | M |  | X |  |  | X | X | X |
 | Ramlinsburg | Liestal | BL | G |  |  |  |  | X | X |  |
 | Rapperswil (BE) | Seeland | BE | M |  | X |  |  |  |  | X |
 | Regensberg | Dielsdorf | ZH | B/L |  | X | X |  |  |  |  |
 | Reiden | Willisau | LU | G |  |  | X | X |  |  |  |
 | Reitnau | Zofingen | AG | G |  |  | X | X |  |  |  |
-| Rekingen (AG) | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Remigen | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Rickenbach (BL) | Sissach | BL | G |  |  |  |  |  | X | X |
 | Rickenbach (SO) | Olten | SO | G |  |  |  |  | X | X |  |
 | Ried bei Kerzers | See / du Lac | FR | M |  |  |  | X | X | X |  |
-| Rietheim | Zurzach | AG | B/L |  | X | X | X |  |  |  |
 | Riniken | Brugg | AG | B/L |  |  | X | X | X |  |  |
 | Roggliswil | Willisau | LU | G |  |  |  | X | X |  |  |
 | Roggwil (BE) | Oberaargau | BE | G |  |  |  | X | X |  |  |
@@ -617,7 +602,6 @@ Bezeichnungen der Kernkraftwerke:
 | Rothrist | Zofingen | AG | G |  |  |  | X | X |  |  |
 | Rüeggisberg | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Rüfenach | Brugg | AG | B/L |  |  | X | X | X |  |  |
-| Rümikon | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Rümlingen | Sissach | BL | G |  |  |  |  |  | X | X |
 | Rünenberg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Rupperswil | Lenzburg | AG | B/L |  |  |  | X | X |  |  |
@@ -645,7 +629,7 @@ Bezeichnungen der Kernkraftwerke:
 | Schwarzenburg | Bern-Mittelland | BE | M |  |  | X | X |  |  |  |
 | Schwarzhäusern | Oberaargau | BE | G |  |  |  | X | X |  |  |
 | Seedorf (BE) (nur Trümlen) | Seeland | BE | M | X |  |  |  |  |  |  |
-| Seedorf (BE) <br>(ohne Trümlen) | Seeland | BE | M |  | X |  |  |  | X | X |
+| Seedorf (BE) (ohne Trümlen) | Seeland | BE | M |  | X |  |  |  | X | X |
 | Seengen | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Seon | Lenzburg | AG | G |  | X | X |  |  |  |  |
 | Siglistorf | Zurzach | AG | B/L |  | X | X |  |  |  |  |
@@ -663,10 +647,10 @@ Bezeichnungen der Kernkraftwerke:
 | Stettlen | Bern-Mittelland | BE | M |  | X | X |  |  |  |  |
 | Strengelbach | Zofingen | AG | G |  |  | X | X | X |  |  |
 | Studen (BE) | Seeland | BE | M |  |  |  |  |  | X | X |
-| Stüsslingen[^12] | Gösgen | SO | G | X |  |  |  |  |  |  |
+| Stüsslingen | Gösgen | SO | G | X |  |  |  |  |  |  |
 | Suhr | Aarau | AG | G |  | X | X |  |  |  | X |
 | Sutz-Lattrigen | Biel/Bienne | BE | M |  |  |  |  |  | X | X |
-| Tafers[^13] | Sense | FR | M |  |  | X | X |  |  |  |
+| Tafers | Sense | FR | M |  |  | X | X |  |  |  |
 | Täuffelen | Seeland | BE | M |  |  |  |  |  | X | X |
 | Tecknau | Sissach | BL | G |  |  |  |  |  | X | X |
 | Tegerfelden | Zurzach | AG | B/L |  | X | X | X |  |  |  |
@@ -717,12 +701,11 @@ Bezeichnungen der Kernkraftwerke:
 | Wintersingen | Sissach | BL | G |  |  |  |  |  | X | X |
 | Winznau | Gösgen | SO | G | X |  |  |  |  |  |  |
 | Wisen (SO) | Gösgen | SO | G |  |  |  |  | X | X | X |
-| Wislikofen | Zurzach | AG | B/L |  | X | X |  |  |  |  |
 | Wittinsburg | Sissach | BL | G |  |  |  |  |  | X | X |
 | Wittnau | Laufenburg | AG | B/L |  |  |  |  | X | X |  |
 | Wittnau | Laufenburg | AG | G |  | X |  |  |  | X | X |
-| Wohlen bei Bern (teilweise)[^14] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
-| Wohlen bei Bern (teilweise)[^15] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
+| Wohlen bei Bern <br>(teilweise)[^15] | Bern-Mittelland | BE | M | X |  |  |  |  |  |  |
+| Wohlen bei Bern <br>(teilweise)[^16] | Bern-Mittelland | BE | M |  | X | X |  |  |  | X |
 | Wohlenschwil | Baden | AG | B/L |  |  | X | X |  |  |  |
 | Wölflinswil | Laufenburg | AG | B/L |  |  |  | X | X |  |  |
 | Wölflinswil | Laufenburg | AG | G |  | X |  |  |  |  | X |
@@ -739,18 +722,23 @@ Bezeichnungen der Kernkraftwerke:
 | Zofingen | Zofingen | AG | G |  |  | X | X | X |  |  |
 | Zollikofen | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 | Zunzgen | Sissach | BL | G |  |  |  |  |  | X | X |
+| Zurzach[^17] | Zurzach | AG | B/L |  | X[^18] | X[^19] | X |  |  |  |
 | Zuzgen | Rheinfelden | AG | G |  |  |  |  |  | X | X |
 | Zuzwil (BE) | Bern-Mittelland | BE | M |  | X |  |  |  |  | X |
 
-Anmerkung:Die Zuordnung der Gemeinden zu den Zonen ist einsehbar auf der Homepage des ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
+Anmerkung:
+
+Die Zuordnung der Gemeinden zu den Zonen ist einsehbar auf der Homepage des ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
 
 ## Spezielle Gefährdungszone PSI/ZWILAG (Zone 1)
 
 <sup>1</sup> Die spezielle Gefährdungszone PSI/ZWILAG umfasst die Gemeinden Döttingen Gebiet südlich der Surb, Böttstein ohne Ortsteile Kleindöttingen und Burlen, Untersiggenthal Gebiet Siggenthal Station, Villigen und Würenlingen.
 
-<sup>2</sup> Die Gebiete werden gemäss Verordnung vom 21. Mai 2008[^16] über Geoinformation vom ENSI erhoben, nachgeführt und verwaltet.
+<sup>2</sup> Die Gebiete werden gemäss Geoinformationsverordnung vom 21. Mai 2008[^20] vom ENSI erhoben, nachgeführt und verwaltet.
 
-Anmerkung:Die spezielle Zone PSI/ZWILAG ist einsehbar auf der Homepage des ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
+Anmerkung:
+
+Die spezielle Zone PSI/ZWILAG ist einsehbar auf der Homepage des ENSI: www.ensi.ch/de/ > Notfallschutz > Notfallschutz und Zonenpläne
 
 Anhang 4
 
@@ -758,8 +746,8 @@ Anhang 4
 
 # Planungsgebiete
 
-- 1. Das Planungsgebiet für die Verteilung der Jodtabletten umfasst die gesamte Schweiz. Verteilung, Lagerung, Abgabe und Kontrollen richten sich nach den Artikeln 3–9 der Jodtabletten-Verordnung vom 22. Januar 2014[^17]30.
-- 2. Die Anordnung der Einnahme von Jodtabletten richtet sich nach dem Dosis-Massnahmenkonzept nach Anhang 2 der der Bevölkerungsschutzverordnung vom 11. November 2020[^18].
+- 1. Das Planungsgebiet für die Verteilung der Jodtabletten umfasst die gesamte Schweiz. Verteilung, Lagerung, Abgabe und Kontrollen richten sich nach den Artikeln 3–9 der Jodtabletten-Verordnung vom 22. Januar 2014[^21]30.
+- 2. Die Anordnung der Einnahme von Jodtabletten richtet sich nach dem Dosis-Massnahmenkonzept nach Anhang 2 der der Bevölkerungsschutzverordnung vom 11. November 2020[^22].
 
 Anhang 5
 
@@ -769,16 +757,16 @@ Anhang 5
 
 I
 
-Die Notfallschutzverordnung vom 20. Oktober 2010[^19] wird aufgehoben.
+Die Notfallschutzverordnung vom 20. Oktober 2010[^23] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^20]
+…[^24]
 
 [^1]: SR 732.1
-[^2]: [AS 2003 4187 4327, 2005 2881 Ziff. II Abs. 1 Bst. c, 2006 2197 Anhang Ziff. 47, 2009 6617 Anhang Ziff. 3, 2010 6015 Anhang Ziff. 4, 2011 5891, 2014 3545 Art. 23, 2015 187, 2016 4277 Anhang Ziff. 7, 2018 5343 Anhang Ziff. 7. AS 2020 4995 Anhang Ziff. I]. Siehe heute: das BG vom 20. Dezember 2019 (SR 520.1).
+[^2]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7. AS 2020 4995 Anhang Ziff. I]. Siehe heute: das BG vom 20. Dezember 2019 (SR 520.1).
 [^3]: SR 510.620
 [^4]: Fassung gemäss Anhang 3 Ziff. II 6 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
 [^5]: SR 520.12
@@ -787,13 +775,17 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SR 520.17
 [^9]: SR 520.12
 [^10]: Fassung gemäss Anhang 3 Ziff. II 6 der Bevölkerungsschutzverordnung vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5087).
-[^11]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet
-[^12]: Fusion der Gemeinden Rohr und Stüsslingen
-[^13]: Fusion der Gemeinden Alterswil, St. Antoni und Tafers
-[^14]: nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
-[^15]: ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
-[^16]: SR 510.620
-[^17]: 30 SR 814.52
-[^18]: SR 520.12
-[^19]: [AS 2010 5191, 2018 4335]
-[^20]: Die Änderungen können unter AS 2018 4953 konsultiert werden.
+[^11]: Fusion der Gemeinden Bözen, Effingen, Elfingen und Hornussen.
+[^12]: Fusion der Gemeinden Bözen, Effingen, Elfingen und Hornussen.
+[^13]: Die ehemalige Gemeinde Schinznach-Bad ist nur den Sektoren 3 und 4 zugeordnet.
+[^14]: Fusion der Gemeinden Clavaleyres, Galmiz, Gempenach und Murten.
+[^15]: Nur Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^16]: Ohne Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher.
+[^17]: Fusion der Gemeinden Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon, Wislikofen und Bad Zurzach.
+[^18]: Die ehemaligen Gemeinden Kaiserstuhl, Rekingen, Rümikon und Wislikofen sind nur den Sektoren 1 und 2 zugeordnet.
+[^19]: Die ehemaligen Gemeinden Kaiserstuhl, Rekingen, Rümikon und Wislikofen sind nur den Sektoren 1 und 2 zugeordnet.
+[^20]: SR 510.620
+[^21]: 30 SR 814.52
+[^22]: SR 520.12
+[^23]: [AS 2010 5191; 2018 4335]
+[^24]: Die Änderungen können unter AS 2018 4953 konsultiert werden.
