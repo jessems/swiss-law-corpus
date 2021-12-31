@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6809/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts cantonaux directs
 
 (LICD)
 
-du 06.06.2000 (version entrée en vigueur le 01.01.2021)
+du 06.06.2000 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -410,8 +410,19 @@ Décrète:
 - c) les versements à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute utilisation contraire à leur but soit exclue;
 - d) les intérêts des dettes commerciales ainsi que les intérêts versés sur les participations visées à l'article 19 al. 2;
 - e) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de reconversion compris.
+- f) les sanctions visant à réduire le bénéfice, dans la mesure où elles n'ont pas de caractère pénal.
 
-<sup>3</sup> Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers ne sont pas déductibles.
+<sup>3</sup> Ne sont notamment pas déductibles:
+
+- a) les versements de commissions occultes au sens du droit pénal suisse;
+- b) les dépenses qui permettent la commission d'infractions ou qui constituent la contrepartie à la commission d'infractions;
+- c) les amendes et les peines pécuniaires;
+- d) les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+
+<sup>4</sup> Des sanctions au sens de l'alinéa 3 let. c et d prononcées par une autorité pénale ou administrative étrangère sont déductibles:
+
+- a) si la sanction est contraire à l'ordre public suisse; ou
+- b) si le contribuable peut démontrer de manière crédible qu'il a entrepris tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
 
 ###### Art. 29 Activité lucrative indépendante – Amortissements
 
@@ -570,7 +581,7 @@ Décrète:
 
 <sup>5</sup> Le contribuable qui, par l'effet des déductions sociales prévues à l'article 36, n'est pas atteint par l'impôt sur le revenu doit un impôt minimal de 50 francs. Cette règle n'est pas applicable si le contribuable bénéficie de la déduction de l'article 36 al. 1 let. i.
 
-<sup>6</sup> Lorsque des immeubles sont transférés dans la fortune privée, un abattement de 50 % est accordé sur la part de l'impôt afférent auxdits immeubles si leur aliénation n'intervient pas dans les cinq ans. Dans le cas contraire, l'impôt est rappelé en application des articles 192 et suivants. Le présent alinéa ne s'applique pas en cas d'application de l'article 38b.
+<sup>6</sup> Lorsque des immeubles sont transférés dans la fortune privée, un abattement de 50 % est accordé sur la part de l'impôt afférent auxdits immeubles si leur aliénation n'intervient pas dans les cinq ans. Dans le cas contraire, l'impôt est rappelé en application des articles 192 et suivants. L'abattement de 50 % est également accordé en cas de transfert à titre gratuit aux enfants, suite au transfert dans la fortune privée. Le présent alinéa ne s'applique pas en cas d'application de l'article 38b.
 
 ###### Art. 38 Cas particuliers – Versements de capitaux remplaçant des revenus périodiques
 
@@ -827,6 +838,8 @@ Décrète:
 - h) pour les montants supérieurs à 1'200'000 francs:
 
 <sup>2</sup> Les fractions de fortune sont arrondies au millier inférieur.
+
+<sup>3</sup> Le taux d'impôt moyen déterminé conformément à l'alinéa 1a est réduit de 40 % pour la part de la fortune privée afférant aux droits de participation du capital-actions ou du capital social d'une société de capitaux ou d'une société coopérative suisse et dont les titres ne sont pas cotés en bourse ou régulièrement négociés hors bourse.
 
 ###### Art. 62a Compensation des effets de la progression à froid
 
@@ -1252,8 +1265,19 @@ sont soumises à l'impôt à la source sur ces prestations.
 - c) les dons en espèces et sous forme d'autres valeurs patrimoniales, jusqu'à concurrence de 20 % du bénéfice net, en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l'impôt en raison de leurs buts de service public ou d'utilité publique ou en faveur de la Confédération, des cantons, des communes et de leurs établissements. Dans des cas particuliers à intérêt public prépondérant, le Conseil d'Etat peut autoriser une déduction plus élevée; il statue à titre définitif;
 - d) les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations ainsi que les parts de bénéfice des compagnies d'assurances destinées à être réparties entre les assurés;
 - e) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de reconversion compris.
+- f) les sanctions visant à réduire le bénéfice, dans la mesure où elles n'ont pas de caractère pénal.
 
-<sup>2</sup> Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers ne font pas partie des charges justifiées par l'usage commercial.
+<sup>2</sup> Ne font notamment pas partie des charges justifiées par l'usage commercial:
+
+- a) les versements de commissions occultes au sens du droit pénal suisse;
+- b) les dépenses qui permettent la commission d'infractions ou qui constituent la contrepartie à la commission d'infractions;
+- c) les amendes;
+- d) les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+
+<sup>3</sup> Des sanctions au sens de l'alinéa 2 let. c et d prononcées par une autorité pénale ou administrative étrangère sont déductibles:
+
+- a) si la sanction est contraire à l'ordre public suisse; ou
+- b) si le contribuable peut démontrer de manière crédible qu'il a entrepris tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
 
 ###### Art. 101a Détermination du bénéfice net – Déduction supplémentaire des dépenses de recherche et de développement
 
@@ -1706,7 +1730,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 147 Notification
 
-<sup>1</sup> Les décisions de taxation et les amendes d'ordre sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés. La notification se fait par courrier normal.
+<sup>1</sup> Les décisions de taxation et les amendes sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés. La notification se fait par courrier normal.
 
 <sup>2</sup> Lorsque le contribuable n'a pas de domicile connu ou qu'il se trouve à l'étranger, sans avoir de représentant en Suisse, les décisions et prononcés lui sont notifiés valablement par publication dans la Feuille officielle.
 
@@ -2022,7 +2046,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>3</sup> La décision, brièvement motivée avec indication des voies de droit, est notifiée par écrit au contribuable et au conseil communal concerné.
 
-<sup>4</sup> La procédure de réclamation est gratuite. Toutefois, l'article 155 al. 2 est applicable par analogie.
+<sup>4</sup> La procédure de réclamation est gratuite. Toutefois, l'article 218a al. 2 est applicable par analogie.
 
 ## 5.7 Procédure de recours
 
@@ -3082,6 +3106,7 @@ BL/AGS 2000 f 267 / d 259
 | 16.10.2020 | Art. 62 al. 1 | abrogé | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 62 al. 1a | introduit | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 62 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 al. 3 | introduit | 01.01.2022 | 2020_140 |
 | 16.10.2020 | Art. 71 | titre modifié | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 71 al. 1 | modifié | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 71 al. 2 | modifié | 01.01.2021 | 2020_140 |
@@ -3132,6 +3157,23 @@ BL/AGS 2000 f 267 / d 259
 | 16.10.2020 | Art. 172 al. 3 | introduit | 01.01.2021 | 2020_140 |
 | 16.10.2020 | Art. 158 al. 3 | introduit | 01.01.2021 | 2020_141 |
 | 12.03.2021 | Art. 61 al. 3 | abrogé | 01.01.2021 | 2021_036 |
+| 06.10.2021 | Art. 147 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 03.11.2021 | Art. 28 al. 2, f) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 al. 3 | modifié | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 al. 3, a) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 al. 3, b) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 al. 3, c) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 al. 3, d) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 28 al. 4 | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 37 al. 6 | modifié | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 al. 1, f) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 al. 2 | modifié | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 al. 2, a) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 al. 2, b) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 al. 2, c) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 al. 2, d) | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 101 al. 3 | introduit | 01.01.2022 | 2021_142 |
+| 03.11.2021 | Art. 179 al. 4 | modifié | 01.01.2022 | 2021_142 |
 
 # Tableau des modifications – Par article
 
@@ -3183,6 +3225,13 @@ BL/AGS 2000 f 267 / d 259
 | Art. 27 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 27 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 28 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 28 al. 2, f) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 al. 3 | modifié | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 al. 3, a) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 al. 3, b) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 al. 3, c) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 al. 3, d) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 28 al. 4 | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 29 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 31 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 32a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
@@ -3220,6 +3269,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 37 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 37 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 37 | modifié | 08.10.2013 | 01.01.2014 | 2013_083 |
+| Art. 37 al. 6 | modifié | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 38a | introduit | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 38b | introduit | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 39 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
@@ -3242,6 +3292,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 62 al. 1 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 al. 1a | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 al. 3 | introduit | 16.10.2020 | 01.01.2022 | 2020_140 |
 | Art. 62a | introduit | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 62a | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 66 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
@@ -3306,6 +3357,13 @@ BL/AGS 2000 f 267 / d 259
 | Art. 101 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 101 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 101 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 101 al. 1, f) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 al. 2 | modifié | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 al. 2, a) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 al. 2, b) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 al. 2, c) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 al. 2, d) | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
+| Art. 101 al. 3 | introduit | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 101a | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 103 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 103 al. 2 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
@@ -3369,6 +3427,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 143 al. 5 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143 al. 6 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143a | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 147 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 149 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 150 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 150 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
@@ -3396,6 +3455,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 176 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 176 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 176 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 179 al. 4 | modifié | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 180 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 180 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 180 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
