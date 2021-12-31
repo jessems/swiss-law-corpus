@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/208888/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Verordnung zur Bezeichnung der Verwaltungseinheiten der
 Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.10.2020)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -92,7 +92,7 @@ Der Direktion der Institutionen und der Land- und Forstwirtschaft sind folgende 
 a) das Generalsekretariat (GS-ILFD);
 b) das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (IAEZA);
 c) das Amt für Gemeinden (GemA);
-d) das Amt für Landwirtschaft (LwA);
+d) …
 e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
 2
 
@@ -107,7 +107,7 @@ g) das Amt für Wald und Natur (WNA).
 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Oberämter;
 b) …
-c) das Landwirtschaftliche Institut des Kantons Freiburg (LIG);
+c) Grangeneuve;
 d) die Nutztierversicherungsanstalt (Sanima);
 e) …
 Art. 4
@@ -582,8 +582,14 @@ Anhang 1
 
 31.08.2021
 31.08.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Art. 4 Abs. 2, c)
+Anhang 1
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 2, c)
 Anhang 1
 
 Änderungstyp
@@ -610,6 +616,9 @@ geändert
 aufgehoben
 Titel und Inhalt geändert
 eingefügt
+Inhalt geändert
+aufgehoben
+geändert
 Inhalt geändert
 
 Inkrafttreten
@@ -662,9 +671,15 @@ Quelle (ASF seit 2002)
 
 01.10.2020
 01.10.2020
+01.01.2022
+01.01.2022
+01.01.2022
 
 2021_103
 2021_103
+2021_186
+2021_186
+2021_186
 
 Inkrafttreten
 01.01.2003
@@ -684,9 +699,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2012
-01.01.2018
-01.01.2003
-01.03.2007
 
 Quelle (ASF seit 2002)
 2002_078
@@ -706,9 +718,6 @@ Quelle (ASF seit 2002)
 2010_138
 2010_144
 2011_148
-2017_107
-2002_131
-2007_044
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -729,15 +738,9 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
-Art. 2
-Art. 3
-Art. 3
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -773,19 +776,21 @@ Beschluss
 14.12.2010
 14.12.2010
 20.12.2011
-05.12.2017
-03.12.2002
-27.03.2007
 
 8
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 2
 Art. 3
 Art. 3
 Art. 3
 Art. 3
+Art. 3
+Art. 3
+Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, g)
+Art. 3 Abs. 2, c)
 Art. 4
 Art. 4
 Art. 4
@@ -828,16 +833,16 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -882,18 +887,18 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 Beschluss
+05.12.2017
+03.12.2002
+27.03.2007
 10.12.2007
 15.09.2009
 03.12.2012
 16.03.2015
+14.12.2021
 02.04.2019
+14.12.2021
 03.12.2002
 06.12.2011
 14.12.2015
@@ -936,20 +941,20 @@ Beschluss
 13.03.2012
 27.05.2014
 16.03.2015
-16.06.2015
-07.12.2015
-14.12.2015
-08.11.2016
-05.12.2017
 
 9
 
 Inkrafttreten
+01.01.2018
+01.01.2003
+01.03.2007
 01.01.2008
 01.01.2010
 01.01.2013
 01.04.2015
+01.01.2022
 01.04.2019
+01.01.2022
 01.01.2003
 01.01.2012
 01.01.2015
@@ -992,19 +997,19 @@ Inkrafttreten
 15.03.2012
 01.07.2014
 01.04.2015
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2017
-01.01.2018
 
 122.0.13
 Quelle (ASF seit 2002)
+2017_107
+2002_131
+2007_044
 2007_126
 2009_102
 2012_115
 2015_025
+2021_186
 2019_023
+2021_186
 2002_131
 2011_135
 2015_137
@@ -1047,11 +1052,6 @@ Quelle (ASF seit 2002)
 2012_023
 2014_052
 2015_025
-2015_054
-2015_134
-2015_137
-2016_149
-2017_107
 
 122.0.13
 
@@ -1059,25 +1059,57 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Berührtes Element
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 
 Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Titel und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Beschluss
+16.06.2015
+07.12.2015
+14.12.2015
+08.11.2016
+05.12.2017
 02.04.2019
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2017
+01.01.2018
 01.04.2019
+
+Quelle (ASF seit 2002)
+2015_054
+2015_134
+2015_137
+2016_149
+2017_107
 2019_023
 
 31.08.2021
+14.12.2021
 
 01.10.2020
-
-10
+01.01.2022
 
 2021_103
+2021_186
+
+10
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
