@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.5"
 title: "Gesetz über die Information und den Zugang zu Dokumenten"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/211146/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6424"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 17.5
 Gesetz über die Information und den Zugang zu
 Dokumenten (InfoG)
-vom 09.09.2009 (Fassung in Kraft getreten am 01.01.2017)
+vom 09.09.2009 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004, namentlich die Artikel 19 Abs. 2, 31 Abs. 2, 51 Abs. 2, 52 Abs. 1, 84 Abs. 1,
@@ -228,7 +228,6 @@ Bei Amtsantritt der betreffenden Personen sowie bei jeder Änderung müssen dem 
 werden:
 a) berufliche Tätigkeiten;
 b) Tätigkeiten in Führungs- und Aufsichtsgremien sowie Beiräten juristischer Personen des privaten und des öffentlichen Rechts;
-
 5
 
 17.5
@@ -808,6 +807,11 @@ Beschluss
 05.10.2016
 05.10.2016
 05.10.2016
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 Berührtes Element
 Erlass
@@ -826,6 +830,11 @@ Art. 36
 Art. 37
 Art. 40
 Art. 43
+Art. 33a Abs. 1
+Art. 34 Abs. 3
+Art. 39 Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 1, bbis)
 
 Änderungstyp
 Grunderlass
@@ -844,6 +853,11 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.01.2011
@@ -862,6 +876,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2009_096
@@ -880,6 +899,11 @@ Quelle (ASF seit 2002)
 2016_125
 2016_125
 2016_125
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
 
 Inkrafttreten
 01.01.2011
@@ -892,11 +916,16 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2017
+01.01.2022
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
 01.01.2017
-01.01.2017
+01.01.2022
+01.01.2022
 01.01.2017
 
 Quelle (ASF seit 2002)
@@ -910,11 +939,16 @@ Quelle (ASF seit 2002)
 2016_125
 2016_125
 2016_125
+2021_121
+2016_125
+2021_121
 2016_125
 2016_125
 2016_125
+2021_121
 2016_125
-2016_125
+2021_121
+2021_121
 2016_125
 
 Änderungstabelle – Nach Artikel
@@ -929,11 +963,16 @@ Art. 25
 Art. 27
 Art. 29
 Art. 33a
+Art. 33a Abs. 1
 Art. 34
+Art. 34 Abs. 3
 Art. 35
 Art. 36
 Art. 37
+Art. 39 Abs. 1
 Art. 40
+Art. 40 Abs. 1
+Art. 40 Abs. 1, bbis)
 Art. 43
 
 Änderungstyp
@@ -952,6 +991,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 
 Beschluss
@@ -965,11 +1009,22 @@ Beschluss
 05.10.2016
 05.10.2016
 05.10.2016
+07.10.2021
+05.10.2016
+07.10.2021
 05.10.2016
 05.10.2016
 05.10.2016
+07.10.2021
 05.10.2016
-05.10.2016
+07.10.2021
+07.10.2021
 05.10.2016
 
 18
+
+17.5
+
+Information und Zugang zu Dokumenten – G
+
+19

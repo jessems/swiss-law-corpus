@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "17.5"
 title: "Gesetz über die Information und den Zugang zu Dokumenten"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/211146/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6424"
 format: "pdf"
 ---
 
 17.5
 Loi sur l'information et l'accès aux documents (LInf)
-du 09.09.2009 (version entrée en vigueur le 01.01.2017)
+du 09.09.2009 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004, notamment ses articles 19 al. 2, 31 al. 2, 51 al. 2, 52 al. 1, 84 al. 1, 88, 96 al. 2 et 131 al. 3;
@@ -722,7 +722,6 @@ Modifications
 Les lois suivantes sont modifiées selon les dispositions figurant dans l'annexe 1), qui fait partie intégrante de la présente loi:
 1.
 la loi du 6 septembre 2006 sur le Grand Conseil (LGC) (RSF 121.1);
-
 1)
 
 Annexe modificatrice non reproduite dans le RSF.
@@ -815,6 +814,11 @@ Elément touché
 05.10.2016
 05.10.2016
 05.10.2016
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 Acte
 Préambule
@@ -832,6 +836,11 @@ Art. 36
 Art. 37
 Art. 40
 Art. 43
+Art. 33a al. 1
+Art. 34 al. 3
+Art. 39 al. 1
+Art. 40 al. 1
+Art. 40 al. 1, bbis)
 
 Type de
 modification
@@ -851,6 +860,11 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -870,6 +884,11 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -885,12 +904,16 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2017
+01.01.2022
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
 01.01.2017
-01.01.2017
-01.01.2017
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -910,6 +933,11 @@ Source (ROF depuis 2002)
 2016_125
 2016_125
 2016_125
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
 
 Tableau des modifications – Par article
 Elément touché
@@ -923,12 +951,16 @@ Art. 25
 Art. 27
 Art. 29
 Art. 33a
+Art. 33a al. 1
 Art. 34
+Art. 34 al. 3
 Art. 35
 Art. 36
 Art. 37
+Art. 39 al. 1
 Art. 40
-Art. 43
+Art. 40 al. 1
+Art. 40 al. 1, bbis)
 
 Type de
 modification
@@ -947,7 +979,11 @@ modifié
 modifié
 modifié
 modifié
-abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Adoption
 09.09.2009
@@ -960,12 +996,16 @@ Adoption
 05.10.2016
 05.10.2016
 05.10.2016
+07.10.2021
+05.10.2016
+07.10.2021
 05.10.2016
 05.10.2016
 05.10.2016
+07.10.2021
 05.10.2016
-05.10.2016
-05.10.2016
+07.10.2021
+07.10.2021
 
 17
 
@@ -979,9 +1019,35 @@ Adoption
 2016_125
 2016_125
 2016_125
+2021_121
+2016_125
+2021_121
 2016_125
 2016_125
 2016_125
+2021_121
 2016_125
-2016_125
+2021_121
+2021_121
+
+17.5
+
+Information et accès aux documents – L
+Elément touché
+Art. 43
+
+Type de
+modification
+abrogé
+
+Adoption
+05.10.2016
+
+18
+
+Entrée en
+vigueur
+01.01.2017
+
+Source (ROF depuis 2002)
 2016_125
