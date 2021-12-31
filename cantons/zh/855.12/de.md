@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.12"
 title: "Verordnung über die Ausbildungspflicht in der Langzeitpflege"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/134427/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24087"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ b. kantonaler Ausbildungsbedarf: Zahl der Personen, die gleichzeitig
 in Ausbildung stehen müssen, damit der Nachwuchsbedarf gedeckt
 ist,
 
-1. 4. 19 - 104
+1. 1. 22 - 115
 
 1
 
@@ -212,7 +212,7 @@ d. Studierende der Tertiärstufe die erforderlichen Prüfungen nicht bestehen od
 e. dokumentierte, branchenübliche Rekrutierungsbemühungen der
 Institution erfolglos bleiben.
 
-1. 4. 19 - 104
+1. 1. 22 - 115
 
 3
 
@@ -259,8 +259,8 @@ der Ausgleichszahlungen mit.
 2 Die Institutionen können bei der Durchführungsstelle Einsprache
 erheben.
 3 Können sich die Durchführungsstelle und eine Institution nicht
-einigen, legt die Abteilung Gesundheitsberufe und Bewilligungen der
-Gesundheitsdirektion die Ausgleichszahlung in einer Verfügung fest.
+einigen, legt das Amt für Gesundheit die Ausgleichszahlung in einer
+Verfügung fest.5
 
 4
 
@@ -277,8 +277,10 @@ OS 74, 142; Begründung siehe ABl 2018-12-07.
 Inkrafttreten: 1. Januar 2019.
 3 LS 810.1.
 4 SR 832.112.31.
+5 Fassung gemäss RRB vom 8. September 2021 (OS 76, 455; ABl 2021-09-24).
+In Kraft seit 1. Januar 2022.
 2
 
-1. 4. 19 - 104
+1. 1. 22 - 115
 
 5
