@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/1"
 title: "Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/194090/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7323"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VI C/1/1
 Steuergesetz *
 (StG)
-Vom 7. Mai 2000 (Stand 1. Januar 2020)
+Vom 7. Mai 2000 (Stand 1. Januar 2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -2201,15 +2201,14 @@ VI C/1/1
 Aufenthalt im Kanton
 Art. 86
 
-Der Quellensteuer unterworfene Personen
+Der Quellensteuer unterworfene Arbeitnehmer *
 
-Ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr Einkommen aus unselbstständiger
-Erwerbstätigkeit einem Steuerabzug an der Quelle unterworfen. Dieser tritt
-an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern. Davon ausgenommen sind Einkünfte, die der Besteuerung nach Artikel 35a unterstehen. Vorbehalten bleibt die ordentliche Veranlagung nach Artikel 92 Absatz 2. *
+Arbeitnehmer ohne Niederlassungsbewilligung, die in der Schweiz jedoch
+steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit einer Quellensteuer. Davon
+ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Artikel 35a unterstehen. *
 2
-Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden
-im ordentlichen Verfahren eingeschätzt, wenn einer der Ehegatten das
-Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer
+Bürgerrecht oder die Niederlassungsbewilligung besitzt. *
 1
 
 Art. 87
@@ -2217,10 +2216,16 @@ Art. 87
 Steuerbare Leistungen
 
 Die Quellensteuer wird von den Bruttoeinkünften berechnet.
-Steuerbar sind alle Einkünfte aus Arbeitsverhältnis, mit Einschluss der
-Nebeneinkünfte, wie Entschädigungen für Sonderleistungen, Provisionen,
-Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, Mitarbeiterbeteiligungen und andere geldwerte Vorteile, sowie die Ersatzeinkünfte, wie Taggelder aus Kranken- und Unfallversicherung
-und Arbeitslosenversicherung. *
+Steuerbar sind: *
+1. *
+die Einkommen aus unselbstständiger Erwerbstätigkeit nach Artikel 86 Absatz 1, die Nebeneinkünfte wie geldwerte Vorteile aus
+Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die
+vom Arbeitgeber getragenen Kosten der berufsorientierten Ausund Weiterbildung nach Artikel 17 Absatz 1a;
+2. *
+die Ersatzeinkünfte; und
+3. *
+die Leistungen nach Artikel 18 Absatz 3 des Bundesgesetzes über
+die Alters- und Hinterlassenenversicherung 1) (AHVG).
 3
 Naturalleistungen und Trinkgelder werden in der Regel nach den für die
 eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen
@@ -2230,42 +2235,43 @@ bewertet.
 
 Art. 88
 
-Steuertarife: Grundlage
+Quellensteuerabzug *
 
-Die kantonale Steuerverwaltung berechnet die Steuertarife entsprechend
-den für die Einkommenssteuer geltenden Steuersätzen und den Steuerfüssen. Die Tarife unterliegen der Genehmigung durch den Regierungsrat. Im
-ganzen Kanton gelten die gleichen Tarife.
+Die kantonale Steuerverwaltung berechnet die Höhe des Quellensteuerabzugs auf der Grundlage der für die Einkommenssteuer natürlicher Personen
+geltenden Steuertarife. Die Tarife unterliegen der Genehmigung durch den
+Regierungsrat. Im ganzen Kanton gelten die gleichen Tarife. *
 2
 Der Steuerabzug umfasst die Kantons- und Gemeindesteuern, die kantonalen Zuschläge sowie die direkte Bundessteuer. *
 3
 Der Anteil für die Gemeindesteuern berechnet sich nach dem arithmetischen Mittel der Gemeindesteuern im Kanton.
 1
 
+1)
+
+SR 831.10
+
 43
 
 VI C/1/1
-Art. 89
-
-Steuertarife: Ausgestaltung
-
 Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten
-(Art. 26 dieses Gesetzes) und Versicherungsprämien (Art. 31 Abs. 1 Ziff. 4, 6
-und 7 dieses Gesetzes) sowie Abzüge für Familienlasten (Art. 33 dieses Gesetzes) berücksichtigt.
-2
-Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe
-lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen,
-die ihrem Gesamteinkommen (Art. 7 Abs. 1 dieses Gesetzes) Rechnung tragen und die Pauschalen und Abzüge nach Absatz 1 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten (Art. 31 Abs. 2 dieses Gesetzes) berücksichtigen.
-1
+(Art. 26) und Versicherungsprämien (Art. 31 Abs. 1 Ziff. 4, 6 und 7) sowie Abzüge für Familienlasten (Art. 33) berücksichtigt. *
+5
+Der Quellensteuerabzug für die in rechtlich und tatsächlich ungetrennter
+Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen (Art. 7 Abs. 1) Rechnung tragen und die
+Pauschalen und Abzüge nach Absatz 1 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten (Art. 31 Abs. 2) berücksichtigen. *
+6
+Die Eidgenössische Steuerverwaltung legt zusammen mit den Kantonen
+einheitlich fest, wie insbesondere der 13. Monatslohn, Gratifikationen, unregelmässige Beschäftigung, Stundenlöhne, Teilzeit- oder Nebenerwerb sowie
+Leistungen nach Artikel 18 Absatz 3 AHVG und welche satzbestimmenden
+Elemente zu berücksichtigen sind. Weiter regelt sie, wie bei Tarifwechsel,
+rückwirkenden Gehaltsanpassungen und -korrekturen sowie Leistungen vor
+Beginn und nach Beendigung der Anstellung zu verfahren ist. *
+4
 
-Art. 90
-
-Abgegoltene Steuer
-
-Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren vom Erwerbseinkommen zu veranlagenden Steuern. Artikel 92 dieses Gesetzes
-bleibt vorbehalten.
-1
-
+Art. 89–90 *
 Art. 91
+
+……
 
 Pflichten des Schuldners der steuerbaren Leistung
 
@@ -2281,43 +2287,91 @@ die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern, mit ihr dar�
 die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer
 ausländischen Konzerngesellschaft ausgerichtet wird.
 2
-Der Steuerabzug kann auch dann vorgenommen werden, wenn der Arbeitnehmer in einem andern Kanton steuerpflichtig ist.
+Der Quellensteuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist. *
 3
 Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der
 Quellensteuer.
-4
-Er erhält eine Bezugsprovision, deren Höhe der Regierungsrat festlegt.
-Kommt der Schuldner der steuerbaren Leistungen seinen Mitwirkungspflichten nicht oder ungenügend nach, kann die Steuerbehörde die Bezugsprovision herabsetzen oder ausschliessen.
+3a
+Handelt es sich beim Schuldner gemäss Artikel 91 Absatz 3 um eine juristische Person, so haften subsidiär die Mitglieder der Verwaltung und alle mit
+der Geschäftsführung oder Liquidation befassten Personen solidarisch. Sind
+mehrere Personen für den gleichen Schaden verantwortlich, so haften sie für
+den ganzen Schaden solidarisch. *
 1
 
 44
 
 VI C/1/1
+Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von
+1–2 Prozent des gesamten Quellensteuerbetrags; der Regierungsrat setzt
+die Bezugsprovision fest. Für Kapitalleistungen beträgt die Bezugsprovision
+1 Prozent des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung für die Quellensteuer von Bund, Kanton und Gemeinde. Kommt der Schuldner der steuerbaren Leistungen seinen Mitwirkungspflichten nicht oder ungenügend nach, kann die Steuerbehörde die Bezugsprovision herabsetzen oder ausschliessen. *
+4
+
 Art. 92
 
-Vorbehalt der ordentlichen Veranlagung
+Obligatorische nachträgliche ordentliche Veranlagung *
 
-Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen,
-das dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Ver mögen im ordentlichen Verfahren eingeschätzt. Für den Steuersatz gilt Artikel 6 dieses Gesetzes sinngemäss.
+Personen, die nach Artikel 86 Absatz 1 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn: *
+1. *
+ihr Bruttoeinkommen in einem Steuerjahr einen durch das Eidgenössische Finanzdepartement bestimmten Betrag erreicht oder
+übersteigt; oder
+2. *
+sie über Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
 2
-Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte eines Steuerpflichtigen in einem Kalenderjahr mehr als den durch den Regierungsrat festgelegten Betrag, wird eine nachträgliche Veranlagung durchgeführt. Die an der Quelle abgezogene Steuer wird dabei zinslos angerechnet.
+Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer
+Person nach Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe lebt. *
 3
-In den nachfolgenden Jahren wird bis zum Ende der Quellensteuerpflicht
-eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen
-auch dann durchgeführt, wenn der durch den Regierungsrat festgelegte Betrag vorübergehend oder dauernd unterschritten wird.
+Personen mit Einkünften nach Absatz 1 Ziffer 2 müssen das Formular für
+die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden
+Jahres bei der kantonalen Steuerverwaltung verlangen. *
 4
-Auf die Erhebung der Quellensteuer kann verzichtet werden, wenn ohnehin
-eine nachträgliche Veranlagung durchzuführen ist und der Arbeitgeber hinreichende Sicherheit leistet.
+Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der
+Quellensteuerpflicht. *
+5
+Die an der Quelle abgezogene Steuer wird zinslos angerechnet. *
 1
 
-1.4.2. Natürliche und juristische Personen ohne steuerrechtlichen
-Wohnsitz oder Aufenthalt in der Schweiz
+Art. 92a * Nachträgliche ordentliche Veranlagung auf Antrag
+Personen, die nach Artikel 86 Absatz 1 der Quellensteuer unterliegen und
+keine der Voraussetzungen nach Artikel 92 Absatz 1 erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt.
+2
+Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.
+3
+Der Antrag muss bis am 31. März des auf das Steuerjahr folgenden Jahres
+eingereicht werden. Für Personen, welche die Schweiz verlassen, endet die
+Frist für die Einreichung des Antrags im Zeitpunkt der Abmeldung.
+4
+Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die
+Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden
+Steuern auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+5
+Artikel 92 Absätze 4 und 5 sind anwendbar.
+1
+
+45
+
+VI C/1/1
+1.4.2. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder
+Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz oder
+tatsächliche Verwaltung in der Schweiz *
 Art. 93
 
-Arbeitnehmer
+Der Quellensteuer unterworfene Arbeitnehmer *
 
-Wer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz für
-kurze Dauer oder als Grenzgänger oder Wochenaufenthalter in unselbstständiger Stellung im Kanton erwerbstätig ist, entrichtet für sein Erwerbseinkommen die Quellensteuer gemäss den Artikeln 87–89 dieses Gesetzes.
+Im Ausland wohnhafte Grenzgänger, Wochenaufenthalter, Kurzaufenthalter
+oder sonstige Arbeitnehmer unterliegen für ihr im Kanton erzieltes Einkommen aus unselbstständiger Erwerbstätigkeit der Quellensteuer nach den Artikeln 87 und 88. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Artikel 35a unterstehen. *
+2
+Ebenfalls der Quellensteuer nach den Artikeln 87 und 88 unterliegen im
+Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr
+an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport
+auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit
+Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die
+Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes. *
+1
+
+Art. 93a * Leistungen nach Artikel 18 Absatz 3 AHVG
+Empfänger von Leistungen gemäss Artikel 18 Absatz 3 AHVG, die keinen
+steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz haben, unterliegen für diese Leistungen der Quellensteuer.
 1
 
 Art. 94
@@ -2328,21 +2382,23 @@ Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehküns
 Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und für
 weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch
 für Einkünfte und Entschädigungen, die nicht dem Künstler, Sportler oder
-Referenten selber, sondern einem Dritten zufliessen, der dessen Tätigkeit
-organisiert hat.
+Referenten selber, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat. *
 2
 Die Steuer beträgt 10 Prozent der steuerbaren Leistungen.
 3
-Als steuerbare Leistungen gelten die Bruttoeinkünfte, ein schliesslich aller
-Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten.
+Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen
+und Nebenbezüge, nach Abzug der Gewinnungskosten. Diese betragen: *
+1. *
+50 Prozent der Bruttoeinkünfte bei Künstlern;
+2. *
+20 Prozent der Bruttoeinkünfte bei Sportlern sowie Referenten.
 4
-Der Regierungsrat kann für die abzugsfähigen Gewinnungskosten einen
-Pauschalabzug festlegen.
+…… *
 5
 Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter ist für die Steuer solidarisch haftbar.
 1
 
-45
+46
 
 VI C/1/1
 Art. 95
@@ -2353,14 +2409,15 @@ Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung von j
 Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen
 Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen
 steuerpflichtig. Leitende Angestellte sind für ihre Einkünfte im vorstehend
-beschriebenen Sinne steuerpflichtig, soweit ein Doppelbesteuerungsabkommen deren Einkünfte der Schweiz zur Besteuerung zuweist. *
+beschriebenen Sinne steuerpflichtig, soweit ein Doppelbesteuerungsabkommen deren Einkünfte der Schweiz zur Besteuerung zuweist. Dies gilt auch,
+wenn diese Vergütungen einem Dritten zufliessen. *
 2
 Im Ausland wohnhafte Mitglieder der Verwaltung oder der Geschäftsführung ausländischer Unternehmen, welche im Kanton Betriebsstätten unterhalten, sind für die ihnen zu Lasten dieser Betriebsstätten ausgerichteten
 Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen steuerpflichtig. *
 2a
 Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus
 Mitarbeiterbeteiligungen gemäss Artikel 17b Absatz 3 im Ausland wohnhaft
-sind, sind nach Artikel 17d anteilsmässig für den geldwerten Vorteil steuerpflichtig. *
+sind, sind nach Artikel 17d anteilsmässig für den geldwerten Vorteil steuer pflichtig. *
 3
 Die Steuer beträgt 15 Prozent der Bruttoeinkünfte.
 1
@@ -2403,16 +2460,41 @@ hierfür steuerpflichtig.
 Die Steuer beträgt 10 Prozent der Bruttoeinkünfte.
 1
 
-46
+Art. 99 *
+
+……
+47
 
 VI C/1/1
-Art. 99
+Art. 99a * Abgegoltene Steuer
+Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veran lagenden Steuern des Bundes, des Kantons und der Gemeinde auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+1
 
-Arbeitnehmer bei internationalen Transporten
+Art. 99b * Nachträgliche ordentliche Veranlagung auf Antrag
+Personen, die nach Artikel 93 der Quellensteuer unterliegen, können für
+jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres
+eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+1.
+der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich
+der Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+2.
+ihre Situation mit derjenigen einer in der Schweiz wohnhaften
+steuerpflichtigen Person vergleichbar ist; oder
+3.
+eine solche Veranlagung erforderlich ist, um Abzüge geltend zu
+machen, die in einem Doppelbesteuerungsabkommen vorgesehen
+sind.
+2
+Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+3
+Das Eidgenössische Finanzdepartement präzisiert die Voraussetzungen
+nach Absatz 1 und regelt das Verfahren.
+1
 
-Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem
-Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, werden für diese
-Leistungen nach den Artikeln 87–89 dieses Gesetzes besteuert.
+Art. 99c * Nachträgliche ordentliche Veranlagung von Amtes wegen
+Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, können die zuständigen kantonalen Steuerbehörden von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
+2
+Das Eidgenössische Finanzdepartement legt die Voraussetzungen fest.
 1
 
 Art. 100
@@ -2438,7 +2520,10 @@ Der Steuerbetrag, der sich gemäss den Artikeln 94–99 dieses Gesetzes ergibt, 
 Gemeinden verteilt.
 1
 
-1.4.3. Erhebung der Quellensteuer im interkantonalen Verhältnis
+48
+
+VI C/1/1
+1.4.3. Örtliche Zuständigkeit und interkantonales Verhältnis *
 Art. 103
 
 Ausserkantonale Gläubiger
@@ -2463,9 +2548,46 @@ Dem Gläubiger werden zuviel bezogene Steuern zurückerstattet; zuwenig
 bezogene werden von ihm nachgefordert.
 1
 
-47
+Art. 104a * Örtliche Zuständigkeit
+Der Schuldner der steuerbaren Leistung berechnet und erhebt die
+Quellensteuer wie folgt:
+1.
+für Arbeitnehmer nach Artikel 86: nach dem Recht jenes Kantons,
+in dem der Arbeitnehmer bei Fälligkeit der steuerbaren Leistung
+seinen steuerrechtlichen Wohnsitz oder Aufenthalt hat;
+2.
+für Personen nach Artikel 93 und den Artikeln 95–98: nach dem
+Recht jenes Kantons, in dem der Schuldner der steuerbaren Leistung bei Fälligkeit der steuerbaren Leistung seinen steuerrechtlichen Wohnsitz oder Aufenthalt oder seinen Sitz oder die Verwaltung hat; wird die steuerbare Leistung von einer Betriebsstätte in
+einem anderen Kanton oder von der Betriebsstätte eines Unternehmens ohne Sitz oder tatsächliche Verwaltung in der Schweiz
+ausgerichtet, so richten sich die Berechnung und die Erhebung
+der Quellensteuer nach dem Recht des Kantons, in dem die
+Betriebsstätte liegt;
+3.
+für Personen nach Artikel 94: nach dem Recht jenes Kantons, in
+dem der Künstler, Sportler oder Referent seine Tätigkeit ausübt.
+2
+Ist der Arbeitnehmer nach Artikel 93 Wochenaufenthalter, so gilt Absatz 1
+Ziffer 1 sinngemäss.
+3
+Der Schuldner der steuerbaren Leistung überweist die Quellensteuer an
+den nach Absatz 1 zuständigen Kanton.
+4
+Für die nachträgliche ordentliche Veranlagung ist zuständig:
+1.
+für Arbeitnehmer nach Absatz 1 Ziffer 1: der Kanton, in dem die
+steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht ihren steuerrechtlichen Wohnsitz oder Aufenthalt hatte;
+1
+
+49
 
 VI C/1/1
+für Personen nach Absatz 1 Ziffer 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbstätig war;
+3.
+für Arbeitnehmer nach Absatz 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht Wochenaufenthalt hatte.
+5
+Der nach Absatz 4 zuständige Kanton hat Anspruch auf allfällige im Kalenderjahr an andere Kantone überwiesene Quellensteuerbeträge. Zu viel bezogene Steuern werden dem Arbeitnehmer zurückerstattet, zu wenig bezogene Steuern nachgefordert.
+2.
+
 1.5. Grundstückgewinnsteuer
 Art. 105
 
@@ -2503,6 +2625,9 @@ Als Veräusserung gelten auch entgeltliche Belastungen von Grundstücken
 mit privatrechtlichen Dienstbarkeiten oder öffentlich-rechtlichen Eigentumsbeschränkungen, wenn diese die Bewirtschaftung oder den Veräusserungswert der Grundstücke dauernd und wesentlich beeinträchtigen.
 1
 
+50
+
+VI C/1/1
 Art. 107
 
 Steueraufschiebende Veräusserungen
@@ -2517,27 +2642,21 @@ Eigentumswechsel unter Ehegatten zur Abgeltung güter- und
 scheidungsrechtlicher Ansprüche sowie ausserordentlicher Beiträge gemäss Artikel 165 ZGB, auf Begehren beider Ehegatten;
 4.
 Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegung im Enteignungsverfahren oder drohender Enteignung;
-1
-
-48
-
-VI C/1/1
 5.
-
-6.
-
-7.
-
-Art. 108
-
 vollständiger oder teilweiser Veräusserung eines land- oder forstwirtschaftlichen Grundstückes, soweit der Veräusserungserlös innert angemessener Frist zum Erwerb eines in der Schweiz gelegenen selbstbewirtschafteten Ersatzgrundstückes oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke verwendet wird;
+6.
 Veräusserung eines betriebsnotwendigen Grundstückes, das im
 Eigentum einer juristischen Person steht, die gemäss Artikel 60 Ziffern 5–9 dieses Gesetzes von der Steuerpflicht befreit ist,
 soweit der Erlös innert angemessener Frist zum Erwerb eines in
 der Schweiz gelegenen Ersatzobjektes mit gleicher Funktion verwendet wird. Bei Umstrukturierungen wird Artikel 66 dieses Gesetzes sinngemäss angewendet;
+7.
 Veräusserung einer dauernd und ausschliesslich selbstgenutzten
 Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung), soweit der Erlös innert angemessener Frist zum Erwerb oder zum
 Bau einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird.
+1
+
+Art. 108
+
 Steuersubjekt und Steueranspruch
 
 Steuerpflichtig ist der Veräusserer.
@@ -2556,22 +2675,22 @@ Grundstückgewinn
 Der Grundstückgewinn entspricht dem Betrag, um den der Erlös die Anlagekosten (Erwerbspreis und Aufwendungen) übersteigt.
 1
 
+51
+
+VI C/1/1
 Art. 110
 
 Erlös
 
 Als Erlös gilt der Kaufpreis mit allen weiteren Leistungen des Erwerbers.
-2
 Wird kein Kaufpreis festgelegt, gilt der Verkehrswert als Verkaufspreis.
 3
 Nicht zum Erlös zählen Entschädigungen für nachweisbare Inkonvenienzen
 im Enteignungsverfahren oder bei freiwilliger Abtretung von Grundstücken,
 an denen ein Enteignungsrecht besteht.
 1
+2
 
-49
-
-VI C/1/1
 1.5.2.1. Anlagekosten
 Art. 111
 
@@ -2615,17 +2734,18 @@ Provisionen an Drittpersonen, soweit sie ortsüblich sind und für
 eine Tätigkeit entrichtet wurden, die zum Vertragsabschluss geführt hat;
 6.
 die mit dem Erwerb und der Veräusserung unmittelbar zusammenhängenden Kosten;
-7.
+1
+
+52
+
+VI C/1/1
 bei Teilveräusserungen eines Grundstücks Verluste aus früheren
 Teilveräusserungen.
 2
 Aufwendungen, die steuerlich bereits abgezogen worden sind, werden
 nicht angerechnet.
-1
+7.
 
-50
-
-VI C/1/1
 Art. 113
 
 Leistungen Dritter
@@ -2697,6 +2817,11 @@ von vollen 9 Jahren um
 f.
 von vollen 10 Jahren um
 20 Prozent,
+1
+
+53
+
+VI C/1/1
 g.
 von vollen 11 Jahren um
 23 Prozent,
@@ -2712,11 +2837,6 @@ von vollen 14 Jahren um
 k.
 von vollen 15 Jahren um
 35 Prozent,
-1
-
-51
-
-VI C/1/1
 l.
 von vollen 16 Jahren um
 40 Prozent,
@@ -2785,7 +2905,7 @@ Versicherungsansprüche, die zufolge Todes übergehen oder zu Lebzeiten
 des Schenkers fällig werden, sind steuerbar, soweit sie nicht beim Empfänger der Einkommens- oder der Gewinnsteuer unterliegen.
 1
 
-52
+54
 
 VI C/1/1
 1.6.2. Steuerfreie Vermögensübergänge
@@ -2849,7 +2969,7 @@ Bei Zuwendungen an eine Kapitalgesellschaft oder eine Genossenschaft
 ist der Eigentümer der Beteiligung steuerpflichtig.
 1
 
-53
+55
 
 VI C/1/1
 Bei einer Nacherbeneinsetzung sind sowohl der Vor- als auch der Nacherbe steuerpflichtig.
@@ -2913,7 +3033,7 @@ die Todesfallkosten sowie die Kosten der Erbteilung, der Willensvollstreckung un
 die Zuwendung vermindern;
 1
 
-54
+56
 
 VI C/1/1
 3.
@@ -2974,7 +3094,7 @@ wird, das ganz oder vorwiegend der selbstständigen Erwerbstätigkeit des
 Empfängers dient.
 1
 
-55
+57
 
 VI C/1/1
 Die gleiche Ermässigung wird gewährt, soweit dem Empfänger eine Beteiligung an einer Kapitalgesellschaft oder Genossenschaft, die einen Geschäftsbetrieb führt, zugewendet oder diesem bei der Erbteilung zugeschieden wird und der Empfänger als Arbeitnehmer im Geschäftsbetrieb tätig ist.
@@ -3017,7 +3137,7 @@ Zweck der Bausteuer
 Für die Finanzierung grosser Bauvorhaben kann der Kanton eine zweckund objektgebundene Bausteuer erheben.
 1
 
-56
+58
 
 VI C/1/1
 Art. 130
@@ -3079,7 +3199,7 @@ Aufsichtsbeschwerde
 Gegen pflichtwidrige Amtsführung, Rechtsverweigerung oder Rechtsverzögerung durch Verwaltungs- und Veranlagungsbehörden kann innert 30 Tagen nach Entdeckung des Grundes Beschwerde beim zuständigen Departement erhoben werden. *
 1
 
-57
+59
 
 VI C/1/1
 Im Übrigen gelten die Bestimmungen des Gesetzes vom 4. Mai 1986 über
@@ -3133,14 +3253,14 @@ die nach diesem Gesetz dem Steuerpflichtigen zukommenden Verfahrensrechte und -p
 
 1)
 
-58
+60
 
 GS III G/1
 
 VI C/1/1
-Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung
-nur von einem der beiden Ehegatten unterzeichnet, so wird die vertragliche
-Vertretung unter Ehegatten angenommen.
+Sie unterschreiben die Steuererklärung in Papierform gemeinsam. Ist die
+Steuererklärung nur von einem der beiden Ehegatten unterzeichnet, so wird
+die vertragliche Vertretung unter Ehegatten angenommen. *
 3
 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn
 ein Ehegatte innert Frist handelt.
@@ -3192,7 +3312,7 @@ ist, und die Frist für die Ergreifung des Rechtsmittels anzugeben.
 Fehlen diese Angaben und ist ein Rechtsmittel nicht oder verspätet ergriffen worden, ist auf Begehren die Frist zur Ergreifung des Rechtsmittels wieder herzustellen.
 1
 
-59
+61
 
 VI C/1/1
 Ist der Aufenthalt eines Steuerpflichtigen unbekannt oder befindet er sich
@@ -3220,14 +3340,7 @@ Zustellungen an Ehegatten, die in gerichtlich oder tatsächlich getrennter
 Ehe leben, erfolgen an jeden Ehegatten gesondert.
 1
 
-Art. 143
-
-Notwendige Vertretung
-
-Die Steuerbehörden können von einem Steuerpflichtigen mit Wohnsitz
-oder Sitz im Ausland verlangen, dass er einen Vertreter in der Schweiz bezeichnet.
-1
-
+Art. 143 * ……
 Art. 144
 
 Fristen
@@ -3258,20 +3371,20 @@ Die Verjährung beginnt neu mit
 1.
 jeder auf Feststellung oder Geltendmachung der Steuerforderung
 gerichteten Amtshandlung, die einem Steuerpflichtigen oder Mithaftenden zur Kenntnis gebracht wird;
-1
-
-60
-
-VI C/1/1
+2.
 jeder ausdrücklichen Anerkennung der Steuerforderung durch den
 Steuerpflichtigen oder den Mithaftenden;
 3.
 der Einreichung eines Erlassgesuches;
-4.
+1
+
+62
+
+VI C/1/1
 der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen Steuervergehens.
 4
 Das Recht, eine Steuer zu veranlagen, ist 15 Jahre nach Ablauf der Steuer periode auf jeden Fall verjährt.
-2.
+4.
 
 Art. 146
 
@@ -3305,10 +3418,11 @@ Art. 148
 
 Steuererklärung
 
-Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des Formulars aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, die kein Formular erhalten, müssen es bei der zuständigen Behörde verlangen.
+Die Steuerpflichtigen werden durch öffentliche Bekanntgabe und, soweit
+der Veranlagungsbehörde die Pflicht zur Einreichung einer Steuererklärung
+bekannt ist, durch Zustellung einer Mitteilung aufgefordert, die Steuererklärung einzureichen. *
 2
-Der Steuerpflichtige muss das Formular für die Steuererklärung wahrheitsgemäss und vollständig ausfüllen, persönlich unterzeichnen und samt den
-vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde einreichen.
+Der Steuerpflichtige muss die Steuererklärung wahrheitsgemäss und vollständig ausfüllen und zusammen mit den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde einreichen. *
 3
 Der Steuerpflichtige, der die Steuererklärung nicht oder mangelhaft ausgefüllt einreicht, wird aufgefordert, das Versäumte innert angemessener Frist
 nachzuholen.
@@ -3317,13 +3431,25 @@ Für Mahnungen können Gebühren erhoben werden. Der Regierungsrat
 setzt die Gebühren fest.
 1
 
-61
+63
 
 VI C/1/1
 Bei verspäteter Einreichung und bei verspäteter Rückgabe einer dem Steuerpflichtigen zur Ergänzung zurückgesandten Steuererklärung ist die Fristversäumnis zu entschuldigen, wenn der Steuerpflichtige nachweist, dass er
 durch Militär- oder Zivildienst, Landesabwesenheit, Krankheit oder andere
 erhebliche Gründe an der rechtzeitigen Einreichung oder Rückgabe verhindert war und dass er das Versäumte innert 30 Tagen nach Wegfall der Hinderungsgründe nachgeholt hat.
 5
+
+Art. 148a * Steuererklärung in elektronischer Form oder in Papierform
+Die Steuererklärung kann in elektronischer Form oder in Papierform eingereicht werden.
+2
+Der Regierungsrat legt die Einzelheiten für die elektronische Einreichung
+der Steuererklärung und den elektronischen Versand von Dokumenten fest.
+3
+Die Steuererklärung in Papierform kann von den Steuerpflichtigen bei der
+Steuerverwaltung bezogen werden.
+4
+Die steuerpflichtige Person muss die in Papierform eingereichte Steuererklärung persönlich unterschreiben.
+1
 
 Art. 149
 
@@ -3361,17 +3487,23 @@ Art. 150
 Weitere Mitwirkungspflichten
 
 Der Steuerpflichtige muss alles tun, um eine vollständige und richtige Ver anlagung zu ermöglichen.
-2
+1
+
+64
+
+VI C/1/1
 Er muss auf Verlangen der Steuerbehörde insbesondere mündlich oder
 schriftlich Auskunft erteilen und Geschäftsbücher, Belege und weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr vorlegen.
 3
 Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit
 und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren.
+2
+
+Art. 150a * Notwendige Vertretung
+Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter in der Schweiz
+bezeichnet.
 1
 
-62
-
-VI C/1/1
 Art. 151
 
 Bescheinungungspflicht und Meldepflicht Dritter
@@ -3406,7 +3538,11 @@ direkten Grundbesitzes und dessen Erträge massgeblich sind;
 10.
 Personen, die mit dem Steuerpflichtigen Geschäfte tätigen oder
 getätigt haben, über die beiderseitigen Ansprüche und Leistungen.
-2
+1
+
+65
+
+VI C/1/1
 Reicht der Steuerpflichtige trotz Mahnung die nötigen Bescheinigungen
 nicht ein, kann sie die Veranlagungsbehörde von Dritten einfordern. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
 3
@@ -3418,13 +3554,7 @@ anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Be
 Einrichtungen der beruflichen Vorsorge und der gebundenen
 Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten
 erbrachten Leistungen (Art. 22 Abs. 2 dieses Gesetzes);
-1
-
-63
-
-VI C/1/1
 3. *
-
 einfache Gesellschaften und Personengesellschaften über alle
 Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung
 sind, insbesondere über ihren Anteil an Einkommen und Vermögen
@@ -3437,6 +3567,8 @@ Dem Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 5
 Die kantonale Steuerverwaltung kann anstelle einzelner Bescheinigungen
 Sammelausweise verlangen.
+2
+
 Art. 152
 
 Auskunftspflicht Dritter
@@ -3463,6 +3595,9 @@ Kulturpreisen;
 ……
 1
 
+66
+
+VI C/1/1
 1.8.3.1. Veranlagung
 Art. 153
 
@@ -3476,9 +3611,6 @@ einwandfrei ermittelt werden, nimmt die kantonale Steuerverwaltung die Veranlagu
 berücksichtigen.
 1
 
-64
-
-VI C/1/1
 Art. 154
 
 Eröffnung
@@ -3517,13 +3649,14 @@ Entscheid
 
 Die Veranlagungsbehörde entscheidet gestützt auf die Untersuchung über
 die Einsprache. Sie kann die Steuerfaktoren neu festsetzen und, nach Anhören des Steuerpflichtigen, die Veranlagung auch zu dessen Nachteil ändern.
-2
-Das Einspracheverfahren ist kostenfrei. Die Kosten dieses Verfahrens können jedoch dem Steuerpflichtigen oder jeder andern zur Auskunft verpflichteten Person auferlegt werden, wenn sie diese Kosten durch eine schuldhafte Verletzung von Verfahrenspflichten verursacht haben.
 1
 
-65
+67
 
 VI C/1/1
+Das Einspracheverfahren ist kostenfrei. Die Kosten dieses Verfahrens können jedoch dem Steuerpflichtigen oder jeder andern zur Auskunft verpflich teten Person auferlegt werden, wenn sie diese Kosten durch eine schuldhafte Verletzung von Verfahrenspflichten verursacht haben.
+2
+
 1.8.4. Besondere Verfahrensbestimmungen
 1.8.4.1. Quellensteuer
 Art. 158
@@ -3534,16 +3667,41 @@ Der Steuerpflichtige und der Schuldner der steuerbaren Leistung müssen
 den zuständigen Veranlagungsbehörden auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft erteilen. Die Artikel 147–152 dieses Gesetzes gelten sinngemäss.
 1
 
+Art. 158a * Notwendige Vertretung
+Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter in der Schweiz
+bezeichnet.
+2
+Personen, die nach Artikel 99b eine nachträgliche ordentliche Veranlagung
+beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens
+ihre Gültigkeit, so gewährt die zuständige Behörde der steuerpflichtigen
+Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die
+Stelle der im ordentlichen Verfahren zu veranlagenden Steuern auf dem Erwerbseinkommen.
+3
+Die Berechnung der Fristen richtet sich nach den Bestimmungen über die
+direkte Bundessteuer.
+1
+
 Art. 159
 
-Entscheid
+Verfügung *
 
-Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit
-dem Steuerabzug nicht einverstanden, kann er bis Ende März des auf die
-Fälligkeit der Leistung folgenden Kalenderjahres von der kantonalen Steuerverwaltung einen Entscheid über Bestand und Umfang der Steuerpflicht verlangen.
-2
-Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Ent scheid zum Steuerabzug verpflichtet.
+Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am
+31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie: *
+1. *
+mit dem Quellensteuerabzug gemäss Bescheinigung nach Artikel 91 oder 101 nicht einverstanden ist; oder
+2. *
+die Bescheinigung nach Artikel 91 oder 101 vom Arbeitgeber nicht
+erhalten hat.
 1
+
+68
+
+VI C/1/1
+Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen. *
+3
+Er bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer
+zu erheben. *
+2
 
 Art. 160
 
@@ -3556,6 +3714,10 @@ vorbehalten.
 2
 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug
 vorgenommen, muss er dem Steuerpflichtigen die Differenz zurückzahlen.
+3
+Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn
+die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die
+Quellensteuer gekürzt wurde und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist. *
 1
 
 Art. 161
@@ -3573,9 +3735,6 @@ Die Veranlagungsbehörde stellt bei einem Aufschub der Besteuerung zufolge Ersat
 aufgeschobenen Gewinn in einer anfechtbaren Verfügung fest.
 1
 
-66
-
-VI C/1/1
 1.8.4.3. Erbschafts- und Schenkungssteuern
 Art. 163
 
@@ -3584,6 +3743,9 @@ Veranlagungsgrundlage
 Die Erbschaftssteuer wird aufgrund des Inventars (Art. 177–183 dieses Gesetzes) oder eines Erbeninventars sowie der Teilungsakten veranlagt.
 1
 
+69
+
+VI C/1/1
 Art. 164
 
 Verfahrenspflichten
@@ -3622,9 +3784,6 @@ Die Steuerrekurskommission besteht aus fünf Mitgliedern, welche vom
 Landrat gewählt werden. Die Einzelheiten der Steuerrekurskommission regelt der Landrat in der Verordnung.
 1
 
-67
-
-VI C/1/1
 1.8.5. Beschwerdeverfahren vor Verwaltungsgericht *
 Art. 166
 
@@ -3638,6 +3797,9 @@ Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht
 auch dem Schuldner der steuerbaren Leistung zu.
 1
 
+70
+
+VI C/1/1
 Art. 167
 
 Verfahren
@@ -3669,9 +3831,6 @@ einschränken müsste.
 Die Revision ist ausgeschlossen, wenn der Antragsteller als Revisionsgrund vorbringt, was er bei der ihm zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend machen können.
 1
 
-68
-
-VI C/1/1
 Art. 170
 
 Frist
@@ -3691,12 +3850,16 @@ Das Revisionsbegehren muss enthalten:
 die genaue Bezeichnung der einzelnen Revisionsgründe;
 2.
 einen Antrag, in welchem Umfang der frühere Entscheid aufzuheben und wie neu zu entscheiden sei.
-3
+1
+
+71
+
+VI C/1/1
 Die Beweismittel für die Revisionsgründe sowie für die Behauptung, dass
 seit Entdeckung der Revisionsgründe noch nicht 90 Tage verflossen sind,
 sollen dem Revisionsbegehren beigelegt oder, sofern dies nicht möglich ist,
 genau bezeichnet werden.
-1
+3
 
 Art. 172
 
@@ -3724,9 +3887,6 @@ von der Behörde, der sie unterlaufen sind, berichtigt werden.
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel erhoben werden wie gegen den früheren Entscheid.
 1
 
-69
-
-VI C/1/1
 1.8.6.3. Ordentliche Nachsteuer
 Art. 174
 
@@ -3741,6 +3901,9 @@ Hat der Steuerpflichtige Einkommen, Vermögen, Reingewinn oder Eigenkapital in s
 die Veranlagungsbehörden die Bewertung anerkannt, kann keine Nachsteuer erhoben werden, selbst wenn die Bewertung ungenügend war.
 1
 
+72
+
+VI C/1/1
 Art. 175
 
 Verwirkung
@@ -3780,11 +3943,7 @@ Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte
 Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von Vermögen und Einkommen, wenn:
 1.
 die Hinterziehung keiner Steuerbehörde bekannt ist,
-1
-
-70
-
-VI C/1/1
+2.
 sie die Verwaltung bei der Feststellung der hinterzogenen Vermögens- und
 3.
 Einkommenselemente vorbehaltlos unterstützen und
@@ -3800,8 +3959,11 @@ amtlich oder konkursamtlich liquidiert wird.
 4
 Auch der Willensvollstrecker oder der Erbschaftsverwalter kann um eine
 vereinfachte Nachbesteuerung ersuchen.
-2.
+1
 
+73
+
+VI C/1/1
 1.8.7. Inventar
 Art. 177
 
@@ -3843,11 +4005,7 @@ und die Willensvollstrecker sind verpflichtet:
 über alle Verhältnisse, die für die Feststellung der Steuerfaktoren
 des Erblassers von Bedeutung sein können, wahrheitsgemäss
 Auskunft zu erteilen;
-1
-
-71
-
-VI C/1/1
+2.
 alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über
 den Nachlass Aufschluss verschaffen können, vorzuweisen;
 3.
@@ -3862,8 +4020,11 @@ er diese innert zehn Tagen der Inventarbehörde bekanntgeben.
 3
 Der Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und
 der gesetzliche Vertreter minderjähriger oder unter umfassender Beistandschaft stehender Erben beiwohnen. *
-2.
+1
 
+74
+
+VI C/1/1
 Art. 181
 
 Auskunfts- und Bescheinigungspflicht Dritter
@@ -3900,9 +4061,6 @@ Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es
 Die kantonale Steuerverwaltung kann für die Siegelung bzw. für die Inven taraufnahme die KESB am Wohnsitz des Verstorbenen beauftragen. *
 1
 
-72
-
-VI C/1/1
 1.8.8. Verfahren bei Steuerbefreiungen
 Art. 184
 
@@ -3924,6 +4082,9 @@ Im Übrigen gelten die Bestimmungen über die Verfahrensgrundsätze, das
 Veranlagungs-, das Einsprache- und Beschwerdeverfahren sinngemäss.
 1
 
+75
+
+VI C/1/1
 1.9. Steuerbezug und Steuererlass
 1.9.1. Steuerbezug
 Art. 186
@@ -3949,6 +4110,7 @@ Art. 187
 Fälligkeitstermine und Verfalltage, Zinsen
 
 Fälligkeiten und Zahlungsfristen werden durch Verordnung festgelegt.
+2
 Für vorzeitige Zahlungen können Skonti oder Vergütungszinsen berechnet
 werden. Für verspätete Zahlungen werden Verzugszinsen erhoben. Das Ergreifen eines Rechtsmittels befreit nicht von der Verzugszinspflicht. *
 3
@@ -3959,11 +4121,7 @@ werden kann. *
 Der Regierungsrat kann Mahnungen für die nicht fristgemässe Bezahlung
 der Steuer kostenpflichtig erklären.
 1
-2
 
-73
-
-VI C/1/1
 Art. 188
 
 Akontozahlung: Fälligkeit in der Steuerperiode
@@ -3982,12 +4140,16 @@ Akontozahlung: Grundlage und Verfahren
 Grundlage für die Akontozahlung sind die Steuerfaktoren der letzten Steuererklärung oder der letzten Einschätzung oder der mutmassliche Steuerbetrag für die laufende Steuerperiode.
 2
 Gegen die Rechnung für die Akontozahlung kann bei der kantonalen Steuerverwaltung schriftlich Einsprache erhoben werden. *
-3
+1
+
+76
+
+VI C/1/1
 Mit der Einsprache kann nur die Steuerhoheit bestritten oder glaubhaft gemacht werden, dass der mutmassliche Steuerbetrag für die Steuerperiode
 tiefer ist als die in Rechnung gestellte Akontozahlung. Die Bestimmungen
 über das Einsprache- und Beschwerdeverfahren bei der Veranlagung gelten
 sinngemäss. *
-1
+3
 
 Art. 190
 
@@ -4022,18 +4184,14 @@ Art. 192
 
 Einsprache und Beschwerde
 
-Gegen die Schlussrechnung kann Einsprache bei der kantonalen Steuer verwaltung und gegen den Einspracheentscheid Beschwerde beim zuständigen Departement erhoben werden. Entscheide über Zahlungserleichterungen unterliegen direkt der Beschwerde beim zuständigen Departement. *
+Gegen die Schlussrechnung kann Einsprache bei der kantonalen Steuerverwaltung und gegen den Einspracheentscheid Beschwerde beim zuständigen Departement erhoben werden. Entscheide über Zahlungserleichterungen unterliegen direkt der Beschwerde beim zuständigen Departement. *
 2
 Die Bestimmungen über das Einsprache- und Beschwerdeverfahren bei
 Veranlagungen gelten sinngemäss.
-1
-
-74
-
-VI C/1/1
+3
 Die Beschwerdeentscheide des zuständigen Departements unterliegen der
 Beschwerde an das Verwaltungsgericht. *
-3
+1
 
 Art. 193
 
@@ -4046,6 +4204,9 @@ Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung
 und Konkurs gleichgestellt.
 1
 
+77
+
+VI C/1/1
 1.9.2. Steuersicherung
 Art. 194
 
@@ -4087,9 +4248,6 @@ Das Pfandrecht ist innerhalb eines Jahres seit dem Eigentumswechsel im
 Sinne von Artikel 106 dieses Gesetzes im Grundbuch einzutragen.
 1
 
-75
-
-VI C/1/1
 1.9.3. Steuererlass
 Art. 197
 
@@ -4100,6 +4258,9 @@ wie aussergewöhnliche Belastung durch den Unterhalt der Familie, andauernde Arb
 oder teilweise erlassen werden.
 1
 
+78
+
+VI C/1/1
 Art. 198
 
 Entscheid
@@ -4141,9 +4302,6 @@ Die politischen Gemeinden sowie die Kirchgemeinden setzen jährlich den
 Steuerfuss für die Einkommens- und Vermögenssteuer bzw. für die Gewinnund Kapitalsteuer für das folgende Jahr fest.
 1
 
-76
-
-VI C/1/1
 2.2. Politische Gemeinden
 Art. 203
 
@@ -4156,6 +4314,9 @@ auch für die Gemeindesteuern.
 Die für die Kantonssteuer getroffenen Entscheide über Bestand und Umfang der Steuerpflicht gelten auch für die Gemeindesteuern.
 1
 
+79
+
+VI C/1/1
 Art. 204
 
 Verlegung des Wohnsitzes oder Sitzes
@@ -4196,9 +4357,6 @@ Art. 206a * Zweck der Bausteuer
 Für die Finanzierung grosser Bauvorhaben können die politischen Gemeinden eine zweck- und objektgebundene Bausteuer erheben.
 1
 
-77
-
-VI C/1/1
 Art. 206b * Steuerobjekt und Verfahren
 Die Bausteuer wird in einem prozentualen Zuschlag der einfachen Steuer
 erhoben.
@@ -4211,11 +4369,15 @@ sinngemäss angewendet.
 Art. 206c * Steuermass
 Die Bausteuer darf 10 Prozent der einfachen Steuer im Sinne von Artikel
 202 nicht übersteigen.
-2
+1
+
+80
+
+VI C/1/1
 Die politischen Gemeinden setzen alljährlich die Höhe und die Verwendung
 der kommunalen Bausteuer zusammen mit dem Steuerfuss (Art. 202) für das
 Folgejahr fest.
-1
+2
 
 2.3. Kirchensteuer
 Art. 207
@@ -4250,9 +4412,6 @@ Juristische Personen, welche konfessionelle Zwecke verfolgen, haben die
 Kirchensteuer nur der Kirchgemeinde dieser Konfession zu entrichten.
 1
 
-78
-
-VI C/1/1
 3. Steuerstrafrecht
 3.1. Straftatbestände und strafbare Personen
 Art. 210
@@ -4265,6 +4424,9 @@ einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz Mahnung vors
 bestraft.
 1
 
+81
+
+VI C/1/1
 3.1.1. Steuerhinterziehung
 Art. 211
 
@@ -4297,19 +4459,15 @@ Art. 212
 Versuchte Steuerhinterziehung
 
 Der Versuch einer Steuerhinterziehung ist strafbar.
+2
 Die Busse beträgt zwei Drittel der Busse, die bei vollendeter Steuerhinterziehung festzusetzen wäre.
 1
-2
 
 Art. 213
-1
 
 Mitwirkung Dritter
 
 Wer vorsätzlich zu einer Steuerhinterziehung anstiftet oder Hilfe leistet,
-79
-
-VI C/1/1
 wer vorsätzlich als Vertreter des Steuerpflichtigen eine Steuerhinterziehung
 bewirkt oder an einer solchen mitwirkt,
 wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestraft.
@@ -4321,6 +4479,11 @@ zum Betrag der hinterzogenen Steuer.
 4
 Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die Voraussetzungen nach Artikel 211 Absatz 3 Ziffern 1 und 2 erfüllt, so wird von
 einer Strafverfolgung abgesehen und die Solidarhaftung entfällt. *
+1
+
+82
+
+VI C/1/1
 Art. 214
 
 Verheimlichung oder Beiseiteschaffung von Nachlasswerten im
@@ -4354,14 +4517,10 @@ Jedem Ehegatten steht der Nachweis offen, dass die Hinterziehung seiner
 Steuerfaktoren durch den anderen Ehegatten ohne sein Wissen erfolgte
 oder dass er ausserstande war, die Hinterziehung zu verhindern. Gelingt dieser Nachweis, wird der andere Ehegatte wie für die Hinterziehung eigener
 Steuerfaktoren gebüsst.
-1
-
-80
-
-VI C/1/1
-Das Unterzeichnen der Steuererklärung vermag für sich allein bezüglich
-der Faktoren des andern Ehegatten keine Mitwirkung im Sinn von Artikel 213 Absatz 1 dieses Gesetzes zu begründen.
 3
+Das Unterzeichnen der Steuererklärung und die elektronische Einreichung vermag für sich allein bezüglich der Faktoren des andern Ehegatten
+keine Mitwirkung im Sinne von Artikel 213 Absatz 1 zu begründen. *
+1
 
 3.1.2. Juristische Personen
 Art. 217
@@ -4369,14 +4528,18 @@ Art. 217
 Allgemeines
 
 Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, Steuern hinterzogen oder Steuern zu hinterziehen versucht, wird die juristische Person gebüsst.
-2
+1
+
+83
+
+VI C/1/1
 Werden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen (Anstiftung, Gehilfenschaft, Mitwirkung) an Steuerhinterziehungen Dritter begangen, ist Artikel 213 dieses Gesetzes auf die juristische Person anwendbar.
 3
 Die Bestrafung der handelnden Organe oder Vertreter nach Artikel 213 dieses Gesetzes bleibt vorbehalten.
 4
 Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländischen Personengesamtheiten ohne juristische Persönlichkeit gelten die
 Absätze 1–3 sinngemäss.
-1
+2
 
 Art. 217a * Selbstanzeige
 Zeigt eine steuerpflichtige juristische Person erstmals eine in ihrem Geschäftsbetrieb begangene Steuerhinterziehung selbst an, so wird von einer
@@ -4400,11 +4563,7 @@ nach einer Absorption (Art. 3 Abs. 1 Bst. a FusG) oder Abspaltung
 3
 Die straflose Selbstanzeige muss von den Organen oder Vertretern der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese
 Organe oder Vertreter wird abgesehen und ihre Solidarhaftung entfällt.
-1
-
-81
-
-VI C/1/1
+4
 Zeigt ein ausgeschiedenes Organmitglied oder ein ausgeschiedener Vertreter der juristischen Person diese wegen Steuerhinterziehung erstmals an
 und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, so wird von
 einer Strafverfolgung der juristischen Person, sämtlicher aktueller und ausgeschiedener Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter abgesehen. Ihre Solidarhaftung entfällt.
@@ -4413,8 +4572,11 @@ Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach A
 6
 Nach Beendigung der Steuerpflicht einer juristischen Person in der
 Schweiz kann keine Selbstanzeige mehr eingereicht werden.
-4
+1
 
+84
+
+VI C/1/1
 3.1.3. Verjährung der Strafverfolgung
 Art. 218
 Die Strafverfolgung verjährt:
@@ -4445,9 +4607,6 @@ Verletzung von Verfahrenspflichten und Steuerhinterziehungen werden
 durch die kantonale Steuerverwaltung geahndet.
 1
 
-82
-
-VI C/1/1
 Art. 220
 
 Eröffnung des Verfahrens
@@ -4464,19 +4623,22 @@ unter Androhung einer Veranlagung nach pflichtgemässem Ermessen
 Die Einleitung des Strafverfahrens wegen Verletzung von Verfahrenspflichten kann direkt durch Erlass eines Strafbescheids erfolgen.
 1
 
+85
+
+VI C/1/1
 Art. 221
 
 Verteidigung
 
 Der Angeschuldigte kann jederzeit einen Verteidiger beiziehen.
-2
 Handelt es sich beim Gegenstand des Strafverfahrens nicht um einen Bagatellfall und bietet dieser in tatsächlicher oder rechtlicher Hinsicht Schwierigkeiten, denen der Angeschuldigte nicht gewachsen ist, wird diesem auf
 sein Begehren hin ein amtlicher Verteidiger bestellt, wenn er nicht über die
 Mittel zur Bezahlung eines Verteidigers verfügt.
 3
-Über das Begehren um Bestellung eines amtlichen Verteidigers entscheidet bis zum Eingang eines allfälligen Begehrens um gerichtliche Beurteilung
+Über das Begehren um Bestellung eines amtlichen Verteidigers entschei det bis zum Eingang eines allfälligen Begehrens um gerichtliche Beurteilung
 die kantonale Steuerverwaltung. Nach Eingang eines solchen Begehrens obliegt der Entscheid dem Präsidenten des Verwaltungsgerichts. *
 1
+2
 
 Art. 222
 
@@ -4501,17 +4663,13 @@ Untersuchung
 
 Die kantonale Steuerverwaltung untersucht den Sachverhalt. Insbesondere
 können der Angeschuldigte befragt und Zeugen einvernommen werden.
-1
-
-83
-
-VI C/1/1
+2
 Der Angeschuldigte kann in die Akten Einsicht nehmen, sobald dies ohne
 Gefährdung des Untersuchungszwecks möglich ist. Im Übrigen gelten die im
 ordentlichen Einschätzungsverfahren anwendbaren Bestimmungen über die
 Verfahrensrechte des Steuerpflichtigen und die Mitwirkungspflichten von
 Drittpersonen und Amtsstellen sinngemäss.
-2
+1
 
 Art. 225
 
@@ -4524,6 +4682,9 @@ Dem Angeschuldigten wird insbesondere Gelegenheit gegeben, den Zeugeneinvernahme
 Das Bankgeheimnis bleibt vorbehalten.
 1
 
+86
+
+VI C/1/1
 Art. 226
 
 Abschluss der Untersuchung
@@ -4533,6 +4694,9 @@ ein Strafbescheid erlassen.
 2
 Vor Erlass eines Strafbescheids wegen Steuerhinterziehung wird dem
 Angeschuldigten Gelegenheit zur Stellungnahme eingeräumt.
+3
+Die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und
+das Beschwerdeverfahren gelten sinngemäss. *
 1
 
 Art. 227
@@ -4547,35 +4711,11 @@ berechnet.
 Der Strafbescheid ist kurz zu begründen.
 1
 
-3.2.2. Gerichtliche Beurteilung
-Art. 228
-
-Begehren
-
-Der Angeschuldigte kann innert 30 Tagen seit Zustellung des Strafbescheids bei der kantonalen Steuerverwaltung schriftlich Beurteilung durch
-das Verwaltungsgericht verlangen.
-2
-Ein Begehren um gerichtliche Beurteilung kann bis zur Urteilsverkündung
-zurückgezogen werden.
-3
-Wird innert Frist ein Begehren um gerichtliche Beurteilung nicht gestellt
-oder wird es zurückgezogen, steht der Strafbescheid oder die Einstellungsverfügung einem rechtskräftigen Urteil gleich.
-1
-
-84
-
-VI C/1/1
-Art. 229
-
-Überweisung der Akten und Anklage
-
-Das Begehren um gerichtliche Beurteilung wird mit den Akten unverzüglich
-an das Verwaltungsgericht überwiesen.
-2
-Der Strafbescheid gilt als Anklage.
-1
-
+3.2.2. …… *
+Art. 228–229 *
 Art. 230
+
+……
 
 Vorbereitung der Hauptverhandlung
 
@@ -4606,11 +4746,15 @@ erlassen.
 2
 Bleibt der Angeschuldigte der Verhandlung fern, ohne dass ihm das persönliche Erscheinen erlassen worden ist, wird Rückzug seines Begehrens
 um gerichtliche Beurteilung angenommen.
-3
+1
+
+87
+
+VI C/1/1
 War der Angeschuldigte unverschuldet verhindert, an der Hauptverhandlung teilzunehmen, kann er beim Verwaltungsgericht innert fünf Tagen seit
 Wegfall des Hindernisses erneut das Begehren um gerichtliche Beurteilung
 stellen.
-1
+3
 
 Art. 233
 
@@ -4626,9 +4770,6 @@ kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung nach
 Massgabe des Bundesgesetzes über das Bundesgericht (Bundesgerichtsgesetz) Beschwerde beim Bundesgericht erheben.
 1
 
-85
-
-VI C/1/1
 3.2.3. Bussen
 Art. 235
 
@@ -4657,6 +4798,9 @@ Diese Bestimmung ist auch in den Fällen nach den Artikeln 213 Absatz 4
 und 217a Absätze 3 und 4 anwendbar. *
 1
 
+88
+
+VI C/1/1
 Art. 237
 
 Veruntreuung von Quellensteuern
@@ -4681,16 +4825,12 @@ Verfahren
 
 Die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches
 sind anwendbar, soweit das Steuergesetz nichts anderes vorschreibt.
-1
-
-86
-
-VI C/1/1
+2
 Das Verfahren richtet sich nach der Strafprozessordnung.
+3
 Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen an
 das Bundesgericht. *
-2
-3
+1
 
 Art. 239
 
@@ -4716,6 +4856,9 @@ Vom Ertrag der Grundstückgewinnsteuer erhalten:
 50 Prozent diejenige Ortsgemeinde, in deren Gebiet das Grundstück liegt.
 1
 
+89
+
+VI C/1/1
 Art. 250 * Verteilung der Erbschafts- und Schenkungssteuer
 Den Ertrag der Erbschafts- und Schenkungssteuer erhält vollumfänglich
 der Kanton.
@@ -4728,7 +4871,7 @@ Art. 251
 
 Verordnung
 
-Der Landrat erlässt eine Verordnung1) zu diesem Gesetz. *
+Der Landrat erlässt eine Verordnung 1) zu diesem Gesetz. *
 Er regelt insbesondere die Kosten des Verwaltungsverfahrens sowie für
 Strafbescheide und legt deren Rahmen fest. *
 1
@@ -4739,18 +4882,10 @@ Art. 252
 Weitere Ausführungsbestimmungen und Zuständigkeiten
 
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Vorschriften, namentlich zum Vollzug der Steuergesetzgebung des Bundes. *
-1
-
-1)
-
-GS VI C/1/2
-
-87
-
-VI C/1/1
+2
 Der Regierungsrat kann im Weiteren im Rahmen des Bundesrechts Vereinbarungen mit anderen Kantonen und Staaten abschliessen. Insbesondere ist
 er ermächtigt, mit Genehmigung des Landrates Änderungen des Konkordates vom 10. Dezember 1948 über den Ausschluss von Steuerabkommen zuzustimmen oder dieses Konkordat zu kündigen.
-2
+1
 
 5.1.2. Übergangsbestimmungen
 Art. 253
@@ -4776,6 +4911,13 @@ Gesetzes erfüllt wurden, erfolgt nach altem Recht, sofern nicht das neue
 Recht eine für den Steuerpflichtigen günstigere Lösung bringt.
 1
 
+1)
+
+90
+
+GS VI C/1/2
+
+VI C/1/1
 Art. 255
 
 Renten und Kapitalzahlungen aus Einrichtungen der beruflichen
@@ -4800,9 +4942,6 @@ Den Leistungen des Steuerpflichtigen im Sinne von Absatz 1 Ziffern 1 und
 Leistungen von Dritten, wenn der Steuerpflichtige den Versicherungsanspruch durch Erbgang, Vermächtnis oder Schenkung erworben hat.
 1
 
-88
-
-VI C/1/1
 Art. 256
 
 Beiträge an Einrichtungen der beruflichen Vorsorge für den
@@ -4829,7 +4968,11 @@ Aufwendungen, die mit der Erzielung der ausserordentlichen Einkünfte unmittelba
 Als ausserordentliche Einkünfte gelten insbesondere Kapitalleistungen,
 aperiodische Vermögenserträge, Lotteriegewinne sowie ausserordentliche
 Erträge aus selbstständiger Erwerbstätigkeit.
-5
+1
+
+91
+
+VI C/1/1
 Die in der Steuerperiode vor dem Wechsel angefallenen ausserordentlichen Aufwendungen sind von den der Steuerperiode vor dem Wechsel zugrundegelegten steuerbaren Einkommen zusätzlich abzuziehen, wenn am
 1. Januar 2001 eine Steuerpflicht im Kanton besteht. Bereits rechtskräftige
 Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
@@ -4845,16 +4988,12 @@ Krankheits-, Unfall-, Invaliditäts-, Weiterbildungs- und Umschulungskosten, sow
 7
 Wenn die Steuerpflicht im Laufe der Steuerperiode 2001 endet, werden die
 ausserordentlichen Aufwendungen bei der Berechnung des steuerbaren Einkommens anteilmässig nach der Dauer der Steuerpflicht zum Abzug zugelassen.
-1
-
-89
-
-VI C/1/1
+8
 Bei Liegenschaften von in mehreren Kantonen steuerpflichtigen Personen
 ist ein Nachtragen in den Jahren 1999 und 2000 ausgeschlossen, soweit die
 betreffenden Liegenschaftsunterhaltskosten schon in einem andern Kanton
 zur Verrechnung gebracht werden können.
-8
+5
 
 Art. 258
 
@@ -4882,7 +5021,11 @@ Art. 260 * Übergangsbestimmung zur Änderung vom 2. Mai 2010
 Der Steuerfuss des Kantons darf in den Jahren 2011–2013 54 Prozent der
 einfachen Steuer nicht übersteigen (ohne Bausteuer). Der Steuerfuss von
 Kanton und den politischen Gemeinden darf in den Jahren bis 2013 zusammen 114 Prozent nicht übersteigen.
-2
+1
+
+92
+
+VI C/1/1
 Die Kirchgemeinden können den Steuerfuss auf höchstens 12 Prozent der
 einfachen Steuer festsetzen.
 3
@@ -4898,11 +5041,8 @@ definitiven Beschlussfassung vorzulegen.
 Ergeben sich aufgrund der Rechnungsabschlüsse der Gemeinden 2011
 Bedürfnisse zur Berichtigung eines Steuerfusses einer politischen Gemeinde, wird der Regierungsrat auf Antrag der Gemeinde einen Steuerfuss genehmigen, der von Absatz 1 dieses Artikels abweicht, wenn die Bedürfnisse
 zwingend und dringlich sind.
-1
+2
 
-90
-
-VI C/1/1
 Art. 260a * Übergangsbestimmung zur Änderung vom 3. Mai 2015
 Für natürliche Personen, die am 1. Januar 2016 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin Artikel 13 dieses Gesetzes in
 der bisherigen Fassung.
@@ -4927,8 +5067,7 @@ Art. 261
 1
 
 Dieses Gesetz tritt auf den 1. Januar 2001 in Kraft.
-
-91
+93
 
 VI C/1/1
 
@@ -5313,7 +5452,7 @@ eingefügt
 
 SBE X/1 7
 
-92
+94
 
 VI C/1/1
 Beschluss
@@ -5736,7 +5875,7 @@ totalrevidiert
 
 SBE X/5 334
 
-93
+95
 
 VI C/1/1
 Beschluss
@@ -6159,7 +6298,7 @@ geändert
 
 SBE XI/2 165
 
-94
+96
 
 VI C/1/1
 Beschluss
@@ -6582,7 +6721,7 @@ eingefügt
 
 SBE XII/2 99
 
-95
+97
 
 VI C/1/1
 Beschluss
@@ -7005,7 +7144,7 @@ geändert
 
 SBE 2013 17
 
-96
+98
 
 VI C/1/1
 Beschluss
@@ -7428,7 +7567,7 @@ geändert
 
 SBE 2015 16
 
-97
+99
 
 VI C/1/1
 Beschluss
@@ -7851,7 +7990,7 @@ geändert
 
 SBE 2017 14
 
-98
+100
 
 VI C/1/1
 Beschluss
@@ -8274,7 +8413,7 @@ eingefügt
 
 SBE 2019 22
 
-99
+101
 
 VI C/1/1
 Beschluss
@@ -8567,7 +8706,653 @@ eingefügt
 
 SBE 2019 22
 
-100
+05.09.2021
+
+01.01.2022
+
+Art. 86
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 86 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 86 Abs. 2
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 87 Abs. 2
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 87 Abs. 2, 1.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 87 Abs. 2, 2.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 87 Abs. 2, 3.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 88
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 88 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 88 Abs. 4
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 88 Abs. 5
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 88 Abs. 6
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 89
+
+aufgehoben
+
+SBE 2021 38
+
+102
+
+VI C/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+05.09.2021
+
+01.01.2022
+
+Art. 90
+
+aufgehoben
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 91 Abs. 2
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 91 Abs. 3a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 91 Abs. 4
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92 Abs. 1, 1.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92 Abs. 1, 2.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92 Abs. 2
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92 Abs. 3
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92 Abs. 4
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92 Abs. 5
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 92a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Titel 1.4.2.
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 93
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 93 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 93 Abs. 2
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 93a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 94 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 94 Abs. 3
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 94 Abs. 3, 1.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 94 Abs. 3, 2.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 94 Abs. 4
+
+aufgehoben
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 95 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 99
+
+aufgehoben
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 99a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 99b
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 99c
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Titel 1.4.3.
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 104a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 138 Abs. 2
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 143
+
+aufgehoben
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 148 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 148 Abs. 2
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 148a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 150a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 158a
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 159
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 159 Abs. 1
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 159 Abs. 1, 1.
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 159 Abs. 1, 2.
+
+eingefügt
+
+SBE 2021 38
+
+103
+
+VI C/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+05.09.2021
+
+01.01.2022
+
+Art. 159 Abs. 2
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 159 Abs. 3
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 160 Abs. 3
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 216 Abs. 3
+
+geändert
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 226 Abs. 3
+
+eingefügt
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Titel 3.2.2.
+
+aufgehoben
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 228
+
+aufgehoben
+
+SBE 2021 38
+
+05.09.2021
+
+01.01.2022
+
+Art. 229
+
+aufgehoben
+
+SBE 2021 38
+
+104
 
 VI C/1/1
 
@@ -8952,7 +9737,7 @@ eingefügt
 
 SBE 2013 17
 
-101
+105
 
 VI C/1/1
 Element
@@ -9375,7 +10160,7 @@ geändert
 
 SBE X/1 7
 
-102
+106
 
 VI C/1/1
 Element
@@ -9798,7 +10583,7 @@ geändert
 
 SBE 2014 37
 
-103
+107
 
 VI C/1/1
 Element
@@ -10221,7 +11006,7 @@ geändert
 
 SBE 2015 16
 
-104
+108
 
 VI C/1/1
 Element
@@ -10348,9 +11133,9 @@ Art. 81a
 
 05.05.2013
 
-01.01.2014
+01.01.2013
 
-aufgehoben
+Sachüberschrift geänd.
 
 SBE 2013 17
 
@@ -10358,11 +11143,21 @@ Art. 81a
 
 05.05.2013
 
-01.01.2013
+01.01.2014
+
+aufgehoben
+
+SBE 2013 17
+
+Art. 86
+
+05.09.2021
+
+01.01.2022
 
 Sachüberschrift geänd.
 
-SBE 2013 17
+SBE 2021 38
 
 Art. 86 Abs. 1
 
@@ -10374,6 +11169,26 @@ geändert
 
 SBE X/5 276
 
+Art. 86 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 86 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
 Art. 87 Abs. 2
 
 05.05.2013
@@ -10384,6 +11199,66 @@ geändert
 
 SBE 2013 17
 
+Art. 87 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 87 Abs. 2, 1.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 87 Abs. 2, 2.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 87 Abs. 2, 3.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 88
+
+05.09.2021
+
+01.01.2022
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+Art. 88 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
 Art. 88 Abs. 2
 
 04.05.2014
@@ -10393,6 +11268,56 @@ Art. 88 Abs. 2
 geändert
 
 SBE 2014 37
+
+Art. 88 Abs. 4
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 88 Abs. 5
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 88 Abs. 6
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 89
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
+
+Art. 90
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
 
 Art. 91 Abs. 1, 3.
 
@@ -10414,6 +11339,239 @@ eingefügt
 
 SBE 2013 17
 
+Art. 91 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 91 Abs. 3a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 91 Abs. 4
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 92
+
+05.09.2021
+
+01.01.2022
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+Art. 92 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 92 Abs. 1, 1.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 92 Abs. 1, 2.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 92 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 92 Abs. 3
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+109
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 92 Abs. 4
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 92 Abs. 5
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 92a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Titel 1.4.2.
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 93
+
+05.09.2021
+
+01.01.2022
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+Art. 93 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 93 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 93a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 94 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 94 Abs. 3
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 94 Abs. 3, 1.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 94 Abs. 3, 2.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 94 Abs. 4
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
+
 Art. 95 Abs. 1
 
 05.05.2013
@@ -10423,6 +11581,16 @@ Art. 95 Abs. 1
 geändert
 
 SBE 2013 17
+
+Art. 95 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
 
 Art. 95 Abs. 2
 
@@ -10443,6 +11611,46 @@ Art. 95 Abs. 2a
 eingefügt
 
 SBE 2013 17
+
+Art. 99
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
+
+Art. 99a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 99b
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 99c
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
 
 Art. 101 Abs. 1
 
@@ -10554,6 +11762,26 @@ totalrevidiert
 
 SBE XII/2 99
 
+Titel 1.4.3.
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 104a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
 Art. 105 Abs. 2, 2.
 
 05.05.2013
@@ -10624,6 +11852,19 @@ geändert
 
 SBE VIII/4 212
 
+110
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 120 Abs. 3
 
 05.05.2002
@@ -10643,19 +11884,6 @@ Art. 130 Abs. 1
 geändert
 
 SBE 2019 20
-
-105
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 130 Abs. 2
 
@@ -10757,6 +11985,56 @@ geändert
 
 SBE XI/5 337
 
+Art. 138 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 143
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
+
+Art. 148 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 148 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 148a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
 Art. 149 Abs. 2
 
 03.05.2015
@@ -10796,6 +12074,16 @@ Art. 149 Abs. 3
 eingefügt
 
 SBE 2015 16
+
+Art. 150a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
 
 Art. 151 Abs. 3, 3.
 
@@ -10867,6 +12155,86 @@ geändert
 
 SBE IX/2 84
 
+Art. 158a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 159
+
+05.09.2021
+
+01.01.2022
+
+Sachüberschrift geänd.
+
+SBE 2021 38
+
+Art. 159 Abs. 1
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 159 Abs. 1, 1.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 159 Abs. 1, 2.
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 159 Abs. 2
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
+
+Art. 159 Abs. 3
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Art. 160 Abs. 3
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
 Titel 1.8.4a.
 
 04.05.2014
@@ -10906,6 +12274,19 @@ Art. 165a Abs. 3
 aufgehoben
 
 SBE 2014 37
+
+111
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Titel 1.8.5.
 
@@ -11066,19 +12447,6 @@ Art. 189 Abs. 3
 geändert
 
 SBE 2014 37
-
-106
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 190 Abs. 3
 
@@ -11330,6 +12698,19 @@ eingefügt
 
 SBE 2019 20
 
+112
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 207 Abs. 1
 
 05.05.2019
@@ -11399,6 +12780,16 @@ Art. 215
 aufgehoben
 
 SBE X/1 7
+
+Art. 216 Abs. 3
+
+05.09.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 38
 
 Art. 217a
 
@@ -11490,19 +12881,6 @@ geändert
 
 SBE X/1 49
 
-107
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 225 Abs. 1
 
 02.05.2010
@@ -11512,6 +12890,46 @@ Art. 225 Abs. 1
 geändert
 
 SBE XI/6 405
+
+Art. 226 Abs. 3
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 38
+
+Titel 3.2.2.
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
+
+Art. 228
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
+
+Art. 229
+
+05.09.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 38
 
 Art. 234
 
@@ -11702,6 +13120,19 @@ Art. 241 Abs. 1
 geändert
 
 SBE X/5 334
+
+113
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 241 Abs. 1
 
@@ -11913,19 +13344,6 @@ geändert
 
 SBE X/7 479
 
-108
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 244 Abs. 2, 4.
 
 04.05.2008
@@ -12126,6 +13544,19 @@ totalrevidiert
 
 SBE XI/5 337
 
+114
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 251 Abs. 1
 
 05.05.2002
@@ -12206,4 +13637,4 @@ eingefügt
 
 SBE 2019 22
 
-109
+115
