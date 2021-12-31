@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6667/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/7275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Handänderungs- und Grundpfandrechtssteuern
 
 (HGStG)
 
-vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2021)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -111,7 +111,7 @@ beschliesst:
 - i) die Umwandlung von einer Form von gemeinschaftlichem Grundeigentum in eine andere, sofern die Personen und die Anteile nicht ändern;
 - j) die Umwandlung eines Nutzniessungsrechts in ein gleichwertiges Wohnrecht oder umgekehrt;
 - k) die rechtliche Übertragung von Grundstücken einer Immobiliengesellschaft, wenn und soweit eine weitere Steuererhebung für die natürlichen Personen, die direkt oder indirekt die Beteiligungsrechte innehaben, aufgrund einer bereits erfolgten Erhebung nach Artikel 4 Bst. e wirtschaftlich einer Doppelbesteuerung gleichkäme; ferner sind von der Steuerpflicht befreit die rechtlichen Übertragungen von Grundstücken von einer Immobiliengesellschaft an einen Inhaber von Beteiligungsrechten, dem die Eigenschaft einer natürlichen Person zukommt, im Verhältnis seiner Rechte und im Falle der vollständigen Auflösung der Gesellschaft;
-- l) Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom für die Bodenverbesserungen zuständigen Amt[^1] oder vom Amt für Wald und Natur visiert wurden, sowie Eigentumsübertragungen im Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen von geringer Bedeutung;
+- l) Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom Amt, das nach der Gesetzgebung über die Bodenverbesserungen in diesem Bereich zuständig ist [^1], visiert wurden, sowie Eigentumsübertragungen im Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen von geringer Bedeutung;
 - m) die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen Fälle.
 
 <sup>2</sup> Die Stellung der eingetragenen Partner entspricht derjenigen der Ehegatten.
@@ -668,6 +668,7 @@ BL/AGS 1996 f 185 / d 187
 | 16.10.2020 | Art. 60 Abs. 3 | eingefügt | 01.01.2021 | 2020_141 |
 | 16.10.2020 | Art. 67 | Titel geändert | 01.01.2021 | 2020_141 |
 | 16.10.2020 | Art. 67a | eingefügt | 01.01.2021 | 2020_141 |
+| 05.11.2021 | Art. 9 Abs. 1, l) | geändert | 01.01.2022 | 2021_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -689,6 +690,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 9 Abs. 1, e) | geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 Abs. 1, f1) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 Abs. 1, l) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 9 Abs. 1, l) | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 11 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
@@ -738,9 +740,9 @@ BL/AGS 1996 f 185 / d 187
 | Art. 67 | Titel geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 67a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 
-[^1]: Heute: Amt für Landwirtschaft.
+[^1]: Heute: Grangeneuve oder Amt für Wald und Natur.
 [^2]: Heute: Finanzdirektion.
 [^3]: Heute: kantonaler Finanzdienst.
 [^4]: Heute: Kantonale Steuerverwaltung.
-[^5]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^5]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^6]: Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.09.1996).
