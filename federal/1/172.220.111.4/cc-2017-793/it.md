@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Ordinanza del 22 novembre 2017 sulla protezione dei dati personali del personale federale (OPDPers)"
 short: "OPDPers"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-793-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-793-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione dei dati personali<br>del personale federale
 
 (OPDPers)
 
-del 22 novembre 2017 (Stato 1° gennaio 2018)
+del 22 novembre 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -358,7 +358,7 @@ I dati per la rilevazione delle presenze del personale vengono inoltre ripresi:
 - b. dal sistema d’informazione per la gestione integrata delle risorse conformemente agli articoli 179*a*–179*f* della legge federale del 3 ottobre 2008[^13] sui sistemi d’informazione militari;
 - c. dal sistema d’informazione concernente il personale della Farmacia dell’esercito conformemente agli articoli 72*g*<sup>septies</sup>–72*g*<sup>undecies</sup> dell’ordinanza del 16 dicembre 2009[^14] sui sistemi d’informazione militari (OSIM);
 - d. dal sistema d’informazione concernente il personale delle unità amministrative del DDPS esterne all’Aggruppamento Difesa conformemente agli articoli 72*j*–72*j*<sup>sexies</sup> OSIM;
-- e. dal sistema d’informazione «Perizoll» conformemente all’allegato 7 dell’ordinanza del 23 agosto 2017[^15] sul trattamento dei dati personali nell’Amministrazione federale delle dogane.
+- e. dal sistema d’informazione «Perizoll» conformemente all’allegato 7 dell’ordinanza del 23 agosto 2017[^15] sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini[^16].
 
 <sup>4</sup> I dati contenuti nel sistema d’informazione per il controllo della gestione del personale sono elencati nell’allegato 4.
 
@@ -428,7 +428,7 @@ I dati sono elaborati dai partecipanti ai corsi, dalle persone responsabili dell
 Gli organi competenti raccolgono i dati per la piattaforma LMS Confederazione presso:
 
 - a. i partecipanti ai corsi;
-- b. l’archivio centralizzato delle identità conformemente all’articolo 13 OIAM[^16].
+- b. l’archivio centralizzato delle identità conformemente all’articolo 13 OIAM[^17].
 
 ###### Art. 50 Conservazione, archiviazione e distruzione
 
@@ -472,7 +472,7 @@ Il termine di conservazione dei dati è di cinque anni per:
 Esso è di dieci anni per:
 
 - a. le consulenze e il supporto nell’ambito della gestione dei redditi e dell’estinzione dei debiti;
-- b. le decisioni in merito alle domande di prestazioni conformemente all’ordinanza del 18 dicembre 2002[^17] concernente il fondo di soccorso del personale federale;
+- b. le decisioni in merito alle domande di prestazioni conformemente all’ordinanza del 18 dicembre 2002[^18] concernente il fondo di soccorso del personale federale;
 - c. l’attribuzione di fondi per l’integrazione professionale delle persone con disabilità nell’Amministrazione federale.
 
 <sup>4</sup> Le richieste di attribuzione di fondi secondo il capoverso 3 lettera c sono conservate presso l’UFPER per dieci anni dopo la conclusione dell’attribuzione.
@@ -1174,13 +1174,13 @@ Allegato 8
 
 I
 
-L’ordinanza del 26 ottobre 2011<sup>[^18]</sup> sulla protezione dei dati personali del personale federale è abrogata.
+L’ordinanza del 26 ottobre 2011<sup>[^19]</sup> sulla protezione dei dati personali del personale federale è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^19]
+...[^20]
 
 [^1]: RS 172.220.1
 [^2]: RS 235.2
@@ -1197,7 +1197,8 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^13]: RS 510.91
 [^14]: RS 510.911
 [^15]: RS 631.061
-[^16]: RS 172.010.59
-[^17]: RS 172.222.023
-[^18]: [RU 2011 5589, 2013 1617 2209 n. III, 2015 4095]
-[^19]: Le mod. possono essere consultate alla RU 2017 7271.
+[^16]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^17]: RS 172.010.59
+[^18]: RS 172.222.023
+[^19]: [RU 2011 5589, 2013 1617 2209 n. III, 2015 4095]
+[^20]: Le mod. possono essere consultate alla RU 2017 7271.
