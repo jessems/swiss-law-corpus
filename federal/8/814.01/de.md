@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 short: "USG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Umweltschutz
 
 (Umweltschutzgesetz, USG)
 
-vom 7. Oktober 1983 (Stand am 1. Januar 2021)
+vom 7. Oktober 1983 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -496,13 +496,13 @@ Er schreibt insbesondere vor, dass Sonderabfälle:
 
 <sup>3</sup> Diese Bewilligungen werden erteilt, wenn Gewähr für eine umweltverträgliche Entsorgung der Abfälle besteht.
 
-<sup>4</sup> ...[^45]
+<sup>4</sup> …[^45]
 
 ###### Art. 30g Verkehr mit anderen Abfällen
 
 <sup>1</sup> Der Bundesrat kann über den Verkehr mit anderen Abfällen Vorschriften nach Artikel 30*f*Absätze 1 und 2 erlassen, wenn keine Gewähr für eine umweltverträgliche Entsorgung besteht.
 
-<sup>2</sup> ...[^46]
+<sup>2</sup> …[^46]
 
 ###### Art. 30h Abfallanlagen
 
@@ -829,11 +829,13 @@ Abgabepflichtig sind:
 
 <sup>4</sup> Wer Stoffe oder Organismen, die der Abgabe unterworfen sind, im Inland herstellt oder erzeugt, muss diese deklarieren.
 
-## 7. Kapitel:[^78] Inverkehrbringen von biogenen Treib- und Brennstoffen
+## 7. Kapitel:<sup>[^78]</sup> Inverkehrbringen von Rohstoffen und Produkten[^79]
 
-###### Art. 35d
+### 1. Abschnitt: Biogene Treib- und Brennstoffe<sup>[^80]</sup>
 
-<sup>1</sup> Werden in erheblichem Mass biogene Treib- und Brennstoffe oder Gemische, die biogene Treib- und Brennstoffe enthalten, in Verkehr gebracht, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 des Mineralölsteuergesetzes vom 21. Juni 1996[^79] nicht erfüllen, so kann der Bundesrat vorsehen, dass von ihm bezeichnete biogene Treib- und Brennstoffe nur in Verkehr gebracht werden dürfen, wenn sie bestimmte ökologische oder soziale Anforderungen erfüllen.
+###### Art. 35d<sup>[^81]</sup>
+
+<sup>1</sup> Werden in erheblichem Mass biogene Treib- und Brennstoffe oder Gemische, die biogene Treib- und Brennstoffe enthalten, in Verkehr gebracht, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 des Mineralölsteuergesetzes vom 21. Juni 1996[^82] nicht erfüllen, so kann der Bundesrat vorsehen, dass von ihm bezeichnete biogene Treib- und Brennstoffe nur in Verkehr gebracht werden dürfen, wenn sie bestimmte ökologische oder soziale Anforderungen erfüllen.
 
 <sup>2</sup> Von der Zulassungspflicht ausgenommen ist Ethanol zu Brennzwecken.
 
@@ -843,6 +845,44 @@ Der Bundesrat legt unter Berücksichtigung der Bestimmungen der Mineralölsteuer
 
 - a. die ökologischen oder sozialen Anforderungen, welche die zulassungspflichtigen biogenen Treib- und Brennstoffe erfüllen müssen;
 - b. das Verfahren der Zulassung.
+
+### 2. Abschnitt:<sup>[^83]</sup> Holz und Holzerzeugnisse sowie weitere Rohstoffe und Produkte
+
+###### Art. 35e Anforderungen an das Inverkehrbringen
+
+<sup>1</sup> Das erstmalige Inverkehrbringen von Holz und Holzerzeugnissen, die nicht in Übereinstimmung mit den Vorschriften des Ursprungslandes über den Holzeinschlag und -handel gewonnen oder gehandelt worden sind, ist verboten.
+
+<sup>2</sup> Der Bundesrat legt im Einklang mit den Bestimmungen der Europäischen Union die Anforderungen an das Inverkehrbringen von Holz und Holzerzeugnissen fest.
+
+<sup>3</sup> Er kann im Einklang mit internationalen Standards Anforderungen an das Inverkehrbringen von weiteren Rohstoffen und Produkten stellen oder deren Inverkehrbringen verbieten, wenn der Anbau, der Abbau oder die Herstellung die Umwelt erheblich belastet oder die nachhaltige Nutzung der natürlichen Ressourcen erheblich gefährdet.
+
+###### Art. 35f Sorgfaltspflicht
+
+<sup>1</sup> Wer Holz oder Holzerzeugnisse oder weitere vom Bundesrat nach Artikel 35*e*Absatz 3 bezeichnete Rohstoffe und Produkte erstmalig in Verkehr bringt, muss die gebotene Sorgfalt walten lassen, um zu gewährleisten, dass die Waren die Anforderungen nach Artikel 35*e*erfüllen.
+
+<sup>2</sup>
+
+Der Bundesrat regelt:
+
+- a. Art, Inhalt und Umfang der Sorgfaltspflicht;
+- b. die Kontrolle der Einhaltung der Sorgfaltspflicht;
+- c. die Anerkennung von Organisationen, welche die Einhaltung der Sorgfaltspflicht unterstützen und überprüfen, sowie die Kontrolle ihrer Tätigkeit.
+
+<sup>3</sup> Er kann Erstinverkehrbringer von Holz oder Holzerzeugnissen einer Meldepflicht unterstellen.
+
+<sup>4</sup> Er kann vorsehen, dass in Fällen der Verletzung der Absätze 1 und 2 und von Artikel 35*e* Holz oder Holzerzeugnisse sowie weitere vom ihm nach Artikel 35*e*Absatz 3 bezeichnete Rohstoffe und Produkte zurückgesandt, beschlagnahmt oder eingezogen werden. Für Holz oder Holzerzeugnisse kann er zudem vorsehen, dass in besonders schwerwiegenden Fällen ein Verbot der Vermarktung von Holz oder Holzerzeugnissen ausgesprochen wird.
+
+###### Art. 35g Rückverfolgbarkeit und Deklaration
+
+<sup>1</sup> Händler müssen dokumentieren, von welchem Zulieferer sie Holz oder Holzerzeugnisse bezogen und an welchen Abnehmer sie diese weitergegeben haben; der Bundesrat kann für weitere von ihm nach Artikel 35*e* Absatz 3 bezeichnete Rohstoffe und Produkte eine solche Dokumentationspflicht festlegen.
+
+<sup>2</sup> Jede Person, die Holz oder Holzerzeugnisse an den Konsumenten abgibt, muss die Holzart und die Herkunft des Holzes deklarieren. Der Bundesrat bestimmt das Holz und die Holzerzeugnisse, für die diese Deklarationspflicht gilt.
+
+###### Art. 35h Datenbearbeitung
+
+<sup>1</sup> Die mit der Durchführung dieses Gesetzes oder mit der Kontrolle oder Beaufsichtigung der Durchführung betrauten Behörden oder Dritten können Personendaten, einschliesslich besonders schützenswerter Personendaten über administrative oder strafrechtliche Sanktionen, bearbeiten, soweit dies für den Vollzug dieses Abschnitts nötig ist.
+
+<sup>2</sup> Die inländischen Behörden können Personendaten, einschliesslich besonders schützenswerter Personendaten über administrative oder strafrechtliche Sanktionen, ausländischen Behörden und internationalen Institutionen für den Vollzug der Bestimmungen der Europäischen Union über das Inverkehrbringen von Holz und Holzerzeugnissen bekannt geben.
 
 # 3. Titel: Vollzug, Förderung und Verfahren
 
@@ -854,7 +894,7 @@ Der Bundesrat legt unter Berücksichtigung der Bestimmungen der Mineralölsteuer
 
 Unter Vorbehalt von Artikel 41 obliegt der Vollzug dieses Gesetzes den Kantonen.
 
-###### Art. 37[^80] Ausführungsvorschriften der Kantone
+###### Art. 37[^84] Ausführungsvorschriften der Kantone
 
 Ausführungsvorschriften der Kantone über den Katastrophenschutz (Art. 10), <br>die Umweltverträglichkeitsprüfung (Art. 10*a*–10*d*), die Sanierung (Art. 16–18), <br>den Schallschutz bei Gebäuden (Art. 20 und 21) sowie die Abfälle (Art. 30–32, 32*a*<sup>bis</sup>–32*e*) bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
 
@@ -877,22 +917,22 @@ Ausführungsvorschriften der Kantone über den Katastrophenschutz (Art. 10), <br
 Er kann dabei international harmonisierte technische Vorschriften und Normen für anwendbar erklären und:
 
 - a. das zuständige Bundesamt ermächtigen, untergeordnete Änderungen dieser Vorschriften und Normen für anwendbar zu erklären;
-- b. vorsehen, dass die für anwendbar erklärten Vorschriften und Normen auf besondere Art veröffentlicht werden und dass auf die Übersetzung in die Amtssprachen verzichtet wird.[^81]
+- b. vorsehen, dass die für anwendbar erklärten Vorschriften und Normen auf besondere Art veröffentlicht werden und dass auf die Übersetzung in die Amtssprachen verzichtet wird.[^85]
 
 <sup>2</sup>
 
-Er kann völkerrechtliche Vereinbarungen abschliessen über:[^82]
+Er kann völkerrechtliche Vereinbarungen abschliessen über:[^86]
 
 - a. technische Vorschriften;
-- [tab] a<sup>bis</sup>.[^83] umweltgefährdende Stoffe (Art. 26–29);
-- b.[^84] Vermeidung und Entsorgung von Abfällen;
+- [tab] a<sup>bis</sup>.[^87] umweltgefährdende Stoffe (Art. 26–29);
+- b.[^88] Vermeidung und Entsorgung von Abfällen;
 - c. Zusammenarbeit in grenznahen Gebieten durch die Schaffung zwischenstaatlicher Kommissionen mit beratender Funktion;
 - d. Datensammlungen und Erhebungen;
 - e. Forschung und Ausbildung.
 
-<sup>3</sup> ...[^85]
+<sup>3</sup> …[^89]
 
-###### Art. 40[^86] Inverkehrbringen serienmässig hergestellter Anlagen
+###### Art. 40[^90] Inverkehrbringen serienmässig hergestellter Anlagen
 
 <sup>1</sup> Der Bundesrat kann das Inverkehrbringen serienmässig hergestellter Anlagen nach Massgabe der durch sie verursachten Umweltbelastung von einer Konformitätsbewertung, Kennzeichnung, Anmeldung oder Zulassung abhängig machen.
 
@@ -900,15 +940,15 @@ Er kann völkerrechtliche Vereinbarungen abschliessen über:[^82]
 
 ###### Art. 41 Vollzugskompetenzen des Bundes
 
-<sup>1</sup> Der Bund vollzieht die Artikel 12 Absatz 1 Buchstabe e (Vorschriften über Brenn- und Treibstoffe), 26 (Selbstkontrolle), 27 (Information der Abnehmer), 29 (Vorschriften über Stoffe), 29*a*–29*h* (Umgang mit Organismen), 30*b* Absatz 3 (Pfandausgleichskasse), 30*f* und 30*g* (Ein- und Ausfuhr von Abfällen), 31*a* Absatz 2 und 31*c* Absatz 3 (Massnahmen des Bundes zur Abfallentsorgung), 32*a*<sup>bis</sup> (vorgezogene Entsorgungsgebühr), 32*e* Absätze 1–4 (Abgabe zur Finanzierung von Sanierungen), 35*a*–35*c* (Lenkungsabgaben), 35*d* (Inverkehrbringen von biogenen Treib- und Brennstoffen), 39 (Ausführungsvorschriften und völkerrechtliche Vereinbarungen), 40 (Inverkehrbringen serienmässig hergestellter Anlagen) und 46 Absatz 3 (Angaben über Stoffe und Organismen); er kann für bestimmte Teilaufgaben die Kantone beiziehen.[^87]
+<sup>1</sup> Der Bund vollzieht die Artikel 12 Absatz 1 Buchstabe e (Vorschriften über Brenn- und Treibstoffe), 26 (Selbstkontrolle), 27 (Information der Abnehmer), 29 (Vorschriften über Stoffe), 29*a*–29*h* (Umgang mit Organismen), 30*b* Absatz 3 (Pfandausgleichskasse), 30*f* und 30*g* (Ein- und Ausfuhr von Abfällen), 31*a* Absatz 2 und 31*c* Absatz 3 (Massnahmen des Bundes zur Abfallentsorgung), 32*a*<sup>bis</sup> (vorgezogene Entsorgungsgebühr), 32*e* Absätze 1–4 (Abgabe zur Finanzierung von Sanierungen), 35*a*–35*c* (Lenkungsabgaben), 35*d* (Biogene Treib- und Brennstoffe), 35*e*–35*h* (Holz und Holzerzeugnisse sowie weitere Rohstoffe und Produkte), 39 (Ausführungsvorschriften und völkerrechtliche Vereinbarungen), 40 (Inverkehrbringen serienmässig hergestellter Anlagen) und 46 Absatz 3 (Angaben über Stoffe und Organismen); er kann für bestimmte Teilaufgaben die Kantone beiziehen.[^91]
 
-<sup>2</sup> Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Umweltschutzgesetzes zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^88] beim Vollzug mit.[^89]
+<sup>2</sup> Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Umweltschutzgesetzes zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^92] beim Vollzug mit.[^93]
 
-<sup>3</sup> Eignet sich das Verfahren nach Absatz 2 für bestimmte Aufgaben nicht, so regelt der Bundesrat den Vollzug durch die betroffenen Bundesstellen.[^90]
+<sup>3</sup> Eignet sich das Verfahren nach Absatz 2 für bestimmte Aufgaben nicht, so regelt der Bundesrat den Vollzug durch die betroffenen Bundesstellen.[^94]
 
-<sup>4</sup> Die Vollzugsbehörden des Bundes berücksichtigen die Umweltschutzmassnahmen der Kantone.[^91]
+<sup>4</sup> Die Vollzugsbehörden des Bundes berücksichtigen die Umweltschutzmassnahmen der Kantone.[^95]
 
-### 2a. Abschnitt:[^92] Zusammenarbeit mit der Wirtschaft
+### 2a. Abschnitt:[^96] Zusammenarbeit mit der Wirtschaft
 
 ###### Art. 41a
 
@@ -924,13 +964,13 @@ Er kann völkerrechtliche Vereinbarungen abschliessen über:[^82]
 
 <sup>1</sup> Die Kantone richten für die Beurteilung von Umweltschutzfragen eine Fachstelle ein oder bezeichnen hiefür geeignete bestehende Amtsstellen.
 
-<sup>2</sup> Das Bundesamt ist die Fachstelle des Bundes.[^93]
+<sup>2</sup> Das Bundesamt ist die Fachstelle des Bundes.[^97]
 
-###### Art. 43 Auslagerung von Vollzugsaufgaben[^94]
+###### Art. 43 Auslagerung von Vollzugsaufgaben[^98]
 
 Die Vollzugsbehörden können öffentlichrechtliche Körperschaften oder Private mit Vollzugsaufgaben betrauen, insbesondere mit der Kontrolle und Überwachung.
 
-###### Art. 43a[^95] Umweltzeichen und Umweltmanagement
+###### Art. 43a[^99] Umweltzeichen und Umweltmanagement
 
 <sup>1</sup>
 
@@ -947,9 +987,9 @@ Der Bundesrat kann Vorschriften erlassen über die Einführung:
 
 <sup>2</sup> Der Bundesrat koordiniert die eidgenössischen und kantonalen Erhebungen und Datensammlungen.
 
-<sup>3</sup> Er bestimmt, welche Angaben, die auf Grund der Gentechnik‑, Lebensmittel‑, Heilmittel‑, Chemikalien‑, Landwirtschafts‑, Epidemien- und Tierseuchengesetzgebung über Stoffe und Organismen erhoben werden, dem Bundesamt zur Verfügung zu stellen sind.[^96]
+<sup>3</sup> Er bestimmt, welche Angaben, die auf Grund der Gentechnik‑, Lebensmittel‑, Heilmittel‑, Chemikalien‑, Landwirtschafts‑, Epidemien- und Tierseuchengesetzgebung über Stoffe und Organismen erhoben werden, dem Bundesamt zur Verfügung zu stellen sind.[^100]
 
-###### Art. 44a[^97] Massnahmenpläne bei Luftverunreinigungen
+###### Art. 44a[^101] Massnahmenpläne bei Luftverunreinigungen
 
 <sup>1</sup> Steht fest oder ist zu erwarten, dass schädliche oder lästige Einwirkungen von Luftverunreinigungen durch mehrere Quellen verursacht werden, so erstellt die zuständige Behörde einen Plan der Massnahmen, die zur Verminderung oder Beseitigung dieser Einwirkungen innert angesetzter Frist beitragen (Massnahmenplan).
 
@@ -957,7 +997,7 @@ Der Bundesrat kann Vorschriften erlassen über die Einführung:
 
 <sup>3</sup> Sieht ein Plan Massnahmen vor, die in die Zuständigkeit des Bundes fallen, so stellen die Kantone dem Bundesrat die entsprechenden Anträge.
 
-###### Art. 45[^98] Periodische Kontrollen
+###### Art. 45[^102] Periodische Kontrollen
 
 Der Bundesrat kann die regelmässige Kontrolle von Anlagen wie Ölfeuerungen, Abfallanlagen und Baumaschinen vorschreiben.
 
@@ -965,17 +1005,17 @@ Der Bundesrat kann die regelmässige Kontrolle von Anlagen wie Ölfeuerungen, Ab
 
 <sup>1</sup> Jedermann ist verpflichtet, den Behörden die für den Vollzug erforderlichen Auskünfte zu erteilen, nötigenfalls Abklärungen durchzuführen oder zu dulden.
 
-<sup>2</sup> Der Bundesrat oder die Kantone können anordnen, dass Verzeichnisse mit Angaben über Luftverunreinigungen, Lärm und Erschütterungen, über Abfälle und deren Entsorgung sowie über die Art, Menge und Beurteilung von Stoffen und Organismen geführt, aufbewahrt und den Behörden auf Verlangen zugestellt werden.[^99]
+<sup>2</sup> Der Bundesrat oder die Kantone können anordnen, dass Verzeichnisse mit Angaben über Luftverunreinigungen, Lärm und Erschütterungen, über Abfälle und deren Entsorgung sowie über die Art, Menge und Beurteilung von Stoffen und Organismen geführt, aufbewahrt und den Behörden auf Verlangen zugestellt werden.[^103]
 
-<sup>3</sup> Der Bundesrat kann anordnen, dass Angaben gemacht werden über Stoffe oder Organismen, welche die Umwelt gefährden können oder erstmals in Verkehr gebracht werden sollen.[^100]
+<sup>3</sup> Der Bundesrat kann anordnen, dass Angaben gemacht werden über Stoffe oder Organismen, welche die Umwelt gefährden können oder erstmals in Verkehr gebracht werden sollen.[^104]
 
-###### Art. 47 Amtsgeheimnis[^101]
+###### Art. 47 Amtsgeheimnis[^105]
 
-<sup>1</sup> und<sup>2</sup> ...[^102]
+<sup>1</sup> und<sup>2</sup> …[^106]
 
 <sup>3</sup> Alle mit dem Vollzug dieses Gesetzes beauftragten Personen sowie Experten und Mitglieder von Kommissionen und Fachausschüssen unterstehen dem Amtsgeheimnis.
 
-<sup>4</sup> Vertrauliche Informationen, die beim Vollzug dieses Gesetzes erhoben werden, dürfen an ausländische Behörden und internationale Organisationen nur dann weitergegeben werden, wenn eine völkerrechtliche Vereinbarung, Beschlüsse internationaler Organisationen oder ein Bundesgesetz dies bestimmen.[^103] Der Bundesrat regelt die Zuständigkeiten und das Verfahren.[^104]
+<sup>4</sup> Vertrauliche Informationen, die beim Vollzug dieses Gesetzes erhoben werden, dürfen an ausländische Behörden und internationale Organisationen nur dann weitergegeben werden, wenn eine völkerrechtliche Vereinbarung, Beschlüsse internationaler Organisationen oder ein Bundesgesetz dies bestimmen.[^107] Der Bundesrat regelt die Zuständigkeiten und das Verfahren.[^108]
 
 ###### Art. 48 Gebühren
 
@@ -987,19 +1027,19 @@ Der Bundesrat kann die regelmässige Kontrolle von Anlagen wie Ölfeuerungen, Ab
 
 ###### Art. 49 Ausbildung und Forschung
 
-<sup>1</sup> Der Bund kann die Aus- und Weiterbildung der mit Aufgaben nach diesem Gesetz betrauten Personen fördern.[^105]
+<sup>1</sup> Der Bund kann die Aus- und Weiterbildung der mit Aufgaben nach diesem Gesetz betrauten Personen fördern.[^109]
 
-<sup>2</sup> Er kann Forschungsarbeiten und Technologiefolgen-Abschätzungen in Auftrag geben oder unterstützen.[^106]
+<sup>2</sup> Er kann Forschungsarbeiten und Technologiefolgen-Abschätzungen in Auftrag geben oder unterstützen.[^110]
 
-<sup>3</sup> Er kann die Entwicklung von Anlagen und Verfahren fördern, mit denen die Umweltbelastung im öffentlichen Interesse vermindert werden kann. Die Finanzhilfen dürfen in der Regel 50 Prozent der Kosten nicht überschreiten. Sie müssen bei einer kommerziellen Verwertung der Entwicklungsergebnisse nach Massgabe der erzielten Erträge zurückerstattet werden. Im Rhythmus von fünf Jahren beurteilt der Bundesrat generell die Wirkung der Förderung und erstattet den eidgenössischen Räten über die Ergebnisse Bericht.[^107]
+<sup>3</sup> Er kann die Entwicklung von Anlagen und Verfahren fördern, mit denen die Umweltbelastung im öffentlichen Interesse vermindert werden kann. Die Finanzhilfen dürfen in der Regel 50 Prozent der Kosten nicht überschreiten. Sie müssen bei einer kommerziellen Verwertung der Entwicklungsergebnisse nach Massgabe der erzielten Erträge zurückerstattet werden. Im Rhythmus von fünf Jahren beurteilt der Bundesrat generell die Wirkung der Förderung und erstattet den eidgenössischen Räten über die Ergebnisse Bericht.[^111]
 
-###### Art. 50[^108] Beiträge für Umweltschutzmassnahmen bei Strassen
+###### Art. 50[^112] Beiträge für Umweltschutzmassnahmen bei Strassen
 
 <sup>1</sup>
 
 Im Rahmen der Verwendung des Reinertrags der Mineralölsteuer und der Nationalstrassenabgabe beteiligt sich der Bund an den Kosten:
 
-- a. für Umweltschutzmassnahmen bei Nationalstrassen und bei Hauptstrassen, die mit Bundeshilfe auszubauen sind, nach Massgabe der Bestimmungen des Bundesgesetzes vom 22. März 1985[^109] über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG); bei den Hauptstrassen sind diese Beiträge Bestandteil der Globalbeiträge nach MinVG;
+- a. für Umweltschutzmassnahmen bei Nationalstrassen und bei Hauptstrassen, die mit Bundeshilfe auszubauen sind, nach Massgabe der Bestimmungen des Bundesgesetzes vom 22. März 1985[^113] über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG); bei den Hauptstrassen sind diese Beiträge Bestandteil der Globalbeiträge nach MinVG;
 - b. für Lärm- und Schallschutzmassnahmen bei Sanierungen im Bereich des <br> übrigen Strassennetzes auf der Grundlage von Programmvereinbarungen mit den Kantonen; die Höhe der Beiträge richtet sich nach der Wirksamkeit der Massnahmen.
 
 <sup>2</sup> Die Kantone erstatten dem Bund Bericht über die Verwendung der Beiträge für die Umweltschutzmassnahmen bei den Hauptstrassen, die mit Bundeshilfe auszubauen sind, und bei den übrigen Strassen.
@@ -1008,13 +1048,9 @@ Im Rahmen der Verwendung des Reinertrags der Mineralölsteuer und der Nationalst
 
 Der Bund kann Beiträge an die Kosten für den Bau und die Ausrüstung der zur Durchführung dieses Gesetzes erforderlichen Mess‑, Kontroll- und Überwachungseinrichtungen gewähren, soweit diese Einrichtungen mehreren Kantonen dienen.
 
-###### Art. 52 Abfallanlagen
+###### Art. 52[^114]
 
-<sup>1</sup> Der Bund kann für den Bau von Abfallanlagen, die insbesondere den Abfallinhabern mehrerer Kantone dienen, Bürgschaften übernehmen, sofern die Finanzierung nicht anders sichergestellt werden kann.[^110]
-
-<sup>2</sup> Die Bundesversammlung bewilligt mit einem mehrjährigen Verpflichtungskredit den Höchstbetrag für die Übernahme von Bürgschaften.[^111]
-
-###### Art. 53[^112] Internationale Zusammenarbeit zum Schutz der Umwelt
+###### Art. 53[^115] Internationale Zusammenarbeit zum Schutz der Umwelt
 
 <sup>1</sup>
 
@@ -1031,15 +1067,15 @@ Der Bund kann Beiträge gewähren:
 
 ## 3. Kapitel: Verfahren
 
-### 1. Abschnitt: Rechtspflege[^113]
+### 1. Abschnitt: Rechtspflege[^116]
 
-###### Art. 54[^114] ...[^115]
+###### Art. 54[^117] …[^118]
 
 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-### 2. Abschnitt: Verbandsbeschwerde gegen Verfügungen über Anlagen[^116]
+### 2. Abschnitt: Verbandsbeschwerde gegen Verfügungen über Anlagen[^119]
 
-###### Art. 55[^117] Beschwerdeberechtigte Organisationen
+###### Art. 55[^120] Beschwerdeberechtigte Organisationen
 
 <sup>1</sup>
 
@@ -1056,15 +1092,15 @@ Gegen Verfügungen der kantonalen Behörden oder der Bundesbehörden über die P
 
 <sup>5</sup> Die Organisationen können ihre rechtlich selbständigen kantonalen und überkantonalen Unterorganisationen für deren örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen und im Einzelfall zur Erhebung von Beschwerden ermächtigen.
 
-###### Art. 55a[^118] Eröffnung der Verfügung
+###### Art. 55a[^121] Eröffnung der Verfügung
 
 <sup>1</sup> Die Behörde eröffnet den Organisationen ihre Verfügung nach Artikel 55 Absatz 1 durch schriftliche Mitteilung oder durch Veröffentlichung im Bundesblatt oder im kantonalen Publikationsorgan.
 
 <sup>2</sup> Sieht das Bundesrecht oder das kantonale Recht ein Einspracheverfahren vor, so sind auch die Gesuche nach Absatz 1 zu veröffentlichen.
 
-###### Art. 55b[^119] Verlust der Beschwerdelegitimation
+###### Art. 55b[^122] Verlust der Beschwerdelegitimation
 
-<sup>1</sup> Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für Enteignungen gilt das Bundesgesetz vom 20. Juni 1930[^120] über die Enteignung.
+<sup>1</sup> Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für Enteignungen gilt das Bundesgesetz vom 20. Juni 1930[^123] über die Enteignung.
 
 <sup>2</sup> Hat sich eine Organisation an einem Einspracheverfahren nach Bundesrecht oder kantonalem Recht nicht beteiligt, so kann sie keine Beschwerde mehr erheben.
 
@@ -1072,9 +1108,9 @@ Gegen Verfügungen der kantonalen Behörden oder der Bundesbehörden über die P
 
 <sup>4</sup> Die Absätze 2 und 3 gelten auch für Einsprachen und Beschwerden nach kantonalem Recht gegen Nutzungspläne.
 
-###### Art. 55c[^121] Vereinbarungen zwischen Gesuchstellern und Organisationen
+###### Art. 55c[^124] Vereinbarungen zwischen Gesuchstellern und Organisationen
 
-<sup>1</sup> Treffen Gesuchsteller und Organisation Vereinbarungen über Verpflichtungen, die Belange des öffentlichen Rechts betreffen, so gelten diese ausschliesslich als gemeinsame Anträge an die Behörde. Diese berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem Entscheid. Sie verzichtet darauf, wenn es Mängel nach Artikel 49 des Bundesgesetzes vom 20. Dezember 1968[^122] über das Verwaltungsverfahren aufweist.
+<sup>1</sup> Treffen Gesuchsteller und Organisation Vereinbarungen über Verpflichtungen, die Belange des öffentlichen Rechts betreffen, so gelten diese ausschliesslich als gemeinsame Anträge an die Behörde. Diese berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem Entscheid. Sie verzichtet darauf, wenn es Mängel nach Artikel 49 des Bundesgesetzes vom 20. Dezember 1968[^125] über das Verwaltungsverfahren aufweist.
 
 <sup>2</sup>
 
@@ -1086,15 +1122,15 @@ Vereinbarungen zwischen Gesuchstellern und Organisationen über finanzielle oder
 
 <sup>3</sup> Die Rechtsmittelbehörde tritt auf eine Beschwerde nicht ein, wenn diese rechtsmissbräuchlich ist oder die Organisation unzulässige Leistungen im Sinne von Absatz 2 gefordert hat.
 
-###### Art. 55d[^123] Vorzeitiger Baubeginn
+###### Art. 55d[^126] Vorzeitiger Baubeginn
 
 Mit Bauarbeiten kann vor Abschluss des Verfahrens begonnen werden, soweit der Ausgang des Verfahrens die Arbeiten nicht beeinflussen kann.
 
-###### Art. 55e[^124] Verfahrenskosten
+###### Art. 55e[^127] Verfahrenskosten
 
 Unterliegt die Organisation im Verfahren, so werden ihr für die Beschwerdeführung vor Bundesbehörden die Kosten auferlegt.
 
-### 3. Abschnitt:[^125] Verbandsbeschwerde gegen Bewilligungen von Organismen
+### 3. Abschnitt:[^128] Verbandsbeschwerde gegen Bewilligungen von Organismen
 
 ###### Art. 55f
 
@@ -1109,15 +1145,15 @@ Gegen Bewilligungen über das Inverkehrbringen pathogener Organismen, die bestim
 
 <sup>3</sup> Die Artikel 55*a* und 55*b* Absätze 1 und 2 sind anwendbar.
 
-### 4. Abschnitt: Behörden- und Gemeindebeschwerde, Enteignung, Kosten von <br>Sicherungs- und Behebungsmassnahmen[^126]
+### 4. Abschnitt: Behörden- und Gemeindebeschwerde, Enteignung, Kosten von <br>Sicherungs- und Behebungsmassnahmen[^129]
 
 ###### Art. 56 Behördenbeschwerde
 
-<sup>1</sup> Das Bundesamt ist berechtigt, gegen Verfügungen der kantonalen Behörden in Anwendung dieses Gesetzes und seiner Ausführungsbestimmungen die Rechtsmittel des eidgenössischen und des kantonalen Rechts zu ergreifen.[^127]
+<sup>1</sup> Das Bundesamt ist berechtigt, gegen Verfügungen der kantonalen Behörden in Anwendung dieses Gesetzes und seiner Ausführungsbestimmungen die Rechtsmittel des eidgenössischen und des kantonalen Rechts zu ergreifen.[^130]
 
 <sup>2</sup> Die gleiche Berechtigung steht auch den Kantonen zu, soweit Einwirkungen aus Nachbarkantonen auf ihr Gebiet strittig sind.
 
-<sup>3</sup> ...[^128]
+<sup>3</sup> …[^131]
 
 ###### Art. 57 Gemeindebeschwerde
 
@@ -1125,21 +1161,21 @@ Die Gemeinden sind berechtigt, gegen Verfügungen der kantonalen und der Bundesb
 
 ###### Art. 58 Enteignung
 
-<sup>1</sup> Soweit der Vollzug dieses Gesetzes es erfordert, können Bund und Kantone die notwendigen Rechte enteignen oder dieses Recht Dritten übertragen.[^129]
+<sup>1</sup> Soweit der Vollzug dieses Gesetzes es erfordert, können Bund und Kantone die notwendigen Rechte enteignen oder dieses Recht Dritten übertragen.[^132]
 
-<sup>2</sup> Die Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom 20. Juni 1930[^130] über die Enteignung als anwendbar erklären. Sie sehen vor, dass die Kantonsregierung über streitig gebliebene Einsprachen entscheidet.[^131]
+<sup>2</sup> Die Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom 20. Juni 1930[^133] über die Enteignung als anwendbar erklären. Sie sehen vor, dass die Kantonsregierung über streitig gebliebene Einsprachen entscheidet.[^134]
 
-<sup>3</sup> Für Werke, die das Gebiet mehrerer Kantone beanspruchen, gilt das eidgenössische Enteignungsrecht.[^132] Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation entscheidet über die Enteignung.
+<sup>3</sup> Für Werke, die das Gebiet mehrerer Kantone beanspruchen, gilt das eidgenössische Enteignungsrecht.[^135] Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation entscheidet über die Enteignung.
 
-###### Art. 59[^133] Kosten von Sicherungs- und Behebungsmassnahmen
+###### Art. 59[^136] Kosten von Sicherungs- und Behebungsmassnahmen
 
 Die Kosten von Massnahmen, welche die Behörden zur Abwehr einer unmittelbar drohenden Einwirkung sowie zu deren Feststellung und Behebung treffen, werden dem Verursacher überbunden.
 
-# 4. Titel:[^134] Haftpflicht
+# 4. Titel:[^137] Haftpflicht
 
-###### Art. 59a Allgemeine Bestimmungen[^135]
+###### Art. 59a Allgemeine Bestimmungen[^138]
 
-<sup>1</sup> Der Inhaber eines Betriebs oder einer Anlage, mit denen eine besondere Gefahr für die Umwelt verbunden ist, haftet für den Schaden aus Einwirkungen, die durch die Verwirklichung dieser Gefahr entstehen. Bei Schäden, die beim Umgang mit pathogenen Organismen entstehen, gilt Artikel 59*a*<sup>bis</sup>.[^136]
+<sup>1</sup> Der Inhaber eines Betriebs oder einer Anlage, mit denen eine besondere Gefahr für die Umwelt verbunden ist, haftet für den Schaden aus Einwirkungen, die durch die Verwirklichung dieser Gefahr entstehen. Bei Schäden, die beim Umgang mit pathogenen Organismen entstehen, gilt Artikel 59*a*<sup>bis</sup>.[^139]
 
 <sup>2</sup>
 
@@ -1148,17 +1184,17 @@ In der Regel mit einer besonderen Gefahr für die Umwelt verbunden sind namentli
 - a. die der Bundesrat aufgrund der verwendeten Stoffe, Organismen oder Abfälle den Ausführungsvorschriften nach Artikel 10 unterstellt;
 - b. die der Entsorgung von Abfällen dienen;
 - c. in denen mit wassergefährdenden Flüssigkeiten umgegangen wird;
-- [tab] d.[^137] in denen Stoffe vorhanden sind, für welche der Bundesrat zum Schutz der Umwelt eine Bewilligungspflicht einführt oder andere besondere Vorschriften erlässt.
+- [tab] d.[^140] in denen Stoffe vorhanden sind, für welche der Bundesrat zum Schutz der Umwelt eine Bewilligungspflicht einführt oder andere besondere Vorschriften erlässt.
 
 <sup>3</sup> Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
 
-<sup>4</sup> Die Artikel 42–47 und 49–53 des Obligationenrechts[^138] sind anwendbar.[^139]
+<sup>4</sup> Die Artikel 42–47 und 49–53 des Obligationenrechts[^141] sind anwendbar.[^142]
 
 <sup>5</sup> Für die Haftungsbestimmungen in anderen Bundesgesetzen gilt der Vorbehalt nach Artikel 3.
 
 <sup>6</sup> Bund, Kantone und Gemeinden haften ebenfalls nach den Absätzen 1–5.
 
-###### Art. 59a<sup>bis</sup>[^140] Pathogene Organismen
+###### Art. 59a<sup>bis</sup>[^143] Pathogene Organismen
 
 <sup>1</sup> Die bewilligungs- oder meldepflichtige Person, die mit pathogenen Organismen im geschlossenen System umgeht, solche Organismen im Versuch freisetzt oder sie unerlaubt in Verkehr bringt, haftet für Schäden, die bei diesem Umgang entstehen.
 
@@ -1166,7 +1202,7 @@ In der Regel mit einer besonderen Gefahr für die Umwelt verbunden sind namentli
 
 Für den Schaden, der land- und waldwirtschaftlichen Betrieben oder Konsumenten von Produkten dieser Betriebe durch erlaubt in Verkehr gebrachte pathogene Organismen entsteht, haftet ausschliesslich die bewilligungspflichtige Person, wenn die Organismen:
 
-- a. in land- oder waldwirtschaftlichen Produktionsmitteln[^141] enthalten sind; oder
+- a. in land- oder waldwirtschaftlichen Produktionsmitteln[^144] enthalten sind; oder
 - b. aus solchen Produktionsmitteln stammen.
 
 <sup>3</sup> Bei der Haftung nach Absatz 2 bleibt der Rückgriff auf Personen, die solche Organismen unsachgemäss behandelt oder sonst wie zur Entstehung oder Verschlimmerung des Schadens beigetragen haben, vorbehalten.
@@ -1191,7 +1227,7 @@ Pathogene Organismen sind fehlerhaft, wenn sie nicht die Sicherheit bieten, die 
 
 <sup>10</sup> Von der Haftpflicht wird befreit, wer beweist, dass der Schaden durch höhere Gewalt oder durch grobes Verschulden des Geschädigten oder eines Dritten verursacht worden ist.
 
-<sup>11</sup> Die Artikel 42–47 und 49–53 des Obligationenrechts[^142] sind anwendbar.
+<sup>11</sup> Die Artikel 42–47 und 49–53 des Obligationenrechts[^145] sind anwendbar.
 
 <sup>12</sup> Bund, Kantone und Gemeinden haften ebenfalls nach den Absätzen 1–11.
 
@@ -1199,15 +1235,15 @@ Pathogene Organismen sind fehlerhaft, wenn sie nicht die Sicherheit bieten, die 
 
 Zum Schutz der Geschädigten kann der Bundesrat:
 
-- a.[^143] den Inhabern bestimmter Betriebe oder Anlagen sowie den bewilligungs- oder meldepflichtigen Personen, die mit pathogenen Organismen umgehen, vorschreiben, dass sie ihre Haftpflicht durch Versicherung oder in anderer Form sicherstellen;
+- a.[^146] den Inhabern bestimmter Betriebe oder Anlagen sowie den bewilligungs- oder meldepflichtigen Personen, die mit pathogenen Organismen umgehen, vorschreiben, dass sie ihre Haftpflicht durch Versicherung oder in anderer Form sicherstellen;
 - b. den Umfang und die Dauer dieser Sicherstellung festlegen oder dies im Einzelfall der Behörde überlassen;
 - c. denjenigen, der die Haftpflicht sicherstellt, verpflichten, der Vollzugsbehörde Bestehen, Aussetzen und Aufhören der Sicherstellung zu melden;
 - d. vorsehen, dass die Sicherstellung erst 60 Tage nach Eingang der Meldung aussetzt oder aufhört;
 - e. vorsehen, dass das Gelände von Deponien bei ihrem Abschluss in das Eigentum des Kantons übergeht, und Vorschriften über eine allfällige Entschädigung erlassen.
 
-###### Art. 59c[^144] Verjährung
+###### Art. 59c[^147] Verjährung
 
-<sup>1</sup> Die Ersatzansprüche verjähren nach Artikel 60 des Obligationenrechts[^145].
+<sup>1</sup> Die Ersatzansprüche verjähren nach Artikel 60 des Obligationenrechts[^148].
 
 <sup>2</sup>
 
@@ -1216,43 +1252,44 @@ Ist der Schaden wegen des Umgangs mit pathogenen Organismen entstanden, verjähr
 - a. das Ereignis, das den Schaden verursacht hat, im Betrieb oder in der Anlage eingetreten ist oder ein Ende gefunden hat; oder
 - b. die pathogenen Organismen in Verkehr gebracht worden sind.
 
-###### Art. 59d[^146] Verjährung des Rückgriffsrechts
+###### Art. 59d[^149] Verjährung des Rückgriffsrechts
 
 Das Rückgriffsrecht verjährt nach Artikel 59*c*. Die dreijährige Frist beginnt zu laufen, sobald die Ersatzleistung vollständig erbracht und die mithaftpflichtige Person bekannt ist.
 
-# 5. Titel:[^147] Strafbestimmungen
+# 5. Titel:[^150] Strafbestimmungen
 
 ###### Art. 60 Vergehen
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^148]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^151]
 
 - a. die zur Verhinderung von Katastrophen verfügten Sicherheitsmassnahmen unterlässt oder das Verbot bestimmter Produktionsverfahren oder Lagerhaltungen missachtet (Art. 10);
 - b. Stoffe, von denen er weiss oder wissen muss, dass bestimmte Verwendungen die Umwelt oder mittelbar den Menschen gefährden können, für diese Verwendungen in Verkehr bringt (Art. 26);
 - c. Stoffe in Verkehr bringt, ohne den Abnehmer über die umweltbezogenen Eigenschaften zu informieren (Art. 27 Abs. 1 Bst. a) oder über den vorschriftsgemässen Umgang anzuweisen (Art. 27 Abs. 1 Bst. b);
 - d. mit Stoffen entgegen den Anweisungen so umgeht, dass sie, ihre Folgeprodukte oder Abfälle die Umwelt oder mittelbar den Menschen gefährden können (Art. 28);
-- e.[^149] Vorschriften über Stoffe oder Organismen verletzt (Art. 29, 29*b* Abs. 2, 29*f*, 30*a* Bst. b und 34 Abs. 1);
-- f.[^150] mit Organismen so umgeht, dass die Grundsätze von Artikel 29*a* Absatz 1 verletzt werden;
-- g.[^151] beim Umgang mit pathogenen Organismen nicht alle notwendigen Einschliessungsmassnahmen trifft (Art. 29*b* Abs. 1);
-- h.[^152] pathogene Organismen ohne Bewilligung im Versuch freisetzt oder für Verwendungen in der Umwelt in Verkehr bringt (Art. 29*c* Abs. 1 und 29*d* Abs. 3 und 4);
-- i.[^153] Organismen, von denen er weiss oder wissen muss, dass bei bestimmten Verwendungen die Grundsätze von Artikel 29*a* Absatz 1 verletzt werden, in Verkehr bringt (Art. 29*d* Abs. 1);
-- j.[^154] Organismen in Verkehr bringt, ohne den Abnehmer entsprechend zu informieren und anzuweisen (Art. 29*e* Abs. 1);
-- k.[^155] mit Organismen entgegen den Anweisungen umgeht (Art. 29*e* Abs. 2);
-- l.[^156] ...
+- e.[^152] Vorschriften über Stoffe oder Organismen verletzt (Art. 29, 29*b* Abs. 2, 29*f*, 30*a* Bst. b und 34 Abs. 1);
+- f.[^153] mit Organismen so umgeht, dass die Grundsätze von Artikel 29*a* Absatz 1 verletzt werden;
+- g.[^154] beim Umgang mit pathogenen Organismen nicht alle notwendigen Einschliessungsmassnahmen trifft (Art. 29*b* Abs. 1);
+- h.[^155] pathogene Organismen ohne Bewilligung im Versuch freisetzt oder für Verwendungen in der Umwelt in Verkehr bringt (Art. 29*c* Abs. 1 und 29*d* Abs. 3 und 4);
+- i.[^156] Organismen, von denen er weiss oder wissen muss, dass bei bestimmten Verwendungen die Grundsätze von Artikel 29*a* Absatz 1 verletzt werden, in Verkehr bringt (Art. 29*d* Abs. 1);
+- j.[^157] Organismen in Verkehr bringt, ohne den Abnehmer entsprechend zu informieren und anzuweisen (Art. 29*e* Abs. 1);
+- k.[^158] mit Organismen entgegen den Anweisungen umgeht (Art. 29*e* Abs. 2);
+- l.[^159] …
 - m. eine Deponie ohne Bewilligung errichtet oder betreibt (Art. 30*e* Abs. 2);
 - n. Sonderabfälle für die Übergabe nicht kennzeichnet (Art. 30*f* Abs. 2 Bst. a) oder an eine Unternehmung übergibt, die keine Bewilligung besitzt (Art. 30*f* Abs. 2 Bst. b);
 - o. Sonderabfälle ohne Bewilligung entgegennimmt, einführt oder ausführt (Art. 30*f* Abs. 2 Bst. c und d);
 - p. Vorschriften über den Verkehr mit Sonderabfällen verletzt (Art. 30*f* Abs. 1);
-- q.[^157] Vorschriften über Abfälle (Art. 30*a* Bst. b) verletzt.
+- q.[^160] Vorschriften über Abfälle (Art. 30*a* Bst. b) verletzt;
+- r.[^161] Vorschriften über das erstmalige Inverkehrbringen von Holz und Holzerzeugnissen sowie von Rohstoffen und Produkten, die vom Bundesrat nach Artikel 35*e* Absatz 3 bezeichnet wurden, verletzt (Art. 35*e* und 35*f*Abs. 1 und 2 Bst. a).
 
-<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^158]
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^162]
 
 ###### Art. 61 Übertretungen
 
 <sup>1</sup>
 
-Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:[^159]
+Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:[^163]
 
 - a. aufgrund dieses Gesetzes erlassene Emissionsbegrenzungen verletzt (Art. 12 und 34 Abs. 1);
 - b. Sanierungsverfügungen nicht befolgt (Art. 16 und 32*c* Abs. 1);
@@ -1266,35 +1303,36 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:[^159]
 - k. Vorschriften über den Verkehr mit anderen Abfällen verletzt (Art. 30*g*Abs. 1);
 - l. die Kosten für den Abschluss, die Nachsorge und die Sanierung einer Deponie nicht sicherstellt (Art. 32*b* Abs. 1);
 - m. Vorschriften über physikalische Belastungen und die Nutzung des Bodens (Art. 33 Abs. 2 und 34 Abs. 1 und 2) sowie über Massnahmen zur Verminderung der Bodenbelastung (Art. 34 Abs. 3) verletzt;
-- n. Vorschriften über das Inverkehrbringen serienmässig hergestellter Anlagen[^160] verletzt (Art. 40);
+- m<sup>bis</sup>.[^164] Vorschriften über die Rückverfolgbarkeit von Holz und Holzerzeugnissen sowie von Rohstoffen und Produkten, die vom Bundesrat nach Artikel 35*e*Absatz 3 bezeichnet wurden und für die eine Dokumentationspflicht festgelegt wurde, verletzt (Art. 35*g* Abs. 1);
+- n. Vorschriften über das Inverkehrbringen serienmässig hergestellter Anlagen[^165] verletzt (Art. 40);
 - o. von der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 46);
-- p.[^161] Vorschriften über die Sicherstellung der Haftpflicht verletzt (Art. 59*b*).
+- p.[^166] Vorschriften über die Sicherstellung der Haftpflicht verletzt (Art. 59*b*).
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
-###### Art. 61a[^162] Widerhandlungen gegen die Vorschriften über die Lenkungsabgaben und über die biogenen Treib- und Brennstoffe[^163]
+###### Art. 61a[^167] Widerhandlungen gegen die Vorschriften über die Lenkungsabgaben und über die biogenen Treib- und Brennstoffe[^168]
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig eine Abgabe nach den Artikeln 35*a*, 35*b* oder 35*b*<sup>bis</sup> hinterzieht, gefährdet oder sich oder einem anderen einen unrechtmässigen Abgabevorteil (Befreiung oder Rückerstattung von Abgaben) verschafft, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des Vorteils bestraft. Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er geschätzt.[^164]
+<sup>1</sup> Wer vorsätzlich oder fahrlässig eine Abgabe nach den Artikeln 35*a*, 35*b* oder 35*b*<sup>bis</sup> hinterzieht, gefährdet oder sich oder einem anderen einen unrechtmässigen Abgabevorteil (Befreiung oder Rückerstattung von Abgaben) verschafft, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Abgabe oder des Vorteils bestraft. Kann der Abgabebetrag zahlenmässig nicht genau ermittelt werden, so wird er geschätzt.[^169]
 
-<sup>2</sup> Wer vorsätzlich oder fahrlässig biogene Treib- oder Brennstoffe ohne Zulassung nach Artikel 35*d* in Verkehr bringt oder eine Zulassung mit falschen, unwahren oder unvollständigen Angaben erschleicht, wird mit Busse bis zu 500 000 Franken bestraft.[^165]
+<sup>2</sup> Wer vorsätzlich oder fahrlässig biogene Treib- oder Brennstoffe ohne Zulassung nach Artikel 35*d* in Verkehr bringt oder eine Zulassung mit falschen, unwahren oder unvollständigen Angaben erschleicht, wird mit Busse bis zu 500 000 Franken bestraft.[^170]
 
-<sup>3</sup> Der Versuch einer Widerhandlung nach den Absätzen 1 und 2 ist strafbar.[^166]
+<sup>3</sup> Der Versuch einer Widerhandlung nach den Absätzen 1 und 2 ist strafbar.[^171]
 
-<sup>4</sup> Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.[^167]
+<sup>4</sup> Verfolgende und urteilende Behörde ist das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^172].[^173]
 
-<sup>5</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Widerhandlung nach den Absätzen 1–3 und einer anderen durch die Eidgenössische Zollverwaltung zu verfolgenden Widerhandlung gegen einen Erlass des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.[^168]
+<sup>5</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Widerhandlung nach den Absätzen 1–3 und einer anderen durch das BAZG[^174] zu verfolgenden Widerhandlung gegen einen Erlass des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.[^175]
 
 ###### Art. 62 Anwendung des Verwaltungsstrafrechts
 
-<sup>1</sup> Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^169] über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
+<sup>1</sup> Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^176] über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
 
-<sup>2</sup> Für Widerhandlungen nach Artikel 61*a* gelten zudem die übrigen Bestimmungen des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht.[^170]
+<sup>2</sup> Für Widerhandlungen nach Artikel 61*a* gelten zudem die übrigen Bestimmungen des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht.[^177]
 
-# 6. Titel:[^171] Schlussbestimmungen
+# 6. Titel:[^178] Schlussbestimmungen
 
-###### Art. 63[^172]
+###### Art. 63[^179]
 
 ###### Art. 64 Anpassung von Verordnungen des Bundes
 
@@ -1304,15 +1342,15 @@ Wenn aufgrund anderer Bundesgesetze erlassene Umweltvorschriften diesem Gesetz w
 
 <sup>1</sup> Solange der Bundesrat von seiner Verordnungskompetenz nicht ausdrücklich Gebrauch gemacht hat, können die Kantone im Rahmen dieses Gesetzes nach Anhören des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation eigene Vorschriften erlassen.
 
-<sup>2</sup> Die Kantone dürfen keine neuen Immissionsgrenzwerte, Alarmwerte oder Planungswerte festlegen und keine neuen Bestimmungen über Konformitätsbewertungen serienmässig hergestellter Anlagen sowie über den Umgang mit Stoffen oder Organismen erlassen.[^173] Bestehende kantonale Vorschriften gelten bis zum Inkrafttreten entsprechender Vorschriften des Bundesrates.
+<sup>2</sup> Die Kantone dürfen keine neuen Immissionsgrenzwerte, Alarmwerte oder Planungswerte festlegen und keine neuen Bestimmungen über Konformitätsbewertungen serienmässig hergestellter Anlagen sowie über den Umgang mit Stoffen oder Organismen erlassen.[^180] Bestehende kantonale Vorschriften gelten bis zum Inkrafttreten entsprechender Vorschriften des Bundesrates.
 
-###### Art. 65a[^174] Übergangbestimmung zur Änderung vom 26. September 2014
+###### Art. 65a[^181] Übergangbestimmung zur Änderung vom 26. September 2014
 
-Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32*e* Absatz 4 Buchstabe b Ziffer 2 werden in Abweichung von Artikel 36 des Subventionsgesetzes vom 5. Oktober 1990[^175] nach dem im Zeitpunkt der Gesuchseinreichung geltenden Recht beurteilt, wenn mit den Massnahmen vor Inkrafttreten der Änderung vom 26. September 2014 begonnen wurde. Die Gesuche sind spätestens bis zwei Jahre nach Inkrafttreten dieser Änderung einzureichen.
+Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32*e* Absatz 4 Buchstabe b Ziffer 2 werden in Abweichung von Artikel 36 des Subventionsgesetzes vom 5. Oktober 1990[^182] nach dem im Zeitpunkt der Gesuchseinreichung geltenden Recht beurteilt, wenn mit den Massnahmen vor Inkrafttreten der Änderung vom 26. September 2014 begonnen wurde. Die Gesuche sind spätestens bis zwei Jahre nach Inkrafttreten dieser Änderung einzureichen.
 
 ###### Art. 66 Änderung von Bundesgesetzen
 
-...[^176]
+…[^183]
 
 ###### Art. 67 Referendum und Inkrafttreten
 
@@ -1320,7 +1358,7 @@ Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32*e* Absatz 4 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1985[^177]
+Datum des Inkrafttretens: 1. Januar 1985[^184]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
@@ -1393,109 +1431,116 @@ Datum des Inkrafttretens: 1. Januar 1985[^177]
 [^69]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^70]: Fassung gemäss Anhang 2 Ziff. 6 des Mineralölsteuergesetzes vom 21. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^71]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^72]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: Art. 70 des Zollgesetzes vom 18. März 2005 (SR 631.0).
+[^72]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 Ziff. III; 1973 644; 1974 1857 Anhang Ziff. 7; 1980 1793 Ziff. I 1; 1992 1670 Ziff. III; 1994 1634 Ziff. I 3; 1995 1816; 1996 3371 Anhang 2 Ziff. 2; 1997 2465 Anhang Ziff. 13; 2000 1300 Art. 92, 1891 Ziff. VI 6; 2002 248 Ziff. I 1 Art. 41; 2004 4763 Anhang Ziff. II 1; 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: Art. 70 des Zollgesetzes vom 18. März 2005 (SR 631.0).
 [^73]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4215; BBl 2002 6464).
 [^74]: SR 641.61
 [^75]: Fassung gemäss Anhang 2 Ziff. 6 des Mineralölsteuergesetzes vom 21. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^76]: Fassung gemäss Anhang 2 Ziff. 6 des Mineralölsteuergesetzes vom 21. Juni 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^77]: Eingefügt durch Anhang 2 Ziff. 6 des Mineralölsteuergesetzes vom 21. Juni 1996 (AS 1996 3371; BBl 1995 III 137). Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^78]: Eingefügt durch Anhang des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^79]: SR 641.61
-[^80]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
-[^81]: Eingefügt durch Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
-[^82]: Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
-[^83]: Eingefügt durch Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
-[^84]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^85]: Aufgehoben durch Art. 12 Ziff. 2 des Vernehmlassungsgesetzes vom 18. März 2005, mit Wirkung seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
-[^86]: Fassung gemäss Anhang Ziff. 2 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 1996 (AS 1996 1725; BBl 1995 II 521).
-[^87]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^88]: SR 172.010
-[^89]: Fassung gemäss Ziff. I 14 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^90]: Fassung gemäss Ziff. I 14 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^91]: Ursprünglich: Abs. 3.
-[^92]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^93]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^94]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^95]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^96]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^97]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^78]: Eingefügt durch Anhang des BG vom 21. März 2014, in Kraft seit 1. Aug. 2016 (AS 2016 2661; BBl 2013 5737 5783).
+[^79]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^80]: Eingefügt durch Ziff. II des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^81]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^82]: SR 641.61
+[^83]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^84]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
+[^85]: Eingefügt durch Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
+[^86]: Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
+[^87]: Eingefügt durch Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
+[^88]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^89]: Aufgehoben durch Art. 12 Ziff. 2 des Vernehmlassungsgesetzes vom 18. März 2005, mit Wirkung seit 1. Sept. 2005 (AS 2005 4099; BBl 2004 533).
+[^90]: Fassung gemäss Anhang Ziff. 2 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 1996 (AS 1996 1725; BBl 1995 II 521).
+[^91]: Fassung gemäss Ziff. II des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^92]: SR 172.010
+[^93]: Fassung gemäss Ziff. I 14 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^94]: Fassung gemäss Ziff. I 14 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^95]: Ursprünglich: Abs. 3.
+[^96]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^97]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^98]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^99]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^100]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^101]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Aarhus-Konvention), in Kraft seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
-[^102]: Aufgehoben durch Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Aarhus-Konvention), mit Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
-[^103]: Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
-[^104]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^105]: Fassung gemäss Anhang Ziff. 18 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369). Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
-[^106]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^107]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^108]: Fassung gemäss Ziff. II 22 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^109]: SR 725.116.2
-[^110]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^111]: Eingefügt durch Anhang Ziff. 18 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369).
-[^112]: Aufgehoben durch Anhang Ziff. 18 des Subventionsgesetzes vom 5. Okt. 1990 (AS 1991 857; BBl 1987 I 369). Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4061 4062; BBl 2002 7911).
-[^113]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^114]: Fassung gemäss Anhang Ziff. 91 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^115]: Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006, mit Wirkung seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^99]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^100]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^101]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^102]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^103]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^104]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^105]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Aarhus-Konvention), in Kraft seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+[^106]: Aufgehoben durch Art. 2 Ziff. 1 des BB vom 27. Sept. 2013 (Aarhus-Konvention), mit Wirkung seit 1. Juni 2014 (AS 2014 1021; BBl 2012 4323).
+[^107]: Fassung gemäss Anhang Ziff. II 2 des Chemikaliengesetzes vom 15. Dez. 2000, in Kraft seit 1. Aug. 2005 (AS 2004 4763, 2005 2293 Art. 1; BBl 2000 687).
+[^108]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^109]: Fassung gemäss Anhang Ziff. 18 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369). Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^110]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^111]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^112]: Fassung gemäss Ziff. II 22 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^113]: SR 725.116.2
+[^114]: Aufgehoben durch Ziff. I 10 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, mit Wirkung seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^115]: Aufgehoben durch Anhang Ziff. 18 des Subventionsgesetzes vom 5. Okt. 1990 (AS 1991 857; BBl 1987 I 369). Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4061 4062; BBl 2002 7911).
 [^116]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^117]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst. b tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten Änd.).
-[^118]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^117]: Fassung gemäss Anhang Ziff. 91 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^118]: Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006, mit Wirkung seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
 [^119]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^120]: SR 711
+[^120]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst. b tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten Änd.).
 [^121]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^122]: SR 172.021
-[^123]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^122]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^123]: SR 711
 [^124]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^125]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^125]: SR 172.021
 [^126]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^127]: Fassung gemäss Ziff. I 14 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^128]: Aufgehoben durch Anhang Ziff. 91 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^129]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^130]: SR 711
-[^131]: Fassung gemäss Anhang Ziff. 17 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^127]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^128]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^129]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^130]: Fassung gemäss Ziff. I 14 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^131]: Aufgehoben durch Anhang Ziff. 91 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^132]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^133]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^134]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^135]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^136]: Fassung des zweiten Satzes gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^137]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^138]: SR 220
-[^139]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^140]: Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^141]: Ausdruck gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^142]: SR 220
-[^143]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^144]: Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^133]: SR 711
+[^134]: Fassung gemäss Anhang Ziff. 17 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^135]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^136]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^137]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^138]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^139]: Fassung des zweiten Satzes gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^140]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^141]: SR 220
+[^142]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^143]: Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^144]: Ausdruck gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^145]: SR 220
-[^146]: Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^147]: Ursprünglich 4. Tit.
-[^148]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^149]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^150]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^151]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^146]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^147]: Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^148]: SR 220
+[^149]: Eingefügt durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^150]: Ursprünglich 4. Tit.
+[^151]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^152]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^153]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^154]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^155]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^156]: Aufgehoben durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^157]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^158]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^159]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^160]: Früher: Typenprüfungen und Kennzeichnungen
-[^161]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^162]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^163]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^164]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^165]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^166]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^167]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^168]: Eingefügt durch Anhang des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^169]: SR 313.0
-[^170]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995 (AS 1997 1155; BBl 1993 II 1445). Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^171]: Ursprünglich 5. Tit.
-[^172]: Aufgehoben durch Ziff. II 32 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^173]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^174]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^175]: SR 616.1
-[^176]: Die Änderungen können unter AS 1984 1122 konsultiert werden.
-[^177]: BRB vom 12. Sept. 1984
+[^156]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^157]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^158]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^159]: Aufgehoben durch Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^160]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^161]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^162]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^163]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^164]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^165]: Früher: Typenprüfungen und Kennzeichnungen
+[^166]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^167]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^168]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^169]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4215; BBl 2002 6464).
+[^170]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^171]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^172]: Ausdruck gemäss Ziff. I 31 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^173]: Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^174]: Ausdruck gemäss Ziff. I 31 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^175]: Eingefügt durch Anhang des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^176]: SR 313.0
+[^177]: Eingefügt durch Ziff. I des BG vom 21. Dez. 1995 (AS 1997 1155; BBl 1993 II 1445). Fassung gemäss Ziff. I 3 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^178]: Ursprünglich 5. Tit.
+[^179]: Aufgehoben durch Ziff. II 32 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^180]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^181]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. April 2015 (AS 2015 865; BBl 2014 3673 3685).
+[^182]: SR 616.1
+[^183]: Die Änderungen können unter AS 1984 1122 konsultiert werden.
+[^184]: BRB vom 12. Sept. 1984
