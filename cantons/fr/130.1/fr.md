@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/6237/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/7484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la justice
 
 (LJ)
 
-du 31.05.2010 (version entrée en vigueur le 01.01.2018)
+du 31.05.2010 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -133,7 +133,7 @@ Décrète:
 
 <sup>1</sup> Le Grand Conseil peut élire des juges professionnels amenés à officier, selon les besoins, auprès des autorités de première instance.
 
-<sup>2</sup> Le Conseil de la magistrature décide de l'affectation des personnes ainsi élues, à la demande des autorités judiciaires concernées et sur le préavis du Tribunal cantonal.
+<sup>2</sup> Le Conseil de la magistrature décide de l'affectation des personnes ainsi élues, à la demande des autorités judiciaires concernées.
 
 ###### Art. 10b Taux d'activité
 
@@ -384,9 +384,9 @@ Décrète:
 
 ###### Art. 37 Juges cantonaux
 
-<sup>1</sup> Le Tribunal cantonal est composé de douze à seize juges et au moins autant de suppléants ou suppléantes.
+<sup>1</sup> Le Tribunal cantonal compte entre douze et seize postes de juges et au moins autant de suppléants ou suppléantes.
 
-<sup>2</sup> La fonction de juge cantonal-e peut être exercée à mi-temps; le nombre de postes à mi-temps est cependant limité à deux équivalents plein-temps au maximum.
+<sup>2</sup> La fonction de juge cantonal‑e peut être exercée à temps partiel, mais au moins à mi-temps; le nombre de postes à temps partiel est cependant limité à quatre équivalents plein-temps au maximum.
 
 ###### Art. 38 Présidence et vice-présidence
 
@@ -443,7 +443,7 @@ Décrète:
 
 <sup>1</sup> Les cours siègent d'ordinaire à trois juges.
 
-<sup>2</sup> Elles siègent à cinq juges lorsqu'il s'agit de constater la non-conformité du droit cantonal au droit supérieur, notamment la Constitution fédérale ou la Convention européenne des droits de l'homme; le règlement du Tribunal cantonal peut prévoir d'autres cas.
+<sup>2</sup> Elles siègent à cinq juges lorsqu'il s'agit de constater la non-conformité d'une loi cantonale au droit supérieur, notamment à la Constitution fédérale ou à la Convention européenne des droits de l'homme; le règlement du Tribunal cantonal peut prévoir d'autres cas.
 
 ###### Art. 45 Cours – Prononcé présidentiel
 
@@ -572,7 +572,7 @@ Décrète:
 
 <sup>1</sup> Un président ou une présidente du tribunal compétent pour juger de l'affaire au fond est l'autorité de conciliation au sens des articles 197 et suivants CPC.
 
-<sup>2</sup> A la demande d'une partie, un ou une autre juge est saisi-e de l'affaire au fond.
+<sup>2</sup> …
 
 ###### Art. 61 Autorité de conciliation – Commissions de conciliation en matière de bail
 
@@ -593,6 +593,11 @@ Décrète:
 ###### Art. 62 Autorité de conciliation – Commission de conciliation en matière d'égalité
 
 <sup>1</sup> Les litiges relevant de la loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes (LEg) sont portés devant une autorité de conciliation dont la compétence couvre l'ensemble du territoire cantonal.
+
+<sup>1a</sup> Cette autorité est en outre compétente pour:
+
+- a) traiter l'entier du litige lorsqu'une prétention relevant de la compétence du tribunal des prud'hommes s'ajoute à une prétention fondée sur la loi sur l'égalité;
+- b) traiter les prétentions reconventionnelles fondées sur le droit du travail lorsque le litige initial a été porté devant elle.
 
 <sup>2</sup> L'autorité de conciliation se compose d'un président ou d'une présidente et de son suppléant ou sa suppléante, d'au moins quatre assesseur-e-s et d'au moins quatre assesseur-e-s suppléants.
 
@@ -659,7 +664,7 @@ Décrète:
 - e) de représenter le Ministère public envers l'extérieur;
 - f) d'exercer également les compétences attribuées aux procureur-e-s.
 
-<sup>4</sup> Il ou elle peut former opposition contre les ordonnances pénales des procureur-e-s et des autres autorités pénales et approuve les ordonnances de non-entrée en matière, de suspension et de classement.
+<sup>4</sup> Il ou elle peut former opposition contre les ordonnances pénales des procureur‑e-s et des autres autorités pénales et approuve les ordonnances de classement, à moins qu'elles ne soient consécutives à un retrait de plainte ou à une conciliation aboutie. En outre, il ou elle peut édicter une directive pour régler le contrôle des ordonnances de non-entrée en matière et de suspension.
 
 ###### Art. 68 Suppléance
 
@@ -697,7 +702,7 @@ Décrète:
 
 ###### Art. 73 Composition
 
-<sup>1</sup> Le Tribunal des mesures de contrainte se compose de six juges professionnels, à savoir deux juges ordinaires et quatre suppléants ou suppléantes. Le Tribunal des mesures de contrainte juge sans greffier ou greffière.
+<sup>1</sup> Le Tribunal des mesures de contrainte se compose de trois juges ordinaires et cinq juges suppléants ou suppléantes.
 
 <sup>2</sup> D'autres juges professionnels, de même que des greffiers ou greffières particulièrement qualifiés, peuvent également fonctionner en qualité de juges du Tribunal des mesures de contrainte.
 
@@ -1048,6 +1053,8 @@ Décrète:
 
 <sup>4</sup> En seconde instance, la procédure a lieu dans la langue de la décision attaquée.
 
+<sup>5</sup> Les parties peuvent s'adresser oralement et par écrit dans la langue officielle de leur choix aux autorités dont la compétence s'étend à l'ensemble du canton, quelle que soit la langue de la procédure.
+
 ###### Art. 116 Langue de la procédure – Cas particuliers pour la procédure civile
 
 <sup>1</sup> En matière civile, dans les arrondissements de la Sarine et du Lac et devant le Tribunal cantonal en instance unique, les parties peuvent convenir d'une des deux langues officielles comme langue de la procédure.
@@ -1070,7 +1077,7 @@ Décrète:
 
 ###### Art. 119 Langue de la procédure – Traduction
 
-<sup>1</sup> La personne qui dirige la procédure renvoie, en principe, les écrits d'une partie qui ne sont pas rédigés dans la langue de la procédure, en invitant leur auteur-e à procéder dans cette langue et en l'avertissant que, s'il ou si elle ne le fait pas dans le délai fixé, l'autorité n'entrera pas en matière.
+<sup>1</sup> La personne qui dirige la procédure renvoie, en principe, les écrits d'une partie qui ne sont pas rédigés dans la langue de la procédure, en invitant leur auteur‑e à procéder dans cette langue et en l'avertissant que, s'il ou si elle ne le fait pas dans le délai fixé, l'autorité n'entrera pas en matière. L'article 115 al. 5 est réservé.
 
 <sup>2</sup> Elle peut aussi exiger de la partie qu'elle fournisse une traduction des pièces qui servent de moyens de preuve et qui ne sont pas rédigées dans la langue de la procédure.
 
@@ -1418,6 +1425,8 @@ Décrète:
 
 <sup>2</sup> Pour l'exécution des peines et des mesures, ils peuvent notamment recourir au service chargé de la protection de la jeunesse[^7].
 
+<sup>3</sup> Le président ou la présidente du Tribunal pénal des mineurs peut prononcer des arrêts disciplinaires jusqu'à dix jours à la personne mineure qui, dépendant de cette autorité relativement à l'exécution, fait preuve d'indiscipline grave, se soustrait à l'exécution de la sanction ou de ses conditions ou persiste à s'y opposer. L'arrêt disciplinaire doit être précédé d'un avertissement.
+
 ###### Art. 163a Frais d'exécution (art. 45 PPMin)
 
 <sup>1</sup> Le président ou la présidente du Tribunal pénal des mineurs peut remettre les frais d'exécution ou les adapter au changement de circonstances.
@@ -1629,6 +1638,17 @@ Décrète:
 | 10.10.2017 | Art. 10b | introduit | 01.01.2018 | 2017_082 |
 | 10.10.2017 | Art. 11 | modifié | 01.01.2018 | 2017_082 |
 | 10.10.2017 | Art. 160 | modifié | 01.01.2018 | 2017_082 |
+| 09.09.2021 | Art. 10a al. 2 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 37 al. 1 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 37 al. 2 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 44 al. 2 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 60 al. 2 | abrogé | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 62 al. 1a | introduit | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 67 al. 4 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 73 al. 1 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 115 al. 5 | introduit | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 119 al. 1 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 163 al. 3 | introduit | 01.01.2022 | 2021_111 |
 
 # Tableau des modifications – Par article
 
@@ -1639,6 +1659,7 @@ Décrète:
 | Art. 7 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 10 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 10a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 10a al. 2 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 10b | introduit | 10.10.2017 | 01.01.2018 | 2017_082 |
 | Art. 11 | modifié | 10.10.2017 | 01.01.2018 | 2017_082 |
 | Art. 16 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1647,10 +1668,13 @@ Décrète:
 | Art. 22 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 35 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 35a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 37 al. 1 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
+| Art. 37 al. 2 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 41 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 42 | abrogé | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 43 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 44 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44 al. 2 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 45 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 47 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 51 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
@@ -1662,10 +1686,14 @@ Décrète:
 | Art. 57 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 58 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 60 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 60 al. 2 | abrogé | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 61 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 62 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 62 al. 1a | introduit | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 66 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 67 al. 4 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 71 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 73 al. 1 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 74 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 75 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 76 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1674,8 +1702,10 @@ Décrète:
 | Art. 110 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 112 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 113 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 115 al. 5 | introduit | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 118 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 119 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 119 al. 1 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 123 | modifié | 08.10.2013 | 01.01.2014 | 2013_080 |
 | Art. 123 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 124 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1701,6 +1731,7 @@ Décrète:
 | Art. 160 | modifié | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 160 | modifié | 10.10.2017 | 01.01.2018 | 2017_082 |
 | Art. 163 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 163 al. 3 | introduit | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 163a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 164 | abrogé | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 166 | abrogé | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1709,7 +1740,7 @@ Décrète:
 | Art. 169 | abrogé | 19.12.2014 | 01.07.2015 | 2014_103 |
 
 [^1]: Actuellement: Inspection des finances.
-[^2]: Actuellement: Direction de la sécurité et de la justice.
+[^2]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^3]: Actuellement: Service de la justice.
 [^4]: Actuellement: Service cantonal des contributions.
 [^5]: Actuellement: Service de la justice.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/6237/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.1/versions/7484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Justizgesetz
 
 (JG)
 
-vom 31.05.2010 (Fassung in Kraft getreten am 01.01.2018)
+vom 31.05.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -133,7 +133,7 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat kann Berufsrichterinnen und Berufsrichter wählen, die je nach Bedarf bei den erstinstanzlichen Behörden eingesetzt werden.
 
-<sup>2</sup> Über den Einsatz dieser Richterinnen und Richter entscheidet der Justizrat auf Antrag der betroffenen Gerichtsbehörden und nach Stellungnahme des Kantonsgerichts.
+<sup>2</sup> Über den Einsatz dieser Richterinnen und Richter entscheidet der Justizrat auf Antrag der betroffenen Gerichtsbehörden.
 
 ###### Art. 10b Beschäftigungsgrad
 
@@ -384,9 +384,9 @@ beschliesst:
 
 ###### Art. 37 Kantonsrichterinnen und Kantonsrichter
 
-<sup>1</sup> Das Kantonsgericht besteht aus 12 bis 16 Richterinnen und Richtern und mindestens gleich vielen Ersatzrichterinnen und Ersatzrichtern.
+<sup>1</sup> Das Kantonsgericht zählt 12 bis 16 Richterstellen und mindestens gleich viele Ersatzrichterstellen.
 
-<sup>2</sup> Das Amt des Kantonsrichters bzw. der Kantonsrichterin kann in einer 50 %-Stelle ausgeübt werden; es dürfen aber höchstens zwei Vollzeitstellen auf 50 %-Stellen aufgeteilt werden.
+<sup>2</sup> Das Amt der Kantonsrichterin oder des Kantonsrichters kann in Teilzeit ausgeübt werden, mindestens jedoch in einer 50 %-Stelle; die Zahl der Teilzeitstellen ist aber auf 4 Vollzeitäquivalente begrenzt.
 
 ###### Art. 38 Präsidium und Vizepräsidium
 
@@ -443,7 +443,7 @@ beschliesst:
 
 <sup>1</sup> Die Gerichtshöfe sind ordentlicherweise mit drei Richterinnen und Richtern besetzt.
 
-<sup>2</sup> Die Gerichtshöfe entscheiden in Fünferbesetzung, ob kantonales Recht höherrangigem Recht widerspricht, insbesondere der Bundesverfassung oder der Europäischen Menschenrechtskonvention. Das Reglement des Kantonsgerichts kann weitere Fälle vorsehen.
+<sup>2</sup> Die Gerichtshöfe entscheiden in Fünferbesetzung, ob ein kantonales Gesetz höherrangigem Recht widerspricht, insbesondere der Bundesverfassung oder der Europäischen Menschenrechtskonvention. Das Reglement des Kantonsgerichts kann weitere Fälle vorsehen.
 
 ###### Art. 45 Gerichtshöfe – Präsidialentscheid
 
@@ -572,7 +572,7 @@ beschliesst:
 
 <sup>1</sup> Schlichtungsbehörde im Sinne der Artikel 197 ff. ZPO ist eine Präsidentin oder ein Präsident des in der Hauptsache zuständigen Gerichts.
 
-<sup>2</sup> Eine Partei kann verlangen, dass in der Hauptsache eine andere Richterin oder ein anderer Richter amtet.
+<sup>2</sup> …
 
 ###### Art. 61 Schlichtungsbehörde – Schlichtungskommissionen für Mietsachen
 
@@ -593,6 +593,11 @@ beschliesst:
 ###### Art. 62 Schlichtungsbehörde – Schlichtungsstelle für Gleichstellungsfragen
 
 <sup>1</sup> Für Streitigkeiten im Bereich des Gleichstellungsgesetzes vom 24. März 1995 (GlG) besteht eine für den ganzen Kanton zuständige Schlichtungsstelle.
+
+<sup>1a</sup> Diese Behörde ist ausserdem zuständig für:
+
+- a) die Behandlung des gesamten Falles, wenn eine Forderung aus dem Zuständigkeitsbereich des Arbeitsgerichts mit einer Forderung auf der Grundlage des Gleichstellungsgesetzes einhergeht;
+- b) die Behandlung von Widerklagen auf der Grundlage des Arbeitsrechts, wenn sie im ursprünglichen Streitfall entschieden hat.
 
 <sup>2</sup> Die Schlichtungsbehörde setzt sich aus einer vorsitzenden Person, einer stellvertretenden vorsitzenden Person, mindestens vier Beisitzenden und mindestens vier Ersatzbeisitzenden zusammen.
 
@@ -659,7 +664,7 @@ beschliesst:
 - e) die Staatsanwaltschaft nach aussen zu vertreten;
 - f) die den Staatsanwältinnen und Staatsanwälten übertragenen Befugnisse wahrzunehmen.
 
-<sup>4</sup> Sie oder er kann gegen die Strafbefehle der Staatsanwältinnen und Staatsanwälte oder anderer Strafverfolgungsbehörden Einsprache erheben und genehmigt die Nichtanhandnahme-, die Sistierungs- und die Einstellungsverfügungen.
+<sup>4</sup> Sie oder er kann gegen die Strafbefehle der Staatsanwältinnen und Staatsanwälte oder anderer Strafverfolgungsbehörden Einsprache erheben und genehmigt die Einstellungsverfügungen, sofern diese nicht nach dem Rückzug einer Klage oder nach einem erfolgreichen Schlichtungsverfahren ergehen. Sie oder er kann zudem eine Richtlinie erlassen, um die Kontrolle von Nichtanhandnahme- und Sistierungsverfügungen zu regeln.
 
 ###### Art. 68 Stellvertretung
 
@@ -697,7 +702,7 @@ beschliesst:
 
 ###### Art. 73 Zusammensetzung
 
-<sup>1</sup> Das Zwangsmassnahmengericht wird von sechs Berufsrichtern gebildet; zwei von ihnen sind ordentliche Mitglieder und vier sind Ersatzmitglieder. Das Zwangsmassnahmengericht entscheidet ohne Gerichtsschreiberin oder Gerichtsschreiber.
+<sup>1</sup> Das Zwangsmassnahmengericht wird von drei ordentlichen Richterinnen und Richtern und fünf Ersatzrichterinnen und -richtern gebildet.
 
 <sup>2</sup> Zwangsmassnahmenrichterinnen und -richter können auch andere Berufsrichterinnen und Berufsrichter sowie besonders befähigte Gerichtsschreiberinnen und Gerichtsschreiber sein.
 
@@ -1048,6 +1053,8 @@ beschliesst:
 
 <sup>4</sup> Das Rechtsmittelverfahren wird in der Sprache des angefochtenen Entscheids durchgeführt.
 
+<sup>5</sup> Die Parteien können sich unabhängig von der Verfahrenssprache mündlich und schriftlich in der Amtssprache ihrer Wahl an Behörden wenden, deren Gerichtsbarkeit sich auf das ganze Kantonsgebiet erstreckt.
+
 ###### Art. 116 Verfahrenssprache – Sonderfälle im Zivilverfahren
 
 <sup>1</sup> Im Zivilverfahren im Saane- und im Seebezirk sowie vor Kantonsgericht als einziger Instanz können die Parteien eine Amtssprache als Verfahrenssprache vereinbaren.
@@ -1070,7 +1077,7 @@ beschliesst:
 
 ###### Art. 119 Verfahrenssprache – Übersetzung
 
-<sup>1</sup> Die Verfahrensleitung weist Eingaben einer Partei, die nicht in der Verfahrenssprache abgefasst sind grundsätzlich zurück und fordert die Partei auf, sich dieser Sprache zu bedienen; sie droht ihr an, auf die Eingabe nicht einzutreten, falls sie der Aufforderung nicht innert der gesetzten Frist nachkommt.
+<sup>1</sup> Die Verfahrensleitung weist Eingaben einer Partei, die nicht in der Verfahrenssprache abgefasst sind grundsätzlich zurück und fordert die Partei auf, sich dieser Sprache zu bedienen; sie droht ihr an, auf die Eingabe nicht einzutreten, falls sie der Aufforderung nicht innert der gesetzten Frist nachkommt. Artikel 115 Abs. 5 bleibt vorbehalten.
 
 <sup>2</sup> Sie kann von der Partei auch verlangen, von Beweisurkunden, die nicht in der Verfahrenssprache abgefasst sind, eine Übersetzung vorzulegen.
 
@@ -1418,6 +1425,8 @@ beschliesst:
 
 <sup>2</sup> Zum Vollzug der Strafen und Massnahmen verfügen sie insbesondere über das für den Jugendschutz zuständige Amt[^7].
 
+<sup>3</sup> Die Präsidentin oder der Präsident des Jugendstrafgerichts kann Disziplinararreste von bis zu zehn Tagen verfügen, wenn Jugendliche, die beim Vollzug dieser Behörde unterstehen, schwere Disziplinlosigkeit zeigen, sich dem Vollzug der Sanktion oder deren Bedingungen entziehen oder sich diesem dauerhaft widersetzen. Dem Disziplinararrest muss eine Verwarnung vorangehen.
+
 ###### Art. 163a Vollzugskosten (Art. 45 JStPO)
 
 <sup>1</sup> Die Präsidentin oder der Präsident des Jugendstrafgerichts kann die Vollzugskosten erlassen oder veränderten Verhältnissen anpassen.
@@ -1629,6 +1638,17 @@ beschliesst:
 | 10.10.2017 | Art. 10b | eingefügt | 01.01.2018 | 2017_082 |
 | 10.10.2017 | Art. 11 | geändert | 01.01.2018 | 2017_082 |
 | 10.10.2017 | Art. 160 | geändert | 01.01.2018 | 2017_082 |
+| 09.09.2021 | Art. 10a Abs. 2 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 37 Abs. 1 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 37 Abs. 2 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 44 Abs. 2 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 60 Abs. 2 | aufgehoben | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 62 Abs. 1a | eingefügt | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 67 Abs. 4 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 73 Abs. 1 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 115 Abs. 5 | eingefügt | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 119 Abs. 1 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 163 Abs. 3 | eingefügt | 01.01.2022 | 2021_111 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1639,6 +1659,7 @@ beschliesst:
 | Art. 7 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 10 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 10a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 10a Abs. 2 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 10b | eingefügt | 10.10.2017 | 01.01.2018 | 2017_082 |
 | Art. 11 | geändert | 10.10.2017 | 01.01.2018 | 2017_082 |
 | Art. 16 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1647,10 +1668,13 @@ beschliesst:
 | Art. 22 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 35 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 35a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 37 Abs. 1 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
+| Art. 37 Abs. 2 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 41 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 42 | aufgehoben | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 43 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 44 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 44 Abs. 2 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 45 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 47 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 51 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
@@ -1662,10 +1686,14 @@ beschliesst:
 | Art. 57 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 58 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 60 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 60 Abs. 2 | aufgehoben | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 61 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 62 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 62 Abs. 1a | eingefügt | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 66 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 67 Abs. 4 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 71 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 73 Abs. 1 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 74 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 75 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 76 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1674,8 +1702,10 @@ beschliesst:
 | Art. 110 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 112 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 113 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 115 Abs. 5 | eingefügt | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 118 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 119 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 119 Abs. 1 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 123 | geändert | 08.10.2013 | 01.01.2014 | 2013_080 |
 | Art. 123 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 124 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1701,6 +1731,7 @@ beschliesst:
 | Art. 160 | geändert | 07.10.2016 | 01.01.2018 | 2016_127 |
 | Art. 160 | geändert | 10.10.2017 | 01.01.2018 | 2017_082 |
 | Art. 163 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 163 Abs. 3 | eingefügt | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 163a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 164 | aufgehoben | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 166 | aufgehoben | 19.12.2014 | 01.07.2015 | 2014_103 |
@@ -1709,7 +1740,7 @@ beschliesst:
 | Art. 169 | aufgehoben | 19.12.2014 | 01.07.2015 | 2014_103 |
 
 [^1]: Heute: Finanzinspektorat.
-[^2]: Heute: Sicherheits- und Justizdirektion.
+[^2]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^3]: Heute: Amt für Justiz.
 [^4]: Heute: Kantonale Steuerverwaltung.
 [^5]: Heute: Amt für Justiz.
