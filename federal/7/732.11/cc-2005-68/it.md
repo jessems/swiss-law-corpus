@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu)"
 short: "OENu"
 lang: "it"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20190201/it/xml/fedlex-data-admin-ch-eli-cc-2005-68-20190201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-68-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’energia nucleare
 
 (OENu)
 
-del 10 dicembre 2004 (Stato 1° febbraio 2019)
+del 10 dicembre 2004 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -205,7 +205,7 @@ L’Ufficio federale è competente per il rilascio:
 
 <sup>2</sup>
 
-La documentazione deve contenere tutti i dati necessari alla valutazione della domanda, in particolare:
+La documentazione deve contenere tutti i dati necessari alla valutazione della domanda, in particolare i dati concernenti:[^16]
 
 - a. la composizione e le proprietà del materiale;
 - b. le particolarità tecniche dell’equipaggiamento;
@@ -213,7 +213,9 @@ La documentazione deve contenere tutti i dati necessari alla valutazione della d
 - d. il luogo di destinazione e il destinatario;
 - e. lo scopo di utilizzazione;
 - f. le condizioni d’acquisto o di vendita;
-- g. il trasporto, in particolare la prova che i requisiti in materia di trasporto di merci pericolose sono rispettati.
+- g. il trasporto, in particolare la prova che i requisiti in materia di trasporto di merci pericolose sono rispettati;
+- h.[^17] l’esercente civilmente responsabile di un impianto nucleare (art. 2 lett. b della legge federale del 13 giugno 2008[^18] sulla responsabilità civile in materia nucleare);
+- i.[^19] la prova della copertura secondo gli articoli 1 lettera b e 2 capoverso 3 dell’ordinanza del 25 marzo 2015[^20] sulla responsabilità civile in materia nucleare.
 
 <sup>3</sup>
 
@@ -246,7 +248,7 @@ Su richiesta, il titolare di una licenza per l’intermediazione di materiali nu
 
 <sup>3</sup> Le condizioni già esaminate per il rilascio della licenza devono essere rivedute ai fini della decisione, solo se la situazione reale o giuridica si è modificata dopo gli accertamenti preliminari o se sono venuti alla luce nuovi fatti.
 
-###### Art. 17[^16] Rappresentanze diplomatiche o consolari, organizzazioni internazionali, depositi doganali, depositi franchi doganali ed enclavi doganali svizzere
+###### Art. 17[^21] Rappresentanze diplomatiche o consolari, organizzazioni internazionali, depositi doganali, depositi franchi doganali ed enclavi doganali svizzere
 
 Sono equiparate a importazioni ed esportazioni le forniture:
 
@@ -258,7 +260,7 @@ Sono equiparate a importazioni ed esportazioni le forniture:
 
 Le licenze sono rilasciate per un periodo di dodici mesi al massimo e possono essere prorogate di sei mesi al massimo.
 
-###### Art. 19[^17]
+###### Art. 19[^22]
 
 ###### Art. 20 Conservazione della documentazione
 
@@ -268,7 +270,7 @@ Tutta la documentazione essenziale per l’ottenimento della licenza dev’esser
 
 <sup>1</sup>
 
-Nel trasporto di materiali nucleari, il titolare della licenza è tenuto a notificare all’IFSN in particolare i seguenti eventi e riscontri attinenti al settore della sicurezza interna:[^18]
+Nel trasporto di materiali nucleari, il titolare della licenza è tenuto a notificare all’IFSN in particolare i seguenti eventi e riscontri attinenti al settore della sicurezza interna:[^23]
 
 - a. superamento dei valori limite relativi all’intensità di dose, all’attività o alla contaminazione;
 - b. difetti tecnici dei contenitori destinati al trasporto soggetti all’obbligo d’omologazione;
@@ -276,7 +278,7 @@ Nel trasporto di materiali nucleari, il titolare della licenza è tenuto a notif
 
 <sup>2</sup>
 
-Egli deve notificare senza indugio all’IFSN i seguenti eventi e riscontri attinenti al settore della sicurezza esterna:[^19]
+Egli deve notificare senza indugio all’IFSN i seguenti eventi e riscontri attinenti al settore della sicurezza esterna:[^24]
 
 - a. sabotaggio e tentativo di sabotaggio;
 - b. minaccia di attentato con bomba;
@@ -284,7 +286,7 @@ Egli deve notificare senza indugio all’IFSN i seguenti eventi e riscontri atti
 - d. disfunzioni, danni o guasti a dispositivi e sistemi di sicurezza esterni che perdurano oltre le 24 ore;
 - e. altri eventi e riscontri che pregiudicano o possono pregiudicare la sicurezza esterna.
 
-<sup>3</sup> Per ogni evento o riscontro egli deve presentare all’IFSN un rapporto. Il rapporto sugli eventi e riscontri attinenti al settore della sicurezza dev’essere allestito secondo l’allegato 6. Il rapporto relativo al settore della sicurezza dev’essere presentato e classificato entro 30 giorni.[^20]
+<sup>3</sup> Per ogni evento o riscontro egli deve presentare all’IFSN un rapporto. Il rapporto sugli eventi e riscontri attinenti al settore della sicurezza dev’essere allestito secondo l’allegato 6. Il rapporto relativo al settore della sicurezza dev’essere presentato e classificato entro 30 giorni.[^25]
 
 # Capitolo 4: Impianti nucleari
 
@@ -292,9 +294,9 @@ Egli deve notificare senza indugio all’IFSN i seguenti eventi e riscontri atti
 
 ###### Art. 22 Impianti nucleari con esiguo potenziale di pericolo
 
-<sup>1</sup> Gli impianti nucleari non necessitano di un’autorizzazione di massima, se la frequenza di tutti gli incidenti di cui all’articolo 8 capoversi 2 e 3 con una dose risultante superiore a 1 mSv per gli individui della popolazione ammonta al massimo a 10<sup>–6</sup> all’anno; in aggiunta, per i depositi intermedi e i depositi in strati geologici profondi, la somma delle attività di tutti i nuclidi da depositare non deve superare 10<sup>16</sup> g LL conformemente all’allegato 3 colonna 9 ORaP[^21].[^22]
+<sup>1</sup> Gli impianti nucleari non necessitano di un’autorizzazione di massima, se la frequenza di tutti gli incidenti di cui all’articolo 8 capoversi 2 e 3 con una dose risultante superiore a 1 mSv per gli individui della popolazione ammonta al massimo a 10<sup>–6</sup> all’anno; in aggiunta, per i depositi intermedi e i depositi in strati geologici profondi, la somma delle attività di tutti i nuclidi da depositare non deve superare 10<sup>16</sup> g LL conformemente all’allegato 3 colonna 9 ORaP[^26].[^27]
 
-<sup>2</sup> L’IFSN è incaricato di disciplinare mediante direttive la metodica e le condizioni marginali per l’analisi degli incidenti richiesta dal capoverso 1.[^23]
+<sup>2</sup> L’IFSN è incaricato di disciplinare mediante direttive la metodica e le condizioni marginali per l’analisi degli incidenti richiesta dal capoverso 1.[^28]
 
 ###### Art. 23 Documentazione relativa alla domanda
 
@@ -321,7 +323,7 @@ Il richiedente di un’autorizzazione di massima deve presentare la documentazio
 Chi richiede una licenza di costruzione deve dimostrare che:
 
 - a. i principi di cui agli articoli 7–12 possono essere rispettati;
-- b.[^24] …
+- b.[^29] …
 - c. per impianti nucleari con un esiguo potenziale di pericolo i requisiti di cui all’articolo 22 sono rispettati.
 
 <sup>2</sup>
@@ -336,7 +338,7 @@ Deve a tal fine fornire la seguente documentazione:
 - f. il piano di disattivazione o il progetto per la fase di osservazione e il piano per la chiusura dell’impianto;
 - g. il rapporto sulla conformità del progetto con l’autorizzazione di massima.
 
-<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^25]
+<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^30]
 
 ###### Art. 25 Programma di gestione della qualità
 
@@ -346,13 +348,13 @@ Deve a tal fine fornire la seguente documentazione:
 
 <sup>3</sup> Il richiedente è tenuto a fare verificare periodicamente il programma da organi esterni in base agli attuali standard industriali e, all’occorrenza, ad aggiornarlo.
 
-<sup>4</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati cui deve adempiere il programma di gestione della qualità.[^26]
+<sup>4</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati cui deve adempiere il programma di gestione della qualità.[^31]
 
 ###### Art. 26 Nullaosta
 
 <sup>1</sup>
 
-Per quanto concerne gli edifici e le parti dell’impianto che necessitano del nullaosta conformemente alla licenza di costruzione, l’IFSN rilascia il nullaosta per:[^27]
+Per quanto concerne gli edifici e le parti dell’impianto che necessitano del nullaosta conformemente alla licenza di costruzione, l’IFSN rilascia il nullaosta per:[^32]
 
 - a. la realizzazione di parti della costruzione, compresi elementi di rinforzo incementati e la posa dell’armatura o il montaggio di elementi della costruzione in acciaio, come pure per la metodica in caso di interventi nella costruzione grezza e per rinforzi posati successivamente;
 - b. la fabbricazione dei componenti meccanici principali;
@@ -360,7 +362,7 @@ Per quanto concerne gli edifici e le parti dell’impianto che necessitano del n
 
 <sup>2</sup> Per ottenere il nullaosta, il richiedente deve inoltrare la documentazione necessaria per la valutazione della domanda come previsto nell’allegato 4.
 
-<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^28]
+<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^33]
 
 ###### Art. 27 Documentazione relativa alla costruzione
 
@@ -370,9 +372,9 @@ Per quanto concerne gli edifici e le parti dell’impianto che necessitano del n
 
 <sup>3</sup> Le modifiche all’impianto, compresa la disattivazione o la chiusura, devono essere aggiornate nella documentazione.
 
-<sup>4</sup> A conclusione della disattivazione, il titolare della licenza deve consegnare la documentazione all’IFSN, dopo la chiusura dell’impianto o la scadenza del termine di sorveglianza al Dipartimento.[^29]
+<sup>4</sup> A conclusione della disattivazione, il titolare della licenza deve consegnare la documentazione all’IFSN, dopo la chiusura dell’impianto o la scadenza del termine di sorveglianza al Dipartimento.[^34]
 
-<sup>5</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.[^30]
+<sup>5</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.[^35]
 
 ## Sezione 3: Licenza d’esercizio
 
@@ -387,7 +389,7 @@ Il richiedente di una licenza d’esercizio deve presentare la documentazione se
 - c. la prova della protezione assicurativa;
 - d. il rapporto sulla conformità dell’impianto all’autorizzazione di massima e alla licenza di costruzione.
 
-<sup>2</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^31]
+<sup>2</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^36]
 
 ###### Art. 29 Nullaosta
 
@@ -405,7 +407,7 @@ La licenza d’esercizio prevede, segnatamente per le seguenti fasi della messa 
 
 <sup>2</sup> Per ottenere il nullaosta, il richiedente deve inoltrare la documentazione necessaria alla valutazione della domanda come previsto nell’allegato 4.
 
-<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^32]
+<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^37]
 
 ###### Art. 30 Requisiti in materia di organizzazione
 
@@ -431,7 +433,7 @@ L’esercizio dell’impianto nucleare dev’essere organizzato in modo che la r
 
 <sup>4</sup> Designa un organo responsabile dell’esercizio tecnico dell’impianto nucleare, dotato delle necessarie competenze e risorse e che si assuma la responsabilità delle decisioni in materia di sicurezza interna ed esterna.
 
-L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati in materia di organizzazione.[^33]
+L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati in materia di organizzazione.[^38]
 
 ###### Art. 31 Sistema di gestione della qualità per l’esercizio
 
@@ -479,9 +481,9 @@ Deve allestire valutazioni sistematiche della sicurezza esterna nei seguenti set
 - a. concetto di sicurezza esterna;
 - b. misure di sicurezza esterna.
 
-<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati relativi alle valutazioni sistematiche della sicurezza interna ed esterna.[^34]
+<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati relativi alle valutazioni sistematiche della sicurezza interna ed esterna.[^39]
 
-###### Art. 34[^35] Verifica approfondita della sicurezza nelle centrali nucleari
+###### Art. 34[^40] Verifica approfondita della sicurezza nelle centrali nucleari
 
 <sup>1</sup> Il titolare di una licenza d’esercizio per una centrale nucleare deve procedere ogni dieci anni a una verifica completa della sicurezza (verifica periodica della sicurezza, VPS).
 
@@ -500,7 +502,7 @@ A tale scopo deve:
 
 <sup>5</sup> L’IFSN disciplina mediante direttive i requisiti dettagliati concernenti la VPS. Può prevedere agevolazioni per le centrali nucleari per il periodo successivo alla messa fuori servizio definitiva oppure esonerarle integralmente dall’obbligo di presentare una VPS.
 
-###### Art. 34a[^36] Prova della sicurezza per l’esercizio a lungo termine
+###### Art. 34a[^41] Prova della sicurezza per l’esercizio a lungo termine
 
 <sup>1</sup>
 
@@ -521,7 +523,7 @@ La prova della sicurezza per l’esercizio a lungo termine contiene segnatamente
 
 <sup>3</sup> Sulla base del programma di sorveglianza dell’invecchiamento, deve documentare l’avvenuta verifica dell’impianto relativamente agli effetti dell’invecchiamento e aggiornare periodicamente il programma conformemente allo stato attuale dell’impianto.
 
-<sup>4</sup> L’IFSN è incaricata di disciplinare mediante direttive i metodi e la portata della sorveglianza dell’invecchiamento.[^37]
+<sup>4</sup> L’IFSN è incaricata di disciplinare mediante direttive i metodi e la portata della sorveglianza dell’invecchiamento.[^42]
 
 ###### Art. 36 Stato attuale della scienza e della tecnica e esperienze d’esercizio in impianti paragonabili
 
@@ -540,11 +542,11 @@ Deve seguire l’evoluzione della tecnica, compresi gli aspetti legati all’org
 
 ###### Art. 37 Rapporti periodici
 
-<sup>1</sup> Il titolare della licenza presenta all’IFSN i rapporti di valutazione dello stato e dell’esercizio dell’impianto secondo l’allegato 5.[^38]
+<sup>1</sup> Il titolare della licenza presenta all’IFSN i rapporti di valutazione dello stato e dell’esercizio dell’impianto secondo l’allegato 5.[^43]
 
-<sup>2</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti per il genere, il contenuto, la forma e il numero di esemplari dei suddetti rapporti.[^39]
+<sup>2</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti per il genere, il contenuto, la forma e il numero di esemplari dei suddetti rapporti.[^44]
 
-###### Art. 38[^40] Obblighi di notifica nel settore della sicurezza interna
+###### Art. 38[^45] Obblighi di notifica nel settore della sicurezza interna
 
 <sup>1</sup>
 
@@ -577,7 +579,7 @@ Egli notifica all’IFSN i seguenti eventi e riscontri:
 
 <sup>5</sup> L’IFSN è incaricato di disciplinare mediante direttive la procedura da seguire per le notifiche secondo i capoversi 1 e 2 e per la classificazione di eventi e riscontri secondo il capoverso 3.
 
-###### Art. 39[^41] Obblighi di notifica nel settore della sicurezza esterna
+###### Art. 39[^46] Obblighi di notifica nel settore della sicurezza esterna
 
 <sup>1</sup>
 
@@ -630,7 +632,7 @@ Sono considerate di regola modifiche non essenziali in deroga alla licenza e sog
 
 <sup>4</sup> Per modifiche relative a specifiche tecniche deve inoltre illustrare i metodi e i criteri tecnici in base ai quali egli valuta le ripercussioni delle modifiche sulla sicurezza dell’impianto.
 
-<sup>5</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^42]
+<sup>5</sup> L’IFSN è incaricato di disciplinare mediante direttive il genere, il contenuto, la forma e il numero di esemplari della necessaria documentazione.[^47]
 
 ###### Art. 41 Documentazione
 
@@ -640,9 +642,9 @@ Sono considerate di regola modifiche non essenziali in deroga alla licenza e sog
 
 <sup>3</sup> Deve conservare in modo sicuro la documentazione sino alla conclusione della disattivazione rispettivamente sino alla chiusura o sino alla scadenza del termine di sorveglianza.
 
-<sup>4</sup> A conclusione della disattivazione deve consegnare la documentazione all’IFSN, dopo la chiusura o dopo la scadenza del termine di sorveglianza al dipartimento.[^43]
+<sup>4</sup> A conclusione della disattivazione deve consegnare la documentazione all’IFSN, dopo la chiusura o dopo la scadenza del termine di sorveglianza al dipartimento.[^48]
 
-<sup>5</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.[^44]
+<sup>5</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati concernenti la documentazione e la sua conservazione.[^49]
 
 ###### Art. 42 Aggiornamento del piano o del progetto per la disattivazione e la chiusura
 
@@ -662,7 +664,7 @@ Un aggiornamento è inoltre necessario se:
 
 <sup>2</sup> Può riprendere l’esercizio con una potenza del reattore superiore al 5 per cento solo una volta adottate le misure necessarie.
 
-###### Art. 44[^45] Criteri per la messa fuori servizio temporaneo e il riequipaggiamento di centrali nucleari
+###### Art. 44[^50] Criteri per la messa fuori servizio temporaneo e il riequipaggiamento di centrali nucleari
 
 <sup>1</sup>
 
@@ -707,14 +709,14 @@ La decisione di disattivazione stabilisce in particolare:
 
 La decisione di disattivazione disciplina l’obbligo del nullaosta segnatamente per le seguenti attività:
 
-- a.[^46] la procedura di declassamento dei materiali prodotti;
+- a.[^51] la procedura di declassamento dei materiali prodotti;
 - b. il condizionamento delle scorie radioattive prodotte;
-- c.[^47] lo smantellamento di edifici dopo la loro decontaminazione e declassamento;
+- c.[^52] lo smantellamento di edifici dopo la loro decontaminazione e declassamento;
 - d. il riutilizzo non nucleare di parti dell’impianto prima della conclusione della disattivazione;
 - e. la revoca di provvedimenti di sicurezza esterna;
 - f. in caso di disattivazione di centrali nucleari, anche lo smontaggio del recipiente in pressione del reattore e delle parti dell’edificio circostanti.
 
-###### Art. 48[^48] Rapporto sulla disattivazione
+###### Art. 48[^53] Rapporto sulla disattivazione
 
 Chi è soggetto all’obbligo di disattivazione deve presentare all’IFSN un rapporto annuo sullo stato dei lavori e un rapporto finale.
 
@@ -745,11 +747,11 @@ Le scorie radioattive devono venir suddivise in vista del loro smaltimento nelle
 - b. scorie alfatossiche: scorie con un contenuto di emettitori alfa superiore al valore di 20 000 Becquerel/g di scorie condizionate;
 - c. scorie debolmente e mediamente radioattive: tutte le altre scorie radioattive.
 
-###### Art. 51a[^49] Eccezioni all’obbligo di smaltimento
+###### Art. 51a[^54] Eccezioni all’obbligo di smaltimento
 
 Non rientrano nell’obbligo di smaltimento di cui all’articolo 31 LENu:
 
-- a. le scorie radioattive a bassa attività che sono immesse nell’ambiente conformemente agli articoli 111–116 ORaP[^50];
+- a. le scorie radioattive a bassa attività che sono immesse nell’ambiente conformemente agli articoli 111–116 ORaP[^55];
 - b. le scorie radioattive che sono destinate allo stoccaggio per il decadimento radioattivo conformemente all’articolo 117 ORaP.
 
 ###### Art. 52 Programma di smaltimento delle scorie
@@ -772,17 +774,17 @@ Chi è soggetto all’obbligo di smaltimento delle scorie indica nel relativo pr
 
 <sup>2</sup> Chi è soggetto all’obbligo di smaltimento deve adeguare il programma ogni cinque anni.
 
-<sup>3</sup> L’IFSN e l’Ufficio federale sono competenti per la verifica e la sorveglianza del rispetto del programma.[^51]
+<sup>3</sup> L’IFSN e l’Ufficio federale sono competenti per la verifica e la sorveglianza del rispetto del programma.[^56]
 
 ## Sezione 2: Declassamento e condizionamento
 
 ###### Art. 53 Declassamento di materiali
 
-<sup>1</sup> Chi intende asportare materiali da zone controllate di un impianto nucleare deve eseguire e documentare un declassamento qualitativamente garantito.[^52]
+<sup>1</sup> Chi intende asportare materiali da zone controllate di un impianto nucleare deve eseguire e documentare un declassamento qualitativamente garantito.[^57]
 
-<sup>2</sup> Quantitativi di materiale superiori a 1000 kg o a 1 m<sup>3</sup> devono essere notificati all’IFSN almeno dieci giorni prima della prevista evacuazione dall’impianto nucleare. I documenti probatori devono essere allegati alla notifica.[^53]
+<sup>2</sup> Quantitativi di materiale superiori a 1000 kg o a 1 m<sup>3</sup> devono essere notificati all’IFSN almeno dieci giorni prima della prevista evacuazione dall’impianto nucleare. I documenti probatori devono essere allegati alla notifica.[^58]
 
-<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati per il declassamento e per l’obbligo di notifica.[^54]
+<sup>3</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati per il declassamento e per l’obbligo di notifica.[^59]
 
 ###### Art. 54 Condizionamento
 
@@ -792,7 +794,7 @@ Chi è soggetto all’obbligo di smaltimento delle scorie indica nel relativo pr
 
 <sup>3</sup> Ogni fusto dev’essere contrassegnato e accompagnato da una documentazione che ne indichi la fabbricazione, la composizione e le caratteristiche. La documentazione dev’essere conservata e consegnata all’impresa incaricata di attuare le successive operazioni di smaltimento.
 
-<sup>4</sup> Per la produzione di un fusto di scorie condizionate occorre presentare all’IFSN una domanda d’approvazione singola o d’approvazione per tipo.[^55]
+<sup>4</sup> Per la produzione di un fusto di scorie condizionate occorre presentare all’IFSN una domanda d’approvazione singola o d’approvazione per tipo.[^60]
 
 <sup>5</sup>
 
@@ -803,7 +805,7 @@ La domanda dev’essere corredata della documentazione necessaria alla valutazio
 - c. la garanzia di qualità;
 - d. la documentazione.
 
-<sup>6</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati per il condizionamento e per la documentazione della domanda.[^56]
+<sup>6</sup> L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati per il condizionamento e per la documentazione della domanda.[^61]
 
 ## Sezione 3: Manipolazione di scorie radioattive
 
@@ -816,7 +818,7 @@ L’Ufficio federale è competente per il rilascio:
 - a. di licenze per la manipolazione di scorie radioattive;
 - b. del consenso alla convenzione per la ripresa di scorie radioattive conformemente all’articolo 34 capoverso 3 lettera d e capoverso 4 LENu.
 
-<sup>2</sup> La competenza speciale di cui all’articolo 11 capoverso 2 lettera f ORaP[^57] è fatta salva.[^58]
+<sup>2</sup> La competenza speciale di cui all’articolo 11 capoverso 2 lettera f ORaP[^62] è fatta salva.[^63]
 
 ###### Art. 56 Domanda e relativa documentazione
 
@@ -999,7 +1001,7 @@ La documentazione deve contenere:
 
 # Capitolo 6: Procedura, informazione e promozione
 
-###### Art. 73[^59] Parere dell’IFSN
+###### Art. 73[^64] Parere dell’IFSN
 
 L’IFSN esprime il suo parere in merito alle domande di licenze e d’approvazione di progetti secondo gli articoli 49–63 LENu.
 
@@ -1019,13 +1021,13 @@ Non sono pubblicate né esposte pubblicamente:
 - a. la domanda di nullaosta secondo gli articoli 26, 29, 40 e 47 della presente ordinanza nonché secondo l’articolo 36 capoverso 1 lettera b LENu;
 - b. la domanda di approvazione singola o approvazione del tipo secondo l’articolo 54 capoverso 4.
 
-<sup>2</sup> L’IFSN sottopone, per parere, la domanda di nullaosta o approvazione ai servizi specializzati della Confederazione. Esse fissano a questo proposito un adeguato termine.[^60]
+<sup>2</sup> L’IFSN sottopone, per parere, la domanda di nullaosta o approvazione ai servizi specializzati della Confederazione. Esse fissano a questo proposito un adeguato termine.[^65]
 
 <sup>3</sup> Il nullaosta è rilasciato se le condizioni dell’autorizzazione o della decisione su cui si fonda il nullaosta sono come sempre rispettate e gli oneri previsti dall’autorizzazione o dalla decisione sono considerati.
 
-<sup>4</sup> …[^61]
+<sup>4</sup> …[^66]
 
-###### Art. 76[^62] Obbligo di informazione in caso di eventi e riscontri particolari relativi alla sicurezza nucleare
+###### Art. 76[^67] Obbligo di informazione in caso di eventi e riscontri particolari relativi alla sicurezza nucleare
 
 <sup>1</sup>
 
@@ -1040,7 +1042,7 @@ L’IFSN informa senza indugio l’opinione pubblica in caso di eventi e riscont
 
 <sup>1</sup> Le autorità di vigilanza sostengono, nel quadro dei crediti approvati, progetti di ricerca applicata, l’insegnamento e la formazione di specialisti nei settori della sicurezza interna ed esterna degli impianti nucleari nonché dello smaltimento di scorie nucleari.
 
-<sup>2</sup> Il sostegno avviene in forma di aiuti finanziari o attraverso la partecipazione di collaboratori dell’Ufficio federale o dell’IFSN.[^63]
+<sup>2</sup> Il sostegno avviene in forma di aiuti finanziari o attraverso la partecipazione di collaboratori dell’Ufficio federale o dell’IFSN.[^68]
 
 # Capitolo 7: Disposizioni penali e finali
 
@@ -1056,10 +1058,10 @@ Il Dipartimento può modificare gli allegati 2 e 6 in funzione delle decisioni d
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza dell’11 luglio 1979[^64] sulla procedura per l’autorizzazione di massima agli impianti nucleari con licenza di sito;
-- 2. ordinanza del 27 novembre 1989[^65] sui provvedimenti preparativi;
-- 3. ordinanza del 18 gennaio 1984[^66] sull’energia nucleare;
-- 4. ordinanza del 14 marzo 1983[^67] concernente la sorveglianza degli impianti nucleari.
+- 1. ordinanza dell’11 luglio 1979[^69] sulla procedura per l’autorizzazione di massima agli impianti nucleari con licenza di sito;
+- 2. ordinanza del 27 novembre 1989[^70] sui provvedimenti preparativi;
+- 3. ordinanza del 18 gennaio 1984[^71] sull’energia nucleare;
+- 4. ordinanza del 14 marzo 1983[^72] concernente la sorveglianza degli impianti nucleari.
 
 ###### Art. 81 Modifica del diritto vigente
 
@@ -1069,7 +1071,7 @@ La modifica del diritto vigente è disciplinata nell’allegato 7.
 
 Nel definire la portata del riequipaggiamento di impianti nucleari che sono stati messi in servizio prima dell’entrata in vigore della LENu, occorre adempiere i requisiti e principi previsti negli articoli 7–12 tenuto conto dell’articolo 22 capoverso 2 lettera g LENu.
 
-###### Art. 82a[^68] Disposizione transitoria relativa alla modifica del 26 aprile 2017
+###### Art. 82a[^73] Disposizione transitoria relativa alla modifica del 26 aprile 2017
 
 Su richiesta, l’IFSN può prorogare al massimo fino alla fine del 2019 il termine di inoltro della VPS corredata di una prova della sicurezza per l’esercizio a lungo termine ai sensi dell’articolo 34 capoverso 4 in combinato disposto con l’articolo 34 capoverso 3.
 
@@ -1087,7 +1089,7 @@ Nella presente ordinanza, s’intende per:
 
 - a. *riscontro*: l’accertamento in parti dell’impianto di uno stato che può pregiudicare la sicurezza e che non ha tuttavia portato a un evento;
 - b. *evento*: svolgimento erroneo nell’esercizio di un impianto o in occasione di un trasporto che può pregiudicare la sicurezza;
-- c. *declassamento:* prova dell’esenzione dall’obbligo di licenza e dalla vigilanza secondo l’articolo 106 ORaP[^69];
+- c. *declassamento:* prova dell’esenzione dall’obbligo di licenza e dalla vigilanza secondo l’articolo 106 ORaP[^74];
 - d. *manutenzione*: tutti i provvedimenti per il mantenimento e il ripristino dello stato previsto e per l’accertamento e la valutazione dello stato attuale di equipaggiamenti e sistemi;
 - e. *raffreddamento del nocciolo*: il trasferimento dell’energia termica del nocciolo del reattore ai sistemi di raffreddamento al fine di evitare di superare la temperatura di riferimento in tutte le parti del nocciolo;
 - f. *frequenza di danneggiamento del nocciolo*: la frequenza annua di danneggiamento del nocciolo del reattore in seguito a incidente, così come calcolata mediante l’analisi probabilistica di sicurezza (APS);
@@ -1424,75 +1426,80 @@ Allegato 7
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^70]
+…[^75]
 
 [^1]: RS 732.1
-[^2]: Nuovo testo giusta il n. II 2 dell’all. 6 all’O del 21 mar. 2012 sull’applicazione delle salvaguardie, in vigore dal 1° mag. 2012 (RU 2012 1703).
+[^2]: Nuovo testo giusta l’all. 6 n. II 2 dell’O del 21 mar. 2012 sull’applicazione delle salvaguardie, in vigore dal 1° mag. 2012 (RU 2012 1703).
 [^3]: RS 814.501
 [^4]: Introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^5]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^5]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 [^6]: RS 814.501
 [^7]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
 [^8]: Introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
 [^9]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^10]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^11]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^12]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^13]: Introdotta dal n. 1 dell’all. 8 all’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
+[^10]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^11]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^12]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^13]: Introdotta dall’all. 8 n. 1 dell’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
 [^14]: Nuovo testo giusta il n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7107).
-[^15]: Nuovo testo giusta il n. 1 dell’all. 8 all’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
-[^16]: Nuovo testo giusta il n. 31 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^17]: Abrogato dal n. 1 dell’all. 8 all’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, con effetto dal 1° lug. 2016 (RU 2016 2195).
-[^18]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^19]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^20]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^21]: RS 814.501
-[^22]: Nuovo testo giusta il n. 4 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
-[^23]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^24]: Abrogata dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7107).
-[^25]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^26]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^27]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^28]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^29]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^30]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^31]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^32]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^33]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^34]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^35]: Nuovo testo giusta il n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2829).
-[^36]: Introdotto dal n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2829).
-[^37]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^38]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^39]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^40]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^41]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^42]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^43]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^44]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^45]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^46]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^47]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^48]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^49]: Introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^50]: RS 814.501
-[^51]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^15]: Nuovo testo giusta l’all. 8 n. 1 dell’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, in vigore dal 1° lug. 2016 (RU 2016 2195).
+[^16]: Nuovo testo giusta l’art. 21 cpv. 2 dell’O del 25 mar. 2015 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022 (RU 2021 860).
+[^17]: Introdotta dall’art. 21 cpv. 2 dell’O del 25 mar. 2015 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022 (RU 2021 860).
+[^18]: RS 732.44
+[^19]: Introdotta dall’art. 21 cpv. 2 dell’O del 25 mar. 2015 sulla responsabilità civile in materia nucleare, in vigore dal 1° gen. 2022 (RU 2021 860).
+[^20]: RS 732.441
+[^21]: Nuovo testo giusta l’all. 4 n. 31 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^22]: Abrogato dall’all. 8 n. 1 dell’O del 3 giu. 2016 sul controllo dei beni a duplice impiego, con effetto dal 1° lug. 2016 (RU 2016 2195).
+[^23]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^24]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^25]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^26]: RS 814.501
+[^27]: Nuovo testo giusta l’all. 11 n. 4 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
+[^28]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^29]: Abrogata dal n. I dell’O del 1° nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7107).
+[^30]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^31]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^32]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^33]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^34]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^35]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^36]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^37]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^38]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^39]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^40]: Nuovo testo giusta il n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2829).
+[^41]: Introdotto dal n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2829).
+[^42]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^43]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^44]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^45]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^46]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^47]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^48]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^49]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^50]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
+[^51]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
 [^52]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^53]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^54]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^55]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^56]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^57]: RS 814.501
-[^58]: Introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
-[^59]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^60]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^61]: Abrogato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, con effetto dal 1° gen. 2009 (RU 2008 5747).
-[^62]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^63]: Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-[^64]: [RU 1979 972]
-[^65]: [RU 1989 2476]
-[^66]: [RU 1984 209, 1987 546 1484, 1991 1450, 1993 901 all. n. 10, 1994 140, 1995 4959, 1996 208 art. 2 lett. g 2243 n. I 65, 1997 2128, 2002 349 n. I art. 29]
-[^67]: [RU 1983 283]
-[^68]: Introdotto dal n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2829).
-[^69]: RS 814.501
-[^70]: Le mod. possono essere consultate alla RU 2005 601.
+[^53]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^54]: Introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
+[^55]: RS 814.501
+[^56]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^57]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
+[^58]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^59]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^60]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^61]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^62]: RS 814.501
+[^63]: Introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
+[^64]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^65]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^66]: Abrogato dall’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, con effetto dal 1° gen. 2009 (RU 2008 5747).
+[^67]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^68]: Nuovo testo giusta l’all. n. 12 dell’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^69]: [RU 1979 972]
+[^70]: [RU 1989 2476]
+[^71]: [RU 1984 209, 1987 546 1484, 1991 1450, 1993 901 all. n. 10, 1994 140, 1995 4959, 1996 208 art. 2 lett. g 2243 n. I 65, 1997 2128, 2002 349 n. I art. 29]
+[^72]: [RU 1983 283]
+[^73]: Introdotto dal n. I dell’O del 26 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2829).
+[^74]: RS 814.501
+[^75]: Le mod. possono essere consultate alla RU 2005 601.
