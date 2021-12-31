@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/10"
 title: "Verordnung über die Alimentenhilfe"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/10/versions/1808/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/10/versions/2193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6775"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Alimentenhilfe
 
 (Alimentenhilfeverordnung, ALVO)
 
-Vom 24.06.2015 (Stand 01.01.2016)
+Vom 24.06.2015 (Stand 01.01.2022)
 
 Der Landrat,
 
@@ -33,17 +33,15 @@ verordnet:
 
 <sup>1</sup> Der Regierungsrat bezeichnet die für Alimenteninkasso und Alimentenbevorschussung zuständige Stelle (Alimentenhilfe).
 
-<sup>2</sup> Der Alimentenhilfe steht das selbstständige Recht auf Stellung des Strafantrags im Sinne von Artikel 217 Absatz 2 des Schweizerischen Strafgesetzbuches zu.
+<sup>2</sup> … \*
 
 # 2. Inkassohilfe
 
 ###### Art. 3 Inkassohilfe
 
-<sup>1</sup> Vernachlässigen Personen ihre zivilrechtlichen Unterhaltspflichten gegenüber ihren Kindern oder tatsächlich oder gerichtlich getrennten oder geschiedenen Partnerinnen oder Partnern, leistet die Alimentenhilfe bei der Vollstreckung des Unterhaltsanspruches auf Gesuch Hilfe.
+<sup>1</sup> Die Inkassohilfe richtet sich nach der Inkassohilfeverordnung (InkHV)[^2]. \*
 
-<sup>2</sup> Die Alimentenhilfe leistet Inkassohilfe für Kinderzulagen.
-
-<sup>3</sup> Die Alimentenhilfe kann insbesondere betreibungsrechtliche Massnahmen und gerichtliche Verfahren einleiten.
+<sup>2–3</sup> … \*
 
 # 3. Bevorschussung
 
@@ -109,7 +107,7 @@ Diese Grenzbeträge werden bei den voraussichtlichen Jahreseinkünften pro Kind 
 
 ###### Art. 11 Begriffe
 
-<sup>1</sup> Zu den voraussichtlichen Jahreseinkünften gehören namentlich die Erwerbseinkommen – abzüglich geleisteter Sozialversicherungsbeiträge – des Elternteils, der Ehe-, Konkubinats- oder eingetragenen Partnerinnen oder Partner sowie aller eigenen unter 25-jährigen Kinder im gleichen Haushalt. Als Erwerbseinkommen gelten auch Kinderzulagen, Leistungen von privaten und öffentlichrechtlichen Versicherungen für die vorgenannten Personen sowie erhältliche familienrechtliche Unterhaltsbeiträge ohne jene, um deren Bevorschussung nachgesucht wird. Nicht zu berücksichtigen sind Sozialhilfeleistungen, freiwillige Zuwendungen Dritter und Stipendien.
+<sup>1</sup> Zu den voraussichtlichen Jahreseinkünften gehören namentlich die Erwerbseinkommen – abzüglich geleisteter Sozialversicherungsbeiträge – des Elternteils, der Ehe-, Konkubinats- oder eingetragenen Partnerinnen oder Partner sowie aller eigenen unter 25-jährigen Kinder im gleichen Haushalt. Als Erwerbseinkommen gelten auch Familienzulagen, Leistungen von privaten und öffentlich-rechtlichen Versicherungen für die vorgenannten Personen sowie erhältliche familienrechtliche Unterhaltsbeiträge ohne jene, um deren Bevorschussung nachgesucht wird. Nicht zu berücksichtigen sind Sozialhilfeleistungen, freiwillige Zuwendungen Dritter und Stipendien. \*
 
 <sup>2</sup> Zum Reinvermögen gehört namentlich das Reinvermögen gemäss aktuellster definitiver Steuerveranlagung der gemäss Absatz 1 zu berücksichtigenden Personen.
 
@@ -123,47 +121,41 @@ Diese Grenzbeträge werden bei den voraussichtlichen Jahreseinkünften pro Kind 
 
 # 4. Verfahren
 
-###### Art. 13 Unterlagen, kombinierte Gesuche
+###### Art. 13 Unterlagen \*
 
-<sup>1</sup> Den Gesuchen um Inkassohilfe und um Bevorschussung sind der anspruchsbegründende Rechtstitel, die Inkassovollmacht und eine Aufstellung der ausstehenden Unterhaltsbeiträge beizulegen.
-
-<sup>2</sup> Die Inkassovollmacht muss eine Ermächtigung zur Beantragung von gerichtlichen Massnahmen enthalten.
-
-<sup>3</sup> Das Gesuch um Bevorschussung muss zusammen mit einem Gesuch um Inkassohilfe eingereicht werden.
+<sup>1–3</sup> … \*
 
 <sup>4</sup> Die Alimentenhilfe kann zur Klärung des Anspruchs weitere Unterlagen einfordern.
 
-###### Art. 14 Auskunftspflicht
-
-<sup>1</sup> Die Gesuchstellenden sind verpflichtet, über die zur Beurteilung der Gesuche massgeblichen Verhältnisse wahrheitsgetreu Auskunft zu geben und erhebliche Änderungen unaufgefordert unverzüglich mitzuteilen.
+###### Art. 14 \* …
 
 ###### Art. 15 Informationsanspruch der Alimentenhilfe
 
-<sup>1</sup> Die Alimentenhilfe ist berechtigt, bei den zuständigen Stellen die notwendigen Erkundigungen über die Einkommensverhältnisse des nicht unterhaltspflichtigen Elternteils, des oder der Ehe- oder eingetragenen Partners oder der eingetragenen Partnerin sowie der unter 25-jährigen eigenen Kinder im gleichen Haushalt einzuholen.
+<sup>1</sup> Mit der Gesuchstellung ermächtigt die gesuchstellende Person die Alimentenhilfe, bei den zuständigen Stellen die notwendigen Erkundigungen über die Einkommensverhältnisse des nicht unterhaltspflichtigen Elternteils, des oder der Ehe- oder eingetragenen Partners oder der eingetragenen Partnerin sowie der unter 25-jährigen eigenen Kinder im gleichen Haushalt einzuholen. \*
 
 ###### Art. 16 Überprüfung des Anspruchs
 
 <sup>1</sup> Die Alimentenhilfe prüft Anspruchsvoraussetzungen und Beitragshöhe jährlich.
 
-<sup>2</sup> Auf Antrag der Gesuchstellenden führt die Alimentenhilfe die Prüfung ausserordentlich durch.
+<sup>2</sup> Die Alimentenhilfe kann auf Antrag der gesuchstellenden Person oder von Amtes wegen jederzeit eine ausserordentliche Prüfung durchführen. \*
 
-<sup>3</sup> Die Alimentenhilfe kann bei Verdacht auf unrichtige Angaben eine ausserordentliche Prüfung durchführen.
+<sup>3</sup> … \*
 
 ###### Art. 17 Provisorische Bevorschussung
 
 <sup>1</sup> Zeichnen sich während laufender Bevorschussung Änderungen ab, insbesondere weil unterhaltsrechtliche Verfahren hängig sind, können provisorische Beiträge verfügt werden.
 
-###### Art. 18 Inkassokosten
+###### Art. 18 Bevorschussungskosten \*
 
-<sup>1</sup> Inkassokosten gehen zulasten der Unterhaltspflichtigen; die Bestimmungen des Schweizerischen Obligationenrechts und des Bundesgesetzes über Schuldbetreibung und Konkurs bleiben vorbehalten.
+<sup>1</sup> Kosten für die Bevorschussung gelten als Kosten der Inkassohilfe im Sinne von Artikel 17–19 InkHV. \*
 
 ###### Art. 19 Forderung gegen die Unterhaltspflichtigen
 
-<sup>1</sup> Von den Unterhaltspflichtigen werden die bevorschussten sowie die nicht bevorschussten Unterhaltsbeiträge, sämtliche Inkassokosten und Gebühren eingefordert.
+<sup>1</sup> Von den Unterhaltspflichtigen werden die bevorschussten sowie die nicht bevorschussten Unterhaltsbeiträge und allfällige Inkassokosten eingefordert. \*
 
 ###### Art. 20 Verwendung eingehender Zahlungen
 
-<sup>1</sup> Sofern die Unterhaltspflichtigen nichts anderes bestimmen, sind eingehende Zahlungen zunächst auf Familienzulagen, dann auf bevorschusste laufende Unterhaltsbeiträge anzurechnen; die Bestimmungen des Schweizerischen Obligationenrechts und des Bundesgesetzes über Schuldbetreibung und Konkurs bleiben vorbehalten
+<sup>1</sup> Wird Inkassohilfe sowohl für den Unterhaltsbeitrag als auch für die Familienzulagen geleistet, so ist eine Teilzahlung vorab auf den Unterhaltsbeitrag anzurechnen, und zwar zunächst auf bevorschusste Leistungen. \*
 
 ###### Art. 21 Rückerstattung durch die Berechtigten
 
@@ -173,13 +165,7 @@ Diese Grenzbeträge werden bei den voraussichtlichen Jahreseinkünften pro Kind 
 
 <sup>3</sup> Das Kind ist im Umfang der empfangenen Erbschaft zur Rückerstattung verpflichtet, wenn es den unterhaltspflichtigen Elternteil beerbt und soweit eine Bereicherung vorliegt.
 
-###### Art. 22 Gebühren
-
-<sup>1</sup> Für die Inkassohilfe bei Unterhaltsbeiträgen zugunsten der ehemaligen Partnerin oder des ehemaligen Partners können der oder dem Unterhaltspflichtigen Gebühren auferlegt werden.
-
-<sup>2</sup> Können die Gebühren nicht von den Unterhaltspflichtigen erhältlich gemacht werden, gehen sie zulasten der Gesuchstellenden, wenn der Inkassoerfolg dies rechtfertigt.
-
-<sup>3</sup> Die Fallpauschale beträgt 500 Franken. Die zusätzliche Grundpauschale beträgt 100 Franken pro Jahr. Sie erhöht sich für jeden weiteren rechtlichen Schritt (insbesondere Fortsetzungsbegehren, Rechtsöffnung) um 100 Franken.
+###### Art. 22 \* …
 
 ###### Art. 23 Rechtsschutz
 
@@ -202,11 +188,48 @@ SBE 2015 36
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 24.06.2015 | 01.01.2016 | Erlass | Erstfassung | SBE 2015 36 |
+| 02.12.2020 | 01.01.2022 | Art. 2 Abs. 2 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 3 Abs. 1 | geändert | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 3 Abs. 2 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 3 Abs. 3 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 11 Abs. 1 | geändert | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 13 | Sachüberschrift geänd. | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 13 Abs. 1 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 13 Abs. 2 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 13 Abs. 3 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 14 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 15 Abs. 1 | geändert | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 16 Abs. 2 | geändert | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 16 Abs. 3 | aufgehoben | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 18 | Sachüberschrift geänd. | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 18 Abs. 1 | geändert | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 19 Abs. 1 | geändert | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 20 Abs. 1 | geändert | SBE 2020 38 |
+| 02.12.2020 | 01.01.2022 | Art. 22 | aufgehoben | SBE 2020 38 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.06.2015 | 01.01.2016 | Erstfassung | SBE 2015 36 |
+| Art. 2 Abs. 2 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 3 Abs. 1 | 02.12.2020 | 01.01.2022 | geändert | SBE 2020 38 |
+| Art. 3 Abs. 2 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 3 Abs. 3 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 11 Abs. 1 | 02.12.2020 | 01.01.2022 | geändert | SBE 2020 38 |
+| Art. 13 | 02.12.2020 | 01.01.2022 | Sachüberschrift geänd. | SBE 2020 38 |
+| Art. 13 Abs. 1 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 13 Abs. 2 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 13 Abs. 3 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 14 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 15 Abs. 1 | 02.12.2020 | 01.01.2022 | geändert | SBE 2020 38 |
+| Art. 16 Abs. 2 | 02.12.2020 | 01.01.2022 | geändert | SBE 2020 38 |
+| Art. 16 Abs. 3 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
+| Art. 18 | 02.12.2020 | 01.01.2022 | Sachüberschrift geänd. | SBE 2020 38 |
+| Art. 18 Abs. 1 | 02.12.2020 | 01.01.2022 | geändert | SBE 2020 38 |
+| Art. 19 Abs. 1 | 02.12.2020 | 01.01.2022 | geändert | SBE 2020 38 |
+| Art. 20 Abs. 1 | 02.12.2020 | 01.01.2022 | geändert | SBE 2020 38 |
+| Art. 22 | 02.12.2020 | 01.01.2022 | aufgehoben | SBE 2020 38 |
 
 [^1]: GS VIII E/21/3
+[^2]: SR 211.214.32
