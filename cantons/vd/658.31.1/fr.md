@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "658.31.1"
 title: "ARRÊTÉ d'exécution dans le Canton de Vaud de l'ordonnance relative à l'imputation forfaitaire d'impôt"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1f2affa3-2863-4b1d-98ca-b14b378cfe3f/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/658.31.1?id=f369cbc4-dd62-4330-a6c6-3ae50ba76482"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20390"
 format: "portal-html"
 ---
@@ -62,7 +62,7 @@ arrête
 - a. en fonction des taux définis à l'article 9, alinéa 1, de l'OII pour les personnes physiques, et
 - b. proportionnellement au montant de l'impôt sur le bénéfice visé à l'article 10, alinéa 1, de l'OII pour les personnes morales.
 
-<sup>2</sup> Le montant de l'imputation d'impôts étrangers prélevés à la source qui n'est pas à la charge de la Confédération est réparti, entre le canton et les communes, à la fin de la période fiscale de l'année de l'échéance des revenus,
+<sup>2</sup> Le montant de l'imputation d'impôts étrangers prélevés à la source, qui n'est pas à la charge de la Confédération selon l'alinéa 1, est réparti, entre le canton et les communes, à la fin de la période fiscale de l'année de l'échéance des revenus,
 
 - a. proportionnellement au taux de l'impôt sur le revenu perçu par le canton et les communes pour les personnes physiques, et,
 - b. proportionnellement au montant de l'impôt sur le bénéfice perçu par le canton et les communes pour les personnes morales.
