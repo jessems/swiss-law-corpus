@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/1460/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/2113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens
 
 (BbO)
 
-vom 25.11.2014 (Stand 01.01.2018)
+vom 25.11.2014 (Stand 01.01.2022)
 
 # 1. Kantonale Organisation
 
@@ -70,6 +70,8 @@ vom 25.11.2014 (Stand 01.01.2018)
   -  Zusammenarbeit mit dem Amt für Mittel- und Hochschulen und dem Bildungs- und Beratungszentrum Arenenberg in Bildungsgängen, die dem Berufsbildungsgesetz unterstellt sind;
   -  Zusammenarbeit mit ausserkantonalen und privaten Anbietern.
 
+<sup>4</sup> Für kantonale Angebote der Berufsbildung und Berufsberatung kann das Amt mit Angebotsträgern Vereinbarungen abschliessen. \*
+
 ###### § 4 Amt für Mittel- und Hochschulen
 
 <sup>1</sup> Das Amt für Mittel- und Hochschulen ist für die schulisch organisierte Grundbildung an der Handels- und Informatikmittelschule Frauenfeld zuständig.
@@ -78,7 +80,7 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 ###### § 5 Aufgaben
 
-<sup>1</sup> Die Bildungszentren führen Bildungsangebote gemäss Artikel 15 und 16 Absatz 2 litera b des Bundesgesetzes über die Berufsbildung[^1] und stellen Angebote für die berufliche Weiterbildung bereit.
+<sup>1</sup> Die Bildungszentren führen Bildungsangebote gemäss Art. 15 und Art. 16 Abs. 2 lit. b des Bundesgesetzes über die Berufsbildung[^1] und stellen Angebote für die berufliche Weiterbildung bereit.
 
 <sup>2</sup> Das Bildungszentrum für Wirtschaft Weinfelden und das Bildungszentrum für Gesundheit und Soziales Weinfelden führen höhere Fachschulen.
 
@@ -199,6 +201,7 @@ vom 25.11.2014 (Stand 01.01.2018)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
+| § 3 Abs. 4 | 21.12.2021 | 01.01.2022 | eingefügt | 51/2021 |
 | § 5 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
 | § 5 Abs. 4 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 5 Abs. 5 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
