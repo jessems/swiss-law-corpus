@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Federal Act of 5 October 2001 on the Protection of Designs (Designs Act, DesA)"
 short: "DesA"
 lang: "en"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20190401/en/xml/fedlex-data-admin-ch-eli-cc-2002-226-20190401-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2002-226-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Federal Act on the Protection of Designs
+Federal Act <br>on the Protection of Designs
 
 (Designs Act, DesA)
 
-of 5 October 2001 (Status as of 1 April 2019)
+of 5 October 2001 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -386,79 +386,79 @@ The court may order the forfeiture and sale or destruction of the unlawfully pro
 
 Prosecution is the responsibility of the cantons.
 
-## Section 5 Assistance provided by the Customs Administration
+## Section 5 <br>Assistance provided by the Federal Office for Customs and Border Security[^25]
 
-###### Art. 46 Notification of suspicious goods[^25]
+###### Art. 46 Notification of suspicious goods[^26]
 
-<sup>1</sup> The Customs Administration is authorised to notify the right holder of a filed design if there is any suspicion that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory.[^26]
+<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the right holder of a filed design if there is any suspicion that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory.[^27]
 
-<sup>2</sup> In such cases, the Customs Administration is authorised to withhold the items for three working days in order that the right holder may file an application under Article 47.
+<sup>2</sup> In such cases, the FOCBS[^28] is authorised to withhold the items for three working days in order that the right holder may file an application under Article 47.
 
 ###### Art. 47 Application for assistance
 
-<sup>1</sup> If the right holder or a licensee of a filed design entitled to initiate proceedings has clear indications that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory, he may request the Customs Administration in writing to refuse the release of the items.[^27]
+<sup>1</sup> If the right holder or a licensee of a filed design entitled to initiate proceedings has clear indications that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory, he may request the FOCBS in writing to refuse the release of the items.[^29]
 
-<sup>2</sup> The person filing the application (the applicant) must provide all relevant information available to him that is necessary for the Customs Administration’s decision; this includes a precise description of the items.
+<sup>2</sup> The person filing the application (the applicant) must provide all relevant information available to him that is necessary for the FOCBS’s decision; this includes a precise description of the items.
 
-<sup>3</sup> The Customs Administration makes the final decision on the application. It may charge a fee to cover the administrative costs.
+<sup>3</sup> The FOCBS makes the final decision on the application. It may charge a fee to cover the administrative costs.
 
 ###### Art. 48 Withholding of items
 
-<sup>1</sup> If the Customs Administration, based on an application under Article 47 paragraph 1, has reasonable grounds to suspect that certain items intended to be brought into or taken out of Swiss customs territory have been unlawfully manufactured, then it shall notify both the applicant and the declarant, holder or owner of the items accordingly.[^28]
+<sup>1</sup> If the FOCBS, based on an application under Article 47 paragraph 1, has reasonable grounds to suspect that certain items intended to be brought into or taken out of Swiss customs territory have been unlawfully manufactured, then it shall notify both the applicant and the declarant, holder or owner of the items accordingly.[^30]
 
-<sup>2</sup> The Customs Administration shall withhold the items in question for a maximum of ten working days from the time of notification pursuant to paragraph 1, so that the applicant may obtain preliminary measures.
+<sup>2</sup> The FOCBS shall withhold the items in question for a maximum of ten working days from the time of notification pursuant to paragraph 1, so that the applicant may obtain preliminary measures.
 
-<sup>3</sup> Where justified by circumstances, the Customs Administration may withhold the items in question for a maximum of ten additional working days.
+<sup>3</sup> Where justified by circumstances, the FOCBS may withhold the items in question for a maximum of ten additional working days.
 
-###### Art. 48a[^29] Samples
+###### Art. 48a[^31] Samples
 
-<sup>1</sup> While the items are being withheld, the Customs Administration is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the items being withheld.
+<sup>1</sup> While the items are being withheld, the FOCBS is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the items being withheld.
 
 <sup>2</sup> The samples are collected and delivered at the expense of the applicant.
 
 <sup>3</sup> They must be returned after the examination has been carried out, if this is reasonable. If samples are retained by the applicant, they are subject to the provisions of customs legislation.
 
-###### Art. 48b[^30] Safeguarding of manufacturing and trade secrets
+###### Art. 48b[^32] Safeguarding of manufacturing and trade secrets
 
-<sup>1</sup> At the same time as notification is made in accordance with Article 48 paragraph 1, the Customs Administration shall inform the declarant, holder or owner of the items of the possible handover of samples or the opportunity to inspect them in accordance with Article 48*a* paragraph 1.
+<sup>1</sup> At the same time as notification is made in accordance with Article 48 paragraph 1, the FOCBS shall inform the declarant, holder or owner of the items of the possible handover of samples or the opportunity to inspect them in accordance with Article 48*a* paragraph 1.
 
 <sup>2</sup> The declarant, holder or owner may request to be present at the inspection in order to safeguard his manufacturing or trade secrets.
 
-<sup>3</sup> The Customs Administration may refuse to hand over samples on reasoned request from the declarant, holder or owner.
+<sup>3</sup> The FOCBS may refuse to hand over samples on reasoned request from the declarant, holder or owner.
 
-###### Art. 48c[^31] Application for destruction of the items
+###### Art. 48c[^33] Application for destruction of the items
 
-<sup>1</sup> When making an application under Article 47 paragraph 1, the applicant may submit a written request to the Customs Administration to destroy the items.
+<sup>1</sup> When making an application under Article 47 paragraph 1, the applicant may submit a written request to the FOCBS to destroy the items.
 
-<sup>2</sup> If an application for destruction is made, the Customs Administration shall notify the declarant, holder or owner of the items accordingly as part of the notification made under Article 48 paragraph 1.
+<sup>2</sup> If an application for destruction is made, the FOCBS shall notify the declarant, holder or owner of the items accordingly as part of the notification made under Article 48 paragraph 1.
 
 <sup>3</sup> The application for destruction does not result in an extension to the time limits for obtaining preliminary measures under Article 48 paragraphs 2 and 3.
 
-###### Art. 48d[^32] Consent
+###### Art. 48d[^34] Consent
 
 <sup>1</sup> The destruction of the items requires the consent of the declarant, holder or owner.
 
 <sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits under Article 48 paragraphs 2 and 3.
 
-###### Art. 48e[^33] Evidence
+###### Art. 48e[^35] Evidence
 
-Before the destruction of the items, the Customs Administration shall remove samples and hold them in safekeeping as evidence in any actions for damages.
+Before the destruction of the items, the FOCBS shall remove samples and hold them in safekeeping as evidence in any actions for damages.
 
-###### Art. 48f[^34] Damages
+###### Art. 48f[^36] Damages
 
 <sup>1</sup> If the destruction of the items proves to be unjustified, the applicant is exclusively liable for the resultant loss.
 
 <sup>2</sup> If the declarant, holder or owner has given express written consent for the destruction, no claims for damages may be made against the applicant if the destruction later proves to be unjustified.
 
-###### Art. 48g[^35] Costs
+###### Art. 48g[^37] Costs
 
 <sup>1</sup> The destruction of the items is carried out at the expense of the applicant.
 
 <sup>2</sup> The decision about the costs of collecting and safekeeping samples under Article 48*e* are decided by the court in connection with the assessment of claims for damages in accordance with Article 48*f* paragraph 1.
 
-###### Art. 49[^36] Accountability statement and damages
+###### Art. 49[^38] Accountability statement and damages
 
-<sup>1</sup> Where it is anticipated that withholding the items may lead to a loss being incurred, the Customs Administration may make withholding of the items dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by circumstances, the Customs Administration may request the applicant to provide appropriate security.
+<sup>1</sup> Where it is anticipated that withholding the items may lead to a loss being incurred, the FOCBS may make withholding of the items dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by circumstances, the FOCBS may request the applicant to provide appropriate security.
 
 <sup>2</sup> The applicant is liable for any losses incurred from withholding the items and from collecting the samples if preliminary measures are not ordered or prove to be unfounded.
 
@@ -488,7 +488,7 @@ The repeal and amendment of the current law is regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 July 2002[^37]
+Commencement date: 1 July 2002[^39]
 
 Annex
 
@@ -498,13 +498,13 @@ Annex
 
 I
 
-The Federal Act of 30 March 1900[^38] on Industrial Designs is repealed.
+The Federal Act of 30 March 1900[^40] on Industrial Designs is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-…[^39]
+…[^41]
 
 [^1]: SR 101
 [^2]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -530,18 +530,20 @@ The following federal acts are amended as follows:
 [^22]: {Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^23]: {Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^24]: SR 313.0
-[^25]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^26]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^27]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^28]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^29]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^30]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^25]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^26]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^27]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^28]: Name in accordance with No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This amendment has been made throughout the text.
+[^29]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^30]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^31]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^32]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^33]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^34]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^35]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^36]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^37]: FCD of 8 March 2002.
-[^38]: [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Annex No I let. f, 1992 288 Annex No 9, 1995 1784 5050 Annex No 3]
-[^39]: The amendments may be consulted under AS 2002 1456.
+[^36]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^37]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^38]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^39]: FCD of 8 March 2002.
+[^40]: [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Annex No I let. f, 1992 288 Annex No 9, 1995 1784 5050 Annex No 3]
+[^41]: The amendments may be consulted under AS 2002 1456.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Legge federale del 5 ottobre 2001 sulla protezione del design (Legge sul design, LDes)"
 short: "LDes"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20190401/it/xml/fedlex-data-admin-ch-eli-cc-2002-226-20190401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-226-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione del design
 
 (Legge sul design, LDes)
 
-del 5 ottobre 2001 (Stato 1° aprile 2019) (Stato 1° aprile 2019)
+del 5 ottobre 2001 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -287,7 +287,7 @@ Il proseguimento della procedura è escluso in caso di inosservanza dei termini:
 - a. per la presentazione della domanda di proseguimento della procedura;
 - b. per rivendicare una priorità.
 
-## Sezione 2: …
+## Sezione 2: ...
 
 ###### Art. 32[^21]
 
@@ -386,79 +386,79 @@ Anche in caso di assoluzione, il giudice può ordinare la confisca o la distruzi
 
 Il perseguimento penale compete ai Cantoni.
 
-## Sezione 5: Intervento dell’Amministrazione delle dogane
+## Sezione 5: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^31]
 
-###### Art. 46 Denuncia di merci sospette[^31]
+###### Art. 46 Denuncia di merci sospette[^32]
 
-<sup>1</sup> L’Amministrazione delle dogane è autorizzata ad avvisare il titolare di un design depositato qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di oggetti prodotti illecitamente.[^32]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un design depositato qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di oggetti prodotti illecitamente.[^33]
 
-<sup>2</sup> In tali casi l’Amministrazione delle dogane è autorizzata a trattenere gli oggetti durante tre giorni feriali affinché il titolare del diritto possa presentare una domanda giusta l’articolo 47.
+<sup>2</sup> In tali casi l’UDSC[^34] è autorizzato a trattenere gli oggetti durante tre giorni feriali affinché il titolare del diritto possa presentare una domanda giusta l’articolo 47.
 
 ###### Art. 47 Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di oggetti prodotti illecitamente, il titolare del design depositato o il titolare di una licenza legittimato ad agire può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali oggetti.[^33]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di oggetti prodotti illecitamente, il titolare del design depositato o il titolare di una licenza legittimato ad agire può chiedere per scritto all’UDSC di negare lo svincolo di tali oggetti.[^35]
 
-<sup>2</sup> La persona che presenta la domanda (richiedente) deve fornire tutte le indicazioni di cui dispone e che sono necessarie per la decisione dell’Amministrazione delle dogane; fornisce tra l’altro una descrizione esatta degli oggetti.
+<sup>2</sup> La persona che presenta la domanda (richiedente) deve fornire tutte le indicazioni di cui dispone e che sono necessarie per la decisione dell’UDSC; fornisce tra l’altro una descrizione esatta degli oggetti.
 
-<sup>3</sup> L’Amministrazione delle dogane decide definitivamente in merito alla domanda. Può riscuotere una tassa[^34] a copertura delle spese amministrative.
+<sup>3</sup> L’UDSC decide definitivamente in merito alla domanda. Può riscuotere una tassa[^36] a copertura delle spese amministrative.
 
 ###### Art. 48 Trattenuta degli oggetti
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 47 capoverso 1, ha motivi fondati di sospettare che oggetti prodotti illecitamente siano introdotti nel territorio doganale svizzero o asportati dal territorio doganale svizzero, l’Amministrazione delle dogane lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario di tali oggetti.[^35]
+<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 47 capoverso 1, ha motivi fondati di sospettare che oggetti prodotti illecitamente siano introdotti nel territorio doganale svizzero o asportati dal territorio doganale svizzero, l’UDSC lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario di tali oggetti.[^37]
 
-<sup>2</sup> L’Amministrazione delle dogane trattiene gli oggetti in questione fino dieci giorni feriali a contare dal momento della comunicazione secondo il capoverso 1, affinché il richiedente possa ottenere provvedimenti cautelari.
+<sup>2</sup> L’UDSC trattiene gli oggetti in questione fino dieci giorni feriali a contare dal momento della comunicazione secondo il capoverso 1, affinché il richiedente possa ottenere provvedimenti cautelari.
 
-<sup>3</sup> In casi motivati, l’Amministrazione delle dogane può trattenere gli oggetti in questione per altri dieci giorni feriali al massimo.
+<sup>3</sup> In casi motivati, l’UDSC può trattenere gli oggetti in questione per altri dieci giorni feriali al massimo.
 
-###### Art. 48a[^36] Campioni
+###### Art. 48a[^38] Campioni
 
-<sup>1</sup> Durante la ritenzione degli oggetti, l’Amministrazione delle dogane è abilitata, su domanda, a consegnare o inviare, per esame, campioni degli oggetti al richiedente o a consentirgli di ispezionare gli oggetti ritenuti.
+<sup>1</sup> Durante la ritenzione degli oggetti, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni degli oggetti al richiedente o a consentirgli di ispezionare gli oggetti ritenuti.
 
 <sup>2</sup> Le spese per il prelievo e l’invio dei campioni sono a carico del richiedente.
 
 <sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
 
-###### Art. 48b[^37] Tutela dei segreti di fabbricazione e d’affari
+###### Art. 48b[^39] Tutela dei segreti di fabbricazione e d’affari
 
-<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 48 capoverso 1, l’Amministrazione delle dogane informa il dichiarante, detentore o proprietario degli oggetti della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 48*a* capoverso 1.
+<sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 48 capoverso 1, l’UDSC informa il dichiarante, detentore o proprietario degli oggetti della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 48*a* capoverso 1.
 
 <sup>2</sup> Il dichiarante, detentore o proprietario può chiedere di essere presente durante l’ispezione al fine di tutelare i propri segreti di fabbricazione o d’affari.
 
-<sup>3</sup> L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
+<sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
 
-###### Art. 48c[^38] Domanda di distruzione degli oggetti
+###### Art. 48c[^40] Domanda di distruzione degli oggetti
 
-<sup>1</sup> Insieme con la domanda secondo l’articolo 47 capoverso 1, il richiedente può chiedere per scritto all’Amministrazione delle dogane di distruggere gli oggetti.
+<sup>1</sup> Insieme con la domanda secondo l’articolo 47 capoverso 1, il richiedente può chiedere per scritto all’UDSC di distruggere gli oggetti.
 
-<sup>2</sup> Se è presentata una domanda di distruzione degli oggetti, l’Amministrazione delle dogane ne avvisa ill dichiarante, detentore o proprietario nella comunicazione di cui all’articolo 48 capoverso 1.
+<sup>2</sup> Se è presentata una domanda di distruzione degli oggetti, l’UDSC ne avvisa il dichiarante, detentore o proprietario nella comunicazione di cui all’articolo 48 capoverso 1.
 
 <sup>3</sup> La domanda di distruzione degli oggetti non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 48 capoversi 2 e 3.
 
-###### Art. 48d[^39] Consenso
+###### Art. 48d[^41] Consenso
 
 <sup>1</sup> Per la distruzione degli oggetti è necessario il consenso del dichiarante, detentore o proprietario.
 
 <sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione degli oggetti entro i termini di cui all’articolo 48 capoversi 2 e 3.
 
-###### Art. 48e[^40] Mezzi probatori
+###### Art. 48e[^42] Mezzi probatori
 
-Prima della distruzione degli oggetti, l’Amministrazione delle dogane preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
+Prima della distruzione degli oggetti, l’UDSC preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 48f[^41] Risarcimento
+###### Art. 48f[^43] Risarcimento
 
 <sup>1</sup> Se la distruzione degli oggetti si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
 <sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
 
-###### Art. 48g[^42] Spese
+###### Art. 48g[^44] Spese
 
 <sup>1</sup> Le spese per la distruzione degli oggetti sono a carico del richiedente.
 
 <sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 48*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 48*f* capoverso 1.
 
-###### Art. 49[^43] Dichiarazione di responsabilità e risarcimento
+###### Art. 49[^45] Dichiarazione di responsabilità e risarcimento
 
-<sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione degli oggetti, l’Amministrazione delle dogane può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’Amministrazione delle dogane può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
+<sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione degli oggetti, l’UDSC può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’UDSC può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
 <sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti ordinati si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni.
 
@@ -488,7 +488,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinati nell’al
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 2002[^44]
+Data dell’entrata in vigore: 1° luglio 2002[^46]
 
 Allegato
 
@@ -498,13 +498,13 @@ Allegato
 
 I
 
-La legge federale del 30 marzo 1900[^45] sui disegni e modelli industriali è abrogata.
+La legge federale del 30 marzo 1900[^47] sui disegni e modelli industriali è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^46]
+...[^48]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. 5 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
@@ -513,7 +513,7 @@ Le leggi federali qui appresso sono modificate come segue:
 [^5]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^6]: Nuovo testo giusta l’all. n. 3 del DF del 28 set. 2018 concernente l’approvazione e l’attuazione della Conv. n. 94 del Consiglio d’Europa sulla notificazione all’estero dei documenti in materia amministrativa, in vigore dal 1° apr. 2019 (RU 2019 975; FF 2017 5061).
 [^7]: Nuovo testo giusta l’all. n. 3 del DF del 28 set. 2018 concernente l’approvazione e l’attuazione della Conv. n. 94 del Consiglio d’Europa sulla notificazione all’estero dei documenti in materia amministrativa, in vigore dal 1° apr. 2019 (RU 2019 975; FF 2017 5061).
-[^8]: Nuova designazione giusta il n. 5 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.t
+[^8]: Nuova designazione giusta il n. 5 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
 [^9]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 [^10]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 [^11]: RS 0.232.121.3
@@ -536,19 +536,21 @@ Le leggi federali qui appresso sono modificate come segue:
 [^28]: Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^29]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^30]: RS 313.0
-[^31]: Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^32]: Nuovo testo giusta il n. 5 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^33]: Nuovo testo giusta il n. 5 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^34]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^31]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^32]: Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^33]: Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^34]: Nuova espr. giusta il n. I 4 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
 [^35]: Nuovo testo giusta il n. 5 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^36]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^37]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^36]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[^37]: Nuovo testo giusta il n. 5 dell’all. alla LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^38]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^39]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^40]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^41]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^42]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^43]: Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^44]: DCF dell’ 8 mar. 2002.
-[^45]: [CS 2 857; RU 1956 872, 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3]
-[^46]: Le mod. possono essere consultate alla RU 2002 1456.
+[^43]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^44]: Introdotto dal n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^45]: Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^46]: DCF dell’ 8 mar. 2002.
+[^47]: [CS 2 857; RU 1956 872, 1962 479, 1988 1776 all. n. I lett. f, 1992 288 all. n. 9, 1995 1784 5050 all. n. 3]
+[^48]: Le mod. possono essere consultate alla RU 2002 1456.
