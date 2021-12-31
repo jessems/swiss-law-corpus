@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/5938/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/7476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Reglement über Gesundheitsförderung und Prävention
 
-vom 14.06.2004 (Fassung in Kraft getreten am 01.07.2019)
+(GPV)
+
+vom 14.06.2004 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -44,8 +46,8 @@ beschliesst:
 
 <sup>2</sup> Sie hat namentlich die folgenden Befugnisse:
 
-- a) Sie erarbeitet den kantonalen Plan für Gesundheitsförderung und Prävention (der Gesundheitsförderungsplan).
-- b) Sie bestimmt die Bedürfnisse auf dem Gebiet der Gesundheitsförderung und Prävention, wobei sie die Beurteilung der Gesundheit der Bevölkerung berücksichtigt.
+- a) Sie nimmt Stellung zum den kantonalen Plan für Gesundheitsförderung und Prävention (der Gesundheitsförderungsplan), der auf der Basis der Evaluation der Gesundheit der Bevölkerung erarbeitet wird.
+- b) …
 - c) Bei Bedarf schlägt sie der Direktion vor, Berichte im Zusammenhang mit den kantonalen Prioritäten der Gesundheitsförderung und Prävention zu verfassen, wobei sie deren Rahmen und Ziele festlegt.
 - d) Sie sorgt für die Verbreitung des Gesundheitsförderungsplans, so dass Projekte angeregt und Institutionen und Gesundheitsfachleute ermutigt werden, ihren Beitrag zu leisten.
 - e) Auf Verlangen der betroffenen Direktionen nimmt sie Stellung zu den Projekten für Gesundheitsförderung und Prävention sowie zu den Leistungsaufträgen, die den Institutionen für Gesundheitsförderung und Prävention erteilt werden.
@@ -56,30 +58,18 @@ beschliesst:
 
 ###### Art. 3 Zusammensetzung
 
-<sup>1</sup> Die Kommission besteht aus zwölf Mitgliedern, darunter:
+<sup>1</sup> Die Kommission besteht aus:
 
-- a) fünf Personen, die aufgrund ihrer wissenschaftlichen Kompetenz oder ihrer Erfahrung auf den Gebieten Gesundheitsförderung und Prävention, namentlich der Suchtbekämpfung (mit oder ohne Substanzen), anerkannt sind;
-- b) sieben Personen, die die Direktionen des Staatsrats vertreten; diese Personen stellen den Informationsaustausch zwischen ihrer Direktion und der Kommission sicher.
+- a) fünf bis sieben Personen, die aufgrund ihrer wissenschaftlichen Kompetenz oder ihrer Erfahrung auf den Gebieten Gesundheitsförderung und Prävention, namentlich der Suchtbekämpfung (mit oder ohne Substanzen), anerkannt sind;
+- b) sieben Personen, welche die Direktionen des Staatsrats vertreten; diese Personen stellen den Informationsaustausch zwischen ihrer Direktion und der Kommission sicher;
+- c) der Kantonsärztin oder dem Kantonsarzt;
+- d) der Vorsteherin oder dem Vorsteher des Amts für Gesundheit, die oder der den Vorsitz innehat.
 
-<sup>1<sup>bis</sup></sup> Die folgenden eingeladenen Mitglieder können von Fall zu Fall und punktuell mit beratender Stimme an den Sitzungen der Kommission teilnehmen:
-
-- a) die Kantonsärztin oder der Kantonsarzt;
-- b) die Vorsteherin oder der Vorsteher des Amts für Gesundheit;
-- c) die oder der Verantwortliche des Fonds für die Bekämpfung der Drogenabhängigkeit;
-- d) die Koordinatorin oder der Koordinator der Familienpolitik;
-- e) …
-- f) die oder der Jugendbeauftragte;
-- g) die oder der Delegierte für die Integration der Migrantinnen und Migranten;
-- h) eine Person als Vertretung des kantonalen Arbeitsinspektorats oder der ständigen Kommission für Sicherheit und Gesundheitsschutz am Arbeitsplatz in der Kantonsverwaltung;
-- i) eine Person als Vertretung der schulärztlichen Dienste;
-- j) eine Person als Vertretung des freiburger spitals;
-- k) eine Person als Vertretung der Krankenversicherer;
-- l) die oder der Beauftragte für Suchtfragen;
-- m) die oder der Beauftragte für Altersfragen.
+<sup>1<sup>bis</sup></sup> …
 
 <sup>2</sup> Wenn nötig kann die Kommission externe Sachverständige und Vertreterinnen und Vertreter der betroffenen Kreise zuziehen.
 
-<sup>3</sup> Die Präsidentin oder der Präsident wird vom Staatsrat unter den Kommissionsmitgliedern bezeichnet.
+<sup>3</sup> …
 
 <sup>4</sup> Das Sekretariat der Kommission wird vom Amt für Gesundheit geführt.
 
@@ -275,18 +265,38 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 | 17.04.2018 | Art. 22 | aufgehoben | 01.07.2019 | 2018_025 |
 | 17.04.2018 | Art. 23 | aufgehoben | 01.07.2019 | 2018_025 |
 | 17.04.2018 | Art. 24 | aufgehoben | 01.07.2019 | 2018_025 |
+| 03.05.2022 | Erlasstitel | geändert | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 2 Abs. 2, a) | geändert | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 2 Abs. 2, b) | aufgehoben | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 Abs. 1 | geändert | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 Abs. 1, a) | geändert | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 Abs. 1, b) | geändert | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 Abs. 1, c) | eingefügt | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 Abs. 1, d) | eingefügt | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 Abs. 1<sup>bis</sup> | aufgehoben | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 Abs. 3 | aufgehoben | 01.01.2022 | 2022_050 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.06.2004 | 01.09.2004 | 2004_073 |
+| Erlasstitel | geändert | 03.05.2022 | 01.01.2022 | 2022_050 |
 | Art. 1 | geändert | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 2 | eingefügt | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 2 | geändert | 27.09.2011 | 01.10.2011 | 2011_089 |
+| Art. 2 Abs. 2, a) | geändert | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 2 Abs. 2, b) | aufgehoben | 03.05.2022 | 01.01.2022 | 2022_050 |
 | Art. 3 | eingefügt | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 3 | geändert | 27.09.2011 | 01.10.2011 | 2011_089 |
 | Art. 3 | geändert | 07.03.2016 | 07.03.2016 | 2016_033 |
+| Art. 3 Abs. 1 | geändert | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 Abs. 1, a) | geändert | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 Abs. 1, b) | geändert | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 Abs. 1, c) | eingefügt | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 Abs. 1, d) | eingefügt | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 Abs. 1<sup>bis</sup> | aufgehoben | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 Abs. 3 | aufgehoben | 03.05.2022 | 01.01.2022 | 2022_050 |
 | Art. 4 | eingefügt | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 4 | geändert | 27.09.2011 | 01.10.2011 | 2011_089 |
 | Art. 5 | eingefügt | 14.06.2004 | 01.06.2004 | 2004_073 |

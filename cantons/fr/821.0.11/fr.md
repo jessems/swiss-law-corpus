@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/5938/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/7476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Règlement concernant la promotion de la santé et la prévention
 
-du 14.06.2004 (version entrée en vigueur le 01.07.2019)
+(RPSP)
+
+du 14.06.2004 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -44,8 +46,8 @@ Arrête:
 
 <sup>2</sup> Ses attributions sont notamment les suivantes:
 
-- a) elle prépare le plan cantonal de promotion de la santé et de prévention (ci-après: le plan de promotion de la santé);
-- b) elle détermine les besoins en matière de promotion de la santé et de prévention compte tenu de l'évaluation de la santé de la population;
+- a) elle préavise le plan cantonal de promotion de la santé et de prévention (ci-après: le plan de promotion de la santé) établi sur la base de l'évaluation de la santé de la population;
+- b) …
 - c) au besoin, elle propose à la Direction la réalisation de rapports en lien avec les priorités cantonales de promotion de la santé et de prévention, en précisant le cadre et les objectifs;
 - d) elle veille à la diffusion du plan de promotion de la santé de manière à susciter des projets et à encourager les institutions et les professionnels de la santé à y contribuer;
 - e) à la demande des Directions concernées, elle émet des préavis sur les projets de promotion de la santé et de prévention ainsi que sur les mandats de prestations qui sont confiés aux institutions de promotion de la santé et de prévention;
@@ -56,30 +58,18 @@ Arrête:
 
 ###### Art. 3 Composition
 
-<sup>1</sup> La Commission est composée de douze membres, dont:
+<sup>1</sup> La Commission est composée de:
 
-- a) cinq personnes reconnues pour leurs compétences scientifiques ou leur expérience dans les domaines de la promotion de la santé et de la prévention, notamment de la lutte contre les addictions (avec ou sans substances);
-- b) sept personnes représentant les Directions du Conseil d'Etat; ces personnes assurent la transmission des informations entre leur Direction et la Commission.
+- a) cinq à sept personnes reconnues pour leurs compétences scientifiques ou leur expérience dans les domaines de la promotion de la santé et de la prévention, notamment de la lutte contre les addictions (avec ou sans substances);
+- b) sept personnes représentant les Directions du Conseil d'Etat; ces personnes assurent la transmission des informations entre leur Direction et la Commission;
+- c) du ou de la médecin cantonal-e;
+- d) du ou de la chef-fe du service de la santé publique qui la préside.
 
-<sup>1<sup>bis</sup></sup> Peuvent participer aux séances de la Commission de cas en cas et ponctuellement, avec voix consultative, des membres invités, soit:
-
-- a) le ou la médecin cantonal-e;
-- b) le ou la chef-fe du Service de la santé publique;
-- c) la personne responsable du Fonds pour la lutte contre les toxicomanies;
-- d) le coordinateur ou la coordinatrice de la politique familiale;
-- e) …
-- f) la personne déléguée à l'enfance et à la jeunesse;
-- g) la personne déléguée à l'intégration des migrants;
-- h) une personne représentant l'Inspection cantonale du travail ou la Commission permanente pour la sécurité et la protection de la santé au travail dans l'administration cantonale;
-- i) une personne représentant la médecine scolaire;
-- j) une personne représentant l'hôpital fribourgeois;
-- k) une personne représentant les assureurs-maladie;
-- l) la personne déléguée aux questions liées aux addictions;
-- m) la personne déléguée aux questions relatives à la personne âgée.
+<sup>1<sup>bis</sup></sup> …
 
 <sup>2</sup> Au besoin, la Commission peut faire appel à des experts ou expertes externes et à des personnes représentant les milieux concernés.
 
-<sup>3</sup> Le président ou la présidente est désigné-e par le Conseil d'Etat parmi les membres de la Commission.
+<sup>3</sup> …
 
 <sup>4</sup> Le secrétariat de la Commission est assuré par le Service de la santé publique.
 
@@ -275,18 +265,38 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 | 17.04.2018 | Art. 22 | abrogé | 01.07.2019 | 2018_025 |
 | 17.04.2018 | Art. 23 | abrogé | 01.07.2019 | 2018_025 |
 | 17.04.2018 | Art. 24 | abrogé | 01.07.2019 | 2018_025 |
+| 03.05.2022 | Titre de l'acte | modifié | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 2 al. 2, a) | modifié | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 2 al. 2, b) | abrogé | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 al. 1 | modifié | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 al. 1, a) | modifié | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 al. 1, b) | modifié | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 al. 1, c) | introduit | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 al. 1, d) | introduit | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 al. 1<sup>bis</sup> | abrogé | 01.01.2022 | 2022_050 |
+| 03.05.2022 | Art. 3 al. 3 | abrogé | 01.01.2022 | 2022_050 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.06.2004 | 01.09.2004 | 2004_073 |
+| Titre de l'acte | modifié | 03.05.2022 | 01.01.2022 | 2022_050 |
 | Art. 1 | modifié | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 2 | introduit | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 2 | modifié | 27.09.2011 | 01.10.2011 | 2011_089 |
+| Art. 2 al. 2, a) | modifié | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 2 al. 2, b) | abrogé | 03.05.2022 | 01.01.2022 | 2022_050 |
 | Art. 3 | introduit | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 3 | modifié | 27.09.2011 | 01.10.2011 | 2011_089 |
 | Art. 3 | modifié | 07.03.2016 | 07.03.2016 | 2016_033 |
+| Art. 3 al. 1 | modifié | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 al. 1, a) | modifié | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 al. 1, b) | modifié | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 al. 1, c) | introduit | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 al. 1, d) | introduit | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 al. 1<sup>bis</sup> | abrogé | 03.05.2022 | 01.01.2022 | 2022_050 |
+| Art. 3 al. 3 | abrogé | 03.05.2022 | 01.01.2022 | 2022_050 |
 | Art. 4 | introduit | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 4 | modifié | 27.09.2011 | 01.10.2011 | 2011_089 |
 | Art. 5 | introduit | 14.06.2004 | 01.06.2004 | 2004_073 |
