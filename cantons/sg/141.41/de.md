@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210682/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Dezember 2021)
+vom 4. Januar 2011 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -314,14 +314,14 @@ Vollzugsbeginn
 2016-025
 2016-056
 2017-046
-2018-001
 2018-017
+2018-001
 2018-052
 2019-002
 2019-020
 2019-036
-2019-047
 2019-048
+2019-047
 2020-017
 2020-028
 2020-054
@@ -408,6 +408,7 @@ Anhang 6
 Anhang 6
 Anhang 6
 Anhang 6
+Anhang 6
 Anhang 7
 Anhang 7
 Anhang 7
@@ -442,6 +443,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -515,6 +517,7 @@ Vollzugsbeginn
 01.01.2021
 01.10.2021
 
+2021-084
 2013-016
 2016-055
 2017-008
@@ -531,6 +534,7 @@ Vollzugsbeginn
 2021-046
 2021-077
 
+09.11.2021
 08.10.2013
 17.05.2016
 22.11.2016
@@ -547,6 +551,7 @@ Vollzugsbeginn
 01.06.2021
 28.09.2021
 
+01.01.2022
 01.11.2013
 01.06.2016
 01.01.2017
@@ -570,14 +575,12 @@ Erlassdatum
 08.10.2013
 03.12.2013
 09.12.2014
-09.12.2014
 
 Vollzugsbeginn
 01.02.2011
 01.07.2013
 01.11.2013
 01.01.2014
-01.01.2015
 01.01.2015
 
 Bestimmung
@@ -586,11 +589,9 @@ Anhang 3
 Anhang 7
 Anhang 2
 Anhang 2
-Anhang 2
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -601,13 +602,13 @@ nGS-Fundstelle
 2013-001
 2013-016
 2014-020
-2015-042
 2015-041
 
 5
 
 141.41
 Erlassdatum
+09.12.2014
 27.01.2015
 03.02.2015
 08.12.2015
@@ -631,6 +632,7 @@ Erlassdatum
 Vollzugsbeginn
 01.01.2015
 01.01.2015
+01.01.2015
 01.01.2016
 01.01.2016
 01.05.2016
@@ -650,6 +652,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 2
 Anhang 5
 Anhang 4
 Anhang 2
@@ -701,7 +704,6 @@ Art. 6
 18.06.2019
 03.12.2019
 10.12.2019
-07.01.2020
 
 01.01.2018
 01.01.2018
@@ -722,7 +724,6 @@ Art. 6
 01.08.2019
 01.01.2020
 01.02.2020
-01.01.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -743,7 +744,6 @@ Anhang 3
 Anhang 3
 Anhang 8
 Anhang 6
-Anhang 7
 
 6
 
@@ -763,16 +763,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -792,6 +792,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2015-042
 2015-019
 2015-020
 2016-001
@@ -829,14 +830,14 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-047
 2019-048
+2019-047
 2019-089
 2019-102
-2020-004
 
 141.41
 Erlassdatum
+07.01.2020
 24.03.2020
 04.04.2020
 05.05.2020
@@ -858,6 +859,7 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+01.01.2020
 01.06.2020
 08.04.2020
 01.06.2020
@@ -879,6 +881,7 @@ Vollzugsbeginn
 01.10.2021
 
 Bestimmung
+Anhang 7
 Anhang 3
 Anhang 5
 Anhang 1
@@ -901,17 +904,21 @@ Anhang 6
 
 06.07.2021
 28.09.2021
+09.11.2021
 16.11.2021
 
 01.08.2021
 01.10.2021
+01.01.2022
 01.12.2021
 
 Anhang 5
 Anhang 8
+Anhang 6
 Anhang 3
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -934,8 +941,10 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-004
 2020-017
 2020-020
 2020-030
@@ -957,6 +966,7 @@ nGS-Fundstelle
 2021-066
 2021-068
 2021-077
+2021-084
 2021-085
 
 7
@@ -6235,25 +6245,20 @@ Kantonsingenieurin
 oder
 Kantonsingenieur
 
-BUD.A.23
+BUD.A.2311
 
-Bau- und
-Umwelt­
-departement
+…
 
-Genehmigung der
-Teilstrassenpläne
+…
 
-Art. 13 des
-Strassengesetzes
+…
 
-Leiterin oder Leiter
-des Rechtsdienstes
-des Tiefbauamtes
+…
 
 8
 9
 10
+11
 
 Kantonsingenieurin oder
 Kantonsingenieur
@@ -6275,6 +6280,7 @@ Kantonsingenieur
 Eingefügt durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
 Aufgehoben durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
 Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Aufgehoben durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
 
 141.41
 Angelegenheit
@@ -6291,7 +6297,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BUD.A.2411
+BUD.A.2412
 
 Bau- und
 Umwelt­
@@ -6309,7 +6315,7 @@ Hydrometrie des
 Amtes für Wasser
 und Energie
 
-BUD.A.25 12
+BUD.A.25 13
 
 Bau- und
 Umwelt­
@@ -6327,7 +6333,7 @@ der Dienststelle
 Grundstückgeschäfte im
 Tiefbauamt
 
-BUD.A.2613
+BUD.A.2614
 
 …
 
@@ -6337,7 +6343,7 @@ BUD.A.2613
 
 …
 
-BUD.A.2711
+BUD.A.2712
 
 Bau- und
 Umwelt­
@@ -6353,7 +6359,7 @@ Leiterin oder Leiter
 des Amtes für
 Wasser und Energie
 
-BUD.A.2814
+BUD.A.2815
 
 Bau- und
 Umwelt­
@@ -6373,7 +6379,7 @@ und Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.A.28.0115 Bau- und
+BUD.A.28.0116 Bau- und
 Umwelt­
 departement
 
@@ -6387,7 +6393,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.A.2911
+BUD.A.2912
 
 Bewilligungen für
 den Materialbezug
@@ -6404,11 +6410,11 @@ Leiter der Abteilung Wasserbau des
 Amtes für Wasser
 und Energie
 
-11
 12
 13
 14
 15
+16
 
 Bau- und
 Umwelt­
@@ -6456,7 +6462,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.A.30.0117 Bau- und
+BUD.A.30.0118 Bau- und
 Umwelt­
 departement
 
@@ -6480,7 +6486,7 @@ oder Leiter des
 Rechtsdienstes des
 Amtes für Umwelt
 
-BUD.A.3116
+BUD.A.3119
 
 Bau- und
 Umwelt­
@@ -6497,9 +6503,12 @@ zur eidgenössischen Gewässerschutzgesetzgebung
 Leiterin oder
 Leiter des Amtes
 für Wasser und
-Energie
+Energie und
+Leiterin oder Leiter
+der Abteilung
+Abwasser
 
-BUD.A.3216
+BUD.A.3217
 
 Bau- und
 Umwelt­
@@ -6523,7 +6532,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.A.3316
+BUD.A.3317
 
 Bau- und
 Umwelt­
@@ -6541,7 +6550,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.3416
+BUD.A.3417
 
 Bau- und
 Umwelt­
@@ -6561,13 +6570,15 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.3016
+BUD.A.3017
 
-16
 17
+18
+19
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
 
 141.41
 Angelegenheit
@@ -6584,7 +6595,7 @@ Umschreibung
 
 Grundlage
 
-BUD.A.3518
+BUD.A.3520
 
 Bau- und
 Umwelt­
@@ -6603,7 +6614,7 @@ Vollzugsgesetz zur
 eidgenössischen
 Gewässerschutzgesetzgebung
 
-BUD.A.3619
+BUD.A.3621
 
 Bau- und
 Umwelt­
@@ -6620,7 +6631,7 @@ für Wasser und
 nutzung
 Energie
 
-BUD.A.3719
+BUD.A.3721
 
 Bau- und
 Umwelt­
@@ -6635,7 +6646,7 @@ für Wasser und
 nutzung
 Energie
 
-BUD.A.3819
+BUD.A.3821
 
 Bau- und
 Umwelt­
@@ -6654,7 +6665,7 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.3919
+BUD.A.3921
 
 Bau- und
 Umwelt­
@@ -6673,27 +6684,17 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BUD.A.4019
+BUD.A.4022
 
-Bau- und
-Umwelt­
-departement
+…
 
-Anerkennung von
-ohne Verleihung
-betriebenen
-Nutzungsanlagen
+…
 
-Art. 51 des
-Gesetzes über die
-Gewässernutzung
+…
 
-Leiterin oder
-Leiter des Amtes
-für Wasser und
-Energie
+…
 
-BUD.A.4119
+BUD.A.4121
 
 Bau- und
 Umwelt­
@@ -6721,19 +6722,24 @@ sowie Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-18
-19
-
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+20
+21
+22
 
 Leiterin oder
 Leiter des Amtes
 für Wasser und
-Energie und
+Energie, Leiterin
+oder Leiter der
+Abteilung
+Wasserkraft und
 Leiterin oder Leiter
 der Abteilung
-Wasserkraft
+Grundwasser
+
+Geändert durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Aufgehoben durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
 
 141.41
 Angelegenheit
@@ -6750,7 +6756,7 @@ Umschreibung
 
 Grundlage
 
-BUD.A.41.0120 Bau- und
+BUD.A.41.0123 Bau- und
 Umwelt­
 departement
 
@@ -6771,7 +6777,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.B.01.0121 Amt für Raumentwicklung
+BUD.B.01.0124 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen über
@@ -6790,7 +6796,7 @@ Leiterin oder
 Leiter Abteilung
 Ortsplanung
 
-BUD.B.01.0221 Amt für Raumentwicklung
+BUD.B.01.0224 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen
@@ -6808,7 +6814,7 @@ Bauen ausserhalb
 der Bauzonen
 
 BUD.B.
-01.02.0121
+01.02.0124
 
 Verfügungen über
 Ausnahmebewilligungen betreffend
@@ -6846,8 +6852,8 @@ und Geo­information
 BUD.B.01.03 Amt für Raumentwicklung
 und Geoinformation
 
-20
-21
+23
+24
 
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
@@ -6882,7 +6888,7 @@ für Raument­
 wicklung und
 Geoinforma­tion
 
-BUD.B.01.0522 Amt für Raum- Vorprüfung
+BUD.B.01.0525 Amt für Raum- Vorprüfung
 kommunaler
 ent­wicklung
 Nutzungspläne
@@ -6896,7 +6902,7 @@ Baugesetz
 Kreisplanerin oder
 Kreisplaner
 
-BUD.B.01.0622 Amt für Raum- Genehmigung
+BUD.B.01.0625 Amt für Raum- Genehmigung
 kommunaler
 entwicklung
 Nutzungspläne
@@ -6913,7 +6919,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BUD.B.01.0722 Amt für Raumentwicklung
+BUD.B.01.0725 Amt für Raumentwicklung
 und Geoinformation
 
 Rekursvernehmlassungen in Rechtsmittelverfahren
@@ -6932,7 +6938,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BUD.B.01.0822 Amt für Raumentwicklung
+BUD.B.01.0825 Amt für Raumentwicklung
 und Geoinformation
 
 Veranlagung und
@@ -6954,7 +6960,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BUD.B.01.0922 Amt für Raumentwicklung
+BUD.B.01.0925 Amt für Raumentwicklung
 und Geoinformation
 
 Zustimmungen zu
@@ -6974,10 +6980,10 @@ Leiterin oder Leiter
 der Abteilung
 Ortsplanung
 
-BUD.B.01.0422 Amt für Raumentwicklung
+BUD.B.01.0425 Amt für Raumentwicklung
 und Geoinformation
 
-22
+25
 
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
@@ -6991,7 +6997,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BUD.B.02.0123 …
+BUD.B.02.0126 …
 
 …
 
@@ -6999,7 +7005,7 @@ BUD.B.02.0123 …
 
 …
 
-BUD.B.02.0223 …
+BUD.B.02.0226 …
 
 …
 
@@ -7007,7 +7013,7 @@ BUD.B.02.0223 …
 
 …
 
-BUD.B.02.0323 …
+BUD.B.02.0326 …
 
 …
 
@@ -7015,7 +7021,7 @@ BUD.B.02.0323 …
 
 …
 
-BUD.B.02.0424 Tiefbauamt
+BUD.B.02.0427 Tiefbauamt
 
 Verfügungen nach
 dem Strassengesetz
@@ -7029,7 +7035,19 @@ Leiterin oder Leiter
 der Dienststelle
 Grundstückgeschäfte
 
-BUD.B.03.0125 Amt für
+BUD.B.02.0528 Tiefbauamt
+
+Genehmigung der
+Teilstrassenpläne
+
+Art. 13 des
+Strassengesetzes
+
+Leiterin oder Leiter
+des Rechtsdienstes
+des Tiefbauamtes
+
+BUD.B.03.0129 Amt für
 Umwelt
 
 Verfügungen sowie
@@ -7050,7 +7068,7 @@ oder Sektionsleiter
 des Amtes für
 Umwelt
 
-BUD.B.03.0225 Amt für
+BUD.B.03.0229 Amt für
 Umwelt
 
 Stellungnahmen
@@ -7072,8 +7090,35 @@ sowie Leiterin oder
 Leiter der Sektion
 UVP und Planbeurteilung
 
-BUD.B.03.0326 Amt für
-Umwelt
+Nr.
+
+26
+27
+28
+29
+
+Zuständige
+Dienststelle
+
+Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
+Eingefügt durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 Entscheid über
 Einsprachen
@@ -7090,37 +7135,21 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-Nr.
+BUD.B.03.0431 Amt für Umwelt Anordnung der
+Anmerkung im
+Grundbuch
 
-23
-24
-25
-26
+Art. 32dbis des
+eidgenössischen
+Umweltschutz­
+gesetzes
 
-Zuständige
-Dienststelle
+Leiterin oder Leiter
+der Abteilung
+Boden und
+Stoffkreislauf
 
-Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
-Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-BUD.B.04.0127 Amt für Wasser Verfügungen sowie
+BUD.B.04.0132 Amt für Wasser Verfügungen sowie
 und Energie
 Kontroll- und
 Abnahmeberichte
@@ -7138,7 +7167,7 @@ Abteilungsleiterin
 oder
 Abteilungsleiter
 
-BUD.B.04.0228 Amt für Wasser Entscheid über
+BUD.B.04.0230 Amt für Wasser Entscheid über
 und Energie
 Einsprachen
 
@@ -7154,7 +7183,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BUD.B.04.0327 Amt für Wasser Abschluss der
+BUD.B.04.0332 Amt für Wasser Abschluss der
 und Energie
 Verträge für das
 Rheinunternehmen
@@ -7166,7 +7195,47 @@ der Abteilung
 Rhein und
 Hydrometrie
 
-BUD.B.04.0427 Amt für Wasser Sondernutzungs­
+BUD.B.
+04.03.0131
+
+Art. 37b des
+Wasserbaugesetzes
+
+Leiterin oder Leiter
+der Abteilung
+Wasserbau
+
+BUD.B.03.0330 Amt für
+Umwelt
+
+30
+31
+32
+
+Amt für Wasser Zustimmung zur
+und Energie
+Baubewilligung
+
+Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
+Eingefügt durch XX. Nachtrag vom 9. November 2021, nGS 2021-084.
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+BUD.B.04.0433 Amt für Wasser Sondernutzungs­
 und Energie
 bewilligungen für
 Bauten und Anlagen
@@ -7182,11 +7251,7 @@ Art. 18 Abs. 3 der
 Vollzugsverordnung zum Gesetz
 über die Gewässernutzung
 
-Leiterin oder
-Leiter der Abteilung
-Wasserbau
-
-BUD.B.04.0527 Amt für Wasser Bewilligungen für
+BUD.B.04.0533 Amt für Wasser Bewilligungen für
 und Energie
 den Materialbezug
 aus Oberflächen­
@@ -7205,7 +7270,7 @@ zur eidgenössischen
 Gewässerschutz­
 gesetzgebung
 
-BUD.B.04.0629 Amt für Wasser Zustimmungen im
+BUD.B.04.0634 Amt für Wasser Zustimmungen im
 und Energie
 Zusammenhang mit
 Naturgefahren
@@ -7214,13 +7279,15 @@ Art. 7 der Ver­ordnung zum
 Planungs- und
 Baugesetz
 
-27
-28
-29
+33
+34
 
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
-Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+
+Leiterin oder
+Leiter der Abteilung
+Wasserbau
 
 Leiterin oder Leiter
 der Abteilung
