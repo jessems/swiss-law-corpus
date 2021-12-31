@@ -4,8 +4,8 @@ sr: "974.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/323"
 title: "Lescha federala dals 30 da settember 2016 davart la collavuraziun cun ils stadis da l'Europa da l'Ost"
 lang: "rm"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20211201/rm/xml/fedlex-data-admin-ch-eli-cc-2017-323-20211201-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2017-323-20220101-rm-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart la collavuraziun cun ils stadis da l’Europa da l’Ost
 
-dals 30 da settember 2016 (versiun dal 1. da december 2021)
+dals 30 da settember 2016 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -89,7 +89,7 @@ Differentas furmas da collavuraziun e da prestaziuns finanzialas da la Confedera
 
 ###### Art. 10
 
-Ils meds finanzials per finanziar las mesiras tenor questa lescha vegnan deliberads da l’Assamblea federala cun in conclus federal simpel sco credits generals per mintgamai plirs onns.
+Ils meds finanzials per finanziar las mesiras tenor questa lescha vegnan deliberads da l’Assamblea federala cun in conclus federal simpel sco credits d’impegn[^3] per mintgamai plirs onns.
 
 # 4. secziun Execuziun
 
@@ -117,11 +117,11 @@ Il Cussegl federal fixescha ils puncts centrals ed ils champs d’activitad prio
 
 Il Cussegl federal procura per la coerenza e per la coordinaziun da la politica da l’Europa da l’Ost entaifer l’administraziun.
 
-###### Art. 15[^3]
+###### Art. 15[^4]
 
 ###### Art. 16 Cumissiun consultativa
 
-La Cumissiun consultativa per la cooperaziun internaziunala tenor l’artitgel 14 da la Lescha federala dals 19 da mars 1976[^4] davart la cooperaziun da svilup e l’agid umanitar sin plaun internaziunal cusseglia il Cussegl federal en spezial areguard las finamiras e las prioritads da la collavuraziun.
+La Cumissiun consultativa per la cooperaziun internaziunala tenor l’artitgel 14 da la Lescha federala dals 19 da mars 1976[^5] davart la cooperaziun da svilup e l’agid umanitar sin plaun internaziunal cusseglia il Cussegl federal en spezial areguard las finamiras e las prioritads da la collavuraziun.
 
 ###### Art. 17 Evaluaziuns e rapports
 
@@ -143,7 +143,7 @@ La Cumissiun consultativa per la cooperaziun internaziunala tenor l’artitgel 1
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-...[^5]
+...[^6]
 
 ###### Art. 20 Referendum, entrada en vigur e durada da la validitad
 
@@ -155,11 +155,12 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 
 <sup>4</sup> Las midadas tenor l’artitgel 19 cifra 2 valan illimitadamain.
 
-Data da l’entrada en vigur: 1. da zercladur 2017[^6]
+Data da l’entrada en vigur: 1. da zercladur 2017[^7]
 
 [^1]: SR 101
 [^2]: BBl 2016 2333
-[^3]: Abolì tras la cifra II 4 da l’agiunta da la LF dals 18 da dec. 2020 davart l’elavuraziun da datas persunalas tras il DFAE, cun effect dapi il 1. da dec. 2021 (AS 2021 650; BBl 2020 1349).
-[^4]: SR 974.0
-[^5]: Las midadas pon vegnir consultadas en la AS 2017 3219.
-[^6]: COCF dals 17 da matg 2017.
+[^3]: Expressiun tenor la cifra 13 da l’agiunta da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2022 (AS 2021 662; BBl 2020 349).
+[^4]: Abolì tras la cifra II 4 da l’agiunta da la LF dals 18 da dec. 2020 davart l’elavuraziun da datas persunalas tras il DFAE, cun effect dapi il 1. da dec. 2021 (AS 2021 650; BBl 2020 1349).
+[^5]: SR 974.0
+[^6]: Las midadas pon vegnir consultadas en la AS 2017 3219.
+[^7]: COCF dals 17 da matg 2017.

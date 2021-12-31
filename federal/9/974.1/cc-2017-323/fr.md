@@ -4,8 +4,8 @@ sr: "974.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/323"
 title: "Loi fédérale du 30 septembre 2016 sur la coopération avec les Etats d'Europe de l'Est"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-323-20211201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-323-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale<br>sur la coopération avec les États d’Europe de l’Est[^1]*
 
-du 30 septembre 2016 (Etat le 1<sup>er</sup> décembre 2021)
+du 30 septembre 2016 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -87,7 +87,7 @@ Les mesures mixtes peuvent combiner différentes formes de coopération et de pr
 
 ###### Art. 10
 
-L’Assemblée fédérale alloue les moyens nécessaires au financement des mesures prises en vertu de la présente loi par voie d’arrêté fédéral simple sous la forme de crédits-cadres ouverts pour plusieurs années.
+L’Assemblée fédérale alloue les moyens nécessaires au financement des mesures prises en vertu de la présente loi par voie d’arrêté fédéral simple sous la forme de crédits d’engagement[^4] ouverts pour plusieurs années.
 
 # Section 4 Mise en œuvre
 
@@ -115,11 +115,11 @@ Le Conseil fédéral définit les points forts et les domaines prioritaires des 
 
 Le Conseil fédéral veille à assurer, au sein de l’administration fédérale, la cohérence et la coordination de la politique à l’égard de l’Europe de l’Est.
 
-###### Art. 15[^4]
+###### Art. 15[^5]
 
 ###### Art. 16 Commission consultative
 
-La Commission consultative de la coopération internationale visée à l’art. 14 de la loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales[^5] conseille le Conseil fédéral, notamment sur les objectifs et sur les priorités de la coopération.
+La Commission consultative de la coopération internationale visée à l’art. 14 de la loi fédérale du 19 mars 1976 sur la coopération au développement et l’aide humanitaire internationales[^6] conseille le Conseil fédéral, notamment sur les objectifs et sur les priorités de la coopération.
 
 ###### Art. 17 Évaluations et rapports
 
@@ -141,7 +141,7 @@ La Commission consultative de la coopération internationale visée à l’art. 
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^6]
+…[^7]
 
 ###### Art. 20 Référendum, entrée en vigueur et durée de validité
 
@@ -153,12 +153,13 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 <sup>4</sup> Les modifications conformément à l’art. 19, ch. 2, ont validité indéterminée.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^7]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^8]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2016 2179
-[^4]: Abrogé par l’annexe ch. II 4 de la LF du 18 déc. 2020 sur le traitement des données personnelles par le DFAE, avec effet au 1er déc. 2021 (RO 2021 650; FF 2020 1279).
-[^5]: RS 974.0
-[^6]: Les mod. peuvent être consultées au RO 2017 3219.
-[^7]: ACF du 17 mai 2017
+[^4]: Nouvelle expression selon l’annexe ch. 13 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^5]: Abrogé par l’annexe ch. II 4 de la LF du 18 déc. 2020 sur le traitement des données personnelles par le DFAE, avec effet au 1er déc. 2021 (RO 2021 650; FF 2020 1279).
+[^6]: RS 974.0
+[^7]: Les mod. peuvent être consultées au RO 2017 3219.
+[^8]: ACF du 17 mai 2017
