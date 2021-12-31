@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Lescha federala dals 16 da december 2005 davart la protecziun dals animals (LPAn)"
 short: "LPAn"
 lang: "rm"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20170501/rm/xml/fedlex-data-admin-ch-eli-cc-2008-414-20170501-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2008-414-20220101-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart la protecziun dals animals
 
 (LPAn)
 
-dals 16 da december 2005 (versiun dal 1. da matg 2017)
+dals 16 da december 2005 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -34,7 +34,7 @@ L’intent da questa lescha è quel da proteger la dignitad ed il bainesser da l
 
 ###### Art. 2 Champ d’applicaziun
 
-<sup>1</sup> La lescha vala per vertebrads. Il Cussegl federal fixescha per tge invertebrads ch’ella è applitgabla en tge dimensiun. Per quest intent s’orientescha el a las experientschas scientificas davart la sensibilitad dals invertebrads.
+<sup>1</sup> La lescha vala per vertebrats. Il Cussegl federal fixescha per tge invertebrats ch’ella è applitgabla en tge dimensiun. Per quest intent s’orientescha el a las experientschas scientificas davart la sensibilitad dals invertebrats.
 
 <sup>2</sup> Resalvadas restan la Lescha da chatscha dals 20 da zercladur 1986[^3], la Lescha federala dal 1. da fanadur 1966[^4] davart la protecziun da la natira e da la patria, la Lescha federala dals 21 da zercladur 1991[^5] davart la pestga, la Lescha federala dals 13 da december 2002[^6] davart la furmaziun professiunala sco er la Lescha federala dal 1. da fanadur 1966[^7] davart epidemias d’animals.
 
@@ -145,7 +145,7 @@ Il Cussegl federal po determinar en tge secturs ordaifer l’agricultura che l�
 
 ###### Art. 14 Cundiziuns, restricziuns e scumonds[^19]
 
-<sup>1</sup> Per motivs da la protecziun dals animals e da la protecziun da las spezias po il Cussegl federal liar a cundiziuns, restrenscher u scumandar l’import, il transit e l’export d’animals u da products d’animals[^20]. Resalvà resta l’import da charn koschra e da charn halal, per garantir il provediment suffizient cun tala charn da las communitads gidieua ed islamica. Il dretg d’importar e da retrair tala charn è reservà a las commembras ed als commembers da questas communitads sco er a lur persunas giuridicas ed a lur societads da persunas appartegnentas.
+<sup>1</sup> Per motivs da la protecziun dals animals e da la protecziun da las spezias po il Cussegl federal liar a cundiziuns, restrenscher u scumandar l’import, il transit e l’export d’animals u da products d’animals.[^20] Resalvà resta l’import da charn koschra e da charn halal, per garantir il provediment suffizient cun tala charn da las communitads gidieua ed islamica. Il dretg d’importar e da retrair tala charn è reservà a las commembras ed als commembers da questas communitads sco er a lur persunas giuridicas ed a lur societads da persunas appartegnentas.
 
 <sup>2</sup> Scumandads èn l’import, il transit e l’export da fols da giat e da chaun e da products da tals sco er il commerzi cun tals fols e cun tals products.[^21]
 
@@ -348,7 +348,7 @@ Cun in chasti da detenziun da fin a 3 onns u cun in chasti pecuniar vegn chasti�
 
 <sup>1</sup>
 
-Nun che l’artitgel 26 saja applitgabel, vegn chastià cun ina multa da fin a 20 000 francs tgi che intenziunadamain[^37]:
+Nun che l’artitgel 26 saja applitgabel, vegn chastià cun ina multa da fin a 20 000 francs tgi che intenziunadamain:[^37]
 
 - a. na resguarda betg las prescripziuns davart la tegnida d’animals;
 - b. tira u producescha animals cuntrari a las prescripziuns;
@@ -376,11 +376,11 @@ L’artitgel 6 da la Lescha federala dals 22 da mars 1974[^42] davart il dretg p
 
 <sup>1</sup> La persecuziun ed il giudicament d’acts chastiabels èn chaussa dals chantuns.
 
-<sup>2</sup> Tenor l’artitgel 27 alinea 2 persequitescha e giuditgescha el cuntravenziuns che vegnan constatadas dals posts da controlla da cunfin admess a chaschun da l’import, dal transit e da l’export d’animals e da products d’animals. Sch’igl exista a medem temp ina cuntravenziun cunter la Lescha da duana dals 18 da mars 2005[^44] u cunter la Lescha dals 12 da zercladur 2009[^45] davart la taglia sin la plivalur, persequitescha e giuditgescha l’Administraziun federala da duana las cuntravenziuns.
+<sup>2</sup> Tenor l’artitgel 27 alinea 2 persequitescha e giuditgescha il USAV cuntravenziuns che vegnan constatadas dals posts da controlla da cunfin admess a chaschun da l’import, dal transit e da l’export d’animals e da products d’animals. Sch’igl exista a medem temp ina cuntravenziun cunter la Lescha da duana dals 18 da mars 2005[^44] u cunter la Lescha dals 12 da zercladur 2009[^45] davart la taglia sin la plivalur, persequitescha e giuditgescha l’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) las cuntravenziuns.[^46]
 
-<sup>3</sup> Sch’igl exista en cas da l’import, dal transit e da l’export d’animals e da products d’animals ordaifer ils posts da controlla da cunfin renconuschids a medem temp ina cuntravenziun cunter la Lescha da duana dals 18 da mars 2005 u cunter la Lescha dals 12 da zercladur 2009 davart la taglia sin la plivalur, persequitescha e giuditgescha l’Administraziun federala da duana las cuntravenziuns.
+<sup>3</sup> Sch’igl exista en cas da l’import, dal transit e da l’export d’animals e da products d’animals ordaifer ils posts da controlla da cunfin renconuschids a medem temp ina cuntravenziun cunter la Lescha da duana dals 18 da mars 2005 u cunter la Lescha dals 12 da zercladur 2009 davart la taglia sin la plivalur, persequitescha e giuditgescha il UDSC las cuntravenziuns.[^47]
 
-<sup>4</sup> Sch’ina cuntravenziun represchenta a medem temp ina cuntravenziun tenor ils alineas 1, 2 u 3, ch’è drizzada cunter la Lescha federala dals 16 da mars 2012<sup>[^46]</sup> davart il traffic cun spezias d’animals e da plantas protegidas, cunter la Lescha da duana dals 18 da mars 2005, cunter la Lescha dals 12 da zercladur 2009 davart la taglia sin la plivalur, cunter la Lescha da victualias dals 20 da zercladur 2014<sup>[^47]</sup>, cunter la Lescha dal 1. da fanadur 1966<sup>[^48]</sup> davart epidemias d’animals, cunter la Lescha da chatscha dals 20 da zercladur 1986<sup>[^49]</sup> u cunter la Lescha federala dals 21 da zercladur 1991<sup>[^50]</sup> davart la pestga, e che sto vegnir persequitada da la medema autoritad federala, vegn applitgà il chasti smanatschà per la cuntravenziun la pli greva; quest chasti po vegnir augmentà adequatamain.<sup>[^51]</sup>
+<sup>4</sup> Sch’ina cuntravenziun represchenta a medem temp ina cuntravenziun tenor ils alineas 1, 2 u 3, ch’è drizzada cunter la Lescha federala dals 16 da mars 2012<sup>[^48]</sup> davart il traffic cun spezias d’animals e da plantas protegidas, cunter la Lescha da duana dals 18 da mars 2005, cunter la Lescha dals 12 da zercladur 2009 davart la taglia sin la plivalur, cunter la Lescha da victualias dals 20 da zercladur 2014<sup>[^49]</sup>, cunter la Lescha dal 1. da fanadur 1966<sup>[^50]</sup> davart epidemias d’animals, cunter la Lescha da chatscha dals 20 da zercladur 1986<sup>[^51]</sup> u cunter la Lescha federala dals 21 da zercladur 1991<sup>[^52]</sup> davart la pestga, e che sto vegnir persequitada da la medema autoritad federala, vegn applitgà il chasti smanatschà per la cuntravenziun la pli greva; quest chasti po vegnir augmentà adequatamain.<sup>[^53]</sup>
 
 # 6. chapitel Disposiziuns finalas
 
@@ -388,23 +388,23 @@ L’artitgel 6 da la Lescha federala dals 22 da mars 1974[^42] davart il dretg p
 
 ###### Art. 32 Execuziun tras la Confederaziun ed ils chantuns
 
-<sup>1</sup> Il Cussegl federal decretescha las prescripziuns executivas. El po autorisar l’UFV da decretar prescripziuns executivas da caracter tecnic.[^52]
+<sup>1</sup> Il Cussegl federal decretescha las prescripziuns executivas. El po autorisar l’UFV da decretar prescripziuns executivas da caracter tecnic.[^54]
 
 <sup>2</sup> L’execuziun è chaussa dals chantuns, nun che la lescha prevesia insatge auter. Ils chantuns pon regiunalisar l’execuziun.
 
-<sup>2bis</sup> Il Cussegl federal po obligar ils chantuns d’infurmar la Confederaziun davart las mesiras executivas ch’els han prendì e davart ils resultats da las controllas e da las examinaziuns ch’els han fatg.[^53]
+<sup>2bis</sup> Il Cussegl federal po obligar ils chantuns d’infurmar la Confederaziun davart las mesiras executivas ch’els han prendì e davart ils resultats da las controllas e da las examinaziuns ch’els han fatg.[^55]
 
 <sup>3</sup> Il Cussegl federal determinescha en tge dimensiun ch’ils manaschis che tegnan animals ston vegnir controllads e co che la realisaziun dals experiments cun animals sto vegnir survegliada. La controlla dals manaschis che tegnan animals e la registraziun correspundenta da datas ston vegnir coordinadas cun las controllas che vegnan pretendidas en la legislaziun davart l’agricultura, las epidemias d’animals e las victualias.
 
-<sup>4</sup> Il Cussegl federal regla la scolaziun e la furmaziun supplementara da las persunas che adempleschan funcziuns en connex cun l’execuziun da questa lescha.[^54]
+<sup>4</sup> Il Cussegl federal regla la scolaziun e la furmaziun supplementara da las persunas che adempleschan funcziuns en connex cun l’execuziun da questa lescha.[^56]
 
-<sup>5</sup> Tenor l’artitgel 7 alinea 2 èn l’execuziun da la procedura da permissiun e la surveglianza da l’import, dal transit e da l’export d’animals e da products d’animals als posts da controlla da cunfin admess chaussa da la Confederaziun.[^55]
+<sup>5</sup> Tenor l’artitgel 7 alinea 2 èn l’execuziun da la procedura da permissiun e la surveglianza da l’import, dal transit e da l’export d’animals e da products d’animals als posts da controlla da cunfin admess chaussa da la Confederaziun.[^57]
 
-###### Art. 32a[^56] Collavuraziun internaziunala
+###### Art. 32a[^58] Collavuraziun internaziunala
 
 Il Cussegl federal po far contracts internaziunals davart la scolaziun, la realisaziun da controllas ed il barat d’infurmaziuns sin il champ da la protecziun dals animals.
 
-###### Art. 32b[^57] Protesta
+###### Art. 32b[^59] Protesta
 
 <sup>1</sup> Las disposiziuns da l’UFV pon vegnir contestadas cun ina protesta.
 
@@ -424,11 +424,11 @@ Ils chantuns installeschan mintgamai in post spezialisà che stat sut la respons
 
 ###### Art. 35 Cumissiun federala per experiments cun animals
 
-<sup>1</sup> Il Cussegl federal instituescha ina Cumissiun per experiments cun animals che sa cumpona da spezialistas e da spezialists. Questa cumissiun cusseglia l’UFV e stat a disposiziun als chantuns per dumondas da princip e per cas contestads.[^58]
+<sup>1</sup> Il Cussegl federal instituescha ina Cumissiun per experiments cun animals che sa cumpona da spezialistas e da spezialists. Questa cumissiun cusseglia l’UFV e stat a disposiziun als chantuns per dumondas da princip e per cas contestads.[^60]
 
 <sup>2</sup> La Cumissiun federala per experiments cun animals collavura cun la Cumissiun federala d’etica per la biotecnologia en il sectur betg uman.
 
-###### Art. 35a[^59] Cumissiuns d’examen
+###### Art. 35a[^61] Cumissiuns d’examen
 
 <sup>1</sup> Il Cussegl federal po nominar cumissiuns d’examen che organiseschan examens da persunas che adempleschan funcziuns en connex cun l’execuziun da questa lescha.
 
@@ -438,7 +438,7 @@ Ils chantuns installeschan mintgamai in post spezialisà che stat sut la respons
 
 ###### Art. 36 Statistica d’experiments cun animals
 
-L’UFV publitgescha annualmain ina statistica davart tut ils experiments cun animals che vegnan realisads en Svizra.[^60] La statistica infurmescha la publicitad davart dumondas concernent ils experiments cun animals e concernent las modificaziuns geneticas vi d’animals.
+L’UFV publitgescha annualmain ina statistica davart tut ils experiments cun animals che vegnan realisads en Svizra.[^62] La statistica infurmescha la publicitad davart dumondas concernent ils experiments cun animals e concernent las modificaziuns geneticas vi d’animals.
 
 ###### Art. 37 Cunvegna da finamiras
 
@@ -458,7 +458,7 @@ Las autoritads ch’èn incumbensadas cun l’execuziun da questa lescha han acc
 
 ###### Art. 40 Surveglianza suprema da la Confederaziun
 
-La surveglianza suprema da la Confederaziun davart l’execuziun da questa lescha tras ils chantuns è chaussa dal Departament federal da l’intern[^61].
+La surveglianza suprema da la Confederaziun davart l’execuziun da questa lescha tras ils chantuns è chaussa dal Departament federal da l’intern[^63].
 
 ###### Art. 41 Taxas
 
@@ -484,7 +484,7 @@ Ils chantuns èn autorisads d’incassar taxas per:
 
 ###### Art. 43 Aboliziun dal dretg vertent
 
-La Lescha federala dals 9 da mars 1978[^62] davart la protecziun dals animals vegn abolida.
+La Lescha federala dals 9 da mars 1978[^64] davart la protecziun dals animals vegn abolida.
 
 ###### Art. 44 Disposiziun transitorica tar l’art. 16
 
@@ -492,13 +492,13 @@ A partir dal 1. da schaner 2009 èsi scumandà da chastrar chirurgicamain pursch
 
 ###### Art. 45 Disposiziun transitorica tar la protecziun giuridica
 
-Fin a l’entrada en vigur da la Lescha dals 17 da zercladur 2005[^63] davart il Tribunal administrativ federal vegn reglada la protecziun giuridica cumplementarmain a las disposiziuns generalas davart l’Organisaziun giudiziala sco suonda: La Cumissiun da recurs dal Departament federal d’economia giuditgescha ils recurs cunter disposiziuns da l’UFV.
+Fin a l’entrada en vigur da la Lescha dals 17 da zercladur 2005[^65] davart il Tribunal administrativ federal vegn reglada la protecziun giuridica cumplementarmain a las disposiziuns generalas davart l’Organisaziun giudiziala sco suonda: La Cumissiun da recurs dal Departament federal d’economia giuditgescha ils recurs cunter disposiziuns da l’UFV.
 
-###### Art. 45a[^64] Disposiziun da coordinaziun
+###### Art. 45a[^66] Disposiziun da coordinaziun
 
-Independentamain dal fatg, sche la Lescha federala dals 16 da mars 2012[^65] davart la circulaziun da las spezias da fauna e da flora protegidas (LFCITES) u sche la midada dals 15 da zercladur 2012 da la LPAn entra en vigur sco emprima, vegnan midads ils artitgels 27 alinea 1, 31 sco er 32 alinea 5 LPAn – cun l’entrada en vigur da la lescha che entra pli tard en vigur sco er sche omaduas leschas entran en vigur a medem temp – sco suonda:
+Independentamain dal fatg, sche la Lescha federala dals 16 da mars 2012[^67] davart la circulaziun da las spezias da fauna e da flora protegidas (LFCITES) u sche la midada dals 15 da zercladur 2012 da la LPAn entra en vigur sco emprima, vegnan midads ils artitgels 27 alinea 1, 31 sco er 32 alinea 5 LPAn – cun l’entrada en vigur da la lescha che entra pli tard en vigur sco er sche omaduas leschas entran en vigur a medem temp – sco suonda:
 
-…[^66]
+…[^68]
 
 ## 3. secziun Referendum ed entrada en vigur
 
@@ -506,11 +506,11 @@ Independentamain dal fatg, sche la Lescha federala dals 16 da mars 2012[^65] dav
 
 <sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-<sup>2</sup> Ella vegn publitgada en il Fegl uffizial federal, sche l’iniziativa dal pievel «per ina protecziun dals animals confurma al temp (Gea a la protecziun dals animals!)» vegn retratga u refusada[^67].
+<sup>2</sup> Ella vegn publitgada en il Fegl uffizial federal, sche l’iniziativa dal pievel «per ina protecziun dals animals confurma al temp (Gea a la protecziun dals animals!)» vegn retratga u refusada[^69].
 
 <sup>3</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da settember 2008[^68]
+Data da l’entrada en vigur: 1. da settember 2008[^70]
 
 [^1]: SR 101
 [^2]: BBl 2003 657
@@ -535,8 +535,8 @@ Data da l’entrada en vigur: 1. da settember 2008[^68]
 [^21]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^22]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^23]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^24]: Integrà tras la cifra I da la LF dals 15 zerc. 2012, en vigur dapi il 1. da matg 2014 (AS 2012 6279, 2013 3707; BBl 2011 7055).
-[^25]: La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schan. 2014 applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da nov. 2004 davart las publicaziuns uffizialas (RO 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
+[^24]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2012 6279, 2013 3707; BBl 2011 7055).
+[^25]: La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schan. 2014 applitgond l’art. 16 al. 3 da l’Ordinaziun dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
 [^26]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^27]: Versiun tenor la cifra 20 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
 [^28]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
@@ -547,36 +547,38 @@ Data da l’entrada en vigur: 1. da settember 2008[^68]
 [^33]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^34]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^35]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^36]: Vesair er sut art. 45a qua sutvart.
+[^36]: Guardar er sut art. 45a qua sutvart.
 [^37]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^38]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^39]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^40]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^41]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^42]: SR 313.0
-[^43]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2012 6279; BBl 2011 7055). Vesair er art. 45a qua sutvart.
+[^43]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2012 6279; BBl 2011 7055). Guardar er art. 45a qua sutvart.
 [^44]: SR 631.0
 [^45]: SR 641.20
-[^46]: SR 453
-[^47]: SR 817.0
-[^48]: SR 916.40
-[^49]: SR 922.0
-[^50]: SR 923.0
-[^51]: Versiun tenor la cifra II 2 da l’agiunta da la Lescha da victualias dals 20 da zer. 2014, en vigur dapi il 1. da matg 2017 (AS 2017 249; BBl 2011 5571).
-[^52]: Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^53]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^54]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^55]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2012 6279; BBl 2011 7055). Vesair er l'art. 45a qua sutvart.
-[^56]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^57]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^58]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^46]: Versiun tenor la cifra I 11 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^47]: Versiun tenor la cifra I 11 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^48]: SR 453
+[^49]: SR 817.0
+[^50]: SR 916.40
+[^51]: SR 922.0
+[^52]: SR 923.0
+[^53]: Versiun tenor la cifra II 2 da l’agiunta da la Lescha da victualias dals 20 da zer. 2014, en vigur dapi il 1. da matg 2017 (AS 2017 249; BBl 2011 5571).
+[^54]: Versiun da la segunda frasa tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^55]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^56]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^57]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2012 6279; BBl 2011 7055). Guardar er art. 45a qua sutvart.
+[^58]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^59]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
 [^60]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^61]: Expressiun tenor la cifra I 14 da l’Ordinaziun dals 15 da zer. 2012 (nova structuraziun dals departaments), en vigur dapi il 1. da schan. 2013 (AS 2012 3655). Questa midada è vegnida resguardada en l’entir decret.
-[^62]: [AS 1981 562, 1991 2345, 1995 1469 art. 59 cifra 1, 2003 4181 4803 agiunta cifra 3, 2006 2197 agiunta cifra 45]
-[^63]: SR 173.32. Questa lescha è entrada en vigur il 1. da schan. 2007.
-[^64]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
-[^65]: BBl 2012 3465
-[^66]: Las midadas pon er vegnir consultadas en la AS 2012 6279.
-[^67]: L’iniziativa dal pievel è vegnida retratga (vesair BBl 2006 355).
-[^68]: COCF dals 23 d’avr. 2008.
+[^61]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^62]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^63]: Expressiun tenor la cifra I 14 da l’Ordinaziun dals 15 da zer. 2012 (nova structuraziun dals departaments), en vigur dapi il 1. da schan. 2013 (AS 2012 3655). Questa midada è vegnida resguardada en l’entir decret.
+[^64]: [AS 1981 562; 1991 2345; 1995 1469 art. 59 cifra 1; 2003 4181, 4803 agiunta cifra 3; 2006 2197 agiunta cifra 45]
+[^65]: SR 173.32. Questa lescha è entrada en vigur il 1. da schan. 2007.
+[^66]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6279; BBl 2011 7055).
+[^67]: BBl 2012 3465
+[^68]: Las midadas pon er vegnir consultadas en la AS 2012 6279.
+[^69]: L’iniziativa dal pievel è vegnida retratga (guardar BBl 2006 355).
+[^70]: COCF dals 23 d’avr. 2008..

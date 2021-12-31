@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-2008-414-20170501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-414-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des animaux
 
 (LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> mai 2017)
+du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -107,9 +107,9 @@ Les bâtiments et installations destinés aux animaux de rente qui ont été aut
 
 Le Conseil fédéral peut déterminer dans quels secteurs, mis à part l’agriculture, l’emploi de gardiens d’animaux est nécessaire.
 
-## Section 2 Elevage d’animaux et modifications obtenues par génie génétique
+## Section 2 Élevage d’animaux et modifications obtenues par génie génétique
 
-###### Art. 10 Elevage et production d’animaux
+###### Art. 10 Élevage et production d’animaux
 
 <sup>1</sup> L’utilisation de méthodes d’élevage et de reproduction naturelles et artificielles ne doit pas causer, chez les parents et chez les descendants, des douleurs, des maux, des dommages ou des troubles du comportement qui seraient liés directement ou indirectement au but de l’élevage; les dispositions relatives à l’expérimentation animale sont réservées.
 
@@ -209,7 +209,7 @@ Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des do
 
 <sup>1</sup>
 
-A l’issue de toute expérience sur des animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^25] publie les informations suivantes:
+À l’issue de toute expérience sur des animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^25] publie les informations suivantes:
 
 - a. le titre de l’expérience et le domaine concerné;
 - b. le but de l’expérience;
@@ -251,7 +251,7 @@ Les personnes suivantes peuvent traiter des données personnelles, y compris des
 
 <sup>2</sup> Les collaborateurs des autorités cantonales chargées d’établir les autorisations et les membres des commissions cantonales peuvent consulter en ligne les données concernant les demandes d’autorisation déposées dans les autres cantons et les décisions prises en la matière, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales.
 
-###### Art. 20d Emoluments
+###### Art. 20d Émoluments
 
 La Confédération perçoit des émoluments auprès des cantons pour l’utilisation du système d’information. Le Conseil fédéral en fixe le montant.
 
@@ -306,7 +306,7 @@ L’autorité compétente peut interdire pour une durée déterminée ou indéte
 
 ###### Art. 24 Intervention de l’autorité
 
-<sup>1</sup> L’autorité compétente intervient immédiatement lorsqu’il est constaté que des animaux sont négligés ou que leurs conditions de détention sont totalement inappropriées. Elle peut les séquestrer préventivement et leur fournir un gîte approprié, aux frais du détenteur; si nécessaire, elle fait vendre ou mettre à mort les animaux. A cet effet, elle peut faire appel aux organes de police.
+<sup>1</sup> L’autorité compétente intervient immédiatement lorsqu’il est constaté que des animaux sont négligés ou que leurs conditions de détention sont totalement inappropriées. Elle peut les séquestrer préventivement et leur fournir un gîte approprié, aux frais du détenteur; si nécessaire, elle fait vendre ou mettre à mort les animaux. À cet effet, elle peut faire appel aux organes de police.
 
 <sup>2</sup> Le produit de la vente de l’animal revient à son détenteur, après déduction des frais de procédure.
 
@@ -338,7 +338,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 ###### Art. 27[^35] Infractions en matière de circulation d’animaux et de produits d’origine animale
 
-<sup>1</sup> …[^36]
+<sup>1</sup> ...[^36]
 
 <sup>2</sup> Quiconque, intentionnellement, contrevient à l’art. 14 soumettant à certaines conditions, limitant ou interdisant la circulation d’animaux ou de produits d’origine animale est puni d’une amende de 20 000 francs au plus. La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de l’amende.
 
@@ -374,11 +374,11 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 <sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
 
-<sup>2</sup> L’OSAV poursuit et juge les infractions visées à l’art. 27, al. 1. Il poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^44] ou à la loi du 12 juin 2009 sur la TVA[^45], l’Administration fédérale des douanes poursuit et juge les infractions.
+<sup>2</sup> L’OSAV poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^44] ou à la loi du 12 juin 2009 sur la TVA[^45], l’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions.[^46]
 
-<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’Administration fédérale des douanes poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.
+<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’OFDF poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.[^47]
 
-<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^46], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^47], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^48], à la loi du 20 juin 1986 sur la chasse[^49] ou à la loi fédérale du 21 juin 1991 sur la pêche[^50] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^51]
+<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^48], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^49], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^50], à la loi du 20 juin 1986 sur la chasse[^51] ou à la loi fédérale du 21 juin 1991 sur la pêche[^52] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^53]
 
 # Chapitre 6 Dispositions finales
 
@@ -386,23 +386,23 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 ###### Art. 32 Exécution par la Confédération et les cantons
 
-<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OSAV à édicter des dispositions de caractère technique.[^52]
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OSAV à édicter des dispositions de caractère technique.[^54]
 
 <sup>2</sup> Si la loi n’en dispose pas autrement, l’exécution incombe aux cantons. Ces derniers peuvent régionaliser l’exécution.
 
-<sup>2bis</sup> Le Conseil fédéral peut obliger les cantons à informer la Confédération des mesures d’exécution qu’ils ont prises et des résultats des examens et des contrôles qu’ils ont effectués.[^53]
+<sup>2bis</sup> Le Conseil fédéral peut obliger les cantons à informer la Confédération des mesures d’exécution qu’ils ont prises et des résultats des examens et des contrôles qu’ils ont effectués.[^55]
 
 <sup>3</sup> Le Conseil fédéral détermine dans quelle mesure les lieux servant à la détention d’animaux doivent être contrôlés et comment l’exécution des expériences sur les animaux doit être surveillée. Le contrôle des lieux servant à la détention des animaux et le relevé des données sur l’exploitation doivent être coordonnés avec ceux qu’exige la législation sur l’agriculture, les épizooties et les denrées alimentaires.
 
-<sup>4</sup> Le Conseil fédéral réglemente la formation et la formation continue des personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi.[^54]
+<sup>4</sup> Le Conseil fédéral réglemente la formation et la formation continue des personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi.[^56]
 
-<sup>5</sup> L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits d’origine animale aux postes d’inspection frontaliers agréés et la surveillance de la circulation des animaux et des plantes d’espèces protégées en vertu de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^55] incombent à la Confédération.[^56]
+<sup>5</sup> L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits d’origine animale aux postes d’inspection frontaliers agréés et la surveillance de la circulation des animaux et des plantes d’espèces protégées en vertu de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^57] incombent à la Confédération.[^58]
 
-###### Art. 32a[^57] Collaboration internationale
+###### Art. 32a[^59] Collaboration internationale
 
 Le Conseil fédéral peut conclure des traités internationaux portant sur la formation, l’exécution des contrôles et l’échange d’informations dans le domaine de la protection des animaux.
 
-###### Art. 32b[^58] Opposition
+###### Art. 32b[^60] Opposition
 
 <sup>1</sup> Les décisions rendues par l’OSAV peuvent faire l’objet d’une opposition.
 
@@ -422,11 +422,11 @@ Chaque canton institue un service spécialisé placé sous la responsabilité du
 
 ###### Art. 35 Commission fédérale pour les expériences sur animaux
 
-<sup>1</sup> Le Conseil fédéral institue une commission pour l’expérimentation animale composée de spécialistes. Celle-ci conseille l’OSAV et se tient à la disposition des cantons pour les questions de principe et les cas controversés.[^59]
+<sup>1</sup> Le Conseil fédéral institue une commission pour l’expérimentation animale composée de spécialistes. Celle-ci conseille l’OSAV et se tient à la disposition des cantons pour les questions de principe et les cas controversés.[^61]
 
 <sup>2</sup> Cette commission collabore avec la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain.
 
-###### Art. 35a[^60] Commissions d’examens
+###### Art. 35a[^62] Commissions d’examens
 
 <sup>1</sup> Le Conseil fédéral peut nommer des commissions chargées d’organiser les examens auxquels les personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi sont soumises.
 
@@ -436,7 +436,7 @@ Chaque canton institue un service spécialisé placé sous la responsabilité du
 
 ###### Art. 36 Statistique des expériences sur les animaux
 
-L’OSAV publie chaque année une statistique de toutes les expériences sur les animaux effectuées en Suisse.[^61] Elle informe le public des questions touchant à l’expérimentation animale ainsi que des modifications obtenues par génie génétique sur l’animal.
+L’OSAV publie chaque année une statistique de toutes les expériences sur les animaux effectuées en Suisse.[^63] Elle informe le public des questions touchant à l’expérimentation animale ainsi que des modifications obtenues par génie génétique sur l’animal.
 
 ###### Art. 37 Convention d’objectifs
 
@@ -456,9 +456,9 @@ Les autorités chargées de l’exécution de la présente loi ont accès aux lo
 
 ###### Art. 40 Haute surveillance de la Confédération
 
-Le Département fédéral de l’intérieur[^62] exerce la haute surveillance de la Confédération sur l’exécution de la présente loi par les cantons.
+Le Département fédéral de l’intérieur[^64] exerce la haute surveillance de la Confédération sur l’exécution de la présente loi par les cantons.
 
-###### Art. 41 Emoluments
+###### Art. 41 Émoluments
 
 <sup>1</sup> Sauf disposition contraire de la présente loi, l’exécution de cette dernière est exempte d’émoluments.
 
@@ -482,7 +482,7 @@ Les cantons sont autorisés à percevoir des émoluments pour:
 
 ###### Art. 43 Abrogation du droit en vigueur
 
-La loi fédérale du 9 mars 1978 sur la protection des animaux[^63] est abrogée.
+La loi fédérale du 9 mars 1978 sur la protection des animaux[^65] est abrogée.
 
 ###### Art. 44 Disposition transitoire concernant l’art. 16
 
@@ -490,13 +490,13 @@ La castration chirurgicale des porcelets sans anesthésie est interdite à compt
 
 ###### Art. 45 Disposition transitoire relative aux voies de droit
 
-Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^64], les voies de droit sont réglées comme suit: la commission de recours du Département fédéral de l’économie statue sur les recours contre les décisions de l’OSAV.
+Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^66], les voies de droit sont réglées comme suit: la commission de recours du Département fédéral de l’économie statue sur les recours contre les décisions de l’OSAV.
 
-###### Art. 45a[^65] Disposition de coordination
+###### Art. 45a[^67] Disposition de coordination
 
-Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées[^66] ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 27, al. 1, 31 et 32, al. 5, LPA sont modifiés comme suit:
+Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées[^68] ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 27, al. 1, 31 et 32, al. 5, LPA sont modifiés comme suit:
 
-…[^67]
+...[^69]
 
 ## Section 3 Référendum et entrée en vigueur
 
@@ -504,11 +504,11 @@ Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les es
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Elle sera publiée dans la Feuille fédérale si l’initiative «Pour une conception moderne de la protection des animaux (Oui à la protection des animaux!)» est retirée ou rejetée[^68].
+<sup>2</sup> Elle sera publiée dans la Feuille fédérale si l’initiative «Pour une conception moderne de la protection des animaux (Oui à la protection des animaux!)» est retirée ou rejetée[^70].
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2008[^69]
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2008[^71]
 
 [^1]: RS 101
 [^2]: FF 2003 595
@@ -555,27 +555,29 @@ Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2008[^69]
 [^43]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
 [^44]: RS 631.0
 [^45]: RS 641.20
-[^46]: RS 453
-[^47]: RS 817.0
-[^48]: RS 916.40
-[^49]: RS 922.0
-[^50]: RS 923.0
-[^51]: Nouvelle teneur selon le ch. I 2 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^52]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^53]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^54]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^55]: RS 0.453
-[^56]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
-[^57]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^58]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^59]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^46]: Nouvelle teneur selon le ch. I 11 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^47]: Nouvelle teneur selon le ch. I 11 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^48]: RS 453
+[^49]: RS 817.0
+[^50]: RS 916.40
+[^51]: RS 922.0
+[^52]: RS 923.0
+[^53]: Nouvelle teneur selon le ch. I 2 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^54]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^55]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^56]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^57]: RS 0.453
+[^58]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
+[^59]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^60]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^61]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^62]: Nouvelle expression selon le ch. I 14 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^63]: [RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3, 2006 2197 annexe ch. 45]
-[^64]: RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007.
-[^65]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^66]: FF 2012 3227
-[^67]: Les mod. peuvent être consultées au RO 2012 6279.
-[^68]: L’initiative populaire a été retirée (voir FF 2006 377).
-[^69]: ACF du 23 avr. 2008.
+[^62]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^63]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^64]: Nouvelle expression selon le ch. I 14 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^65]: [RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3, 2006 2197 annexe ch. 45]
+[^66]: RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007.
+[^67]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^68]: FF 2012 3227
+[^69]: Les mod. peuvent être consultées au RO 2012 6279.
+[^70]: L’initiative populaire a été retirée (voir FF 2006 377).
+[^71]: ACF du 23 avr. 2008.
