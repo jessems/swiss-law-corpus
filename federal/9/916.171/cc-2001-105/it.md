@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Ordinanza del 10 gennaio 2001 sulla messa in commercio di concimi (Ordinanza sui concimi, OCon)"
 short: "OCon"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2001-105-20190101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla messa in commercio di concimi
 
 (Ordinanza sui concimi, OCon)
 
-del 10 gennaio 2001 (Stato 1° gennaio 2019)
+del 10 gennaio 2001 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -300,7 +300,7 @@ Sempreché non sia richiesto altrimenti, la documentazione relativa alla domanda
 - b. indicazioni complete sulle possibilità e le modalità di utilizzazione del tipo di concime;
 - c. indicazioni precise e complete sulle materie prime, la composizione e le proprietà del tipo di concime e sulla sua idoneità all’utilizzazione prevista;
 - d. la prova che il tipo di concime, se utilizzato nel modo previsto, non produce effetti secondari inaccettabili e non costituisce un pericolo per l’ambiente né, indirettamente, per l’uomo;
-- e.[^49] la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e 10–15 OPChim[^50].
+- e.[^49] la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e 10–15*a* OPChim[^50].
 
 ###### Art. 16 Documentazione per la domanda di autorizzazione
 
@@ -315,7 +315,7 @@ Sempreché non sia richiesto altrimenti, la documentazione relativa alla domanda
 - e. indicazioni complete sulle possibilità e le modalità di utilizzazione del tipo di concime;
 - f. indicazioni precise e complete sulle materie prime, la composizione e le proprietà del tipo di concime e sulla sua idoneità all’utilizzazione prevista;
 - g. la prova che il tipo di concime, se utilizzato nel modo previsto, non produce effetti secondari inaccettabili e non costituisce un pericolo per l’ambiente né, indirettamente, per l’uomo;
-- h.[^51] la classificazione e l’etichettatura del concime secondo gli articoli 6,7 e 10–15 OPChim[^52].
+- h.[^51] la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e 10–15*a* OPChim[^52].
 
 <sup>2</sup> Trattandosi di additivi per concimi, agenti compostanti, ammendanti del suolo nonché altri prodotti di origine vegetale, animale, microbica o minerale, non è necessario fornire una documentazione che provi l’idoneità del prodotto all’utilizzazione prevista. L’autorità incaricata dell’omologazione è autorizzata a informare l’opinione pubblica del fatto che tale idoneità non è stata esaminata nell’ambito della procedura di autorizzazione.[^53]
 
@@ -368,7 +368,7 @@ La notifica comprende le seguenti indicazioni:
 - d. le materie prime e la composizione;
 - e. le istruzioni per l’uso;
 - f. l’utilizzazione prevista;
-- g.[^64] la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e 10–15 OPChim[^65].
+- g.[^64] la classificazione e l’etichettatura del concime secondo gli articoli 6, 7 e 10–15*a* OPChim[^65].
 
 ###### Art. 21 Modifiche, estinzione
 
@@ -612,6 +612,14 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Le autorizzazioni concesse prima dell’entrata in vigore della modifica del 14 novembre 2007 mantengono la loro validità fino al 31 dicembre 2017.
 
+###### Art. 35a[^109] Disposizione transitoria della modifica del 18 novembre 2020
+
+L’identificatore unico di formula (UFI) secondo l’articolo 15*a* OPChim[^110] deve essere comunicato all’UFAG nella domanda di cui all’articolo 15, nella domanda di cui all’articolo 16 e nella notifica per l’immissione in commercio di cui all’articolo 20 entro i seguenti termini:
+
+- a. fino al 31 marzo 2022 per i concimi che disponevano di un UFI al 1° gennaio 2022;
+- b. fino al 31 dicembre 2025 per i concimi destinati a utilizzatori professionali e che non disponevano di un UFI al 1° gennaio 2022;
+- c. fino al 31 dicembre 2025 per i concimi destinati a utilizzatori privati e immessi sul mercato prima del 1° gennaio 2022 e che non disponevano di un UFI.
+
 ###### Art. 36 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2001.
@@ -622,7 +630,7 @@ Allegato
 
 # Diritto vigente: modifica
 
-…[^109]
+...[^111]
 
 [^1]: RS 910.1
 [^2]: RS 814.01
@@ -636,17 +644,17 @@ Allegato
 [^10]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4205).
 [^11]: RS 813.11
 [^12]: RS 814.81
-[^13]: Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^13]: Nuovo testo giusta l’all. 6 n. 7 dell’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
 [^14]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
 [^15]: Introdotta dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
 [^16]: RS 813.11
 [^17]: RS 451.61
-[^18]: Introdotto dal n. 8 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^18]: Introdotto dall’all. n. 8 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
 [^19]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^20]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4923).
 [^21]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4923).
 [^22]: Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2403).
-[^23]: Nuovo testo giusta il n. 3 dell’all. all’O del 9 giu. 1986, in vigore dal 1° mag. 2003 (RU 2003 940).
+[^23]: Nuovo testo giusta l’all. n. 3 dell’O del 9 giu. 1986, in vigore dal 1° mag. 2003 (RU 2003 940).
 [^24]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
 [^25]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^26]: Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971). Di detta mod. è tenuto conto in tutto il presente testo.
@@ -658,50 +666,50 @@ Allegato
 [^32]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^33]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^34]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^35]: Nuovo testo giusta il n. 3 dell’all. all’O del 9 giu. 1986, in vigore dal 1° mag. 2003 (RU 2003 940).
+[^35]: Nuovo testo giusta l’all. n. 3 dell’O del 9 giu. 1986, in vigore dal 1° mag. 2003 (RU 2003 940).
 [^36]: Introdotta dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^37]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
-[^38]: Introdotta dal n. II 3 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale (RU 2011 2699). Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
+[^38]: Introdotta dall’all. 8 n. II 3 dell’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale (RU 2011 2699). Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
 [^39]: Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6295).
 [^40]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4205).
 [^41]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^42]: RS 814.911
-[^43]: Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^43]: Nuovo testo l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^44]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^45]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^46]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4205).
 [^47]: RS 814.911
-[^48]: Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-[^49]: Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^48]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^49]: Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta l’all. n. 4 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
 [^50]: RS 813.11
-[^51]: Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^51]: Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta l’all. n. 4 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
 [^52]: RS 813.11
 [^53]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^54]: RS 814.911
-[^55]: Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^55]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^56]: RS 813.11
-[^57]: Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^57]: Nuovo testo giusta l’all. 6 n. 7 dell’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
 [^58]: RS 814.911
-[^59]: Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^59]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^60]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^61]: Abrogato dal n. II 18 dell’O del 18 mag. 2005, con effetto dal 1° ago. 2005 (RU 2005 2695).
 [^62]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^63]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^64]: Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^64]: Introdotta dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta l’all. n. 4 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
 [^65]: RS 813.11
 [^66]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^67]: Introdotto dal n. II 18 dell’O del 18 mag. 2005 (RU 2005 2695). Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^68]: Nuovo testo gisuta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
 [^69]: RS 814.81
-[^70]: Introdotto dal n. II 3 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+[^70]: Introdotto dall’all. 8 n. II 3 dell’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 [^71]: RS 916.441.22
 [^72]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^73]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
 [^74]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^75]: Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
-[^76]: Nuovo testo giusta il n. 7 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^75]: Nuovo testo giusta l’all. 6 n. 7 dell’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
+[^76]: Nuovo testo giusta l’all. 6 n. 7 dell’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
 [^77]: RS 813.11
-[^78]: Introdotto n. 3 dell’all. all’O del 19 mag. 2010 sull’immissione in commercio di prodotti conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
+[^78]: Introdotto dall’all. n. 3 dell’O del 19 mag. 2010 sull’immissione in commercio di prodotti conformi a prescrizioni tecniche estere, in vigore dal 1° lug. 2010 (RU 2010 2631).
 [^79]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
 [^80]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^81]: I dati di base per la concimazione sono disponibili sotto www.agroscope.ch
@@ -713,7 +721,7 @@ Allegato
 [^87]: RS 919.117.71
 [^88]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3971).
 [^89]: Nuovo testo giusta il n. I 7 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4793).
-[^90]: Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^90]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^91]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^92]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 [^93]: RS 431.012.1
@@ -721,7 +729,7 @@ Allegato
 [^95]: RS 172.010
 [^96]: Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
 [^97]: RS 814.911
-[^98]: Nuovo testo giusta il n. 12 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+[^98]: Nuovo testo giusta l’all. 5 n. 12 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^99]: RS 813.11
 [^100]: Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
 [^101]: Introdotto dal n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
@@ -732,4 +740,6 @@ Allegato
 [^106]: Nuovo testo giusta il n. II 18 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
 [^107]: [RU 1994 700, 1999 303n. I 142748 all. 5 n. 5]
 [^108]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
-[^109]: Le mod. possono essere consultate alla RU 2001 522.
+[^109]: Introdotto dall’all. n. 4 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^110]: RS 813.11
+[^111]: Le mod. possono essere consultate alla RU 2001 522.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/105"
 title: "Verordnung vom 10. Januar 2001 über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV)"
 short: "DüV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2001-105-20190101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/105/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-105-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Inverkehrbringen von Düngern
 
 (Dünger-Verordnung, DüV)
 
-vom 10. Januar 2001 (Stand am 1. Januar 2019)
+vom 10. Januar 2001 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -222,7 +222,7 @@ Folgende Dünger bedürfen zur Zulassung einer Bewilligung des BLW:
 - b.
   Dünger der folgenden Düngerkategorien:
   - 1. Zusätze zu Düngern mit Ausnahme der Hofdüngerzusätze,
-  - 2. …[^38]
+  - 2. ...[^38]
   - 3. Kulturen von Mikroorganismen zur Behandlung von Böden, Saatgut oder Pflanzen,
   - 4. Mittel zur Beeinflussung biologischer Vorgänge im Boden,
   - 4<sup>bis</sup>.[^39] mineralische Recyclingdünger,
@@ -300,7 +300,7 @@ Wo keine speziellen Anforderungen gestellt werden, müssen die Gesuchsunterlagen
 - b. vollständige Angaben über die Verwendbarkeit und die Gebrauchsweise des Düngertyps;
 - c. genaue und vollständige Angaben über das Ausgangsmaterial, die Zusammensetzung und die Eigenschaften des Düngertyps und dessen Eignung zur vorgesehenen Verwendung;
 - d. den Nachweis, dass der Düngertyp bei vorgesehener Verwendung keine unannehmbaren Nebenwirkungen hat und weder die Umwelt noch mittelbar den Menschen gefährden kann;
-- e.[^48] die Einstufung und Kennzeichnung des Düngers nach den Artikeln 6 und 7 und 10–15 ChemV[^49].
+- e.[^48] die Einstufung und Kennzeichnung des Düngers nach den Artikeln 6 und 7 sowie 10–15*a* ChemV[^49].
 
 ###### Art. 16 Gesuchsunterlagen für eine Bewilligung
 
@@ -315,7 +315,7 @@ Wo keine speziellen Anforderungen gestellt werden, müssen die Gesuchsunterlagen
 - e. vollständige Angaben über die Verwendbarkeit und die Gebrauchsweise des Düngers;
 - f. genaue und vollständige Angaben über das Ausgangsmaterial, die Zusammensetzung und die Eigenschaften des Düngers und dessen Eignung zur vorgesehenen Verwendung;
 - g. den Nachweis, dass der Dünger bei vorgesehener Verwendung keine unannehmbaren Nebenwirkungen hat und weder die Umwelt noch mittelbar den Menschen gefährden kann;
-- h.[^50] die Einstufung und Kennzeichnung des Düngers nach den Artikeln 6 und 7 und 10–15 ChemV[^51].
+- h.[^50] die Einstufung und Kennzeichnung des Düngers nach den Artikeln 6 und 7 sowie 10–15*a* ChemV[^51].
 
 <sup>2</sup> Für Zusätze zu Düngern, für Kompostierungsmittel, für Bodenverbesserungsmittel sowie für sonstige Erzeugnisse pflanzlichen, tierischen, mikrobiellen oder mineralischen Ursprungs müssen keine Unterlagen zum Nachweis der Eignung zur vorgesehenen Verwendung geliefert werden. Die Zulassungsbehörde ist befugt, die Öffentlichkeit darüber zu informieren, dass die Eignung im Rahmen des Bewilligungsverfahrens nicht geprüft wurde.[^52]
 
@@ -356,7 +356,7 @@ Es führt keine solchen Versuche und Erhebungen durch und entscheidet über das 
 
 <sup>3</sup> Dünger, die mit einer Anmeldung in Verkehr gebracht worden sind, brauchen auf den nachfolgenden Handelsstufen keine Anmeldung.
 
-<sup>4</sup> …[^60]
+<sup>4</sup> ...[^60]
 
 ###### Art. 20 Unterlagen für die Anmeldung
 
@@ -368,7 +368,7 @@ Die Anmeldung muss folgende Angaben enthalten:
 - d. das Ausgangsmaterial und die Zusammensetzung;
 - e. die Gebrauchsanweisung;
 - f. den Verwendungszweck;
-- g.[^63] die Einstufung und Kennzeichnung des Düngers nach den Artikeln 6 und 7 und 10–15 ChemV[^64].
+- g.[^63] die Einstufung und Kennzeichnung des Düngers nach den Artikeln 6 und 7 sowie 10–15*a* ChemV[^64].
 
 ###### Art. 21 Änderungen, Erlöschen
 
@@ -489,7 +489,7 @@ Die Gebrauchsanweisung darf keine Angaben oder Hinweise enthalten, die:
 
 <sup>4</sup> Wird Hofdünger in Säcken abgegeben, so muss die Gebrauchsanweisung die für den jeweiligen Abnehmer anwendbaren Düngungsempfehlungen berücksichtigen.
 
-<sup>5</sup> …[^84]
+<sup>5</sup> ...[^84]
 
 ###### Art. 24b[^85] Erfassung der Abgabe von Hof- und Recyclingdüngern
 
@@ -612,6 +612,14 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Bewilligungen, die vor dem Inkrafttreten der Änderung vom 14. November 2007 erteilt worden sind, bleiben bis zum 31. Dezember 2017 gültig.
 
+###### Art. 35a[^108] Übergangsbestimmungen zur Änderung <br>vom 18. November 2020
+
+Der eindeutige Rezepturidentifikator (UFI) nach Artikel 15*a* ChemV[^109] muss im Gesuch nach Artikel 15, im Gesuch nach Artikel 16 und in der Anmeldung für das Inverkehrbringen nach Artikel 20 dem BLW mitgeteilt werden:
+
+- a. bis zum 31. März 2022 für Dünger, die bereits vor dem 1. Januar 2022 über einen UFI verfügt haben;
+- b. bis zum 31. Dezember 2025 für Dünger, die für berufliche Verwenderinnen bestimmt sind und vor dem 1. Januar 2022 über keinen UFI verfügt haben;
+- c. bis zum 31. Dezember 2025 für Dünger, die für private Verwenderinnen bestimmt sind und die vor dem 1. Januar 2022 in Verkehr gebracht worden sind und über keinen UFI verfügt haben.
+
 ###### Art. 36 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2001 in Kraft.
@@ -622,7 +630,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-…[^108]
+...[^110]
 
 [^1]: SR 910.1
 [^2]: SR 814.01
@@ -671,9 +679,9 @@ Anhang
 [^45]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4205).
 [^46]: SR 814.911
 [^47]: Fassung gemäss Anhang 5 Ziff. 12 der Freisetzungsverordnung vom 10. Sept. 2008, in Kraft seit 1. Okt. 2008 (AS 2008 4377).
-[^48]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005 (AS 2005 2695). Fassung gemäss Anhang 6 Ziff. 7 der Chemikalienverordnung vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1903).
+[^48]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005 (AS 2005 2695). Fassung gemäss Anhang Ziff. 4 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5125).
 [^49]: SR 813.11
-[^50]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005 (AS 2005 2695). Fassung gemäss Anhang 6 Ziff. 7 der Chemikalienverordnung vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1903).
+[^50]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005 (AS 2005 2695). Fassung gemäss Anhang Ziff. 4 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5125).
 [^51]: SR 813.11
 [^52]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
 [^53]: SR 814.911
@@ -686,7 +694,7 @@ Anhang
 [^60]: Aufgehoben durch Ziff. II 18 der V vom 18. Mai 2005, mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
 [^61]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
 [^62]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
-[^63]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005 (AS 2005 2695). Fassung gemäss Anhang 6 Ziff. 7 der Chemikalienverordnung vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1903).
+[^63]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005 (AS 2005 2695). Fassung gemäss Anhang Ziff. 4 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5125).
 [^64]: SR 813.11
 [^65]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
 [^66]: Eingefügt durch Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695). Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
@@ -731,4 +739,6 @@ Anhang
 [^105]: Fassung gemäss Ziff. II 18 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
 [^106]: [AS 1994 700, 1999 303Ziff. I 142748 Anhang 5 Ziff. 5]
 [^107]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6295).
-[^108]: Die Änd. können unter AS 2001 522 konsultiert werden.
+[^108]: Eingefügt durch Anhang Ziff. 4 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5125).
+[^109]: SR 813.11
+[^110]: Die Änd. können unter AS 2001 522 konsultiert werden.
