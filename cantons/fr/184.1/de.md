@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "184.1"
 title: "E-Government-Gesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/211144/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33324"
 format: "pdf"
 ---
 
 184.1
 E-Government-Gesetz (E-GovG)
-vom 18.12.2020 (Fassung in Kraft getreten am 01.03.2021)
+vom 18.12.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 nach Einsicht in die Botschaft 2016-CE-41 des Staatsrats vom 30. August
@@ -560,29 +560,39 @@ E-Government-Gesetz
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 18.12.2020
+07.10.2021
 
 Berührtes Element
 Erlass
+Art. 21 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.03.2021
 2020_195
+01.01.2022
+2021_121
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 21 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 18.12.2020
+07.10.2021
 
 14
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.03.2021
 2020_195
+01.01.2022
+2021_121

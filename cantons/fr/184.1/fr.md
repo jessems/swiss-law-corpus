@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "184.1"
 title: "E-Government-Gesetz"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/211144/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33324"
 format: "pdf"
 ---
 
 184.1
 Loi sur la cyberadministration (LCyb)
-du 18.12.2020 (version entrée en vigueur le 01.03.2021)
+du 18.12.2020 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message 2016-CE-41 du Conseil d'Etat du 30 août 2016;
@@ -83,7 +83,6 @@ administratives et d'en obtenir des prestations;
 b) de consulter leur compte de cyberadministration et de suivre l'avancement des affaires les concernant;
 c) de consentir à l'usage automatique de certaines données personnelles à
 des fins déterminées.
-
 2
 
 184.1
@@ -558,38 +557,48 @@ Adoption
 Elément touché
 
 18.12.2020
+07.10.2021
 
 Acte
+Art. 21 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.03.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.03.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2020_195
+2021_121
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 21 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 18.12.2020
+07.10.2021
 
 13
 
 2020_195
+2021_121
