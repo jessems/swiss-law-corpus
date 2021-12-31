@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189195/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211873/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -14,14 +14,13 @@ format: "pdf"
 Règlement
 concernant la loi sur le notariat
 (RLN)
-du 07.09.2005 (état 01.07.2020)
+du 07.09.2005 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
-vu les articles 57 alinéa 1 de la Constitution cantonale et 88 de la loi sur
-l'organisation des Conseils et les rapports entre les pouvoirs;
-vu les articles 7 alinéa 4, 12 alinéa 7, 13 alinéas 4 et 5, 15 alinéa 2, 16 ali néas 2 et 3, 19 alinéa 2, 42 alinéa 4, 62 alinéa 4, 81 alinéa 7, 91 alinéa 3,
-98, 101 alinéa 5, 104 alinéas 2 et 3 et 117 alinéa 2 de la loi sur le notariat
-du 15 décembre 2004;
+vu les articles 57 alinéa 1 de la Constitution cantonale et 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs;
+vu les articles 7 alinéa 4, 12 alinéa 7, 13 alinéas 4 et 5, 15 alinéa 2, 16 alinéas 2 et 3, 19 alinéa 2, 42 alinéa 4, 62 alinéa 4, 81 alinéa 7, 91 alinéa 3,
+98, 101 alinéa 5, 104 alinéas 2 et 3 et 117 alinéa 2 de la loi sur le notariat du
+15 décembre 2004;
 sur la proposition du Département des finances, des institutions et de la sécurité,
 arrête:
 
@@ -40,12 +39,11 @@ mois.
 Il s'effectue:
 
 a)
-b)
 
-pendant six mois au moins en l'étude d'un ou, successivement, de
-plusieurs notaires du canton;
-sans rémunération, pendant un mois au plus dans un office du registre du commerce et deux mois au plus dans un office du registre
-foncier.
+pendant six mois au moins en l'étude d'un ou, successivement, de plusieurs notaires du canton;
+b) * sans rémunération, pendant 2 semaines au moins et 1 mois au plus
+dans un office du registre du commerce et 2 semaines au moins et 2
+mois au plus dans un office du registre foncier.
 
 * Tableaux des modifications à la fin du document
 
@@ -58,8 +56,8 @@ cent. En cas de réduction du temps de travail, la durée minimum du stage
 est prolongée en proportion.
 3
 
-Le département est compétent pour autoriser le stage facultatif auprès
-d'un service de l'administration cantonale.
+Le département est compétent pour autoriser le stage facultatif auprès d'un
+service de l'administration cantonale.
 4
 
 L’engagement à plein temps et pour une durée minimale de trois ans dans
@@ -76,6 +74,9 @@ Les maîtres de stage du service public et les notaires maîtres de stage se
 concertent entre eux afin de coordonner au mieux l'engagement et la formation des stagiaires.
 1
 
+Sont habilités à former des stagiaires les notaires autorisés à exercer depuis 2 années consécutives. *
+1bis
+
 Le notaire maître de stage ne peut se charger, simultanément, que de la
 formation de deux stagiaires au maximum.
 2
@@ -87,31 +88,33 @@ b) Formation du stagiaire
 
 Le notaire maître de stage forme personnellement le stagiaire.
 
-Il y consacre le temps nécessaire et veille à ce que le stagiaire reçoive
-une formation pratique complète et aussi diversifiée que possible, notamment en l'associant à la préparation et à la stipulation des actes authentiques. Il lui enseigne la déontologie professionnelle.
+Il y consacre le temps nécessaire et veille à ce que le stagiaire reçoive une
+formation pratique complète et aussi diversifiée que possible, notamment en
+l'associant à la préparation et à la stipulation des actes authentiques. Il lui
+enseigne la déontologie professionnelle.
 2
 
 Il s'assure que le stagiaire puisse satisfaire aux obligations prévues à l'article 5.
 3
 
-Il lui accorde les facilités nécessaires pour lui permettre de suivre les
-cours et séminaires.
+Il lui accorde les facilités nécessaires pour lui permettre de suivre les cours
+et séminaires.
 4
 
 Art. 4
 
 c) Attestations de stage
 
-Le notaire maître de stage, sous sa responsabilité, remplit chaque semestre à l'intention du département une formule, délivrée par ce dernier,
-sur l'avancement du stage.
+Le notaire maître de stage, sous sa responsabilité, remplit chaque semestre à l'intention du département une formule, délivrée par ce dernier, sur
+l'avancement du stage.
 1
 
 2
 
 178.101
-Ces attestations portent sur la nature et l'étendue des activités du stagiaire, et rendent compte des cours suivis par ce dernier. Elles mentionnent
-les interruptions supérieures à huit semaines, qui ne sont pas retenues
-dans le décompte de la durée du stage.
+Ces attestations portent sur la nature et l'étendue des activités du stagiaire,
+et rendent compte des cours suivis par ce dernier. Elles mentionnent les interruptions supérieures à huit semaines, qui ne sont pas retenues dans le
+décompte de la durée du stage.
 2
 
 Art. 5
@@ -134,12 +137,14 @@ Art. 6
 
 Cours de formation
 
-L'Association des notaires arrête la liste des cours de formation obligatoire. Le département assure le suivi administratif auprès des stagiaires.
+L'Association des notaires arrête la liste des cours de formation obligatoire.
+Le département assure le suivi administratif auprès des stagiaires.
 1
 
 L'Association des notaires encourage ses membres à assurer l'un ou
-l'autre enseignement. Elle peut faire appel aux services et offices spécialisés de l'administration cantonale. En outre, le stagiaire peut être tenu de
-suivre un cours dispensé dans un autre canton.
+l'autre enseignement. Elle peut faire appel aux services et offices spécialisés
+de l'administration cantonale. En outre, le stagiaire peut être tenu de suivre
+un cours dispensé dans un autre canton.
 2
 
 3
@@ -164,8 +169,8 @@ L'examen écrit est informatisé et a lieu dans les premières quinzaines de
 mai et de novembre. *
 2
 
-La date des épreuves orales est fixée par la commission des examens;
-les candidats en sont avisés au moins une semaine à l'avance.
+La date des épreuves orales est fixée par la commission des examens; les
+candidats en sont avisés au moins une semaine à l'avance.
 3
 
 3
@@ -186,17 +191,23 @@ Elles ne sont admises que moyennant vérification que les conditions sont
 remplies sur le vu des attestations de stages au sens de l'article 4 et versement de l'émolument suivant: *
 3
 
-a) * 900 francs pour les épreuves écrites;
-b) * 900 francs pour les épreuves orales.
+a) * 800 francs pour les épreuves écrites;
+b) * 800 francs pour les épreuves orales.
 Art. 9
 
 Commission des examens de notaire
 a) Composition
 
-La commission d'examen est nommée pour une période de quatre ans
-par le Conseil d'Etat, sur proposition de l'Association pour les représentants
-de la profession. Elle comprend un président et 14 membres. *
+La commission d'examen est nommée pour une période de 4 ans par le
+Conseil d'Etat, sur proposition: *
 1
+
+a) * de l'Association pour les représentants de la profession;
+b) * de l'administration cantonale, pour les représentants des services
+ayant des activités en rapport direct avec l'activité ministérielle du notaire.
+1bis
+
+Elle comprend un président et 14 membres. *
 
 Les deux langues officielles doivent être représentées. Les membres de la
 commission qui font passer et qui corrigent les examens doivent parler la
@@ -226,23 +237,20 @@ d'Etat désigne les remplaçants; la composition de la commission doit rester
 celle prévue par le présent règlement.
 2
 
+4
+
+178.101
 Art. 11
 1
 
 La commission s'organise elle-même. Elle peut notamment:
 
 a)
-4
-
-c) Organisation
-
-se diviser en sous-commissions de trois membres;
-
-178.101
 b)
 c)
 2
 
+se diviser en sous-commissions de trois membres;
 confier à l'un de ses membres la préparation des thèmes d'examen;
 désigner un membre rapporteur pour l'appréciation des épreuves
 écrites.
@@ -252,6 +260,8 @@ Le secrétariat de la commission est assuré par le département.
 Art. 12
 1
 
+d) Rémunération
+
 Les membres de la commission perçoivent les indemnités suivantes:
 
 a)
@@ -260,7 +270,7 @@ c)
 d)
 2
 
-d) Rémunération
+c) Organisation
 
 300 francs pour la préparation des thèmes;
 150 francs par candidat, pour la correction des épreuves écrites;
@@ -274,14 +284,16 @@ Art. 13
 Déroulement de l'examen
 a) Principes
 
-L'examen est subi en langue française ou allemande, au choix du candidat.
 1
+
+L'examen est subi en langue française ou allemande, au choix du candidat.
 
 2
 
 Le candidat qui a réussi l'examen écrit est admis à l'examen oral.
 
-Pour le surplus, la commission fixe les modalités de l'examen et en informe les candidats.
+Pour le surplus, la commission fixe les modalités de l'examen et en informe
+les candidats.
 3
 
 Art. 14
@@ -295,12 +307,13 @@ Chaque épreuve se déroule sans interruption, la surveillance étant organisée
 2
 
 Il est mis à disposition de chaque candidat une donnée d’examen sur un
-support papier ainsi qu’un accès informatique limité aux législations fédérale et cantonale. *
+support papier ainsi qu’un accès informatique limité aux législations fédérale
+et cantonale. *
 3
 
-Le candidat qui influe ou tente d'influer de manière illicite sur le résultat
-des examens, notamment en utilisant des moyens non autorisés, est exclu
-de la session et considéré comme y ayant échoué. *
+Le candidat qui influe ou tente d'influer de manière illicite sur le résultat des
+examens, notamment en utilisant des moyens non autorisés, est exclu de la
+session et considéré comme y ayant échoué. *
 4
 
 5
@@ -310,8 +323,8 @@ Art. 15
 
 c) Epreuves orales
 
-L'examen oral se déroule devant la commission ou la sous-commission
-désignée à cet effet, successivement pour tous les candidats qui y sont admis, et dure deux heures.
+L'examen oral se déroule devant la commission ou la sous-commission désignée à cet effet, successivement pour tous les candidats qui y sont admis,
+et dure deux heures.
 1
 
 2
@@ -333,8 +346,8 @@ chaque épreuve écrite.
 Le candidat reçoit quatre notes pour l'examen oral, soit une note pour le
 droit notarial, la déontologie et la gestion d'une étude, une note pour le droit
 public fédéral et cantonal, une note pour le droit privé fédéral et cantonal et
-enfin, une note pour la poursuite pour dettes et la faillite, le droit international privé, la procédure administrative et civile et les notions générales de
-comptabilité commerciale.
+enfin, une note pour la poursuite pour dettes et la faillite, le droit international
+privé, la procédure administrative et civile et les notions générales de comptabilité commerciale.
 3
 
 Art. 17
@@ -352,8 +365,8 @@ b) Résultat final
 
 L'examen est réussi si la moyenne des notes atteint 4 pour les épreuves
 écrites et 4 pour les épreuves orales. Cependant, le résultat est considéré
-comme insuffisant si le candidat a obtenu pour les épreuves écrites et
-orales ensemble:
+comme insuffisant si le candidat a obtenu pour les épreuves écrites et orales
+ensemble:
 1
 
 a)
@@ -368,7 +381,7 @@ Le candidat qui, sans motif légitime, se retire de l'examen, ne se présente
 pas ou abandonne l'épreuve en cours, est censé avoir échoué. La commission décide si le motif est légitime.
 2
 
-Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se repré senter à l'examen qu'au plus tôt une année après.
+Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se représenter à l'examen qu'au plus tôt une année après.
 3
 
 6
@@ -378,7 +391,8 @@ Art. 19
 
 Notification des résultats
 
-Dans les 15 jours qui suivent la fin de la session, la commission fait rap port au département en indiquant, pour chaque candidat:
+Dans les 15 jours qui suivent la fin de la session, la commission fait rapport
+au département en indiquant, pour chaque candidat:
 1
 
 a)
@@ -411,17 +425,14 @@ recours auprès du Tribunal cantonal. *
 Sous réserve de prescriptions particulières de la loi ou du présent règlement, la procédure est régie par la loi sur la procédure et la juridiction administratives.
 3
 
-Le candidat qui entend invoquer la violation d'une prescription légale ou
-réglementaire survenue avant ou pendant un examen doit, sous peine de
-déchéance, s'en prévaloir dès qu'il en a connaissance.
+Le candidat qui entend invoquer la violation d'une prescription légale ou réglementaire survenue avant ou pendant un examen doit, sous peine de déchéance, s'en prévaloir dès qu'il en a connaissance.
 4
 
 Art. 21
 
 Délivrance du brevet
 
-La délivrance du brevet donne droit à la perception d'un émolument de
-160 francs. *
+L’émolument d’examen au sens de l’article 8 alinéa 3 comprend la délivrance du brevet. *
 1
 
 2 De la Chambre de surveillance
@@ -440,20 +451,19 @@ Art. 23
 
 Composition et délibérations
 
-La Chambre de surveillance désigne son président. Elle ne peut siéger
-que si trois membres au moins sont présents.
+La Chambre de surveillance désigne son président. Elle ne peut siéger que
+si trois membres au moins sont présents.
 1
 
-Si la Chambre de surveillance ne peut siéger valablement par suite d'empêchement ou de récusation de ses membres, l'Association des notaires
-valaisans nomme un ou plusieurs membre(s) extraordinaire(s).
+Si la Chambre de surveillance ne peut siéger valablement par suite d'empêchement ou de récusation de ses membres, l'Association des notaires valaisans nomme un ou plusieurs membre(s) extraordinaire(s).
 2
 
 Le président de la Chambre mène l'instruction. Dans les cas d'urgence, il
 peut prendre seul une décision qui sera confirmée ou révoquée à la prochaine séance plénière.
 3
 
-Si les circonstances le permettent ou l'exigent, une décision peut être
-prise par voie de circulation sauf si un des membres exige la délibération.
+Si les circonstances le permettent ou l'exigent, une décision peut être prise
+par voie de circulation sauf si un des membres exige la délibération.
 4
 
 Chaque membre de la Chambre de surveillance minorisé lors d'une décision peut exiger que son opposition soit portée comme telle au procès-verbal.
@@ -468,10 +478,10 @@ Art. 24
 
 Assermentation
 
-L'autorisation d'exercer, qui emporte qualité d'officier public, est délivrée
-en séance du Conseil d'Etat au cours de laquelle le notaire prête, à son
-choix, le serment ou la promesse solennelle suivante, dont la lecture est
-faite par le président du Conseil d'Etat:
+L'autorisation d'exercer, qui emporte qualité d'officier public, est délivrée en
+séance du Conseil d'Etat au cours de laquelle le notaire prête, à son choix,
+le serment ou la promesse solennelle suivante, dont la lecture est faite par le
+président du Conseil d'Etat:
 1
 
 "Je jure par le nom de Dieu/Je promets sur mon honneur d'exercer en toute
@@ -490,11 +500,12 @@ Art. 25
 Sceau
 
 La chancellerie d'Etat fournit à tout notaire ayant qualité d'officier public,
-aux frais de ce dernier, un unique sceau officiel qui doit accompagner sa signature sur tous les actes en brevet, sur les expéditions des actes en minute passés par lui, ainsi que sur les réquisitions qu'il est appelé à présenter en vertu de sa profession.
+aux frais de ce dernier, un unique sceau officiel qui doit accompagner sa signature sur tous les actes en brevet, sur les expéditions des actes en minute
+passés par lui, ainsi que sur les réquisitions qu'il est appelé à présenter en
+vertu de sa profession.
 1
 
-Le sceau porte l'écusson cantonal, le nom et le prénom du notaire, sa
-qualité et sa résidence.
+Le sceau porte l'écusson cantonal, le nom et le prénom du notaire, sa qualité et sa résidence.
 2
 
 Il est interdit au notaire d'employer le sceau à d'autres usages que ceux
@@ -505,8 +516,9 @@ Art. 26
 
 Assurance responsabilité civile
 
-Le notaire requérant l'autorisation de pratiquer le notariat doit conclure
-une assurance civile professionnelle dont le montant de couverture minimum est de deux millions de francs, garantissant la réparation des dommages susceptibles d'être causés dans l'exercice de ses fonctions.
+Le notaire requérant l'autorisation de pratiquer le notariat doit conclure une
+assurance civile professionnelle dont le montant de couverture minimum est
+de deux millions de francs, garantissant la réparation des dommages susceptibles d'être causés dans l'exercice de ses fonctions.
 1
 
 Le contrat doit en outre stipuler que l'assureur annoncera au Département
@@ -521,23 +533,16 @@ Art. 27
 Sûretés
 
 Pour la réparation du préjudice non couvert par l'assurance responsabilité
-civile minimale, les sûretés, à concurrence de 200'000 francs au plus par
-sinistre, sont fournies par l'Association au nom de ses membres sous la
-forme d'une assurance cautionnement ou d'un cautionnement au sens des
-articles 492 et suivants du code des obligations. A cet effet, l'Association
-perçoit auprès de chacun de ses membres une cotisation annuelle
-conforme aux principes de la couverture des frais et de l'équivalence des
-prestations.
+civile minimale, les sûretés, à concurrence de 200'000 francs au plus par sinistre, sont fournies par l'Association au nom de ses membres sous la forme
+d'une assurance cautionnement ou d'un cautionnement au sens des articles
+492 et suivants du code des obligations. A cet effet, l'Association perçoit auprès de chacun de ses membres une cotisation annuelle conforme aux principes de la couverture des frais et de l'équivalence des prestations.
 1
 
 Par son adhésion à l'Association, le notaire satisfait à son obligation de
-fournir des sûretés au sens de l'article 19 alinéa 1 lettre b de la loi sur le
-notariat.
+fournir des sûretés au sens de l'article 19 alinéa 1 lettre b de la loi sur le notariat.
 2
 
-Si le préjudice subi par plusieurs lésés excède le montant maximal des
-sûretés, les prétentions de chacun se réduisent proportionnellement au
-montant de leurs créances, arrêtées par le jugement ou la convention.
+Si le préjudice subi par plusieurs lésés excède le montant maximal des sûretés, les prétentions de chacun se réduisent proportionnellement au montant de leurs créances, arrêtées par le jugement ou la convention.
 3
 
 9
@@ -547,7 +552,8 @@ Art. 28
 
 Etude secondaire
 
-L'ouverture d'une étude secondaire est soumise à autorisation du département. Celui-ci entend au préalable la Chambre de surveillance des notaires qui se prononce notamment sur le motif d'intérêt public de la requête.
+L'ouverture d'une étude secondaire est soumise à autorisation du département. Celui-ci entend au préalable la Chambre de surveillance des notaires
+qui se prononce notamment sur le motif d'intérêt public de la requête.
 1
 
 L'étude secondaire doit remplir les conditions de l'article 18 alinéa 1 de la
@@ -568,8 +574,8 @@ L'inspecteur de l'arrondissement de l'étude principale procède à l'inspection
 6
 
 L'acte reçu en l'étude secondaire doit être inscrit dans les répertoires de
-l'étude principale et selon les modalités prévues par la loi sur le notariat et
-le présent règlement.
+l'étude principale et selon les modalités prévues par la loi sur le notariat et le
+présent règlement.
 7
 
 4 Comptabilité
@@ -580,7 +586,8 @@ que détient le notaire, ainsi que ses engagements d'ordre professionnel à
 l'égard de clients ou de tiers.
 1
 
-La comptabilité est conservée et tenue à jour à l'étude. Elle peut être tenue par système informatique.
+La comptabilité est conservée et tenue à jour à l'étude. Elle peut être tenue
+par système informatique.
 2
 
 Le notaire conservera, classés de manière appropriée et séparément, les
@@ -647,9 +654,8 @@ Art. 34
 Acte de vente lié portant sur un immeuble
 
 Le notaire consignera dans l'acte l'attestation des parties selon laquelle le
-contrat de vente de l'immeuble n'est pas lié à un contrat d'entreprise ou à
-un contrat de vente portant sur une construction future, conclu soit avec le
-vendeur, soit avec un tiers.
+contrat de vente de l'immeuble n'est pas lié à un contrat d'entreprise ou à un
+contrat de vente portant sur une construction future, conclu soit avec le vendeur, soit avec un tiers.
 1
 
 Dans les autres cas, il sera fait état dans l'acte des éléments subjectivement essentiels liés au contrat de vente de l'immeuble et à la valeur de ses
@@ -660,8 +666,7 @@ Art. 35
 
 Droit de préemption
 
-Il est du devoir du notaire d'aviser les ayants droit du cas de préemption
-légal ou conventionnel annoté, d'en recevoir avis d'exercice ou de renonciation.
+Il est du devoir du notaire d'aviser les ayants droit du cas de préemption légal ou conventionnel annoté, d'en recevoir avis d'exercice ou de renonciation.
 1
 
 Art. 36
@@ -692,15 +697,15 @@ Art. 38
 
 Pagination des actes
 
-Chaque minute est paginée et indique le nombre de pages qu'elle
-contient.
 1
+
+Chaque minute est paginée et indique le nombre de pages qu'elle contient.
 
 2
 
-12
-
 Il en va de même pour les copies des actes délivrés en brevet.
+
+12
 
 178.101
 7 Répertoires
@@ -720,8 +725,7 @@ Art. 40
 
 Périodicité
 
-Le répertoire des minutes et celui des actes en brevet font l'objet d'un
-classement chronologique annuel.
+Le répertoire des minutes et celui des actes en brevet font l'objet d'un classement chronologique annuel.
 1
 
 Le répertoire des actes pour cause de mort fait l'objet d'un classement
@@ -736,14 +740,14 @@ Les répertoires tenus en la forme électronique doivent pouvoir être rendus
 lisibles en tout temps.
 1
 
-Ils doivent être maintenus et sauvegardés de manière que leur existence
-et leur qualité soient préservées. La sécurité des données doit être assurée
+Ils doivent être maintenus et sauvegardés de manière que leur existence et
+leur qualité soient préservées. La sécurité des données doit être assurée
 conformément aux normes reconnues. Les procédés techniques utilisés
 doivent garantir l'intégrité des informations enregistrées.
 2
 
-Le contenu des répertoires électroniques doit également être conservé
-sur un support papier séparé.
+Le contenu des répertoires électroniques doit également être conservé sur
+un support papier séparé.
 3
 
 8 Conservation des actes
@@ -783,8 +787,8 @@ Archives
 
 Lors de la cessation des fonctions du notaire, le conservateur du registre
 foncier est responsable de l'archivage des répertoires, minutes, testaments
-olographes ou autres documents confiés, copies d'actes en brevet, ainsi
-que toutes les pièces justificatives mentionnées dans ces actes.
+olographes ou autres documents confiés, copies d'actes en brevet, ainsi que
+toutes les pièces justificatives mentionnées dans ces actes.
 1
 
 2
@@ -805,14 +809,13 @@ Art. 44
 
 Devoirs du notaire
 
-Le notaire annonce tout acte pour cause de mort qu'il reçoit ou qu'il détient d'une part à la centrale valaisanne des testaments et d'autre part, au
-registre central des testaments dans le respect des prescriptions légales
-sur la protection des données.
+Le notaire annonce tout acte pour cause de mort qu'il reçoit ou qu'il détient
+d'une part à la centrale valaisanne des testaments et d'autre part, au registre
+central des testaments dans le respect des prescriptions légales sur la protection des données.
 1
 
 Le notaire est tenu de contrôler de manière appropriée si les personnes
-dont il a instrumenté les dispositions pour cause de mort ou qui les lui ont
-remises en dépôt vivent encore.
+dont il a instrumenté les dispositions pour cause de mort ou qui les lui ont remises en dépôt vivent encore.
 2
 
 Dès qu'il a connaissance du décès du testateur ou d'une des parties à
@@ -827,14 +830,16 @@ Art. 45
 Centrale valaisanne des testaments
 a) Généralités
 
-Le service dont relève l'état civil communique immédiatement à la centrale valaisanne des testaments tout acte de décès établi par les officiers
-de l'Etat civil ou qui leur ont été communiqué.
+Le service dont relève l'état civil communique immédiatement à la centrale
+valaisanne des testaments tout acte de décès établi par les officiers de l'Etat
+civil ou qui leur ont été communiqué.
 1
 
 La centrale valaisanne des testaments avise le notaire et le juge de commune concernés de l'existence d'une disposition pour cause de mort.
 2
 
-Toute inscription ou avis émanant de la centrale valaisanne des testaments donne lieu à la perception d'un émolument de 20 francs.
+Toute inscription ou avis émanant de la centrale valaisanne des testaments
+donne lieu à la perception d'un émolument de 20 francs.
 3
 
 Le service cantonal du registre foncier est responsable de la centrale valaisanne des testaments. Il peut émettre des directives en la matière.
@@ -876,8 +881,8 @@ Art. 48
 
 d) Demande de renseignement
 
-Les juges de commune, les notaires et toute personne justifiant d'un intérêt légitime peuvent, en présentant un acte de décès, s'adresser à cette
-centrale pour savoir si un testament a été annoncé.
+Les juges de commune, les notaires et toute personne justifiant d'un intérêt
+légitime peuvent, en présentant un acte de décès, s'adresser à cette centrale pour savoir si un testament a été annoncé.
 1
 
 15
@@ -901,8 +906,9 @@ en vigueur du présent règlement demeurent soumises à l'ancien droit.
 3
 
 Dans l'année à compter de l'entrée en vigueur du présent règlement,
-toutes les autorisations d'ouvrir une étude secondaire délivrées sous l'ancien droit deviennent caduques, sauf décision contraire du département,
-rendue sur requête de l'intéressé.
+toutes les autorisations d'ouvrir une étude secondaire délivrées sous l'ancien
+droit deviennent caduques, sauf décision contraire du département, rendue
+sur requête de l'intéressé.
 4
 
 Art. 50
@@ -914,18 +920,18 @@ particulier le règlement d'exécution de la loi sur le notariat du 9 décembre
 1942.
 1
 
-Les articles 10 alinéa 3 et 12 du règlement concernant la loi sur la profes sion d'avocat du 20 février 2002 sont modifiés.
+Les articles 10 alinéa 3 et 12 du règlement concernant la loi sur la profession d'avocat du 20 février 2002 sont modifiés.
 2
 
-L'article 2 de l'ordonnance concernant la tenue du registre foncier cantonal du 17 avril 1920 est modifié.
+L'article 2 de l'ordonnance concernant la tenue du registre foncier cantonal
+du 17 avril 1920 est modifié.
 3
 
 Art. 51
 
 Entrée en vigueur
 
-Le présent règlement entre en vigueur à la même date que la loi sur le
-notariat.
+Le présent règlement entre en vigueur à la même date que la loi sur le notariat.
 1
 
 T1 Disposition transitoire de la modification du 16 octobre
@@ -936,6 +942,17 @@ candidats inscrits à la session d'examen du printemps 2020.
 1
 
 16
+
+178.101
+T2 Disposition transitoire de la modification du 1er décembre
+2021 *
+Art. T2-1 *
+Les notaires qui, au 1er janvier 2022, forment des stagiaires, peuvent en
+achever la formation même s’ils ne remplissent pas la condition prévue par
+l'article 2 alinéa 1bis relative à la durée de pratique.
+1
+
+17
 
 178.101
 
@@ -975,6 +992,17 @@ BO/Abl. 46/2005
 16.10.2019
 16.10.2019
 06.07.2020
+13.10.2021
+13.10.2021
+13.10.2021
+13.10.2021
+13.10.2021
+13.10.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 
 01.01.2008
 17.06.2011
@@ -993,6 +1021,17 @@ BO/Abl. 46/2005
 01.12.2019
 01.12.2019
 01.07.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Art. 20 al. 2
 Art. 1 al. 5
@@ -1011,6 +1050,17 @@ Art. 14 al. 4
 Titre T1
 Art. T1-1
 Art. 43 al. 4
+Art. 8 al. 3, a)
+Art. 8 al. 3, b)
+Art. 9 al. 1
+Art. 9 al. 1, a)
+Art. 9 al. 1, b)
+Art. 9 al. 1bis
+Art. 1 al. 2, b)
+Art. 2 al. 1bis
+Art. 21 al. 1
+Titre T2
+Art. T2-1
 
 première
 version
@@ -1031,6 +1081,19 @@ introduit
 introduit
 introduit
 abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+
+18
 
 BO/Abl. 50/2007
 BO/Abl. 24/2011
@@ -1049,8 +1112,17 @@ RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2019-088
 RO/AGS 2020-052
-
-17
+RO/AGS 2021-131
+RO/AGS 2021-131
+RO/AGS 2021-131
+RO/AGS 2021-131
+RO/AGS 2021-131
+RO/AGS 2021-131
+RO/AGS 2021-164
+RO/AGS 2021-164
+RO/AGS 2021-164
+RO/AGS 2021-164
+RO/AGS 2021-164
 
 178.101
 
@@ -1067,61 +1139,92 @@ Entrée en
 vigueur
 01.01.2006
 
+Art. 1 al. 2, b)
 Art. 1 al. 5
+Art. 2 al. 1bis
 Art. 7 al. 2
 Art. 8 al. 2
 Art. 8 al. 3
 Art. 8 al. 3
 Art. 8 al. 3, a)
+Art. 8 al. 3, a)
+Art. 8 al. 3, b)
 Art. 8 al. 3, b)
 Art. 9 al. 1
+Art. 9 al. 1
+Art. 9 al. 1, a)
+Art. 9 al. 1, b)
+Art. 9 al. 1bis
 Art. 9 al. 2
 Art. 14 al. 3
 Art. 14 al. 4
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 21 al. 1
+Art. 21 al. 1
 Art. 43 al. 4
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-1
 
+01.12.2021
 01.06.2011
+01.12.2021
 16.10.2019
 16.10.2019
 18.06.2014
 16.10.2019
 16.10.2019
+13.10.2021
 16.10.2019
+13.10.2021
 22.06.2016
+13.10.2021
+13.10.2021
+13.10.2021
+13.10.2021
 18.06.2014
 16.10.2019
 16.10.2019
 04.12.2013
 10.12.2007
 18.06.2014
+01.12.2021
 06.07.2020
 16.10.2019
 16.10.2019
+01.12.2021
+01.12.2021
 
+01.01.2022
 17.06.2011
+01.01.2022
 01.12.2019
 01.12.2019
 01.01.2015
 01.12.2019
 01.12.2019
+01.01.2022
 01.12.2019
+01.01.2022
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2015
 01.12.2019
 01.12.2019
 01.03.2014
 01.01.2008
 01.01.2015
+01.01.2022
 01.07.2020
 01.12.2019
 01.12.2019
-
-18
+01.01.2022
+01.01.2022
 
 Modification
 
@@ -1129,39 +1232,63 @@ Source publication
 
 première
 version
-introduit
-modifié
-modifié
-modifié
 modifié
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 modifié
 modifié
 introduit
 modifié
 abrogé
 modifié
+modifié
 abrogé
+introduit
+introduit
 introduit
 introduit
 
 BO/Abl. 46/2005
+RO/AGS 2021-164
 BO/Abl. 24/2011
+RO/AGS 2021-164
 RO/AGS 2019-088
 RO/AGS 2019-088
 BO/Abl. 26/2014
 RO/AGS 2019-088
 RO/AGS 2019-088
+RO/AGS 2021-131
 RO/AGS 2019-088
+RO/AGS 2021-131
 BO/Abl. 27/2016
+RO/AGS 2021-131
+RO/AGS 2021-131
+RO/AGS 2021-131
+RO/AGS 2021-131
 BO/Abl. 26/2014
 RO/AGS 2019-088
 RO/AGS 2019-088
 BO/Abl. 9/2014
 BO/Abl. 50/2007
 BO/Abl. 26/2014
+RO/AGS 2021-164
 RO/AGS 2020-052
 RO/AGS 2019-088
 RO/AGS 2019-088
+RO/AGS 2021-164
+RO/AGS 2021-164
+
+19
