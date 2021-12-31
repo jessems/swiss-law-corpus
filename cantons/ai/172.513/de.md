@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188837/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Gebührentarif
 (GebT)
-vom 17. September 2019 (Stand 1. Juli 2020)
+vom 17. September 2019 (Stand 1. Januar 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 12 und 26 der Gebührenverordnung vom 24. Juni 2019,
 beschliesst:
@@ -1100,14 +1100,34 @@ Bewilligung für die Abgabe von Arzneimitteln und Tierarzneimitteln im Detailhan
 150.-- bis
 1'000.--
 
+Die Gebühren für den Vollzug der Krankenversicherungsgesetzgebung betragen: *
+5
+
+1.
+2.
+
+Entscheid über Zulassung von Leistungserbringenden
+zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+200.-- bis 2'000.-Inspektionen
+200.-- bis 3'000.--
+
+17
+
+172.513
 Art. 28
 
+Kanton Appenzell Innerrhoden
 Arbeitsgesetzgebung
 
 Die Gebühren beim Vollzug des Arbeitsgesetzes (Art. 1 Vollzugsverordnung zum Arbeitsgesetz) betragen:
 1
 
 1.
+
+2.
+3.
+
+4.
 
 für Plangenehmigungen bei einem umbauten Raum (Volumen in Kubikmetern)
 1.1
@@ -1116,18 +1136,7 @@ bis 2000
 von 2001 bis 5000
 300.-- bis 500.-1.3
 von 5001 bis 7500
-500.-- bis 700.-17
-
-172.513
-
-2.
-3.
-
-4.
-
-Kanton Appenzell Innerrhoden
-
-1.4
+500.-- bis 700.-1.4
 von 7501 bis 10000
 600.-- bis 800.-1.5
 für jede weiteren 1000
@@ -1157,6 +1166,8 @@ Die Gebühren beim Vollzug der Gesetzgebung über die Landwirtschaft
 2.
 3.
 
+18
+
 Vollzug der Gesetzgebung über die Direktzahlungen (DZV)
 1.1
 Administration und Kontrolle
@@ -1173,25 +1184,23 @@ BGBB)
 Präsidialentscheide (Art. 3 Abs. 2 BGBB):
 60.-- bis 300.--
 
+Kanton Appenzell Innerrhoden
 Art. 30
 1
+
+172.513
+
+Alpgesetz
 
 Für den Vollzug der Alpgesetzgebung (Art. 13 Alpbüchlein):
 
 1.
 2.
 
-18
-
-Alpgesetz
-
 beträgt die Einschreibetaxe pro Stoss
 12.-- bis 50.-richtet sich der Hüttenzins nach dem Ertragswert und den Vorschriften der eidgenössischen Pachtzinsverordnung.
 
-Kanton Appenzell Innerrhoden
 Art. 31
-
-172.513
 
 Forstwirtschaft
 
@@ -1245,8 +1254,12 @@ nicht zur Prüfung antreten, auf Gesuch ganz oder teilweise rückerstattet
 werden.
 2
 
+19
+
+172.513
 Art. 33
 
+Kanton Appenzell Innerrhoden
 Fischerei
 
 Die Gebühren beim Vollzug der Gesetzgebung über die Fischerei betragen:
@@ -1256,20 +1269,14 @@ Die Gebühren beim Vollzug der Gesetzgebung über die Fischerei betragen:
 
 2.
 3.
+4.
 
 Patenttaxen, Bewilligungen und andere Verfügungen,
 sofern die Fischereivorschriften der Standeskommission (Art. 4 FischG,; Art. 25 FischV) keine Regelung enthalten
 60.-- bis 500.-Einsatz Fischfanggeräte
 nach Aufwand
 Kanzleigebühr zur Patenttaxe (Art. 26 FischV)
-5.-19
-
-172.513
-4.
-
-Kanton Appenzell Innerrhoden
-
-Prüfung zum Erwerb des Fähigkeitsausweises zur Ausübung der Fischerei
+5.-Prüfung zum Erwerb des Fähigkeitsausweises zur Ausübung der Fischerei
 20.-- bis 100.--
 
 Die Gebühren der Prüfung sind mit der Anmeldung bei der Landesbuchhaltung einzuzahlen. Sie kann Kandidatinnen oder Kandidaten, die nicht zur
@@ -1312,33 +1319,36 @@ von 10% der für sie gültigen Pauschale. Die Pauschale beträgt bei Wiegefähig
 1.
 2.
 3.
+20
+
+bis 20 kg
+20 kg bis 50 kg
+50 kg bis 100 kg
+
+15.-19.-25.--
+
+Kanton Appenzell Innerrhoden
 4.
 5.
 6.
 7.
 8.
 
-bis 20 kg
-20 kg bis 50 kg
-50 kg bis 100 kg
+172.513
+
 100 kg bis 200 kg
 200 kg bis 500 kg
 500 kg bis 1000 kg
 1000 kg bis 1500 kg
 1500 kg bis 2000 kg
 
-15.-19.-25.-35.-40.-51.-62.-78.--
+35.-40.-51.-62.-78.--
 
 Die übrigen amtlichen Auslagen im Eichwesen werden nach Aufwand erhoben. *
 3
 
-20
-
-Kanton Appenzell Innerrhoden
 Art. 36
 1
-
-172.513
 
 Inkrafttreten
 
@@ -1401,6 +1411,16 @@ geändert
 
 2020-18
 
+21.12.2021
+
+01.01.2022
+
+Art. 27 Abs. 5
+
+eingefügt
+
+2021-48
+
 22
 
 172.513
@@ -1427,6 +1447,16 @@ Erlass
 Erstfassung
 
 2019-23
+
+Art. 27 Abs. 5
+
+21.12.2021
+
+01.01.2022
+
+eingefügt
+
+2021-48
 
 Art. 35 Abs. 1
 
