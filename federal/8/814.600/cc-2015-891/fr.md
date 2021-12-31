@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la limitation et l’élimination des déchets
 
 (Ordonnance sur les déchets, OLED)
 
-du 4 décembre 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 4 décembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -919,7 +919,7 @@ Annexe 4
 
 ## 1 Utilisation de déchets comme matières premières ou agents de correction du cru
 
-- 1.1 Il est permis d’utiliser des déchets comme matières premières pour la fabrication de clinker de ciment si les valeurs limites suivantes (teneurs totales) ne sont pas dépassées et que le clinker obtenu satisfait aux exigences du ch. 1.4:
+- 1.1 Il est permis d’utiliser des déchets comme matières premières pour la fabrication de clinker de ciment si les valeurs limites suivantes (teneurs totales) ne sont pas dépassées et que le clinker obtenu satisfait aux exigences du ch. 1.6:
 
 | Substance | Valeur limite en mg/kg de matière sèche |
 |---|---|
@@ -942,7 +942,7 @@ Annexe 4
 | Hydrocarbures aromatiques monocycliques (BTEX)**** | 10 |
 | Benzène | 1 |
 | Hydrocarbures aromatiques polycycliques (HAP)***** | 250 |
-| Benzo[a]pyrène | 3 |
+| Benzo[a]pyrène | 10 |
 | Carbone organique total (COT) | 50 000 |
 | * ∑7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane, tétrachlorométhane, cis-1,2-dichloréthylène, 1,1,1-trichloréthane, trichloréthylène (Tri), perchloréthylène (Per) |  |
 | ** ∑6 congénères × 4,3 (UICPA n<sup>o</sup>): 28, 52, 101, 138, 153, 180 |  |

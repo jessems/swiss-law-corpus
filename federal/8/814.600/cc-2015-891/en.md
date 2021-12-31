@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinance of 4 December 2015 on the Avoidance and the Disposal of Waste (Waste Ordinance, ADWO)"
 short: "ADWO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Avoidance and the Disposal of Waste
 
 (Waste Ordinance, ADWO)
 
-of 4 December 2015 (Status as of 1 January 2021)
+of 4 December 2015 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -922,7 +922,7 @@ Annex 4
 
 ## 1 Using waste as a raw material and as a corrective substance to raw meal
 
-- 1.1 Waste may be used as a raw material in the production of cement clinker if the following limit values (total content) are not exceeded and the cement clinker produced satisfies the requirements of number 1.4:
+- 1.1 Waste may be used as a raw material in the production of cement clinker if the following limit values (total content) are not exceeded and the cement clinker produced satisfies the requirements of number 1.6:
 
 | Substance | limit in mg/kg of <br>dry matter |
 |---|---|
@@ -945,7 +945,7 @@ Annex 4
 | Monocyclic aromatic hydrocarbons (BTEX)**** | 10 |
 | Benzene | 1 |
 | Polycyclic aromatic hydrocarbons (PAH)***** | 250 |
-| Benzo[*a*]pyrene | 3 |
+| Benzo[*a*]pyrene | 10 |
 | Total organic carbon (TOC) | 50 000 |
 | * ∑7 CHCs: dichlormethane, trichlormethane, tetrachlormethane, *cis*-1,2-dichlorethylene, 1,1,1-trichlorethane, trichlorethylene (Tri), perchlorethylene (Per) |  |
 | ** ∑6 congeners × 4.3 (IUPAC No): 28, 52, 101, 138, 153, 180 |  |
@@ -1358,7 +1358,7 @@ The following enactments are amended as follows:
 [^35]: SR 916.171
 [^36]: SR 814.81
 [^37]: SR 510.620
-[^38]: [AS 1991 169 628, 1993 3022 No IV 4, 1996 905, 1998 2261 Art. 26, 2000 703 No II 15, 2004 3079 Art. 43 para. 2 No 2, 2005 2695 No II 11 4199 Annex 3 No II 6, 2007 2929 4477 No IV 32, 2008 2809 Annex 2 No 10 4771 Annex No II 1, 2009 6259 No II III, 2011 2699 Annex 8 No II 1]
+[^38]: [AS 1991 169, 628; 1993 3022 No IV 4; 1996 905; 1998 2261 Art. 26; 2000 703 No II 15; 2004 3079 Art. 43 para. 2 No 2; 2005 2695 No II 11, 4199 Annex 3 No II 6; 2007 2929, 4477 No IV 32; 2008 2809 Annex 2 No 10, 4771 Annex No II 1; 2009 6259 No II III; 2011 2699 Annex 8 No II 1]
 [^39]: Amended by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
 [^40]: Inserted by No I of the O of 21 Sept. 2018, in force since 1 Nov. 2018 (AS 2018 3515).
 [^41]: SR 814.318.142.1
