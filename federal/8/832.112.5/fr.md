@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordonnance du 3 juillet 2001 concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni (ORPMUE)"
 short: "ORPMUE"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-164-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-164-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
 832.112.5
 
-Ordonnance<br>concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège**[^1]**
+Ordonnance<br>concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège[^1]
 
 (ORPMUE)
 
-du 3 juillet 2001 (Etat le 1<sup>er</sup> janvier 2020)
+du 3 juillet 2001 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -67,15 +67,15 @@ Le revenu pris en compte comprend:
 
 ###### Art. 5[^11] Cours de conversion
 
-La fortune nette selon l’art. 3, al. 3, et le revenu pris en compte selon l’art. 4 sont convertis en francs suisses selon le cours de conversion de l’Administration fédérale des douanes valable au moment du dépôt de la demande.
+La fortune nette selon l’art. 3, al. 3, et le revenu pris en compte selon l’art. 4 sont convertis en francs suisses selon le cours de conversion de l’Office fédéral de la douane et de la sécurité des frontières[^12] valable au moment du dépôt de la demande.
 
 ###### Art. 6 Revenu déterminant
 
 <sup>1</sup> Pour la fixation du revenu déterminant, le revenu pris en compte visé à l’art. 4 est corrigé en fonction de la différence du pouvoir d’achat entre la Suisse et le pays de résidence du rentier sur la base du pouvoir d’achat dans le pays de résidence.
 
-<sup>2</sup> Le Département fédéral de l’intérieur (département) définit chaque année le facteur de correction pour chaque État membre de l’Union européenne ainsi que pour l’Islande et la Norvège, en se fondant sur les statistiques des organisations internationales.[^12]
+<sup>2</sup> Le Département fédéral de l’intérieur (département) définit chaque année le facteur de correction pour chaque État membre de l’Union européenne ainsi que pour l’Islande et la Norvège, en se fondant sur les statistiques des organisations internationales.[^13]
 
-###### Art. 7[^13] Primes moyennes
+###### Art. 7[^14] Primes moyennes
 
 Sont déterminantes pour le calcul du droit aux réductions de primes les primes moyennes de l’assurance obligatoire des soins fixées chaque année par le département qui s’appliquent aux rentiers et aux membres assurés de leur famille, par État membre de l’Union européenne ainsi que pour l’Islande et la Norvège.
 
@@ -85,7 +85,7 @@ Sont déterminantes pour le calcul du droit aux réductions de primes les primes
 
 <sup>2</sup> La formule pour la demande doit être commandée auprès de l’institution commune ou des représentations compétentes à l’étranger.
 
-###### Art. 9[^14] Début et renouvellement du droit
+###### Art. 9[^15] Début et renouvellement du droit
 
 <sup>1</sup> Les rentiers qui sollicitent des réductions de primes ne peuvent prétendre rétroactivement à ce droit que pour l’année en cours, et au plus pour trois mois. La date déterminante du dépôt de la demande est la date du timbre postal de la formule.
 
@@ -111,7 +111,7 @@ Sont déterminantes pour le calcul du droit aux réductions de primes les primes
 
 L’institution commune examine à nouveau durant l’année le droit aux réductions de primes si la situation familiale ou le pays de résidence du rentier a changé ou si la situation financière s’est modifiée de manière durable.
 
-###### Art. 13[^15] Extinction du droit aux réductions de primes
+###### Art. 13[^16] Extinction du droit aux réductions de primes
 
 Le droit aux réductions de primes prend fin le jour où les conditions régissant le droit aux réductions de primes ne sont plus remplies. L’institution commune calcule le montant de la réduction de primes jusqu’à ce jour et le communique à l’assureur et à la personne assurée.
 
@@ -119,39 +119,39 @@ Le droit aux réductions de primes prend fin le jour où les conditions régissa
 
 <sup>1</sup> L’institution commune verse aux assureurs le montant annuel des réductions de primes pour chaque rentier.
 
-<sup>2</sup> Les art. 106*b* à 106*e* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^16] s’appliquent par analogie au paiement des réductions des primes.[^17]
+<sup>2</sup> Les art. 106*b* à 106*e* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^17] s’appliquent par analogie au paiement des réductions des primes.[^18]
 
 <sup>3</sup> Les montants inférieurs à 50 francs par famille et par année civile ne sont pas versés.
 
-<sup>4</sup> …[^18]
+<sup>4</sup> …[^19]
 
-###### Art. 15[^19] Restitution
+###### Art. 15[^20] Restitution
 
 En cas d’extinction du droit aux réductions de primes, l’assureur demande à la personne assurée la différence de prime. Il rembourse à l’institution commune la réduction de primes que la personne assurée a reçue indûment.
 
 ###### Art. 16 Versement des subsides fédéraux
 
-<sup>1</sup> Sur requête de l’institution commune, les subsides fédéraux nécessaires pour la réduction des primes sont versés par l’OFSP[^20] dans le cadre des crédits alloués.
+<sup>1</sup> Sur requête de l’institution commune, les subsides fédéraux nécessaires pour la réduction des primes sont versés par l’OFSP[^21] dans le cadre des crédits alloués.
 
 <sup>2</sup> Les subsides fédéraux non utilisés durant l’année en cours doivent faire l’objet d’un décompte avec les subsides fédéraux de l’année suivante.
 
 ###### Art. 17 Décompte et contrôle de l’utilisation des subsides fédéraux
 
-<sup>1</sup> L’art. 5, al. 1 et 2, et l’art. 6 de l’ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^21] sont applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation de ces subsides.[^22]
+<sup>1</sup> L’art. 5, al. 1 et 2, et l’art. 6 de l’ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction de primes dans l’assurance-maladie[^22] sont applicables par analogie en ce qui concerne le décompte et le contrôle de l’utilisation de ces subsides.[^23]
 
-<sup>2</sup> Les données contenues dans la formule nécessaire pour le décompte doivent être différenciées selon les États membres de l’Union européenne, l’Islande et la Norvège, et selon les assureurs.[^23]
+<sup>2</sup> Les données contenues dans la formule nécessaire pour le décompte doivent être différenciées selon les États membres de l’Union européenne, l’Islande et la Norvège, et selon les assureurs.[^24]
 
 ###### Art. 18 Exécution
 
 Le département peut édicter des prescriptions plus détaillées pour l’exécution de la présente ordonnance.
 
-###### Art. 19[^24]
+###### Art. 19[^25]
 
 ###### Art. 20 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2002.
 
-# Disposition finale de la modification du 9 novembre 2005[^25]
+# Disposition finale de la modification du 9 novembre 2005[^26]
 
 Annexe
 
@@ -163,9 +163,9 @@ v = u * r(a) / r(p)
 
 - v = pourcentage de la prestation en capital
 - a = âge de l’assuré au moment de la perception de la prestation en capital
-- p = âge ordinaire du droit à la rente vieillesse selon l’art. 21 de la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^26]
-- u = taux de conversion minimal selon l’art. 14, al. 2, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^27]
-- r = rente annuelle selon l’âge de la retraite d’après le «Tableau pour convertir en rentes viagères les prestations en capital» de février 2006 de l’Administration fédérale des contributions[^28]
+- p = âge ordinaire du droit à la rente vieillesse selon l’art. 21 de la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^27]
+- u = taux de conversion minimal selon l’art. 14, al. 2, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^28]
+- r = rente annuelle selon l’âge de la retraite d’après le «Tableau pour convertir en rentes viagères les prestations en capital» de février 2006 de l’Administration fédérale des contributions[^29]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
 [^2]: RS 832.10
@@ -178,20 +178,21 @@ v = u * r(a) / r(p)
 [^9]: RS 831.40
 [^10]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
+[^12]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
-[^16]: RS 832.102
-[^17]: Nouvelle teneur selon le ch. II 2 de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3527).
-[^18]: Abrogé par le ch. II 2 de l’O du 22 juin 2011, avec effet au 1er janv. 2012 (RO 2011 3527).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
-[^20]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^21]: RS 832.112.4
-[^22]: Nouvelle teneur selon l’art. 9 al. 2 de l’O du 7 nov. 2007 sur les subsides fédéraux destinés à la réduction des primes dans l’assurance-maladie, en vigueur depuis le 1er janv. 2008 (RO 2007 6071).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
-[^24]: Abrogé par le ch. IV 53 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^25]: RO 2005 6645. Abrogée par le ch. I de l’O du 20 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3901).
-[^26]: RS 831.10
-[^27]: RS 831.40
-[^28]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^17]: RS 832.102
+[^18]: Nouvelle teneur selon le ch. II 2 de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3527).
+[^19]: Abrogé par le ch. II 2 de l’O du 22 juin 2011, avec effet au 1er janv. 2012 (RO 2011 3527).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3901).
+[^21]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^22]: RS 832.112.4
+[^23]: Nouvelle teneur selon l’art. 9 al. 2 de l’O du 7 nov. 2007 sur les subsides fédéraux destinés à la réduction des primes dans l’assurance-maladie, en vigueur depuis le 1er janv. 2008 (RO 2007 6071).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1641).
+[^25]: Abrogé par le ch. IV 53 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^26]: RO 2005 6645. Abrogée par le ch. I de l’O du 20 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 3901).
+[^27]: RS 831.10
+[^28]: RS 831.40
+[^29]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
