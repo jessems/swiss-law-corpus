@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/228"
 title: "Verordnung des EDI vom 20. März 2008 über die technischen und grafischen Anforderungen an die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK-EDI)"
 short: "VVK-EDI"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/228/20080401/de/xml/fedlex-data-admin-ch-eli-cc-2008-228-20080401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/228/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-228-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 832.105.1
 
-Verordnung des EDI<br>über die technischen und grafischen Anforderungen <br>an die Versichertenkarte für die obligatorische<br>Krankenpflegeversicherung
+Verordnung des EDI<br>über die technischen und grafischen Anforderungen an die Versichertenkarte für die obligatorische Krankenpflegeversicherung
 
 (VVK-EDI)
 
-vom 20. März 2008 (Stand am 1. April 2008)
+vom 20. März 2008 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement des Innern,
 
@@ -106,7 +106,7 @@ Die Daten müssen auf der Karte in der im Standard eCH-0064 «Spezifikationen f�
 |---|---|---|
 |  | Abweichung von <br>ISO 21549-5:2006: | Das Element ist obligatorisch. |
 
-| 2.1.3 | Versichertennummer der AHV (83, cardholderIdentifier) |  |
+| 2.1.3 | AHV-Nummer (83, cardholderIdentifier) |  |
 |---|---|---|
 |  | Ergänzung zu ISO 21549-5:2006: | Die Länge des Elements beträgt 13 Zeichen und enthält keine Trennzeichen. |
 |  | Abweichung von <br>ISO 21549-5:2006: | Das Element ist obligatorisch. |
@@ -201,7 +201,6 @@ Die Daten müssen auf der Karte in der im Standard eCH-0064:2008 definierten Dat
 | AG | Aargau |
 | AI | Appenzell Innerrhoden |
 | AR | Appenzell Ausserhoden |
-| ID | Wohnkanton KVG-Deckung |
 | BE | Bern |
 | BL | Basel-Landschaft |
 | BS | Basel-Stadt |
@@ -785,7 +784,6 @@ Tabelle der erlaubten Codes:
 | 07 | Tranquilizer |
 | 08 | Beta-Blocker |
 | 09 | ACE-Hemmer |
-| ID | Medikation |
 | 10 | Diuretika |
 | 11 | Calcium-Antagonist |
 | 12 | Nitropräparat |
@@ -1235,7 +1233,7 @@ Schriftart und Positionierung der grafischen Elemente
 | 10 | Geburtsdatum Geschlecht | Verdana 8 Pt. Normal | 3.0 | 5.6 | Links |
 | 11<br> 11’’ | Titel Geburtsdatum, <br>Geschlecht 1. Zeile Titel Geburtsdatum, <br>Geschlecht 2. Zeile | Verdana 4 Pt. Normal<br> Verdana 4 Pt. Normal | 3.0<br> 3.0 | 4.0<br> 2.4 | Links<br> Links |
 | 12 | BAG-Nummer | Verdana 8 Pt. Normal | 44.5 | 11.0 | Links |
-| 13 13’’ | Titel BAG-Nummer <br>1. Zeile Titel BAG-Nummer <br>2. Zeile | Verdana 4 Pt. Normal Verdana 4 Pt. Normal | 44.5 44.5 | 9.4 7.8 | Links Links |
+| 13<br> 13’’ | Titel BAG-Nummer <br>1. Zeile Titel BAG-Nummer <br>2. Zeile | Verdana 4 Pt. Normal Verdana 4 Pt. Normal | 44.5 44.5 | 9.4 7.8 | Links Links |
 | 14 | AHV-Nummer | Verdana 8 Pt. Normal | 82.6 | 11.0 | Rechts |
 | 15 | Titel AHV-Nummer | Verdana 4 Pt. Normal | 82.6 | 9.4 | Rechts |
 | 16 | Ablaufdatum | Verdana 8 Pt. Normal | 82.6 | 5.6 | Rechts |
@@ -1255,12 +1253,12 @@ Spezifikationen der grafischen Elemente und Daten nach Artikel 3 VVK
 | 06 | Name, Vorname | Name (Teil 1) und Vorname (Rufname) (Teil 2); Teil 2 evtl. abgekürzt.<br>Zwischen den Teilen 1 und 2 sind ein Komma und ein Leerschlag zu setzen; Gross- und Kleinschreibung Bsp:**Muster, Erich** | Char | 50 (inkl. Komma und Leerschlag zwischen <br>Teil 1 und 2) | p |
 | 07 | Titel Name, Vorname | **Name, Vorname/Nom, prénom/Cognome, nome/Num, prenum** | Char | 48 | p |
 | 08 | Kennnummer der <br>Versichertenkarte<br>(Karten-Nummer) | Individuelle fortlaufende Nummer, mit der der Versicherer jede Karte versieht, um die einzelnen Karten zu identifizieren. Die ersten 10 Zeichen bezeichnen den Versicherer gemäss der Europäischen Norm 1867 «Maschinenlesbare Karten – Anwendungen im Gesundheitswesen – Benummerungssystem und Registrierungsverfahren für Kartenausgeberschlüssel» in der Fassung des Jahres 1997 (EN 1867:1997). Die letzten 10 Stellen ergeben die einmalige Seriennummer. Falls auf der Rückseite der Versichertenkarte (VK) die Daten der europäischen<br>Krankenversicherungskarte (EU-KVK) aufgedruckt sind, muss die Kennnummer der VK identisch sein mit der Kennnummer der EU-KVK. | Char | 20 | p |
-| 09 | Titel Karten-Nummer | **Karten-Nr./No carte/N. ca****r****ta/Nr. da la carta** | Char | 35 | p |
+| 09 | Titel Karten-Nummer | Karten-Nr./No carte/N. carta/Nr. da la carta | Char | 35 | p |
 | 10 | Geburtsdatum<br> Geschlecht | Geburtsdatum<br>Bsp: **13.12.1996** Geschlecht<br>**M** = männlich<br>**F** = weiblich | Datum<br> Char | 10<br>TT.MM.JJJJ 1<br>**M**<br>**F** | p |
-| 11 | Titel Geburtsdatum, Geschlecht | **Geburtsdatum, Geschlecht/Date de naissa****n****ce, sexe** **Data die nascita, sesso/Data da naschientscha, schlatta****i****na** | Char | 48 58 | p |
+| 11 | Titel Geburtsdatum, Geschlecht | **Geburtsdatum, Geschlecht/Date de naissance, sexe** Data die nascita, sesso/Data da naschientscha, schlattaina | Char | 48 58 | p |
 | 12 | BAG-Nummer | BAG-Nummer des Versicherers: Bsp: **12345** | Char | 5 | p |
 | 13 | Titel BAG-Nummer | **BAG-Nr./No OFSP** N. UFSP/Nr. UFSP | Char | 14 15 | p |
-| 14 | AHV-Nummer | Neue 13-stellige Versichertennummer der AHV mit Trennpunkten nach der 3., 7. <br>und 11. Stelle: Bsp: **756.3047.5009.62** | Char | 16 inkl. 3 Punkte | p |
+| 14 | AHV-Nummer | Neue 13-stellige AHV-Nummer mit Trennpunkten nach der 3., 7. <br>und 11. Stelle: Bsp: **756.3047.5009.62** | Char | 16 inkl. 3 Punkte | p |
 | 15 | Titel AHV-Nummer | **AHV-Nr./No AVS/N. AVS/Nr. AVS** | Char | 28 | p |
 | 16 | Ablaufdatum | Werden die Daten der EU-KVK auf der Rückseite der schweizerischen Versichertenkarte aufgedruckt, so muss das Ablaufdatum der beiden Karten identisch sein. | Datum | 10<br>TT.MM.JJJJ | p |
 | 17 | Titel Ablaufdatum | **Ablaufdatum/Date d’expiration** **Data di scadenza/Data da scadenza** | Char | 28 35 | p |

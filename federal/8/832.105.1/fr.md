@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/228"
 title: "Ordonnance du DFI du 20 mars 2008 concernant les exigences techniques et graphiques relatives à la carte d'assuré pour l'assurance obligatoire des soins (OCA-DFI)"
 short: "OCA-DFI"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/228/20080401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-228-20080401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/228/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-228-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>concernant les exigences techniques et graphiques relative
 
 (OCA-DFI)
 
-du 20 mars 2008 (Etat le 1<sup>er</sup> avril 2008)
+du 20 mars 2008 (État le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral de l’intérieur,
 
@@ -106,7 +106,7 @@ Les données doivent être enregistrées sur la carte dans le fichier EF.ID déf
 |---|---|---|
 |  | Différence par rapport à la norme ISO 21549-5:2006: | cet élément est obligatoire. |
 
-| 2.1.3 | N<sup>o</sup> d’assuré AVS (83, cardholderIdentifier) |  |
+| 2.1.3 | N<sup>o</sup> AVS (83, cardholderIdentifier) |  |
 |---|---|---|
 |  | Complément à la norme ISO 21549-5:2006: | la longueur de cet élément est de 13 caractères et ne comprend pas d’éléments de séparation. |
 |  | Différence par rapport à la norme ISO 21549-5:2006: | cet élément est obligatoire. |
@@ -1231,12 +1231,12 @@ Police et emplacement des éléments graphiques
 | 03’’’’ | rm | Verdana 6, gras | 19.0 | 44.0 | à gauche |
 | 06 | Nom, Prénom | Verdana 8 Pt. Fett | 3.0 | 16.4 | à gauche |
 | 07 | Titre: Nom, Prénom | Verdana 4, normal | 3.0 | 14.8 | à gauche |
-| 08 | No d’identification de la carte d’assuré (CA) | Verdana 8, normal | 3.0 | 11.0 | à gauche |
+| 08 | N<sup>o</sup> d’identification de la carte d’assuré (CA) | Verdana 8, normal | 3.0 | 11.0 | à gauche |
 | 09 | No d’identification de la CA | Verdana 4, normal | 3.0 | 9.4 | à gauche |
 | 10 | Date de naissance Sexe | Verdana 8, normal | 3.0 | 5.6 | à gauche |
 | 11 | Titre: Date de naissance, sexe (1<sup>re</sup> ligne) | Verdana 4, normal | 3.0 | 4.0 | à gauche |
 | 11’’ | Titre: Date de naissance, sexe (2<sup>e</sup> ligne) | Verdana 4, normal | 3.0 | 2.4 | à gauche |
-| 12 | No OFSP | Verdana 8, normal | 44.5 | 11.0 | à gauche |
+| 12 | N<sup>o</sup> OFSP | Verdana 8, normal | 44.5 | 11.0 | à gauche |
 | 13 | Titre: N<sup>o</sup> OFSP<br>(1<sup>re</sup> ligne) | Verdana 4, normal | 44.5 | 9.4 | à gauche |
 | 13’’ | Titre: N<sup>o</sup>OFSP<br>(2<sup>e</sup> ligne) | Verdana 4, normal | 44.5 | 7.8 | à gauche |
 | 14 | No AVS | Verdana 8, normal | 82.6 | 11.0 | à droite |
@@ -1244,8 +1244,6 @@ Police et emplacement des éléments graphiques
 | 16 | Date d’expiration | Verdana 8, normal | 82.6 | 5.6 | à droite |
 | 17 | Titre: Date d’expiration (1<sup>re</sup> ligne) | Verdana 4, normal | 82.6 | 4.0 | à droite |
 | 17’’ | Titre: Date d’expiration (2<sup>e</sup> ligne) | Verdana 4, normal | 82.6 | 2.4 | à droite |
-
-Tableau 2
 
 Spécifications des éléments graphiques et des données au sens de l’art. 3 OCA
 
@@ -1271,7 +1269,7 @@ Spécifications des éléments graphiques et des données au sens de l’art. 3 
 | 12 | N<sup>o</sup> OFSP | N<sup>o</sup> OFSP de l’assureur: ex. **12345** | Char | 5 | pers |
 | 13 | Titre: N<sup>o</sup> OFSP | BAG-Nr./N<sup>o</sup> OFSP | Char | 14 | pers |
 |  |  | N. UFSP/Nr. UFSP |  | 15 |  |
-| 14 | N<sup>o</sup> AVS de l’assuré | Nouveau n<sup>o</sup> d’assuré AVS à 13 chiffres avec points de séparation après les 3<sup>e</sup>, 7<sup>e</sup> et 11<sup>e</sup> chiffres: ex: **756.3047.5009.62** | Char | 16 y compris 3 points | pers |
+| 14 | N<sup>o</sup> AVS de l’assuré | Nouveau n<sup>o</sup> AVS à 13 chiffres avec points de séparation après les 3<sup>e</sup>, 7<sup>e</sup> et 11<sup>e</sup> chiffres: ex: **756.3047.5009.62** | Char | 16 y compris 3 points | pers |
 | 15 | Titre: N<sup>o</sup> AVS | AHV-Nr./N<sup>o</sup> AVS/N. AVS/Nr. AVS | Char | 28 | pers |
 | 16 | Date d’expiration de la carte | Si les données de la CEAM sont imprimées au dos de la CA, la date d’expiration de la CA doit être identique à celle de la CEAM. | Date | 10<br>**TT.MM.JJJJ** | pers |
 | 17 | Titre: Date d’expiration | Ablaufdatum/Date d’expiration | Char | 28 | pers |

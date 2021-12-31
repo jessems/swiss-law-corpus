@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/228"
 title: "Ordinanza del DFI del 20 marzo 2008 concernente i requisiti tecnici e grafici della tessera d'assicurato per l'assicurazione obbligatoria delle cure medico-sanitarie (OTeA-DFI)"
 short: "OTeA-DFI"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/228/20080401/it/xml/fedlex-data-admin-ch-eli-cc-2008-228-20080401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/228/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-228-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 832.105.1
 
-Ordinanza del DFI<br>concernente i requisiti tecnici e grafici <br>della tessera d’assicurato per l’assicurazione obbligatoria delle cure medico-sanitarie
+Ordinanza del DFI<br>concernente i requisiti tecnici e grafici della tessera d’assicurato per l’assicurazione obbligatoria delle cure medico-sanitarie
 
 (OTeA-DFI)
 
-del 20 marzo 2008 (Stato 1° aprile 2008)
+del 20 marzo 2008 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’interno,
 
@@ -106,7 +106,7 @@ I dati devono essere memorizzati sulla tessera nel file EF.ID definito nella nor
 |---|---|---|
 |  | Deroga alla norma ISO 21549-5:2006: | L’elemento è obbligatorio. |
 
-| 2.1.3 | Numero d’assicurato AVS (83, cardholderIdentifier) |  |
+| 2.1.3 | Numero AVS (83, cardholderIdentifier) |  |
 |---|---|---|
 |  | Complemento alla norma ISO 21549-5:2006: | L’elemento comprende 13 segni e non contiene segni di separazione. |
 |  | Deroga alla norma ISO 21549-5:2006: | L’elemento è obbligatorio. |
@@ -884,9 +884,7 @@ Tabella dei codici ammessi:
 |---|---|---|---|
 | Tag: 59 | Lunghezza: 8 | Valore: vaccineLot<br>Number | Tipo di dato: AN |
 | Testo libero: numero di lotto del vaccino |  |  |  |
-
 | 2.5.6 | Data della vaccinazione (facoltativo) |  |  |
-|---|---|---|---|
 | Tag: 60 | Lunghezza: 10 | Valore: vaccination<br>Date | Tipo di dato: AN |
 | Data nel formato (AAAA-MM-GG) |  |  |  |
 
@@ -1012,9 +1010,7 @@ Le indicazioni sulla disponibilità di dossier medici o farmaceutici comprendono
 |---|---|---|---|
 | Tag: 70 | Lunghezza: 0–100 | Valore: medical<br>DossierFreetext | Tipo di dato: AN |
 | Testo libero: osservazione sul dossier medico o farmaceutico (p. es. osservazioni sul contenuto, segnalazione di dossier elettronici) |  |  |  |
-
 | 2.7.1.3 | Numero EAN dell’autore dell’iscrizione (obbligatorio) |  |  |
-|---|---|---|---|
 | Tag: 80 | Lunghezza: 13 | Valore: healthCare ProviderEanNumber | Tipo di dato: AN |
 | Numero d’identificazione composto da 13 cifre |  |  |  |
 
@@ -1140,9 +1136,7 @@ Il servizio online deve rendere note le informazioni attuali al momento della ri
 |---|---|
 | Formato: date, AAAA-MM-GG, Lunghezza 10 |  |
 | La data indica quando è stata effettuata la ricerca da parte del fornitore di prestazioni. |  |
-
 | 2.3 | Numero della ricerca (queryNumber) |
-|---|---|
 | Formato: token, Lunghezza 20 |  |
 | Questo elemento contiene il numero attribuito alla ricerca allo scopo di confermarla. |  |
 
@@ -1233,8 +1227,6 @@ Tipo di carattere e posizionamento degli elementi grafici
 | 16 | Data di scadenza | Verdana 8 pt. normale | 82.6 | 5.6 | Destra |
 | 17<br> 17’’ | Didascalia della data di scadenza riga 1 Didascalia della data di scadenza riga 2 | Verdana 4 pt. normale<br> Verdana 4 pt. normale | 82.6<br> 82.6 | 4.0<br> 2.4 | Destra <br> Destra |
 
-Tabella 2
-
 Specifiche degli elementi grafici e dei dati di cui all’articolo 3 OTeA
 
 | Numero elemento | Denominazione | Descrizione<br>Esempi | Tipo <br>di dato | Lunghezza, <br>formato | v: prestampato<br>p: personalizzato |
@@ -1249,13 +1241,13 @@ Specifiche degli elementi grafici e dei dati di cui all’articolo 3 OTeA
 | 08 | Numero d’identificazione della tessera d’assicurato | Numero individuale progressivo che l’assicuratore riporta su ogni carta per identificare le singole carte. Le prime dieci cifre indicano l’assicuratore conformemente alla norma europea EN 1867 «Tessere a lettura automatizzata – Applicazioni nel sistema sanitario- Sistema di numerazione e procedura di registrazione per identificatori dell’autorità» nella versione del 1997 (EN 1867:1997). Le ultime dieci cifre indicano il numero di serie unico. Se sul retro della tessera d’assicurato (TA) sono stampati i dati della tessera europea d’assicurazione malattia (TEAM), il numero d’identificazione delle due tessere deve essere identico. | Char | 20 | p |
 | 09 | Didascalia numero d’identificazione | Karten-Nr./N<sup>o</sup> carte/N. carta/Nr. da la carta | Char | 35 | p |
 | 10 | Data di nascita<br> Sesso | Data di nascita<br>Es.: **13.12.1996** Sesso<br>**M** = maschile<br>**F** = femminile | Data<br> Char | 10<br>**GG.MM.AAAA** 1<br>**M**<br>**F** | p |
-| 11 | Didascalia data <br>di nascita, sesso | Geburtsdatum, Geschlecht/Date de naissance, sexe **Data di nascita, sesso/Data da naschientscha, schlatta****i****na** | Char | 48 58 | p |
+| 11 | Didascalia data <br>di nascita, sesso | Geburtsdatum, Geschlecht/Date de naissance, sexe Data di nascita, sesso/Data da naschientscha, schlattaina | Char | 48 58 | p |
 | 12 | Numero UFSP | Numero UFSP dell’assicuratore; es.: **12345** | Char | 5 | p |
 | 13 | Didascalia n. UFSP | BAG-Nr./N<sup>o</sup> OFSP N. UFSP/Nr. UFSP | Char | 14 15 | p |
-| 14 | Numero AVS | Nuovo numero d’assicurato AVS a 13 cifre con un punto di separazione <br>dopo la 3<sup>a</sup>, la 7<sup>a</sup> e l’11<sup>a</sup> cifra: es. **756.3047.5009.62** | Char | 16 incl. 3 punti | p |
+| 14 | Numero AVS | Nuovo numero AVS a 13 cifre con un punto di separazione <br>dopo la 3<sup>a</sup>, la 7<sup>a</sup> e l’11<sup>a</sup> cifra: es. **756.3047.5009.62** | Char | 16 incl. 3 punti | p |
 | 15 | Didascalia n. AVS | AHV-Nr./N<sup>o</sup> AVS/N. AVS/Nr. AVS | Char | 28 | p |
-| 16 | Scadenza della tessera | Se sul retro della TA sono stampati i dati della TEAM, la data di scadenza <br>delle due tessere deve essere identica. | Dat | 10<br>**GG.MM.AAAA** | p |
-| 17 | Didascalia della data <br>di scadenza | Ablaufdatum/Date d’expiration **Data di scadenza/Data da scadenza** | Char | 28 35 | p |
+| 16 | Scadenza della tessera | Se sul retro della TA sono stampati i dati della TEAM, la data di scadenza <br>delle due tessere deve essere identica. | Dat | 10<br>GG.MM.AAAA | p |
+| 17 | Didascalia della data <br>di scadenza | Ablaufdatum/Date d’expiration Data di scadenza/Data da scadenza | Char | 28 35 | p |
 
 [^1]: RS 832.105
 [^2]: Lo standard eCH-0064 del 4 feb. 2008 «Specifiche per il sistema della tessera d’assicurato» può essere ordinato presso l’Associazione eCH, Mainaustrasse 30, 8008 Zurigo, oppure presso l’Ufficio federale della sanità pubblica, Divisione assicurazione malattia e infortunio, 3003 Berna, o può essere consultato all’indirizzo www.ech.ch (in lingua tedesca o francese).
