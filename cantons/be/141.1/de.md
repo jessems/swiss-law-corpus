@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210623/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.12.2021)
+vom 05.06.2012 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -2443,8 +2443,7 @@ BSG 641.1
 BSG 631.1
 
 141.1
-5
-Clavaleyres,
+5* …
 6
 Deisswil bei Münchenbuchsee,
 7
@@ -3047,23 +3046,29 @@ geändert
 Beschluss
 08.03.2021
 07.04.2021
+20.10.2021
 
 141.1
 Inkrafttreten
 01.12.2021
 01.07.2021
+01.01.2022
 
 Element
 Art. 156 Abs. 4
 Art. 58 Abs. 2, c
+Art. A1-1 Abs. 1,
+5
 
 Änderung
 geändert
 geändert
+aufgehoben
 
 BAG-Fundstelle
 21-094
 21-033
+21-088
 
 141.1
 
@@ -3315,6 +3320,8 @@ Art. 156 Abs. 4
 Titel T1
 Art. T1-1
 Art. A1-1 Abs. 1,
+5
+Art. A1-1 Abs. 1,
 11
 Art. A1-1 Abs. 1,
 25
@@ -3336,8 +3343,6 @@ Art. A2-1 Abs. 1,
 30
 Art. A2-1 Abs. 1,
 39
-Art. A2-1 Abs. 1,
-41
 
 141.1
 Beschluss
@@ -3363,7 +3368,7 @@ Beschluss
 08.03.2021
 19.11.2018
 19.11.2018
-28.11.2018
+20.10.2021
 
 Inkrafttreten
 01.07.2019
@@ -3388,7 +3393,7 @@ Inkrafttreten
 01.12.2021
 01.07.2019
 01.07.2019
-01.01.2019
+01.01.2022
 
 Änderung
 Titel geändert
@@ -3438,6 +3443,14 @@ BAG-Fundstelle
 21-094
 19-035
 19-035
+21-088
+
+28.11.2018
+
+01.01.2019
+
+aufgehoben
+
 18-100
 
 05.06.2012
@@ -3520,28 +3533,30 @@ aufgehoben
 
 20-140
 
-22.11.2017
-
-01.01.2018
-
-aufgehoben
-
-17-062
-
 141.1
 Element
+Art. A2-1 Abs. 1,
+41
 Art. A2-1 Abs. 1,
 43
 
 56
 Beschluss
-16.11.2016
+22.11.2017
 
 Inkrafttreten
-01.01.2017
+01.01.2018
 
 Änderung
 aufgehoben
 
 BAG-Fundstelle
+17-062
+
+16.11.2016
+
+01.01.2017
+
+aufgehoben
+
 16-081
