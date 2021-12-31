@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/209615/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Ordonnance concernant la chasse (OCha)
-du 06.06.2016 (version entrée en vigueur le 01.07.2021)
+du 06.06.2016 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages ainsi que son ordonnance du 29 février 1988 (ordonnance fédérale sur la chasse);
@@ -1639,79 +1639,18 @@ Constituent des contraventions, au sens de l'article 54 al. 1 let. b et al. 3
 LCha, les infractions aux dispositions suivantes de la présente ordonnance:
 articles 22 à 25, 27 à 29, 32 à 34, 36, 37, 41, 42, 45 à 47, 64 al. 5, 65 al. 3, 70
 et 75 à 79 (à l'exception de l'art. 76 al. 5).
+2
+Les infractions à la présente ordonnance que la législation cantonale sur les
+amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
 Art. 86
+1
+…
+
 Amendes d'ordre
-1
-Les infractions aux dispositions des articles 26, 31, 33 à 35, 38 à 40, 43 et
-70 à 74 sont passibles d'une amende d'ordre au sens de l'article 54a LCha.
+
 Art. 87
-Montant forfaitaire des amendes d'ordre
-1
-Le montant forfaitaire des amendes d'ordre est le suivant:
-No
 
-Infractions
-
-Montant forfaitaire
-
-FR 201 Distances de tirs (art. 29 al. 2 LCha / art. 39 OCha)
-
-Fr. 250
-
-FR 202 Essai d'armes (art. 10 al. 1 LCha / art. 40 OCha)
-
-Fr. 300
-
-FR 203 Moyens de transport (art. 24 LCha / art. 26 OCha)
-
-Fr. 150
-
-FR 204 Modes et moyens de chasse interdits (art. 24 LCha /
-art. 31 OCha)
-
-Fr. 300
-
-FR 205 Cartouches et tirs (art. 24 et 29 LCha / art. 35 OCha)
-
-Fr. 250
-
-FR 206 Sécurité (art. 24 et 29 LCha / art. 38 OCha)
-
-Fr. 300
-
-FR 207 Utilisation et interdiction d'utiliser des chiens (art. 27
-LCha / art. 43 OCha)
-
-Fr. 100
-
-FR 208 Recherche des animaux blessés (art. 29 LCha / art. 70
-OCha)
-
-Fr. 200
-
-FR 209 Animaux abattus, viscères, mutilation (art. 29 LCha /
-art. 71 OCha)
-
-Fr. 200
-
-FR 210 Marques de contrôle (art. 30 LCha / art. 72 OCha)
-
-Fr. 100
-
-FR 211 Formules de contrôle (art. 30 LCha / art. 73 OCha)
-
-Fr. 50
-
-FR 212 Carnet de contrôle et de statistique (art. 30 LCha / art.
-74 OCha)
-
-Fr. 100
-
-34
-
-922.11
-
-Chasse – O
+…
 
 Art. 88
 Dommages-intérêts
@@ -1737,6 +1676,13 @@ d) l'ordonnance du 22 mai 2012 sur l'exercice de la chasse de 2012 à 2015
 (RSF 922.15);
 e) l'ordonnance du 5 juillet 2011 concernant la régulation du cheptel des
 bouquetins en 2011 (RSF 922.171).
+
+34
+
+922.11
+
+Chasse – O
+
 Art. 90
 Modifications – Sécurité alimentaire
 1
@@ -2339,6 +2285,9 @@ Elément touché
 26.05.2021
 26.05.2021
 25.06.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 Art. 67 al. 2, c)
 Art. 67 al. 2, d)
@@ -2375,6 +2324,9 @@ Art. 82 al. 1
 Art. 84 al. 1
 Art. 85 al. 1
 Art. 57 al. 2
+Art. 85 al. 2
+Art. 86 al. 1
+Art. 87
 
 Type de
 modification
@@ -2413,6 +2365,9 @@ modifié
 modifié
 modifié
 modifié
+introduit
+abrogé
+abrogé
 
 Entrée en
 vigueur
@@ -2451,6 +2406,9 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -2461,9 +2419,6 @@ vigueur
 01.04.2019
 01.04.2019
 01.07.2021
-01.07.2021
-01.07.2021
-01.09.2020
 
 Source (ROF depuis 2002)
 
@@ -2502,6 +2457,9 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_076
+2021_148
+2021_148
+2021_148
 
 Tableau des modifications – Par article
 Elément touché
@@ -2510,9 +2468,6 @@ Art. 2 al. 1
 Art. 3
 Art. 3 al. 1
 Art. 10 al. 7
-Art. 12 al. 2
-Art. 12 al. 9
-Art. 13 al. 2, j)
 
 Type de
 modification
@@ -2521,9 +2476,6 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-introduit
 
 Adoption
 06.06.2016
@@ -2531,9 +2483,6 @@ Adoption
 02.04.2019
 02.04.2019
 26.05.2021
-26.05.2021
-26.05.2021
-17.08.2020
 
 38
 
@@ -2542,14 +2491,14 @@ Adoption
 2019_023
 2019_023
 2021_059
-2021_059
-2021_059
-2020_092
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 12 al. 2
+Art. 12 al. 9
+Art. 13 al. 2, j)
 Art. 13 al. 3
 Section 3.6
 Section 3.6
@@ -2598,12 +2547,12 @@ Art. 33
 Art. 34 al. 2
 Art. 35 al. 3
 Art. 35 al. 4
-Art. 36 al. 4
-Art. 39 al. 1, b)
-Art. 39 al. 1, c)
 
 Type de
 modification
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -2650,13 +2599,13 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 
 Adoption
+26.05.2021
+26.05.2021
+17.08.2020
 17.08.2020
 19.06.2017
 26.05.2021
@@ -2702,9 +2651,6 @@ Adoption
 26.05.2021
 26.05.2021
 19.06.2017
-26.05.2021
-26.05.2021
-26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2713,6 +2659,9 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2021
+01.07.2021
+01.09.2020
 01.09.2020
 01.07.2017
 01.07.2021
@@ -2758,14 +2707,14 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
 
 Source (ROF depuis 2002)
+2021_059
+2021_059
+2020_092
 2020_092
 2017_051
 2021_059
@@ -2811,9 +2760,6 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2017_051
-2021_059
-2021_059
-2021_059
 2021_059
 2021_059
 2021_059
@@ -2822,6 +2768,9 @@ Source (ROF depuis 2002)
 
 Chasse – O
 Elément touché
+Art. 36 al. 4
+Art. 39 al. 1, b)
+Art. 39 al. 1, c)
 Art. 40 al. 2
 Art. 43 al. 1
 Art. 43 al. 2
@@ -2870,12 +2819,12 @@ Art. 68 al. 1
 Art. 68 al. 2
 Art. 69 al. 1
 Art. 69 al. 2
-Art. 70
-Art. 70 al. 3
-Art. 70 al. 3bis
 
 Type de
 modification
+abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2924,11 +2873,11 @@ modifié
 introduit
 modifié
 introduit
-modifié
-modifié
-abrogé
 
 Adoption
+26.05.2021
+26.05.2021
+26.05.2021
 17.08.2020
 26.05.2021
 26.05.2021
@@ -2977,14 +2926,14 @@ Adoption
 17.08.2020
 26.05.2021
 17.08.2020
-19.06.2017
-26.05.2021
-26.05.2021
 
 40
 
 Entrée en
 vigueur
+01.07.2021
+01.07.2021
+01.07.2021
 01.09.2020
 01.07.2021
 01.07.2021
@@ -3033,11 +2982,11 @@ vigueur
 01.09.2020
 01.07.2021
 01.09.2020
-01.07.2017
-01.07.2021
-01.07.2021
 
 Source (ROF depuis 2002)
+2021_059
+2021_059
+2021_059
 2020_092
 2021_059
 2021_059
@@ -3086,14 +3035,14 @@ Source (ROF depuis 2002)
 2020_092
 2021_059
 2020_092
-2017_051
-2021_059
-2021_059
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 70
+Art. 70 al. 3
+Art. 70 al. 3bis
 Art. 70 al. 4
 Art. 72 al. 1
 Art. 73 al. 2
@@ -3119,9 +3068,15 @@ Art. 80a
 Art. 82 al. 1
 Art. 84 al. 1
 Art. 85 al. 1
+Art. 85 al. 2
+Art. 86 al. 1
+Art. 87
 
 Type de
 modification
+modifié
+modifié
+abrogé
 abrogé
 modifié
 modifié
@@ -3147,8 +3102,12 @@ introduit
 modifié
 modifié
 modifié
+introduit
+abrogé
+abrogé
 
 Adoption
+19.06.2017
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3174,11 +3133,17 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
+26.05.2021
+26.05.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 41
 
 Entrée en
 vigueur
+01.07.2017
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3204,8 +3169,14 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
+2017_051
 2021_059
 2021_059
 2021_059
@@ -3231,3 +3202,8 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
+2021_059
+2021_059
+2021_148
+2021_148
+2021_148
