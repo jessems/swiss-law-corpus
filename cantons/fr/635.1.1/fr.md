@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192680/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 635.1.1
 Loi sur les droits de mutation et les droits sur les gages
 immobiliers (LDMG)
-du 01.05.1996 (version entrée en vigueur le 01.01.2021)
+du 01.05.1996 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 15 al. 1 de la Constitution du canton de Fribourg du 7 mai 1857;
@@ -188,8 +188,8 @@ immobilière à un détenteur de droits de participation revêtant la qualité
 de personne physique, en proportion de ses droits et en cas de liquidation totale de la société;
 l)
 les transferts immobiliers déterminés par des opérations d'améliorations
-foncières et visés par le service en charge des améliorations foncières 1)
-ou le Service des forêts et de la nature ainsi que les transferts de propriétés réalisés en vue d'une régularisation peu importante de limites
+foncières et visés par le service, qui selon la législation sur les améliorations foncières, est compétent en la matière 1) ainsi que les transferts de
+propriétés réalisés en vue d'une régularisation peu importante de limites
 dictées par des raisons cadastrales;
 m) les cas expressément prévus par d'autres dispositions légales.
 2
@@ -214,7 +214,7 @@ Les droits et les centimes additionnels sont dus:
 a) par l'acquéreur en cas de transfert immobilier;
 1)
 
-Actuellement: Service de l'agriculture.
+Actuellement: Grangeneuve ou Service des forêts et de la nature.
 
 5
 
@@ -422,7 +422,8 @@ peuvent faire l'objet d'une demande d'exonération préalable à l'opération de
 Actuellement: Direction des finances.
 Actuellement: Service financier cantonal.
 Actuellement: Service cantonal des contributions.
-Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de
+l'environnement.
 
 9
 
@@ -992,8 +993,8 @@ Droits de mutation et droits sur les gages immobiliers – L
 635.1.1
 
 Approbation
-La modification du 08.09.2011 a été approuvée par le Département fédéral
-de justice et police le 21.12.2011.
+La modification du 08.09.2011 a été approuvée par le Département fédéral de
+justice et police le 21.12.2011.
 
 21
 
@@ -1285,6 +1286,7 @@ Elément touché
 16.10.2020
 16.10.2020
 16.10.2020
+05.11.2021
 
 Art. 3 al. 1, c)
 Art. 4 al. 1
@@ -1301,6 +1303,7 @@ Art. 30 al. 2a
 Art. 60 al. 3
 Art. 67
 Art. 67a
+Art. 9 al. 1, l)
 
 Type de
 modification
@@ -1319,6 +1322,7 @@ introduit
 introduit
 titre modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -1337,6 +1341,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1358,6 +1363,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.04.2019
+01.01.2022
 01.01.2014
 01.01.2005
 01.01.2014
@@ -1367,8 +1373,6 @@ vigueur
 01.01.2001
 01.01.2003
 01.01.2008
-01.01.2021
-01.01.2021
 01.01.2021
 
 Source (ROF depuis 2002)
@@ -1388,6 +1392,7 @@ Source (ROF depuis 2002)
 2020_141
 2020_141
 2020_141
+2021_144
 
 Tableau des modifications – Par article
 Elément touché
@@ -1407,6 +1412,7 @@ Art. 9 al. 1, a1)
 Art. 9 al. 1, e)
 Art. 9 al. 1, f1)
 Art. 9 al. 1, l)
+Art. 9 al. 1, l)
 Art. 11
 Art. 12
 Art. 12
@@ -1417,8 +1423,6 @@ Art. 24
 Art. 24
 Art. 24
 Art. 24 al. 2
-Art. 24 al. 3
-Art. 24 al. 4
 
 Type de
 modification
@@ -1443,13 +1447,12 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 introduit
-introduit
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 01.05.1996
@@ -1468,6 +1471,7 @@ Adoption
 16.10.2020
 16.10.2020
 02.04.2019
+05.11.2021
 08.10.2013
 18.11.2004
 08.10.2013
@@ -1477,8 +1481,6 @@ Adoption
 06.06.2000
 14.11.2002
 14.09.2007
-16.10.2020
-16.10.2020
 16.10.2020
 
 23
@@ -1499,6 +1501,7 @@ BL/AGS 1996 f 185 / d 187
 2020_141
 2020_141
 2019_023
+2021_144
 2013_084
 2004_140
 2013_084
@@ -1509,11 +1512,11 @@ BL/AGS 2000 f 267 / d 259
 2002_120
 2007_090
 2020_141
-2020_141
-2020_141
 
 Droits de mutation et droits sur les gages immobiliers – L
 Elément touché
+Art. 24 al. 3
+Art. 24 al. 4
 Art. 26
 Art. 27
 Art. 28
@@ -1553,6 +1556,8 @@ Art. 67a
 
 Type de
 modification
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1591,6 +1596,8 @@ titre modifié
 introduit
 
 Adoption
+16.10.2020
+16.10.2020
 09.10.2008
 05.11.2003
 14.11.2002
@@ -1632,6 +1639,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2021
+01.01.2021
 01.01.2009
 01.01.2003
 01.01.2003
@@ -1671,6 +1680,8 @@ vigueur
 
 635.1.1
 Source (ROF depuis 2002)
+2020_141
+2020_141
 2008_120
 2003_156
 2002_120

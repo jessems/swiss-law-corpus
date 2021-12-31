@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192680/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 635.1.1
 Gesetz über die Handänderungs- und
 Grundpfandrechtssteuern (HGStG)
-vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2021)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 15 Abs. 1 der Staatsverfassung des Kantons Freiburg
@@ -178,8 +178,8 @@ von einer Immobiliengesellschaft an einen Inhaber von Beteiligungsrechten, dem d
 Verhältnis seiner Rechte und im Falle der vollständigen Auflösung der
 Gesellschaft;
 l)
-Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom für die Bodenverbesserungen zuständigen Amt 1) oder
-vom Amt für Wald und Natur visiert wurden, sowie Eigentumsübertragungen im Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen von geringer Bedeutung;
+Grundstücksübertragungen im Zusammenhang mit Bodenverbesserungen, die vom Amt, das nach der Gesetzgebung über die Bodenverbesserungen in diesem Bereich zuständig ist 1), visiert wurden, sowie
+Eigentumsübertragungen im Zusammenhang mit katastertechnisch bedingten Grenzbereinigungen von geringer Bedeutung;
 m) die in anderen gesetzlichen Bestimmungen ausdrücklich vorgesehenen
 Fälle.
 2
@@ -192,7 +192,7 @@ a) die gesetzlichen Grundpfandrechte mit oder ohne Eintragung;
 
 1)
 
-Heute: Amt für Landwirtschaft.
+Heute: Grangeneuve oder Amt für Wald und Natur.
 
 5
 
@@ -398,7 +398,7 @@ Die für die Bau- und Raumplanung zuständige Direktion 5) teilt dem zuständige
 Heute: Finanzdirektion.
 Heute: kantonaler Finanzdienst.
 Heute: Kantonale Steuerverwaltung.
-Heute: Raumplanungs-, Umwelt- und Baudirektion.
+Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 
 9
 
@@ -1270,6 +1270,7 @@ Beschluss
 16.10.2020
 16.10.2020
 16.10.2020
+05.11.2021
 
 Berührtes Element
 Art. 4 Abs. 1
@@ -1286,6 +1287,7 @@ Art. 30 Abs. 2a
 Art. 60 Abs. 3
 Art. 67
 Art. 67a
+Art. 9 Abs. 1, l)
 
 Änderungstyp
 geändert
@@ -1302,6 +1304,7 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
+geändert
 
 Inkrafttreten
 01.01.2021
@@ -1318,6 +1321,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
 
 Quelle (ASF seit 2002)
 2020_141
@@ -1334,6 +1338,7 @@ Quelle (ASF seit 2002)
 2020_141
 2020_141
 2020_141
+2021_144
 
 Inkrafttreten
 01.01.1997
@@ -1352,6 +1357,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.04.2019
+01.01.2022
 01.01.2014
 01.01.2005
 01.01.2014
@@ -1365,8 +1371,6 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2009
-01.01.2003
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 185 / d 187
@@ -1385,6 +1389,7 @@ BL/AGS 1996 f 185 / d 187
 2020_141
 2020_141
 2019_023
+2021_144
 2013_084
 2004_140
 2013_084
@@ -1398,8 +1403,6 @@ BL/AGS 2000 f 267 / d 259
 2020_141
 2020_141
 2008_120
-2003_156
-2002_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1419,6 +1422,7 @@ Art. 9 Abs. 1, a1)
 Art. 9 Abs. 1, e)
 Art. 9 Abs. 1, f1)
 Art. 9 Abs. 1, l)
+Art. 9 Abs. 1, l)
 Art. 11
 Art. 12
 Art. 12
@@ -1432,8 +1436,6 @@ Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 24 Abs. 4
 Art. 26
-Art. 27
-Art. 28
 
 Änderungstyp
 Grunderlass
@@ -1457,15 +1459,14 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
+eingefügt
 geändert
 
 Beschluss
@@ -1485,6 +1486,7 @@ Beschluss
 16.10.2020
 16.10.2020
 02.04.2019
+05.11.2021
 08.10.2013
 18.11.2004
 08.10.2013
@@ -1498,8 +1500,6 @@ Beschluss
 16.10.2020
 16.10.2020
 09.10.2008
-05.11.2003
-14.11.2002
 
 23
 
@@ -1507,6 +1507,8 @@ Beschluss
 
 Handänderungs- und Grundpfandrechtssteuern – G
 Berührtes Element
+Art. 27
+Art. 28
 Art. 28
 Art. 29
 Art. 29
@@ -1547,6 +1549,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1577,6 +1581,8 @@ Titel geändert
 eingefügt
 
 Beschluss
+05.11.2003
+14.11.2002
 14.09.2007
 10.02.1999
 06.06.2000
@@ -1614,6 +1620,8 @@ Beschluss
 24
 
 Inkrafttreten
+01.01.2003
+01.01.2003
 01.01.2008
 01.01.1997
 01.01.2001
@@ -1649,6 +1657,8 @@ Inkrafttreten
 01.01.2021
 
 Quelle (ASF seit 2002)
+2003_156
+2002_120
 2007_090
 FO/ABl 1999/7
 BL/AGS 2000 f 267 / d 259
