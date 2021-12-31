@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/30115/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213898/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "pdf"
 ---
 
 725.3
 Loi sur la détention des chiens (LDCh)
-du 02.11.2006 (version entrée en vigueur le 01.01.2017)
+du 02.11.2006 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 9 mars 1978 sur la protection des animaux (LPA);
@@ -407,7 +407,7 @@ chiens ainsi que de la population, et plus particulièrement des personnes
 
 5)
 
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
+Actuellement: Direction de la formation et des affaires culturelles.
 
 8
 
@@ -582,30 +582,29 @@ Est passible de l'amende la personne qui contrevient intentionnellement aux
 dispositions des articles 16, 19 al. 1 à 3, 20 al. 1, 21 al. 1, 25 al. 1, 26 al. 3,
 31, 34 al. 1, 35 al. 1 et 39.
 2
-Les contraventions sujettes à la procédure d'amendes d'ordre demeurent réservées.
-Art. 44a Amendes d'ordre – Principes
-1
-Le Conseil d'Etat fixe les cas dans lesquels des contraventions de peu d'importance peuvent être sanctionnées par des amendes d'ordre et détermine le
-montant forfaitaire de ces amendes.
-2
-La limite supérieure du montant des amendes d'ordre correspond à celle qui
-est prévue par la loi fédérale sur les amendes d'ordre.
-Art. 44b Amendes d'ordre – Concours de plusieurs contraventions
-1
-En cas de contraventions à une ou plusieurs dispositions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende
-globale.
-Art. 44c Amendes d'ordre – Compétence et mode de sanction
-1
-Outre les membres de la Police cantonale, le ou la vétérinaire cantonal-e, les
-vétérinaires officiels ainsi que le personnel de surveillance du service chargé
-des forêts et de la faune 6) constatent les contraventions.
-2
-Le cas échéant, ces personnes infligent les amendes d'ordre au moyen de
-formules officielles.
+Les infractions aux dispositions de la présente loi et à celles de sa réglementation d'exécution que la législation cantonale sur les amendes d'ordre sanctionne par l'amende d'ordre demeurent réservées.
+Art. 44a
 
-6)
+…
 
-Actuellement: Service des forêts et de la nature.
+Art. 44b
+
+…
+
+Art. 44c
+
+…
+
+Art. 44d
+
+…
+
+Art. 44e Procédure et infractions aux dispositions d'exécution
+1
+La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
+2
+…
 
 12
 
@@ -613,18 +612,6 @@ Actuellement: Service des forêts et de la nature.
 
 Détention des chiens – L
 
-Art. 44d Amendes d'ordre – Paiement ou dénonciation
-1
-Le contrevenant ou la contrevenante peut payer l'amende d'ordre immédiatement ou dans les trente jours.
-2
-En cas de paiement immédiat, une quittance est établie.
-3
-A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au préfet, qui statue conformément à la loi sur la justice.
-Art. 44e Procédure et infractions aux dispositions d'exécution
-1
-La poursuite et le jugement des infractions ont lieu conformément à la présente loi et à la loi sur la justice.
-2
-Le Conseil d'Etat est autorisé à prévoir la répression d'infractions aux dispositions d'exécution de la présente loi.
 7
 7.1
 
@@ -638,9 +625,8 @@ Le détenteur ou la détentrice habituel-le de chien domicilié-e sur le territo
 du canton doit s'acquitter d'un impôt cantonal annuel par animal, dont le
 montant est fixé par le Conseil d'Etat. Toutefois, cet impôt ne peut excéder
 200 francs.
-L'Etat facture un émolument, lequel peut inclure la prime d'assurance responsabilité civile conclue en application des articles 40 et 42.
 2
-
+L'Etat facture un émolument, lequel peut inclure la prime d'assurance responsabilité civile conclue en application des articles 40 et 42.
 Art. 46
 
 …
@@ -657,13 +643,6 @@ Art. 48
 Signe distinctif ou justificatif
 1
 L'acquittement de l'impôt est constaté par un signe distinctif ou par un justificatif.
-
-13
-
-725.3
-
-Détention des chiens – L
-
 Art. 49
 Sanctions pénales
 1
@@ -683,6 +662,12 @@ progressif, ni dégressif.
 Art. 51
 
 …
+
+13
+
+725.3
+
+Détention des chiens – L
 
 Art. 52
 Exonération
@@ -714,13 +699,6 @@ Les décisions sur réclamation sont sujettes à recours au Tribunal cantonal.
 3
 La contestation des décisions fixant l'impôt communal est régie par la loi
 sur les impôts communaux.
-
-14
-
-725.3
-
-Détention des chiens – L
-
 9
 
 Dispositions finales
@@ -737,6 +715,13 @@ Les personnes qui possèdent un chien visé à l'article 20 al. 1 let. c ou figu
 1 déclarent leur animal au Service dans les trois mois suivant l'entrée en vigueur de la présente loi. Le Service mène les enquêtes nécessaires et décide,
 dans les six mois, si une autorisation de détention peut être délivrée et quelles
 mesures doivent être prises selon l'article 27.
+
+14
+
+725.3
+
+Détention des chiens – L
+
 Art. 57
 Modifications – Loi d'application du code civil
 1
@@ -764,9 +749,9 @@ est abrogée.
 Art. 61
 Entrée en vigueur
 1
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 7)
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 6)
 
-7)
+6)
 
 Date d'entrée en vigueur: 1er juillet 2007 (ACE 27.02.2007).
 
@@ -802,6 +787,13 @@ Elément touché
 16.06.2016
 16.06.2016
 16.06.2016
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
 
 Acte
 Art. 55
@@ -825,6 +817,13 @@ Art. 34
 Art. 46
 Art. 47
 Art. 51
+Art. 44 al. 2
+Art. 44a
+Art. 44b
+Art. 44c
+Art. 44d
+Art. 44e al. 1
+Art. 44e al. 2
 
 Type de
 modification
@@ -847,6 +846,13 @@ modifié
 modifié
 abrogé
 modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
 abrogé
 modifié
 abrogé
@@ -875,6 +881,13 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -892,13 +905,6 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2017
 
 Source (ROF depuis 2002)
 
@@ -924,6 +930,13 @@ Source (ROF depuis 2002)
 2016_082
 2016_082
 2016_082
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
 
 Tableau des modifications – Par article
 Elément touché
@@ -939,13 +952,6 @@ Art. 32
 Art. 33
 Art. 34
 Art. 44
-Art. 44
-Art. 44a
-Art. 44b
-Art. 44c
-Art. 44d
-Art. 44e
-Art. 46
 
 Type de
 modification
@@ -961,13 +967,6 @@ modifié
 abrogé
 modifié
 modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
 
 Adoption
 02.11.2006
@@ -982,13 +981,6 @@ Adoption
 16.06.2016
 16.06.2016
 31.05.2010
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-16.06.2016
 
 16
 
@@ -1004,18 +996,25 @@ Adoption
 2016_082
 2016_082
 2010_066
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2016_082
 
 725.3
 
 Détention des chiens – L
 Elément touché
+Art. 44
+Art. 44 al. 2
+Art. 44a
+Art. 44a
+Art. 44b
+Art. 44b
+Art. 44c
+Art. 44c
+Art. 44d
+Art. 44d
+Art. 44e
+Art. 44e al. 1
+Art. 44e al. 2
+Art. 46
 Art. 47
 Art. 51
 Art. 55
@@ -1023,10 +1022,38 @@ Art. 55
 Type de
 modification
 modifié
+modifié
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+modifié
+abrogé
+abrogé
+modifié
 abrogé
 modifié
 
 Adoption
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+06.10.2021
+16.06.2016
 16.06.2016
 16.06.2016
 08.01.2008
@@ -1035,11 +1062,39 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.01.2022
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2008
 
 Source (ROF depuis 2002)
+2014_103
+2021_120
+2014_103
+2021_120
+2014_103
+2021_120
+2014_103
+2021_120
+2014_103
+2021_120
+2014_103
+2021_120
+2021_120
+2016_082
 2016_082
 2016_082
 2008_001

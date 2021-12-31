@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/30115/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "pdf"
 ---
 
 725.3
 Gesetz über die Hundehaltung (HHG)
-vom 02.11.2006 (Fassung in Kraft getreten am 01.01.2017)
+vom 02.11.2006 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Tierschutzgesetz des Bundes vom 9. März 1978 (TSchG);
@@ -396,7 +396,7 @@ Das Amt organisiert auf Anfrage der für die Erziehung zuständigen Direktion 5)
 a) Verhalten gegenüber einem Hund;
 5)
 
-Heute: Direktion für Erziehung, Kultur und Sport.
+Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 
 8
 
@@ -583,12 +583,14 @@ Art. 44
 Wer absichtlich gegen die Bestimmungen der Artikel 16, 19 Abs. 1–3, 20
 Abs. 1, 21 Abs. 1, 25 Abs. 1, 26 Abs. 3, 31, 34 Abs. 1, 35 Abs. 1 und 39 verstösst, wird mit Busse bestraft.
 2
-Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben
-vorbehalten.
-Art. 44a Ordnungsbussen – Grundsatz
-1
-Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit
-Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
+Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
+Art. 44a
+
+…
+
+Art. 44b
+
+…
 
 12
 
@@ -596,50 +598,22 @@ Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Buss
 
 Hundehaltung – G
 
-Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
-2
+Art. 44c
 
-Art. 44b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
-1
-Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt, und es wird eine
-Gesamtbusse auferlegt.
-Art. 44c Ordnungsbussen – Zuständigkeit und Art der Strafe
-1
-Neben den Mitgliedern der Kantonspolizei stellen die Kantonstierärztin
-oder der Kantonstierarzt, die amtlichen Tierärztinnen und Tierärzte und das
-Aufsichtspersonal des für Wald, Wild und Fischerei zuständigen Amts 6) die
-Übertretungen fest.
-2
-Gegebenenfalls verhängen diese Personen Ordnungsbussen mit offiziellem
-Formular.
-Art. 44d Ordnungsbussen – Bezahlung oder Anzeige
-1
-Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse
-sofort oder innert 30 Tagen bezahlen.
-2
-Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-3
-Wird die Busse weder sofort noch während den folgenden 30 Tagen bezahlt, so wird die Widerhandlung der Oberamtsperson angezeigt, die gemäss
-dem Justizgesetz entscheidet.
+…
+
+Art. 44d
+
+…
+
 Art. 44e
 
 Verfahren und Widerhandlungen gegen Ausführungsbestimmungen
 1
-Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz
-verfolgt und beurteilt.
+Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die
+Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 2
-Der Staatsrat kann die strafrechtliche Verfolgung von Widerhandlungen gegen Ausführungsbestimmungen dieses Gesetzes vorsehen.
-
-6)
-
-Heute: Amt für Wald und Natur.
-
-13
-
-725.3
-
-Hundehaltung – G
-
+…
 7
 7.1
 
@@ -677,6 +651,13 @@ Strafrechtliche Massnahmen
 1
 Bei Widerhandlung gegen die Besteuerung der Hunde wird zusätzlich zur
 Steuer eine Busse von bis zu 400 Franken pro Hund erhoben.
+
+13
+
+725.3
+
+Hundehaltung – G
+
 7.2
 
 Gemeindesteuer
@@ -691,12 +672,6 @@ weder progressiv noch degressiv sein.
 Art. 51
 
 …
-
-14
-
-725.3
-
-Hundehaltung – G
 
 Art. 52
 Steuerbefreiung
@@ -729,6 +704,13 @@ Gegen Verfügungen, die die kantonale Steuer festsetzen, kann innert 30 Tagen be
 Die Einspracheentscheide sind mit Beschwerde an das Kantonsgericht anfechtbar.
 3
 Verfügungen, die die Gemeindesteuer festsetzen, können gemäss dem Gesetz über die Gemeindesteuer angefochten werden.
+
+14
+
+725.3
+
+Hundehaltung – G
+
 9 Schlussbestimmungen
 Art. 56
 Übergangsrecht
@@ -737,17 +719,9 @@ Halterinnen und Halter, die einen Hund nach Artikel 20 Abs. 1 Bst. a und b
 besitzen, melden ihren Hund innert 3 Monaten nach Inkrafttreten dieses Gesetzes dem Amt. Dieses ergreift innerhalb von 3 Monaten die in Artikel 27
 vorgesehenen Massnahmen. Solche Hunde müssen auf jeden Fall kastriert
 oder sterilisiert, mit einem Mikrochip versehen und an der Leine geführt werden.
-
-15
-
-725.3
-
-Hundehaltung – G
-
+2
 Halterinnen und Halter eines Hundes nach Artikel 20 Abs. 1 Bst. c oder eines Hundes, der auf der vom Staatsrat nach Artikel 19 Abs. 1 erlassenen Liste steht, melden ihren Hund innert 3 Monaten nach Inkrafttreten dieses Gesetzes dem Amt. Dieses führt die nötigen Untersuchungen durch und entscheidet innerhalb von 6 Monaten, ob eine Haltebewilligung erteilt werden kann
 oder welche Massnahmen nach Artikel 27 ergriffen werden müssen.
-2
-
 Art. 57
 
 Änderung bisherigen Rechts – Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
@@ -773,12 +747,19 @@ Aufhebung bisherigen Rechts
 1
 Das Gesetz vom 11. November 1982 betreffend die Hundesteuer (SGF
 635.5.1) wird aufgehoben.
+
+15
+
+725.3
+
+Hundehaltung – G
+
 Art. 61
 Inkrafttreten
 1
-Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 7)
+Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 6)
 
-7)
+6)
 
 Datum des Inkrafttretens: 1. Juli 2007 (StRB 27.02.2007).
 
@@ -811,6 +792,13 @@ Beschluss
 16.06.2016
 16.06.2016
 16.06.2016
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
 
 Berührtes Element
 Erlass
@@ -835,6 +823,13 @@ Art. 34
 Art. 46
 Art. 47
 Art. 51
+Art. 44 Abs. 2
+Art. 44a
+Art. 44b
+Art. 44c
+Art. 44d
+Art. 44e Abs. 1
+Art. 44e Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -856,6 +851,13 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -883,6 +885,13 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2006_141
@@ -907,6 +916,13 @@ Quelle (ASF seit 2002)
 2016_082
 2016_082
 2016_082
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
 
 Inkrafttreten
 01.07.2007
@@ -922,14 +938,7 @@ Inkrafttreten
 01.01.2017
 01.01.2011
 01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2022
 
 Quelle (ASF seit 2002)
 2006_141
@@ -945,14 +954,7 @@ Quelle (ASF seit 2002)
 2016_082
 2010_066
 2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2014_103
-2016_082
-2016_082
-2016_082
+2021_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -969,14 +971,7 @@ Art. 33
 Art. 34
 Art. 44
 Art. 44
-Art. 44a
-Art. 44b
-Art. 44c
-Art. 44d
-Art. 44e
-Art. 46
-Art. 47
-Art. 51
+Art. 44 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -992,14 +987,7 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
 geändert
-aufgehoben
 
 Beschluss
 02.11.2006
@@ -1015,14 +1003,7 @@ Beschluss
 16.06.2016
 31.05.2010
 19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-19.12.2014
-16.06.2016
-16.06.2016
-16.06.2016
+06.10.2021
 
 17
 
@@ -1030,16 +1011,88 @@ Beschluss
 
 Hundehaltung – G
 Berührtes Element
+Art. 44a
+Art. 44a
+Art. 44b
+Art. 44b
+Art. 44c
+Art. 44c
+Art. 44d
+Art. 44d
+Art. 44e
+Art. 44e Abs. 1
+Art. 44e Abs. 2
+Art. 46
+Art. 47
+Art. 51
 Art. 55
 
 Änderungstyp
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 geändert
 
 Beschluss
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+19.12.2014
+06.10.2021
+06.10.2021
+16.06.2016
+16.06.2016
+16.06.2016
 08.01.2008
 
 18
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.07.2015
+01.01.2022
+01.01.2022
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2008
+
+Quelle (ASF seit 2002)
+2014_103
+2021_120
+2014_103
+2021_120
+2014_103
+2021_120
+2014_103
+2021_120
+2014_103
+2021_120
+2021_120
+2016_082
+2016_082
+2016_082
 2008_001
