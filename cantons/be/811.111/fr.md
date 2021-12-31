@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207872/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les activités professionnelles dans le secteur sanitaire (Ordonnance
 sur la santé publique, OSP)
-du 24.10.2001 (état au 01.08.2021)
+du 24.10.2001 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14 à 38 de la loi du 2 décembre 1984 sur la santé publique
@@ -140,7 +140,7 @@ sanitaire en vertu de la législation fédérale, les certificats de capacité �
 sont reconnus uniquement sur la base du droit fédéral et des accords internationaux. *
 3
 
-Lorsqu'il est nécessaire de posséder un certificat de capacité reconnu en vertu de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études1) pour exercer l'activité sanitaire, la reconnaissance des
+Lorsqu'il est nécessaire de posséder un certificat de capacité reconnu en vertu de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin d'études2) pour exercer l'activité sanitaire, la reconnaissance des
 certificats de capacité étrangers est du ressort du service compétent de la
 Croix-Rouge suisse. *
 
@@ -150,17 +150,12 @@ Entreprises soumises à autorisation
 1
 L'exploitation des entreprises suivantes est soumise à l'octroi d'une autorisation: *
 a
-b
-c*
-d*
-e*
-
 pharmacies,
+b
 drogueries,
+c–d *
 …
-organisations d’aide et de soins à domicile,
-entreprises qui ne font que stocker du sang ou des produits sanguins labiles (art. 34, al. 4 LPTh).
-
+e * entreprises qui ne font que stocker du sang ou des produits sanguins labiles (art. 34, al. 4 LPTh).
 Art. 6 *
 
 Conditions d'octroi de l'autorisation pour les pharmacies et drogueries *
@@ -168,19 +163,18 @@ Conditions d'octroi de l'autorisation pour les pharmacies et drogueries *
 La personne qui souhaite obtenir l’autorisation d’exploiter une pharmacie ou
 une droguerie est tenue de prouver que l’entreprise *
 a
-b
-c
-d*
-e
-
-1)
 
 est placée sous la responsabilité d’une personne titulaire d’une autorisation d’exercer,
+b
 dispose de plans de locaux et d’installations appropriés indiquant leur affectation,
+c
 applique un système approprié d’assurance de la qualité,
-assure une dotation suffisante en personnel qualifié,
+d * assure une dotation suffisante en personnel qualifié,
+e
 a conclu un contrat d’assurance responsabilité civile couvrant ses risques
 d’exploitation.
+
+2)
 
 Abrogé par AGC du 31. 1. 2007 concernant l'adhésion du canton de Berne à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études (Accord sur la reconnaissance des diplômes); RSB 439.18
 
@@ -195,24 +189,7 @@ pour effectuer des prélèvements de sang par ponction capillaire et des vaccina
 pharmacie est dotée de locaux fermés et d'un équipement d'urgence. *
 Art. 6a *
 
-Conditions d’octroi de l’autorisation pour les organisations d’aide
-et de soins à domicile
-1
-La personne qui souhaite obtenir l’autorisation d’exploiter une organisation
-d’aide et de soins à domicile est tenue de prouver que l’entreprise
-a
-b
-c
-d*
-e
-
-a placé le secteur des soins sous la responsabilité d’un professionnel ou
-d’une professionnelle titulaire d’une autorisation d’exercer,
-dispose d’un programme d’exploitation pertinent décrivant ses prestations,
-applique un système approprié d’assurance de la qualité,
-assure une dotation suffisante en personnel qualifié,
-a conclu un contrat d’assurance responsabilité civile couvrant ses risques
-d’exploitation.
+…
 
 Art. 6b *
 
@@ -221,18 +198,13 @@ font que stocker du sang ou des produits sanguins labiles
 1
 La personne qui souhaite obtenir l’autorisation d’exploiter une entreprise qui
 ne fait que stocker du sang ou des produits sanguins labiles est tenue de prouver
-a*
+a * qu’une personne responsable dirigeante possédant une formation spécialisée suffisante est chargée d’exercer la surveillance immédiate,
 b
-c
-d*
-e*
-
-qu’une personne responsable dirigeante possédant une formation spécialisée suffisante est chargée d’exercer la surveillance immédiate,
 que l’entreprise dispose de locaux et d’installations appropriés,
+c
 qu’elle applique un système approprié d’assurance de la qualité,
-que la sécurité des produits est garantie,
-que l'entreprise dispose d'une dotation suffisante en personnel qualifié.
-
+d * que la sécurité des produits est garantie,
+e * que l'entreprise dispose d'une dotation suffisante en personnel qualifié.
 Art. 7 *
 Exploitation
 1
@@ -244,11 +216,6 @@ nécessaires et, le cas échéant, l’autorisation d’exercer requise.
 
 La personne responsable d’une entreprise visée à l’article 5, lettres a à c, en
 assume personnellement la direction et, en règle générale, est présente pendant les heures d’ouverture.
-
-5
-
-811.111
-
 3
 
 Figurent sur les inscriptions commerciales, les imprimés et les annonces
@@ -267,6 +234,11 @@ Art. 8
 Inspections
 1
 Lorsqu'il l'estime nécessaire, le service compétent peut inspecter ou faire inspecter les locaux et les installations d'une entreprise.
+
+5
+
+811.111
+
 2
 
 L'inspecteur ou l'inspectrice doit avoir accès à tous les locaux et à toutes les
@@ -289,11 +261,8 @@ l'adresse de leur cabinet ainsi que tout changement y relatif,
 l'arrêt définitif de leur activité professionnelle.
 2
 Les personnes titulaires d'une autorisation d'exploiter sont tenues de communiquer au service compétent dans un délai de 30 jours
-a*
-b*
-
-tout changement d'adresse ainsi que toute modification essentielle des locaux ou des installations,
-toute fermeture de l’entreprise ainsi que les mutations et les changements
+a * tout changement d'adresse ainsi que toute modification essentielle des locaux ou des installations,
+b * toute fermeture de l’entreprise ainsi que les mutations et les changements
 de direction ou de professionnel ou professionnelle responsable.
 
 1.5 Compétences
@@ -305,27 +274,26 @@ Art. 14a * Office de la santé
 1
 L'Office de la santé (ODS) a compétence pour délivrer les autorisations
 d'exercer aux professionnels de la santé mentionnés à l'article 2, alinéa 1.
+2
+
+Il a compétence pour délivrer les autorisations d'exploiter les entreprises suivantes:
+a
+pharmacies,
+b
+drogueries,
+c* …
+3
+Il est le service compétent conformément à la LSP pour
+a
+
+conduire les inspections des installations et des locaux;
 
 811.111
 
 6
 
-2
-
-Il a compétence pour délivrer les autorisations d'exploiter les entreprises suivantes:
-a
-b
-c
-
-pharmacies,
-drogueries,
-services d'aide et de soins à domicile.
-3
-Il est le service compétent conformément à la LSP pour
-a
 b
 
-conduire les inspections des installations et des locaux;
 dispenser une personne de l'obligation de prendre part au service des urgences, régler à titre subsidiaire le service des urgences ambulatoire et
 trancher par voie de décision les litiges portant sur le système des urgences visés à l'article 30a LSP;
 c
@@ -355,6 +323,15 @@ activité (art. 25c de l'ordonnance fédérale du 17 octobre 2001 sur les médic
 5
 Il est compétent pour délier du secret professionnel, en vertu de l'article 8, alinéa 2 et de l'article 27, alinéa 2 LSP, tous les professionnels de la santé soumis à la présente ordonnance.
 
+2 Dispositions spéciales
+2.1 Médecins
+Art. 15
+Activité
+1
+Les médecins sont habilités à prendre les mesures nécessaires pour prévenir, diagnostiquer et traiter les maladies et les blessures, leurs causes et leurs
+manifestations, en appliquant les compétences acquises lors de leur formation
+de base, leur formation postgrade et leur formation continue.
+
 1)
 2)
 3)
@@ -367,14 +344,6 @@ RS 812.212.21
 
 811.111
 
-2 Dispositions spéciales
-2.1 Médecins
-Art. 15
-Activité
-1
-Les médecins sont habilités à prendre les mesures nécessaires pour prévenir,
-diagnostiquer et traiter les maladies et les blessures, leurs causes et leurs manifestations, en appliquant les compétences acquises lors de leur formation de
-base, leur formation postgrade et leur formation continue.
 2
 
 Pour autant que la législation cantonale ou fédérale n'en dispose pas autrement, ils sont seuls habilités à pratiquer les activités suivantes:
@@ -397,7 +366,7 @@ Art. 16
 Condition d'octroi de l'autorisation
 1
 Les conditions d’octroi de l’autorisation sont régies par l’article 36 de la loi fédérale du 23 juin 2006 sur les professions médicales universitaires (loi sur les
-professions médicales, LPMéd)1). *
+professions médicales, LPMéd)2). *
 
 2.2 Médecins-dentistes
 Art. 17
@@ -408,15 +377,6 @@ pour prévenir, diagnostiquer et traiter les maladies, anomalies et lésions des
 dents, de la mâchoire et de la cavité buccale, en appliquant les compétences
 acquises lors de leur formation de base, leur formation postgrade et leur formation continue. Ils exécutent pour ce faire les mesures requises en matière de
 traitement conservateur, chirurgical, prothétique et orthodontique.
-
-1)
-
-RS 811.11
-
-811.111
-
-8
-
 2
 
 Pour autant que la législation cantonale ou fédérale n'en dispose pas autrement, ils sont seuls habilités à pratiquer dans la cavité buccale des patients et
@@ -435,6 +395,14 @@ Art. 18 *
 Condition d'octroi de l'autorisation
 1
 Les conditions d’octroi de l’autorisation sont régies par l’article 36 LPMéd.
+
+2)
+
+RS 811.11
+
+811.111
+
+8
 
 2.3 Pharmaciens et pharmaciennes
 Art. 19
@@ -469,28 +437,26 @@ Les conditions d’octroi de l’autorisation sont régies par l’article 36 LP
 L'autorisation supplémentaire au sens de l'article 19, alinéa 2 est octroyée si
 la personne qui en fait la demande dispose d'une formation postgrade suffisante. *
 
-9
-
-811.111
-
 2.4 Chiropraticiens et chiropraticiennes
 Art. 21
 Activité
 1
 En appliquant les techniques thérapeutiques qu'ils ont apprises, les chiropraticiens et les chiropraticiennes sont habilités à
 a
-b
-c
-d
-
-e*
 
 traiter, à partir de leur propre diagnostic, les maladies et les troubles fonctionnels par les techniques de la chiropratique;
+b
 procéder à des manipulations avec impulsion;
+c
 effectuer les analyses de laboratoire nécessaires à leur activité;
+d
 exploiter dans le cadre de l'activité décrite à la lettre a un appareil de radiographies à des fins diagnostiques, sous réserve de l'obtention de l'autorisation d'exploiter requise par la législation fédérale sur la protection
 contre les radiations;
-…
+e* …
+
+9
+
+811.111
 
 Art. 22 *
 Condition d'octroi de l'autorisation
@@ -521,22 +487,13 @@ Activité
 1
 Les hommes sages-femmes et les sages-femmes sont habilités
 a
-b
-1)
 
 à conseiller et surveiller les femmes enceintes et à les préparer à l'accou chement;
+b
 à diriger l'accouchement;
-RS 935.81
-
-811.111
 c
-d*
-
-10
-
 à prodiguer les soins nécessaires à la parturiente et au nouveau-né;
-…
-
+d* …
 Art. 26
 Conditions d'octroi de l'autorisation
 1
@@ -548,6 +505,14 @@ La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exerc
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
 l'étranger. *
+
+1)
+
+RS 935.81
+
+811.111
+
+10
 
 2.7 Infirmiers et infirmières diplômés *
 Art. 27
@@ -577,10 +542,6 @@ des soins infirmiers pendant au moins deux ans après l'obtention du diplôme.
 L'ODS peut reconnaître au maximum une année de pratique dans une activité
 équivalente à l'étranger. *
 
-11
-
-811.111
-
 2.8 Physiothérapeutes
 Art. 29
 Activité
@@ -596,6 +557,11 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
+
+11
+
+811.111
+
 2
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
@@ -621,11 +587,6 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
-
-811.111
-
-12
-
 2
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
@@ -651,6 +612,10 @@ L'autorisation d'exercer indique les limites de l'activité autorisée.
 
 …*
 
+811.111
+
+12
+
 Art. 34
 Mesures optométriques et adaptation des lentilles de contact *
 1
@@ -674,10 +639,6 @@ l’être qu’après examen par un ou une oculiste. *
 
 …*
 
-13
-
-811.111
-
 Art. 35
 Fiches
 1
@@ -691,18 +652,21 @@ L'autorisation d'exercer est accordée aux personnes titulaires d'un certificat
 de capacité reconnu par l'ODS. *
 2
 
-Sont reconnus
-
 a
-b*
+
+Sont reconnus
 
 le certificat de capacité fédéral pour opticiens et opticiennes qualifiés, qui
 autorise à exécuter et à vendre des lunettes et d'autres appareils optiques
 auxiliaires;
-le titre de Bachelor of Science en optométrie (optométriste HES) ou le diplôme fédéral attestant la réussite de l’examen supérieur pour opticiens et
+b * le titre de Bachelor of Science en optométrie (optométriste HES) ou le diplôme fédéral attestant la réussite de l’examen supérieur pour opticiens et
 opticiennes,
 1. délivré avant 1981, qui autorise à déterminer la réfraction;
 2. délivré après 1981, qui autorise à déterminer la réfraction et à adapter des lentilles de contact.
+
+13
+
+811.111
 
 2.11 Droguistes
 Art. 37
@@ -720,10 +684,6 @@ Art. 38
 Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires du diplôme fédéral de droguiste. *
-
-811.111
-
-14
 
 2.12 Ambulanciers et ambulancières
 Art. 39
@@ -755,6 +715,10 @@ sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
 l'étranger. *
 
+811.111
+
+14
+
 2.13 Diététiciens et diététiciennes
 Art. 41
 Activité
@@ -772,11 +736,6 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
-
-15
-
-811.111
-
 2
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
@@ -815,6 +774,11 @@ f
 le massage classique des pieds et des jambes.
 3
 …*
+
+15
+
+811.111
+
 Art. 44
 Conditions d'octroi de l'autorisation
 1
@@ -825,22 +789,15 @@ Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
 suffisantes dans les domaines suivants: *
 a
-b
 
 connaissances de base en anatomie, physiologie, pathologie, hygiène,
 système et législation sanitaires,
+b
 connaissances spécialisées:
 1. anatomie et physiologie du pied et de la jambe,
 2. états pathologiques et phanères de la peau et des ongles,
 3. déformations du squelette du pied et leur traitement,
-
-811.111
-
-16
-
-4.
-
-asepsie, antisepsie, stérilisation, infection des plaies, désinfection,
+4. asepsie, antisepsie, stérilisation, infection des plaies, désinfection,
 médicaments, hygiène et soins des pieds,
 5. connaissance et emploi des produits ou instruments, appareils et installations habituellement nécessaires à l'exercice de la profession de
 pédicure.
@@ -861,21 +818,28 @@ Activité
 1
 Les hygiénistes dentaires sont habilités à
 a
+b
+c
+d
+e
+f*
 
 poser un diagnostic d'hygiène dentaire, pour autant que l'opération ne nécessite pas de connaissances spécialisées en médecine dentaire;
-b
 effectuer des nettoyages et des détartrages des dents;
-c
 donner des conseils et des instructions aux patients et aux patientes
 concernant l'hygiène buccale et la prophylaxie;
-d
 prendre des mesures prophylactiques générales;
-e
 fournir d'autres prestations relevant de l'hygiène dentaire sur prescription
 d'un médecin-dentiste, pour autant que le traitement ne nécessite pas de
 connaissances spécialisées en médecine dentaire;
-f* …
+…
+
+811.111
+
+16
+
 2
+
 Ils ne sont pas autorisés à traiter des patients et des patientes à risque sur le
 plan médical, ni à pratiquer des anesthésies locales ou régionales ou des
 anesthésies de surface.
@@ -891,10 +855,6 @@ La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exerc
 sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 pendant au moins deux ans après l'obtention du diplôme. L'ODS peut reconnaître au maximum une année de pratique dans une activité équivalente à
 l'étranger. *
-
-17
-
-811.111
 
 2.16 Naturopathes
 Art. 47
@@ -926,12 +886,18 @@ Le requérant ou la requérante doit en principe avoir achevé une formation
 d'une durée minimale de trois ans garantissant l'acquisition de connaissances
 suffisantes dans les domaines suivants: *
 a
+b
 
 connaissances de base en anatomie, physiologie, pathologie, hygiène,
 psychosomatique, plantes médicinales, système et législation sanitaires,
-b
 anamnèse, entretiens avec les malades,
+
+17
+
+811.111
+
 c
+
 méthodes d'examen cliniques et dépistage des maladies contagieuses
 avec diagnostic différentiel, conformément à la législation sur les épidémies,
 d
@@ -948,10 +914,6 @@ sur l'évaluation de la formation à l'intention de la DSSI. *
 
 L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
 moins équivalentes. *
-
-811.111
-
-18
 
 2.17 Homéopathes
 Art. 49
@@ -989,6 +951,10 @@ sur l'évaluation de la formation à l'intention de la DSSI. *
 L'ODS peut reconnaître d'autres formations, pour autant qu'elles soient au
 moins équivalentes. *
 
+811.111
+
+18
+
 2.18 Acupuncteurs et acupunctrices
 Art. 51
 Activité
@@ -1000,11 +966,6 @@ Art. 52
 Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'ODS. *
-
-19
-
-811.111
-
 2
 
 Le requérant ou la requérante doit en principe avoir achevé une formation
@@ -1045,6 +1006,10 @@ exercer l'acupuncture, pour autant qu'ils aient acquis les connaissances et
 les compétences requises lors de leur formation;
 …
 
+19
+
+811.111
+
 Art. 54
 Conditions d'octroi de l'autorisation
 1
@@ -1058,13 +1023,7 @@ a
 
 connaissances de base en anatomie, physiologie, pathologie, hygiène,
 psychosomatique et plantes médicinales, système et législation sanitaires,
-
-811.111
-
-20
-
 b
-
 anamnèse, diagnostic, système des méridiens, théorie des éléments et
 techniques thérapeutiques selon les règles de la MTC.
 3
@@ -1101,14 +1060,13 @@ Conditions d'octroi de l'autorisation
 1
 L’autorisation d’exercer est accordée aux personnes titulaires d’un diplôme intercantonal au sens de l’article 2 du règlement de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) du 23 novembre 2006
 concernant l’examen intercantonal pour ostéopathes en Suisse 1). *
-
 1)
 
 RSB 439.182.6
 
-21
-
 811.111
+
+20
 
 3 Approvisionnement en produits thérapeutiques *
 3.1 Pharmacies et drogueries
@@ -1138,24 +1096,18 @@ Les pharmacies publiques doivent disposer des produits thérapeutiques courants 
 
 Les pharmacies publiques sont en particulier autorisées *
 
-a*
-b*
-c*
-d*
-e*
-
-à conserver des médicaments en réserve et à les remettre aux patients et
+a * à conserver des médicaments en réserve et à les remettre aux patients et
 patientes ou aux personnes habilitées à les utiliser,
-…
-à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'ODS et à les remettre,
-à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments d'après une formule officinale et à les remettre à leurs clients et
+b* …
+c * à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'ODS et à les remettre,
+d * à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments d'après une formule officinale et à les remettre à leurs clients et
 clientes,
-à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments classés dans les listes de substances C, D et E selon une formule
+e * à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments classés dans les listes de substances C, D et E selon une formule
 propre à l'établissement et à les remettre à leurs clients et clientes,
 
-811.111
+21
 
-22
+811.111
 
 f*
 
@@ -1178,9 +1130,7 @@ des hôpitaux.
 
 Elles sont notamment autorisées *
 
-a*
-
-à conserver des médicaments en réserve et à les remettre aux patients et
+a * à conserver des médicaments en réserve et à les remettre aux patients et
 patientes de l'établissement,
 b * à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'ODS et à les remettre aux patients et patientes de l'établissement,
 c * à fabriquer en petite quantité des médicaments d'après une formule officinale avec l'autorisation de l'ODS et à les remettre aux patients et patientes de l'établissement,
@@ -1199,17 +1149,15 @@ Les pharmacies privées permettent à la personne titulaire de l'autorisation se
 
 RSB 811.01
 
-23
-
 811.111
+
+22
 
 Art. 61
 Drogueries
 1
 Les drogueries sont notamment autorisées
-a*
-
-à conserver en réserve des médicaments figurant dans les catégories de
+a * à conserver en réserve des médicaments figurant dans les catégories de
 remise D et E et à les remettre au public,
 b * à fabriquer en petite quantité, avec l'autorisation de l'ODS, des médicaments d'après une formule officinale et à les remettre à leurs clients et
 clientes,
@@ -1253,19 +1201,16 @@ Art. 64
 Pharmacies privées
 1
 Les pharmacies privées doivent disposer des installations suivantes:
-a*
-
-locaux et armoires adéquats pour conserver les médicaments auxquels
+a * locaux et armoires adéquats pour conserver les médicaments auxquels
 les personnes non autorisées n'ont pas accès;
 
+23
+
 811.111
-b*
-c
 
-24
-
-réfrigérateur pour les médicaments qui doivent être conservés à basse
+b * réfrigérateur pour les médicaments qui doivent être conservés à basse
 température;
+c
 possibilités de stockage séparées, pouvant être fermées à clé, pour
 conserver les stupéfiants et les médicaments analogues.
 
@@ -1297,11 +1242,8 @@ Art. 66
 1
 Les activités suivantes doivent être accomplies en personne ou surveillées
 par le pharmacien ou la pharmacienne: *
-a*
-b*
-
-…
-les conseils donnés au public ou aux membres du corps médical sur des
+a* …
+b * les conseils donnés au public ou aux membres du corps médical sur des
 médicaments,
 c * la remise au public de médicaments des catégories A, B et C.
 d–f * …
@@ -1309,9 +1251,9 @@ d–f * …
 La remise de médicaments de la catégorie D peut être effectuée uniquement
 par le ou la droguiste ou sous sa surveillance. *
 
-25
-
 811.111
+
+24
 
 3.1.7 Contrôle
 Art. 67 *
@@ -1347,25 +1289,23 @@ Vérification
 1
 Avant d'exécuter une ordonnance, le pharmacien ou la pharmacienne doit vérifier qu'elle *
 a
-b*
-c*
-d
-
-1)
 
 a été délivrée par un professionnel ou une professionnelle autorisée et
 porte son nom et l'adresse de son cabinet;
-indique la désignation, la teneur en substances actives et la forme galénique du médicament, la taille et la quantité des emballages à remettre
+b * indique la désignation, la teneur en substances actives et la forme galénique du médicament, la taille et la quantité des emballages à remettre
 ainsi que la posologie;
-est un original daté et signé ou porte une signature électronique qualifiée
+c * est un original daté et signé ou porte une signature électronique qualifiée
 au sens de l'article 14, alinéa 2bis du Code des obligations (CO)1);
+d
 porte le nom et l'année de naissance du patient ou de la patiente.
+
+1)
 
 RS 220
 
-811.111
+25
 
-26
+811.111
 
 2
 
@@ -1415,9 +1355,9 @@ exclure le renouvellement du médicament.
 
 RS 832.10
 
-27
-
 811.111
+
+26
 
 Art. 72
 Identification
@@ -1430,22 +1370,16 @@ Notes *
 1
 Le pharmacien ou la pharmacienne est tenue de consigner de façon claire et
 suivie toute remise *
-a*
-b*
-c*
-
-de médicaments soumis à ordonnance,
-de médicaments fabriqués selon une formule magistrale,
-de médicaments délivrés autrement que dans leur emballage d'origine
+a * de médicaments soumis à ordonnance,
+b * de médicaments fabriqués selon une formule magistrale,
+c * de médicaments délivrés autrement que dans leur emballage d'origine
 (sine confectione),
 d * d'autres produits thérapeutiques spécifiés par l'ODS particulièrement susceptibles d'être utilisés à des fins abusives ou qui nécessitent, pour des
 raisons différentes, d'être traités avec une grande prudence.
 2
 Ces notes doivent indiquer
-a*
+a * le nom du patient ou de la patiente et de l'auteur de l'ordonnance,
 b
-
-le nom du patient ou de la patiente et de l'auteur de l'ordonnance,
 le type et la quantité du médicament remis (la composition exacte et complète dans le cas de l'al. 1, lit. b),
 c
 la date de la remise et, le cas échéant, le numéro d'identification,
@@ -1470,9 +1404,9 @@ posologie doit être apposée sur les médicaments remis sur ordonnance. *
 
 …*
 
-811.111
+27
 
-28
+811.111
 
 3.2 Autres professionnels de la santé
 3.2.1 … *
@@ -1530,9 +1464,9 @@ peuvent leur être remis par leur pharmacie privée ou par une pharmacie publiqu
 RS 812.213
 RSB 811.01
 
-29
-
 811.111
+
+28
 
 6
 
@@ -1561,7 +1495,7 @@ Art. 87
 Voies de droit
 1
 Les décisions du service compétent peuvent faire l'objet d'un recours auprès
-du directeur ou de la directrice de la santé, des affaires sociales et de l’intégra tion conformément aux dispositions de la loi du 23 mai 1989 sur la procédure
+du directeur ou de la directrice de la santé, des affaires sociales et de l’intégration conformément aux dispositions de la loi du 23 mai 1989 sur la procédure
 et la juridiction administratives (LPJA)2). *
 
 5 Dispositions transitoires et dispositions finales
@@ -1581,9 +1515,9 @@ perd sa validité.
 RSB 154.21
 RSB 155.21
 
-811.111
+29
 
-30
+811.111
 
 Art. 89
 Activités nouvellement soumises à autorisation
@@ -1622,13 +1556,14 @@ des médecins, des dentistes et des vétérinaires (RSB 811.113),
 11. ordonnance du 25 septembre 1985 sur les diététiciennes et les diététiciens (RSB 811.66),
 12. ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
 811.67),
+
 1)
 
 RSB 154.21
 
-31
-
 811.111
+
+30
 
 13. ordonnance du 21 mars 1990 sur les pharmacies publiques et privées ainsi que les pharmacies d'hôpitaux (ordonnance sur les pharmacies) (RSB
 813.41),
@@ -1651,9 +1586,9 @@ Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-811.111
+31
 
-32
+811.111
 
 Tableau des modifications par date de décision
 Décision
@@ -1874,7 +1809,7 @@ introduit
 05-124
 05-124
 
-33
+811.111
 Décision
 26.10.2005
 26.10.2005
@@ -1921,7 +1856,7 @@ Décision
 26.10.2005
 26.10.2005
 
-811.111
+32
 Entrée en vigueur
 01.01.2006
 01.01.2006
@@ -2109,7 +2044,7 @@ abrogé
 05-124
 05-124
 
-811.111
+33
 Décision
 26.10.2005
 26.10.2005
@@ -2156,7 +2091,7 @@ Décision
 27.10.2010
 27.10.2010
 
-34
+811.111
 Entrée en vigueur
 01.01.2006
 01.01.2006
@@ -2254,8 +2189,8 @@ Art. 34 al. 4
 Art. 34 al. 5
 Art. 35 al. 1
 
-titre modifié
 modifié
+titre modifié
 abrogé
 abrogé
 abrogé
@@ -2274,8 +2209,8 @@ abrogé
 abrogé
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 modifié
@@ -2344,7 +2279,7 @@ modifié
 10-96
 10-96
 
-35
+811.111
 Décision
 27.10.2010
 27.10.2010
@@ -2391,7 +2326,7 @@ Décision
 15.11.2017
 15.11.2017
 
-811.111
+34
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -2579,7 +2514,7 @@ introduit
 18-009
 18-009
 
-811.111
+35
 Décision
 16.12.2020
 16.12.2020
@@ -2626,7 +2561,7 @@ Décision
 30.06.2021
 30.06.2021
 
-36
+811.111
 Entrée en vigueur
 01.03.2021
 01.03.2021
@@ -2814,7 +2749,7 @@ modifié
 21-057
 21-057
 
-37
+811.111
 Décision
 30.06.2021
 30.06.2021
@@ -2843,8 +2778,11 @@ Décision
 30.06.2021
 30.06.2021
 30.06.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
-811.111
+36
 Entrée en vigueur
 01.08.2021
 01.08.2021
@@ -2873,6 +2811,9 @@ Entrée en vigueur
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -2907,6 +2848,9 @@ Art. 73 al. 1, d
 Art. 73 al. 2, a
 Art. 75 al. 1
 Art. 75 al. 3
+Art. 5 al. 1, d
+Art. 6a
+Art. 14a al. 2, c
 
 modifié
 modifié
@@ -2935,6 +2879,9 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
 
 21-057
 21-057
@@ -2963,10 +2910,13 @@ modifié
 21-057
 21-057
 21-057
+21-122
+21-122
+21-122
+
+37
 
 811.111
-
-38
 
 Tableau des modifications par disposition
 Elément
@@ -2986,6 +2936,7 @@ Art. 4 al. 3
 Art. 5 al. 1
 Art. 5 al. 1, c
 Art. 5 al. 1, d
+Art. 5 al. 1, d
 Art. 5 al. 1, e
 Art. 6
 Art. 6
@@ -2993,6 +2944,7 @@ Art. 6
 Art. 6 al. 1
 Art. 6 al. 1, d
 Art. 6 al. 2
+Art. 6a
 Art. 6a
 Art. 6a al. 1, d
 Art. 6b
@@ -3012,8 +2964,6 @@ Art. 11 al. 1, e
 Art. 11 al. 2
 Art. 11 al. 4
 Art. 12
-Art. 12 al. 3
-Art. 12 al. 3, c
 
 24.10.2001
 26.10.2005
@@ -3028,6 +2978,7 @@ Art. 12 al. 3, c
 15.11.2017
 15.11.2017
 27.10.2010
+24.11.2021
 27.10.2010
 27.10.2010
 27.10.2010
@@ -3036,6 +2987,7 @@ Art. 12 al. 3, c
 15.11.2017
 15.11.2017
 27.10.2010
+24.11.2021
 15.11.2017
 27.10.2010
 15.11.2017
@@ -3054,8 +3006,6 @@ Art. 12 al. 3, c
 15.11.2017
 26.10.2005
 30.06.2021
-26.10.2005
-15.11.2017
 
 Entrée en vigueur
 01.01.2002
@@ -3071,6 +3021,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2011
+01.01.2022
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3079,6 +3030,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2011
+01.01.2022
 01.01.2018
 01.01.2011
 01.01.2018
@@ -3097,8 +3049,6 @@ Entrée en vigueur
 01.01.2018
 01.01.2006
 01.08.2021
-01.01.2006
-01.01.2018
 
 Modification
 
@@ -3117,6 +3067,7 @@ modifié
 modifié
 abrogé
 introduit
+abrogé
 introduit
 modifié
 titre modifié
@@ -3125,6 +3076,7 @@ modifié
 modifié
 introduit
 introduit
+abrogé
 modifié
 introduit
 modifié
@@ -3143,8 +3095,6 @@ modifié
 abrogé
 modifié
 abrogé
-introduit
-modifié
 
 01-79
 05-124
@@ -3159,6 +3109,7 @@ modifié
 18-009
 18-009
 10-96
+21-122
 10-96
 10-96
 10-96
@@ -3167,6 +3118,7 @@ modifié
 18-009
 18-009
 10-96
+21-122
 18-009
 10-96
 18-009
@@ -3185,17 +3137,17 @@ modifié
 18-009
 05-124
 21-057
-05-124
-18-009
-
-39
 
 811.111
+
+38
 
 Elément
 
 Décision
 
+Art. 12 al. 3
+Art. 12 al. 3, c
 Art. 13
 Art. 13
 Art. 13
@@ -3205,6 +3157,7 @@ Art. 14
 Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 14a
+Art. 14a al. 2, c
 Art. 15 al. 2, f
 Art. 16 al. 1
 Art. 18
@@ -3237,10 +3190,9 @@ Art. 32 al. 2
 Art. 33 al. 3
 Art. 34
 Art. 34 al. 1
-Art. 34 al. 2
-Art. 34 al. 3
-Art. 34 al. 4
 
+26.10.2005
+15.11.2017
 27.10.2010
 16.12.2020
 30.06.2021
@@ -3250,6 +3202,7 @@ Art. 34 al. 4
 27.10.2010
 27.10.2010
 30.06.2021
+24.11.2021
 26.10.2005
 27.10.2010
 27.10.2010
@@ -3279,14 +3232,13 @@ Art. 34 al. 4
 30.06.2021
 30.06.2021
 30.06.2021
-27.10.2010
-27.10.2010
-27.10.2010
 27.10.2010
 27.10.2010
 27.10.2010
 
 Entrée en vigueur
+01.01.2006
+01.01.2018
 01.01.2011
 01.03.2021
 01.08.2021
@@ -3296,6 +3248,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.08.2021
+01.01.2022
 01.01.2006
 01.01.2011
 01.01.2011
@@ -3325,9 +3278,6 @@ Entrée en vigueur
 01.08.2021
 01.08.2021
 01.08.2021
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3336,6 +3286,8 @@ Modification
 
 Référence ROB
 
+introduit
+modifié
 modifié
 titre modifié
 abrogé
@@ -3346,6 +3298,7 @@ modifié
 modifié
 introduit
 abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -3376,11 +3329,10 @@ modifié
 modifié
 abrogé
 titre modifié
-modifié
-modifié
-modifié
 modifié
 
+05-124
+18-009
 10-96
 21-001
 21-057
@@ -3390,6 +3342,7 @@ modifié
 10-96
 10-96
 21-057
+21-122
 05-124
 10-96
 10-96
@@ -3422,18 +3375,18 @@ modifié
 10-96
 10-96
 10-96
-10-96
-10-96
-10-96
+
+39
 
 811.111
-
-40
 
 Elément
 
 Décision
 
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 34 al. 4
 Art. 34 al. 5
 Art. 35 al. 1
 Art. 36 al. 1
@@ -3475,10 +3428,10 @@ Titre 3
 Art. 57 al. 2
 Art. 58 al. 1
 Art. 58 al. 2
-Art. 58 al. 2
-Art. 58 al. 2, a
-Art. 58 al. 2, b
 
+27.10.2010
+27.10.2010
+27.10.2010
 27.10.2010
 27.10.2010
 30.06.2021
@@ -3520,11 +3473,11 @@ Art. 58 al. 2, b
 26.10.2005
 26.10.2005
 15.11.2017
-30.06.2021
-26.10.2005
-26.10.2005
 
 Entrée en vigueur
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.08.2021
@@ -3566,44 +3519,27 @@ Entrée en vigueur
 01.01.2006
 01.01.2006
 01.01.2018
-01.08.2021
-01.01.2006
-01.01.2006
 
 Modification
 
 Référence ROB
 
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
 modifié
 modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
 abrogé
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+abrogé
 modifié
 abrogé
 modifié
@@ -3617,8 +3553,25 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
+10-96
+10-96
+10-96
 10-96
 10-96
 21-057
@@ -3660,18 +3613,18 @@ abrogé
 05-124
 05-124
 18-009
-21-057
-05-124
-05-124
-
-41
 
 811.111
+
+40
 
 Elément
 
 Décision
 
+Art. 58 al. 2
+Art. 58 al. 2, a
+Art. 58 al. 2, b
 Art. 58 al. 2, c
 Art. 58 al. 2, c
 Art. 58 al. 2, d
@@ -3713,10 +3666,10 @@ Art. 64 al. 1, a
 Art. 64 al. 1, b
 Art. 65 al. 1
 Art. 65 al. 2
-Art. 65 al. 2
-Art. 65 al. 3
-Art. 65 al. 3
 
+30.06.2021
+26.10.2005
+26.10.2005
 26.10.2005
 30.06.2021
 26.10.2006
@@ -3758,11 +3711,11 @@ Art. 65 al. 3
 26.10.2005
 30.06.2021
 15.11.2017
-30.06.2021
-26.10.2005
-15.11.2017
 
 Entrée en vigueur
+01.08.2021
+01.01.2006
+01.01.2006
 01.01.2006
 01.08.2021
 01.01.2006
@@ -3803,15 +3756,15 @@ Entrée en vigueur
 01.01.2006
 01.01.2006
 01.08.2021
-01.01.2018
-01.08.2021
-01.01.2006
 01.01.2018
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -3853,10 +3806,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
 
+21-057
+05-124
+05-124
 05-124
 21-057
 05-124
@@ -3898,18 +3851,18 @@ modifié
 05-124
 21-057
 18-009
-21-057
-05-124
-18-009
+
+41
 
 811.111
-
-42
 
 Elément
 
 Décision
 
+Art. 65 al. 2
+Art. 65 al. 3
+Art. 65 al. 3
 Art. 65 al. 3
 Art. 65 al. 3
 Art. 65 al. 4
@@ -3951,10 +3904,10 @@ Art. 73 al. 1
 Art. 73 al. 1, a
 Art. 73 al. 1, b
 Art. 73 al. 1, c
-Art. 73 al. 1, d
-Art. 73 al. 1, d
-Art. 73 al. 2, a
 
+30.06.2021
+26.10.2005
+15.11.2017
 16.12.2020
 30.06.2021
 26.10.2005
@@ -3996,11 +3949,11 @@ Art. 73 al. 2, a
 15.11.2017
 26.10.2005
 26.10.2005
-26.10.2005
-30.06.2021
-26.10.2005
 
 Entrée en vigueur
+01.08.2021
+01.01.2006
+01.01.2018
 01.03.2021
 01.08.2021
 01.01.2006
@@ -4042,14 +3995,14 @@ Entrée en vigueur
 01.01.2018
 01.01.2006
 01.01.2006
-01.01.2006
-01.08.2021
-01.01.2006
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4091,10 +4044,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
 
+21-057
+05-124
+18-009
 21-001
 21-057
 05-124
@@ -4136,18 +4089,18 @@ modifié
 18-009
 05-124
 05-124
-05-124
-21-057
-05-124
-
-43
 
 811.111
+
+42
 
 Elément
 
 Décision
 
+Art. 73 al. 1, d
+Art. 73 al. 1, d
+Art. 73 al. 2, a
 Art. 73 al. 2, a
 Art. 74
 Art. 74 al. 1
@@ -4176,6 +4129,9 @@ Art. 87 al. 1
 Titre T1
 Art. T1-1
 
+26.10.2005
+30.06.2021
+26.10.2005
 30.06.2021
 26.10.2005
 26.10.2005
@@ -4205,6 +4161,9 @@ Art. T1-1
 27.10.2010
 
 Entrée en vigueur
+01.01.2006
+01.08.2021
+01.01.2006
 01.08.2021
 01.01.2006
 01.01.2006
@@ -4238,6 +4197,9 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -4265,6 +4227,9 @@ modifié
 introduit
 introduit
 
+05-124
+21-057
+05-124
 21-057
 05-124
 05-124

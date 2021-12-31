@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207872/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die beruflichen Tätigkeiten im Gesundheitswesen
 (Gesundheitsverordnung, GesV)
-vom 24.10.2001 (Stand 01.08.2021)
+vom 24.10.2001 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 in Ausführung von Artikel 14 bis 38 des Gesundheitsgesetzes vom 2. Dezember 19841) (GesG) und des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 20002) (Heilmittelgesetz, HMG) und
@@ -137,9 +137,8 @@ Fähigkeitsausweise nur nach Massgabe des Bundesrechts und des Staatsvertragsrec
 3
 
 Bei Tätigkeiten, bei denen als Bewilligungsvoraussetzung ein gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von
-Ausbildungsabschlüssen1) anerkannter Fähigkeitsausweis verlangt wird, erfolgt
-die Anerkennung von ausländischen Fähigkeitsausweisen durch die zuständige
-Stelle des Schweizerischen Roten Kreuzes. *
+Ausbildungsabschlüssen2) anerkannter Fähigkeitsausweis verlangt wird, erfolgt
+die Anerkennung von ausländischen Fähigkeitsausweisen durch die zuständige Stelle des Schweizerischen Roten Kreuzes. *
 
 1.2 Betriebsbewilligungen
 Art. 5
@@ -147,39 +146,33 @@ Bewilligungspflichtige Betriebe
 1
 Zur Führung der folgenden Betriebe ist eine Bewilligung erforderlich: *
 a
-b
-c*
-d*
-e*
-
 Apotheken,
+b
 Drogerien,
+c–d *
 …
-Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen),
-Betriebe, die Blut oder labile Blutprodukte nur lagern (Art. 34 Abs. 4
+e * Betriebe, die Blut oder labile Blutprodukte nur lagern (Art. 34 Abs. 4
 HMG).
-
 Art. 6 *
 Bewilligungsvoraussetzungen für Apotheken und Drogerien *
 1
 Für die Erteilung der Betriebsbewilligung zur Führung einer Apotheke oder einer Drogerie hat die Gesuchstellerin oder der Gesuchsteller nachzuweisen,
 dass *
 a
-b
-c
-d*
-e
-
-1)
 
 die verantwortliche Betriebsleiterin oder der verantwortliche Betriebsleiter
 über eine Berufsausübungsbewilligung verfügt,
+b
 Pläne geeigneter Räumlichkeiten und Einrichtungen unter Angabe der beabsichtigten Nutzung vorhanden sind,
+c
 ein geeignetes Qualitätssicherungssystem betrieben wird,
-genügend Personal mit hinreichender fachlicher Ausbildung eingesetzt
+d * genügend Personal mit hinreichender fachlicher Ausbildung eingesetzt
 wird,
+e
 das spezifische Betriebsrisiko durch eine Betriebshaftpflichtversicherung
 hinreichend abgedeckt ist.
+
+2)
 
 Aufgehoben durch GRB vom 31. 1. 2007 betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen, BSG 439.18
 
@@ -192,23 +185,8 @@ Aufgehoben durch GRB vom 31. 1. 2007 betreffend den Beitritt des Kantons Bern zu
 Die zusätzliche Bewilligung nach Artikel 58 Absatz 2 Buchstabe f für die Vornahme von kapillaren Blutentnahmen und Impfungen wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller nachweisen kann, dass abgeschlossene
 Räumlichkeiten sowie eine Ausrüstung für Notfallsituationen vorhanden sind. *
 Art. 6a *
-Bewilligungsvoraussetzungen für Spitex-Organisationen
-1
-Für die Erteilung der Betriebsbewilligung zur Führung einer Spitex-Organisation hat die Gesuchstellerin oder der Gesuchsteller nachzuweisen, dass
-a
-b
-c
-d*
-e
 
-die für den Bereich Pflege verantwortliche Fachperson über eine Berufsausübungsbewilligung verfügt,
-ein schlüssiges Betriebskonzept vorliegt, welches das Leistungsangebot
-umschreibt,
-ein geeignetes Qualitätssicherungssystem betrieben wird,
-genügend Personal mit hinreichender fachlicher Ausbildung eingesetzt
-wird,
-das spezifische Betriebsrisiko durch eine Betriebshaftpflichtversicherung
-hinreichend abgedeckt ist.
+…
 
 Art. 6b *
 
@@ -217,29 +195,19 @@ Blutprodukte nur lagern
 1
 Für die Erteilung der Betriebsbewilligung zur Führung eines Betriebs, der Blut
 oder labile Blutprodukte nur lagert, hat die Gesuchstellerin oder der Gesuchsteller nachzuweisen, dass
-a*
+a * dem Betrieb eine verantwortliche leitende Person vorsteht, welche die unmittelbare Aufsicht ausübt und über eine hinreichende fachliche Ausbildung verfügt,
 b
-c
-d*
-e*
-
-dem Betrieb eine verantwortliche leitende Person vorsteht, welche die unmittelbare Aufsicht ausübt und über eine hinreichende fachliche Ausbildung verfügt,
 geeignete Räumlichkeiten und Einrichtungen vorhanden sind,
+c
 ein geeignetes Qualitätssicherungssystem betrieben wird,
-die Sicherheit der Produkte gewährleistet ist,
-genügend Personal mit hinreichender fachlicher Ausbildung eingesetzt
+d * die Sicherheit der Produkte gewährleistet ist,
+e * genügend Personal mit hinreichender fachlicher Ausbildung eingesetzt
 wird.
-
 Art. 7 *
 Betriebsführung
 1
 Die Inhaberin oder der Inhaber einer Betriebsbewilligung sorgt dafür, dass der
 Betrieb vorschriftsgemäss geführt wird und die Dienstleistungen ausschliesslich durch Personen angeboten werden, die über die dafür erforderliche fachliche Qualifikation sowie über die gegebenenfalls erforderliche Berufsausübungsbewilligung verfügen.
-
-5
-
-811.111
-
 2
 
 Die Betriebsleiterin oder der Betriebsleiter eines Betriebs nach Artikel 5 Buchstaben a bis c muss den Betrieb persönlich führen und während der Öffnungszeiten in der Regel anwesend sein.
@@ -256,6 +224,10 @@ der Name der Betriebsleiterin oder des Betriebsleiters.
 Art. 7a *
 
 …
+
+5
+
+811.111
 
 Art. 8
 Inspektionen
@@ -283,20 +255,13 @@ die definitive Aufgabe der beruflichen Tätigkeit.
 2
 Inhaberinnen und Inhaber einer Betriebsbewilligung haben der zuständigen
 Stelle innert 30 Tagen zu melden
-a*
-b*
-
-Adressänderungen sowie andere wesentliche Änderungen der Betriebsräumlichkeiten und -einrichtungen,
-Geschäftsschliessungen, Handänderungen sowie Wechsel der Betriebsleitung oder der verantwortlichen Fachperson.
+a * Adressänderungen sowie andere wesentliche Änderungen der Betriebsräumlichkeiten und -einrichtungen,
+b * Geschäftsschliessungen, Handänderungen sowie Wechsel der Betriebsleitung oder der verantwortlichen Fachperson.
 
 1.5 Zuständigkeiten
 Art. 11–14 *
 
 …*
-
-811.111
-
-6
 
 Art. 14a * Gesundheitsamt
 1
@@ -306,19 +271,26 @@ Das Gesundheitsamt ist die zuständige Stelle für die Erteilung der Berufsausü
 Es ist die zuständige Stelle für die Erteilung der Betriebsbewilligung für folgende Betriebe:
 a
 b
-c
+c*
 
 Apotheken,
 Drogerien,
-Spitex-Organisationen.
+…
+
+811.111
 3
+
+6
+
 Es ist die zuständige Stelle gemäss GesG für
+
 a
 b
 
 die Inspektion der Einrichtungen und Räumlichkeiten,
-den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung des
-ambulanten Notfalldienstes und den Erlass von Verfügungen bei Streitigkeiten aus der Notfalldienstpflicht gemäss Artikel 30a GesG,
+den Ausschluss von der Notfalldienstpflicht, die ersatzweise Regelung
+des ambulanten Notfalldienstes und den Erlass von Verfügungen bei
+Streitigkeiten aus der Notfalldienstpflicht gemäss Artikel 30a GesG,
 c
 die Anordnung administrativer Massnahmen gemäss Artikel 17, 17a, 17b
 und 19a GesG,
@@ -329,35 +301,35 @@ die Entgegennahme der Informationen gemäss Artikel 49a GesG.
 4
 Es ist die zuständige Stelle für die Erteilung folgender bundesrechtlicher Bewilligungen:
 a
-b
-c
-
-1)
-2)
 
 Bewilligung für den Versandhandel mit Arzneimitteln (Art. 27 Abs. 4 des
 Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte [Heilmittelgesetz, HMG]1)),
+b
 Bewilligung für Betriebe, die Blut oder labile Blutprodukte nur lagern (Art.
 34 Abs. 4 HMG),
+c
 Bewilligung für die Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis, Formula hospitalis oder nach eigener Formel (Art.
 6 der Verordnung des Bundesrates vom 17. Oktober 2001 über die Bewilligungen im Arzneimittelbereich [Arzneimittel-Bewilligungsverordnung,
 AMBV]2)),
-
-SR 812.21
-SR 812.212.1
-
-7
-
-811.111
-
 d
-
 Ermächtigung von Beraterinnen und Beratern von Familienplanungsstellen, im Rahmen ihrer Tätigkeit die «Pille danach» abzugeben (Art. 25c der
 Verordnung des Bundesrates vom 17. Oktober 2001 über die Arzneimittel
 [Arzneimittelverordnung, VAM]3)).
 5
 Es ist für alle Berufsgruppen gemäss dieser Verordnung die zuständige Stelle
 für die Entbindung von der Schweigepflicht gemäss Artikel 8 Absatz 2 und Artikel 27 Absatz 2 GesG.
+
+1)
+2)
+3)
+
+SR 812.21
+SR 812.212.1
+SR 812.212.21
+
+7
+
+811.111
 
 2 Besondere Bestimmungen
 2.1 Ärztinnen und Ärzte
@@ -390,16 +362,6 @@ Bewilligungsvoraussetzung
 1
 Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG2)). *
 
-3)
-2)
-
-SR 812.212.21
-SR 811.11
-
-811.111
-
-8
-
 2.2 Zahnärztinnen und Zahnärzte
 Art. 17
 Tätigkeit
@@ -410,6 +372,15 @@ zur Vorbeugung, Feststellung und Behandlung von Krankheiten, Anomalien
 und Verletzungen der Zähne, des Kiefers und der Mundhöhle zu treffen. Sie
 treffen dazu die erforderlichen Massnahmen in konservierender, chirurgischer,
 prothetischer und orthopädischer Hinsicht.
+
+2)
+
+SR 811.11
+
+811.111
+
+8
+
 2
 
 Sie sind allein berechtigt, folgende Verrichtungen im Mund der Patientinnen
@@ -440,8 +411,7 @@ b
 Heilmittel herzustellen und abzugeben,
 eine Apotheke zu leiten.
 2
-Mit Bewilligung des GA sind sie zusätzlich berechtigt, kapillare Blutentnahmen
-durchzuführen sowie gesunde Personen ab 16 Jahren ohne ärztliche Verschreibung gegen folgende Krankheiten zu impfen: *
+Mit Bewilligung des GA sind sie zusätzlich berechtigt, kapillare Blutentnahmen durchzuführen sowie gesunde Personen ab 16 Jahren ohne ärztliche Verschreibung gegen folgende Krankheiten zu impfen: *
 a
 b
 c
@@ -455,11 +425,6 @@ Art. 20 *
 Bewilligungsvoraussetzung
 1
 Die Bewilligungsvoraussetzungen richten sich nach Artikel 36 MedBG.
-
-9
-
-811.111
-
 2
 
 Die zusätzliche Bewilligung nach Artikel 19 Absatz 2 wird erteilt, wenn die gesuchstellende Person über eine hinreichende fachliche Weiterbildung verfügt. *
@@ -470,20 +435,24 @@ Tätigkeit
 1
 Chiropraktorinnen und Chiropraktoren sind aufgrund der durch ihre Ausbildung erworbenen therapeutischen Techniken berechtigt
 a
-b
-c
-d
-e*
 
 nach chiropraktorischem Befund Krankheiten und Funktionsstörungen mit
 chiropraktorischen Techniken zu behandeln,
+
+9
+
+811.111
+
+b
+c
+d
+
 Manipulationen mit Impuls vorzunehmen,
 die für ihre Tätigkeit nötigen Laboruntersuchungen durchzuführen,
 eine Röntgenanlage für diagnostische Zwecke im Rahmen von Buchstabe
 a zu betreiben, sofern sie im Besitz der notwendigen Betriebsbewilligung
 gemäss der eidgenössischen Strahlenschutzgesetzgebung sind.
-…
-
+e* …
 Art. 22 *
 Bewilligungsvoraussetzung
 1
@@ -497,12 +466,30 @@ Psychotherapeutinnen und Psychotherapeuten ohne ärztliche Grundausbildung sind 
 Art. 24
 1–5
 …*
-6
 
 Bewilligungsvoraussetzungen
 
+6
+
 Die Bewilligungsvoraussetzungen richten sich nach Artikel 24 des Bundesgesetzes vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)1). *
 
+2.6 Hebammen und Entbindungspfleger *
+Art. 25
+Tätigkeit
+1
+Hebammen und Entbindungspfleger sind berechtigt,
+a
+
+Schwangere zu beraten, zu überwachen und sie auf die Geburt vorzubereiten,
+b
+die Geburt zu leiten,
+c
+die Wöchnerinnen und die Neugeborenen zu pflegen.
+d* …
+Art. 26
+Bewilligungsvoraussetzungen
+1
+Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
 1)
 
 SR 935.81
@@ -511,25 +498,6 @@ SR 935.81
 
 10
 
-2.6 Hebammen und Entbindungspfleger *
-Art. 25
-Tätigkeit
-1
-Hebammen und Entbindungspfleger sind berechtigt,
-a
-b
-c
-d*
-
-Schwangere zu beraten, zu überwachen und sie auf die Geburt vorzubereiten,
-die Geburt zu leiten,
-die Wöchnerinnen und die Neugeborenen zu pflegen.
-…
-
-Art. 26
-Bewilligungsvoraussetzungen
-1
-Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind.
 2
 
 Sie haben nachzuweisen, dass sie seit Erlangen des Diploms während mindestens zwei Jahren ihren Beruf unter fachlicher Aufsicht ausgeübt haben. Das
@@ -554,11 +522,6 @@ Art. 28
 Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines gemäss der Interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen anerkannten Diploms sind. *
-
-11
-
-811.111
-
 2
 
 Sie haben nachzuweisen, dass sie ihren Beruf seit Erlangen des Diploms
@@ -578,6 +541,11 @@ Bewegungsfunktion zu erhalten oder zu verbessern.
 Die ärztlich oder chiropraktorisch verordnete Vornahme von Manipulationen
 mit Impuls ist nur Physiotherapeutinnen und Physiotherapeuten gestattet, die
 über eine hinreichende, vom GA anerkannte Zusatzausbildung verfügen. *
+
+11
+
+811.111
+
 Art. 30
 Bewilligungsvoraussetzungen
 1
@@ -601,10 +569,6 @@ der Krankheit oder Behinderung entgegen zu wirken,
 den Patientinnen und Patienten zu ermöglichen, die Handlungsfähigkeit in
 persönlichen, sozialen und beruflichen Lebensbereichen wieder zu erlangen und zu erhalten.
 
-811.111
-
-12
-
 Art. 32
 Bewilligungsvoraussetzungen
 1
@@ -624,7 +588,13 @@ a
 
 Brillen, Kontaktlinsen und andere Sehhilfen nach ärztlicher Verordnung
 oder auf Grund optometrischer Messungen, die von einer dazu berechtigten Person vorgenommen worden sind, anzufertigen, anzupassen und abzugeben,
+
+811.111
+
+12
+
 b
+
 die für die Anpassung, das Tragen und das Pflegen von Kontaktlinsen üblichen Heilmittel abzugeben.
 2
 Der Umfang der bewilligten Tätigkeit richtet sich nach der Art des Fähigkeitsausweises. Die Berufsausübungsbewilligung nennt den Umfang der bewilligten
@@ -647,11 +617,6 @@ vornehmen. *
 
 Optometrische Messungen und Anpassungen von Kontaktlinsen sind in einem abgetrennten Raum, der die dafür erforderlichen Einrichtungen aufweist,
 durchzuführen. *
-
-13
-
-811.111
-
 4
 
 Bei Kindern unter sechzehn Jahren dürfen erstmalige optometrische Messungen und erstmalige Anpassungen von Kontaktlinsen erst nach vorgängiger augenärztlicher Untersuchung durchgeführt werden. *
@@ -669,17 +634,20 @@ Art. 36
 Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller im Besitz eines vom GA anerkannten Fähigkeitsausweises sind. *
+
+13
 2
+
+811.111
 
 Anerkannt werden
 
 a
-b*
 
 der eidgenössische Fähigkeitsausweis für gelernte Augenoptikerinnen
 und Augenoptiker, der zur Anfertigung und zum Verkauf von Brillen und
 anderen Sehhilfen berechtigt,
-der Ausweis Bachelor of Science in Optometrie (Optometristin oder Optometrist FH) oder das eidgenössische Diplom über die bestandene höhere
+b * der Ausweis Bachelor of Science in Optometrie (Optometristin oder Optometrist FH) oder das eidgenössische Diplom über die bestandene höhere
 Fachprüfung für Augenoptikerinnen und Augenoptiker, das
 1. mit Prüfungsdatum vor 1981 zur Durchführung von Refraktionsbestimmungen berechtigt,
 2. mit Prüfungsdatum ab 1981 zur Durchführung von Refraktionsbestimmungen und zur Anpassung von Kontaktlinsen berechtigt.
@@ -694,10 +662,6 @@ b
 
 Heilmittel herzustellen und abzugeben,
 eine Drogerie zu leiten.
-
-811.111
-
-14
 
 Art. 38
 Bewilligungsvoraussetzungen
@@ -721,6 +685,11 @@ d* …
 2
 In medizinischen Belangen und in der Behandlungspflege unterstehen sie der
 ärztlichen Verantwortung. Im Bereich der Rettungstechnik und der ausserklinischen Grundpflege handeln sie in eigener Verantwortung.
+
+811.111
+
+14
+
 Art. 40
 Bewilligungsvoraussetzungen
 1
@@ -742,10 +711,6 @@ b
 
 Ernährungsberatungen im Bereich der Gesundheitsvorsorge und der Gesundheitsförderung vorzunehmen,
 auf ärztliche Verordnung Patientinnen und Patienten zu beraten und Ernährungstherapien zu planen, durchzuführen und zu überwachen.
-
-15
-
-811.111
 
 Art. 42
 Bewilligungsvoraussetzungen
@@ -769,8 +734,14 @@ c
 die an für die Fussbehandlung relevanten Grundkrankheiten leiden,
 mit akralen arteriellen oder venösen Durchblutungsstörungen,
 mit Sensibilitätsstörungen.
+
+15
 2
+
+811.111
+
 Als podologische Fussbehandlungen gelten insbesondere:
+
 a
 
 die manuelle oder maschinelle unblutige Entfernung von Hühneraugen
@@ -793,11 +764,6 @@ Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über eine vom GA anerkannte Ausbildung
 verfügen. *
-
-811.111
-
-16
-
 2
 
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
@@ -816,13 +782,16 @@ spezielles Wissen über
 3
 Das GA erarbeitet Richtlinien zur Beurteilung der Ausbildung. *
 4
+5
 
 …*
 
-5
-
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
 gleichwertig sind. *
+
+811.111
+
+16
 
 2.15 Dentalhygienikerinnen und Dentalhygieniker
 Art. 45
@@ -846,11 +815,6 @@ Fachkenntnisse voraussetzen.
 f* …
 2
 Es ist ihnen untersagt, medizinische Risikopatientinnen und -patienten zu behandeln sowie Leitungs-, Lokal- und Oberflächenanästhesien durchzuführen.
-
-17
-
-811.111
-
 Art. 46
 Bewilligungsvoraussetzungen
 1
@@ -871,17 +835,24 @@ Heilpraktikerinnen und Heilpraktiker sind zur Vorbeugung, Feststellung und
 Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen auf der Basis folgender Verfahren berechtigt:
 a
 b
-c*
-d
-e
 
 Phytotherapie,
 physikalische Anwendungen der Heilpraktik von Licht, Wasser, Luft, Erde,
 Wärme, Kälte, Bewegung und Ruhe,
+
+17
+
+811.111
+
+c*
+
 Homöopathie, beschränkt auf die Anwendung potenzierter Arzneimittel im
 Bereich der funktionellen Tiefpotenztherapie,
 manuelle Therapien unter Ausschluss von Manipulationen mit Impuls,
 Ableiteverfahren.
+
+d
+e
 
 Art. 48
 Bewilligungsvoraussetzungen
@@ -893,21 +864,15 @@ verfügen. *
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
 die hinreichende Kenntnisse in den folgenden Gebieten vermittelt: *
 a
-b
-c
-d
 
 Grundwissen in Anatomie, Physiologie, Pathologie, Hygiene, Psychosomatik, Heilkräuterkunde, System und Gesetzgebung des Gesundheitswesens,
+b
 Anamnese, Gesprächsführung mit der Patientin oder dem Patienten,
+c
 klinische Untersuchungsmethoden sowie Erkennen und Differentialdiagnose ansteckender Krankheiten gemäss Epidemiengesetzgebung,
+d
 Therapieformen der Heilpraktik gemäss Artikel 47 Absatz1.
-
-811.111
-
-18
-
 3
-
 Die Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass sie ihren Beruf seit Abschluss der Ausbildung während mindestens sechs Monaten
 unter fachlicher Aufsicht ausgeübt haben.
 4
@@ -929,6 +894,11 @@ Art. 50
 Bewilligungsvoraussetzungen
 1
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellerinnen und Gesuchsteller über einen vom GA anerkannten Ausbildungsabschluss verfügen. *
+
+811.111
+
+18
+
 2
 
 Vorausgesetzt wird in der Regel eine mindestens dreijährige Fachausbildung,
@@ -950,10 +920,6 @@ Richtlinien zur Beurteilung der Ausbildung. *
 
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
 gleichwertig sind. *
-
-19
-
-811.111
 
 2.18 Akupunkteurinnen und Akupunkteure
 Art. 51
@@ -982,6 +948,11 @@ unter fachlicher Aufsicht ausgeübt haben.
 
 Die Fachkommission natürliche Heilmethoden erarbeitet zuhanden der GSI
 Richtlinien zur Beurteilung der Ausbildung. *
+
+19
+
+811.111
+
 5
 
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
@@ -996,14 +967,9 @@ a
 b
 c*
 
-Vorbeugung, Feststellung und Behandlung von Krankheiten, Verletzungen
-und anderen gesundheitlichen Störungen nach den Regeln der TCM,
+Vorbeugung, Feststellung und Behandlung von Krankheiten, Verletzungen und anderen gesundheitlichen Störungen nach den Regeln der TCM,
 Ausübung der Akupunktur, wenn die erforderlichen Kenntnisse und Fähigkeiten im Rahmen der Ausbildung erworben wurden.
 …
-
-811.111
-
-20
 
 Art. 54
 Bewilligungsvorraussetzungen
@@ -1032,6 +998,10 @@ Richtlinien zur Beurteilung der Ausbildung. *
 Das GA kann andere Ausbildungsgänge anerkennen, wenn diese mindestens
 gleichwertig sind. *
 
+811.111
+
+20
+
 2.20 Osteopathinnen und Osteopathen
 Art. 55
 Tätigkeit
@@ -1045,11 +1015,6 @@ Blockierungen und Einschränkungen der Körpersysteme durch manuelle
 Behandlung des Skeletts, der Gefässe, der Muskeln und der inneren Organe zu behandeln.
 2
 Manipulationen mit Impuls sind ihnen untersagt.
-
-21
-
-811.111
-
 Art. 56
 Bewilligungsvoraussetzungen
 1
@@ -1062,14 +1027,24 @@ Art. 57
 1
 Als Apotheke gilt jede Einrichtung, welche dem Verkehr mit Heilmitteln zur unmittelbaren, fachgerechten Versorgung der Bevölkerung, praktizierenden Fachpersonen oder der Spitäler und weiterer Einrichtungen des Gesundheitswesens dient. Es werden die folgenden Arten von Apotheken unterschieden
 a
+b
+c
+
+1)
 
 öffentliche Apotheken, die dem Publikum zugänglich sind, insbesondere
 auch im Notfalldienst,
-b
 Spitalapotheken, die dem Publikum nicht zugänglich sind,
-c
 Privatapotheken nach Artikel 32 GesG, die dem Publikum nicht zugänglich sind.
+
+BSG 439.182.6
+
+21
+
+811.111
+
 2
+
 Als Drogerie gilt jede Einrichtung, die unter fachlicher Leitung einer Drogistin
 oder eines Drogisten Detailhandel mit Arzneimitteln der Abgabekategorien D
 und E treibt. *
@@ -1083,24 +1058,10 @@ Art. 58
 
 Öffentliche Apotheken sind insbesondere berechtigt, *
 
-a*
-b*
-1)
-
-Arzneimittel vorrätig zu halten und an Patientinnen und Patienten oder an
+a * Arzneimittel vorrätig zu halten und an Patientinnen und Patienten oder an
 Personen, die zur Anwendung von Arzneimitteln berechtigt sind, abzugeben,
-…
-
-BSG 439.182.6
-
-811.111
-
-22
-
-c*
-
-mit Bewilligung des GA Arzneimittel nach Formula magistralis herzustellen
-und abzugeben,
+b* …
+c * mit Bewilligung des GA Arzneimittel nach Formula magistralis herzustellen und abzugeben,
 d * mit Bewilligung des GA Arzneimittel nach Formula officinalis in kleinen
 Mengen herzustellen und an die eigene Kundschaft abzugeben,
 e * mit Bewilligung des GA Arzneimittel aus Wirkstoffen der Stofflisten C, D
@@ -1124,12 +1085,16 @@ Spitalapotheken dienen zur Versorgung des Spitalbetriebs mit den erforderlichen 
 
 Sie sind insbesondere berechtigt, *
 
-a*
+a * Arzneimittel vorrätig zu halten und an Spitalpatientinnen und Spitalpatienten abzugeben,
+b * mit Bewilligung des GA Arzneimittel nach Formula magistralis herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben,
 
-Arzneimittel vorrätig zu halten und an Spitalpatientinnen und Spitalpatienten abzugeben,
-b * mit Bewilligung des GA Arzneimittel nach Formula magistralis herzustellen
-und an Spitalpatientinnen und Spitalpatienten abzugeben,
-c * mit Bewilligung des GA Arzneimittel nach Formula officinalis in kleinen
+811.111
+
+22
+
+c*
+
+mit Bewilligung des GA Arzneimittel nach Formula officinalis in kleinen
 Mengen herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben,
 d * mit Bewilligung des GA Arzneimittel nach eigener Formel in kleinen Mengen herzustellen und an Spitalpatientinnen und Spitalpatienten abzugeben.
 3
@@ -1139,18 +1104,11 @@ Art. 60
 Privatapotheken
 1
 Die Privatapotheken dienen den Inhaberinnen und Inhabern der Betriebsbewilligung nach Artikel 32 GesG zur Versorgung eigener Patientinnen und Patienten mit den erforderlichen Heilmitteln.
-
-23
-
-811.111
-
 Art. 61
 Drogerien
 1
 Die Drogerien sind insbesondere berechtigt,
-a*
-
-Arzneimittel der Abgabekategorien D und E vorrätig zu halten und an das
+a * Arzneimittel der Abgabekategorien D und E vorrätig zu halten und an das
 Publikum abzugeben,
 b * mit Bewilligung des GA Arzneimittel nach Formula officinalis in kleinen
 Mengen herzustellen und an die eigene Kundschaft abzugeben,
@@ -1178,6 +1136,10 @@ der übrigen Vorräte stattfinden kann. *
 
 …*
 
+23
+
+811.111
+
 3
 
 Die öffentliche Apotheke muss dem Publikum direkt zugänglich sein, insbesondere auch im Notfalldienst.
@@ -1187,24 +1149,15 @@ Die öffentliche Apotheke muss dem Publikum direkt zugänglich sein, insbesonder
 
 5
 
-Das Publikum darf keinen freien Zugriff auf Arzneimittel der Abgabekategorien
-A bis D haben. *
+Das Publikum darf keinen freien Zugriff auf Arzneimittel der Abgabekategorien A bis D haben. *
 Art. 64
 Privatapotheken
 1
 Die Privatapotheken müssen über folgende Einrichtungen verfügen
-a*
-b*
-
-geeignete Lagerräume oder Schränke zur Aufbewahrung von Arzneimitteln, zu denen Unberechtigte keinen Zugriff haben,
-einen Kühlschrank für Arzneimittel, die entsprechend aufbewahrt werden
+a * geeignete Lagerräume oder Schränke zur Aufbewahrung von Arzneimitteln, zu denen Unberechtigte keinen Zugriff haben,
+b * einen Kühlschrank für Arzneimittel, die entsprechend aufbewahrt werden
 müssen,
-
-811.111
 c
-
-24
-
 gesonderte und verschliessbare Aufbewahrungsmöglichkeit für Betäubungsmittel und betäubungsmittelähnliche Heilmittel.
 
 3.1.5 Inspektionen
@@ -1227,6 +1180,10 @@ Das GA kann im Rahmen der Marktüberwachung unentgeltlich die zur Überwachung d
 
 Es erlässt Richtlinien zur Gewährleistung einer einheitlichen Inspektionspraxis. *
 
+811.111
+
+24
+
 3.1.6 Persönliche Ausübung oder Überwachung
 Art. 66
 1
@@ -1237,10 +1194,6 @@ c * die Abgabe von Arzneimitteln der Abgabekategorien A, B und C.
 d–f * …
 2
 Von der Drogistin oder vom Drogisten persönlich vorzunehmen oder zu überwachen ist die Abgabe von Arzneimitteln der Abgabekategorie D. *
-
-25
-
-811.111
 
 3.1.7 Kontrolle
 Art. 67 *
@@ -1268,6 +1221,10 @@ Bei begründetem Verdacht auf Missbrauch ist die Arzneimittelabgabe zu verweiger
 Schwerwiegende Fälle sind sofort dem Schweizerischen Heilmittelinstitut und
 dem GA zu melden. *
 
+25
+
+811.111
+
 3.1.9 Ärztliche Verschreibungen *
 Art. 69
 Überprüfung
@@ -1275,27 +1232,16 @@ Art. 69
 Vor der Ausführung einer ärztlichen Verschreibung hat sich die Apothekerin
 oder der Apotheker zu überzeugen, dass die ärztliche Verschreibung *
 a
-b*
-c*
-d
-1)
 
 von einer berechtigten Fachperson ausgestellt wurde und deren Namen
 und Praxisadresse enthält,
-die Bezeichnung, den Wirkstoffgehalt und die galenische Form des Arzneimittels, die Grösse und Menge der abzugebenden Packungen sowie
+b * die Bezeichnung, den Wirkstoffgehalt und die galenische Form des Arzneimittels, die Grösse und Menge der abzugebenden Packungen sowie
 Angaben über die Dosierung enthält,
-datiert und im Original unterschrieben ist oder eine qualifizierte elektronische Signatur im Sinne von Artikel 14 Absatz 2 bis des Obligationenrechts
+c * datiert und im Original unterschrieben ist oder eine qualifizierte elektronische Signatur im Sinne von Artikel 14 Absatz 2 bis des Obligationenrechts
 (OR)1) aufweist,
+d
 Name und Jahrgang der Patientin oder des Patienten enthält.
-
-SR 220
-
-811.111
-
-26
-
 2
-
 Entdeckt oder vermutet die Apothekerin oder der Apotheker mögliche Wechselwirkungen mit anderen Arzneimitteln, welche die Patientin oder der Patient
 anwendet, oder einen Irrtum seitens der Fachperson, welche die ärztliche Verschreibung ausgestellt hat, so ist mit dieser unverzüglich Rücksprache zu nehmen. *
 3
@@ -1312,6 +1258,15 @@ dem GA zuzustellen. *
 
 Bei der Abgabe von kontrollierten Substanzen kann die Apothekerin oder der
 Apotheker die Identität der Patientin oder des Patienten überprüfen. *
+
+1)
+
+SR 220
+
+811.111
+
+26
+
 Art. 70 *
 Substituierung
 1
@@ -1331,15 +1286,6 @@ Eine ärztliche Verschreibung ist grundsätzlich drei Monate ab Ausstellungsdatu
 
 Ist die ärztliche Verschreibung als «Dauerrezept» gekennzeichnet, so ist sie
 ein Jahr gültig.
-
-1)
-
-SR 832.10
-
-27
-
-811.111
-
 3
 
 Die Fachperson, welche die ärztliche Verschreibung ausstellt, kann eine
@@ -1353,7 +1299,8 @@ der Apothekerin oder des Apothekers zu dokumentieren. *
 Art. 73
 Aufzeichnungen *
 1
-Die Apothekerin oder der Apotheker hat fortlaufend und in übersichtlicher Weise Aufzeichnungen zu machen über die Abgabe von *
+Die Apothekerin oder der Apotheker hat fortlaufend und in übersichtlicher
+Weise Aufzeichnungen zu machen über die Abgabe von *
 a*
 b*
 c*
@@ -1366,11 +1313,18 @@ weiteren, vom GA bezeichneten Heilmitteln, die ein besonderes Missbrauchspotenzi
 erhöhte Sorgfalt geboten ist.
 2
 Die Aufzeichnungen müssen enthalten
-a*
-
-die Namen der Patientin oder des Patienten und der Fachperson, welche
+a * die Namen der Patientin oder des Patienten und der Fachperson, welche
 die ärztliche Verschreibung ausgestellt hat,
+1)
+
+SR 832.10
+
+27
+
+811.111
+
 b
+
 Art und Menge des abgegebenen Heilmittels (im Falle von Abs. 1 Bst. b
 die genaue und vollständige Zusammensetzung),
 c
@@ -1387,18 +1341,14 @@ Art. 74
 Kennzeichnung ärztlich verschriebener Arzneimittel *
 1
 Arzneimittel sind so zu kennzeichnen, dass sie identifiziert werden können.
-Zugelassene Arzneimittel sind grundsätzlich in der Originalpackung mit der Arzneimittel-Patienteninformation als Packungsbeilage abzugeben, es sei denn,
-die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, verlange
-eine Abgabe «ohne Packung» oder «ohne Prospekt». *
-
-811.111
-
-28
-
+Zugelassene Arzneimittel sind grundsätzlich in der Originalpackung mit der
+Arzneimittel-Patienteninformation als Packungsbeilage abzugeben, es sei
+denn, die Fachperson, welche die ärztliche Verschreibung ausgestellt hat, verlange eine Abgabe «ohne Packung» oder «ohne Prospekt». *
 2
 
-Arzneimittel, die auf ärztliche Verschreibung abgegeben werden, sind mit dem
-Namen der Patientin oder des Patienten, mit dem Abgabeort sowie mit Angaben über die Dosierung zu beschriften. *
+Arzneimittel, die auf ärztliche Verschreibung abgegeben werden, sind mit
+dem Namen der Patientin oder des Patienten, mit dem Abgabeort sowie mit
+Angaben über die Dosierung zu beschriften. *
 3
 
 …*
@@ -1418,13 +1368,21 @@ und verschreibungspflichtiger Arzneimittel (Art. 27a Abs. 1 und 2 VAM) berechtig
 a
 b
 c
-d
-e
-f
+1)
 
 Ärztinnen und Ärzte,
 Zahnärztinnen und Zahnärzte,
 Chiropraktorinnen und Chiropraktoren,
+SR 812.213
+
+811.111
+
+28
+
+d
+e
+f
+
 Hebammen und Entbindungshelfer,
 Dentalhygienikerinnen und Dentalhygieniker,
 Rettungssanitäterinnen und Rettungssanitäter.
@@ -1433,9 +1391,8 @@ Apothekerinnen und Apotheker sind zur Anwendung von Arzneimitteln nach
 Artikel 19 Absatz 2 berechtigt. *
 3
 
-Das GA bestimmt die verschreibungspflichtigen Arzneimittel, welche durch die
-in Absatz 2 Buchstaben c bis f genannten Fachpersonen angewendet werden
-dürfen (Art. 27a Abs. 3 VAM). *
+Das GA bestimmt die verschreibungspflichtigen Arzneimittel, welche durch
+die in Absatz 2 Buchstaben c bis f genannten Fachpersonen angewendet werden dürfen (Art. 27a Abs. 3 VAM). *
 4
 
 Folgende Fachpersonen sind zur Anwendung nicht verschreibungspflichtiger
@@ -1446,22 +1403,12 @@ c
 d
 e
 
-1)
-
 diplomierte Pflegefachfrauen und diplomierte Pflegefachmänner,
 Podologinnen und Podologen,
 Heilpraktikerinnen und Heilpraktiker,
 Homöopathinnen und Homöopathen,
 Therapeutinnen und Therapeuten der TCM.
-
-SR 812.213
-
-29
-
-811.111
-
 5
-
 Inhaberinnen und Inhaber einer Bewilligung zur Führung einer Privatapotheke
 nach Artikel 32 GesG müssen ihre Patientinnen und Patienten darauf hinweisen, dass die Arzneimittel von ihrer Privatapotheke oder von einer öffentlichen
 Apotheke freier Wahl bezogen werden können.
@@ -1486,12 +1433,20 @@ Art. 86
 Aufsicht
 1
 Die Tätigkeiten und Betriebe des Gesundheitswesens nach dem Gesundheitsgesetz und dieser Verordnung unterstehen der Aufsicht der GSI. *
+1)
+
+BSG 154.21
+
+29
+
+811.111
+
 Art. 87
 Rechtspflege
 1
 Verfügungen der zuständigen Stelle können nach den Bestimmungen des
-Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 2) bei der
-Gesundheits-, Sozial- und Integrationsdirektorin oder beim Gesundheits-,
+Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 2) bei
+der Gesundheits-, Sozial- und Integrationsdirektorin oder beim Gesundheits-,
 Sozial- und Integrationsdirektor angefochten werden. *
 
 5 Übergangs- und Schlussbestimmungen
@@ -1501,17 +1456,6 @@ Bisher bewilligungspflichtige Tätigkeiten
 Vor Inkrafttreten dieser Verordnung ausgestellte Bewilligungen bleiben in
 Kraft, sofern die Tätigkeit des Gesundheitswesens gemäss dieser Verordnung
 bewilligungspflichtig ist.
-
-1)
-2)
-
-BSG 154.21
-BSG 155.21
-
-811.111
-
-30
-
 2
 
 Ist eine Tätigkeit des Bewilligungswesens nach dieser Verordnung neu nicht
@@ -1527,7 +1471,7 @@ erarbeiten.
 
 Gesuche für Berufsausübungsbewilligungen gemäss Artikel 2 Buchstaben q
 bis u werden ab Vorliegen der einschlägigen Richtlinien in der Reihenfolge des
-Eingangs bearbeitet. Dem KAZA wird für Gesuche um Erteilung einer Bewilli gung, die vollständig eingereicht sind, ab Vorliegen der einschlägigen Richtlinien eine Übergangsfrist für das Ausstellen der Bewilligung von sieben Monaten
+Eingangs bearbeitet. Dem KAZA wird für Gesuche um Erteilung einer Bewilligung, die vollständig eingereicht sind, ab Vorliegen der einschlägigen Richtlinien eine Übergangsfrist für das Ausstellen der Bewilligung von sieben Monaten
 gewährt.
 Art. 90
 Änderung eines Erlasses
@@ -1538,6 +1482,13 @@ Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
+
+2)
+
+Verordnung vom 15. August 1911 betreffend die Assistenten und Stellvertreter der Ärzte, Zahnärzte und Tierärzte
+BSG 155.21
+
+811.111
 2.
 3.
 4.
@@ -1546,8 +1497,14 @@ Folgende Erlasse werden aufgehoben:
 7.
 8.
 9.
+10.
+11.
+12.
+13.
+14.
 
-Verordnung vom 15. August 1911 betreffend die Assistenten und Stellvertreter der Ärzte, Zahnärzte und Tierärzte
+30
+
 Verordnung vom 3. Dezember 19965 betreffend die Ausübung der Zahnheilkunde
 Verordnung vom 10. August 1988 über die Zahntechnikerinnen und die
 Zahntechniker
@@ -1558,19 +1515,15 @@ Verordnung vom 25. Mai 1945 über die Ausübung des Krankenpflegeberufes
 Verordnung vom 14. September 1988 über die Hebammen
 Verordnung vom 4. Mai 1988 über die Physiotherapeutinnen und die Physiotherapeuten
 Verordnung vom 12. März 1986 über die Ergotherapeuten und Ergotherapeutinnen
-
-31
-
-811.111
-
-10. Verordnung vom 27. Oktober 1971 über die Fusspfleger
-11. Verordnung vom 25. September 1985 über die Ernährungsberaterinnen
+Verordnung vom 27. Oktober 1971 über die Fusspfleger
+Verordnung vom 25. September 1985 über die Ernährungsberaterinnen
 und Ernährungsberater
-12. Verordnung vom 14. September 1988 über die Psychotherapeutinnen und
+Verordnung vom 14. September 1988 über die Psychotherapeutinnen und
 die Psychotherapeuten
-13. Verordnung vom 21. März 1990 über die öffentlichen und die privaten
+Verordnung vom 21. März 1990 über die öffentlichen und die privaten
 Apotheken sowie über die Spitalapotheken (Apothekenverordnung)
-14. Drogerieverordnung vom 21. März 1990
+Drogerieverordnung vom 21. März 1990
+
 Art. 92
 Inkrafttreten
 1
@@ -1587,9 +1540,9 @@ Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-811.111
+31
 
-32
+811.111
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1812,7 +1765,7 @@ BAG-Fundstelle
 05-124
 05-124
 
-33
+811.111
 Beschluss
 26.10.2005
 26.10.2005
@@ -1860,7 +1813,7 @@ Beschluss
 26.10.2005
 26.10.2005
 
-811.111
+32
 Inkrafttreten
 01.01.2006
 01.01.2006
@@ -1999,8 +1952,8 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 
 BAG-Fundstelle
 05-124
@@ -2049,7 +2002,7 @@ BAG-Fundstelle
 05-124
 05-124
 
-811.111
+33
 Beschluss
 26.10.2005
 26.10.2005
@@ -2097,7 +2050,7 @@ Beschluss
 27.10.2010
 27.10.2010
 
-34
+811.111
 Inkrafttreten
 01.01.2006
 01.01.2006
@@ -2211,8 +2164,8 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 geändert
@@ -2286,7 +2239,7 @@ BAG-Fundstelle
 10-96
 10-96
 
-35
+811.111
 Beschluss
 27.10.2010
 27.10.2010
@@ -2334,7 +2287,7 @@ Beschluss
 16.12.2020
 16.12.2020
 
-811.111
+34
 Inkrafttreten
 01.01.2011
 01.01.2011
@@ -2523,7 +2476,7 @@ BAG-Fundstelle
 21-001
 21-001
 
-811.111
+35
 Beschluss
 16.12.2020
 16.12.2020
@@ -2571,7 +2524,7 @@ Beschluss
 30.06.2021
 30.06.2021
 
-36
+811.111
 Inkrafttreten
 01.03.2021
 01.03.2021
@@ -2760,7 +2713,7 @@ BAG-Fundstelle
 21-057
 21-057
 
-37
+811.111
 Beschluss
 30.06.2021
 30.06.2021
@@ -2784,8 +2737,11 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
-811.111
+36
 Inkrafttreten
 01.08.2021
 01.08.2021
@@ -2809,6 +2765,9 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 59 Abs. 2, b
@@ -2833,6 +2792,9 @@ Art. 73 Abs. 1, d
 Art. 73 Abs. 2, a
 Art. 75 Abs. 1
 Art. 75 Abs. 3
+Art. 5 Abs. 1, d
+Art. 6a
+Art. 14a Abs. 2, c
 
 Änderung
 geändert
@@ -2857,6 +2819,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 21-057
@@ -2881,10 +2846,13 @@ BAG-Fundstelle
 21-057
 21-057
 21-057
+21-122
+21-122
+21-122
+
+37
 
 811.111
-
-38
 
 Änderungstabelle - nach Artikel
 Element
@@ -2901,6 +2869,7 @@ Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 5 Abs. 1, c
 Art. 5 Abs. 1, d
+Art. 5 Abs. 1, d
 Art. 5 Abs. 1, e
 Art. 6
 Art. 6
@@ -2908,6 +2877,7 @@ Art. 6
 Art. 6 Abs. 1
 Art. 6 Abs. 1, d
 Art. 6 Abs. 2
+Art. 6a
 Art. 6a
 Art. 6a Abs. 1, d
 Art. 6b
@@ -2928,8 +2898,6 @@ Art. 11 Abs. 2
 Art. 11 Abs. 4
 Art. 12
 Art. 12 Abs. 3
-Art. 12 Abs. 3, c
-Art. 13
 
 Beschluss
 24.10.2001
@@ -2945,6 +2913,7 @@ Beschluss
 15.11.2017
 15.11.2017
 27.10.2010
+24.11.2021
 27.10.2010
 27.10.2010
 27.10.2010
@@ -2953,6 +2922,7 @@ Beschluss
 15.11.2017
 15.11.2017
 27.10.2010
+24.11.2021
 15.11.2017
 27.10.2010
 15.11.2017
@@ -2972,8 +2942,6 @@ Beschluss
 26.10.2005
 30.06.2021
 26.10.2005
-15.11.2017
-27.10.2010
 
 Inkrafttreten
 01.01.2002
@@ -2989,6 +2957,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2011
+01.01.2022
 01.01.2011
 01.01.2011
 01.01.2011
@@ -2997,6 +2966,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2011
+01.01.2022
 01.01.2018
 01.01.2011
 01.01.2018
@@ -3016,8 +2986,6 @@ Inkrafttreten
 01.01.2006
 01.08.2021
 01.01.2006
-01.01.2018
-01.01.2011
 
 Änderung
 Erstfassung
@@ -3033,6 +3001,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 geändert
 Titel geändert
@@ -3041,6 +3010,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -3060,8 +3030,6 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
 01-79
@@ -3077,6 +3045,7 @@ BAG-Fundstelle
 18-009
 18-009
 10-96
+21-122
 10-96
 10-96
 10-96
@@ -3085,6 +3054,7 @@ BAG-Fundstelle
 18-009
 18-009
 10-96
+21-122
 18-009
 10-96
 18-009
@@ -3104,11 +3074,11 @@ BAG-Fundstelle
 05-124
 21-057
 05-124
-18-009
-10-96
 
-39
+811.111
 Element
+Art. 12 Abs. 3, c
+Art. 13
 Art. 13
 Art. 13
 Art. 13 Abs. 1
@@ -3117,6 +3087,7 @@ Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14a
+Art. 14a Abs. 2, c
 Art. 15 Abs. 2, f
 Art. 16 Abs. 1
 Art. 18
@@ -3151,12 +3122,11 @@ Art. 34
 Art. 34 Abs. 1
 Art. 34 Abs. 2
 Art. 34 Abs. 3
-Art. 34 Abs. 4
-Art. 34 Abs. 5
-Art. 35 Abs. 1
 
-811.111
+38
 Beschluss
+15.11.2017
+27.10.2010
 16.12.2020
 30.06.2021
 26.10.2005
@@ -3165,6 +3135,7 @@ Beschluss
 27.10.2010
 27.10.2010
 30.06.2021
+24.11.2021
 26.10.2005
 27.10.2010
 27.10.2010
@@ -3194,9 +3165,6 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
-27.10.2010
-27.10.2010
-27.10.2010
 27.10.2010
 27.10.2010
 27.10.2010
@@ -3204,6 +3172,8 @@ Beschluss
 27.10.2010
 
 Inkrafttreten
+01.01.2018
+01.01.2011
 01.03.2021
 01.08.2021
 01.01.2006
@@ -3212,6 +3182,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.08.2021
+01.01.2022
 01.01.2006
 01.01.2011
 01.01.2011
@@ -3241,9 +3212,6 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3251,6 +3219,8 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+geändert
+geändert
 Titel geändert
 aufgehoben
 geändert
@@ -3260,6 +3230,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -3292,12 +3263,11 @@ aufgehoben
 Titel geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 BAG-Fundstelle
+18-009
+10-96
 21-001
 21-057
 05-124
@@ -3306,6 +3276,7 @@ BAG-Fundstelle
 10-96
 10-96
 21-057
+21-122
 05-124
 10-96
 10-96
@@ -3335,17 +3306,17 @@ BAG-Fundstelle
 21-057
 21-057
 21-057
-10-96
-10-96
-10-96
 10-96
 10-96
 10-96
 10-96
 10-96
 
-811.111
+39
 Element
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 35 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 2, b
 Art. 38 Abs. 1
@@ -3388,12 +3359,12 @@ Art. 58 Abs. 2
 Art. 58 Abs. 2
 Art. 58 Abs. 2, a
 Art. 58 Abs. 2, b
-Art. 58 Abs. 2, c
-Art. 58 Abs. 2, c
-Art. 58 Abs. 2, d
 
-40
+811.111
 Beschluss
+27.10.2010
+27.10.2010
+27.10.2010
 30.06.2021
 27.10.2010
 26.10.2005
@@ -3436,11 +3407,11 @@ Beschluss
 30.06.2021
 26.10.2005
 26.10.2005
-26.10.2005
-30.06.2021
-26.10.2006
 
 Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
 01.08.2021
 01.01.2011
 01.01.2006
@@ -3483,12 +3454,12 @@ Inkrafttreten
 01.08.2021
 01.01.2006
 01.01.2006
-01.01.2006
-01.08.2021
-01.01.2006
 
 Änderung
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -3530,11 +3501,11 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+10-96
+10-96
+10-96
 21-057
 10-96
 05-124
@@ -3577,12 +3548,12 @@ BAG-Fundstelle
 21-057
 05-124
 05-124
-05-124
-21-057
-05-124
 
-41
+811.111
 Element
+Art. 58 Abs. 2, c
+Art. 58 Abs. 2, c
+Art. 58 Abs. 2, d
 Art. 58 Abs. 2, d
 Art. 58 Abs. 2, e
 Art. 58 Abs. 2, e
@@ -3625,12 +3596,12 @@ Art. 65 Abs. 2
 Art. 65 Abs. 3
 Art. 65 Abs. 3
 Art. 65 Abs. 3
-Art. 65 Abs. 3
-Art. 65 Abs. 4
-Art. 65 Abs. 4
 
-811.111
+40
 Beschluss
+26.10.2005
+30.06.2021
+26.10.2006
 30.06.2021
 26.10.2005
 15.11.2017
@@ -3673,11 +3644,11 @@ Beschluss
 26.10.2005
 15.11.2017
 16.12.2020
-30.06.2021
-26.10.2005
-30.06.2021
 
 Inkrafttreten
+01.01.2006
+01.08.2021
+01.01.2006
 01.08.2021
 01.01.2006
 01.01.2018
@@ -3720,11 +3691,11 @@ Inkrafttreten
 01.01.2006
 01.01.2018
 01.03.2021
-01.08.2021
-01.01.2006
-01.08.2021
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3767,11 +3738,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+05-124
+21-057
+05-124
 21-057
 05-124
 18-009
@@ -3814,12 +3785,12 @@ BAG-Fundstelle
 05-124
 18-009
 21-001
-21-057
-05-124
-21-057
 
-811.111
+41
 Element
+Art. 65 Abs. 3
+Art. 65 Abs. 4
+Art. 65 Abs. 4
 Art. 65 Abs. 5
 Art. 65 Abs. 5
 Art. 66 Abs. 1
@@ -3862,12 +3833,12 @@ Art. 73 Abs. 1, d
 Art. 73 Abs. 2, a
 Art. 73 Abs. 2, a
 Art. 74
-Art. 74 Abs. 1
-Art. 74 Abs. 2
-Art. 74 Abs. 2
 
-42
+811.111
 Beschluss
+30.06.2021
+26.10.2005
+30.06.2021
 26.10.2005
 30.06.2021
 26.10.2005
@@ -3910,11 +3881,11 @@ Beschluss
 26.10.2005
 30.06.2021
 26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
 
 Inkrafttreten
+01.08.2021
+01.01.2006
+01.08.2021
 01.01.2006
 01.08.2021
 01.01.2006
@@ -3957,11 +3928,11 @@ Inkrafttreten
 01.01.2006
 01.08.2021
 01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
 
 Änderung
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4004,11 +3975,11 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+21-057
+05-124
+21-057
 05-124
 21-057
 05-124
@@ -4051,12 +4022,12 @@ BAG-Fundstelle
 05-124
 21-057
 05-124
-05-124
-05-124
-18-009
 
-43
+811.111
 Element
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 74 Abs. 2
 Art. 74 Abs. 3
 Titel 3.2.1
 Art. 75
@@ -4080,8 +4051,11 @@ Art. 87 Abs. 1
 Titel T1
 Art. T1-1
 
-811.111
+42
 Beschluss
+26.10.2005
+26.10.2005
+15.11.2017
 26.10.2005
 26.10.2005
 26.10.2005
@@ -4108,6 +4082,9 @@ Beschluss
 Inkrafttreten
 01.01.2006
 01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
 01.01.2006
 01.01.2006
 01.08.2021
@@ -4130,6 +4107,9 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4154,6 +4134,9 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+05-124
+05-124
+18-009
 05-124
 05-124
 05-124
