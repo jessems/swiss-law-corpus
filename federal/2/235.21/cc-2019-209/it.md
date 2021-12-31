@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Ordinanza del 22 marzo 2019 concernente il sistema d'informazione Ordipro (Ordinanza Ordipro)"
 lang: "it"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20190501/it/xml/fedlex-data-admin-ch-eli-cc-2019-209-20190501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2019-209-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione Ordipro
 
 (Ordinanza Ordipro)
 
-del 22 marzo 2019 (Stato 1° maggio 2019)
+del 22 marzo 2019 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -59,7 +59,7 @@ Il Protocollo DFAE e la Missione di Ginevra sono responsabili di Ordipro.
 
 <sup>3</sup> Ordipro attribuisce automaticamente un numero a ogni nuova persona registrata.
 
-<sup>4</sup> I numeri d’assicurato di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^3] sull’assicurazione per la vecchiaia e per i superstiti (numero d’assicurato) registrati in Ordipro sono verificati e, se del caso, rettificati secondo gli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^4] sull’assicurazione per la vecchiaia e per i superstiti. L’Ufficio centrale di compensazione (UCC) assegna un numero d’assicurato alle persone che ne sono prive.
+<sup>4</sup> I numeri AVS registrati in Ordipro sono verificati e, se del caso, rettificati secondo gli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^3] sull’assicurazione per la vecchiaia e per i superstiti. L’Ufficio centrale di compensazione (UCC) assegna un numero AVS alle persone che ne sono prive.[^4]
 
 ###### Art. 6 Accesso ad altri sistemi d’informazione
 
@@ -98,9 +98,9 @@ Gli enti seguenti possono trattare i dati di cui nell’allegato per gli scopi i
 - b. la Direzione del diritto internazionale pubblico: per verificare la rivendicazione di prerogative nell’ambito del diritto diplomatico e consolare;
 - c. le autorità di controllo alla frontiera: per eseguire controlli delle persone;
 - d. rappresentanze e organizzazioni internazionali specifiche di cui all’articolo 5 capoverso 2: per registrare, controllare e amministrare i dati delle persone da loro annunciate;
-- e. le autorità dell’Amministrazione federale delle dogane: per effettuare accertamenti dell’identità ed espletare i loro compiti nel quadro della legislazione doganale;
+- e. le autorità dell’Amministrazione federale delle Ufficio federale della dogana e della sicurezza dei confinie[^6]: per effettuare accertamenti dell’identità ed espletare i loro compiti nel quadro della legislazione doganale;
 - f. gli uffici cantonali di controllo dei veicoli a motore e della circolazione: per controllare i veicoli ed effettuare accertamenti sull’identità dei conducenti;
-- g. l’UCC: per assegnare il numero d’assicurato;
+- g. l’UCC: per assegnare il numero AVS[^7];
 - h. le autorità fiscali della Confederazione, dei Cantoni e dei Comuni: per effettuare accertamenti su un eventuale obbligo fiscale.
 
 <sup>4</sup> L’unità Informatica DFAE dispone dei diritti di trattamento necessari per adempiere i propri compiti.
@@ -113,15 +113,15 @@ Gli enti seguenti possono trattare i dati di cui nell’allegato per gli scopi i
 
 I dati di cui nell’allegato sono trasmessi automaticamente e in forma cifrata ai seguenti enti:
 
-- a. all’Ufficio federale di statistica: ai sensi dell’ordinanza del 30 giugno 1993[^6] sulle rilevazioni statistiche e dell’ordinanza del 21 novembre 2007[^7] sull’armonizzazione dei registri;
-- b. all’UCC: per la verifica e l’assegnazione del numero d’assicurato;
+- a. all’Ufficio federale di statistica: ai sensi dell’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche e dell’ordinanza del 21 novembre 2007[^9] sull’armonizzazione dei registri;
+- b. all’UCC: per la verifica e l’assegnazione del numero AVS;
 - c. a fedpol: per la consultazione online di cui all’articolo 6 lettera a;
 - d. alla SEM: per la consultazione online di cui all’articolo 6 lettere b e c;
 - e. alla ditta che produce le carte di legittimazione: per la produzione delle carte di legittimazione;
 - f. a coloro che forniscono prestazioni esenti da rimborso, imposta sul valore aggiunto e tasse doganali: per controllare i diritti alle prestazioni;
 - g. alle rappresentanze e alle organizzazioni internazionali specifiche di cui all’articolo 5 capoverso 2: per la conferma dei dati da loro registrati e trasmessi sulle persone da esse annunciate;
 - h. agli enti responsabili della tenuta dei registri degli abitanti: per controllare le mutazioni nel registro degli abitanti;
-- i. all’organo di riscossione di cui all’articolo 69*d* della legge federale del 24 marzo 2006[^8] sulla radiotelevisione: per la riscossione del canone radiotelevisivo;
+- i. all’organo di riscossione di cui all’articolo 69*d* della legge federale del 24 marzo 2006[^10] sulla radiotelevisione: per la riscossione del canone radiotelevisivo;
 - j. al Centro d’accoglienza – Ginevra internazionale (CAGI): per l’adempimento dei suoi compiti, in particolare per aiutare le persone interessate con le pratiche di ingresso e l’integrazione in Svizzera;
 - k. all’amministrazione delle contribuzioni del Cantone di Ginevra: per verificare l’obbligo fiscale dei titolari di una carta di legittimazione che non beneficiano di esenzioni fiscali.
 
@@ -175,13 +175,13 @@ Il Protocollo DFAE e la Missione di Ginevra emanano un regolamento per il tratta
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza Ordipro del 7 giugno 2004[^9] è abrogata.
+L’ordinanza Ordipro del 7 giugno 2004[^11] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^10]
+...[^12]
 
 ###### Art. 18 Entrata in vigore
 
@@ -209,7 +209,7 @@ Esplicitazione delle sigle contenute nella tabella
 | DDIP | Direzione del diritto internazionale pubblico |
 | Aut. contr. front. | Autorità di controllo alla frontiera |
 | OI/Rapp. int. | Organizzazioni e rappresentanze internazionali specifiche di cui all’art. 5 cpv. 2 |
-| AFD | Autorità dell’Amministrazione federale delle dogane |
+| UDSC | Amministrazione federale delle Ufficio federale della dogana e della sicurezza dei confinie |
 | CVM/SC | Uffici cantonali di controllo dei veicoli a motore e della circolazione |
 | UCC | Ufficio centrale di compensazione |
 | Autorità fiscali | Autorità fiscali della Confederazione, dei Cantoni e dei Comuni |
@@ -231,7 +231,7 @@ Diritti di trattamento
 - D Trasmissione cifrata di dati
 - [tab]
 
-| Denominazione dei campi di dati | Protocollo DFAE | Missione di Ginevra | Servizi di controllo abitanti/autorità di polizia | Assicurazione malattie GE | fedpol | SEM | Casse di compensazione | SIC | Uffici delle esecuzioni/ministeri pubblici | DP | DDIP | Aut. contr. front. | OI/Rapp. int. (visionare) | OI/Rapp. int. (precompilatore modulo) | OI/Rapp. int. (precompilatore XML) | AFD | CVM/SC | UCC | Autorità fiscali | UST | UCC | fedpol/SEM | LEGI | Prestatori di servizi esenti da tasse doganali | Feedback OI | Uffici del registro degli abitanti (eCH‑0020) | Organo di riscossione RTV | CAGI | Autorità fiscali GE |
+| Denominazione dei campi di dati | Protocollo DFAE | Missione di Ginevra | Servizi di controllo abitanti/autorità di polizia | Assicurazione malattie GE | fedpol | SEM | Casse di compensazione | SIC | Uffici delle esecuzioni/ministeri pubblici | DP | DDIP | Aut. contr. front. | OI/Rapp. int. (visionare) | OI/Rapp. int. (precompilatore modulo) | OI/Rapp. int. (precompilatore XML) | UDSC | CVM/SC | UCC | Autorità fiscali | UST | UCC | fedpol/SEM | LEGI | Prestatori di servizi esenti da tasse doganali | Feedback OI | Uffici del registro degli abitanti (eCH‑0020) | Organo di riscossione RTV | CAGI | Autorità fiscali GE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I. Panoramica |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tipo di persona | A | A | B | B | B | B | B | B | B | B | B | B | B | C | C | B | B | B | B | D | X | X | X | D | D | X | D | D | X |
@@ -568,11 +568,13 @@ Diritti di trattamento
 
 [^1]: RS 235.2
 [^2]: RS 192.12
-[^3]: RS 831.10
-[^4]: RS 831.101
+[^3]: RS 831.101
+[^4]: Nuovo testo giusta l’all. n. II 10 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^5]: Correzione del 24 apr. 2019 (RU 2019 1251).
-[^6]: RS 431.012.1
-[^7]: RS 431.021
-[^8]: RS 784.40
-[^9]: [RU 2004 2951, 2007 6657 all. n. 6 6719 all. n. 3, 2009 6937 all. 4 n. II 11, 2016 2151 n. III]
-[^10]: Le mod. possono essere consultate alla RU 2019 1089.
+[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^7]: Nuova espr. giusta l’all. n. II 10 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il testo.
+[^8]: RS 431.012.1
+[^9]: RS 431.021
+[^10]: RS 784.40
+[^11]: [RU 2004 2951, 2007 6657 all. n. 6 6719 all. n. 3, 2009 6937 all. 4 n. II 11, 2016 2151 n. III]
+[^12]: Le mod. possono essere consultate alla RU 2019 1089.
