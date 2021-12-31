@@ -4,16 +4,16 @@ sr: "741.438"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/576"
 title: "Verordnung des UVEK vom 27. September 2019 über Blaulichter und wechseltönige Zweiklanghörner"
 lang: "de"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/576/20191101/de/xml/fedlex-data-admin-ch-eli-cc-2019-576-20191101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/576/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-576-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 741.438
 
-Verordnung des UVEK<br>über Blaulichter und wechseltönige Zweiklanghörner
+Verordnung des UVEK <br>über Blaulichter und wechseltönige Zweiklanghörner
 
-vom 27. September 2019 (Stand am 1. November 2019)
+vom 27. September 2019 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
@@ -85,7 +85,7 @@ Als Fahrzeuge der Polizei und des Zolls gelten:
 - d. Fahrzeuge des Zolls, die für polizeiliche Aufgaben eingesetzt werden;
 - e. Einsatzfahrzeuge der Transportpolizei nach dem Bundesgesetz vom 18. Juni 2010[^6] über die Sicherheitsorgane der Transportunternehmen im öffentlichen Verkehr.
 
-<sup>2</sup> Die Eidgenössische Zollverwaltung bezeichnet die Fahrzeuge nach Absatz 1 Buchstabe d.
+<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit[^7] bezeichnet die Fahrzeuge nach Absatz 1 Buchstabe d.
 
 ###### Art. 6 Den Fahrzeugen von Feuerwehr und Sanität gleichgestellte Fahrzeuge
 
@@ -152,3 +152,4 @@ Die Verordnung tritt am 1. November 2019 in Kraft.
 [^4]: Diese Richtlinien können kostenlos bezogen werden beim Interverband für Rettungswesen, Haus der Kantone, Speichergasse 6, 3001 Bern.
 [^5]: SN EN 13976, 2011, Rettungssysteme – Inkubatortransport – Teil 1 und Teil 2. Diese Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^6]: SR 745.2
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
