@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/202039/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/246800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Gesetz
 über den Finanz- und Lastenausgleich (FILAG)
-vom 27.11.2000 (Stand 01.07.2020)
+vom 27.11.2000 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 113 Absatz 3 der Kantonsverfassung 1),
+in Ausführung von Artikel 113 Absatz 3 der Kantonsverfassung1),
 auf Antrag des Regierungsrates,
 beschliesst:
 
@@ -31,20 +31,17 @@ Art. 2
 Grundsätze
 1
 Dieses Gesetz orientiert sich bei der Regelung des Finanz- und Lastenausgleichs an den folgenden Grundsätzen: *
-a*
+a * effiziente und bürgernahe Aufgabenteilung zwischen Kanton und Gemeinden,
 b
-c
-d
-e
-f
-
-effiziente und bürgernahe Aufgabenteilung zwischen Kanton und Gemeinden,
 Transparenz,
+c
 Wirksamkeit,
+d
 fiskalische Äquivalenz,
+e
 Trennung zwischen Ausgleichs- und Anreizwirkung der Instrumente,
+f
 Förderung der interkommunalen Zusammenarbeit.
-
 Art. 3
 Geltungsbereich
 1
@@ -64,8 +61,7 @@ BSG 101.1
 Art. 4 *
 Erfolgskontrolle
 1
-Der Regierungsrat überprüft mindestens alle vier Jahre die Auswirkungen dieses Gesetzes und legt dem Grossen Rat anschliessend einen Bericht oder
-eine Vorlage zur Änderung dieses Gesetzes vor.
+Der Regierungsrat überprüft mindestens alle vier Jahre die Auswirkungen dieses Gesetzes und legt dem Grossen Rat anschliessend einen Bericht oder eine Vorlage zur Änderung dieses Gesetzes vor.
 
 2 Finanzausgleich
 2.1 Grundlagen
@@ -92,14 +88,14 @@ Art. 8
 Harmonisierter Steuerertrag
 1
 Der harmonisierte Steuerertrag ist die Summe des harmonisierten ordentlichen Steuerertrags der natürlichen und juristischen Personen, der harmonisierten Liegenschaftssteuer der Gemeinde und des finanziellen Ausgleichs an die
-Gemeinde nach Artikel 2a des Steuergesetzes vom 21. Mai 2000 (StG) 1). *
+Gemeinde nach Artikel 2a des Steuergesetzes vom 21. Mai 2000 (StG)2). *
 2
 
 Der harmonisierte ordentliche Steuerertrag der natürlichen Personen wird ermittelt, indem der Gesamtsteuerertrag der ordentlichen Gemeindesteuern
 durch die Steueranlage der Gemeinde für natürliche Personen geteilt und mit
 dem Harmonisierungsfaktor für natürliche Personen multipliziert wird. Vorbehalten bleibt Artikel 14. *
 
-1)
+2)
 
 BSG 661.11
 
@@ -164,7 +160,7 @@ sparsam erfüllen können. Sie wird durch den Kanton finanziert.
 Anspruch auf eine Mindestausstattung haben Gemeinden, welche nach dem
 Disparitätenabbau einen HEI unter einer bestimmten Mindesthöhe aufweisen.
 Der Regierungsrat legt die für den Vollzug massgebende Mindesthöhe des HEI
-in der Bandbreite von 75 bis 90 fest. Die Mindestausstattung gleicht die Diffe renz des HEI einer Gemeinde zur festgelegten Mindesthöhe aus.
+in der Bandbreite von 75 bis 90 fest. Die Mindestausstattung gleicht die Differenz des HEI einer Gemeinde zur festgelegten Mindesthöhe aus.
 3–5
 
 …*
@@ -184,17 +180,15 @@ Besonders belasteten Gemeinden wird der hohe, strukturell bedingte finanzielle A
 Zu diesem Zweck werden die folgenden Instrumente eingesetzt: *
 
 a
-b
-c*
-d*
 
 Entlastung der Gemeinden mit Zentrumsfunktionen durch Berücksichtigung der Zentrumslasten bei der Berechnung des Finanzausgleichs (Art.
 14),
+b
 pauschale Abgeltung der Zentrumslasten der Gemeinden Bern, Biel und
 Thun durch einen Zuschuss (Art. 15),
-Zuschüsse an Gemeinden mit übermässigen geografisch-topografischen
+c * Zuschüsse an Gemeinden mit übermässigen geografisch-topografischen
 Lasten (Art. 18),
-Zuschüsse an Gemeinden mit soziodemografischen Lasten (Art. 21a).
+d * Zuschüsse an Gemeinden mit soziodemografischen Lasten (Art. 21a).
 
 3.2 Gemeinden mit Zentrumsfunktionen
 Art. 13
@@ -301,7 +295,8 @@ Der Zuschuss wird durch den Kanton finanziert.
 Der Regierungsrat bestimmt die jährlich für die Gewährung der Zuschüsse
 zur Verfügung stehenden Mittel im Rahmen des Voranschlags. Die Summe der
 Zuschüsse entspricht in der Regel den Lasten, welche die Gemeinden als
-Selbstbehalt bei der Finanzierung der Sozialhilfe zu tragen haben.
+Selbstbehalt bei der Finanzierung des Aufgabenbereichs Soziales zu tragen
+haben. *
 3
 
 Auf einen Zuschuss in bestimmter Höhe besteht kein Rechtsanspruch.
@@ -318,8 +313,8 @@ Der Zuschuss wird ohne Zweckbindung ausgerichtet.
 Art. 22 *
 Anwendungsbereich
 1
-Die Aufgabenbereiche Lehrergehälter, Sozialhilfe, Ergänzungsleistungen, öffentlicher Verkehr, Familienzulagen für Nichterwerbstätige und die Lastenverschiebungen aufgrund einer neuen Aufgabenteilung werden durch Kanton und
-Gemeinden in Form eines Lastenausgleichs finanziert. Dieser wird jährlich vollzogen.
+Die Aufgabenbereiche Lehrergehälter, Soziales, Ergänzungsleistungen, öffentlicher Verkehr, Familienzulagen für Nichterwerbstätige und die Lastenverschiebungen aufgrund einer neuen Aufgabenteilung werden durch Kanton und
+Gemeinden in Form eines Lastenausgleichs finanziert. Dieser wird jährlich vollzogen. *
 Art. 23
 Grundlagen
 1
@@ -339,8 +334,8 @@ Lehrergehälter Volksschule
 1 Kostenaufteilung Kanton–Gemeinden *
 1
 Die Aufwendungen gemäss Artikel 24 Absatz 1 des Gesetzes vom 20. Januar
-1993 über die Anstellung der Lehrkräfte (LAG) 1) und Artikel 14e Absatz 1 des
-Volksschulgesetzes vom 19. März 1992 (VSG) 2) werden zu 30 Prozent durch
+1993 über die Anstellung der Lehrkräfte (LAG) 3) und Artikel 14e Absatz 1 des
+Volksschulgesetzes vom 19. März 1992 (VSG) 4) werden zu 30 Prozent durch
 die Gesamtheit der Gemeinden und zu 70 Prozent durch den Kanton finanziert.
 Sie werden pro Schuljahr erhoben und abgerechnet. *
 2
@@ -356,8 +351,8 @@ Er finanziert zudem einen Anteil von 20 Prozent der Aufwendungen gemäss
 Absatz 1, welcher nach der Schülerzahl sowie den geografisch-topografischen
 und soziodemografischen Belastungen der Gemeinden abgestuft wird. Der Anteil wird an die jeweilige Wohnsitzgemeinde ausgerichtet.
 
-1)
-2)
+3)
+4)
 
 BSG 430.250
 BSG 432.210
@@ -391,7 +386,8 @@ die Lage der Gemeinde im Sprachgebiet,
 die topografischen Verhältnisse und die Siedlungsstruktur,
 den Anteil der Schülerinnen und Schüler an der Bevölkerung.
 3
-Die Erhöhung der Kantonsanteile gemäss Absatz 1 beträgt gesamthaft höchstens ein Prozent der Aufwendungen gemäss Artikel 24 Absatz 1.
+Die Erhöhung der Kantonsanteile gemäss Absatz 1 beträgt gesamthaft
+höchstens ein Prozent der Aufwendungen gemäss Artikel 24 Absatz 1.
 4
 
 Die dabei durch den Kanton zusätzlich übernommenen Aufwendungen werden in die Berechnung der Kostenaufteilung gemäss Artikel 24 Absatz 1 einbezogen.
@@ -457,14 +453,14 @@ Kanton den Gehaltskostenbeitrag nach Artikel 24b Absatz 2.
 Er leistet zudem der Schulortsgemeinde einen Anteil von 30 Prozent des eingenommenen Schulgeldbeitrags als Beitrag für den Schulbetrieb und die Schulinfrastruktur. Wird kein Schulgeldbeitrag eingenommen, entspricht der Beitrag
 30 Prozent des jeweiligen Ansatzes gemäss dem Regionalen Schulabkommen
 vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden
-und Ausrichtung von Beiträgen (RSA)1).
+und Ausrichtung von Beiträgen (RSA)5).
 Art. 24e * 5.2 Bernische Schülerinnen und Schüler
 1
 Wenn der Kanton für eine bernische Schülerin oder einen bernischen Schüler
 in einem ausserkantonalen Ausbildungsgang einen Schulgeldbeitrag von mehr
 als 4000 Franken zu leisten hat, stellt er der Wohnsitzgemeinde folgende Anteile des bezahlten Schulgeldbeitrags in Rechnung:
 a
-1)
+5)
 
 35 Prozent als Gehaltskostenbeitrag,
 BSG 439.14
@@ -489,13 +485,58 @@ Der Anteil gemäss Artikel 24 Absatz 4 wird nicht an die jeweilige Wohnsitzgemei
 
 …*
 
-Art. 25
-Sozialhilfe *
+Art. 24g * 7 Talentförderung
 1
-Die für den Lastenausgleich massgebenden Aufwendungen gemäss Sozialhilfegesetzgebung werden zu 50 Prozent vom Kanton und zu 50 Prozent durch
-die Gesamtheit der Gemeinden finanziert. *
+Für den Schulbesuch gemäss Artikel 7a Absatz 2 VSG6) trägt der Kanton den
+Gehaltskostenbeitrag gemäss Artikel 24b Absatz 2.
 2
 
+Die dabei durch den Kanton zusätzlich übernommenen Aufwendungen werden in die Berechnung der Kostenaufteilung gemäss Artikel 24 Absatz 1 einbezogen.
+3
+
+Der Anteil gemäss Artikel 24 Absatz 4 wird an die jeweilige Wohnsitzgemeinde ausgerichtet.
+4
+
+Besucht ein Kind die Volksschule nicht in der Gemeinde, in der es seinen zivilrechtlichen Wohnsitz hat, so hat die Wohnsitzgemeinde der Schulortsgemeinde einen Beitrag für den Schulbetrieb und die Schulinfrastruktur zu entrichten.
+5
+
+Der Beitrag für den Schulbetrieb und die Schulinfrastruktur richtet sich nach
+den durchschnittlichen Kosten aller Gemeinden für den Schulbetrieb und die
+Schulinfrastruktur. Der Kanton erhebt diese Kosten periodisch neu.
+6
+
+Die beteiligten Gemeinden können abweichende Regelungen vereinbaren.
+
+Art. 25
+Soziales *
+1
+Die für den Lastenausgleich Soziales massgebenden Aufwendungen werden
+zu 50 Prozent vom Kanton und zu 50 Prozent durch die Gesamtheit der
+Gemeinden finanziert. *
+
+6)
+
+BSG 432.210
+
+11
+
+631.1
+
+1a
+
+Über den Lastenausgleich Soziales werden die massgebenden Aufwendungen gemäss den folgenden Erlassen abgerechnet: *
+a
+
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)7),
+b
+Gesetz vom 3. Dezember 2019 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)8),
+c
+Gesetz vom 9. März 2021 über die sozialen Leistungsangebote (SLG)9),
+d
+Gesetz vom 3. Dezember 2020 über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf (KFSG)10),
+e
+Artikel 21o Absatz 1 VSG.
+2
 Massgebend für die Bestimmung der Gemeindeanteile ist die Wohnbevölkerung.
 3
 
@@ -511,7 +552,7 @@ Sozialversicherung EL
 Die für den Lastenausgleich massgebenden Aufwendungen gemäss Artikel
 15 des Einführungsgesetzes vom 27. November 2008 zum Bundesgesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(EG ELG)1) werden zu 50 Prozent vom Kanton und zu 50 Prozent durch die
+(EG ELG)11) werden zu 50 Prozent vom Kanton und zu 50 Prozent durch die
 Gesamtheit der Gemeinden finanziert. *
 2
 
@@ -521,31 +562,40 @@ Massgebend für die Bestimmung der Gemeindeanteile ist die Wohnbevölkerung.
 Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel
 K berechnet.
 
-1)
+7)
 
+BSG 860.1
+BSG 861.1
+9)
+BSG 860.2
+10)
+BSG 213.319
+11)
 BSG 841.31
-
-11
+8)
 
 631.1
+
+12
 
 Art. 29
 Öffentlicher Verkehr
 1
 An den Abgeltungen des Kantons für Investitionen und Betrieb sowie an den
 Finanzhilfen für Tarifmassnahmen und den touristischen Verkehr gemäss den
-Artikeln 4, 5, 6, 8 und 9 des Gesetzes vom 16. September 1993 über den öf fentlichen Verkehr1) beteiligt sich die Gesamtheit der Gemeinden zu einem Drittel.
+Artikeln 4, 5, 6, 8 und 9 des Gesetzes vom 16. September 1993 über den öffentlichen Verkehr12) beteiligt sich die Gesamtheit der Gemeinden zu einem
+Drittel.
 2
 
 Massgebend für die Bestimmung der Gemeindeanteile sind zu zwei Dritteln
 das Verkehrsangebot und zu einem Drittel die Wohnbevölkerung.
 3
 
-Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel L
-berechnet.
+Die Gemeindeanteile werden nach der im Anhang wiedergegebenen Formel
+L berechnet.
 Art. 29a * Familienzulagen für Nichterwerbstätige
 1
-Die für den Lastenausgleich massgebenden Aufwendungen für die Zulagenordnung für Nichterwerbstätige gemäss Gesetz vom 11. Juni 2008 über die Familienzulagen (KFamZG)2) werden zu 50 Prozent vom Kanton und zu 50 Prozent durch die Gesamtheit der Gemeinden finanziert.
+Die für den Lastenausgleich massgebenden Aufwendungen für die Zulagenordnung für Nichterwerbstätige gemäss Gesetz vom 11. Juni 2008 über die Familienzulagen (KFamZG)13) werden zu 50 Prozent vom Kanton und zu 50 Prozent durch die Gesamtheit der Gemeinden finanziert.
 2
 
 Massgebend für die Bestimmung der Gemeindeanteile ist die Wohnbevölkerung.
@@ -572,15 +622,15 @@ Die Gemeindeanteile bzw. Zuschüsse werden nach der im Anhang wiedergegebenen Fo
 Der Regierungsrat kann die massgebende Summe der Gemeinden gemäss
 Absatz 1 periodisch an die teuerungsbedingte Kostenentwicklung anpassen.
 
-1)
-2)
+12)
+13)
 
 BSG 762.4
 BSG 832.71
 
-631.1
+13
 
-12
+631.1
 
 5 Entharmonisierungsverbot
 Art. 30
@@ -628,9 +678,9 @@ Kontrollen in den Gemeinden durchführen und gegebenenfalls Ausgleichsleistungen
 falscher Berechnungsgrundlagen festgesetzt worden sind, bis fünf Jahre nach
 Festsetzung durch Verfügung korrigieren.
 
-13
-
 631.1
+
+14
 
 3
 
@@ -677,9 +727,9 @@ bzw. der Bilanzfehlbetrag pro Kopf.
 
 Gemeinden mit einem HEI von mindestens 120 werden die geografisch-topografischen Zuschüsse gekürzt. Der Regierungsrat legt den Umfang der Kürzung durch Verordnung fest.
 
-631.1
+15
 
-14
+631.1
 
 Art. 35a * Kürzung von Leistungen
 1
@@ -720,15 +770,15 @@ den Regierungsrat als zuständig erklärt.
 
 3
 
-Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
+Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)14). *
 
-1)
+14)
 
 BSG 155.21
 
-15
-
 631.1
+
+16
 
 Art. 38
 Verjährung
@@ -774,9 +824,9 @@ für die Steuerpflichtigen nicht zu einer Erhöhung der Steuerbelastung führen.
 Die Gemeinden haben die durch die Steuerbelastungsverschiebung bedingte
 Entlastungen vollumfänglich an die Steuerpflichtigen weiterzugeben.
 
-631.1
+17
 
-16
+631.1
 
 Art. 42
 Sanktionsmöglichkeit
@@ -819,9 +869,9 @@ Steueranlage gemäss Artikel 43 erhöht. Dies ergibt die technische Steuerbasis.
 Ausgehend von der technischen Basis gemäss Absatz 1 sind die Auswirkungen der Neuordnung des Finanz- und Lastenausgleichs zu berücksichtigen.
 Dies ergibt die theoretische Steuerbasis.
 
-17
-
 631.1
+
+18
 
 3
 
@@ -874,9 +924,9 @@ gegenüber dem Referenzzustand entspricht.
 
 Auf Gemeinden mit Zentrumsfunktionen finden die Absätze 1 und 2 keine Anwendung.
 
-631.1
+19
 
-18
+631.1
 
 4
 
@@ -928,22 +978,20 @@ Mittel des bisherigen Finanzausgleichsfonds
 Bei Inkrafttreten dieses Gesetzes werden die Mittel des Finanzausgleichsfonds gemäss Artikel 7 des Gesetzes vom 9. Dezember 1991 über den Finanzausgleich in eine neue Spezialfinanzierung Fonds für Sonderfälle gemäss den
 Bestimmungen der Finanzhaushaltgesetzgebung überführt.
 
-19
-
 631.1
+
+20
 
 2
 
 Die Spezialfinanzierung Fonds für Sonderfälle hat folgende Zweckbestimmung:
-a*
-
-Finanzierung der Differenzzahlungen für die Begrenzung der maximalen
+a * Finanzierung der Differenzzahlungen für die Begrenzung der maximalen
 Belastung aufgrund der Wirkungen dieses Gesetzes,
 b
 Massnahmen für besondere Härtefälle,
 c * Ausgleich bei Zusammenlegung gemäss Artikel 34 Absatz 1 sowie Finanzhilfen an Gemeindezusammenschlüsse nach dem Gesetz vom 25.
 November 2004 zur Förderung von Gemeindezusammenschlüssen
-(Gemeindefusionsgesetz, GFG)1),
+(Gemeindefusionsgesetz, GFG)15),
 d
 zusätzliche Massnahmen zur Förderung der Grundsätze und Zielsetzungen dieses Gesetzes,
 e * vollständige oder teilweise Finanzierung von Korrekturen gemäss Artikel
@@ -972,38 +1020,31 @@ Der Regierungsrat regelt durch Verordnung die zum Vollzug dieses Gesetzes
 notwendigen Ausführungsbestimmungen. Er bestimmt namentlich *
 a
 b
-1)
+15)
 
 die Zuständigkeiten und die Organisation für den Vollzug,
 die massgebenden Steuerarten,
 BSG 170.12
 
-631.1
-c
-d*
-e*
-f*
-g
-h*
-i*
-k*
-l*
+21
 
-20
+631.1
+
+c
 
 das Verfahren zur Ermittlung der Wohnbevölkerung und des Steuerertrages,
-den Harmonisierungsfaktor gemäss Artikel 8 Absatz 3 und den massgebenden Satz der Liegenschaftssteuern gemäss Artikel 8 Absatz 4,
-den für den Vollzug massgebenden Prozentsatz des Disparitätenabbaus,
-die für den Vollzug der Mindestausstattung massgebende Mindesthöhe
+d * den Harmonisierungsfaktor gemäss Artikel 8 Absatz 3 und den massgebenden Satz der Liegenschaftssteuern gemäss Artikel 8 Absatz 4,
+e * den für den Vollzug massgebenden Prozentsatz des Disparitätenabbaus,
+f * die für den Vollzug der Mindestausstattung massgebende Mindesthöhe
 des HEI,
+g
 die Berichterstattung gemäss Artikel 15 Absatz 2,
-die Anspruchsvoraussetzungen und das Verfahren zur Berechnung der
+h * die Anspruchsvoraussetzungen und das Verfahren zur Berechnung der
 geografisch-topografischen sowie der soziodemografischen Zuschüsse,
-die Anspruchsvoraussetzungen und das Verfahren zur Berechnung der
+i * die Anspruchsvoraussetzungen und das Verfahren zur Berechnung der
 Anteile gemäss Artikel 24 Absatz 3,
-die Grundlagen, die Kriterien und das Verfahren zur Kürzung oder Verweigerung von Zuschüssen,
-die Abstufung der Beiträge gemäss Artikel 34.
-
+k * die Grundlagen, die Kriterien und das Verfahren zur Kürzung oder Verweigerung von Zuschüssen,
+l * die Abstufung der Beiträge gemäss Artikel 34.
 Art. 53
 Änderung von Erlassen
 1
@@ -1011,51 +1052,52 @@ Folgende Erlasse werden geändert:
 1.
 
 Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
-Zivil- und Strafsachen (GOG)1):
-2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG) 2):
-3. Naturschutzgesetz vom 15. September 19923):
-4. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) 4):
+Zivil- und Strafsachen (GOG)16):
+2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG)17):
+3. Naturschutzgesetz vom 15. September 199218):
+4. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG)19):
 5. Gesetz vom 23. Mai 1989 über Beiträge an Schiessanlagen und an das
-ausserdienstliche Schiesswesen5):
-6. Steuergesetz (StG)6):
-7. Gesetz vom 6. Juni 1982 über See- und Flussufer7):
-8. Gesetz vom 2. Februar 1964 über Bau und Unterhalt der Strassen 8):
-9. Gesetz vom 16. September 1993 über den öffentlichen Verkehr 9):
-10. Gesundheitsgesetz vom 2. Dezember 198410):
-1)
+ausserdienstliche Schiesswesen20):
+6. Steuergesetz (StG)21):
+7. Gesetz vom 6. Juni 1982 über See- und Flussufer22):
+8. Gesetz vom 2. Februar 1964 über Bau und Unterhalt der Strassen23):
+9. Gesetz vom 16. September 1993 über den öffentlichen Verkehr24):
+10. Gesundheitsgesetz vom 2. Dezember 198425):
+16)
 
 Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1
-2)
+17)
 Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG 423.11
-3)
+18)
 BSG 426.11
-4)
+19)
 BSG 430.250
-5)
+20)
 BSG 525.2
-6)
+21)
 BSG 661.11
-7)
+22)
 BSG 704.1
-8)
+23)
 Aufgehoben durch Strassengesetz vom 4. 6. 2008, BSG 732.11
-9)
+24)
 BSG 762.4
-10)
+25)
 BSG 811.01
-
-21
 
 631.1
 
+22
+
 11. Gesetz vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe
-(Spitalgesetz, SpG)1):
-12. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)2):
-13. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)3):
+(Spitalgesetz, SpG)26):
+12. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)27):
+13. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)28):
 14. Gesetz vom 16. November 1989 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELGK)4):
-15. Gesetz vom 12. Februar 1990 über die Förderung des Tourismus (TFG) 5):
+Hinterlassenen- und Invalidenversicherung (ELGK)29):
+15. Gesetz vom 12. Februar 1990 über die Förderung des Tourismus
+(TFG)30):
 Art. 54
 Aufhebung von Erlassen
 1
@@ -1082,22 +1124,21 @@ Einwohnergemeinden ihren Anteil an den vom Kanton Bern an den Bund zu
 entrichtenden Beitrag an die Alters- und Hinterlassenenversicherung für das
 verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
 
-1)
-2)
-3)
-4)
-
-5)
+26)
 
 Aufgehoben, jetzt Spitalversorgungsgesetz vom 13. 6. 2013; BSG 812.11
 BSG 841.11
 BSG 841.21
+29)
 Aufgehoben durch EinführungsG vom 27. 11. 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG 841.31
+30)
 Aufgehoben durch Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211
+27)
+28)
+
+23
 
 631.1
-
-22
 
 T2 Übergangsbestimmung der Änderung vom 28.11.2006 (BAG 0785) *
 Art. T2-1 *
@@ -1141,9 +1182,9 @@ Die maximale Mehrbelastung einer Gemeinde aufgrund der Wirkung dieser
 Änderung gegenüber dem Referenzzustand gemäss Ziffer 8 beträgt 2,0 Steueranlagezehntel. Gemeinden, deren Mehrbelastung diese Begrenzung übersteigt, erhalten während fünf Jahren die Differenz gemäss Ziffer 9 erstattet. Die
 Differenzzahlungen werden aus dem Fonds für Sonderfälle finanziert.
 
-23
-
 631.1
+
+24
 
 7
 
@@ -1183,14 +1224,13 @@ Sofern im Jahr des Inkrafttretens dieser Änderung die Veränderung der Steueran
 des Voranschlags zuständig.
 14
 
-Die Kantonsbeiträge an Agglomerationsprojekte gemäss Artikel 62 SG stellen
-keine Lastenverschiebung dar und werden deshalb nicht in die Globalbilanz
+Die Kantonsbeiträge an Agglomerationsprojekte gemäss Artikel 62 SG stellen keine Lastenverschiebung dar und werden deshalb nicht in die Globalbilanz
 aufgenommen.
 
-631.1
+25
 Bern, 10. Juni 2014
 
-24
+631.1
 Im Namen des Grossen Rates
 Die Präsidentin: Struchen
 Der Generalsekretär: Trees
@@ -1201,9 +1241,9 @@ Die Artikel 40 bis 44, 52 und 53 Ziff. 6
 Auf den 1. Januar 2002:
 Alle übrigen Artikel
 
-25
-
 631.1
+
+26
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1426,7 +1466,7 @@ BAG-Fundstelle
 11-105
 11-105
 
-631.1
+27
 Beschluss
 01.02.2011
 01.02.2011
@@ -1474,7 +1514,7 @@ Beschluss
 29.01.2020
 29.01.2020
 
-26
+631.1
 Inkrafttreten
 01.01.2012
 01.08.2012
@@ -1663,41 +1703,76 @@ BAG-Fundstelle
 20-015
 20-015
 
-27
+631.1
 Beschluss
 09.03.2020
 09.03.2020
 09.03.2020
 09.03.2020
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+10.06.2021
 
-631.1
+28
 Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 8 Abs. 2a
 Art. 8 Abs. 3
+Art. 21b Abs. 2
+Art. 22 Abs. 1
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 1a
+Anhang 1
+Art. 24g
 
 Änderung
 geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+Inhalt geändert
+eingefügt
 
 BAG-Fundstelle
 20-074
 20-074
 20-074
 20-074
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-102
+
+29
 
 631.1
-
-28
 
 Änderungstabelle - nach Artikel
 Element
@@ -1732,7 +1807,9 @@ Art. 21
 Titel 3.4
 Art. 21a
 Art. 21b
+Art. 21b Abs. 2
 Art. 22
+Art. 22 Abs. 1
 Art. 24
 Art. 24
 Art. 24 Abs. 1
@@ -1741,8 +1818,6 @@ Art. 24a Abs. 1
 Art. 24a Abs. 5
 Art. 24b
 Art. 24b Abs. 1
-Art. 24c
-Art. 24c
 
 Beschluss
 27.11.2000
@@ -1776,7 +1851,9 @@ Beschluss
 01.02.2011
 01.02.2011
 01.02.2011
+09.03.2021
 01.02.2011
+09.03.2021
 01.02.2011
 21.03.2012
 29.01.2008
@@ -1785,8 +1862,6 @@ Beschluss
 29.01.2020
 01.02.2011
 21.03.2012
-01.02.2011
-10.06.2014
 
 Inkrafttreten
 01.10.2001
@@ -1820,7 +1895,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2022
 01.01.2012
+01.01.2022
 01.08.2012
 01.08.2013
 01.08.2008
@@ -1829,8 +1906,6 @@ Inkrafttreten
 01.03.2020
 01.08.2012
 01.08.2013
-01.08.2012
-01.08.2017
 
 Änderung
 Erstfassung
@@ -1866,6 +1941,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -1873,8 +1950,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
-Titel geändert
 
 BAG-Fundstelle
 01-48
@@ -1908,7 +1983,9 @@ BAG-Fundstelle
 11-105
 11-105
 11-105
+21-121
 11-105
+21-121
 11-105
 12-61
 08-75
@@ -1917,11 +1994,11 @@ BAG-Fundstelle
 20-015
 11-105
 12-61
-11-105
-15-12
 
-29
+631.1
 Element
+Art. 24c
+Art. 24c
 Art. 24c Abs. 1
 Art. 24c Abs. 2
 Art. 24c Abs. 3
@@ -1930,8 +2007,12 @@ Art. 24d
 Art. 24e
 Art. 24f
 Art. 24f Abs. 4
+Art. 24g
+Art. 25
 Art. 25
 Art. 25 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 1a
 Art. 26
 Art. 27
 Art. 28 Abs. 1
@@ -1961,15 +2042,11 @@ Art. 52 Abs. 1, f
 Art. 52 Abs. 1, h
 Art. 52 Abs. 1, i
 Art. 52 Abs. 1, k
-Art. 52 Abs. 1, l
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
 
-631.1
+30
 Beschluss
+01.02.2011
+10.06.2014
 10.06.2014
 10.06.2014
 10.06.2014
@@ -1978,8 +2055,12 @@ Beschluss
 01.02.2011
 01.02.2011
 09.12.2019
+10.06.2021
 25.06.2003
+09.03.2021
 25.06.2003
+09.03.2021
+09.03.2021
 28.11.2006
 28.11.2006
 27.11.2008
@@ -2009,14 +2090,10 @@ Beschluss
 01.02.2011
 01.02.2011
 01.02.2011
-01.02.2011
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-01.02.2011
 
 Inkrafttreten
+01.08.2012
+01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -2025,8 +2102,12 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.07.2020
+01.01.2022
 01.07.2004
+01.01.2022
 01.07.2004
+01.01.2022
+01.01.2022
 01.01.2008
 01.01.2008
 01.01.2010
@@ -2056,39 +2137,39 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
 eingefügt
 aufgehoben
 geändert
@@ -2103,14 +2184,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+11-105
+15-12
 15-12
 15-12
 15-12
@@ -2119,8 +2196,12 @@ BAG-Fundstelle
 11-105
 11-105
 20-055
+21-102
 04-25
+21-121
 04-25
+21-121
+21-121
 07-84
 07-85
 09-62
@@ -2150,62 +2231,91 @@ BAG-Fundstelle
 11-105
 11-105
 11-105
-11-105
-07-84
-07-84
-07-85
-07-85
-11-105
 
-631.1
+31
 Element
+Art. 52 Abs. 1, l
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Titel T3
 Art. T3-1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
-30
+631.1
 Beschluss
+01.02.2011
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+01.02.2011
 01.02.2011
 28.11.2006
 01.02.2011
 01.02.2011
+09.03.2021
 
 Inkrafttreten
 01.01.2012
 01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2008
 01.08.2012
 01.01.2012
+01.01.2022
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 11-105
+07-84
+07-84
+07-85
 07-85
 11-105
 11-105
+07-85
+11-105
+11-105
+21-121
 
 1
 
 631.1-A1
 
 Anhang 1
-(Stand 01.01.2012)
+(Stand 01.01.2022)
 
 A Disparitätenabbau (Art. 10)
-(100–HEI) x DAP x mhEpK x WB
 DA =
-100
 DA
 HEI
 DAP
 mhEpK
 WB
 
+(100–HEI) x DAP x mhEpK x WB
+100
 =
 =
 =
@@ -2254,10 +2364,9 @@ E Pauschale Abgeltung der Zentrumslasten Gemeinde Thun (Art.
 631.1-A1
 
 F Lastenausgleich Lehrergehälter (Art. 24)
-GSGn
 GA =
 
-x VZSt
+GSGn
 GVZSt
 
 GA
@@ -2270,16 +2379,17 @@ VZSt
 =
 =
 
+x VZSt
+
 Gemeindeanteil pro Schulstufe in Franken
 Gesamtsumme der Aufwendungen gemäss Artikel 24 Absatz 1
 Anzahl Vollzeitstellen aller Gemeinden
 Anzahl Vollzeitstellen der Gemeinde
 
-G Lastenausgleich Sozialhilfe (Art. 25)
-GSGn
+G Lastenausgleich Soziales (Art. 25)
 GA =
 
-x WBG
+GSGn
 WBGn
 
 GA
@@ -2291,6 +2401,8 @@ WBG
 =
 =
 =
+
+x WBG
 
 Gemeindeanteil in Franken
 Gesamtsumme aller Gemeinden gemäss Artikel 25
@@ -2300,32 +2412,42 @@ Wohnbevölkerung der Gemeinde
 H Lastenausgleich Sozialversicherung AHV (Art. 26) ...*
 I Lastenausgleich Sozialversicherung IV (Art. 27) ...*
 K Lastenausgleich Sozialversicherung EL (Art. 28)
-GSGn
 GA =
 
-x WBG
+GSGn
 WBGn
 
 GA
 GSGn
+WBGn
+WBG
 
-= Gemeindeanteil in Franken
-= Gesamtsumme aller Gemeinden gemäss Artikel 28
+=
+=
+=
+=
+
+x WBG
+
+Gemeindeanteil in Franken
+Gesamtsumme aller Gemeinden gemäss Artikel 28
+Wohnbevölkerung aller Gemeinden
+Wohnbevölkerung der Gemeinde
 
 3
 
 631.1-A1
 
-WBGn
-WBG
-
-= Wohnbevölkerung aller Gemeinden
-= Wohnbevölkerung der Gemeinde
-
 L Lastenausgleich öffentlicher Verkehr (Art. 29)
-GSGn x 0.67
 GA = (
+
+GSGn x 0.67
+GSGn x 0.33
+x VAG) + (
+x WBG)
 VAGn
+WBGn
+
 GA
 GSGn
 VAGn
@@ -2333,18 +2455,12 @@ VAG
 WBGn
 WBG
 
-GSGn x 0.33
-x VAG) + (
-
 =
 =
 =
 =
 =
 =
-
-x WBG)
-WBGn
 
 Gemeindeanteil in Franken
 Gesamtsumme aller Gemeinden gemäss Artikel 29
@@ -2358,10 +2474,9 @@ Wohnbevölkerung der Gemeinde
 631.1-A1
 
 M Lastenausgleich Familienzulagen (Art. 29a)
-GSGn
 GA =
 
-x WBG
+GSGn
 WBGn
 
 GA
@@ -2374,6 +2489,8 @@ WBG
 =
 =
 
+x WBG
+
 Gemeindeanteil in Franken
 Gesamtsumme aller Gemeinden gemäss Artikel 29a
 Wohnbevölkerung aller Gemeinden
@@ -2381,10 +2498,9 @@ Wohnbevölkerung der Gemeinde
 
 N Lastenausgleich neue Aufgabenteilung (Art. 29b)
 Saldo zu Gunsten des Kantons
-GSzGKn
 GA =
 
-x WBG
+GSzGKn x WBG
 WBGn
 
 GA
@@ -2403,10 +2519,9 @@ Wohnbevölkerung aller Gemeinden
 Wohnbevölkerung der Gemeinde
 
 Saldo zu Gunsten der Gemeinden
-GSzGGn
 ZK =
 
-x WBG
+GSzGGn x WBG
 WBGn
 
 ZK
