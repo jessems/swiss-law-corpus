@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/772"
 title: "Ordinanza del 26 ottobre 2011 concernente la produzione e l'immissione sul mercato degli alimenti per animali (Ordinanza sugli alimenti per animali, OsAlA)"
 short: "OsAlA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-772-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-772-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la produzione e l’immissione sul mercato<br>degli ali
 
 (Ordinanza sugli alimenti per animali, OsAlA)
 
-del 26 ottobre 2011 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 26 ottobre 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -920,7 +920,7 @@ Oltre ai requisiti generali di etichettatura degli alimenti per animali, per que
 - b. per gli alimenti per animali di cui all’articolo 60 lettera c, la menzione «prodotto a partire da [nome dell’organismo] geneticamente modificato» appare tra parentesi immediatamente dopo il nome specifico dell’alimento per animali; in alternativa tale denominazione può essere inserita in una nota in calce all’elenco degli alimenti per animali. Le dimensioni dei caratteri di stampa di tale denominazione devono essere almeno le stesse di quelli dell’elenco degli alimenti per animali;
 - c. devono essere indicate tutte le caratteristiche di un alimento geneticamente modificato per animali menzionate nell’autorizzazione.
 
-<sup>2</sup> I presenti requisiti di etichettatura non si applicano agli alimenti per animali che contengono materiale contenente, costituito o prodotto a partire da OGM in una proporzione non superiore allo 0,9 per cento dell’alimento per animali e di ognuno dei suoi componenti, purché tale presenza sia accidentale o tecnicamente inevitabile.
+<sup>2</sup> I presenti requisiti di etichettatura non si applicano agli alimenti per animali il cui tenore in OGM dell’alimento per animali e di ognuna delle sue materie prime non supera lo 0,9 per cento, purché tale presenza sia accidentale o tecnicamente inevitabile.[^42]
 
 ###### Art. 67 Contaminazioni accidentali o tecnicamente inevitabili
 
@@ -932,9 +932,9 @@ Le imprese del settore dell’alimentazione animale dimostrano all’UFAG di ave
 
 Gli alimenti per animali che contengono tracce accidentali di OGM non autorizzati o che sono stati prodotti a partire da materie prime contenenti simili tracce possono essere immessi sul mercato se:
 
-- a. la percentuale di tracce di OGM non autorizzati non supera lo 0,5 per cento di massa;
+- a.[^43] la percentuale di tracce di OGM non autorizzati non supera lo 0,5 per cento della massa di ognuna delle materie prime;
 - b. il produttore può comprovare che sono state prese misure adeguate per evitare contaminazioni indesiderate; e
-- c. gli OGM possono essere immessi sul mercato secondo gli articoli 19‒23 del regolamento (CE) n. 1829/2003[^42], se tracce di questi organismi geneticamente modificati sono tollerate nell’UE o se gli organismi sono tollerati in virtù dell’articolo 23 dell’ordinanza del 23 novembre 2005[^43] sulle derrate alimentari e gli oggetti d’uso.
+- c.[^44] gli OGM possono essere immessi sul mercato secondo gli articoli 19‒23 del regolamento (CE) n. 1829/2003[^45], se tracce di questi OGM sono tollerate nell’UE o se gli organismi sono tollerati in virtù dell’articolo 32 dell’ordinanza del 16 dicembre 2016[^46] sulle derrate alimentari e gli oggetti d’uso.
 
 <sup>2</sup>
 
@@ -960,7 +960,7 @@ Se una partita di materia prima importata contiene tracce accidentali di OGM non
 
 <sup>4</sup> Può stabilire i requisiti relativi al trasporto di alimenti per animali.
 
-<sup>5</sup> Se la sicurezza delle derrate alimentari o degli alimenti per animali lo richiede, può decidere quali analisi le aziende devono effettuare.[^44]
+<sup>5</sup> Se la sicurezza delle derrate alimentari o degli alimenti per animali lo richiede, può decidere quali analisi le aziende devono effettuare.[^47]
 
 ###### Art. 70 Competenze dell’UFAG
 
@@ -974,15 +974,15 @@ Se una partita di materia prima importata contiene tracce accidentali di OGM non
 
 <sup>5</sup> L’indennità per i campioni che non sono forniti gratuitamente è pagata al prezzo corrente. Non hanno diritto all’indennità le imprese o le persone che producono, fabbricano, importano, forniscono in un nuovo imballaggio, trasformano o confezionano gli alimenti per animali controllati.
 
-<sup>6</sup> L’UFAG può adeguare gli allegati e le relative disposizioni transitorie dell’ordi-nanza del 26 ottobre 2011[^45] sul libro dei prodotti destinati all’alimentazione degli animali alle modifiche del diritto europeo, se queste sono di portata limitata.[^46]
+<sup>6</sup> L’UFAG può adeguare gli allegati e le relative disposizioni transitorie dell’ordi-nanza del 26 ottobre 2011[^48] sul libro dei prodotti destinati all’alimentazione degli animali alle modifiche del diritto europeo, se queste sono di portata limitata.[^49]
 
-<sup>7</sup> ...[^47]
+<sup>7</sup> ...[^50]
 
 <sup>8</sup> Per qualsiasi emergenza relativa alla salute dell’uomo o degli animali o alla protezione dell’ambiente e fatte salve le disposizioni concernenti la proprietà intellettuale, l’UFAG può fornire all’acquirente le informazioni di cui dispone in virtù del capoverso 1 qualora, dopo aver ponderato i rispettivi legittimi interessi dei produttori e degli acquirenti, giunga alla conclusione che la trasmissione di tali informazioni è giustificata. Se del caso, l’UFAG fornisce tali informazioni previa sottoscrizione di una clausola di riservatezza da parte dell’acquirente.
 
 ###### Art. 71 Requisiti relativi al controllo degli alimenti per animali
 
-<sup>1</sup> Fatte salve altre disposizioni, i controlli vengono effettuati conformemente alle disposizioni tecniche del regolamento (UE) 2017/625[^48] applicabili al controllo degli alimenti per animali.[^49]
+<sup>1</sup> Fatte salve altre disposizioni, i controlli vengono effettuati conformemente alle disposizioni tecniche del regolamento (UE) 2017/625[^51] applicabili al controllo degli alimenti per animali.[^52]
 
 <sup>2</sup>
 
@@ -996,7 +996,7 @@ L’UFAG provvede in particolare affinché:
 - f. i controlli siano effettuati in linea generale senza preavviso;
 - g. siano disponibili impianti e apparecchiature adeguati e sottoposti a corretta manutenzione che consentano di effettuare i controlli ufficiali sugli alimenti per animali in modo efficace ed efficiente.
 
-<sup>2bis</sup> I controlli dei processi si basano sull’ordinanza del 27 maggio 2020<sup>[^50]</sup> sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^51]
+<sup>2bis</sup> I controlli dei processi si basano sull’ordinanza del 27 maggio 2020<sup>[^53]</sup> sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^54]
 
 <sup>3</sup> L’UFAG esegue audit interni o fa eseguire audit esterni e prende le misure adeguate alla luce dei rispettivi risultati per garantire il raggiungimento degli obiettivi fissati dalla presente ordinanza. Tali audit sono oggetto di un esame indipendente e sono svolti in maniera trasparente.
 
@@ -1010,9 +1010,9 @@ I laboratori incaricati dell’analisi ufficiale degli alimenti per animali devo
 
 <sup>2</sup> Qualora l’importazione di un alimento per animali è vincolata a oneri in virtù dell’articolo 5 o 58, gli organi doganali possono prendere misure secondo le istruzioni del controllo ufficiale degli alimenti per animali.
 
-<sup>3</sup> Nell’esecuzione di disposizioni concernenti alimenti per animali contenenti o costituiti da organismi geneticamente modificati, l’UFAG conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM) e l’ Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^52]. L’UFAG decide con il consenso dell’UFAM e dell’USAV.
+<sup>3</sup> Nell’esecuzione di disposizioni concernenti alimenti per animali contenenti o costituiti da organismi geneticamente modificati, l’UFAG conduce e coordina la procedura in collaborazione con l’Ufficio federale dell’ambiente (UFAM) e l’ Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^55]. L’UFAG decide con il consenso dell’UFAM e dell’USAV.
 
-<sup>4</sup> Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli definiti al capoverso 3, la partecipazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^53] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>4</sup> Nell’esecuzione di disposizioni concernenti alimenti per animali diversi da quelli definiti al capoverso 3, la partecipazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^56] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 74 Consultazione dell’Istituto svizzero per gli agenti terapeutici
 
@@ -1020,7 +1020,7 @@ Per le questioni relative alla delimitazione tra materie prime o additivi per al
 
 ###### Art. 75 Cooperazione con gli organismi di controllo
 
-<sup>1</sup> L’UFAG può delegare i controlli previsti dalla presente ordinanza a organismi di controllo accreditati conformemente alla norma europea ISO/IEC 17020 «Criteri generali per il funzionamento dei vari tipi di organismi che effettuano attività di ispezione»[^54] o ad altra norma più pertinente ai fini dei compiti delegati.
+<sup>1</sup> L’UFAG può delegare i controlli previsti dalla presente ordinanza a organismi di controllo accreditati conformemente alla norma europea ISO/IEC 17020 «Criteri generali per il funzionamento dei vari tipi di organismi che effettuano attività di ispezione»[^57] o ad altra norma più pertinente ai fini dei compiti delegati.
 
 <sup>2</sup>
 
@@ -1041,7 +1041,7 @@ Su domanda dell’UFAG, tutte le imprese del settore dell’alimentazione animal
 
 ###### Art. 77 Diritto previgente: abrogazione
 
-L’ordinanza del 26 maggio 1999[^55] sugli alimenti per animali è abrogata.
+L’ordinanza del 26 maggio 1999[^58] sugli alimenti per animali è abrogata.
 
 ###### Art. 78 Disposizioni transitorie
 
@@ -1096,17 +1096,20 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^39]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1737).
 [^40]: [RU 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 n. I 1, 2016 3685. RU 2020 2415 art. 13]. Vedi ora l’O del 27 mag. 2020 (RS 817.022.51).
 [^41]: RS 814.911
-[^42]: Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio del 22 set. 2003 relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003, pag. 1; modificato da ultimo dal regolamento (CE) n. 298/2008 dell’11.3.2008, GU L 97 del 09.4.2008, pag. 64.
-[^43]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 94]. Vedi ora la l’O del 16 dic. 2016 (RS 817.02).
-[^44]: Introdotto dal n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1737).
-[^45]: RS 916.307.1
-[^46]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5569).
-[^47]: Abrogato dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6399).
-[^48]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio del 15 marzo 2017 relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2019/2127, GU L 321 del 12.12.2019, pag. 111.
+[^42]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 688).
+[^43]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 688).
+[^44]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 688).
+[^45]: Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio del 22 set. 2003 relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1381 del 20 giugno 2019, GU L 231 del 6.9.2019, pag. 1.
+[^46]: RS 817.02
+[^47]: Introdotto dal n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1737).
+[^48]: RS 916.307.1
 [^49]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5569).
-[^50]: RS 817.032
-[^51]: Introdotto dall’all. 3 n. 6 dell’O del 16 dic. 2016 sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso (RU 2017 339). Nuovo testo giusta l’all. 4 n. 6 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^52]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^53]: RS 172.010
-[^54]: Il testo di tali norme può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^55]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405]
+[^50]: Abrogato dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6399).
+[^51]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio del 15 marzo 2017 relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento (UE) 2019/2127, GU L 321 del 12.12.2019, pag. 111.
+[^52]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5569).
+[^53]: RS 817.032
+[^54]: Introdotto dall’all. 3 n. 6 dell’O del 16 dic. 2016 sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso (RU 2017 339). Nuovo testo giusta l’all. 4 n. 6 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^55]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^56]: RS 172.010
+[^57]: Il testo di tali norme può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^58]: [RU 1999 1780 2748 all. 5 n. 6, 2001 3294 II 14, 2002 4065, 2003 4927, 2005 973 2695 II 19 5555, 2007 4477 IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011 2405]

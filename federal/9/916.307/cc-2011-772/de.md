@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/772"
 title: "Verordnung vom 26. Oktober 2011 über die Produktion und das Inverkehrbringen von Futtermitteln (Futtermittel-Verordnung, FMV)"
 short: "FMV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-772-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-772-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Produktion und das Inverkehrbringen <br>von Futtermittel
 
 (Futtermittel-Verordnung, FMV)
 
-vom 26. Oktober 2011 (Stand am 1. Januar 2021)
+vom 26. Oktober 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -180,7 +180,7 @@ Erfüllt ein Futtermittel die Anforderungen an das Inverkehrbringen nicht, so or
 
 ## 2. Abschnitt: Allgemeine Anforderungen
 
-###### Art. 7 Anforderungen an die Einfuhr, das Inverkehrbringen<br>und die Verwendung
+###### Art. 7 Anforderungen an die Einfuhr, das Inverkehrbringen <br>und die Verwendung
 
 <sup>1</sup>
 
@@ -485,7 +485,7 @@ Dem BLW sind folgende Angaben und Unterlagen einzureichen:
 
 <sup>5</sup> Widerruft das BLW eine Zulassung und betreffen die Gründe für den Widerruf nicht eine als unannehmbar erachtete, potenziell gefährliche Wirkung, so kann es eine Frist für die Entsorgung, die Lagerung und das Inverkehrbringen der Lagerbestände gewähren.
 
-<sup>6</sup> ...[^24]
+<sup>6</sup> …[^24]
 
 ###### Art. 31 Verlängerung von Zulassungen
 
@@ -920,7 +920,7 @@ Zusätzlich zu den allgemeinen Anforderungen an die Kennzeichnung von Futtermitt
 - b. Bei den Futtermitteln nach Artikel 60 Buchstabe c ist der Zusatz «aus gentechnisch verändertem [Bezeichnung des Organismus] hergestellt» unmittelbar nach dem spezifischen Namen des Futtermittels in Klammern aufzuführen; alternativ kann dieser Passus in eine Fussnote zum Verzeichnis der Futtermittel aufgenommen werden; er ist in einer Schriftgrösse zu drucken, die mindestens so gross ist wie die Schriftgrösse im Verzeichnis der Futtermittel.
 - c. Alle in der Bewilligung genannten Merkmale eines gentechnisch veränderten Futtermittels sind anzugeben.
 
-<sup>2</sup> Diese Kennzeichnungsanforderungen gelten nicht für Futtermittel, die Material enthalten, das GVO enthält, aus solchen besteht oder aus solchen hergestellt ist, mit einem Anteil, der nicht höher ist als 0,9 Prozent des Futtermittels und der Futtermittelbestandteile, aus denen es zusammengesetzt ist, vorausgesetzt, dieser Anteil ist unbeabsichtigt oder technisch nicht zu vermeiden.
+<sup>2</sup> Diese Kennzeichnungsanforderungen gelten nicht für Futtermittel, die GVO enthalten, deren Anteil 0,9 Prozent des Futtermittels und 0,9 Prozent jedes einzelnen Ausgangsprodukts nicht überschreitet, vorausgesetzt, der GVO-Anteil ist unbeabsichtigt oder technisch nicht zu vermeiden.[^41]
 
 ###### Art. 67 Unbeabsichtigte oder technisch unvermeidbare Verunreinigungen
 
@@ -932,9 +932,9 @@ Die Futtermittelunternehmen müssen dem BLW nachweisen, dass sie alle geeigneten
 
 Futtermittel, die unbeabsichtigt Spuren nicht zugelassener GVO enthalten oder aus Ausgangsprodukten mit solchen Spuren hergestellt wurden, dürfen in Verkehr gebracht werden, wenn:
 
-- a. der Anteil der Spuren nicht zugelassener GVO höchstens 0,5 Massenprozent beträgt;
+- a.[^42] der Anteil der Spuren nicht zugelassener GVO in jedem Futtermittel-Ausgangsprodukt höchstens 0,5 Massenprozent beträgt;
 - b. der Produzent belegen kann, dass geeignete Massnahmen zur Vermeidung unerwünschter Verunreinigungen ergriffen wurden; und
-- c. die GVO nach den Artikeln 19–23 der Verordnung (EG) Nr. 1829/2003[^41] in Verkehr gebracht werden dürfen, das Vorhandensein von Spuren der gentechnisch veränderten Organismen in der EU toleriert wird oder die Organismen nach Artikel 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^42] toleriert werden.
+- c.[^43] die GVO nach den Artikeln 19–23 der Verordnung (EG) Nr. 1829/2003[^44] in Verkehr gebracht werden dürfen, das Vorhandensein von Spuren der gentechnisch veränderten Organismen in der EU toleriert wird oder die Organismen nach Artikel 32 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^45] toleriert werden.
 
 <sup>2</sup>
 
@@ -960,7 +960,7 @@ Weist eine Partie eines eingeführten Ausgangsprodukts unbeabsichtigt Spuren nic
 
 <sup>4</sup> Es kann Anforderungen an den Transport von Futtermitteln festlegen.
 
-<sup>5</sup> Es kann, soweit die Lebensmittel- und Futtermittelsicherheit es erfordert, bestimmen, welche Analysen die Betriebe durchführen müssen.[^43]
+<sup>5</sup> Es kann, soweit die Lebensmittel- und Futtermittelsicherheit es erfordert, bestimmen, welche Analysen die Betriebe durchführen müssen.[^46]
 
 ###### Art. 70 Kompetenzen des BLW
 
@@ -974,15 +974,15 @@ Weist eine Partie eines eingeführten Ausgangsprodukts unbeabsichtigt Spuren nic
 
 <sup>5</sup> Für Proben, die nicht unentgeltlich abgegeben werden, ist der handelsübliche Preis zu zahlen. Keine Entschädigung erhalten Unternehmen oder Personen, welche die kontrollierten Futtermittel gewinnen, herstellen, einführen, neu verpacken, verarbeiten oder konfektionieren.
 
-<sup>6</sup> Das BLW kann die Anhänge und die entsprechenden Übergangsbestimmungen der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^44] an Änderungen des europäischen Rechts anpassen, sofern diese von beschränkter Tragweite sind.[^45]
+<sup>6</sup> Das BLW kann die Anhänge und die entsprechenden Übergangsbestimmungen der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^47] an Änderungen des europäischen Rechts anpassen, sofern diese von beschränkter Tragweite sind.[^48]
 
-<sup>7</sup> ...[^46]
+<sup>7</sup> …[^49]
 
 <sup>8</sup> Im Falle einer Dringlichkeit in Bezug auf die menschliche Gesundheit, die Tiergesundheit oder den Umweltschutz und vorbehaltlich der Bestimmungen über das geistige Eigentum kann das BLW dem Käufer Informationen übermitteln, die bei ihm gemäss Absatz 1 vorhanden sind, nachdem es nach Abwägung der entsprechenden legitimen Interessen der Hersteller und der Käufer zu dem Schluss kommt, dass eine solche Übermittlung von Informationen gerechtfertigt ist. Gegebenenfalls übermittelt das BLW diese Informationen vorbehaltlich der Unterzeichnung einer Vertraulichkeitsklausel durch den Käufer.
 
 ###### Art. 71 Anforderungen an die Futtermittelkontrolle
 
-<sup>1</sup> Vorbehaltlich anderer Bestimmungen erfolgen die Kontrollen nach den technischen Bestimmungen der Verordnung (EU) 2017/625[^47] über die Futtermittelkontrolle.[^48]
+<sup>1</sup> Vorbehaltlich anderer Bestimmungen erfolgen die Kontrollen nach den technischen Bestimmungen der Verordnung (EU) 2017/625[^50] über die Futtermittelkontrolle.[^51]
 
 <sup>2</sup>
 
@@ -996,7 +996,7 @@ Das BLW sorgt insbesondere dafür, dass:
 - f. die Kontrollen grundsätzlich ohne Voranmeldung durchgeführt werden;
 - g. geeignete und korrekt instand gehaltene Anlagen und Ausrüstungen zur Verfügung stehen, dank denen die amtlichen Futtermittelkontrollen wirksam und effizient durchgeführt werden können.
 
-<sup>2bis</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^49] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^50]
+<sup>2bis</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^52] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^53]
 
 <sup>3</sup> Es nimmt interne Audits vor oder veranlasst externe Audits und trifft unter Berücksichtigung der Ergebnisse die entsprechenden Massnahmen um sicherzustellen, dass die Ziele dieser Verordnung erreicht sind. Diese Audits werden unabhängig geprüft und transparent durchgeführt.
 
@@ -1010,9 +1010,9 @@ Die mit der amtlichen Analyse von Futtermitteln betrauten Laboratorien müssen a
 
 <sup>2</sup> Ist die Einfuhr eines Futtermittels gemäss Artikel 58 oder Artikel 5 an Auflagen gebunden, so können die Zollorgane Massnahmen nach Anweisungen der amtlichen Futtermittelkontrolle treffen.
 
-<sup>3</sup> Beim Vollzug von Vorschriften über Futtermittel, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das Verfahren unter Beizug des Bundesamtes für Umwelt (BAFU) und des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV)[^51]. Das BLW entscheidet mit Zustimmung des BAFU und des BLV.
+<sup>3</sup> Beim Vollzug von Vorschriften über Futtermittel, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das Verfahren unter Beizug des Bundesamtes für Umwelt (BAFU) und des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV)[^54]. Das BLW entscheidet mit Zustimmung des BAFU und des BLV.
 
-<sup>4</sup> Beim Vollzug von Vorschriften über andere als in Absatz 3 aufgeführte Futtermittel richtet sich die Mitwirkung des BAFU nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^52].
+<sup>4</sup> Beim Vollzug von Vorschriften über andere als in Absatz 3 aufgeführte Futtermittel richtet sich die Mitwirkung des BAFU nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^55].
 
 ###### Art. 74 Anhörung des Schweizerischen Heilmittelinstituts
 
@@ -1020,7 +1020,7 @@ Das Schweizerische Heilmittelinstitut ist als beratendes Organ in Fragen der Abg
 
 ###### Art. 75 Zusammenarbeit mit Kontrollstellen
 
-<sup>1</sup> Das BLW kann die in dieser Verordnung vorgesehenen Kontrollen an Kontrollstellen delegieren, die gemäss der europäischen Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»[^53] oder gemäss einer anderen Norm mit einem engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind.
+<sup>1</sup> Das BLW kann die in dieser Verordnung vorgesehenen Kontrollen an Kontrollstellen delegieren, die gemäss der europäischen Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»[^56] oder gemäss einer anderen Norm mit einem engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind.
 
 <sup>2</sup>
 
@@ -1041,7 +1041,7 @@ Auf Ersuchen des BLW sind alle Futtermittelunternehmen, welche Futtermittel prod
 
 ###### Art. 77 Aufhebung bisherigen Rechts
 
-Die Futtermittelverordnung vom 26. Mai 1999[^54] wird aufgehoben.
+Die Futtermittelverordnung vom 26. Mai 1999[^57] wird aufgehoben.
 
 ###### Art. 78 Übergangsbestimmungen
 
@@ -1093,19 +1093,22 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^36]: SR 814.911
 [^37]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6399).
 [^38]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1737).
-[^39]: [AS 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 Ziff. I 1, 2016 3685]. Siehe heute: die V vom 27. Mai 2020 (SR 817.022.51).
+[^39]: [AS 2005 6353; 2006 4987; 2007 2935; 2008 1057; 2013 4139 Ziff. I 1; 2016 3685]. Siehe heute: die V vom 27. Mai 2020 (SR 817.022.51).
 [^40]: SR 814.911
-[^41]: Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom 22. Sept. 2003 über genetisch veränderte Lebensmittel und Futtermittel, ABl. L 268 vom 18.10.2003, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 298/2008 vom 11.3.2008, ABl. L 97 vom 9.4.2008, S. 64.
-[^42]: [AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. 3, 2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
-[^43]: Eingefügt durch Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1737).
-[^44]: SR 916.307.1
-[^45]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5569).
-[^46]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6399).
-[^47]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, ABl. L 95 vom 7.4.2017, S. 1; zuletzt geändert durch die delegierte Verordnung (EU) 2019/2127, ABl. L 321 vom 12.12.2019, S. 111.
+[^41]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 688).
+[^42]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 688).
+[^43]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 688).
+[^44]: Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom 22. September 2003 über genetisch veränderte Lebensmittel und Futtermittel, ABl. L 268 vom 18.10.2003, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1.
+[^45]: SR 817.02
+[^46]: Eingefügt durch Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1737).
+[^47]: SR 916.307.1
 [^48]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5569).
-[^49]: SR 817.032
-[^50]: Eingefügt durch Anhang 3 Ziff. 6 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (AS 2017 339). Fassung gemäss Anhang 4 Ziff. 6 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^51]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^52]: SR 172.010
-[^53]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^54]: [AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927, 2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff. 14, 2009 2599, 2011 2405]
+[^49]: Aufgehoben durch Ziff. I der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6399).
+[^50]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, ABl. L 95 vom 7.4.2017, S. 1; zuletzt geändert durch die delegierte Verordnung (EU) 2019/2127, ABl. L 321 vom 12.12.2019, S. 111.
+[^51]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5569).
+[^52]: SR 817.032
+[^53]: Eingefügt durch Anhang 3 Ziff. 6 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (AS 2017 339). Fassung gemäss Anhang 4 Ziff. 6 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^54]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^55]: SR 172.010
+[^56]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^57]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405]
