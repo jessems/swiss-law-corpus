@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/203"
 title: "Legge federale del 19 giugno 2015 sulla cartella informatizzata del paziente (LCIP)"
 short: "LCIP"
 lang: "it"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20200415/it/xml/fedlex-data-admin-ch-eli-cc-2017-203-20200415-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-203-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla cartella informatizzata del paziente
 
 (LCIP)
 
-del 19 giugno 2015 (Stato 15 aprile 2020)
+del 19 giugno 2015 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -64,7 +64,7 @@ Nella presente legge s’intende per:
 
 <sup>2</sup> Il numero d’identificazione del paziente è registrato nella banca dei dati d’identificazione dell’Ufficio centrale di compensazione.
 
-<sup>3</sup> Allo scopo di garantire la qualità, l’Ufficio centrale di compensazione può collegare il numero d’identificazione del paziente al numero d’assicurato di cui all’articolo 50*c* LAVS.
+<sup>3</sup> Allo scopo di garantire la qualità, l’Ufficio centrale di compensazione può collegare il numero d’identificazione del paziente al numero AVS[^4] di cui all’articolo 50*c* LAVS.
 
 <sup>4</sup> L’Ufficio centrale di compensazione può riscuotere emolumenti per le spese connesse con l’assegnazione e la verifica del numero d’identificazione del paziente.
 
@@ -76,7 +76,7 @@ Nella presente legge s’intende per:
 
 <sup>2</sup>
 
-Possono utilizzare il numero d’assicurato di cui all’articolo 50*c* LAVS[^4] per:
+Possono utilizzare il numero AVS di cui all’articolo 50*c* LAVS[^5] per:
 
 - a. domandare all’Ufficio centrale di compensazione un numero d’identificazione del paziente;
 - b. attribuire correttamente il numero d’identificazione del paziente.
@@ -173,7 +173,8 @@ Il Consiglio federale disciplina la procedura di certificazione, segnatamente:
 - c. le condizioni per la revoca della certificazione;
 - d. il riconoscimento di procedure di certificazione disciplinate da altre leggi.
 - [tab] <sup>2</sup> Può prevedere procedure di certificazione per singoli elementi dell’infrastruttura informatica necessari alla costituzione di comunità, comunità di riferimento o portali d’accesso.
-- [tab] **Sezione 6: Compiti della Confederazione**
+
+# Sezione 6: Compiti della Confederazione
 
 ###### Art. 14 Componenti tecniche
 
@@ -221,7 +222,7 @@ Il Consiglio federale può concludere trattati internazionali sulla partecipazio
 
 ###### Art. 24
 
-<sup>1</sup> Sempre che il Codice penale[^5] non commini una pena più severa, chiunque accede intenzionalmente e senza diritto d’accesso a una cartella informatizzata è punito con la multa fino a 100 000 franchi.
+<sup>1</sup> Sempre che il Codice penale[^6] non commini una pena più severa, chiunque accede intenzionalmente e senza diritto d’accesso a una cartella informatizzata è punito con la multa fino a 100 000 franchi.
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 10 000 franchi.
 
@@ -229,7 +230,7 @@ Il Consiglio federale può concludere trattati internazionali sulla partecipazio
 
 ###### Art. 25 Modifica di un altro atto normativo
 
-...[^6]
+...[^7]
 
 ###### Art. 26 Disposizione transitoria
 
@@ -243,12 +244,13 @@ Gli articoli 20‒23 restano applicabili alle domande di aiuti finanziari presen
 
 <sup>3</sup> Gli articoli 20‒23 hanno effetto per tre anni a decorrere dalla loro entrata in vigore.
 
-Data dell’entrata in vigore: 15 aprile 2017[^7]
+Data dell’entrata in vigore: 15 aprile 2017[^8]
 
 [^1]: RS 101
 [^2]: FF 2013 4559
 [^3]: RS 831.10
-[^4]: RS 831.10
-[^5]: RS 311.0
-[^6]: Le mod. possono essere consultate alla RU 2017 2201.
-[^7]: DCF del 22 mar. 2017.
+[^4]: Nuova espr. giusta l’all. n. 25 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^5]: RS 831.10
+[^6]: RS 311.0
+[^7]: Le mod. possono essere consultate alla RU 2017 2201.
+[^8]: DCF del 22 mar. 2017.
