@@ -4,8 +4,8 @@ sr: "742.140.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/694"
 title: "Ordonnance du DFF du 22 novembre 2016 sur le calcul des versements au fonds d'infrastructure ferroviaire"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/694/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-694-20190101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/694/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-694-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFF<br>sur le calcul des versements au fonds d’infrastructure ferroviaire
 
-du 22 novembre 2016 (Etat le 1<sup>er</sup> janvier 2019)
+du 22 novembre 2016 (État le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral des finances (DFF), <br>en accord avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication,
 
@@ -45,21 +45,21 @@ Annexe 1
 
 Signification:
 
-- MI: montant initial = montants définis aux art. 87*a*, al. 2, let. d, et 196, ch. 3, al. 2, de la Constitution[^5];
+- MI: montants initiaux = 2582,90 millions et 348,13 millions de francs, conformément à, respectivement, l’art. 87*a,* al. 2, let. d, et l’art. 196, ch. 3, al. 2, de la Constitution[^5] et calculés pour l’année 2021 selon la méthode exposée à l’annexe 1 de la présente ordonnance dans sa version du 1<sup>er</sup> janvier 2019[^6];
 - Indice LFIF<sub>t</sub>: niveau de l’indice pour l’année t, selon l’art. 3, al. 2, LFIF, calculé selon le ch. 2.
 
 2. L’indice LFIF<sub>t</sub> s’obtient en multipliant les deux indices partiels suivants pour l’année t et est arrondi à trois décimales:
 
-- a. indice partiel du produit intérieur brut réel (PIBr) pour l’année t:
+- a. indice partiel du produit intérieur brut réel (rPIB) pour l’année t:
 
 [Bild]
 
 - source: composantes trimestrielles du produit intérieur brut réel (T = trimestre), non corrigées, publiées par le Secrétariat d’État à l’économie; le niveau de l’indice partiel est arrondi à trois décimales;
-- b. indice partiel du renchérissement de la construction ferroviaire (IRF) pour l’année t:
+- b. indice suisse partiel des prix à la consommation (IPC) pour l’année t:
 
 [Bild]
 
-- source: indice du renchérissement de la construction ferroviaire publié par l’Office fédéral de la statistique; le niveau de l’indice partiel est arrondi à trois décimales.
+- source: IPC publié par l’Office fédéral de la statistique; base: décembre 2020 = 100; le niveau de l’indice partiel est arrondi à trois décimales.
 
 Annexe 2
 
@@ -73,24 +73,26 @@ Annexe 2
 
 Signification:
 
-- MI: montant initial = 500 millions de francs, conformément à l’art. 57, al. 1, LCdF;
+- MI: montant initial = 544,50 millions de francs, conformément à l’art. 57, al. 1, LCdF et calculé pour l’année 2021 selon la méthode exposée à l’annexe 2 de la présente ordonnance dans sa version du 1<sup>er</sup> janvier 2019[^7];
 - Indice LCdF<sub>t</sub>: niveau de l’indice pour l’année t, selon l’art. 57, al. 1<sup>bis</sup>, LCdF, calculé selon le ch. 2.
 
 2. L’indice LCdF<sub>t</sub> s’obtient en multipliant les deux indices partiels suivants pour l’année t et est arrondi à trois décimales:
 
-- a. indice partiel du produit intérieur brut réel (PIBr) pour l’année t:
+- a. indice partiel du produit intérieur brut réel (rPIB) pour l’année t:
 
 [Bild]
 
-- source: composantes trimestrielles du produit intérieur brut (T = trimestre), non corrigées, publiées par le Secrétariat d’État à l’économie; le niveau de l’indice partiel est arrondi à trois décimales;
-- b. indice partiel du renchérissement de la construction ferroviaire (IRF) pour l’année t:
+- source: composantes trimestrielles du produit intérieur brut réel (T = trimestre), non corrigées, publiées par le Secrétariat d’État à l’économie; le niveau de l’indice partiel est arrondi à trois décimales;
+- b. indice suisse partiel des prix à la consommation (IPC) pour l’année t:
 
 [Bild]
 
-- source: indice du renchérissement de la construction ferroviaire publié par l’Office fédéral de la statistique; le niveau de l’indice partiel est arrondi à trois décimales.
+- source: IPC publié par l’Office fédéral de la statistique; base: décembre 2020 = 100; le niveau de l’indice partiel est arrondi à trois décimales.
 
 [^1]: RS 742.140
 [^2]: RS 742.101
 [^3]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4053).
 [^4]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4053).
 [^5]: RS 101
+[^6]: RO 2018 4053
+[^7]: RO 2018 4053
