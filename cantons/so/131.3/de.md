@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5176/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2021)
+Vom 28.10.1997 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -65,6 +65,8 @@ beschliesst:
   -  Drei Höfe (ohne Bürgergemeinde Winistorf)
   -  …
   -  …
+  -  Kriegstetten
+  -  Oekingen
 - h)\* Bezirk Gäu
   -  Oberbuchsiten
 - i)\* Bezirk Olten
@@ -128,11 +130,11 @@ beschliesst:
   -  …
   -  Horriwil
   -  Hüniken
-  -  Kriegstetten
+  -  …
   -  Lohn-Ammannsegg
   -  Luterbach
   -  Obergerlafingen
-  -  Oekingen
+  -  …
   -  Recherswil
   -  …
   -  Subingen
@@ -268,11 +270,11 @@ beschliesst:
   -  …
   -  Horriwil
   -  Hüniken
-  -  Kriegstetten
+  -  …
   -  Lohn
   -  Luterbach
   -  Obergerlafingen
-  -  Oekingen
+  -  …
   -  Recherswil
   -  …
   -  Subingen
@@ -479,7 +481,7 @@ beschliesst:
 - d) Bezirk Thal
   -  Thal (Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr-Gänsbrunnen)
   -  …
-- e) Bezirk Gäu, Olten und Gösgen
+- e) Bezirke Gäu, Olten und Gösgen
   -  Erlinsbach (Erlinsbach SO)
   -  Fulenbach (Fulenbach)
   -  Gäu (Egerkingen, Gunzgen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten, Wolfwil)
@@ -683,6 +685,12 @@ GS 94, 269
 | 16.12.2020 | 01.01.2021 | § 4 Abs. 1, c), 10. | geändert | GS 2020, 88 |
 | 16.12.2020 | 01.01.2021 | § 5 Abs. 1, b), 1. | geändert | GS 2020, 88 |
 | 16.12.2020 | 01.01.2021 | § 6 Abs. 1, d), 1. | geändert | GS 2020, 88 |
+| 15.12.2021 | 01.01.2022 | § 1 Abs. 1, g), 4. | eingefügt | GS 2021, 65 |
+| 15.12.2021 | 01.01.2022 | § 1 Abs. 1, g), 5. | eingefügt | GS 2021, 65 |
+| 15.12.2021 | 01.01.2022 | § 2 Abs. 1, d), 13. | aufgehoben | GS 2021, 65 |
+| 15.12.2021 | 01.01.2022 | § 2 Abs. 1, d), 17. | aufgehoben | GS 2021, 65 |
+| 15.12.2021 | 01.01.2022 | § 3 Abs. 1, d), 14. | aufgehoben | GS 2021, 65 |
+| 15.12.2021 | 01.01.2022 | § 3 Abs. 1, d), 18. | aufgehoben | GS 2021, 65 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -721,6 +729,8 @@ GS 94, 269
 | § 1 Abs. 1, g), 2. | 02.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 46 |
 | § 1 Abs. 1, g), 3. | 11.03.2008 | 01.01.2008 | eingefügt | - |
 | § 1 Abs. 1, g), 3. | 19.06.2012 | 01.01.2013 | aufgehoben | GS 2012, 40 |
+| § 1 Abs. 1, g), 4. | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 65 |
+| § 1 Abs. 1, g), 5. | 15.12.2021 | 01.01.2022 | eingefügt | GS 2021, 65 |
 | § 1 Abs. 1, h) | 11.03.2008 | 01.01.2008 | eingefügt | - |
 | § 1 Abs. 1, h), 1. | 11.03.2008 | 01.01.2008 | eingefügt | - |
 | § 1 Abs. 1, i) | 24.06.2009 | 01.01.2010 | eingefügt | - |
@@ -746,6 +756,8 @@ GS 94, 269
 | § 2 Abs. 1, c), 19. | 26.06.2013 | 01.01.2014 | aufgehoben | GS 2013, 27 |
 | § 2 Abs. 1, d), 9. | 05.11.2003 | 01.07.2003 | aufgehoben | - |
 | § 2 Abs. 1, d), 10. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
+| § 2 Abs. 1, d), 13. | 15.12.2021 | 01.01.2022 | aufgehoben | GS 2021, 65 |
+| § 2 Abs. 1, d), 17. | 15.12.2021 | 01.01.2022 | aufgehoben | GS 2021, 65 |
 | § 2 Abs. 1, d), 19. | 15.05.2007 | 01.01.2007 | aufgehoben | - |
 | § 2 Abs. 1, e), 1. | 17.03.2004 | 01.01.2004 | aufgehoben | - |
 | § 2 Abs. 1, e), 3. | 06.05.2003 | 01.01.2003 | aufgehoben | - |
@@ -778,6 +790,8 @@ GS 94, 269
 | § 3 Abs. 1, c), 21. | 26.06.2013 | 01.01.2014 | eingefügt | GS 2013, 27 |
 | § 3 Abs. 1, d), 10. | 05.11.2003 | 01.07.2003 | aufgehoben | - |
 | § 3 Abs. 1, d), 11. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
+| § 3 Abs. 1, d), 14. | 15.12.2021 | 01.01.2022 | aufgehoben | GS 2021, 65 |
+| § 3 Abs. 1, d), 18. | 15.12.2021 | 01.01.2022 | aufgehoben | GS 2021, 65 |
 | § 3 Abs. 1, d), 20. | 15.05.2007 | 01.01.2007 | aufgehoben | - |
 | § 3 Abs. 1, e), 1. | 17.03.2004 | 01.01.2004 | aufgehoben | - |
 | § 3 Abs. 1, e), 3. | 06.05.2003 | 01.01.2003 | aufgehoben | - |
