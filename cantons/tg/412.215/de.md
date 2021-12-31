@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.215"
 title: "Verordnung des Regierungsrates über die Berufsmaturität an den Berufsfachschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.215/versions/1157/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.215/versions/2404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18571"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die Berufsmaturität an den Berufsfachschul
 
 (BbM)
 
-vom 27.04.2015 (Stand 01.08.2015)
+vom 27.04.2015 (Stand 01.01.2022)
 
 # 1. Allgemeine Bestimmungen
 
@@ -57,7 +57,7 @@ vom 27.04.2015 (Stand 01.08.2015)
 
 ###### § 6 Ergänzendes Recht
 
-<sup>1</sup> Die §§ 1 bis 10, 16, 24 bis 31 und 37 der Verordnung des Regierungsrates über die berufliche Grundbildung (BbG)[^1] gelten sinngemäss.
+<sup>1</sup> § 1 bis § 10, § 16, § 24 bis § 31 und § 37 der Verordnung des Regierungsrates über die berufliche Grundbildung (BbG)[^1] gelten sinngemäss.
 
 # 2. Aufnahme in den Berufsmaturitätsunterricht während der beruflichen Grundbildung (BM 1)
 
@@ -81,13 +81,13 @@ vom 27.04.2015 (Stand 01.08.2015)
 
 <sup>1</sup> Die Lehrpersonen der von der Kandidatin oder vom Kandidaten zuletzt besuchten Schule geben mit der Anmeldung eine der folgenden Empfehlungen ab:
 
-Empfehlung A: vorbehaltlos empfohlen;
+Empfehlung A: vorbehaltlos empfohlen
 
-Empfehlung B: empfohlen;
+Empfehlung B: empfohlen
 
-Empfehlung C: bedingt empfohlen;
+Empfehlung C: bedingt empfohlen
 
-Empfehlung D: nicht empfohlen.
+Empfehlung D: nicht empfohlen
 
 <sup>2</sup> Für Kandidatinnen und Kandidaten, welche die Prüfung während des ersten Lehrjahres absolvieren, wird eine Empfehlung der Berufsfachschullehrpersonen eingeholt.
 
@@ -95,9 +95,9 @@ Empfehlung D: nicht empfohlen.
 
 <sup>1</sup> Es werden folgende Fächer schriftlich geprüft:
 
-- 1. Deutsch;
-- 2. Französisch;
-- 3. Mathematik.
+- 1. Deutsch
+- 2. Französisch
+- 3. Mathematik
 
 <sup>2</sup> Die Aufnahmeprüfung wird in der Regel in der 3. Klasse der Sekundarstufe I oder während des ersten Lehrjahres abgelegt.
 
@@ -105,10 +105,10 @@ Empfehlung D: nicht empfohlen.
 
 ###### § 11 Bestehen der Prüfung
 
-<sup>1</sup> Die Aufnahmeprüfung hat bestanden:
+<sup>1</sup> Die Aufnahmeprüfung hat bestanden,
 
-- 1. wer einen Notendurchschnitt von 4.0 erreicht hat;
-- 2. wer einen Notendurchschnitt von 3.7 erreicht hat und eine Empfehlung A besitzt;
+- 1. wer einen Notendurchschnitt von 4.0 erreicht hat,
+- 2. wer einen Notendurchschnitt von 3.7 erreicht hat und eine Empfehlung A besitzt,
 - 3. wer einen Notendurchschnitt von 3.8 erreicht hat und eine Empfehlung B besitzt.
 
 <sup>2</sup> Die Empfehlungen sind nur wirksam, wenn es sich bei der abgebenden Schule um eine staatliche Schule der obligatorischen Schulzeit handelt und die Schülerin oder der Schüler in den Prüfungsfächern das Niveau E der Sekundarschule besucht. Das Departement kann Empfehlungen privater Schulen für wirksam erklären.
@@ -129,7 +129,7 @@ Empfehlung D: nicht empfohlen.
 
 ###### § 14 Aufnahmeverfahren
 
-<sup>1</sup> Wer während der beruflichen Grundbildung eine Durchschnittsnote von 5.0 in den schulischen Fächern aufweist, den Berufsmaturitätsunterricht im gleichen Berufsfeld wie die berufliche Grundbildung besuchen will und die Empfehlung A oder B gemäss § 9 Absatz 1 aufweist, wird prüfungsfrei zur entsprechenden Ausrichtung BM 2 zugelassen.
+<sup>1</sup> Wer während der beruflichen Grundbildung eine Durchschnittsnote von 5.0 in den schulischen Fächern aufweist und den Berufsmaturitätsunterricht im gleichen Berufsfeld wie die berufliche Grundbildung besuchen will, wird prüfungsfrei zur entsprechenden Ausrichtung BM 2 zugelassen. Mit Abschluss Kaufmann / Kauffrau EFZ genügt ein Durchschnitt von 4.7 für die prüfungsfreie Aufnahme zur BM 2 Wirtschaft und Dienstleistungen, Typ Wirtschaft. \*
 
 <sup>2</sup> Alle übrigen Personen haben eine Aufnahmeprüfung der ausbildenden Schule zu bestehen, welche sich auf die Ausrichtung der Berufsmaturität bezieht. Genügende Vorleistungen können zur Dispensation von einzelnen Teilprüfungen führen. Die Schulen bieten Vorkurse und Beratung an.
 
@@ -175,11 +175,9 @@ Empfehlung D: nicht empfohlen.
 
 <sup>1</sup> Die Anfechtbarkeit von Entscheiden richtet sich nach § 44 des Gesetzes über die Berufsbildung und die Mittelschulen (Sekundarstufe II)[^3].
 
-# 5. Schlussbestimmung
+# 5. … \*
 
-###### § 23 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. August 2015 in Kraft.
+###### § 23 \* …
 
 18/2015
 
@@ -188,7 +186,10 @@ Empfehlung D: nicht empfohlen.
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 27.04.2015 | 01.08.2015 | Erstfassung | 18/2015 |
+| § 14 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | 51/2021 |
+| Titel 5. | 21.12.2021 | 01.01.2022 | aufgehoben | 51/2021 |
+| § 23 | 21.12.2021 | 01.01.2022 | aufgehoben | 51/2021 |
 
-[^1]: 412.212
+[^1]: RB 412.212
 [^2]: SR 412.103.1
-[^3]: 413.11
+[^3]: RB 413.11
