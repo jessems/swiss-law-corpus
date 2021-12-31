@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/219"
 title: "Ordonnance du DDPS du 29 mars 2017 sur l'organisation détaillée de l'armée (OODA)"
 short: "OODA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/219/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-219-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/219/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-219-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DDPS<br>sur l’organisation détaillée de l’armée
 
 (OODA)
 
-du 29 mars 2017 (Etat le 1<sup>er</sup> janvier 2020)
+du 29 mars 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),
 
@@ -45,4 +45,4 @@ Annexe
 (art. 1)
 
 [^1]: RS 513.1
-[^2]: [RO 2003 4737, 2004 5385, 2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197, 2012 6987, 2013 4467]
+[^2]: [RO 2003 4737; 2004 5385; 2005 5445; 2007 81, 5255;2008 6451; 2009 6501; 2010 6103; 2011 6197; 2012 6987; 2013 4467]
