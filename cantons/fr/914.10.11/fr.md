@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27143/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
 
 914.10.11
 Ordonnance sur les épizooties (OEpiz)
-du 08.04.2014 (version entrée en vigueur le 01.04.2019)
+du 08.04.2014 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 1 er juillet 1966 sur les épizooties (LFE) et ses ordonnances d'application;
@@ -322,10 +322,12 @@ Le Service exécute les campagnes intercantonales et nationales d'épidémiosurv
 Art. 20
 Enregistrement
 1
-Le Service de l'agriculture est responsable de l'enregistrement et de la mise
-à jour de toutes les unités de détention d'animaux à onglons, d'équidés, de volailles, d'abeilles et des piscicultures du canton ainsi que de la transmission
-des données à l'Office fédéral de l'agriculture, conformément à l'article 7
-OFE.
+Grangeneuve est responsable de l'enregistrement et de la mise à jour de
+toutes les unités de détention d'animaux à onglons, d'équidés, de volailles,
+d'abeilles et des piscicultures du canton ainsi que de la transmission des données à l'Office fédéral de l'agriculture, conformément à l'article 7 OFE.
+Le Service participe à l'exécution de cette tâche, principalement en contrôlant la bonne tenue des registres, des documents d'accompagnement ainsi que
+de l'identification des animaux.
+2
 
 7
 
@@ -333,13 +335,10 @@ OFE.
 
 Epizooties – O
 
-Le Service participe à l'exécution de cette tâche, principalement en contrôlant la bonne tenue des registres, des documents d'accompagnement ainsi que
-de l'identification des animaux.
-3
 En cas de refus d'annonce, le Service peut procéder à un enregistrement
 d'office aux frais du détenteur ou de la détentrice, sans préjudice des pénalités
 prévues par la loi.
-2
+3
 
 Art. 21
 Identification
@@ -371,13 +370,6 @@ Banque de données sur le trafic des animaux
 Toutes les annonces à la banque de données sur le trafic des animaux prévues par la législation fédérale doivent être faites par le détenteur ou la détentrice directement auprès de l'exploitant de ladite banque.
 2
 Lorsque des erreurs sont constatées et que l'exploitant de la banque de données n'est pas à même de les corriger, le Service prend les mesures nécessaires en vue de régulariser la situation.
-
-8
-
-914.10.11
-
-Epizooties – O
-
 Art. 25
 
 Marchés de bétail, expositions de bétail, concours et autres manifestations semblables
@@ -386,7 +378,13 @@ Les marchés de bétail, les expositions de bétail, les ventes aux enchères de
 bétail, les concours ainsi que les autres manifestations semblables, de portée
 suprarégionale, régionale et locale ou qui durent plus d'un jour, sont soumis à
 autorisation du Service.
-2
+
+8
+
+914.10.11
+
+Epizooties – O
+
 Lorsque la situation épizootique le permet, le ou la vétérinaire cantonal-e
 peut ne soumettre les manifestations locales ou régionales qu'à une obligation
 d'annonce.
@@ -398,6 +396,8 @@ agentes de la police des épizooties chargés de la surveillance et du contrôle
 de la manifestation.
 5
 Les dispositions de la législation sur la protection des animaux sont réservées.
+2
+
 Art. 26
 Estivage
 1
@@ -419,20 +419,21 @@ b) il contrôle périodiquement si les personnes patentées respectent les exige
 c) il s'assure du suivi, par les personnes patentées, des formations exigibles en la matière;
 d) il fixe à 200 francs par année la taxe pour la patente pour le commerce
 de gros bétail et de chevaux et à 100 francs par année celle pour le commerce de menu bétail.
+2
+Sanima exerce les tâches suivantes en lien avec les patentes, principales ou
+accessoires, de commerce du bétail:
+a) il facture et encaisse la taxe liée à leur octroi par le Service;
+b) il exerce la gestion administrative y relative.
+
 9
 
 914.10.11
 
 Epizooties – O
 
-Sanima exerce les tâches suivantes en lien avec les patentes, principales ou
-accessoires, de commerce du bétail:
-a) il facture et encaisse la taxe liée à leur octroi par le Service;
-b) il exerce la gestion administrative y relative.
-3
 La part cantonale du produit de la taxe d'abattage au sens de l'article 56a
 LFE est affectée à Sanima.
-2
+3
 
 Art. 29
 Insémination
@@ -469,24 +470,23 @@ a) le ou la chef-fe d'équipe et son suppléant ou sa suppléante;
 b) le ou la chef-fe du matériel et son suppléant ou sa suppléante;
 c) deux vétérinaires officiels;
 d) trois personnes formées à la mise à mort d'animaux;
+e) trois personnes habituées à la conduite du bétail;
+f)
+deux personnes spécialisées dans la désinfection des locaux et véhicules;
+g) deux aides.
 10
 
 914.10.11
 
 Epizooties – O
 
-e)
-f)
-
-trois personnes habituées à la conduite du bétail;
-deux personnes spécialisées dans la désinfection des locaux et véhicules;
-g) deux aides.
-3
 En cas d'engagement, les gardes-faune peuvent être appelés à collaborer
 avec l'équipe d'intervention. Le cas échéant, ils sont soumis à l'obligation prévue à l'article 34.
 4
 Le ou la vétérinaire cantonal-e fixe le cadre de la mission et des tâches de
 l'équipe d'intervention et en surveille l'exécution.
+3
+
 Art. 32
 Formation
 1
@@ -519,6 +519,11 @@ Les frais sont mis à la charge de Sanima, dans la mesure où la loi sur l'assur
 La rémunération et le défraiement de l'équipe d'intervention sont réglés par
 la Direction, sur le préavis du Service du personnel et d'organisation, dans
 une ordonnance spécifique.
+Art. 36
+Collaboration avec l'équipe d'intervention – Principe
+1
+En cas d'engagement de l'équipe d'intervention, le ou la vétérinaire cantonal-e peut faire appel aux autres unités administratives de l'Etat, aux préfectures, aux communes et aux vétérinaires non officiels pour intervenir sur le
+site du foyer de l'épizootie ou à la limite de la zone de protection.
 
 11
 
@@ -526,11 +531,6 @@ une ordonnance spécifique.
 
 Epizooties – O
 
-Art. 36
-Collaboration avec l'équipe d'intervention – Principe
-1
-En cas d'engagement de l'équipe d'intervention, le ou la vétérinaire cantonal-e peut faire appel aux autres unités administratives de l'Etat, aux préfectures, aux communes et aux vétérinaires non officiels pour intervenir sur le
-site du foyer de l'épizootie ou à la limite de la zone de protection.
 Art. 37
 
 Collaboration avec l'équipe d'intervention – Conduite en situation extraordinaire
@@ -566,20 +566,17 @@ Planfayon, Plasselb, Bellegarde, Charmey, Cerniat et La Roche (RSF
 914.11.13);
 e) l'ordonnance du 17 octobre 2007 plaçant le canton de Fribourg en zone
 de surveillance en relation avec la maladie de la langue bleue et ordonnant des mesures de prévention (RSF 914.11.141);
+f)
+l'ordonnance du 4 février 2003 concernant les indemnités à allouer dans
+le cadre de la lutte contre les pneumonies porcines (RSF 914.20.36);
+g) l'arrêté du 24 octobre 1938 concernant l'exécution de la loi du 2 décembre 1899 sur le commerce du bétail, révisée partiellement par les
+lois des 11 mars 1921 et 17 novembre 1923 (RSF 914.3.21).
 
 12
 
 914.10.11
 
 Epizooties – O
-
-f)
-g)
-
-l'ordonnance du 4 février 2003 concernant les indemnités à allouer dans
-le cadre de la lutte contre les pneumonies porcines (RSF 914.20.36);
-l'arrêté du 24 octobre 1938 concernant l'exécution de la loi du 2 décembre 1899 sur le commerce du bétail, révisée partiellement par les
-lois des 11 mars 1921 et 17 novembre 1923 (RSF 914.3.21).
 
 Art. 40
 Modifications – Subventions
@@ -618,13 +615,6 @@ L'ordonnance du 11 février 2008 fixant le tarif des indemnités versées aux
 vétérinaires pour la lutte contre les épizooties et les vacations officielles pour
 Sanima (RSF 914.10.17) est modifiée comme il suit:
 ...
-
-13
-
-914.10.11
-
-Epizooties – O
-
 Art. 46
 
 Modifications – Primes et taxes pour l'élimination des déchets
@@ -632,6 +622,13 @@ animaux
 1
 L'ordonnance du 16 avril 2013 fixant les primes et les taxes pour l'élimination des déchets animaux (RSF 914.10.66) est modifiée comme il suit:
 ...
+
+13
+
+914.10.11
+
+Epizooties – O
+
 Art. 47
 Modifications – Assurance des animaux de rente
 1
@@ -658,12 +655,14 @@ Elément touché
 19.08.2014
 19.08.2014
 02.04.2019
+14.12.2021
 
 Acte
 Art. 35
 Section 8
 Art. 38
 Art. 14 al. 1
+Art. 20 al. 1
 
 Type de
 modification
@@ -672,6 +671,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -680,6 +680,7 @@ vigueur
 01.09.2014
 01.09.2014
 01.04.2019
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -687,6 +688,7 @@ Entrée en
 vigueur
 01.05.2014
 01.04.2019
+01.01.2022
 01.09.2014
 01.09.2014
 01.09.2014
@@ -698,11 +700,13 @@ Source (ROF depuis 2002)
 2014_064
 2014_064
 2019_023
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 14 al. 1
+Art. 20 al. 1
 Art. 35
 Section 8
 Art. 38
@@ -710,6 +714,7 @@ Art. 38
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -718,6 +723,7 @@ modifié
 Adoption
 08.04.2014
 02.04.2019
+14.12.2021
 19.08.2014
 19.08.2014
 19.08.2014
@@ -726,6 +732,7 @@ Adoption
 
 2014_039
 2019_023
+2021_186
 2014_064
 2014_064
 2014_064

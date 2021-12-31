@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27143/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
 
 914.10.11
 Tierseuchenverordnung (TiersV)
-vom 08.04.2014 (Fassung in Kraft getreten am 01.04.2019)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das eidgenössische Tierseuchengesetz vom 1. Juli 1966 (TSG)
@@ -342,10 +342,9 @@ Verkehr mit Tieren, tierischen Stoffen und anderen Gegenständen
 Art. 20
 Registrierung
 1
-Das Amt für Landwirtschaft ist verantwortlich für die Registrierung und
-Aktualisierung aller Tierhaltungseinheiten, in denen Klauentiere, Pferde, Geflügel und Bienen gehalten werden, und der Fischzuchtanlagen des Kantons
-sowie für die Übermittlung der Daten an das Bundesamt für Landwirtschaft
-gemäss Artikel 7 TSV.
+Grangeneuve ist verantwortlich für die Registrierung und Aktualisierung aller Tierhaltungseinheiten, in denen Klauentiere, Pferde, Geflügel und Bienen
+gehalten werden, und der Fischzuchtanlagen des Kantons sowie für die Übermittlung der Daten an das Bundesamt für Landwirtschaft gemäss Artikel 7
+TSV.
 2
 Das Amt beteiligt sich an der Ausführung dieser Aufgabe, hauptsächlich indem es die korrekte Führung der Register, der Begleitdokumente sowie der
 Kennzeichnung der Tiere kontrolliert.
@@ -660,6 +659,7 @@ Beschluss
 19.08.2014
 19.08.2014
 02.04.2019
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -667,6 +667,7 @@ Art. 35
 Abschnitt 8
 Art. 38
 Art. 14 Abs. 1
+Art. 20 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -674,6 +675,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.05.2014
@@ -681,6 +683,7 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.04.2019
+01.01.2022
 
 Quelle (ASF seit 2002)
 2014_039
@@ -688,10 +691,12 @@ Quelle (ASF seit 2002)
 2014_064
 2014_064
 2019_023
+2021_186
 
 Inkrafttreten
 01.05.2014
 01.04.2019
+01.01.2022
 01.09.2014
 01.09.2014
 01.09.2014
@@ -699,6 +704,7 @@ Inkrafttreten
 Quelle (ASF seit 2002)
 2014_039
 2019_023
+2021_186
 2014_064
 2014_064
 2014_064
@@ -707,6 +713,7 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 14 Abs. 1
+Art. 20 Abs. 1
 Art. 35
 Abschnitt 8
 Art. 38
@@ -717,10 +724,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Beschluss
 08.04.2014
 02.04.2019
+14.12.2021
 19.08.2014
 19.08.2014
 19.08.2014
