@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.21"
 title: "Verordnung über die Maturitätsprüfungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/210059/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/232760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2019"
 format: "pdf"
 ---
@@ -15,13 +15,14 @@ format: "pdf"
 
 Verordnung
 über die Maturitätsprüfungen
-Vom 5. Juli 2005 (Stand 1. Januar 2017)
-
+Vom 5. Juli 2005 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 § 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Zulassung zu den Maturitätsprüfungen (Prüfungen), deren Organisation und Durchführung sowie die Erteilung des Maturitätszeugnisses an den Gymnasien des Kantons Basel-Landschaft und am Regionalen Gymnasium Laufental-Thierstein.
+Diese Verordnung regelt die Organisation und Durchführung der Maturitätsprüfungen (Prüfungen) sowie die Erteilung des Maturitätszeugnisses an den
+Gymnasien des Kantons Basel-Landschaft und am Regionalen Gymnasium
+Laufental-Thierstein. *
 § 2
 Zweck der Prüfungen
 1
@@ -42,17 +43,20 @@ letzten beiden Ausbildungsjahre statt. *
 Zulassung zu den Prüfungen
 1
 Zugelassen werden Schülerinnen und Schüler, welche die beiden letzten Jahre regelmässig an einer Maturitätsschule und das letzte Jahr am prüfenden
-Gymnasium absolviert haben sowie die Maturaarbeit fristgerecht eingereicht
-haben. *
+Gymnasium absolviert haben. *
 2
 Die Schulleitungskonferenz der Gymnasien (Schulleitungskonferenz) kann in
 besonderen Fällen Ausnahmen bewilligen.
 3
 ... *
 4
-Für Schüler und Schülerinnen mit einer Behinderung kann die Schulleitung in
-Absprache mit der Schulleitungskonferenz und der Schweizerischen Maturitätskommission besondere Regelungen bewilligen. *
-
+…*
+5
+…*
+§ 5
+Koordination der Prüfungen
+1
+Die Schulleitungskonferenz koordiniert die Prüfungstermine unter den einzelnen Gymnasien.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -61,15 +65,6 @@ GS 35.0602
 
 643.21
 
-5
-
-Schülerinnen und Schüler, die aus gesundheitlichen Gründen nicht zu allen
-Prüfungen erscheinen können, haben dies umgehend mit einem Arztzeugnis
-zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
-§ 5
-Koordination der Prüfungen
-1
-Die Schulleitungskonferenz koordiniert die Prüfungstermine unter den einzelnen Gymnasien.
 § 6
 Aufsicht über die Prüfungen
 1
@@ -83,11 +78,11 @@ Die Ressortgruppe setzt sich aus einer Ressortleitung und aus je einer bzw.
 einem Fachschaftsdelegierten pro basellandschaftlichem Gymnasium zusammen.
 3
 Die Fachschaftsdelegierten werden auf Vorschlag der Fachschaften von der
-Schulleitung in der Regel auf zwei Jahre ernannt.
+Schulleitung in der Regel auf 2 Jahre ernannt.
 4
 Die Ressortleitung obliegt einer Fachperson des entsprechenden Schulfachs,
 welche über einen Hochschulabschluss sowie über Unterrichts- und Maturitätserfahrung im entsprechenden Fach verfügt und nicht an einem basellandschaftlichen Gymnasium tätig ist. Sie wird von der Schulleitungskonferenz für
-eine Amtsperiode von vier Jahren ernannt.
+eine Amtsperiode von 4 Jahren ernannt.
 5
 Die Ressortleitung beruft die Sitzungen der Ressortgruppe ein, leitet sie und
 organisiert die Arbeit der Ressortgruppe und erstattet nach Abschluss der Prüfungen der Schulleitungskonferenz Bericht.
@@ -106,6 +101,12 @@ und Lehrer, welche den abschliessenden Unterricht erteilt haben.
 3
 Die Prüfungsleitung bestimmt für jede mündliche oder praktische Fachprüfung sowie für die Validierung der schriftlichen Prüfungen in den Ergänzungsfächern und im Schwerpunktfach Russisch eine aussenstehende Fachperson mit
 Hochschulabschluss im betreffenden Fach als Expertin oder Experten. *
+3 bis
+Die Expertinnen und Experten können aus einem anderen kantonalen oder
+einem ausserkantonalen Gymnasium, aus Hochschulen oder ausserschulischen Kreisen rekrutiert werden. *
+4
+... *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -114,12 +115,6 @@ GS 35.0602
 
 643.21
 
-3 bis
-
-Die Expertinnen und Experten können aus einem anderen kantonalen oder
-einem ausserkantonalen Gymnasium, aus Hochschulen oder ausserschulischen Kreisen rekrutiert werden. *
-4
-... *
 § 8*
 Maturaarbeit
 1
@@ -131,13 +126,16 @@ Ziel der Maturaarbeit ist es, die Schülerinnen und Schüler zu befähigen, sich
 den Zugang zu neuem Wissen zu erschliessen, Einblick in die Methodik wissenschaftlichen oder künstlerischen Arbeitens zu gewinnen und allein oder im
 Team ein grösseres Projekt erfolgreich durchzuführen.
 2bis
-Eine verspätete oder nicht abgegebene Maturaarbeit wird als nicht erbrachte Leistung qualifiziert. *
+Die verspätete Abgabe der Maturaarbeit kann zu einer Reduktion der er reichten Note der schriftlichen Arbeit von bis zu 3 Notenpunkten führen. *
 2ter
 Schülerinnen und Schüler, die ihre Maturaarbeit wegen Krankheit, Unfall
 oder aus anderen zwingenden Gründen nicht fristgerecht einreichen können,
 melden dies unverzüglich der Prüfungsleitung. Die Prüfungsleitung entscheidet
 über begründete Ausnahmen und legt den Termin einer späteren Abgabe
 fest. *
+2quater
+Die Nichtabgabe der Maturaarbeit oder das Nichterscheinen an der
+mündlichen Präsentation führen zum Ausschluss von den Maturitätsprüfungen. *
 3
 Die Note für die Maturaarbeit wird gesetzt aufgrund des Arbeitsprozesses,
 der schriftlichen Arbeit und ihrer mündlichen Präsentation.
@@ -172,6 +170,9 @@ Chemie;
 Physik;
 8.
 Geschichte;
+9.
+Geografie;
+10. Bildnerisches Gestalten oder Musik.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -180,10 +181,6 @@ GS 35.0602
 
 643.21
 
-9.
-Geografie;
-10. Bildnerisches Gestalten oder Musik.
-3
 Das Schwerpunktfach ist aus den folgenden Fächern oder Fächergruppen
 auszuwählen:
 1.
@@ -237,7 +234,14 @@ Voraussetzung für die Wahl eines Ergänzungsfachs ist eine Vorbildung im
 Umfang von mindestens 2 Jahreslektionen.
 7
 Der Unterricht in den Grundlagenfächern Biologie, Chemie, Physik, Geografie, Bildnerisches Gestalten und Musik endet nach 6 Semestern. *
+3
 
+§ 10
+Prüfungsfächer, Art der Prüfungen
+1
+Prüfungsfächer sind Deutsch, Französisch, Mathematik und das Schwerpunktfach sowie nach Wahl durch die Schülerin oder den Schüler das Ergänzungsfach oder Englisch.
+2
+Alle Prüfungsfächer werden sowohl schriftlich als auch mündlich geprüft.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -246,13 +250,6 @@ GS 35.0602
 
 643.21
 
-§ 10
-Prüfungsfächer, Art der Prüfungen
-1
-Prüfungsfächer sind Deutsch, Französisch, Mathematik und das Schwerpunktfach sowie nach Wahl durch die Schülerin oder den Schüler das Ergänzungsfach oder Englisch.
-2
-Alle Prüfungsfächer werden sowohl schriftlich als auch mündlich geprüft.
-3
 Wer in einem der Fächer Deutsch, Französisch, Mathematik oder Englisch
 (falls Englisch als Prüfungsfach gewählt wird) einen Wahlkurs besucht, legt die
 schriftliche Prüfung im Klassenverband und die mündliche im Wahlkurs ab.
@@ -272,6 +269,8 @@ Die Schulleitungskonferenz entscheidet über die Prüfungsart. *
 8
 Die Prüfungsleitung informiert die Fachlehrpersonen und die Kandidaten und
 Kandidatinnen am Ende des zweitletzten Semesters schriftlich. *
+3
+
 § 11
 Dauer der Prüfungen
 1
@@ -296,6 +295,14 @@ Bezug genommen werden.
 § 12a * Harmonisierung der Prüfungen
 1
 Die schriftlichen Prüfungen in den Grundlagen- und in den Schwerpunktfächern sind für die einzelnen Gymnasien identisch.
+2
+Der Schulrat kann Ausnahmen bewilligen.
+3
+In den Ergänzungsfächern sind die schriftlichen Prüfungen eines Gymnasiums mindestens einheitlich bezüglich der geprüften Kompetenzen und deren
+Anforderungsniveaus.
+4
+Für Musik mit Instrumentalunterricht und Bildnerisches Gestalten gilt dies
+auch für die praktische Prüfung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -303,15 +310,6 @@ GS 35.0602
 643.21
 
 6
-2
-
-Der Schulrat kann Ausnahmen bewilligen.
-In den Ergänzungsfächern sind die schriftlichen Prüfungen eines Gymnasiums mindestens einheitlich bezüglich der geprüften Kompetenzen und deren
-Anforderungsniveaus.
-4
-Für Musik mit Instrumentalunterricht und Bildnerisches Gestalten gilt dies
-auch für die praktische Prüfung.
-3
 
 § 13 *
 Schriftliche Prüfungsaufgaben
@@ -355,17 +353,7 @@ Die Arbeiten werden von den Examinatorinnen und Examinatoren eines Faches einhei
 3
 Die Fachschaften organisieren die Zweitkorrektur intern, wobei sie festlegen,
 welcher Korrekturmodus für das jeweilige Prüfungsjahr angewendet wird. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0602
-
-7
-
-643.21
-
 4
-
 Unterrichtet an einem Gymnasium nur eine Lehrperson das entsprechende
 Fach, beauftragt die Prüfungsleitung eine Lehrperson eines anderen basellandschaftlichen Gymnasiums mit der Zweitkorrektur. *
 5
@@ -375,6 +363,14 @@ und mit einem Notenvorschlag den Expertinnen oder Experten zur Zweitkorrektur zu
 6
 In Ausnahmefällen kann die Schulleitung zusätzlich eine externe Korrektur
 anordnen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0602
+
+7
+
+643.21
+
 § 16
 Mündliche und praktische Prüfungen *
 1
@@ -402,9 +398,19 @@ den Maturitätsprüfungen führen zum sofortigen Ausschluss von der ganzen
 Prüfung und zur Verweigerung des Maturitätszeugnisses.
 2
 Bei der Maturaarbeit kann die Benutzung unerlaubter Hilfsmittel sowie jede
-andere Unredlichkeit, insbesondere ein Plagiat, zu einer Reduktion der erreichten Note bis zur niedrigsten möglichen Bewertung oder zur Qualifikation als
-nichterbrachte Leistung führen.
-
+andere Unredlichkeit, insbesondere ein Plagiat, zu einer Reduktion der erreichten Note bis zur niedrigsten möglichen Bewertung oder zum Ausschluss von
+den Maturitätsprüfungen führen. *
+3
+Die Prüfungsleitung entscheidet in den Fällen von Benutzung unerlaubter
+Hilfsmittel und Unredlichkeiten.
+4
+Die Kandidatinnen und Kandidaten sind unmittelbar vor der 1. Prüfung, bzw.
+vor Beginn der Maturaarbeit ausdrücklich auf die vorstehenden Bestimmungen
+aufmerksam zu machen.
+§ 16c * Nichtteilnahme an Prüfungen
+1
+Schülerinnen und Schüler, die aus gesundheitlichen Gründen zu 1 oder meh reren Prüfungen nicht erscheinen können, haben dies umgehend mit einem
+Arztzeugnis zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -413,13 +419,18 @@ GS 35.0602
 
 643.21
 
-3
+Schülerinnen und Schüler, die vorbehältlich Abs. 1 zu einer Prüfung nicht antreten, werden von den Maturitätsprüfungen ausgeschlossen.
+2
 
-Die Prüfungsleitung entscheidet in den Fällen von Benutzung unerlaubter
-Hilfsmittel und Unredlichkeiten.
-4
-Die Kandidatinnen und Kandidaten sind unmittelbar vor der ersten Prüfung,
-bzw. vor Beginn der Maturaarbeit ausdrücklich auf die vorstehenden Bestimmungen aufmerksam zu machen.
+§ 16d *
+
+Durchführung der Prüfungen für Schülerinnen und Schüler mit
+Lernstörung, Sprachstörung oder Behinderung
+1
+Für Schülerinnen und Schüler, die aufgrund einer Lernstörung, Sprachstörung oder Behinderung bei Leistungserhebungen benachteiligt sind, kann die
+Schulleitung in Absprache mit der Schulleitungskonferenz und der Schweizerischen Maturitätskommission besondere Regelungen bewilligen.
+2
+Bei der Festlegung von Massnahmen zum Nachteilsausgleich sind die weiteren Bestimmungen der Bildungsgesetzgebung zu beachten.
 § 17
 Zweisprachige Maturität
 1
@@ -451,12 +462,12 @@ Die Erfahrungsnote in einem Fach ist das ungerundete Mittel aus folgenden
 Zeugnisnoten:
 a. * falls ein abgeschlossenes Fach als Wahlkurs weitergeführt wurde: die
 Zeugnisnote des Wahlkurses;
-b. * falls ein bis zum Ende der Schulzeit geführtes Fach als Wahlkurs belegt
+*
+b.
+falls ein bis zum Ende der Schulzeit geführtes Fach als Wahlkurs belegt
 wurde: das ungerundete Mittel aus der Zeugnisnote des Fachs und der
 Zeugnisnote dieses Wahlkurses;
 c. * im Ergänzungsfach: die Zeugnisnote des Ergänzungsfaches;
-d. * in allen andern Fällen: die letzte Zeugnisnote.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -464,6 +475,9 @@ GS 35.0602
 643.21
 
 9
+d. *
+
+in allen andern Fällen: die letzte Zeugnisnote.
 
 § 20
 Maturitätsnoten
@@ -510,7 +524,6 @@ a.
 die Note der Maturaarbeit gemäss § 8;
 b.
 die Noten der 12 Maturitätsfächer gemäss § 9.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -519,25 +532,24 @@ GS 35.0602
 
 643.21
 
-2
-
 Das Maturitätszeugnis wird erteilt, wenn bei den 13 massgebenden Noten gemäss Abs. 1 die beiden folgenden Voraussetzungen erfüllt sind:
 a.
 Die doppelte Summe aller Notenabweichungen von 4 nach unten ist nicht
 grösser als die Summe aller Notenabweichungen von 4 nach oben.
 b.
 Höchstens 4 Noten dürfen ungenügend sein (unter 4 liegen).
+2
+
 § 25
 Nichterteilung des Maturitätszeugnisses
 1
-Die Prüfungsleitung teilt den Kandidaten und Kandidatinnen, welche die Prüfung nicht bestanden haben, das Ergebnis schriftlich mit. *
+Die Prüfungsleitung teilt den Kandidatinnen und Kandidaten, welche die Maturitätsprüfung nicht bestanden haben, das Ergebnis schriftlich mit. *
 2
 Diese Mitteilung ist mit einer Rechtsmittelbelehrung gemäss § 29 zu versehen.
 § 26
-Wiederholung der Prüfung
+Wiederholung der Maturitätsprüfungen *
 1
-Wer die Prüfung nicht bestanden hat oder ausgeschlossen worden ist, kann
-sie einmal wiederholen.
+Wer die Maturitätsprüfungen nicht bestanden hat oder ausgeschlossen worden ist, kann sie einmal wiederholen. *
 2
 In diesem Fall ist das letzte Schuljahr zu wiederholen.
 3
@@ -546,6 +558,9 @@ höher bei der Wiederholung angerechnet. Der Unterricht in diesen abgeschlossene
 4
 Auf die Wiederholung der Maturaarbeit kann auf Antrag der Schülerin oder
 des Schülers verzichtet werden. In diesem Fall wird die erreichte Note übernommen. *
+5
+Wird das 4. Schuljahr nach den Herbstferien freiwillig wiederholt, gilt dies als
+Nichtbestehen der Maturitätsprüfungen. Eine erneute Wiederholung der Prüfungen ist ausgeschlossen. *
 § 27
 Nicht massgebende Fächer, Freifächer
 1
@@ -553,53 +568,47 @@ In Wahlkursen, die nicht zu einem Maturitätsfach gehören, und in den Freifäch
 2
 Im nicht massgebenden Fach Sport wird die Erfahrungsnote ins Maturitätszeugnis eingetragen. *
 3
-Liegt die Erfahrungsnote genau in der Mitte zwischen zwei halben Noten, wird
+Liegt die Erfahrungsnote genau in der Mitte zwischen 2 halben Noten, wird
 aufgerundet.
 4
 Auf die Erteilung des Maturitätszeugnisses haben diese Noten keinen Einfluss.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0602
+
+643.21
+
+11
+
 § 28
 Maturitätsausweise
 1
 Der Maturitätsausweis enthält:
 a.
 die Aufschrift «Schweizerische Eidgenossenschaft» sowie die Kantonsbezeichnung;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0602
-
-11
-
-643.21
-
 b.
-
 den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
-Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
-den Namen der Schule, die ihn ausstellt;
+Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15. Februar 1995»;
+c. * den Namen der Schule, die ihn ausstellt;
+d.
 den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
+e.
 die Angaben der Zeit, während der die Inhaberin oder der Inhaber das
 Gymnasium besucht hat;
-die Noten der 12 Maturitätsfächer und die Einzelnoten in den Teilfächern
+f. * die Noten der 12 Maturitätsfächer und die Einzelnoten in den Teilfächern
 der Profile A, B und M;
+g.
 das Thema und die Note der Maturaarbeit;
+h.
 die Ergänzungen gemäss § 27;
+i.
 gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit
 Angabe der zweiten Sprache;
+k.
 die Unterschrift der Vorsteherin oder des Vorstehers der Bildungs-, Kultur- und Sportdirektion und der Schulleiterin oder des Schulleiters der
 Schule.
-
-c. *
-d.
-
-e.
-f. *
-g.
-h.
-i.
-k.
-
 § 29 *
 Rechtsmittel
 1
@@ -618,12 +627,6 @@ Vorstehers der Bildungs-, Kultur- und Sportdirektion des Kantons Basel-Landschaf
 
 …
 
-§ 31b * Übergangsbestimmungen der Änderung vom 24. Juni 2014
-1
-Für Schülerinnen und Schüler, die vor dem Schuljahr 2014/2015 in das Gymnasium eingetreten sind, gilt § 9 Abs. 7 in der Version vom 5. Juli 20051).
-
-1) GS 35.602
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
@@ -632,6 +635,9 @@ GS 35.0602
 
 643.21
 
+§ 31b * Übergangsbestimmungen der Änderung vom 24. Juni 2014
+1
+Für Schülerinnen und Schüler, die vor dem Schuljahr 2014/2015 in das Gymnasium eingetreten sind, gilt § 9 Abs. 7 in der Version vom 5. Juli 20051).
 § 31c * Übergangsbestimmungen der Änderung vom 14. März 2017
 1
 Schülerinnen und Schüler, welche die Matur 2016 nicht bestehen, legen die
@@ -642,12 +648,13 @@ wiederholen, übernehmen in den Fächern, die vorzeitig abgeschlossen werden, di
 § 32
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 15. Juli 2003 2) über die Maturitätsprüfungen wird aufgehoben.
+Die Verordnung über die Maturitätsprüfungen vom 15. Juli 2003 2) wird aufgehoben.
 § 33
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
+1) GS 35.602
 2) GS 34.1100
 
 * Änderungstabellen am Schluss des Erlasses
@@ -713,6 +720,16 @@ GS 36.556
 
 01.08.2008
 
+§ 4 Abs. 3
+
+aufgehoben
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
 §8
 
 totalrevidiert
@@ -734,6 +751,26 @@ GS 36.556
 01.08.2008
 
 §8
+
+totalrevidiert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§8
+
+totalrevidiert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§9
 
 totalrevidiert
 
@@ -803,6 +840,26 @@ GS 36.556
 
 01.08.2008
 
+§ 10 Abs. 5
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 10 Abs. 6
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
 § 10 Abs. 6
 
 geändert
@@ -826,6 +883,16 @@ GS 36.556
 § 10 Abs. 6
 
 geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 10 Abs. 6bis
+
+eingefügt
 
 GS 36.556
 
@@ -893,6 +960,26 @@ GS 36.556
 
 01.08.2008
 
+§ 11 Abs. 2
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 11 Abs. 3
+
+eingefügt
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
 § 11 Abs. 3
 
 eingefügt
@@ -953,99 +1040,19 @@ GS 36.556
 
 01.08.2008
 
-§ 20 Abs. 2
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 20 Abs. 2
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 20 Abs. 2
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 26 Abs. 4
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 26 Abs. 4
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 26 Abs. 4
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 28 Abs. 1, lit. f.
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 28 Abs. 1, lit. f.
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 28 Abs. 1, lit. f.
-
-geändert
-
-GS 36.556
-
-01.04.2008
-
-01.08.2008
-
-§ 31
+§ 19
 
 totalrevidiert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 20 Abs. 2
+
+geändert
 
 GS 36.556
 
@@ -1070,6 +1077,126 @@ Publiziert mit
 
 01.08.2008
 
+§ 20 Abs. 2
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 20 Abs. 2
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 20 Abs. 2
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 26 Abs. 4
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 26 Abs. 4
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 26 Abs. 4
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 26 Abs. 4
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 28 Abs. 1, lit. f.
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 28 Abs. 1, lit. f.
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 28 Abs. 1, lit. f.
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 28 Abs. 1, lit. f.
+
+geändert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 31
+
+totalrevidiert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
 § 31
 
 totalrevidiert
@@ -1090,6 +1217,26 @@ GS 36.556
 
 01.08.2008
 
+§ 31
+
+totalrevidiert
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
+§ 31a
+
+eingefügt
+
+GS 36.556
+
+01.04.2008
+
+01.08.2008
+
 § 31a
 
 eingefügt
@@ -1150,6 +1297,26 @@ GS 37.1240
 
 01.08.2013
 
+§ 6a
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 7 Abs. 1 bis
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
 § 7 Abs. 1 bis
 
 eingefügt
@@ -1173,6 +1340,16 @@ GS 37.1240
 § 7 Abs. 1 bis
 
 eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 7 Abs. 3
+
+geändert
 
 GS 37.1240
 
@@ -1240,6 +1417,26 @@ GS 37.1240
 
 01.08.2013
 
+§ 7 Abs. 3 bis
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 7 Abs. 4
+
+aufgehoben
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
 § 7 Abs. 4
 
 aufgehoben
@@ -1281,196 +1478,6 @@ GS 37.1240
 01.08.2013
 
 § 12a
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 12a
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 13
-
-totalrevidiert
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 13
-
-totalrevidiert
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 13
-
-totalrevidiert
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 13a
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 13a
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 13a
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 2
-
-geändert
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 2
-
-geändert
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 2
-
-geändert
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 3
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 3
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 3
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 4
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 4
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 4
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 5
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 5
-
-eingefügt
-
-GS 37.1240
-
-18.12.2012
-
-01.08.2013
-
-§ 15 Abs. 5
 
 eingefügt
 
@@ -1497,6 +1504,276 @@ Publiziert mit
 
 01.08.2013
 
+§ 12a
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 12a
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13
+
+totalrevidiert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13
+
+totalrevidiert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13
+
+totalrevidiert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13
+
+totalrevidiert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13a
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13a
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13a
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 13a
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 2
+
+geändert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 2
+
+geändert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 2
+
+geändert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 2
+
+geändert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 3
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 3
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 3
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 3
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 4
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 4
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 4
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 4
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 5
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 5
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 5
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 5
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 15 Abs. 6
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
 § 15 Abs. 6
 
 eingefügt
@@ -1520,6 +1797,16 @@ GS 37.1240
 § 15 Abs. 6
 
 eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 16
+
+Titel geändert
 
 GS 37.1240
 
@@ -1587,6 +1874,16 @@ GS 37.1240
 
 01.08.2013
 
+§ 16 Abs. 1 bis
+
+eingefügt
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
 § 16 Abs. 2
 
 geändert
@@ -1610,6 +1907,43 @@ GS 37.1240
 § 16 Abs. 2
 
 geändert
+
+GS 37.1240
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0602
+
+643.21
+
+16
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+18.12.2012
+
+01.08.2013
+
+§ 16 Abs. 2
+
+geändert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 16 Abs. 5
+
+eingefügt
 
 GS 37.1240
 
@@ -1668,6 +2002,26 @@ GS 37.1240
 01.08.2013
 
 § 21
+
+totalrevidiert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 21
+
+totalrevidiert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 22
 
 totalrevidiert
 
@@ -1737,6 +2091,26 @@ GS 37.1240
 
 01.08.2013
 
+§ 23
+
+aufgehoben
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
+§ 25 Abs. 1
+
+geändert
+
+GS 37.1240
+
+18.12.2012
+
+01.08.2013
+
 § 25 Abs. 1
 
 geändert
@@ -1797,6 +2171,26 @@ GS 2014.063
 
 01.08.2014
 
+§ 3a
+
+aufgehoben
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
 § 4 Abs. 1
 
 geändert
@@ -1857,6 +2251,26 @@ GS 2014.063
 
 01.08.2014
 
+§ 8 Abs. 2bis
+
+eingefügt
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 8 Abs. 2ter
+
+eingefügt
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
 § 8 Abs. 2ter
 
 eingefügt
@@ -1880,6 +2294,26 @@ GS 2014.063
 § 8 Abs. 2ter
 
 eingefügt
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 9 Abs. 4, lit. 12.
+
+geändert
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 9 Abs. 4, lit. 12.
+
+geändert
 
 GS 2014.063
 
@@ -1909,7 +2343,7 @@ GS 35.0602
 
 643.21
 
-16
+17
 Beschluss
 
 Inkraft seit
@@ -1924,7 +2358,7 @@ Publiziert mit
 
 01.08.2014
 
-§ 9 Abs. 4, lit. 12.
+§ 9 Abs. 4, lit. 13.
 
 geändert
 
@@ -1994,6 +2428,26 @@ GS 2014.063
 
 01.08.2014
 
+§ 9 Abs. 7
+
+geändert
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 14
+
+aufgehoben
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
 § 14
 
 aufgehoben
@@ -2045,6 +2499,26 @@ GS 2014.063
 01.08.2014
 
 § 16a
+
+eingefügt
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 16a
+
+eingefügt
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 16b
 
 eingefügt
 
@@ -2114,6 +2588,26 @@ GS 2014.063
 
 01.08.2014
 
+§ 24
+
+totalrevidiert
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 29
+
+totalrevidiert
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
 § 29
 
 totalrevidiert
@@ -2137,6 +2631,16 @@ GS 2014.063
 § 29
 
 totalrevidiert
+
+GS 2014.063
+
+24.06.2014
+
+01.08.2014
+
+§ 31b
+
+eingefügt
 
 GS 2014.063
 
@@ -2260,6 +2764,23 @@ geändert
 
 GS 2017.017
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0602
+
+643.21
+
+18
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 14.03.2017
 
 01.01.2017
@@ -2329,23 +2850,6 @@ GS 2017.017
 geändert
 
 GS 2017.017
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0602
-
-643.21
-
-17
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 14.03.2017
 
@@ -2407,13 +2911,143 @@ eingefügt
 
 GS 2017.017
 
+23.11.2021
+
+01.01.2022
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 4 Abs. 4
+
+aufgehoben
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 4 Abs. 5
+
+aufgehoben
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 8 Abs. 2bis
+
+geändert
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 8 Abs. 2quater
+
+eingefügt
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 16b Abs. 2
+
+geändert
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 16c
+
+eingefügt
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 16d
+
+eingefügt
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 26
+
+Titel geändert
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 26 Abs. 1
+
+geändert
+
+GS 2021.102
+
+23.11.2021
+
+01.01.2022
+
+§ 26 Abs. 5
+
+eingefügt
+
+GS 2021.102
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0602
 
 643.21
 
-18
+19
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2435,6 +3069,16 @@ Erlass
 Erstfassung
 
 GS 35.0602
+
+§ 1 Abs. 1
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.102
 
 § 3 Abs. 2
 
@@ -2476,13 +3120,13 @@ aufgehoben
 
 GS 2014.063
 
-§ 4 Abs. 1
+§ 3a
 
 24.06.2014
 
 01.08.2014
 
-geändert
+aufgehoben
 
 GS 2014.063
 
@@ -2505,6 +3149,46 @@ GS 2014.063
 geändert
 
 GS 2014.063
+
+§ 4 Abs. 1
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 4 Abs. 1
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 4 Abs. 1
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.102
+
+§ 4 Abs. 3
+
+01.04.2008
+
+01.08.2008
+
+aufgehoben
+
+GS 36.556
 
 § 4 Abs. 3
 
@@ -2546,6 +3230,26 @@ geändert
 
 GS 2017.017
 
+§ 4 Abs. 4
+
+23.11.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2021.102
+
+§ 4 Abs. 5
+
+23.11.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2021.102
+
 § 6a
 
 18.12.2012
@@ -2567,6 +3271,26 @@ eingefügt
 GS 37.1240
 
 § 6a
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 6a
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 7 Abs. 1 bis
 
 18.12.2012
 
@@ -2636,6 +3360,26 @@ geändert
 
 GS 37.1240
 
+§ 7 Abs. 3
+
+18.12.2012
+
+01.08.2013
+
+geändert
+
+GS 37.1240
+
+§ 7 Abs. 3 bis
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
 § 7 Abs. 3 bis
 
 18.12.2012
@@ -2695,6 +3439,43 @@ GS 37.1240
 aufgehoben
 
 GS 37.1240
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0602
+
+643.21
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 7 Abs. 4
+
+18.12.2012
+
+01.08.2013
+
+aufgehoben
+
+GS 37.1240
+
+§8
+
+01.04.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.556
 
 §8
 
@@ -2766,6 +3547,26 @@ eingefügt
 
 GS 2014.063
 
+§ 8 Abs. 2bis
+
+24.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.063
+
+§ 8 Abs. 2bis
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.102
+
 § 8 Abs. 2ter
 
 24.06.2014
@@ -2795,6 +3596,26 @@ GS 2014.063
 eingefügt
 
 GS 2014.063
+
+§ 8 Abs. 2ter
+
+24.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.063
+
+§ 8 Abs. 2quater
+
+23.11.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.102
 
 §9
 
@@ -2803,6 +3624,246 @@ GS 2014.063
 01.08.2008
 
 totalrevidiert
+
+GS 36.556
+
+§9
+
+01.04.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.556
+
+§9
+
+01.04.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.556
+
+§9
+
+01.04.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.556
+
+§ 9 Abs. 4, lit. 12.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 4, lit. 12.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 4, lit. 12.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 4, lit. 12.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 4, lit. 13.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 4, lit. 13.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 4, lit. 13.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 4, lit. 13.
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 7
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 7
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 7
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 9 Abs. 7
+
+24.06.2014
+
+01.08.2014
+
+geändert
+
+GS 2014.063
+
+§ 10 Abs. 5
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 5
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 5
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 5
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 6
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 6
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 6
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 6
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 10 Abs. 6bis
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
 
 GS 36.556
 
@@ -2812,7 +3873,7 @@ GS 35.0602
 
 643.21
 
-19
+21
 Element
 
 Beschluss
@@ -2822,176 +3883,6 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
-
-§9
-
-01.04.2008
-
-01.08.2008
-
-totalrevidiert
-
-GS 36.556
-
-§9
-
-01.04.2008
-
-01.08.2008
-
-totalrevidiert
-
-GS 36.556
-
-§ 9 Abs. 4, lit. 12.
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 4, lit. 12.
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 4, lit. 12.
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 4, lit. 13.
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 4, lit. 13.
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 4, lit. 13.
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 7
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 7
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 9 Abs. 7
-
-24.06.2014
-
-01.08.2014
-
-geändert
-
-GS 2014.063
-
-§ 10 Abs. 5
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
-GS 36.556
-
-§ 10 Abs. 5
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
-GS 36.556
-
-§ 10 Abs. 5
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
-GS 36.556
-
-§ 10 Abs. 6
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
-GS 36.556
-
-§ 10 Abs. 6
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
-GS 36.556
-
-§ 10 Abs. 6
-
-01.04.2008
-
-01.08.2008
-
-geändert
-
-GS 36.556
 
 § 10 Abs. 6bis
 
@@ -3083,6 +3974,26 @@ geändert
 
 GS 36.556
 
+§ 11 Abs. 2
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 11 Abs. 3
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
+GS 36.556
+
 § 11 Abs. 3
 
 01.04.2008
@@ -3140,6 +4051,26 @@ GS 37.1240
 01.08.2013
 
 eingefügt
+
+GS 37.1240
+
+§ 12a
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 13
+
+18.12.2012
+
+01.08.2013
+
+totalrevidiert
 
 GS 37.1240
 
@@ -3203,6 +4134,26 @@ eingefügt
 
 GS 37.1240
 
+§ 13a
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 14
+
+24.06.2014
+
+01.08.2014
+
+aufgehoben
+
+GS 2014.063
+
 § 14
 
 24.06.2014
@@ -3232,6 +4183,116 @@ GS 2014.063
 aufgehoben
 
 GS 2014.063
+
+§ 15 Abs. 2
+
+18.12.2012
+
+01.08.2013
+
+geändert
+
+GS 37.1240
+
+§ 15 Abs. 2
+
+18.12.2012
+
+01.08.2013
+
+geändert
+
+GS 37.1240
+
+§ 15 Abs. 2
+
+18.12.2012
+
+01.08.2013
+
+geändert
+
+GS 37.1240
+
+§ 15 Abs. 2
+
+18.12.2012
+
+01.08.2013
+
+geändert
+
+GS 37.1240
+
+§ 15 Abs. 3
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 15 Abs. 3
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 15 Abs. 3
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 15 Abs. 3
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 15 Abs. 4
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 15 Abs. 4
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 15 Abs. 4
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3239,7 +4300,7 @@ GS 35.0602
 
 643.21
 
-20
+22
 Element
 
 Beschluss
@@ -3250,66 +4311,6 @@ Wirkung
 
 Publiziert mit
 
-§ 15 Abs. 2
-
-18.12.2012
-
-01.08.2013
-
-geändert
-
-GS 37.1240
-
-§ 15 Abs. 2
-
-18.12.2012
-
-01.08.2013
-
-geändert
-
-GS 37.1240
-
-§ 15 Abs. 2
-
-18.12.2012
-
-01.08.2013
-
-geändert
-
-GS 37.1240
-
-§ 15 Abs. 3
-
-18.12.2012
-
-01.08.2013
-
-eingefügt
-
-GS 37.1240
-
-§ 15 Abs. 3
-
-18.12.2012
-
-01.08.2013
-
-eingefügt
-
-GS 37.1240
-
-§ 15 Abs. 3
-
-18.12.2012
-
-01.08.2013
-
-eingefügt
-
-GS 37.1240
-
 § 15 Abs. 4
 
 18.12.2012
@@ -3320,17 +4321,7 @@ eingefügt
 
 GS 37.1240
 
-§ 15 Abs. 4
-
-18.12.2012
-
-01.08.2013
-
-eingefügt
-
-GS 37.1240
-
-§ 15 Abs. 4
+§ 15 Abs. 5
 
 18.12.2012
 
@@ -3400,6 +4391,26 @@ eingefügt
 
 GS 37.1240
 
+§ 15 Abs. 6
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
+§ 16
+
+18.12.2012
+
+01.08.2013
+
+Titel geändert
+
+GS 37.1240
+
 § 16
 
 18.12.2012
@@ -3427,6 +4438,16 @@ GS 37.1240
 01.08.2013
 
 Titel geändert
+
+GS 37.1240
+
+§ 16 Abs. 1 bis
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
 
 GS 37.1240
 
@@ -3490,6 +4511,26 @@ geändert
 
 GS 37.1240
 
+§ 16 Abs. 2
+
+18.12.2012
+
+01.08.2013
+
+geändert
+
+GS 37.1240
+
+§ 16 Abs. 5
+
+18.12.2012
+
+01.08.2013
+
+eingefügt
+
+GS 37.1240
+
 § 16 Abs. 5
 
 18.12.2012
@@ -3550,7 +4591,7 @@ eingefügt
 
 GS 2014.063
 
-§ 16b
+§ 16a
 
 24.06.2014
 
@@ -3579,6 +4620,66 @@ GS 2014.063
 eingefügt
 
 GS 2014.063
+
+§ 16b
+
+24.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.063
+
+§ 16b
+
+24.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.063
+
+§ 16b Abs. 2
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.102
+
+§ 16c
+
+23.11.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.102
+
+§ 16d
+
+23.11.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.102
+
+§ 19
+
+01.04.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.556
 
 § 19
 
@@ -3620,6 +4721,23 @@ geändert
 
 GS 2017.017
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0602
+
+643.21
+
+23
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 19 Abs. 1, lit. b.
 
 14.03.2017
@@ -3660,23 +4778,6 @@ geändert
 
 GS 2017.017
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0602
-
-643.21
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 20 Abs. 1, lit. a.
 
 14.03.2017
@@ -3686,6 +4787,16 @@ Publiziert mit
 geändert
 
 GS 2017.017
+
+§ 20 Abs. 2
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
 
 § 20 Abs. 2
 
@@ -3767,6 +4878,26 @@ totalrevidiert
 
 GS 37.1240
 
+§ 21
+
+18.12.2012
+
+01.08.2013
+
+totalrevidiert
+
+GS 37.1240
+
+§ 22
+
+18.12.2012
+
+01.08.2013
+
+totalrevidiert
+
+GS 37.1240
+
 § 22
 
 18.12.2012
@@ -3794,6 +4925,16 @@ GS 37.1240
 01.08.2013
 
 totalrevidiert
+
+GS 37.1240
+
+§ 23
+
+18.12.2012
+
+01.08.2013
+
+aufgehoben
 
 GS 37.1240
 
@@ -3856,6 +4997,26 @@ GS 2014.063
 totalrevidiert
 
 GS 2014.063
+
+§ 24
+
+24.06.2014
+
+01.08.2014
+
+totalrevidiert
+
+GS 2014.063
+
+§ 25 Abs. 1
+
+18.12.2012
+
+01.08.2013
+
+geändert
+
+GS 37.1240
 
 § 25 Abs. 1
 
@@ -3897,6 +5058,36 @@ geändert
 
 GS 2017.017
 
+§ 25 Abs. 1
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.102
+
+§ 26
+
+23.11.2021
+
+01.01.2022
+
+Titel geändert
+
+GS 2021.102
+
+§ 26 Abs. 1
+
+23.11.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.102
+
 § 26 Abs. 4
 
 01.04.2008
@@ -3926,6 +5117,26 @@ GS 36.556
 geändert
 
 GS 36.556
+
+§ 26 Abs. 4
+
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 26 Abs. 5
+
+23.11.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.102
 
 § 27 Abs. 1
 
@@ -3936,6 +5147,23 @@ GS 36.556
 geändert
 
 GS 2017.017
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0602
+
+643.21
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 27 Abs. 2
 
@@ -3989,6 +5217,16 @@ GS 36.556
 
 § 28 Abs. 1, lit. f.
 
+01.04.2008
+
+01.08.2008
+
+geändert
+
+GS 36.556
+
+§ 28 Abs. 1, lit. f.
+
 14.03.2017
 
 01.01.2017
@@ -4027,6 +5265,26 @@ totalrevidiert
 
 GS 2014.063
 
+§ 29
+
+24.06.2014
+
+01.08.2014
+
+totalrevidiert
+
+GS 2014.063
+
+§ 31
+
+01.04.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.556
+
 § 31
 
 01.04.2008
@@ -4087,22 +5345,15 @@ eingefügt
 
 GS 36.556
 
-* Änderungstabellen am Schluss des Erlasses
+§ 31a
 
-GS 35.0602
+01.04.2008
 
-643.21
+01.08.2008
 
-22
-Element
+eingefügt
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 36.556
 
 § 31a
 
@@ -4123,6 +5374,16 @@ GS 36.556
 aufgehoben
 
 GS 2017.017
+
+§ 31b
+
+24.06.2014
+
+01.08.2014
+
+eingefügt
+
+GS 2014.063
 
 § 31b
 
