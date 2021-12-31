@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/202092/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212398/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha davart la relaziun da lavur da las collavuraturas e
 dals collavuraturs dal chantun Grischun (lescha dal
 persunal, LP)
-dals 14-06-2006 (versiun dals 01-01-2017)
+dals 14-06-2006 (versiun dals 01-01-2022)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 31 e 50 da la constituziun chantunala2),
@@ -74,7 +74,7 @@ Dretg subsidiar e dretg divergent
 1
 Sch'i na po betg vegnir prendida ina prescripziun or da questa lescha u or da sias
 disposiziuns executivas, valan cumplementarmain las disposiziuns dal dretg
-d'obligaziuns1).
+d'obligaziuns3).
 2
 …*
 
@@ -104,7 +104,7 @@ d'emprova vegnir prolungà fin a la fin da questa scolaziun.
 Per relaziuns da lavur che n'èn betg concepidas per pli ditg u che han in pitschen
 grad d'occupaziun pon vegnir fixads temps d'emprova pli curts.
 
-1)
+3)
 
 2
 
@@ -148,10 +148,6 @@ tut temp dad omaduas parts contrahentas.
 2
 Relevant è mintga motiv che renda insupportabel per la part contrahenta desdenta
 da cuntinuar cun la relaziun da lavur.
-
-3
-
-170.400
 Art. 11
 Transfurmaziun da la relaziun da lavur
 1
@@ -166,6 +162,14 @@ Consequenzas en cas d'ina desditga abusiva u nungiustifitgada
 En cas d'ina desditga abusiva u nungiustifitgada en il senn dal dretg d'obligaziuns 1)
 u da l'artitgel 9 alinea 2 importa l'indemnisaziun maximalmain dudesch salaris
 mensils.
+
+1)
+
+CS 220
+
+3
+
+170.400
 Art. 13
 Contract d'annullaziun
 1
@@ -187,9 +191,12 @@ La regenza po ordinar in pensiunament anticipà, sch'igl exista in interess publ
 d'occupar ina plazza da nov. Ella fixescha l'indemnisaziun tenor las disposiziuns da
 l'artitgel 17.
 3
-La collavuratura u il collavuratur po sa laschar pensiunar anticipadamain tenor il
-reglament davart il pensiunament anticipà. In pensiunament anticipà na dastga per
-regla betg chaschunar custs supplementars. *
+Las collavuraturas ed ils collavuraturs pon sa laschar pensiunar cumplainamain u
+parzialmain il pli baud per la fin dal mais ch'ellas ed els cumpleneschan 60 onns. In
+pensiunament anticipà a partir da 62 onns po vegnir sustegnì finanzialmain cun ina
+contribuziun ad ina renta transitorica da la AVS. La Regenza regla ils detagls, en
+spezial in eventual dretg da prestaziun e l'autezza da la contribuziun. La regulaziun
+transitorica sa drizza tenor l'artitgel 72a da questa lescha. *
 4
 Ina cuntinuaziun da l'engaschament suenter la cumplenida dal 65avel onn da
 vegliadetgna è pussaivla mo en cas excepziunals e sche la cuntinuaziun è en
@@ -202,13 +209,6 @@ per motivs da sanadad.
 2
 La regenza concluda suenter avair prendì enconuschientscha da la decisiun da
 l'uffizi chantunal da la AI.
-1)
-
-4
-
-CS 220
-
-170.400
 Art. 17
 Aboliziun d'ina plazza
 1
@@ -224,13 +224,17 @@ la collavuratura u il collavuratur ha cumplenì il 40avel onn da vegliadetgna il
 mument da la finiziun da la relaziun da lavur e n'ha betg dapli che 63 onns; u
 c)
 la collavuratura u il collavuratur sto ademplir obligaziuns da sustegn.
+4
+
+170.400
 2
+
 La regenza regla l'autezza da l'indemnisaziun.
-3
 L'indemnisaziun importa per regla maximalmain dudesch salaris mensils inclusiv
 ils supplements da funcziun tenor l'artitgel 26. En cas da collavuraturas e da
 collavuraturs cun in pensum variabel è decisiva la media dal salari dals ultims
 tschintg onns.
+3
 
 3. Dretgs da las collavuraturas e dals collavuraturs
 3.1. SALARISAZIUN
@@ -260,12 +264,7 @@ Preventiv *
 Cun ils preventivs fixescha il cussegl grond ils meds finanzials necessaris per la
 cumpensaziun da chareschia sco er per ils svilups individuals dals salaris e per
 l'administraziun da las plazzas. *
-
-5
-
-170.400
 2
-
 Cun fixar ils meds finanzials per ils svilups individuals dals salaris vegnan
 resguardads spezialmain: *
 a)
@@ -279,6 +278,10 @@ il svilup general dals salaris en las administraziuns publicas ed en l'economia
 privata.
 3
 …*
+
+5
+
+170.400
 Art. 20
 Cumpensaziun da chareschia
 1
@@ -324,14 +327,15 @@ Al salari fundamental da l'onn precedent vegn l'emprim quintà vitiers in'eventu
 cumpensaziun da chareschia. Suenter po il salari vegnir augmentà per maximalmain
 10 pertschient entaifer la dimensiun da la classa da salari resguardond ils criteris
 tenor l'alinea 1 literas b fin e.
-6
-
-170.400
 Art. 23
 Reducziun dal salari
 1
 Il post da servetsch po reducir il salari, sche las prestaziuns èn insuffizientas u
 sch'il cumportament na cuntenta betg.
+
+6
+
+170.400
 Art. 24
 Premia da prestaziun e premia spontana
 1
@@ -383,15 +387,13 @@ Prestaziuns en cas da mort
 En cas ch'ina collavuratura u ch'in collavuratur mora, vegn pajà il salari
 fundamental inclusiv ils supplements da funcziun ed ils supplements socials per il
 mais da la mort.
+2
+Sch'il sustegn finanzial da las persunas surviventas era chaussa da la persuna
+defuncta, survegnan las persunas surviventas las prestaziuns per trais ulteriurs mais.
 
 7
 
 170.400
-2
-
-Sch'il sustegn finanzial da las persunas surviventas era chaussa da la persuna
-defuncta, survegnan las persunas surviventas las prestaziuns per trais ulteriurs mais.
-
 3.2. SUPPLEMENTS SOCIALS, FOND D'ASSISTENZA PER IL
 PERSUNAL
 Art. 28
@@ -436,6 +438,7 @@ resultan da l'adempliment da la lavur – sco la translocaziun en in auter lieu 
 u en il lieu da lavur allontanà, custs da viver pli auts al nov lieu da lavur ubain
 incunvegnientschas ed adempliment da las incumbensas durant il temp liber –
 vegnan pajads supplements.
+
 1)
 
 8
@@ -582,9 +585,9 @@ ch'il temp da scolaziun è terminà.
 Art. 42
 Congedi per onns da lavur, onuraziun, regal da cumià
 1
-A partir dal 10avel onn da lavur vegn concedì mintga tschintg onns in congedi pajà.
-Quel importa duas emnas cun 10, 15 e 20 onns da lavur e quatter emnas a partir dal
-25avel onn da lavur.
+A partir dal 10avel onn da lavur vegn concedì mintga tschintg onns in congedi
+pajà. Quel importa duas emnas cun 10, 15 e 20 onns da lavur e quatter emnas a partir
+dal 25avel onn da lavur.
 2
 Sch'i n'è betg pussaivel da retrair il congedi per motivs dal manaschi, po il congedi
 vegnir retratg cumplainamain u parzialmain en furma d'in supplement. In di da
@@ -915,8 +918,8 @@ Cun resalva d'autras disposiziuns èn cumpetents per ils engaschaments e per las
 desditgas:
 a)
 la regenza per las manadras e per ils manaders dals posts da servetsch, per lur
-substitutas e per lur substituts sco er per las secretarias e per ils secretaris dals
-departaments;
+substitutas e per lur substituts sco er per las secretarias generalas e per ils
+secretaris generals;
 b)
 ils departaments e la chanzlia chantunala per las ulteriuras collavuraturas e per
 ils ulteriurs collavuraturs a partir da la classa da salari 16;
@@ -1013,6 +1016,7 @@ Procedura en cas d'ina decisiun immediata
 Sch'ina decisiun immediata è necessaria en l'interess public, po ella vegnir prendida
 ad interim. Suenter sto l'attenziun giuridica vegnir concedida uschè svelt sco
 pussaivel.
+
 18
 
 170.400
@@ -1105,6 +1109,13 @@ Sche collavuraturas e sche collavuraturs èn vegnids elegids – avant che quest
 lescha entria en vigur – en in'autoritad, da la quala il mandat n'è betg cumpatibel cun
 l'engaschament tar il chantun tenor l'artitgel 58, dastgan ellas ed els exequir il
 mandat fin a la fin da la perioda d'uffizi.
+Art. 72a *
+Disposiziun transitorica tar l'artitgel 15 alinea 3
+1
+Collavuraturas e collavuraturs che han 60 onns u dapli il 1. da schaner 2022 pon
+dumandar in pensiunament anticipà a partir dal 63. onn da vegliadetgna tenor il
+Reglament davart il pensiunament anticipà dals 19 da mars 2013 (versiun dal
+1. d'avrigl 2013).
 Art. 73
 Referendum ed entrada en vigur
 1
@@ -1451,6 +1462,8 @@ Conclus
 31-08-2016
 31-08-2016
 31-08-2016
+26-08-2021
+26-08-2021
 
 22
 
@@ -1460,6 +1473,8 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2022
+01-01-2022
 
 Element
 Art. 66 al. 5
@@ -1467,6 +1482,8 @@ Art. 66 al. 5bis
 Art. 66 al. 6
 Art. 67 al. 1
 Art. 72 al. 2
+Art. 15 al. 3
+Art. 72a
 
 Modificaziun
 midada
@@ -1474,6 +1491,8 @@ midada
 midada
 midada
 midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2016-031
@@ -1481,6 +1500,8 @@ Publicaziun en la CUL
 2016-031
 2016-031
 2016-031
+2021-045
+2021-045
 
 170.400
 
@@ -1491,6 +1512,7 @@ Art. 3 al. 1
 Art. 3 al. 2, b)
 Art. 3 al. 4
 Art. 4 al. 2
+Art. 15 al. 3
 Art. 15 al. 3
 Art. 18 al. 2
 Art. 18 al. 4
@@ -1546,7 +1568,6 @@ Art. 66 al. 4, a)
 Art. 66 al. 4, b)
 Art. 66 al. 4, c)
 Art. 66 al. 5
-Art. 66 al. 5bis
 
 Conclus
 14-06-2006
@@ -1555,6 +1576,7 @@ Conclus
 20-10-2015
 17-10-2006
 31-08-2016
+26-08-2021
 09-12-2008
 09-12-2008
 31-08-2016
@@ -1609,7 +1631,6 @@ Conclus
 31-08-2016
 31-08-2016
 31-08-2016
-20-10-2015
 
 Entrada en vigur
 01-01-2007
@@ -1618,6 +1639,7 @@ Entrada en vigur
 01-01-2017
 01-05-2007
 01-01-2017
+01-01-2022
 01-04-2009
 01-04-2009
 01-01-2017
@@ -1672,7 +1694,6 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
-01-01-2017
 
 Modificaziun
 emprima versiun
@@ -1683,6 +1704,7 @@ aboliziun
 midada
 midada
 midada
+midada
 midada dal titel
 midada
 midada
@@ -1717,12 +1739,6 @@ integraziun
 integraziun
 midada
 integraziun
-midada
-midada dal titel
-midada
-midada
-midada
-midada
 midada
 midada dal titel
 midada
@@ -1730,18 +1746,24 @@ midada
 midada
 midada
 midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
 midada
 aboliziun
 aboliziun
 aboliziun
 midada
-integraziun
 
 Publicaziun en la CUL
 2016-001
 2016-001
 2016-001
 2016-031
+2021-045
 2016-031
 2016-031
 2016-031
@@ -1791,26 +1813,29 @@ Publicaziun en la CUL
 2016-031
 2016-031
 2016-031
-2016-001
 
 23
 
 170.400
 Element
 Art. 66 al. 5bis
+Art. 66 al. 5bis
 Art. 66 al. 6
 Art. 66 al. 6
 Art. 67 al. 1
 Art. 72 al. 2
+Art. 72a
 
 24
 
 Conclus
+20-10-2015
 31-08-2016
 20-10-2015
 31-08-2016
 31-08-2016
 31-08-2016
+26-08-2021
 
 Entrada en vigur
 01-01-2017
@@ -1818,17 +1843,23 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2017
+01-01-2022
 
 Modificaziun
+integraziun
 midada
 midada
 midada
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
+2016-001
 2016-031
 2016-001
 2016-031
 2016-031
 2016-031
+2021-045

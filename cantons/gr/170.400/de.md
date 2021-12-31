@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.400"
 title: "Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/202092/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9430"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über das Arbeitsverhältnis der Mitarbeitenden des
 Kantons Graubünden (Personalgesetz, PG)
-Vom 14. Juni 2006 (Stand 1. Januar 2017)
+Vom 14. Juni 2006 (Stand 1. Januar 2022)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 und Art. 50 der Kantonsverfassung2),
@@ -59,9 +59,7 @@ b) * der Gerichte und Schlichtungsbehörden.
 3
 Die Mitarbeitenden der Graubündner Kantonalbank sind vom Geltungsbereich dieses Gesetzes ausgenommen.
 4
-Nebenamtliche Mitarbeitende sind ausserhalb der engeren Verwaltungsorganisation
-tätig. Sie werden vom Gesetz, von der Regierung oder von den Gerichten als solche
-bezeichnet. *
+Nebenamtliche Mitarbeitende sind ausserhalb der engeren Verwaltungsorganisation tätig. Sie werden vom Gesetz, von der Regierung oder von den Gerichten als solche bezeichnet. *
 Art. 4
 Subsidiäres und abweichendes Recht
 1
@@ -91,8 +89,8 @@ auf drei Monate herab- oder auf zwölf Monate hinaufgesetzt werden.
 Überzeugen die Leistungen oder das Verhalten nicht, kann die Probezeit bis auf
 höchstens zwölf Monate verlängert werden.
 3
-Ist für die Ausübung einer bestimmten Tätigkeit eine Ausbildung erforderlich, kann
-die Probezeit bis zu deren Abschluss verlängert werden.
+Ist für die Ausübung einer bestimmten Tätigkeit eine Ausbildung erforderlich,
+kann die Probezeit bis zu deren Abschluss verlängert werden.
 4
 Bei Arbeitsverhältnissen, die nicht auf Dauer ausgerichtet sind oder einen kleinen
 Arbeitsumfang aufweisen, können kürzere Probezeiten festgelegt werden.
@@ -109,9 +107,7 @@ Während der Probezeit beträgt die Kündigungsfrist in der Regel einen Monat.
 170.400
 3
 
-Bei Kaderpositionen oder bei Arbeitsverhältnissen, die nicht auf Dauer ausgerichtet
-sind oder einen kleinen Arbeitsumfang aufweisen, können andere Kündigungsfristen
-festgelegt werden.
+Bei Kaderpositionen oder bei Arbeitsverhältnissen, die nicht auf Dauer ausgerichtet sind oder einen kleinen Arbeitsumfang aufweisen, können andere Kündigungsfristen festgelegt werden.
 4
 Von der vertraglich festgelegten Kündigungsfrist kann in beidseitigem Einvernehmen abgewichen werden.
 Art. 9
@@ -174,8 +170,9 @@ Das Arbeitsverhältnis endet mit Erreichen des 65. Altersjahres.
 Die Regierung kann eine vorverschobene Pensionierung anordnen, wenn die Neubesetzung einer Stelle im öffentlichen Interesse liegt. Sie legt die Abfindung nach
 den Bestimmungen von Artikel 17 fest.
 3
-Die Mitarbeiterin oder der Mitarbeiter kann sich nach dem Reglement über die vor zeitige Alterspensionierung vorzeitig pensionieren lassen. Ein vorzeitiger Rücktritt
-darf in der Regel nicht zu Mehrkosten führen. *
+Mitarbeitende können sich frühestens auf Ende des Monats, in dem sie 60 Jahre alt
+werden, ganz oder teilweise vorzeitig pensionieren lassen. Eine vorzeitige Pensionierung ab Alter 62 kann mit einem Beitrag an eine AHV-Überbrückungsrente fi nanziell unterstützt werden. Die Regierung regelt die Einzelheiten, insbesondere
+eine allfällige Anspruchsberechtigung und die Höhe des Beitrags. Die Übergangsregelung bestimmt sich nach Artikel 72a dieses Gesetzes. *
 4
 Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahres ist nur in Ausnahmefällen möglich und sofern eine solche im besonderen Interesse des Kantons liegt.
 Art. 16
@@ -204,7 +201,6 @@ Die Regierung regelt die Höhe der Abfindung.
 3
 Die Abfindung beträgt in der Regel höchstens zwölf Monatslöhne einschliesslich
 der Funktionszulagen gemäss Artikel 26. Bei Mitarbeitenden mit wechselndem Pensum ist der durchschnittliche Lohn der letzten fünf Jahre massgebend.
-
 4
 
 170.400
@@ -231,7 +227,7 @@ und der Existenzsicherung der betroffenen Mitarbeitenden dient.
 Art. 19
 Budget *
 1
-Der Grosse Rat legt mit den Budgets die erforderlichen Mittel für den Teuerungs ausgleich sowie für die individuellen Lohnentwicklungen und für die Stellenbewirtschaftung fest. *
+Der Grosse Rat legt mit den Budgets die erforderlichen Mittel für den Teuerungsausgleich sowie für die individuellen Lohnentwicklungen und für die Stellenbewirtschaftung fest. *
 2
 Bei der Festlegung der Mittel für die individuellen Lohnentwicklungen werden insbesondere berücksichtigt: *
 a)
@@ -280,8 +276,8 @@ der eigenen bisherigen Lohnentwicklung;
 e)
 den finanziellen Vorgaben.
 2
-Zum Grundlohn des Vorjahres wird zuerst ein allfälliger Teuerungsausgleich dazugeschlagen. Danach kann der Lohn unter Berücksichtigung der Kriterien gemäss Absatz 1 Litera b bis e um höchstens zehn Prozent innerhalb der Gehaltsklassenbreite
-erhöht werden.
+Zum Grundlohn des Vorjahres wird zuerst ein allfälliger Teuerungsausgleich dazugeschlagen. Danach kann der Lohn unter Berücksichtigung der Kriterien gemäss
+Absatz 1 Litera b bis e um höchstens zehn Prozent innerhalb der Gehaltsklassenbreite erhöht werden.
 Art. 23
 Lohnkürzung
 1
@@ -434,8 +430,7 @@ Der Beitritt zur Krankentaggeld-Versicherung ist obligatorisch.
 Art. 37
 Lohnzahlung während Berufs- und Nichtberufsunfalls
 1
-Während nachgewiesener Arbeitsunfähigkeit zufolge Berufs- und Nichtberufsunfalls wird der volle Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Kündigung
-des Arbeitsverhältnisses ausgerichtet.
+Während nachgewiesener Arbeitsunfähigkeit zufolge Berufs- und Nichtberufsunfalls wird der volle Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Kündigung des Arbeitsverhältnisses ausgerichtet.
 2
 Die Regierung regelt
 a)
@@ -491,7 +486,8 @@ Die jugendlichen Mitarbeitenden haben einen jährlichen Ferienanspruch von fünf
 Wochen bis und mit dem Kalenderjahr, in welchem das 20. Altersjahr vollendet
 wird.
 5
-Das Lernpersonal hat einen jährlichen Ferienanspruch von fünf Wochen bis zur Beendigung der Ausbildungszeit.
+Das Lernpersonal hat einen jährlichen Ferienanspruch von fünf Wochen bis zur
+Beendigung der Ausbildungszeit.
 Art. 42
 Dienstaltersurlaub, Ehrung, Abschiedsgeschenk
 1
@@ -507,7 +503,7 @@ Langjährige Mitarbeitende erhalten eine Ehrung und beim Austritt ein Abschiedsg
 Art. 43
 Urlaube
 1
-Die Departemente können auf Antrag der Dienststelle und nach Anhören des Personalamtes bezahlte Urlaube bis zu einer Woche gewähren. Für längere bezahlte Ur laube ist die Regierung zuständig.
+Die Departemente können auf Antrag der Dienststelle und nach Anhören des Personalamtes bezahlte Urlaube bis zu einer Woche gewähren. Für längere bezahlte Urlaube ist die Regierung zuständig.
 2
 Für Ereignisse wie Geburten eigener Kinder, Adoptionen, Familienfeste, Todesfälle, Wohnungswechsel, sportliche und kulturelle Anlässe werden bezahlte Kurzurlaube gewährt. *
 
@@ -565,8 +561,7 @@ Allgemeine Dienstpflichten
 1
 Die Mitarbeitenden haben die öffentlichen Interessen zu wahren. Es ist alles zu unterlassen, was diese beeinträchtigt.
 2
-Wenn es betrieblich erforderlich ist, sind die Mitarbeitenden verpflichtet, Überstunden zu leisten und Stellvertretungen zu übernehmen. Es können ihnen auch zumutbare Arbeiten übertragen werden, die nicht in ihren besonderen Tätigkeitsbereich
-fallen. Im Ausnahmefall kann auch ein anderer Arbeitsort zugewiesen werden.
+Wenn es betrieblich erforderlich ist, sind die Mitarbeitenden verpflichtet, Überstunden zu leisten und Stellvertretungen zu übernehmen. Es können ihnen auch zumutbare Arbeiten übertragen werden, die nicht in ihren besonderen Tätigkeitsbereich fallen. Im Ausnahmefall kann auch ein anderer Arbeitsort zugewiesen werden.
 Art. 49
 Arbeitszeit
 1
@@ -602,11 +597,11 @@ a)
 sie selbst;
 b)
 ihre Ehegattin oder ihr Ehegatte;
-c)
-die eingetragene Partnerin oder der eingetragene Partner;
 12
 
 170.400
+c)
+die eingetragene Partnerin oder der eingetragene Partner;
 d)
 eine Person, mit welcher sie eine faktische Lebensgemeinschaft führen;
 e)
@@ -623,8 +618,7 @@ Die Mitarbeitenden dürfen keine Geschenke oder andere Vorteile für sich oder
 andere fordern, annehmen oder sich versprechen lassen, wenn dies im Zusammenhang mit ihrer dienstlichen Tätigkeit geschieht. Ausgenommen ist die Annahme
 von Geschenken von geringem Wert.
 2
-Vorzugsbedingungen, welche Berufsorganisationen für ihre Mitglieder vereinbaren,
-gelten nicht als Geschenke oder andere Vorteile im Sinne von Absatz 1.
+Vorzugsbedingungen, welche Berufsorganisationen für ihre Mitglieder vereinbaren, gelten nicht als Geschenke oder andere Vorteile im Sinne von Absatz 1.
 Art. 53
 Wohnsitz, Dienstwohnung
 1
@@ -756,7 +750,8 @@ Die Personalkommission besteht aus elf Mitgliedern und zehn Stellvertretenden.
 Die Vorsteherin oder der Vorsteher des Finanzdepartements übt das Präsidium aus.
 Die Regierung wählt die übrigen Mitglieder, die Stellvertretenden und das Aktuariat.
 3
-Für die Wahl von sechs Mitgliedern und sechs Stellvertretenden haben die Personalverbände ein verbindliches Vorschlagsrecht. Wird für die Verteilung der Sitze keine Einigung erzielt, entscheidet abschliessend die Regierung.
+Für die Wahl von sechs Mitgliedern und sechs Stellvertretenden haben die Perso nalverbände ein verbindliches Vorschlagsrecht. Wird für die Verteilung der Sitze
+keine Einigung erzielt, entscheidet abschliessend die Regierung.
 4
 Die Personalverbände können als Beobachtende zu den Sitzungen eingeladen werden.
 
@@ -768,7 +763,7 @@ Anstellungs- und Kündigungskompetenzen
 Unter Vorbehalt anderer Bestimmungen sind für die Anstellungen und die Kündigungen zuständig
 a)
 die Regierung für die Dienststellenleitenden, deren Stellvertretende und die
-Departementssekretärinnen und -sekretäre;
+Generalsekretärinnen und -sekretäre;
 b)
 die Departemente und die Standeskanzlei für die übrigen Mitarbeitenden ab
 der Gehaltsklasse 16;
@@ -792,15 +787,15 @@ Art. 65
 2. Für die selbstständigen kantonalen Anstalten sowie Gerichte und
 Schlichtungsbehörden *
 1
-Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht haben die gleichen Befugnisse wie die Regierung. Davon ausgenommen sind
-die Bestimmungen von Artikel 20, Artikel 29 Absatz 2, Artikel 35 Absatz 4, Artikel 36 Absatz 2, Artikel 37 Absatz 2 und Artikel 73 Absatz 2. *
+Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht haben die gleichen Befugnisse wie die Regierung. Davon ausgenommen sind die Bestimmungen von Artikel 20, Artikel 29 Absatz 2, Artikel 35 Absatz 4, Artikel 36 Absatz 2, Artikel 37 Absatz 2 und Artikel 73 Absatz 2. *
 
 16
 
 170.400
 2
 
-Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht bestimmen die zuständigen Instanzen. Vorbehalten bleiben besondere Bestimmungen in den Organisationsgesetzen. *
+Die selbstständigen kantonalen Anstalten sowie das Kantons- und das Verwaltungsgericht bestimmen die zuständigen Instanzen. Vorbehalten bleiben besondere
+Bestimmungen in den Organisationsgesetzen. *
 3
 Das Personalamt bereitet auf Antrag und gegen Entschädigung personalrechtliche
 Verträge, Verfügungen und Beschlüsse der selbstständigen kantonalen Anstalten sowie der Gerichte und Schlichtungsbehörden im Sinne von Artikel 59 Absatz 2 vor. *
@@ -837,7 +832,8 @@ Personalrechtliche Entscheide der Regionalgerichte können an das Kantonsgericht
 6
 Personalrechtliche Entscheide des Kantonsgerichts, die dessen Mitarbeitende
 betreffen, können an das Verwaltungsgericht und personalrechtliche Entscheide des
-Verwaltungsgerichts, die dessen Mitarbeitende betreffen, an das Kantonsgericht weitergezogen werden. *
+Verwaltungsgerichts, die dessen Mitarbeitende betreffen, an das Kantonsgericht
+weitergezogen werden. *
 Art. 67
 Gerichtsentscheide
 1
@@ -931,6 +927,11 @@ Jahr 2018 nach Artikel 19 festgelegt. *
 3
 Mitarbeitende, die vor dem In-Kraft-Treten dieses Gesetzes in eine Behörde
 gewählt worden sind, deren Mandat mit der Anstellung beim Kanton gemäss Artikel 58 unvereinbar ist, dürfen das Mandat bis zum Ablauf der Amtsperiode ausüben.
+Art. 72a *
+Übergangsbestimmung zu Artikel 15 Absatz 3
+1
+Mitarbeitende, die am 1. Januar 2022 60 Jahre alt oder älter sind, können eine vorzeitige Pensionierung ab dem 63. Altersjahr nach dem Reglement über die vorzeitige
+Alterspensionierung vom 19. März 2013 (Stand 1. April 2013) beantragen.
 Art. 73
 Referendum und In-Kraft-Treten
 1
@@ -1273,6 +1274,8 @@ Beschluss
 31.08.2016
 31.08.2016
 31.08.2016
+26.08.2021
+26.08.2021
 
 Inkrafttreten
 01.01.2017
@@ -1280,6 +1283,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
 
 Element
 Art. 66 Abs. 5
@@ -1287,6 +1292,8 @@ Art. 66 Abs. 5bis
 Art. 66 Abs. 6
 Art. 67 Abs. 1
 Art. 72 Abs. 2
+Art. 15 Abs. 3
+Art. 72a
 
 Änderung
 geändert
@@ -1294,6 +1301,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2016-031
@@ -1301,6 +1310,8 @@ AGS Fundstelle
 2016-031
 2016-031
 2016-031
+2021-045
+2021-045
 
 21
 
@@ -1313,6 +1324,7 @@ Art. 3 Abs. 1
 Art. 3 Abs. 2, b)
 Art. 3 Abs. 4
 Art. 4 Abs. 2
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 18 Abs. 2
 Art. 18 Abs. 4
@@ -1368,7 +1380,6 @@ Art. 66 Abs. 4, a)
 Art. 66 Abs. 4, b)
 Art. 66 Abs. 4, c)
 Art. 66 Abs. 5
-Art. 66 Abs. 5bis
 
 22
 
@@ -1379,6 +1390,7 @@ Beschluss
 20.10.2015
 17.10.2006
 31.08.2016
+26.08.2021
 09.12.2008
 09.12.2008
 31.08.2016
@@ -1433,7 +1445,6 @@ Beschluss
 31.08.2016
 31.08.2016
 31.08.2016
-20.10.2015
 
 Inkrafttreten
 01.01.2007
@@ -1442,6 +1453,7 @@ Inkrafttreten
 01.01.2017
 01.05.2007
 01.01.2017
+01.01.2022
 01.04.2009
 01.04.2009
 01.01.2017
@@ -1496,7 +1508,6 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
 
 Änderung
 Erstfassung
@@ -1507,6 +1518,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1541,12 +1553,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 Titel geändert
 geändert
@@ -1554,18 +1560,24 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
-eingefügt
 
 AGS Fundstelle
 2016-001
 2016-001
 2016-001
 2016-031
+2021-045
 2016-031
 2016-031
 2016-031
@@ -1615,22 +1627,25 @@ AGS Fundstelle
 2016-031
 2016-031
 2016-031
-2016-001
 
 170.400
 Element
+Art. 66 Abs. 5bis
 Art. 66 Abs. 5bis
 Art. 66 Abs. 6
 Art. 66 Abs. 6
 Art. 67 Abs. 1
 Art. 72 Abs. 2
+Art. 72a
 
 Beschluss
+20.10.2015
 31.08.2016
 20.10.2015
 31.08.2016
 31.08.2016
 31.08.2016
+26.08.2021
 
 Inkrafttreten
 01.01.2017
@@ -1638,19 +1653,25 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2022
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
+2016-001
 2016-031
 2016-001
 2016-031
 2016-031
 2016-031
+2021-045
 
 23
