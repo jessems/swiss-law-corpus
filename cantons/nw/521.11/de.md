@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/888/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/1008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Steuern des Kantons und der Gemeinden
 
 (Steuerverordnung, StV)
 
-vom 19.12.2000 (Stand 01.01.2021)
+vom 19.12.2000 (Stand 01.01.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -943,9 +943,9 @@ beschliesst:
 
 <sup>1</sup> Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozent.
 
-<sup>2</sup> Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte Steuern gemäss § 83 beträgt 0.1 Prozent.
+<sup>2</sup> Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte Steuern gemäss § 83 beträgt 0 Prozent. \*
 
-<sup>3</sup> Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern, Gebühren und Bussen gemäss § 84 beträgt 0.1 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.
+<sup>3</sup> Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern, Gebühren und Bussen gemäss § 84 beträgt 0 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. \*
 
 ## A1.9 Quellensteuern
 
@@ -1130,6 +1130,8 @@ A 2000, 1807
 | 01.12.2020 | 01.01.2021 | § A1-22 | eingefügt | A 2020, 2392 |
 | 01.12.2020 | 01.01.2021 | § A1-23 | totalrevidiert | A 2020, 2392 |
 | 01.12.2020 | 01.01.2021 | § A1-24 | totalrevidiert | A 2020, 2392 |
+| 30.11.2021 | 01.01.2022 | § A1-18 Abs. 2 | geändert | A 2021, 2212 |
+| 30.11.2021 | 01.01.2022 | § A1-18 Abs. 3 | geändert | A 2021, 2212 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1242,6 +1244,8 @@ A 2000, 1807
 | § A1-18 | 01.12.2015 | 01.01.2016 | totalrevidiert | A 2015, 1981 |
 | § A1-18 | 05.12.2017 | 01.01.2018 | totalrevidiert | A 2017,2140 |
 | § A1-18 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-18 Abs. 2 | 30.11.2021 | 01.01.2022 | geändert | A 2021, 2212 |
+| § A1-18 Abs. 3 | 30.11.2021 | 01.01.2022 | geändert | A 2021, 2212 |
 | § A1-19 | 16.11.2010 | 01.01.2011 | totalrevidiert | A 2010, 2003 |
 | § A1-20 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
 | § A1-20 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
