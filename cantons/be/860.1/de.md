@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201976/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)
-vom 11.06.2001 (Stand 01.03.2021)
+vom 11.06.2001 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -47,7 +47,7 @@ Wirkungsziele
 Die Massnahmen der Sozialhilfe sind in den einzelnen Wirkungsbereichen auf
 folgende Ziele ausgerichtet:
 a
-b
+b*
 c
 d
 e
@@ -74,8 +74,8 @@ in diesem Gesetz vorgesehenen Massnahmen getroffen.
 
 2
 
-Zu den Massnahmen gehören insbesondere das Bereitstellen der Leistungsangebote der individuellen und der institutionellen Sozialhilfe sowie das
-Gewähren von Leistungen.
+Zu den Massnahmen gehören insbesondere das Bereitstellen der Leistungsangebote der individuellen Sozialhilfe, der Leistungsangebote für erwachsene
+Menschen mit Behinderungen sowie das Gewähren von Leistungen. *
 Art. 5
 Wirkungsorientierung
 1
@@ -98,229 +98,7 @@ Gleichstellung von Frauen und Männern
 1
 Die Sozialhilfe beachtet den Grundsatz der Gleichstellung von Frauen und
 Männern.
-Art. 8 *
-Sozialhilfegeheimnis und Anzeigepflichten und -rechte
-1
-Personen, die sich mit dem Vollzug dieses Gesetzes befassen, haben über
-Angelegenheiten, die ihnen dabei zur Kenntnis gelangen, zu schweigen.
-2
-
-Das Sozialhilfegeheimnis entfällt, wenn
-
-a
-b
-c
-d
-
-die betroffene Person zur Auskunftserteilung ermächtigt hat,
-die vorgesetzte Stelle zur Auskunftserteilung ermächtigt hat,
-eine Straftat zur Anzeige gebracht wird, oder
-auf Grund einer gesetzlichen Bestimmung ein Auskunftsrecht oder eine
-Auskunftspflicht besteht.
-3
-Personen, die sich mit dem Vollzug dieses Gesetzes befassen, sind zur Mitteilung an die Staatsanwaltschaft verpflichtet, wenn ihnen in ihrer amtlichen Tätigkeit konkrete Verdachtsgründe bekannt werden für
-a
-b
-c
-
-ein von Amtes wegen zu verfolgendes Verbrechen,
-ein von Amtes wegen zu verfolgendes Vergehen im Zusammenhang mit
-dem Bezug von Sozialhilfeleistungen, oder
-eine Übertretung im Sinne von Artikel 85, ausser wenn sie offensichtlich
-ungewollt erfolgte.
-
-3
-
-860.1
-
-4
-
-Die Mitteilungspflichten nach Artikel 48 Absatz 1 des Einführungsgesetzes
-vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
-Jugendstrafprozessordnung (EG ZSJ) 1) und Absatz 3 entfallen, wenn *
-a
-b
-
-c
-
-die Informationen vom Opfer stammen,
-die Informationen von der Ehegattin oder vom Ehegatten, von der eingetragenen Partnerin oder vom eingetragenen Partner, von der Lebenspartnerin oder vom Lebenspartner, von einem Elternteil, Geschwister oder
-Kind des Opfers stammen, oder
-das Opfer Ehegattin oder Ehegatte, eingetragene Partnerin oder eingetragener Partner oder Lebenspartnerin oder Lebenspartner, Elternteil, Geschwister oder Kind der vermuteten Täterschaft ist.
-
-Art. 8a *
-
-Weitergabe von Informationen an Behörden und
-Privatpersonen
-1
-Die mit dem Vollzug dieses Gesetzes betrauten Personen dürfen Informationen betreffend Angelegenheiten nach Artikel 8 Absatz 1 weitergeben, wenn
-a
-b
-c
-
-die Informationen nicht personenbezogen sind,
-die Betroffenen dazu ihre ausdrückliche Zustimmung erteilen,
-das Erfüllen der Sozialhilfeaufgaben die Weitergabe zwingend erfordert
-oder
-d
-eine ausdrückliche Grundlage in einem Gesetz die Weitergabe verlangt
-oder zulässt.
-2
-Informationen dürfen gemäss Absatz 1 Buchstabe d insbesondere weitergegeben werden an
-a
-
-b
-c
-
-1)
-2)
-3)
-4)
-
-die zuständigen Ausländerbehörden aufgrund einer Anfrage gemäss Artikel 97 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über die
-Ausländerinnen und Ausländer (AuG)2) und unaufgefordert nach Artikel 97
-Absatz 3 Buchstabe d AuG gemäss den Ausführungsbestimmungen des
-Bundesrats,
-die Steuerbehörden des Kantons und der Gemeinden im Rahmen von Artikel 155 des Steuergesetzes vom 21. Mai 2000 (StG) 3),
-die Betreibungs- und Konkursbehörden im Rahmen von Artikel 91 Absatz
-5 und Artikel 222 Absatz 5 des Bundesgesetzes vom 11. April 1889 über
-Schuldbetreibung und Konkurs (SchKG)4),
-BSG 271.1
-SR 142.20
-BSG 661.11
-SR 281.1
-
-860.1
-
-4
-
-d*
-
-die Kindes- und Erwachsenenschutzbehörden im Rahmen von Artikel 364
-des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937
-(StGB)1), Artikel 443 des Schweizerischen Zivilgesetzbuches (ZGB)2) und
-Artikel 25 Absatz 2 des Gesetzes vom 1. Februar 2012 über den Kindesund Erwachsenenschutz (KESG)3),
-e* …
-f
-die Polizeiorgane des Kantons und der Gemeinden nach Artikel 50 Absatz
-4 des Polizeigesetzes vom 8. Juni 1997 (PolG)4) ungeachtet der besonderen Geheimhaltungspflicht,
-g
-die Einrichtungen und Organe der Sozialversicherungen, soweit das Bundesrecht es vorsieht,
-h
-andere mit der individuellen Sozialhilfe im Sinne dieses Gesetzes befasste Behörden des Kantons oder der Gemeinden nach Artikel 2 des
-Gemeindegesetzes vom 16. März 1998 (GG)5),
-i
-die mit dem Vollzug der öffentlichen Sozialhilfe befassten Behörden des
-Bundes und anderer Kantone, sofern die Mitteilungen zur Erfüllung der
-Sozialhilfeaufgaben zwingend erforderlich sind und die anfragende Behörde aufgrund besonderer gesetzlicher Bestimmungen zu deren Bearbeitung befugt ist.
-3
-Informationen dürfen nur weitergegeben werden, wenn die anfragenden Behörden und Privatpersonen den Gegenstand der gewünschten oder verlangten
-Informationen genau bezeichnen und die Zulässigkeit der Weitergabe nachweisen.
-4
-
-Die mit dem Vollzug dieses Gesetzes betrauten Personen dürfen, sofern die
-Voraussetzungen nach Absatz 1 erfüllt sind, Informationen auch an Behörden
-und Personen weitergeben, die keiner besonderen Geheimhaltungspflicht unterstehen.
-5
-
-Die Einrichtung elektronischer oder automatisierter Abrufverfahren bedarf einer ausdrücklichen Grundlage in einem Gesetz.
-Art. 8b *
-Informationsbeschaffung
-1
-Informationen sind in der Regel im Rahmen der Mitwirkungspflicht nach Artikel 28 bei der betroffenen Person zu beschaffen.
-1)
-2)
-3)
-4)
-5)
-
-SR 311.0
-SR 210
-BSG 213.316
-BSG 551.1
-BSG 170.11
-
-5
-
-860.1
-
-2
-
-Ist dies nicht möglich oder sinnvoll, können die Informationen gestützt auf die
-nachstehenden Bestimmungen direkt bei Dritten eingeholt werden.
-3
-
-Für Informationen, die gestützt auf die nachstehenden Bestimmungen nicht
-beschafft werden können, holen die mit dem Vollzug dieses Gesetzes betrauten Personen von den betroffenen Personen zum Zeitpunkt der Einreichung
-des Gesuchs um Gewährung von Sozialhilfe eine Vollmacht ein.
-Art. 8c *
-Auskunftspflichten und Mitteilungsrecht
-1
-Gegenüber den mit dem Vollzug dieses Gesetzes betrauten Stellen sind zur
-Erteilung mündlicher und schriftlicher Auskünfte, die für den Vollzug erforderlich
-sind, verpflichtet:
-a
-
-die Behörden des Kantons und der Gemeinden nach Artikel 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1),
-b
-Personen und Organisationen des öffentlichen oder des privaten Rechts,
-soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind,
-c
-Personen, die mit einer Person, die Leistungen der öffentlichen Sozialhilfe
-beansprucht oder beantragt, in Hausgemeinschaft leben oder einer solchen Person gegenüber unterhalts- oder unterstützungspflichtig sind,
-d
-die Arbeitgeberinnen und Arbeitgeber von Personen, die Leistungen der
-öffentlichen Sozialhilfe beanspruchen oder beantragen,
-e
-Vermieterinnen und Vermieter von Wohnraum von Personen, die Leistungen der öffentlichen Sozialhilfe beanspruchen oder beantragen.
-2
-Soweit keine besonderen Vorschriften des Bundesrechts entgegenstehen und
-die Informationen notwendig sind, um die Ansprüche nach diesem Gesetz vollständig abzuklären, sind zur Erteilung von Auskünften insbesondere verpflichtet:
-a
-b
-c
-d
-e
-f
-1)
-2)
-
-die Behörden der Einwohnerkontrolle,
-die Ausländerbehörden betreffend den ausländerrechtlichen Status einer
-Person, die Leistungen der öffentlichen Sozialhilfe beansprucht,
-die Strassenverkehrsbehörden im Rahmen von Artikel 104 Absatz 5 des
-Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG)2),
-die Polizeiorgane des Kantons und der Gemeinden,
-die Steuerbehörden betreffend Steuerdaten derjenigen Personen, die
-Leistungen der individuellen oder der institutionellen Sozialhilfe beanspruchen, beantragen oder beansprucht haben,
-die Einrichtungen und Organe der Sozialversicherungen.
-BSG 155.21
-SR 741.01
-
-860.1
-
-6
-
-3
-
-Die in Absatz 1 und 2 genannten Personen und Behörden sind namentlich
-verpflichtet, Auskünfte zu erteilen zur Abklärung
-a
-
-der finanziellen und persönlichen Verhältnisse von Personen, die Leistungen der öffentlichen Sozialhilfe beanspruchen,
-b
-der Ansprüche dieser Personen gegenüber Dritten,
-c
-der Integration der unterstützten Person,
-d
-der Rückerstattungspflicht nach diesem Gesetz oder
-e
-der wirtschaftlichen Verhältnisse von Personen, die Leistungen der institutionellen Sozialhilfe empfangen, sowie von deren Eltern oder deren gesetzlichen Vertretung, soweit dies notwendig ist, um die Kostenbeteiligung
-der Leistungsempfängerinnen und Leistungsempfänger festzusetzen.
-4
-Die in Absatz 1 und 2 genannten Personen und Behörden können den für den
-Vollzug dieses Gesetzes zuständigen Behörden von sich aus Informationen zukommen lassen, wenn sie sichere Kenntnis haben, dass die von der Meldung
-betroffenen Personen Sozialhilfe beziehen und die Informationen für die Abklärung der Ansprüche nach diesem Gesetz zwingend erforderlich sind.
+Art. 8–8c * …
 Art. 9
 Subsidiarität
 1
@@ -329,17 +107,24 @@ Die Sozialhilfe beachtet den Grundsatz der Subsidiarität.
 
 Subsidiarität in der individuellen Sozialhilfe bedeutet, dass Hilfe nur gewährt
 wird, wenn und soweit eine bedürftige Person sich nicht selber helfen kann
-oder wenn Hilfe von dritter Seite nicht oder nicht rechtzeitig erhältlich ist.
+oder wenn Hilfe von dritter Seite nicht oder nicht rechtzeitig erhältlich ist. *
 3
 
-Subsidiarität in der institutionellen Sozialhilfe bedeutet, dass Kanton und
-Gemeinden Leistungsangebote in Ergänzung zur privaten Initiative nur soweit
-bereitstellen und finanzieren, als dies zur Sicherstellung eines bedarfsgerechten Angebotes nötig ist.
+…*
+
 Art. 10
 Rechtspflege
 1
 Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, richten
-sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
+sich das Verfahren und der Rechtsschutz nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
+
+1)
+
+BSG 155.21
+
+3
+
+860.1
 
 2 Organisation und Zuständigkeiten
 Art. 11
@@ -347,14 +132,6 @@ Grundsatz
 1
 Wo das Gesetz nichts anderes erwähnt, ist die Sozialhilfe eine gemeinsame
 Aufgabe von Kanton und Gemeinden.
-1)
-
-BSG 155.21
-
-7
-
-860.1
-
 Art. 12
 Kanton
 1
@@ -370,24 +147,22 @@ Der Regierungsrat
 a
 b
 c*
-d*
-e
 
 definiert die strategischen Ziele und Schwerpunkte der Sozialhilfe,
 beantragt das Bereitstellen der finanziellen Mittel durch den Grossen Rat,
 genehmigt die Leitbilder, Planungen und Berichte der Gesundheits-,
 Sozial- und Integrationsdirektion,
-legt die Grundzüge des strategischen Controllings fest und nimmt Kenntnis von den Wirkungskontrollen der Gesundheits-, Sozial- und Integrationsdirektion,
+d * legt die Grundzüge des strategischen Controllings fest und nimmt Kenntnis von den Wirkungskontrollen der Gesundheits-, Sozial- und Integrationsdirektion,
+e
 erfüllt weitere Aufgaben nach diesem Gesetz.
-
 Art. 14
 Gesundheits-, Sozial- und Integrationsdirektion *
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion *
 a
-b
+b*
 c
-d
+d*
 e
 f*
 g
@@ -398,13 +173,18 @@ k
 konkretisiert die Ziele der Sozialhilfe und sorgt für deren Umsetzung,
 erhebt und analysiert regelmässig den Bedarf an Leistungsangeboten,
 plant und koordiniert bedarfsgerechte Leistungsangebote,
-stellt die erforderlichen institutionellen Leistungsangebote bereit,
+stellt die erforderlichen Leistungsangebote für erwachsene Menschen mit
+Behinderungen bereit,
 überprüft regelmässig die Wirkung und die Qualität der Leistungsangebote,
 …
 berät die Gemeinden in Vollzugsfragen,
 erlässt in Zusammenarbeit mit den Gemeinden Vorschriften für das Controlling der Gemeinden,
 vollzieht die interkantonale und internationale Sozialhilfe,
 erfüllt weitere Aufgaben nach diesem Gesetz.
+
+860.1
+
+4
 
 Art. 15
 Gemeinden
@@ -413,17 +193,11 @@ Die Gemeinden stellen nach den kantonalen Vorgaben die individuellen Leistungsan
 regelmässig die Wirkung der Leistungsangebote.
 2
 
-Sie unterstützen die Gesundheits-, Sozial- und Integrationsdirektion beim Bereitstellen von institutionellen Leistungsangeboten und stellen mit deren Ermächtigung solche Angebote bereit. *
-
-860.1
-
-8
-
+Sie unterstützen die Gesundheits-, Sozial- und Integrationsdirektion beim Bereitstellen von Leistungsangeboten für erwachsene Menschen mit Behinderungen. *
 3
 
-Sie können auf eigene Kosten Leistungsangebote bereitstellen, welche über
-die kantonalen Vorgaben oder die Ermächtigung der Gesundheits-, Sozial- und
-Integrationsdirektion hinausgehen. *
+Sie können auf eigene Kosten Leistungsangebote bereitstellen, die über die
+kantonalen Vorgaben hinausgehen. *
 Art. 16
 
 Sozialbehörde
@@ -445,49 +219,59 @@ Art. 17 *
 Die Sozialbehörde legt die strategische Ausrichtung des Sozialdienstes fest.
 2
 
-Sie beaufsichtigt den Sozialdienst, indem sie insbesondere
-
 a
-
-die Organisation des Sozialdienstes in Bezug auf die Regelung der Zuständigkeiten, Arbeitsabläufe und Massnahmen zur Verhinderung von unrechtmässigem Bezug von Leistungen prüft,
 b
+
+c
+
+1)
+2)
+
+Sie beaufsichtigt den Sozialdienst, indem sie insbesondere
+die Organisation des Sozialdienstes in Bezug auf die Regelung der Zuständigkeiten, Arbeitsabläufe und Massnahmen zur Verhinderung von unrechtmässigem Bezug von Leistungen prüft,
 regelmässig Dossiers von Personen, die Leistungen des Sozialdienstes
 beziehen oder bezogen haben, hinsichtlich der Einhaltung der gesetzlichen Vorgaben überprüft; sie kann zu diesem Zweck verlangen, dass ihr
 der Sozialdienst eine namentliche Liste der Dossiers aushändigt,
-c
 Massnahmen zur Behebung festgestellter Mängel ergreift, soweit sie dazu
 zuständig ist,
+
+Fassung vom 24. 1. 2011
+Fassung vom 24. 1. 2011
+
+5
+
+860.1
+
 d
+
 vom Sozialdienst die Behebung festgestellter Mängel verlangt oder dem
 zuständigen Gemeindeorgan Massnahmen vorschlägt, wenn sie dafür
 nicht selber zuständig ist.
 3
 Sie unterstützt den Sozialdienst in seiner Aufgabenerfüllung, indem sie
 a
-b
-1)
-2)
 
 grundsätzliche Fragen zur Ausrichtung von Leistungen der wirtschaftlichen Hilfe beurteilt und entscheidet,
+b
 konsultativ Stellung zu Fragen aus dem Zuständigkeitsbereich des Sozialdienstes nimmt.
-Fassung vom 24. 1. 2011
-Fassung vom 24. 1. 2011
-
-9
-
-860.1
-
 4
-
 Sie nimmt Controlling- und Planungsaufgaben wahr, indem sie den Bedarf an
 Leistungsangeboten in der Gemeinde erhebt und der Gesundheits-, Sozialund Integrationsdirektion über ihre Arbeit und diejenige des Sozialdienstes Bericht erstattet. *
 5
 
-Die Gemeinden können der Sozialbehörde Aufgaben im Bereich der institutionellen Sozialhilfe übertragen.
+Die Gemeinden können der Sozialbehörde Aufgaben im Bereich der sozialen
+Leistungsangebote übertragen. *
 6
 
 Die Sozialbehörde orientiert regelmässig die Gemeinden, für die sie zuständig
 ist, über alle wesentlichen Entwicklungen in ihrem Zuständigkeitsbereich.
+Art. 17a * Trägerschaft des Sozialdienstes
+1
+Die Trägerschaft eines Sozialdienstes ist die Gemeinde.
+2
+
+Gemeinden mit einem gemeinsamen Sozialdienst müssen eine Trägerschaft
+bestimmen.
 Art. 18
 
 Sozialdienst
@@ -501,44 +285,43 @@ Die Gemeinden sorgen für eine zweckmässige und effiziente Organisation
 des Sozialdienstes. *
 3
 
+Der Regierungsrat erlässt Vorschriften über *
+
 a
-b
+b*
 c
 d
 
-Der Regierungsrat erlässt Vorschriften über *
 die Mindestgrösse der Sozialdienste,
-die Stellenbemessung des Personals der Sozialdienste,
+…
 die Aufgaben des Fachpersonals und
 die Anforderungen, die das Fachpersonal erfüllen muss.
+
+860.1
+
+6
 
 Art. 19
 2. Aufgaben
 1
 Die Sozialdienste vollziehen die Sozialhilfe im Einzelfall. Dazu gehören insbesondere
-a
+a * die präventive Beratung im Bereich der individuellen Sozialhilfe und des
+Kindesschutzes,
 b
-c
-d
-e
-f
-
-die präventive Beratung,
 die Abklärung der persönlichen und wirtschaftlichen Verhältnisse,
+c
 die Festlegung und Vereinbarung von individuellen Zielen,
+d
 die Beratung und Betreuung,
+e
 die Anordnung von Massnahmen,
+f
 die Festsetzung und Gewährung von Leistungen.
 2
 Sie erfüllen auch Aufgaben nach besonderer Gesetzgebung, namentlich in
 den Bereichen Bevorschussung und Inkasso von Unterhaltsbeiträgen sowie
 Kindes- und Erwachsenenschutz. Sie können weitere Aufgaben aufgrund eines
 Leistungsvertrages zwischen der Trägerschaft und der Gesundheits-, Sozialund Integrationsdirektion erfüllen. *
-
-860.1
-
-10
-
 3
 
 Die Trägerschaften der Sozialdienste erstatten der Gesundheits-, Sozial- und
@@ -555,12 +338,17 @@ gemäss Artikel 50a ff. durchführt, oder Dritte mit der Durchführung solcher I
 3
 
 Die Gesundheits-, Sozial- und Integrationsdirektion kann eigene Sozialinspektorinnen und Sozialinspektoren einsetzen oder mit Dritten Leistungsverträge
-betreffend Sozialinspektionen gemäss Artikel 50a ff. abschliessen, in denen Art,
-Menge und Qualität der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt werden. *
+betreffend Sozialinspektionen gemäss Artikel 50a ff. abschliessen, in denen
+Art, Menge und Qualität der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt werden. *
 4
 
 Der Kanton und die Gemeinden können Institutionen des privaten Rechts errichten, die im Auftrag der Sozialdienste Sozialinspektionen gemäss Artikel 50a
 ff. durchführen.
+
+7
+
+860.1
+
 Art. 19b * Interinstitutionelle Zusammenarbeit
 1
 Die Sozialdienste arbeiten mit andern Institutionen zusammen, um die Eingliederung von Personen und deren finanzielle Unabhängigkeit zu fördern.
@@ -570,7 +358,8 @@ Dazu gehören insbesondere die Organe der Arbeitslosenversicherung, der Invalide
 Die mitwirkenden Institutionen stimmen ihre Angebote an Eingliederungsmassnahmen nach Möglichkeit aufeinander ab.
 3
 
-Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung. *
+Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich ungeachtet des Sozialhilfegeheimnisses nach der
+kantonalen Arbeitsmarktgesetzgebung. *
 Art. 20 *
 Zusammenarbeit Kanton und Gemeinden
 1
@@ -580,24 +369,17 @@ Kommission.
 2
 
 Das Kontaktgremium befasst sich insbesondere mit Fragen der Aufgabenteilung zwischen Kanton und Gemeinden.
-
-11
-
-860.1
-
 3
 
-Die konsultative Kommission berät den Regierungsrat, die Verwaltung und die
-Gemeinden bei der Umsetzung dieses Gesetzes, insbesondere im Hinblick auf
-eine ganzheitliche Existenzsicherungspolitik des Kantons.
+Die konsultative Kommission berät den Regierungsrat, die Verwaltung und
+die Gemeinden bei der Umsetzung dieses Gesetzes, insbesondere im Hinblick
+auf eine ganzheitliche Existenzsicherungspolitik des Kantons.
 4
 
 Der Regierungsrat bestellt die konsultative Kommission und ordnet deren Aufgaben und Organisation. Er kann der Kommission eine oder mehrere Vertretungen der Leistungserbringer und der Fachorganisationen beigeben.
-Art. 21
-Ombudsstellen
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion kann Ombudsstellen im
-Bereich der institutionellen Sozialhilfe fördern und unterstützen. *
+Art. 21 *
+
+…
 
 3 Leistungsangebote der individuellen Sozialhilfe
 3.1 Allgemeines
@@ -610,6 +392,11 @@ Art. 23
 Anspruch
 1
 Jede bedürftige Person hat Anspruch auf persönliche und wirtschaftliche Hilfe.
+
+860.1
+
+8
+
 2
 
 Als bedürftig gilt, wer für seinen Lebensunterhalt nicht hinreichend oder nicht
@@ -632,11 +419,6 @@ Abschiebeverbot
 1
 Die Gemeinden dürfen bedürftige Personen weder abschieben noch dürfen
 sie ihnen den Zuzug erschweren oder verwehren.
-
-860.1
-
-12
-
 2
 
 Bei Widerhandlung hat die fehlbare Gemeinde der Hilfe gewährenden
@@ -660,24 +442,27 @@ geben und Änderungen der Verhältnisse unaufgefordert und unverzüglich mitzute
 2
 
 a
-b
-c
 
 Sie sind verpflichtet
 Weisungen des Sozialdienstes zu befolgen,
+
+9
+
+860.1
+
+b
+
 das zum Vermeiden, Beheben oder Vermindern der Bedürftigkeit Erforderliche selber vorzukehren,
 eine zumutbare Arbeit anzunehmen oder an einer geeigneten Integrationsmassnahme teilzunehmen. Zumutbar ist eine Arbeit, die dem Alter,
 dem Gesundheitszustand, den persönlichen Verhältnissen und den Fähigkeiten der bedürftigen Person angemessen ist.
+
+c
 
 3.2 Persönliche Hilfe
 Art. 29
 1
 Die persönliche Hilfe wird in Form von Beratung, Betreuung, Vermittlung und
 Information gewährt.
-
-13
-
-860.1
 
 3.3 Wirtschaftliche Hilfe
 Art. 30
@@ -708,15 +493,26 @@ wirtschaftlichen Hilfe.
 a
 b
 c
-d
 
 Er hat sich dabei an folgende Rahmenbedingungen zu halten:
 Gleichbehandlung aller Empfängerinnen und Empfänger der Hilfe unter
 Berücksichtigung der regionalen Unterschiede,
 Beachtung fachlicher Grundsätze,
 Schaffung von Anreizsystemen, welche die Empfängerinnen und Empfänger der Hilfe zur Selbstständigkeit und Integration, insbesondere zur Aufnahme einer Arbeit führen,
+
+860.1
+d
+
+10
+
 Anwendung der für den Kanton und die Gemeinden langfristig kostengünstigsten Variante.
 
+Art. 31a * Obergrenzen für Wohnkosten
+1
+Die Sozialbehörde legt unter Berücksichtigung des aktuellen regionalen Wohnungsmarkts Obergrenzen für Wohnkosten fest und überprüft diese regelmässig.
+2
+
+Sie meldet der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion die festgelegten Obergrenzen jeweils zu Beginn des Jahres.
 Art. 32
 Ausrichtung
 1
@@ -725,21 +521,15 @@ Dies kann erfolgen durch
 a
 b
 c
-d
-e
+d*
 
 Barauszahlung,
 Bank- oder Postüberweisung,
 Begleichung von anfallenden Rechnungen,
-Vergütung der Kosten von institutionellen Leistungsangeboten,
+Vergütung der Kosten von Leistungsangeboten für erwachsene Menschen mit Behinderungen oder gemäss der Gesetzgebung über die sozialen Leistungsangebote,
+e
 Bevorschussung von ausstehenden Drittleistungen.
-
-860.1
-
-14
-
 2
-
 Die Hilfe kann ausnahmsweise auch durch Sachleistungen, durch Kostengutsprachen oder durch Abgabe von Gutscheinen erbracht werden.
 3
 
@@ -753,28 +543,44 @@ Art. 33 *
 …
 
 Art. 34 *
-
-Hilfe bei vorhandenem Vermögen oder im Hinblick auf Leistungen
-Dritter
+Wirtschaftliche Hilfe bei vorhandenem Vermögen *
 1
-Wirtschaftliche Hilfe kann ausnahmsweise auch gewährt werden, wenn Vermögenswerte vorhanden sind, deren Realisierung zum Zeitpunkt des Gesuchs
-nicht möglich oder nicht zumutbar ist oder wenn Ansprüche auf Leistungen
-Dritter bestehen, diese Leistungen aber noch nicht erfolgt sind.
+Wirtschaftliche Hilfe kann ausnahmsweise gewährt werden, wenn Vermögenswerte vorhanden sind, deren Realisierung zum Zeitpunkt des Gesuchs
+nicht möglich oder nicht zumutbar ist. *
+1a
+
+Verfügt die bedürftige Person über Grundstücke, ist mit ihr grundsätzlich ein
+Vertrag auf Errichtung eines Grundpfands abzuschliessen. *
+
+11
+
+860.1
+
+1b
+
+Das Grundpfand dient der Sicherung der Rückerstattungsansprüche gemäss
+Artikel 40 Absatz 2. *
+1c
+
+Die bedürftige Person ist Schuldnerin der Beurkundungskosten und der
+Grundbuchgebühren. *
+2–5
+
+…*
+
+Art. 34a * Wirtschaftliche Hilfe im Hinblick auf Leistungen Dritter
+1
+Wirtschaftliche Hilfe kann ausnahmsweise gewährt werden, wenn Ansprüche
+auf Leistungen Dritter bestehen, diese Leistungen aber noch nicht erfolgt sind.
 2
 
-Die Hilfe kann von der Abtretung von Forderungen an die Gemeinde abhängig gemacht werden.
+Die Hilfe wird grundsätzlich von der Abtretung von Forderungen an die
+Gemeinde abhängig gemacht.
 3
 
-Wenn der Sozialdienst Sozialversicherungsleistungen bevorschusst hat, kann
-er beim Versicherer die Auszahlung der fälligen bevorschussten Leistungen an
-ihn verlangen.
-4
-
-Die Trägerschaft des Sozialdienstes ist verpflichtet, gesetzliche Grundpfandrechte gemäss Artikel 109b Buchstabe b EG ZGB in das Grundbuch eintragen
-zu lassen. *
-5
-
-Der Regierungsrat regelt durch Verordnung die Ausnahmen von der Eintragungspflicht gemäss Absatz 4.
+Bevorschusst der Sozialdienst Sozialversicherungsleistungen, verlangt er
+beim Versicherer die Auszahlung der fälligen bevorschussten Leistungen an
+ihn.
 Art. 35
 Hilfe bei Integrationsmassnahmen
 1
@@ -783,11 +589,6 @@ Der Sozialdienst prüft mit der bedürftigen Person Massnahmen, die zur beruflic
 
 Als Massnahmen zur beruflichen oder sozialen Integration gelten insbesondere berufliche Qualifizierungsmassnahmen, Integrationshilfen in den Arbeitsmarkt, Beschäftigungsprogramme, Familienarbeit, Freiwilligenarbeit sowie
 Therapien.
-
-15
-
-860.1
-
 3
 
 Erbringt die bedürftige Person die mit dem Sozialdienst vereinbarte Eigenleistung im Rahmen einer Massnahme zur beruflichen und sozialen Integration, ist
@@ -800,6 +601,11 @@ Die wirtschaftliche Hilfe wird bei Pflichtverletzungen oder bei selbstverschulde
 
 Die Leistungskürzung muss dem Fehlverhalten der bedürftigen Person angemessen sein und darf den absolut nötigen Existenzbedarf nicht berühren. Sie
 darf nur die fehlbare Person selber treffen.
+
+860.1
+
+12
+
 Art. 37
 
 Unterhalts- und Verwandtenunterstützungspflicht
@@ -824,17 +630,6 @@ Art. 39
 Sicherung des Verwendungszwecks
 1
 Zur Sicherung des Verwendungszwecks kann der Sozialdienst die wirtschaftliche Hilfe für die bedürftige Person auch an Dritte ausrichten.
-
-1)
-2)
-
-SR 851.1
-BSG 213.22
-
-860.1
-
-16
-
 2
 
 Die wirtschaftliche Hilfe darf nicht verpfändet oder abgetreten werden. Sie
@@ -849,6 +644,17 @@ Personen, die wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung
 
 Personen, die wirtschaftliche Hilfe bei vorhandenem Vermögen beziehen,
 sind zu deren Rückerstattung verpflichtet, sobald die Vermögenswerte realisierbar oder realisiert werden.
+
+1)
+2)
+
+SR 851.1
+BSG 213.22
+
+13
+
+860.1
+
 3
 
 Personen, die im Hinblick auf bevorstehende Leistungen Dritter wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung verpflichtet, sobald die
@@ -860,6 +666,18 @@ müssen die wirtschaftliche Hilfe zurückerstatten, die ihnen deswegen ausgerich
 5
 
 Personen, die unrechtmässig wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung samt Zins verpflichtet.
+Art. 40a * Ausnahmen von der Rückerstattungspflicht
+1
+Kein Rückerstattungsanspruch gemäss Artikel 40 Absatz 1 entsteht, wenn die
+wirtschaftliche Hilfe
+a
+
+b
+
+während der Unmündigkeit oder bis zum Abschluss der ordentlichen Erstausbildung rechtmässig bezogen worden ist, unter Ausnahme der Bevorschussungen von Sozialversicherungsleistungen, Stipendien, Familienzulagen und ähnlichen für den Unterhalt der Kinder bestimmten Leistungen,
+für ausgerichtete Integrationszulagen und Erwerbsfreibeträge bezogen
+worden ist, unter Ausnahme der Bevorschussungen von Sozialversicherungsleistungen, Stipendien, Familienzulagen und ähnlichen für den Unterhalt bestimmten Leistungen.
+
 Art. 41 *
 Ehe und eingetragene Partnerschaft
 1
@@ -876,9 +694,9 @@ Massgabe der familienrechtlichen oder auf Grund von Artikel 13 des Bundesgesetze
 
 SR 211.231
 
-17
-
 860.1
+
+14
 
 Art. 42
 Drittpersonen
@@ -889,27 +707,19 @@ a
 
 von den Erbinnen und Erben sowie Vermächtnisnehmerinnen und Vermächtnisnehmern, wenn der Nachlass nicht überschuldet ist und soweit
 sie aus dem Nachlass bereichert sind,
-b
-von Personen, die aus einer mit dem Ableben der verstorbenen Person
-fällig gewordenen Leistung einer Lebensversicherung begünstigt sind.
+b * von Personen, die aus einer mit dem Ableben der verstorbenen Person
+fällig gewordenen Leistung einer Lebens- oder Sozialversicherung begünstigt sind.
 2
 Die persönlichen Verhältnisse der bereicherten Personen und ihre Beziehung
 zur verstorbenen Person sind angemessen zu berücksichtigen.
 Art. 43 *
-Befreiung von der Rückerstattungspflicht
-1
-Die wirtschaftliche Hilfe, die für die Kosten von institutionellen Leistungsangeboten gewährt wird, muss nicht rückerstattet werden, soweit sie den Grundbedarf für den Lebensunterhalt übersteigt.
-2
+1–2
+…*
 
-Kein Rückerstattungsanspruch gemäss Artikel 40 Absatz 1 entsteht, wenn die
-wirtschaftliche Hilfe
-a
+Verzicht auf Rückerstattung *
 
-während der Unmündigkeit oder bis zum Abschluss der ordentlichen Erstausbildung rechtmässig bezogen worden ist, unter Ausnahme der Bevorschussungen von Sozialversicherungsleistungen, Stipendien, Familienzulagen und ähnlichen für den Unterhalt der Kinder bestimmten Leistungen,
-b
-während der Dauer der Teilnahme an einer Integrationsmassnahme gemäss Artikel 72 bezogen worden ist, unter Ausnahme der Bevorschussungen von Sozialversicherungsleistungen, Stipendien, Familienzulagen und
-ähnlichen für den Unterhalt bestimmten Leistungen.
 3
+
 Auf Antrag hin kann in Härtefällen auf eine Rückerstattung ganz oder teilweise verzichtet werden.
 4
 
@@ -924,11 +734,6 @@ ab, ob die Voraussetzungen für eine Rückerstattung gegeben sind.
 Sind die Voraussetzungen für die Rückerstattung erfüllt, ist der Sozialdienst
 verpflichtet, den Rückerstattungsanspruch geltend zu machen. Er trifft mit der
 pflichtigen Person nach Möglichkeit eine Vereinbarung über die Rückerstattungsmodalitäten.
-
-860.1
-
-18
-
 3
 
 Kommt keine Vereinbarung zu Stande, verfügt der Sozialdienst die Rückerstattung.
@@ -938,6 +743,11 @@ Der Sozialdienst informiert andere Sozialdienste im Kanton Bern, die ebenfalls A
 Art. 44a * Inkasso
 1
 Die Gemeinden erhalten eine Inkassoprovision als Anreiz für die Inkassobemühungen ihrer Sozialdienste.
+
+15
+
+860.1
+
 2
 
 Der Regierungsrat bestimmt die Höhe der Inkassoprovision und die Erträge,
@@ -972,11 +782,6 @@ anstelle der Fristen nach Absatz 1 neu eine fünfjährige Verjährungsfrist.
 3
 
 Die einjährige Verjährungsfrist nach Absatz 1 und die fünfjährige Verjährungsfrist nach Absatz 2 werden durch jede Einforderungshandlung und durch Teilzahlungen der rückerstattungspflichtigen Person unterbrochen. Sie ruhen, solange die rückerstattungspflichtige Person in der Schweiz nicht betrieben werden kann.
-
-19
-
-860.1
-
 4
 
 Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet,
@@ -987,18 +792,30 @@ den Rückerstattungsanspruch.
 Der Rückerstattungsanspruch, der durch ein Grundpfand sichergestellt ist,
 unterliegt keiner Verjährung.
 
+860.1
+
+16
+
 3.5 Zuständigkeit
 Art. 46 *
-
-Wohnsitz- und Aufenthaltsgemeinde
-1. Allgemeines
+Personen mit Aufenthalt im Kanton Bern *
 1
 Die Gewährung der Sozialhilfe an Personen mit Aufenthalt im Kanton obliegt
-der Gemeinde, in der die bedürftige Person ihren zivilrechtlichen Wohnsitz hat.
+der Gemeinde, in der die bedürftige Person ihren Unterstützungswohnsitz hat.
+Der Unterstützungswohnsitz richtet sich nach den Bestimmungen des ZUG. *
 2
 
-Die Gewährung der Sozialhilfe obliegt der Aufenthaltsgemeinde, wenn kein
-Wohnsitz im Kanton besteht oder wenn eine Person ausserhalb der Wohnsitzgemeinde auf sofortige Hilfe angewiesen ist.
+Die Gewährung der Sozialhilfe obliegt der Aufenthaltsgemeinde, wenn die bedürftige Person keinen Unterstützungswohnsitz gemäss Absatz 1 hat oder ausserhalb ihres Unterstützungswohnsitzes auf sofortige Hilfe angewiesen ist. Als
+Aufenthalt gilt die tatsächliche Anwesenheit in einer Gemeinde. *
+2a
+
+Ist eine offensichtlich bedürftige Person, insbesondere wegen einer Erkrankung oder eines Unfalls, auf ärztliche oder behördliche Anordnung in eine
+andere Gemeinde verbracht worden, gilt diejenige Gemeinde als Aufenthaltsgemeinde, von der aus die Zuweisung erfolgt ist. *
+2b
+
+Ist die örtliche Zuständigkeit streitig, hat diejenige Gemeinde, bei der die bedürftige Person das Gesuch um Unterstützung zuerst gestellt hat, die
+wirtschaftliche Sozialhilfe bis zur Klärung der Zuständigkeit als Vorleistung zu
+gewähren. *
 3
 
 Zuständigkeitsstreitigkeiten zwischen Gemeinden entscheidet auf Klage hin
@@ -1007,18 +824,12 @@ die Regierungsstatthalterin oder der Regierungsstatthalter des Verwaltungskreise
 
 …*
 
-Art. 46a * 2. Personen des Asylbereichs und Staatenlose
+Art. 46a * Personen des Asylbereichs und Staatenlose *
 1
-Die Zuständigkeit nach Artikel 46 Absätze 1 und 2 gilt auch für folgende Personen des Asylbereichs:
-a*
-
-Flüchtlinge und anerkannte Staatenlose, sofern der Bund für sie keine
-Beiträge für die Sozialhilfe mehr ausrichtet,
-b
-Schutzbedürftige mit Aufenthaltsbewilligung, sofern der Bund für sie keine
-Beiträge für die Sozialhilfe mehr ausrichtet,
-c
-vorläufig Aufgenommene, die sich seit mehr als sieben Jahren ordnungsgemäss in der Schweiz aufhalten.
+Die Zuständigkeit nach Artikel 46 Absätze 1 und 2 gilt auch für folgende Personen des Asylbereichs, sofern der Bund für sie keine Beträge für die Sozialhilfe ausrichtet: *
+a * Flüchtlinge und anerkannte Staatenlose,
+b * Schutzbedürftige mit Aufenthaltsbewilligung,
+c * vorläufig Aufgenommene.
 2
 Vorbehalten bleibt Artikel 2 des Gesetzes vom 3. Dezember 2019 über die
 Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)1). *
@@ -1026,28 +837,37 @@ Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)1). *
 
 Der Regierungsrat kann für Personen nach Absatz 1 eine andere Zuständigkeit vorsehen, insbesondere für Fälle, in denen Personen nach Absatz 1 mit
 Personen zusammenleben, welche nach SAFG unterstützt werden. *
-3–4
-
-…*
-
 1)
 
 BSG 861.1
 
+17
+3–4
+
 860.1
+…*
+
+Art. 46a1 * Opfer sowie Zeuginnen und Zeugen von Menschenhandel
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig für Opfer sowie Zeuginnen und Zeugen von Menschenhandel,
+a
+b
+
+denen eine Erholungs- und Bedenkzeit nach Artikel 35 der Verordnung
+des Bundesrates vom 24. Oktober 2007 über Zulassung, Aufenthalt und
+Erwerbstätigkeit (VZAE)2). gewährt wurde oder
+die über eine Kurzaufenthaltsbewilligung nach Artikel 36 VZAE verfügen.
+
 Art. 46b *
 
-20
 …
 
 Art. 46c * Übertragung an Dritte
 1
-Die Gesundheits-, Sozial- und Integrationsdirektion und die Gemeinden können die Gewährung der Sozialhilfe gemäss Artikel 46a in ihrem Zuständigkeitsbereich mit einem Leistungsvertrag an öffentliche oder private Trägerschaften
-übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen erlassen. *
+Die Gesundheits-, Sozial- und Integrationsdirektion und die Gemeinden können die Gewährung der Sozialhilfe gemäss Artikel 46a und 46a1 in ihrem Zuständigkeitsbereich mit einem Leistungsvertrag an öffentliche oder private Trägerschaften übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen erlassen. *
 2
 
-Die Bestimmungen von Artikel 62 bis 64 gelten sinngemäss.
-
+Die Bestimmungen des Gesetzes vom 9. März 2021 über die sozialen Leistungsangebote (SLG)3) gelten sinngemäss. *
 Art. 47
 
 Burgergemeinden
@@ -1065,6 +885,16 @@ Art. 48
 2. Burgergutsbeitrag
 1
 Burgergemeinden und Burgerkorporationen, die nicht die burgerliche Sozialhilfe ausüben, haben der Gesundheits-, Sozial- und Integrationsdirektion jährlich einen Burgergutsbeitrag zu leisten. *
+2)
+3)
+
+SR 142.201
+BSG 860.2
+
+860.1
+
+18
+
 2
 
 Die Burgergutsbeiträge der Burgergemeinden und Burgerkorporationen sind
@@ -1080,11 +910,6 @@ Gesuch
 1
 Das Verfahren zur Gewährung der Sozialhilfe wird in der Regel auf Gesuch
 hin und in Ausnahmefällen von Amtes wegen eröffnet.
-
-21
-
-860.1
-
 2
 
 Das Gesuch um Gewährung der Sozialhilfe ist mündlich oder schriftlich beim
@@ -1118,9 +943,15 @@ Sozialinspektion
 Sozialinspektionen sind besondere Sachverhaltsabklärungen im Einzelfall, die
 nur vorgenommen werden dürfen, wenn
 a
-b
 
 der begründete Verdacht besteht, dass eine Person unrechtmässig Leistungen bezieht, bezogen hat oder zu erhalten versucht, und
+
+19
+
+860.1
+
+b
+
 der Sozialdienst die eigenen Möglichkeiten zur Ermittlung des Sachverhalts ausgeschöpft hat.
 
 Art. 50b * 2. Sachverhaltsabklärungen
@@ -1136,10 +967,6 @@ der Erwerbstätigkeit,
 der Wohnsituation,
 der Arbeitsfähigkeit und
 der Einkommens- und Vermögensverhältnisse.
-
-860.1
-
-22
 
 Art. 50c * 3. Beweismittel
 1
@@ -1180,6 +1007,11 @@ Sozialinspektionen dürfen nur von fachlich qualifizierten Personen durchgeführ
 2
 
 Der Regierungsrat erlässt Vorschriften über die Anforderungen an die Sozialinspektorinnen und Sozialinspektoren durch Verordnung.
+
+860.1
+
+20
+
 Art. 50f * 6. Anordnung von Sozialinspektionen
 1
 Die Anordnung einer Sozialinspektion erfolgt durch die Leitung des Sozialdienstes und wird mit Angaben über die den Verdacht begründenden Tatsachen in das Dossier der betroffenen Person eingetragen.
@@ -1191,11 +1023,6 @@ welche Beweismittel die Sozialinspektorinnen und Sozialinspektoren verwenden dü
 
 Mit der Anordnung erhalten die Sozialinspektorinnen und Sozialinspektoren
 die zur Abklärung erforderlichen Daten.
-
-23
-
-860.1
-
 4
 
 Der Regierungsrat kann weitere Vorschriften über den Inhalt der Sozialinspektionsaufträge erlassen.
@@ -1212,15 +1039,21 @@ betroffenen Person abgelegt.
 Die betroffene Person wird vom Sozialdienst nach Abschluss der Sozialinspektion über die Beweismittelerhebungen informiert.
 4
 
-Die Sozialdienste erstatten der Gesundheits-, Sozial- und Integrationsdirektion jährlich Bericht über die erfolgten Sozialinspektionen und deren Ergebnisse. *
+Die Trägerschaften der Sozialdienste erstatten der Gesundheits-, Sozial- und
+Integrationsdirektion jährlich Bericht über die erfolgten Sozialinspektionen und
+deren Ergebnisse. *
 Art. 51
 Entscheid
 1
 Der Sozialdienst trifft und eröffnet seine Entscheide grundsätzlich in Form einer beschwerdefähigen Verfügung.
 2
 
-Begünstigende Entscheide können auch in anderer Form getroffen und eröffnet werden. Auf Verlangen ist jedoch auch für diese Entscheide eine Verfügung
-zu erlassen.
+Begünstigende Entscheide können auch in anderer Form getroffen und eröffnet werden. Auf Verlangen ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
+
+21
+
+860.1
+
 Art. 52
 Rechtsschutz *
 1
@@ -1236,11 +1069,6 @@ durch Verordnung. *
 3
 
 Beschwerdeentscheide unterliegen der Beschwerde an das Verwaltungsgericht. *
-
-860.1
-
-24
-
 4
 
 Zur Prozessvertretung vor den Beschwerdeinstanzen sind Personen und Organisationen nach freier Wahl der beschwerdeführenden Person zugelassen.
@@ -1252,6 +1080,7 @@ vorbehältlich mutwilliger oder leichtfertiger Prozessführung keine Verfahrensk
 
 3.7 Finanzierung
 Art. 54
+Aufwand für die individuellen Leistungsangebote *
 1
 Der Aufwand der Einwohnergemeinden und der gemischten Gemeinden für
 die individuellen Leistungsangebote unterliegt im Rahmen der Bestimmungen
@@ -1260,257 +1089,92 @@ von Artikel 78 ff. dem Lastenausgleich.
 
 Der Aufwand der Burgergemeinden unterliegt nicht dem Lastenausgleich.
 
+Art. 54a * Ersatzpflichtige Kosten im Rahmen interkantonaler Verhältnisse
+1
+Die ersatzpflichtigen Kosten, die der Kanton Bern als Wohnkanton gegenüber
+dem Aufenthaltskanton gemäss Artikel 14 ZUG zu übernehmen hat, werden
+von der Wohnsitzgemeinde gemäss Artikel 46 Absatz 1 dem Aufenthaltskanton
+vergütet.
+
+860.1
+
+22
+
+Art. 54b *
+
+Kosten von durch die Burgergemeinden angeordneten Massnahmen
+1
+Kosten von Massnahmen, die von einer zuständigen Burgergemeinde gestützt auf dieses Gesetz bei einem Leistungserbringer nach SLG angeordnet
+und vorfinanziert wurden, werden von der Burgergemeinde und dem Kanton zu
+gleichen Teilen getragen.
+2
+
+Kostenbeteiligungen oder Leistungen Dritter sind vor der Kostenbeteiligung in
+Abzug zu bringen.
+
 3.8 … *
 Art. 55–57 *
 
 …*
 
-4 Leistungsangebote der institutionellen Sozialhilfe
-4.1 Allgemeines
-Art. 58
-Institutionelle Leistungsangebote
+3.9 Datenschutz *
+Art. 57a * Sozialhilfegeheimnis
 1
-Die institutionellen Leistungsangebote umfassen ambulante, teilstationäre
-und stationäre Leistungen in den verschiedenen Wirkungsbereichen gemäss
-Artikel 2. *
+Personen, die sich mit dem Vollzug dieses Gesetzes befassen, haben Informationen über natürliche Personen, die ihnen dabei zur Kenntnis gelangen,
+geheim zu halten.
 2
 
-Die Leistungen werden vom Kanton, von Gemeinden oder von privaten Trägerschaften oder Personen erbracht (Leistungserbringer). *
-3
-
-…*
-
-Art. 59
-Bedarfserhebung und Planung
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion erhebt und analysiert regelmässig den Bedarf an institutionellen Leistungsangeboten. *
-2
-
-Sie plant gestützt auf die Bedarfsanalyse die Leistungsangebote und erarbeitet umfassende Leitbilder.
-3
-
-Sie berücksichtigt dabei die Planungsgrundlagen, Berichte und Daten der
-Gemeinden und der Leistungserbringer.
-
-25
-
-860.1
-
-Art. 60 *
-Bereitstellung
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion stellt im Rahmen der verfügbaren Mittel und der strategischen Vorgaben des Regierungsrates die erforderlichen Leistungsangebote bereit. *
-2
-
-Zu diesem Zweck
-
-a*
-b*
-c
-
-schliesst die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion mit Leistungserbringern Leistungsverträge ab,
-ermächtigt die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion Gemeinden zur Bereitstellung von Angeboten gemäss Artikel
-71a,
-erbringt ausnahmsweise der Kanton Leistungen.
-
-Art. 60a * Zugänglichkeit des Angebots
-1
-Die vom Kanton bereitgestellten Leistungsangebote sind bei ausgewiesenem
-Bedarf allen Personen mit Wohnsitz im Kanton zugänglich.
-2
-
-Die von einer Gemeinde bereitgestellten Leistungsangebote sind bei ausgewiesenem Bedarf allen Personen mit Wohnsitz in der bereitstellenden Gemeinde zugänglich.
-3
-
-Sie sind auch Personen mit Wohnsitz in einer andern Gemeinde zugänglich,
-wenn diese mit der bereitstellenden Gemeinde einen Vertrag über die Benutzung dieses Angebots abgeschlossen hat.
-Art. 61
-Interkantonale Zusammenarbeit
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion und die Gemeinden können beim Bereitstellen der Leistungsangebote auch ausserkantonale Leistungserbringer berücksichtigen, soweit das zur Bedarfsdeckung nötig ist. *
-2
-
-Der Regierungsrat kann bei Bedarf mit anderen Kantonen Verträge über die
-Zusammenarbeit, über die Aufnahme von Personen in Institutionen und über
-die Kostentragung abschliessen.
-Art. 62
-
-Leistungsverträge
-1. Abschluss
-1
-Leistungsverträge werden mit einzelnen Leistungserbringern oder mit Gruppen bzw. Verbänden von Leistungserbringern auf eine bestimmte Zeit abgeschlossen.
-
-860.1
-
-26
-
-2
-
-Beim Abschluss von Leistungsverträgen ist auf die Gleichbehandlung der
-Leistungserbringer und auf die Einhaltung der Gesamtarbeitsverträge oder der
-orts- und branchenüblichen Arbeitsbedingungen zu achten.
-3
-
-Sofern die gleiche Leistung von mehreren Leistungserbringern erbracht werden kann und wenn tatsächlich eine Auswahlmöglichkeit besteht, kann vor dem
-Vertragsabschluss ein Ausschreibungsverfahren durchgeführt werden.
-Art. 63
-2. Inhalt
-1
-Zusätzlich zu den Vorgaben gemäss der Staatsbeitragsgesetzgebung ist im
-Rahmen der Leistungsverträge sicherzustellen, dass die Leistungserbringer die
-erforderlichen Ausbildungs- und Praktikumsplätze zur Verfügung stellen. *
-2
-
-Die Leistungsverträge regeln zudem, ob und unter welchen Bedingungen die
-Leistungen für die Leistungsempfängerinnen und Leistungsempfänger kostenlos oder kostenpflichtig sind. *
-3–4
-
-…*
-
-Art. 64
-Wirkungskontrolle
-1
-Die Leistungsangebote und die erbrachten Leistungen werden regelmässig
-auf ihre Wirkung hin überprüft. *
-2
-
-Werden die festgelegten Ziele nicht erfüllt, ist der Leistungsvertrag im Hinblick
-auf die Bedarfslage anzupassen oder aufzuheben. *
-
-4.2 Aufsicht und Bewilligung *
-Art. 65 *
-Aufsicht
-1
-Wer Leistungen anbietet, die der Kanton bereitstellt, oder wer für sein Leistungsangebot einer kantonalen Bewilligungspflicht unterliegt, ist der Aufsicht
-des Kantons unterstellt.
-2
-
-Die Gemeinden beaufsichtigen die Erbringer von Leistungen, die sie mit Ermächtigung der Gesundheits-, Sozial- und Integrationsdirektion bereitstellen
-oder die einer kommunalen Bewilligungspflicht unterliegen. *
-3
-
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
-überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre Tätigkeit erfüllen und ihre Leistungen in guter Qualität erbringen. *
-
-27
-
-860.1
-
-Art. 66 *
-Bewilligungspflicht
-1
-Leistungserbringer, die eine stationäre Einrichtung betreiben und den aufgenommenen Personen Unterkunft, Verpflegung, Betreuung und Pflege gewähren, bedürfen einer Betriebsbewilligung der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
-2
-
-Sonderschulen bedürfen einer Betriebsbewilligung der zuständigen Stelle der
-Gesundheits-, Sozial- und Integrationsdirektion. *
-3
-
-Der Regierungsrat kann die Zuständigkeit für die Erteilung von Bewilligungen
-zur Pflege in privaten Haushalten den Gemeinden übertragen.
-Art. 66a * Bewilligungsvoraussetzungen
-1
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erteilt die Bewilligung, wenn der Leistungserbringer *
 a
 b
-
-sein Angebot in einem Betriebskonzept umschreibt,
-über die zum Betrieb notwendigen Räumlichkeiten und Einrichtungen verfügt,
 c
-Gewähr für eine fachgerechte Betreuung und Pflege der aufgenommenen
-Personen bietet,
 d
-über eine qualifizierte Leitung sowie genügend Fach- und Hilfspersonal
-verfügt,
 e
-die Organisation, das Unterrichtsprogramm, die Methodik, sowie die Gestaltung der Freizeit einer Sonderschule den Behinderungen sowie den
-therapeutischen Erfordernissen der Kinder und Jugendlichen angepasst
-hat.
-2
-Der Regierungsrat erlässt durch Verordnung nähere Bestimmungen über die
-Bewilligungsvoraussetzungen und das Bewilligungsverfahren.
-Art. 66b * Einschränkung der Bewilligung
+
+Das Sozialhilfegeheimnis entfällt, wenn
+eine gesetzliche Bestimmung die Informationsweitergabe ausdrücklich
+verlangt oder zulässt,
+die betroffene Person ausdrücklich in die Informationsweitergabe einwilligt,
+das Erfüllen der Sozialhilfeaufgaben die Informationsweitergabe zwingend
+erfordert,
+eine Straftat zur Anzeige gebracht wird oder
+die vorgesetzte Stelle zur Auskunftserteilung ermächtigt.
+
+Art. 57b * Mitteilungspflichten
 1
-Die Bewilligung kann befristet, unter Bedingungen erteilt oder mit Auflagen
-verbunden werden.
-Art. 66c * Entzug und Erlöschen der Bewilligung
-1
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entzieht eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt
-sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte
-verweigert werden müssen. *
-2
-
-Die Bewilligung erlischt mit der Aufgabe des Betreuungs-, Pflege- oder Bildungsangebots.
-
-860.1
-
-28
-
-Art. 66d * Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung
-1
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
-kann bei Verletzung betrieblicher Pflichten, Missachtung von Auflagen oder Bedingungen oder Verstoss gegen die Vorschriften dieses Gesetzes oder der
-Ausführungserlasse gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung folgende Massnahmen anordnen: *
+Personen, die sich mit dem Vollzug dieses Gesetzes befassen, sind zur Mitteilung an die Staatsanwaltschaft verpflichtet, wenn ihnen in dieser Tätigkeit
+konkrete Verdachtsgründe bekannt werden für
 a
 b
-c
 
-eine Verwarnung,
-eine Busse bis zu 50'000 Franken,
-den Entzug der Bewilligung.
-2
-Die Bewilligung kann ganz oder teilweise, auf bestimmte oder auf unbestimmte Zeit entzogen oder in eine befristete Bewilligung umgewandelt werden.
-Art. 66e * Mitwirkungspflichten
-1
-Die Leistungserbringer erteilen der zuständigen Stelle der Gesundheits-,
-Sozial- und Integrationsdirektion oder der Gemeinde Auskünfte, gewähren ihr
-Einsicht in Akten, verschaffen ihr Zutritt zu den Räumlichkeiten und Einrichtungen und unterstützen sie in allen Belangen, soweit dies für die Wahrnehmung
-der Aufsicht erforderlich ist. *
-2
+ein von Amtes wegen zu verfolgendes Verbrechen,
+ein von Amtes wegen zu verfolgendes Vergehen im Zusammenhang mit
+dem Bezug von Sozialhilfeleistungen oder
 
-Ihre Organe und Hilfspersonen können sich gegenüber der zuständigen Stelle
-der Gesundheits-, Sozial- und Integrationsdirektion oder der Gemeinde nicht
-auf gesetzliche Geheimhaltungspflichten berufen. *
-3
-
-Die Leistungserbringer sind verpflichtet, der Gesundheits-, Sozial- und Integrationsdirektion die für die Beaufsichtigung und Steuerung erforderlichen
-Betriebs-, Leistungs- und Qualitätsdaten zu liefern. *
-Art. 66f * Amtshilfe
-1
-Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
-Gesundheits-, Sozial- und Integrationsdirektion unverzüglich Vorfälle, die auf
-eine Verletzung betrieblicher Pflichten hindeuten. *
-Art. 66g * Verjährung
-1
-Die administrative Verfolgung verjährt nach Ablauf von zwei Jahren, nachdem
-die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion vom
-beanstandeten Vorfall Kenntnis erhalten hat. *
-2
-
-Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion, eine Strafverfolgungsbehörde oder ein
-Gericht vornimmt. *
-
-29
+23
 
 860.1
 
-3
-
-Die administrative Verfolgung verjährt in jedem Fall nach Ablauf von zehn
-Jahren nach dem zu beanstandenden Vorfall.
-
-4.3 Leistungsangebote im Einzelnen
-Art. 67 *
-
-Behinderungs- oder altersbedingter Pflege- und Betreuungsbedarf
-bei Erwachsenen
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
-Angebote für erwachsene Menschen mit einem behinderungs- oder altersbedingten Pflege- und Betreuungsbedarf bereit. *
+einen Verstoss gegen Artikel 148a des Strafgesetzbuches (StGB) 1), ausser wenn er offensichtlich ungewollt erfolgte.
 2
+Die Mitteilungspflichten von Artikel 48 Absatz 1 des Einführungsgesetzes vom
+11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)2) und nach Absatz 1 Buchstabe a entfallen
+für Personen, die sich mit dem Vollzug dieses Gesetzes befassen, wenn
+c
 
-Zu den Angeboten gehören insbesondere die Leistungen von
+a
+b
 
+c
+
+die Informationen vom Opfer stammen,
+die Informationen von der Ehegattin oder vom Ehegatten, von der eingetragenen Partnerin oder vom eingetragenen Partner, von der Lebenspartnerin oder vom Lebenspartner, von einem Elternteil, Geschwister oder
+Kind des Opfers stammen oder
+das Opfer Ehegattin oder Ehegatte, eingetragene Partnerin oder eingetragener Partner oder Lebenspartnerin oder Lebenspartner, Elternteil, Geschwister oder Kind der vermuteten Täterschaft ist.
+
+Art. 57c * Zulässige Datenweitergabe
+1
+Informationen nach Artikel 57a Absatz 1 dürfen in Anwendung von Artikel 57a
+Absatz 2 Buchstabe a insbesondere weitergegeben werden an
 a
 b
 c
@@ -1519,179 +1183,312 @@ e
 f
 g
 
-Beratungs- und Informationsstellen,
-Wohn- und Pflegeheimen,
-Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen),
-geschützten Werkstätten,
-Beschäftigungs- und Tagesstätten,
-Assistenzdiensten,
-Transportdiensten.
-3
-…*
-Art. 68 *
+1)
+2)
+3)
+4)
 
-Pflege-, Betreuungs- oder Bildungsbedarf bei Kindern und Jugendlichen
+andere mit dem Vollzug der individuellen Sozialhilfe befasste Behörden,
+die mit dem Vollzug der individuellen Sozialhilfe befassten Behörden
+anderer Kantone,
+die mit dem Vollzug des Inkassos und der Bevorschussung von Unterhaltsleistungen beauftragten Stellen zur Erfüllung dieser Aufgaben,
+die mit dem Vollzug des SLG betrauten Leistungserbringer und Behörden,
+die Kindes- und Erwachsenenschutzbehörden im Rahmen von Artikel 443
+des Zivilgesetzbuches (ZGB)3),
+die Polizeiorgane des Kantons und der Gemeinden nach Artikel 146 Absatz 1 des Polizeigesetzes vom 10. Februar 2019 (PolG)4),
+die Strafverfolgungsbehörden im Strafverfahren gegen eine mit dem
+Vollzug dieses Gesetzes befasste Person, die zur eigenen Verteidigung
+aussagt,
+
+SR 311.0
+BSG 271.1
+SR 210
+BSG 551.1
+
+860.1
+
+24
+
+h
+
+die zuständigen Ausländerbehörden aufgrund einer Anfrage gemäss Artikel 97 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über die
+Ausländerinnen und Ausländer und über die Integration (Ausländer- und
+Integrationsgesetz, AIG)3) und unaufgefordert nach Artikel 97 Absatz 3
+Buchstabe d AIG gemäss den Ausführungsbestimmungen des Bundesrates,
+i
+die Einrichtungen und Organe der Sozialversicherungen, soweit das Bundesrecht eine entsprechende Datenbearbeitung vorsieht,
+k
+die Steuerbehörden des Kantons und der Gemeinden im Rahmen von Artikel 155 des Steuergesetzes vom 21. Mai 2000 (StG) 4),
+l
+die Betreibungs- und Konkursbehörden im Rahmen von Artikel 91 Absatz
+5 und Artikel 222 Absatz 5 des Bundesgesetzes vom 11. April 1889 über
+Schuldbetreibung und Konkurs (SchKG)5),
+m die zuständige Stelle der Direktion für Inneres und Justiz im Rahmen von
+Artikel 22 Absatz 1 des Gesetzes vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV)6).
+2
+Informationen dürfen nur weitergegeben werden, wenn die anfragenden Behörden und Personen den Gegenstand der verlangten Informationen genau bezeichnen sowie Zweck und Erforderlichkeit der Datenbearbeitung darlegen.
+3
+
+Die mit dem Vollzug dieses Gesetzes betrauten Personen dürfen, sofern die
+Voraussetzungen nach Artikel 57a Absatz 2 erfüllt sind, Informationen auch an
+Behörden und Personen weitergeben, die keiner besonderen Geheimhaltungspflicht unterstehen.
+Art. 57d * Informationsbeschaffung
 1
-Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
-Angebote für Kinder und Jugendliche mit einem behinderungsbedingten oder
-sonstigem besonderen Pflege-, Betreuungs- oder Bildungsbedarf bereit. *
+Informationen sind in der Regel im Rahmen der Mitwirkungspflicht nach Artikel 28 bei der betroffenen Person zu beschaffen.
 2
 
+Ist dies nicht möglich oder sinnvoll, können die Informationen gestützt auf Artikel 57e Absatz 1 direkt bei Dritten eingeholt werden.
+3
+
+Für Informationen, die gestützt auf Artikel 57e Absatz 1 nicht beschafft werden können, holen die mit dem Vollzug dieses Gesetzes betrauten Personen
+von den betroffenen Personen eine Vollmacht zum Zeitpunkt der Einreichung
+des Gesuchs um Gewährung von Sozialhilfe ein.
+3)
+4)
+5)
+6)
+
+SR 142.20
+BSG 661.11
+SR 281.1
+BSG 842.11
+
+25
+
+860.1
+
+4
+
+Soweit es zwingend erforderlich ist, können Behörden und Leistungserbringer, die sich mit dem Vollzug dieses Gesetzes befassen, aus zentralen Personendatensammlungen des Kantons folgende Daten abrufen, einschliesslich
+früherer Daten:
+a
+b
+
+Angaben zu Massnahmen des Kindes- und Erwachsenenschutzrechts
+oder der sozialen Hilfe,
+Angaben zum Haushalt.
+
+Art. 57e * Auskunftspflichten und Mitteilungsrechte Dritter
+1
+Folgende Behörden und Personen sind unter Vorbehalt der beruflichen
+Schweigepflicht nach Artikel 321 StGB verpflichtet, den mit dem Vollzug dieses
+Gesetzes betrauten Personen mündliche und schriftliche Auskünfte, auch
+betreffend besonders schützenswerte Personendaten, zu erteilen:
+a
+
+die Behörden des Kantons und der Gemeinden nach Artikel 2 VRPG, namentlich die Behörden der Einwohnerkontrolle, die Ausländerbehörden,
+die Steuerbehörden und Polizeiorgane,
+b
+Personen und Organisationen des öffentlichen oder des privaten Rechts,
+soweit sie mit der Erfüllung kantonaler oder kommunaler öffentlicher Aufgaben betraut sind,
+c
+Personen, die mit einer Person, die Leistungen nach diesem Gesetz beansprucht oder beantragt, in Hausgemeinschaft leben oder einer solchen
+Person gegenüber unterhalts- oder unterstützungspflichtig sind,
+d
+die Arbeitgeberinnen und Arbeitgeber von Personen, die Leistungen nach
+diesem Gesetz beanspruchen oder beantragen,
+e
+Vermieterinnen und Vermieter von Wohnraum von Personen, die Leistungen nach diesem Gesetz beanspruchen oder beantragen,
+f
+die Einrichtungen und Organe der Sozialversicherungen, die dem Kanton
+übertragene Aufgaben wahrnehmen.
+2
+Die in Absatz 1 genannten Behörden und Personen sind namentlich verpflichtet, Auskünfte zu erteilen zur Abklärung
+a
+b
+c
+d
+
+der finanziellen und persönlichen Verhältnisse von Personen, die Leistungen nach diesem Gesetz beanspruchen,
+der Ansprüche dieser Personen gegenüber Dritten,
+der Integration dieser Personen,
+der Rückerstattungspflichten nach diesem Gesetz.
+
+860.1
+
+26
+
+3
+
+Die in Absatz 1 genannten Behörden und Personen können den für den
+Vollzug dieses Gesetzes zuständigen Behörden von sich aus Informationen zukommen lassen, wenn sie sichere Kenntnis haben, dass die von der Meldung
+betroffenen Personen Sozialhilfe beziehen und die Informationen für die Abklärung der Ansprüche nach diesem Gesetz zwingend erforderlich sind.
+
+3.10 Besondere Massnahmen *
+Art. 57f *
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion kann zur Erreichung des
+Zwecks und der Wirkungsziele der individuellen Sozialhilfe besondere Massnahmen treffen und Modellversuche durchführen oder fördern.
+2
+
+Dabei sind sinngemäss die Bestimmungen des SLG anwendbar.
+
+3.11 Datenlieferung und Datenveröffentlichung *
+Art. 57g * Pflicht und Umfang der Datenlieferung
+1
+Die Trägerschaften der Sozialdienste und die Leistungserbringer liefern der
+zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion fristgerecht alle wesentlichen Daten, die erforderlich sind für
 a
 b
 c
 d
 e
-f
 
-Zu den Angeboten gehören insbesondere die Leistungen von
-
-Beratungs- und Informationsstellen,
-Kinder- und Jugendheimen,
-Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen),
-Sonderschulen,
-Assistenzdiensten,
-Transportdiensten.
-3
-Die Bereitstellung der Angebote erfolgt unter Berücksichtigung der Angebote
-der Volksschule. *
-
-860.1
-
-30
-
-Art. 69
-
-Gesundheitsförderung und Suchthilfe
-1. Leistungsangebote
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
-Angebote der allgemeinen Gesundheitsförderung, der Suchtprävention und der
-Suchthilfe bereit. *
+die Erhebung und Analyse der erbrachten Leistungen,
+die Erhebung und Analyse des Bedarfs an Leistungsangeboten,
+die Planung und Koordination der bedarfsgerechten Leistungsangebote,
+die Überprüfung der Wirkung und der Qualität der Leistungsangebote,
+die Prüfung der Einhaltung gesetzlicher Pflichten.
 2
-
-Zu den Angeboten gehören die Leistungen insbesondere von Einrichtungen
-zur Prävention, Beratung und Information, Früherkennung, Betreuung und Behandlung.
-Art. 70
-2. Fonds für Suchtprobleme
-1
-Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzierung im Sinne von Artikel 10 des Finanzhaushaltgesetzes vom 10. November 1987 (FHG)1).
-2
-
-Der Fonds wird geäufnet aus dem Anteil des Kantons am Reinertrag der Eidgenössischen Alkoholverwaltung, aus der Alkoholabgabe gemäss Artikel 41 Absatz 1 des Gastgewerbegesetzes vom 11. November 1993 (GGG) 2) und aus
-der Spielbankenabgabe gemäss Artikel 22 Absatz 1 des Kantonalen Geldspielgesetzes vom 10. Juni 2020 (KGSG)3). Dem Fonds können von Dritten weitere
-Mittel zugewiesen werden. *
+Die Daten sind so weit zu anonymisieren, dass lediglich Rückschlüsse auf
+Gemeinden und Leistungserbringer möglich sind.
 3
 
-Die Mittel des Fonds werden zur Finanzierung von Massnahmen und Einrichtungen der allgemeinen Gesundheitsförderung, der Suchtprävention und der
-Suchthilfe verwendet.
-Art. 71 *
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion trägt
+die Verantwortung für den Datenschutz im Sinne von Artikel 8 Absatz 2 des
+Datenschutzgesetzes vom 19. Februar 1986 (KDSG)1).
+4
 
-Soziale Integration
-1. Bereitstellung durch den Kanton
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
-Angebote zur sozialen Integration insbesondere in den folgenden Bereichen
-bereit: *
-a
-b
-c
-d
-e*
+Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann insbesondere die Art und den Umfang der Daten sowie den Zeitpunkt der Datenlieferung näher regeln.
+
 1)
 
-2)
-3)
+BSG 152.04
 
-Mütter- und Väterberatung,
-Ehe-, Partnerschafts- und Familienberatung,
-Schuldenberatung,
-Frauenhäuser,
-Beratung und Betreuung für Menschen, welche die Prostitution ausüben.
-
-Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
-620.0
-BSG 935.11
-BSG 935.52
-
-31
+27
 
 860.1
 
-Art. 71a * 2. Bereitstellung durch die Gemeinden
+Art. 57h * Sanktion
 1
-Die Gemeinden stellen die erforderlichen Angebote zur sozialen Integration
-insbesondere in den folgenden Bereichen bereit:
-a
-
-familienergänzende Kinderbetreuung, soweit sie nicht in der Volksschulgesetzgebung geregelt ist,
-b
-offene Kinder- und Jugendarbeit,
-c
-Gemeinschaftszentren,
-d
-Obdach und Wohnen.
+Liefert eine Trägerschaft eines Sozialdienstes oder ein Leistungserbringer die
+Daten nicht oder nicht nach den Vorgaben, erhebt die zuständige Stelle der
+Gesundheits-, Sozial- und Integrationsdirektion nach erfolgloser Mahnung
+einen Betrag von bis zu 20'000 Franken.
+Art. 57i * Datenveröffentlichung
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion ist berechtigt, die bei den
+Trägerschaften der Sozialdienste und den Leistungserbringern erhobenen Daten zu bearbeiten und so zu veröffentlichen, dass die einzelnen Gemeinden
+und Leistungserbringer ersichtlich sind.
 2
-Der Regierungsrat kann die maximal lastenausgleichsberechtigten Gesamtkosten festlegen und Vorschriften erlassen über
+
+Sie kann die Ergebnisse aus der vergleichenden Überprüfung der Gemeinden
+und der Leistungserbringer nach den folgenden Kriterien insbesondere im Internet veröffentlichen:
 a
 b
+
+erbrachte Leistungen sowie deren Wirkungen und Qualität,
+aufgewendete Kosten.
+3
+Die Gemeinden erhalten vor der Veröffentlichung Gelegenheit, sich zu den
+Ergebnissen der vergleichenden Überprüfung zu äussern.
+Art. 57k * Fallführungssystem
+1
+Der Regierungsrat kann die Trägerschaften der Sozialdienste durch Verordnung verpflichten, ein von der zuständigen Stelle der Gesundheits-, Sozial- und
+Integrationsdirektion genehmigtes Fallführungssystem zu verwenden.
+2
+
+Die Evaluation und Einführung eines einheitlichen Fallführungssystems erfolgt
+unter Einbezug der Gemeinden. Die Gesundheits-, Sozial- und Integrationsdirektion bezieht Vertreterinnen und Vertreter der Gemeinden aktiv in die Erarbeitung des Fallführungssystems ein.
+3
+
+Ein Fallführungssystem muss insbesondere erlauben, das von der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion festgelegte Daten- und Steuerungsmodell zu nutzen.
+
+860.1
+
+28
+
+3a Medizinische Notfallbehandlungen *
+Art. 57l *
+1
+Die zuständige Gemeinde kann auf Gesuch eines Leistungserbringers hin
+eine Kostengutsprache erteilen, wenn folgende Voraussetzungen erfüllt sind:
+a
+
+beim Leistungserbringer handelt es sich um ein im Kanton gelegenes Listenspital oder Listengeburtshaus,
+b
+es handelt sich um uneinbringliche Kosten für medizinische Notfallbehandlungen und anschliessende Repatriierungskosten,
 c
+die behandelte Person hat keinen Wohnsitz in der Schweiz und der
+Kanton Bern ist zuständig gemäss ZUG,
+d
+es liegt ein ausserordentlicher Fall vor.
+2
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+3
 
-die Zulassung der Angebote zum Lastenausgleich,
-die Sicherstellung einer angemessenen regionalen Angebotsverteilung
-und
-die Mindestanforderungen an die Leistungsangebote.
+Er legt insbesondere fest, wann ein ausserordentlicher Fall vorliegt und kann
+die Anzahl der Leistungserbringer, die eine Kostengutsprache nach Absatz 1
+einholen können, beschränken.
 
-Art. 72 *
-Berufliche Integration und Beschäftigungsangebote
+4 Leistungsangebote für erwachsene Menschen mit
+Behinderungen *
+4.1 Allgemeines
+Art. 58
+Leistungsangebote *
+1
+Für die Leistungsangebote für erwachsene Menschen mit Behinderungen gelten die Bestimmungen des SLG. *
+2
+
+Die Bereitstellung und Finanzierung der Leistungsangebote richtet sich nach
+diesem Gesetz. *
+3
+
+…*
+
+Art. 59–64 *
+
+…
+
+4.2 … *
+Art. 65–66g *
+
+…
+
+29
+
+860.1
+
+4.3 Leistungsangebote im Einzelnen
+Art. 67 *
+
+Behinderungsbedingter Pflege- und Betreuungsbedarf bei Erwachsenen *
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
-Angebote zur Beschäftigung, Arbeitsvermittlung und beruflichen Wiedereingliederung von gegenüber der Arbeitslosenversicherung nicht anspruchsberechtigten Erwerbslosen bereit. *
+Angebote für erwachsene Menschen mit einem behinderungsbedingten Pflegeund Betreuungsbedarf bereit. *
 2
 
-Sie sorgt beim Abschluss der Leistungsverträge für eine angemessene regionale Angebotsverteilung.
+Zu den Angeboten gehören insbesondere die Leistungen von *
+
+a
+Beratungs- und Informationsstellen,
+b * Wohn- und Pflegeheimen,
+c* …
+d
+geschützten Werkstätten,
+e
+Beschäftigungs- und Tagesstätten,
+f
+Assistenzdiensten,
+g
+Transportdiensten.
 3
+…*
+Art. 68–73 *
 
-Sie legt jährlich die maximal lastenausgleichsberechtigten Gesamtkosten für
-Beschäftigungsprogramme fest.
-4
-
-Sie kann Gemeinden, die darüber hinaus auf eigene Kosten ergänzende
-Angebote bereitstellen, Beiträge an die Kosten dieser Angebote gewähren.
-5
-
-Sie sorgt für die Koordination mit den Angeboten der Arbeitsmarktbehörden.
-
-Art. 73
-Besondere Massnahmen
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion kann zur Erreichung des
-Zwecks und der Wirkungsziele der Sozialhilfe besondere Massnahmen treffen. *
-2
-
-Sie kann namentlich Leistungsangebote für besondere Bedürfnisse bereitstellen und Beiträge an Organisationen des Sozialwesens gewähren.
-3
-
-Sie kann die Freiwilligenarbeit fördern und unterstützen.
-
-860.1
-
-32
-
-4
-
-Sie kann Forschungs- und Pilotprojekte fördern und unterstützen, insbesondere solche, die auf die Entwicklung und Umsetzung von neuen Präventionsund Integrationsmodellen, Anreizsystemen und Abgeltungsformen ausgerichtet
-sind.
+…
 
 4.4 Finanzierung *
 Art. 74
 Abgeltung von Leistungen *
 1
 Die Abgeltung von Leistungen der Leistungserbringer erfolgt durch Beiträge
-des Kantons oder der Gemeinden an die Leistungserbringer oder an die Leistungsempfänger. *
+des Kantons an die Leistungserbringer oder an die Leistungsempfängerinnen
+und Leistungsempfänger. *
 2
 
-Die Beiträge werden durch Vertrag oder durch Verfügung gewährt. Sie unterliegen im Rahmen der Bestimmungen von Artikel 78 ff. dem Lastenausgleich.
+Die Beiträge werden durch Vertrag oder durch Verfügung gewährt. *
+
 3–4
 
 …*
@@ -1702,14 +1499,17 @@ Beiträge an Leistungserbringer können als Betriebs- oder Investitionsbeiträge
 gewährt werden. Der Regierungsrat kann Vorschriften über die für die Beitragsgewährung anrechenbaren Kosten erlassen.
 2
 
-Die Gesundheits-, Sozial- und Integrationsdirektion oder mit deren Ermächtigung die Gemeinden können Leistungserbringern Beiträge an die Kosten der
-Liquidation von institutionellen Leistungsangeboten sowie zur sozialverträglichen Ausgestaltung eines Stellenabbaus ausrichten. *
-Art. 74b *
+Die Gesundheits-, Sozial- und Integrationsdirektion kann Leistungserbringern
+Beiträge an die Kosten der Liquidation von Leistungsangeboten sowie zur sozialverträglichen Ausgestaltung eines Stellenabbaus ausrichten. *
 
-Beiträge an Leistungsempfänger
-1. Voraussetzungen
+860.1
+
+30
+
+Art. 74b * Beiträge an Leistungsempfängerinnen und Leistungsempfänger *
 1
-Die Gesundheits-, Sozial- und Integrationsdirektion gewährt Beiträge an Personen für die Inanspruchnahme von institutionellen Leistungsangeboten, soweit diese nicht mit Betriebsbeiträgen der Gesundheits-, Sozial- und Integrationsdirektion, mit Leistungen Dritter oder mit Eigenleistungen der Leistungsempfänger finanziert werden können. *
+Die Gesundheits-, Sozial- und Integrationsdirektion kann Beiträge an Personen gewähren für die Inanspruchnahme von Leistungsangeboten, soweit diese
+nicht mit Eigenleistungen der Leistungsempfängerinnen und Leistungsempfänger, mit Leistungen Dritter oder mit Betriebsbeiträgen der Gesundheits-, Sozialund Integrationsdirektion finanziert werden können. *
 2
 
 Sie gewährt die Beiträge aufgrund einer individuellen Bedarfsabklärung durch
@@ -1723,42 +1523,10 @@ Der Regierungsrat kann Vorschriften erlassen über
 das Verfahren für die Bedarfsabklärung und
 die für die Beitragsgewährung anrechenbaren Kosten.
 
-33
+Art. 74c–75a *
 
-860.1
+…
 
-Art. 74c * 2. Sicherung des Verwendungszwecks und Rückerstattung
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion kontrolliert die zweckkonforme Verwendung der Beiträge. Zur Sicherung des Verwendungszwecks können die Beiträge an Dritte ausgerichtet werden. *
-2
-
-Personen, die unrechtmässig Beiträge bezogen oder die Beiträge nicht
-zweckbestimmt verwendet haben, sind zu deren Rückerstattung samt Zins verpflichtet.
-3
-
-Artikel 39 Absatz 2 und Artikel 45 sind sinngemäss anwendbar.
-
-Art. 75
-Festsetzung der Beiträge
-1
-Die Beiträge an die Leistungserbringer und Leistungsempfänger werden
-grundsätzlich leistungsorientiert und nach Möglichkeit prospektiv und aufgrund
-von Normkosten festgesetzt. *
-2
-
-Bei der Bemessung der Beiträge sind die Tariferträge und die Beiträge der
-Sozialversicherer voll, die Eigenmittel angemessen anzurechnen.
-3
-
-Der Regierungsrat kann nähere Vorschriften zur Beitragsfestsetzung, zur Tarifierung der Leistungen und zur Anrechnung der Eigenmittel der Leistungserbringer erlassen.
-Art. 75a * Finanzierung der Pflegekosten
-1
-Die Gesundheits-, Sozial- und Integrationsdirektion vergütet den Leistungserbringern die nicht von den Sozialversicherungen und den Leistungsempfängern
-gedeckten Pflegekosten gemäss Artikel 25a des Bundesgesetzes vom 18.
-März 1994 über die Krankenversicherung (KVG)1). *
-2
-
-Der Regierungsrat kann Pauschalen festsetzen und regelt die Kostenbeteiligung der Leistungsempfänger durch Verordnung.
 Art. 76
 Beiträge des Kantons
 1
@@ -1771,162 +1539,34 @@ Die entsprechenden Ausgaben werden abschliessend vom Regierungsrat bewilligt.
 
 Der Regierungsrat kann diese Befugnis ganz oder teilweise der Gesundheits-,
 Sozial- und Integrationsdirektion übertragen. *
-1)
+Art. 77 *
 
-SR 832.10
+…
 
-860.1
-
-34
-
-Art. 77
-Beiträge der Gemeinden
-1
-Die Gemeinden gewähren Beiträge an die Leistungserbringer, die in ihrem
-Auftrag Leistungen anbieten und erbringen.
-
-4.4a Rechtsverhältnis *
+4.4a … *
 Art. 77a *
-1
-Das Rechtsverhältnis zwischen den Leistungserbringern und den Leistungsempfängern wird mit einem öffentlich-rechtlichen Vertrag begründet.
 
-4a Aus- und Weiterbildung *
-4a.1 Allgemeines *
+…
+
+4a … *
+4a.1 … *
 Art. 77b *
-1
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
-kann Massnahmen im Bereich der Aus- und Weiterbildung in nichtuniversitären
-Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses in den Betrieben der Leistungserbringer nach Absatz 2 gefährdet ist. *
-2
 
-Die Bestimmungen über die Aus- und Weiterbildung gelten für folgende Leistungserbringer:
-a
-b
+…
 
-Wohn- und Pflegeheime für Menschen mit Pflege- und Betreuungsbedarf,
-Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen).
-3
-Der Regierungsrat bezeichnet die nichtuniversitären Gesundheitsberufe durch
-Verordnung.
+4a.2 … *
+Art. 77c–77k *
 
-4a.2 Praktische Aus- und Weiterbildung durch die Leistungserbringer *
-Art. 77c * Pflicht
-1
-Die Leistungserbringer beteiligen sich an der praktischen Aus- und Weiterbildung in den vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
-Art. 77d * Ausbildungskonzept
-1
-Jeder Leistungserbringer erstellt ein Ausbildungskonzept.
-2
+…
 
-Das Ausbildungskonzept beschreibt die betrieblichen Voraussetzungen sowie
-die Ziele und Schwerpunkte der praktischen Aus- und Weiterbildung in den
-vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
-
-35
+31
 
 860.1
 
-Art. 77e * Aus- und Weiterbildungsleistung
-1
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion legt
-gegenüber jedem Leistungserbringer die in einem Rechnungsjahr zu erbringende Aus- und Weiterbildungsleistung fest. Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen Vorgaben über das Ausbildungspotenzial. *
-2
+4a.3 … *
+Art. 77l–77n *
 
-Die kantonalen Vorgaben zur Berechnung des Ausbildungspotenzials des
-Leistungserbringers berücksichtigen insbesondere
-a
-
-die Zahl der Mitarbeiterinnen und Mitarbeiter des Leistungserbringers in
-den nichtuniversitären Gesundheitsberufen,
-b
-die Struktur des Betriebs des Leistungserbringers,
-c
-die diagnostischen, therapeutischen und pflegerischen Leistungen im stationären und ambulanten Bereich des Leistungserbringers.
-3
-Der Leistungserbringer kann die Aus- und Weiterbildungsleistung im eigenen
-Betrieb erbringen oder einen im Kanton Bern gelegenen Leistungserbringer damit beauftragen.
-4
-
-Der Regierungsrat regelt die Gewichtung für jede Aus- und Weiterbildung
-durch Verordnung und macht Vorgaben zum Ausbildungspotenzial der Leistungserbringer.
-Art. 77f * Abgeltung
-1
-Der Leistungserbringer meldet der zuständigen Stelle der Gesundheits-,
-Sozial- und Integrationsdirektion am Ende des Rechnungsjahres für jeden nichtuniversitären Gesundheitsberuf die Aus- und Weiterbildungswochen, die während des Rechnungsjahres erbracht worden sind. *
-2
-
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entrichtet dem Leistungserbringer die Abgeltung für die im Rechnungsjahr erbrachte Aus- und Weiterbildungsleistung. Vergütungen für die Aus- und Weiterbildungsleistung, die der Leistungserbringer nach KVG erhält, werden davon
-abgezogen. *
-3
-
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
-kann dem Leistungserbringer während des Rechnungsjahres auf der Grundlage der festgelegten Aus- und Weiterbildungsleistung periodische Vorschüsse
-ausrichten. *
-4
-
-Der Regierungsrat regelt die Einzelheiten zur Entrichtung der Abgeltung durch
-Verordnung.
-
-860.1
-
-36
-
-Art. 77g * Ausgleichszahlung
-1
-Liegt die erbrachte Aus- und Weiterbildungsleistung des Leistungserbringers
-unter der festgelegten Aus- und Weiterbildungsleistung, hat der Leistungserbringer eine Ausgleichszahlung zu leisten.
-2
-
-Die Höhe der Ausgleichszahlung entspricht der dreifachen Differenz zwischen
-der Abgeltung für die festgelegte Aus- und Weiterbildungsleistung und der Abgeltung für die im Rechnungsjahr erbrachte Aus- und Weiterbildungsleistung.
-3
-
-Die Pflicht zur Ausgleichszahlung besteht erst, wenn ein Toleranzwert überschritten ist. Der Regierungsrat regelt die Einzelheiten zur Ausgleichszahlung
-und insbesondere die Höhe des Toleranzwertes.
-4
-
-Wird der Toleranzwert überschritten, wird auf eine Ausgleichszahlung verzichtet, wenn der Leistungserbringer nachweist, dass ihn kein Verschulden trifft.
-Art. 77h *
-
-Datenlieferung
-1. Pflicht
-1
-Die Leistungserbringer liefern der zuständigen Stelle der Gesundheits-,
-Sozial- und Integrationsdirektion innert angesetzter Frist alle Daten, die für die
-Prüfungen im Rahmen von Artikel 77e bis 77g erforderlich sind. *
-2
-
-Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann insbesondere die Art und den Umfang der Daten sowie den Zeitpunkt der Datenlieferung regeln.
-Art. 77i * 2. Sanktion
-1
-Liefert ein Leistungserbringer die Daten nicht oder nicht nach den Vorgaben
-des Regierungsrates, erhebt die zuständige Stelle der Gesundheits-, Sozialund Integrationsdirektion ihm gegenüber einen Betrag von bis zu 20'000 Franken. *
-Art. 77k * Delegation
-1
-Der Regierungsrat kann seine Regelungskompetenzen im Bereich der nichtuniversitären Aus- und Weiterbildung an die Gesundheits-, Sozial- und Integrationsdirektion durch Verordnung übertragen. *
-
-37
-
-860.1
-
-4a.3 Theoretische Aus- und Weiterbildung des Personals der
-Leistungserbringer *
-Art. 77l * Zweck
-1
-Zur Sicherung des beruflichen Nachwuchses in den nichtuniversitären Gesundheitsberufen kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion den im Kanton Bern gelegenen Leistungserbringern Beiträge für die theoretische Aus- und Weiterbildung ihres Personals gewähren. *
-2
-
-Die Gesundheits-, Sozial- und Integrationsdirektion erstattet dem Regierungsrat jährlich Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der
-gewährten Beiträge. *
-Art. 77m * Voraussetzungen
-1
-Beiträge können für eine Aus- oder Weiterbildung von Personal des Leistungserbringers gewährt werden, wenn es sich um einen vom Regierungsrat
-bezeichneten nichtuniversitären Gesundheitsberuf mit einem in der kantonalen
-Versorgungsplanung ausgewiesenen Bedarf handelt.
-Art. 77n * Höhe der Beiträge
-1
-Die Beiträge decken die Kosten, welche die Institutionen, welche die Aus- und
-Weiterbildung durchführen, dem Leistungserbringer oder der beim Leistungserbringer angestellten Person in Rechnung stellen.
+…
 
 5 Lastenausgleich
 Art. 78
@@ -1938,23 +1578,21 @@ ist, wird der entsprechende Aufwand von Kanton und Gemeinden gemeinsam
 Art. 79
 Aufwand des Kantons
 1
-Lastenausgleichsberechtigt sind folgende Aufwendungen des Kantons:
+Lastenausgleichsberechtigt sind folgende Aufwendungen des Kantons: *
 a*
-b
-1)
-
-die Aufwendungen für die Finanzierung von institutionellen Leistungsangeboten, mit Ausnahme der Aufwendungen gemäss Artikel 67 für Pflegeund Betreuungsleistungen,
-die Aufwendungen für weitere Massnahmen,
-
-BSG 631.1
-
-860.1
-
-38
-
+b*
 c
+d*
+e*
+
+…
+die Aufwendungen für besondere Massnahmen,
 die Aufwendungen gemäss besonderer Gesetzgebung,
-d * die anrechenbaren Aufwendungen für die Sozialinspektionen.
+die anrechenbaren Aufwendungen für die Sozialinspektionen.
+die Aufwendungen für die wirtschaftliche Hilfe, Beratungs- und Betreuungsaufwände sowie die Besoldungskosten für Opfer sowie Zeuginnen
+und Zeugen von Menschenhandel,
+f * die anrechenbaren Aufwendungen für das von der Gesundheits-, Sozialund Integrationsdirektion festgelegte Fallführungssystem.
+g * die Aufwendungen gemäss Artikel 54b.
 2
 Der Regierungsrat erlässt nähere Vorschriften über die anrechenbaren Aufwendungen.
 Art. 80 *
@@ -1962,46 +1600,44 @@ Art. 80 *
 Aufwand der Gemeinden
 1. Grundsatz
 1
-Lastenausgleichsberechtigt sind folgende Aufwendungen der Gemeinden:
+Lastenausgleichsberechtigt sind folgende Aufwendungen der Gemeinden: *
 a
-b
-
 die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen,
-die anrechenbaren Besoldungs- und Weiterbildungsaufwendungen für das
-Fach- und Administrativpersonal der Sozialdienste im Bereich der individuellen Sozialhilfe und der Aufgaben gemäss der besonderen Gesetzgebung,
+b * die anrechenbaren Aufwendungen für die Besoldung und Weiterbildung
+des im Bereich der individuellen Sozialhilfe und der Aufgaben gemäss der
+besonderen Gesetzgebung tätigen Personals der Gemeinde,
 c
 die Besoldungsaufwendungen für die Praktikantinnen und Praktikanten in
 den Sozialdiensten,
-d * 80 Prozent der anrechenbaren Beiträge an die Leistungserbringer im Bereich der institutionellen Sozialhilfe, soweit sie im Rahmen der gesetzlichen Vorschriften und der Ermächtigung der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion gewährt worden sind,
-d1 * mindestens 80 Prozent der anrechenbaren Aufwendungen für Leistungsangebote gemäss Artikel 71a Absatz 1 Buchstabe a,
-e
-die anrechenbaren Aufwendungen für Leistungsangebote gemäss Artikel
-71a Absatz 1 Buchstabe d,
+d–e *
+…
 f
 die Aufwendungen gemäss besonderer Gesetzgebung,
-g
-die anrechenbaren Aufwendungen für Sozialinspektionen und andere Beweiserhebungen,
-h
-die Kosten für die Sicherstellung von Rückerstattungsansprüchen.
-Art. 80a * 2. Nähere Vorschriften
-1
-Der Regierungsrat erlässt nähere Vorschriften über die Lastenausgleichsberechtigung des Aufwands der Gemeinden. Er regelt insbesondere
-a
-b
-c
+1)
 
-die vom Aufwand in Abzug zu bringenden Einnahmen,
-die anrechenbaren Besoldungs- und Weiterbildungsaufwendungen für das
-Fach- und Administrativpersonal,
-die anrechenbaren Kosten der Sozialinspektorate und Sozialinspektionen
-sowie von anderen Beweiserhebungen.
-
-39
+BSG 631.1
 
 860.1
 
-2
+32
 
+g
+
+die anrechenbaren Aufwendungen für Sozialinspektionen und andere Beweiserhebungen,
+h * die Kosten für die Sicherstellung von Rückerstattungsansprüchen,
+i * die ausgerichteten Kosten für medizinische Notfallbehandlungen,
+k * die anrechenbaren Aufwendungen für das von der Gesundheits-, Sozialund Integrationsdirektion festgelegte Fallführungssystem.
+Art. 80a * 2. Nähere Vorschriften
+1
+Der Regierungsrat erlässt nähere Vorschriften über die Lastenausgleichsberechtigung des Aufwands der Gemeinden. Er regelt insbesondere *
+a
+die vom Aufwand in Abzug zu bringenden Einnahmen,
+b * die anrechenbaren Besoldungs- und Weiterbildungsaufwendungen für
+das im Bereich der individuellen Sozialhilfe tätige Personal der Gemeinde,
+c
+die anrechenbaren Kosten der Sozialinspektorate und Sozialinspektionen
+sowie von anderen Beweiserhebungen.
+2
 Er kann für den Einbezug der Besoldungs- und Weiterbildungsaufwendungen
 in den Lastenausgleich Pauschalen festlegen oder leistungsorientierte Abgeltungsformen vorsehen.
 Art. 80b * Ersatzabgabe
@@ -2020,11 +1656,18 @@ der Lastenausgleichsabrechnung unvollständige oder falsche Angaben macht
 oder die erforderlichen Berichte und statistischen Angaben nicht oder nicht
 rechtzeitig liefert, kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion *
 a
-
-den Aufwand der betroffenen Gemeinde ganz oder teilweise aus dem Lastenausgleich ausschliessen oder
 b
+
+den Aufwand der betroffenen Gemeinde ganz oder teilweise aus dem
+Lastenausgleich ausschliessen oder
 fällige Zahlungen zurückbehalten, bis die ergänzten oder korrigierten Daten geliefert werden.
+
+33
+
+860.1
+
 2
+
 Wenn der Sozialdienst die verbindlichen Bemessungsgrundlagen der
 wirtschaftlichen Hilfe systematisch missachtet, kann die zuständige Stelle der
 Gesundheits-, Sozial- und Integrationsdirektion den Aufwand der Gemeinde im
@@ -2032,65 +1675,15 @@ betroffenen Zeitraum vom Lastenausgleich ausschliessen. *
 3
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter ergreift die erforderlichen aufsichtsrechtlichen Massnahmen.
-Art. 80d *
+Art. 80d–80f *
 
-Anrechenbarer Aufwand der Gemeinden
-1. Bonus und Malus
-1
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion beurteilt jährlich die Wirkungen und Leistungen der Sozialdienste. *
-2
+…
 
-Die Überprüfung der Wirkungen und Leistungen erfolgt insbesondere aufgrund der Kosteneffizienz der Sozialdienste bei der Ausrichtung der wirtschaftlichen Hilfe.
-
-860.1
-
-40
-
-3
-
-Der Kanton richtet denjenigen Gemeinden, deren Sozialdienst im Durchschnitt während dreier Jahre Sozialhilfeaufwendungen pro Einwohner von
-mehr als 30 Prozent unter dem kantonalen Durchschnitt (Vergleichswert) aufweist, einen Bonus aus.
-4
-
-Diejenigen Gemeinden, deren Sozialdienst im Durchschnitt während dreier
-Jahre Sozialhilfeaufwendungen pro Einwohner von mehr als 30 Prozent über
-dem kantonalen Durchschnitt (Vergleichswert) aufweist, entrichten dem Kanton
-einen Malus.
-Art. 80e * 2. Beurteilung der Kosteneffizienz
-1
-Die Kosteneffizienz wird ermittelt, indem die tatsächlichen Aufwendungen für
-die wirtschaftliche Hilfe pro Einwohner verglichen werden mit den um strukturelle Faktoren korrigierten Aufwendungen (Vergleichswert).
-2
-
-Der Regierungsrat regelt durch Verordnung, welche strukturellen Faktoren in
-die Berechnung mit einbezogen und wie die Ergebnisse ermittelt werden.
-3
-
-Die Gesundheits-, Sozial- und Integrationsdirektion steht den Sozialdiensten
-und den Gemeinden zur Verbesserung der Situation beratend zur Verfügung. *
-Art. 80f * 3. Berechnung und Eröffnung
-1
-Der Bonus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendungen den auf die gesamte Einwohnerzahl hochgerechnete Vergleichswert unterschritten haben, jedoch maximal 20 Franken pro Einwohner.
-2
-
-Der Malus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendungen den auf die gesamte Einwohnerzahl hochgerechneten Vergleichswert überschritten haben, jedoch maximal 20 Franken pro Einwohner.
-3
-
-Der Bonus oder Malus wird allen dem Sozialdienst angeschlossenen Gemeinden gutgeschrieben oder belastet.
-4
-
-Die Gesundheits-, Sozial- und Integrationsdirektion eröffnet den Entscheid
-über die Ausrichtung eines Bonus oder Auferlegung eines Malus den Trägerschaften der Sozialdienste mit der Lastenausgleichsabrechnung. *
 Art. 80g * Datenlieferung der Gemeinden
 1
 Die Gemeinden sind verpflichtet, der zuständigen Stelle der Gesundheits-,
 Sozial- und Integrationsdirektion regelmässig die erforderlichen Daten zur Verfügung zu stellen, damit die dem Lastenausgleich zugeführten Aufwendungen
 der Gemeinden überprüft werden können. *
-
-41
-
-860.1
-
 2
 
 Im Bereich der individuellen Sozialhilfe liefern die Gemeinden die erforderlichen Daten, die eine auf das einzelne Sozialhilfedossier bezogene Auswertung
@@ -2102,24 +1695,35 @@ Die Daten sollen Auswertungen über Aufwand, Ertrag und Umfang der Leistungen de
 
 Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion stellt
 sicher, dass die Daten pseudonymisiert elektronisch übermittelt werden. Die
-Zuordnung des Pseudonyms darf nur der Gemeinde möglich sein. Es darf ausschliesslich in der von der Gesundheits-, Sozial- und Integrationsdirektion geführten Software nach Absatz 5 verwendet werden. *
+Zuordnung des Pseudonyms darf nur der Gemeinde möglich sein. *
+4a
+
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ist
+berechtigt, die AHV-Versichertennummer gemäss dem Bundesgesetz vom 20.
+Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG) 1)
+systematisch zu verwenden. *
 5
 
-Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion bearbeitet die Daten mit einer von ihr betriebenen Software. Diese dient *
-a
-b
-c
-d
+Sie bearbeitet die Daten mit einer von ihr betriebenen Software. Diese dient *
 
+a
 einer risikoorientierten Revision der Dossiers,
+b
 der Reihenauswertung der erhobenen Daten,
-der Durchführung eines Benchmarkings,
-der Berechnung der Bonus- und Malusleistungen der Sozialdienste.
+c * der Durchführung eines Benchmarkings,
+d* …
+e * der Berechnung der Besoldungsaufwendungen.
 6
-Die Verantwortung für den Datenschutz im Sinne von Artikel 8 Absatz 2 des
-Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 1) trägt die zuständige
-Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
+Die Verantwortung für den Datenschutz im Sinne von Artikel 8 Absatz 2
+KDSG trägt die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
+1)
+
+SR 831.10
+
+860.1
 7
+
+34
 
 …*
 
@@ -2133,26 +1737,11 @@ Der Gesamtbetrag des lastenausgleichsberechtigten Aufwandes wird nach
 den Bestimmungen des FILAG vom Kanton und von der Gesamtheit der
 Gemeinden getragen.
 Art. 82
+1–3
+…*
+
 Gemeindeanteile
-1
-Die zuständige Stelle der Finanzdirektion berechnet die von den einzelnen
-Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
 
-1)
-
-BSG 152.04
-
-860.1
-
-42
-
-2
-
-Die Gesundheits-, Sozial- und Integrationsdirektion ermittelt im Sinne von Artikel 80d bis 80f die Gemeinden, denen ein Bonus zusteht oder ein Malus in
-Rechnung gestellt wird und verrechnet den Betrag mit dem Lastenanteil gemäss Absatz 3. *
-3
-
-Der Saldo aus den Bonus- und Maluszahlungen wird in die Lastenausgleichsabrechnung des Folgejahrs mit einbezogen. *
 4
 
 Ist der Lastenanteil einer Gemeinde kleiner als ihr lastenausgleichsberechtigter Aufwand, wird ihr der Differenzbetrag von der Gesundheits-, Sozial- und Integrationsdirektion vergütet. Ist der Lastenanteil einer Gemeinde grösser als ihr
@@ -2175,18 +1764,16 @@ Der Regierungsrat erlässt die für den Vollzug erforderlichen Ausführungsbesti
 
 Er kann seine Regelungsbefugnisse ganz oder teilweise der Gesundheits-,
 Sozial- und Integrationsdirektion übertragen. *
-Art. 85
-Strafbestimmung
-1
-Wer Leistungen oder Beiträge des Kantons oder der Gemeinden durch unrichtige oder unvollständige Angaben oder durch Verschweigung von Tatsachen erwirkt, wird mit Busse bestraft. Fahrlässiges Handeln ist nicht strafbar. *
-
+Art. 85 *
 1)
 2)
 
+…
+
 Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
 Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
 
-43
+35
 
 860.1
 
@@ -2234,7 +1821,7 @@ den Bestimmungen dieses Gesetzes bereitzustellen haben.
 
 860.1
 
-44
+36
 
 Art. 88
 Änderung von Erlassen
@@ -2301,7 +1888,7 @@ Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessord
 zur Jugendstrafprozessordnung; BSG 271.1
 BSG 551.1
 
-45
+37
 
 860.1
 
@@ -2320,7 +1907,7 @@ Der Vizestaatsschreiber: Krähenbühl
 
 860.1
 
-46
+38
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2543,7 +2130,7 @@ BAG-Fundstelle
 11-104
 11-104
 
-47
+39
 Beschluss
 24.01.2011
 24.01.2011
@@ -2828,7 +2415,7 @@ Beschluss
 13.06.2013
 13.06.2013
 
-48
+40
 Inkrafttreten
 01.01.2012
 01.01.2012
@@ -3017,7 +2604,7 @@ BAG-Fundstelle
 13-89
 13-89
 
-49
+41
 Beschluss
 13.06.2013
 13.06.2013
@@ -3300,8 +2887,9 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+09.03.2021
 
-50
+42
 Inkrafttreten
 01.03.2021
 01.03.2021
@@ -3347,6 +2935,7 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 
 Element
 Art. 66e Abs. 1
@@ -3393,8 +2982,10 @@ Art. 82 Abs. 2
 Art. 82 Abs. 4
 Art. 82 Abs. 5
 Art. 84 Abs. 2
+Art. 3 Abs. 1, b
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -3485,28 +3076,875 @@ BAG-Fundstelle
 21-001
 21-001
 21-001
+21-121
 
-51
+43
+Beschluss
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+
+860.1
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Element
+Art. 4 Abs. 2
+Art. 8
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, d
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 17 Abs. 5
+Art. 17a
+Art. 18 Abs. 3, b
+Art. 19 Abs. 1, a
+Art. 19b Abs. 3
+Art. 21
+Art. 31a
+Art. 32 Abs. 1, d
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1a
+Art. 34 Abs. 1b
+Art. 34 Abs. 1c
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 34a
+Art. 40a
+Art. 42 Abs. 1, b
+Art. 43
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 46
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 2a
+Art. 46 Abs. 2b
+Art. 46a
+Art. 46a Abs. 1
+Art. 46a Abs. 1, a
+Art. 46a Abs. 1, b
+Art. 46a Abs. 1, c
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+
+860.1
+Beschluss
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+
+44
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Element
+Art. 46a1
+Art. 46c Abs. 1
+Art. 46c Abs. 2
+Art. 50g Abs. 4
+Art. 54
+Art. 54a
+Art. 54b
+Titel 3.9
+Art. 57a
+Art. 57b
+Art. 57c
+Art. 57d
+Art. 57e
+Titel 3.10
+Art. 57f
+Titel 3.11
+Art. 57g
+Art. 57h
+Art. 57i
+Art. 57k
+Titel 3a
+Art. 57l
+Titel 4
+Art. 58
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 59
+Art. 60
+Art. 60a
+Art. 61
+Art. 62
+Art. 63
+Art. 64
+Titel 4.2
+Art. 65
+Art. 66
+Art. 66a
+Art. 66b
+Art. 66c
+Art. 66d
+Art. 66e
+Art. 66f
+Art. 66g
+Art. 67
+Art. 67 Abs. 1
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+
+BAG-Fundstelle
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+
+45
+Beschluss
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+
+860.1
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Element
+Art. 67 Abs. 2
+Art. 67 Abs. 2, b
+Art. 67 Abs. 2, c
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 71a
+Art. 72
+Art. 73
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 74a Abs. 2
+Art. 74b
+Art. 74b Abs. 1
+Art. 74c
+Art. 75
+Art. 75a
+Art. 77
+Titel 4.4a
+Art. 77a
+Titel 4a
+Titel 4a.1
+Art. 77b
+Titel 4a.2
+Art. 77c
+Art. 77d
+Art. 77e
+Art. 77f
+Art. 77g
+Art. 77h
+Art. 77i
+Art. 77k
+Titel 4a.3
+Art. 77l
+Art. 77m
+Art. 77n
+Art. 79 Abs. 1
+Art. 79 Abs. 1, a
+Art. 79 Abs. 1, b
+Art. 79 Abs. 1, e
+Art. 79 Abs. 1, f
+Art. 79 Abs. 1, g
+Art. 80 Abs. 1
+Art. 80 Abs. 1, b
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+
+860.1
+Beschluss
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+
+46
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Element
+Art. 80 Abs. 1, d
+Art. 80 Abs. 1, d1
+Art. 80 Abs. 1, e
+Art. 80 Abs. 1, h
+Art. 80 Abs. 1, i
+Art. 80 Abs. 1, k
+Art. 80a Abs. 1
+Art. 80a Abs. 1, b
+Art. 80d
+Art. 80e
+Art. 80f
+Art. 80g Abs. 4
+Art. 80g Abs. 4a
+Art. 80g Abs. 5
+Art. 80g Abs. 5, c
+Art. 80g Abs. 5, d
+Art. 80g Abs. 5, e
+Art. 80g Abs. 6
+Art. 82 Abs. 1
+Art. 82 Abs. 2
+Art. 82 Abs. 3
+Art. 85
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+
+47
 
 860.1
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, b
+Art. 4 Abs. 2
 Art. 6 Abs. 2
 Art. 8
+Art. 8
 Art. 8 Abs. 4
+Art. 8a
 Art. 8a
 Art. 8a Abs. 2, d
 Art. 8a Abs. 2, e
 Art. 8b
+Art. 8b
 Art. 8c
+Art. 8c
+Art. 9 Abs. 2
+Art. 9 Abs. 3
 Art. 13 Abs. 1, c
 Art. 13 Abs. 1, d
 Art. 14
 Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, d
 Art. 14 Abs. 1, f
 Art. 15 Abs. 2
+Art. 15 Abs. 2
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 16 Abs. 2
@@ -3514,9 +3952,192 @@ Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 17
 Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 17a
 Art. 18 Abs. 2
 Art. 18 Abs. 3
+Art. 18 Abs. 3, b
+Art. 19 Abs. 1, a
 Art. 19 Abs. 2
+
+Beschluss
+11.06.2001
+09.03.2021
+09.03.2021
+24.01.2011
+24.01.2011
+09.03.2021
+11.06.2009
+24.01.2011
+09.03.2021
+01.02.2012
+01.02.2012
+24.01.2011
+09.03.2021
+24.01.2011
+09.03.2021
+09.03.2021
+09.03.2021
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+09.03.2021
+09.03.2021
+09.03.2021
+24.01.2011
+16.12.2020
+09.03.2021
+24.01.2011
+16.12.2020
+09.03.2021
+24.01.2011
+24.01.2011
+24.01.2011
+24.01.2011
+16.12.2020
+09.03.2021
+09.03.2021
+01.02.2011
+01.02.2011
+09.03.2021
+09.03.2021
+01.02.2012
+
+Inkrafttreten
+01.01.2002
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2011
+01.01.2012
+01.01.2022
+01.01.2013
+01.01.2013
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2012
+01.03.2021
+01.01.2022
+01.01.2012
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+01-84
+21-121
+21-121
+11-104
+11-104
+21-121
+09-148
+11-104
+21-121
+12-47
+12-47
+11-104
+21-121
+11-104
+21-121
+21-121
+21-121
+21-001
+21-001
+21-001
+21-001
+21-121
+21-121
+21-121
+11-104
+21-001
+21-121
+11-104
+21-001
+21-121
+11-104
+11-104
+11-104
+11-104
+21-001
+21-121
+21-121
+11-105
+11-105
+21-121
+21-121
+12-47
+
+860.1
+Element
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 19a
@@ -3524,43 +4145,47 @@ Art. 19a Abs. 1
 Art. 19a Abs. 3
 Art. 19b
 Art. 19b Abs. 3
+Art. 19b Abs. 3
 Art. 20
+Art. 21
 Art. 21 Abs. 1
 Art. 30 Abs. 2
+Art. 31a
+Art. 32 Abs. 1, d
 Art. 32 Abs. 3
 Art. 33
 Art. 34
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 1a
+Art. 34 Abs. 1b
+Art. 34 Abs. 1c
+Art. 34 Abs. 2
+Art. 34 Abs. 3
 Art. 34 Abs. 4
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 34a
 Art. 40
+Art. 40a
 Art. 41
 Art. 42 Abs. 1
+Art. 42 Abs. 1, b
+Art. 43
+Art. 43
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 44
+Art. 44a
+Art. 44b
+Art. 45
+Art. 46
+Art. 46
+Art. 46 Abs. 1
+Art. 46 Abs. 2
 
+48
 Beschluss
-11.06.2001
-24.01.2011
-24.01.2011
-11.06.2009
-24.01.2011
-01.02.2012
-01.02.2012
-24.01.2011
-24.01.2011
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-24.01.2011
-16.12.2020
-24.01.2011
-16.12.2020
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-16.12.2020
-01.02.2011
-01.02.2011
-01.02.2012
 16.12.2020
 16.12.2020
 01.02.2011
@@ -3568,43 +4193,46 @@ Beschluss
 16.12.2020
 24.01.2011
 19.11.2015
+09.03.2021
 24.01.2011
+09.03.2021
 16.12.2020
 24.01.2011
+09.03.2021
+09.03.2021
 08.09.2005
 02.09.2014
 24.01.2011
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
 16.06.2011
+09.03.2021
+09.03.2021
+09.03.2021
 24.01.2011
+09.03.2021
 08.09.2005
 24.01.2011
+09.03.2021
+24.01.2011
+09.03.2021
+09.03.2021
+09.03.2021
+24.01.2011
+01.02.2011
+24.01.2011
+24.01.2011
+20.01.2009
+09.03.2021
+09.03.2021
+09.03.2021
 
 Inkrafttreten
-01.01.2002
-01.01.2012
-01.01.2012
-01.01.2011
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2012
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2012
-01.01.2012
-01.01.2013
 01.03.2021
 01.03.2021
 01.01.2012
@@ -3612,87 +4240,93 @@ Inkrafttreten
 01.03.2021
 01.01.2012
 01.01.2017
+01.01.2022
 01.01.2012
+01.01.2022
 01.03.2021
 01.01.2012
+01.01.2022
+01.01.2022
 01.01.2007
 01.01.2016
 01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2012
+01.01.2022
 01.01.2007
 01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2010
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
-Erstfassung
-geändert
 geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 Titel geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
-01-84
-11-104
-11-104
-09-148
-11-104
-12-47
-12-47
-11-104
-11-104
-21-001
-21-001
-21-001
-21-001
-11-104
-21-001
-11-104
-21-001
-11-104
-11-104
-11-104
-11-104
-21-001
-11-105
-11-105
-12-47
 21-001
 21-001
 11-105
@@ -3700,39 +4334,71 @@ BAG-Fundstelle
 21-001
 11-104
 16-068
+21-121
 11-104
+21-121
 21-001
 11-104
+21-121
+21-121
 06-39
 15-16
 11-104
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
 11-116
+21-121
+21-121
+21-121
 11-104
+21-121
 06-39
 11-104
+21-121
+11-104
+21-121
+21-121
+21-121
+11-104
+11-105
+11-104
+11-104
+09-78
+21-121
+21-121
+21-121
 
-860.1
+49
 Element
-Art. 43
-Art. 44
-Art. 44a
-Art. 44b
-Art. 45
-Art. 46
+Art. 46 Abs. 2a
+Art. 46 Abs. 2b
 Art. 46 Abs. 3
 Art. 46 Abs. 4
 Art. 46a
+Art. 46a
+Art. 46a Abs. 1
 Art. 46a Abs. 1, a
+Art. 46a Abs. 1, a
+Art. 46a Abs. 1, b
+Art. 46a Abs. 1, c
 Art. 46a Abs. 2
 Art. 46a Abs. 2
 Art. 46a Abs. 2a
 Art. 46a Abs. 3
 Art. 46a Abs. 4
+Art. 46a1
 Art. 46b
 Art. 46b
 Art. 46c
 Art. 46c Abs. 1
 Art. 46c Abs. 1
+Art. 46c Abs. 1
+Art. 46c Abs. 2
 Art. 48 Abs. 1
 Art. 50 Abs. 2
 Art. 50 Abs. 3
@@ -3746,725 +4412,1410 @@ Art. 50e
 Art. 50f
 Art. 50g
 Art. 50g Abs. 4
+Art. 50g Abs. 4
 Art. 52
 Art. 52 Abs. 1
 Art. 52 Abs. 1
 Art. 52 Abs. 2
 Art. 52 Abs. 3
+Art. 54
+Art. 54a
+
+860.1
+Beschluss
+09.03.2021
+09.03.2021
+28.03.2006
+24.01.2011
+20.01.2009
+09.03.2021
+09.03.2021
+24.01.2011
+09.03.2021
+09.03.2021
+09.03.2021
+24.01.2011
+03.12.2019
+03.12.2019
+24.01.2011
+24.01.2011
+09.03.2021
+24.01.2011
+03.12.2019
+24.01.2011
+03.12.2019
+16.12.2020
+09.03.2021
+09.03.2021
+16.12.2020
+01.02.2012
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+16.12.2020
+09.03.2021
+24.01.2011
+24.01.2011
+16.12.2020
+01.02.2012
+24.01.2011
+09.03.2021
+09.03.2021
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2010
+01.01.2012
+01.01.2010
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2012
+01.07.2020
+01.07.2020
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2012
+01.07.2020
+01.01.2012
+01.07.2020
+01.03.2021
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2013
+01.01.2012
+01.01.2022
+01.01.2022
+
+Änderung
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+
+BAG-Fundstelle
+21-121
+21-121
+08-134
+11-104
+09-78
+21-121
+21-121
+11-104
+21-121
+21-121
+21-121
+11-104
+20-053
+20-053
+11-104
+11-104
+21-121
+11-104
+20-053
+11-104
+20-053
+21-001
+21-121
+21-121
+21-001
+12-47
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+21-001
+21-121
+11-104
+11-104
+21-001
+12-47
+11-104
+21-121
+21-121
+
+860.1
+Element
+Art. 54b
 Titel 3.8
 Art. 55
 Art. 56
 Art. 57
 Art. 57
+Titel 3.9
+Art. 57a
+Art. 57b
+Art. 57c
+Art. 57d
+Art. 57e
+Titel 3.10
+Art. 57f
+Titel 3.11
+Art. 57g
+Art. 57h
+Art. 57i
+Art. 57k
+Titel 3a
+Art. 57l
+Titel 4
+Art. 58
+Art. 58 Abs. 1
 Art. 58 Abs. 1
 Art. 58 Abs. 2
-
-52
-Beschluss
-24.01.2011
-24.01.2011
-01.02.2011
-24.01.2011
-24.01.2011
-20.01.2009
-28.03.2006
-24.01.2011
-20.01.2009
-24.01.2011
-24.01.2011
-03.12.2019
-03.12.2019
-24.01.2011
-24.01.2011
-24.01.2011
-03.12.2019
-24.01.2011
-03.12.2019
-16.12.2020
-16.12.2020
-01.02.2012
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-16.12.2020
-24.01.2011
-24.01.2011
-16.12.2020
-01.02.2012
-24.01.2011
-20.01.2009
-20.01.2009
-20.01.2009
-26.06.2003
-20.01.2009
-01.02.2011
-01.02.2011
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
-01.01.2010
-01.01.2012
-01.01.2010
-01.01.2012
-01.01.2012
-01.07.2020
-01.07.2020
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2020
-01.01.2012
-01.07.2020
-01.03.2021
-01.03.2021
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2013
-01.01.2012
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2004
-01.01.2010
-01.01.2012
-01.01.2012
-
-Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-aufgehoben
-geändert
-geändert
-
-BAG-Fundstelle
-11-104
-11-104
-11-105
-11-104
-11-104
-09-78
-08-134
-11-104
-09-78
-11-104
-11-104
-20-053
-20-053
-11-104
-11-104
-11-104
-20-053
-11-104
-20-053
-21-001
-21-001
-12-47
-11-105
-11-105
-11-105
-11-105
-11-105
-11-105
-11-105
-11-105
-11-105
-11-105
-21-001
-11-104
-11-104
-21-001
-12-47
-11-104
-09-78
-09-78
-09-78
-03-111
-09-78
-11-105
-11-105
-
-53
-Element
+Art. 58 Abs. 2
 Art. 58 Abs. 3
+Art. 59
 Art. 59 Abs. 1
+Art. 60
 Art. 60
 Art. 60 Abs. 1
 Art. 60 Abs. 2, a
 Art. 60 Abs. 2, b
 Art. 60a
+Art. 60a
+Art. 61
 Art. 61 Abs. 1
+Art. 62
+Art. 63
 Art. 63 Abs. 1
 Art. 63 Abs. 2
 Art. 63 Abs. 3
 Art. 63 Abs. 3
+
+50
+Beschluss
+09.03.2021
+20.01.2009
+20.01.2009
+20.01.2009
+26.06.2003
+20.01.2009
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+01.02.2011
+09.03.2021
+01.02.2011
+09.03.2021
+01.02.2011
+09.03.2021
+16.12.2020
+01.02.2011
+09.03.2021
+16.12.2020
+16.12.2020
+16.12.2020
+01.02.2011
+09.03.2021
+09.03.2021
+16.12.2020
+09.03.2021
+09.03.2021
+09.09.2015
+09.09.2015
+13.06.2013
+09.09.2015
+
+Inkrafttreten
+01.01.2022
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2004
+01.01.2010
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.01.2022
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+
+Änderung
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+21-121
+09-78
+09-78
+09-78
+03-111
+09-78
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+21-121
+11-105
+21-121
+11-105
+21-121
+11-105
+21-121
+21-001
+11-105
+21-121
+21-001
+21-001
+21-001
+11-105
+21-121
+21-121
+21-001
+21-121
+21-121
+16-079
+16-079
+13-89
+16-079
+
+51
+Element
 Art. 63 Abs. 4
+Art. 64
 Art. 64 Abs. 1
 Art. 64 Abs. 2
 Titel 4.2
+Titel 4.2
+Art. 65
 Art. 65
 Art. 65 Abs. 2
 Art. 65 Abs. 3
+Art. 66
 Art. 66
 Art. 66 Abs. 1
 Art. 66 Abs. 2
 Art. 66 Abs. 2
 Art. 66a
+Art. 66a
 Art. 66a Abs. 1
 Art. 66b
+Art. 66b
+Art. 66c
 Art. 66c
 Art. 66c Abs. 1
 Art. 66d
+Art. 66d
 Art. 66d Abs. 1
+Art. 66e
 Art. 66e
 Art. 66e Abs. 1
 Art. 66e Abs. 2
 Art. 66e Abs. 3
 Art. 66f
+Art. 66f
 Art. 66f Abs. 1
+Art. 66g
 Art. 66g
 Art. 66g Abs. 1
 Art. 66g Abs. 2
 Art. 67
+Art. 67
 Art. 67 Abs. 1
-Art. 67 Abs. 3
-Art. 68
-Art. 68 Abs. 1
-Art. 68 Abs. 3
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 67 Abs. 2, b
+Art. 67 Abs. 2, c
 
 860.1
 Beschluss
-01.02.2011
-16.12.2020
-01.02.2011
-16.12.2020
-16.12.2020
-16.12.2020
-01.02.2011
-16.12.2020
 09.09.2015
-09.09.2015
-13.06.2013
-09.09.2015
-09.09.2015
+09.03.2021
 01.02.2011
 01.02.2011
 24.01.2011
+09.03.2021
 24.01.2011
+09.03.2021
 16.12.2020
 16.12.2020
 24.01.2011
-16.12.2020
-24.01.2011
-16.12.2020
-24.01.2011
-16.12.2020
-24.01.2011
-24.01.2011
+09.03.2021
 16.12.2020
 24.01.2011
 16.12.2020
 24.01.2011
+09.03.2021
+16.12.2020
+24.01.2011
+09.03.2021
+24.01.2011
+09.03.2021
+16.12.2020
+24.01.2011
+09.03.2021
+16.12.2020
+24.01.2011
+09.03.2021
 16.12.2020
 16.12.2020
 16.12.2020
 24.01.2011
+09.03.2021
 16.12.2020
 24.01.2011
+09.03.2021
 16.12.2020
 16.12.2020
 01.02.2011
+09.03.2021
 16.12.2020
-01.02.2011
-01.02.2011
-16.12.2020
-01.02.2011
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
 
 Inkrafttreten
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2012
-01.03.2021
 01.01.2017
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2017
+01.01.2022
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2022
 01.01.2012
+01.01.2022
 01.03.2021
 01.03.2021
 01.01.2012
+01.01.2022
 01.03.2021
 01.08.2013
 01.03.2021
 01.01.2012
+01.01.2022
 01.03.2021
 01.01.2012
+01.01.2022
 01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.03.2021
+01.01.2022
 01.03.2021
 01.01.2012
+01.01.2022
 01.03.2021
 01.01.2012
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2012
+01.01.2022
 01.03.2021
 01.03.2021
 01.01.2012
+01.01.2022
 01.03.2021
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
+aufgehoben
 geändert
 geändert
 geändert
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
-11-105
-21-001
-11-105
-21-001
-21-001
-21-001
-11-105
-21-001
 16-079
-16-079
-13-89
-16-079
-16-079
+21-121
 11-105
 11-105
 11-104
+21-121
 11-104
+21-121
 21-001
 21-001
 11-104
-21-001
-11-104
-21-001
-11-104
-21-001
-11-104
-11-104
+21-121
 21-001
 11-104
 21-001
 11-104
+21-121
+21-001
+11-104
+21-121
+11-104
+21-121
+21-001
+11-104
+21-121
+21-001
+11-104
+21-121
 21-001
 21-001
 21-001
 11-104
+21-121
 21-001
 11-104
+21-121
 21-001
 21-001
 11-105
+21-121
 21-001
-11-105
-11-105
-21-001
-11-105
+21-121
+21-121
+21-121
+21-121
 
 860.1
 Element
+Art. 67 Abs. 3
+Art. 68
+Art. 68
+Art. 68 Abs. 1
+Art. 68 Abs. 3
+Art. 69
 Art. 69 Abs. 1
 Art. 69 Abs. 1
+Art. 70
 Art. 70 Abs. 2
+Art. 71
 Art. 71
 Art. 71 Abs. 1
 Art. 71 Abs. 1, e
 Art. 71a
+Art. 71a
+Art. 72
 Art. 72
 Art. 72 Abs. 1
+Art. 73
 Art. 73 Abs. 1
 Titel 4.4
 Art. 74
 Art. 74 Abs. 1
+Art. 74 Abs. 1
+Art. 74 Abs. 2
 Art. 74 Abs. 3
 Art. 74 Abs. 3
 Art. 74 Abs. 4
 Art. 74 Abs. 4
 Art. 74a
 Art. 74a Abs. 2
+Art. 74a Abs. 2
+Art. 74b
 Art. 74b
 Art. 74b Abs. 1
+Art. 74b Abs. 1
+Art. 74c
 Art. 74c
 Art. 74c Abs. 1
+Art. 75
 Art. 75 Abs. 1
 Art. 75a
+Art. 75a
 Art. 75a Abs. 1
-Art. 76 Abs. 1
-Art. 76 Abs. 3
-Titel 4.4a
-Art. 77a
-Titel 4a
-Titel 4a.1
-Art. 77b
-Art. 77b Abs. 1
-Titel 4a.2
-Art. 77c
-Art. 77d
-Art. 77e
-Art. 77e Abs. 1
-Art. 77f
-Art. 77f Abs. 1
-Art. 77f Abs. 2
-Art. 77f Abs. 3
-Art. 77g
-Art. 77h
 
-54
+52
 Beschluss
 01.02.2011
+01.02.2011
+09.03.2021
 16.12.2020
+01.02.2011
+09.03.2021
+01.02.2011
+16.12.2020
+09.03.2021
 10.06.2020
 01.02.2011
+09.03.2021
 16.12.2020
 07.06.2012
 01.02.2011
+09.03.2021
 01.02.2011
+09.03.2021
 16.12.2020
+09.03.2021
 16.12.2020
 01.02.2011
 01.02.2011
 01.02.2011
+09.03.2021
+09.03.2021
 05.06.2005
 01.02.2011
 05.06.2005
 01.02.2011
 01.02.2011
 16.12.2020
+09.03.2021
 01.02.2011
+09.03.2021
 16.12.2020
+09.03.2021
 01.02.2011
+09.03.2021
 16.12.2020
+09.03.2021
 01.02.2011
 01.02.2011
+09.03.2021
 16.12.2020
-16.12.2020
-16.12.2020
-24.01.2011
-24.01.2011
-13.06.2013
-13.06.2013
-13.06.2013
-16.12.2020
-13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
-16.12.2020
-13.06.2013
-16.12.2020
-16.12.2020
-16.12.2020
-13.06.2013
-13.06.2013
 
 Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2022
 01.03.2021
+01.01.2012
+01.01.2022
+01.01.2012
+01.03.2021
+01.01.2022
 01.01.2021
 01.01.2012
+01.01.2022
 01.03.2021
 01.04.2013
 01.01.2012
+01.01.2022
 01.01.2012
+01.01.2022
 01.03.2021
+01.01.2022
 01.03.2021
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2022
+01.01.2022
 01.01.2006
 01.01.2012
 01.01.2006
 01.01.2012
 01.01.2012
 01.03.2021
+01.01.2022
 01.01.2012
+01.01.2022
 01.03.2021
+01.01.2022
 01.01.2012
+01.01.2022
 01.03.2021
+01.01.2022
 01.01.2012
 01.01.2012
+01.01.2022
 01.03.2021
-01.03.2021
-01.03.2021
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2014
-01.03.2021
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.03.2021
-01.01.2014
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2014
-01.01.2014
 
 Änderung
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
+aufgehoben
 geändert
+aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
 eingefügt
 geändert
-eingefügt
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
+Titel geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
+geändert
+aufgehoben
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 11-105
+11-105
+21-121
 21-001
+11-105
+21-121
+11-105
+21-001
+21-121
 20-115
 11-105
+21-121
 21-001
 13-1
 11-105
+21-121
 11-105
+21-121
 21-001
+21-121
 21-001
 11-105
 11-105
 11-105
+21-121
+21-121
 05-106
 11-105
 05-106
 11-105
 11-105
 21-001
+21-121
 11-105
+21-121
 21-001
+21-121
 11-105
+21-121
 21-001
+21-121
 11-105
 11-105
+21-121
 21-001
-21-001
-21-001
-11-104
-11-104
-13-89
-13-89
-13-89
-21-001
-13-89
-13-89
-13-89
-13-89
-21-001
-13-89
-21-001
-21-001
-21-001
-13-89
-13-89
 
-55
+53
 Element
+Art. 76 Abs. 1
+Art. 76 Abs. 3
+Art. 77
+Titel 4.4a
+Titel 4.4a
+Art. 77a
+Art. 77a
+Titel 4a
+Titel 4a
+Titel 4a.1
+Titel 4a.1
+Art. 77b
+Art. 77b
+Art. 77b Abs. 1
+Titel 4a.2
+Titel 4a.2
+Art. 77c
+Art. 77c
+Art. 77d
+Art. 77d
+Art. 77e
+Art. 77e
+Art. 77e Abs. 1
+Art. 77f
+Art. 77f
+Art. 77f Abs. 1
+Art. 77f Abs. 2
+Art. 77f Abs. 3
+Art. 77g
+Art. 77g
+Art. 77h
+Art. 77h
 Art. 77h Abs. 1
+Art. 77i
 Art. 77i
 Art. 77i Abs. 1
 Art. 77k
+Art. 77k
 Art. 77k Abs. 1
 Titel 4a.3
+Titel 4a.3
+Art. 77l
 Art. 77l
 Art. 77l Abs. 1
 Art. 77l Abs. 2
+
+860.1
+Beschluss
+16.12.2020
+16.12.2020
+09.03.2021
+24.01.2011
+09.03.2021
+24.01.2011
+09.03.2021
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+16.12.2020
+16.12.2020
+16.12.2020
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+16.12.2020
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+16.12.2020
+16.12.2020
+
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.03.2021
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.03.2021
+01.03.2021
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+21-001
+21-001
+21-121
+11-104
+21-121
+11-104
+21-121
+13-89
+21-121
+13-89
+21-121
+13-89
+21-121
+21-001
+13-89
+21-121
+13-89
+21-121
+13-89
+21-121
+13-89
+21-121
+21-001
+13-89
+21-121
+21-001
+21-001
+21-001
+13-89
+21-121
+13-89
+21-121
+21-001
+13-89
+21-121
+21-001
+13-89
+21-121
+21-001
+13-89
+21-121
+13-89
+21-121
+21-001
+21-001
+
+860.1
+Element
+Art. 77m
 Art. 77m
 Art. 77n
+Art. 77n
+Art. 79 Abs. 1
 Art. 79 Abs. 1, a
+Art. 79 Abs. 1, a
+Art. 79 Abs. 1, b
 Art. 79 Abs. 1, d
+Art. 79 Abs. 1, e
+Art. 79 Abs. 1, f
+Art. 79 Abs. 1, g
 Art. 80
+Art. 80 Abs. 1
+Art. 80 Abs. 1, b
+Art. 80 Abs. 1, d
 Art. 80 Abs. 1, d
 Art. 80 Abs. 1, d1
+Art. 80 Abs. 1, d1
+Art. 80 Abs. 1, e
+Art. 80 Abs. 1, h
+Art. 80 Abs. 1, i
+Art. 80 Abs. 1, k
 Art. 80a
+Art. 80a Abs. 1
+Art. 80a Abs. 1, b
 Art. 80b
 Art. 80b Abs. 1
 Art. 80c
 Art. 80c Abs. 1
 Art. 80c Abs. 2
 Art. 80d
+Art. 80d
 Art. 80d Abs. 1
 Art. 80e
+Art. 80e
 Art. 80e Abs. 3
+Art. 80f
 Art. 80f
 Art. 80f Abs. 4
 Art. 80g
 Art. 80g Abs. 1
 Art. 80g Abs. 4
+Art. 80g Abs. 4
+Art. 80g Abs. 4a
+
+54
+Beschluss
+13.06.2013
+09.03.2021
+13.06.2013
+09.03.2021
+09.03.2021
+01.02.2011
+09.03.2021
+09.03.2021
+01.02.2011
+09.03.2021
+09.03.2021
+09.03.2021
+01.02.2011
+09.03.2021
+09.03.2021
+16.12.2020
+09.03.2021
+03.12.2019
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+01.02.2011
+09.03.2021
+09.03.2021
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+16.12.2020
+01.02.2011
+09.03.2021
+16.12.2020
+01.02.2011
+09.03.2021
+16.12.2020
+01.02.2011
+09.03.2021
+16.12.2020
+24.01.2011
+16.12.2020
+16.12.2020
+09.03.2021
+09.03.2021
+
+Inkrafttreten
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.03.2021
+01.01.2022
+01.07.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2012
+01.01.2022
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.01.2022
+01.01.2022
+
+Änderung
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+13-89
+21-121
+13-89
+21-121
+21-121
+11-105
+21-121
+21-121
+11-105
+21-121
+21-121
+21-121
+11-105
+21-121
+21-121
+21-001
+21-121
+20-053
+21-121
+21-121
+21-121
+21-121
+21-121
+11-105
+21-121
+21-121
+11-105
+21-001
+11-105
+21-001
+21-001
+11-105
+21-121
+21-001
+11-105
+21-121
+21-001
+11-105
+21-121
+21-001
+11-104
+21-001
+21-001
+21-121
+21-121
+
+55
+Element
 Art. 80g Abs. 5
+Art. 80g Abs. 5
+Art. 80g Abs. 5, c
+Art. 80g Abs. 5, d
+Art. 80g Abs. 5, e
+Art. 80g Abs. 6
 Art. 80g Abs. 6
 Art. 80g Abs. 7
 Art. 81 Abs. 1
+Art. 82 Abs. 1
 Art. 82 Abs. 2
 Art. 82 Abs. 2
+Art. 82 Abs. 2
+Art. 82 Abs. 3
 Art. 82 Abs. 3
 Art. 82 Abs. 4
 Art. 82 Abs. 5
 Art. 84 Abs. 2
+Art. 85
 Art. 85 Abs. 1
 Titel T1
 Art. T1-1
@@ -4472,184 +5823,96 @@ Art. T1-1
 860.1
 Beschluss
 16.12.2020
-13.06.2013
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
 16.12.2020
-13.06.2013
-16.12.2020
-13.06.2013
-13.06.2013
-16.12.2020
-16.12.2020
-13.06.2013
-13.06.2013
-01.02.2011
-01.02.2011
-01.02.2011
-16.12.2020
-03.12.2019
-01.02.2011
-01.02.2011
-16.12.2020
-01.02.2011
-16.12.2020
-16.12.2020
-01.02.2011
-16.12.2020
-01.02.2011
-16.12.2020
-01.02.2011
-16.12.2020
-24.01.2011
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
+09.03.2021
 02.09.2014
 16.12.2020
+09.03.2021
 01.02.2011
 16.12.2020
+09.03.2021
 01.02.2011
+09.03.2021
 16.12.2020
 16.12.2020
 16.12.2020
+09.03.2021
 14.12.2004
 01.02.2011
 01.02.2011
 
 Inkrafttreten
 01.03.2021
-01.01.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.03.2021
-01.01.2014
-01.03.2021
-01.01.2014
-01.01.2014
-01.03.2021
-01.03.2021
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.03.2021
-01.07.2020
-01.01.2012
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.03.2021
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.01.2012
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
+01.01.2022
 01.01.2016
 01.03.2021
+01.01.2022
 01.01.2012
 01.03.2021
+01.01.2022
 01.01.2012
+01.01.2022
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 01.01.2007
 01.01.2012
 01.01.2012
 
 Änderung
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
+aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
 geändert
-eingefügt
+aufgehoben
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
 21-001
-13-89
+21-121
+21-121
+21-121
+21-121
 21-001
-13-89
-21-001
-13-89
-13-89
-21-001
-21-001
-13-89
-13-89
-11-105
-11-105
-11-105
-21-001
-20-053
-11-105
-11-105
-21-001
-11-105
-21-001
-21-001
-11-105
-21-001
-11-105
-21-001
-11-105
-21-001
-11-104
-21-001
-21-001
-21-001
-21-001
+21-121
 15-16
 21-001
+21-121
 11-105
 21-001
+21-121
 11-105
+21-121
 21-001
 21-001
 21-001
+21-121
 06-129
 11-105
 11-105
