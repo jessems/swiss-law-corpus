@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "123.22"
 title: "Einführungsverordnung zum eidgenössischen Ausweisgesetz"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200881/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 portant introduction de la loi fédérale sur les documents d'identité (OiLDI)
-du 23.12.2009 (état au 01.04.2021)
+du 23.12.2009 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4, alinéa 1, 5, alinéa 1 et 12, alinéa 3 de la loi fédérale du 22 juin
@@ -28,8 +28,9 @@ arrête:
 Art. 1
 Compétence
 1
-Le Service des documents d’identité (SDI) de l’Office de la population (OPOP)
-remplit en tant qu’autorité d’établissement les tâches concernant les documents d’identité des ressortissants suisses domiciliés dans le canton de
+Le Service des documents d’identité (SDI) de l’Office de la population
+(OPOP) remplit en tant qu’autorité d’établissement les tâches concernant les
+documents d’identité des ressortissants suisses domiciliés dans le canton de
 Berne. *
 2
 
@@ -200,7 +201,7 @@ Art. 14
 2. En cas d’annonce de perte
 1
 S’agissant de l’établissement d’avis de perte de documents d’identité, les
-émoluments de la POCA sont régis par l’annexe V C, chiffre 5.1.2 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
+émoluments de la POCA sont régis par l’annexe 5C, chiffre 5.1.2 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
 (ordonnance sur les émoluments; OEmo)1). *
 2
 
@@ -209,7 +210,7 @@ chacune des deux entités. *
 Art. 15 *
 3. Autres cas
 1
-S’agissant de l’établissement d’une copie d’un document d’identité et de l’apposition d’un certificat de conformité sur une copie, les émoluments sont perçus conformément à l'annexe V A OEmo.
+S’agissant de l’établissement d’une copie d’un document d’identité et de l’apposition d’un certificat de conformité sur une copie, les émoluments sont perçus conformément à l’article 23 et à l’annexe 5A, chiffre 3.2.1 OEmo. *
 
 1)
 
@@ -348,6 +349,8 @@ Décision
 24.02.2021
 24.02.2021
 24.02.2021
+01.12.2021
+01.12.2021
 
 Entrée en vigueur
 01.03.2010
@@ -367,6 +370,8 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -391,8 +396,12 @@ Art. 14 al. 1
 Art. 14 al. 2
 Art. 16 al. 2
 Art. 18 al. 1
+Art. 14 al. 1
+Art. 15 al. 1
 
 première version
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -427,6 +436,8 @@ modifié
 21-020
 21-020
 21-020
+21-127
+21-127
 
 123.22
 
@@ -450,8 +461,10 @@ Art. 9 al. 1
 Art. 10 al. 1
 Art. 12 al. 1
 Art. 14 al. 1
+Art. 14 al. 1
 Art. 14 al. 2
 Art. 15
+Art. 15 al. 1
 Art. 16 al. 2
 Art. 18 al. 1
 
@@ -468,8 +481,10 @@ Art. 18 al. 1
 24.02.2021
 24.02.2021
 24.02.2021
+01.12.2021
 24.02.2021
 23.05.2012
+01.12.2021
 24.02.2021
 24.02.2021
 
@@ -487,8 +502,10 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
 01.04.2021
 01.08.2012
+01.01.2022
 01.04.2021
 01.04.2021
 
@@ -497,6 +514,8 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -527,7 +546,9 @@ modifié
 21-020
 21-020
 21-020
+21-127
 21-020
 12-45
+21-127
 21-020
 21-020
