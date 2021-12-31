@@ -3,209 +3,127 @@ jurisdiction: "BL"
 number: "686.13"
 title: "Verordnung über die landwirtschaftliche berufliche Grundbildung und die Vorlehre hauswirtschaftlicher Richtung"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/6731/de"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/686.13/versions/3276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1856"
-format: "pdf"
+format: "lexwork"
 ---
 
 686.13
 
-1
+Verordnung<br>über die landwirtschaftliche berufliche Grundbildung und die Vorlehre hauswirtschaftlicher Richtung
 
-Verordnung
-über die landwirtschaftliche berufliche Grundbildung und
-die Vorlehre hauswirtschaftlicher Richtung
-Vom 15. Juni 2010 (Stand 1. August 2010)
+Vom 15.06.2010 (Stand 01.01.2022)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 Absatz 1
-des Landwirtschaftsgesetzes vom 8. Januar 19981) und § 88 Buchstabe f des
-Bildungsgesetzes vom 6. Juni 20022), beschliesst:
-§ 1
-Geltungsbereich
-1
-Diese Verordnung regelt die Organisation
-a.
-der beruflichen Grundbildung und der strukturierten Weiterbildung des
-Berufsfeldes Landwirtschaft, mit Ausnahme des Berufes der Weintechnologin / des Weintechnologen.
-b.
-der Vorlehre hauswirtschaftlicher Richtung.
-§ 2
-Rechtliche Grundlagen
-1
-Soweit das Landwirtschaftsgesetz Basel-Landschaft vom 8. Januar 1998 3),
-die Dienstordnung vom 22. Dezember 20094) der Volkswirtschafts- und Gesundheitsdirektion und diese Verordnung nichts anderes bestimmen, gilt die
-Verordnung vom 17. März 20095) für die Berufsbildung.
-§ 3
-Zuständigkeit
-1
-Das Landwirtschaftliche Zentrum Ebenrain (LZE)
-a.
-führt den Unterricht der beruflichen Grundbildung Landwirtin/Landwirt und
-der Vorlehre hauswirtschaftlicher Richtung durch;
-b.
-kann Teile der beruflichen Grundbildung weiterer Berufe des Berufsfeldes
-Landwirtschaft durchführen, wenn sich genügend Lernende melden;
-c.
-übernimmt für das Berufsfeld Landwirtschaft, ohne Weintechnologie, die
-Aufgaben, die die Verordnung vom 17. März 2009 6) über die Berufsbildung dem Amt für Berufsbildung und Berufsberatung (AfBB) zuteilt.
-2
-Das AfBB bleibt zuständig für:
-a.
-die Organisation und Durchführung von Qualifikationsverfahren,
-1)
-2)
-3)
-4)
-5)
-6)
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-GS 33.73, SGS 510
-GS 34.837, SGS 640
-GS 33.73, SGS 510
-GS 36.1307, SGS 143.12
-GS 36.1022, SGS 681.11
-GS 36.1022, SGS 681.11
+gestützt auf § 46 Abs. 1 des Landwirtschaftsgesetzes vom 8. Januar 1998[^1] und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2],
 
-* Änderungstabellen am Schluss des Erlasses
+beschliesst:
 
-GS 37.0155
+###### § 1 Geltungsbereich
 
-686.13
+<sup>1</sup> Diese Verordnung regelt die Organisation:
 
-2
-b.
-c.
-d.
+- a. der beruflichen Grundbildung und der strukturierten Weiterbildung des Berufsfeldes Landwirtschaft, mit Ausnahme des Berufs der Weintechnologin / des Weintechnologen;
+- b. der Vorlehre hauswirtschaftlicher Richtung.
 
-die Aufträge für externe Evaluationen,
-die Vertretung im Schulrat,
-die Koordination der Berufsbildung und Berufsberatung sowie der Ausbildungsbeiträge.
-3
-Das LZE und das AfBB arbeiten beim Vollzug zusammen.
-4
-Das LZE erlässt die Hausordnung. Es spricht sich vorher mit dem Hochbauamt und weiteren Diensteinheiten, die auf dem Ebenrain untergebracht sind,
-ab.
-§ 4
-Schulrat
-1
-Zusammensetzung und Aufgaben des Schulrates richten sich nach der Berufsbildungsverordnung1).
-2
-Der Dienststellenleiter des LZE wird zu den Sitzungen eingeladen.
-3
-Der Schulrat unterbreitet der Volkswirtschafts- und Gesundheitsdirektion
-Wahlvorschläge für die Schulleitung sowie die Lehrerinnen und Lehrer.
-§ 5
-Schulleitung
-1
-Die Leiterin oder der Leiter der Abteilungen Landwirtschaftliche Ausbildung
-und Hauswirtschaft und Garten üben in ihrem Bereich die Funktion der Schulleitung aus.
-2
-Es gelten die Bestimmungen der Verordnung vom 13. Mai 2003 2) für die
-Schulleitung und die Schulsekretariate über:
-a.
-den Amtsauftrag,
-b.
-die Unterrichtsverpflichtung,
-c.
-das Pflichtenheft (ohne Sekretariat),
-d.
-die Unterrichtsbesuche.
-3
-Das LZE regelt die Vertretung in der Konferenz der Schulleitungen der berufsbildenden Schulen.
-§ 6
-Finanzen
-1
-Die Ausgaben und Einnahmen gemäss dieser Verordnung werden in die
-Rechnung des LZE aufgenommen.
-2
-Das Amt für Berufsbildung und Berufsberatung beantragt dem Bundesamt für
-Berufsbildung und Technologie die Auszahlung der Bundesbeiträge und überweist sie an das LZE.
-§ 7
+###### § 2 Rechtliche Grundlagen
 
-Schlussbestimmungen
+<sup>1</sup> Soweit das Landwirtschaftsgesetz Basel-Landschaft vom 8. Januar 1998[^3], die Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion vom 22. Dezember 2009[^4] und diese Verordnung nichts anderes bestimmen, gilt die Verordnung für die Berufsbildung vom 17. März 2009[^5].
 
-1) GS 36.1022, SGS 681.11
-2) GS 34.1027, SGS 647.12
+###### § 3 Zuständigkeit
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («Der Ebenrain»): \*
+
+- a. führt den Unterricht der beruflichen Grundbildung Landwirtin/Landwirt und der Vorlehre hauswirtschaftlicher Richtung durch;
+- b. kann Teile der beruflichen Grundbildung weiterer Berufe des Berufsfeldes Landwirtschaft durchführen, wenn sich genügend Lernende melden;
+- c. \* übernimmt für das Berufsfeld Landwirtschaft, ohne Weintechnologie, die Aufgaben, die die Verordnung für die Berufsbildung vom 17. März 2009[^6] der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) zuteilt.
+
+<sup>2</sup> Die Hauptabteilung Berufsbildung der Dienststelle BMH bleibt zuständig für: \*
+
+- a. die Organisation und Durchführung von Qualifikationsverfahren,
+- b. die Aufträge für externe Evaluationen,
+- c. die Vertretung im Schulrat,
+- d. die Koordination der Berufsbildung und Berufsberatung sowie der Ausbildungsbeiträge.
+
+<sup>3</sup> Der Ebenrain und die Hauptabteilung Berufsbildung der Dienststelle BMH arbeiten beim Vollzug zusammen. \*
+
+<sup>4</sup> Der Ebenrain erlässt die Hausordnung. Er spricht sich vorher mit dem Hochbauamt und weiteren Diensteinheiten, die auf dem Ebenrain untergebracht sind, ab. \*
+
+###### § 4 Schulrat
+
+<sup>1</sup> Zusammensetzung und Aufgaben des Schulrats richten sich nach der Berufsbildungsverordnung[^7].
+
+<sup>2</sup> Der Dienststellenleiter des Ebenrains wird zu den Sitzungen eingeladen. \*
+
+<sup>3</sup> Der Schulrat unterbreitet der Volkswirtschafts- und Gesundheitsdirektion Wahlvorschläge für die Schulleitung sowie die Lehrerinnen und Lehrer.
+
+###### § 5 Schulleitung
+
+<sup>1</sup> Die Leiterin oder der Leiter der Abteilungen Landwirtschaftliche Ausbildung und Hauswirtschaft und Garten üben in ihrem Bereich die Funktion der Schulleitung aus.
+
+<sup>2</sup> Es gelten die Bestimmungen der Verordnung vom 13. Mai 2003[^8] für die Schulleitung und die Schulsekretariate über:
+
+- a. den Amtsauftrag,
+- b. die Unterrichtsverpflichtung,
+- c. das Pflichtenheft (ohne Sekretariat),
+- d. die Unterrichtsbesuche.
+
+<sup>3</sup> Der Ebenrain regelt die Vertretung in der Konferenz der Schulleitungen der berufsbildenden Schulen. \*
+
+###### § 6 Finanzen
+
+<sup>1</sup> Die Ausgaben und Einnahmen gemäss dieser Verordnung werden in die Rechnung des Ebenrains aufgenommen. \*
+
+<sup>2</sup> Das Amt für Berufsbildung und Berufsberatung beantragt dem Bundesamt für Berufsbildung und Technologie die Auszahlung der Bundesbeiträge und überweist sie an den Ebenrain.
+
+###### § 7 Schlussbestimmungen
+
+<sup>1</sup> Die Verordnung vom 9. Juni 1998[^9] über die land- und hauswirtschaftliche Berufsbildung wird aufgehoben.
+
+<sup>2</sup> Für die Schülerinnen und Schüler, die die Grundbildung nach altem Recht begonnen haben, gilt das alte Recht bis zum Abschluss.
+
+<sup>3</sup> Die Mitglieder der bisherigen Berufsbildungs- und Aufsichtskommission bilden ohne weitere Wahl den Schulrat.
+
+<sup>4</sup> Diese Verordnung tritt am 1. August 2010 in Kraft.
 
 GS 37.0155
 
-3
+# Änderungstabelle - Nach Beschlussdatum
 
-686.13
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 15.06.2010 | 01.08.2010 | Erlass | Erstfassung | GS 37.0155 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 1, Bst. c. | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 3 Abs. 4 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 4 Abs. 2 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 5 Abs. 3 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 6 Abs. 1 | geändert | GS 2021.118 |
 
-Die Verordnung vom 9. Juni 19981) über die land- und hauswirtschaftliche Berufsbildung wird aufgehoben.
-2
-Für die Schülerinnen und Schüler, die die Grundbildung nach altem Recht begonnen haben, gilt das alte Recht bis zum Abschluss.
-3
-Die Mitglieder der bisherigen Berufsbildungs- und Aufsichtskommission bilden
-ohne weitere Wahl den Schulrat.
-4
-Diese Verordnung tritt am 1. August 2010 in Kraft.
-1
+# Änderungstabelle - Nach Paragraf
 
-1) GS 33.172, SGS 686.13
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 15.06.2010 | 01.08.2010 | Erstfassung | GS 37.0155 |
+| § 3 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 1, Bst. c. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 3 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 4 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 5 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 6 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0155
-
-686.13
-
-4
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-15.06.2010
-
-01.08.2010
-
-Erlass
-
-Erstfassung
-
-GS 37.0155
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0155
-
-686.13
-
-5
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-15.06.2010
-
-01.08.2010
-
-Erstfassung
-
-GS 37.0155
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0155
+[^1]: SGS 510
+[^2]: SGS 640
+[^3]: SGS 510
+[^4]: SGS 143.12
+[^5]: SGS 681.11
+[^6]: SGS 681.11
+[^7]: SGS 681.11
+[^8]: SGS 647.12
+[^9]: GS 33.172
