@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "600.11"
 title: "Verordnung über die Kulturförderung"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/17803/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/232766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4135"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Verordnung
 über die Kulturförderung (Kulturförderverordnung, KFV)
-Vom 20. Dezember 2016 (Stand 1. April 2018)
-
+Vom 20. Dezember 2016 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf die §§ 11 Absatz 5, 21 Absatz 3 und 22 Absatz 4 des Gesetzes
-vom 4. Juni 20151) über die Kulturförderung (Kulturförderungsgesetz, KFG BL),
+gestützt auf das Gesetz über die Kulturförderung (Kulturförderungsgesetz,
+KFG BL) vom 4. Juni 20151),
 beschliesst:
 
 1 Zeitgenössische Kultur- und Kunstförderung
@@ -33,23 +32,21 @@ Gremien und Stellen.
 § 2
 Zusammensetzung und Organisation
 1
-Der Kulturrat setzt sich aus Vertreterinnen und Vertretern mit einem ausgewiesenen Bezug zur Kultur und der Region zusammen.
+Der Kulturrat setzt sich aus Vertreterinnen und Vertretern mit einem ausge wiesenen Bezug zur Kultur und der Region zusammen.
 2
-Der Regierungsrat wählt die Mitglieder des Kulturrates, soweit sie nicht von
-Amts wegen Einsitz haben, für eine Amtszeit von 4 Jahren. Eine einmalige
-Wiederwahl ist möglich.
+Der Regierungsrat wählt die Mitglieder des Kulturrats, soweit sie nicht von
+Amts wegen Einsitz haben, für eine Amtszeit von 4 Jahren. Eine 1-malige Wiederwahl ist möglich.
 3
-Die Leitung der Hauptabteilung kulturelles.bl des Amts für Kultur ist Mitglied
-des Kulturrates mit beratender Stimme.
+Die Leitung der Hauptabteilung Kulturförderung des Amts für Kultur ist Mitglied des Kulturrats mit beratender Stimme. *
 4
-Der Kulturrat tagt mindestens zweimal pro Jahr.
+Der Kulturrat tagt mindestens 2-mal pro Jahr.
 5
 Im Übrigen konstituiert sich der Kulturrat selbst.
 6
-Die Geschäftsführung obliegt der Hauptabteilung kulturelles.bl des Amts für
-Kultur.
+Die Geschäftsführung obliegt der Hauptabteilung Kulturförderung des Amts
+für Kultur. *
 
-1) GS 2016.001, SGS 600
+1) SGS 600
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,20 +61,21 @@ Aufgaben des Kulturrats
 1
 Der Kulturrat hat insbesondere folgende Aufgaben:
 a.
-Er berät die Bildungs-, Kultur- und Sportdirektion im Bereich der zeitgenössischen Kunst- und Kulturförderung;
+Er berät die Bildungs-, Kultur- und Sportdirektion im Bereich der zeitgenössischen Kunst- und Kulturförderung.
 b.
-er beteiligt sich aktiv an Kulturdebatten;
+Er beteiligt sich aktiv an Kulturdebatten.
 c.
-er berät über regionale und grenzüberschreitende Kooperationen;
+Er berät über regionale und grenzüberschreitende Kooperationen.
 d.
-er berät über Anträge auf Betriebsbeiträge von basellandschaftlichen Institutionen;
+Er berät über Anträge auf Betriebsbeiträge von basellandschaftlichen Institutionen.
 e.
-er arbeitet Vorschläge zur Ausrichtung von Kultur-, Sparten- und Förderpreisen zuhanden des Regierungsrates aus;
+Er arbeitet Vorschläge zur Ausrichtung von Kultur-, Sparten- und Förderpreisen zuhanden des Regierungsrates aus.
 f.
-er nimmt an öffentlichen Kunst- und Kulturveranstaltungen in der Region
+Er nimmt an öffentlichen Kunst- und Kulturveranstaltungen in der Region
 Basel teil und repräsentiert an diesen den Kanton.
-g.
-er kann für Gesuche, die nicht einem der spartenspezifischen Fachausschüsse zugeordnet sind, beratend zur Beurteilung beigezogen werden.
+g. * Er oder einzelne Mitglieder können zur Beurteilung von Gesuchen, die
+nicht in seinen Zuständigkeitsbereich gehören, sowie für fachspezifische
+Expertisen aus dem Bereich des zeitgenössischen Kulturschaffens beigezogen werden.
 1.3 Fachkommissionen
 1.3.1 Fachkommission Kunst Basel-Landschaft (Fachkommission Kunst)
 § 4
@@ -89,28 +87,25 @@ Kunst zusammen.
 2
 Der Regierungsrat wählt die Mitglieder der Fachkommission Kunst auf Antrag
 der Bildungs-, Kultur- und Sportdirektion für eine Amtszeit von 4 Jahren. Eine
-einmalige Wiederwahl ist möglich.
+1-malige Wiederwahl ist möglich.
 3
-Der Kurator oder die Kuratorin der Kunstsammlungen des Kantons ist Mit glied der Fachkommission Kunst von Amts wegen.
+Der Kurator oder die Kuratorin der Kunstsammlungen des Kantons ist Mitglied der Fachkommission Kunst von Amts wegen.
 4
-Aufgehoben. *
+…*
 5
 Im Übrigen konstituiert sich die Fachkommission Kunst selbst.
 6
 Die Geschäftsführung der Fachkommission Kunst obliegt der Hauptabteilung
-kulturelles.bl des Amts für Kultur.
+Kulturförderung des Amts für Kultur. *
 § 5
 Aufgaben
 1
 Die Fachkommission Kunst hat insbesondere folgende Aufgaben:
 a.
-Sie berät über die Förderformate im Bereich der bildenden Kunst;
+Sie berät über die Förderformate im Bereich der bildenden Kunst.
 b.
-sie beurteilt und beantragt Ankäufe und Atelierbesuche im Rahmen des
-Kunstkredits;
-c.
-sie beurteilt und beantragt Gesuche aus dem Bereich bildende Kunst mit
-einem Gesuchsbetrag über CHF 5‘000;
+Sie beurteilt und beantragt Ankäufe und Atelierbesuche im Rahmen des
+Kunstkredits.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
@@ -119,11 +114,13 @@ GS 2016.083
 
 600.11
 
-d.
+c.
 
-sie kann zur Beurteilung von Gesuchen aus dem Bereich bildende Kunst
-an den Swisslos-Fonds sowie für Gesuche mit einem Gesuchsbetrag bis
-zu CHF 5‘000 beigezogen werden.
+Sie beurteilt und beantragt Gesuche aus dem Bereich bildende Kunst mit
+einem Gesuchsbetrag über CHF 5‘000.–.
+Sie oder einzelne Mitglieder können zudem zur Beurteilung von Gesuchen aus dem Bereich bildende Kunst, die nicht in ihren Zuständigkeitsbereich gehören, sowie für fachspezifische Expertisen im Bereich bildende Kunst beigezogen werden.
+
+d. *
 
 1.3.2 Fachkommission Theater Board Augusta Raurica (Theater Board)
 § 6
@@ -132,43 +129,35 @@ Zusammensetzung und Organisation
 Das Theater Board setzt sich aus 7 Mitgliedern wie folgt zusammen:
 a.
 Die Mitglieder verfügen über spezifische Fachkenntnisse oder ausgewiesene Interessen in den Bereichen Theater, Musik, Film oder kulturelle
-Openair-Veranstaltungen;
+Openair-Veranstaltungen.
 b.
-2 Mitglieder sind Delegierte der Gemeinde Augst;
-c.
-von Amts wegen gehören ihm der Leiter oder die Leiterin der Römerstadt
-Augusta Raurica und von kulturelles.bl des Amts für Kultur an.
+2 Mitglieder sind Delegierte der Gemeinde Augst.
+c. * Von Amts wegen gehören ihm die Leiterin oder der Leiter der Römerstadt
+Augusta Raurica und der Hauptabteilung Kulturförderung des Amts für
+Kultur an.
 2
 Der Regierungsrat wählt die 3 Fachmitglieder des Theater Board auf Antrag
 der Bildungs-, Kultur- und Sportdirektion für eine Amtszeit von 4 Jahren.
 3
 Im Übrigen konstituiert sich das Theater Board selbst.
 4
-Die Geschäftsführung des Theater Board obliegt den Hauptabteilungen Römerstadt Augusta Raurica und kulturelles.bl des Amts für Kultur.
+Die Geschäftsführung des Theater Board obliegt der Hauptabteilung Römerstadt Augusta Raurica und Kulturförderung des Amts für Kultur. *
 § 7
 Aufgaben
 1
 Das Theater Board hat insbesondere folgende Aufgaben:
 a.
-Es berät über das Programm des offiziellen Spielplans des Theater Augusta Raurica ;
+Es berät über das Programm des offiziellen Spielplans des Theater Augusta Raurica.
 b.
-es erstellt ein Nutzungs- und Betriebsreglement für die Bereiche Programm und Veranstaltungen, betriebliche und technische Organisation,
-Sicherheit sowie Vermietungstarife und setzt dieses um;
+Es erstellt ein Nutzungs- und Betriebsreglement für die Bereiche Programm und Veranstaltungen, betriebliche und technische Organisation,
+Sicherheit sowie Vermietungstarife und setzt dieses um.
+*
 c.
-es sorgt für ein gutes Einvernehmen mit den Anwohnerinnen und Anwohnern.
-1.4 Fachausschüsse BS/BL
-§ 8
-Aufgaben und Organisation
-1
-Die projektorientierte, spartenspezifische Förderung der professionellen Kreation und Produktion für die Region Basel wird in Kooperation mit dem für die
-Kunst- und Kulturförderung zuständigen Präsidialdepartement des Kantons
-Basel-Stadt ausgerichtet.
-2
-Es bestehen folgende gemeinsame, spartenspezifische Fachausschüsse:
-a.
-Fachausschuss Film und Medienkunst;
-b.
-Fachausschuss Theater und Tanz;
+Es sorgt für ein gutes Einvernehmen mit den Anwohnerinnen und Anwohnern;
+*
+d.
+Es oder einzelne Mitglieder können für fachspezifische Expertisen beigezogen werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
@@ -177,25 +166,36 @@ GS 2016.083
 
 600.11
 
+1.4 Fachausschüsse BS/BL
+§ 8
+Aufgaben und Organisation
+1
+Die projektorientierte, spartenspezifische Förderung der professionellen Kreation und Produktion für die Region Basel wird in Kooperation mit dem für die
+Kunst- und Kulturförderung zuständigen Präsidialdepartement des Kantons Basel-Stadt ausgerichtet.
+2
+Es bestehen folgende gemeinsame, spartenspezifische Fachausschüsse:
+a.
+Fachausschuss Film und Medienkunst;
+*
+b.
+Fachausschuss Tanz und Theater;
 c.
 Fachausschuss Literatur;
 d.
 Fachausschuss Musik.
 3
 Die Aufgaben, die Organisation und die Mittel dieser Fachausschüsse richten
-sich nach der Vereinbarung vom 18. August 2008 1) über die gemeinsamen
-Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die
-projektorientierte Kunst- und Kulturförderung.
+sich nach der Vereinbarung über die gemeinsamen Fachausschüsse in den
+Kantonen Basel-Stadt und Basel-Landschaft für die projektorientierte Kunstund Kulturförderung vom 18. August 20082) .
 4
-Sie können zur Beurteilung von Gesuchen in ihrer Sparte an den SwisslosFonds und für Gesuche mit einem Gesuchsbetrag bis zu CHF 5‘000 beigezogen werden.
+Sie oder einzelne Mitglieder können in ihrer Sparte zudem zur Beurteilung
+von Gesuchen, die nicht in ihren Zuständigkeitsbereich gehören, und für fachspezifische Expertisen beigezogen werden. *
 1.5 Förderung durch kantonale Behörden
 § 9
-
-Projektförderung der Hauptabteilung kulturelles.bl des Amts
-für Kultur
+Projektförderung der Hauptabteilung Kulturförderung *
 1
-Die Hauptabteilung kulturelles.bl des Amts für Kultur entscheidet über Gesuche in allen Bereichen der zeitgenössischen Kultur- und Kunstförderung bei einem Gesuchsbetrag bis zu CHF 5‘000 sowie über Defizitgarantien an kulturelle
-Veranstaltungen.
+Die Hauptabteilung Kulturförderung des Amts für Kultur entscheidet über Gesuche in allen Bereichen der zeitgenössischen Kultur- und Kunstförderung bei
+einem Gesuchsbetrag bis zu CHF 5‘000.– sowie über Defizitgarantien an kulturelle Veranstaltungen. *
 2
 Sie entscheidet über Gesuche mit Empfehlung der Konferenz der kantonalen
 Kulturbeauftragten (KBK) der Schweizerischen Konferenz der kantonalen Erziehungsdirektorinnen und Erziehungsdirektoren (EDK).
@@ -203,20 +203,12 @@ Kulturbeauftragten (KBK) der Schweizerischen Konferenz der kantonalen Erziehungs
 Sie stellt namens der Bildungs-, Kultur- und Sportdirektion Antrag bei sämtlichen Gesuchen im Bereich der zeitgenössischen Kultur- und Kunstförderung
 an den Swisslos-Fonds.
 § 10
-Förderung von Vermittlung *
+Förderung von Kulturvermittlung *
 1
-Die Hauptabteilung kulturelles.bl des Amts für Kultur entscheidet über Gesuche aus dem Bereich der Vermittlung. *
-§ 11
-Unterstützung von Co-Produktionen
-1
-Die Hauptabteilung kulturelles.bl des Amts für Kultur kann sich an Produktio nen mit Veranstaltungs- und Programmcharakter als Co-Produzentin beteiligen.
-§ 12
-Betriebsbeiträge
-1
-Die Bildungs-, Kultur- und Sportdirektion kann Betriebsbeiträge an basellandschaftliche Institutionen aus dem Bereich der zeitgenössischen Kunst- und
-Kulturförderung ausrichten.
-
-1) GS 36.0741, SGS149.61
+Die Hauptabteilung Kulturförderung des Amts für Kultur entscheidet über Gesuche aus dem Bereich der Kulturvermittlung. *
+2
+Kulturvermittlung setzt sich dafür ein, dass ein möglichst grosser Teil der Bevölkerung Zugang zu Kunst und Kultur erhält und an dieser teilhaben kann. *
+2) SGS 149.61
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -226,6 +218,14 @@ GS 2016.083
 
 5
 
+§ 11
+Unterstützung von Co-Produktionen
+1
+Die Hauptabteilung Kulturförderung des Amts für Kultur kann sich an Produktionen mit Veranstaltungs- und Programmcharakter als Co-Produzentin beteiligen. *
+§ 12
+Betriebsbeiträge
+1
+Die Bildungs-, Kultur- und Sportdirektion kann Betriebsbeiträge an basellandschaftliche Institutionen aus dem Bereich der zeitgenössischen Kunst- und Kulturförderung ausrichten.
 § 13
 Leistungsvereinbarungen
 1
@@ -260,6 +260,14 @@ bikantonalen Förderstellen eingereicht werden.
 Für Einzelprojekte bzw. Veranstaltungen ausserhalb des Kantons BaselLandschaft sind zwingend auch Anträge an die jeweils vor Ort zuständigen Behörden einzureichen.
 5
 Im Übrigen kommen die durch die Bildungs-, Kultur- und Sportdirektion definierten spartenspezifischen Fördermodelle und Förderkonzepte zur Anwendung.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.083
+
+6
+
+600.11
+
 § 15
 Verfahren
 1
@@ -271,17 +279,7 @@ ihren Entscheid der oder dem Antragsstellenden schriftlich mit. Vorbehalten
 bleiben die Bestimmungen über den Swisslos-Fonds.
 3
 Bei grundlegender Überarbeitung kann ein abgelehntes Gesuch erneut eingereicht werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.083
-
-6
-
-600.11
-
 4
-
 Bei Kunstankäufen für die Sammlungen des Kantons entscheidet die Fachkommission Kunst auf dem Nominationsprinzip in Bezug auf die zu besuchenden Ateliers und über Ankäufe an Ausstellungen und in Ateliers.
 
 2 Kantonsbibliothek
@@ -291,42 +289,24 @@ Aufgaben der Kantonsbibliothek
 Die Kantonsbibliothek hat insbesondere folgende Aufgaben:
 a.
 Sie ist ein gesellschaftlicher und kultureller Treffpunkt sowie ein Ort der
-Begegnung;
+Begegnung.
 b.
-sie trägt mit Ausstellungen, Veranstaltungen und Publikationen zu den
-kulturellen Aktivitäten des Kantons bei;
+Sie trägt mit Ausstellungen, Veranstaltungen und Publikationen zu den
+kulturellen Aktivitäten des Kantons bei.
 c.
-ihr Buch- und Medienangebot ergänzt dasjenige der Schul- und Gemeindebibliotheken und enthält auch fremd- und mehrsprachige Angebote;
+Ihr Buch- und Medienangebot ergänzt dasjenige der Schul- und Gemeindebibliotheken und enthält auch fremd- und mehrsprachige Angebote.
 d.
-sie dient der Wissens- und Kulturvermittlung und stellt Arbeits- und Leseplätze zur Verfügung;
+Sie dient der Wissens- und Kulturvermittlung und stellt Arbeits- und Leseplätze zur Verfügung.
 e.
-sie fördert die Lese-, Informations- und Medienkompetenz aller Altersgruppen sowie die Buch- und Lesekultur;
+Sie fördert die Lese-, Informations- und Medienkompetenz aller Altersgruppen sowie die Buch- und Lesekultur.
 f.
-sie bietet neue Medien und Informationsträger an und ermöglicht den Zugang zu globalen Informationsquellen;
+Sie bietet neue Medien und Informationsträger an und ermöglicht den Zugang zu globalen Informationsquellen.
 g.
-sie pflegt Kontakte mit anderen Bibliotheken sowie verwandten Institutionen und vertritt den Kanton in interkantonalen und nationalen Bibliotheksgremien.
+Sie pflegt Kontakte mit anderen Bibliotheken sowie verwandten Institutionen und vertritt den Kanton in interkantonalen und nationalen Bibliotheksgremien.
 2
 Die Kantonsbibliothek ist für alle Personen nutzbar und bietet grosszügige
 Öffnungszeiten an.
 
-3 Kantonsmuseum
-§ 17
-Aufgaben des Kantonsmuseums
-1
-Das Kantonsmuseum hat insbesondere folgende Aufgaben
-a.
-Es vermittelt die Natur- und Kulturgeschichte der Region;
-b.
-es richtet permanente Ausstellungen ein und ändert diese;
-c.
-es führt Sonderausstellungen durch;
-d.
-es führt Veranstaltungen und museumspädagogische Aktionen durch;
-e.
-es bietet als ausserschulischer Lernort entsprechende Schulangebote an;
-f.
-es äufnet, unterhält und erschliesst zusammen mit der Kantonsarchäologie museale Sammlungen, inklusive Konservierung und Restaurierung
-ausgewählter Objekte;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
@@ -335,16 +315,32 @@ GS 2016.083
 
 600.11
 
+3 Kantonsmuseum
+§ 17
+Aufgaben des Kantonsmuseums
+1
+Das Kantonsmuseum hat insbesondere folgende Aufgaben
+a.
+Es vermittelt die Natur- und Kulturgeschichte der Region.
+b.
+Es richtet permanente Ausstellungen ein und ändert diese.
+c.
+Es führt Sonderausstellungen durch.
+d.
+Es führt Veranstaltungen und museumspädagogische Aktionen durch.
+e.
+Es bietet als ausserschulischer Lernort entsprechende Schulangebote an.
+f.
+Es äufnet, unterhält und erschliesst zusammen mit der Kantonsarchäologie museale Sammlungen, inklusive Konservierung und Restaurierung
+ausgewählter Objekte.
 g.
-
-es überwacht und betreut die musealen Sammlungen hinsichtlich konservatorischer Aspekte;
-es begutachtet wissenschaftlich einzelne Sammlungsobjekte;
-es nimmt Informations- und Publikationstätigkeiten wahr;
-es führt gemeinsam mit der Kantonsarchäologie eine Fachbibliothek.
-
+Es überwacht und betreut die musealen Sammlungen hinsichtlich konservatorischer Aspekte.
 h.
+Es begutachtet wissenschaftlich einzelne Sammlungsobjekte.
 i.
+Es nimmt Informations- und Publikationstätigkeiten wahr.
 j.
+Es führt gemeinsam mit der Kantonsarchäologie eine Fachbibliothek.
 
 4 Kantonsarchäologie
 § 18
@@ -353,31 +349,38 @@ Aufgaben der Kantonsarchäologie
 Die Kantonsarchäologie hat insbesondere folgende Aufgaben:
 a.
 Sie führt Prospektionen durch mit dem Ziel, den unersetzbaren Verlust
-archäologischer Substanz möglichst gering zu halten und kurzfristige
-Notgrabungen zu verhindern;
+archäologischer Substanz möglichst gering zu halten und kurzfristige Notgrabungen zu verhindern.
 b.
-sie führt Rettungs- und Plangrabungen durch;
+Sie führt Rettungs- und Plangrabungen durch.
 c.
-sie führt das kantonale archäologische Archiv;
+Sie führt das kantonale archäologische Archiv.
 d.
-sie erhält und unterhält ausgewählte archäologische Denkmäler;
+Sie erhält und unterhält ausgewählte archäologische Denkmäler.
 e.
-sie äufnet, unterhält und erschliesst zusammen mit dem Kantonsmuseum
+Sie äufnet, unterhält und erschliesst zusammen mit dem Kantonsmuseum
 archäologische Sammlungen, inklusive Konservierung und Restaurierung
-ausgewählter Objekte;
+ausgewählter Objekte.
 f.
-sie überwacht und betreut ihre Sammlungen hinsichtlich konservatorischer Aspekte;
+Sie überwacht und betreut ihre Sammlungen hinsichtlich konservatorischer Aspekte.
 g.
-sie begutachtet wissenschaftlich einzelne Sammlungsobjekte;
+Sie begutachtet wissenschaftlich einzelne Sammlungsobjekte.
 h.
-sie dient der Wissens- und Kulturvermittlung und fördert archäologische
-Stätten als Lernorte und Orte der Begegnung;
+Sie dient der Wissens- und Kulturvermittlung und fördert archäologische
+Stätten als Lernorte und Orte der Begegnung.
 i.
-sie nimmt Informations- und Publikationstätigkeiten wahr;
+Sie nimmt Informations- und Publikationstätigkeiten wahr.
 j.
-sie berät fachlich Dritte;
+Sie berät fachlich Dritte.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.083
+
+600.11
+
+8
 k.
-sie führt gemeinsam mit dem Kantonsmuseum eine Fachbibliothek.
+
+Sie führt gemeinsam mit dem Kantonsmuseum eine Fachbibliothek.
 
 5 Römerstadt Augusta Raurica
 § 19
@@ -386,51 +389,40 @@ Aufgaben der Römerstadt Augusta Raurica
 Die Römerstadt Augusta Raurica hat insbesondere folgende Aufgaben:
 a.
 Sie ist ein gesellschaftlicher und kultureller Treffpunkt, ein Lernort sowie
-ein Ort der Begegnung;
+ein Ort der Begegnung.
 b.
-sie dient der Wissens- und Kulturvermittlung;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.083
-
-8
-
-600.11
-
+Sie dient der Wissens- und Kulturvermittlung.
 c.
-
-sie trägt mit Ausstellungen, Veranstaltungen, museumspädagogischen
+Sie trägt mit Ausstellungen, Veranstaltungen, museumspädagogischen
 Aktionen und Publikationen zu den kulturellen Aktivitäten des Kantons
-bei;
-sie führt Prospektionen durch mit dem Ziel, den unersetzbaren Verlust
-archäologischer Substanz möglichst gering zu halten und kurzfristige
-Notgrabungen zu verhindern;
-sie führt Rettungs- und Plangrabungen durch;
-sie führt ein archäologisches Archiv;
-sie erhält und unterhält ausgewählte archäologische Denkmäler;
-sie nimmt Informations- und Publikationstätigkeiten wahr;
-sie führt eine Fachbibliothek;
-sie äufnet, unterhält und erschliesst archäologische Sammlungen, inklusive Konservierung und Restaurierung ausgewählter Objekte;
-sie überwacht und betreut ihre Sammlungen hinsichtlich konservatorischer Aspekte;
-sie begutachtet wissenschaftlich einzelne Sammlungsobjekte.
-
+bei.
 d.
-
+Sie führt Prospektionen durch mit dem Ziel, den unersetzbaren Verlust
+archäologischer Substanz möglichst gering zu halten und kurzfristige Notgrabungen zu verhindern.
 e.
+Sie führt Rettungs- und Plangrabungen durch.
 f.
+Sie führt ein archäologisches Archiv.
 g.
+Sie erhält und unterhält ausgewählte archäologische Denkmäler.
 h.
+Sie nimmt Informations- und Publikationstätigkeiten wahr.
 i.
+Sie führt eine Fachbibliothek.
 j.
+Sie äufnet, unterhält und erschliesst archäologische Sammlungen, inklusive Konservierung und Restaurierung ausgewählter Objekte.
 k.
+Sie überwacht und betreut ihre Sammlungen hinsichtlich konservatorischer Aspekte.
+*
 l.
+Sie begutachtet wissenschaftlich einzelne Sammlungsobjekte.
+m. * Sie nimmt Aufgaben für die Frey-Clavel-Stiftung wahr.
 
 6 Verlag des Kantons Basel-Landschaft *
 § 20 *
 Fachkommissionen
 1
-Im Zusammenhang mit der Publikationstätigkeit des Verlags des Kantons Ba sel-Landschaft bestehen folgende Fachkommissionen:
+Im Zusammenhang mit der Publikationstätigkeit des Verlags des Kantons Basel-Landschaft bestehen folgende Fachkommissionen:
 a.
 Fachkommission Baselbieter Heimatbuch;
 b.
@@ -439,14 +431,27 @@ c.
 Fachkommission Recht und Politik.
 2
 Die Fachkommissionen werden von der Vorsteherin oder dem Vorsteher der
-Bildungs-, Kultur- und Sportdirektion auf eine Amtsdauer von 4 Jahren
-gewählt.
-3
-Sie setzen sich aus 5-7 Mitgliedern zusammen.
-4
+Bildungs-, Kultur- und Sportdirektion auf eine Amtsdauer von 4 Jahren gewählt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.083
+
+9
+
+600.11
+
+Sie setzen sich aus 5–7 Mitgliedern zusammen.
 Die Bildungs-, Kultur- und Sportdirektion erlässt Pflichtenhefte für die Fachkommissionen.
 5
 Im Übrigen konstituieren sich die Fachkommissionen selber.
+3
+4
+
+7 Gebühren *
+§ 21 *
+Tarifordnung
+1
+Die Bildungs-, Kultur- und Sportdirektion erlässt Tarifordnungen für die Nutzung der Angebote der Hauptabteilungen Kantonsbibliothek, Römerstadt August Raurica und Archäologie und Museum. Die Art und die Höhe der Gebüh ren orientieren sich an den Gebühren vergleichbarer Institutionen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -454,7 +459,7 @@ GS 2016.083
 
 600.11
 
-9
+10
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -527,13 +532,223 @@ eingefügt
 
 GS 2018.023
 
+14.12.2021
+
+01.01.2022
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 2 Abs. 6
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 3 Abs. 1, lit. g.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 4 Abs. 6
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 5 Abs. 1, lit. d.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 6 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 6 Abs. 4
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 7 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 7 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 8 Abs. 2, lit. b.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 8 Abs. 4
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§9
+
+Titel geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 10
+
+Titel geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 10 Abs. 2
+
+eingefügt
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 19 Abs. 1, lit. l.
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 19 Abs. 1, lit. m.
+
+eingefügt
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+Titel 7
+
+eingefügt
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 21
+
+eingefügt
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.083
 
 600.11
 
-10
+11
 
 Änderungstabelle - Nach Artikel
 Element
@@ -556,6 +771,36 @@ Erstfassung
 
 GS 2016.083
 
+§ 2 Abs. 3
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 2 Abs. 6
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 3 Abs. 1, lit. g.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 4 Abs. 4
 
 20.03.2018
@@ -565,6 +810,106 @@ GS 2016.083
 geändert
 
 GS 2018.023
+
+§ 4 Abs. 6
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 5 Abs. 1, lit. d.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 6 Abs. 1, lit. c.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 6 Abs. 4
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 7 Abs. 1, lit. c.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 7 Abs. 1, lit. d.
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.118
+
+§ 8 Abs. 2, lit. b.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 8 Abs. 4
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§9
+
+14.12.2021
+
+01.01.2022
+
+Titel geändert
+
+GS 2021.118
+
+§ 9 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 10
 
@@ -576,6 +921,16 @@ Titel geändert
 
 GS 2018.023
 
+§ 10
+
+14.12.2021
+
+01.01.2022
+
+Titel geändert
+
+GS 2021.118
+
 § 10 Abs. 1
 
 20.03.2018
@@ -585,6 +940,56 @@ GS 2018.023
 geändert
 
 GS 2018.023
+
+§ 10 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 10 Abs. 2
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.118
+
+§ 11 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 19 Abs. 1, lit. l.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
+§ 19 Abs. 1, lit. m.
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.118
 
 Titel 6
 
@@ -605,6 +1010,26 @@ GS 2018.023
 eingefügt
 
 GS 2018.023
+
+Titel 7
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.118
+
+§ 21
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.118
 
 * Änderungstabellen am Schluss des Erlasses
 
