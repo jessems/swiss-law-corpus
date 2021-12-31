@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. Dezember 2021)
+vom 4. April 2007 (Stand am 1. Januar 2022)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -42,7 +42,7 @@ In dieser Verordnung bedeuten:
 - c. *Verwendungsverpflichtung*: allgemein gültige Verpflichtung, eine Ware nur zu einem bestimmten Zweck zu verwenden, ohne Einschränkung hinsichtlich der Menge und Herkunft der Ware sowie der Dauer;
 - d.
   *zollbegünstigte Person*: Person, die:
-  - 1. für zollbegünstigte Waren eine Verwendungsverpflichtung hinterlegt hat, die von der Oberzolldirektion (OZD) genehmigt ist, oder
+  - 1. für zollbegünstigte Waren eine Verwendungsverpflichtung hinterlegt hat, die von der Oberzolldirektion genehmigt ist, oder
   - 2. eine mit einem Verwendungsvorbehalt versehene, unveränderte zollbegünstigte Ware im Zollgebiet übernimmt.
 
 # 2. Kapitel: Reduzierte Zollansätze und Zollbefreiung bei der Veranlagung
@@ -57,7 +57,7 @@ Die Waren nach Anhang 2 der Agrareinfuhrverordnung vom 26. Oktober 2011[^5] sind
 
 ###### Art. 5 Gesuch um Herabsetzung von Zollansätzen <br>für bestimmte Verwendungen
 
-<sup>1</sup> Ein Gesuch um Herabsetzung von Zollansätzen für bestimmte Verwendungen nach Artikel 14 Absatz 1 ZG muss bei der OZD eingereicht werden.
+<sup>1</sup> Ein Gesuch um Herabsetzung von Zollansätzen für bestimmte Verwendungen nach Artikel 14 Absatz 1 ZG muss beim Bundesamt für Zoll und Grenzsicherheit (BAZG)[^7] eingereicht werden.
 
 <sup>2</sup>
 
@@ -74,9 +74,9 @@ Das Gesuch muss folgende Unterlagen und Angaben enthalten:
 - i. gegebenenfalls prozentualer Gewichtsanteil der ins Zollgebiet verbrachten Ware am Fertigprodukt;
 - j. als tragbar erachteter reduzierter Zollansatz.
 
-<sup>3</sup> Die OZD kann weitere Angaben und Nachweise verlangen, wenn dies für die Beurteilung des Gesuchs erforderlich ist.
+<sup>3</sup> Das BAZG kann weitere Angaben und Nachweise verlangen, wenn dies für die Beurteilung des Gesuchs erforderlich ist.
 
-<sup>4</sup> Sie unterbreitet das Gesuch den betroffenen Organisationen und Bundesstellen zur Stellungnahme.
+<sup>4</sup> Es unterbreitet das Gesuch den betroffenen Organisationen und Bundesstellen zur Stellungnahme.
 
 ###### Art. 6 Besondere Angaben in der Zollanmeldung
 
@@ -93,7 +93,7 @@ Die zollbegünstigte Person muss zudem:
 
 ###### Art. 7 Verwendungsnachweis
 
-<sup>1</sup> Die zollbegünstigte Person muss der Zollverwaltung auf Verlangen nachweisen, dass sie die Waren der Verwendungsverpflichtung entsprechend verwendet hat.
+<sup>1</sup> Die zollbegünstigte Person muss dem BAZG auf Verlangen nachweisen, dass sie die Waren der Verwendungsverpflichtung entsprechend verwendet hat.
 
 <sup>2</sup> Verwendet sie die Waren im eigenen Betrieb, so muss sie Fabrikationskontrollen führen oder den Nachweis auf andere geeignete Weise erbringen.
 
@@ -101,7 +101,7 @@ Die zollbegünstigte Person muss zudem:
 
 <sup>1</sup> Bei jeder Weitergabe von unveränderten Waren im Zollgebiet muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.
 
-<sup>2</sup> Wer unverändert weitergegebene Waren nicht gemäss der Verwendungsverpflichtung der zollbegünstigten Person oder gemäss dem Verwendungsvorbehalt verwendet, muss bei der OZD eine neue Zollanmeldung einreichen.
+<sup>2</sup> Wer unverändert weitergegebene Waren nicht gemäss der Verwendungsverpflichtung der zollbegünstigten Person oder gemäss dem Verwendungsvorbehalt verwendet, muss beim BAZG eine neue Zollanmeldung einreichen.
 
 # 3. Kapitel: Änderung des Verwendungszwecks
 
@@ -109,11 +109,11 @@ Die zollbegünstigte Person muss zudem:
 
 ###### Art. 9 Verwendungen mit höheren Zollansätzen
 
-Die OZD kann mit zollbegünstigten Personen Vereinbarungen über eine vereinfachte vorgängige neue Zollanmeldung und eine vereinfachte Entrichtung der Zolldifferenz abschliessen (Art. 14 Abs. 4 ZG).
+Das BAZG kann mit zollbegünstigten Personen Vereinbarungen über eine vereinfachte vorgängige neue Zollanmeldung und eine vereinfachte Entrichtung der Zolldifferenz abschliessen (Art. 14 Abs. 4 ZG).
 
 ###### Art. 10 Verwendungen mit reduzierten Zollansätzen
 
-<sup>1</sup> Wer veranlagte Waren zu Zwecken verwenden oder abgeben will, die reduzierten Zollabgaben unterliegen (Art. 14 Abs. 5 ZG), kann bei der OZD ein Gesuch um Rückerstattung der Differenz stellen.
+<sup>1</sup> Wer veranlagte Waren zu Zwecken verwenden oder abgeben will, die reduzierten Zollabgaben unterliegen (Art. 14 Abs. 5 ZG), kann beim BAZG ein Gesuch um Rückerstattung der Differenz stellen.
 
 <sup>2</sup>
 
@@ -128,7 +128,7 @@ Beträge von weniger als 200 Franken werden nicht rückerstattet.
 
 ###### Art. 12 Verweigerung oder Rückforderung der Rückerstattung
 
-Sind die Voraussetzungen für die Rückerstattung nicht oder nur teilweise erfüllt, so verweigert oder reduziert die OZD die Rückerstattung oder fordert den zu Unrecht ausbezahlten Betrag zurück.
+Sind die Voraussetzungen für die Rückerstattung nicht oder nur teilweise erfüllt, so verweigert oder reduziert das BAZG die Rückerstattung oder fordert den zu Unrecht ausbezahlten Betrag zurück.
 
 ## 2. Abschnitt: Rückerstattungen für Futtermittel für Zoo-, Labor- und andere Tiere
 
@@ -138,8 +138,8 @@ Sind die Voraussetzungen für die Rückerstattung nicht oder nur teilweise erfü
 
 Zollbefreit sind Waren nach:
 
-- a.[^7] Anhang 2 der Agrareinfuhrverordnung vom 26. Oktober 2011[^8], wenn sie zu den Zollansätzen der Tariflinien «zu Futterzwecken» veranlagt worden sind;
-- b.[^9] Anhang 2 Ziffer 1 zur Verordnung des WBF[^10] vom 7. Dezember 1998[^11] über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen, wenn sie zu den Zollansätzen der Tariflinien «zur menschlichen Ernährung», «zu technischen Zwecken» oder «zur Herstellung von Nahrungsmitteln» veranlagt worden sind.
+- a.[^8] Anhang 2 der Agrareinfuhrverordnung vom 26. Oktober 2011[^9], wenn sie zu den Zollansätzen der Tariflinien «zu Futterzwecken» veranlagt worden sind;
+- b.[^10] Anhang 2 Ziffer 1 zur Verordnung des WBF[^11] vom 7. Dezember 1998[^12] über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen, wenn sie zu den Zollansätzen der Tariflinien «zur menschlichen Ernährung», «zu technischen Zwecken» oder «zur Herstellung von Nahrungsmitteln» veranlagt worden sind.
 
 <sup>2</sup>
 
@@ -158,17 +158,17 @@ Personen, die Waren nach Artikel 13 verarbeiten, mischen, abfüllen, im eigenen 
 
 ###### Art. 15 Rückerstattungsgesuch
 
-<sup>1</sup> Das Rückerstattungsgesuch muss einen Kalendermonat oder ein Kalenderquartal umfassen, sofern die OZD keine abweichende Abrechnungsperiode bewilligt hat.
+<sup>1</sup> Das Rückerstattungsgesuch muss einen Kalendermonat oder ein Kalenderquartal umfassen, sofern das BAZG keine abweichende Abrechnungsperiode bewilligt hat.
 
 <sup>2</sup>
 
-Es muss bei der OZD im auf die Abrechnungsperiode nach Absatz 1 folgenden Kalendermonat oder Kalenderquartal schriftlich und mit folgenden Unterlagen eingereicht werden:
+Es muss beim BAZG im auf die Abrechnungsperiode nach Absatz 1 folgenden Kalendermonat oder Kalenderquartal schriftlich und mit folgenden Unterlagen eingereicht werden:
 
 - a. die Originale der Veranlagungsverfügungen für die einzelnen Rohstoffe und eine Kopie davon oder, wenn der Einkauf bei einem Importeur erfolgte, die Verkaufsrechnung ergänzt mit den Angaben über die Veranlagung (Nummer der Veranlagungsverfügung, Datum, Zollstelle und Zollansatz);
 - b. ein Verwendungsnachweis für die einzelnen Rohstoffe;
 - c. eine Zusammenstellung der hergestellten oder verkauften Menge je Futterart.
 
-<sup>3</sup> Genügt das Gesuch den Anforderungen nicht, so räumt die OZD der gesuchstellenden Person eine kurze Frist zur Nachbesserung ein.
+<sup>3</sup> Genügt das Gesuch den Anforderungen nicht, so räumt das BAZG der gesuchstellenden Person eine kurze Frist zur Nachbesserung ein.
 
 ###### Art. 16 Berechnung der rückerstattungsberechtigten Menge
 
@@ -179,7 +179,7 @@ Die rückerstattungsberechtigte Menge wird berechnet:
 - a. auf der Grundlage der Fabrikationskontrolle oder der Verkaufsstatistik;
 - b. nach der Rohmasse, wenn die Rohstoffe unverändert abgegeben werden.
 
-<sup>2</sup> Die OZD legt in Absprache mit der gesuchstellenden Person die Berechnungsart fest.
+<sup>2</sup> Das BAZG legt in Absprache mit der gesuchstellenden Person die Berechnungsart fest.
 
 <sup>3</sup>
 
@@ -188,7 +188,7 @@ Massgebend sind:
 - a. für die Berechnung nach der Fabrikationskontrolle: die Mengen der tatsächlich verwendeten Rohstoffe;
 - b. für die Berechnung nach der Verkaufsstatistik: die Anteile der verwendeten Rohstoffe nach der Herstellungsformel (Rezeptur).
 
-<sup>4</sup> Die OZD kann bei der Berechnung nach der Fabrikationskontrolle den nachgewiesenen Produktionsverlust, bei der Berechnung nach der Verkaufsstatistik ohne besonderen Nachweis einen Produktionsverlust von höchstens vier Prozent berücksichtigen.
+<sup>4</sup> Das BAZG kann bei der Berechnung nach der Fabrikationskontrolle den nachgewiesenen Produktionsverlust, bei der Berechnung nach der Verkaufsstatistik ohne besonderen Nachweis einen Produktionsverlust von höchstens vier Prozent berücksichtigen.
 
 ###### Art. 17 Verwendungsnachweis
 
@@ -205,7 +205,7 @@ Als Verwendungsnachweis gelten:
   - 2. Angaben über die Herkunft der Rohstoffe;
 - c. Verkaufs- und Lieferdokumente.
 
-<sup>3</sup> Für weitergegebene Waren, für die eine Rückerstattung gewährt wurde oder gewährt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.[^12]
+<sup>3</sup> Für weitergegebene Waren, für die eine Rückerstattung gewährt wurde oder gewährt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.[^13]
 
 ###### Art. 18 Fabrikationskontrolle und Verkaufsstatistik
 
@@ -236,19 +236,19 @@ Die Verkaufsstatistik muss mindestens folgende Angaben zum hergestellten Produkt
 
 ###### Art. 20 Rückerstattungsgesuch
 
-<sup>1</sup> Das Rückerstattungsgesuch muss vor einer anderweitigen Verwendung der Ware und innerhalb von drei Jahren seit der Ausstellung der Veranlagungsverfügung bei der OZD eingereicht werden.
+<sup>1</sup> Das Rückerstattungsgesuch muss vor einer anderweitigen Verwendung der Ware und innerhalb von drei Jahren seit der Ausstellung der Veranlagungsverfügung beim BAZG eingereicht werden.
 
 <sup>2</sup> Die gesuchstellende Person muss die Berechtigung nach Artikel 19 nachweisen.
 
 ###### Art. 21 Kontrolle
 
-Die Zollverwaltung kann durch Kontrollen am Domizil überprüfen, ob die Rückerstattungsberechtigung nach Artikel 19 gegeben ist.
+Das BAZG kann durch Kontrollen am Domizil überprüfen, ob die Rückerstattungsberechtigung nach Artikel 19 gegeben ist.
 
 ###### Art. 22 Vorgängiges Einverständnis zur anderen Verwendung
 
-<sup>1</sup> Die Ware darf erst anders verwendet oder abgegeben werden, wenn die OZD das Einverständnis dazu gegeben hat.
+<sup>1</sup> Die Ware darf erst anders verwendet oder abgegeben werden, wenn das BAZG das Einverständnis dazu gegeben hat.
 
-<sup>2</sup> Wird eine Ware ohne Einverständnis der OZD zu einem geänderten Zweck verwendet oder abgegeben, ist der Anspruch auf eine Rückerstattung verwirkt.
+<sup>2</sup> Wird eine Ware ohne Einverständnis des BAZG zu einem geänderten Zweck verwendet oder abgegeben, ist der Anspruch auf eine Rückerstattung verwirkt.
 
 # 4. Kapitel: Gemeinsame Bestimmungen
 
@@ -280,13 +280,13 @@ Die Aufzeichnungen müssen folgende Angaben enthalten:
 
 ###### Art. 24 Änderungen der Firmeneintragung
 
-Die zollbegünstigte Person muss der OZD Änderungen der Firmeneintragung im schweizerischen Handelsregister, namentlich die Änderung der Firmenbezeichnung oder des Domizils oder eine allfällige Liquidation des Geschäftsbetriebs, unverzüglich schriftlich melden.
+Die zollbegünstigte Person muss dem BAZG Änderungen der Firmeneintragung im schweizerischen Handelsregister, namentlich die Änderung der Firmenbezeichnung oder des Domizils oder eine allfällige Liquidation des Geschäftsbetriebs, unverzüglich schriftlich melden.
 
 ## 2. Abschnitt: Besondere Vorkommnisse
 
 ###### Art. 25 Meldepflicht
 
-Die zollbegünstigte Person muss der OZD schriftlich melden:
+Die zollbegünstigte Person muss dem BAZG schriftlich melden:
 
 - a. durch Zufall oder höhere Gewalt vernichtete zollbegünstigte Waren;
 - b. Fehlmengen;
@@ -298,7 +298,7 @@ Die zollbegünstigte Person muss der OZD schriftlich melden:
 
 <sup>2</sup>
 
-Die OZD verzichtet in begründeten Fällen auf die Nachzahlung, namentlich wenn:
+Das BAZG verzichtet in begründeten Fällen auf die Nachzahlung, namentlich wenn:
 
 - a. die Fehlmenge im Rahmen der üblichen Lagerverluste für die entsprechende Ware liegt; oder
 - b. die Ware nachweislich durch Zufall oder höhere Gewalt vernichtet worden ist.
@@ -307,7 +307,7 @@ Die OZD verzichtet in begründeten Fällen auf die Nachzahlung, namentlich wenn:
 
 ###### Art. 27
 
-<sup>1</sup> Die Verarbeitungsbetriebe müssen der OZD die erreichten Ausbeuten für Futtermittel, Ölsaaten und Waren, bei deren Verarbeitung Futtermittel anfallen, sowie für Hartweizen gemäss den Bestimmungen der entsprechenden nichtzollrechtlichen Erlasse melden.
+<sup>1</sup> Die Verarbeitungsbetriebe müssen dem BAZG die erreichten Ausbeuten für Futtermittel, Ölsaaten und Waren, bei deren Verarbeitung Futtermittel anfallen, sowie für Hartweizen gemäss den Bestimmungen der entsprechenden nichtzollrechtlichen Erlasse melden.
 
 <sup>2</sup> Die Meldung muss auf den dafür vorgesehenen Formularen erfolgen.
 
@@ -324,8 +324,8 @@ Sie muss innerhalb der folgenden Fristen erfolgen:
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Zollbegünstigungsverordnung vom 20. September 1999[^13];
-- 2. Verordnung vom 20. Mai 1996[^14] über die Rückerstattung von Zöllen auf Futtermitteln für Zoo-, Labor- und andere Tiere.
+- 1. Zollbegünstigungsverordnung vom 20. September 1999[^14];
+- 2. Verordnung vom 20. Mai 1996[^15] über die Rückerstattung von Zöllen auf Futtermitteln für Zoo-, Labor- und andere Tiere.
 
 ###### Art. 29 Inkrafttreten
 
@@ -379,10 +379,10 @@ Anhang 1
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.–– |
 | 1008. 29 29 | Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 30 20 | Kanariensaat | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.–– |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 1.50 |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 1.50 |
-| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.50 |
-| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 1.50 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.50 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.50 |
+| 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.50 |
+| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.50 |
 | 1102. 20 10 | Mehl von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
 | 1102. 90 51 | Mehl von Reis | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
 | 1102. 90 61 | Mehl von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
@@ -401,7 +401,7 @@ Anhang 1
 | 1104. 19 29 | Körner von Gerste, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 19 99 | Körner von anderem Getreide, gequetscht oder in Flocken | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | 10.— |
-| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 9.60 |
+| 1104. 22 20 | Anders bearbeitete Körner von Hafer | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 10.20 |
 | 1104. 22 20 | Mahlhafer, geschält, noch circa 10 % ungeschälte Körner enthaltend | zur Herstellung von fertigen Haferprodukten für die menschliche Ernährung | —.60 |
 | 1104. 23 90 | Anders bearbeitete Körner von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 23 90 | Maisgrütze, d.h. grob gebrochene (geschrotete) Maiskörner, entkeimt und geschält | zur Herstellung von Cornflakes | —.20 |
@@ -410,7 +410,7 @@ Anhang 1
 | 1104. 29 18 | Anders bearbeitete Körner von Weizen, Roggen, Mengkorn oder Triticale, geschält oder gerollt | zu technischen Zwecken | 40.— |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.85 |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 6.–– |
+| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 5.40 |
 | 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 29 99 | Anders bearbeitete Körner von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 30 89 | Weizenkeime | zur Teilentfettung für die menschliche Ernährung | 28.80 |
@@ -448,10 +448,10 @@ Anhang 1
 | 1508. 10 9090 1890 1990 9890 99 | Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
 | 1508. 10 9090 1890 1990 9890 99 | Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1508. 90 98 | Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
-| 1509. 10 9110 9990 9190 99 | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
-| 1509. 10 9990 99 | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
-| 1510. 00 9100 99 | Andere ausschliesslich aus Oliven gewonnene Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, und Mischungen dieser Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509 | zu technischen Zwecken | 1.— |
-| 1510. 00 9100 99 | Andere ausschliesslich aus Oliven gewonnene Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, und Mischungen dieser Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509 | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
+| 1509. 20 9120 9930 9130 9940 9140 9990 9190 99 | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.–– |
+| 1509. 20 9930 9940 9990 99 | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.–– |
+| 1510. 10 9090 9190 99 | Andere ausschliesslich aus Oliven <br>gewonnene Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, und Mischungen dieser Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509 | zu technischen Zwecken | 1.–– |
+| 1510. 10 9090 9190 99 | Andere ausschliesslich aus Oliven <br>gewonnene Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, und Mischungen dieser Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509 | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.–– |
 | 1511. 10 90 | Palmöl, rohes | zur Herstellung von Produkten der Tarifnummer 2104.1000 | —.10 |
 | 1511. 10 90 | Palmöl, rohes | zur Herstellung von Brotaufstrichen der Tarifnummern 2106.9050, 2106.9073 oder 2106.9074 | 6.— |
 | 1511. 10 9090 1890 1990 9890 99 | Palmöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
@@ -475,15 +475,15 @@ Anhang 1
 | 1514. 11 9019 9119 9991 9099 9199 99 | Rapsöl, Rüböl oder Senföl und ihre Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
 | 1514. 11 9019 9119 9991 9099 9199 99 | Rapsöl, Rüböl oder Senföl und ihre Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1514. 19 91 99 91 | Rapsöl, Rüböl oder Senföl und ihre Fraktionen, auch raffiniert, aber <br>nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
-| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Andere pflanzliche Fette und andere fette pflanzliche Öle (einschliesslich Jojoba-Öl) und ihre Fraktionen, <br>auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.— |
+| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Andere pflanzliche oder mikrobielle Fette und andere fette pflanzliche oder mikrobielle Öle (einschliesslich Jojoba-Öl) und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zu technischen Zwecken | 1.–– |
 | 1515. 29 9129 9950 9150 9990 9890 99 | Fette und Öle von Mais, Sesam und anderen pflanzlichen Ölen und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert | zur industriellen Herstellung von Produkten der Tarifnummer 2103.9000 | 1.— |
 | 1515. 19 9129 9130 9150 9190 1890 2890 3890 98 | Andere pflanzliche Fette und andere fette pflanzliche Öle (einschliesslich Jojoba-Öl) und ihre Fraktionen, <br>auch raffiniert, aber nicht chemisch modifiziert | zur Nachraffination und anschliessenden Herstellung von Speiseölen und -fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.15 |
-| 1516. 10 9110 9920 9220 9320 9720 98 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet | zu technischen Zwecken | 1.— |
+| 1516. 10 9110 9920 9220 9320 9720 9830 9330 99 | Tierische, pflanzliche oder mikrobielle Fette und Öle und ihre Fraktionen, ganz oder teilweise hydriert, umgeestert, wiederverestert oder <br>elaidiniert, auch raffiniert, jedoch <br>nicht anders zubereitet | zu technischen Zwecken | 1.–– |
 | 1516. 10 9120 93 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 132.70 |
 | 1516. 10 9120 93 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet, raffiniert Bemerkung: Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen mit andern Rohstoffen <br>und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den Einzelverkauf genügt nicht. | zur Herstellung von Speiseölen und ‑fetten | 137.65 |
 | 1516. 10 9920 98 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet | zur Nachraffination und anschliessenden Herstellung von Speiseölen und ‑fetten (Die Nachraffination umfasst eine oder mehrere der folgenden Stufen der Raffination: Entsäuern, Entfärben, Desodorieren.) | 133.30 |
 | 1516. 10 9920 98 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, andere als Kokos- und Palmkernöle, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet, raffiniert Bemerkung: Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen mit andern Rohstoffen <br>und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den Einzelverkauf genügt nicht. | zur Herstellung von Speiseölen und ‑fetten | 138.30 |
-| 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 | Flüssige, geniessbare Mischungen oder Zubereitungen von tierischen oder pflanzlichen Fetten oder Ölen oder von Fraktionen verschiedener Fette oder Öle | zu technischen Zwecken | 1.— |
+| 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 | Flüssige, geniessbare Mischungen <br>oder Zubereitungen von tierischen, pflanzlichen oder mikrobiellen Fetten oder Ölen oder von Fraktionen <br>verschiedener Fette oder Öle dieses Kapitels | zu technischen Zwecken | 1.–– |
 | 1518. 00 19 | Nicht geniessbare Mischungen <br>pflanzlicher Öle | zu technischen Zwecken | 1.— |
 | 1518. 00 97 | Nichtgeniessbare Mischungen von tierischen Fetten | zu technischen Zwecken | 1.— |
 | 1602. 50 98 | Rindfleisch, gekocht und gefroren, <br>in Würfeln mit einer Kantenlänge <br>von ungefähr 2 cm | zur Herstellung von Gulaschsuppe | ––.10 |
@@ -492,7 +492,7 @@ Anhang 1
 | 1701. 12 0013 0014 00 | Rohzucker, fest, unbearbeitet, ohne Zusatz von Aroma- oder Farbstoffen | zur Raffinierung | frei |
 | 1702. 30 2930 38 | Glukose, fest, chemisch rein oder nicht | zu technischen Zwecken | ––.80 |
 | 1702. 30 48 | Glukosesirup | als Nährstoff für Bakterien bei der Herstellung pharmazeutischer Produkte | ––.10 |
-| 1904. 90 90 | Getreidekörner, gebrochen und <br>zubereitet Bemerkung: Zollansatz für Waren aus der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) (Freihandelsverordnung 1 vom 18. Juni 2008[^15]) und aus anderen Freihandelspartnern (Freihandelsverordnung 2 vom 27. Juni 1995[^16]): Fr. 4.80. | zur Herstellung von Cornflakes und dergleichen | 6.–– |
+| 1904. 90 90 | Getreidekörner, gebrochen und <br>zubereitet Bemerkung: Zollansatz für Waren aus der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) (Freihandelsverordnung 1 vom 18. Juni 2008[^16]) und aus anderen Freihandelspartnern (Freihandelsverordnung 2 vom 27. Juni 1995[^17]): Fr. 4.80. | zur Herstellung von Cornflakes und dergleichen | 6.–– |
 | 2001. 10 10 | Cornichons, in Behältnissen von mehr als 10 kg | zur industriellen Weiterverarbeitung | 3.–– |
 | 2001. 90 91 | Silberzwiebeln, in Behältnissen von mehr als 50 kg | zur industriellen Weiterverarbeitung | 3.— |
 | 2001. 90 98 | Peperoncini (*capsicum annuum L.*), in Behältnissen von mehr als 50 kg | zur industriellen Weiterverarbeitung | 3.— |
@@ -585,7 +585,7 @@ Anhang 2
 
 # Text des Verwendungsvorbehaltes (Art. 8 Abs. 1)
 
-Die gelieferte Ware wurde zu einem reduzierten Zollansatz eingeführt. Sie darf nur zu [[^17]] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss der Oberzolldirektion vorgängig gemeldet und die Differenz der Einfuhrabgaben muss nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vom 18. März 2005).
+Die gelieferte Ware wurde zu einem reduzierten Zollansatz eingeführt. Sie darf nur zu [[^18]] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss der Oberzolldirektion vorgängig gemeldet und die Differenz der Einfuhrabgaben muss nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vom 18. März 2005).
 
 # Text des Verwendungsvorbehaltes für Futtermittel für Zoo-,<br>Labor- und andere Tiere (Art. 17 Abs. 3)
 
@@ -599,14 +599,15 @@ Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Zie
 [^4]: Fassung gemäss Anhang 7 Ziff. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
 [^5]: SR 916.01
 [^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^7]: Fassung gemäss Anhang 7 Ziff. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
-[^8]: SR 916.01
-[^9]: Fassung gemäss Ziff. I der V des EFD vom 4. Aug. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 3503).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^11]: SR 916.112.231
-[^12]: Fassung gemäss Ziff. I der V des EFD vom 17. Juli 2009, in Kraft seit 1. Juli 2009 (AS 2009 3731).
-[^13]: [AS 1999 2474; 2004 81, 453, 1841, 2351, 2965, 3381, 4127, 4349, 4563, 4969; 2005 501, 727, 1247, 1827, 2125, 2509, 4237, 4567, 4729, 4955, 5731, 5733; 2006 75, 217, 1073, 1257, 1431, 2405, 2407, 2859, 3245, 3923, 4129, 4543, 5349, 5705; 2007 223, 279, 485, 731, 1301]
-[^14]: [AS 1996 2122; 1997 1476; 1999 1068]
-[^15]: SR 632.421.0
-[^16]: SR 632.319
-[^17]: Verwendungszweck, zu dem die Ware veranlagt wurde, einsetzen.
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^8]: Fassung gemäss Anhang 7 Ziff. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^9]: SR 916.01
+[^10]: Fassung gemäss Ziff. I der V des EFD vom 4. Aug. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 3503).
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^12]: SR 916.112.231
+[^13]: Fassung gemäss Ziff. I der V des EFD vom 17. Juli 2009, in Kraft seit 1. Juli 2009 (AS 2009 3731).
+[^14]: [AS 1999 2474; 2004 81, 453, 1841, 2351, 2965, 3381, 4127, 4349, 4563, 4969; 2005 501, 727, 1247, 1827, 2125, 2509, 4237, 4567, 4729, 4955, 5731, 5733; 2006 75, 217, 1073, 1257, 1431, 2405, 2407, 2859, 3245, 3923, 4129, 4543, 5349, 5705; 2007 223, 279, 485, 731, 1301]
+[^15]: [AS 1996 2122; 1997 1476; 1999 1068]
+[^16]: SR 632.421.0
+[^17]: SR 632.319
+[^18]: Verwendungszweck, zu dem die Ware veranlagt wurde, einsetzen.

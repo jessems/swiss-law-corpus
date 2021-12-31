@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20211201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> décembre 2021)
+du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Département fédéral des finances (DFF),
 
@@ -93,7 +93,7 @@ Le bénéficiaire doit en outre:
 
 ###### Art. 7 Preuve de l’emploi
 
-<sup>1</sup> Sur demande de l’administration des douanes, le bénéficiaire doit prouver qu’il a utilisé les marchandises conformément à l’engagement d’emploi.
+<sup>1</sup> Sur demande de l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^7], le bénéficiaire doit prouver qu’il a utilisé les marchandises conformément à l’engagement d’emploi.
 
 <sup>2</sup> S’il utilise les marchandises dans sa propre entreprise, il doit tenir des contrôles de fabrication ou apporter la preuve d’une autre manière appropriée.
 
@@ -138,8 +138,8 @@ Si les conditions du remboursement ne sont pas remplies ou ne le sont que partie
 
 Sont exonérées des droits de douane les marchandises visées dans:
 
-- a.[^7] l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^8], si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux»;
-- b.[^9] l’annexe 2, ch. 1, de l’ordonnance du DEFR[^10] du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard[^11] si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties des mentions «pour l’alimentation humaine», «pour usages techniques» ou «pour la fabrication de denrées alimentaires».
+- a.[^8] l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^9], si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux»;
+- b.[^10] l’annexe 2, ch. 1, de l’ordonnance du DEFR[^11] du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard[^12] si elles ont été taxées d’après les taux de droits de douane des lignes tarifaires assorties des mentions «pour l’alimentation humaine», «pour usages techniques» ou «pour la fabrication de denrées alimentaires».
 
 <sup>2</sup>
 
@@ -205,7 +205,7 @@ Sont réputés preuve de l’emploi:
   - 2. l’indication de la provenance des matières premières;
 - c. les documents de vente et de livraison.
 
-<sup>3</sup> Les documents de vente et de livraison des marchandises remises pour lesquelles un remboursement a été accordé ou sera accordé doivent être munis de la réserve d’emploi figurant dans l’annexe 2.[^12]
+<sup>3</sup> Les documents de vente et de livraison des marchandises remises pour lesquelles un remboursement a été accordé ou sera accordé doivent être munis de la réserve d’emploi figurant dans l’annexe 2.[^13]
 
 ###### Art. 18 Contrôle de fabrication et statistique des ventes
 
@@ -242,7 +242,7 @@ La statistique des ventes contient au moins les indications suivantes concernant
 
 ###### Art. 21 Contrôle
 
-L’administration des douanes peut, par des contrôles effectués à domicile, vérifier l’existence du droit au remboursement au sens de l’art. 19.
+L’OFDF peut, par des contrôles effectués à domicile, vérifier l’existence du droit au remboursement au sens de l’art. 19.
 
 ###### Art. 22 Assentiment préalable pour un autre emploi
 
@@ -324,8 +324,8 @@ Elle doit avoir lieu dans les délais suivants:
 
 Sont abrogées:
 
-- 1. l’ordonnance du 20 septembre 1999 sur les allégements douaniers[^13];
-- 2. l’ordonnance du 20 mai 1996 concernant le remboursement de droits de douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire et autres[^14].
+- 1. l’ordonnance du 20 septembre 1999 sur les allégements douaniers[^14];
+- 2. l’ordonnance du 20 mai 1996 concernant le remboursement de droits de douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire et autres[^15].
 
 ###### Art. 29 Entrée en vigueur
 
@@ -379,10 +379,10 @@ Annexe 1
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 1.50 |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 1.50 |
-| 1008. 60 39 | Triticale | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.50 |
-| 1008. 90 27 | Autres céréales | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 1.50 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | ––.50 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | ––.50 |
+| 1008. 60 39 | Triticale | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.50 |
+| 1008. 90 27 | Autres céréales | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | ––.50 |
 | 1102. 20 10 | Farine de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 51 | Farine de riz | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 61 | Farines d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
@@ -401,7 +401,7 @@ Annexe 1
 | 1104. 19 29 | Grains aplatis ou en flocons d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 19 99 | Grains aplatis ou en flocons d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 22 20 | Autres grains travaillés d’avoine | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 22 20 | Autres grains travaillés d’avoine | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 9.60 |
+| 1104. 22 20 | Autres grains travaillés d’avoine | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 10.20 |
 | 1104. 22 20 | Avoine de mouture, décortiquée, contenant environ 10 % de grains non décortiqués | pour la fabrication de produits de mouture finis pour l’alimentation humaine | —.60 |
 | 1104. 23 90 | Autres grains travaillés de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 23 90 | Gruaux de maïs, c.-à-d. grains de maïs grossièrement cassés (concassés) dégermés et mondés | pour la fabrication de corn flakes | —.20 |
@@ -410,7 +410,7 @@ Annexe 1
 | 1104. 29 18 | Autres grains travaillés de froment (blé), de seigle, de méteil ou de triticale, mondés ou perlés | pour usages techniques | 40.— |
 | 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.85 |
 | 1104. 29 22 | Autres grains travaillés de millet | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 6.–– |
+| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 5.40 |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 29 99 | Autres grains travaillés d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 30 89 | Germes de froment (blé) | pour dégraissage partiel pour l’alimentation humaine | 28.80 |
@@ -448,10 +448,10 @@ Annexe 1
 | 1508. 10 9090 1890 1990 9890 99 | Huile d’arachide et ses fractions, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
 | 1508. 10 9090 1890 1990 9890 99 | Huile d’arachide et ses fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
 | 1508. 90 98 | Huile d’arachide et ses fractions, même raffinées, mais non chimiquement modifiées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.15 |
-| 1509. 10 9110 9990 9190 99 | Huile d’olive et ses fractions, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
-| 1509. 10 9990 99 | Huile d’olive et ses fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
-| 1510. 00 9100 99 | Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives, même raffinées, mais non chimiquement modifiées, et mélanges de ces huiles ou fractions avec des huiles ou fractions du n<sup>o</sup> 1509 | pour usages techniques | 1.— |
-| 1510. 00 9100 99 | Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives, même raffinées, mais non chimiquement modifiées et mélanges de ces huiles ou fractions avec des huiles ou fractions du n<sup>o</sup> 1509 | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
+| 1509. 20 9120 9930 9130 9940 9140 9990 9190 99 | Huile d’olive et ses fractions, même raffinées, mais non chimiquement <br>modifiées | pour usages techniques | 1.–– |
+| 1509. 20 9930 9940 9990 99 | Huile d’olive et ses fractions, même raffinées, mais non chimiquement <br>modifiées | pour la fabrication <br>industrielle de produits <br>du numéro du tarif 2103.9000 | 1.–– |
+| 1510. 10 9090 9190 99 | Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives, même raffinées, mais non chimiquement modifiées, et mélanges de ces huiles ou fractions avec des huiles ou fractions du n<sup>o</sup> 1509 | pour usages techniques | 1.–– |
+| 1510. 10 9090 9190 99 | Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives, même raffinées, mais non chimiquement modifiées, et mélanges de ces huiles ou fractions avec des huiles ou fractions du n<sup>o</sup> 1509 | pour la fabrication <br>industrielle de produits <br>du numéro du tarif 2103.9000 | 1.–– |
 | 1511. 10 90 | Huile de palme, brute | pour la fabrication de produits du numéro du tarif 2104.1000 | —.10 |
 | 1511. 10 90 | Huile de palme, brute | pour la fabrication de pâtes à tartiner des numéros du tarif 2106.9050, 2106.9073 ou 2106.9074 | 6.— |
 | 1511. 10 9090 1890 1990 9890 99 | Huile de palme et ses fractions, semi‑raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
@@ -475,15 +475,15 @@ Annexe 1
 | 1514. 11 9019 9119 9991 9099 9199 99 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
 | 1514. 11 9019 9119 9991 9099 9199 99 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
 | 1514. 19 9199 91 | Huiles de colza, de navette ou de moutarde et leurs fractions, même raffinées, mais non chimiquement modifiées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.15 |
-| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Autres graisses et huiles végétales (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
+| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Autres graisses et huiles végétales <br>ou d’origine microbienne (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non <br>chimiquement modifiées | pour usages techniques | 1.–– |
 | 1515. 29 9129 9950 9150 9990 9890 99 | Graisses et huiles de maïs, sésame et autres huiles végétales et leurs fractions, même raffinées, mais non chimiquement modifiées | pour la fabrication industrielle de produits du numéro du tarif 2103.9000 | 1.— |
 | 1515. 19 9129 9130 9150 9190 1890 2890 3890 98 | Autres graisses et huiles végétales (y compris l’huile de jojoba) et leurs fractions, même raffinées, mais non chimiquement modifiées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.15 |
-| 1516. 10 9110 9920 9220 9320 9720 98 | Graisses et huiles animales ou végétales et leurs fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées | pour usages techniques | 1.— |
+| 1516. 10 9110 9920 9220 9320 9720 9830 9330 99 | Graisses et huiles animales, végétales ou d’origine microbienne et leurs <br>fractions, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées | pour usages techniques | 1.–– |
 | 1516. 10 9120 93 | Graisses et huiles animales ou végétales et leurs fractions, autres que les huiles de coco et de palmiste, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 132.70 |
 | 1516. 10 9120 93 | Graisses et huiles animales ou végétales et leurs fractions, autres que les huiles de coco et de palmiste, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, mais non autrement préparées, raffinées Remarque: L’allégement douanier n’est octroyé que si les fractions subissent un procédé de fabrication du fait de leur mélange avec d’autres matières de base et substances. Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas. | pour la fabrication de graisses et huiles alimentaires | 137.65 |
 | 1516. 10 9920 98 | Graisses et huiles animales ou végétales et leurs fractions, autres que les huiles de coco et de palmiste, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non autrement préparées | pour raffinage subséquent et puis fabrication de graisses et huiles alimentaires (Par raffinage subséquent, on entend une ou plusieurs des étapes suivantes du raffinage: désacidification, décoloration, désodorisation.) | 133.30 |
 | 1516. 10 9920 98 | Graisses et huiles animales ou végétales et leurs fractions, autres que les huiles de coco et de palmiste, partiellement ou totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, mais non autrement préparées, raffinées Remarque: L’allégement douanier n’est octroyé que si les fractions subissent un procédé de fabrication du fait de leur mélange avec d’autres matières de base et substances. Une simple refonte dans des récipients plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas. | pour la fabrication de graisses et huiles alimentaires | 138.30 |
-| 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 | Mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles, à l’état liquide | pour usages techniques | 1.— |
+| 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 | Mélanges ou préparations alimentaires de graisses ou d’huiles animales, <br>végétales ou d’origine microbienne <br>ou de fractions de différentes graisses ou huiles du présent chapitre, à l’état <br>liquide | pour usages techniques | 1.–– |
 | 1518. 00 19 | Mélanges d’huiles végétales non alimentaires | pour usages techniques | 1.— |
 | 1518. 00 97 | Mélanges non alimentaires de graisses animales | pour usages techniques | 1.— |
 | 1602. 50 98 | Viande de bœuf, cuite et congelée, <br>en cubes d’une longueur d’arête <br>d’environ 2 cm | pour la fabrication de soupe goulache | ––.10 |
@@ -492,7 +492,7 @@ Annexe 1
 | 1701. 12 0013 0014 00 | Sucre brut, à l’état solide, non travaillé, sans addition d’aromatisants ou de colorants | pour le raffinage | exempt |
 | 1702. 30 2930 38 | Glucose, à l’état solide, chimiquement pur ou non | pour usages techniques | ––.80 |
 | 1702. 30 48 | Sirop de glucose | utilisé comme substance nutritive pour les bactéries lors de la fabrication de produits pharmaceutiques | ––.10 |
-| 1904. 90 90 | Grains de céréales, concassés et préparés Remarque: Taux du droit de douane applicable aux marchandises provenant de l’Union européenne (UE) et de l’Association européenne de libre-échange (AELE) (ordonnance du 18 juin 2008 sur le libre-échange 1[^15]) et d’autres États partenaires de libre-échange (ordonnance du 27 juin 1995 sur le libre-échange 2[^16]): Fr. 4.80. | pour la fabrication de corn flakes et produits similaires | 6.–– |
+| 1904. 90 90 | Grains de céréales, concassés et préparés Remarque: Taux du droit de douane applicable aux marchandises provenant de l’Union européenne (UE) et de l’Association européenne de libre-échange (AELE) (ordonnance du 18 juin 2008 sur le libre-échange 1[^16]) et d’autres États partenaires de libre-échange (ordonnance du 27 juin 1995 sur le libre-échange 2[^17]): Fr. 4.80. | pour la fabrication de corn flakes et produits similaires | 6.–– |
 | 2001. 10 10 | Cornichons, en récipients excédant 10 kg | pour la mise en œuvre industrielle | 3.–– |
 | 2001. 90 91 | Oignons perlés, en récipients excédant 50 kg | pour la mise en œuvre industrielle | 3.— |
 | 2001. 90 98 | Peperoncini *(capsicum annuum L.)*, en récipients de plus de 50 kg | pour la mise en œuvre industrielle | 3.— |
@@ -585,7 +585,7 @@ Annexe 2
 
 # Texte de la réserve d’emploi (art. 8, al. 1)
 
-La marchandise livrée a été importée à un taux de droits de douane réduit. Elle ne peut être utilisée que pour [[^17]]. Toute modification de l’emploi doit être annoncée préalablement à la Direction générale des douanes, et la différence de droits de douane doit être acquittée a posteriori (art. 14 et 26 LD).
+La marchandise livrée a été importée à un taux de droits de douane réduit. Elle ne peut être utilisée que pour [[^18]]. Toute modification de l’emploi doit être annoncée préalablement à la Direction générale des douanes, et la différence de droits de douane doit être acquittée a posteriori (art. 14 et 26 LD).
 
 # Texte de la réserve d’emploi pour les fourrages destinés aux animaux de jardins zoologiques, de laboratoire et autres (art. 17, al. 3)
 
@@ -599,14 +599,15 @@ Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovin
 [^4]: Nouvelle teneur selon l’annexe 7 ch. 2 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 [^5]: RS 916.01
 [^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: Nouvelle teneur selon l’annexe 7 ch. 2 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-[^8]: RS 916.01
-[^9]: Nouvelle teneur selon le ch. I de l’O du DFF du 4 août 2010, en vigueur depuis le 1er sept. 2010 (RO 2010 3503).
-[^10]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^11]: RS 916.112.231
-[^12]: Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 3731).
-[^13]: [RO 1999 2474, 2001 129 1070, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485 731 1301]
-[^14]: [RO 1996 2122, 1997 1476, 1999 1068]
-[^15]: RS 632.421.0
-[^16]: RS 632.319
-[^17]: Inscrire l’emploi en vue duquel la marchandise a été taxée.
+[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouvelle teneur selon l’annexe 7 ch. 2 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^9]: RS 916.01
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFF du 4 août 2010, en vigueur depuis le 1er sept. 2010 (RO 2010 3503).
+[^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^12]: RS 916.112.231
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le 1er juil. 2009 (RO 2009 3731).
+[^14]: [RO 1999 2474; 2001 129, 1070; 2004 81, 453, 1841, 2351, 2965, 3381, 4127, 4349, 4563, 4969; 2005 501, 727, 1247, 1827, 2125, 2509, 4237, 4567, 4729, 4955, 5731, 5733; 2006 75, 217, 1073, 1257, 1431, 2405, 2407, 2859, 3245, 3923, 4129, 4543, 5349, 5705; 2007 223, 279, 485, 731, 1301]
+[^15]: [RO 1996 2122; 1997 1476; 1999 1068]
+[^16]: RS 632.421.0
+[^17]: RS 632.319
+[^18]: Inscrire l’emploi en vue duquel la marchandise a été taxée.
