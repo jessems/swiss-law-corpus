@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.12"
 title: "Verordnung über die Informatikplattform für die Einwohnerregisterdaten"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/30887/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6393"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 114.21.12
 Verordnung über die Informatikplattform für die
 Einwohnerregisterdaten
-vom 14.06.2010 (Fassung in Kraft getreten am 01.07.2016)
+vom 14.06.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Änderung vom 16. November 2009 des Gesetzes vom 23.
@@ -58,14 +58,14 @@ Art. 3
 Zugriff auf die Daten der kantonalen Informatikplattform – Verfahrensablauf
 1
 Das Amt unterbreitet die vollständig ausgefüllten Gesuche der kantonalen
-Aufsichtsbehörde für Öffentlichkeit und Datenschutz zur Stellungnahme. Im
-Fall eines Gesuchs betreffend Austausch der Daten muss es ebenfalls die
+Behörde für Öffentlichkeit, Datenschutz und Mediation zur Stellungnahme.
+Im Fall eines Gesuchs betreffend Austausch der Daten muss es ebenfalls die
 Stellungnahme des Amts für Informatik und Telekommunikation zur technischen Machbarkeit des Gesuchs und zum Kostenvoranschlag einholen.
 2
 Es leitet danach das Gesuch zusammen mit der oben erwähnten Stellungnahme an die Sicherheits- und Justizdirektion (die Direktion) zum Entscheid
 weiter.
 3
-Der Entscheid wird dem Gesuchsteller zugestellt und der kantonalen Aufsichtsbehörde für Öffentlichkeit und Datenschutz, dem Amt sowie dem Amt
+Der Entscheid wird dem Gesuchsteller zugestellt und der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation, dem Amt sowie dem Amt
 für Informatik und Telekommunikation mitgeteilt.
 4
 Das Verfahren ist kostenlos. Falls jedoch Arbeiten unternommen werden
@@ -80,8 +80,7 @@ Zugriff auf die Daten der kantonalen Informatikplattform – Gültigkeitsdauer u
 1
 Die Bewilligung ist unbefristet.
 2
-Das Amt prüft in Zusammenarbeit mit der kantonalen Aufsichtsbehörde für
-Öffentlichkeit und Datenschutz regelmässig die erteilten Bewilligungen.
+Das Amt prüft in Zusammenarbeit mit der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation regelmässig die erteilten Bewilligungen.
 3
 Entspricht das Zugriffsrecht nicht mehr den gesetzlichen Anforderungen, so
 teilt das Amt dies der Direktion mit; die Direktion kann die Bewilligung entziehen.
@@ -142,41 +141,62 @@ Beschluss
 18.12.2012
 21.06.2016
 21.06.2016
+31.01.2022
+31.01.2022
+31.01.2022
 
 Berührtes Element
 Erlass
 Art. 5
 Art. 2
 Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+Art. 4 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.07.2010
 01.01.2013
 01.07.2016
 01.07.2016
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2010_068
 2012_129
 2016_087
 2016_087
+2022_010
+2022_010
+2022_010
 
 Inkrafttreten
 01.07.2010
 01.07.2016
 01.07.2016
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2013
 
 Quelle (ASF seit 2002)
 2010_068
 2016_087
 2016_087
+2022_010
+2022_010
+2022_010
 2012_129
 
 Änderungstabelle – Nach Artikel
@@ -184,10 +204,16 @@ Berührtes Element
 Erlass
 Art. 2
 Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+Art. 4 Abs. 2
 Art. 5
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -196,6 +222,9 @@ Beschluss
 14.06.2010
 21.06.2016
 21.06.2016
+31.01.2022
+31.01.2022
+31.01.2022
 18.12.2012
 
 4

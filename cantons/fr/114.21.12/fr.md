@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.12"
 title: "Verordnung über die Informatikplattform für die Einwohnerregisterdaten"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/30887/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6393"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 114.21.12
 Ordonnance relative à la plate-forme informatique
 contenant les données des registres des habitants
-du 14.06.2010 (version entrée en vigueur le 01.07.2016)
+du 14.06.2010 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la modification du 16 novembre 2009 de la loi du 23 mai 1986 sur le
@@ -60,14 +60,14 @@ Art. 3
 Droit d'accès aux données de la plate-forme cantonale – Déroulement de la procédure
 1
 Lorsque la demande est complète, le Service requiert le préavis de l'Autorité
-cantonale de la transparence et de la protection des données. En cas de demande d'interfaçage, il doit également requérir le préavis du Service de l'informatique et des télécommunications quant à la faisabilité technique de la
-demande et à l'évaluation des coûts.
+cantonale de la transparence, de la protection des données et de la médiation.
+En cas de demande d'interfaçage, il doit également requérir le préavis du Service de l'informatique et des télécommunications quant à la faisabilité technique de la demande et à l'évaluation des coûts.
 2
 Il transmet ensuite la demande, accompagnée du préavis précité, à la Direction de la sécurité et de la justice (ci-après: la Direction) pour décision.
 3
 La décision notifiée au requérant ou à la requérante est communiquée à
-l'Autorité cantonale de la transparence et de la protection des données, au
-Service et au Service de l'informatique et des télécommunications.
+l'Autorité cantonale de la transparence, de la protection des données et de la
+médiation, au Service et au Service de l'informatique et des télécommunications.
 4
 La procédure est gratuite. Toutefois, si des travaux doivent être entrepris
 pour satisfaire à la demande, les frais y relatifs sont à la charge du requérant
@@ -83,8 +83,8 @@ de validité et retrait de l'autorisation
 1
 La durée de validité de l'autorisation n'est pas limitée.
 2
-Le Service procède, à intervalles réguliers, au contrôle des autorisations délivrées, en collaboration avec l'Autorité cantonale de la transparence et de la
-protection des données.
+Le Service procède, à intervalles réguliers, au contrôle des autorisations délivrées, en collaboration avec l'Autorité cantonale de la transparence, de la
+protection des données et de la médiation.
 3
 Lorsque le droit d'accès ne correspond plus aux exigences légales, il en informe la Direction, qui peut retirer l'autorisation concernée.
 4
@@ -148,15 +148,24 @@ Elément touché
 18.12.2012
 21.06.2016
 21.06.2016
+31.01.2022
+31.01.2022
+31.01.2022
 
 Acte
 Art. 5
 Art. 2
 Art. 3
+Art. 3 al. 1
+Art. 3 al. 3
+Art. 4 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -167,6 +176,9 @@ vigueur
 01.01.2013
 01.07.2016
 01.07.2016
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -175,6 +187,9 @@ vigueur
 01.07.2010
 01.07.2016
 01.07.2016
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2013
 
 Source (ROF depuis 2002)
@@ -183,12 +198,18 @@ Source (ROF depuis 2002)
 2012_129
 2016_087
 2016_087
+2022_010
+2022_010
+2022_010
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2
 Art. 3
+Art. 3 al. 1
+Art. 3 al. 3
+Art. 4 al. 2
 Art. 5
 
 Type de
@@ -197,11 +218,17 @@ acte de base
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 Adoption
 14.06.2010
 21.06.2016
 21.06.2016
+31.01.2022
+31.01.2022
+31.01.2022
 18.12.2012
 
 4
@@ -209,4 +236,7 @@ Adoption
 2010_068
 2016_087
 2016_087
+2022_010
+2022_010
+2022_010
 2012_129
