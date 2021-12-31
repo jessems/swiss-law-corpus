@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/577"
 title: "Loi fédérale du 19 mars 2010 concernant la redevance pour l'utilisation des routes nationales (Loi sur la vignette autoroutière, LVA)"
 short: "LVA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-577-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-577-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>concernant la redevance pour l’utilisation des routes nation
 
 (Loi sur la vignette autoroutière, LVA)
 
-du 19 mars 2010 (Etat le 1<sup>er</sup> janvier 2020)
+du 19 mars 2010 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -98,7 +98,7 @@ Elle n’est plus valable dans les cas suivants:
 
 ###### Art. 9 Compétence en matière de perception
 
-<sup>1</sup> L’Administration fédérale des douanes (AFD) émet les vignettes. Elle perçoit la redevance à la frontière et à l’étranger.
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) émet les vignettes. Il perçoit la redevance à la frontière et à l’étranger.[^7]
 
 <sup>2</sup> Les cantons perçoivent la redevance sur le territoire suisse.
 
@@ -106,7 +106,7 @@ Elle n’est plus valable dans les cas suivants:
 
 ###### Art. 10
 
-<sup>1</sup> Le produit net de la redevance est utilisé selon les dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire[^7].
+<sup>1</sup> Le produit net de la redevance est utilisé selon les dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire[^8].
 
 <sup>2</sup> Le produit net correspond au produit après déduction des indemnités prévues par l’art. 19.
 
@@ -116,10 +116,10 @@ Elle n’est plus valable dans les cas suivants:
 
 Les contrôles relatifs à la redevance sont exercés par:
 
-- a. l’AFD, à la frontière;
+- a. l’OFDF[^9], à la frontière;
 - b. les cantons, sur le territoire suisse.
 
-###### Art. 12[^8] Sûreté
+###### Art. 12[^10] Sûreté
 
 Si une personne non domiciliée en Suisse conteste, lors d’un contrôle, l’assujettissement à la redevance ou qu’elle ne paie pas immédiatement la redevance, elle doit déposer les montants correspondants ou fournir une autre sûreté appropriée.
 
@@ -133,27 +133,27 @@ Si une personne non domiciliée en Suisse conteste, lors d’un contrôle, l’a
 
 # Section 7 Dispositions pénales
 
-###### Art. 14 Délits et contraventions[^9]
+###### Art. 14 Délits et contraventions[^11]
 
 <sup>1</sup> Quiconque, en violation des art. 3 à 5, 7 et 8, emprunte, intentionnellement ou par négligence, une route nationale soumise à la redevance au volant d’un véhicule ou utilise la vignette de manière contraire à ces dispositions est puni d’une amende de 200 francs.
 
-<sup>2</sup> …[^10]
+<sup>2</sup> ...[^12]
 
-<sup>3</sup> L’art. 245 du code pénal[^11] est applicable.
+<sup>3</sup> L’art. 245 du code pénal[^13] est applicable.
 
-###### Art. 15[^12] Poursuite pénale par l’AFD
+###### Art. 15[^14] Poursuite pénale par l’OFDF
 
-<sup>1</sup> L’AFD poursuit et juge les contraventions qui relèvent de sa compétence (art. 11, let. a). Les infractions à l’art. 245 du code pénal[^13] sont poursuivies et jugées par les cantons.
+<sup>1</sup> L’OFDF poursuit et juge les contraventions qui relèvent de sa compétence (art. 11, let. a). Les infractions à l’art. 245 du code pénal[^15] sont poursuivies et jugées par les cantons.
 
-<sup>2</sup> La procédure est régie par la loi du 18 mars 2016 sur les amendes d’ordre[^14].
+<sup>2</sup> La procédure est régie par la loi du 18 mars 2016 sur les amendes d’ordre[^16].
 
-<sup>3</sup> Si le prévenu refuse la procédure de l’amende d’ordre ou qu’il ne paie pas l’amende dans un délai de 30 jours, l’AFD poursuit et juge la contravention conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^15].
+<sup>3</sup> Si le prévenu refuse la procédure de l’amende d’ordre ou qu’il ne paie pas l’amende dans un délai de 30 jours, l’OFDF poursuit et juge la contravention conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^17].
 
 ###### Art. 16 Poursuite pénale par les cantons
 
 <sup>1</sup> Les cantons poursuivent les contraventions qui relèvent de leur compétence (art. 11, let. b).
 
-<sup>2</sup> et <sup>3</sup> …[^16]
+<sup>2</sup> et <sup>3</sup> ...[^18]
 
 <sup>4</sup> Le produit des amendes revient aux cantons.
 
@@ -169,13 +169,13 @@ La poursuite pénale des contraventions et la peine encourue pour ces dernières
 
 <sup>2</sup> Il peut conclure des accords internationaux portant sur la coopération transfrontalière avec des autorités étrangères en vue d’assurer la perception de la redevance.
 
-<sup>3</sup> Le Département fédéral des finances peut, par contrat, transmettre à des tiers, entièrement ou partiellement, le contrôle et la poursuite pénale dans la procédure de l’amende d’ordre.[^17]
+<sup>3</sup> Le Département fédéral des finances peut, par contrat, transmettre à des tiers, entièrement ou partiellement, le contrôle et la poursuite pénale dans la procédure de l’amende d’ordre.[^19]
 
-<sup>4</sup> L’AFD et les cantons peuvent, par contrat, transmettre à des tiers, entièrement ou partiellement, la perception de la redevance.
+<sup>4</sup> L’OFDF et les cantons peuvent, par contrat, transmettre à des tiers, entièrement ou partiellement, la perception de la redevance.
 
 ###### Art. 19 Indemnisation
 
-L’AFD, les cantons et les tiers mandatés reçoivent une indemnité pour leurs prestations. Cette indemnité est fixée par le Département fédéral des finances.
+L’OFDF, les cantons et les tiers mandatés reçoivent une indemnité pour leurs prestations. Cette indemnité est fixée par le Département fédéral des finances.
 
 ###### Art. 20 Référendum et entrée en vigueur
 
@@ -183,7 +183,7 @@ L’AFD, les cantons et les tiers mandatés reçoivent une indemnité pour leurs
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2011[^18]
+Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2011[^20]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -191,15 +191,17 @@ Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2011[^18]
 [^4]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 30 sept. 2016 sur le fonds pour les routes nationales et pour le trafic d’agglomération, en vigueur depuis le 1er janv. 2020 (RO 2017 6825; FF 2015 1899).
 [^5]: FF 2017 7391
 [^6]: RS 641.81
-[^7]: RS 725.116.2
-[^8]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^9]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^10]: Abrogé par l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^11]: RS 311.0
-[^12]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020, sous réserve de l’al. 1 en vigueur depuis le 1er janv. 2018 (RO 2017 6559, 2019 527; FF 2015 909).
+[^7]: Nouvelle teneur selon le ch. I 27 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^8]: RS 725.116.2
+[^9]: Nouvelle expression selon le ch. I 27 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^11]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^12]: Abrogé par l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
 [^13]: RS 311.0
-[^14]: RS 314.1
-[^15]: RS 313.0
-[^16]: Abrogés par l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^17]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^18]: ACF du 24 août 2011
+[^14]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020, sous réserve de l’al. 1 en vigueur depuis le 1er janv. 2018 (RO 2017 6559, 2019 527; FF 2015 909).
+[^15]: RS 311.0
+[^16]: RS 314.1
+[^17]: RS 313.0
+[^18]: Abrogés par l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^19]: Nouvelle teneur selon l’annexe ch. II 2 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^20]: ACF du 24 août 2011
