@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20200701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>réglant la mise sur le marché de produits fabriqués selon des p
 
 (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)
 
-du 19 mai 2010 (Etat le 1<sup>er</sup> juillet 2020)
+du 19 mai 2010 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -47,7 +47,7 @@ Font exception au principe fixé à l’art. 16*a*, al. 1, LETC:
 - a.
   les produits suivants qui sont traités avec des produits chimiques ou qui en contiennent:
   - 1. les peintures et les vernis contenant du plomb ainsi que les produits traités avec ces peintures et vernis (annexe 2.8 de l’O du 18 mai 2005 sur la réduction des risques liés aux produits chimiques, ORRChim[^2]),
-  - 2.[^3] ...
+  - 2.[^3] …
   - 3.[^4] les substances et les préparations dangereuses dont l’étiquette ne fait pas mention du fabricant conformément à l’art. 10, al. 3, let. a, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^5], de même que les substances et les préparations visées à l’art. 19 OChim dont la fiche de données de sécurité n’est pas conforme à l’annexe 2, ch. 3.2, OChim,
   - 4.[^6] les substances stables dans l’air ainsi que les préparations et les produits qui ne satisfont pas aux exigences énoncées aux annexes 1.5, 2.3, 2.9, 2.10, 2.11 et 2.12 ORRChim,
   - 5. le bois et les matériaux en bois qui ne satisfont pas aux exigences énoncées aux annexes 2.4, ch. 1, et 2.17 ORRChim,
@@ -76,34 +76,28 @@ Font exception au principe fixé à l’art. 16*a*, al. 1, LETC:
     - – la loi du 24 juin 1902 sur les installations électriques[^27]
     - – l’ordonnance du 5 décembre 1994 sur les installations électriques des chemins de fer[^28]
     - – les dispositions d’exécution des actes législatifs mentionnés au présent chiffre,
-  - 3.[^29]
-    les appareils suivants, jusqu’à 350 kW de puissance calorifique, dans la mesure où ils ne satisfont pas aux exigences prévues à l’annexe 4 de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^30], ne sont pas couverts par une norme technique harmonisée selon l’art. 12 de la loi fédérale du 21 mars 2014 sur les produits de construction (LPCo)[^31] et ne font pas l’objet d’une évaluation technique fondée sur un document d’évaluation européen au sens de l’art. 13 LPCo:
-    - – [^32] ...
-    - – [^33] ...
-    - – [^34] ...
-    - – [^35] ...
-    - – les installations de combustion à bois ou à charbon; les deux dernières conditions de la phrase introductive ne s’appliquent pas à ces installations, dans la mesure où les États membres de l’Espace économique européen peuvent édicter des prescriptions nationales relatives aux émissions et au rendement divergentes du règlement (UE) 2015/1185[^36],
-  - 4. les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux précieux[^37] qui ne sont pas conformes aux prescriptions concernant les titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
-  - 5.[^38]
-    les appareils suivants qui ne respectent pas les prescriptions techniques prévues aux art. 3 à 8 et aux annexes 1.1, 1.3, 1.15, 1.21, 2.4 et 3.2 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique<sup>[^39]</sup>:
+  - 3.[^29] …
+  - 4. les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux précieux[^30] qui ne sont pas conformes aux prescriptions concernant les titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
+  - 5.[^31]
+    les appareils suivants qui ne respectent pas les prescriptions techniques prévues aux art. 3 à 8 et aux annexes 1.1, 1.3, 1.15, 1.21, 2.4 et 3.2 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique<sup>[^32]</sup>:
     - – les appareils de réfrigération et les congélateurs alimentés par le secteur et les combinaisons de tels appareils
     - – les sèche-linge domestiques à tambour alimentés par le secteur
     - – les ballons d’eau chaude ayant un volume de stockage ≤500 litres
     - – les appareils de réfrigération de boissons disposant d’une fonction de vente directe, les armoires frigorifiques verticales ou mixtes de supermarché et les congélateurs verticaux ou mixtes de supermarché
     - – les décodeurs (set-top box) complexes alimentés par le secteur
     - – les machines à café domestiques alimentées par le secteur,
-  - 6.[^40] les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur la déclaration concernant le bois et les produits en bois[^41] qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2 à 4 de ladite ordonnance,
-  - 7.[^42] les machines de chantier visées à l’art. 19*a* de l’OPair[^43], si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
-  - 8.[^44] Les fourrures et les produits de la pelleterie soumis aux dispositions de l’ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des produits de la pelleterie[^45] qui ne respectent pas les art. 2*a* à 7 de ladite ordonnance,
-  - 9.[^46] les compteurs d’électricité autres que les compteurs d’énergie active, pour lesquels le Département fédéral de justice et police a édicté des prescriptions selon l’art. 33 de l’ordonnance du 15 février 2006 sur les instruments de mesure[^47], notamment les compteurs pour la mesure de l’énergie réactive, la mesure de la puissance ou l’établissement de la courbe de charge,
-  - 10.[^48] les granulés et les briquettes de bois à l’état naturel dans la mesure où ils ne remplissent pas les exigences au sens de l’annexe 5, ch. 32 OPair.
+  - 6.[^33] les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur la déclaration concernant le bois et les produits en bois[^34] qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2 à 4 de ladite ordonnance,
+  - 7.[^35] les machines de chantier visées à l’art. 19*a* de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^36], si elles ne satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
+  - 8.[^37] Les fourrures et les produits de la pelleterie soumis aux dispositions de l’ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des produits de la pelleterie[^38] qui ne respectent pas les art. 2*a* à 7 de ladite ordonnance,
+  - 9.[^39] les compteurs d’électricité autres que les compteurs d’énergie active, pour lesquels le Département fédéral de justice et police a édicté des prescriptions selon l’art. 33 de l’ordonnance du 15 février 2006 sur les instruments de mesure[^40], notamment les compteurs pour la mesure de l’énergie réactive, la mesure de la puissance ou l’établissement de la courbe de charge,
+  - 10.[^41] les granulés et les briquettes de bois à l’état naturel dans la mesure où ils ne remplissent pas les exigences au sens de l’annexe 5, ch. 32 OPair.
 
 ###### Art. 3 Vérification des exceptions énumérées à l’art. 2
 
 Les exceptions énumérées à l’art. 2 sont vérifiées:
 
 - a. par le département compétent pour la prescription technique suisse pertinente, lorsque l’Union européenne (UE) édicte de nouvelles prescriptions harmonisées dans les domaines mentionnés à l’art. 2 ou qu’elle modifie celles en place;
-- b. par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^49].
+- b. par le Conseil fédéral, tous les cinq ans, sur proposition du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^42].
 
 # Section 3 Denrées alimentaires
 
@@ -131,7 +125,7 @@ La demande contient:
 
 <sup>3</sup> Est réputée preuve au sens de l’al. 2, let. e, une déclaration de l’auteur de la demande selon laquelle la denrée alimentaire est conforme aux prescriptions techniques déterminantes en vertu de l’art. 16*a*, al. 1, let. a, LETC; les actes législatifs correspondants et leurs références officielles doivent être indiqués.
 
-<sup>4</sup> La demande doit être rédigée dans une des langues officielles de la Confédération. Les données et les documents peuvent être rédigés en anglais et envoyés sur support électronique plutôt que sur support papier. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^50] peut exiger que les prescriptions techniques déterminantes soient traduites dans une des langues officielles de la Confédération ou en anglais.
+<sup>4</sup> La demande doit être rédigée dans une des langues officielles de la Confédération. Les données et les documents peuvent être rédigés en anglais et envoyés sur support électronique plutôt que sur support papier. L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^43] peut exiger que les prescriptions techniques déterminantes soient traduites dans une des langues officielles de la Confédération ou en anglais.
 
 ###### Art. 5 Vérification de la demande
 
@@ -151,10 +145,10 @@ La demande contient:
 
 Sont réservées:
 
-- a. les dispositions concernant la mise en avant de la provenance suisse selon la loi du 28 août 1992 sur la protection des marques[^51];
-- b. les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^52].
+- a. les dispositions concernant la mise en avant de la provenance suisse selon la loi du 28 août 1992 sur la protection des marques[^44];
+- b. les dispositions concernant la protection des appellations d’origine et des indications géographiques des produits agricoles et des produits agricoles transformés de l’ordonnance du 28 mai 1997 sur les AOP et les IGP[^45].
 
-###### Art. 6a[^53] Information sur le produit pour les denrées alimentaires fabriquées en Suisse selon des prescriptions techniques étrangères et mises sur le marché suisse
+###### Art. 6a[^46] Information sur le produit pour les denrées alimentaires fabriquées en Suisse selon des prescriptions techniques étrangères et mises sur le marché suisse
 
 Si une denrée alimentaire est fabriquée en Suisse selon des prescriptions techniques étrangères et mise sur le marché suisse, l’information à fournir en vertu de l’art. 16*e*, al. 1, let. b, LETC doit être complétée comme suit:
 
@@ -171,7 +165,7 @@ Si une denrée alimentaire est fabriquée en Suisse selon des prescriptions tech
 
 <sup>4</sup> Le rejet d’une demande est établi sous la forme d’une décision individuelle; le SECO en est informé.
 
-<sup>5</sup> Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^54].
+<sup>5</sup> Au surplus, la procédure d’autorisation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^47].
 
 ###### Art. 8 Contenu des décisions de portée générale
 
@@ -207,13 +201,13 @@ La décision de portée générale s’applique aux denrées alimentaires simila
 
 <sup>2</sup> Si les prescriptions techniques faisant l’objet d’une décision de portée générale sur des denrées alimentaires sont modifiées de telle sorte que des intérêts publics visés à l’art. 4, al. 4, let. a à e, LETC sont menacés, l’OSAV révoque la décision de portée générale.
 
-###### Art. 10a[^55] Autorisations exclues pour certains produits agricoles
+###### Art. 10a[^48] Autorisations exclues pour certains produits agricoles
 
 Aucune autorisation prévue à l’art. 16*c* LETC n’est délivrée aux producteurs en Suisse pour les produits agricoles suivants:
 
-- a. les produits agricoles et les denrées alimentaires qui en sont issues désignés conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»[^56];
-- b.[^57] le vin soumis à l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^58];
-- c. les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique[^59].
+- a. les produits agricoles et les denrées alimentaires qui en sont issues désignés conformément à l’ordonnance du 25 mai 2011 sur les dénominations «montagne» et «alpage»[^49];
+- b.[^50] le vin soumis à l’ordonnance du DFI du 16 décembre 2016 sur les boissons[^51];
+- c. les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique[^52].
 
 ###### Art. 11 Émolument
 
@@ -291,19 +285,19 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>1</sup> Les allégations de santé relatives aux denrées alimentaires mises sur le marché conformément à l’art. 16*a*, al. 1, LETC sont régies par les prescriptions de la législation sur les denrées alimentaires jusqu’au 31 décembre 2010.
 
-<sup>1bis</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.[^60]
+<sup>1bis</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2011.[^53]
 
-<sup>1ter</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.[^61]
+<sup>1ter</sup> La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.[^54]
 
-<sup>1quater</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.[^62]
+<sup>1quater</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.[^55]
 
-<sup>1quinquies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.[^63]
+<sup>1quinquies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.[^56]
 
-<sup>1sexies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.[^64]
+<sup>1sexies</sup> La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.[^57]
 
-<sup>2</sup> Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des moteurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie[^65].
+<sup>2</sup> Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des moteurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie[^58].
 
-<sup>3</sup> Après l’entrée en vigueur de l’art. 6*a*, les denrées alimentaires qui ont été étiquetées selon le droit en vigueur peuvent encore être distribuées au consommateur jusqu’à l’épuisement des stocks.[^66]
+<sup>3</sup> Après l’entrée en vigueur de l’art. 6*a*, les denrées alimentaires qui ont été étiquetées selon le droit en vigueur peuvent encore être distribuées au consommateur jusqu’à l’épuisement des stocks.[^59]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -317,7 +311,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^67]
+…[^60]
 
 [^1]: RS 946.51
 [^2]: RS 814.81
@@ -347,42 +341,35 @@ Annexe
 [^26]: RS 742.141.11
 [^27]: RS 734.0
 [^28]: [RO 1995 1024, 1997 1008 annexe ch. 5 1016 annexe 5, 1998 54 annexe ch. 6, 2000 741 art. 10 ch. 1 762 ch. II 5, 2009 6243 annexe 3 ch. 6. RO 2011 6233 annexe 2 ch. I]
-[^29]: Nouvelle teneur selon le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015 (RO 2015 4171).
-[^30]: RS 814.318.142.1
-[^31]: RS 933.0
-[^32]: Abrogé par le ch. III de l’O du 11 avr. 2018, avec effet au 26 sept. 2018 (RO 2018 1687).
-[^33]: Abrogé par le ch. III de l’O du 11 avr. 2018, avec effet au 26 sept. 2018 (RO 2018 1687).
-[^34]: Abrogé par le ch. III de l’O du 11 avr. 2018, avec effet au 26 sept. 2018 (RO 2018 1687).
-[^35]: Abrogé par le ch. III de l’O du 11 avr. 2018, avec effet au 26 sept. 2018 (RO 2018 1687).
-[^36]: Règlement (UE) 2015/1185 de la Commission du 24 avril 2015 portant application de la directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage décentralisés à combustible solide. Nouvelle teneur selon JO L 193 du 21.7.2015, p. 1.
-[^37]: RS 941.31
-[^38]: Nouvelle teneur selon le ch. III de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
-[^39]: RS 730.02
-[^40]: Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
-[^41]: RS 944.021
-[^42]: Introduit par le ch. I 4 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de l’environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
-[^43]: RS 814.318.142.1
-[^44]: Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures (RO 2013 579). Nouvelle teneur selon le ch. II de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
-[^45]: RS 944.022
-[^46]: Introduit par le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3121).
-[^47]: RS 941.210
-[^48]: Introduit par le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015 (RO 2015 4171).
-[^49]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^50]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^51]: RS 232.11
-[^52]: RS 910.12
-[^53]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2701).
-[^54]: RS 172.021
-[^55]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
-[^56]: RS 910.19
-[^57]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2631).
-[^58]: RS 817.022.12
-[^59]: RS 910.18
-[^60]: Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4611).
-[^61]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
-[^62]: Introduit par le ch. II de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6809).
-[^63]: Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3669).
-[^64]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016 (RO 2016 2701).
-[^65]: RS 730.01
-[^66]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4421).
-[^67]: Les mod. peuvent être consultées au RO 2010 2631.
+[^29]: Abrogé par le ch. III de l’O du 11 avr. 2018, avec effet au 1er janv. 2022 (RO 2018 1687).
+[^30]: RS 941.31
+[^31]: Nouvelle teneur selon le ch. III de l’O du 22 avr. 2020, en vigueur depuis le 15 mai 2020 (RO 2020 1415).
+[^32]: RS 730.02
+[^33]: Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
+[^34]: RS 944.021
+[^35]: Introduit par le ch. I 4 de l’O du 29 juin 2011 sur des adaptations d’O dans le domaine de l’environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
+[^36]: RS 814.318.142.1
+[^37]: Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures (RO 2013 579). Nouvelle teneur selon le ch. II de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 611).
+[^38]: RS 944.022
+[^39]: Introduit par le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3121).
+[^40]: RS 941.210
+[^41]: Introduit par le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015 (RO 2015 4171).
+[^42]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^43]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^44]: RS 232.11
+[^45]: RS 910.12
+[^46]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 2701).
+[^47]: RS 172.021
+[^48]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
+[^49]: RS 910.19
+[^50]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2631).
+[^51]: RS 817.022.12
+[^52]: RS 910.18
+[^53]: Introduit par le ch. III de l’O du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4611).
+[^54]: Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5821).
+[^55]: Introduit par le ch. II de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6809).
+[^56]: Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3669).
+[^57]: Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016 (RO 2016 2701).
+[^58]: RS 730.01
+[^59]: Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4421).
+[^60]: Les mod. peuvent être consultées au RO 2010 2631.
