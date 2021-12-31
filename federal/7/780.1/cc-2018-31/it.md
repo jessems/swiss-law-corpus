@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/31"
 title: "Legge federale del 18 marzo 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT)"
 short: "LSCPT"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-31-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>sulla sorveglianza della corrispondenza postale<br>e del traffico delle telecomunicazioni<br>(LSCPT)
 
-del 18 marzo 2016 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 18 marzo 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -284,7 +284,7 @@ I fornitori di servizi di telecomunicazione trasmettono al Servizio le indicazio
 
 <sup>2</sup> Stabilisce la forma e le modalità di conservazione delle domande di informazioni.
 
-<sup>3</sup> Può prevedere che le autorità di cui all’articolo 15 abbiano accesso mediante procedura di richiamo ai dati di cui agli articoli 21 e 22 e che la comunicazione dei dati avvenga gratuitamente e 24 ore su 24.
+<sup>3</sup> Può prevedere che le autorità di cui all’articolo 15 abbiano accesso in ogni momento mediante procedura di richiamo ai dati di cui agli articoli 21 e 22.[^29]
 
 ###### Art. 24 Informazioni precedenti un ordine di sorveglianza
 
@@ -416,7 +416,7 @@ Una persona è considerata scomparsa se:
 - a. il suo luogo di soggiorno non è noto o è eccessivamente difficile da stabilire; e
 - b. indizi fondati fanno ritenere che la sua salute o la sua vita sono in grave pericolo.
 
-<sup>3</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^29] se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo l’articolo 269<sup>bis</sup> CPP.
+<sup>3</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^30] se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo l’articolo 269<sup>bis</sup> CPP.
 
 <sup>4</sup> L’autorità competente può anche consultare dati relativi a terzi, sempre che le circostanze lo facciano ritenere necessario per ritrovare la persona scomparsa.
 
@@ -424,34 +424,46 @@ Una persona è considerata scomparsa se:
 
 <sup>1</sup> Al di fuori di un procedimento penale, l’autorità competente può disporre la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni per ritrovare una persona condannata a una pena detentiva o nei cui confronti è stata ordinata una misura privativa della libertà, con sentenza passata in giudicato ed esecutiva, se le misure di ricerca già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile.
 
-<sup>2</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^30] e programmi informatici secondo l’articolo 269<sup>ter</sup> CPP se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo gli articoli 269<sup>bis</sup> e 269<sup>ter</sup> CPP.
+<sup>2</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^31] e programmi informatici secondo l’articolo 269<sup>ter</sup> CPP se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo gli articoli 269<sup>bis</sup> e 269<sup>ter</sup> CPP.
 
 <sup>3</sup> L’autorità competente può anche consultare dati relativi a terzi, sempre che le condizioni di cui all’articolo 270 CPP siano adempiute per analogia.
 
 ###### Art. 37 Procedura
 
-<sup>1</sup> La procedura è retta per analogia dagli articoli 271, 272 e 274–279 CPP[^31].
+<sup>1</sup> La procedura è retta per analogia dagli articoli 271, 272 e 274–279 CPP[^32].
 
 <sup>2</sup> In deroga all’articolo 279 CPP, le persone sorvegliate nell’ambito di una ricerca d’emergenza sono informate non appena possibile.
 
 <sup>3</sup> La Confederazione e i Cantoni designano l’autorità che dispone la sorveglianza, l’autorità d’approvazione e l’autorità di ricorso. L’ordine di sorveglianza sottostà all’approvazione di un’autorità giudiziaria.
 
-# Sezione 9: Spese ed emolumenti
+# Sezione 9:[^33] Spese
 
-###### Art. 38
+###### Art. 38 Principi
 
-<sup>1</sup> Le spese per le installazioni necessarie all’adempimento degli obblighi previsti dalla presente legge sono a carico delle persone obbligate a collaborare.
+<sup>1</sup> Le persone obbligate a collaborare assumono le spese per le installazioni di cui necessitano per adempiere gli obblighi loro assegnati dalla presente legge.
 
-<sup>2</sup> Le persone obbligate a collaborare ricevono dal Servizio un’equa indennità per le spese cagionate da ciascuna sorveglianza.
+<sup>2</sup> Le persone obbligate a collaborare ricevono dal Servizio un’equa indennità per le spese da esse sostenute per attuare le sorveglianze e per la fornitura delle informazioni di cui agli articoli 21 e 22.
 
-<sup>3</sup>
+<sup>3</sup> I Cantoni partecipano alle spese sostenute dal Servizio per le sue prestazioni e per le indennità versate alle persone obbligate a collaborare.
 
-L’autorità che ha disposto la sorveglianza versa al Servizio un emolumento complessivo che comprende:
+<sup>4</sup>
 
-- a. un emolumento per le prestazioni del Servizio;
-- b. un’indennità per le prestazioni delle persone obbligate a collaborare.
+Il Consiglio federale può prevedere che:
 
-<sup>4</sup> Il Consiglio federale fissa le indennità e gli emolumenti.
+- a. alle persone obbligate a collaborare non venga versata alcuna indennità per la fornitura di tutte o di una parte delle informazioni;
+- b. le prestazioni del Servizio connesse alla fornitura di tutte o di una parte delle informazioni non vengano prese in considerazione nel calcolo della partecipazione dei Cantoni alle spese.
+
+###### Art. 38a Modalità
+
+<sup>1</sup> Il Consiglio federale disciplina il calcolo e il versamento delle indennità nonché il calcolo e la riscossione della partecipazione alle spese.
+
+<sup>2</sup> Può prevedere che le indennità e la partecipazione alle spese siano calcolate per singolo caso o sotto forma di importi forfettari.
+
+<sup>3</sup> Per il calcolo per singolo caso stabilisce le tariffe applicabili.
+
+<sup>4</sup> Per il calcolo sotto forma di importi forfettari tiene conto della misura in cui le spese sono imputabili alla Confederazione o ai singoli Cantoni in base all’utilità delle informazioni e delle sorveglianze. Se i Cantoni hanno convenuto una ripartizione della quota di partecipazione alle spese che devono sostenere complessivamente, la ripartizione avviene in base a questa convenzione.
+
+<sup>5</sup> In caso di indennità e partecipazione alle spese sotto forma di importi forfettari, per le prestazioni proprie e quelle delle persone obbligate a collaborare il Servizio appronta un conteggio degli importi che risulterebbero se si procedesse a un calcolo per singolo caso.
 
 # Sezione 10: Disposizioni penali
 
@@ -472,7 +484,7 @@ Sempre che non abbia commesso un reato più grave secondo un’altra legge, è p
 
 ###### Art. 40 Giurisdizione
 
-<sup>1</sup> I reati di cui all’articolo 39 sono perseguiti e giudicati conformemente alla legge federale del 22 marzo 1974[^32] sul diritto penale amministrativo.
+<sup>1</sup> I reati di cui all’articolo 39 sono perseguiti e giudicati conformemente alla legge federale del 22 marzo 1974[^34] sul diritto penale amministrativo.
 
 <sup>2</sup> Il Servizio è l’autorità competente per il perseguimento e il giudizio.
 
@@ -482,7 +494,7 @@ Sempre che non abbia commesso un reato più grave secondo un’altra legge, è p
 
 <sup>1</sup> Il Servizio vigila sul rispetto della legislazione in materia di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
 
-<sup>2</sup> Se accerta una violazione del diritto, può applicare per analogia ai fornitori di servizi di telecomunicazione le misure previste nell’articolo 58 capoverso 2 lettera a LTC[^33]. Può ordinare provvedimenti cautelari.
+<sup>2</sup> Se accerta una violazione del diritto, può applicare per analogia ai fornitori di servizi di telecomunicazione le misure previste nell’articolo 58 capoverso 2 lettera a LTC[^35]. Può ordinare provvedimenti cautelari.
 
 ###### Art. 42 Tutela giurisdizionale
 
@@ -514,15 +526,15 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 46 Coordinamento con la legge federale del 25 settembre 2015 sulle attività informative
 
-Indipendentemente dal fatto che entri prima in vigore la presente legge o la legge federale del 25 settembre 2015*[^34]* sulle attività informative, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi le disposizioni qui appresso avranno il tenore seguente:
+Indipendentemente dal fatto che entri prima in vigore la presente legge o la legge federale del 25 settembre 2015*[^36]* sulle attività informative, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi le disposizioni qui appresso avranno il tenore seguente:
 
-<sup>1.</sup> Legge federale del 18 marzo 2016**[^35]** sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-
-...[^36]
-
-<sup>2.</sup> Legge federale del 25 settembre 2015**[^37]** sulle attività informative
+<sup>1.</sup> Legge federale del 18 marzo 2016**[^37]** sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 
 ...[^38]
+
+<sup>2.</sup> Legge federale del 25 settembre 2015**[^39]** sulle attività informative
+
+...[^40]
 
 ###### Art. 47 Referendum ed entrata in vigore
 
@@ -530,7 +542,7 @@ Indipendentemente dal fatto che entri prima in vigore la presente legge o la leg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 2018[^39]
+Data dell’entrata in vigore: 1° marzo 2018[^41]
 
 Allegato
 
@@ -540,13 +552,13 @@ Allegato
 
 I
 
-La legge federale del 6 ottobre 2000[^40] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
+La legge federale del 6 ottobre 2000[^42] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-... [^41]
+... [^43]
 
 [^1]: RS 101
 [^2]: FF 2013 2283
@@ -576,16 +588,18 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^26]: RS 784.10
 [^27]: Vedi art. 46 n. 1.
 [^28]: Vedi art. 46 n. 1.
-[^29]: RS 312.0
+[^29]: Nuovo testo giusta il n. I 9 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
 [^30]: RS 312.0
 [^31]: RS 312.0
-[^32]: RS 313.0
-[^33]: RS 784.10
-[^34]: RS 121
-[^35]: RS 780.1
-[^36]: Le disposizioni sono integrate nel presente testo.
-[^37]: RS 121
-[^38]: Le disposizioni possono essere consultate alla RU 2018 117.
-[^39]: DCF del 15 nov. 2017.
-[^40]: [RU 2001 3096, 2003 3043 n. I 2, 2004 3693, 2007 921 all. n. 3, 2010 1881 all. 1 n. II 26 3267 all. n. II 14, 2017 4095 all. n. II 12]
-[^41]: Le mod. possono essere consultate alla RU 2018 117.
+[^32]: RS 312.0
+[^33]: Nuovo testo giusta il n. I 9 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^34]: RS 313.0
+[^35]: RS 784.10
+[^36]: RS 121
+[^37]: RS 780.1
+[^38]: Le disposizioni sono integrate nel presente testo.
+[^39]: RS 121
+[^40]: Le disposizioni possono essere consultate alla RU 2018 117.
+[^41]: DCF del 15 nov. 2017.
+[^42]: [RU 2001 3096, 2003 3043 n. I 2, 2004 3693, 2007 921 all. n. 3, 2010 1881 all. 1 n. II 26 3267 all. n. II 14, 2017 4095 all. n. II 12]
+[^43]: Le mod. possono essere consultate alla RU 2018 117.
