@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "de"
-version: "2018-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/6240/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/7463/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Geric
 
 (InfoRKG)
 
-vom 21.06.2012 (Fassung in Kraft getreten am 01.03.2018)
+vom 21.06.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Das Kantonsgericht des Staates Freiburg
 
@@ -79,7 +79,7 @@ beschliesst:
 
 - a) öffentliche Auflage der Urteile;
 - b) Veröffentlichung im Internet;
-- c) Veröffentlichung in der Freiburger Zeitschrift für Rechtsprechung sowie in anderen Fachpublikationen;
+- c) Veröffentlichung in anderen Fachpublikationen;
 - d) Medienarbeit;
 - e) jährliche Tätigkeitsberichte;
 - f) Zugang zu amtlichen Dokumenten.
@@ -188,7 +188,7 @@ beschliesst:
 - a) vom Kantonsgericht: Alle materiellen End- und Teilentscheide; ausnahmsweise auch die von der Präsidentin oder vom Präsidenten des zuständigen Hofs bezeichneten Vor- und Zwischenentscheide sowie Abschreibungsverfügungen; die einheitliche Vorbereitung und Aufschaltung der Entscheide bildet Gegenstand einer internen Weisung;
 - b) von den übrigen Gerichtsbehörden: Urteile und weitere verfahrensabschliessende Entscheide, die von besonderem öffentlichen oder rechtlichen Interesse sind.
 
-<sup>3</sup> Die wichtigsten Urteile und Grundsatzentscheide des Kantonsgerichts sowie die Entscheide der anderen Gerichtsbehörden, die von besonderem rechtlichen Interesse sind, werden in der Freiburger Zeitschrift für Rechtsprechung veröffentlicht und, auf Anfrage, anderen Fachzeitschriften oder spezialisierten Datenbanken zur Verfügung gestellt.
+<sup>3</sup> …
 
 ###### Art. 17 Wissenschaftliche Bearbeitung
 
@@ -214,9 +214,9 @@ beschliesst:
 
 ###### Art. 20
 
-<sup>1</sup> Entscheide, die in Anwendung der Artikel 14 und 18 Abs. 2 gefällt worden sind, können innert 30 Tagen unmittelbar beim Kantonsgericht angefochten werden.
+<sup>1</sup> Entscheide, die in Anwendung der Artikel 14 und 18 Abs. 2 gefällt worden sind, einschliesslich derjenigen, die erstinstanzlich von der zuständigen Stelle des Kantonsgerichts gefällt worden sind, können innert 30 Tagen beim Kantonsgericht angefochten werden.
 
-<sup>2</sup> Entscheide, die erstinstanzlich von der zuständigen Stelle des Kantonsgerichts gefällt worden sind, können innert 30 Tagen beim Gesamtgericht angefochten werden.
+<sup>2</sup> …
 
 # 6 Schlussbestimmungen
 
@@ -244,13 +244,21 @@ beschliesst:
 | 21.06.2012 | Erlass | Grunderlass | 01.09.2012 | 2012_080 |
 | 26.05.2014 | Art. 22 | geändert | 01.01.2014 | 2014_055 |
 | 07.02.2018 | Art. 16 | eingefügt | 01.03.2018 | 2018_008 |
+| 18.11.2021 | Art. 6 Abs. 1, c) | geändert | 01.01.2022 | 2022_047 |
+| 18.11.2021 | Art. 16 Abs. 3 | aufgehoben | 01.01.2022 | 2022_047 |
+| 18.11.2021 | Art. 20 Abs. 1 | geändert | 01.01.2022 | 2022_047 |
+| 18.11.2021 | Art. 20 Abs. 2 | aufgehoben | 01.01.2022 | 2022_047 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.06.2012 | 01.09.2012 | 2012_080 |
+| Art. 6 Abs. 1, c) | geändert | 18.11.2021 | 01.01.2022 | 2022_047 |
 | Art. 16 | eingefügt | 07.02.2018 | 01.03.2018 | 2018_008 |
+| Art. 16 Abs. 3 | aufgehoben | 18.11.2021 | 01.01.2022 | 2022_047 |
+| Art. 20 Abs. 1 | geändert | 18.11.2021 | 01.01.2022 | 2022_047 |
+| Art. 20 Abs. 2 | aufgehoben | 18.11.2021 | 01.01.2022 | 2022_047 |
 | Art. 22 | geändert | 26.05.2014 | 01.01.2014 | 2014_055 |
 
 [^1]: Inkrafttreten: 1. März 2018 (ASF 2018_008).
