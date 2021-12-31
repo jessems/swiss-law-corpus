@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207355/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Juli 2021)
+Vom 21. März 2006 (Stand 1. Januar 2022)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -1037,19 +1037,25 @@ Departementssekretariat
 Beschwerdewesen
 0.2.
 Submissionswesen
-b.
-Hauptabteilung Tiefbau
-0.1.
-Tiefbauten
-0.2.
-Wasserbau
-0.3. *
+b. *
+Hauptabteilung Mobilität und Tiefbau
+0.1.–0.5. *
 ……
-0.4.
+1. *
+Abteilung Mobilität
+1.1. *
 Öffentlicher Verkehr
-0.5.
+1.2. *
 Wanderwege
-1.
+1.3. *
+Radroute
+2. *
+Abteilung Tiefbau
+2.1. *
+Tiefbauten
+2.2. *
+Wasserbau
+3. *
 Abteilung Strassenunterhaltsdienst
 c.
 Hauptabteilung Hochbau
@@ -1085,18 +1091,20 @@ Abteilung Wald und Naturgefahren
 Wald
 2.2.
 Naturgefahren
-3.
-Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
-3.1.
-Kantonale
-Jägerprüfungskommission
-(gemäss
-Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 1
 
 17
 
 II A/3/3
+3.
+3.1.
+
+Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
+Kantonale
+Jägerprüfungskommission
+(gemäss
+Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+
 Art. A2-5 * Departement Volkswirtschaft und Inneres
 Das Departement Volkswirtschaft und Inneres ist wie folgt gegliedert:
 a.
@@ -1167,6 +1175,14 @@ Sozialhilfe (bildet das Grundangebot und wird in drei
 Stützpunkten Nord, Mitte, Süd angeboten)
 2.2. *
 Alimentenhilfe
+1
+
+18
+
+II A/3/3
+
+d. *
+
 2.3.
 Opferberatungsstelle
 2.4.
@@ -1175,13 +1191,6 @@ strafrechtliche Mandate
 zivilrechtliche Mandate
 2.6.
 Pflegekinder
-1
-
-18
-
-II A/3/3
-d. *
-
 Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
 1. *
@@ -1242,7 +1251,7 @@ Zivilstands- und Bürgerrechtsdienst
 5.1. *
 Zivilstandsamt
 e.
-Hauptabteilung Staats- und Jugendanwaltschaft (gemäss
+Hauptabteilung Staats- und Jugendanwaltschaft
 Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 1. *
 Abteilung Staats- und Jugendanwaltschaft
@@ -1252,8 +1261,18 @@ Abteilung Staats- und Jugendanwaltschaft
 Kanzlei
 0.2. *
 Fachstelle Administrativmassnahmen
+1
+
+(gemäss
+
+19
+
+II A/3/3
 f.
-Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG
+
+20
+
+Kantonale Sachversicherung (gemäss Art. 25 Abs. 3
 administrativ zugewiesen)
 0.1.
 Gebäudeversicherung im Monopol
@@ -1263,9 +1282,8 @@ Kulturschadenfonds
 Versicherung im Wettbewerb
 0.4. *
 Prävention und Intervention
-1
 
-19
+RVOG
 
 II A/3/3
 
@@ -1650,7 +1668,7 @@ geändert
 
 SBE 2014 22
 
-20
+21
 
 II A/3/3
 Beschluss
@@ -2073,7 +2091,150 @@ eingefügt
 
 SBE 2021 14
 
-21
+22
+
+II A/3/3
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b.
+
+geändert
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 0.1.
+
+aufgehoben
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 0.2.
+
+aufgehoben
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 0.4.
+
+aufgehoben
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 0.5.
+
+aufgehoben
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 1.
+
+geändert
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 1.1.
+
+eingefügt
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 1.2.
+
+eingefügt
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 1.3.
+
+eingefügt
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 2.
+
+eingefügt
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 2.1.
+
+eingefügt
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 2.2.
+
+eingefügt
+
+SBE 2021 33
+
+07.12.2021
+
+01.01.2022
+
+Art. A2-4 Abs. 1, b., 3.
+
+eingefügt
+
+SBE 2021 33
+
+23
 
 II A/3/3
 
@@ -2458,7 +2619,7 @@ geändert
 
 SBE 2019 27
 
-22
+24
 
 II A/3/3
 Element
@@ -2551,6 +2712,36 @@ totalrevidiert
 
 SBE 2013 01
 
+Art. A2-4 Abs. 1, b.
+
+07.12.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 0.1.
+
+07.12.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 0.2.
+
+07.12.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 33
+
 Art. A2-4 Abs. 1, b., 0.3.
 
 11.03.2014
@@ -2560,6 +2751,106 @@ Art. A2-4 Abs. 1, b., 0.3.
 aufgehoben
 
 SBE 2014 08
+
+Art. A2-4 Abs. 1, b., 0.4.
+
+07.12.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 0.5.
+
+07.12.2021
+
+01.01.2022
+
+aufgehoben
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 1.
+
+07.12.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 1.1.
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 1.2.
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 1.3.
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 2.
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 2.1.
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 2.2.
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 33
+
+Art. A2-4 Abs. 1, b., 3.
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 33
 
 Art. A2-4 Abs. 1, c., 2.3.
 
@@ -2751,6 +3042,19 @@ aufgehoben
 
 SBE 2021 13
 
+25
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-6 Abs. 1, c., 1.
 
 04.05.2021
@@ -2881,8 +3185,4 @@ geändert
 
 SBE 2013 42
 
-23
-
-II A/3/3
-
-24
+26
