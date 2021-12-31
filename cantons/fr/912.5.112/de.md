@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.112"
 title: "Verordnung ILFD über die Bekämpfung des Feuerbrands"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/5988/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/7000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6270"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Verordnung ILFD über die Bekämpfung des Feuerbrands
 
-vom 23.04.2007 (Fassung in Kraft getreten am 01.04.2019)
+vom 23.04.2007 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
 gestützt auf Artikel 150 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft;
 
-gestützt auf die Artikel 29 Abs. 3 und 34 der Bundesverordnung vom 28. Februar 2001 über Pflanzenschutz;
+gestützt auf die Bundesverordnung vom 31. Oktober 2018 über den Schutz von Pflanzen vor besonders gefährlichen Schadorganismen (PGesV);
 
-gestützt auf das Gesetz vom 23. Juni 2006 über das Landwirtschaftliche Institut des Kantons Freiburg;
+gestützt auf das Gesetz vom 23. Juni 2006 über Grangeneuve;
 
-gestützt auf die Artikel 6 und 8 des Landwirtschaftsgesetzes vom 3. Oktober 2006 und die Artikel 34 und 37 des Landwirtschaftsreglements;
+gestützt auf Artikel 6 des Landwirtschaftsgesetzes vom 3. Oktober 2006 und die Artikel 34 und 37 des Landwirtschaftsreglements;
 
 auf Antrag des kantonalen Pflanzenschutzdienstes,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### Art. 4
 
-<sup>1</sup> Die in Anwendung dieser Verordnung erlassenen Verfügungen können nach dem Gesetz vom 23. Juni 2006 über das Landwirtschaftliche Institut des Kantons Freiburg mit Beschwerde angefochten werden.
+<sup>1</sup> Die in Anwendung dieser Verordnung erlassenen Verfügungen können nach dem Gesetz vom 23. Juni 2006 über Grangeneuve mit Beschwerde angefochten werden.
 
 ###### Art. 5
 
@@ -65,10 +65,14 @@ beschliesst:
 |---|---|---|---|---|
 | 23.04.2007 | Erlass | Grunderlass | 01.04.2007 | 2007_048 |
 | 02.04.2019 | Art. 1 Abs. 3 | geändert | 01.04.2019 | 2019_023 |
+| 26.11.2021 | Ingress | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 4 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.04.2007 | 01.04.2007 | 2007_048 |
+| Ingress | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 1 Abs. 3 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 4 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
