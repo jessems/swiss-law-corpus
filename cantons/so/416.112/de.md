@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/78310/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.112
 Verordnung über die Berufsbildung
 (VBB)
-Vom 11. November 2008 (Stand 1. Januar 2018)
+Vom 11. November 2008 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 43 Buchstabe a des Gesetzes über die Berufsbildung vom
@@ -22,12 +22,11 @@ beschliesst:
 1. Allgemeines
 § 1
 Zweck
+1
 Diese Verordnung regelt den Vollzug des Gesetzes über die Berufsbildung (GBB) vom 3. September 20082).
 2
 Der Vollzug obliegt dem Amt für Berufsbildung, Mittel- und Hochschulen
 (nachfolgend Amt), sofern nicht ausdrücklich eine andere Instanz als zuständig bezeichnet ist.
-1
-
 § 1bis*
 
 Veröffentlichung von Daten erfolgreicher Prüfungsabsolventen
@@ -111,7 +110,6 @@ hat, mindestens 15 Jahre alt ist und die Anforderungen an den gewählten
 Beruf erfüllt.
 2
 Über Ausnahmen entscheidet das Amt nach Massgabe der arbeitsrechtlichen Bestimmungen.
-
 1
 
 § 6
@@ -162,7 +160,6 @@ Für den Aufbau von Grossverbunden können Beiträge gewährt werden.
 
 § 11
 Allgemeine Aufsicht (§ 13 GBB)
-1
 Die Aufsicht, Beratung und Vermittlung durch das Amt erstreckt sich auf
 alle Lehr-, Vorlehr- und Anlehrverhältnisse, die vom Amt zu genehmigen
 sind.
@@ -181,11 +178,14 @@ die Auswertung von Evaluationen in der beruflichen Praxis, in den
 Berufsfachschulen und den überbetrieblichen Kursen;
 d)
 die Auswertung der Ergebnisse der Qualifikationsverfahren.
+1
+
 § 12
 Übertragung von allgemeinen Aufsichtsaufgaben (§ 13 GBB)
-1
 Der Regierungsrat kann Aufsichts-, Beratungs- und Vermittlungsaufgaben, insbesondere auf dem Gebiet der Land- und Forstwirtschaft, anderen
 Verwaltungseinheiten übertragen.
+
+1
 
 3
 
@@ -289,7 +289,6 @@ Das Amt trifft mit anderen Kantonen Vereinbarungen über die Zuweisung an ausser
 
 § 19
 Leitende Organe der Berufsbildungszentren (GBB § 17)
-1
 Leitende Organe in einem Berufsbildungszentrum (BBZ) sind:
 a)
 die Direktion;
@@ -297,6 +296,8 @@ b)
 die BBZ-Leitung;
 c)
 die Leitungen der Leistungsbereiche und der Dienste.
+1
+
 § 20
 Direktion
 1
@@ -382,7 +383,6 @@ sowie der betriebswirtschaftliche, administrative und technische Support
 für das ganze Berufsbildungszentrum.
 § 24
 Lehrer- und Lehrerinnenkonferenzen
-1
 Die Lehrer- und Lehrerinnenkonferenz setzt sich aus allen in einem Leistungsbereich unterrichtenden Lehrpersonen zusammen.
 2
 Sie wird von der zuständigen Leitung des Leistungsbereichs geleitet.
@@ -392,6 +392,7 @@ des Berufsbildungszentrums ein.
 4
 Die Lehrer- und Lehrerinnenkonferenzen können zu Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen und
 Anträge stellen.
+1
 
 6
 
@@ -437,6 +438,7 @@ und dient dem Departement als beratendes Organ.
 4. Beruflicher Unterricht
 § 26
 Schulbesuch
+1
 Das Amt meldet die Lernenden nach der Genehmigung des Lehrvertrages
 bei der Berufsfachschule an.
 2
@@ -444,8 +446,6 @@ Die Aufnahme von Lernenden mit ausserkantonalem Lehrbetriebsort an
 Berufsfachschulen des Kantons Solothurn richtet sich nach den interkantonalen Abkommen.
 3
 Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder der Berufsmittelschule nicht einigen, entscheidet das Amt.
-1
-
 § 27
 Interkantonale Fachkurse (§§ 17 und 23 GBB)
 Der Kanton nimmt die Aufsicht über die interkantonalen Fachkurse wahr,
@@ -468,7 +468,6 @@ Freifächer müssen grundsätzlich einen berufsbezogenen oder einen allgemeinbil
 4
 Die Leistungen in den Freifächern werden benotet und im Zeugnis der
 Berufsfachschule oder in einem besonderen Ausweis eingetragen.
-
 1
 
 § 29
@@ -523,6 +522,7 @@ richten sich nach den entsprechenden Rahmenlehrplänen des Bundes.*
 5. Überbetriebliche Kurse
 § 32
 Unterstützung durch den Kanton (§§ 23, 24 und 53 GBB)
+1
 Der Kanton unterstützt die Durchführung überbetrieblicher Kurse mittels
 Beratung, Beiträgen und Förderung der Zusammenarbeit beim Kursangebot.
 2
@@ -530,9 +530,6 @@ Beiträge werden ausgerichtet, sofern und solange die Angebote den Vorschriften 
 3
 Die Berufsfachschulen arbeiten eng mit der Kursorganisation zusammen
 und unterstützen die Durchführung der Kurse durch Information und organisatorische Massnahmen.
-
-1
-
 § 33
 Kontrollrechte
 Das Amt überwacht die Qualität der überbetrieblichen Kurse. Bestehen
@@ -545,7 +542,6 @@ anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten
 3
 Dem Amt ist der Zutritt zu den Einrichtungen überbetrieblicher Kurse
 und Einsitz in die Kurskommissionen zu gewähren.
-
 1
 
 6. Weiterbildung
@@ -721,13 +717,16 @@ zu befreien.
 
 § 48
 Kosten
-Die berufskundliche Information und Dokumentation sowie Einzelberatungen von Jugendlichen und Erwachsenen ohne abgeschlossene berufliche Grundbildung sind kostenlos.
+Das kostenlose Grundangebot der Berufs-, Studien- und Laufbahnberatung umfasst:*
+a)*
+Die berufskundliche Information und Dokumentation sowie
+b)*
+Einzelberatungen von Jugendlichen und Erwachsenen.
 2
 Kosten für besondere Abklärungen, die im Einverständnis mit dem oder
 der Ratsuchenden beziehungsweise den Erziehungsberechtigten vorgenommen werden, können ganz oder teilweise in Rechnung gestellt werden.
 3
-Einzelberatungen von Erwachsenen mit abgeschlossener beruflicher
-Grundbildung sowie weiterführende Dienstleistungen für Dritte sind kostenpflichtig.
+Weiterführende Dienstleistungen für Dritte sind kostenpflichtig.*
 4
 Die Beratungen der Fachstelle CM BB sind kostenlos.*
 1
@@ -735,13 +734,12 @@ Die Beratungen der Fachstelle CM BB sind kostenlos.*
 10. Kommissionen
 § 49
 Prüfungskommission der Berufsbildung (§§ 46 und 47 GBB)
+1
 Der Regierungsrat setzt eine Prüfungskommission der Berufsbildung mit
 11 - 21 Mitgliedern ein und bezeichnet das Präsidium.
 2
 Die Kommission gibt sich eine Geschäftsordnung, die der Genehmigung
 des Amtes bedarf.
-
-1
 
 12
 
@@ -767,9 +765,10 @@ Die Expertenkommissionen üben die Aufsicht über die Abschluss- und
 Zwischenprüfungen aus.
 § 52
 Beschwerdekommission der Berufsbildung (§ 49 GBB)
-1
 Der Regierungsrat setzt eine Beschwerdekommission der Berufsbildung
 mit drei bis fünf Mitgliedern, darunter eine Vertretung des Departementes, ein und bezeichnet das Präsidium.
+
+1
 
 11. Finanzen
 § 53
@@ -877,6 +876,7 @@ aus den Mitteln der Pauschalbeiträge des Bundes geleistet werden.
 § 62
 Bildung von Rückstellungen für Investitionen
 Die nach der Verteilung gemäss den §§ 53-61 verbleibenden Pauschalbeiträge des Bundes werden als für die Berufsbildung zweckgebundene Mittel für Investitionen zurückgestellt.
+
 1
 
 12. Übergangs- und Schlussbestimmungen
@@ -903,7 +903,6 @@ Verordnung über die Akademische Berufsberatung vom 14. Dezember 19735)
 f)
 Verordnung über Konzentration im Bereich der Berufsbildung vom
 20. Januar 19986)
-
 1
 
 1)
@@ -1026,6 +1025,10 @@ Element
 26.09.2017
 26.09.2017
 26.09.2017
+21.09.2021
+21.09.2021
+21.09.2021
+21.09.2021
 
 01.01.2018
 01.01.2018
@@ -1033,6 +1036,10 @@ Element
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 § 31bis Abs. 1
 § 45 Abs. 1, c)
@@ -1040,6 +1047,10 @@ Element
 § 45bis
 § 48 Abs. 4
 § 56 Abs. 3
+§ 48 Abs. 1
+§ 48 Abs. 1, a)
+§ 48 Abs. 1, b)
+§ 48 Abs. 3
 
 Änderung
 aufgehoben
@@ -1072,6 +1083,10 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 54
@@ -1103,6 +1118,10 @@ GS 2017, 47
 GS 2017, 47
 GS 2017, 47
 GS 2017, 47
+GS 2021, 41
+GS 2021, 41
+GS 2021, 41
+GS 2021, 41
 
 17
 
@@ -1158,6 +1177,10 @@ Inkrafttreten
 § 45 Abs. 1, d)
 § 45bis
 § 47 Abs. 1
+§ 48 Abs. 1
+§ 48 Abs. 1, a)
+§ 48 Abs. 1, b)
+§ 48 Abs. 3
 § 48 Abs. 4
 § 53 Abs. 1
 § 54 Abs. 1
@@ -1175,6 +1198,10 @@ Inkrafttreten
 26.09.2017
 26.09.2017
 03.09.2012
+21.09.2021
+21.09.2021
+21.09.2021
+21.09.2021
 26.09.2017
 03.09.2012
 03.09.2012
@@ -1192,6 +1219,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2018
 01.01.2013
 01.01.2013
@@ -1221,6 +1252,10 @@ eingefügt
 eingefügt
 Sachüberschrift
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1257,6 +1292,10 @@ GS 2017, 47
 GS 2017, 47
 GS 2017, 47
 GS 2012, 54
+GS 2021, 41
+GS 2021, 41
+GS 2021, 41
+GS 2021, 41
 GS 2017, 47
 GS 2012, 54
 GS 2012, 54
