@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2473/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/3012/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Regionalpolitik
 
-vom 09.12.2009 (Stand 01.01.2019)
+vom 09.12.2009 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -203,9 +203,9 @@ verordnet:
 <sup>1</sup> Als Gebiete im Sinne von Artikel 3 Absatz 2 und von Artikel 15 der Verordnung gelten: \*
 
 - a) \* Goms: Bellwald, Lax, Binn, Obergoms, Ernen, Goms;
-- b) \* Östlich Raron: Bister, Bettmeralp, Grengiols;
+- b) \* Östlich Raron: Bister, Bettmeralp;
 - c) Brig: Simplon, Zwischbergen;
-- d) \* Visp: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas Almagell, Visperterminen, Saas Balen;
+- d) \* Visp: Eisten, Saas Grund, Embd, Staldenried, Randa, Törbel, Saas Almagell, Saas Balen;
 - e) \* Westlich Raron: Blatten, Ferden, Eischoll, Kippel;
 - f) \* Leuk: Albinen, Oberems, Ergisch, Guttet-Feschel, Inden;
 - g) \* Herens: Evolène, Saint-Martin, Hérémence, Mont-Noble;
@@ -235,6 +235,8 @@ CSW BO/Abl. 51/2009
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, i) | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, j) | geändert | BO/Abl. 52/2017 |
 | 07.11.2018 | 01.01.2019 | Art. 15 Abs. 2 | geändert | RO/AGS 2018-066 |
+| 26.01.2022 | 01.01.2022 | Art. A1-1 Abs. 1, b) | geändert | RO/AGS 2022-009 |
+| 26.01.2022 | 01.01.2022 | Art. A1-1 Abs. 1, d) | geändert | RO/AGS 2022-009 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -250,7 +252,9 @@ CSW BO/Abl. 51/2009
 | Art. A1-1 Abs. 1 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, a) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, b) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 1, b) | 26.01.2022 | 01.01.2022 | geändert | RO/AGS 2022-009 |
 | Art. A1-1 Abs. 1, d) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 1, d) | 26.01.2022 | 01.01.2022 | geändert | RO/AGS 2022-009 |
 | Art. A1-1 Abs. 1, e) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, f) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, g) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
