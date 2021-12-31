@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2021-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5130/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.11.2021)
+Vom 25.05.2004 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -84,15 +84,20 @@ beschliesst:
 <sup>1</sup> Namens des Departementes werden unterzeichnet:
 
 - a) vom Chef oder von der Chefin des Gesundheitsamtes:
-  -  Betriebs- und Berufsausübungsbewilligungen sowie Bewilligungen von Zweigpraxen;
+  -  …
   -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
-  -  Verfügungen über die Zulassung bzw. Nicht-Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung;
+  -  Verfügungen über Zulassungsentzugs- und Disziplinarverfahren gemäss der Krankenversicherungsgesetzgebung;
   -  …
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen;
-  -  Bewilligungen für Fumoirs.
-- b) vom Leiter oder von der Leiterin der Abteilung Pharmazeutischer Dienst:
-  -  Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
+  -  …
+- b)\* …
+- b<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Gesundheitsversorgung:
+  -  Betriebs- und Berufsausübungsbewilligungen sowie Bewilligungen von Zweigpraxen;
+  -  Verfügungen gemäss der Heilmittel- und Betäubungsmittelgesetzgebung;
+  -  Verfügungen über die Zulassung bzw. Nichtzulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung;
+  -  Verfügungen und Anordnungen im Bereich der ambulanten Pflege (Spitex), der Langzeitpflege (Alters- und Pflegeheime) sowie in den übrigen Belangen im Zusammenhang mit dem Alter;
+  -  Verfügungen und Anordnungen im Zusammenhang mit Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt.
 - c) vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher Dienst:
   -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
   -  Verfügungen betreffend den ärztlichen Nachweis für eine einwandfreie Berufsausübung von Gesundheitsfachpersonen mit vollendetem 75. Altersjahr;
@@ -104,74 +109,72 @@ beschliesst:
   -  Bewilligungen zur Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln.
 - c<sup>bis</sup>)\* vom für das Bewilligungswesen zuständigen Sachbearbeiter oder von der für das Bewilligungswesen zuständigen Sachbearbeiterin:
   -  Mitteilungen betreffend die Tätigkeitsaufnahme von 90-Tage-Dienstleistenden;
-  -  Mitteilungen betreffend die Tätigkeitsaufnahme von auskunfts- und meldepflichtigen Personen;
-- d) vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen Sekretär oder von der juristischen Sekretärin:
+  -  Mitteilungen betreffend die Tätigkeitsaufnahme von auskunfts- und meldepflichtigen Personen.
+- c<sup>ter</sup>)\* vom Leiter oder von der Leiterin der Abteilung Lebensmittelkontrolle:
+  -  Bewilligungen für Fumoirs.
+- c<sup>quater</sup>)\* vom Leiter oder von der Leiterin der Abteilung Gesundheitsförderung und Prävention:
+  -  Verfügungen und Anordnungen im Bereich der Gesundheitsförderung und Prävention, insbesondere Suchtprävention.
+- c<sup>quinquies</sup>)\* vom Leiter oder von der Leiterin der Abteilung Zentrale Dienste:
+  -  Verfügungen und Anordnungen im Zusammenhang mit der Befreiung von der obligatorischen Krankenpflegeversicherung und der Verlustscheinübernahme;
+  -  Verfügungen und Anordnungen betreffend die Finanzierung von ambulanten und stationären Leistungen;
+  -  Verfügungen und Anordnungen im Zusammenhang mit der Tätigkeit als Clearingstelle der Pflegefinanzierung.
+- d)\* vom Leiter oder von der Leiterin Rechtsdienst oder von den durch ihn oder sie bezeichneten juristischen Mitarbeitenden:
   -  Entbindungen von der ärztlichen Schweigepflicht;
-  -  …
-  -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung;
-  -  Beschwerdeentscheide im Bereich der Sozialhilfe;
-  -  Entscheide betreffend die Rückerstattung von unrechtmässig bezogenen Sozialhilfeleistungen.
-- d<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Lotterie- und Sportfonds:
-  -  Verfügungen und Anordnungen nach den Reglementen des Schläflifonds, des Winkelriedfonds, des Max-Müller-Fonds und des Olga-Ziegler-Fonds.
-- d<sup>ter</sup>)\* vom Departementssekretär oder von der Departementssekretärin oder vom Leiter oder von der Leiterin Rechtsdienst
-  -  …
-  -  Genehmigungsentscheide betreffend kommunale Reglemente in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
-  -  …
   -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
+  -  Verfügungen über Zulassungsentzugs- und Disziplinarverfahren gemäss der Krankenversicherungsgesetzgebung;
+  -  Genehmigungsentscheide betreffend kommunale Reglemente in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
+  -  Verfügungen und Anordnungen im Zusammenhang mit Aufsichtsbeschwerden im Bereich des Kindes- und Erwachsenenschutzes;
   -  Beschwerdeentscheide im Bereich des Notfalldienstes;
   -  Beschwerdeentscheide in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
   -  Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitälern, Heimen und bei der Spitex;
-  -  Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement des Innern zuständig ist;
+  -  Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement zuständig ist;
+  -  …
+  -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung;
+  -  Beschwerdeentscheide im Bereich der Sozialhilfe;
+  -  …
   -  Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^7];
   -  Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei[^8];
-  -  Bewilligungen zur Aussage vor Gericht; diese Verrichtungen können auch vom juristischen Sekretär oder der juristischen Sekretärin übernommen werden;
-  -  Aufsichtsbeschwerdeentscheide.
+  -  Aufsichtsbeschwerdeentscheide, für welche das Departement zuständig ist;
+  -  Bewilligungen zur Aussage vor Gericht.
+- d<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Swisslos-Fonds:
+  -  Verfügungen und Anordnungen nach den Reglementen des Schläflifonds, des Winkelriedfonds, des Max-Müller-Fonds und des Olga-Ziegler-Fonds.
+- d<sup>ter</sup>)\* …
 - e)\* …
-- f)\* vom Chef oder der Chefin des Amtes für soziale Sicherheit
+- f)\* vom Chef oder der Chefin des Amtes für Gesellschaft und Soziales
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  der Abschluss von Leistungsvereinbarungen;
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
-- g)\* vom Leiter oder von der Leiterin der Abteilung Soziale Förderung und Generationen Verfügungen und Anordnungen nach der Gesetzgebung über
+- g)\* vom Leiter oder von der Leiterin der Abteilung Soziale Einrichtungen und Opferhilfe Verfügungen und Anordnungen nach der Gesetzgebung über
   -  …
-  -  die Familie;
+  -  …
   -  Kinderbetreuung;
   -  die Pflegekinder;
   -  die Adoption;
-  -  den Kindes- und Erwachsenenschutz;
-  -  die Jugendhilfe und -förderung;
-  -  die Gleichstellung, soweit nicht an die Oberämter delegiert;
-  -  das Alter;
+  -  …
+  -  …
+  -  …
+  -  …
+  -  Menschen mit Behinderungen;
+  -  die interkantonale Vereinbarung über soziale Institutionen IVSE;
+  -  die stationäre Kinder- und Jugendbetreuung;
   -  …
   -  …
   -  Opferhilfe;
   -  …
-- g<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Sozialintegration und Prävention Verfügungen und Anordnungen nach der Gesetzgebung über
-  -  die Prävention (insbesondere Sucht und Gewalt);
-  -  die Integration.
-- h)\* vom Leiter oder von der Leiterin der Abteilung Soziale Organisationen und Sozialversicherungen Verfügungen und Anordnungen nach der Gesetzgebung über
-  -  Menschen mit Behinderungen;
-  -  die interkantonale Vereinbarung über soziale Institutionen IVSE;
-  -  die ambulante Pflege (Spitex);
-  -  die Langzeitpflege (Alters- und Pflegeheime);
-  -  …
-  -  …
-  -  …
-  -  …
-  -  …
-  -  …
-  -  …
-  -  …
-  -  …
-  -  stationäre Kinder- und Jugendbetreuung;
-  -  Krankenversicherung;
-  -  Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt;
-  -  Clearingstelle der Pflegefinanzierung;
-  -  Ergänzungsleistungen und Familienergänzungsleistungen.
-- i)\* vom Leiter oder von der Leiterin der Abteilung Sozialleistungen und Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
+- g<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Gesellschaftsfragen Verfügungen und Anordnungen nach der Gesetzgebung über
+  -  die Prävention, insbesondere Gewaltprävention;
+  -  die Integration;
+  -  die Familie;
+  -  die Jugendhilfe und -förderung;
+  -  die Gleichstellung, soweit nicht an die Oberämter delegiert.
+- h)\* …
+- i)\* vom Leiter oder von der Leiterin der Abteilung Soziale Leistungen Verfügungen und Anordnungen nach der Gesetzgebung über
   -  …
   -  …
   -  die Sozialhilfe;
-  -  Asyl und Flüchtlinge.
+  -  Asyl und Flüchtlinge;
+  -  die Familienergänzungsleistungen;
+  -  den Kindes- und Erwachsenenschutz.
 - j)\* vom Vorsteher oder von der Vorsteherin des Oberamtes Verfügungen und Anordnungen nach der Gesetzgebung über
   -  die Alimentenbevorschussung und das Alimenteninkasso;
   -  Miete und Pacht;
@@ -556,6 +559,52 @@ GS 99, 156
 | 23.02.2021 | 01.05.2021 | § 7 Abs. 1, g), 3. | geändert | GS 2021, 9 |
 | 24.08.2021 | 01.11.2021 | § 4 Abs. 1, p), 2. | geändert | GS 2020, 31 |
 | 24.08.2021 | 01.11.2021 | § 6 Abs. 1, g) | geändert | GS 2021, 30 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, a), 1. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, a), 2. | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, a), 6. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, b) | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, c<sup>bis</sup>), 2. | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, c<sup>ter</sup>) | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, c<sup>quater</sup>) | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, c<sup>quinquies</sup>) | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>bis</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>ter</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>quater</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>quinquies</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>sexies</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>septies</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>octies</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 1<sup>novies</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 5. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 6. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 7. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 8. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d), 9. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d<sup>bis</sup>) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, d<sup>ter</sup>) | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, f) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 2. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 6. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 7. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 8. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 9. | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 9<sup>bis</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 9<sup>ter</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g), 9<sup>quater</sup>. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g<sup>bis</sup>) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g<sup>bis</sup>), 1. | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g<sup>bis</sup>), 2. | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g<sup>bis</sup>), 3. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g<sup>bis</sup>), 4. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, g<sup>bis</sup>), 5. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, h) | aufgehoben | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i) | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i), 4. | geändert | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i), 5. | eingefügt | GS 2021, 47 |
+| 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i), 6. | eingefügt | GS 2021, 47 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -576,10 +625,15 @@ GS 99, 156
 | § 3 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 4 Abs. 1, a), 1. | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
+| § 4 Abs. 1, a), 1. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
+| § 4 Abs. 1, a), 2. | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, a), 3. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, a), 6. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
+| § 4 Abs. 1, b) | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
+| § 4 Abs. 1, b<sup>bis</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
 | § 4 Abs. 1, c), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 1<sup>ter</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
@@ -588,14 +642,34 @@ GS 99, 156
 | § 4 Abs. 1, c), 5. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c<sup>bis</sup>) | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
+| § 4 Abs. 1, c<sup>bis</sup>), 2. | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 4 Abs. 1, c<sup>ter</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, c<sup>quater</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, c<sup>quinquies</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>bis</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>ter</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>quater</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>quinquies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>sexies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>septies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>octies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>novies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 2. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, d), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, d), 3. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, d), 3. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
 | § 4 Abs. 1, d), 4. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
 | § 4 Abs. 1, d), 5. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
+| § 4 Abs. 1, d), 5. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
+| § 4 Abs. 1, d), 6. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 7. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 8. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 9. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d<sup>bis</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, d<sup>bis</sup>) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, d<sup>ter</sup>) | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
+| § 4 Abs. 1, d<sup>ter</sup>) | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, d<sup>ter</sup>), 1. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, d<sup>ter</sup>), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, d<sup>ter</sup>), 2. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
@@ -611,22 +685,32 @@ GS 99, 156
 | § 4 Abs. 1, e) | 06.06.2006 | 01.08.2006 | aufgehoben | - |
 | § 4 Abs. 1, f) | 12.07.2005 | 01.08.2005 | geändert | - |
 | § 4 Abs. 1, f) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, f) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, f), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, f), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, g) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, g) | 19.08.2014 | 01.12.2014 | geändert | GS 2014, 30 |
+| § 4 Abs. 1, g) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, g), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, g), 1. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, g), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, g), 2. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, g), 3. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, g), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 5. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 6. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 6. | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 4 Abs. 1, g), 6. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, g), 7. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 7. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, g), 8. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 8. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, g), 9. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, g), 9. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
+| § 4 Abs. 1, g), 9<sup>bis</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, g), 9<sup>ter</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, g), 9<sup>quater</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, g), 10. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 10. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
 | § 4 Abs. 1, g), 11. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
@@ -635,10 +719,17 @@ GS 99, 156
 | § 4 Abs. 1, g), 13. | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
 | § 4 Abs. 1, g), 13. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, g<sup>bis</sup>) | 19.08.2014 | 01.12.2014 | eingefügt | GS 2014, 30 |
+| § 4 Abs. 1, g<sup>bis</sup>) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 4 Abs. 1, g<sup>bis</sup>), 1. | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 4 Abs. 1, g<sup>bis</sup>), 2. | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 4 Abs. 1, g<sup>bis</sup>), 3. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, g<sup>bis</sup>), 4. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, g<sup>bis</sup>), 5. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, h) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, h) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h) | 19.08.2014 | 01.12.2014 | geändert | GS 2014, 30 |
 | § 4 Abs. 1, h) | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
+| § 4 Abs. 1, h) | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, h), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, h), 3. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -664,12 +755,16 @@ GS 99, 156
 | § 4 Abs. 1, h), 18. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
 | § 4 Abs. 1, i) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 4 Abs. 1, i) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 4 Abs. 1, i) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, i), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, i), 1. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, i), 2. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, i), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, i), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, i), 4. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
+| § 4 Abs. 1, i), 4. | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 4 Abs. 1, i), 5. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, i), 6. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, j) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, j), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 4 Abs. 1, j), 2. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -790,7 +885,7 @@ GS 99, 156
 [^4]: BGS 531.2.
 [^5]: BGS 733.11.
 [^6]: BGS 111.1.
-[^7]: BGS 331.12.
+[^7]: BGS 331.11.
 [^8]: BGS 511.11.
 [^9]: BGS 331.11.
 [^10]: SR 211.412.11.
