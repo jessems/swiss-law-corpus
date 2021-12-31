@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NE"
 number: "846.02"
-title: "Arrêté déterminant le champ d’application de la loi limitant la mise en vente d’appartements loués en 2021 (LVAL)"
+title: "Arrêté déterminant le champ d’application de la loi limitant la mise en vente d’appartements loués en 2022 (LVAL)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194362/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11655"
 format: "pdf"
 ---
 
 846.02
-16
+15
 décembre
-2020
+2021
 
 Arrêté
 déterminant le champ d’application de la loi limitant la
-mise en vente d’appartements loués en 2021 (LVAL)
+mise en vente d’appartements loués en 2022 (LVAL)
 
 État au
-1er janvier 2021
+1er janvier 2022
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l'article 3 de la loi limitant la mise en vente d'appartements loués (LVAL), du
@@ -41,7 +41,6 @@ soumises à l'application de la LVAL :
 –
 –
 –
-–
 
 Neuchâtel ;
 La Tène ;
@@ -53,7 +52,6 @@ Milvignes ;
 Rochefort ;
 La Grande Béroche, pour les 5 pièces ;
 Val-de-Ruz ;
-La Sagne.
 
 Art. 2 Sont réputés faire partie des logements qui connaissent la pénurie tous
 ceux qui ont de 2 à 5 pièces habitables. Le nombre de pièces habitables se
@@ -65,19 +63,19 @@ Art. 3
 
 1
 
-Le présent arrêté entrera en vigueur le 1er janvier 2021.
+Le présent arrêté entrera en vigueur le 1er janvier 2022.
 
 2
 
 Il abroge l'arrêté du Conseil d'État déterminant le champ d'application de la loi
-limitant la mise en vente d'appartements loués, du 18 décembre 20192).
+limitant la mise en vente d'appartements loués, du 16 décembre 20202).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2020 No 51
-1) RSN 846.02
-2) FO 2019 N° 52
+FO 2021 No 50
+1) RSN 846.0
+2) FO 2020 N° 51
 
 1
