@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/876"
 title: "Ordonnance du 7 décembre 2012 sur les compétences en matière de métrologie (OCMétr)"
 short: "OCMétr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/876/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-876-20130101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/876/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-876-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les compétences en matière de métrologie
 
 (OCMétr)
 
-du 7 décembre 2012 (Etat le 1<sup>er</sup> janvier 2013)
+du 7 décembre 2012 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -132,7 +132,9 @@ METAS accomplit les tâches suivantes pour les instruments de mesure qui relève
 - a. il exécute l’examen de type et décide de l’approbation selon le chap. 2, section 4, OIMes[^10];
 - b. dans les cas visés à la lettre a, il procède à la vérification initiale et au marquage d’instruments de mesure selon l’art. 17 et l’annexe 6, OIMes, pour autant que les prescriptions spécifiques relatives à l’instrument de mesure ne prévoient pas que ces tâches ressortissent au canton.
 
-<sup>2</sup> Il accomplit les tâches suivantes pour les instruments de mesure qui relèvent de son domaine de compétence.
+<sup>2</sup>
+
+Il accomplit les tâches suivantes pour les instruments de mesure qui relèvent de son domaine de compétence:
 
 - a. il vérifie la stabilité de mesure visée à l’art. 24 OIMes, et procède au marquage selon l’art. 18 OIMes;
 - b. il examine les instruments de mesure contestés conformément à l’art. 29 OIMes.
@@ -179,17 +181,17 @@ Il exerce la surveillance notamment:
 
 ###### Art. 17 Entraide administrative
 
-METAS peut exiger de l’Administration fédérale des douanes qu’elle lui annonce pour une durée limitée l’importation d’instruments de mesure déterminés.
+METAS peut exiger de l’Office fédéral de la douane et de la sécurité des frontières[^12] qu’il lui annonce pour une durée limitée l’importation d’instruments de mesure déterminés.
 
 ###### Art. 18 Entraide administrative internationale
 
-METAS est responsable de l’entraide administrative internationale ayant trait à la loi sur la métrologie au titre de l’art. 22 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^12].
+METAS est responsable de l’entraide administrative internationale ayant trait à la loi sur la métrologie au titre de l’art. 22 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^13].
 
 # Section 4 Laboratoires de vérification
 
 ###### Art. 19 Habilitation
 
-<sup>1</sup> METAS peut habiliter des laboratoires de vérification pour la vérification initiale, les procédures de maintien de la stabilité de mesure, les vérifications en cas de contestation des résultats de mesures (art. 17, 24 et 29 OIMes[^13]) et pour le contrôle ultérieur de certaines catégories d’instruments de mesure relevant de son domaine de compétence (art. 12 LMétr).
+<sup>1</sup> METAS peut habiliter des laboratoires de vérification pour la vérification initiale, les procédures de maintien de la stabilité de mesure, les vérifications en cas de contestation des résultats de mesures (art. 17, 24 et 29 OIMes[^14]) et pour le contrôle ultérieur de certaines catégories d’instruments de mesure relevant de son domaine de compétence (art. 12 LMétr).
 
 <sup>2</sup>
 
@@ -239,7 +241,7 @@ L’habilitation fixe en particulier:
 - i. les exigences applicables à l’établissement des procès-verbaux de vérification;
 - j. les exigences applicables à l’établissement des certificats de vérification;
 - k. la perception des émoluments de vérification et la rétrocession à METAS;
-- l. l’identification visée à l’annexe 6, ch. 2.3, OIMes[^14];
+- l. l’identification visée à l’annexe 6, ch. 2.3, OIMes[^15];
 - m. les exigences applicables à la prise de décisions.
 
 <sup>3</sup> L’habilitation est délivrée pour cinq ans au maximum.
@@ -282,7 +284,7 @@ Le propriétaire, le chef et le personnel du laboratoire de vérification sont t
 
 ###### Art. 27 Procédure et voies de droit
 
-<sup>1</sup> La procédure régissant les décisions des laboratoires de vérification est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^15].
+<sup>1</sup> La procédure régissant les décisions des laboratoires de vérification est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^16].
 
 <sup>2</sup> Les décisions sur opposition peuvent faire l’objet d’un recours devant le DFJP. Les dispositions de la procédure administrative fédérale sont applicables.
 
@@ -294,7 +296,7 @@ Une fois par an, chaque chef de laboratoire de vérification doit faire rapport 
 
 ###### Art. 29
 
-Les frais découlant de l’encadrement ordinaire des offices de vérification sont à la charge de METAS pour autant qu’ils ne soient pas inclus dans les émoluments facturés aux clients des offices de vérification conformément à l’OEmV[^16].
+Les frais découlant de l’encadrement ordinaire des offices de vérification sont à la charge de METAS pour autant qu’ils ne soient pas inclus dans les émoluments facturés aux clients des offices de vérification conformément à l’OEmV[^17].
 
 # Section 6 Dispositions finales
 
@@ -302,8 +304,8 @@ Les frais découlant de l’encadrement ordinaire des offices de vérification s
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 15 février 2006 sur les tâches et les compétences des cantons en matière de métrologie[^17];
-- 2. ordonnance du 15 février 2006 sur les laboratoires de vérification[^18].
+- 1. ordonnance du 15 février 2006 sur les tâches et les compétences des cantons en matière de métrologie[^18];
+- 2. ordonnance du 15 février 2006 sur les laboratoires de vérification[^19].
 
 ###### Art. 31 Dispositions transitoires
 
@@ -316,7 +318,7 @@ Les habilitations des laboratoires de vérification délivrées sur la base de l
 
 <sup>2</sup> La prolongation des habilitations au-delà de la durée de validité visée à l’al. 1 est régie par l’art. 22, al. 4.
 
-<sup>3</sup> L’habilitation des laboratoires de vérification qui a été limitée par l’Office fédéral de métrologie au 31 décembre 2012 dans le cadre de l’art. 14, al. 1, de l’ordonnance du 15 février 2006 sur les laboratoires de vérification[^19], n’est pas prolongée selon l’al. 1, let. b.
+<sup>3</sup> L’habilitation des laboratoires de vérification qui a été limitée par l’Office fédéral de métrologie au 31 décembre 2012 dans le cadre de l’art. 14, al. 1, de l’ordonnance du 15 février 2006 sur les laboratoires de vérification[^20], n’est pas prolongée selon l’al. 1, let. b.
 
 ###### Art. 32 Entrée en vigueur
 
@@ -333,11 +335,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2013.
 [^9]: RS 941.204
 [^10]: RS 941.210
 [^11]: RS 941.210
-[^12]: RS 946.51
-[^13]: RS 941.210
+[^12]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^13]: RS 946.51
 [^14]: RS 941.210
-[^15]: RS 172.021
-[^16]: RS 941.298.1
-[^17]: [RO 2006 1637]
-[^18]: [RO 2006 1643 4705 ch. II 107]
+[^15]: RS 941.210
+[^16]: RS 172.021
+[^17]: RS 941.298.1
+[^18]: [RO 2006 1637]
 [^19]: [RO 2006 1643 4705 ch. II 107]
+[^20]: [RO 2006 1643 4705 ch. II 107]
