@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194350/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la taxe des véhicules automobiles, des remorques et
 des bateaux (LTVRB)1)
 
 Etat au
-1er janvier 2021
+1er janvier 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -618,7 +618,7 @@ Poids total
 (kg)
 
 CO2 * 4 – Age * 15 –
-312
+303
 
 33)
 
@@ -731,9 +731,9 @@ Aucune
 
 Aucun
 
-Teneur selon A du 14 novembre 2018 (FO 2018 N° 46) avec effet au 1 er janvier 2019 et A du
-23 octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020 et A du 9 décembre 2020 (FO
-2020 N° 50) avec effet au 1er janvier 2021
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet au 1 er janvier 2020, A du 9
+décembre 2020 (FO 2020 N° 50) avec effet au 1er janvier 2021 et A du 1er novembre 2021 (FO
+2021 N° 44) avec effet au 1er janvier 2022
 
 761.20
 50. Machine de travail
