@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/1834/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/1987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landesschulkommissionsbeschluss zum Schulgesetz \*
 
 (LSKB SchG)
 
-vom 18.05.2005 (Stand 01.08.2020)
+vom 18.05.2005 (Stand 01.01.2022)
 
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 
@@ -1146,7 +1146,7 @@ Sorgfaltspflicht:
 
 <sup>1</sup> Für die Beurteilung des Härtefalls sind insbesondere eines oder mehrere der folgenden Kriterien massgebend:
 
-- a) hohe Gesamtsteuerbelastung (Bezirk, Kirche, Schule)
+- a) \* hohe Gesamtsteuerbelastung (Kanton, Bezirk, Schule) oder tiefe Finanzkraft je Einwohner
 - b) geringes Eigenkapital bzw. die Nettoverschuldung
 - c) \* Intensivweiterbildung von Lehrpersonen während des Rechnungsjahres
 - d) \* längere Stellvertretungen wegen Krankheit oder Unfall einer Lehrperson mit zusätzlicher Belastung für die Schulgemeinde
@@ -1808,6 +1808,7 @@ cGS -
 | 19.12.2018 | 01.01.2019 | Art. A1-7 | aufgehoben | --- |
 | 24.06.2020 | 01.08.2020 | Art. 104 Abs. 1 | aufgehoben | 2020-19 |
 | 24.06.2020 | 01.08.2020 | Art. 104 Abs. 2 | aufgehoben | 2020-19 |
+| 16.12.2021 | 01.01.2022 | Art. 95 Abs. 1, a) | geändert | 2021-51 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2248,6 +2249,7 @@ cGS -
 | Art. 94 | 29.04.2015 | 29.04.2015 | geändert | - |
 | Art. 95 | 07.12.2005 | 07.12.2005 | geändert | - |
 | Art. 95 | 06.12.2011 | 06.12.2011 | geändert | - |
+| Art. 95 Abs. 1, a) | 16.12.2021 | 01.01.2022 | geändert | 2021-51 |
 | Art. 95 Abs. 1, c) | 19.12.2018 | 01.01.2019 | geändert | --- |
 | Art. 95 Abs. 1, d) | 19.12.2018 | 01.01.2019 | geändert | --- |
 | Art. 95 Abs. 1, e) | 19.12.2018 | 01.01.2019 | geändert | --- |
