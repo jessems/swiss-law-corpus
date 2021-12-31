@@ -4,8 +4,8 @@ sr: "632.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447"
 title: "Verordnung vom 3. Dezember 1984 über die Durchführung des GATT-Übereinkommens über den Handel mit Zivilluftfahrzeugen"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20170101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1447_1447_1447/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1984-1447_1447_1447-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Durchführung des GATT-Übereinkommens <br>über den Handel mit Zivilluftfahrzeugen
 
-vom 3. Dezember 1984 (Stand am 1. Januar 2017)
+vom 3. Dezember 1984 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -81,9 +81,9 @@ Anhang
 |  | – nichtelektrische Anlasser– nichtelektrische Propellerverstellvorrichtungen– nichtelektrische Servomechanismen– nichtelektrische Scheibenwischer– hydropneumatische Energiespeicher– pneumatische Anlasser für Strahltriebwerke, Turbopropellertriebwerke oder <br>andere Gasturbinen– speziell für Luftfahrzeuge hergerichtete Toilettenblöcke– mechanische Schubumkehrvorrichtungen– Luftbefeuchter und -entfeuchter |
 | **8483****.**<br> 1010/<br> 1020<br> 3000/<br> 9020 | **Transmissionswellen** (einschliesslich Nockenwellen und Kurbelwellen)**und Ku****r****beln; Lagergehäuse und Lagerschalen; Zahnradgetriebe und Friktions****räder; Kugelrollspindeln; Untersetzungs-, Übersetzungs- und Wechsel****getriebe,** einschliesslich Drehmomentwandler; **Schwungräder, Riemen- und Seilscheiben,** einschliesslich Rollenblöcke für Flaschenzüge**; Schaltkupplungen und andere Wellenkupplungen,** einschliesslich Gelenkverbindungen; <br>**Teile davon** |
 | **8484****.**<br> 1000/<br> 9000 | **Metalloplastische****Dichtungen; Sätze oder Zusammenstellungen von <br>Dichtungen** verschiedenartiger Zusammensetzung in Beuteln, Umschlägen oder ähnlichen Umschliessungen |
-| **8501****.**<br> 2010/<br> 3300<br> 4010/<br> 5320 | **Allstrom****-, Gleichstrom- und Wechselmotoren** mit einer Leistung von mehr als <br>735 W, jedoch nicht mehr als 150 kW |
-| 3110/<br> 3420 | **Gleichstromgeneratoren** |
-| 6110/<br> 6300 | **Wechselstromgeneratoren** |
+| 8501.<br> 2010/<br> 3300 4010/<br> 5320 7200 | **Allstrom-, Gleichstrom- und Wechselmotoren,**mit einer Leistung von mehr als 735 W, jedoch nicht mehr als 150 kW |
+| 3110/<br> 3420 7110/<br> 7200 | Gleichstromgeneratoren |
+| 6110/<br> 6300 8000 | Wechselstromgeneratoren |
 | **8502****.**<br> 1100/<br> 4040 | **Stromerzeugungsaggregate****und elektrisch rotierende Umformer** |
 | **8504****.**<br> 1000<br> 3100/<br> 3320 | **Elektrische****Transformatoren, elektrische statische Umformer**<br>(z. B. Gleichrichter),**Reaktanz- und Drosselspulen** |
 | **8507****.**<br> 1000/<br> 9000 | **Elektrische****Akkumulatoren,** einschliesslich Separatoren dafür, <br>auch in quadratischer oder rechteckiger Form; **Teile davon** |
@@ -94,8 +94,9 @@ Anhang
 | **8539****.**<br> 1091/<br> 1099 | **Innenverspiegelte****Scheinwerferlampen** |
 | **8544**.<br> 3000 | **Zündkabelsätze****und andere Kabelsätze** der für Luftfahrzeuge verwendeten Art |
 | **8801****.**<br> 0010/<br> 0090 | **Ballone****und Luftschiffe; Segelflugzeuge, Hängegleiter und andere Luf****t****fah****r****zeuge, nicht zum Motorantrieb gebaut** |
-| **8802.**<br> 1100/<br> 4000 | **Andere****Luftfahrzeuge** (z. B. Hubschrauber, Flugzeuge) |
-| **8803****.**<br> 1000/<br> 3000<br> 9090 | **Teile****von****Waren der Nrn. 8801 oder 8802** |
+| **8802.**<br> 1100/<br> 4000 | **Andere Luftfahrzeuge**(z. B. Hubschrauber, Flugzeuge), ausgenommen Luftfahrzeuge ohne Besatzung der Nr. 8806 |
+| 8806. 1000/<br> 9900 | **Luftfahrzeuge ohne Besatzung** |
+| 8807. 1000/<br> 3000 9090 | **Teile von Waren der Nr. 8801, 8802 oder 8806** |
 | **9020****.**<br> 0000 | **Atmungsapparate****und -geräte und Gasmasken,** ausgenommen Schutzmasken ohne mechanische Teile und ohne auswechselbares Filterelement; **ausg****e****nommen Teile davon** |
 | **9025****.**<br> 1190/<br> 8000 | **Thermometer****; Barometer; andere elektrische oder elektronische Instrumente; Teile und Zubehör davon** |
 | **9029****.**<br> 1090<br> 2090<br> 9090 | **Elektrische****oder elektronische Tourenzähler, Tachometer und andere <br>Geschwindigkeitsmesser; Teile und Zubehör davon** |
@@ -103,7 +104,7 @@ Anhang
 | **9032****.**<br> 1000<br> 8900/<br> 9090 | **Instrumente****, Apparate und Geräte zum selbsttätigen Regeln oder <br>Kontrollieren; Teile und Zubehör davon** |
 | **9104.**<br> 0000 | **Armaturenbrettuhren****und ähnliche Uhren,** für Luftfahrzeuge |
 | **9109****.**<br> 1000/<br> 9000 | **Uhrwerke****,** mit einer Breite oder einem Durchmesser von nicht mehr als 50 mm, vollständig und zusammengesetzt |
-| **9405****.**<br> 1000<br> 6000<br> 9200<br> 9919<br> 9990 | Elektrische**Decken- oder Wandlampen, Reklameleuchten, Leuchtschilder****o****der ähnliche Waren,** aus unedlen Metallen oder Kunststoffen; **Teile davon,**<br>aus unedlen Metallen oder Kunststoffen |
+| 9405. 1100/<br> 1900 6100/<br> 6900<br> 9200<br> 9919<br> 9990 | **Leuchter und andere****elektrische Decken- oder Wandlampen, Reklameleuchten, Leuchtschilder oder ähnliche Waren,** aus unedlen Metallen oder Kunststoffen; **Teile davon,** aus unedlen Metallen oder Kunststoffen |
 
 [^1]: SR 0.632.231.8
 [^2]: Fassung gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988 (AS 1987 2367).
