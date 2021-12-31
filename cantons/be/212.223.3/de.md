@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.3"
 title: "Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133285/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23744"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Gebührenreglement der Bernischen BVG- und Stiftungsaufsicht (GebR
 BBSA)
-vom 20.08.2014 (Stand 01.01.2018)
+vom 20.08.2014 (Stand 01.01.2022)
 
 Der Aufsichtsrat der Bernischen BVG- und Stiftungsaufsicht,
 gestützt auf Artikel 7 Absatz 2 Buchstabe c des Gesetzes vom 17. März 2014
-über die Bernische BVG- und Stiftungsaufsicht (BBSAG) 1),
+über die Bernische BVG- und Stiftungsaufsicht (BBSAG)1),
 beschliesst:
 
 1 Gegenstand
@@ -55,7 +55,7 @@ nach Artikel 15 Absatz 1 BBSAG.
 Art. 4
 Gebührenhöhe
 1
-Die Gebührenhöhe richtet sich nach den Tarifen im Anhang.
+Die Gebührenhöhe richtet sich nach den Tarifen in Anhang 1. *
 1)
 
 BSG 212.223
@@ -68,20 +68,22 @@ BSG 212.223
 
 2
 
-Ist im Anhang ein Rahmentarif festgelegt, so setzt die BBSA die Gebühren innerhalb des Rahmens anhand des Zeitaufwands fest.
+Ist in Anhang 1 ein Rahmentarif festgelegt, so setzt die BBSA die Gebühren
+innerhalb des Rahmens anhand des Zeitaufwands fest. *
 3
 
-Für Dienstleistungen und spezielle Tätigkeiten, für die im Anhang kein Tarif
-oder kein Tarifrahmen festgelegt ist, bemisst sich die Gebühr nach dem Zeitaufwand.
+Für Dienstleistungen und spezielle Tätigkeiten, für die in Anhang 1 kein Tarif
+oder kein Tarifrahmen festgelegt ist, bemisst sich die Gebühr nach dem Zeitaufwand. *
 4
 
-Der Stundenansatz für die Gebühren beträgt je nach Funktionsstufe der ausführenden Person zwischen 100 und 200 Franken.
+Der Stundenansatz für die Gebühren beträgt je nach Funktionsstufe der ausführenden Person zwischen 100 und 280 Franken. *
 Art. 5
 Gebührenzuschlag
 1
 Gibt eine beaufsichtigte Institution Anlass zu einer ausserordentlichen
-Kontrolle oder zu aufwändigen Abklärungen, die mit den Gebühren gemäss Anhang nicht gedeckt werden, erhebt die BBSA einen Gebührenzuschlag von
-2'000 bis 100'000 Franken.
+Kontrolle oder zu aufwändigen Abklärungen, die mit den Gebühren gemäss
+Anhang 1 nicht gedeckt werden, erhebt die BBSA einen Gebührenzuschlag
+von 2000 bis 100'000 Franken. *
 2
 
 Der Zuschlag wird nach Zeitaufwand festgesetzt. Der Stundenansatz richtet
@@ -94,12 +96,9 @@ Art. 6
 Die BBSA erhebt von den Beaufsichtigten eine jährliche Grundgebühr.
 2
 
-a
-
 Die jährliche Grundgebühr dient
 
-der Deckung der Kosten für die Prüfung der Jahresberichterstattung der
-beaufsichtigten Institutionen,
+a * der Deckung der Kosten für die ordentliche Prüfung der Jahresberichterstattung der beaufsichtigten Institutionen,
 b
 der Äufnung des Reservefonds,
 c
@@ -110,93 +109,94 @@ spezielle Tätigkeiten gedeckt sind.
 3
 Die jährliche Grundgebühr wird nach Eingang der Jahresberichterstattung in
 Rechnung gestellt. Sie wird bei Rechnungsstellung fällig und ist innert 30 Tagen zu bezahlen.
+4
+
+Gibt die Jahresberichterstattung einer beaufsichtigten Institution Anlass zu
+aufwändigen Abklärungen, erhebt die BBSA zusätzlich zur jährlichen Grundgebühr einen Gebührenzuschlag von 2000 bis 100'000 Franken. *
 
 3
 
 212.223.3
+
+5
+
+Der Zuschlag wird nach Zeitaufwand festgesetzt. Der Stundenansatz richtet
+sich nach Artikel 4 Absatz 4. *
 
 3.2 Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck
 der beruflichen Vorsorge dienen
 Art. 7
 Zusammensetzung
 1
-Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 300
-Franken und einem variablen Ansatz zusammen.
+Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 500
+Franken und einem variablen Ansatz zusammen. *
 Art. 8
 Variabler Ansatz
 1
-Der variable Ansatz bemisst sich nach der Bilanzsumme:
+Der variable Ansatz bemisst sich nach der Bilanzsumme: *
 Bilanzsumme in CHF
 
 CHF
 
 bis 100'000
 
-20 *
+25 *
 
 100'001 bis 500'000
 
-200 *
+260 *
 
 500'001 bis 1'000'000
 
-800 *
+1040 *
 
 1'000'001 bis 5'000'000
 
-1450 *
+1885 *
 
 5'000'001 bis 10'000'000
 
-1950 *
+2535 *
 
 10'000'001 bis 20'000'000
 
-3000 *
+3900 *
 
 20'000'001 bis 50'000'000
 
-3750 *
+4875 *
 
 50'000'001 bis 100'000'000
 
-4400 *
+5720 *
 
 100'000'001 bis 250'000'000 *
 
-5500 *
+7150 *
 
 250'000'001 bis 500'000'000 *
 
-6750 *
+8775 *
 
 500'000'001 bis 1'000'000'000 *
 
-8500 *
+11'050 *
 
 1'000'000'001 bis 5'000'000'000 *
 
-11'300 *
+14'690 *
 
 5'000'000'001 bis 10'000'000'000 *
 
-14'000 *
+18'200 *
 
 10'000'000'001 bis 15'000'000'000 *
 
-18'500 *
+24'050 *
 
 15'000'000'001 bis 20'000'000'000 *
 
-23'100 *
-
-20'000'000'001 bis 25'000'000'000
-
-27'750 *
-
-25'000'000'001 bis 30'000'000'000
-
-32'400 *
+30'030 *
 
 212.223.3
 
@@ -206,16 +206,24 @@ Bilanzsumme in CHF
 
 CHF
 
+20'000'000'001 bis 25'000'000'000
+
+36'075 *
+
+25'000'000'001 bis 30'000'000'000
+
+42'120 *
+
 ab 30'000'000'001
 
-37'000 *
+48'100 *
 
 3.3 Klassische Stiftungen
 Art. 9
 Zusammensetzung
 1
-Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 180
-Franken und einem variablen Ansatz zusammen.
+Die jährliche Grundgebühr setzt sich aus einem fixen Grundansatz von 280
+Franken und einem variablen Ansatz zusammen. *
 Art. 10
 Variabler Ansatz
 1
@@ -226,44 +234,44 @@ CHF
 
 bis 100'000
 
-20 *
+25 *
 
 100'001 bis 500'000
 
-170 *
+215 *
 
 500'001 bis 1'000'000
 
-390 *
+490 *
 
 1'000'001 bis 5'000'000
 
-770 *
+965 *
 
 5'000'001 bis 10'000'000
 
-1260 *
+1575 *
 
 10'000'001 bis 20'000'000
 
-1770 *
+2215 *
 
 20'000'001 bis 100'000'000
 
-2220 *
+2775 *
 
 100'000'001 bis 500'000'000
 
-2770 *
+3465 *
 
 ab 500'000'001
 
-3220 *
+4025 *
 
 3.4 Familienausgleichskassen
 Art. 11
 1
-Die jährliche Grundgebühr beträgt für jede Familienausgleichskasse 1050
+Die jährliche Grundgebühr beträgt für jede Familienausgleichskasse 1315
 Franken. *
 
 5
@@ -325,7 +333,7 @@ Dieses Reglement tritt am 1. Januar 2015 in Kraft.
 
 Es wird in die Bernische Amtliche Sammlung aufgenommen.
 
-A1 Anhang 1: zu Artikel 4
+A1 Anhang 1 zu Artikel 4 *
 Art. A1-1
 1
 
@@ -335,52 +343,67 @@ Art. A1-1
 
 3.
 
+2)
+
 Tarife für alle beaufsichtigten Institutionen
-1.1 1. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente): CHF
+1.1 * 1. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente): CHF
 100
-1.2 2. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente) mit
+1.2 * 2. Mahnung für Einreichung von Unterlagen (insbesondere Jahresberichterstattung oder Teilen davon oder andere Dokumente) mit
 Androhung von aufsichtsrechtlichen Massnahmen: CHF 150
 Rahmentarife für Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen
-2.1 Aufsichtsunterstellung (inkl. Prüfung der Urkunde) oder Aufsichtsabgabe: CHF 900–5000
-2.2 Eintrag ins Register der beruflichen Vorsorge oder Löschung des Registereintrags (inkl. Genehmigung Schlussbericht): CHF 300–5000
-2.3 Vorprüfung von Urkunden oder deren Änderungen oder Genehmigung von Änderungen der Urkunde: CHF 450–5000
-2.4 Vorprüfung, Prüfung oder Genehmigung von Reglementen oder deren Änderungen: CHF 300–10000
-2.5 Fusion, Aufhebung oder Gesamtliquidation: CHF 900–30000
-2.6 Teilliquidation: CHF 900–20000
-2.7 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
-CHF 450–30000
+2.1 * Aufsichtsunterstellung (inkl. Prüfung der Urkunde und deren Genehmigung) oder Aufsichtsabgabe: CHF 1000–5000
+2.2 * Eintrag ins Register der beruflichen Vorsorge oder Löschung des Registereintrags (inkl. Genehmigung Schlussbericht): CHF 500–5000
+2.3 * Vorprüfung von Urkunden oder deren Änderungen oder Genehmigung von Änderungen der Urkunde: CHF 1000–5000
+2.4 * Vorprüfung, Prüfung oder Genehmigung von Reglementen oder deren Änderungen: CHF 500–10'000
+2.5 * Fusion, Aufhebung oder Gesamtliquidation: CHF 1000–30'000
+2.6 * Teilliquidation: CHF 1000–20'000
+2.7 * Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
+CHF 500–30'000
+2.8 * Behandlung von Überprüfungsanträgen nach Artikel 53d Absatz 6
+des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge (BVG)2) und Aufsichtsbeschwerden: CHF 1000–10'000
 Rahmentarife für klassische Stiftungen
-3.1 Aufsichtsunterstellung (inkl. Prüfung der Urkunde) oder Aufsichtsabgabe: CHF 900–3000
-3.2 Vorprüfung von Urkunden oder deren Änderungen oder Genehmigung von Änderungen der Urkunde: CHF 600–3000
-3.3 Vorprüfung oder Prüfung von Reglementen oder deren Änderungen:
-CHF 200–3000
-3.4 Fusion, Aufhebung oder Gesamtliquidation: CHF 900–5000
-3.5 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
-CHF 450–3000
+3.1 * Aufsichtsunterstellung (inkl. Prüfung der Urkunde und deren Genehmigung) oder Aufsichtsabgabe: CHF 1000–3000
+
+SR 831.40
 
 7
 
+212.223.3
+
 4.
 
-212.223.3
-3.6 Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle:
-CHF 200–1000
+3.2 * Vorprüfung von Urkunden oder deren Änderungen oder Genehmigung von Änderungen der Urkunde: CHF 1000–3000
+3.3 * Vorprüfung oder Prüfung von Reglementen oder deren Änderungen:
+CHF 500–3000
+3.4 * Fusion, Aufhebung oder Gesamtliquidation: CHF 1000–5000
+3.5 * Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
+CHF 500–3000
+3.6 * Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle:
+CHF 300–1000
+3.7 * Behandlung von Aufsichtsbeschwerden: CHF 1000–10'000
 Rahmentarife für Familienausgleichskassen
-4.1 Anerkennung als Familienausgleichskasse (inkl. Statuten-/Reglementsprüfung): CHF 720–3000
-4.2 Zulassung als Familienausgleichskasse (inkl. Statuten-/Reglementsprüfung): CHF 540–3000
-4.3 Vorprüfung oder Prüfung von Statuten/Reglementen oder deren Änderungen: CHF 360–3000
-4.4 Fusion oder Auflösung: CHF 540–3000
-4.5 Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
-CHF 450–3000
+4.1 * Anerkennung als Familienausgleichskasse (inkl. Statuten-/Reglementsprüfung): CHF 800–3000
+4.2 * Zulassung als Familienausgleichskasse (inkl. Statuten-/Reglementsprüfung): CHF 600–3000
+4.3 * Vorprüfung oder Prüfung von Statuten/Reglementen oder deren Änderungen: CHF 500–3000
+4.4 * Fusion oder Auflösung: CHF 600–3000
+4.5 * Androhung oder Verhängung von aufsichtsrechtlichen Massnahmen:
+CHF 500–3000
+4.6 * Behandlung von Aufsichtsbeschwerden: CHF 1000–10'000
 
 T1 Übergangsbestimmungen der Änderung vom 15.11.2016 *
 Art. T1-1 *
 1
-Für die Grundgebühr des Jahres 2017 ist der im Jahr 2017 geltende Gebüh rentarif anwendbar.
+Für die Grundgebühr des Jahres 2017 ist der im Jahr 2017 geltende Gebührentarif anwendbar.
 2
 
 Für die Grundgebühr der Jahre 2014 bis und mit 2016 ist der in diesen Jahren
 geltende Gebührentarif anwendbar.
+
+T2 Übergangsbestimmung der Änderung vom 26.08.2021 *
+Art. T2-1 *
+1
+Für die Grundgebühr des Jahres 2020 ist der im Jahr 2020 geltende Gebührentarif anwendbar.
 
 Bern, 20. August 2014
 
@@ -719,19 +742,26 @@ bis
 Art. 8 Abs. 1, Tabelle, "ab
 30'000'000'001" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "bis
+Art. 10 Abs. 1,
+Tabelle, "bis
 100'000" / "CHF"
-Art. 10 Abs. 1, Tabelle, "100'001
+Art. 10 Abs. 1,
+Tabelle, "100'001
 bis 500'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "500'001
+Art. 10 Abs. 1,
+Tabelle, "500'001
 bis 1'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "1'000'001
-bis 5'000'000" /
+Art. 10 Abs. 1,
+Tabelle,
+"1'000'001 bis
+5'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "5'000'001
-bis 10'000'000" /
+Art. 10 Abs. 1,
+Tabelle,
+"5'000'001 bis
+10'000'000" /
 "CHF"
 
 Änderung
@@ -801,28 +831,89 @@ Inkrafttreten
 15.11.2016
 15.11.2016
 15.11.2016
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
 
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
 
 Element
-Art. 10 Abs. 1, Tabelle, "10'000'001
-bis 20'000'000" /
+Art. 10 Abs. 1,
+Tabelle,
+"10'000'001 bis
+20'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "20'000'001
-bis 100'000'000" /
+Art. 10 Abs. 1,
+Tabelle,
+"20'000'001 bis
+100'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle,
+Art. 10 Abs. 1,
+Tabelle,
 "100'000'001 bis
 500'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "ab
+Art. 10 Abs. 1,
+Tabelle, "ab
 500'000'001" /
 "CHF"
 Art. 11 Abs. 1
 Titel T1
 Art. T1-1
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5 Abs. 1
+Art. 6 Abs. 2, a
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1, Tabelle, "bis
+100'000" / "CHF"
+Art. 8 Abs. 1, Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "1'000'001
+bis 5'000'000" /
+"CHF"
 
 Änderung
 geändert
@@ -845,29 +936,92 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
 16-087
 16-087
 16-087
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
 
 212.223.3
 
 12
 
-Änderungstabelle - nach Artikel
+Beschluss
+26.08.2021
+
+Inkrafttreten
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
 Element
-Erlass
-Art. 8 Abs. 1, Tabelle, "bis
-100'000" / "CHF"
-Art. 8 Abs. 1, Tabelle, "100'001
-bis 500'000" /
-"CHF"
-Art. 8 Abs. 1, Tabelle, "500'001
-bis 1'000'000" /
-"CHF"
-Art. 8 Abs. 1, Tabelle, "1'000'001
-bis 5'000'000" /
-"CHF"
 Art. 8 Abs. 1, Tabelle, "5'000'001
 bis 10'000'000" /
 "CHF"
@@ -882,126 +1036,20 @@ bis 100'000'000" /
 "CHF"
 Art. 8 Abs. 1, Tabelle,
 "100'000'001 bis
-250'000'000"
-Art. 8 Abs. 1, Tabelle,
-"100'000'001 bis
 250'000'000" /
 "CHF"
-
-Beschluss
-20.08.2014
-15.11.2016
-
-Inkrafttreten
-01.01.2015
-01.01.2017
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-14-91
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-umbenannt
-
-16-087
-
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-13
-Element
-Art. 8 Abs. 1, Tabelle,
-"250'000'001 bis
-500'000'000"
 Art. 8 Abs. 1, Tabelle,
 "250'000'001 bis
 500'000'000" /
 "CHF"
 Art. 8 Abs. 1, Tabelle,
 "500'000'001 bis
-1'000'000'000"
-Art. 8 Abs. 1, Tabelle,
-"500'000'001 bis
 1'000'000'000" /
 "CHF"
 Art. 8 Abs. 1, Tabelle,
 "1'000'000'001 bis
-5'000'000'000"
-Art. 8 Abs. 1, Tabelle,
-"1'000'000'001 bis
 5'000'000'000" /
 "CHF"
-Art. 8 Abs. 1, Tabelle,
-"5'000'000'001 bis
-10'000'000'000"
 Art. 8 Abs. 1, Tabelle,
 "5'000'000'001 bis
 10'000'000'000" /
@@ -1009,104 +1057,96 @@ Art. 8 Abs. 1, Tabelle,
 Art. 8 Abs. 1, Tabelle,
 "10'000'000'001
 bis
-15'000'000'000"
-Art. 8 Abs. 1, Tabelle,
-"10'000'000'001
-bis
 15'000'000'000" /
 "CHF"
 
-212.223.3
-Beschluss
-15.11.2016
-
-Inkrafttreten
-01.01.2017
-
 Änderung
-umbenannt
+geändert
 
 BAG-Fundstelle
-16-087
-
-15.11.2016
-
-01.01.2017
+21-097
 
 geändert
 
-16-087
-
-15.11.2016
-
-01.01.2017
-
-umbenannt
-
-16-087
-
-15.11.2016
-
-01.01.2017
+21-097
 
 geändert
 
-16-087
-
-15.11.2016
-
-01.01.2017
-
-umbenannt
-
-16-087
-
-15.11.2016
-
-01.01.2017
+21-097
 
 geändert
 
-16-087
-
-15.11.2016
-
-01.01.2017
-
-umbenannt
-
-16-087
-
-15.11.2016
-
-01.01.2017
+21-097
 
 geändert
 
-16-087
-
-15.11.2016
-
-01.01.2017
-
-umbenannt
-
-16-087
-
-15.11.2016
-
-01.01.2017
+21-097
 
 geändert
 
-16-087
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+13
 
 212.223.3
+
+Beschluss
+26.08.2021
+
+Inkrafttreten
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+26.08.2021
+
+01.01.2022
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
 Element
-Art. 8 Abs. 1, Tabelle,
-"15'000'000'001
-bis
-20'000'000'000"
 Art. 8 Abs. 1, Tabelle,
 "15'000'000'001
 bis
@@ -1125,22 +1165,717 @@ bis
 Art. 8 Abs. 1, Tabelle, "ab
 30'000'000'001" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "bis
+Art. 9 Abs. 1
+Art. 10 Abs. 1,
+Tabelle, "bis
 100'000" / "CHF"
-Art. 10 Abs. 1, Tabelle, "100'001
+Art. 10 Abs. 1,
+Tabelle, "100'001
 bis 500'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "500'001
+Art. 10 Abs. 1,
+Tabelle, "500'001
 bis 1'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "1'000'001
-bis 5'000'000" /
+Art. 10 Abs. 1,
+Tabelle,
+"1'000'001 bis
+5'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "5'000'001
-bis 10'000'000" /
+Art. 10 Abs. 1,
+Tabelle,
+"5'000'001 bis
+10'000'000" /
 "CHF"
 
+Änderung
+geändert
+
+BAG-Fundstelle
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+geändert
+
+21-097
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+212.223.3
+
 14
+
+Beschluss
+26.08.2021
+
+Inkrafttreten
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+26.08.2021
+26.08.2021
+
+01.01.2022
+01.01.2022
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+Element
+Art. 10 Abs. 1,
+Tabelle,
+"10'000'001 bis
+20'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"20'000'001 bis
+100'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"100'000'001 bis
+500'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle, "ab
+500'000'001" /
+"CHF"
+Art. 11 Abs. 1
+Titel A1
+Art. A1-1 Abs. 1,
+1., 1.1
+Art. A1-1 Abs. 1,
+1., 1.2
+Art. A1-1 Abs. 1,
+2., 2.1
+Art. A1-1 Abs. 1,
+2., 2.2
+Art. A1-1 Abs. 1,
+2., 2.3
+Art. A1-1 Abs. 1,
+2., 2.4
+Art. A1-1 Abs. 1,
+2., 2.5
+Art. A1-1 Abs. 1,
+2., 2.6
+Art. A1-1 Abs. 1,
+2., 2.7
+Art. A1-1 Abs. 1,
+2., 2.8
+Art. A1-1 Abs. 1,
+3., 3.1
+Art. A1-1 Abs. 1,
+3., 3.2
+Art. A1-1 Abs. 1,
+3., 3.3
+
+Änderung
+geändert
+
+BAG-Fundstelle
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+geändert
+geändert
+
+21-097
+21-097
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+eingefügt
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+15
+
+212.223.3
+
+Beschluss
+26.08.2021
+
+Inkrafttreten
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+26.08.2021
+
+01.01.2022
+01.01.2022
+
+Element
+Art. A1-1 Abs. 1,
+3., 3.4
+Art. A1-1 Abs. 1,
+3., 3.5
+Art. A1-1 Abs. 1,
+3., 3.6
+Art. A1-1 Abs. 1,
+3., 3.7
+Art. A1-1 Abs. 1,
+4., 4.1
+Art. A1-1 Abs. 1,
+4., 4.2
+Art. A1-1 Abs. 1,
+4., 4.3
+Art. A1-1 Abs. 1,
+4., 4.4
+Art. A1-1 Abs. 1,
+4., 4.5
+Art. A1-1 Abs. 1,
+4., 4.6
+Titel T2
+Art. T2-1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+eingefügt
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+geändert
+
+21-097
+
+eingefügt
+
+21-097
+
+eingefügt
+eingefügt
+
+21-097
+21-097
+
+212.223.3
+
+16
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5 Abs. 1
+Art. 6 Abs. 2, a
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1, Tabelle, "bis
+100'000" / "CHF"
+Art. 8 Abs. 1, Tabelle, "bis
+100'000" / "CHF"
+Art. 8 Abs. 1, Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "1'000'001
+bis 5'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "1'000'001
+bis 5'000'000" /
+"CHF"
+
+Beschluss
+20.08.2014
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+15.11.2016
+
+Inkrafttreten
+01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2017
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+14-91
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+21-097
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+17
+Element
+Art. 8 Abs. 1, Tabelle, "5'000'001
+bis 10'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "5'000'001
+bis 10'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "10'000'001
+bis 20'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "10'000'001
+bis 20'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "20'000'001
+bis 50'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "20'000'001
+bis 50'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "50'000'001
+bis 100'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "50'000'001
+bis 100'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"100'000'001 bis
+250'000'000"
+Art. 8 Abs. 1, Tabelle,
+"100'000'001 bis
+250'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"100'000'001 bis
+250'000'000" /
+"CHF"
+
+212.223.3
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-087
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+212.223.3
+Element
+Art. 8 Abs. 1, Tabelle,
+"250'000'001 bis
+500'000'000"
+Art. 8 Abs. 1, Tabelle,
+"250'000'001 bis
+500'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"250'000'001 bis
+500'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"500'000'001 bis
+1'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"500'000'001 bis
+1'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"500'000'001 bis
+1'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"1'000'000'001 bis
+5'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"1'000'000'001 bis
+5'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"1'000'000'001 bis
+5'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"5'000'000'001 bis
+10'000'000'000"
+
+18
 Beschluss
 15.11.2016
 
@@ -1161,11 +1896,19 @@ geändert
 
 16-087
 
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
 15.11.2016
 
 01.01.2017
 
-geändert
+umbenannt
 
 16-087
 
@@ -1177,11 +1920,19 @@ geändert
 
 16-087
 
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
 15.11.2016
 
 01.01.2017
 
-geändert
+umbenannt
 
 16-087
 
@@ -1193,58 +1944,60 @@ geändert
 
 16-087
 
-15.11.2016
+26.08.2021
 
-01.01.2017
-
-geändert
-
-16-087
-
-15.11.2016
-
-01.01.2017
+01.01.2022
 
 geändert
 
-16-087
+21-097
 
 15.11.2016
 
 01.01.2017
 
-geändert
+umbenannt
 
 16-087
 
-15.11.2016
-
-01.01.2017
-
-geändert
-
-16-087
-
-15
+19
 Element
-Art. 10 Abs. 1, Tabelle, "10'000'001
-bis 20'000'000" /
+Art. 8 Abs. 1, Tabelle,
+"5'000'000'001 bis
+10'000'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "20'000'001
-bis 100'000'000" /
+Art. 8 Abs. 1, Tabelle,
+"5'000'000'001 bis
+10'000'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle,
-"100'000'001 bis
-500'000'000" /
+Art. 8 Abs. 1, Tabelle,
+"10'000'000'001
+bis
+15'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"10'000'000'001
+bis
+15'000'000'000" /
 "CHF"
-Art. 10 Abs. 1, Tabelle, "ab
-500'000'001" /
+Art. 8 Abs. 1, Tabelle,
+"10'000'000'001
+bis
+15'000'000'000" /
 "CHF"
-Art. 11 Abs. 1
-Titel 3.5
-Art. 11a
-Titel T1
-Art. T1-1
+Art. 8 Abs. 1, Tabelle,
+"15'000'000'001
+bis
+20'000'000'000"
+Art. 8 Abs. 1, Tabelle,
+"15'000'000'001
+bis
+20'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"15'000'000'001
+bis
+20'000'000'000" /
+"CHF"
 
 212.223.3
 Beschluss
@@ -1259,11 +2012,19 @@ geändert
 BAG-Fundstelle
 16-087
 
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
 15.11.2016
 
 01.01.2017
 
-geändert
+umbenannt
 
 16-087
 
@@ -1275,6 +2036,22 @@ geändert
 
 16-087
 
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+umbenannt
+
+16-087
+
 15.11.2016
 
 01.01.2017
@@ -1283,26 +2060,624 @@ geändert
 
 16-087
 
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+212.223.3
+Element
+Art. 8 Abs. 1, Tabelle,
+"20'000'000'001
+bis
+25'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"20'000'000'001
+bis
+25'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"25'000'000'001
+bis
+30'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle,
+"25'000'000'001
+bis
+30'000'000'000" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "ab
+30'000'000'001" /
+"CHF"
+Art. 8 Abs. 1, Tabelle, "ab
+30'000'000'001" /
+"CHF"
+Art. 9 Abs. 1
+Art. 10 Abs. 1,
+Tabelle, "bis
+100'000" / "CHF"
+Art. 10 Abs. 1,
+Tabelle, "bis
+100'000" / "CHF"
+Art. 10 Abs. 1,
+Tabelle, "100'001
+bis 500'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle, "100'001
+bis 500'000" /
+"CHF"
+
+20
+Beschluss
 15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+15.11.2016
+
+01.01.2022
+01.01.2017
+
+geändert
+geändert
+
+21-097
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+21
+Element
+Art. 10 Abs. 1,
+Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle, "500'001
+bis 1'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"1'000'001 bis
+5'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"1'000'001 bis
+5'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"5'000'001 bis
+10'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"5'000'001 bis
+10'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"10'000'001 bis
+20'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"10'000'001 bis
+20'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"20'000'001 bis
+100'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"20'000'001 bis
+100'000'000" /
+"CHF"
+
+212.223.3
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+212.223.3
+Element
+Art. 10 Abs. 1,
+Tabelle,
+"100'000'001 bis
+500'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle,
+"100'000'001 bis
+500'000'000" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle, "ab
+500'000'001" /
+"CHF"
+Art. 10 Abs. 1,
+Tabelle, "ab
+500'000'001" /
+"CHF"
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+Titel 3.5
+Art. 11a
+Titel A1
+Art. A1-1 Abs. 1,
+1., 1.1
+Art. A1-1 Abs. 1,
+1., 1.2
+Art. A1-1 Abs. 1,
+2., 2.1
+Art. A1-1 Abs. 1,
+2., 2.2
+Art. A1-1 Abs. 1,
+2., 2.3
+Art. A1-1 Abs. 1,
+2., 2.4
+Art. A1-1 Abs. 1,
+2., 2.5
+Art. A1-1 Abs. 1,
+2., 2.6
+Art. A1-1 Abs. 1,
+2., 2.7
+Art. A1-1 Abs. 1,
+2., 2.8
+Art. A1-1 Abs. 1,
+3., 3.1
+Art. A1-1 Abs. 1,
+3., 3.2
+
+22
+Beschluss
+15.11.2016
+
+Inkrafttreten
+01.01.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+
+01.01.2017
+
+geändert
+
+16-087
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+15.11.2016
+26.08.2021
 23.08.2016
 23.08.2016
-15.11.2016
-15.11.2016
+26.08.2021
+26.08.2021
 
 01.01.2017
+01.01.2022
 01.01.2018
 01.01.2018
-01.01.2017
-01.01.2017
+01.01.2022
+01.01.2022
 
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+
+16-087
+21-097
+17-052
+17-052
+21-097
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+eingefügt
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+23
+Element
+Art. A1-1 Abs. 1,
+3., 3.3
+Art. A1-1 Abs. 1,
+3., 3.4
+Art. A1-1 Abs. 1,
+3., 3.5
+Art. A1-1 Abs. 1,
+3., 3.6
+Art. A1-1 Abs. 1,
+3., 3.7
+Art. A1-1 Abs. 1,
+4., 4.1
+Art. A1-1 Abs. 1,
+4., 4.2
+Art. A1-1 Abs. 1,
+4., 4.3
+Art. A1-1 Abs. 1,
+4., 4.4
+Art. A1-1 Abs. 1,
+4., 4.5
+Art. A1-1 Abs. 1,
+4., 4.6
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+
+212.223.3
+Beschluss
+26.08.2021
+
+Inkrafttreten
+01.01.2022
+
+Änderung
+geändert
+
+BAG-Fundstelle
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+eingefügt
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+geändert
+
+21-097
+
+26.08.2021
+
+01.01.2022
+
+eingefügt
+
+21-097
+
+15.11.2016
+15.11.2016
+26.08.2021
+26.08.2021
+
+01.01.2017
+01.01.2017
+01.01.2022
+01.01.2022
+
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 16-087
-17-052
-17-052
 16-087
-16-087
+21-097
+21-097
