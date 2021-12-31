@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191759/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ format: "pdf"
 
 Gesetz
 über den Kindes- und Erwachsenenschutz (KESG)
-vom 01.02.2012 (Stand 01.11.2020)
+vom 01.02.2012 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 387, 404, 429, 437, 440 bis 443, 450f, 454 des
 Schweizerischen Zivilgesetzbuchs (ZGB)1) und Artikel 52 Absatz 1 Schlusstitel
 des ZGB sowie Artikel 9 und 10 des Bundesgesetzes vom 17. Dezember 2004
-über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz) 2),
+über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)2),
 auf Antrag der Kommission,
 beschliesst:
 
@@ -62,8 +62,7 @@ BSG 161.1
 
 2 Kindes- und Erwachsenenschutzbehörde
 2.1 Organisation
-Art. 2
-Funktion und Zusammensetzung
+Art. 2 Funktion und Zusammensetzung
 1
 Die Kindes- und Erwachsenenschutzbehörde nimmt die ihr durch das ZGB,
 das Sterilisationsgesetz und dieses Gesetz zugewiesenen Aufgaben auf dem
@@ -76,16 +75,14 @@ mindestens drei Mitgliedern und einem Behördensekretariat.
 
 Sie ist in ihrer Entscheidfindung unabhängig.
 
-Art. 3
-Kantonale Kindes- und Erwachsenenschutzbehörden
+Art. 3 Kantonale Kindes- und Erwachsenenschutzbehörden
 1
 Für das ganze Kantonsgebiet bestehen elf kantonale Kindes- und Erwachsenenschutzbehörden.
 2
 
 Jeder Verwaltungskreis verfügt über eine Kindes- und Erwachsenenschutzbehörde. Von diesem Grundsatz bestehen folgende Ausnahmen:
-a*
-
-Im Verwaltungskreis Bern-Mittelland bestehen drei Kindes- und Erwachsenenschutzbehörden, deren Zuständigkeitsgebiete den Wahlkreisen Mittelland-Nord, Bern und Mittelland-Süd gemäss Artikel 63 Absatz 1 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)1) entsprechen.
+a * Im Verwaltungskreis Bern-Mittelland bestehen drei Kindes- und Erwachsenenschutzbehörden, deren Zuständigkeitsgebiete den Wahlkreisen Mittelland-Nord, Bern und Mittelland-Süd gemäss Artikel 63 Absatz 1 des
+Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)4) entsprechen.
 b
 Die Verwaltungskreise Obersimmental-Saanen und Frutigen-Niedersimmental verfügen über eine gemeinsame Kindes- und Erwachsenenschutzbehörde.
 3
@@ -97,7 +94,7 @@ Der Regierungsrat legt den Sitz der kantonalen Kindes- und Erwachsenenschutzbeh�
 abschliessen, um sicherzustellen, dass die Ausbildung und die Dienstleistungen der Kindes- und Erwachsenenschutzbehörden in der jeweiligen Amtssprache erfolgen, insbesondere auf Französisch in den Verwaltungskreisen Berner
 Jura und Biel/Bienne.
 
-1)
+4)
 
 BSG 141.1
 
@@ -105,26 +102,22 @@ BSG 141.1
 
 213.316
 
-Art. 4
-Burgerliche Kindes- und Erwachsenenschutzbehörde
+Art. 4 Burgerliche Kindes- und Erwachsenenschutzbehörde
 1
 Für das ganze Kantonsgebiet besteht eine burgerliche Kindes- und Erwachsenenschutzbehörde. Sie ist für die Angehörigen jener Burgergemeinden sowie
 Gesellschaften und Zünfte von Bern (Burgergemeinden) zuständig, welche die
 burgerliche Sozialhilfe nach den Bestimmungen des Gesetzes vom 11. Juni
-2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1) ) gewähren.
+2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)5) ) gewähren.
 2
 
 Der Regierungsrat legt den Sitz der burgerlichen Kindes- und Erwachsenenschutzbehörde auf Vorschlag der Burgergemeinden fest.
-Art. 4a *
-Gemeinsame elektronische Geschäftsverwaltung
+Art. 4a * Gemeinsame elektronische Geschäftsverwaltung
 1
 Die kantonalen Kindes- und Erwachsenenschutzbehörden verfügen über eine
-gemeinsame elektronische Geschäftsverwaltung. Soweit es für die Erfüllung ihrer Aufgaben notwendig ist, haben sie Einsicht in die von einer anderen kanto nalen Kindes- und Erwachsenenschutzbehörde erhobenen Personendaten.
+gemeinsame elektronische Geschäftsverwaltung. Soweit es für die Erfüllung ihrer Aufgaben notwendig ist, haben sie Einsicht in die von einer anderen kantonalen Kindes- und Erwachsenenschutzbehörde erhobenen Personendaten.
 
 2.2 Mitglieder der Kindes- und Erwachsenenschutzbehörde
-Art. 5
-
-Ernennung und personalrechtliche Stellung
+Art. 5 Ernennung und personalrechtliche Stellung
 1. Kantonale Kindes- und Erwachsenenschutzbehörden
 1
 Der Regierungsrat ernennt auf Antrag der Direktion für Inneres und Justiz die
@@ -141,13 +134,13 @@ berechtigt, dem Regierungsrat eine Person aus dem Regierungsstatthalteramt
 als Mitglied der Kindes- und Erwachsenenschutzbehörde vorzuschlagen.
 3
 
-Die Mitglieder sind Angestellte im Sinne von Artikel 3 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG)2).
+Die Mitglieder sind Angestellte im Sinne von Artikel 3 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG)6).
 4
 
 Ihre Rechte und Pflichten richten sich nach der Personalgesetzgebung, soweit dieses Gesetz nichts anderes bestimmt.
 
-1)
-2)
+5)
+6)
 
 BSG 860.1
 BSG 153.01
@@ -156,11 +149,11 @@ BSG 153.01
 
 4
 
-Art. 6
-2. Burgerliche Kindes- und Erwachsenenschutzbehörde
+Art. 6 2. Burgerliche Kindes- und Erwachsenenschutzbehörde
 1
-Der Regierungsrat ernennt auf Vorschlag der Burgergemeinden die nötige Anzahl Mitglieder für die burgerliche Kindes- und Erwachsenenschutzbehörde. Er
-bezeichnet auf Vorschlag der Burgergemeinden aus dem Kreis der Mitglieder
+Der Regierungsrat ernennt auf Vorschlag der Burgergemeinden die nötige
+Anzahl Mitglieder für die burgerliche Kindes- und Erwachsenenschutzbehörde.
+Er bezeichnet auf Vorschlag der Burgergemeinden aus dem Kreis der Mitglieder
 a
 eine Präsidentin oder einen Präsidenten,
 b * eine Vizepräsidentin oder einen Vizepräsidenten,
@@ -168,8 +161,7 @@ c* …
 2
 Die Rechte und Pflichten der Mitglieder richten sich nach den Vorschriften der
 Burgergemeinden, soweit dieses Gesetz nichts anderes bestimmt.
-Art. 7
-Präsidium
+Art. 7 Präsidium
 1
 Die Präsidentin oder der Präsident der Kindes- und Erwachsenenschutzbehörde führt den Vorsitz, sorgt für den ordnungsgemässen Geschäftsgang und
 vertritt die Behörde nach aussen.
@@ -181,8 +173,7 @@ in personalrechtlichen Belangen aus.
 
 Im Verhinderungsfall wird sie oder er durch eine Vizepräsidentin oder einen
 Vizepräsidenten vertreten.
-Art. 8
-Anstellungsvoraussetzungen
+Art. 8 Anstellungsvoraussetzungen
 1
 Die Präsidentinnen und Präsidenten verfügen über ein Anwaltspatent, das
 bernische Notariatspatent oder einen universitären Masterabschluss der
@@ -202,30 +193,25 @@ oder Medizin oder über eine vergleichbare Ausbildung. *
 
 213.316
 
-Art. 9
-Hauptberufliche Tätigkeit
+Art. 9 Hauptberufliche Tätigkeit
 1
 Die Mitglieder der kantonalen Kindes- und Erwachsenenschutzbehörden
 üben ihre Tätigkeit hauptberuflich (Voll- oder Teilzeitpensum) aus. Die Mitglieder der burgerlichen Kindes- und Erwachsenenschutzbehörde üben ihre Tätigkeit haupt- oder nebenberuflich aus.
 2
 
 Teilzeitlich tätige Mitglieder arbeiten mit einem Beschäftigungsgrad von mindestens 50 Prozent.
-Art. 10
-Unvereinbarkeiten in der Person
+Art. 10 Unvereinbarkeiten in der Person
 1
 Ehegatten, eingetragene Partnerinnen oder Partner, Personen in faktischer
 Lebensgemeinschaft sowie Verwandte in gerader Linie und Geschwister dürfen
 nicht gleichzeitig Mitglieder derselben Kindes- und Erwachsenenschutzbehörde
 sein.
-Art. 11
-Wohnort
+Art. 11 Wohnort
 1
 Die Mitglieder der Kindes- und Erwachsenenschutzbehörden können ihren
 Wohnort frei wählen. Die Präsidentin oder der Präsident muss den Arbeitsort
 jedoch innert kurzer Zeit erreichen können.
-Art. 12
-
-Ergänzung der kantonalen Kindes- und Erwachsenenschutzbehörde
+Art. 12 Ergänzung der kantonalen Kindes- und Erwachsenenschutzbehörde
 1
 Ist eine kantonale Kindes- und Erwachsenenschutzbehörde wegen Abwesenheit oder Befangenheit eines oder mehrerer ihrer Mitglieder nicht in der Lage,
 einen Entscheid in der gesetzlich vorgeschriebenen Besetzung zu fällen, so
@@ -250,8 +236,7 @@ nicht bereits in einem Arbeitsverhältnis mit dem Kanton steht.
 6
 
 2.3 Behördensekretariat
-Art. 13
-Funktion
+Art. 13 Funktion
 1
 Die Kindes- und Erwachsenenschutzbehörden verfügen je über ein eigenes
 Behördensekretariat.
@@ -263,8 +248,7 @@ Beratung, Revisorat sowie Administration.
 
 Es befindet sich wenn möglich im Regierungsstatthalteramt.
 
-Art. 14
-Anstellungsbehörde
+Art. 14 Anstellungsbehörde
 1
 Der Ausschuss der Geschäftsleitung der Kindes- und Erwachsenenschutzbehörden stellt auf Antrag der jeweiligen Kindes- und Erwachsenenschutzbehörde die Mitarbeiterinnen und Mitarbeiter des Behördensekretariats an. Der
 Regierungsrat regelt das Nähere durch Verordnung.
@@ -287,8 +271,7 @@ die Information nach innen und aussen.
 Die Geschäftsordnung ist durch die Direktion für Inneres und Justiz zu genehmigen. *
 
 3 Geschäftsleitung und Ausschuss
-Art. 16
-Geschäftsleitung
+Art. 16 Geschäftsleitung
 1
 Die Geschäftsleitung ist das gemeinsame Organ aller Kindes- und Erwachsenenschutzbehörden.
 2
@@ -308,8 +291,7 @@ bei.
 4
 
 Sie ist zuständig für die Koordination der Aufgabenerfüllung und der Rechtsprechung sowie die Umsetzung der Leistungsvereinbarung.
-Art. 17
-Ausschuss
+Art. 17 Ausschuss
 1
 Die Geschäftsleitung bestellt zur Vorbereitung ihrer Geschäfte und zur selbstständigen Erledigung einzelner Angelegenheiten einen Ausschuss von fünf Mitgliedern.
 2
@@ -340,8 +322,7 @@ die Geschäfte, die dem Ausschuss zur selbstständigen Erledigung übertragen si
 die Personalbefugnisse des Ausschusses.
 
 4 Steuerung und Aufsicht
-Art. 18
-Grundsätze
+Art. 18 Grundsätze
 1
 Die Direktion für Inneres und Justiz übt die Steuerung und die Aufsicht über
 die administrative und organisatorische Führung der Kindes- und Erwachsenenschutzbehörden aus. Vorbehalten bleibt die Aufsicht über die burgerliche
@@ -361,20 +342,17 @@ steuert die Finanzen und Leistungen der kantonalen Kindes- und Erwachsenenschutz
 kann der Geschäftsleitung und den einzelnen Kindes- und Erwachsenenschutzbehörden im administrativen Bereich verbindliche generelle Weisungen erteilen,
 übt gegenüber den Präsidentinnen und Präsidenten der kantonalen Kindes- und Erwachsenenschutzbehörden die Vorgesetztenfunktion in personalrechtlichen Belangen aus.
 
-Art. 19
-Weiterbildung
+Art. 19 Weiterbildung
 1
 Die Direktion für Inneres und Justiz sorgt für eine angemessene Weiterbildung der Mitglieder der Kindes- und Erwachsenenschutzbehörden. *
-Art. 20
-Zusammenarbeit mit dem Kindes- und Erwachsenenschutzgericht
+Art. 20 Zusammenarbeit mit dem Kindes- und Erwachsenenschutzgericht
 1
 Die Direktion für Inneres und Justiz pflegt mit dem Kindes- und Erwachsenenschutzgericht einen regelmässigen Fachaustausch und zieht es bei
 der Erarbeitung der Leistungsvereinbarung bei. *
 2
 
 Sie hört das Kindes- und Erwachsenenschutzgericht an, bevor sie dem Regierungsrat Antrag für die Ernennung von Mitgliedern der Kindes- und Erwachsenenschutzbehörden stellt.
-Art. 21
-Berichterstattung
+Art. 21 Berichterstattung
 1
 Die Kindes- und Erwachsenenschutzbehörden erstellen jährlich einen Bericht
 über die wesentlichen Aspekte ihrer Tätigkeit zuhanden der Geschäftsleitung.
@@ -390,8 +368,7 @@ der Direktion für Inneres und Justiz gewisse Entscheide mitteilen. *
 
 5 Zusammenarbeit der Kindes- und Erwachsenenschutzbehörden
 mit Verwaltungsstellen und Trägern öffentlicher Aufgaben
-Art. 22
-Kommunale Dienste
+Art. 22 Kommunale Dienste
 1
 Die Kindes- und Erwachsenenschutzbehörden arbeiten mit den Sozial- und
 Abklärungsdiensten sowie den Berufsbeistandschaften zusammen.
@@ -416,8 +393,7 @@ anfallenden Kosten ab.
 4
 
 Der Regierungsrat regelt die Einzelheiten der Zusammenarbeit und der Abgeltung nach Absatz 3 durch Verordnung.
-Art. 23
-Regierungsstatthalterinnen und Regierungsstatthalter
+Art. 23 Regierungsstatthalterinnen und Regierungsstatthalter
 1
 Wo es im Interesse eines wirtschaftlichen und sparsamen Mitteleinsatzes geboten erscheint, arbeiten die Kindes- und Erwachsenenschutzbehörden mit
 den Regierungsstatthalterinnen und Regierungsstatthaltern zusammen.
@@ -428,8 +404,7 @@ häuslichen Gewalt eine Pflicht zur Zusammenarbeit.
 3
 
 Der Regierungsrat kann den Regierungsstatthalterinnen und Regierungsstatthaltern durch Verordnung bestimmte Aufgaben zur Erledigung übertragen, namentlich in den Bereichen Personaladministration sowie Finanz- und Rechnungswesen.
-Art. 24
-Polizei
+Art. 24 Polizei
 1
 Die Kindes- und Erwachsenenschutzbehörden können die Unterstützung der
 Polizeiorgane des Kantons und der Gemeinden anfordern, namentlich zur Vorführung von betroffenen Personen oder zu deren Überführung in eine Einrichtung. Vorbehalten bleibt Artikel 33 Absatz 5.
@@ -442,13 +417,10 @@ Einzelfall Personendaten bekannt geben, wenn die Daten zur Erfüllung der jeweil
 
 10
 
-Art. 25
-Weitere Personen und Stellen
+Art. 25 Weitere Personen und Stellen
 1
 Die Kindes- und Erwachsenenschutzbehörden arbeiten im Rahmen des Bundesrechts mit weiteren betroffenen Personen und Stellen zusammen, namentlich mit
-a*
-
-Schulbehörden, Lehrpersonen, Schulsozialarbeiterinnen und Schulsozialarbeitern,
+a * Schulbehörden, Lehrpersonen, Schulsozialarbeiterinnen und Schulsozialarbeitern,
 b * Beratungsstellen für Kinder und Jugendliche,
 c * Betreuungs- und Klinikeinrichtungen sowie Fachleuten des Gesundheitswesens,
 d
@@ -460,8 +432,7 @@ g * Gemeinden.
 Die Datenbekanntgabe richtet sich nach der Datenschutzgesetzgebung. Zusätzlich können die Personen und Stellen nach Absatz 1 und die Kindes- und
 Erwachsenenschutzbehörden einander unaufgefordert und im Einzelfall Personendaten bekannt geben, wenn die Daten zur Erfüllung der jeweiligen gesetzlichen Aufgabe zwingend erforderlich sind. Besondere Geheimhaltungspflichten
 bleiben vorbehalten.
-Art. 26
-Private
+Art. 26 Private
 1
 Die Kindes- und Erwachsenenschutzbehörden können im Rahmen ihrer Aufgabenerfüllung mit Privaten zusammenarbeiten, namentlich auf dem Gebiet
 der Betreuung.
@@ -473,8 +444,7 @@ Der Leistungsvertrag bedarf der Zustimmung durch die Geschäftsleitung. Er ist
 der Direktion für Inneres und Justiz zur Kenntnis zu bringen. *
 
 6 Fürsorgerische Unterbringung
-Art. 27
-Ärztliche Unterbringung
+Art. 27 Ärztliche Unterbringung
 1
 Neben den Kindes- und Erwachsenenschutzbehörden sind auch die in der
 Schweiz zur Berufsausübung zugelassenen Ärztinnen und Ärzte zur Anordnung einer fürsorgerischen Unterbringung befugt. *
@@ -489,10 +459,8 @@ Der ärztliche Unterbringungsentscheid ist der Kindes- und Erwachsenenschutzbeh�
 
 Die ärztliche Unterbringung dauert längstens sechs Wochen.
 
-Art. 28
-
-Unterbringungsentscheide nach den Artikeln 427 Absatz 2 und
-449 ZGB
+Art. 28 Unterbringungsentscheide nach den Artikeln 427 Absatz 2 und 449
+ZGB
 1
 Der Unterbringungsentscheid nach Artikel 427 Absatz 2 ZGB darf nicht durch
 Ärztinnen oder Ärzte getroffen werden, die während des vorangehenden Aufenthalts in der Einrichtung mit der Behandlung der betroffenen Person befasst
@@ -500,8 +468,7 @@ waren.
 2
 
 Die Einweisung zur Begutachtung nach Artikel 449 ZGB ist zeitlich zu befristen.
-Art. 29
-Informationspflicht
+Art. 29 Informationspflicht
 1
 Die Einrichtung hat bei einer Anfrage der Kindes- und Erwachsenenschutzbehörde oder der Ärztin oder des Arztes zu prüfen, ob die fürsorgerische Unterbringung einer bestimmten Person bei ihr möglich ist. Sie erstattet der Kindesund Erwachsenenschutzbehörde Bericht.
 2
@@ -511,12 +478,10 @@ Soweit es die Prüfung erfordert, darf die Kindes- und Erwachsenenschutzbehörde
 
 Soweit eine Stelle besteht, die mit der Koordination von Unterbringungen
 betraut ist, gilt Absatz 2 für sie sinngemäss.
-Art. 30
-Versetzung
+Art. 30 Versetzung
 1
 Die Versetzung in eine andere Einrichtung ist nur gestützt auf einen Unterbringungsentscheid zulässig.
-Art. 31
-Meldepflicht bei Entlassung
+Art. 31 Meldepflicht bei Entlassung
 1
 Die für die Entlassung zuständige Einrichtung (Art. 428 Abs. 2 und Art. 429
 Abs. 3 ZGB) hat die Kindes- und Erwachsenenschutzbehörde und eine allfällige Beiständin oder einen allfälligen Beistand so rechtzeitig über die bevorstehende Entlassung zu orientieren, dass die Nachbetreuung sorgfältig organisiert
@@ -526,8 +491,7 @@ werden kann.
 
 12
 
-Art. 32
-Nachbetreuung
+Art. 32 Nachbetreuung
 1
 Soweit es geboten ist, namentlich zur Stabilisierung des Gesundheitszustands oder zur Vermeidung eines Rückfalls, ordnet die Kindes- und Erwachsenenschutzbehörde bei der Entlassung aus der Einrichtung eine Nachbetreuung an.
 2
@@ -539,8 +503,7 @@ so holt sie die Meinung der behandelnden Ärztin oder des behandelnden Arztes od
 Ist die Einrichtung zuständig für die Entlassung (Art. 428 Abs. 2 und 429 Abs.
 3 ZGB), so trifft die Kindes- und Erwachsenenschutzbehörde die Anordnungen
 zur Nachbetreuung auf Antrag der Einrichtung.
-Art. 33
-Ambulante Massnahmen
+Art. 33 Ambulante Massnahmen
 1
 Die Kindes- und Erwachsenenschutzbehörde kann namentlich folgende ambulante Massnahmen anordnen:
 a
@@ -567,8 +530,7 @@ Die ambulanten Massnahmen dauern längstens zwei Jahre. Eine erneute Anordnung i
 
 Eine zwangsweise Vollstreckung der ambulanten Massnahmen gegen den
 Willen der betroffenen Person ist nicht zulässig.
-Art. 34
-Minderjährige
+Art. 34 Minderjährige
 1
 Die Artikel 27 bis 33 sind sinngemäss auf Minderjährige anwendbar.
 
@@ -577,8 +539,7 @@ Die Artikel 27 bis 33 sind sinngemäss auf Minderjährige anwendbar.
 213.316
 
 7 Führung der Beistandschaft
-Art. 35
-Ernennung der Beiständin oder des Beistands
+Art. 35 Ernennung der Beiständin oder des Beistands
 1
 Die Kindes- und Erwachsenenschutzbehörde ernennt im Einzelfall eine geeignete Privatperson als Beiständin oder Beistand oder überträgt die Führung der
 Beistandschaft einer Berufsbeiständin oder einem Berufsbeistand.
@@ -594,8 +555,7 @@ oder eines geeigneten Berufsbeistandes frei.
 
 Der Regierungsrat regelt die Zusammenarbeit zwischen der Kindes- und Erwachsenenschutzbehörde und den kommunalen Diensten bei der Rekrutierung
 und Eignungsabklärung von Privatpersonen durch Verordnung.
-Art. 36
-Entschädigung und Spesenersatz
+Art. 36 Entschädigung und Spesenersatz
 1
 Die Kindes- und Erwachsenenschutzbehörde legt die Entschädigung und den
 Spesenersatz der Beiständin oder des Beistands in der Regel im Rahmen der
@@ -607,20 +567,18 @@ Der Regierungsrat regelt die Höhe der Entschädigung und des Spesenersatzes sow
 
 Die Entschädigung einer als Verfahrensbeiständin beigeordneten Anwältin
 oder eines als Verfahrensbeistand beigeordneten Anwalts richtet sich nach den
-Bestimmungen des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG) 1).
-Art. 37
-Minderjährige
+Bestimmungen des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG)7).
+Art. 37 Minderjährige
 1
 Die Artikel 35 und 36 sind sinngemäss auf Minderjährige anwendbar.
 
 8 Sterilisation von Personen unter umfassender Beistandschaft
 und dauernd urteilsunfähiger Personen
-Art. 38
-Zuständigkeit
+Art. 38 Zuständigkeit
 1
 Für die Aufgaben gemäss den Artikeln 6 bis 8 des Sterilisationsgesetzes ist
 die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Artikel 442 Absatz 1 ZGB gilt sinngemäss.
-1)
+7)
 
 BSG BSG 168.11
 
@@ -631,8 +589,7 @@ BSG BSG 168.11
 2
 
 Für Angehörige der Burgergemeinden ist die burgerliche Kindes- und Erwachsenenschutzbehörde zuständig.
-Art. 39
-Meldung
+Art. 39 Meldung
 1
 Meldungen nach Artikel 10 Absatz 1 des Sterilisationsgesetzes erfolgen an
 die kantonale Kindes- und Erwachsenenschutzbehörde am Ort, an dem der
@@ -644,8 +601,7 @@ Meldungen nach Artikel 10 Absatz 2 des Sterilisationsgesetzes erfolgen an
 die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
 
 9 Kosten des Massnahmenvollzugs
-Art. 40
-Gegenstand
+Art. 40 Gegenstand
 1
 Zu den Kosten des Massnahmenvollzugs gehören insbesondere
 a
@@ -660,9 +616,7 @@ die Kosten der Unterbringung während einer Begutachtung,
 die Kosten ambulanter Massnahmen,
 die Kosten von Kindesschutzmassnahmen.
 
-Art. 41
-
-Kostentragung
+Art. 41 Kostentragung
 1. Grundsatz
 1
 Sind nicht Dritte zahlungspflichtig, werden die Kosten der Massnahmen gemäss Artikel 40 der betroffenen Person auferlegt, es sei denn, besondere Umstände rechtfertigten, von der Auferlegung der Kosten abzusehen.
@@ -676,14 +630,17 @@ Die Kindes- und Erwachsenenschutzbehörde klärt nach Eingang der Rechnung ab, o
 Sinne von Artikel 42 vorzufinanzieren sind.
 4
 
-Sie eröffnet den Kostenentscheid durch Verfügung.
+Sie eröffnet den Entscheid über die Kosten von Erwachsenenschutzmassnahmen durch Verfügung. *
+5
+
+Die Beteiligung an Kosten von Kindesschutzmassnahmen wird mit den betroffenen Personen vereinbart. Kommt keine Einigung zustande, kann der Kanton
+die Kostenbeteiligung auf dem zivilen Klageweg einfordern. *
 
 15
 
 213.316
 
-Art. 42
-2. Vorfinanzierung
+Art. 42 2. Vorfinanzierung
 1
 Ist die betroffene Person aufgrund ihrer Einkommens- und Vermögensverhältnisse nicht in der Lage, für die ihr auferlegten Kosten aufzukommen, finanziert
 der Kanton oder die für die Sozialhilfe zuständige Burgergemeinde die Kosten
@@ -696,22 +653,14 @@ Gemeinwesen über.
 
 Der Regierungsrat regelt durch Verordnung *
 
-a*
-b*
-c*
-
-die Einkommens- und Vermögensgrenzwerte,
-die Dokumente, welche die betroffene Person zur Darlegung ihrer Einkommens- und Vermögensverhältnisse einzureichen hat,
-das Vorgehen der kommunalen Dienste bei der Geltendmachung von
+a * die Einkommens- und Vermögensgrenzwerte,
+b * die Dokumente, welche die betroffene Person zur Darlegung ihrer Einkommens- und Vermögensverhältnisse einzureichen hat,
+c * das Vorgehen der kommunalen Dienste bei der Geltendmachung von
 Rechten des Gemeinwesens gegenüber zahlungspflichtigen Dritten gemäss Absatz 2.
-
-Art. 43
-3. Nachzahlung
+Art. 43 3. Nachzahlung
 1
-Die betroffene Person ist zur Nachzahlung verpflichtet, wenn sich ihre
-wirtschaftlichen Verhältnisse wesentlich verbessert haben und ihr eine Nachzahlung zugemutet werden kann. Die Kindes- und Erwachsenenschutzbehörde
-prüft regelmässig, ob die Voraussetzungen der Nachzahlungspflicht erfüllt
-sind. *
+Die betroffene Person ist mit Ausnahme der Kosten von Kindesschutzmassnahmen zur Nachzahlung verpflichtet, wenn sich ihre wirtschaftlichen Verhältnisse wesentlich verbessert haben und ihr eine Nachzahlung zugemutet werden kann. Die Kindes- und Erwachsenenschutzbehörde prüft regelmässig, ob
+die Voraussetzungen der Nachzahlungspflicht erfüllt sind. *
 2
 
 Nach Abschluss des Verfahrens oder nach Aufhebung der Massnahmen wird
@@ -746,8 +695,7 @@ Kind des Opfers stammen oder
 das Opfer Ehegattin oder Ehegatte, eingetragene Partnerin oder eingetragener Partner oder Lebenspartnerin oder Lebenspartner, Elternteil, Geschwister oder Kind der vermuteten Täterschaft ist.
 
 10.2 Rechtshängigkeit und Verfahrensleitung
-Art. 45
-Rechtshängigkeit
+Art. 45 Rechtshängigkeit
 1
 Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird hängig
 a
@@ -771,8 +719,7 @@ des Verfahrens erhalten.
 
 213.316
 
-Art. 46
-Sprache
+Art. 46 Sprache
 1
 Eingaben an die kantonalen Kindes- und Erwachsenenschutzbehörden sind
 in der Amtssprache des jeweiligen Verwaltungskreises einzureichen. Eingaben
@@ -783,10 +730,9 @@ oder französischer Sprache einzureichen.
 Die Verfahren vor der kantonalen Kindes- und Erwachsenenschutzbehörde
 werden in der Amtssprache des jeweiligen Verwaltungskreises geführt. Im
 zweisprachigen Verwaltungskreis Biel/Bienne richtet sich die Verfahrenssprache nach Artikel 40 des Gesetzes vom 20. Juni 1995 über die Organisation des
-Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) 1). Die burgerliche Kindes- und Erwachsenenschutzbehörde führt das Verfahren in der in der
+Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)8). Die burgerliche Kindes- und Erwachsenenschutzbehörde führt das Verfahren in der in der
 Eingabe gewählten Amtssprache.
-Art. 47
-Verfahrensleitung und Instruktion
+Art. 47 Verfahrensleitung und Instruktion
 1
 Die Präsidentin oder der Präsident leitet das Verfahren bis zum Entscheid
 oder betraut ein anderes Mitglied der Kindes- und Erwachsenenschutzbehörde
@@ -798,20 +744,18 @@ anderen geeigneten Stellen übertragen. Die persönliche Anhörung richtet sich
 nach Artikel 51.
 
 10.3 Vertretung
-Art. 48
-Vertretung
+Art. 48 Vertretung
 1
 In den Verfahren vor der Kindes- und Erwachsenenschutzbehörde können
 sich die betroffenen Personen durch in fürsorgerischen und rechtlichen Fragen
 erfahrene Personen und Organisationen sowie durch nahestehende Personen
 verbeiständen oder, soweit nicht persönliches Handeln oder Erscheinen nötig
 ist, vertreten lassen.
-Art. 49
-Entschädigung des amtlich beigeordneten Verfahrensbeistands
+Art. 49 Entschädigung des amtlich beigeordneten Verfahrensbeistands
 1
-Die Entschädigung einer nach den Artikeln 314a bis und 449a ZGB beigeordneten Verfahrensbeistandschaft richtet sich nach Artikel 36.
+Die Entschädigung einer nach den Artikeln 314abis und 449a ZGB beigeordneten Verfahrensbeistandschaft richtet sich nach Artikel 36.
 
-1)
+8)
 
 BSG 152.01
 
@@ -844,8 +788,7 @@ polizeiliche Hilfe in Anspruch nehmen,
 eine Ordnungsbusse bis 5000 Franken anordnen.
 
 10.5 Anhörung, Protokollierung und Akteneinsicht
-Art. 51
-Anhörung
+Art. 51 Anhörung
 1
 Die persönliche Anhörung der betroffenen Person (Art. 447 Abs. 1 ZGB) erfolgt grundsätzlich durch das instruierende Mitglied. Ist der persönliche Eindruck der betroffenen Person nicht von entscheidender Bedeutung, kann die
 Anhörung an eine andere geeignete Person übertragen werden.
@@ -853,9 +796,7 @@ Anhörung an eine andere geeignete Person übertragen werden.
 
 Im Fall einer fürsorgerischen Unterbringung hört die Kindes- und Erwachsenenschutzbehörde die betroffene Person in der Regel als Kollegium an (Art.
 447 Abs. 2 ZGB). Die Anhörung kann an ein einzelnes Mitglied übertragen werden, wenn *
-a*
-
-die betroffene Person ausdrücklich auf eine Anhörung im Kollegium verzichtet,
+a * die betroffene Person ausdrücklich auf eine Anhörung im Kollegium verzichtet,
 b * eine Anhörung im Kollegium nicht dem gesundheitlichen Wohl der betroffenen Person entspricht,
 c * andere wichtige Gründe dafür sprechen.
 3
@@ -869,15 +810,13 @@ Soweit geboten, sind neben der betroffenen Person auch die ihr nahestehenden Per
 
 213.316
 
-Art. 52
-Protokollierung
+Art. 52 Protokollierung
 1
 Bei erwachsenen Personen ist der wesentliche Inhalt der Anhörung zu protokollieren.
 2
 
 Bei Kindern sind nur die für den Entscheid wesentlichen Ergebnisse zu protokollieren (Art. 314a Abs. 2 ZGB).
-Art. 53
-Aktenführung und -einsicht
+Art. 53 Aktenführung und -einsicht
 1
 Für jedes Verfahren ist ein Aktendossier anzulegen. Rechtserhebliche Unterlagen sind systematisch zu erfassen.
 2
@@ -891,17 +830,14 @@ anwaltliche Vertretung, erfolgt die Einsichtnahme, wo nötig unter Aufsicht, in
 den Räumen der Kindes- und Erwachsenenschutzbehörde. Auf Verlangen können gegen Gebühr Kopien angefertigt werden.
 
 10.6 Spruchkörper
-Art. 54
-Zuständigkeit des Kollegiums
+Art. 54 Zuständigkeit des Kollegiums
 1
 Die Kindes- und Erwachsenenschutzbehörde fällt ihre Entscheide im Kollegium in Dreierbesetzung. Vorbehalten sind die Fälle nach den Artikeln 55 bis 59.
 2
 
 Die Präsidentin oder der Präsident bezeichnet die mitwirkenden Mitglieder.
 
-Art. 55
-
-Zuständigkeit der Präsidentin oder des Präsidenten
+Art. 55 Zuständigkeit der Präsidentin oder des Präsidenten
 1. Im Allgemeinen
 1
 In die Zuständigkeit der Präsidentin oder des Präsidenten fallen:
@@ -912,14 +848,14 @@ d
 e
 f
 
-1)
+9)
 
 Abschreibungsverfügungen,
 Nichteintretensverfügungen,
 Verfügungen über vorsorgliche Massnahmen (Art. 445 ZGB),
 Vollstreckungsverfügungen,
 Verfügungen in Anwendung des Datenschutzgesetzes vom 19. Februar
-1986 (KDSG)1) und
+1986 (KDSG)9) und
 sämtliche selbstständig anfechtbaren Zwischenverfügungen, einschliesslich solche betreffend die unentgeltliche Prozessführung.
 
 BSG 152.04
@@ -928,8 +864,7 @@ BSG 152.04
 
 20
 
-Art. 56
-2. Auf dem Gebiet des Kindesschutzes
+Art. 56 2. Auf dem Gebiet des Kindesschutzes
 1
 Auf dem Gebiet des Kindesschutzes fallen in die Zuständigkeit der Präsidentin oder des Präsidenten:
 a
@@ -947,15 +882,13 @@ k
 l
 m
 n*
-1)
-2)
-3)
+10)
 
 Antragstellung auf Neuregelung der Kinderbelange beim Scheidungsoder Trennungsgericht sowie beim Eheschutzgericht (Art. 134 Abs. 1
 ZGB),
 Neuregelung der elterlichen Sorge und der Obhut sowie Genehmigung
 von Unterhaltsverträgen bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB),
-Antragstellung zur Anordnung einer Kindesvertretung im Scheidungsoder Trennungsprozess (Art. 299 Abs. 2 Bst. b der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 [Zivilprozessordnung, ZPO] 1)),
+Antragstellung zur Anordnung einer Kindesvertretung im Scheidungsoder Trennungsprozess (Art. 299 Abs. 2 Bst. b der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 [Zivilprozessordnung, ZPO]10)),
 Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB),
 Entgegennahme der Erklärung über die gemeinsame elterliche Sorge
 (Art. 298a Abs. 4 ZGB),
@@ -967,8 +900,7 @@ Errichtung der Abwesenheits- und Kollisionsbeistandschaft (Art. 306 Abs.
 2 ZGB),
 Erteilung der Pflegeplatzbewilligungen, Ausübung der Pflegekinderaufsicht sowie Wahrnehmung der übrigen im Bereich der Familien- und Tagespflege der Kindesschutzbehörde übertragenen Aufgaben (Art. 316
 Abs. 2 ZGB i.V.m. der eidgenössischen Verordnung vom 19. Oktober
-1977 über die Aufnahme von Pflegekindern [Pflegekinderverordnung,
-PAVO]2) und Pflegekinderverordnung vom 4. Juli 19793)),
+1977 über die Aufnahme von Pflegekindern [Pflegekinderverordnung, PAVO]11) und Pflegekinderverordnung vom 4. Juli 197912)),
 Entgegennahme des Kindesvermögensinventars und Anordnung der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB),
 Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB),
 Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur
@@ -977,14 +909,15 @@ Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB),
 
 SR 272
 SR 211.222.338
+12)
 BSG 213.223
+11)
 
 21
 
 213.316
 
-Art. 57
-3. Auf dem Gebiet des Erwachsenenschutzes
+Art. 57 3. Auf dem Gebiet des Erwachsenenschutzes
 1
 Auf dem Gebiet des Erwachsenenschutzes fallen in die Zuständigkeit der
 Präsidentin oder des Präsidenten:
@@ -1000,7 +933,7 @@ e * Genehmigung der zustimmungspflichtigen Geschäfte der Beiständin oder
 des Beistands zur Anlage und Aufbewahrung von Vermögenswerten (Art.
 408 Abs. 3 ZGB i.V.m. der eidgenössischen Verordnung vom 4. Juli 2012
 über die Vermögensverwaltung im Rahmen einer Beistandschaft oder
-Vormundschaft [VBVV] 1)),
+Vormundschaft [VBVV] 13)),
 f * Genehmigung von Bericht und Rechnung (Art. 415 ZGB) bzw. Schlussbericht und Schlussrechnung (Art. 425 ZGB),
 g * Genehmigung von zustimmungsbedürftigen Geschäften der Beiständin
 oder des Beistands (Art. 416 Abs. 1 ZGB),
@@ -1011,13 +944,12 @@ k * Übertragung und Übernahme von Massnahmen im Fall eines Wohnsitzwechsels (A
 l * Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 ZGB).
 2
 Diese Zuständigkeiten der Präsidentin oder des Präsidenten gelten sinngemäss auch für die entsprechenden Angelegenheiten auf dem Gebiet des Kindesschutzes. *
-Art. 58
-4. Überweisung an das Kollegium
+Art. 58 4. Überweisung an das Kollegium
 1
 Die Präsidentin oder der Präsident kann die Angelegenheiten nach Artikel 53
 Absatz 2 sowie nach den Artikeln 55 bis 57 dem Kollegium zur Beurteilung
 überweisen, wenn die rechtlichen oder tatbeständlichen Verhältnisse es rechtfertigen. *
-1)
+13)
 
 SR 211.223.11
 
@@ -1025,8 +957,7 @@ SR 211.223.11
 
 22
 
-Art. 59
-Zuständigkeit des instruierenden Mitglieds
+Art. 59 Zuständigkeit des instruierenden Mitglieds
 1
 In die Zuständigkeit jedes instruierenden Mitglieds fallen die nicht selbstständig anfechtbaren Zwischenverfügungen, insbesondere die verfahrensleitenden
 Anordnungen.
@@ -1035,15 +966,13 @@ Anordnungen.
 Soweit besondere Fachkenntnisse notwendig sind, kann die Präsidentin oder
 der Präsident Geschäfte nach den Artikeln 55 bis 57, generell oder im Einzelfall, an ein anderes Mitglied der Kindes- und Erwachsenenschutzbehörde zur
 selbstständigen Erledigung übertragen. Artikel 58 gilt sinngemäss. *
-Art. 60
-Aufnahme des Vermögensinventars
+Art. 60 Aufnahme des Vermögensinventars
 1
 Die Aufnahme des Vermögensinventars in Zusammenarbeit mit dem Beistand
 kann an das Behördensekretariat übertragen werden.
 
 10.7 Entscheidfindung und Öffentlichkeit
-Art. 61
-Entscheidfindung
+Art. 61 Entscheidfindung
 1
 Soweit die Angelegenheit nicht in die Zuständigkeit des instruierenden Mitglieds fällt, stellt dieses nach der Ermittlung des Sachverhalts und der Erhebung der notwendigen Beweise den mitwirkenden Mitgliedern Antrag zum Entscheid.
 2
@@ -1057,14 +986,12 @@ Die Kindes- und Erwachsenenschutzbehörde kann ihren Entscheid bei Einstimmigkei
 
 In den übrigen Fällen berät sie den Entscheid mündlich.
 
-Art. 62
-Ausschluss der Öffentlichkeit
+Art. 62 Ausschluss der Öffentlichkeit
 1
 Die Verfahren vor der Kindes- und Erwachsenenschutzbehörde sind nicht öffentlich.
 
 10.8 Kosten
-Art. 63
-Verfahrenskosten
+Art. 63 Verfahrenskosten
 1
 Die Verfahrenskosten werden der betroffenen Person auferlegt, es sei denn,
 die besonderen Umstände rechtfertigten eine andere Verlegung oder den Verzicht auf die Erhebung von Verfahrenskosten.
@@ -1080,17 +1007,15 @@ Massnahme abgesehen wird. Verfahrenskosten werden jedoch auch in diesem
 Fall ganz oder teilweise auferlegt
 a
 
-der betroffenen Person, sofern sie das Verfahren mutwillig oder leichtfertig
-veranlasst oder dessen Durchführung in rechtlich vorwerfbarer Weise
+der betroffenen Person, sofern sie das Verfahren mutwillig oder leichtfertig veranlasst oder dessen Durchführung in rechtlich vorwerfbarer Weise
 erschwert hat,
 b
 der gesuchstellenden Person, sofern sie mutwillig oder leichtfertig gehandelt hat.
 3
-Unter Vorbehalt von Absatz 4 werden keine Verfahrenskosten erhoben in Verfahren betreffend
-a*
+Unter Vorbehalt von Absatz 4 werden keine Verfahrenskosten erhoben in
+Verfahren betreffend
+a * die fürsorgerische Unterbringung und ambulante Massnahmen,
 b
-
-die fürsorgerische Unterbringung und ambulante Massnahmen,
 die Sterilisation von Personen unter umfassender Beistandschaft oder
 dauernd urteilsunfähiger Personen,
 c
@@ -1108,8 +1033,7 @@ legt durch Verordnung Einkommens- und Vermögensgrenzwerte fest und regelt, welc
 5
 
 Verstirbt die betroffene Person, tragen die Erbinnen und Erben die Verfahrenskosten. *
-Art. 64
-Parteikosten und Parteientschädigung
+Art. 64 Parteikosten und Parteientschädigung
 1
 Grundsätzlich besteht kein Anspruch auf Parteikostenersatz oder Parteientschädigung.
 
@@ -1131,12 +1055,10 @@ wahrnimmt oder sich durch jemanden vertreten lässt, der nicht Anwältin
 oder Anwalt ist.
 
 11 Verfahren vor dem Kindes- und Erwachsenenschutzgericht
-Art. 65
-Gerichtliche Beschwerdeinstanz
+Art. 65 Gerichtliche Beschwerdeinstanz
 1
 Das Kindes- und Erwachsenenschutzgericht der Zivilabteilung des Obergerichts ist die zuständige gerichtliche Beschwerdeinstanz.
-Art. 66
-Anfechtungsobjekt
+Art. 66 Anfechtungsobjekt
 1
 Das Kindes- und Erwachsenenschutzgericht beurteilt Beschwerden gegen
 Verfügungen und Entscheide
@@ -1146,13 +1068,11 @@ b
 der Kindes- und Erwachsenenschutzbehörden,
 der Ärztinnen und Ärzte sowie der Einrichtungen.
 
-Art. 67
-Instruktion
+Art. 67 Instruktion
 1
 Die Instruktion des Beschwerdeverfahrens richtet sich nach Artikel 450d ZGB
 und sinngemäss nach Artikel 47 Absatz 2.
-Art. 68
-Öffentlichkeit
+Art. 68 Öffentlichkeit
 1
 Das Verfahren vor dem Kindes- und Erwachsenenschutzgericht ist nicht öffentlich.
 2
@@ -1168,21 +1088,18 @@ der Öffentlichkeit statt.
 
 213.316
 
-Art. 69
-Beschwerdegründe und -entscheid
+Art. 69 Beschwerdegründe und -entscheid
 1
 Die Überprüfungsbefugnis des Kindes- und Erwachsenenschutzgerichts richtet sich nach Artikel 450a ZGB.
 2
 
 Das Kindes- und Erwachsenenschutzgericht ist nicht an die Begehren der
-Verfahrensbeteiligten gebunden. Hebt es die angefochtene Verfügung oder den
-angefochtenen Entscheid auf, so urteilt es in der Sache oder weist die Akten
-ausnahmsweise zu neuer Beurteilung an die Kindes- und Erwachsenenschutzbehörde zurück.
-Art. 70
-Kostenverlegung
+Verfahrensbeteiligten gebunden. Hebt es die angefochtene Verfügung oder
+den angefochtenen Entscheid auf, so urteilt es in der Sache oder weist die Akten ausnahmsweise zu neuer Beurteilung an die Kindes- und Erwachsenenschutzbehörde zurück.
+Art. 70 Kostenverlegung
 1
 Die Kostenverlegung richtet sich grundsätzlich nach den Bestimmungen des
-Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
+Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)14).
 2
 
 In einem aufwendigen Verfahren kann das Kindes- und Erwachsenenschutzgericht der betroffenen Person, die ihre Rechte im Beschwerdeverfahren selbst
@@ -1207,13 +1124,12 @@ Artikel 63 Absätze 4 und 5 betreffend die Kosten für besondere Untersuchungen 
 
 Der Grosse Rat regelt die Verfahrenskosten durch Dekret.
 
-Art. 71
-Übrige Verfahrensbestimmungen
+Art. 71 Übrige Verfahrensbestimmungen
 1
 Die folgenden Bestimmungen über das Verfahren vor der Kindes- und Erwachsenenschutzbehörde finden im Verfahren vor dem Kindes- und Erwachsenenschutzgericht sinngemäss Anwendung:
 a
 b
-1)
+14)
 
 Vertretung (Art. 48 und 49),
 Mitwirkungspflicht (Art. 50),
@@ -1277,9 +1193,10 @@ Bedarfserhebung die Geschäftsleitung der Kindes- und Erwachsenenschutzbehörden
 2
 
 Mit Investitions- oder Betriebskostenbeiträgen an Einrichtungen und Heime im
-Sinne der Spitalversorgungs- und Sozialhilfegesetzgebung kann als Auflage
-die Verpflichtung zur Aufnahme von Personen verbunden werden, für die eine
-fürsorgerische Unterbringung angeordnet worden ist.
+Sinne der Spitalversorgungsgesetzgebung und der Gesetzgebung über die
+sozialen Leistungsangebote kann als Auflage die Verpflichtung zur Aufnahme
+von Personen verbunden werden, für die eine fürsorgerische Unterbringung
+angeordnet worden ist. *
 
 15 Ausführungsbestimmungen
 Art. 75
@@ -1289,8 +1206,7 @@ Ausführungsbestimmungen.
 
 16 Übergangs- und Schlussbestimmungen
 16.1 Übergangsbestimmungen
-Art. 76
-Vorzeitige Anstellung der Präsidentinnen und Präsidenten
+Art. 76 Vorzeitige Anstellung der Präsidentinnen und Präsidenten
 1
 Die Justiz-, Gemeinde- und Kirchendirektion kann mit den vom Regierungsrat
 ernannten Präsidentinnen und Präsidenten vereinbaren, dass ihr Arbeitsverhältnis ganz oder teilweise bereits vor dem Inkrafttreten des neuen Rechts beginnt.
@@ -1305,9 +1221,7 @@ Sie sind administrativ dem Kantonalen Jugendamt zugeordnet.
 
 28
 
-Art. 77
-
-Erstmalige Anstellung
+Art. 77 Erstmalige Anstellung
 1. Mitglieder von Kindes- und Erwachsenenschutzbehörden
 1
 In Abweichung von Artikel 8 Absatz 2 können bei der erstmaligen Anstellung
@@ -1316,8 +1230,7 @@ der Anstellung über eine mindestens fünfjährige Berufserfahrung auf dem Gebie
 2
 
 In Abweichung von Artikel 20 Absatz 2 hört die Justiz-, Gemeinde- und Kirchendirektion vor der erstmaligen Bestellung der Behörden die Rekurskommission für fürsorgerische Freiheitsentziehungen an.
-Art. 78
-2. Mitarbeiterinnen und Mitarbeiter des Behördensekretariats
+Art. 78 2. Mitarbeiterinnen und Mitarbeiter des Behördensekretariats
 1
 Die erstmalige Anstellung der Mitarbeiterinnen und Mitarbeiter des Behördensekretariats erfolgt durch die Justiz-, Gemeinde- und Kirchendirektion, soweit
 der Ausschuss der Geschäftsleitung dazu noch nicht in der Lage ist.
@@ -1326,13 +1239,11 @@ der Ausschuss der Geschäftsleitung dazu noch nicht in der Lage ist.
 Die Justiz-, Gemeinde- und Kirchendirektion berücksichtigt soweit möglich
 und geboten in erster Linie Personen, die vor dem Inkrafttreten des Gesetzes
 hauptberuflich auf dem Gebiet des Vormundschaftswesens tätig waren und deren bisheriges Arbeitsverhältnis aufgrund der Reorganisation aufgelöst wird.
-Art. 79
-Massnahmekosten
+Art. 79 Massnahmekosten
 1
 Die Finanzierung von Massnahmen, die vor dem Inkrafttreten dieses Gesetzes angeordnet worden sind und danach noch andauern, richtet sich bis zum
 Rechtswechsel nach bisherigem Recht.
-Art. 80
-Einsicht in altrechtliche Aktendossiers
+Art. 80 Einsicht in altrechtliche Aktendossiers
 1
 Über das Einsichtsrecht in altrechtliche Dossiers entscheidet die bisher zuständige Behörde.
 2
@@ -1340,43 +1251,39 @@ Einsicht in altrechtliche Aktendossiers
 Besteht die Behörde nicht mehr, so entscheidet der Gemeinderat oder eine
 vom Gemeinderat bezeichnete andere Behörde über Gesuche, welche sich auf
 Akten einer vormaligen Gemeindebehörde beziehen.
-Art. 81
-Delegation von Ausgabenbefugnissen
+Art. 81 Delegation von Ausgabenbefugnissen
 1
-Soweit für die erstmalige Bereitstellung der räumlichen und technischen Infrastruktur der Kindes- und Erwachsenenschutzbehörden neue Ausgaben im Rahmen der verfassungsmässigen Ausgabenbefugnisse des Grossen Rates oder
-des Volkes beschlossen werden müssen, sind die Ausgabenbefugnisse an den
-Regierungsrat delegiert.
+Soweit für die erstmalige Bereitstellung der räumlichen und technischen Infrastruktur der Kindes- und Erwachsenenschutzbehörden neue Ausgaben im
+Rahmen der verfassungsmässigen Ausgabenbefugnisse des Grossen Rates
+oder des Volkes beschlossen werden müssen, sind die Ausgabenbefugnisse
+an den Regierungsrat delegiert.
 
 29
 
 213.316
 
-Art. 82
-Ausgleich der Lastenverschiebungen
+Art. 82 Ausgleich der Lastenverschiebungen
 1
 Der Ausgleich der Lastenverschiebungen aufgrund der Wirkungen dieses Gesetzes erfolgt gemäss Artikel 29b des Gesetzes vom 27. November 2000 über
-den Finanz- und Lastenausgleich (FILAG)1).
+den Finanz- und Lastenausgleich (FILAG)15).
 2
 
-Massgebend sind die Lastenverschiebungen gemäss Voranschlag des Jahres
-des Inkrafttretens dieses Gesetzes. Der Regierungsrat legt nach Anhörung der
-Interessenverbände der Gemeinden den massgebenden Betrag kantonal letztinstanzlich bis Mitte des dem Inkrafttreten dieses Gesetzes vorangehenden
-Jahres fest.
+Massgebend sind die Lastenverschiebungen gemäss Voranschlag des
+Jahres des Inkrafttretens dieses Gesetzes. Der Regierungsrat legt nach Anhörung der Interessenverbände der Gemeinden den massgebenden Betrag
+kantonal letztinstanzlich bis Mitte des dem Inkrafttreten dieses Gesetzes vorangehenden Jahres fest.
 3
 
 Der Regierungsrat kann kantonal letztinstanzlich nach Anhörung der Interessenverbände der Gemeinden innerhalb von drei Jahren seit dem Inkrafttreten
 dieses Gesetzes den massgebenden Betrag erhöhen oder senken und damit
 allfällige Differenzen korrigieren, die sich zwischen Voranschlag und Rechnung
 des Jahres des Inkrafttretens dieses Gesetzes ergeben haben.
-Art. 83
-Evaluation
+Art. 83 Evaluation
 1
 Die Justiz-, Gemeinde- und Kirchendirektion evaluiert dieses Gesetz innerhalb von vier Jahren ab Inkrafttreten ein erstes Mal und schlägt gegebenenfalls
 die nötigen Massnahmen vor.
 
 16.2 Schlussbestimmungen
-Art. 84
-Änderung von Erlassen
+Art. 84 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -1384,26 +1291,27 @@ Folgende Erlasse werden geändert:
 3.
 4.
 5.
-1)
-2)
-3)
-4)
-5)
-6)
+15)
 
-Gesetz vom 9. September 1996 über das Kantons- und Gemeindebürgerrecht (KBüG)2):
+Gesetz vom 9. September 1996 über das Kantons- und Gemeindebürgerrecht (KBüG)16):
 Gesetz vom 12. September 1985 über Niederlassung und Aufenthalt der
-Schweizer (GNA)3):
-Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)4):
+Schweizer (GNA)17):
+Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)18):
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG) 5):
-Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG)6):
+und der Verwaltung (Organisationsgesetz, OrG)19):
+Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG)20):
+
 BSG 631.1
 BSG 121.1
 BSG 122.11
+18)
 Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+19)
 BSG 152.01
+20)
 BSG 152.05
+16)
+17)
 
 213.316
 6.
@@ -1422,58 +1330,58 @@ BSG 152.05
 19.
 20.
 
-1)
+21)
 
-Personalgesetz vom 16. September 2004 (PG)1):
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 2):
+Personalgesetz vom 16. September 2004 (PG)21):
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)22):
 Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden
-und der Staatsanwaltschaft (GSOG)3):
+und der Staatsanwaltschaft (GSOG)23):
 Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches (EG ZGB)4):
+Zivilgesetzbuches (EG ZGB)24):
 Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von
-Unterhaltsbeiträgen5):
-Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 6):
+Unterhaltsbeiträgen25):
+Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)26):
 Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
-(SMVG)7):
+(SMVG)27):
 Gesetz vom 16. Juni 2011 über freiheitsbeschränkende Massnahmen im
-Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG)8):
-Volksschulgesetz vom 19. März 1992 (VSG)9):
-Mittelschulgesetz vom 27. März 2007 (MiSG)10):
-Gesetz vom 18. November 2004 über die Ausbildungsbeiträge (ABG) 11):
-Polizeigesetz vom 8. Juni 1997 (PolG)12) :
-Steuergesetz vom 21. Mai 2000 (StG)13):
-Gesundheitsgesetz vom 2. Dezember 1984 (GesG)14):
-Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (SHG) 15), mit Änderungen vom 24. Januar 2011 und vom 1. Februar 2011:
+Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG)28):
+Volksschulgesetz vom 19. März 1992 (VSG)29):
+Mittelschulgesetz vom 27. März 2007 (MiSG)30):
+Gesetz vom 18. November 2004 über die Ausbildungsbeiträge (ABG)31):
+Polizeigesetz vom 8. Juni 1997 (PolG)32) :
+Steuergesetz vom 21. Mai 2000 (StG)33):
+Gesundheitsgesetz vom 2. Dezember 1984 (GesG)34):
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (SHG) 35), mit Änderungen vom 24. Januar 2011 und vom 1. Februar 2011:
 
 BSG 153.01
 BSG 155.21
-3)
+23)
 BSG 161.1
-4)
+24)
 BSG 211.1
-5)
+25)
 BSG 213.22
-6)
+26)
 BSG 271.1
-7)
+27)
 BSG 341.1
-8)
+28)
 BSG 341.13
-9)
+29)
 BSG 432.210
-10)
+30)
 BSG 433.12
-11)
+31)
 BSG 438.31
-12)
+32)
 BSG 551.1
-13)
+33)
 BSG 661.11
-14)
+34)
 BSG 811.01
-15)
+35)
 BSG 860.1
-2)
+22)
 
 30
 
@@ -1481,12 +1389,10 @@ BSG 860.1
 
 213.316
 
-Art. 85
-Aufhebung eines Erlasses
+Art. 85 Aufhebung eines Erlasses
 1
 Das Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG) wird aufgehoben (BSG 213.316).
-Art. 86
-Inkrafttreten
+Art. 86 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -1756,6 +1662,10 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+03.12.2020
+03.12.2020
+03.12.2020
+09.03.2021
 
 213.316
 Inkrafttreten
@@ -1781,6 +1691,10 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 57 Abs. 1, l
@@ -1805,6 +1719,10 @@ Art. 26 Abs. 2
 Art. 39 Abs. 2
 Art. 73 Abs. 4
 Art. 74 Abs. 1
+Art. 41 Abs. 4
+Art. 41 Abs. 5
+Art. 43 Abs. 1
+Art. 74 Abs. 2
 
 Änderung
 eingefügt
@@ -1827,6 +1745,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 
@@ -1853,6 +1775,10 @@ BAG-Fundstelle
 20-088
 20-088
 20-088
+21-066
+21-066
+21-066
+21-121
 
 213.316
 
@@ -1887,10 +1813,13 @@ Art. 25 Abs. 1, g
 Art. 26 Abs. 2
 Art. 27 Abs. 1
 Art. 39 Abs. 2
+Art. 41 Abs. 4
+Art. 41 Abs. 5
 Art. 42 Abs. 3
 Art. 42 Abs. 3, a
 Art. 42 Abs. 3, b
 Art. 42 Abs. 3, c
+Art. 43 Abs. 1
 Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 43 Abs. 3
@@ -1899,9 +1828,6 @@ Art. 51 Abs. 2, a
 Art. 51 Abs. 2, b
 Art. 51 Abs. 2, c
 Art. 56 Abs. 1, b
-Art. 56 Abs. 1, e
-Art. 56 Abs. 1, f
-Art. 56 Abs. 1, g
 
 Beschluss
 01.02.2012
@@ -1931,14 +1857,14 @@ Beschluss
 02.09.2020
 25.11.2015
 02.09.2020
+03.12.2020
+03.12.2020
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
+03.12.2020
 25.11.2015
 25.11.2015
 25.11.2015
@@ -1975,14 +1901,14 @@ Inkrafttreten
 01.11.2020
 01.06.2016
 01.11.2020
+01.01.2022
+01.01.2022
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
+01.01.2022
 01.06.2016
 01.06.2016
 01.06.2016
@@ -2021,11 +1947,6 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
 eingefügt
@@ -2033,6 +1954,11 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -2063,14 +1989,14 @@ BAG-Fundstelle
 20-088
 16-035
 20-088
+21-066
+21-066
 16-035
 16-035
 16-035
 16-035
 16-035
-16-035
-16-035
-16-035
+21-066
 16-035
 16-035
 16-035
@@ -2081,6 +2007,9 @@ BAG-Fundstelle
 
 35
 Element
+Art. 56 Abs. 1, e
+Art. 56 Abs. 1, f
+Art. 56 Abs. 1, g
 Art. 56 Abs. 1, h
 Art. 56 Abs. 1, i
 Art. 56 Abs. 1, n
@@ -2103,6 +2032,7 @@ Art. 70 Abs. 3, d
 Art. 70 Abs. 4
 Art. 73 Abs. 4
 Art. 74 Abs. 1
+Art. 74 Abs. 2
 
 213.316
 Beschluss
@@ -2126,8 +2056,12 @@ Beschluss
 25.11.2015
 25.11.2015
 25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
 02.09.2020
 02.09.2020
+09.03.2021
 
 Inkrafttreten
 01.06.2016
@@ -2150,10 +2084,17 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.11.2020
 01.11.2020
+01.01.2022
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2172,6 +2113,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2198,5 +2140,9 @@ BAG-Fundstelle
 16-035
 16-035
 16-035
+16-035
+16-035
+16-035
 20-088
 20-088
+21-121
