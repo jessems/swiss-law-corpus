@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Ordinanza del 16 dicembre 2009 sui sistemi d'informazione militari e su altri sistemi d’informazione nel DDPS (OSIM)"
 short: "OSIM"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2009-824-20200701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-824-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui sistemi d’informazione militari
 
 (OSIM)
 
-del 16 dicembre 2009 (Stato 1° luglio 2020)
+del 16 dicembre 2009 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -103,14 +103,14 @@ L’Ufficio federale della protezione della popolazione e i servizi della Confed
 
 Relativamente alle persone soggette all’obbligo di leva secondo gli articoli 11 e 27 LM, gli organi competenti per registri degli abitanti o per analoghi registri cantonali di persone comunicano al comandante di circondario competente, all’attenzione dell’Aggruppamento Difesa:[^23]
 
-- a.[^24] alla fine di ogni anno civile, i cittadini svizzeri che durante l’anno in questione hanno compiuto i 17 anni, con cognome, nome, indirizzo di residenza e numero d’assicurato AVS;
+- a.[^24] alla fine di ogni anno civile, i cittadini svizzeri che durante l’anno in questione hanno compiuto i 17 anni, con cognome, nome, indirizzo di residenza e numero AVS[^25];
 - b. il deposito e il ritiro dei documenti di legittimazione;
 - c. il cambiamento dell’indirizzo di residenza all’interno del Comune;
-- d.[^25] l’acquisizione della nazionalità svizzera da parte di uomini in età di essere assoggettati all’obbligo di prestare servizio militare;
+- d.[^26] l’acquisizione della nazionalità svizzera da parte di uomini in età di essere assoggettati all’obbligo di prestare servizio militare;
 - e. i cambiamenti di cognome;
 - f. i cambiamenti di cittadinanza;
 - g. il decesso;
-- h.[^26] ...
+- h.[^27] ...
 
 <sup>4</sup>
 
@@ -121,7 +121,7 @@ Le rappresentanze svizzere all’estero notificano all’Aggruppamento Difesa:
 
 <sup>5</sup> Gli uffici di esecuzione e fallimento notificano senza indugio all’Aggruppamento Difesa i sottufficiali, gli ufficiali e gli ufficiali specialisti che, per leggerezza o contegno fraudolento, sono in stato di fallimento o nei confronti dei quali è effettuato un pignoramento infruttuoso. Essi comunicano all’Aggruppamento Difesa, su richiesta, informazioni sulle procedure di esecuzione e fallimento anteriori e in corso contro persone soggette all’obbligo di prestare servizio militare.
 
-<sup>6</sup> Le autorità inquirenti e i tribunali comunicano all’Aggruppamento Difesa, su richiesta, informazioni sui procedimenti penali pendenti o conclusi contro persone soggette all’obbligo di leva e militari, sempre che le informazioni siano necessarie ai fini della valutazione di una sospensione della chiamata in servizio, di un non reclutamento, di un’esclusione dal servizio militare, di una mutazione o di una chiamata a servizi d’istruzione per un grado superiore oppure ai fini dell’esame dei motivi d’impedimento per la consegna[^27] dell’arma personale.[^28]
+<sup>6</sup> Le autorità inquirenti e i tribunali comunicano all’Aggruppamento Difesa, su richiesta, informazioni sui procedimenti penali pendenti o conclusi contro persone soggette all’obbligo di leva e militari, sempre che le informazioni siano necessarie ai fini della valutazione di una sospensione della chiamata in servizio, di un non reclutamento, di un’esclusione dal servizio militare, di una mutazione o di una chiamata a servizi d’istruzione per un grado superiore oppure ai fini dell’esame dei motivi d’impedimento per la consegna[^28] dell’arma personale.[^29]
 
 <sup>7</sup>
 
@@ -145,7 +145,7 @@ Relativamente alle persone soggette all’obbligo di leva e alle persone soggett
 
 ## Sezione 2: Sistema d’informazione medica dell’esercito
 
-###### Art. 6 Dati[^29] (art. 26 LSIM)
+###### Art. 6 Dati[^30] (art. 26 LSIM)
 
 I dati personali contenuti nel Sistema d’informazione medica dell’esercito (MEDISA) sono indicati nell’allegato 2.
 
@@ -159,11 +159,11 @@ L’organo competente per il servizio sanitario dell’esercito raccoglie i dati
 - d. i medici di truppa, per il tramite di formulari sanitari;
 - e. i medici impiegati, i medici delle piazze d’armi e i medici specialisti delle piazze d’armi, per il tramite di documenti medici e formulari sanitari;
 - f. i medici civili che hanno in cura persone soggette all’obbligo di leva, persone soggette all’obbligo di prestare servizio militare o persone soggette all’obbligo di prestare servizio civile, per il tramite di documenti medici;
-- g. l’Ufficio federale del servizio civile (CIVI)[^30] e i medici di fiducia a cui quest’ultimo si è rivolto;
+- g. l’Ufficio federale del servizio civile (CIVI)[^31] e i medici di fiducia a cui quest’ultimo si è rivolto;
 - h. l’assicurazione militare, per il tramite di scritti ufficiali e documenti medici;
 - i. l’Ufficio federale della protezione della popolazione, per il tramite di scritti ufficiali e documenti medici;
-- j. [^31] il servizio specializzato per i controlli di sicurezza relativi alle persone in seno al DDPS, a partire dai risultati dei controlli relativi alle condizioni fisiche o psichiche della persona da valutare;
-- k.[^32] i servizi e le persone di cui all’articolo 113 capoversi 7 e 8 LM che comunicano segni o indizi seri relativi a motivi d’impedimento per la consegna dell’arma personale o dell’arma in prestito.
+- j. [^32] il servizio specializzato per i controlli di sicurezza relativi alle persone in seno al DDPS, a partire dai risultati dei controlli relativi alle condizioni fisiche o psichiche della persona da valutare;
+- k.[^33] i servizi e le persone di cui all’articolo 113 capoversi 7 e 8 LM che comunicano segni o indizi seri relativi a motivi d’impedimento per la consegna dell’arma personale o dell’arma in prestito.
 
 ## Sezione 3: Dati di ulteriori sistemi d’informazione per la gestione del personale
 
@@ -179,7 +179,7 @@ I dati personali contenuti nei Sistemi d’informazione per la registrazione dei
 
 I dati personali contenuti nella Banca dati di documentazione dei casi del Servizio psicopedagogico (Banca dati di documentazione dei casi SPP) sono indicati nell’allegato 5.
 
-###### Art. 10a[^33] Sistema d’informazione di medicina aeronautica (art. 44 LSIM)
+###### Art. 10a[^34] Sistema d’informazione di medicina aeronautica (art. 44 LSIM)
 
 I dati personali contenuti nel Sistema d’informazione di medicina aeronautica (MEDIS FA) sono indicati nell’allegato 5*a*.
 
@@ -203,15 +203,15 @@ I dati personali contenuti nel Sistema d’informazione per la gestione del pers
 
 ###### Art. 15 Scopo e organo responsabile
 
-<sup>1</sup> Il Sistema d’informazione Contatti all’estero (OpenRID) serve alla procedura d’autorizzazione per tutti i contatti all’estero di persone secondo l’articolo 1 capoverso 2 dell’ordinanza del 24 giugno 2009[^34] sui contatti militari internazionali, alla valutazione di tali contatti e dei resoconti di viaggio nonché all’organizzazione e alla valutazione di visite di persone, autorità e organizzazioni straniere.[^35]
+<sup>1</sup> Il Sistema d’informazione Contatti all’estero (OpenRID) serve alla procedura d’autorizzazione per tutti i contatti all’estero di persone secondo l’articolo 1 capoverso 2 dell’ordinanza del 24 giugno 2009[^35] sui contatti militari internazionali, alla valutazione di tali contatti e dei resoconti di viaggio nonché all’organizzazione e alla valutazione di visite di persone, autorità e organizzazioni straniere.[^36]
 
-<sup>2</sup> L’Aggruppamento Difesa[^36] gestisce l’OpenRID.
+<sup>2</sup> L’Aggruppamento Difesa[^37] gestisce l’OpenRID.
 
 ###### Art. 16 Dati
 
 I dati personali contenuti nell’OpenRID sono indicati nell’allegato 10.
 
-###### Art. 17[^37] Raccolta dei dati
+###### Art. 17[^38] Raccolta dei dati
 
 L’Aggruppamento Difesa raccoglie i dati per l’OpenRID presso le persone interessate e presso i loro superiori diretti e indiretti.
 
@@ -277,7 +277,7 @@ I dati dell’IVE sono conservati per cinque anni al massimo a decorrere dall’
 
 <sup>1</sup> Il Sistema d’informazione Pontonieri (IPont) serve al rilascio dei libretti delle prestazioni militari, alla tenuta dei controlli relativi agli esami attitudinali dei corsi per pontonieri 1–4 e dei controlli relativi al permesso di condurre natanti militare, al controllo delle indennità nel settore dell’istruzione premilitare nonché al reclutamento in qualità di pontoniere.
 
-<sup>2</sup> L’Aggruppamento Difesa[^38] gestisce l’IPont.
+<sup>2</sup> L’Aggruppamento Difesa[^39] gestisce l’IPont.
 
 ###### Art. 31 Dati
 
@@ -293,19 +293,19 @@ L’Aggruppamento Difesa raccoglie i dati per l’IPont concernenti l’istruzio
 
 <sup>2</sup> Esso può rendere accessibili i dati mediante procedura di richiamo.
 
-###### Art. 34[^39] Conservazione dei dati
+###### Art. 34[^40] Conservazione dei dati
 
 I dati dell’IPont sono conservati per dieci anni a decorrere dal rilevamento.
 
-## Sezione 8:[^40] Sistema d’informazione Amministrazione degli impieghi all’estero
+## Sezione 8:[^41] Sistema d’informazione Amministrazione degli impieghi all’estero
 
-###### Art. 34a[^41] Organo responsabile
+###### Art. 34a[^42] Organo responsabile
 
 L’Aggruppamento Difesa gestisce il Sistema d’informazione Amministrazione degli impieghi all’estero (HYDRA).
 
 ###### Art. 34b Scopo
 
-L’HYDRA serve all’Aggruppamento Difesa[^42] per:
+L’HYDRA serve all’Aggruppamento Difesa[^43] per:
 
 - a. l’amministrazione dei libretti di servizio in caso di impieghi all’estero di militari;
 - b. l’allestimento di distinzioni per i partecipanti a missioni di mantenimento della pace all’estero;
@@ -333,7 +333,7 @@ I dati nell’HYDRA sono conservati al più tardi fino al raggiungimento del lim
 
 # Capitolo 3: Sistemi d’informazione per la condotta
 
-## Sezione 1: Sistemi d’informazione per la condotta secondo la LSIM[^43]
+## Sezione 1: Sistemi d’informazione per la condotta secondo la LSIM[^44]
 
 ###### Art. 35 Sistema d’informazione e d’impiego del Servizio sanitario coordinato (art. 74 LSIM)
 
@@ -341,35 +341,35 @@ I dati nell’HYDRA sono conservati al più tardi fino al raggiungimento del lim
 
 <sup>2</sup> I dati del SII-SSC sono comunicati ai competenti periti esterni nel quadro della valutazione dell’idoneità nei centri di reclutamento.
 
-###### Art. 36[^44]
+###### Art. 36[^45]
 
-###### Art. 37[^45] Sistema d’informazione per l’amministrazione dei servizi (art. 86 e 87 lett. a LSIM)[^46]
+###### Art. 37[^46] Sistema d’informazione per l’amministrazione dei servizi (art. 86 e 87 lett. a LSIM)[^47]
 
 <sup>1</sup> I dati personali contenuti nel Sistema d’informazione per l’amministrazione dei servizi (MIL Office) sono indicati nell’allegato 16.
 
-<sup>2</sup> La persona interessata può trasmettere i dati ai comandi militari anche tramite un portale elettronico gestito dall’Aggruppamento Difesa.[^47]
+<sup>2</sup> La persona interessata può trasmettere i dati ai comandi militari anche tramite un portale elettronico gestito dall’Aggruppamento Difesa.[^48]
 
-###### Art. 38[^48] Sistema d’informazione per la gestione delle competenze[^49] (art. 92 LSIM)
+###### Art. 38[^49] Sistema d’informazione per la gestione delle competenze[^50] (art. 92 LSIM)
 
-<sup>1</sup> I dati personali contenuti nel Sistema d’informazione per la gestione delle competenze (ISKM) sono indicati nell’allegato 17.[^50]
+<sup>1</sup> I dati personali contenuti nel Sistema d’informazione per la gestione delle competenze (ISKM) sono indicati nell’allegato 17.[^51]
 
 <sup>2</sup>
 
-I dati per l’ISKM possono essere raccolti, tramite un’interfaccia, a partire dai sistemi seguenti:[^51]
+I dati per l’ISKM possono essere raccolti, tramite un’interfaccia, a partire dai sistemi seguenti:[^52]
 
 - a. il sistema PISA;
 - b. il Sistema d’informazione per la gestione della formazione (Learning Management System DDPS, LMS DDPS);
-- c.[^52] il Sistema d’informazione per la gestione dei dati del personale (SIGDP).
+- c.[^53] il Sistema d’informazione per la gestione dei dati del personale (SIGDP).
 
 <sup>3</sup>
 
-I dati dell’ISKM sono resi accessibili:[^53]
+I dati dell’ISKM sono resi accessibili:[^54]
 
 - a. alla persona interessata, per la consultazione e il trattamento dei propri dati;
 - b. ai superiori civili e militari della persona interessata, ai fini dell’adempimento dei rispettivi compiti legali;
-- c.[^54] agli organi del personale e ai responsabili del personale competenti nonché alle persone competenti in seno al DDPS per la pianificazione e lo sviluppo dei quadri nonché per la gestione delle competenze, ai fini dell’adempimento dei rispettivi compiti legali.
+- c.[^55] agli organi del personale e ai responsabili del personale competenti nonché alle persone competenti in seno al DDPS per la pianificazione e lo sviluppo dei quadri nonché per la gestione delle competenze, ai fini dell’adempimento dei rispettivi compiti legali.
 
-###### Art. 39[^55]
+###### Art. 39[^56]
 
 ###### Art. 40 Sistema d’informazione e di condotta delle Forze terrestri (art. 104 LSIM)
 
@@ -385,17 +385,17 @@ I dati personali contenuti nel Sistema d’informazione per la condotta dei mili
 
 ## Sezione 2: ...
 
-###### Art. 43 a 47[^56]
+###### Art. 43 a 47[^57]
 
 ## Sezione 3: Sistema d’informazione Mandati
 
 ###### Art. 48 Scopo e organo responsabile
 
-<sup>1</sup> Il Sistema d’informazione Mandati (AIS) serve alla gestione degli utenti della rete di dati del DDPS e dei rispettivi conti di utente.[^57]
+<sup>1</sup> Il Sistema d’informazione Mandati (AIS) serve alla gestione degli utenti della rete di dati del DDPS e dei rispettivi conti di utente.[^58]
 
-<sup>1bis</sup> Determinati dati personali dell’AIS che non sono degni di particolare protezione (all. 23 n. 1, 2, 4, 5 e 14) sono trattati in una banca dati ausiliaria dell’AIS allo scopo di comunicarli ai fornitori di prestazioni esterni.[^58]
+<sup>1bis</sup> Determinati dati personali dell’AIS che non sono degni di particolare protezione (all. 23 n. 1, 2, 4, 5 e 14) sono trattati in una banca dati ausiliaria dell’AIS allo scopo di comunicarli ai fornitori di prestazioni esterni.[^59]
 
-<sup>2</sup> L’Aggruppamento Difesa gestisce l’AIS.[^59]
+<sup>2</sup> L’Aggruppamento Difesa gestisce l’AIS.[^60]
 
 ###### Art. 49 Dati
 
@@ -403,7 +403,7 @@ I dati personali contenuti nell’AIS sono indicati nell’allegato 23.
 
 ###### Art. 50 Raccolta dei dati
 
-L’Aggruppamento Difesa[^60] raccoglie i dati per l’AIS presso il sistema PISA nonché presso gli organi e le persone che impiegano militari.
+L’Aggruppamento Difesa[^61] raccoglie i dati per l’AIS presso il sistema PISA nonché presso gli organi e le persone che impiegano militari.
 
 ###### Art. 51 Comunicazione dei dati
 
@@ -414,15 +414,15 @@ L’Aggruppamento Difesa rende accessibili:
 - a. agli utenti della rete di dati del DDPS: i dati dell’AIS di cui ai numeri 1–27 dell’allegato 23;
 - b. alle persone competenti per la gestione della rete di dati del DDPS: i dati dell’AIS di cui ai numeri 28–32 dell’allegato 23;
 - c. al «Sistema d’informazione e di condotta da Berna (FABIS)»: i dati dell’AIS di cui al numero 1 dell’allegato 33*c*;
-- d. al Sistema d’informazione «Piattaforma militare» (MIL PLATTFORM): i dati dell’AIS di cui al numero 1 dell’allegato 33*d*.[^61]
+- d. al Sistema d’informazione «Piattaforma militare» (MIL PLATTFORM): i dati dell’AIS di cui al numero 1 dell’allegato 33*d*.[^62]
 
-<sup>2</sup> Rende accessibili i dati della banca dati ausiliaria dell’AIS ai fornitori di prestazioni esterni mediante procedura di richiamo.[^62]
+<sup>2</sup> Rende accessibili i dati della banca dati ausiliaria dell’AIS ai fornitori di prestazioni esterni mediante procedura di richiamo.[^63]
 
 ###### Art. 52 Conservazione dei dati
 
 I dati dell’AIS sono conservati per dieci anni al massimo a decorrere dall’estinzione del diritto all’utilizzazione.
 
-# Sezione 3a:[^63] Sistema di automazione e di aiuto alla gestione guidato <br>dai processi e dagli eventi
+# Sezione 3a:[^64] Sistema di automazione e di aiuto alla gestione guidato <br>dai processi e dagli eventi
 
 ###### Art. 52a Scopo e organo responsabile
 
@@ -442,7 +442,7 @@ I dati nel PEGASUS sono raccolti:
 
 - a. dal Sistema d’informazione strategico della logistica (SISLOG);
 - b. dal sistema PISA;
-- c. dal sistema di gestione delle identità gestito sotto la responsabilità della Segreteria generale del DDPS conformemente all’articolo 5 capoverso 1 lettera c dell’ordinanza del 19 ottobre 2016[^64] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM);
+- c. dal sistema di gestione delle identità gestito sotto la responsabilità della Segreteria generale del DDPS conformemente all’articolo 5 capoverso 1 lettera c dell’ordinanza del 19 ottobre 2016[^65] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM);
 - d. dall’archivio centralizzato delle identità di cui all’articolo 13 OIAM.
 
 ###### Art. 52d Comunicazione dei dati
@@ -474,7 +474,7 @@ L’Aggruppamento Difesa rende accessibili i dati del PEGASUS:
 Il Sistema d’informazione Swiss Defence Public Key Infrastructure (SD-PKI) serve alla gestione dei certificati e delle chiavi degli utenti:
 
 - a. dell’informatica dei sistemi d’arma e dei sistemi di condotta e d’impiego dell’esercito; e
-- b.[^65] ...
+- b.[^66] ...
 
 <sup>2</sup> L’Aggruppamento Difesa gestisce il SD-PKI.
 
@@ -496,21 +496,21 @@ L’Aggruppamento Difesa raccoglie i dati per il SD-PKI presso il sistema PISA e
 
 I dati del SD-PKI sono conservati per dieci anni al massimo a decorrere dalla scadenza della validità del certificato.
 
-## Sezione 5:[^66] Sistema militare di dosimetria
+## Sezione 5:[^67] Sistema militare di dosimetria
 
-###### Art. 57a[^67] Scopo e organo responsabile
+###### Art. 57a[^68] Scopo e organo responsabile
 
 <sup>1</sup> Il Sistema militare di dosimetria (MDS) serve al rilevamento e al controllo centralizzati dei valori di allerta e dei valori limite delle dosi di radiazioni a cui sono esposti i militari e i collaboratori del DDPS durante l’istruzione o un impiego.
 
 <sup>2</sup> L’Aggruppamento Difesa gestisce il MDS.
 
-###### Art. 57b[^68] Dati
+###### Art. 57b[^69] Dati
 
 I dati contenuti nel MDS sono indicati nell’allegato 24*a*.
 
 ###### Art. 57c Raccolta dei dati
 
-I militari competenti per il MDS e i collaboratori addetti del DDPS raccolgono i dati per il MDS:[^69]
+I militari competenti per il MDS e i collaboratori addetti del DDPS raccolgono i dati per il MDS:[^70]
 
 - a. presso i militari interessati, a partire dal PISA;
 - b. presso i collaboratori del DDPS interessati o i loro superiori;
@@ -518,36 +518,36 @@ I militari competenti per il MDS e i collaboratori addetti del DDPS raccolgono i
 
 ###### Art. 57d Comunicazione dei dati
 
-L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del MDS agli organi e alle persone seguenti: [^70]
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del MDS agli organi e alle persone seguenti: [^71]
 
-- a.[^71] ai periti in radioprotezione del Centro di competenza dell’esercito per l’eliminazione di mezzi di combattimento nucleari, biologici e chimici nonché per lo sminamento (CC NBC-KAMIR);
+- a.[^72] ai periti in radioprotezione del Centro di competenza dell’esercito per l’eliminazione di mezzi di combattimento nucleari, biologici e chimici nonché per lo sminamento (CC NBC-KAMIR);
 - b. ai militari competenti per le misurazioni e i controlli nonché ai collaboratori addetti del DDPS, per i rispettivi ambiti.
 
-###### Art. 57e[^72] Conservazione dei dati
+###### Art. 57e[^73] Conservazione dei dati
 
 I dati del MDS sono conservati per una durata massima di cinque anni a decorrere dal rilevamento.
 
-## Sezione 6:[^73] Sistemi di geolocalizzazione
+## Sezione 6:[^74] Sistemi di geolocalizzazione
 
 ###### Art. 57f
 
-<sup>1</sup> Per fornire tempestivamente prestazioni, l’Aggruppamento Difesa può determinare, mediante sistemi di geolocalizzazione disattivabili, la posizione degli utenti di veicoli e di apparecchi di comunicazione.[^74]
+<sup>1</sup> Per fornire tempestivamente prestazioni, l’Aggruppamento Difesa può determinare, mediante sistemi di geolocalizzazione disattivabili, la posizione degli utenti di veicoli e di apparecchi di comunicazione.[^75]
 
 <sup>2</sup> I dati registrati relativi alla posizione sono distrutti entro 24 ore.
 
 # Capitolo 4: Sistemi d’informazione per l’istruzione
 
-## Sezione 1: Sistemi d’informazione per l’istruzione secondo la LSIM[^75]
+## Sezione 1: Sistemi d’informazione per l’istruzione secondo la LSIM[^76]
 
 ###### Art. 58 Sistemi d’informazione per i simulatori (art. 122 LSIM)
 
 I dati personali contenuti nei Sistemi d’informazione per i simulatori sono indicati nell’allegato 25.
 
-###### Art. 59[^76] Sistema d’informazione per la gestione dell’istruzione (art. 128 LSIM)
+###### Art. 59[^77] Sistema d’informazione per la gestione dell’istruzione (art. 128 LSIM)
 
 <sup>1</sup> I dati personali contenuti nel Sistema d’informazione per la gestione dell’istruzione («Learning Management System DDPS»; LMS DDPS) sono indicati nell’allegato 26.
 
-<sup>2</sup> I dati per l’LMS DDPS possono essere raccolti a partire dall’archivio centralizzato delle identità di cui all’articolo 13 OIAM, nella misura in cui ciò è previsto nell’allegato 26.[^77]
+<sup>2</sup> I dati per l’LMS DDPS possono essere raccolti a partire dall’archivio centralizzato delle identità di cui all’articolo 13 OIAM, nella misura in cui ciò è previsto nell’allegato 26.[^78]
 
 ###### Art. 60 Sistema d’informazione per i certificati di formazione in materia di buona prassi di fabbricazione (art. 134 LSIM)
 
@@ -557,7 +557,7 @@ I dati personali contenuti nel Sistema d’informazione per i certificati di for
 
 I dati personali contenuti nel Sistema d’informazione per le autorizzazioni a condurre militari (MIFA) sono indicati nell’allegato 28.
 
-###### Art. 61a[^78] Sistema d’informazione per la formazione e il perfezionamento aeronautici
+###### Art. 61a[^79] Sistema d’informazione per la formazione e il perfezionamento aeronautici
 
 I dati contenuti nel Sistema d’informazione per la formazione e il perfezionamento aeronautici (SPHAIR Expert) sono indicati nell’allegato 28*a*.
 
@@ -565,7 +565,7 @@ I dati contenuti nel Sistema d’informazione per la formazione e il perfezionam
 
 ###### Art. 62 Scopo e organo responsabile
 
-<sup>1</sup> Il Sistema d’informazione Formazione alla condotta (ISFA) serve al controllo della formazione, all’analisi dei risultati della formazione e all’organizzazione degli esami.[^79]
+<sup>1</sup> Il Sistema d’informazione Formazione alla condotta (ISFA) serve al controllo della formazione, all’analisi dei risultati della formazione e all’organizzazione degli esami.[^80]
 
 <sup>2</sup> L’Aggruppamento Difesa gestisce l’ISFA.
 
@@ -586,29 +586,29 @@ L’Aggruppamento Difesa raccoglie i dati per l’ISFA presso:
 
 <sup>1</sup>
 
-L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati dell’ISFA agli organi e alle persone:[^80]
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati dell’ISFA agli organi e alle persone:[^81]
 
 - a. competenti per l’immissione dei dati nell’ISFA;
-- b.[^81] competenti per il coordinamento degli esami per i singoli moduli.
+- b.[^82] competenti per il coordinamento degli esami per i singoli moduli.
 
 <sup>2</sup>
 
 I dati dell’ISFA sono comunicati:
 
-- a.[^82] agli organi civili competenti per il rilascio del certificato attestante l’adempimento con successo dei singoli moduli;
+- a.[^83] agli organi civili competenti per il rilascio del certificato attestante l’adempimento con successo dei singoli moduli;
 - b. alle persone registrate nell’ISFA, quale certificato personale di formazione.
 
-###### Art. 66[^83] Conservazione dei dati
+###### Art. 66[^84] Conservazione dei dati
 
 I dati dell’ISFA sono conservati per dieci anni al massimo a decorrere dal rilevamento.
 
-###### Art. 66aa 66e[^84]
+###### Art. 66aa 66e[^85]
 
-###### Art. 66f a 66j[^85]
+###### Art. 66f a 66j[^86]
 
 # Capitolo 5: Sistemi d’informazione di sicurezza
 
-## Sezione 1: Sistemi d’informazione di sicurezza secondo la LSIM [^86]
+## Sezione 1: Sistemi d’informazione di sicurezza secondo la LSIM [^87]
 
 ###### Art. 67 Sistema d’informazione per i controlli di sicurezza relativi alle persone (art. 146 LSIM)
 
@@ -619,9 +619,9 @@ I dati dell’ISFA sono conservati per dieci anni al massimo a decorrere dal ril
 I dati del sistema SIBAD indicati nel seguito sono comunicati ai sistemi d’informazione seguenti:
 
 - a. al sistema FABIS: i dati secondo l’allegato 33*c* numero 2;
-- b. al sistema MIL PLATTFORM: i dati secondo l’allegato 33*d* numero 2.[^87]
+- b. al sistema MIL PLATTFORM: i dati secondo l’allegato 33*d* numero 2.[^88]
 
-###### Art. 68[^88] Sistema d’informazione per il controllo della sicurezza industriale (art. 152 LSIM)
+###### Art. 68[^89] Sistema d’informazione per il controllo della sicurezza industriale (art. 152 LSIM)
 
 <sup>1</sup> I dati personali contenuti nel Sistema d’informazione per il controllo della sicurezza industriale (ISKO) e raccolti dal sistema SIBAD sono indicati nell’allegato 31 numeri 1–16; i dati aziendali contenuti nell’ISKO sono indicati nell’allegato 31 numeri 17–50.
 
@@ -631,56 +631,56 @@ I dati del sistema SIBAD indicati nel seguito sono comunicati ai sistemi d’inf
 
 <sup>1</sup> I dati personali contenuti nel Sistema d’informazione per le richieste di visita (SIBE) sono indicati nell’allegato 32.
 
-<sup>2</sup> Unitamente al livello di sicurezza e alla decisione concernente il controllo, possono essere comunicati alle autorità di sicurezza del Paese oggetto della richiesta di visita competenti per il trattamento delle richieste di visita i dati necessari per l’identificazione della persona interessata secondo l’allegato 32 numeri 1–10.[^89]
+<sup>2</sup> Unitamente al livello di sicurezza e alla decisione concernente il controllo, possono essere comunicati alle autorità di sicurezza del Paese oggetto della richiesta di visita competenti per il trattamento delle richieste di visita i dati necessari per l’identificazione della persona interessata secondo l’allegato 32 numeri 1–10.[^90]
 
 ###### Art. 70 Sistema d’informazione per i controlli dell’accesso (art. 164 LSIM)
 
 I dati personali contenuti nel Sistema d’informazione per i controlli dell’accesso (ZUKO) sono indicati nell’allegato 33.
 
-###### Art. 70<sup>bis</sup>[^90] Sistema di allestimento di giornali e di rapporti per la Sicurezza militare (art. 167a LSIM)
+###### Art. 70<sup>bis</sup>[^91] Sistema di allestimento di giornali e di rapporti per la Sicurezza militare (art. 167a LSIM)
 
 I dati personali contenuti nel Sistema di allestimento di giornali e di rapporti per la Sicurezza militare (JORASYS) sono indicati nell’allegato 33<sup>bis</sup>.
 
-## Sezione 2:[^91] Sistema elettronico d’allarme
+## Sezione 2:[^92] Sistema elettronico d’allarme
 
-###### Art. 70a[^92] Scopo e organo responsabile
+###### Art. 70a[^93] Scopo e organo responsabile
 
 <sup>1</sup> Il Sistema elettronico d’allarme (e-Alarm) serve a chiamare in servizio i membri di stati maggiori di crisi e i militari di formazioni con obblighi permanenti di prontezza.
 
 <sup>2</sup> L’Aggruppamento Difesa gestisce l’e-Alarm.
 
-###### Art. 70b[^93] Dati
+###### Art. 70b[^94] Dati
 
 I dati contenuti nell’e-Alarm sono indicati nell’allegato 33*a*.
 
 ###### Art. 70c Raccolta dei dati
 
-Le persone responsabili dell’e-Alarm raccolgono i dati:[^94]
+Le persone responsabili dell’e-Alarm raccolgono i dati:[^95]
 
 - a. dei membri di stati maggiori di crisi: presso i collaboratori del DDPS interessati;
 - b. dei militari di formazioni con obblighi permanenti di prontezza: dal sistema PISA.
 
 ###### Art. 70d Comunicazione dei dati
 
-I dati dell’e-Alarm indicati nel seguito sono comunicati agli organi e alle persone seguenti:[^95]
+I dati dell’e-Alarm indicati nel seguito sono comunicati agli organi e alle persone seguenti:[^96]
 
 - a. tutti i dati: alle autorità militari responsabili e ai comandi militari competenti;
 - b. i numeri di telefono e gli indirizzi e-mail necessari per la chiamata in servizio elettronica in caso di allarme: ai terzi incaricati della chiamata in servizio elettronica.
 
 ###### Art. 70e Conservazione dei dati
 
-I dati registrati nell’e-Alarm sono conservati al massimo sino:[^96]
+I dati registrati nell’e-Alarm sono conservati al massimo sino:[^97]
 
 - a. all’uscita dei membri dal rispettivo stato maggiore di crisi;
 - b. al proscioglimento dei militari di formazioni con obblighi permanenti di prontezza dall’obbligo di prestare servizio militare o sino al loro cambiamento d’incorporazione.
 
-## Sezione 3:[^97] Sistema d’annuncio per la sicurezza aerea
+## Sezione 3:[^98] Sistema d’annuncio per la sicurezza aerea
 
 ###### Art. 70f Scopo e organo responsabile
 
 <sup>1</sup> Il Sistema elettronico d’annuncio per la sicurezza aerea «Hazard and Risk Analysis Management» (HARAM) serve al trattamento di annunci concernenti avvenimenti particolari, eventi straordinari e lacune in materia di sicurezza nell’ambito delle operazioni di volo militari.
 
-<sup>2</sup> L’Aggruppamento Difesa gestisce l’HARAM.[^98]
+<sup>2</sup> L’Aggruppamento Difesa gestisce l’HARAM.[^99]
 
 ###### Art. 70g Dati
 
@@ -701,7 +701,7 @@ Ha accesso ai dati dell’HARAM riferiti a persone esclusivamente la divisione S
 
 I dati riferiti a persone sono anonimizzati dieci anni dopo l’annuncio e conservati a tempo indeterminato.
 
-## Sezione 4:[^99] Sistema d’informazione e di condotta da Berna
+## Sezione 4:[^100] Sistema d’informazione e di condotta da Berna
 
 ###### Art. 70l Scopo e organo responsabile
 
@@ -710,7 +710,7 @@ I dati riferiti a persone sono anonimizzati dieci anni dopo l’annuncio e conse
 Il sistema FABIS serve alla condotta operativa dell’esercito come sistema d’informazione per la condotta in tutte le situazioni. In esso sono trattati dati per gli scopi seguenti:
 
 - a. identificazione e individuazione biometriche delle persone;
-- b. controllo, concessione, rifiuto e verbalizzazione dell’accesso al sistema FABIS.[^100]
+- b. controllo, concessione, rifiuto e verbalizzazione dell’accesso al sistema FABIS.[^101]
 
 <sup>2</sup> Il sistema FABIS è gestito dall’Aggruppamento Difesa.
 
@@ -718,30 +718,30 @@ Il sistema FABIS serve alla condotta operativa dell’esercito come sistema d’
 
 I dati contenuti nel sistema FABIS sono indicati nell’allegato 33*c*.
 
-###### Art. 70n[^101] Raccolta dei dati
+###### Art. 70n[^102] Raccolta dei dati
 
 I dati del sistema FABIS sono raccolti:
 
 - a. presso le persone autorizzate ad accedere al sistema FABIS;
 - b. presso i comandi militari;
 - c. presso le unità amministrative competenti della Confederazione;
-- d.[^102] dal sistema AIS e dal sistema PEGASUS: i dati secondo l’allegato 33*c* numero 1;
+- d.[^103] dal sistema AIS e dal sistema PEGASUS: i dati secondo l’allegato 33*c* numero 1;
 - e. dal sistema SIBAD: i dati secondo l’allegato 33*c* numero 2.
 
-###### Art. 70o[^103] Comunicazione dei dati
+###### Art. 70o[^104] Comunicazione dei dati
 
 I dati del sistema FABIS sono resi accessibili tramite un gruppo d’utenza chiuso:
 
 - a. ai collaboratori competenti per l’esercizio tecnico del sistema FABIS;
 - b. ai collaboratori competenti per l’amministrazione degli utenti del sistema FABIS, il rilascio delle autorizzazioni d’accesso e il controllo dell’accesso.
 
-###### Art. 70p[^104] Conservazione dei dati
+###### Art. 70p[^105] Conservazione dei dati
 
 <sup>1</sup> I dati secondo l’allegato 33*c* numeri 1, 2, 4 e 6 sono distrutti un anno dopo il decadere dell’autorizzazione d’accesso della persona interessata.
 
 <sup>2</sup> I dati secondo l’allegato 33*c* numeri 3 e 5 sono distrutti un anno dopo il rilevamento.
 
-## Sezione 5:[^105] Sistema MIL PLATTFORM
+## Sezione 5:[^106] Sistema MIL PLATTFORM
 
 ###### Art. 70q Scopo e organo responsabile
 
@@ -765,7 +765,7 @@ I dati del sistema MIL PLATTFORM sono raccolti:
 - a. presso le persone autorizzate ad accedere al sistema MIL PLATTFORM;
 - b. presso i comandi militari;
 - c. presso le unità amministrative competenti della Confederazione;
-- d.[^106] dal sistema AIS e dal sistema PEGASUS: i dati secondo l’allegato 33*d* numero 1;
+- d.[^107] dal sistema AIS e dal sistema PEGASUS: i dati secondo l’allegato 33*d* numero 1;
 - e. dal sistema SIBAD: i dati secondo l’allegato 33*d* numero 2.
 
 ###### Art. 70t Comunicazione dei dati
@@ -783,7 +783,7 @@ I dati del sistema MIL PLATTFORM sono resi accessibili tramite un gruppo d’ute
 
 # Capitolo 6: Altri sistemi d’informazione
 
-## Sezione 1: Altri sistemi d’informazione secondo la LSIM[^107]
+## Sezione 1: Altri sistemi d’informazione secondo la LSIM[^108]
 
 ###### Art. 71 Sistema d’informazione per il Centro danni DDPS (art. 170 LSIM)
 
@@ -793,7 +793,7 @@ I dati personali contenuti nel Sistema d’informazione per il Centro danni DDPS
 
 I dati personali contenuti nel Sistema d’informazione strategico della logistica (SISLOG) sono indicati nell’allegato 35.
 
-###### Art. 72<sup>bis</sup>[^108] Sistema PSN (art. 179c LSIM)
+###### Art. 72<sup>bis</sup>[^109] Sistema PSN (art. 179c LSIM)
 
 <sup>1</sup> I dati personali contenuti nel sistema PSN sono indicati nell’allegato 35<sup>bis</sup>.
 
@@ -808,23 +808,23 @@ Le unità amministrative dell’Aggruppamento Difesa comunicano i dati del siste
 - a. all’Ufficio centrale Armi, per il trattamento nei sistemi d’informazione secondo l’articolo 32*a* LArm;
 - b. al PISA tramite un’interfaccia: le comunicazioni dell’Ufficio centrale Armi secondo l’articolo 32*c* capoverso 4 LArm.
 
-###### Art. 72<sup>te</sup><sup>r</sup>[^109] Sistema d’informazione Amministrazione della federazione e delle società (art. 179i LSIM)
+###### Art. 72<sup>te</sup><sup>r</sup>[^110] Sistema d’informazione Amministrazione della federazione e delle società (art. 179i LSIM)
 
 I dati personali contenuti nel Sistema d’informazione Amministrazione della federazione e delle società (AFS) sono indicati nell’allegato 35<sup>ter</sup>.
 
 ## Sezione 2: ...
 
-###### Art. 72aa 72e[^110]
+###### Art. 72aa 72e[^111]
 
 ## Sezione 3: ...
 
-###### Art. 72f a 72f <sup>quinquies</sup>[^111]
+###### Art. 72f a 72f <sup>quinquies</sup>[^112]
 
 ## Sezione 4: ...
 
-###### Art. 72g a 72g <sup>sexies</sup>[^112]
+###### Art. 72g a 72g <sup>sexies</sup>[^113]
 
-## Sezione 4a:[^113] Sistema d’informazione concernente il personale della Farmacia dell’esercito
+## Sezione 4a:[^114] Sistema d’informazione concernente il personale della Farmacia dell’esercito
 
 ###### Art. 72g<sup>septies</sup> Scopo e organo responsabile
 
@@ -861,7 +861,7 @@ L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati
 
 I dati personali del PSA sono conservati per dieci anni al massimo dalla partenza di un collaboratore.
 
-## Sezione 5:[^114] Collezioni ausiliarie di dati
+## Sezione 5:[^115] Collezioni ausiliarie di dati
 
 ###### Art. 72h Scopo e organo responsabile
 
@@ -887,7 +887,7 @@ I dati delle collezioni ausiliarie di dati possono essere resi accessibili, medi
 
 I dati in collezioni ausiliarie di dati possono essere conservati per due anni al massimo a decorrere dalla conclusione della scuola, del corso o della manifestazione o dalla risoluzione del rapporto con il fornitore e del rapporto di lavoro.
 
-## Sezione 6:[^115] Sistema d’informazione Materiale storico dell’esercito
+## Sezione 6:[^116] Sistema d’informazione Materiale storico dell’esercito
 
 ###### Art. 72i Scopo e organo responsabile
 
@@ -901,13 +901,13 @@ Il Sistema d’informazione Materiale storico dell’esercito (ISHAM) serve ad a
 - d. controllo regolare delle condizioni di consegna fino alla restituzione del materiale storico dell’Esercito svizzero;
 - e. controllo della presa in consegna di materiale storico dell’Esercito svizzero da parte dell’Ufficio centrale per il materiale storico dell’Esercito svizzero (UCMSE) da musei, collezionisti e associazioni per la tutela delle tradizioni qualificati, fino alla restituzione di detto materiale.
 
-<sup>2</sup> L’Aggruppamento Difesa[^116] gestisce l’ISHAM.
+<sup>2</sup> L’Aggruppamento Difesa[^117] gestisce l’ISHAM.
 
 ###### Art. 72i<sup>bis</sup> Dati
 
 I dati contenuti nell’ISHAM sono indicati nell’allegato 35*e*.
 
-###### Art. 72i<sup>ter</sup>[^117] Raccolta dei dati
+###### Art. 72i<sup>ter</sup>[^118] Raccolta dei dati
 
 L’Aggruppamento Difesa raccoglie i dati personali per l’ISHAM presso i musei, i collezionisti e le associazioni per la tutela delle tradizioni qualificati. Raccoglie i dati relativi al materiale presso la Base logistica dell’esercito (BLEs) e l’Ufficio federale dell’armamento (armasuisse).
 
@@ -923,7 +923,7 @@ L’Aggruppamento Difesa raccoglie i dati personali per l’ISHAM presso i musei
 
 I dati riferiti a persone sono conservati per due anni al massimo a decorrere dalla restituzione del materiale storico all’UCMSE.
 
-## Sezione 7:[^118] Sistema d’informazione concernente il personale delle unità amministrative del DDPS esterne all’Aggruppamento Difesa
+## Sezione 7:[^119] Sistema d’informazione concernente il personale delle unità amministrative del DDPS esterne all’Aggruppamento Difesa
 
 ###### Art. 72j Organo responsabile
 
@@ -964,7 +964,7 @@ I dati personali dei collaboratori sono conservati per una durata massima di die
 
 # Capitolo 7: ...
 
-###### Art. 73[^119]
+###### Art. 73[^120]
 
 # Capitolo 8: Mezzi di sorveglianza
 
@@ -974,10 +974,10 @@ I dati personali dei collaboratori sono conservati per una durata massima di die
 
 <sup>2</sup> Al momento della presentazione di una domanda di impiego di mezzi di sorveglianza aerotrasportati, le autorità civili forniscono la prova che esistono le basi legali di cui all’articolo 183 capoverso 2 LSIM. La prova è verificata dall’Aggruppamento Difesa. Se dette basi legali non esistono, la domanda è respinta.
 
-- [tab] <sup>3</sup> Una volta all’anno, l’Aggruppamento Difesa fa sommariamente rapporto al DDPS, all’attenzione delle Commissioni della politica di sicurezza delle due Camere, in merito:[^120]
-- a.[^121] allo scopo, alla durata e al numero degli impieghi ai sensi dell’articolo 181 capoverso 2 LSIM;
+- [tab] <sup>3</sup> Una volta all’anno, l’Aggruppamento Difesa fa sommariamente rapporto al DDPS, all’attenzione delle Commissioni della politica di sicurezza delle due Camere, in merito:[^121]
+- a.[^122] allo scopo, alla durata e al numero degli impieghi ai sensi dell’articolo 181 capoverso 2 LSIM;
 - b. al genere di mezzi di sorveglianza impiegati;
-- c.[^122] al genere di autorità a favore delle quali hanno avuto luogo gli impieghi.
+- c.[^123] al genere di autorità a favore delle quali hanno avuto luogo gli impieghi.
 
 ###### Art. 75 Impiego mascherato
 
@@ -1000,7 +1000,7 @@ Sono considerati rilevanti ai fini del perseguimento penale i dati concernenti:
 
 La modifica del diritto vigente è disciplinata nell’allegato 36.
 
-###### Art. 77a[^123] Disposizione transitoria della modifica del 25 gennaio 2017
+###### Art. 77a[^124] Disposizione transitoria della modifica del 25 gennaio 2017
 
 <sup>1</sup> Lo Stato maggiore di condotta dell’esercito informa i militari destinati a essere incorporati in formazioni con obblighi permanenti di prontezza dal 1° gennaio 2018 e i comandanti competenti non appena tale incorporazione è nota.
 
@@ -1067,7 +1067,7 @@ Allegato 1a
 
 1.1 Dati personali
 
-- 1. Numero d’assicurato AVS
+- 1. Numero AVS
 - 2. Cognome
 - 3. Nome
 - 4. Data di nascita (con l’indicazione dell’età attuale)
@@ -1141,7 +1141,7 @@ Allegato 1a
 - 50a. Esame dell’integrità con raccomandazione (adempiuto/non adempiuto) e data dell’esame dei militari per la funzione di contabile della truppa
 - 51. Dati destinati all’allestimento della licenza di condurre militare nonché esclusione dall’ottenimento o dal possesso di una licenza di condurre militare
 - 52. Designazione particolare dei militari che prestano impieghi nel servizio di promovimento della pace
-- 53. Appartenenza alla categoria dei militari non incorporati in una formazione conformemente all’articolo 6 dell’ordinanza del 29 marzo 2017[^124] sulle strutture dell’esercito
+- 53. Appartenenza alla categoria dei militari non incorporati in una formazione conformemente all’articolo 6 dell’ordinanza del 29 marzo 2017[^125] sulle strutture dell’esercito
 - 54. Stato dell’adempimento del tiro obbligatorio fuori del servizio
 - 55. Convocazione davanti a una commissione per la visita sanitaria
 - 56. Decisioni delle commissioni per la visita sanitaria in merito all’idoneità, comprese le restrizioni in materia di consegna dell’arma per motivi medici (contrassegno «R»)
@@ -1180,10 +1180,10 @@ Allegato 1a
 - 82. Inabilità al servizio
 - 83. Messa a disposizione conformemente all’articolo 61 LM; con le indicazioni relative al richiedente (numero, designazione/cognome, dati di contatto)
 - 84. Dispensa dal servizio d’appoggio e dal servizio attivo conformemente all’articolo 145 LM, con l’indicazione della data della decisione, del numero del richiedente e dell’attività indispensabile
-- 85. Ammissione al servizio civile conformemente all’articolo 10 della legge federale del 6 ottobre 1995[^125] sul servizio civile sostitutivo
+- 85. Ammissione al servizio civile conformemente all’articolo 10 della legge federale del 6 ottobre 1995[^126] sul servizio civile sostitutivo
 - 86. Revoca di un’assegnazione alla categoria delle persone con doppia cittadinanza non incorporate o di un’esenzione dall’obbligo di prestare servizio militare
 - 87. Riammissione all’obbligo di prestare servizio militare
-- 88. Statuto di membro del personale militare o di giudice oppure di giudice supplente ai sensi della procedura penale militare del 23 marzo 1979[^126]
+- 88. Statuto di membro del personale militare o di giudice oppure di giudice supplente ai sensi della procedura penale militare del 23 marzo 1979[^127]
 - 89. Data della motivazione o della modifica dello statuto
 - 89*a*. Incorporazione in gruppi d’impiego in relazione con la valutazione della funzione
 
@@ -1194,11 +1194,11 @@ Allegato 1a
 - 92. Condanne passate in giudicato, con l’indicazione della sanzione, della legge violata, del genere della pena, della misura della pena, del genere d’esecuzione e del Cantone incaricato dell’esecuzione
 - 92a. Dati comunicati in merito a procedimenti penali pendenti
 - 92b. Dati relativi a procedimenti penali secondo l’articolo 14 capoverso 1 lettera m LSIM
-- 93. Esclusione dall’esercito conformemente al Codice penale militare del 13 giugno 1927[^127]
+- 93. Esclusione dall’esercito conformemente al Codice penale militare del 13 giugno 1927[^128]
 - 94. Degradazione
 - 95. Inizio e fine dell’esecuzione di una pena
 - 96. Data della sentenza
-- 97. Sospensione della chiamata in virtù dell’articolo 34 o 38 dell’ordinanza del 22 novembre 2017[^128] concernente l’obbligo di prestare servizio militare
+- 97. Sospensione della chiamata in virtù dell’articolo 34 o 38 dell’ordinanza del 22 novembre 2017[^129] concernente l’obbligo di prestare servizio militare
 - 97a. Comunicazioni secondo l’articolo 113 capoversi 7 e 8 LM
 
 1.8 Dati supplementari (rilevati previo consenso della persona interessata)
@@ -1227,7 +1227,7 @@ Allegato 1a
 
 2.1 Dati personali
 
-- 1. Numero d’assicurato AVS*
+- 1. Numero AVS*
 - 2. Cognome*
 - 3. Nome*
 - 4. Data di nascita (con l’indicazione dell’età attuale)*
@@ -1345,7 +1345,7 @@ Allegato 2
   - a. cognome;
   - b. nome;
   - c. indirizzo;
-  - d. numero d’assicurato AVS.
+  - d. numero AVS.
 - 2.
   Decisioni in merito all’idoneità (al servizio militare e, se necessario, al servizio nella protezione civile), comprese:
   - a. la motivazione medica (se la persona interessata non è idonea al servizio militare senza restrizioni);
@@ -1421,7 +1421,7 @@ Dati personali:
 
 - 1. Cognome
 - 2. Nome
-- 3. Numero d’assicurato AVS
+- 3. Numero AVS
 - 4. Data di nascita
 - 5. Lingua madre
 - 6. Indirizzo
@@ -1532,7 +1532,7 @@ Allegato 5
 - 2. Nome
 - 3. Indirizzo
 - 4. Data di nascita
-- 5. Numero d’assicurato AVS
+- 5. Numero AVS
 - 6. Incorporazione
 - 7. Grado
 - 8. Funzione
@@ -1558,7 +1558,7 @@ Allegato 5a
 - 2. Nome
 - 3. Indirizzo
 - 4. Data di nascita
-- 5. Numero d’assicurato AVS
+- 5. Numero AVS
 - 6. Incorporazione e grado
 - 7. Funzione
 - 8. Questionario medico
@@ -1580,7 +1580,7 @@ Allegato 6
 - 1. Cognome
 - 2. Nome
 - 3. Grado
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Incorporazione militare
 - 6. Arma, servizio o servizio ausiliario
 - 7. Funzione
@@ -1593,7 +1593,7 @@ Allegato 6
 - 14. Stato civile
 - 15. Risultati degli esami attitudinali con data
 - 16. Dati concernenti l’esecuzione e i risultati dei controlli di sicurezza relativi alle persone
-- 17. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 2000[^129] sul personale federale
+- 17. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 2000[^130] sul personale federale
 
 ## In
 
@@ -1629,7 +1629,7 @@ Allegato 7
 - 4. Indirizzo e-mail
 - 5. Numero di telefono
 - 6. Data di nascita
-- 7. Numero d’assicurato AVS
+- 7. Numero AVS
 - 8. Incorporazione
 - 9. Grado
 - 10. Funzione
@@ -1697,7 +1697,7 @@ Allegato 9
 - 9. Indicazioni concernenti il rapporto di lavoro, segnatamente il contratto di lavoro, la descrizione del posto o decisioni fondate su una valutazione del personale
 - 10. Qualificazioni della persona interessata rilasciate dalle organizzazioni partner
 - 11. Dati concernenti l’esecuzione e i risultati dei controlli di sicurezza relativi alle persone
-- 12. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 2000[^130] sul personale federale
+- 12. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 2000[^131] sul personale federale
 - 13. Dati forniti volontariamente dalla persona interessata
 - 14. Dati per il servizio dei morti e dei dispersi
 - 15. Appartenenza religiosa
@@ -1707,7 +1707,7 @@ Allegato 9
 - 19. Luogo d’origine
 - 20. Cittadinanza
 - 21. Stato civile
-- 22. Numero d’assicurato AVS
+- 22. Numero AVS
 - 23. Indirizzo di domicilio
 - 24. Indirizzi per i casi d’emergenza
 
@@ -1720,7 +1720,7 @@ Allegato 10
 - 1. Indicazioni sul partecipante al viaggio (grado, cognome, nome, indirizzo, data di nascita, luogo di nascita, luogo d’origine, possibilità di contatto private)
 - 2. Indirizzo per i casi d’emergenza/persona da contattare in caso d’emergenza
 - 3. Indicazioni professionali (funzione, numero personale, unità organizzativa, luogo di servizio, numero di telefono, indirizzo e-mail ecc.)
-- 4. Numero d’assicurato AVS/numero d’assicurazione sociale all’estero
+- 4. Numero AVS/numero d’assicurazione sociale all’estero
 - 5. Indicazioni sui documenti di viaggio (carta d’identità, passaporto)
 - 6. Indicazioni sul rimborso delle spese
 - 7. Evento
@@ -1762,7 +1762,7 @@ Allegato 12
 - 3. Data di nascita
 - 4. Grado
 - 5. Indirizzo
-- 6. Numero d’assicurato AVS
+- 6. Numero AVS
 - 7. Luogo di lavoro
 - 8. Professione
 - 9. Conoscenze linguistiche
@@ -1784,7 +1784,7 @@ Allegato 13
 - 6. Corso per pontonieri
 - 7. Indennità
 - 8. Idoneità al servizio militare (sì/no)
-- 9. Dati personali, indirizzi, numeri telefonici e numeri d’assicurato AVS degli ispettori per gli esami attitudinali
+- 9. Dati personali, indirizzi, numeri telefonici e numeri AVS degli ispettori per gli esami attitudinali
 
 Allegato 13a
 
@@ -1797,7 +1797,7 @@ Allegato 13a
 - 3. Indirizzo
 - 4. Lingua materna
 - 5. Data di nascita
-- 6. Numero d’assicurato AVS
+- 6. Numero AVS
 - 7. Numero PERAUS
 - 8. Date dell’impiego con la designazione e la durata della missione
 - 9. Incorporazione e grado militare nell’ambito di impieghi nazionali
@@ -1825,7 +1825,7 @@ Allegato 14
   - a. dati concernenti la funzione e l’istruzione civile o militare;
   - b. dati concernenti l’impiego nell’esercito e nella protezione civile;
   - c. dati concernenti lo statuto militare e l’ammissione al servizio civile;
-  - d. dati ai sensi dell’articolo 51 della legge del 23 giugno 2006[^131] sulle professioni mediche, indispensabili per la gestione medica e tecnica di attrezzature del servizio sanitario e veterinario, nonché dei servizi di salvataggio e di trasfusione del sangue della sanità pubblica;
+  - d. dati ai sensi dell’articolo 51 della legge del 23 giugno 2006[^132] sulle professioni mediche, indispensabili per la gestione medica e tecnica di attrezzature del servizio sanitario e veterinario, nonché dei servizi di salvataggio e di trasfusione del sangue della sanità pubblica;
   - e. dati forniti volontariamente dalla persona interessata.
 - 4.
   Dati civili e militari dei pazienti:
@@ -1866,7 +1866,7 @@ Allegato 17
 
 - 1. Nome e cognome*
 - 2. Numero personale*
-- 3. Numero d’assicurato AVS*
+- 3. Numero AVS*
 - 4. Sesso*
 - 5. Stato civile*
 - 6. Data di nascita* e età
@@ -1933,7 +1933,7 @@ Allegato 19
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Data di nascita
 - 6. Sesso
 - 7. Appartenenza religiosa
@@ -1954,7 +1954,7 @@ Allegato 20
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Sesso
 - 6. Incorporazione
 - 7. Grado
@@ -1972,7 +1972,7 @@ Allegato 21
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Sesso
 - 6. Incorporazione
 - 7. Grado
@@ -2011,7 +2011,7 @@ Allegato 23
 - 17. Paese
 - 18. Stato
 - 19. Statuto di utente
-- 20. Numero d’assicurato AVS
+- 20. Numero AVS
 - 21. Risorse (autorizzazioni d’accesso ad archivi di dati e ad applicazioni comuni)
 - 22. Certificati pubblici
 - 23. Amministratore
@@ -2052,7 +2052,7 @@ Allegato 23a
 - 19. Unità amministrativa(e), secondo e terzo livello
 - 20. Paese
 - 21. Stato (Cantoni ecc.)
-- 22. Numero d’assicurato AVS
+- 22. Numero AVS
 - 23. Risorse (autorizzazioni d’accesso ad archivi di dati e ad applicazioni comuni)
 - 24. Certificati pubblici
 - 25. Amministratore
@@ -2066,7 +2066,7 @@ Allegato 23a
 - 33. Password
 - 34. Autorizzazioni d’accesso
 - 35. Opzioni di telefonia (autorizzazioni di selezione)
-- 36. Livello di controllo conformemente all’articolo 9 capoverso 1 dell’ordinanza del 4 marzo 2011[^132] sui controlli di sicurezza relativi alle persone (OCSP) e data del passaggio in giudicato della dichiarazione di sicurezza notificata conformemente all’articolo 22 capoverso 1 lettera a OCSP alla persona autorizzata ad accedere; termine della successiva ripetizione del controllo di sicurezza relativo alle persone conformemente all’articolo 18 capoverso 1 OCSP
+- 36. Livello di controllo conformemente all’articolo 9 capoverso 1 dell’ordinanza del 4 marzo 2011[^133] sui controlli di sicurezza relativi alle persone (OCSP) e data del passaggio in giudicato della dichiarazione di sicurezza notificata conformemente all’articolo 22 capoverso 1 lettera a OCSP alla persona autorizzata ad accedere; termine della successiva ripetizione del controllo di sicurezza relativo alle persone conformemente all’articolo 18 capoverso 1 OCSP
 - 37. I seguenti dati biometrici (template) della persona: impronta delle vene, scansione dell’iride, impronte digitali
 
 Allegato 24
@@ -2079,7 +2079,7 @@ Allegato 24
 - 2. Nome
 - 3. Indirizzo e-mail
 - 4. Numero personale
-- 5. Numero d’assicurato AVS
+- 5. Numero AVS
 - 6. Indirizzo
 - 7. Unità amministrativa
 - 8. Certificati
@@ -2093,7 +2093,7 @@ Allegato 24a
 - 1. Cognome
 - 2. Nome
 - 3. Sesso
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Incorporazione
 - 6. Numeri dosimetrici
 - 7. Annunci dosimetrici (valori di dose, status del dosimetro)
@@ -2108,7 +2108,7 @@ Allegato 25
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Incorporazione
 - 6. Grado
 - 7. Funzione
@@ -2124,7 +2124,7 @@ Allegato 26
 
 # Dati del LMS DDPS
 
-- 1. Numero d’assicurato AVS
+- 1. Numero AVS
 - 2. Numero personale*
 - 3. Cognome*
 - 4. Nome*
@@ -2167,7 +2167,7 @@ Allegato 27
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Professione
 - 6. Funzione
 - 7. Settore d’impiego
@@ -2182,7 +2182,7 @@ Allegato 28
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Istruzione
 - 6. Professione
 - 7. Luogo d’origine
@@ -2198,7 +2198,7 @@ Allegato 28a
 - 1. Generalità, indirizzo e stato civile
 - 2. Indirizzo e-mail
 - 3. Curriculum vitae e indicazioni concernenti l’esperienza di lancio e di volo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Nazionalità, data e luogo di nascita
 - 6. Conoscenze linguistiche
 - 7. Incorporazione, grado, funzione e istruzione nell’esercito
@@ -2218,7 +2218,7 @@ Allegato 29
 - 2. Inizio del servizio
 - 3. Fine del servizio
 - 4. Numero di candidato
-- 5. Numero d’assicurato AVS
+- 5. Numero AVS
 - 6. Sesso
 - 7. Grado
 - 8. Cognome
@@ -2246,7 +2246,7 @@ Allegato 30
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Nazionalità
 - 6. Luogo d’origine
 - 7. Datore di lavoro e indirizzo del datore di lavoro
@@ -2257,7 +2257,7 @@ Allegato 30
 - 12. Data di inizio del soggiorno in Svizzera
 - 13. Cognome e nome del coniuge o del partner
 - 14. Funzione
-- 15. Dati rilevati per i controlli di sicurezza relativi alle persone ai sensi dell’articolo 20 della legge federale del 21 marzo 1997[^133] sulle misure per la salvaguardia della sicurezza interna
+- 15. Dati rilevati per i controlli di sicurezza relativi alle persone ai sensi dell’articolo 20 della legge federale del 21 marzo 1997[^134] sulle misure per la salvaguardia della sicurezza interna
 - 16. Analisi dei rischi
 - 17. Risultato del controllo (compresi il livello del controllo, la data del rilascio e la data di scadenza)
 - 18. Controllo della pratica
@@ -2275,7 +2275,7 @@ Allegato 31
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Nazionalità
 - 6. Luogo d’origine
 - 7. Datore di lavoro e indirizzo del datore di lavoro
@@ -2348,7 +2348,7 @@ Allegato 32
 
 - 1. Cognome
 - 2. Nome
-- 3. Numero d’assicurato AVS
+- 3. Numero AVS
 - 4. Nazionalità
 - 5. Datore di lavoro e indirizzo del datore di lavoro
 - 6. Luogo di nascita
@@ -2368,7 +2368,7 @@ Allegato 33
 - 1. Cognome
 - 2. Nome
 - 3. Nazionalità
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Numero d’assicurazione sociale all’estero
 - 6. Data di nascita
 - 7. Data del controllo di sicurezza relativo alle persone
@@ -2435,7 +2435,7 @@ bis
 Dati di persone soggette al diritto penale militare nonché di terzi
 
 - 1. Cognome, nome
-- 2. Numero d’assicurato AVS
+- 2. Numero AVS
 - 3. Data e luogo di nascita
 - 4. Luogo d’origine
 - 5. Nazionalità e statuto di dimora
@@ -2466,7 +2466,7 @@ Allegato 33a
 - 2. Nome
 - 3. Funzione in seno all’Organizzazione di crisi e d’allarme D
 - 4. Funzione nell’esercito e gruppo d’allarme
-- 5. Numero d’assicurato AVS
+- 5. Numero AVS
 - 6. Numeri di telefono
 - 7. Indirizzi e-mail
 - 8. Indirizzo di domicilio
@@ -2492,8 +2492,8 @@ Allegato 33c
 
 # Dati del sistema FABIS
 
-- 1. Cognome, nomi, iniziali, numero personale, datore di lavoro, indirizzo aziendale, e-mail aziendale, numero telefonico aziendale e numero d’assicurato AVS della persona autorizzata ad accedere
-- 2. Livello di controllo, data di rilascio e data di scadenza della dichiarazione di sicurezza rilasciata conformemente all’articolo 22 capoverso 1 lettera a OCSP[^134] alla persona autorizzata ad accedere
+- 1. Cognome, nomi, iniziali, numero personale, datore di lavoro, indirizzo aziendale, e-mail aziendale, numero telefonico aziendale e numero AVS della persona autorizzata ad accedere
+- 2. Livello di controllo, data di rilascio e data di scadenza della dichiarazione di sicurezza rilasciata conformemente all’articolo 22 capoverso 1 lettera a OCSP[^135] alla persona autorizzata ad accedere
 - 3. Dati biometrici della persona rilevati mediante scansione delle vene della mano (scansione delle vene) al momento dell’accesso al sistema FABIS
 - 4. Template della scansione delle vene della persona autorizzata ad accedere al sistema FABIS
 - 5. Ora e luogo dell’avvenuto o tentato accesso della persona al sistema FABIS e scansione delle vene rilevata (dati di log)
@@ -2506,14 +2506,13 @@ Allegato 33d
 
 # Dati del sistema MIL PLATTFORM
 
-- 1. Cognome, nomi, iniziali, numero personale, datore di lavoro, indirizzo aziendale, e-mail aziendale, numero telefonico aziendale e numero d’assicurato AVS della persona autorizzata ad accedere
-- 2. Livello di controllo, data di rilascio e data di scadenza della dichiarazione di sicurezza rilasciata conformemente all’articolo 22 capoverso 1 lettera a OCSP[^135] alla persona autorizzata ad accedere
+- 1. Cognome, nomi, iniziali, numero personale, datore di lavoro, indirizzo aziendale, e-mail aziendale, numero telefonico aziendale e numero AVS della persona autorizzata ad accedere
+- 2. Livello di controllo, data di rilascio e data di scadenza della dichiarazione di sicurezza rilasciata conformemente all’articolo 22 capoverso 1 lettera a OCSP[^136] alla persona autorizzata ad accedere
 - 3. Dati biometrici della persona rilevati mediante scansione delle vene della mano (scansione delle vene) al momento dell’accesso al sistema MIL PLATTFORM
 - 4. Template della scansione delle vene della persona autorizzata ad accedere al sistema MIL PLATTFORM
 - 5. Ora e luogo dell’avvenuto o tentato accesso della persona al sistema MIL PLATTFORM e scansione delle vene rilevata (dati di log)
 - 6. Dati e autorizzazioni d’accesso
 - [tab]
-
 - [tab]
 
 Allegato 34
@@ -2527,7 +2526,7 @@ Allegato 34
 - 1. Cognome
 - 2. Nome
 - 3. Indirizzo
-- 4. Numero d’assicurato AVS
+- 4. Numero AVS
 - 5. Data di nascita
 - 6. Sesso
 - 7. Numero di telefono
@@ -2552,6 +2551,33 @@ Allegato 34
 
 Allegato 35
 
+(art. 72)
+
+# Dati del SISLOG
+
+- 1. Numero d’identificazione personale PISA
+- 2. Cognome
+- 3. Nome
+- 4. Indirizzo
+- 5. Cantone
+- 6. Numero AVS
+- 7. Data di nascita
+- 8. Luogo d’origine
+- 9. Cantone d’origine
+- 10. Professione
+- 11. Conoscenze linguistiche
+- 12. Sesso
+- 13. Statuto PISA
+- 14. Incorporazione, con l’indicazione della data
+- 15. Grado, con l’indicazione della data
+- 16. Funzione, con l’indicazione della data
+- 17. Appartenenza allo stato maggiore generale
+- 18. Funzione in sostituzione
+- 19. Categoria di personale
+- 20. Numero d’assicurazione sociale all’estero
+- 21. Ultima scuola
+- 22. Data dell’ultima entrata in servizio 23. Dati ai sensi degli allegati 1–32: unicamente durante lo scambio di dati conformemente all’articolo 175 lettera c LSIM
+
 Allegato 35
 
 bis
@@ -2566,7 +2592,7 @@ bis
 - 1.1 Cognome, nome
 - 1.2 Indirizzo con Cantone di domicilio, domicilio e numero postale d’avviamento
 - **2** **Dati di base**
-- 2.1 Numero d’assicurato AVS
+- 2.1 Numero AVS
 - 2.2 Data di nascita
 - 2.3 Sesso
 - 2.4 Lingua madre
@@ -2746,7 +2772,7 @@ ter
 
 - 1. Cognome, nome
 - 2. Sesso
-- 3. Numero d’assicurato AVS
+- 3. Numero AVS
 - 4. Data di nascita
 - 5. Indirizzo
 - 6. Professione
@@ -2843,7 +2869,7 @@ Allegato 35d
 - 2. Nome
 - 3. Sesso
 - 4. Data di nascita
-- 5. Numero d’assicurato AVS
+- 5. Numero AVS
 - 6. Numero personale
 - 7. Lingua materna
 - 8. Nazionalità
@@ -2897,7 +2923,7 @@ Allegato 35f
 
 # Dati del PSB
 
-I seguenti dati del SIGDP conformemente all’allegato 3 dell’ordinanza del 22 novembre 2017[^136] sulla protezione dei dati personali del personale federale sono trattati nel PSB e estratti dal SIGDP:
+I seguenti dati del SIGDP conformemente all’allegato 3 dell’ordinanza del 22 novembre 2017[^137] sulla protezione dei dati personali del personale federale sono trattati nel PSB e estratti dal SIGDP:
 
 - – Misure in materia di personale
 - – Attribuzione organizzativa
@@ -2926,11 +2952,11 @@ Allegato 36
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^137]
+...[^138]
 
 [^1]: RS 510.91
 [^2]: RS 510.10
-[^3]: RS 520.1
+[^3]: [RU 2003 4187 4327,2005 2881, 2006 2197 all. n. 47, 2009 6617 all. n. 3, 2010 6015 all. n. 4, 2011 5891, 2014 3545 art. 23, 2015 187, 2016 4277 all. n. 7, 2018 5343 all. n. 7. RU 2020 4995 all. n. I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
 [^4]: RS 172.220.1
 [^5]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^6]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
@@ -2945,123 +2971,124 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^15]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
 [^16]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
 [^17]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^18]: Nuova espressione giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
+[^18]: Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
 [^19]: Nuovo testo giusta l’all. n. 1 dell’O del 17 dic. 2014, in vigore dal 1° gen. 2017 (RU 2015 195, 2016 4331).
 [^20]: RS 514.54
 [^21]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^22]: Nuovo testo giusta l’all. n. 1 dell’O del 17 dic. 2014, in vigore dal 1° gen. 2017 (RU 2015 195, 2016 4331).
 [^23]: Nuovo testo giusta il n. I 5 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
 [^24]: Nuovo testo giusta il n. I 5 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^25]: Nuovo testo giusta il n. I 5 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^26]: Abrogata dal n. I 5 dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5971).
-[^27]: Nuova espr. giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
-[^28]: Nuovo testo giusta il n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^29]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^30]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^31]: Introdotta dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^32]: Introdotta dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^33]: Introdotto dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^34]: RS 510.215
-[^35]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^36]: Nuova espressione giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
-[^37]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^38]: Nuova espressione giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
-[^39]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^40]: Introdotta l’all. 4 n. I 1 dell’O del 26 ott. 2011 sulla protezione dei dati personali del personale federale (RU 2011 5589). Nuovo testo giusta il n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^41]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^42]: Nuova espressione giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
-[^43]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^44]: Abrogato dal n. I dell’O del 26 giu. 2013, con effetto dal 1° ago. 2013 (RU 2013 2209).
-[^45]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^46]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^47]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^48]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
-[^49]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^25]: Nuova espr. giusta l’all. n. II 18 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^26]: Nuovo testo giusta il n. I 5 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^27]: Abrogata dal n. I 5 dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5971).
+[^28]: Nuova espr. giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
+[^29]: Nuovo testo giusta il n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^30]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^31]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^32]: Introdotta dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^33]: Introdotta dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^34]: Introdotto dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^35]: RS 510.215
+[^36]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^37]: Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
+[^38]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^39]: Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
+[^40]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^41]: Introdotta l’all. 4 n. I 1 dell’O del 26 ott. 2011 sulla protezione dei dati personali del personale federale (RU 2011 5589). Nuovo testo giusta il n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^42]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^43]: Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
+[^44]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^45]: Abrogato dal n. I dell’O del 26 giu. 2013, con effetto dal 1° ago. 2013 (RU 2013 2209).
+[^46]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^47]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^48]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^49]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
 [^50]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^51]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^52]: Nuovo testo giusta l’all. 8 n. II 4 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
-[^53]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^52]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^53]: Nuovo testo giusta l’all. 8 n. II 4 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
 [^54]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^55]: Abrogato dal n. I dell’O del 26 giu. 2013, con effetto dal 1° ago. 2013 (RU 2013 2209).
-[^56]: Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
-[^57]: Nuovo testo giusta il n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^58]: Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^59]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^60]: Nuova espressione giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
-[^61]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^62]: Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^63]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^64]: RS 172.010.59
-[^65]: Vedi art. 78 cpv. 2.
-[^66]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^67]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^55]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^56]: Abrogato dal n. I dell’O del 26 giu. 2013, con effetto dal 1° ago. 2013 (RU 2013 2209).
+[^57]: Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
+[^58]: Nuovo testo giusta il n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^59]: Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^60]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^61]: Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
+[^62]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^63]: Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^64]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^65]: RS 172.010.59
+[^66]: Vedi art. 78 cpv. 2.
+[^67]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
 [^68]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^69]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^70]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^71]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^72]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^73]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^74]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^75]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^73]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^74]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^75]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
 [^76]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^77]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^78]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^79]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^77]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^78]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^79]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^80]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^81]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^82]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^83]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^84]: Introdotti dal n. I dell’O del 6 lug. 2011 (RU 2011 3323). Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
-[^85]: Introdotti dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
-[^86]: Introdotto dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^87]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^88]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^83]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^84]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^85]: Introdotti dal n. I dell’O del 6 lug. 2011 (RU 2011 3323). Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
+[^86]: Introdotti dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
+[^87]: Introdotto dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^88]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^89]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^90]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^91]: Introdotta dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I 1 dell’O del 25 gen. 2017 sull’obbligo di prestare servizio militare nel quadro della transizione all’ulteriore sviluppo dell’esercito, in vigore dal 1° lug. 2017 (RU 2017 487).
-[^92]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^90]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^91]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^92]: Introdotta dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Nuovo testo giusta il n. I 1 dell’O del 25 gen. 2017 sull’obbligo di prestare servizio militare nel quadro della transizione all’ulteriore sviluppo dell’esercito, in vigore dal 1° lug. 2017 (RU 2017 487).
 [^93]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^94]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^95]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^96]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^97]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^98]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^99]: Introdotta dall’all. n. 1 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
-[^100]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^97]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^98]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^99]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^100]: Introdotta dall’all. n. 1 dell’O del 17 dic. 2014, in vigore dal 1° feb. 2015 (RU 2015 195).
 [^101]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^102]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^103]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^102]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^103]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
 [^104]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^105]: Introdotta dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^106]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^107]: Introdotto dal n. I dell’O del 6 lug. 2011 (RU 2011 3323). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^108]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^105]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^106]: Introdotta dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^107]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^108]: Introdotto dal n. I dell’O del 6 lug. 2011 (RU 2011 3323). Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
 [^109]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
-[^110]: Introdotti dal n. I dell’O del 6 lug. 2011 (RU 2011 3323). Abrogati dal n. I dell’O del 20 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2035).
-[^111]: Introdotti dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
+[^110]: Introdotto dal n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641).
+[^111]: Introdotti dal n. I dell’O del 6 lug. 2011 (RU 2011 3323). Abrogati dal n. I dell’O del 20 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2035).
 [^112]: Introdotti dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
-[^113]: Introdotta dal n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
-[^114]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^113]: Introdotti dal n. I dell’O del 26 giu. 2013 (RU 2013 2209). Abrogati dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
+[^114]: Introdotta dal n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
 [^115]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
-[^116]: Nuova espressione giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
-[^117]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
-[^118]: Introdotta dal n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
-[^119]: Abrogato dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
-[^120]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^116]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2209).
+[^117]: Nuova espr. giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 641). Di detta mod.è tenuto conto in tutto il testo.
+[^118]: Nuovo testo giusta il n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
+[^119]: Introdotta dal n. I dell’O del 10 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2101).
+[^120]: Abrogato dal n. I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 641).
 [^121]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
 [^122]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
-[^123]: Introdotto dall’all. n. 1 dell’O del 17 dic. 2014 (RU 2015 195, 2016 4331). Nuovo testo giusta il n. I 1 dell’O del 25 gen. 2017 sull’obbligo di prestare servizio militare nel quadro della transizione all’ulteriore sviluppo dell’esercito, in vigore dal 1° lug. 2017 (RU 2017 487).
-[^124]: RS 513.11
-[^125]: RS 824.0
-[^126]: RS 322.1
-[^127]: RS 321.0
-[^128]: RS 512.21
-[^129]: RS 172.220.1
+[^123]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2035).
+[^124]: Introdotto dall’all. n. 1 dell’O del 17 dic. 2014 (RU 2015 195, 2016 4331). Nuovo testo giusta il n. I 1 dell’O del 25 gen. 2017 sull’obbligo di prestare servizio militare nel quadro della transizione all’ulteriore sviluppo dell’esercito, in vigore dal 1° lug. 2017 (RU 2017 487).
+[^125]: RS 513.11
+[^126]: RS 824.0
+[^127]: RS 322.1
+[^128]: RS 321.0
+[^129]: RS 512.21
 [^130]: RS 172.220.1
-[^131]: RS 811.11
-[^132]: RS 120.4
-[^133]: RS 120
-[^134]: RS 120.4
+[^131]: RS 172.220.1
+[^132]: RS 811.11
+[^133]: RS 120.4
+[^134]: RS 120
 [^135]: RS 120.4
-[^136]: RS 172.220.111.4
-[^137]: Le mod. possono essere consultate alla RU 2009 6667.
+[^136]: RS 120.4
+[^137]: RS 172.220.111.4
+[^138]: Le mod. possono essere consultate alla RU 2009 6667.
