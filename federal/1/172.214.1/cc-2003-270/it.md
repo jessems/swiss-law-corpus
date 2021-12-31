@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2003-270-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-270-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale della difesa, della
 
 (OOrg-DDPS)
 
-del 7 marzo 2003 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 7 marzo 2003 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -98,19 +98,20 @@ Sono aggregati amministrativamente alla Segreteria generale:
 - c. il Servizio specializzato per i controlli di sicurezza relativi alle persone in seno al DDPS ;
 - d.[^20] l’Autorità di vigilanza indipendente sulle attività informative;
 - e.[^21] la Revisione interna DDPS;
-- f.[^22] il segretariato del delegato per la Rete integrata Svizzera per la sicurezza.
+- f.[^22] il segretariato del delegato per la Rete integrata Svizzera per la sicurezza;
+- g.[^23] l’Organo di mediazione dell’esercito.
 
-###### Art. 6a[^23]
+###### Art. 6a[^24]
 
 ## Sezione 2: ...
 
-###### Art. 7[^24]
+###### Art. 7[^25]
 
-## Sezione 3:[^25] Servizio informazioni civile
+## Sezione 3:[^26] Servizio informazioni civile
 
-###### Art. 8[^26] Servizio delle attività informative della Confederazione
+###### Art. 8[^27] Servizio delle attività informative della Confederazione
 
-<sup>1</sup> Il Servizio delle attività informative della Confederazione (SIC) adempie i compiti secondo l’articolo 1 della legge federale del 3 ottobre 2008[^27] sul servizio informazioni civile e secondo l’ordinanza del 4 dicembre 2009[^28] sul Servizio delle attività informative della Confederazione.
+<sup>1</sup> Il Servizio delle attività informative della Confederazione (SIC) adempie i compiti secondo l’articolo 1 della legge federale del 3 ottobre 2008[^28] sul servizio informazioni civile e secondo l’ordinanza del 4 dicembre 2009[^29] sul Servizio delle attività informative della Confederazione.
 
 <sup>2</sup> Il SIC assicura il servizio informazioni interno e concernente l’estero conformemente alle disposizioni legali e alle direttive dipartimentali.
 
@@ -136,7 +137,7 @@ Per perseguire tali obiettivi assume le funzioni seguenti:
 
 <sup>5</sup> In quanto ufficio federale, è subordinato al capo del Dipartimento.
 
-###### Art. 8a[^29]
+###### Art. 8a[^30]
 
 ## Sezione 4: Ufficio dell’uditore in capo
 
@@ -186,7 +187,7 @@ Per perseguire gli obiettivi di cui al capoverso 2, assume le funzioni seguenti:
 - e. dirige la pianificazione militare generale;
 - f. assegna mandati all’Aggruppamento armasuisse.
 
-###### Art. 11[^30] Unità amministrative subordinate e loro funzioni
+###### Art. 11[^31] Unità amministrative subordinate e loro funzioni
 
 All’Aggruppamento Difesa sono subordinati con le funzioni seguenti:
 
@@ -219,9 +220,9 @@ All’Aggruppamento Difesa sono subordinati con le funzioni seguenti:
   - 3. è responsabile della gestione degli impieghi e delle carriere, nonché dell’istruzione degli ufficiali e dei sottufficiali di professione dell’esercito,
   - 4. emana direttive per le persone soggette all’obbligo di prestare servizio militare nell’ambito del Personale dell’esercito.
 
-###### Art. 11a[^31]
+###### Art. 11a[^32]
 
-###### Art. 11b[^32] Medico in capo dell’esercito
+###### Art. 11b[^33] Medico in capo dell’esercito
 
 <sup>1</sup>
 
@@ -236,7 +237,7 @@ Il medico in capo dell’esercito vigila:
 
 <sup>4</sup> È competente per l’apprezzamento dell’idoneità medica degli alti ufficiali superiori nonché di altre persone, nella misura in cui un simile apprezzamento sia prescritto o previsto.
 
-## Sezione 6:[^33] Ufficio federale dell’armamento
+## Sezione 6:[^34] Ufficio federale dell’armamento
 
 ###### Art. 12
 
@@ -244,7 +245,7 @@ Il medico in capo dell’esercito vigila:
 
 <sup>2</sup>
 
-Per perseguire gli obiettivi di cui al capoverso 1, armasuisse adempie, in quanto servizio centrale d’acquisto conformemente all’ordinanza del 24 ottobre 2012[^34] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (OOAPub), i compiti seguenti:
+Per perseguire gli obiettivi di cui al capoverso 1, armasuisse adempie, in quanto servizio centrale d’acquisto conformemente all’ordinanza del 24 ottobre 2012[^35] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (OOAPub), i compiti seguenti:
 
 - a. appoggia l’esercito e il DDPS nella pianificazione dei sistemi e del materiale;
 - b. garantisce la valutazione preliminare e la valutazione, i primi acquisti e gli acquisti successivi nonché l’introduzione di sistemi tecnicamente complessi nel settore della difesa e della sicurezza;
@@ -263,9 +264,9 @@ Armasuisse Scienza e tecnologia assume i compiti seguenti:
 - a. in quanto centro tecnologico del DDPS, assicura le competenze necessarie all’esercito e al DDPS in ambito tecnico-scientifico e sopperisce alle relative esigenze tecnico-scientifiche anche nell’ambito di reti e cooperazioni con partner svizzeri ed esteri;
 - b. sottopone a test e valuta l’idoneità all’impiego, la funzionalità e l’efficacia, nonché le esigenze in materia di sicurezza di sistemi attuali e futuri nel settore della difesa e della sicurezza.
 
-<sup>3</sup> Armasuisse Immobili assume per il portafoglio immobiliare del DDPS il ruolo di organo della costruzione e degli immobili conformemente all’ordinanza del 5 dicembre 2008[^35] sulla gestione immobiliare e la logistica della Confederazione.
+<sup>3</sup> Armasuisse Immobili assume per il portafoglio immobiliare del DDPS il ruolo di organo della costruzione e degli immobili conformemente all’ordinanza del 5 dicembre 2008[^36] sulla gestione immobiliare e la logistica della Confederazione.
 
-## Sezione 6a: Ufficio federale di topografia[^36]
+## Sezione 6a: Ufficio federale di topografia[^37]
 
 ###### Art. 13
 
@@ -273,7 +274,7 @@ Armasuisse Scienza e tecnologia assume i compiti seguenti:
 
 <sup>2</sup>
 
-Per perseguire gli obiettivi secondo la legge del 5 ottobre 2007[^37] sulla geoinformazione (LGI), swisstopo assume in particolare i compiti seguenti:
+Per perseguire gli obiettivi secondo la legge del 5 ottobre 2007[^38] sulla geoinformazione (LGI), swisstopo assume in particolare i compiti seguenti:
 
 - a. esegue una misurazione nazionale moderna e tridimensionale con il grado di attualità e la qualità richieste;
 - b. garantisce l’approvvigionamento conforme alle necessità dei clienti civili e militari con prodotti e prestazioni di servizi geodetici, topografici, cartografici e geologici;
@@ -286,7 +287,7 @@ Per perseguire gli obiettivi secondo la legge del 5 ottobre 2007[^37] sulla geoi
 
 ## Sezione 7: Ufficio federale della protezione della popolazione
 
-###### Art. 14[^38]
+###### Art. 14[^39]
 
 <sup>1</sup>
 
@@ -310,7 +311,7 @@ Per perseguire tali obiettivi assume le seguenti funzioni:
 
 ## Sezione 8: Ufficio federale dello sport
 
-###### Art. 15[^39]
+###### Art. 15[^40]
 
 <sup>1</sup> L’Ufficio federale dello sport è il centro nazionale di competenza della Confederazione per le questioni inerenti allo sport. Promuove, conformemente alle opzioni politiche, uno sviluppo duraturo dello sport e dell’attività fisica come elementi delle attitudini fisiche, della salute, dell’istruzione, dell’integrazione e della coesione sociali.
 
@@ -341,7 +342,7 @@ Il DDPS emana un regolamento interno ai sensi dell’articolo 29 OLOGA.
 
 ###### Art. 17 Diritto previgente: abrogazione e modifica
 
-<sup>1</sup> L’ordinanza del 13 dicembre 1999[^40] sull’organizzazione del DDPS è abrogata.
+<sup>1</sup> L’ordinanza del 13 dicembre 1999[^41] sull’organizzazione del DDPS è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato.
 
@@ -355,7 +356,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^41]
+...[^42]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -379,22 +380,23 @@ Allegato
 [^20]: Introdotta dall’all. n. 3 all’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4231).
 [^21]: Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6549).
 [^22]: Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6549).
-[^23]: Introdotto dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogato dal n. I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5965).
-[^24]: Abrogato dal n. I dell’O del 24 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 3131).
-[^25]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6401).
-[^26]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^27]: [RU 2009 6565, 2012 3745 all. n. 1 5525, 2014 3223. RU 2017 4095 all.]. Vedi ora la LF del 25 set. 2015 sulle attività informative (RS 121).
-[^28]: [RU 2009 6937, 2010 3865, 2012 3767 5527 art. 15 n. 2 6731 all. n. 1, 2013 3041 n. I 2, 2014 3231 art. 46, 2016 2577 all. n. II 1, 2017 707. RU 2017 4151 all. 4 n. I 2]. Vedi ora l’O del 16 ago. 2017 sulle attività informative (RS 121.1).
-[^29]: Abrogato dall’all. 4 n. II 10 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, con effetto dal 1° gen. 2010 (RU 2009 6937).
-[^30]: Nuovo giusta l’all. 2 n. II 2 dell’O del 29 mar. 2017 sulle strutture dell’esercito, in vigore dal 1° gen. 2018 (RU 2017 2307).
-[^31]: Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Abrogato dal n. I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1785).
-[^32]: Introdotto dall’all. 2 n. 1 dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
-[^33]: Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
-[^34]: RS 172.056.15
-[^35]: RS 172.010.21
-[^36]: Introdotto dal n. I dal n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
-[^37]: RS 510.62
-[^38]: Nuovo testo giusta l’all. 3 n. II 2 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
-[^39]: Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
-[^40]: [RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 all. 2 n. 1 1453, 2003 237]
-[^41]: La mod. può essere consultata alla RU 2003 1808.
+[^23]: Introdotta dal n. II dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^24]: Introdotto dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogato dal n. I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5965).
+[^25]: Abrogato dal n. I dell’O del 24 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 3131).
+[^26]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6401).
+[^27]: Nuovo testo giusta l’all. 4 n. II 10 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^28]: [RU 2009 6565, 2012 3745 all. n. 1 5525, 2014 3223. RU 2017 4095 all.]. Vedi ora la LF del 25 set. 2015 sulle attività informative (RS 121).
+[^29]: [RU 2009 6937, 2010 3865, 2012 3767 5527 art. 15 n. 2 6731 all. n. 1, 2013 3041 n. I 2, 2014 3231 art. 46, 2016 2577 all. n. II 1, 2017 707. RU 2017 4151 all. 4 n. I 2]. Vedi ora l’O del 16 ago. 2017 sulle attività informative (RS 121.1).
+[^30]: Abrogato dall’all. 4 n. II 10 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, con effetto dal 1° gen. 2010 (RU 2009 6937).
+[^31]: Nuovo giusta l’all. 2 n. II 2 dell’O del 29 mar. 2017 sulle strutture dell’esercito, in vigore dal 1° gen. 2018 (RU 2017 2307).
+[^32]: Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Abrogato dal n. I dell’O del 3 giu. 2016, con effetto dal 1° lug. 2016 (RU 2016 1785).
+[^33]: Introdotto dall’all. 2 n. 1 dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^34]: Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
+[^35]: RS 172.056.15
+[^36]: RS 172.010.21
+[^37]: Introdotto dal n. I dal n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 423).
+[^38]: RS 510.62
+[^39]: Nuovo testo giusta l’all. 3 n. II 2 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
+[^40]: Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
+[^41]: [RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 all. 2 n. 1 1453, 2003 237]
+[^42]: La mod. può essere consultata alla RU 2003 1808.
