@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865c"
 title: "Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2013-07-15"
-source: "https://srl.lu.ch/api/de/texts_of_law/865c/versions/2415/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865c/versions/3872/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11610"
 format: "lexwork"
 ---
@@ -13,57 +13,73 @@ format: "lexwork"
 
 Verordnung<br>über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
 
-(Kantonale Zulassungsverordnung)
+(Kantonale Zulassungsverordnung, VZL)
 
-vom 05.07.2013 (Stand 15.07.2013)
+vom 30.11.2021 (Stand 01.01.2022)
 
-Der Regierungsrat des Kantons Luzern,
+Der Regierunsrat des Kantons Luzern,
 
-gestützt auf die Artikel 3 und 4 der Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 2013[^1],
+gestützt auf die Artikel 36, 38 Absätze 1 und 2 und 40d des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1],
 
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-###### § 1 Grundsatz
+# 1 Allgemeine Bestimmungen
 
-<sup>1</sup> Ärztinnen und Ärzte nach Artikel 36 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^2] und in Einrichtungen nach Artikel 36a KVG tätige Ärztinnen und Ärzte sind nur zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen, wenn im entsprechenden Fachgebiet die in Anhang 1 der Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (VEZL) vom 3. Juli 2013[^3] festgelegte Höchstzahl nicht erreicht ist.
+###### § 1 Geltungsbereich
 
-<sup>2</sup> Von der Beschränkung nach Absatz 1 ausgenommen sind Ärztinnen und Ärzte,
+<sup>1</sup> Diese Verordnung regelt die Zulassung von ambulanten Leistungserbringern gemäss Artikel 35 Absatz 2a–g, m und n des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^2] zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
 
-- a. die mindestens drei Jahre an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben oder
-- b. die vor dem 1. Juli 2013 nach Artikel 36 KVG zugelassen wurden und in eigener Praxis zulasten der obligatorischen Krankenpflegeversicherung tätig waren.
+<sup>2</sup> Die Einzelheiten über die Berufsausübungs- und die Betriebsbewilligung der Leistungserbringer sind in der Medizinalberufeverordnung vom 28. April 2009[^3] und der Gesundheitsberufeverordnung vom 28. April 2009[^4] geregelt.
 
-###### § 2 Ausnahmezulassungen
+###### § 2 Dienststelle Gesundheit und Sport
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement entscheidet über Ausnahmezulassungen nach Artikel 4 VEZL. Es hört den massgebenden kantonalen Berufsverband an.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport
 
-###### § 3 Verweigerung der Zulassung bei hoher Versorgungsdichte
+- a. ist zuständig für Entscheide im Zusammenhang mit der Zulassung der Leistungserbringer zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung,
+- b. beaufsichtigt die zugelassenen Leistungserbringer und trifft die für die Einhaltung der Zulassungsvoraussetzungen notwendigen Massnahmen,
+- c. meldet Entscheide im Zusammenhang mit der Zulassung und von ihr angeordnete Massnahmen der mit der Führung des Registers der zugelassenen Leistungserbringer betrauten Stelle.
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement kann die Erteilung einer Zulassung auch bei Unterschreitung der in Anhang 1 VEZL festgelegten Höchstzahl verweigern, sofern die Versorgungsdichte nach Anhang 2 VEZL im Kanton höher ist als jene in der Zentralschweiz oder höher ist als in der ganzen Schweiz.
+# 2 Zulassung von Leistungserbringern
 
-###### § 4 Meldung an die Versicherer
+###### § 3 Zulassungsvoraussetzungen
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement meldet dem Zahlstellenregister der Krankenversicherer alle Erteilungen und Ablehnungen von Zulassungen.
+<sup>1</sup> Als Leistungserbringer zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen wird, wer die geltenden Zulassungsvoraussetzungen gemäss dem Krankenversicherungsrecht des Bundes erfüllt.
 
-###### § 5 Inkrafttreten
+###### § 4 Zulassungsgesuch
 
-<sup>1</sup> Die Verordnung tritt am 15. Juli 2013 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Das Zulassungsgesuch ist der Dienststelle Gesundheit und Sport einzureichen.
 
-G 2013 307
+<sup>2</sup> Dem Gesuch beizufügen sind die Nachweise über das Erfüllen der Zulassungsvoraussetzungen.
+
+###### § 5 Einschränkung der Zulassung und Auflagen
+
+<sup>1</sup> Die Zulassung kann mit Einschränkungen fachlicher, zeitlicher oder räumlicher Art oder mit Auflagen verbunden werden, soweit dies für die Gewährleistung einer wirtschaftlichen, zweckmässigen und wirksamen sowie qualitativ hochstehenden Leistungserbringung erforderlich ist.
+
+###### § 6 Erlöschen der Zulassung
+
+<sup>1</sup> Die Zulassung erlischt mit
+
+- a. dem Tod des Inhabers oder der Inhaberin,
+- b. dem Entzug oder
+- c. der schriftlichen Verzichtserklärung des Inhabers oder der Inhaberin.
+
+G 2021-084
 
 # Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 05.07.2013 | 15.07.2013 | Erstfassung | G 2013 307 |
+| Erlass | 30.11.2021 | 01.01.2022 | Erstfassung | G 2021-084 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 05.07.2013 | 15.07.2013 | Erlass | Erstfassung | G 2013 307 |
+| 30.11.2021 | 01.01.2022 | Erlass | Erstfassung | G 2021-084 |
 
-[^1]: SR 832.103
+[^1]: SR 832.10
 [^2]: SR 832.10
-[^3]: SR 832.103. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^3]: SRL Nr. 805
+[^4]: SRL Nr. 806
