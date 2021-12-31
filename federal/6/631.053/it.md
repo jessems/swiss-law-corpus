@@ -4,16 +4,16 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Ordinanza del 4 aprile 2007 sull’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza da parte dell’Ufficio federale della dogana e della sicurezza dei confini"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2007-257-20190101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-257-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
 631.053
 
-Ordinanza<br>sull’impiego di telecamere, videoregistratori e altri <br>apparecchi di sorveglianza da parte dell’Amministrazione federale delle dogane
+Ordinanza<br>sull’impiego di telecamere, videoregistratori e altri <br>apparecchi di sorveglianza da parte dell’Ufficio federale della dogana e della sicurezza dei confini
 
-del 4 aprile 2007 (Stato 1° gennaio 2019)
+del 4 aprile 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -23,13 +23,13 @@ ordina:
 
 ###### Art. 1 Oggetto
 
-La presente ordinanza disciplina l’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza (apparecchi) da parte dell’Amministrazione federale delle dogane.
+La presente ordinanza disciplina l’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza (apparecchi) da parte dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^2].
 
 ###### Art. 2 Apparecchi autorizzati
 
 <sup>1</sup>
 
-L’Amministrazione federale delle dogane può impiegare apparecchi che:
+L’UDSC può impiegare apparecchi che:
 
 - a. captano e registrano segnali visivi (macchine fotografiche, videoapparecchi, apparecchi ad immagine termica, apparecchi a raggi infrarossi o sensori di movimento);
 - b. captano e registrano segnali acustici (apparecchi audiovisivi o sensori sonori);
@@ -70,14 +70,14 @@ Gli apparecchi ai sensi dell’articolo 2 capoverso 1 lettere a e b possono esse
 
 ###### Art. 6 Competenza in materia di impiego
 
-Il capo di un circondario doganale, il capo del Corpo delle guardie di confine e il capo della divisione principale Antifrode doganale decidono, nel loro rispettivo ambito di competenza, su:[^2]
+Il capo di un circondario doganale, il capo del Corpo delle guardie di confine e il capo della divisione principale Antifrode doganale decidono, nel loro rispettivo ambito di competenza, su:[^3]
 
 - a. l’impiego degli apparecchi;
 - b. il tipo di apparecchio da impiegare.
 
 ###### Art. 7 Conservazione delle registrazioni
 
-<sup>1</sup> Le registrazioni possono essere conservate per un mese. Allo scadere di questo termine occorre distruggerle.[^3]
+<sup>1</sup> Le registrazioni possono essere conservate per un mese. Allo scadere di questo termine occorre distruggerle.[^4]
 
 <sup>2</sup> Qualora occorra chiarire se avviare un procedimento penale amministrativo per infrazione doganale o se le registrazioni debbano essere messe a disposizione, le registrazioni possono essere conservate oltre il termine di cui al capoverso 1.
 
@@ -85,15 +85,15 @@ Il capo di un circondario doganale, il capo del Corpo delle guardie di confine e
 
 <sup>1</sup>
 
-L’Amministrazione federale delle dogane può mettere a disposizione le registrazioni in caso di:
+L’UDSC può mettere a disposizione le registrazioni in caso di:
 
 - a. passaggio illegale del confine da parte di persone: alle competenti autorità federali nonché a quelle cantonali competenti in materia di perseguimento penale;
 - b. pericoli per la sicurezza nel traffico transfrontaliero e di sorveglianza di depositi franchi doganali: alle competenti autorità amministrative federali o cantonali incaricate dell’esecuzione dei rispettivi disposti di natura non doganale della Confederazione nonché alle autorità federali o cantonali competenti in materia di perseguimento penale;
 - c. ricerche di persone, veicoli e oggetti: alle competenti autorità federali e cantonali nonché alle autorità federali o cantonali competenti in materia di perseguimento penale;
 - d. sorveglianza di locali in cui si trovano valori: alle competenti autorità federali nonché alle autorità federali o cantonali competenti in materia di perseguimento penale;
-- e. sorveglianza di locali in cui si trovano persone scortate al posto o fermate: alle autorità giudiziarie e amministrative federali o cantonali per la valutazione delle pretese giusta la legge del 14 marzo 1958[^4] sulla responsabilità e onde prevenire procedure sanzionatorie contro il personale dell’Amministrazione federale delle dogane.
+- e. sorveglianza di locali in cui si trovano persone scortate al posto o fermate: alle autorità giudiziarie e amministrative federali o cantonali per la valutazione delle pretese giusta la legge del 14 marzo 1958[^5] sulla responsabilità e onde prevenire procedure sanzionatorie contro il personale dell’UDSC.
 
-<sup>2</sup> L’Amministrazione federale delle dogane può comunicare o mettere a disposizione delle autorità federali o cantonali competenti in materia di perseguimento penale informazioni raccolte mediante apparecchi e registrazioni per il chiarimento di delitti e crimini (art. 112 e 114 LD).
+<sup>2</sup> L’UDSC può comunicare o mettere a disposizione delle autorità federali o cantonali competenti in materia di perseguimento penale informazioni raccolte mediante apparecchi e registrazioni per il chiarimento di delitti e crimini (art. 112 e 114 LD).
 
 ###### Art. 9 Competenza in materia di messa a disposizione delle registrazioni
 
@@ -107,7 +107,7 @@ La decisione relativa alla messa a disposizione delle registrazioni alle autorit
 
 <sup>2</sup> La Direzione generale delle dogane decide in merito alla messa a disposizione alle autorità estere (art. 113 LD).
 
-###### Art. 9a[^5] Impiego di apparecchi fissi da parte delle autorità di polizia
+###### Art. 9a[^6] Impiego di apparecchi fissi da parte delle autorità di polizia
 
 <sup>1</sup> Gli apparecchi fissi ai sensi dell’articolo 2 capoverso 1 lettera a possono essere impiegati dalle competenti autorità di polizia nel territorio del proprio Cantone.
 
@@ -115,7 +115,7 @@ La decisione relativa alla messa a disposizione delle registrazioni alle autorit
 
 ###### Art. 10 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone interessate dalle registrazioni, segnatamente il diritto d’accesso e di distruzione, sono retti dalla legge federale del 19 giugno 1992[^6] sulla protezione dei dati e sulle relative disposizioni d’esecuzione.[^7]
+<sup>1</sup> I diritti delle persone interessate dalle registrazioni, segnatamente il diritto d’accesso e di distruzione, sono retti dalla legge federale del 19 giugno 1992[^7] sulla protezione dei dati e sulle relative disposizioni d’esecuzione.[^8]
 
 <sup>2</sup> Le corrispondenti domande vanno presentate alla Direzione generale delle dogane.
 
@@ -125,17 +125,18 @@ Le registrazioni devono essere conservate al sicuro onde impedire l’utilizzazi
 
 ###### Art. 12 Diritto vigente: abrogazione
 
-L’ordinanza del 26 ottobre 1994[^8] sulla sorveglianza del confine mediante videoapparecchi è abrogata.
+L’ordinanza del 26 ottobre 1994[^9] sulla sorveglianza del confine mediante videoapparecchi è abrogata.
 
 ###### Art. 13 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
 [^1]: RS 631.0
-[^2]: Nuovo testo giusta il n. 2 dell’all. all’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
-[^3]: Nuovo testo giusta l’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
-[^4]: RS 170.32
-[^5]: Introdotto dall’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
-[^6]: RS 235.1
-[^7]: Nuovo testo giusta l’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
-[^8]: [RU 1994 2471, 2005 1101]
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^3]: Nuovo testo giusta giusta l’all. n. 2 dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4671).
+[^4]: Nuovo testo giusta l’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
+[^5]: RS 170.32
+[^6]: Introdotto dall’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
+[^7]: RS 235.1
+[^8]: Nuovo testo giusta l’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
+[^9]: [RU 1994 2471, 2005 1101]
