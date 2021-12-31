@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren des Bundesamtes für Landwirtschaft
 
 (GebV-BLW)
 
-vom 16. Juni 2006 (Stand am 1. Januar 2021)
+vom 16. Juni 2006 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -26,7 +26,7 @@ verordnet:
 
 ###### Art. 1[^4] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Erhebung von Gebühren durch das Bundesamt für Landwirtschaft (BLW) einschliesslich seiner Forschungsanstalt Agroscope für Dienstleistungen und Verfügungen im Bereich des Landwirtschaftsgesetzes vom 29. April 1998 und dessen Ausführungserlassen sowie für statistische Dienstleistungen nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^5], die das BLW erbringt.[^6]
+<sup>1</sup> Diese Verordnung regelt die Erhebung von Gebühren durch das Bundesamt für Landwirtschaft (BLW), einschliesslich seiner Forschungsanstalt Agroscope und seines Gestüts, für Dienstleistungen und Verfügungen im Bereich des Landwirtschaftsgesetzes vom 29. April 1998 und dessen Ausführungserlassen sowie für statistische Dienstleistungen nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^5], die das BLW erbringt.[^6]
 
 <sup>2</sup> Sie regelt zudem die Erhebung von Gebühren durch Vollzugsorgane, denen vom BLW Vollzugsaufgaben übertragen wurden.
 
@@ -36,45 +36,39 @@ verordnet:
 
 <sup>2</sup> Für die Gebührenerhebung durch Vollzugsorgane, denen vom BLW Vollzugsaufgaben übertragen wurden, gelten die Artikel 2 Absatz 2 sowie 6–14 der Allgemeinen Gebührenverordnung vom 8. September 2004 sinngemäss.
 
-###### Art. 3 Ausnahmen vom Geltungsbereich
+###### Art. 3[^9]
 
-<sup>1</sup> Für die Erhebung von Gebühren für Einfuhren landwirtschaftlicher Erzeugnisse gilt Artikel 50 der Agrareinfuhrverordnung vom 26. Oktober 2011[^9].[^10]
-
-<sup>2</sup> ...[^11]
-
-<sup>3</sup> ...[^12]
-
-###### Art. 3a[^13] Verzicht auf Gebührenerhebung
+###### Art. 3a[^10] Verzicht auf Gebührenerhebung
 
 Keine Gebühren werden erhoben für:
 
 - a. den Bezug von statistischen Dienstleistungen des BLW durch das Bundesamt für Statistik;
 - b. Verfügungen betreffend Finanzhilfen und Abgeltungen;
-- c.[^14] die Nutzung von elektronischen Diensten des BLW durch Dritte, die ausschliesslich im öffentlich-rechtlichen Auftrag handeln oder die EU-Rechtsumsetzung unterstützen.
+- c.[^11] die Nutzung von elektronischen Diensten des BLW durch Dritte, die ausschliesslich im öffentlich-rechtlichen Auftrag handeln oder die EU-Rechtsumsetzung unterstützen.
 
-###### Art. 4[^15] Gebührenbemessung
+###### Art. 4[^12] Gebührenbemessung
 
 <sup>1</sup> Für die Bemessung der Gebühren gelten die Ansätze nach den Anhängen 1 und 2.
 
-<sup>1bis</sup> Für die Bemessung der Gebühren im Zusammenhang mit der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^16] gilt Anhang 3.[^17]
+<sup>1bis</sup> Für die Bemessung der Gebühren im Zusammenhang mit der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^13] gilt Anhang 3.[^14]
 
 <sup>2</sup> Ist in den Anhängen kein Ansatz oder statt einer Pauschale ein Gebührenrahmen festgelegt, so werden die Gebühren, gegebenenfalls innerhalb des Rahmens, nach Zeitaufwand berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis des ausführenden Personals 90–200 Franken.
 
 <sup>3</sup> Verursacht eine Verfügung oder Dienstleistung, für die in den Anhängen ein Ansatz festgelegt ist, einen aussergewöhnlich hohen Aufwand, so werden die Gebühren nach Absatz 2 bemessen.
 
-<sup>4</sup> Ist für den Erlass einer Verwaltungsmassnahme nach den Artikeln 169–171*a* des Landwirtschaftsgesetzes vom 29. April 1998 eine Betriebsinspektion erforderlich, so wird je Betriebsinspektion für Reise- und Transportkosten eine Pauschale von 200 Franken erhoben.[^18]
+<sup>4</sup> Ist für den Erlass einer Verwaltungsmassnahme nach den Artikeln 169–171*a* des Landwirtschaftsgesetzes vom 29. April 1998 eine Betriebsinspektion erforderlich, so wird je Betriebsinspektion für Reise- und Transportkosten eine Pauschale von 200 Franken erhoben.[^15]
 
 ###### Art. 5 Gebührenzuschlag
 
 Für Dienstleistungen und Verfügungen, die auf Ersuchen dringlich oder ausserhalb der normalen Arbeitszeit verrichtet werden, kann das BLW Zuschläge bis zu 50 Prozent erheben.
 
-###### Art. 5a[^19] Bezug von Milchdaten und Auswertungen
+###### Art. 5a[^16] Bezug von Milchdaten und Auswertungen
 
 Die Gebühren nach Anhang 2 sind im Voraus zu entrichten.
 
 ###### Art. 6 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Oktober 2000[^20] über Gebühren des Bundesamtes für Landwirtschaft wird aufgehoben.
+Die Verordnung vom 18. Oktober 2000[^17] über Gebühren des Bundesamtes für Landwirtschaft wird aufgehoben.
 
 ###### Art. 7 Inkrafttreten
 
@@ -88,33 +82,32 @@ Anhang 1
 
 |  |  | Franken |
 |---|---|---|
-| 1 | Bio-Verordnung vom 22. September 1997**[^21]** |  |
+| 1 | Bio-Verordnung vom 22. September 1997**[^18]** |  |
 | 1.1 | Prüfung der Zulassung der schrittweisen Umstellung (Art. 9) | 200 |
 | 1.2 | Prüfung eines Gesuchs um befristete Verwendung von Zutaten landwirtschaftlichen Ursprungs, die nicht vom Departement zugelassen wurden (Art. 16*k* Abs. 3) | 250 |
 | 1.3 | Prüfung zur Verlängerung von erteilten Bewilligungen | 100 |
-| 2 | Landwirtschaftliche Zonen-Verordnung vom <br>7. Dezember 1998**[^22]** |  |
+| 2 | Landwirtschaftliche Zonen-Verordnung vom <br>7. Dezember 1998**[^19]** |  |
 | 2.1 | Nichteintretensentscheid über Gesuch um Änderung der <br>Zonengrenzen (Art. 6) | 300 |
 | 2.2 | Materieller Entscheid über Gesuch um Änderung <br>der Zonengrenzen (Art. 6); Einzelgesuch | 600 |
 | 2.3 | Materieller Entscheid über Gesuch um Änderung <br>der Zonengrenzen (Art. 6); mehrere Gesuchsteller | 1200 |
-| 3 | Verordnung des BLW vom 7. Dezember 1998**[^23]** <br>über die Kontrolle von Traubenmosten, Traubensäften <br>und Weinen für die Ausfuhr |  |
+| 3 | Verordnung des BLW vom 7. Dezember 1998**[^20]** <br>über die Kontrolle von Traubenmosten, Traubensäften <br>und Weinen für die Ausfuhr |  |
 | 3.1 | Grundanalyse für die Qualitätsprüfung für Traubenmost und Traubensaft (Art. 2 Abs. 1 Bst. a) | 180 |
 | 3.2 | Grundanalyse für die Qualitätsprüfung für Wein und teilweise vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b) | 250 |
 | 3.3 | Zusätzliche Analysen (Art. 2 Abs. 2): |  |
 | [tab] | a. Sorbinsäure und Natamycin (HPLC-MS) | 150 |
 | [tab] | b. Asche gesamt (Gravimetrie) | 80 |
 | [tab] | c. Eisen und Kupfer (Photometrie) | 50 |
-| [tab] | [tab] |  |
 | [tab] | d. Hefen und Milchsäurebakterien (mikrobiologische Bestimmung) | 80 |
 | [tab] | e. Methanol (GC) | 80 |
 | [tab] | f. Chlorid und Sulfat (Photometrie) | 50 |
-| 4 | Vermehrungsmaterial-Verordnung vom <br>7. Dezember 1998**[^24]** |  |
+| 4 | Vermehrungsmaterial-Verordnung vom <br>7. Dezember 1998**[^21]** |  |
 | 4.1 | Behandlung eines Gesuchs um Aufnahme in den nationalen Sortenkatalog bzw. in die Sortenliste (Art. 4 und 9) | 150 |
 | 4.2 | Kontrolle von Saat- und Pflanzgut (Art. 22 Abs. 4): |  |
 | 4.2.1 | Probenahme | 50 |
 | 4.2.2 | Vollständige Analyse (Reinheit, Keimfähigkeit, Anzahl fremder Samen) von gereinigten Proben für die Saatgutzertifizierung von: |  |
 | [tab] | a. Getreide, Mais und grosssamigen Körnerleguminosen | 55 |
 | [tab] | b. anderen Arten | 90 |
-| 5 | Saat- und Pflanzgut-Verordnung des WBF vom <br>7. Dezember 1998**[^25]** |  |
+| 5 | Saat- und Pflanzgut-Verordnung des WBF vom <br>7. Dezember 1998**[^22]** |  |
 | 5.1 | Anbau- und Verwendungsprüfung (Art. 17); <br>jährliche Gebühr für: |  |
 |  | a. Kartoffeln: |  |
 |  | 1. eine Sorte | 4000 |
@@ -125,29 +118,21 @@ Anhang 1
 | 5.2 | Offizielle Feldbesichtigung, pro Stunde (Art. 23 Abs. 4) | 30 |
 | 5.3 | Nachkontrollanbau von Vorstufen- und Basissaatgutposten, pro Probe (Art. 24 Abs. 3) | 40 |
 | 5.4 | Prüfung und Genehmigung einer Sortenbezeichnung (Art. 16*a*) | 100 |
-| 6 | Pflanzenschutzmittelverordnung vom 12. Mai 2010**[^26]** |  |
-| 6.1 | Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das Unterlagen nach den Anhängen 5 und 6 eingereicht werden müssen (Art. 21 Abs. 1–5) | 2500 |
-| 6.2 | Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das sämtliche Unterlagen nach Anhang 6 eingereicht werden müssen (Art. 21 Abs. 1–4) | 1400 |
-| 6.3 | Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das nur ein Teil der Unterlagen nach Anhang 6 eingereicht werden muss (Art. 21 Abs. 7) | 400–1000 |
-| 6.4 | Erteilung einer Bewilligung unter Verwendung von Daten einer früheren Gesuchstellerin für ein identisches Pflanzenschutzmittel mit Zustimmung der früheren Gesuchstellerin (Art. 22) | 400 |
-| 6.5 | Versuche im Rahmen der Prüfung eines Gesuchs <br>(Art. 24 Abs. 3) und Kontrollanalysen (Art. 80 Abs. 1): |  |
-| [tab] | a. chemische und physikalisch-chemische Analysen | 30–500 |
-| [tab] | b. biologische Analysen | 1900–11 000 |
-| 6.6 | Ausstellung eines Exportzertifikats (Art. 20) | 60 |
-| 6.7 | Erteilung einer Verkaufserlaubnis (Art. 43) | 200 |
-| 7 | Dünger-Verordnung vom 10. Januar 2001**[^27]** |  |
+| 6 | … |  |
+| 7 | Dünger-Verordnung vom 10. Januar 2001**[^23]** |  |
 | 7.1 | Behandlung eines Antrags um Aufnahme eines Düngertyps <br>in die Düngerliste (Art. 7) | 200 |
 | 7.2 | Behandlung eines Gesuchs für die Bewilligung eines Düngers (Art. 10) | 200 |
 | 7.3 | Behandlung der Anmeldung eines Düngers (Art. 19) | 100 |
 | 7.4 | Kontrollanalysen (Art. 29): |  |
 |  | Kompostanalyse TS, OS, Leitfähigkeit, N, P, K, Ca, Mg, Cd, Cr, Cu, Hg, Ni, Pb, Zn | 570 |
-| 8 | Futtermittel-Verordnung vom 26. Oktober 2011**[^28]** |  |
+| 8 | Futtermittel-Verordnung vom 26. Oktober 2011**[^24]** |  |
 | 8.1 | Behandlung eines Gesuchs um Aufnahme in die Liste der zugelassenen Futtermittelzusatzstoffe (Art. 20) | 100 |
 | 8.2 | Behandlung eines Gesuchs für die Bewilligung eines <br>Futtermittelzusatzstoffs (Art. 22) | 1400 |
 | 8.3 | Behandlung eines Gesuchs um Aufnahme <br>in die GVO-Futtermittelliste (Art. 62) | 1400 |
 | 8.4 | Futtermittelkontrolle (Art. 70), sofern das Produkt in Ordnung ist; andernfalls wird die Gebühr nach Artikel 4 Absatz 2 <br>berechnet | 70 |
-| 9 | ... |  |
-| 10 | Verordnung vom 23. Oktober 2013**[^29]** über Informationssysteme im Bereich der Landwirtschaft |  |
+| 8.5 | Behandlung eines Gesuchs um Erneuerung (Art. 31) oder <br>Erweiterung einer Zulassung (Art. 22) für Futtermittelzusatzstoffe | 400 |
+| 9 | … |  |
+| 10 | Verordnung vom 23. Oktober 2013**[^25]** über Informationssysteme im Bereich der Landwirtschaft |  |
 | 10.1 | Anschluss eines externen Informationssystems an das IAM‑System des Internetportals Agate (Art. 20*a* Abs. 4): |  |
 |  | a. einmalige Pauschale für Arbeiten im Zusammenhang mit dem Anschluss | 1300–3300 |
 |  | b. jährliche Pauschale zur Deckung von Lizenz- und Supportkosten | 500–2000 |
@@ -177,7 +162,7 @@ Anhang 2
 |  | e. Monatliche Verwertungsmengen pro Produkt und pro <br>Milchverwerter/in inklusive folgende Daten:– Gemeindezugehörigkeit– Kantonszugehörigkeit– Ganzjahres-/Sömmerungsbetrieb– Direktvermarkter/in ja/nein– Verwertung von Bio-Milch ja/nein– Verwertung von silofreier Milch ja/nein | 0.50 je Verarbeitungsprodukt nach Produktliste TSM und je Milchverwerter/in, höchstens jedoch 5 je Milchverwerter/in |
 | 1.3 | Keine Gebühren werden erhoben |  |
 |  | a. von Meldepflichtigen, die selber gemeldete Milchdaten beziehen |  |
-|  | b. beim Bezug von Milchdaten nach den Anhängen 1 und 2 der Verordnung vom 30. Oktober 2002[^30] über die Branchen- und Produzentenorganisationen |  |
+|  | b. beim Bezug von Milchdaten nach den Anhängen 1 und 2 der Verordnung vom 30. Oktober 2002[^26] über die Branchen- und Produzentenorganisationen |  |
 | 2 | Standardauswertungen |  |
 |  | Jahresabonnement für den Zugang zur Auswertungsplattform des BLW, um Standardauswertungen der folgenden Bereiche abrufen zu können:– Strukturen Milchwirtschaftsbetriebe Schweiz– Verwertung– Markt– Ausgaben des Bundes | Abonnement für 1 natürliche Person 300 pro Jahr; <br>Firmenabonnement (2–5 natürliche Personen) 600 pro Jahr |
 | 3 | Individuelle Auswertungen auf Anfrage und Bezug <br>von einzelnen Standardauswertungen |  |
@@ -188,7 +173,7 @@ Anhang 3
 
 (Art. 4 Abs. 1<sup>bis</sup>)
 
-# Gebühren für Dienstleistungen und Verfügungen im Zusammenhang mit der Pflanzengesundheitsverordnung vom 31. Oktober 2018<sup>[^31]</sup> (PGesV)
+# Gebühren für Dienstleistungen und Verfügungen im Zusammenhang mit der Pflanzengesundheitsverordnung vom 31. Oktober 2018<sup>[^27]</sup> (PGesV)
 
 |  |  | Franken/Zeitaufwand/ effektive Kosten |
 |---|---|---|
@@ -229,29 +214,25 @@ Anhang 3
 [^3]: Fassung gemäss Ziff. I 2 der V vom 1. Mai 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1615).
 [^4]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
 [^5]: SR 431.01
-[^6]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4491).
+[^6]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 675).
 [^7]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
 [^8]: SR 172.041.1
-[^9]: SR 916.01
-[^10]: Fassung gemäss Ziff. III der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4693).
-[^11]: Aufgehoben durch Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 6167, 2011 1197).
-[^12]: Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010 (AS 2010 2315).
-[^13]: Eingefügt durch Ziff. I der V vom 12. Mai 2010 (AS 2010 2315). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4491).
-[^14]: Eingefügt durch Anhang der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4279).
-[^15]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
-[^16]: SR 916.20
-[^17]: Eingefügt durch Ziff. I 2 der V vom 1. Mai 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1615).
-[^18]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4491).
-[^19]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
-[^20]: [AS 2000 2698,2001 1191 Art. 51 Ziff. 5,2003 152 Ziff. II 5319, 2005 3035 Art. 69 Ziff. 1]
-[^21]: SR 910.18
-[^22]: SR 912.1
-[^23]: [AS 1999 609, 2002 1381. AS 2019 669 Art. 6] Siehe heute: die V des BLW vom 1. Februar 2019 (SR 916.145.211)
-[^24]: SR 916.151
-[^25]: SR 916.151.1
-[^26]: SR 916.161
-[^27]: SR 916.171
-[^28]: SR 916.307
-[^29]: SR 919.117.71
-[^30]: SR 919.117.72
-[^31]: SR 916.20
+[^9]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 675).
+[^10]: Eingefügt durch Ziff. I der V vom 12. Mai 2010 (AS 2010 2315). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4491).
+[^11]: Eingefügt durch Anhang der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4279).
+[^12]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
+[^13]: SR 916.20
+[^14]: Eingefügt durch Ziff. I 2 der V vom 1. Mai 2019, in Kraft seit 1. Jan. 2020 (AS 2019 1615).
+[^15]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4491).
+[^16]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2315).
+[^17]: [AS 2000 2698; 2001 1191 Art. 51 Ziff. 5;2003 152 Ziff. II, 5319; 2005 3035 Art. 69 Ziff. 1]
+[^18]: SR 910.18
+[^19]: SR 912.1
+[^20]: [AS 1999 609; 2002 1381. AS 2019 669 Art. 6] Siehe heute: die V des BLW vom 1. Februar 2019 (SR 916.145.211).
+[^21]: SR 916.151
+[^22]: SR 916.151.1
+[^23]: SR 916.171
+[^24]: SR 916.307
+[^25]: SR 919.117.71
+[^26]: SR 919.117.72
+[^27]: SR 916.20
