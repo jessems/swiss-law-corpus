@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193982/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. Januar 2021)
+Vom 12. August 2014 (Stand 1. Januar 2022)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) und Artikel 14
@@ -175,6 +175,16 @@ Inhalt geändert
 
 SBE 2020 39
 
+16.11.2021
+
+01.01.2022
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2021 32
+
 3
 
 I C/21/3
@@ -229,6 +239,16 @@ Anhang Anhang 1
 Inhalt geändert
 
 SBE 2020 39
+
+Anhang Anhang 1
+
+16.11.2021
+
+01.01.2022
+
+Inhalt geändert
+
+SBE 2021 32
 
 4
 
@@ -344,6 +364,8 @@ x
 
 x
 x
+x
+
 x
 
 Historie
@@ -595,107 +617,126 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 Automatisiert
 
 x
 
-Export
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 
 Historie
 
-x
+Export
 
 Einfach-Abfrage
 
@@ -774,18 +815,6 @@ x
 x
 
 x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 x
 
 x
