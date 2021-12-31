@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordonnance du 11 avril 2018 sur l'enregistrement des maladies oncologiques (OEMO)"
 short: "OEMO"
 lang: "fr"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20210315-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’enregistrement des maladies oncologiques
 
 (OEMO)
 
-du 11 avril 2018 (Etat le 15 mars 2021)
+du 11 avril 2018 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -156,7 +156,7 @@ Les données suivantes sont communiquées:
 - a.
   concernant la personne décédée:
   - 1. le domicile,
-  - 2. le numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^2] (numéro AVS),
+  - 2.[^2] le numéro AVS,
   - 3. le sexe,
   - 4. la date de naissance,
   - 5. la date du décès,
@@ -288,7 +288,7 @@ Les registres cantonaux des tumeurs et le registre du cancer de l’enfant trans
 
 ###### Art. 17 Délai de carence
 
-<sup>1</sup> Lorsqu’ils reçoivent pour la première fois des données relatives à un patient, les registres cantonaux des tumeurs et le registre du cancer de l’enfant ne peuvent les enregistrer qu’au terme d’un délai de trois mois à compter de l’information du patient au sens de l’art. 13, al. 1, pour autant que le patient ne fasse pas valoir son droit d’opposition.
+<sup>1</sup> Lorsqu’ils reçoivent pour la première fois des données relatives à un patient, les registres cantonaux des tumeurs et le registre du cancer de l’enfant ne peuvent les enregistrer qu’au terme d’un délai de trois mois à compter de la réception de la première déclaration relative à une maladie oncologique, pour autant que le patient ne fasse pas valoir son droit d’opposition.[^5]
 
 <sup>2</sup>
 
@@ -452,9 +452,7 @@ L’organe national d’enregistrement du cancer assume notamment les autres tâ
 
 <sup>2</sup> Le nom, l’adresse et les numéros d’identification caractéristiques en particulier doivent être rendus méconnaissables ou être détruits. Les dates de naissance et de décès ne doivent contenir que le mois et l’année.
 
-<sup>3</sup> Les données communiquées à des tiers en vertu des art. 23, al. 2, 27 et 32 LEMO doivent être agrégées au préalable.
-
-<sup>4</sup> Les données agrégées sont réputées anonymisées si elles contiennent au moins 20 fichiers de données.
+<sup>3</sup> et <sup>4</sup> …[^6]
 
 # Section 9 Promotion de l’enregistrement d’autres maladies
 
@@ -598,7 +596,7 @@ Annexe 1
 
 # Maladies oncologiques soumises à déclaration
 
-Les maladies ci-après, citées dans la version 2010 de la Classification internationale des maladies de l’OMS (CIM‑10)[^5], sont soumises à déclaration. Le groupe de maladies défini par un code à trois caractères est déterminant.
+Les maladies ci-après, citées dans la version 2010 de la Classification internationale des maladies de l’OMS (CIM‑10)[^7], sont soumises à déclaration. Le groupe de maladies défini par un code à trois caractères est déterminant.
 
 | Code | Intitulé | Données de base relatives au diagnostic / Données de base relatives au traitement initial |  | Données supplémentaires |  |
 |---|---|---|---|---|---|
@@ -645,11 +643,13 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^6]
+…[^8]
 
 [^1]: RS 818.33
-[^2]: RS 831.10
+[^2]: Nouvelle teneur selon l’annexe ch. II 33 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^3]: La classification peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou téléchargée sur les sites suivants: www.ofsp.admin.ch > Thèmes > Santé humaine > Maladies non transmissibles > Le cancer > Enregistrement du cancer et www.oms.org > Thèmes de santé > Classification.
 [^4]: RS 431.012.1
-[^5]: La classification peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou téléchargée sur les sites suivants: www.ofsp.admin.ch > Thèmes > Santé humaine > Maladies non transmissibles > Le cancer > Enregistrement du cancer et www.oms.org > Thèmes de santé > Classification.
-[^6]: Les mod. peuvent être consultées au RO 2018 2019.
+[^5]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 722).
+[^6]: Abrogés par le ch. I de l’O du 17 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 722).
+[^7]: La classification peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou téléchargée sur les sites suivants: www.ofsp.admin.ch > Thèmes > Santé humaine > Maladies non transmissibles > Le cancer > Enregistrement du cancer et www.oms.org > Thèmes de santé > Classification.
+[^8]: Les mod. peuvent être consultées au RO 2018 2019.
