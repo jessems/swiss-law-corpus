@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192551/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (Oi LPC)
-du 16.09.2009 (état au 01.01.2021)
+du 16.09.2009 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 2, 14 et 21 de la loi fédérale du 6 octobre
@@ -28,9 +28,9 @@ arrête:
 Art. 1
 Définition du foyer
 1
-Sont considérées comme des foyers les institutions qui disposent d’une autorisation cantonale d’exploiter en vertu de l’ordonnance du 18 septembre 1996
-sur les foyers et les ménages privés prenant en charge des personnes tributaires de soins (ordonnance sur les foyers, OFoy)3) ou de l’ordonnance du 4
-juillet 1979 réglant le placement d’enfants4).
+Sont considérées comme des foyers les institutions qui disposent d’une autorisation cantonale d’exploiter en vertu de l’ordonnance du 24 novembre 2021
+sur les programmes d'action sociale (OPASoc) 3) ou de l’ordonnance du 23 juin
+2021 sur la surveillance des institutions résidentielles et des prestations ambulatoires destinées aux enfants (OSIPE)4). *
 2
 
 Si l’octroi de l’autorisation d’exploiter a été délégué à une autorité communale, l’autorisation d’exploiter ainsi octroyée par l’autorité communale est assimilée à une autorisation d’exploiter cantonale.
@@ -40,9 +40,9 @@ Si l’octroi de l’autorisation d’exploiter a été délégué à une autori
 RS 831.30
 RSB 841.31
 3)
-RSB 862.51
+RSB 860.21
 4)
-RSB 213.223
+RSB 213.319.2
 * Tableaux des modifications à la fin du document
 09-108
 2)
@@ -61,7 +61,7 @@ Les frais de séjour imputables maximaux pour les foyers et les hôpitaux sont
 a
 
 les foyers et les hôpitaux qui figurent sur une liste cantonale des hôpitaux
-et des établissements médico-sociaux au sens de l’article 39 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) 5) et qui, entre le
+et des établissements médico-sociaux au sens de l’article 39 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) 3) et qui, entre le
 1er janvier 1991 et le 31 décembre 2010,
 1. n’ont reçu aucune subvention d’investissement du canton de Berne
 au sens de la législation sur l’aide sociale ou
@@ -77,7 +77,7 @@ b
 
 c*
 
-5)
+3)
 
 les foyers et les hôpitaux qui figurent sur la liste des hôpitaux et des
 établissements médico-sociaux du canton de Berne, qui ont reçu
@@ -109,13 +109,13 @@ place de la liste des hôpitaux et établissements médico-sociaux du canton de
 Berne (art. 2, al. 1, lit. a), les montants journaliers maximaux reconnus au titre
 de dépenses sont les suivants: *
 a * Degré de soins 0:
-CHF 163.00
+CHF 163.80
 b * Degré de soins 1:
-CHF 164.40
+CHF 165.25
 c * Degré de soins 2:
-CHF 176.85
+CHF 177.75
 d * Degrés de soins 3 à 12:
-CHF 186.00
+CHF 186.80
 2
 Les soins requis sont attribués au moyen du système d’évaluation BESA (Bewohnerinnen-Einstufungs- und Abrechnungssystem [Système de classification
 en degrés de soins et de décompte des prestations concernant les résidants])
@@ -280,7 +280,8 @@ autorisation cantonale de pratiquer à titre indépendant délivrée par le cant
 dans lequel ils exercent leur profession.
 2
 
-Le tarif de l’assurance-accidents, de l’assurance militaire et de l’assuranceinvalidité (tarif AA/AM/AI)1) pour le remboursement des honoraires des prestations dentaires et le tarif AA/AM/AI pour le remboursement des travaux de technique dentaire sont déterminants.
+Le tarif de l’assurance-accidents, de l’assurance militaire et de l’assuranceinvalidité (tarif AA/AM/AI)1) pour le remboursement des honoraires des prestations dentaires et le tarif AA/AM/AI pour le remboursement des travaux de
+technique dentaire sont déterminants.
 3
 
 Si le coût du traitement dentaire (frais de laboratoire inclus) risque, selon
@@ -288,7 +289,7 @@ toute vraisemblance, de dépasser 1500 francs, un devis conforme aux positions d
 
 1)
 
-A commander auprès du Service central des tarifs médicaux LAA, case postale 4358, 6002 Lu cerne
+A commander auprès du Service central des tarifs médicaux LAA, case postale 4358, 6002 Lucerne
 
 7
 
@@ -302,15 +303,13 @@ Aide, soins et tâches d’assistance à domicile
 Sont considérées comme des soins toutes les prestations au sens de l’article
 7, alinéa 2 de l’ordonnance du DFI du 29 septembre 1995 sur les prestations
 dans l’assurance obligatoire des soins en cas de maladie (ordonnance sur les
-prestations de l’assurance des soins, OPAS)1).
+prestations de l’assurance des soins, OPAS)2).
 2
 
 Il n’est pas remboursé de frais pour des prestations au sens de l’alinéa 1, à
 l’exception *
-a*
-
-de la participation aux coûts des bénéficiaires de prestations au sens de
-l’article 25d de l’ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)2) et
+a * de la participation des personnes assurées aux frais des prestations au
+sens de l’article 31 OPASoc et
 b * des soins de base nécessaires au sens de l’article 7, alinéa 2, lettre c,
 chiffre 1 OPAS, qui sont dispensés par des membres de la famille.
 3
@@ -327,7 +326,8 @@ b
 c
 d
 
-1)
+e
+
 2)
 
 les visites régulières permettant de retarder ou d’éviter l’admission dans
@@ -341,26 +341,21 @@ l’autonomie de la personne;
 la présence d’une personne permettant de décharger ponctuellement les
 membres de la famille s’occupant d’une personne mourante, en complément aux prestations de soins palliatifs ou d’un adulte souffrant de déficits
 cognitifs qui nécessitent une surveillance permanente et
-
-RS 832.112.31
-RSB 860.111
-
-841.311
-
-8
-
-e
-
 l’installation, la location et la maintenance d’un système d’appel d’urgence
 pour les personnes qui courent des risques de chutes, afin d’éviter leur
 admission dans un foyer ou un hôpital.
-2
-Ont droit aux prestations prévues à l’alinéa 1 les personnes qui
-a
-b*
+RS 832.112.31
 
+841.311
+2
+
+8
+
+Ont droit aux prestations prévues à l’alinéa 1 les personnes qui
+
+a
 bénéficient d’une allocation pour impotent et
-démontrent, en présentant un rapport médical succinct de dix lignes au
+b * démontrent, en présentant un rapport médical succinct de dix lignes au
 plus, qu’elles remplissent les conditions énumérées à l’alinéa 1.
 3
 Le rapport médical succinct de dix lignes au plus (al. 2, lit. b) est présenté
@@ -400,6 +395,7 @@ n’ont pas encore atteint l’âge ordinaire donnant droit à la rente de l’A
 La personne assurée a droit au remboursement des frais au sens de l'alinéa 7
 sur présentation d'un rapport médical succinct de dix lignes au plus indiquant
 dans quelle mesure les conditions énumérées à l'alinéa 1 sont remplies. *
+
 1)
 2)
 
@@ -683,14 +679,12 @@ RS 831.232.51
 Art. 32
 Décision et paiement
 1
-La CCB examine la proposition de l’agence AVS et notifie sa décision par écrit
-à la personne requérante.
+La CCB examine la proposition de l’agence AVS et notifie sa décision par
+écrit à la personne requérante.
 2
 
 La CCB vire en principe les prestations complémentaires sur un compte bancaire ou postal. Dans certains cas, elle peut
-a*
-
-charger l’agence AVS de les verser en espèces et assortir le versement
+a * charger l’agence AVS de les verser en espèces et assortir le versement
 de charges;
 b
 rembourser directement au fournisseur les frais de maladie et d’invalidité
@@ -737,7 +731,7 @@ RSB 842.111.1
 
 4
 
-Le montant de l’intérêt moratoire est fixé pour 2011 en fonction du taux hypo thécaire de référence fourni par l’Office fédéral du logement. Pour les années
+Le montant de l’intérêt moratoire est fixé pour 2011 en fonction du taux hypothécaire de référence fourni par l’Office fédéral du logement. Pour les années
 suivantes, le montant de l’intérêt moratoire est fixé selon le taux hypothécaire
 de référence du mois de mars de l’année précédente, augmenté d’un supplément. En 2012, le supplément s’élève à 0,25 pour cent puis s’accroît pour chacune des années suivantes de 0,25 pour cent. A partir de 2017, le supplément
 n’augmente plus.
@@ -757,10 +751,7 @@ Appartements protégés
 1
 Les appartements protégés rattachés à un foyer sont considérés jusqu’au 31
 décembre 2012 au plus tard comme faisant partie d’un foyer reconnu, si
-a
-
-le foyer dispose d’une autorisation d’exploiter au sens de l’ordonnance sur
-les foyers;
+a * le foyer dispose d’une autorisation d’exploiter au sens de l’OPASoc;
 b
 un système d’appel d’urgence est disponible et qu’en cas d’appel de ce
 type, une personne à même d’évaluer la situation et de demander l’aide
@@ -1310,6 +1301,13 @@ Décision
 09.12.2020
 09.12.2020
 09.12.2020
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
 20
 Entrée en vigueur
@@ -1319,6 +1317,13 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -1332,7 +1337,21 @@ Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, d
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 1, c
+Art. 3 al. 1, d
+Art. 1 al. 1
+Art. 15 al. 2, a
+Art. 34 al. 1, a
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1346,6 +1365,13 @@ modifié
 20-135
 20-135
 20-135
+21-104
+21-104
+21-104
+21-104
+21-122
+21-122
+21-122
 
 21
 
@@ -1357,6 +1383,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
 Art. 2
 Art. 2 al. 1, c
 Art. 3
@@ -1371,6 +1398,8 @@ Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
 Art. 3 al. 1, a
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
 Art. 3 al. 1, b
@@ -1385,6 +1414,7 @@ Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
 Art. 3 al. 1, c
+Art. 3 al. 1, c
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
@@ -1392,13 +1422,10 @@ Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, d
-Art. 3 al. 3
-Art. 3 al. 3
-Art. 3 al. 5
-Art. 3a
-Art. 3a al. 1
+Art. 3 al. 1, d
 
 16.09.2009
+24.11.2021
 26.10.2011
 17.10.2012
 11.11.2009
@@ -1413,6 +1440,7 @@ Art. 3a al. 1
 30.10.2019
 28.10.2020
 09.12.2020
+17.11.2021
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1420,6 +1448,7 @@ Art. 3a al. 1
 30.10.2019
 28.10.2020
 09.12.2020
+17.11.2021
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1427,6 +1456,7 @@ Art. 3a al. 1
 30.10.2019
 28.10.2020
 09.12.2020
+17.11.2021
 16.09.2015
 19.10.2016
 13.12.2017
@@ -1434,14 +1464,11 @@ Art. 3a al. 1
 30.10.2019
 28.10.2020
 09.12.2020
-17.09.2014
-08.11.2017
-08.11.2017
-26.10.2011
-08.11.2017
+17.11.2021
 
 Entrée en vigueur
 01.01.2010
+01.01.2022
 01.01.2012
 01.01.2013
 01.01.2001
@@ -1456,6 +1483,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2021
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1463,6 +1491,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2021
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1470,6 +1499,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2021
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
@@ -1477,11 +1507,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2021
 01.01.2021
-01.01.2015
-01.01.2018
-01.01.2018
-01.01.2012
-01.01.2018
+01.01.2022
 
 Modification
 
@@ -1526,10 +1552,11 @@ modifié
 modifié
 modifié
 modifié
-introduit
+modifié
 modifié
 
 09-108
+21-122
 11-127
 12-87
 09-141
@@ -1544,6 +1571,7 @@ modifié
 19-064
 20-111
 20-135
+21-104
 15-78
 16-064
 17-067
@@ -1551,6 +1579,7 @@ modifié
 19-064
 20-111
 20-135
+21-104
 15-78
 16-064
 17-067
@@ -1558,6 +1587,7 @@ modifié
 19-064
 20-111
 20-135
+21-104
 15-78
 16-064
 17-067
@@ -1565,11 +1595,7 @@ modifié
 19-064
 20-111
 20-135
-14-84
-17-055
-17-055
-11-127
-17-055
+21-104
 
 841.311
 
@@ -1579,6 +1605,11 @@ Elément
 
 Décision
 
+Art. 3 al. 3
+Art. 3 al. 3
+Art. 3 al. 5
+Art. 3a
+Art. 3a al. 1
 Art. 3a al. 2
 Art. 3a al. 3
 Art. 4
@@ -1592,6 +1623,7 @@ Art. 10 al. 2
 Art. 14
 Art. 14 al. 3
 Art. 15 al. 2
+Art. 15 al. 2, a
 Art. 15 al. 2, a
 Art. 15 al. 2, b
 Art. 15 al. 3
@@ -1617,13 +1649,12 @@ Art. 17 al. 3
 Art. 17 al. 4
 Art. 17 al. 6
 Art. 17 al. 8
-Art. 32 al. 2, a
-Art. 32 al. 3
-Titre 3a
-Art. 33a
-Art. 33b
-Art. 34 al. 2
 
+17.09.2014
+08.11.2017
+08.11.2017
+26.10.2011
+08.11.2017
 08.11.2017
 08.11.2017
 11.08.2010
@@ -1638,6 +1669,7 @@ Art. 34 al. 2
 04.12.2013
 13.12.2017
 13.12.2017
+24.11.2021
 13.12.2017
 13.12.2017
 17.10.2012
@@ -1662,14 +1694,13 @@ Art. 34 al. 2
 26.03.2014
 16.09.2015
 19.10.2016
-08.11.2017
-08.11.2017
-11.08.2010
-11.08.2010
-11.08.2010
-08.12.2010
 
 Entrée en vigueur
+01.01.2015
+01.01.2018
+01.01.2018
+01.01.2012
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2011
@@ -1684,6 +1715,7 @@ Entrée en vigueur
 01.01.2014
 01.04.2018
 01.04.2018
+01.01.2022
 01.04.2018
 01.04.2018
 01.01.2013
@@ -1708,12 +1740,6 @@ Entrée en vigueur
 28.04.2014
 01.01.2016
 01.01.2017
-01.01.2018
-01.01.2018
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 
 Modification
 
@@ -1722,6 +1748,11 @@ Référence ROB
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1733,19 +1764,6 @@ titre modifié
 modifié
 modifié
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 modifié
@@ -1755,15 +1773,28 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
-abrogé
-introduit
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 
+14-84
+17-055
+17-055
+11-127
+17-055
 17-055
 17-055
 10-63
@@ -1778,6 +1809,7 @@ modifié
 14-9
 17-071
 17-071
+21-122
 17-071
 17-071
 12-87
@@ -1802,12 +1834,6 @@ modifié
 14-36
 15-78
 16-064
-17-055
-17-055
-10-63
-10-63
-10-63
-11-3
 
 23
 
@@ -1817,6 +1843,13 @@ Elément
 
 Décision
 
+Art. 32 al. 2, a
+Art. 32 al. 3
+Titre 3a
+Art. 33a
+Art. 33b
+Art. 34 al. 1, a
+Art. 34 al. 2
 Art. 34 al. 2
 Titre T1
 Art. T1-1
@@ -1824,6 +1857,13 @@ Titre T2
 Art. T2-1
 Annexe 1
 
+08.11.2017
+08.11.2017
+11.08.2010
+11.08.2010
+11.08.2010
+24.11.2021
+08.12.2010
 17.10.2012
 17.10.2012
 17.10.2012
@@ -1832,6 +1872,13 @@ Annexe 1
 17.09.2014
 
 Entrée en vigueur
+01.01.2018
+01.01.2018
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2022
+01.01.2011
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1844,12 +1891,26 @@ Modification
 Référence ROB
 
 modifié
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 Contenu modifié
 
+17-055
+17-055
+10-63
+10-63
+10-63
+21-122
+11-3
 12-87
 12-87
 12-87
