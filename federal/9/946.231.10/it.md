@@ -4,8 +4,8 @@ sr: "946.231.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/5"
 title: "Ordinanza del 21 dicembre 2005 concernente le misure contro determinate persone in relazione all'attentato a Rafik Hariri"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2006-5-20200825-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-5-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente le misure contro determinate persone <br>in relazione all’attentato a Rafik Hariri
 
-del 21 dicembre 2005 (Stato 25 agosto 2020) (Stato 25 agosto 2020)
+del 21 dicembre 2005 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -54,9 +54,7 @@ Nella presente ordinanza si intende per:
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
-
-<sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^6]. Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
 ###### Art. 5 Obblighi di comunicazione
 
@@ -72,13 +70,13 @@ Nella presente ordinanza si intende per:
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; esso può ordinare sequestri o confische.
 
-# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^6]
+# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^7]
 
-###### Art. 6a[^7] Recepimento automatico di liste delle persone fisiche e giuridiche soggette alle sanzioni
+###### Art. 6a[^8] Recepimento automatico di liste delle persone fisiche e giuridiche soggette alle sanzioni
 
 Le liste delle persone fisiche e giuridiche, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 7 Entrata in vigore[^8]
+###### Art. 7 Entrata in vigore[^9]
 
 La presente ordinanza entra in vigore il 10 gennaio 2006.
 
@@ -90,17 +88,18 @@ Allegato
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite*[^9]*.
+1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^10].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite*[^10]*.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^11].
 
 [^1]: RS 946.231
 [^2]: www.un.org/french/documents/scres.htm
 [^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^4]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta il n. I 3 dell’O del 4 mar. 2016sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^7]: Introdotto dal n. I 5 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 3 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^8]: Introdotta dal n. I 5 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^9]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1636 Sanctions Committee.
-[^10]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^7]: Nuovo testo giusta il n. I 3 dell’O del 4 mar. 2016sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^8]: Introdotto dal n. I 5 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 3 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^9]: Introdotta dal n. I 5 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^10]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1636 Sanctions Committee.
+[^11]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
