@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "8"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/8/versions/3450/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/8/versions/3857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11196"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
 
-vom 27.11.2009 (Stand 01.01.2020)
+vom 27.11.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -99,6 +99,7 @@ beschliesst:
 - f. \* …
 - g. schriftliche Auskunftserteilungen und Stellungnahmen mit erheblichem Aufwand, wenn der Anfrager oder die Anfragerin ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde
 - h. \* die Erledigterklärung infolge Rückzugs des Gesuchs
+- i. \* das unentschuldigte Nichterscheinen zu einem Termin zwecks Datenerfassung
 
 <sup>3</sup> Die Gemeinde bezieht zudem für weitere Tätigkeiten die Gebühren nach der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010[^9].
 
@@ -127,6 +128,7 @@ G 2009 419
 | § 10 Abs. 2, d. | 01.05.2012 | 01.06.2012 | geändert | G 2012 108 |
 | § 10 Abs. 2, f. | 01.05.2012 | 01.06.2012 | aufgehoben | G 2012 108 |
 | § 10 Abs. 2, h. | 09.12.2014 | 01.01.2015 | geändert | G 2014 414 |
+| § 10 Abs. 2, i. | 28.09.2021 | 01.01.2022 | eingefügt | G 2021-066 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -139,6 +141,7 @@ G 2009 419
 | 09.12.2014 | 01.01.2015 | § 10 Abs. 2, b. | geändert | G 2014 414 |
 | 09.12.2014 | 01.01.2015 | § 10 Abs. 2, h. | geändert | G 2014 414 |
 | 26.11.2019 | 01.01.2020 | § 2 Abs. 2 | eingefügt | G 2019-062 |
+| 28.09.2021 | 01.01.2022 | § 10 Abs. 2, i. | eingefügt | G 2021-066 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 7 (G 2009 349)
