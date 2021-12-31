@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/193958/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur Schweizerischen
 Jugendstrafprozessordnung
 (EG StPO)
-Vom 2. Mai 2010 (Stand 1. Juli 2018)
+Vom 2. Mai 2010 (Stand 1. Januar 2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -179,9 +179,12 @@ g.
 kann jederzeit Verfahren an sich ziehen oder umteilen;
 h.
 regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren.
-2
-Sodann nimmt der Erste Staatsanwalt diejenigen Aufgaben wahr, die nicht
-einer anderen Stelle zukommen. Er führt zudem eigene Fälle.
+1a
+Er bezeichnet innerhalb der Staats- und Jugendanwaltschaft eine für die
+Datenschutzberatung zuständige Person mit folgenden Aufgaben: *
+a.
+sie berät und unterstützt mit Ausnahme der Kantonspolizei die
+Strafverfolgungsbehörden bei der Bearbeitung von Personendaten;
 1
 
 1)
@@ -191,6 +194,14 @@ GS II A/2/3
 3
 
 III F/1
+sie nimmt Datenschutz-Folgenabschätzungen gemäss dem kantonalen Datenschutzrecht vor;
+c.
+sie ist Ansprechperson der oder des Beauftragten für den Datenschutz und arbeitet mit dieser oder diesem zusammen.
+2
+Sodann nimmt der Erste Staatsanwalt diejenigen Aufgaben wahr, die nicht
+einer anderen Stelle zukommen. Er führt zudem eigene Fälle.
+b.
+
 Art. 12
 
 Staatsanwälte
@@ -242,6 +253,9 @@ Verfahrenssprache (Art. 67 Abs. 1 StPO)
 
 Die Verfahrenssprache ist Deutsch.
 
+4
+
+III F/1
 Art. 16
 
 Nationale Rechtshilfe (Art. 44 StPO)
@@ -249,9 +263,6 @@ Nationale Rechtshilfe (Art. 44 StPO)
 Die Strafbehörden können anderen Kantonen in Strafsachen des kantonalen Rechts Rechtshilfe gewähren.
 1
 
-4
-
-III F/1
 Art. 17
 
 Internationale Rechtshilfe (Art. 54 StPO)
@@ -304,15 +315,15 @@ Belohnungen (Art. 211 Abs. 2 StPO)
 Belohnungen können aussetzen:
 a.
 im Vorverfahren: die Staatsanwaltschaft oder die Jugendanwaltschaft;
-b.
-im Hauptverfahren: die Verfahrensleitung des Gerichts.
 1
 
 5
 
 III F/1
+b.
 Art. 22
 
+im Hauptverfahren: die Verfahrensleitung des Gerichts.
 Vollstreckung finanzieller Leistungen (Art. 442 StPO)
 
 Der Regierungsrat bestimmt die zuständigen Behörden für das Inkasso der
@@ -387,6 +398,10 @@ Der Regierungsrat erlässt zu den Übertretungen des kantonalen Rechts,
 die durch Ordnungsbussen zu ahnden sind, eine Verordnung, bestimmt darin den Bussenbetrag und regelt das Verfahren.
 1
 
+Art. 28a * Register über Datenbearbeitungstätigkeiten
+Die Staats- und Jugendanwaltschaft führt ein Register über die Datenbearbeitungstätigkeiten in ihrem Zuständigkeitsbereich.
+1
+
 4.2. Verfahren bei Jugendlichen im Besonderen
 Art. 29
 
@@ -421,6 +436,9 @@ Folgt der Jugendliche der Einladung zum Verkehrsunterricht nicht, gibt die
 Polizei der Jugendanwaltschaft von der Übertretung Kenntnis.
 1
 
+7
+
+III F/1
 Art. 32
 
 Straftaten vor dem zehnten Altersjahr (Gefährdungsmeldung)
@@ -432,9 +450,6 @@ dafür vor, dass das Kind besondere Hilfe benötigt, so ist auch die KESB
 oder die für die Jugendhilfe zuständige Verwaltungsbehörde zu benachrichtigen. *
 1
 
-7
-
-III F/1
 Art. 33
 
 Zivilforderungen
@@ -479,6 +494,9 @@ wegen über das Ergebnis der Untersuchung informiert werden, wenn es das
 öffentliche Interesse oder die Interessen der Jugendlichen erfordern. *
 1
 
+8
+
+III F/1
 5. Schluss- und Übergangsbestimmungen
 Art. 36
 1
@@ -495,9 +513,6 @@ Die Übergangsbestimmungen der Artikel 448-456 StPO sind sinngemäss
 auf das kantonale Recht anwendbar.
 1
 
-8
-
-III F/1
 Art. 38
 
 Aufhebung bisherigen Rechts
@@ -581,6 +596,26 @@ geändert
 
 SBE 2018 05
 
+05.09.2021
+
+01.01.2022
+
+Art. 11 Abs. 1a
+
+eingefügt
+
+SBE 2021 30
+
+05.09.2021
+
+01.01.2022
+
+Art. 28a
+
+eingefügt
+
+SBE 2021 30
+
 10
 
 III F/1
@@ -595,6 +630,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 11 Abs. 1a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 30
 
 Art. 18
 
@@ -635,6 +680,16 @@ Art. 27 Abs. 1
 geändert
 
 SBE 2014 41
+
+Art. 28a
+
+05.09.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 30
 
 Art. 32 Abs. 1
 
