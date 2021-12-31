@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordinanza del 18 giugno 2008 sulle aliquote di dazio per le merci nel traffico con gli Stati membri dell'UE e dell'AELS (Ordinanza sul libero scambio 1)"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20180701/it/xml/fedlex-data-admin-ch-eli-cc-2008-455-20180701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-455-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle aliquote di dazio per le merci nel traffico <br>con gli Stati
 
 (Ordinanza sul libero scambio 1)
 
-del 18 giugno 2008 (Stato 1° luglio 2018)
+del 18 giugno 2008 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -33,17 +33,17 @@ decreta:
 
 <sup>1</sup> Le merci il cui quantitativo importato con trattamento preferenziale è limitato (contingenti doganali) sono specificate con le quantità corrispondenti nell’allegato 3.
 
-<sup>2</sup> La dichiarazione doganale di merci che fanno parte di contingenti doganali deve essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura, l’Amministrazione federale delle dogane può concedere deroghe alla dichiarazione doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
+<sup>2</sup> La dichiarazione doganale di merci che fanno parte di contingenti doganali deve essere effettuata per via elettronica. D’intesa con l’Ufficio federale dell’agricoltura, l’Ufficio federale della dogana e della sicurezza dei confini[^7] può concedere deroghe alla dichiarazione doganale elettronica, ad esempio in caso di piccoli invii e importazioni occasionali.
 
-<sup>3</sup> Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di dazio preferenziali riportate nell’allegato 2 sono attribuite in funzione dell’ordine di accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 2011[^7] sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.[^8]
+<sup>3</sup> Per le importazioni di merci appartenenti ai contingenti doganali, le aliquote di dazio preferenziali riportate nell’allegato 2 sono attribuite in funzione dell’ordine di accettazione delle dichiarazioni doganali d’importazione fino ad esaurimento del rispettivo contingente. Sono fatte salve le disposizioni speciali previste dall’ordinanza del 26 ottobre 2011[^8] sulle importazioni agricole (OIAgr) e dalle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.[^9]
 
 <sup>4</sup> Se sono applicabili disposizioni speciali ai sensi del capoverso 3, le quote di contingenti doganali sono attribuite solo se una quota di contingente doganale è stata previamente attribuita in virtù dell’OIAgr e delle rispettive regolamentazioni di mercato della legislazione in materia di agricoltura.
 
 <sup>5</sup> All’esaurimento di un contingente doganale ai sensi dell’OIAgr, l’Ufficio federale dell’agricoltura può autorizzare l’importazione di una merce all’aliquota preferenziale di cui all’allegato 2 fino ad esaurimento del contingente corrispondente.
 
-<sup>6</sup> L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, il saldo dei contingenti doganali.
+<sup>6</sup> L’Ufficio federale della dogana e della sicurezza dei confini pubblica periodicamente, per via elettronica, il saldo dei contingenti doganali.
 
-###### Art. 3 e 4[^9]
+###### Art. 3 e 4[^10]
 
 ###### Art. 5 Disposizioni in materia d’origine
 
@@ -58,19 +58,19 @@ L’«aliquota preferenziale UE» di cui all’allegato 2 è applicabile alle me
 
 ###### Art. 6 Preferenza doganale in base all’utilizzo della merce
 
-Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 2006[^10] sulle dogane.
+Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della merce, si applicano le disposizioni degli articoli 50–54 dell’ordinanza del 1° novembre 2006[^11] sulle dogane.
 
 ###### Art. 7 Diritto previgente: abrogazione
 
-L’ordinanza del 8 marzo 2002[^11] sulle aliquote di dazio per le merci nel traffico con l’AELS e la CE è abrogata.
+L’ordinanza del 8 marzo 2002[^12] sulle aliquote di dazio per le merci nel traffico con l’AELS e la CE è abrogata.
 
 ###### Art. 8 Modifica del diritto vigente
 
-…[^12]
+…[^13]
 
 ###### Art. 9 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° agosto 2008.
+# La presente ordinanza entra in vigore il 1° agosto 2008.
 
 Allegato 1
 
@@ -80,11 +80,11 @@ Allegato 1
 
 - 1.
   Accordi e scambi di lettere con l’Unione europea (UE):
-  - a. Accordo del 22 luglio 1972[^13] tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
-  - b. Scambio di lettere del 14 luglio 1986[^14] tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti e alle concessioni reciproche su taluni prodotti agricoli (con allegato);
-  - c. Scambio di lettere del 30 giugno 1996[^15] tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la Comunità europea nel quadro dell’OMC;
-  - d. Accordo del 21 giugno 1999[^16] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e Atto finale).
-- 2. Convenzione del 4 gennaio 1960[^17] istitutiva dell’Associazione europea di libero scambio (con allegati, atto finale e dichiarazioni) incluso l’emendamento del 21 giugno 2001.
+  - a. Accordo del 22 luglio 1972[^14] tra la Confederazione Svizzera e la Comunità Economica Europea (con allegati e scambio di lettere);
+  - b. Scambio di lettere del 14 luglio 1986[^15] tra la Svizzera e la Commissione delle CE relativo agli adeguamenti degli accordi agricoli esistenti e alle concessioni reciproche su taluni prodotti agricoli (con allegato);
+  - c. Scambio di lettere del 30 giugno 1996[^16] tra la Svizzera e la Commissione delle Comunità europee relativo ai negoziati tra la Svizzera e la Comunità europea nel quadro dell’OMC;
+  - d. Accordo del 21 giugno 1999[^17] tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e Atto finale).
+- 2. Convenzione del 4 gennaio 1960[^18] istitutiva dell’Associazione europea di libero scambio (con allegati, atto finale e dichiarazioni) incluso l’emendamento del 21 giugno 2001.
 
 Allegato 2
 
@@ -215,9 +215,9 @@ Allegato 2
 |  |  |  | esente |  |  |
 | 9911 |  |  | 50.— |  |  |
 | [tab]0301. 1100/ |  |  |  |  |  |
-| 0308.9000 |  |  | esente |  |  |
-| [tab]0403. 1010 | em |  | em |  |  |
-| 1020 | em |  | em |  |  |
+| 0309. 9000 |  |  | esente |  |  |
+| [tab]0403. 2091 | em |  | em |  |  |
+| 2099 | em |  | em |  |  |
 | 9031 | em |  | em |  |  |
 | 9041 | em |  | em |  |  |
 | 9049 | em |  | em |  |  |
@@ -244,7 +244,7 @@ Allegato 2
 | [tab]0409. 0000 | 8.— |  |  | [tab] | [tab]miele d’acacia; contingente doganale n. 130 |
 |  | 26.— |  |  |  | diverso dal miele d’acacia; contingente doganale n. 131 |
 |  |  |  | esente |  |  |
-| [tab]0410. 0000 |  |  | esente |  |  |
+| [tab]0410. 1000/9000 |  |  | esente |  |  |
 | [tab]0501. 0000/ |  |  |  |  |  |
 | 0502.9000 | esente |  | esente |  |  |
 | [tab]0504. 0010 |  |  | esente |  |  |
@@ -312,13 +312,13 @@ Allegato 2
 | 9090 |  |  | esente |  |  |
 | [tab]0704. 1010/1011 |  |  | esente |  |  |
 | 1020/1021 |  |  | esente |  |  |
+| 1030/1031 |  |  | esente |  |  |
 | 1090/1091 |  |  | esente |  |  |
 | 2010/2011 |  |  | esente |  |  |
 | 9011/9018 |  |  | esente |  |  |
 | 9020/9021 |  |  | esente |  |  |
 | 9030/9031 |  |  | esente |  |  |
 | 9040/9041 |  |  | esente |  |  |
-| 050/9051 |  |  | esente |  |  |
 | 9060/9061 |  |  | esente |  |  |
 | 9063/9064 |  |  | esente |  |  |
 | 9070/9071 |  |  | esente |  |  |
@@ -382,11 +382,12 @@ Allegato 2
 | 6090/7011 |  |  | esente |  |  |
 | 7090 |  |  | esente |  |  |
 | 9110/9120 |  |  | esente |  |  |
-| 9200/9300 |  |  | esente |  |  |
-| 9940/9941 |  |  | esente |  |  |
-| 9950 | esente |  |  |  | contingente doganale n. 110 |
+| 9200 |  |  | esente |  |  |
+| 9310 | esente |  |  |  | contingente doganale n. 110 |
 |  |  |  | esente |  |  |
-| 9951 |  |  | esente |  |  |
+| 9320 |  |  | esente |  |  |
+| 9390 |  |  | esente |  |  |
+| 9940/9941 |  |  | esente |  |  |
 | 9980 |  |  | esente |  |  |
 | 9999 |  |  | esente |  |  |
 | [tab]0710. 4000 | esente |  | esente |  |  |
@@ -440,9 +441,10 @@ Allegato 2
 | 3190 |  |  | esente |  |  |
 | 3290 | esente |  |  |  | contingente doganale n. 153 |
 |  |  |  | esente |  |  |
-| 4100/9030 |  |  | esente |  |  |
-| 9090 | esente |  |  |  | pinoli |
+| 4100/8000 |  |  | esente |  |  |
+| 9100/9200 | esente |  |  |  |  |
 |  |  |  | esente |  |  |
+| 9900 |  |  | esente |  |  |
 | [tab]0804. 1000/5000 |  |  | esente |  |  |
 | [tab]0805. 1000/2900 | esente |  | esente |  |  |
 | 4000/9000 |  |  | esente |  |  |
@@ -613,8 +615,12 @@ Allegato 2
 | 0099 | esente |  | esente |  |  |
 | [tab]1506. 0091/0099 |  |  | esente |  | [tab]per usi tecnici |
 | [tab]1507. 1090 |  |  |  | 67.— |  |
-| 1509. 1091 | 49.70 |  |  |  |  |
-| 1099 | 70.35 |  |  |  |  |
+| 1509. 2091 | 49.70 |  |  |  |  |
+| 2099 | 70.35 |  |  |  |  |
+| 3091 | 49.70 |  |  |  |  |
+| 3099 | 70.35 |  |  |  |  |
+| 4091 | 49.70 |  |  |  |  |
+| 4099 | 70.35 |  |  |  |  |
 | 9091 | 49.70 |  |  |  |  |
 | 9099 | 70.35 |  |  |  |  |
 | [tab]1515. 9021 |  |  |  | 12. — |  |
@@ -626,6 +632,7 @@ Allegato 2
 | 2093 |  |  | esente |  | per usi tecnici |
 | 2097 | esente |  | esente |  |  |
 | 2098 |  |  | esente |  | per usi tecnici |
+| 3093/3099 |  |  | esente |  | per usi tecnici |
 | [tab]1517. 1062 | [tab]em | [tab] | [tab]em |  |  |
 | 1067 | em |  | em |  |  |
 | 1072 | em |  | em |  |  |
@@ -650,7 +657,7 @@ Allegato 2
 | 0021 | esente |  |  |  | contingente doganale n. 301 |
 |  |  |  | esente |  |  |
 | 0031 |  |  | 60.— |  |  |
-| 0049 |  |  | 110.— |  |  |
+| 0048 |  |  | 110.— |  |  |
 | [tab]1602. 1010 |  |  |  | 42.50 |  |
 | 2010 |  |  | esente |  |  |
 | 3110 |  |  |  | 25.— |  |
@@ -876,6 +883,9 @@ Allegato 2
 | 3010 |  |  | esente |  |  |
 | 2402. 1000/9000 |  |  | esente |  |  |
 | 2403. 9100/9940 |  |  | esente |  |  |
+| 2404. 1290 | esente |  | esente |  |  |
+| 1990 | esente |  | esente |  |  |
+| 9190/9900 | esente |  | esente |  |  |
 | 2501. 0010/ |  |  |  |  |  |
 | 2905.4200 | esente |  | esente |  |  |
 | 2905.4300 | em |  | em |  |  |
@@ -895,7 +905,7 @@ Allegato 2
 | 3808.9900 | esente |  | esente |  |  |
 | 3809. 1010 |  | 4.50 |  |  |  |
 | 3809. 1090/ |  |  |  |  |  |
-| 3822.0000 | esente |  | esente |  |  |
+| 3822. 9000 | esente |  | esente |  |  |
 | 3823. 1190 |  |  | esente |  |  |
 | 1290 |  |  | esente |  |  |
 | 1300 | esente |  | esente |  |  |
@@ -905,7 +915,7 @@ Allegato 2
 | 5301. 1000/ |  |  |  |  |  |
 | 5302.9000 |  |  | esente |  |  |
 | 5303. 1000/ |  |  |  |  |  |
-| 9706.0000 | esente |  | esente |  |  |
+| 9706.9000 | esente |  | esente |  |  |
 
 Allegato 3
 
@@ -913,7 +923,7 @@ Allegato 3
 
 # Contingenti doganali
 
-| N. del <br>contingente doganale | Voce di tariffa[^18] | Designazione della merce | Volume del<br>contingente doganale |
+| N. del <br>contingente doganale | Voce di tariffa[^19] | Designazione della merce | Volume del<br>contingente doganale |
 |---|---|---|---|
 | 32 | 2309.1021/1029 | Alimenti per cani o gatti condizionati per la vendita al minuto, in recipienti ermeticamente chiusi | 6 000 t lorde |
 | 101 | ex 0210.1191 | Prosciutti e loro pezzi, non disossati, di animali della specie suina, escluso il cinghiale, salati o in salamoia, secchi o affumicati | 1 000 t nette |
@@ -940,9 +950,7 @@ Allegato 3
 |  |  | Fiori e boccioli di fiori (esclusi garofani e rose), recisi, per mazzi o per ornamento dal 1° maggio al 25 ottobre: |  |
 |  | 0603.1911 | – legnosi |  |
 |  | 0603.1310 | – diversi dai legnosi |  |
-
 | N. del <br>contingente doganale | Voce di tariffa | Designazione della merce | Volume del<br>contingente doganale |
-|---|---|---|---|
 |  | 0603.1410 |  |  |
 |  | 0603.1510 |  |  |
 |  | 0603.1918 |  |  |
@@ -954,7 +962,7 @@ Allegato 3
 | 107 | 0705.1111 | Lattuga iceberg, senza corona: dal 1° gennaio a fine febbraio | 2 000 t nette |
 | 108 | 0705.2110 | Witloof, fresca o refrigerata: <br>dal 21 maggio al 30 settembre | 2 000 t nette |
 | 109 | 0709.3010 | Melanzane, fresche o refrigerate: <br>dal 16 ottobre al 31 maggio | 1 000 t nette |
-| 110 | 0709.9950 | Zucchine (incluse le zucchine con fiore), fresche o refrigerate: dal 31 ottobre al 19 aprile | 2 000 t nette |
+| 110 | 0709.9310 | Zucchine (incluse le zucchine con fiore), fresche o refrigerate: dal 31 ottobre al 19 aprile | 2 000 t nette |
 | 111 |  | Albicocche, fresche: | 2100 t nette |
 |  | 0809.1011 | – in imballaggio aperto:<br>dal 1° settembre al 30 giugno |  |
 |  | 0809.1091 | – in altro imballaggio:<br>dal 1° settembre al 30 giugno |  |
@@ -1025,15 +1033,16 @@ Allegato 4
 [^4]: Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 607).
 [^5]: RS 632.111.722
 [^6]: Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 607).
-[^7]: RS 916.01
-[^8]: Nuovo testo giusta il n. 5 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
-[^9]: Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 607).
-[^10]: RS 631.01
-[^11]: [RU 2002 1158,2004 45994971,2005 569,2006 867 all. n. 329012995 all. 4 n. II 84659,2007 1469 all. 4 n. 2222733417]
-[^12]: Le mod. possono essere consultate alla RU 2008 3519
-[^13]: RS 0.632.401
-[^14]: RS 0.632.401.813
-[^15]: FF 1997 II 592
-[^16]: RS 0.916.026.81
-[^17]: RS 0.632.31
-[^18]: RS 632.10 all.
+[^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022. Di detta modifica è tenuto conto in tutto il presente testo.
+[^8]: RS 916.01
+[^9]: Nuovo testo giusta l’all. 7 n. 5 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^10]: Abrogati dal n. I dell’O del 7 mar. 2014, con effetto dal 1° apr. 2014 (RU 2014 607).
+[^11]: RS 631.01
+[^12]: [RU 2002 1158,2004 45994971,2005 569,2006 867 all. n. 329012995 all. 4 n. II 84659,2007 1469 all. 4 n. 2222733417]
+[^13]: Le mod. possono essere consultate alla RU 2008 3519
+[^14]: RS 0.632.401
+[^15]: RS 0.632.401.813
+[^16]: FF 1997 II 592
+[^17]: RS 0.916.026.81
+[^18]: RS 0.632.31
+[^19]: RS 632.10 all.

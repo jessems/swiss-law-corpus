@@ -4,18 +4,18 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1)"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20180701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-455-20180701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-455-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
 632.421.0
 
-Ordonnance<br>sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l’UE et de l’AELE
+Ordonnance<br>sur les droits de douane applicables aux marchandises dans le trafic avec les États membres de l’UE et de l’AELE
 
 (Ordonnance sur le libre-échange 1)
 
-du 18 juin 2008 (Etat le 1<sup>er</sup> juillet 2018)
+du 18 juin 2008 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -33,21 +33,21 @@ arrête:
 
 <sup>1</sup> Les marchandises dont le volume d’importation à des conditions préférentielles est limité (contingents tarifaires) sont répertoriées avec les quantités correspondantes à l’annexe 3.
 
-<sup>2</sup> La déclaration en douane des marchandises relevant d’un contingent tarifaire doit se faire de manière électronique. En accord avec l’Office fédéral de l’agriculture, l’Administration fédérale des douanes peut admettre des exceptions à la déclaration en douane électronique, par exemple pour les petits envois et les importations occasionnelles.
+<sup>2</sup> La déclaration en douane des marchandises relevant d’un contingent tarifaire doit se faire de manière électronique. En accord avec l’Office fédéral de l’agriculture, l’Office fédéral de la douane et de la sécurité des frontières[^7] peut admettre des exceptions à la déclaration en douane électronique, par exemple pour les petits envois et les importations occasionnelles.
 
-<sup>3</sup> Pour les marchandises relevant des contingents tarifaires, les taux préférentiels mentionnés à l’annexe 2 sont accordés dans l’ordre d’acceptation des déclarations en douane à l’importation, jusqu’à épuisement du contingent correspondant. Sont réservées les dispositions particulières prévues par l’ordonnance du 26 octobre 2011 sur les importations agricoles (OIAgr)[^7] et celles des organisations de marché au sens de la législation agricole.[^8]
+<sup>3</sup> Pour les marchandises relevant des contingents tarifaires, les taux préférentiels mentionnés à l’annexe 2 sont accordés dans l’ordre d’acceptation des déclarations en douane à l’importation, jusqu’à épuisement du contingent correspondant. Sont réservées les dispositions particulières prévues par l’ordonnance du 26 octobre 2011 sur les importations agricoles (OIAgr)[^8] et celles des organisations de marché au sens de la législation agricole.[^9]
 
 <sup>4</sup> En cas d’application de dispositions particulières selon l’al. 3, les parts de contingent tarifaire ne sont attribuées que si une part de contingent a été attribuée au préalable en vertu de l’OIAgr et des organisations de marché au sens de la législation agricole.
 
 <sup>5</sup> Lorsqu’un contingent tarifaire prévu par l’OIAgr est épuisé, l’Office fédéral de l’agriculture peut autoriser l’importation au taux préférentiel d’une marchandise relevant de l’annexe 2 jusqu’à épuisement du contingent correspondant.
 
-<sup>6</sup> L’Administration fédérale des douanes publie périodiquement par voie électronique le solde des contingents tarifaires.
+<sup>6</sup> L’Office fédéral de la douane et de la sécurité des frontières publie périodiquement par voie électronique le solde des contingents tarifaires.
 
-###### Art. 3 et 4[^9]
+###### Art. 3 et 4[^10]
 
 ###### Art. 5 Dispositions relatives à l’origine
 
-<sup>1</sup> A l’exception des dispositions selon l’al. 2, les taux des droits de douane figurant à l’annexe 2 de la présente ordonnance ne s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées dans les conventions, les accords et les arrangements mentionnés à l’annexe 1.
+<sup>1</sup> À l’exception des dispositions selon l’al. 2, les taux des droits de douane figurant à l’annexe 2 de la présente ordonnance ne s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées dans les conventions, les accords et les arrangements mentionnés à l’annexe 1.
 
 <sup>2</sup>
 
@@ -58,15 +58,15 @@ Les marchandises des numéros de tarif 2309.1021 et 2309.1029 ne peuvent être i
 
 ###### Art. 6 Préférences tarifaires selon l’emploi
 
-Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^10] sont applicables.
+Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^11] sont applicables.
 
 ###### Art. 7 Abrogation du droit en vigueur
 
-L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l’AELE et la CE[^11] est abrogée.
+L’ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l’AELE et la CE[^12] est abrogée.
 
 ###### Art. 8 Modification du droit en vigueur
 
-…[^12]
+…[^13]
 
 ###### Art. 9 Entrée en vigueur
 
@@ -80,11 +80,11 @@ Annexe 1
 
 - 1.
   Accords et arrangements sous forme d’un échange de lettres avec l’Union européenne (UE):
-  - a. Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)[^13],
-  - b. Echange de lettres du 14 juillet 1986 entre la Suisse et la Commission des CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles (avec annexe)[^14],
-  - c. Echange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC[^15],
-  - d. Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)[^16].
-- 2. Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)[^17] y compris les amendements du 21 juin 2001.
+  - a. Accord du 22 juillet 1972 entre la Confédération suisse et la Communauté économique européenne (avec annexes et échanges de lettres)[^14],
+  - b. Échange de lettres du 14 juillet 1986 entre la Suisse et la Commission des CE concernant les adaptations des accords agricoles existants et les concessions réciproques sur certains produits agricoles (avec annexe)[^15],
+  - c. Échange de lettres du 30 juin 1996 entre la Suisse et la Commission européenne au sujet de consultations menées entre la Suisse et la Communauté européenne dans le cadre de l’OMC[^16],
+  - d. Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)[^17].
+- 2. Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (avec annexes, acte final et déclaration)[^18] y compris les amendements du 21 juin 2001.
 
 Annexe 2
 
@@ -215,9 +215,9 @@ Annexe 2
 | 2010 | exempt |  |  |  | viande séchée; contingent tarifaire n<sup>o</sup> 102 |
 |  |  |  | exempt |  |  |
 | 9911 |  |  | 50.— |  |  |
-| 0301. 1100/ 0308. 9000 |  |  | exempt |  |  |
-| 0403. 1010 | em |  | em |  |  |
-| 1020 | em |  | em |  |  |
+| 0301. 1100/ 0309. 9000 |  |  | exempt |  |  |
+| 0403. 2091 | em |  | em |  |  |
+| 2099 | em |  | em |  |  |
 | 9031 | em |  | em |  |  |
 | 9041 | em |  | em |  |  |
 | 9049 | em |  | em |  |  |
@@ -244,7 +244,7 @@ Annexe 2
 | 0409. 0000 | 8.— |  |  |  | miel naturel d’acacia; contingent tarifaire n<sup>o</sup> 130 |
 |  | 26.— |  |  |  | autres que miel naturel d’acacia; contingent tarifaire n<sup>o</sup> 131 |
 |  |  |  | exempt |  |  |
-| 0410. 0000 |  |  | exempt |  |  |
+| 0410. 1000/ 9000 |  |  | exempt |  |  |
 | 0501. 0000/ 0502. 9000 | exempt |  | exempt |  |  |
 | 0504. 0010 |  |  | exempt |  |  |
 | 0039/0090 |  |  | exempt |  |  |
@@ -309,13 +309,13 @@ Annexe 2
 | 9090 |  |  | exempt |  |  |
 | 0704. 1010/1011 |  |  | exempt |  |  |
 | 1020/1021 |  |  | exempt |  |  |
+| 1030/1031 |  |  | exempt |  |  |
 | 1090/1091 |  |  | exempt |  |  |
 | 2010/2011 |  |  | exempt |  |  |
 | 9011/9018 |  |  | exempt |  |  |
 | 9020/9021 |  |  | exempt |  |  |
 | 9030/9031 |  |  | exempt |  |  |
 | 9040/9041 |  |  | exempt |  |  |
-| 9050/9051 |  |  | exempt |  |  |
 | 9060/9061 |  |  | exempt |  |  |
 | 9063/9064 |  |  | exempt |  |  |
 | 9070/9071 |  |  | exempt |  |  |
@@ -379,11 +379,12 @@ Annexe 2
 | 6090/7011 |  |  | exempt |  |  |
 | 7090 |  |  | exempt |  |  |
 | 9110/9120 |  |  | exempt |  |  |
-| 9200/9300 |  |  | exempt |  |  |
-| 9940/9941 |  |  | exempt |  |  |
-| 9950 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 110 |
+| 9200 |  |  | exempt |  |  |
+| 9310 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 110 |
 |  |  |  | exempt |  |  |
-| 9951 |  |  | exempt |  |  |
+| 9320 |  |  | exempt |  |  |
+| 9390 |  |  | exempt |  |  |
+| 9940/9941 |  |  | exempt |  |  |
 | 9980 |  |  | exempt |  |  |
 | 9999 |  |  | exempt |  |  |
 | 0710. 4000 | exempt |  | exempt |  |  |
@@ -437,9 +438,10 @@ Annexe 2
 | 3190 |  |  | exempt |  |  |
 | 3290 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 153 |
 |  |  |  | exempt |  |  |
-| 4100/9030 |  |  | exempt |  |  |
-| 9090 | exempt |  |  |  | pignons |
+| 4100/8000 |  |  | exempt |  |  |
+| 9100/9200 | exempt |  |  |  |  |
 |  |  |  | exempt |  |  |
+| 9900 |  |  | exempt |  |  |
 | 0804. 1000/5000 |  |  | exempt |  |  |
 | 0805. 1000/2900 | exempt |  | exempt |  |  |
 | 4000/9000 |  |  | exempt |  |  |
@@ -608,8 +610,12 @@ Annexe 2
 | 0099 | exempt |  | exempt |  |  |
 | 1506. 0091/0099 |  |  | exempt |  | pour usages techniques |
 | 1507. 1090 |  |  |  | 67.— |  |
-| 1509. 1091 | 49.70 |  |  |  |  |
-| 1099 | 70.35 |  |  |  |  |
+| 1509. 2091 | 49.70 |  |  |  |  |
+| 2099 | 70.35 |  |  |  |  |
+| 3091 | 49.70 |  |  |  |  |
+| 3099 | 70.35 |  |  |  |  |
+| 4091 | 49.70 |  |  |  |  |
+| 4099 | 70.35 |  |  |  |  |
 | 9091 | 49.70 |  |  |  |  |
 | 9099 | 70.35 |  |  |  |  |
 | 1515. 9021 |  |  |  | 12. — |  |
@@ -621,6 +627,7 @@ Annexe 2
 | 2093 |  |  | exempt |  | pour usages techniques |
 | 2097 | exempt |  | exempt |  |  |
 | 2098 |  |  | exempt |  | pour usages techniques |
+| 3093/3099 |  |  | exempt |  | pour usages techniques |
 | 1517. 1062 | em |  | em |  |  |
 | 1067 | em |  | em |  |  |
 | 1072 | em |  | em |  |  |
@@ -644,7 +651,7 @@ Annexe 2
 | 0021 | exempt |  |  |  | contingent tarifaire n<sup>o</sup> 301 |
 |  |  |  | exempt |  |  |
 | 0031 |  |  | 60.— |  |  |
-| 0049 |  |  | 110.— |  |  |
+| 0048 |  |  | 110.— |  |  |
 | 1602. 1010 |  |  |  | 42.50 |  |
 | 2010 |  |  | exempt |  |  |
 | 3110 |  |  |  | 25.— |  |
@@ -868,6 +875,9 @@ Annexe 2
 | 3010 |  |  | exempt |  |  |
 | 2402. 1000/9000 |  |  | exempt |  |  |
 | 2403. 9100/9940 |  |  | exempt |  |  |
+| 2404. 1290 | exempt |  | exempt |  |  |
+| 1990 | exempt |  | exempt |  |  |
+| 9190/9900 | exempt |  | exempt |  |  |
 | 2501. 0010/ 2905.4200 | exempt |  | exempt |  |  |
 | 2905. 4300 | em |  | em |  |  |
 | 4400/ 3407.0000 | exempt |  | exempt |  |  |
@@ -882,14 +892,14 @@ Annexe 2
 | 3505. 2090 |  |  | exempt |  |  |
 | 3506. 1000/ 3808. 9900 | exempt |  | exempt |  |  |
 | 3809. 1010 |  | 4.50 |  |  |  |
-| 3809. 1090/ 3822. 0000 | exempt |  | exempt |  |  |
+| 3809. 1090/ 3822. 9000 | exempt |  | exempt |  |  |
 | 3823. 1190 |  |  | exempt |  |  |
 | 1290 |  |  | exempt |  |  |
 | 1300 | exempt |  | exempt |  |  |
 | 1990/7000 |  |  | exempt |  |  |
 | 3824. 1010/ 5212. 2500 | exempt |  | exempt |  |  |
 | 5301. 1000/ 5302. 9000 |  |  | exempt |  |  |
-| 5303. 1000/ 9706. 0000 | exempt |  | exempt |  |  |
+| 5303. 1000/ 9706. 9000 | exempt |  | exempt |  |  |
 
 Annexe 3
 
@@ -935,7 +945,7 @@ Annexe 3
 | 107 | 0705.1111 | Salade iceberg sans feuille externe: du 1<sup>er</sup> janvier à la fin février | 2 000 t net |
 | 108 | 0705.2110 | Chicorées Witloof, à l’état frais ou réfrigéré: du 21 mai au 30 septembre | 2 000 t net |
 | 109 | 0709.3010 | Aubergines, à l’état frais ou réfrigéré: du 16 octobre au 31 mai | 1 000 t net |
-| 110 | 0709.9950 | Courgettes (y compris les fleurs de courgettes), à l’état frais ou réfrigéré: du 31 octobre au 19 avril | 2 000 t net |
+| 110 | 0709.9310 | Courgettes (y compris les fleurs de courgettes), à l’état frais ou réfrigéré: du 31 octobre au 19 avril | 2 000 t net |
 | 111 |  | Abricots, frais: | 2100 t net |
 |  | 0809.1011 | – à découvert: du 1<sup>er</sup> septembre au 30 juin |  |
 |  | 0809.1091 | – autrement emballés: du 1<sup>er</sup> septembre au 30 juin |  |
@@ -1006,14 +1016,15 @@ Annexe 4
 [^4]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 607).
 [^5]: RS 632.111.722
 [^6]: Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 607).
-[^7]: RS 916.01
-[^8]: Nouvelle teneur selon le ch. 5 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-[^9]: Abrogés par le ch. I de l’O du 7 mars 2014, avec effet au 1er avr. 2014 (RO 2014 607).
-[^10]: RS 631.01
-[^11]: [RO 2002 1158,2004 45994971,2005 569,2006 867 annexe ch. 32901 2995 annexe 4 ch. II 84659,2007 1469 annexe 4 ch. 2222733417]
-[^12]: La mod. peut être consultée au RO 2008 3519.
-[^13]: RS 0.632.401
-[^14]: RS 0.632.401.813
-[^15]: FF 1997 II 657
-[^16]: RS 0.916.026.81
-[^17]: RS 0.632.31
+[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022. Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: RS 916.01
+[^9]: Nouvelle teneur selon l’annexe 7 ch. 5 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^10]: Abrogés par le ch. I de l’O du 7 mars 2014, avec effet au 1er avr. 2014 (RO 2014 607).
+[^11]: RS 631.01
+[^12]: [RO 2002 1158,2004 45994971,2005 569,2006 867 annexe ch. 32901 2995 annexe 4 ch. II 84659,2007 1469 annexe 4 ch. 2222733417]
+[^13]: La mod. peut être consultée au RO 2008 3519.
+[^14]: RS 0.632.401
+[^15]: RS 0.632.401.813
+[^16]: FF 1997 II 657
+[^17]: RS 0.916.026.81
+[^18]: RS 0.632.31
