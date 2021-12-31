@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/876"
 title: "Ordinanza del 7 dicembre 2012 sulle competenze in materia di metrologia (OCMetr)"
 short: "OCMetr"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/876/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2012-876-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/876/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-876-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle competenze in materia di metrologia
 
 (OCMetr)
 
-del 7 dicembre 2012 (Stato 1° gennaio 2013)
+del 7 dicembre 2012 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -123,7 +123,7 @@ Ogni autorità cantonale di vigilanza presenta al METAS una relazione annuale su
 
 <sup>2</sup> Il METAS svolge le funzioni di cui all’articolo 34 capoversi 2–5 OIQ[^9].
 
-###### Art. 12 Immissione sul mercato di strumenti di misurazione <br>e mantenimento della loro stabilità di misurazione
+###### Art. 12 Immissione sul mercato di strumenti di misurazione e mantenimento della loro stabilità di misurazione
 
 <sup>1</sup>
 
@@ -181,17 +181,17 @@ In particolare il METAS esercita la vigilanza secondo le modalità seguenti:
 
 ###### Art. 17 Assistenza amministrativa
 
-Il METAS può esigere che l’Amministrazione delle dogane gli comunichi, per un periodo determinato, l’importazione di determinati strumenti di misurazione.
+Il METAS può esigere che l’Ufficio federale della dogana e della sicurezza dei confini[^12] gli comunichi, per un periodo determinato, l’importazione di determinati strumenti di misurazione.
 
 ###### Art. 18 Assistenza amministrativa internazionale
 
-Con riferimento alla legge sulla metrologia, il METAS è competente per l’assistenza amministrativa internazionale nell’ambito dell’articolo 22 della legge federale del 6 ottobre 1995[^12] sugli ostacoli tecnici al commercio.
+Con riferimento alla legge sulla metrologia, il METAS è competente per l’assistenza amministrativa internazionale nell’ambito dell’articolo 22 della legge federale del 6 ottobre 1995[^13] sugli ostacoli tecnici al commercio.
 
 # Sezione 4: Laboratori di verificazione
 
 ###### Art. 19 Autorizzazione
 
-<sup>1</sup> Il METAS ha la facoltà di autorizzare laboratori di verificazione a eseguire la verificazione iniziale, le procedure per il mantenimento della stabilità di misurazione, gli esami in caso di contestazione di misurazioni (art. 17, 24 e 29 OStrM[^13]) e i controlli successivi (art. 12 LMetr) per determinati strumenti che rientrano nella sua competenza.
+<sup>1</sup> Il METAS ha la facoltà di autorizzare laboratori di verificazione a eseguire la verificazione iniziale, le procedure per il mantenimento della stabilità di misurazione, gli esami in caso di contestazione di misurazioni (art. 17, 24 e 29 OStrM[^14]) e i controlli successivi (art. 12 LMetr) per determinati strumenti che rientrano nella sua competenza.
 
 <sup>2</sup>
 
@@ -241,7 +241,7 @@ L’autorizzazione stabilisce in particolare:
 - i. i requisiti della verbalizzazione dei dati nell’ambito delle verificazioni;
 - j. i requisiti della stesura dei certificati di verificazione;
 - k. la riscossione degli emolumenti di verificazione e la devoluzione di parte degli emolumenti al METAS;
-- l. l’identificazione ai sensi dell’allegato 6 numero 2.3 OStrM[^14];
+- l. l’identificazione ai sensi dell’allegato 6 numero 2.3 OStrM[^15];
 - m. i requisiti dell’emanazione di decisioni.
 
 <sup>3</sup> L’autorizzazione ha una durata massima di cinque anni.
@@ -270,7 +270,7 @@ L’autorizzazione stabilisce in particolare:
 
 <sup>2</sup> Deve impegnarsi per iscritto a dirigere il laboratorio in conformità con le prescrizioni e a non impiegare i campioni e gli strumenti d’esame in modo abusivo.
 
-###### Art. 25 Requisiti professionali del capo e del personale <br>del laboratorio di verificazione
+###### Art. 25 Requisiti professionali del capo e del personale del laboratorio di verificazione
 
 <sup>1</sup> Il capo e il personale del laboratorio di verificazione devono avere conoscenze professionali sufficienti in base alla loro attività e conoscere le basi legali e le norme tecniche.
 
@@ -284,7 +284,7 @@ Il titolare, il capo e il personale del laboratorio di verificazione sono tenuti
 
 ###### Art. 27 Procedura e rimedi giuridici
 
-<sup>1</sup> La procedura per l’emanazione di decisioni da parte dei laboratori di verificazione è disciplinata dalla legge del 20 dicembre 1968[^15] sulla procedura amministrativa.
+<sup>1</sup> La procedura per l’emanazione di decisioni da parte dei laboratori di verificazione è disciplinata dalla legge del 20 dicembre 1968[^16] sulla procedura amministrativa.
 
 <sup>2</sup> La procedura di ricorso contro le decisioni è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -296,7 +296,7 @@ Il capo di ogni laboratorio di verificazione deve presentare al METAS una relazi
 
 ###### Art. 29
 
-Il METAS sostiene i costi relativi all’assistenza ordinaria agli uffici di verificazione, nella misura in cui non sono addebitati ai clienti degli uffici di verificazione nell’ambito degli emolumenti ai sensi dell’OEm-V[^16].
+Il METAS sostiene i costi relativi all’assistenza ordinaria agli uffici di verificazione, nella misura in cui non sono addebitati ai clienti degli uffici di verificazione nell’ambito degli emolumenti ai sensi dell’OEm-V[^17].
 
 # Sezione 6: Disposizioni finali
 
@@ -304,8 +304,8 @@ Il METAS sostiene i costi relativi all’assistenza ordinaria agli uffici di ver
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 15 febbraio 2006[^17] che definisce i compiti e le competenze dei Cantoni in materia di metrologia;
-- 2. ordinanza del 15 febbraio 2006[^18] sui laboratori di verificazione.
+- 1. ordinanza del 15 febbraio 2006[^18] che definisce i compiti e le competenze dei Cantoni in materia di metrologia;
+- 2. ordinanza del 15 febbraio 2006[^19] sui laboratori di verificazione.
 
 ###### Art. 31 Disposizioni transitorie
 
@@ -318,7 +318,7 @@ Le autorizzazioni all’esercizio di un laboratorio di verificazione rilasciate 
 
 <sup>2</sup> Il prolungamento delle autorizzazioni oltre la data di scadenza di cui al capoverso 1 è retto dall’articolo 22 capoverso 4.
 
-<sup>3</sup> L’autorizzazione non è prolungabile ai sensi del capoverso 1 lettera b per quei laboratori di verificazione che sono stati autorizzati dall’Ufficio federale di metrologia con scadenza precedente o uguale al 31 dicembre 2012 nell’ambito dell’articolo 14 capoverso 1 dell’ordinanza del 15 febbraio 2006[^19] sui laboratori di verificazione.
+<sup>3</sup> L’autorizzazione non è prolungabile ai sensi del capoverso 1 lettera b per quei laboratori di verificazione che sono stati autorizzati dall’Ufficio federale di metrologia con scadenza precedente o uguale al 31 dicembre 2012 nell’ambito dell’articolo 14 capoverso 1 dell’ordinanza del 15 febbraio 2006[^20] sui laboratori di verificazione.
 
 ###### Art. 32 Entrata in vigore
 
@@ -335,11 +335,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2013.
 [^9]: RS 941.204
 [^10]: RS 941.210
 [^11]: RS 941.210
-[^12]: RS 946.51
-[^13]: RS 941.210
+[^12]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^13]: RS 946.51
 [^14]: RS 941.210
-[^15]: RS 172.021
-[^16]: RS 941.298.1
-[^17]: [RU 2006 1637]
-[^18]: [RU 2006 1643 4705 n. II 107]
-[^19]: [RU 2006 1643 4705 n. II 107]
+[^15]: RS 941.210
+[^16]: RS 172.021
+[^17]: RS 941.298.1
+[^18]: [RU 2006 1637]
+[^19]: [RU 2006 1643, 4705 n. II 107]
+[^20]: [RU 2006 1643, 4705 n. II 107]
