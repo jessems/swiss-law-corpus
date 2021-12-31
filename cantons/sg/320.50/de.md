@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.50"
 title: "Statut der Psychiatrieverbunde"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/185316/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17052"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Statut
 der Psychiatrieverbunde
-vom 13. Januar 2012 (Stand 1. Juni 2016)
+vom 13. Januar 2012 (Stand 1. Januar 2022)
 
 Der Verwaltungsrat der Psychiatrieverbunde
 erlässt
@@ -35,9 +35,9 @@ zwei selbständige öffentlich-rechtliche Anstalten:
 a) Die St.Gallischen Kantonalen Psychiatrischen Dienste – Sektor Nord mit Sitz
 in Wil mit den Betriebsstätten Klinik Wil, Psychiatrisches Zentrum St.Gallen,
 Psychiatrisches Zentrum Rorschach, Psychiatrisches Zentrum Wattwil, Pflegeheim Eggfeld;
-b) Die St.Gallischen Psychiatrie-Dienste Süd mit Sitz in Pfäfers mit den
+b)* Die St.Gallischen Psychiatrie-Dienste Süd mit Sitz in Pfäfers mit den
 Betriebsstätten Klinik St.Pirminsberg in Pfäfers, Psychiatrie-Zentrum Rheintal
-in Heerbrugg, Psychiatrie-Zentrum Werdenberg-Sarganserland in Trübbach,
+in Heerbrugg, Psychiatrie-Zentrum Werdenberg-Sarganserland in Sargans,
 Psychiatrie-Zentrum Linthgebiet in Uznach und Rapperswil-Jona.
 1
 
@@ -679,6 +679,7 @@ Beschluss der Regierung vom 31. Januar 2012 (RRB 2012/69).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1, b)
 Art. 2b
 Gliederungstitel 2. 1.
 Art. 3, Abs. 2, abis)
@@ -715,10 +716,10 @@ Art. 21, Abs. 1, a)
 Gliederungstitel 2.3.2.
 Art. 24, Abs. 2
 Art. 24, Abs. 3
-Art. 24, Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 geändert
 eingefügt
@@ -755,10 +756,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 nGS-Fundstelle
 47–46
+2020-035
 2016-079
 2016-079
 2016-079
@@ -778,6 +779,7 @@ nGS-Fundstelle
 
 Erlassdatum
 13.01.2012
+08.05.2020
 20.05.2016
 20.05.2016
 20.05.2016
@@ -797,6 +799,7 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2012
+01.01.2022
 01.06.2016
 01.06.2016
 01.06.2016
@@ -855,7 +858,6 @@ Vollzugsbeginn
 2016-079
 2016-079
 2016-079
-2016-079
 
 20.05.2016
 20.05.2016
@@ -868,9 +870,7 @@ Vollzugsbeginn
 20.05.2016
 20.05.2016
 20.05.2016
-20.05.2016
 
-01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -887,6 +887,7 @@ Vollzugsbeginn
 
 320.50
 Bestimmung
+Art. 24, Abs. 4
 Art. 25, Abs. 2, c)
 Art. 25, Abs. 3
 Art. 25a
@@ -904,6 +905,7 @@ Art. 30a
 Art. 31
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 eingefügt
@@ -925,14 +927,17 @@ nGS-Fundstelle
 2016-079
 2016-079
 2016-079
+2016-079
 
 Erlassdatum
 20.05.2016
 20.05.2016
 20.05.2016
 20.05.2016
+20.05.2016
 
 Vollzugsbeginn
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1036,9 +1041,7 @@ Art. 9
 20.05.2016
 20.05.2016
 20.05.2016
-20.05.2016
 
-01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1048,7 +1051,6 @@ Art. 9, Abs. 1
 Art. 9a
 Art. 9b
 Art. 9c
-Art. 13, Abs. 2
 
 14
 
@@ -1074,11 +1076,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 nGS-Fundstelle
 47–46
-2016-079
 2016-079
 2016-079
 2016-079
@@ -1106,14 +1106,17 @@ Erlassdatum
 20.05.2016
 20.05.2016
 20.05.2016
+20.05.2016
 
 Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
 
 Bestimmung
+Art. 13, Abs. 2
 Gliederungstitel 2.3.1.
 Art. 13a
 Gliederungstitel 2.3.1bis.
@@ -1181,6 +1184,7 @@ Art. 26
 20.05.2016
 20.05.2016
 20.05.2016
+08.05.2020
 
 01.06.2016
 01.06.2016
@@ -1193,6 +1197,7 @@ Art. 26
 01.06.2016
 01.06.2016
 01.06.2016
+01.01.2022
 
 Art. 26, Abs. 1
 Art. 27
@@ -1205,8 +1210,10 @@ Art. 29, Abs. 2
 Art. 30
 Art. 30a
 Art. 31
+Art. 1, Abs. 1, b)
 
 Änderungstyp
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1238,6 +1245,7 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 
 nGS-Fundstelle
 2016-079
@@ -1271,5 +1279,7 @@ nGS-Fundstelle
 2016-079
 2016-079
 2016-079
+2016-079
+2020-035
 
 15
