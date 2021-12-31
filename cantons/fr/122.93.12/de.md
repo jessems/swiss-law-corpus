@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/6059/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend die Kommission für Grundstückerwerb
 
-vom 28.12.1984 (Fassung in Kraft getreten am 01.07.2019)
+vom 28.12.1984 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -40,7 +40,7 @@ beschliesst:
 - a) Vertreter der verschiedenen landwirtschaftlichen Betriebsformen;
 - b) Vertreter des Bau- und Raumplanungswesens;
 - c) mindestens ein Jurist;
-- d) Vertreter des Amts für Landwirtschaft und des Tiefbauamts.
+- d) Vertreter von Grangeneuve und des Tiefbauamts.
 
 <sup>2</sup> Die Vertreter der Verwaltung sind verpflichtet, an den Sitzungen teilzunehmen, an denen Probleme ihrer Dienststelle behandelt werden.
 
@@ -189,6 +189,7 @@ BL/AGS 1984 f 418 / d 427
 | 11.12.2017 | Art. 7 | geändert | 01.01.2018 | 2017_114 |
 | 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 04.06.2019 | Art. 15 Abs. 1, e) | geändert | 01.07.2019 | 2019_043 |
+| 14.12.2021 | Art. 2 Abs. 1, d) | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -206,6 +207,7 @@ BL/AGS 1984 f 418 / d 427
 | Art. 2 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 2 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 2 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 2 Abs. 1, d) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 4 | geändert | 16.11.2010 | 01.01.2012 | 2010_127 |
 | Art. 6 | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 7 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |

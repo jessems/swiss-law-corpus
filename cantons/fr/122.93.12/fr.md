@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/6059/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7030/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la Commission d'acquisition des immeubles
 
-du 28.12.1984 (version entrée en vigueur le 01.07.2019)
+du 28.12.1984 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -40,7 +40,7 @@ Arrête:
 - a) des représentants des différents régimes d'exploitation de l'agriculture;
 - b) des représentants des milieux de l'aménagement du territoire et de la construction;
 - c) un juriste au moins;
-- d) des représentants du Service de l'agriculture et du Service des ponts et chaussées.
+- d) des représentants de Grangeneuve et du Service des ponts et chaussées.
 
 <sup>2</sup> Les représentants de l'administration sont tenus de participer aux séances qui traitent de problèmes intéressant leur service.
 
@@ -189,6 +189,7 @@ BL/AGS 1984 f 418 / d 427
 | 11.12.2017 | Art. 7 | modifié | 01.01.2018 | 2017_114 |
 | 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 04.06.2019 | Art. 15 al. 1, e) | modifié | 01.07.2019 | 2019_043 |
+| 14.12.2021 | Art. 2 al. 1, d) | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -206,6 +207,7 @@ BL/AGS 1984 f 418 / d 427
 | Art. 2 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 2 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 2 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 2 al. 1, d) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 4 | modifié | 16.11.2010 | 01.01.2012 | 2010_127 |
 | Art. 6 | modifié | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 7 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
