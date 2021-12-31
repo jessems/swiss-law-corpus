@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/203"
 title: "Loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP)"
 short: "LDEP"
 lang: "fr"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20200415/fr/xml/fedlex-data-admin-ch-eli-cc-2017-203-20200415-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-203-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le dossier électronique du patient[^1]*
 
 (LDEP)
 
-du 19 juin 2015 (Etat le 15 avril 2020)
+du 19 juin 2015 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -64,7 +64,7 @@ On entend par:
 
 <sup>2</sup> Le numéro d’identification du patient est enregistré dans la banque de données d’identification de la centrale de compensation.
 
-<sup>3</sup> La centrale de compensation peut lier le numéro d’identification du patient au numéro d’assuré au sens de l’art. 50*c* LAVS à des fins d’assurance de la qualité.
+<sup>3</sup> La centrale de compensation peut lier le numéro d’identification du patient au numéro AVS[^5] au sens de l’art. 50*c* LAVS à des fins d’assurance de la qualité.
 
 <sup>4</sup> Elle peut percevoir des émoluments pour les frais liés à l’attribution et à la vérification du numéro d’identification du patient.
 
@@ -76,7 +76,7 @@ On entend par:
 
 <sup>2</sup>
 
-Ils peuvent utiliser le numéro d’assuré au sens de l’art. 50*c* LAVS[^5] pour:
+Ils peuvent utiliser le numéro AVS au sens de l’art. 50*c* LAVS[^6] pour:
 
 - a. demander un numéro d’identification du patient auprès de la centrale de compensation;
 - b. attribuer correctement le numéro d’identification du patient.
@@ -201,7 +201,7 @@ Le Conseil fédéral peut conclure des accords internationaux prévoyant la part
 
 ###### Art. 18 Évaluation
 
-<sup>1</sup> Le Département fédéral de l’intérieur veille à ce que que l’adéquation, l’efficacité et l’économicité des mesures adoptées en vertu de la présente loi soient évaluées périodiquement.
+<sup>1</sup> Le Département fédéral de l’intérieur veille à ce que l’adéquation, l’efficacité et l’économicité des mesures adoptées en vertu de la présente loi soient évaluées périodiquement.
 
 <sup>2</sup> À l’issue de l’évaluation, il rend compte des résultats au Conseil fédéral et lui soumet des propositions pour la suite des travaux.
 
@@ -223,7 +223,7 @@ Le Conseil fédéral peut conclure des accords internationaux prévoyant la part
 
 ###### Art. 24
 
-<sup>1</sup> Est puni d’une amende de 100 000 francs au plus, pour autant que le code pénal[^6] ne prévoie pas une peine plus sévère, quiconque accède intentionnellement et sans droit au dossier électronique d’un patient.
+<sup>1</sup> Est puni d’une amende de 100 000 francs au plus, pour autant que le code pénal[^7] ne prévoie pas une peine plus sévère, quiconque accède intentionnellement et sans droit au dossier électronique d’un patient.
 
 <sup>2</sup> Si l’auteur agit par négligence, l’amende est de 10 000 francs au plus.
 
@@ -231,7 +231,7 @@ Le Conseil fédéral peut conclure des accords internationaux prévoyant la part
 
 ###### Art. 25 Modification d’un autre acte
 
-…[^7]
+…[^8]
 
 ###### Art. 26 Disposition transitoire
 
@@ -245,13 +245,14 @@ Les art. 20 à 23 demeurent applicables aux demandes d’aide financière dépos
 
 <sup>3</sup> Les art. 20 à 23 ont effet trois ans à compter de leur entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 avril 2017[^8]
+Date de l’entrée en vigueur: 15 avril 2017[^9]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2013 4747
 [^4]: RS 831.10
-[^5]: RS 831.10
-[^6]: RS 311.0
-[^7]: Les mod. peuvent être consultées au RO 2017 2201.
-[^8]: ACF du 22 mars 2017
+[^5]: Nouvelle expression selon l’annexe ch. 25 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^6]: RS 831.10
+[^7]: RS 311.0
+[^8]: Les mod. peuvent être consultées au RO 2017 2201.
+[^9]: ACF du 22 mars 2017

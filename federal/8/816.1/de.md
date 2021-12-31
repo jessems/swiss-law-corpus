@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/203"
 title: "Bundesgesetz vom 19. Juni 2015 über das elektronische Patientendossier (EPDG)"
 short: "EPDG"
 lang: "de"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20200415/de/xml/fedlex-data-admin-ch-eli-cc-2017-203-20200415-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/203/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-203-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über das elektronische Patientendossier
 
 (EPDG)
 
-vom 19. Juni 2015 (Stand am 15. April 2020)
+vom 19. Juni 2015 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -64,7 +64,7 @@ In diesem Gesetz gelten als:
 
 <sup>2</sup> Die Patientenidentifikationsnummer wird in der Identifikationsdatenbank der zentralen Ausgleichsstelle gespeichert.
 
-<sup>3</sup> Die zentrale Ausgleichsstelle darf zur Qualitätssicherung die Patientenidentifikationsnummer mit der Versichertennummer nach Artikel 50*c* AHVG verknüpfen.
+<sup>3</sup> Die zentrale Ausgleichsstelle darf zur Qualitätssicherung die Patientenidentifikationsnummer mit der AHV-Nummer[^4] nach Artikel 50*c* AHVG verknüpfen.
 
 <sup>4</sup> Sie kann für den Aufwand, der ihr im Zusammenhang mit der Vergabe und der Verifizierung der Patientenidentifikationsnummer entsteht, Gebühren erheben.
 
@@ -76,7 +76,7 @@ In diesem Gesetz gelten als:
 
 <sup>2</sup>
 
-Sie können die Versichertennummer nach Artikel 50*c* AHVG[^4] verwenden für:
+Sie können die AHV-Nummer nach Artikel 50*c* AHVG[^5] verwenden für:
 
 - a. die Abfrage der Patientenidentifikationsnummer bei der zentralen Ausgleichsstelle;
 - b. die korrekte Zuordnung der Patientenidentifikationsnummer.
@@ -215,7 +215,7 @@ Der Bundesrat kann internationale Vereinbarungen abschliessen über die Teilnahm
 
 <sup>4</sup> Der Bundesrat setzt die Gebühren fest und regelt den Umfang und die Modalitäten der Entschädigung.
 
-# 7. Abschnitt: …
+# 7. Abschnitt: ...
 
 ###### Art. 20–23
 
@@ -223,7 +223,7 @@ Der Bundesrat kann internationale Vereinbarungen abschliessen über die Teilnahm
 
 ###### Art. 24
 
-<sup>1</sup> Sofern das Strafgesetzbuch[^5] nicht eine schwerere Strafe vorsieht, wird mit Busse bis zu 100 000 Franken bestraft, wer vorsätzlich ohne Zugriffsrecht auf ein elektronisches Patientendossier zugreift.
+<sup>1</sup> Sofern das Strafgesetzbuch[^6] nicht eine schwerere Strafe vorsieht, wird mit Busse bis zu 100 000 Franken bestraft, wer vorsätzlich ohne Zugriffsrecht auf ein elektronisches Patientendossier zugreift.
 
 <sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
 
@@ -231,7 +231,7 @@ Der Bundesrat kann internationale Vereinbarungen abschliessen über die Teilnahm
 
 ###### Art. 25 Änderung eines anderen Erlasses
 
-…[^6]
+...[^7]
 
 ###### Art. 26 Übergangsbestimmung
 
@@ -245,12 +245,13 @@ Die Artikel 20–23 bleiben auf die während ihrer Geltungsdauer nach Artikel 27
 
 <sup>3</sup> Die Artikel 20–23 gelten während drei Jahren ab ihrem Inkrafttreten.
 
-Datum des Inkrafttretens: 15. April 2017[^7]
+Datum des Inkrafttretens: 15. April 2017[^8]
 
 [^1]: SR 101
 [^2]: BBl 2013 5321
 [^3]: SR 831.10
-[^4]: SR 831.10
-[^5]: SR 311.0
-[^6]: Die Änderung kann unter AS 2017 2201 konsultiert werden.
-[^7]: BRB vom 22. März 2017
+[^4]: Ausdruck gemäss Anhang Ziff. 25 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^5]: SR 831.10
+[^6]: SR 311.0
+[^7]: Die Änderung kann unter AS 2017 2201 konsultiert werden.
+[^8]: BRB vom 22. März 2017
