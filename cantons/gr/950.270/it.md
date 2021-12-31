@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.270"
 title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39287/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214547/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Disposizioni di attuazione della legge sulla costruzione di
 abitazioni a scopo sociale e sul miglioramento delle
 condizioni d'abitazione nella regione di montagna
-del 2 dicembre 1985 (stato 1 gennaio 2008)
+del 2 dicembre 1985 (stato 1 gennaio 2022)
 
 emanate dal Governo il 2 dicembre 1985
 in base all'art. 35 dell'ordinanza d'esecuzione del Gran Consiglio del 5 ottobre 1984 1)
@@ -74,7 +74,7 @@ Il periodo di ammortamento può essere prorogato al massimo di 20 anni.
 Art. 6a *
 Limite di reddito e di sostanza
 1
-I limiti di reddito e di sostanza conformemente all'articolo 12 dell'ordinanza d'ese cuzione della legge sulla costruzione di abitazioni a scopo sociale e sul migliora mento delle condizioni d'abitazione nella regione di montagna valgono anche per i
+I limiti di reddito e di sostanza conformemente all'articolo 12 dell'ordinanza d'esecuzione della legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna valgono anche per i
 progetti volti al miglioramento delle condizioni d'abitazione nella regione di montagna.
 Art. 7 *
 Adeguamento del limite di reddito e di sostanza
@@ -160,7 +160,7 @@ superficie netta.
 Art. 12
 Deroghe
 1
-Per i rinnovi di abitazioni possono essere consentite deroghe ai requisiti edilizi mi nimi ai sensi dell'articolo 9.
+Per i rinnovi di abitazioni possono essere consentite deroghe ai requisiti edilizi minimi ai sensi dell'articolo 9.
 Art. 13 *
 Eccedenza dei costi
 1
@@ -234,6 +234,7 @@ Decisione
 27.11.2007
 27.11.2007
 27.11.2007
+01.03.2022
 
 Entrata in vigore
 01.01.1986
@@ -250,6 +251,7 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2022
 
 Elemento
 atto normativo
@@ -266,6 +268,7 @@ Art. 11
 Art. 13
 Art. 14
 Art. 18
+Allegato 1
 
 Cambiamento
 prima versione
@@ -282,11 +285,12 @@ modifica titolo
 revisione totale
 abrogazione
 revisione totale
+contenuto modificato
 
 Rimando AGS
 2007, 4307
 2007, 4307
--
+2022-013
 
 5
 
@@ -308,6 +312,7 @@ Art. 11
 Art. 13
 Art. 14
 Art. 18
+Allegato 1
 
 6
 
@@ -326,6 +331,7 @@ Decisione
 27.11.2007
 27.11.2007
 27.11.2007
+01.03.2022
 
 Entrata in vigore
 01.01.1986
@@ -342,6 +348,7 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2022
 
 Cambiamento
 prima versione
@@ -358,32 +365,31 @@ modifica titolo
 revisione totale
 abrogazione
 revisione totale
+contenuto modificato
 
 Rimando AGS
 2007, 4307
 2007, 4307
--
+2022-013
 
 950.270-A1
 
-Appendice 1: Art. 9 cpv. 3 e art. 10 cpv. 4
-(Stato 1° gennaio 2008)
+Appendice 1: art. 9 cpv. 3 e art. 10 cpv. 4
+(Stato 1° gennaio 2022)
 
 Sulla base dell'appendice tecnica del febbraio 1998 per gli appartamenti in proprietà
 e le case unifamiliari dell'Ufficio federale delle abitazioni (UFAB), vengono emanati
 i seguenti requisiti edilizi per progetti volti al miglioramento delle condizioni d'abitazione nella regione montana:
 
 1. Dimensioni dei locali e programma minimo degli spazi
+Spazi
 Numero di
-locali senza
-cucina,
-bagno e WC
-
 Superficie
-Soggiorno
-abitabile netta in m2
-minima
-in m2
+locali senza
+abitabile netta comuni
+2
+cucina, bagno minima in m m2
+e WC
 
 2
 3
@@ -403,10 +409,16 @@ in m2
 24
 26
 
-Camere da
-letto e
-locali di
-lavoro in
+Camere da Cucina in Bagno, WC
+in letto
+e m2
+WC in separato
+locali
+di
+in m2
+m2
+lavoro
+in
 m2
 
 14
@@ -415,31 +427,25 @@ m2
 50
 62
 
-Cucina in Bagno,
-m2
-WC in m2
-
 5
-5.5
-6.0
-6.5
-7.0
+5,5
+6
+6,5
+7
 
 4
-4.5
-5.5
-6.0
-6.5
+4,5
+5,5
+6
+6,5
 
-WC separato in m2
+1,5
+1,5
+1,5
 
-Superficie
-rimanente
-in m2
-
-1.5
-1.5
-1.5
+Superfici
+rimanenti in
+m2
 
 9
 9
@@ -462,40 +468,58 @@ in cui le misure da adottare provocano costi aggiuntivi sproporzionati, in casi 
 
 950.270-A1
 4. Limiti dei costi
-Sulla base dell'ordinanza dell'UFAB concernente i limiti dei costi e gli importi dei
-mutui per gli oggetti in locazione o in proprietà (stato 1° marzo 2007) i progetti volti
-al miglioramento delle condizioni d'abitazione nella regione montana per abitazioni
-in proprietà per piani, nonché per case a schiera e case unifamiliari vengono riconosciuti al massimo i seguenti costi di costruzione:
-Numero di locali senza
-cucina, bagno e WC
-2
-3
-4
-5
-6
-
-Proprietà per piani
+I seguenti costi di costruzione consentiti per progetti volti al miglioramento delle
+condizioni d'abitazione nella regione montana non possono essere superati (art. 10
+cpv. 4). Essi corrispondono a un indice dei prezzi delle costruzioni pari a 130,1 punti
+(stato ottobre 2021, regione Svizzera orientale, base ottobre 1998 = 100 punti).
+Casa a schiera e casa uniNumero di locali senza cuProprietà per piani
+cina,
+familiare fr.
 fr.
-265 000.─
-325 000. ─
-395 000. ─
-460 000. ─
-
-Casa a schiera e casa
-unifamiliare fr.
-430 000. ─
-495 000. ─
-585 000. ─
-645 000. ─
-
+bagno e WC
+2
+305 000.–
+2,5
+339 000.–
+3
+374 000.–
+495 000.–
+3,5
+414 000.–
+532 000.–
+4
+455 000.–
+570 000.–
+4,5
+492 000.–
+622 000.–
+5
+529 000.–
+673 000.–
+5,5
+567 000.–
+708 000.–
+6
+604 000.–
+743 000.–
+6,5
+642 000.–
+771 000.–
+7
+800 000.–
+7,5
+829 000.–
 Per garage, posteggi in un'autorimessa o posteggi, di regola vengono concessi i seguenti supplementi:
 per garage o posteggio in un'autorimessa
-fr. 27 000.–
+fr. 31 000.–
 per posteggio coperto
-fr. 17 000.–
+fr. 19 000.–
 per posteggio scoperto
-fr. 7000.–
-La finanziabilità e la sopportabilità viene giudicata sulla base dei costi d'impianto. I
-limiti dei costi possono essere superiori o inferiori a seconda delle differenze regionali (ubicazione, tipo di costruzione).
+fr. 8000.–
+I costi di costruzione consentiti aumentano o diminuiscono in base all'indice dei
+prezzi delle costruzioni, regione Svizzera orientale, sempre in conformità allo stato a
+ottobre dell'anno precedente.
+La finanziabilità e la sopportabilità vengono valutate sulla base dei costi d'impianto.
+I limiti dei costi possono essere superiori o inferiori a seconda delle differenze regionali (ubicazione, tipo di costruzione).
 
 2

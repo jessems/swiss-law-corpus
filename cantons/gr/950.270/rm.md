@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.270"
 title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39287/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214547/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Disposiziuns executivas tar la lescha davart la construcziun
 d'abitaziuns socialas e la meglieraziun da las relaziuns
 d'abitar en il territori da muntogna
-dals 02-12-1985 (versiun dals 01-01-2008)
+dals 02-12-1985 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 35 da l'ordinaziun executiva dal cussegl grond tar la lescha davart
 la construcziun d'abitaziuns socialas e la meglieraziun da las relaziuns d'abitar en il
@@ -129,7 +129,10 @@ surpassads: *
 Grondezza da
 l'abitaziun
 
-Surfatscha d'abitar netta Custs da construcziun
+Surfatscha d'abitar
+netta
+
+Custs da construcziun
 
 4 stanzas
 
@@ -259,6 +262,7 @@ Conclus
 27-11-2007
 27-11-2007
 27-11-2007
+01-03-2022
 
 6
 
@@ -277,6 +281,7 @@ Entrada en vigur
 01-01-2008
 01-01-2008
 01-01-2008
+01-01-2022
 
 Element
 relasch
@@ -293,6 +298,7 @@ Art. 11
 Art. 13
 Art. 14
 Art. 18
+Agiunta 1
 
 Modificaziun
 emprima versiun
@@ -309,11 +315,12 @@ midada dal titel
 revisiun totala
 aboliziun
 revisiun totala
+midada dal cuntegn
 
 Publicaziun en la CUL
 2007, 4307
 2007, 4307
--
+2022-013
 
 950.270
 
@@ -333,6 +340,7 @@ Art. 11
 Art. 13
 Art. 14
 Art. 18
+Agiunta 1
 
 Conclus
 02-12-1985
@@ -349,6 +357,7 @@ Conclus
 27-11-2007
 27-11-2007
 27-11-2007
+01-03-2022
 
 Entrada en vigur
 01-01-1986
@@ -365,6 +374,7 @@ Entrada en vigur
 01-01-2008
 01-01-2008
 01-01-2008
+01-01-2022
 
 Modificaziun
 emprima versiun
@@ -381,35 +391,48 @@ midada dal titel
 revisiun totala
 aboliziun
 revisiun totala
+midada dal cuntegn
 
 Publicaziun en la CUL
 2007, 4307
 2007, 4307
--
+2022-013
 
 7
 
 950.270-A1
 
-Agiunta 1: Art. 9 al. 3 e art. 10 al. 4
-(versiun dals 1-1-2008)
+Agiunta 1: Art. 9 al. 3 ed art. 10 al. 4
+(versiun dal 1. da schaner 2022)
 
-Resguardond l'agiunta tecnica per abitaziuns da proprietad e per chasas d'ina famiglia ch'è vegnida relaschada da l'uffizi federal d'abitaziuns (UFAB) e che datescha
-dal favrer 1998, vegnan relaschadas las suandantas pretensiuns da construcziun per
-projects che servan a meglierar las relaziuns d'abitar en il territori da muntogna:
+Resguardond l'agiunta tecnica per abitaziuns da proprietad e per chasas d'ina
+famiglia ch'è vegnida relaschada da l'Uffizi federal d'abitaziuns (UFAB) e che
+datescha dal favrer 1998, vegnan relaschadas las suandantas pretensiuns da
+construcziun per projects che servan a meglierar las relaziuns d'abitar en il territori
+da muntogna:
 
 1. Grondezza da l'abitaziun e program da spazi minimal
-dumber da
+Dumber da
 stanzas senza
-cuschina, bogn
-e tualettas
+cuschina,
+bogn e
+tualettas
 
-surfatscha
-sectur
-d'abitar netta commuminimala
-nabel en
-m²
-m2
+Surfatscha
+d'abitar netta
+minimala
+en m2
+
+Sectur
+communabel en m2
+
+Chombras
+da durmir
+e locals da
+lavur en m2
+
+Cuschina
+en m2
 
 2
 3
@@ -429,27 +452,6 @@ m2
 24
 26
 
-chombras
-da durmir
-e locals da
-lavur en
-m2
-
-cuschina
-en m²
-
-bogn,
-tualettas
-en m²
-
-tualettas
-separadas
-en m²
-
-surfatscha
-s restantas
-en m²
-
 14
 26
 38
@@ -458,15 +460,25 @@ en m²
 
 5
 5,5
-6,0
+6
 6,5
-7,0
+7
+
+Tualettas
+Bogn,
+tualettas separadas
+en m2
+en m2
 
 4
 4,5
 5,5
-6,0
+6
 6,5
+
+Surfatschas
+restantas
+en m²
 
 1,5
 1,5
@@ -479,50 +491,74 @@ en m²
 22
 
 2. Garascha
-Per abitaziun da proprietad u per chasa d'ina famiglia vegn resguardada maximalmain mo ina garascha u mo ina plazza en ina halla da parcar.
+Per abitaziun da proprietad u per chasa d'ina famiglia vegn resguardada
+maximalmain mo ina garascha u mo ina plazza en ina halla da parcar.
 
 3. Construir tenor ils basegns da persunas cun impediments
 Las pretensiuns dal construir tenor ils basegns da persunas cun impediments ston
 esser ademplidas. La ladezza da la porta è almain 80 cm, la ladezza dal corridor
-almain 1.2 m e la ladezza da la stgala almain 1.0 m.
-Tar abitaziuns e tar chasas d'ina famiglia che existan gia, tar renovaziuns u en cas
-che las mesiras che ston vegnir prendidas chaschunan custs supplementars sproporziunads, èsi pussaivel da divergiar da questas pretensiuns en cas excepziunals.
-
+almain 1,2 m e la ladezza da la stgala almain 1,0 m.
+Tar abitaziuns e tar chasas d'ina famiglia ch'existan gia, tar renovaziuns u en cas che
+las mesiras che ston vegnir prendidas chaschunan custs supplementars
+sproporziunads, èsi pussaivel da divergiar da questas pretensiuns en cas
+excepziunals.
 1
 
 950.270-A1
 4. Limita dals custs
-Resguardond l'ordinaziun dal UFAB davart las limitas dals custs e dals imports
-d'emprest per objects da locaziun e da proprietad (stadi dal 1. da mars 2007) vegnan
-renconuschids maximalmain ils suandants custs da construcziun per projects che
-servan a meglierar las relaziuns d'abitar en il territori da muntogna en cas da proprietad en condomini sco er en cas da chasas en lingia ed en cas da chasas d'ina famiglia:
-dumber da stanzas senza
+Ils suandants custs da construcziun admissibels per projects che servan a meglierar
+las relaziuns d'abitar en il territori da muntogna na dastgan betg vegnir surpassads
+(art. 10 al. 4). Els correspundan ad in index dals custs da construcziun da 130,1
+puncts (stadi da l'october 2021, regiun Svizra Orientala, basa october 1998 = 100
+puncts).
+Dumber da stanzas senza
+Proprietad en condomini Chasa en lingia e chasa
 cuschina, bogn e tualettas
-2
-3
-4
-5
-6
-
-proprietad en condomini fr. chasa en lingia e chasa
 d'ina famiglia fr.
-265 000.─
-325 000. ─
-430 000. ─
-395 000. ─
-495 000. ─
-460 000. ─
-585 000. ─
-645 000. ─
-
-Per garaschas, per plazzas en ina halla da parcar u per plazzas da parcar al liber
+fr.
+2
+305 000.–
+2,5
+339 000.–
+3
+374 000.–
+495 000.–
+3,5
+414 000.–
+532 000.–
+4
+455 000.–
+570 000.–
+4,5
+492 000.–
+622 000.–
+5
+529 000.–
+673 000.–
+5,5
+567 000.–
+708 000.–
+6
+604 000.–
+743 000.–
+6,5
+642 000.–
+771 000.–
+7
+800 000.–
+7,5
+829 000.–
+Per garaschas, per plazzas da parcar en ina halla u per plazzas da parcar al liber
 vegnan per regla concedids ils suandants supplements:
-per garascha u per plazza en ina halla da parcar
-27 000 francs
+per garascha u per plazza da parcar en ina halla
+31 000.– francs
 per plazza da parcar sut in tetg
-17 000 francs
+19 000.– francs
 per plazza da parcar al liber
-7000 francs
+8000.– francs
+Ils custs da construcziun admissibels s'augmentan u sa reduceschan tut tenor l'index
+dals custs da construcziun, regiun Svizra Orientala, mintgamai tenor il stadi da
+l'october da l'onn precedent.
 La finanziabladad e la supportabladad vegnan giuditgadas sin basa dals custs
 d'investiziun. Las limitas dals custs pon vegnir fixadas pli autas u pli bassas tenor las
 differenzas regiunalas (lieu da domicil, gener da construcziun).
