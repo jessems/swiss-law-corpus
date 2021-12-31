@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.101"
 title: "Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen"
 lang: "de"
-version: "2005-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.101/versions/1199/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.101/versions/2973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18594"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen
 
-vom 29.06.2005 (Stand 01.08.2005)
+vom 29.06.2005 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -104,11 +104,7 @@ verordnet:
 
 <sup>1</sup> Alle Zahlungsanweisungen sind mit einer Kollektivunterschrift zu zweien des Verantwortlichen sowie des Dienstchefs oder der autorisierten Person zu versehen.
 
-###### Art. 10 Gegenzeichnung der Zahlungsanweisungen
-
-<sup>1</sup> Zahlungsanweisungen, die den Betrag von 100'000 Franken übersteigen, werden vom Departementsvorsteher gegengezeichnet.
-
-<sup>2</sup> Er kann diese Kompetenz ganz oder teilweise an einen administrativen Verantwortlichen delegieren. Er kann die Kompetenzlimite jederzeit senken oder verlangen, dass ihm sämtliche Zahlungsanweisungen einer seiner Dienststellen zur Gegenzeichnung unterbreitet werden. Diese Entscheide werden der kantonalen Finanzverwaltung und dem Finanzinspektorat zur Kenntnis gebracht.
+###### Art. 10 \* …
 
 ###### Art. 11 Sektorielle Delegation
 
@@ -155,9 +151,11 @@ CSW BO/Abl. 30/2005
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 29.06.2005 | 01.08.2005 | Erlass | Erstfassung | BO/Abl. 30/2005 |
+| 27.10.2021 | 01.01.2022 | Art. 10 | aufgehoben | RO/AGS 2021-140 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 29.06.2005 | 01.08.2005 | Erstfassung | BO/Abl. 30/2005 |
+| Art. 10 | 27.10.2021 | 01.01.2022 | aufgehoben | RO/AGS 2021-140 |

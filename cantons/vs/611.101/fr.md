@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.101"
 title: "Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen"
 lang: "fr"
-version: "2005-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/611.101/versions/1199/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/611.101/versions/2973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18594"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>concernant la délégation de compétences financières du Conseil d'Etat aux départements et aux services
 
-du 29.06.2005 (état 01.08.2005)
+du 29.06.2005 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -104,11 +104,7 @@ ordonne:
 
 <sup>1</sup> Tous les ordres de paiement font l'objet d'une signature collective à deux, par le responsable désigné et par le chef de service ou la personne autorisée.
 
-###### Art. 10 Contresignature des ordres de paiement
-
-<sup>1</sup> Le chef de département contresigne tous les ordres de paiement supérieurs à 100'000 francs.
-
-<sup>2</sup> Il peut déléguer tout ou partie de cette compétence à un responsable administratif. Il peut en tout temps abaisser la limite de compétence ou exiger de contresigner tous les ordres de paiement d'un de ses services. Ces décisions sont portées à la connaissance de l'Administration des finances et de l'Inspection des finances.
+###### Art. 10 \* …
 
 ###### Art. 11 Délégation sectorielle
 
@@ -155,9 +151,11 @@ RCV BO/Abl. 30/2005
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 29.06.2005 | 01.08.2005 | Acte législatif | première version | BO/Abl. 30/2005 |
+| 27.10.2021 | 01.01.2022 | Art. 10 | abrogé | RO/AGS 2021-140 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 29.06.2005 | 01.08.2005 | première version | BO/Abl. 30/2005 |
+| Art. 10 | 27.10.2021 | 01.01.2022 | abrogé | RO/AGS 2021-140 |
