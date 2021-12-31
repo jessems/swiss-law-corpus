@@ -3,22 +3,25 @@ jurisdiction: "GE"
 number: "J 1 50.12"
 title: "Contrat-type de travail des jeunes gens au pair majeurs"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/201579/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31306"
 format: "pdf"
 ---
 
 rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 
-Texte en vigueur
-Dernières modifications au 1er juillet 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Contrat-type de travail des jeunes
-gens au pair majeurs(2)
+gens au pair majeurs
 (CTT-TPMaj)
 
 J 1 50.12
+
+(2)
 
 du 13 décembre 2011(a)
 (Entrée en vigueur : 1er janvier 2012)
@@ -77,8 +80,7 @@ Durée du travail (art. 321c CO)
 Art. 6
 
 Activités éducatives
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 1 Le travailleur
@@ -103,14 +105,26 @@ Obligations de l’employeur
 
 Art. 9
 Salaire (art. 322 et 322c CO)
-1 Le salaire du travailleur est de 800 francs par mois. S’y ajoutent les prestations en nature, calculées au
-minimum selon les normes AVS en vigueur rappelées en annexe au présent contrat-type, ainsi que le
-blanchissage.
+1 Les salaires minimaux bruts sont les suivants :
+Salaire mensuel x
+Salaire mensuel x
+12
+13
+3 025,10 fr.
+
+2 792,40 fr.
+
+Salaire horaire
+23,27 fr.(4)
+
 2 Le salaire en espèces est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce
+
 jour tombe un jour férié, le jour ouvrable précédent.(2)
 3 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures
 supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la source) est remis chaque
 mois au travailleur.(2)
+4 Les prestations en nature, calculées au minimum selon les normes AVS en vigueur figurant en annexe au
+présent contrat-type, ainsi que le blanchissage, peuvent être déduits du salaire en espèces. (4)
 Art. 10
 Logement
 1 Le travailleur logé par l’employeur a droit à une chambre particulière pouvant être fermée à clé, bien éclairée
@@ -127,36 +141,25 @@ Art. 11
 Absence de l’employeur
 En cas d’absence de l’employeur, le travailleur a droit à son salaire en espèces et en nature; à sa demande,
 l’employeur lui verse une indemnité de nourriture calculée au minimum selon les normes AVS en vigueur.
-Art. 12
-Maladie (art. 324a CO)
+Art. 12(4) Maladie (art. 324a CO)
 1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant
 720 jours dans une période de 900 jours. Les primes sont payées paritairement chaque mois, sauf accord écrit
-mettant la totalité des primes à la charge de l’employeur.(1)
-2 En l’absence d’assurance perte de gain, lorsque les rapports de travail ont duré plus de 3 mois ou ont été
-conclus pour plus de 3 mois, l’employeur verse au travailleur le salaire pour un temps limité s’il est empêché de
-travailler pour un motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
-a) 3 semaines au cours de la première année de service chez le même employeur;
-b) 1 mois, dès 1 an de service chez le même employeur;
-c) 2 mois, dès 2 ans de service chez le même employeur;
-d) 3 mois, dès 5 ans de service chez le même employeur;
-e) 4 mois, dès 10 ans de service chez le même employeur.(3)
-3 L'employeur qui a conclu l'assurance perte de gain est libéré des obligations prévues à l'alinéa 2.
-4 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas
+mettant la totalité des primes à la charge de l’employeur.
+2 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas
 responsable du défaut d’assurance.
 Art. 13
 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins
 8 heures par semaine, contre les accidents non professionnels.
-silgeneve, 2
-
-rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents
-
 non professionnels à la charge de l’employé.
 Art. 14
 
 Service militaire, service civil et protection civile
 (art. 324b CO)
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 En cas de service militaire, civil ou dans la protection civile en Suisse, l’employeur ne doit, à titre de salaire, que
 la différence entre les prestations d’assurance et les 4/5 du salaire, pendant 3 semaines au cours de la première
 année de service, 1 mois après 1 an de service, 2 mois après 2 ans de service, 3 mois après 5 ans de service
@@ -205,19 +208,23 @@ supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en
 vigueur.
 4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
+5 Sont réservés les congés payés prévus par le droit fédéral en cas de maternité (art. 329f CO), de paternité
+(art. 329g CO), pour prise en charge de proches (art. 329h CO) ou d'un enfant gravement atteint dans sa santé
+(art. 329i CO) ainsi que les congés payés prévus par la loi cantonale instituant une assurance en cas de
+maternité et d'adoption, du 21 avril 2005.(4)
 Art. 19
 Vacances (art. 329a CO)
 1 La durée des vacances annuelles payées obligatoire est de 5 semaines jusqu'à l'âge de 20 ans révolus et de
 4 semaines au-delà.
 2 Pendant les vacances, le travailleur a droit à son salaire en espèces et à une indemnité en compensation du
 salaire en nature, calculée, au minimum, selon les normes AVS en vigueur.
-silgeneve, 3
-
-rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 
 Chapitre V
 
 Fin des rapports de travail
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
 
 Art. 20
 Pendant le temps d’essai (art. 335b CO)
@@ -259,7 +266,7 @@ Le présent contrat-type de travail entre en vigueur le 1er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
-l'adresse suivante : http://www.ge.ch/legislation
+l'adresse suivante : https://silgeneve.ch/legis
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
 Au 1er janvier 2013, les montants sont les suivants :
 Par jour
@@ -297,23 +304,22 @@ vigueur
 
 01.01.2012
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-TPMaj)
-a.
-
-contrat-type édicté par la Chambre des
+a. contrat-type édicté par la Chambre des
 relations collectives de travail
-b. ad 17/2g : le Jeûne genevois est fixé au jeudi
-qui suit le premier dimanche du mois de
-septembre (loi additionnelle à la loi du
-28.12.1821 sur les jours de fête légale et les
-jours fériés du 10.05.1844)
+b. ad 17/2g : le Jeûne genevois est fixé au
+jeudi qui suit le premier dimanche du
+mois de septembre (loi additionnelle à la
+loi du 28.12.1821 sur les jours de fête
+légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 12/1
 2. n.t. : intitulé du CTT;
 a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 3. n.t. : 5/1, 12/2, 16/1; a. : 10/3
+4. n. : 9/4, 18/5; n.t. : 9/1, 12
 
 18.12.2012
 13.05.2016
@@ -322,7 +328,9 @@ a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 01.06.2016
 
 16.04.2018
+17.12.2021
 
 01.07.2018
+01.01.2022
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
