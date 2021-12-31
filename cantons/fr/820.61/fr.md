@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "820.61"
 title: "Verordnung über die Neuordnung der Pflegefinanzierung"
 lang: "fr"
-version: "2016-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/5462/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/7504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6454"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ordonnance sur le nouveau régime de financement des soins
 
-du 25.01.2011 (version entrée en vigueur le 01.09.2016)
+(ORFS)
+
+du 25.01.2011 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,13 +31,19 @@ Arrête:
 
 <sup>2</sup> Pour les organisations de soins et d'aide à domicile au bénéfice d'un mandat de prestations selon la loi sur l'aide et les soins à domicile, les coûts des soins correspondent aux montants fixés par l'article 7a al. 1 de l'ordonnance du Département fédéral de l'intérieur du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie.
 
-<sup>3</sup> Pour les autres organisations de soins et d'aide à domicile ainsi que pour les infirmiers et infirmières, les coûts des soins sont fixés comme il suit (par heure):
+<sup>3</sup> Pour les organisations de soins et d'aide à domicile non mandatés, les coûts des soins sont fixés comme il suit (par heure):
 
-- a) évaluation, conseils et coordination: Fr. 89.15
-- b) examens et traitements: Fr. 73.10
-- c) soins de base: Fr. 61.00
+- a) évaluation, conseils et coordination:
+- b) examens et traitements:
+- c) soins de base:
 
-<sup>4</sup> La Direction de la santé et des affaires sociales est compétente pour fixer les modalités et conditions de facturation, par les infirmiers et infirmières, des coûts non pris en charge par l'assurance obligatoire des soins.
+<sup>3a</sup> Pour les infirmiers et infirmières, les coûts des soins sont fixés comme il suit (par heure):
+
+- a) évaluation, conseils et coordination:
+- b) examens et traitements:
+- c) soins de base:
+
+<sup>4</sup> La Direction de la santé et des affaires sociales est compétente pour fixer les modalités et conditions de facturation des coûts non pris en charge par l'assurance obligatoire des soins.
 
 ###### Art. 2 Financement du coût des soins pour la personne non résidante
 
@@ -74,11 +82,25 @@ Arrête:
 | 25.01.2011 | Acte | acte de base | 01.01.2011 | 2011_004 |
 | 01.04.2014 | Art. 1 | modifié | 01.01.2014 | 2014_037 |
 | 23.08.2016 | Art. 1 | modifié | 01.09.2016 | 2016_103 |
+| 14.06.2022 | Titre de l'acte | modifié | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 al. 3 | modifié | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 al. 3, a) | modifié | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 al. 3, b) | modifié | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 al. 3, c) | modifié | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 al. 3a | introduit | 01.01.2022 | 2022_067 |
+| 14.06.2022 | Art. 1 al. 4 | modifié | 01.01.2022 | 2022_067 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 25.01.2011 | 01.01.2011 | 2011_004 |
+| Titre de l'acte | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
 | Art. 1 | modifié | 01.04.2014 | 01.01.2014 | 2014_037 |
 | Art. 1 | modifié | 23.08.2016 | 01.09.2016 | 2016_103 |
+| Art. 1 al. 3 | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 al. 3, a) | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 al. 3, b) | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 al. 3, c) | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 al. 3a | introduit | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 al. 4 | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
