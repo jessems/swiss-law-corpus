@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/832"
 title: "Verordnung vom 21. November 2012 über das Eidgenössische Institut für Metrologie (EIMV)"
 short: "EIMV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2012-832-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/832/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-832-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Eidgenössische Institut für Metrologie
 
 (EIMV)
 
-vom 21. November 2012 (Stand am 1. Januar 2021)
+vom 21. November 2012 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -50,11 +50,11 @@ Das Eidgenössische Institut für Metrologie (METAS) wird im Handelsregister unt
 Das METAS erfüllt folgende gegen Abgeltung übertragenen Aufgaben:
 
 - a. Es unterhält für das Bundesamt für Umwelt das hydrologische Messnetz der Schweiz.
-- b. Es erbringt wissenschaftlich-technische Dienstleistungen für die Eidgenössische Zollverwaltung; insbesondere führt es chemische Analysen durch.
-- c.[^5] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Lebensmittelsicherheit und Veterinärwesen; insbesondere ist es unter Vorbehalt von Artikel 60 der Verordnung vom 27. Mai 2020[^6] über den Vollzug der Lebensmittelgesetzgebung als nationales Referenzlaboratorium nach Artikel 43 des Lebensmittelgesetzes vom 20. Juni 2014[^7] tätig.
+- b. Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Zoll und Grenzsicherheit[^5]; insbesondere führt es chemische Analysen durch.
+- c.[^6] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Lebensmittelsicherheit und Veterinärwesen; insbesondere ist es unter Vorbehalt von Artikel 60 der Verordnung vom 27. Mai 2020[^7] über den Vollzug der Lebensmittelgesetzgebung als nationales Referenzlaboratorium nach Artikel 43 des Lebensmittelgesetzes vom 20. Juni 2014[^8] tätig.
 - d. Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Gesundheit; insbesondere führt es chemische Analysen durch.
-- e.[^8] Es stellt für die Schweizerische Akkreditierungsstelle des Staatssekretariats für Wirtschaft Fachexpertinnen und Fachexperten.
-- f.[^9] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Strassen; insbesondere führt es Untersuchungen und Entwicklungsarbeiten für praktisch anwendbare Messmethoden im Strassenverkehr durch.
+- e.[^9] Es stellt für die Schweizerische Akkreditierungsstelle des Staatssekretariats für Wirtschaft Fachexpertinnen und Fachexperten.
+- f.[^10] Es erbringt wissenschaftlich-technische Dienstleistungen für das Bundesamt für Strassen; insbesondere führt es Untersuchungen und Entwicklungsarbeiten für praktisch anwendbare Messmethoden im Strassenverkehr durch.
 
 <sup>2</sup> Die Zusammenarbeit wird in öffentlich-rechtlichen Verträgen geregelt.
 
@@ -62,7 +62,7 @@ Das METAS erfüllt folgende gegen Abgeltung übertragenen Aufgaben:
 
 <sup>1</sup> Das METAS kann nach Konsultation des Institutsrats für einzelne Aufgaben nach Artikel 3 Absatz 2 Buchstaben a–d EIMG Personen des öffentlichen oder privaten Rechts (designierte Institute) beiziehen.
 
-<sup>2</sup> Das designierte Institut muss Gewähr für eine einwandfreie Erfüllung seiner Aufgaben bieten. Für Aufgaben nach Artikel 3 Absatz 2 Buchstaben a und b EIMG muss es insbesondere die Anforderungen des «Arrangement de reconnaissance mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» vom 14. Oktober 1999, revidiert im Oktober 2003[^10], erfüllen.
+<sup>2</sup> Das designierte Institut muss Gewähr für eine einwandfreie Erfüllung seiner Aufgaben bieten. Für Aufgaben nach Artikel 3 Absatz 2 Buchstaben a und b EIMG muss es insbesondere die Anforderungen des «Arrangement de reconnaissance mutuelle des étalons nationaux de mesure et des certificats d’étalonnage et de mesurage émis par les laboratoires nationaux de métrologie» vom 14. Oktober 1999, revidiert im Oktober 2003[^11], erfüllen.
 
 <sup>3</sup>
 
@@ -95,7 +95,7 @@ Die Mitglieder des Institutsrats werden wie folgt entschädigt:
 
 ###### Art. 6 Arbeitsverhältnis der Direktorin oder des Direktors
 
-<sup>1</sup> Der Arbeitsvertrag mit der Direktorin oder dem Direktor des METAS hält den Wegfall der gedeihlichen Zusammenarbeit mit der Vorsteherin oder dem Vorsteher des Eidgenössischen Justiz- und Polizeidepartements als Grund für eine ordentliche Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 2000[^11] (BPG) fest.
+<sup>1</sup> Der Arbeitsvertrag mit der Direktorin oder dem Direktor des METAS hält den Wegfall der gedeihlichen Zusammenarbeit mit der Vorsteherin oder dem Vorsteher des Eidgenössischen Justiz- und Polizeidepartements als Grund für eine ordentliche Kündigung wegen Wegfalls einer gesetzlichen oder vertraglichen Anstellungsbedingung im Sinn des Bundespersonalgesetzes vom 24. März 2000[^12] (BPG) fest.
 
 <sup>2</sup> Bei Kündigung nach Absatz 1 hat die Direktorin oder der Direktor Anspruch auf eine Entschädigung in der Höhe eines Jahreslohns.
 
@@ -109,7 +109,7 @@ Keine Entschädigung erhält die Direktorin oder der Direktor, wenn sie oder er:
 
 <sup>4</sup> Wird die Direktorin oder der Direktor innerhalb eines Jahres nach Auflösung des Arbeitsverhältnisses mit dem METAS bei einem Arbeitgeber nach Artikel 3 BPG angestellt, so muss die Entschädigung entsprechend der in dieses Jahr fallenden Anzahl Anstellungsmonate beim neuen Arbeitgeber dem METAS anteilsmässig zurückerstattet werden.
 
-###### Art. 6a[^12] Befristete Arbeitsverhältnisse
+###### Art. 6a[^13] Befristete Arbeitsverhältnisse
 
 Mit Mitarbeitenden in Projekten, die mit zeitlich befristeten Mitteln finanziert werden, darf ein befristetes Arbeitsverhältnis für eine Vertragsdauer von längstens fünf Jahren geschlossen werden.
 
@@ -133,18 +133,19 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^13]
+…[^14]
 
 [^1]: SR 941.27
 [^2]: SR 0.941.291
 [^3]: SR 0.941.290
 [^4]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5877).
-[^5]: Fassung gemäss Art. 117 Ziff. 1 der V vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung, in Kraft seit 1. Juli 2020 (AS 2020 2465).
-[^6]: SR 817.042
-[^7]: SR 817.0
-[^8]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6347).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^6]: Fassung gemäss Art. 117 Ziff. 1 der V vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung, in Kraft seit 1. Juli 2020 (AS 2020 2465).
+[^7]: SR 817.042
+[^8]: SR 817.0
 [^9]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6347).
-[^10]: Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter www.bipm.org/fr/cipm-mra/.
-[^11]: SR 172.220.1
-[^12]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2143).
-[^13]: Die Änderungen können unter AS 2012 6887 konsultiert werden.
+[^10]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6347).
+[^11]: Der Text des Arrangements kann auf Französisch und Englisch eingesehen werden beim Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter www.bipm.org/fr/cipm-mra/.
+[^12]: SR 172.220.1
+[^13]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 2143).
+[^14]: Die Änderungen können unter AS 2012 6887 konsultiert werden.
