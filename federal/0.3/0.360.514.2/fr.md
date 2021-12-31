@@ -4,8 +4,8 @@ sr: "0.360.514.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/151"
 title: "Accord-cadre du 3 décembre 2008 entre la Confédération suisse et la Principauté de Liechtenstein sur la collaboration concernant la procédure de visa, l'entrée et le séjour ainsi que sur la coopération policière dans la zone frontalière"
 lang: "fr"
-version: "2011-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/151/20111219/fr/xml/fedlex-data-admin-ch-eli-cc-2009-151-20111219-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/151/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-151-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 RO **2012** 513; FF **2009** 1217
 
-Traduction*[^1]*
+Traduction
 
 Accord-cadre<br>entre la Confédération suisse et la Principauté de Liechtenstein sur la collaboration concernant la procédure de visa, l’entrée et le séjour ainsi que sur la coopération policière dans la zone frontalière
 
-Conclu le 3 décembre 2008
+Conclu le 3 décembre 2008<br>Approuvé par l’Assemblée fédérale le 12 juin 2009[^1]<br>Dès la mise en application de l’acquis de Schengen en Suisse le 12 décembre 2008, les art. 13, 14, 16, 17, al. 1 et 2, et 18 ont été appliqués à titre provisoire[^2]<br>Entré en vigueur le 19 décembre 2011[^3]
 
-Approuvé par l’Assemblée fédérale le 12 juin 2009[^2]
-
-Dès la mise en application de l’acquis de Schengen en Suisse le 12 décembre 2008, les art. 13, 14, 16, 17, al. 1 et 2, et 18 ont été appliqués à titre provisoire[^3]
-
-Entré en vigueur le 19 décembre 2011[^4]
-
-(Etat le 19 décembre 2011)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 La Confédération suisse,<br>ci-après dénommée «la Suisse»<br>et<br>la Principauté de Liechtenstein,<br>ci-après dénommée «le Liechtenstein»
 
@@ -33,15 +27,15 @@ appelées ci-dessous «les Parties contractantes»,
 
 vu la longue tradition d’amitié entre la Suisse et le Liechtenstein,
 
-vu le Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse (traité douanier)[^5],
+vu le Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse (traité douanier)[^4],
 
-vu l’Accord du 2 mai 1992 sur l’Espace économique européen (Accord EEE)[^6],
+vu l’Accord du 2 mai 1992 sur l’Espace économique européen (Accord EEE)[^5],
 
-vu l’Accord du 27 avril 1999 entre la Confédération suisse, la République d’Autriche et la Principauté de Liechtenstein concernant la coopération transfrontalière des autorités compétentes en matière de sécurité et de douane (accord tripartite sur la coopération policière)[^7],
+vu l’Accord du 27 avril 1999 entre la Confédération suisse, la République d’Autriche et la Principauté de Liechtenstein concernant la coopération transfrontalière des autorités compétentes en matière de sécurité et de douane (accord tripartite sur la coopération policière)[^6],
 
-vu l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes (ALCP)[^8],
+vu l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (ALCP)[^7],
 
-vu la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (Convention instituant l’AELE)[^9], dans la version consolidée du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange[^10],
+vu la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (Convention instituant l’AELE)[^8], dans la version consolidée du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange[^9],
 
 désireuses de régler, d’une part, la collaboration concernant la procédure de visa, l’entrée et le séjour et, d’autre part, la coopération policière dans la zone frontalière en tenant compte de l’association des Parties contractantes à l’acquis de Schengen,
 
@@ -51,7 +45,7 @@ sont convenues des dispositions suivantes:
 
 ###### Art. 1 Objectif et champ d’application
 
-Le présent accord-cadre règle, d’une part, la collaboration concernant la procédure de visa, l’entrée et le séjour et, d’autre part, la coopération policière dans la zone frontalière, en tenant compte de l’association des Parties contractantes à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^11].
+Le présent accord-cadre règle, d’une part, la collaboration concernant la procédure de visa, l’entrée et le séjour et, d’autre part, la coopération policière dans la zone frontalière, en tenant compte de l’association des Parties contractantes à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^10].
 
 ###### Art. 2 Accords
 
@@ -65,7 +59,7 @@ L’accord-cadre est complété, au besoin, par des accords d’exécution.
 
 Sur mandat et en suppléance du Liechtenstein, la Suisse délivre:
 
-- a. des visas Schengen conformément aux dispositions idoines de l’acquis de Schengen; et
+- a. des visas Schengen conformément aux dispositions idoines de l’acquis de Schengen, et
 - b. des visas nationaux conformément aux dispositions idoines du Liechtenstein.
 
 <sup>2.</sup> Les autorités liechtensteinoises statuent sur l’octroi ou le refus en accord avec les autorités suisses.
@@ -76,7 +70,7 @@ Sur mandat et en suppléance du Liechtenstein, la Suisse délivre:
 
 ###### Art. 4 Suppléance
 
-Si l’une des Parties contractantes a l’intention d’appeler un autre Etat à le représenter au sens des dispositions idoines de l’acquis de Schengen, elle en informe à temps l’autre Partie contractante. L’information est transmise par le truchement de la commission mixte visée à l’art. 18 ou par voie diplomatique. Les desiderata et les intérêts mutuels sont dûment pris en considération.
+Si l’une des Parties contractantes a l’intention d’appeler un autre État à le représenter au sens des dispositions idoines de l’acquis de Schengen, elle en informe à temps l’autre Partie contractante. L’information est transmise par le truchement de la commission mixte visée à l’art. 18 ou par voie diplomatique. Les desiderata et les intérêts mutuels sont dûment pris en considération.
 
 ###### Art. 5 Modalités
 
@@ -95,7 +89,7 @@ Les modalités relatives à la procédure de visa et à l’entrée sont réglé
 
 <sup>3.</sup> Les frontaliers salariés ressortissants de l’une des Parties contractantes qui regagnent quotidiennement leur domicile sont délivrés de l’obligation d’obtenir une autorisation et de déclarer leur arrivée.
 
-###### Art. 7 Etablissement
+###### Art. 7 Établissement
 
 <sup>1.</sup> Les ressortissants suisses résidant au Liechtenstein et les ressortissants liechtensteinois résidant en Suisse reçoivent une autorisation d’établissement après un séjour ininterrompu et régulier de cinq ans.
 
@@ -136,7 +130,7 @@ Les modalités relatives au séjour sont réglées dans un accord d’exécution
 
 ###### Art. 13 Principe
 
-<sup>1.</sup> Le Liechtenstein délègue à l’Administration fédérale des douanes, qui est compétente sur le territoire liechtensteinois en vertu du traité douanier, des tâches et des compétences policières à la frontière intérieure austro-liechtensteinoise et dans la zone frontalière, conformément aux dispositions de la présente section.
+<sup>1.</sup> Le Liechtenstein délègue à l’Administration fédérale des douanes[^11], qui est compétente sur le territoire liechtensteinois en vertu du traité douanier, des tâches et des compétences policières à la frontière intérieure austro-liechtensteinoise et dans la zone frontalière, conformément aux dispositions de la présente section.
 
 <sup>2.</sup> Est considérée comme zone frontalière une bande de terrain longeant la frontière douanière. Elle englobe, dans la vallée, le territoire des communes limitrophes de l’Autriche (Mauren, Schellenberg et Ruggell) ainsi que la ligne de chemin de fer traversant le territoire liechtensteinois.
 
@@ -144,13 +138,13 @@ Les modalités relatives au séjour sont réglées dans un accord d’exécution
 
 ###### Art. 14 Tâches et compétences policières
 
-<sup>1.</sup> Les tâches et les compétences de l’Administration fédérale des douanes concernent exclusivement les mesures policières urgentes jusqu’à la remise, dans les meilleurs délais, du cas aux autorités liechtensteinoises (prévention des risques, compétences en matière de recherche, constatation, appréhension et sûreté). Dans les cas simples, la compétence policière en matière d’enquête et de règlement des affaires peut également être déléguée, pour autant qu’aucun rapport judiciaire ne soit requis.
+<sup>1.</sup> Les tâches et les compétences de l’Administration fédérale des douanes[^12] concernent exclusivement les mesures policières urgentes jusqu’à la remise, dans les meilleurs délais, du cas aux autorités liechtensteinoises (prévention des risques, compétences en matière de recherche, constatation, appréhension et sûreté). Dans les cas simples, la compétence policière en matière d’enquête et de règlement des affaires peut également être déléguée, pour autant qu’aucun rapport judiciaire ne soit requis.
 
 <sup>2.</sup> L’al. 1 est également applicable en cas de soupçon initial lors d’un contrôle douanier à la frontière intérieure austro-liechtensteinoise.
 
-<sup>3.</sup> Dans la zone de montagne, l’Administration fédérale des douanes peut effectuer les investigations nécessaires pour procéder à l’évaluation de la situation policière et élaborer des tableaux de la situation. Les engagements policiers préventifs qui ne sont pas limités au territoire limitrophe de l’Autriche sont réalisés conformément à l’al. 4.
+<sup>3.</sup> Dans la zone de montagne, l’Administration fédérale des douanes[^13] peut effectuer les investigations nécessaires pour procéder à l’évaluation de la situation policière et élaborer des tableaux de la situation. Les engagements policiers préventifs qui ne sont pas limités au territoire limitrophe de l’Autriche sont réalisés conformément à l’al. 4.
 
-<sup>4.</sup> Les autorités de police liechtensteinoises et l’Administration fédérale des douanes effectuent par ailleurs des contrôles communs à l’intérieur et à l’extérieur de la zone frontalière sous la direction de la police nationale du Liechtenstein.
+<sup>4.</sup> Les autorités de police liechtensteinoises et l’Administration fédérale des douanes[^14] effectuent par ailleurs des contrôles communs à l’intérieur et à l’extérieur de la zone frontalière sous la direction de la police nationale du Liechtenstein.
 
 <sup>5.</sup> Les contrôles communs sont réalisés en fonction de la situation et des ressources disponibles. Il est tenu compte des intérêts suisses.
 
@@ -191,20 +185,20 @@ Les modalités relatives à la coopération policière sont réglées dans un ac
 
 Suite à l’entrée en vigueur du présent accord-cadre sont abrogés:
 
-- 1. l’Accord du 6 novembre 1963 entre la Suisse et la Principauté de Liechtenstein sur le statut de police des étrangers des ressortissants de chacun des deux Etats dans l’autre[^12];
-- 2. l’Accord du 6 novembre 1963 entre la Suisse et la Principauté de Liechtenstein sur la réglementation applicable en matière de police des étrangers aux ressortissants d’Etats tiers dans la Principauté de Liechtenstein ainsi que sur la collaboration dans le domaine de la police des étrangers[^13];
-- 3. l’Accord du 2 novembre 1994 entre la Suisse et la Principauté de Liechtenstein en vue de compléter l’Accord du 6 novembre 1963 sur le statut de police des étrangers des ressortissants de chacun des deux Etats dans l’autre[^14];
-- 4. l’Accord du 2 novembre 1994 entre la Suisse et la Principauté de Liechtenstein en vue de compléter l’Accord du 6 novembre 1963 sur la réglementation applicable en matière de police des étrangers aux ressortissants d’Etats tiers dans la Principauté de Liechtenstein ainsi que sur la collaboration dans le domaine de la police des étrangers[^15];
-- 5. l’Echange de notes des 1<sup>er</sup>/8 février 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à l’égalité de traitement dans les domaines de l’accès à la profession d’agent fiduciaire et de l’encouragement à la construction de logement[^16];
-- 6. l’Echange de notes du 30 mai 2003 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein sur la mise en œuvre du protocole concernant la libre circulation des personnes signé dans le cadre de l’accord amendant la Convention AELE[^17];
-- 7. le Deuxième échange de notes du 21 décembre 2004 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein sur la mise en œuvre du protocole concernant la libre circulation des personnes signé dans le cadre de l’accord amendant la Convention AELE[^18].
+- 1. l’Accord du 6 novembre 1963 entre la Suisse et la Principauté de Liechtenstein sur le statut de police des étrangers des ressortissants de chacun des deux États dans l’autre[^15];
+- 2. l’Accord du 6 novembre 1963 entre la Suisse et la Principauté de Liechtenstein sur la réglementation applicable en matière de police des étrangers aux ressortissants d’États tiers dans la Principauté de Liechtenstein ainsi que sur la collaboration dans le domaine de la police des étrangers[^16];
+- 3. l’Accord du 2 novembre 1994 entre la Suisse et la Principauté de Liechtenstein en vue de compléter l’Accord du 6 novembre 1963 sur le statut de police des étrangers des ressortissants de chacun des deux États dans l’autre[^17];
+- 4. l’Accord du 2 novembre 1994 entre la Suisse et la Principauté de Liechtenstein en vue de compléter l’Accord du 6 novembre 1963 sur la réglementation applicable en matière de police des étrangers aux ressortissants d’États tiers dans la Principauté de Liechtenstein ainsi que sur la collaboration dans le domaine de la police des étrangers[^18];
+- 5. l’Échange de notes des 1<sup>er</sup>/8 février 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à l’égalité de traitement dans les domaines de l’accès à la profession d’agent fiduciaire et de l’encouragement à la construction de logement[^19];
+- 6. l’Échange de notes du 30 mai 2003 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein sur la mise en œuvre du protocole concernant la libre circulation des personnes signé dans le cadre de l’accord amendant la Convention AELE[^20];
+- 7. le Deuxième échange de notes du 21 décembre 2004 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein sur la mise en œuvre du protocole concernant la libre circulation des personnes signé dans le cadre de l’accord amendant la Convention AELE[^21].
 
 ###### Art. 20 Dispositions contraires d’autres accords internationaux
 
-Les engagements internationaux pris par les Parties contractantes vis-à-vis d’autres Etats demeurent réservés, soit notamment:
+Les engagements internationaux pris par les Parties contractantes vis-à-vis d’autres États demeurent réservés, soit notamment:
 
 - a. l’Accord du 2 mai 1992 sur l’Espace économique européen (Accord EEE);
-- b. l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse, et, d’autre part, la Communauté européenne et ses Etats membres sur la libre circulation des personnes (ALCP).
+- b. l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse, et, d’autre part, la Communauté européenne et ses États membres sur la libre circulation des personnes (ALCP).
 
 ###### Art. 21 Durée de validité et dénonciation
 
@@ -229,21 +223,24 @@ Fait à Berne, en double exemplaires en langue allemande, le 3 décembre 2008.
 | Pour la<br>Confédération suisse: Eveline Widmer-Schlumpf | Pour la<br>Principauté de Liechtenstein: Otmar Hasler |
 |---|---|
 
-[^1]: Texte original allemand.
-[^2]: RO 2012 511
-[^3]: RO 2009 977
-[^4]: Sur la base de la notification du Liechtenstein du 13 déc. 2011 ainsi que de la notification suisse du 23 nov. 2009 et puisque l’acquis de Schengen a été mis en application par les deux Parties contractantes (le 19 déc. 2011 pour le Liechtenstein).
-[^5]: RS 0.631.112.514
-[^6]: FF 1992 IV 1
-[^7]: RS 0.360.163.1
-[^8]: RS 0.142.112.681
-[^9]: RS 0.632.31
-[^10]: RO 2003 2685 annexe XX
-[^11]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31) et prot. du 28 fév. 2008 entre l’UE, la CE, la Suisse et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre l’UE, la CE et la Suisse sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
-[^12]: [RO 1964 1, 1995 3815, 1998 2315, 2003 900, 2005 327]
-[^13]: [RO 1964 5, 1995 3818, 1998 2594]
-[^14]: RO 1995 3815
-[^15]: [RO 1995 3818]
-[^16]: [RO 2003 900]
-[^17]: [RO 2004 1287]
-[^18]: [RO 2005 327]
+[^1]: RO 2012 511
+[^2]: RO 2009 977
+[^3]: Sur la base de la notification du Liechtenstein du 13 déc. 2011 ainsi que de la notification suisse du 23 nov. 2009 et puisque l’acquis de Schengen a été mis en application par les deux Parties contractantes (le 19 déc. 2011 pour le Liechtenstein).
+[^4]: RS 0.631.112.514
+[^5]: FF 1992 IV 1
+[^6]: RS 0.360.163.1
+[^7]: RS 0.142.112.681
+[^8]: RS 0.632.31
+[^9]: RO 2003 2685 annexe XX
+[^10]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31) et prot. du 28 fév. 2008 entre l’UE, la CE, la Suisse et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre l’UE, la CE et la Suisse sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
+[^11]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^12]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^13]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^14]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^15]: [RO 1964 1, 1995 3815, 1998 2315, 2003 900, 2005 327]
+[^16]: [RO 1964 5, 1995 3818, 1998 2594]
+[^17]: RO 1995 3815
+[^18]: [RO 1995 3818]
+[^19]: [RO 2003 900]
+[^20]: [RO 2004 1287]
+[^21]: [RO 2005 327]
