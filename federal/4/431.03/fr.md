@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Loi fédérale du 18 juin 2010 sur le numéro d'identification des entreprises (LIDE)"
 short: "LIDE"
 lang: "fr"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2010-705-20201219-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-705-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le numéro d’identification des entreprises
 
 (LIDE)
 
-du 18 juin 2010 (Etat le 19 décembre 2020)
+du 18 juin 2010 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -111,15 +111,13 @@ Il contient les données relatives aux caractères suivants des entités IDE (do
 
 <sup>4</sup> Le Conseil fédéral désigne les caractères additionnels et les caractères système des entités IDE.
 
-###### Art. 6a[^6] Identificateur des personnes dans le registre IDE
+###### Art. 6a[^6] Identificateur de personnes dans le registre IDE
 
-<sup>1</sup> Conformément à l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^7], l’OFS est habilité à utiliser systématiquement le numéro d’assuré AVS lorsque cela est nécessaire à l’identification des personnes physiques dans le registre IDE.
-
-<sup>2</sup> L’OFS peut communiquer le numéro d’assuré AVS aux services IDE qui sont également habilités à l’utiliser systématiquement, lorsque cela est nécessaire à l’identification des personnes concernées dans le registre.
+L’OFS peut communiquer le numéro AVS aux services IDE qui sont habilités à l’utiliser systématiquement, lorsque cela est nécessaire à l’identification des personnes concernées dans le registre.
 
 ###### Art. 7 Portée juridique de l’IDE
 
-L’IDE n’a aucun des effets juridiques prévus par la loi fédérale du 19 décembre 2003 sur la signature électronique[^8].
+L’IDE n’a aucun des effets juridiques prévus par la loi fédérale du 19 décembre 2003 sur la signature électronique[^7].
 
 ###### Art. 8 Acquisition, actualisation et utilisation des données IDE
 
@@ -127,7 +125,7 @@ L’IDE n’a aucun des effets juridiques prévus par la loi fédérale du 19 d�
 
 L’OFS se procure les données IDE des entités IDE:
 
-- a. initialement, dans le Registre des entreprises et des établissements prévu à l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^9];
+- a. initialement, dans le Registre des entreprises et des établissements prévu à l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^8];
 - b. par la suite, auprès des services IDE.
 
 <sup>2</sup> Il tient régulièrement à jour les données des entités IDE et les met à la disposition des services IDE sous une forme adaptée.
@@ -158,7 +156,7 @@ Les services IDE communiquent à l’OFS:
 
 <sup>3</sup> Le Conseil fédéral règle les modalités de l’attribution et de l’utilisation des numéros administratifs et spécifie les caractères nécessaires à l’identification des entités administratives.
 
-# Section 2a[^10] LEI
+# Section 2a[^9] LEI
 
 ###### Art. 10a Attribution du LEI
 
@@ -186,13 +184,13 @@ L’OFS communique à la GLEIF les données nécessaires à l’inscription au r
 
 <sup>2</sup> Le Conseil fédéral peut rendre accessibles les seuls IDE, à l’exclusion des autres caractères, en cas de requêtes par lots. Il règle les modalités de la consultation.
 
-<sup>3</sup> Les données relatives aux caractères clés d’une entité IDE sont publiées uniquement avec son accord, sauf disposition contraire d’une autre loi fédérale. Jusqu’à l’abrogation de la loi du 18 décembre 2020 sur les cautionnements solidaires liés au COVID-19[^11], l’OFS publie ces données sur Internet sans l’accord de l’entité IDE.[^12]
+<sup>3</sup> Les données relatives aux caractères clés d’une entité IDE sont publiées uniquement avec son accord, sauf disposition contraire d’une autre loi fédérale. Jusqu’à l’abrogation de la loi du 18 décembre 2020 sur les cautionnements solidaires liés au COVID-19[^10], l’OFS publie ces données sur Internet sans l’accord de l’entité IDE.[^11]
 
 <sup>4</sup> Les données relatives aux caractères additionnels sont uniquement accessibles aux services IDE.
 
 <sup>5</sup> Les données relatives aux caractères système sont uniquement accessibles à l’OFS.
 
-<sup>6</sup> Le numéro d’assuré AVS n’est pas public.[^13]
+<sup>6</sup> Le numéro AVS[^12] n’est pas public.[^13]
 
 ###### Art. 12 Radiation des données IDE
 
@@ -269,13 +267,13 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^3]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017 (RO 2017 5155; FF 2017 1).
 [^4]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017 (RO 2017 5155; FF 2017 1).
 [^5]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017 (RO 2017 5155; FF 2017 1).
-[^6]: Introduit par le ch. 3 de l’annexe à la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
-[^7]: RS 831.10
-[^8]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir aujourd’hui la LF du 18 mars 2016 sur les services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques (RS 943.03).
-[^9]: RS 431.01
-[^10]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017 (RO 2017 5155; FF 2017 1).
-[^11]: RS 951.26
-[^12]: Phrase introduite par l’art. 28 ch. 1 de la L du 18 déc. 2020 sur les cautionnements solidaires liés au COVID-19, en vigueur du 19 déc. 2020 au 31 déc. 2032 (RO 2020 5831; FF 2020 8165 8505).
-[^13]: Introduit par le ch. 3 de l’annexe à la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
+[^6]: Introduit par l’annexe ch. 3 de la LF du 30 sept. 2016 (RO 2017 3575; FF 2015 2467). Nouvelle teneur selon l’annexe ch. 12 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^7]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir aujourd’hui la LF du 18 mars 2016 sur les services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques (RS 943.03).
+[^8]: RS 431.01
+[^9]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 15 oct. 2017 (RO 2017 5155; FF 2017 1).
+[^10]: RS 951.26
+[^11]: Phrase introduite par l’art. 28 ch. 1 de la L du 18 déc. 2020 sur les cautionnements solidaires liés au COVID-19, en vigueur du 19 déc. 2020 au 31 déc. 2032 (RO 2020 5831; FF 2020 8165 8505).
+[^12]: Nouvelle expression selon l’annexe ch. 11 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^13]: Introduit par l’annexe ch. 3 de la LF du 30 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 3575; FF 2015 2467).
 [^14]: ACF du 27 oct. 2010
 [^15]: Les mod. peuvent être consultées au RO 2010 4989.
