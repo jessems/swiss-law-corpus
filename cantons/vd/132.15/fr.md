@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "132.15"
 title: "LOI sur le découpage territorial"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/209136/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/259399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23776"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2021 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2026 (Actuelle)
+Document généré le : 03.03.2026
 
 LOI
 sur le découpage territorial
@@ -104,12 +104,12 @@ Mézery, Lausanne, Le Mont-sur-Lausanne et Romanel-sur-Lausanne.
 
 Art. 7
 
-District de Lavaux-Oron 1, 5, 7
+District de Lavaux-Oron 1, 5, 7, 15
 
 1 Le district de Lavaux-Oron comprend les communes de : Belmont-sur-Lausanne, Bourg-en-Lavaux,
 
-Chexbres, Essertes, Forel (Lavaux), Jorat-Mézières, Lutry, Maracon, Montpreveyres, Oron, Paudex,
-Puidoux, Pully, Rivaz, Saint-Saphorin (Lavaux), Savigny et Servion.
+Chexbres, Forel (Lavaux), Lutry, Maracon, Jorat-Mézières, Montpreveyres, Oron, Paudex, Puidoux, Pully,
+Rivaz, Saint-Saphorin (Lavaux), Savigny, Servion.
 2 Le chef-lieu du district est Bourg-en-Lavaux.
 
 Modifié par la loi du 07.06.2011 entrée en vigueur le 01.07.2011
@@ -123,6 +123,7 @@ Modifié par la loi du 31.05.2016 entrée en vigueur le 01.01.2017
 Modifié par la loi du 02.02.2010 entrée en vigueur le 01.07.2011
 7
 Modifié par la loi du 09.06.2015 entrée en vigueur le 01.07.2016
+15 Modifié par la loi du 23.06.2021 entrée en vigueur le 01.01.2022
 3
 4
 
@@ -166,13 +167,25 @@ Crissier, Ecublens, Prilly, Renens, Saint-Sulpice et Villars-Sainte-Croix.
 
 Art. 11
 
-District de la Riviera-Pays-d'Enhaut
+District de la Riviera-Pays-d'Enhaut 14
 
-1 Le district de la Riviera-Pays-d'Enhaut comprend les communes de : Blonay, Chardonne, Château-
+1 Le district de la Riviera-Pays-d'Enhaut comprend les communes de : Blonay - Saint-Légier, Chardonne,
 
-d'Oex, Corseaux, Corsier-sur-Vevey, Jongny, Montreux, Rossinière, Rougemont, Saint-Légier-La Chiésaz,
-La Tour-de-Peilz, Vevey et Veytaux.
+Château-d'Œx, Corseaux, Corsier-sur-Vevey, Jongny, Montreux, Rossinière, Rougemont, La Tour-dePeilz, Vevey, Veytaux.
 2 Le chef-lieu du district est Vevey.
+
+Modifié par la loi du 02.02.2010 entrée en vigueur le 01.07.2011
+Modifié par la loi du 07.06.2011 entrée en vigueur le 01.07.2011
+11 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
+12 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.07.2021
+6
+Modifié par la loi du 14.01.2014 entrée en vigueur le 01.05.2014
+10 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
+14 Modifié par la loi du 23.06.2021 entrée en vigueur le 01.01.2022
+2
+3
+
+3
 
 Titre II
 Art. 12
@@ -183,18 +196,6 @@ Conditions
 1 Une commune peut demander son rattachement à un autre district si une partie de son territoire a
 
 une frontière commune avec les limites de ce district.
-
-Modifié par la loi du 02.02.2010 entrée en vigueur le 01.07.2011
-Modifié par la loi du 07.06.2011 entrée en vigueur le 01.07.2011
-11 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
-12 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.07.2021
-6
-Modifié par la loi du 14.01.2014 entrée en vigueur le 01.05.2014
-10 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
-2
-3
-
-3
 
 Art. 13
 
@@ -250,7 +251,9 @@ Arrondissements électoraux
 
 sur l'exercice des droits politiques[B] pour les élections du Grand Conseil et du Conseil d'Etat de 2007.
 La loi sur l'exercice des droits politiques définit les sous-arrondissements.
-[B] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[B] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+
+4
 
 Art. 18
 
@@ -264,12 +267,6 @@ Procédure de rattachement
 
 la présente loi qu'au moins un an après l'entrée en vigueur de cette dernière.
 
-5
-
-Modifié par la loi du 20.11.2012 entrée en vigueur le 01.07.2013
-
-4
-
 Art. 20
 
 Exécution
@@ -281,6 +278,10 @@ en vigueur.
 
 Annexes
 1. Tableau des fusions de communes
+
+5
+
+Modifié par la loi du 20.11.2012 entrée en vigueur le 01.07.2013
 
 5
 
