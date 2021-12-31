@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’agricoltura biologica e la designazione <br>dei prodotti e d
 
 (Ordinanza sull’agricoltura biologica)
 
-del 22 settembre 1997 (Stato 1° gennaio 2021)
+del 22 settembre 1997 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1206,7 +1206,7 @@ Gli animali sono identificati in via permanente, mediante tecniche adatte a cias
 
 ## 3.3 Registrazioni
 
-In virtù dell’ordinanza BDTA del 26 ottobre 2011[^212], qualsiasi detentore di animali deve tenere un registro degli animali delle specie bovina e suina nonché degli equidi che sono tenuti nella sua azienda. Per gli altri animali, un elenco sotto forma di un registro deve essere tenuto permanentemente a disposizione dell’ente di certificazione presso la sede dell’azienda. Queste registrazioni, intese a dare una descrizione completa del sistema di gestione del bestiame o del gregge, si applicano a tutte le specie animali e devono contenere almeno le indicazioni seguenti:
+Qualsiasi detentore di animali deve tenere un registro degli animali dell’azienda detentrice di animali, inteso a dare una descrizione completa del sistema di gestione del bestiame. Per gli animali della specie bovina, i bufali e i bisonti, per gli equidi nonché per gli animali delle specie ovina e caprina, questo registro può essere sostituito mediante l’elenco della banca dati sul traffico di animali ai sensi dell’articolo 36 capoverso 1 lettera b dell’ordinanza del 3 novembre 2021[^212] concernente Identitas AG e la banca dati sul traffico di animali. Il registro deve essere reso accessibile all’ente di certificazione. Deve contenere almeno le indicazioni seguenti:
 
 - a. per quanto riguarda le entrate di animali: origine e data di entrata, periodo di conversione, marco d’identificazione, antecedenti veterinari;
 - b. per quanto riguarda le uscite di animali: età, numero di capi, peso in caso di macellazione, marco di identificazione e destinatario;
