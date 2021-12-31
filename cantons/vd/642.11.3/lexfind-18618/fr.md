@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.3"
 title: "RÈGLEMENT sur l'imposition de la famille"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/211152/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/223592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18618"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 17.12.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 23.12.2022
 
 RÈGLEMENT
 sur l'imposition de la famille
@@ -91,7 +91,7 @@ Art. 3
 
 Déduction pour frais de garde (art. 37, al. 1, let. k LI)
 
-Parents mariés vivant en ménage commun 1
+Parents mariés vivant en ménage commun 1, 2
 
 1 La déduction pour frais de garde (art. 37, al. 1, let. k LI [A] ) peut être requise par des parents mariés
 
@@ -107,12 +107,12 @@ l'enfant par des tiers.
 3 La déduction est accordée pour des enfants qui n'ont pas encore atteint leur 14ème anniversaire. Elle
 
 correspond aux frais prouvés, engendrés par la garde des enfants par un tiers, mais ne peut excéder
-9100 francs par enfant.
+10100 francs par enfant.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 4
 
-Parent célibataire, veuf, divorcé ou parent marié imposé séparément 1
+Parent célibataire, veuf, divorcé ou parent marié imposé séparément 1, 2
 
 1 Les dispositions prévues pour les parents mariés s'appliquent par analogie au parent célibataire, veuf,
 
@@ -121,19 +121,21 @@ assure l'entretien complet. Les alinéas 2 et 3 demeurent réservés.
 2 Lorsque des parents divorcés ou imposés séparément (art. 10 LI) exercent en commun l'autorité
 
 parentale sur leur enfant mineur, chacun d'eux peut faire valoir les frais de garde prouvés jusqu'à
-concurrence de 4550 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une
+concurrence de 5050 francs au maximum, pour autant qu'ils assument la garde de l'enfant dans une
 mesure comparable. Le versement de contributions déductibles pour l'entretien de l'enfant est sans
 effet.
-3 Les parents non mariés vivant en ménage commun peuvent chacun faire valoir les frais de garde
-
-prouvés jusqu'à concurrence de 4550 francs au maximum :
 
 1
+2
 
 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 
 2
 
+3 Les parents non mariés vivant en ménage commun peuvent chacun faire valoir les frais de garde
+
+prouvés jusqu'à concurrence de 5050 francs au maximum :
 -
 
 en cas d'exercice conjoint de l'autorité parentale sur leur enfant mineur dont ils assurent l'entretien
