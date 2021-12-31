@@ -4,28 +4,22 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein (avec ac.)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-112-20210101-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.641.851.41
 
-<sup></sup> RO **2001** 826; FF **2000** 3493
+RO **2001** 826; FF **2000** 3493
 
 Traduction
 
 Traité<br>entre la Confédération suisse et la Principauté de Liechtenstein <br>relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein
 
-Conclu le 11 avril 2000
+Conclu le 11 avril 2000<br>Approuvé par l’Assemblée fédérale le 11 décembre 2000[^1]<br>Instruments de ratification échangés le 18 décembre 2000<br>Entré en vigueur le 1<sup>er</sup> janvier 2001
 
-Approuvé par l’Assemblée fédérale le 11 décembre 2000[^1]
-
-Instruments de ratification échangés le 18 décembre 2000
-
-Entré en vigueur le 1<sup>er</sup> janvier 2001
-
-(État le 1<sup>er</sup> janvier 2021)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse Sérénissime le Prince régnant de Liechtenstein,
 
@@ -100,7 +94,9 @@ Pour la perception de la redevance sur le trafic des poids lourds, les deux Éta
 
 ###### Art. 3 Compétence
 
-<sup>1</sup> L’Administration fédérale des douanes applique la législation concernant la redevance sur le trafic des poids lourds au nom de la Principauté de Liechtenstein sur le territoire de la Principauté pour
+<sup>1</sup>
+
+L’Administration fédérale des douanes[^2] applique la législation concernant la redevance sur le trafic des poids lourds au nom de la Principauté de Liechtenstein sur le territoire de la Principauté pour:
 
 - a) les véhicules liechtensteinois soumis à la taxation liée aux prestations;
 - b) les véhicules étrangers qui entrent au Liechtenstein dans le territoire commun d’application.
@@ -118,11 +114,11 @@ Elle applique le droit de la Principauté, mais le droit de procédure suisse. L
 
 ###### Art. 4 Véhicules de la Principauté
 
-Les véhicules à moteur immatriculés dans la Principauté de Liechtenstein et soumis à la redevance sur le trafic des poids lourds ainsi que les tracteurs à sellette légers admis pour tracter des remorques de transport soumises à la redevance sur le trafic des poids lourds doivent être équipés, conformément aux dispositions de l’Appendice II, d’un appareil électronique agréé par l’Administration fédérale des douanes pour enregistrer les prestations.
+Les véhicules à moteur immatriculés dans la Principauté de Liechtenstein et soumis à la redevance sur le trafic des poids lourds ainsi que les tracteurs à sellette légers admis pour tracter des remorques de transport soumises à la redevance sur le trafic des poids lourds doivent être équipés, conformément aux dispositions de l’Appendice II, d’un appareil électronique agréé par l’Administration fédérale des douanes[^3] pour enregistrer les prestations.
 
 ###### Art. 5 Mesures en matière de construction
 
-En accord avec les autorités compétentes du Liechtenstein, l’Administration fédérale des douanes peut équiper les lieux de franchissement de la frontière avec la République d’Autriche situés sur le territoire de la Principauté de Liechtenstein de l’infrastructure nécessaire à l’exécution de la législation concernant la redevance sur le trafic des poids lourds.
+En accord avec les autorités compétentes du Liechtenstein, l’Administration fédérale des douanes[^4] peut équiper les lieux de franchissement de la frontière avec la République d’Autriche situés sur le territoire de la Principauté de Liechtenstein de l’infrastructure nécessaire à l’exécution de la législation concernant la redevance sur le trafic des poids lourds.
 
 ###### Art. 6 Répartition des recettes provenant de la redevance
 
@@ -130,11 +126,11 @@ En accord avec les autorités compétentes du Liechtenstein, l’Administration 
 
 <sup>2</sup> Chacun des États contractants reçoit annuellement de la caisse commune la part de recettes nettes découlant de la perception de la redevance sur le trafic des poids lourds qui est déterminée selon le mode de répartition fixé à l’appendice IV.
 
-<sup>3</sup> Est réputé recette nette le solde restant après déduction des remboursements et des frais d’exploitation annuels de l’Administration des douanes et des autres autorités d’exécution compte tenu des frais d’investissement. Sont réputées frais d’exploitation toutes les dépenses pour la perception de la redevance sur le trafic des poids lourds.
+<sup>3</sup> Est réputé recette nette le solde restant après déduction des remboursements et des frais d’exploitation annuels de l’Administration des douanes[^5] et des autres autorités d’exécution compte tenu des frais d’investissement. Sont réputées frais d’exploitation toutes les dépenses pour la perception de la redevance sur le trafic des poids lourds.
 
 ###### Art. 7 Indemnisation des prestations d’exécution
 
-L’Office de la circulation[^2] du Liechtenstein est indemnisé, par analogie aux cantons suisses, pour ses prestations dans l’exécution de la législation sur la redevance sur le trafic des poids lourds, conformément à l’Appendice III.
+L’Office de la circulation[^6] du Liechtenstein est indemnisé, par analogie aux cantons suisses, pour ses prestations dans l’exécution de la législation sur la redevance sur le trafic des poids lourds, conformément à l’Appendice III.
 
 ###### Art. 8 Assistance mutuelle
 
@@ -170,7 +166,7 @@ L’Office de la circulation[^2] du Liechtenstein est indemnisé, par analogie a
 
 ###### Art. 12 Abrogation du droit existant
 
-L’échange de notes des 22 décembre 1995/19 février 1996 entre la Suisse et la Principauté de Liechtenstein sur la perception d’une redevance sur le trafic des poids lourds et la redevance pour l’utilisation des routes nationales[^3] est abrogé en ce qui concerne la perception de la redevance sur le trafic des poids lourds sur le territoire de la Principauté de Liechtenstein.
+L’échange de notes des 22 décembre 1995/19 février 1996 entre la Suisse et la Principauté de Liechtenstein sur la perception d’une redevance sur le trafic des poids lourds et la redevance pour l’utilisation des routes nationales[^7] est abrogé en ce qui concerne la perception de la redevance sur le trafic des poids lourds sur le territoire de la Principauté de Liechtenstein.
 
 ###### Art. 13 Entrée en vigueur et durée de validité
 
@@ -209,7 +205,7 @@ Appendice III
 
 Les ordonnances suivantes du Département concernant la redevance sur le trafic des poids lourds:
 
-Ordonnance du DFF du 1<sup>er</sup> septembre 2000 sur les remboursements de la redevance sur le trafic des poids lourds pour les parcours initiaux et terminaux en trafic combiné non accompagné[^4]*.
+Ordonnance du DFF du 1<sup>er</sup> septembre 2000 sur les remboursements de la redevance sur le trafic des poids lourds pour les parcours initiaux et terminaux en trafic combiné non accompagné[^8]*.
 
 Þ RS **641.811.22**; RO **2000** 2621
 
@@ -238,7 +234,7 @@ Appendice IV
 
 | Suisse *(d’après l’Encyclopédie statistique)* | 71 555 |  |
 |---|---|---|
-| Liechtenstein *(d’après l’Office de la**construction**et des infrastructures)* | 401 |  |
+| Liechtenstein *(d’après l’Office de la construction et des infrastructures)* | 401 |  |
 | Total des deux pays | 71 956 |  |
 | Part du Liechtenstein | 401 : 71 956 × 100 | 0,558 % |
 
@@ -246,7 +242,7 @@ Appendice IV
 
 | Suisse *(d’après l’Encyclopédie statistique)* | 8 544 527 |  |
 |---|---|---|
-| Liechtenstein <br>*(d’après l’Office de la**statistique**)* | 38 378 |  |
+| Liechtenstein <br>*(d’après l’Office de la statistique)* | 38 378 |  |
 | Total des deux pays | 8 582 905 |  |
 | Part du Liechtenstein | 38 378 : 8 582 905 × 100 | 0,447 % |
 
@@ -260,7 +256,7 @@ Appendice IV
 
 3.4 Rapports de poids importation et exportation directes <br>(commerce extérieur) (2018)
 
-(source: statistiques de l’Administration fédérale des douanes)
+(source: statistiques de l’Administration fédérale des douanes*[^9]*)
 
 | Part totale de la Suisse en t |  |  |
 |---|---|---|
@@ -275,6 +271,11 @@ Appendice IV
 | Part du Liechtenstein | 800 289 : 71 017 507 × 100 | 1,127 % |
 
 [^1]: RO 2001 825
-[^2]: Nouvelle expression selon la Com. de la Principauté de Liechtenstein du 13 déc. 2019, en vigueur depuis le 1er oct. 2019 (RO 2020 143).
-[^3]: RS 0.741.751.4
-[^4]: * La date de l’entrée en vigueur des ordonnances sera communiquée aux autorités de la Principauté de Liechtenstein par la voie diplomatique.
+[^2]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^3]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^4]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^5]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^6]: Nouvelle expression selon la Com. de la Principauté de Liechtenstein du 13 déc. 2019, en vigueur depuis le 1er oct. 2019 (RO 2020 143).
+[^7]: RS 0.741.751.4
+[^8]: * La date de l’entrée en vigueur des ordonnances sera communiquée aux autorités de la Principauté de Liechtenstein par la voie diplomatique.
+[^9]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
