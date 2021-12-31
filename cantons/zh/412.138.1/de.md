@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.138.1"
 title: "Reglement über den Abschluss Sekundarstufe I für Erwachsene"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/412.138.1-075.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/412.138.1-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23127"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,38 +32,38 @@ Die Kandidatinnen und Kandidaten müssen in der Regel das achtzehnte Altersjahr 
 
 <sup>2</sup> Bei zwei der drei Fächer Mathematik, Französisch und Englisch kann die Leistungsstufe frei gewählt werden.
 
-###### § 4[^2] Prüfungsfächer Leistungsstufe A
+###### § 4[^3] Prüfungsfächer Leistungsstufe A
 
-Die Prüfungen der Leistungsstufe A für den Abschluss Sekundarstufe I für Erwachsene umfassen die Fächer
+Die Prüfungen der Leistungsstufe A für den Sekundarschulabschluss I für Erwachsene umfassen die Fachbereiche Mathematik schriftlich in den Kompetenzbereichen
 
-- Arithmetik/Algebra, schriftlich,
-- Geometrie, schriftlich,
-- Deutsch, schriftlich und mündlich,
-- Geografie, mündlich,
-- Geschichte, mündlich,
-- Naturkunde, mündlich (zwei der drei Fächer Biologie, Physik, Chemie),
-- Französisch, schriftlich und mündlich,
-- Englisch, schriftlich und mündlich.
+- Zahl und Variable; Grösse, Funktion, Daten und Zufall (Arithmetik und Algebra)
+- Form und Raum (Geometrie) Sprachen schriftlich und mündlich in
+- Deutsch
+- Englisch
+- Französisch Räume, Zeiten und Gesellschaften, mündlich:
+- Kompetenzbereiche Geografie oder Geschichte Natur und Technik, mündlich:
+- zwei der drei Kompetenzbereiche Biologie, Physik, Chemie Medien und Informatik, mündlich
 
-###### § 5[^2] Prüfungsfächer Leistungsstufe B
+###### § 5[^3] Prüfungsfächer Leistungsstufe B
 
-Die Prüfungen der Leistungsstufe B für den Abschluss Sekundarstufe I für Erwachsene umfassen die Fächer
+Die Prüfungen der Leistungsstufe B für den Abschluss Sekundarstufe I für Erwachsene umfassen die Fachbereiche
 
-- Arithmetik/Algebra, schriftlich,
-- Geometrie, schriftlich,
-- Deutsch, schriftlich und mündlich,
-- Geografie, mündlich,
-- Geschichte, mündlich,
-- Naturkunde, mündlich (zwei der drei Fächer Biologie, Physik, Chemie),
-- Französisch und Englisch: Wahlpflicht einer der vier nachfolgenden Varianten
+Mathematik schriftlich in den Kompetenzbereichen
+
+- Zahl und Variable; Grösse, Funktion, Daten und Zufall (Arithmetik und Algebra)
+- Form und Raum (Geometrie) Sprachen in
+- Deutsch, schriftlich und mündlich
+- Französisch und Englisch als Wahlpflicht auf der Grundlage der folgenden Varianten:
 - Variante 1: Französisch schriftlich, Englisch schriftlich
 - Variante 2: Französisch mündlich, Englisch mündlich
 - Variante 3: Französisch schriftlich, Englisch mündlich
-- Variante 4: Französisch mündlich, Englisch schriftlich Jede Variante kann freiwillig mit zusätzlichen Prüfungen in Französisch und Englisch (mündlich oder schriftlich) ergänzt werden.
+- Variante 4: Französisch mündlich, Englisch schriftlich Jede Variante kann freiwillig mit zusätzlichen Prüfungen in Französisch und Englisch (mündlich oder schriftlich) ergänzt werden. Räume, Zeiten und Gesellschaften, mündlich:
+- Kompetenzbereiche Geografie oder Geschichte Natur und Technik, mündlich:
+- zwei der drei Kompetenzbereiche Biologie, Physik und Chemie Medien und Informatik, mündlich
 
 ###### § 6 Dauer der Prüfungen
 
-<sup>1</sup> Die schriftliche Prüfung in Arithmetik/Algebra dauert 90 Minuten, in Geometrie 60 Minuten, in Deutsch 120 Minuten, in Französisch und Englisch je 90 Minuten.[^3]
+<sup>1</sup> Die schriftliche Prüfung in Arithmetik/Algebra dauert 90 Minuten, in Geometrie 60 Minuten, in Deutsch 120 Minuten, in Französisch und Englisch je 90 Minuten.[^4]
 
 <sup>2</sup> Die mündlichen Prüfungen dauern je 20 Minuten.
 
@@ -77,7 +77,7 @@ Die Prüfungen der Leistungsstufe B für den Abschluss Sekundarstufe I für Erwa
 
 <sup>4</sup> In Fächern, die nur entweder schriftlich oder mündlich geprüft wurden, gilt die erteilte Prüfungsnote als Fachnote.
 
-<sup>5</sup> Werden auf der Leistungsstufe B gemäss § 3 Abs. 2 Prüfungen aus der Leistungsstufe A abgelegt, werden diese Noten für die zu einem späteren Zeitpunkt in der Leistungsstufe A abgelegten Prüfungen angerechnet.
+<sup>5</sup> Werden auf der Leistungsstufe B gemäss §<sup>3</sup> Abs. 2 Prüfungen aus der Leistungsstufe A abgelegt, werden diese Noten für die zu einem späteren Zeitpunkt in der Leistungsstufe A abgelegten Prüfungen angerechnet.
 
 ###### § 8 Gewichtung der Noten
 
@@ -105,7 +105,7 @@ Der Nachweis über den Abschluss Sekundarstufe I für Erwachsene gilt als erbrac
 
 <sup>2</sup> Es gilt die Note der Wiederholung.
 
-###### § 11a[^4] Prüfungserleichterungen
+###### § 11a[^5] Prüfungserleichterungen
 
 Anträge auf Prüfungserleichterungen (beispielsweise bei Dyskalkulie oder Legasthenie) sind bei der Anmeldung schriftlich zu stellen und mit einem ärztlichen Zeugnis oder einer anderen Bestätigung zu belegen. Nachträglich geltend gemachte Gründe werden nicht berücksichtigt.
 
@@ -139,16 +139,17 @@ Wenn jemand unentschuldigt nicht zu den Prüfungen erscheint, die Prüfungen ohn
 
 <sup>5</sup> Die Prüfungsnote wird gemeinsam festgesetzt.
 
-###### § 16[^2] Aufsichtskommission
+###### § 16[^3] Aufsichtskommission
 
-Die Bildungsdirektion bestellt eine Aufsichtskommission. Die Aufsichtskommission umfasst 7 Mitglieder. Sie besteht aus mindestens je einer Vertretung
+<sup>1</sup> Die Bildungsdirektion bestellt eine Aufsichtskommission. Diese legt die Prüfungsanforderungen auf der Grundlage des geltenden Lehrplans der Volksschule fest.
+
+<sup>2</sup> Sie umfasst sieben Mitglieder und besteht aus je einer Vertretung – des Volksschulamtes,
 
 - des Mittelschul- und Berufsbildungsamtes,
-- des Volksschulamtes,
 - der Schulsynode (je eine Lehrperson der Abteilungen A und B),
 - einer Weiterbildungsinstitution,
 - einer vorbereitenden Schule,
-- einer kantonalen oder kantonal anerkannten Berufsfachschule/ Abnehmerschule.
+- einer kantonalen oder kantonal anerkannten Berufsfachschule/Abnehmerschule.
 
 ###### § 17[^2] Präsidium und Geschäftsordnung
 
@@ -178,9 +179,9 @@ Die Bildungsdirektion bestellt eine Aufsichtskommission. Die Aufsichtskommission
 
 ###### § 20 Rechtspflege
 
-Entscheide der Aufsichtskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^5] dem Rekurs an die Bildungsdirektion.
+Entscheide der Aufsichtskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^6] dem Rekurs an die Bildungsdirektion.
 
-###### § 21[^6]
+###### § 21[^7]
 
 ###### § 22 Inkrafttreten
 
@@ -188,7 +189,8 @@ Das Reglement tritt auf den 1. Januar 2004 in Kraft und ersetzt das Reglement vo
 
 [^1]: OS 60, 1.
 [^2]: Fassung gemäss B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
-[^3]: Fassung gemäss B vom 26. September 2011 (OS 66, 863; ABl 2011, 2955). In Kraft seit 1. November 2011.
-[^4]: Eingefügt durch B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
-[^5]: LS 175.2.
-[^6]: Aufgehoben durch B vom 26. September 2011 (OS 66, 863; ABl 2011, 2955). In Kraft seit 1. November 2011.
+[^3]: Fassung gemäss B vom 17. Mai 2021 (OS 76, 273; ABl 2021-06-11). In Kraft seit 1. Januar 2022.
+[^4]: Fassung gemäss B vom 26. September 2011 (OS 66, 863; ABl 2011, 2955). In Kraft seit 1. November 2011.
+[^5]: Eingefügt durch B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
+[^6]: LS 175.2.
+[^7]: Aufgehoben durch B vom 26. September 2011 (OS 66, 863; ABl 2011, 2955). In Kraft seit 1. November 2011.
