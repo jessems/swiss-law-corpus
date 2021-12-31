@@ -1,341 +1,437 @@
 ---
 jurisdiction: "BS"
 number: "815.100"
-title: "Gesetz betreffend die Tagesbetreuung von Kindern"
+title: "Gesetz betreffend Tagesbetreuung von Kindern"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/186341/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
 
-Tagesbetreuungsgesetz
-
 815.100
-
-Gesetz betreffend die Tagesbetreuung von Kindern
-(Tagesbetreuungsgesetz)
-Vom 17. September 2003 (Stand 1. Januar 2016)
+Gesetz betreffend Tagesbetreuung von Kindern
+(Tagesbetreuungsgesetz, TBG)
+Vom 8. Mai 2019 (Stand 1. Januar 2022)
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf § 11 Abs. 2 lit. a der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), auf
-Antrag des Regierungsrates, 2)
-beschliesst folgendes Gesetz:
+gestützt auf § 11 Abs. 2 lit. a und § 18 der Verfassung des Kantons Basel-Stadt vom 23. März
+2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr 17.1460.01 vom 29. Mai 2018
+sowie in den Bericht der Bildungs- und Kulturkommission Nr. 17.1460.02 vom 17. Dezember 2018,
+beschliesst:
 
 I. Allgemeine Bestimmungen
 § 1
 
-Gegenstand
+Zweck und Gegenstand
 
-Dieses Gesetz regelt und fördert die familienergänzende Tagesbetreuung von Kindern. Es
-gewährleistet den Eltern ein ausreichendes und vielfältiges Netz an Betreuungsangeboten. 3)
-2
-Kanton, Gemeinden, Arbeitgeberinnen und Arbeitgeber fördern die Tagesbetreuung durch eigene
-Angebote, durch die Zusprache finanzieller Mittel oder auf andere Art.
+Dieses Gesetz bezweckt die Förderung der familienergänzenden Tagesbetreuung von Kindern in Kindertagesstätten und Tagesfamilien durch:
+a)
+die Gewährleistung eines bedarfsgerechten, qualitativ guten Betreuungsangebots;
+b)
+finanzielle Leistungen an die Betreuung, zur Förderung und Entwicklung des Angebots
+und der Qualität;
+c)
+die Bereitstellung von Unterstützungsleistungen, insbesondere die Information, Beratung
+und Vermittlung, sowie
+d)
+die Regelung der Organisation und Zuständigkeiten.
 1
 
 § 2
 
-Zweck
+Begriffe
 
-Die Tagesbetreuung unterstützt die Familie bei ihrer Betreuungsaufgabe, fördert Kinder in ihrer Entwicklung von Grundkompetenzen, verbessert die Integration und trägt zur Chancengleichheit bei.
-2
-Sie ermöglicht Eltern Erwerbsarbeit, den Erhalt und die Verbesserung ihrer beruflichen Qualifikation
-sowie die Wahrnehmung von Aufgaben im sozialen und öffentlichen Bereich.
-3
-Sie unterstützt Arbeitgeberinnen oder Arbeitgeber bei der Gewinnung und Erhaltung von Arbeitskräften mit Erziehungspflichten.
-1
-
-§ 3
-
-Verhältnis zu den Landgemeinden
-
-Die Gemeinden Riehen und Bettingen können eigene Angebote führen, private Angebote unterstützen oder sich anteilsmässig an den Kosten beteiligen.
-2
-Die Aufgabenteilung zwischen den Gemeinwesen erfolgt auf vertraglicher Basis. Für den Kanton
-handelt das zuständige Departement.
-1
-
-§ 4
-
-Angebot
-
-Das zuständige Departement plant unter Einbezug der Landgemeinden das Angebot der Tagesbetreuung.
-2
-Das Angebot ist so zu planen, dass Eltern bei rechtzeitiger Meldung und nach Vorhandensein der
-notwendigen Unterlagen in der Regel innert drei Monaten nach dem gewünschten Termin ein Angebot
-für einen Tagesbetreuungsplatz unterbreitet werden kann. 4)
-3
-Zum Angebot der Tagesbetreuung gehören insbesondere:
-– Tages- und Halbtagesheime,
-– Tagesfamilien,
-–
+Die folgenden Begriffe werden im Rahmen dieses Gesetzes gemäss den nachstehenden Definitionen
+verwendet:
+a)
+«Eltern» sind die Erziehungsberechtigten von Kindern;
+b)
+«Betreuungsbeiträge» sind individuelle, aufgrund der Einkommens- und Vermögensverhältnisse der Eltern berechnete Beiträge des Kantons und der Gemeinden an die Tagesbetreuung in Kindertagesstätten und Tagesfamilien mit Betreuungsbeiträgen;
+c)
+«Kindertagesstätten» sind Einrichtungen, in denen Kinder regelmässig tagsüber durch
+qualifizierte Fachpersonen und in geeigneten Räumlichkeiten betreut werden;
+d)
+«Tagesfamilien» sind Familien, in denen Kinder gegen Entgelt und regelmässig in geeigneten Räumlichkeiten betreut werden;
+e)
+«Tagesfamilienorganisationen» sind Trägerschaften, die Tagesfamilien suchen, deren
+Eignung abklären, vermitteln, begleiten und für die Abwicklung der administrativen und
+finanziellen Belange sorgen;
+f)
+«Kindertagesstätten mit Betreuungsbeiträgen» und «Tagesfamilien mit Betreuungsbeiträgen» sind Einrichtungen, die Betreuungsplätze mit Betreuungsbeiträgen anbieten;
+g)
+«Beratungs- und Vermittlungsstellen» sind die zuständigen Stellen des Kantons und der
+Gemeinden, die über das Angebot der Tagesbetreuung informieren, Eltern beraten und
+bei Bedarf Betreuungsplätze in Kindertagesstätten mit Betreuungsbeiträgen vermitteln.
 1
 
 1)
-2)
-3)
-4)
 
-SG 111.100.
-Ingress in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
-§ 1 Abs. 1 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006; Ratschlag Nr. 05.0699.01,
-Kommissionsbericht Nr. 05.0699.02).
-§ 4 Abs. 2 eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02);
-dadurch wurden die bisherigen Abs. 2–4 zu Abs. 3–5.
+SG 111.100
 
 1
-
-Tagesbetreuungsgesetz
 
 815.100
-
-–
-– Spielgruppen. 5)
-4
-Das Angebot verteilt sich auf die Quartiere der Stadt und der Landgemeinden. Die Öffnungszeiten
-sind bedürfnisgerecht ausgestaltet.
-5
-Das Angebot wird in der Regel von privaten Trägerschaften geführt. 6)
-
-II. Förderung durch finanzielle Mittel
-1. Finanzierung durch Kanton und Landgemeinden
-a) Allgemeine Voraussetzungen
-§ 5
-Unterstützt werden können Trägerschaften für die Aufnahme von Kindern mit Wohnsitz im Kanton
-Basel-Stadt. Die Tagesbetreuungsplätze sind auf dem Kantonsgebiet anzubieten.
-2
-Weiter können Eltern unterstützt werden, die im Kanton Basel-Stadt Wohnsitz haben.
+§ 3
 1
 
-§ 6 7)
-Staatsbeiträge an Trägerschaften mit Leistungsvereinbarungen und Institutionen ohne Leistungsvereinbarungen werden für Kinder bis 14 Jahre gewährt.
-2
-Staatsbeiträge können ausnahmsweise bis maximal zum Ende der obligatorischen Schulzeit gewährt
-werden.
-1
+Grundsätze
 
-b) Staatsbeiträge an Trägerschaften mit Leistungsvereinbarungen 8)
-§ 7
-1
-
-Trägerschaften mit Leistungsvereinbarungen können Abgeltungen gewährt werden, wenn: 9)
+Die familienergänzende Tagesbetreuung:
 a)
-eine Nachfrage nach ihren Tagesbetreuungsplätzen besteht,
-b) die Trägerschaft nicht gewinnorientiert arbeitet,
+orientiert sich vorrangig am Kindeswohl;
+b)
+leistet in Ergänzung zur Familie einen wichtigen Beitrag für die frühkindliche Bildung,
+Betreuung und Erziehung;
 c)
-die Qualität der Betreuung gewährleistet ist,
-d) die Mindestöffnungszeiten eingehalten werden.
+fördert die Kinder gemäss ihren Fähigkeiten und Neigungen und unterstützt die Sprachentwicklung sowie das Deutschsprechen bei fremdsprachigen Kindern;
+d)
+trägt zur Chancengleichheit und Integration der Kinder bei;
+e)
+ermöglicht den Eltern Erwerbsarbeit, Ausbildung, den Erhalt und die Verbesserung der
+beruflichen Qualifikation sowie die Wahrnehmung von Aufgaben im öffentlichen und
+sozialen Bereich und
+f)
+unterstützt Arbeitgebende bei der Gewinnung und Erhaltung von Arbeitskräften mit Erziehungspflichten.
 
-Tages- und Halbtagesheime haben darüber hinaus den Anforderungen insbesondere im Bereich der
-Integration, Sprachförderung und der Chancengleichheit zwischen den Geschlechtern angemessen
-Rechnung zu tragen. 10)
-3
-Zur Förderung des Berufsnachwuchses bilden insbesondere grössere mit Staatsbeiträgen unterstützte
-Betriebe entsprechende Berufsleute aus. 11)
+§ 4
+
+Leistungserbringende
+
+Die Tagesbetreuung wird in der Regel von privaten Leistungserbringenden angeboten.
+Das zuständige Departement und die zuständigen Stellen der Gemeinden können, wenn dies zur Gewährleistung eines bedarfsgerechten Betreuungsangebots zu angemessenen Preisen erforderlich ist:
+a)
+Private mittels Leistungsvereinbarung beauftragen, einzelne Betreuungsleistungen anzubieten oder Kindertagesstätten zu führen, oder
+b)
+eigene Kindertagesstätten führen.
+1
 2
+
+II. Leistungen an Eltern
+§ 5
+
+Anspruchsberechtigung
+
+Eltern haben Anspruch auf Betreuungsbeiträge für Betreuungsplätze im Kanton Basel-Stadt, wenn
+das Kind im Kanton Basel-Stadt Wohnsitz hat, und:
+a)
+sie erwerbstätig oder auf der Suche nach Erwerbsarbeit sind;
+b)
+sie eine anerkannte Aus-, Fort- oder Weiterbildung besuchen;
+c)
+sie Aufgaben im öffentlichen oder sozialen Bereich wahrnehmen;
+d)
+eine Fachstelle die Betreuung als ergänzende Hilfe zur Erziehung angeordnet oder bewilligt hat oder
+e)
+die Betreuung der frühen Deutschförderung von Kindern im Hinblick auf die Einschulung
+dient.
+1
+
+Der Regierungsrat kann einen Mindestumfang der Betreuung für die Gewährung von Betreuungsbeiträgen festlegen.
+3
+Das zuständige Departement und die zuständigen Stellen der Gemeinden können ausnahmsweise
+Betreuungsbeiträge für einen Betreuungsplatz in einer Kindertagesstätte oder Tagesfamilie ausserhalb
+des Kantons Basel-Stadt gewähren, wenn diese die wesentlichen Anforderungen an Kindertagesstätten
+mit Betreuungsbeiträgen oder Tagesfamilien mit Betreuungsbeiträgen erfüllen.
+2
+
+§ 6
+
+Beginn und Dauer des Anspruchs
+
+Der Anspruch auf Betreuungsbeiträge beginnt mit dem Alter des Kindes von drei Monaten und dauert bis zur Vollendung:
+a)
+des fünften Schuljahres der Primarstufe bei Betreuung in einer Kindertagesstätte mit
+Betreuungsbeiträgen;
+b)
+des achten Schuljahres der Primarstufe bei Betreuung in einer Tagesfamilie mit Betreuungsbeiträgen.
+1
+
+2
+
+815.100
+Das zuständige Departement und die zuständigen Stellen der Gemeinden können Ausnahmen von der
+Altersbegrenzung bewilligen.
+2
+
+§ 7
+
+Geltendmachung des Anspruchs
+
+Eltern stellen rechtzeitig ein Gesuch um Betreuungsbeiträge beim zuständigen Departement oder bei
+den zuständigen Stellen der Gemeinden.
+1
 
 § 8
-Mit den Staatsbeiträgen vergütet der Kanton den Trägerschaften die anrechenbaren Tageskosten ab züglich der Elternbeiträge. Die Tageskosten berechnen sich auf Grund einer Mindestbelegung und setzen sich aus den vereinbarten Personal-, Sach- und Liegenschaftskosten zusammen. 12)
+
+Höhe der Betreuungsbeiträge
+
+Der Regierungsrat legt die Höhe der Betreuungsbeiträge fest.
+Er sieht höhere Beiträge für Säuglinge, Kinder mit besonderem Betreuungsbedarf, Kinder mit Bedarf
+an früher Deutschförderung und Geschwister vor.
+3
+Das zuständige Departement und die Gemeinden gewähren für spezielle Betreuungszeiten sowie befristet für Härtefälle zusätzliche Beiträge.
 1
-
-5)
-
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-
-§ 4 Abs. 3 (ursprünglich Abs. 2): 3. und 4. Lemma aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011;
-Geschäftsnr.09.2064/10.0413); 5. Lemma eingefügt durch GRB vom 21. 10. 2009 (wirksam seit 6. 12. 2009; Ratschlag Nr. 09.0409.01,
-Kommissionsbericht 09.0409.02).
-§ 4 Abs. 5 (ursprünglich Abs. 4) in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011; Geschäftsnr. 09.2064/10.0413).
-§ 6 in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-Abschnittstitel b) in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-§ 7 Abs. 1 in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-§ 7 Abs. 2 geändert durch GRB vom 19. 5. 2010 (wirksam seit 1. 8. 2011; Geschäftsnr. 09.2064/10.0413).
-§ 7 Abs. 3 in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-§ 8 Abs. 1 in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-
-2
-
-Tagesbetreuungsgesetz
-
-815.100
-
-Für die Betreuung von behinderten Kindern und Kindern, welche auf Grund des Gesetzes betreffend
-kantonale Jugendhilfe vom 17. Oktober 1984 aufgenommen werden, können die Beiträge gemäss Abs.
-1 angemessen erhöht werden.
 2
 
 § 9
 
-Ergänzende Staatsbeiträge für Kinder in Institutionen ohne Leistungsvereinbarungen 13)
+Berechnung und Auszahlung der Betreuungsbeiträge
 
-Eltern kann für die Betreuung ihrer Kinder in einer Institution ohne Leistungsvereinbarung eine fi nanzielle Unterstützung in der Form von ergänzenden Staatsbeiträgen zugesprochen werden, wenn: 14)
-a)
-die Institution über eine Bewilligung verfügt,
-b) sie nicht gewinnorientiert arbeitet,
-c)
-sie über eine transparente Rechnungslegung verfügt,
-d) die Lohnansätze nicht höher sind als die kantonalen Ansätze,
-e)
-die Eltern nicht in der Lage sind, den Elternbeitrag zu entrichten,
-f)
-eine Platzierungsindikation gegeben ist (z.B. Erwerbstätigkeit der Eltern, Indikation gemäss
-dem Gesetz betreffend kantonale Jugendhilfe vom 17. Oktober 1984),
-g) die Qualität der Betreuung gewährleistet ist,
-h) die Mindestöffnungszeiten eingehalten werden.
+Grundlage für die Berechnung der Betreuungsbeiträge bilden die Bestimmung der massgeblichen
+wirtschaftlichen Haushaltseinheit und des massgeblichen Einkommens nach dem Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008.
+2
+Das zuständige Departement und die Gemeinden bezeichnen die für die Berechnung und Auszahlung
+der Betreuungsbeiträge jeweils zuständige Stelle.
+3
+Die Betreuungsbeiträge werden direkt an die Kindertagesstätten mit Betreuungsbeiträgen und die Tagesfamilienorganisationen ausbezahlt.
 1
 
-Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Vermögensverhältnissen
-der Eltern und sie beträgt maximal 80% der durchschnittlichen Tageskosten von Tagesbetreuungsplätzen in Institutionen mit Leistungsvereinbarungen. 15)
-3
-Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
+§ 10
+
+Information, Beratung und Vermittlung
+
+Die zuständigen Beratungs- und Vermittlungsstellen informieren über das Angebot der Tagesbetreuung, beraten Eltern und vermitteln bei Bedarf Betreuungsplätze in Kindertagesstätten mit Betreuungsbeiträgen innert dreier Monaten nach der Anmeldung.
 2
-
-§ 9a 16)
-
-Ergänzende Beiträge für Kinder in Spielgruppen
-
-Eltern kann für die Betreuung ihrer Kinder in einer Spielgruppe eine finanzielle Unterstützung in der
-Form von ergänzenden Beiträgen zugesprochen werden, wenn die Spielgruppe wöchentlich an mindestens zwei halben Tagen eine qualifizierte spezielle Förderung in Deutsch anbietet.
-2
-Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Vermögensverhältnissen.
-3
-Die ergänzenden Beiträge werden direkt der betreffenden Spielgruppe ausgerichtet.
+Das zuständige Departement betreibt ein öffentlich zugängliches Informationssystem, das die für Eltern relevanten Informationen über Kindertagesstätten mit Betreuungsbeiträgen enthält.
 1
 
-§ 10 17)
-
-Beiträge an die Betreuung in der Familie
-
-2. Finanzierung durch die Eltern
+III. Kindertagesstätten und Tagesfamilien
+1. Bewilligung, Aufsicht sowie Förderung des Angebots und der Qualität
 § 11
-Für Tagesbetreuungsplätze in Institutionen mit und ohne Leistungsvereinbarungen richten sich die
-Beiträge der Eltern nach den Einkommens- und Vermögensverhältnissen. In Härtefällen kann der Elternbeitrag angemessen reduziert werden. 18)
+
+Bewilligung und Aufsicht
+
+Die Tagesbetreuung eines Kindes oder mehrerer Kinder in Kindertagesstätten oder Tagesfamilien bedarf einer Bewilligung und untersteht der Aufsicht durch das zuständige Departement.
 2
-Das zuständige Departement bezeichnet die für die Berechnungen und das Inkasso der Elternbeiträge
-zuständigen Stellen.
-3
-Die massgebliche wirtschaftliche Haushaltseinheit und die Berechnung des massgeblichen Einkommens richten sich nach dem Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen
-Sozialleistungen vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen). 19)
+Für die Bewilligung von und die Aufsicht über Kindertagesstätten und Tagesfamilien gelten die Bestimmungen der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)
+vom 19. Oktober 1977.
 1
 
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-
-§ 9 Titel in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-§ 9 Abs. 1 in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-§ 9 Abs. 2 in der Fassung des GRB vom 12. 2. 2014 (wirksam seit 26. 1. 2014, publiziert am 15. 2. 2014; Geschäftsnr. 14.0007).
-§ 9a eingefügt durch GRB vom 19. 5. 2010 (wirksam seit 4. 7. 2010; Geschäftsnr. 09.2064/10.0413).
-Aufgehoben am 21. Mai 2015, wirksam seit 1. Januar 2016 (KB 28.05.2015)
-§ 11 Abs. 1 in der Fassung von § 23 Ziff. 11 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
-§ 11 Abs. 3 beigefügt durch § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009, SG 890.700;
-Ratschlag Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
-
-3
-
-Tagesbetreuungsgesetz
-
-815.100
-
-III. Förderung auf andere Art
 § 12
 
-Unterstützungsleistungen an Institutionen und Arbeitgeberinnen oder Arbeitgeber
+Förderung des Angebots und der Qualität
 
-Das zuständige Departement kann im Bereich der Tagesbetreuung tätige Institutionen und Personen
-sowie Arbeitgeberinnen oder Arbeitgeber bei der Wahrnehmung ihrer Aufgaben, für Kinder ihrer Mitarbeiterinnen und Mitarbeiter Tagesbetreuungsplätze anzubieten, unterstützen. Die Unterstützung erfolgt insbesondere durch Koordination und Beratung, Vermittlung von geeigneten Räumen sowie Förderung von Fort- und Weiterbildung.
+Das zuständige Departement legt Vorgaben zur Qualität in Kindertagesstätten und Tagesfamilien
+fest.
 2
-Für diese Leistungen können Gebühren erhoben werden.
+Es kann Kindertagesstätten Beiträge zur Förderung des Berufsnachwuchses gewähren.
 1
 
+3
+
+815.100
+Das zuständige Departement und die Gemeinden können im Bereich der Tagesbetreuung tätige Leis tungserbringende und Personen sowie Arbeitgebende unterstützen, insbesondere durch Koordination,
+Beratung, Vermittlung, Förderung von Fort- und Weiterbildung sowie Beiträge an Projekte der Qualitätsentwicklung.
+3
+
+2. Kindertagesstätten mit Betreuungsbeiträgen
 § 13
-
-Beratung und Vermittlung
-
-Das zuständige Departement berät die Eltern bezüglich der Angebote der Tagesbetreuung und der Direktunterstützung. Es ist ihnen bei der Vermittlung eines geeigneten Betreuungsangebotes behilflich.
-2
-Das zuständige Departement kann diese Aufgaben delegieren.
 1
 
-IV. Bewilligung und Aufsicht
+Anforderungen an Kindertagesstätten mit Betreuungsbeiträgen
+
+Eine Kindertagesstätte, die Plätze mit Betreuungsbeiträgen anbietet, muss:
+a)
+eine konfessionell und politisch neutrale Bildung, Betreuung und Erziehung der Kinder
+gewährleisten;
+b)
+Kinder diskriminierungsfrei aufnehmen;
+c)
+eine Betreuung an fünf Tagen pro Woche bei maximal vier Wochen Betriebsferien pro
+Jahr anbieten;
+d)
+in der Regel über mindestens zehn Betreuungsplätze verfügen;
+e)
+im Rahmen ihrer Möglichkeiten Ausbildungsplätze anbieten;
+f)
+ein angemessenes Verhältnis zwischen Praktikums- und Ausbildungsplätzen aufweisen;
+g)
+die branchenüblichen Anstellungsbedingungen einhalten;
+h)
+Kinder mindestens während der Hälfte der anwesenden Zeit in deutscher Sprache betreuen und
+i)
+ihren Betrieb langfristig finanzieren können.
+
+Sie hat im Rahmen der Bewilligung in geeigneter Form nachzuweisen, dass sie diese Anforderungen
+erfüllt.
+2
+
 § 14
-Die Betreuung von Kindern ausserhalb des Elternhauses unterliegt unter bestimmten Voraussetzungen der Bewilligung und Aufsicht des zuständigen Departements. Die Voraussetzungen werden in der
-Verordnung näher ausgeführt.
+
+Zusammenarbeit
+
+Kindertagesstätten mit Betreuungsbeiträgen arbeiten mit dem zuständigen Departement oder den zuständigen Stellen der Gemeinden sowie deren Beratungs- und Vermittlungsstellen zusammen.
 2
-Das zuständige Departement kann das Erteilen der Bewilligung einer geeigneten Institution übertragen.
+Sie liefern regelmässig die für das vom zuständigen Departement betriebene Informationssystem notwendigen Daten.
 1
 
-V. Datenschutz
-§ 15 20)
+§ 15
 
-Datenbearbeitung
+Preisgestaltung
 
-Für die Bearbeitung der Daten, einschliesslich besonders schützenswerter Personendaten, ist das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen im Kanton
-Basel-Stadt vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen) massgebend.
+Jede Kindertagesstätte mit Betreuungsbeiträgen regelt die Preise für die Betreuung einheitlich und
+legt sie offen.
+2
+Der Regierungsrat legt zur Gewährleistung eines bedarfsgerechten Betreuungsangebots zu angemessenen Preisen einen Minimal- und Maximalpreis fest.
 1
 
 § 16
 
-Schweigepflicht
+Betreuungsvertrag
 
-Personen, die mit dem Vollzug dieses Gesetzes betraut sind, dazu beigezogen werden oder als Verantwortliche oder Mitarbeitende einer Trägerschaft über Sonderwissen verfügen, haben über Tatsachen und Verhältnisse, die ihnen in Ausübung ihrer Aufgabe bekannt werden, Stillschweigen zu bewahren.
+Kindertagesstätten mit Betreuungsbeiträgen schliessen mit den Eltern einen schriftlichen Betreuungsvertrag ab.
 2
-Auskünfte sind zulässig, soweit hiefür eine gesetzliche Grundlage im Bundesrecht oder im kantonalen Recht besteht.
+Das zuständige Departement kann Richtlinien zum Vertragsinhalt erlassen.
 1
 
-VI. Rechtspflege
 § 17
 
-Rechtsmittel
+Einhaltung der Bestimmungen über Kindertagesstätten mit Betreuungsbeiträgen
 
-Gegen kantonale Verfügungen, welche gemäss diesem Gesetz und dessen Ausführungsbestimmungen ergehen, steht den Betroffenen nach den Bestimmungen des Gesetzes betreffend die Organisation
-des Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22. April 1976 ein Rekursrecht
-an das zuständige Departement zu.
+Das zuständige Departement überprüft, ob die Kindertagesstätten mit Betreuungsbeiträgen die Anforderungen erfüllen und die vorstehenden Pflichten einhalten.
+2
+Werden die Anforderungen nicht mehr erfüllt oder die Pflichten nicht eingehalten, so fordert das zu ständige Departement die Kindertagesstätte auf, unverzüglich die nötigen Massnahmen zu treffen.
+3
+Sind die Massnahmen erfolglos geblieben oder erscheinen sie von vornherein ungenügend, so entzieht das zuständige Departement der Kindertagesstätte die Berechtigung, Plätze mit Betreuungsbeiträgen anzubieten.
 1
-
-20)
-
-§ 15 in der Fassung von § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009, SG 890.700;
-Ratschlag Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
 
 4
 
-Tagesbetreuungsgesetz
+815.100
+§ 18
+
+Investitionsbeiträge, Anschubfinanzierung und Beiträge an die Liegenschaftskosten
+
+Der Kanton oder die Gemeinden können Kindertagesstätten, die Plätze mit Betreuungsbeiträgen anbieten wollen, oder Kindertagesstätten mit Betreuungsbeiträgen Investitionsbeiträge und Beiträge zur
+Anschubfinanzierung gewähren.
+2
+Der Kanton oder die Gemeinden können Kindertagesstätten, deren Liegenschaftskosten nachgewiesen und begründet überdurchschnittlich hoch sind, Beiträge an die Liegenschaftskosten gewähren.
+1
+
+3. Tagesfamilien mit Betreuungsbeiträgen
+§ 19
+
+Anforderungen an Tagesfamilien mit Betreuungsbeiträgen
+
+Betreuungsbeiträge werden für Kinder in Tagesfamilien ausgerichtet, wenn die Tagesfamilien einer
+Tagesfamilienorganisation mit Leistungsvereinbarung angeschlossen sind.
+1
+
+§ 20
+
+Zusammenarbeit mit Tagesfamilienorganisationen
+
+Das zuständige Departement oder die Gemeinden schliessen mit geeigneten Organisationen eine
+Leistungsvereinbarung ab.
+2
+Das zuständige Departement oder die Gemeinden können einen Beitrag an den Aufwand der Geschäftsstelle der Tagesfamilienorganisationen gewähren.
+1
+
+IV. Aufgabenteilung, Planung und Vollzug
+§ 21
+
+Aufgabenteilung zwischen dem Kanton und den Gemeinden Bettingen und Riehen
+
+Der Wohnsitz des Kindes ist massgebend für die Finanzierung der Betreuungsbeiträge sowie der zusätzlichen Beiträge für spezielle Betreuungszeiten und Härtefälle gemäss § 8 Abs. 3.
+2
+Der Standort der Kindertagesstätte ist massgebend für die Finanzierung der Investitionsbeiträge, die
+Anschubfinanzierung und Beiträge an die Liegenschaftskosten gemäss § 18.
+3
+Die weitere Aufgabenteilung zwischen dem Kanton und den Gemeinden wird zwischen dem zuständigen Departement und den Gemeinden vertraglich geregelt.
+4
+Die Gemeinden können weitere Leistungen finanzieren.
+5
+Aufgaben der Einwohnergemeinde der Stadt Basel werden durch die kantonalen Organe und Behör den besorgt.
+1
+
+§ 22
+
+Planung und Berichterstattung
+
+Das zuständige Departement beziehungsweise die zuständigen Stellen der Gemeinden planen und
+entwickeln die Leistungen im Sinne dieses Gesetzes und stellen eine bedarfsgerechte Weiterentwicklung des Angebots sicher.
+2
+Sie beziehen die Leistungserbringenden und weitere betroffene Kreise ein.
+3
+Die Leistungserbringenden stellen dem zuständigen Departement die erforderlichen Informationen
+sowie die notwendigen Kennzahlen für statistische Erhebungen zum Angebot und zu den Leistungen
+zur Verfügung.
+4
+Das zuständige Departement berichtet periodisch über die Entwicklung des Angebots und der Leis tungen.
+1
+
+§ 23
+
+Vollzug
+
+Das zuständige Departement beziehungsweise die zuständigen Stellen der Gemeinden vollziehen die
+Aufgaben dieses Gesetzes, sofern sie nicht ausdrücklich einer anderen Behörde zugeordnet sind.
+2
+Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
+1
+
+5
 
 815.100
+V. Datenbearbeitung und Schweigepflicht
+§ 24
 
-Die Gemeinden ordnen das Rekursverfahren selber. Gegen letztinstanzliche Verfügungen der zuständigen Gemeindebehörden kann gemäss den Bestimmungen des Gemeindegesetzes und des Gesetzes
-betreffend die Organisation des Regierungsrates und der Verwaltung an den Regierungsrat rekurriert
-werden.
+Datenbearbeitung
+
+Das zuständige Departement und die zuständigen Stellen der Gemeinden können im Rahmen ihrer
+gesetzlichen Aufgabenerfüllung, wozu namentlich die Planung, die Kontrolle und die Überprüfung der
+Wirksamkeit der Tagesbetreuungsangebote im Kanton sowie die Information der Öffentlichkeit dar über und die Information, Beratung und Unterstützung der Eltern gehören, gemäss den Bestimmungen
+des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG)
+vom 9. Juni 2010 sowie des Harmonisierungsgesetzes Sozialleistungen Personendaten bearbeiten.
 2
+Sie können Kindertagesstätten, Tagesfamilien sowie Tagesfamilienorganisationen Personendaten bekanntgeben, soweit dies zu ihrer Aufgabenerfüllung erforderlich beziehungsweise, bei besonderen Personendaten, zwingend notwendig ist.
+1
+
+§ 25
+
+Schweigepflicht
+
+Mitarbeitende in Kindertagesstätten und Tagesfamilien sind in Bezug auf Tatsachen, die ihnen in dieser Eigenschaft bekannt werden, zur Verschwiegenheit gegenüber Dritten verpflichtet.
+2
+Die Schweigepflicht gilt nicht:
+a)
+sofern die gesetzliche Vertretung eines betreuten Kindes in eine Auskunftserteilung ein gewilligt hat;
+b)
+gegenüber den Schulen im Rahmen der fachlich erforderlichen Zusammenarbeit;
+c)
+gegenüber Mitarbeitenden der Aufsichtsbehörde und der Beratungs- und Vermittlungsstellen sowie der Kindes- und Erwachsenenschutzbehörde;
+d)
+bei einer gesetzlichen Auskunfts- oder Anzeigepflicht.
+1
+
+VI. Rechtspflege
+§ 26
+
+Rechtsmittel
+
+Verfügungen, die in Anwendung dieses Gesetzes ergehen, können im Kanton nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons
+Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher angefochten werden, in den Gemeinden nach den
+Bestimmungen der Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
+1
 
 VII. Übergangs- und Schlussbestimmungen
-§ 18
-1
+§ 27
 
 Übergangsbestimmungen
 
-Aktuelle Subventionsverhältnisse können bis zu deren zeitlichem Ablauf bestehen bleiben.
-
-§ 19
-
-Inkrafttreten
-
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 21)
+Nach bisherigem Recht erteilte Bewilligungen bleiben gültig. Änderung, Entzug und Erlöschen richten sich nach neuem Recht.
+2
+Hängige Bewilligungsgesuche werden nach neuem Recht beurteilt.
+3
+Nach bisherigem Recht subventionierte oder mitfinanzierte Tagesheime gelten als Kindertagesstätten
+mit Betreuungsbeiträgen und werden vom zuständigen Departement im Informationssystem aufgenommen.
 1
 
-21)
+Schlussbestimmung
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den
+Zeitpunkt des Inkrafttretens 2). Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003 aufgehoben.
+2)
 
-Wirksam seit 1. 1. 2004.
+In Kraft seit 1. Januar 2022
 
-5
+6
