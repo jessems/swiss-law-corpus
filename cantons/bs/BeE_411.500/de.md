@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 411.500"
 title: "Vertrag betreffend die Zusammenarbeit der Gemeinden Bettingen und Riehen für den Betrieb und die Finanzierung ihrer Schulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/187333/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/240869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5144"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Riehen für den Betrieb und die Finanzierung ihrer Schulen
 (Schulvertrag)
 1)
 
-Vom 6. Januar 2009 (Stand 1. August 2019)
+Vom 6. Januar 2009 (Stand 1. Januar 2022)
 Die Einwohnergemeinde Bettingen, vertreten durch den Gemeinderat, nachstehend Bettingen genannt, handelnd unter dem Vorbehalt der Genehmigung durch die Gemeindeversammlung,
 und
 die Einwohnergemeinde Riehen, vertreten durch den Gemeinderat, nachstehend Riehen genannt,
@@ -28,12 +28,12 @@ und der Vereinbarung zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen
 betreffend die kommunale Primarstufe (Schulvereinbarung) vom 23. Februar 2016 5) betreffend die
 Zusammenarbeit der beiden Gemeinden für den Betrieb und die Finanzierung der öffentlichen Schulen
 der Gemeinden Bettingen und Riehen was folgt:
-betreffend die Zusammenarbeit der beiden Gemeinden für den Betrieb und die Finanzierung der öffentlichen Schulen der Gemeinden Bettingen und Riehen was folgt: 6)
+betreffend die Zusammenarbeit der beiden Gemeinden für den Betrieb und die Finanzierung der öffentlichen Schulen der Gemeinden Bettingen und Riehen was folgt: *
 
 1. Allgemeines
 1.1. Zweck und Begriff
 § 1
-Mit diesem Vertrag regeln die Gemeinden Bettingen und Riehen die Führung, Organisation und Finanzierung ihrer gemeinsamen öffentlichen Schulen sowie die Erfüllung weiterer, in engem Zusam menhang mit ihren Schulen stehender Aufgaben.
+Mit diesem Vertrag regeln die Gemeinden Bettingen und Riehen die Führung, Organisation und Finanzierung ihrer gemeinsamen öffentlichen Schulen sowie die Erfüllung weiterer, in engem Zusammenhang mit ihren Schulen stehender Aufgaben.
 2
 Mit dem nachfolgend verwendeten Begriff Gemeindeschulen werden Kindergarten und Primarschule
 zusammengefasst.
@@ -41,32 +41,28 @@ zusammengefasst.
 
 1.2. Rechtliche Grundlagen
 § 2
-Gestützt auf den vorliegenden Schulvertrag und im Rahmen der kantonalen Vorgaben für die Volksschule ergeben sich die weiteren rechtlichen Ausführungsbestimmungen aus dem kommunalen Schul recht der Gemeinde Riehen. 7)
+Gestützt auf den vorliegenden Schulvertrag und im Rahmen der kantonalen Vorgaben für die Volksschule ergeben sich die weiteren rechtlichen Ausführungsbestimmungen aus dem kommunalen Schulrecht der Gemeinde Riehen. *
 1
 
 1.3. Schulstandorte und Zuweisung der Schülerinnen und Schüler
 § 3
 1
+2
 
 1)
 2)
 3)
 4)
 5)
-6)
-7)
-8)
 
-In Bettingen wird ein Schulstandort mit Primarstufe und Tagesstruktur gewährleistet. 8)
+In Bettingen wird ein Schulstandort mit Primarstufe und Tagesstruktur gewährleistet. *
+In Riehen bestehen mehrere Schulstandorte mit Primarstufe und Tagesstruktur. *
 Von der Einwohnergemeindeversammlung Bettingen genehmigt am 31. 3. 2009.
 SG 111.100.
 SG 170.100.
 SG 410.100. Massgeblich sind namentlich die Änderungen des Schulgesetzes vom 6. 6. 2007 und vom 20. 2. 2008, mit Wirksamkeit per 1. 8.
 2009.
-SG 412.100. / BeE 412.100. / RiE 412.100.
-Fassung vom 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
+SG 412.100 / BeE 412.100 / RiE 412.100.
 
 1
 
@@ -74,12 +70,10 @@ Schulvertrag mit Riehen
 
 BeE 411.500
 
-In Riehen bestehen mehrere Schulstandorte mit Primarstufe und Tagesstruktur. 9)
-3
 Im Interesse einer optimalen Auslastung der Schulhäuser können Schülerinnen und Schüler auch ei nem Schulstandort in der jeweils anderen Gemeinde zugewiesen werden.
 4
 In Ausnahmefällen können Schülerinnen und Schüler aus Basel, anderen Kantonen oder dem Ausland aufgenommen werden. Die Aufnahmebedingungen werden separat geregelt.
-2
+3
 
 2. Organisation und Zuständigkeiten
 2.1. Organisation
@@ -89,15 +83,16 @@ zur Vorbereitung politischstrategischer Entscheide setzen die beiden Gemeinderä
 2
 Die Gemeindeschulen sind organisatorisch in die Gemeindeverwaltung Riehen eingegliedert. Für die
 Organisation und das Personalwesen gelten die rechtlichen Bestimmungen der Gemeinde Riehen, soweit dieser Vertrag nichts anderes vorsieht. Die Führungsverantwortung für das operative Geschäft
-liegt bei der Leitung Gemeindeschulen. 10)
+liegt bei der Leitung Gemeindeschulen. *
 3
-Die Organisation für die Gemeindeschulen ist im Anhang 1 zu diesem Vertrag abgebildet. 11)
+Die Organisation für die Gemeindeschulen ist im Anhang 1 zu diesem Vertrag abgebildet. *
 1
 
 2.2. Zuständigkeiten und Aufgaben
+2.2.1. Gemeinderäte Bettingen und Riehen *
 § 5
 
-2.2.1 Gemeinderäte Bettingen und Riehen
+*
 
 Die Gemeinderäte Bettingen und Riehen sind im Rahmen der kantonalen Vorgaben zuständig für die
 politisch-strategische Führung der Gemeindeschulen. Sie haben im Einzelnen namentlich folgende
@@ -105,49 +100,38 @@ gemeinsame Aufgaben:
 1.
 Festlegung der Schulstandorte
 2.
-Planung der finanziellen Mittel der Gemeindeschulen zuhanden der Gemeindeversammlung
-Bettingen bzw. des Einwohnerrats Riehen
+Planung der finanziellen Mittel der Gemeindeschulen zuhanden der Gemeindeversammlung Bettingen bzw. des Einwohnerrats Riehen
 3.
-Abnahme der Jahresrechnung der Gemeindeschulen zuhanden der Gemeindeversammlung
-Bettingen bzw. des Einwohnerrats Riehen
-4. 12) …
-5. 13) Genehmigung der Leistungsvereinbarungen mit Dritten
-6. 14) Genehmigung der Vereinbarung mit dem Kanton betreffend die kommunalen Kindergärten
-und Primarschulen 15)
+Abnahme der Jahresrechnung der Gemeindeschulen zuhanden der Gemeindeversammlung Bettingen bzw. des Einwohnerrats Riehen
+4. *
+…
+5. *
+Genehmigung der Leistungsvereinbarungen mit Dritten
+6. *
+Genehmigung der Vereinbarung mit dem Kanton betreffend die kommunalen Kindergärten und Primarschulen 6)
 7.
 Einsetzung des Schulausschusses Bettingen / Riehen
-16)
-8.
+8. *
 …
 9.
 Ernennung der Schulrekurskommission und Genehmigung ihrer Entschädigungsregelung.
 1
 
 Die Gemeinderäte Bettingen und Riehen ernennen auf eine Amtsdauer von vier Jahren die Schulräte
-für die Schulstandorte in der eigenen Gemeinde, soweit sie nicht von der betreffenden Schule oder
-vom Elternrat in den Schulrat delegiert werden. Parteien, Institutionen und Einzelpersonen können
-dem zuständigen Gemeinderat Kandidatinnen und Kandidaten für den Schulrat vorschlagen. 17)
+für die Schulstandorte in der eigenen Gemeinde, soweit sie nicht von der betreffenden Schule, vom Elternrat, der Gemeindeversammlung Bettingen oder der zuständigen Sachkommission des Einwohnerrats Riehen in den Schulrat delegiert werden. Parteien, Institutionen und Einzelpersonen können dem
+zuständigen Gemeinderat Kandidatinnen und Kandidaten für den Schulrat vorschlagen. *
+3
+Im Übrigen richten sich die Zuständigkeiten der Gemeinderäte nach § 32 der Gemeindeordnung der
+Einwohnergemeinde Bettingen 7) bzw. § 24 der Gemeindeordnung der Einwohnergemeinde Riehen 8).
 2
 
-9)
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
+6)
+7)
+8)
 
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Aufgehoben am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
 SG 412.100 / BeE 412.100 / RiE 412.100.
-Aufgehoben am 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Fassung vom 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
+BeE 111.100.
+RiE 111.100.
 
 2
 
@@ -155,54 +139,85 @@ Schulvertrag mit Riehen
 
 BeE 411.500
 
-Im Übrigen richten sich die Zuständigkeiten der Gemeinderäte nach § 32 der Gemeindeordnung der
-Einwohnergemeinde Bettingen 18) bzw. § 24 der Gemeindeordnung der Einwohnergemeinde Riehen 19).
+2.2.1bis. Gemeindeversammlung Bettingen und zuständige Sachkommission des Einwohnerrats
+Riehen *
+§ 5a *
+Die Gemeindeversammlung Bettingen kann eine Person in den Schulrat des Schulstandorts in der
+eigenen Gemeinde delegieren.
+2
+Die Wahl erfolgt pro Amtsperiode der Schulräte gemäss den Regelungen der Gemeindeordnung der
+Einwohnergemeinde Bettingen. Parteien, Institutionen und Einzelpersonen können Kandidatinnen und
+Kandidaten für den Schulrat vorschlagen. Eine Wiederwahl ist möglich.
 3
+Die für die Gemeindeschulen zuständige Sachkommission des Einwohnerrats Riehen kann pro Amtsperiode der Schulräte je ein Mitglied aus ihrer Sachkommission in die Schulräte der Schulstandorte in
+der eigenen Gemeinde delegieren. Eine Wiederwahl ist möglich.
+4
+Die Delegierten gemäss Abs. 1 und 3 dürfen weder eigene Kinder in der Schule noch verwandt schaftliche oder partnerschaftliche Beziehungen zu Schulleitungsmitgliedern der Schule haben.
+5
+Tritt eine Delegierte oder ein Delegierter während der Amtsperiode der Schulräte zurück, können die
+Gemeindeversammlung Bettingen bzw. die zuständige Sachkommission des Einwohnerrats Riehen eine Nachwahl bis zum Ende der laufenden Amtsperiode vornehmen.
+6
+Die Regelungen des Kantons und der Gemeinde Riehen zu den Aufgaben, Rechten und Pflichten sowie und Entschädigungen der externen Schulratsmitglieder gelten auch für die Delegierten.
+1
 
+2.2.2. Schulausschuss Bettingen / Riehen *
 § 6
 
-2.2.2 Schulausschuss Bettingen / Riehen
+*
 
 Der Schulausschuss setzt sich aus je einem Mitglied der Gemeinderäte Bettingen und Riehen sowie
-aus den beiden zuständigen leitenden Mitarbeitenden der Gemeindeverwaltungen Bettingen und Rie hen zusammen. Er kann für einzelne Themen aus dem Schulbereich die zuständigen Fachleute der
-Gemeinden zur Beratung beiziehen. 20)
+aus den beiden zuständigen leitenden Mitarbeitenden der Gemeindeverwaltungen Bettingen und Riehen zusammen. Er kann für einzelne Themen aus dem Schulbereich die zuständigen Fachleute der
+Gemeinden zur Beratung beiziehen. *
 2
 Der Schulausschuss ist zuständig für die Koordination zwischen Bettingen und Riehen. Er bereitet
 die von beiden Gemeinderäten zu beschliessenden Geschäfte betreffend die Gemeindeschulen vor, insbesondere grundsätzliche strategische Entscheide im Rahmen der Gemeindeautonomie. Er berät und
-entscheidet zudem die ihm durch die Verwaltung unterbreiteten Fragen und Vorschläge und unterstützt sie in ihren Aufgaben. 21)
+entscheidet zudem die ihm durch die Verwaltung unterbreiteten Fragen und Vorschläge und unterstützt sie in ihren Aufgaben. *
 3
-Er genehmigt die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Schulleitungen. 22)
+Er genehmigt die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Schulleitungen. *
 4
 Der Schulausschuss trifft sich in regelmässigen Abständen, mindestens jedoch einmal pro Quartal.
 1
 
+2.2.3. Zuständige Verwaltungsabteilung der Gemeindeverwaltung Riehen *
 § 7
 
-2.2.3 Zuständige Verwaltungsabteilung der Gemeindeverwaltung Riehen
+*
 
 Die zuständige Verwaltungsabteilung der Gemeindeverwaltung Riehen setzt die politisch-strategischen Entscheide der Gemeinderäte um und ist für die operative Abwicklung sämtlicher Aufgaben
 betreffend die Gemeindeschulen zuständig.
 2
 Die zuständige Abteilungsleitung hat als Verantwortliche für das Produkt, welches die Primarstufe
-und Tagesstrukturen betrifft, folgende Aufgaben: 23)
-a) 24) Sie ist zuständig für den Betrieb der Gemeindeschulen.
-b) 25) Sie sorgt für die Umsetzung der fachlichen Vorgaben und Anweisungen des Kantons und des
-Schulausschusses an den einzelnen Schulstandorten der Gemeindeschulen.
-c) 26) Sie sorgt für die Koordination der Dienstleistungen der übrigen Verwaltungsabteilungen zugunsten der Gemeindeschulen.
+und Tagesstrukturen betrifft, folgende Aufgaben: *
+a) *
+Sie ist zuständig für den Betrieb der Gemeindeschulen.
+b) *
+Sie sorgt für die Umsetzung der fachlichen Vorgaben und Anweisungen des Kantons und
+des Schulausschusses an den einzelnen Schulstandorten der Gemeindeschulen.
+c) *
+Sie sorgt für die Koordination der Dienstleistungen der übrigen Verwaltungsabteilungen
+zugunsten der Gemeindeschulen.
 1
 
-Im Übrigen ergeben sich die Zuständigkeiten und Aufgaben aus dem Organisations- und dem Personalrecht sowie dem Schulrecht der Gemeinde Riehen. 27)
-4
-Die Abteilungsleitung informiert den Schulausschuss mindestens einmal pro Semester über den operativen Schulbetrieb. 28)
 3
 
-§ 8 29)
+Schulvertrag mit Riehen
 
-2.2.4 Leitung Gemeindeschulen
+BeE 411.500
 
+Im Übrigen ergeben sich die Zuständigkeiten und Aufgaben aus dem Organisations- und dem Personalrecht sowie dem Schulrecht der Gemeinde Riehen. *
+4
+Die Abteilungsleitung informiert den Schulausschuss mindestens einmal pro Semester über den ope rativen Schulbetrieb. *
+3
+
+2.2.4. *
+§ 8*
+
+…
+
+2.2.5. Gemeinsame Schulrekurskommission *
 § 9
 
-2.2.5 Gemeinsame Schulrekurskommission
+*
 
 Die Gemeinderäte Bettingen und Riehen wählen auf eine Amtszeit von vier Jahren eine fünfköpfige,
 weisungsunabhängige Schulrekurskommission.
@@ -211,105 +226,37 @@ Sie beurteilt Schulrekurse gemäss § 18 dieses Vertrags.
 3
 Sie setzt sich wie folgt zusammen:
 – eine Präsidentin oder ein Präsident mit einer juristischen Ausbildung;
-1
-
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-
-BeE 111.100.
-RiE 111.100.
-Fassung vom 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Fassung vom 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Eingefügt am 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Eingefügt am 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Eingefügt am 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Eingefügt am 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Eingefügt am 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-Aufgehoben am 18. März 2019, in Kraft seit 1. August 2019 (KB 22.06.2019)
-
-3
-
-Schulvertrag mit Riehen
-
-BeE 411.500
-
 – vier Mitglieder, die über ausgewiesene fachliche und/oder breite Erfahrung im Schulbereich verfügen, wovon ein Mitglied die Stellvertretung für das Präsidium übernimmt.
 4
 Das juristische Sekretariat der Schulrekurskommission besorgt der Fachbereich Recht der Gemeinde
-Riehen. 30)
+Riehen. *
 5
-Die Mitglieder der Gemeinderäte, Lehr- und Fachpersonen der Gemeindeschulen sowie die Mitarbei terinnen oder Mitarbeiter der Gemeindeverwaltungen Bettingen und Riehen sind nicht wählbar. 31)
+Die Mitglieder der Gemeinderäte, Lehr- und Fachpersonen der Gemeindeschulen sowie die Mitarbeiterinnen oder Mitarbeiter der Gemeindeverwaltungen Bettingen und Riehen sind nicht wählbar. *
+1
 
 3. Massgebliches Personalrecht
 § 10
 Die Lehr- und Fachpersonen und die weiteren Mitarbeitenden der Gemeindeschulen sind Angestellte
 der Gemeinde Riehen. Massgeblich sind das Personal- und Lohnrecht sowie das Schulrecht der
-Gemeinde Riehen. 32)
+Gemeinde Riehen. *
 1
 
-4. Schulliegenschaften 33)
-4.1. … 34)
+4. Schulliegenschaften *
+4.1. … *
 § 11
 Die Schulliegenschaften sind im Eigentum der jeweiligen Standortgemeinde. In Einzelfällen können
-weitere notwendige Schulliegenschaften gemietet werden. 35)
+weitere notwendige Schulliegenschaften gemietet werden. *
 2
-Die Schulräumlichkeiten werden den Gemeindeschulen mietweise gemäss Anhang 2 überlassen. 36)
+Die Schulräumlichkeiten werden den Gemeindeschulen mietweise gemäss Anhang 2 überlassen. *
 3
-Die Gemeinden wenden für ihre Schulliegenschaften vergleichbare Standards betreffend den bauli chen und betrieblichen Unterhalt an. Sie orientieren sich dabei an den kantonalen pädagogischen Konzepten und an den vom Kanton definierten Raumstandards. Der Schulausschuss definiert im Rahmen
-der Umsetzung die Standards aus schulischer Sicht und sorgt für die entsprechende Koordination. 37)
+Die Gemeinden wenden für ihre Schulliegenschaften vergleichbare Standards betreffend den baulichen und betrieblichen Unterhalt an. Sie orientieren sich dabei an den kantonalen pädagogischen Konzepten und an den vom Kanton definierten Raumstandards. Der Schulausschuss definiert im Rahmen
+der Umsetzung die Standards aus schulischer Sicht und sorgt für die entsprechende Koordination. *
 4
 Jede Gemeinde ist für die Investitionen und den baulichen Unterhalt ihrer Schulliegenschaften zuständig. Die entsprechenden Kosten fliessen via interne Mieten in die Schulrechnung gemäss § 13
-ein. 38)
+ein. *
 5
-Für die Kosten des betrieblichen Unterhalts kommt § 13 zur Anwendun 39)
+Für die Kosten des betrieblichen Unterhalts kommt § 13 zur Anwendun *
 1
-
-4.2. … 40)
-§ 12
-… 41)
-2
-Über das Schulmobiliar und -material besteht ein Inventar. Dieses wird regelmässig aktualisiert. 42)
-1
-
-30)
-31)
-32)
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Aufgehoben am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Eingefügt am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Eingefügt am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Eingefügt am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Eingefügt am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Aufgehoben am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Aufgehoben am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
 
 4
 
@@ -317,25 +264,33 @@ Schulvertrag mit Riehen
 
 BeE 411.500
 
-5. Schulrechnung 43)
-5.1. Grundsatz 44)
+4.2. … *
+§ 12
+1
+2
+
+…*
+Über das Schulmobiliar und -material besteht ein Inventar. Dieses wird regelmässig aktualisiert. *
+
+5. Schulrechnung *
+5.1. Grundsatz *
 § 13
 Zuständig für die Schulrechnung ist die Gemeindeverwaltung Riehen. Die Kosten des laufenden
 Schulbetriebs, insbesondere die Personal- und Sachkosten, einschliesslich Mieten für die Schulliegenschaften sowie Sitzungsgelder bzw. Entschädigungen der Schulrekurskommission und der Schulräte
-werden der Schulrechnung belastet. 45)
+werden der Schulrechnung belastet. *
 2
 Bei gemeindeeigenen Schulliegenschaften (Bettingen und Riehen) richtet sich die Festsetzung der
-kalkulatorischen Mietzinse nach dem zwischen den Gemeinden vereinbarten Verrechnungsmodus gemäss § 11 Abs. 2 bzw. Anhang 2. 46)
+kalkulatorischen Mietzinse nach dem zwischen den Gemeinden vereinbarten Verrechnungsmodus gemäss § 11 Abs. 2 bzw. Anhang 2. *
 3
 Neu- und Ersatzanschaffungen von Mobiliar und Material werden der Schulrechnung belastet. Wird
-Schulmobiliar oder Schulmaterial einem anderen Verwendungszweck zugeführt, sind die entsprechenden Erlöse der Schulrechnung gutzuschreiben. 47)
+Schulmobiliar oder Schulmaterial einem anderen Verwendungszweck zugeführt, sind die entsprechenden Erlöse der Schulrechnung gutzuschreiben. *
 4
-… 48)
+…*
 1
 
 5.2. Budgetierung
 § 14
-Riehen stellt Bettingen bis jeweils 31. Juli die provisorischen Zahlen für die Budgetierung des Folgejahrs zur Verfügung. 49)
+Riehen stellt Bettingen bis jeweils 31. Juli die provisorischen Zahlen für die Budgetierung des Folgejahrs zur Verfügung. *
 2
 Das vom Gemeinderat Riehen im Rahmen des Politikplans bis jeweils 31. Oktober verabschiedete
 Budget enthält die definitiven Planzahlen.
@@ -343,7 +298,7 @@ Budget enthält die definitiven Planzahlen.
 
 5.3. Kostenteiler
 § 15
-Im Sinn einer gemeinsamen Finanzierung werden sämtliche Aufwendungen und Erlöse der Gemeindeschulen im Verhältnis der Anzahl Schülerinnen und Schüler auf die beiden Gemeinden verteilt. 50)
+Im Sinn einer gemeinsamen Finanzierung werden sämtliche Aufwendungen und Erlöse der Gemeindeschulen im Verhältnis der Anzahl Schülerinnen und Schüler auf die beiden Gemeinden verteilt. *
 2
 Massgebend für die Aufteilung der Kosten des laufenden Kalenderjahres sind die Zahl der Schülerin nen und Schüler und ihr Wohnsitz. Als Stichtag gilt der 1. September des betreffenden Jahres.
 1
@@ -358,24 +313,6 @@ Die provisorische Jahresrechnung der Gemeindeschulen wird Bettingen bis spätest
 des Folgejahres zugestellt.
 1
 
-43)
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Aufgehoben am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-
 5
 
 Schulvertrag mit Riehen
@@ -384,13 +321,13 @@ BeE 411.500
 
 6. Information
 § 17
-Die zuständige Verwaltungsabteilung der Gemeindeverwaltung Riehen informiert den Schulausschuss Bettingen / Riehen über den Geschäftsgang der Gemeindeschulen sowie über allfällige Neue rungen und Änderungen. 51)
+Die zuständige Verwaltungsabteilung der Gemeindeverwaltung Riehen informiert den Schulausschuss Bettingen / Riehen über den Geschäftsgang der Gemeindeschulen sowie über allfällige Neue rungen und Änderungen. *
 2
 Riehen verpflichtet sich, sämtliche Änderungen oder Neuerungen von Erlassen, welche die Gemeindeschulen betreffen (Ordnungen, Reglemente und Weisungen) vor der definitiven Verabschiedung
 Bettingen zur Vernehmlassung zu unterbreiten.
 3
 Bettingen ist berechtigt, in die Schulrechnung sowie in alle dazu gehörenden Belege und Berichte
-Einsicht zu nehmen und Bemerkungen oder Beanstandungen anzubringen. 52)
+Einsicht zu nehmen und Bemerkungen oder Beanstandungen anzubringen. *
 1
 
 7. Schulrekurse
@@ -402,16 +339,16 @@ sind, kann Rekurs an die Schulrekurskommission ergriffen werden.
 Das Rekursverfahren wird in der Schulordnung geregelt.
 3
 Die Entscheide der Schulrekurskommission gelten als Entscheide der Gemeindebehörden im Sinne
-von § 60 der Gemeindeordnung Bettingen 53) und § 8 der Gemeindeordnung Riehen 54).
+von § 60 der Gemeindeordnung Bettingen 9) und § 8 der Gemeindeordnung Riehen 10).
 4
 Gegen diese Entscheide kann gemäss kantonalen Bestimmungen Rekurs an den Regierungsrat ergriffen werden.
 1
 
 8. Beilegung von Streitigkeiten
 § 19
-Streitigkeiten aus diesem Vertrag sollen möglichst unter Ausschluss des Rechtswegs beigelegt wer den. Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bestehendes Schiedsgericht. Jede Partei bezeichnet von Fall zu Fall eine Schiedsrichterin oder einen Schiedsrichter, die zusammen ihre Vorsitzende bzw. ihren Vorsitzenden bestimmen. Können sie sich hierüber nicht einigen,
+Streitigkeiten aus diesem Vertrag sollen möglichst unter Ausschluss des Rechtswegs beigelegt werden. Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bestehendes Schiedsgericht. Jede Partei bezeichnet von Fall zu Fall eine Schiedsrichterin oder einen Schiedsrichter, die zusammen ihre Vorsitzende bzw. ihren Vorsitzenden bestimmen. Können sie sich hierüber nicht einigen,
 so wird das Präsidium durch die Präsidentin bzw. den Präsidenten des baselstädtischen Verwaltungsgerichts bezeichnet. Im Übrigen gelten die Bestimmungen der Schweizerischen Zivilprozessordnung
-(Zivilprozessordnung, ZPO) vom 19. Dezember 2008 55) zur Schiedsgerichtsbarkeit. 56)
+(Zivilprozessordnung, ZPO) vom 19. Dezember 2008 11) zur Schiedsgerichtsbarkeit. *
 1
 
 9. Dauer des Vertrags, Vertragsanpassungen, Vertragsauflösung
@@ -420,21 +357,20 @@ Dieser Vertrag wird auf unbestimmte Zeit abgeschlossen. Er kann im gegenseitigen
 oder unter Beachtung einer zweijährigen Kündigungsfrist auf Ende eines Schuljahres (31. Juli) schriftlich gekündigt werden.
 2
 Sollten sich die Verhältnisse grundlegend ändern, verpflichten sich beide Parteien, zu den erforderli chen Anpassungen Hand zu bieten.
+3
+Für den Fall einer Vertragsauflösung verpflichten sich beide Parteien, zu einer Nachfolgeregelung
+beizutragen, die einen nahtlosen Schulbetrieb für die Kinder von Bettingen und Riehen sicherstellt.
+Verpflichtungen aus dieser Vereinbarung bleiben für die zum Zeitpunkt der Auflösung in den Gemeindeschulen befindlichen Kinder bestehen, soweit dies im Interesse des Kindeswohls erforderlich ist und
+noch keine Anschlusslösung besteht. *
 1
 
-51)
-52)
-53)
-54)
-55)
-56)
+9)
+10)
+11)
 
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
 BeE 111.100.
 RiE 111.100.
 SR 272.
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
 
 6
 
@@ -442,16 +378,11 @@ Schulvertrag mit Riehen
 
 BeE 411.500
 
-Für den Fall einer Vertragsauflösung verpflichten sich beide Parteien, zu einer Nachfolgeregelung
-beizutragen, die einen nahtlosen Schulbetrieb für die Kinder von Bettingen und Riehen sicherstellt.
-Verpflichtungen aus dieser Vereinbarung bleiben für die zum Zeitpunkt der Auflösung in den Gemeindeschulen befindlichen Kinder bestehen, soweit dies im Interesse des Kindeswohls erforderlich ist und
-noch keine Anschlusslösung besteht. 57)
+Die gemäss Ziff. 4.2 eingebrachten Betriebsmittel bzw. deren Ersatzanschaffungen oder der entsprechende Geldwert gehen zurück an die betreffende Vertragspartei. *
 4
-Die gemäss Ziff. 4.2 eingebrachten Betriebsmittel bzw. deren Ersatzanschaffungen oder der entsprechende Geldwert gehen zurück an die betreffende Vertragspartei. 58)
-3
 
-10. Übergangsbestimmungen 59)
-§ 20a 60)
+10. Übergangsbestimmungen *
+§ 20a *
 Die Gemeinde Bettingen trägt bis zum Übergang des Eigentums an der Schulliegenschaft die vom
 Kanton in Rechnung gestellten Mietkosten sowie die Kosten für den betrieblichen Unterhalt. Die
 Kosten für den betrieblichen Unterhalt werden der Schulrechnung direkt belastet. Die Mietkosten
@@ -488,17 +419,1451 @@ Genehmigt durch die Gemeindeversammlung Bettingen am: 31. März 2009.
 Genehmigt durch den Einwohnerrat Riehen am: 18. Februar 2009.
 Genehmigt durch den Regierungsrat des Kantons Basel-Stadt am: 5. Mai 2009.
 
-57)
-58)
-59)
-60)
-
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Eingefügt am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Fassung vom 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-Eingefügt am 7. November 2016, wirksam seit 1. Januar 2017 (KB 21.12.2016)
-
 7
+
+BeE 411.500
+
+Schulvertrag mit Riehen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+06.01.2009
+
+01.08.2009
+
+Erlass
+
+Erstfassung
+
+KB 28.02.2009
+
+07.11.2016
+
+01.01.2017
+
+Ingress
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 2 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 3 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 3 Abs. 2
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 4 Abs. 2
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 4 Abs. 3
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 5 Abs. 1, lit. 4.
+
+aufgehoben
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 5 Abs. 1, lit. 5.
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 5 Abs. 1, lit. 6.
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 5 Abs. 2
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 6 Abs. 2
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 6 Abs. 3
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 8 Abs. 2
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 8 Abs. 3
+
+eingefügt
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 9 Abs. 4
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 9 Abs. 5
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 10 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+Titel 4.
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+Titel 4.1.
+
+aufgehoben
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 11 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 11 Abs. 2
+
+eingefügt
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 11 Abs. 3
+
+eingefügt
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 11 Abs. 4
+
+eingefügt
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 11 Abs. 5
+
+eingefügt
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+Titel 4.2.
+
+aufgehoben
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 12 Abs. 1
+
+aufgehoben
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 12 Abs. 2
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+Titel 5.
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+Titel 5.1.
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 13 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 13 Abs. 2
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 13 Abs. 3
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 13 Abs. 4
+
+aufgehoben
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 14 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 15 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 17 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 17 Abs. 3
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 19 Abs. 1
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 20 Abs. 3
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 20 Abs. 4
+
+eingefügt
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+Titel 10.
+
+geändert
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+§ 20a
+
+eingefügt
+
+KB 21.12.2016
+
+07.11.2016
+
+01.01.2017
+
+Anhang BeE 411.500 Anhang 2
+
+eingefügt
+
+KB 21.12.2016
+
+18.03.2019
+
+01.08.2019
+
+Ingress
+
+geändert
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 5 Abs. 1, lit. 8.
+
+aufgehoben
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 5 Abs. 2
+
+geändert
+
+KB 22.06.2019
+
+8
+
+BeE 411.500
+
+Schulvertrag mit Riehen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.03.2019
+
+01.08.2019
+
+§ 6 Abs. 1
+
+geändert
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 6 Abs. 2
+
+geändert
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 7 Abs. 2
+
+geändert
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 7 Abs. 2, lit. a)
+
+eingefügt
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 7 Abs. 2, lit. b)
+
+eingefügt
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 7 Abs. 2, lit. c)
+
+eingefügt
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 7 Abs. 3
+
+eingefügt
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§ 7 Abs. 4
+
+eingefügt
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+§8
+
+aufgehoben
+
+KB 22.06.2019
+
+18.03.2019
+
+01.08.2019
+
+Anhang BeE 411.500 Anhang
+
+Name und Inhalt geändert
+
+KB 22.06.2019
+
+28.09.2021
+
+01.01.2022
+
+Titel 2.2.1.
+
+eingefügt
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+§5
+
+Titel geändert
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+§ 5 Abs. 2
+
+geändert
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+Titel 2.2.1bis.
+
+eingefügt
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+§ 5a
+
+eingefügt
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+Titel 2.2.2.
+
+eingefügt
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+§6
+
+Titel geändert
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+Titel 2.2.3.
+
+eingefügt
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+§7
+
+Titel geändert
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+Titel 2.2.4.
+
+eingefügt
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+Titel 2.2.5.
+
+eingefügt
+
+KB 27.11.2021
+
+28.09.2021
+
+01.01.2022
+
+§9
+
+Titel geändert
+
+KB 27.11.2021
+
+9
+
+BeE 411.500
+
+Schulvertrag mit Riehen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+06.01.2009
+
+01.08.2009
+
+Erstfassung
+
+KB 28.02.2009
+
+Ingress
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+Ingress
+
+18.03.2019
+
+01.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 2 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 3 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 3 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 4 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 4 Abs. 3
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+Titel 2.2.1.
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+KB 27.11.2021
+
+§5
+
+28.09.2021
+
+01.01.2022
+
+Titel geändert
+
+KB 27.11.2021
+
+§ 5 Abs. 1, lit. 4.
+
+07.11.2016
+
+01.01.2017
+
+aufgehoben
+
+KB 21.12.2016
+
+§ 5 Abs. 1, lit. 5.
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 5 Abs. 1, lit. 6.
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 5 Abs. 1, lit. 8.
+
+18.03.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 22.06.2019
+
+§ 5 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 5 Abs. 2
+
+18.03.2019
+
+01.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 5 Abs. 2
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+KB 27.11.2021
+
+Titel 2.2.1bis.
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+KB 27.11.2021
+
+§ 5a
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+KB 27.11.2021
+
+Titel 2.2.2.
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+KB 27.11.2021
+
+§6
+
+28.09.2021
+
+01.01.2022
+
+Titel geändert
+
+KB 27.11.2021
+
+§ 6 Abs. 1
+
+18.03.2019
+
+01.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 6 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 6 Abs. 2
+
+18.03.2019
+
+01.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 6 Abs. 3
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+Titel 2.2.3.
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+KB 27.11.2021
+
+§7
+
+28.09.2021
+
+01.01.2022
+
+Titel geändert
+
+KB 27.11.2021
+
+§ 7 Abs. 2
+
+18.03.2019
+
+01.08.2019
+
+geändert
+
+KB 22.06.2019
+
+§ 7 Abs. 2, lit. a)
+
+18.03.2019
+
+01.08.2019
+
+eingefügt
+
+KB 22.06.2019
+
+§ 7 Abs. 2, lit. b)
+
+18.03.2019
+
+01.08.2019
+
+eingefügt
+
+KB 22.06.2019
+
+§ 7 Abs. 2, lit. c)
+
+18.03.2019
+
+01.08.2019
+
+eingefügt
+
+KB 22.06.2019
+
+§ 7 Abs. 3
+
+18.03.2019
+
+01.08.2019
+
+eingefügt
+
+KB 22.06.2019
+
+§ 7 Abs. 4
+
+18.03.2019
+
+01.08.2019
+
+eingefügt
+
+KB 22.06.2019
+
+Titel 2.2.4.
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+KB 27.11.2021
+
+§8
+
+18.03.2019
+
+01.08.2019
+
+aufgehoben
+
+KB 22.06.2019
+
+§ 8 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 8 Abs. 3
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+Titel 2.2.5.
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+KB 27.11.2021
+
+§9
+
+28.09.2021
+
+01.01.2022
+
+Titel geändert
+
+KB 27.11.2021
+
+§ 9 Abs. 4
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 9 Abs. 5
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 10 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+Titel 4.
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+Titel 4.1.
+
+07.11.2016
+
+01.01.2017
+
+aufgehoben
+
+KB 21.12.2016
+
+§ 11 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 11 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+§ 11 Abs. 3
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+10
+
+BeE 411.500
+
+Schulvertrag mit Riehen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 11 Abs. 4
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+§ 11 Abs. 5
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+Titel 4.2.
+
+07.11.2016
+
+01.01.2017
+
+aufgehoben
+
+KB 21.12.2016
+
+§ 12 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+aufgehoben
+
+KB 21.12.2016
+
+§ 12 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+Titel 5.
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+Titel 5.1.
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 13 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 13 Abs. 2
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 13 Abs. 3
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 13 Abs. 4
+
+07.11.2016
+
+01.01.2017
+
+aufgehoben
+
+KB 21.12.2016
+
+§ 14 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 15 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 17 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 17 Abs. 3
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 19 Abs. 1
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 20 Abs. 3
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 20 Abs. 4
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+Titel 10.
+
+07.11.2016
+
+01.01.2017
+
+geändert
+
+KB 21.12.2016
+
+§ 20a
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+Anhang BeE 411.500 Anhang
+
+18.03.2019
+
+01.08.2019
+
+Name und Inhalt geändert
+
+KB 22.06.2019
+
+Anhang BeE 411.500 Anhang 2
+
+07.11.2016
+
+01.01.2017
+
+eingefügt
+
+KB 21.12.2016
+
+11
 
 Anhang 1 BeE 411.500
 
