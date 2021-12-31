@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2021-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20210118/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20210118-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul commercio internazionale di diamanti grezzi
 
 (Ordinanza sui diamanti)
 
-del 29 novembre 2002 (Stato 18 gennaio 2021)
+del 29 novembre 2002 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -96,7 +96,7 @@ Tutti i documenti importanti concernenti il commercio con diamanti grezzi sono c
 
 <sup>1</sup> La SECO esegue i controlli. Può ordinare sequestri o confische.
 
-<sup>2</sup> I controlli al confine sono di competenza dell’Amministrazione federale delle <br>dogane.
+<sup>2</sup> I controlli al confine sono di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^10].
 
 ###### Art. 11 Disposizioni penali
 
@@ -112,7 +112,7 @@ Tutti i documenti importanti concernenti il commercio con diamanti grezzi sono c
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^10]
+…[^11]
 
 ###### Art. 13 Disposizione transitoria
 
@@ -128,35 +128,35 @@ Allegato
 
 # Elenco dei partecipanti
 
-| Angola | Mauritius |
+| Angola | Mali |
 |---|---|
-| Armenia | Messico |
-| Australia | Namibia |
-| Bangladesh | Norvegia |
-| Belarus | Nuova Zelanda |
-| Botswana | Panama |
-| Brasile | Regno Unito |
-| Cambogia | Repubblica Centrafricana |
-| Camerun | Repubblica del Congo |
-| Canada | Repubblica democratica del Congo |
-| Cina | Repubblica di Corea |
-| Costa d’Avorio | Russia |
-| Emirati arabi uniti | Sierra Leone |
+| Armenia | Mauritius |
+| Australia | Messico |
+| Bangladesh | Namibia |
+| Belarus | Norvegia |
+| Botswana | Nuova Zelanda |
+| Brasile | Panama |
+| Cambogia | Regno Unito |
+| Camerun | Repubblica Centrafricana |
+| Canada | Repubblica del Congo |
+| Cina | Repubblica democratica del Congo |
+| Costa d’Avorio | Repubblica di Corea |
+| Emirati arabi uniti | Russia |
+| Eswatini | Sierra Leone |
 | Gabon | Singapore |
 | Ghana | Sri Lanka |
 | Giappone | Stati Uniti d’America |
 | Guinea | Sudafrica |
 | Guyana | Svizzera |
-| India | Swaziland |
-| Indonesia | Tailandia |
-| Israele | Tanzania |
-| Kazakistan | Togo |
-| Laos | Turchia |
-| Lesotho | Ucraina |
-| Libano | Unione europea |
-| Liberia | Venezuela |
-| Malaysia | Vietnam |
-| Mali | Zimbabwe |
+| India | Tailandia |
+| Indonesia | Tanzania |
+| Israele | Togo |
+| Kazakistan | Turchia |
+| Laos | Ucraina |
+| Lesotho | Unione europea |
+| Libano | Venezuela |
+| Liberia | Vietnam |
+| Malaysia | Zimbabwe |
 
 Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
@@ -169,4 +169,5 @@ Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 [^7]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^8]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^9]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^10]: Le mod. possono essere consultate alla RU 2002 4357.
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^11]: Le mod. possono essere consultate alla RU 2002 4357.
