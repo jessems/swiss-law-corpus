@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordonnance de l'Assemblée fédérale du 3 octobre 2003 portant application de la loi sur le Parlement et relative à l'administration du Parlement (Ordonnance sur l'administration du Parlement, OLPA)"
 short: "OLPA"
 lang: "fr"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20191202/fr/xml/fedlex-data-admin-ch-eli-cc-2003-512-20191202-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-512-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’Assemblée fédérale <br>portant application de la loi sur le
 
 (Ordonnance sur l’administration du Parlement, OLPA)
 
-du 3 octobre 2003 (Etat le 2 décembre 2019)
+du 3 octobre 2003 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -143,7 +143,7 @@ Le député fournit aux Services du Parlement les indications suivantes sur le c
 - a. nom et prénom;
 - b. autres employeurs et nature des activités exercées pour eux;
 - c. adresse;
-- d. numéro d’assuré AVS.
+- d. numéro d’assuré AVS[^23].
 
 <sup>4</sup> Les Services du Parlement publient dans un registre le nom des députés et les indications relatives à leurs collaborateurs personnels visées à l’al. 3, let. a et b.
 
@@ -166,30 +166,30 @@ Au terme des délibérations portant sur un objet visé à l’art. 6, al. 4, ou
 
 <sup>6</sup> La consultation peut être soumise à certaines conditions, telle que l’anonymisation des données personnelles.
 
-###### Art. 8[^23] Autres documents[^24]
+###### Art. 8[^24] Autres documents[^25]
 
-<sup>1</sup> Les dispositions relatives aux destinataires des procès-verbaux des commissions, à la mise à disposition de ces derniers sur le réseau extranet et à la consultation de documents s’appliquent également aux documents des commissions autres que les procès-verbaux.[^25]
+<sup>1</sup> Les dispositions relatives aux destinataires des procès-verbaux des commissions, à la mise à disposition de ces derniers sur le réseau extranet et à la consultation de documents s’appliquent également aux documents des commissions autres que les procès-verbaux.[^26]
 
 <sup>2</sup> Les documents volumineux sont remis sur papier et mis à disposition sur le réseau extranet.
 
-<sup>3</sup> La commission peut déclassifier et publier des documents importants visés à l’al. 1 pour autant qu’aucun intérêt digne de protection ne s’y oppose. Dès la fin de ses délibérations, elle vérifie notamment si certains documents sont essentiels à la compréhension de ses propositions à l’intention du conseil.[^26]
+<sup>3</sup> La commission peut déclassifier et publier des documents importants visés à l’al. 1 pour autant qu’aucun intérêt digne de protection ne s’y oppose. Dès la fin de ses délibérations, elle vérifie notamment si certains documents sont essentiels à la compréhension de ses propositions à l’intention du conseil.[^27]
 
-<sup>4</sup> Avant une déclassification au sens de l’al. 3, l’auteur du document est entendu.[^27]
+<sup>4</sup> Avant une déclassification au sens de l’al. 3, l’auteur du document est entendu.[^28]
 
 <sup>5</sup>
 
 La publication des documents ci-après est soumise à l’approbation de leur auteur:
 
 - a. les documents qu’une commission a reçus dans l’exercice de ses droits en termes d’information et de consultation en matière de politique extérieure (art. 152 LParl);
-- b. les documents pour lesquels une commission ne peut, en vertu de l’art. 150, al. 2, LParl, faire valoir un droit à l’information.[^28]
+- b. les documents pour lesquels une commission ne peut, en vertu de l’art. 150, al. 2, LParl, faire valoir un droit à l’information.[^29]
 
-<sup>6</sup> Lorsque la commission et le Conseil fédéral sont en désaccord sur la question de savoir s’il s’agit d’un document visé à l’al. 5, l’avis du Conseil fédéral est déterminant. S’il s’agit d’une commission de surveillance, celle-ci statue définitivement.[^29]
+<sup>6</sup> Lorsque la commission et le Conseil fédéral sont en désaccord sur la question de savoir s’il s’agit d’un document visé à l’al. 5, l’avis du Conseil fédéral est déterminant. S’il s’agit d’une commission de surveillance, celle-ci statue définitivement.[^30]
 
-###### Art. 8a[^30] Procès-verbaux et autres documents des commissions et des délégations de surveillance
+###### Art. 8a[^31] Procès-verbaux et autres documents des commissions et des délégations de surveillance
 
 Les commissions et les délégations de surveillance règlent la remise, la mise à disposition sur le réseau extranet et la classification des procès-verbaux et autres documents relatifs au domaine de la haute surveillance, ainsi que l’accès à ceux-ci.
 
-###### Art. 9[^31] Procès-verbaux et autres documents des bureaux et des délégations au sens des art. 38 et 60 LParl
+###### Art. 9[^32] Procès-verbaux et autres documents des bureaux et des délégations au sens des art. 38 et 60 LParl
 
 Les art. 4 à 8 s’appliquent par analogie aux procès-verbaux et autres documents des bureaux et des délégations au sens des art. 38 et 60 LParl.
 
@@ -199,12 +199,12 @@ Les art. 4 à 8 s’appliquent par analogie aux procès-verbaux et autres docume
 
 <sup>1</sup>
 
-Le Contrôle parlementaire de l’administration (CPA) exerce les tâches suivantes, sur mandat des commissions de gestion:[^32]
+Le Contrôle parlementaire de l’administration (CPA) exerce les tâches suivantes, sur mandat des commissions de gestion:[^33]
 
 - a. réaliser des évaluations dans le cadre de la haute surveillance parlementaire et signaler les questions qu’il serait opportun d’étudier;
 - b. contrôler des évaluations effectuées par l’administration fédérale et les appliquer dans les processus décisionnels.
 
-<sup>2</sup> Avec l’accord des Commissions de gestion, le CPA peut, sur mandat d’autres commissions parlementaires, réaliser des évaluations dans leurs domaines de compétences et contrôler les évaluations effectuées par l’administration fédérale ainsi que leur application dans les processus décisionnels.[^33]
+<sup>2</sup> Avec l’accord des Commissions de gestion, le CPA peut, sur mandat d’autres commissions parlementaires, réaliser des évaluations dans leurs domaines de compétences et contrôler les évaluations effectuées par l’administration fédérale ainsi que leur application dans les processus décisionnels.[^34]
 
 <sup>3</sup> Il a les mêmes droits que le secrétariat des Commissions de gestion en matière d’information. Il peut recourir aux services d’experts externes et leur accorder les droits nécessaires à l’accomplissement de leur mission.
 
@@ -212,7 +212,7 @@ Le Contrôle parlementaire de l’administration (CPA) exerce les tâches suivan
 
 <sup>5</sup> Il traite ses mandats en toute indépendance. Il coordonne ses activités avec celles des autres organes de contrôle de la Confédération.
 
-<sup>6</sup> Les rapports du CPA sont publiés, pour autant qu’aucun intérêt digne de protection ne s’y oppose. La décision appartient aux commissions qui ont pris l’initiative des travaux.[^34]
+<sup>6</sup> Les rapports du CPA sont publiés, pour autant qu’aucun intérêt digne de protection ne s’y oppose. La décision appartient aux commissions qui ont pris l’initiative des travaux.[^35]
 
 ## Section 4 Accréditation des journalistes
 
@@ -222,11 +222,11 @@ Le Contrôle parlementaire de l’administration (CPA) exerce les tâches suivan
 
 <sup>2</sup> Les Services du Parlement sont habilités à établir des accréditations journalières.
 
-<sup>3</sup> L’ordonnance du 21 décembre 1990 sur l’accréditation des journalistes[^35] est applicable par analogie.
+<sup>3</sup> L’ordonnance du 21 décembre 1990 sur l’accréditation des journalistes[^36] est applicable par analogie.
 
 <sup>4</sup> S’agissant des prérogatives accordées aux journalistes accrédités et qui concernent l’Assemblée fédérale, la Délégation administrative peut en priver tout journaliste ayant abusé gravement des avantages auxquels l’accréditation donne droit. La personne concernée est entendue préalablement.
 
-## Section 5 Enregistrement et diffusion des débats[^36]
+## Section 5 Enregistrement et diffusion des débats[^37]
 
 ###### Art. 12 Enregistrement audiovisuel des débats des conseils
 
@@ -236,7 +236,7 @@ Les Services du Parlement assurent en principe la production d’un enregistreme
 
 Les Services du Parlement accordent le droit d’utiliser l’enregistrement audiovisuel aux sociétés de radiodiffusion et de télévision.
 
-###### Art. 14[^37] Retransmission en direct des débats
+###### Art. 14[^38] Retransmission en direct des débats
 
 Les délibérations des conseils et de l’Assemblée fédérale (Chambres réunies) sont retransmises en direct à l’intention du public. Les enregistrements sont mis à disposition et peuvent être utilisés pour des retransmissions en direct.
 
@@ -273,7 +273,7 @@ Les données suivantes ne peuvent être publiées qu’avec l’accord écrit de
 
 <sup>3</sup> Les publications des Services du Parlement, notamment les notices biographiques, peuvent également être publiées sur Internet.
 
-## Section 7[^38] Droit de disposer des locaux
+## Section 7[^39] Droit de disposer des locaux
 
 ###### Art. 16a Cartes d’accès
 
@@ -325,11 +325,11 @@ Le service chargé de la sécurité conserve les données visées aux al. 1 et 3
 
 <sup>7</sup> Pour ce qui est du personnel des Services du Parlement, le secrétaire général de l’Assemblée fédérale peut étendre l’usage de la carte d’accès de longue durée à d’autres fins, notamment l’enregistrement des heures de présence.
 
-## Section 8[^39] Traitement des données personnelles liées à l’utilisation de l’infrastructure électronique
+## Section 8[^40] Traitement des données personnelles liées à l’utilisation de l’infrastructure électronique
 
 ###### Art. 16c Bases légales et compétences
 
-<sup>1</sup> L’ordonnance du 22 février 2012 sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération[^40] s’applique par analogie aux membres de l’Assemblée fédérale et aux collaborateurs des secrétariats des groupes parlementaires, sauf disposition contraire de la présente ordonnance.
+<sup>1</sup> L’ordonnance du 22 février 2012 sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération[^41] s’applique par analogie aux membres de l’Assemblée fédérale et aux collaborateurs des secrétariats des groupes parlementaires, sauf disposition contraire de la présente ordonnance.
 
 <sup>2</sup> Pour l’Assemblée fédérale et les secrétariats des groupes parlementaires, le service désigné par le schéma directeur de l’organe fédéral concernant la protection des données et déclaré compétent par l’ordonnance sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération est le délégué à la sécurité de l’Assemblée fédérale.
 
@@ -355,7 +355,7 @@ Si la personne concernée ne donne pas son approbation, l’autorisation doit ê
 
 <sup>5</sup> Les Services du Parlement transmettent le résultat de l’analyse au délégué à la sécurité de l’Assemblée fédérale. Ce dernier en informe la personne concernée et soit la Délégation administrative soit le président du groupe concerné.
 
-## Section 9[^41] Systèmes d’information et analyses
+## Section 9[^42] Systèmes d’information et analyses
 
 ###### Art. 16e Systèmes d’information
 
@@ -370,7 +370,7 @@ Les données suivantes issues d’autres sources d’information peuvent être m
 - a. données de l’administration fédérale, pour autant que les dispositions en ma-tière de protection des données et des informations qui sont applicables à ces données dans l’administration fédérale le permettent et que l’unité administrative compétente accorde l’accès à ces données;
 - b. données tirées d’informations publiques issues d’organisations étatiques et privées.
 
-<sup>4</sup> Lorsque des informations classifiées telles que les procès-verbaux et autres documents des commissions sont traitées, les droits d’accès à ces informations sont restreints conformément aux art. 6*a* à 6*c*.[^42]
+<sup>4</sup> Lorsque des informations classifiées telles que les procès-verbaux et autres documents des commissions sont traitées, les droits d’accès à ces informations sont restreints conformément aux art. 6*a* à 6*c*.[^43]
 
 ###### Art. 16f Analyses, communication des données et accès de l’administration
 
@@ -444,11 +444,11 @@ Le délégué:
 
 <sup>1</sup> Le secrétaire du Conseil des États dirige le secrétariat du Conseil des États. Il est également le secrétaire adjoint de l’Assemblée fédérale.
 
-<sup>2</sup> Il assure la suppléance du secrétaire général pour ce qui est de l’Assemblée fédérale (Chambres réunies) et de la direction des Services du Parlement au sens de l’art. 22, al. 1.[^43]
+<sup>2</sup> Il assure la suppléance du secrétaire général pour ce qui est de l’Assemblée fédérale (Chambres réunies) et de la direction des Services du Parlement au sens de l’art. 22, al. 1.[^44]
 
 ###### Art. 24 Direction
 
-<sup>1</sup> La composition de la direction est définie dans le règlement des Services du Parlement.[^44]
+<sup>1</sup> La composition de la direction est définie dans le règlement des Services du Parlement.[^45]
 
 <sup>2</sup>
 
@@ -465,7 +465,7 @@ La direction assiste le secrétaire général de l’Assemblée fédérale dans 
 
 ###### Art. 25 Principe
 
-Le personnel des Services du Parlement est soumis à la loi du 24 mars 2000 sur le personnel de la Confédération[^45]. Les dispositions d’exécution de cette loi s’appliquent également au personnel des Services du Parlement, sauf disposition contraire de la présente ordonnance.
+Le personnel des Services du Parlement est soumis à la loi du 24 mars 2000 sur le personnel de la Confédération[^46]. Les dispositions d’exécution de cette loi s’appliquent également au personnel des Services du Parlement, sauf disposition contraire de la présente ordonnance.
 
 ###### Art. 26 Nomination du secrétaire général de l’Assemblée fédérale
 
@@ -481,13 +481,13 @@ Le personnel des Services du Parlement est soumis à la loi du 24 mars 2000 sur 
 
 La Délégation administrative est compétente pour la conclusion, la modification et la résiliation des rapports de travail:
 
-- a. [^46] …
+- a. [^47] …
 - b. du secrétaire du Conseil des États; le bureau du Conseil des États est entendu au préalable;
-- b<sup>bis</sup>.[^47] des chefs de secteur;
+- b<sup>bis</sup>.[^48] des chefs de secteur;
 - c. du secrétaire des Commissions de gestion et de la Délégation de gestion;
-- d.[^48] du secrétaire des Commissions des finances et de la Délégation des finances.
+- d.[^49] du secrétaire des Commissions des finances et de la Délégation des finances.
 
-<sup>1bis</sup> La Délégation administrative nomme le délégué à la sécurité de l’Assemblée fédérale. Celui-ci est responsable, dans tous les domaines de la sécurité, de la planification et de l’organisation de mesures de protection à l’intention des députés et des collaborateurs des Services du Parlement.[^49]
+<sup>1bis</sup> La Délégation administrative nomme le délégué à la sécurité de l’Assemblée fédérale. Celui-ci est responsable, dans tous les domaines de la sécurité, de la planification et de l’organisation de mesures de protection à l’intention des députés et des collaborateurs des Services du Parlement.[^50]
 
 <sup>2</sup> Le secrétaire général est compétent pour la conclusion, la modification et la résiliation des rapports de travail du personnel autre que les personnes visées à l’al. 1.
 
@@ -505,7 +505,7 @@ Sont compétents pour prendre les décisions en matière de personnel, sous rés
   - 2. le personnel dont l’engagement est du ressort de la Délégation administrative;
 - b. le secrétaire général de l’Assemblée fédérale, pour tous les autres cas.
 
-<sup>2</sup> Si l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^50] prévoit l’accord ou l’information du Département fédéral des finances, le secrétaire général demande l’accord de la Délégation administrative ou l’informe de sa décision.
+<sup>2</sup> Si l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^51] prévoit l’accord ou l’information du Département fédéral des finances, le secrétaire général demande l’accord de la Délégation administrative ou l’informe de sa décision.
 
 ###### Art. 29 Commission du personnel
 
@@ -526,7 +526,7 @@ Sont compétents pour prendre les décisions en matière de personnel, sous rés
 L’accès aux fonctions suivantes est réservé aux citoyens suisses:
 
 - a. secrétaire général de l’Assemblée fédérale;
-- b. [^51] …
+- b. [^52] …
 - c. secrétaire du Conseil des États;
 - d. secrétaire des Commissions de gestion et de la Délégation de gestion;
 - e. secrétaire des Commissions des finances et de la Délégation des finances.
@@ -537,7 +537,7 @@ L’accès aux fonctions suivantes est réservé aux citoyens suisses:
 
 <sup>2</sup> Le service compétent en matière de personnel pour les Services du Parlement établit des recommandations.
 
-<sup>3</sup> Les critères d’évaluation prévus dans l’OPers[^52] et les directives du Département fédéral des finances sont applicables par analogie. Les organes chargés de l’évaluation des fonctions pour l’administration fédérale au sens de l’art. 53, let. a et b, OPers peuvent être consultés.
+<sup>3</sup> Les critères d’évaluation prévus dans l’OPers[^53] et les directives du Département fédéral des finances sont applicables par analogie. Les organes chargés de l’évaluation des fonctions pour l’administration fédérale au sens de l’art. 53, let. a et b, OPers peuvent être consultés.
 
 <sup>4</sup> La Délégation administrative consulte la Délégation des finances avant d’affecter une fonction à une classe de salaire comprise entre 32 et 38.
 
@@ -551,7 +551,7 @@ Le secrétaire général de l’Assemblée fédérale peut modifier et compléte
 
 ###### Art. 35 Limitation du droit de grève
 
-<sup>1</sup> L’exercice du droit de grève est interdit aux collaborateurs des Services du Parlement dans la mesure où ils remplissent des tâches visées à l’art. 96 OPers[^53] et jugées essentielles au travail des commissions et à l’activité de l’Assemblée fédérale pendant les sessions.
+<sup>1</sup> L’exercice du droit de grève est interdit aux collaborateurs des Services du Parlement dans la mesure où ils remplissent des tâches visées à l’art. 96 OPers[^54] et jugées essentielles au travail des commissions et à l’activité de l’Assemblée fédérale pendant les sessions.
 
 <sup>2</sup> Le délégué de la Délégation administrative désigne le cas échéant les personnes auxquelles l’exercice du droit de grève est interdit.
 
@@ -563,13 +563,13 @@ Les ordonnances administratives applicables à l’administration fédérale s�
 
 ###### Art. 37 Abrogation du droit en vigueur
 
-L’ordonnance de l’Assemblée fédérale du 7 octobre 1988 sur les Services du Parlement[^54] est abrogée.
+L’ordonnance de l’Assemblée fédérale du 7 octobre 1988 sur les Services du Parlement[^55] est abrogée.
 
 ###### Art. 38 Entrée en vigueur
 
 La présente ordonnance entre en vigueur en même temps que la loi sur le Parlement, à l’exception de l’art. 23, al. 2. La conférence de coordination fixe la date de l’entrée en vigueur de l’art. 23, al. 2.
 
-# Disposition transitoire de la modification du 22 juin 2007[^55]
+# Disposition transitoire de la modification du 22 juin 2007[^56]
 
 Les secrétaires généraux adjoints en fonction conservent ce titre jusqu’à la cessation de leurs rapports de travail.
 
@@ -595,36 +595,37 @@ Les secrétaires généraux adjoints en fonction conservent ce titre jusqu’à 
 [^20]: RS 171.13
 [^21]: RS 171.14
 [^22]: Introduit par le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
-[^23]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le 1er janv. 2008 (RO 2008 47; FF 2006 7133 7141).
-[^24]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467, FF 2017 6425 6493).
+[^23]: Dès le 1er janvier 2022: « numéro AVS »
+[^24]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le 1er janv. 2008 (RO 2008 47; FF 2006 7133 7141).
 [^25]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467, FF 2017 6425 6493).
-[^26]: Introduit par le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
+[^26]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467, FF 2017 6425 6493).
 [^27]: Introduit par le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
 [^28]: Introduit par le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
 [^29]: Introduit par le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
 [^30]: Introduit par le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
-[^31]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
-[^32]: RO 2010 1257
-[^33]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
-[^34]: RO 2010 1257
-[^35]: [RO 1991 210. RO 2007 7011 art. 16].
-[^36]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+[^31]: Introduit par le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
+[^32]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
+[^33]: RO 2010 1257
+[^34]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+[^35]: RO 2010 1257
+[^36]: [RO 1991 210. RO 2007 7011 art. 16].
 [^37]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
-[^38]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 2993; FF 2004 1497 1503).
-[^39]: Introduite par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
-[^40]: RS 172.010.442
-[^41]: Introduite par le ch. I de l’O de l’Ass. féd. du 16 mars 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3549; FF 2017 6503 6515).
-[^42]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467, FF 2017 6425 6493).
-[^43]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^38]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+[^39]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 2993; FF 2004 1497 1503).
+[^40]: Introduite par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
+[^41]: RS 172.010.442
+[^42]: Introduite par le ch. I de l’O de l’Ass. féd. du 16 mars 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3549; FF 2017 6503 6515).
+[^43]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467, FF 2017 6425 6493).
 [^44]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^45]: RS 172.220.1
-[^46]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^47]: Introduite par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^48]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
-[^49]: Introduit par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
-[^50]: RS 172.220.111.3
-[^51]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^52]: RS 172.220.111.3
+[^45]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^46]: RS 172.220.1
+[^47]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^48]: Introduite par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^49]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+[^50]: Introduit par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
+[^51]: RS 172.220.111.3
+[^52]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
 [^53]: RS 172.220.111.3
-[^54]: [RO 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
-[^55]: RO 2007 3475; FF 2007 4063
+[^54]: RS 172.220.111.3
+[^55]: [RO 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
+[^56]: RO 2007 3475; FF 2007 4063
