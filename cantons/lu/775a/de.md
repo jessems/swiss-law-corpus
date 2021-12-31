@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775a"
 title: "Verordnung über den öffentlichen Verkehr"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/211069/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11245"
 format: "pdf"
 ---
@@ -13,13 +13,10 @@ Nr. 775a
 Verordnung
 über den öffentlichen Verkehr
 (öVV)
-vom 20. Oktober 2009 (Stand 1. Dezember 2021)
+vom 20. Oktober 2009 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 36 der Verordnung über die Personenbeförderungskonzession vom
-25. November 19981 sowie die §§ 9 Absatz 3, 10 Absatz 3, 14, 16 Absatz, 18 Absatz 2
-und 27 Absatz 3 des Gesetzes über den öffentlichen Verkehr vom 22. Juni 2009 2,
-auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, *
 beschliesst:
 
 1 Verkehrsverbund Luzern
@@ -38,22 +35,20 @@ für die Führung der Kasse des Tarifverbundes.
 
 Verbundrat
 Der Verbundrat besteht aus sieben Mitgliedern, wovon drei Mitglieder den Kanton und
-vier Mitglieder die Gemeinden vertreten.
+vier Mitglieder die Gemeinden vertreten. Das Präsidium übt ein den Kanton vertretendes
+Mitglied aus. *
 1
 
 2
 
-Das Präsidium übt ein den Kanton vertretendes Mitglied aus.
-
-1
-
-SR 744.11
-SRL Nr. 775
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-2
+Für die Zusammensetzung des Verbundrates gilt zur Sicherstellung des erforderlichen
+Fachwissens das im Anhang 1 dieser Verordnung festgelegte Anforderungsprofil. Zudem berücksichtigt der Regierungsrat bei der Wahl der vier die Gemeinden vertretenden
+Mitglieder des Verbundrates die Vorschläge des Verbandes Luzerner Gemeinden und
+der regionalen Entwicklungsträger. *
 
 *
+
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2009 309
 
@@ -63,17 +58,24 @@ Nr. 775a
 
 3
 
-Die Mitglieder des Verbundrates dürfen nicht dem Verwaltungsrat eines Transportunternehmens im Sinn von § 3 Unterabsatz d des Gesetzes über den öffentlichen Verkehr
-vom 22. Juni 20093 (öVG) angehören oder in einem solchen Unternehmen in leitender
-Stellung tätig sein.
+Die Mitglieder des Verbundrates dürfen nicht *
+a. * an einem Transportunternehmen im Sinn von § 3 Unterabsatz d des Gesetzes über
+den öffentlichen Verkehr vom 22. Juni 2009 (öVG) beteiligt sein, mit welchem
+der Verkehrsverbund eine Angebotsvereinbarung abschliesst,
+b. * dem Verwaltungsrat eines solchen Transportunternehmens angehören,
+c. * in einem solchen Transportunternehmen tätig sein oder
+d. * in einer juristischen Person des privaten oder des öffentlichen Rechts, die ihrerseits an solchen Transportunternehmen massgeblich beteiligt ist, dem Verwaltungsrat beziehungsweise dem Stadt- oder Gemeinderat angehören.
 4
-
-Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
-
+Die Amtsdauer beträgt zwei Jahre. Eine Wiederwahl ist möglich. Für jede Amtsdauer
+werden Mandatsverträge abgeschlossen, in denen die mit der Ausübung des Mandats
+verbundenen Aufgaben, Rechte und Pflichten insbesondere betreffend die Interessenwahrung geregelt sind. *
 5
 
 Der Verbundrat erstattet dem Regierungsrat im Rahmen des Beteiligungscontrollings
-regelmässig sowie auf Verlangen Bericht.
+und mit dem Geschäftsbericht regelmässig sowie zusätzlich auf Verlangen Bericht. *
+6
+
+Er tauscht sich regelmässig mit dem Verband Luzerner Gemeinden, mit der Stadt Luzern und mit den regionalen Entwicklungsträgern aus. *
 
 § 3
 1
@@ -97,6 +99,10 @@ Der Verkehrsverbund kann Infrastruktur und Dienstleistungen der kantonalen Verwa
 und für die Informatik.
 1
 
+Nr. 775a
+
+3
+
 2 Angebotsstufen
 § 5
 
@@ -112,25 +118,14 @@ Marktstellung des öffentlichen Verkehrs; Mindestangebot: tagsüber durchgehende
 c.
 Angebotsstufe 3: sehr gutes Angebot, starke Marktstellung des öffentlichen Verkehrs; Mindestangebot: tagsüber in der Regel durchgehender Halbstundentakt mit
 Verdichtungsleistungen zu den Hauptverkehrszeiten,
-1
-
-3
-
-SRL Nr. 775. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 775a
-
-3
-
-d. *
-
-Angebotsstufe 4: flächendeckendes Angebot aufgrund starker Nachfrage in
+d. * Angebotsstufe 4: flächendeckendes Angebot aufgrund starker Nachfrage in
 grossen und dicht besiedelten Gebieten, Entlastung des motorisierten Individualverkehrs, Sicherstellung der Anschlussbeziehungen zu allen Verkehrsträgern;
 Mindestangebot: tagsüber in der Regel durchgehender Viertelstundentakt auf den
 Hauptverkehrslinien,
 e. * Angebotsstufe N (Nachtangebot): nächtliche Grunderschliessung der potenzialstarken Gebiete in der Nacht; Mindestangebot: 1 Kurspaar pro Wochenendnacht.
 2
 Massgebend sind die Fahrten nach Fahrplan auf den Linien des öffentlichen Personenverkehrs.
+1
 
 § 6
 
@@ -154,6 +149,10 @@ Vollkosten der Linie.
 Minimale Kostendeckungsgrade
 Die minimalen Kostendeckungsgrade werden wie folgt festgesetzt:
 
+4
+
+Nr. 775a
+
 Verkehrsmittel
 
 Angebotsstufe
@@ -165,8 +164,6 @@ Bus (Auto- 20%
 bus, Trolleybus)
 Schiff
 50%
-
-§ 9
 
 Angebotsstufe
 2
@@ -202,14 +199,12 @@ N *
 
 50%
 
+§ 9
+
 Ausnahmen
 Für Linien des öffentlichen Personenverkehrs, die ganzjährig von mehr als 100 Personen bewohnte und ausschliesslich mit dem öffentlichen Verkehr erreichbare Siedlungen
 erschliessen, gelten die minimalen Kostendeckungsgrade gemäss § 8 nicht.
 1
-
-4
-
-Nr. 775a
 
 2
 
@@ -234,13 +229,20 @@ wenn andere wichtige Gründe vorliegen.
 2
 Soweit die Vorschriften des Bundes nichts anderes bestimmen, findet für das Vergabeverfahren sinngemäss das kantonale Beschaffungsrecht Anwendung. Insbesondere sind
 die Vergabegrundsätze gemäss § 4 des Gesetzes über die öffentlichen Beschaffungen
-vom 19. Oktober 19984 zu den öffentlich-rechtlichen Verpflichtungen der Transportunternehmen sowie zum Arbeitsschutz, zu den Arbeitsbedingungen und zur Gleichbehandlung des Personals zu beachten.
+vom 19. Oktober 19981 zu den öffentlich-rechtlichen Verpflichtungen der Transportunternehmen sowie zum Arbeitsschutz, zu den Arbeitsbedingungen und zur Gleichbehandlung des Personals zu beachten.
 1
 
 3
 
 Nach Möglichkeit sind die Ausschreibung sowie die Erteilung, Erneuerung, Änderung
 oder Übertragung einer Konzession oder Bewilligung für die regelmässige und gewerbsmässige Personenbeförderung zeitlich und inhaltlich aufeinander abzustimmen.
+1
+
+SRL Nr. 733
+
+Nr. 775a
+
+5
 
 § 11
 
@@ -249,20 +251,12 @@ Von der Ausschreibung der durch die Transportunternehmen auf den Linien des öff
 volks- oder betriebswirtschaftliche Gründe dagegensprechen oder dies für eine Optimierung des Verkehrsangebots in einer Region zweckmässig ist.
 1
 
-4
-
-SRL Nr. 733
-
-Nr. 775a
-
-5
-
 5 Personenbeförderungsbewilligungen
 § 12
 
 Bewilligungs- und Aufsichtsbehörde
 Die im Reglement für den Verkehrsverbund Luzern bezeichnete Stelle bewilligt regelmässige und gewerbsmässige Personenbeförderungen im Binnenverkehr, soweit dafür
-nach den Artikeln 6 Absatz 2 und 32 Absatz 2 der Verordnung über die Personenbeförderungskonzession (VPK) vom 25. November 19985 der Kanton zuständig ist.
+nach den Artikeln 6 Absatz 2 und 32 Absatz 2 der Verordnung über die Personenbeförderungskonzession (VPK) vom 25. November 19982 der Kanton zuständig ist.
 1
 
 2
@@ -293,9 +287,17 @@ Die im Reglement bezeichnete Stelle entscheidet über das Gesuch, sobald die Ste
 
 2
 
+SR 744.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+6
+
+Nr. 775a
+
+2
+
 Sie erhebt für die Entscheide Gebühren, die an die Verwaltungskosten des Verkehrsverbundes angerechnet werden. Für die Gebührenhöhe finden die Ansätze gemäss § 2
 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai
-19826 Anwendung.
+19823 Anwendung.
 3
 
 Der Entscheid ist den am Verfahren Beteiligten sowie dem Bundesamt für Verkehr zuzustellen.
@@ -303,16 +305,6 @@ Der Entscheid ist den am Verfahren Beteiligten sowie dem Bundesamt für Verkehr 
 
 Im Übrigen regeln die Vorschriften des Bundes, namentlich die Artikel 32 ff. VPK, die
 Erteilung, Erneuerung, Änderung und Übertragung der Bewilligung.
-
-5
-6
-
-SR 744.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 681
-
-6
-
-Nr. 775a
 
 § 15
 1
@@ -329,7 +321,7 @@ Vor dem Entscheid über die Aufhebung darf der Bewilligungsinhaber oder die Bewi
 3
 
 Artikel 9 Absatz 3 des Bundesgesetzes über die Personenbeförderung vom 20. März
-20097 regelt den Entzug und den Widerruf der Bewilligung.
+20094 regelt den Entzug und den Widerruf der Bewilligung.
 
 § 16 *
 
@@ -352,6 +344,16 @@ Die Zahl der Haltestellenabfahrten wird jährlich nachgeführt.
 3
 
 Bei Nachtlinien werden als Haltestellenabfahrten auch Halte nur zum Aussteigen berücksichtigt. *
+
+3
+4
+
+SRL Nr. 681
+SR 745.1
+
+Nr. 775a
+
+7
 
 § 18
 1
@@ -379,14 +381,6 @@ Siedlungsgewicht
 Das Siedlungsgewicht ergibt sich aus der Summe der Einwohnerzahl und der Anzahl
 Arbeitsplätze im anrechenbaren Umkreis:
 1
-
-7
-
-SR 745.1
-
-Nr. 775a
-
-7
 
 Einwohnerzahl plus Anzahl Arbeitsplätze im anrechenbaren Umkreis
 
@@ -419,49 +413,38 @@ ihrer Anzahl Arbeitsplätze im anrechenbaren Umkreis zugerechnet.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 19968,
+Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 19965,
 b.
-Verordnung über die Personenbeförderung vom 25. Februar 19979.
+Verordnung über die Personenbeförderung vom 25. Februar 19976.
 1
+
+5
+6
+
+G 1996 371 (SRL Nr. 775a)
+G 1997 84 (SRL Nr. 775b)
+
+8
+
+Nr. 775a
 
 § 21
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang10 geändert:
+Folgende Erlasse werden gemäss Anhang7 geändert:
 a.
-Informatikverordnung vom 1. Juli 200811,
+Informatikverordnung vom 1. Juli 20088,
 b.
-Statistikverordnung vom 11. Dezember 200712,
+Statistikverordnung vom 11. Dezember 20079,
 c.
 Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu
-den Departementen vom 6. Mai 200313,
-1
-
-8
-9
-10
-
-11
-12
-13
-
-G 1996 371 (SRL Nr. 775a)
-G 1997 84 (SRL Nr. 775b)
-Die Erlassänderungen, die der Regierungsrat am 20. Oktober 2009 zusammen mit der Verordnung
-über den öffentlichen Verkehr beschlossen hat, bilden gemäss § 21 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 31. Oktober 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 317). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-SRL Nr. 26a
-SRL Nr. 28b
-SRL Nr. 37a
-
-8
-
-Nr. 775a
-Verordnung zum Datenschutzgesetz vom 26. Februar 199114,
-Strassenverordnung vom 19. Januar 199615.
-
+den Departementen vom 6. Mai 200310,
 d.
+Verordnung zum Datenschutzgesetz vom 26. Februar 199111,
 e.
+Strassenverordnung vom 19. Januar 199612.
+1
 
 § 22
 
@@ -475,9 +458,19 @@ die übrigen Bestimmungen am 1. Januar 2010.
 Die Verordnung ist zu veröffentlichen.
 1
 
-14
-15
+7
 
+8
+9
+10
+11
+12
+
+Die Erlassänderungen, die der Regierungsrat am 20. Oktober 2009 zusammen mit der Verordnung
+über den öffentlichen Verkehr beschlossen hat, bilden gemäss § 21 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 31. Oktober 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 317). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+SRL Nr. 26a
+SRL Nr. 28b
+SRL Nr. 37a
 SRL Nr. 38b
 SRL Nr. 756
 
@@ -488,6 +481,17 @@ Nr. 775a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 3, a.
+§ 2 Abs. 3, b.
+§ 2 Abs. 3, c.
+§ 2 Abs. 3, d.
+§ 2 Abs. 4
+§ 2 Abs. 5
+§ 2 Abs. 6
 § 5 Abs. 1, d.
 § 5 Abs. 1, e.
 § 8 Abs. 1, Tabelle,
@@ -496,15 +500,38 @@ Erlass
 § 9 Abs. 2, a.
 § 16
 § 17 Abs. 3
+Anhang 1
 
 Beschlussdatum
 20.10.2009
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 19.10.2021
 19.10.2021
 19.10.2021
 
 Inkrafttreten
 01.01.2010
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.12.2021
 01.12.2021
 01.12.2021
@@ -512,11 +539,33 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 
 Fundstelle G
 G 2009 309
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
 G 2021-071
 G 2021-071
 G 2021-071
@@ -525,21 +574,25 @@ G 2021-071
 19.10.2021
 30.04.2013
 19.10.2021
+23.08.2021
 
 01.12.2021
 01.12.2021
 01.06.2013
 01.12.2021
+01.01.2022
 
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 G 2021-071
 G 2021-071
 G 2013 187
 G 2021-071
+G 2021-058
 
 10
 
@@ -549,6 +602,18 @@ Nr. 775a
 Beschlussdatum
 20.10.2009
 30.04.2013
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
+23.08.2021
 19.10.2021
 19.10.2021
 19.10.2021
@@ -556,6 +621,18 @@ Beschlussdatum
 Inkrafttreten
 01.01.2010
 01.06.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.12.2021
 01.12.2021
 01.12.2021
@@ -571,6 +648,18 @@ Inkrafttreten
 Element
 Erlass
 § 16
+Ingress
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 3, a.
+§ 2 Abs. 3, b.
+§ 2 Abs. 3, c.
+§ 2 Abs. 3, d.
+§ 2 Abs. 4
+§ 2 Abs. 5
+§ 2 Abs. 6
+Anhang 1
 § 5 Abs. 1, d.
 § 5 Abs. 1, e.
 § 8 Abs. 1, Tabelle,
@@ -583,12 +672,36 @@ Erlass
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
 Fundstelle G
 G 2009 309
 G 2013 187
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
+G 2021-058
 G 2021-071
 G 2021-071
 G 2021-071
@@ -600,3 +713,38 @@ eingefügt
 G 2021-071
 G 2021-071
 G 2021-071
+
+Nr. 775a-A1
+
+1
+Anhang 1
+(Stand 01.01.2022)
+
+Anforderungsprofil für den Verbundrat (§ 2 Abs. 2)
+Der Verbundrat muss als Gremium die nachfolgenden Anforderungen abdecken. Jedes
+einzelne Mitglied muss mehrere der folgenden Anforderungen erfüllen:
+− ausgewiesene Erfahrung in Unternehmensführung oder Führung von Non-ProfitOrganisationen,
+− Fähigkeit zur strategischen Analyse und Synthese sowie zu vernetztem und ganzheitlichem Denken,
+− Entschluss- und Entscheidungsfähigkeit und die damit verbundene Bereitschaft,
+Verantwortung für schwierige Entscheide zu übernehmen,
+− Verständnis für politisch-institutionelle Zusammenhänge im Bereich staatlicher
+Leistungserbringung,
+− vertiefte fachliche Kenntnisse in mindestens einem der folgenden Themenbereiche:
+− öffentlicher Verkehr / Mobilität,
+− Technologie / Digitalisierung,
+− bauliche Infrastruktur öffentlicher Verkehr,
+− Finanzen / Controlling (insbes. Finanzierung öffentlicher Verkehr),
+− Recht (inkl. Subventionswesen, öffentliches Beschaffungswesen),
+− Raum- und Wirtschaftsentwicklung,
+− Kommunikation.
+− Verankerung in den Gemeinden (Politik oder Verwaltung),
+− Verankerung im Kanton (Politik oder Verwaltung),
+− politisch und regional breite Abstützung, wobei Vertretungen mit Wohnort in der
+Stadt Luzern, in der Agglomeration und aus anderen Regionen des Kantons erwünscht sind,
+− gute Reputation, einwandfreie Integrität und Glaubwürdigkeit, Sozialkompetenz,
+konstruktive Konflikt- und Konsensfähigkeit,
+− keine finanziellen, personellen und sonstigen Interessenkonflikte oder Abhängigkeiten, die eine unabhängige Meinungsbildung beeinträchtigen können,
+− ausreichende zeitliche Verfügbarkeit.
+In den Wahlvorschlägen an den Regierungsrat ist anzugeben, welche Anforderungen
+damit abgedeckt werden. Bei den Wahlvorschlägen ist zudem auf eine ausgewogene
+Vertretung der Geschlechter zu achten.
