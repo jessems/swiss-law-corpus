@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2238/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.07.2021)
+Vom 21.03.2006 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -549,12 +549,15 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - a. Departementssekretariat
   -  Beschwerdewesen
   -  Submissionswesen
-- b. Hauptabteilung Tiefbau
-  -  Tiefbauten
-  -  Wasserbau
+- b. \* Hauptabteilung Mobilität und Tiefbau
   -  …
+  -  Abteilung Mobilität
   -  Öffentlicher Verkehr
   -  Wanderwege
+  -  Radroute
+  -  Abteilung Tiefbau
+  -  Tiefbauten
+  -  Wasserbau
   -  Abteilung Strassenunterhaltsdienst
 - c. Hauptabteilung Hochbau
   -  Abteilung Hochbau
@@ -746,6 +749,19 @@ SBE IX/6 318
 | 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 3. | aufgehoben | SBE 2021 14 |
 | 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.1. | eingefügt | SBE 2021 14 |
 | 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.2. | eingefügt | SBE 2021 14 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b. | geändert | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.1. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.2. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.4. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.5. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1. | geändert | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1.1. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1.2. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1.3. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2.1. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2.2. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 3. | eingefügt | SBE 2021 33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -797,7 +813,20 @@ SBE IX/6 318
 | Art. A2-4 | 24.03.2009 | 24.03.2009 | totalrevidiert | SBE XI/2 132 |
 | Art. A2-4 | 08.03.2011 | 01.06.2011 | totalrevidiert | SBE XII/1 74 |
 | Art. A2-4 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
+| Art. A2-4 Abs. 1, b. | 07.12.2021 | 01.01.2022 | geändert | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 0.1. | 07.12.2021 | 01.01.2022 | aufgehoben | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 0.2. | 07.12.2021 | 01.01.2022 | aufgehoben | SBE 2021 33 |
 | Art. A2-4 Abs. 1, b., 0.3. | 11.03.2014 | 01.04.2014 | aufgehoben | SBE 2014 08 |
+| Art. A2-4 Abs. 1, b., 0.4. | 07.12.2021 | 01.01.2022 | aufgehoben | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 0.5. | 07.12.2021 | 01.01.2022 | aufgehoben | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 1. | 07.12.2021 | 01.01.2022 | geändert | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 1.1. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 1.2. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 1.3. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 2. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 2.1. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 2.2. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 3. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
 | Art. A2-4 Abs. 1, c., 2.3. | 11.03.2014 | 01.04.2014 | eingefügt | SBE 2014 08 |
 | Art. A2-5 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-5 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
