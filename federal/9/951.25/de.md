@@ -4,20 +4,20 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Bundesgesetz vom 6. Oktober 2006 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2007-138-20190701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-138-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 951.25
 
-Bundesgesetz<br>über die Finanzhilfen an <br>Bürgschaftsorganisationen für KMU**<sup>[^1]</sup>**
+Bundesgesetz<br>über die Finanzhilfen an <br>Bürgschaftsorganisationen für KMU<sup>[^1]</sup>
 
-vom 6. Oktober 2006 (Stand am 1. Juli 2019)
+vom 6. Oktober 2006 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 103 der Bundesverfassung[^2], <br>nach Einsicht in den Bericht der Kommission für Wirtschaft und Abgaben <br>des Nationalrates vom 15. November 2005[^3] <br>und in die Stellungnahme des Bundesrates vom 10. März 2006[^4],
+gestützt auf Artikel 103 der Bundesverfassung[^2], <br>nach Einsicht in den Bericht der Kommission für Wirtschaft und Abgaben des Nationalrates vom 15. November 2005[^3] <br>und in die Stellungnahme des Bundesrates vom 10. März 2006[^4],
 
 beschliesst:
 
@@ -85,7 +85,7 @@ Finanzhilfen werden ausgerichtet:
 
 ###### Art. 8[^14] Finanzierung
 
-<sup>1</sup> Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss befristete Rahmenkredite für nachrangige Darlehen nach Artikel 5 Absatz 2.
+<sup>1</sup> Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss befristete Verpflichtungskredite[^15] für nachrangige Darlehen nach Artikel 5 Absatz 2.
 
 <sup>2</sup> Das Volumen der Bürgschaften, die von der Verlustdeckung nach Artikel 6 Absatz 2 profitieren, darf netto 600 Millionen Franken nicht überschreiten.
 
@@ -95,7 +95,7 @@ Finanzhilfen werden ausgerichtet:
 
 ###### Art. 9 Anerkennung und Überwachung
 
-<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^15] anerkennt auf Gesuch hin Organisationen, welche die Voraussetzungen nach den Artikeln 3 und 4 erfüllen. Die Anerkennung kann mit Auflagen verbunden werden.
+<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^16] anerkennt auf Gesuch hin Organisationen, welche die Voraussetzungen nach den Artikeln 3 und 4 erfüllen. Die Anerkennung kann mit Auflagen verbunden werden.
 
 <sup>2</sup> Es überwacht die Einhaltung der Voraussetzungen und Auflagen. Die begünstigten Organisationen stellen dem WBF dazu die erforderlichen Informationen zur Verfügung.
 
@@ -123,17 +123,17 @@ Der Bundesrat erstattet der Bundesversammlung regelmässig Bericht über die Zwe
 
 ###### Art. 13 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Der Bundesbeschluss vom 22. Juni 1949[^16] über die Förderung der gewerblichen Bürgschaftsgenossenschaften wird aufgehoben.
+<sup>1</sup> Der Bundesbeschluss vom 22. Juni 1949[^17] über die Förderung der gewerblichen Bürgschaftsgenossenschaften wird aufgehoben.
 
 <sup>2</sup> Die nachstehenden Gesetze werden wie folgt geändert:
 
-…[^17]
+...[^18]
 
 ###### Art. 14 Übergangsbestimmung
 
-Für Bürgschaften, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, gilt der Bundesbeschluss vom 22. Juni 1949[^18] über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
+Für Bürgschaften, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, gilt der Bundesbeschluss vom 22. Juni 1949[^19] über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
 
-###### Art. 14a[^19] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
+###### Art. 14a[^20] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
 
 Bürgschaftsverträge, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 bestehen, werden nach bisherigem Recht bis zu ihrem ordentlichen Auslaufen weitergeführt.
 
@@ -143,7 +143,7 @@ Bürgschaftsverträge, die bei Inkrafttreten der Änderung vom 14. Dezember 2018
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: <br>Art. 1-12: 15. März 2007[^20] <br>Art. 13-15: 15. Juli 2007[^21]
+Datum des Inkrafttretens: <br>Art. 1–12: 15. März 2007[^21] <br>Art. 13–15: 15. Juli 2007[^22]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
 [^2]: SR 101
@@ -159,10 +159,11 @@ Datum des Inkrafttretens: <br>Art. 1-12: 15. März 2007[^20] <br>Art. 13-15: 15.
 [^12]: SR 837.0
 [^13]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
 [^14]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
-[^15]: Ausdruck gemäss Ziff. I 37 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änderung wurde im ganzen Text vorgenommen.
-[^16]: [AS 1949 II 1657, 1968 101]
-[^17]: Die Änderungen können unter AS 2007 693 konsultiert werden.
-[^18]: [AS 1949 II 1657, 1968 101]
-[^19]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
-[^20]: BRB vom 28. Febr. 2007
-[^21]: Abs. 1 des einzigen Art. der V vom 27. Juni 2007 (AS 2007 3363)
+[^15]: Ausdruck gemäss Anhang Ziff. 11 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^16]: Ausdruck gemäss Ziff. I 37 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änderung wurde im ganzen Text vorgenommen.
+[^17]: [AS 1949 II 1657, 1968 101]
+[^18]: Die Änderungen können unter AS 2007 693 konsultiert werden.
+[^19]: [AS 1949 II 1657, 1968 101]
+[^20]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^21]: BRB vom 28. Febr. 2007
+[^22]: Abs. 1 des einzigen Art. der V vom 27. Juni 2007 (AS 2007 3363)

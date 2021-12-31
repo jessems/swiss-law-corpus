@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Loi fédérale du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des PME"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-138-20190701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-138-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale<br>sur les aides financières aux organisations de cautionnement en faveur des PME<sup>[^1]</sup>
 
-du 6 octobre 2006 (Etat le 1<sup>er</sup> juillet 2019)
+du 6 octobre 2006 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -27,7 +27,7 @@ arrête:
 
 <sup>1</sup> La présente loi vise à permettre aux petites et moyennes entreprises (PME) en Suisse qui sont rentables et susceptibles de se développer, d’accéder plus facilement à des crédits bancaires.[^5] Elle encourage ainsi notamment la création de telles entreprises.
 
-<sup>2</sup> A cette fin, la Confédération peut octroyer des aides financières à des organisations de droit privé qui accordent des cautionnements.
+<sup>2</sup> À cette fin, la Confédération peut octroyer des aides financières à des organisations de droit privé qui accordent des cautionnements.
 
 ###### Art. 2 Principes du soutien
 
@@ -85,7 +85,7 @@ Les aides financières sont octroyées:
 
 ###### Art. 8[^13] Financement
 
-<sup>1</sup> L’Assemblée fédérale approuve par arrêté fédéral simple des crédits-cadres limités dans le temps pour financer les prêts de rang subordonné prévus à l’art. 5, al. 2.
+<sup>1</sup> L’Assemblée fédérale approuve par arrêté fédéral simple des crédits d’engagement[^14] limités dans le temps pour financer les prêts de rang subordonné prévus à l’art. 5, al. 2.
 
 <sup>2</sup> Le montant net des cautionnements dont les pertes sont couvertes conformément à l’art. 6, al. 2, ne peut dépasser 600 millions de francs.
 
@@ -95,9 +95,9 @@ Les aides financières sont octroyées:
 
 ###### Art. 9 Reconnaissance et surveillance
 
-<sup>1</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^14] reconnaît sur demande les organisations qui remplissent les conditions fixées aux art. 3 et 4. La reconnaissance peut être assortie de charges.
+<sup>1</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^15] reconnaît sur demande les organisations qui remplissent les conditions fixées aux art. 3 et 4. La reconnaissance peut être assortie de charges.
 
-<sup>2</sup> Il contrôle si les conditions et les charges sont respectées. A cet effet, les organisations bénéficiaires mettent à sa disposition les informations nécessaires.
+<sup>2</sup> Il contrôle si les conditions et les charges sont respectées. À cet effet, les organisations bénéficiaires mettent à sa disposition les informations nécessaires.
 
 <sup>3</sup> Il peut retirer la reconnaissance à une organisation qui ne remplit plus les conditions.
 
@@ -105,7 +105,7 @@ Les aides financières sont octroyées:
 
 Les décisions du DEFR peuvent faire l’objet d’un recours au Tribunal administratif fédéral.
 
-# Section 4 Evaluation
+# Section 4 Évaluation
 
 ###### Art. 11
 
@@ -123,17 +123,17 @@ Le Conseil fédéral fait rapport régulièrement à l’Assemblée fédérale s
 
 ###### Art. 13 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> L’arrêté fédéral du 22 juin 1949 tendant à encourager les coopératives de cautionnement des arts et métiers[^15] est abrogé.
+<sup>1</sup> L’arrêté fédéral du 22 juin 1949 tendant à encourager les coopératives de cautionnement des arts et métiers[^16] est abrogé.
 
 <sup>2</sup> Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^16]
+…[^17]
 
 ###### Art. 14 Disposition transitoire
 
-Les cautionnements accordés avant l’entrée en vigueur de la présente loi continuent à être traités sur la base de l’arrêté fédéral du 22 juin 1949 tendant à encourager les coopératives de cautionnement des arts et métiers[^17].
+Les cautionnements accordés avant l’entrée en vigueur de la présente loi continuent à être traités sur la base de l’arrêté fédéral du 22 juin 1949 tendant à encourager les coopératives de cautionnement des arts et métiers[^18].
 
-###### Art. 14a[^18] Disposition transitoire relative à la modification du 14 décembre 2018
+###### Art. 14a[^19] Disposition transitoire relative à la modification du 14 décembre 2018
 
 Les contrats de cautionnement en cours à l’entrée en vigueur de la modification du 14 décembre 2018 continuent d’être exécutés jusqu’à leur échéance conformément à l’ancien droit.
 
@@ -143,7 +143,7 @@ Les contrats de cautionnement en cours à l’entrée en vigueur de la modificat
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur<br>Art. 1 à 12: 15 mars 2007[^19]<br>Art. 13 à 15: 15 juillet 2007[^20]
+Date de l’entrée en vigueur<br>Art. 1 à 12: 15 mars 2007[^20]<br>Art. 13 à 15: 15 juillet 2007[^21]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 2018, en vigueur depuis le 1er juil. 2019 (RO 2019 1781; FF 2018 1253).
 [^2]: RS 101
@@ -158,10 +158,11 @@ Date de l’entrée en vigueur<br>Art. 1 à 12: 15 mars 2007[^19]<br>Art. 13 à 
 [^11]: RS 837.0
 [^12]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 2018, en vigueur depuis le 1er juil. 2019 (RO 2019 1781; FF 2018 1253).
 [^13]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 2018, en vigueur depuis le 1er juil. 2019 (RO 2019 1781; FF 2018 1253).
-[^14]: Nouvelle expression selon le ch. I 37 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^15]: [RO 1949 II 1761, 1968 100]
-[^16]: Les mod. peuvent être consultées au RO 2007 693.
-[^17]: [RO 1949 II 1761, 1968 100]
-[^18]: Introduit par le ch. I de la LF du 14 déc. 2018, en vigueur depuis le 1er juil. 2019 (RO 2019 1781; FF 2018 1253).
-[^19]: ACF du 28 fév. 2007
-[^20]: Art. unique, al. 1 de l’O du 27 juin 2007 (RO 2007 3363)
+[^14]: Nouvelle expression selon l’annexe ch. 11 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^15]: Nouvelle expression selon le ch. I 37 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: [RO 1949 II 1761, 1968 100]
+[^17]: Les mod. peuvent être consultées au RO 2007 693.
+[^18]: [RO 1949 II 1761, 1968 100]
+[^19]: Introduit par le ch. I de la LF du 14 déc. 2018, en vigueur depuis le 1er juil. 2019 (RO 2019 1781; FF 2018 1253).
+[^20]: ACF du 28 fév. 2007
+[^21]: Art. unique, al. 1 de l’O du 27 juin 2007 (RO 2007 3363)
