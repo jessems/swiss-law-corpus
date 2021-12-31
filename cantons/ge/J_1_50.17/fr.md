@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 1 50.17"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201582/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
 format: "pdf"
 ---
 
 rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -33,8 +34,6 @@ des relations collectives de travail, du 29 avril 1999,
 Chapitre I
 
 Dispositions générales
-
-Art. 1
 
 Champ d’application
 Employeurs
@@ -65,14 +64,16 @@ Conflits de normes
 continuent d'appliquer cette dernière. Ils ne peuvent toutefois pas déroger aux salaires minimaux prescrits à
 l'article 2 du présent contrat-type de travail en défaveur du travailleur.(2)
 5 Le présent contrat-type de travail ne s'applique pas aux travailleurs soumis à une convention collective de
-travail étendue, sous réserve de la convention collective de la branche du travail temporaire.(2)
+travail étendue, sous réserve de la convention collective de la branche du travail temporaire. (2)
+Art. 1
+
 Art. 1A(1) Dérogations
 1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en
 italiques.
-2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le ...
+2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
 
 Chapitre II
 
@@ -80,82 +81,103 @@ Obligations de l’employeur
 
 Art. 2
 Salaires (art. 322 et 360a CO)
-1 Les salaires minimaux annuels, respectivement mensuels bruts, dans le secteur du commerce de détail sont
-les suivants :
-Catégories
-Salaires
-En 12
-En 13
-annuels
-mensualités mensualités
-Sans qualification
-Avec 5 ans
-d’expérience
-Assistant-e du
-commerce de détail
-AFP
-Avec 5 ans
-d’expérience
-Gestionnaire du
-commerce de détail
-CFC
-Avec 5 ans
-d’expérience
+1 Les salaires minimaux bruts sont les suivants :
+Employés porteurs d’un CFC de gestionnaire de commerce de détail
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+Sans expérience
 
-50 537,76 fr.
+4 235,14
 
-4 211,48 fr.
+3 909,36
 
-3 887,52 fr.
+23,27
 
-50 537,76 fr.
+Après 5 ans d’expérience
 
-4 211,48 fr.
+4 271,54
 
-3 887,52 fr.
+3 942,96
 
-50 537,76 fr.
+23,47
 
-4 211,48 fr.
+Employés porteurs d’un AFP d’assistant-e de commerce de détail
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+Sans expérience
 
-3 887,52 fr.
+4 235,14
 
-50 537,76 fr.
+3 909,36
 
-4 211,48 fr.
+23,27
 
-3 887,52 fr.
+Après 5 ans d’expérience
 
-50 537,76 fr.
+4 235,14
 
-4 211,48 fr.
+3 909,36
 
-3 887,52 fr.
+23,27
 
-51 256,80 fr.
+Employés non qualifiés
+Catégories salariales
+fr. x 12
 
-4 271,40 fr.
+fr. x 13
 
-3 942,85 fr.
+fr./h.
+
+Sans expérience
+
+4 235,14
+
+3 909,36
+
+23,27
+
+Après 5 ans d’expérience
+
+4 235,14
+
+3 909,36
+
+23,27
 
 Apprentis
-1re année
-2e année
-3e année
+Catégories salariales
 
-Par mois
-854,30 fr.
-1 068,85 fr.
-1 282,45 fr.(2)
+fr. x 12
 
-2 Les salaires minimaux annuels, respectivement mensuels bruts figurant à l'alinéa 1 sont calculés pour une
+fr. x 13
 
-durée hebdomadaire de travail de 42 heures maximum; ils comprennent les gratifications, primes et
-commissions prévues contractuellement. Pour le personnel rémunéré à l’heure, le salaire est calculé en divisant
-les salaires annuels par 2 184 (42 heures x 52 semaines). Pour le personnel fixe, les salaires mensuels peuvent
-être payés en 12 ou 13 mensualités selon la politique salariale de l’entreprise.
+1re année CFC/AFP
+
+854,30
+
+788,58
+
+2e année CFC/AFP
+
+1 068,85
+
+986,63
+
+3e année CFC
+
+1 282,45
+
+1 183,80(3)
+
+2 Les salaires minimaux sont calculés pour une durée hebdomadaire de travail de 42 heures; ils comprennent
+
+les gratifications, primes et commissions prévues contractuellement. (3)
 3 Les salaires minimaux bruts ont un caractère impératif au sens de l’article 360a du code des obligations pour
-une durée prorogée de 3 ans, soit jusqu’au 31 décembre 2023.(2)
+une durée prorogée de 3 ans, soit jusqu’au 31 décembre 2023. (2)
 Art. 3(1)
 Durée du travail
 La durée hebdomadaire de travail est répartie sur 5 jours au maximum. Sont réservées les exceptions prévues
@@ -180,9 +202,6 @@ Art. 5
 Juridiction
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent
 contrat-type de travail.
-silgeneve, 2
-
-rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 
 Chapitre IV
 
@@ -191,12 +210,15 @@ Disposition finale
 Art. 6
 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1er juillet 2017.
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.17: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 Certifié conforme
 Le président de la Chambre :
 Laurent MOUTINOT
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à
 l'adresse suivante :
-http://www.ge.ch/legislation
+https://silgeneve.ch/legis
 
 RSG
 
@@ -213,6 +235,7 @@ b. confirmation de l’indexation de 1,7% des
 salaires, entrée en vigueur le 1er janvier
 2019 (ad 2/1) (Arrêt TF 4C_1/2019)
 2. n.t. : 1/2 4e tiret, 1/4, 1/5, 2/1, 2/3, 4
+3. n.t. : 2/1, 2/2
 
 Date
 d'adoption
@@ -231,7 +254,9 @@ vigueur
 06.05.2019
 
 15.12.2020
+17.12.2021
 
 01.01.2021
+01.01.2022
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
