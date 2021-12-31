@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2857/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend verschiedene Einrichtungen für die Jugend
 
 (VJ)
 
-vom 09.05.2001 (Stand 01.01.2021)
+vom 09.05.2001 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -489,23 +489,15 @@ verordnet:
 
 ###### Art. 43 Beteiligung an den Gehältern
 
-<sup>1</sup> Der Kanton beteiligt sich zu 30 Prozent an der Finanzierung der Gehälter des Erziehungspersonals.
+<sup>1</sup> Der Kanton beteiligt sich zu 30 bis 35 Prozent an der Finanzierung der Gehälter des Erziehungspersonals und der für die Betreuungsstruktur verantwortlichen Person, sofern diese ebenfalls Erziehungsaufgaben übernimmt. \*
 
-<sup>2</sup> Der Kanton beteiligt sich zu 30 Prozent am Gehalt der für die Betreuungsstruktur verantwortlichen Person, sofern diese ebenfalls Erziehungsaufgaben übernimmt.
+<sup>2</sup> Der Staatsrat legt die in Absatz 1 dieses Artikels genannten Subventionssätze per Entscheid genau fest. \*
 
-<sup>3</sup> Ein Staatsratsentscheid, welcher im Amtsblatt veröffentlicht wird, legt die Ausbildungen, die Liste der öffentlichen, halböffentlichen und anerkannten privaten Schulen sowie die berücksichtigte Gehaltsliste für die Berechnung der Beteiligung des Kantons fest.
+<sup>2<sup>bis</sup></sup> Arbeitgeber, die die Subventionstabelle der Weisungen nicht für die externe Tagesbetreuung von Kindern seit deren Geburt bis zur Beendigung der Primarschule anwenden, werden maximal zu 30 Prozent subventioniert. Ein Satz von über 30 Prozent wird ausschliesslich an Arbeitgeber ausbezahlt, die diese Subventionstabelle für das gesamte Erziehungspersonal anwenden. \*
 
-###### Art. 43a \* Kantonale Lohnaufwertung für das vom Kanton subventionierte Erziehungspersonal
+<sup>3</sup> Ein Staatsratentscheid, der im Amtsblatt veröffentlicht wird, legt die Ausbildungen, die Liste der öffentlichen, halböffentlichen und anerkannten privaten Schulen, die Lohntabelle sowie den Satz über 30 Prozent für die Berechnung der Beteiligung des Kantons fest. \*
 
-<sup>1</sup> Der Kanton zahlt den Arbeitgebern im ersten Quartal des Kalenderjahres einen einmaligen Bruttobetrag, der der kantonalen Lohnaufwertung für das gesamte Erziehungspersonal, einschliesslich der verantwortlichen Person der Einrichtung, sofern sie ebenfalls Erziehungsaufgaben übernimmt, entspricht.
-
-<sup>2</sup> Dieser Pauschalbetrag wird für jede/n Mitarbeitende/n, sofern sie/er am 1. Januar des Folgejahres weiterhin in einer durch den Kanton subventionierten Betreuungseinrichtung tätig ist, entsprechend dem Beschäftigungsgrad des Vorjahres berechnet.
-
-<sup>3</sup> Der Betrag wird den Mitarbeitenden vom Arbeitgeber innerhalb von 30 Tagen nach Erhalt in Form einer Einmalzahlung ausbezahlt.
-
-<sup>4</sup> Der Bruttobetrag für einen Beschäftigungsgrad von 100 Prozent wird jährlich in Abhängigkeit von den verfügbaren Finanzmitteln durch einen im Amtsblatt veröffentlichten Staatsratsentscheid festgelegt.
-
-<sup>5</sup> Dieser Betrag fällt nicht unter den kantonalen Beitrag, der sich auf 30 Prozent der anerkannten Löhne beläuft.
+###### Art. 43a \* …
 
 ###### Art. 44 Beteiligung am Erziehungsmaterial
 
@@ -1421,6 +1413,11 @@ CSW BO/Abl. 20/2001
 | 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 3. | geändert | RO/AGS 2021-024 |
 | 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 4. | aufgehoben | RO/AGS 2021-024 |
 | 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 5. | aufgehoben | RO/AGS 2021-024 |
+| 24.11.2021 | 01.01.2022 | Art. 43 Abs. 1 | geändert | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43 Abs. 2 | geändert | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43 Abs. 3 | geändert | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43a | aufgehoben | RO/AGS 2021-152 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1455,7 +1452,12 @@ CSW BO/Abl. 20/2001
 | Art. 41 Abs. 2 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 42 Abs. 1, e) | 04.06.2003 | 01.06.2003 | eingefügt | BO/Abl. 25/2003 |
 | Art. 42 Abs. 2 | 04.06.2003 | 01.06.2003 | eingefügt | BO/Abl. 25/2003 |
+| Art. 43 Abs. 1 | 24.11.2021 | 01.01.2022 | geändert | RO/AGS 2021-152 |
+| Art. 43 Abs. 2 | 24.11.2021 | 01.01.2022 | geändert | RO/AGS 2021-152 |
+| Art. 43 Abs. 2<sup>bis</sup> | 24.11.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-152 |
+| Art. 43 Abs. 3 | 24.11.2021 | 01.01.2022 | geändert | RO/AGS 2021-152 |
 | Art. 43a | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 43a | 24.11.2021 | 01.01.2022 | aufgehoben | RO/AGS 2021-152 |
 | Art. 44 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 44 Abs. 1 | 16.04.2014 | 01.01.2014 | geändert | BO/Abl. 17/2014 |
 | Art. 44 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
