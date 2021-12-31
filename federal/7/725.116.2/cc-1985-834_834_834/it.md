@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/834_834_834"
 title: "Legge federale del 22 marzo 1985 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo (LUMin)"
 short: "LUMin"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/834_834_834/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1985-834_834_834-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>concernente l’utilizzazione dell’imposta<br>sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale e aereo
 
-(LUMin)**<sup>[^1]</sup>**
+(LUMin)<sup>[^1]</sup>
 
-del 22 marzo 1985 (Stato 1° gennaio 2020)
+del 22 marzo 1985 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -30,14 +30,15 @@ decreta:
 
 <sup>1</sup>
 
-La presente legge disciplina l’utilizzazione della quota a destinazione vincolata del prodotto netto dei seguenti mezzi per compiti e spese connessi alla circolazione stradale:
+La presente legge disciplina l’utilizzazione della quota a destinazione vincolata del prodotto netto dei mezzi di cui alle lettere a–f, nonché dei mezzi di cui alla lettera g per compiti e spese connessi alla circolazione stradale:[^7]
 
 - a. l’imposta di consumo riscossa sui carburanti, eccetto i carburanti per l’aviazione;
 - b. i supplementi riscossi sui carburanti di cui alla lettera a;
 - c. la tassa per l’utilizzazione delle strade nazionali;
 - d. l’imposta di consumo sulle automobili e le loro parti costitutive;
 - e. l’imposta di cui all’articolo 131 capoverso 2 lettera b Cost.;
-- f. la sanzione di cui all’articolo 13 della legge del 23 dicembre 2011[^7] sul CO<sub>2</sub>.
+- f. la sanzione di cui all’articolo 13 della legge del 23 dicembre 2011[^8] sul CO<sub>2</sub>;
+- g.[^9] i ricavi derivanti dalla gestione delle strade nazionali da parte dell’Ufficio federale delle strade (USTRA).
 
 <sup>2</sup>
 
@@ -48,17 +49,17 @@ Essa disciplina l’utilizzazione della quota a destinazione vincolata del prodo
 
 <sup>3</sup> Salvo laddove diversamente stabilito da altre disposizioni federali, per prodotto netto si intende il prodotto al netto dei compensi per la riscossione di tasse e imposte.
 
-###### Art. 2[^8] Rapporto
+###### Art. 2[^10] Rapporto
 
 Il Consiglio federale presenta all’Assemblea federale, insieme al preventivo e al consuntivo, un rapporto relativo all’utilizzazione dei mezzi di cui all’articolo 1.
 
-# Titolo 2: Compiti e spese connessi alla circolazione stradale[^9]
+# Titolo 2: Compiti e spese connessi alla circolazione stradale[^11]
 
-## Capitolo 1: Disposizioni generali[^10]
+## Capitolo 1: Disposizioni generali[^12]
 
-###### Art. 3[^11]
+###### Art. 3[^13]
 
-###### Art. 4[^12] Ripartizione tra i singoli settori di compiti
+###### Art. 4[^14] Ripartizione tra i singoli settori di compiti
 
 <sup>1</sup> Nell’ambito del preventivo, l’Assemblea federale ripartisce i mezzi di cui all’articolo 1 capoverso 1 tra i singoli settori di compiti menzionati all’articolo 86 capoversi 1 e 3 Cost.
 
@@ -66,9 +67,9 @@ Il Consiglio federale presenta all’Assemblea federale, insieme al preventivo e
 
 <sup>3</sup> Nel finanziamento speciale per il traffico stradale di cui all’articolo 86 capoverso 3 Cost. è prevista una riserva adeguata per assicurare un’evoluzione equilibrata delle entrate e delle uscite. Le uscite non possono superare i mezzi a destinazione vincolata.
 
-###### Art. 5[^13] Compensazione delle spese supplementari derivanti dall’integrazione di nuove tratte nella rete delle strade nazionali
+###### Art. 5[^15] Compensazione delle spese supplementari derivanti dall’integrazione di nuove tratte nella rete delle strade nazionali
 
-<sup>1</sup> Al fondo di cui all’articolo 86 capoverso 1 Cost. sono attribuiti 60 milioni di franchi all’anno per compensare le spese supplementari derivanti dall’integrazione di nuove tratte nella rete delle strade nazionali operata con l’entrata in vigore del decreto federale del 10 dicembre 2012[^14] concernente la rete delle strade nazionali.
+<sup>1</sup> Al fondo di cui all’articolo 86 capoverso 1 Cost. sono attribuiti 60 milioni di franchi all’anno per compensare le spese supplementari derivanti dall’integrazione di nuove tratte nella rete delle strade nazionali operata con l’entrata in vigore del decreto federale del 10 dicembre 2012[^16] concernente la rete delle strade nazionali.
 
 <sup>2</sup> I relativi mezzi sono versati dai Cantoni che cedono strade alla Confederazione. La loro quota è determinata in funzione delle tratte riprese.
 
@@ -81,13 +82,13 @@ I mezzi di cui al capoverso 1 sono ottenuti come segue:
 
 <sup>4</sup> L’importo di cui al capoverso 1 è aumentato in proporzione dell’incremento dei contributi alle spese per le strade principali.
 
-###### Art. 6[^15] Concessione dei contributi
+###### Art. 6[^17] Concessione dei contributi
 
 <sup>1</sup> I contributi sono concessi nei limiti dei mezzi disponibili.
 
 <sup>2</sup> Non sono concessi contributi inferiori a 30 000 franchi; sono eccettuati le quote versate dalla Confederazione a titolo di partecipazione alle spese di completamento della rete delle strade nazionali e i contributi per provvedimenti di protezione dell’ambiente, della natura e del paesaggio.
 
-## Capitolo 2:[^16] Finanziamento delle strade nazionali
+## Capitolo 2:[^18] Finanziamento delle strade nazionali
 
 ###### Art. 7 Principio
 
@@ -96,9 +97,9 @@ I mezzi di cui al capoverso 1 sono ottenuti come segue:
 Il finanziamento comprende:
 
 - a. le spese per la costruzione, la sistemazione, la manutenzione e l’esercizio delle strade nazionali;
-- b. la partecipazione alle spese per il completamento della rete delle strade nazionali[^17] secondo l’articolo 11.
+- b. la partecipazione alle spese per il completamento della rete delle strade nazionali[^19] secondo l’articolo 11.
 
-<sup>2</sup> Il finanziamento degli impianti accessori ai sensi dell’articolo 7 della legge federale dell’8 marzo 1960[^18] sulle strade nazionali compete ai Cantoni.
+<sup>2</sup> Il finanziamento degli impianti accessori ai sensi dell’articolo 7 della legge federale dell’8 marzo 1960[^20] sulle strade nazionali compete ai Cantoni.
 
 ###### Art. 8 Costruzione e sistemazione
 
@@ -115,18 +116,18 @@ Costruzione e sistemazione comprendono:
 - e. le installazioni per la sicurezza e per il decongestionamento delle strade, come i centri d’intervento per la lotta contro gli incidenti chimici, i dispositivi per il controllo del peso e altri controlli della circolazione, le corsie e aree di posteggio;
 - f. le installazioni per la gestione del traffico, come la centrale di gestione del traffico e la centrale dei dati sul traffico.
 
-<sup>3</sup> Le spese di costruzione e di sistemazione di impianti ai sensi dell’articolo 6 LSN[^19] che sono costruiti su domanda dei Cantoni o di terzi e che rispondono prevalentemente a interessi cantonali, regionali o locali sono a carico dei Cantoni o dei terzi in questione. Le spese della futura manutenzione corrente devono essere incluse.[^20]
+<sup>3</sup> Le spese di costruzione e di sistemazione di impianti ai sensi dell’articolo 6 LSN[^21] che sono costruiti su domanda dei Cantoni o di terzi e che rispondono prevalentemente a interessi cantonali, regionali o locali sono a carico dei Cantoni o dei terzi in questione. Le spese della futura manutenzione corrente devono essere incluse. Le prestazioni dei Cantoni o di terzi sono destinate al Fondo per le strade nazionali e il traffico d’agglomerato.[^22] [^23]
 
 <sup>4</sup>
 
 La Confederazione può partecipare alle spese computabili. Il Consiglio federale ne determina la partecipazione caso per caso, tenendo conto che:
 
-- a. per le fasi di potenziamento di cui all’articolo 5 capoverso 1 lettera a numero 2 della legge federale del 30 settembre 2016[^21] concernente il Fondo per le strade nazionali e il traffico d’agglomerato, essa non può superare il 60 per cento delle spese supplementari derivanti dalla realizzazione di misure alternative quali altri tracciati e varianti in galleria;
-- b. negli altri casi, non può superare il 30 per cento delle spese.[^22]
+- a. per le fasi di potenziamento di cui all’articolo 5 capoverso 1 lettera a numero 2 della legge federale del 30 settembre 2016[^24] concernente il Fondo per le strade nazionali e il traffico d’agglomerato, essa non può superare il 60 per cento delle spese supplementari derivanti dalla realizzazione di misure alternative quali altri tracciati e varianti in galleria;
+- b. negli altri casi, non può superare il 30 per cento delle spese.[^25]
 
-###### Art. 8a[^23] Prefinanziamento
+###### Art. 8a[^26] Prefinanziamento
 
-<sup>1</sup> Se un progetto figura in un decreto federale di cui all’articolo 11*b* LSN[^24], l’USTRA può anticiparne la realizzazione nell’ambito di una fase di potenziamento qualora il Cantone ne assicuri il prefinanziamento. La capacità della rete stradale non può tuttavia risultarne ridotta in misura maggiore di quanto inizialmente previsto.
+<sup>1</sup> Se un progetto figura in un decreto federale di cui all’articolo 11*b* LSN[^27], l’USTRA può anticiparne la realizzazione nell’ambito di una fase di potenziamento qualora il Cantone ne assicuri il prefinanziamento. La capacità della rete stradale non può tuttavia risultarne ridotta in misura maggiore di quanto inizialmente previsto.
 
 <sup>2</sup> Possono essere prefinanziati sia i costi di progettazione, sia quelli di costruzione.
 
@@ -138,9 +139,9 @@ La Confederazione può partecipare alle spese computabili. Il Consiglio federale
 
 <sup>1</sup> Per manutenzione si intendono i lavori di rinnovamento e gli interventi di manutenzione edile sottoposti a progettazione di un impianto stradale esistente.
 
-<sup>2</sup> Gli interventi di manutenzione edile sottoposti a progettazione e i lavori di rinnovamento delle strade nazionali comprendono i lavori necessari alla conservazione della strada e delle sue installazioni tecniche.[^25]
+<sup>2</sup> Gli interventi di manutenzione edile sottoposti a progettazione e i lavori di rinnovamento delle strade nazionali comprendono i lavori necessari alla conservazione della strada e delle sue installazioni tecniche.[^28]
 
-<sup>3</sup> I Cantoni assumono le spese di manutenzione di impianti ai sensi dell’articolo 6 della legge federale dell’8 marzo 1960[^26] sulle strade nazionali che servono prevalentemente interessi cantonali, regionali o locali e che sono costruiti su loro domanda. La Confederazione può accordare un aiuto finanziario pari alla sua partecipazione alle spese di costruzione. Il Consiglio federale definisce i dettagli.
+<sup>3</sup> I Cantoni assumono le spese di manutenzione di impianti ai sensi dell’articolo 6 della legge federale dell’8 marzo 1960[^29] sulle strade nazionali che servono prevalentemente interessi cantonali, regionali o locali e che sono costruiti su loro domanda. La Confederazione può accordare un aiuto finanziario pari alla sua partecipazione alle spese di costruzione. Le prestazioni dei Cantoni sono destinate al Fondo per le strade nazionali e il traffico d’agglomerato.[^30] Il Consiglio federale definisce i dettagli.[^31]
 
 <sup>4</sup> Sono considerate spese quelle per la progettazione, per i lavori veri e propri, per la vigilanza e per l’amministrazione.
 
@@ -167,7 +168,7 @@ La gestione del traffico comprende tutte le misure e tutti i lavori necessari pe
 
 <sup>1</sup>
 
-Per il completamento della rete delle strade nazionali[^27], la Confederazione assume le seguenti quote delle spese di costruzione conformemente all’articolo 8 capoverso 2:
+Per il completamento della rete delle strade nazionali[^32], la Confederazione assume le seguenti quote delle spese di costruzione conformemente all’articolo 8 capoverso 2:
 
 - a. per le strade nazionali di prima e seconda classe
   - – fuori dalle città il 75–90 per cento,
@@ -187,11 +188,11 @@ Per il completamento della rete delle strade nazionali[^27], la Confederazione a
 
 <sup>6</sup> La Confederazione esegue i pagamenti proporzionatamente al progredire dei lavori preliminari e dei lavori di costruzione. Può anticipare, a un interesse adeguato, le somme dovute dal Cantone oppure, in casi di rigore, accordare mutui. Il Consiglio federale disciplina le modalità di pagamento.
 
-## Capitolo 3: Contributi alle spese delle strade principali[^28]
+## Capitolo 3: Contributi alle spese delle strade principali[^33]
 
 ###### Art. 12 Rete delle strade principali
 
-<sup>1</sup> Dopo avere sentito i Cantoni, il Consiglio federale designa la rete delle strade principali per la quale la Confederazione accorda contributi.[^29]
+<sup>1</sup> Dopo avere sentito i Cantoni, il Consiglio federale designa la rete delle strade principali per la quale la Confederazione accorda contributi.[^34]
 
 <sup>2</sup> La rete delle strade principali comprende le vie di comunicazione d’importanza nazionale o internazionale, che non appartengono alla rete delle strade nazionali.
 
@@ -211,7 +212,7 @@ Fuori della regione delle Alpi e del Giura possono essere dichiarate strade prin
 - b. strade che collegano strade nazionali e città, nonché regioni o parti del Paese;
 - c. strade d’accesso alla regione delle Alpi e al Giura, che collegano le strade nazionali a queste regioni.
 
-###### Art. 13[^30] Contributi globali
+###### Art. 13[^35] Contributi globali
 
 <sup>1</sup> La prestazione della Confederazione ai Cantoni avviene sotto forma di contributi globali.
 
@@ -223,33 +224,33 @@ I contributi globali sono calcolati in base a:
 - b. l’intensità del traffico, che ingloba anche il carico ambientale;
 - c. l’altitudine e il carattere di strada di montagna.
 
-<sup>3</sup> Il Consiglio federale pondera i criteri di cui al capoverso 2 e determina le aliquote percentuali dei Cantoni nel credito annuale. Nel determinare tali aliquote, conferisce al fattore altitudine e al carattere di strada di montagna un peso pari a quattro volte gli altri fattori. Consulta i Cantoni prima di emanare le disposizioni d’esecuzione.[^31]
+<sup>3</sup> Il Consiglio federale pondera i criteri di cui al capoverso 2 e determina le aliquote percentuali dei Cantoni nel credito annuale. Nel determinare tali aliquote, conferisce al fattore altitudine e al carattere di strada di montagna un peso pari a quattro volte gli altri fattori. Consulta i Cantoni prima di emanare le disposizioni d’esecuzione.[^36]
 
-###### Art. 14[^32] Contributi forfettari in favore delle strade principali nelle regioni di montagna e nelle regioni periferiche
+###### Art. 14[^37] Contributi forfettari in favore delle strade principali nelle regioni di montagna e nelle regioni periferiche
 
 <sup>1</sup> La Confederazione accorda contributi forfettari in favore delle strade principali nelle regioni di montagna e nelle regioni periferiche. Tali contributi sono calcolati in funzione della lunghezza delle strade.
 
 <sup>2</sup> Il Consiglio federale designa i Cantoni beneficiari.
 
-###### Art. 15[^33]
+###### Art. 15[^38]
 
 ###### Art. 16 Diritto d’espropriazione
 
-I Cantoni possono prescrivere nelle loro disposizioni esecutive che le espropriazioni devono essere eseguite secondo la legge federale del 20 giugno 1930[^34] sull’espropriazione. In questo caso, è loro conferito il diritto d’espropriazione secondo l’articolo 3 capoverso 2 della legge suddetta.
+I Cantoni possono prescrivere nelle loro disposizioni esecutive che le espropriazioni devono essere eseguite secondo la legge federale del 20 giugno 1930[^39] sull’espropriazione. In questo caso, è loro conferito il diritto d’espropriazione secondo l’articolo 3 capoverso 2 della legge suddetta.
 
-###### Art. 17[^35] Costruzione, manutenzione ed esercizio
+###### Art. 17[^40] Costruzione, manutenzione ed esercizio
 
 I Cantoni costruiscono e provvedono alla manutenzione e all’esercizio delle strade principali. Per adempiere questi compiti, utilizzano i contributi globali.
 
-## Capitolo 4:[^36] Contributi alle infrastrutture dei trasporti nelle città e negli agglomerati
+## Capitolo 4:[^41] Contributi alle infrastrutture dei trasporti nelle città e negli agglomerati
 
 ###### Art. 17a Scopo
 
 <sup>1</sup> La Confederazione accorda contributi per infrastrutture che rendono più efficiente e durevole il sistema globale dei trasporti nelle città e negli agglomerati.
 
-<sup>2</sup> I contributi sono versati per misure infrastrutturali in favore del traffico stradale e ferroviario, nonché del traffico lento, se tali misure comportano un miglioramento del traffico d’agglomerato e se il loro finanziamento mediante altri mezzi della Confederazione è escluso.[^37]
+<sup>2</sup> I contributi sono versati per misure infrastrutturali in favore del traffico stradale e ferroviario, nonché del traffico lento, se tali misure comportano un miglioramento del traffico d’agglomerato e se il loro finanziamento mediante altri mezzi della Confederazione è escluso.[^42]
 
-<sup>2bis</sup> Se l’utilizzazione di materiale rotabile speciale destinato al collegamento capillare permette di realizzare considerevoli risparmi in termini di misure infrastrutturali, possono essere versati anche contributi per coprire i corrispondenti costi supplementari del materiale rotabile.[^38]
+<sup>2bis</sup> Se l’utilizzazione di materiale rotabile speciale destinato al collegamento capillare permette di realizzare considerevoli risparmi in termini di misure infrastrutturali, possono essere versati anche contributi per coprire i corrispondenti costi supplementari del materiale rotabile.[^43]
 
 <sup>3</sup> Contributi possono essere versati anche per il finanziamento di misure corrispondenti nelle regioni estere limitrofe.
 
@@ -259,7 +260,7 @@ I Cantoni costruiscono e provvedono alla manutenzione e all’esercizio delle st
 
 <sup>1</sup> I contributi sono versati per il tramite dei Cantoni agli enti responsabili. Questi enti si costituiscono secondo il diritto cantonale.
 
-<sup>2</sup> Il Consiglio federale, consultati i Cantoni, designa le città e gli agglomerati che hanno diritto ai contributi. A tal fine, si basa sulla classificazione dell’Ufficio federale di statistica.[^39]
+<sup>2</sup> Il Consiglio federale, consultati i Cantoni, designa le città e gli agglomerati che hanno diritto ai contributi. A tal fine, si basa sulla classificazione dell’Ufficio federale di statistica.[^44]
 
 <sup>3</sup> I contributi per le infrastrutture ferroviarie destinate al traffico d’agglomerato sono versati alle imprese di trasporto mediante gli strumenti di finanziamento previsti dalla legislazione sulle ferrovie. Il contributo all’ente responsabile è ridotto di conseguenza.
 
@@ -287,23 +288,23 @@ L’effetto complessivo è il rapporto tra l’onere finanziario e i seguenti ob
 
 <sup>3</sup> Sono prioritari i programmi d’agglomerato che contribuiscono a risolvere i maggiori problemi di traffico e ambientali.
 
-<sup>4</sup> Si tiene debitamente conto di tutte le regioni del Paese nonché delle aree urbane di piccole e medie dimensioni e dei capoluoghi.[^40]
+<sup>4</sup> Si tiene debitamente conto di tutte le regioni del Paese nonché delle aree urbane di piccole e medie dimensioni e dei capoluoghi.[^45]
 
-###### Art. 17e[^41] Aliquote di contribuzione
+###### Art. 17e[^46] Aliquote di contribuzione
 
 <sup>1</sup> L’aliquota di contribuzione fissata per un programma d’agglomerato si applica anche alle singole misure finanziate con il Fondo per le strade nazionali e il traffico d’agglomerato.
 
 <sup>2</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) stabilisce i termini per l’avvio dell’esecuzione dei progetti di costruzione. Il diritto ai contributi destinati a una misura si estingue se i lavori di costruzione non sono avviati entro il termine stabilito.
 
-###### Art. 17f[^42] Mezzi destinati al traffico d’agglomerato
+###### Art. 17f[^47] Mezzi destinati al traffico d’agglomerato
 
 I contributi iscritti nel preventivo concernenti provvedimenti volti a migliorare l’infrastruttura dei trasporti nelle città e negli agglomerati si basano sui relativi crediti d’impegno e ammontano di norma al 9–12 per cento delle spese previste dal fondo per le strade nazionali e il traffico d’agglomerato.
 
 ## Capitolo 5: Altri contributi direttamente vincolati alle opere
 
-### Sezione 1: Contributi per binari di raccordo, nonché per il promovimento del traffico combinato e del trasporto di veicoli stradali accompagnati [^43]
+### Sezione 1: Contributi per binari di raccordo, nonché per il promovimento del traffico combinato e del trasporto di veicoli stradali accompagnati [^48]
 
-###### Art. 18[^44]
+###### Art. 18[^49]
 
 <sup>1</sup> Per motivi di politica dei trasporti e di protezione dell’ambiente, la Confederazione può accordare contributi per i costi di costruzione, di ampliamento e di ammodernamento di binari di raccordo e di impianti di trasbordo per il traffico combinato, nonché contributi d’investimento e d’esercizio per il promovimento del traffico combinato e del trasporto per ferrovia di veicoli stradali accompagnati.
 
@@ -311,17 +312,17 @@ I contributi iscritti nel preventivo concernenti provvedimenti volti a migliorar
 
 <sup>3</sup> I contributi per il trasporto di veicoli stradali accompagnati sono accordati nella misura in cui consentano riduzioni tariffali.
 
-<sup>4</sup> Sono applicabili gli articoli 8, 9 e 28 capoverso 3 della legge del 25 settembre 2015[^45] sul trasporto di merci.
+<sup>4</sup> Sono applicabili gli articoli 8, 9 e 28 capoverso 3 della legge del 25 settembre 2015[^50] sul trasporto di merci.
 
-###### Art. 19 e 20[^46]
+###### Art. 19 e 20[^51]
 
 ### Sezione 2: ...
 
-###### Art. 21 e 22[^47]
+###### Art. 21 e 22[^52]
 
 ### Sezione 3: ...
 
-###### Art. 23 e 24[^48]
+###### Art. 23 e 24[^53]
 
 ### Sezione 4: Contributi per i provvedimenti protettivi dell’ambiente, resi necessari dal traffico stradale
 
@@ -337,13 +338,13 @@ La Confederazione accorda contributi per i provvedimenti di protezione ecologica
 
 <sup>3</sup> La Confederazione contribuisce alle spese dei provvedimenti intesi a rimuovere i danni alle foreste e a ripristinare le foreste nella misura in cui siano stati causati dal traffico motorizzato.
 
-###### Art. 27[^49] Rapporto con altre quote ed altri contributi
+###### Art. 27[^54] Rapporto con altre quote ed altri contributi
 
-Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento della rete delle strade nazionali[^50], i necessari provvedimenti di protezione ecologica secondo l’articolo 25 costituiscono parte integrante del progetto. Per le strade principali, le spese dei provvedimenti sono indennizzate mediante i contributi globali.
+Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento della rete delle strade nazionali[^55], i necessari provvedimenti di protezione ecologica secondo l’articolo 25 costituiscono parte integrante del progetto. Per le strade principali, le spese dei provvedimenti sono indennizzate mediante i contributi globali.
 
 ### Sezione 5: Contributi per i provvedimenti protettivi del paesaggio, resi necessari dal traffico stradale
 
-###### Art. 28[^51] Principio
+###### Art. 28[^56] Principio
 
 La Confederazione accorda contributi per i provvedimenti resi necessari dal traffico stradale motorizzato per la conservazione, la preservazione o il ripristino di paesaggi degni di protezione, compresi i monumenti storici.
 
@@ -353,9 +354,9 @@ La Confederazione accorda contributi per i provvedimenti resi necessari dal traf
 
 <sup>2</sup> Il Consiglio federale, uditi i Cantoni, assegna i fondi per i contributi secondo la necessità tecnica e il grado d’urgenza.
 
-###### Art. 30[^52] Rapporto con altre quote ed altri contributi
+###### Art. 30[^57] Rapporto con altre quote ed altri contributi
 
-Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento della rete delle strade nazionali[^53], i necessari provvedimenti di protezione del paesaggio secondo l’articolo 28 costituiscono parte integrante del progetto. Per le strade principali, le spese dei provvedimenti sono indennizzate mediante i contributi globali.
+Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento della rete delle strade nazionali[^58], i necessari provvedimenti di protezione del paesaggio secondo l’articolo 28 costituiscono parte integrante del progetto. Per le strade principali, le spese dei provvedimenti sono indennizzate mediante i contributi globali.
 
 ### Sezione 6: Contributi per le spese delle opere di protezione, lungo le strade, contro le forze della natura
 
@@ -363,9 +364,9 @@ Nel caso di costruzione e di sistemazione delle strade nazionali e di completame
 
 <sup>1</sup> La Confederazione accorda contributi per il rimboschimento, le opere di protezione contro le valanghe, gli smottamenti e le cadute di pietre, le gallerie, la canalizzazione di torrenti e la correzione di corsi d’acqua, necessarie per proteggere dalle forze della natura le strade aperte al traffico motorizzato nonché impianti ferroviari che, durante una parte dell’anno, assorbono il traffico motorizzato in vece della strada.
 
-<sup>2</sup> La Confederazione accorda contributi per trafori o gallerie soltanto se servono a proteggere strade nazionali o strade principali.[^54]
+<sup>2</sup> La Confederazione accorda contributi per trafori o gallerie soltanto se servono a proteggere strade nazionali o strade principali.[^59]
 
-<sup>3</sup> Non sono accordati contributi ai provvedimenti intesi a proteggere le altre strade (gallerie, trafori, spostamento del tracciato, drenaggio ecc.).[^55]
+<sup>3</sup> Non sono accordati contributi ai provvedimenti intesi a proteggere le altre strade (gallerie, trafori, spostamento del tracciato, drenaggio ecc.).[^60]
 
 ###### Art. 32 Entità dei contributi
 
@@ -373,39 +374,39 @@ Nel caso di costruzione e di sistemazione delle strade nazionali e di completame
 
 <sup>2</sup> Il Consiglio federale, uditi i Cantoni, assegna i fondi per i contributi secondo la necessità tecnica e il grado d’urgenza.
 
-###### Art. 33[^56] Rapporto con altre quote ed altri contributi
+###### Art. 33[^61] Rapporto con altre quote ed altri contributi
 
-Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento della rete delle strade nazionali[^57], le necessarie opere di protezione contro le forze della natura secondo l’articolo 31 costituiscono parte integrante del progetto. Per le strade principali, le spese per le opere di protezione sono indennizzate mediante i contributi globali.
+Nel caso di costruzione e di sistemazione delle strade nazionali e di completamento della rete delle strade nazionali[^62], le necessarie opere di protezione contro le forze della natura secondo l’articolo 31 costituiscono parte integrante del progetto. Per le strade principali, le spese per le opere di protezione sono indennizzate mediante i contributi globali.
 
 ## Capitolo 6: Contributi non direttamente vincolati alle opere
 
-###### Art. 34 Contributi generali[^58]
+###### Art. 34 Contributi generali[^63]
 
 <sup>1</sup>
 
-I contributi generali alle spese delle strade aperte agli autoveicoli sono commisurati a:[^59]
+I contributi generali alle spese delle strade aperte agli autoveicoli sono commisurati a:[^64]
 
-- a.[^60] la lunghezza delle strade aperte agli autoveicoli, escluse le strade nazionali;
+- a.[^65] la lunghezza delle strade aperte agli autoveicoli, escluse le strade nazionali;
 - b. gli oneri stradali dei Cantoni;
-- [tab] c. e d.[^61] ...
+- [tab] c. e d.[^66] ...
 
-<sup>2</sup> Nei casi di rigore, ai Cantoni finanziariamente o demograficamente deboli, particolarmente gravati dalla costruzione, dal rinnovo, dalla grande manutenzione, dalla manutenzione corrente nonché dalla sorveglianza e dal disciplinamento del traffico da parte degli organi di polizia, possono essere accordati sussidi aggiuntivi.[^62]
+<sup>2</sup> Nei casi di rigore, ai Cantoni finanziariamente o demograficamente deboli, particolarmente gravati dalla costruzione, dal rinnovo, dalla grande manutenzione, dalla manutenzione corrente nonché dalla sorveglianza e dal disciplinamento del traffico da parte degli organi di polizia, possono essere accordati sussidi aggiuntivi.[^67]
 
-<sup>3</sup> Il Consiglio federale consulta i Cantoni prima di emanare le disposizioni d’esecuzione.[^63]
+<sup>3</sup> Il Consiglio federale consulta i Cantoni prima di emanare le disposizioni d’esecuzione.[^68]
 
-<sup>4</sup> I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.[^64]
+<sup>4</sup> I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.[^69]
 
-###### Art. 35 Contributi ai Cantoni privi di strade nazionali[^65]
+###### Art. 35 Contributi ai Cantoni privi di strade nazionali[^70]
 
-<sup>1</sup> ...[^66]
+<sup>1</sup> ...[^71]
 
-<sup>2</sup> Ai Cantoni privi di strade nazionali sono pagati annualmente contributi compensativi. Tali contributi sono commisurati alla lunghezza delle strade aperte agli autoveicoli e all’onere stradale di questi Cantoni.[^67]
+<sup>2</sup> Ai Cantoni privi di strade nazionali sono pagati annualmente contributi compensativi. Tali contributi sono commisurati alla lunghezza delle strade aperte agli autoveicoli e all’onere stradale di questi Cantoni.[^72]
 
-<sup>2bis</sup> Se strade esistenti sono integrate nella rete delle strade nazionali, i contributi compensativi sono versati al Cantone interessato fintanto che su tali strade situate sul suo territorio non sono effettuati importanti lavori di sistemazione.[^68]
+<sup>2bis</sup> Se strade esistenti sono integrate nella rete delle strade nazionali, i contributi compensativi sono versati al Cantone interessato fintanto che su tali strade situate sul suo territorio non sono effettuati importanti lavori di sistemazione.[^73]
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari dopo aver udito questi Cantoni.
 
-<sup>4</sup> I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.[^69]
+<sup>4</sup> I Cantoni utilizzano i contributi per adempiere i loro compiti nel settore stradale.[^74]
 
 ## Capitolo 7: Conto stradale e ricerca nel settore stradale
 
@@ -419,9 +420,9 @@ I contributi generali alle spese delle strade aperte agli autoveicoli sono commi
 
 <sup>1</sup> La Confederazione promuove i lavori di ricerca e gli studi inerenti alla costruzione e alla manutenzione stradali, agli effetti della circolazione stradale e ad altri compiti connessi con il traffico stradale.
 
-<sup>2</sup> Il DATEC disciplina la procedura per il promovimento della ricerca nel settore stradale.[^70]
+<sup>2</sup> Il DATEC disciplina la procedura per il promovimento della ricerca nel settore stradale.[^75]
 
-# Titolo 3:[^71] Spese connesse al traffico aereo[^72]
+# Titolo 3:[^76] Spese connesse al traffico aereo[^77]
 
 ## Capitolo 1: Disposizioni generali
 
@@ -429,11 +430,11 @@ I contributi generali alle spese delle strade aperte agli autoveicoli sono commi
 
 <sup>1</sup>
 
-La Confederazione impiega i mezzi a destinazione vincolata assegnati al traffico aereo conformemente all’articolo 1 capoverso 2 secondo la seguente chiave di ripartizione:[^73]
+La Confederazione impiega i mezzi a destinazione vincolata assegnati al traffico aereo conformemente all’articolo 1 capoverso 2 secondo la seguente chiave di ripartizione:[^78]
 
 - a. dal 12,5 al 25 per cento, per contributi a provvedimenti di protezione dell’ambiente resi necessari dal traffico aereo;
 - b. dal 12,5 al 25 per cento, per contributi a provvedimenti di sicurezza volti a prevenire atti illeciti compiuti contro il traffico aereo, segnatamente attacchi terroristici e dirottamenti aerei, per quanto l’adozione di tali provvedimenti non spetti alle autorità pubbliche;
-- c. dal 50 al 75 per cento, per contributi a provvedimenti volti a promuovere un elevato livello di sicurezza tecnica nel traffico aereo.[^74]
+- c. dal 50 al 75 per cento, per contributi a provvedimenti volti a promuovere un elevato livello di sicurezza tecnica nel traffico aereo.[^79]
 
 <sup>2</sup>
 
@@ -469,7 +470,7 @@ Al fine di limitare gli effetti del traffico aereo sull’ambiente, la Confedera
 - c. provvedimenti di adattamento degli aeromobili al fine di proteggere la popolazione dalle immissioni foniche e di sostanze nocive;
 - d. lavori di ricerca relativi agli effetti del traffico aereo sull’ambiente;
 - e. osservazione e rilevazione degli effetti del traffico aereo sull’ambiente;
-- f.[^75] sviluppo di procedure di volo rispettose dell’ambiente, nonché formazione e formazione continua ai fini della loro applicazione;
+- f.[^80] sviluppo di procedure di volo rispettose dell’ambiente, nonché formazione e formazione continua ai fini della loro applicazione;
 - g. provvedimenti di compensazione ecologica negli aerodromi.
 
 ###### Art. 37e Prevenzione di atti illeciti
@@ -489,33 +490,33 @@ Al fine di promuovere un elevato livello di sicurezza tecnica nel traffico aereo
 - b. programmi di prevenzione degli incidenti nel traffico aereo nonché progetti di ricerca e di sviluppo;
 - c. provvedimenti di costruzione;
 - d. lo sviluppo di sistemi tecnici;
-- e.[^76] la formazione e la formazione continua.
+- e.[^81] la formazione e la formazione continua.
 
-# Titolo 4: Disposizioni finali[^77]
+# Titolo 4: Disposizioni finali[^82]
 
 ###### Art. 38 Esecuzione
 
 <sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione; emana le disposizioni esecutive e disciplina in particolare la procedura applicabile all’assegnazione delle quote e dei contributi federali nonché alla restituzione di quelli indebitamente riscossi. Può stabilire contributi globali anziché basati sui costi effettivi.
 
-<sup>2</sup> Le spese per l’esecuzione della presente legge sono addebitate ai finanziamenti speciali secondo gli articoli 86 capoverso 3 e 87*b* Cost.[^78]
+<sup>2</sup> Le spese per l’esecuzione della presente legge sono addebitate ai finanziamenti speciali secondo gli articoli 86 capoverso 3 e 87*b* Cost.[^83]
 
 ###### Art. 39 Diritto previgente: abrogazione
 
 Sono abrogati:
 
-- 1. Il decreto federale del 23 dicembre 1959[^79] concernente l’uso della quota del prodotto dei dazi d’entrata sui carburanti per motori destinata alle costruzioni stradali;
-- 2. il decreto federale del 17 marzo 1972[^80] concernente il finanziamento delle strade nazionali;
-- 3. il decreto federale del 21 febbraio 1964[^81] concernente il sussidiamento della soppressione dei passaggi a livello o dell’adozione di misure di sicurezza.
+- 1. Il decreto federale del 23 dicembre 1959[^84] concernente l’uso della quota del prodotto dei dazi d’entrata sui carburanti per motori destinata alle costruzioni stradali;
+- 2. il decreto federale del 17 marzo 1972[^85] concernente il finanziamento delle strade nazionali;
+- 3. il decreto federale del 21 febbraio 1964[^86] concernente il sussidiamento della soppressione dei passaggi a livello o dell’adozione di misure di sicurezza.
 
 ###### Art. 40 Modificazioni
 
-...[^82]
+...[^87]
 
 ###### Art. 41 Disposizioni transitorie
 
 <sup>1</sup>
 
-Per i seguenti contributi ai Cantoni, la presente legge si applica retroattivamente al momento dell’entrata in vigore degli articoli 36<sup>bis</sup> capoverso 4 e 36<sup>ter</sup> della Costituzione federale[^83]:
+Per i seguenti contributi ai Cantoni, la presente legge si applica retroattivamente al momento dell’entrata in vigore degli articoli 36<sup>bis</sup> capoverso 4 e 36<sup>ter</sup> della Costituzione federale[^88]:
 
 - a. contributi per l’esercizio e la manutenzione delle strade nazionali (art. 36<sup>bis</sup> cpv. 4 Cost.);
 - b. contributi generali per le spese delle strade aperte agli autoveicoli e per la perequazione finanziaria nel settore stradale (art. 36<sup>ter</sup> cpv. 1 lett. *e* Cost.);
@@ -523,13 +524,13 @@ Per i seguenti contributi ai Cantoni, la presente legge si applica retroattivame
 
 <sup>2</sup> La Confederazione rinuncia ad esigere gli interessi degli importi che, dopo l’entrata in vigore degli articoli 36<sup>bis</sup> e 36<sup>ter</sup> della Costituzione federale, sono stati anticipati ai Cantoni per salvaguardare i loro diritti acquisiti; le anticipazioni sono imputate sulla riserva.
 
-###### Art. 41a[^84] Disposizione transitoria concernente la modifica del 19 marzo 1999
+###### Art. 41a[^89] Disposizione transitoria concernente la modifica del 19 marzo 1999
 
 Il nuovo diritto si applica a tutti gli impegni di sussidio da contrarre dopo la sua entrata in vigore (garanzia di base, parziale e di continuazione).
 
-###### Art. 41b[^85] Disposizioni transitorie concernenti la modifica del 6 ottobre 2006
+###### Art. 41b[^90] Disposizioni transitorie concernenti la modifica del 6 ottobre 2006
 
-<sup>1</sup> Se la realizzazione di progetti di sistemazione e di manutenzione delle strade nazionali si prolunga oltre la data di entrata in vigore della modifica della presente legge del 6 ottobre 2006[^86], alle spese accumulate sino a quel momento si applica il diritto anteriore.
+<sup>1</sup> Se la realizzazione di progetti di sistemazione e di manutenzione delle strade nazionali si prolunga oltre la data di entrata in vigore della modifica della presente legge del 6 ottobre 2006[^91], alle spese accumulate sino a quel momento si applica il diritto anteriore.
 
 <sup>2</sup> I costi di sistemazione delle infrastrutture intese a gestire e controllare il traffico merci pesante attraverso le Alpi possono essere assunti integralmente e retroattivamente dalla Confederazione.
 
@@ -539,7 +540,7 @@ Il nuovo diritto si applica a tutti gli impegni di sussidio da contrarre dopo la
 
 <sup>5</sup> La Confederazione può partecipare alle spese dei piani sociali dei Cantoni, se tali spese derivano dal cambiamento di competenze nell’ambito delle strade nazionali. I Cantoni possono presentare una domanda in tal senso entro un anno dall’entrata in vigore della modifica del 6 ottobre 2006. Il Consiglio federale fissa la partecipazione.
 
-###### Art. 41c[^87] Disposizione transitoria della modifica del 16 giugno 2017
+###### Art. 41c[^92] Disposizione transitoria della modifica del 16 giugno 2017
 
 La chiave di ripartizione di cui all’articolo 37*a* capoverso 1 stabilita con la modifica del 16 giugno 2017 si applica con effetto retroattivo dal 1° gennaio 2012 per tutto il periodo in corso al momento dell’entrata in vigore della presente modifica e durante il quale la chiave di ripartizione deve essere rispettata.
 
@@ -555,84 +556,89 @@ La chiave di ripartizione di cui all’articolo 37*a* capoverso 1 stabilita con 
 [^4]: FF 1984 I 800
 [^5]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467; FF 2010 5733).
 [^6]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^7]: RS 641.71
-[^8]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^9]: Introdotto dal n. I della LF del 18 mar. 2011 (RU 2011 3467; FF 2010 5733). Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^10]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467; FF 2010 5733).
-[^11]: Abrogato dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, con effetto dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^12]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^13]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2020 (RU 2017 6825; FF 2015 1717).
-[^14]: FF 2013 2257, 2016 7465
-[^15]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467; FF 2010 5733).
-[^16]: Originario Cap. 3. Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^17]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
-[^18]: RS 725.11
-[^19]: RS 725.11
-[^20]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^21]: RS 725.13
-[^22]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^23]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^24]: RS 725.11
-[^25]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^26]: RS 725.11
-[^27]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
-[^28]: Originario Cap. 4. Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^29]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^30]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^31]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^32]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^33]: Abrogato dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^34]: RS 711
+[^7]: Nuovo testo giusta l’all. n. 6 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^8]: RS 641.71
+[^9]: Introdotta dall’all. n. 6 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^10]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^11]: Introdotto dal n. I della LF del 18 mar. 2011 (RU 2011 3467; FF 2010 5733). Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^12]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467; FF 2010 5733).
+[^13]: Abrogato dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, con effetto dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^14]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^15]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2020 (RU 2017 6825; FF 2015 1717).
+[^16]: FF 2013 2257, 2016 7465
+[^17]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467; FF 2010 5733).
+[^18]: Originario Cap. 3. Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^19]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+[^20]: RS 725.11
+[^21]: RS 725.11
+[^22]: Per. introdotto dall’all. n. 6 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^23]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^24]: RS 725.13
+[^25]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^26]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^27]: RS 725.11
+[^28]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^29]: RS 725.11
+[^30]: Nuovo testo del per. giusta l’all. n. 6 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^31]: Per. introdotto dall’all. n. 6 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^32]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+[^33]: Originario Cap. 4. Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^34]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^35]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^36]: Originario Cap. 4a. Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^36]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^37]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^38]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^39]: Nuovo testo del per. giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^40]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^41]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^42]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^43]: Nuovo testo giusta l’all. n. II 1 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^44]: Nuovo testo giusta l’all. n. II 1 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^45]: RS 742.41
-[^46]: Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^47]: Abrogati dall’all. n. II 1 della L del 25 set. 2015 sul trasporto di merci, con effetto dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^48]: Abrogati dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994, con effetto dal 1° gen. 1996 (RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
-[^49]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^50]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
-[^51]: Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
-[^52]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^53]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
-[^54]: Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
-[^55]: Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
-[^56]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^57]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
-[^58]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^59]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^60]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^61]: Abrogate dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^62]: Nuovo testo giusta il n. I 6 della LF del 18 mar. 1994 sulle misure di risanamento 1993, in vigore dal 1° gen. 1995 (RU 1994 1634; FF 1993 IV 225).
+[^38]: Abrogato dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^39]: RS 711
+[^40]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^41]: Originario Cap. 4a. Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^42]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^43]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^44]: Nuovo testo del per. giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^45]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^46]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^47]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^48]: Nuovo testo giusta l’all. n. II 1 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^49]: Nuovo testo giusta l’all. n. II 1 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^50]: RS 742.41
+[^51]: Abrogati dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^52]: Abrogati dall’all. n. II 1 della L del 25 set. 2015 sul trasporto di merci, con effetto dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^53]: Abrogati dal n. I 7 della LF del 24 mar. 1995 concernente le misure di risanamento 1994, con effetto dal 1° gen. 1996 (RU 1995 3517 5365, 1998 2308 art. 1; FF 1995 I 65).
+[^54]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^55]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+[^56]: Nuovo testo giusta il n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
+[^57]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^58]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
+[^59]: Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
+[^60]: Introdotto dal n. I 8 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore dal 1° gen. 2005 (RU 2004 1633 4625 n. II; FF 2003 4857).
+[^61]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^62]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 Cost. (RS 101).
 [^63]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^64]: Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^64]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni Correttivi in materia di sanzioni e di casellario giudiziale), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^65]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^66]: Abrogato dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^67]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^68]: Introdotto dal n. III della LF del 22 mar. 2013, in vigore dal 1° gen. 2016 (RU 2015 2259; FF 2012 543).
+[^66]: Abrogate dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^67]: Nuovo testo giusta il n. I 6 della LF del 18 mar. 1994 sulle misure di risanamento 1993, in vigore dal 1° gen. 1995 (RU 1994 1634; FF 1993 IV 225).
+[^68]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^69]: Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^70]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^71]: Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467; FF 2010 5733).
-[^72]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^73]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^74]: Nuovo testo giusta l’all. n. 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^75]: Nuovo testo giusta l’all. n. 25 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^76]: Nuovo testo giusta l’all. n. 25 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^77]: Originario Cap. 8.
-[^78]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^79]: [RU 1960 382, 1962 7 art. 4, 1972 528 1977 2249, 1984 1122 art. 66 n. 2]
-[^80]: [RU 1972 584, 1975 1709 1977 2249]
-[^81]: [RU 1964 1312 1977 2249]
-[^82]: Le mod. possono essere consultate alla RU 1985 834
-[^83]: [CS 13; RU 1983 445, 1994 268, 1996 1491]. A queste disp. corrispondono ora gli art. 83, 86, 131 cpv. 1 lett. e nonché cpv. 2 della Cost. del 18 apr. 1999 (RS 101).
-[^84]: Introdotto dal n. I 7 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 (RU 1999 2374 2385; FF 1999 3).
-[^85]: Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^86]: RU 2007 5779
-[^87]: Introdotto dall’all. n. 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^70]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^71]: Abrogato dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^72]: Nuovo testo giusta il n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^73]: Introdotto dal n. III della LF del 22 mar. 2013, in vigore dal 1° gen. 2016 (RU 2015 2259; FF 2012 543).
+[^74]: Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^75]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^76]: Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° ago. 2011 (RU 2011 3467; FF 2010 5733).
+[^77]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^78]: Nuovo testo giusta l’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^79]: Nuovo testo giusta l’all. n. 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^80]: Nuovo testo giusta l’all. n. 25 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^81]: Nuovo testo giusta l’all. n. 25 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^82]: Originario Cap. 8.
+[^83]: Introdotto dall’all. n. II 5 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^84]: [RU 1960 382, 1962 7 art. 4, 1972 528 1977 2249, 1984 1122 art. 66 n. 2]
+[^85]: [RU 1972 584, 1975 1709 1977 2249]
+[^86]: [RU 1964 1312 1977 2249]
+[^87]: Le mod. possono essere consultate alla RU 1985 834
+[^88]: [CS 13; RU 1983 445, 1994 268, 1996 1491]. A queste disp. corrispondono ora gli art. 83, 86, 131 cpv. 1 lett. e nonché cpv. 2 della Cost. del 18 apr. 1999 (RS 101).
+[^89]: Introdotto dal n. I 7 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998, in vigore dal 1° set. 1999 (RU 1999 2374 2385; FF 1999 3).
+[^90]: Introdotto dal n. II 17 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^91]: RU 2007 5779
+[^92]: Introdotto dall’all. n. 1 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
