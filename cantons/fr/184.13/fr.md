@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200088/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 184.13
 Ordonnance sur le guichet de cyberadministration de l'Etat
 (OGCyb)
-du 15.05.2017 (version entrée en vigueur le 01.03.2021)
+du 15.05.2017 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 novembre 2016 sur le guichet de cyberadministration de l'Etat
@@ -38,18 +38,21 @@ Art. 3
 Changement des conditions d'utilisation (art. 14 LCyb)
 1
 Tout changement important des conditions générales d'utilisation est préalablement validé par la Commission de la cyberadministration, sur le préavis de
-l'Autorité cantonale de la transparence et de la protection des données.
-2
-En cas de changement important des conditions générales d'utilisation,
-chaque personne ayant reçu une autorisation d'accès en est informée par voie
-électronique et est invitée à accepter les nouvelles conditions. Tant que les
-nouvelles conditions n'ont pas été acceptées, l'utilisation du guichet peut être
-restreinte ou bloquée.
+l'Autorité cantonale de la transparence, de la protection des données et de la
+médiation.
+
 1
 
 184.13
 
 Guichet de cyberadministration de l'Etat – O
+
+En cas de changement important des conditions générales d'utilisation,
+chaque personne ayant reçu une autorisation d'accès en est informée par voie
+électronique et est invitée à accepter les nouvelles conditions. Tant que les
+nouvelles conditions n'ont pas été acceptées, l'utilisation du guichet peut être
+restreinte ou bloquée.
+2
 
 Art. 4
 Obligations des usagers et usagères (art. 11 LCyb)
@@ -87,6 +90,13 @@ Avantages (art. 6 al. 5 LCyb)
 1
 La législation spéciale règle les cas où un avantage est accordé aux personnes physiques ou morales qui procèdent à certaines transactions par le
 biais du guichet, à condition que l'Etat retire un avantage substantiel de l'utilisation de la voie électronique.
+
+2
+
+184.13
+
+Guichet de cyberadministration de l'Etat – O
+
 Art. 7
 Annuaire des usagers et usagères (art. 14ss LCyb)
 1
@@ -95,23 +105,11 @@ créé un annuaire des usagers et usagères pouvant contenir les informations
 suivantes:
 a) l'identifiant de la personne concernée relatif à son compte;
 b) l'historique de ses transactions;
-2
-
-184.13
-
-Guichet de cyberadministration de l'Etat – O
-
-c)
-d)
-
-e)
-
-l'historique de ses paiements;
-les données relatives au contrat et aux conditions générales ainsi que les
+c) l'historique de ses paiements;
+d) les données relatives au contrat et aux conditions générales ainsi que les
 habilitations liées à son compte (procurations, rôles par domaine d'activité, etc.);
-les autres données personnelles fournies volontairement ainsi que, pendant le temps nécessaire à la réalisation correcte de la transaction, les
+e) les autres données personnelles fournies volontairement ainsi que, pendant le temps nécessaire à la réalisation correcte de la transaction, les
 données qui doivent être traitées pour l'exécution de la transaction requise.
-
 Art. 8
 Conservation des données (art. 16ss LCyb)
 1
@@ -132,7 +130,13 @@ durant la durée de la transaction): les données personnelles sensibles recueil
 3
 Au terme de la durée de conservation susmentionnée, les données sont effacées du guichet. Des données techniques anonymisées peuvent toutefois être
 conservées à des fins statistiques.
-4
+
+3
+
+184.13
+
+Guichet de cyberadministration de l'Etat – O
+
 L'identificateur cantonal et les données nécessaires à l'individualisation de
 la personne qui y correspond sont conservées dans le Référentiel cantonal
 jusqu'au décès de la personne physique ou jusqu'à la dissolution de la personne morale concernée ainsi que pour la durée des procédures consécutives
@@ -140,12 +144,7 @@ jusqu'au décès de la personne physique ou jusqu'à la dissolution de la person
 5
 La conservation des autres données du Référentiel cantonal ainsi que celle
 des données traitées par les unités administratives, dans le système d'information qui leur est dévolu, sont régies par la législation applicable à la procédure concernée et par celle sur l'archivage.
-
-3
-
-184.13
-
-Guichet de cyberadministration de l'Etat – O
+4
 
 Art. 9
 Identification des personnes physiques (art. 14 et 19 LCyb)
@@ -176,7 +175,13 @@ au moyen d'un formulaire établi par la Chancellerie d'Etat.
 La procuration peut être générale ou limitée à certaines procédures. Dans
 tous les cas, elle définit clairement l'étendue des pouvoirs de représentation,
 et en particulier les prestations concernées.
-3
+
+4
+
+184.13
+
+Guichet de cyberadministration de l'Etat – O
+
 Le représentant ou la représentante doit être clairement identifiable et doit
 disposer d'un compte ainsi que de son propre moyen d'identification électronique.
 4
@@ -186,16 +191,10 @@ au besoin, l'ouverture d'un compte électronique au nom de la personne représen
 5
 Les éventuelles restrictions dans le choix des représentants et représentantes
 ou des mandataires prévues par la législation spéciale demeurent réservées.
-
-4
-
-184.13
-
-Guichet de cyberadministration de l'Etat – O
-
+6
 Les règles sur la représentation s'appliquent par analogie à l'octroi de droits
 de lecture sur un compte électronique.
-6
+3
 
 Art. 12
 
@@ -231,6 +230,12 @@ L'ordonnance du 12 mars 2002 fixant les attributions des Directions du
 Conseil d'Etat et de la Chancellerie d'Etat (RSF 122.0.12) est modifiée
 comme il suit:
 ...
+5
+
+184.13
+
+Guichet de cyberadministration de l'Etat – O
+
 Art. 15
 Emoluments (art. 6 al. 2 et 3 LCyb)
 1
@@ -242,7 +247,7 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er juin 2017.
 
-5
+6
 
 184.13
 
@@ -268,6 +273,7 @@ Elément touché
 09.02.2021
 09.02.2021
 09.02.2021
+31.01.2022
 
 Acte
 Préambule
@@ -285,6 +291,7 @@ Art. 10
 Art. 11
 Art. 12
 Art. 15
+Art. 3 al. 1
 
 Type de
 modification
@@ -304,6 +311,7 @@ titre modifié
 titre modifié
 titre modifié
 titre modifié
+modifié
 
 Entrée en
 vigueur
@@ -323,6 +331,7 @@ vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -333,6 +342,7 @@ vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 01.03.2021
 01.03.2021
 01.03.2021
@@ -363,6 +373,7 @@ Source (ROF depuis 2002)
 2021_017
 2021_017
 2021_017
+2022_010
 
 Tableau des modifications – Par article
 Elément touché
@@ -371,6 +382,7 @@ Préambule
 Art. 1
 Art. 2
 Art. 3
+Art. 3 al. 1
 Art. 4
 Art. 5
 Art. 6
@@ -390,6 +402,7 @@ modifié
 titre modifié
 titre modifié
 titre modifié
+modifié
 titre modifié
 titre modifié
 titre modifié
@@ -408,6 +421,7 @@ Adoption
 09.02.2021
 09.02.2021
 09.02.2021
+31.01.2022
 09.02.2021
 09.02.2021
 09.02.2021
@@ -420,13 +434,14 @@ Adoption
 09.02.2021
 09.02.2021
 
-6
+7
 
 2017_041
 2021_017
 2021_017
 2021_017
 2021_017
+2022_010
 2021_017
 2021_017
 2021_017

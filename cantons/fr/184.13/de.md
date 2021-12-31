@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200088/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 184.13
 Verordnung über den E-Government-Schalter des Staates
 (E-GovSchV)
-vom 15.05.2017 (Fassung in Kraft getreten am 01.03.2021)
+vom 15.05.2017 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), umgewandelt in das E-GovernmentGesetz vom 18. Dezember 2020 (E-GovG);
@@ -38,8 +38,7 @@ nicht verlangt wird.
 Art. 3
 Änderung der Nutzungsbedingungen (Art. 14 E-GovG)
 1
-Jede bedeutende Änderung der allgemeinen Nutzungsbedingungen muss zunächst auf Stellungnahme der Behörde für Öffentlichkeit und Datenschutz
-von der E-Governmentkommission genehmigt werden.
+Jede bedeutende Änderung der allgemeinen Nutzungsbedingungen muss zunächst auf Stellungnahme der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation von der E-Governmentkommission genehmigt werden.
 
 1
 
@@ -271,6 +270,7 @@ Beschluss
 09.02.2021
 09.02.2021
 09.02.2021
+31.01.2022
 
 Berührtes Element
 Erlass
@@ -289,6 +289,7 @@ Art. 10
 Art. 11
 Art. 12
 Art. 15
+Art. 3 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -307,6 +308,7 @@ Titel geändert
 Titel geändert
 Titel geändert
 Titel geändert
+geändert
 
 Inkrafttreten
 01.06.2017
@@ -325,6 +327,7 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 
 Quelle (ASF seit 2002)
 2017_041
@@ -343,6 +346,7 @@ Quelle (ASF seit 2002)
 2021_017
 2021_017
 2021_017
+2022_010
 
 Inkrafttreten
 01.06.2017
@@ -350,6 +354,7 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 01.03.2021
 01.03.2021
 01.03.2021
@@ -368,6 +373,7 @@ Quelle (ASF seit 2002)
 2021_017
 2021_017
 2021_017
+2022_010
 2021_017
 2021_017
 2021_017
@@ -387,6 +393,7 @@ Ingress
 Art. 1
 Art. 2
 Art. 3
+Art. 3 Abs. 1
 Art. 4
 Art. 5
 Art. 6
@@ -405,6 +412,7 @@ geändert
 Titel geändert
 Titel geändert
 Titel geändert
+geändert
 Titel geändert
 Titel geändert
 Titel geändert
@@ -423,6 +431,7 @@ Beschluss
 09.02.2021
 09.02.2021
 09.02.2021
+31.01.2022
 09.02.2021
 09.02.2021
 09.02.2021
