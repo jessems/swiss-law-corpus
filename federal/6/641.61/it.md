@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm)"
 short: "LIOm"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20200701/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20200701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposizione degli oli minerali
 
 (LIOm)
 
-del 21 giugno 1996 (Stato 1° luglio 2020)
+del 21 giugno 1996 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -52,13 +52,13 @@ Le merci qui appresso sono considerate carburanti a tenore della presente legge,
 - a. l’olio di petrolio, gli altri oli minerali, il gas di petrolio e i prodotti ottenuti dalla loro lavorazione secondo il capoverso 1;
 - b. gli idrocarburi aciclici e ciclici (voci di tariffa 2901 e 2902);
 - c. gli alcoli aciclici e i loro derivati alogenati, solfonati, nitrati o nitrosi (voce di tariffa 2905);
-- d. gli eteri, gli eteri-alcoli, gli eteri-fenoli, gli eteri-alcoli-fenoli, i perossidi di alcoli, i perossidi di eteri, i perossidi di chetoni (di costituzione chimica definita o no), e i loro derivati alogenati, solfonati, nitrati o nitrosi (voce di tariffa 2909);
+- d.[^6] gli eteri, gli eteri-alcoli, gli eteri-fenoli, gli eteri-alcoli-fenoli, i perossidi di alcoli, i perossidi di eteri, i perossidi di acetali e di emiacetali, i perossidi di chetoni (di costituzione chimica definita o no), e i loro derivati alogenati, solfonati, nitrati o nitrosi (voce di tariffa 2909);
 - e. i prodotti della voce di tariffa 3811, eccettuate le preparazioni antidetonanti e gli additivi per oli lubrificanti;
 - f. i prodotti della voce di tariffa 3814;
 - g. gli alchilbenzeni in miscele e gli alchilnaftaleni in miscele, diversi da quelli delle voci 2707 o 2902 (voce di tariffa 3817);
 - h. i prodotti della voce di tariffa 3824;
-- i.[^6] i biodiesel e le miscele della voce di tariffa 3826;
-- j.[^7] le altre merci che, miscelate o no, sono utilizzate o destinate a essere utilizzate come carburante.
+- i.[^7] i biodiesel e le miscele della voce di tariffa 3826;
+- j.[^8] le altre merci che, miscelate o no, sono utilizzate o destinate a essere utilizzate come carburante.
 
 <sup>3</sup>
 
@@ -67,9 +67,9 @@ Nel senso della presente legge si considera:
 - a. «imposta», l’imposta sugli oli minerali e il supplemento fiscale sugli oli minerali;
 - b. «importatore», chiunque trasporta una merce attraverso il confine, nonché la persona per conto della quale la merce viene importata;
 - c. «depositario autorizzato», chiunque è in possesso di un’autorizzazione dell’autorità fiscale che lo abilita a trasformare, estrarre, fabbricare o detenere, in un deposito autorizzato, merci non tassate;
-- d.[^8] «biocarburante», il carburante prodotto a partire da biomassa o da altri agenti energetici rinnovabili.
+- d.[^9] «biocarburante», il carburante prodotto a partire da biomassa o da altri agenti energetici rinnovabili.
 
-###### Art. 2a[^9] Designazione dei biocarburanti
+###### Art. 2a[^10] Designazione dei biocarburanti
 
 Il Consiglio federale designa i biocarburanti di cui all’articolo 2 capoverso 3 lettera d.
 
@@ -104,7 +104,7 @@ Il credito fiscale sorge inoltre:
 
 ###### Art. 5 Autorità fiscale
 
-<sup>1</sup> L’autorità fiscale è l’Amministrazione federale delle dogane. Essa esegue tutti i provvedimenti previsti dalla presente legge e impartisce tutte le istruzioni necessarie a tal riguardo la cui emanazione non è espressamente riservata a un’altra autorità.
+<sup>1</sup> L’autorità fiscale è l’Ufficio federale della dogana e della sicurezza dei confini (UDSC). Esso esegue tutti i provvedimenti previsti dalla presente legge e impartisce tutte le istruzioni necessarie a tal riguardo la cui emanazione non è espressamente riservata a un’altra autorità.[^11]
 
 <sup>2</sup> L’autorità fiscale conteggia le spese di riscossione sulle entrate dell’imposta sui carburanti.
 
@@ -179,13 +179,13 @@ Rispondono solidalmente con la persona soggetta all’imposta o con il successor
 
 <sup>2</sup> Il supplemento fiscale sugli oli minerali è fissato a 300 franchi per 1000 litri a 15°C.
 
-###### Art. 12a[^10] Agevolazione fiscale per il gas naturale e il gas liquido
+###### Art. 12a[^12] Agevolazione fiscale per il gas naturale e il gas liquido
 
 <sup>1</sup> L’imposta sul gas naturale e sul gas liquido utilizzati come carburante è inferiore di 40 centesimi per equivalente di litro di benzina rispetto all’imposta secondo la tariffa dell’imposta sugli oli minerali.
 
 <sup>2</sup> L’imposta sugli oli minerali e il supplemento fiscale sugli oli minerali sono riscossi conformemente alla tariffa dell’allegato 1*a* della presente legge.
 
-###### Art. 12b[^11] Agevolazione fiscale per biocarburanti
+###### Art. 12b[^13] Agevolazione fiscale per biocarburanti
 
 <sup>1</sup>
 
@@ -203,7 +203,7 @@ Su richiesta, per i biocarburanti è accordata un’agevolazione fiscale se sono
 
 <sup>4</sup> Il Consiglio federale determina l’entità dell’agevolazione fiscale; a questo riguardo tiene conto della competitività dei biocarburanti rispetto ai carburanti di origine fossile.
 
-###### Art. 12c[^12] Prova e tracciabilità dei biocarburanti
+###### Art. 12c[^14] Prova e tracciabilità dei biocarburanti
 
 <sup>1</sup> Chiunque intenda ottenere un’agevolazione fiscale per biocarburanti deve provare che essi soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3.
 
@@ -218,7 +218,7 @@ La prova consiste in:
 
 <sup>4</sup> Il Consiglio federale designa le indicazioni e i documenti necessari. Può alleviare l’onere della prova, purché sia garantito che le esigenze di cui all’articolo 12*b* capoversi 1 e 3 sono soddisfatte.
 
-###### Art. 12d[^13] Domanda di agevolazione fiscale per i biocarburanti
+###### Art. 12d[^15] Domanda di agevolazione fiscale per i biocarburanti
 
 <sup>1</sup> La domanda di agevolazione fiscale per i biocarburanti deve essere presentata per scritto all’autorità fiscale prima di consegnare la prima dichiarazione fiscale.
 
@@ -226,7 +226,7 @@ La prova consiste in:
 
 <sup>3</sup> Il Consiglio federale disciplina la procedura.
 
-###### Art. 12e[^14] Neutralità dei proventi
+###### Art. 12e[^16] Neutralità dei proventi
 
 <sup>1</sup> Le perdite fiscali risultanti dall’agevolazione fiscale di cui agli articoli 12*a* e 12*b* devono essere compensate, al più tardi il 31 dicembre 2028, mediante una maggiore imposizione della benzina e dell’olio Diesel.
 
@@ -261,7 +261,7 @@ Chiunque fornisce merci assoggettate all’aliquota inferiore deve:
 
 Per le decisioni e altre prestazioni possono essere riscosse tasse. Le aliquote sono fissate dal Consiglio federale.
 
-# Sezione 4: Esenzioni dall’imposta e restituzioni dell’imposta[^15]
+# Sezione 4: Esenzioni dall’imposta e restituzioni dell’imposta[^17]
 
 ###### Art. 17 Esenzioni
 
@@ -275,10 +275,10 @@ Sono esenti dall’imposta:
 - d. l’energia industriale utilizzata dalle raffinerie di olio di petrolio;
 - e. le perdite di fabbricazione comprovate, avvenute nelle raffinerie di olio di petrolio, e i gas bruciati dalla fiaccola di segnalazione nelle raffinerie;
 - f. le perdite per evaporazione comprovate, avvenute nei punti franchi, sempre che non superino l’ampiezza usuale;
-- g.[^16] le merci destinate esclusivamente all’uso ufficiale dei beneficiari istituzionali di esenzioni fiscali di cui all’articolo 2 capoverso 1 della legge del 22 giugno 2007[^17] sullo Stato ospite;
-- h.[^18] le merci destinate esclusivamente all’uso personale delle persone beneficiarie di esenzioni fiscali di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007 sullo Stato ospite.
+- g.[^18] le merci destinate esclusivamente all’uso ufficiale dei beneficiari istituzionali di esenzioni fiscali di cui all’articolo 2 capoverso 1 della legge del 22 giugno 2007[^19] sullo Stato ospite;
+- h.[^20] le merci destinate esclusivamente all’uso personale delle persone beneficiarie di esenzioni fiscali di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007 sullo Stato ospite.
 
-<sup>1bis</sup> Il Consiglio federale disciplina le condizioni per l’esenzione dall’imposta per le merci di cui al capoverso 1 lettere g e h; l’autorità fiscale disciplina la procedura.[^19]
+<sup>1bis</sup> Il Consiglio federale disciplina le condizioni per l’esenzione dall’imposta per le merci di cui al capoverso 1 lettere g e h; l’autorità fiscale disciplina la procedura.[^21]
 
 <sup>2</sup>
 
@@ -289,7 +289,7 @@ Il Consiglio federale può accordare l’esenzione totale o parziale dall’impo
 - c. importati come carburante nel serbatoio di un veicolo o nel bidone di scorta;
 - d. ottenuti in impianti pilota e di dimostrazione, da materie prime rinnovabili.
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> ...[^22]
 
 ###### Art. 18 Restituzione dell’imposta
 
@@ -300,15 +300,15 @@ Il Consiglio federale può accordare l’esenzione totale o parziale dall’impo
 - a. sugli idrocarburi gassosi provenienti dal travaso di carburante, convogliati in un deposito autorizzato al fine di recuperarli allo stato liquido;
 - b. sulle merci tassate, nuovamente immesse in un deposito autorizzato e per le quali, entro 30 giorni dalla data d’esigibilità dell’imposta, il depositario presenta una domanda di restituzione.
 
-<sup>1bis</sup> L’imposta riscossa sui carburanti utilizzati da imprese di trasporto concessionarie della Confederazione è restituita integralmente o in parte.[^21]
+<sup>1bis</sup> L’imposta riscossa sui carburanti utilizzati da imprese di trasporto concessionarie della Confederazione è restituita integralmente o in parte.[^23]
 
-<sup>1ter</sup> La parte d’imposta riscossa sul carburante utilizzato dai veicoli adibiti alla preparazione di piste e destinata a compiti e spese connessi alla circolazione stradale è restituita.[^22]
+<sup>1ter</sup> La parte d’imposta riscossa sul carburante utilizzato dai veicoli adibiti alla preparazione di piste e destinata a compiti e spese connessi alla circolazione stradale è restituita.[^24]
 
-<sup>2</sup> Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizzato per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale o la pesca professionale.[^23]
+<sup>2</sup> Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizzato per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale o la pesca professionale.[^25]
 
 <sup>3</sup> Il Dipartimento federale delle finanze può autorizzare la restituzione dell’imposta se è comprovata una necessità economica e se la merce è stata utilizzata per uno scopo d’interesse generale.
 
-<sup>3bis</sup> Per i biocarburanti che non soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3 non possono essere chieste restituzioni dell’imposta secondo il capoverso 3.[^24]
+<sup>3bis</sup> Per i biocarburanti che non soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3 non possono essere chieste restituzioni dell’imposta secondo il capoverso 3.[^26]
 
 <sup>4</sup> Il Consiglio federale disciplina la procedura di restituzione. Gli importi di poco conto non sono restituiti.
 
@@ -328,7 +328,7 @@ Il Consiglio federale può accordare l’esenzione totale o parziale dall’impo
 
 <sup>2</sup> Il Consiglio federale fissa i termini di presentazione della dichiarazione fiscale periodica.
 
-###### Art. 20a[^25] Miscele di carburanti
+###### Art. 20a[^27] Miscele di carburanti
 
 <sup>1</sup>
 
@@ -369,7 +369,7 @@ La Direzione generale delle dogane può esigere una garanzia:
 - a. se la persona soggetta all’imposta è in ritardo con il pagamento o
 - b. se il diritto all’imposta appare compromesso per altri motivi.
 
-<sup>2</sup> La decisione concernente la prestazione di garanzie è immediatamente esecutoria. Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 1889[^26] sull’esecuzione e sul fallimento; l’opposizione al decreto di sequestro è esclusa.
+<sup>2</sup> La decisione concernente la prestazione di garanzie è immediatamente esecutoria. Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 1889[^28] sull’esecuzione e sul fallimento; l’opposizione al decreto di sequestro è esclusa.
 
 ###### Art. 24 Riscossione posticipata e restituzione dell’imposta
 
@@ -475,7 +475,7 @@ La validità della garanzia si estingue:
 
 <sup>1</sup> Contro le decisioni di prima istanza della Direzione generale delle dogane può essere fatta opposizione entro 30 giorni. Ne sono escluse le decisioni concernenti la prestazione di garanzie.
 
-<sup>2</sup> Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della L del 20 dic. 1968[^27] sulla procedura amministrativa) si applicano per analogia alla procedura d’opposizione.
+<sup>2</sup> Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della L del 20 dic. 1968[^29] sulla procedura amministrativa) si applicano per analogia alla procedura d’opposizione.
 
 ###### Art. 35 Ricorso alle direzioni di circondario e alla Direzione generale delle dogane
 
@@ -484,23 +484,23 @@ La validità della garanzia si estingue:
 Le decisioni degli uffici doganali possono essere impugnate:
 
 - a. in caso di imposizione definitiva all’importazione e all’esportazione, entro 60 giorni con ricorso alla direzione di circondario;
-- b. negli altri casi, entro 30 giorni con ricorso alla Direzione generale delle dogane.[^28]
+- b. negli altri casi, entro 30 giorni con ricorso alla Direzione generale delle dogane.[^30]
 
-<sup>2</sup> Le decisioni di prima istanza delle direzioni di circondario possono essere impugnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.[^29]
+<sup>2</sup> Le decisioni di prima istanza delle direzioni di circondario possono essere impugnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.[^31]
 
-###### Art. 36[^30]
+###### Art. 36[^32]
 
 ###### Art. 37 Ricorso contro le decisioni concernenti la prestazione di garanzie
 
-<sup>1</sup> ...[^31]
+<sup>1</sup> ...[^33]
 
 <sup>2</sup> Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto sospensivo.
 
-# Sezione 9: Disposizioni penali[^32]
+# Sezione 9: Disposizioni penali[^34]
 
 ###### Art. 38 Messa in pericolo o sottrazione dell’imposta
 
-<sup>1</sup> Chiunque, intenzionalmente o per negligenza, sottrae o compromette l’imposta o procura o cerca di procurare un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14 a 16 della legge federale del 22 marzo 1974[^33] sul diritto penale amministrativo.
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza, sottrae o compromette l’imposta o procura o cerca di procurare un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14 a 16 della legge federale del 22 marzo 1974[^35] sul diritto penale amministrativo.
 
 <sup>2</sup>
 
@@ -511,7 +511,7 @@ In caso di circostanze aggravanti, il massimo della multa comminata è aumentato
 
 <sup>3</sup> Se non può essere accertato esattamente, l’importo dell’imposta sottratto o compromesso è stimato dall’autorità fiscale.
 
-<sup>4</sup> Se un atto costituisce in pari tempo una messa in pericolo o sottrazione dell’imposta e un’infrazione ad altri disposti federali concernenti tributi, che l’Amministrazione federale delle dogane è tenuta a perseguire, si applica la pena corrispondente all’infrazione più grave; tale pena può essere adeguatamente aumentata.
+<sup>4</sup> Se un atto costituisce in pari tempo una messa in pericolo o sottrazione dell’imposta e un’infrazione ad altri disposti federali concernenti tributi, che l’UDSC è tenuto a perseguire, si applica la pena corrispondente all’infrazione più grave; tale pena può essere adeguatamente aumentata.[^36]
 
 ###### Art. 39 Ricettazione fiscale
 
@@ -521,17 +521,17 @@ Chiunque acquista, accetta in dono, in pegno o altrimenti in custodia, occulta, 
 
 Chiunque, intenzionalmente o per negligenza, omette le registrazioni prescritte nell’articolo 31 o le effettua solo in modo lacunoso oppure omette totalmente o parzialmente di fare periodicamente rapporto all’autorità fiscale, è punito con la multa sino a 10 000 franchi.
 
-###### Art. 41[^34] Inosservanza di prescrizioni d’ordine
+###### Art. 41[^37] Inosservanza di prescrizioni d’ordine
 
 Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della presente legge o di un disposto esecutivo, un’istruzione emanata in virtù di tali prescrizioni o una singola decisione notificatagli sotto comminatoria della pena prevista nel presente articolo, è punito con la multa sino a 5000 franchi.
 
 ###### Art. 42 Relazione con la legge federale sul diritto penale amministrativo
 
-<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^35] sul diritto penale amministrativo.
+<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^38] sul diritto penale amministrativo.
 
-<sup>2</sup> L’autorità competente per perseguire e giudicare è l’Amministrazione federale delle dogane.
+<sup>2</sup> L’autorità competente per perseguire e giudicare è l’UDSC.[^39]
 
-###### Art. 43[^36]
+###### Art. 43[^40]
 
 # Sezione 10: Disposizioni transitorie
 
@@ -569,7 +569,7 @@ Le domande di restituzione per le merci assoggettate all’aliquota di favore e 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1997[^37]
+Data dell’entrata in vigore: 1° gennaio 1997[^41]
 
 Allegato 1
 
@@ -736,7 +736,7 @@ Allegato 1
 | 2210 | – – – destinati a essere utilizzati come carburante | 439.80 |
 |  | – – altri: |  |
 | 2910 | – – – destinati a essere utilizzati come carburante | 439.80 |
-| 2909. | Eteri, eteri-alcoli, eteri-fenoli, eteri alcoli-fenoli, perossidi di alcoli, perossidi di eteri, perossidi di chetoni (di costituzione chimica definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi: |  |
+| 2909. | Eteri, eteri-alcoli, eteri-fenoli, eteri alcoli-fenoli, perossidi di alcoli, perossidi di eteri, perossidi di acetali e di emiacetali, perossidi di chetoni (di costituzione chimica definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi: |  |
 |  | – eteri aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi: |  |
 |  | – – altri: |  |
 | 1910 | – – – destinati a essere utilizzati come carburante | 420.60 |
@@ -753,7 +753,7 @@ Allegato 1
 | 4910 | – – – destinati a essere utilizzati come carburante | 420.60 |
 |  | – eteri-fenoli, eteri-alcoli-fenoli e loro derivati alogenati, solfonati, nitrati o nitrosi: |  |
 | 5010 | – – destinati a essere utilizzati come carburante | 420.60 |
-|  | – perossidi di alcoli, perossidi di eteri, perossidi di chetoni, e loro derivati alogenati, solfonati, nitrati o nitrosi: |  |
+|  | – perossidi di alcoli, perossidi di eteri, perossidi di acetali e di emiacetali, perossidi di chetoni, e loro derivati alogenati, solfonati, nitrati o nitrosi: |  |
 | 6010 | – – destinati a essere utilizzati come carburante | 420.60 |
 |  |  | per 1000 kg |
 | 3403. | Preparazioni lubrificanti (compresi gli oli da taglio, le preparazione per eliminare il grippaggio dei dadi, le preparazioni antiruggine o anticorrosione e le preparazioni per la sformatura, a base di lubrificanti) e preparazioni dei tipi utilizzati per l’ensimaggio delle materie tessili, per oliare o ingrassare il cuoio, le pelli o altre materie, escluse quelle contenenti come costituenti di base 70 % o più, in peso, di oli di petrolio o di minerali bituminosi: |  |
@@ -784,7 +784,7 @@ Allegato 1a
 
 # Tariffa d’imposta per il gas naturale e il gas liquido utilizzati come carburante
 
-| Voce di tariffa<sup>[^38]</sup> | Designazione della merce | Imposizione fiscale<sup>[^39]</sup> (art. 12) | Agevolazione fiscale (art. 12*a*) | Imposizione fiscale (art. 12*a*) | Imposta sugli oli minerali | Supplemento fiscale sugli oli minerali |
+| Voce di tariffa<sup>[^42]</sup> | Designazione della merce | Imposizione fiscale<sup>[^43]</sup> (art. 12) | Agevolazione fiscale (art. 12*a*) | Imposizione fiscale (art. 12*a*) | Imposta sugli oli minerali | Supplemento fiscale sugli oli minerali |
 |---|---|---|---|---|---|---|
 |  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
 |  |  | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg |
@@ -818,45 +818,49 @@ Allegato 2
 
 # Diritto vigente: modifica
 
-...[^40]
+...[^44]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^3]: FF 1995 III 137
 [^4]: RS 632.10 all.
 [^5]: Nuovo testo giusta l’all. n. 1 dell’O del 3 lug. 2020 01, in vigore dal 1° gen. 2001 (RU 2001 2091).
-[^6]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-[^7]: Introdotta dall’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-[^8]: Introdotta dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^9]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^10]: Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^11]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^12]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^13]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^14]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2028 (RU 2020 1269; FF 2019 4719 4827).
-[^15]: Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^16]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-[^17]: RS 192.12
+[^6]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
+[^7]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+[^8]: Introdotta dall’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+[^9]: Introdotta dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^10]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^11]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^12]: Introdotto dal n. I della L del 23 mar. 2007, in vigore dal 1° lug. (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^13]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^14]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^15]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^16]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2028 (RU 2020 1269; FF 2019 4719 4827).
+[^17]: Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
 [^18]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-[^19]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
-[^20]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
+[^19]: RS 192.12
+[^20]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^21]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
-[^22]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
-[^23]: Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2020 07 (RU 2007 2693; FF 2006 2283 2305).
-[^24]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^25]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
-[^26]: RS 281.1
-[^27]: RS 172.021
-[^28]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2008 579; FF 2006 3889).
-[^29]: Nuovo testo giusta l’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^30]: Abrogato dall’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^31]: Abrogato dall’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^32]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^33]: RS 313.0
-[^34]: Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2020 08 (RU 2008 579; FF 2006 3889).
+[^22]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
+[^23]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
+[^24]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
+[^25]: Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2020 07 (RU 2007 2693; FF 2006 2283 2305).
+[^26]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^27]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023 (RU 2020 1269; FF 2019 4719 4827).
+[^28]: RS 281.1
+[^29]: RS 172.021
+[^30]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2008 579; FF 2006 3889).
+[^31]: Nuovo testo giusta l’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^32]: Abrogato dall’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^33]: Abrogato dall’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^34]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 [^35]: RS 313.0
-[^36]: Abrogato dall’all. n. 9 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^37]: DCF del 20 nov. 1996.
-[^38]: RS 632.10 Allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
-[^39]: Imposta sugli oli minerali e supplemento fiscale sugli oli minerali.
-[^40]: Le mod. possono essere consultate alla RU 1996 3371.
+[^36]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^37]: Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2020 08 (RU 2008 579; FF 2006 3889).
+[^38]: RS 313.0
+[^39]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^40]: Abrogato dall’all. n. 9 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^41]: DCF del 20 nov. 1996.
+[^42]: RS 632.10 Allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
+[^43]: Imposta sugli oli minerali e supplemento fiscale sugli oli minerali.
+[^44]: Le mod. possono essere consultate alla RU 1996 3371.

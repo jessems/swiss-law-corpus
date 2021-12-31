@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20200701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’imposition des huiles minérales
 
 (Limpmin)
 
-du 21 juin 1996 (Etat le 1<sup>er</sup> juillet 2020)
+du 21 juin 1996 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -52,13 +52,13 @@ Par carburants, on entend, pour autant qu’elles soient utilisées comme carbur
 - a. l’huile de pétrole, les autres huiles minérales, le gaz de pétrole et les produits résultant de leur transformation, conformément à l’al. 1;
 - b. les hydrocarbures, acycliques et cycliques (numéros 2901 et 2902 du tarif des douanes);
 - c. les alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés (numéro 2905 du tarif des douanes);
-- d. les éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcool, peroxydes d’éthers, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés (numéro 2909 du tarif des douanes);
+- d.[^6] les éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcool, peroxydes d’éthers, peroxydes d’acétals et d’hémi-acétals, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés (numéro 2909 du tarif des douanes);
 - e. les produits du numéro 3811 du tarif des douanes, à l’exclusion des préparations antidétonantes et des additifs pour huiles lubrifiantes;
 - f. les produits du numéro 3814 du tarif des douanes;
 - g. les alkylbenzènes en mélanges et les alkylnaphtalènes en mélanges, autres que ceux des numéros 2707 ou 2902 du tarif des douanes (numéro 3817 du tarif des douanes);
 - h. les produits du numéro 3824 du tarif des douanes;
-- i.[^6] biodiesel et mélanges du numéro du tarif 3826;
-- j.[^7] les autres marchandises qui, mélangées ou non, servent ou sont destinées à servir de carburant.
+- i.[^7] biodiesel et mélanges du numéro du tarif 3826;
+- j.[^8] les autres marchandises qui, mélangées ou non, servent ou sont destinées à servir de carburant.
 
 <sup>3</sup>
 
@@ -67,9 +67,9 @@ On entend par:
 - a. impôt: l’impôt sur les huiles minérales et la surtaxe sur les huiles minérales;
 - b. importateur: toute personne qui transporte une marchandise à travers la frontière ainsi que toute personne pour le compte de laquelle la marchandise est importée;
 - c. entrepositaire agréé: tout détenteur d’une autorisation de l’autorité fiscale l’habilitant à transformer, à extraire, à produire ou à entreposer, en suspension d’impôt, dans un entrepôt agréé, des marchandises non imposées;
-- d.[^8] biocarburant: carburant produit à partir de biomasse ou d’autres agents énergétiques renouvelables.
+- d.[^9] biocarburant: carburant produit à partir de biomasse ou d’autres agents énergétiques renouvelables.
 
-###### Art. 2a[^9] Définition des biocarburants
+###### Art. 2a[^10] Définition des biocarburants
 
 Le Conseil fédéral définit les biocarburants au sens de l’art. 2, al. 3, let. d.
 
@@ -104,7 +104,7 @@ La créance fiscale naît en outre:
 
 ###### Art. 5 Autorité fiscale
 
-<sup>1</sup> L’autorité fiscale est l’Administration fédérale des douanes. Elle exécute toutes les mesures prévues par la présente loi et édicte toutes les instructions requises à cet effet, à moins qu’une autre autorité n’en ait expressément la charge.
+<sup>1</sup> L’autorité fiscale est l’Office fédéral de la douane et de la sécurité des frontières (OFDF). Celui-ci exécute toutes les mesures prévues par la présente loi et édicte toutes les instructions requises à cet effet, à moins qu’une autre autorité n’en ait expressément la charge.[^11]
 
 <sup>2</sup> L’autorité fiscale impute les coûts de perception sur les recettes de l’impôt sur les carburants.
 
@@ -179,13 +179,13 @@ Répondent solidairement avec la personne assujettie à l’impôt ou avec le su
 
 <sup>2</sup> La surtaxe sur les huiles minérales s’élève à 300 francs par 1000 l à 15° C.
 
-###### Art. 12a[^10] Allégement fiscal pour le gaz naturel et le gaz liquide
+###### Art. 12a[^12] Allégement fiscal pour le gaz naturel et le gaz liquide
 
 <sup>1</sup> Pour le gaz naturel et le gaz liquide destinés à être utilisés comme carburant, l’impôt est inférieur de 40 centimes par litre d’équivalent essence à l’impôt prévu dans le tarif de l’impôt sur les huiles minérales.
 
 <sup>2</sup> L’impôt sur les huiles minérales et la surtaxe sur les huiles minérales sont perçus d’après le tarif figurant à l’annexe 1*a* de la présente loi.
 
-###### Art. 12b[^11] Allégement fiscal pour les biocarburants
+###### Art. 12b[^13] Allégement fiscal pour les biocarburants
 
 <sup>1</sup>
 
@@ -203,7 +203,7 @@ Un allégement fiscal est accordé sur demande pour les biocarburants lorsque le
 
 <sup>4</sup> Le Conseil fédéral fixe l’ampleur de l’allégement fiscal en tenant compte de la compétitivité des biocarburants par rapport aux carburants d’origine fossile.
 
-###### Art. 12c[^12] Preuve et traçabilité des biocarburants
+###### Art. 12c[^14] Preuve et traçabilité des biocarburants
 
 <sup>1</sup> Quiconque veut obtenir un allégement fiscal pour des biocarburants doit prouver que ceux-ci répondent aux conditions fixées à l’art. 12*b*, al. 1 et 3.
 
@@ -218,7 +218,7 @@ La preuve contient les éléments suivants:
 
 <sup>4</sup> Le Conseil fédéral définit les indications et les documents requis. Il peut prévoir d’alléger le fardeau de la preuve, pour autant qu’il soit garanti que les conditions fixées à l’art. 12*b*, al. 1 et 3, sont remplies.
 
-###### Art. 12d[^13] Demande d’allégement fiscal pour les biocarburants
+###### Art. 12d[^15] Demande d’allégement fiscal pour les biocarburants
 
 <sup>1</sup> La demande d’allégement fiscal pour les biocarburants doit être remise par écrit à l’autorité fiscale avant le dépôt de la première déclaration fiscale.
 
@@ -226,7 +226,7 @@ La preuve contient les éléments suivants:
 
 ## <sup>3</sup> Le Conseil fédéral règle la procédure.
 
-###### Art. 12e[^14] Neutralité des recettes
+###### Art. 12e[^16] Neutralité des recettes
 
 <sup>1</sup> Les pertes fiscales résultant des allégements fiscaux visés aux art. 12*a* et 12*b* sont compensées, au plus tard le 31 décembre 2028, par une imposition plus élevée de l’essence et de l’huile diesel.
 
@@ -261,7 +261,7 @@ Quiconque livre des marchandises qui ont été imposées au taux inférieur doit
 
 Des émoluments peuvent être perçus pour les décisions et autres prestations. Le Conseil fédéral en fixe les taux.
 
-# Section 4 Exonérations et remboursement de l’impôt[^15]
+# Section 4 Exonérations et remboursement de l’impôt[^17]
 
 ###### Art. 17 Exonérations
 
@@ -275,10 +275,10 @@ Sont exonérées de l’impôt:
 - d. l’énergie de production consommée par les raffineries de pétrole;
 - e. les pertes de fabrication dûment prouvées et survenues dans les raffineries de pétrole, ainsi que les gaz brûlés dans la torche;
 - f. les pertes par évaporation dûment établies et survenues dans des dépôts francs, pour autant qu’elles n’excèdent pas l’ampleur usuelle;
-- g.[^16] les marchandises livrées aux bénéficiaires institutionnels d’exemptions fiscales visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^17], destinées exclusivement à leur usage officiel;
-- h.[^18] les marchandises livrées aux personnes bénéficiaires d’exemptions fiscales visées à l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte, destinées exclusivement à leur usage personnel.
+- g.[^18] les marchandises livrées aux bénéficiaires institutionnels d’exemptions fiscales visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^19], destinées exclusivement à leur usage officiel;
+- h.[^20] les marchandises livrées aux personnes bénéficiaires d’exemptions fiscales visées à l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte, destinées exclusivement à leur usage personnel.
 
-<sup>1bis</sup> Le Conseil fédéral règle les conditions de l’exonération des marchandises visées à l’al. 1, let. g et h; l’autorité fiscale règle la procédure.[^19]
+<sup>1bis</sup> Le Conseil fédéral règle les conditions de l’exonération des marchandises visées à l’al. 1, let. g et h; l’autorité fiscale règle la procédure.[^21]
 
 <sup>2</sup>
 
@@ -289,7 +289,7 @@ Le Conseil fédéral peut accorder l’exonération, partielle ou totale, de l�
 - c. qui sont importés dans le réservoir d’un véhicule ou dans un jerrycan de réserve;
 - d. qui sont obtenus dans des installations pilotes ou de démonstration à partir de matières premières renouvelables.
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> ...[^22]
 
 ###### Art. 18 Remboursement de l’impôt
 
@@ -300,15 +300,15 @@ Est remboursé l’impôt prélevé:
 - a. sur les vapeurs d’hydrocarbures qui proviennent du transbordement de carburants et qui sont réacheminées vers un entrepôt agréé en vue de leur récupération sous forme liquide;
 - b. sur les marchandises qui sont réacheminées vers un entrepôt agréé si, dans un délai de 30 jours à compter de la date d’exigibilité de l’impôt, l’entrepositaire présente une demande de remboursement.
 
-<sup>1bis</sup> L’impôt prélevé sur les carburants qui sont utilisés par les entreprises de transport concessionnaires de la Confédération est remboursé totalement ou en partie.[^21]
+<sup>1bis</sup> L’impôt prélevé sur les carburants qui sont utilisés par les entreprises de transport concessionnaires de la Confédération est remboursé totalement ou en partie.[^23]
 
-<sup>1ter</sup> La part de l’impôt prélevé sur les carburants utilisé pour les dameuses de pistes qui est destinée à des tâches et dépenses liées à la circulation routière est remboursée.[^22]
+<sup>1ter</sup> La part de l’impôt prélevé sur les carburants utilisé pour les dameuses de pistes qui est destinée à des tâches et dépenses liées à la circulation routière est remboursée.[^24]
 
-<sup>2</sup> La surtaxe sur les huiles minérales est remboursée lorsque le carburant a été utilisé dans l’agriculture, la sylviculture, l’extraction de pierre de taille naturelle ou la pêche professionnelle.[^23]
+<sup>2</sup> La surtaxe sur les huiles minérales est remboursée lorsque le carburant a été utilisé dans l’agriculture, la sylviculture, l’extraction de pierre de taille naturelle ou la pêche professionnelle.[^25]
 
 <sup>3</sup> Le Département fédéral des finances peut autoriser le remboursement de l’impôt lorsque la preuve de la nécessité économique est fournie et que la marchandise a été affectée à un usage d’intérêt général.
 
-<sup>3bis</sup> S’agissant des biocarburants ne remplissant pas les conditions fixées à l’art. 12*b*, al. 1 et 3, aucun remboursement de l’impôt en vertu de l’al. 3 ne peut être réclamé.[^24]
+<sup>3bis</sup> S’agissant des biocarburants ne remplissant pas les conditions fixées à l’art. 12*b*, al. 1 et 3, aucun remboursement de l’impôt en vertu de l’al. 3 ne peut être réclamé.[^26]
 
 <sup>4</sup> Le Conseil fédéral arrête la procédure de remboursement. Les montants insignifiants ne sont pas remboursés.
 
@@ -328,7 +328,7 @@ Est remboursé l’impôt prélevé:
 
 <sup>2</sup> Le Conseil fédéral fixe les délais de remise de la déclaration fiscale périodique.
 
-###### Art. 20a[^25] Mélanges de carburants
+###### Art. 20a[^27] Mélanges de carburants
 
 <sup>1</sup>
 
@@ -369,7 +369,7 @@ La Direction générale des douanes peut exiger des sûretés:
 - a. si la personne assujettie à l’impôt est en retard dans le paiement de l’impôt, ou
 - b. si le recouvrement de l’impôt paraît compromis pour d’autres motifs.
 
-<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^26]; l’opposition à l’ordonnance de séquestre est exclue.
+<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^28]; l’opposition à l’ordonnance de séquestre est exclue.
 
 ###### Art. 24 Perception subséquente et demande de restitution de l’impôt
 
@@ -475,7 +475,7 @@ Les sûretés cessent de déployer leurs effets:
 
 <sup>1</sup> Les décisions rendues en première instance par la Direction générale des douanes peuvent faire l’objet d’une réclamation dans un délai de 30 jours. Font exception les décisions de réquisition de sûretés.
 
-<sup>2</sup> Les dispositions de la procédure de recours (art. 51 ss de la LF du 20 déc. 1968 sur la procédure administrative[^27]) sont applicables par analogie à la procédure de réclamation.
+<sup>2</sup> Les dispositions de la procédure de recours (art. 51 ss de la LF du 20 déc. 1968 sur la procédure administrative[^29]) sont applicables par analogie à la procédure de réclamation.
 
 ###### Art. 35 Recours auprès des directions d’arrondissement et de la Direction générale des douanes
 
@@ -484,25 +484,25 @@ Les sûretés cessent de déployer leurs effets:
 Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un recours:
 
 - a. dans un délai de 60 jours, auprès de la direction d’arrondissement, lorsqu’elles ont trait à la taxation définitive à l’importation ou à l’exportation;
-- b. dans un délai de 30 jours, auprès de la Direction générale des douanes, dans les autres cas.[^28]
+- b. dans un délai de 30 jours, auprès de la Direction générale des douanes, dans les autres cas.[^30]
 
-<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^29]
+<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^31]
 
-###### Art. 36[^30]
+###### Art. 36[^32]
 
 ###### Art. 37 Recours contre des décisions de réquisition de sûretés
 
-<sup>1</sup> ...[^31]
+<sup>1</sup> ...[^33]
 
 <sup>2</sup> Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspensif.
 
-# Section 9 Dispositions pénales[^32]
+# Section 9 Dispositions pénales[^34]
 
 ###### Art. 38 Mise en péril ou soustraction de l’impôt
 
 <sup>1</sup> Quiconque aura intentionnellement ou par négligence soustrait l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers, ou aura tenté de le faire, un avantage fiscal illicite, sera puni d’une amende pouvant aller jusqu’au quintuple de
 
-l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^33] est réservée.
+l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^35] est réservée.
 
 <sup>2</sup>
 
@@ -513,7 +513,7 @@ En cas de circonstances aggravantes, le maximum de l’amende est augmenté de m
 
 <sup>3</sup> Si le montant de l’impôt soustrait ou mis en péril ne peut être déterminé exactement, il sera évalué par l’autorité fiscale.
 
-<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’administration des douanes est chargée de poursuivre, la peine applicable sera celle de l’infraction la plus grave; cette peine pourra être augmentée de manière appropriée.
+<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’OFDF est chargé de poursuivre, la peine applicable sera celle de l’infraction la plus grave; cette peine peut être augmentée de manière appropriée.[^36]
 
 ###### Art. 39 Recel de l’impôt
 
@@ -523,17 +523,17 @@ Quiconque acquiert, reçoit en don, prend en gage ou sous sa garde d’une quelc
 
 Quiconque aura omis, intentionnellement ou par négligence, de tenir la comptabilité prescrite à l’art. 31 ou ne l’aura tenue qu’imparfaitement, ou aura omis totalement ou partiellement de faire périodiquement rapport à l’autorité fiscale, sera puni de l’amende jusqu’à 10 000 francs.
 
-###### Art. 41[^34] Inobservation de prescriptions d’ordre
+###### Art. 41[^37] Inobservation de prescriptions d’ordre
 
 Quiconque enfreint, intentionnellement ou par négligence grave, une disposition de la présente loi, une disposition d’exécution, une instruction édictée en vertu de telles dispositions ou une décision individuelle faisant référence à la sanction prévue par le présent article, et puni d’une amende de 5000 francs au plus.
 
-###### Art. 42 Relation avec la loi fédérale sur le droit pénal administratif[^35]
+###### Art. 42 Relation avec la loi fédérale sur le droit pénal administratif[^38]
 
 <sup>1</sup> Les infractions sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
 
-<sup>2</sup> L’autorité compétente pour poursuivre et juger est l’Administration fédérale des douanes.
+<sup>2</sup> L’autorité compétente pour poursuivre et juger est l’OFDF.[^39]
 
-###### Art. 43[^36]
+###### Art. 43[^40]
 
 # Section 10 Dispositions transitoires
 
@@ -571,7 +571,7 @@ Les demandes de remboursement pour des marchandises pouvant être admises à un 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^37]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^41]
 
 Annexe 1
 
@@ -778,7 +778,7 @@ Annexe 1a
 
 # Tarif de l’impôt sur le gaz naturel et le gaz liquide destinés <br>à être utilisés comme carburant
 
-| N° de <br>tarif<sup>[^38]</sup> | Désignation de la marchandise | Charge fiscale<sup>[^39]</sup> (art. 12) | Allégement fiscal (art. 12*a*) | Charge fiscale (art. 12*a*) | Impôt sur les huiles minérales | Surtaxe sur les huiles minérales |
+| N° de <br>tarif<sup>[^42]</sup> | Désignation de la marchandise | Charge fiscale<sup>[^43]</sup> (art. 12) | Allégement fiscal (art. 12*a*) | Charge fiscale (art. 12*a*) | Impôt sur les huiles minérales | Surtaxe sur les huiles minérales |
 |---|---|---|---|---|---|---|
 |  |  | fr. | fr. | fr. | fr. | fr. |
 |  |  | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg |
@@ -812,45 +812,49 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-...[^40]
+...[^44]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
 [^3]: FF 1995 III 133
 [^4]: RS 632.10 annexe
 [^5]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 3 juil. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
-[^6]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-[^7]: Introduite par l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-[^8]: Introduite par le ch. I de la loi du 23 mars 2007 (RO 2008 579; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^9]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^10]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^11]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^6]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 30 juin 2021 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2022 (RO 2021 445).
+[^7]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+[^8]: Introduite par l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+[^9]: Introduite par le ch. I de la loi du 23 mars 2007 (RO 2008 579; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^10]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^11]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^12]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^13]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^14]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2028 (RO 2020 1269; FF 2019 5451 5575).
-[^15]: Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^16]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
-[^17]: RS 192.12
+[^13]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^14]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^15]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^16]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2028 (RO 2020 1269; FF 2019 5451 5575).
+[^17]: Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
 [^18]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
-[^19]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
-[^20]: Abrogé par ch. I de la LF du 18 mars 2016, avec effet au 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
+[^19]: RS 192.12
+[^20]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 [^21]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
-[^22]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
-[^23]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2693; FF 2006 2383 2403).
-[^24]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^25]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^26]: RS 281.1
-[^27]: RS 172.021
-[^28]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^29]: Nouvelle teneur selon l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^30]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^31]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^32]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^33]: RS 313.0
-[^34]: Nouvelle teneur selon le ch. I de la L du 23 mars 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 579 581; FF 2006 4057).
+[^22]: Abrogé par ch. I de la LF du 18 mars 2016, avec effet au 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
+[^23]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
+[^24]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2693; FF 2006 2383 2403).
+[^26]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^27]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
+[^28]: RS 281.1
+[^29]: RS 172.021
+[^30]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^31]: Nouvelle teneur selon l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^32]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^33]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^34]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 [^35]: RS 313.0
-[^36]: Abrogé par l’annexe ch. 9 de la L du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^37]: ACF du 20 nov. 1996.
-[^38]: RS 632.10, annexe; conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le tarif général est disponible sous www.ezv.admin.ch. Les mod. sont également insérées dans le tarif des douanes, qui peut être consulté sous www.tares.ch.
-[^39]: Impôt sur les huiles minérales et surtaxe sur les huiles minérales.
-[^40]: Les mod. peuvent être consultées au RO 1996 3371.
+[^36]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^37]: Nouvelle teneur selon le ch. I de la L du 23 mars 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 579 581; FF 2006 4057).
+[^38]: RS 313.0
+[^39]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^40]: Abrogé par l’annexe ch. 9 de la L du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^41]: ACF du 20 nov. 1996.
+[^42]: RS 632.10, annexe; conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le tarif général est disponible sous www.ezv.admin.ch. Les mod. sont également insérées dans le tarif des douanes, qui peut être consulté sous www.tares.ch.
+[^43]: Impôt sur les huiles minérales et surtaxe sur les huiles minérales.
+[^44]: Les mod. peuvent être consultées au RO 1996 3371.
