@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN)"
 short: "LSN"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle strade nazionali
 
 (LSN)**[^1]**
 
-dell’8 marzo 1960 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+dell’8 marzo 1960 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -696,9 +696,11 @@ L’Ufficio può fornire a terzi prestazioni commerciali se queste:
 
 <sup>2</sup> Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a prezzi che consentano almeno di coprire i costi. Il Dipartimento può concedere deroghe per singole prestazioni, a condizione di non entrare in tal modo in concorrenza con l’economia privata.
 
+<sup>3</sup> I ricavi conseguiti sono destinati al Fondo per le strade nazionali e il traffico d’agglomerato.[^113]
+
 ## II. Disposizioni transitorie relative alla modifica del <br>18 giugno 1999
 
-###### Art. 62[^113]
+###### Art. 62[^114]
 
 <sup>1</sup> Le domande già depositate pubblicamente al momento dell’entrata in vigore della presente modifica sono giudicate secondo il diritto procedurale previgente.
 
@@ -706,9 +708,9 @@ L’Ufficio può fornire a terzi prestazioni commerciali se queste:
 
 ## IIa. Disposizioni transitorie relative alla modifica del <br>6 ottobre 2006
 
-###### Art. 62a[^114]
+###### Art. 62a[^115]
 
-<sup>1</sup> All’entrata in vigore della modifica della presente legge del 6 ottobre 2006[^115], la Confederazione diventa, senza indennizzo, proprietaria delle strade nazionali.
+<sup>1</sup> All’entrata in vigore della modifica della presente legge del 6 ottobre 2006[^116], la Confederazione diventa, senza indennizzo, proprietaria delle strade nazionali.
 
 <sup>2</sup> Il Consiglio federale designa i fondi, i diritti reali limitati, le convenzioni di diritto pubblico e gli accordi obbligatori, nonché le decisioni che sono trasferiti alla Confederazione al momento dell’entrata in vigore della modifica del 6 ottobre 2006. Il Dipartimento può rettificare tali assegnazioni mediante decisione formale entro 15 anni dall’entrata in vigore della modifica del 6 ottobre 2006.
 
@@ -716,7 +718,7 @@ L’Ufficio può fornire a terzi prestazioni commerciali se queste:
 
 <sup>4</sup> I fondi e i diritti reali limitati trasferiti alla Confederazione sono <br>iscritti nel registro fondiario o intestati alla Confederazione senza prelievo di tassa.
 
-<sup>5</sup> Il Consiglio federale designa le tratte che devono essere costruite nell’ambito del completamento della rete delle strade nazionali[^116]. I Cantoni rimangono proprietari di tali tratte finché esse non vengano aperte alla circolazione.
+<sup>5</sup> Il Consiglio federale designa le tratte che devono essere costruite nell’ambito del completamento della rete delle strade nazionali[^117]. I Cantoni rimangono proprietari di tali tratte finché esse non vengano aperte alla circolazione.
 
 <sup>6</sup> Al momento del trasferimento della proprietà alla Confederazione, i Cantoni le consegnano i documenti, i piani e le banche dati pertinenti, conformemente all’attuale stato dell’esecuzione. I Cantoni archiviano gli atti storici a tempo indeterminato e i giustificativi contabili conformemente alle prescrizioni legali.
 
@@ -724,7 +726,7 @@ L’Ufficio può fornire a terzi prestazioni commerciali se queste:
 
 ## Disposizione transitoria relativa alla modifica del 30 settembre 2016
 
-###### Art. 63[^117]
+###### Art. 63[^118]
 
 In deroga all’articolo 28 capoverso 3, i permessi di costruire concer-nenti i progetti ripresi dalla Confederazione, vale a dire la tangenziale di Näfels della N17 Niederurnen–Glarus e le tangenziali di Le Locle e La Chaux-de-Fonds della N20 Le Locle (frontière)–La Chaux-de-Fonds–Tunnel de la Vue des Alpes–Neuchâtel e Thielle–Murten, sono da ritenersi validi anche nel caso in cui la loro durata di validità sia scaduta all’entrata in vigore del decreto federale del 10 dicembre 201221 concernente la rete delle strade nazionali.
 
@@ -732,13 +734,13 @@ In deroga all’articolo 28 capoverso 3, i permessi di costruire concer-nenti i 
 
 ###### Art. 64
 
-...[^118]
+...[^119]
 
 ## IV. Membri della Commissione di stima
 
 ###### Art. 65
 
-L’articolo 22 capoverso 1 lettera *c* della legge federale del 16 dicembre 1943[^119] sull’organizzazione giudiziaria non si applica all’astensione e alla ricusazione dei membri e dei supplenti della Commissione di stima.
+L’articolo 22 capoverso 1 lettera *c* della legge federale del 16 dicembre 1943[^120] sull’organizzazione giudiziaria non si applica all’astensione e alla ricusazione dei membri e dei supplenti della Commissione di stima.
 
 ## V. Entrata in vigore
 
@@ -746,7 +748,7 @@ L’articolo 22 capoverso 1 lettera *c* della legge federale del 16 dicembre 194
 
 Il Consiglio federale stabilisce la data nella quale la presente legge entra in vigore.
 
-Data dell’entrata in vigore: 21 giugno 1960[^120]
+Data dell’entrata in vigore: 21 giugno 1960[^121]
 
 [^1]: Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^2]: Questa disp. corrisponde all’art. 23 della Costituzione federale del 29 mag. 1874 (CS 1 3).
@@ -760,21 +762,21 @@ Data dell’entrata in vigore: 21 giugno 1960[^120]
 [^10]: Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 15 nov. 1972 (RU 1972 2441; FF 1971 I 843).
 [^11]: Nuovo testo giusta l’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^12]: Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^13]: Introdotto dall’all. n. II 4 alla LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^13]: Introdotto dall’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^14]: Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^15]: Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^16]: Introdotto dal n. I della LF del 12 mar. 2013, in vigore dal 1° gen. 2016 (RU 2015 2259; FF 2012 543).
 [^17]: Nuovo testo giusta l’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^18]: Nuovo testo giusta l’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^19]: Nuovo testo giusta l’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^20]: Introdotto dall’all. n. II 4 alla LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^20]: Introdotto dall’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^21]: FF 2014 2205
-[^22]: Introdotto dall’all. n. II 4 alla LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^22]: Introdotto dall’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
 [^23]: Nuova espr. giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). Di detta mod. è tenuto conto in tutto il presente testo.
 [^24]: Nuova espr. giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029). Di detta mod. è tenuto conto in tutto il presente testo.
 [^25]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
 [^26]: Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^27]: Nuovo testo del per. giusta l’all. n. 68 alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^27]: Nuovo testo del per. giusta l’all. n. 68 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^28]: Nuovo testo del per. giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^29]: Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^30]: Abrogato dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
@@ -810,7 +812,7 @@ Data dell’entrata in vigore: 21 giugno 1960[^120]
 [^60]: Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^61]: RS 172.010
 [^62]: Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^63]: Abrogato dall’all. n. 68 alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^63]: Abrogato dall’all. n. 68 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^64]: Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^65]: Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^66]: Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
@@ -860,11 +862,12 @@ Data dell’entrata in vigore: 21 giugno 1960[^120]
 [^110]: Per. 2 abrogato dal n. II 32 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
 [^111]: Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^112]: Introdotto dall’all. n. 3 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^113]: Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^114]: Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-[^115]: RU 2007 5779
-[^116]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
-[^117]: Nuovo testo giusta l’all. n. II 4 alla LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
-[^118]: La mod. possono essere consultate alla RU 1960 555.
-[^119]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
-[^120]: DCF del 13 giu. 1960.
+[^113]: Introdotto dall’all. n. 5 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^114]: Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^115]: Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^116]: RU 2007 5779
+[^117]: Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue ultime versioni determinanti (RU 1960 900, 1984 1118, 1986 35 2515, 1987 52, 1988 562, 2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
+[^118]: Nuovo testo giusta l’all. n. II 4 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2018 (RU 2017 6825; FF 2015 1717).
+[^119]: La mod. possono essere consultate alla RU 1960 555.
+[^120]: [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
+[^121]: DCF del 13 giu. 1960.
