@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3812/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.09.2021)
+vom 06.06.2006 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -672,9 +672,9 @@ beschliesst:
 
 ###### § 73 Kosten
 
-<sup>1</sup> Die Information und Beratung für Jugendliche und Erwachsene bis zum vollendeten 25. Altersjahr sowie die Information an Bildungseinrichtungen sind kostenlos. \*
+<sup>1</sup> Die Information und Beratung für Jugendliche und Erwachsene sowie die Information an Bildungseinrichtungen sind kostenlos. \*
 
-<sup>2</sup> Erwachsene ab dem vollendeten 25. Altersjahr haben für Angebote die vom Regierungsrat festgelegten Gebühren[^10] zu entrichten. \*
+<sup>2</sup> … \*
 
 ## 7.2 Schulberatung (schulpsychologische Dienste) \*
 
@@ -769,7 +769,7 @@ beschliesst:
 
 Die Beiträge decken höchstens 50 Prozent der Kosten.
 
-<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten. Für Angebote zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung vom 20. Juni 2014[^11] können höhere Beiträge gewährt werden. \*
+<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten. Für Angebote zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung vom 20. Juni 2014[^10] können höhere Beiträge gewährt werden. \*
 
 ###### § 84 \* Qualifikationsverfahren
 
@@ -799,7 +799,7 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 ###### § 87
 
-<sup>1</sup> Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^12].
+<sup>1</sup> Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^11].
 
 # 10 Schlussbestimmungen
 
@@ -809,10 +809,10 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^13],
-- b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983[^14],
-- c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998[^15],
-- d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994[^16].
+- a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^12],
+- b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983[^13],
+- c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998[^14],
+- d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994[^15].
 
 ###### § 89 Inkrafttreten
 
@@ -908,7 +908,9 @@ G 2006 116
 | § 71 | 05.07.2013 | 01.01.2014 | geändert | G 2013 305 |
 | § 72 Abs. 2 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 | § 73 Abs. 1 | 04.09.2018 | 01.10.2018 | geändert | G 2018-053 |
+| § 73 Abs. 1 | 09.11.2021 | 01.01.2022 | geändert | G 2021-073 |
 | § 73 Abs. 2 | 04.09.2018 | 01.10.2018 | geändert | G 2018-053 |
+| § 73 Abs. 2 | 09.11.2021 | 01.01.2022 | aufgehoben | G 2021-073 |
 | Titel 7.2 | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
 | § 73a | 19.06.2009 | 01.08.2009 | eingefügt | G 2009 189 |
 | § 74 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
@@ -1027,6 +1029,8 @@ G 2006 116
 | 18.05.2021 | 01.08.2021 | § 69 Abs. 3 | geändert | G 2021-036 |
 | 18.05.2021 | 01.08.2021 | § 87a | aufgehoben | G 2021-036 |
 | 23.08.2021 | 01.09.2021 | § 72 Abs. 2 | geändert | G 2021-055 |
+| 09.11.2021 | 01.01.2022 | § 73 Abs. 1 | geändert | G 2021-073 |
+| 09.11.2021 | 01.01.2022 | § 73 Abs. 2 | aufgehoben | G 2021-073 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -1037,10 +1041,9 @@ G 2006 116
 [^7]: SRL Nr. 438
 [^8]: SRL Nr. 544
 [^9]: SRL Nr. 38
-[^10]: Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung vom 4. September 2018, SRL Nr. 426.
-[^11]: SR 419.1
-[^12]: SRL Nr. 544
-[^13]: G 1982 125 (SRL Nr. 425)
-[^14]: G 1983 175 (SRL Nr. 443)
-[^15]: G 1998 62 (SRL Nr. 411)
-[^16]: G 1994 69 (SRL Nr. 450)
+[^10]: SR 419.1
+[^11]: SRL Nr. 544
+[^12]: G 1982 125 (SRL Nr. 425)
+[^13]: G 1983 175 (SRL Nr. 443)
+[^14]: G 1998 62 (SRL Nr. 411)
+[^15]: G 1994 69 (SRL Nr. 450)
