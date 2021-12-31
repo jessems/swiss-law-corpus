@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207908/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 415.0.11
 Reglement für das Lehrpersonal, das der Direktion für
 Erziehung, Kultur und Sport untersteht (LPR)
-vom 14.03.2016 (Fassung in Kraft getreten am 01.08.2021)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal (StPG)
@@ -188,8 +188,9 @@ Die Probezeit beträgt:
 a) einen Monat bei einer Anstellung von weniger als vier Monaten;
 b) zwei Monate bei einer Anstellung von weniger als sechs Monaten;
 c) vier Monate bei einer Anstellung von weniger als zwölf Monaten;
-d) sechs Monate bei einer Anstellung von einem Jahr;
-e) ein Jahr bei einer Anstellung von mehr als einem Jahr oder bei einer unbefristeten Anstellung.
+d) …
+e) sechs Monate bei einer Anstellung von einem Jahr oder mehr und bei
+unbefristeter Anstellung.
 2
 Während der Probezeit kann das Dienstverhältnis von beiden Seiten per
 Einschreiben frei aufgelöst werden.
@@ -200,10 +201,10 @@ Einschreiben frei aufgelöst werden.
 
 Lehrpersonal – R
 
-Während der ersten drei Monate der Probezeit kann das Dienstverhältnis
-von beiden Seiten eine Woche im Voraus auf Ende Woche aufgelöst werden.
-Ab dem vierten Monat kann das Dienstverhältnis einen Monat im Voraus auf
-Ende Monat aufgelöst werden.
+In den ersten zwei Monaten der Probezeit kann das Dienstverhältnis von
+beiden Seiten mit einer Kündigungsfrist von einer Woche auf das Ende einer
+Woche gekündigt werden. Ab dem dritten Monat kann das Dienstverhältnis
+einen Monat im Voraus auf Ende Monat aufgelöst werden.
 4
 Die Direktion kann bei der Anstellung oder während der Probezeit auf einen
 Teil oder die gesamte Probezeit verzichten, sofern die Person die betreffende
@@ -853,6 +854,9 @@ Beschluss
 17.04.2018
 17.04.2018
 26.05.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Berührtes Element
 Erlass
@@ -863,6 +867,9 @@ Art. 38
 Art. 39
 Art. 39a
 Art. 3 Abs. 1, b)
+Art. 14 Abs. 1, d)
+Art. 14 Abs. 1, e)
+Art. 14 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -873,6 +880,9 @@ geändert
 aufgehoben
 eingefügt
 geändert
+aufgehoben
+geändert
+geändert
 
 Inkrafttreten
 01.03.2016
@@ -883,6 +893,9 @@ Inkrafttreten
 01.05.2018
 01.05.2018
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2016_036
@@ -893,10 +906,16 @@ Quelle (ASF seit 2002)
 2018_023
 2018_023
 2021_056
+2021_158
+2021_158
+2021_158
 
 Inkrafttreten
 01.03.2016
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
 01.05.2018
 01.05.2018
 01.05.2018
@@ -907,6 +926,9 @@ Inkrafttreten
 Quelle (ASF seit 2002)
 2016_036
 2021_056
+2021_158
+2021_158
+2021_158
 2018_023
 2018_023
 2018_023
@@ -918,6 +940,9 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 3 Abs. 1, b)
+Art. 14 Abs. 1, d)
+Art. 14 Abs. 1, e)
+Art. 14 Abs. 3
 Art. 37
 Art. 38
 Art. 39
@@ -927,6 +952,9 @@ Art. 53
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -938,6 +966,9 @@ geändert
 Beschluss
 14.03.2016
 26.05.2021
+30.11.2021
+30.11.2021
+30.11.2021
 17.04.2018
 17.04.2018
 17.04.2018

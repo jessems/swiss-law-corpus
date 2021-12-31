@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207908/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 415.0.11
 Règlement relatif au personnel enseignant de la Direction de
 l'instruction publique, de la culture et du sport (RPEns)
-du 14.03.2016 (version entrée en vigueur le 01.08.2021)
+du 14.03.2016 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers) et son règlement du 17 décembre 2002 (RPers);
@@ -190,19 +190,18 @@ La durée de la période probatoire est de:
 a) un mois pour un engagement inférieur à quatre mois;
 b) deux mois pour un engagement inférieur à six mois;
 c) quatre mois pour un engagement inférieur à douze mois;
-d) six mois pour un engagement d'un an;
-e) un an pour un engagement de plus d'un an ou de durée indéterminée.
+d) …
+e) six mois pour un engagement d'un an ou plus ainsi que pour un engagement de durée indéterminée.
 2
 Durant la période probatoire, les rapports de service peuvent être résiliés librement de part et d'autre, par lettre recommandée.
-
 4
 
 415.0.11
 
 Personnel enseignant – R
 
-Durant les trois premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin
-d'une semaine. Dès le quatrième mois, le délai de résiliation est d'un mois
+Durant les deux premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin
+d'une semaine. Dès le troisième mois, le délai de résiliation est d'un mois
 d'avance pour la fin d'un mois.
 4
 La Direction peut renoncer, dès l'engagement, à tout ou partie de la période
@@ -879,6 +878,9 @@ Elément touché
 17.04.2018
 17.04.2018
 26.05.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Acte
 Art. 41
@@ -888,6 +890,9 @@ Art. 38
 Art. 39
 Art. 39a
 Art. 3 al. 1, b)
+Art. 14 al. 1, d)
+Art. 14 al. 1, e)
+Art. 14 al. 3
 
 Type de
 modification
@@ -899,6 +904,9 @@ modifié
 abrogé
 introduit
 modifié
+abrogé
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -910,6 +918,9 @@ vigueur
 01.05.2018
 01.05.2018
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -917,6 +928,9 @@ Entrée en
 vigueur
 01.03.2016
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
 01.05.2018
 01.05.2018
 01.05.2018
@@ -934,11 +948,17 @@ Source (ROF depuis 2002)
 2018_023
 2018_023
 2021_056
+2021_158
+2021_158
+2021_158
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 3 al. 1, b)
+Art. 14 al. 1, d)
+Art. 14 al. 1, e)
+Art. 14 al. 3
 Art. 37
 Art. 38
 Art. 39
@@ -949,6 +969,9 @@ Art. 53
 Type de
 modification
 acte de base
+modifié
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -960,6 +983,9 @@ modifié
 Adoption
 14.03.2016
 26.05.2021
+30.11.2021
+30.11.2021
+30.11.2021
 17.04.2018
 17.04.2018
 17.04.2018
@@ -971,6 +997,9 @@ Adoption
 
 2016_036
 2021_056
+2021_158
+2021_158
+2021_158
 2018_023
 2018_023
 2018_023
