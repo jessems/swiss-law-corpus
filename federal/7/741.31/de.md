@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Verkehrsversicherungsverordnung vom 20. November 1959 (VVV)"
 short: "VVV"
 lang: "de"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20210924/de/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20210924-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verkehrsversicherungsverordnung
 
 (VVV)**[^1]**
 
-vom 20. November 1959 (Stand am 24. September 2021)
+vom 20. November 1959 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -106,7 +106,7 @@ Versicherungsnachweise können ausgestellt werden:
 
 <sup>2</sup> Versicherungsnachweise werden vom ASTRA während ihrer Gültigkeit und danach noch drei Jahre lang elektronisch aufbewahrt.[^18]
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> …[^19]
 
 ### II. Aussetzen und Aufhören der Versicherung
 
@@ -173,7 +173,7 @@ Als Ersatzfahrzeug kann nur bewilligt werden:
 
 <sup>3</sup> Die Bewilligung ist nach Ablauf der Frist unverzüglich der Behörde zurückzugeben. Kommt der Halter dieser Pflicht nicht nach, so trifft die Behörde die erforderlichen Massnahmen.
 
-<sup>4</sup> ...[^38]
+<sup>4</sup> …[^38]
 
 ###### Art. 10a[^39] Generelle Ersatzfahrzeugbewilligungen
 
@@ -290,9 +290,9 @@ Der Halter darf für Fahrten in der Schweiz ein amtlich geprüftes Fahrzeug, fü
 
 <sup>3</sup> Im übrigen endet der Versicherungsschutz für Geschädigte frühestens am 15. Tage nach Ablauf der im Fahrzeugausweis festgelegten Dauer der provisorischen Immatrikulation.
 
-<sup>4</sup> ...[^58]
+<sup>4</sup> …[^58]
 
-<sup>5</sup> ...[^59]
+<sup>5</sup> …[^59]
 
 ### IV. Tagesausweise
 
@@ -422,7 +422,7 @@ Ein Motorfahrzeug, das mit Händlerschildern versehen ist oder einen mit Händle
 
 <sup>3</sup> Mit Händlerschildern versehene Fahrzeuge können Kaufinteressenten für unbegleitete Fahrten überlassen werden, wenn sie betriebssicher sind und den Vorschriften entsprechen. Der Inhaber des Kollektiv-Fahrzeugausweises hat über diese Fahrten ein Verzeichnis zu führen, das während zwei Jahren aufzubewahren ist. Er hat den Kontrollorganen auf Verlangen Einsicht in dieses Verzeichnis zu gewähren.[^85]
 
-<sup>4</sup> ...[^86]
+<sup>4</sup> …[^86]
 
 ###### Art. 26 Versicherung
 
@@ -721,7 +721,7 @@ Die Auskunftsstelle erteilt geschädigten Personen und Sozialversicherungen folg
 
 ## 2. Abschnitt: Nationaler Garantiefonds[^119]
 
-### I. ...[^120]
+### I. …[^120]
 
 ###### Art. 50[^121]
 
@@ -881,7 +881,7 @@ wird mit Busse[^146] bestraft.[^147]
 
 wird mit Busse bestraft.
 
-<sup>3.</sup> ...[^150]
+<sup>3.</sup> …[^150]
 
 wird mit Busse bestraft.
 
@@ -909,7 +909,7 @@ wird mit Busse bestraft.
 
 ## 2. Abschnitt: Ausnahmen, Weisungen[^160]
 
-###### Art. 76a[^161] ...[^162]
+###### Art. 76a[^161] …[^162]
 
 <sup>1</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Es kann in besonderen Fällen Ausnahmen von einzelnen Bestimmungen gestatten, wenn dabei die Schadendeckung nicht vermindert wird.
 
@@ -1497,13 +1497,13 @@ Anhang 4
 - 15.4 Betriebseinrichtungen:
 - Geräte und Einrichtungen für den Einbau, die Prüfung und die Reparatur von Fahrtschreibern.
 - 15.5 Bewilligung:
-- [tab] Bewilligung der Eidgenössischen Zollverwaltung als Werkstätte für den Einbau, die Nachprüfung und die Reparatur von Fahrtschreibern.
+- [tab] Bewilligung des Bundesamts für Zoll und Grenzsicherheit[^173] als Werkstätte für den Einbau, die Nachprüfung und die Reparatur von Fahrtschreibern.
 
 ## 16 Diesel-Spezialwerkstätte
 
 - 16.1
   Fachkenntnisse und Erfahrungen des Gesuchstellers oder einer andern im Betrieb verantwortlichen Person:
-  - – Fähigkeitszeugnis als Automobil-Mechatroniker oder Automobil-Fachmann und insgesamt 5‑jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte oder
+  - – Fähigkeitszeugnis als Automobil-Mechatroniker oder Automobil-Fachmann und insgesamt 5‑jährige Tätigkeit in der Branche oder in einer Reparaturwerkstätte, oder
   - – 6-jährige Berufstätigkeit in der Branche.
 - 16.2 Umfang des Betriebes für
 - 16.21 einen Kollektiv-Fahrzeugausweis:
@@ -1622,7 +1622,7 @@ Anhang 5
 | [tab]Fahrgestell-Nr.: | [tab] |
 | [tab]Stamm-Nr.: | [tab] |
 
-| 3. Der Halter/die Halterin bestätigt, dass er/sie am ... bei der Motorhaftpflichtversicherung ... einen Versicherungsnachweis angefordert hat.4. Der Halter/die Halterin bestätigt, folgende Unterlagen am ... der Post oder der Zulassungsbehörde übergeben zu haben:a. Fahrzeugausweis für das einzulösende Fahrzeug oder Prüfbericht (Formular 13.20 A);b. Fahrzeugausweis für das Fahrzeug, das ausser Verkehr gesetzt werden soll;c. das amtliche Formular mit schriftlicher Zustimmung des Halters/der Halterin und der vom Eintrag begünstigten Person (z.B. Leasingfirma) bzw. rechtskräftiges Gerichtsurteil über die Eigentumsverhältnisse, wenn im Fahrzeugausweis der Code 178 «Halterwechsel verboten» eingetragen ist;d. für LSVA[^173]-pflichtige Fahrzeuge: Konformitätsausweis (Art. 16 Abs. 2 SVAV[^174]) oder auf den Halter/die Halterin lautende Befreiungserklärung der Eidgenössischen Zollverwaltung (Art. 15 Abs. 5 SVAV). |
+| 3. Der Halter/die Halterin bestätigt, dass er/sie am … bei der Motorhaftpflichtversicherung … einen Versicherungsnachweis angefordert hat.4. Der Halter/die Halterin bestätigt, folgende Unterlagen am … der Post oder der Zulassungsbehörde übergeben zu haben:a. Fahrzeugausweis für das einzulösende Fahrzeug oder Prüfbericht (Formular 13.20 A);b. Fahrzeugausweis für das Fahrzeug, das ausser Verkehr gesetzt werden soll;c. das amtliche Formular mit schriftlicher Zustimmung des Halters/der Halterin und der vom Eintrag begünstigten Person (z.B. Leasingfirma) bzw. rechtskräftiges Gerichtsurteil über die Eigentumsverhältnisse, wenn im Fahrzeugausweis der Code 178 «Halterwechsel verboten» eingetragen ist;d. für LSVA[^174]-pflichtige Fahrzeuge: Konformitätsausweis (Art. 16 Abs. 2 SVAV[^175]) oder auf den Halter/die Halterin lautende Befreiungserklärung des Bundesamts für Zoll und Grenzsicherheit (Art. 15 Abs. 5 SVAV). |
 |---|
 
 | Datum: |  | Unterschrift (Halter/in): |  |
@@ -1802,5 +1802,6 @@ Anhang 5
 [^170]: AS 2011 4933
 [^171]: SR 741.51
 [^172]: AS 1987 1350
-[^173]: Leistungsabhängige Schwerverkehrsabgabe
-[^174]: SR 641.811
+[^173]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^174]: Leistungsabhängige Schwerverkehrsabgabe
+[^175]: SR 641.811
