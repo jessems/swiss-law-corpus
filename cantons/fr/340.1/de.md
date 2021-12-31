@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.1/versions/6250/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.1/versions/7139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6671"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Straf- und Massnahmenvollzug
 
 (SMVG)
 
-vom 07.10.2016 (Fassung in Kraft getreten am 01.01.2018)
+vom 07.10.2016 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>4</sup> Es gewährleistet die Begleitung der Personen, für die eine Ersatzmassnahme angeordnet wurde.
 
-<sup>5</sup> Es informiert die Gerichts- und Verwaltungsbehörden über Vorfälle, die sich während des Vollzugs einer Strafe oder Massnahme ereignen und die von ihnen einen Entscheid erfordern.
+<sup>5</sup> Es informiert die Gerichts- und Verwaltungsbehörden über Vorfälle, die sich während des Vollzugs einer Strafe oder Massnahme oder einer elektronischen Überwachung gemäss Artikel 28c des Zivilgesetzbuches (ZGB) ereignen und die von ihnen einen Entscheid oder eine Intervention erfordern.
 
 <sup>6</sup> Die Mitarbeiterinnen und Mitarbeiter des Amtes leisten vor der Vorsteherin oder dem Vorsteher der Direktion, die für die Vollstreckung und den Vollzug der strafrechtlichen Sanktionen zuständig ist, den Eid oder das feierliche Versprechen.
 
@@ -568,9 +568,11 @@ beschliesst:
 
 <sup>4</sup> In allen Vollzugsphasen, in der Anstalt und während des Mandats der Bewährungshilfe muss ein risikoorientierter Straf- und Massnahmenvollzug gewährleistet sein.
 
-###### Art. 60 Übermittlung der strafrechtlichen Urteile und Akten
+###### Art. 60 Übermittlung der Urteile und Akten
 
 <sup>1</sup> Die Urteile und Entscheide über den Vollzug von strafrechtlichen Sanktionen werden gemäss Artikel 160 JG an das Amt übermittelt.
+
+<sup>2</sup> Die Urteile und Entscheide über die Einrichtung einer elektronischen Überwachung gemäss Artikel 28c ZGB werden an das Amt übermittelt.
 
 ###### Art. 61 Einweisung und Aufträge
 
@@ -745,15 +747,21 @@ beschliesst:
 | 07.10.2016 | Erlass | Grunderlass | 01.01.2018 | 2016_127 |
 | 15.09.2017 | Art. 44 | geändert | 01.01.2018 | 2016_127a |
 | 15.09.2017 | Abschnitt 5 | geändert | 01.01.2018 | 2016_127a |
+| 24.06.2020 | Art. 7 Abs. 5 | geändert | 01.01.2022 | 2020_085 |
+| 24.06.2020 | Art. 60 | Titel geändert | 01.01.2022 | 2020_085 |
+| 24.06.2020 | Art. 60 Abs. 2 | eingefügt | 01.01.2022 | 2020_085 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 7 Abs. 5 | geändert | 24.06.2020 | 01.01.2022 | 2020_085 |
 | Art. 44 | geändert | 15.09.2017 | 01.01.2018 | 2016_127a |
 | Abschnitt 5 | geändert | 15.09.2017 | 01.01.2018 | 2016_127a |
+| Art. 60 | Titel geändert | 24.06.2020 | 01.01.2022 | 2020_085 |
+| Art. 60 Abs. 2 | eingefügt | 24.06.2020 | 01.01.2022 | 2020_085 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Heute: Amt für Justizvollzug und Bewährungshilfe.
 [^3]: Datum des Inkrafttretens: 1. Januar 2018 (StRB 22.11.2016).
