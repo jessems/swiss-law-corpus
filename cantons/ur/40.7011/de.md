@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "40.7011"
 title: "KANTONALES UMWELTGESETZ"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/90341/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/238935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18195"
 format: "pdf"
 ---
 
 40.7011
 KANTONALES UMWELTGESETZ (KUG)
-(vom 11. März 20071; Stand am 1. Dezember 2009)
+(vom 11. März 20071; Stand am 1. Januar 2022)
 
 Das Volk des Kantons Uri,
 gestützt auf das einschlägige Bundesrecht und auf Artikel 90 Absatz 1 der
@@ -284,28 +284,34 @@ Verfahren
 
 1 Gewässerschutzbereiche, Grundwasserschutzareale und Grundwasser-
 
-schutzzonen sind im Amtsblatt öffentlich bekannt zu machen und während
-30 Tagen bei der Standortgemeinde und beim zuständigen Amt 19 aufzulegen.
+schutzzonen sind während 30 Tagen öffentlich im amtlichen Publikationsorgan nach Publikationsgesetz19 aufzulegen. Die Auflage wird im Amtsblatt
+öffentlich bekanntgemacht und erfolgt zudem bei der Standortgemeinde und
+beim zuständigen Amt20.21
 2 Während der Auflagefrist kann jede betroffene Person beim Regierungsrat
 
 Einsprache erheben. Neben den betroffenen Personen sind die betroffenen
 Gemeinden zur Einsprache berechtigt.
-3 Der Regierungsrat entscheidet über die Einsprachen und beschliesst die
 
-Planungen und die damit verbundenen Eigentumsbeschränkungen.
-
-19
-
+RB 3.1310
 Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Fassung gemäss VA vom 26. September 2021, in Kraft gesetzt auf den 1. Januar 2022
+(AB vom 9. Juli 2021).
+19
+20
+21
 
 5
 
 40.7011
+3 Der Regierungsrat entscheidet über die Einsprachen und beschliesst die
+
+Planungen und die damit verbundenen Eigentumsbeschränkungen.
+
 4 Das Verfahren über allfällige Entschädigungen richtet sich nach dem
 
-Gesetz über die Enteignung20.
+Gesetz über die Enteignung22.
 
-5 Die zuständige Direktion21 lässt die rechtskräftig ausgeschiedenen Grund-
+5 Die zuständige Direktion23 lässt die rechtskräftig ausgeschiedenen Grund-
 
 wasserschutzareale und Grundwasserschutzzonen als öffentlich-rechtliche
 Eigentumsbeschränkungen im Grundbuch anmerken. Die Gewässerschutzbereiche stellt sie in Gewässerschutzkarten dar.
@@ -321,21 +327,36 @@ Allgemeine Bestimmungen
 
 zu betreiben, regelmässig zu kontrollieren und in einem betriebstüchtigen
 Zustand zu erhalten.
-2 Die zuständige Direktion22 kann Weisungen über die Abwasserbehand-
+2 Die zuständige Direktion24 kann Weisungen über die Abwasserbehand-
 
 lung, die Kontrolle und die Überwachung der Abwasseranlagen erlassen.
 Die Inhaberin oder der Inhaber der Abwasseranlagen trägt die Kontroll- und
 Aufsichtskosten.
 3 Die Einleitung von Abwasser in ein Oberflächengewässer, das Versickern-
 
-lassen von verschmutztem Abwasser und der Bau von unterirdischen Versickerungsanlagen bedürfen einer Genehmigung des zuständigen Amts 23.
+lassen von verschmutztem Abwasser und der Bau von unterirdischen Versickerungsanlagen bedürfen einer Genehmigung des zuständigen Amts 25.
 Dieses kann die Vorbehandlung oder Reinigung des Abwassers anordnen.
 Artikel 17
 
 Projekte
 
 Projekte für öffentliche Abwasseranlagen bedürfen einer Genehmigung der
-zuständigen Direktion24.
+zuständigen Direktion26.
+
+RB 3.3211
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+24
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+25
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+26
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+22
+23
+
+6
+
+40.7011
 4. Kapitel:
 
 SIEDLUNGSENTWÄSSERUNG
@@ -350,20 +371,6 @@ Artikel 18
 Pflicht zur Gründung
 
 Die Einwohnergemeinden des Kantons Uri gründen für die Abwasserentsorgung eine Aktiengesellschaft als kantonale öffentlich-rechtliche Körperschaft
-RB 3.3211
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-22
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-23
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-24
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-20
-21
-
-6
-
-40.7011
 nach diesem Gesetz. Diese erhält ihre Rechtspersönlichkeit am Tage der
 Gründung mit der übereinstimmenden Gründungserklärung aller Einwohnergemeinden.
 Artikel 19
@@ -408,6 +415,10 @@ c) die Art der Bekanntmachung.
 
 sammlung die Person, die die Gemeinde in der Generalversammlung
 vertritt.
+
+7
+
+40.7011
 2. Abschnitt:
 
 Gründung der Aktiengesellschaft
@@ -420,13 +431,10 @@ Gründung und Aktienliberierung
 
 Kantons Uri. Sie zeichnen die Aktien der neuen Gesellschaft nach der in der
 Verordnung zu diesem Gesetz vorgeschriebenen Verteilung.
-7
-
-40.7011
 2 Sie bezahlen den Nominalwert von 10 Franken pro Aktie zuzüglich einer
 
 allfälligen Stempelsteuer mit folgenden Fälligkeiten ein: 200 000 Aktien am
-1. Mai 2007. Sie erhöhen das Kapital wie folgt25:
+1. Mai 2007. Sie erhöhen das Kapital wie folgt:27
 a) 200 000 Aktien zu pari per 1. Januar 2008;
 b) 900 000 Aktien zu pari per 1. Januar 2010.
 3 Die Gründerinnen wählen den ersten Verwaltungsrat und die Revisions-
@@ -454,25 +462,22 @@ Abwasserentsorgung in Zusammenhang stehen.
 
 nimmt die «Abwasser Uri» Grundstücke, erfordert der Eigentumsübergang
 die öffentliche Beurkundung und den Eintrag im Grundbuch.
-3 Der Übernahmewert der Abwasseranlagen nach Absatz 1 Buchstabe a
-
-und b beträgt 65 Prozent des Anlagewerts, der nach folgenden Grundsätzen
-errechnet wird26:
-a) Auszugehen ist von den Wiederbeschaffungskosten der Abwasseranlagen am 1. Juli 2007. Die Wiederbeschaffungskosten berechnen sich
-nach den aufindexierten ursprünglichen Erstellungskosten.
-b) Davon sind die den Gemeinden oder ihren ausgegliederten Betrieben
-bezahlten Subventionen des Bundes und des Kantons anteilsmässig
 
 Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
 (AB vom 7. Januar 2011).
-26
-Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
-(AB vom 7. Januar 2011).
-25
+27
 
 8
 
 40.7011
+3 Der Übernahmewert der Abwasseranlagen nach Absatz 1 Buchstabe a
+
+und b beträgt 65 Prozent des Anlagewerts, der nach folgenden Grundsätzen
+errechnet wird:28
+a) Auszugehen ist von den Wiederbeschaffungskosten der Abwasseranlagen am 1. Juli 2007. Die Wiederbeschaffungskosten berechnen sich
+nach den aufindexierten ursprünglichen Erstellungskosten.
+b) Davon sind die den Gemeinden oder ihren ausgegliederten Betrieben
+bezahlten Subventionen des Bundes und des Kantons anteilsmässig
 abzuziehen; massgeblich ist das Verhältnis zwischen den ausbezahlten
 Subventionen und den ursprünglichen Erstellungskosten.
 c) Für die verbleibenden Netto-Wiederbeschaffungskosten wird auf der
@@ -481,14 +486,14 @@ geschätzt.
 d) Weist die Abwasseranlage einen besonders guten oder besonders
 schlechten Zustand auf, erfolgt eine entsprechende Korrektur.
 e) Der Anlagewert ergibt sich aus der Multiplikation der Netto-Wiederbeschaffungskosten mit dem Verhältnis von Restlebensdauer zur totalen
-Nutzungsdauer.27
+Nutzungsdauer.29
 3a Vom so errechneten Anlagewert wird der Beitrag abgezogen, den jede
 
-Gemeinde nach Artikel 24a Absatz 5 aus ihrem Bestand der Spezialfinanzierung an die «Abwasser Uri» zu leisten hat. 28
+Gemeinde nach Artikel 24a Absatz 5 aus ihrem Bestand der Spezialfinanzierung an die «Abwasser Uri» zu leisten hat. 30
 
 4 Die «Abwasser Uri» bezahlt den Gemeinden die nach Absatz 3 errech-
 
-neten Übernahmewerte mit folgenden Fälligkeiten29:
+neten Übernahmewerte mit folgenden Fälligkeiten: 31
 a) 10 Prozent bis zum 1. Januar 2010.
 b) Der restliche Betrag verbleibt der «Abwasser Uri» als Aktionärsdarlehen,
 das die «Abwasser Uri» den Gemeinden spätestens am 1. Januar 2015
@@ -500,18 +505,8 @@ der Urner Kantonalbank für Darlehen an öffentlich-rechtliche Körperschaften u
 
 6 Die Gemeinden verwenden die ausbezahlten Übernahmewerte für die
 
-Zeichnung ihrer Aktien der «Abwasser Uri» und für die Tilgung der gemeindlichen Schulden, die die Abwasserentsorgung treffen. Die verbleibenden
-Mittel sind dem ordentlichen Gemeindehaushalt zuzuführen.
-7 Den Gemeinden verbleiben:
+Zeichnung ihrer Aktien der «Abwasser Uri» und für die Tilgung der gemeind-
 
-a) die flüssigen Mittel, die bisher der Abwasserentsorgung dienten;
-b) die Schulden, die die bisherige Abwasserentsorgung betreffen;
-c) die Bestände der Spezialfinanzierungen, die den Gemeinden nach
-Abzug des Beitrags gemäss Artikel 24a verbleiben.30
-
-Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
-(AB vom 7. Januar 2011).
-28
 Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
 (AB vom 7. Januar 2011).
 29
@@ -520,12 +515,23 @@ Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 20
 30
 Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
 (AB vom 7. Januar 2011).
-27
+31
+Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
+(AB vom 7. Januar 2011).
+28
 
 9
 
 40.7011
-Artikel 24a31 Beitrag aus der Spezialfinanzierung
+lichen Schulden, die die Abwasserentsorgung treffen. Die verbleibenden
+Mittel sind dem ordentlichen Gemeindehaushalt zuzuführen.
+7 Den Gemeinden verbleiben:
+
+a) die flüssigen Mittel, die bisher der Abwasserentsorgung dienten;
+b) die Schulden, die die bisherige Abwasserentsorgung betreffen;
+c) die Bestände der Spezialfinanzierungen, die den Gemeinden nach
+Abzug des Beitrags gemäss Artikel 24a verbleiben.32
+Artikel 24a33 Beitrag aus der Spezialfinanzierung
 1 Die Gemeinden leisten der «Abwasser Uri» aus ihren Spezialfi-
 
 nanzierungen einen Beitrag von insgesamt 35 Prozent der Summe der
@@ -552,6 +558,17 @@ Gemeinde per 31. Dezember 2007
 nach folgender Formel:
 – berechneter Wert nach Artikel 24a Absatz 1
 – geteilt durch den berechneten Wert nach Artikel 24a Absatz 2
+
+Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
+(AB vom 7. Januar 2011).
+33
+Eingefügt druch VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
+(AB vom 7. Januar 2011).
+32
+
+10
+
+40.7011
 – multipliziert mit dem berechneten Wert nach Artikel 24a Absatz 3
 5 Der so errechnete Beitrag wird gemäss Artikel 24 Absatz 3a vom
 
@@ -567,14 +584,6 @@ Gemeinden im Bereich der Abwasserentsorgung auf die «Abwasser Uri»
 2 Die bisherigen Rechtsnormen der Gemeinden, die die Abwasserentsor-
 
 gung betreffen, gelten auf diesen Zeitpunkt als aufgehoben und die
-
-Eingefügt druch VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
-(AB vom 7. Januar 2011).
-31
-
-10
-
-40.7011
 Gemeinden dürfen im Bereich der Abwasserentsorgung keine eigenen
 Rechtsnormen mehr erlassen.
 3. Abschnitt:
@@ -588,8 +597,8 @@ Aufgaben der «Abwasser Uri»
 1 Die «Abwasser Uri»:
 
 a) plant die Abwasseranlagen, indem sie generelle oder regionale Entwässerungspläne erstellt, die vom Regierungsrat zu genehmigen sind;
-b) baut Abwasseranlagen, wenn das zur Groberschliessung nötig ist;
-c) betreibt und unterhält die Abwasseranlagen;
+b) baut Abwasseranlagen, wenn das zur Groberschliessung nötig ist;;
+c) betreibt und unterhält die Abwasseranlagen;;
 d) erfüllt weitere Aufgaben, die ihr dieses Gesetz oder die Ausführungsbestimmungen dazu übertragen.
 2 Abwasseranlagen im Sinne von Absatz 1 sind:
 
@@ -604,8 +613,16 @@ gewässer, auch wenn sie eingedolt sind.
 
 4 Zur Groberschliessung im Sinne von Absatz 1 gehören Abwasseranlagen,
 
-die die Bauzonen mit den hauptsächlichsten Abwasseranlagen versorgen. 32
-Artikel 2733
+die die Bauzonen mit den hauptsächlichsten Abwasseranlagen versorgen. 34
+
+Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
+(AB vom 7. Januar 2011).
+34
+
+11
+
+40.7011
+Artikel 2735
 
 Übernahme von Abwasseranlagen Dritter
 
@@ -617,17 +634,7 @@ der Nationalstrasse, der Kantonsstrassen und der Meliorationsgenossenschaften.
 2 Zudem hat die «Abwasser Uri» jene von Dritten erstellte Abwasseranlage
 
 zu übernehmen, wenn diese mit einer öffentlichen Abwasserreinigungsanlage, Versickerungsanlage oder einem öffentlichen Gewässer verbunden ist
-und mehr als eine Liegenschaft erschliesst, sofern die bisherige EigentüFassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
-(AB vom 7. Januar 2011).
-33
-Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
-(AB vom 7. Januar 2011).
-32
-
-11
-
-40.7011
-merschaft das innert sechs Monaten seit der Fertigstellung dieser Anlage
+und mehr als eine Liegenschaft erschliesst, sofern die bisherige Eigentümerschaft das innert sechs Monaten seit der Fertigstellung dieser Anlage
 verlangt.
 3 Die Übernahme von Abwasseranlagen Dritter erfolgt entschädigungslos.
 
@@ -640,7 +647,7 @@ a) setzt in ihrem Aufgabenbereich Recht und erhebt Gebühren. Der Regierungsrat 
 zu veröffentlichen;
 b) hat in ihrem Aufgabenbereich das Recht der Ausschliesslichkeit;
 c) kann in ihrem Aufgabenbereich enteignen, sofern die Voraussetzungen
-nach dem kantonalen Gesetz über die Enteignung34 erfüllt sind;
+nach dem kantonalen Gesetz über die Enteignung36 erfüllt sind;
 d) kann Verträge öffentlich-rechtlicher und privat-rechtlicher Natur abschliessen;
 e) kann in ihrem Aufgabenbereich Strafverfügungen erlassen.
 Artikel 29
@@ -654,6 +661,16 @@ schliessung zu erschliessen. Sie erlässt dazu in Absprache mit der betroffenen 
 2 Sie hat die Abwasseranlagen der Gemeinden und Privaten, die nicht der
 
 Groberschliessung dienen, zu beaufsichtigen.
+
+Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
+(AB vom 7. Januar 2011).
+36
+RB 3.3211
+35
+
+12
+
+40.7011
 Artikel 30
 
 Mitwirkungsrechte der Stimmberechtigten
@@ -671,13 +688,6 @@ a) Rechtserlasse über Gebühren;
 b) neue Ausgaben von mehr als 5 Mio. Franken. Vor Ablauf der Referendumsfrist dürfen die Organe der Gesellschaft keine Verpflichtungen
 gegenüber Dritten eingehen;
 c) Zusammenschlüsse mit anderen Organisationen.
-34
-
-RB 3.3211
-
-12
-
-40.7011
 Artikel 31
 
 b) Verfahren
@@ -685,7 +695,7 @@ b) Verfahren
 1 Referendumsbegehren richten sich nach den Bestimmungen der Kantons-
 
 verfassung und jenen des Gesetzes über die geheimen Wahlen,
-Abstimmungen und die Volksrechte35, soweit dieses Gesetz nichts anderes
+Abstimmungen und die Volksrechte37, soweit dieses Gesetz nichts anderes
 bestimmt. Referendumsbegehren sind der «Abwasser Uri» einzureichen.
 Diese befindet mit einer anfechtbaren Verfügung über das Zustandekommen und die Gültigkeit des Referendumsbegehrens.
 2 Die «Abwasser Uri» bereitet die Referendumsabstimmung zuhanden der
@@ -711,6 +721,13 @@ Steuern
 
 Die «Abwasser Uri» ist von den Steuern befreit, die Kanton und Gemeinden
 erheben.
+37
+
+RB 2.1201
+
+13
+
+40.7011
 4. Abschnitt:
 
 Leitungsrechte, private Abwasseranlagen und
@@ -729,14 +746,6 @@ Entschädigung zu leisten.
 2 Die «Abwasser Uri» ist Eigentümerin der Sammelleitungen. Sie kann die
 
 Leitungsrechte im Grundbuch als Personaldienstbarkeit eintragen lassen.
-
-35
-
-RB 2.1201
-
-13
-
-40.7011
 Artikel 35
 
 Private Abwasseranlagen
@@ -784,24 +793,16 @@ die Standorte der Abfallanlagen und Deponien.
 3 Der Regierungsrat kann Richtlinien erlassen für die Verwertung und Depo-
 
 nierung von Aushubmaterial und mineralischen Bauabfällen.
+14
 
-4 Die zuständige Direktion36 kann für Abfallanlagen Einzugsgebiete fest-
+40.7011
+4 Die zuständige Direktion38 kann für Abfallanlagen Einzugsgebiete fest-
 
 legen und Abfälle bestimmten Anlagen zuweisen.
 
 5 Der Bau und der Betrieb von Plätzen und Anlagen für die Entsorgung, die
 
-Aufbereitung oder die Zwischenlagerung von Abfällen bedürfen einer Bewilligung des zuständigen Amts37.
-
-36
-37
-
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-
-14
-
-40.7011
+Aufbereitung oder die Zwischenlagerung von Abfällen bedürfen einer Bewilligung des zuständigen Amts39.
 6. Kapitel:
 
 SIEDLUNGSABFÄLLE
@@ -848,7 +849,15 @@ Organisation
 1 Die ZAKU hat als Organe die Generalversammlung, den Verwaltungsrat
 
 und die Revisionsstelle.
+38
+39
 
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+
+15
+
+40.7011
 2 Der Landrat regelt Einzelheiten der ZAKU in einer Verordnung, nament-
 
 lich:
@@ -860,10 +869,6 @@ c) die Art der Bekanntmachung.
 
 sammlung die Person, die die Gemeinde an der Generalversammlung
 vertritt.
-
-15
-
-40.7011
 2. Abschnitt:
 
 Gründung der Aktiengesellschaft
@@ -904,16 +909,15 @@ lagevertrag, der keiner Bestätigung der Revisionsstelle bedarf, vom Zweckverban
 a) dessen Aktiven und Passiven;
 b) alle Vertragsverhältnisse, die der Zweckverband Abfallbewirtschaftung
 Kanton Uri eingegangen ist;
+16
+
+40.7011
 c) alle Vertragsverhältnisse, die die Gemeinde Seelisberg mit dem
 Kehrichtverwertungs- Verband Nidwalden (KVV NW) und dem Zweckverband Kehrichtbeseitigung Obwalden (ZVK OW) hinsichtlich der
 Entsorgung von Siedlungsabfällen der Gemeinde Seelisberg eingegangen ist.
 2 Erfasst die Sacheinlage Grundstücke, erfordert der Eigentumsübergang
 
 die öffentliche Beurkundung und den Eintrag ins Grundbuch.
-
-16
-
-40.7011
 Artikel 45
 
 Rechtsübertragung und Liquidation des Zweckverbands
@@ -950,10 +954,17 @@ Die ZAKU:
 a) setzt in ihrem Aufgabenbereich Recht und erhebt Gebühren. Der Regierungsrat hat diese Rechtserlasse zu genehmigen. Sie sind im Amtsblatt
 zu veröffentlichen;
 b) hat das ausschliessliche Recht, Siedlungsabfälle, einschliesslich der
-Siedlungsabfälle aus Gewerbebetrieben, zu entsorgen;
+Siedlungsabfälle aus Gewerbebetrieben, zu entsorgen;;
 c) kann in ihrem Aufgabenbereich enteignen, sofern die Voraussetzungen
-nach dem kantonalen Gesetz über die Enteignung38 erfüllt sind;
+nach dem kantonalen Gesetz über die Enteignung40 erfüllt sind;
 d) kann Verträge öffentlich-rechtlicher und privat-rechtlicher Natur abschliessen;
+40
+
+RB 3.3211
+
+17
+
+40.7011
 e) kann in ihrem Aufgabenbereich Strafverfügungen erlassen.
 Artikel 48
 
@@ -964,13 +975,6 @@ a) Inhalt
 
 unterliegen der obligatorischen Volksabstimmung. Vorher dürfen die Organe
 der Gesellschaft keine Verpflichtungen Dritten gegenüber eingehen.
-38
-
-RB 3.3211
-
-17
-
-40.7011
 2 Folgende Beschlüsse der Organe der ZAKU unterstehen der fakultativen
 
 Volksabstimmung:
@@ -985,7 +989,7 @@ b) Verfahren
 1 Referendumsbegehren richten sich nach den Bestimmungen der Kantons-
 
 verfassung und jenen des Gesetzes über die geheimen Wahlen,
-Abstimmungen und die Volksrechte39, soweit dieses Gesetz nichts anderes
+Abstimmungen und die Volksrechte41, soweit dieses Gesetz nichts anderes
 bestimmt. Referendumsbegehren sind der ZAKU einzureichen. Diese
 befindet mit einer anfechtbaren Verfügung über das Zustandekommen und
 die Gültigkeit des Referendumsbegehrens.
@@ -1005,6 +1009,14 @@ Artikel 50
 Gebühren
 
 Die ZAKU erhebt für ihren Aufgabenbereich kostendeckende und verursachergerechte Gebühren.
+
+41
+
+RB 2.1201
+
+18
+
+40.7011
 Artikel 51
 
 Steuern
@@ -1022,13 +1034,6 @@ Treibgut in Stauanlagen und auf Seen
 
 Stauanlagen oder bei Wasserentnahmestellen zu beseitigen.
 
-39
-
-RB 2.1201
-
-18
-
-40.7011
 2 Treibgut ausserhalb von Stauanlagen oder Wasserentnahmestellen und
 
 auf Seen beseitigt die jeweilige Gewässereigentümerin oder der jeweilige
@@ -1046,22 +1051,35 @@ Artikel 53
 
 Zuständigkeiten
 
-1 Das zuständige Amt40 erstellt Inventare über Wasserversorgungsanlagen,
+1 Das zuständige Amt42 erstellt Inventare über Wasserversorgungsanlagen,
 
 Grundwasservorkommen und Quellen, die sich für die Trinkwasserversorgung in Notlagen eignen.
 
 2 Es erarbeitet ein Konzept für den Vollzug der Verordnung über die Sicher-
 
-stellung der Trinkwasserversorgung in Notlagen 41. Der Regierungsrat
+stellung der Trinkwasserversorgung in Notlagen 43. Der Regierungsrat
 genehmigt das Konzept und bestimmt die Organisation der Trinkwasserversorgung in Notlagen.
 3 Gestützt auf das Konzept nach Absatz 2 und im Rahmen des Bundes-
 
 rechts vollziehen die Inhaberinnen und Inhaber von Wasserversorgungsanlagen die Verordnung über die Sicherstellung der Trinkwasserversorgung in
-Notlagen42.
-4 Das Laboratorium der Urkantone informiert das zuständige Amt 43, wenn es
+Notlagen44.
+4 Das Laboratorium der Urkantone informiert das zuständige Amt 45, wenn es
 
 bei Kontrollen oder Wasseranalysen Beeinträchtigungen des Wassers oder
 Gefährdungen der Umwelt feststellt.
+
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+SR 531.32
+SR 531.32
+45
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+42
+43
+44
+
+19
+
+40.7011
 2. Abschnitt:
 
 Belastete Standorte und Altlasten
@@ -1070,26 +1088,12 @@ Artikel 54
 
 Kataster der belasteten Standorte
 
-1 Das zuständige Amt44 erstellt und führt den Kataster der belasteten Stand-
+1 Das zuständige Amt46 erstellt und führt den Kataster der belasteten Stand-
 
 orte.
 
 2 Der Kataster der belasteten Standorte ist öffentlich zugänglich.
 
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-SR 531.32
-42
-SR 531.32
-43
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-44
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-40
-41
-
-19
-
-40.7011
 3. Abschnitt:
 
 Boden
@@ -1113,7 +1117,7 @@ Artikel 56
 
 Störfallvorsorge
 
-Das zuständige Amt45 kann bei einem drohenden oder bereits eingetretenen
+Das zuständige Amt47 kann bei einem drohenden oder bereits eingetretenen
 Schadenfall Sofortmassnahmen anordnen, um einen Schadenfall zu
 vermeiden oder das Ausmass eines Schadenfalls einzudämmen.
 Artikel 57
@@ -1123,12 +1127,25 @@ a) im Allgemeinen
 
 1 Der ZAKU richtet die notwendigen Sammelstellen für wassergefährdende
 
-Flüssigkeiten46 ein, betreibt diese und sorgt für die unschädliche Verwertung
+Flüssigkeiten48 ein, betreibt diese und sorgt für die unschädliche Verwertung
 und Beseitigung solcher Flüssigkeiten.
-2 Das zuständige Amt47 hat Anlagen mit wassergefährdenden Flüssigkeiten
+2 Das zuständige Amt49 hat Anlagen mit wassergefährdenden Flüssigkeiten
 
 oder Betriebsstätten mit solchen Anlagen zu bewilligen und deren Anpassung oder Ausserbetriebnahme zu verfügen. Sie führt einen Kataster der
 Anlagen mit wassergefährdenden Flüssigkeiten und sorgt dafür, dass diese
+
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+SR 814.202
+49
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+46
+47
+48
+
+20
+
+40.7011
 Anlagen mit Tankvignetten versehen werden, wenn sie sich in vorschriftsgemässem Zustand befinden.
 Artikel 58
 
@@ -1141,31 +1158,21 @@ Flüssigkeiten sind mit einer zeitlich befristeten Tankvignette zu versehen.
 
 Mängeln dürfen nicht mehr befüllt und betrieben werden.
 
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-SR 814.202
-47
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-45
-46
-
-20
-
-40.7011
 3 Wer wassergefährdende Flüssigkeiten liefert, ist verpflichtet, das zustän-
 
-dige Amt48 zu informieren, sobald sie oder er mangelhafte Anlagen oder
+dige Amt50 zu informieren, sobald sie oder er mangelhafte Anlagen oder
 solche ohne gültige Tankvignette feststellt.
 Artikel 59
 
 Gefahrengutbeauftragte
 
-1 Die zuständigen Amtsstellen49 sorgen für den Vollzug der Gefahrgutbeauf-
+1 Die zuständigen Amtsstellen51 sorgen für den Vollzug der Gefahrgutbeauf-
 
-tragtenverordnung50.
+tragtenverordnung52.
 
 2 Der Regierungsrat bestimmt die Aufgabenteilung zwischen den zustän-
 
-digen Amtsstellen51.
+digen Amtsstellen53.
 5. Abschnitt:
 
 Luft
@@ -1174,61 +1181,54 @@ Artikel 60
 
 Allgemeine Zuständigkeiten
 
-1 Die Gemeinden vollziehen die Luftreinhalte-Verordnung 52 bei Bauten und
+1 Die Gemeinden vollziehen die Luftreinhalte-Verordnung 54 bei Bauten und
 
 Anlagen, namentlich im Baubewilligungsverfahren, soweit dieses Gesetz
 oder die darauf gestützten Vorschriften nichts anderes bestimmen.
 
-2 Das zuständige Amt53 vollzieht die Luftreinhalte-Verordnung54 bei Bauten
+2 Das zuständige Amt55 vollzieht die Luftreinhalte-Verordnung56 bei Bauten
 
-und Anlagen von Betrieben, die dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel55 unterstellt sind.
-3 Die Behörde, die nach der besonderen Gesetzgebung zuständig ist,
+und Anlagen von Betrieben, die dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel57 unterstellt sind.
 
-Verkehrsanlagen zu bauen, zu betreiben und zu unterhalten, vollzieht in
-diesem Bereich die Luftreinhalte-Verordnung56.
-4 Das zuständige Amt57 erlässt Sanierungsverfügungen und gewährt
-
-Erleichterungen, falls die Sanierung der Anlage unverhältnismässig wäre.
-5 Die zuständige Direktion58 kann Weisungen über die Kontrolle, die
-
-Messungen, die Katasterführung und die Zusammenarbeit im Bereich des
-Vollzugs der Luftreinhalte-Verordnung59 erlassen.
 Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Amt für Kantonspolizei und Amt für Umweltschutz; siehe Organisationsreglement (RB
-2.3322).
-50
-SR 741.622
-51
 Amt für Kantonspolizei und Amt für Umweltschutz; siehe Organisationsreglement (RB
 2.3322).
 52
-SR 814.318.142.1
+SR 741.622
 53
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Kantonspolizei und Amt für Umweltschutz; siehe Organisationsreglement (RB
+2.3322).
 54
 SR 814.318.142.1
 55
-SR 822.11
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
 56
 SR 814.318.142.1
 57
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-58
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-59
-SR 814.318.142.1
-48
-49
+SR 822.11
+50
+51
 
 21
 
 40.7011
+3 Die Behörde, die nach der besonderen Gesetzgebung zuständig ist,
+
+Verkehrsanlagen zu bauen, zu betreiben und zu unterhalten, vollzieht in
+diesem Bereich die Luftreinhalte-Verordnung58.
+4 Das zuständige Amt59 erlässt Sanierungsverfügungen und gewährt
+
+Erleichterungen, falls die Sanierung der Anlage unverhältnismässig wäre.
+5 Die zuständige Direktion60 kann Weisungen über die Kontrolle, die
+
+Messungen, die Katasterführung und die Zusammenarbeit im Bereich des
+Vollzugs der Luftreinhalte-Verordnung61 erlassen.
 Artikel 61
 
 Besondere Zuständigkeiten
 a) Kontrolle der Feuerungsanlagen
 
-1 Das zuständige Amt60 richtet eine wirksame Kontrolle der Feuerungsan-
+1 Das zuständige Amt62 richtet eine wirksame Kontrolle der Feuerungsan-
 
 lagen ein. Sie führt einen Kataster für Öl-, Gas- und Holzfeuerungen. Die
 Feuerungskontrollen dürfen nur von ausgebildeten Fachleuten durchgeführt
@@ -1237,7 +1237,7 @@ werden.
 
 treiber zu tragen. Die administrativen Nebenkosten werden pauschal mit
 einer kantonal einheitlichen Gebührenvignette erhoben. Das zuständige
-Amt61 regelt die Einzelheiten.
+Amt63 regelt die Einzelheiten.
 Artikel 62
 
 b) Abfallverbrennung im Freien
@@ -1246,7 +1246,7 @@ b) Abfallverbrennung im Freien
 
 rungsanlagen und im Freien.
 
-2 Die zuständige Direktion62 kann für bestimmte Gebiete das Verbrennen im
+2 Die zuständige Direktion64 kann für bestimmte Gebiete das Verbrennen im
 
 Freien einschränken oder verbieten, wenn übermässige Immissionen zu
 erwarten sind.
@@ -1254,9 +1254,29 @@ Artikel 63
 
 Massnahmenplan
 
-1 Der Regierungsrat erlässt den Massnahmenplan Luftreinhaltung 63 und
+1 Der Regierungsrat erlässt den Massnahmenplan Luftreinhaltung 65 und
 
 setzt ihn um, soweit er dazu zuständig ist. Er unterbreitet den Massnahmenplan den betroffenen Kantonen, falls der Plan deren Mitwirkung voraussetzt,
+SR 814.318.142.1
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+61
+SR 814.318.142.1
+62
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+63
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+64
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+65
+SR 814.01
+58
+59
+60
+
+22
+
+40.7011
 und stellt dem Bund die entsprechenden Anträge, wenn Massnahmen in
 dessen Zuständigkeit fallen.
 2 Die Gemeinden setzen den Massnahmenplan in ihrem Zuständigkeitsbe-
@@ -1273,19 +1293,6 @@ Sofortmassnahmen
 Der Regierungsrat kann bei einer gesundheitsgefährdenden Luftbelastung
 zeitlich begrenzte Sofortmassnahmen anordnen. Er erlässt dazu nähere
 Vorschriften in einem Reglement.
-
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-63
-SR 814.01
-60
-61
-62
-
-22
-
-40.7011
 6. Abschnitt:
 
 Lärm
@@ -1294,19 +1301,19 @@ Artikel 65
 
 Allgemeine Zuständigkeiten
 
-1 Die Gemeinden vollziehen die Lärmschutz-Verordnung 64 bei Bauten und
+1 Die Gemeinden vollziehen die Lärmschutz-Verordnung 66 bei Bauten und
 
 Anlagen, namentlich im Baubewilligungsverfahren, soweit dieses Gesetz
 oder die darauf gestützten Vorschriften nichts anderes bestimmen. Sie
 ordnen im Rahmen der Nutzungsplanung den einzelnen Nutzungszonen die
 Empfindlichkeitsstufen zu.
-2 Das zuständige Amt65 vollzieht die Lärmschutz-Verordnung66 bei Bauten
+2 Das zuständige Amt67 vollzieht die Lärmschutz-Verordnung68 bei Bauten
 
-und Anlagen von Betrieben, die dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel67 unterstellt sind.
-3 Das zuständige Amt68 erlässt Sanierungsverfügungen und gewährt
+und Anlagen von Betrieben, die dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel69 unterstellt sind.
+3 Das zuständige Amt70 erlässt Sanierungsverfügungen und gewährt
 
 Erleichterungen, falls die Sanierung der Anlage unverhältnismässig wäre.
-4 Im Rahmen des Bundesrechts erteilt das zuständige Amt 69 die kantonale
+4 Im Rahmen des Bundesrechts erteilt das zuständige Amt 71 die kantonale
 
 Zustimmung für Baubewilligungen in lärmbelasteten Gebieten. Es legt die
 Empfindlichkeitsstufen im Einzelfall fest, wenn diese im Nutzungsplan
@@ -1318,31 +1325,28 @@ Zuständigkeit bei Verkehrsanlagen
 1 Die Behörde, die nach der besonderen Gesetzgebung zuständig ist,
 
 Verkehrsanlagen zu bauen, zu betreiben und zu unterhalten, vollzieht in
-diesem Bereich die Lärmschutz-Verordnung70, sofern dieses Gesetz nicht
+SR 814.41
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+68
+SR 814.41
+69
+SR 822.11
+70
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+71
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+66
+67
+
+23
+
+40.7011
+diesem Bereich die Lärmschutz-Verordnung72, sofern dieses Gesetz nicht
 eine andere Zuständigkeit festlegt.
 2 Sie hat insbesondere bei bestehenden Verkehrsanlagen die Lärmkataster
 
 zu erstellen und nachzuführen, Sanierungsprogramme auszuarbeiten, die
 erforderlichen Sanierungen durchzuführen und die erforderlichen Schallschutzmassnahmen an bestehenden Gebäuden zu verfügen.
-
-SR 814.41
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-66
-SR 814.41
-67
-SR 822.11
-68
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-69
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-70
-SR 814.41
-64
-65
-
-23
-
-40.7011
 7. Abschnitt:
 
 Erschütterungen
@@ -1356,8 +1360,8 @@ bestimmen.
 2 Baubewilligungen für Bauten und Anlagen, die zu schädlichen oder
 
 lästigen Erschütterungen führen, dürfen nur erteilt werden, wenn das
-zuständige Amt71 zustimmt.
-3 Das zuständige Amt72 erlässt Sanierungsverfügungen und gewährt
+zuständige Amt73 zustimmt.
+3 Das zuständige Amt74 erlässt Sanierungsverfügungen und gewährt
 
 Erleichterungen, falls die Sanierung der Anlage unverhältnismässig wäre.
 4 Inhaberinnen und Inhaber von Bauten und Anlagen, die zu schädlichen
@@ -1372,35 +1376,33 @@ Artikel 68
 
 Allgemeine Zuständigkeit
 
-1 Das zuständige Amt73 vollzieht das Bundesrecht über den Strahlenschutz,
+1 Das zuständige Amt75 vollzieht das Bundesrecht über den Strahlenschutz,
 
 soweit die Kantone mit dem Vollzug beauftragt sind.
 
 2 Es führt insbesondere die notwendigen Radonmessungen durch und teilt
 
 die Gemeinden entsprechend der auf ihrem Gebiet angetroffenen Radonbelastung nach den Vorgaben des Bundes ein. Es kann gegenüber Gebäudeeigentümerinnen oder Gebäudeeigentümern Messungen anordnen.
-3 Das zuständige Amt74 ordnet im Rahmen des Bundesrechts die notwen-
 
-digen Massnahmen bei Bauten und Anlagen gegen übermässige Radonbelastung an.
-4 Baubewilligungen für Bauten und Anlagen in Gebieten mit übermässiger
-
-Radonbelastung dürfen nur erteilt werden, wenn das zuständige Amt 75
-zustimmt.
-
+SR 814.41
 Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-73
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-74
 Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
 75
 Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-71
 72
+73
+74
 
 24
 
 40.7011
+3 Das zuständige Amt76 ordnet im Rahmen des Bundesrechts die notwen-
+
+digen Massnahmen bei Bauten und Anlagen gegen übermässige Radonbelastung an.
+4 Baubewilligungen für Bauten und Anlagen in Gebieten mit übermässiger
+
+Radonbelastung dürfen nur erteilt werden, wenn das zuständige Amt 77
+zustimmt.
 Artikel 69
 
 Nichtionisierende elektromagnetische Strahlung
@@ -1408,28 +1410,53 @@ Nichtionisierende elektromagnetische Strahlung
 1 Die zuständige Baubehörde darf Bauten oder Anlagen, die zu Emissionen
 
 von nichtionisierenden elektromagnetischen Strahlen führen, nur bewilligen,
-wenn das zuständige Amt76 dem zustimmt. Zu diesem Zweck hat sie dem
-zuständigen Amt77 die Gesuchsunterlagen vor der Erteilung der Bewilligung
+wenn das zuständige Amt78 dem zustimmt. Zu diesem Zweck hat sie dem
+zuständigen Amt79 die Gesuchsunterlagen vor der Erteilung der Bewilligung
 mit den erforderlichen Angaben über die Strahlenemissionen und –
 immissionen zur Beurteilung zuzustellen.
-2 Das zuständige Amt78 kontrolliert die Einhaltung der Bestimmungen der
+2 Das zuständige Amt80 kontrolliert die Einhaltung der Bestimmungen der
 
-Verordnung über den Schutz vor nichtionisierender Strahlung 79. Es erlässt
+Verordnung über den Schutz vor nichtionisierender Strahlung 81. Es erlässt
 Sanierungsverfügungen und bewilligt Ausnahmen bei der Änderung alter
 Anlagen.
 3 Die Inhaberinnen und Inhaber von Anlagen sind verpflichtet, auf Verlangen
 
-des zuständigen Amts80 die nötigen Messungen und Abklärungen durchzuführen oder zu dulden.
-4 Das zuständige Amt81 ordnet bei Anlagen, für die in der Verordnung über
+des zuständigen Amts82 die nötigen Messungen und Abklärungen durchzuführen oder zu dulden.
+4 Das zuständige Amt83 ordnet bei Anlagen, für die in der Verordnung über
 
-den Schutz vor nichtionisierender Strahlung82 keine Grenzwerte enthalten
+den Schutz vor nichtionisierender Strahlung84 keine Grenzwerte enthalten
 sind, Emissionsbegrenzungen an. Es kann ergänzende und verschärfte
 Emissionsbegrenzungen anordnen, sofern die Immissionsgrenzwerte überschritten werden.
-5 Die zuständige Direktion83 kann Weisungen erlassen über die Kontrolle
+5 Die zuständige Direktion85 kann Weisungen erlassen über die Kontrolle
 
 und die Meldepflicht bei neuen und bei der Änderung bestehender Anlagen,
 die zu Emissionen von nichtionisierenden elektromagnetischen Strahlen
 führen.
+
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+78
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+79
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+80
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+81
+SR 814.710
+82
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+83
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+84
+SR 814.710
+85
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+76
+77
+
+25
+
+40.7011
 9. Abschnitt:
 
 Schall-, Laser- und Lichtschutz
@@ -1438,38 +1465,13 @@ Artikel 70
 
 Schall- und Laserschutz
 
-1 Das zuständige Amt84 vollzieht die Bestimmungen der Schall- und Laser-
+1 Das zuständige Amt86 vollzieht die Bestimmungen der Schall- und Laser-
 
-verordnung85.
+verordnung87.
 
 2 Es kann bei übermässigen Schall- und Laserbelastungen unmittelbar
 
 Schutzmassnahmen anordnen.
-
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-78
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-79
-SR 814.710
-80
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-81
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-82
-SR 814.710
-83
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-84
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-85
-SR 814.49
-76
-77
-
-25
-
-40.7011
 Artikel 71
 
 Lichtschutz
@@ -1482,8 +1484,8 @@ bestimmen.
 2 Baubewilligungen für Bauten und Anlagen, die zu schädlichen oder
 
 lästigen Lichteinwirkungen führen, dürfen nur erteilt werden, wenn das
-zuständige Amt86 zustimmt.
-3 Das zuständige Amt87 erlässt Sanierungsverfügungen und gewährt
+zuständige Amt88 zustimmt.
+3 Das zuständige Amt89 erlässt Sanierungsverfügungen und gewährt
 
 Erleichterungen, falls die Sanierung der Anlage unverhältnismässig wäre.
 4 Inhaberinnen und Inhaber von Bauten und Anlagen, die zu schädlichen
@@ -1495,42 +1497,41 @@ Artikel 72
 
 Zuständigkeiten
 
-1 Das Labor der Urkantone vollzieht das Chemikaliengesetz 88 und das
+1 Das Labor der Urkantone vollzieht das Chemikaliengesetz 90 und das
 
-Gentechnikgesetz89, sofern dieses Gesetz oder die darauf gestützten
+Gentechnikgesetz91, sofern dieses Gesetz oder die darauf gestützten
 Ausführungsbestimmungen keine besonderen Zuständigkeiten festlegen. Es
-informiert das zuständige Amt90 über die Ergebnisse der Vollzugskontrolle.
+informiert das zuständige Amt92 über die Ergebnisse der Vollzugskontrolle.
 2 Der Regierungsrat kann in einem Reglement abweichende Zuständig-
 
 keiten festlegen.
 
-3 Die Behörde, die nach der besonderen Gesetzgebung zuständig ist,
-
-Verkehrsanlagen zu betreiben und zu unterhalten, erstellt ein Routenverzeichnis, das aufzeigt, welche Auftaumittel sie im Sinne des Chemikalienrechts wo und in welchem Ausmass verwenden will. Das Verzeichnis ist
-vom zuständigen Amt91 zu genehmigen.
-4 Das für die Landwirtschaft zuständige Amt92 bietet für die Verwendung von
-
-Pflanzenbehandlungsmitteln, von Düngern und diesen gleichgestellten
-Erzeugnissen eine Fachberatung an.
-
 Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+SR 814.49
 88
-SR 813.1
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
 89
-SR 814.91
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
 90
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+SR 813.1
 91
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+SR 814.91
 92
-Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
 86
 87
 
 26
 
 40.7011
+3 Die Behörde, die nach der besonderen Gesetzgebung zuständig ist,
+
+Verkehrsanlagen zu betreiben und zu unterhalten, erstellt ein Routenverzeichnis, das aufzeigt, welche Auftaumittel sie im Sinne des Chemikalienrechts wo und in welchem Ausmass verwenden will. Das Verzeichnis ist
+vom zuständigen Amt93 zu genehmigen.
+4 Das für die Landwirtschaft zuständige Amt94 bietet für die Verwendung von
+
+Pflanzenbehandlungsmitteln, von Düngern und diesen gleichgestellten
+Erzeugnissen eine Fachberatung an.
 11. Abschnitt: Umweltverträglichkeitsprüfung
 Artikel 73
 
@@ -1557,8 +1558,8 @@ Gebühren
 
 Gebühren für Amtshandlungen, Verfügungen und Dienstleistungen nach
 diesem Gesetz oder darauf gestützter Ausführungsbestimmungen richten
-sich nach der kantonalen Gebührenverordnung 93 und dem dazugehörigen
-Reglement94.
+sich nach der kantonalen Gebührenverordnung 95 und dem dazugehörigen
+Reglement96.
 Artikel 76
 
 Gesetzliches Grundpfand
@@ -1567,7 +1568,20 @@ Gesetzliches Grundpfand
 
 Grundeigentümer als verursachende Person rechtskräftig auferlegt worden
 sind, besteht zugunsten der Rechtsperson, für die die verfügende Behörde
-handelt, ein gesetzliches Pfandrecht nach Artikel 836 ZGB95 an den betreffenden Grundstücken.
+
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+RB 3.2512
+96
+RB 3.2521
+93
+94
+95
+
+27
+
+40.7011
+handelt, ein gesetzliches Pfandrecht nach Artikel 836 ZGB97 an den betreffenden Grundstücken.
 2 Das gesetzliche Pfandrecht entsteht mit der Rechtskraft der Kostenverfü-
 
 gung ohne Eintragung im Grundbuch. Pfandrechte, die zu diesem Zeitpunkt
@@ -1579,17 +1593,6 @@ dieser Frist keinen Eintrag im Grundbuch verlangt.
 4 Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf
 
 dem sie durchgeführt werden muss, ein den übrigen Pfandrechten im Rang
-
-RB 3.2512
-RB 3.2521
-95
-SR 210
-93
-94
-
-27
-
-40.7011
 vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die
 Dauer von zwei Jahren seit Fälligkeit der Kostenverfügung.
 Artikel 77
@@ -1620,7 +1623,7 @@ Verfahren und Rechtsmittel
 1 Soweit dieses Gesetz oder die darauf gestützten Vorschriften nichts
 
 anderes bestimmen, richten sich das Verfahren und der Vollzug nach der
-Verordnung über die Verwaltungsrechtspflege96.
+Verordnung über die Verwaltungsrechtspflege98.
 2 Übertragen der Kanton, die Gemeinden oder die gemeinsamen Rechts-
 
 träger Dritten hoheitliche Befugnisse, sind deren Verfügungen direkt mit
@@ -1629,26 +1632,25 @@ Verwaltungsbeschwerde beim Regierungsrat anfechtbar.
 3 Die zuständigen Behörden koordinieren ihre Massnahmen zum Schutze
 
 der Umwelt und ihre Verfügungen mit den anderen betroffenen Behörden.
-Artikel 80
-
-Behördenbeschwerde und Parteirechte
-
-1 Die zuständige Direktion97 kann Verfügungen der Gemeinden, der gemein-
-
-samen Rechtsträger oder Dritter, die sich auf dieses Gesetz oder auf
-dessen Ausführungsbestimmungen stützen, mit den ordentlichen Rechtsmitteln anfechten. Solche Verfügungen sind ihr gleichzeitig wie den Betroffenen
-mitzuteilen.
-
-96
 97
+98
 
+SR 210
 RB 2.2345
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
 
 28
 
 40.7011
-2 Die zuständige Direktion98 kann im Strafverfahren Parteirechte ausüben.
+Artikel 80
+
+Behördenbeschwerde und Parteirechte
+
+1 Die zuständige Direktion99 kann Verfügungen der Gemeinden, der gemein-
+
+samen Rechtsträger oder Dritter, die sich auf dieses Gesetz oder auf
+dessen Ausführungsbestimmungen stützen, mit den ordentlichen Rechtsmitteln anfechten. Solche Verfügungen sind ihr gleichzeitig wie den Betroffenen
+mitzuteilen.
+2 Die zuständige Direktion100 kann im Strafverfahren Parteirechte ausüben.
 
 Ihr sind alle Polizeirapporte, die sich auf dieses Gesetz oder dessen Ausführungsbestimmungen stützen, umgehend zuzustellen. Die betreffenden
 Verfügungen und Urteile der Strafbehörden sind der zuständigen Direktion
@@ -1684,19 +1686,21 @@ Artikel 84
 
 Ersatzvornahme gegenüber Behörden
 
-Unterlässt es die zuständige Behörde, die Befugnisse und Verantwortlichkeiten nach diesem Gesetz oder dessen Ausführungsbestimmungen ausreichend und rechtzeitig wahrzunehmen, kann die zuständige Direktion 99 auf
-deren Kosten Ersatzmassnahmen verfügen. Sie hat die betroffene Behörde
-vorher anzuhören und ihr eine Frist zu setzen, um ihre Pflichten wahrzunehmen.
+Unterlässt es die zuständige Behörde, die Befugnisse und Verantwortlichkeiten nach diesem Gesetz oder dessen Ausführungsbestimmungen ausrei-
 
-98
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB
+2.3322).
 99
 
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+100
 
 29
 
 40.7011
+chend und rechtzeitig wahrzunehmen, kann die zuständige Direktion 101 auf
+deren Kosten Ersatzmassnahmen verfügen. Sie hat die betroffene Behörde
+vorher anzuhören und ihr eine Frist zu setzen, um ihre Pflichten wahrzunehmen.
 Artikel 85
 
 Enteignung
@@ -1724,7 +1728,7 @@ Artikel 87
 
 Ausführungsbestimmungen
 
-1 Der Landrat erlässt die Verordnungen100, die dieses Gesetz verlangt.
+1 Der Landrat erlässt die Verordnungen102, die dieses Gesetz verlangt.
 2 Der Regierungsrat vollzieht dieses Gesetz. Er ordnet das Nähere in einem
 
 Reglement.
@@ -1740,8 +1744,19 @@ Artikel 89
 
 …
 
+103
+
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB
+2.3322).
+102
+RB 40.7015
+103
+Die Änderungen wurden in den entsprechenden Erlass eingefügt.
 101
 
+30
+
+40.7011
 Artikel 90
 
 Übergangsbestimmungen
@@ -1750,16 +1765,6 @@ a) «Abwasser Uri»
 1 Die Aktiengesellschaft für die Abwasserentsorgung ist bis am 1. Juli 2007
 
 zu gründen. Am 1. Januar 2008 muss ihr Abwasserreglement in Kraft sein.
-
-100
-101
-
-RB 40.7015
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-
-30
-
-40.7011
 Bis am 1. Januar 2010 ist die Sachübernahme der Abwasseranlagen abgeschlossen.
 2 Die Gemeinden erheben bis am 31. Dezember 2007 nach ihren Rechts-
 
@@ -1787,7 +1792,7 @@ Artikel 24 Absatz 7 verbleibt, für die Tilgung allfälliger Schulden im
 Abwasserbereich und für die Zeichnung ihrer Aktien bei der «Abwasser
 Uri». Sie lösen diese Spezialfinanzierungen bis am 31. Dezember 2011 auf
 und führen die verbleibenden Mittel dem ordentlichen Gemeindehaushalt
-zu.102
+zu.104
 Artikel 91
 
 b) ZAKU
@@ -1803,7 +1808,7 @@ diesem Gesetz.
 
 Fassung gemäss VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
 (AB vom 7. Januar 2011).
-102
+104
 
 31
 
@@ -1812,9 +1817,9 @@ Artikel 92
 
 c) Kantonsbeiträge
 
-Bis 31. Dezember 2007 richten sich die Kantonsbeiträge nach dem bisherigen Recht103. Nach diesem Zeitpunkt werden keine Kantonsbeiträge mehr
+Bis 31. Dezember 2007 richten sich die Kantonsbeiträge nach dem bisherigen Recht105. Nach diesem Zeitpunkt werden keine Kantonsbeiträge mehr
 zugesichert.
-Artikel 92a104 d) Übernahme von Abwasseranlagen
+Artikel 92a106 d) Übernahme von Abwasseranlagen
 Die Übernahme von Abwasseranlagen Dritter, für die die oder der Dritte als
 bisherige Eigentümerin oder als bisheriger Eigentümer bis am
 31. Dezember 2009 die Übernahme durch die Abwasser Uri verlangt hat,
@@ -1825,9 +1830,9 @@ Inkrafttreten
 
 1 Dieses Gesetz unterliegt der Volksabstimmung. Es ist, soweit erforderlich,
 
-vom Bund zu genehmigen105.
+vom Bund zu genehmigen107.
 
-2 Der Regierungsrat bestimmt, wann es in Kraft tritt106.
+2 Der Regierungsrat bestimmt, wann es in Kraft tritt108.
 
 Im Namen des Volkes
 Der Landammann: Dr. Markus Stadler
@@ -1835,13 +1840,40 @@ Der Kanzleidirektor: Dr. Peter Huber
 
 Gesetz vom 27. September 1981 über den Gewässerschutz und Verordnung vom
 21. September 1983 über den Gewässerschutz
-104
+106
 Eingefügt durch VA vom 13. Februar 2011; in Kraft gesetzt auf den 1. Dezember 2009
 (AB vom 7. Januar 2011).
-105
+107
 Vom Bund genehmigt am 21. Mai 2007.
-106
+108
 Vom Regierungsrat in Kraft gesetzt auf den 1. Juni 2007 (AB vom 22. Juni 2007).
-103
+105
 
 32
+
+40.7011
+Änderungen
+Datum Erlass /
+Änderung
+11. März 2007
+11. März 2007
+8. Januar 2014
+26. September 2021
+
+Amtsblatt des Kantons
+Uri
+AB 01.12.2006, Seite 1640
+AB 09.07.2021, Seite 1096
+
+Geänderte Artikel
+
+Art. 15 Abs. 1
+
+Inkrafttreten /
+Stand ab
+1. Juni 2007
+19. Februar 2009
+1. Dezember 2009
+1. Januar 2022
+
+33
