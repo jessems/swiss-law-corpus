@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.511"
 title: "Ausführungsbestimmungen zum Geoinformationsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70327/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/236732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13888"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 131.511
 Ausführungsbestimmungen
 zum Geoinformationsgesetz
-vom 18. Dezember 2012 (Stand 1. Januar 2013)
+(AB kGeoIG)
+vom 18. Dezember 2012 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 22 Absatz 1 des kantonalen Geoinformationsgesetzes
 vom 1.Juli 20111) und Artikel 17b Absatz 2 der Verordnung über das
@@ -80,7 +81,8 @@ a.
 Koordination der Erhebung, Beschaffung, Nutzung und Weitergabe
 von Geodaten und Beratung in technischen Fragen;
 b.
-Fachliche Vertretung der Anliegen des Kantons Obwalden gegenüber dem Bund, den Gemeinden und Dritten und Mitwirkung bei gemeinsamen Projekten;
+Fachliche Vertretung der Anliegen des Kantons Obwalden gegenüber dem Bund, den Gemeinden und Dritten und Mitwirkung bei
+gemeinsamen Projekten;
 c.
 Leitung der Plattform für kantonale GIS-Anwender, Sicherstellen des
 Austausches von Informationen innerhalb des Kantons zwischen
@@ -105,8 +107,9 @@ Art. 4
 Geobasisdatenkatalog
 a. Allgemeines
 
-Der Katalog der Geobasisdaten des Bundesrechts ist in Anhang 1 auf geführt, der Geobasisdatenkatalog des kantonalen Rechts wird in Anhang
-2 angeführt. Die Geobasisdaten müssen nicht flächendeckend für alle Gemeinden vorhanden sein.
+Der Katalog der Geobasisdaten des Bundesrechts ist in Anhang 1 aufgeführt, der Geobasisdatenkatalog des kantonalen Rechts wird in Anhang
+2 angeführt. Die Geobasisdaten müssen nicht flächendeckend für alle
+Gemeinden vorhanden sein.
 
 2
 
@@ -148,9 +151,9 @@ Eigentümerabfrage
 
 1
 
-Registrierte Nutzer des Geoinformationssystems können den Namen
-und den Vornamen der Grundeigentümerschaft und deren Eigentumsform
-einer Parzelle abfragen. Serienabfragen sind nicht gestattet.
+Nutzerinnen und Nutzer des Geoinformationssystems können den Namen und den Vornamen sowie die Adresse der Grundeigentümerschaft
+und deren Eigentumsform eines Grundstücks abfragen. Serienabfragen
+sind nicht gestattet. *
 2
 
 Auf die Daten des Grundbuchs darf nur im Rahmen der Bundesgesetzgebung zugegriffen werden.
@@ -181,7 +184,9 @@ Entscheide, die zum Inhalt des ÖREB-Katasters gehören, sind der GISGeschäftss
 rechtskräftig sind.
 2
 
-Die zuständige Fachstelle leitet die Daten über die Änderung des ÖREB-Katasters raschmöglichst, spätestens jedoch innerhalb von einem Monat seit Rechtskraft an die GIS-Geschäftsstelle. Das Datenaustauschformat muss den anerkannten Normen (INTERLIS) entsprechen.
+Die zuständige Fachstelle leitet die Daten über die Änderung des
+ÖREB-Katasters raschmöglichst, spätestens jedoch innerhalb von einem
+Monat seit Rechtskraft an die GIS-Geschäftsstelle. Das Datenaustauschformat muss den anerkannten Normen (INTERLIS) entsprechen.
 3
 
 Die Nachführung des ÖREB-Katasters erfolgt so bald als möglich, spätestens jedoch innerhalb eines Monats seit der Zustellung der Daten an
@@ -209,8 +214,8 @@ a. Grundsätze
 Registrierte Benützer haben für den Zugriff auf Daten der Berechtigungsstufe B und für die Nutzung von Geodiensten eine Gebühr zu entrichten.
 2
 
-Die Gebührenpflicht für den Zugang zu den Daten des Geoinformationssystems und des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster) richtet sich nach Art. 17 Abs. 1 des
-kantonalen Geoinformationsgesetzes4).
+Die Gebührenpflicht für den Zugang zu den Daten des Geoinformationssystems und des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster) richtet sich nach Art. 17 Abs. 1 des kantonalen
+Geoinformationsgesetzes4).
 3
 
 Die Gebühren für Dienstleistungen, die im Tarif nicht aufgeführt sind,
@@ -256,7 +261,8 @@ b. für digitale Erzeugnisse
 
 1
 
-Für den digitalen Datenbezug wird folgende Nutzungsgebühr pro Gemeinde erhoben (Beträge in Fr.):
+Für den digitalen Datenbezug wird folgende Nutzungsgebühr pro
+Gemeinde erhoben (Beträge in Fr.):
 Für eine Fläche
 
 Grundgebühr
@@ -385,11 +391,18 @@ vom 2. November 19998) werden aufgehoben.
 Art. 21
 1
 
-8)
-
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 2013 in Kraft.
+
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2012, 81
+Ursprüngliches Inkrafttreten: 1. Januar 2013
+Geändert durch:
+- Nachtrag vom 30. November 2021, in Kraft seit 1. Januar 2022 (OGS
+2021, 46)
+
+8)
 
 OGS 1999, 108
 7
@@ -408,14 +421,19 @@ Element
 Fundstelle
 
 18.12.2012
+30.11.2021
 
 01.01.2013
+01.01.2022
 
 Erlass
+Art. 7 Abs. 1
 
 Erstfassung
+geändert
 
 OGS 2012, 81
+OGS 2021, 46
 
 8
 
@@ -433,30 +451,38 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 7 Abs. 1
 
 18.12.2012
+30.11.2021
 
 01.01.2013
+01.01.2022
 
 Erstfassung
+geändert
 
 OGS 2012, 81
+OGS 2021, 46
 
 9
 
 131.511
-Anhang 1
-Geobasisdaten des Bundesrechts (Art. 1 Abs. 1 Geoinformationsverordnung) 1
-Zugangsberechtigung
-ID
 
-[A, B, C siehe Legende]
+Anhang 1
+
+Geobasisdaten des Bundesrechts (Art. 1 Abs. 1 Geoinformationsverordnung)1
+Bezeichnung
+
+Zugangs-
+
+ID
 
 [1]
 
-1
+[A, B, C siehe Legende]
 
-Kanton
+2
 
 Gemeinde
 
@@ -465,15 +491,19 @@ Gemeinde
 [8]
 
 [2]
+7 Grundbuch: öffentlich zugängliche Informationen
+
+1
+
+Kanton
 
 Downloaddienst
 
-Bezeichnung
+berechtigung
 
 [14]
 
-7 Grundbuch: öffentlich zugängli- GB
-che Informationen
+GB
 
 A
 
@@ -482,99 +512,113 @@ eGRISDM
 
 B
 
-14 Strassenverkehrszählung
-nales und lokales Netz
+14 Strassenverkehrszählung regionales und lokales Netz
 
-regio- ARV
+TBA2
 
 A
 
 X
 
-17 Inventar der historischen Ver- AKS
-kehrswege der Schweiz regional
+17 Inventar der historischen Verkehrswege der Schweiz regional
 und lokal
 
+AKS
+
 A
 
 X
 
-23 Übrige Biotope von regionaler WAN
+23 Übrige Biotope von regionaler
 und lokaler Bedeutung
 
+WAN
+
 A
 
 X
 
-26 Kantonales Inventar der Auenge- WAN
-biete von nationaler, regionaler
+26 Kantonales Inventar der Auengebiete von nationaler, regionaler
 und lokaler Bedeutung
 
-A
-
-X
-
-27 Kantonales Inventar der Hoch- WAN
-und Übergangsmoore von nationaler, regionaler und lokaler
-Bedeutung
+WAN
 
 A
 
 X
 
-28 Kantonales Inventar der Flach- WAN
-moore von nationaler, regionaler
-und lokaler Bedeutung
+27 Kantonales Inventar der Hochund Übergangsmoore von
 
-A
-
-X
-
-29 Kantonales Inventar der Amphi- WAN
-bienlaichgebiete von nationaler,
-regionaler und lokaler Bedeutung
-
-A
-
-X
-
-51 Plan für das Grundbuch (amtliche AV
-Vermessung)
-
-A
-
-X
-
-52 Basisplan-AV-CH (amtliche Ver- AV
+WAN
 
 A
 
 X
 
 SR 510.620
+Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den
+1. Januar 2023 angepasst (OGS 2022, 25). Die Anpassung wurde im ganzen Anhang vorgenommen.
 
 131.511
-messung)
-54 Fixpunkte
-sung)
 
-(amtliche
+nationaler, regionaler und lokaler
+Bedeutung
+28 Kantonales Inventar der Flachmoore von nationaler, regionaler
+und lokaler Bedeutung
 
-Vermes- AV
-
-A
-
-X
-
-55 Bodenbedeckung (amtliche Ver- AV
-messung)
+WAN
 
 A
 
 X
 
-56 Einzelobjekte (amtliche Vermes- AV
-sung)
+29 Kantonales Inventar der Amphibienlaichgebiete von nationaler,
+regionaler und lokaler Bedeutung
+
+WAN
+
+A
+
+X
+
+51 Plan für das Grundbuch (amtliche
+Vermessung)
+
+AV
+
+A
+
+X
+
+52 Basisplan-AV-CH (amtliche
+Vermessung)
+
+AV
+
+A
+
+X
+
+54 Fixpunkte (amtliche Vermessung)
+
+AV
+
+A
+
+X
+
+55 Bodenbedeckung (amtliche
+Vermessung)
+
+AV
+
+A
+
+X
+
+56 Einzelobjekte (amtliche Vermessung)
+
+AV
 
 A
 
@@ -588,81 +632,85 @@ A
 
 X
 
-58 Nomenklatur (amtliche Vermes- AV
-sung)
+58 Nomenklatur (amtliche Vermessung)
+
+AV
 
 A
 
 X
 
-59 Liegenschaften
-messung)
-
-Ver- AV
-
-A
-
-X
-
-(amtliche AV
-
-A
-
-X
-
-61 Dauernde Bodenverschiebungen AV
-(amtliche Vermessung)
-
-A
-
-X
-
-62 Hoheitsgrenzen
-messung)
-
-Ver- AV
-
-A
-
-X
-
-63 Administrative Einteilungen (amt- AV
-liche Vermessung)
-
-A
-
-X
-
-64 Rohrleitungen (amtliche Vermes- AV
-sung)
-
-A
-
-X
-
-(amtliche
-
-60 Gebäudeadressen
+59 Liegenschaften (amtliche
 Vermessung)
 
-(amtliche
-
-66 Inventar Trinkwasserversorgung [UM]
-in Notlagen
-67 Velowegnetze
-
-Gemein
-meinden
-
-C
-
-ARV
+AV
 
 A
 
 X
 
-gemäss LW
+60 Gebäudeadressen (amtliche
+Vermessung)
+
+AV
+
+A
+
+X
+
+61 Dauernde Bodenverschiebungen
+(amtliche Vermessung)
+
+AV
+
+A
+
+X
+
+62 Hoheitsgrenzen (amtliche
+Vermessung)
+
+AV
+
+A
+
+X
+
+63 Administrative Einteilungen (amtliche Vermessung)
+
+AV
+
+A
+
+X
+
+131.511
+
+3
+
+64 Rohrleitungen (amtliche Vermessung)
+
+AV
+
+A
+
+66 Inventar Trinkwasserversorgung
+in Notlagen
+
+[UM]
+
+67 Velowegnetze
+
+TBA
+ARE3
+
+A
+
+X
+
+68 Fruchtfolgeflächen gemäss Sachplan FFF
+
+LW
 
 A
 
@@ -670,13 +718,13 @@ X
 
 69 Kantonaler Richtplan
 
-ARV
+ARE
 
 A
 
 73A Kantonale Nutzungsplanung
 
-ARV
+ARE
 
 A
 
@@ -684,52 +732,7 @@ X
 
 73B Kommunale Nutzungsplanung
 
-[ARV]
-
-Gemein
-meinden
-
-A
-
-X
-
-74 Stand der Erschliessung
-
-[ARV]
-
-Gemein
-meinden
-
-A
-
-X
-
-76A Kantonale Planungszonen
-
-ARV
-
-A
-
-X
-
-76B Kommunale Planungszonen
-
-[ARV]
-
-A
-
-X
-
-68 Fruchtfolgeflächen
-Sachplan FFF
-
-Gemein
-
-131.511
-meinden
-79 Fuss- und Wanderwegnetze
-
-ARV
+[ARE]
 
 Gemeinden
 
@@ -737,20 +740,73 @@ A
 
 X
 
-81 Hochwasserschutz
-und
-- NGF
-sicherheit (weitere Erhebungen)
+74 Stand der Erschliessung
+
+[ARE]
+
+Gemeinden
 
 A
 
-100 Einschränkungen für die Binnen- SJD
-schifffahrt
+X
+
+76A Kantonale Planungszonen
+
+ARE
 
 A
 
-113 Risikokataster (Erhebungen der UM
+X
+
+76B Kommunale Planungszonen
+
+[ARE]
+
+Gemeinden
+
+A
+
+X
+
+79 Fuss- und Wanderwegnetze
+
+ARE
+
+Gemeinden
+
+A
+
+X
+
+81 Hochwasserschutz und -sicherheit (weitere Erhebungen)
+
+NGF
+
+A
+
+100 Einschränkungen für die Binnenschifffahrt
+
+SSD
+
+A
+
+Gemeinden
+
+X
+
+C
+
+X
+
+Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den
+1. Januar 2023 angepasst (OGS 2022, 25). Die Anpassung wurde im ganzen Anhang vorgenommen.
+
+131.511
+
+113 Risikokataster (Erhebungen der
 Kantone)
+
+UM
 
 B
 
@@ -770,45 +826,41 @@ A
 
 X
 
-116 Kataster der belasteten Standor- UM
-te
+116 Kataster der belasteten Standorte
+
+UM
 
 A
 
 X
 
-122 Kantonale Erhebungen der Luft- UM
-belastung (Messnetze)
+122 Kantonale Erhebungen der Luftbelastung (Messnetze)
+
+UM
 
 A
 
 X
 
-125 Ergebnisse Kantonale Überwa- UM
-chung Bodenbelastung
+125 Ergebnisse Kantonale Überwachung Bodenbelastung
+
+UM
 
 A
 
-128 Regionale
-nung REP
+128 Regionale Entwässerungsplanung REP
 
-Entwässerungspla- UM
-
-A
-
-X
-
-129 Kommunale
-nung GEP
-
-Entwässerungspla- [UM]
+UM
 
 A
 
 X
 
-Gemein
-meinden
+129 Kommunale Entwässerungsplanung GEP
+
+[UM]
+
+A
 
 X
 
@@ -830,39 +882,43 @@ X
 
 132 Grundwasserschutzareale
 
+UM
+
+A
+
 X
+
+134 Wasserqualität (weitere Erhebungen)
+
+UM
+
+B
+
+136 Hydrologische Verhältnisse (weitere Erhebungen)
 
 UM
 
 A
 
-134 Wasserqualität (weitere Erhebun- UM
-gen)
+138 Trinkwasserversorgung (Wasserversorgungsatlas)
+
+UM
 
 B
 
-136 Hydrologische Verhältnisse (wei- UM
-tere Erhebungen)
+139 Inventar über Grundwasservorkommen und Wasserversorgungsanlagen (Wasserversorgungsatlas)
+
+UM
 
 A
 
-138 Trinkwasserversorgung (Wasser- UM
-versorgungsatlas)
+140 Inventar der bestehenden Wasserentnahmen
 
-B
-
-139 Inventar über Grundwasservor- UM
-kommen
-und
-Wasserversorgungsanlagen
-(Wasserversorgungsatlas)
+UM
 
 A
 
-140 Inventar der bestehenden Was- UM
-serentnahmen
-
-A
+Gemeinden
 
 X
 
@@ -873,34 +929,32 @@ und -anreicherungsanlagen
 
 A
 
-144A Lärmbelastungskataster für Kan- HTA UM
-tonsstrassen
+144A Lärmbelastungskataster für Kantonsstrassen
+
+TBA UM
 
 A
 
-X
+144B Lärmbelastungskataster für Gemeindestrassen
 
-144B Lärmbelastungskataster für Ge- [HTA]
-meindestrassen
+[TBA]
 [UM]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
-145 Lärmempfindlichkeitsstufen
+145 Lärmempfindlichkeitsstufen (in
 Nutzungszonen)
 
-Gemein
-meinden
+[UM]
+[ARE]
+
+Gemeinden
 
 A
 
 X
-
-(in [UM]
-[ARV]
 
 151 Rebbaukataster
 
@@ -926,35 +980,42 @@ A
 
 X
 
+154 Gebietsüberwachung Schadorganismen
+
+LW , UM
+
 A
 
 X
-
-154 Gebietsüberwachung
-ganismen
-
-Schador- LW , UM
 
 156 Waldfeststellungen
 
 WAN
 
+A
+
 157 Waldgrenzen (in Bauzonen)
 
 WAN
+
+A
+
+X
 
 159 Waldabstandslinien
 
 WAN
 
 A
-A
 
 X
 
-A
+Gemeinde
 
 X
+
+ARV
+160 Waldreservate
 
 WAN
 
@@ -962,8 +1023,9 @@ A
 
 X
 
-161 Forstliche Planung (Standortver- WAN
-hältnisse, Waldfunktionen)
+161 Forstliche Planung (Standortverhältnisse, Waldfunktionen)
+
+WAN
 
 A
 
@@ -1005,6 +1067,8 @@ A
 
 X
 
+131.511
+
 182 Radondatenbank
 
 Laburk
@@ -1014,57 +1078,47 @@ B
 183 Stromversorgungssicherheit:
 Netzgebiete
 
-HTA
+ARE
 
 A
 
 X
 
-Ausnahmetransport- HTA
+184 Kantonale Ausnahmetransportrouten
+
+TBA
 
 A
 
 X
-
-ARV
-160 Waldreservate
-
-184 Kantonale
-routen
 
 185 Rodungen und Rodungsersatz
-186 Trockenwiesen
-(Tww)
-
-und
-
-Gemeinde
 
 WAN
 
 A
 
-–weiden WAN
+186 Trockenwiesen und –weiden
+(Tww)
+
+WAN
 
 A
 
 187 Pärke von nationaler Bedeutung
 
-ARV
+ARE
 
 A
 
 188 Kantonales Inventar der Kulturgü- AKS
+ter von regionaler und lokaler Bedeutung
 
 A
 
-131.511
-ter von regionaler und lokaler
-Bedeutung
-189 Kantonales Inventar der Tro- WAN
-ckenwiesen und –weiden von
-nationaler, regionaler und lokaler
-Bedeutung
+189 Kantonales Inventar der Trockenwiesen und –weiden von nationaler, regionaler und lokaler Bedeutung
+
+WAN
 
 A
 
@@ -1078,49 +1132,56 @@ A
 
 X
 
-191 Planung der Revitalisierung von NGF
+191 Planung der Revitalisierung von
 Gewässern
 
+NGF
+
 A
 
 X
 
-192 Planung und Berichterstattung UM
+192 Planung und Berichterstattung
 der Sanierung Wasserkraft
 
+UM
+
 A
 
-194 Stauanlagen
+194 Stauanlagen unter kantonaler
 Aufsicht
 
-A
-
-X
+NGF
 
 A
 
 X
-
-unter
-
-kantonaler NGF
 
 195 Ruhezonen für Wildtiere
 
 WAN
 
+A
+
+X
+
 131.511
 Anhang 2
+
 Geobasisdaten des kantonalen Rechts
 
+(GeoIG Art. 8 Abs.
+1)
+(GeoIG Art. 3)
+(Art. 12 Abs. 1
+Bst. b kGeoIG)
+
+ID
 (Art. 12 Abs. 1 Bst. a kGeoIG)
 
 [1]
 
-(Art. 12 Abs. 1
-Bst. b kGeoIG)
-[in Klammern:
-zuständige Stelle
+[in Klammern: zuständige Stelle
 Bund/Kanton]
 Kanton
 
@@ -1132,18 +1193,11 @@ Gemeinde
 
 [2]
 
+[A, B, C siehe Legende]
 Downloaddienst
 
-ID
-
-(GeoIG Art. 8 Abs.
-1)
-
-[A, B, C siehe Legende]
-
-(GeoIG Art. 3)
-
 Zuständige Stelle
+
 Zugangs-berechtigung
 
 Bezeichnung
@@ -1169,8 +1223,7 @@ AV
 A
 
 4-OW Fixpunkte LFP2, HFP2, LFP3,
-HFP3 (amtliche Vermessung),
-Erweiterungen und Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
+HFP3 (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
 (Erweiterung von 54)
 
 AV
@@ -1179,7 +1232,8 @@ A
 
 X
 
-5-OW Bodenbedeckung (amtliche Vermessung), Erweiterungen und
+5-OW Bodenbedeckung (amtliche
+Vermessung), Erweiterungen und
 Mehranforderungen gemäss
 DM.01-AV-UR-SZ-OW-NW
 (Erweiterung von 55)
@@ -1190,6 +1244,7 @@ A
 
 X
 
+131.511
 6-OW Einzelobjekte (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AVUR-SZ-OW-NW
 (Erweiterung von 56)
 
@@ -1199,9 +1254,7 @@ A
 
 X
 
-131.511
-7-OW Höhen (amtliche Vermessung),
-Erweiterungen und Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
+7-OW Höhen (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM.01-AV-UR-SZOW-NW
 (Erweiterung von 57)
 
 AV
@@ -1258,41 +1311,36 @@ B
 
 GB
 
-14-OW Schätzungsperimeter Bodenverbesserungsgenossenschaften
+A
 
-[STV]
+14-OW Schätzungsperimeter Bodenverbes- [STV]
+serungsgenossenschaften
 
-Gemein
-meinden
+Gemeinden
 
 A
 
+131.511
 15-OW Schätzungsperimeter Flurgenossenschaften
 
 [STV]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
 16-OW Schätzungsperimeter Strassen- und [STV]
 Erschliessungsgenossenschaften
 
-Gemein
-meinden
+Gemeinden
 
 A
 
-A
-
-131.511
 17-OW Schätzungsperimeter Wuhrgenossenschaften
 
 [STV]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
@@ -1300,23 +1348,21 @@ A
 
 [AKS]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
-20-OW Geschützte Kulturobjekte nationaler AKS
+20-OW Geschützte Kulturobjekte nationaler
 und regionaler Bedeutung
 
-A
+AKS
 
 21-OW Geschützte Kulturobjekte lokaler
 Bedeutung
 
 [AKS]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
@@ -1324,8 +1370,7 @@ A
 
 [AKS]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
@@ -1359,19 +1404,24 @@ A
 
 29-OW Verkehrsrichtpläne der Gemeinden
 
-[ARV]
-
-Gemein
-meinden
+[ARE]
 
 A
 
+Gemeinden
+
+Gemeinden
+
+A
+
+A
+
+131.511
 30-OW Grundnutzungszonen (Nutzungsplanung)
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
@@ -1381,42 +1431,31 @@ NGF
 
 32-OW Quartierplanpflicht
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
 33-OW Quartierplanung
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
 34-OW Baulinien der Nutzungsplanung
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
-
-A
-
-Gemein
-meinden
+Gemeinden
 
 A
 
-A
-
-131.511
 35-OW Strassenpläne Kantonsstrassen
 
-HTA
+TBA
 
 A
 
@@ -1447,7 +1486,7 @@ A
 
 40-OW Richtplan über Anlagen der Schifffahrt (Seerichtplan)
 
-ARV
+ARE
 
 A
 
@@ -1474,58 +1513,49 @@ WAN
 
 A
 
+A
+
+Gemeinden
+
+A
+
+131.511
 45-OW Naturschutzzonen lokaler Bedeutung
 
 [WAN]
 
-46-OW Natur(schutz)objekte regionaler
-Bedeutung
+46-OW Natur(schutz)objekte regionaler Bedeutung
 
 WAN
 
 47-OW Natur(schutz)objekte lokaler Bedeu- [WAN]
 tung
 
+Gemeinden
+(nur in
+Absprache mit
+WAN)
+
+A
+
+A
+
+Gemeinden
+(nur in
+Absprache mit
+WAN)
+
+A
+
 48-OW Kleinräumiger ökologischer Ausgleich, regional
 
 WAN
 
-Gemein
-meinden
-
-Gemein
-meinden
-(nur in
-Absprasprache mit
-WAN)
-
 A
 
-A
-
-A
-Gemein
-meinden
-(nur in
-Absprasprache mit
-WAN)
-
-A
-
-A
-
-131.511
 49-OW Kleinräumiger ökologischer Ausgleich, lokal
 
 [WAN]
-
-Gemein
-meinden
-(nur in
-Absprasprache mit
-WAN)
-
-A
 
 50-OW Bewirtschaftungsvereinbarungen
 
@@ -1547,7 +1577,7 @@ A
 
 53-OW Wasserrechtsverzeichnis
 
-HTA,
+ARE,
 NGF
 
 A
@@ -1560,50 +1590,54 @@ A
 
 55-OW Überlagerte Nutzungszonen
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
 56-OW Erschliessungsnachweis
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
+Gemeinden
+(nur in
+Absprache mit
+WAN)
+
+A
+
+131.511
 57-OW Kantonaler Richtplan Wanderwege
 
-ARV
+ARE
+
+A
 
 58-OW Kommunaler Richtplan Fusswegnetz
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
+Gemeinden
 
 A
 
 59-OW Kommunaler Sondernutzungsplan
 Fuss- und Wanderwege
 
-[ARV]
+[ARE]
 
-Gemein
-meinden
-
-A
+Gemeinden
 
 A
 
 131.511
-
 Zugangsberechtigungsstufen:
+
 A
 
 öffentlich zugängliche Geobasisdaten
@@ -1617,6 +1651,7 @@ C
 nicht öffentlich zugängliche Geobasisdaten
 
 Abkürzungen:
+
 AKS
 
 Amt für Kultur und Sport
@@ -1625,9 +1660,9 @@ AMBS
 
 Abteilung Militär und Bevölkerungsschutz
 
-ARV
+ARE
 
-Amt für Raumentwicklung und Verkehr
+Amt für Raumentwicklung und Energie
 
 AV
 
@@ -1636,10 +1671,6 @@ Amtliche Vermessung
 GB
 
 Grundbuch / Grundbuchbereinigung
-
-HTA
-
-Hoch- und Tiefbauamt
 
 ID
 
@@ -1657,13 +1688,17 @@ NGF
 
 Naturgefahren
 
-SJD
+SSD
 
-Sicherheits- und Justizdepartement
+Sicherheits- und Sozialdepartement
 
 STV-SO
 
 Steuerverwaltung, Sondersteuern
+
+TBA
+
+Tiefbauamt
 
 UM
 
