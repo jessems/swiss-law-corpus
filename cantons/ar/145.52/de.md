@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.52"
 title: "Gesetz über die Ausübung des Anwaltsberufes"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.52/versions/972/show_as_json"
+version: "2022-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.52/versions/1387/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2443"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Ausübung des Anwaltsberufes
 
 (Anwaltsgesetz)
 
-vom 11.04.2005 (Stand 01.01.2011)
+vom 11.04.2005 (Stand 01.01.2022)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -48,7 +48,7 @@ beschliesst:
 
 ###### Art. 4 Prüfungskommission a) Wahl
 
-<sup>1</sup> Die Prüfungskommission besteht aus fünf Mitgliedern sowie einem bis zwei Ersatzmitgliedern, die vom Obergericht jeweils für eine Amtsdauer von vier Jahren gewählt werden.
+<sup>1</sup> Die Prüfungskommission besteht aus fünf Mitgliedern sowie mindestens drei Ersatzmitgliedern, die vom Obergericht jeweils für eine Amtsdauer von vier Jahren gewählt werden. \*
 
 <sup>2</sup> Mindestens zwei Mitglieder der Prüfungskommission sind in einem kantonalen Register eingetragene und im Kanton wohnhafte Anwältinnen oder Anwälte. Dem kantonalen Anwaltsverband steht ein Antragsrecht für diese Mitglieder zuhanden des Obergerichts zu.
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### Art. 7 b) Wahl
 
-<sup>1</sup> Die Aufsichtskommission besteht aus fünf Mitgliedern sowie zwei Ersatzmitgliedern, die vom Obergericht jeweils für eine Amtsdauer von vier Jahren gewählt werden.
+<sup>1</sup> Die Aufsichtskommission besteht aus fünf Mitgliedern sowie mindestens drei Ersatzmitgliedern, die vom Obergericht jeweils für eine Amtsdauer von vier Jahren gewählt werden. \*
 
 <sup>2</sup> Mindestens zwei Mitglieder der Aufsichtskommission sind in einem kantonalen Register eingetragene und im Kanton wohnhafte Anwältinnen oder Anwälte. Dem kantonalen Anwaltsverband steht ein Antragsrecht für diese Mitglieder zuhanden des Obergerichts zu.
 
@@ -275,13 +275,17 @@ Lf. Nr. / Abl. 910
 | 13.09.2010 | 01.01.2011 | Art. 7 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
 | 13.09.2010 | 01.01.2011 | Art. 8a | eingefügt | 1173 / 2010, S. 1124 |
 | 13.09.2010 | 01.01.2011 | Art. 28 | aufgehoben | 1173 / 2010, S. 1124 |
+| 27.09.2021 | 01.01.2022 | Art. 4 Abs. 1 | geändert | 1439 / 01.10.2021 |
+| 27.09.2021 | 01.01.2022 | Art. 7 Abs. 1 | geändert | 1439 / 01.10.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.04.2005 | 01.07.2005 | Erstfassung | 910 |
+| Art. 4 Abs. 1 | 27.09.2021 | 01.01.2022 | geändert | 1439 / 01.10.2021 |
 | Art. 4 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 7 Abs. 1 | 27.09.2021 | 01.01.2022 | geändert | 1439 / 01.10.2021 |
 | Art. 7 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 | Art. 8a | 13.09.2010 | 01.01.2011 | eingefügt | 1173 / 2010, S. 1124 |
 | Art. 28 | 13.09.2010 | 01.01.2011 | aufgehoben | 1173 / 2010, S. 1124 |
