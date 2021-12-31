@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordonnance du 25 mai 2011 relative à l'addiction aux stupéfiants et aux autres troubles liés à l'addiction (Ordonnance relative à l'addiction aux stupéfiants, OAStup)"
 short: "OAStup"
 lang: "fr"
-version: "2020-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20200928/fr/xml/fedlex-data-admin-ch-eli-cc-2011-364-20200928-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-364-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à l’addiction aux stupéfiants et aux autres troubles 
 
 (Ordonnance relative à l’addiction aux stupéfiants, OAStup)
 
-du 25 mai 2011 (Etat le 28 septembre 2020)
+du 25 mai 2011 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -477,11 +477,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2011.
 [^2]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
 [^3]: Le texte de cette classification peut être obtenu gratuitement auprès de l’Office fédéral de la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consulté sur Internet à l’adresse http://apps.who.int/classifications/apps/icd/icd10online/.
 [^4]: La définition de l’OMS peut être obtenue gratuitement auprès de l’Office fédéral de la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consultée sur Internet à l’adresse http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf.
-[^5]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 déc. 2021 (RO 2020 3829).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 déc. 2021 (RO 2020 3829).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 déc. 2021 (RO 2020 3829).
-[^8]: Introduit par le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 déc. 2021 (RO 2020 3829).
-[^9]: Introduit par le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 déc. 2021 (RO 2020 3829).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
+[^8]: Introduit par le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
+[^9]: Introduit par le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
 [^10]: Nouvelle teneur selon le ch. II 2 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
 [^11]: RS 812.212.1
 [^12]: RS 812.21

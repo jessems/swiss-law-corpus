@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordinanza del 25 maggio 2011 sulla dipendenza da stupefacenti e sulle altre turbe legate alla dipendenza (Ordinanza sulla dipendenza da stupefacenti, ODStup)"
 short: "ODStup"
 lang: "it"
-version: "2020-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20200928/it/xml/fedlex-data-admin-ch-eli-cc-2011-364-20200928-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-364-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla dipendenza da stupefacenti e sulle altre turbe legate alla di
 
 (Ordinanza sulla dipendenza da stupefacenti, ODStup)
 
-del 25 maggio 2011 (Stato 28 settembre 2020)
+del 25 maggio 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -174,13 +174,13 @@ Il medico responsabile stabilisce l’indicazione. In precedenza deve compiere u
 A un paziente considerato particolarmente a rischio a causa dell’epidemia di COVID-19 possono essere consegnate nell’istituzione o dispensate a casa dal medico competente o da una persona da esso incaricata fino a quattro dosi giornaliere, se sono adempite le seguenti condizioni:
 
 - a. il paziente ha seguito una cura basata sulla prescrizione di diacetilmorfina ininterrottamente per almeno sei mesi;
-- b. la salute e la situazione sociale del paziente sono sufficientemente stabilizzate;
+- b. la salute e la situazione sociale del paziente sono sufficientemente stabiliz­zate;
 - c. gli ultimi due prelievi di urina non hanno rilevato la presenza di stupefacenti eccetto la diacetilmorfina;
 - d. il pericolo di abuso è valutato come molto esiguo.[^6]
 
 <sup>4</sup> Ai pazienti che presentano fattori di rischio elevati quali la comorbilità, il medico curante può aumentare fino a sette il numero di dosi giornaliere consegnate o dispensate di cui al capoverso 3 e ridurre il periodo stabilito di cui al capoverso 3 lettera a.[^7]
 
-<sup>5</sup> In caso di consegna o dispensazione di cui ai capoversi 3 e 4, il medico competente o la persona da esso incaricata prende contatto almeno due volte alla settimana con il paziente per verificare se quest’ultimo assume le dosi conformemente alla prescrizione. In caso di dubbio rinuncia alle possibilità di cui ai capoversi 2–4.[^8]
+<sup>5</sup> In caso di consegna o dispensazione di cui ai capoversi 3 e 4, il medico competente o la persona da esso incaricata prende contatto almeno due volte alla settimana con il paziente per verificare se quest’ultimo assume le dosi conformemente alla prescrizione. In caso di dubbio rinuncia alle possibilità di cui ai capoversi 2–4. [^8]
 
 <sup>6</sup> Le istituzioni per le cure basate sulla prescrizione di diacetilmorfina presentano ogni trimestre all’UFSP un rapporto sulla consegna e sulla dispensazione di cui ai capoversi 3 e 4, la prima volta il 15 gennaio 2021.[^9]
 
@@ -477,11 +477,11 @@ La presente ordinanza entra in vigore il 1° luglio 2011.
 [^2]: Nuovo testo giusta l’all. n. 4 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
 [^3]: Il testo della classificazione è disponibile gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere consultato all’indirizzo Internet http://apps.who.int/classifications/apps/icd/icd10online/.
 [^4]: La definizione dell’OMS è disponibile gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere consultata all’indirizzo Internet http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf/.
-[^5]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 dic. 2021 (RU 2020 3829).
-[^6]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 dic. 2021 (RU 2020 3829).
-[^7]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 dic. 2021 (RU 2020 3829).
-[^8]: Introdotto dal n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 dic. 2021 (RU 2020 3829).
-[^9]: Introdotto dal n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 dic. 2021 (RU 2020 3829).
+[^5]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
+[^6]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
+[^7]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
+[^8]: Introdotto dal n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
+[^9]: Introdotto dal n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
 [^10]: Nuovo testo giusta l’all. 8 n. II 2 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
 [^11]: RS 812.212.1
 [^12]: RS 812.21
