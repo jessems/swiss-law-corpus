@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6555/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht
 
 (LPR VWD)
 
-vom 11.10.2011 (Fassung in Kraft getreten am 01.07.2020)
+vom 11.10.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -142,12 +142,12 @@ beschliesst:
 - a) einen Monat bei einer Anstellung für weniger als vier Monate;
 - b) zwei Monate bei einer Anstellung für weniger als sechs Monate;
 - c) vier Monate bei einer Anstellung für weniger als zwölf Monate;
-- d) sechs Monate bei einer Anstellung für ein Jahr;
-- e) ein Jahr bei einer Anstellung für mehr als ein Jahr oder für eine unbestimmte Dauer.
+- d) …
+- e) sechs Monate bei einer Anstellung für ein Jahr oder mehr und bei unbefristeter Anstellung.
 
 <sup>2</sup> Während der Probezeit kann das Dienstverhältnis jederzeit von beiden Parteien mit eingeschriebenem Brief gekündigt werden.
 
-<sup>3</sup> In den ersten drei Monaten kann das Dienstverhältnis von beiden Seiten mit einer Kündigungsfrist von einer Woche auf das Ende einer Woche gekündigt werden. Ab dem vierten Monat kann das Dienstverhältnis einen Monat im Voraus auf Ende Monat aufgelöst werden.
+<sup>3</sup> In den ersten zwei Monaten kann das Dienstverhältnis von beiden Seiten mit einer Kündigungsfrist von einer Woche auf das Ende einer Woche gekündigt werden. Ab dem dritten Monat kann das Dienstverhältnis einen Monat im Voraus auf Ende Monat aufgelöst werden.
 
 <sup>4</sup> Die Anstellungsbehörde kann bei der Anstellung teilweise oder ganz auf die Probezeit verzichten, falls die Lehrperson die entsprechende Funktion schon einmal ausgeübt hat. Ebenso kann die Anstellungsbehörde einer Lehrperson eine Probezeit vorschreiben, wenn sich während der Anstellung der Beschäftigungsgrad wesentlich erhöht.
 
@@ -549,6 +549,9 @@ beschliesst:
 | 29.06.2020 | Art. 16 Abs. 3 | aufgehoben | 01.07.2020 | 2020_083 |
 | 29.06.2020 | Art. 28 Abs. 4 | geändert | 01.07.2020 | 2020_083 |
 | 29.06.2020 | Art. 54a | eingefügt | 01.07.2020 | 2020_083 |
+| 30.11.2021 | Art. 14 Abs. 1, d) | aufgehoben | 01.01.2022 | 2021_159 |
+| 30.11.2021 | Art. 14 Abs. 1, e) | geändert | 01.01.2022 | 2021_159 |
+| 30.11.2021 | Art. 14 Abs. 3 | geändert | 01.01.2022 | 2021_159 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -566,6 +569,9 @@ beschliesst:
 | Art. 9 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 11 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 14 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 14 Abs. 1, d) | aufgehoben | 30.11.2021 | 01.01.2022 | 2021_159 |
+| Art. 14 Abs. 1, e) | geändert | 30.11.2021 | 01.01.2022 | 2021_159 |
+| Art. 14 Abs. 3 | geändert | 30.11.2021 | 01.01.2022 | 2021_159 |
 | Art. 15 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 16 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 16 Abs. 2 | aufgehoben | 29.06.2020 | 01.07.2020 | 2020_083 |
