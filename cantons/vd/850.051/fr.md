@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/211254/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.01.2022 (Actuelle)
+Document généré le : 15.03.2022
 
 LOI
 sur l'action sociale vaudoise
@@ -139,14 +139,15 @@ l'octroi, en cas de besoin établi, d'autres prestations de première nécessit�
 
 Art. 5
 
-Autorités compétentes
+Autorités compétentes 14
 
 1 Sous réserve des compétences du Conseil de politique sociale, le département chargé des affaires
 
 sociales (ci-après : le département)[E] est l'autorité compétente pour définir et organiser l'action sociale.
 2 L'action sociale est appliquée par le département, les communes, les associations de communes, le
 
-Centre social cantonal, le Centre social d'intégration des réfugiés et les organes délégataires.
+Centre social cantonal, le Centre social d'intégration des réfugiés et les organes délégataires. Le Centre
+social d'intégration des réfugiés peut déléguer l'action sociale.
 3 La commune ou l'association de communes confie les tâches d'action sociale à un service
 
 communal, respectivement au Centre social régional (ci-après : CSR) ou au Centre social
@@ -180,6 +181,12 @@ communes de la RAS, les tâches résultant de la présente loi sont exercées pa
 place de l'association de communes. L'article 126a de la loi sur les communes est réservé.
 [G] Loi du 28.02.1956 sur les communes (BLV 175.11)
 
+14
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+
+3
+
 Titre II
 
 Organisation
@@ -193,14 +200,6 @@ Art. 7
 Compétences générales 11, 12
 
 1 Le département :
-
-11
-12
-
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-3
 
 a.
 
@@ -277,6 +276,14 @@ p.
 
 désigne le médecin-conseil compétent pour conseiller et renseigner les autorités d'application ;
 
+11
+12
+
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+
+4
+
 q.
 
 pilote le dispositif cantonal d'enquête et coordonne l'activité des enquêteurs ;
@@ -288,8 +295,6 @@ préavise sur l'engagement des enquêteurs et confirme leur licenciement.
 [E] Voir l'organigramme de l'Etat de Vaud
 [G] Loi du 28.02.1956 sur les communes (BLV 175.11)
 [H] Code civil suisse du 10 décembre 1907, RS 210
-
-4
 
 Art. 8
 
@@ -347,6 +352,15 @@ Directives de financement
 
 du subventionnement des frais de fonctionnement des autorités d'application.
 
+Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+12 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+1
+
+11
+
+5
+
 Art. 12
 
 Informatique
@@ -359,15 +373,6 @@ satisfaire les exigences qu'il émet.
 
 prestations informatiques. Cette délégation est subordonnée au respect des procédures, directives et
 prérequis techniques émis par le département.
-
-Modifié par la loi du 24.01.2006 entrée en vigueur le 01.05.2006
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-12 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-1
-
-11
-
-5
 
 Art. 13
 
@@ -416,6 +421,14 @@ a.
 aux personnes réfugiées statutaires et apatrides au bénéfice d'une autorisation de séjour ou
 d'établissement au maximum durant cinq ans dès la date d'entrée en Suisse ;
 
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+12
+6
+
+6
+
 b.
 
 aux personnes réfugiées au bénéfice d'une admission provisoire au maximum durant sept ans dès la
@@ -433,14 +446,6 @@ Organisation
 1 Le département peut redimensionner le CSIR en fonction du nombre de réfugiés statutaires
 
 bénéficiaires du RI.
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-12
-6
-
-6
 
 2 Les collaborateurs du CSIR sont administrativement rattachés au SPAS. Ils sont au bénéfice d'un
 
@@ -503,6 +508,14 @@ j.
 transmettre au département les formulaires de notification s'agissant des dossiers relevant des lois
 fédérales et des conventions internationales ;
 
+4
+11
+
+Modifié par la loi du 01.07.2008 entrée en vigueur le 01.11.2008
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
+
+7
+
 k.
 
 signaler à la justice de paix les cas où les curateurs négligent leurs devoirs envers les personnes
@@ -522,14 +535,6 @@ ceux qui sont fixés par la présente loi ;
 n.
 
 signaler au département les infractions à la présente loi.
-
-4
-11
-
-Modifié par la loi du 01.07.2008 entrée en vigueur le 01.11.2008
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.01.2013
-
-7
 
 Art. 19
 
@@ -583,6 +588,12 @@ Aide aux organismes privés
 non lucratif lorsque leur action tend à prévenir les difficultés sociales visées par la présente loi ou à
 compléter les tâches des autorités compétentes en matière d'action sociale.
 
+12
+
+Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+
+8
+
 Art. 23
 
 Collaboration
@@ -602,11 +613,6 @@ Définition
 
 d'information et de conseil. Il peut prendre également la forme d'interventions en faveur des personnes
 concernées auprès d'autres organismes, dans le but notamment de prévenir le recours au RI.
-12
-
-Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-
-8
 
 Art. 25
 
@@ -670,6 +676,8 @@ c.
 
 les conclusions du bilan professionnel et du bilan social et la stratégie d'insertion;
 
+9
+
 d.
 
 les données relatives aux mesures d'insertion professionnelle et sociale;
@@ -677,8 +685,6 @@ les données relatives aux mesures d'insertion professionnelle et sociale;
 e.
 
 les données relatives aux sanctions.
-
-9
 
 Section I
 Art. 31
@@ -730,10 +736,6 @@ l'aide aux études et à la formation professionnelle[M].
 
 leur possible participation matérielle ou financière. Les termes de l'accord intervenu font l'objet d'une
 convention. Les cas de rigueur sont réservés.
-3 Dans ce cadre, l'autorité d'application a accès aux données du SI RDU (Système d'Information Revenu
-
-Déterminant Unifié) qui concernent les parents et qui lui sont nécessaires.
-
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
 9
@@ -744,6 +746,10 @@ Modifié par la loi du 23.11.2010 entrée en vigueur le 01.10.2011
 6
 
 10
+
+3 Dans ce cadre, l'autorité d'application a accès aux données du SI RDU (Système d'Information Revenu
+
+Déterminant Unifié) qui concernent les parents et qui lui sont nécessaires.
 
 4 Durant cette période d'instruction du dossier, qui, en principe, ne peut excéder trois mois, une aide
 
@@ -804,14 +810,6 @@ b.
 
 les frais dentaires.
 
-Art. 35
-
-Dessaisissement
-
-1 Celui qui se sera dessaisi de sa fortune et se trouvera de ce fait dans l'indigence pourra se voir refuser
-
-toute prestation au titre du RI ou n'obtenir que des prestations réduites.
-
 12
 10
 6
@@ -821,6 +819,14 @@ Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
 Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
 
 11
+
+Art. 35
+
+Dessaisissement
+
+1 Celui qui se sera dessaisi de sa fortune et se trouvera de ce fait dans l'indigence pourra se voir refuser
+
+toute prestation au titre du RI ou n'obtenir que des prestations réduites.
 
 2 Si le dessaisissement a lieu pendant la période durant laquelle le RI est octroyé, les prestations
 
@@ -852,7 +858,7 @@ avec lui.
 
 Art. 38
 
-Obligation de renseigner 6, 12, 13
+Obligation de renseigner 6, 12, 13, 14
 
 1 La personne qui sollicite une prestation financière ou qui en bénéficie déjà fournit des
 
@@ -872,22 +878,23 @@ nommément désignées à fournir tout renseignement relatif à établir son dro
 
 suppression de ladite prestation.
 
-5 Les autorités administratives communales et cantonales, les employeurs, les partenaires
-
-contractuels et les organismes s'occupant de la personne qui sollicite une aide fournissent
-gratuitement aux autorités d'assistance les renseignements et pièces nécessaires à l'application de la
-présente loi. Elles peuvent spontanément signaler à celles-ci les données nécessaires pour prévenir le
-versement de prestations indues ou en exiger la restitution.
-
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
 12 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
 13 Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
+14 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
 3
 6
 
 12
 
+5 Les autorités administratives communales et cantonales, les employeurs, les partenaires
+
+contractuels, les assurances, les organismes bancaires, de transferts de fonds, de crédits et postaux et
+les organismes s'occupant de la personne qui sollicite une aide fournissent gratuitement aux autorités
+d'assistance les renseignements et pièces nécessaires à l'application de la présente loi. Elles peuvent
+spontanément signaler à celles-ci les données nécessaires pour prévenir le versement de prestations
+indues ou en exiger la restitution.
 6 Pour fixer la prestation financière, l'administration fiscale ainsi que le Service cantonal en charge des
 
 relations avec la Confédération en matière de registre des habitants et autres registres de personnes
@@ -939,11 +946,6 @@ Transmission des données 12, 13
 
 communales, cantonales et fédérales concernées par une fraude qu'ils ont découverte.
 
-2 Dans des cas d'espèce, et sur demande écrite et motivée, le département et les autorités d'application
-
-communiquent des données aux autorités administratives compétentes lorsque ces données sont
-nécessaires pour prévenir le versement de prestations indues ou en exiger la restitution.
-
 12
 13
 
@@ -951,6 +953,11 @@ Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
 Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
 
 13
+
+2 Dans des cas d'espèce, et sur demande écrite et motivée, le département et les autorités d'application
+
+communiquent des données aux autorités administratives compétentes lorsque ces données sont
+nécessaires pour prévenir le versement de prestations indues ou en exiger la restitution.
 
 3 Le Service en charge de l'application de la présente loi fournit, au moyen d'une procédure d'appel aux
 
@@ -1010,17 +1017,18 @@ excessivement difficiles.
 
 direction au sein de l'autorité d'application ou du département habilitées à ordonner une observation.
 3 Le recours à des instruments techniques visant à localiser un bénéficiaire est soumis à autorisation.
-4 Le bénéficiaire ne peut être observé que dans les cas suivants :
-
-a.
 
 13
-
-il se trouve dans un lieu accessible au public ;
 
 Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
 
 14
+
+4 Le bénéficiaire ne peut être observé que dans les cas suivants :
+
+a.
+
+il se trouve dans un lieu accessible au public ;
 
 b.
 
@@ -1098,15 +1106,15 @@ f.
 
 les pièces essentielles au traitement de la demande.
 
-2 Un juge du Tribunal cantonal statue en tant que juge unique dans les cinq jours ouvrables à compter
-
-de la réception de la demande de la DGCS en indiquant brièvement les motifs.
-
 13
 
 Modifié par la loi du 17.12.2019 entrée en vigueur le 01.03.2020
 
 15
+
+2 Un juge du Tribunal cantonal statue en tant que juge unique dans les cinq jours ouvrables à compter
+
+de la réception de la demande de la DGCS en indiquant brièvement les motifs.
 
 3 Il peut autoriser l'observation à titre provisoire, assortir l'autorisation de conditions ou encore
 
