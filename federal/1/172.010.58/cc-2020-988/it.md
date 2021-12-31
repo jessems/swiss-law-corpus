@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/988"
 title: "Ordinanza del 25 novembre 2020 sul coordinamento della trasformazione digitale e la governance delle TIC in seno all'Amministrazione federale (Ordinanza sulla trasformazione digitale e l'informatica, OTDI)"
 short: "OTDI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-988-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-988-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul coordinamento della trasformazione digitale e la governance de
 
 (Ordinanza sulla trasformazione digitale e l’informatica, OTDI)
 
-del 25 novembre 2020 (Stato 1° gennaio 2021)
+del 25 novembre 2020 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -328,7 +328,8 @@ I dati centralizzati nel sistema GDB provengono dalle fonti seguenti:
   - 4. elenco ufficiale delle vie,
   - 5. elenco ufficiale degli indirizzi degli edifici,
   - 6. sistema d’informazione geografica dell’Ufficio federale dell’agricoltura
-  - 7. sistema d’informazione centrale sulla migrazione;
+  - 7. sistema d’informazione centrale sulla migrazione,
+  - 8.[^5] registro centrale degli assicurati AVS;
 - d. sistemi d’informazione della Posta svizzera per la verifica degli indirizzi delle persone e delle imprese in Svizzera;
 - e. banche dati accessibili al pubblico.
 
@@ -410,13 +411,13 @@ Nel quadro dell’esecuzione del preventivo e dopo aver sentito il Consiglio TDT
 
 ###### Art. 35 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 9 dicembre 2011[^5] sull’informatica nell’Amministrazione federale (OIAF) è abrogata.
+<sup>1</sup> L’ordinanza del 9 dicembre 2011[^6] sull’informatica nell’Amministrazione federale (OIAF) è abrogata.
 
 <sup>2</sup> La modifica di altri atti normativi è disciplinata nell’allegato.
 
 ###### Art. 36 Disposizioni transitorie
 
-<sup>1</sup> Le autorità, le organizzazioni e le persone che, prima dell’entrata in vigore della presente ordinanza, si sono impegnate mediante un accordo con l’Organo direzione informatica della Confederazione (ODIC) a rispettare le disposizioni dell’OIAF[^6] sottostanno alla presente ordinanza sino al 31 dicembre 2023, entro i limiti del diritto anteriore. Sottostanno alla presente ordinanza dal 1° gennaio 2024, salvo se l’accordo è stato disdetto prima di tale data. I diritti e obblighi dell’ODIC derivanti da tali accordi passano al settore TDT della CaF.
+<sup>1</sup> Le autorità, le organizzazioni e le persone che, prima dell’entrata in vigore della presente ordinanza, si sono impegnate mediante un accordo con l’Organo direzione informatica della Confederazione (ODIC) a rispettare le disposizioni dell’OIAF[^7] sottostanno alla presente ordinanza sino al 31 dicembre 2023, entro i limiti del diritto anteriore. Sottostanno alla presente ordinanza dal 1° gennaio 2024, salvo se l’accordo è stato disdetto prima di tale data. I diritti e obblighi dell’ODIC derivanti da tali accordi passano al settore TDT della CaF.
 
 <sup>2</sup> Le deroghe all’OIAF o alle direttive fondate sull’OIAF approvate prima dell’entrata in vigore della presente ordinanza rimangono valide, per quanto non vengano modificate o abrogate dall’autorità competente secondo la presente ordinanza.
 
@@ -434,12 +435,13 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^7]
+...[^8]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
 [^3]: RS 120.73
 [^4]: RS 172.010.441
-[^5]: [RU 2011 6093, 2015 4873 n. III 2, 2016 1783 3445, 2018 1093 all. 3 n. II 1, 2020 2107 all. n. 1]
+[^5]: Introdotto dall’all. n. II 6 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^6]: [RU 2011 6093, 2015 4873 n. III 2, 2016 1783 3445, 2018 1093 all. 3 n. II 1, 2020 2107 all. n. 1]
-[^7]: Le mod. possono essere consultate alla RU 2020 5871.
+[^7]: [RU 2011 6093, 2015 4873 n. III 2, 2016 1783 3445, 2018 1093 all. 3 n. II 1, 2020 2107 all. n. 1]
+[^8]: Le mod. possono essere consultate alla RU 2020 5871.
