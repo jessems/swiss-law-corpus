@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/194010/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6952"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ III B/1/1
 Gesetz über die Einführung des Schweizerischen
 Zivilgesetzbuches im Kanton Glarus
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
-Vom 7. Mai 1911 (Stand 1. Januar 2020)
+Vom 7. Mai 1911 (Stand 1. Januar 2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -201,6 +201,18 @@ vom Landrat im Rahmen einer interkantonalen Vereinbarung auch einer Aufsichtsbeh
 des öffentlichen Rechts übertragen werden.
 3
 
+Art. 15d *
+Der Regierungsrat regelt den Vollzug der gerichtlich angeordneten elektronischen Überwachung zum Schutz gewaltbetroffener Personen (Art. 28c
+Abs. 1 ZGB und Art. 343 Abs. 1bis ZPO) in einer Verordnung.
+2
+Das zuständige Departement kann die technische Umsetzung beziehungsweise den Vollzug der elektronischen Überwachung einer Stelle ausserhalb
+der Verwaltung übertragen.
+3
+Das Gericht, das die elektronische Überwachung anordnet, auferlegt die
+Kosten des Vollzugs der überwachten Person unter Berücksichtigung ihrer
+finanziellen Verhältnisse.
+1
+
 Art. 16 *
 
 ……
@@ -221,15 +233,6 @@ Erbrecht richtet sich nach Artikel 67. *
 1
 
 Art. 17a–17c *
-
-……
-
-Art. 18 *
-Die Landesschatzungskommission ist für die Festsetzung von Schadenersatz und Entschädigung in jenen Fällen zuständig, in denen die Ersatzpflicht
-nach öffentlichem Recht anerkannt oder durch Entscheid festgestellt ist und
-nicht ausdrücklich eine andere Behörde als zuständig erklärt wird; sie ist namentlich in den Fällen von Artikel 711 und 712 des Schweizerischen Zivilgesetzbuches sowie Artikel 156, 163, 181, 192, 208, 209 und 226 dieses Gesetzes zuständig.
-1
-
 1)
 2)
 3)
@@ -240,7 +243,14 @@ GS III B/4/2/1
 GS III G/1
 GS III D/1
 
+……
+
 III B/1/1
+Art. 18 *
+Die Landesschatzungskommission ist für die Festsetzung von Schadenersatz und Entschädigung in jenen Fällen zuständig, in denen die Ersatzpflicht
+nach öffentlichem Recht anerkannt oder durch Entscheid festgestellt ist und
+nicht ausdrücklich eine andere Behörde als zuständig erklärt wird; sie ist namentlich in den Fällen von Artikel 711 und 712 des Schweizerischen Zivilgesetzbuches sowie Artikel 156, 163, 181, 192, 208, 209 und 226 dieses Gesetzes zuständig.
+2
 Die Festsetzung von Schadenersatz und Entschädigung nach Privatrecht,
 namentlich in nachbarrechtlichen Streitigkeiten, bleibt dem Zivilrichter vorbehalten, insbesondere in den Fällen von Artikel 691- 695, 700, 701, 706,
 709, 710 und 736 des Schweizerischen Zivilgesetzbuches sowie Artikel 139,
@@ -248,7 +258,7 @@ namentlich in nachbarrechtlichen Streitigkeiten, bleibt dem Zivilrichter vorbeha
 3
 Gegen den Schatzungsentscheid der Landesschatzungskommission kann
 binnen 30 Tagen Verwaltungsgerichtsbeschwerde geführt werden. Das Verwaltungsgericht kann auch die Angemessenheit prüfen.
-2
+1
 
 2. Organisatorische Bestimmungen und kantonales Zivilrecht
 2.1. Allgemeine Bestimmungen
@@ -270,6 +280,9 @@ In den Fällen der Artikel 36, 555, 558, 662 und Artikel 43 SchlT ZGB muss
 die Auskündung im Amtsblatt zweimal, im Falle von Artikel 582 dreimal erfolgen.
 1
 
+5
+
+III B/1/1
 Art. 27
 Die im Zivilgesetzbuch vorgeschriebene Veröffentlichung im schweizerischen Handelsamtsblatt bleibt vorbehalten, ebenso die Befugnis der zuständigen Kantons- und Gemeindebehörden zu weitern Auskündungen.
 1
@@ -279,9 +292,7 @@ Die im Zivilgesetzbuch vorgeschriebene Veröffentlichung im schweizerischen Hand
 Art. 28 *
 
 ……
-5
 
-III B/1/1
 2.2.1a. Wohnsitz *
 Art. 28a *
 Als Sitz der Kindes- und Erwachsenenschutzbehörde im Sinne von Artikel 25 und 26 ZGB bei bevormundeten Kindern und bei unter umfassender
@@ -308,8 +319,11 @@ Der Kanton führt das Zivilstandsamt.
 
 Art. 30–31 *
 
+6
+
 ……
 
+III B/1/1
 Art. 32 *
 Das zuständige Departement ist Aufsichtsbehörde über das kantonale Zivilstandswesen. Der Regierungsrat bezeichnet das zuständige Departement
 und erlässt die notwendigen Ausführungsbestimmungen. Er kann Aufgaben
@@ -326,11 +340,9 @@ der Zivilstandsbeamten richtet sich nach der eidgenössischen Zivilstandsverordn
 1
 
 Art. 33 *
-6
 
 ……
 
-III B/1/1
 2.2.3. Körperschaften des kantonalen Rechts (Art. 59 Abs. 3 ZGB)
 Art. 34
 Rechtsamegemeinden, Allmeindgenossenschaften, Saaten-, Wald-, Alp-,
@@ -358,6 +370,9 @@ Art. 36 *
 
 ……
 
+7
+
+III B/1/1
 Art. 37
 Soweit nicht Spezialgesetze oder die Statuten einer Korporation etwas
 anderes vorschreiben, wird angenommen, dass für Forderungen an die Korporation bloss ihr Vermögen, nicht aber dasjenige der einzelnen Mitglieder
@@ -375,13 +390,6 @@ Schlichtungsbehörde oder, falls dafür in den Statuten ein Schiedsgericht
 vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht beziehungsweise durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen. 1) *
 1
 
-1)
-
-Bereinigt durch LBK
-
-7
-
-III B/1/1
 Art. 39
 Sofern nicht gesetzliche Bestimmungen entgegenstehen, kann eine Korporation, unter Beobachtung der in den Statuten enthaltenen Vorschriften,
 durch Mehrheitsbeschluss sich auflösen. Die Minderheit kann den Auflösungsbeschluss nach Anleitung des Artikels 38 bestreiten, falls ihre eigenen
@@ -404,6 +412,13 @@ Kanton anheim, so soll es denjenigen Gütern einverleibt werden, deren Bestimmun
 ist.
 1
 
+1)
+
+8
+
+Bereinigt durch LBK
+
+III B/1/1
 2.3. Familienrecht
 2.3.1. Güterrechtsregister (Art. 251 ZGB)
 Art. 42 *
@@ -417,17 +432,13 @@ Den Sozialhilfestellen bleiben die ihnen durch das Gesetz über die öffentliche
 unterstützt werden, oder deren Eltern Unterstützungen beziehen, auch in
 den Fällen vorbehalten, in denen Eltern die elterliche Gewalt nicht entzogen
 worden ist. *
-1
-
-8
-
-III B/1/1
+2
 Dies gilt auch dann, wenn die Eltern auf die Unterstützung der Kinder ver zichten wollen, bevor deren Erziehung und richtige Ausbildung zum selbst
 ständigen Lebenserwerb beendigt ist.
 3
 Den Eltern bleibt das Beschwerderecht an das zuständige Departement
 und gegen dessen Entscheid an das Verwaltungsgericht gewahrt. *
-2
+1
 
 Art. 44 *
 Die Anzeige in Fällen der Gefährdung des Kindeswohles im Sinne der Artikel 307 ff. und 324 ff. ZGB kann bei der Kindes- und Erwachsenenschutzbehörde oder bei den Vollzugsorganen der Sozialhilfe erfolgen. *
@@ -445,6 +456,9 @@ Art. 54–63 *
 
 ……
 
+9
+
+III B/1/1
 2.3.4. Kindes- und Erwachsenenschutz *
 2.3.4.1. Organisation *
 Art. 63a *
@@ -466,14 +480,10 @@ ordentliche, die Fünferbesetzung die ausserordentliche. *
 3
 Die Präsidentin oder der Präsident leitet die unterstützenden Dienste in
 administrativer, fachlicher und personeller Hinsicht. *
-1
-
-9
-
-III B/1/1
+4
 Der Regierungsrat erlässt Vorschriften über die fachlichen Anforderungen
 an die Mitglieder der Kindes- und Erwachsenenschutzbehörde.
-4
+1
 
 Art. 63ba * ……
 Art. 63bb *
@@ -493,6 +503,9 @@ zugleich Mitglied oder Mitarbeitende des Verwaltungsgerichts, der Aufsichtsbehö
 …… *
 1
 
+10
+
+III B/1/1
 Art. 63d *
 Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die Mitglieder. Im Übrigen konstituiert sich die Behörde selbst. *
 1
@@ -510,9 +523,6 @@ Art. 64 *
 Der Regierungsrat erlässt weitere Bestimmungen zur Organisation der Kindes- und Erwachsenenschutzbehörde sowie zum Verfahren. *
 1
 
-10
-
-III B/1/1
 Art. 65 *
 Die Kindes- und Erwachsenenschutzbehörde entscheidet als Kollegialbehörde in Dreierbesetzung. *
 2
@@ -540,49 +550,21 @@ und 290 ZGB);
 2.
 Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht sowie beim Eheschutzgericht
 (Art. 134 Abs. 1 ZGB);
-3. *
-Bei Einigkeit der Eltern die Neuregelung der elterlichen Sorge, der
-Obhut sowie die Genehmigung von Unterhaltsverträgen
-(Art. 134 Abs. 3 ZGB);
-4. *
-Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
-5.
-Entgegennahme der Zustimmungserklärung von Vater und Mutter
-zur Adoption (Art. 265a Abs. 2 ZGB);
-6. *
-Beratung der Eltern vor Abgabe der Erklärung zur gemeinsamen
-elterlichen
-Sorge
-sowie
-Entgegennahme
-derselben
-(Art. 298a Abs. 1 und 3 ZGB);
-6a. *
-Errichtung einer Beistandschaft für Mineurs non accompagnés
-(Art. 306 Abs. 2 ZGB);
-7. *
-……
-7a. *
-Aufforderung an die Eltern zu einem Mediationsversuch
-(Art. 314 Abs. 2 ZGB) oder zur Durchführung eines Familienrates
-(Art. 70a);
-7b. *
-Anordnung einer Vertretung des Kindes (Art. 314abis ZGB);
-7c. *
-Vollzug gerichtlich angeordneter Kindesschutzmassnahmen
-(Art. 315a Abs. 1 ZGB);
-7d. *
-Bewilligung
-zur
-Aufnahme
-von
-Pflegekindern
-(Art. 316 Abs. 1 und Abs. 1bis ZGB);
 1
 
 11
 
 III B/1/1
+3. *
+4. *
+5.
+6. *
+6a. *
+7. *
+7a. *
+7b. *
+7c. *
+7d. *
 8.
 
 9.
@@ -593,20 +575,37 @@ III B/1/1
 14.
 15. *
 15a. *
-15b. *
-15c. *
-15d. *
 
-16. *
-16a. *
-16b. *
-17.
-18. *
-18a. *
-19.
-20. *
 12
 
+Bei Einigkeit der Eltern die Neuregelung der elterlichen Sorge, der
+Obhut sowie die Genehmigung von Unterhaltsverträgen
+(Art. 134 Abs. 3 ZGB);
+Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
+Entgegennahme der Zustimmungserklärung von Vater und Mutter
+zur Adoption (Art. 265a Abs. 2 ZGB);
+Beratung der Eltern vor Abgabe der Erklärung zur gemeinsamen
+elterlichen
+Sorge
+sowie
+Entgegennahme
+derselben
+(Art. 298a Abs. 1 und 3 ZGB);
+Errichtung einer Beistandschaft für Mineurs non accompagnés
+(Art. 306 Abs. 2 ZGB);
+……
+Aufforderung an die Eltern zu einem Mediationsversuch
+(Art. 314 Abs. 2 ZGB) oder zur Durchführung eines Familienrates
+(Art. 70a);
+Anordnung einer Vertretung des Kindes (Art. 314abis ZGB);
+Vollzug gerichtlich angeordneter Kindesschutzmassnahmen
+(Art. 315a Abs. 1 ZGB);
+Bewilligung
+zur
+Aufnahme
+von
+Pflegekindern
+(Art. 316 Abs. 1 und Abs. 1bis ZGB);
 Entgegennahme des Kindesvermögensinventars (Art. 318 Abs. 2
 ZGB) und Anordnung der periodischen Rechnungsstellung und
 Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und
@@ -628,30 +627,42 @@ Genehmigung
 (Art. 415 Abs. 1 und 2 ZGB);
 Mandatsträgerwechsel zufolge Beendigung des Arbeitsverhältnisses der Berufsbeiständin oder des Berufsbeistandes
 (Art. 421 Ziff. 3 ZGB);
+
+III B/1/1
+15b. *
+
 Entlassung der Beiständin oder des Beistandes (Art. 422 und 423
 ZGB);
+15c. *
 Entbindung der Berufsbeiständin oder des Berufsbeistandes von
 der Pflicht, einen Schlussbericht und eine Schlussrechnung abzulegen (Art. 425 Abs. 1 Satz 2 ZGB);
+15d. *
 Schlussberichts- und Schlussrechnungsprüfung und Genehmigung (Art. 425 Abs. 2 ZGB), Entlassung der Beiständin oder des
 Beistandes nach der Übertragung einer Massnahme, Entlassung
 aus dem Amt;
+16. *
 ……
+16a. *
 Verfahren betreffend Übernahme und Übertragung einer bestehenden Massnahme (Art. 442 und 444 ZGB);
+16b. *
 Anordnung einer Vertretung (Art. 449a ZGB);
+17.
 Gewährung des Akteneinsichtsrechts und entsprechende Einschränkung (Art. 449b ZGB);
+18. *
 ……
+18a. *
 Anordnung einer Vertretungsbeistandschaft für das ungeborene
 Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis
 ZGB);
+19.
 Antrag
 auf
 Anordnung
 eines
 Erbschaftsinventars
 (Art. 553 Abs. 1 Ziff. 3 ZGB);
+20. *
 ……
-
-III B/1/1
 21. *
 erbrechtliche Aufgaben gemäss Artikel 9a Absatz 4.
 6
@@ -671,7 +682,11 @@ Einrichtung können eine fürsorgerische Unterbringung anordnen, jedoch
 höchstens für sechs Wochen.
 2
 Halten sie eine längere Unterbringung für notwendig, stellen sie der Kindes- und Erwachsenenschutzbehörde einen begründeten Antrag. Diese entscheidet unverzüglich. *
-3
+1
+
+13
+
+III B/1/1
 Zum Erlass eines vollstreckbaren Unterbringungsentscheides nach Artikel 427 Absatz 2 ZGB sind die Kindes- und Erwachsenenschutzbehörde
 oder Ärztinnen und Ärzte, die über einen Facharzttitel in Psychiatrie und
 Psychotherapie oder Kinder- und Jugendpsychiatrie und -psychotherapie
@@ -686,11 +701,8 @@ Jede fürsorgerische Unterbringung ist von der verfügenden Stelle der Kindes- u
 6
 Ist die Einrichtung nicht selbst für die Entlassung zuständig, stellt die behandelnde Ärztin oder der behandelnde Arzt oder die behandelnde Psychiaterin oder der behandelnde Psychiater der Kindes- und Erwachsenenschutzbehörde einen begründeten Entlassungsantrag, sobald die Voraussetzungen
 für die Unterbringung nicht mehr erfüllt sind. Diese entscheidet unverzüglich. *
-1
+3
 
-13
-
-III B/1/1
 2.3.4.2b.2. Ambulante Massnahmen *
 Art. 66b *
 Ambulante Massnahmen können angeordnet werden
@@ -715,6 +727,9 @@ f.
 Regelung der Betreuung.
 1
 
+14
+
+III B/1/1
 Art. 66c *
 Die Kindes- und Erwachsenenschutzbehörde ordnet ambulante Massnahmen an, gestützt auf: *
 a. *
@@ -735,9 +750,6 @@ kann.
 Ambulante Massnahmen dauern längstens zwei Jahre. Eine erneute Anordnung ist zulässig.
 1
 
-14
-
-III B/1/1
 2.3.4.2b.3. Nachbetreuung *
 Art. 66e *
 Die Kindes- und Erwachsenenschutzbehörde stellt für jede Person, die aus
@@ -759,6 +771,9 @@ Gegen Entscheide der Kindes- und Erwachsenenschutzbehörde und gegen
 Verwaltungsgericht Beschwerde geführt werden (Art. 450 ZGB). *
 1
 
+15
+
+III B/1/1
 2.3.4.1c.2. …… *
 Art. 67a * ……
 2.3.4.2. Verfahren
@@ -772,9 +787,6 @@ Art. 69 *
 Die Meldepflicht gemäss Artikel 443 Absatz 2 ZGB obliegt auch den Verwandten in gerader Linie wie auch in Seitenlinie ersten und zweiten Grades.
 1
 
-15
-
-III B/1/1
 Art. 70 *
 
 ……
@@ -804,6 +816,9 @@ Berufsbeistandspersonen werden nach den Bestimmungen des kantonalen
 Personalrechts angestellt, soweit sie nicht im Auftragsverhältnis arbeiten. *
 1
 
+16
+
+III B/1/1
 2.3.4.3. …… *
 Art. 77–84 *
 
@@ -817,11 +832,8 @@ versehen sein und den Bestand des verwalteten Vermögens ausweisen. *
 
 Art. 86–90 *
 
-16
-
 ……
 
-III B/1/1
 2.3.4.2.3. Weitere Bestimmungen
 Art. 91 *
 Die Kindes- und Erwachsenenschutzbehörde legt die Vergütung und den
@@ -857,12 +869,6 @@ verursacht haben, richten sich nach dem Staatshaftungsgesetz vom 5. Mai
 1
 
 Art. 96–97 *
-
-……
-
-2.3.4.4.* …… *
-Art. 98–102 *
-
 1)
 
 ……
@@ -872,6 +878,11 @@ GS III B/7/1
 17
 
 III B/1/1
+2.3.4.4.* …… *
+Art. 98–102 *
+
+……
+
 2.4. Erbrecht
 2.4.1. Erbrecht des Gemeinwesens (Art. 466 ZGB)
 Art. 103 *
@@ -899,14 +910,15 @@ zur Eröffnung einzureichen.
 2.4.4. Sicherung des Erbganges (Art. 551 ff. ZGB) *
 Art. 105 *
 Die zuständige Amtsstelle hat der Kindes- und Erwachsenenschutzbehörde von jedem Todesfall Kenntnis zu geben.
-2
-Hält die Kindes- und Erwachsenenschutzbehörde irgendwelche gesetzlichen Sicherungsmassregeln für erforderlich oder werden solche anbegehrt,
-so ordnet sie diese für den Erbgang an (Art. 551 ZGB).
 1
 
 18
 
 III B/1/1
+Hält die Kindes- und Erwachsenenschutzbehörde irgendwelche gesetzlichen Sicherungsmassregeln für erforderlich oder werden solche anbegehrt,
+so ordnet sie diese für den Erbgang an (Art. 551 ZGB).
+2
+
 Art. 106
 Die Erbschaft ist ohne Verzug bei begründetem Interesse unter Siegel
 (Art. 552 ZGB) zu legen, wenn die Erben unbekannt oder wenn bekannte Erben dauernd und ohne Vertretung abwesend sind. *
@@ -10536,6 +10548,16 @@ geändert
 
 SBE 2019 20
 
+26.01.2022
+
+01.01.2022
+
+Art. 15d
+
+eingefügt
+
+SBE 2022 03
+
 75
 
 III B/1/1
@@ -11940,6 +11962,16 @@ geändert
 
 SBE 2014 41
 
+Art. 15d
+
+26.01.2022
+
+01.01.2022
+
+eingefügt
+
+SBE 2022 03
+
 Art. 16
 
 06.05.2001
@@ -12180,16 +12212,6 @@ geändert
 
 N 15 854
 
-Art. 19 Abs. 1, b.
-
-21.05.1978
-
-01.01.1979
-
-aufgehoben
-
-SBE I/5 122
-
 79
 
 III B/1/1
@@ -12202,6 +12224,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 19 Abs. 1, b.
+
+21.05.1978
+
+01.01.1979
+
+aufgehoben
+
+SBE I/5 122
 
 Art. 19 Abs. 1, d.
 
@@ -12603,16 +12635,6 @@ totalrevidiert
 
 SBE VII/5 156
 
-Art. 33
-
-05.05.2002
-
-01.07.2002
-
-aufgehoben
-
-SBE VIII/4 195
-
 80
 
 III B/1/1
@@ -12625,6 +12647,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 33
+
+05.05.2002
+
+01.07.2002
+
+aufgehoben
+
+SBE VIII/4 195
 
 Art. 34 Abs. 2
 
@@ -13026,16 +13058,6 @@ geändert
 
 SBE I/5 122
 
-Art. 49 Abs. 2
-
-06.05.2012
-
-01.01.2013
-
-geändert
-
-SBE XII/4 268
-
 81
 
 III B/1/1
@@ -13048,6 +13070,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 49 Abs. 2
+
+06.05.2012
+
+01.01.2013
+
+geändert
+
+SBE XII/4 268
 
 Art. 50
 
@@ -13449,16 +13481,6 @@ totalrevidiert
 
 N 35 2578
 
-Art. 57
-
-03.05.1987
-
-01.01.1988
-
-aufgehoben
-
-SBE III/3 241
-
 82
 
 III B/1/1
@@ -13471,6 +13493,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 57
+
+03.05.1987
+
+01.01.1988
+
+aufgehoben
+
+SBE III/3 241
 
 Art. 58
 
@@ -13872,16 +13904,6 @@ eingefügt
 
 SBE X/5 300
 
-Art. 63e
-
-06.05.2012
-
-01.01.2013
-
-totalrevidiert
-
-SBE XII/4 268
-
 83
 
 III B/1/1
@@ -13894,6 +13916,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 63e
+
+06.05.2012
+
+01.01.2013
+
+totalrevidiert
+
+SBE XII/4 268
 
 Titel 2.3.4.1b.
 
@@ -14295,16 +14327,6 @@ aufgehoben
 
 SBE 2019 16
 
-Art. 65 Abs. 5, 18a.
-
-05.05.2019
-
-01.07.2019
-
-eingefügt
-
-SBE 2019 16
-
 84
 
 III B/1/1
@@ -14317,6 +14339,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 65 Abs. 5, 18a.
+
+05.05.2019
+
+01.07.2019
+
+eingefügt
+
+SBE 2019 16
 
 Art. 65 Abs. 5, 20.
 
@@ -14718,16 +14750,6 @@ totalrevidiert
 
 SBE X/5 300
 
-Art. 67
-
-06.05.2012
-
-01.01.2013
-
-totalrevidiert
-
-SBE XII/4 268
-
 85
 
 III B/1/1
@@ -14740,6 +14762,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 67
+
+06.05.2012
+
+01.01.2013
+
+totalrevidiert
+
+SBE XII/4 268
 
 Art. 67 Abs. 1
 
@@ -15141,16 +15173,6 @@ geändert
 
 SBE 2019 16
 
-Titel 2.3.4.3.
-
-06.05.2012
-
-01.01.2013
-
-aufgehoben
-
-SBE XII/4 268
-
 86
 
 III B/1/1
@@ -15163,6 +15185,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Titel 2.3.4.3.
+
+06.05.2012
+
+01.01.2013
+
+aufgehoben
+
+SBE XII/4 268
 
 Art. 77
 
@@ -15564,16 +15596,6 @@ geändert
 
 SBE 2019 16
 
-Art. 92
-
-01.05.1949
-
-01.05.1949
-
-totalrevidiert
-
-N 13 771
-
 87
 
 III B/1/1
@@ -15586,6 +15608,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 92
+
+01.05.1949
+
+01.05.1949
+
+totalrevidiert
+
+N 13 771
 
 Art. 92
 
@@ -15987,16 +16019,6 @@ aufgehoben
 
 SBE 2019 16
 
-Titel 2.4.4.
-
-06.05.2007
-
-01.01.2008
-
-geändert
-
-SBE X/5 300
-
 88
 
 III B/1/1
@@ -16009,6 +16031,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Titel 2.4.4.
+
+06.05.2007
+
+01.01.2008
+
+geändert
+
+SBE X/5 300
 
 Art. 105
 
@@ -16410,16 +16442,6 @@ eingefügt
 
 SBE X/5 300
 
-Titel 2.4.9.
-
-06.05.2012
-
-01.01.2013
-
-geändert
-
-SBE XII/4 268
-
 89
 
 III B/1/1
@@ -16432,6 +16454,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Titel 2.4.9.
+
+06.05.2012
+
+01.01.2013
+
+geändert
+
+SBE XII/4 268
 
 Art. 119c
 
@@ -16833,16 +16865,6 @@ eingefügt
 
 N 35 2588
 
-Art. 149 Abs. 1
-
-03.05.1987
-
-01.10.1987
-
-geändert
-
-SBE III/3 196
-
 90
 
 III B/1/1
@@ -16855,6 +16877,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 149 Abs. 1
+
+03.05.1987
+
+01.10.1987
+
+geändert
+
+SBE III/3 196
 
 Art. 149 Abs. 2
 
@@ -17256,16 +17288,6 @@ geändert
 
 SBE III/3 196
 
-Art. 188
-
-03.05.1987
-
-01.10.1987
-
-totalrevidiert
-
-SBE III/3 196
-
 91
 
 III B/1/1
@@ -17278,6 +17300,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 188
+
+03.05.1987
+
+01.10.1987
+
+totalrevidiert
+
+SBE III/3 196
 
 Art. 188
 
@@ -17679,16 +17711,6 @@ geändert
 
 SBE III/3 196
 
-Art. 227
-
-10.05.1970
-
-10.05.1970
-
-totalrevidiert
-
-N 34 2312
-
 92
 
 III B/1/1
@@ -17701,6 +17723,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 227
+
+10.05.1970
+
+10.05.1970
+
+totalrevidiert
+
+N 34 2312
 
 Art. 227
 
@@ -18102,16 +18134,6 @@ geändert
 
 SBE VII/1 27
 
-Art. 249
-
-06.05.1962
-
-06.05.1962
-
-totalrevidiert
-
-N 26 1696
-
 93
 
 III B/1/1
@@ -18124,6 +18146,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 249
+
+06.05.1962
+
+06.05.1962
+
+totalrevidiert
+
+N 26 1696
 
 Titel 3.6.
 
