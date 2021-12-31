@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/2128/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/versions/2256/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 02.05.2010 (Stand 01.07.2018)
+Vom 02.05.2010 (Stand 01.01.2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -104,6 +104,12 @@ Vom 02.05.2010 (Stand 01.07.2018)
 - f. teilt die Fälle zu und beaufsichtigt deren Bearbeitung, wobei zu einzelnen Verfahren konkrete Anweisungen erteilt werden können, insbesondere über die Einleitung, den Abschluss sowie über die Ergreifung von Rechtsmitteln;
 - g. kann jederzeit Verfahren an sich ziehen oder umteilen;
 - h. regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren.
+
+<sup>1a</sup> Er bezeichnet innerhalb der Staats- und Jugendanwaltschaft eine für die Datenschutzberatung zuständige Person mit folgenden Aufgaben: \*
+
+- a. sie berät und unterstützt mit Ausnahme der Kantonspolizei die Strafverfolgungsbehörden bei der Bearbeitung von Personendaten;
+- b. sie nimmt Datenschutz-Folgenabschätzungen gemäss dem kantonalen Datenschutzrecht vor;
+- c. sie ist Ansprechperson der oder des Beauftragten für den Datenschutz und arbeitet mit dieser oder diesem zusammen.
 
 <sup>2</sup> Sodann nimmt der Erste Staatsanwalt diejenigen Aufgaben wahr, die nicht einer anderen Stelle zukommen. Er führt zudem eigene Fälle.
 
@@ -208,6 +214,10 @@ Vom 02.05.2010 (Stand 01.07.2018)
 
 <sup>3</sup> Der Regierungsrat erlässt zu den Übertretungen des kantonalen Rechts, die durch Ordnungsbussen zu ahnden sind, eine Verordnung, bestimmt darin den Bussenbetrag und regelt das Verfahren.
 
+###### Art. 28a \* Register über Datenbearbeitungstätigkeiten
+
+<sup>1</sup> Die Staats- und Jugendanwaltschaft führt ein Register über die Datenbearbeitungstätigkeiten in ihrem Zuständigkeitsbereich.
+
 ## 4.2. Verfahren bei Jugendlichen im Besonderen
 
 ###### Art. 29 Ausschluss und Orientierung der Öffentlichkeit (Art. 14 JStPO)
@@ -280,16 +290,20 @@ SBE XI/6 387
 | 07.05.2017 | 01.07.2018 | Art. 18 | Sachüberschrift geänd. | SBE 2018 05 |
 | 07.05.2017 | 01.07.2018 | Art. 18 Abs. 1 | geändert | SBE 2018 05 |
 | 07.05.2017 | 01.07.2018 | Art. 18 Abs. 2 | geändert | SBE 2018 05 |
+| 05.09.2021 | 01.01.2022 | Art. 11 Abs. 1a | eingefügt | SBE 2021 30 |
+| 05.09.2021 | 01.01.2022 | Art. 28a | eingefügt | SBE 2021 30 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2010 | 01.01.2011 | Erstfassung | SBE XI/6 387 |
+| Art. 11 Abs. 1a | 05.09.2021 | 01.01.2022 | eingefügt | SBE 2021 30 |
 | Art. 18 | 07.05.2017 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 05 |
 | Art. 18 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
 | Art. 18 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2018 05 |
 | Art. 27 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 28a | 05.09.2021 | 01.01.2022 | eingefügt | SBE 2021 30 |
 | Art. 32 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 | Art. 35 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 
