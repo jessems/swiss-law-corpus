@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2007-759-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-759-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Zulassung, Aufenthalt und Erwerbstätigkeit
 
 (VZAE)
 
-vom 24. Oktober 2007 (Stand am 1. Januar 2021)
+vom 24. Oktober 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -367,7 +367,7 @@ Zur Ermöglichung einer beruflichen Grundbildung kann Personen mit rechtswidrige
 - b. Das Gesuch des Arbeitgebers nach Artikel 18 Buchstabe b AIG liegt vor.
 - c. Die Lohn- und Arbeitsbedingungen nach Artikel 22 AIG werden eingehalten.
 - d.[^60] Die Gesuchstellerin oder der Gesuchsteller erfüllt die Integrationskriterien nach Artikel 58*a* Absatz 1 AIG.
-- e.[^61] ...
+- e.[^61] …
 - f. Sie oder er legt ihre Identität offen.
 
 <sup>2</sup> Nach Abschluss der Grundbildung kann die Bewilligung verlängert werden, wenn die Voraussetzungen nach Artikel 31 erfüllt sind.
@@ -381,7 +381,7 @@ Zur Ermöglichung einer beruflichen Grundbildung kann Personen mit rechtswidrige
 Liegt ein schwerwiegender persönlicher Härtefall vor, kann eine Aufenthaltsbewilligung erteilt werden. Bei der Beurteilung sind insbesondere zu berücksichtigen:
 
 - a.[^62] die Integration der Gesuchstellerin oder des Gesuchstellers anhand der Integrationskriterien nach Artikel 58*a* Absatz 1 AIG;
-- b.[^63] ...
+- b.[^63] …
 - c. die Familienverhältnisse, insbesondere der Zeitpunkt der Einschulung und die Dauer des Schulbesuchs der Kinder;
 - d.[^64] die finanziellen Verhältnisse;
 - e. die Dauer der Anwesenheit in der Schweiz;
@@ -641,7 +641,7 @@ Sind die asylrechtlichen Voraussetzungen (Art. 43 Abs. 1–3 AsylG) erfüllt, ka
 - d. der Vorrang nach Artikel 21 AIG eingehalten wird;
 - e.[^81] sie nicht mit einer rechtskräftigen Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^82] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes von 13. Juni 1927[^83] belegt sind.
 
-<sup>2</sup> ...[^84]
+<sup>2</sup> …[^84]
 
 ###### Art. 53[^85] Schutzbedürftige (Art. 30 Abs. 1 Bst. l AIG)
 
@@ -1524,24 +1524,24 @@ Anhang 1
 
 | Zürich 394 | Schaffhausen 18 |
 |---|---|
-| Bern 238 | Appenzell A.Rh. 10 |
+| Bern 237 | Appenzell A.Rh. 10 |
 | Luzern 93 | Appenzell I.Rh. 3 |
-| Uri 7 | St. Gallen 116 |
+| Uri 7 | St. Gallen 115 |
 | Schwyz 31 | Graubünden 49 |
-| Obwalden 8 | Aargau 132 |
+| Obwalden 9 | Aargau 131 |
 | Nidwalden 9 | Thurgau 52 |
-| Glarus 9 | Tessin 92 |
-| Zug 44 | Waadt 177 |
-| Freiburg 58 | Wallis 68 |
+| Glarus 9 | Tessin 94 |
+| Zug 45 | Waadt 178 |
+| Freiburg 57 | Wallis 68 |
 | Solothurn 55 | Neuenburg 42 |
-| Basel-Stadt 75 | Genf 144 |
-| Basel-Landschaft 59 | Jura 17 |
+| Basel-Stadt 73 | Genf 146 |
+| Basel-Landschaft 58 | Jura 17 |
 
 - b. Höchstzahl für den Bund: 2000
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2021 bis zum 31. Dezember 2021.
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022.
 
-3. Die durch die Änderung vom 27. November 2019<sup>[^236]</sup> dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
+3. Die durch die Änderung vom 25. November 2020[^236] dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 
 4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19*a* werden insgesamt auf 3000 festgesetzt:
 
@@ -1549,9 +1549,9 @@ Anhang 1
 |---|---|---|---|
 | 750 | 750 | 750 | 750 |
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2021 bis zum 31. Dezember 2021 und werden quartalsweise freigegeben.
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022 und werden quartalsweise freigegeben.
 
-6. Die durch die Änderung vom 27. November 2019 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
+6. Die durch die Änderung vom 25. November 2020 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 
 7. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19*b* werden insgesamt auf 1400 festgesetzt:
 
@@ -1559,7 +1559,7 @@ Anhang 1
 |---|---|---|---|
 | 350 | 350 | 350 | 350 |
 
-8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2021 bis zum 31. Dezember 2021 und werden quartalsweise freigegeben.
+8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022 und werden quartalsweise freigegeben.
 
 Anhang 2
 
@@ -1573,24 +1573,24 @@ Anhang 2
 
 | Zürich 246 | Schaffhausen 11 |
 |---|---|
-| Bern 149 | Appenzell A.Rh. 6 |
+| Bern 148 | Appenzell A.Rh. 6 |
 | Luzern 58 | Appenzell I.Rh. 2 |
 | Uri 4 | St. Gallen 72 |
 | Schwyz 20 | Graubünden 31 |
-| Obwalden 5 | Aargau 83 |
+| Obwalden 5 | Aargau 82 |
 | Nidwalden 6 | Thurgau 33 |
-| Glarus 5 | Tessin 58 |
-| Zug 27 | Waadt 111 |
-| Freiburg 36 | Wallis 42 |
+| Glarus 5 | Tessin 59 |
+| Zug 28 | Waadt 111 |
+| Freiburg 36 | Wallis 43 |
 | Solothurn 34 | Neuenburg 26 |
-| Basel-Stadt 47 | Genf 90 |
-| Basel-Landschaft 37 | Jura 11 |
+| Basel-Stadt 46 | Genf 91 |
+| Basel-Landschaft 36 | Jura 11 |
 
 - b. Höchstzahl für den Bund: 3250
 
-2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2021 bis zum 31. Dezember 2021.
+2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022.
 
-3. Die durch die Änderung vom 27. November 2019<sup>[^237]</sup> dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
+3. Die durch die Änderung vom 25. November 2020[^237] dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 
 4. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20*a* werden insgesamt auf 500 festgesetzt:
 
@@ -1598,9 +1598,9 @@ Anhang 2
 |---|---|---|---|
 | 125 | 125 | 125 | 125 |
 
-5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2021 bis zum 31. Dezember 2021 und werden quartalsweise freigegeben.
+5. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022 und werden quartalsweise freigegeben.
 
-6. Die durch die Änderung vom 27. November 2019 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
+6. Die durch die Änderung vom 25. November 2020 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
 
 7. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20*b* werden insgesamt auf 2100 festgesetzt:
 
@@ -1608,7 +1608,7 @@ Anhang 2
 |---|---|---|---|
 | 525 | 525 | 525 | 525 |
 
-8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2021 bis zum 31. Dezember 2021 und werden quartalsweise freigegeben.
+8. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022 und werden quartalsweise freigegeben.
 
 Anhang 3
 
@@ -1873,8 +1873,8 @@ Die Dublin-Assoziierungsabkommen umfassen:
 [^233]: SR 831.30
 [^234]: Eingefügt durch Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5853).
 [^235]: SR 0.142.113.672
-[^236]: AS 2019 4289
-[^237]: AS 2019 4289
+[^236]: AS 2020 5865
+[^237]: AS 2020 5865
 [^238]: SR 0.362.31
 [^239]: SR 0.362.1
 [^240]: SR 0.362.11
