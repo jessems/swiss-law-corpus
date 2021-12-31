@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/614"
 title: "Ordonnance du 2 septembre 2015 sur la protection des armoiries de la Suisse et des autres signes publics (Ordonnance sur la protection des armoiries, OPAP)"
 short: "OPAP"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-614-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/614/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-614-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des armoiries de la Suisse et<br>des autres sign
 
 (Ordonnance sur la protection des armoiries, OPAP)
 
-du 2 septembre 2015 (Etat le 1<sup>er</sup> janvier 2017)
+du 2 septembre 2015 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -69,11 +69,11 @@ Le cas échéant, la liste contient en plus des indications énumérées à l’
 
 L’IPI donne des renseignements sur le contenu de la liste.
 
-###### Art. 7 Intervention de l’Administration fédérale des douanes
+###### Art. 7 Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^5]
 
-L’Administration fédérale des douanes (AFD) est habilitée à intervenir en cas d’introduction dans le territoire douanier ou de sortie dudit territoire de marchandises munies illicitement d’un signe public protégé suisse ou étranger, de même qu’en cas d’entreposage de telles marchandises dans un entrepôt douanier ou un dépôt franc.
+L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à intervenir en cas d’introduction dans le territoire douanier ou de sortie dudit territoire de marchandises munies illicitement d’un signe public protégé suisse ou étranger, de même qu’en cas d’entreposage de telles marchandises dans un entrepôt douanier ou un dépôt franc.
 
-###### Art. 8 Demande d’intervention de l’AFD
+###### Art. 8 Demande d’intervention de l’OFDF
 
 <sup>1</sup> Les ayants droit au sens des art. 20, 21 ou 22 LPAP peuvent présenter une demande d’intervention.
 
@@ -83,9 +83,9 @@ L’Administration fédérale des douanes (AFD) est habilitée à intervenir en 
 
 <sup>4</sup> La demande est valable deux ans, à moins qu’elle ne prévoie une durée de validité plus courte. Elle peut être renouvelée.
 
-###### Art. 9 Autres dispositions applicables à l’intervention de l’AFD
+###### Art. 9 Autres dispositions applicables à l’intervention de l’OFDF
 
-Au demeurant, l’intervention de l’AFD est régie par les art. 56 à 57 de l’ordonnance du 23 décembre 1992 sur la protection des marques[^5].
+Au demeurant, l’intervention de l’OFDF est régie par les art. 56 à 57 de l’ordonnance du 23 décembre 1992 sur la protection des marques[^6].
 
 ###### Art. 10 Disposition transitoire
 
@@ -99,4 +99,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 [^2]: RS 941.210
 [^3]: RS 941.311
 [^4]: RS 946.512
-[^5]: RS 232.111
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: RS 232.111
