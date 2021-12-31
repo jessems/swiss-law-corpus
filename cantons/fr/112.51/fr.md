@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194659/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 112.51
 Ordonnance indiquant les noms des communes et leur
 rattachement aux districts administratifs (ONCD)
-du 24.11.2015 (version entrée en vigueur le 01.01.2021)
+du 24.11.2015 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 2 al. 2 de la Constitution du canton de Fribourg du 16 mai 2004;
@@ -81,9 +81,10 @@ Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
 Art. 6
 District du Lac
 1
-Le district du Lac est composé des dix-sept communes suivantes:
-Courgevaux, Courtepin, Cressier (FR), Fräschels, Galmiz, Gempenach,
-Greng, Gurmels, Kerzers, Kleinbösingen, Meyriez, Misery-Courtion, MontVully, Morat 1), Muntelier, Ried bei Kerzers, Ulmiz.
+Le district du Lac est composé des quinze communes suivantes:
+Courgevaux, Courtepin, Cressier (FR), Fräschels, Greng, Gurmels, Kerzers,
+Kleinbösingen, Meyriez, Misery-Courtion, Mont-Vully, Morat 1), Muntelier,
+Ried bei Kerzers, Ulmiz.
 Art. 7
 District de la Glâne
 1
@@ -1315,17 +1316,38 @@ Décret
 
 27.05.2020
 
-CheyresChâbles
+Clavaleyres,
+Morat
 
-Art. A1-3 Changements de noms de communes
-1
-Les changements de noms de communes ont entraîné les mutations suivantes:
+Morat
+
+01.01.2022
+
+Décret
+
+24.05.2019
+
+Galmiz, Gempenach, Morat
+
+Morat
+
+01.01.2022
+
+Décret
+
+23.03.2021
+
+CheyresChâbles
 
 12
 
 112.51
 
 Noms des communes – O
+
+Art. A1-3 Changements de noms de communes
+1
+Les changements de noms de communes ont entraîné les mutations suivantes:
 Ancien nom de
 la commune
 
@@ -1362,6 +1384,36 @@ Haut-Vully
 Arrêté
 
 24.05.1977
+
+Art. A1-4 Accession de territoire
+1
+L'accession d'un nouveau territoire au canton de Fribourg a entraîné la mutation suivante:
+Nom de la commune
+
+Anciennement
+partie du territoire du canton
+de
+
+Accords intercantonaux
+
+Approbation fé- Entrée en vidérale
+gueur
+
+Clavaleyres
+
+Berne
+
+Concordat du
+12.03.2019
+(RSF 112.8) et
+convention
+d'exécution du
+26.05.2021
+(RSF 112.9)
+
+Arrêté fédéral 01.01.2022
+du 18.12.2020
+(RO 2021 243)
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -1406,6 +1458,33 @@ Art. 4 al. 1
 Art. 8 al. 1
 Annexe 1
 
+28.06.2021
+28.06.2021
+28.06.2021
+28.06.2021
+
+Art. 6 al. 1
+Art. A1-1 al. 1
+Art. A1-2 al. 1
+Art. A1-2 al. 1, Tableau, "Approbation
+du Grand Conseil –
+Forme"
+Art. A1-2 al. 1, Tableau, "Approbation
+du Grand Conseil –
+Date"
+Art. A1-2 al. 1, Tableau, "Clavaleyres,
+Morat"
+Art. A1-2 al. 1, Tableau, "Galmiz, Gempenach, Morat"
+Art. A1-3 al. 1
+Art. A1-4
+
+28.06.2021
+
+28.06.2021
+28.06.2021
+28.06.2021
+28.06.2021
+
 Type de
 modification
 acte de base
@@ -1421,6 +1500,10 @@ modifié
 modifié
 modifié
 titre et contenu modifiés
+modifié
+modifié
+modifié
+renommé
 
 Entrée en
 vigueur
@@ -1440,6 +1523,43 @@ vigueur
 
 Source (ROF depuis 2002)
 
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+2021_084
+2021_084
+2021_084
+2021_084
+
+renommé
+
+01.01.2022
+
+2021_084
+
+introduit
+
+01.01.2022
+
+2021_084
+
+introduit
+
+01.01.2022
+
+2021_084
+
+modifié
+introduit
+
+01.01.2022
+01.01.2022
+
+2021_084
+2021_084
+
 Entrée en
 vigueur
 01.01.2016
@@ -1449,12 +1569,8 @@ vigueur
 01.01.2017
 01.01.2021
 01.01.2017
+01.01.2022
 01.01.2020
-01.01.2017
-01.01.2021
-01.01.2017
-01.01.2020
-01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -1481,12 +1597,8 @@ Art. 3 al. 1
 Art. 4
 Art. 4 al. 1
 Art. 6
+Art. 6 al. 1
 Art. 7 al. 1
-Art. 8
-Art. 8 al. 1
-Annexe 1
-Annexe 1
-Annexe 1
 
 Type de
 modification
@@ -1499,10 +1611,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-contenu modifié
-contenu modifié
-titre et contenu modifiés
 
 Adoption
 24.11.2015
@@ -1512,12 +1620,8 @@ Adoption
 31.10.2016
 17.08.2020
 31.10.2016
+28.06.2021
 27.08.2019
-31.10.2016
-17.08.2020
-31.10.2016
-27.08.2019
-17.08.2020
 
 14
 
@@ -1528,9 +1632,110 @@ Adoption
 2016_134
 2020_091
 2016_134
+2021_084
 2019_067
+
+112.51
+
+Noms des communes – O
+Elément touché
+Art. 8
+Art. 8 al. 1
+Art. A1-1 al. 1
+Art. A1-2 al. 1
+Art. A1-2 al. 1, Tableau, "Approbation
+du Grand Conseil –
+Forme"
+Art. A1-2 al. 1, Tableau, "Approbation
+du Grand Conseil –
+Date"
+Art. A1-2 al. 1, Tableau, "Clavaleyres,
+Morat"
+Art. A1-2 al. 1, Tableau, "Galmiz, Gempenach, Morat"
+Art. A1-3 al. 1
+Art. A1-4
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+renommé
+
+Adoption
+
+Source (ROF depuis 2002)
+
+31.10.2016
+17.08.2020
+28.06.2021
+28.06.2021
+28.06.2021
+
+Entrée en
+vigueur
+01.01.2017
+01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+
+renommé
+
+28.06.2021
+
+01.01.2022
+
+2021_084
+
+introduit
+
+28.06.2021
+
+01.01.2022
+
+2021_084
+
+introduit
+
+28.06.2021
+
+01.01.2022
+
+2021_084
+
+modifié
+introduit
+contenu modifié
+contenu modifié
+titre et contenu modifiés
+
+28.06.2021
+28.06.2021
+31.10.2016
+27.08.2019
+17.08.2020
+
+01.01.2022
+01.01.2022
+01.01.2017
+01.01.2020
+01.01.2021
+
+2021_084
+2021_084
+2016_134
+2019_067
+2020_091
+
+15
+
 2016_134
 2020_091
-2016_134
-2019_067
-2020_091
+2021_084
+2021_084
+2021_084
