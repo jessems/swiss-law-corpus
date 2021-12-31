@@ -3,15 +3,16 @@ jurisdiction: "GE"
 number: "I 4 45.07"
 title: "Arrêté déterminant les catégories de logements où sévit la pénurie en vue de l’application de l’article 207 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201562/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31538"
 format: "pdf"
 ---
 
 rsGE I 4 45.07: Arrêté déterminant les catégories de logements où sévit la pénurie ...
 
-Texte en vigueur
+Source SILGENEVE PUBLIC
+
 Refonte
 
 Arrêté déterminant les catégories
@@ -24,8 +25,8 @@ lois fédérales en matière civile
 
 I 4 45.07
 
-du 9 décembre 2020
-(Entrée en vigueur : 1er janvier 2021)
+du 12 janvier 2022
+(Entrée en vigueur : 1er janvier 2022)
 
 Le CONSEIL D’ÉTAT,
 vu l’article 207 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11
@@ -35,28 +36,28 @@ vu l’article 1 du règlement relatif à la pénurie en matière d’habitation
 attendu qu’en vertu de l’article 1, alinéa 2, dudit règlement le Conseil d’Etat désigne chaque année les
 catégories de logements où sévit la pénurie;
 attendu que, selon la dernière estimation effectuée par l’office cantonal de la statistique, il y avait dans le canton
-de Genève, au 1er juin 2020, 237 878 appartements et, parmi eux, 1 169 recensés comme vacants, de sorte
-que le taux moyen de vacance s’élève à 0,49%;
+de Genève, au 1er juin 2021, 240 775 appartements et, parmi eux, 1 232 recensés comme vacants, de sorte
+que le taux moyen de vacance s’élève à 0,51%;
 attendu que, notamment pour les logements de 1 à 7 pièces et plus, le taux de vacance par catégorie est le
 suivant :
 – 1 et 2 pièces
-0,61%
+0,88%
 – 2½ et 3 pièces
-0,47%
-– 4 pièces
-0,39%
-– 5 pièces
-0,34%
-– 6 pièces
 0,53%
+– 4 pièces
+0,42%
+– 5 pièces
+0,26%
+– 6 pièces
+0,41%
 – 7 pièces ou plus
-1,11%;
+0,81%;
 attendu que, pour chacune des catégories de logements précitées, le taux de vacance est inférieur à 2%,
 arrête :
 1 Il y a pénurie au sens de l’article 207 de la loi d’application du code civil suisse et d’autres lois fédérales en
 
 matière civile dans toutes les catégories de logements de 1 à 7 pièces et plus.
-2 Le présent arrêté est valable pour l’ensemble de l’année 2021.
+2 Le présent arrêté est valable pour l’ensemble de l’année 2022.
 Date
 d'adoption
 
@@ -64,7 +65,7 @@ Entrée en
 vigueur
 
 I 4 45.07 ACE déterminant les catégories
-09.12.2020
+12.01.2022
 de logements où sévit la pénurie
 en vue de l’application de
 l’article 207 de la loi
@@ -73,10 +74,14 @@ suisse et d’autres lois fédérales
 en matière civile
 Modification : néant
 
-01.01.2021
+01.01.2022
 
 RSG
 
 Intitulé
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 4 45.07: Arrêté déterminant les catégories de logements où sévit la pénurie ...
+
+Source SILGENEVE PUBLIC, 2
