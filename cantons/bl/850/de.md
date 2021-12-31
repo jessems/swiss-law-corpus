@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/2916/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/3091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Sozial- und die Jugendhilfe \*
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.01.2021)
+Vom 21.06.2001 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Die Sozialhilfe hat zur Aufgabe, persönlicher Hilfsbedürftigkeit vorzubeugen, deren Folgen zu lindern oder zu beheben sowie die Selbständigkeit und die Selbsthilfe zu erhalten und zu fördern.
 
-<sup>2</sup> Die Jugendhilfe hat zur Aufgabe, die Unterbringung von Kindern und Jugendlichen, die nicht in ihren Familien leben können, zu gewährleisten. \*
+<sup>2</sup> Die Jugendhilfe hat zur Aufgabe, Kinder, Jugendliche und Familien bei Bedarf mit ambulanten erzieherischen Hilfen zu unterstützen sowie die Unterbringung von Kindern und Jugendlichen zu gewährleisten, die nicht in ihren Familien leben können. \*
 
 <sup>3</sup> … \*
 
@@ -331,9 +331,9 @@ beschliesst:
 
 # 7 Jugendhilfe \*
 
-## 7.1 Heime, Pflegefamilien und Einrichtungen \*
+## 7.1 Angebote \*
 
-###### § 27 Kinder und Jugendliche \*
+###### § 27 Heime, Pflegefamilien und Einrichtungen \*
 
 <sup>1</sup> Der Kanton sorgt dafür, dass die nötigen Wohnheime für Kinder und Jugendliche zur Verfügung stehen.
 
@@ -343,6 +343,10 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat ist zum endgültigen Abschluss von Staatsverträgen über Wohnheime für Kinder und Jugendliche sowie über das Pflegekinderwesen ermächtigt. \*
 
+###### § 27a \* Ambulante erzieherische Hilfen
+
+<sup>1</sup> Der Kanton sorgt für ein Angebot ambulanter erzieherischer Hilfen für Kinder, Jugendliche und Familien.
+
 ## 7.2 Beiträge
 
 ###### § 28 \* Jugendhilfe
@@ -350,11 +354,12 @@ beschliesst:
 <sup>1</sup> Der Kanton gewährt Beiträge:
 
 - a. an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen oder benachbarten ausländischen Wohnheimen;
-- b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen Pflegefamilien.
+- b. \* an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen Pflegefamilien;
+- c. \* an die Kosten für Leistungen der ambulanten erzieherischen Hilfen von anerkannten Anbietern.
 
-<sup>2</sup> Beiträge werden gewährt, wenn die Unterbringung fachlich indiziert oder jugendstrafrechtlich oder im Rahmen des Kindesschutzrechts angeordnet ist und das Kind oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat. \*
+<sup>2</sup> Beiträge werden gewährt, wenn die Leistung fachlich indiziert oder jugendstrafrechtlich oder im Rahmen des Kindesschutzrechts angeordnet ist und das Kind bzw. die oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat. \*
 
-<sup>3</sup> Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt während der Minderjährigkeit begonnen hat. \*
+<sup>3</sup> Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern eine Leistung während der Minderjährigkeit begonnen hat. \*
 
 ###### § 28a \* Kostenbeteiligung
 
@@ -375,6 +380,8 @@ beschliesst:
 <sup>1</sup> Die Anerkennung eines Wohnheimes für Kinder und Jugendliche richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit. \*
 
 <sup>2</sup> Die Anerkennung einer Pflegefamilie richtet sich nach einer abgestuften Fachlichkeit. Die Abstufungen sind massgebend für die Beitragshöhe. \*
+
+<sup>3</sup> Die Anerkennung eines Angebots der ambulanten erzieherischen Hilfen richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb und der Wirtschaftlichkeit. \*
 
 ###### § 30a \* …
 
@@ -432,7 +439,7 @@ beschliesst:
 
 ###### § 36 Im Bereich der Jugendhilfe
 
-<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Jugendhilfe und trägt die damit zusammenhängenden Kosten. \*
+<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Jugendhilfe. \*
 
 <sup>2</sup> ... \*
 
@@ -610,7 +617,7 @@ GS 34.0143
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9062)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10600)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -767,6 +774,17 @@ GS 34.0143
 | 19.11.2020 | 01.01.2021 | § 21 Abs. 3 | eingefügt | GS 2021.007 |
 | 19.11.2020 | 01.01.2021 | § 35 Abs. 2 | geändert | GS 2021.007 |
 | 19.11.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.007 |
+| 16.12.2020 | 01.01.2022 | § 2 Abs. 2 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | Titel 7.1 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 27 | Titel geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 27a | eingefügt | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 1, Bst. b. | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 1, Bst. c. | eingefügt | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 2 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 3 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 30 Abs. 3 | eingefügt | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 36 Abs. 1 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.077 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -778,6 +796,7 @@ GS 34.0143
 | § 1 Abs. 2, Bst. c. | 26.11.2009 | 01.07.2010 | geändert | GS 37.0062 |
 | § 1 Abs. 2, Bst. e. | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
 | § 2 Abs. 2 | 26.01.2006 | 01.01.2007 | geändert | GS 35.1013 |
+| § 2 Abs. 2 | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
 | § 2 Abs. 3 | 29.09.2016 | 01.01.2017 | aufgehoben | GS 2016.071 |
 | § 3 Abs. 1 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
 | § 3a | 26.11.2009 | 01.07.2010 | eingefügt | GS 37.0062 |
@@ -853,14 +872,21 @@ GS 34.0143
 | § 26 Abs. 5 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
 | Titel 7 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
 | Titel 7.1 | 26.01.2006 | 01.01.2007 | geändert | GS 35.1013 |
+| Titel 7.1 | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
 | § 27 | 29.09.2016 | 01.01.2017 | Titel geändert | GS 2016.071 |
+| § 27 | 16.12.2020 | 01.01.2022 | Titel geändert | GS 2021.077 |
 | § 27 Abs. 1<sup>bis</sup> | 26.01.2006 | 01.01.2007 | eingefügt | GS 35.1013 |
 | § 27 Abs. 2 | 29.09.2016 | 01.01.2017 | aufgehoben | GS 2016.071 |
 | § 27 Abs. 3 | 26.01.2006 | 01.01.2007 | geändert | GS 35.1013 |
 | § 27 Abs. 3 | 29.09.2016 | 01.01.2017 | geändert | GS 2016.071 |
+| § 27a | 16.12.2020 | 01.01.2022 | eingefügt | GS 2021.077 |
 | § 28 | 26.01.2006 | 01.01.2007 | totalrevidiert | GS 35.1013 |
+| § 28 Abs. 1, Bst. b. | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
+| § 28 Abs. 1, Bst. c. | 16.12.2020 | 01.01.2022 | eingefügt | GS 2021.077 |
 | § 28 Abs. 2 | 08.03.2012 | 01.01.2013 | geändert | GS 37.0916 |
+| § 28 Abs. 2 | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
 | § 28 Abs. 3 | 08.03.2012 | 01.01.2013 | geändert | GS 37.0916 |
+| § 28 Abs. 3 | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
 | § 28a | 26.01.2006 | 01.01.2007 | eingefügt | GS 35.1014 |
 | § 28a Abs. 1 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0063 |
 | § 28a Abs. 1<sup>bis</sup> | 26.11.2009 | 01.07.2010 | eingefügt | GS 37.0063 |
@@ -874,6 +900,7 @@ GS 34.0143
 | § 30 | 21.06.2007 | 01.01.2008 | Titel geändert | GS 36.0268 |
 | § 30 Abs. 1 | 21.06.2007 | 01.01.2008 | geändert | GS 36.0268 |
 | § 30 Abs. 2 | 26.01.2006 | 01.01.2007 | eingefügt | GS 35.1014 |
+| § 30 Abs. 3 | 16.12.2020 | 01.01.2022 | eingefügt | GS 2021.077 |
 | § 30a | 21.06.2007 | 01.01.2008 | eingefügt | GS 36.0268 |
 | § 30a | 29.09.2016 | 01.01.2017 | aufgehoben | GS 2016.071 |
 | § 31 Abs. 2 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0063 |
@@ -899,6 +926,7 @@ GS 34.0143
 | § 35 Abs. 2 | 26.11.2009 | 01.07.2010 | geändert | GS 37.0064 |
 | § 35 Abs. 2 | 19.11.2020 | 01.01.2021 | geändert | GS 2021.007 |
 | § 36 Abs. 1 | 25.06.2009 | 01.01.2010 | geändert | GS 36.1181 |
+| § 36 Abs. 1 | 16.12.2020 | 01.01.2022 | geändert | GS 2021.077 |
 | § 36 Abs. 2 | 05.06.2003 | 01.08.2003 | geändert | GS 34.1134 |
 | § 36 Abs. 2 | 25.06.2009 | 01.01.2010 | aufgehoben | GS 36.1181 |
 | § 36 Abs. 3 | 05.06.2003 | 01.08.2003 | geändert | GS 34.1134 |
@@ -923,6 +951,7 @@ GS 34.0143
 | Anhang 1 | 10.09.2015 | 01.01.2016 | Inhalt geändert | GS 2015.071 |
 | Anhang 1 | 29.09.2016 | 01.01.2017 | Inhalt geändert | GS 2016.071 |
 | Anhang 1 | 19.11.2020 | 01.01.2021 | Inhalt geändert | GS 2021.007 |
+| Anhang 1 | 16.12.2020 | 01.01.2022 | Inhalt geändert | GS 2021.077 |
 
 [^1]: SGS 100
 [^2]: SGS 180
