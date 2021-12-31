@@ -3,18 +3,19 @@ jurisdiction: "FR"
 number: "122.73.1"
 title: "Gesetz über die Pensionskasse des Staatspersonals"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/24040/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5411"
 format: "pdf"
 ---
 
 122.73.1
 Gesetz über die Pensionskasse des Staatspersonals (PKG)
-vom 12.05.2011 (Fassung in Kraft getreten am 01.01.2017)
+vom 12.05.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) und seine Ausführungsbestimmungen;
+gestützt auf das Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge (BVG) und seine Ausführungsbestimmungen;
 gestützt auf das Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (FZG)
 und seine Ausführungsbestimmungen;
 gestützt auf die Botschaft des Staatsrats vom 8. Februar 2011;
@@ -28,48 +29,46 @@ Allgemeine Bestimmungen
 Art. 1
 Rechtliche Stellung
 1
-Die Pensionskasse des Staatspersonals (die Pensionskasse) ist eine öffent lich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Ihr Sitz ist in Freiburg.
+Die Pensionskasse des Staatspersonals (die Pensionskasse) ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Ihr Sitz ist in Freiburg.
 2
-Sie wird bei der zuständigen Aufsichtsbehörde in das Register für die
-berufliche Vorsorge eingetragen.
+Sie wird bei der zuständigen Aufsichtsbehörde in das Register für die berufliche Vorsorge eingetragen.
 3
 Sie kann ins Handelsregister eingetragen werden.
 Art. 2
 Zweck
 1
-Die Pensionskasse gewährt im Rahmen der beruflichen Vorsorge Leistungen bei Pensionierung, Invalidität und Tod. Zu diesem Zweck erstellt sie
-mehrere, nach unterschiedlichem Primat funktionierende Vorsorgepläne.
+Die Pensionskasse gewährt im Rahmen der beruflichen Vorsorge Leistungen bei Pensionierung, Invalidität und Tod. Zu diesem Zweck führt sie mehrere Vorsorgepläne im Beitragsprimat.
 Art. 3
 Verhältnis zum BVG
 1
-Die Pensionskasse führt die obligatorische berufliche Vorsorge gemäss
-dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) durch.
-
+Die Pensionskasse führt die obligatorische berufliche Vorsorge gemäss dem
+Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) durch.
 1
 
 122.73.1
 
 Pensionskasse des Staatspersonals – G
-2
 
 Sie erbringt die Leistungen gemäss diesem Gesetz und ihren Reglementen,
 mindestens aber die Leistungen nach BVG.
+2
+
 Art. 4
 Angeschlossene Arbeitgeber und versicherte Personen
 1
-Der Staat – einschliesslich der staatlichen Anstalten mit eigener Rechtsper sönlichkeit – ist als Arbeitgeber von Gesetzes wegen der Pensionskasse
-angeschlossen. Die Arbeitnehmenden im Dienste des Staates sind zu den in
-den reglementarischen Bestimmungen der Pensionskasse festgelegten Bedingungen obligatorisch bei der Pensionskasse versichert.
+Der Staat – einschliesslich der staatlichen Anstalten mit eigener Rechtspersönlichkeit – ist als Arbeitgeber von Gesetzes wegen der Pensionskasse angeschlossen. Die Arbeitnehmenden im Dienste des Staates sind zu den in den
+reglementarischen Bestimmungen der Pensionskasse festgelegten Bedingungen obligatorisch bei der Pensionskasse versichert.
 2
 Die Pensionskasse kann mit der Zustimmung des Staatsrates erlauben, dass
 sich Gemeinden, gemeinnützige Einrichtungen mit Sitz und Tätigkeit im
-Kanton und Einrichtungen, die an der Verwaltung der Pensionskasse mittel bar oder unmittelbar mitwirken (externe Institutionen), anschliessen. Die
+Kanton und Einrichtungen, die an der Verwaltung der Pensionskasse mittelbar oder unmittelbar mitwirken (externe Institutionen), anschliessen. Die
 Arbeitnehmenden im Dienste der externen Institutionen werden gemäss den
 reglementarischen Bestimmungen der Pensionskasse versichert.
 3
-Die Pensionskasse legt in ihren reglementarischen Bestimmungen die Vor aussetzungen für den Anschluss externer Institutionen und für die Kündigung des Anschlusses sowie die Teilliquidation fest. Artikel 11 bleibt vorbehalten.
+Die Pensionskasse legt in ihren reglementarischen Bestimmungen die Voraussetzungen für den Anschluss externer Institutionen und für die Kündigung
+des Anschlusses sowie die Teilliquidation fest. Artikel 11 bleibt vorbehalten.
 4
-Der Arbeitgeber ist verantwortlich für die Versicherung der Arbeitnehmen den. Die Pflichten des Arbeitgebers werden in den reglementarischen Bestimmungen der Pensionskasse festgelegt.
+Der Arbeitgeber ist verantwortlich für die Versicherung der Arbeitnehmenden. Die Pflichten des Arbeitgebers werden in den reglementarischen Bestimmungen der Pensionskasse festgelegt.
 2
 
 Finanzielle Grundlagen
@@ -82,49 +81,55 @@ Aktiven per Bilanzstichtag zum Marktwert, vermindert um die nichtversicherungste
 2
 Die Pensionskasse führt für die in den verschiedenen Vorsorgeplänen versicherten Personen ein gemeinsames Konto.
 3
-Die Jahresrechnung der Pensionskasse wird entsprechend der Gesetzge bung des Bundes erstellt und per 31. Dezember abgeschlossen.
-
+Die Jahresrechnung der Pensionskasse wird entsprechend der Gesetzgebung
+des Bundes erstellt und per 31. Dezember abgeschlossen.
+Art. 6
+Anlage des Vermögens
+1
+Das Vermögen der Pensionskasse wird im Rahmen der Bestimmungen des
+BVG so angelegt, dass Sicherheit, genügender Ertrag, eine angemessene Verteilung der Risiken und die Deckung des voraussehbaren Bedarfs an flüssigen
+Mitteln gewährleistet sind. Die Sicherheit der Vermögensanlage geht dem Ertrag vor.
 2
 
 122.73.1
 
 Pensionskasse des Staatspersonals – G
 
-Art. 6
-Anlage des Vermögens
-1
-Das Vermögen der Pensionskasse wird im Rahmen der Bestimmungen des
-BVG so angelegt, dass Sicherheit, genügender Ertrag, eine angemessene
-Verteilung der Risiken und die Deckung des voraussehbaren Bedarfs an
-flüssigen Mitteln gewährleistet sind. Die Sicherheit der Vermögensanlage
-geht dem Ertrag vor.
 Art. 7
 Vorsorgepläne
 1
 Die Pensionskasse führt die folgenden Vorsorgepläne:
-a) einen Grundplan mit Leistungsprimat auf der Grundlage der Summe
-der während der gesamten beruflichen Laufbahn versicherten Löhne
-(«Pensionsplan»);
-b) einen Vorsorgeplan mit Beitragsprimat auf der Grundlage der BVGAltersgutschriften für Personen, die nicht im Grundplan versichert
-sind («BVG-Plan»);
+a) einen Grundplan im Beitragsprimat («Pensionsplan»);
+b) einen Vorsorgeplan mit Beitragsprimat auf der Grundlage der BVGAltersgutschriften für Personen, die nicht im Grundplan versichert sind
+(«BVG-Plan»);
 c) einen Ergänzungsplan mit Beitragsprimat für Kaderpersonen, dessen
 Finanzierungsweise für die versicherten Personen nicht vorteilhafter
 sein darf als jene des Grundplans gemäss Buchstabe a.
+2
+Die Pensionskasse kann im Pensionsplan und im Ergänzungsplan für Kaderpersonen maximal drei Vorsorgepläne vorsehen. Im BVG-Plan wird hingegen nur ein Vorsorgeplan angeboten.
 Art. 8
 Finanzierungssysteme
 1
-Das Finanzierungssystem des Pensionsplans ist ein gemischtes Finanzierungssystem, das nach dem Grundsatz der Teilkapitalisierung betrieben
-wird. Es wird gemäss den Artikeln 72a und 72b BVG geregelt. Der Deckungsgrad von 80 % der Gesamtverbindlichkeiten der Kasse muss spätestens am 1. Januar 2052 erreicht werden.
+Das Finanzierungssystem des Pensionsplans ist ein gemischtes Finanzierungssystem, das nach dem Grundsatz der Teilkapitalisierung betrieben wird.
+Es wird gemäss den Artikeln 72a und 72b BVG geregelt. Der Deckungsgrad
+von 80 % der Gesamtverbindlichkeiten der Kasse muss spätestens am 1. Januar 2052 erreicht werden.
+1a
+Die Pensionskasse unterbreitet ihrer Aufsichtsbehörde alle fünf Jahre einen
+Finanzierungsplan für den Pensionsplan, der die Anforderungen nach Absatz 1 erfüllt, zur Genehmigung.
 2
-Den Vorsorgeplänen mit Beitragsprimat liegt das integrale Kapitaldeckungsverfahren zugrunde. Es bezweckt, mit dem entsprechenden Nettovorsorgevermögen einen versicherungstechnischen Reservefonds in der Höhe
-von mindestens 100 % der versicherungstechnischen Verpflichtungen zu garantieren.
+Dem BVG-Plan und dem Ergänzungsplan für Kaderpersonen liegt das Vollkapitalisierungsverfahren zugrunde. Demnach werden die versicherungstechnischen Verpflichtungen mit dem entsprechenden Nettovorsorgevermögen zu
+mindestens 100 % gedeckt.
 3
 Die versicherungstechnischen Verpflichtungen umfassen die Vorsorgekapitalien der Versicherten, die Vorsorgekapitalien der Leistungsempfänger und
 die erforderlichen technischen Rückstellungen, die auf denselben Zeitpunkt
 wie das Vorsorgevermögen berechnet werden.
 4
-Der Barwert der Vorsorgekapitalien der Leistungsempfänger wird unter
-Berücksichtigung der erworbenen Teuerungsanpassung berechnet. Die zukünftige Indexierung der Pensionen und Renten wird nicht mit einberechnet.
+Der Barwert der Vorsorgekapitalien der Leistungsempfänger wird unter Berücksichtigung der erworbenen Teuerungsanpassung berechnet. Die zukünftige Indexierung der Pensionen und Renten wird nicht mit einberechnet.
+Art. 9
+Finanzielles Gleichgewicht
+1
+Die Finanzierungssysteme der Pensionskasse werden nach dem Grundsatz
+des finanziellen Gleichgewichts geführt.
 
 3
 
@@ -132,39 +137,41 @@ Berücksichtigung der erworbenen Teuerungsanpassung berechnet. Die zukünftige I
 
 Pensionskasse des Staatspersonals – G
 
-Art. 9
-Finanzielles Gleichgewicht
-1
-Die Finanzierungssysteme der Pensionskasse werden nach dem Grundsatz
-des finanziellen Gleichgewichts geführt.
-2
-Das finanzielle Gleichgewicht wird anhand des Finanzierungsgrads gemessen. Dieser entspricht dem Verhältnis zwischen Nettovorsorgevermögen und
-dem versicherungstechnischen Reservefonds des betreffenden Vorsorgeplans
-zum gegebenen Zeitpunkt.
+Das finanzielle Gleichgewicht des Pensionsplans wird am Finanzierungsplan nach Artikel 8 Abs. 1a gemessen. Das finanzielle Gleichgewicht des
+BVG-Plans und des Ergänzungsplans für Kaderpersonen wird am Deckungsgrad von 100 % gemessen.
 3
-Das finanzielle Gleichgewicht der Pensionskasse wird als genügend erachtet, wenn der Finanzierungsgrad zum gegebenen Zeitpunkt mindestens
-100 % beträgt. Der zu Beginn einer Projektionsperiode erreichte Finanzierungsgrad des Pensionsplans muss zudem auf der Grundlage von Berechnungen, die anhand jährlicher Voranschlagsprojektionen nach dem Grundsatz der offenen Kasse vorgenommen werden, während der gesamten Finanzierungsperiode nach Absatz 4 aufrecht erhalten werden; er muss jedoch
-mindestens 100 % betragen.
+Das finanzielle Gleichgewicht des Pensionsplans gilt als erreicht, wenn der
+Deckungsgrad zum gegebenen Zeitpunkt dem von der Pensionskasse verabschiedeten Finanzierungsplan entspricht. Zudem muss der Finanzierungsplan
+auf der Grundlage von Projektionsberechnungen für die massgebende Finanzierungsperiode eingehalten werden.
+3a
+Das finanzielle Gleichgewicht des BVG-Plans und des Ergänzungsplans für
+Kaderpersonen gilt als erreicht, wenn der Deckungsgrad zum gegebenen
+Zeitpunkt mindestens 100 % beträgt. Zudem muss der Deckungsgrad von
+100 %, auf der Grundlage von Berechnungen anhand jährlicher Voranschlagsprojektionen, für die massgebende Finanzierungsperiode eingehalten
+werden.
 4
-Die massgebende Finanzierungsperiode beträgt zwanzig Jahre ab dem
-Zeitpunkt des versicherungstechnischen Gutachtens.
+Die massgebende Finanzierungsperiode beträgt zwanzig Jahre ab dem Zeitpunkt des versicherungstechnischen Gutachtens, für den Pensionsplan läuft
+sie jedoch bis mindestens 2052.
 5
-Zeigen die Projektionsberechnungen der anerkannten Expertin oder des
-anerkannten Experten bei der Finanzierung der Pensionskasse ein strukturelles Ungleichgewicht auf, so entscheidet der Vorstand der Pensionskasse (der
+Zeigen die Projektionsberechnungen der anerkannten Expertin oder des anerkannten Experten bei der Finanzierung der Pensionskasse ein strukturelles
+Ungleichgewicht auf, so entscheidet der Vorstand der Pensionskasse (der
 Vorstand) über die Massnahmen, die ergriffen werden müssen, um das
-Gleichgewicht wiederherzustellen. Ist eine Gesetzesänderung nötig, so unterbreitet der Vorstand nach Anhören der anerkannten Expertin oder des anerkannten Experten dem Staatsrat Anträge. Der Staatsrat entscheidet über
-das weitere Vorgehen und unterbreitet dem Grossen Rat gegebenenfalls
-einen Entwurf.
+Gleichgewicht wiederherzustellen. Ist eine Gesetzesänderung nötig, so unterbreitet der Vorstand nach Anhören der anerkannten Expertin oder des anerkannten Experten dem Staatsrat Anträge. Der Staatsrat entscheidet über das
+weitere Vorgehen und unterbreitet dem Grossen Rat gegebenenfalls einen
+Entwurf.
 6
-Besteht in der Finanzierung ein strukturelles Ungleichgewicht, so informiert die Pensionskasse die Aufsichtsbehörde; sie setzt dabei deren Stellungnahme zu den Massnahmen um, die zur Wiederherstellung des Gleich gewichts zu ergreifen sind.
+Besteht in der Finanzierung ein strukturelles Ungleichgewicht, so informiert
+die Pensionskasse die Aufsichtsbehörde; sie setzt dabei deren Stellungnahme
+zu den Massnahmen um, die zur Wiederherstellung des Gleichgewichts zu
+ergreifen sind.
+2
+
 Art. 10
 Sanierungsmassnahmen
 1
 Ist ein finanzielles Ungleichgewicht (Unterdeckung) aus konjunkturellen
-oder strukturellen Gründen (schwache Finanzmärkte, vorübergehendes
-überdurchschnittliches Auftreten von Schadensfällen usw.), vorherzusehen
-oder tatsächlich eingetreten, so müssen Sanierungsmassnahmen ergriffen
-werden.
+oder strukturellen Gründen (schwache Finanzmärkte, vorübergehendes überdurchschnittliches Auftreten von Schadensfällen usw.), vorherzusehen oder
+tatsächlich eingetreten, so müssen Sanierungsmassnahmen ergriffen werden.
 2
 Der Vorstand legt die Kategorien von Sanierungsmassnahmen und die Umstände fest, unter denen solche Massnahmen ergriffen werden müssen.
 
@@ -173,87 +180,113 @@ Der Vorstand legt die Kategorien von Sanierungsmassnahmen und die Umstände fest
 122.73.1
 
 Pensionskasse des Staatspersonals – G
-3
 
-Der Vorstand entscheidet zusammen mit der anerkannten Expertin oder
-dem anerkannten Experten über Sanierungsmassnahmen. Diese müssen zuvor dem Staatsrat zur Stellungnahme unterbreitet werden. Der Staatsrat
-kann dabei die Föderation der Personalverbände der Staatsangestellten des
-Kantons Freiburg (FEDE) und die Vereinigung der höheren Kader und Magistratspersonen des Staates Freiburg konsultieren. Im Übrigen bleibt Artikel 14 vorbehalten.
+Der Vorstand entscheidet zusammen mit der anerkannten Expertin oder dem
+anerkannten Experten über Sanierungsmassnahmen. Diese müssen zuvor dem
+Staatsrat zur Stellungnahme unterbreitet werden. Der Staatsrat kann dabei die
+Föderation der Personalverbände der Staatsangestellten des Kantons Freiburg
+(FEDE), der Verband des Personals öffentlicher Dienste Freiburg (VPOD
+Freiburg) und die Vereinigung der höheren Kader und Magistratspersonen
+des Staates Freiburg konsultieren. Im Übrigen bleibt Artikel 14 vorbehalten.
 4
 Der Vorstand informiert die Aufsichtsbehörde; er berücksichtigt deren Stellungnahme zu den notwendigen Sanierungsmassnahmen.
+3
+
 Art. 11
 Staatsgarantie
 1
 Der Staat garantiert die Leistungen nach Artikel 72c Abs. 1 BVG, soweit
-diese nicht vollständig im Sinne von Artikel 72a BVG auf der Basis des
-Ausgangsdeckungsgrades finanziert sind.
+diese nicht vollständig im Sinne von Artikel 72a BVG auf der Basis des Ausgangsdeckungsgrades finanziert sind.
 2
-Wird die Staatsgarantie in Anspruch genommen, so überweisen die externen Institutionen dem Staat den auf sie entfallenden Anteil. Die Pensionskasse legt in ihren reglementarischen Bestimmungen die Berechnungsregeln
-fest.
-3
-
-Beiträge
-
+Wird die Staatsgarantie in Anspruch genommen, so überweisen die externen
+Institutionen dem Staat den auf sie entfallenden Anteil. Die Pensionskasse
+legt in ihren reglementarischen Bestimmungen die Berechnungsregeln fest.
+3 Beiträge
 Art. 12
 Bemessungsgrundlagen für die Beiträge
 1
-Die Höhe der Beiträge der Versicherten und der angeschlossenen Arbeitge ber wird auf der Grundlage des versicherten Lohnes bestimmt. Dieser entspricht dem in den reglementarischen Bestimmungen der Pensionskasse
-festgelegten massgebenden AHV-Lohn, vermindert um den Koordinationsabzug.
+Die Höhe der Beiträge der Versicherten und der angeschlossenen Arbeitgeber wird auf der Grundlage des versicherten Lohnes bestimmt. Dieser entspricht dem in den reglementarischen Bestimmungen der Pensionskasse festgelegten massgebenden AHV-Lohn, vermindert um den Koordinationsabzug.
 2
-Der Koordinationsabzug im Pensionsplan und BVG-Plan entspricht demjenigen des BVG. Die Pensionskasse kann in ihren reglementarischen Bestim mungen vorsehen, dass der Koordinationsabzug im Verhältnis zum Beschäftigungsgrad reduziert wird.
+Der Koordinationsabzug im Pensionsplan und BVG-Plan entspricht demjenigen des BVG. Die Pensionskasse kann in ihren reglementarischen Bestimmungen vorsehen, dass der Koordinationsabzug im Verhältnis zum Beschäftigungsgrad reduziert wird.
 Art. 13
 Beiträge der Arbeitgeber und der Versicherten – Allgemeines
 1
-Im Pensionsplan muss der Pensionskasse ein Beitrag in der Höhe von
-25,9 % des versicherten Lohnes entrichtet werden; davon gehen 10,66 %
-zulasten der versicherten Person und 15,24 % zulasten des Arbeitgebers.
+Im Pensionsplan werden die Pensionskassenbeiträge der versicherten Person
+und des Arbeitgebers gemäss folgender Tabelle in Prozenten des versicherten
+Lohns entsprechend dem BVG-Alter der versicherten Person festgelegt:
+BVG-Alter
 
+Beitragssatz versicherte Person
+
+Beitragssatz Arbeitgeber
+
+22 – 34 Jahre
+
+10,02 %
+
+12,38 %
+
+35 – 44 Jahre
+
+10,02 %
+
+13,38 %
+
+45 – 54 Jahre
+
+12,92 %
+
+16,88 %
+
+55 – 70 Jahre
+
+13,02 %
+
+21,38 %
 5
 
 122.73.1
 
 Pensionskasse des Staatspersonals – G
-2
 
+Bietet die Pensionskasse in Anwendung von Artikel 7 Abs. 2 mehrere Vorsorgepläne an, so gehen die daraus resultierenden höheren Beiträge vollständig zulasten der versicherten Personen.
+2
 Im BVG-Plan wird der Beitrag in Prozenten des versicherten Lohns nach
 Massgabe der BVG-Altersgutschriften festgelegt. Die Pensionskasse legt in
 ihren reglementarischen Bestimmungen den Beitragsteil für die Risikodeckung und die Verwaltungskosten fest. Der Beitrag wird zwischen der versicherten Person und dem Arbeitgeber paritätisch aufgeteilt.
 3
-Im Ergänzungsplan für Kaderpersonen legt der Staatsrat den Beitrag und
-die Aufteilung zwischen dem Arbeitgeber und den Arbeitnehmenden fest.
+Im Ergänzungsplan für Kaderpersonen legt der Staatsrat den Beitrag und die
+Aufteilung zwischen dem Arbeitgeber und den Arbeitnehmenden fest.
 4
-In den reglementarischen Bestimmungen der Pensionskasse werden die
-Regeln festgelegt, nach denen die Beiträge erhoben werden.
+In den reglementarischen Bestimmungen der Pensionskasse werden die Regeln festgelegt, nach denen die Beiträge erhoben werden.
+1a
+
 Art. 14
 
 Beiträge der Arbeitgeber und der Versicherten – Bei Unterdeckung
 1
 Der Staatsrat legt auf Antrag des Vorstands die zeitlich befristeten Beiträge
-fest, die als Sanierungsmassnahme im Sinne von Artikel 10 zusätzlich zu
-den Beiträgen nach Artikel 13 erhoben werden.
+fest, die als Sanierungsmassnahme im Sinne von Artikel 10 zusätzlich zu den
+Beiträgen nach Artikel 13 erhoben werden.
 2
 Übersteigen die zusätzlichen Beiträge insgesamt 2 %, so unterbreitet der
 Staatsrat diese Erhöhung dem Grossen Rat zum Beschluss.
-4
-
-Leistungen
-
+4 Leistungen
 Art. 15
 Rentenziel
 1
-Die Pensionskasse zahlt den bei ihr versicherten Personen und ihren Hinterlassenen Leistungen aus, die ihnen beim Eintreten eines Versicherungsfalls (Alter, Tod oder Invalidität) zusammen mit den Leistungen der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (AHV/IV)
-die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise erlaubt.
+Die Pensionskasse zahlt den bei ihr versicherten Personen und ihren Hinterlassenen Leistungen aus, die ihnen beim Eintreten eines Versicherungsfalls
+(Alter, Tod oder Invalidität) zusammen mit den Leistungen der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (AHV/IV) die Fortsetzung der gewohnten Lebenshaltung in angemessener Weise erlaubt.
 2
-Die Leistungen werden in den reglementarischen Bestimmungen der Pensionskasse entsprechend dem Rentenziel nach Absatz 1 und entsprechend
-den Artikeln 16 und 17 definiert.
+Die Leistungen werden in den reglementarischen Bestimmungen der Pensionskasse entsprechend dem Rentenziel nach Absatz 1 und entsprechend den
+Artikeln 16 und 17 definiert.
 Art. 16
 Alterspension und Altersrente – Mindestalter
 1
 Im Pensionsplan hat die versicherte Person frühestens ab dem vollendeten
 58. Altersjahr Anspruch auf die Alterspension.
 2
-Im BVG-Plan wird das Mindestrentenalter durch die reglementarischen
-Bestimmungen der Pensionskasse festgelegt.
+Im BVG-Plan wird das Mindestrentenalter durch die reglementarischen Bestimmungen der Pensionskasse festgelegt.
 
 6
 
@@ -264,8 +297,8 @@ Pensionskasse des Staatspersonals – G
 Art. 17
 Alterspension und Altersrente – Beteiligung des Arbeitgebers
 1
-Der Staat beteiligt sich an der Finanzierung der Renten, die seine Arbeitnehmer vor Erreichen des AHV-Rentenalters beziehen. Er kann sich auch an
-den Einkäufen beteiligen, die von den Versicherten getätigt werden.
+Der Staat beteiligt sich an der Finanzierung der Renten, die seine Arbeitnehmer vor Erreichen des AHV-Rentenalters beziehen. Er kann sich auch an den
+Einkäufen beteiligen, die von den Versicherten getätigt werden.
 2
 Die Gesetzgebung über das Staatspersonal legt die Voraussetzungen für die
 Beteiligung des Staates und deren Umfang fest.
@@ -285,41 +318,45 @@ b) die Verwaltung.
 Art. 19
 Vorstand – Zusammensetzung
 1
-Der Vorstand besteht aus zwölf Mitgliedern, von denen sechs den Staat
-und sechs die Arbeitnehmenden vertreten. Die Mitglieder des Vorstands unterstehen dem Gesetz betreffend die Dauer der öffentlichen Nebenämter.
+Der Vorstand besteht aus zwölf Mitgliedern, von denen sechs den Staat und
+sechs die Arbeitnehmenden vertreten. Die Mitglieder des Vorstands unterstehen dem Gesetz betreffend die Dauer der öffentlichen Nebenämter.
+1a
+Die Mitglieder des Vorstands müssen einen guten Leumund haben und
+Gewähr für eine einwandfreie Geschäftstätigkeit bieten. Insgesamt müssen
+sie über die zur ordnungsgemässen Erfüllung ihrer Aufgaben erforderlichen
+Fähigkeiten verfügen, insbesondere in den Bereichen berufliche Vorsorge
+und Personalwesen, Finanzanlagen und Bauwesen sowie im Rechtswesen.
 2
 Wird das Dienstverhältnis eines vom Staat entlöhnten Vorstandsmitglieds
 beendigt oder tritt ein Vorstandsmitglied zurück, so verständigt der Vorstand
 die zuständige Behörde oder das zuständige Organ, damit ein Ersatz bezeichnet werden kann.
 3
 Von den sechs Vorstandsmitgliedern, die die Arbeitnehmenden vertreten,
-werden fünf Mitglieder über die FEDE und ein Mitglied über die Vereini gung der höheren Kader und Magistratspersonen des Staates Freiburg
-gewählt.
+werden vier Mitglieder über die FEDE, ein Mitglied über den VPOD Freiburg und ein Mitglied über die Vereinigung der höheren Kader und Magistratspersonen des Staates Freiburg gewählt.
 4
-Die zuständige Direktionsvorsteherin oder der zuständige Direktionsvorsteher und die Chefin oder der Chef des Amtes für Personal und Organisati on vertreten den Arbeitgeber. Der Staatsrat bezeichnet die vier weiteren
-Arbeitgebervertreter.
+Ein Mitglied des Staatsrats vertritt den Arbeitgeber. Ausserdem bezeichnet
+der Staatsrat weitere fünf Personen, die den Arbeitgeber vertreten.
 
 7
 
 122.73.1
 
 Pensionskasse des Staatspersonals – G
-5
 
-Die FEDE und die Vereinigung der höheren Kader und Magistratspersonen
-des Staates Freiburg organisieren die Wahl der Vorstandsmitglieder, die die
-Arbeitnehmenden vertreten. Dabei sind die verschiedenen Kategorien von
-Arbeitnehmenden und ihre zahlenmässige Bedeutung zu berücksichtigen;
-der Staatsrat legt die entsprechenden Regeln fest. Mindestens vier Mitglieder der Arbeitnehmendenvertretung müssen bei der Pensionskasse versichert
-sein.
+Die FEDE, der VPOD Freiburg und die Vereinigung der höheren Kader und
+Magistratspersonen des Staates Freiburg organisieren die Wahl der Vorstandsmitglieder, die die Arbeitnehmenden vertreten. Dabei sind die verschiedenen Kategorien von Arbeitnehmenden und ihre zahlenmässige Bedeutung zu berücksichtigen; der Staatsrat legt die entsprechenden Regeln fest.
+Mindestens vier Mitglieder der Arbeitnehmendenvertretung müssen bei der
+Pensionskasse versichert sein.
 6
 Die Personen, die eine Alterspension der Pensionskasse beziehen, wählen
-unter den ehemaligen Staatsangestellten eine Vertreterin oder einen Vertre ter. Diese Person nimmt mit beratender Stimme an den Vorstandssitzungen
-teil.
+unter den ehemaligen Staatsangestellten eine Vertreterin oder einen Vertreter.
+Diese Person nimmt mit beratender Stimme an den Vorstandssitzungen teil.
 7
 Präsidiert wird der Vorstand abwechslungsweise von einem Mitglied, das
 die Arbeitnehmenden, und einem Mitglied, das die Arbeitgeber vertritt. Der
 Vorstand kann den Vorsitz jedoch anders regeln.
+5
+
 Art. 20
 Vorstand – Allgemeine Aufgaben
 1
@@ -329,19 +366,19 @@ aussen. Er hat insbesondere die folgenden Befugnisse:
 a) Er wählt seine Präsidentin oder seinen Präsidenten.
 b) Er schliesst die Anschlussvereinbarungen ab.
 c) Er stellt das Personal der Pensionskasse an.
-d) Er bezeichnet die Personen, die die Pensionskasse in finanziellen
-Angelegenheiten vertreten.
+d) Er bezeichnet die Personen, die die Pensionskasse in finanziellen Angelegenheiten vertreten.
 e) Er trägt gegebenenfalls die Pensionskasse im Handelsregister ein.
 f)
-Er bezeichnet die Revisionsstelle und die anerkannte Expertin oder
-den anerkannten Experten nach Artikel 53 BVG.
+Er bezeichnet die Revisionsstelle und die anerkannte Expertin oder den
+anerkannten Experten nach Artikel 53 BVG.
 g) Er bezeichnet die Expertinnen und Experten sowie die Kommissionen,
 die ihm angegliedert sind.
 h) Er bezeichnet wenn nötig andere externe Revisionsstellen für die Prüfung besonderer Aufgaben.
 i)
 Er genehmigt den Jahresbericht und die Jahresrechnung .
 j)
-Er arbeitet die Entwürfe für Ausführungsbestimmungen dieses Gesetzes aus, für deren Erlass der Staatsrat zuständig ist.
+Er arbeitet die Entwürfe für Ausführungsbestimmungen dieses Gesetzes
+aus, für deren Erlass der Staatsrat zuständig ist.
 k) Er entscheidet über die Gewährung von Leistungen.
 l)
 Er verwaltet das Vermögen der Pensionskasse .
@@ -352,10 +389,11 @@ m) Er legt die Entlöhnung seiner Mitglieder fest.
 122.73.1
 
 Pensionskasse des Staatspersonals – G
-2
 
 Im Rahmen seiner Befugnisse kann der Vorstand Drittpersonen Aufgaben
 anvertrauen.
+2
+
 Art. 21
 Vorstand – Erlass reglementarischer Bestimmungen
 1
@@ -391,8 +429,8 @@ t)
 die Übergangsregelung für die Festlegung der Höhe der Leistungen;
 u) die Anschlussbedingungen für externe Institutionen.
 2
-Die vom Vorstand erlassenen reglementarischen Bestimmungen werden
-auf der Website der Pensionskasse veröffentlicht.
+Die vom Vorstand erlassenen reglementarischen Bestimmungen werden auf
+der Website der Pensionskasse veröffentlicht.
 
 9
 
@@ -403,8 +441,8 @@ Pensionskasse des Staatspersonals – G
 Art. 22
 Verwaltung
 1
-Das Verwaltungspersonal der Pensionskasse untersteht den gesetzlichen
-Bestimmungen über das Staatspersonal. Im Voranschlag zählt dieses Personal nicht zum Staatspersonal.
+Das Verwaltungspersonal der Pensionskasse untersteht den gesetzlichen Bestimmungen über das Staatspersonal. Im Voranschlag zählt dieses Personal
+nicht zum Staatspersonal.
 2
 Die Verwaltung der Pensionskasse hat folgende Befugnisse:
 a) Sie zahlt die geschuldeten Leistungen aus.
@@ -422,12 +460,12 @@ Grundsätze für die Vorstandsarbeit
 Art. 23
 Unvereinbarkeit
 1
-Gehört ein Vorstandsmitglied einem Organ oder der Geschäftsführung eines gewinnorientierten Unternehmens an, das direkt oder indirekt mit der
-Pensionskasse zu tun hat, so muss es dies dem Vorstand melden.
+Gehört ein Vorstandsmitglied einem Organ oder der Geschäftsführung eines
+gewinnorientierten Unternehmens an, das direkt oder indirekt mit der Pensionskasse zu tun hat, so muss es dies dem Vorstand melden.
 2
 Der Vorstand entscheidet darüber, ob dieses Mandat oder dieses Anstellungsverhältnis mit dem Amt eines Vorstandsmitglieds vereinbar ist.
 3
-Sind die ausgeübten Funktionen nicht vereinbar, so verständigt der Vorstand die zuständige Behörde oder das zuständige Organ, damit ein Ersatz mitglied bezeichnet wird.
+Sind die ausgeübten Funktionen nicht vereinbar, so verständigt der Vorstand die zuständige Behörde oder das zuständige Organ, damit ein Ersatzmitglied bezeichnet wird.
 Art. 24
 Ausstand
 1
@@ -437,17 +475,18 @@ Art. 25
 Amtsgeheimnis und Haftung
 1
 Die Mitglieder des Vorstands, der Kommissionen und der Verwaltung sowie die Revisionsstellen und die Expertinnen und Experten unterstehen dem
-Amtsgeheimnis im Sinne von Artikel 60 des Gesetzes vom 17. Oktober
-2001 über das Staatspersonal (StPG).
+Amtsgeheimnis im Sinne von Artikel 60 des Gesetzes vom 17. Oktober 2001
+über das Staatspersonal (StPG).
 
 10
 
 122.73.1
 
 Pensionskasse des Staatspersonals – G
+
+Die Mitglieder des Vorstands, die mit der Geschäftsführung und der Verwaltung beauftragten Personen sowie die Revisionsstellen und die Expertinnen und Experten haften für die Schäden, die sie der Pensionskasse absichtlich oder fahrlässig zufügen. Artikel 755 OR gilt sinngemäss für die Revisionsstelle.
 2
 
-Die Mitglieder des Vorstands, die mit der Geschäftsführung und der Verwaltung beauftragten Personen sowie die Revisionsstellen und die Expertinnen und Experten haften für die Schäden, die sie der Pensionskasse absicht lich oder fahrlässig zufügen. Artikel 755 OR gilt sinngemäss für die Revisionsstelle.
 Art. 26
 Übermittlung der Unterlagen
 1
@@ -458,8 +497,7 @@ Staatsrat nimmt diese Dokumente zur Kenntnis.
 Der Staatsrat übermittelt dem Grossen Rat den Verwaltungsbericht, die
 Jahresrechnung, den Bericht der Revisionsstelle und die Schlussfolgerungen
 des Berichts der anerkannten Pensionskassenexpertin oder des anerkannten
-Pensionskassenexperten. Der Grosse Rat nimmt diese Dokumente zur
-Kenntnis.
+Pensionskassenexperten. Der Grosse Rat nimmt diese Dokumente zur Kenntnis.
 7
 
 Kontrolle und Rechtspflege
@@ -480,8 +518,7 @@ Die anerkannte Expertin oder der anerkannte Experte für berufliche Vorsorge nac
 a) die Pensionskasse jederzeit die Sicherheit dafür bietet, dass sie ihre
 Verpflichtungen erfüllen kann;
 b) die reglementarischen versicherungstechnischen Bestimmungen über
-die Leistungen und die Finanzierung den gesetzlichen Vorschriften
-entsprechen.
+die Leistungen und die Finanzierung den gesetzlichen Vorschriften entsprechen.
 2
 Sie oder er unterbreitet dem Vorstand Empfehlungen insbesondere über:
 a) die Höhe des technischen Zinssatzes und der übrigen technischen
@@ -500,19 +537,154 @@ Bei Streitigkeiten über die Anwendung dieses Gesetzes oder der reglementarische
 der Arbeitgeber, die Pensionskasse und alle anderen Anspruchsberechtigten
 beim Kantonsgericht Klage einreichen.
 2
-Bevor die Klage eingereicht wird, müssen der Pensionskasse gemäss Artikel 102 VRG die Ansprüche zusammen mit einer Begründung mitgeteilt
-werden.
-8
+Bevor die Klage eingereicht wird, müssen der Pensionskasse gemäss Artikel
+102 VRG die Ansprüche zusammen mit einer Begründung mitgeteilt werden.
+7a
 
-Schlussbestimmungen
+Übergangsbestimmungen für den Wechsel vom Leistungsprimat
+zum Beitragsprimat im Pensionsplan
 
-Art. 30
-Beiträge
+Art. 29a Betroffene Personen
 1
-Nach Inkrafttreten dieses Gesetzes muss der Pensionskasse im Pensionsplan ein Beitrag von 21,5 % des versicherten Lohns entrichtet werden. Davon trägt die versicherte Person 9 % und der Arbeitgeber 12,5 %.
+Der neue Pensionsplan im Beitragsprimat gilt für die Arbeitnehmenden, die
+zum Zeitpunkt des Inkrafttretens der Änderung vom 26. Juni 2020 dieses Gesetzes bei den Arbeitgebern angestellt und gemäss Artikel 4 Abs. 1 und 2 der
+Pensionskasse angeschlossen sind.
 2
-Zwei Jahre nach Inkrafttreten dieses Gesetzes muss der Pensionskasse der
-Beitrag gemäss Artikel 13 Abs. 1 entrichtet werden.
+Angestellte, deren Dienstverhältnis spätestens am letzten Tag des Monats
+vor dem Inkrafttreten der Änderung vom 26. Juni 2020 dieses Gesetzes endet, sind weiterhin den Bedingungen des Pensionsplans im Leistungsprimat
+unterstellt, der zu diesem Zeitpunkt gilt. Die wohlerworbenen Rechte der übrigen Rentenbezügerinnen und Rentenbezüger sind ebenfalls garantiert.
+Art. 29b
+
+Altersguthaben
+
+Am Tag des Inkrafttretens der Änderung vom 26. Juni 2020 dieses Gesetzes
+schreibt die Pensionskasse dem Altersguthaben jeder aktiven versicherten
+Person ei-nen Betrag gut, der dem aktuellen Wert der erworbenen Leistungen
+ent-spricht, wie er gemäss Artikel 16 des Bundesgesetzes vom 17. Dezember
+1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge am Vortag des Inkrafttretens berechnet wurde.
+1
+
+Art. 29c Kompensationsbetrag – Grundsätze
+1
+Am Datum des Inkrafttretens der Änderung vom 26. Juni 2020 dieses Gesetzes schreibt die Pensionskasse allen aktiven Versicherten auf dem Altersguthaben einen Kompensationsbetrag gut, sofern sie:
+a) über 45-jährig sind und
+b) ihre Stelle vor dem 31. Dezember 2018 angetreten haben.
+
+12
+
+122.73.1
+
+Pensionskasse des Staatspersonals – G
+
+Der Kompensationsbetrag entspricht dem einmaligen Betrag, der dem Altersguthaben der versicherten Person zur Abfederung der Auswirkungen des
+Primatwechsels auf ihre Alterspension per 31. Dezember 2018 gutgeschrieben werden soll. Er errechnet sich aus dem Vergleich der anwartschaftlichen
+Alterspension per 64. Altersjahr gemäss bisherigem Pensionsplan im Leistungsprimat mit der anwartschaftlichen Alterspension im gleichen Altersjahr
+im Vorsorgeplan «Standard».
+3
+Der Kompensationsbetrag hat eine der folgenden Formen:
+a) ein Betrag, mit dem zum Zeitpunkt des Primatwechsels nach den
+gewählten Parametern für alle über 45-jährigen Versicherten die Kürzung der Alterspension gegenüber der bei einer Pensionierung mit
+64 Jahren gemäss bisherigem Pensionsplan zu erwartenden Alterspension auf 9,5 % begrenzt werden kann; oder
+b) ein Betrag, mit dem für die über 54- bis 64-jährigen Versicherten die
+Differenz zwischen der im Alter von 64 Jahren erwarteten Alterspension nach dem alten und dem neuen Pensionsplan unter Berücksichtigung
+der gewählten Parameter degressiv im Umfang von 10 % pro Jahr kompensiert werden soll.
+4
+Der Kompensationsbetrag berechnet sich auf der Grundlage der aktuellen
+Parameter per 31. Dezember 2018, projiziert auf den 31. Dezember 2021. Für
+jede begünstigte versicherte Person wird derjenige Kompensationsbetrag
+nach Absatz 3 gewählt, der für sie vorteilhafter ist.
+5
+Der Kompensationsbetrag wird linear über einen Zeitraum von 15 Jahren ab
+dem Inkrafttreten der Änderung vom 26. Juni 2020 dieses Gesetzes zu
+6,66 % pro Jahr erworben. Bei Austritt aus der Pensionskasse vor Eintritt eines Vorsorgefalls wird der erworbene Kompensationsbetrag in die Austrittsleistung integriert. Bei Pensionierung erhalten die Versicherten den vollen
+Kompensationsbetrag sofort.
+6
+Für die mit Polizeigewalt ausgestatteten Beamtinnen und Beamten liegen
+das Berechnungsalter für den Vergleich der Alterspension bei 60 statt
+64 Jahren und das Referenzalter für den Kompensationsbetrag bei über 50
+statt über 54 Jahren.
+2
+
+Art. 29d Kompensationsbetrag – Finanzierung
+1
+Zur Sicherung der Finanzierung der Kompensationsbeträge überweisen die
+nach Artikel 4 Abs. 1 und 2 angeschlossenen Arbeitgeber der Pensionskasse
+bis spätestens am Tag des Inkrafttretens der Änderung vom 26. Juni 2020
+dieses Gesetzes einen Maximalbetrag von 380 Millionen Franken.
+
+13
+
+122.73.1
+
+Pensionskasse des Staatspersonals – G
+
+Die Höhe der Beteiligung der einzelnen Arbeitgeber wird vom Staatsrat
+festgesetzt und richtet sich nach den Kosten der Massnahmen nach Artikel 29c Abs. 2 für ihre betroffenen Versicherten. Die Berechnungen basieren
+auf dem Stand zwölf Monate vor Inkrafttreten der Änderung vom 26. Juni
+2020 dieses Gesetzes, der auf das Datum des Inkrafttretens dieser Änderung
+projiziert wird, auf der Grundlage der Modalitäten nach Artikel 29c Abs. 4.
+3
+Jeder Arbeitgeber trägt die Kosten für die Kompensationsbeträge seines
+Personals. Die Pensionskasse informiert bis spätestens sechs Monate vor Inkrafttreten der Änderung vom 26. Juni 2020 dieses Gesetzes jeden Arbeitgeber über den fälligen Betrag.
+4
+Die Pensionskasse kann dem Staat Freiburg sowie den angeschlossenen
+Arbeitgebern ein mittelfristiges Darlehen gewähren, das marktgerecht verzinst und über einen Zeitraum von höchstens fünf Jahren zurückgezahlt wird.
+Die Darlehenshöhe und die sonstigen Modalitäten werden zwischen der Pensionskasse und den betroffenen angeschlossenen Arbeitgebern vertraglich
+festgelegt.
+2
+
+Art. 29e Schuldanerkennung
+1
+Die von der Pensionskasse mitgeteilten Beträge nach Artikel 29d gelten als
+Schuldanerkennung im Sinne von Artikel 82 des Bundesgesetzes über
+Schuldbetreibung und Konkurs vom 11. April 1889.
+Art. 29f Buchhalterische Erfassung der Beiträge zulasten des Staates
+1
+Der gesamte in Anwendung von Artikel 29d zulasten des Staates gehende
+Betrag wird dem Eigenkapital des Staates belastet und wirkt sich nicht auf
+die Erfolgsrechnung aus.
+2
+Bei Inkrafttreten der Änderung vom 26. Juni 2020 dieses Gesetzes kann der
+Staat bei der Pensionskasse ein Darlehen in Höhe des Betrags aufnehmen, der
+ihm gemäss der vorstehenden Bestimmung in Rechnung gestellt wurde. Die
+Bedingungen und die Modalitäten richten sich nach Artikel 29d Abs. 4.
+3
+Die folgenden staatlichen Anstalten und interkantonalen Einrichtungen haben dem Staat den Anteil am vorgenannten Betrag für ihr Personal zu überweisen:
+a) die Kantonale Sozialversicherungsanstalt und/oder die ihr angegliederten Einheiten für die von Dritten finanzierten Aufgaben;
+b) die von Dritten finanzierten Sektoren des Amts für den Arbeitsmarkt
+(RAV);
+c) die Nutztierversicherungsanstalt (Sanima);
+d) die Pensionskasse des Staatspersonals des Kantons Freiburg (PKSPF);
+e) die Öffentliche Arbeitslosenkasse (ÖALK);
+14
+
+122.73.1
+
+Pensionskasse des Staatspersonals – G
+
+f)
+g)
+
+das Interprofessionelle Weiterbildungszentrum (IWZ);
+der interkantonale Unterhaltsdienst für das Nationalstrassennetz (SIERA).
+4
+Der Staatsrat legt nach Anhörung der betroffenen Anstalten den Betrag fest,
+den jede Anstalt oder Einrichtung dem Staat überweisen muss.
+5
+Gemäss den Bestimmungen des Gesetzes über die obligatorische Schule tragen die Gemeinden zusammen 50 % der Kosten, die von der Änderung vom
+26. Juni 2020 dieses Gesetzes für die Lehrpersonen und das sozialpädagogische Personal verursacht werden. Die Aufteilung auf die Gemeinden und die
+Zahlungsmodalitäten richten sich nach den Artikeln 68 und 69 des Gesetzes
+vom 9. September 2014 über die obligatorische Schule.
+6
+Der Staat kann den Gemeinden und den vorgenannten Anstalten bei Bedarf
+ein Darlehen gewähren. Der Staatsrat bestimmt die Darlehensbedingungen
+und -modalitäten.
+8 Schlussbestimmungen
+Art. 30
+
+…
+
 Art. 31
 Aufhebung bisherigen Rechts
 1
@@ -531,22 +703,20 @@ erlassen, die einstweilig von diesem Gesetz abweichen.
 Art. 34
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
-dem Finanzreferendum.
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem
+Finanzreferendum.
 2
 Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
-
 1)
 
 Datum des Inkrafttretens: 1. Januar 2012, mit Ausnahme der Artikel 19–25, die am
 01.08.2011 in Kraft treten (StRB 28.06.2011).
 
-12
+15
 
 122.73.1
 
 Pensionskasse des Staatspersonals – G
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 12.05.2011
@@ -563,6 +733,34 @@ Beschluss
 21.11.2014
 10.07.2015
 10.07.2015
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
 
 Berührtes Element
 Erlass
@@ -579,6 +777,34 @@ Art. 13
 Art. 26
 Art. 10
 Art. 19
+Art. 2 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 2
+Art. 8 Abs. 1a
+Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 3a
+Art. 9 Abs. 4
+Art. 10 Abs. 3
+Art. 13 Abs. 1
+Art. 13 Abs. 1, Tabelle, "22 – 34 Jahre"
+Art. 13 Abs. 1, Tabelle, "35 – 44 Jahre"
+Art. 13 Abs. 1, Tabelle, "45 – 54 Jahre"
+Art. 13 Abs. 1, Tabelle, "55 – 70 Jahre"
+Art. 13 Abs. 1a
+Art. 19 Abs. 1a
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 19 Abs. 5
+Abschnitt 7a
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
+Art. 29e
+Art. 29f
+Art. 30
 
 Änderungstyp
 Grunderlass
@@ -595,6 +821,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.01.2012
@@ -611,6 +849,18 @@ Inkrafttreten
 01.01.2015
 01.06.2015
 01.06.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2011_041
@@ -627,48 +877,113 @@ Quelle (ASF seit 2002)
 2014_089
 2015_076
 2015_076
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
 
-Inkrafttreten
-01.01.2012
-01.01.2015
-01.06.2015
-01.01.2015
-01.01.2017
-01.08.2011
-01.06.2015
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
+eingefügt
 
-Quelle (ASF seit 2002)
-2011_041
-2014_089
-2015_076
-2014_089
-2014_089
-2011_041
-2015_076
-2011_041
-2011_041
-2011_041
-2011_041
-2011_041
-2011_041
-2014_089
+01.01.2022
 
+2020_088
+
+eingefügt
+
+01.01.2022
+
+2020_088
+
+eingefügt
+
+01.01.2022
+
+2020_088
+
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+
+16
+
+122.73.1
+
+Pensionskasse des Staatspersonals – G
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 2
 Art. 8
+Art. 8 Abs. 1a
+Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 3a
+Art. 9 Abs. 4
 Art. 10
+Art. 10 Abs. 3
 Art. 11
 Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 1, Tabelle, "22 – 34 Jahre"
+Art. 13 Abs. 1, Tabelle, "35 – 44 Jahre"
+Art. 13 Abs. 1, Tabelle, "45 – 54 Jahre"
+Art. 13 Abs. 1, Tabelle, "55 – 70 Jahre"
+Art. 13 Abs. 1a
 Art. 19
 Art. 19
+Art. 19 Abs. 1a
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 19 Abs. 5
 Art. 20
 Art. 21
 Art. 22
@@ -676,37 +991,205 @@ Art. 23
 Art. 24
 Art. 25
 Art. 26
+Abschnitt 7a
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 29d
+Art. 29e
+Art. 29f
+Art. 30
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
-geändert
-geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 12.05.2011
+26.06.2020
+26.06.2020
+26.06.2020
 21.11.2014
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
 10.07.2015
+26.06.2020
 21.11.2014
 21.11.2014
-12.05.2011
-10.07.2015
-12.05.2011
-12.05.2011
-12.05.2011
-12.05.2011
-12.05.2011
-12.05.2011
-21.11.2014
+26.06.2020
+26.06.2020
 
-13
+Inkrafttreten
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.06.2015
+01.01.2022
+01.01.2015
+01.01.2017
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2011_041
+2020_088
+2020_088
+2020_088
+2014_089
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2015_076
+2020_088
+2014_089
+2014_089
+2020_088
+2020_088
+
+eingefügt
+
+26.06.2020
+
+01.01.2022
+
+2020_088
+
+eingefügt
+
+26.06.2020
+
+01.01.2022
+
+2020_088
+
+eingefügt
+
+26.06.2020
+
+01.01.2022
+
+2020_088
+
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+26.06.2020
+12.05.2011
+10.07.2015
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+12.05.2011
+12.05.2011
+12.05.2011
+12.05.2011
+12.05.2011
+12.05.2011
+21.11.2014
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+26.06.2020
+
+01.01.2022
+01.08.2011
+01.06.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+2020_088
+2011_041
+2015_076
+2020_088
+2020_088
+2020_088
+2020_088
+2011_041
+2011_041
+2011_041
+2011_041
+2011_041
+2011_041
+2014_089
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+2020_088
+
+17
