@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2184/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2270/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6952"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Gla
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.01.2020)
+Vom 07.05.1911 (Stand 01.01.2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -125,6 +125,14 @@ Vom 07.05.1911 (Stand 01.01.2020)
 <sup>4</sup> Der Regierungsrat bezeichnet das zuständige Departement und erlässt die notwendigen Ausführungsbestimmungen und einen Gebührentarif[^6]. Die zu erhebenden Gebühren orientieren sich am Aufwand und am Vermögen der zu kontrollierenden Einrichtungen. \*
 
 <sup>5</sup> Die in den Absätzen 1 und 3 genannten Funktionen und Tätigkeiten können vom Landrat im Rahmen einer interkantonalen Vereinbarung auch einer Aufsichtsbehörde eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen Rechts übertragen werden.
+
+###### Art. 15d \*
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug der gerichtlich angeordneten elektronischen Überwachung zum Schutz gewaltbetroffener Personen (Art. 28c Abs. 1 ZGB und Art. 343 Abs. 1<sup>bis</sup> ZPO) in einer Verordnung.
+
+<sup>2</sup> Das zuständige Departement kann die technische Umsetzung beziehungsweise den Vollzug der elektronischen Überwachung einer Stelle ausserhalb der Verwaltung übertragen.
+
+<sup>3</sup> Das Gericht, das die elektronische Überwachung anordnet, auferlegt die Kosten des Vollzugs der überwachten Person unter Berücksichtigung ihrer finanziellen Verhältnisse.
 
 ###### Art. 16 \* …
 
@@ -2401,6 +2409,7 @@ LB 4 1
 | 05.05.2019 | 01.07.2019 | Art. 114 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.07.2019 | Art. 118 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.01.2020 | Art. 227 Abs. 1, 2. | geändert | SBE 2019 20 |
+| 26.01.2022 | 01.01.2022 | Art. 15d | eingefügt | SBE 2022 03 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2542,6 +2551,7 @@ LB 4 1
 | Art. 15c Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
 | Art. 15c Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
 | Art. 15c Abs. 4 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 15d | 26.01.2022 | 01.01.2022 | eingefügt | SBE 2022 03 |
 | Art. 16 | 06.05.2001 | 06.05.2001 | aufgehoben | SBE VII/9 446 |
 | Art. 17 | 05.05.1968 | 01.07.1971 | totalrevidiert | N 35 2578 |
 | Art. 17 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
