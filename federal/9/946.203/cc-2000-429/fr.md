@@ -4,16 +4,16 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-2000-429-20200825-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-429-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
 946.203
 
-Ordonnance<br>instituant des mesures à l’encontre de personnes <br>et entités liées à Oussama ben Laden, <br>au groupe «Al-Qaïda» ou aux Taliban**<sup>[^1]</sup>**
+Ordonnance<br>instituant des mesures à l’encontre de personnes <br>et entités liées à Oussama ben Laden, <br>au groupe «Al-Qaïda» ou aux Taliban<sup>[^1]</sup>
 
-du 2 octobre 2000 (Etat le 25 août 2020)
+du 2 octobre 2000 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -79,9 +79,9 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>1</sup> Le SECO procède aux contrôles.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^24].
 
-###### Art. 6[^24] Dispositions pénales
+###### Art. 6[^25] Dispositions pénales
 
 <sup>1</sup> Quiconque aura violé les dispositions des art. 1, 3 et 4*a* sera puni conformément à l’art. 9 de la loi sur les embargos.
 
@@ -91,13 +91,13 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>4</sup> Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-###### Art. 7[^25] Reprise automatique des listes des personnes physiques ou morales, groupes et entités visés par les sanctions
+###### Art. 7[^26] Reprise automatique des listes des personnes physiques ou morales, groupes et entités visés par les sanctions
 
 Les listes relatives à des personnes physiques ou morales, groupes et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 2) sont reprises automatiquement. Les inscriptions figurant à l’annexe 2 ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
-###### Art. 8 à 10[^26]
+###### Art. 8 à 10[^27]
 
-###### Art. 11[^27] Entrée en vigueur
+###### Art. 11[^28] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 3 octobre 2000.
 
@@ -111,9 +111,9 @@ Annexe 2
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques ou morales, groupes et entités désignés par le Conseil de sécurité des Nations Unies ou par son comité compétent*[^28]*.
+1. La présente annexe correspond aux listes des personnes physiques ou morales, groupes et entités désignés par le Conseil de sécurité des Nations Unies ou par son comité compétent[^29].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies*[^29]*.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^30].
 
 Annexe 3
 
@@ -140,9 +140,10 @@ Annexe 3
 [^21]: Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2579).
 [^22]: Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2579).
 [^23]: Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3955).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3955).
-[^25]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^26]: Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3955).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3955).
-[^28]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant l’EIIL (Daesh) et Al-Qaida > Matériaux relatifs à la liste de sanctions; www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 1988 > Matériaux relatifs à la liste de sanctions.
-[^29]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^24]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3955).
+[^26]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^27]: Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3955).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3955).
+[^29]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant l’EIIL (Daesh) et Al-Qaida > Matériaux relatifs à la liste de sanctions; www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 1988 > Matériaux relatifs à la liste de sanctions.
+[^30]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.

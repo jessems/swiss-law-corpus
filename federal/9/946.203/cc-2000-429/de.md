@@ -4,16 +4,16 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20200825/de/xml/fedlex-data-admin-ch-eli-cc-2000-429-20200825-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2000-429-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
 946.203
 
-Verordnung <br>über Massnahmen gegenüber Personen und <br>Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban**<sup>[^1]</sup>**
+Verordnung <br>über Massnahmen gegenüber Personen und <br>Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban<sup>[^1]</sup>
 
-vom 2. Oktober 2000 (Stand am 25. August 2020)
+vom 2. Oktober 2000 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -79,9 +79,9 @@ In dieser Verordnung bedeuten:
 
 <sup>1</sup> Das SECO führt die Kontrollen durch.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^24].
 
-###### Art. 6[^24] Strafbestimmungen
+###### Art. 6[^25] Strafbestimmungen
 
 <sup>1</sup> Wer gegen die Artikel 1, 3 und 4*a* dieser Verordnung verstösst, wird nach Artikel 9 des Embargogesetzes bestraft.
 
@@ -91,13 +91,13 @@ In dieser Verordnung bedeuten:
 
 <sup>4</sup> Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-###### Art. 7[^25] Automatische Übernahme von Listen der Personen, Gruppen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 7[^26] Automatische Übernahme von Listen der Personen, Gruppen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche und juristische Personen, Gruppen und Organisationen erlassen oder aktualisiert hat (Anhang 2), werden automatisch übernommen. Die Einträge nach Anhang 2 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
-###### Art. 8–10[^26]
+###### Art. 8–10[^27]
 
-###### Art. 11[^27] Inkrafttreten
+###### Art. 11[^28] Inkrafttreten
 
 Diese Verordnung tritt am 3. Oktober 2000 in Kraft.
 
@@ -111,9 +111,9 @@ Anhang 2
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.*[^28]*
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.[^29]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.*[^29]*
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^30]
 
 Anhang 3
 
@@ -140,9 +140,10 @@ Anhang 3
 [^21]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2579).
 [^22]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2579).
 [^23]: Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3955).
-[^24]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3955).
-[^25]: Fassung gemäss Ziff. I 1 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^26]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3955).
-[^27]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3955).
-[^28]: Die Liste ist im Internet unter folgenden Adressen abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > ISIL (Da'esh) & Al-Qaida Sanctions Committee > Sanctions List Materials, sowie www.un.org/en/sc > Subsidiary Organs > Sanctions > 1988 Sanctions Committee > Sanctions List Materials.
-[^29]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^25]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3955).
+[^26]: Fassung gemäss Ziff. I 1 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^27]: Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3955).
+[^28]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3955).
+[^29]: Die Liste ist im Internet unter folgenden Adressen abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > ISIL (Da'esh) & Al-Qaida Sanctions Committee > Sanctions List Materials, sowie www.un.org/en/sc > Subsidiary Organs > Sanctions > 1988 Sanctions Committee > Sanctions List Materials.
+[^30]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
