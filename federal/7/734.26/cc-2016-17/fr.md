@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/17"
 title: "Ordonnance du 25 novembre 2015 sur les matériels électriques à basse tension (OMBT)"
 short: "OMBT"
 lang: "fr"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20160420/fr/xml/fedlex-data-admin-ch-eli-cc-2016-17-20160420-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/17/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-17-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les matériels électriques à basse tension
 
 (OMBT)
 
-du 25 novembre 2015 (Etat le 20 avril 2016)
+du 25 novembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -47,16 +47,22 @@ Dans la présente ordonnance, on entend par:
 
 - a. *mise à disposition sur le marché:* toute fourniture, à titre onéreux ou gratuit, de matériel à basse tension destiné à être distribué, consommé ou utilisé sur le marché suisse dans le cadre d’une activité commerciale;
 - b. *mise sur le marché:* la première mise à disposition de matériel à basse tension sur le marché suisse;
-- c. *opérateur économique:* le fabricant, le mandataire, l’importateur et le distributeur;
+- b<sup>bis</sup>.[^6] *fabricant:* toute personne physique ou morale qui fabrique ou fait concevoir ou fabriquer du matériel électrique à basse tension et met sur le marché ce matériel sous son propre nom ou sa propre marque;
+- b<sup>ter</sup>.[^7] *mandataire:* toute personne physique ou morale établie en Suisse ayant reçu mandat écrit du fabricant pour agir en son nom aux fins de l’accomplissement de tâches déterminées;
+- b<sup>quater</sup>.[^8] *importateur:* toute personne physique ou morale établie en Suisse qui effectue la mise sur le marché suisse de matériel électrique à basse tension provenant de l’étranger;
+- b<sup>quinquies</sup>.[^9] *distributeur:* toute personne physique ou morale faisant partie de la chaîne d’approvisionnement, autre que le fabricant ou l’importateur, qui met du matériel électrique à basse tension à disposition sur le marché;
+- b<sup>sexies</sup>.[^10] *prestataire de services d’exécution des commandes:* toute personne physique ou morale qui propose, dans le cadre d’une activité commerciale, au moins deux des services suivants: entreposage, conditionnement, étiquetage et expédition, sans être propriétaire des matériels électriques à basse tension concernés, à l’exclusion des services postaux au sens de l’art. 2, let. a, de la loi du 17 décembre 2010 sur la poste[^11] et de tout autre service de transport de marchandises;
+- b<sup>septies</sup>.[^12] *prestataire de services de la société de l’information:* toute personne physique ou morale qui fournit, en général contre rémunération, un service sur Internet et à la demande individuelle d’un destinataire de services;
+- c.[^13] *opérateur économique:* le fabricant, le mandataire, l’importateur, le distributeur ou le prestataire de services d’exécution des commandes;
 - d. *normes harmonisées:* normes harmonisées selon la législation sur la sécurité des produits.
 
-<sup>2</sup> La mise en service de produits à des fins professionnelles dans l’entreprise est assimilée à une mise à disposition sur le marché suisse, si cette dernière n’a pas déjà eu lieu.
+<sup>2</sup> La mise en service de matériels électriques à basse tension à des fins professionnelles dans sa propre entreprise est assimilée à une mise à disposition sur le marché suisse, si cette dernière n’a pas déjà eu lieu.[^14]
 
-<sup>3</sup> Au surplus, les définitions de l’art. 2 de la directive UE basse tension[^6] sont applicables, sauf celle de son art. 2, ch. 9. Les équivalences terminologiques répertoriées en annexe de la présente ordonnance sont également applicables.
+<sup>3</sup> Au surplus, les définitions de l’art. 2 de la directive UE basse tension[^15] sont applicables, sauf celle de son art. 2, ch. 9. Les équivalences terminologiques répertoriées en annexe de la présente ordonnance sont également applicables.
 
-###### Art. 3 Sécurité
+###### Art. 3[^16] Sécurité
 
-Les matériels à basse tension ne peuvent être mis à disposition sur le marché que s’ils sont conformes aux règles techniques reconnues et qu’ils ne mettent en danger, par un usage conforme à leur affectation, leur entretien et leur utilisation, ni la santé ni la sécurité des personnes, des animaux domestiques ou la sécurité des choses.
+Les matériels à basse tension ne peuvent être mis à disposition sur le marché que s’ils sont conformes aux règles techniques reconnues et qu’ils ne mettent pas en danger, par un usage conforme à leur affectation, leur entretien et leur utilisation, la sécurité des personnes, des animaux domestiques ou des choses.
 
 # Chapitre 2 Mise à disposition sur le marché de matériels neufs à basse tension
 
@@ -64,7 +70,7 @@ Les matériels à basse tension ne peuvent être mis à disposition sur le march
 
 ###### Art. 4 Obligations
 
-<sup>1</sup> Les obligations des opérateurs économiques sont régis par les articles 6 à 9 de la directive UE basse tension[^7] et les annexes I et III qui y sont mentionnées, dans la mesure où ces obligations ne découlent pas de la présente ordonnance. L’Inspection fédérale des installations à courant fort (ESTI) est l’autorité compétente en vertu de ces articles.
+<sup>1</sup> Les obligations des opérateurs économiques sont régis par les articles 6 à 9 de la directive UE basse tension[^17] et les annexes I et III qui y sont mentionnées, dans la mesure où ces obligations ne découlent pas de la présente ordonnance. L’Inspection fédérale des installations à courant fort (ESTI) est l’autorité compétente en vertu de ces articles.
 
 <sup>2</sup> L’obligation d’apposer le marquage «CE» ne s’applique pas. Si le marquage «CE» est déjà apposé en conformité avec les prescriptions de l’UE sur des matériels selon l’art. 1, al. 1, il n’est pas nécessaire de l’enlever.
 
@@ -77,11 +83,13 @@ Un importateur ou un distributeur est considéré comme un fabricant au sens de 
 
 ###### Art. 5 Exigences essentielles
 
-<sup>1</sup> Les matériels électriques visés à l’art. 1, al. 1, ne peuvent être mis à disposition sur le marché que s’ils répondent aux objectifs de sécurité figurant à l’annexe I de la directive UE basse tension[^8].
+<sup>1</sup> Les matériels électriques visés à l’art. 1, al. 1, ne peuvent être mis à disposition sur le marché que s’ils répondent aux objectifs de sécurité figurant à l’annexe I de la directive UE basse tension[^18].
 
 <sup>2</sup> Pour les matériels électriques à basse tension visés à l’art. 1, al. 2, et pour les matériels et les domaines énumérés à l’annexe II de la directive UE basse tension, les exigences essentielles prescrites à l’art. 13 sont applicables.
 
 ###### Art. 6 Identification des matériels
+
+<sup>1</sup>
 
 Les indications suivantes doivent figurer sur le matériel à basse tension, voire sur son emballage ou dans les documents joints lorsqu’elles ne peuvent figurer sur le matériel lui-même:
 
@@ -89,17 +97,26 @@ Les indications suivantes doivent figurer sur le matériel à basse tension, voi
 - b. le nom, le nom commercial ou la marque déposée du fabricant et le cas échéant de l’importateur;
 - c. l’adresse de contact de la personne visée à la lettre b.
 
+<sup>2</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le nom, la raison sociale ou la marque déposée ainsi que les coordonnées du prestataire de services d’exécution des commandes doivent également figurer sur le matériel électrique à basse tension, ou si cela n’est pas possible, sur son emballage ou dans la documentation d’accompagnement.[^19]
+
 ###### Art. 7 Normes techniques
 
-<sup>1</sup> Les normes techniques[^9] appropriées pour concrétiser les exigences essentielles sont désignées conformément à l’art. 6 LSPro.
+<sup>1</sup> Les normes techniques[^20] appropriées pour concrétiser les exigences essentielles sont désignées conformément à l’art. 6 LSPro.
 
-<sup>2</sup> L’Office fédéral de l’énergie (OFEN) et, lorsque des matériels à basse tension à usage militaire sont visés, les services compétents du Département fédéral de la défense, de la protection de la population et des sports, sont compétents pour désigner ces normes, d’entente avec le Secrétariat d’Etat à l’économie.
+<sup>2</sup> L’Office fédéral de l’énergie (OFEN) et, lorsque des matériels à basse tension à usage militaire sont visés, les services compétents du Département fédéral de la défense, de la protection de la population et des sports, sont compétents pour désigner ces normes, d’entente avec le Secrétariat d’État à l’économie.
 
 ###### Art. 8 Déclaration de conformité
 
 <sup>1</sup> Tout opérateur économique qui met à disposition sur le marché un matériel électrique à basse tension doit pouvoir présenter une déclaration de conformité attestant que le matériel répond aux exigences.
 
-<sup>2</sup> Il doit être procédé à une évaluation de la conformité au sens de l’annexe III de la directive UE basse tension[^10] pour les matériels visés à l’art. 1, al. 1.
+<sup>1bis</sup>
+
+Le prestataire de services d’exécution des commandes est soumis à l’obligation visée à l’al. 1 si les conditions suivantes sont remplies:
+
+- a. le fabricant n’est pas établi en Suisse et n’a pas désigné de mandataire;
+- b. il n’y a pas d’importateur.[^21]
+
+<sup>2</sup> Il doit être procédé à une évaluation de la conformité au sens de l’annexe III de la directive UE basse tension[^22] pour les matériels visés à l’art. 1, al. 1.
 
 <sup>3</sup> Il y a lieu d’établir une seule déclaration lorsque le matériel électrique à basse tension relève de plusieurs réglementations exigeant une déclaration de conformité. Cette déclaration doit contenir toutes les informations déterminantes pour les réglementations concernées.
 
@@ -139,6 +156,13 @@ La déclaration de conformité doit pouvoir être présentée durant dix ans à 
 
 <sup>1</sup> L’opérateur économique doit tenir à disposition le dossier technique afin de permettre à l’organe de contrôle (art. 21 LIE) de vérifier que les exigences essentielles ont bien été respectées.
 
+<sup>1bis</sup>
+
+Le prestataire de services d’exécution des commandes est soumis à l’obligation visée à l’al. 1 si les conditions suivantes sont remplies:
+
+- a. le fabricant n’est pas établi en Suisse et n’a pas désigné de mandataire;
+- b. il n’y a pas d’importateur.[^23]
+
 <sup>2</sup>
 
 Le dossier technique doit être rédigé dans une des langues officielles de la Suisse ou en anglais, et contenir les indications suivantes:
@@ -158,11 +182,11 @@ Le dossier technique doit être rédigé dans une des langues officielles de la 
 
 ###### Art. 13 Règles techniques reconnues
 
-<sup>1</sup> Les matériels à basse tension qui ne sont pas visés par la directive UE basse tension[^11] ou qui figurent dans son annexe II ne peuvent être mis sur le marché que s’ils répondent aux règles techniques reconnues.
+<sup>1</sup> Les matériels à basse tension qui ne sont pas visés par la directive UE basse tension[^24] ou qui figurent dans son annexe II ne peuvent être mis sur le marché que s’ils répondent aux règles techniques reconnues.
 
-<sup>2</sup> Les règles techniques reconnues comprennent en particulier les normes internationales harmonisées de la Commission électrotechnique internationale (IEC) et du Comité Européen de Normalisation Electrotechnique (CENELEC) ou, à défaut, les normes suisses[^12].
+<sup>2</sup> Les règles techniques reconnues comprennent en particulier les normes internationales harmonisées de la Commission électrotechnique internationale (IEC) et du Comité Européen de Normalisation Électrotechnique (CENELEC) ou, à défaut, les normes suisses[^25].
 
-<sup>3</sup> A défaut de normes techniques appropriées, on s’inspirera de normes applicables par analogie ou de directives techniques.
+<sup>3</sup> À défaut de normes techniques appropriées, on s’inspirera de normes applicables par analogie ou de directives techniques.
 
 ###### Art. 14 Respect des règles techniques reconnues
 
@@ -188,7 +212,7 @@ La demande d’autorisation doit comporter:
 
 - a. une brève description du matériel;
 - b. la marque de fabrique, le type et les principales caractéristiques techniques;
-- c. la preuve de sa compatibilité électromagnétique au sens des dispositions de l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^13];
+- c. la preuve de sa compatibilité électromagnétique au sens des dispositions de l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^26];
 - d. le rapport d’un organisme d’essai ou l’attestation de conformité d’un organisme d’évaluation de la conformité.
 - [tab] <sup>3</sup> L’organe de contrôle peut par ailleurs demander un échantillon du matériel et les documents techniques qui s’y rapportent.
 
@@ -198,7 +222,7 @@ La demande d’autorisation doit comporter:
 
 Les laboratoires d’essai et les organismes d’évaluation de la conformité qui émettent des rapports ou des attestations doivent:
 
-- a. être accrédités conformément à l’ordonnance du 17 juin 1996[^14] sur l’accréditation et sur la désignation; ou
+- a. être accrédités conformément à l’ordonnance du 17 juin 1996[^27] sur l’accréditation et sur la désignation, ou
 - b. être reconnus en Suisse en vertu d’accords internationaux, ou
 - c. être habilités à un autre titre par le droit suisse.
 
@@ -238,7 +262,7 @@ L’autorisation est retirée si les conditions d’octroi ne sont plus remplies
 
 Les matériels à basse tension qui ne répondent pas aux exigences requises pour la mise à disposition sur le marché peuvent être exposés ou présentés:
 
-- a. s’il est clairement indiqué qu’il n’a pas été délivré pour ledit matériel une attestation certifiant sa conformité aux exigences légales, et qu’il ne peut donc être mis sur le marché; et
+- a. s’il est clairement indiqué qu’il n’a pas été délivré pour ledit matériel une attestation certifiant sa conformité aux exigences légales, et qu’il ne peut donc être mis sur le marché, et
 - b. si les mesures nécessaires à la protection des personnes et des choses ont été prises.
 
 # Chapitre 6 Surveillance du marché et suivi du marché
@@ -247,11 +271,15 @@ Les matériels à basse tension qui ne répondent pas aux exigences requises pou
 
 <sup>1</sup> L’organe de contrôle s’assure que des matériels à basse tension mis à disposition sur le marché répondent aux prescriptions de la présente ordonnance.
 
-<sup>2</sup> A cet effet, il procède par sondages et examine les indices qui permettent raisonnablement de penser qu’un matériel ne correspond pas aux prescriptions.
+<sup>2</sup> À cet effet, il procède par sondages et examine les indices qui permettent raisonnablement de penser qu’un matériel ne correspond pas aux prescriptions.
 
-<sup>3</sup> Il peut demander à l’Administration des douanes de lui fournir, pendant un temps déterminé, des renseignements sur les importations de matériels à basse tension clairement désignés.
+<sup>3</sup> Il peut demander à l’Office fédéral de la douane et de la sécurité des frontières[^28] de lui fournir, pendant un temps déterminé, des renseignements sur les importations de matériels à basse tension clairement désignés.
 
 <sup>4</sup> Les opérateurs économiques sont tenus de mettre à disposition de l’organe de contrôle toutes les informations nécessaires à l’exécution de la surveillance du marché et notamment de désigner sur demande les opérateurs économiques auxquels ils ont acheté ou remis du matériel électrique à basse tension. L’organe de contrôle leur impartit un délai approprié.
+
+<sup>5</sup> Les opérateurs économiques ont l’obligation de coopérer avec l’organe de contrôle dans la mise en œuvre de mesures destinées à éliminer ou à réduire les risques présentés par le matériel électrique à basse tension qu’ils ont mis à disposition sur le marché. Cette obligation incombe également au mandataire pour le matériel électrique à basse tension relevant de son mandat.[^29]
+
+<sup>6</sup> Sur demande de l’organe de contrôle, les prestataires de services de la société de l’information ont l’obligation de coopérer avec lui dans la mise en œuvre de mesures destinées à éliminer ou à réduire les risques présentés par le matériel électrique à basse tension qui est ou a été proposé à la vente en ligne par l’intermédiaire de leurs services.[^30]
 
 ###### Art. 24 Suivi du marchépar les opérateurs économiques
 
@@ -260,6 +288,8 @@ Les matériels à basse tension qui ne répondent pas aux exigences requises pou
 <sup>2</sup> Ils procèdent le cas échéant par sondages, examinent les indices qui permettent raisonnablement de penser qu’un matériel ne correspond pas aux prescriptions et documentent leurs démarches à l’intention de l’organe de contrôle et des autres opérateurs économiques.
 
 <sup>3</sup> Lorsqu’ils constatent que du matériel ne répond pas aux prescriptions, ils prennent les mesures qui s’imposent et informent sans tarder l’organe de contrôle des défauts constatées et des mesures prises, pour autant que les risques l’exigent.
+
+<sup>4</sup> Si le fabricant n’est pas établi en Suisse, qu’il n’a pas désigné de mandataire et qu’il n’y a pas d’importateur, le prestataire de services d’exécution des commandes informe sans tarder l’organe de contrôle des défauts constatés et des mesures prises, pour autant que les risques l’exigent.[^31]
 
 ###### Art. 25 Compétences de l’organe de contrôle
 
@@ -284,15 +314,29 @@ Dans le cadre de la surveillance du marché, l’organe de contrôle est habilit
 
 <sup>4</sup> Les frais occasionnés par les essais prévus à l’al. 1, let. c, sont mis à la charge de l’opérateur économique si les documents demandés ne sont pas remis dans le délai imparti, s’ils sont incomplets ou si le contrôle révèle que le matériel n’est pas conforme aux exigences requises.
 
+<sup>5</sup> Lorsqu’il n’existe pas d’autre moyen d’éliminer un risque grave, l’organe de contrôle est en outre habilité à ordonner à l’opérateur économique ou au prestataire de services de la société de l’information de retirer le contenu d’une interface en ligne qui mentionne le matériel électrique à basse tension concerné.[^32]
+
 ###### Art. 26 Mesures
 
 <sup>1</sup> Si le contrôle ou l’essai révèle une violation des dispositions de la présente ordonnance, l’organe de contrôle prend des mesures conformément à l’art. 10, al. 2 à 5, LSPro.
 
+<sup>1bis</sup>
+
+L’organe de contrôle peut informer la population de la non-conformité technique d’un matériel électrique à basse tension, notamment lorsqu’il n’est pas possible d’identifier tous les opérateurs économiques ou que ceux-ci sont trop nombreux. Il peut publier en particulier les informations suivantes:
+
+- a. les informations permettant son identification, notamment le fabricant, la marque et le type;
+- b. l’usage auquel le matériel électrique à basse tension est destiné;
+- c. des photographies du matériel électrique à basse tension et de son emballage;
+- d. la date de la décision de non-conformité;
+- e. les mesures prises.[^33]
+
 <sup>2</sup> L’organe de contrôle est compétent pour accorder l’entraide administrative internationale dans les limites de l’art. 22 LETC.
 
-# Chapitre 7 Emoluments et dispositions pénales
+<sup>3</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché et y saisir les informations mentionnées à l’al. 1<sup>bis</sup>.[^34]
 
-###### Art. 27 Emoluments
+# Chapitre 7 Émoluments et dispositions pénales
+
+###### Art. 27 Émoluments
 
 <sup>1</sup>
 
@@ -311,7 +355,7 @@ Est puni conformément aux peines prévues à l’art. 55 LIE quiconque utilise 
 
 ###### Art. 29 Abrogation d’un autre acte
 
-L’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension est abrogée [^15].
+L’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension est abrogée [^35].
 
 ###### Art. 30 Disposition transitoire
 
@@ -325,9 +369,9 @@ Annexe
 
 (art. 2, al. 3)
 
-# Equivalences terminologiques
+# Équivalences terminologiques
 
-Pour interpréter correctement la directive UE basse tension[^16], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement la directive UE basse tension[^36], à laquelle renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 - a. Termes allemands
 
@@ -367,16 +411,36 @@ Pour interpréter correctement la directive UE basse tension[^16], à laquelle r
 [^1]: RS 734.0
 [^2]: RS 930.11
 [^3]: RS 946.51
-[^4]: Directive 2014/35/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des Etats membres concernant la mise à disposition sur le marché du matériel électrique destiné à être employé dans certaines limites de tension (nouvelle version), version du JO L 96 du 29.3.2014, p. 357.
+[^4]: Directive 2014/35/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des États membres concernant la mise à disposition sur le marché du matériel électrique destiné à être employé dans certaines limites de tension (nouvelle version), version du JO L 96 du 29.3.2014, p. 357.
 [^5]: RS 734.5
-[^6]: Voir la note relative à l’art. 1, al. 1.
-[^7]: Voir la note relative à l’art. 1, al. 1.
-[^8]: Voir la note relative à l’art. 1, al, 1.
-[^9]: Les listes des titres des normes désignées et leur texte peuvent être obtenus contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^10]: Voir la note relative à l’art. 1, al. 1.
-[^11]: Voir la note relative à l’art. 1, al, 1.
-[^12]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
-[^13]: RS 734.5
-[^14]: RS 946.512
-[^15]: [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2].
-[^16]: Voir la note relative à l’art. 1, al. 1.
+[^6]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^7]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^8]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^9]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^10]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^11]: RS 783.0
+[^12]: Introduite par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^15]: Voir la note relative à l’art. 1, al. 1.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^17]: Voir la note relative à l’art. 1, al. 1.
+[^18]: Voir la note relative à l’art. 1, al, 1.
+[^19]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^20]: Les listes des titres des normes désignées et leur texte peuvent être obtenus contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^21]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^22]: Voir la note relative à l’art. 1, al. 1.
+[^23]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^24]: Voir la note relative à l’art. 1, al, 1.
+[^25]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^26]: RS 734.5
+[^27]: RS 946.512
+[^28]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^29]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^30]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^31]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^32]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^33]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^34]: Introduit par le ch. I de l’O du 24 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 822).
+[^35]: [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2].
+[^36]: Voir la note relative à l’art. 1, al. 1.
