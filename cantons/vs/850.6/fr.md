@@ -1,998 +1,728 @@
 ---
 jurisdiction: "VS"
 number: "850.6"
-title: "Gesetz über die Eingliederung behinderter Menschen"
+title: "Gesetz über die Rechte und die Inklusion von Menschen mit Behinderungen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190922/fr"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.6
 
-Loi
-sur l'intégration des personnes handicapées
-du 31.01.1991 (état 01.01.2020)
+Loi<br>sur les droits et l'inclusion des personnes en situation de handicap \*
+
+(LDIPH)
+
+du 31.01.1991 (état 01.01.2022)
 
 Le Grand Conseil du canton du Valais
+
+vu la convention relative aux droits des personnes handicapées du 13 décembre 2006;
+
+vu l'article 8 de la Constitution fédérale;
+
 vu les articles 18 et 20 de la Constitution cantonale;
-sur la proposition du Conseil d'Etat,
-arrête:
 
-1 Dispositions générales
-Art. 1
+vu la loi fédérale sur l’élimination des inégalités frappant les personnes handicapées du 13 décembre 2002 (Loi sur l'égalité pour les handicapés, LHand);
 
-But
+vu la loi fédérale sur les institutions destinées à favoriser l'intégration des personnes invalides du 6 octobre 2006 (LIPPI);
 
-La présente loi a pour but de favoriser l'intégration des personnes handicapées.
-1
+sur la proposition du Conseil d'Etat, \*
 
-Elle règle, en complément de la législation fédérale et cantonale existante,
-l'action de l'Etat en la matière.
-2
+ordonne: [^1]
 
-Art. 2
+# 1 Dispositions générales
 
-Définition
+###### Art. 1 But
 
-Au sens de la présente loi, on entend par personne handicapée toute personne dans l'incapacité d'assumer par elle-même tout ou partie des nécessités d'une vie individuelle ou sociale normale, du fait d'une déficience,
-congénitale ou non, de ses capacités physiques ou mentales.
-1
+<sup>1</sup> Cette loi a pour but de concrétiser les droits fondamentaux et les droits de l’Homme des personnes en situation de handicap dans tous les domaines de la vie privée, professionnelle et sociétale, et de favoriser l'inclusion dans la société des personnes en situation de handicap. \*
 
-Art. 3
+<sup>2</sup> En complément des dispositions internationales, fédérales et cantonales existantes, elle garantit les droits des personnes en situation de handicap et règle l'action de l'Etat en la matière. \*
 
-Mesures
+###### Art. 2 Définition
 
-Les mesures à prendre concernent notamment la prévention ainsi que
-l'éducation et l'instruction, l'intégration professionnelle, sociale et culturelle
-des personnes handicapées.
-1
+<sup>1</sup> Par personnes en situation de handicap, on entend des personnes qui présentent des incapacités physiques, cognitives, psychiques ou sensorielles durables dont l'interaction avec diverses barrières peut faire obstacle à leur pleine et effective participation à la société sur la base de l'égalité avec les autres. \*
 
-* Tableaux des modifications à la fin du document
+<sup>2</sup> Une inégalité est une différence de traitement, en droit ou en fait, d’une personne fondée sur un handicap ou son omission, avec pour objet ou pour effet sa discrimination. \*
 
-1
+###### Art. 3 Mesures
 
-850.6
-Art. 3a *
+<sup>1</sup> Les mesures à prendre concernent notamment la prévention, l'éducation, l'instruction, le lieu de vie, ainsi que l'inclusion professionnelle, sociale et culturelle des personnes en situation de handicap. \*
 
-Réserve de la loi sur les subventions
+###### Art. 3a \* Réserve de la loi sur les subventions
 
-Les dispositions de la loi cantonale sur les subventions du 13 novembre
-1995 sont applicables directement et dans leur intégralité aux subventions
-prévues par le présent texte légal. Les dispositions de ce dernier demeurent applicables dans la mesure où elles ne sont pas contraires à la loi
-sur les subventions.
-1
+<sup>1</sup> Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995 sont applicables directement et dans leur intégralité aux subventions prévues par le présent texte légal. Les dispositions de ce dernier demeurent applicables dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
 
-Art. 4
-1
+###### Art. 4 Rôle de l'Etat
 
-Rôle de l'Etat
+<sup>1</sup> Le Conseil d'Etat veille à l'application de la présente loi et prévoit annuellement par voie budgétaire les moyens nécessaires. Il s'assure que les dispositions prises pour la collectivité en général tiennent compte également de la situation des personnes en situation de handicap. \*
 
-Le Conseil d'Etat veille à l'application de la présente loi.
+<sup>2</sup> Le département en charge des affaires sociales appelé ci-après département, planifie, en collaboration avec les personnes, institutions et organisations concernées, les mesures générales favorisant l'inclusion des personnes en situation de handicap. Il a notamment les tâches suivantes: \*
 
-Il s'assure que les dispositions prises pour la collectivité en général
-tiennent compte également de la situation des personnes handicapées.
-2
+- a) \* il favorise le maintien à domicile;
+- b) \* il coordonne l'action des institutions publiques ou privées, veille à une judicieuse répartition fonctionnelle et géographique des établissements spécialisés, en contrôle le fonctionnement et la qualité;
+- c) \* il apporte son aide dans la prévention, dans l'éducation, l'instruction, ainsi que l'inclusion professionnelle, sociale et culturelle des personnes en situation de handicap;
+- d) \* pour accompagner les personnes en situation de handicap, il peut conclure avec les institutions spécialisées des mandats de prestations pluriannuels, sous réserve des budgets annuels décidés par le Grand Conseil, qui servent de base à l'attribution de subventions. Pour ce faire, il s'oriente en fonction du besoin selon le rapport de planification.
 
-Le département compétent appelé ci-après département, planifie, en collaboration avec les institutions et organisations concernées, les mesures
-générales favorisant l'intégration des personnes handicapées.
-3
+<sup>3</sup> Au besoin, le canton crée, acquiert et gère les établissements nécessaires. \*
 
-4
+<sup>4</sup> … \*
 
-Il favorise le maintien à domicile.
+<sup>5</sup> … \*
 
-Il coordonne l'action des institutions publiques ou privées, veille à une judicieuse répartition fonctionnelle et géographique des établissements spécialisés, en contrôle le fonctionnement et la qualité.
-5
+<sup>6</sup> … \*
 
-Il apporte son aide dans la prévention ainsi que dans l'éducation et l'instruction, l'intégration professionnelle, sociale et culturelle des personnes
-handicapées.
-6
+<sup>7</sup> … \*
 
-Il fait appel, pour accompagner les personnes handicapées, aux institutions spécialisées et les subventionne.
-7
+<sup>8</sup> … \*
 
-Au besoin, le canton crée, acquiert et gère les établissements nécessaires.
-8
+###### Art. 4a \* La Castalie
 
-Art. 4a *
+<sup>1</sup> Sous la dénomination "La Castalie", il est institué un établissement de droit public autonome, dont le but est d’assurer la prise en charge de prestations médicales, pédagogiques et éducatives à des enfants et adultes en situation de handicap mental ou de polyhandicap. L’établissement est doté de la personnalité juridique et son siège est à Monthey. Le Conseil d'Etat arrête, par voie d'ordonnance, en particulier: \*
 
-La Castalie
+- a) l'organisation de l'établissement, en instituant, notamment, un conseil d'administration, une direction et un organe de révision;
+- b) les mandats de prestations, le financement et le fonds de roulement;
+- c) la surveillance, en complément de celle prévue à l'article 38 de la présente loi;
+- d) la dotation des infrastructures nécessaires à sa mission;
+- e) le statut de son personnel, en particulier les conditions salariales, sociales et de prévoyance professionnelle.
 
-Sous la dénomination "La Castalie", il est institué un établissement de
-droit public autonome, dont le but est d’assurer la prise en charge de pres tations médicales, pédagogiques et éducatives à des enfants et adultes en
-situation de handicap mental ou de polyhandicap. L’établissement est doté
-de la personnalité juridique et son siège est à Monthey. Le Conseil d'Etat
-arrête, par voie d'ordonnance, en particulier:
-1
+# 2 Prévention
 
-a)
-b)
-2
+###### Art. 5 Principe
 
-l'organisation de l'établissement, en instituant, notamment, un conseil
-d'administration, une direction et un organe de révision;
-les mandats de prestations, le financement et le fonds de roulement;
+<sup>1</sup> Un soutien financier peut être accordé aux institutions et aux organisations qui oeuvrent dans la promotion de la prévention. \*
 
-850.6
-c)
-d)
-e)
+###### Art. 6 Coordination
 
-la surveillance, en complément de celle prévue à l'article 38 de la présente loi;
-la dotation des infrastructures nécessaires à sa mission;
-le statut de son personnel, en particulier les conditions salariales, sociales et de prévoyance professionnelle.
+<sup>1</sup> Le Conseil d'Etat supervise la coordination des actions de prévention entreprises par les organes et milieux intéressés.
 
-2 Prévention
-Art. 5
+# 3 Education et instruction
 
-Principe
+###### Art. 7 Principe
 
-Un soutien financier peut être accordé aux institutions qui oeuvrent dans
-la promotion de la prévention. En cas de nécessité, le Conseil d'Etat entreprend les actions indispensables.
-1
+<sup>1</sup> Les dispositions légales prévues dans la loi sur l'instruction publique sont applicables par analogie aux élèves en situation de handicap, en tenant compte de la meilleure inclusion possible. \*
 
-Art. 6
+###### Art. 8 Mesures spéciales
 
-Coordination
+<sup>1</sup> Des mesures spéciales d'ordre préscolaire, scolaire, éducatif, pédagogique, thérapeutique, psychologique, social ou médical sont prises pour favoriser le développement et l'inclusion scolaire des élèves en situation de handicap. \*
 
-Le Conseil d'Etat supervise la coordination des actions de prévention entreprises par les organes et milieux intéressés.
-1
+<sup>2</sup> Ces mesures sont réglées par la loi sur l'enseignement spécialisé et la loi en faveur de la jeunesse. \*
 
-3 Education et instruction
-Art. 7
+<sup>3</sup> Le département chargé de l'application des mesures spéciales veille à une bonne coordination avec le département responsable de la présente loi.
 
-Principe
+<sup>4</sup> Les mesures prévues pour les élèves en situation de handicap peuvent précéder l'âge d'entrée à l'école publique et s'étendre jusqu'à l'âge de 20 ans révolus. \*
 
-Les dispositions légales prévues dans la loi sur l'instruction publique du 4
-juillet 1962 sont applicables par analogie aux élèves handicapés, en tenant
-compte de la meilleure intégration possible.
-1
+<sup>5</sup> … \*
 
-Art. 8
+###### Art. 9 Contribution des détenteurs de l'autorité parentale \*
 
-Mesures spéciales
+<sup>1</sup> L'article 33 de la loi sur l'enseignement spécialisé est applicable. \*
 
-Des mesures spéciales d'ordre scolaire, éducatif, pédagothérapeutique,
-psychothérapeutique ou médical sont prises pour favoriser le développement, l'intégration scolaire des élèves handicapés et pour permettre de
-compenser leur handicap.
-1
+###### Art. 10 Prise en charge financière des investissements des écoles spécialisées \*
 
-Des classes primaires à effectif réduit peuvent être créées pour favoriser
-l'intégration des élèves handicapés.
-2
+<sup>1</sup> L'article 35 de la loi sur l'enseignement spécialisé est applicable. \*
 
-Le département chargé de l'application des mesures spéciales veille à
-une bonne coordination avec le département responsable de la présente
-loi.
-3
+<sup>2</sup> … \*
 
-3
+# 4 Inclusion professionnelle, sociale et culturelle \*
 
-850.6
-Les mesures prévues pour les élèves handicapés peuvent précéder l'âge
-d'entrée à l'école publique et s'étendre jusqu'à l'âge de 20 ans révolus.
-4
+## 4.1 Inclusion professionnelle \*
 
-Le Grand Conseil fixe, par voie de décret, les dispositions relatives aux
-mesures spéciales.
-5
+###### Art. 11 Principe
 
-Art. 9
+<sup>1</sup> Le canton aide les personnes en situation de handicap à accéder à une occupation ou à un emploi adapté afin de faciliter leur inclusion ou réinsertion professionnelle. \*
 
-Contribution des parents
+###### Art. 12 Mesures
 
-Lorsqu'un établissement spécialisé offre des services de nature hôtelière,
-les parents ou le représentant légal de l'enfant versent une contribution
-dont le Conseil d'Etat arrête la quotité en tenant compte de la capacité financière de la famille.
-1
+<sup>1</sup> Le département contribue notamment à la formation générale et intellectuelle, à l'orientation, à la formation professionnelle, à l'inclusion ou la réinsertion professionnelle, à l'organisation de perfectionnement, de recyclage et de formation continue des personnes en situation de handicap. \*
 
-Art. 10
+<sup>2</sup> Le département chargé de la formation professionnelle prend, en accord avec le département chargé de l'application de la présente loi, des mesures tendant à faciliter l'inclusion ou la réinsertion professionnelle des personnes en situation de handicap ainsi que leur accès à la formation et à des diplômes professionnels. \*
 
-Contribution des pouvoirs publics
+<sup>3</sup> Il peut créer de tels diplômes.
 
-Le Conseil d'Etat arrête les montants de la contribution que les pouvoirs
-publics versent aux institutions.
-1
+<sup>4</sup> Les mesures doivent être dispensées aux personnes en situation de handicap en tenant compte de leur capacité et autant que possible de leurs voeux. \*
 
-Il répartit cette contribution à parts égales entre l'Etat et la commune de
-domicile.
-2
+###### Art. 13 Places d'apprentissage
 
-4 Intégration professionnelle, sociale et culturelle
-4.1 Intégration professionnelle
-Art. 11
+<sup>1</sup> Les collectivités publiques et les institutions subventionnées réservent des places d'apprentissage et de réadaptation aux personnes en situation de handicap. En fonction de leurs possibilités, les entreprises du secteur privé s'efforcent d'appliquer la même mesure. \*
 
-Principe
+<sup>2</sup> Ils peuvent, en plus du contingent autorisé, former une ou, selon le nombre de places de formation, plusieurs personnes en situation de handicap. \*
 
-Le canton aide les personnes handicapées à accéder à une occupation
-ou à un emploi adapté afin de faciliter leur insertion ou réinsertion professionnelle.
-1
+###### Art. 14 Emploi
 
-Art. 12
+<sup>1</sup> Les possibilités d'emploi pour les personnes en situation de handicap doivent être développées et proposées en milieu ordinaire et en milieu protégé. \*
 
-Mesures
+###### Art. 15 Secteur privé
 
-Le département contribue notamment à la formation générale et intellectuelle, à l'orientation, à la formation et à la réadaptation professionnelle, à
-l'organisation de perfectionnement, de recyclage et de formation continue
-des personnes handicapées.
-1
+<sup>1</sup> Le département encourage la création de possibilités de formation et d'emploi dans le secteur privé pour les personnes en situation de handicap. Il apporte l'aide financière aux entreprises intéressées. \*
 
-Le département chargé de la formation professionnelle prend, en accord
-avec le département chargé de l'application de la présente loi, des mesures
-tendant à faciliter la réadaptation professionnelle des personnes handicapées ainsi que leur accès à la formation et à des diplômes professionnels.
-2
+<sup>2</sup> Il peut également soutenir financièrement des institutions et organisations visant à promouvoir l'inclusion professionnelle des personnes en situation de handicap. \*
 
-4
+###### Art. 16 Collectivités
 
-850.6
-3
+<sup>1</sup> Les collectivités publiques et les institutions subventionnées offrent des places de travail, de formation, de stages et de réadaptation aux personnes en situation de handicap. \*
 
-Il peut créer de tels diplômes.
+<sup>2</sup> Elles tiennent à leur disposition des postes d'emplois semi-protégés, au minimum le 1 pour cent de la totalité des postes du personnel figurant à l'organigramme.
 
-Les mesures doivent être dispensées aux personnes handicapées en tenant compte de leur capacité et autant que possible de leurs voeux.
-4
+<sup>3</sup> … \*
 
-Art. 13
+<sup>4</sup> Elles encouragent les institutions spécialisées en leur confiant des travaux.
 
-Places d'apprentissage
+###### Art. 17 Institutions spécialisées
 
-Les collectivités publiques, les institutions subventionnées et le secteur
-privé s'efforcent de réserver des places d'apprentissage et de réadaptation
-aux personnes handicapées.
-1
+<sup>1</sup> Des subventions sont accordées aux institutions spécialisées pour les investissements et l'exploitation des établissements destinés en priorité à la formation et à l'occupation des personnes en situation de handicap. \*
 
-Ils peuvent, en plus du contingent autorisé, former une ou, selon le
-nombre de places de formation, plusieurs personnes handicapées.
-2
+<sup>2</sup> L'aide nécessaire est accordée pour favoriser notamment la collaboration et la coordination entre les diverses institutions spécialisées.
 
-Art. 14
+## 4.2 Inclusion sociale et culturelle \*
 
-Emploi
+###### Art. 18 Principe
 
-Les possibilités d'emploi pour les personnes handicapées doivent être développées en milieu ordinaire et en milieu protégé.
-1
+<sup>1</sup> Le département encourage la mise à disposition de diverses formes de logement et l'organisation d'activités à caractère social et culturel pour les personnes en situation de handicap. \*
 
-Art. 15
+###### Art. 19 Logement pour personnes en situation de handicap \*
 
-Secteur privé
+<sup>1</sup> Le département encourage la construction et l'adaptation de logements pour les personnes en situation de handicap. \*
 
-Le département encourage la création de possibilités de formation et
-d'emploi dans le secteur privé pour les personnes handicapées. Il apporte
-l'aide financière aux entreprises et industries intéressées.
-1
+<sup>2</sup> Il peut accorder, pour les frais supplémentaires liés au handicap, une aide financière lors de la transformation d'un logement. \*
 
-Il peut également soutenir financièrement des institutions visant à promouvoir l'intégration professionnelle des personnes handicapées.
-2
+<sup>3</sup> Il peut également, en cas de nécessité, accorder une aide financière à la personne en situation de handicap pour subvenir aux frais de son loyer. \*
 
-Art. 16
+<sup>4</sup> … \*
 
-Collectivités
+###### Art. 20 Hébergement dans une famille ou dans une communauté d'habitation
 
-Les collectivités publiques et les institutions subventionnées offrent des
-places de travail, de stages et de réadaptation aux personnes handicapées.
-1
+<sup>1</sup> Le département peut accorder, en cas de nécessité, une aide financière pour l'hébergement d'une personne en situation de handicap dans sa propre famille, dans une famille d'accueil ou dans une communauté d'habitation en lieu et place de l'hébergement dans un établissement lorsque la mesure s'avère plus favorable à l'épanouissement de la personne intéressée sans toutefois entraîner des frais disproportionnés. \*
 
-Elles tiennent à leur disposition des postes d'emplois semi-protégés, au
-minimum le 1 pour cent de la totalité des postes du personnel figurant à
-l'organigramme.
-2
+<sup>2</sup> Il peut également, pour favoriser le maintien à domicile, accorder, dans les conditions précitées, une aide financière pour l'encadrement de personnes en situation de handicap. \*
 
-3
+###### Art. 21 Institutions spécialisées
 
-Elles offrent, autant que possible, du travail à domicile.
+<sup>1</sup> Des subventions sont accordées aux institutions spécialisées pour les investissements et l'exploitation des établissements destinés à l'hébergement et à l'accueil des personnes en situation de handicap. \*
 
-Elles encouragent les institutions spécialisées en leur confiant des travaux.
-4
+<sup>2</sup> Des subventions sont également accordées aux institutions spécialisées qui s'occupent notamment de l'accompagnement, de l'animation socio-culturelle et des loisirs des personnes en situation de handicap. \*
 
-5
+###### Art. 22 Construction adaptée aux personnes en situation de handicap \*
 
-850.6
-Art. 17
+<sup>1</sup> Les nouveaux bâtiments et installations publics et privés ouverts au public doivent être conçus de façon à en permettre l'accès et l'usage aux personnes en situation de handicap. Sont notamment concernés: lieux de culte, écoles, hôpitaux, homes, théâtres, musées, cinémas, installations destinées à la culture, aux loisirs, au sport, établissements publics et d'hébergement touristique, magasins, locaux administratifs, banques, assurances, cabinets de médecin, de dentiste, pharmacies, salons de coiffure, parkings et autres bâtiments et installations similaires ainsi que les voies et installations de communication. \*
 
-Institutions spécialisées
+<sup>2</sup> Au moment de leur rénovation ou lors de transformations importantes, les bâtiments et installations existants publics et privés ouverts au public doivent être adaptés de façon à en permettre l'accès et l'usage aux personnes en situation de handicap, pour autant qu'il n'en résulte pas de frais manifestement disproportionnés. \*
 
-Des subventions sont accordées aux institutions spécialisées pour les investissements et l'exploitation des établissements destinés en priorité à la
-formation et à l'occupation des personnes handicapées.
-1
+<sup>3</sup> Les nouveaux immeubles d'habitation collective et les nouveaux bâtiments destinés à l'activité professionnelle doivent être conçus en tenant compte des besoins des personnes en situation de handicap pour autant que cela n'entraîne pas de frais manifestement disproportionnés. \*
 
-L'aide nécessaire est accordée pour favoriser notamment la collaboration
-et la coordination entre les diverses institutions spécialisées.
-2
+<sup>4</sup> L'autorisation de construire ou d'exploiter est subordonnée à l'application des présentes dispositions. A cet effet, le département édicte des directives précises à l'intention des autorités compétentes communales et cantonales. \*
 
-4.2 Intégration sociale et culturelle
-Art. 18
+<sup>5</sup> Pour les constructions et installations existantes, une aide financière peut être accordée afin de les adapter aux besoins des personnes en situation de handicap. \*
 
-Principe
+<sup>6</sup> Le Conseil d'Etat désigne un organe de conseil et de consultation privé pour la construction adaptée aux personnes en situation de handicap. Le département le soutient financièrement. \*
 
-Le département encourage la mise à disposition d'habitations appropriées
-et l'organisation d'activités à caractère social et culturel pour les personnes
-handicapées.
-1
+###### Art. 23 Entraide
 
-Art. 19
+<sup>1</sup> Le département encourage le bénévolat et peut soutenir financièrement le développement de l'entraide.
 
-Logement pour personnes handicapées
+###### Art. 24 Mesures d'inclusion \*
 
-Le département encourage la construction et l'adaptation de logements
-pour les personnes handicapées.
-1
+<sup>1</sup> Le département soutient les organisations qui favorisent l'inclusion des personnes en situation de handicap notamment par leurs conseils, par des activités sociales, culturelles, sportives, par l'organisation de loisirs et de vacances et peut leur accorder une aide financière. \*
 
-Il peut accorder, pour les frais supplémentaires liés au handicap, une aide
-financière lors de l'achat, de la construction ou de la transformation d'un logement.
-2
+# 5 Subventionnement des institutions spécialisées
 
-Il peut également, en cas de nécessité, accorder une aide financière à la
-personne handicapée pour subvenir aux frais de son loyer.
-3
+###### Art. 25 Conditions
 
-Il tient à jour un inventaire des appartements adaptés aux besoins des
-personnes handicapées.
-4
+<sup>1</sup> Pour obtenir, en vertu de la présente loi, une subvention d'investissement ou d'exploitation, une institution spécialisée publique ou privée doit remplir les conditions suivantes: \*
 
-Art. 20
+- a) être reconnue d'utilité publique par le Conseil d'Etat;
+- b) être liée à l'Etat par une convention en force;
+- c) ne pas disposer de ressources suffisantes;
+- d) garantir une exploitation rationnelle et économique;
+- e) \* …
+- f) \* percevoir auprès des personnes en situation de handicap ou de leurs représentants une contribution adéquate dont le Conseil d'Etat fixe le montant.
 
-Hébergement dans une famille ou dans une communauté d'habitation
+###### Art. 26 Reconnaissance d'utilité publique
 
-Le département peut accorder, en cas de nécessité, une aide financière
-pour l'hébergement d'une personne handicapée dans sa propre famille,
-dans une famille d'accueil ou dans une communauté d'habitation en lieu et
-place de l'hébergement dans un établissement lorsque la mesure s'avère
-plus favorable à l'épanouissement de la personne intéressée sans toutefois
-entraîner des frais disproportionnés.
-1
+<sup>1</sup> Pour être reconnue d'utilité publique, une institution spécialisée doit:
 
-Il peut également, pour favoriser le maintien à domicile, accorder, dans
-les conditions précitées, une aide financière pour l'encadrement de personnes handicapées.
-2
+- a) \* justifier son existence par le but recherché et par l'effectif des personnes en situation de handicap à prendre en charge;
+- b) \* respecter les exigences du département concernant la répartition fonctionnelle et géographique des activités.
+- c) \* …
 
-6
+<sup>2</sup> … \*
 
-850.6
-Art. 21
+## 5.1 Subventions aux investissements
 
-Institutions spécialisées
+###### Art. 27 Principe
 
-Des subventions sont accordées aux institutions spécialisées pour les investissements et l'exploitation des établissements destinés à l'hébergement
-et à l'accueil des personnes handicapées.
-1
+<sup>1</sup> L'Etat peut acquérir des terrains et des bâtiments par le fonds de financement de l’investissement et de la gestion des immeubles de l’Etat (fonds FIGI) et les mettre à disposition des institutions spécialisées. \*
 
-Des subventions sont également accordées aux institutions spécialisées
-qui s'occupent notamment de l'accompagnement, de l'animation socioculturelle et des loisirs des personnes handicapées.
-2
+<sup>2</sup> L'Etat peut allouer des subventions pour l'achat, la construction, l'agrandissement, la rénovation, l'adaptation, la transformation et l'équipement des établissements, si un besoin existe selon la planification. \*
 
-Art. 22
+<sup>3</sup> L'Etat peut accorder des cautionnements et des prêts. \*
 
-Construction adaptée aux personnes handicapées
+<sup>4</sup> La loi sur la gestion et le contrôle administratifs et financiers du canton est applicable. \*
 
-Les nouveaux bâtiments et installations publics et privés ouverts au public
-doivent être conçus de façon à en permettre l'accès et l'usage aux personnes handicapées. Sont notamment concernés: lieux de culte, écoles,
-hôpitaux, homes, théâtres, musées, cinémas, installations destinées à la
-culture, aux loisirs, au sport, établissements publics et d'hébergement touristique, magasins, locaux administratifs, banques, assurances, cabinets de
-médecin, de dentiste, pharmacies, salons de coiffure, parkings et autres
-bâtiments et installations similaires ainsi que les voies et installations de
-communication.
-1
+###### Art. 28 Taux \*
 
-Au moment de leur rénovation ou lors de transformations importantes, les
-bâtiments et installations existants publics et privés ouverts au public
-doivent être adaptés de façon à en permettre l'accès et l'usage aux personnes handicapées, pour autant qu'il n'en résulte pas de frais manifestement disproportionnés.
-2
+<sup>1</sup> Le taux de subventionnement est de 75 pour cent, le solde étant amorti par le compte d'exploitation des institutions. \*
 
-Les nouveaux immeubles d'habitation collective et les nouveaux bâtiments destinés à l'activité professionnelle doivent être conçus en tenant
-compte des besoins des personnes handicapées pour autant que cela
-n'entraîne pas de frais manifestement disproportionnés.
-3
+<sup>2</sup> … \*
 
-L'autorisation de construire ou d'exploiter est subordonnée à l'application
-des présentes dispositions. A cet effet, le département édicte des directives
-précises à l'intention des autorités compétentes communales et cantonales. *
-4
+<sup>3</sup> Les subventions à l’investissement sont réparties entre le canton et les communes selon les critères de la loi sur l’harmonisation du financement des régimes sociaux et d’insertion socio-professionnelle. \*
 
-Pour les constructions et installations existantes, une aide financière peut
-être accordée afin de les adapter aux besoins des personnes handicapées.
-5
+###### Art. 29 Remboursement
 
-Un organe de conseil et de consultation privé est désigné par le Conseil
-d'Etat pour la construction adaptée aux personnes handicapées. Le département le soutient financièrement.
-6
+<sup>1</sup> L'obtention d'une subvention oblige à assurer durant 30 ans le but recherché. Une cessation d'activité ou un changement d'affectation antérieurs entraînent un remboursement pro rata temporis de la subvention. L'obligation de rembourser fait l'objet d'une décision du Conseil d'Etat.
 
-7
+###### Art. 30 Etablissements hors canton
 
-850.6
-Art. 23
+<sup>1</sup> Une subvention ne peut être versée hors canton qu'en échange de droits de placement correspondant à des besoins cantonaux permanents.
 
-Entraide
+## 5.2 Subventions à l'exploitation
 
-Le département encourage le bénévolat et peut soutenir financièrement le
-développement de l'entraide.
-1
+###### Art. 31 Principe
 
-Art. 24
+<sup>1</sup> L'Etat et les communes participent aux frais d'exploitation des établissements et des structures des institutions spécialisées au prorata des personnes en situation de handicap accueillies, domiciliées en Valais. \*
 
-Mesures d'intégration
+###### Art. 32 Montant de la subvention
 
-Le département encourage et peut soutenir financièrement les organisations qui favorisent l'intégration des personnes handicapées notamment par
-leurs conseils, par des activités sociales, culturelles, sportives, par l'organisation de loisirs et de vacances.
-1
+<sup>1</sup> Le département fixe la contribution aux frais d'exploitation en tenant compte de la capacité financière de l'institution spécialisée, des provisions nécessaires notamment aux fonds de roulement et aux réserves indispensables à l'exploitation.
 
-5 Subventionnement des institutions spécialisées
-Art. 25
+<sup>2</sup> Lors du calcul du déficit, il est fait abstraction des recettes propres: revenus des biens, produits des collectes et autres apports de même nature.
 
-Conditions
+<sup>3</sup> La subvention n'excède pas en principe 80 pour cent du déficit. Si les recettes propres de l'exercice ne couvrent pas entièrement le solde du déficit restant, le Conseil d'Etat peut, pour de justes motifs, décider la prise en charge de la différence par l'Etat. \*
 
-Pour obtenir, en vertu de la présente loi, une subvention d'investissement
-ou d'exploitation, une institution spécialisée publique ou privée doit remplir
-les conditions suivantes:
-1
+<sup>4</sup> La subvention peut être versée sous forme de subventions journalières forfaitaires ou sur la base d'un mandat de prestations. En ce cas, la limite de 80 pour cent du déficit n'est pas applicable. \*
 
-a)
-b)
-c)
-d)
-e) *
-f)
+###### Art. 33 Placement hors canton \*
 
-être reconnue d'utilité publique par le Conseil d'Etat;
-être liée à l'Etat par une convention en force;
-ne pas disposer de ressources suffisantes;
-garantir une exploitation rationnelle et économique;
-…
-percevoir auprès des personnes handicapées ou de leurs représentants une contribution adéquate dont le Conseil d'Etat fixe le montant.
+<sup>1</sup> Les subventions aux frais d'exploitation d'établissements situés à l'extérieur du canton sont, sauf convention particulière passée par le Conseil d'Etat, accordées exclusivement pour les personnes en situation de handicap dont le placement a été préalablement autorisé par le département. \*
 
-Art. 26
-1
+<sup>2</sup> Ces subventions peuvent couvrir la totalité des coûts provenant du placement. \*
 
-Reconnaissance d'utilité publique
+###### Art. 34 Etablissements privés
 
-Pour être reconnue d'utilité publique, une institution spécialisée doit:
+<sup>1</sup> En cas de nécessité, le département peut autoriser le placement de personnes en situation de handicap dans des établissements privés et contribuer aux frais y relatifs. \*
 
-a)
+###### Art. 35 Répartition des dépenses de subventionnement à l'exploitation
 
-justifier son existence par le but recherché et par l'effectif des personnes handicapées à prendre en charge;
-b)
-respecter les exigences du département concernant la répartition
-fonctionnelle et géographique des activités.
-c) * …
-2
+<sup>1</sup> La dépense globale des frais d’exploitation découlant des articles 31 à 34 de la présente loi est répartie entre l’Etat et les communes selon les critères de la loi sur l’harmonisation du financement des régimes sociaux et d’insertion socio-professionnelle du 8 avril 2004. \*
 
-8
+<sup>2</sup> … \*
 
-…*
+# 5a Droits subjectifs des personnes en situation de handicap \*
 
-850.6
-5.1 Subventions aux investissements
-Art. 27
+###### Art. 35a \* Destinataires
 
-Principe
+<sup>1</sup> Les droits subjectifs garantis ci-après s’adressent au canton, aux communes, aux organes assumant des tâches publiques cantonales ou communales et aux prestataires de services accessibles au public.
 
-L'Etat alloue des subventions pour l'achat, la construction, l'agrandissement, la rénovation, l'adaptation, la transformation et l'équipement des établissements.
-1
+###### Art. 35b \* Interdiction des inégalités et aménagements raisonnables
 
-La loi sur la gestion et le contrôle administratifs et financiers du canton du
-24 juin 1980 est applicable.
-2
+<sup>1</sup> Les personnes ne doivent pas subir d’inégalités, directement ou indirectement, en raison de leur handicap sans raison impérieuse.
 
-Art. 28
+<sup>2</sup> Les destinataires, conformément à l’article 35a, apportent les aménagements raisonnables pour prévenir, supprimer ou réduire les discriminations des personnes en situation de handicap.
 
-Taux
+###### Art. 35c \* Accessibilité et communication
 
-Le taux de subventionnement varie de 45 à 75 pour cent, le solde étant
-amorti par le compte d'exploitation des institutions. *
-1
+<sup>1</sup> Les destinataires, conformément à l’article 35a, prennent les mesures nécessaires pour rendre leurs prestations accessibles aux personnes en situation de handicap.
 
-2
+<sup>2</sup> Ils communiquent sur leurs prestations avec les personnes en situation de handicap d’une manière compréhensible pour ces personnes et fournissent, dans le cas concret sur demande, les aides nécessaires, telles qu’interprète en langue des signes, documents dans un langage simple, explications orales ou autres moyens nécessaires adaptés, sous réserve de l'article 35d.
 
-…*
+###### Art. 35d \* Proportionnalité
 
-Les subventions à l’investissement sont réparties entre le canton et les
-communes selon les critères de la loi sur l’harmonisation du financement
-des régimes sociaux et d’insertion socio-professionnelle. *
-3
+<sup>1</sup> Les intérêts publics et privés peuvent justifier la restriction des droits des personnes en situation de handicap, dans la mesure où ils l’emportent sur les intérêts à l’égalité effective des personnes en situation de handicap.
 
-Art. 29
+<sup>2</sup> Lors de l'évaluation de la proportionnalité d'une restriction selon l'alinéa 1, les intérêts publics ci-après doivent être notamment pris en compte:
 
-Remboursement
+- a) la protection de l’environnement;
+- b) la protection de la nature, du patrimoine et des monuments;
+- c) la sécurité du trafic et de l’exploitation.
 
-L'obtention d'une subvention oblige à assurer durant 30 ans le but recherché. Une cessation d'activité ou un changement d'affectation antérieurs entraînent un remboursement pro rata temporis de la subvention. L'obligation
-de rembourser fait l'objet d'une décision du Conseil d'Etat.
-1
+<sup>3</sup> S’agissant des destinataires, conformément à l’article 35a, les intérêts ci-après doivent être notamment pris en compte:
 
-Art. 30
+- a) le coût économique, notamment la charge financière et son caractère raisonnable;
+- b) les frais des processus opérationnels supplémentaires;
+- c) l’impact sur la compétitivité de l’organisme.
 
-Etablissements hors canton
+<sup>4</sup> En ce qui concerne les personnes en situation de handicap, les intérêts ci-après doivent être notamment pris en compte:
 
-Une subvention ne peut être versée hors canton qu'en échange de droits
-de placement correspondant à des besoins cantonaux permanents.
-1
+- a) le genre et l’importance du droit en question;
+- b) la disponibilité de solutions de rechange comparables;
+- c) le nombre de personnes en situation de handicap concernées.
 
-5.2 Subventions à l'exploitation
-Art. 31
+###### Art. 35e \* Droits subjectifs
 
-Principe
+<sup>1</sup> Celui qui subit une inégalité peut demander à l’autorité administrative ou au tribunal:
 
-L'Etat et les communes participent aux frais d'exploitation des établissements et des structures des institutions spécialisées au prorata des personnes handicapées accueillies, domiciliées en Valais.
-1
+- a) d’interdire une inégalité imminente ou de s’en abstenir;
+- b) de supprimer une inégalité existante;
+- c) de constater une inégalité.
 
-9
+<sup>2</sup> Si le droit subjectif n’est pas réalisable par des mesures proportionnées, des mesures de substitution appropriées sont prises.
 
-850.6
-Art. 32
+<sup>3</sup> Dans les procédures visant à faire valoir leurs droits subjectifs selon la présente loi ou selon les lois spéciales pour personnes en situation de handicap, les parties peuvent exiger les mesures nécessaires leur permettant de revendiquer leurs droits efficacement.
 
-Montant de la subvention
+###### Art. 35f \* Allègement du fardeau de la preuve
 
-Le département fixe la contribution aux frais d'exploitation en tenant
-compte de la capacité financière de l'institution spécialisée, des provisions
-nécessaires notamment aux fonds de roulement et aux réserves indispensables à l'exploitation.
-1
+<sup>1</sup> Dans les procédures selon le droit cantonal, l’existence d’une inégalité est présumée pour autant que l’une des parties la rende vraisemblable.
 
-Lors du calcul du déficit, il est fait abstraction des recettes propres: revenus des biens, produits des collectes et autres apports de même nature.
-2
+###### Art. 35g \* Coûts
 
-La subvention n'excède pas en principe 80 pour cent du déficit. Si les recettes propres de l'exercice ne couvrent pas entièrement le solde du déficit
-restant, le Conseil d'Etat peut, pour de justes motifs, décider la prise en
-charge de la différence par l'Etat. *
-3
+<sup>1</sup> Aucun émolument ou autre coût n’est perçu pour les procédures concernant l’application des droits subjectifs selon la présente loi ou selon les dispositions des lois spéciales pour personnes en situation de handicap.
 
-La subvention peut être versée sous forme de subventions journalières
-forfaitaires ou sur la base d'un mandat de prestations. En ce cas, la limite
-de 80 pour cent du déficit n'est pas applicable. *
-4
+<sup>2</sup> Des frais de procédure peuvent être mis à la charge d’une partie qui agit, dans le cadre d'une procédure, de manière téméraire ou témoigne de légèreté.
 
-Art. 33
+###### Art. 35h \* Droit d’action et de recours des organisations de personnes en situation de handicap
 
-Placement hors canton
+<sup>1</sup> Les organisations suisses, qui poursuivent un but purement idéal et s’engagent dans leurs statuts pour les objectifs des personnes en situation de handicap, peuvent faire valoir de manière autonome les droits subjectifs selon la présente loi et selon les dispositions des lois spéciales sur les droits des personnes en situation de handicap.
 
-Les subventions aux frais d'exploitation d'établissements situés à l'extérieur du canton sont, sauf convention particulière passée par le Conseil
-d'Etat, accordées exclusivement pour les personnes handicapées dont le
-placement a été préalablement autorisé par le département.
-1
+<sup>2</sup> Le Conseil d’Etat désigne les organisations ayant qualité pour agir en justice ou pour recourir.
 
-2
+# 6 Procédure et organisation de l'exécution \*
 
-Cette subvention peut couvrir la totalité du déficit provenant du placement.
+###### Art. 36 Formation du personnel
 
-Art. 34
+<sup>1</sup> Le département peut déterminer la qualification exigée du personnel assumant l'encadrement des personnes en situation de handicap. \*
 
-Etablissements privés
+<sup>2</sup> Il assure la formation de base, le perfectionnement et la formation continue de ce personnel en collaboration avec les établissements spécialisés et les centres de formation.
 
-En cas de nécessité, le département peut autoriser le placement de personnes handicapées dans des établissements privés et contribuer aux frais
-y relatifs.
-1
+<sup>3</sup> Il statue sur l'équivalence des titres, les organisations professionnelles entendues.
 
-Art. 35
+###### Art. 36a \* Priorités
 
-Répartition des dépenses de subventionnement à l'exploitation
+<sup>1</sup> Le Conseil d’Etat fixe périodiquement les priorités du canton pour la réalisation des droits des personnes en situation de handicap.
 
-La dépense globale des frais d’exploitation découlant des articles 31 à 34
-de la présente loi est répartie entre l’Etat et les communes selon les critères de la loi sur l’harmonisation du financement des régimes sociaux et
-d’insertion socio-professionnelle du 8 avril 2004. *
-1
+###### Art. 36b \* Plans de mesures
 
-2
+<sup>1</sup> Les départements établissent, dans le cadre des priorités, des plans de mesure pour la mise en œuvre de la présente loi et des dispositions des lois spéciales concernant le droit des personnes en situation de handicap.
 
-10
+###### Art. 36c \* Bureau pour les droits des personnes en situation de handicap
 
-…*
+<sup>1</sup> Le canton met en place un Bureau pour les droits des personnes en situation de handicap (ci-après: Bureau). Celui-ci est intégré à l'office de coordination pour les questions dans le domaine du handicap du service en charge de l'action sociale.
 
-850.6
-6 Dispositions diverses
-Art. 36
+###### Art. 36d \* Tâches du Bureau
 
-Formation du personnel
+<sup>1</sup> Le Bureau:
 
-Le département peut déterminer la qualification exigée du personnel assumant l'encadrement des personnes handicapées.
-1
+- a) coordonne l’exécution de la présente loi et des dispositions des lois spéciales sur les droits des personnes en situation de handicap;
+- b) conseille les autorités, responsables et prestataires de services mentionnés à l’article 35a et entretient les échanges avec celles-ci ainsi qu'avec la Confédération sur les questions relatives aux personnes en situation de handicap;
+- c) soutient les départements dans l’établissement des plans de mesures et prend position sur ces plans à l’intention du Conseil d’Etat;
+- d) présente un rapport périodique sur ses activités à l'office à l'attention du département. Ledit rapport fait l’objet d’une publication.
 
-Il assure la formation de base, le perfectionnement et la formation conti nue de ce personnel en collaboration avec les établissements spécialisés et
-les centres de formation.
-2
+<sup>2</sup> Le Bureau assume ses tâches en ayant des échanges étroits et réguliers avec les personnes en situation de handicap et leurs organisations. Si nécessaire, il peut faire appel à des experts.
 
-Il statue sur l'équivalence des titres, les organisations professionnelles entendues.
-3
+###### Art. 36e \* Recommandations
 
-Art. 37
+<sup>1</sup> Le Bureau peut faire des recommandations aux destinataires mentionnés à l’article 35a.
 
-Commission
+###### Art. 36f \* Information du Bureau
 
-Il est constitué une commission cantonale pour les personnes handicapées. Les milieux intéressés y sont représentés. Le Conseil d'Etat en fixe la
-composition et en désigne les membres sur la proposition du département.
-1
+<sup>1</sup> Les autorités et les responsables de tâches étatiques du canton ou des communes informent en temps utile le Bureau sur les projets législatifs et autres actions administratives d’importance majeure pour les droits des personnes en situation de handicap.
 
-Cette commission cantonale est un organe consultatif du Conseil d'Etat
-dans les domaines concernant les personnes handicapées.
-2
+###### Art. 37 Commission consultative pour les questions dans le domaine du handicap \*
 
-Elle conseille le département notamment dans l'élaboration des documents nécessaires à l'application de la présente loi, dans la planification
-des mesures générales destinées aux personnes handicapées, dans l'encouragement des actions de prévention, dans l'organisation et la surveillance des établissements et des institutions accueillant des personnes
-handicapées.
-3
+<sup>1</sup> Il est constitué une commission cantonale indépendante pour les personnes en situation de handicap. Par voie d'ordonnance, le Conseil d'Etat en fixe la composition et en désigne les membres. Sont membres prioritairement les personnes en situation de handicap mais aussi des représentants des organisations œuvrant dans le milieu du handicap, des milieux économiques, sociaux, sanitaires et des autorités politiques. \*
 
-Art. 38
+<sup>2</sup> Cette commission cantonale est un organe consultatif du département respectivement du Conseil d'Etat dans les domaines concernant les personnes en situation de handicap. \*
 
-Surveillance
+<sup>3</sup> La commission suit le développement de la législation sur le droit des personnes en situation de handicap dans le canton ainsi que sa mise en œuvre et conseille le département respectivement le Conseil d’Etat sur ces questions. \*
 
-Tous les établissements accueillant des personnes handicapées sont soumis à la surveillance du département et leur exploitation est subordonnée à
-une autorisation.
-1
+<sup>4</sup> La commission prend position sur le monitorage établi par l'office de coordination. \*
 
-Art. 39
+<sup>5</sup> Elle présente au département respectivement au Conseil d’Etat, par l'office de coordination, un rapport périodique sur ses activités. Ce rapport fait l’objet d’une publication. \*
 
-Autorité de recours
+###### Art. 38 Surveillance
 
-Les décisions du département peuvent être attaquées auprès du Conseil
-d'Etat par un recours administratif. Pour le surplus, la loi sur la procédure et
-la juridiction administratives du 6 octobre 1976 s'applique.
-1
+<sup>1</sup> Tous les établissements accueillant des personnes en situation de handicap sont soumis à la surveillance du département et leur exploitation est subordonnée à une autorisation. \*
 
-11
+###### Art. 38a \* Office de l'Ombudsman
 
-850.6
-Art. 39a * Fonds cantonal pour l'intégration socio-professionnelle
-Le fonds cantonal pour l'intégration socio-professionnelle prévue dans la
-loi sur l'intégration et l'aide social peut être utilisé pour des personnes en situation de handicap.
-1
+<sup>1</sup> Toute personne physique peut adresser des préoccupations, des plaintes ou des signalements de dysfonctionnements touchant à la prise en charge dans des institutions sociales à l'office de l'Ombudsman de la santé et des institutions sociales selon l'article 15 de la loi sur la santé.
 
-7 Dispositions finales
-Art. 40
-1
+###### Art. 39 Autorité de recours
 
-Un décret du Grand Conseil règle l'application de la présente loi.
+<sup>1</sup> Les décisions fondées sur la présente loi peuvent être attaquées auprès du Conseil d'Etat par un recours administratif. Pour le surplus, la loi sur la procédure et la juridiction administratives (LPJA) s'applique. \*
 
-Art. 41
-1
+###### Art. 39a \* Fonds cantonal pour l'intégration socio-professionnelle
 
-Dispositions d'application
+<sup>1</sup> Le fonds cantonal pour l'intégration socio-professionnelle prévue dans la loi sur l'intégration et l'aide sociale peut être utilisé pour des personnes en situation de handicap. \*
 
-Dispositions abrogatoires
+# 7 Dispositions finales
 
-La présente loi abroge:
+###### Art. 40 Dispositions d'application
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Une ordonnance du Conseil d'Etat règle l'application de la présente loi. \*
 
-la loi sur les mesures en faveur des handicapés du 12 mai 1978;
-le décret général d'application du 11 novembre 1981 concernant la loi
-sur les mesures en faveur des handicapés du 12 mai 1978;
-le décret concernant les mesures d'intégration professionnelle des
-handicapés du 12 mai 1982;
-ainsi que toutes autres dispositions contraires prises antérieurement
-par le canton en la matière.
+###### Art. 41 Dispositions abrogatoires
 
-Art. 42
+<sup>1</sup> La présente loi abroge:
 
-Entrée en vigueur
+- a) la loi sur les mesures en faveur des handicapés du 12 mai 1978;
+- b) le décret général d'application du 11 novembre 1981 concernant la loi sur les mesures en faveur des handicapés du 12 mai 1978;
+- c) le décret concernant les mesures d'intégration professionnelle des handicapés du 12 mai 1982;
+- d) ainsi que toutes autres dispositions contraires prises antérieurement par le canton en la matière.
 
-1
+###### Art. 42 Entrée en vigueur
 
-La présente loi est soumise à la votation populaire.
+<sup>1</sup> La présente loi est soumise à la votation populaire.
 
-2
+<sup>2</sup> Le Conseil d'Etat fixe la date de son entrée en vigueur.
 
-Le Conseil d'Etat fixe la date de son entrée en vigueur.
+RCV RO/AGS 1992 f 7 | d 9
 
-12
+# Tableau des modifications par date de décision
 
-850.6
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 31.01.1991 | 01.03.1993 | Acte législatif | première version | RO/AGS 1992 f 7 \| d 9 |
+| 13.11.1995 | 01.05.1996 | Art. 3a | introduit | RO/AGS 1996 f 54 \| d 55 |
+| 16.06.2010 | 01.01.2011 | Art. 25 al. 1, e) | abrogé | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 26 al. 1, c) | abrogé | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 26 al. 2 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 28 al. 1 | modifié | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 28 al. 2 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 32 al. 3 | modifié | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 32 al. 4 | modifié | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 35 al. 2 | modifié | BO/Abl. 28/2010, 51/2010 |
+| 12.05.2011 | 01.01.2012 | Art. 4a | introduit | BO/Abl. 25/2011, 45/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 28 al. 3 | introduit | BO/Abl. 38/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 35 al. 1 | modifié | BO/Abl. 38/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 35 al. 2 | abrogé | BO/Abl. 38/2011 |
+| 15.12.2016 | 01.01.2018 | Art. 22 al. 4 | modifié | BO/Abl. 1/2017, 31/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 39a | introduit | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2022 | Titre de l'acte législatif | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Préambule | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 1 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 1 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 2 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 2 al. 2 | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 3 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 2, a) | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 2, b) | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 2, c) | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 2, d) | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 3 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 4 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 5 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 6 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 7 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 al. 8 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4a al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 5 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 7 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 al. 4 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 al. 5 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 9 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 9 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 10 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 10 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 10 al. 2 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titre 4 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titre 4.1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 11 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 12 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 12 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 12 al. 4 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 13 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 13 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 14 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 15 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 15 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 16 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 16 al. 3 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 17 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titre 4.2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 18 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 al. 3 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 al. 4 | abrogé | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 20 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 20 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 21 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 21 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 al. 3 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 al. 5 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 al. 6 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 24 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 24 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 25 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 25 al. 1, f) | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 26 al. 1, a) | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 26 al. 1, b) | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 al. 3 | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 al. 4 | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 28 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 28 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 31 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 33 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 33 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 33 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 34 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titre 5a | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35a | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35b | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35c | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35d | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35e | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35f | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35g | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35h | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titre 6 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36a | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36b | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36c | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36d | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36e | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36f | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 al. 2 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 al. 3 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 al. 4 | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 al. 5 | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 38 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 38a | introduit | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 39 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 39a al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 40 al. 1 | modifié | RO/AGS 2021-157, 2021-158 |
 
-Tableau des modifications par date de décision
-Décision
+# Tableau des modifications par disposition
 
-Elément
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 31.01.1991 | 01.03.1993 | première version | RO/AGS 1992 f 7 \| d 9 |
+| Titre de l'acte législatif | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Préambule | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 1 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 1 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 2 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 2 al. 2 | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 3 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 3a | 13.11.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 54 \| d 55 |
+| Art. 4 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 2, a) | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 2, b) | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 2, c) | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 2, d) | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 3 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 4 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 5 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 6 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 7 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 4 al. 8 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 4a | 12.05.2011 | 01.01.2012 | introduit | BO/Abl. 25/2011, 45/2011 |
+| Art. 4a al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 5 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 7 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 8 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 8 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 8 al. 4 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 8 al. 5 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 9 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 9 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 10 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 10 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 10 al. 2 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Titre 4 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Titre 4.1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 11 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 12 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 12 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 12 al. 4 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 13 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 13 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 14 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 15 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 15 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 16 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 16 al. 3 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 17 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Titre 4.2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 18 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 19 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 19 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 19 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 19 al. 3 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 19 al. 4 | 12.03.2020 | 01.01.2022 | abrogé | RO/AGS 2021-157, 2021-158 |
+| Art. 20 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 20 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 21 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 21 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 22 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 22 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 22 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 22 al. 3 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 22 al. 4 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
+| Art. 22 al. 5 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 22 al. 6 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 24 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 24 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 25 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 25 al. 1, e) | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| Art. 25 al. 1, f) | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 26 al. 1, a) | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 26 al. 1, b) | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 26 al. 1, c) | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| Art. 26 al. 2 | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| Art. 27 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 27 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 27 al. 3 | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 27 al. 4 | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 28 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 28 al. 1 | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
+| Art. 28 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 28 al. 2 | 16.06.2010 | 01.01.2011 | abrogé | BO/Abl. 28/2010, 51/2010 |
+| Art. 28 al. 3 | 15.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011 |
+| Art. 31 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 32 al. 3 | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
+| Art. 32 al. 4 | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
+| Art. 33 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 33 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 33 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 34 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 35 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011 |
+| Art. 35 al. 2 | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010, 51/2010 |
+| Art. 35 al. 2 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011 |
+| Titre 5a | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35a | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35b | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35c | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35d | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35e | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35f | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35g | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 35h | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Titre 6 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 36 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 36a | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 36b | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 36c | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 36d | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 36e | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 36f | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 37 | 12.03.2020 | 01.01.2022 | titre modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 37 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 37 al. 2 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 37 al. 3 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 37 al. 4 | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 37 al. 5 | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 38 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 38a | 12.03.2020 | 01.01.2022 | introduit | RO/AGS 2021-157, 2021-158 |
+| Art. 39 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 39a | 12.03.2020 | 01.01.2020 | introduit | RO/AGS 2020-065, 2020-066 |
+| Art. 39a al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
+| Art. 40 al. 1 | 12.03.2020 | 01.01.2022 | modifié | RO/AGS 2021-157, 2021-158 |
 
-Modification
-
-Source publication
-
-31.01.1991
-
-Entrée en
-vigueur
-01.03.1993
-
-Acte législatif
-
-RO/AGS 1992 f 7 | d 9
-
-13.11.1995
-
-01.05.1996
-
-Art. 3a
-
-première
-version
-introduit
-
-16.06.2010
-
-01.01.2011
-
-Art. 25 al. 1, e)
-
-abrogé
-
-16.06.2010
-
-01.01.2011
-
-Art. 26 al. 1, c)
-
-abrogé
-
-16.06.2010
-
-01.01.2011
-
-Art. 26 al. 2
-
-abrogé
-
-16.06.2010
-
-01.01.2011
-
-Art. 28 al. 1
-
-modifié
-
-16.06.2010
-
-01.01.2011
-
-Art. 28 al. 2
-
-abrogé
-
-16.06.2010
-
-01.01.2011
-
-Art. 32 al. 3
-
-modifié
-
-16.06.2010
-
-01.01.2011
-
-Art. 32 al. 4
-
-modifié
-
-16.06.2010
-
-01.01.2011
-
-Art. 35 al. 2
-
-modifié
-
-12.05.2011
-
-01.01.2012
-
-Art. 4a
-
-introduit
-
-15.09.2011
-15.09.2011
-15.09.2011
-15.12.2016
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2018
-
-Art. 28 al. 3
-Art. 35 al. 1
-Art. 35 al. 2
-Art. 22 al. 4
-
-introduit
-modifié
-abrogé
-modifié
-
-12.03.2020
-
-01.01.2020
-
-Art. 39a
-
-introduit
-
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 25/2011,
-45/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 1/2017,
-31/2017
-RO/AGS 2020-065,
-2020-066
-
-13
-
-850.6
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-31.01.1991
-
-Entrée en
-vigueur
-01.03.1993
-
-Modification
-
-Source publication
-RO/AGS 1992 f 7 | d 9
-
-01.05.1996
-
-première
-version
-introduit
-
-Art. 3a
-
-13.11.1995
-
-Art. 4a
-
-12.05.2011
-
-01.01.2012
-
-introduit
-
-Art. 22 al. 4
-
-15.12.2016
-
-01.01.2018
-
-modifié
-
-Art. 25 al. 1, e)
-
-16.06.2010
-
-01.01.2011
-
-abrogé
-
-Art. 26 al. 1, c)
-
-16.06.2010
-
-01.01.2011
-
-abrogé
-
-Art. 26 al. 2
-
-16.06.2010
-
-01.01.2011
-
-abrogé
-
-Art. 28 al. 1
-
-16.06.2010
-
-01.01.2011
-
-modifié
-
-Art. 28 al. 2
-
-16.06.2010
-
-01.01.2011
-
-abrogé
-
-Art. 28 al. 3
-Art. 32 al. 3
-
-15.09.2011
-16.06.2010
-
-01.01.2012
-01.01.2011
-
-introduit
-modifié
-
-Art. 32 al. 4
-
-16.06.2010
-
-01.01.2011
-
-modifié
-
-Art. 35 al. 1
-Art. 35 al. 2
-
-15.09.2011
-16.06.2010
-
-01.01.2012
-01.01.2011
-
-modifié
-modifié
-
-Art. 35 al. 2
-Art. 39a
-
-15.09.2011
-12.03.2020
-
-01.01.2012
-01.01.2020
-
-abrogé
-introduit
-
-14
-
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 25/2011,
-45/2011
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011
-RO/AGS 2020-065,
-2020-066
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment la femme ou l’homme.

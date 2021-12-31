@@ -1,980 +1,728 @@
 ---
 jurisdiction: "VS"
 number: "850.6"
-title: "Gesetz über die Eingliederung behinderter Menschen"
+title: "Gesetz über die Rechte und die Inklusion von Menschen mit Behinderungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190922/de"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.6/versions/2998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.6
 
-Gesetz
-über die Eingliederung behinderter Menschen
-vom 31.01.1991 (Stand 01.01.2020)
+Gesetz<br>über die Rechte und die Inklusion von Menschen mit Behinderungen \*
+
+(GRIMB)
+
+vom 31.01.1991 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Wallis
+
+eingesehen das Übereinkommen über die Rechte von Menschen mit Behinderungen vom 13. Dezember 2006;
+
+eingesehen Artikel 8 der Bundesverfassung;
+
 eingesehen die Artikel 18 und 20 der Kantonsverfassung;
-auf Antrag des Staatsrates,
-beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+eingesehen das Bundesgesetz über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen vom 13. Dezember 2002 (Behindertengleichstellungsgesetz, BehiG);
 
-Zweck
+eingesehen das Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG);
 
-Das vorliegende Gesetz bezweckt die Förderung der Eingliederung behinderter Menschen.
-1
+auf Antrag des Staatsrates, \*
 
-In Ergänzung der bestehenden eidgenössischen und kantonalen Gesetzgebung ordnet es die Tätigkeit des Staates auf diesem Gebiet.
-2
+verordnet: [^1]
 
-Art. 2
+# 1 Allgemeine Bestimmungen
 
-Begriffsbestimmung
+###### Art. 1 Zweck
 
-Im Sinne des vorliegenden Gesetzes versteht man unter behindertem
-Menschen jede Person, die infolge eines Mangels ihrer körperlichen oder
-geistigen Fähigkeiten, gleichgültig, ob dieser angeboren ist oder nicht, ganz
-oder teilweise nicht in der Lage ist, die Anforderungen eines normalen Einzel- und/oder Gemeinschaftslebens selbständig zu erfüllen.
-1
+<sup>1</sup> Dieses Gesetz hat zum Zweck, die Grund- und Menschenrechte von Menschen mit Behinderungen in allen Bereichen des privaten, beruflichen und gesellschaftlichen Lebens zu verwirklichen und die Inklusion von Menschen mit Behinderungen in die Gesellschaft zu fördern. \*
 
-Art. 3
+<sup>2</sup> In Ergänzung zu den bestehenden völkerrechtlichen, eidgenössischen und kantonalen Bestimmungen gewährleistet es die Rechte von Menschen mit Behinderungen und ordnet die Tätigkeit des Staates auf diesem Gebiet. \*
 
-Massnahmen
+###### Art. 2 Begriffsbestimmung
 
-Die zu ergreifenden Massnahmen betreffen namentlich die Prävention sowie die Erziehung und schulische Ausbildung, die berufliche, gesellschaftliche und kulturelle Eingliederung behinderter Menschen.
-1
+<sup>1</sup> Zu den Menschen mit Behinderungen zählen Menschen, die langfristige körperliche, kognitive, psychische Beeinträchtigungen oder Sinnesbeeinträchtigungen haben, die sie in Wechselwirkung mit verschiedenen Barrieren an der vollen wirksamen und gleichberechtigten Teilhabe an der Gesellschaft hindern können. \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Eine Benachteiligung bedeutet eine rechtliche oder tatsächliche Ungleichbehandlung eines Menschen aufgrund einer Behinderung oder die Unterlassung einer solchen mit dem Ziel oder der Folge seiner Schlechterstellung. \*
 
-1
+###### Art. 3 Massnahmen
 
-850.6
-Art. 3a *
+<sup>1</sup> Die zu ergreifenden Massnahmen betreffen namentlich die Prävention, die Erziehung, den Lebensort, die Ausbildung sowie die berufliche, gesellschaftliche und kulturelle Inklusion von Menschen mit Behinderungen. \*
 
-Vorbehalt des Subventionsgesetzes
+###### Art. 3a \* Vorbehalt des Subventionsgesetzes
 
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995
-sind auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und
-voll-umfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses
-bleiben nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht entgegenstehen.
-1
+<sup>1</sup> Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und voll-umfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht entgegenstehen.
 
-Art. 4
-1
+###### Art. 4 Aufgabe des Staates
 
-Aufgabe des Staates
+<sup>1</sup> Der Staatsrat wacht über die Anwendung des vorliegenden Gesetzes und sieht im jährlichen Budget die erforderlichen Mittel vor. Er wacht darüber, dass die für die Gemeinschaft im Allgemeinen getroffenen Massnahmen auch der Situation von Menschen mit Behinderungen Rechnung tragen. \*
 
-Der Staatsrat wacht über die Anwendung des vorliegenden Gesetzes.
+<sup>2</sup> Das mit dem Sozialwesen beauftragte Departement (nachfolgend: Departement) plant in Zusammenarbeit mit den betroffenen Personen, Institutionen und Organisationen die allgemeinen Massnahmen zur Förderung der Inklusion von Menschen mit Behinderungen. Es hat insbesondere folgende Aufgaben: \*
 
-Er wacht darüber, dass die für die Gemeinschaft im allgemeinen getroffenen Massnahmen ebenfalls der Situation der behinderten Menschen Rechnung tragen.
-2
+- a) \* es fördert den Verbleib zu Hause;
+- b) \* es koordiniert die Tätigkeit der öffentlichen und privaten Institutionen, wacht über eine zweckmässige funktionelle und geografische Verteilung der spezialisierten Einrichtungen und kontrolliert deren Betrieb und Qualität;
+- c) \* es gewährt Hilfe im Bereich der Prävention sowie der Erziehung und Ausbildung sowie der beruflichen, gesellschaftlichen und kulturellen Inklusion von Menschen mit Behinderungen;
+- d) \* es kann für die Betreuung von Menschen mit Behinderungen mit den spezialisierten Institutionen unter Vorbehalt der vom Grossen Rat beschlossenen Jahresbudgets mehrjährige Leistungsaufträge abschliessen, die als Grundlage für die Ausrichtung von Subventionen dienen. Dabei orientiert es sich am Bedarf gemäss dem Planungsbericht.
 
-Das zuständige Departement, nachfolgend Departement genannt, plant in
-Zusammenarbeit mit den betroffenen Institutionen und Organisationen die
-allgemeinen Massnahmen zur Förderung der Eingliederung behinderter
-Menschen.
-3
+<sup>3</sup> Im Bedarfsfall schafft, erwirbt und verwaltet der Kanton die notwendigen Einrichtungen. \*
 
-4
+<sup>4</sup> … \*
 
-Es fördert den Verbleib zu Hause.
+<sup>5</sup> … \*
 
-Es koordiniert die Tätigkeit der öffentlichen und privaten Institutionen,
-wacht über eine zweckmässige funktionelle und geographische Verteilung
-der spezialisierten Einrichtungen und kontrolliert deren Betrieb und Qualität.
-5
+<sup>6</sup> … \*
 
-Es gewährt seine Hilfe auf dem Gebiet der Prävention sowie der Erziehung und schulischen Ausbildung und der beruflichen, gesellschaftlichen
-und kulturellen Eingliederung behinderter Menschen.
-6
+<sup>7</sup> … \*
 
-Es wendet sich für die Betreuung der behinderten Menschen an die
-spezialisierten Institutionen und subventioniert diese.
-7
+<sup>8</sup> … \*
 
-Im Bedarfsfall schafft, erwirbt und verwaltet der Kanton die notwendigen
-Einrichtungen.
-8
+###### Art. 4a \* La Castalie
 
-2
+<sup>1</sup> Unter der Bezeichnung "La Castalie" wird eine selbstständige öffentlich-rechtliche Anstalt geschaffen. Zweck dieser Anstalt ist es, medizinische, pädagogische und erzieherische Leistungen für Kinder und Erwachsene mit kognitiven oder mehrfachen Behinderungen bereitzustellen. Die Anstalt mit Sitz in Monthey verfügt über eine eigene Rechtspersönlichkeit. Der Staatsrat regelt auf dem Verordnungsweg insbesondere: \*
 
-850.6
-Art. 4a *
+- a) die Organisation der Anstalt, namentlich durch die Einsetzung eines Verwaltungsrats, einer Direktion und eines Revisionsorgans;
+- b) die Leistungsaufträge, die Finanzierung und das Umlaufvermögen;
+- c) die Aufsicht, in Ergänzung zu jener, die in Artikel 38 des vorliegenden Gesetzes vorgesehen ist;
+- d) die Bereitstellung der für die Erfüllung ihrer Aufgaben nötigen Infrastrukturen;
+- e) das Dienstverhältnis des Personals, insbesondere die Lohn- und Sozialbedingungen sowie die Bedingungen betreffend die berufliche Vorsorge.
 
-La Castalie
+# 2 Prävention
 
-Unter der Bezeichnung "La Castalie" wird eine selbstständige öffentlichrechtliche Anstalt geschaffen. Zweck dieser Anstalt ist es, geistig behinderten und mehrfach behinderten Kindern und Erwachsenen medizinische,
-pädagogische und erzieherische Leistungen zu gewährleisten. Die Anstalt
-hat eine eigene Rechtspersönlichkeit und ihr Sitz ist in Monthey. Der
-Staatsrat regelt auf dem Verordnungsweg insbesondere:
-1
+###### Art. 5 Grundsatz
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Institutionen und Organisationen, die im Bereich der Prävention tätig sind, kann finanzielle Unterstützung gewährt werden. \*
 
-die Organisation der Anstalt, namentlich durch die Einsetzung eines
-Verwaltungsrats, einer Direktion und eines Revisionsorgans;
-die Leistungsaufträge, die Finanzierung und das Umlaufvermögen;
-die Aufsicht, in Ergänzung zu jener, die in Artikel 38 des vorliegenden
-Gesetzes vorgesehen ist;
-die Bereitstellung der für die Erfüllung ihrer Aufgaben nötigen Infrastrukturen;
-das Dienstverhältnis des Personals, insbesondere die Lohn- und
-Sozialbedingungen sowie die Bedingungen betreffend die berufliche
-Vorsorge.
+###### Art. 6 Koordination
 
-2 Prävention
-Art. 5
+<sup>1</sup> Der Staatsrat überwacht die Koordination der von den interessierten Organen und Kreisen im Bereich der Prävention unternommenen Aktionen.
 
-Grundsatz
+# 3 Erziehung und schulische Ausbildung
 
-Es kann den Institutionen, die im Bereich der Prävention tätig sind, eine finanzielle Unterstützung gewährt werden. Falls notwendig, unternimmt der
-Staatsrat die erforderlichen Aktionen.
-1
+###### Art. 7 Grundsatz
 
-Art. 6
+<sup>1</sup> Die im Gesetz über das öffentliche Unterrichtswesen vorgesehenen Bestimmungen sind unter Berücksichtigung der bestmöglichen Inklusion sinngemäss auf Schüler mit Behinderungen anwendbar. \*
 
-Koordination
+###### Art. 8 Spezielle Massnahmen
 
-Der Staatsrat überwacht die Koordination der von den interessierten Organen und Kreisen im Bereich der Prävention unternommenen Aktionen.
-1
+<sup>1</sup> Um die Entwicklung und die schulische Inklusion von Schülern mit Behinderungen zu fördern, werden spezielle vorschulische, schulische, erzieherische, pädagogische, therapeutische, psychologische, soziale oder medizinische Massnahmen ergriffen. \*
 
-3 Erziehung und schulische Ausbildung
-Art. 7
+<sup>2</sup> Diese Massnahmen werden im Gesetz über die Sonderschulung und im Jugendgesetz geregelt. \*
 
-Grundsatz
+<sup>3</sup> Das mit der Anwendung der speziellen Massnahmen beauftragte Departement sorgt für eine gute Koordination mit dem für das vorliegende Gesetz verantwortlichen Departement.
 
-Die im Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962 vorgesehenen Bestimmungen sind unter Berücksichtigung der bestmöglichen
-Integration sinngemäss auf die behinderten Schüler anwendbar.
-1
+<sup>4</sup> Die für Schüler mit Behinderungen vorgesehenen Massnahmen können im Vorschulalter beginnen und sich bis zum erfüllten 20. Altersjahr erstrecken. \*
 
-3
+<sup>5</sup> … \*
 
-850.6
-Art. 8
+###### Art. 9 Beitrag der Inhaber der elterlichen Sorge \*
 
-Spezielle Massnahmen
+<sup>1</sup> Artikel 33 des Gesetzes über die Sonderschulung ist anwendbar. \*
 
-Um die Entwicklung und die schulische Eingliederung der behinderten
-Schüler zu fördern und deren Behinderung auszugleichen, werden spezielle
-schulische, erzieherische, pädagogischtherapeutische, psychotherapeutische oder medizinische Massnahmen ergriffen.
-1
+###### Art. 10 Übernahme der Finanzierung von Investitionen der Sonderschulen \*
 
-Es können Primarklassen mit reduziertem Bestand geschaffen werden,
-um die Eingliederung behinderter Schüler zu fördern.
-2
+<sup>1</sup> Artikel 35 des Gesetzes über die Sonderschulung ist anwendbar. \*
 
-Das mit der Anwendung der speziellen Massnahmen beauftragte Departement sorgt für eine gute Koordination mit dem für das vorliegende Gesetz
-verantwortlichen Departement.
-3
+<sup>2</sup> … \*
 
-Die für die behinderten Schüler vorgesehenen Massnahmen können im
-Vorschulalter beginnen und sich bis zum erfüllten 20. Altersjahr erstrecken.
-4
+# 4 Berufliche, gesellschaftliche und kulturelle Inklusion \*
 
-Der Grosse Rat legt auf dem Dekretswege die Bestimmungen betreffend
-die speziellen Massnahmen fest.
-5
+## 4.1 Berufliche Inklusion \*
 
-Art. 9
+###### Art. 11 Grundsatz
 
-Beitrag der Eltern
+<sup>1</sup> Der Kanton hilft Menschen mit Behinderungen, eine Beschäftigung oder eine angepasste Arbeitsstelle zu finden, um ihre berufliche Inklusion oder Wiedereingliederung zu erleichtern. \*
 
-Wenn eine spezialisierte Einrichtung Unterkunft oder Verpflegung anbietet, entrichten die Eltern oder der gesetzliche Vertreter des Kindes einen
-Beitrag, dessen Höhe vom Staatsrat festgelegt wird und der finanziellen
-Lage der Familie Rechnung trägt.
-1
+###### Art. 12 Massnahmen
 
-Art. 10
+<sup>1</sup> Das Departement leistet namentlich einen Beitrag zur allgemeinen und intellektuellen Ausbildung, zur Orientierung, zur beruflichen Ausbildung, Inklusion oder Eingliederung, zur Organisation der Fortbildung, zur Umschulung und zur Weiterbildung von Menschen mit Behinderungen. \*
 
-Beitrag der öffentlichen Hand
+<sup>2</sup> Das für die Berufsbildung zuständige Departement ergreift im Einverständnis mit dem mit der Anwendung des vorliegenden Gesetzes beauftragten Departement Massnahmen zur Erleichterung der beruflichen Inklusion oder Eingliederung von Menschen mit Behinderungen sowie des Zugangs zu Berufsbildung und Berufsdiplomen. \*
 
-Der Staatsrat bestimmt die Höhe des Beitrages, den die öffentliche Hand
-den Institutionen ausrichtet.
-1
+<sup>3</sup> Es kann solche Diplome schaffen.
 
-Er teilt diesen Beitrag zwischen dem Staat und der Wohnsitzgemeinde je
-zur Hälfte auf.
-2
+<sup>4</sup> Die Massnahmen müssen Menschen mit Behinderungen zugutekommen, indem ihren Fähigkeiten und, soweit als möglich, ihren Wünschen Rechnung getragen wird. \*
 
-4
+###### Art. 13 Lehrstellen
 
-850.6
-4 Berufliche, gesellschaftliche und kulturelle Eingliederung
-4.1 Berufliche Eingliederung
-Art. 11
+<sup>1</sup> Gemeinwesen und subventionierte Institutionen reservieren Menschen mit Behinderungen Lehrstellen und Plätze zur Eingliederung. Unternehmen aus dem Privatsektor bemühen sich nach ihren Möglichkeiten, dieselbe Massnahme anzuwenden. \*
 
-Grundsatz
+<sup>2</sup> Zusätzlich zum genehmigten Kontingent können sie eine oder je nach Anzahl Ausbildungsplätze mehrere Personen mit Behinderungen ausbilden. \*
 
-Der Kanton hilft den behinderten Menschen, eine Beschäftigung oder eine
-angepasste Arbeit zu erhalten, um ihre berufliche Eingliederung oder Wiedereingliederung zu erleichtern.
-1
+###### Art. 14 Beschäftigung
 
-Art. 12
+<sup>1</sup> Die Arbeitsmöglichkeiten für Menschen mit Behinderungen müssen im offenen und im geschützten Rahmen entwickelt und angeboten werden. \*
 
-Massnahmen
+###### Art. 15 Privatsektor
 
-Das Departement wirkt mit namentlich bei der allgemeinen und intellektuellen Ausbildung, bei der beruflichen Wiedereingliederung, bei der Organisation der Fortbildung, der Umschulung und der Weiterbildung der behinderten Menschen.
-1
+<sup>1</sup> Das Departement fördert für Menschen mit Behinderungen die Schaffung von Ausbildungs- und Arbeitsmöglichkeiten im Privatsektor. Es gewährt interessierten Unternehmen finanzielle Hilfe. \*
 
-Das für die Berufsausbildung verantwortliche Departement ergreift im Einverständnis mit dem mit der Anwendung des vorliegenden Gesetzes beauftragten Departement Massnahmen zur Erleichterung der beruflichen Wiedereingliederung behinderter Menschen sowie des Zugangs zur Berufsausbildung und zu Berufsdiplomen.
-2
+<sup>2</sup> Zudem kann es Institutionen und Organisationen finanziell unterstützen, welche die Förderung der beruflichen Inklusion von Menschen mit Behinderungen zum Ziel haben. \*
 
-3
+###### Art. 16 Gemeinwesen
 
-Es kann solche Diplome schaffen.
+<sup>1</sup> Gemeinwesen und subventionierte Institutionen bieten Menschen mit Behinderungen Arbeits-, Ausbildungs-, Praktikumsplätze und Plätze zur Eingliederung. \*
 
-Die Massnahmen müssen den behinderten Menschen zu Gute kommen,
-indem ihren Fähigkeiten und, soweit als möglich, ihren Wünschen Rechnung getragen wird.
-4
+<sup>2</sup> Sie halten ihnen halbgeschützte Arbeitsplätze zur Verfügung, im Minimum ein Prozent der Gesamtheit der Posten, die im Stellenplan aufgeführt sind.
 
-Art. 13
+<sup>3</sup> … \*
 
-Lehrstellen
+<sup>4</sup> Sie unterstützen die spezialisierten Institutionen, indem sie ihnen Arbeiten anvertrauen.
 
-Die Gemeinwesen, die subventionierten Institutionen und der Privatsektor
-bemühen sich, den behinderten Menschen Lehrstellen und Plätze zur
-Durchführung von Eingliederungsmassnahmen zu reservieren.
-1
+###### Art. 17 Spezialisierte Institutionen
 
-Sie können, ausser dem genehmigten Kontingent, eine oder je nach der
-Anzahl der Ausbildungsplätze mehrere behinderte Personen ausbilden.
-2
+<sup>1</sup> Spezialisierten Institutionen werden für die Investitionen und den Betrieb von Einrichtungen, die in erster Linie für die Ausbildung und die Beschäftigung von Personen mit Behinderungen bestimmt sind, Subventionen gewährt. \*
 
-Art. 14
+<sup>2</sup> Die notwendige Unterstützung wird gewährt, um namentlich die Zusammenarbeit und die Koordination zwischen den verschiedenen spezialisierten Institutionen zu fördern.
 
-Beschäftigung
+## 4.2 Gesellschaftliche und kulturelle Inklusion \*
 
-Die Arbeitsmöglichkeiten für behinderte Menschen müssen im offenen und
-im geschützten Milieu angeboten werden.
-1
+###### Art. 18 Grundsatz
 
-5
+<sup>1</sup> Das Departement fördert die Bereitstellung verschiedener Wohnformen und die Organisation von gesellschaftlichen und kulturellen Aktivitäten für Menschen mit Behinderungen. \*
 
-850.6
-Art. 15
+###### Art. 19 Wohnangebot für Menschen mit Behinderungen \*
 
-Privatsektor
+<sup>1</sup> Das Departement fördert den Bau und die Anpassung von Wohnungen für Menschen mit Behinderungen. \*
 
-Das Departement fördert für behinderte Menschen die Schaffung von
-Ausbildungs- und Arbeitsmöglichkeiten im Privatsektor. Es gewährt den interessierten Unternehmen und Industrien finanzielle Hilfe.
-1
+<sup>2</sup> Es kann beim Umbau eines Wohnobjektes finanzielle Hilfe für die zusätzlichen behinderungsbedingten Kosten gewähren. \*
 
-Es kann ebenfalls Institutionen finanziell unterstützen, welche die Förderung der beruflichen Eingliederung behinderter Menschen zum Ziel haben.
-2
+<sup>3</sup> Es kann zudem, falls notwendig, Menschen mit Behinderungen finanzielle Hilfe für ihre Mietkosten gewähren. \*
 
-Art. 16
+<sup>4</sup> … \*
 
-Gemeinwesen
+###### Art. 20 Beherbergung in einer Familie oder in einer Wohngemeinschaft
 
-Die Gemeinwesen und die subventionierten Institutionen bieten den behinderten Menschen Arbeitsplätze, Praktikumsplätze und Plätze zur Wiedereingliederung an.
-1
+<sup>1</sup> Das Departement kann, falls notwendig, finanzielle Hilfe gewähren für die Beherbergung eines Menschen mit Behinderungen in seiner eigenen Familie, in einer Pflegefamilie oder in einer Wohngemeinschaft anstelle einer Beherbergung in einer Einrichtung, wenn sich diese Massnahme für die Entfaltung der betreffenden Person als vorteilhafter erweist, ohne jedoch unverhältnismässige Kosten zu verursachen. \*
 
-Sie halten ihnen halbgeschützte Arbeitsplätze zur Verfügung, im Minimum
-ein Prozent der Gesamtheit der Posten, die im Stellenplan aufgeführt sind.
-2
+<sup>2</sup> Es kann unter den oben erwähnten Bedingungen auch finanzielle Hilfe für die Betreuung von Menschen mit Behinderungen gewähren, um deren Verbleib zu Hause zu fördern. \*
 
-3
+###### Art. 21 Spezialisierte Institutionen
 
-Sie bieten soweit möglich Heimarbeit an.
+<sup>1</sup> Spezialisierten Institutionen werden für die Investitionen und den Betrieb von Einrichtungen, die für die Beherbergung und die Aufnahme von Menschen mit Behinderungen bestimmt sind, Subventionen gewährt. \*
 
-Sie unterstützen die spezialisierten Institutionen, indem sie ihnen Arbeiten
-anvertrauen.
-4
+<sup>2</sup> Auch spezialisierten Institutionen, die sich namentlich um die Begleitung, soziokulturelle Aktivitäten und Freizeitaktivitäten von Menschen mit Behinderungen kümmern, werden Subventionen gewährt. \*
 
-Art. 17
+###### Art. 22 Behindertengerechtes Bauen \*
 
-Spezialisierte Institutionen
+<sup>1</sup> Neue öffentliche und private der Öffentlichkeit zugängliche Gebäude und Anlagen müssen so konzipiert sein, dass sie für Menschen mit Behinderungen zugänglich und benutzbar sind. Dies gilt namentlich für religiöse Einrichtungen, Schulen, Spitäler, Heime, Theater, Museen, Kinos, Kultur-, Freizeit- und Sporteinrichtungen, Gaststätten und Beherbergungsbetriebe, Geschäfte, Verwaltungsräumlichkeiten, Banken, Versicherungen, Arzt- und Zahnarztpraxen, Apotheken, Coiffeursalons, Parkplätze/-häuser und andere vergleichbare Gebäude und Anlagen sowie Verkehrswege und Verkehrseinrichtungen. \*
 
-Den spezialisierten Institutionen werden für die Investitionen und den
-Betrieb von Einrichtungen, die in erster Linie für die Ausbildung und die Beschäftigung behinderter Personen bestimmt sind, Beiträge gewährt.
-1
+<sup>2</sup> Bestehende öffentliche und private der Öffentlichkeit zugängliche Gebäude und Anlagen sind bei ihrer Renovation oder bei wesentlichen Umbauten so anzupassen, dass sie für Menschen mit Behinderungen zugänglich und benutzbar sind, sofern dadurch nicht offensichtlich unverhältnismässige Kosten entstehen. \*
 
-Die notwendige Unterstützung wird gewährt, um namentlich die Zusammenarbeit und die Koordination zwischen den verschiedenen spezialisierten
-Institutionen zu fördern.
-2
+<sup>3</sup> Neue Mehrfamilienhäuser und neue Gebäude mit Arbeitsplätzen sind so zu konzipieren, dass den Bedürfnissen von Menschen mit Behinderungen Rechnung getragen wird, sofern dadurch nicht offensichtlich unverhältnismässige Kosten entstehen. \*
 
-4.2 Gesellschaftliche und kulturelle Eingliederung
-Art. 18
+<sup>4</sup> Die Erteilung der Baubewilligung oder der Betriebsbewilligung ist von der Einhaltung der vorliegenden Bestimmungen abhängig. Zu diesem Zweck erlässt das Departement genaue Richtlinien zuhanden der zuständigen Gemeinde- und Kantonsbehörden. \*
 
-Grundsatz
+<sup>5</sup> Für die Anpassung bestehender Gebäude und Anlagen an die Bedürfnisse von Menschen mit Behinderungen kann finanzielle Hilfe gewährt werden. \*
 
-Das Departement fördert die Bereitstellung von passenden Wohnmöglichkeiten und die Organisation von gesellschaftlichen und kulturellen Aktivitäten für behinderte Menschen.
-1
+<sup>6</sup> Der Staatsrat bezeichnet ein privates Beratungs- und Konsultationsorgan für behindertengerechtes Bauen. Das Departement unterstützt dieses finanziell. \*
 
-Art. 19
+###### Art. 23 Gegenseitige Hilfe
 
-Wohnungen für behinderte Menschen
+<sup>1</sup> Das Departement ermutigt die Freiwilligenarbeit und kann den Aufbau der gegenseitigen Hilfe finanziell unterstützen.
 
-Das Departement fördert den Bau und die Anpassung von Wohnungen für
-behinderte Menschen.
-1
+###### Art. 24 Inklusionsmassnahmen \*
 
-6
+<sup>1</sup> Das Departement unterstützt Organisationen, welche die Inklusion von Menschen mit Behinderungen namentlich durch Beratung, soziale, kulturelle und sportliche Aktivitäten sowie durch die Organisation von Freizeit und Ferien fördern, und kann ihnen finanzielle Hilfe gewähren. \*
 
-850.6
-Es kann beim Kauf, beim Bau oder beim Umbau eines Wohnobjektes für
-die zusätzlichen behinderungsbedingten Kosten eine finanzielle Hilfe
-gewähren.
-2
+# 5 Beiträge an die spezialisierten Institutionen
 
-Es kann auch, falls notwendig, einem behinderten Menschen eine finanzielle Hilfe an seine Mietkosten gewähren.
-3
+###### Art. 25 Bedingungen
 
-Es führt eine Liste der an die Bedürfnisse behinderter Menschen angepassten Wohnungen.
-4
+<sup>1</sup> Um, gestützt auf dieses Gesetz, einen Investitions- oder Betriebsbeitrag zu erhalten, muss eine öffentliche oder private spezialisierte Institution folgende Bedingungen erfüllen: \*
 
-Art. 20
+- a) durch den Staatsrat als gemeinnützig anerkannt sein;
+- b) mit dem Staat einen gültigen Vertrag haben;
+- c) nicht über genügend Mittel verfügen;
+- d) einen zweckmässigen und wirtschaftlichen Betrieb gewährleisten;
+- e) \* …
+- f) \* von Menschen mit Behinderungen oder ihren Vertretern einen angemessenen Beitrag beziehen, dessen Höhe der Staatsrat festlegt.
 
-Beherbergung in einer Familie oder in einer Wohngemeinschaft
+###### Art. 26 Anerkennung
 
-Das Departement kann, falls notwendig, eine finanzielle Hilfe gewähren
-für die Beherbergung eines behinderten Menschen in seiner eigenen Familie, in einer Pflegefamilie oder in einer Wohngemeinschaft anstelle einer Beherbergung in einer Einrichtung, wenn sich diese Massnahme für die Entfaltung der betreffenden Person als günstiger erweist, ohne jedoch unverhältnismässige Kosten zu verursachen.
-1
+<sup>1</sup> Um als gemeinnützig anerkannt zu werden, muss eine spezialisierte Institution:
 
-Es kann ebenfalls unter den oben erwähnten Bedingungen eine finanzielle
-Hilfe für die Betreuung von behinderten Menschen gewähren, um den Verbleib zu Hause zu fördern.
-2
+- a) \* ihre Existenz durch das angestrebte Ziel und den Bestand der zu betreuenden Menschen mit Behinderungen rechtfertigen;
+- b) \* die Bedingungen des Departements betreffend die funktionelle und geografische Verteilung der Aktivitäten beachten.
+- c) \* …
 
-Art. 21
+<sup>2</sup> … \*
 
-Spezialisierte Institutionen
+## 5.1 Investitionsbeiträge
 
-Den spezialisierten Institutionen werden für die Investitionen und den
-Betrieb von Einrichtungen, die für die Beherbergung und die Aufnahme von
-behinderten Menschen bestimmt sind, Beiträge gewährt.
-1
+###### Art. 27 Grundsatz
 
-Es werden ebenfalls Beiträge gewährt an spezialisierte Institutionen, die
-sich namentlich um die Begleitung, die gesellschaftlich-kulturellen Aktivitäten und die Freizeit der behinderten Menschen kümmern.
-2
+<sup>1</sup> Der Staat kann Grundstücke und Bauten über den Fonds zur Finanzierung der Investitionen und der Geschäftsführung von staatlichen Immobilien (Fonds FIGI) erwerben und spezialisierten Institutionen zur Verfügung stellen. \*
 
-Art. 22
+<sup>2</sup> Der Staat kann für den Kauf, den Bau, die Vergrösserung, die Renovation, die Anpassung, den Umbau und die Ausstattung von Einrichtungen Subventionen gewähren, sofern gemäss Planung ein entsprechender Bedarf besteht. \*
 
-Behindertengerechtes Bauen
+<sup>3</sup> Der Staat kann Bürgschaften und Darlehen gewähren. \*
 
-Die neuen öffentlichen und privaten der Öffentlichkeit zugänglichen Gebäude und Anlagen müssen so angelegt sein, dass sie für behinderte Menschen zugänglich und benützbar sind. Dies gilt namentlich für: kirchliche
-Bauten, Schulen, Spitäler, Heime, Theater, Museen, Kinos, Kultur-, Freizeitund Sporteinrichtungen, Gaststätten und Beherbergungsbetriebe, Geschäfte, Verwaltungen, Banken, Versicherungen, Arzt- und Zahnarztpraxen, Apotheken, Coiffeursalons, Parkieranlagen und andere vergleichbare Gebäude
-und Anlagen sowie Verkehrswege und Verkehrseinrichtungen.
-1
+<sup>4</sup> Das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle ist anwendbar. \*
 
-7
+###### Art. 28 Subventionssatz \*
 
-850.6
-Die bestehenden öffentlichen und privaten der Öffentlichkeit zugänglichen
-Gebäude und Anlagen sind bei ihrer Erneuerung oder bei wesentlichen Umbauten so anzupassen, dass sie für behinderte Menschen zugänglich und
-benutzbar sind, sofern dadurch nicht offensichtlich unverhältnismässige
-Kosten entstehen.
-2
+<sup>1</sup> Der Subventionssatz beträgt 75 Prozent. Der Restbetrag wird über die Betriebsrechnung der Institutionen amortisiert. \*
 
-Die neuen Mehrfamilienhäuser und die neuen Gebäude mit Arbeitsplätzen
-sind so zu erstellen, dass den Bedürfnissen der behinderten Menschen
-Rechnung getragen wird, sofern dadurch nicht offensichtlich unverhältnismässige Kosten entstehen.
-3
+<sup>2</sup> … \*
 
-Die Erteilung der Baubewilligung oder der Betriebsbewilligung ist von der
-Einhaltung der vorliegenden Bestimmungen abhängig. Zu diesem Zweck
-erlässt das Departement genaue Richtlinien zuhanden der zuständigen
-Gemeinde- und Kantonsbehörden. *
-4
+<sup>3</sup> Die Investitionsbeiträge werden zwischen dem Kanton und den Gemeinden gemäss den Kriterien des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung aufgeteilt. \*
 
-Für die Anpassung der bestehenden Gebäude und Anlagen an die Bedürfnisse der behinderten Menschen kann eine finanzielle Hilfe gewährt werden.
-5
+###### Art. 29 Rückzahlung
 
-Vom Staatsrat wird ein privates Beratungs- und Konsultationsorgan für
-behindertengerechtes Bauen bezeichnet. Das Departement unterstützt es
-finanziell.
-6
+<sup>1</sup> Der Bezug eines Beitrages verpflichtet, das angestrebte Ziel während 30 Jahren zu verfolgen. Ein Einstellen der Tätigkeit oder eine Zweckentfremdung vor Ablauf dieser Zeitspanne ziehen eine Rückzahlung des Beitrages nach sich, dessen Höhe nach der abgelaufenen Zeit berechnet wird. Die Rückzahlungsverpflichtung ist Gegenstand eines Staatsratsbeschlusses.
 
-Art. 23
+###### Art. 30 Ausserkantonale Einrichtungen
 
-Gegenseitige Hilfe
+<sup>1</sup> Ein Beitrag ausserhalb des Kantons kann nur gewährt werden, wenn als Gegenleistung Plätze gesichert werden, die den dauernden Bedürfnissen des Kantons entsprechen.
 
-Das Departement ermutigt die Freiwilligenarbeit und kann den Aufbau der
-gegenseitigen Hilfe finanziell unterstützen.
-1
+## 5.2 Betriebsbeiträge
 
-Art. 24
+###### Art. 31 Grundsatz
 
-Eingliederungsmassnahmen
+<sup>1</sup> Der Staat und die Gemeinden beteiligen sich an den Betriebskosten der Einrichtungen und Strukturen der spezialisierten Institutionen im Verhältnis zur Anzahl aufgenommener Menschen mit Behinderungen, die im Wallis wohnhaft sind. \*
 
-Das Departement ermutigt die Organisationen, welche die Eingliederung
-der behinderten Menschen namentlich durch Beratung, durch soziale, kulturelle und sportliche Aktivitäten sowie durch die Organisation von Freizeit
-und Ferien fördern, und kann sie finanziell unterstützen.
-1
+###### Art. 32 Höhe des Beitrages
 
-8
+<sup>1</sup> Das Departement legt den Beitrag an die Betriebskosten fest, indem es der Finanzkraft der spezialisierten Institutionen, der notwendigen Speisung namentlich des Betriebskapitals und der unerlässlichen Betriebsreserven Rechnung trägt.
 
-850.6
-5 Beiträge an die spezialisierten Institutionen
-Art. 25
+<sup>2</sup> Bei der Berechnung des Defizites werden die eigenen Einnahmen, wie Vermögenserträge, Erträge aus Sammlungen und andere gleichartige Eingänge, nicht berücksichtigt.
 
-Bedingungen
+<sup>3</sup> Der Beitrag übersteigt in der Regel 80 Prozent des Defizits nicht. Wenn die eigenen Einnahmen des Geschäftsjahres den Saldo des verbleibenden Defizits nicht vollständig decken, kann der Staatsrat bei berechtigten Gründen entscheiden, dass der Staat die Differenz übernimmt. \*
 
-Um, gestützt auf dieses Gesetz, einen Beitrag für den Bau oder den
-Betrieb zu erhalten, muss eine öffentliche oder private spezialisierte Institution folgende Bedingungen erfüllen:
-1
+<sup>4</sup> Die Subvention kann als pauschaler Tagesbeitrag oder aufgrund eines Leistungsauftrags bezahlt werden. In diesem Fall ist die 80 Prozent-Begrenzung des Defizits nicht anwendbar. \*
 
-a)
-b)
-c)
-d)
-e) *
-f)
+###### Art. 33 Platzierung ausserhalb des Kantons \*
 
-durch den Staatsrat als gemeinnützig anerkannt sein;
-mit dem Staat einen gültigen Vertrag haben;
-nicht über genügend Mittel verfügen;
-einen zweckmässigen und wirtschaftlichen Betrieb gewährleisten;
-…
-von den behinderten Menschen oder ihren Vertretern einen angemessenen Beitrag beziehen, dessen Höhe der Staatsrat festlegt.
+<sup>1</sup> Die Subventionen an die Betriebskosten für ausserhalb des Kantons gelegene Einrichtungen werden mit Ausnahme jener Fälle, für die der Staatsrat eine eigene Vereinbarung abgeschlossen hat, ausschliesslich für Menschen mit Behinderungen gewährt, deren Platzierung vorgängig durch das Departement bewilligt wurde. \*
 
-Art. 26
+<sup>2</sup> Diese Subventionen können alle Kosten decken, die durch die Platzierung verursacht werden. \*
 
-Anerkennung
+###### Art. 34 Private Einrichtungen
 
-Um als gemeinnützig anerkannt zu werden, muss eine spezialisierte Institution:
-1
+<sup>1</sup> Im Bedarfsfall kann das Departement die Platzierung von Menschen mit Behinderungen in privaten Einrichtungen bewilligen und sich an den diesbezüglichen Kosten beteiligen. \*
 
-a)
+###### Art. 35 Aufteilung der Ausgaben für die Betriebsbeiträge
 
-ihre Daseinsberechtigung durch das angestrebte Ziel und den Bestand der zu betreuenden behinderten Menschen rechtfertigen;
-b)
-die Bedingungen des Departements betreffend die funktionelle und
-geographische Verteilung der Aktivitäten beachten.
-c) * …
-2
+<sup>1</sup> Die Gesamtausgaben für die Betriebskosten gemäss den Artikeln 31 bis 34 des vorliegenden Gesetzes werden zwischen dem Kanton und den Gemeinden gemäss den Kriterien des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung vom 8. April 2004 aufgeteilt. \*
 
-…*
+<sup>2</sup> … \*
 
-5.1 Investitionsbeiträge
-Art. 27
+# 5a Rechtsansprüche von Menschen mit Behinderungen \*
 
-Grundsatz
+###### Art. 35a \* Adressaten
 
-Der Staat gewährt Beiträge für den Kauf, den Bau, die Vergrösserung, die
-Renovation, die Anpassung, den Umbau und die Ausstattung von Einrichtungen.
-1
+<sup>1</sup> Die im Folgenden gewährleisteten Rechtsansprüche richten sich an den Kanton, die Gemeinden, die Träger kantonaler oder kommunaler Aufgaben und die Anbieter öffentlich zugänglicher Leistungen.
 
-Das Gesetz über die Geschäftsführung und den Finanzhaushalt des
-Kantons und deren Kontrolle vom 24. Juni 1980 ist anwendbar.
-2
+###### Art. 35b \* Benachteiligungsverbot und angemessene Vorkehrungen
 
-9
+<sup>1</sup> Menschen dürfen aufgrund ihrer Behinderung ohne zwingende Gründe weder direkt noch indirekt benachteiligt werden.
 
-850.6
-Art. 28
+<sup>2</sup> Die Adressaten nach Artikel 35a treffen angemessene Vorkehrungen, um Benachteiligungen von Menschen mit Behinderungen zu verhindern, zu beseitigen oder zu verringern.
 
-Ansatz
+###### Art. 35c \* Zugänglichkeit und Kommunikation
 
-Der Subventionsansatz beträgt 45 bis 75 Prozent. Der Restbetrag wird
-über die Betriebsrechnung der Institutionen amortisiert. *
-1
+<sup>1</sup> Die Adressaten nach Artikel 35a treffen die erforderlichen Massnahmen, um ihre Leistungen für Menschen mit Behinderungen zugänglich zu machen.
 
-2
+<sup>2</sup> Sie kommunizieren mit Menschen mit Behinderungen auf eine für diese verständliche Art und Weise über ihre Leistungen und bieten im konkreten Fall auf Verlangen erforderliche Hilfestellungen, wie etwa Gebärdensprachendolmetscher, Unterlagen in einer einfachen Sprache, mündliche Erläuterungen oder andere benötigte angepasste Unterstützung, vorbehaltlich Artikel 35d.
 
-…*
+###### Art. 35d \* Verhältnismässigkeit
 
-Die Investitionsbeiträge werden zwischen dem Kanton und den Gemeinden gemäss den Kriterien des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung aufgeteilt. *
-3
+<sup>1</sup> Öffentliche und private Interessen können die Einschränkung der Rechte von Menschen mit Behinderungen soweit rechtfertigen, als sie die Interessen an der tatsächlichen Gleichstellung von Menschen mit Behinderungen überwiegen.
 
-Art. 29
+<sup>2</sup> Bei der Beurteilung der Verhältnismässigkeit einer Einschränkung nach Absatz 1 sind insbesondere folgende öffentlichen Interessen zu berücksichtigen:
 
-Rückzahlung
+- a) der Umweltschutz;
+- b) der Natur-, Heimat- und Denkmalschutz;
+- c) die Verkehrs- und Betriebssicherheit.
 
-Der Bezug eines Beitrages verpflichtet, das angestrebte Ziel während 30
-Jahren zu verfolgen. Ein Einstellen der Tätigkeit oder eine Zweckentfremdung vor Ablauf dieser Zeitspanne ziehen eine Rückzahlung des Beitrages
-nach sich, dessen Höhe nach der abgelaufenen Zeit berechnet wird. Die
-Rückzahlungsverpflichtung ist Gegenstand eines Staatsratsbeschlusses.
-1
+<sup>3</sup> Auf Seiten der Adressaten nach Artikel 35a sind insbesondere folgende Interessen zu berücksichtigen:
 
-Art. 30
+- a) der wirtschaftliche Aufwand, insbesondere die finanzielle Belastung und deren Zumutbarkeit;
+- b) der Aufwand für zusätzliche betriebliche Abläufe;
+- c) die Auswirkungen auf die Wettbewerbsfähigkeit der Stelle.
 
-Ausserkantonale Einrichtungen
+<sup>4</sup> Auf Seiten der Menschen mit Behinderungen sind insbesondere folgende Interessen zu berücksichtigen:
 
-Ein Beitrag ausserhalb des Kantons kann nur gewährt werden, wenn als
-Gegenleistung Plätze gesichert werden, die den dauernden Bedürfnissen
-des Kantons entsprechen.
-1
+- a) die Art und die Bedeutung des in Frage stehenden Anspruchs;
+- b) die Verfügbarkeit vergleichbarer Alternativen;
+- c) die Anzahl betroffener Menschen mit Behinderungen.
 
-5.2 Betriebsbeiträge
-Art. 31
+###### Art. 35e \* Rechtsansprüche
 
-Grundsatz
+<sup>1</sup> Wer von einer Benachteiligung betroffen ist, kann der Verwaltungsbehörde oder dem Gericht beantragen:
 
-Der Staat und die Gemeinden beteiligen sich an den Betriebskosten der
-Einrichtungen und Strukturen der spezialisierten Institutionen im Verhältnis
-zur Anzahl der aufgenommenen behinderten Menschen, die im Wallis
-wohnhaft sind.
-1
+- a) eine drohende Benachteiligung zu verbieten oder zu unterlassen;
+- b) eine bestehende Benachteiligung zu beseitigen;
+- c) eine Benachteiligung festzustellen.
 
-Art. 32
+<sup>2</sup> Ist der Rechtsanspruch mit verhältnismässigen Massnahmen nicht umsetzbar, werden angemessene Ersatzmassnahmen ergriffen.
 
-Höhe des Beitrages
+<sup>3</sup> Die Parteien können in den Verfahren zur Durchsetzung ihrer Rechtsansprüche nach diesem Gesetz oder nach den behindertenrechtlichen Bestimmungen der Spezialgesetzgebung jene Massnahmen verlangen, die erforderlich sind, um ihnen die wirksame Geltendmachung ihrer Ansprüche zu ermöglichen.
 
-Das Departement legt den Beitrag an die Betriebskosten fest, indem es
-der Finanzkraft der spezialisierten Institutionen, der notwendigen Speisung
-namentlich des Betriebskapitals und der unerlässlichen Betriebsreserven
-Rechnung trägt.
-1
+###### Art. 35f \* Beweiserleichterung
 
-10
+<sup>1</sup> In Verfahren nach kantonalem Recht wird eine Benachteiligung vermutet, wenn sie von einer Partei glaubhaft gemacht wird.
 
-850.6
-Bei der Berechnung des Defizites werden die eigenen Einnahmen, wie
-Vermögenserträge, Erträge aus Sammlungen und andere gleichartige Eingänge, nicht berücksichtigt.
-2
+###### Art. 35g \* Kosten
 
-Der Beitrag übersteigt in der Regel 80 Prozent des Defizits nicht. Wenn
-die eigenen Einnahmen des Geschäftsjahres den Saldo des verbleibenden
-Defizits nicht vollständig decken, kann der Staatsrat bei berechtigten Gründen entscheiden, dass der Staat die Differenz übernimmt. *
-3
+<sup>1</sup> Für Verfahren zur Durchsetzung von Rechtsansprüchen nach diesem Gesetz oder nach den behindertenrechtlichen Bestimmungen der Spezialgesetzgebung werden keine Gebühren oder sonstige Kosten erhoben.
 
-Die Subvention kann als pauschaler Tagesbeitrag oder aufgrund eines
-Leistungsauftrags bezahlt werden. In diesem Fall ist die 80 ProzentBegrenzung des Defizits nicht anwendbar. *
-4
+<sup>2</sup> Einer Partei, die sich im Verfahren mutwillig oder leichtsinnig verhält, können Verfahrenskosten auferlegt werden.
 
-Art. 33
+###### Art. 35h \* Klage- und Beschwerderecht von Behindertenorganisationen
 
-Plazierung ausserhalb des Kantons
+<sup>1</sup> Schweizerische Organisationen, die eine ideelle Zielsetzung verfolgen und sich statutarisch für die Anliegen von Menschen mit Behinderungen einsetzen, können die Rechtsansprüche nach diesem Gesetz und den behindertenrechtlichen Bestimmungen der Spezialgesetzgebung selbständig geltend machen.
 
-Die Beiträge an die Betriebskosten für ausserhalb des Kantons gelegene
-Einrichtungen werden mit Ausnahme jener Fälle, für die der Staatsrat einen
-eigenen Vertrag abgeschlossen hat, ausschliesslich für behinderte Menschen gewährt, deren Plazierung vorgängig durch das Departement bewilligt wurde.
-1
+<sup>2</sup> Der Staatsrat bezeichnet die klage- und beschwerdeberechtigten Organisationen.
 
-Dieser Beitrag kann alle Kosten decken, die durch die Plazierung verursacht werden.
-2
+# 6 Verfahren und Organisation des Vollzugs \*
 
-Art. 34
+###### Art. 36 Ausbildung des Personals
 
-Private Einrichtungen
+<sup>1</sup> Das Departement kann die erforderliche Qualifikation des Personals, das die Betreuung der Menschen mit Behinderungen wahrnimmt, festlegen. \*
 
-Im Bedarfsfall kann das Departement die Plazierung von behinderten
-Menschen in privaten Einrichtungen bewilligen und sich an den diesbezüglichen Kosten beteiligen.
-1
+<sup>2</sup> Es gewährleistet die Grundausbildung sowie die Fort- und Weiterbildung dieses Personals in Zusammenarbeit mit den spezialisierten Einrichtungen und den Ausbildungszentren.
 
-Art. 35
+<sup>3</sup> Es entscheidet nach Anhören der Berufsverbände über die Gleichwertigkeit der Diplome.
 
-Aufteilung der Ausgaben für die Betriebsbeiträge
+###### Art. 36a \* Schwerpunkte
 
-Die Gesamtausgaben für die Betriebskosten gemäss den Artikeln 31 bis
-34 des vorliegenden Gesetzes werden zwischen dem Kanton und den
-Gemeinden gemäss den Kriterien des Gesetzes über die Harmonisierung
-der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und
-berufliche Eingliederung vom 8. April 2004 aufgeteilt. *
-1
+<sup>1</sup> Der Staatsrat legt periodisch die Schwerpunkte des Kantons zur Verwirklichung der Rechte von Menschen mit Behinderungen fest.
 
-2
+###### Art. 36b \* Massnahmenpläne
 
-…*
+<sup>1</sup> Die Departemente erarbeiten im Rahmen der Schwerpunkte Massnahmenpläne zur Umsetzung des vorliegenden Gesetzes und der behindertenrechtlichen Bestimmungen der Spezialgesetzgebung.
 
-11
+###### Art. 36c \* Büro für die Rechte von Menschen mit Behinderungen
 
-850.6
-6 Verschiedene Bestimmungen
-Art. 36
+<sup>1</sup> Der Kanton richtet ein Büro für die Rechte von Menschen mit Behinderungen (nachfolgend: Büro) ein. Dieses wird in die Koordinationsstelle für Fragen im Bereich Behinderung der für das Sozialwesen zuständigen Dienststelle integriert.
 
-Ausbildung des Personals
+###### Art. 36d \* Aufgaben des Büros
 
-Das Departement kann die erforderliche Qualifikation des Personals, welches die Betreuung der behinderten Menschen wahrnimmt, festlegen.
-1
+<sup>1</sup> Das Büro:
 
-Es gewährleistet die Grundausbildung sowie die Fort- und Weiterbildung
-dieses Personals in Zusammenarbeit mit den spezialisierten Einrichtungen
-und den Ausbildungszentren.
-2
+- a) koordiniert den Vollzug des vorliegenden Gesetzes und der behindertenrechtlichen Bestimmungen der Spezialgesetzgebung;
+- b) berät die Adressaten nach Artikel 35a und pflegt den Austausch mit diesen sowie mit dem Bund in behindertenspezifischen Angelegenheiten;
+- c) unterstützt die Departemente bei der Erarbeitung von Massnahmenplänen und nimmt zuhanden des Staatsrates dazu Stellung;
+- d) erstattet dem Amt zuhanden des Departements periodisch über seine Tätigkeit Bericht. Dieser Bericht wird veröffentlicht.
 
-Es entscheidet nach Anhören der Berufsverbände über die Gleichwertigkeit der Diplome.
-3
+<sup>2</sup> Das Büro nimmt seine Aufgaben in regelmässigem und engem Austausch mit Menschen mit Behinderungen und ihren Organisationen wahr. Es kann, wenn nötig, Sachverständige beiziehen.
 
-Art. 37
+###### Art. 36e \* Empfehlungen
 
-Kommission
+<sup>1</sup> Das Büro kann den Adressaten nach Artikel 35a Empfehlungen abgeben.
 
-Es wird eine kantonale Kommission für die behinderten Menschen gebildet. Die interessierten Kreise sind darin vertreten. Der Staatsrat legt die Zusammensetzung fest und bezeichnet die Mitglieder auf Vorschlag des Departementes.
-1
+###### Art. 36f \* Orientierung des Büros
 
-Diese kantonale Kommission ist ein beratendes Organ des Staatsrates in
-den Bereichen, welche die behinderten Menschen betreffen.
-2
+<sup>1</sup> Die Behörden und die Träger kantonaler oder kommunaler Aufgaben orientieren das Büro frühzeitig über Gesetzgebungsprojekte und andere Verwaltungshandlungen von erheblicher Bedeutung für die Rechte von Menschen mit Behinderungen.
 
-Sie berät das Departement namentlich in der Ausarbeitung der zur Anwendung des vorliegenden Gesetzes notwendigen Unterlagen, in der Planung der allgemeinen für die behinderten Menschen bestimmten Massnahmen und in der Förderung von vorbeugenden Massnahmen, in der Organisation und der Überwachung von Einrichtungen und Institutionen, welche
-behinderte Menschen aufnehmen.
-3
+###### Art. 37 Konsultativkommission für Fragen aus dem Bereich Behinderung \*
 
-Art. 38
+<sup>1</sup> Es wird eine unabhängige kantonale Kommission für Menschen mit Behinderungen gebildet. Auf dem Verordnungsweg legt der Staatsrat die Zusammensetzung fest und bezeichnet die Mitglieder. Mitglieder sind in erster Linie Menschen mit Behinderungen, aber auch Vertreter von Behindertenorganisationen, aus Wirtschafts-, Sozial- und Gesundheitskreisen und der politischen Behörden. \*
 
-Aufsicht
+<sup>2</sup> Diese kantonale Kommission ist ein beratendes Organ des Departements respektive des Staatsrates in den Bereichen, die Menschen mit Behinderungen betreffen. \*
 
-Alle Einrichtungen, die behinderte Menschen aufnehmen, sind der Aufsicht des Departements unterstellt und ihr Betrieb bedarf einer Bewilligung.
-1
+<sup>3</sup> Die Kommission verfolgt die Weiterentwicklung der behindertenrechtlichen Gesetzgebung im Kanton sowie deren Umsetzung und berät das Departement respektive den Staatsrat in diesen Angelegenheiten. \*
 
-Art. 39
+<sup>4</sup> Die Kommission nimmt Stellung zu dem von der Koordinationsstelle durchgeführten Monitoring. \*
 
-Beschwerdeinstanz
+<sup>5</sup> Sie erstattet dem Departement respektive dem Staatsrat über die Koordinationsstelle periodisch Bericht über ihre Tätigkeit. Dieser Bericht wird veröffentlicht. \*
 
-Gegen die Verfügungen des Departements kann beim Staatsrat Beschwerde eingereicht werden. Darüber hinaus sind die Bestimmungen des
-Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege
-vom 6. Oktober 1976 anwendbar.
-1
+###### Art. 38 Aufsicht
 
-12
+<sup>1</sup> Alle Einrichtungen, die Menschen mit Behinderungen aufnehmen, sind der Aufsicht des Departements unterstellt und ihr Betrieb bedarf einer Bewilligung. \*
 
-850.6
-Art. 39a * Kantonaler Fonds für die soziale und berufliche Integration
-Der im Gesetz über die Eingliederung und die Sozialhilfe vorgesehene
-kantonale Fonds für die soziale und berufliche Integration kann zugunsten
-von Menschen mit Behinderung verwendet werden.
-1
+###### Art. 38a \* Ombudsstelle
 
-7 Schlussbestimmungen
-Art. 40
+<sup>1</sup> Natürliche Personen können bei Anliegen, Beschwerden oder Meldungen von Missständen in Bezug auf die Versorgung in Sozialeinrichtungen gemäss Artikel 15 des Gesundheitsgesetzes an die Ombudsstelle Gesundheitswesen und Sozialeinrichtungen gelangen.
 
-Vollzugsbestimmungen
+###### Art. 39 Beschwerdeinstanz
 
-Ein Dekret des Grossen Rates regelt den Vollzug des vorliegenden Gesetzes.
-1
+<sup>1</sup> Gegen auf das vorliegende Gesetz gestützte Verfügungen kann beim Staatsrat Beschwerde eingereicht werden. Darüber hinaus sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) anwendbar. \*
 
-Art. 41
-1
+###### Art. 39a \* Kantonaler Fonds für die soziale und berufliche Integration
 
-Aufgehobene Bestimmungen
+<sup>1</sup> Der im Gesetz über die Eingliederung und die Sozialhilfe vorgesehene kantonale Fonds für die soziale und berufliche Integration kann zugunsten von Menschen mit Behinderungen verwendet werden. \*
 
-Das vorliegende Gesetz hebt auf:
+# 7 Schlussbestimmungen
 
-a)
-b)
+###### Art. 40 Vollzugsbestimmungen
 
-c)
-d)
+<sup>1</sup> Eine Verordnung des Staatsrates regelt den Vollzug des vorliegenden Gesetzes. \*
 
-das Gesetz über die Massnahmen zugunsten Behinderter vom 12.
-Mai 1978;
-das allgemeine Vollzugsdekret vom 11. November 1981 betreffend die
-Anwendung des Gesetzes über die Massnahmen zugunsten Behinderter vom 12. Mai 1978;
-das Dekret betreffend die Massnahmen der beruflichen Eingliederung
-Behinderter vom 12. Mai 1982;
-sowie alle zuwiderlaufenden früheren Bestimmungen des Kantons.
+###### Art. 41 Aufgehobene Bestimmungen
 
-Art. 42
+<sup>1</sup> Das vorliegende Gesetz hebt auf:
 
-Inkrafttreten
+- a) das Gesetz über die Massnahmen zugunsten Behinderter vom 12. Mai 1978;
+- b) das allgemeine Vollzugsdekret vom 11. November 1981 betreffend die Anwendung des Gesetzes über die Massnahmen zugunsten Behinderter vom 12. Mai 1978;
+- c) das Dekret betreffend die Massnahmen der beruflichen Eingliederung Behinderter vom 12. Mai 1982;
+- d) sowie alle zuwiderlaufenden früheren Bestimmungen des Kantons.
 
-1
+###### Art. 42 Inkrafttreten
 
-Das vorliegende Gesetz unterliegt der Volksabstimmung.
+<sup>1</sup> Das vorliegende Gesetz unterliegt der Volksabstimmung.
 
-2
+<sup>2</sup> Der Staatsrat bestimmt den Zeitpunkt seines Inkrafttretens.
 
-Der Staatsrat bestimmt den Zeitpunkt seines Inkrafttretens.
+CSW RO/AGS 1992 f 7 | d 9
 
-13
+# Änderungstabelle - Nach Beschluss
 
-850.6
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 31.01.1991 | 01.03.1993 | Erlass | Erstfassung | RO/AGS 1992 f 7 \| d 9 |
+| 13.11.1995 | 01.05.1996 | Art. 3a | eingefügt | RO/AGS 1996 f 54 \| d 55 |
+| 16.06.2010 | 01.01.2011 | Art. 25 Abs. 1, e) | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 26 Abs. 1, c) | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 26 Abs. 2 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 28 Abs. 1 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 28 Abs. 2 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 32 Abs. 3 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 32 Abs. 4 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 16.06.2010 | 01.01.2011 | Art. 35 Abs. 2 | geändert | BO/Abl. 28/2010, 51/2010 |
+| 12.05.2011 | 01.01.2012 | Art. 4a | eingefügt | BO/Abl. 25/2011, 45/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 28 Abs. 3 | eingefügt | BO/Abl. 38/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 35 Abs. 1 | geändert | BO/Abl. 38/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 35 Abs. 2 | aufgehoben | BO/Abl. 38/2011 |
+| 15.12.2016 | 01.01.2018 | Art. 22 Abs. 4 | geändert | BO/Abl. 1/2017, 31/2017 |
+| 12.03.2020 | 01.01.2020 | Art. 39a | eingefügt | RO/AGS 2020-065, 2020-066 |
+| 12.03.2020 | 01.01.2022 | Erlasstitel | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Ingress | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 1 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 1 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 2 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 2 Abs. 2 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 2, a) | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 2, b) | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 2, c) | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 2, d) | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 3 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 4 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 5 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 6 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 7 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4 Abs. 8 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 4a Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 5 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 7 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 Abs. 4 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 8 Abs. 5 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 9 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 9 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 10 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 10 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 10 Abs. 2 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titel 4 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titel 4.1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 11 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 12 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 12 Abs. 4 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 13 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 13 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 14 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 15 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 15 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 16 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 16 Abs. 3 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 17 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titel 4.2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 18 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 Abs. 3 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 19 Abs. 4 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 20 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 20 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 21 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 21 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 Abs. 3 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 Abs. 5 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 22 Abs. 6 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 24 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 24 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 25 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 25 Abs. 1, f) | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 26 Abs. 1, a) | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 26 Abs. 1, b) | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 Abs. 3 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 27 Abs. 4 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 28 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 28 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 31 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 33 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 33 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 33 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 34 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titel 5a | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35a | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35b | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35c | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35d | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35e | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35f | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35g | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 35h | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Titel 6 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36a | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36b | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36c | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36d | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36e | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 36f | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 Abs. 2 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 Abs. 3 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 Abs. 4 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 37 Abs. 5 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 38 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 38a | eingefügt | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 39 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 39a Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
+| 12.03.2020 | 01.01.2022 | Art. 40 Abs. 1 | geändert | RO/AGS 2021-157, 2021-158 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-31.01.1991
-13.11.1995
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
-01.03.1993
-01.05.1996
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 31.01.1991 | 01.03.1993 | Erstfassung | RO/AGS 1992 f 7 \| d 9 |
+| Erlasstitel | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Ingress | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 1 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 1 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 2 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 2 Abs. 2 | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 3 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 3a | 13.11.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 54 \| d 55 |
+| Art. 4 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 2, a) | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 2, b) | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 2, c) | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 2, d) | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 3 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 4 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 5 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 6 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 7 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 4 Abs. 8 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 4a | 12.05.2011 | 01.01.2012 | eingefügt | BO/Abl. 25/2011, 45/2011 |
+| Art. 4a Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 5 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 7 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 8 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 8 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 8 Abs. 4 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 8 Abs. 5 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 9 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 9 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 10 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 10 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 10 Abs. 2 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Titel 4 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Titel 4.1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 11 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 12 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 12 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 12 Abs. 4 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 13 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 13 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 14 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 15 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 15 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 16 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 16 Abs. 3 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 17 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Titel 4.2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 18 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 19 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 19 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 19 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 19 Abs. 3 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 19 Abs. 4 | 12.03.2020 | 01.01.2022 | aufgehoben | RO/AGS 2021-157, 2021-158 |
+| Art. 20 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 20 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 21 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 21 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 22 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 22 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 22 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 22 Abs. 3 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 22 Abs. 4 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
+| Art. 22 Abs. 5 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 22 Abs. 6 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 24 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 24 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 25 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 25 Abs. 1, e) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| Art. 25 Abs. 1, f) | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 26 Abs. 1, a) | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 26 Abs. 1, b) | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 26 Abs. 1, c) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| Art. 26 Abs. 2 | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| Art. 27 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 27 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 27 Abs. 3 | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 27 Abs. 4 | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 28 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 28 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 28 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 28 Abs. 2 | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
+| Art. 28 Abs. 3 | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011 |
+| Art. 31 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 32 Abs. 3 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 32 Abs. 4 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 33 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 33 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 33 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 34 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 35 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011 |
+| Art. 35 Abs. 2 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
+| Art. 35 Abs. 2 | 15.09.2011 | 01.01.2012 | aufgehoben | BO/Abl. 38/2011 |
+| Titel 5a | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35a | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35b | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35c | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35d | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35e | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35f | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35g | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 35h | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Titel 6 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 36 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 36a | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 36b | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 36c | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 36d | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 36e | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 36f | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 37 | 12.03.2020 | 01.01.2022 | Titel geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 37 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 37 Abs. 2 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 37 Abs. 3 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 37 Abs. 4 | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 37 Abs. 5 | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 38 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 38a | 12.03.2020 | 01.01.2022 | eingefügt | RO/AGS 2021-157, 2021-158 |
+| Art. 39 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 39a | 12.03.2020 | 01.01.2020 | eingefügt | RO/AGS 2020-065, 2020-066 |
+| Art. 39a Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
+| Art. 40 Abs. 1 | 12.03.2020 | 01.01.2022 | geändert | RO/AGS 2021-157, 2021-158 |
 
-Element
-Erlass
-Art. 3a
-
-Änderung
-Erstfassung
-eingefügt
-
-16.06.2010
-
-01.01.2011
-
-Art. 25 Abs. 1, e)
-
-aufgehoben
-
-16.06.2010
-
-01.01.2011
-
-Art. 26 Abs. 1, c)
-
-aufgehoben
-
-16.06.2010
-
-01.01.2011
-
-Art. 26 Abs. 2
-
-aufgehoben
-
-16.06.2010
-
-01.01.2011
-
-Art. 28 Abs. 1
-
-geändert
-
-16.06.2010
-
-01.01.2011
-
-Art. 28 Abs. 2
-
-aufgehoben
-
-16.06.2010
-
-01.01.2011
-
-Art. 32 Abs. 3
-
-geändert
-
-16.06.2010
-
-01.01.2011
-
-Art. 32 Abs. 4
-
-geändert
-
-16.06.2010
-
-01.01.2011
-
-Art. 35 Abs. 2
-
-geändert
-
-12.05.2011
-
-01.01.2012
-
-Art. 4a
-
-eingefügt
-
-15.09.2011
-15.09.2011
-15.09.2011
-15.12.2016
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2018
-
-Art. 28 Abs. 3
-Art. 35 Abs. 1
-Art. 35 Abs. 2
-Art. 22 Abs. 4
-
-eingefügt
-geändert
-aufgehoben
-geändert
-
-12.03.2020
-
-01.01.2020
-
-Art. 39a
-
-eingefügt
-
-14
-
-Quelle Publikation
-RO/AGS 1992 f 7 | d 9
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 25/2011,
-45/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 1/2017,
-31/2017
-RO/AGS 2020-065,
-2020-066
-
-850.6
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 3a
-
-Beschluss
-31.01.1991
-13.11.1995
-
-Inkrafttreten
-01.03.1993
-01.05.1996
-
-Änderung
-Erstfassung
-eingefügt
-
-Art. 4a
-
-12.05.2011
-
-01.01.2012
-
-eingefügt
-
-Art. 22 Abs. 4
-
-15.12.2016
-
-01.01.2018
-
-geändert
-
-Art. 25 Abs. 1, e)
-
-16.06.2010
-
-01.01.2011
-
-aufgehoben
-
-Art. 26 Abs. 1, c)
-
-16.06.2010
-
-01.01.2011
-
-aufgehoben
-
-Art. 26 Abs. 2
-
-16.06.2010
-
-01.01.2011
-
-aufgehoben
-
-Art. 28 Abs. 1
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
-Art. 28 Abs. 2
-
-16.06.2010
-
-01.01.2011
-
-aufgehoben
-
-Art. 28 Abs. 3
-Art. 32 Abs. 3
-
-15.09.2011
-16.06.2010
-
-01.01.2012
-01.01.2011
-
-eingefügt
-geändert
-
-Art. 32 Abs. 4
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
-Art. 35 Abs. 1
-Art. 35 Abs. 2
-
-15.09.2011
-16.06.2010
-
-01.01.2012
-01.01.2011
-
-geändert
-geändert
-
-Art. 35 Abs. 2
-Art. 39a
-
-15.09.2011
-12.03.2020
-
-01.01.2012
-01.01.2020
-
-aufgehoben
-eingefügt
-
-Quelle Publikation
-RO/AGS 1992 f 7 | d 9
-RO/AGS 1996 f 54 | d
-55
-BO/Abl. 25/2011,
-45/2011
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011
-RO/AGS 2020-065,
-2020-066
-
-15
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Frau und Mann.
