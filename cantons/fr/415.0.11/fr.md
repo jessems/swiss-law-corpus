@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6845/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif au personnel enseignant de la Direction de l'instruction publ
 
 (RPEns)
 
-du 14.03.2016 (version entrée en vigueur le 01.08.2021)
+du 14.03.2016 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -139,12 +139,12 @@ Arrête:
 - a) un mois pour un engagement inférieur à quatre mois;
 - b) deux mois pour un engagement inférieur à six mois;
 - c) quatre mois pour un engagement inférieur à douze mois;
-- d) six mois pour un engagement d'un an;
-- e) un an pour un engagement de plus d'un an ou de durée indéterminée.
+- d) …
+- e) six mois pour un engagement d'un an ou plus ainsi que pour un engagement de durée indéterminée.
 
 <sup>2</sup> Durant la période probatoire, les rapports de service peuvent être résiliés librement de part et d'autre, par lettre recommandée.
 
-<sup>3</sup> Durant les trois premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin d'une semaine. Dès le quatrième mois, le délai de résiliation est d'un mois d'avance pour la fin d'un mois.
+<sup>3</sup> Durant les deux premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin d'une semaine. Dès le troisième mois, le délai de résiliation est d'un mois d'avance pour la fin d'un mois.
 
 <sup>4</sup> La Direction peut renoncer, dès l'engagement, à tout ou partie de la période probatoire, lorsque l'enseignant ou l'enseignante a déjà exercé antérieurement la fonction concernée. De même, la Direction peut imposer une période probatoire à l'enseignant ou à l'enseignante qui, en cours d'emploi, augmente son taux d'activité de manière significative.
 
@@ -502,6 +502,9 @@ Arrête:
 | 17.04.2018 | Art. 39 | abrogé | 01.05.2018 | 2018_023 |
 | 17.04.2018 | Art. 39a | introduit | 01.05.2018 | 2018_023 |
 | 26.05.2021 | Art. 3 al. 1, b) | modifié | 01.08.2021 | 2021_056 |
+| 30.11.2021 | Art. 14 al. 1, d) | abrogé | 01.01.2022 | 2021_158 |
+| 30.11.2021 | Art. 14 al. 1, e) | modifié | 01.01.2022 | 2021_158 |
+| 30.11.2021 | Art. 14 al. 3 | modifié | 01.01.2022 | 2021_158 |
 
 # Tableau des modifications – Par article
 
@@ -509,6 +512,9 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 14.03.2016 | 01.03.2016 | 2016_036 |
 | Art. 3 al. 1, b) | modifié | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 14 al. 1, d) | abrogé | 30.11.2021 | 01.01.2022 | 2021_158 |
+| Art. 14 al. 1, e) | modifié | 30.11.2021 | 01.01.2022 | 2021_158 |
+| Art. 14 al. 3 | modifié | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 37 | modifié | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 38 | modifié | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39 | abrogé | 17.04.2018 | 01.05.2018 | 2018_023 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6845/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sp
 
 (LPR)
 
-vom 14.03.2016 (Fassung in Kraft getreten am 01.08.2021)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -139,12 +139,12 @@ beschliesst:
 - a) einen Monat bei einer Anstellung von weniger als vier Monaten;
 - b) zwei Monate bei einer Anstellung von weniger als sechs Monaten;
 - c) vier Monate bei einer Anstellung von weniger als zwölf Monaten;
-- d) sechs Monate bei einer Anstellung von einem Jahr;
-- e) ein Jahr bei einer Anstellung von mehr als einem Jahr oder bei einer unbefristeten Anstellung.
+- d) …
+- e) sechs Monate bei einer Anstellung von einem Jahr oder mehr und bei unbefristeter Anstellung.
 
 <sup>2</sup> Während der Probezeit kann das Dienstverhältnis von beiden Seiten per Einschreiben frei aufgelöst werden.
 
-<sup>3</sup> Während der ersten drei Monate der Probezeit kann das Dienstverhältnis von beiden Seiten eine Woche im Voraus auf Ende Woche aufgelöst werden. Ab dem vierten Monat kann das Dienstverhältnis einen Monat im Voraus auf Ende Monat aufgelöst werden.
+<sup>3</sup> In den ersten zwei Monaten der Probezeit kann das Dienstverhältnis von beiden Seiten mit einer Kündigungsfrist von einer Woche auf das Ende einer Woche gekündigt werden. Ab dem dritten Monat kann das Dienstverhältnis einen Monat im Voraus auf Ende Monat aufgelöst werden.
 
 <sup>4</sup> Die Direktion kann bei der Anstellung oder während der Probezeit auf einen Teil oder die gesamte Probezeit verzichten, sofern die Person die betreffende Funktion bereits früher ausgeübt hat. Ebenso kann die Direktion einer Lehrperson eine Probezeit vorschreiben, wenn sich der Beschäftigungsgrad während der Anstellung wesentlich erhöht.
 
@@ -502,6 +502,9 @@ beschliesst:
 | 17.04.2018 | Art. 39 | aufgehoben | 01.05.2018 | 2018_023 |
 | 17.04.2018 | Art. 39a | eingefügt | 01.05.2018 | 2018_023 |
 | 26.05.2021 | Art. 3 Abs. 1, b) | geändert | 01.08.2021 | 2021_056 |
+| 30.11.2021 | Art. 14 Abs. 1, d) | aufgehoben | 01.01.2022 | 2021_158 |
+| 30.11.2021 | Art. 14 Abs. 1, e) | geändert | 01.01.2022 | 2021_158 |
+| 30.11.2021 | Art. 14 Abs. 3 | geändert | 01.01.2022 | 2021_158 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -509,6 +512,9 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.03.2016 | 01.03.2016 | 2016_036 |
 | Art. 3 Abs. 1, b) | geändert | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 14 Abs. 1, d) | aufgehoben | 30.11.2021 | 01.01.2022 | 2021_158 |
+| Art. 14 Abs. 1, e) | geändert | 30.11.2021 | 01.01.2022 | 2021_158 |
+| Art. 14 Abs. 3 | geändert | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 37 | geändert | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 38 | geändert | 17.04.2018 | 01.05.2018 | 2018_023 |
 | Art. 39 | aufgehoben | 17.04.2018 | 01.05.2018 | 2018_023 |
