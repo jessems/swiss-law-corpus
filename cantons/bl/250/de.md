@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/16639/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/252743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3844"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EG StPO)
-Vom 12. März 2009 (Stand 1. November 2019)
-Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
+Vom 12. März 2009 (Stand 1. Januar 2022)
+Der Landrat des Kantons Basel-Landschaft beschliesst:1)
 
 1 Allgemeine Bestimmungen
 § 1
@@ -185,7 +185,7 @@ Leitenden Staatsanwältinnen und Staatsanwälte und der weiteren ordentlichen
 Staatsanwältinnen und Staatsanwälte.
 3
 Der Regierungsrat stellt die weiteren Staatsanwältinnen und Staatsanwälte
-an. Er kann für die Dauer der Behandlung einzelner Fälle eine ausserordentli che Staatsanwältin oder einen ausserordentlichen Staatsanwalt anstellen.
+an. Er kann für die Dauer der Behandlung einzelner Fälle eine ausserordentliche Staatsanwältin oder einen ausserordentlichen Staatsanwalt anstellen.
 4
 Die Staatsanwaltschaft stellt die weiteren Mitarbeitenden der Staatsanwaltschaft an.
 § 11
@@ -211,14 +211,26 @@ Die Erste Staatsanwältin oder der Erste Staatsanwalt kann Untersuchungsbeauftra
 Dienstordnung
 1
 Der Regierungsrat erlässt die Dienstordnung der Staatsanwaltschaft.
-
+§ 13a * Datenschutzberatung
+1
+Die Staatsanwaltschaft bezeichnet eine Datenschutzberaterin oder einen Datenschutzberater.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0085
 
+250
+
 5
 
-250
+Sie oder er:
+a.
+berät und unterstützt bei der Bearbeitung von Personendaten,
+b.
+nimmt Datenschutz-Folgenabschätzungen vor (§ 11a Informations- und
+Datenschutzgesetz, IDG5)) und
+c.
+arbeitet mit der Aufsichtsstelle Datenschutz (§ 35 IDG) zusammen.
+2
 
 3 Gerichte in Strafsachen: sachliche Zuständigkeit
 § 14
@@ -234,7 +246,7 @@ eine Freiheitsstrafe bis zu 1 Jahr oder
 4.
 eine Busse bis zu CHF 1'000'000.– oder
 5. * eine Massnahme, ausgenommen solche nach den Art. 59 und 64
-des Schweizerischen Strafgesetzbuchs1) (Art. 19 StPO2)), oder
+des Schweizerischen Strafgesetzbuchs6) (Art. 19 StPO7)), oder
 6.
 den Widerruf einer früheren bedingten Strafe oder die Rückversetzung in den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der neuen Strafe insgesamt höchstens 18 Monate Freiheitsstrafe oder 540 Tagessätze Geldstrafe beträgt oder
 7.
@@ -247,7 +259,7 @@ die Dreierkammer des Strafgerichts Straftaten, für welche die Staatsanwaltschaf
 eine Busse von CHF 1'000'001.– bis 2'500'000.– oder
 3.
 eine Massnahme, ausgenommen eine Verwahrung nach Art. 64 des
-Schweizerischen Strafgesetzbuchs3), oder
+Schweizerischen Strafgesetzbuchs8), oder
 *
 4.
 den Widerruf einer früheren bedingten Strafe oder die Rückversetzung in den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der neuen Strafe insgesamt höchstens 7 Jahre und 6
@@ -255,6 +267,24 @@ Monate Freiheitsstrafe beträgt oder
 5.
 die Rückversetzung in den Vollzug einer Massnahme gemäss Ziff. 3
 hiervor beantragt.
+5)
+6)
+7)
+8)
+
+SGS 162
+SR 311.0
+SR 312.0
+SR 311.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0085
+
+6
+
+250
+
 c.
 die Fünferkammer des Strafgerichts alle übrigen Straftaten.
 2
@@ -263,24 +293,12 @@ einem ihm überwiesenen Fall davon aus, dass eine Strafe oder Massnahme
 ausgesprochen werden sollte, die über dem Antrag der Staatsanwaltschaft
 liegt und seine Zuständigkeit überschreitet, weist es den Fall an die Dreier- respektive an die Fünferkammer. Unterschreitet die Dreier- oder Fünferkammer
 seine Zuständigkeitslimiten, findet keine Überweisung an die Dreierkammer respektive das Präsidium statt.
-1) SR 311.0
-2) SR 312.0
-3) SR 311.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0085
-
-250
-
-6
 3
-
 Verbindungsstrafen und zusätzliche Übertretungsstrafen verändern die Zuständigkeiten nicht.
 4
 Das Zwangsmassnahmengericht nimmt folgende Aufgaben wahr: *
 a.
-Aufgaben gemäss Art. 18 StPO1);
+Aufgaben gemäss Art. 18 StPO9);
 b.
 weitere durch Gesetz übertragene Aufgaben.
 § 15
@@ -289,7 +307,7 @@ Berufungsgericht, Beschwerdeinstanz
 Als Berufungsgericht beurteilt:
 a.
 die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen sowie Verbrechen und Vergehen, für welche eine Massnahme nach
-den Art. 59–63 des Schweizerischen Strafgesetzbuchs (StGB) 2), eine
+den Art. 59–63 des Schweizerischen Strafgesetzbuchs (StGB)10), eine
 Freiheitsstrafe von bis zu 3 Jahren, eine Geldstrafe, gemeinnützige
 Arbeit, eine Busse oder, bei gleichzeitig zu widerrufenden bedingten
 Sanktionen, ein Freiheitsentzug bis zu 3 Jahren, eine Geldstrafe, gemeinnützige Arbeit oder eine Busse beantragt wird;
@@ -307,26 +325,24 @@ Straftaten des kantonalen Rechts
 Unter Vorbehalt des Gegenrechts wird Rechtshilfe auch für Straftaten des
 kantonalen Rechts geleistet.
 
-4.2 Internationale Rechtshilfe: Stellvertretende Strafvollstreckung
-§ 17
-Zuständigkeit
-1
-Die Zuständigkeit für die Vollstreckbarerklärung von ausländischen Strafentscheiden gemäss den Bestimmungen des Bundesgesetzes über internationale
-Rechtshilfe in Strafsachen (IRSG)3) bestimmt sich nach § 14.
-1) SR 312.0
-2) SR 311.0
-3) SR 351.1
+9) SR 312.0
+10) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0085
 
-7
-
 250
 
-2
+7
+4.2 Internationale Rechtshilfe: Stellvertretende Strafvollstreckung
 
+§ 17
+Zuständigkeit
+1
+Die Zuständigkeit für die Vollstreckbarerklärung von ausländischen Strafentscheiden gemäss den Bestimmungen des Bundesgesetzes über internationale
+Rechtshilfe in Strafsachen (IRSG)11) bestimmt sich nach § 14.
+2
 Betrifft der ausländische Strafentscheid ein Kind oder eine jugendliche Person, richtet sich die Zuständigkeit für die Vollstreckbarerklärung nach den Bestimmungen der Jugendstrafrechtspflege.
 § 18
 Verfahren
@@ -341,7 +357,7 @@ Für die sachliche Zuständigkeit gilt § 15.
 § 20
 Benutzung einer Anstalt durch das Ausland
 1
-Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton Basel-Landschaft geführten Anstalt durch das Ausland gemäss Art. 99 des Bundesgesetzes über internationale Rechtshilfe in Strafsachen (IRSG) 1) ist die Sicherheitsdirektion.
+Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton Basel-Landschaft geführten Anstalt durch das Ausland gemäss Art. 99 des Bundesgesetzes über internationale Rechtshilfe in Strafsachen (IRSG) 12) ist die Sicherheitsdirektion.
 
 5 Besondere Bestimmungen
 § 20a *
@@ -357,30 +373,29 @@ Zeugeneinvernahmen durch die Polizei Basel-Landschaft
 (Art. 142 Abs. 2 StPO)
 1
 Die Staatsanwaltschaft beauftragt im Einzelfall namentlich bezeichnete Angehörige der Polizei Basel-Landschaft mit der Durchführung von Zeugeneinvernahmen.
-§ 21
-
-Ausserprozessualer Schutz von Beweispersonen
-(Art. 156 StPO2))
-1
-Bis zum rechtskräftigen Abschluss des Verfahrens ist die Verfahrensleitung
-zuständig für anderweitige Schutzmassnahmen im Sinne von Art. 156 StPO3).
-1) SR 351.1
-2) SR 312.0
-3) SR 312.0
+11) SR 351.1
+12) SR 351.1
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0085
 
+8
+
 250
 
-8
-2
+§ 21
 
+Ausserprozessualer Schutz von Beweispersonen
+(Art. 156 StPO13))
+1
+Bis zum rechtskräftigen Abschluss des Verfahrens ist die Verfahrensleitung
+zuständig für anderweitige Schutzmassnahmen im Sinne von Art. 156 StPO14).
+2
 Die zu schützenden Personen können insbesondere mit einer Legende im
-Sinne von Art. 288 Abs. 1 StPO3) und den dafür notwendigen Urkunden ausgestattet werden.
+Sinne von Art. 288 Abs. 1 StPO15) und den dafür notwendigen Urkunden ausgestattet werden.
 § 22
-Belohnungen für die Mithilfe der Öffentlichkeit (Art. 211 StPO4))
+Belohnungen für die Mithilfe der Öffentlichkeit (Art. 211 StPO16))
 1
 Die Verfahrensleitung oder die Polizei können Belohnungen für die Mithilfe
 der Öffentlichkeit bei der Fahndung aussetzen.
@@ -394,47 +409,46 @@ c.
 bei Aussetzung durch ein Gericht vom Präsidium des Kantonsgerichts.
 § 22a *
 
-Vorgehen der Polizei Basel-Landschaft bei vorläufiger Festnahme (Art. 219 Abs. 5 StPO5))
+Vorgehen der Polizei Basel-Landschaft bei vorläufiger Festnahme (Art. 219 Abs. 5 StPO17))
 1
 Für die Anordnung einer länger als 3-stündigen Festhaltung aufgrund einer
 Übertretung ist jedes Kadermitglied der Polizei Basel-Landschaft zuständig.
 
 6 Vollzug von Untersuchungs- und Sicherheitshaft
 § 23
-Vollzug der Haft (Art. 235 Abs. 5 StPO6))
+Vollzug der Haft (Art. 235 Abs. 5 StPO18))
 1
 Untersuchungshaft wird in den kantonalen Gefängnissen vollzogen. Ausnahmsweise und für längstens 7 Tage können verhaftete Personen auf einem
 Polizeiposten untergebracht werden.
 2
 Wenn Gründe aus dem Strafverfahren (namentlich Kollusionsgefahr) oder
-dem Vollzug und der Betreuung (namentlich besondere Gefährlichkeit oder besondere Anforderungen an die Betreuung) dies erfordern, können sie in geeig neten Institutionen ausserhalb des Kantons platziert werden.
-3
+dem Vollzug und der Betreuung (namentlich besondere Gefährlichkeit oder besondere Anforderungen an die Betreuung) dies erfordern, können sie in geeigneten Institutionen ausserhalb des Kantons platziert werden.
+
+13) SR 312.0
+14) SR 312.0
+15) SR 312.0
+16) SR 312.0
+17) SR 312.0
+18) SR 312.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0085
+
+9
+
+250
+
 Auf Antrag der verhafteten Person und wenn nicht wichtige Gründe des Verfahrens entgegenstehen, kann die Verfahrensleitung verfügen, dass die Untersuchungs- und Sicherheitshaft in einer geeigneten Straf- oder Massnahmeanstalt vollzogen wird. Bei Verlegungen in Massnahmeanstalten holt die Staatsanwaltschaft vor ihrem Entscheid das Einverständnis des Präsidiums des in
 der Hauptsache zuständigen Gerichts ein.
 4
 Personen, die sich gemäss Absatz 1 in einer Straf- oder Massnahmeanstalt
 befinden, unterstehen weiterhin den Bestimmungen über die Untersuchungshaft und, soweit sich aus ihrer Stellung als Untersuchungsgefangene nichts
 anderes ergibt, auch dem jeweiligen Anstaltsreglement.
-3)
-4)
-5)
-6)
-
-SR 312.0
-SR 312.0
-SR 312.0
-SR 312.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0085
-
-250
-
-9
 5
-
 Der Regierungsrat erlässt Vorschriften über den Vollzug der Untersuchungsund Sicherheitshaft.
+3
+
 § 24
 Gefangenenbetreuung
 1
@@ -444,7 +458,7 @@ durch geeignete Personen oder Behörden. Diese können im Rahmen ihrer Tätigkei
 Die Verfahrensleitung kann Einschränkungen in der Betreuung anordnen,
 wenn durch den Verkehr verhafteter Personen mit betreuenden Personen Kollusions-, Fluchthilfe- oder Fortsetzungsgefahr droht.
 § 25
-Medizinische Versorgung (Art. 234 Abs. 2 StPO1))
+Medizinische Versorgung (Art. 234 Abs. 2 StPO19))
 1
 Die Sicherheitsdirektion sorgt für die medizinische Versorgung der verhafteten Personen.
 2
@@ -454,31 +468,16 @@ Kann die Hafterstehungsfähigkeit auch mit Massnahmen nach Abs. 1 und 2
 nicht gewährleistet werden, ordnet die Verfahrensleitung die Haftentlassung
 an.
 § 26
-Vorzeitiger Massnahmenvollzug (Art. 236 Abs. 3 StPO2))
+Vorzeitiger Massnahmenvollzug (Art. 236 Abs. 3 StPO20))
 1
-Der vorzeitige Massnahmenvollzug nach den Bestimmungen des Schweizerischen Strafgesetzbuchs3) sowie der Schweizerischen Strafprozessordnung 4)
+Der vorzeitige Massnahmenvollzug nach den Bestimmungen des Schweizerischen Strafgesetzbuchs21) sowie der Schweizerischen Strafprozessordnung22)
 erfolgt in Absprache mit der Vollzugsbehörde. Die Verfahrensleitung übermittelt
 ihr bei Bedarf die erforderlichen Akten.
 
-7 Strafanzeige, Meldung von Strafurteilen, Schutz von
-Berufsgeheimnissen
-§ 27
-Pflicht zur Anzeige (Art. 302 Abs. 2 StPO5))
-1
-Die Mitglieder, Mitarbeiterinnen und Mitarbeiter der kantonalen und kommunalen Behörden sind in ihrem Zuständigkeitsbereich verpflichtet, konkrete Anzeichen, die auf eine strafbare Handlung oder deren Täterschaft hindeuten, der
-Staatsanwaltschaft mitzuteilen. Erfolgt die Mitteilung an ein Polizeiorgan, leitet
-es diese unverzüglich an die Staatsanwaltschaft weiter.
-1)
-2)
-3)
-4)
-5)
-
-SR 312.0
-SR 312.0
-SR 311.0
-SR 312.0
-SR 312.0
+19) SR 312.0
+20) SR 312.0
+21) SR 311.0
+22) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -488,8 +487,15 @@ GS 37.0085
 
 250
 
+7 Strafanzeige, Meldung von Strafurteilen, Schutz von
+Berufsgeheimnissen
+§ 27
+Pflicht zur Anzeige (Art. 302 Abs. 2 StPO23))
+1
+Die Mitglieder, Mitarbeiterinnen und Mitarbeiter der kantonalen und kommunalen Behörden sind in ihrem Zuständigkeitsbereich verpflichtet, konkrete Anzeichen, die auf eine strafbare Handlung oder deren Täterschaft hindeuten, der
+Staatsanwaltschaft mitzuteilen. Erfolgt die Mitteilung an ein Polizeiorgan, leitet
+es diese unverzüglich an die Staatsanwaltschaft weiter.
 2
-
 Von der Anzeigepflicht sind ausgenommen:
 a.
 Personen,
@@ -497,11 +503,13 @@ denen
 ein
 Zeugnisverweigerungsrecht
 gemäss
-Art. 168, 169, 172 oder 173 StPO1) zusteht;
+Art. 168, 169, 172 oder 173 StPO24) zusteht;
 b.
 Personen, deren amtliche Tätigkeit ein besonderes Vertrauensverhältnis
 zu einer an der Straftat beteiligten oder von ihr betroffenen Person voraussetzt;
-c. * Inhaberinnen und Inhaber von Mandaten des Kindes- und Erwachsenenschutzes über die angeschuldigte Person, Mitglieder und Mitarbeitende der Behörden des Kindes- und Erwachsenenschutzes sowie
+*
+c.
+Inhaberinnen und Inhaber von Mandaten des Kindes- und Erwachsenenschutzes über die angeschuldigte Person, Mitglieder und Mitarbeitende der Behörden des Kindes- und Erwachsenenschutzes sowie
 Mitarbeitende der Berufsbeistandschaft;
 d.
 im Rahmen von Mandaten gemäss Buchstabe c beigezogene Hilfspersonen.
@@ -522,14 +530,9 @@ Wenn die Verwaltungsbehörde erklärt, sich am Verfahren beteiligen zu wollen, k
 Untersuchung Gelegenheit, sich zum Ergebnis zu äussern.
 4
 Im Anklage- und Gerichtsverfahren kommen der Verwaltungsbehörde dieselben Informationsrechte zu wie der Privatklägerschaft. Allfällige Mitwirkungsund Antragsrechte nimmt sie über die Staatsanwaltschaft wahr.
-§ 29
 
-Meldung von Strafverfahren und Strafurteilen an weitere Behörden (Art. 75 StPO2))
-1
-Die Strafbehörden informieren andere Behörden über hängige oder abgeschlossene Strafverfahren, soweit diese die Information zur Erfüllung einer gesetzlichen Aufgabe benötigen.
-
-1) SR 312.0
-2) SR 312.0
+23) SR 312.0
+24) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -539,14 +542,18 @@ GS 37.0085
 
 250
 
-2
+§ 29
 
+Meldung von Strafverfahren und Strafurteilen an weitere Behörden (Art. 75 StPO25))
+1
+Die Strafbehörden informieren andere Behörden über hängige oder abgeschlossene Strafverfahren, soweit diese die Information zur Erfüllung einer gesetzlichen Aufgabe benötigen.
+2
 Die verfahrenserledigende Strafbehörde stellt das Dispositiv des rechtskräftigen Urteils oder Entscheids der allfälligen Anstellungs-, Aufsichts- oder Bewilligungsbehörde zu, wenn:
 a.
 es zum Schutz von Personen, die in einem Erziehungs-, Betreuungsoder Arbeitsverhältnis zu der verurteilten Person stehen oder auf andere
 Weise von dieser abhängig sind, erforderlich ist und eine strafbare Handlung gegen die körperliche oder sexuelle Integrität vorliegt;
 b.
-die verurteilte Person eine Unterrichts-, Erziehungs- oder Betreuungstätigkeit gegenüber Minderjährigen ausübt und eine strafbare Handlung gemäss Art. 197 Ziff. 1 StGB1) oder im Bereich Kinderpornografie gemäss
+die verurteilte Person eine Unterrichts-, Erziehungs- oder Betreuungstätigkeit gegenüber Minderjährigen ausübt und eine strafbare Handlung gemäss Art. 197 Ziff. 1 StGB26) oder im Bereich Kinderpornografie gemäss
 Art. 197 Ziff. 3 und 3bis StGB verübt wurde, sofern ein schwerwiegender
 Fall vorliegt;
 c.
@@ -573,23 +580,21 @@ Meldung während des Strafverfahrens
 1
 Über ein hängiges Strafverfahren erfolgt eine Meldung gemäss § 29 Abs. 2–
 5, wenn dessen Voraussetzungen sinngemäss erfüllt sind und von einer unmittelbaren Gefährdung auszugehen ist.
-2
-Über ein hängiges Strafverfahren kann eine Meldung gemäss
-§ 29 Abs. 2 Bst. b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt
-sind und das Strafverfahren Delikte nach Art. 197 Ziff. 1 StGB2) oder Kinderpornografie gemäss Art. 197 Ziff. 3 und 3bis StGB3) zum Gegenstand hat.
-1) SR 311.0
-2) SR 311.0
-3) SR 311.0
+25) SR 312.0
+26) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0085
 
+12
+
 250
 
-12
+Über ein hängiges Strafverfahren kann eine Meldung gemäss
+§ 29 Abs. 2 Bst. b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt
+sind und das Strafverfahren Delikte nach Art. 197 Ziff. 1 StGB27) oder Kinderpornografie gemäss Art. 197 Ziff. 3 und 3bis StGB28) zum Gegenstand hat.
 3
-
 Die Staatsanwaltschaft reicht dem Präsidium des Strafgerichts einen Antrag
 samt den Akten und einer kurzen Begründung zur Genehmigung ein. Das Präsidium leitet der betroffenen Person den Antrag mit einer kurzen, nicht erstreckbaren Frist zur Stellungnahme weiter.
 4
@@ -603,6 +608,8 @@ Jedem Empfänger und jeder Empfängerin der Meldung ist es untersagt, diese
 Informationen an unberechtigte Dritte weiterzugeben.
 8
 Auf Ersuchen übermittelt das Gericht oder die Staatsanwaltschaft den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben.
+2
+
 § 31
 Aufführen der Meldungen
 1
@@ -618,29 +625,14 @@ im Einstellungsbeschluss;
 e.
 im Urteilsdispositiv.
 § 32
-Schutz von Berufsgeheimnissen (Art. 271 StPO1)) *
+Schutz von Berufsgeheimnissen (Art. 271 StPO29)) *
 1
-Bei einer Überwachung von Berufsgeheimnisträgerinnen oder Berufsgeheimnisträgern nach Art. 170–173 StPO2) leitet das Präsidium des Zwangsmassnahmengerichts die Triage. *
+Bei einer Überwachung von Berufsgeheimnisträgerinnen oder Berufsgeheimnisträgern nach Art. 170–173 StPO30) leitet das Präsidium des Zwangsmassnahmengerichts die Triage. *
 
-8 Änderung und Aufhebung bisherigen Rechts
-§ 33
-Änderung bisherigen Rechts
-1
-Es werden geändert:
-1.
-Haftungsgesetz: Das Gesetz vom 24. April 2008 3) über die Haftung des
-Kantons und der Gemeinden (Haftungsgesetz) wird wie folgt
-geändert: ...4)
-
-1)
-2)
-3)
-4)
-
-SR 312.0
-SR 312.0
-GS 36.732, SGS 105
-GS 37.94
+27) SR 311.0
+28) SR 311.0
+29) SR 312.0
+30) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -650,63 +642,58 @@ GS 37.0085
 
 250
 
+8 Änderung und Aufhebung bisherigen Rechts
+§ 33
+Änderung bisherigen Rechts
+1
+Es werden geändert:
+1.
+Haftungsgesetz: Das Gesetz vom 24. April 2008 31) über die Haftung des
+Kantons und der Gemeinden (Haftungsgesetz) wird wie folgt
+geändert: ...32)
 2.
-
 Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht:
-Das Kantonale Gesetz vom 20. Mai 19961) über die Zwangsmassnahmen
-im Ausländerrecht wird wie folgt geändert: ... 2)
-Gesetz über die politischen Rechte: Das Gesetz vom 7. September
-19813) über die politischen Rechte wird wie folgt geändert: ... 4)
-Landratsgesetz: Das Gesetz vom 21. November 1994 5) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie
-folgt geändert: ...6)
-Geschäftsordnung des Landrats: Das Dekret vom 21. November 1994 7)
-über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats) wird wie folgt geändert: ... 8)
-Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 9) über die
-Organisation des Regierungsrats und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 10)
-Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
-198311) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ... 12)
-Personalgesetz: Das Gesetz vom 25. September 1997 13) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...14)
-Dekret zum Personalgesetz (Personaldekret): Das Dekret vom 8. Juni
-200015) zum Personalgesetz (Personaldekret) wird wie folgt geändert: ... 16)
-Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 17) über den
-Ombudsman wird wie folgt geändert: ...18)
-Gerichtsorganisationsgesetz: Das Gesetz vom 22. Februar 2001 19) über
-die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsgesetz, GOG) wird wie folgt geändert: ... 20)
-
+Das Kantonale Gesetz vom 20. Mai 199633) über die Zwangsmassnahmen im Ausländerrecht wird wie folgt geändert: ...34)
 3.
+Gesetz über die politischen Rechte: Das Gesetz vom 7. September
+198135) über die politischen Rechte wird wie folgt geändert: ...36)
 4.
-
+Landratsgesetz: Das Gesetz vom 21. November 199437) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie
+folgt geändert: ...38)
 5.
-
+Geschäftsordnung des Landrats: Das Dekret vom 21. November 1994 39)
+über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats) wird wie folgt geändert: ...40)
 6.
-
+Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 198341) über
+die Organisation des Regierungsrats und der kantonalen Verwaltung
+(Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...42)
 7.
+Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni
+198343) zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ...44)
 8.
-
+Personalgesetz: Das Gesetz vom 25. September 1997 45) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...46)
 9.
-10.
-11.
+Dekret zum Personalgesetz (Personaldekret): Das Dekret vom 8. Juni
+200047) zum Personalgesetz (Personaldekret) wird wie folgt geändert: ...48)
 
-1) GS 32.581, SGS 112
-2) GS 37.94
-3) GS 27.820, SGS 120
-4) GS 37.95
-5) GS 32.58, SGS 131
-6) GS 37.95
-7) GS 32.77, SGS 131.1
-8) GS 37.95
-9) GS 28.436, SGS 140
-10) GS 37.96
-11) GS 28.448, SGS 140.1
-12) GS 37.96
-13) GS 32.1008, SGS 150
-14) GS 37.96
-15) GS 33.1248, SGS 150.1
-16) GS 37.97
-17) GS 29.704, SGS 160
-18) GS 37.96
-19) GS 34.161, SGS 170
-20) GS 37.98
+31) GS 36.732, SGS 105
+32) GS 37.94
+33) GS 32.581, SGS 112
+34) GS 37.94
+35) GS 27.820, SGS 120
+36) GS 37.95
+37) GS 32.58, SGS 131
+38) GS 37.95
+39) GS 32.77, SGS 131.1
+40) GS 37.95
+41) GS 28.436, SGS 140
+42) GS 37.96
+43) GS 28.448, SGS 140.1
+44) GS 37.96
+45) GS 32.1008, SGS 150
+46) GS 37.96
+47) GS 33.1248, SGS 150.1
+48) GS 37.97
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -716,69 +703,65 @@ GS 37.0085
 
 250
 
-12.
+10.
 
-Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 1) zum
-Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsdekret, GOD) wird wie folgt geändert: ... 2)
-Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz BaselLandschaft (VwVG BL) vom 13. Juni 19883) wird wie folgt geändert: ...4)
+Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988 49) über den
+Ombudsman wird wie folgt geändert: ...50)
+Gerichtsorganisationsgesetz: Das Gesetz vom 22. Februar 200151) über
+die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsgesetz, GOG) wird wie folgt geändert: ...52)
+Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 53) zum
+Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsdekret, GOD) wird wie folgt geändert: ... 54)
+Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz BaselLandschaft (VwVG BL) vom 13. Juni 198855) wird wie folgt geändert: ...56)
 Anwaltsgesetz: Das Anwaltsgesetz Basel-Landschaft vom 25. Oktober
-20015) wird wie folgt geändert: ...6)
-Gemeindegesetz: Das Gesetz vom 28. Mai 1970 7) über die Organisation
-und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...8)
+200157) wird wie folgt geändert: ...58)
+Gemeindegesetz: Das Gesetz vom 28. Mai 1970 59) über die Organisation
+und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...60)
 Gesetz über die Einführung des Obligationenrechts: Das Gesetz vom 17.
-Oktober 20029) über die Einführung des Obligationenrechts (EG OR) wird
-wie folgt geändert: ...10)
+Oktober 200261) über die Einführung des Obligationenrechts (EG OR) wird
+wie folgt geändert: ...62)
 Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
-und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 11)
+und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 63)
 über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
-Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 12)
+Pacht von unbeweglichen Sachen wird wie folgt geändert: ...64)
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs: Das Einführungsgesetz vom 19. September 1996 13) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
-geändert: ...14)
-Strafvollzugsgesetz: Das Gesetz vom 21. April 2005 15) über den Vollzug
+Konkurs: Das Einführungsgesetz vom 19. September 1996 65) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
+geändert: ...66)
+Strafvollzugsgesetz: Das Gesetz vom 21. April 2005 67) über den Vollzug
 von Strafen und Massnahmen (Strafvollzugsgesetz, StVG) wird wie folgt
-geändert: ...16)
-Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 17)
-über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 18)
-Steuergesetz: Das Gesetz vom 7. Februar 1974 19) über die Staats- und
-Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ... 20)
+geändert: ...68)
 
+11.
+12.
 13.
 14.
 15.
-
 16.
-
 17.
 
 18.
 
 19.
 
-20.
-
-21.
-
-1) GS 34.216, SGS 170.1
-2) GS 37.102
-3) GS 29.677, SGS 175
-4) GS 37.103
-5) GS 34.523, SGS 178
-6) GS 37.103
-7) GS 24.293, SGS 180
-8) GS 37.103
-9) GS 34.809, SGS 212
-10) GS 37.104
-11) GS 32.210, SGS 223
-12) GS 37.104
-13) GS 32.753, SGS 233
-14) GS 37.104
-15) GS 35.1092, SGS 261
-16) GS 37.105
-17) GS 31.847, SGS 271
-18) GS 37.106
-19) GS 25.427, SGS 331
-20) GS 37.106
+49) GS 29.704, SGS 160
+50) GS 37.96
+51) GS 34.161, SGS 170
+52) GS 37.98
+53) GS 34.216, SGS 170.1
+54) GS 37.102
+55) GS 29.677, SGS 175
+56) GS 37.103
+57) GS 34.523, SGS 178
+58) GS 37.103
+59) GS 24.293, SGS 180
+60) GS 37.103
+61) GS 34.809, SGS 212
+62) GS 37.104
+63) GS 32.210, SGS 223
+64) GS 37.104
+65) GS 32.753, SGS 233
+66) GS 37.104
+67) GS 35.1092, SGS 261
+68) GS 37.105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -788,66 +771,62 @@ GS 37.0085
 
 250
 
-22.
+20.
 
-Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 1) über die
-Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz) wird wie folgt geändert: ...2)
-Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 3) über die
-Enteignung wird wie folgt geändert: ... 4)
+Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 199369)
+über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...70)
+Steuergesetz: Das Gesetz vom 7. Februar 1974 71) über die Staats- und
+Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...72)
+Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981 73) über die
+Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz) wird wie folgt geändert: ...74)
+Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 75) über die
+Enteignung wird wie folgt geändert: ...76)
 Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg.
 Luftfahrtsgesetz: Die Verordnung (des Landrates) vom 17. November
-19525) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ...6)
-Gesetz über den Anbau und die Weitergabe von Hanf und Hanfprodukten: Das Gesetz vom 12. Mai 20057) über den Anbau und die Abgabe von
-Hanf und Hanfprodukten wird wie folgt geändert: ... 8)
-Gastgewerbegesetz: Das Gastgewerbegesetz vom 5. Juni 2003 9) wird wie
-folgt geändert: ...10)
+195277) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ...78)
+Gesetz über den Anbau und die Weitergabe von Hanf und Hanfprodukten: Das Gesetz vom 12. Mai 200579) über den Anbau und die Abgabe
+von Hanf und Hanfprodukten wird wie folgt geändert: ...80)
+Gastgewerbegesetz: Das Gastgewerbegesetz vom 5. Juni 2003 81) wird
+wie folgt geändert: ...82)
 Verordnung zum Bundesgesetz über das Messwesen: Die Verordnung
-(des Landrates) vom 21. März 1985 11) zum Bundesgesetz über das Messwesen wird wie folgt geändert: ...12)
-Polizeigesetz: Das Polizeigesetz vom 28. November 1996 (PolG) 13) wird
-wie folgt geändert: ...14)
+(des Landrates) vom 21. März 198583) zum Bundesgesetz über das Messwesen wird wie folgt geändert: ...84)
+Polizeigesetz: Das Polizeigesetz vom 28. November 1996 (PolG)85) wird
+wie folgt geändert: ...86)
 Gesetz über die Bekämpfung der Schwarzarbeit (GSA): Das Gesetz vom
-24. Januar 200815) über die Bekämpfung der Schwarzarbeit (GSA) wird
-wie folgt geändert: ...16)
-Verordnung zum Bundesgesetz über die Heimarbeit: Die Verordnung
-(des Landrates) vom 27. Oktober 1983 17) zum Bundesgesetz über die
-Heimarbeit wird wie folgt geändert: ...18)
-Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 19) wird wie folgt geändert: ...20)
+24. Januar 200887) über die Bekämpfung der Schwarzarbeit (GSA) wird
+wie folgt geändert: ...88)
 
+21.
+22.
 23.
 24.
 
 25.
-
 26.
 27.
-
 28.
 29.
 
-30.
-
-31.
-
-1) GS 27.690, SGS 350
-2) GS 37.107
-3) GS 20.169, SGS 410
-4) GS 37.107
-5) GS 20.520, SGS 486.1
-6) GS 37.107
-7) GS 35.681, SGS 517
-8) GS 37.107
-9) GS 34.1331, SGS 540
-10) GS 37.108
-11) GS 29.44, SGS 563.1
-12) GS 37.108
-13) GS 32.778, SGS 700
-14) GS 37.108
-15) GS 36.562, SGS 814
-16) GS 37.110
-17) GS 28.366, SGS 824.1
-18) GS 37.110
-19) GS 26.187, SGS 930
-20) GS 37.110
+69) GS 31.847, SGS 271
+70) GS 37.106
+71) GS 25.427, SGS 331
+72) GS 37.106
+73) GS 27.690, SGS 350
+74) GS 37.107
+75) GS 20.169, SGS 410
+76) GS 37.107
+77) GS 20.520, SGS 486.1
+78) GS 37.107
+79) GS 35.681, SGS 517
+80) GS 37.107
+81) GS 34.1331, SGS 540
+82) GS 37.108
+83) GS 29.44, SGS 563.1
+84) GS 37.108
+85) GS 32.778, SGS 700
+86) GS 37.108
+87) GS 36.562, SGS 814
+88) GS 37.110
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -857,38 +836,44 @@ GS 37.0085
 
 250
 
-32.
+30.
 
-Spitaldekret: Das Spitaldekret vom 22. November 2001 1) wird wie folgt geändert: ...2)
+Verordnung zum Bundesgesetz über die Heimarbeit: Die Verordnung
+(des Landrates) vom 27. Oktober 198389) zum Bundesgesetz über die
+Heimarbeit wird wie folgt geändert: ...90)
+Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976 91) wird wie folgt geändert: ...92)
+Spitaldekret: Das Spitaldekret vom 22. November 2001 93) wird wie folgt
+geändert: ...94)
+
+31.
+32.
 
 § 34
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-Das Gesetz vom 3. Juni 19993) betreffend die Strafprozessordnung
+Das Gesetz vom 3. Juni 199995) betreffend die Strafprozessordnung
 (StPO).
 b.
-Das Dekret vom 29. März 19824) über internationale Rechtshilfe in
+Das Dekret vom 29. März 198296) über internationale Rechtshilfe in
 Strafsachen.
 
 9 Schlussbestimmung
 § 35
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 5).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes97).
 
-1)
-2)
-3)
-4)
-5)
-
-GS 34.449, SGS 930.1
-GS 37.110
-GS 33.825, SGS 251
-GS 28.73, SGS 261.1
-Vom Regierungsrat am 18. Mai 2010 auf den 1. Januar 2011 in Kraft gesetzt.
+89) GS 28.366, SGS 824.1
+90) GS 37.110
+91) GS 26.187, SGS 930
+92) GS 37.110
+93) GS 34.449, SGS 930.1
+94) GS 37.110
+95) GS 33.825, SGS 251
+96) GS 28.73, SGS 261.1
+97) Vom Regierungsrat am 18. Mai 2010 auf den 1. Januar 2011 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -898,8 +883,8 @@ GS 37.0085
 
 17
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -933,7 +918,7 @@ GS 37.528
 
 01.01.2013
 
-§ 27 Abs. 2, lit. c.
+§ 27 Abs. 2, Bst. c.
 
 geändert
 
@@ -943,7 +928,7 @@ GS 37.912
 
 01.01.2013
 
-§ 14 Abs. 1, lit. b., 1.
+§ 14 Abs. 1, Bst. b., 1.
 
 geändert
 
@@ -953,7 +938,7 @@ GS 37.1007
 
 01.01.2013
 
-§ 14 Abs. 1, lit. b., 4.
+§ 14 Abs. 1, Bst. b., 4.
 
 geändert
 
@@ -1143,7 +1128,7 @@ GS 2018.006
 
 01.11.2019
 
-§ 14 Abs. 1, lit. a., 1.
+§ 14 Abs. 1, Bst. a., 1.
 
 geändert
 
@@ -1153,7 +1138,7 @@ GS 2019.055
 
 01.11.2019
 
-§ 14 Abs. 1, lit. a., 2.
+§ 14 Abs. 1, Bst. a., 2.
 
 aufgehoben
 
@@ -1163,7 +1148,7 @@ GS 2019.055
 
 01.11.2019
 
-§ 14 Abs. 1, lit. a., 5.
+§ 14 Abs. 1, Bst. a., 5.
 
 geändert
 
@@ -1178,6 +1163,26 @@ Anhang 1
 Inhalt geändert
 
 GS 2019.055
+
+14.01.2021
+
+01.01.2022
+
+§ 13a
+
+eingefügt
+
+GS 2021.106
+
+14.01.2021
+
+01.01.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.106
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1187,10 +1192,10 @@ GS 37.0085
 
 18
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1298,7 +1303,17 @@ eingefügt
 
 GS 2018.006
 
-§ 14 Abs. 1, lit. a., 1.
+§ 13a
+
+14.01.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.106
+
+§ 14 Abs. 1, Bst. a., 1.
 
 06.06.2019
 
@@ -1308,7 +1323,7 @@ geändert
 
 GS 2019.055
 
-§ 14 Abs. 1, lit. a., 2.
+§ 14 Abs. 1, Bst. a., 2.
 
 06.06.2019
 
@@ -1318,7 +1333,7 @@ aufgehoben
 
 GS 2019.055
 
-§ 14 Abs. 1, lit. a., 5.
+§ 14 Abs. 1, Bst. a., 5.
 
 06.06.2019
 
@@ -1328,7 +1343,7 @@ geändert
 
 GS 2019.055
 
-§ 14 Abs. 1, lit. b., 1.
+§ 14 Abs. 1, Bst. b., 1.
 
 22.03.2012
 
@@ -1338,7 +1353,7 @@ geändert
 
 GS 37.1007
 
-§ 14 Abs. 1, lit. b., 4.
+§ 14 Abs. 1, Bst. b., 4.
 
 22.03.2012
 
@@ -1388,7 +1403,7 @@ eingefügt
 
 GS 2014.045
 
-§ 27 Abs. 2, lit. c.
+§ 27 Abs. 2, Bst. c.
 
 08.03.2012
 
@@ -1468,14 +1483,26 @@ Inhalt geändert
 
 GS 2019.055
 
+Anhang 1
+
+14.01.2021
+
+01.01.2022
+
+Inhalt geändert
+
+GS 2021.106
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0085
 
+Vademecum SGS 250
+
 Erlasstitel:
 
-Einführungsgesetz
-zur Schweizerischen Strafprozessordnung (EG StPO)
+Einführungsgesetz zur Schweizerischen Strafprozessordnung
+(EG StPO)
 
 SGS-Nr.
 
@@ -1483,83 +1510,65 @@ SGS-Nr.
 
 GS-Nr.
 
-37.85
+37.0085
 
-Erlassdatum 12. März 2009 (LRV 2008-148)
+Erlassdatum
+
+12.03.2009 (2008/148, Erlass EG StPO)
+
 In Kraft seit
 
-1. Januar 2011
+01.01.2011
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
-Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung
-zu finden sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+14.01.2020 2021.106
 
-06.06.2019
+01.01.2022 2020/477, Anpassung an europ. Datenschutzrecht
 
-2019.055
+06.06.2019 2019.055
 
-01.11.2019
+01.11.2019 2019/89, Motion 2017/059, stationäre Massnahmen vor 3er-Kammer Strafgericht
 
-LRV 2019/89, Motion 2017-059
+02.11.2017 2018.006
 
-02.11.2017
+01.03.2018 2016/121, Organisation Aufsicht, Strafbefehlskompetenz
 
-2018.006
+28.09.2017 2017.072
 
-01.03.2018
+01.01.2018 2016/324, Bedrohungsmanagement, Entbindung Schweigepflicht
 
-LRV 2016-121
+16.01.2014 2014.045
 
-28.09.2017
-
-2017.072
-
-01.01.2018
-
-LRV 2016-324
-
-16.01.2014
-
-2014.045
-
-01.01.2015
-
-LRV 2012-227
+01.01.2015 2012/227, Revision Polizeigesetz
 
 22.03.2012
 
 37.1007
 
-01.01.2013
-
-wg. Entlastungspaket
+01.01.2013 2011/296, Entlastungspaket 12/15
 
 08.03.2012
 
-37.893
+37.912
 
-01.01.2013
-
-wg. Kindesschutzrecht (EG ZGB)
+01.01.2013 2011/295, Rev. EG ZGB betr. Kindes-/Erwachsenenschutzrecht
 
 03.03.2011
 
 37.528
 
-01.07.2011
-
-wg. VICLAS-Konkordat
+01.07.2011 2010/224, Beitritt VICLAS-Konkordat
 
 Mit diesem Gesetz aufgehoben wurde:
 Erlass
@@ -1574,83 +1583,64 @@ SGS-Nr.
 GS-Nr.
 
 33.825
+1/2
 
-Erlassdatum 3. Juni 1999 (LRV 1998-143)
+Vademecum SGS 250
+
+Erlassdatum
+
+03.06.1999 (1998/143, Revision StPO)
+
 Dauer
 
-In Kraft ab 1. Januar 2000
-aufgehoben mit Wirkung ab 1. Januar 2011
+01.01.2000–31.12.2010
 
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
-
-Bemerkungen
+In Kraft seit Bemerkungen
 
 12.03.2009
 
 37.85
 
-01.01.2011
-
-mit EG StPO; Erlass aufgehoben
+01.01.2011 2008/148, Erlass EG StPO; Erlass aufgehoben
 
 18.10.2007
 
 36.516
 
-01.02.2008
+01.02.2008 2006/242, Meldewesen der Strafverfolgungsbehörden und Gerichte
 
 16.11.2006
 
 36.213
 
-01.08.2007
-
-LRV 2005-052
+01.08.2007 2005/052, Totalrevision EG ZGB
 
 02.11.2006
 
 36.7
 
-01.01.2007
-
-LRV 2006-163
+01.01.2007 2006/163, Anpassung Bund eingetragene Partnerschaft
 
 23.06.2005
 
 35.657
 
-01.01.2006
+01.01.2006 2005/076, Entlastungspaket GAP
 
-LRV 2005-076
-
-21.04.2005
-
-35.1099
-
-01.01.2007
-
-LRV 2004-235
-
-22.05.2003
-
-34.1272
-
-01.01.2004
-
-LRV 2002-294
-
+21.04.2005 35.1099 01.01.2007 2004/235, Rev. EG StGB / Erlass StVG
+22.05.2003 34.1272 01.01.2004 2002/294, Teilrev. div. Punkte
 22.02.2001
 
 34.197
 
-01.04.2002
+01.04.2002 2000/090, Weiterführung Gerichtsreform
 
-LRV 2000-090
+2/2
 
 1
 
