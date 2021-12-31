@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/6448/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la législation fédérale sur la circulation routière
 
 (LALCR)
 
-du 12.11.1981 (version entrée en vigueur le 01.07.2020)
+du 12.11.1981 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -33,7 +33,7 @@ Décrète:
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> La présente loi régit l'application de la loi fédérale du 19 décembre 1958 sur la circulation (LCR) et de la loi fédérale du 24 juin 1970 sur les amendes d'ordre (LAO) ainsi que de leurs dispositions d'exécution.
+<sup>1</sup> La présente loi régit l'application de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) ainsi que de ses dispositions d'exécution.
 
 <sup>2</sup> La loi sur les réclames, la loi sur l'imposition des véhicules automobiles et des remorques ainsi que la loi sur les routes sont réservées.
 
@@ -153,7 +153,7 @@ Décrète:
 
 ###### Art. 17 Compétence en général
 
-<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice, sous réserve des dispositions qui suivent.
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice, sous réserve des dispositions qui suivent. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 
 ###### Art. 18 Compétence du préfet
 
@@ -179,33 +179,15 @@ Décrète:
 
 <sup>2</sup> L'amende est prononcée par le préfet conformément à la loi sur la justice.
 
-# 6 Amendes d'ordre
+# 6 …
 
-###### Art. 23 Gendarmerie
+###### Art. 23 …
 
-<sup>1</sup> La compétence de percevoir les amendes d'ordre auprès des usagers de la route conformément à la LAO et l'OAO est attribuée à la gendarmerie.
+###### Art. 24 …
 
-<sup>2</sup> A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au préfet, qui statue conformément à la loi sur la justice.
+###### Art. 25 …
 
-###### Art. 24 Communes – Délégation de compétence
-
-<sup>1</sup> La compétence d'infliger les amendes d'ordre aux usagers de la route pour les infractions aux dispositions régissant le stationnement à durée limitée (zones bleues et parcomètres) est déléguée par le Conseil d'Etat aux communes qui en font la demande et qui aménagent et entretiennent ces zones de parcage à leurs frais.
-
-<sup>2</sup> Le Conseil d'Etat peut déléguer, à titre temporaire et à certaines conditions, la compétence d'infliger d'autres amendes d'ordre, aux communes qui en font la demande. Il arrête, dans chaque cas, la liste des amendes qui peuvent être infligées.
-
-###### Art. 25 Communes – Procédure
-
-<sup>1</sup> L'amende d'ordre est perçue par l'agent communal préposé à cette tâche par la commune.
-
-<sup>2</sup> A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au conseil communal.
-
-<sup>3</sup> …
-
-<sup>4</sup> Pour le surplus, l'article 86 de la loi du 25 septembre 1980 sur les communes est applicable.
-
-###### Art. 26 Communes – Produit de l'amende
-
-<sup>1</sup> Le produit des amendes d'ordre que les communes encaissent leur est acquis.
+###### Art. 26 …
 
 # 7 Dispositions finales et transitoires
 
@@ -281,6 +263,13 @@ BL/AGS 1981 f 279 / d 279
 | 31.05.2010 | Art. 23 | modifié | 01.01.2011 | 2010_066 |
 | 11.09.2013 | Art. 18 | modifié | 01.01.2014 | 2013_070 |
 | 16.10.2019 | Art. 18 al. 1 | modifié | 01.07.2020 | 2019_082 |
+| 06.10.2021 | Art. 1 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 17 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Section 6 | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 23 | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 24 | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 25 | abrogé | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 26 | abrogé | 01.01.2022 | 2021_120 |
 
 # Tableau des modifications – Par article
 
@@ -291,6 +280,7 @@ BL/AGS 1981 f 279 / d 279
 | Préambule | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 1 | modifié | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 1 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 1 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 2 | modifié | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 2 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 2 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
@@ -324,6 +314,7 @@ BL/AGS 1981 f 279 / d 279
 | Art. 16 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 17 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 17 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 17 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 18 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 18 | modifié | 14.11.2002 | 01.01.2005 | 2002_120 |
 | Art. 18 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
@@ -338,11 +329,16 @@ BL/AGS 1981 f 279 / d 279
 | Art. 22 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 22 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 22 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Section 6 | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 23 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 23 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 23 | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 24 | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 25 | modifié | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
+| Art. 25 | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 26 | modifié | 07.02.1996 | 01.01.1997 | BL/AGS 1996 f 65 / d 66 |
+| Art. 26 | abrogé | 06.10.2021 | 01.01.2022 | 2021_120 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
-[^2]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
+[^2]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> septembre 1982 (ACE 16.03.1982).
