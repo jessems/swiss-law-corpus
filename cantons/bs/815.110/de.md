@@ -1,905 +1,562 @@
 ---
 jurisdiction: "BS"
 number: "815.110"
-title: "Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern"
+title: "Verordnung über die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien"
 lang: "de"
-version: "2016-07-10"
-source: "https://www.lexfind.ch/tolv/186344/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/232993/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3254"
 format: "pdf"
 ---
 
-Tagesbetreuungsverordnung
-
 815.110
 
-Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern
-(Tagesbetreuungsverordnung, TBV)
-Vom 25. November 2008 (Stand 10. Juli 2016)
+Kinderbetreuung
+
+Verordnung über die Betreuung von Kindern in Kindertagesstätten und
+Tagesfamilien
+(Kindertagesstätten- und Tagesfamilienverordnung, KTV)
+Vom 24. August 2021 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom
-17. September 2003 1), das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen
-Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 2) sowie auf §
-54 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April
-1911 3), in Ausführung der Bundesverordnung über die Aufnahme von Pflegekindern (PAVO) vom 19.
-Oktober 1977 4), 5)
+gestützt auf die Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung,
+PAVO) vom 19. Oktober 1977 1), das Gesetz betreffend Tagesbetreuung von Kindern (Tagesbetreuungsgesetz, TBG) vom 8. Mai 2019 2) sowie auf das Gesetz betreffend Förder- und Hilfeleistungen für
+Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014 3), unter Verweis
+auf seine Erläuterungen Nr. P211103,
 beschliesst:
 
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 § 1
 
-Grundsatz
+Gegenstand
 
-Diese Verordnung regelt die Ausgestaltung der familienergänzenden Tagesbetreuung von Kindern.
-Die familienergänzende Tagesbetreuung von Kindern orientiert sich am Wohl und den Bedürfnissen
-der Kinder, der Eltern bzw. Erziehungsberechtigten sowie den Bedürfnissen der Arbeitgeberinnen und
-Arbeitgeber.
+Für die Betreuung von Kindern in Kindertagesstätten und Tagesfamilien regelt diese Verordnung die
+Bewilligungspflicht, die Aufsicht, die Anforderungen für Plätze mit Betreuungsbeiträgen sowie die
+Förderung von Angebot und Qualität.
 1
-2
 
 § 2
 
-Zuständiges Departement
+Zuständigkeiten
 
-Das zuständige Departement gemäss Tagesbetreuungsgesetz und gemäss Art. 2 Abs. 1 lit. a PAVO
-ist für den ganzen Kanton Basel-Stadt das Erziehungsdepartement.
+Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden sind für den Vollzug der
+Aufgaben dieser Verordnung zuständig.
 2
-… 6)
+Die Fachstelle Tagesbetreuung ist die zuständige kantonale Bewilligungs- und Aufsichtsbehörde.
+3
+Das Erziehungsdepartement kann die Erfüllung einzelner Aufgaben nach dieser Verordnung durch
+Vertrag Dritten übertragen.
+4
+Es kann Aufgaben der Aufsicht über Tagesfamilien, insbesondere die Abklärung von Tagesfamilien
+und die jährlichen Aufsichtsbesuche, mittels Leistungsvereinbarung an geeignete Tagesfamilienorganisationen übertragen.
 1
 
 § 3
+
+Begriffe
+
+Die folgenden Begriffe werden im Rahmen dieser Verordnung gemäss den nachstehenden Definitionen verwendet:
+a)
+«Leitungsperson» ist die verantwortliche Leiterin oder der verantwortliche Leiter einer
+Kindertagesstätte;
+b)
+«Tagesmutter» oder «Tagesvater» ist die verantwortliche Betreuungsperson einer Tagesfamilie.
 1
 
-Angebot
+§ 4
 
-Zum Angebot der familienergänzenden Tagesbetreuung gehöreninsbesondere:
-a)
-durch pädagogische Fachpersonen geführte Tagesheime;
-b) in einer Trägerschaft organisierte Tagesfamilien, die Kinder aus anderen Familien tagsüber,
-ganztags oder teilzeitlich, teilweise gemeinsam mit eigenen Kindern, im familiären Rahmen
-betreuen;
-7)
-c)
-…
-d) 8) …
-e) 9) …
-f) 10) …
+Pflicht zur Zusammenarbeit
 
-Schulen, Kindergärten, Lehr- und Betreuungspersonen des Angebotes der familienergänzenden Tagesbetreuung arbeiten zusammen und informieren sich gegenseitig.
-2
+Behörden und Private, die Aufgaben im Bereich der Tagesbetreuung von Kindern wahrnehmen,
+arbeiten im Interesse des Kindeswohls zusammen. Vorbehalten bleiben die Bestimmungen über die
+Schweigepflichten und den Datenschutz.
+1
 
 1)
 2)
 3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
 
-SG 815.100.
-SG 890.700.
-SG 211.100.
-SR 211.222.338.
-Ingress geändert durch RRB vom 2. 7. 2013 (wirksam seit 7. 7. 2013).
-§ 2 Abs. 2 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 3 Abs. 1 lit. c aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 3 Abs. 1 lit. d aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 3 Abs. 1 lit. e aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 3 Abs. 1 lit. f aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
+SR 211.222.338
+SG 815.100
+SG 415.100
 
 1
-
-Tagesbetreuungsverordnung
 
 815.110
 
-Die Gemeinden Bettingen und Riehen können weitere Betreuungsangebote und Betreuungsverhältnisse unterstützen und für diese Betreuungsangebote und Betreuungsverhältnisse eigene Regelungen
-für den Beitrag der Eltern bzw. Erziehungsberechtigten, für die Mindestbelegung, den Mindestbeitrag
-sowie die Reduktion der Beiträge für die Betreuung von zwei oder mehr Kindern erlassen.
-3
+Kinderbetreuung
 
-§ 4
-
-Qualität
-
-Das zuständige Departement erlässt Richtlinien mit Mindeststandards. Die Richtlinien regeln insbesondere die Anforderungen an die Strukturqualität, den Betreuungsschlüssel sowie die notwendige
-Ausbildung für die Leitung und das Betreuungspersonal. 11)
-2
-Die verschiedenen Trägerschaften überprüfen laufend die Qualität ihrer Arbeit.
-1
-
-II. Bewilligung und Aufsicht
 § 5
 
-Bewilligungspflicht
+Pflicht zur Meldung von Kindeswohlgefährdungen
 
-Wer regelmässig während mehr als 16 Stunden pro Woche ein Kind oder mehrere Kinder unter 14
-Jahren familienergänzend in Tagesbetreuung aufnimmt, braucht eine Bewilligung der zuständigen
-Stelle des zuständigen Departements, auch wenn es sich um ein verwandtes Kind handelt und/oder die
-Betreuung unentgeltlich erfolgt.
+Mitarbeitende in Kindertagesstätten sowie die Tagesmutter und der Tagesvater sind verpflichtet, der
+Kindes- und Erwachsenenschutzbehörde (KESB) Meldung zu erstatten, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet ist, und
+sie der Gefährdung nicht im Rahmen ihrer Tätigkeit Abhilfe schaffen können.
 2
-Wer ein Kind betreut, für dessen Betreuung Kantonsbeiträge ausgerichtet werden, braucht in jedem
-Fall eine Bewilligung.
-3
-Das zuständige Departement ist auch Aufsichtsbehörde im Sinne von Art. 19 PAVO für den ganzen
-Kanton Basel-Stadt.
+Die Meldepflicht erfüllt auch, wer die Meldung an die vorgesetzte Person richtet.
 1
 
 § 6
 
-Ausnahmen von der Bewilligungspflicht
+Pflicht zur Mitwirkung bei der Datenerhebung
 
-Von der Bewilligungspflicht ausgenommen sind im gleichen Haushalt lebende oder im Haushalt der
-Eltern bzw. der Erziehungsberechtigten angestellte Personen, die Grosseltern der Kinder, die Geschwister, die Geschwister der Eltern und deren im gleichen Haushalt lebende Lebenspartnerinnen und
--partner.
-2
-Von der Bewilligungspflicht weiter ausgenommen sind die in Art. 13 Abs. 2 PAVO erwähnten Einrichtungen einschliesslich Ferienkolonien und Ferienangebote.
+Kindertagesstätten und Tagesfamilienorganisationen melden der Fachstelle Tagesbetreuung auf Aufforderung die für die Planung und Berichterstattung notwendigen Daten, einschliesslich Personendaten
+zu den betreuten Kindern und zum Personal.
 1
 
 § 7
-1
 
-Inhalt der Bewilligung
+Amtshilfe und Einholung von Auskünften
 
-Die Bewilligung hält fest:
+Die Fachstelle Tagesbetreuung ist berechtigt, bei kantonalen Behörden, Ämtern und Diensten sowie
+öffentlichen Spitälern die für die Bewilligung und Aufsicht erforderlichen Auskünfte einzuholen über:
 a)
-die maximale Anzahl der Kinder in familienergänzender Tagesbetreuung,
-b) die Räumlichkeiten, in denen die Betreuung geleistet wird,
-c)
-die verantwortliche Betreuungsperson,
-d) allfällige Bedingungen oder Auflagen,
-e)
-die Geltungsdauer der Bewilligung.
-
-Änderungen des in der Bewilligung aufgeführten Inhaltes sind von der bewilligungsinhabenden Person oder Institutionen innert Monatsfrist derjenigen Stelle zu melden, welche die Bewilligung ausgestellt hat.
-2
-
-11)
-
-§ 4 Abs. 1: Die Richtlinien können bei der Abteilung Tagesbetreuung im Erziehungsdepartement bestellt oder im Internet unter
-http://www.tagesbetreuung.bs.ch in der Rubrik «Grundlagen» eingesehen werden.
-
-2
-
-Tagesbetreuungsverordnung
-
-§ 8 12)
-
-815.110
-
-Amts- und Rechtshilfe
-
-Kantonale Behörden und Amtsstellen leisten der Bewilligungsbehörde Amts- und Rechtshilfe. Die
-für Bewilligung und Aufsicht verantwortlichen Behörden sind berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten 13), der Abteilung Sucht, bei der Psychiatrischen Universitätspoliklinik, bei den Universitären Psychiatrischen Kliniken, beim Universitäts-Kinderspital beider Basel,
-bei der Kindes- und Erwachsenenschutzbehörde (KESB), beim Kinder- und Jugenddienst sowie beim
-Sozialdienst der Polizei Auskünfte über gesuchstellende Personen bzw. über Tageseltern und Betreuungspersonen in Einrichtungen einzuholen.
+Leitungspersonen und Mitarbeitende von Kindertagesstätten;
+b)
+Tagesmütter und Tagesväter sowie über weitere im gleichen Haushalt lebende Personen.
 1
+
+2. Bewilligung von Kindertagesstätten und Tagesfamilien
+§ 8
+1
+
+Bewilligungspflicht und Bewilligungsinhaberin oder -inhaber
+
+Eine Bewilligung benötigt, wer ein Kind oder mehrere Kinder unter zwölf Jahren:
+a)
+während mehr als 16 Stunden pro Woche in einer Kindertagesstätte oder einer Tagesfamilie betreut;
+b)
+unabhängig von der Dauer der Betreuung, wenn hierfür Betreuungsbeiträge ausgerichtet
+werden.
+
+Die Bewilligung wird der Leitungsperson der Einrichtung und bei Tagesfamilien der Tagesmutter
+oder dem Tagesvater erteilt.
+2
 
 § 9
-
-Auskunfts- und Meldepflicht
-
-Eltern bzw. Erziehungsberechtigte, Pflegeeltern, Tageseltern und Mitarbeitende in den Einrichtungen
-der familienergänzenden Tagesbetreuung sind verpflichtet, dem für die Aufsicht zuständigen Departement die erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen zur Verfügung zu
-stellen.
-2
-Mitarbeitenden des zuständigen Departements ist auf Verlangen Zutritt zu den Räumlichkeiten zu
-gewähren.
-3
-Gefährdungen von Kindern sind der KESB oder gestützt auf § 8 Abs. 2 der Verordnung zum Kindesund Erwachsenenschutzgesetz dem Kinder- und Jugenddienst, wenn eine Hilfestellung auf freiwilliger
-Basis erbracht werden kann, zu melden. 14)
 1
 
-III. Planung und Datenbearbeitung
+Nicht bewilligungspflichtig sind:
+a)
+die Grosseltern und die Geschwister der Kinder;
+b)
+die Geschwister der Eltern;
+c)
+im gleichen Haushalt lebende Lebenspartnerinnen oder Lebenspartner;
+d)
+im gleichen Haushalt lebende oder im Haushalt der Eltern angestellte Personen.
+
 § 10
-Alle Personen und Einrichtungen, die über eine Bewilligung zur familienergänzenden Tagesbetreuung verfügen, stellen auf Anfrage die für die Planung notwendigen Daten zur Verfügung.
-2
-Diese Informationen unterliegen dem Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz) vom 9. Juni 2010. 15)
 1
 
-§ 11
-Die Personen und Einrichtungen, die über eine Bewilligung verfügen, führen das gemäss Art. 17
-PAVO verlangte Verzeichnis der Minderjährigen. 16)
+Ausnahmen von der Bewilligungspflicht
+
+Bewilligungsvoraussetzungen für Kindertagesstätten
+
+Die Bewilligung wird erteilt, wenn ergänzend zu den Voraussetzungen von Art. 15 PAVO:
+a)
+die Kindertagesstätte über ein pädagogisches Konzept und ein Betriebskonzept verfügt;
+b)
+die Leitungsperson und das pädagogische Personal ausreichend qualifiziert sind;
+c)
+die Mitarbeitenden für ihre Aufgabe geeignet sind;
+d)
+der Betreuungsschlüssel eingehalten wird;
+e)
+die Kindertagesstätte über eine Finanzplanung und falls erforderlich einen Finanzierungsnachweis sowie über die notwendigen Registereinträge und Versicherungen für Personal
+und Betrieb verfügt und
+f)
+die Räumlichkeiten den Anforderungen entsprechen und zur Betreuung von Kindern geeignet sind sowie die Bewilligung der zuständigen Behörden für die Nutzung der Räumlichkeiten als Kindertagesstätte vorliegt.
 2
-Dem zuständigen Departement ist auf Verlangen unverzüglich eine kostenlose Kopie des Verzeich nisses der Minderjährigen zuzustellen oder auszuhändigen. 17)
-1
-
-IV. Vermittlung
-§ 12
-
-Vermittlungsstellen
-
-Das zuständige Departement führt eine Vermittlungsstelle für Angebote der familienergänzenden Tagesbetreuung im Kanton Basel-Stadt.
-2
-Die Gemeinde Riehen führt für die Angebote der familienergänzenden Tagesbetreuung eine eigene
-Vermittlungsstelle, welche eng mit der Vermittlungsstelle des zuständigen Departements zusammenarbeitet.
-3
-Die Vermittlungsstellen beraten insbesondere Eltern bzw. Erziehungsberechtigte und vermitteln Plätze in subventionierten bzw. mitfinanzierten Tagesheimen und Tagesfamilien. Sie informieren über
-weitere Angebote.
-1
-
-12)
-13)
-14)
-15)
-16)
-17)
-
-§ 8 in der Fassung von § 40 Abs. 2 lit. q der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013
-(wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 8: Umbenennung «Gesundheitsdiente» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
-§ 9 Abs. 3 in der Fassung von § 40 Abs. 2 lit. q der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4.
-2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 10 Abs. 2 in der Fassung von § 33 Ziff. 7 der Informations- und Datenschutzverordnung (IDV) vom 9. 8. 2011 (wirksam seit 1. 1. 2012).
-§ 11 Abs. 1 geändert durch RRB vom 2. 7. 2013 (wirksam seit 7. 7. 2013).
-§ 11 Abs. 2 geändert durch RRB vom 2. 7. 2013 (wirksam seit 7. 7. 2013).
-
-3
-
-Tagesbetreuungsverordnung
 
 815.110
 
-Die Vermittlungsstellen führen eine aktuelle Liste mit Eltern bzw. Erziehungsberechtigten, die einen
-Platz suchen («Warteliste»).
-5
-Die Vermittlung geeigneter Angebote durch die Vermittlungsstelle ist kostenlos.
-4
+Kinderbetreuung
+
+§ 11
+1
+
+Bewilligungsvoraussetzungen für Tagesfamilien
+
+Die Bewilligung wird erteilt, wenn ergänzend zu den Voraussetzungen von Art. 5 PAVO:
+a)
+die Tagesmutter oder der Tagesvater sowie die weiteren im Haushalt der Tagesfamilie
+lebenden Personen für ihre Aufgabe geeignet sind und
+b)
+die Räumlichkeiten zur Betreuung von Kindern geeignet sind.
+
+§ 12
+
+Bewilligungsgesuch
+
+Das Bewilligungsgesuch für Kindertagesstätten und Tagesfamilien hat alle Angaben, die zur Prüfung
+der Bewilligungsvoraussetzungen notwendig sind, zu enthalten. Die Fachstelle Tagesbetreuung stellt
+entsprechende Formulare zur Verfügung.
+2
+Das Bewilligungsgesuch ist mindestens drei Monate vor der geplanten Eröffnung der Kindertagesstätte bzw. der Aufnahme eines Kindes in einer Tagesfamilie einzureichen.
+1
 
 § 13
 
-Wartefrist
+Bewilligungserteilung für Kindertagesstätten
 
-Die Vermittlungsstellen unterbreiten den Eltern bzw. Erziehungsberechtigten ein oder mehrere
-Angebote für einen Tagesbetreuungsplatz. Die Wartefrist zwischen dem von den Eltern bzw. den Erziehungsberechtigten gewünschten Eintrittsdatum und dem angebotenen Eintrittsdatum beträgt gemäss
-§ 4 Abs. 2 Tagesbetreuungsgesetz in der Regel maximal drei Monate.
-2
-Die für die Vermittlung erforderlichen Unterlagen (insbesondere gewünschte Betreuungszeiten und
-Formular Elternbeitrag mit Beilagen) müssen den Vermittlungsstellen mindestens drei Monate vor
-dem gewünschten Eintrittsdatum vollständig vorliegen. Falls diese Unterlagen später eintreffen oder
-unvollständig sind, verlängert sich die maximale Wartefrist entsprechend.
-3
-Die Wartefrist kann sich weiter verlängern, wenn die Eltern bzw. Erziehungsberechtigten spezielle
-Anforderungen an das Angebot stellen.
 1
 
-V. Anspruchsvoraussetzungen für Beiträge des Kantons und der Gemeinden
+Die Bewilligung wird in der Regel unbefristet erteilt. Sie kann befristet erteilt werden:
+a)
+im ersten Jahr nach Betriebsgründung;
+b)
+bei einem Wechsel der Leitungsperson;
+c)
+wenn sie mit Auflagen und Bedingungen verbunden wird.
+
+2
+
+Sie legt die maximale Anzahl Betreuungsplätze und die Altersspanne der Kinder fest.
+
 § 14
 
-Voraussetzungen auf Seiten der Kinder und Eltern bzw. der Erziehungsberechtigten
+Bewilligungserteilung für Tagesfamilien
 
-Beiträge werden auf Antrag für Kinder im Alter zwischen 8 Wochen und 14 Jahren mit Wohnsitz im
-Kanton Basel-Stadt ausgerichtet.
-1
-
-§ 15
-Für Angebote gemäss § 3 Abs. 1 dieser Verordnung muss für einen Anspruch auf Beiträge auf Seiten
-der Eltern bzw. der Erziehungsberechtigten zusätzlich zu § 14 dieser Verordnung eine der folgenden
-Voraussetzungen erfüllt sein: 18)
+Die Bewilligung wird in der Regel auf drei Jahre befristet erteilt. Sie kann auf eine kürzere Zeit befristet erteilt werden:
 a)
-die Eltern bzw. Erziehungsberechtigten sind erwerbstätig,
-b) die Eltern bzw. Erziehungsberechtigten besuchen eine anerkannte Ausbildung,
-c)
-bei den Eltern bzw. Erziehungsberechtigten zeichnet sich eine starke physische und/oder
-psychische Belastung ab oder
-d) die Eltern bzw. Erziehungsberechtigten nehmen Aufgaben im öffentlichen oder sozialen Bereich wahr.
+bei einer für eine Tagesmutter oder einen Tagesvater erstmaligen Bewilligung;
+b)
+wenn sie mit Auflagen und Bedingungen verbunden wird.
 1
 
-Der Beitrag des Kantons oder der Gemeinden muss in einem angemessenen Verhältnis zu den unter
-Abs. 1 genannten Voraussetzungen stehen.
-3
-… 19)
 2
 
-§ 16
-Für Angebote gemäss § 3 lit. a und b dieser Verordnung besteht unabhängig von den Voraussetzun gen gemäss § 15 dieser Verordnung ein Anspruch auf Beiträge für
-a) 20) gefährdete Kinder, die aufgrund einer Massnahme oder Empfehlung des Kinder- und Jugenddienstes oder der KESB platziert werden oder
-b) 21) für behinderte oder von Behinderung bedrohte Kinder mit einer Empfehlung des Zentrums
-für Frühförderung oder
-c)
-für fremdsprachige Kinder zur Verbesserung der sprachlichen Integration – im Schulalter
-aufgrund einer Empfehlung der Schulleitung oder des Schulpsychologischen Dienstes.
+Sie legt die maximale Anzahl der betreuten Kinder und die Altersspanne der Kinder fest.
+
+§ 15
+
+Meldung bei Änderung der Verhältnisse
+
+Die Leitungsperson der Kindertagesstätte und die Tagesfamilienorganisation melden der Fachstelle
+Tagesbetreuung Änderungen der Verhältnisse, welche die Bewilligungsvoraussetzungen berühren, unverzüglich. Die Tagesmutter oder der Tagesvater meldet die Änderungen der Tagesfamilienorganisati on.
+2
+Wechselt die Bewilligungsinhaberin oder der Bewilligungsinhaber oder bei sonstigen wesentlichen
+Änderungen, ist eine neue Bewilligung einzuholen.
 1
 
-18)
-19)
-20)
-21)
+3. Kindertagesstätten mit Betreuungsbeiträgen
+§ 16
 
-§ 15 Abs. 1 geändert durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 15 Abs. 3 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 16 lit. a in der Fassung von § 40 Abs. 2 lit. q der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4.
-2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 16 lit. b geändert durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+Aufnahme von Kindern
 
-4
+Kindertagesstätten mit Betreuungsbeiträgen sind verpflichtet, Kinder, die von der zuständigen Beratungs- und Vermittlungsstelle vermittelt werden, innerhalb von drei Monaten aufzunehmen.
+1
 
-Tagesbetreuungsverordnung
+§ 17
 
-§ 17 22)
+Mindestöffnungszeiten
+
+Kindertagesstätten mit Betreuungsbeiträgen bieten eine Betreuung an mindestens fünf Tagen pro
+Woche und während mindestens zwölf Stunden pro Tag an.
+1
+
+3
 
 815.110
 
-Voraussetzungen für die Gewährung von Beiträgen an Kinder über 14 Jahre
+Kinderbetreuung
 
-VI. Subventionierte Einrichtungen und Institutionen
 § 18
-Beiträge des Kantons und/oder der Gemeinden werden den Trägerschaften bzw. Einrichtungen direkt
-ausgerichtet.
+
+Maximal- und Minimalpreis
+
+Der Maximalpreis pro Vollzeitplatz und Monat liegt maximal Fr. 100 über, der Minimalpreis maximal Fr. 300 unter den Modellkosten für Kindertagesstätten mit Betreuungsbeiträgen nach § 8 Abs. 1
+der Verordnung über die Betreuungsbeiträge in Kindertagesstätten und Tagesfamilien und die Leistungen an Eltern (Tagesbetreuungsbeitragsverordnung, TBV) vom 24. August 2021.
+2
+Für Kinder unter 18 Monaten kann ein Zuschlag erhoben werden. Der Zuschlag entspricht maximal
+dem Zuschlag nach § 14 Abs. 1 lit. a TBV.
+3
+Für Geschwister kann ein Rabatt gewährt werden.
 1
 
 § 19
-Die Nachfrage nach Tagesbetreuungsplätzen gemäss § 7 Abs. 1 Tagesbetreuungsgesetz muss im
-Quartier der Stadt bzw. der Gemeinde bestehen.
 1
 
-§ 20
-Trägerschaften gemäss § 7 Abs. 1 Tagesbetreuungsgesetz sind juristische Personen, die als Verein,
-Stiftung oder gemeinnützige Aktiengesellschaft im Handelsregister eingetragen sind und in ihren Statuten festgelegt haben, dass sie keinen Gewinn anstreben.
+Praktika vor der Berufslehre
+
+Für Praktika vor der Berufslehre gelten folgende Voraussetzungen:
+a)
+das Praktikum dauert maximal 12 Monate;
+b)
+es dürfen nur so viele Praktikumsstellen besetzt werden, wie Lehrstellen in der Einrichtung oder Trägerschaft vorhanden sind und
+c)
+das Praktikum weist einen Ausbildungscharakter auf.
+
+Sind diese Voraussetzungen erfüllt, wird die Stelle im Betreuungsschlüssel als Praktikumsstelle
+angerechnet.
 2
-Das leitende Organ (Vorstand, Stiftungsrat, Verwaltungsrat) arbeitet ehrenamtlich. Ausgeschlossen
-sind Entschädigungen, die über den Ersatz der Spesen und eine angemessene Vergütung besonderer
-Aufträge hinausgehen. Aufträge an Mitglieder des leitenden Organs dürfen nur erfolgen, wenn deren
-Kosten/Ansätze unter dem marktüblichen Ansatz liegen.
-3
-Das leitende Organ setzt sich aus mindestens fünf Personen zusammen, die mit der Geschäftsleitung
-bzw. mit leitenden Mitarbeitenden nicht in direkter Linie verwandt sind und/oder nicht im gleichen
-Haushalt leben.
-4
-Die Geschäftsleitung verfügt im leitenden Organ nur über beratende Stimme. Es kann maximal eine
-bezahlte Mitarbeiterin bzw. ein bezahlter Mitarbeiter als Personalvertretung Mitglied des leitenden Organs sein.
-5
-Die Jahres- und Betriebsrechnungen der Trägerschaften werden von einer anerkannten und unabhängigen Revisionsstelle revidiert.
+
+§ 20
+
+Betreuung von Kindern mit besonderem Betreuungsbedarf
+
+Kindertagesstätten mit Betreuungsbeiträgen definieren die Grundsätze und Vorgaben zur Förderung
+und Integration im pädagogischen Konzept und sorgen für eine entsprechende Schulung und Weiter bildung des Betreuungspersonals.
 1
 
 § 21
-Trägerschaften, bei denen der Kanton oder die Gemeinden mehr als 25 Betreuungssplätze subventionieren, müssen Berufsnachwuchs ausbilden.
+
+Betreuung von Kindern mit Bedarf an früher Deutschförderung
+
+Die Betreuung von Kindern mit Bedarf an früher Deutschförderung findet vorrangig in deutschsprachigen Kindertagesstätten mit Betreuungsbeiträgen statt.
+2
+Zweisprachige Kindertagesstätten können Kinder mit Bedarf an früher Deutschförderung betreuen,
+sofern die Einrichtung über ein Konzept für die frühe Deutschförderung verfügt und Personal mit ge nügenden Deutschkenntnissen beschäftigt.
+3
+Für die Betreuung von Kindern mit obligatorischer Deutschförderung gelten folgende Voraussetzungen:
+a)
+die Betreuung findet in deutschsprachigen Kindertagesstätten mit Betreuungsbeiträgen
+statt;
+b)
+die Kindertagesstätte verfügt über ein Konzept zur Umsetzung der obligatorischen
+Deutschförderung und
+c)
+mindestens eine Betreuungsperson hat eine qualifizierte Weiterbildung absolviert.
 1
 
 § 22
-Freie bzw. frei werdende subventionierte Betreuungsplätze sind der zuständigen Vermittlungsstelle
-zu melden und dürfen nur in Absprache mit dieser besetzt werden.
+
+Übermittlung von Angaben für das Informationssystem
+
+Kindertagesstätten mit Betreuungsbeiträgen melden die Angaben für das vom Erziehungsdepartement betriebene Informationssystem. Diese umfassen insbesondere:
+a)
+Preis für die Betreuung;
+b)
+freie Plätze;
+c)
+Öffnungszeiten;
+d)
+Betriebsferien;
+e)
+Altersspanne der Kinder;
+f)
+Kontaktangaben;
+g)
+Sprachen (bei zweisprachigen Einrichtungen);
+h)
+weitere Qualifikationen.
 1
 
+2
+
+Sie melden der Fachstelle Tagesbetreuung Änderungen dieser Angaben sofort.
+4
+
+815.110
+
+Kinderbetreuung
+
 § 23
-Die Normauslastung für die Berechnung der anrechenbaren Kosten beträgt 95% der maximal gemäss
-Bewilligung möglichen Auslastung.
+
+Übermittlung von finanziellen Angaben
+
+Kindertagesstätten mit Betreuungsbeiträgen stellen der Fachstelle Tagesbetreuung auf Aufforderung
+die für die Überprüfung der langfristigen Finanzierung und der Modellkosten notwendigen finanziellen Angaben zur Verfügung.
 1
 
 § 24
 1
 
-Berechnung der Belegung in subventionierten Tagesheimen
+Investitionsbeiträge, Beiträge an die Liegenschaftskosten und Anschubfinanzierung
 
-Die Belegung in Tagesheimen wird wie folgt berechnet:
+Kindertagesstätten mit Betreuungsbeiträgen können Beiträge gewährt werden:
 a)
-Ganzer Tag
-b) Halber Tag (Morgen oder Nachmittag) einschliesslich Mittagsbetreuung
+für Investitionen, im Rahmen des Budgets, insbesondere wenn eine anhaltende Nachfrage
+im entsprechenden Quartier besteht;
+b)
+an die Liegenschaftskosten, sofern diese nachgewiesen und begründet überdurchschnittlich hoch sind;
 c)
-Halber Tag (Morgen oder Nachmittag) ohne Mittagsbetreuung
-d) Mittagsbetreuung einschliesslich Mittagessen
+zur Anschubfinanzierung, im Rahmen des Budgets, sofern der Bund keine Finanzhilfen
+mehr leistet.
 
-22)
-
-100 %
-70 %
-50 %
-20 %
-
-§ 17 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-
-5
-
-Tagesbetreuungsverordnung
-
-e)
-
-Für Kindergarten- und Schulkinder bis zum Ende der Primarschule: Am frühen
-Morgen vor Kindergarten oder Schule
-
-815.110
-10 %
-
-Die Wochenbelegung wird errechnet, indem die Belegung an den einzelnen Tagen aufaddiert und
-durch 5 dividiert wird.
-3
-Für Teilzeitbetreuung wird ein Zuschlag von 4% an die Belegung angerechnet. Das Maximum der
-Belegung beträgt einschliesslich Faktor und Teilzeitbetreuungszuschlag 70%. Bei einer Belegung von
-über 70% wird kein Teilzeitbetreuungszuschlag gewährt. 23)
+Beiträge werden ausschliesslich auf Gesuch hin gewährt.
+Das Erziehungsdepartement erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der
+Beitragsgewährung und -bemessung.
 2
+3
 
+4. Tagesfamilien mit Betreuungsbeiträgen und Tagesfamilienorganisationen mit
+Leistungsvereinbarung
 § 25
 
-Änderung der Belegung und zusätzliche Betreuung in subventionierten Tagesheimen
+Anforderungen an Tagesfamilien mit Betreuungsbeiträgen
 
-Wünschen Eltern bzw. Erziehungsberechtigte während einzelnen Wochen im Jahr zusätzliche
-Betreuungszeiten, müssen sie dies bei der Vereinbarung des Betreuungsverhältnisses bzw. vor der
-jährlichen Neuberechnung melden.
-2
-Aus der ordentlichen Belegung und der zusätzlichen Betreuung wird die Jahresbelegung berechnet.
-3
-Wünschen Eltern bzw. Erziehungsberechtigte eine Änderung der Belegung, so haben sie dies der Institution und der zuständigen Stelle des zuständigen Departements frühzeitig mitzuteilen. Es erfolgt
-eine Neuberechnung der Belegung und eine Anpassung des Beitrags der Eltern bzw. Erziehungsberechtigten. Reduktionen der Belegungen sind nur unter Einhaltung der Kündigungsfrist gemäss § 34
-dieser Verordnung möglich.
+Die Anforderungen an Tagesfamilien mit Betreuungsbeiträgen werden in einer Leistungsvereinbarung zwischen dem Erziehungsdepartement oder der zuständigen Stelle der Gemeinden mit einer Ta gesfamilienorganisation geregelt.
 1
 
 § 26
 
-Zusätzliche kurzfristige Betreuung
+Anforderungen an Tagesfamilienorganisationen mit Leistungsvereinbarung
 
-Zusätzliche kurzfristige Betreuung kann zwischen Eltern bzw. Erziehungsberechtigten und Tagesheim direkt vereinbart werden.
-2
-Zusätzliche kurzfristige Betreuung wird den Eltern bzw. Erziehungsberechtigten ohne Verfügung von
-der Trägerschaft in Rechnung gestellt.
-3
-Zusätzliche kurzfristige Belegungen werden nicht an die Normauslastung angerechnet und nicht subventioniert.
 1
 
+Tagesfamilienorganisationen mit Leistungsvereinbarung erbringen folgende Leistungen:
+a)
+Auswahl und Begleitung von geeigneten Tagesfamilien;
+b)
+Information und Beratung von Eltern sowie die Vermittlung von Betreuungsverhältnissen;
+c)
+Administration und Finanzen für Tagesfamilien;
+d)
+Durchführung oder Organisation von Aus- und Weiterbildungen für Tagesfamilien.
+
+2
+
+Sie arbeiten mit den zuständigen Beratungs- und Vermittlungsstellen zusammen.
+
+5. Aufsicht
 § 27
 
-Regelungen für Ferien, krankheits- und unfallbedingte sowie andere Abwesenheiten in
-subventionierten Tagesheimen
+Verzeichnis der Minderjährigen
 
-Tagesheime können Betriebsferien durchführen. Diese betragen in der Regel vier Wochen pro Jahr.
-Die Betriebsferien werden mindestens sechs Monate im Voraus angekündigt.
-2
-In der Berechnung der Jahresbelegung gemäss § 24 dieser Verordnung sind die Betriebsferien berücksichtigt.
-3
-Bei vorübergehenden Abwesenheiten eines Kindes erfolgt weder eine Reduktion des Beitrages der
-Eltern bzw. der Erziehungsberechtigten noch des Beitrags des Kantons bzw. der Gemeinden, sofern
-der Platz nicht anderweitig belegt werden kann.
-4
-Dauert die Abwesenheit mehr als drei Monate, erfolgt eine Neubelegung des Betreuungsplatzes und
-sowohl der Beitrag der Eltern bzw. Erziehungsberechtigten als auch ein allfälliger Beitrag des Kantons
-für dieses Kind entfallen.
+Kindertagesstätten und Tagesfamilienorganisationen führen das nach Art. 17 PAVO verlangte Verzeichnis der Minderjährigen.
 1
 
 § 28
 
-Betreuung in einer Tagesfamilie einer subventionierten Trägerschaft
+Aufsichtsbesuche
 
-Die Finanzierung der Betreuung in Tagesfamilien erfolgt ausschliesslich mittels Leistungsvereinbarung über eine Trägerschaft. Die Trägerschaft muss die in § 20 dieser Verordnung festgelegten Voraussetzungen erfüllen.
+Die Fachstelle Tagesbetreuung führt in Kindertagesstätten mindestens alle zwei Jahre, in Tagesfamilien mindestens einmal jährlich, einen Aufsichtsbesuch durch oder stellt sicher, dass in Tagesfamilien
+mindestens einmal jährlich ein Aufsichtsbesuch durchgeführt wird.
 2
-Die Trägerschaft ist zuständig für die Suche, Eignungsabklärung, Begleitung und angemessene Ausund Weiterbildung der Tagesfamilien. Die Trägerschaft vermittelt Tagesfamilien in enger Zusammenarbeit mit den Vermittlungsstellen des Kantons und der Gemeinde gemäss § 12 dieser Verordnung.
+Der Fachstelle Tagesbetreuung sind auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren, die
+erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
 1
 
-23)
-
-§ 24 Abs. 3 geändert durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-
-6
-
-Tagesbetreuungsverordnung
+5
 
 815.110
 
+Kinderbetreuung
+
 § 29
-Für die Betreuung in Tagesfamilien werden die Regelungen für Ferien, krankheits- und unfallbedingte sowie andere Abwesenheiten analog § 27 dieser Verordnung in den Verträgen zwischen Trägerschaft und Tagesfamilien bzw. zwischen Trägerschaft einerseits und Eltern bzw. Erziehungsberechtigten andererseits festgehalten.
+
+Überprüfung der Bewilligung
+
+Eine unbefristete Bewilligung für Kindertagesstätten wird von der Fachstelle Tagesbetreuung nach
+spätestens vier Jahren überprüft. Eine auf drei Jahre befristete Bewilligung für Tagesfamilien wird
+nach spätestens drei Jahren überprüft und erneuert.
 1
 
 § 30
+
+Behebung von Mängeln und Entzug der Bewilligung
+
+Werden Mängel festgestellt, welche die Voraussetzungen der Bewilligung und allfällige Auflagen
+und Bedingungen berühren, fordert die Fachstelle Tagesbetreuung die Bewilligungsinhaberin oder den
+Bewilligungsinhaber auf, unverzüglich die zur Behebung der Mängel nötigen Massnahmen zu treffen.
+2
+Die Fachstelle Tagesbetreuung kann gegenüber einer Bewilligungsinhaberin oder einem Bewilligungsinhaber ausserordentliche Kontroll- oder sonstige Aufsichtsmassnahmen anordnen.
+3
+Sie entzieht die Bewilligung, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber die Voraussetzungen nicht mehr erfüllt oder aufsichtsrechtliche Pflichten schwer verletzt.
 1
 
-Die Belegung bei der Betreuung in Tagesfamilien wird in Wochenstunden berechnet.
-
+6. Förderung des Angebots und der Qualität
 § 31
 
-Zuschläge für die Betreuung in subventionierten Tagesheimen sowie in Tagesfamilien
-einer subventionierten Trägerschaft
+Förderung der Qualität
 
-Für die Betreuung von Kindern unter 18 Monaten wird die massgebende Belegung gemäss § 24 dieser Verordnung mit dem Faktor 1,5 multipliziert.
+Kindertagesstätten und Tagesfamilienorganisationen überprüfen und dokumentieren laufend die Qualität ihrer Arbeit.
 2
-Für gefährdete und aufgrund einer Empfehlung oder einer Massnahme des Kinder- und Jugenddienstes oder der KESB platzierte Kinder ab 18 Monaten kann die massgebende Belegung gemäss § 24 dieser Verordnung mit einem individuellen Faktor von maximal 1,5 multipliziert werden. Der Faktor
-wird von der zuständigen Stelle des zuständigen Departements auf Antrag des Kinder- und Jugenddienstes festgelegt. 24)
+Sie stellen die regelmässige Fort- oder Weiterbildung der Betreuungspersonen in angemessenem
+Umfang sicher.
 3
-Für behinderte oder von Behinderung bedrohte und aufgrund einer Empfehlung des Zentrums für
-Frühförderung platzierte Kinder ab 18 Monaten kann die massgebende Belegung gemäss § 24 dieser
-Verordnung mit einem individuellen Faktor von maximal 1,5 multipliziert werden. Der Faktor wird
-von der zuständigen Stelle des zuständigen Departements auf Antrag des Zentrum für Frühförderung
-festgelegt. 25)
+Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können Beiträge an
+Projekte der Qualitätsentwicklung gewähren.
+4
+Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden können Fachveranstaltungen sowie Fort- und Weiterbildungen organisieren oder Beiträge gewähren.
 1
 
 § 32
+
+Förderung Berufsnachwuchs
+
+Das Erziehungsdepartement kann Beiträge zur Gewinnung von Berufsnachwuchs und zum erfolgreichen Berufsbildungsabschluss gewähren.
+2
+Es kann Beiträge an Projekte zum Erhalt des Berufsnachwuchses gewähren.
+3
+Es erlässt Richtlinien über die weiteren Kriterien und die Modalitäten der Beitragsgewährung und
+-bemessung.
 1
 
-Mindestbelegung in subventionierten Tagesheimen sowie in Tagesfamilien einer subventionierten Trägerschaft
+7. Gebühren und Sanktionen
+§ 33
 
-Die durchschnittliche Mindestbelegung pro Woche beträgt für subventionierte Plätze in Tagesheimen
-a)
-bis zum Kindergarteneintritt mindestens 40% und
-b) ab Kindergarteneintritt mindestens 30%.
+Gebührenerhebung
 
-Die Mindestbelegung für die Beiträge des Kantons oder der Gemeinden an die Betreuung in Tagesfamilien einer subventionierten Trägerschaft beträgt
-a)
-bis zum Kindergarteneintritt mindestens neun Stunden pro Woche und
-b) ab Kindergarteneintritt mindestens sechs Stunden pro Woche.
+Gibt eine Kindertagesstätte zu schwerwiegenden Beanstandungen Anlass und sind deswegen wieder holt ausserordentliche Kontrollen vorzunehmen, kann pro durchgeführter Kontrolle für den entstandenen Aufwand eine Gebühr bis zu Fr. 1'000 erhoben werden.
 2
-
-Für Kinder mit Behinderungen legt die zuständige Stelle des zuständigen Departements die Mindestbelegung individuell fest.
-3
-
-§ 33 26)
-
-Betreuung in Tagesschulen
+Für nicht rechtzeitig bezahlte Gebühren und Auslagen können Mahngebühren erhoben werden. Allfällige Mahngebühren richten sich nach § 14b der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
+1
 
 § 34
 
-Auflösung des Betreuungsverhältnisses
+Sanktionen
 
-In subventionierten Tagesheimen sowie in Tagesfamilien einer subventionierten Trägerschaft ist eine
-Auflösung des Betreuungsverhältnisses jederzeit mit einer zweimonatigen Kündigungsfrist auf das
-Ende eines Monates möglich.
-2
-… 27)
-3
-Vorbehalten bleibt die ausserordentliche Auflösung des Betreuungsverhältnisses aus wichtigen Gründen.
+Wer Pflichten, die sich aus dieser Verordnung und aus darauf gestützten behördlichen Anordnungen
+ergeben, verletzt, wird vom Erziehungsdepartement mit einer Busse bis Fr. 1'000 belegt.
 1
 
-24)
-25)
-26)
-27)
+6
 
-§ 31 Abs. 2 in der Fassung von § 40 Abs. 2 lit. q der Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4.
-2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
-§ 31 Abs. 3 geändert druch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 33 aufgehoben durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-§ 34 Abs. 2 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
+815.110
 
-7
+Kinderbetreuung
 
-Tagesbetreuungsverordnung
-
+8. Rechtsmittel
 § 35
 
-815.110
+Rechtsmittel
 
-Ergänzende Beiträge für Kinder in nicht subventionierten Einrichtungen
-
-Ergänzende Beiträge gemäss § 9 Tagesbetreuungsgesetz können auf Antrag der Eltern bzw. Erziehungsberechtigten durch die zuständige Stelle des zuständigen Departements oder der Gemeinden ausgerichtet werden.
-2
-Ergänzende Beiträge werden nur ausgerichtet, wenn die Platzierung durch die Vermittlungsstelle des
-Kantons bzw. der Gemeinde erfolgt.
-3
-Ausnahmsweise werden Anträge bei bereits platzierten Kindern geprüft, wenn das Kind seit mindestens einem Jahr in der Institution betreut wird oder wenn das Kind seit mindestens sechs Monaten in
-der Institution betreut wird und sich das Einkommen der Eltern bzw. der Erziehungsberechtigten um
-mindestens 20% verringert hat.
-4
-Der Faktor für die Betreuung von Kindern unter 18 Monaten gemäss § 31 Abs. 1 dieser Verordnung
-wird gewährt. Auf Antrag hin werden die Zuschläge gemäss § 31 Abs. 2 und 3 dieser Verordnung
-gewährt.
-5
-Es gilt eine Mindestbelegung von 20%.
-6
-Die zuständige Stelle des zuständigen Departements bzw. der Gemeinden finanziert maximal die Differenz zwischen dem Beitrag der Eltern bzw. der Erziehungsberechtigten gemäss Kapitel VIII dieser
-Verordnung und dem maximalen Beitrag von CHF 1'840 bei einer Vollzeitbetreuung. 28)
+Gestützt auf diese Verordnung erlassene Verfügungen können nach den Bestimmungen des Gesetzes
+betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher angefochten werden, in den Gemeinden nach den Bestimmungen der
+Gemeindeordnungen bei den zuständigen Stellen der Gemeinden.
 1
 
-VII. Investitionsbeiträge des Kantons für subventionierte und mitfinanzierte
-Tagesheime
+9. Übergangs- und Schlussbestimmungen
 § 36
-Das zuständige Departement kann im Rahmen des bewilligten Budgets Investitionsbeiträge für die
-Schaffung neuer Plätze, für die Anpassung bestehender Plätze an bauliche Vorschriften oder für den
-Bezug neuer Räumlichkeiten gewähren.
+
+Bestehende Bewilligungen und hängige Gesuche
+
+Nach altem Recht befristete Bewilligungen für Kindertagesstätten gelten ab Inkrafttreten dieser Verordnung als unbefristete Bewilligungen. Sie werden innerhalb von vier Jahren seit Inkrafttreten dieser
+Verordnung überprüft und nach neuem Recht beurteilt. Bestehende Bewilligungen, die wegen eines in
+§ 13 Abs. 1 lit. a bis c genannten Grundes befristet erteilt wurden, bleiben befristet.
 2
-Es besteht kein Rechtsanspruch auf Investitionsbeiträge.
+Bei Inkrafttreten dieser Verordnung bestehende Bewilligungen für Tagesfamilien werden innerhalb
+von drei Jahren seit Inkrafttreten dieser Verordnung nach neuem Recht beurteilt und neu ausgestellt.
 3
-Das zuständige Departement ist für den Vollzug verantwortlich. Es erlässt entsprechende Richtlinien.
-4
-Investitionsbeiträge können zurückgefordert werden, wenn die Räumlichkeiten nicht mehr als Tagesheim verwendet werden. Die Richtlinien bestimmen den Umfang der Rückforderung.
+Bei Inkrafttreten dieser Verordnung hängige Bewilligungsgesuche werden nach neuem Recht beurteilt.
 1
 
-VIII. Berechnung der Beiträge der Eltern bzw. Erziehungsberechtigten an die
-Tagesbetreuung in Tagesheimen und Tagesfamilien 29)
 § 37
 
-Grundsatz
+Verwendung von Rücklagen
 
-Grundlage für die Ermittlung und Berechnung der Beiträge der Eltern bzw. Erziehungsberechtigten
-an die Tagesbetreuung bilden das Harmonisierungsgesetz Sozialleistungen (SoHaG) vom 25. Juni
-2008 sowie die Verordnung über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (SoHaV) vom 25. November 2008.
-1
-
-§ 38
-
-Massgebliches Einkommen gemäss § 6 Abs. 2 lit. e SoHaG für einen Drei- und Mehrpersonenhaushalt
-
-Das massgebliche Einkommen gemäss § 6 Abs. 2 lit. e SoHaG für einen Drei- und Mehrpersonen haushalt reduziert sich im Rahmen dieser Verordnung analog zu § 11 Abs. 2 SoHaV ausgehend von
-einem Zweipersonenhaushalt für eine dritte Person um CHF 10'000, für eine vierte Person um CHF
-8'000, für eine fünfte Person um CHF 6'000 und für jede weitere Person um CHF 4'000.
-1
-
-28)
-29)
-
-§ 35 Abs. 6 geändert durch RRB vom 2. 7. 2013 (wirksam seit 1. 7. 2013, publiziert am 9. 11. 2013).
-Titel VIII. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-
-8
-
-Tagesbetreuungsverordnung
-
-§ 39
-
-815.110
-
-Höhe der Beiträge der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung
-
-Bei einem gemäss § 38 dieser Verordnung berechneten Einkommen bis CHF 60'000 beträgt der Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung 10 Prozent dieses Einkommens.
+Rücklagen sind Gewinne, die aus Betriebsbeiträgen auf der Grundlage von Leistungsvereinbarungen
+im Rahmen der familienergänzenden Tagesbetreuung bis 31. Dezember 2021 entstanden sind.
 2
-Bei einem gemäss § 38 dieser Verordnung berechneten Einkommen von mehr als CHF 60'000 erhöht
-sich der Beitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung je CHF 1'000 zusätzli ches Einkommen um 0,1 Prozent.
+Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden legen die Höhe der anrechenbaren Rücklagen fest.
 3
-Bei Teilzeitbetreuung in Tagesheimen reduziert sich der Ansatz prozentual entsprechend dem Betreuungsverhältnis.
+Die anrechenbaren Rücklagen sind zweckgebunden und können während einer Übergangszeit, die im
+Regelfall fünf, in Ausnahmefällen und in Absprache mit dem Erziehungsdepartement oder den zuständigen Stellen der Gemeinden bis maximal zehn Jahre beträgt, für Leistungen der familienergänzenden
+Tagesbetreuung nach dem Tagesbetreuungsgesetz verwendet werden.
 4
-Für die Betreuung in Tagesfamilien wird ein Stundenansatz berechnet, indem der errechnete Jahresbeitrag für eine Betreuung von 100 Prozent durch 1920 dividiert wird. 30)
+Bei Ablauf der Übergangszeit gemäss Abs. 3 noch vorhandene anrechenbare Rücklagen sind aufzulösen und an den Kanton oder die Gemeinden zurückzuerstatten.
 5
-Werden die Unterlagen, die zur Berechnung des Beitrags der Eltern bzw. der Erziehungsberechtigten
-an die Tagesbetreuung nötig sind, nicht oder verspätet vorgelegt, so kann die zuständige Stelle eine
-Schätzung des Beitrages vornehmen.
-1
-
-§ 40
-
-Minimalbeitrag
-
-Der monatliche Minimalbeitrag der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung be trägt für die Vollzeitbetreuung eines Kindes CHF 300 pro Kind und Monat.
-2
-Bei Teilzeitbetreuung reduziert sich der Minimalbeitrag an die Tagesbetreuung anteilsmässig, beträgt
-jedoch mindestens CHF 150 pro Kind und Monat.
-1
-
-§ 41
-
-Maximalbeitrag
-
-Der monatliche Maximalbeitrag an die Tagesbetreuung beträgt in subventionierten Tagesheimen
-CHF 2'200 für ein Kind bezogen auf eine ganztägige Betreuung des Kindes während fünf Tagen. 31)
-2
-Bei Teilzeitbetreuung in Tagesheimen reduziert sich der Ansatz prozentual entsprechend dem Betreuungsverhältnis.
-3
-Der Maximalbeitrag für die Betreuung in Tagesfamilien beträgt CHF 11 pro Betreuungsstunde.
-4
-... 32)
-1
-
-§ 42
-
-Reduktion der Beiträge für die Betreuung von zwei oder mehr Kindern
-
-Wenn zwei Kinder der gleichen Eltern bzw. Erziehungsberechtigten Angebote der Tagesbetreuung
-nutzen, reduzieren sich die Beiträge der Eltern bzw. Erziehungsberechtigten an die Tagesbetreuung für
-noch nicht schulpflichtige Kinder um je 25% pro Betreuungsverhältnis und für Schulkinder um je 15%
-pro Betreuungsverhältnis. 33)
-2
-Wenn drei und mehr Kinder der gleichen Eltern bzw. Erziehungsberechtigten Angebote der Tagesbetreuung nutzen, reduzieren sich die Beiträge der Eltern bzw. Erziehungsberechtigten an die Tagesbe treuung für noch nicht schulpflichtige Kinder um je 35% pro Betreuungsverhältnis und für Schulkinder um je 25% pro Betreuungsverhältnis. 34)
-3
-Basis für die Berechnung der Reduktion ist der gemäss § 39 dieser Verordnung berechnete Beitrag
-ohne Berücksichtigung des Maximalbeitrags gemäss § 41 dieser Verordnung.
-4
-Auf den Minimalbeitrag gemäss § 40 dieser Verordnung wird keine Reduktion der Beiträge für die
-Betreuung von zwei oder mehr Kindern gewährt.
-1
-
-30)
-31)
-32)
-33)
-34)
-
-§ 39 Abs. 4 geändert durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-§ 41 Abs. 1 in der Fassung des RRB vom 2. 7. 2013 (wirksam seit 1. 7. 2013, publiziert am 9. 11. 2013).
-§ 41 Abs. 4 aufgehoben durch RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-§ 42 Abs. 1 geändert durch RRB vom 15. 1. 2013 (wirksam seit 1. 3. 2013).
-§ 42 Abs. 2 geändert durch RRB vom 15. 1. 2013 (wirksam seit 1. 3. 2013).
-
-9
-
-Tagesbetreuungsverordnung
-
-§ 43 35)
-
-815.110
-
-Härtefallregelung
-
-Ist der errechnete ordentliche Beitrag der Eltern bzw. der Erziehungsberechtigten an die Tagesbetreuung nicht tragbar, weil die effektiv verfügbaren Mittel gegenüber dem Durchschnitt wesentlich geringer sind, können betroffene Eltern bzw. Erziehungsberechtigte einen Antrag an die zuständige Stelle
-des zuständigen Departements richten. Diese prüft die finanziellen Verhältnisse im Einzelnen und
-setzt anschliessend einen allenfalls abweichenden Beitrag der Eltern bzw. Erziehungsberechtigten an
-die Tagesbetreuung fest.
-2
-Setzt die zuständige Stelle des zuständigen Departements einen abweichenden Beitrag der Eltern
-bzw. Erziehungsberechtigten an die Tagesbetreuung fest, gilt dieser Beitrag ab dem ersten Tag des
-Folgemonats nach Eingang des Gesuchs für maximal 12 Monate.
-3
-Das zuständige Departement erlässt entsprechende Richtlinien.
-1
-
-§ 44
-
-Besondere Regelungen für Beiträge von Pflegeeltern
-
-Pflegeeltern, die kantonale Beiträge für das Pflegeverhältnis erhalten und die Angebote der Tagesbetreuung nutzen, bezahlen einen Pauschalbetrag.
-2
-Das zuständige Departement legt die Pauschalbeträge fest.
-1
-
-§ 45 36)
-
-Zuständige Stelle für die Beitragsberechnung
-
-Die Beitragsberechnung erfolgt durch die zuständige Stelle des zuständigen Departements. Die Höhe
-des Beitrages wird den Eltern bzw. den Erziehungsberechtigten mittels Verfügung mitgeteilt.
-2
-Den Trägerschaften wird nur der Monats- bzw. Stundenansatz ohne Berechnungsgrundlage mitgeteilt.
-3
-Die Beiträge werden von den Trägerschaften mit einer monatlichen Rechnung eingezogen.
-1
-
-IX. Tagesschulen und schulergänzende Angebote (Verpflegung, Betreuung und
-Förderung an Mittagstischen, am Nachmittag und in Tagesferien) 37)
-§ 46 38)
-1
-
-…
-
-§ 47 39)
-1
-
-…
-
-§ 48 40)
-§ 49 41)
-
-Trägerschaften
-
-§ 50 42)
-
-Beiträge des Kantons und der Gemeinden
-
-§ 51 43)
-
-Elternbeiträge in Form von Pauschalen
-
-§ 51a 44)
-
-Härtefallregelung
-
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-44)
-
-§ 43 in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-§ 45 in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-Titel IX. in der Fassung des RRB vom 19. 1. 2010 (wirksam seit 9. 8. 2010).
-§ 46 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 47 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 48 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 49 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 50 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 51 aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-§ 51a aufgehoben durch § 30 der Tagesstrukturenverordnung vom 19. 4. 2011 (wirksam seit 1. 8. 2011).
-
-10
-
-Tagesbetreuungsverordnung
-
-815.110
-
-X. Beiträge an die Betreuung in der Familie
-§ 52
-… 45)
-2
-… 46)
-1
-
-XI. Entschädigungen, Gebühren und Kosten für Inkassomassnahmen
-§ 53
-Die Tätigkeit der Bewilligungs- und Aufsichtsbehörden erfolgt grundsätzlich unentgeltlich.
-Für Kontrollen, die zu schweren oder wiederholten Beanstandungen führen, können pro Kontrollgang
-und damit verbundenen Arbeiten CHF 100 bis CHF 2'000 in Rechnung gestellt werden.
-3
-Für spezielle Beratungen, für die Vermittlung von geeigneten Räumlichkeiten und für die Beratung
-und Mitwirkung bei Fort- und Weiterbildungsanlässen können Gebühren zwischen CHF 100 und CHF
-250 pro Stunde in Rechnung gestellt werden.
-4
-Gebühren wegen Meldepflichtverletzungen richten sich nach § 39 SoHaV.
-5
-Ziehen die Eltern bzw. die Erziehungsberechtigten nach erfolgter Anmeldung und nach Vorliegen der
-notwendigen Unterlagen den Vermittlungsauftrag weniger als einen Monat vor dem gewünschten Eintrittsdatum zurück, können die Vermittlungsstellen die Kosten für den Aufwand im Umfang von CHF
-100 bis CHF 250 in Rechnung stellen.
+Werden Rücklagen ihrem Zweck entfremdet oder stellt die Trägerschaft den familienergänzenden
+Tagesbetreuungsbetrieb in der Übergangszeit gemäss Abs. 3 ein, können die Rücklagen ganz oder teilweise zurückgefordert werden.
 6
-Die Voraussetzungen zur Erhebung von Verzugszinsen, Mahngebühren und Umtriebsgebühren für
-Inkassomassnahmen sowie deren Höhe richten sich nach den Bestimmungen der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
-1
-2
-
-XII. Vollzug
-§ 54
+Das Erziehungsdepartement oder die zuständigen Stellen der Gemeinden regeln die Rückzahlungsmodalitäten.
 1
 
-Das Erziehungsdepartement wird mit dem Vollzug beauftragt.
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2022 in Kraft. Auf den gleichen Zeitpunkt
+wird die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung, TBV) vom 25. November 2008 aufgehoben.
 
-XIII. Widerhandlungen und Rechtsmittelverfahren
-§ 55
-
-Widerhandlungen
-
-Widerhandlungen gegen die Bestimmungen werden gemäss Art. 26 PAVO sowie den Vorschriften
-des kantonalen Übertretungsstrafgesetzes geahndet.
-1
-
-§ 56
-
-Rechtsmittelverfahren bei Verfügungen betreffend Beiträge von Eltern bzw. Erziehungsberechtigten sowie betreffend Gebühren wegen Meldepflichtverletzung
-
-Betroffene Personen von Verfügungen betreffend Beiträge von Eltern bzw. Erziehungsberechtigten
-gemäss dieser Verordnung sowie betreffend Gebühren wegen Meldepflichtverletzung gemäss § 39 SoHaV mit Wohnsitz in der Stadt Basel können nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz)
-vom 22. April 1976 Rekurs an das zuständige Departement erheben.
-2
-Betroffene Personen von Verfügungen betreffend Beiträge von Eltern bzw. Erziehungsberechtigten
-gemäss dieser Verordnung sowie betreffend Gebühren wegen Meldepflichtverletzung gemäss § 39 SoHaV mit Wohnsitz in der Gemeinde Bettingen oder Riehen können gemäss den Bestimmungen der
-Gemeindeordnung Rekurs an den Gemeinderat erheben. Gegen Entscheide des Gemeinderats kann gemäss dem in Abs. 1 genannten Organisationsgesetz Rekurs an den Regierungsrat erhoben werden.
-1
-
-45)
-46)
-
-Aufgehoben am 5. Juli 2016, wirksam seit 10. Juli 2016 (KB 09.07.2016)
-Aufgehoben am 5. Juli 2016, wirksam seit 10. Juli 2016 (KB 09.07.2016)
-
-11
-
-Tagesbetreuungsverordnung
-
-§ 57
-
-815.110
-
-Rechtsmittelverfahren bei Verfügungen betreffend Bewilligungen
-
-Betroffene Personen oder Institutionen können gegen Verfügungen betreffend Bewilligungen gemäss
-Kapitel II dieser Verordnung Rekurs gemäss den Bestimmungen des Organisationsgesetzes an das zuständige Departement erheben.
-1
-
-§ 58
-
-Verfügungsbegründung und Rechtsmittelbelehrung
-
-Die zuständige Behörde kann auf eine Verfügungsbegründung sowie eine Rechtsmittelbelehrung verzichten, wenn die Verfügung den Begehren der Gesuchstellenden voll entspricht und die Gesuchstellenden keine Begründung verlangen.
-1
-
-XIV. Übergangs- und Schlussbestimmungen
-§ 59
-
-Anpassung der Elternbeiträge an die Gesetzgebung der Harmonisierung
-
-Eine Neuberechnung sämtlicher im Zeitpunkt des Wirksamwerdens dieser Verordnung laufender
-Beiträge von Eltern bzw. Erziehungsberechtigten erfolgt innerhalb der von § 28 Abs. 2 SoHaG festge legten Zeitdauer.
-1
-
-§ 60
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung zum Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsverordnung) vom 23. Januar 2007 wird aufgehoben.
-1
-
-§ 61
-1
-
-Wirksamkeit
-
-Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2009 wirksam.
-
-12
+7
