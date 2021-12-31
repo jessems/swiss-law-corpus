@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192736/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211702/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun tar la lescha davart l'assicuranza d'edifizis dal
 chantun Grischun (ordinaziun tar la lescha davart
 l'assicuranza d'edifizis, OAE)
-dals 26-10-2010 (versiun dals 01-01-2021)
+dals 26-10-2010 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -296,35 +296,22 @@ d'edifizis.
 3
 La tariffa da contribuziun importa 25 pertschient dals custs imputabels.
 
+5. Finanziaziun
+Art. 16 *
+
+…
+
+Art. 17 *
+
+…*
+
 5
 
 830.110
-5. Finanziaziun
-Art. 16
+Art. 18 *
 
-Classas d'edifizis
-1. divisiun
-1
-En il rom da la valitaziun uffiziala vegnan ils edifizis dividids areguard il privel da
-donns en las classas d'edifizis A u B. *
-a) * …
-b) * …
-c) * …
-2
 …*
-3
-…*
-Art. 17
-2. classa d'edifizis A *
-1
-Tar la classa d'edifizis A tutgan tut ils edifizis, nua che las paraids da sustegn
-exteriuras da l'edifizi èn combustiblas per maximalmain in terz. *
-Art. 18
-3. classa d'edifizis B *
-1
-Tar la classa d'edifizis B tutgan tut ils ulteriurs edifizis. *
-2
-…*
+
 Art. 19 *
 
 …
@@ -348,16 +335,13 @@ Premias
 1
 Per mintga edifizi vegn calculada ina premia inclusiv la taxa da prevenziun. Ella sa
 cumpona da la premia da basa e d'ina eventuala premia per ristgas elementaras. *
-
-6
-
-830.110
 Art. 22
 2. premia da basa
 1
-La premia da basa importa per mintga 1000 francs da la summa d'assicuranza:
-a) * per la classa d'edifizis A: 28 raps
-b) * per la classa d'edifizis B: 48 raps
+La premia da basa importa 26 raps per mintga 1000 francs da la summa
+d'assicuranza. *
+a) * …
+b) * …
 c) * …
 2
 En la premia da basa è cuntegnida ina taxa da prevenziun da 9 raps per mintga
@@ -378,8 +362,11 @@ c) * …
 …*
 Art. 24 *
 
+6
+
 …
 
+830.110
 Art. 25 *
 
 …
@@ -408,11 +395,7 @@ suenter che la valitaziun uffiziala è avant maun. Sco fin da la construcziun va
 termin da retratga da l'edifizi. *
 2
 Ella vegn calculada a dus terzs da la valur d'assicuranza.
-7
-
-830.110
 3
-
 En cas d'in temp da construcziun da passa 4 onns fa l'assicuranza d'edifizis in quint
 intermediar. Per quest intent po ella incumbensar l'uffizi per la valitaziun
 d'immobiglias da far in'expertisa per eruir la valur da nov e la valur actuala da
@@ -437,7 +420,12 @@ Stimaziun dal donn
 Sche almain la mesadad d'in edifizi è donnegià, vegn il donn stimà a maun da las
 restanzas duvrablas. Per valitar las restanzas duvrablas èsi decisiv, quant enavant che
 las restanzas pudessan vegnir utilisadas per reconstruir in edifizi da medem gener.
+
+7
+
+830.110
 2
+
 L'uffizi per la valitaziun d'immobiglias sustegna l'assicuranza d'edifizis en cas da
 donns mesauns e gronds. El prenda encunter annunzias da donns assicurads da
 l'assicuranza d'edifizis, eruescha quels ed elavurescha ils cas da donns.
@@ -461,10 +449,6 @@ Resalva persunala generala
 1
 En cas da donns elementars sto la proprietaria u il proprietari pajar sez 400 francs
 per mintga cas da donn. *
-
-8
-
-830.110
 Art. 33
 Tschains da l'indemnisaziun per il donn
 1
@@ -481,11 +465,11 @@ Il tschains correspunda al tschains da referenza da l'uffizi federal d'abitaziun
 Art. 34
 Dretg transitoric
 1
-La divisiun dals edifizis en classas d'edifizis tenor las disposiziuns executivas
-vertentas e l'incassament d'ina premia da ristga elementara per edifizi valan fin che
-l'assicuranza d'edifizis fa in nov giudicament da las ristgas. *
+L'incassament d'ina premia da ristga elementara per edifizi tenor las disposiziuns
+executivas vertentas vala fin che l'assicuranza d'edifizis fa in nov giudicament da las
+ristgas. *
 
-9
+8
 
 830.110
 Art. 34a *
@@ -525,9 +509,9 @@ d'edifizis dal chantun Grischun dals 15 da zercladur 20101).
 
 1)
 
-10
-
 1. da schaner 2011
+
+9
 
 830.110
 
@@ -595,6 +579,8 @@ Conclus
 26-09-2017
 26-09-2017
 
+10
+
 Entrada en vigur
 01-01-2011
 01-01-2015
@@ -846,8 +832,6 @@ Publicaziun en la CUL
 2017-033
 2017-033
 
-11
-
 830.110
 Conclus
 26-09-2017
@@ -885,8 +869,13 @@ Conclus
 10-03-2020
 10-03-2020
 10-03-2020
-
-12
+22-06-2021
+22-06-2021
+22-06-2021
+22-06-2021
+22-06-2021
+22-06-2021
+22-06-2021
 
 Entrada en vigur
 01-01-2018
@@ -924,6 +913,13 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2021
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 
 Element
 Art. 13
@@ -961,6 +957,13 @@ Art. 15a al. 1
 Art. 22 al. 1, a)
 Art. 22 al. 1, b)
 Art. 22 al. 2
+Art. 16
+Art. 17
+Art. 18
+Art. 22 al. 1
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 34 al. 1
 
 Modificaziun
 midada dal titel
@@ -997,6 +1000,13 @@ midada
 midada
 midada
 midada
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+aboliziun
+aboliziun
 midada
 
 Publicaziun en la CUL
@@ -1035,6 +1045,15 @@ Publicaziun en la CUL
 2020-006
 2020-006
 2020-006
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+2021-022
+
+11
 
 830.110
 
@@ -1076,6 +1095,7 @@ Art. 15a
 Art. 15a al. 1
 Art. 15b
 Art. 15c
+Art. 16
 Art. 16 al. 1
 Art. 16 al. 1
 Art. 16 al. 1, a)
@@ -1084,7 +1104,9 @@ Art. 16 al. 1, c)
 Art. 16 al. 2
 Art. 16 al. 3
 Art. 17
+Art. 17
 Art. 17 al. 1
+Art. 18
 Art. 18
 Art. 18 al. 1
 Art. 18 al. 2
@@ -1096,11 +1118,10 @@ Art. 20 al. 1, b)
 Art. 20 al. 1, c)
 Art. 20 al. 2
 Art. 21 al. 1
+Art. 22 al. 1
 Art. 22 al. 1, a)
-Art. 22 al. 1, a)
-Art. 22 al. 1, b)
-Art. 22 al. 1, b)
-Art. 22 al. 1, c)
+
+12
 
 Conclus
 26-10-2010
@@ -1139,6 +1160,7 @@ Conclus
 10-03-2020
 26-09-2017
 26-09-2017
+22-06-2021
 25-11-2014
 26-09-2017
 25-11-2014
@@ -1147,6 +1169,10 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
+22-06-2021
+25-11-2014
+25-11-2014
+22-06-2021
 25-11-2014
 25-11-2014
 25-11-2014
@@ -1157,12 +1183,7 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
-25-11-2014
-25-11-2014
-25-11-2014
-10-03-2020
-25-11-2014
-10-03-2020
+22-06-2021
 25-11-2014
 
 Entrada en vigur
@@ -1202,6 +1223,7 @@ Entrada en vigur
 01-01-2021
 01-01-2018
 01-01-2018
+01-01-2022
 01-01-2015
 01-01-2018
 01-01-2015
@@ -1210,6 +1232,10 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2022
+01-01-2015
+01-01-2015
+01-01-2022
 01-01-2015
 01-01-2015
 01-01-2015
@@ -1220,12 +1246,7 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2021
-01-01-2015
-01-01-2021
+01-01-2022
 01-01-2015
 
 Modificaziun
@@ -1265,6 +1286,7 @@ integraziun
 midada
 integraziun
 integraziun
+aboliziun
 midada
 midada
 aboliziun
@@ -1273,23 +1295,22 @@ aboliziun
 aboliziun
 aboliziun
 midada dal titel
+aboliziun
 midada
+midada dal titel
+aboliziun
+midada
+aboliziun
+aboliziun
 midada dal titel
 midada
 aboliziun
 aboliziun
-midada dal titel
-midada
-aboliziun
-aboliziun
 aboliziun
 midada
 midada
 midada
 midada
-midada
-midada
-aboliziun
 
 Publicaziun en la CUL
 2017-033
@@ -1327,6 +1348,7 @@ Publicaziun en la CUL
 2020-006
 2017-033
 2017-033
+2021-022
 2014-032
 2017-033
 2014-032
@@ -1335,6 +1357,10 @@ Publicaziun en la CUL
 2014-032
 2014-032
 2014-032
+2021-022
+2014-032
+2014-032
+2021-022
 2014-032
 2014-032
 2014-032
@@ -1345,18 +1371,17 @@ Publicaziun en la CUL
 2014-032
 2014-032
 2014-032
+2021-022
 2014-032
-2014-032
-2014-032
-2020-006
-2014-032
-2020-006
-2014-032
-
-13
 
 830.110
 Element
+Art. 22 al. 1, a)
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 22 al. 1, b)
+Art. 22 al. 1, b)
+Art. 22 al. 1, c)
 Art. 22 al. 2
 Art. 23 al. 1
 Art. 23 al. 1, a)
@@ -1388,14 +1413,19 @@ Art. 33 al. 1
 Art. 33 al. 2
 Art. 34 al. 1
 Art. 34 al. 1
+Art. 34 al. 1
 Art. 34a
 Art. 34b
 Art. 34b al. 1
 Art. 35 al. 2
 
-14
-
 Conclus
+10-03-2020
+22-06-2021
+25-11-2014
+10-03-2020
+22-06-2021
+25-11-2014
 10-03-2020
 25-11-2014
 25-11-2014
@@ -1427,12 +1457,19 @@ Conclus
 26-09-2017
 30-06-2015
 26-09-2017
+22-06-2021
 25-11-2014
 30-06-2015
 26-09-2017
 26-09-2017
 
 Entrada en vigur
+01-01-2021
+01-01-2022
+01-01-2015
+01-01-2021
+01-01-2022
+01-01-2015
 01-01-2021
 01-01-2015
 01-01-2015
@@ -1464,6 +1501,7 @@ Entrada en vigur
 01-01-2018
 01-01-2016
 01-01-2018
+01-01-2022
 01-01-2015
 01-01-2016
 01-01-2018
@@ -1471,6 +1509,12 @@ Entrada en vigur
 
 Modificaziun
 midada
+aboliziun
+midada
+midada
+aboliziun
+aboliziun
+midada
 midada
 aboliziun
 aboliziun
@@ -1494,6 +1538,7 @@ midada
 integraziun
 aboliziun
 integraziun
+midada
 midada
 midada
 midada
@@ -1507,6 +1552,12 @@ aboliziun
 aboliziun
 
 Publicaziun en la CUL
+2020-006
+2021-022
+2014-032
+2020-006
+2021-022
+2014-032
 2020-006
 2014-032
 2014-032
@@ -1538,7 +1589,10 @@ Publicaziun en la CUL
 2017-033
 2015-020
 2017-033
+2021-022
 2014-032
 2015-020
 2017-033
 2017-033
+
+13
