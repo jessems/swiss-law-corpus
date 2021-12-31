@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Lescha federala dals 13 da december 2002 davart la furmaziun professiunala (LFPr)"
 short: "LFPr"
 lang: "rm"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20210801/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20210801-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la furmaziun professiunala
 
 (LFPr)
 
-dals 13 da december 2002 (versiun dal 1. d’avust 2021)
+dals 13 da december 2002 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -547,7 +547,7 @@ Las contribuziuns pauschalas vegnan pajadas per las suandantas incumbensas:
   - 1. accumpagnament individual spezialisà d’emprendistas e d’emprendists che absolvan furmaziuns fundamentalas professiunalas da dus onns (art. 18 al. 2),
   - 2. mesiras per preparar per la furmaziun fundamentala professiunala (art. 12),
   - 3. scolas professiunalas spezialisadas (art. 21),
-  - 4. curs intermanaschials e curs a lieus da furmaziun cumparegliabels <br> (art. 23),
+  - 4. curs intermanaschials e curs a lieus da furmaziun cumparegliabels (art. 23),
   - 5. instrucziun da furmaziun generala per sa preparar per la maturitad professiunala (art. 25),
   - 6. curs preparatorics per ils examens professiunals federals e per ils examens professiunals federals superiurs (art. 28),
   - 7. furmaziuns en scolas spezialisadas superiuras (art. 29),
@@ -572,7 +572,7 @@ Sco prestaziuns spezialas ch’èn d’in interess public valan particularmain:
 - d. mesiras per meglierar la chapientscha ed il barat tranter las cuminanzas linguisticas (art. 6);
 - e. mesiras che van a favur da regiuns e da gruppas dischavantagiadas (art. 7);
 - f. mesiras per integrar en la furmaziun professiunala giuvenils cun difficultads en scola, cun difficultads socialas u cun difficultads linguisticas (art. 7);
-- g. mesiras per promover da restar e da returnar en la vita professiunala <br> (art. 32 al. 2);
+- g. mesiras per promover da restar e da returnar en la vita professiunala (art. 32 al. 2);
 - h. mesiras per promover la coordinaziun, la transparenza e la qualitad da la purschida da furmaziun supplementara (art. 32 al. 3);
 - i. promoziun d’autras proceduras da qualificaziun (art. 35);
 - j. mesiras che servan a garantir ed ad amplifitgar la purschida da plazzas d’emprendissadi (art. 1 al. 1).
@@ -607,7 +607,7 @@ En il sistem d’infurmaziun elavura el las suandantas datas:
 
 - a. indicaziuns per identifitgar persunas che han survegnì contribuziuns tenor l’artitgel 56*a* alineas 1 e 4;
 - b. indicaziuns per identifitgar absolvents d’examens professiunals federals e d’examens professiunals federals superiurs tenor l’artitgel 28;
-- c. il numer d’assicuranza da las persunas tenor las literas a e b tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^22] davart l’assicuranza per vegls e survivents;
+- c.[^22] ...
 - d. indicaziuns davart la contribuziun survegnida tenor l’artitgel 56*a* alineas 1 e 4;
 - e. indicaziuns davart ils curs preparatorics absolvids;
 - f. indicaziuns davart ils examens professiunals federals ed ils examens professiunals federals superiurs absolvids.
@@ -840,7 +840,7 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^19]: Versiun tenor la cifra II 4 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^20]: Integrà tras la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^21]: Integrà tras la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 5143; BBl 2016 3089).
-[^22]: SR 831.10
+[^22]: Abolì tras la cifra 8 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
 [^23]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^24]: Integrà tras l’art. 36 da la LF dals 25 da sett. 2020 davart la SAFFP, en vigur dapi il 1. d’avust 2021 (AS 2021 414; BBl 2020 661).
 [^25]: Versiun da la segunda frasa tenor la cifra 13 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
@@ -851,6 +851,6 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^30]: Frasa integrada tras la cifra II da la LF dals 17 da dec. 2004, en vigur dapi ils 5 d’oct. 2005 (AS 2005 4635; BBl 2004 145).
 [^31]: Versiun tenor la cifra I 6.2 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
 [^32]: COCF dals 19 da nov. 2003.
-[^33]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2].
+[^33]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2]
 [^34]: [AS 1992 1973]
 [^35]: Las midadas pon vegnir consultadas en il AS 2003 4557.

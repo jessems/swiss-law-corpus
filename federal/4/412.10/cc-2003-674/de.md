@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20210801-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Berufsbildung
 
 (Berufsbildungsgesetz, BBG)
 
-vom 13. Dezember 2002 (Stand am 1. August 2021)
+vom 13. Dezember 2002 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -605,7 +605,7 @@ Es bearbeitet im Informationssystem folgende Daten:
 
 - a. Angaben zur Identifikation von Empfängerinnen und Empfängern der Beiträge nach Artikel 56*a*Absätze 1 und 4;
 - b. Angaben zur Identifikation von Absolventinnen und Absolventen von eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen nach Artikel 28;
-- c. die Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^22] über die Alters- und Hinterlassenenversicherung von den Personen nach den Buchstaben a und b;
+- c.[^22] ...
 - d. Angaben über den empfangenen Beitrag nach Artikel 56*a*Absätze 1 und 4;
 - e. Angaben über die absolvierten vorbereitenden Kurse;
 - f. Angaben über die absolvierten eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen.
@@ -838,7 +838,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^19]: Fassung gemäss Ziff. II 4 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^20]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^21]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
-[^22]: SR 831.10
+[^22]: Aufgehoben durch Anhang Ziff. 8 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^23]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 5143; BBl 2016 3089).
 [^24]: Eingefügt durch Art. 36 des EHB-Gesetzes vom 25. Sept. 2020, in Kraft seit 1. Aug. 2021 (AS 2021 414; BBl 2020 661).
 [^25]: Fassung des zweiten Satzes gemäss Anhang Ziff. 13 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
@@ -849,6 +849,6 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^30]: Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005 (AS 2005 4635; BBl 2004 145).
 [^31]: Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 [^32]: BRB vom 19. Nov. 2003
-[^33]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2]
+[^33]: [AS 1979 1687;1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2]
 [^34]: [AS 1992 1973]
 [^35]: Die Änderungen können unter AS 2003 4557 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20210801-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la formation professionnelle
 
 (LFPr)
 
-du 13 décembre 2002 (Etat le 1<sup>er</sup> août 2021)
+du 13 décembre 2002 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -613,7 +613,7 @@ Il traite les données suivantes dans le système d’information:
 
 - a. les données permettant d’identifier les bénéficiaires des subventions visés à l’art. 56*a*, al. 1 et 4;
 - b. les données permettant d’identifier les personnes ayant passé des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs au sens de l’art. 28;
-- c. le numéro AVS des personnes visées aux let. a et b, conformément à l’art. 50*c*de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^23];
+- c.[^23] …
 - d. les données relatives à la subvention reçue en vertu de l’art. 56*a*, al. 1 et 4;
 - e. les données relatives aux cours préparatoires qui ont été suivis;
 - f. les données relatives aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs qui ont été passés.
@@ -827,33 +827,33 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 [^1]: RS 101
 [^2]: FF 2000 5256
-[^3]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 16 déc. 2016 (Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171; FF 2013 2131, 2016 2665).
+[^3]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2016 (Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171; FF 2013 2131, 2016 2665).
 [^4]: RS 220
 [^5]: RS 415.0
 [^6]: Nouvelle teneur selon l’art. 34 ch. 3 de la LF du 17 juin 2011 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
 [^7]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Introduit par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles (RO 2004 4929; FF 2003 7047). Abrogé par le ch. 4 de l’annexe à la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^8]: Introduit par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles (RO 2004 4929; FF 2003 7047). Abrogé par l’annexe ch. 4 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^9]: RS 170.512
 [^10]: Phrase introduite par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
 [^11]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
 [^12]: RS 837.0
-[^13]: Abrogé par le ch. II 2 de l’annexe à la L du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103; FF 2009 4067).
+[^13]: Abrogé par l’annexe ch. II 2 de la L du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103; FF 2009 4067).
 [^14]: Nouvelle teneur selon l’art. 36 de la L du 25 sept. 2020 sur la HEFP, en vigueur depuis le 1er août 2021 (RO 2021 414; FF 2020 641).
 [^15]: RS 412.106
-[^16]: Introduit par le ch. 1 de l’annexe à la LF du 18 juin 2010 (RO 2010 5003; FF 2009 6525). Abrogé par l’art. 36 de la L du 25 sept. 2020 sur la HEFP, avec effet au 1er août 2021 (RO 2021 414; FF 2020 641).
+[^16]: Introduit par l’annexe ch. 1 de la LF du 18 juin 2010 (RO 2010 5003; FF 2009 6525). Abrogé par l’art. 36 de la L du 25 sept. 2020 sur la HEFP, avec effet au 1er août 2021 (RO 2021 414; FF 2020 641).
 [^17]: RS 837.0
 [^18]: Introduite par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
 [^19]: Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 [^20]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
 [^21]: Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
 [^22]: Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
-[^23]: RS 831.10
+[^23]: Abrogée par l’annexe ch. 8 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^24]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
 [^25]: Introduit par l’art. 36 de la L du 25 sept. 2020 sur la HEFP, en vigueur depuis le 1er août 2021 (RO 2021 414; FF 2020 641).
-[^26]: Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^26]: Nouvelle teneur de la phrase selon l’annexe ch. 13 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^27]: RS 221.215.311
-[^28]: Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^29]: Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^28]: Nouvelle teneur selon l’annexe ch. 35 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^29]: Abrogées par l’annexe ch. 35 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^30]: RS 241
 [^31]: Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005 (RO 2005 4635; FF 2004 117).
 [^32]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
