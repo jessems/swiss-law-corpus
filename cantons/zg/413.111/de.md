@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/2023/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/2282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung
 
-Vom 5. Juni 2012 (Stand 1. Januar 2020)
+Vom 5. Juni 2012 (Stand 1. Januar 2022)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
@@ -106,6 +106,10 @@ verfügt:
 
 <sup>10</sup> In Grenz- und Spezialfällen entscheidet das Amt über die Aufnahme.
 
+###### § 7a \* Genehmigung von Praktika in Kindertagesstätten
+
+<sup>1</sup> Berufsvorbereitende Praktika in Kindertagesstätten, die länger als sechs Monate dauern, bedürfen einer Genehmigung durch das Amt für Berufsbildung. Für die Berechnung der Dauer werden alle berufsvorbereitenden Praktika der Praktikantin bzw. des Praktikanten in Kindertagesstätten zusammengezählt. Das Amt für Berufsbildung regelt die Genehmigungsvoraussetzungen in einer Wegleitung.
+
 ###### § 8 Kostenübernahme beim Berufsabschluss für Erwachsene und bei der höheren Berufsbildung \*
 
 <sup>1</sup> Der aktuelle Wohnsitzkanton übernimmt die Kosten einer Nachholbildung oder Validierung von Bildungsleistungen gemäss Art. 31 und Art. 32 der Berufsbildungsverordnung[^3].
@@ -158,6 +162,7 @@ GS 31, 531
 | 28.11.2019 | 01.01.2020 | § 9a | eingefügt | GS 2019/064 |
 | 28.11.2019 | 01.01.2020 | § 10 | aufgehoben | GS 2019/064 |
 | 28.11.2019 | 01.01.2020 | § 11 | aufgehoben | GS 2019/064 |
+| 04.11.2021 | 01.01.2022 | § 7a | eingefügt | GS 2021/064 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -179,6 +184,7 @@ GS 31, 531
 | § 7 Abs. 8 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/064 |
 | § 7 Abs. 9 | 06.09.2013 | 01.08.2013 | geändert | GS 2013/055 |
 | § 7 Abs. 9 | 28.11.2019 | 01.01.2020 | geändert | GS 2019/064 |
+| § 7a | 04.11.2021 | 01.01.2022 | eingefügt | GS 2021/064 |
 | § 8 | 28.11.2019 | 01.01.2020 | Titel geändert | GS 2019/064 |
 | § 8 Abs. 2 | 28.11.2019 | 01.01.2020 | eingefügt | GS 2019/064 |
 | § 8 Abs. 3 | 28.11.2019 | 01.01.2020 | eingefügt | GS 2019/064 |
