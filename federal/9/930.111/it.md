@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/348"
 title: "Ordinanza del 19 maggio 2010 sulla sicurezza dei prodotti (OSPro)"
 short: "OSPro"
 lang: "it"
-version: "2018-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20180421/it/xml/fedlex-data-admin-ch-eli-cc-2010-348-20180421-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-348-20220101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla sicurezza dei prodotti
 
 (OSPro)
 
-del 19 maggio 2010 (Stato 21 aprile 2018)
+del 19 maggio 2010 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 4 capoverso 1, 7, 9 e 14 capoverso 1 della legge federale<br>del 12 giugno 2009[^1] sulla sicurezza dei prodotti (LSPro);<br>in esecuzione della legge federale del 6 ottobre 1995[^2] sugli ostacoli tecnici<br>al commercio (LOTC),
+visti gli articoli 4 capoverso 1, 7, 9 e 14 capoverso 1 della legge federale <br>del 12 giugno 2009[^1] sulla sicurezza dei prodotti (LSPro);<br>in esecuzione della legge federale del 6 ottobre 1995[^2] <br>sugli ostacoli tecnici al commercio (LOTC),
 
 ordina:
 
@@ -32,7 +32,7 @@ La presente ordinanza fissa:
 
 - a. prescrizioni generali sull’esecuzione della LSPro;
 - b. prescrizioni sull’immissione in commercio, applicabili ai prodotti a titolo sussidiario per quanto non siano state stabilite prescrizioni specifiche secondo l’articolo 4 LSPro o secondo prescrizioni di legge analoghe sulla sicurezza dei prodotti;
-- c.[^3] ...
+- c.[^3] …
 - d.
   prescrizioni sulla sorveglianza del mercato dei seguenti prodotti:
   - 1. macchine,
@@ -112,7 +112,7 @@ La dichiarazione di conformità certifica che:
 
 Le lingue ufficiali svizzere ai sensi degli articoli 8–10 sono il tedesco, il francese e l’italiano.
 
-# Sezione 4: ...
+# Sezione 4: …
 
 ###### Art. 12 a 18[^4]
 
@@ -150,7 +150,7 @@ Il controllo del rispetto delle prescrizioni sull’immissione in commercio spet
 
 <sup>3</sup> Il DEFR può chiedere la collaborazione di altre autorità e organizzazioni e concludere con essi accordi in tal senso.
 
-<sup>4</sup> Gli organi di controllo possono chiedere all’Amministrazione federale delle dogane, per un determinato periodo, informazioni sull’importazione di prodotti designati con precisione.
+<sup>4</sup> Gli organi di controllo possono chiedere all’Ufficio federale della dogana e della sicurezza dei confini[^13], per un determinato periodo, informazioni sull’importazione di prodotti designati con precisione.
 
 ###### Art. 22 Compiti e competenze degli organi di controllo
 
@@ -194,7 +194,7 @@ Gli organi di controllo ordinano le misure necessarie secondo l’articolo 10 ca
 
 ###### Art. 23 Procedura degli organi di controllo
 
-La legge federale del 20 dicembre 1968[^13] sulla procedura amministrativa si applica parimenti agli organi di controllo non sottoposti al diritto pubblico.
+La legge federale del 20 dicembre 1968[^14] sulla procedura amministrativa si applica parimenti agli organi di controllo non sottoposti al diritto pubblico.
 
 ###### Art. 24 Coordinamento e informazione degli organi di controllo
 
@@ -231,7 +231,7 @@ Le autorità riscuotono emolumenti per:
 I seguenti emolumenti sono calcolati in funzione del dispendio di tempo:
 
 - a. gli emolumenti secondo l’articolo 27;
-- b. gli emolumenti per la designazione e i controlli di organismi di valutazione della conformità secondo gli articoli 24–33 OAccD[^14] in relazione a prodotti conformemente alla presente sezione.
+- b. gli emolumenti per la designazione e i controlli di organismi di valutazione della conformità secondo gli articoli 24–33 OAccD[^15] in relazione a prodotti conformemente alla presente sezione.
 
 <sup>2</sup> La tariffa oraria ammonta a 200 franchi.
 
@@ -239,7 +239,7 @@ I seguenti emolumenti sono calcolati in funzione del dispendio di tempo:
 
 ###### Art. 29 Applicabilità dell’ordinanza generale sugli emolumenti
 
-<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^15] sugli emolumenti (OgeEm).
+<sup>1</sup> Se la presente ordinanza non dispone altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^16] sugli emolumenti (OgeEm).
 
 <sup>2</sup> Per i controlli e le decisioni degli organi di controllo secondo l’articolo 20 si applicano per analogia gli articoli 2 e 6–14 OgeEm.
 
@@ -269,15 +269,15 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza del 12 giugno 1995[^16] sulla sicurezza delle installazioni e degli apparecchi tecnici;
-- 2. ordinanza del DFE del 12 giugno 1995[^17] sulle procedure di valutazione della conformità di apparecchi a gas e dispositivi di protezione individuale;
-- 3. ordinanza del DFE del 16 giugno 2006[^18] concernente gli emolumenti per le installazioni e gli apparecchi tecnici.
+- 1. ordinanza del 12 giugno 1995[^17] sulla sicurezza delle installazioni e degli apparecchi tecnici;
+- 2. ordinanza del DFE del 12 giugno 1995[^18] sulle procedure di valutazione della conformità di apparecchi a gas e dispositivi di protezione individuale;
+- 3. ordinanza del DFE del 16 giugno 2006[^19] concernente gli emolumenti per le installazioni e gli apparecchi tecnici.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^19]
+…[^20]
 
 [^1]: RS 930.11
 [^2]: RS 946.51
@@ -286,15 +286,16 @@ Le ordinanze qui appresso sono modificate come segue:
 [^5]: RS 819.14
 [^6]: [RU 1999 1875, 2000 187 art. 22 cpv. 1 n. 6, 2005 4265, 2008 1785 all. 2 n. 2, 2010 2583 all. 4 n. II 7, 2011 1755 n. III. RU 2016 219 art. 9]. Vedi ora l’O del 25 nov. 2015 (RS 930.112).
 [^7]: RS 930.116.Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 21 apr. 2018.
-[^8]: [RU 2003 38, 2010 2583 all. 4 n. II 5, 2015 1903 all. 6 n. 6. RU 2016 233 art. 7 cpv. 1]. Vedi ora l’O del 25 nov. 2016 (RS 930.114).
-[^9]: [RU 2003 107, 2010 2583 all n. II 6. RU 2016 227 art. 7]. Vedi ora l’O sui recipienti a pressione del 25 nov. 2015 (RS 930.113).
-[^10]: RS 930.115.Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 21 apr. 2018.
+[^8]: [RU 2003 38; 2010 2583 all. 4 n. II 5; 2015 1903 all. 6 n. 6. RU 2016 233 art. 7 cpv. 1]. Vedi ora l’O del 25 nov. 2016 (RS 930.114).
+[^9]: [RU 2003 107; 2010 2583 all n. II 6. RU 2016 227 art. 7]. Vedi ora l’O sui recipienti a pressione del 25 nov. 2015 (RS 930.113).
+[^10]: RS 930.115. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 21 apr. 2018.
 [^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^12]: RS 822.11
-[^13]: RS 172.021
-[^14]: RS 946.512
-[^15]: RS 172.041.1
-[^16]: [RU 1995 2770,1996 1867, 2000 187, 2002 853, 2008 1785 all. 2 n. 1]
-[^17]: [RU 1995 2783, 2009 2571]
-[^18]: [RU 2006 2681]
-[^19]: Le mod. possono essere consultate alla RU 2010 2583.
+[^13]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^14]: RS 172.021
+[^15]: RS 946.512
+[^16]: RS 172.041.1
+[^17]: [RU 1995 2770;1996 1867; 2000 187; 2002 853; 2008 1785 all. 2 n. 1]
+[^18]: [RU 1995 2783; 2009 2571]
+[^19]: [RU 2006 2681]
+[^20]: Le mod. possono essere consultate alla RU 2010 2583.
