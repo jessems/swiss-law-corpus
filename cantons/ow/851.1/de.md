@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.1/versions/1371/show_as_json"
+version: "2022-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.1/versions/1694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum Krankenversicherungsgesetz
 
-vom 28.01.1999 (Stand 01.01.2020)
+(EG KVG)
+
+vom 28.01.1999 (Stand 01.01.2022)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -56,6 +58,12 @@ beschliesst:
 ###### Art. 4 Zuweisung
 
 <sup>1</sup> Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen, werden von der Einwohnergemeinde unverzüglich einem Versicherer zugewiesen.
+
+# 2a. Spital- und Pflegeheimplanung \*
+
+###### Art. 4a \* Spital- und Pflegeheimplanung
+
+<sup>1</sup> Der Kanton gewährleistet eine bedarfsgerechte, wirksame und wirtschaftliche Versorgung der Kantonseinwohner und -einwohnerinnen in Spitälern, Geburtshäusern und Pflegeheimen innerhalb und ausserhalb des Kantons.
 
 # 3. Rechtsschutz
 
@@ -107,7 +115,8 @@ geändert durch
 - das Gesetz über die Justizreformvom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 15. und OGS 2010, 41),
 - Nachtrag vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011(OGS 2011, 10 und 17)
 - Nachtrag vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32),
-- Nachtrag vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 39)
+- Nachtrag vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 39),
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
 
 Der Nachtrag vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
@@ -136,6 +145,8 @@ OGS 1999, 64
 | 25.04.2013 | 01.01.2014 | Art. 2 Abs. 3 | geändert | OGS 2013, 27 |
 | 28.06.2019 | 01.01.2020 | Art. 2 Abs. 3 | geändert | OGS 2019, 28 |
 | 28.06.2019 | 01.01.2020 | Art. 2 Abs. 5 | eingefügt | OGS 2019, 28 |
+| 25.06.2021 | 01.01.2022 | Titel 2a. | eingefügt | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Art. 4a | eingefügt | OGS 2021, 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -157,6 +168,8 @@ OGS 1999, 64
 | Art. 2 Abs. 3 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 28 |
 | Art. 2 Abs. 4 | 27.01.2011 | 01.01.2011 | geändert | OGS 2011, 10 |
 | Art. 2 Abs. 5 | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 28 |
+| Titel 2a. | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
+| Art. 4a | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
 | Art. 5 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 5 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 6 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
