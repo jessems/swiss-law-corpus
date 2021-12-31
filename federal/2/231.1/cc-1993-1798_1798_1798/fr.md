@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Loi fédérale du 9 octobre 1992 sur le droit d'auteur et les droits voisins (Loi sur le droit d'auteur, LDA)"
 short: "LDA"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20200401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le droit d’auteur et les droits voisins
 
 (Loi sur le droit d’auteur, LDA)**<sup>[^1]∗</sup>****[^2]**
 
-du 9 octobre 1992 (Etat le 1<sup>er</sup> avril 2020)
+du 9 octobre 1992 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -773,9 +773,9 @@ La surveillance des sociétés de gestion incombe à l’IPI.
 
 ###### Art. 53 Étendue de la surveillance
 
-<sup>1</sup> L’IPI contrôle l’activité des sociétés de gestion et veille à ce qu’elles s’acquittent de leurs obligations. Elle examine leur rapport d’activité et l’approuve.
+<sup>1</sup> L’IPI contrôle l’activité des sociétés de gestion et veille à ce qu’elles s’acquittent de leurs obligations. Il examine leur rapport d’activité et l’approuve.
 
-<sup>2</sup> Elle peut édicter des instructions sur l’obligation de renseigner (art. 50).
+<sup>2</sup> Il peut édicter des instructions sur l’obligation de renseigner (art. 50).
 
 <sup>3</sup> Pour exercer ses attributions, l’IPI peut aussi faire appel à des personnes étrangères à l’administration fédérale; ces personnes sont soumises à l’obligation de garder le secret.
 
@@ -990,33 +990,33 @@ La procédure de recours devant le Tribunal administratif fédéral est régie p
 - c. le délai fixé par le Tribunal administratif fédéral pour le dépôt d’une réponse est de 30 jours au plus; ce délai ne peut pas être prolongé;
 - d. un échange ultérieur d’écritures au sens de l’art. 57, al. 2, PA n’a lieu qu’exceptionnellement.[^95]
 
-## Chapitre 4 Intervention de l’Administration fédérale des douanes[^96]
+## Chapitre 4 Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^96]
 
 ###### Art. 75[^97] Dénonciation de produits suspects
 
-<sup>1</sup> L’Administration fédérale des douanes (AFD) est habilitée à informer les titulaires de droits d’auteur ou de droits voisins et les sociétés de gestion agréées lorsqu’il y a lieu de soupçonner que l’importation, l’exportation ou le transit de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins sont imminents.[^98]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer les titulaires de droits d’auteur ou de droits voisins et les sociétés de gestion agréées lorsqu’il y a lieu de soupçonner que l’importation, l’exportation ou le transit de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins sont imminents.[^98]
 
-<sup>2</sup> Dans ce cas, l’AFD[^99] est habilitée à retenir les produits pendant trois jours ouvrables afin de permettre aux personnes habilitées de déposer une demande au sens de l’art. 76, al. 1.
+<sup>2</sup> Dans ce cas, l’OFDF[^99] est habilité à retenir les produits pendant trois jours ouvrables afin de permettre aux personnes habilitées de déposer une demande au sens de l’art. 76, al. 1.
 
 ###### Art. 76 Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire de droits d’auteur ou de droits voisins, le preneur de licence qui a qualité pour agir ou une société de gestion agréée ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins ou leur sortie sont imminentes, ils peuvent demander par écrit à l’AFD de refuser la mainlevée de ces produits.[^100]
+<sup>1</sup> Lorsque le titulaire de droits d’auteur ou de droits voisins, le preneur de licence qui a qualité pour agir ou une société de gestion agréée ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces produits.[^100]
 
-<sup>2</sup> Le requérant fournira à l’AFD toutes les indications dont celle-ci a besoin pour statuer sur sa demande. Il lui remettra notamment une description précise des produits.
+<sup>2</sup> Le requérant fournira à l’OFDF toutes les indications dont celui-ci a besoin pour statuer sur sa demande. Il lui remettra notamment une description précise des produits.
 
-<sup>3</sup> L’AFD statue définitivement sur la demande. Elle peut percevoir un émolument pour couvrir les frais administratifs.[^101]
+<sup>3</sup> L’OFDF statue définitivement sur la demande. Il peut percevoir un émolument pour couvrir les frais administratifs.[^101]
 
 ###### Art. 77[^102] Rétention des produits
 
-<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 76, al. 1, l’AFD a des raisons fondées de soupçonner que l’introduction dans le territoire douanier suisse de produits ou leur sortie contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins, elle en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^103]
+<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 76, al. 1, l’OFDF a des raisons fondées de soupçonner que l’introduction dans le territoire douanier suisse de produits ou leur sortie contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^103]
 
-<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, elle retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
+<sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, il retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
 
-<sup>3</sup> Si les circonstances le justifient, elle peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
+<sup>3</sup> Si les circonstances le justifient, il peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
 
 ###### Art. 77a[^104] Échantillons
 
-<sup>1</sup> Sur demande, l’AFD est habilitée, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
+<sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
 
 <sup>2</sup> Le requérant supporte les frais liés au prélèvement et à l’envoi des échantillons.
 
@@ -1024,17 +1024,17 @@ La procédure de recours devant le Tribunal administratif fédéral est régie p
 
 ###### Art. 77b[^105] Protection des secrets de fabrication ou d’affaires
 
-<sup>1</sup> En même temps que la communication visée à l’art. 77, al. 1, l’AFD informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 77*a*, al. 1 de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
+<sup>1</sup> En même temps que la communication visée à l’art. 77, al. 1, l’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 77*a*, al. 1 de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
 
 <sup>2</sup> Le déclarant, le possesseur ou le propriétaire des produits peut demander d’assister à l’examen afin de protéger ses secrets de fabrication ou d’affaires.
 
-<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’AFD peut refuser la remise d’échantillons.
+<sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’OFDF peut refuser la remise d’échantillons.
 
 ###### Art. 77c[^106] Demande de destruction des produits
 
-<sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 76, al. 1, le requérant peut deman-der par écrit à l’AFD la destruction des produits.
+<sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 76, al. 1, le requérant peut deman-der par écrit à l’OFDF la destruction des produits.
 
-<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’AFD en informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de l’information visée à l’art. 77, al. 1.
+<sup>2</sup> Lorsqu’une demande de destruction est déposée, l’OFDF en informe le déclarant, le possesseur ou le propriétaire des produits dans le cadre de l’information visée à l’art. 77, al. 1.
 
 <sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 77, al. 2 et 3 pour l’obtention de mesures provisionnelles.
 
@@ -1046,7 +1046,7 @@ La procédure de recours devant le Tribunal administratif fédéral est régie p
 
 ###### Art. 77e[^108] Moyens de preuve
 
-Avant la destruction des produits, l’AFD prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
+Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
 ###### Art. 77f[^109] Dommages-intérêts
 
@@ -1062,7 +1062,7 @@ Avant la destruction des produits, l’AFD prélève des échantillons et les co
 
 ###### Art. 77h[^111] Déclaration de responsabilité et dommages-intérêts
 
-<sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’AFD peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, elle peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
+<sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
 <sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des produits et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
 
@@ -1134,7 +1134,7 @@ Date de l’entrée en vigueur:[^118] 1<sup>er</sup> juillet 1993<br>Art. 74, al
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2421; FF 2006 3263).
 [^3]: RS 101
-[^4]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^4]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 [^5]: FF 1989 III 465
 [^6]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
 [^7]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
@@ -1188,7 +1188,7 @@ Date de l’entrée en vigueur:[^118] 1<sup>er</sup> juillet 1993<br>Art. 74, al
 [^55]: Introduite par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2421; FF 2006 3263).
 [^56]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
 [^57]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2421; FF 2006 3263).
-[^58]: Nouvelle expression selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
+[^58]: Nouvelle expression selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
 [^59]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
 [^60]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
 [^61]: Nouvelle expression selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559). Il n’a été tenu compte de cette mod. que dans les dispositions mentionnées dans le RO.
@@ -1198,54 +1198,54 @@ Date de l’entrée en vigueur:[^118] 1<sup>er</sup> juillet 1993<br>Art. 74, al
 [^65]: RS 172.021
 [^66]: Nouvelle expression selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559). Il a été tenu compte de cette mod. dans tout le texte.
 [^67]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^68]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^68]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^69]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, (RO 2008 2497; FF 2006 3263). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
 [^70]: RS 220
-[^71]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^72]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^71]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^72]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^73]: Abrogé par le ch. II 9 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^74]: Nouvelle teneur selon le ch. II 9 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^75]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^76]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^75]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^76]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^77]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^78]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^79]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^80]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^81]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^80]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^81]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^82]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^83]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^84]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^85]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^86]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^87]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^87]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^88]: RS 313.0
-[^89]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^89]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^90]: RS 311.0
 [^91]: RS 313.0
-[^92]: Nouvelle teneur selon le ch. 19 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^92]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^93]: RS 173.32
 [^94]: RS 172.021
 [^95]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^96]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^97]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^98]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^99]: Nouvelle expression selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559). Il a été tenu compte de cette mod. dans tout le texte.
-[^100]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^101]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^102]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^103]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^104]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^105]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^106]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^107]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^108]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^109]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^110]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^111]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^96]: Nouvelle teneur selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^97]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^98]: Nouvelle teneur selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^99]: Nouvelle expression selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^100]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^101]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^102]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^103]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^104]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^105]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^106]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^107]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^108]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^109]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^110]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^111]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^112]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
 [^113]: [RS 2 807; RO 1955 877]
 [^114]: [RS 2 824]
 [^115]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^116]: Introduit par le ch. 1 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^116]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^117]: [RS 2 824]
 [^118]: ACF du 26 avr. 1993
