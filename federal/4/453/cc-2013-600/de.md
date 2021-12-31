@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES)"
 short: "BGCITES"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20170501/de/xml/fedlex-data-admin-ch-eli-cc-2013-600-20170501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Verkehr mit Tieren und Pflanzen <br>geschützter Arten
 
 (BGCITES)
 
-vom 16. März 2012 (Stand am 1. Mai 2017)
+vom 16. März 2012 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -299,9 +299,9 @@ In schweren Fällen ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Gelds
 
 ###### Art. 27 Strafverfolgung
 
-<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^6] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^7] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^8] über das Verwaltungsstrafrecht.
+<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^6] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^7] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^8] über das Verwaltungsstrafrecht.[^9]
 
-<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^9], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^10], das Landwirtschaftsgesetz vom 29. April 1998[^11], das Tierseuchengesetz vom 1. Juli 1966[^12], das Jagdgesetz vom 20. Juni 1986[^13] oder das Bundesgesetz vom 21. Juni 1991[^14] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^15]
+<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^10], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^11], das Landwirtschaftsgesetz vom 29. April 1998[^12], das Tierseuchengesetz vom 1. Juli 1966[^13], das Jagdgesetz vom 20. Juni 1986[^14] oder das Bundesgesetz vom 21. Juni 1991[^15] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^16]
 
 <sup>3</sup> Die Strafverfolgung von Übertretungen verjährt in fünf Jahren, die Strafe für eine Übertretung in vier Jahren.
 
@@ -321,7 +321,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz ist in Anhan
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2013[^16]
+Datum des Inkrafttretens: 1. Oktober 2013[^17]
 
 Anhang 1
 
@@ -331,15 +331,15 @@ Anhang 1
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^17]
+...[^18]
 
 Anhang 2
 
 (Art. 29)
 
-# Koordination mit dem Tierseuchengesetz vom 1. Juli 1966<sup>[^18]</sup> (TSG)
+# Koordination mit dem Tierseuchengesetz vom 1. Juli 1966<sup>[^19]</sup> (TSG)
 
-…[^19]
+...[^20]
 
 [^1]: SR 101
 [^2]: SR 0.453
@@ -349,14 +349,15 @@ Anhang 2
 [^6]: SR 631.0
 [^7]: SR 641.20
 [^8]: SR 313.0
-[^9]: SR 455
-[^10]: SR 817.0
-[^11]: SR 910.1
-[^12]: SR 916.40
-[^13]: SR 922.0
-[^14]: SR 923.0
-[^15]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^16]: BRB vom 4. Sept. 2013
-[^17]: Die Änd. können unter AS 2013 3095 konsultiert werden.
-[^18]: SR 916.40
-[^19]: Die Änd. kann unter AS 2013 3095 konsultiert werden.
+[^9]: Fassung gemäss Ziff. I 10 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^10]: SR 455
+[^11]: SR 817.0
+[^12]: SR 910.1
+[^13]: SR 916.40
+[^14]: SR 922.0
+[^15]: SR 923.0
+[^16]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^17]: BRB vom 4. Sept. 2013
+[^18]: Die Änd. können unter AS 2013 3095 konsultiert werden.
+[^19]: SR 916.40
+[^20]: Die Änd. kann unter AS 2013 3095 konsultiert werden.

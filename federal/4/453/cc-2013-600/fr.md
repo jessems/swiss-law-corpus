@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES)"
 short: "LCITES"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-2013-600-20170501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur la circulation des espèces de faune et de flore protég
 
 (Loi sur les espèces protégées, LCITES)
 
-du 16 mars 2012 (Etat le 1<sup>er</sup> mai 2017)
+du 16 mars 2012 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -146,7 +146,7 @@ En cas d’infraction prouvée à la CITES et sur recommandation des organes de 
 
 <sup>1</sup> Les organes de contrôle peuvent vérifier la provenance et l’origine des spécimens d’espèces protégées et la légalité de leur circulation.
 
-<sup>2</sup> A cette fin, ils ont accès, avec ou sans préavis, à tous les locaux et à toutes les installations qui abritent ces spécimens ou qui sont soupçonnés d’en abriter.
+<sup>2</sup> À cette fin, ils ont accès, avec ou sans préavis, à tous les locaux et à toutes les installations qui abritent ces spécimens ou qui sont soupçonnés d’en abriter.
 
 <sup>3</sup> Ils peuvent consulter les registres des spécimens et prélever des échantillons afin d’identifier les spécimens.
 
@@ -222,7 +222,7 @@ Les autorités fédérales chargées de l’exécution de la présente loi et de
 
 <sup>2</sup> Le comité d’experts est l’équivalent de l’autorité scientifique définie dans la CITES.
 
-# Section 4 Emoluments et coûts
+# Section 4 Émoluments et coûts
 
 ###### Art. 20
 
@@ -299,9 +299,9 @@ Dans les cas graves, la peine est une peine privative de liberté de trois ans a
 
 ###### Art. 27 Poursuite pénale
 
-<sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^6] ou à la loi du 12 juin 2009 sur la TVA[^7], l’Administration fédérale des douanes poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^8].
+<sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^6] ou à la loi du 12 juin 2009 sur la TVA[^7], l’Office fédéral de la douane et de la sécurité des frontières poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^8].[^9]
 
-<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^9], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^10], à la loi du 29 avril 1998 sur l’agriculture[^11], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^12], à la loi du 20 juin 1986 sur la chasse[^13] ou à la loi fédérale du 21 juin 1991 sur la pêche[^14] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^15]
+<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^10], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^11], à la loi du 29 avril 1998 sur l’agriculture[^12], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^13], à la loi du 20 juin 1986 sur la chasse[^14] ou à la loi fédérale du 21 juin 1991 sur la pêche[^15] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^16]
 
 <sup>3</sup> La poursuite pénale d’une contravention se prescrit par cinq ans, la peine pour une contravention, par quatre ans.
 
@@ -321,7 +321,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^16]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^17]
 
 Annexe 1
 
@@ -331,15 +331,15 @@ Annexe 1
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-…[^17]
+...[^18]
 
 Annexe 2
 
 (art. 29)
 
-# Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^18]
+# Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^19]
 
-…[^19]
+...[^20]
 
 [^1]: RS 101
 [^2]: RS 0.453
@@ -349,14 +349,15 @@ Annexe 2
 [^6]: RS 631.0
 [^7]: RS 641.20
 [^8]: RS 313.0
-[^9]: RS 455
-[^10]: RS 817.0
-[^11]: RS 910.1
-[^12]: RS 916.40
-[^13]: RS 922.0
-[^14]: RS 923.0
-[^15]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^16]: ACF du 4 sept. 2013
-[^17]: Les mod. peuvent être consultées au RO 2013 3095.
-[^18]: RS 916.40
-[^19]: La mod. peut être consultée au RO 2013 3095.
+[^9]: Nouvelle teneur selon le ch. I 10 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^10]: RS 455
+[^11]: RS 817.0
+[^12]: RS 910.1
+[^13]: RS 916.40
+[^14]: RS 922.0
+[^15]: RS 923.0
+[^16]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^17]: ACF du 4 sept. 2013
+[^18]: Les mod. peuvent être consultées au RO 2013 3095.
+[^19]: RS 916.40
+[^20]: La mod. peut être consultée au RO 2013 3095.
