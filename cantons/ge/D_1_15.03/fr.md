@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 1 15.03"
 title: "Règlement relatif aux taux d'intérêt de la caisse des consignations"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201252/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31239"
 format: "pdf"
 ---
 
 rsGE D 1 15.03: Règlement relatif aux taux d'intérêt de la caisse des consignations ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement relatif aux taux
 d'intérêt de la caisse des
@@ -27,10 +28,10 @@ du 4 décembre 2013
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 2 de la loi sur la caisse des consignations de l'Etat, du 9 juillet 1817,
 arrête :
-Art. 1(7)
+Art. 1(8)
 Taux d'intérêt pour espèces déposées en francs suisses
 Le taux d'intérêt applicable aux espèces déposées en francs suisses à la caisse des consignations de l'Etat est
-fixé à 0,00% pour l'année 2021.
+fixé à 0,00% pour l'année 2022.
 Art. 2
 Taux d'intérêt pour espèces déposées en monnaies étrangères
 Le taux d'intérêt applicable aux espèces déposées en monnaies étrangères à la caisse des consignations de
@@ -58,6 +59,7 @@ Modifications :
 5. n.t. : 1
 6. n.t. : 1
 7. n.t. : 1
+8. n.t. : 1
 
 Date
 d'adoption
@@ -76,6 +78,7 @@ vigueur
 05.12.2018
 18.12.2019
 09.12.2020
+15.12.2021
 
 25.02.2015
 01.01.2016
@@ -84,5 +87,6 @@ vigueur
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
