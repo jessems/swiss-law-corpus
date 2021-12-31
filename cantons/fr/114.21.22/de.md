@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.22"
 title: "Verordnung über die Durchführung eines Pilotversuchs für die elektronische Umzugsmeldung"
 lang: "de"
-version: "2021-02-23"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.22/versions/6776/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.22/versions/7102/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33397"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Durchführung eines Pilotversuchs für die elektronische Umzugsmeldung
 
-vom 23.02.2021 (Fassung in Kraft getreten am 23.02.2021)
+vom 23.02.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -127,7 +127,7 @@ beschliesst:
 
 <sup>1</sup> Die Datensicherheit wird gemäss Artikel 18 des Gesetzes vom 25. November 1994 über den Datenschutz (DSchG) mit einem Vertrag zwischen dem Staat Freiburg und eOperations Schweiz AG sichergestellt.
 
-<sup>2</sup> Im Falle eines Datenlecks oder einer Funktionsstörung informiert eOperations Schweiz AG sofort das Amt für Informatik und Telekommunikation (ITA). Das ITA informiert seinerseits unverzüglich die SJD und die kantonale Behörde für Öffentlichkeit und Datenschutz.
+<sup>2</sup> Im Falle eines Datenlecks oder einer Funktionsstörung informiert eOperations Schweiz AG sofort das Amt für Informatik und Telekommunikation (ITA). Das ITA informiert seinerseits unverzüglich die SJD und die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation.
 
 ###### Art. 13 Verantwortliche Organe
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Die Staatskanzlei und die Vorsteherinnen und Vorsteher der Einwohnerregister informieren einander während der gesamten Dauer des Pilotversuchs über ihre Feststellungen und Erfahrungen bei der Nutzung der Plattform eUmzugCH.
 
-<sup>2</sup> Nach einem ausreichend langen Zeitraum, spätestens aber zwei Jahre nach Beginn der Pilotphase, legt die SJD dem Staatsrat in Zusammenarbeit mit der Staatskanzlei einen Evaluationsbericht vor, in dem sie die Ausweitung des Projekts auf den gesamten Kanton oder dessem Einstellung vorschlägt. Der Bericht wird der kantonalen Behörde für Öffentlichkeit und Datenschutz übermittelt.
+<sup>2</sup> Nach einem ausreichend langen Zeitraum, spätestens aber zwei Jahre nach Beginn der Pilotphase, legt die SJD dem Staatsrat in Zusammenarbeit mit der Staatskanzlei einen Evaluationsbericht vor, in dem sie die Ausweitung des Projekts auf den gesamten Kanton oder dessen Einstellung vorschlägt. Der Bericht wird der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation übermittelt.
 
 ###### Art. 15 Geltungsdauer
 
@@ -152,9 +152,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.02.2021 | Erlass | Grunderlass | 23.02.2021 | 2021_024 |
+| 31.01.2022 | Art. 12 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 14 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.02.2021 | 23.02.2021 | 2021_024 |
+| Art. 12 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 14 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
