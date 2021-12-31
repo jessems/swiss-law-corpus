@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/48074/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -129,10 +129,46 @@ police judiciaire
 
 Art. 10a45) L'officier de police judiciaire, au sens de l'article 9 de la loi
 d'introduction du Code de procédure pénale suisse46), est l'autorité
-compétente dans le cas ci-après prévu par le Code civil suisse :55)
+compétente dans le cas ci-après prévu par le Code civil suisse.55)
 Art. 28b, alinéa 4. Pour prononcer l'expulsion immédiate du logement commun
 en cas de crise (art. 20a à 20c LiCC).
 
+VI. Service
+juridique
+
+Art. 10b83) 1 Le Service juridique est chargé d'exécuter la surveillance
+électronique prononcée en vertu de l'article 28c, alinéa 1, du Code civil
+suisse2), en particulier d'installer les appareils, de recevoir les données, d'en
+prendre connaissance et, en cas de non-respect des conditions posées, d'en
+informer le juge qui a ordonné la surveillance de l'interdiction.
+2 Le Gouvernement définit, par voie d'ordonnance, les modalités applicables à
+
+l'exécution de la surveillance électronique. Il fixe en particulier les règles de
+participation de la personne surveillée aux coûts.
+3 Le juge qui a ordonné la surveillance de l'interdiction peut en tout temps
+
+prendre connaissance des données relatives à l'utilisation des appareils.
+
+3
+
+211.1
+
+4 En cas de non-respect des conditions et des charges ou de sollicitation dans
+
+le cadre d'une enquête pénale en cours, le juge qui a ordonné la surveillance
+de l'interdiction est habilité à transmettre ces données aux autorités de police
+et aux autorités judiciaires compétentes. Cette compétence peut être
+déléguée, par voie d'ordonnance, au Service juridique.
+5
+
+Le cas échéant, les données peuvent également être transmises aux
+autorités étrangères du lieu où se situe la personne surveillée.
+6
+
+Les données récoltées sont conservées douze mois après la fin de la
+mesure. Une autorité judiciaire peut demander l'extraction et l'enregistrement
+des données sur un support indépendant en vue de sa conservation dans le
+cadre d'une procédure judiciaire.
 Autorité de
 protection de
 l'enfant et de
@@ -155,9 +191,6 @@ contraire aux mœurs.
 Art. 84. Pour exercer la surveillance sur les fondations qui relèvent par leur but
 du Canton, d’un district ou d’une ou plusieurs communes (Département de la
 Justice).
-3
-
-211.1
 Art. 85, 86, 86a, 86b et 88. Pour modifier l'organisation, le but ou les charges et
 conditions des fondations sous surveillance cantonale ou prononcer leur
 dissolution (Département de la Justice).
@@ -169,6 +202,10 @@ Art. 268. Pour prononcer l'adoption.
 Art. 290 et 293, al. 2. Pour aider à l'exécution des obligations d'entretien et
 verser les avances d'entretien (Département de la Santé et des Affaires
 sociales9)).
+
+4
+
+211.1
 Art. 885. Pour autoriser les établissements de crédit et les sociétés coopératives
 à faire les opérations de prêt et de crédit sur l'engagement de bétail
 (Département de la Justice).
@@ -206,10 +243,6 @@ déterminés par les dispositions des lois et décrets en la matière.
 3 Les formes spéciales prescrites par le Code civil suisse et leurs effets quant
 
 à la validité de certains actes demeurent réservés.
-4
-
-211.1
-
 B. Publication
 I. En général
 
@@ -226,6 +259,10 @@ Journal officiel
 Art. 1612)72) Les publications prévues par les articles 36, 174, 555, 558, 582,
 662 du Code civil suisse, et par l'article 359a du Code des obligations se font
 dans le Journal officiel.
+
+5
+
+211.1
 
 2. Triple
 publication
@@ -280,10 +317,6 @@ jours au plus.55)
 2 La décision est notifiée par écrit à la personne expulsée et à la personne qui
 
 fait l'objet de l'atteinte.
-
-5
-
-211.1
 3
 
 Outre les exigences des articles 85 et 86 du Code de procédure
@@ -295,6 +328,9 @@ pourra être atteinte;
 c) le droit pour la personne expulsée de prendre dans le logement commun,
 au moment de l'expulsion et en présence d'un agent public, les effets
 personnels strictement nécessaires pour la durée de l'expulsion;
+6
+
+211.1
 d) une menace de la peine prévue à l'article 292 du Code pénal suisse 48) en
 cas d'insoumission à une décision de l'autorité;
 e) si nécessaire, le recours à la force publique afin de garantir son exécution;
@@ -335,10 +371,6 @@ Les corporations de ce genre qui existent déjà sont reconnues comme
 personnes morales, mais sont tenues de soumettre leurs statuts et leurs
 règlements à la sanction du département compétent en vertu du décret
 d'organisation.
-
-6
-
-211.1
 3 Celui-ci peut leur fixer un délai à cet effet, sous commination de peine.
 
 CHAPITRE III : De la famille
@@ -349,6 +381,10 @@ matrimoniaux
 Art. 22 1 Le préposé au registre du commerce est tenu de conserver les
 registres des régimes matrimoniaux établis conformément à l'ancien droit et
 de les tenir à disposition de qui est appelé à les consulter.12)
+
+7
+
+211.1
 2 …42)
 3 …42)
 
@@ -387,11 +423,6 @@ Art. 2815)72) L'organisation de la protection de l'enfant et de l'adulte est ré
 par une loi spéciale.
 
 Art. 2936)
-
-7
-
-211.1
-
 Art. 30 à 4974)
 Art. 5059)
 E. Asile de
@@ -400,6 +431,10 @@ famille
 Art. 51 1 Il est permis de fonder des asiles de famille suivant les règles
 posées dans les articles 349 à 358 du Code civil suisse.
 2 L'organisation en sera réglée par une ordonnance du Gouvernement.
+
+8
+
+211.1
 
 CHAPITRE IV : Des successions
 Art. 5216)
@@ -442,10 +477,6 @@ d) quand le père ou la mère sont morts et qu'il y a des enfants mineurs.
 
 le défunt ne possédait aucune fortune ou seulement une fortune minime et
 n'avait pas effectué d'avancement d'hoirie.
-
-8
-
-211.1
 3 L'inventaire est dressé par un notaire.
 4 Le décret sur l'établissement d'inventaires 17) règle la procédure.
 
@@ -458,6 +489,11 @@ conformément aux articles 16 et 17.
 2 Lorsqu'un inventaire est ordonné, les sommations sont faites par le notaire
 
 chargé de le dresser.
+
+9
+
+211.1
+
 lV. Testaments
 1. Annonce au
 registre central
@@ -503,9 +539,6 @@ Art. 5718) Il est interdit de morceler un bien-fonds en parcelles d'une
 contenance inférieure à 25 ares, s'il s'agit de terrains, exception faite des
 cours, assises de maisons, jardins, vergers, potagers et terrains à bâtir, et à
 50 ares s'il s'agit de forêts.
-9
-
-211.1
 
 II. Estimation des
 biens-fonds dans
@@ -515,8 +548,12 @@ Art. 5858) Dans les partages de successions, le prix d'attribution des
 immeubles (art. 617 à 619 CC) est fixé par la commission cantonale
 d'estimation foncière instituée par la loi introductive à la loi fédérale sur le droit
 foncier rural60).
-CHAPITRE V : Des droits réels
 
+10
+
+211.1
+
+CHAPITRE V : Des droits réels
 A. Accessoires
 
 Art. 59 Les biens meubles, tels que machines, mobilier d'hôtel et autres
@@ -568,16 +605,15 @@ l'usage commun par les communes, à ces dernières.
 acquis sur ces biens ni par prescription ni par occupation. Ils ne peuvent
 reposer que sur un titre d'acquisition ou sur leur exercice depuis un temps
 immémorial.
-
-10
-
-211.1
-
 c) Utilisation
 
 Art. 6279) L'usage et l'exploitation des biens du domaine public sont placés
 sous la surveillance de la collectivité à laquelle ils appartiennent et réglés
 dans la législation spéciale.
+
+11
+
+211.1
 
 III. Territoires en
 mouvement
@@ -627,17 +663,17 @@ est tenu d'observer une distance à la limite de 6 m.
 Si, en vertu de la législation antérieure, un bâtiment voisin avec mur
 extérieur a été construit à la limite, une construction contiguë de mêmes
 dimensions est autorisée.
-
-11
-
-211.1
-
 2. Petites
 constructions et
 annexes
 
 Art. 6481) 1 Pour les petites constructions et les annexes, une distance de 2 m
 par rapport à la limite suffit.
+
+12
+
+211.1
+
 2
 
 On entend par petite construction une construction non accolée à un
@@ -687,14 +723,15 @@ a) Obligation
 Art. 68 Les bâtiments construits à la limite seront pourvus, du côté de la
 limite, d'un mur coupe-feu.
 
-12
-
-211.1
-
 b) Propriété
 
 Art. 69 1 Par l'achat, le voisin acquiert en copropriété le droit d'utiliser aussi
 un mur coupe-feu existant.
+
+13
+
+211.1
+
 2 Il sera payé pour ce droit une indemnité calculée en fonction de l'intérêt des
 
 voisins concernés à l'existence du mur coupe-feu.
@@ -744,16 +781,16 @@ du terrain de référence du fonds le plus élevé.81)
 
 Les clôtures plus hautes seront éloignées de la limite d'une distance
 équivalant à l'excédent de leur hauteur, mais au maximum de 3 m.
-
-13
-
-211.1
-
 3
 
 Pour les haies à feuillage persistant, les distances à observer sont
 augmentées de 50 cm et comptées jusqu'au milieu de l'endroit où se trouve la
 plantation.
+
+14
+
+211.1
+
 9. Arbres et
 buissons
 
@@ -794,10 +831,6 @@ Art. 76 Le voisin a le droit, sans être tenu à indemnité, d'établir, aux mur
 aux parois situés à ou sur la limite, des installations qui ne causent point de
 dommages, notamment des espaliers.
 
-14
-
-211.1
-
 12. Droit de
 passage sur le
 fonds voisin
@@ -808,6 +841,10 @@ l'entretien de constructions, de routes, de plantations le long de la limite ou 
 toutes autres installations, telles que les conduites. Il sera informé en temps
 utile et peut exiger que ces droits soient exercés avec le plus d'égard possible
 et moyennant dédommagement intégral.
+
+15
+
+211.1
 
 II. Plantations
 forestières
@@ -858,11 +895,6 @@ mesures nécessaires et à édicter des peines pour la protection et la
 conservation des antiquités, des monuments naturels, des plantes, pour
 protéger contre toute altération les sites, l'aspect des localités et les points de
 vue et pour sauvegarder les sources d'eaux minérales.
-
-15
-
-211.1
-
 2 En tant et pour aussi longtemps que le Gouvernement ne fait pas usage de
 
 cette faculté, les communes pourront l'exercer à sa place. Les ordonnances
@@ -875,6 +907,11 @@ d'expropriation, et en particulier par l'établissement de servitudes publiques,
 les antiquités, monuments naturels, sites, aspects et points de vue. Il leur est
 loisible de déléguer cette faculté à des associations et fondations d'utilité
 publique.
+
+16
+
+211.1
+
 II. Ouvrages de
 protection contre
 les éléments
@@ -924,9 +961,6 @@ Art. 86 On ne peut partager les forêts, pâturages, fontaines et ruisseaux qui
 appartiennent à une corporation d'allmend ou à quelque autre association de
 ce genre, ou dont l'exploitation ou l'usage rationnels deviendraient
 impossibles par le fait même.
-16
-
-211.1
 
 G. Gages
 immobiliers
@@ -934,12 +968,6 @@ I. Purge
 hypothécaire
 
 Art. 87 1 La purge hypothécaire (art. 828 à 830 CC) est permise.
-
-II. Hypothèques
-légales
-
-Art. 8820)58) 1 Il existe une hypothèque légale pour les créances suivantes :
-
 2
 
 La somme à payer pour purger peut être fixée par estimation officielle,
@@ -947,6 +975,14 @@ effectuée par la commission cantonale d'estimation foncière instituée par la 
 introductive à la loi fédérale sur le droit foncier rural60), si tous les créanciers
 en font la demande et que l'acquéreur y consent.58)
 
+17
+
+211.1
+
+II. Hypothèques
+légales
+
+Art. 8820)58) 1 Il existe une hypothèque légale pour les créances suivantes :
 a)
 
 en faveur de l'Etat, des communes, des Eglises et de leurs paroisses,
@@ -995,12 +1031,7 @@ k)
 en faveur de l'Etat et des communes, pour les créances découlant de
 l'exécution par substitution (art. 38 de la loi sur les constructions et
 l'aménagement du territoire69) et 50 de la loi sur les déchets70));
-
-17
-
-211.1
 l)
-
 en faveur des propriétaires voisins, pour les prétentions à la
 compensation des charges (art. 32 de la loi sur les constructions et
 l'aménagement du territoire69));
@@ -1012,6 +1043,10 @@ n)
 en faveur de l'Etat, pour la contribution perçue sur la plus-value résultant
 de mesures d'aménagement du territoire (art. 111g de la loi sur les
 constructions et l'aménagement du territoire69)).
+
+18
+
+211.1
 2
 
 Ces hypothèques légales naissent sans inscription au registre foncier.
@@ -1056,10 +1091,6 @@ I. Circonscriptions
 Art. 97 Chaque commune municipale forme une circonscription pour la tenue
 du registre foncier.
 
-18
-
-211.1
-
 II. Arrondissement
 
 Art. 9822) 1 Le territoire de la République et Canton du Jura forme un seul
@@ -1073,6 +1104,10 @@ d'exécution
 Art. 9922) Le Gouvernement règle dans une ordonnance l'organisation du
 registre foncier, le système et les détails techniques de la tenue informatisée
 du registre foncier, ainsi que les modalités d'accès aux données.
+
+19
+
+211.1
 
 2. Recours
 
@@ -1119,9 +1154,6 @@ ainsi que sur la nature des bâtiments mentionnés dans l'état descriptif;
 b) les noms et le domicile ou le siège des personnes qui aliènent la propriété
 et de celles qui l'acquièrent;
 c) la date de l'acquisition de la propriété par l'aliénateur;
-19
-
-211.1
 d) les parts de copropriété et de propriété par étages;
 e) la valeur de la contre-prestation, sauf en cas de partage successoral,
 d'avancement d'hoirie, de contrat de mariage ou de liquidation de biens.
@@ -1132,7 +1164,10 @@ b) les acquisitions d'immeubles situés dans la zone à bâtir, lorsque leur
 contenance est inférieure à un are;
 c) les acquisitions d'immeubles situés hors de la zone à bâtir, lorsque leur
 contenance est inférieure à cinq ares;
-d) les acquisitions qui font l'objet d'un acte authentique simplifié28);
+20
+
+211.1
+d) les acquisitions qui font l'objet d'un acte authentique simplifié 28);
 e) les augmentations de parts de copropriété et de parts de propriété par
 étages de moins de dix pour cent.
 CHAPITRE VI : Des obligations
@@ -1172,11 +1207,6 @@ l'heure de fermeture des auberges.
 Il est interdit d'influencer ou de chercher à influencer les enchères en
 promettant des boissons spiritueuses aux miseurs ou en leur en servant d'une
 façon abusive.
-
-20
-
-211.1
-
 3 Les infractions à ces dispositions seront punies d'une amende de 50 à 1 000
 
 francs.
@@ -1190,6 +1220,10 @@ leur vente à des personnes en état d'ébriété.
 C. …
 
 Art. 10923)
+
+21
+
+211.1
 
 D. …
 
@@ -1232,9 +1266,6 @@ de la femme mariée sous l'ancien droit par laquelle elle veut faire précéder 
 nom de famille de celui qu'elle portait avant le mariage (art. 8a du titre final du
 Code civil suisse). La déclaration doit être présentée jusqu'au 31 décembre
 1988 au plus tard.
-21
-
-211.1
 
 Droit de cité
 
@@ -1243,6 +1274,10 @@ pour recevoir la déclaration de la femme suisse mariée sous l'ancien droit par
 laquelle elle entend reprendre le droit de cité qu'elle possédait lorsqu'elle était
 célibataire (art. 8b du titre final du Code civil suisse). La déclaration doit être
 présentée jusqu'au 31 décembre 1988 au plus tard.
+
+22
+
+211.1
 
 Régime
 matrimonial des
@@ -1299,17 +1334,6 @@ de l'ancien droit
 nouveau droit
 
 Art. 119 Dès l'introduction du registre foncier fédéral seront assimilés :
-1. à la cédule hypothécaire du nouveau droit : les obligations hypothécaires
-qui résultent d'un prêt;
-2. aux hypothèques du nouveau droit : les titres hypothécaires;
-3. aux hypothèques légales de l'article 837 du Code civil suisse : les
-privilèges prévus par l'article 2103, chiffres 1, 3 et 4 du Code civil français
-en faveur du vendeur, des cohéritiers et architectes, entrepreneurs,
-maçons et autres ouvriers.
-
-22
-
-211.1
 
 II. Droit de
 profiter de la
@@ -1321,9 +1345,21 @@ Art. 120 Si, d'après le titre hypothécaire de l'ancien droit, la dette est pay
 par amortissements annuels, les créanciers postérieurs en rang ont le droit
 d'avancer dans la case libre; le créancier ou le débiteur pourront faire annoter
 ce droit au registre foncier conformément à l'article 814 du Code civil suisse.
+
+1. à la cédule hypothécaire du nouveau droit : les obligations hypothécaires
+qui résultent d'un prêt;
+2. aux hypothèques du nouveau droit : les titres hypothécaires;
+3. aux hypothèques légales de l'article 837 du Code civil suisse : les
+privilèges prévus par l'article 2103, chiffres 1, 3 et 4 du Code civil français
+en faveur du vendeur, des cohéritiers et architectes, entrepreneurs,
+maçons et autres ouvriers.
+
+23
+
+211.1
+
 Art. 121 à 12423)
 CHAPITRE III : Dispositions diverses
-
 A. Le Code civil
 suisse applicable
 comme droit
@@ -1358,14 +1394,13 @@ Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
 Loi du 9 novembre 1978 approuvée par le Conseil fédéral le 9 juin 1980.
-
-23
-
-211.1
 Loi du 18 décembre 1987 portant application de la loi fédérale du 5 octobre 1984
 modifiant le Code civil suisse (Effets généraux du mariage, régime matrimonial et
 successions) approuvée par le Conseil fédéral le 25 janvier 1988.
 
+24
+
+211.1
 1)
 
 Nouvelle teneur du titre selon le ch. I de la loi du 18 décembre 1987 portant application de
@@ -1409,15 +1444,10 @@ des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1 
 17) RSJU 214.431
 18) Abrogé par le ch. I de la loi du 22 septembre 1999, en vigueur depuis le 1 er janvier 2000.
 Nouvelle teneur selon l'art. 18 de l'ordonnance introductive à la loi fédérale sur le droit
-foncier rural du 12 décembre 2000, en vigueur depuis le 1er janvier 2001, et selon l'article
+foncier rural du 12 décembre 2000, en vigueur depuis le 1 er janvier 2001, et selon l'article
 21 de la loi introductive à la loi fédérale sur le droit foncier rural du 21 février 2001, en
 vigueur depuis le 1er août 2001 (RSJU 215.124.1).
-
-24
-
-211.1
 19) Introduit par l'art. 18 de l'ordonnance introductive à la loi fédérale du 4 octobre 1991 sur le
-
 droit foncier rural, du 21 décembre 1993, en vigueur du 1er janvier au 31 décembre 1994,
 prorogée jusqu'au 31 décembre 1998 par arrêtés du Gouvernement des 20 décembre
 1994, 12 décembre 1995, 3 décembre 1996 et 10 décembre 1997. Introduit par l'art. 18 de
@@ -1429,7 +1459,14 @@ sur le droit foncier rural, du 21 février 2001, en vigueur depuis le 1 er août
 1984
 21) Introduite par l'art. 78, al. 2, de la loi du 20 mai 1998 sur les forêts, en vigueur depuis le
 1er janvier 1999
-22) Nouvelle teneur selon le ch. I de la loi du 22 septembre 1999, en vigueur depuis le
+
+25
+
+211.1
+
+22) Nouvelle
+
+teneur selon le ch. I de la loi du 22 septembre 1999, en vigueur depuis le
 1er janvier 2000
 23) Abrogé(s) par le ch. I de la loi du 22 septembre 1999, en vigueur depuis le 1 er janvier 2000
 24) RSJU 176.11
@@ -1473,16 +1510,9 @@ jeunesse, en vigueur depuis le 1er février 2007 (RSJU 853.21)
 46) RSJU 321.1
 47) RSJU 175.1
 48) RS 311.0
-
-25
-
-211.1
 49) Nouvelle teneur selon le ch. I de la loi du 28 octobre 2009, en vigueur depuis le 1 er janvier
-
 2010
-50) Nouvelle
-
-teneur selon le ch. XVI de la loi du 1er septembre 2010 modifiant les actes
+50) Nouvelle teneur selon le ch. XVI de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
 51) Nouvelle teneur selon l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile
 suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
@@ -1491,8 +1521,15 @@ du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 53) Abrogé(s) par l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile suisse
 du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 54) RSJU 271.1
-55) Nouvelle teneur selon l'art. 58, alinéa 1, de la loi d'introduction du Code de procédure
-pénale suisse du 16 juin 2010, en vigueur depuis le 1 er janvier 2011 (RSJU 321.1)
+
+26
+
+211.1
+
+55) Nouvelle
+
+teneur selon l'art. 58, alinéa 1, de la loi d'introduction du Code de procédure
+pénale suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 321.1)
 56) RS 272
 57) Nouvelle teneur selon le ch. I de la loi du 22 juin 2011, en vigueur depuis le 1 er janvier
 2012
@@ -1536,5 +1573,10 @@ constructions, en vigueur depuis le 1er juillet 2019
 82) Introduit par le ch. I de la loi du 17 avril 2019 portant adaptation de la législation cantonale
 à l'accord intercantonal harmonisant la terminologie dans le domaine des constructions, en
 vigueur depuis le 1er juillet 2019
+83) Introduit par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1 er janvier 2022
 
-26
+27
+
+211.1
+
+28
