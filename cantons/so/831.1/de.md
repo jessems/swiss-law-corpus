@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2021-11-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5122/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialgesetz
 
 (SG)
 
-Vom 31.01.2007 (Stand 01.11.2021)
+Vom 31.01.2007 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -44,7 +44,10 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt
 
-- a)\* den Vollzug des Sozialversicherungsrechtes des Bundes, soweit dieser dem Kanton übertragen ist, nämlich in:
+- a)\* …
+- a<sup>bis</sup>)\* die Grundsätze der Prävention sowie das freiwillige Engagement;
+- b)\* …
+- a<sup>ter</sup>)\* den Vollzug des Sozialversicherungsrechtes des Bundes, soweit dieser dem Kanton übertragen ist, nämlich in:
   -  der Arbeitslosenversicherung (AVIG),
   -  der beruflichen Vorsorge (BVG),
   -  der Alters- und Hinterlassenenversicherung (AHVG),
@@ -55,7 +58,6 @@ beschliesst:
   -  der Militärversicherung (MVG),
   -  der Krankenversicherung (KVG),
   -  den Familienzulagen ausserhalb der Landwirtschaft (FamZG);
-- b)\* …
 - c) den Vollzug sozialer Ergänzungshilfen soweit dieser dem Kanton übertragen ist, nämlich in:
   -  den Ergänzungsleistungen (ELG),
   -  der Krankenversicherung (KVG);
@@ -69,7 +71,8 @@ beschliesst:
   -  Suchthilfe,
   -  Menschen mit Behinderungen,
   -  Pflege,
-  -  Bestattung.
+  -  Bestattung,
+  -  Budget- und Schuldenberatung;
 - e) die Sozialhilfe und Nothilfe durch die Einwohnergemeinden für Menschen in sozialen Notlagen.
 
 <sup>2</sup> Dieses Gesetz bezieht sich grundsätzlich nicht auf die Aufgaben des Kantons und der Gemeinden:
@@ -395,7 +398,8 @@ beschliesst:
 - e) Wohnen-Miete;
 - f) Opferhilfe;
 - g)\* Menschen mit einer Behinderung;
-- h)\* Aufnahme und Unterbringung von unmündigen Personen ausserhalb des Elternhauses (Pflegekinder).
+- h)\* Aufnahme und Unterbringung von unmündigen Personen ausserhalb des Elternhauses (Pflegekinder);
+- i)\* Elternbildung.
 
 <sup>3</sup> Er kann konkrete soziale Projekte unterstützen.
 
@@ -413,7 +417,9 @@ beschliesst:
 - f) ambulante und stationäre Betreuung und Pflege;
 - g) Sozialhilfe;
 - h)\* Bestattung;
-- i)\* Ergänzungsleistungen zur Alters- und Hinterlassenenversicherung.
+- i)\* Ergänzungsleistungen zur Alters- und Hinterlassenenversicherung;
+- j)\* Freiwilliges Engagement;
+- k)\* Schulden- und Budgetberatung.
 
 <sup>2</sup> Sie können konkrete soziale Projekte unterstützen.
 
@@ -644,9 +650,7 @@ beschliesst:
 
 <sup>2</sup> Sie können dafür mit Dritten Leistungsvereinbarungen abschliessen oder die Aufgaben den Sozialregionen übertragen.
 
-###### § 49 Freiwilligenarbeit
-
-<sup>1</sup> Kanton und Einwohnergemeinden können die Freiwilligenarbeit unterstützen und die Zusammenarbeit mit Freiwilligen sowie die Familien- und Nachbarschaftshilfe fördern.
+###### § 49\* …
 
 ###### § 50 Fachkommissionen
 
@@ -756,6 +760,14 @@ beschliesst:
 
 # 2. Prävention
 
+# 2.1 Grundsätze\*
+
+###### § 57<sup>bis</sup>\* Ziel und Zweck
+
+<sup>1</sup> Kanton und Einwohnergemeinden fördern Rahmenbedingungen, die vor sozialen Gefährdungen und Notlagen schützen und ein eigenständiges, verantwortungsbewusstes Leben begünstigen.
+
+<sup>2</sup> Sie stärken die Kompetenzen der Menschen, unabhängig von ihrem sozialen Status und ihrer wirtschaftlichen Leistungsfähigkeit verantwortungsvoll zu handeln und befähigen diese, ein eigenständiges, verantwortungsbewusstes Leben zu führen.
+
 ###### § 58 Verhältnisprävention
 
 <sup>1</sup> Der Kanton bekämpft die Ursachen einer sozialen Gefährdung oder Notlage bei den einzelnen sozialen Verhältnissen, indem er
@@ -766,16 +778,28 @@ beschliesst:
 
 ###### § 59 Verhaltensprävention
 
-<sup>1</sup> Kanton und Einwohnergemeinden befähigen die Menschen unabhängig ihrer wirtschaftlichen Leistungsfähigkeit oder ihres sozialen Status zu einem selbstbestimmten und eigenverantwortlichen Handeln.
+<sup>1</sup> …\*
 
 <sup>2</sup> Kanton und Einwohnergemeinden fördern in den ihnen nach dem Gesetz zugewiesenen Leistungsfeldern die Prävention mit geeigneten Massnahmen, indem sie
 
 - a) die individuellen Kompetenzen im sozialen Verhalten durch Erstberatung, durch Vermittlung von Dienstleistungen sowie durch Massnahmen der Ausbildung und durch Angebote des Trainings stärken;
 - b) Menschen durch Beratung, Unterstützung zur Selbsthilfe und Begleitung befähigen, sich einer sozialen Gefährdung zu entziehen oder aus einer sozialen Notlage zu befreien.
 
-###### § 60 Alkoholzehntel
+###### § 59<sup>bis</sup>\* Bundes- und Drittmittel
 
-<sup>1</sup> Der Regierungsrat verwendet den Alkoholzehntel im Rahmen der Zweckbestimmung des Bundes zur Bekämpfung des Suchtverhaltens sowie zur Finanzierung von Projekten der Prävention im Sozial- und im Gesundheitsbereich.
+<sup>1</sup> Der Regierungsrat verwendet Bundes- und weitere Finanzmittel, insbesondere den Alkoholzehntel und den kantonalen Fonds für die Prävention und Bekämpfung der Spielsucht, für Projekte der Vor- und Nachsorge im Sozial- und im Gesundheitsbereich.
+
+<sup>2</sup> Der Kanton kann das Gewähren von Beiträgen in kommunalen Leistungsfeldern an Auflagen knüpfen.
+
+###### § 60\* …
+
+## 2.2. Freiwilliges Engagement\*
+
+###### § 59<sup>ter</sup>\* Freiwilliges Engagement
+
+<sup>1</sup> Die Einwohnergemeinden fördern das freiwillige Engagement im Interesse der Allgemeinheit; namentlich in den Leistungsfeldern Alter, Pflege, Sozialhilfe und Integration.
+
+<sup>2</sup> Sie koordinieren und vernetzen die Angebote sowie Projekte untereinander und sorgen dafür, dass ihr Engagement bezahlte Arbeit nicht konkurrenziert.
 
 # 3. Sozialversicherungen und Ergänzungshilfen
 
@@ -1223,15 +1247,32 @@ beschliesst:
 
 ## 4.1. Familie, Kinder, Jugend und Alter
 
-### 4.1.1. Familie und Kinder
+### 4.1.1. Familie, Kinder und Jugend\*
 
 ###### § 105 Ziel und Zweck
 
-<sup>1</sup> Kanton und Einwohnergemeinden garantieren, dass das Kindeswohl bei allen Massnahmen, welche Kinder und Jugendliche direkt berühren, vorrangig berücksichtigt und die besonderen Anhörungsrechte für Kinder und Jugendliche umgesetzt werden.
+<sup>1</sup> Kanton und Einwohnergemeinden sorgen für Strukturen, die Familien unterstützen und den Zugang zu Angeboten der Frühen Förderung sicherstellen.\*
 
-###### § 106 Familienberatung
+###### § 106 Beratungs- und Begleitungsangebot\*
 
-<sup>1</sup> Die Einwohnergemeinden organisieren die Schwangerschafts-, Säuglings-, Ehe- und Familienberatung.
+<sup>1</sup> Die Einwohnergemeinden stellen ein niederschwelliges Angebot an Beratung und Begleitung für Familien zur Verfügung. Dieses bietet allgemeine und spezifische Hilfestellungen an, um\*
+
+- a)\* Eltern, Erziehungsberechtigte und weitere familiäre Bezugspersonen in ihren Betreuungs- und Erziehungskompetenzen zu stärken,
+- b)\* sie bei Problemen in der Familienarbeit zu unterstützen und
+- c)\* die gesunde Entwicklung bei den Kindern zu fördern.
+
+###### § 106<sup>bis</sup>\* Elternbildung
+
+<sup>1</sup> Der Kanton bietet Eltern Bildungsmöglichkeiten, die sie in ihren Kompetenzen für die Familienarbeit stärken.
+
+###### § 106<sup>ter</sup>\* Koordination
+
+<sup>1</sup> Der Kanton koordiniert die Entwicklung und die Angebote für Familien, der Frühen Förderung und der Elternbildung, indem er:
+
+- a) Gemeinden, öffentliche und private Institutionen fachlich berät;
+- b) Projekte unterstützt und fördert;
+- c) Angebote den Gemeinden bekannt macht und untereinander vernetzt;
+- d) die Entwicklung beobachtet, auswertet und darüber berichtet.
 
 ###### § 107 Förderung familienergänzender Betreuungsangebote
 
@@ -1251,13 +1292,7 @@ beschliesst:
 
 <sup>3</sup> Die Schulsozialarbeit arbeitet mit den Kindern und Jugendlichen, Eltern betroffener Kinder und Jugendlichen, Lehrpersonen, schul- und jugendpsychologischen und –psychiatrischen Diensten sowie sozialen Diensten situativ zusammen.
 
-###### § 109 Kindesschutz
-
-<sup>1</sup> Die Kindesschutzbehörden treffen nach dem Zivilgesetzbuch[^54] die geeigneten Massnahmen zum Schutze des Kindes.\*
-
-<sup>2</sup> Die Einwohnergemeinden können ein ausreichendes Angebot von zusätzlichen Massnahmen zum Schutz der Kinder, insbesondere durch spezialisierte Beratungsstellen organisieren. Der Kanton sorgt für die Koordination der Angebote.
-
-<sup>3</sup> Aufgaben und Verantwortung von Kanton und Einwohnergemeinden im Bereich des öffentlich-rechtlichen Kindesschutzes richten sich nach der Spezialgesetzgebung.
+###### § 109\* …
 
 ###### § 110 Pflegekinder
 
@@ -1265,7 +1300,7 @@ beschliesst:
 
 <sup>2</sup> Die Pflegekinderaufsicht erstreckt sich über die Familienpflege, Tagespflege und Heimpflege.
 
-<sup>3</sup> Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^55].
+<sup>3</sup> Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^54].
 
 <sup>4</sup> Vorbehalten bleiben Bestimmungen für Institutionen, die nach diesem Gesetz oder der Spezialgesetzgebung einer besonderen Bewilligungspflicht und Aufsicht unterstehen.
 
@@ -1302,31 +1337,30 @@ beschliesst:
 
 <sup>2</sup> Für Pflegekinder in Tagespflege ist eine Haftpflichtversicherung abzuschliessen.
 
-### 4.1.2. Jugend
+### 4.1.2. …\*
 
-###### § 112 Ziel und Zweck
+###### § 112\* …
 
-<sup>1</sup> Kanton und Einwohnergemeinden unterstützen die spezifischen Anliegen jüngerer Menschen und sorgen dafür, dass die Angebote zielgerichtet koordiniert und die Zusammenarbeit gefördert werden.
+###### § 113 Kinder und Jugend\*
 
-###### § 113 Einwohnergemeinden
+<sup>1</sup> Die Einwohnergemeinden fördern die Kinder- und Jugendarbeit, die Kinder- und Jugendkultur sowie die Partizipation von Kindern und Jugendlichen. Sie tun dies, indem sie insbesondere:\*
 
-<sup>1</sup> Die Einwohnergemeinden können eine Ansprechstelle für Jugendfragen bestimmen.
+- a)\* Beiträge an Angebote und Projekte leisten;
+- b)\* Raum und Infrastruktur zur Verfügung stellen;
+- c)\* Kinder und Jugendliche in Prozesse und Entscheide einbinden.
 
-<sup>2</sup> Sie fördern die Jugendarbeit, Jugendkultur und Partizipation indem sie insbesondere:
+<sup>2</sup> …\*
 
-- a) Beiträge leisten;
-- b) Raum und Infrastruktur zur Verfügung stellen;
-- c) Beteiligungsmodelle für Kinder und Jugendliche schaffen.
+###### § 114 Anlauf- und Koordinationsstelle für Kinder- und Jugendfragen\*
 
-###### § 114 Kanton
-
-<sup>1</sup> Der Kanton führt eine Anlauf- und Koordinationsstelle für Jugendfragen mit dem Ziel
+<sup>1</sup> Der Kanton führt eine Anlauf- und Koordinationsstelle für Kinder- und Jugendfragen mit dem Ziel\*
 
 - a) Gemeinden, öffentliche und private Institutionen fachlich zu beraten;
 - b) Institutionen und Aktivitäten von Kindern und Jugendlichen zu unterstützen;
 - c) Projekte der Jugendarbeit fachlich zu begleiten;
 - d) Projekte der Jugendkultur zu unterstützen;
-- e) die Partizipation von Kindern und Jugendlichen zu fördern.
+- e)\* die Partizipation von Kindern und Jugendlichen zu fördern;
+- f)\* die Angebote im Bereich Kinder- und Jugendpolitik aufeinander abzustimmen.
 
 ###### § 115 Finanzierung
 
@@ -1422,7 +1456,7 @@ beschliesst:
 
 ###### § 125 Preisgünstiger Wohnraum
 
-<sup>1</sup> Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum[^56].
+<sup>1</sup> Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum[^55].
 
 ###### § 126\* …
 
@@ -1450,7 +1484,7 @@ beschliesst:
 
 <sup>2</sup> Die Opferhilfe umfasst Soforthilfe, längerfristige Hilfe, Entschädigung und Genugtuung sowie Schutz des Opfers und Wahrung seiner Rechte im Strafverfahren.
 
-<sup>3</sup> Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz; OHG)[^57].
+<sup>3</sup> Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz; OHG)[^56].
 
 ###### § 130 Beratungsstellen der Opferhilfe
 
@@ -1480,7 +1514,7 @@ beschliesst:
 
 ###### § 134 Schutz und Rechte des Opfers im Strafverfahren
 
-<sup>1</sup> Schutz und Rechte des Opfers im Strafverfahren richten sich nach der Bundesgesetzgebung und der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^58].\*
+<sup>1</sup> Schutz und Rechte des Opfers im Strafverfahren richten sich nach der Bundesgesetzgebung und der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^57].\*
 
 ## 4.6. Suchthilfe
 
@@ -1509,7 +1543,7 @@ beschliesst:
 - b) Institutionen und Aktivitäten der Suchthilfe zu unterstützen;
 - c) Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
 
-<sup>2</sup> Suchtmittelabhängige Personen können nach den Bestimmungen über die fürsorgerische Unterbringung[^59] zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.\*
+<sup>2</sup> Suchtmittelabhängige Personen können nach den Bestimmungen über die fürsorgerische Unterbringung[^58] zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.\*
 
 ###### § 138 Finanzierung
 
@@ -1522,13 +1556,13 @@ beschliesst:
 
 ###### § 139 Ziel und Zweck
 
-<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes[^60] Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
+<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes[^59] Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
 
 <sup>2</sup> Kanton und Gemeinden ermöglichen, dass erwachsene Menschen mit einer Behinderung in privaten und öffentlich-rechtlichen Institutionen und Heimen diejenigen Leistungen erhalten, die ihrer besonderen Situation angepasst sind.
 
 ###### § 140 Früherfassung und Sonderschulung für Kinder und Jugendliche
 
-<sup>1</sup> Das Volksschulgesetz[^61] regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
+<sup>1</sup> Das Volksschulgesetz[^60] regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
 
 ###### § 141 Geschützte Werkstätten, Wohnheime und Tagesstätten für Erwachsene
 
@@ -1536,7 +1570,7 @@ beschliesst:
 
 <sup>2</sup> Die Betreuungszulagen für Menschen mit Behinderungen sind keine Sozialhilfeleistungen.
 
-<sup>3</sup> Als Menschen mit Behinderung gelten Personen, deren Behinderung nach der Invalidenversicherungsgesetzgebung[^62] des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
+<sup>3</sup> Als Menschen mit Behinderung gelten Personen, deren Behinderung nach der Invalidenversicherungsgesetzgebung[^61] des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
 
 ###### § 141<sup>bis</sup>\* Alternative Wohnformen
 
@@ -1627,14 +1661,14 @@ beschliesst:
 <sup>2</sup> Die Pflegekosten setzen sich zusammen aus:\*
 
 - a)\* Beiträgen der Krankenversicherungen im Rahmen von 40-60%;
-- b)\* Patientenbeteiligung der versicherten Person von höchstens 20% nach Artikel 25a Absatz 5 KVG[^63];
+- b)\* Patientenbeteiligung der versicherten Person von höchstens 20% nach Artikel 25a Absatz 5 KVG[^62];
 - c)\* Pflegekostenbeiträgen als Restfinanzierung der Einwohnergemeinden am zivilrechtlichen Wohnsitz der versicherten Person.
 
 <sup>3</sup> Die Patientenbeteiligung von Kindern und Jugendlichen bis zum vollendeten 18. Altersjahr wird von der Einwohnergemeinde am zivilrechtlichen Wohnsitz der versicherten Person getragen.
 
 <sup>4</sup> Die häusliche Pflege wird nach den Grundsätzen von § 51 bis § 53 finanziert. Die Einwohnergemeinden handeln dazu mit den Dienstleistern ihrer Wahl das Angebot gemäss § 143 aus und einigen sich im Rahmen der geltenden Höchsttaxen auf eine Taxordnung für den vereinbarten Leistungskatalog. Erbringen sie das Angebot selbst, erlassen sie eine Taxordnung zum geltenden Leistungskatalog.\*
 
-<sup>5</sup> Die Beiträge der Einwohnergemeinden an ambulante Dienstleister mit Grundversorgungsauftrag berechnen sich pro Leistung nach der Formel "vereinbarte Taxe abzüglich Krankenkassenbeitrag und durchschnittliche Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss Artikel 25a KVG[^64] eingeschlossen.\*
+<sup>5</sup> Die Beiträge der Einwohnergemeinden an ambulante Dienstleister mit Grundversorgungsauftrag berechnen sich pro Leistung nach der Formel "vereinbarte Taxe abzüglich Krankenkassenbeitrag und durchschnittliche Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss Artikel 25a KVG[^63] eingeschlossen.\*
 
 <sup>6</sup> Die Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag berechnen sich analog Absatz 5 mit einer Kürzung auf den Rechnungsbetrag um maximal 40%.\*
 
@@ -1701,6 +1735,18 @@ beschliesst:
 - b) nach dem Hinschied mindestens 48 Stunden verstrichen sind.
 
 <sup>3</sup> Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
+
+### 4.10 Budget- und Schuldenberatung\*
+
+###### § 146<sup>bis</sup>\* Ziel und Zweck
+
+<sup>1</sup> Die Einwohnergemeinden fördern bei der Bevölkerung den verantwortungsbewussten Umgang mit Geld.
+
+###### § 146<sup>ter</sup>\* Prävention und Beratung
+
+<sup>1</sup> Sie unterstützen geeignete Angebote zur Schuldenprävention.
+
+<sup>2</sup> Sie stellen den Zugang zu einer Fachstelle oder Organisation sicher, die Einwohnerinnen und Einwohner bei Fragen zu Budget und Schulden sowie bei Schuldensanierungen berät und begleitet.
 
 # 5. Sozialhilfe
 
@@ -1783,7 +1829,7 @@ beschliesst:
 
 ###### § 156 Sozialhilfeleistungen an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung
 
-<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^65]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
+<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^64]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
 
 <sup>2</sup> Der Kanton vergütet die Aufwendungen der Einwohnergemeinden und entrichtet ihnen einen Pauschalbeitrag an die Verwaltungskosten.
 
@@ -1803,7 +1849,7 @@ beschliesst:
 
 ###### § 159 Rechtsmittel im Allgemeinen
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^66] und dem Verwaltungsrechtspflegegesetz[^67], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^65] und dem Verwaltungsrechtspflegegesetz[^66], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
 
 <sup>2</sup> Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
 
@@ -1813,15 +1859,15 @@ beschliesst:
 
 ###### § 160 Rechtsmittel bei Sozialversicherungen und Ergänzungsleistungen
 
-<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^68] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^67] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
 
-<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^69] sinngemäss anwendbar.
+<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^68] sinngemäss anwendbar.
 
 <sup>3</sup> Gegen Einspracheentscheide und verfahrensleitende Verfügungen der Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde geführt werden.
 
 ###### § 161 Schiedsgerichte
 
-<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^70] Artikel 89 KVG[^71], Artikel 57 UVG[^72] und Artikel 27 MVG[^73] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
+<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^69] Artikel 89 KVG[^70], Artikel 57 UVG[^71] und Artikel 27 MVG[^72] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
 
 ###### § 162\* …
 
@@ -1837,14 +1883,14 @@ beschliesst:
 
 <sup>2</sup> Geldleistungen, die trotz festgelegter Bedingungen und Auflagen und nach Mahnung zweckwidrig verwendet werden, sind zurückzuerstatten.
 
-<sup>2<sup>bis</sup></sup> Personen, die in ungerechtfertigter Weise Geldleistungen erhalten haben, sind zur Rückerstattung der Bereicherung verpflichtet. Die Artikel 62 Absatz 2 und Artikel 63-66 des Obligationenrechts[^74] sind sinngemäss anwendbar.\*
+<sup>2<sup>bis</sup></sup> Personen, die in ungerechtfertigter Weise Geldleistungen erhalten haben, sind zur Rückerstattung der Bereicherung verpflichtet. Die Artikel 62 Absatz 2 und Artikel 63-66 des Obligationenrechts[^73] sind sinngemäss anwendbar.\*
 
 <sup>2<sup>ter</sup></sup> Unrechtmässig bezogene Geldleistungen der Sozialhilfe und unrechtmässig bezogene Ergänzungsleistungen für einkommensschwache Familien gemäss den Absätzen 1 und 2\*
 
 - a) sind ab dem Zeitpunkt des Bezugs unter Heranziehung der Ansätze der kantonalen Steuergesetzgebung zu verzinsen, und
 - b) können bei laufender Unterstützung zeitlich befristet mit dieser verrechnet werden, wobei
   -  bei Geldleistungen der Sozialhilfe der Verrechnungsbetrag 30 Prozent des Grundbedarfs nicht überschreiten darf,
-  -  bei Ergänzungsleistungen für einkommensschwache Familien der Verrechnungsbetrag 20 Prozent des allgemeinen Lebensbedarfs gemäss Artikel 10 Absatz 1 Buchstabe a ELG[^75] nicht überschreiten darf.
+  -  bei Ergänzungsleistungen für einkommensschwache Familien der Verrechnungsbetrag 20 Prozent des allgemeinen Lebensbedarfs gemäss Artikel 10 Absatz 1 Buchstabe a ELG[^74] nicht überschreiten darf.
 
 <sup>2<sup>quater</sup></sup> Der Kanton klärt periodisch die Voraussetzungen der Rückerstattung ab. Sind die Voraussetzungen erfüllt, bestehen folgende Möglichkeiten:\*
 
@@ -1908,7 +1954,7 @@ beschliesst:
 
 ###### § 171 Strafbestimmungen nach Bundesrecht
 
-<sup>1</sup> Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches[^76] und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
+<sup>1</sup> Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches[^75] und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
 
 # 8. Schlussbestimmungen
 
@@ -1932,20 +1978,20 @@ beschliesst:
 
 <sup>1</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere
 
-- a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und Einwohnergemeinden[^77];
-- b) die Verordnung zum Bundesgesetz über die Krankenversicherung[^78];
-- c) das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHV/IV - SO)[^79];
-- d) das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung[^80];
-- e) die Verordnung zur Einführung des Opferhilfegesetzes[^81]
-- f) das Kinderzulagengesetz[^82]
-- g) das Gesetz über die öffentliche Sozialhilfe[^83];
-- h) das Alters- und Pflegeheimgesetz[^84]
-- i) das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)[^85];
-- j) das Suchthilfegesetz[^86];
-- k) das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung[^87];
-- l) das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)[^88].
+- a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und Einwohnergemeinden[^76];
+- b) die Verordnung zum Bundesgesetz über die Krankenversicherung[^77];
+- c) das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHV/IV - SO)[^78];
+- d) das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung[^79];
+- e) die Verordnung zur Einführung des Opferhilfegesetzes[^80]
+- f) das Kinderzulagengesetz[^81]
+- g) das Gesetz über die öffentliche Sozialhilfe[^82];
+- h) das Alters- und Pflegeheimgesetz[^83]
+- i) das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)[^84];
+- j) das Suchthilfegesetz[^85];
+- k) das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung[^86];
+- l) das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)[^87].
 
-<sup>2</sup> Die Bestimmungen des Gesetzes über heilpädagogische Institutionen (HIG)[^89] werden aufgehoben, mit Ausnahme der Bestimmungen über die Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
+<sup>2</sup> Die Bestimmungen des Gesetzes über heilpädagogische Institutionen (HIG)[^88] werden aufgehoben, mit Ausnahme der Bestimmungen über die Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
 
 ###### § 177 Inkrafttreten
 
@@ -1966,6 +2012,10 @@ beschliesst:
 <sup>1</sup> Einwohnergemeinden und ambulante Dienstleister müssen innert dreier Jahre ab Inkrafttreten der Gesetzesbestimmungen auf die in § 144 ff. verankerte Subjektfinanzierung umgestellt haben.
 
 <sup>2</sup> Während der Übergangsfrist gibt der Regierungsrat für die Höchsttaxen betreffend die Leistungen für die Grundversorgung nur eine unverbindliche Empfehlung ab. Diese ist jedoch für die Berechnung der Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag unter Berücksichtigung einer Kürzung um 40% gemäss § 144<sup>bis</sup> Absatz 6 verbindlich, so lange in der einzelnen Einwohnergemeinde noch keine Umstellung auf die Subjektfinanzierung erfolgt ist.
+
+###### § 181\* Übergangsbestimmung zu den Änderungen vom 31. August 2021
+
+<sup>1</sup> Einwohnergemeinden müssen innert zweier Jahre ab Inkrafttreten der Paragraphen 146<sup>bis</sup> und 146<sup>ter</sup> die nötigen Angebote der Prävention und Beratung aufgebaut haben.
 
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 
@@ -2184,6 +2234,50 @@ GS 102, 14
 | 11.09.2019 | 01.01.2020 | § 164 Abs. 5 | eingefügt | GS 2019, 33 |
 | 09.02.2020 | 01.01.2021 | § 37<sup>bis</sup> | eingefügt | GS 2020, 5 |
 | 09.02.2020 | 01.01.2021 | § 85<sup>octies</sup> | eingefügt | GS 2020, 5 |
+| 31.08.2021 | 01.01.2022 | § 2 Abs. 1, a) | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 2 Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 2 Abs. 1, a<sup>ter</sup>) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 2 Abs. 1, d), 9. | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 2 Abs. 1, d), 10. | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 25 Abs. 2, h) | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 25 Abs. 2, i) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 26 Abs. 1, i) | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 26 Abs. 1, j) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 26 Abs. 1, k) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 49 | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | Titel 2.1 | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 57<sup>bis</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 59 Abs. 1 | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 59<sup>bis</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 60 | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | Titel 2.2. | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 59<sup>ter</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | Titel 4.1.1. | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 105 Abs. 1 | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 106 | Sachüberschrift geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 106 Abs. 1 | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 106 Abs. 1, a) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 106 Abs. 1, b) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 106 Abs. 1, c) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 106<sup>bis</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 106<sup>ter</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 109 | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | Titel 4.1.2. | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 112 | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 113 | Sachüberschrift geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 113 Abs. 1 | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 113 Abs. 1, a) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 113 Abs. 1, b) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 113 Abs. 1, c) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 113 Abs. 2 | aufgehoben | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 114 | Sachüberschrift geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 114 Abs. 1 | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 114 Abs. 1, e) | geändert | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 114 Abs. 1, f) | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | Titel 4.10 | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 146<sup>bis</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 146<sup>ter</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 181 | eingefügt | GS 2021, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2192,11 +2286,16 @@ GS 102, 14
 | Erlass | 31.01.2007 | 01.01.2008 | Erstfassung | GS 102, 14 |
 | Ingress | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 2 Abs. 1, a) | 09.11.2011 | 01.01.2012 | geändert | GS 2011, 30 |
+| § 2 Abs. 1, a) | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
 | § 2 Abs. 1, a), 8. | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 2 Abs. 1, a), 9. | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
 | § 2 Abs. 1, a), 9. | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 2 Abs. 1, a), 10. | 30.10.2012 | 01.01.2013 | eingefügt | GS 2012, 75 |
+| § 2 Abs. 1, a<sup>bis</sup>) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 2 Abs. 1, b) | 30.10.2012 | 01.01.2013 | aufgehoben | GS 2012, 75 |
+| § 2 Abs. 1, a<sup>ter</sup>) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 2 Abs. 1, d), 9. | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 2 Abs. 1, d), 10. | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 2 Abs. 2, c) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 8 Abs. 1 | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 14 | 11.09.2019 | 01.01.2020 | Sachüberschrift geändert | GS 2019, 33 |
@@ -2233,8 +2332,13 @@ GS 102, 14
 | § 25 Abs. 2, c) | 04.09.2019 | 01.01.2020 | geändert | GS 2019, 32 |
 | § 25 Abs. 2, g) | 04.09.2019 | 01.01.2020 | geändert | GS 2019, 32 |
 | § 25 Abs. 2, h) | 04.09.2019 | 01.01.2020 | eingefügt | GS 2019, 32 |
+| § 25 Abs. 2, h) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 25 Abs. 2, i) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 26 Abs. 1, h) | 04.09.2019 | 01.01.2020 | geändert | GS 2019, 32 |
 | § 26 Abs. 1, i) | 04.09.2019 | 01.01.2020 | eingefügt | GS 2019, 32 |
+| § 26 Abs. 1, i) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 26 Abs. 1, j) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 26 Abs. 1, k) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 27 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 28 Abs. 1, a) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 28 Abs. 1, a), 3. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
@@ -2263,6 +2367,7 @@ GS 102, 14
 | § 42 Abs. 1<sup>bis</sup> | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 42 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
 | § 42 Abs. 2, c) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
+| § 49 | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
 | § 54 Abs. 1 | 04.09.2019 | 01.01.2020 | geändert | GS 2019, 32 |
 | § 54 Abs. 3 | 04.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 32 |
 | § 54 Abs. 4 | 04.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 32 |
@@ -2271,6 +2376,13 @@ GS 102, 14
 | § 55 Abs. 1, g) | 08.05.2018 | 01.01.2019 | geändert | GS 2018, 11 |
 | § 55 Abs. 1, h) | 16.11.2016 | 01.01.2018 | eingefügt | GS 2016, 42 |
 | § 56 Abs. 1, c) | 27.06.2007 | 15.10.2007 | eingefügt | - |
+| Titel 2.1 | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 57<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 59 Abs. 1 | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
+| § 59<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 60 | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
+| Titel 2.2. | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 59<sup>ter</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 64<sup>bis</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
 | § 64<sup>bis</sup> | 11.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 34 |
 | § 64<sup>ter</sup> | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 30 |
@@ -2323,10 +2435,32 @@ GS 102, 14
 | § 91 Abs. 2 | 09.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 30 |
 | § 93 Abs. 2 | 27.06.2007 | 15.10.2007 | geändert | - |
 | § 93 Abs. 3 | 27.06.2007 | 15.10.2007 | eingefügt | - |
+| Titel 4.1.1. | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 105 Abs. 1 | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 106 | 31.08.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 36 |
+| § 106 Abs. 1 | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 106 Abs. 1, a) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 106 Abs. 1, b) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 106 Abs. 1, c) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 106<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 106<sup>ter</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 109 | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
 | § 109 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 110 Abs. 1 | 04.09.2019 | 01.01.2020 | geändert | GS 2019, 32 |
 | § 110<sup>bis</sup> | 04.09.2019 | 01.01.2020 | eingefügt | GS 2019, 32 |
 | § 110<sup>ter</sup> | 04.09.2019 | 01.01.2020 | eingefügt | GS 2019, 32 |
+| Titel 4.1.2. | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
+| § 112 | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
+| § 113 | 31.08.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 36 |
+| § 113 Abs. 1 | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 113 Abs. 1, a) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 113 Abs. 1, b) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 113 Abs. 1, c) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 113 Abs. 2 | 31.08.2021 | 01.01.2022 | aufgehoben | GS 2021, 36 |
+| § 114 | 31.08.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 36 |
+| § 114 Abs. 1 | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 114 Abs. 1, e) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
+| § 114 Abs. 1, f) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 126 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 134 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 137 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
@@ -2352,6 +2486,9 @@ GS 102, 14
 | § 144<sup>quater</sup> Abs. 4 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
 | § 144<sup>quater</sup> Abs. 5 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
 | § 144<sup>quinquies</sup> | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| Titel 4.10 | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 146<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 146<sup>ter</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 148 Abs. 2 | 11.09.2019 | 01.01.2020 | geändert | GS 2019, 33 |
 | § 148 Abs. 2, e) | 11.09.2019 | 01.01.2020 | geändert | GS 2019, 33 |
 | § 148 Abs. 2, f) | 11.09.2019 | 01.01.2020 | eingefügt | GS 2019, 33 |
@@ -2382,6 +2519,7 @@ GS 102, 14
 | § 179 | 09.11.2011 | 01.01.2012 | eingefügt | GS 2011, 29 |
 | § 179 | 04.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 32 |
 | § 180 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
+| § 181 | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 
 [^1]: BGS 111.1.
 [^2]: SR 142.31.
@@ -2436,39 +2574,38 @@ GS 102, 14
 [^51]: SR 831.10.
 [^52]: SR 281.1.
 [^53]: SR 831.40.
-[^54]: SR 210.
-[^55]: SR 211.222.238.
-[^56]: SR 842.
-[^57]: SR 312.5.
-[^58]: SR 312.0.
-[^59]: SR 210; BGS 211.1.
-[^60]: SR 151.3.
-[^61]: BGS 413.111.
-[^62]: SR 831.20.
+[^54]: SR 211.222.238.
+[^55]: SR 842.
+[^56]: SR 312.5.
+[^57]: SR 312.0.
+[^58]: SR 210; BGS 211.1.
+[^59]: SR 151.3.
+[^60]: BGS 413.111.
+[^61]: SR 831.20.
+[^62]: SR 832.10.
 [^63]: SR 832.10.
-[^64]: SR 832.10.
-[^65]: SR 142.31.
-[^66]: BGS 125.12.
-[^67]: BGS 124.11.
+[^64]: SR 142.31.
+[^65]: BGS 125.12.
+[^66]: BGS 124.11.
+[^67]: SR 830.1.
 [^68]: SR 830.1.
-[^69]: SR 830.1.
-[^70]: SR 831.20.
-[^71]: SR 832.10.
-[^72]: SR 832.20.
-[^73]: SR 833.1.
-[^74]: SR 220.
-[^75]: SR 831.30.
-[^76]: SR 311.0.
-[^77]: GS 94, 473 (BGS 131.81).
-[^78]: GS 93, 930 (BGS 832.13).
-[^79]: GS 92, 904 (BGS 831.11).
-[^80]: GS 94, 983 (BGS 831.31).
-[^81]: GS 92, 730 (BGS 321.2).
-[^82]: GS 88, 85 (BGS 833.11).
-[^83]: GS 91, 388 (BGS 835.221).
-[^84]: GS 91, 847 (BGS 838.11).
-[^85]: GS 88, 461 (BGS 212.222).
-[^86]: GS 92, 895 (BGS 835.41).
-[^87]: GS 89, 628 (BGS 835.31).
-[^88]: GS 99, 260 (BGS 834.11).
-[^89]: GS 85, 197 (BGS 837.11).
+[^69]: SR 831.20.
+[^70]: SR 832.10.
+[^71]: SR 832.20.
+[^72]: SR 833.1.
+[^73]: SR 220.
+[^74]: SR 831.30.
+[^75]: SR 311.0.
+[^76]: GS 94, 473 (BGS 131.81).
+[^77]: GS 93, 930 (BGS 832.13).
+[^78]: GS 92, 904 (BGS 831.11).
+[^79]: GS 94, 983 (BGS 831.31).
+[^80]: GS 92, 730 (BGS 321.2).
+[^81]: GS 88, 85 (BGS 833.11).
+[^82]: GS 91, 388 (BGS 835.221).
+[^83]: GS 91, 847 (BGS 838.11).
+[^84]: GS 88, 461 (BGS 212.222).
+[^85]: GS 92, 895 (BGS 835.41).
+[^86]: GS 89, 628 (BGS 835.31).
+[^87]: GS 99, 260 (BGS 834.11).
+[^88]: GS 85, 197 (BGS 837.11).
