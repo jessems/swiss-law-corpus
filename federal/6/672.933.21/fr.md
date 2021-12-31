@@ -4,24 +4,24 @@ sr: "672.933.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/295"
 title: "Ordonnance du 6 septembre 2006 relative à la convention de double imposition conclue entre la Suisse et l'Espagne"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/295/20070601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-295-20070601-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/295/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-295-20220101-fr-xml-8.xml"
 format: "akn"
 ---
 
 672.933.21
 
-Ordonnance<br>relative à la convention de double imposition conclue entre la Suisse et l’Espagne
+Ordonnance <br>relative à la convention de double imposition conclue entre la Suisse et l’Espagne
 
-du 6 septembre 2006 (Etat le 1<sup>er</sup> juin 2007)
+du 6 septembre 2006 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^1] <br>et en application de la Convention du 26 avril 1966 conclue entre la Confédération suisse et l’Espagne en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune[^2] (ci-après désigné par «la Convention»),
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1], <br>et en application de la Convention du 26 avril 1966 conclue entre la Confédération suisse et l’Espagne en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (Convention)[^2],[^3]
 
 arrête:
 
-# Section 1 Echange de renseignements en général
+# Section 1 Échange de renseignements en général
 
 ###### Art. 1
 
@@ -31,7 +31,7 @@ arrête:
 
 <sup>3</sup> Le recours contre la décision de l’Administration fédérale des contributions est régi par les dispositions générales de la procédure fédérale.
 
-# Section 2 Echange de renseignements en cas de fraude fiscale ou d’infraction équivalente
+# Section 2 Échange de renseignements en cas de fraude fiscale ou d’infraction équivalente
 
 ###### Art. 2 Examen préliminaire des demandes espagnoles
 
@@ -39,7 +39,7 @@ arrête:
 
 <sup>2</sup> S’il ne peut être donné suite à une demande d’échange de renseignements, l’Administration fédérale des contributions en fait part à l’autorité espagnole compétente. Cette dernière peut compléter sa demande.
 
-<sup>3</sup> Lorsque, selon l’examen préliminaire, les conditions de l’art. 25<sup>bis</sup>, par. 1, let. c, de la Convention en relation avec le ch. IV de son protocole du 29 juin 2006[^3] sont remplies, l’Administration fédérale des contributions informe la personne qui détient en Suisse des renseignements s’y rapportant (détenteur de renseignements) de l’existence de la demande et des renseignements demandés. Le reste du contenu de la demande n’est pas communiqué au détenteur de renseignements.
+<sup>3</sup> Lorsque, selon l’examen préliminaire, les conditions de l’art. 25<sup>bis</sup>, par. 1, let. c, de la Convention en relation avec le ch. IV de son protocole du 29 juin 2006[^4] sont remplies, l’Administration fédérale des contributions informe la personne qui détient en Suisse des renseignements s’y rapportant (détenteur de renseignements) de l’existence de la demande et des renseignements demandés. Le reste du contenu de la demande n’est pas communiqué au détenteur de renseignements.
 
 <sup>4</sup> L’Administration fédérale des contributions demande simultanément au détenteur de renseignements de lui remettre les renseignements et d’inviter la personne concernée à désigner en Suisse un mandataire habilité à recevoir des notifications.
 
@@ -73,7 +73,7 @@ arrête:
 
 <sup>1</sup> Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les objets, documents ou pièces en relation avec la demande d’échange de renseignements s’y trouvent.
 
-<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^4].
+<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^5].
 
 ###### Art. 7 Saisie d’objets, de documents et de pièces
 
@@ -117,5 +117,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2007.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.933.21
-[^3]: RS 0.672.933.211
-[^4]: RS 313.0
+[^3]: Nouvelle teneur selon le ch. II 8 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
+[^4]: RS 0.672.933.21
+[^5]: RS 313.0

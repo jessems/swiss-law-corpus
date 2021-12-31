@@ -4,20 +4,20 @@ sr: "672.933.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/295"
 title: "Verordnung vom 6. September 2006 zum schweizerisch-spanischen Doppelbesteuerungsabkommen"
 lang: "de"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/295/20070601/de/xml/fedlex-data-admin-ch-eli-cc-2007-295-20070601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/295/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-295-20220101-de-xml-8.xml"
 format: "akn"
 ---
 
 672.933.21
 
-Verordnung<br>zum schweizerisch-spanischen<br>Doppelbesteuerungsabkommen
+Verordnung <br>zum schweizerisch-spanischen Doppelbesteuerungsabkommen
 
-vom 6. September 2006 (Stand am 1. Juni 2007)
+vom 6. September 2006 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf den Bundesbeschluss vom 22. Juni 1951[^1] über die Durchführung <br>von zwischenstaatlichen Abkommen des Bundes zur Vermeidung <br>der Doppelbesteuerung,<br>in Ausführung des Abkommens vom 26. April 1966[^2] zwischen der Schweizerischen Eidgenossenschaft und Spanien zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Abkommen),
+gestützt auf Artikel 35 Absatz 1 des Bundesgesetzes vom 18. Juni 2021[^1] über die Durchführung von internationalen Abkommen im Steuerbereich, <br>in Ausführung des Abkommens vom 26. April 1966[^2] zwischen der Schweizerischen Eidgenossenschaft und Spanien zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Abkommen),[^3]
 
 verordnet:
 
@@ -39,7 +39,7 @@ verordnet:
 
 <sup>2</sup> Kann einem Ersuchen nicht entsprochen werden, so teilt die Eidgenössische Steuerverwaltung dies der zuständigen spanischen Behörde mit. Diese kann ihr Ersuchen ergänzen.
 
-<sup>3</sup> Zeigt die Vorprüfung, dass die Voraussetzungen nach Artikel 25<sup>bis</sup> Absatz 1 Buchstabe c des Abkommens und nach Ziffer IV des Revisionsprotokolls vom 29. Juni 2006[^3] erfüllt sind, so informiert die Eidgenössische Steuerverwaltung diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden.
+<sup>3</sup> Zeigt die Vorprüfung, dass die Voraussetzungen nach Artikel 25<sup>bis</sup> Absatz 1 Buchstabe c des Abkommens und nach Ziffer IV des Revisionsprotokolls vom 29. Juni 2006[^4] erfüllt sind, so informiert die Eidgenössische Steuerverwaltung diejenige Person, die in der Schweiz über die einschlägigen Informationen verfügt (Informationsinhaber), über den Eingang des Ersuchens und über die darin verlangten Informationen. Der übrige Inhalt des Ersuchens darf dem Informationsinhaber nicht mitgeteilt werden.
 
 <sup>4</sup> Die Eidgenössische Steuerverwaltung ersucht den Informationsinhaber gleichzeitig, ihr die Informationen zuzustellen und die betroffene Person aufzufordern, in der Schweiz einen Zustellungsbevollmächtigten zu bezeichnen.
 
@@ -73,7 +73,7 @@ verordnet:
 
 <sup>1</sup> Räume dürfen nur durchsucht werden, wenn es wahrscheinlich ist, dass sich darin die im Zusammenhang mit dem Ersuchen um Austausch von Auskünften stehenden Gegenstände, Dokumente oder Unterlagen befinden.
 
-<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^4] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Durchführung richtet sich nach Artikel 49 des Bundesgesetzes vom 22. März 1974[^5] über das Verwaltungsstrafrecht.
 
 ###### Art. 7 Beschlagnahme von Gegenständen, Dokumenten und Unterlagen
 
@@ -117,5 +117,6 @@ Diese Verordnung tritt am 1. Juni 2007 in Kraft.
 
 [^1]: SR 672.2
 [^2]: SR 0.672.933.21
-[^3]: SR 0.672.933.211
-[^4]: SR 313.0
+[^3]: Fassung gemäss Ziff. II 8 der V vom 10. Nov. 2021 über Anpassungen des Bundesrechts im Bereich der Durchführung von internationalen Abkommen im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 704).
+[^4]: SR 0.672.933.21
+[^5]: SR 313.0
