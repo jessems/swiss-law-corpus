@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193634/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zum
 Steuergesetz und zur Steuerverordnung
-vom 5. Dezember 2000 (Stand 1. Januar 2021)
+vom 5. Dezember 2000 (Stand 1. Januar 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf verschiedene Bestimmungen des Steuergesetzes (StG) vom
 25. April 1999 und der dazugehörenden Steuerverordnung (StV) vom
@@ -164,9 +164,23 @@ Höhe des vollen Abzugs für die auswärtige Verpflegung beschränkt. *
 2
 
 Kanton Appenzell Innerrhoden
-Art. 4
+Art. 3bis *
 
 640.011
+
+abis) Fahrkosten bei unentgeltlicher privater Nutzung von Geschäftsfahrzeugen
+
+Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für
+Fahrten zwischen Wohn- und Arbeitsstätte sowie für weitere private Zwecke,
+so kann anstelle der Abrechnung über die tatsächlichen Kosten der privaten
+Nutzung und des Fahrkostenabzugs nach Art. 3 eine pauschale Fahrkostenberechnung vorgenommen werden.
+1
+
+Bei der pauschalen Fahrkostenberechnung gelten 0.9% des Kaufpreises
+des Fahrzeugs als monatliches Einkommen aus dieser Nutzung.
+2
+
+Art. 4
 
 b) Mehrkosten für Verpflegung (Art. 29 Abs. 1 lit. b StG)
 
@@ -207,15 +221,17 @@ bestimmt.
 Als notwendige Mehrkosten der Unterkunft gelten die ortsüblichen Mietkosten für ein Zimmer.
 3
 
-Für den Abzug der notwendigen Fahrkosten zwischen Arbeitsort und steuerrechtlichem Wohnsitz wird Art. 3 sinngemäss angewendet.
-4
-
 3
 
 640.011
-Art. 6
 
 Kanton Appenzell Innerrhoden
+
+Für den Abzug der notwendigen Fahrkosten zwischen Arbeitsort und steuerrechtlichem Wohnsitz wird Art. 3 sinngemäss angewendet.
+4
+
+Art. 6
+
 d) Übrige Berufskosten (Art. 29 Abs. 1 lit. c StG)
 
 Als übrige Berufskosten können die für die Berufsausübung erforderlichen
@@ -1877,6 +1893,16 @@ geändert
 
 2020-56
 
+07.12.2021
+
+01.01.2022
+
+Art. 3bis
+
+eingefügt
+
+2021-42
+
 22
 
 640.011
@@ -2033,6 +2059,16 @@ Art. 3 Abs. 6
 eingefügt
 
 -
+
+Art. 3bis
+
+07.12.2021
+
+01.01.2022
+
+eingefügt
+
+2021-42
 
 Art. 7
 
@@ -2194,16 +2230,6 @@ Titel geändert
 
 2020-56
 
-Art. 15 Abs. 1
-
-12.11.2013
-
-01.01.2014
-
-geändert
-
--
-
 23
 
 640.011
@@ -2219,6 +2245,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 15 Abs. 1
+
+12.11.2013
+
+01.01.2014
+
+geändert
+
+-
 
 Art. 15 Abs. 1
 
@@ -2550,16 +2586,6 @@ geändert
 
 -
 
-Art. 27 Abs. 4
-
-16.09.2014
-
-16.09.2014
-
-geändert
-
--
-
 24
 
 640.011
@@ -2574,6 +2600,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 27 Abs. 4
+
+16.09.2014
+
+16.09.2014
+
+geändert
+
+-
 
 Art. 29 Abs. 2
 
