@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordonnance du 4 décembre 2009 sur les mesures de police administrative de l'Office fédéral de la police et sur le système d'information HOOGAN (OMAH)"
 short: "OMAH"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2009-847-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les mesures de police administrative de l’Office fédéral d
 
 (OMAH)**[^1]**
 
-du 4 décembre 2009 (Etat le 1<sup>er</sup> avril 2021)
+du 4 décembre 2009 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -76,7 +76,7 @@ Il y a notamment comportement violent et actes de violence lorsqu’une personne
 Sont considérés comme preuve d’un comportement violent:
 
 - a. les décisions judiciaires ou les dénonciations policières allant dans ce sens;
-- b. les témoignages crédibles ou les prises de vue de la police, de l’administration des douanes, du personnel de sécurité ou des fédérations et associations sportives;
+- b. les témoignages crédibles ou les prises de vue de la police, de l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^15], du personnel de sécurité ou des fédérations et associations sportives;
 - c. les interdictions de stade prononcées par les fédérations ou associations sportives;
 - d. les communications d’une autorité étrangère compétente.
 
@@ -99,7 +99,7 @@ Les cantons informent en outre fedpol:
 - b. des infractions aux mesures visées à la let. a;
 - c. des périmètres qu’ils ont délimités, ainsi que des plans correspondants.
 
-<sup>3</sup> Fedpol détermine l’échelle des plans visés à l’al. 2, let. c.[^15]
+<sup>3</sup> Fedpol détermine l’échelle des plans visés à l’al. 2, let. c.[^16]
 
 ###### Art. 7 Interdiction de se rendre dans un pays donné
 
@@ -129,7 +129,7 @@ Il y a des éléments concrets et actuels pouvant motiver une interdiction de se
 
 <sup>7</sup> L’interdiction de se rendre dans un pays donné doit être consignée dans le système de recherches informatisées de la police (RIPOL) et communiquée aux autorités douanières suisses et aux autorités policières et douanières étrangères compétentes.
 
-###### Art. 7a[^16] Interdiction de stade, interdiction de périmètre et obligation de se présenter à la police
+###### Art. 7a[^17] Interdiction de stade, interdiction de périmètre et obligation de se présenter à la police
 
 <sup>1</sup> Fedpol peut émettre à l’intention des organisateurs de manifestations sportives la recommandation de prononcer une interdiction de stade contre une personne qui a commis un acte de violence à l’intérieur ou à l’extérieur du stade lors d’une manifestation sportive. La recommandation est assortie des données nécessaires au sens de l’art. 24*a*, al. 3, LMSI.
 
@@ -139,7 +139,7 @@ Il y a des éléments concrets et actuels pouvant motiver une interdiction de se
 
 ###### Art. 8 Données
 
-<sup>1</sup> Le système électronique d’information HOOGAN permet la saisie de données relatives aux personnes qui ont commis des actes de violence lors d’une manifestation sportive en Suisse ou à l’étranger et contre lesquelles une mesure selon l’art. 6, al. 2, let. a, ou une interdiction de se rendre dans un pays donné selon l’art. 7 a été décidée.[^17]
+<sup>1</sup> Le système électronique d’information HOOGAN permet la saisie de données relatives aux personnes qui ont commis des actes de violence lors d’une manifestation sportive en Suisse ou à l’étranger et contre lesquelles une mesure selon l’art. 6, al. 2, let. a, ou une interdiction de se rendre dans un pays donné selon l’art. 7 a été décidée.[^18]
 
 <sup>2</sup> Les manifestations sportives et les événements qui y sont liés ainsi que les périmètres délimités par les cantons sont saisis dans HOOGAN.
 
@@ -151,21 +151,21 @@ Les autorités ci-après ont accès à HOOGAN exclusivement aux fins suivantes:
 
 - a.
   les services de fedpol suivants:
-  - 1.[^18] la Section Hooliganisme: pour l’exploitation de HOOGAN, les décisions d’interdiction de se rendre dans un pays donné, l’échange d’informations prévu par la loi, ainsi que l’évaluation de l’analyse et l’appréciation de la situation,
+  - 1.[^19] la Section Hooliganisme: pour l’exploitation de HOOGAN, les décisions d’interdiction de se rendre dans un pays donné, l’échange d’informations prévu par la loi, ainsi que l’évaluation de l’analyse et l’appréciation de la situation,
   - 2. la centrale d’engagement de fedpol: pour l’identification des personnes en cas de violence lors de manifestations sportives,
   - 3. le préposé de fedpol à la protection des données et à la protection des informations: pour le traitement des demandes de renseignement et d’effacement liées à HOOGAN;
 - b. les collaborateurs des autorités cantonales de police chargés d’empêcher la violence lors de manifestations sportives: pour les interdictions de périmètre, les obligations de se présenter à la police et les gardes à vue, pour l’évaluation de l’analyse et l’appréciation de la situation, ainsi que pour la communication de données personnelles aux organisateurs de manifestations sportives en Suisse;
 - c. les services des autorités cantonales de police: pour l’identification des personnes en cas de violence lors de manifestations sportives;
-- d. les services du Corps des gardes-frontière (Cgfr) de l’Administration fédérale des douanes (AFD): pour l’exécution des interdictions de se rendre dans un pays donné et d’entrer sur le territoire suisse;
+- d. les services du Corps des gardes-frontière (Cgfr) de l’OFDF pour l’exécution des interdictions de se rendre dans un pays donné et d’entrer sur le territoire suisse;
 - e. les services de l’Observatoire suisse du hooliganisme: pour l’examen préalable des communications reçues concernant les interdictions de stade et les rapports relatifs aux manifestations sportives des organisateurs de manifestations sportives, ainsi que pour les demandes d’interdiction de se rendre dans un pays donné, d’interdiction de périmètre et d’obligation de se présenter à la police.
 
-<sup>2</sup> Un accès complet ou un accès partiel à HOOGAN peut être autorisé. L’accès complet permet la lecture, la saisie, la modification et l’effacement de données. L’accès partiel ne permet que la lecture des données actives dans un cas concret.[^19]
+<sup>2</sup> Un accès complet ou un accès partiel à HOOGAN peut être autorisé. L’accès complet permet la lecture, la saisie, la modification et l’effacement de données. L’accès partiel ne permet que la lecture des données actives dans un cas concret.[^20]
 
 <sup>3</sup>
 
 Disposent d’un accès complet:
 
-- a.[^20] la Section Hooliganisme;
+- a.[^21] la Section Hooliganisme;
 - b. l’Observatoire suisse du hooliganisme;
 - c. les collaborateurs des autorités cantonales de police et du Cgfr chargés d’empêcher la violence lors de manifestations sportives.
 
@@ -180,13 +180,13 @@ Disposent d’un accès partiel:
 
 <sup>5</sup> L’accès partiel des autorités cantonales de police et du Cgfr passe par l’interface du système d’information RIPOL.
 
-<sup>6</sup> Les champs de données et les droits de traitement sont mentionnés dans l’annexe.[^21]
+<sup>6</sup> Les champs de données et les droits de traitement sont mentionnés dans l’annexe.[^22]
 
-<sup>7</sup> Les autorités mentionnées à l’al. 1 veillent au respect des dispositions relatives à la protection des données et à la sécurité informatique.[^22]
+<sup>7</sup> Les autorités mentionnées à l’al. 1 veillent au respect des dispositions relatives à la protection des données et à la sécurité informatique.[^23]
 
-<sup>8</sup> Le chef de la Section Hooliganisme de fedpol, ou son suppléant, statue sur les demandes d’accès individuelles des autorités visées à l’al. 1.[^23]
+<sup>8</sup> Le chef de la Section Hooliganisme de fedpol, ou son suppléant, statue sur les demandes d’accès individuelles des autorités visées à l’al. 1.[^24]
 
-<sup>9</sup> La responsabilité du système HOOGAN incombe à la Section Hooliganisme.[^24]
+<sup>9</sup> La responsabilité du système HOOGAN incombe à la Section Hooliganisme.[^25]
 
 ###### Art. 10 Utilisation et communication des données par les organisateurs <br>de manifestations sportives
 
@@ -227,8 +227,8 @@ Il signale au destinataire que:
 
 Pour garantir la sécurité des données, sont applicables:
 
-- a. l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^25];
-- b.[^26] l’ordonnance du 27 mai 2020 sur les cyberrisques.
+- a. l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^26];
+- b.[^27] l’ordonnance du 27 mai 2020 sur les cyberrisques.
 
 <sup>2</sup>
 
@@ -240,7 +240,7 @@ Fedpol précise dans un règlement de traitement:
 
 # Section 5 ...
 
-###### Art. 14 à 28[^27]
+###### Art. 14 à 28[^28]
 
 # Section 6 Entrée en vigueur
 
@@ -266,7 +266,7 @@ SH = Section Hooliganisme
 
 CSI = Centre de services informatiques du DFJP
 
-AFD = Administration fédérale des douanes
+OFDF = Office fédéral de la douane et de la sécurité des frontières
 
 Observatoire = Observatoire suisse du hooliganisme
 
@@ -276,9 +276,9 @@ F = Postes frontière
 
 R = Police cantonale
 
-|  |  |  |  | **Accès complet à HOOGAN dans le domaine de la product****i****on** | **Accès partiel à HOOGAN via le RIPOL** |  |  |  |  |  |  |  |
+|  |  |  |  | **Accès complet à HOOGAN dans le domaine de la production** | **Accès partiel à HOOGAN via le RIPOL** |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | **Service** | SH | SH | AFD, cantons, Observatoire | SH | SH, CSI | cantons,<br> Observatoire | Observatoire | Unités <br> organisationnelles<br> E, F, R |  |
+|  |  |  | **Service** | SH | SH | OFDF, cantons, Observatoire | SH | SH, CSI | cantons,<br> Observatoire | Observatoire | Unités <br> organisationnelles<br> E, F, R |  |
 |  |  |  | **Rôle** | Analyse <br> préliminaire <br> fedpol − −> | Assurance qualité<br> fedpol − −> | Utilisateur − −> | Administrateur − −> | Administrateur <br> technique − −> | Collaborateur <br> spécialisé − −> | Collaborateur <br> spécialisé <br> Observatoire − −> | Utilisateur via le <br> RIPOL − −> | Administrateur des utilisateurs du<br> RIPOL |
 | **Domaines de données** | **Champs de données** | **Droits de traitement** |  |  |  |  |  |  |  |  |  |  |
 | Personne | Données personnelles, adresse, mesures, <br>violations de mesures, événement lié à une personne, lien | présaisir | LMS | - | - | - | - | LMS | LMS | - | - |  |
@@ -313,16 +313,17 @@ R = Police cantonale
 [^12]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^13]: Introduite par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^14]: Introduite par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^16]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^17]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^24]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^25]: RS 235.11
-[^26]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^27]: Abrogé par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^25]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^26]: RS 235.11
+[^27]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^28]: Abrogé par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
