@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Loi fédérale du 24 mars 2006 sur les allocations familiales et les aides financières aux organisations familiales (Loi sur les allocations familiales, LAFam)"
 short: "LAFam"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-51-20210101-fr-xml-5.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-51-20220101-fr-xml-11.xml"
 format: "akn"
 ---
 
 836.2
 
-Loi fédérale <br>sur les allocations familiales et les aides financières<br>allouées aux organisations familiales**<sup>[^1]∗</sup>**
+Loi fédérale <br>sur les allocations familiales et les aides financières allouées aux organisations familiales<sup>[^1]</sup>
 
-(Loi sur les allocations familiales, LAFam)**<sup>[^2]</sup>**
+(Loi sur les allocations familiales, LAFam)<sup>[^2]</sup>
 
-du 24 mars 2006 (Etat le 1<sup>er</sup> janvier 2021)
+du 24 mars 2006 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 116, al. 1, 2 et 4, de la Constitution[^3],[^4]<br>vu le rapport de la Commission de la sécurité sociale et de la santé publique du Conseil national du 20 novembre 1998[^5] et le rapport complémentaire du<br>8 septembre 2004[^6],<br>vu les avis du Conseil fédéral du 28 juin 2000[^7] et du 10 novembre 2004[^8],
+vu l’art. 116, al. 1, 2 et 4, de la Constitution[^3],[^4]<br>vu le rapport de la Commission de la sécurité sociale et de la santé publique du Conseil national du 20 novembre 1998[^5] et le rapport complémentaire du 8 septembre 2004[^6],<br>vu les avis du Conseil fédéral du 28 juin 2000[^7] et du 10 novembre 2004[^8],
 
 arrête:
 
@@ -372,7 +372,7 @@ Sont applicables par analogie les dispositions de la législation sur l’AVS, y
 - e<sup>bis</sup>.[^53] la réduction et la remise des cotisations (art. 11 LAVS);
 - e<sup>ter</sup>.[^54] la perception des cotisations (art. 14 à 16 LAVS);
 - f.[^55] le numéro AVS (art. 50*c* LAVS);
-- g.[^56] l’utilisation systématique du numéro AVS (art. 50*d*LAVS).
+- g.[^56] l’utilisation systématique du numéro AVS (art. 153*b* à 153*i* LAVS).
 
 ###### Art. 26 Dispositions cantonales
 
@@ -418,7 +418,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^62]
+…[^62]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
@@ -436,22 +436,22 @@ Annexe
 [^14]: RS 210
 [^15]: Nouvelle teneur de la phrase selon l’annexe ch. 4 de la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 [^16]: RS 210
-[^17]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^18]: Introduite par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^18]: Introduite par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
 [^19]: RS 830.1
-[^20]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
 [^21]: RS 831.10
-[^22]: Introduite par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^23]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^24]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^25]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^26]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^27]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^28]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^29]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
+[^22]: Introduite par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^26]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^28]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^29]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
 [^30]: RS 836.1
-[^31]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
-[^32]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973 4949; FF 2009 5389 5407).
+[^31]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^32]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
 [^33]: RS 834.1
 [^34]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
 [^35]: RS 831.10
@@ -475,10 +475,10 @@ Annexe
 [^53]: Introduite par le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
 [^54]: Introduite par le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
 [^55]: Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
-[^56]: Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
+[^56]: Introduite par le ch. I de la LF du 18 juin 2010 (RO 2010 4491; FF 2009 5491). Nouvelle teneur selon l’annexe ch. 35 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
 [^57]: RS 830.1
 [^58]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
 [^59]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
-[^60]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3973; FF 2009 5389 5407).
+[^60]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3973; FF 2009 5389, 5407).
 [^61]: ACF du 31 oct. 2007
 [^62]: Les mod. peuvent être consultées au RO 2008 131.
