@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/207728/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-25 mai 2021
+1er janvier 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -166,7 +166,7 @@ d'Etat.
 Teneur selon A du 25 mai 2021 (FO 2021 N° 21) avec effet immédiat
 Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 er juin 2017 et A du 25 mai
 2021 (FO 2021 N° 21) avec effet immédiat
-Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 er juin 2017 et A du 25 mai
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1er juin 2017 et A du 25 mai
 2021 (FO 2021 N° 21) avec effet immédiat
 Teneur selon A du 11 février 2015 (FO 2015 N° 6) avec effet au 1er mars 2015 et A du 25 mai
 2021 (FO 2021 N° 21) avec effet immédiat
@@ -323,10 +323,10 @@ Police neuchâteloise
 Service de la sécurité civile et militaire
 Service de la culture
 Office du patrimoine et de l'archéologie
-
 25)
 
-Teneur selon A du 25 mai 2021 (FO 2021 N° 21) avec effet immédiat
+Teneur selon A du 25 mai 2021 (FO 2021 N° 21) avec effet immédiat et A du 6 décembre 2021
+(FO 2021 N° 49) avec effet au 1er janvier 2022
 
 5
 
@@ -401,10 +401,10 @@ Office de l'asile en second accueil
 Office de l’intégration et de la formation du domaine de l’asile
 Service de la cohésion multiculturelle
 Service de l'action sociale
+Direction
 Office cantonal de l'aide sociale
 Office de recouvrement et d'avances des contributions d'entretien
-Office des bourses
-Office cantonal de l’assurance-maladie
+Office cantonal de l’assurance-maladie et des bourses d’études
 Service d’accompagnement et d’hébergement de l’adulte
 
 Chancellerie d'Etat
