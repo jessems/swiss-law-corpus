@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/190070/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
 
 210.1
 Loi d'application du code civil suisse (LACC)
-du 10.02.2012 (version entrée en vigueur le 01.07.2020)
+du 10.02.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu le code civil suisse du 10 décembre 1907 (CCS);
@@ -146,6 +146,19 @@ d'Etat, par voie d'ordonnance.
 
 Code civil - Loi d'application
 
+Art. 6a
+Exécution des mesures de surveillance électronique (CCS 28c)
+1
+Le service chargé de l'application des sanctions pénales et de la probation 1)
+s'occupe de l'exécution de la surveillance électronique ordonnée par le président ou la présidente de tribunal dans les cas de violence, de menaces ou de
+harcèlement.
+2
+Le président ou la présidente de tribunal statue sur la participation aux frais
+d'exécution de la surveillance électronique en appliquant, par analogie, les
+règles et le tarif pour la surveillance électronique fixés par la Conférence latine des autorités cantonales compétentes en matière d'exécution des peines et
+des mesures.
+3
+Pour le surplus, le Conseil d'Etat règle la procédure par voie d'ordonnance.
 Art. 6b
 Communication des mesures (CCS 28b al. 3bis)
 1
@@ -173,6 +186,16 @@ Association illicite (CCS 78)
 1
 Le Ministère public est l'autorité compétente pour requérir la dissolution
 d'une association dont le but est illicite ou contraire aux mœurs.
+1)
+
+Actuellement: Service de l'exécution des sanctions pénales et de la probation.
+
+4
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 9
 Surveillance des fondations (CCS 59, 80ss)
 1
@@ -184,13 +207,7 @@ Les recours contre les décisions de l'autorité de surveillance sont portés de
 3
 La mesure dans laquelle la surveillance de l'autorité cantonale peut s'exercer
 sur les fondations de droit public est fixée par voie d'ordonnance.
-
 4
-
-210.1
-
-Code civil - Loi d'application
-
 La surveillance des institutions de prévoyance et des institutions servant à la
 prévoyance professionnelle est régie par la législation spéciale. Le Conseil
 d'Etat est compétent pour adhérer à une région de surveillance commune au
@@ -202,8 +219,6 @@ délai fixé, à une décision. Lorsque les circonstances le justifient, cette
 amende peut aussi être infligée aux organes de la fondation à titre personnel.
 6
 Le Conseil d'Etat fixe par voie d'ordonnance les émoluments de surveillance.
-4
-
 3
 
 Droit de la famille
@@ -223,20 +238,6 @@ Art. 11
 Décès du père recherché (CCS 261 al. 2)
 1
 L'action est intentée en dernier lieu contre l'Etat.
-Art. 12
-
-Surveillance des enfants placés chez des parents nourriciers
-(CCS 316)
-1
-La Direction chargée de la protection de la jeunesse et des structures d'accueil de la petite enfance 1) est compétente pour délivrer l'autorisation d'accueil et pour surveiller le placement d'enfants chez des parents nourriciers.
-2
-Certaines tâches de surveillance peuvent être déléguées à des services et institutions publics ou privés qui ont des connaissances appropriées dans le domaine de l'éducation ou de la garde d'enfants et qui sont organisés à cet effet.
-3
-La répartition des compétences, les modalités de la surveillance, les exceptions et la procédure sont déterminées par le Conseil d'Etat par voie d'ordonnance.
-
-1)
-
-Actuellement: Direction de la santé et des affaires sociales.
 
 5
 
@@ -244,6 +245,16 @@ Actuellement: Direction de la santé et des affaires sociales.
 
 Code civil - Loi d'application
 
+Art. 12
+
+Surveillance des enfants placés chez des parents nourriciers
+(CCS 316)
+1
+La Direction chargée de la protection de la jeunesse et des structures d'accueil de la petite enfance 2) est compétente pour délivrer l'autorisation d'accueil et pour surveiller le placement d'enfants chez des parents nourriciers.
+2
+Certaines tâches de surveillance peuvent être déléguées à des services et institutions publics ou privés qui ont des connaissances appropriées dans le domaine de l'éducation ou de la garde d'enfants et qui sont organisés à cet effet.
+3
+La répartition des compétences, les modalités de la surveillance, les exceptions et la procédure sont déterminées par le Conseil d'Etat par voie d'ordonnance.
 Art. 13
 Indivision (CCS 348)
 1
@@ -271,6 +282,17 @@ al. 2 et 3 CCS).
 La réalisation de certaines opérations peut être déléguée au personnel du
 greffe ou à des assesseur-e-s. En outre, lorsque cela paraît nécessaire, notamment en raison de la complexité de la succession, le ou la juge de paix s'as sure le concours de mandataires professionnels, aux frais de la succession.
 Ceux-ci engagent leur propre responsabilité.
+
+2)
+
+Actuellement: Direction de la santé et des affaires sociales.
+
+6
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 15
 Notaires (CCS 499ss, 534, 559)
 1
@@ -288,13 +310,6 @@ Quiconque a accepté la garde d'un tel acte ou en a trouvé un parmi les effets
 du testateur ou de la testatrice doit le remettre dès la connaissance du décès
 au ou à la juge de paix, qui dresse un procès-verbal de la présentation et de
 l'état du document et le commet à la garde d'un ou d'une notaire.
-
-6
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 17
 
 Disposition pour cause de mort (CCS 556) – Convocation (CCS
@@ -319,6 +334,13 @@ Disposition pour cause de mort (CCS 556) – Avis
 Si le ou la notaire apprend que des héritiers ou héritières légaux n'ont pas
 été convoqués à la séance d'ouverture, il les informe de ce qu'elle a eu lieu.
 Cet avis leur est donné par lettre, si le ou la notaire connaît leur domicile; si non, il est inséré dans la Feuille officielle.
+
+7
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 20
 
 Disposition pour cause de mort (CCS 556) – Communication aux
@@ -341,17 +363,7 @@ Art. 22
 Héritiers ou héritières sans personnalité civile (CCS 539)
 1
 Le ou la juge de paix veille à ce que les libéralités faites à un groupe de per sonnes qui n'a pas la personnalité civile soient portées à la connaissance de la
-Direction chargée de la surveillance des fondations 2).
-2)
-
-Actuellement: Direction de la sécurité et de la justice.
-
-7
-
-210.1
-
-Code civil - Loi d'application
-
+Direction chargée de la surveillance des fondations 3).
 Art. 23
 Mesures en cas d'absence (CCS 546 à 550)
 1
@@ -374,8 +386,19 @@ Revendications (CCS 490, 551ss, 568)
 1
 La personne qui dirige les opérations d'inventaire apprécie provisoirement
 les revendications et porte au procès-verbal sa décision à cet égard.
-2
+3)
+
+Actuellement: Direction de la sécurité, de la justice et du sport.
+
+8
+
+210.1
+
+Code civil - Loi d'application
+
 Suivant les circonstances, elle remet aux personnes intéressées les objets revendiqués, au besoin moyennant sûretés.
+2
+
 Art. 26
 Bénéfice d'inventaire (CCS 581) – Objets
 1
@@ -397,13 +420,6 @@ par parties sont portés en un seul article et sous un seul numéro.
 4
 Les objets analogues ou de même nature (notamment le mobilier de ménage
 et d'exploitation) sont, autant que possible, classés ensemble.
-
-8
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 28
 Administration des biens (CCS 581, 585)
 1
@@ -414,6 +430,13 @@ Si les circonstances l'exigent, notamment s'il y a lieu de continuer l'exploitat
 juge de paix nomme un administrateur ou une administratrice qui gère tout ou
 partie de la succession, à charge de rendre compte à qui il appartiendra. L'administrateur ou l'administratrice engage sa propre responsabilité et a les
 mêmes responsabilités que les curateurs ou curatrices.
+
+9
+
+210.1
+
+Code civil - Loi d'application
+
 5
 
 Droits réels
@@ -443,18 +466,8 @@ fonds nouvellement occupés prennent, à titre de compensation, le lit abandonn�
 Art. 31
 Terrains en mouvement – Définition (CCS 660a)
 1
-Le ou la propriétaire qui rend vraisemblable que son terrain est en mouvement permanent peut demander à la Direction dont relève la mensuration officielle 3) que soit défini le périmètre des fonds concernés par ce mouvement.
-
-3)
-
-Actuellement: Direction des finances.
-
-9
-
-210.1
-
-Code civil - Loi d'application
-
+Le ou la propriétaire qui rend vraisemblable que son terrain est en mouvement permanent peut demander à la Direction dont relève la mensuration officielle 4) que soit défini le périmètre des fonds concernés par ce mouvement.
+2
 La Direction ne prend la décision de procéder à cette définition que si cette
 procédure est justifiée, en particulier vu la nature des immeubles concernés.
 3
@@ -466,7 +479,15 @@ dans le périmètre ainsi qu'à la charge des titulaires des servitudes inscrite
 4
 Les cas où cette définition a lieu d'office, conformément à la législation sur
 la mensuration officielle, sont réservés.
-2
+4)
+
+Actuellement: Direction des finances.
+
+10
+
+210.1
+
+Code civil - Loi d'application
 
 Art. 32
 Terrains en mouvement – Périmètre (CCS 660a)
@@ -496,12 +517,6 @@ Immeubles sans maître (CCS 658, 664)
 1
 Les immeubles immatriculés comme biens sans maître et ceux qui ont fait
 l'objet d'une déréliction deviennent la propriété de l'Etat.
-10
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 35
 Fouilles (CCS 686)
 1
@@ -509,6 +524,13 @@ Il est interdit de réaliser une fouille ou une autre excavation, de retirer la
 terre qui soutient un fonds voisin, d'entreposer des choses ou d'exercer une
 autre activité analogue si cela risque de nuire à un mur ou une autre construction sis sur le fonds voisin, à moins de construire un ouvrage de protection ou
 de respecter une distance suffisante pour prévenir tout dommage.
+
+11
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 36
 Mur mitoyen (CCS 686) – Dans l'alignement des bornes
 1
@@ -540,13 +562,6 @@ poutres ou solives jusqu'à la moitié de l'épaisseur, mais il ou elle ne peut 
 appliquer ou appuyer aucun ouvrage dont l'effet serait d'affaiblir ou de dégrader le mur.
 2
 Aucun des copropriétaires ne peut pratiquer de cavité dans le mur mitoyen.
-
-11
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 40
 Mur mitoyen (CCS 686) – Remplacement
 1
@@ -560,8 +575,16 @@ travaux de reconstruction.
 Toutefois, le voisin ou la voisine devra contribuer, pour une part équitable,
 aux frais de restauration du mur séparatif, si ce dernier était en mauvais état
 ou ne correspondait plus aux exigences légales.
-3
+
+12
+
+210.1
+
+Code civil - Loi d'application
+
 Lorsqu'on reconstruit un mur mitoyen ou une maison tout entière, les servitudes se continuent, sans aggravation, à l'égard du nouveau mur ou de la nouvelle maison.
+3
+
 Art. 41
 Mur mitoyen (CCS 686) – Surélévation
 1
@@ -592,13 +615,6 @@ divers propriétaires, aucun d'eux ne peut y apporter des modifications de natur
 2
 Les parties mitoyennes et tout ce qui intéresse également l'ensemble des
 propriétaires doivent être entretenus en bon état, à frais communs et proportionnellement au droit de chacun.
-
-12
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 44
 
 Restrictions dans les plantations (CCS 687, 688) – Champ d'application
@@ -609,6 +625,13 @@ ainsi qu'à celles qui ont crû spontanément.
 Elles ne s'appliquent pas aux plantations situées au bord des forêts, des ravins et sur la limite de deux pâturages alpestres. Les dispositions sur les clôtures sont en outre réservées.
 3
 Les dispositions du droit public sont réservées.
+
+13
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 45
 
 Restrictions dans les plantations (CCS 687, 688) – Distance et
@@ -641,13 +664,6 @@ Les arbres ou branches coupés, arrachés ou brisés par le vent et projetés su
 le fonds voisin doivent, sur demande, être enlevés incessamment par le ou la
 propriétaire des arbres, à défaut de quoi le ou la propriétaire du fonds voisin
 peut évacuer les branches et exiger le paiement du travail.
-
-13
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 48
 
 Restrictions dans les plantations (CCS 687, 688) – Arbres mitoyens
@@ -660,6 +676,13 @@ sont réservées.
 3
 L'arbre abattu est partagé entre les copropriétaires, dans la proportion de
 leur droit.
+
+14
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 49
 
 Restrictions dans les plantations (CCS 687, 688) – Dégagement
@@ -695,13 +718,6 @@ ou à la propriétaire des fonds utilisés.
 Le glissage et le dévalage des bois, à travers le fonds d'autrui, ne peuvent
 avoir lieu que moyennant réparation du dommage et lorsque l'utilisation
 d'autres moyens de transport serait disproportionnée.
-
-14
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 52
 Droits de passage (CCS 695) – A char (CCS 695, 740)
 1
@@ -714,6 +730,13 @@ les largeurs valables lors de la constitution de la servitude restent applicable
 sauf convention, décision judiciaire ou usage contraires.
 3
 L'octroi d'un passage nécessaire demeure réservé.
+
+15
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 53
 
 Droits de passage (CCS 695) – Construction et entretien d'une
@@ -747,17 +770,9 @@ Clôtures (CCS 697) – Principe
 1
 Le ou la propriétaire d'un fonds est libre de le clore, sous réserve du passage
 nécessaire, des droits acquis et des restrictions prescrites par la loi.
-
-15
-
-210.1
-
-Code civil - Loi d'application
-
+2
 Le ou la propriétaire d'un pâturage est tenu-e de le clore de telle manière
 que le bétail ne puisse pénétrer sur un fonds voisin. Est considéré comme pâturage tout fonds servant principalement à faire brouter le bétail laissé en liberté.
-2
-
 Art. 58
 Clôtures (CCS 697) – Haies vives
 1
@@ -766,12 +781,19 @@ qu'à 60 centimètres de la ligne séparative des fonds. Si elle doit servir de 
 2
 La haie vive ne peut excéder 120 centimètres de hauteur après la tonte, qui
 doit s'effectuer au moins tous les deux ans ou, si la haie sépare deux pâturages, tous les quatre ans.
-3
+16
+
+210.1
+
+Code civil - Loi d'application
+
 Le voisin ou la voisine a toujours le droit d'élaguer les branches de la haie
 qui avancent sur son fonds.
 4
 La législation sur les routes demeure réservée pour les haies vives qui
 bordent les routes publiques.
+3
+
 Art. 59
 Clôtures (CCS 697) – En limites
 1
@@ -799,16 +821,9 @@ Art. 61
 Clôtures (CCS 697) – Entretien
 1
 Toute clôture mitoyenne doit être entretenue à frais communs.
-16
-
-210.1
-
-Code civil - Loi d'application
-
+2
 Le ou la propriétaire du fossé mitoyen ne peut pas se soustraire à cette obligation en renonçant à la mitoyenneté quand le fossé sert à l'assainissement de
 son fonds.
-2
-
 Art. 62
 Clôtures (CCS 697) – Suppression
 1
@@ -820,9 +835,16 @@ la haie, sans cependant pouvoir exiger qu'elle soit supprimée.
 Si la haie mitoyenne est une haie vive, ils peuvent couper les branches qui
 avancent sur leur fonds, sans que le ou la propriétaire du fonds voisin puisse
 être astreint-e à enlever la haie ou à la remplacer par une autre clôture.
-3
+17
+
+210.1
+
+Code civil - Loi d'application
+
 Si la haie entre deux fonds de même nature est supprimée du consentement
 des deux propriétaires, ils en font le partage, à moins de droits acquis.
+3
+
 Art. 63
 Clôtures (CCS 697) – Abandon
 1
@@ -854,12 +876,6 @@ La haie entre deux fonds de différente nature, à l'exception du pâturage, est
 présumée appartenir au ou à la propriétaire du fonds le plus précieux.
 5
 La haie entre un pâturage et un fonds d'une autre nature est présumée appartenir au ou à la propriétaire du pâturage.
-17
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 65
 Mise à ban (CCS 699; CPC 248 let. c, 258ss)
 1
@@ -871,6 +887,13 @@ Le président ou la présidente du tribunal d'arrondissement statue sur l'action
 en validation de la mise à ban consécutive à une opposition.
 3
 L'amende est prononcée par le préfet conformément à la loi sur la justice.
+
+18
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 66
 Eaux de ruissellement (CCS 664, 689 al. 3, 704)
 1
@@ -898,13 +921,6 @@ Les frais d'entretien du collecteur commun sont répartis dans la même proporti
 Si le collecteur commun devient insuffisant par suite de nouveaux travaux
 effectués par l'un ou l'autre des propriétaires, il est transformé aux frais de la
 personne qui a fait exécuter les travaux.
-
-18
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 69
 Choses trouvées (CCS 720 à 722)
 1
@@ -917,9 +933,17 @@ Le Conseil d'Etat adopte les dispositions réglementaires nécessaires. Cellesci
 vente d'une chose trouvée et les organes chargés de procéder à la vente des
 choses non réclamées. Elles peuvent autoriser la remise gratuite à des tiers ou
 la destruction de choses non réclamées, lorsqu'elles n'ont pas ou peu de valeur marchande.
-3
+
+19
+
+210.1
+
+Code civil - Loi d'application
+
 L'autorité compétente pour recevoir les annonces d'animaux trouvés est le
-service chargé des affaires vétérinaires 4).
+service chargé des affaires vétérinaires 5).
+3
+
 5.2
 
 Autres droits réels
@@ -945,23 +969,22 @@ somme offerte. Il ou elle le transmet avec un extrait de l'acte d'aliénation de
 l'immeuble aux créanciers et créancières, les somme de déclarer dans le mois
 s'ils exigent la vente aux enchères publiques et fixe le montant des frais qu'ils
 doivent éventuellement avancer.
-
-4)
-
-Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
-
-19
-
-210.1
-
-Code civil - Loi d'application
-
+3
 Si la vente a été requise et l'avance de frais effectuée, le conservateur ou la
 conservatrice avise le ou la juge de paix, qui pourvoit aux publications nécessaires, fait procéder aux enchères et transmet au conservateur ou à la conservatrice le procès-verbal avec les sommes encaissées, défalcation faite des
 frais, s'il y a lieu.
 4
 Aussitôt que les fonds ont été remis aux créanciers et créancières, le conservateur ou la conservatrice radie les hypothèques.
-3
+
+5)
+
+Actuellement: Service de la sécurité alimentaire et des affaires vétérinaires.
+
+20
+
+210.1
+
+Code civil - Loi d'application
 
 Art. 72
 Répartition de la garantie hypothécaire (CCS 832 à 834)
@@ -991,23 +1014,23 @@ Les dispositions légales contraires sont réservées.
 Art. 74
 Gages sur le bétail (CCS 885)
 1
-La Direction chargée des affaires agricoles 5) est l'autorité cantonale de surveillance en matière de crédits garantis par des gages sur le bétail. Elle est
+La Direction chargée des affaires agricoles 6) est l'autorité cantonale de surveillance en matière de crédits garantis par des gages sur le bétail. Elle est
 compétente pour octroyer l'autorisation d'accorder de tels crédits.
-5)
-
-Actuellement: Direction des institutions, de l'agriculture et des forêts.
-
-20
-
-210.1
-
-Code civil - Loi d'application
-
+2
 Elle désigne les personnes chargées d'exercer en ce domaine les tâches attribuées par le droit fédéral à l'inspecteur ou l'inspectrice du bétail.
 3
 Le registre des inscriptions est tenu par le ou la préposé-e de l'office des
 poursuites.
-2
+
+6)
+
+Actuellement: Direction des institutions, de l'agriculture et des forêts.
+
+21
+
+210.1
+
+Code civil - Loi d'application
 
 Art. 75
 Prêts sur gages (CCS 907)
@@ -1024,7 +1047,7 @@ concernant l'organisation, la comptabilité et le contrôle de ces établissemen
 la forme des reçus et le tarif des émoluments sont fixées par une ordonnance
 du Conseil d'Etat.
 3
-La Direction chargée de la police du commerce 6) exerce la surveillance en
+La Direction chargée de la police du commerce 7) exerce la surveillance en
 ce domaine.
 6
 
@@ -1047,21 +1070,20 @@ Enchères publiques volontaires (CO 229ss) – Autorité compétente
 Les enchères publiques volontaires se déroulent sous l'autorité ou d'un huissier ou d'une huissière de justice ou d'un ou d'une notaire ou d'une personne
 autorisée par la Direction chargée de la police du commerce, rémunéré-e au
 tarif officiel.
+2
+Cette personne veille à la régularité des opérations, établit ou contrôle les
+conditions de vente et le procès-verbal. Elle assure ou délègue la direction
+des enchères, à moins que le vendeur ou la vendeuse n'assume personnellement cette fonction ou ne mandate une tierce personne pour le faire.
 
-6)
+7)
 
-Actuellement: Direction de la sécurité et de la justice.
+Actuellement: Direction de la sécurité, de la justice et du sport.
 
-21
+22
 
 210.1
 
 Code civil - Loi d'application
-
-Cette personne veille à la régularité des opérations, établit ou contrôle les
-conditions de vente et le procès-verbal. Elle assure ou délègue la direction
-des enchères, à moins que le vendeur ou la vendeuse n'assume personnellement cette fonction ou ne mandate une tierce personne pour le faire.
-2
 
 Art. 79
 Enchères publiques volontaires (CO 229ss) – Publication
@@ -1104,16 +1126,15 @@ doivent demeurer à la disposition de chacun et chacune.
 2
 L'adjudication ne peut avoir lieu qu'après la troisième proclamation de la
 dernière offre.
+3
+Les biens qui n'ont pas trouvé preneur peuvent être mis de nouveau aux enchères en lots ou en bloc ou être immédiatement vendus de gré à gré avec
+l'accord de leur propriétaire.
 
-22
+23
 
 210.1
 
 Code civil - Loi d'application
-
-Les biens qui n'ont pas trouvé preneur peuvent être mis de nouveau aux enchères en lots ou en bloc ou être immédiatement vendus de gré à gré avec
-l'accord de leur propriétaire.
-3
 
 Art. 83
 Enchères publiques volontaires (CO 229ss) – Immeubles
@@ -1144,18 +1165,7 @@ d'un partenariat (CO 406c)
 1
 L'activité à titre professionnel de mandataire chargé-e de la conclusion d'un
 mariage ou de l'établissement d'un partenariat est soumise à l'autorisation et à
-la surveillance du service chargé de la police du commerce 7) lorsque cette activité concerne des personnes venant de l'étranger.
-
-7)
-
-Actuellement: Service de la police du commerce.
-
-23
-
-210.1
-
-Code civil - Loi d'application
-
+la surveillance du service chargé de la police du commerce 8) lorsque cette activité concerne des personnes venant de l'étranger.
 7
 
 Dispositions finales
@@ -1166,6 +1176,17 @@ Droit transitoire – Ancien régime matrimonial (CCS Titre final
 9e, 10a, 10e)
 1
 Le ou la préposé-e au registre du commerce garantit la consultation de l'ancien registre des régimes matrimoniaux et de la liste officielle des déclarations de maintien du régime de l'union des biens.
+
+8)
+
+Actuellement: Service de la police du commerce.
+
+24
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 87
 Droit transitoire – Juridiction gracieuse en matière successorale
 1
@@ -1202,18 +1223,19 @@ Modifications – Justice
 1
 La loi du 31 mai 2010 sur la justice (LJ) (RSF 130.1) est modifiée comme il
 suit:
-24
-
-210.1
-
-Code civil - Loi d'application
-
 ...
 Art. 92
 Modifications – Etat civil
 1
 La loi du 14 septembre 2004 sur l'état civil (LEC) (RSF 211.2.1) est modifiée comme il suit:
 ...
+
+25
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 93
 Modifications – Registre foncier
 1
@@ -1250,13 +1272,6 @@ Modifications – Impôts communaux
 La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée
 comme il suit:
 ...
-
-25
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 99
 
 Modifications – Droits de mutation et droits sur les gages immobiliers
@@ -1264,6 +1279,13 @@ Modifications – Droits de mutation et droits sur les gages immobiliers
 La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
 immobiliers (RSF 635.1.1) est modifiée comme il suit:
 ...
+
+26
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 100 Modifications – Impôt sur les successions et les donations
 1
 La loi du 14 septembre 2007 sur l'impôt sur les successions et les donations
@@ -1302,17 +1324,18 @@ Art. 105 Modifications – Routes
 La loi du 15 décembre 1967 sur les routes (RSF 741.1) est modifiée comme
 il suit:
 ...
-26
-
-210.1
-
-Code civil - Loi d'application
-
 Art. 106 Modifications – Sites pollués
 1
 La loi du 7 septembre 2011 sur les sites pollués (LSites) (RSF 810.3) est
 modifiée comme il suit:
 ...
+
+27
+
+210.1
+
+Code civil - Loi d'application
+
 Art. 107 Modifications – Eaux
 1
 La loi du 18 décembre 2009 sur les eaux (LCEaux) (RSF 812.1) est modifiée comme il suit:
@@ -1341,16 +1364,16 @@ naturelles (LFCN) (RSF 921.1) est modifiée comme il suit:
 ...
 Art. 112 Entrée en vigueur et referendum
 1
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 8)
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 9)
 2
 La présente loi est soumise au referendum législatif. Elle n'est pas soumise
 au referendum financier.
 
-8)
+9)
 
 Date d'entrée en vigueur: 1er janvier 2013 (ACE 03.04.2012).
 
-27
+28
 
 210.1
 
@@ -1369,6 +1392,7 @@ Elément touché
 24.06.2020
 24.06.2020
 24.06.2020
+24.06.2020
 
 Acte
 Art. 9
@@ -1378,6 +1402,7 @@ Art. 28
 Art. 6 al. 1, a)
 Art. 6 al. 5
 Art. 6 al. 6
+Art. 6a
 Art. 6b
 
 Type de
@@ -1391,6 +1416,7 @@ modifié
 modifié
 introduit
 introduit
+introduit
 
 Entrée en
 vigueur
@@ -1402,6 +1428,7 @@ vigueur
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2022
 01.07.2020
 
 Source (ROF depuis 2002)
@@ -1412,6 +1439,7 @@ vigueur
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2022
 01.07.2020
 01.07.2015
 01.07.2015
@@ -1429,6 +1457,7 @@ Source (ROF depuis 2002)
 2020_085
 2020_085
 2020_085
+2020_085
 
 Tableau des modifications – Par article
 Elément touché
@@ -1436,6 +1465,7 @@ Acte
 Art. 6 al. 1, a)
 Art. 6 al. 5
 Art. 6 al. 6
+Art. 6a
 Art. 6b
 Art. 9
 Art. 9a
@@ -1447,6 +1477,7 @@ modification
 acte de base
 modifié
 modifié
+introduit
 introduit
 introduit
 modifié
@@ -1460,14 +1491,16 @@ Adoption
 24.06.2020
 24.06.2020
 24.06.2020
+24.06.2020
 19.12.2014
 19.12.2014
 19.12.2014
 19.12.2014
 
-28
+29
 
 2012_016
+2020_085
 2020_085
 2020_085
 2020_085

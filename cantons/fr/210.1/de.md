@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/190070/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.1
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 (EGZGB)
-vom 10.02.2012 (Fassung in Kraft getreten am 01.07.2020)
+vom 10.02.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Schweizerische Zivilgesetzbuch vom 10. Dezember 1907
@@ -146,6 +146,18 @@ Staatsrat legt die Einzelheiten der Begleitung in einer Verordnung fest.
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Art. 6a
+
+Umsetzung von Massnahmen der elektronischen Überwachung
+(ZGB 28c)
+1
+Das Amt, das für den Vollzug der strafrechtlichen Sanktionen und die Bewährungshilfe zuständig ist 1), sorgt bei Gewalt, Drohungen oder Nachstellungen für den Vollzug der elektronischen Überwachung, die von der Gerichtspräsidentin oder vom Gerichtspräsidenten angeordnet wurde.
+2
+Die Gerichtspräsidentin oder der Gerichtspräsident entscheidet über die Beteiligung an den Kosten für den Vollzug der elektronischen Überwachung
+und wendet dafür sinngemäss die Regeln und den Tarif für die elektronische
+Überwachung an, welche die Lateinische Konferenz der in Straf- und Massnahmenvollzugsfragen zuständigen Behörden erlassen hat.
+3
+Im Übrigen regelt der Staatsrat das Verfahren auf dem Verordnungsweg.
 Art. 6b
 Meldung von Massnahmen (ZGB 28b Abs. 3bis)
 1
@@ -165,6 +177,17 @@ Gemeindeverbände und die kirchlichen Körperschaften) unterstehen in allen
 ihren privatrechtlichen Rechtshandlungen dem Zivilrecht. Vorbehalten bleiben jedoch die Grenzen und Formen, die in den Gesetzen, Verordnungen, Reglementen, Statuten und im Gründungserlass vorgeschrieben werden.
 2
 Ab dem 1. Januar 2013 können keine Allmendgenossenschaften und ähnlichen Körperschaften mehr gegründet werden; der Zusammenschluss bestehender Körperschaften bleibt vorbehalten. Für die bestehenden öffentlichrechtlichen juristischen Personen gilt das bisherige Recht weiter, und die Bestimmungen des Obligationenrechts über die Genossenschaft gelten ergänzend.
+
+1)
+
+Heute: Amt für Justizvollzug und Bewährungshilfe.
+
+4
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Art. 8
 Widerrechtlicher Verein (ZGB 78)
 1
@@ -182,11 +205,6 @@ Kantonsgericht erhoben werden. Im Übrigen gilt das Gesetz über die Verwaltungs
 3
 Inwieweit sich die Aufsicht durch die kantonale Behörde auf öffentlichrechtliche Stiftungen erstrecken kann, wird durch Verordnung festgesetzt.
 4
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
 Die Aufsicht über die Vorsorgeeinrichtungen und die Einrichtungen der
 beruflichen Vorsorge wird in der Spezialgesetzgebung geregelt. Der Staatsrat
 ist dafür zuständig, einer gemeinsamen Aufsichtsregion im Sinne der Bundesgesetzgebung beizutreten.
@@ -196,8 +214,6 @@ nicht entsprechen, eine Busse von 4000 Franken auferlegen. Wenn die Umstände es
 6
 Der Staatsrat setzt die Gebühren der Aufsicht auf dem Verordnungsweg
 fest.
-4
-
 3
 
 Familienrecht
@@ -210,25 +226,6 @@ Art. 10
 Beratungsstellen (ZGB 171)
 1
 Der Staatsrat ist dafür zuständig, die Ehe- und Familienberatungsstellen anzuerkennen oder zu schaffen; die anerkannten Beratungsstellen werden subventioniert.
-Art. 11
-Tod des beklagten Vaters (ZGB 261 Abs. 2)
-1
-Die Klage muss zuletzt gegen den Staat gerichtet werden.
-Art. 12
-Pflegekinderaufsicht (ZGB 316)
-1
-Die für den Jugendschutz und für die Einrichtungen zur Betreuung von Kindern im Vorschulalter zuständige Direktion 1) erteilt die Aufnahmebewilligungen und übernimmt die Aufsicht über die Aufnahme von Kindern bei
-Pflegefamilien.
-2
-Bestimmte Aufsichtsfunktionen können an öffentliche Ämter und Institutionen oder an private Institutionen delegiert werden, die auf dem Gebiet der
-Kindererziehung oder der Obhut über Kinder sachdienliche Kenntnisse haben
-und entsprechend organisiert sind.
-3
-Die Verteilung der Zuständigkeiten, die Modalitäten der Aufsicht, die Ausnahmen sowie das Verfahren werden vom Staatsrat auf dem Verordnungsweg bestimmt.
-
-1)
-
-Heute: Direktion für Gesundheit und Soziales.
 
 5
 
@@ -236,6 +233,21 @@ Heute: Direktion für Gesundheit und Soziales.
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Art. 11
+Tod des beklagten Vaters (ZGB 261 Abs. 2)
+1
+Die Klage muss zuletzt gegen den Staat gerichtet werden.
+Art. 12
+Pflegekinderaufsicht (ZGB 316)
+1
+Die für den Jugendschutz und für die Einrichtungen zur Betreuung von Kindern im Vorschulalter zuständige Direktion 2) erteilt die Aufnahmebewilligungen und übernimmt die Aufsicht über die Aufnahme von Kindern bei
+Pflegefamilien.
+2
+Bestimmte Aufsichtsfunktionen können an öffentliche Ämter und Institutionen oder an private Institutionen delegiert werden, die auf dem Gebiet der
+Kindererziehung oder der Obhut über Kinder sachdienliche Kenntnisse haben
+und entsprechend organisiert sind.
+3
+Die Verteilung der Zuständigkeiten, die Modalitäten der Aufsicht, die Ausnahmen sowie das Verfahren werden vom Staatsrat auf dem Verordnungsweg bestimmt.
 Art. 13
 Gemeinderschaft (ZGB 348)
 1
@@ -254,11 +266,23 @@ b) Sicherstellung bei Beerbung einer verschollenen Person (Art. 546
 ZGB);
 c) Verschiebung der Erbteilung und Sicherung der Ansprüche der Miterbinnen und Miterben gegenüber zahlungsunfähigen Erben (Art. 604
 Abs. 2 und 3 ZGB).
-3
+
+2)
+
+Heute: Direktion für Gesundheit und Soziales.
+
+6
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Die Durchführung gewisser Verrichtungen kann an das Kanzleipersonal
 oder an Beisitzende delegiert werden. Ferner zieht die Friedensrichterin oder
 der Friedensrichter auf Kosten der Erbschaft professionelle Beauftragte bei,
 sofern dies, insbesondere wegen der Komplexität der Erbschaft, nötig erscheint. Diese sind persönlich haftbar.
+3
+
 Art. 15
 Notare (ZGB 499 ff., 534, 559)
 1
@@ -271,20 +295,12 @@ Die Notarin oder der Notar, die oder der eine Verfügung von Todes wegen
 in Verwahrung hat, teilt dies der Friedensrichterin oder dem Friedensrichter
 des Ortes, wo die Erbfolge eröffnet wird, mit, sobald sie oder er vom Tode
 der Erblasserin oder des Erblassers Kenntnis erhalten hat.
-
-6
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
+2
 Wer eine solche Urkunde in Verwahrung genommen oder unter den Sachen
 der Erblasserin oder des Erblassers vorgefunden hat, muss sie, sobald er vom
 Tode Kenntnis erhält, bei der Friedensrichterin oder beim Friedensrichter einliefern. Diese oder dieser nimmt über die Einlieferung und die Beschaffenheit
 des Schriftstückes ein Protokoll auf und übergibt es einer Notarin oder einem
 Notar zur Aufbewahrung.
-2
-
 Art. 17
 
 Verfügung von Todes wegen (ZGB 556) – Einberufung (ZGB
@@ -303,6 +319,13 @@ die Notarin oder den Notar, sie vorzulesen.
 Die Notarin oder der Notar führt über die Eröffnung Protokoll. Sie oder er
 erwähnt darin die Namen, Vornamen und den Wohnsitz der vorgeladenen
 und der anwesenden Personen.
+
+7
+
+210.1
+
+Zivilgesetzbuch - Einführungsgesetz
+
 Art. 19
 Verfügung von Todes wegen (ZGB 556) – Mitteilung
 1
@@ -323,21 +346,14 @@ Annahme der Erbschaft (ZGB 466, 555, 560)
 1
 Hinterlässt die Erblasserin oder der Erblasser keine Erbinnen und Erben, so
 fällt die Erbschaft an die Gemeinde ihres oder seines letzten Wohnsitzes.
-7
-
-210.1
-
-Zivilgesetzbuch - Einführungsgesetz
-
+2
 Die ausdrückliche Annahme der Erbschaft wird der Friedensrichterin oder
 dem Friedensrichter gegenüber erklärt. Die juristischen Personen des kantonalen Rechts können eine Erbschaft nur nach Aufnahme eines öffentlichen
 Inventars annehmen.
-2
-
 Art. 22
 Erben ohne Rechtspersönlichkeit (ZGB 539)
 1
-Die Friedensrichterin oder der Friedensrichter sorgt dafür, dass Zuwendungen an eine Gruppe von Personen, der das Recht der Persönlichkeit nicht zukommt, der für die Stiftungsaufsicht zuständigen Direktion 2) zur Kenntnis
+Die Friedensrichterin oder der Friedensrichter sorgt dafür, dass Zuwendungen an eine Gruppe von Personen, der das Recht der Persönlichkeit nicht zukommt, der für die Stiftungsaufsicht zuständigen Direktion 3) zur Kenntnis
 gebracht werden.
 Art. 23
 Massnahmen bei Verschollenheit (ZGB 546–550)
@@ -349,24 +365,9 @@ Sicherungsinventar und Siegelung (ZGB 490, 551 ff., 568)
 1
 Das Steuerinventar im Todesfall dient als Sicherungsinventar; es wird wenn
 nötig ergänzt.
-2
-Die Beteiligten werden von der Beendigung der Inventaraufnahme benachrichtigt. Ist ihr Wohnort nicht bekannt, so wird die Mitteilung im Amtsblatt
-veröffentlicht.
-3
-Erscheinen andere Sicherungsmassnahmen nicht ausreichend, so wird die
-Siegelung der Erbschaft angeordnet, auch wenn dagegen Widerspruch erhoben wird.
-4
-Die in Steuersachen anwendbaren Bestimmungen gelten sinngemäss.
-Art. 25
-Ansprüche (ZGB 490, 551 ff., 568)
-1
-Die Person, die die Inventaraufnahme leitet, würdigt vorläufig die Ansprüche und hält ihren Entscheid darüber im Protokoll fest.
-2
-Je nach den Umständen händigt sie den Beteiligten die beanspruchten Sachen aus, nötigenfalls gegen Sicherheitsleistung.
+3)
 
-2)
-
-Heute: Sicherheits- und Justizdirektion.
+Heute: Sicherheits-, Justiz- und Sportdirektion.
 
 8
 
@@ -374,6 +375,21 @@ Heute: Sicherheits- und Justizdirektion.
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Die Beteiligten werden von der Beendigung der Inventaraufnahme benachrichtigt. Ist ihr Wohnort nicht bekannt, so wird die Mitteilung im Amtsblatt
+veröffentlicht.
+3
+Erscheinen andere Sicherungsmassnahmen nicht ausreichend, so wird die
+Siegelung der Erbschaft angeordnet, auch wenn dagegen Widerspruch erhoben wird.
+4
+Die in Steuersachen anwendbaren Bestimmungen gelten sinngemäss.
+2
+
+Art. 25
+Ansprüche (ZGB 490, 551 ff., 568)
+1
+Die Person, die die Inventaraufnahme leitet, würdigt vorläufig die Ansprüche und hält ihren Entscheid darüber im Protokoll fest.
+2
+Je nach den Umständen händigt sie den Beteiligten die beanspruchten Sachen aus, nötigenfalls gegen Sicherheitsleistung.
 Art. 26
 Öffentliches Inventar (ZGB 581) – Gegenstände
 1
@@ -400,18 +416,19 @@ Vermögensverwaltung (ZGB 581, 585)
 Die Friedensrichterin oder der Friedensrichter lässt Gegenstände, deren
 Aufbewahrung Kosten oder Schaden verursachen würde, unter bestmöglicher
 Wahrung der Interessen der Beteiligten verkaufen.
-2
-Erfordern es die Umstände, namentlich wenn ein Handels-, Gewerbe- oder
-Landwirtschaftsbetrieb der Erblasserin oder des Erblassers weiterzuführen
-ist, so ernennt die Friedensrichterin oder der Friedensrichter für die ganze
-Erbschaft oder für einen Teil davon eine Verwalterin oder einen Verwalter,
-die oder der gegenüber den Beteiligten Rechenschaft ablegen muss. Die Verwalterin oder der Verwalter ist persönlich haftbar und trägt dieselbe Verantwortung wie die Beiständinnen und Beistände.
 
 9
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
+
+Erfordern es die Umstände, namentlich wenn ein Handels-, Gewerbe- oder
+Landwirtschaftsbetrieb der Erblasserin oder des Erblassers weiterzuführen
+ist, so ernennt die Friedensrichterin oder der Friedensrichter für die ganze
+Erbschaft oder für einen Teil davon eine Verwalterin oder einen Verwalter,
+die oder der gegenüber den Beteiligten Rechenschaft ablegen muss. Die Verwalterin oder der Verwalter ist persönlich haftbar und trägt dieselbe Verantwortung wie die Beiständinnen und Beistände.
+2
 
 5 Sachenrecht
 5.1 Eigentum
@@ -425,10 +442,11 @@ Als Zubehör sind die beweglichen Sachen, die nach der am Orte üblichen
 Auffassung der Hauptsache dauernd für deren Bewirtschaftung, Benutzung
 oder Verwahrung bestimmt sind, wie Werkzeuge, Maschinen und Mobiliar
 für die Bewirtschaftung eines Gewerbe- oder Geschäftsbetriebs, sowie weitere Gegenstände im Dienst der Hauptsache.
-3
 Im Übrigen wird der Ortsgebrauch in den Bestimmungen der Kantonalen
 Gebäudeversicherung zur Abgrenzung der Gebäudeversicherung und der
 Fahrhabeversicherung im Kanton Freiburg präzisiert.
+3
+
 Art. 30
 Bildung neuen Landes (ZGB 659)
 1
@@ -437,17 +455,10 @@ Art. 31
 Bodenverschiebungen – Bestimmung (ZGB 660a)
 1
 Wer glaubhaft macht, dass sein Land dauernden Bodenverschiebungen unterliegt, kann bei der Direktion, die für die amtliche Vermessung zuständig
-ist 3), beantragen, dass der Perimeter der betroffenen Grundstücke bestimmt
+ist 4), beantragen, dass der Perimeter der betroffenen Grundstücke bestimmt
 wird.
-2
-Die Direktion ordnet die Bestimmung des Perimeters nur an, wenn sich dieses Verfahren, insbesondere wegen der Beschaffenheit der betroffenen
-Grundstücke, rechtfertigt.
-3
-Die Kosten, die im Zusammenhang mit dieser Bestimmung anfallen, werden wie folgt verteilt:
-a) ein Drittel zu Lasten des Staates;
-b) ein Drittel zu Lasten der Gemeinde;
 
-3)
+4)
 
 Heute: Finanzdirektion.
 
@@ -457,14 +468,20 @@ Heute: Finanzdirektion.
 
 Zivilgesetzbuch - Einführungsgesetz
 
-c)
-
-ein Drittel zu Lasten der betroffenen Eigentümerinnen und Eigentümer
+Die Direktion ordnet die Bestimmung des Perimeters nur an, wenn sich dieses Verfahren, insbesondere wegen der Beschaffenheit der betroffenen
+Grundstücke, rechtfertigt.
+3
+Die Kosten, die im Zusammenhang mit dieser Bestimmung anfallen, werden wie folgt verteilt:
+a) ein Drittel zu Lasten des Staates;
+b) ein Drittel zu Lasten der Gemeinde;
+c) ein Drittel zu Lasten der betroffenen Eigentümerinnen und Eigentümer
 der Grundstücke, die im entsprechenden Perimeter liegen, sowie der Inhaberinnen und Inhaber von Dienstbarkeiten, die als selbstständige und
 dauernde Rechte im Grundbuch eingetragen sind.
 4
 Vorbehalten sind Fälle, in denen die Bestimmung gemäss der Gesetzgebung
 über die Vermessung von Amts wegen vorgenommen wird.
+2
+
 Art. 32
 Bodenverschiebungen – Perimeter (ZGB 660a)
 1
@@ -489,18 +506,17 @@ Wurde der Perimeter bestimmt und ist es unmöglich, die Mitwirkung aller
 Eigentümerinnen und Eigentümer für die Festlegung der neuen Grenzen zu
 erlangen, so wird für die Festlegung das Verfahren gemäss Gesetzgebung
 über die landwirtschaftlichen Güterzusammenlegungen und die Baulandumlegungen sinngemäss angewendet.
-Art. 34
-Herrenlose Sachen (ZGB 658, 664)
-1
-Die als herrenlos im Grundbuch eingetragenen Sachen und diejenigen, an
-denen das Eigentum aufgegeben wurde, werden Eigentum des Staates.
-
 11
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Art. 34
+Herrenlose Sachen (ZGB 658, 664)
+1
+Die als herrenlos im Grundbuch eingetragenen Sachen und diejenigen, an
+denen das Eigentum aufgegeben wurde, werden Eigentum des Staates.
 Art. 35
 Grabungen – ZGB 686
 1
@@ -533,13 +549,6 @@ Den Unterhalt und den Wiederaufbau einer gemeinsamen Trennmauer tragen die Mitei
 Wird eines der Gebäude nicht durch die gemeinsame Trennmauer gestützt,
 so kann sich dessen Miteigentümerin oder Miteigentümer von diesen Kosten
 befreien, indem sie auf ihren beziehungsweise er auf seinen Anteil verzichtet.
-Art. 39
-Gemeinsame Trennmauer (ZGB 686) – Auflager
-1
-Jede miteigentumsberechtigte Person kann an die gemeinsame Trennmauer
-anbauen und bis zur Hälfte der Mauerdicke Träger und Balken einlegen, darf
-aber keine Vorrichtung, die die Mauer schwächen oder beschädigen könnte,
-darin einbauen oder daran anlehnen.
 
 12
 
@@ -547,10 +556,16 @@ darin einbauen oder daran anlehnen.
 
 Zivilgesetzbuch - Einführungsgesetz
 
+Art. 39
+Gemeinsame Trennmauer (ZGB 686) – Auflager
+1
+Jede miteigentumsberechtigte Person kann an die gemeinsame Trennmauer
+anbauen und bis zur Hälfte der Mauerdicke Träger und Balken einlegen, darf
+aber keine Vorrichtung, die die Mauer schwächen oder beschädigen könnte,
+darin einbauen oder daran anlehnen.
+2
 Keiner der Miteigentumsberechtigten darf in der gemeinsamen Trennmauer
 einen Hohlraum schaffen.
-2
-
 Art. 40
 Gemeinsame Trennmauer (ZGB 686) – Ersatz
 1
@@ -584,14 +599,14 @@ Art. 42
 Gemeinsame Trennmauer (ZGB 686) – Tieferlegung des Fundaments
 1
 Jede miteigentumsberechtigte Person kann die Trennmauer tiefer fundamentieren lassen, muss aber allein für die Kosten aufkommen.
-2
-Die Nachbarin oder der Nachbar, die oder der sich nicht an dieser Arbeit beteiligt hat, kann sich durch Bezahlung der Hälfte der Kosten einkaufen.
-
 13
 
 210.1
 
 Zivilgesetzbuch - Einführungsgesetz
+
+Die Nachbarin oder der Nachbar, die oder der sich nicht an dieser Arbeit beteiligt hat, kann sich durch Bezahlung der Hälfte der Kosten einkaufen.
+2
 
 Art. 43
 
@@ -933,7 +948,7 @@ die allfällige Aufbewahrung der Fundsachen zu verwalten und den berechtigten Pe
 Der Staatsrat erlässt die nötigen Ausführungsbestimmungen. Diese bezeichnen insbesondere die kantonale Behörde, die zuständig ist, den Verkauf einer
 Fundsache zu bewilligen, und die Organe, die die nicht zurückverlangten Sachen verkaufen. Die Bestimmungen können vorsehen, dass nicht zurückverlangte Sachen ohne oder mit geringem Handelswert Dritten kostenlos überlassen oder vernichtet werden.
 3
-Zuständige Behörde für die Meldung gefundener Tiere ist das für das Veterinärwesen zuständige Amt 4).
+Zuständige Behörde für die Meldung gefundener Tiere ist das für das Veterinärwesen zuständige Amt 5).
 5.2 Beschränkte dingliche Rechte
 Art. 70
 Strukturhilfen für die Landwirtschaft (ZGB 799 Abs. 2)
@@ -955,8 +970,7 @@ zugleich mit einem Auszug des Veräusserungsakts der Liegenschaft und der
 Aufforderung, innert Monatsfrist zu erklären, ob sie die Versteigerung der
 Liegenschaft verlangen. Für diesen Fall bestimmt sie oder er die Höhe des
 Vorschusses, den die Gläubiger zur Deckung der allfälligen Kosten zu hinterlegen haben.
-
-4)
+5)
 
 Heute: Amt für Lebensmittelsicherheit und Veterinärwesen.
 
@@ -1015,7 +1029,7 @@ Zivilgesetzbuch - Einführungsgesetz
 Art. 74
 Viehverpfändung (ZGB 885)
 1
-Die für Landwirtschaftsfragen zuständige Direktion 5) ist die kantonale Aufsichtsbehörde für Kredite, die durch Pfandrechte an Vieh gesichert werden.
+Die für Landwirtschaftsfragen zuständige Direktion 6) ist die kantonale Aufsichtsbehörde für Kredite, die durch Pfandrechte an Vieh gesichert werden.
 Sie ist zuständig für die Erteilung der Ermächtigung, solche Kredite zu
 gewähren.
 2
@@ -1034,7 +1048,7 @@ Die Pfandleihanstalten sind verpflichtet, eine Gebühr zu entrichten, ihre Gesch
 Die übrigen Vorschriften über Organisation, Buchführung und Beaufsichtigung dieser Anstalten sowie über die Form der Empfangsscheine und die
 Höhe der Gebühren werden in einer Verordnung des Staatsrats geregelt.
 3
-Die für die Gewerbepolizei zuständige Direktion 6) übt die Aufsicht in diesem Bereich aus.
+Die für die Gewerbepolizei zuständige Direktion 7) übt die Aufsicht in diesem Bereich aus.
 6
 
 Obligationenrecht
@@ -1048,11 +1062,11 @@ Viehhandel (OR 202)
 1
 Die Präsidentin oder der Präsident des Bezirksgerichts leitet das Vorverfahren bei der Gewährleistung für Mängel beim Viehhandel.
 
-5)
 6)
+7)
 
 Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-Heute: Sicherheits- und Justizdirektion.
+Heute: Sicherheits-, Justiz- und Sportdirektion.
 
 23
 
@@ -1156,7 +1170,7 @@ Art. 85
 Auftrag zur Ehe- oder Partnerschaftsvermittlung (OR 406c)
 1
 Die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder
-an Personen aus dem Ausland bedarf der Bewilligung des für die Gewerbepolizei zuständigen Amtes 7) und untersteht dessen Aufsicht.
+an Personen aus dem Ausland bedarf der Bewilligung des für die Gewerbepolizei zuständigen Amtes 8) und untersteht dessen Aufsicht.
 7 Schlussbestimmungen
 Art. 86
 
@@ -1185,7 +1199,7 @@ Aufhebung bisherigen Rechts
 1
 Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird aufgehoben.
 
-7)
+8)
 
 Heute: Amt für Gewerbepolizei.
 
@@ -1350,12 +1364,12 @@ Das Gesetz vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen 
 ...
 Art. 112 Inkrafttreten und Referendum
 1
-Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 8)
+Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 9)
 2
 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem
 Finanzreferendum.
 
-8)
+9)
 
 Datum des Inkrafttretens: 1. Januar 2013 (StRB 03.04.2012).
 
@@ -1375,6 +1389,7 @@ Beschluss
 24.06.2020
 24.06.2020
 24.06.2020
+24.06.2020
 
 Berührtes Element
 Erlass
@@ -1385,6 +1400,7 @@ Art. 28
 Art. 6 Abs. 1, a)
 Art. 6 Abs. 5
 Art. 6 Abs. 6
+Art. 6a
 Art. 6b
 
 Änderungstyp
@@ -1397,6 +1413,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2013
@@ -1407,6 +1424,7 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2022
 01.07.2020
 
 Quelle (ASF seit 2002)
@@ -1419,12 +1437,14 @@ Quelle (ASF seit 2002)
 2020_085
 2020_085
 2020_085
+2020_085
 
 Inkrafttreten
 01.01.2013
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2022
 01.07.2020
 01.07.2015
 01.07.2015
@@ -1433,6 +1453,7 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2012_016
+2020_085
 2020_085
 2020_085
 2020_085
@@ -1448,6 +1469,7 @@ Erlass
 Art. 6 Abs. 1, a)
 Art. 6 Abs. 5
 Art. 6 Abs. 6
+Art. 6a
 Art. 6b
 Art. 9
 Art. 9a
@@ -1460,6 +1482,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1467,6 +1490,7 @@ geändert
 
 Beschluss
 10.02.2012
+24.06.2020
 24.06.2020
 24.06.2020
 24.06.2020
