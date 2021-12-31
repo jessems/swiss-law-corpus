@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 lang: "fr"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20141201/fr/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20141201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les cartels et autres restrictions à la concurrence
 
 (Loi sur les cartels, LCart)
 
-du 6 octobre 1995 (Etat le 1<sup>er</sup> décembre 2014)
+du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -57,6 +57,8 @@ Les prescriptions qui, sur un marché, excluent de la concurrence certains biens
 
 <sup>2</sup> Par entreprises dominant le marché, on entend une ou plusieurs entreprises qui sont à même, en matière d’offre ou de demande, de se comporter de manière essentiellement indépendante par rapport aux autres participants au marché (concurrents, fournisseurs ou acheteurs).[^9]
 
+<sup>2bis</sup> Par entreprise ayant un pouvoir de marché relatif, on entend une entreprise dont d’autres entreprises sont dépendantes en matière d’offre ou de demande d’un bien ou d’un service, faute de possibilité suffisante et raisonnable de se tourner vers d’autres entreprises.[^10]
+
 <sup>3</sup>
 
 Par concentration d’entreprises, on entend:
@@ -76,7 +78,7 @@ Par concentration d’entreprises, on entend:
 
 Un accord est réputé justifié par des motifs d’efficacité économique:
 
-- a. lorsqu’il est nécessaire pour réduire les coûts de production ou de distribution, pour améliorer des produits ou des procédés de fabrication, pour promouvoir la recherche ou la diffusion de connaissances techniques ou professionnelles, ou pour exploiter plus rationnellement des ressources; et
+- a. lorsqu’il est nécessaire pour réduire les coûts de production ou de distribution, pour améliorer des produits ou des procédés de fabrication, pour promouvoir la recherche ou la diffusion de connaissances techniques ou professionnelles, ou pour exploiter plus rationnellement des ressources, et
 - b. lorsque cet accord ne permettra en aucune façon aux entreprises concernées de supprimer une concurrence efficace.
 
 <sup>3</sup>
@@ -87,27 +89,27 @@ Sont présumés entraîner la suppression d’une concurrence efficace dans la m
 - b. qui restreignent des quantités de biens ou de services à produire, à acheter ou à fournir;
 - c. qui opèrent une répartition géographique des marchés ou une répartition en fonction des partenaires commerciaux.
 
-<sup>4</sup> Sont également présumés entraîner la suppression d’une concurrence efficace les accords passés entre des entreprises occupant différents échelons du marché, qui imposent un prix de vente minimum ou un prix de vente fixe, ainsi que les contrats de distribution attribuant des territoires, lorsque les ventes par d’autres fournisseurs agréés sont exclues.[^10]
+<sup>4</sup> Sont également présumés entraîner la suppression d’une concurrence efficace les accords passés entre des entreprises occupant différents échelons du marché, qui imposent un prix de vente minimum ou un prix de vente fixe, ainsi que les contrats de distribution attribuant des territoires, lorsque les ventes par d’autres fournisseurs agréés sont exclues.[^11]
 
 ###### Art. 6 Catégories d’accords réputés justifiés
 
 <sup>1</sup>
 
-Les conditions auxquelles des accords en matière de concurrence sont en règle générale réputés justifiés par des motifs d’efficacité économique peuvent être fixées par voie d’ordonnances ou de communications. A cet égard, seront notamment pris en considération:
+Les conditions auxquelles des accords en matière de concurrence sont en règle générale réputés justifiés par des motifs d’efficacité économique peuvent être fixées par voie d’ordonnances ou de communications. À cet égard, seront notamment pris en considération:
 
 - a. les accords de coopération en matière de recherche et de développement;
 - b. les accords de spécialisation et de rationalisation, y compris les accords y relatifs concernant l’utilisation de schémas de calcul;
 - c. les accords en vue de l’octroi d’une exclusivité sur l’acquisition ou la vente de certains biens ou services;
 - d. les accords relatifs à la concession de licences exclusives de droits de propriété intellectuelle;
-- e.[^11] les accords ayant pour but d’améliorer la compétitivité des petites et moyennes entreprises, dans la mesure où ils n’ont qu’un impact restreint sur le marché.
+- e.[^12] les accords ayant pour but d’améliorer la compétitivité des petites et moyennes entreprises, dans la mesure où ils n’ont qu’un impact restreint sur le marché.
 
 <sup>2</sup> Les ordonnances et communications relatives aux accords en matière de concurrence peuvent aussi reconnaître comme étant réputées justifiées des formes particulières de coopération propres à certaines branches de l’économie, notamment des accords concernant la transposition rationnelle de prescriptions de droit public pour la protection des clients ou des investisseurs en matière de services financiers.
 
 <sup>3</sup> Les communications sont publiées dans la Feuille fédérale par la Commission de la concurrence. Le Conseil fédéral édicte les ordonnances prévues aux al. 1 et 2.
 
-###### Art. 7 Pratiques illicites d’entreprises ayant une position dominante
+###### Art. 7 Pratiques illicites d’entreprises ayant une position dominante ou un pouvoir de marché relatif[^13]
 
-<sup>1</sup> Les pratiques d’entreprises ayant une position dominante sont réputées illicites lorsque celles-ci abusent de leur position et entravent ainsi l’accès d’autres entreprises à la concurrence ou son exercice, ou désavantagent les partenaires commerciaux.
+<sup>1</sup> Les pratiques d’entreprises ayant une position dominante ou un pouvoir de marché relatif sont réputées illicites lorsque celles-ci abusent de leur position et entravent ainsi l’accès d’autres entreprises à la concurrence ou son exercice, ou désavantagent les partenaires commerciaux.[^14]
 
 <sup>2</sup>
 
@@ -118,7 +120,8 @@ Sont en particulier réputés illicites:
 - c. le fait d’imposer des prix ou d’autres conditions commerciales inéquitables;
 - d. la sous-enchère en matière de prix ou d’autres conditions commerciales, dirigée contre un concurrent déterminé;
 - e. la limitation de la production, des débouchés ou du développement technique;
-- f. le fait de subordonner la conclusion de contrats à la condition que les partenaires acceptent ou fournissent des prestations supplémentaires.
+- f. le fait de subordonner la conclusion de contrats à la condition que les partenaires acceptent ou fournissent des prestations supplémentaires;
+- g.[^15] la limitation de la possibilité des acheteurs de se procurer à l’étranger, aux prix du marché et aux conditions usuelles de la branche, des biens ou des services proposés en Suisse et à l’étranger.
 
 ###### Art. 8 Autorisation exceptionnelle fondée sur des intérêts publics prépondérants
 
@@ -135,9 +138,9 @@ Les opérations de concentration d’entreprises doivent être notifiées avant 
 - a. les entreprises participantes ont réalisé ensemble un chiffre d’affaires minimum de 2 milliards de francs ou un chiffre d’affaires en Suisse d’au moins 500 millions de francs, et
 - b. au moins deux des entreprises participantes ont réalisé individuellement en Suisse un chiffre d’affaires minimum de 100 millions de francs.
 
-<sup>2</sup> …[^12]
+<sup>2</sup> …[^16]
 
-<sup>3</sup> Pour les sociétés d’assurances, il est tenu compte, au lieu du chiffre d’affaires, du montant total des primes brutes annuelles; pour les banques et les autres intermédiaires financiers soumis aux dispositions de la loi du 8 novembre 1934 sur les banques[^13] relatives à l’établissement des comptes, il est tenu compte du produit brut.[^14]
+<sup>3</sup> Pour les sociétés d’assurances, il est tenu compte, au lieu du chiffre d’affaires, du montant total des primes brutes annuelles; pour les banques et les autres intermédiaires financiers soumis aux dispositions de la loi du 8 novembre 1934 sur les banques[^17] relatives à l’établissement des comptes, il est tenu compte du produit brut.[^18]
 
 <sup>4</sup> Nonobstant les al. 1 à 3, la notification est obligatoire lorsque, au terme d’une procédure engagée en vertu de la présente loi, une décision passée en force établit qu’une entreprise participante occupe en Suisse une position dominante sur un marché, et lorsque la concentration concerne soit ce marché, soit un marché voisin ou situé en amont ou en aval.
 
@@ -159,7 +162,7 @@ La Commission de la concurrence peut interdire la concentration ou l’autoriser
 - a. crée ou renforce une position dominante capable de supprimer une concurrence efficace, et
 - b. ne provoque pas une amélioration des conditions de concurrence sur un autre marché, qui l’emporte sur les inconvénients de la position dominante.
 
-<sup>3</sup> Lorsqu’une concentration de banques au sens de la loi du 8 novembre 1934 sur les banques[^15] est jugée nécessaire par l’Autorité fédérale de surveillance des marchés financiers (FINMA) pour protéger les créanciers, il peut être tenu compte en priorité des intérêts de ces derniers. Dans ce cas, la FINMA se substitue à la Commission de la concurrence, qu’elle invite à donner son avis.[^16]
+<sup>3</sup> Lorsqu’une concentration de banques au sens de la loi du 8 novembre 1934 sur les banques[^19] est jugée nécessaire par l’Autorité fédérale de surveillance des marchés financiers (FINMA) pour protéger les créanciers, il peut être tenu compte en priorité des intérêts de ces derniers. Dans ce cas, la FINMA se substitue à la Commission de la concurrence, qu’elle invite à donner son avis.[^20]
 
 <sup>4</sup> En évaluant les effets d’une concentration d’entreprises sur l’efficacité de la concurrence, la Commission de la concurrence tient aussi compte de l’évolution du marché ainsi que de la position des entreprises dans la concurrence internationale.
 
@@ -176,7 +179,7 @@ Une concentration d’entreprises qui a été interdite en vertu de l’art. 10 
 La personne qu’une restriction illicite à la concurrence entrave dans l’accès à la concurrence ou l’exercice de celle-ci, peut demander:
 
 - a. la suppression ou la cessation de l’entrave;
-- b. la réparation du dommage et du tort moral conformément au code des obligations[^17];
+- b. la réparation du dommage et du tort moral conformément au code des obligations[^21];
 - c. la remise du gain réalisé indûment selon les dispositions sur la gestion d’affaires.
 
 <sup>2</sup> Constituent en particulier une entrave à la concurrence le refus de traiter des affaires ou l’adoption de mesures discriminatoires.
@@ -190,7 +193,7 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 - a. des contrats sont nuls en tout ou en partie;
 - b. celui qui est à l’origine de l’entrave à la concurrence doit conclure avec celui qui la subit des contrats conformes au marché et aux conditions usuelles de la branche.
 
-###### Art. 14[^18]
+###### Art. 14[^22]
 
 ###### Art. 15 Appréciation du caractère licite d’une restriction à la concurrence
 
@@ -198,7 +201,7 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 <sup>2</sup> Lorsqu’une restriction à la concurrence en soi illicite est présentée comme étant nécessaire à la sauvegarde d’intérêts publics prépondérants, la question est transmise au Conseil fédéral, qui statue.
 
-###### Art. 16 et 17[^19]
+###### Art. 16 et 17[^23]
 
 # Chapitre 4 Dispositions de procédure administrative
 
@@ -206,11 +209,11 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 ###### Art. 18 Commission de la concurrence
 
-<sup>1</sup> Le Conseil fédéral institue la Commission de la concurrence (commission) et nomme les membres de la présidence.[^20]
+<sup>1</sup> Le Conseil fédéral institue la Commission de la concurrence (commission) et nomme les membres de la présidence.[^24]
 
 <sup>2</sup> La commission comprend entre onze et quinze membres. Ceux-ci sont en majorité des experts indépendants.
 
-<sup>2bis</sup> Les membres de la commission signalent leurs intérêts dans un registre des intérêts.[^21]
+<sup>2bis</sup> Les membres de la commission signalent leurs intérêts dans un registre des intérêts.[^25]
 
 <sup>3</sup> Elle prend toutes les décisions qui ne sont pas expressément réservées à une autre autorité. Elle adresse des recommandations (art. 45, al. 2) et des préavis (art. 46, al. 2) aux autorités politiques, et élabore des avis (art. 47, al. 1).
 
@@ -218,7 +221,7 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 <sup>1</sup> La commission est indépendante des autorités administratives. Elle peut se composer de chambres dotées chacune du pouvoir de décision. Elle peut, dans des cas particuliers, charger un membre de sa présidence de régler des affaires urgentes ou d’importance mineure.
 
-<sup>2</sup> La commission est rattachée administrativement au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^22].
+<sup>2</sup> La commission est rattachée administrativement au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^26].
 
 ###### Art. 20 Règlement interne
 
@@ -234,7 +237,7 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 ###### Art. 22 Récusation de membres de la commission
 
-<sup>1</sup> Tout membre de la commission doit se récuser lorsqu’il existe un motif de récusation en vertu de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^23].
+<sup>1</sup> Tout membre de la commission doit se récuser lorsqu’il existe un motif de récusation en vertu de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^27].
 
 <sup>2</sup> En règle générale, un membre de la commission n’est pas réputé avoir un intérêt personnel dans l’affaire ni donner lieu à un autre motif de récusation du simple fait qu’il représente une association faîtière.
 
@@ -302,9 +305,9 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 ###### Art. 31 Autorisation exceptionnelle
 
-<sup>1</sup> Lorsque la commission a rendu une décision reconnaissant le caractère illicite d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours au DEFR une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^24]
+<sup>1</sup> Lorsque la commission a rendu une décision reconnaissant le caractère illicite d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours au DEFR une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^28]
 
-<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^25]
+<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^29]
 
 <sup>3</sup> L’autorisation exceptionnelle est de durée limitée et peut être assortie de conditions et de charges.
 
@@ -314,7 +317,7 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 ###### Art. 32 Ouverture de la procédure d’examen
 
-<sup>1</sup> A la réception de la notification d’une concentration d’entreprises (art. 9), la commission décide s’il y a lieu de procéder à un examen de l’opération de concentration. La commission communique, dans le délai d’un mois à compter de la notification de l’opération de concentration, l’ouverture de l’examen de la concentration aux entreprises participantes. Faute de communication dans ce délai, la concentration peut être réalisée sans réserve.
+<sup>1</sup> À la réception de la notification d’une concentration d’entreprises (art. 9), la commission décide s’il y a lieu de procéder à un examen de l’opération de concentration. La commission communique, dans le délai d’un mois à compter de la notification de l’opération de concentration, l’ouverture de l’examen de la concentration aux entreprises participantes. Faute de communication dans ce délai, la concentration peut être réalisée sans réserve.
 
 <sup>2</sup> Les entreprises participantes s’abstiennent de réaliser la concentration pendant le délai d’un mois suivant sa notification, à moins que, à leur requête, la commission ne les ait autorisées à le faire pour des motifs importants.
 
@@ -336,9 +339,9 @@ Lorsqu’une concentration d’entreprises a été réalisée sans la notificati
 
 ###### Art. 36 Procédure d’autorisation exceptionnelle
 
-<sup>1</sup> Si la commission a interdit la concentration, les entreprises participantes peuvent présenter dans les 30 jours au DEFR une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^26]
+<sup>1</sup> Si la commission a interdit la concentration, les entreprises participantes peuvent présenter dans les 30 jours au DEFR une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^30]
 
-<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^27]
+<sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^31]
 
 <sup>3</sup> Le Conseil fédéral prend sa décision si possible dans les quatre mois suivant la réception de la demande.
 
@@ -374,29 +377,29 @@ La commission peut rapporter une autorisation ou décider l’examen d’une con
 
 ###### Art. 39 Principe
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative[^28] est applicable aux procédures, dans la mesure où il n’y est pas dérogé dans les dispositions qui suivent.
+La loi fédérale du 20 décembre 1968 sur la procédure administrative[^32] est applicable aux procédures, dans la mesure où il n’y est pas dérogé dans les dispositions qui suivent.
 
 ###### Art. 40 Obligation de renseigner
 
-Les parties à des ententes, les entreprises puissantes sur le marché, celles qui participent à des concentrations d’entreprises ainsi que les tiers concernés sont tenus de fournir aux autorités en matière de concurrence tous les renseignements utiles et de produire toutes les pièces nécessaires. Le droit de refuser de fournir des renseignements est régi par les art. 16 et 17 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^29].[^30]
+Les parties à des ententes, les entreprises puissantes sur le marché, celles qui participent à des concentrations d’entreprises ainsi que les tiers concernés sont tenus de fournir aux autorités en matière de concurrence tous les renseignements utiles et de produire toutes les pièces nécessaires. Le droit de refuser de fournir des renseignements est régi par les art. 16 et 17 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^33].[^34]
 
 ###### Art. 41 Entraide administrative
 
 Les services de la Confédération et des cantons sont tenus de coopérer aux recherches des autorités en matière de concurrence et de mettre à leur disposition les pièces nécessaires.
 
-###### Art. 42[^31] Mesures d’enquête
+###### Art. 42[^35] Mesures d’enquête
 
-<sup>1</sup> Les autorités en matière de concurrence peuvent entendre des tiers comme témoins et contraindre les parties à l’enquête à faire des dépositions. L’art. 64 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^32] est applicable par analogie.
+<sup>1</sup> Les autorités en matière de concurrence peuvent entendre des tiers comme témoins et contraindre les parties à l’enquête à faire des dépositions. L’art. 64 de la loi fédérale de procédure civile fédérale du 4 décembre 1947[^36] est applicable par analogie.
 
-<sup>2</sup> Les autorités en matière de concurrence peuvent ordonner des perquisitions et saisir des pièces à conviction. Les art. 45 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^33] sont applicables par analogie à ces mesures de contrainte. Les perquisitions et saisies sont ordonnées, sur demande du secrétariat, par un membre de la présidence.
+<sup>2</sup> Les autorités en matière de concurrence peuvent ordonner des perquisitions et saisir des pièces à conviction. Les art. 45 à 50 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^37] sont applicables par analogie à ces mesures de contrainte. Les perquisitions et saisies sont ordonnées, sur demande du secrétariat, par un membre de la présidence.
 
-###### Art. 42a[^34] Enquêtes lors de procédures engagées au titre de l’accord sur le transport aérien entre la Suisse et la CE
+###### Art. 42a[^38] Enquêtes lors de procédures engagées au titre de l’accord sur le transport aérien entre la Suisse et la CE
 
-<sup>1</sup> La commission est l’autorité suisse qui collabore avec les institutions de la Communauté européenne selon l’art. 11 de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^35].
+<sup>1</sup> La commission est l’autorité suisse qui collabore avec les institutions de la Communauté européenne selon l’art. 11 de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^39].
 
 <sup>2</sup> Si, lors d’une procédure engagée selon l’art. 11 de cet accord, une entreprise s’oppose à la vérification, des mesures d’enquête au sens de l’art. 42 peuvent être engagées à la demande de la Commission de la Communauté européenne; l’art. 44 est applicable.
 
-###### Art. 42b[^36] Communication de données à une autorité étrangère en matière de concurrence
+###### Art. 42b[^40] Communication de données à une autorité étrangère en matière de concurrence
 
 <sup>1</sup> La communication de données à une autorité étrangère en matière de concurrence n’est autorisée que si elle se fonde sur une loi ou sur un accord international, ou avec le consentement des entreprises concernées.
 
@@ -404,11 +407,11 @@ Les services de la Confédération et des cantons sont tenus de coopérer aux re
 
 En l’absence du consentement des entreprises concernées, les autorités en matière de concurrence peuvent communiquer à une autorité étrangère en matière de concurrence des données confidentielles, notamment des secrets d’affaires, sur la base d’un accord international et uniquement lorsque:
 
-- a. les pratiques faisant l’objet d’une enquête dans l’Etat destinataire sont également illicites selon le droit suisse;
+- a. les pratiques faisant l’objet d’une enquête dans l’État destinataire sont également illicites selon le droit suisse;
 - b. les deux autorités en matière de concurrence enquêtent sur des pratiques ou actes juridiques identiques ou connexes;
 - c. les données sont utilisées par l’autorité étrangère uniquement en vue de l’application des dispositions du droit des cartels et à titre de moyens de preuve en ce qui concerne l’objet de l’enquête auquel se rapporte sa requête;
 - d. les données ne sont pas utilisées dans le cadre d’une procédure pénale ou civile;
-- e. les droits des parties et le secret de fonction sont garantis dans le droit de procédure étranger; et
+- e. les droits des parties et le secret de fonction sont garantis dans le droit de procédure étranger, et
 - f. les données confidentielles ne sont pas communiquées à l’autorité étrangère dans le cadre d’un accord amiable (art. 29) ou de la coopération à la mise au jour et à la suppression d'une restriction à la concurrence (art. 49*a*, al. 2).
 
 <sup>3</sup> Avant de transmettre les données à l'autorité étrangère, les autorités en matière de concurrence informent les entreprises concernées et les invitent à prendre position.
@@ -423,13 +426,13 @@ Peuvent s’annoncer afin de participer à l’enquête concernant une restricti
 - b. les associations professionnelles ou économiques que leurs statuts autorisent à défendre les intérêts économiques de leurs membres, pour autant que des membres de l’association ou de l’une de ses sections puissent participer à l’enquête;
 - c. les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs.
 
-<sup>2</sup> Le secrétariat peut exiger que les groupes de plus de cinq participants à l’enquête, ayant des intérêts identiques, désignent un représentant commun lorsque, à défaut, l’enquête s’en trouverait compliquée à l’excès. Il peut si nécessaire limiter la participation à une audition; les droits des parties découlant de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^37] sont réservés.
+<sup>2</sup> Le secrétariat peut exiger que les groupes de plus de cinq participants à l’enquête, ayant des intérêts identiques, désignent un représentant commun lorsque, à défaut, l’enquête s’en trouverait compliquée à l’excès. Il peut si nécessaire limiter la participation à une audition; les droits des parties découlant de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^41] sont réservés.
 
 <sup>3</sup> Les al. 1 et 2 sont applicables par analogie à la procédure d’octroi par le Conseil fédéral de l’autorisation exceptionnelle d’une restriction illicite à la concurrence (art. 8).
 
 <sup>4</sup> Dans la procédure d’examen des concentrations d’entreprises, seules les entreprises participantes ont qualité de parties.
 
-###### Art. 44[^38]
+###### Art. 44[^42]
 
 ## Section 5 Autres tâches et compétences des autorités en matière de concurrence
 
@@ -449,7 +452,7 @@ Peuvent s’annoncer afin de participer à l’enquête concernant une restricti
 
 <sup>1</sup> La commission élabore des avis à l’intention d’autres autorités sur des questions de principe touchant la concurrence. Dans des cas d’importance mineure, elle peut charger le secrétariat de cette tâche.
 
-<sup>2</sup> …[^39]
+<sup>2</sup> …[^43]
 
 ###### Art. 48 Publication de décisions et de jugements
 
@@ -463,11 +466,11 @@ Peuvent s’annoncer afin de participer à l’enquête concernant une restricti
 
 <sup>2</sup> La commission établit à l’intention du Conseil fédéral un rapport annuel d’activité.
 
-## Section 6 Sanctions administratives[^40]
+## Section 6 Sanctions administratives[^44]
 
-###### Art. 49a[^41] Sanction en cas de restrictions illicites à la concurrence
+###### Art. 49a[^45] Sanction en cas de restrictions illicites à la concurrence
 
-<sup>1</sup> L’entreprise qui participe à un accord illicite aux termes de l’art. 5, al. 3 et 4, ou qui se livre à des pratiques illicites aux termes de l’art. 7, est tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires réalisé en Suisse au cours des trois derniers exercices. L’art. 9, al. 3, est applicable par analogie. Le montant est calculé en fonction de la durée et de la gravité des pratiques illicites. Le profit présumé résultant des pratiques illicites de l’entreprise est dûment pris en compte pour le calcul de ce montant.
+<sup>1</sup> L’entreprise qui participe à un accord illicite aux termes de l’art. 5, al. 3 et 4, ou qui, ayant une position dominante, se livre à des pratiques illicites aux termes de l’art. 7, est tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires réalisé en Suisse au cours des trois derniers exercices.[^46] L’art. 9, al. 3, est applicable par analogie. Le montant est calculé en fonction de la durée et de la gravité des pratiques illicites. Le profit présumé résultant des pratiques illicites de l’entreprise est dûment pris en compte pour le calcul de ce montant.
 
 <sup>2</sup> Si l’entreprise coopère à la mise au jour et à la suppression de la restriction à la concurrence, il est possible de renoncer, en tout ou en partie, à une sanction.
 
@@ -475,11 +478,11 @@ Peuvent s’annoncer afin de participer à l’enquête concernant une restricti
 
 Aucune sanction n’est prise si:
 
-- a. l’entreprise annonce la restriction à la concurrence avant que celle-ci ne déploie ses effets; toutefois une sanction peut tout de même être prise si, dans un délai de cinq mois à compter de l’annonce, l’ouverture d’une procédure au sens des art. 26 à 30 est communiquée à l’entreprise et que celle-ci maintient la restriction[^42];
+- a. l’entreprise annonce la restriction à la concurrence avant que celle-ci ne déploie ses effets; toutefois une sanction peut tout de même être prise si, dans un délai de cinq mois à compter de l’annonce, l’ouverture d’une procédure au sens des art. 26 à 30 est communiquée à l’entreprise et que celle-ci maintient la restriction[^47];
 - b. la restriction à la concurrence a cessé de déployer ses effets plus de cinq ans avant l’ouverture de l’enquête;
 - c. le Conseil fédéral a autorisé une restriction à la concurrence en vertu de l’art. 8.
 
-###### Art. 50[^43] Inobservation d’accords amiables et de décisions administratives
+###### Art. 50[^48] Inobservation d’accords amiables et de décisions administratives
 
 L’entreprise qui contrevient à son profit à un accord amiable, à une décision exécutoire prononcée par les autorités en matière de concurrence ou à une décision rendue par une instance de recours est tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires réalisé en Suisse au cours des trois derniers exercices. L’art. 9, al. 3, est applicable par analogie. Le profit présumé résultant des pratiques illicites de l’entreprise est dûment pris en compte pour le calcul de ce montant.
 
@@ -493,13 +496,13 @@ L’entreprise qui contrevient à son profit à un accord amiable, à une décis
 
 L’entreprise qui n’aura pas exécuté son obligation de renseigner ou de produire des documents, ou ne l’aura fait qu’en partie, sera tenue au paiement d’un montant de 100 000 francs au plus.
 
-###### Art. 53 Procédure[^44]
+###### Art. 53 Procédure[^49]
 
 <sup>1</sup> Les cas d’inobservation sont instruits par le secrétariat, d’entente avec un membre de la présidence. La commission statue.
 
-<sup>2</sup> …[^45]
+<sup>2</sup> …[^50]
 
-## Section 7[^46] Emoluments
+## Section 7[^51] Émoluments
 
 ###### Art. 53a
 
@@ -533,13 +536,13 @@ Quiconque, intentionnellement, n’aura pas exécuté, ou ne l’aura fait qu’
 
 ###### Art. 57 Procédure et voies de droit
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^47] est applicable à la poursuite et au jugement des infractions.
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^52] est applicable à la poursuite et au jugement des infractions.
 
 <sup>2</sup> L’autorité de poursuite est le secrétariat, d’entente avec un membre de la présidence. La commission statue.
 
 # Chapitre 6 Exécution d’accords internationaux
 
-###### Art. 58 Etablissement des faits
+###### Art. 58 Établissement des faits
 
 <sup>1</sup> Lorsqu’une partie à un accord international fait valoir qu’une restriction à la concurrence est incompatible avec l’accord, le DEFR peut charger le secrétariat de procéder à une enquête préalable.
 
@@ -551,7 +554,7 @@ Quiconque, intentionnellement, n’aura pas exécuté, ou ne l’aura fait qu’
 
 <sup>2</sup> Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord international menace de prendre des mesures à l’encontre de la Suisse, le DEFR peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures nécessaires à la suppression de la restriction à la concurrence.
 
-# Chapitre 6a[^48] Evaluation
+# Chapitre 6a[^53] Évaluation
 
 ###### Art. 59a
 
@@ -567,7 +570,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 61 Abrogation du droit en vigueur
 
-La loi du 20 décembre 1985[^49] sur les cartels et organisations analogues est abrogée.
+La loi du 20 décembre 1985[^54] sur les cartels et organisations analogues est abrogée.
 
 ###### Art. 62 Dispositions transitoires
 
@@ -575,7 +578,7 @@ La loi du 20 décembre 1985[^49] sur les cartels et organisations analogues est 
 
 <sup>2</sup> Une nouvelle procédure devant la commission relative à des accords en matière de concurrence ne pourra être introduite qu’à l’expiration d’un délai de six mois à compter de l’entrée en vigueur de la loi, à moins que les destinataires potentiels d’une décision n’aient demandé qu’il soit procédé plus tôt à une enquête. L’enquête préalable peut être menée en tout temps.
 
-<sup>3</sup> Les décisions en force et les recommandations acceptées en vertu de la loi fédérale du 20 décembre 1985[^50] sur les cartels et organisations analogues continuent à être régies par l’ancien droit, y compris en ce qui concerne les sanctions.
+<sup>3</sup> Les décisions en force et les recommandations acceptées en vertu de la loi fédérale du 20 décembre 1985[^55] sur les cartels et organisations analogues continuent à être régies par l’ancien droit, y compris en ce qui concerne les sanctions.
 
 ###### Art. 63 Référendum et entrée en vigueur
 
@@ -583,11 +586,11 @@ La loi du 20 décembre 1985[^49] sur les cartels et organisations analogues est 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1996[^51]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1996[^56]
 
-Art. 18 à 25: 1<sup>er</sup> février 1996[^52]
+Art. 18 à 25: 1<sup>er</sup> février 1996[^57]
 
-# Dispositions finales de la modification du 20 juin 2003[^53]
+# Dispositions finales de la modification du 20 juin 2003[^58]
 
 Aucune sanction prévue à l’art. 49*a* n’est prise lorsqu’une restriction à la concurrence est annoncée ou supprimée dans l’année qui suit l’entrée en vigueur de cette disposition.
 
@@ -595,7 +598,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^54]
+…[^59]
 
 [^1]: Cette disp. correspond à l’art. 31bis de la cst. du 29 mai 1874 (RS 1 3).
 [^2]: Cette disp. correspond à l’art. 64 de la cst. du 29 mai 1874 (RS 1 3).
@@ -606,48 +609,53 @@ Annexe
 [^7]: Phrase introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
 [^8]: RS 942.20
 [^9]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^10]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^11]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^12]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^13]: RS 952.0
-[^14]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^15]: RS 952.0
-[^16]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^17]: RS 220
-[^18]: Abrogé par le ch. II 16 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^19]: Abrogés par le ch. II 16 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^20]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^21]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^22]: Nouvelle expression selon le ch. I 6 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^23]: RS 172.021
-[^24]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^25]: Nouvelle teneur selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^26]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^27]: Nouvelle teneur selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^28]: RS 172.021
-[^29]: RS 172.021
-[^30]: Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^32]: RS 273
-[^33]: RS 313.0
-[^34]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^35]: RS 0.748.127.192.68
-[^36]: Introduit par l’annexe à l’AF du 20 juin 2014 portant approbation et mise en oeuvre de l’Ac. entre la Suisse et l’UE concernant la coopération en matière d’application de leurs droits de la concurrence, en vigueur depuis le 1er déc. 2014 (RO 2014 3711; FF 2013 3477).
-[^37]: RS 172.021
-[^38]: Abrogé par le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^39]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^40]: Anciennement avant art. 50.
-[^41]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^42]: Rectifié par la CdR de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
-[^43]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^44]: Nouvelle teneur selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^45]: Abrogé par le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^46]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^47]: RS 313.0
-[^48]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^49]: [RO 1986 874, 1992 288 annexe ch. 12]
-[^50]: [RO 1986 874, 1992 288 annexe ch. 12]
-[^51]: O du 17 juin 1996 (RO 1996 1805)
-[^52]: ACF du 26 janv. 1996
-[^53]: RO 2004 1385; FF 2002 1911 5128
-[^54]: Les mod. peuvent être consultées au RO 1996 546.
+[^10]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 576; FF 2019 4665).
+[^11]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^12]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 576; FF 2019 4665).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 576; FF 2019 4665).
+[^15]: Introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 576; FF 2019 4665).
+[^16]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^17]: RS 952.0
+[^18]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^19]: RS 952.0
+[^20]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^21]: RS 220
+[^22]: Abrogé par l’annexe 1 ch. II 16 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^23]: Abrogés par l’annexe 1 ch. II 16 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^24]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^25]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^26]: Nouvelle expression selon le ch. I 6 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^27]: RS 172.021
+[^28]: Nouvelle teneur de la phrase selon l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^29]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^30]: Nouvelle teneur de la phrase selon l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^31]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^32]: RS 172.021
+[^33]: RS 172.021
+[^34]: Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^36]: RS 273
+[^37]: RS 313.0
+[^38]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^39]: RS 0.748.127.192.68
+[^40]: Introduit par l’annexe à l’AF du 20 juin 2014 portant approbation et mise en oeuvre de l’Ac. entre la Suisse et l’UE concernant la coopération en matière d’application de leurs droits de la concurrence, en vigueur depuis le 1er déc. 2014 (RO 2014 3711; FF 2013 3477).
+[^41]: RS 172.021
+[^42]: Abrogé par l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^43]: Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^44]: Anciennement avant art. 50.
+[^45]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^46]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 576; FF 2019 4665).
+[^47]: Rectifié par la CdR de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
+[^48]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^49]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^50]: Abrogé par l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^51]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^52]: RS 313.0
+[^53]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
+[^54]: [RO 1986 874, 1992 288 annexe ch. 12]
+[^55]: [RO 1986 874, 1992 288 annexe ch. 12]
+[^56]: O du 17 juin 1996 (RO 1996 1805)
+[^57]: ACF du 26 janv. 1996
+[^58]: RO 2004 1385; FF 2002 1911 5128
+[^59]: Les mod. peuvent être consultées au RO 1996 546.
