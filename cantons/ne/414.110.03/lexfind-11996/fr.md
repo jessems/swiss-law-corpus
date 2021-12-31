@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.03"
 title: "Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208778/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11996"
 format: "pdf"
 ---
@@ -19,32 +19,33 @@ relatif au subventionnement de la formation des adultes
 dans le canton de Neuchâtel
 
 Etat au
-25 mai 2021
+1er janvier 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
-vu le règlement d'application de la loi sur la formation professionnelle, du
-16 août 20062);
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation, de la culture et des sports,
+vu le règlement d'application de la loi sur la formation professionnelle, du 16 août
+20062);
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation,
+de la culture et des sports,
 arrête:
 
 Définition
 
-Article premier Par formation continue à des fins professionnelles, on entend
-toute formation visant à acquérir, entretenir et développer des compétences ou
-des qualifications sur le plan professionnel. Elle est en principe autofinancée.
+Article premier3) Par formation continue à des fins professionnelles, on entend
+toute formation visant à acquérir, compléter, approfondir et actualiser des
+qualifications professionnelles ou à pallier l’absence de qualifications
+professionnelles. Elle est en principe autofinancée.
 
 Institutions de
 formation du
 canton
 
-Art. 23) 1Les établissements scolaires de la formation professionnelle offrent
+Art. 24) 1Les établissements scolaires de la formation professionnelle offrent
 des prestations de formation continue, en fonction de leurs domaines de
 compétences.
 2
 
-Le service des formations postobligatoires et de l'orientation (ci-après SFPO)
+Le service des formations postobligatoires et de l'orientation (ci-après: SFPO)
 peut reconnaître d'autres institutions de formation actives dans le canton. Dans
 ces cas, un contrat de prestations est conclu.
 3
@@ -68,25 +69,28 @@ le nombre minimum requis de participants;
 le montant de la subvention accordée;
 la preuve de la certification Qualité.
 
-Art. 34) 1Les cours reconnus et bénéficiant d'une subvention du canton sont
+Art. 35) 1Les cours reconnus et bénéficiant d'une subvention du canton sont
 ceux qui:
 – préparent à l'obtention d'un titre reconnu;
-– sont destinés à des personnes faiblement qualifiées;
-– visent au maintien ou à l'acquisition d'un savoir-faire utile aux industries de
-la région.
+
 FO 2008 No 33
 1) RSN 414.10
 2) RSN 414.110
-3) Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
-4) Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
+3) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
+4) Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier 2010
+et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
+5) Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011 et
+A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 
 1
 
 414.110.03
+– sont destinés à des personnes faiblement qualifiées;
+– visent au maintien ou à l'acquisition d'un savoir-faire utile aux industries de la
+région.
 2
 
-La liste des cours reconnus est validée une fois par an par le SFPO.
+La liste des cours reconnus est validée par le SFPO.
 
 Certification
 Qualité
@@ -97,13 +101,12 @@ formation continue doivent être au bénéfice d'une certification reconnue.
 Financement
 1. Principe
 
-Art. 5 1La formation continue à des fins professionnelles est en principe
+Art. 56) 1La formation continue à des fins professionnelles est en principe
 autofinancée.
 2
 
-Les établissements de la formation professionnelle sont chargés d'encaisser
-les finances d'inscription des participants et les contributions éventuelles des
-autres cantons ou des autres partenaires.
+Abrogé.
+
 2. Subventions
 fédérales
 
@@ -124,20 +127,20 @@ Pour les établissements de la formation professionnelle, elle fait partie du
 budget annuel qui leur est accordé.
 3
 
-Pour les institutions privées cantonales et extra-cantonales reconnues, elle
-est liée au contrat de prestations et s'élève, en principe, au maximum à 50%
-du total des traitements de formateurs engagés.
+Pour les institutions privées cantonales et extra-cantonales reconnues, elle est
+liée au contrat de prestations et s'élève, en principe, au maximum à 50% du total
+des traitements de formateurs engagés.
 4. Subventions
 particulières
 
-Art. 7a5) 1Le Département de la formation, de la digitalisation et des sports
-peut reconnaître une association ou une institution privée comme d'utilité
-publique aux conditions suivantes:
+Art. 7a7) 1Le Département de la formation, de la digitalisation et des sports peut
+reconnaître une association ou une institution privée comme d'utilité publique
+aux conditions suivantes:
 – elle est implantée dans le canton;
 – elle collabore depuis plusieurs années aux activités du canton;
-– les prestations qu'elle propose concernent un public défavorisé et
-s'intègrent dans la volonté d'offrir une possibilité de formation en permettant
-d'acquérir certains prérequis nécessaires.
+– les prestations qu'elle propose concernent un public défavorisé et s'intègrent
+dans la volonté d'offrir une possibilité de formation en permettant d'acquérir
+certains prérequis nécessaires.
 2
 
 Compte tenu de ces éléments, le département peut octroyer une subvention
@@ -146,19 +149,16 @@ forfaitaire.
 
 Cette subvention peut se cumuler avec une subvention liée à un contrat de
 prestations.
-Art. 86)
-Abrogation de
-l'AESS
-
-Art. 97) Seuls les cours préparatoires figurant sur l’annexe Cours
-préparatoires pour l'année d'études 2016-2017 et ayant débuté avant le 31
-juillet 2017 sont subventionnés par le canton selon les anciennes dispositions.
-5)
+Art. 88)
 
 6)
+7)
+
+8)
 
 2
 
+Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet au 1er janvier 2022
 Introduit par A du 22 décembre 2009 (FO 2009 N° 51). La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
@@ -167,9 +167,16 @@ chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
 Abrogé par A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
 
 414.110.03
+Abrogation de
+l'AESS
+
+Art. 99) Seuls les cours préparatoires figurant sur l’annexe Cours préparatoires
+pour l'année d'études 2016-2017 et ayant débuté avant le 31 juillet 2017 sont
+subventionnés par le canton selon les anciennes dispositions.
+
 Entrée en vigueur
 
-Art. 108) 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier
+Art. 1010) 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier
 2008 pour les nouvelles offres de formation.
 2
 
@@ -184,11 +191,11 @@ l'application du présent arrêté.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-7)
-8)
+9)
+10)
 
 Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier 2010
+et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
 
 3
