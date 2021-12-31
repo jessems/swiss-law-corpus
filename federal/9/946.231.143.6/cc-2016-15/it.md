@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2021-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210818/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210818-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 18 agosto 2021) (Stato 18 agosto 2021)
+dell’11 novembre 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -200,7 +200,7 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 6:
 
 <sup>1</sup> La SECO è responsabile dell’esecuzione degli articoli 2−9 e 11.
 
-<sup>2</sup> Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
+<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^20].
 
 <sup>3</sup> La SEM è responsabile dell’esecuzione dell’articolo 10.
 
@@ -214,19 +214,19 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 6:
 
 <sup>3</sup> Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può disporre sequestri o confische.
 
-# Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni finali[^20]
+# Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni finali[^21]
 
-###### Art. 14[^21] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 14[^22] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite (allegato 5), sono recepite automaticamente.
 
-###### Art. 14a[^22] Pubblicazione
+###### Art. 14a[^23] Pubblicazione
 
 Le voci secondo gli allegati 5–7 non sono pubblicate né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 19 gennaio 2011[^23] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
+L’ordinanza del 19 gennaio 2011[^24] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -241,8 +241,8 @@ Allegato 1
 ## Beni, tecnologie e software
 
 - 1. Sistemi completi di razzi e aeromobili senza pilota, compresi sottosistemi completi.
-- 2. Beni giusta l’allegato 2, 2a parte OBDI[^24] dal numero di controllo delle esportazioni codice 101–199.
-- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^25] concernente il materiale bellico (OMB).
+- 2. Beni giusta l’allegato 2, 2a parte OBDI[^25] dal numero di controllo delle esportazioni codice 101–199.
+- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^26] concernente il materiale bellico (OMB).
 - [tab]
 
 Allegato 2
@@ -253,8 +253,8 @@ Allegato 2
 
 ## A. Beni, tecnologie e software
 
-- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^26] sull’energia nucleare.
-- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^27]</sup>.
+- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^27] sull’energia nucleare.
+- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^28]</sup>.
 - 3. Beni, tecnologie e software di cui all’allegato 2 OBDI dal numero di controllo delle esportazioni codice 201-299.
 
 ## B. Altri beni
@@ -374,7 +374,7 @@ Allegato 3
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^28] e nell’allegato 3 OBDI[^29].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^29] e nell’allegato 3 OBDI[^30].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -481,21 +481,21 @@ Allegato 5
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^30].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^31].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^31].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^32].
 
 Allegato 6
 
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^32]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^33]
 
 Allegato 7
 
 (art. 7 cpv. 1 e 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie[^33]
+# Persone fisiche interessate dalle sanzioni finanziarie[^34]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
@@ -516,17 +516,18 @@ Allegato 7
 [^17]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
 [^18]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
 [^19]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^20]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^20]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^21]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^22]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^23]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^24]: RS 946.202.1
-[^25]: RS 514.511
-[^26]: RS 732.11
-[^27]: RS 946.202.1
-[^28]: RS 514.511
-[^29]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^30]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
-[^31]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^32]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
-[^33]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^22]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^23]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^24]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^25]: RS 946.202.1
+[^26]: RS 514.511
+[^27]: RS 732.11
+[^28]: RS 946.202.1
+[^29]: RS 514.511
+[^30]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^31]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
+[^32]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^33]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^34]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
