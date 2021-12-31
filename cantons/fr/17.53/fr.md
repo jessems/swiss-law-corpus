@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "fr"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/31244/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 17.53
 Règlement du Tribunal cantonal sur l'information du public
 en matière judiciaire (RTCInf)
-du 21.06.2012 (version entrée en vigueur le 01.03.2018)
+du 21.06.2012 (version entrée en vigueur le 01.01.2022)
 
 Le Tribunal cantonal de l'Etat de Fribourg
 Vu les articles 30, 48 et 138 de la loi du 31 mai 2010 sur la justice (LJ);
@@ -95,8 +95,7 @@ Moyens d'information – Autres modes
 L'information est également assurée par:
 a) la mise des arrêts à la disposition du public;
 b) la publication sur Internet;
-c) la publication dans la Revue fribourgeoise de jurisprudence et dans
-d'autres publications spécialisées;
+c) la publication dans d'autres publications spécialisées;
 d) le travail avec les médias;
 e) les rapports d'activité annuels;
 2
@@ -280,9 +279,7 @@ et la mise en ligne uniformes des décisions;
 b) par les autres autorités judiciaires: les jugements et autres décisions
 mettant fin à l'instance qui présentent un intérêt public ou juridique particulier.
 3
-Les principaux arrêts et les décisions de principe du Tribunal cantonal ainsi
-que les décisions des autres autorités judiciaires qui présentent un intérêt juridique particulier sont publiés dans la Revue fribourgeoise de jurisprudence
-et, sur demande, mis à la disposition de revues ou banques de données spécialisées.
+…
 Art. 17
 Traitement scientifique
 1
@@ -321,12 +318,10 @@ Voies de droit
 
 Art. 20
 1
-Les décisions rendues en application des articles 14 et 18 al. 2 sont sujettes
-à recours, dans les trente jours, directement auprès du Tribunal cantonal.
-Les décisions rendues en première instance par l'organe compétent du Tribunal cantonal peuvent faire l'objet d'un recours, dans les trente jours, auprès
-du Tribunal plénier.
+Les décisions rendues en application des articles 14 et 18 al. 2, y compris
+celles rendues en première instance par l'organe compétent du Tribunal cantonal, sont sujettes à recours dans les trente jours, auprès du Tribunal cantonal.
 2
-
+…
 6
 
 Dispositions finales
@@ -372,29 +367,49 @@ Elément touché
 21.06.2012
 26.05.2014
 07.02.2018
+18.11.2021
+18.11.2021
+18.11.2021
+18.11.2021
 
 Acte
 Art. 22
 Art. 16
+Art. 6 al. 1, c)
+Art. 16 al. 3
+Art. 20 al. 1
+Art. 20 al. 2
 
 Type de
 modification
 acte de base
 modifié
 introduit
+modifié
+abrogé
+modifié
+abrogé
 
 Entrée en
 vigueur
 01.09.2012
 01.01.2014
 01.03.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.09.2012
+01.01.2022
 01.03.2018
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2014
 
 Source (ROF depuis 2002)
@@ -402,26 +417,46 @@ Source (ROF depuis 2002)
 2012_080
 2014_055
 2018_008
+2022_047
+2022_047
+2022_047
+2022_047
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6 al. 1, c)
 Art. 16
+Art. 16 al. 3
+Art. 20 al. 1
+Art. 20 al. 2
 Art. 22
 
 Type de
 modification
 acte de base
+modifié
 introduit
+abrogé
+modifié
+abrogé
 modifié
 
 Adoption
 21.06.2012
+18.11.2021
 07.02.2018
+18.11.2021
+18.11.2021
+18.11.2021
 26.05.2014
 
 9
 
 2012_080
+2022_047
 2018_008
+2022_047
+2022_047
+2022_047
 2014_055

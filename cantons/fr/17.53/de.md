@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/31244/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 17.53
 Reglement des Kantonsgerichts über die Information der
 Öffentlichkeit in Gerichtssachen (InfoRKG)
-vom 21.06.2012 (Fassung in Kraft getreten am 01.03.2018)
+vom 21.06.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Das Kantonsgericht des Staates Freiburg
 gestützt auf die Artikel 30, 48 und 138 des Justizgesetzes vom 31. Mai 2010
@@ -100,7 +100,6 @@ Informationsmittel – Weitere Formen
 1
 Die Information wird ausserdem sichergestellt durch:
 a) öffentliche Auflage der Urteile;
-
 2
 
 Information der Öffentlichkeit in Gerichtssachen – R
@@ -114,7 +113,7 @@ f)
 17.53
 
 Veröffentlichung im Internet;
-Veröffentlichung in der Freiburger Zeitschrift für Rechtsprechung sowie in anderen Fachpublikationen;
+Veröffentlichung in anderen Fachpublikationen;
 Medienarbeit;
 jährliche Tätigkeitsberichte;
 Zugang zu amtlichen Dokumenten.
@@ -154,6 +153,7 @@ wird verweigert, wenn begründete Zweifel an der Vertrauenswürdigkeit der
 Gesuchstellerin oder des Gesuchstellers bestehen.
 4
 Die Akkreditierung ist persönlich und nicht übertragbar.
+
 3
 
 Information der Öffentlichkeit in Gerichtssachen – R
@@ -290,9 +290,7 @@ a) vom Kantonsgericht: Alle materiellen End- und Teilentscheide; ausnahmsweise a
 Abschreibungsverfügungen; die einheitliche Vorbereitung und Aufschaltung der Entscheide bildet Gegenstand einer internen Weisung;
 b) von den übrigen Gerichtsbehörden: Urteile und weitere verfahrensabschliessende Entscheide, die von besonderem öffentlichen oder rechtlichen Interesse sind.
 3
-Die wichtigsten Urteile und Grundsatzentscheide des Kantonsgerichts sowie
-die Entscheide der anderen Gerichtsbehörden, die von besonderem rechtlichen Interesse sind, werden in der Freiburger Zeitschrift für Rechtsprechung
-veröffentlicht und, auf Anfrage, anderen Fachzeitschriften oder spezialisierten Datenbanken zur Verfügung gestellt.
+…
 2
 
 Art. 17
@@ -335,10 +333,11 @@ Rechtsmittel
 Art. 20
 1
 Entscheide, die in Anwendung der Artikel 14 und 18 Abs. 2 gefällt worden
-sind, können innert 30 Tagen unmittelbar beim Kantonsgericht angefochten
-werden.
+sind, einschliesslich derjenigen, die erstinstanzlich von der zuständigen Stelle
+des Kantonsgerichts gefällt worden sind, können innert 30 Tagen beim
+Kantonsgericht angefochten werden.
 2
-Entscheide, die erstinstanzlich von der zuständigen Stelle des Kantonsgerichts gefällt worden sind, können innert 30 Tagen beim Gesamtgericht angefochten werden.
+…
 6 Schlussbestimmungen
 Art. 21
 Aufhebung bisherigen Rechts
@@ -372,51 +371,91 @@ Beschluss
 21.06.2012
 26.05.2014
 07.02.2018
+18.11.2021
+18.11.2021
+18.11.2021
+18.11.2021
 
 Berührtes Element
 Erlass
 Art. 22
 Art. 16
+Art. 6 Abs. 1, c)
+Art. 16 Abs. 3
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
 
 Inkrafttreten
 01.09.2012
 01.01.2014
 01.03.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2012_080
 2014_055
 2018_008
+2022_047
+2022_047
+2022_047
+2022_047
 
 Inkrafttreten
 01.09.2012
+01.01.2022
 01.03.2018
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2014
 
 Quelle (ASF seit 2002)
 2012_080
+2022_047
 2018_008
+2022_047
+2022_047
+2022_047
 2014_055
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 6 Abs. 1, c)
 Art. 16
+Art. 16 Abs. 3
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 Art. 22
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
+aufgehoben
+geändert
+aufgehoben
 geändert
 
 Beschluss
 21.06.2012
+18.11.2021
 07.02.2018
+18.11.2021
+18.11.2021
+18.11.2021
 26.05.2014
 
 9
