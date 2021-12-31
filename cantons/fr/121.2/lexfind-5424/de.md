@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.2"
 title: "Parlamentsverordnung über die Stellvertretung in der Einbürgerungskommission"
 lang: "de"
-version: "2016-12-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.2/versions/4989/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.2/versions/7159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5424"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Parlamentsverordnung über die Stellvertretung in der Einbürgerungskommission
 
-vom 20.11.2014 (Fassung in Kraft getreten am 16.12.2016)
+vom 02.02.2022 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -23,7 +23,7 @@ in Erwägung:
 
 Mit dieser Verordnung soll das Problem im Zusammenhang mit der bedeutenden Zunahme der Zahl der Einbürgerungsgesuche und mit der Arbeitsüberlastung der Einbürgerungskommission geregelt werden.
 
-Auf Antrag des Büros vom 7. November 2014,
+Auf Antrag des Büros vom 21. Januar 2022,
 
 beschliesst:
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Jede Fraktion bezeichnet ein stellvertretendes Mitglied.
 
-<sup>2</sup> Das bezeichnete Mitglied muss vorher sein Einverständnis gegeben haben; es kann einer anderen Fraktion angehören [wenn die betreffende Fraktion kein Mitglied mehr hat, das noch nicht in einer ständigen Kommission ist].
+<sup>2</sup> Das bezeichnete Mitglied muss vorher sein Einverständnis gegeben haben; es kann einer anderen Fraktion angehören, wenn die betreffende Fraktion kein Mitglied mehr hat, das noch nicht in einer ständigen Kommission ist.
 
 <sup>3</sup> Die Bezeichnung wird rechtskräftig, sobald das Büro informiert wurde.
 
@@ -51,22 +51,20 @@ beschliesst:
 
 <sup>3</sup> Wenn die Präsidentin oder der Präsident oder die Vizepräsidentin oder der Vizepräsident der Kommission verhindert ist, wird ein anderes ordentliches Mitglied der Kommission ausgewählt, um vorübergehend dieses Amt zu übernehmen.
 
-###### Art. 4 Inkrafttreten
+###### Art. 4 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung tritt am 20. November 2014 in Kraft und gilt bis zum Ende der Legislaturperiode 2017–2021.
+<sup>1</sup> Diese Verordnung gilt bis zum Ende der Legislaturperiode 2022-2026.
 
-2014_088
+2022_015
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 20.11.2014 | Erlass | Grunderlass | 20.11.2014 | 2014_088 |
-| 07.02.2017 | Art. 4 | geändert | 16.12.2016 | 2017_009 |
+| 02.02.2022 | Erlass | Grunderlass | 01.01.2022 | 2022_015 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 20.11.2014 | 20.11.2014 | 2014_088 |
-| Art. 4 | geändert | 07.02.2017 | 16.12.2016 | 2017_009 |
+| Erlass | Grunderlass | 02.02.2022 | 01.01.2022 | 2022_015 |
