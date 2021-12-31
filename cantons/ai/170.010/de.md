@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192492/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/227167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Behördenverordnung *
 (BehV)
-vom 15. Juni 1998 (Stand 1. Januar 2021)
+vom 15. Juni 1998 (Stand 1. Januar 2022)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 29 der Kantonsverfassung vom 24. Wintermonat 1872, *
 beschliesst:
@@ -42,6 +42,36 @@ gewissenhaft zu erfüllen. Sie haben alles zu tun, was die Interessen des
 Kantons fördert, und alles zu unterlassen, was sie beeinträchtigt.
 1
 
+Art. 2a *
+
+Private Erwerbstätigkeit und Mandate der Standeskommission
+
+Die Standeskommissionsmitglieder sind im Rahmen ihrer zeitlichen Kapazitäten berechtigt, einer privaten Erwerbstätigkeit nachzugehen oder private
+Mandate zu versehen.
+1
+
+Die Standeskommission veröffentlicht auf der Internetseite des Kantons
+eine Liste mit den privaten Erwerbstätigkeiten und privaten Mandaten ihrer
+Mitglieder.
+2
+
+Bestehen wegen einer privaten Tätigkeit Konflikte mit Interessen des
+Kantons, versucht die Standeskommission, den Konflikt einvernehmlich zu
+lösen.
+3
+
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+1
+
+170.010
+
+Kanton Appenzell Innerrhoden
+
+Ergibt sich keine einvernehmliche Lösung, ordnet sie im Rahmen der gesetzlichen Möglichkeiten die notwendigen Massnahmen zur Entschärfung
+von Interessenskonflikten an.
+4
+
 Art. 3
 
 Amtsgeheimnis
@@ -59,13 +89,8 @@ des Amtes zu überlassen ist, der Behörde oder der verantwortlichen Stelle
 zurückzugeben oder auf deren Anweisung zu vernichten. *
 3
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-170.010
 Art. 4
 
-Kanton Appenzell Innerrhoden
 Verbot der Annahme von Geschenken
 
 Den Behördenmitgliedern ist es untersagt, für Amtshandlungen Geschenke
@@ -96,50 +121,53 @@ Entschädigungen:
 
 1. *
 
-1a. *
+1)
 
-2. *
+2
 
 Der Standeskommission:
 a) *
 Mitglieder der Standeskommission
-Fr. 145'000.-b) *
+b) *
 Zulage regierender Landammann1)
-Fr. 25'000.-c) *
-Zulage stillstehender Landammann
-Fr. 10'000.-Des Grossen Rates:
-a)
-Grossratspräsident
-Fr. 3'600.-b)
-Mitglieder des Grossen Rates
-Fr. 500.-Übrige Behördenmitglieder:
-a) *
-Kantonsgerichtspräsident
-Fr. 60'000.-b) *
-…
-c) *
-Präsident Erbschaftsbehörde innerer Landesteil
-Fr. 1'600.-d) *
-Präsident Erbschaftsbehörde äusserer Landesteil
-Fr. 550.-e) *
-Präsident Fachkommission Heimatschutz
-Fr. 5'300.-f) *
-Mitglieder Fachkommission Heimatschutz
-Fr. 1'200.--
 
-2
-
-…*
-
-1)
+Fr. 145'000.-Fr. 25'000.--
 
 Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-2
-
 Kanton Appenzell Innerrhoden
 
+1a. *
+
+2. *
+
+2
+
+c) *
+Zulage stillstehender Landammann
+Des Grossen Rates:
+a)
+Grossratspräsident
+b)
+Mitglieder des Grossen Rates
+Übrige Behördenmitglieder:
+a) *
+Kantonsgerichtspräsident
+b) *
+…
+c) *
+Präsident Erbschaftsbehörde innerer Landesteil
+d) *
+Präsident Erbschaftsbehörde äusserer Landesteil
+e) *
+Präsident Fachkommission Heimatschutz
+f) *
+Mitglieder Fachkommission Heimatschutz
+
 170.010
+Fr. 10'000.-Fr. 3'600.-Fr. 500.-Fr. 60'000.-Fr. 1'600.-Fr. 550.-Fr. 5'300.-Fr. 1'200.--
+
+…*
 
 Beginnt oder endet das Amt oder die feste Entschädigung ausserhalb der
 üblichen Amtsperiode, wird die Entschädigung pro rata ausbezahlt. *
@@ -166,8 +194,12 @@ Stirbt ein Standeskommissionsmitglied im Amt, besteht ein Anspruch auf
 Lohnfortzahlung gemäss Personalrecht des Staatspersonals. Als Monatslohn gilt ein Zwölftel der Jahresentschädigung, im Falle eines Landammanns unter Einschluss seiner Zulage. *
 4
 
+3
+
+170.010
 Art. 7 *
 
+Kanton Appenzell Innerrhoden
 Austrittsentschädigung Standeskommission
 
 Austretenden Mitgliedern der Standeskommission wird eine jährliche Austrittsentschädigung von höchstens der Hälfte der zuletzt bezogenen Entschädigung als Mitglied der Standeskommission – ohne Pauschalen, Zulagen, Verwaltungsratshonorare und dergleichen – ausgerichtet. Der Anspruch ist auf die Anzahl Jahre der Zugehörigkeit zur Standeskommission,
@@ -183,20 +215,13 @@ aus der Standeskommission inklusive Einkünften aus Wertschriften, Liegenschafte
 Die Ausrichtung ist an folgende Bedingungen geknüpft:
 
 1.
-
-Der Anspruch entsteht frühestens nach acht vollen Amtsjahren als
-Mitglied der Standeskommission bis zum Rücktritt und sofern im
-Rücktrittsjahr mindestens das 50. Altersjahr erreicht wird.
-
-3
-
-170.010
 2. *
 
 4
 
-Kanton Appenzell Innerrhoden
-
+Der Anspruch entsteht frühestens nach acht vollen Amtsjahren als
+Mitglied der Standeskommission bis zum Rücktritt und sofern im
+Rücktrittsjahr mindestens das 50. Altersjahr erreicht wird.
 Das zurücktretende Mitglied der Standeskommission hat Antrag zu
 stellen. Die Einstufung erfolgt durch den Säckelmeister bzw. für den
 Säckelmeister durch den regierenden Landammann.
@@ -223,6 +248,12 @@ Für das Verfassen eines Amtsberichts erhält das verantwortliche Mitglied
 der Staatswirtschaftlichen Kommission eine Entschädigung von Fr. 100.--. *
 3
 
+4
+
+Kanton Appenzell Innerrhoden
+
+170.010
+
 Besondere Beanspruchung von Behördemitgliedern (wie Gutachtertätigkeit, Erstellung von gesetzgeberischen Entwürfen usw.) wird nach Massgabe der aufgewendeten Zeit angemessen entschädigt. Diesbezügliche Rechnungen sind vom Säckelmeister zu visieren. Ist der Rechnungssteller der
 Säckelmeister selbst, obliegt das Visumsrecht dem regierenden Landammann.
 4
@@ -247,12 +278,6 @@ das Aktenstudium angemessen erhöhen.
 Der Kantonsgerichtspräsident erhält keine Sitzungsgelder, keine Präsidialzuschläge und keine Entschädigung für das Aktenstudium.
 4
 
-4
-
-Kanton Appenzell Innerrhoden
-
-170.010
-
 Stirbt der Kantonsgerichtspräsident im Amt, besteht ein Anspruch auf
 Lohnfortzahlung gemäss Personalrecht des Staatspersonals. Als Monatslohn gilt ein Zwölftel der Jahresentschädigung.
 5
@@ -264,7 +289,7 @@ Ergänzende Regelungen
 
 Weitere Entschädigungen werden durch die Standeskommission geregelt.
 
-Sie kann für Kommission, für die sie Wahlorgan ist, die Entschädigungen
+Sie kann für Kommissionen, für die sie Wahlorgan ist, die Entschädigungen
 näher regeln. *
 2
 
@@ -803,6 +828,16 @@ geändert
 
 2020-39
 
+06.12.2021
+
+01.01.2022
+
+Art. 2a
+
+eingefügt
+
+2021-45
+
 7
 
 170.010
@@ -859,6 +894,16 @@ Ingress
 geändert
 
 -
+
+Art. 2a
+
+06.12.2021
+
+01.01.2022
+
+eingefügt
+
+2021-45
 
 Art. 3 Abs. 3
 
@@ -1106,16 +1151,6 @@ geändert
 
 2019-45
 
-Art. 6a Abs. 3
-
-02.12.2019
-
-01.01.2020
-
-geändert
-
-2019-45
-
 8
 
 170.010
@@ -1130,6 +1165,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 6a Abs. 3
+
+02.12.2019
+
+01.01.2020
+
+geändert
+
+2019-45
 
 Art. 6a Abs. 4
 
