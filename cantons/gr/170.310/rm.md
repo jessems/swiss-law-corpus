@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185554/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211704/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-04-2020)
+dals 24-10-2006 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la lescha davart
 l'organisaziun da la regenza e da l'administraziun 2)
@@ -208,7 +208,7 @@ Las midadas d'ordinaziuns vegnan regladas en l'agiunta 23).
 Art. 19
 Entrada en vigur
 1
-Questa ordinaziun entra en vigur 4) ensemen cun lescha davart l'organisaziun da la
+Questa ordinaziun entra en vigur4) ensemen cun lescha davart l'organisaziun da la
 regenza e da l'administraziun5).
 1)
 2)
@@ -235,6 +235,7 @@ Conclus
 17-09-2019
 20-01-2020
 20-01-2020
+21-12-2021
 
 Entrada en vigur
 01-01-2007
@@ -244,6 +245,7 @@ Entrada en vigur
 01-10-2019
 01-04-2020
 01-04-2020
+01-01-2022
 
 Element
 relasch
@@ -252,6 +254,7 @@ Agiunta 1
 Agiunta 1
 Agiunta 1
 Art. 9 al. 1, e)
+Agiunta 1
 Agiunta 1
 
 Modificaziun
@@ -262,6 +265,7 @@ midada dal cuntegn
 midada dal cuntegn
 midada
 midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2015-021
@@ -270,6 +274,7 @@ Publicaziun en la CUL
 2019-021
 2020-001
 2020-001
+2021-048
 
 5
 
@@ -279,6 +284,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 9 al. 1, e)
+Agiunta 1
 Agiunta 1
 Agiunta 1
 Agiunta 1
@@ -295,6 +301,7 @@ Conclus
 27-02-2018
 17-09-2019
 20-01-2020
+21-12-2021
 
 Entrada en vigur
 01-01-2007
@@ -304,10 +311,12 @@ Entrada en vigur
 01-03-2018
 01-10-2019
 01-04-2020
+01-01-2022
 
 Modificaziun
 emprima versiun
 midada
+midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
@@ -321,12 +330,13 @@ Publicaziun en la CUL
 2018-004
 2019-021
 2020-001
+2021-048
 
 170.310-A1
 
 Agiunta 1: Champs d'incumbensa e structuraziun dals
 departaments (art. 10 ed 11)
-(Versiun dal 1. d'avrigl 2020)
+(Versiun dal 1. da schaner 2022)
 
 1.
 
@@ -489,6 +499,7 @@ h) assicuranza da malsauns
 – reducziun da las premias
 – obligatori d'assicuranza
 – tariffas
+– admissiun e surveglianza dals furniturs da prestaziuns
 i) clinicas psichiatricas
 – contribuziuns
 – planisaziun
