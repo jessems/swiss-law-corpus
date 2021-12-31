@@ -3,442 +3,403 @@ jurisdiction: "BS"
 number: "BaB 155.300"
 title: "Reglement über die Organisation der Drei E. Gesellschaften Kleinbasels"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/186588/de"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.300/versions/5340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32095"
-format: "pdf"
+format: "lexwork"
 ---
-
-Drei E. Gesellschaften Kleinbasels: Reglement
 
 BaB 155.300
 
 Reglement über die Organisation der Drei E. Gesellschaften Kleinbasels
+
 (Ordnung für die Drei E. Gesellschaften)
-Vom 20. Februar 1990 (Stand 1. Januar 2019)
+
+Vom 20. Februar 1990 (Stand 1. Januar 2022)
+
 Der Bürgerrat der Stadt Basel,
-gestützt auf § 5 des Ausscheidungsvertrages vom 6. Juni 1876 1), § 21 Abs. 1 lit. c des Gemeindegesetzes vom 17. Oktober 1984 2) und § 34 der Gemeindeordnung der Bürgergemeinde der Stadt Basel
-vom 22. Oktober 1985 3),
-erlässt folgendes Reglement über die Organisation der Drei E. Gesellschaften Kleinbasels (Ordnung
-für die Drei E. Gesellschaften):
-
-I. Wesen und Zweck
-§ 1
-Die Drei Ehren-Gesellschaften Kleinbasels sind entstanden aus der Vereinigung der Gesellschaften
-zum Rebhaus, zur Hären und zum Greifen.
-2
-Als Zeugen der früheren städtischen Eigenständigkeit Kleinbasels fördern sie in ihren überkommenen Formen einen aktiven Bürgersinn und ein Bewusstsein der Verantwortlichkeit für Basel. Sie unterstützen die auf das Gedeihen des städtischen Gemeinwesens, insbesondere des Kleinbasels, gerichteten Tätigkeiten, und sie pflegen die Geselligkeit.
-1
-
-II. Mitgliedschaft
-§ 2
-
-Aufnahme
-
-In die Drei E. Gesellschaften kann jeder männliche und wohlbeleumdete Bürger der Stadt Basel aufgenommen werden, der das 18. Altersjahr zurückgelegt hat, nicht entmündigt ist und der ausserdem
-seit mindestens zwei Jahren Wohnsitz im Kleinbasel hat. Diese Bedingungen müssen bereits bei der
-Anmeldung erfüllt sein.
-1bis
-Durch Beschluss der Allgemeinen Versammlung können Frauen den Männern gleichgestellt werden. In diesem Fall gelten die in dieser Ordnung umschriebenen Rechte und Pflichten auch für Frauen. 4)
-2
-Mindestens zweijähriger Grundbesitz in Kleinbasel kann dem Wohnsitz daselbst gleichgesetzt werden, wenn dieser von persönlicher und wirtschaftlicher Bedeutung ist und der Grundeigentümer im
-Kanton Basel-Stadt wohnt.
-3
-Das Kleinbasel umfasst den rechtsrheinischen Teil der Stadt Basel südlich des ehemaligen Gemein debannes Kleinhüningen gemäss Plan 5), d. h. südlich der Linie Ackerstrasse (beidseitig) – Kleinhüningerstrasse 135/140, Gärtnerstrasse 67, Wiesenstrasse 41 und jeweils tiefere Hausnummern – Kreuzung
-Hochbergerstrasse/Höhenstrasse – südlich der Landesgrenze.
-4
-Für die Aufnahme ist eine Gebühr von höchstens Fr. 200.- an die Kasse der Drei E. Gesellschaften zu
-entrichten; weitere finanzielle Leistungen dürfen für die Aufnahme nicht verlangt werden.
-1
-
-1)
-2)
-3)
-4)
-5)
-
-BaB 172.200.
-SG 170.100.
-BaB 111.100.
-Eingefügt am 13. November 2018, in Kraft seit 1. Januar 2019 (KB 28.11.2018)
-§ 2 Abs. 3: Dieser Plan wird hier nicht abgedruckt; er kann beim Bürgerratsschreiber (Stadthaus) eingesehen werden (Fussnote ist Bestandteil
-des Erlasses).
-
-1
-
-Drei E. Gesellschaften Kleinbasels: Reglement
-
-§ 3
-
-BaB 155.300
-
-Zuteilung der Kandidaten
-
-Die Zahl der Gesellschaftsbrüder jeder einzelnen Gesellschaft ist auf 150 begrenzt.
-Über die Aufnahme der Kandidaten und deren Zuteilung an die einzelnen Gesellschaften entscheidet
-die Allgemeine Vorgesetztenversammlung, doch sollen Wünsche, wenn möglich, berücksichtigt und
-Söhne von Gesellschaftsbrüdern in diejenige Gesellschaft aufgenommen werden, der der Vater angehört oder angehört hat.
-1
-2
-
-§ 4
-
-Austritt
-
-Der Austritt aus der Gesellschaft ist schriftlich an den Meister oder an den Schreiber derjenigen Ge sellschaft zu richten, der der Austretende angehört.
-2
-Der Austritt wird auf Ende des dritten Monats nach Eingang des Austrittschreibens wirksam.
-1
-
-§ 5
-
-Streichung
-
-Mit dem Wegfall der Voraussetzungen für die Aufnahme nach § 2 erlischt die Mitgliedschaft.
-Die Allgemeine Vorgesetztenversammlung kann jedoch bei Entmündigung oder Wegfall des Wohnsitzes im Kleinbasel Ausnahmen bewilligen, wenn der Wohnsitz im Kanton beibehalten wird und ein
-Härtefall vorliegt; diese Bewilligung kann widerrufen werden.
-3
-Gesellschaftsbrüder, bei denen die Voraussetzungen für die Aufnahme nach § 2 weggefallen sind und
-die sich innert Jahresfrist seit dem Wegfall beim Meister oder Schreiber ihrer Gesellschaft abmelden,
-haben Anspruch auf sofortige und unentgeltliche Wiederaufnahme, wenn sie die Voraussetzungen
-nach § 2 wieder erfüllen.
-4
-Gesellschaftsbrüder, die sich nicht oder verspätet abmelden, werden aus den Mitgliederlisten gestri chen und bei Wiederanmeldung als Neueintretende behandelt.
-1
-2
-
-III. Rechte und Pflichten der Gesellschaftsbrüder
-§ 6
-
-Stimm- und Wahlrecht
-
-Jeder Gesellschaftsbruder ist berechtigt, an den Versammlungen seiner Gesellschaft und an den Allgemeinen Versammlungen der Gesellschaftsbrüder teilzunehmen; er hat dort Stimm- und Wahlrecht.
-2
-Jeder Gesellschaftsbruder ist in den Vorstand seiner Gesellschaft wählbar; doch dürfen Verwandte
-und Verschwägerte in auf- und absteigender Linie und Brüder nicht gleichzeitig Mitglieder des glei chen Vorstandes sein.
-1
-
-§ 7
-1
-2
 
-Einberufung von Versammlungen von Gesellschaftern
+gestützt auf § 5 des Ausscheidungsvertrages vom 6. Juni 1876[^1], § 21 Abs. 1 lit. c des Gemeindegesetzes vom 17. Oktober 1984[^2] und § 34 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^3],
 
-Zur Behandlung der vorliegenden Geschäfte finden Versammlungen der Gesellschaftsbrüder statt.
-Diese werden einberufen:
-a)
-vom Vorsitzenden Meister oder von der Allgemeinen Vorgesetztenversammlung im Falle einer Allgemeinen Versammlung der Gesellschaftsbrüder;
-b) vom Meister oder vom Vorstand der betreffenden Gesellschaft im Falle der Versammlung
-nur einer Gesellschaft.
-
-Eine Versammlung der Gesellschaftsbrüder ist binnen drei Monaten auch durchzuführen, wenn das
-von Gesellschaftsbrüdern unter Angabe der Verhandlungsgegenstände unterschriftlich verlangt wird
-und zwar im Falle einer Allgemeinen Versammlung der Gesellschaftsbrüder von 45 Gesellschaftsbrüdern, im Falle der Versammlung einer Gesellschaft von 15 Gesellschaftsbrüdern.
-4
-Zu den Versammlungen werden die Gesellschaftsbrüder unter Mitteilung der Verhandlungsgegenstände mittels persönlicher Zutrittskarten eingeladen.
-5
-Zustellungen gesellschaftlicher Mitteilungen an die letzte dem Meister oder Schreiber der Gesellschaft bekanntgegebene Adresse gelten als richtig zugestellt.
-3
+erlässt folgendes Reglement über die Organisation der Drei E. Gesellschaften Kleinbasels (Ordnung für die Drei E. Gesellschaften):
 
-2
+# I. Wesen und Zweck
 
-Drei E. Gesellschaften Kleinbasels: Reglement
-
-§ 8
-
-BaB 155.300
-
-Leitung der Versammlung der Gesellschafter
-
-Die Allgemeinen Versammlungen der Gesellschaftsbrüder werden vom Vorsitzenden Meister, die
-Versammlungen der einzelnen Gesellschaft vom Meister der betreffenden Gesellschaft geleitet; im
-Falle der Verhinderung des Meisters leitet der Statthalter die Versammlung, im Falle einer Allgemeinen Gesellschafterversammlung der Statthalter derjenigen Gesellschaft, die den Vorsitz führt.
-2
-Die Versammlung kann indessen in offener Abstimmung und mit einfachem Mehr für die ganze Versammlung oder für einzelne Geschäfte einen Tagespräsidenten wählen.
-1
+###### § 1
 
-§ 9
+<sup>1</sup> Die Drei Ehren-Gesellschaften Kleinbasels sind entstanden aus der Vereinigung der Gesellschaften zum Rebhaus, zur Hären und zum Greifen.
 
-Abstimmungen
+<sup>2</sup> Als Zeugen der früheren städtischen Eigenständigkeit Kleinbasels fördern sie in ihren überkommenen Formen einen aktiven Bürgersinn und ein Bewusstsein der Verantwortlichkeit für Basel. Sie unterstützen die auf das Gedeihen des städtischen Gemeinwesens, insbesondere des Kleinbasels, gerichteten Tätigkeiten, und sie pflegen die Geselligkeit.
 
-Abstimmungen erfolgen offen, wenn nicht die Versammlung der Gesellschafter mit einfachem Mehr
-schriftliche Abstimmung beschliesst; in diesem Fall gelten für die Auszählung der Stimmen die Vor schriften von § 10 betreffend Wahlen.
-2
-Der Vorsitzende, der als Gesellschaftsbruder ebenfalls stimmberechtigt ist, gibt im Falle der Stimmengleichheit den Stichentscheid.
-1
-
-§ 10
-
-Wahlen
-
-Die Wahlen werden getrennt in jeder Gesellschaft und geheim durchgeführt; vorbehalten bleibt offe ne Wahl gemäss § 11.
-2
-Der Vorsitzende schlägt der Versammlung die Stimmenzähler und einen Schreiber vor; werden aus
-der Mitte der Versammlung dafür andere Gesellschaftsbrüder vorgeschlagen, so bestimmt die Ver sammlung in offener Abstimmung.
-3
-Die Stimmenzähler teilen die Wahlzettel aus, ziehen sie nach Ausfüllung durch die Gesellschaftsbrüder wieder ein und zählen sie.
-4
-Gewählt ist, wer das absolute Mehr erreicht, wobei ungültige Stimmen und leere Stimmzettel bei der
-Berechnung des absoluten Mehr von der Gesamtzahl der eingegangenen Stimmzettel abgezogen werden.
-5
-Ergibt der erste Wahlgang kein absolutes Mehr, so wird ein zweiter Wahlgang durchgeführt, bei dem
-nur wählbar ist, wer im ersten Wahlgang Stimmen erhalten hat.
-6
-Wird auch im zweiten Wahlgang das absolute Mehr nicht erreicht, so findet ein dritter Wahlgang
-statt, bei dem wählbar ist, wer auch im zweiten Wahlgang wählbar war, und bei dem das relative
-Mehr, bei Stimmengleicheit das Los, entscheidet.
-7
-Mehrere gleichartige Wahlen, insbesondere die Wahl mehrerer Vorgesetzter, müssen zusammen vor genommen werden. Das absolute Mehr wird dann ermittelt aus der Zahl der Stimmzettel, die wenigs tens den Namen eines Wählbaren enthalten. Enthält ein Wahlzettel mehr Namen als Personen zu wählen sind, so werden die am Schluss überschiessenden nicht gezählt. Der gleiche Name wird nur einmal
-gezählt. Sollten mehr Personen, als zu wählen sind, das absolute Mehr erreichen, so entscheidet unter
-diesen das relative Mehr oder bei Stimmengleichheit das Los.
-8
-Die ganze Wahlhandlung wird im Gesellschaftsprotokoll festgehalten, vom Vorsitzenden und von
-dem Stimmenzählern unterschrieben, und das Ergebnis ist innert zehn Tagen dem Bürgerrat unter Angabe der jeweiligen Amtsdauer der Gewählten zu melden.
-1
+# II. Mitgliedschaft
 
-§ 11
+###### § 2 Aufnahme
 
-Offene Wahl
+<sup>1</sup> In die Drei E. Gesellschaften kann jede wohlbeleumdete Person aufgenommen werden, ​die das 18. Altersjahr zurückgelegt hat, das Bürgerrecht der Stadt Basel besitzt, nicht ​wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht und ausserdem seit mindestens zwei Jahren Wohnsitz im Kleinbasel hat. Diese Bedingungen müssen bereits bei der Anmeldung erfüllt sein. \*
 
-Wenn nicht mehr Kandidaten vorgeschlagen sind, als gewählt werden können, kann die Versammlung der Gesellschaftsbrüder mit zwei Dritteln der Stimmen offene Wahl beschliessen.
-2
-Bei offener Wahl ist über jeden Kandidaten einzeln abzustimmen; im Übrigen gelten sinngemäss die
-Vorschriften von § 10.
-1
+<sup>1<sup>bis</sup></sup> … \*
 
-3
+<sup>2</sup> Mindestens zweijähriger Grundbesitz in Kleinbasel kann dem Wohnsitz daselbst gleichgesetzt werden, wenn dieser von persönlicher und wirtschaftlicher Bedeutung ist und die Grundeigentümerin oder der Grundeigentümer im Kanton Basel-Stadt wohnt. \*
 
-Drei E. Gesellschaften Kleinbasels: Reglement
+<sup>3</sup> Das Kleinbasel umfasst den rechtsrheinischen Teil der Stadt Basel südlich des ehemaligen Gemeindebannes Kleinhüningen gemäss Plan[^4], d. h. südlich der Linie Ackerstrasse (beidseitig) – Kleinhüningerstrasse 135/140, Gärtnerstrasse 67, Wiesenstrasse 41 und jeweils tiefere Hausnummern – Kreuzung Hochbergerstrasse/Höhenstrasse – südlich der Landesgrenze.
 
-BaB 155.300
+<sup>4</sup> Für die Aufnahme ist eine Gebühr von höchstens Fr. 200.- an die Kasse der Drei E. Gesellschaften zu entrichten; weitere finanzielle Leistungen dürfen für die Aufnahme nicht verlangt werden.
 
-IV. Vorstände der einzelnen Gesellschaften
-§ 12
+###### § 3 Zuteilung der Gesellschaftsmitglieder \*
 
-Wahl und Grösse
+<sup>1</sup> Die Zahl der Gesellschaftsmitglieder jeder einzelnen Gesellschaft ist auf 150 begrenzt. \*
 
-Die Gesellschaftsbrüder jeder Gesellschaft wählen einen Vorstand für ihre Gesellschaft, bestehend
-aus sieben Vorgesetzten, und daraus den Meister und den Statthalter.
-1
+<sup>2</sup> Über die Aufnahme von Gesellschaftsmitgliedern und deren Zuteilung an die einzelnen Gesellschaften entscheidet die Allgemeine Vorgesetztenversammlung, doch sollen Wünsche, wenn möglich, berücksichtigt und Kinder von Gesellschaftsmitgliedern in diejenige Gesellschaft aufgenommen werden, der der Elternteil angehört oder angehört hat. \*
 
-§ 13
+###### § 4 Austritt
 
-Amtsdauer
+<sup>1</sup> Der Austritt aus der Gesellschaft ist schriftlich an die Meisterin bzw. den Meister oder an die Schreiberin bzw. den Schreiber derjenigen Gesellschaft zu richten, der das austretende Mitglied angehört. \*
 
-Die Amtsdauer des Meisters, des Statthalters und der übrigen Vorstandsmitglieder beträgt sechs Jahre.
-2
-Alle drei Jahre, jeweils im März, stehen drei bzw. vier Vorstandsmitglieder zur Wahl.
-3
-Ersatzwahlen finden anlässlich sonstiger Versammlungen der Gesellschaftsbrüder statt, jedenfalls
-aber, wenn der Meister ausgefallen ist oder wenn der Vorstand nur noch fünf Vorgesetzte zählt; bei
-Ersatzwahlen tritt der Gewählte in die Amtsdauer seines Vorgängers ein. Dabei gilt für den Gewählten
-mit der geringsten Stimmenzahl die kürzeste Amtsdauer; bei Stimmengleichheit entscheidet das Los.
-1
+<sup>2</sup> Der Austritt wird auf Ende des dritten Monats nach Eingang des Austrittschreibens wirksam.
 
-§ 14
+###### § 5 Streichung
 
-Aufgaben der einzelnen Vorstandsmitglieder
+<sup>1</sup> Mit dem Wegfall der Voraussetzungen für die Aufnahme nach § 2 erlischt die Mitgliedschaft.
 
-Der Meister führt den Vorsitz in der Versammlung der Gesellschaftsbrüder und im Vorstand und
-leitet die Geschäfte der Gesellschaft und des Vorstandes.
-2
-Der Statthalter erfüllt bei Verhinderung des Meisters oder bei dessen Ausscheiden bis zur Ersatzwahl
-dessen Aufgaben.
-3
-Der Vorstand wählt aus seiner Mitte einen Schreiber und nach Bedarf weitere Amtsträger und um schreibt deren Pflichten.
-1
+<sup>2</sup> Die Allgemeine Vorgesetztenversammlung kann jedoch einer unter umfassender Beistandschaft stehenden Person oder bei Wegfall des Wohnsitzes im Kleinbasel Ausnahmen bewilligen, wenn der Wohnsitz im Kanton beibehalten wird und ein Härtefall vorliegt; diese Bewilligung kann widerrufen werden. \*
 
-§ 15
-1
+<sup>3</sup> Gesellschaftsmitglieder, bei denen die Voraussetzungen für die Aufnahme nach § 2 weggefallen sind und die sich innert Jahresfrist seit dem Wegfall bei der Meisterin bzw. beim Meister oder der Schreiberin bzw. dem Schreiber ihrer Gesellschaft abmelden, haben Anspruch auf sofortige und unentgeltliche Wiederaufnahme, wenn sie die Voraussetzungen nach § 2 wieder erfüllen. \*
 
-Aufgaben des Gesamtvorstandes einer Gesellschaft
+<sup>4</sup> Gesellschaftsmitglieder, die sich nicht oder verspätet abmelden, werden aus den Mitgliederlisten gestrichen und bei Wiederanmeldung als Neueintretende behandelt. \*
 
-Der Vorstand hat die Interessen der Gesellschaft zu wahren und ihre Geschäfte zu führen.
+# III. Rechte und Pflichten der Gesellschaftsmitglieder \*
 
-§ 16
+###### § 6 Stimm- und Wahlrecht
 
-Vorstandssitzungen
+<sup>1</sup> Jedes Gesellschaftsmitglied ist berechtigt, an den Versammlungen seiner Gesellschaft und an den Allgemeinen Versammlungen der Gesellschaftsmitglieder teilzunehmen; es hat dort Stimm- und Wahlrecht. \*
 
-Der Meister beruft Vorstandssitzungen ein, wenn es die Geschäfte erfordern.
-Zu einer Vorstandssitzung ist auch zu laden, wenn drei Vorgesetzte dies unter Angabe der Verhandlungsgegenstände unterschriftlich verlangen.
-3
-Der Vorstand ist beschlussfähig, wenn die Mehrheit der Vorgesetzten anwesend ist.
-4
-Abstimmungen erfolgen offen und mit einfachem Mehr; bei Stimmengleichheit gibt der Vorsitzende,
-der ebenfalls stimmberechtigt ist, den Stichentscheid.
-1
-2
+<sup>2</sup> Jedes Gesellschaftsmitglied ist in den Vorstand seiner Gesellschaft wählbar; doch dürfen Verwandte und Verschwägerte in auf- und absteigender Linie und Geschwister nicht gleichzeitig Mitglieder des gleichen Vorstandes sein. \*
 
-§ 17
+###### § 7 Einberufung von Versammlungen von Gesellschaftsmitgliedern \*
 
-Rücktritt eines Vorgesetzten
+<sup>1</sup> Zur Behandlung der vorliegenden Geschäfte finden Versammlungen der Gesellschaftsmitglieder statt. \*
 
-Will der Meister, der Statthalter oder ein anderer Vorgesetzter vor Ablauf seiner Amtsdauer zurück treten, so hat er dies dem Vorstand nach Möglichkeit wenigstens drei Monate zum Voraus anzuzeigen.
-1
+<sup>2</sup> Diese werden einberufen:
 
-V. Leitung der vereinigten Gesellschaften
-§ 18
+- a) \* von der Vorsitzenden Meisterin bzw. dem Vorsitzenden Meister oder von der Allgemeinen Vorgesetztenversammlung im Falle einer Allgemeinen Versammlung der Gesellschaftsmitglieder;
+- b) \* von der Meisterin bzw. vom Meister oder vom Vorstand der betreffenden Gesellschaft im Falle der Versammlung nur einer Gesellschaft.
 
-Zusammensetzung der Allgemeinen Vorgesetztenversammlung und der Aufsichtskommission
+<sup>3</sup> Eine Versammlung der Gesellschaftsmitglieder ist binnen drei Monaten auch durchzuführen, wenn das von Gesellschaftsmitgliedern unter Angabe der Verhandlungsgegenstände unterschriftlich verlangt wird und zwar im Falle einer Allgemeinen Versammlung der Gesellschaftsmitglieder von 45 Gesellschaftsmitgliedern, im Falle der Versammlung einer Gesellschaft von 15 Gesellschaftsmitgliedern. \*
 
-Die vereinigten Vorstände der drei Gesellschaften bilden die Allgemeine Vorgesetztenversammlung.
-Die Meister und Statthalter der drei Gesellschaften bilden zusammen die Aufsichtskommission, dazu
-der Schreiber der vorsitzenden Gesellschaft und der Verwalter jeweils mit beratender Stimme.
-1
-2
+<sup>4</sup> Zu den Versammlungen werden die Gesellschaftsmitglieder unter Mitteilung der Verhandlungsgegenstände mittels persönlicher Zutrittskarten eingeladen. \*
 
-4
+<sup>5</sup> Zustellungen gesellschaftlicher Mitteilungen an die letzte der Meisterin bzw. dem Meister oder der Schreiberin bzw. dem Schreiber der Gesellschaft bekanntgegebene Adresse gelten als richtig zugestellt. \*
 
-Drei E. Gesellschaften Kleinbasels: Reglement
+###### § 8 Leitung der Versammlung der Gesellschaftsmitglieder \*
 
-§ 19
+<sup>1</sup> Die Allgemeinen Versammlungen der Gesellschaftsmitglieder werden von der Vorsitzenden Meisterin bzw. vom Vorsitzenden Meister, die Versammlungen der einzelnen Gesellschaft von der Meisterin bzw. vom Meister der betreffenden Gesellschaft geleitet; im Falle der Verhinderung der Meisterin bzw. des Meisters leitet die Statthalterin bzw. der Statthalter die Versammlung, im Falle einer Allgemeinen Versammlung die Statthalterin bzw. der Statthalter derjenigen Gesellschaft, die den Vorsitz führt. \*
 
-BaB 155.300
+<sup>2</sup> Die Versammlung kann indessen in offener Abstimmung und mit einfachem Mehr für die ganze Versammlung oder für einzelne Geschäfte eine Tagespräsidentin oder einen Tagespräsidenten wählen. \*
 
-Leitung der Versammlungen
+###### § 9 Abstimmungen
 
-Der Meister, im Verhinderungsfall der Statthalter, derjenigen Gesellschaft, die nach herkömmlichem
-Turnus im betreffenden Jahr den Vorsitz hat, leitet die Allgemeinen Vorgesetztenversammlungen und
-die Sitzungen der Aufsichtskommission.
-2
-Der Schreiber der vorsitzenden Gesellschaft führt in diesen Versammlungen und Sitzungen das Pro tokoll.
-1
+<sup>1</sup> Abstimmungen erfolgen offen, wenn nicht die Versammlung der Gesellschaftsmitglieder mit einfachem Mehr schriftliche Abstimmung beschliesst; in diesem Fall gelten für die Auszählung der Stimmen die Vorschriften von § 10 betreffend Wahlen. \*
 
-§ 20
+<sup>2</sup> Die Vorsitzende oder der Vorsitzende, die als Gesellschaftsmitglied ebenfalls stimmberechtigt sind, gibt im Falle der Stimmengleichheit den Stichentscheid. \*
 
-Versammlungen und Sitzungen
+###### § 10 Wahlen
 
-Zur Behandlung der vorliegenden Geschäfte beruft der Vorsitzende Meister, oder in seiner Vertretung sein Statthalter, Allgemeine Vorgesetztenversammlungen und Sitzungen der Aufsichtskommission ein.
-2
-Zu einer Allgemeinen Vorgesetztenversammlung ist auch zu laden, wenn sechs Vorgesetzte dies unter Angabe der Verhandlungsgegenstände unterschriftlich verlangen.
-3
-Zur Beschlussfähigkeit bedarf es:
-a)
-für die Allgemeine Vorgesetztenversammlung der Anwesenheit von mindestens zehn Vorgesetzten, davon wenigstens zwei aus jeder Gesellschaft,
-b) für die Aufsichtskommission einer Vertretung jeder Gesellschaft.
-1
+<sup>1</sup> Die Wahlen werden getrennt in jeder Gesellschaft und geheim durchgeführt; vorbehalten bleibt offene Wahl gemäss § 11.
 
-Abstimmungen erfolgen offen und mit einfachem Mehr; bei Stimmengleichheit gibt der Vorsitzende,
-der ebenfalls stimmberechtigt ist, den Stichentscheid.
-4
+<sup>2</sup> Die Vorsitzende oder der Vorsitzende schlägt der Versammlung die Stimmenzählenden und eine Schreiberin oder einen Schreiber vor; werden aus der Mitte der Versammlung dafür andere Gesellschaftsmitglieder vorgeschlagen, so bestimmt die Versammlung in offener Abstimmung. \*
 
-§ 21
+<sup>3</sup> Die Stimmenzählenden teilen die Wahlzettel aus, ziehen sie nach Ausfüllung durch die Gesellschaftsmitglieder wieder ein und zählen sie. \*
 
-Aufgaben der Allgemeinen Vorgesetztenversammlung
+<sup>4</sup> Gewählt ist, wer das absolute Mehr erreicht, wobei ungültige Stimmen und leere Stimmzettel bei der Berechnung des absoluten Mehr von der Gesamtzahl der eingegangenen Stimmzettel abgezogen werden.
 
-Die Allgemeine Vorgesetztenversammlung entscheidet über die Verwendung der Einkünfte, insbesondere zugunsten gemeinnütziger, wohltätiger, gewerblicher, geselliger und sonstiger bürgerlicher
-Zwecke und wählt auf die Dauer von drei Jahren folgende Subkommissionen, in denen möglichst alle
-drei Gesellschaften vertreten sein sollen:
-a)
-die Baukommission zur Beaufsichtigung und zum Unterhalt von Liegenschaften und Mobiliar;
-b) die Spendenkommission zur Verabreichung von Gaben an bedürftige Gesellschaftsbrüder
-und deren Hinterlassene; dazu
-c)
-den Verwalter des gemeinschaftlichen Vermögens;
-d) die Rechnungsrevisoren, diese auf die Dauer eines Jahres.
-1
+<sup>5</sup> Ergibt der erste Wahlgang kein absolutes Mehr, so wird ein zweiter Wahlgang durchgeführt, bei dem nur wählbar ist, wer im ersten Wahlgang Stimmen erhalten hat.
 
-2
-
-Der Genehmigung der Allgemeinen Vorgesetztenversammlung unterliegen:
-a)
-die alljährlich im Februar vorzulegende Rechnung;
-b) die im Dezember einzureichenden Vorschläge über die Abhaltung des allgemeinen Gesellschaftsmahles;
-c)
-jede wichtigere, die Drei E. Gesellschaften berührende Angelegenheit, wie namentlich Ausgaben über Fr. 3'000.- und der Abschluss von für die drei Gesellschaften verbindlichen Ver trägen.
-
-§ 22
-
-Aufgaben der Aufsichtskommission
-
-Die Aufsichtskommission hat die administrativen Angelegenheiten zu leiten und über wichtige Vorkommnisse der Allgemeinen Vorgesetztenversammlung Anträge zu stellen. Sie überwacht die richtige
-Ausführung der Beschlüsse der Versammlung der Gesellschaftsbrüder und der Allgemeinen Vorgesetztenversammlung.
-2
-Ihr obliegt die Verwaltung des Vermögens und die Anlage von Kapitalien.
-3
-Sie ist befugt, auf Rechnung der Drei E. Gesellschaften einmalige Ausgaben bis zum Betrag von Fr.
-3'000.- zu beschliessen, worüber sie in der nächsten Allgemeinen Vorgesetztenversammlung zu berichten hat.
-4
-Sie erlässt die Reglemente für die Subkommissionen und den Verwalter.
-1
-
-5
-
-Drei E. Gesellschaften Kleinbasels: Reglement
-
-BaB 155.300
-
-Sie führt über ihre Sitzungen ein Protokoll, das von sämtlichen Vorgesetzten eingesehen werden
-kann.
-5
-
-§ 23
-
-Einsichtsrecht in die Rechnung
-
-Die Rechnung samt Vermögensstatus kann nach Genehmigung durch die Allgemeine Vorgesetztenversammlung von jedem Gesellschaftsbruder eingesehen werden.
-2
-Ausserdem sind die Gesellschaftsbrüder bei passender Gelegenheit über die Rechnung und den Vermögensstand zu informieren, sei es schriftlich, sei es in einer Versammlung. 6)
-3
-... 7)
-1
-
-VI. Aufsicht durch den Bürgerrat
-§ 24
-
-Vermögensverwaltung
-
-Das Vermögen der Gesellschaften ist gemäss besonderem Reglement des Bürgerrates zu verwalten.
-Spätestens bis 15. März ist die Rechnung für das vergangene Jahr dem Bürgerrat einzureichen, der
-die Vermögensverwaltung prüft, nötig erscheinende Aufschlüsse einholt und die Vermögensverwaltung genehmigt, wenn er sie für richtig erachtet, oder sonst erforderliche Beschlüsse fasst.
-3
-Erwerb und Verkauf von Liegenschaften, deren Verpfändung und Belastung mit Baurechten sowie
-die Verwendung von Vermögenswerten für Neubauten und grössere Umbauten oder für andere Unternehmungen bedürfen ausser der Zustimmung der Versammlung der Gesellschaftsbrüder auch der Genehmigung durch den Bürgerrat.
-4
-Ausserdem unterliegen der Genehmigung durch den Bürgerrat Veräusserung und Verpfändung von
-Altertümern, Dokumenten, Kunst- und Wertgegenständen.
-1
-2
-
-§ 25
-
-Ergänzung dieser Ordnung für die Drei E. Gesellschaften
-
-Die Allgemeine Versammlung der Gesellschaftsbrüder kann mit einfachem Mehr diese Ordnung für
-die Drei E. Gesellschaften ergänzen.
-2
-Beschlüsse über solche Ergänzungen und über deren Aufhebung unterliegen der Genehmigung durch
-den Bürgerrat und treten erst mit dieser Genehmigung in Kraft.
-3
-Die Genehmigung darf nur wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit verweigert werden.
-1
-
-§ 26
-
-Rekurs an den Bürgerrat
-
-Gegen Beschlüsse der Allgemeinen Versammlung der Gesellschaftsbrüder oder der Allgemeinen
-Vorgesetztenversammlung kann jeder Gesellschaftsbruder wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit Rekurs an den Bürgerrat erheben.
-2
-Das gleiche Rekursrecht steht den Gesellschaftsbrüdern einer einzelnen Gesellschaft gegen Beschlüsse der Versammlung oder des Vorstandes ihrer Gesellschaft zu.
-3
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes betreffend die Organisation des Re gierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) 8).
-1
-
-VII. Einführungsbestimmung
-§ 27
-Dieses Reglement wird am 1. Juli 1990 wirksam.
-Mit dem Wirksamwerden dieses Reglements ist der Beschluss des Weitern Bürgerrates betreffend
-Organisation der drei E. Gesellschaften Kleinbasels vom 2. Dezember 1897 aufgehoben.
-1
-2
-
-6)
-7)
-8)
-
-§ 23 Abs. 2 in der Fassung des BB vom 19. 9. 2000 (wirksam seit 5. 11. 2000).
-§ 23 Abs. 3 aufgehoben durch BB vom 19. 9. 2000 (wirksam seit 5. 11. 2000).
-SG 153.100.
-
-6
+<sup>6</sup> Wird auch im zweiten Wahlgang das absolute Mehr nicht erreicht, so findet ein dritter Wahlgang statt, bei dem wählbar ist, wer auch im zweiten Wahlgang wählbar war, und bei dem das relative Mehr, bei Stimmengleicheit das Los, entscheidet.
+
+<sup>7</sup> Mehrere gleichartige Wahlen, insbesondere die Wahl mehrerer Vorgesetzter, müssen zusammen vorgenommen werden. Das absolute Mehr wird dann ermittelt aus der Zahl der Stimmzettel, die wenigstens den Namen eines wählbaren Mitglieds enthalten. Enthält ein Wahlzettel mehr Namen als Personen zu wählen sind, so werden die am Schluss überschiessenden nicht gezählt. Der gleiche Name wird nur einmal gezählt. Sollten mehr Personen, als zu wählen sind, das absolute Mehr erreichen, so entscheidet unter diesen das relative Mehr oder bei Stimmengleichheit das Los. \*
+
+<sup>8</sup> Die ganze Wahlhandlung wird im Gesellschaftsprotokoll festgehalten, von der Vorsitzenden oder vom Vorsitzenden und von den Stimmenzählenden unterschrieben, und das Ergebnis ist innert zehn Tagen dem Bürgerrat unter Angabe der jeweiligen Amtsdauer der Gewählten zu melden. \*
+
+###### § 11 Offene Wahl
+
+<sup>1</sup> Wenn nicht mehr Personen vorgeschlagen sind, als gewählt werden können, kann die Versammlung der Gesellschaftsmitglieder mit zwei Dritteln der Stimmen offene Wahl beschliessen. \*
+
+<sup>2</sup> Bei offener Wahl ist über jede Person einzeln abzustimmen; im Übrigen gelten sinngemäss die Vorschriften von § 10. \*
+
+# IV. Vorstände der einzelnen Gesellschaften
+
+###### § 12 Wahl und Grösse
+
+<sup>1</sup> Die Gesellschaftsmitglieder jeder Gesellschaft wählen einen Vorstand für ihre Gesellschaft, bestehend aus sieben Vorgesetzten, und daraus die Meisterin oder den Meister und die Statthalterin oder den Statthalter. \*
+
+###### § 13 Amtsdauer
+
+<sup>1</sup> Die Amtsdauer der Meisterin oder des Meisters, der Statthalterin oder des Statthalters und der übrigen Vorstandsmitglieder beträgt sechs Jahre. \*
+
+<sup>2</sup> Alle drei Jahre, jeweils im März, stehen drei bzw. vier Vorstandsmitglieder zur Wahl.
+
+<sup>3</sup> Ersatzwahlen finden anlässlich sonstiger Versammlungen der Gesellschaftsmitglieder statt, jedenfalls aber, wenn die Meisterin oder der Meister ausgefallen ist oder wenn der Vorstand nur noch fünf Vorgesetzte zählt; bei Ersatzwahlen tritt das gewählte Mitglied in die Amtsdauer seiner Vorgängerin oder seines Vorgängers ein. Dabei gilt für das gewählte Mitglied mit der geringsten Stimmenzahl die kürzeste Amtsdauer; bei Stimmengleichheit entscheidet das Los. \*
+
+###### § 14 Aufgaben der einzelnen Vorstandsmitglieder
+
+<sup>1</sup> Die Meisterin oder der Meister führt den Vorsitz in der Versammlung der Gesellschaftsmitglieder und im Vorstand und leitet die Geschäfte der Gesellschaft und des Vorstandes. \*
+
+<sup>2</sup> Die Statthalterin oder der Statthalter erfüllt bei Verhinderung der Meisterin bzw. des Meisters oder bei ihrem oder seinem Ausscheiden bis zur Ersatzwahl ihre bzw. seine Aufgaben. \*
+
+<sup>3</sup> Der Vorstand wählt aus seiner Mitte eine Schreiberin oder einen Schreiber und nach Bedarf weitere Amtsträgerinnen oder Amtsträger und umschreibt deren Pflichten. \*
+
+###### § 15 Aufgaben des Gesamtvorstandes einer Gesellschaft
+
+<sup>1</sup> Der Vorstand hat die Interessen der Gesellschaft zu wahren und ihre Geschäfte zu führen.
+
+###### § 16 Vorstandssitzungen
+
+<sup>1</sup> Die Meisterin oder der Meister beruft Vorstandssitzungen ein, wenn es die Geschäfte erfordern. \*
+
+<sup>2</sup> Zu einer Vorstandssitzung ist auch zu laden, wenn drei Vorgesetzte dies unter Angabe der Verhandlungsgegenstände unterschriftlich verlangen.
+
+<sup>3</sup> Der Vorstand ist beschlussfähig, wenn die Mehrheit der Vorgesetzten anwesend ist.
+
+<sup>4</sup> Abstimmungen erfolgen offen und mit einfachem Mehr; bei Stimmengleichheit gibt die Vorsitzende oder der Vorsitzende, die ebenfalls stimmberechtigt sind, den Stichentscheid. \*
+
+###### § 17 Rücktritt einer Vorgesetzen oder eines Vorgesetzten \*
+
+<sup>1</sup> Will die Meisterin oder der Meister, die Statthalterinn oder der Statthalter oder ein anderes Vorgesetztenmitglied vor Ablauf ihrer oder seiner Amtsdauer zurücktreten, so hat sie oder er dies dem Vorstand nach Möglichkeit wenigstens drei Monate zum Voraus anzuzeigen. \*
+
+# V. Leitung der vereinigten Gesellschaften
+
+###### § 18 Zusammensetzung der Allgemeinen Vorgesetztenversammlung und der Aufsichtskommission
+
+<sup>1</sup> Die vereinigten Vorstände der drei Gesellschaften bilden die Allgemeine Vorgesetztenversammlung.
+
+<sup>2</sup> Die Meisterinnen oder Meister und die Statthalterinnen oder die Statthalter der drei Gesellschaften bilden zusammen die Aufsichtskommission, dazu die Schreiberin oder der Schreiber der vorsitzenden Gesellschaft und die Verwalterin oder der Verwalter jeweils mit beratender Stimme. \*
+
+###### § 19 Leitung der Versammlungen
+
+<sup>1</sup> Die Meisterin oder der Meister, im Verhinderungsfall die Statthalterin oder der Statthalter, derjenigen Gesellschaft, die nach herkömmlichem Turnus im betreffenden Jahr den Vorsitz hat, leitet die Allgemeinen Vorgesetztenversammlungen und die Sitzungen der Aufsichtskommission. \*
+
+<sup>2</sup> Die Schreiberin oder der Schreiber der vorsitzenden Gesellschaft führt in diesen Versammlungen und Sitzungen das Protokoll. \*
+
+###### § 20 Versammlungen und Sitzungen
+
+<sup>1</sup> Zur Behandlung der vorliegenden Geschäfte beruft die Vorsitzende Meisterin bzw. der Vorsitzende Meister, oder in ihrer oder seiner Vertretung die Statthalterin oder der Statthalter, Allgemeine Vorgesetztenversammlungen und Sitzungen der Aufsichtskommission ein. \*
+
+<sup>2</sup> Zu einer Allgemeinen Vorgesetztenversammlung ist auch zu laden, wenn sechs Vorgesetzte dies unter Angabe der Verhandlungsgegenstände unterschriftlich verlangen.
+
+<sup>3</sup> Zur Beschlussfähigkeit bedarf es:
+
+- a) für die Allgemeine Vorgesetztenversammlung der Anwesenheit von mindestens zehn Vorgesetzten, davon wenigstens zwei aus jeder Gesellschaft,
+- b) für die Aufsichtskommission einer Vertretung jeder Gesellschaft.
+
+<sup>4</sup> Abstimmungen erfolgen offen und mit einfachem Mehr; bei Stimmengleichheit gibt die Vorsitzende oder der Vorsitzende, die ebenfalls stimmberechtigt sind, den Stichentscheid. \*
+
+###### § 21 Aufgaben der Allgemeinen Vorgesetztenversammlung
+
+<sup>1</sup> Die Allgemeine Vorgesetztenversammlung entscheidet über die Verwendung der Einkünfte, insbesondere zugunsten gemeinnütziger, wohltätiger, gewerblicher, geselliger und sonstiger bürgerlicher Zwecke und wählt auf die Dauer von drei Jahren folgende Subkommissionen, in denen möglichst alle drei Gesellschaften vertreten sein sollen:
+
+- a) die Baukommission zur Beaufsichtigung und zum Unterhalt von Liegenschaften und Mobiliar;
+- b) \* die Spendenkommission zur Verabreichung von Gaben an bedürftige Gesellschaftsmitglieder und deren Hinterlassene; dazu
+- c) \* die Verwalterin oder den Verwalter des gemeinschaftlichen Vermögens;
+- d) \* die Rechnungsrevisorinnen oder Rechnungsrevisoren, diese auf die Dauer eines Jahres.
+
+<sup>2</sup> Der Genehmigung der Allgemeinen Vorgesetztenversammlung unterliegen:
+
+- a) die alljährlich im Februar vorzulegende Rechnung;
+- b) die im Dezember einzureichenden Vorschläge über die Abhaltung des allgemeinen Gesellschaftsmahles;
+- c) jede wichtigere, die Drei E. Gesellschaften berührende Angelegenheit, wie namentlich Ausgaben über Fr. 3'000.- und der Abschluss von für die drei Gesellschaften verbindlichen Verträgen.
+
+###### § 22 Aufgaben der Aufsichtskommission
+
+<sup>1</sup> Die Aufsichtskommission hat die administrativen Angelegenheiten zu leiten und über wichtige Vorkommnisse der Allgemeinen Vorgesetztenversammlung Anträge zu stellen. Sie überwacht die richtige Ausführung der Beschlüsse der Versammlung der Gesellschaftsmitglieder und der Allgemeinen Vorgesetztenversammlung. \*
+
+<sup>2</sup> Ihr obliegt die Verwaltung des Vermögens und die Anlage von Kapitalien.
+
+<sup>3</sup> Sie ist befugt, auf Rechnung der Drei E. Gesellschaften einmalige Ausgaben bis zum Betrag von Fr. 3'000.- zu beschliessen, worüber sie in der nächsten Allgemeinen Vorgesetztenversammlung zu berichten hat.
+
+<sup>4</sup> Sie erlässt die Reglemente für die Subkommissionen und die Verwalterin oder den Verwalter. \*
+
+<sup>5</sup> Sie führt über ihre Sitzungen ein Protokoll, das von sämtlichen Vorgesetzten eingesehen werden kann.
+
+###### § 23 Einsichtsrecht in die Rechnung
+
+<sup>1</sup> Die Rechnung samt Vermögensstatus kann nach Genehmigung durch die Allgemeine Vorgesetztenversammlung von jedem Gesellschaftsmitglied eingesehen werden. \*
+
+<sup>2</sup> Ausserdem sind die Gesellschaftsmitglieder bei passender Gelegenheit über die Rechnung und den Vermögensstand zu informieren, sei es schriftlich, sei es in einer Versammlung. \*
+
+<sup>3</sup> ... \*
+
+# VI. Aufsicht durch den Bürgerrat
+
+###### § 24 Vermögensverwaltung
+
+<sup>1</sup> Das Vermögen der Gesellschaften ist gemäss besonderem Reglement des Bürgerrates zu verwalten.
+
+<sup>2</sup> Spätestens bis 15. März ist die Rechnung für das vergangene Jahr dem Bürgerrat einzureichen, der die Vermögensverwaltung prüft, nötig erscheinende Aufschlüsse einholt und die Vermögensverwaltung genehmigt, wenn er sie für richtig erachtet, oder sonst erforderliche Beschlüsse fasst.
+
+<sup>3</sup> Erwerb und Verkauf von Liegenschaften, deren Verpfändung und Belastung mit Baurechten sowie die Verwendung von Vermögenswerten für Neubauten und grössere Umbauten oder für andere Unternehmungen bedürfen ausser der Zustimmung der Versammlung der Gesellschaftsmitglieder auch der Genehmigung durch den Bürgerrat. \*
+
+<sup>4</sup> Ausserdem unterliegen der Genehmigung durch den Bürgerrat Veräusserung und Verpfändung von Altertümern, Dokumenten, Kunst- und Wertgegenständen.
+
+###### § 25 Ergänzung dieser Ordnung für die Drei E. Gesellschaften
+
+<sup>1</sup> Die Allgemeine Versammlung der Gesellschaftsmitglieder kann mit einfachem Mehr diese Ordnung für die Drei E. Gesellschaften ergänzen. \*
+
+<sup>2</sup> Beschlüsse über solche Ergänzungen und über deren Aufhebung unterliegen der Genehmigung durch den Bürgerrat und treten erst mit dieser Genehmigung in Kraft.
+
+<sup>3</sup> Die Genehmigung darf nur wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit verweigert werden.
+
+###### § 26 Rekurs an den Bürgerrat
+
+<sup>1</sup> Gegen Beschlüsse der Allgemeinen Versammlung der Gesellschaftsmitglieder oder der Allgemeinen Vorgesetztenversammlung kann jedes Gesellschaftsmitglied wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit Rekurs an den Bürgerrat erheben. \*
+
+<sup>2</sup> Das gleiche Rekursrecht steht den Gesellschaftsmitgliedern einer einzelnen Gesellschaft gegen Beschlüsse der Versammlung oder des Vorstandes ihrer Gesellschaft zu. \*
+
+<sup>3</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz)[^5].
+
+# VII. Einführungsbestimmung
+
+###### § 27
+
+<sup>1</sup> Dieses Reglement wird am 1. Juli 1990 wirksam.
+
+<sup>2</sup> Mit dem Wirksamwerden dieses Reglements ist der Beschluss des Weitern Bürgerrates betreffend Organisation der drei E. Gesellschaften Kleinbasels vom 2. Dezember 1897 aufgehoben.
+
+KB 11.04.1990
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.02.1990 | 01.07.1990 | Erlass | Erstfassung | KB 11.04.1990 |
+| 19.09.2000 | 05.11.2000 | § 23 Abs. 2 | geändert | - |
+| 19.09.2000 | 05.11.2000 | § 23 Abs. 3 | aufgehoben | - |
+| 13.11.2018 | 01.01.2019 | § 2 Abs. 1<sup>bis</sup> | eingefügt | KB 28.11.2018 |
+| 24.08.2021 | 01.01.2022 | § 2 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 2 Abs. 1<sup>bis</sup> | aufgehoben | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 2 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 3 | Titel geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 3 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 4 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 5 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 5 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 5 Abs. 4 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | Titel III. | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 6 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 6 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 | Titel geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 2, lit. a) | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 2, lit. b) | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 4 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 5 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 | Titel geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 9 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 9 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 10 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 10 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 10 Abs. 7 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 10 Abs. 8 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 11 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 11 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 12 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 13 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 13 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 14 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 14 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 14 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 16 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 16 Abs. 4 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 17 | Titel geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 17 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 18 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 19 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 19 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 20 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 20 Abs. 4 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 21 Abs. 1, lit. b) | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 21 Abs. 1, lit. c) | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 21 Abs. 1, lit. d) | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 22 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 22 Abs. 4 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 23 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 23 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 24 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 25 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 26 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 26 Abs. 2 | geändert | KB 11.09.2021 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.02.1990 | 01.07.1990 | Erstfassung | KB 11.04.1990 |
+| § 2 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 2 Abs. 1<sup>bis</sup> | 13.11.2018 | 01.01.2019 | eingefügt | KB 28.11.2018 |
+| § 2 Abs. 1<sup>bis</sup> | 24.08.2021 | 01.01.2022 | aufgehoben | KB 11.09.2021 |
+| § 2 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 3 | 24.08.2021 | 01.01.2022 | Titel geändert | KB 11.09.2021 |
+| § 3 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 3 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 4 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 5 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 5 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 5 Abs. 4 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| Titel III. | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 6 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 6 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 | 24.08.2021 | 01.01.2022 | Titel geändert | KB 11.09.2021 |
+| § 7 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 2, lit. a) | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 2, lit. b) | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 4 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 5 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 8 | 24.08.2021 | 01.01.2022 | Titel geändert | KB 11.09.2021 |
+| § 8 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 8 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 9 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 9 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 10 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 10 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 10 Abs. 7 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 10 Abs. 8 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 11 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 11 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 12 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 13 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 13 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 14 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 14 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 14 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 16 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 16 Abs. 4 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 17 | 24.08.2021 | 01.01.2022 | Titel geändert | KB 11.09.2021 |
+| § 17 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 18 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 19 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 19 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 20 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 20 Abs. 4 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 21 Abs. 1, lit. b) | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 21 Abs. 1, lit. c) | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 21 Abs. 1, lit. d) | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 22 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 22 Abs. 4 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 23 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 23 Abs. 2 | 19.09.2000 | 05.11.2000 | geändert | - |
+| § 23 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 23 Abs. 3 | 19.09.2000 | 05.11.2000 | aufgehoben | - |
+| § 24 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 25 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 26 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 26 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+
+[^1]: BaB 172.200.
+[^2]: SG 170.100.
+[^3]: BaB 111.100.
+[^4]: § 2 Abs. 3: Dieser Plan wird hier nicht abgedruckt; er kann beim Bürgerratsschreiber (Stadthaus) eingesehen werden (Fussnote ist Bestandteil des Erlasses).
+[^5]: SG 153.100.
