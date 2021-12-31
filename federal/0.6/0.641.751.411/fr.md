@@ -4,8 +4,8 @@ sr: "0.641.751.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/83"
 title: "Accord du 29 janvier 2010 relatif au Traité entre la Confédération suisse et la Principauté de Liechtenstein concernant les taxes environnementales dans la Principauté de Liechtenstein (avec appendices)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-83-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/83/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-83-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 29 janvier 2010
 
 Appliqué à titre provisoire à partir du 1<sup>er</sup> février 2010<br>Entré en vigueur le 14 avril 2011[^1]
 
-(Etat le 1<sup>er</sup> janvier 2020)
+(Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse <br>et <br>le gouvernement de la Principauté de Liechtenstein,
 
@@ -47,7 +47,7 @@ sont convenus des dispositions suivantes:
 
 1) Les autorités fédérales chargées d’appliquer la législation fédérale mentionnée dans les Appendices l’appliquent sur le territoire du Liechtenstein au nom et sur mandat de celui-ci. L’al. 2 reste réservé. À cet effet, elles appliquent la législation matérielle liechtensteinoise, mais le droit de procédure suisse. Les moyens de droit sont déterminés par la législation fédérale.
 
-2) Les autorités compétentes liechtensteinoises appliquent la législation par analogie avec les compétences des autorités des cantons suisses; pour le domaine de la taxe sur le CO<sub>2</sub> et pour le domaine de la sanction liée à la réduction des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers, elles appliquent les dispositions concernant la répartition et l’utilisation des recettes. [^4]
+2) Les autorités compétentes liechtensteinoises appliquent la législation par analogie avec les compétences des autorités des cantons suisses; pour le domaine de la taxe sur le CO<sub>2</sub> et pour le domaine de la sanction liée à la réduction des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers, elles appliquent les dispositions concernant la répartition et l’utilisation des recettes.[^4]
 
 3) Les infractions à la législation liechtensteinoise édictée en vertu du présent Accord sont poursuivies et jugées par les autorités compétentes de la Confédération suisse et de la Principauté selon la législation liechtensteinoise en la matière. Celles-ci appliquent alors le droit de procédure suisse ou liechtensteinois déterminant. Les moyens de droit sont chaque fois ceux du droit respectif.
 
@@ -69,35 +69,35 @@ Les autorités de la Principauté sont indemnisées, par analogie avec les canto
 
 2) Chacun des États contractants reçoit annuellement de la caisse commune la part de recettes nettes découlant de la perception des taxes environnementales incitatives; cette part correspond au rapport entre le nombre d’habitants de chaque État et le nombre total des habitants des deux États après les derniers recensements respectifs.
 
-3) Est réputé recette nette le solde restant après déduction des remboursements et des frais d’exploitation annuels de l’Administration fédérale des douanes et des autres autorités d’exécution.
+3) Est réputé recette nette le solde restant après déduction des remboursements et des frais d’exploitation annuels de l’Administration fédérale des douanes[^8] et des autres autorités d’exécution.
 
-# Chapitre III Dispositions particulières concernant les taxes pour la réduction <br>des émissions de CO<sub>2</sub>[^8]
+# Chapitre III Dispositions particulières concernant les taxes pour la réduction <br>des émissions de CO<sub>2</sub>[^9]
 
-###### Art. 5a[^9] Répartition des recettes encaissées en application de la sanction imposée pour limiter les émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers[^10]
+###### Art. 5a[^10] Répartition des recettes encaissées en application de la sanction imposée pour limiter les émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers[^11]
 
-1) Les recettes dues dans les territoires nationaux des deux États contractants en application de la sanction imposée pour limiter les émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers sont versées dans une caisse commune créée par la Confédération suisse. [^11]
+1) Les recettes dues dans les territoires nationaux des deux États contractants en application de la sanction imposée pour limiter les émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers sont versées dans une caisse commune créée par la Confédération suisse.[^12]
 
 2) La Principauté de Liechtenstein reçoit annuellement de la caisse commune la part résultant de la formule de calcul mentionnée à l’Appendice IV au présent Accord. Les corrections éventuelles qui devraient être apportées sur la base des décomptes finaux qui ne seraient disponibles qu’après la clôture des comptes de l’année de prélèvement seront comptabilisées avec la part de l’année suivante.
 
-###### Art. 5b[^12] Champ d’application des dispositions relatives à la réduction des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers
+###### Art. 5b[^13] Champ d’application des dispositions relatives à la réduction des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers
 
 Lors de l’application des dispositions suisses relatives à la réduction des émissions de CO<sub>2</sub> des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers, l’importation au Liechtenstein est considérée comme importation en Suisse et l’immatriculation effectuée au Liechtenstein, comme immatriculation effectuée en Suisse.
 
 ###### Art. 6 Répartition des recettes provenant de la taxe sur le CO<sub>2</sub>
 
-1) Les recettes encaissées dans les territoires nationaux des deux États contractants et à la frontière en application de la perception de la taxe sur le CO<sub>2</sub> sont versées dans une caisse commune à instituer auprès de la Confédération suisse. [^13]
+1) Les recettes encaissées dans les territoires nationaux des deux États contractants et à la frontière en application de la perception de la taxe sur le CO<sub>2</sub> sont versées dans une caisse commune à instituer auprès de la Confédération suisse. [^14]
 
-2) Le Liechtenstein reçoit annuellement de la caisse commune la part résultant de la formule de calcul mentionnée à l’Appendice III au présent Accord. Les corrections éventuelles qui seraient nécessaires sur la base des décomptes finaux qui ne seraient disponibles qu’après la clôture des comptes de l’année de prélèvement seront compensées avec la part de l’année suivante. [^14]
+2) Le Liechtenstein reçoit annuellement de la caisse commune la part résultant de la formule de calcul mentionnée à l’Appendice III au présent Accord. Les corrections éventuelles qui seraient nécessaires sur la base des décomptes finaux qui ne seraient disponibles qu’après la clôture des comptes de l’année de prélèvement seront compensées avec la part de l’année suivante. [^15]
 
 3) La rétrocession de la taxe sur le CO<sub>2</sub> aux entreprises liechtensteinoises s’effectue selon les principes appliqués en Suisse.
 
-###### Art. 7[^15] Échange compensatoire de droits d’émission nationaux au cours<br>de la période allant de 2008 à 2012
+###### Art. 7[^16] Échange compensatoire de droits d’émission nationaux au cours<br>de la période allant de 2008 à 2012
 
 1) Les entreprises liechtensteinoises exemptées de la taxe sur le CO<sub>2</sub> au cours de la période allant de 2008 à 2012 reçoivent des droits d’émission suisses attribués par les autorités fédérales compétentes. Les conditions et émoluments sont ceux de la législation fédérale pertinente.
 
 2) Les autorités fédérales suisses compétentes tiennent un registre de toutes les opérations liées à l’attribution à des entreprises liechtensteinoises de droits d’ émission suisses et à la restitution des droits d’émission et des certificats étrangers aux autorités fédérales. Les autorités liechtensteinoises et suisses compétentes procéderont à un échange compensatoire de droits d’émission nationaux (Assigned Amount Units [AAU]) si, au terme de la période allant de 2008 à 2012, il s’avère que le total des émissions produites pendant cette période par les entreprises liechtensteinoises exemptées de la taxe sur le CO<sub>2</sub> diffère des droits d’émission attribués à ces entreprises par la Suisse.
 
-###### Art. 7a[^16] Certificats de réduction des émissions et paiements de sanctions<br>au cours de la période allant de 2013 à 2020
+###### Art. 7a[^17] Certificats de réduction des émissions et paiements de sanctions<br>au cours de la période allant de 2013 à 2020
 
 1) Dans les cas où la remise de certificats de réduction des émissions pour remplir partiellement l’engagement de réduction des émissions de gaz à effet de serre ou pour compenser une sanction en cas de non-respect d’un tel engagement pris envers les autorités fédérales compétentes est prévue, les entreprises liechtensteinoises remettent le nombre nécessaire de certificats de réduction des émissions aux autorités fédérales suisses compétentes.
 
@@ -109,19 +109,19 @@ Lors de l’application des dispositions suisses relatives à la réduction des 
 
 5) À la fin de la période allant de 2013 à 2020, les autorités fédérales suisses compétentes transfèrent d’éventuelles sanctions, qui ont été payées par des entreprises liechten-steinoises dans le domaine de la taxe sur le CO<sub>2</sub>, aux autorités liechtensteinoises compétentes.
 
-###### Art. 7b[^17] Confirmations portant sur des réductions d’émissions réalisées<br>au Liechtenstein au cours de la période allant de 2013 à 2020
+###### Art. 7b[^18] Confirmations portant sur des réductions d’émissions réalisées<br>au Liechtenstein au cours de la période allant de 2013 à 2020
 
 Les entreprises liechtensteinoises qui ont pris un engagement de réduction des émissions de gaz à effet de serre durant la période allant de 2013 à 2020, peuvent de façon analogue à la procédure correspondante pour les entreprises en Suisse demander aux autorités fédérales suisses compétentes des confirmations portant sur des réductions d’émissions supplémentaires réalisées au Liechtenstein.
 
-###### Art. 7c[^18] Confirmations portant sur des Réductions d’émissions réalisées au Liechtenstein pour les projets et des programmes
+###### Art. 7c[^19] Confirmations portant sur des Réductions d’émissions réalisées au Liechtenstein pour les projets et des programmes
 
 Les entreprises liechtensteinoises qui ont pris un engagement de réduction des émissions de gaz à effet de serre peuvent de façon analogue à la procédure correspondante pour les entreprises en Suisse demander aux autorités fédérales suisses compétentes des confirmations pour les projets et les programmes portant sur des réductions d’émissions supplémentaires réalisées au Liechtenstein.
 
-###### Art. 8[^19] Exploitants d’installations au sens de la loi liechtensteinoise<br>sur les échanges de droits d’émission
+###### Art. 8[^20] Exploitants d’installations au sens de la loi liechtensteinoise<br>sur les échanges de droits d’émission
 
-Les entreprises liechtensteinoises dont les activités relèvent du champ d’application de la loi liechtensteinoise sur les échanges de droits d’émission *(Emissionshandel**s**gesetz)* ne peuvent pas s’engager vis-à-vis des autorités fédérales suisses compétentes à réduire leurs émissions de gaz à effet de serre. Les taxes déjà perçues leur sont remboursées par l’Administration fédérale des douanes moyennant présentation de preuves et d’une attestation de l’autorité liechtensteinoise compétente confirmant que leurs activités sont soumises à l’obligation d’autorisation conformément à la loi sur les échanges de droits d’émission.
+Les entreprises liechtensteinoises dont les activités relèvent du champ d’application de la loi liechtensteinoise sur les échanges de droits d’émission *(Emissionshandel**s**gesetz)* ne peuvent pas s’engager vis-à-vis des autorités fédérales suisses compétentes à réduire leurs émissions de gaz à effet de serre. Les taxes déjà perçues leur sont remboursées par l’Administration fédérale des douanes[^21] moyennant présentation de preuves et d’une attestation de l’autorité liechtensteinoise compétente confirmant que leurs activités sont soumises à l’obligation d’autorisation conformément à la loi sur les échanges de droits d’émission.
 
-###### Art. 8a[^20] Obligation de compenser s’appliquant aux carburants
+###### Art. 8a[^22] Obligation de compenser s’appliquant aux carburants
 
 1) Le Liechtenstein garantit à la Suisse de prendre des mesures, qui dans leur effet correspondent aux dispositions en Suisse pour la compensation d’émissions de gaz à effet de serre que génère l’utilisation énergétique des carburants fossiles.
 
@@ -272,16 +272,18 @@ Petits importateurs
 [^5]: Nouvelle teneur selon l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 4101).
 [^6]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
 [^7]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
-[^8]: Nouvelle teneur selon l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 4101).
-[^9]: Introduit par l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 4101).
-[^10]: Nouvelle teneur selon l’art. 1 de la Conv. du 27 janv. 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 489).
+[^8]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^9]: Nouvelle teneur selon l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 4101).
+[^10]: Introduit par l’art. 1 de l’Ac. du 27 juin 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 4101).
 [^11]: Nouvelle teneur selon l’art. 1 de la Conv. du 27 janv. 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 489).
-[^12]: Introduit par l’art. 1 de l’Ac. du 27 juin 2012 (RO 2012 4101). Nouvelle teneur selon l’art. 1 de la Conv. du 27 janv. 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 489).
-[^13]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
+[^12]: Nouvelle teneur selon l’art. 1 de la Conv. du 27 janv. 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 489).
+[^13]: Introduit par l’art. 1 de l’Ac. du 27 juin 2012 (RO 2012 4101). Nouvelle teneur selon l’art. 1 de la Conv. du 27 janv. 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 489).
 [^14]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
 [^15]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
-[^16]: Introduit par l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
+[^16]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
 [^17]: Introduit par l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
-[^18]: Introduit par l’art. 1 de la Conv. du 27 janv. 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 489).
-[^19]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
-[^20]: Introduit par l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
+[^18]: Introduit par l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
+[^19]: Introduit par l’art. 1 de la Conv. du 27 janv. 2020, en vigueur depuis le 1er janv. 2020 (RO 2020 489).
+[^20]: Nouvelle teneur selon l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
+[^21]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^22]: Introduit par l’art. 1 de l’Ac. du 11 juil. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4031).
