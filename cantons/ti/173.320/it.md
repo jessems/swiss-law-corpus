@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "173.320"
-title: "Decreto esecutivo sull’indennità di rincaro 2021"
+title: "Decreto esecutivo sull’indennità di rincaro 2022"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192943/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211312/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20134"
 format: "pdf"
 ---
@@ -12,25 +12,21 @@ format: "pdf"
 173.320
 
 Decreto esecutivo
-sull’indennità di rincaro 2021
-(del 16 dicembre 2020)
+sull’indennità di rincaro 2022
+(del 7 dicembre 2021)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-–
-
-visto l’art. 44 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio
-2017 (LStip);
-visto l’art. 1 della legge sugli onorari dei magistrati del 14 maggio 1973;
-considerato il seguente dato: indice nazionale dei prezzi al consumo del punti
-mese di novembre 2020 (tabella 2010)
-98.2
+visti gli articoli 5 cpv. 1 e 44 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 23
+gennaio 2017 (LStip);
+visto l’art. 1 della legge sugli onorari dei magistrati del 14 maggio 1973,
+considerato il seguente dato:
+indice nazionale dei prezzi al consumo del punti
+mese di novembre 2021 (tabella 2010)
+99.7
 decreta:
-
 Art. 1
 
-Per il 2021 non è riconosciuto alcun rincaro.
+Per il 2022 non è riconosciuto alcun rincaro.
 
 Art. 2
 Classe
@@ -55,7 +51,7 @@ Classe
 19
 20
 
-Gli stipendi per il 2021 sono così definiti:
+Gli stipendi per il 2022 sono così definiti:
 Minimo
 Massimo
 fr.
@@ -117,7 +113,7 @@ fr. 136’105.–
 fr. 221’851.–
 
 Art. 3
-Gli onorari dei magistrati per il 2021 sono così definiti:
+Gli onorari dei magistrati per il 2022 sono così definiti:
 Giudici del Tribunale di appello
 Procuratore generale
 Procuratori generali sostituti
@@ -140,9 +136,9 @@ fr. 144’938.–
 Art. 4
 Le pensioni base dei magistrati pensionati entrati in carica prima del 1° gennaio 1986 e dei
 loro superstiti, quelle dei Consiglieri di Stato pensionati e quelle dei loro superstiti, acquisite al 31
-dicembre 2020, rimangono invariate.
+dicembre 2021, rimangono invariate.
 Art. 5
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
-vigore il 1° gennaio 2021.
-Pubblicato nel BU 2020, 391.
+vigore il 1° gennaio 2022.
+Pubblicato nel BU 2021, 366.
 1
