@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20200701/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20200701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mineralölsteuergesetz
 
 (MinöStG)
 
-vom 21. Juni 1996 (Stand am 1. Juli 2020)
+vom 21. Juni 1996 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -52,13 +52,13 @@ Treibstoffe im Sinne dieses Gesetzes sind folgende Waren, soweit sie als Treibst
 - a. Erdöl, andere Mineralöle, Erdgas und bei ihrer Verarbeitung gewonnene Produkte nach Absatz 1;
 - b. Kohlenwasserstoffe, acyclische und cyclische (Zolltarifnummern 2901 und 2902);
 - c. acyclische Alkohole und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate (Zolltarifnummer 2905);
-- d. Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide (auch chemisch nicht einheitliche) und ihre Halogen‑, Sulfo‑, Nitro- oder Nitrosoderivate (Zolltarifnummer 2909);
+- d.[^6] Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Acetalperoxide und Halbacetalperoxide, Ketonperoxide (auch chemisch nicht einheitliche) und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate (Zolltarifnummer 2909);
 - e. Erzeugnisse der Zolltarifnummer 3811, ausgenommen Antiklopfmittel und Additive für Schmieröle;
 - f. Erzeugnisse der Zolltarifnummer 3814;
 - g. Alkylbenzol-Gemische und Alkylnaphthalin-Gemische, ausgenommen solche der Zolltarifnummern 2707 oder 2902 (Zolltarifnummer 3817);
 - h. Erzeugnisse der Zolltarifnummer 3824;
-- i.[^6] Biodiesel und Mischungen der Zolltarifnummer 3826;
-- j.[^7] andere Waren, die unvermischt oder vermischt zu Treibstoffen bestimmt sind oder als Treibstoffe verwendet werden.
+- i.[^7] Biodiesel und Mischungen der Zolltarifnummer 3826;
+- j.[^8] andere Waren, die unvermischt oder vermischt zu Treibstoffen bestimmt sind oder als Treibstoffe verwendet werden.
 
 <sup>3</sup>
 
@@ -67,9 +67,9 @@ Im Sinne dieses Gesetzes gilt als:
 - a. «Steuer»: die Mineralölsteuer und der Mineralölsteuerzuschlag;
 - b. «Importeur»: die Person, die eine Ware über die Grenze bringt, sowie die Person, auf deren Rechnung die Ware eingeführt wird;
 - c. «zugelassener Lagerinhaber»: wer eine Bewilligung der Steuerbehörde besitzt, unversteuerte Waren in einem zugelassenen Lager zu bearbeiten, zu gewinnen, zu erzeugen oder zu lagern;
-- d.[^8] «biogener Treibstoff»: Treibstoff, der aus Biomasse oder anderen erneuerbaren Energieträgern hergestellt wird.
+- d.[^9] «biogener Treibstoff»: Treibstoff, der aus Biomasse oder anderen erneuerbaren Energieträgern hergestellt wird.
 
-###### Art. 2a[^9] Bezeichnung der biogenen Treibstoffe
+###### Art. 2a[^10] Bezeichnung der biogenen Treibstoffe
 
 Der Bundesrat bezeichnet die biogenen Treibstoffe nach Artikel 2 Absatz 3 Buchstabe d.
 
@@ -104,7 +104,7 @@ Ausserdem entsteht die Steuerforderung:
 
 ###### Art. 5 Steuerbehörde
 
-<sup>1</sup> Steuerbehörde ist die Eidgenössische Zollverwaltung. Sie vollzieht alle Massnahmen, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen, deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.
+<sup>1</sup> Steuerbehörde ist das Bundesamt für Zoll und Grenzsicherheit (BAZG). Es vollzieht alle Massnahmen, die dieses Gesetz vorsieht, und erlässt alle dafür erforderlichen Weisungen, deren Erlass nicht ausdrücklich einer anderen Behörde vorbehalten ist.[^11]
 
 <sup>2</sup> Auf den Einnahmen aus der Steuer auf Treibstoffen rechnet die Steuerbehörde die Erhebungskosten an.
 
@@ -179,13 +179,13 @@ Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder d
 
 <sup>2</sup> Der Mineralölsteuerzuschlag beträgt 300 Franken je 1000 l bei 15 °C.
 
-###### Art. 12a[^10] Steuererleichterung für Erd- und Flüssiggas
+###### Art. 12a[^12] Steuererleichterung für Erd- und Flüssiggas
 
 <sup>1</sup> Für Erd- und Flüssiggas zur Verwendung als Treibstoff ist die Steuer je Liter Benzinäquivalent 40 Rappen tiefer als die Steuer gemäss Mineralölsteuertarif.
 
 <sup>2</sup> Die Mineralölsteuer und der Mineralölsteuerzuschlag werden nach dem Tarif im Anhang 1*a* zu diesem Gesetz erhoben.
 
-###### Art. 12b[^11] Steuererleichterung für biogene Treibstoffe
+###### Art. 12b[^13] Steuererleichterung für biogene Treibstoffe
 
 <sup>1</sup>
 
@@ -203,7 +203,7 @@ Für biogene Treibstoffe wird eine Steuererleichterung auf Gesuch hin gewährt, 
 
 <sup>4</sup> Er bestimmt den Umfang der Steuererleichterung; er berücksichtigt dabei die Wettbewerbsfähigkeit der biogenen Treibstoffe gegenüber Treibstoffen fossilen Ursprungs.
 
-###### Art. 12c[^12] Nachweis und Rückverfolgbarkeit von biogenen Treibstoffen
+###### Art. 12c[^14] Nachweis und Rückverfolgbarkeit von biogenen Treibstoffen
 
 <sup>1</sup> Wer eine Steuererleichterung für biogene Treibstoffe erhalten will, muss nachweisen, dass diese die Anforderungen nach Artikel 12*b* Absätze 1 und 3 erfüllen.
 
@@ -218,7 +218,7 @@ Der Nachweis beinhaltet:
 
 <sup>4</sup> Der Bundesrat bezeichnet die erforderlichen Angaben und Unterlagen. Er kann Erleichterungen des Nachweises vorsehen, sofern gewährleistet ist, dass die Anforderungen nach Artikel 12*b* Absätze 1 und 3 erfüllt sind.
 
-###### Art. 12d[^13] Gesuch um Steuererleichterung für biogene Treibstoffe
+###### Art. 12d[^15] Gesuch um Steuererleichterung für biogene Treibstoffe
 
 <sup>1</sup> Das Gesuch um Steuererleichterung für biogene Treibstoffe muss vor der Abgabe der ersten Steueranmeldung schriftlich bei der Steuerbehörde eingereicht werden.
 
@@ -226,7 +226,7 @@ Der Nachweis beinhaltet:
 
 <sup>3</sup> Der Bundesrat regelt das Verfahren.
 
-###### Art. 12e[^14] Ertragsneutralität
+###### Art. 12e[^16] Ertragsneutralität
 
 <sup>1</sup> Die Steuerausfälle, die sich aus der Steuererleichterung nach den Artikeln 12*a*und 12*b* ergeben, sind durch eine höhere Besteuerung des Benzins und Dieselöls bis spätestens am 31. Dezember 2028 zu kompensieren.
 
@@ -261,7 +261,7 @@ Wer Waren liefert, die zum tieferen Satz besteuert werden, muss:
 
 Für Verfügungen und Dienstleistungen können Gebühren erhoben werden. Der Bundesrat setzt die Gebührensätze fest.
 
-# 4. Abschnitt: Steuerbefreiungen und Steuerrückerstattungen[^15]
+# 4. Abschnitt: Steuerbefreiungen und Steuerrückerstattungen[^17]
 
 ###### Art. 17 Steuerbefreiungen
 
@@ -275,10 +275,10 @@ Von der Steuer befreit sind:
 - d. die in Erdölraffinerien verbrauchte Prozessenergie;
 - e. die in Erdölraffinerien entstandenen, nachgewiesenen Fabrikationsverluste und die in der Fackel verbrannten Gase;
 - f. die in Steuerfreilagern durch Verdunstung entstandenen, nachgewiesenen Lagerverluste, sofern sie das übliche Mass nicht übersteigen;
-- g.[^16] Waren für den ausschliesslich dienstlichen Gebrauch von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^17], die von der Steuerpflicht ausgenommen sind;
-- h.[^18] Waren für den ausschliesslich persönlichen Gebrauch von begünstigten Personen nach Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007, die von der Steuerpflicht ausgenommen sind.
+- g.[^18] Waren für den ausschliesslich dienstlichen Gebrauch von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^19], die von der Steuerpflicht ausgenommen sind;
+- h.[^20] Waren für den ausschliesslich persönlichen Gebrauch von begünstigten Personen nach Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007, die von der Steuerpflicht ausgenommen sind.
 
-<sup>1bis</sup> Der Bundesrat regelt die Voraussetzungen für die Steuerbefreiung von Waren nach Absatz 1 Buchstaben g und h; die Steuerbehörde regelt das Verfahren.[^19]
+<sup>1bis</sup> Der Bundesrat regelt die Voraussetzungen für die Steuerbefreiung von Waren nach Absatz 1 Buchstaben g und h; die Steuerbehörde regelt das Verfahren.[^21]
 
 <sup>2</sup>
 
@@ -289,7 +289,7 @@ Der Bundesrat kann Treibstoffe ganz oder teilweise von der Steuer befreien, wenn
 - c. als Betriebsmittel im Fahrzeugtank oder in einem Reservekanister eingeführt werden;
 - d. in Pilot- und Demonstrationsanlagen aus erneuerbaren Rohstoffen gewonnen werden.
 
-<sup>3</sup> …[^20]
+<sup>3</sup> ...[^22]
 
 ###### Art. 18 Steuerrückerstattung
 
@@ -300,15 +300,15 @@ Die Steuer wird rückerstattet:
 - a. für gasförmige Kohlenwasserstoffe aus dem Treibstoffumschlag, die zwecks Wiedergewinnung flüssiger Treibstoffe in ein zugelassenes Lager rücküberführt werden;
 - b. für versteuerte Waren, die in ein zugelassenes Lager rücküberführt werden, wenn der Lagerinhaber innerhalb von 30 Tagen nach Fälligkeit der Steuer einen Rückerstattungsantrag stellt.
 
-<sup>1bis</sup> Die Steuer wird ganz oder teilweise rückerstattet für Treibstoffe, die durch die vom Bund konzessionierten Transportunternehmungen verwendet werden.[^21]
+<sup>1bis</sup> Die Steuer wird ganz oder teilweise rückerstattet für Treibstoffe, die durch die vom Bund konzessionierten Transportunternehmungen verwendet werden.[^23]
 
-<sup>1ter</sup> Der Steueranteil, der für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr bestimmt ist, wird rückerstattet für den Treibstoff von Pistenfahrzeugen.[^22]
+<sup>1ter</sup> Der Steueranteil, der für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr bestimmt ist, wird rückerstattet für den Treibstoff von Pistenfahrzeugen.[^24]
 
-<sup>2</sup> Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land- oder Forstwirtschaft, den Naturwerkstein-Abbau oder die Berufsfischerei verwendet worden ist.[^23]
+<sup>2</sup> Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land- oder Forstwirtschaft, den Naturwerkstein-Abbau oder die Berufsfischerei verwendet worden ist.[^25]
 
 <sup>3</sup> Das Eidgenössische Finanzdepartement kann die Rückerstattung der Steuer zulassen, wenn dafür eine wirtschaftliche Notwendigkeit nachgewiesen wird und die Ware zu einem im allgemeinen Interesse liegenden Zweck verwendet worden ist.
 
-<sup>3bis</sup> Für biogene Treibstoffe, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 nicht erfüllen, können keine Steuerrückerstattungen nach Absatz 3 geltend gemacht werden.[^24]
+<sup>3bis</sup> Für biogene Treibstoffe, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 nicht erfüllen, können keine Steuerrückerstattungen nach Absatz 3 geltend gemacht werden.[^26]
 
 <sup>4</sup> Der Bundesrat regelt das Rückerstattungsverfahren. Geringfügige Beträge werden nicht rückerstattet.
 
@@ -318,7 +318,7 @@ Die Steuer wird rückerstattet:
 
 ###### Art. 19 Steueranmeldung
 
-<sup>1</sup> Wer Waren nach diesem Gesetz einführt, muss gleichzeitig mit der Zollanmeldung eine Steueranmeldung abgeben.[^25]
+<sup>1</sup> Wer Waren nach diesem Gesetz einführt, muss gleichzeitig mit der Zollanmeldung eine Steueranmeldung abgeben.[^27]
 
 <sup>2</sup> Personen, die zur periodischen Steueranmeldung berechtigt sind, können die eingeführten Waren provisorisch anmelden. Sie müssen für die Steuer und die anderen Abgaben Sicherheit leisten.
 
@@ -328,7 +328,7 @@ Die Steuer wird rückerstattet:
 
 <sup>2</sup> Der Bundesrat setzt die Fristen für die periodische Steueranmeldung fest.
 
-###### Art. 20a[^26] Treibstoffgemische
+###### Art. 20a[^28] Treibstoffgemische
 
 <sup>1</sup>
 
@@ -369,7 +369,7 @@ Die Oberzolldirektion kann Sicherstellung verlangen:
 - a. wenn die steuerpflichtige Person mit der Zahlung der Steuer in Verzug ist; oder
 - b. wenn der Steueranspruch aus anderen Gründen als gefährdet erscheint.
 
-<sup>2</sup> Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^27]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
+<sup>2</sup> Die Sicherstellungsverfügung ist sofort vollstreckbar. Sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^29]; die Einsprache gegen den Arrestbefehl ist ausgeschlossen.
 
 ###### Art. 24 Nachforderung und Rückzahlung der Steuer
 
@@ -475,7 +475,7 @@ Die Sicherheitsleistung endet:
 
 <sup>1</sup> Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von 30 Tagen Einsprache erhoben werden. Ausgenommen sind Verfügungen über die Sicherstellung.
 
-<sup>2</sup> Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Verwaltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz vom 20. Dez. 1968[^28]).
+<sup>2</sup> Für das Einspracheverfahren gelten sinngemäss die Bestimmungen über das Verwaltungsbeschwerdeverfahren (Art. 51 ff. Verwaltungsverfahrensgesetz vom 20. Dez. 1968[^30]).
 
 ###### Art. 35 Beschwerde an die Zollkreisdirektionen und <br>an die Oberzolldirektion
 
@@ -484,23 +484,23 @@ Die Sicherheitsleistung endet:
 Gegen Verfügungen der Zollstellen kann Beschwerde erhoben werden:
 
 - a. über die definitive Veranlagung bei der Einfuhr und der Ausfuhr: innerhalb von 60 Tagen bei der Zollkreisdirektion;
-- b. in anderen Fällen: innerhalb von 30 Tagen bei der Oberzolldirektion.[^29]
+- b. in anderen Fällen: innerhalb von 30 Tagen bei der Oberzolldirektion.[^31]
 
-<sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.[^30]
+<sup>2</sup> Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann innerhalb von 30 Tagen bei der Oberzolldirektion Beschwerde erhoben werden.[^32]
 
-###### Art. 36[^31]
+###### Art. 36[^33]
 
 ###### Art. 37 Beschwerde gegen Sicherstellungsverfügungen
 
-<sup>1</sup> …[^32]
+<sup>1</sup> ...[^34]
 
 <sup>2</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.
 
-# 9. Abschnitt: Strafbestimmungen[^33]
+# 9. Abschnitt: Strafbestimmungen[^35]
 
 ###### Art. 38 Gefährdung oder Hinterziehung der Steuer
 
-<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig gefährdet oder hinterzieht oder sich oder einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^34].
+<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig gefährdet oder hinterzieht oder sich oder einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^36].
 
 <sup>2</sup>
 
@@ -511,7 +511,7 @@ Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die H
 
 <sup>3</sup> Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden, so wird er durch die Steuerbehörde geschätzt.
 
-<sup>4</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch die Zollverwaltung zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
+<sup>4</sup> Erfüllt eine Handlung zugleich den Tatbestand einer Gefährdung oder Hinterziehung der Steuer und einer durch das BAZG zu verfolgenden Widerhandlung gegen andere Abgabenerlasse des Bundes, so wird die für die schwerste Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.[^37]
 
 ###### Art. 39 Steuerhehlerei
 
@@ -521,17 +521,17 @@ Wer Waren, von denen er oder sie weiss oder annehmen muss, dass die darauf gesch
 
 Wer die in Artikel 31 vorgeschriebenen Aufzeichnungen vorsätzlich oder fahrlässig nicht oder nur mangelhaft führt oder die periodischen Meldungen an die Steuerbehörde ganz oder teilweise unterlässt, wird mit Busse bis zu 10 000 Franken bestraft.
 
-###### Art. 41[^35] Ordnungswidrigkeiten
+###### Art. 41[^38] Ordnungswidrigkeiten
 
 Wer vorsätzlich oder grobfahrlässig einer Vorschrift dieses Gesetzes oder eines Ausführungserlasses oder einer aufgrund solcher Vorschriften erlassenen Weisung oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten Einzelverfügung zuwiderhandelt, wird mit Busse bis zu 5000 Franken bestraft.
 
-###### Art. 42 Verhältnis zum Verwaltungsstrafrechtsgesetz[^36]
+###### Art. 42 Verhältnis zum Verwaltungsstrafrechtsgesetz[^39]
 
 <sup>1</sup> Widerhandlungen werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974 verfolgt und beurteilt.
 
-<sup>2</sup> Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
+<sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.[^40]
 
-###### Art. 43[^37]
+###### Art. 43[^41]
 
 # 10. Abschnitt: Übergangsbestimmungen
 
@@ -569,7 +569,7 @@ Rückerstattungsgesuche für zollbegünstigte Waren, die vor Inkrafttreten diese
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1997[^38]
+Datum des Inkrafttretens: 1. Januar 1997[^42]
 
 Anhang 1
 
@@ -577,7 +577,7 @@ Anhang 1
 
 # Mineralölsteuertarif
 
-| Zolltarifnummer<sup>[^39]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
+| Zolltarifnummer<sup>[^43]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
 |---|---|---|
 |  |  | je 1000 l<br>bei 15 °C |
 | 2707. | Öle und andere Erzeugnisse der Destillation des Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen die aromatischen Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwiegen: |  |
@@ -739,7 +739,7 @@ Anhang 1
 | 2210 | [tab]– – – zur Verwendung als Treibstoff | 439.80 |  |
 |  | [tab]– – andere: |  |  |
 | 2910 | [tab]– – – zur Verwendung als Treibstoff | 439.80 |  |
-| 2909. | Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide (auch chemisch nicht einheitlich) und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |  |  |
+| 2909. | Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Acetalperoxide und Halbacetalperoxide, Ketonperoxide (auch chemisch nicht einheitlich) und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |  |  |
 |  | – acyclische Ether und ihre Halogen‑, Sulfo‑, Nitro- oder Nitrosoderivate: |  |  |
 |  | [tab]– – andere: |  |  |
 | 1910 | [tab]– – – zur Verwendung als Treibstoff | 420.60 |  |
@@ -756,7 +756,7 @@ Anhang 1
 | 4910 | [tab]– – – zur Verwendung als Treibstoff | 420.60 |  |
 |  | – Etherphenole, Etherphenolalkohole und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |  |  |
 | 5010 | [tab]– – zur Verwendung als Treibstoff | 420.60 |  |
-|  | – Alkoholperoxide, Etherperoxide, Ketonperoxide, und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |  |  |
+|  | – Alkoholperoxide, Etherperoxide, Acetalperoxide und Halbacetalperoxide, Ketonperoxide, und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |  |  |
 | 6010 | [tab]– – zur Verwendung als Treibstoff | 420.60 |  |
 |  |  | je 1000 kg |  |
 | 3403. | Zubereitete Schmiermittel (einschliesslich Schneidöle, Zubereitungen zum Lösen von Schrauben, zubereitete Rostschutz- oder Korrosionsschutzmittel und Formentrennmittel, auf der Grundlage von Schmierstoffen) und Zubereitungen der als Schmälzmittel für Spinnstoffe, Mittel zum Ölen oder Fetten von Leder, Pelzen oder anderen Stoffen verwendeten Art, ausgenommen solche, die als wesentlichen Bestandteil 70 Gewichtsprozent oder mehr Erdöl oder Öl aus bituminösen Mineralien enthalten: |  |  |
@@ -779,7 +779,7 @@ Anhang 1
 | 3826. | Biodiesel und seine Mischungen, keine Erdöle oder Öle aus bituminösen Mineralien enthaltend oder mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von weniger als 70 %: |  |  |
 | 0010 | – zur Verwendung als Treibstoff | 458.70 |  |
 | 0090 | – zu anderen Zwecken (nur fossiler Anteil) | 3.00 |  |
-| … | Treibstoffe aus anderen Ausgangsstoffen | 420.60 |  |
+| ... | Treibstoffe aus anderen Ausgangsstoffen | 420.60 |  |
 
 Anhang 1a
 
@@ -787,7 +787,7 @@ Anhang 1a
 
 # Steuertarif für Erd- und Flüssiggas als Treibstoff
 
-| Zolltarifnummer<sup>[^40]</sup> | Warenbezeichnung | Steuerbelastung<sup>[^41]</sup> (Art. 12) | Steuererleichterung (Art. 12*a*) | Steuerbelastung (Art. 12*a*) | Mineralölsteuer | Mineralölsteuerzuschlag |
+| Zolltarifnummer<sup>[^44]</sup> | Warenbezeichnung | Steuerbelastung<sup>[^45]</sup> (Art. 12) | Steuererleichterung (Art. 12*a*) | Steuerbelastung (Art. 12*a*) | Mineralölsteuer | Mineralölsteuerzuschlag |
 |---|---|---|---|---|---|---|
 |  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
 |  |  | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg |
@@ -823,47 +823,51 @@ Anhang 2
 
 # Änderung bisherigen Rechts
 
-…[^42]
+...[^46]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
 [^3]: BBl 1995 III 137
 [^4]: SR 632.10 Anhang
 [^5]: Fassung gemäss Anhang Ziff. 1 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
-[^6]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
-[^7]: Eingefügt durch Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
-[^8]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^9]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^10]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^11]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^6]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 30. Juni 2021 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2022 (AS 2021 445).
+[^7]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
+[^8]: Eingefügt durch Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
+[^9]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^10]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^11]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^12]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^13]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^14]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2028 (AS 2020 1269; BBl 2019 5679 5813).
-[^15]: Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^16]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
-[^17]: SR 192.12
+[^13]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^14]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^15]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^16]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2028 (AS 2020 1269; BBl 2019 5679 5813).
+[^17]: Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
 [^18]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
-[^19]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
-[^20]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
+[^19]: SR 192.12
+[^20]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 [^21]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
-[^22]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
-[^23]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2693; BBl 2006 2427 2449).
-[^24]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^25]: Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^26]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^27]: SR 281.1
-[^28]: SR 172.021
-[^29]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
-[^30]: Fassung gemäss Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^31]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^32]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^33]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^34]: SR 313.0
-[^35]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Juli 2008 (AS 2008 579; BBl 2006 4259).
+[^22]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
+[^23]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
+[^24]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
+[^25]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2693; BBl 2006 2427 2449).
+[^26]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^27]: Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^28]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^29]: SR 281.1
+[^30]: SR 172.021
+[^31]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
+[^32]: Fassung gemäss Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^33]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^34]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^35]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 [^36]: SR 313.0
-[^37]: Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^38]: BRB vom 20. Nov. 1996
-[^39]: SR 632.10 Anhang
-[^40]: SR 632.10 Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann unter www.ezv.admin.ch eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.
-[^41]: Mineralölsteuer und Mineralölsteuerzuschlag.
-[^42]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
+[^37]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^38]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Juli 2008 (AS 2008 579; BBl 2006 4259).
+[^39]: SR 313.0
+[^40]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^41]: Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^42]: BRB vom 20. Nov. 1996
+[^43]: SR 632.10 Anhang
+[^44]: SR 632.10 Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann unter www.ezv.admin.ch eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.
+[^45]: Mineralölsteuer und Mineralölsteuerzuschlag.
+[^46]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
