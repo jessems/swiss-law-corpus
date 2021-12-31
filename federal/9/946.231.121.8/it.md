@@ -4,8 +4,8 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi"
 lang: "it"
-version: "2020-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20201112/it/xml/fedlex-data-admin-ch-eli-cc-2015-849-20201112-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-849-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti del Burundi
 
-del 4 dicembre 2015 (Stato 12 novembre 2020) (Stato 12 novembre 2020)
+del 4 dicembre 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -61,7 +61,7 @@ Ai sensi della presente ordinanza si intende per:
 
 <sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
 
-<sup>2</sup> Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
+<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^3].
 
 <sup>3</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -93,7 +93,9 @@ Allegato
 
 (art. 1 cpv. 1)
 
-# Persone fisiche, imprese e organizzazioni soggette alle sanzioni finanziarie
+# Persone fisiche, imprese e organizzazioni soggette alle sanzioni finanziarie[^4]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^3]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^4]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
