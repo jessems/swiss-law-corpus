@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Waffen, Waffenzubehör und Munition
 
 (Waffenverordnung, WV)
 
-vom 2. Juli 2008 (Stand am 1. April 2021)
+vom 2. Juli 2008 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -184,10 +184,10 @@ Das Gesuch ist mit den folgenden Beilagen bei der zuständigen kantonalen Behör
 Der Erwerb, der Besitz, das Anbieten, das Vermitteln und die Übertragung von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen sowie das Tragen von Waffen und das Schiessen mit Feuerwaffen sind Angehörigen folgender Staaten verboten:
 
 - a. Serbien;
-- b.[^28] ...
+- b.[^28] …
 - c. Bosnien und Herzegowina;
 - d. Kosovo;
-- e.[^29] ...
+- e.[^29] …
 - f. Nordmazedonien;
 - g. Türkei;
 - h. Sri Lanka;
@@ -303,7 +303,7 @@ Die zuständige kantonale Behörde kann eine einzige Ausnahmebewilligung ausstel
 
 ## 5. Abschnitt: Ausnahmebewilligungen für das Schiessen an öffentlich zugänglichen Orten (Art. 5 Abs. 6 und 28c Abs. 3 WG)[^35]
 
-###### Art. 14 ...[^36]
+###### Art. 14 …[^36]
 
 Die zuständige kantonale Behörde kann eine Ausnahmebewilligung für das Schiessen mit Feuerwaffen an öffentlich zugänglichen Orten ausserhalb der behördlich zugelassenen Schiessanlässe und ausserhalb von Schiessplätzen erteilen, wenn die Voraussetzungen von Artikel 28*c* Absatz 3 WG erfüllt sind und:[^37]
 
@@ -711,7 +711,7 @@ Das Gesuch um eine Ausnahmebewilligung für das gewerbsmässige Verbringen von W
 
 - a. Kopie der Waffenhandelsbewilligung;
 - b.[^78] kantonale Ausnahmebewilligung nach Artikel 5 Absatz 6 WG;
-- c.[^79] ...
+- c.[^79] …
 
 <sup>1bis</sup> Bezieht sich das Gesuch auf das gewerbsmässige Verbringen von Waffen nach Artikel 5 Absatz 1 Buchstabe a, e oder f WG oder ihren besonders konstruierten Bestandteilen, so verlangt die Zentralstelle Waffen den Nachweis, dass die ausnahmebewilligungspflichtigen Gegenstände für die Sicherstellung der Bedürfnisse von Behörden im Sinne von Artikel 2 Absatz 1 WG oder von anderen Bestellern notwendig sind. Sie beschränkt die Ausnahmebewilligung entsprechend.[^80]
 
@@ -792,7 +792,7 @@ Das Gesuch um die Bewilligung für das nichtgewerbsmässige Verbringen von Waffe
 
 <sup>3</sup> Jäger und Schützen benötigen keine Bewilligung, wenn sie den Grund für die Reise, namentlich anhand einer Einladung zu einer Jagd- oder Sportveranstaltung, glaubhaft machen können und die mitgeführten Feuerwaffen im Europäischen Feuerwaffenpass eingetragen sind.
 
-<sup>4</sup> ...[^88]
+<sup>4</sup> …[^88]
 
 ###### Art. 40a[^89] Bewilligung für das vorübergehende Verbringen von Jagd- und Sportwaffen im Reiseverkehr in das schweizerische Staatsgebiet zur Teilnahme an Schiesssportveranstaltungen (Art. 25 Abs. 2<sup>bis</sup> WG)
 
@@ -1152,17 +1152,17 @@ Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken 
 
 # 11. Kapitel: Schlussbestimmungen
 
-###### Art. 67 Vollzug durch die Zollverwaltung (Art. 40 Abs. 4 WG)
+###### Art. 67 Vollzug durch das Bundesamt für Zoll und Grenzsicherheit[^137] (Art. 40 Abs. 4 WG)
 
 <sup>1</sup> Die Zollveranlagung richtet sich nach den Bestimmungen der Zollgesetzgebung.
 
-<sup>2</sup> Die Zollverwaltung meldet der Bewilligungsbehörde vollständig gelöschte Bewilligungen für das Verbringen von Waffen in das schweizerische Staatsgebiet. Sie erteilt der Bewilligungsbehörde auf Anfrage Auskünfte über das Verbringen von Waffen in das schweizerische Staatsgebiet.
+<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) meldet der Bewilligungsbehörde vollständig gelöschte Bewilligungen für das Verbringen von Waffen in das schweizerische Staatsgebiet. Es erteilt der Bewilligungsbehörde auf Anfrage Auskünfte über das Verbringen von Waffen in das schweizerische Staatsgebiet.
 
-<sup>3</sup> Werden bei Kontrollen Widerhandlungen nach Artikel 33 WG festgestellt, so verweigert die Zollverwaltung die Weiterreise und bietet die zuständige kantonale Polizei auf.
+<sup>3</sup> Werden bei Kontrollen Widerhandlungen nach Artikel 33 WG festgestellt, so verweigert das BAZG die Weiterreise und bietet die zuständige kantonale Polizei auf.
 
-<sup>4</sup> Ist der Beizug der kantonalen Polizei nicht zweckmässig oder nicht möglich, so erstellt die Zollverwaltung nach Rücksprache mit der Polizei die Feststellungsprotokolle und übergibt diese zusammen mit den beschlagnahmten Gegenständen der zuständigen Untersuchungsbehörde zur Einleitung eines Strafverfahrens.
+<sup>4</sup> Ist der Beizug der kantonalen Polizei nicht zweckmässig oder nicht möglich, so erstellt das BAZG nach Rücksprache mit der Polizei die Feststellungsprotokolle und übergibt diese zusammen mit den beschlagnahmten Gegenständen der zuständigen Untersuchungsbehörde zur Einleitung eines Strafverfahrens.
 
-###### Art. 68[^137] Meldungen kantonaler Behörden an die Zentralstelle Waffen (Art. 30a, 31 Abs. 4 und 32k WG)[^138]
+###### Art. 68[^138] Meldungen kantonaler Behörden an die Zentralstelle Waffen (Art. 30a, 31 Abs. 4 und 32k WG)[^139]
 
 <sup>1</sup> Die kantonalen Vollzugsbestimmungen sind der Zentralstelle Waffen mitzuteilen.
 
@@ -1170,34 +1170,34 @@ Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken 
 
 Die zuständige Behörde des Wohnsitzkantons meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, denen die Bewilligung verweigert oder entzogen oder deren Waffe eingezogen wurde:
 
-- a. Name, Vorname, Geburtsname, Geburtsdatum, Adresse, Staatsangehörigkeit und Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^139] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer) sowie die Umstände, die zur Verweigerung oder zum Entzug der Bewilligung oder zur Einziehung der Waffe Anlass gegeben haben;
+- a.[^140] Name, Vorname, Geburtsname, Geburtsdatum, Adresse, Staatsangehörigkeit und AHV-Nummer sowie die Umstände, die zur Verweigerung oder zum Entzug der Bewilligung oder zur Einziehung der Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum des Erwerbs;
-- c. Datum der Erfassung in der Datenbank.[^140]
+- c. Datum der Erfassung in der Datenbank.[^141]
 
 <sup>3</sup>
 
 Ferner meldet sie der Zentralstelle Waffen im automatisierten Verfahren die Daten nach Absatz 2 Buchstaben a–c von Personen:
 
 - a. ohne Niederlassungsbewilligung in der Schweiz, die im Inland eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben;
-- b. mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.[^141]
+- b. mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.[^142]
 
-<sup>4</sup> Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentralstelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.[^142]
+<sup>4</sup> Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentralstelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.[^143]
 
 ###### Art. 69 Meldungen der Militärverwaltung an die Zentralstelle Waffen (Art. 32j Abs. 2 WG)
 
-Die Logistikbasis der Armee meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, die beim Austritt aus der Armee eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil zu Eigentum erhalten haben oder denen die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:[^143]
+Die Logistikbasis der Armee meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, die beim Austritt aus der Armee eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil zu Eigentum erhalten haben oder denen die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:[^144]
 
-- a.[^144] Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Versichertennummer sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
+- a.[^145] Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Nummer[^146] sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung;
 - c. Datum der Erfassung in der Datenbank.
 
-###### Art. 70[^145] Meldungen der Zentralstelle Waffen (Art. 32c Abs. 4 und 5 WG)
+###### Art. 70[^147] Meldungen der Zentralstelle Waffen (Art. 32c Abs. 4 und 5 WG)
 
 <sup>1</sup>
 
 Die Zentralstelle Waffen meldet der Logistikbasis der Armee und dem Führungsstab der Armee im automatisierten Verfahren folgende Daten von Personen, denen die Bewilligung verweigert oder entzogen wurde oder deren Waffe beschlagnahmt wurde:
 
-- a. Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Versichertennummer sowie die Umstände, die zur Verweigerung oder zum Entzug einer Bewilligung oder zur Beschlagnahme einer Waffe Anlass gegeben haben;
+- a. Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Nummer sowie die Umstände, die zur Verweigerung oder zum Entzug einer Bewilligung oder zur Beschlagnahme einer Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung;
 - c. Datum der Erfassung in der Datenbank.
 
@@ -1205,17 +1205,17 @@ Die Zentralstelle Waffen meldet der Logistikbasis der Armee und dem Führungssta
 
 Sie meldet der zuständigen Behörde des Wohnsitzkantons im automatisierten Verfahren folgende Daten von Personen, denen die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:
 
-- a. Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Versichertennummer sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
+- a. Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Nummer sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung;
 - c. Datum der Erfassung in der Datenbank.
 
-###### Art. 71[^146] Meldung des rechtmässigen Besitzes von Feuerwaffen und Bestätigung (Art. 42b Abs. 1 WG)
+###### Art. 71[^148] Meldung des rechtmässigen Besitzes von Feuerwaffen und Bestätigung (Art. 42b Abs. 1 WG)
 
 <sup>1</sup> Die Meldung nach Artikel 42*b* WG kann mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen Behörde eingereicht werden. Die Kantone müssen zudem eine elektronische Einreichung der Meldung ermöglichen.
 
 <sup>2</sup> Die zuständige kantonale Behörde bestätigt den Besitz von Waffen, die nach Artikel 42*b* Absatz 1 WG gemeldet wurden oder unter die Ausnahme von Artikel 42*b* Absatz 2 WG fallen. Sie bestimmt, ob die Bestätigungen von Amtes wegen oder auf Gesuch hin erfolgen.
 
-###### Art. 71a[^147] Übergangsbestimmung zur Änderung vom 14. Juni 2019
+###### Art. 71a[^149] Übergangsbestimmung zur Änderung vom 14. Juni 2019
 
 <sup>1</sup> Waffenerwerbsscheine, die vor Inkrafttreten der Änderung vom 14. Juni 2019 ausgestellt wurden, berechtigen weiterhin zum Erwerb von Ordonnanz-Seriefeuerwaffen, die zu halbautomatischen Feuerwaffen umgebaut wurden, und von Feuerwaffen nach Artikel 5 Absatz 1 Buchstaben c und d WG. Sie können für diese Waffen aber nicht mehr verlängert werden.
 
@@ -1229,7 +1229,7 @@ Die Kantone legen die Art und Weise der elektronischen Meldungen nach Artikel 30
 
 - a. die Meldungen nach den Artikeln 9*c*, 11 Absatz 3 und 17 Absatz 7 WG sowie nach Artikel 9*e* dieser Verordnung, wobei für diese Meldungen eine Frist von 20 statt 30 Tagen gilt;
 - b. Meldungen über das Verbringen von Feuerwaffen und wesentlichen Bestandteilen von Feuerwaffen ins schweizerische Staatsgebiet; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Sitz des Inhabers oder der Inhaberin der Waffenhandelsbewilligung zu richten;
-- c. Meldungen über den Ersatz von Waffenbestandteilen nach Artikel 9*d* und Artikel 20 Absatz 2; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Wohnsitz der erwerbenden Person zu richten.[^148]
+- c. Meldungen über den Ersatz von Waffenbestandteilen nach Artikel 9*d* und Artikel 20 Absatz 2; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Wohnsitz der erwerbenden Person zu richten.[^150]
 
 ###### Art. 72 Aufhebung und Änderung bisherigen Rechts
 
@@ -1250,7 +1250,7 @@ Für die Behandlung von Bewilligungsgesuchen und für das Aufbewahren von beschl
 |  | Franken |
 |---|---|
 | a. Waffenerwerbsschein für: |  |
-| 1. ... |  |
+| 1. … |  |
 | 2. Selbstverteidigungssprays | 20.— |
 | 3. Feuerwaffen | 50.— |
 | 4. andere Waffen | 50.— |
@@ -1365,7 +1365,7 @@ leer = kein Zugriff
 |---|---|---|---|---|---|---|---|
 | Einsatzzentrale | A |  | A | A |  | A | A |
 
-### Eidgenössische Zollverwaltung
+### Bundesamt für Zoll und Grenzsicherheit
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
@@ -1399,14 +1399,14 @@ I
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. September 1998[^149] über Waffen, Waffenzubehör und Munition;
-- 2. Verordnung des EJPD vom 1. Februar 2002[^150] über verbotene Munition.
+- 1. Verordnung vom 21. September 1998[^151] über Waffen, Waffenzubehör und Munition;
+- 2. Verordnung des EJPD vom 1. Februar 2002[^152] über verbotene Munition.
 
 II
 
 Die nachfolgenden Verordnungen werden wie folgt geändert:
 
-...[^151]
+…[^153]
 
 [^1]: SR 514.54
 [^2]: SR 510.10
@@ -1544,18 +1544,20 @@ Die nachfolgenden Verordnungen werden wie folgt geändert:
 [^134]: SR 120.73
 [^135]: Fassung gemäss Anhang Ziff. 11 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^136]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^137]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^138]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^139]: SR 831.10
-[^140]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^137]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^138]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^139]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^140]: Fassung gemäss Anhang Ziff. II 21 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^141]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^142]: Ursprünglich: Abs. 3
-[^143]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^142]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^143]: Ursprünglich: Abs. 3
 [^144]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
 [^145]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^146]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^147]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^148]: In Kraft seit 14. Dez. 2019 (AS 2019 2377).
-[^149]: [AS 1998 2549, 2001 1009, 2002 319 Ziff. II 2671, 2003 5143, 2005 2695 Ziff. II 4, 2007 1469 Anhang 4 Ziff. 11]
-[^150]: [AS 2002 258]
-[^151]: Die Änd. können unter AS 2008 5525 konsultiert werden.
+[^146]: Ausdruck gemäss Anhang Ziff. II 21 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^147]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^148]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^149]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^150]: In Kraft seit 14. Dez. 2019 (AS 2019 2377).
+[^151]: [AS 1998 2549; 2001 1009; 2002 319 Ziff. II 2671; 2003 5143; 2005 2695 Ziff. II 4; 2007 1469 Anhang 4 Ziff. 11]
+[^152]: [AS 2002 258]
+[^153]: Die Änd. können unter AS 2008 5525 konsultiert werden.

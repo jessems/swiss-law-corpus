@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordonnance du 2 juillet 2008 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm)"
 short: "OArm"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20210401-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les armes, les accessoires d’armes et les munitions
 
 (Ordonnance sur les armes, OArm)
 
-du 2 juillet 2008 (Etat le 1<sup>er</sup> avril 2021)
+du 2 juillet 2008 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1154,17 +1154,17 @@ Fedpol édicte un règlement relatif au traitement des données dans les fichier
 
 # Chapitre 11 Dispositions finales
 
-###### Art. 67 Exécution par l’administration des douanes (art. 40, al. 4, LArm)
+###### Art. 67 Exécution par l’Office fédéral de la douane et de la sécurité des frontières[^139] (art. 40, al. 4, LArm)
 
 <sup>1</sup> Le placement sous régime douanier est régi par les dispositions de la législation douanière.
 
-<sup>2</sup> L’administration des douanes annonce à l’autorité qui a délivré les autorisations d’introduire des armes sur le territoire suisse celles dont elle a donné entière décharge. Si l’autorité qui a délivré les autorisations lui en fait la demande, elle lui communique des renseignements sur les armes introduites sur le territoire suisse.
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) annonce à l’autorité qui a délivré les autorisations d’introduire des armes sur le territoire suisse celles dont il a donné entière décharge. Si l’autorité qui a délivré les autorisations lui en fait la demande, il lui communique des renseignements sur les armes introduites sur le territoire suisse.
 
-<sup>3</sup> Si l’administration des douanes constate lors de contrôles que des infractions réprimées par l’art. 33 LArm ont été commises, elle empêche la personne de poursuivre sa route et fait appel à la police cantonale compétente.
+<sup>3</sup> Si l’OFDF constate lors de contrôles que des infractions réprimées par l’art. 33 LArm ont été commises, il empêche la personne de poursuivre sa route et fait appel à la police cantonale compétente.
 
-<sup>4</sup> Si l’intervention de la police cantonale n’est pas possible ou n’est pas opportune, l’administration des douanes, après avoir informé la police des faits, établit le procès-verbal de constat et le remet, avec les objets mis sous séquestre, aux autorités d’instruction compétentes en vue de l’ouverture d’une procédure pénale.
+<sup>4</sup> Si l’intervention de la police cantonale n’est pas possible ou n’est pas opportune, l’OFDF, après avoir informé la police des faits, établit le procès-verbal de constat et le remet, avec les objets mis sous séquestre, aux autorités d’instruction compétentes en vue de l’ouverture d’une procédure pénale.
 
-###### Art. 68[^139] Communications des autorités cantonales à l’OCA (art. 30a, 31, al. 4, et 32k LArm)[^140]
+###### Art. 68[^140] Communications des autorités cantonales à l’OCA (art. 30a, 31, al. 4, et 32k LArm)[^141]
 
 <sup>1</sup> Les dispositions d’exécution cantonales doivent être communiquées à l’OCA.
 
@@ -1172,28 +1172,28 @@ Fedpol édicte un règlement relatif au traitement des données dans les fichier
 
 L’autorité compétente du canton de domicile communique à l’OCA, dans le cadre de la procédure automatisée, les données suivantes sur les personnes dont l’autorisation a été refusée ou révoquée, ou dont l’arme a été confisquée:
 
-- a. le nom, le prénom, le nom de naissance, la date de naissance, l’adresse, la nationalité et le numéro AVS visé à l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^141] ainsi que, en cas de refus ou de révocation de l’autorisation ou en cas de confiscation de l’arme, les circonstances qui ont justifié cette décision;
+- a.[^142] le nom, le prénom, le nom de naissance, la date de naissance, l’adresse, la nationalité et le numéro AVS ainsi que, en cas de refus ou de révocation de l’autorisation ou en cas de confiscation de l’arme, les circonstances qui ont justifié cette décision;
 - b. le type, le fabricant, la désignation, le calibre et le numéro de l’arme ainsi que la date de l’acquisition;
-- c. la date de la saisie dans le fichier.[^142]
+- c. la date de la saisie dans le fichier.[^143]
 
 <sup>3</sup>
 
 Elle transmet en outre à l’OCA, dans le cadre de la procédure automatisée, les informations visées à l’al. 2, let. a à c, dont elle dispose sur les personnes:
 
 - a. non titulaires d’un permis d’établissement qui ont acquis en Suisse une arme, un élément essentiel d’arme ou un composant d’arme spécialement conçu;
-- b. domiciliées dans un autre État Schengen qui ont acquis en Suisse une arme à feu, un élément essentiel d’arme ou un composant d’arme spécialement conçu.[^143]
+- b. domiciliées dans un autre État Schengen qui ont acquis en Suisse une arme à feu, un élément essentiel d’arme ou un composant d’arme spécialement conçu.[^144]
 
-<sup>4</sup> La délivrance et la révocation de patentes de commerce d’armes doivent être immédiatement communiquées à l’OCA dans le cadre de la procédure automatisée. Celui-ci informe le Secrétariat d’État à l’économie.[^144]
+<sup>4</sup> La délivrance et la révocation de patentes de commerce d’armes doivent être immédiatement communiquées à l’OCA dans le cadre de la procédure automatisée. Celui-ci informe le Secrétariat d’État à l’économie.[^145]
 
 ###### Art. 69 Communications de l’administration militaire à l’OCA (art. 32j, al. 2, LArm)
 
-La Base logistique de l’armée communique à l’OCA, dans le cadre de la procédure automatisée, les données suivantes sur les personnes qui se sont vu remettre en propriété à leur sortie de l’armée une arme, un élément essentiel d’arme ou un composant d’arme spécialement conçu, ou qui se sont vu reprendre ou retirer leur arme personnelle ou l’arme qui leur a été remise en prêt ou à qui aucune arme n’a été remise:[^145]
+La Base logistique de l’armée communique à l’OCA, dans le cadre de la procédure automatisée, les données suivantes sur les personnes qui se sont vu remettre en propriété à leur sortie de l’armée une arme, un élément essentiel d’arme ou un composant d’arme spécialement conçu, ou qui se sont vu reprendre ou retirer leur arme personnelle ou l’arme qui leur a été remise en prêt ou à qui aucune arme n’a été remise:[^146]
 
-- a.[^146] le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le numéro AVS de la personne ainsi que, en cas de reprise, de retrait ou de non-remise de l’arme, les circonstances qui ont justifié cette décision;
+- a.[^147] le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le numéro AVS de la personne ainsi que, en cas de reprise, de retrait ou de non-remise de l’arme, les circonstances qui ont justifié cette décision;
 - b. le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi que la date de l’aliénation;
 - c. la date de la saisie des données dans le fichier.
 
-###### Art. 70[^147] Communications de l’OCA (art. 32c, al. 4 et 5, LArm)
+###### Art. 70[^148] Communications de l’OCA (art. 32c, al. 4 et 5, LArm)
 
 <sup>1</sup>
 
@@ -1211,13 +1211,13 @@ Dans le cadre de la procédure automatisée, il communique à l’autorité comp
 - b. le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi que la date de l’aliénation;
 - c. la date de la saisie dans le fichier.
 
-###### Art. 71[^148] Annonce de la possession légitime d’armes à feu et confirmation (art. 42b, al. 1, LArm)
+###### Art. 71[^149] Annonce de la possession légitime d’armes à feu et confirmation (art. 42b, al. 1, LArm)
 
 <sup>1</sup> L’annonce visée à l’art. 42*b* LArm à l’autorité cantonale compétente peut être effectuée au moyen du formulaire prévu à cet effet. Les cantons doivent par ailleurs rendre possible une inscription électronique.
 
 <sup>2</sup> L’autorité cantonale compétente confirme la possession d’armes ayant été annoncées en vertu de l’art. 42*b*, al. 1, LArm ou auxquelles s’applique l’exception visée à l’art. 42*b*, al. 2, LArm. Elle définit si les confirmations sont fournies d’office ou sur demande.
 
-###### Art. 71a[^149] Disposition transitoire relative à la modification du 14 juin 2019
+###### Art. 71a[^150] Disposition transitoire relative à la modification du 14 juin 2019
 
 <sup>1</sup> Les permis d’acquisition délivrés avant l’entrée en vigueur de la modification du 14 juin 2019 permettent toujours d’acquérir des armes à feu automatiques d’ordonnance transformées en armes à feu semi-automatiques et des armes à feu visées à l’art. 5, al. 1, let. c et d, LArm. Ils ne peuvent toutefois plus être prolongés pour ces armes.
 
@@ -1231,7 +1231,7 @@ Les cantons fixent la manière dont se déroule la déclaration électronique vi
 
 - a. annonces visées aux art. 9*c*, 11, al. 3, et 17, al. 7, LArm et 9*e* de la présente ordonnance, dans un délai de 20 jours au lieu des 30 jours prévus;
 - b. annonces concernant l’introduction sur le territoire suisse d’armes à feu et d’éléments essentiels d’armes à feu: ces annonces doivent contenir les indications visées à l’art. 30*a*, al. 2, et être adressées par courrier électronique dans un délai de 20 jours à l’autorité compétente du canton de domicile du titulaire de la patente de commerce d’armes;
-- c. annonces concernant le remplacement d’éléments d’armes visés aux art. 9*d* et 20, al. 2: ces annonces doivent contenir les indications visées à l’art. 30*a*, al. 2, et être adressées par courrier électronique dans un délai de 20 jours à l’autorité compétente du canton de domicile de l’acquéreur.[^150]
+- c. annonces concernant le remplacement d’éléments d’armes visés aux art. 9*d* et 20, al. 2: ces annonces doivent contenir les indications visées à l’art. 30*a*, al. 2, et être adressées par courrier électronique dans un délai de 20 jours à l’autorité compétente du canton de domicile de l’acquéreur.[^151]
 
 ###### Art. 72 Abrogation et modification du droit en vigueur
 
@@ -1366,7 +1366,7 @@ vide = pas d’accès
 |---|---|---|---|---|---|---|---|
 | Centrale d’engagement | A |  | A | A |  | A | A |
 
-### Administration fédérale des douanes
+### Office fédéral de la douane et de la sécurité des frontières
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art.32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
@@ -1400,14 +1400,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 21 septembre 1998 sur les armes[^151];
-- 2. l’ordonnance du DFJP du 1<sup>er</sup> février 2002 sur les munitions soumises à interdiction[^152].
+- 1. l’ordonnance du 21 septembre 1998 sur les armes[^152];
+- 2. l’ordonnance du DFJP du 1<sup>er</sup> février 2002 sur les munitions soumises à interdiction[^153].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^153]
+...[^154]
 
 [^1]: RS 514.54
 [^2]: RS 510.10
@@ -1547,18 +1547,19 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^136]: RS 120.73
 [^137]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^138]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^141]: RS 831.10
-[^142]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^139]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^140]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^142]: Nouvelle teneur selon l’annexe ch. II 21 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^143]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^144]: Anciennement al. 3.
-[^145]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^145]: Anciennement al. 3.
 [^146]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
 [^147]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^148]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
-[^149]: Introduit par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
-[^150]: En vigueur depuis le 14 déc. 2019 (RO 2019 2377).
-[^151]: [RO 1998 2549, 2001 1009, 2002 319 2671, 2003 5143, 2005 2695 ch. II 4, 2007 1469 annexe 4 ch. 11]
-[^152]: [RO 2002 258]
-[^153]: Les mod. peuvent être consultées au RO 2008 5525.
+[^148]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
+[^150]: Introduit par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
+[^151]: En vigueur depuis le 14 déc. 2019 (RO 2019 2377).
+[^152]: [RO 1998 2549; 2001 1009; 2002 319 2671; 2003 5143; 2005 2695 ch. II 4; 2007 1469 annexe 4 ch. 11]
+[^153]: [RO 2002 258]
+[^154]: Les mod. peuvent être consultées au RO 2008 5525.
