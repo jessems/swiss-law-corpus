@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)"
 short: "BGF"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20170501/de/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20170501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Fischerei
 
 (BGF)**[^1]**
 
-vom 21. Juni 1991 (Stand am 1. Mai 2017)
+vom 21. Juni 1991 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -121,7 +121,7 @@ Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist, dass:
 
 <sup>1</sup> Eingriffe in die Gewässer, ihren Wasserhaushalt oder ihren Verlauf sowie Eingriffe in die Ufer und den Grund von Gewässern brauchen eine Bewilligung der für die Fischerei zuständigen kantonalen Behörde (fischereirechtliche Bewilligung), soweit sie die Interessen der Fischerei berühren können.
 
-<sup>2</sup> …[^5]
+<sup>2</sup> ...[^5]
 
 <sup>3</sup>
 
@@ -190,7 +190,7 @@ Der Bund kann Finanzhilfen gewähren für:
 
 <sup>2</sup> Die Finanzhilfen des Bundes bemessen sich nach der Bedeutung der Massnahmen nach Absatz 1 Buchstaben a–c für den Schutz und die Nutzung der Fische und Krebse; sie betragen höchstens 40 Prozent der Kosten.[^8]
 
-<sup>3</sup> …[^9]
+<sup>3</sup> ...[^9]
 
 ###### Art. 13 Aus- und Weiterbildung
 
@@ -255,7 +255,7 @@ Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^16] g
 
 <sup>1</sup> Die Verfolgung und Beurteilung von Widerhandlungen ist Sache der Kantone.
 
-<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen[^18] verfolgt und beurteilt Widerhandlungen bei der Einfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^19] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^20] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der Einfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^18] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^19] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen.[^20]
 
 <sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^21] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^22], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^23] oder das Tierseuchengesetz vom 1. Juli 1966[^24] dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^25]
 
@@ -325,7 +325,7 @@ Eine Genehmigung des Bundes brauchen die kantonalen Vorschriften über:
 
 <sup>1.</sup> Das Bundesgesetz vom 14. Dezember 1973[^32] über die Fischerei wird aufgehoben.
 
-<sup>2.</sup> und 3. …[^33]
+<sup>2.</sup> und 3. ...[^33]
 
 ###### Art. 28[^34]
 
@@ -340,7 +340,7 @@ Eine Genehmigung des Bundes brauchen die kantonalen Vorschriften über:
 
 <sup>3</sup> Artikel 6 tritt nach dem unbenützten Ablauf der Referendumsfrist oder mit der Gutheissung des Gesetzes durch das Volk in Kraft.
 
-Datum des Inkrafttretens:[^35] 1. Januar 1994 <br>Art. 6: 1. Oktober 1991
+Datum des Inkrafttretens: [^35] 1. Januar 1994 <br>Art. 6: 1. Oktober 1991
 
 [^1]: Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^2]: SR 101
@@ -359,9 +359,9 @@ Datum des Inkrafttretens:[^35] 1. Januar 1994 <br>Art. 6: 1. Oktober 1991
 [^15]: Fassung gemäss Ziff. II 4 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^16]: SR 313.0
 [^17]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985).
-[^18]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
-[^19]: SR 631.0
-[^20]: SR 641.20
+[^18]: SR 631.0
+[^19]: SR 641.20
+[^20]: Fassung gemäss Ziff. I 36 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^21]: SR 453
 [^22]: SR 455
 [^23]: SR 817.0

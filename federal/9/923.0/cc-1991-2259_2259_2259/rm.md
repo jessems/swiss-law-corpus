@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Lescha federala dals 21 da zercladur 1991 davart la pestga (LFP)"
 short: "LFP"
 lang: "rm"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20170501/rm/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20170501-rm-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20220101-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart la pestga
 
 (LFP)**[^1]**
 
-dals 21 da zercladur 1991 (versiun dal 1. da matg 2017)
+dals 21 da zercladur 1991 (versiun dal 1. da schaner 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -257,7 +257,7 @@ Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^16] davart il dr
 
 <sup>1</sup> La persecuziun ed il giudicament da cuntravenziuns èn chaussa dals chantuns.
 
-<sup>2</sup> L’Uffizi federal da segirezza alimentara e fatgs veterinars[^18] persequitescha e giuditgescha las cuntravenziuns fatgas a chaschun da l’import. Sch’igl exista a medem temp ina cuntravenziun cunter la Lescha da duana dals 18 da mars 2005[^19] u cunter la Lescha davart la taglia sin la plivalur dals 12 da zercladur 2009[^20], persequitescha e giuditgescha l’Administraziun federala da duana las cuntravenziuns.
+<sup>2</sup> L’Uffizi federal da segirezza alimentara e fatgs veterinars persequitescha e giuditgescha las cuntravenziuns fatgas a chaschun da l’import. Sch’igl exista a medem temp ina cuntravenziun cunter la Lescha da duana dals 18 da mars 2005[^18] u cunter la Lescha dals 12 da zercladur 2009[^19] davart la taglia sin la plivalur, persequitescha e giuditgescha l’Uffizi federal da la duana e da la segirezza dals cunfins las cuntravenziuns.[^20]
 
 <sup>3</sup> Sch’ina cuntravenziun represchenta a medem temp ina cuntravenziun tenor l’alinea 2, ch’è drizzada cunter la Lescha federala dals 16 da mars 2012<sup>[^21]</sup> davart il traffic cun spezias d’animals e da plantas protegidas, cunter la Lescha federala dals 16 da december 2005<sup>[^22]</sup> davart la protecziun dals animals, cunter la Lescha federala dals 18 da mars 2005 davart la duana ed ils dazis, cunter la Lescha federala dals 12 da zercladur 2009 davart la taglia sin la plivalur, cunter la Lescha federala dals 20 zercladur 2014<sup>[^23]</sup> davart victualias ed objects da diever u cunter la Lescha federala dal 1. da fanadur 1966<sup>[^24]</sup> davart epidemias d’animals, e che sto vegnir persequitada da la medema autoritad federala, vegn applitgà il chasti smanatschà per la cuntravenziun la pli greva; quest chasti po vegnir augmentà adequatamain.<sup>[^25]</sup>
 
@@ -327,7 +327,7 @@ L’approvaziun da la Confederaziun dovran las prescripziuns chantunalas davart:
 
 <sup>1.</sup> La Lescha federala dals 14 da december 1973[^32] davart la pestga vegn abolida.
 
-<sup>2.</sup> ed 3. …[^33]
+<sup>2.</sup> e 3. ...[^33]
 
 ###### Art. 28[^34]
 
@@ -342,17 +342,17 @@ L’approvaziun da la Confederaziun dovran las prescripziuns chantunalas davart:
 
 <sup>3</sup> L’artitgel 6 entra en vigur suenter ch’il termin da referendum è scadì senza ch’i saja vegnì inoltrà in tal u suenter ch’il pievel ha acceptà la lescha.
 
-Data da l’entrada en vigur: [^35] 1. da schaner 1994 <br>Art. 6: 1. d’october 1991
+Data da l’entrada en vigur: [^35] 1. da schaner 1994<br>Art. 6: 1. d’october 1991
 
 [^1]: Integrà tras la cifra I 18 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^2]: SR 101
 [^3]: Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
 [^4]: BBl 1988 II 1333
-[^5]: Abolì tras la cifra I 18 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^5]: Abolì tras la cifra I 18 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, cun effect dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^6]: SR 814.20
 [^7]: Versiun tenor la cifra 12 da l’agiunta da la LF dals 9 d’oct. 1992 davart la statistica federala, en vigur dapi il 1. d’avust 1993 (AS 1993 2080; BBl 1992 I 373).
 [^8]: Versiun tenor la cifra II 32 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^9]: Abolì tras la cifra II 32 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^9]: Abolì tras la cifra II 32 da la LF dals 6 d’oct. 2006 davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^10]: Versiun tenor la cifra 44 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
 [^11]: SR 836.1
 [^12]: Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
@@ -361,9 +361,9 @@ Data da l’entrada en vigur: [^35] 1. da schaner 1994 <br>Art. 6: 1. d’octobe
 [^15]: Versiun tenor la cifra II 4 da la LF dals 19 da mars 2010, en vigur dapi il 1. d’avust 2010 (AS 2010 3233; BBl 2009 5435).
 [^16]: SR 313.0
 [^17]: Versiun tenor la cifra 6 da l’agiunta 1 da la LF dals 16 da mars 2012 davart il traffic cun spezias d’animals e da plantas protegidas, en vigur dapi il 1. d’oct. 2013 (AS 2013 3095; BBl 2011 6985).
-[^18]: La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schan. 2014 applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
-[^19]: SR 631.0
-[^20]: SR 641.20
+[^18]: SR 631.0
+[^19]: SR 641.20
+[^20]: Versiun tenor la cifra I 36 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
 [^21]: SR 453
 [^22]: SR 455
 [^23]: SR 817.0
@@ -373,9 +373,9 @@ Data da l’entrada en vigur: [^35] 1. da schaner 1994 <br>Art. 6: 1. d’octobe
 [^27]: Integrà tras la cifra I 18 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun (AS 1999 3071; BBl 1998 2591). Versiun da la terza frasa tenor la cifra 44 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
 [^28]: Integrà tras la cifra I 18 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^29]: Integrà tras la cifra 3 da l’agiunta da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^30]: Integrà tras la cifra 11 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica (AS 2003 4803; BBl 2000 2391). Abolì tras la cifra 129 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^31]: Art. 26a d’enfin ussa. Integrà tras la cifra I 18 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun (AS 1999 3071; BBl 1998 2591). Abolì tras la cifra 129 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^30]: Integrà tras la cifra 11 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica (AS 2003 4803; BBl 2000 2391). Abolì tras la cifra 129 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^31]: Art. 26a d’enfin ussa. Integrà tras la cifra I 18 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun (AS 1999 3071; BBl 1998 2591). Abolì tras la cifra 129 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
 [^32]: [AS 1975 2345, 1985 660 cifra I 81, 1991 362 cifra III, 1992 1860 art. 75 cifra 1]
 [^33]: Las midadas pon vegnir consultadas en la AS 1991 2259.
-[^34]: Abolì tras la cifra II 51 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^34]: Abolì tras la cifra II 51 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
 [^35]: COCF dal 1. d’oct. 1991
