@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210620/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die zentralen Personendatensammlungen
 (Personendatensammlungsgesetz, PDSG)
-vom 10.03.2020 (Stand 01.12.2021)
+vom 10.03.2020 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 8 Absätze 2 bis 4, Artikel 10 Absatz 1, Artikel 12 Absatz
@@ -809,11 +809,9 @@ d, e, f
 
 35.
 
-Gesetz über die öffentliche
-Sozialhilfe (Sozialhilfegesetz,
-SHG; BSG 860.1)
+... *
 
-d, e, f
+... *
 
 36.
 
@@ -827,6 +825,12 @@ d, e, f
 
 ... *
 
+38.
+
+Hundegesetz (BSG 916.31)
+
+d, e
+
 152.05
 
 14
@@ -834,15 +838,6 @@ d, e, f
 Nr.
 
 Gesetz
-
-Daten, Datenkategorien und
-Funktionalitäten (Abs. 1)
-
-38.
-
-Hundegesetz (BSG 916.31)
-
-d, e
 
 39.
 
@@ -862,6 +857,9 @@ sowie zum Asylgesetz (EG AIG
 und AsylG; BSG 122.20)
 
 Bern, 10. März 2020
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
 
 d, e, f
 
@@ -886,10 +884,18 @@ Inkraftsetzung auf den 1. März 2021
 Änderungstabelle - nach Beschluss
 Beschluss
 10.03.2020
-15.06.2021
+09.03.2021
 
 Inkrafttreten
 01.03.2021
+01.01.2022
+
+09.03.2021
+
+01.01.2022
+
+15.06.2021
+
 01.12.2021
 
 15.06.2021
@@ -898,6 +904,14 @@ Inkrafttreten
 
 Element
 Erlass
+Art. A1-1 Abs. 2,
+Tabelle, "35." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "35." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
 Art. A1-1 Abs. 2,
 Tabelle, "37." /
 "Gesetz"
@@ -913,6 +927,14 @@ geändert
 
 BAG-Fundstelle
 21-005
+21-121
+
+geändert
+
+21-121
+
+geändert
+
 21-100
 
 geändert
@@ -927,6 +949,14 @@ geändert
 Element
 Erlass
 Art. A1-1 Abs. 2,
+Tabelle, "35." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "35." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+Art. A1-1 Abs. 2,
 Tabelle, "37." /
 "Gesetz"
 Art. A1-1 Abs. 2,
@@ -937,11 +967,11 @@ Funktionalitäten
 
 Beschluss
 10.03.2020
-15.06.2021
+09.03.2021
 
 Inkrafttreten
 01.03.2021
-01.12.2021
+01.01.2022
 
 Änderung
 Erstfassung
@@ -949,6 +979,22 @@ geändert
 
 BAG-Fundstelle
 21-005
+21-121
+
+09.03.2021
+
+01.01.2022
+
+geändert
+
+21-121
+
+15.06.2021
+
+01.12.2021
+
+geändert
+
 21-100
 
 15.06.2021
