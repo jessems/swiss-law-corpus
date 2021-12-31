@@ -1,281 +1,273 @@
 ---
 jurisdiction: "NE"
 number: "831.30"
-title: "Règlement du fonds de désendettement et de prévention à l'endettement"
+title: "Règlement d’exécution de la loi sur la lutte et la prévention contre le surendettement"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61034/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11548"
 format: "pdf"
 ---
 
 831.30
-11
-août
-1999
+1er
+décembre
+2021
 
 Règlement
-du fonds de désendettement et de prévention à
-l'endettement
+d’exécution de la loi sur la lutte et la prévention contre le
+surendettement (RLLPS)
 
-Etat au
-er
-1 août 2013
+État au
+1er janvier 2022
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'aide au désendettement et à la prévention de l'endettement, du
-29 septembre 19981);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur la lutte et la prévention contre le surendettement (LLPS), du 24 juin
+20201) ;
+sur la proposition du conseiller d'État, chef du Département des finances et de
+la santé,
+arrête :
 
-CHAPITRE PREMIER
-Organisation
-Organes du fonds
+Définitions
 
-Article premier Les organes du fonds de désendettement et de prévention à
-l'endettement sont:
-a) le Conseil de fondation;
-b) le comité de direction.
+Article premier Au sens du présent règlement, on entend par :
+a) créancier privé : tout créancier que l'office de recouvrement de l'État (OREE)
+n’est pas habilité à représenter, s'agissant de la créance concernée ;
+b) minimum vital augmenté : le minimum vital au sens de la loi fédérale sur la
+poursuite pour dettes et la faillite (LP), du 11 avril 1889, augmenté du montant
+des acomptes d'impôts fédéraux, cantonaux et communaux courants ;
+c) disponible : solde du revenu mensuel net après couverture du minimum vital
+augmenté et paiement des acomptes dus aux créanciers privés
+conformément aux arrangements de paiement obtenus ;
+d) désendettement complet : règlement pour solde de tout compte de
+l'ensemble des dettes échues et des acomptes d'impôts courants ;
+e) arrangement de paiement : accord passé avec un créancier au terme duquel
+l'intégralité de la dette est remboursée par acomptes ;
+f) remise de dette : renoncement par un créancier à tout ou partie de sa
+créance ;
+g) organisme agréé : entité au bénéfice d'un contrat de prestation au sens de
+l'article 15 de la loi.
 
-Conseil de
-fondation
-a) attributions
+Compétences
 
-Art. 2 1Le Conseil de fondation définit la politique du fonds en matière d'aide
-au désendettement, de prêts préventifs et de recouvrement des montants
-prêtés.
+Art. 2 1Le service financier (SFIN) est compétent pour accorder des aides
+financières individuelles sous forme de prêt aux fins de permettre le
+désendettement du requérant ou de la requérante.
 2
 
-Il désigne les organismes habilités à requérir l'intervention du fonds, fixe les
-limites de cette intervention et édicte les dispositions de procédure
-nécessaires.
+Il est également compétent pour accorder, au nom de l'État, des communes et
+des entités autonomes qui l'ont mandaté, des remises de dettes et des
+arrangements de paiement aux personnes surendettées.
 3
 
-Il adopte le rapport de gestion et les comptes du comité de direction.
+Les dispositions légales concernant les remises d'impôt et la compétence y
+relative demeurent réservées.
+Remises de dettes
 
-b) composition
-
-Art. 32) 1Le Conseil de fondation est composé de 11 à 13 membres nommés
-par le Conseil d'Etat et représentatifs des milieux intéressés.
-2
-
-Il est présidé par le conseiller d'Etat, chef du Département de l'économie et de
-l'action sociale (ci-après: le département).
-c) fonctionnement
-
-Art. 4 1Le Conseil de fondation prend ses décisions à la majorité des
-membres présents.
-2
-
-En cas d'égalité, la voix du président est prépondérante.
-
-o
-
-FO 1999 N 63
-1)
-RSN 831.3
-2)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2021 No 48
+1) RSN 831.3
 
 1
 
 831.30
-Comité de
-direction
-a) composition
-
-Art. 5 1Le comité de direction est l'organe exécutif du fonds. Il est composé
-de 5 membres nommés par le Conseil d'Etat qui en désigne également le
-président.
-
-b) attributions
-
+Art. 3 1Le SFIN peut accorder au requérant ou à la requérante des remises de
+dette partielles si les conditions suivantes sont remplies :
+a) le requérant ou la requérante a fourni au SFIN tous les renseignements requis
+au sujet de ses revenus, sa fortune, ses charges courantes, ses dettes
+échues et les éventuels arrangements de paiement ou remise de dette
+obtenus de ses créanciers ;
+b) le requérant ou la requérante n'a pas pu obtenir d'arrangement de paiement
+lui permettant d'éteindre ses dettes échues au moyen de son disponible ;
+c) un arrangement de paiement accordé par le SFIN ne permettrait pas le
+désendettement complet du débiteur ou de la débitrice dans un délai de 48
+mois ;
+d) le requérant ou la requérante établit avoir requis des remises de dettes de
+chacun de ses créanciers privés ;
+e) des remises de dette sont à même de permettre au requérant ou à la
+requérante d'éteindre toutes ses dettes échues dans un délai de 48 mois.
 2
 
-Il examine les demandes présentées au fonds, décide de l'octroi des prêts
-dans les limites de compétence qui lui sont fixées par le Conseil de fondation
-et veille au remboursement des sommes prêtées.
+La remise de dette est accordée à la condition suspensive que le débiteur ou
+la débitrice ait payé à temps à l'État les montants stipulés dans la convention
+mentionnée à l'article 6.
 3
 
-Il rend compte de sa gestion au Conseil de fondation.
+Le chef du Département des finances et de la santé peut fixer, de manière
+générale, un taux maximal de la remise par rapport au montant total des
+créances de droit public à l’exception de celle découlant d’un prêt au sens de
+l’article 4.
+Prêt
+1. conditions
 
-4
+Art. 4 Le SFIN peut accorder une aide financière individuelle sous forme de
+prêt si les conditions cumulatives suivantes sont remplies :
+a) le requérant ou la requérante a fourni à l'OREE tous les renseignements
+requis au sujet de ses revenus, sa fortune, ses charges courantes, ses dettes
+échues et les éventuels arrangements de paiement ou remises de dette
+obtenus de ses créanciers ;
+b) à défaut de l'octroi d'un prêt, le requérant ou la requérante ne peut parvenir
+à un complet désendettement ;
+c) le requérant ou la requérante s'engage par convention à rembourser le prêt
+dans les délais prévus à l'article 5 et est effectivement en mesure de le faire.
 
-Il engage le fonds par la signature collective de deux de ses membres.
-
-c) fonctionnement
-
-Art. 6 1Le comité de direction ne peut prendre de décisions que si trois de ses
-membres au moins sont présents.
-2
-
-Il prend ses décisions à la majorité des membres présents.
-
-3
-
-En cas d'égalité, la voix du président est prépondérante.
-
-Secrétariat
-
-Art. 73) Le secrétariat du fonds est assuré par le service de protection de
-l'adulte et de la jeunesse.
-
-Gestion
-
-Art. 8
+2. remboursement Art. 5
 
 1
 
-Le service financier de l'Etat tient la comptabilité du fonds.
-
+Un prêt au sens de l'article 4 doit être remboursé dans un délai maximal
+de 36 mois.
 2
 
-Il est également chargé de ses placements, ainsi que du recouvrement de ses
-prêts.
-Contrôle des
-comptes
-
-Art. 94) Les comptes du fonds sont contrôlés par l'Inspection des finances.
-
-CHAPITRE 2
-Aide au désendettement et à la prévention de l'endettement
-Ayant droit
-
-Art. 10 1Des prêts préventifs de l'endettement ou de désendettement peuvent
-être accordés à toute famille suisse ou au bénéfice d'une autorisation
-d'établissement, domiciliée dans le canton depuis une année au moins.
-2
-
-Aux mêmes conditions, des prêts peuvent être exceptionnellement accordés à
-des personnes seules.
-But des prêts
-
-Art. 11 Les prêts ont pour but l'assainissement total de la situation financière
-des bénéficiaires ou la prévention de l'endettement en permettant de faire face
-à des dépenses exceptionnelles, non répétitives, notamment en relation avec
-la santé et la formation professionnelle, de manière à éviter un endettement
-onéreux.
-
-Remboursement
-
-Art. 12 Les prêts sont en principe remboursables dans un délai maximum de
-cinq ans selon un plan établi préalablement.
-
-Conditions d'octroi
-
-Art. 13 1L'aide au désendettement et à la prévention de l'endettement revêt
-un caractère subsidiaire.
-
-3)
-4)
-
-2
-
-er
-
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-831.30
-2
-
-Elle n'intervient que dans la mesure où, sans elle, l'endettement menace,
-existe et est difficile, voire impossible à éliminer.
+Exceptionnellement, le SFIN peut accorder un prêt remboursable dans un délai
+maximal de 48 mois si le requérant ou la requérante fournit une garantie.
 3
 
-Elle suppose, en outre, que la famille ou la personne qui en fait la demande
-soit, avec le suivi et sous la surveillance du service agréé qui a présenté le
-dossier, en mesure d'exécuter le plan de remboursement prévu.
-Demande
-
-Art. 14 1La demande de prêt doit être adressée sur formule officielle au
-comité de direction par l'intermédiaire d'un des services agréés figurant sur la
-liste dressée par le Conseil de fondation.
-2
-
-Exceptionnellement le comité de direction, s'il le juge utile, peut entrer en
-matière sur une demande de prêt présentée par un service social ne figurant
-pas sur la liste de ceux reconnus mais offrant toutes les garanties nécessaires.
-3
-
-La demande de prêt fournit des indications sur:
-
-–
-–
-–
-–
-–
-–
-Décision
-
-le montant et la nature de toutes les dettes à prendre en considération;
-les causes de l'endettement;
-les efforts d'assainissement déjà accomplis;
-le montant de l'aide requise;
-les ressources et le budget mensuel du requérant;
-le plan de remboursement prévu.
-
-Art. 15 1Le comité de direction examine la demande, procède aux
-investigations nécessaires, requiert tous renseignements utiles et, au besoin,
-entend le représentant du service agréé chargé du dossier.
-2
-
-Il décide ensuite de l'octroi ou du refus du prêt sollicité.
-
-3
-
-Il peut en assortir l'octroi au respect de certaines conditions, notamment en ce
-qui concerne les modalités de remboursement et l'engagement de ne pas
-contracter de nouvelles dettes.
+Le prêt ne porte pas intérêt. Toutefois, en cas de dénonciation du prêt en vertu
+de l'alinéa 5, le solde à rembourser donne lieu à un intérêt annuel de 5%.
 4
 
-Lorsqu'un prêt est accordé à plusieurs bénéficiaires, ceux-ci doivent être
-clairement identifiés et s'engager solidairement.
+Le montant prêté, le délai dans lequel il doit être intégralement remboursé, le
+montant des acomptes mensuels et le taux d'intérêt sont stipulés dans la
+convention prévue à l’article 6.
 5
 
-Les décisions du comité de direction ne sont pas susceptibles de recours.
+En cas de retard dans le paiement d'un acompte et après avoir entendu le
+débiteur, le SFIN dénonce le prêt et le solde est immédiatement exigible. En cas
+de circonstances exceptionnelles indépendantes de la volonté du débiteur ayant
 
-Exécution
-
-Art. 16 1L'organisme qui a présenté la demande veille à l'exécution du plan
-d'assainissement et de remboursement.
 2
 
-S'il constate que la famille ou les personnes bénéficiaires d'un prêt ne
-respectent pas les conditions fixées, il en informe immédiatement le comité de
-direction.
+831.30
+des conséquences significatives sur sa situation financière et sur requête du
+débiteur ou de la débitrice, le SFIN peut renoncer à dénoncer le prêt.
+Conditions
+communes
+1. signature de la
+convention
+
+Art. 6 1Le requérant ou la requérante s'engage par convention à respecter le
+plan de désendettement mis en place par l'OREE.
+2
+
+La convention stipule s'il y a lieu :
+
+a) les termes des arrangements de paiements accordés par le SFIN ;
+b) les montants des remises de dette accordées par le SFIN ;
+c) le montant du prêt accordé par le SFIN, son taux d'intérêt, le montant des
+acomptes de remboursement, leur échéance ;
+d) les conséquences d'un retard des acomptes de remboursement d'un prêt ou
+des dettes échues selon l'arrangement de paiement convenu.
 3
 
-Il pourvoit, au besoin, au remboursement des montants non utilisés.
+En cas de non-respect des termes de la convention, cette dernière est
+dénoncée et le solde des créances de l'État sur laquelle elle porte deviennent à
+nouveau immédiatement exigible pour le tout.
+2. émolument
 
-Révocation
+Art. 7 1Lorsque les analyses effectuées permettent d’établir la viabilité d’une
+solution de désendettement, le requérant ou la requérante doit s'acquitter d'un
+émolument sous forme d’avance de frais avant que toute décision lui accordant
+un arrangement de paiement, une remise de dette ou une aide financière
+individuelle sous forme de prêt ne soit rendue par le SFIN et qu'une convention
+au sens de l'article 6 lui soit proposée.
+Le montant de l’émolument est fixé conformément à l’article 1h, alinéa 1, lettre
+j de l’arrêté d'exécution de la loi du 10 novembre 1920 concernant les
+émoluments du 7 janvier 19212).
+2
 
-Art. 17 Si la famille ou la personne bénéficiaire d'un prêt ne respecte pas les
-conditions fixées, le comité de direction peut, en tout temps, révoquer sa
-décision et réclamer le remboursement immédiat du prêt, au besoin par voie
-de poursuites.
+Si le requérant ou la requérante s’acquitte intégralement du montant dû à
+l’OREE en vertu du plan de désendettement, il ou elle ne doit pas d’émolument
+et l’avance de frais lui est restituée. À défaut, l’avance de frais est acquise à
+l’OREE.
+3
 
-CHAPITRE 3
-Dispositions transitoires et finales
-Entrée en vigueur
+Procédure
 
-Art. 18 Le département est chargé de l'exécution du présent règlement, qui
-entre en vigueur immédiatement et qui s'applique aux dossiers en cours.
+Art. 8 1Saisi d'une demande de soutien, l'OREE examine si la situation
+financière du requérant ou de la requérante permet d'envisager son complet
+désendettement.
+2
+
+Si le dossier n'est pas complet, l'OREE invite le débiteur ou la débitrice à le
+compléter avant de statuer, en lui conseillant au besoin de faire appel au soutien
+d'un organisme agréé.
+3
+
+Est réputé complet un dossier qui comprend toutes les informations et pièces
+requises permettant à l'OREE de vérifier que les conditions posées à l'octroi d'un
+arrangement de paiement, une remise de dette ou un prêt au sens du présent
+règlement sont remplies.
+Voies de droit
+
+Art. 9 1Les décisions du SFIN peuvent faire l’objet d’un recours auprès du
+département, puis auprès du Tribunal cantonal.
+2
+
+La loi sur la procédure et la juridiction administratives, du 27 juin 19793), est
+applicable.
+2)
+3)
+
+RSN 152.150
+RSN 152.130
+
 3
 
 831.30
+Modification du
+droit en vigueur
+1. arrêté
+émoluments
+
+Art. 10 L’arrêté d'exécution de la loi du 10 novembre 1920 concernant les
+émoluments, du 7 janvier 19214), est modifié comme suit :
+Art. 1h, al. 1, let. j
+j) Dans le cadre du traitement de la convention de désendettement, une
+avance de frais forfaitaire de 630 francs sera demandée pour les
+créances dont le montant cumulé se situe entre 30'000 francs et
+500'000 francs ; un complément de 100 francs est prélevé pour toute
+tranche supplémentaire de créance de 100'000 francs. L’avance de
+frais est de 315 francs pour les créances dont le montant cumulé est
+inférieur à 30’000 francs.
+
+2. remise impôts
+
+Art. 11 1Le règlement concernant le traitement des demandes en remise des
+impôts directs cantonal et communal, du 1er novembre 20005), est modifié
+comme suit :
+Art. 15
+Abrogé.
+
 Abrogation
 
-Art. 19 Le règlement du fonds de désendettement et de prévention sociale en
-faveur de la famille, du 6 juin 1994, est abrogé.
+Art. 12 Sont abrogés :
+a) le règlement du fonds de désendettement et de prévention à l'endettement,
+du 11 août 19996) ;
+b) l’arrêté concernant le fonds de désendettement et de prévention à
+l'endettement, du 7 mars 20127).
 
-Publication
+Entrée en vigueur
+et publication
 
-Art. 20 Le présent règlement sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Art. 13
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2022.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4)
+5)
+6)
+7)
 
 4
+
+RSN 152.150.10
+RSN 631.011
+FO 1999 N° 63
+FO 2012 N° 10
