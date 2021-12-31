@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.11"
 title: "Reglement über die amtliche Vermessung"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.11/versions/5959/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.6.11/versions/7386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5107"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die amtliche Vermessung
 
 (AVR)
 
-vom 22.03.2005 (Fassung in Kraft getreten am 01.04.2019)
+vom 22.03.2005 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -236,7 +236,7 @@ beschliesst:
 
 <sup>1</sup> Nach Erledigung der Einsprachen erstattet die Geometerin oder der Geometer dem Gemeinderat und dem Amt darüber Bericht.
 
-<sup>2</sup> Nach Artikel 149 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen (BVG) müssen die Dokumente von landwirtschaftlichen Flurbereinigungen dem Amt für Landwirtschaft und diejenigen der Flurbereinigungen der Forstwirtschaft dem Amt für Wald und Natur zur Genehmigung unterbreitet werden.
+<sup>2</sup> Nach Artikel 149 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen (BVG) müssen die Dokumente von landwirtschaftlichen Flurbereinigungen Grangeneuve und diejenigen der Flurbereinigungen der Forstwirtschaft dem Amt für Wald und Natur zur Genehmigung unterbreitet werden.
 
 ###### Art. 27 Inkrafttreten (Art. 71 AVG)
 
@@ -333,10 +333,10 @@ beschliesst:
 
 <sup>2</sup> Es gilt folgender Tarif (ohne MWST):
 
-- a) 1 bis 3 Grundstücke: Fr. 120
-- b) 4 bis 10 Grundstücke: Fr. 150
-- c) 11 bis 20 Grundstücke: Fr. 200
-- d) mehr als 20 Grundstücke: Fr. 300
+- a) 1 bis 3 Grundstücke:
+- b) 4 bis 10 Grundstücke:
+- c) 11 bis 20 Grundstücke:
+- d) mehr als 20 Grundstücke:
 
 <sup>3</sup> Nachträgliche Änderungen werden zum Preis von 50 Franken (ohne MWST) in Rechnung gestellt.
 
@@ -467,13 +467,13 @@ beschliesst:
 
 <sup>3</sup> Betrifft die Abgabe nur einen Teil der Vermessungsebenen, so wird die Gebühr wie folgt nach Ebenen berechnet:
 
-- a) Grundpreis: 20 %
-- b) Liegenschaftsebene: 20 %
-- c) Bodenbedeckungsebene: 20 %
-- d) Fixpunktebene: 10 %
-- e) Ebene Einzelobjekte und Linienelemente: 10 %
-- f) Ebene Nomenklatur, einschliesslich Adressen: 10 %
-- g) Ebene Rohrleitungen und administrative Einteilung: 10 %
+- a) Grundpreis:
+- b) Liegenschaftsebene:
+- c) Bodenbedeckungsebene:
+- d) Fixpunktebene:
+- e) Ebene Einzelobjekte und Linienelemente:
+- f) Ebene Nomenklatur, einschliesslich Adressen:
+- g) Ebene Rohrleitungen und administrative Einteilung:
 
 <sup>4</sup> Für die Abgabe der Ebene Höhen ist die Tarifgestaltung entsprechend den Anweisungen und Tarifen des Bundes zwingend.
 
@@ -612,6 +612,7 @@ beschliesst:
 | 21.02.2017 | Art. 63a | eingefügt | 01.04.2017 | 2017_018 |
 | 21.02.2017 | Art. 64 | aufgehoben | 01.04.2017 | 2017_018 |
 | 02.04.2019 | Art. 26 Abs. 2 | geändert | 01.04.2019 | 2019_023 |
+| 14.12.2021 | Art. 26 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -641,6 +642,7 @@ beschliesst:
 | Art. 25 | geändert | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 26 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 26 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 26 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 27 | geändert | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Art. 30 | geändert | 21.02.2017 | 01.04.2017 | 2017_018 |
 | Abschnitt 3.1 | aufgehoben | 21.02.2017 | 01.04.2017 | 2017_018 |
