@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "805.210"
-title: "Regolamento concernente le tasse previste dalla legge sulla promozione della salute e il coordinamento sanitario"
+title: "Regolamento concernente le tasse previste dalla legge sulla promozione della salute e il coordinamento sanitario --> 801.140"
 lang: "it"
-version: "2020-02-25"
-source: "https://www.lexfind.ch/tolv/183015/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211313/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19883"
 format: "pdf"
 ---
@@ -17,12 +17,11 @@ salute e il coordinamento sanitario1
 (del 16 dicembre 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati
-l’art. 94 della legge per la promozione della salute e il coordinamento sanitario del 18 aprile 1989
-(LSan);
-le disposizioni della legge federale del 23 giugno 2006 sulle professioni mediche universitarie
+visto l’art. 94 della legge per la promozione della salute e il coordinamento sanitario del 18 aprile
+1989 (LSan);
+viste le disposizioni della legge federale sulle professioni mediche universitarie del 23 giugno 2006
 (LPMed) e delle relative ordinanze;
-le disposizioni della legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici
+viste le disposizioni della legge federale sui medicamenti e i dispositivi medici del 15 dicembre 2000
 (Legge sugli agenti terapeutici, LATer) e delle relative ordinanze,
 decreta:
 Principio
@@ -76,6 +75,7 @@ revoca di un’autorizzazione per motivi
 fino a fr. 500.–
 amministrativi
 + spese per eventuali perizie
+
 Titolo modificato dal DE 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 283.
 Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 3 Cpv. modificato dal DE 1.4.2015; in vigore dal 3.4.2015 - BU 2015, 99.
@@ -87,10 +87,7 @@ Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 1
 
 805.210
-m) decisione in merito all’ammissione alla
-fatturazione a carico dell’assicurazione
-obbligatoria contro le malattie ai sensi dell’art.
-55a LAMal6
+m) …6
 Strutture e servizi sanitari
 Art. 3
 a) autorizzazione d’esercizio per strutture sanitarie
@@ -119,16 +116,7 @@ controlli, visite e ispezioni che richiedono
 l’adozione di provvedimenti
 sopralluoghi a carattere informativo o di
 consulenza
-nulla osta in merito all’ammissione alla
-fatturazione a carico dell’assicurazione
-obbligatoria contro le malattie di istituti che
-dispensano cure ambulatoriali effettuate dai
-medici o medici dentisti, di organizzazioni delle
-levatrici, d’ergoterapia, di fisioterapia, di
-dietetica, di logopedia o di organizzazioni che
-dispensano cure e aiuto a domicilio8
-
-da fr. 200.– a fr. 2000.–
+…8
 
 fr. 1300.–
 + le spese per collaudi e ispezioni
@@ -146,7 +134,6 @@ fino a fr. 500.–
 le spese effettive
 le spese effettive
 le spese effettive
-da fr. 500.– a fr. 2000.–
 
 Agibilità e abitabilità degli edifici di uso pubblico e collettivo
 Art. 4
@@ -172,44 +159,36 @@ le spese effettive
 Polizia mortuaria
 Art. 5a9
 a) autorizzazione d’esercizio per aziende di pompe fr. 600.–
-Lett. introdotta dal R 19.2.2020; in vigore dal 25.2.2020 - BU 2020, 59.
-Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-8 Lett. introdotta dal R 19.2.2020; in vigore dal 25.2.2020 - BU 2020, 59.
-9 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-6
-7
-
-2
-
-805.210
-
-b)
-c)
-
-d)
-e)
-f)
-
 funebri
-rinnovi e modifiche di autorizzazioni per
+b) rinnovi e modifiche di autorizzazioni per
 da fr. 200.– fino all’importo per una nuova
 sostituzioni, limitazioni o estensioni di attività o autorizzazione + le spese per collaudi e
 simili
 ispezioni
-nulla osta all’esercizio per aziende di pompe
+c) nulla osta all’esercizio per aziende di pompe
 fr. 400.–
 funebri estere attive a titolo di prestatori di servizi
 transfrontalieri per un periodo non superiore ai
 90 giorni
+Lett. abrogata dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 361; precedente modifica: BU 2020,
+59.
+7 Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+8 Lett. abrogata dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 361; precedente modifica: BU 2020,
+59.
+9 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+6
+
+2
+
+805.210
+d)
+e)
+f)
+
 revoca di un’autorizzazione
-fino a fr. 500.– + spese per eventuali perizie
 autorizzazione per l’esumazione di una salma
-fr. 200. –
 nei 20 anni successivi alla sepoltura10
 autorizzazione per il trasporto di salme11
-fr. 50.– per l’autorizzazione comunale;
-da 100.– a fr. 250.– per l’autorizzazione
-cantonale
 
 Fotocopie e lavori di cancelleria
 Art. 6
@@ -219,6 +198,12 @@ b)
 altri lavori di cancelleria (dichiarazioni,
 attestazioni, informazioni, telefono, telefax,
 telegrammi, spese postali ecc.)
+
+fino a fr. 500.– + spese per eventuali perizie
+fr. 200. –
+fr. 50.– per l’autorizzazione comunale;
+da 100.– a fr. 250.– per l’autorizzazione
+cantonale
 
 fr. 2.– a pagina, risp. fr. 1.–
 a partire dall’11. pagina
