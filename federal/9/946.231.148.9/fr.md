@@ -4,8 +4,8 @@ sr: "946.231.148.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/659"
 title: "Ordonnance du 1<sup>er</sup> novembre 2006 instituant des mesures à l'égard du Liban"
 lang: "fr"
-version: "2006-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/659/20061102/fr/xml/fedlex-data-admin-ch-eli-cc-2006-659-20061102-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/659/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-659-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’égard du Liban
 
-du 1<sup>er</sup> novembre 2006 (Etat le 2 novembre 2006)
+du 1<sup>er</sup> novembre 2006 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -29,7 +29,7 @@ arrête:
 
 <sup>3</sup>
 
-Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des offices compétents du Département fédéral des affaires étrangères, autoriser des exceptions aux interdictions prévues aux al. 1 et 2 pour:
+Le Secrétariat d’État à l’économie (SECO) peut, après consultation des offices compétents du Département fédéral des affaires étrangères, autoriser des exceptions aux interdictions prévues aux al. 1 et 2 pour:
 
 - a. la fourniture, la vente et le transit de biens et la fourniture de services autorisés par le Gouvernement libanais ou par la Force intérimaire des Nations Unies au Liban (FINUL);
 - b. les vêtements de protection (p.ex. des gilets pare-balles) temporairement exportés pour le personnel des Nations Unies, de l’Union européenne ou de la Suisse, ou pour les représentants des médias et les agents humanitaires.
@@ -40,7 +40,7 @@ Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des o
 
 <sup>1</sup> Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 1.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^5].
 
 ###### Art. 3 Dispositions pénales
 
@@ -56,3 +56,4 @@ La présente ordonnance entre en vigueur le 2 novembre 2006.
 [^2]: S/RES/1701 (2006); accessible sur le site de l’ONU à l’adresse: www.un.org/french/documents/scres.htm
 [^3]: RS 946.202
 [^4]: RS 514.51
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
