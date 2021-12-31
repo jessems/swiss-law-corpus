@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Informationsreglement vom 21. Februar 2008 für das Bundesverwaltungsgericht"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20170901/de/xml/fedlex-data-admin-ch-eli-cc-2008-323-20170901-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Informationsreglement<br>für das Bundesverwaltungsgericht
 
-vom 21. Februar 2008 (Stand am 1. September 2017)
+vom 21. Februar 2008 (Stand am 1. Januar 2022)
 
 Das Bundesverwaltungsgericht,
 
@@ -41,15 +41,15 @@ Das Bundesverwaltungsgericht verfügt über eine Medienstelle im Generalsekretar
 
 ###### Art. 4 Verkünden von Entscheiden
 
-<sup>1</sup> Das Bundesverwaltungsgericht legt alle Entscheide im Dispositiv mit Rubrum während 30 Tagen nach deren Eröffnung und nach Ablauf der Sperrfristen öffentlich auf (Art. 42 VGG). Entscheide aufgrund von Artikel 36*b* VGG werden nicht aufgelegt.[^2]
+<sup>1</sup> Das Bundesverwaltungsgericht legt alle Entscheide im Dispositiv mit Rubrum während 30 Tagen nach deren Eröffnung und nach Ablauf der Sperrfristen öffentlich auf (Art. 42 VGG). Entscheide aufgrund von Artikel 36*b* VGG und Artikel 43*b* des Bundesgesetzes vom 6. Oktober 2000[^2] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) werden nicht aufgelegt.[^3]
 
 <sup>2</sup> Das Bundesverwaltungsgericht legt seine Entscheide in nicht anonymisierter Form auf, sofern eine Anonymisierung nicht zum Schutz der Persönlichkeit oder anderer privater oder öffentlicher Interessen geboten ist.
 
 <sup>3</sup> Die Entscheide werden entweder in gedruckter oder in elektronischer Form öffentlich zugänglich gemacht.
 
-###### Art. 5[^3] Veröffentlichung von Entscheiden
+###### Art. 5[^4] Veröffentlichung von Entscheiden
 
-<sup>1</sup> Das Bundesverwaltungsgericht veröffentlicht seine Entscheide sowohl in einer elektronischen Entscheiddatenbank als auch in einer amtlichen Entscheidsammlung. Entscheide aufgrund von Artikel 36*b* VGG werden nicht veröffentlicht.
+<sup>1</sup> Das Bundesverwaltungsgericht veröffentlicht seine Entscheide sowohl in einer elektronischen Entscheiddatenbank als auch in einer amtlichen Entscheidsammlung. Entscheide aufgrund von Artikel 36*b* VGG und Artikel 43*b*ATSG[^5] werden nicht veröffentlicht.[^6]
 
 <sup>2</sup> Die amtliche Entscheidsammlung «Entscheide des Schweizerischen Bundesverwaltungsgerichts (BVGE)» wird in Papierform und in elektronischer Form zur Verfügung gestellt.
 
@@ -101,15 +101,15 @@ Wünscht eine Person eine Auskunft, so kann sie eine Anfrage an die Medienstelle
 
 ###### Art. 11 Zugang zu amtlichen Dokumenten
 
-<sup>1</sup> Das für ein amtliches Dokument zuständige Organ kann für dieses Dokument Zugang im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^4] gewähren. In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
+<sup>1</sup> Das für ein amtliches Dokument zuständige Organ kann für dieses Dokument Zugang im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^7] gewähren. In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
 
 <sup>2</sup> Soll der Zugang beschränkt, aufgeschoben oder verweigert werden, so wird das Gesuch der Verwaltungskommission übermittelt. Es wird kein Schlichtungsverfahren durchgeführt.
 
-<sup>3</sup> Die Verwaltungskommission beantwortet schriftliche Gesuche in Form einer Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^5] über das Verwaltungsverfahren.
+<sup>3</sup> Die Verwaltungskommission beantwortet schriftliche Gesuche in Form einer Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^8] über das Verwaltungsverfahren.
 
-<sup>4</sup> Beratungs- und Anlaufstelle im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^6] ist der oder die Datenschutzbeauftragte des Bundesverwaltungsgerichts. Er oder sie ist auch für die Berichterstattung im Sinne von Artikel 19 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 zuständig.
+<sup>4</sup> Beratungs- und Anlaufstelle im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^9] ist der oder die Datenschutzbeauftragte des Bundesverwaltungsgerichts. Er oder sie ist auch für die Berichterstattung im Sinne von Artikel 19 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 zuständig.
 
-<sup>5</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 21. Februar 2008[^7] über die Verwaltungsgebühren des Bundesverwaltungsgerichts. Soweit dieses keine Bestimmungen enthält, richten sich die Gebühren nach dem Gebührentarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
+<sup>5</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 21. Februar 2008[^10] über die Verwaltungsgebühren des Bundesverwaltungsgerichts. Soweit dieses keine Bestimmungen enthält, richten sich die Gebühren nach dem Gebührentarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
 
 <sup>6</sup> Im Übrigen gilt die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss.
 
@@ -181,17 +181,20 @@ Die akkreditierten Journalisten und Journalistinnen erhalten vom Bundesverwaltun
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
-Das Informationsreglement vom 11. Dezember 2006[^8] für das Bundesverwaltungsgericht wird aufgehoben.
+Das Informationsreglement vom 11. Dezember 2006[^11] für das Bundesverwaltungsgericht wird aufgehoben.
 
 ###### Art. 20 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 
 [^1]: SR 173.32
-[^2]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3809).
-[^3]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3809).
-[^4]: SR 152.3
-[^5]: SR 172.021
-[^6]: SR 152.31
-[^7]: SR 173.320.3
-[^8]: [AS 2006 5315]
+[^2]: SR 830.1
+[^3]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 2. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 677).
+[^4]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3809).
+[^5]: SR 830.1
+[^6]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 2. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 677).
+[^7]: SR 152.3
+[^8]: SR 172.021
+[^9]: SR 152.31
+[^10]: SR 173.320.3
+[^11]: [AS 2006 5315]

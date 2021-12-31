@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Règlement du 21 février 2008 du Tribunal administratif fédéral relatif à l'information"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20170901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-323-20170901-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Règlement<br>du Tribunal administratif fédéral relatif à l’information
 
-du 21 février 2008 (Etat le 1<sup>er</sup> septembre 2017)
+du 21 février 2008 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Tribunal administratif fédéral,
 
@@ -41,15 +41,15 @@ Le tribunal dispose d’un service de presse rattaché au Secrétariat général
 
 ###### Art. 4 Prononcé des arrêts
 
-<sup>1</sup> Le tribunal met à la disposition du public la page de garde et le dispositif de tous ses arrêts pendant 30 jours à compter de leur notification et de la levée de l’embargo conformément à l’art. 42 LTAF. Les arrêts rendus en application de l’art. 36*b* LTAF ne sont pas mis à disposition.[^2]
+<sup>1</sup> Le tribunal met à la disposition du public la page de garde et le dispositif de tous ses arrêts pendant 30 jours à compter de leur notification et de la levée de l’embargo conformément à l’art. 42 LTAF. Les arrêts rendus en application de l’art. 36*b* LTAF et de l’art. 43*b* de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^2] ne sont pas mis à disposition.[^3]
 
 <sup>2</sup> Le tribunal met ses arrêts à la disposition du public sous une forme non anonyme, à moins que la protection de la personnalité ou d’autres intérêts privés ou publics n’imposent leur anonymisation.
 
 <sup>3</sup> Les arrêts sont mis à la disposition du public sous forme imprimée ou sous forme électronique.
 
-###### Art. 5[^3] Publication d’arrêts
+###### Art. 5[^4] Publication d’arrêts
 
-<sup>1</sup> Le tribunal publie ses arrêts dans une banque de données électronique et dans un recueil officiel. Les arrêts rendus en application de l’art. 36*b* LTAF ne sont pas publiés.
+<sup>1</sup> Le tribunal publie ses arrêts dans une banque de données électronique et dans un recueil officiel. Les arrêts rendus en application de l’art. 36*b* LTAF et de l’art. 43*b* LPGA[^5] ne sont pas publiés.[^6]
 
 <sup>2</sup> Le recueil officiel des arrêts du tribunal «Arrêts du Tribunal administratif fédéral suisse (ATAF)» est publié sur papier et sous forme électronique.
 
@@ -101,15 +101,15 @@ Quiconque souhaite un renseignement doit en faire la demande au service de press
 
 ###### Art. 11 Accès aux documents officiels
 
-<sup>1</sup> L’organe responsable d’un document officiel peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^4]. En règle générale, il est répondu par oral aux demandes orales et par écrit aux demandes écrites.
+<sup>1</sup> L’organe responsable d’un document officiel peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^7]. En règle générale, il est répondu par oral aux demandes orales et par écrit aux demandes écrites.
 
 <sup>2</sup> Si l’accès doit être limité, différé ou refusé, la demande est transmise à la Commission administrative. La procédure de médiation est exclue.
 
-<sup>3</sup> La Commission administrative se prononce sur les demandes écrites en rendant une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5].
+<sup>3</sup> La Commission administrative se prononce sur les demandes écrites en rendant une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^8].
 
-<sup>4</sup> Le préposé à la protection des données du tribunal exerce la fonction de conseiller à la transparence au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^6]. Il lui incombe également de faire rapport au sens de l’art. 19 de la loi du 17 décembre 2004 sur la transparence.
+<sup>4</sup> Le préposé à la protection des données du tribunal exerce la fonction de conseiller à la transparence au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^9]. Il lui incombe également de faire rapport au sens de l’art. 19 de la loi du 17 décembre 2004 sur la transparence.
 
-<sup>5</sup> La perception d’émoluments est régie par le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^7]. Si le règlement ne prévoit aucune disposition applicable en la matière, le tarif des émoluments annexé à l’ordonnance du 24 mai 2006 sur la transparence s’applique.
+<sup>5</sup> La perception d’émoluments est régie par le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^10]. Si le règlement ne prévoit aucune disposition applicable en la matière, le tarif des émoluments annexé à l’ordonnance du 24 mai 2006 sur la transparence s’applique.
 
 <sup>6</sup> Pour le reste, l’ordonnance du 24 mai 2006 sur la transparence s’applique par analogie.
 
@@ -181,17 +181,20 @@ Le tribunal fournit les prestations de services suivantes aux journalistes accr�
 
 ###### Art. 19 Abrogation du droit en vigueur
 
-Le règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l’information[^8] est abrogé.
+Le règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l’information[^11] est abrogé.
 
 ###### Art. 20 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1<sup>er</sup> juin 2008.
 
 [^1]: RS 173.32
-[^2]: Nouvelle teneur selon le ch. I du R du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3809).
-[^3]: Nouvelle teneur selon le ch. I du R du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3809).
-[^4]: RS 152.3
-[^5]: RS 172.021
-[^6]: RS 152.31
-[^7]: RS 173.320.3
-[^8]: [RO 2006 5315]
+[^2]: RS 830.1
+[^3]: Nouvelle teneur selon le ch. I du R du TAF du 2 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 677).
+[^4]: Nouvelle teneur selon le ch. I du R du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3809).
+[^5]: RS 830.1
+[^6]: Nouvelle teneur selon le ch. I du R du TAF du 2 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 677).
+[^7]: RS 152.3
+[^8]: RS 172.021
+[^9]: RS 152.31
+[^10]: RS 173.320.3
+[^11]: [RO 2006 5315]
