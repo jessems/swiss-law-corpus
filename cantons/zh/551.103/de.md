@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.103"
 title: "Verordnung über das Polizei-Informationssystem POLIS"
 lang: "de"
-version: "2014-06-01"
-source: "https://zh.odat.ch/cc/551.103-085.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/551.103-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21770"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,17 +30,17 @@ Diese Verordnung regelt den Betrieb und die Benützung des Datenbearbeitungs- un
 
 Betreiber von POLIS sind die Kantonspolizei und die Stadtpolizeien Zürich und Winterthur.
 
-###### § 3 Weitere beteiligte Polizeien
+###### § 3 Weitere beteiligte Polizeien und Forensisches Institut Zürich
 
 <sup>1</sup> Gesuche weiterer kommunaler Polizeien um Zugriff auf POLIS gemäss § 54 Abs. 4 PolG sind bei der Kantonspolizei einzureichen.[^3]
 
-<sup>2</sup> Für den Umgang mit den in POLIS gespeicherten Daten unterstehen die weiteren kommunalen Polizeien den gleichen Vorschriften wie die Betreiber.
+<sup>2</sup> Für den Umgang mit den in POLIS gespeicherten Daten unterstehen die weiteren kommunalen Polizeien und das Forensische Institut Zürich den gleichen Vorschriften wie die Betreiber.[^4]
 
 ###### § 4[^3] Zweck von POLIS
 
-POLIS dient folgenden Zwecken:[^4]
+POLIS dient folgenden Zwecken:[^5]
 
-- a. Erfüllung der Aufgaben als Strafverfolgungsbehörde gemäss StPO[^5],
+- a. Erfüllung der Aufgaben als Strafverfolgungsbehörde gemäss StPO[^6],
 - b. Erstellen von Berichten und Lagebeurteilungen,
 - c. Festhalten von ungesicherten Sachverhalten (Arbeitsregister),
 - d. Dokumentation polizeilichen Handelns,
@@ -110,7 +110,7 @@ Der Datensatz über das Geschäft (Falldatensatz) kann folgende Daten enthalten:
 - m. Arbeitsort,
 - n. Konfession,
 - o. Anzahl Kinder,
-- p. [^6] Vormundin oder Vormund bzw. Beiständin oder Beistand,
+- p. [^7] Vormundin oder Vormund bzw. Beiständin oder Beistand,
 - q. Ausweispapier,
 - r. Foto, Haarfarbe, Grösse,
 - s. Telefon/Fax/Mobiltelefon usw. (Kommunikationsmittel),
@@ -123,11 +123,11 @@ Der Datensatz über das Geschäft (Falldatensatz) kann folgende Daten enthalten:
 
 <sup>2</sup> Für Rapporte werden Personenkategorien mit definierten Datenfeldern zur Verfügung gestellt.[^3]
 
-###### § 7a[^7] Inhalt der themenspezifischen Datenbanken
+###### § 7a[^8] Inhalt der themenspezifischen Datenbanken
 
 Die themenspezifischen Datenbanken können Journal-, Personen- und Geschäftsdaten gemäss §§ 6 und 7 enthalten.
 
-###### § 7b[^7] Inhalt der Gästekontrolle
+###### § 7b[^8] Inhalt der Gästekontrolle
 
 Die Gästekontrolle kann folgende Daten enthalten:
 
@@ -192,7 +192,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in die Fahndungssysteme
 <sup>3</sup> Die Akteneinsicht kann eingeschränkt oder ganz verweigert werden, wenn
 
 - a. in laufenden Verfahren der Untersuchungszweck gefährdet würde oder
-- b. [^8] eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^9] gegeben ist.
+- b. [^9] eine der Voraussetzungen gemäss § 23 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^10] gegeben ist.
 
 <sup>4</sup> Gesuche werden von derjenigen Polizei bearbeitet, die für die entsprechenden Daten verantwortlich ist. Entspricht die Polizei dem Gesuch nicht, erlässt sie einen begründeten Entscheid.
 
@@ -202,7 +202,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in die Fahndungssysteme
 
 ###### § 12 Auskunftsrecht
 
-<sup>1</sup> Die Wahrnehmung des Auskunftsrechts gemäss § 20 Abs. 2 IDG[^9] erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten.[^8]
+<sup>1</sup> Die Wahrnehmung des Auskunftsrechts gemäss § 20 Abs. 2 IDG[^10] erfolgt im gleichen Verfahren wie die Akteneinsicht nach § 11 dieser Verordnung. Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten.[^9]
 
 <sup>2</sup> Die Auskunftserteilung erfolgt kostenlos. Eine angemessene Beteiligung an den Kosten kann verlangt werden, wenn
 
@@ -215,7 +215,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in die Fahndungssysteme
 
 ###### § 13 Andere Rechte
 
-<sup>1</sup> Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 21 IDG[^9], sind schriftlich bei einer der an POLIS beteiligten Polizeien einzureichen.[^8]
+<sup>1</sup> Gesuche zur Wahrnehmung von anderen Rechten, insbesondere des Berichtigungsrechts nach § 21 IDG[^10], sind schriftlich bei einer der an POLIS beteiligten Polizeien einzureichen.[^9]
 
 <sup>2</sup> Gesuche müssen die Angaben gemäss § 11 Abs. 2 lit. a und lit. e oder lit. f enthalten sowie den Nachweis eines schützenswerten Interesses.
 
@@ -223,11 +223,11 @@ Die in POLIS erfassten Daten können soweit erforderlich in die Fahndungssysteme
 
 # V. Schutz und Sicherheit der Daten
 
-###### § 14 Verantwortung und Aufsicht
+###### § 14[^4] Verantwortung und Aufsicht
 
-<sup>1</sup> Für die Datenhaltung und -pflege ist die Polizei verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet oder bearbeiten lässt.[^3]
+<sup>1</sup> Für die Datenhaltung und -pflege ist die Behörde verantwortlich, welche die Daten zur Erfüllung ihrer Aufgaben bearbeitet oder bearbeiten lässt.
 
-<sup>2</sup> Die an POLIS beteiligten Polizeien bestimmen je eine Datenverantwortliche oder einen Datenverantwortlichen. Diese koordinieren die Tätigkeiten unter der Hauptverantwortung der oder des Datenverantwortlichen der Kantonspolizei. Die Datenverantwortlichen überwachen die Einhaltung dieser Verordnung und der gestützt darauf erlassenen Weisungen.
+<sup>2</sup> Die an POLIS beteiligten Polizeien und das Forensische Institut Zürich bestimmen je eine Datenverantwortliche oder einen Datenverantwortlichen. Diese koordinieren die Tätigkeiten unter der Hauptverantwortung der oder des Datenverantwortlichen der Kantonspolizei. Die Datenverantwortlichen überwachen die Einhaltung dieser Verordnung und der gestützt darauf erlassenen Weisungen.
 
 <sup>3</sup> Die Aufsicht über POLIS obliegt den für die beteiligten Polizeien zuständigen Datenschutzbeauftragten.
 
@@ -235,7 +235,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in die Fahndungssysteme
 
 <sup>1</sup> Die Benutzerinnen oder Benutzer haben auf diejenigen Daten Zugriff, die sie zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben benötigen.
 
-<sup>2</sup> Die Sicherheitsdirektion[^10] regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen und Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
+<sup>2</sup> Die Sicherheitsdirektion[^11] regelt für die einzelnen Benutzergruppen die Zugriffsrechte. Die Freigabe an die einzelnen Benutzerinnen und Benutzer erfolgt unter der Verantwortung der jeweiligen Datenverantwortlichen der beteiligten Polizeien.
 
 <sup>3</sup> Die an POLIS beteiligten Polizeien erlassen Weisungen über die Form der Datenbearbeitung und legen Benutzergruppen fest.
 
@@ -286,7 +286,7 @@ Die in POLIS erfassten Daten können soweit erforderlich in die Fahndungssysteme
 
 <sup>6</sup> Nach dem Festhalten von ungesicherten Sachverhalten (Arbeitsregister) sind Dokumente über geklärte Straftaten dem entsprechenden POLIS-Geschäft beizufügen; sie werden mit der Lauffrist des Geschäftes gelöscht. Dokumente über ungeklärt gebliebene Straftaten sind gemäss Verjährungsfrist des Straftatbestandes zu löschen.
 
-<sup>7</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Archivierung[^11].
+<sup>7</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Archivierung[^12].
 
 # VI. Schlussbestimmungen
 
@@ -304,22 +304,23 @@ Die Aufbewahrungsdauer von vor Inkrafttreten dieser Verordnung in POLIS erfasste
 
 ###### § 21 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Polizeiorganisationsgesetz[^12] in Kraft[^13].
+Diese Verordnung tritt zusammen mit dem Polizeiorganisationsgesetz[^13] in Kraft[^14].
 
-# Anhang[^14]
+# Anhang[^15]
 
 [^1]: OS 60, 484; ABl 2005, 1563.
 [^2]: LS 550.1.
 [^3]: Fassung gemäss RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
-[^4]: Fassung gemäss RRB vom 21. November 2012 (OS 68, 63; ABl 2012-11-30). In Kraft seit 1. März 2013.
-[^5]: SR 312.0.
-[^6]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 610; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^7]: Eingefügt durch RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
-[^8]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
-[^9]: LS 170.4.
-[^10]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^11]: LS 432.11; LS 432.111. Heute: LS 170.6; LS 170.61.
-[^12]: LS 551.1.
-[^13]: In Kraft seit 1. Januar 2006 (OS 60, 472).
-[^14]: Aufgehoben durch RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
-[^15]: LS 170.41.
+[^4]: Fassung gemäss RRB vom 7. Juli 2021 (OS 76, 394; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^5]: Fassung gemäss RRB vom 21. November 2012 (OS 68, 63; ABl 2012-11-30). In Kraft seit 1. März 2013.
+[^6]: SR 312.0.
+[^7]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 610; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^8]: Eingefügt durch RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
+[^9]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
+[^10]: LS 170.4.
+[^11]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^12]: LS 432.11; LS 432.111. Heute: LS 170.6; LS 170.61.
+[^13]: LS 551.1.
+[^14]: In Kraft seit 1. Januar 2006 (OS 60, 472).
+[^15]: Aufgehoben durch RRB vom 12. Februar 2014 (OS 69, 203; ABl 2014-02-21). In Kraft seit 1. Juni 2014.
+[^16]: LS 170.41.
