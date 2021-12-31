@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2007-833-20200701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-833-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Rebbau und die Einfuhr von Wein
 
 (Weinverordnung)
 
-vom 14. November 2007 (Stand am 1. Juli 2020)
+vom 14. November 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -612,11 +612,11 @@ Die Kontrollstelle hat ferner die folgenden Pflichten:
 
 <sup>2</sup> Sie meldet alle Beobachtungen über Verstösse gegen das Landwirtschafts- oder das Lebensmittelrecht den zuständigen Behörden.
 
-<sup>3</sup> Die Eidgenössische Zollverwaltung teilt der Kontrollstelle die Angaben im Zusammenhang mit der Zollabfertigung mit, die zum Vollzug dieser Verordnung erforderlich sind.
+<sup>3</sup> Das Bundesamt für Zoll und Grenzsicherheit[^50] teilt der Kontrollstelle die Angaben im Zusammenhang mit der Zollabfertigung mit, die zum Vollzug dieser Verordnung erforderlich sind.
 
 <sup>4</sup> Die Amtsstellen des Bundes und der Kantone erteilen der Kontrollstelle auf deren Verlangen die für ihre Tätigkeit sachdienlichen Informationen.
 
-###### Art. 41[^50] Aufsicht
+###### Art. 41[^51] Aufsicht
 
 Die Kontrollstelle untersteht der Aufsicht des WBF.
 
@@ -634,11 +634,11 @@ Die Kontrollstelle untersteht der Aufsicht des WBF.
 
 Keiner Generaleinfuhrbewilligung (GEB) bedürfen:
 
-a.[^51] Einfuhren von Naturweinen der Zolltarifnummern 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 und 2934 im Rahmen des «contingent particulier »;
+a.[^52] Einfuhren von Naturweinen der Zolltarifnummern 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 und 2934 im Rahmen des «contingent particulier »;
 
 b. Einfuhren aus dem eigenen Rebberg gemäss Artikel 46;
 
-c.[^52] Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150.
+c.[^53] Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150.
 
 ###### Art. 44 Besondere Voraussetzungen für die Zuteilung <br>von Zollkontingentsanteilen
 
@@ -660,11 +660,11 @@ b. den Wein einzig den Privatkunden (einschliesslich Hoteliers und Restaurateure
 
 <sup>2</sup> Auf eine Regelung zur Verteilung des Traubensaftkontingents wird verzichtet.
 
-<sup>3</sup> Zollkontingentsanteile für das «contingent particulier» im Umfang von jährlich 10 000 hl werden gemäss dem Französisch-Schweizerischen Protokoll vom 11. Juni 1965[^53] betreffend die Verwaltung des für die Belieferung der schweizerischen Privatkundschaft mit französischen Weinen bestimmten Kontingentes zugeteilt. Die Einfuhren werden dem Zollkontingent nicht angerechnet.
+<sup>3</sup> Zollkontingentsanteile für das «contingent particulier» im Umfang von jährlich 10 000 hl werden gemäss dem Französisch-Schweizerischen Protokoll vom 11. Juni 1965[^54] betreffend die Verwaltung des für die Belieferung der schweizerischen Privatkundschaft mit französischen Weinen bestimmten Kontingentes zugeteilt. Die Einfuhren werden dem Zollkontingent nicht angerechnet.
 
 ###### Art. 46 Einfuhren aus eigenem Rebberg
 
-<sup>1</sup> Jährlich können 100 Liter Wein aus eigenem Rebberg der Zolltarifnummern 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 und 2934 je Haushalt oder Betrieb zum Kontingentszollansatz (KZA) eingeführt werden, wenn:[^54]
+<sup>1</sup> Jährlich können 100 Liter Wein aus eigenem Rebberg der Zolltarifnummern 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 und 2934 je Haushalt oder Betrieb zum Kontingentszollansatz (KZA) eingeführt werden, wenn:[^55]
 
 a. die Einfuhren in Behältnissen mit einem Fassungsvermögen von mehr als 2 Litern erfolgen; und
 
@@ -674,11 +674,11 @@ b. dem BLW mit dem Gesuch um Einfuhren zum KZA ein amtlich beglaubigter Eigentum
 
 # 8. Abschnitt: Schlussbestimmungen
 
-###### Art. 47[^55] Vollzug
+###### Art. 47[^56] Vollzug
 
 <sup>1</sup> Das BLW vollzieht diese Verordnung, sofern nicht andere Stellen damit beauftragt sind.
 
-<sup>2</sup> Die Kontrollstelle nach Artikel 36 vollzieht im Rahmen der Weinhandelskontrolle die Artikel 19, 21–24, 27*a*–27*f* und 34–34*e*.[^56]
+<sup>2</sup> Die Kontrollstelle nach Artikel 36 vollzieht im Rahmen der Weinhandelskontrolle die Artikel 19, 21–24, 27*a*–27*f* und 34–34*e*.[^57]
 
 <sup>3</sup>
 
@@ -696,19 +696,19 @@ Sie erlässt insbesondere die folgenden Massnahmen:
 
 <sup>3</sup> Die Kantone müssen ihre Bestimmungen über die Weine mit kontrollierter Ursprungsbezeichnung bis spätestens zum 1. Juni 2009 anpassen.
 
-###### Art. 48a[^57] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
+###### Art. 48a[^58] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
 <sup>1</sup> Die Kantone müssen spätestens ab dem 1. Januar 2020 über ein Informatiksystem verfügen, das den Bestimmungen nach den Artikeln 24*b*, 30, 30*a* und 30*b* entspricht. Solange der Kanton die Bestimmungen nach den Artikeln 24*b*, 30, 30*a* und 30*b* nicht erfüllt, gelten für die Einkellerin und den Einkellerer die Pflichten nach Artikel 29 in der bisherigen Fassung.
 
 <sup>2</sup> Die vom BLW als gleichwertig anerkannten in der Verantwortung der Kantone liegenden Kontrollstellen des Weinhandels können ihre Kontrolltätigkeit längstens bis zum 31. Dezember 2018 nach bisherigem Bundesrecht ausführen. Die ihnen bis jetzt unterstellten Betriebe werden spätestens ab dem 1. Januar 2019 der Kontrollstelle nach Artikel 36 unterstellt.
 
-###### Art. 48b[^58] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+###### Art. 48b[^59] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
 
 Schweizer Wein mit kontrollierter Ursprungsbezeichnung (KUB/AOC) aus Trauben des Jahres 2018 und früherer Jahre muss die Anforderungen betreffend die Süssung nach dem bisherigen Bundesrecht und den bisherigen kantonalen Gesetzgebungen erfüllen.
 
 ###### Art. 49 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Mai 1997[^59] über die Kontrolle des Handels mit Wein und die Weinverordnung vom 7. Dezember 1998[^60] werden aufgehoben.
+Die Verordnung vom 28. Mai 1997[^60] über die Kontrolle des Handels mit Wein und die Weinverordnung vom 7. Dezember 1998[^61] werden aufgehoben.
 
 ###### Art. 50 Inkrafttreten
 
@@ -723,7 +723,7 @@ Anhang 1
 | Begriffe | Begriffsbestimmungen |
 |---|---|
 | Auslese/Sélection/<br>Selezione | Bezeichnung für einen Wein mit kontrollierter Ursprungsbezeichnung nach der kantonalen Gesetzgebung. |
-| Beerenauslese/<br>Sélection<br>de grains nobles | Wein mit kontrollierter Ursprungsbezeichnung, erzeugt aus Trauben mit Edelfäulebefall. Der natürliche Mindestzuckergehalt wird von den Kantonen festgelegt. Er beträgt mindestens 26,0 °Brix[^61]. Jede Anreicherung bzw. Konzentration ist verboten. |
+| Beerenauslese/<br>Sélection<br>de grains nobles | Wein mit kontrollierter Ursprungsbezeichnung, erzeugt aus Trauben mit Edelfäulebefall. Der natürliche Mindestzuckergehalt wird von den Kantonen festgelegt. Er beträgt mindestens 26,0 °Brix[^62]. Jede Anreicherung bzw. Konzentration ist verboten. |
 | Beerli/Beerliwein | Rotwein mit kontrollierter Ursprungsbezeichnung, <br>verarbeitet ohne Kämme. |
 | Château/Castello/<br>Schloss | Bezeichnung für einen Wein mit kontrollierter Ursprungsbezeichnung nach der kantonalen Gesetzgebung. |
 | Eiswein/Vin de glace | Wein mit kontrollierter Ursprungsbezeichnung aus zum Erntezeitpunkt am Stock gefrorenen Trauben, die vor dem Auftauen gekeltert werden. Die Lese muss bei einer Temperatur von –7 °C oder tiefer erfolgen. Jede Anreicherung oder Konzentration ist verboten. Alkoholgehalt von <br>mindestens 15 % vol, bzw. mindestens 25,3 °Brix. |
@@ -866,22 +866,23 @@ Anhang 4
 [^40]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
 [^41]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
 [^42]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
-[^43]: SR 817.042
+[^43]: [AS 2017 359, 2018 1251. AS 2020 2465 Art. 116]. Siehe heute: V vom 27. Mai 2020 (SR 817.042).
 [^44]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
 [^45]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
 [^46]: Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5843).
 [^47]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
 [^48]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6123).
 [^49]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
-[^50]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
-[^51]: Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
-[^52]: Fassung gemäss Anhang 7 Ziff. 8 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
-[^53]: SR 0.946.293.492.1
-[^54]: Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
-[^55]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
-[^56]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4195).
-[^57]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
-[^58]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4195).
-[^59]: [AS 1997 1182, 1999 303 Ziff. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705 Ziff. II 102]
-[^60]: [AS 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 Anhang 4 Ziff. 53]
-[^61]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^50]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^51]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
+[^52]: Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
+[^53]: Fassung gemäss Anhang 7 Ziff. 8 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^54]: SR 0.946.293.492.1
+[^55]: Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
+[^56]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
+[^57]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4195).
+[^58]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123).
+[^59]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4195).
+[^60]: [AS 1997 1182, 1999 303 Ziff. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705 Ziff. II 102]
+[^61]: [AS 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 Anhang 4 Ziff. 53]
+[^62]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6123). Diese Änd. wurde im ganzen Erlass berücksichtigt.
