@@ -4,24 +4,20 @@ sr: "631.144.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1781_1781_1781"
 title: "Ordonnance du 23 août 1989 concernant les privilèges douaniers des missions diplomatiques à Berne et des postes consulaires en Suisse"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1781_1781_1781/20070501/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1781_1781_1781-20070501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1781_1781_1781/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1781_1781_1781-20220101-fr-xml-7.xml"
 format: "akn"
 ---
-
-[^1]¶ (Etat le 1<sup>er</sup> mai 2007)
-
-631.144.0<br>
 
 631.144.0
 
 Ordonnance <br>concernant les privilèges douaniers <br>des missions diplomatiques à Berne <br>et des postes consulaires en Suisse
 
-du 23 août 1989 (Etat le 1<sup>er</sup> mai 2007)
+du 23 août 1989 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 2, al. 2, 8, al. 1, let. a, et 130 de la loi du 18 mars 2005 sur les douanes[^2],[^3]
+vu les art. 2, al. 2, 8, al. 1, let. a, et 130 de la loi du 18 mars 2005 sur les douanes[^1],[^2]
 
 arrête:
 
@@ -29,11 +25,11 @@ arrête:
 
 ## Section 1 Privilèges des missions
 
-###### Art. 1 Etendue de la franchise
+###### Art. 1 Étendue de la franchise
 
 <sup>1</sup> Sont admis en franchise de redevances d’importation tous les objets destinés à l’usage officiel des missions diplomatiques à Berne.
 
-<sup>2</sup> Les objets admis en franchise ne peuvent pas être aliénés dans le délai de trois ans à compter du placement sous régime douanier sans que les redevances d’importation soient acquittées au préalable; la Direction générale des douanes peut, lorsque les circonstances justifient l’aliénation, accorder des allégements.[^4]
+<sup>2</sup> Les objets admis en franchise ne peuvent pas être aliénés dans le délai de trois ans à compter du placement sous régime douanier sans que les redevances d’importation soient acquittées au préalable; la Direction générale des douanes peut, lorsque les circonstances justifient l’aliénation, accorder des allégements.[^3]
 
 <sup>3</sup> Les al. 1 et 2 s’appliquent également aux motocycles, motocycles légers et cyclomoteurs.
 
@@ -43,27 +39,27 @@ arrête:
 
 Les envois doivent être adressés et destinés à l’une des missions diplomatiques ou à l’un de leurs services spéciaux (chancellerie, section consulaire, service commercial, service des affaires culturelles, etc.).
 
-###### Art. 3[^5] Envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse
+###### Art. 3[^4] Envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse
 
 <sup>1</sup> Sous réserve de l’al. 4, les envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse sont acheminés vers le bureau de douane de Berne. La demande de taxation en franchise doit être présentée à ce bureau de douane sur un formulaire de déclaration spécial.
 
 <sup>2</sup> Dans ce formulaire de déclaration, la mission indique la nature de l’envoi et en atteste la destination officielle par la signature du chef de mission ou de son représentant autorisé et par apposition du sceau de la mission.
 
-<sup>3</sup> A titre de justificatifs, on joindra au formulaire de déclaration spécial les documents de transport et les documents douaniers accompagnant l’envoi ainsi que les factures ou le bulletin de livraison établis par l’expéditeur.
+<sup>3</sup> À titre de justificatifs, on joindra au formulaire de déclaration spécial les documents de transport et les documents douaniers accompagnant l’envoi ainsi que les factures ou le bulletin de livraison établis par l’expéditeur.
 
 <sup>4</sup> Pour les envois ayant une autre destination que Berne, la mission peut, après avoir mentionné le bureau de douane d’entrée dans le formulaire de déclaration spécial, envoyer ce dernier pour approbation au bureau de douane de Berne, qui la transmet au bureau de douane concerné, en vue de l’admission en franchise.
 
 <sup>5</sup> Si le placement sous régime douanier d’un envoi ne souffre pas d’être différé quand bien même le formulaire de déclaration spécial fait défaut, l’envoi peut être taxé provisoirement. Il appartient à la mission destinataire de demander l’admission subséquente en franchise dans le délai de 60 jours, conformément aux al. 1 à 4.
 
-**Art. 4**[^6]
+###### Art. 4[^5]
 
-###### Art. 5[^7] Procédure simplifiée pour les envois d’imprimés
+###### Art. 5[^6] Procédure simplifiée pour les envois d’imprimés
 
 Les envois d’imprimés, de livres et de publications, expédiés en trafic postal et de courrier ou par fret aérien, adressés aux missions diplomatiques et destinés à leur usage exclusif, sont remis aux destinataires sans le formulaire de déclaration spécial mentionné à l’art. 3, al. 1.
 
 ## Section 2 Privilèges des agents diplomatiques
 
-###### Art. 6 Etendue de la franchise
+###### Art. 6 Étendue de la franchise
 
 <sup>1</sup> Les chefs de mission diplomatique ainsi que les membres de leur famille qui font partie de leur ménage ont droit à l’importation en franchise de tous les objets destinés à leur usage personnel (sauf les matériaux de construction).
 
@@ -76,13 +72,13 @@ Les membres du personnel diplomatique des missions ainsi que les membres de leur
 
 <sup>3</sup> L’importation en franchise du mobilier est subordonnée à la condition que l’ayant droit ait ses fonctions officielles en Suisse.
 
-<sup>4</sup> Les objets admis en franchise ne peuvent être aliénés dans le délai d’une année à compter du placement sous régime douanier, ni contre paiement ni gratuitement, sans que les redevances d’entrée soient acquittées au préalable. Le bureau de douane de Berne peut, lorsque les circonstances justifient l’aliénation, accorder des allégements. Les boissons alcooliques et les tabacs manufacturés ne peuvent être aliénés.[^8]
+<sup>4</sup> Les objets admis en franchise ne peuvent être aliénés dans le délai d’une année à compter du placement sous régime douanier, ni contre paiement ni gratuitement, sans que les redevances d’entrée soient acquittées au préalable. Le bureau de douane de Berne peut, lorsque les circonstances justifient l’aliénation, accorder des allégements. Les boissons alcooliques et les tabacs manufacturés ne peuvent être aliénés.[^7]
 
 <sup>5</sup> Les alinéas ci-devant s’appliquent également aux motocycles, motocycles légers et cyclomoteurs.
 
 <sup>6</sup> L’importation des autres véhicules à moteur et l’obtention de carburant exonéré de droits sont régies par les art. 24, 26, 30 et 31.
 
-###### Art. 7[^9] Procédure applicable aux envois
+###### Art. 7[^8] Procédure applicable aux envois
 
 <sup>1</sup> L’art. 3 est applicable aux envois adressés aux personnes mentionnées à l’art. 6, sous réserve des prescriptions qui suivent.
 
@@ -101,32 +97,32 @@ Les membres du personnel diplomatique qui revendiquent le droit à l’importati
 
 <sup>6</sup> Le droit à la vérification au sens de l’art. 36 de la loi du 18 mars 2005 sur les douanes est réservé.
 
-###### Art. 8 Procédure dans le trafic touristique[^10]
+###### Art. 8 Procédure dans le trafic touristique[^9]
 
 <sup>1</sup>
 
 La procédure ci-après est applicable, à l’importation, dans le trafic touristique:
 
 - a. pour les chefs de mission diplomatique ainsi que les membres de leur famille qui font partie de leur ménage: la franchise de droits est accordée pour tous les objets sur simple déclaration verbale;
-- b. pour les membres du personnel diplomatique des missions ainsi que les membres de leur famille qui font partie de leur ménage: les objets qui ne peuvent être admis en franchise selon les dispositions générales de la législation douanière sont taxés provisoirement ou acheminés en transit vers le bureau de douane de Berne. Les redevances d’entrée doivent être déposées. La franchise est accordée dès que l’ayant droit a remis au bureau de douane de Berne le formulaire de déclaration spécial portant sa signature, le visa du chef de mission ou de son représentant autorisé et le sceau de la mission.[^11]
+- b. pour les membres du personnel diplomatique des missions ainsi que les membres de leur famille qui font partie de leur ménage: les objets qui ne peuvent être admis en franchise selon les dispositions générales de la législation douanière sont taxés provisoirement ou acheminés en transit vers le bureau de douane de Berne. Les redevances d’entrée doivent être déposées. La franchise est accordée dès que l’ayant droit a remis au bureau de douane de Berne le formulaire de déclaration spécial portant sa signature, le visa du chef de mission ou de son représentant autorisé et le sceau de la mission.[^10]
 
-<sup>2</sup> Lorsque des ayants droit au sens de l’al. 1, let. b, savent par avance qu’ils achèteront, en cours de voyage, certains objets déterminés, le formulaire de déclaration spécial rempli, signé et visé peut être présenté pour approbation au bureau de douane de Berne avant le début du voyage. L’ayant droit remet alors ce formulaire de déclaration spécial au bureau de douane lors de l’importation des objets.[^12]
+<sup>2</sup> Lorsque des ayants droit au sens de l’al. 1, let. b, savent par avance qu’ils achèteront, en cours de voyage, certains objets déterminés, le formulaire de déclaration spécial rempli, signé et visé peut être présenté pour approbation au bureau de douane de Berne avant le début du voyage. L’ayant droit remet alors ce formulaire de déclaration spécial au bureau de douane lors de l’importation des objets.[^11]
 
-<sup>3</sup> Lors de l’importation d’objets par un mandataire des personnes mentionnées à l’al. 1 (chauffeur, etc.), la taxation a lieu conformément aux al. 1, let. b, et 2.[^13]
+<sup>3</sup> Lors de l’importation d’objets par un mandataire des personnes mentionnées à l’al. 1 (chauffeur, etc.), la taxation a lieu conformément aux al. 1, let. b, et 2.[^12]
 
 <sup>4</sup> Les chefs de mission diplomatique, les membres du personnel diplomatique, ainsi que les membres de leur famille qui font partie de leur ménage sont exemptés de l’inspection de leurs bagages personnels, à moins qu’il n’existe des motifs sérieux de croire que ces bagages contiennent des objets non destinés à l’usage officiel ou personnel ou encore dont l’importation ou l’exportation est interdite par la législation fédérale. L’inspection ne doit se faire qu’en présence du chef de mission, du membre du personnel diplomatique, du membre de la famille ou du représentant dûment autorisé.
 
 <sup>5</sup> L’octroi des facilités citées aux al. 1 à 4 est subordonné à la présentation de la carte de légitimation délivrée par le Département fédéral des affaires étrangères, à moins qu’il ne s’agisse de la première entrée en Suisse pour prise de fonctions.
 
-## Section 3 Privilèges des membres du personnel administratif et technique<br>des missions
+## Section 3 Privilèges des membres du personnel administratif et technique des missions
 
-###### Art. 9 Etendue de la franchise
+###### Art. 9 Étendue de la franchise
 
 <sup>1</sup> Les membres du personnel administratif et technique de nationalité étrangère qui sont transférés en Suisse pour y prendre leur fonction officielle ont droit, lors de leur première installation, à l’importation en franchise des effets de déménagement neufs ou usages ainsi que des denrées alimentaires, boissons alcooliques et tabacs destinés à leur usage personnel. Ils ne peuvent revendiquer cette facilité qu’une seule fois et dans un délai limite d’une année à partir de leur entrée en fonction.
 
 <sup>2</sup> L’admission en franchise est limitée aux quantités qui ne dépassent pas les besoins normaux de l’ayant droit et des membres de la famille qui font partie de son ménage.
 
-<sup>3</sup> Les objets admis en franchise ne peuvent être aliénés dans le délai d’une année à compter du placement sous régime douanier, ni contre paiement ni gratuitement, sans que les redevances d’entrée soient acquittées au préalable. Le bureau de douane de Berne peut, lorsque les circonstances justifient l’aliénation, accorder des allégements. Les boissons alcooliques et les tabacs manufacturés ne peuvent être aliénés.[^14]
+<sup>3</sup> Les objets admis en franchise ne peuvent être aliénés dans le délai d’une année à compter du placement sous régime douanier, ni contre paiement ni gratuitement, sans que les redevances d’entrée soient acquittées au préalable. Le bureau de douane de Berne peut, lorsque les circonstances justifient l’aliénation, accorder des allégements. Les boissons alcooliques et les tabacs manufacturés ne peuvent être aliénés.[^13]
 
 <sup>4</sup> Les alinéas ci-devant s’appliquent également aux motocycles, motocycles légers et cyclomoteurs.
 
@@ -138,7 +134,7 @@ La procédure ci-après est applicable, à l’importation, dans le trafic touri
 
 <sup>2</sup> Les envois ultérieurs doivent être annoncés au moment de l’importation du premier envoi sur une liste séparée et détaillée, appelée «liste de réserve». Ces envois doivent être importés dans le délai d’une année à compter de l’entrée en fonction de l’ayant droit. Les denrées alimentaires, boissons alcooliques et tabacs sont exclus de la liste de réserve.
 
-<sup>3</sup> Le droit à la vérification au sens de l’art. 36 de la loi du 18 mars 2005 sur les douanes est réservé. Si le bureau de douane entend vérifier l’envoi et que le destinataire souhaite que cela ait lieu à son domicile, il doit acquitter l’émolument prévu à cet effet.[^15]
+<sup>3</sup> Le droit à la vérification au sens de l’art. 36 de la loi du 18 mars 2005 sur les douanes est réservé. Si le bureau de douane entend vérifier l’envoi et que le destinataire souhaite que cela ait lieu à son domicile, il doit acquitter l’émolument prévu à cet effet.[^14]
 
 ## Section 4 Privilèges des membres du personnel de service des missions <br>et du personnel privé attaché aux chefs de mission
 
@@ -146,17 +142,17 @@ La procédure ci-après est applicable, à l’importation, dans le trafic touri
 
 <sup>1</sup> Les membres du personnel de service, ainsi que le personnel privé attaché aux chefs de mission qui sont transférés en Suisse pour prendre leur fonction officielle, peuvent importer en franchise les effets de déménagement et les véhicules à moteur qu’ils ont utilisés à l’étranger pendant au moins six mois et qu’ils continueront d’utiliser personnellement.
 
-<sup>2</sup> L’importation et la procédure sont régies par l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^16].[^17]
+<sup>2</sup> L’importation et la procédure sont régies par l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^15].[^16]
 
 # Chapitre 2 Postes consulaires en Suisse
 
 ## Section 1 Privilèges des postes consulaires
 
-###### Art. 12 Etendue de la franchise
+###### Art. 12 Étendue de la franchise
 
 <sup>1</sup> Les postes consulaires en Suisse dirigés par un fonctionnaire consulaire de carrière ont les mêmes privilèges et devoirs que les missions diplomatiques à Berne. L’art. 1 est applicable.
 
-<sup>2</sup> Sont admis en franchise de redevances d’importation le matériel officiel, le mobilier et les fournitures de bureau destinés aux postes consulaires dirigés par un fonctionnaire consulaire honoraire, à condition que ces objets soient livrés au poste consulaire par l’Etat d’envoi ou sur sa demande.
+<sup>2</sup> Sont admis en franchise de redevances d’importation le matériel officiel, le mobilier et les fournitures de bureau destinés aux postes consulaires dirigés par un fonctionnaire consulaire honoraire, à condition que ces objets soient livrés au poste consulaire par l’État d’envoi ou sur sa demande.
 
 <sup>3</sup> Les objets admis en franchise en vertu de l’al. 2 ne peuvent être aliénés sans que les redevances d’entrée soient acquittées au préalable.
 
@@ -164,7 +160,7 @@ La procédure ci-après est applicable, à l’importation, dans le trafic touri
 
 Les envois doivent être adressés et destinés à l’un des postes consulaires.
 
-###### Art. 14[^18] Envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse
+###### Art. 14[^17] Envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse
 
 <sup>1</sup> Sous réserve de l’al. 6, les envois entrant en Suisse par rail, par route, par air, par poste et en trafic de courrier ou sortant d’un entrepôt douanier ouvert suisse, d’un entrepôt suisse de marchandises de grande consommation ou d’un dépôt franc sous douane suisse sont acheminés vers le bureau de douane le plus proche du siège du poste consulaire destinataire. La demande de taxation en franchise doit être présentée à ce bureau de douane sur un formulaire de déclaration spécial.
 
@@ -172,15 +168,15 @@ Les envois doivent être adressés et destinés à l’un des postes consulaires
 
 <sup>3</sup> Avant d’être remis au bureau de douane, les formulaires de déclaration spéciaux pour les envois destinés aux postes consulaires sis en un autre lieu que Berne doivent être soumis, par l’intermédiaire de la mission diplomatique à Berne, à l’approbation du bureau de douane de Berne.
 
-<sup>4</sup> Les postes consulaires dont l’Etat n’a pas de mission diplomatique à Berne remettent les déclarations directement au bureau de douane de Berne.
+<sup>4</sup> Les postes consulaires dont l’État n’a pas de mission diplomatique à Berne remettent les déclarations directement au bureau de douane de Berne.
 
-<sup>5</sup> A titre de justificatifs, on joindra au formulaire de déclaration spécial les documents de transport et les documents douaniers accompagnant l’envoi ainsi que les factures ou le bulletin de livraison établis par l’expéditeur.
+<sup>5</sup> À titre de justificatifs, on joindra au formulaire de déclaration spécial les documents de transport et les documents douaniers accompagnant l’envoi ainsi que les factures ou le bulletin de livraison établis par l’expéditeur.
 
 <sup>6</sup> Pour les envois ayant une autre destination que le siège du poste consulaire, celui-ci peut, après avoir mentionné le bureau de douane d’entrée dans le formulaire de déclaration spécial, soumettre ce dernier, par l’intermédiaire de la mission diplomatique à Berne, à l’approbation du bureau de douane de Berne, qui le fait suivre au bureau de douane concerné en vue de l’admission en franchise.
 
 <sup>7</sup> Si le placement sous régime douanier d’un envoi ne souffre pas d’être différé quand bien même le formulaire de déclaration spécial fait défaut, l’envoi peut être taxé provisoirement. Il appartient au poste consulaire destinataire de demander l’admission subséquente en franchise dans le délai de 60 jours, conformément aux al. 1 à 5.
 
-###### Art. 15[^19]
+###### Art. 15[^18]
 
 ###### Art. 16 Procédure simplifiée pour envois d’imprimés
 
@@ -188,7 +184,7 @@ L’art. 5 est applicable par analogie.
 
 ## Section 2 Privilèges des fonctionnaires consulaires de carrière
 
-###### Art. 17 Etendue de la franchise
+###### Art. 17 Étendue de la franchise
 
 <sup>1</sup>
 
@@ -199,7 +195,7 @@ Les fonctionnaires consulaires de carrière de nationalité étrangère ainsi qu
 
 <sup>2</sup> L’importation en franchise du mobilier est subordonnée à la condition que l’ayant droit ait ses fonctions officielles en Suisse.
 
-<sup>3</sup> Les objets admis en franchise ne peuvent être aliénés dans le délai d’une année à compter du placement sous régime douanier, ni contre paiement ni gratuitement, sans que les redevances d’entrée soient acquittées au préalable. Le bureau de douane de Berne peut, lorsque les circonstances justifient l’aliénation, accorder des allégements. Les boissons alcooliques et les tabacs manufacturés ne peuvent être aliénés.[^20]
+<sup>3</sup> Les objets admis en franchise ne peuvent être aliénés dans le délai d’une année à compter du placement sous régime douanier, ni contre paiement ni gratuitement, sans que les redevances d’entrée soient acquittées au préalable. Le bureau de douane de Berne peut, lorsque les circonstances justifient l’aliénation, accorder des allégements. Les boissons alcooliques et les tabacs manufacturés ne peuvent être aliénés.[^19]
 
 <sup>4</sup> Les alinéas ci-devant s’appliquent également aux motocycles, motocycles légers et cyclomoteurs.
 
@@ -207,7 +203,7 @@ Les fonctionnaires consulaires de carrière de nationalité étrangère ainsi qu
 
 <sup>6</sup> Le présent article ne s’applique pas aux représentants consulaires honoraires. Les objets destinés à ces personnes sont soumis aux dispositions générales de la législation douanière.
 
-###### Art. 18[^21] Procédure applicable aux envois
+###### Art. 18[^20] Procédure applicable aux envois
 
 <sup>1</sup> La procédure applicable aux envois est régie par l’art. 14, sous réserve des alinéas qui suivent.
 
@@ -226,14 +222,14 @@ Les fonctionnaires consulaires de carrière qui revendiquent le droit à l’imp
 
 <sup>6</sup> Le droit à la vérification au sens de l’art. 36 de la loi du 18 mars 2005 sur les douanes est réservé.
 
-###### Art. 19 Procédure dans le trafic touristique[^22]
+###### Art. 19 Procédure dans le trafic touristique[^21]
 
 <sup>1</sup>
 
-Les procédures ci-après sont applicables à l’importation d’objets dans le trafic touristique par des fonctionnaires consulaires de carrière ainsi que par des membres de leur famille qui font partie de leur ménage:[^23]
+Les procédures ci-après sont applicables à l’importation d’objets dans le trafic touristique par des fonctionnaires consulaires de carrière ainsi que par des membres de leur famille qui font partie de leur ménage:[^22]
 
-- a.[^24] les objets qui ne peuvent être admis en franchise selon les dispositions générales de la législation douanière sont taxés provisoirement. Les redevances d’entrée doivent être déposées. La franchise est accordée dès que l’ayant droit a remis au bureau de douane de Berne, par l’entremise de la mission diplomatique à Berne ou par le poste consulaire s’il n’y a pas de mission diplomatique à Berne, le formulaire de déclaration spécial portant sa signature et le visa du chef de mission ou de son représentant autorisé ou du chef de poste consulaire ou de son représentant autorisé s’il n’y a pas de mission diplomatique à Berne, et muni du sceau officiel;
-- b.[^25] lorsque des ayants droit savent par avance qu’ils achèteront en cours de voyage des objets déterminés, le formulaire de déclaration spécial rempli, signé et visé peut être présenté pour approbation au bureau de douane de Berne avant le début du voyage. L’ayant droit remet alors ce formulaire de déclaration spécial au bureau de douane lors de l’importation des objets;
+- a.[^23] les objets qui ne peuvent être admis en franchise selon les dispositions générales de la législation douanière sont taxés provisoirement. Les redevances d’entrée doivent être déposées. La franchise est accordée dès que l’ayant droit a remis au bureau de douane de Berne, par l’entremise de la mission diplomatique à Berne ou par le poste consulaire s’il n’y a pas de mission diplomatique à Berne, le formulaire de déclaration spécial portant sa signature et le visa du chef de mission ou de son représentant autorisé ou du chef de poste consulaire ou de son représentant autorisé s’il n’y a pas de mission diplomatique à Berne, et muni du sceau officiel;
+- b.[^24] lorsque des ayants droit savent par avance qu’ils achèteront en cours de voyage des objets déterminés, le formulaire de déclaration spécial rempli, signé et visé peut être présenté pour approbation au bureau de douane de Berne avant le début du voyage. L’ayant droit remet alors ce formulaire de déclaration spécial au bureau de douane lors de l’importation des objets;
 - c. lors de l’importation d’objets par un mandataire des ayants droit (chauffeur, etc.), le dédouanement a lieu conformément aux let. a et b.
 
 <sup>2</sup> Les fonctionnaires consulaires de carrière et les membres de leur famille qui font partie de leur ménage sont exemptés de l’inspection de leurs bagages personnels, à moins qu’il n’existe des motifs sérieux de croire que ces bagages contiennent des objets non destinés à l’usage officiel ou personnel ou encore dont l’importation ou l’exportation est interdite par la législation fédérale. L’inspection ne peut avoir lieu qu’en présence du fonctionnaire consulaire ou du membre de sa famille intéressé.
@@ -242,7 +238,7 @@ Les procédures ci-après sont applicables à l’importation d’objets dans le
 
 ## Section 3 Privilèges des employés consulaires
 
-###### Art. 20 Etendue de la franchise
+###### Art. 20 Étendue de la franchise
 
 L’art. 9 est applicable aux employés consulaires de nationalité étrangère (personnes employées dans les services administratifs ou techniques de postes consulaires.)
 
@@ -260,7 +256,7 @@ L’art. 11 est applicable par analogie.
 
 ## Section 1 Véhicules à moteur
 
-###### Art. 23 Véhicules à moteur destinés aux missions diplomatiques à Berne <br>et aux postes consulaires en Suisse
+###### Art. 23 Véhicules à moteur destinés aux missions diplomatiques à Berne et aux postes consulaires en Suisse
 
 <sup>1</sup> Les missions diplomatiques à Berne, ainsi que les postes consulaires en Suisse dirigés par un fonctionnaire consulaire de carrière, bénéficient du droit d’importer ou d’acheter en franchise de droits des véhicules à moteur destinés à leur usage officiel.
 
@@ -272,11 +268,11 @@ L’art. 11 est applicable par analogie.
 
 <sup>2</sup> Les voitures de tourisme et les bateaux à moteur ne peuvent être aliénés durant une période de trois ans; les avions, durant une période illimitée.
 
-<sup>3</sup> La taxation à l’importation, la cession au sens de l’art. 27 ou la réexportation définitive d’un véhicule à moteur admis en franchise donnent immédiatement droit à l’importation ou à l’achat d’un nouveau véhicule exonéré de redevances.[^26]
+<sup>3</sup> La taxation à l’importation, la cession au sens de l’art. 27 ou la réexportation définitive d’un véhicule à moteur admis en franchise donnent immédiatement droit à l’importation ou à l’achat d’un nouveau véhicule exonéré de redevances.[^25]
 
-<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^27].[^28]
+<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^26].[^27]
 
-###### Art. 25 Véhicules destinés aux membres du personnel administratif et <br>technique des missions diplomatiques ainsi qu’aux employés<br>consulaires
+###### Art. 25 Véhicules destinés aux membres du personnel administratif et technique des missions diplomatiques ainsi qu’aux employés consulaires
 
 <sup>1</sup> Les personnes mentionnées aux art. 9 et 20 ont droit, à l’occasion de leur première installation en Suisse, à l’importation ou à l’achat en franchise d’une voiture de tourisme et d’un bateau à moteur destinés à leur usage personnel.
 
@@ -284,19 +280,19 @@ L’art. 11 est applicable par analogie.
 
 <sup>3</sup> Les véhicules ne peuvent être aliénés durant une période de trois ans.
 
-<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^29].[^30]
+<sup>4</sup> Les voitures de tourisme, bateaux à moteur et avions que le requérant a utilisés à l’étranger pendant au moins six mois avant son entrée en fonction en Suisse sont admis en franchise conformément à l’art. 14 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^28].[^29]
 
 ###### Art. 26 Procédure pour l’admission en franchise de véhicules à moteur
 
-<sup>1</sup> Les ayants droit qui, se fondant sur les art. 23 à 25, revendiquent la franchise pour un véhicule à moteur, doivent faire présenter par la mission diplomatique à Berne une demande écrite adressée au bureau de douane de Berne. Les postes consulaires dont l’Etat n’a pas de mission diplomatique à Berne présentent les demandes directement au bureau de douane de Berne.[^31]
+<sup>1</sup> Les ayants droit qui, se fondant sur les art. 23 à 25, revendiquent la franchise pour un véhicule à moteur, doivent faire présenter par la mission diplomatique à Berne une demande écrite adressée au bureau de douane de Berne. Les postes consulaires dont l’État n’a pas de mission diplomatique à Berne présentent les demandes directement au bureau de douane de Berne.[^30]
 
-<sup>2</sup> L’ayant droit doit s’engager, sur un formulaire spécial remis par le bureau de douane de Berne, à ne pas aliéner le véhicule en Suisse durant le délai fixé, ni à titre gratuit ni à titre onéreux, sans autorisation du bureau de douane de Berne et sans avoir acquitté préalablement les redevances d’importation.[^32]
+<sup>2</sup> L’ayant droit doit s’engager, sur un formulaire spécial remis par le bureau de douane de Berne, à ne pas aliéner le véhicule en Suisse durant le délai fixé, ni à titre gratuit ni à titre onéreux, sans autorisation du bureau de douane de Berne et sans avoir acquitté préalablement les redevances d’importation.[^31]
 
 <sup>3</sup> Les actes d’engagement concernant les véhicules à moteur destinés à l’usage officiel de la mission diplomatique ou du poste consulaire doivent être signés par le chef de la mission ou du poste consulaire ou par leurs représentants autorisés et être munis du sceau officiel. Les actes d’engagement pour les véhicules des postes consulaires et les véhicules personnels doivent être, en outre, visés par le chef de la mission diplomatique ou par son représentant autorisé et être munis du sceau officiel, à moins qu’il n’y ait pas de mission diplomatique à Berne.
 
 ###### Art. 27 Cession de véhicules à moteur
 
-<sup>1</sup> Les véhicules à moteur admis en franchise en vertu des art. 23 à 25 peuvent, avec l’assentiment du bureau de douane de Berne, être cédés sans paiement des redevances d’importation à une mission diplomatique, à un poste consulaire ou à une personne en droit de revendiquer, aux termes de la présente ordonnance, leur exonération douanière; l’acquéreur doit alors endosser par écrit les obligations du cédant. Pour les véhicules routiers et les bateaux admis en franchise en vertu des art. 23 à 25, l’acquéreur peut bénéficier de la fraction du délai de trois ans écoulée au moment de la transaction.[^33]
+<sup>1</sup> Les véhicules à moteur admis en franchise en vertu des art. 23 à 25 peuvent, avec l’assentiment du bureau de douane de Berne, être cédés sans paiement des redevances d’importation à une mission diplomatique, à un poste consulaire ou à une personne en droit de revendiquer, aux termes de la présente ordonnance, leur exonération douanière; l’acquéreur doit alors endosser par écrit les obligations du cédant. Pour les véhicules routiers et les bateaux admis en franchise en vertu des art. 23 à 25, l’acquéreur peut bénéficier de la fraction du délai de trois ans écoulée au moment de la transaction.[^32]
 
 <sup>2</sup>
 
@@ -306,7 +302,7 @@ Si le bénéficiaire est transféré officiellement à l’étranger, les véhic
 - b. 50 %avant l’expiration d’un délai de deux ans;
 - c. 25 %avant l’expiration d’un délai de trois ans.
 
-<sup>3</sup> ...[^34]
+<sup>3</sup> ...[^33]
 
 ###### Art. 28 Cessation des fonctions avec maintien du domicile en Suisse
 
@@ -329,13 +325,13 @@ Bénéficient de l’exonération des droits sur le carburant pour les véhicule
 - c. les postes consulaires en Suisse dirigés par un fonctionnaire consulaire de carrière;
 - d. les fonctionnaires consulaires de carrière.
 
-###### Art. 31[^35] Procédure pour l’obtention de carburant exonéré de droits
+###### Art. 31[^34] Procédure pour l’obtention de carburant exonéré de droits
 
 <sup>1</sup> Tout ayant droit désirant s’approvisionner en carburant en franchise doit être porteur d’une carte de carburant, délivrée sur demande par le bureau de douane de Berne.
 
 <sup>2</sup>
 
-Cette carte de carburant ne peut être délivrée qu’aux ayants droit qui s’engagent envers l’Administration fédérale des douanes, sur un formulaire spécial remis par le bureau de douane de Berne, à n’utiliser le carburant obtenu en franchise de droits que pour le véhicule à moteur spécifié dans l’engagement et servant:
+Cette carte de carburant ne peut être délivrée qu’aux ayants droit qui s’engagent envers l’Office fédéral de la douane et de la sécurité des frontières[^35], sur un formulaire spécial remis par le bureau de douane de Berne, à n’utiliser le carburant obtenu en franchise de droits que pour le véhicule à moteur spécifié dans l’engagement et servant:
 
 - a. soit à l’usage officiel de la mission diplomatique et du poste consulaire;
 - b. soit à l’usage exclusif de l’ayant droit ou à celui des membres de sa famille qui font partie de son ménage.
@@ -396,7 +392,7 @@ Par «membres de leur famille qui font partie de leur ménage», on entend des p
 
 Les personnes auxquelles le Département fédéral des affaires étrangères a délivré des cartes de légitimation sont tenues de les présenter aux autorités douanières, à leur demande. Le Département des affaires étrangères informe la Direction générale des douanes du genre de cartes en vigueur.
 
-###### Art. 39 Personnes de nationalité suisse et personnes de nationalité étrangère <br>ayant leur résidence permanente en Suisse
+###### Art. 39 Personnes de nationalité suisse et personnes de nationalité étrangère ayant leur résidence permanente en Suisse
 
 La présente ordonnance ne s’applique pas aux personnes de nationalité suisse et à celles de nationalité étrangère qui ont leur résidence permanente en Suisse.
 
@@ -416,7 +412,7 @@ Le Département fédéral des affaires étrangères et la Direction générale d
 
 <sup>1</sup> Les missions diplomatiques et les postes consulaires, ainsi que leur personnel, bénéficient des privilèges douaniers prévus respectivement dans la convention de Vienne du 18 avril 1961[^41] sur les relations diplomatiques et la convention de Vienne du 24 avril 1963[^42] sur les relations consulaires.
 
-<sup>2</sup> Les allégements mentionnés dans la présente ordonnance qui vont au-delà de ce que prévoient les Conventions précitées sont accordés aux missions diplomatiques et aux postes consulaires, ainsi qu’à leur personnel, à la condition que l’Etat tiers applique la réciprocité.
+<sup>2</sup> Les allégements mentionnés dans la présente ordonnance qui vont au-delà de ce que prévoient les Conventions précitées sont accordés aux missions diplomatiques et aux postes consulaires, ainsi qu’à leur personnel, à la condition que l’État tiers applique la réciprocité.
 
 ###### Art. 44 Application des dispositions de la législation douanière
 
@@ -426,52 +422,52 @@ En tant que la présente ordonnance n’en dispose pas autrement, les dispositio
 
 ###### Art. 45[^43] Exécution
 
-L’Administration fédérale des douanes exécute la présente ordonnance.
+L’Office fédéral de la douane et de la sécurité des frontières exécute la présente ordonnance.
 
 ###### Art. 46 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1990.
 
-[^1]: RO 1989 1781
-[^2]: RS 631.0
-[^3]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^4]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^5]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^6]: Abrogé par le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RS 631.01).
-[^7]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^8]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^9]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^10]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^11]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^12]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^13]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^14]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^15]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^16]: RS 631.01
-[^17]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^18]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^19]: Abrogé par le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RS 631.01).
-[^20]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^21]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^22]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^23]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^24]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^25]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^26]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^27]: RS 631.01
-[^28]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^29]: RS 631.01
-[^30]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^31]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^32]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^33]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^34]: Abrogé par le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RS 631.01).
-[^35]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^36]: RS 0.191.01, 0.191.02
-[^37]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^38]: Introduit par le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
-[^39]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
+[^1]: RS 631.0
+[^2]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^3]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^4]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^5]: Abrogé par l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1469).
+[^6]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^7]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^8]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^9]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^10]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^11]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^12]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^13]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^14]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^15]: RS 631.01
+[^16]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^17]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^18]: Abrogé par l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1469).
+[^19]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^20]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^21]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^22]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^23]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^24]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^25]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^26]: RS 631.01
+[^27]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^28]: RS 631.01
+[^29]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^30]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^31]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^32]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^33]: Abrogé par l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1469).
+[^34]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^35]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^36]: RS 0.191.01,0.191.02
+[^37]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^38]: Introduit par l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^39]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^40]: RS 210
 [^41]: RS 0.191.01
 [^42]: RS 0.191.02
-[^43]: Nouvelle teneur selon le ch. 13 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RS 631.01).
+[^43]: Nouvelle teneur selon l’annexe 4 ch. 13 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
