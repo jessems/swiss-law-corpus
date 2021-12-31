@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/6451/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/6979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la gestion des déchets
 
 (RGD)
 
-du 20.01.1998 (version entrée en vigueur le 01.01.2020)
+du 20.01.1998 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -120,29 +120,17 @@ Arrête:
 
 <sup>2</sup> Elle peut assortir cette dernière de charges et conditions relatives à l'exploitation et à la durée de l'autorisation.
 
-# 3 Dispositions pénales
+# 3 …
 
 ###### Art. 13 …
 
 ###### Art. 14 …
 
-###### Art. 14a Montant forfaitaire des amendes d'ordre (art. 36a al. 4 LGD)
+###### Art. 14a …
 
-<sup>1</sup> Le montant forfaitaire des amendes d'ordre est fixé à 50 francs pour les petits déchets isolés tels que mégot, chewing-gum, reste de repas, papier, emballage, canette, bouteille.
+###### Art. 14b …
 
-<sup>2</sup> Le montant forfaitaire des amendes d'ordre est fixé à 150 francs pour un ensemble de petits déchets tels que mégots, chewing-gums, restes de repas, papiers, emballages, canettes, bouteilles, d'un volume total allant jusqu'à 17 litres.
-
-<sup>3</sup> Le présent règlement ne s'applique pas aux mineur‑e‑s de moins de 15 ans conformément à l'article 24 al. 1 de la loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs et à l'article 4 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
-
-###### Art. 14b Délégation de compétence – Principe
-
-<sup>1</sup> Sous réserve des dispositions particulières prévues par le présent règlement, la délégation, aux communes, de la compétence de percevoir des amendes d'ordre sur la base de la loi sur la gestion des déchets et du présent règlement s'opère selon l'arrêté concernant la délégation, aux communes, de la compétence d'infliger des amendes d'ordre, applicable par analogie.
-
-###### Art. 14c Délégation de compétence – Dispositions particulières
-
-<sup>1</sup> Les agents et agentes communaux chargés de percevoir des amendes d'ordre en application du présent règlement portent un uniforme ou, à tout le moins, un signe distinctif.
-
-<sup>2</sup> Lors de l'examen des demandes de délégation formulées par les communes, la Direction de la sécurité et de la justice consulte la Direction de l'aménagement, de l'environnement et des constructions avant de les transmettre au Conseil d'Etat.
+###### Art. 14c …
 
 # 4 Dispositions finales
 
@@ -150,9 +138,9 @@ Arrête:
 
 ###### Art. 15a Droit transitoire relatif à la modification du 10 décembre 2019
 
-<sup>1</sup> Les communes bénéficiant, à la date d'entrée en vigueur de la modification du 10 décembre 2019 du présent règlement, d'une délégation de compétence, au sens de l'arrêté concernant la délégation, aux communes, de la compétence d'infliger des amendes d'ordre, sont habilitées à infliger les amendes d'ordre en lien avec la loi sur la gestion des déchets et le présent règlement.
+<sup>1</sup> Les communes bénéficiant, à la date d'entrée en vigueur de la modification du 10 décembre 2019 du présent règlement, d'une délégation de compétence au sens de la LCAO, sont habilitées à infliger les amendes d'ordre en lien avec la loi sur la gestion des déchets et le présent règlement, jusqu'au renouvellement de la délégation octroyée.
 
-<sup>2</sup> Les agents et agentes préposés à la perception des amendes d'ordre ayant déjà suivi la formation obligatoire prévue par l'article 5 al. 2 de l'arrêté du 20 septembre 1993 concernant la délégation, aux communes, de la compétence d'infliger des amendes d'ordre sont dispensés de la formation obligatoire jusqu'au renouvellement de la délégation octroyée.
+<sup>2</sup> Les agents et agentes préposés à la perception des amendes d'ordre ayant déjà suivi la formation obligatoire prévue par l'article 12 al. 1 let. b de la LCAO sont dispensés de la formation obligatoire jusqu'au renouvellement de la délégation octroyée.
 
 ###### Art. 16 …
 
@@ -195,6 +183,12 @@ BL/AGS 1998 f 25 / d 25
 | 10.12.2019 | Art. 14b | introduit | 01.01.2020 | 2020_001 |
 | 10.12.2019 | Art. 14c | introduit | 01.01.2020 | 2020_001 |
 | 31.01.2020 | Art. 15a | introduit | 01.01.2020 | 2020_012 |
+| 23.11.2021 | Section 3 | abrogé | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 14a | abrogé | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 14b | abrogé | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 14c | abrogé | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 15a al. 1 | modifié | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 15a al. 2 | modifié | 01.01.2022 | 2021_148 |
 
 # Tableau des modifications – Par article
 
@@ -213,11 +207,17 @@ BL/AGS 1998 f 25 / d 25
 | Art. 9 | modifié | 01.12.2009 | 01.01.2010 | 2009_133 |
 | Art. 9 | abrogé | 04.06.2013 | 01.07.2013 | 2013_041 |
 | Section 3 | modifié | 10.12.2019 | 01.01.2020 | 2020_001 |
+| Section 3 | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 13 | abrogé | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
 | Art. 14 | abrogé | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 14a | introduit | 10.12.2019 | 01.01.2020 | 2020_001 |
+| Art. 14a | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 14b | introduit | 10.12.2019 | 01.01.2020 | 2020_001 |
+| Art. 14b | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 14c | introduit | 10.12.2019 | 01.01.2020 | 2020_001 |
+| Art. 14c | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 15a | introduit | 31.01.2020 | 01.01.2020 | 2020_012 |
+| Art. 15a al. 1 | modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 15a al. 2 | modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 16 | abrogé | 04.06.2013 | 01.07.2013 | 2013_041 |
 | Section A1 | abrogé | 15.11.1999 | 01.01.2000 | BL/AGS 1999 f 426 / d 435 |
