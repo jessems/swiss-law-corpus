@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "fr"
-version: "2019-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2852/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la planification et le financement des soins de longue durée
 
-du 15.10.2014 (état 01.04.2019)
+du 15.10.2014 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais,
 
@@ -171,6 +171,8 @@ ordonne:
 ###### Art. 15 Participation des assurés pour les soins
 
 <sup>1</sup> La participation pour les soins dispensés en EMS et dans les lits d'attente hospitaliers est définie dans l'article 19 LSLD en tenant compte de la fortune nette imposable déterminante pour le financement des soins de l'assuré. L'article 33 de la présente ordonnance demeure réservé.
+
+<sup>2</sup> Pour les hospices de soins palliatifs, il n'y a pas de participation des assurés. \*
 
 ###### Art. 16 Détermination de la fortune nette imposable déterminante pour le financement des soins
 
@@ -491,10 +493,12 @@ RCV BO/Abl. 43/2014
 |---|---|---|---|---|
 | 15.10.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 43/2014 |
 | 03.04.2019 | 01.04.2019 | Art. 18 al. 1 | modifié | RO/AGS 2019-039 |
+| 24.11.2021 | 01.01.2022 | Art. 15 al. 2 | introduit | RO/AGS 2021-153 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.10.2014 | 01.01.2015 | première version | BO/Abl. 43/2014 |
+| Art. 15 al. 2 | 24.11.2021 | 01.01.2022 | introduit | RO/AGS 2021-153 |
 | Art. 18 al. 1 | 03.04.2019 | 01.04.2019 | modifié | RO/AGS 2019-039 |

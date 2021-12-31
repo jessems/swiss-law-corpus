@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.10"
 title: "Verordnung über die Planung und die Finanzierung der Langzeitpflege"
 lang: "de"
-version: "2019-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2852/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.10/versions/2982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Planung und die Finanzierung der Langzeitpflege
 
-vom 15.10.2014 (Stand 01.04.2019)
+vom 15.10.2014 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis,
 
@@ -171,6 +171,8 @@ verordnet:
 ###### Art. 15 Beteiligung der Versicherten an der Pflege
 
 <sup>1</sup> Gemäss Artikel 19 des Langzeitpflegegesetzes ist das steuerbare Reinvermögen massgebend für die Bestimmung der Beteiligung der Versicherten an der Finanzierung von Pflegeleistungen in Pflegeheimen und in Wartebetten im Spital. Artikel 33 der vorliegenden Verordnung bleibt vorbehalten.
+
+<sup>2</sup> Für die Hospize für Palliative Care gibt es keine Beteiligung der versicherten Personen. \*
 
 ###### Art. 16 Festlegung des massgebenden steuerbaren Reinvermögens für die Pflegefinanzierung
 
@@ -491,10 +493,12 @@ CSW BO/Abl. 43/2014
 |---|---|---|---|---|
 | 15.10.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 43/2014 |
 | 03.04.2019 | 01.04.2019 | Art. 18 Abs. 1 | geändert | RO/AGS 2019-039 |
+| 24.11.2021 | 01.01.2022 | Art. 15 Abs. 2 | eingefügt | RO/AGS 2021-153 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.10.2014 | 01.01.2015 | Erstfassung | BO/Abl. 43/2014 |
+| Art. 15 Abs. 2 | 24.11.2021 | 01.01.2022 | eingefügt | RO/AGS 2021-153 |
 | Art. 18 Abs. 1 | 03.04.2019 | 01.04.2019 | geändert | RO/AGS 2019-039 |
