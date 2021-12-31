@@ -4,8 +4,8 @@ sr: "631.051"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/256"
 title: "Verordnung vom 18. Oktober 2006 über die Wohlfahrtskasse des Zollpersonals"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/256/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2007-256-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/256/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-256-20220101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Wohlfahrtskasse des Zollpersonals
 
-vom 18. Oktober 2006 (Stand am 1. Januar 2018)
+vom 18. Oktober 2006 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -27,7 +27,7 @@ verordnet:
 
 <sup>1</sup> Die Wohlfahrtskasse des Zollpersonals (Wohlfahrtskasse) ist ein Spezialfonds des Bundes. Ihr Vermögen stellt zweckgebundenes Eigentum der Schweizerischen Eidgenossenschaft dar.
 
-<sup>2</sup> Zweck der Wohlfahrtskasse ist es, die soziale Lage des Personals der Eidgenössischen Zollverwaltung (EZV) und seiner Familien zu verbessern, insbesondere nicht grob verschuldete finanzielle Schwierigkeiten zu lindern.[^2]
+<sup>2</sup> Zweck der Wohlfahrtskasse ist es, die soziale Lage des Bundesamts für Zoll und Grenzsicherheit (BAZG)[^2] und seiner Familien zu verbessern, insbesondere nicht grob verschuldete finanzielle Schwierigkeiten zu lindern.[^3]
 
 ###### Art. 2 Finanzielle Leistungen
 
@@ -38,7 +38,7 @@ Die Wohlfahrtskasse erbringt finanzielle Leistungen in Form von:
 - c. Krankheitskostenbeiträgen an Leistungsempfängerinnen und -empfänger und ihre Angehörigen;
 - d. Beiträgen für weitere von der Kommission (Art. 7 Bst. a) als unterstützungswürdig erachtete Zwecke.
 
-###### Art. 3[^3] Ferienwohnungen
+###### Art. 3[^4] Ferienwohnungen
 
 Die Wohlfahrtskasse kann Ferienwohnungen zu günstigen Bedingungen zur Verfügung stellen. Der Betrieb der Ferienwohnungen muss kostendeckend sein.
 
@@ -48,11 +48,11 @@ Die Wohlfahrtskasse kann Ferienwohnungen zu günstigen Bedingungen zur Verfügun
 
 Leistungen der Wohlfahrtskasse können auf Gesuch hin erhalten:
 
-- a.[^4] Personen, die bei der EZV unbefristet und mit einem Beschäftigungsgrad von mindestens 50 Prozent angestellt sind;
+- a.[^5] Personen, die beim BAZG unbefristet und mit einem Beschäftigungsgrad von mindestens 50 Prozent angestellt sind;
 - b. ausnahmsweise auch Personen, die befristet oder mit einem Beschäftigungsgrad von weniger als 50 Prozent angestellt sind;
 - c. Pensionierte sowie Witwen, Witwer und Waisen, sofern die Verhältnisse es rechtfertigen.
 
-<sup>1bis</sup> Leistungen nach Artikel 3 können auf Gesuch hin zusätzlich zu den Personen nach Absatz 1 Mitarbeiterinnen und Mitarbeiter von Behörden und Organisationen erhalten, welche öffentlich-rechtliche Aufgaben erfüllen und für Leistungen nach Artikel 3 Gegenrecht gewähren.[^5]
+<sup>1bis</sup> Leistungen nach Artikel 3 können auf Gesuch hin zusätzlich zu den Personen nach Absatz 1 Mitarbeiterinnen und Mitarbeiter von Behörden und Organisationen erhalten, welche öffentlich-rechtliche Aufgaben erfüllen und für Leistungen nach Artikel 3 Gegenrecht gewähren.[^6]
 
 <sup>2</sup>
 
@@ -65,7 +65,7 @@ Finanzielle Leistungen werden nur an Personen ausgerichtet, die:
 
 <sup>1</sup> Die Wohlfahrtskasse richtet ihre Leistungen nach sozialen Gesichtspunkten aus und achtet auf wirksamen und wirtschaftlichen Einsatz.
 
-<sup>2</sup> …[^6]
+<sup>2</sup> ...[^7]
 
 ###### Art. 6 Herkunft der Mittel und Rechnungsführung
 
@@ -97,9 +97,9 @@ Die Kommission besteht aus:
 - b. vier Mitgliedern;
 - c. vier Ersatzmitgliedern.
 
-<sup>2</sup> Die Oberzolldirektorin oder der Oberzolldirektor bestimmt die Präsidentin oder den Präsidenten, zwei Mitglieder und zwei Ersatzmitglieder und bezeichnet eines der beiden Mitglieder als Vizepräsidentin oder Vizepräsidenten.[^7]
+<sup>2</sup> Die Oberzolldirektorin oder der Oberzolldirektor bestimmt die Präsidentin oder den Präsidenten, zwei Mitglieder und zwei Ersatzmitglieder und bezeichnet eines der beiden Mitglieder als Vizepräsidentin oder Vizepräsidenten.[^8]
 
-<sup>3</sup> Die Sozialpartner bestimmen zwei Mitglieder und zwei Ersatzmitglieder.[^8]
+<sup>3</sup> Die Sozialpartner bestimmen zwei Mitglieder und zwei Ersatzmitglieder.[^9]
 
 <sup>4</sup> Die Mitglieder und Ersatzmitglieder werden für eine Amtsdauer von vier Jahren bestimmt. Die Amtszeit ist auf zwölf Jahre beschränkt.
 
@@ -113,35 +113,35 @@ Die Kommission:
 - b. entscheidet über die Verwendung der Mittel, soweit sie diese Kompetenz nicht an das Sekretariat delegiert hat;
 - c. erlässt eine Geschäftsordnung und weitere Ausführungsbestimmungen;
 - d. erstellt das Budget, den Geschäftsbericht und die Jahresrechnung;
-- e.[^9] beantragt der Oberzolldirektorin oder dem Oberzolldirektor jährlich die erforderlichen Mittel für die finanziellen Leistungen nach Artikel 6 Absatz 1 Buchstabe a.
+- e.[^10] beantragt der Oberzolldirektorin oder dem Oberzolldirektor jährlich die erforderlichen Mittel für die finanziellen Leistungen nach Artikel 6 Absatz 1 Buchstabe a.
 
-<sup>2</sup> Im Geschäftsbericht weist die Kommission den Umfang und den Wert der im Berichtsjahr über die Wohlfahrtskasse erbrachten Leistungen aus.[^10]
+<sup>2</sup> Im Geschäftsbericht weist die Kommission den Umfang und den Wert der im Berichtsjahr über die Wohlfahrtskasse erbrachten Leistungen aus.[^11]
 
 <sup>3</sup> Gesuchstellerinnen und Gesuchsteller können verlangen, dass ihr Gesuch der Kommission zum Entscheid unterbreitet wird, wenn das Sekretariat dem Gesuch nicht oder nur teilweise entsprochen hat.
 
-<sup>4</sup> Die Geschäftsordnung, der Geschäftsbericht und die Jahresrechnung bedürfen der Genehmigung durch das Eidgenössische Finanzdepartement (EFD). Das Budget bedarf der Genehmigung durch die Oberzolldirektorin oder den Oberzolldirektor.[^11]
+<sup>4</sup> Die Geschäftsordnung, der Geschäftsbericht und die Jahresrechnung bedürfen der Genehmigung durch das Eidgenössische Finanzdepartement (EFD). Das Budget bedarf der Genehmigung durch die Oberzolldirektorin oder den Oberzolldirektor.[^12]
 
 ###### Art. 10 Aufgaben des Sekretariats
 
 Das Sekretariat führt die Geschäfte der Wohlfahrtskasse im Auftrag der Kommission und nach deren Geschäftsordnung.
 
-###### Art. 11[^12] Personal- und Verwaltungskosten
+###### Art. 11[^13] Personal- und Verwaltungskosten
 
-<sup>1</sup> Die EZV stellt für die Wahrnehmung der Aufgaben nach den Artikeln 2 und 13 das erforderliche Personal unentgeltlich zur Verfügung und trägt die damit verbundenen Verwaltungskosten.
+<sup>1</sup> Das BAZG stellt für die Wahrnehmung der Aufgaben nach den Artikeln 2 und 13 das erforderliche Personal unentgeltlich zur Verfügung und trägt die damit verbundenen Verwaltungskosten.
 
 <sup>2</sup> Sämtliche Kosten für die Wahrnehmung der Aufgaben nach Artikel 3 werden ausschliesslich mit den Einnahmen aus der Vermietung der Ferienwohnungen gedeckt.
 
 ###### Art. 12 Vermögensverwaltung
 
-<sup>1</sup> Das Barvermögen der Wohlfahrtskasse wird von der Eidgenössischen Finanzverwaltung separat verwaltet (Art. 52 Abs. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005[^13]).
+<sup>1</sup> Das Barvermögen der Wohlfahrtskasse wird von der Eidgenössischen Finanzverwaltung separat verwaltet (Art. 52 Abs. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005[^14]).
 
-<sup>2</sup> Die Verzinsung des Barvermögens der Wohlfahrtskasse richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung vom 5. April 2006[^14].
+<sup>2</sup> Die Verzinsung des Barvermögens der Wohlfahrtskasse richtet sich nach Artikel 70 Absatz 2 der Finanzhaushaltverordnung vom 5. April 2006[^15].
 
 <sup>3</sup> Verkauft der Bund Häuser oder Wohnungen, die er der Wohlfahrtskasse vermietet hat, so schreibt er ihr einen angemessenen Teil der Kosten für Grossunterhalt und Ausbau gut, welche sie anstelle des Bundes aufgewendet hat.
 
 ###### Art. 13 Revisionsstelle
 
-<sup>1</sup> Revisionsstelle ist die Sektion «Interne Revision» der EZV.[^15]
+<sup>1</sup> Revisionsstelle ist die Sektion «Interne Revision» des BAZG.[^16]
 
 <sup>2</sup>
 
@@ -149,8 +149,9 @@ Die Revisionsstelle:
 
 - a. prüft, ob Buchführung und Jahresrechnung den gesetzlichen Vorschriften, der Geschäftsordnung der Wohlfahrtskasse und den weiteren Ausführungsbestimmungen entsprechen;
 - b. kann Einsicht in alle erforderlichen Unterlagen nehmen und bei den Organen der Wohlfahrtskasse mündliche und schriftliche Auskünfte einholen;
-- c.[^16] erstattet der Kommission, der Oberzolldirektorin oder dem Oberzolldirektor und dem EFD über die Ergebnisse der Prüfung Bericht.
-- [tab] <sup>3</sup> Die Finanzaufsicht der Eidgenössischen Finanzkontrolle bleibt vorbehalten.
+- c.[^17] erstattet der Kommission, der Direktorin oder dem Direktor des BAZG und dem EFD über die Ergebnisse der Prüfung Bericht.
+
+<sup>3</sup> Die Finanzaufsicht der Eidgenössischen Finanzkontrolle bleibt vorbehalten.
 
 # 3. Abschnitt: Schlussbestimmungen
 
@@ -163,13 +164,13 @@ Mit dem Inkrafttreten dieser Verordnung wird das Barvermögen der Wohlfahrtskass
 - a. die Leistungen nach Artikel 6 Absatz 1 Buchstabe a;
 - b. die Leistungen nach Artikel 6 Absatz 1 Buchstabe b.
 
-<sup>2</sup> Die Eröffnungsbilanz wird dem EFD zur Genehmigung vorgelegt.[^17]
+<sup>2</sup> Die Eröffnungsbilanz wird dem EFD zur Genehmigung vorgelegt.[^18]
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Juli 1992[^18] über die Wohlfahrtskasse des Zollpersonals wird aufgehoben.
+Die Verordnung vom 1. Juli 1992[^19] über die Wohlfahrtskasse des Zollpersonals wird aufgehoben.
 
-###### Art. 15a[^19] Übergangsbestimmung zur Änderung vom 1. Dezember 2017
+###### Art. 15a[^20] Übergangsbestimmung zur Änderung vom 1. Dezember 2017
 
 Die Mitglieder der Kommission, die vor Inkrafttreten der Änderung vom 1. Dezember 2017 ernannt oder bestimmt worden sind, bleiben bis zum Ablauf der Amtsdauer im Amt.
 
@@ -178,21 +179,22 @@ Die Mitglieder der Kommission, die vor Inkrafttreten der Änderung vom 1. Dezemb
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 [^1]: SR 631.0
-[^2]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^3]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
 [^4]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
-[^5]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
-[^6]: Aufgehoben durch Ziff. I der V vom 1. Dez. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7531).
-[^7]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^5]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^6]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^7]: Aufgehoben durch Ziff. I der V vom 1. Dez. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7531).
 [^8]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
-[^9]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
-[^10]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^9]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^10]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
 [^11]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
 [^12]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
-[^13]: SR 611.0
-[^14]: SR 611.01
-[^15]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^13]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^14]: SR 611.0
+[^15]: SR 611.01
 [^16]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
 [^17]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
-[^18]: [AS 1992 1330]
-[^19]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^18]: Fassung gemäss Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
+[^19]: [AS 1992 1330]
+[^20]: Eingefügt durch Ziff. I der V vom 1. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7531).
