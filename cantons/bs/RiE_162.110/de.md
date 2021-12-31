@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2021-07-15"
-source: "https://www.lexfind.ch/tolv/207680/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/223265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Personalreglement
 RiE 162.110
 
 Personalreglement
-Vom 16. Juli 2002 (Stand 15. Juli 2021)
+Vom 16. Juli 2002 (Stand 1. Januar 2022)
 Der Gemeinderat Riehen
 erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002 1) folgendes Reglement:
 
@@ -113,6 +113,23 @@ Unterlagen mit Personendaten sind bei Nichtanstellung zurückzugeben oder zu ver
 Die Verwaltungsleiterin oder der Verwaltungsleiter regelt gemeinsam mit der Leitung des Fachbereichs Personal die Aufbewahrung von Personalakten und das Zugriffsrecht in einer Richtlinie. 6)
 1
 
+§ 5b 7)
+
+Schutz vor Diskriminierungen und sexuellen Belästigungen
+
+Alle Mitarbeiterinnen und Mitarbeiter mit einem Arbeitseinsatz bei der Gemeinde Riehen haben ein
+Recht auf Schutz ihrer persönlichen Integrität am Arbeitsplatz. Diskriminierungen, Mobbing und se xuelle Belästigungen werden von der Arbeitgeberin nicht geduldet.
+2
+Die Arbeitgeberin sorgt mit geeigneten Informations-, Schulungs- und Präventionsmassnahmen für
+ein Arbeitsklima, das Diskriminierungen, Mobbing und sexuelle Belästigungen am Arbeitsplatz nicht
+aufkommen lässt.
+3
+Führungsverantwortliche sind in ihrem Zuständigkeitsbereich für eine diskriminierungs- und belästigungsfreie Arbeitsatmosphäre verantwortlich.
+4
+Die Verwaltungsleiterin oder der Verwaltungsleiter regelt in Richtlinien den Schutz der persönlichen
+Integrität und das interne Verfahren bei Vorfällen im Zusammenhang mit Mobbing oder sexueller Belästigung.
+1
+
 II. Anstellung, Stellenwechsel und Beförderung
 § 6
 
@@ -129,18 +146,7 @@ Bei Teilzeitstellen mit kleinem Pensum und bei befristeten Arbeitsverträgen kan
 
 Anstellungsinstanz
 
-Der Gemeinderat entscheidet über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekre tärs, der Abteilungsleitenden sowie der Leitungen der Stabsstellen. 7)
-2
-Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Generalsekretärin oder der Generalsekretär entscheiden in ihrem Zuständigkeitsbereich über die Begründung, Änderung und Beendigung
-der Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter, welche direkt den Abteilungsleitenden
-und den Leitungen der Stabsstellen unterstellt sind. Bei der Anstellung, Änderung oder Beendigung
-von Arbeitsverhältnissen von Mitarbeiterinnen und Mitarbeitern, welche eine Kostenstelle leiten oder
-als Produktverantwortliche tätig sind, ist die Zustimmung des zuständigen Mitglieds des Gemeinderats
-notwendig. 8)
-3
-Die Abteilungsleitenden entscheiden über die Begründung, Änderung und Beendigung der Arbeits verhältnisse des übrigen Personals der Verwaltung. 9)
-4
-Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorgesetzten der betroffenen Mitarbeiterinnen und Mitarbeiter sowie der Leitung des Fachbereichs Personal. 10)
+Der Gemeinderat entscheidet über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse der Verwaltungsleiterin oder des Verwaltungsleiters, der Generalsekretärin oder des Generalsekre tärs, der Abteilungsleitenden sowie der Leitungen der Stabsstellen. 8)
 1
 
 4)
@@ -148,24 +154,32 @@ Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorge
 6)
 7)
 8)
-9)
-10)
 
 § 4 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
 § 5a eingefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
 Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
 Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-§ 7 Abs. 4 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
 
 2
 
 Personalreglement
 
-§ 8
-
 RiE 162.110
+
+Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Generalsekretärin oder der Generalsekretär entscheiden in ihrem Zuständigkeitsbereich über die Begründung, Änderung und Beendigung
+der Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter, welche direkt den Abteilungsleitenden
+und den Leitungen der Stabsstellen unterstellt sind. Bei der Anstellung, Änderung oder Beendigung
+von Arbeitsverhältnissen von Mitarbeiterinnen und Mitarbeitern, welche eine Kostenstelle leiten oder
+als Produktverantwortliche tätig sind, ist die Zustimmung des zuständigen Mitglieds des Gemeinderats
+notwendig. 9)
+3
+Die Abteilungsleitenden entscheiden über die Begründung, Änderung und Beendigung der Arbeits verhältnisse des übrigen Personals der Verwaltung. 10)
+4
+Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorgesetzten der betroffenen Mitarbeiterinnen und Mitarbeiter sowie der Leitung des Fachbereichs Personal. 11)
+2
+
+§ 8
 
 Vertrauensärztliche Untersuchung
 
@@ -197,16 +211,40 @@ Vorbehalten bleibt die Anordnung einer vertrauensärztlichen Untersuchung zum Ab
 
 § 9
 
-Strafregisterauszug
+Strafregisterauszüge 12)
 
 Die Anstellungsinstanz verlangt vor der Anstellung einer Mitarbeiterin oder eines Mitarbeiters einen
-Auszug aus dem massgeblichen Strafregister.
-2
-Auszüge aus den massgeblichen Strafregistern werden während des Arbeitsverhältnisses verlangt,
-wenn ein begründeter Verdacht auf eine strafbare Handlung besteht oder die Arbeitnehmerin oder der
-Arbeitnehmer auf zulässige Fragen der Anstellungsinstanz nach Vorstrafen möglicherweise unrichtige
-Auskünfte erteilt hat.
+aktuellen Privatauszug aus dem massgeblichen Strafregister. 13)
+1bis
+Von Stellenbewerberinnen und Stellenbewerbern, die sich für eine Tätigkeit bewerben, die einen re gelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst, verlangt die Anstellungsinstanz einen aktuellen Privat- und Sonderprivatauszug aus dem massgeblichen Strafregister. Dies gilt auch im Rahmen eines Funktionswechsels oder bei einer Änderung
+der bisherigen Funktion. 14)
 1
+
+9)
+10)
+11)
+12)
+13)
+14)
+
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+§ 7 Abs. 4 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+
+3
+
+Personalreglement
+
+RiE 162.110
+
+Privat- und Sonderprivatauszüge werden während des Arbeitsverhältnisses verlangt, wenn ein begründeter Verdacht auf eine strafbare Handlung besteht oder eine Mitarbeiterin oder ein Mitarbeiter
+auf zulässige Fragen der Anstellungsinstanz nach Vorstrafen möglicherweise unrichtige Auskünfte erteilt hat. 15)
+3
+Die Sonderprivatauszüge werden regelmässig überprüft. 16)
+2
 
 § 10
 
@@ -234,19 +272,13 @@ schriftlichen Mitteilung sind sie auf dieses Recht hinzuweisen.
 Rekurse gegen Kündigungen im Probeverhältnis haben keine aufschiebende Wirkung.
 1
 
-3
-
-Personalreglement
-
 § 12
 
-RiE 162.110
-
-Interner Stellenwechsel 11)
+Interner Stellenwechsel 17)
 
 Der interne Stellen- oder Funktionswechsel erfolgt durch den Abschluss eines neuen Arbeitsvertrags
 oder durch eine ergänzende schriftliche Vereinbarung. Zuständig auf Seiten der Arbeitgeberin sind die
-bisherige und die neue Anstellungsinstanz. 12)
+bisherige und die neue Anstellungsinstanz. 18)
 2
 Die Vereinbarung einer neuen Probezeit ist nicht statthaft. Dagegen kann vereinbart werden, dass die
 neue Anstellungsinstanz sowie die betreffende Mitarbeiterin oder der betreffende Mitarbeiter das
@@ -254,9 +286,9 @@ Recht haben, innert einer bestimmten Frist die Rückkehr an den bisherigen Arbei
 Bei einer Rückkehr zur bisherigen Stelle bleiben die Ansprüche der Mitarbeiterin oder des Mitarbei ters gewahrt.
 1
 
-§ 13 13)
+§ 13 19)
 
-Beförderungen
+…
 
 § 14
 
@@ -264,16 +296,39 @@ Beschäftigung von Mitarbeiterinnen und Mitarbeitern im Pensionierungsalter
 
 Aus betrieblichen Gründen kann gemäss § 39 Abs. 2 der Personalordnung im Ausnahmefall eine
 Weiterbeschäftigung über die ordentliche Altersgrenze hinaus vereinbart werden. Der Vertrag wird befristet auf ein Jahr abgeschlossen. Er kann im Bedarfsfall zweimal um höchstens je ein weiteres Jahr
-verlängert werden. 14)
+verlängert werden. 20)
 2
 In der Regel ist vor Abschluss einer Vereinbarung eine vertrauensärztliche Untersuchung durchzuführen.
 3
 Die Gemeindepräsidentin oder der Gemeindepräsident bewilligt auf Antrag der Anstellungsinstanz
-und nach Rücksprache mit dem zuständigen Mitglied des Gemeinderats und der Leitung des Fachbereichs Personal die Weiterbeschäftigung. 15)
-4
-Unter den Bedingungen von Abs. 1 bis 3 können auch neue oder ehemalige Mitarbeiterinnen und
-Mitarbeiter, welche die ordentliche Altersgrenze erreicht haben, angestellt werden. 16)
+und nach Rücksprache mit dem zuständigen Mitglied des Gemeinderats und der Leitung des Fachbereichs Personal die Weiterbeschäftigung. 21)
 1
+
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+§ 12: Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 12 Abs. 1 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17.1.2015).
+§ 13 aufgehoben durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+
+4
+
+Personalreglement
+
+RiE 162.110
+
+Unter den Bedingungen von Abs. 1 bis 3 können auch neue oder ehemalige Mitarbeiterinnen und
+Mitarbeiter, welche die ordentliche Altersgrenze erreicht haben, angestellt werden. 22)
+4
 
 III. Arbeitszeit
 § 15
@@ -286,13 +341,13 @@ Die Jahresarbeitszeit dient der effizienten, termin- und qualitätsgerechten Erf
 und Dienstleistungen der Gemeinde. Zugleich soll sie den Mitarbeiterinnen und Mitarbeitern erlauben,
 ihre Arbeitszeit und ihren Tagesablauf flexibler zu gestalten.
 3
-Die Verwaltungsleiterin oder der Verwaltungsleiter und die Leitung des Fachbereichs Personal können das Jahresarbeitszeitmodell durch generelle Weisungen weiter konkretisieren. 17)
+Die Verwaltungsleiterin oder der Verwaltungsleiter und die Leitung des Fachbereichs Personal können das Jahresarbeitszeitmodell durch generelle Weisungen weiter konkretisieren. 23)
 4
 Die Verwaltungsleiterin oder der Verwaltungsleiter kann für gewisse Funktionen oder Funktionsgruppen Weisungen erlassen, die vom Grundmodell der Jahresarbeitszeit abweichen. Im Schulbereich
-regelt das Schulrecht die Zuständigkeiten für abweichende Regelungen. 18)
+regelt das Schulrecht die Zuständigkeiten für abweichende Regelungen. 24)
 1
 
-§ 15a 19)
+§ 15a 25)
 
 Einsätze bei Wahlen und Abstimmungen
 
@@ -301,33 +356,7 @@ Arbeitszeit nach Personalrecht. Es kommen die besonderen Regelungen zu den polit
 zur Anwendung.
 1
 
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-
-§ 12: Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 12 Abs. 1 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17.1.2015).
-§ 13 aufgehoben durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-§ 15a eingefügt § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-
-4
-
-Personalreglement
-
 § 16
-
-RiE 162.110
 
 Soll-Arbeitszeit
 
@@ -350,7 +379,7 @@ werden, ihre Arbeitsleistung zu festen Zeiten zu erbringen.
 Arbeit ausserhalb der Erfassungszone und bezahlte Abwesenheit
 
 Bei bezahlter Abwesenheit wird der effektive Aufwand bis maximal 8 Stunden 18 Minuten pro Tag
-angerechnet. Dies gilt auch für Kursbesuche der internen und externen Weiterbildung. 20)
+angerechnet. Dies gilt auch für Kursbesuche der internen und externen Weiterbildung. 26)
 2
 Bei Dienstreisen und Arbeitszeit ausserhalb der Erfassungszone wird mit Zustimmung der direkten
 Vorgesetzen die effektive Reiseund Arbeitszeit bis maximal 10 Stunden pro Tag angerechnet.
@@ -358,15 +387,35 @@ Vorgesetzen die effektive Reiseund Arbeitszeit bis maximal 10 Stunden pro Tag an
 Die Teilnahme als Zuhörerin oder Zuhörer an öffentlichen Informationsveranstaltungen sowie die
 Wahrnehmung allfälliger Repräsentationspflichten gelten für Mitarbeiterinnen und Mitarbeiter ab dem
 Anforderungsniveau 9 nicht als Arbeitszeit. Bei anderen Mitarbeiterinnen und Mitarbeitern gilt die
-Teilnahme an solchen Veranstaltungen als Arbeitszeit, soweit sie von den direkten Vorgesetzten angeordnet wurde. 21)
+Teilnahme an solchen Veranstaltungen als Arbeitszeit, soweit sie von den direkten Vorgesetzten angeordnet wurde. 27)
 1
 
+22)
+23)
+24)
+25)
+26)
+27)
+
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+§ 15a eingefügt § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 18 Abs. 1 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 18 Abs. 3 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+
+5
+
+Personalreglement
+
 § 19
+
+RiE 162.110
 
 Werktagsarbeit, Tagesarbeit
 
 Mitarbeiterinnen und Mitarbeiter erledigen ihre Arbeit in der Regel von Montag bis Freitag (Werk tagsarbeit) im Zeitfenster von 6 Uhr bis 20 Uhr (Tagesarbeit). Vorbehalten bleiben abweichende
-Arbeitszeiten, die sich aufgrund betriebsspezifischer Öffnungszeiten, eines betriebsbedingten Dienstplans oder aufgrund der ausgeübten Funktion ergeben. 22)
+Arbeitszeiten, die sich aufgrund betriebsspezifischer Öffnungszeiten, eines betriebsbedingten Dienstplans oder aufgrund der ausgeübten Funktion ergeben. 28)
 2
 Als Abendarbeit gilt die Zeit, welche von 20 Uhr bis 23 Uhr geleistet wird.
 3
@@ -375,10 +424,10 @@ Als Nachtarbeit gilt die Zeit, welche vor 6 Uhr oder nach 23 Uhr geleistet wird.
 Als Samstagsarbeit gilt die Zeit, welche von Freitag, 23 Uhr, bis Samstag, 23 Uhr geleistet wird.
 5
 Als Sonn- und Feiertagsarbeit gilt die Zeit, welche von Samstag, 23 Uhr, bis Sonntag, 23 Uhr, sowie
-im gleichen Zeitrahmen an gesetzlichen Feiertagen geleistet wird. 23)
+im gleichen Zeitrahmen an gesetzlichen Feiertagen geleistet wird. 29)
 1
 
-§ 19a 24)
+§ 19a 30)
 
 Zuschläge für Nacht- sowie Sonn- und Feiertagsarbeit
 
@@ -388,7 +437,7 @@ Arbeit von der Vorgesetzten oder dem Vorgesetzten angeordnet ist.
 Bezüglich Anspruchsberechtigung und Höhe der Zuschläge gelten die Bestimmungen der Lohnordnung.
 1
 
-§ 19b 25)
+§ 19b 31)
 
 Zuschläge für kurzfristig angeordnete Abend- oder Samstagsarbeit
 
@@ -397,27 +446,7 @@ Wird Abend- oder Samstagsarbeit weniger als 48 Stunden vor Beginn des Arbeitsein
 Bezüglich Anspruchsberechtigung und Höhe der Zuschläge gelten die Bestimmungen der Lohnordnung.
 1
 
-20)
-21)
-22)
-23)
-24)
-25)
-
-§ 18 Abs. 1 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 18 Abs. 3 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 19 Abs. 1 Satz 2 beigefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 19 Abs. 5 beigefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 19a eingefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 19b eingefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-
-5
-
-Personalreglement
-
-§ 19c 26)
-
-RiE 162.110
+§ 19c 32)
 
 Homeoffice
 
@@ -432,10 +461,10 @@ In einer Vereinbarung werden die Präsenzzeiten und die maximale Arbeitszeit def
 Die Bestimmungen betreffend Zuschläge für Arbeit in der Nacht sowie an Sonn- und Feiertagen sind
 beim Homeoffice nicht anwendbar, sofern die Arbeit nicht ausdrücklich für diese Zeiträume angeordnet wurde.
 5
-Die Verwaltungsleiterin oder der Verwaltungsleiter regelt die Einzelheiten in einer Richtlinie. 27)
+Die Verwaltungsleiterin oder der Verwaltungsleiter regelt die Einzelheiten in einer Richtlinie. 33)
 1
 
-§ 19d 28)
+§ 19d 34)
 
 Vertrauensarbeitszeit
 
@@ -445,16 +474,39 @@ Die Vertrauensarbeitszeit orientiert sich an der Jahresarbeitszeit auf der Basis
 Woche.
 3
 Die durchschnittliche wöchentliche Höchstarbeitszeit von 50 Stunden soll nicht überschritten werden. Die Aufgaben sind so zu organisieren, dass genügend Ruhe- und Erholungszeit gewährleistet ist.
-4
+1
+
+28)
+29)
+30)
+31)
+32)
+33)
+34)
+
+§ 19 Abs. 1 Satz 2 beigefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 19 Abs. 5 beigefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 19a eingefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 19b eingefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 19c eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+Eingefügt am 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+
+6
+
+Personalreglement
+
+RiE 162.110
+
 Die §§ 18 Abs. 1 und 2, 19 bis 19b sowie 21 bis 23a kommen nicht zur Anwendung.
-5
 Abwesenheiten in Folge von Ferien, unverschuldeter Arbeitsunfähigkeit oder bezahltem Urlaub sind
 zu dokumentieren.
 6
 Die Arbeitsbelastung wird regelmässig mit der Gemeindepräsidentin oder dem Gemeindepräsidenten
 besprochen und schriftlich festgehalten. Bei einer länger dauernden Überbeanspruchung trifft der
 Gemeinderat entsprechende Massnahmen.
-1
+4
+5
 
 § 20
 
@@ -477,31 +529,15 @@ die individuellen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter.
 1
 
 Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a bis c hiervor bestimmte Präsenzzeiten
-für einzelne Mitarbeiterinnen und Mitarbeiter anzuordnen. Die Verwaltungsleiterin oder der Verwaltungsleiter ist davon in Kenntnis zu setzen. § 15 Abs. 3 und 4 dieses Reglements bleiben vorbehal ten. 29)
+für einzelne Mitarbeiterinnen und Mitarbeiter anzuordnen. Die Verwaltungsleiterin oder der Verwaltungsleiter ist davon in Kenntnis zu setzen. § 15 Abs. 3 und 4 dieses Reglements bleiben vorbehal ten. 35)
 3
-
-26)
-27)
-28)
-29)
-
-§ 19c eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Eingefügt am 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-
-6
-
-Personalreglement
 
 § 21
 1
 
-RiE 162.110
-
 Einschränkungen
 
-Für die Erbringung der Arbeitsleistungen gelten folgende Einschränkungen: 30)
+Für die Erbringung der Arbeitsleistungen gelten folgende Einschränkungen: 36)
 a)
 Die tägliche Arbeitszeit beträgt maximal 12 Stunden.
 b)
@@ -517,18 +553,36 @@ f)
 Bei der Einteilung der Arbeitszeit ist auf die persönlichen und familiären Verpflichtungen
 der Mitarbeiterinnen und Mitarbeiter angemessen Rücksicht zu nehmen.
 
-Abweichungen von den Einschränkungen gemäss Abs. 1 Bst. a, b, c und e müssen von den Vorgesetzen genehmigt werden. 31)
+Abweichungen von den Einschränkungen gemäss Abs. 1 Bst. a, b, c und e müssen von den Vorgesetzen genehmigt werden. 37)
 2
 Diese Bestimmung findet auch auf Teilzeitbeschäftigte Anwendung. Bei der Bemessung der Höchstarbeitszeiten gemäss Bst. a und b wird die Verpflichtung der Teilzeitbeschäftigten aus anderen
-Arbeitsverhältnissen berücksichtigt. 32)
+Arbeitsverhältnissen berücksichtigt. 38)
 3
 Lärm verursachende Tätigkeiten werden nur in Ausnahmefällen vor 7 Uhr, zwischen 12 und 13 Uhr
 sowie nach 19 Uhr ausgeführt.
 4
-… 33)
+… 39)
 1bis
 
-§ 22 34)
+35)
+36)
+37)
+38)
+39)
+
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+§ 21 Abs. 1 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 21 Abs. 1bis eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 21 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 21 Abs. 4 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+
+7
+
+Personalreglement
+
+§ 22 40)
+
+RiE 162.110
 
 Jahresarbeitszeitsaldo und Bandbreiten der Arbeitszeitschwankungen
 
@@ -550,48 +604,27 @@ gemäss § 15 Abs. 4 sowie für Teilzeitbeschäftigte gemäss § 22a dieses Regl
 …
 1
 
-§ 22a 35)
+§ 22a 41)
 
 Jahresarbeitszeitsaldo für Teilzeitbeschäftigte
 
 Für Teilzeitbeschäftigte gelten grundsätzlich bezüglich der maximalen Abweichung die gleichen
 Werte wie für Vollzeitbeschäftigte.
-1
-
-30)
-31)
-32)
-33)
-34)
-35)
-
-§ 21 Abs. 1 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 21 Abs. 1bis eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 21 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 21 Abs. 4 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 22 samt Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 22a samt Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-
-7
-
-Personalreglement
-
-RiE 162.110
-
+2
 Betragen die Mehrleistungen mehr als plus 20 bzw. minus 20 Stunden, überprüfen die betroffenen
 Mitarbeiterinnen und Mitarbeiter mit ihren Vorgesetzten die geplanten Arbeiten.
 3
 Sollen Teilzeitbeschäftigte über einen längeren Zeitraum betrieblich bedingte Mehrleistungen erbringen, kann die Anstellungsinstanz einen befristeten Zusatzvertrag vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen.
 4
 Wenn aus betrieblichen Gründen ein Zusatzvertrag gemäss Abs. 3 nicht sinnvoll ist, weil der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter
-eine Barvergütung vereinbaren. 36)
+eine Barvergütung vereinbaren. 42)
 5
 Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
 6
 Betragen die Pensen weniger als 50%, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeitschwankungen gemäss § 22 dieses Reglements anpassen. Die Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
-2
+1
 
-§ 22b 37)
+§ 22b 43)
 
 Steuerung des Jahresarbeitszeitsaldos
 
@@ -606,7 +639,23 @@ Sie können die Bandbreite der Arbeitszeitschwankungen gemäss § 22 Abs. 2 hier
 minus 20 Stunden herabsetzen. Eine solche Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
 1
 
-§ 23 38)
+40)
+41)
+42)
+43)
+
+§ 22 samt Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 22a samt Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+§ 22b eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+
+8
+
+Personalreglement
+
+§ 23 44)
+
+RiE 162.110
 
 Kompensation
 
@@ -620,7 +669,7 @@ den direkten Vorgesetzten abzusprechen.
 Ist eine Kompensation betriebsbedingt nicht oder nur teilweise möglich, kommt § 23a zur Anwendung.
 1
 
-§ 23a 39)
+§ 23a 45)
 
 Barvergütung
 
@@ -628,7 +677,7 @@ Können Mehrleistungen im Ausnahmefall in den nächsten 12 Monaten nicht kompens
 kann die Gemeindeverwalterin oder der Gemeindeverwalter bzw. die Gemeindepräsidentin oder der
 Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten und nach Rück sprache mit der Leitung des Fachbereichs Personal eine Barvergütung bewilligen.
 2
-… 40)
+… 46)
 1
 
 § 24
@@ -641,27 +690,9 @@ Minderleistungen zu einem entsprechenden Lohnabzug.
 1
 2
 
-36)
-37)
-38)
-39)
-40)
+§ 25 47)
 
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-§ 22b eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 23 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 23a eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-Aufgehoben am 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-
-8
-
-Personalreglement
-
-§ 25 41)
-
-RiE 162.110
-
-Zuschläge
+…
 
 IV. Ferien
 § 26
@@ -673,7 +704,7 @@ Die Arbeitgeberin gewährt ihren Mitarbeiterinnen und Mitarbeitern Ferien im Umf
 Jugendliche bis zum zurückgelegten 20. Altersjahr und Lehrlinge haben Anspruch auf fünf Wochen
 Ferien.
 3
-… 42)
+… 48)
 1
 
 § 27
@@ -689,7 +720,25 @@ Pro Jahr sollen mindestens zwei Ferienwochen ohne Unterbrechung bezogen werden. 
 werden.
 1
 
+44)
+45)
+46)
+47)
+48)
+
+§ 23 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 23a eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Aufgehoben am 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+§ 25 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 26 Abs. 3 aufgehoben durch § 56 Abs. 2 des Schulreglements vom 16. 6. 2009 (wirksam seit 1. 8. 2009, RiE 411.610).
+
+9
+
+Personalreglement
+
 § 28
+
+RiE 162.110
 
 Übertragung der Ferien
 
@@ -724,7 +773,7 @@ Silvester
 
 2
 
-Die Verwaltungsleiterin oder der Verwaltungsleiter erklärt zwei weitere Tage für arbeitsfrei. 43)
+Die Verwaltungsleiterin oder der Verwaltungsleiter erklärt zwei weitere Tage für arbeitsfrei. 49)
 
 § 31
 
@@ -735,36 +784,21 @@ Gründen nicht bezogen werden können.
 2
 Den Mitarbeiterinnen und Mitarbeitern, die bis zum Austritt mehr Ferien bezogen haben, als ihnen
 zugestanden hätten, wird der Lohn entsprechend gekürzt, falls sie das Arbeitsverhältnis selbst gekündigt haben oder dieses wegen Gründen, die in der Person der Mitarbeiterin oder des Mitarbeiters lie gen, aufgelöst wird.
-1
-
-41)
-42)
-43)
-
-§ 25 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 26 Abs. 3 aufgehoben durch § 56 Abs. 2 des Schulreglements vom 16. 6. 2009 (wirksam seit 1. 8. 2009, RiE 411.610).
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-
-9
-
-Personalreglement
-
-RiE 162.110
-
+3
 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters haben bereits bezogene oder noch ausstehende
 Ferien keine Auswirkung auf Lohn oder Weiterzahlung des Lohns.
-3
+1
 
 V. Urlaub
 § 32
 
 Gesuch
 
-Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37 44)
+Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37 50)
 dieses Reglements (Weiterbildung) bewilligt.
 2
 Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach
-Rücksprache mit der Leitung des Fachbereichs Personal. 45)
+Rücksprache mit der Leitung des Fachbereichs Personal. 51)
 1
 
 § 33
@@ -781,10 +815,26 @@ die Tätigkeit als Expertin oder Experte an staatlichen oder staatlich anerkannt
 
 2
 
-Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss. 46)
+Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss. 52)
+
+49)
+50)
+51)
+52)
+
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+§ 32 Abs. 1: Verweis redaktionell berichtigt.
+§ 32 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+
+10
+
+Personalreglement
 
 § 34
 1
+
+RiE 162.110
 
 Sitzung der Personalverbände und Personalausschüsse
 
@@ -797,7 +847,7 @@ c)
 als Mitglied der von Personalverbänden zur Behandlung von Personal- oder Fachfragen
 gebildeten Kommissionen oder von gewählten Personalausschüssen.
 
-§ 35 47)
+§ 35 53)
 
 Jubiläumstag
 
@@ -815,57 +865,31 @@ Dringende persönliche Angelegenheiten
 Dringende persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt.
 2
 Anspruch auf bezahlten Urlaub besteht bei folgenden Ereignissen im nachgenannten Umfang:
-a) 48)
+a) 54)
 Heirat der Mitarbeiterin oder des Mitarbeiters oder naher Angehöriger: 1–2 Tage
-b) 49)
+b) 55)
 Geburt eines Kindes: 10 Tage für den Vater und 5 Tage für die eingetragene Partnerin
-50)
+56)
 c)
 Adoption eines Kindes: 5 Tage
-d) 51)
+d) 57)
 Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: bis zu 4 Tagen
-1
-
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-51)
-
-§ 32 Abs. 1: Verweis redaktionell berichtigt.
-§ 32 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 35 samt Titel in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 36 Abs. 2 lit. a in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-§ 36 Abs. 2 lit. c in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 36 Abs. 2 lit. d in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-
-10
-
-Personalreglement
-
-e) 52)
-
-f) 53)
-
-RiE 162.110
-
+58)
+e)
 Betreuung von nahen Angehörigen mit gesundheitlicher Beeinträchtigung bis zu 3 Tagen
 pro Ereignis; ausser bei der Betreuung der eigenen Kinder beträgt der Betreuungsurlaub
 höchstens zehn Tage pro Kalenderjahr
+f) 59)
 Wohnungswechsel: 1 Tag
+1
 
 Als nahe Angehörige im Sinne dieses Reglements gelten alle Verwandten in auf- und absteigender
 Linie und die Geschwister sowie die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der
 eingetragene Partner, die Person, mit welcher eine faktische Lebensgemeinschaft geführt wird, und die
-Schwiegereltern. Als Kinder gelten diejenigen Personen, zu denen ein Kindesverhältnis im zivilrechtlichen Sinne besteht. 54)
+Schwiegereltern. Als Kinder gelten diejenigen Personen, zu denen ein Kindesverhältnis im zivilrechtlichen Sinne besteht. 60)
 4
 In begründeten Fällen kann die Anstellungsinstanz ausnahmsweise von der Mitarbeiterin bzw. dem
-Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. 55)
+Mitarbeiter einen Nachweis für den Urlaubsgrund verlangen. 61)
 3
 
 § 37
@@ -878,22 +902,49 @@ Mitarbeiter Weiterbildungskurse im Interesse der Arbeitgeberin besuchen. Weiterb
 3
 Über die Gewährung von bezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz
 nach Massgabe von § 32 dieses Reglements. Eine Kombination von bezahltem und unbezahltem Urlaub ist möglich.
-4
-Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz
-nach Rücksprache mit der Leitung des Fachbereichs Personal im Rahmen ihrer Finanzkompetenzen
-und des Spesenreglements. 56)
-5
-Leistet die Arbeitgeberin Beiträge an die Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters
-von über CHF 5'000, werden die Modalitäten schriftlich vereinbart. Die Vereinbarung sieht eine vollständige oder teilweise Rückzahlung dieses Beitrags vor, wenn das Arbeitsverhältnis vor einem bestimmten Zeitpunkt ohne Zutun der Arbeitgeberin aufgelöst wird. 57)
 1
 2
 
-§ 38 58)
+53)
+54)
+55)
+56)
+57)
+58)
+59)
+60)
+61)
+
+§ 35 samt Titel in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 36 Abs. 2 lit. a in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+§ 36 Abs. 2 lit. c in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 36 Abs. 2 lit. d in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
+§ 36 Abs. 2 lit. f beigefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+Eingefügt am 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
+Eingefügt am 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
+
+11
+
+Personalreglement
+
+RiE 162.110
+
+Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz
+nach Rücksprache mit der Leitung des Fachbereichs Personal im Rahmen ihrer Finanzkompetenzen
+und des Spesenreglements. 62)
+5
+Leistet die Arbeitgeberin Beiträge an die Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters
+von über CHF 5'000, werden die Modalitäten schriftlich vereinbart. Die Vereinbarung sieht eine vollständige oder teilweise Rückzahlung dieses Beitrags vor, wenn das Arbeitsverhältnis vor einem bestimmten Zeitpunkt ohne Zutun der Arbeitgeberin aufgelöst wird. 63)
+4
+
+§ 38 64)
 
 Weiterer bezahlter und unbezahlter Urlaub
 
 Die Anstellungsinstanz kann nach Rücksprache mit der Leitung des Fachbereichs Personal folgende
-Urlaube bewilligen: 59)
+Urlaube bewilligen: 65)
 a)
 bezahlten oder unbezahlten Urlaub, namentlich zur Teilnahme von Mitarbeiterinnen oder
 Mitarbeitern an kulturellen und sportlichen Anlässen von nationaler Bedeutung;
@@ -911,38 +962,12 @@ Unbezahlter Urlaub
 Über die Gewährung von unbezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsin stanz nach Massgabe von § 32 dieses Reglements.
 1bis
 Der Bezug des Ferienguthabens des laufenden Kalenderjahrs und der Abbau älterer Ferienguthaben
-sind zu berücksichtigen. 60)
+sind zu berücksichtigen. 66)
 2
 Bei unbezahltem Urlaub von mehr als drei Monaten wird der Ferienanspruch entsprechend gekürzt.
 1
 
-52)
-53)
-54)
-55)
-56)
-57)
-58)
-59)
-60)
-
-Fassung vom 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
-§ 36 Abs. 2 lit. f beigefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-Eingefügt am 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
-Eingefügt am 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
-§ 37 Abs. 4 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 37 Abs. 5 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 38 samt Titel in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 38 Abs. 1 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 39 Abs. 1bis eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-
-11
-
-Personalreglement
-
 § 40
-
-RiE 162.110
 
 Kompensation
 
@@ -970,20 +995,41 @@ Dauer
 
 Auf Gesuch der Mitarbeiterin kann, sofern ihr Gesundheitszustand oder die arbeitsmedizinische Notwendigkeit ärztlich bescheinigt wird, die Gesamtdauer des Schwangerschafts- und Mutterschaftsurlaubs um höchstens vier Wochen verlängert werden. Der frühest mögliche Beginn des verlängerten
 Schwangerschafts- und Mutterschaftsurlaubs kann um maximal sechs Wochen vor den errechneten
-Geburtstermin vorverschoben werden. 61)
-2
+Geburtstermin vorverschoben werden. 67)
+1
+
+62)
+63)
+64)
+65)
+66)
+67)
+
+§ 37 Abs. 4 in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 37 Abs. 5 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 38 samt Titel in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 38 Abs. 1 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 39 Abs. 1bis eingefügt durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 42 Abs. 1 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+
+12
+
+Personalreglement
+
+RiE 162.110
+
 Der unbezahlte Urlaub soll die Dauer von einem Jahr nach Niederkunft in der Regel nicht überschrei ten.
 3
 Wird der bezahlte Urlaub von 16 Wochen nicht ausgeschöpft, entsteht kein Anspruch auf finanzielle
 Entschädigung.
 4
-Die Ferien dürfen nicht gekürzt werden, wenn: 62)
+Die Ferien dürfen nicht gekürzt werden, wenn: 68)
 a)
 eine Mitarbeiterin wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung
 verhindert ist;
 b)
 eine Mitarbeiterin einen Mutterschaftsurlaub nach § 15 Abs. 1 der Personalordnung be zieht.
-1
+2
 
 § 43
 
@@ -1013,19 +1059,7 @@ Zuständig ist die Anstellungsinstanz, welche sowohl den betrieblichen Erfordern
 Interessen der Mitarbeiterin oder des Mitarbeiters angemessen Rechnung trägt.
 1
 
-61)
-62)
-
-§ 42 Abs. 1 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-Eingefügt am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-
-12
-
-Personalreglement
-
-§ 45a 63)
-
-RiE 162.110
+§ 45a 69)
 
 Stillzeit bei Mutterschaft
 
@@ -1037,7 +1071,7 @@ Verlässt die Mitarbeiterin den Arbeitsort zum Stillen, ist die Hälfte dieser A
 1
 2
 
-§ 46 64)
+§ 46 70)
 
 Adoption
 
@@ -1050,13 +1084,30 @@ Die Anstellungsinstanz entscheidet nach pflichtgemässem Ermessen und unter Ber�
 besonderen Umstände des Einzelfalls.
 1
 
-§ 46a 65)
+§ 46a 71)
 
 Vaterschaftsurlaub
 
 Der Mitarbeiter, der im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen Vaterschaftsurlaub von zehn
 Arbeitstagen gemäss § 36 Abs. 2 lit. b.
-2
+1
+
+68)
+69)
+70)
+71)
+
+Eingefügt am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+§ 45a eingefügt durch GB vom 17. 12. 2013 (wirksam seit 29. 12. 2013).
+§ 46 in der Fassung des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+Eingefügt am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
+
+13
+
+Personalreglement
+
+RiE 162.110
+
 Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er
 kann wochen- oder tageweise bezogen werden.
 3
@@ -1065,9 +1116,9 @@ gekürzt werden.
 4
 Kündigt die Arbeitgeberin das Arbeitsverhältnis und hat der Mitarbeiter vor Ende des Arbeitsverhältnisses Anspruch auf einen Vaterschaftsurlaub nach § 36 Abs. 2 lit. b, wird die Kündigungsfrist um die
 noch nicht bezogenen Urlaubstage verlängert.
-1
+2
 
-§ 46b 66)
+§ 46b 72)
 
 Betreuungsurlaub für die Pflege schwer beeinträchtigter Kinder
 
@@ -1092,22 +1143,6 @@ Solange der Anspruch auf Betreuungsurlaub besteht, darf die Arbeitgeberin das Ar
 nicht kündigen, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen
 beginnt.
 1
-
-63)
-64)
-65)
-66)
-
-§ 45a eingefügt durch GB vom 17. 12. 2013 (wirksam seit 29. 12. 2013).
-§ 46 in der Fassung des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-Eingefügt am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 19.12.2020)
-Eingefügt am 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
-
-13
-
-Personalreglement
-
-RiE 162.110
 
 VII. Nebenbeschäftigung
 § 47
@@ -1139,14 +1174,26 @@ Eine Bewilligung ist in der Regel zu verweigern, wenn
 a)
 die aufgewendete Zeit einer vollbeschäftigten Mitarbeiterin oder eines vollbeschäftigten
 Mitarbeiters mehr als 40 Stunden pro Monat beträgt;
+1
+
+72)
+
+Eingefügt am 6. Juli 2021, in Kraft seit 15. Juli 2021 (KB 10.07.2021)
+
+14
+
+Personalreglement
+
 b)
-die Nebenbeschäftigung zu erheblichen Beeinträchtigungen der Arbeit führt;
 c)
-die Nebenbeschäftigung während den Ferien der Mitarbeiterin oder des Mitarbeiters ausgeübt werden soll und der Erholungszweck dadurch gefährdet erscheint;
 d)
+
+RiE 162.110
+
+die Nebenbeschäftigung zu erheblichen Beeinträchtigungen der Arbeit führt;
+die Nebenbeschäftigung während den Ferien der Mitarbeiterin oder des Mitarbeiters ausgeübt werden soll und der Erholungszweck dadurch gefährdet erscheint;
 die Mitarbeiterin oder der Mitarbeiter eine Nebenbeschäftigung nicht ordnungsgemäss
 gemeldet hat.
-1
 
 In den übrigen Fällen entscheidet die Anstellungsinstanz nach pflichtgemässem Ermessen. Sie ver sieht die Bewilligung mit den notwendigen Auflagen, namentlich zum Ausgleich von unvermeidlich
 in Anspruch genommener Arbeitszeit oder zur Vermeidung von Ungleichbehandlungen der Mitarbeiterinnen und Mitarbeiter. Bei Nebeneinnahmen über 10'000 Franken pro Jahr kann der darüber hinausgehende Betrag bis zu 80% abgeschöpft werden.
@@ -1170,12 +1217,6 @@ des Obligationrechts ist anwendbar.
 Arbeitsrechtliche Massnahmen bleiben vorbehalten.
 1
 
-14
-
-Personalreglement
-
-RiE 162.110
-
 VIII. Weitere Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
 § 51
 
@@ -1187,14 +1228,14 @@ Strafgesetzbuch ist den Mitarbeiterinnen und Mitarbeitern verboten.
 Erhalten Mitarbeiterinnen und Mitarbeiter sozial übliche Trinkgelder, übergeben sie diese unaufgefordert den in den verschiedenen Abteilungen und Gruppen bezeichneten Kassen. Über die Verwendung entscheiden die mit Trinkgeldern bedachten Arbeitsteams gemeinschaftlich. Sie haben über ihre
 Kasse nach Weisungen der Leitung des Fachbereichs Personal Buch zu führen und die Abteilungsleitenden und die Leitung des Fachbereichs Personal über den Verwendungszweck zu orientieren. Diese
 nehmen periodisch Einblick in die Buchführung und ergreifen die erforderlichen Massnahmen, wenn
-die Zuwendungen den Charakter unzulässiger Vorteile annehmen. 67)
+die Zuwendungen den Charakter unzulässiger Vorteile annehmen. 73)
 3
 Sozial übliche Naturalgeschenke dürfen bis zum Wert von hundert Franken angenommen werden.
 Übersteigen die Geschenke diesen Wert, entscheidet die Anstellungsinstanz unter Beizug der Leitung
 Personelles über deren Verwendung.
 1
 
-§ 51a 68)
+§ 51a 74)
 
 Abschiedsgeschenk bei Pensionierung
 
@@ -1205,12 +1246,24 @@ CHF 300 aus.
 Zuständig ist die Leitung des Fachbereichs Personal.
 1
 
-§ 51b 69)
+73)
+74)
+
+§ 51 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 51a in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+
+15
+
+Personalreglement
+
+§ 51b 75)
+
+RiE 162.110
 
 Freiwillige Nebenleistungen
 
 Auf Antrag der Verwaltungsleiterin oder des Verwaltungsleiters genehmigt der Gemeinderat einen
-Katalog von freiwilligen Nebenleistungen mit entsprechendem Budgetrahmen. 70)
+Katalog von freiwilligen Nebenleistungen mit entsprechendem Budgetrahmen. 76)
 1
 
 § 52
@@ -1225,7 +1278,7 @@ Aus der Pflicht zum Tragen von speziellen Kleidern dürfen den Mitarbeiterinnen 
 keine Mehrkosten entstehen.
 1
 
-§ 53 71)
+§ 53 77)
 
 Sachschäden an Privateigentum von Mitarbeiterinnen und Mitarbeitern
 
@@ -1246,29 +1299,9 @@ Rechtsschutz
 Die Anstellungsinstanz kann den betreffenden Mitarbeiterinnen und Mitarbeitern auf Gesuch Rechtsschutz im Sinne von § 25 Personalordnung gewähren, wenn
 a)
 das Verfahren mit der dienstlichen Tätigkeit zusammenhängt;
-1
-
-67)
-68)
-69)
-70)
-71)
-
-§ 51 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 51a in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 51b eingefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-§ 53 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-
-15
-
-Personalreglement
-
 b)
-
-RiE 162.110
-
 die fragliche Handlung oder Unterlassung weder grobfahrlässig noch vorsätzlich begangen wurde.
+1
 
 Der Rechtsschutz erfolgt in der Regel durch vollständige oder teilweise Übernahme der Partei- und
 Prozesskosten. Bevorschussung ist möglich.
@@ -1283,7 +1316,7 @@ Arbeitsunfähigkeit
 Dauert die Arbeitsunfähigkeit gemäss § 12 Personalordnung mehr als drei Arbeitstage, reicht die
 Mitarbeiterin oder der Mitarbeiter den direkten Vorgesetzten unaufgefordert ein Arztzeugnis ein.
 2
-Fehlen Mitarbeiterinnen oder Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rück sprache mit der Leitung des Fachbereichs Personal ein Arztzeugnis ab dem zweiten Tag verlangen. 72)
+Fehlen Mitarbeiterinnen oder Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rück sprache mit der Leitung des Fachbereichs Personal ein Arztzeugnis ab dem zweiten Tag verlangen. 78)
 3
 Die Anordnung einer vertrauensärztlichen Untersuchung gemäss § 8 dieses Reglements bleibt vorbehalten.
 1
@@ -1296,28 +1329,129 @@ Einvernehmliche Streitbeilegung
 
 Streitigkeiten betreffend das Arbeitsverhältnis werden wenn immer möglich einvernehmlich geregelt.
 
+75)
+76)
+77)
+78)
+
+§ 51b eingefügt durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+§ 53 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+§ 55 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+
+16
+
+Personalreglement
+
 § 57
 
-Leitung des Fachbereichs Personal 73)
+RiE 162.110
+
+Leitung des Fachbereichs Personal 79)
 
 Die Leitung des Fachbereichs Personal stellt die Beratung und Unterstützung der Vorgesetzten bei
 der Umsetzung der übergeordneten Personalpolitik und der Führungsrichtlinien sicher. Sie wirkt darauf hin, dass in der Gemeindeverwaltung professionelle und zeitgemässe Personalarbeit geleistet wird,
-und erbringt abteilungsübergreifende Dienstleistungen im Bereich des Personalmanagements. 74)
+und erbringt abteilungsübergreifende Dienstleistungen im Bereich des Personalmanagements. 80)
 2
-Zur Erfüllung dieser Aufgaben hat die Leitung des Fachbereichs Personal fachliche Weisungskompetenz. Die Funktion ist direkt der Verwaltungsleiterin oder dem Verwaltungsleiter unterstellt. 75)
+Zur Erfüllung dieser Aufgaben hat die Leitung des Fachbereichs Personal fachliche Weisungskompetenz. Die Funktion ist direkt der Verwaltungsleiterin oder dem Verwaltungsleiter unterstellt. 81)
 1
 
 § 58
 
-Beratung und Ombudsstelle
+Beratungsangebote 82)
 
-Für Fragen gemäss § 24 Personalordnung kann sich eine Mitarbeiterin oder ein Mitarbeiter an die
-Leitung des Fachbereichs Personal wenden. Entsprechende Anfragen werden vertraulich behandelt. Je
-nach Fall kann die Leitung des Fachbereichs Personal im Einverständnis mit der ratsuchenden Person
-auch externe Beraterinnen und Berater beiziehen. 76)
+Der Fachbereich Personal berät die Mitarbeiterinnen und Mitarbeiter und Vorgesetzte bei dienstlichen oder einfachen privaten Fragestellungen. Entsprechende Anfragen werden vertraulich behandelt.
+Bei Bedarf vermittelt die Leitung Fachbereich Personal externe Fachstellen. 83)
 2
-Der Gemeinderat kann zudem eine von der Verwaltung unabhängige Ombudsstelle einrichten. Der
-Anschluss an eine bestehende Ombudseinrichtung ist möglich.
+Die Arbeitgeberin sorgt ausserdem: 84)
+a) 85)
+für eine niederschwellige externe Sozialberatung;
+86)
+b)
+für ein niederschwelliges internes Konfliktberatungsangebot;
+c) 87)
+für externe Beratungsangebote im Zusammenhang mit Konflikten, Mobbing oder sexueller Belästigung.
+1
+
+Für die interne Konfliktberatung wählt die Verwaltungsleiterin oder der Verwaltungsleiter aus dem
+Kreis der Mitarbeitenden eine weibliche und eine männliche Person. Die Konfliktberatungspersonen
+erhalten eine fachliche Schulung für die interne Konfliktberatung. 88)
+4
+Die Beratungen werden vertraulich behandelt. 89)
+3
+
+§ 58a 90)
+
+Sexuelle Belästigung
+
+Von sexueller Belästigung betroffene Personen haben einen Anspruch auf Beratung und Begleitung
+durch eine externe Vertrauensperson. Die externen Vertrauenspersonen können auch von Vorgesetzten
+beigezogen werden.
+2
+Es stehen mindestens eine weibliche und eine männliche Vertrauensperson zur Verfügung. Es ist zu
+gewährleisten, dass sich Betroffene an Vertrauenspersonen des gleichen Geschlechts wenden können.
+3
+Zu den Aufgaben der externen Vertrauenspersonen gehören insbesondere:
+a)
+Beratung und Unterstützung der betroffenen Person;
+b)
+Ergreifen informeller Schritte auf Wunsch und in Zusammenarbeit mit der betroffenen
+Person, mit dem Ziel, den sexuellen Belästigungen ein Ende zu setzen;
+c)
+Information über das aufsichtsrechtliche Anzeigeverfahren, Aufzeigen der straf- bzw. zivilrechtlichen Möglichkeiten und Darlegung der Voraussetzungen sowie der möglichen
+Konsequenzen dieser Schritte gegenüber der betroffenen Person.
+1
+
+Aus sexueller Belästigung dürfen der betroffenen Person, sowie Personen, die solche Vorfälle mel den oder Beratung und Unterstützung in Anspruch nehmen, keine Nachteile im Arbeitsverhältnis entstehen.
+4
+
+79)
+80)
+81)
+82)
+83)
+84)
+85)
+86)
+87)
+88)
+89)
+90)
+
+§ 57: Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+§ 57 Abs. 1 geändert durch GB vom 23. 12. 2015 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+
+17
+
+Personalreglement
+
+§ 58b 91)
+
+RiE 162.110
+
+Abklärungsverfahren
+
+Abklärungen im Zusammenhang mit sexueller Belästigung erfolgen durch eine von der Arbeitgeberin
+eingesetzte externe, unabhängige Untersuchungsperson mit einer juristischen Ausbildung.
+2
+Sie ermittelt den Sachverhalt, sobald betroffene Personen bei ihr vorstellig werden, führt das Abklärungsverfahren mit den beteiligten Personen durch, befragt die Vertrauenspersonen und zieht nach
+Rücksprache mit der Arbeitgeberin weitere Fachpersonen bei.
+3
+Je nach Ausgang des Abklärungsverfahrens beantragt sie angemessene Massnahmen bei der Anstellungsinstanz.
+4
+Die untersuchende Person wird auch mit der Durchführung des Abklärungsverfahrens beauftragt,
+wenn Dritte von Mitarbeitenden am Arbeitsort oder Einsatzort sexuell belästigt werden oder wenn
+Dritte Mitarbeitende am Arbeitsort oder Einsatzort sexuell belästigen. Die Abs. 2 und 3 gelten in diesen Fällen sinngemäss.
 1
 
 § 59
@@ -1335,40 +1469,58 @@ Verlangen Mitarbeiterinnen und Mitarbeiter zusätzlich zur persönlichen oder sc
 den Erlass einer rekursfähigen Verfügung, so haben sie dies innert 10 Tagen bei der Anstellungsinstanz anzumelden.
 1
 
-72)
-73)
-74)
-75)
-76)
-
-§ 55 Abs. 2 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 57: Titel in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-§ 57 Abs. 1 geändert durch GB vom 23. 12. 2015 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
-§ 58 Abs. 1 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
-
-16
-
-Personalreglement
-
 § 60
-
-RiE 162.110
 
 Verfügung
 
-Für den Erlass von Verfügungen gegenüber Mitarbeiterinnen und Mitarbeitern ist die Anstellungsinstanz zuständig. Sie zieht für ihren Entscheid die direkten Vorgesetzten und die Leitung des Fachbereichs Personal bei. 77)
+Für den Erlass von Verfügungen gegenüber Mitarbeiterinnen und Mitarbeitern ist die Anstellungsinstanz zuständig. Sie zieht für ihren Entscheid die direkten Vorgesetzten und die Leitung des Fachbereichs Personal bei. 92)
 2
 Soweit sich der massgebliche Sachverhalt, die Begehren der Mitarbeiterin oder des Mitarbeiters sowie weitere relevante Vorbringen nicht bereits aus eigener Wahrnehmung ergeben, hört die verfügende Instanz die betroffene Mitarbeiterin oder den betroffenen Mitarbeiter vor Erlass einer Verfügung
-nochmals ausdrücklich mündlich oder schriftlich an. Bei einer mündlichen Anhörung kann sich die
-oder der Betroffene von einer Vertrauensperson begleiten oder vertreten lassen.
+nochmals mündlich oder schriftlich an. Bei einer mündlichen Anhörung kann sich die oder der Betroffene von einer Person ihres Vertrauens begleiten oder vertreten lassen. 93)
 3
-Gegen die Verfügung der Anstellungsinstanz kann gemäss § 45 Personalordnung Rekurs an den
-Gemeinderat ergriffen werden, soweit dieser nicht selbst Anstellungsinstanz ist.
+Bei Verfügungen im Zusammenhang mit sexueller Belästigung werden zusätzlich die beauftragte externe Vertrauensperson und die beauftragte untersuchende Person angehört. 94)
 4
-Dem Grundsatz eines raschen und einfachen Verfahrens ist Rechnung zu tragen. Das Verfahren ist
-kostenlos, ausser bei Mutwilligkeit.
+Mitarbeitende, welche von einer sexuellen Belästigung betroffen sind, können nach Abschluss des
+Abklärungsverfahrens eine Verfügung verlangen mit der: 95)
+a) 96)
+eine drohende sexuelle Belästigung verboten oder unterlassen wird;
+b) 97)
+eine bestehende sexuelle Belästigung beseitigt wird;
+98)
+c)
+eine sexuelle Belästigung festgestellt wird, wenn sich diese weiterhin störend auswirkt;
+d) 99)
+gegebenenfalls eine Entschädigung festgesetzt wird.
 1
+
+91)
+92)
+93)
+94)
+95)
+96)
+97)
+98)
+99)
+
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+§ 60 Abs. 1 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Fassung vom 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+
+18
+
+Personalreglement
+
+RiE 162.110
+
+Mitarbeitende, die einer sexuellen Belästigung verdächtigt werden, können nach Abschluss des Abklärungsverfahrens bei ihrer Anstellungsinstanz den Erlass einer Verfügung verlangen, mit der festgestellt wird, dass keine sexuelle Belästigung erfolgt ist. 100)
+5
 
 § 61
 
@@ -1414,12 +1566,25 @@ Prozessrisiko.
 Über Abfindungen entscheidet in jedem Fall der Gemeinderat. Im übrigen gelten die allgemeinen Finanzkompetenzen.
 2
 
+§ 62a 101)
+
+Rechtsmittelverfahren
+
+Gegen die Verfügung der Anstellungsinstanz kann gemäss § 45 Personalordnung Rekurs bzw. Einsprache an den Gemeinderat ergriffen werden.
+2
+Die aufschiebende Wirkung richtet sich nach § 46 Personalordnung.
+3
+Bei Verfahren betreffend sexueller Belästigung sind die zuständige Vertrauensperson und die beauftragte untersuchende Person anzuhören. Sie geben eine fachliche Empfehlung ab.
+4
+Die von einer sexuellen Belästigung Betroffenen können beantragen, dass im Rahmen einer allfälligen Anhörung auf eine Gegenüberstellung verzichtet wird.
+1
+
 X. Orientierung und Mitwirkung
 § 63
 
 Orientierung der Mitarbeiterinnen und Mitarbeiter
 
-Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Abteilungsleitenden sorgen für eine gebührende Orientierung der Mitarbeiterinnen und Mitarbeiter. 78)
+Die Verwaltungsleiterin oder der Verwaltungsleiter sowie die Abteilungsleitenden sorgen für eine gebührende Orientierung der Mitarbeiterinnen und Mitarbeiter. 102)
 1
 
 § 64
@@ -1432,13 +1597,15 @@ Mehrheit der Mitarbeiterinnen und Mitarbeiter schriftlich verlangt.
 Im übrigen gelten sinngemäss die Bestimmungen der kantonalen Verordnung betreffend Personalausschüsse in der öffentlichen Verwaltung vom 11. Februar 1973.
 1
 
-77)
-78)
+100)
+101)
+102)
 
-§ 60 Abs. 1 geändert durch GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 11.12.2021)
 Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
 
-17
+19
 
 Personalreglement
 
@@ -1450,20 +1617,20 @@ Mitwirkung der Personalverbände und Personalausschüsse
 
 Beim Erlass von Beschlüssen des Gemeinderats und von generellen Weisungen der Verwaltungsleiterin oder des Verwaltungsleiters, welche eine Vielzahl von Mitarbeiterinnen und Mitarbeitern betreffen, werden Personalverbände und Personalausschüsse angehört. Weichen der Gemeinderat bzw. die
 Verwaltungsleiterin oder der Verwaltungsleiter von deren Stellungnahmen ab, so begründen sie ihre
-Haltung auf Verlangen schriftlich. 79)
+Haltung auf Verlangen schriftlich. 103)
 2
 Bei Gesetzgebungsvorhaben und wichtigen Projekten kann der Gemeinderat zur Vorbereitung des
 Geschäfts eine paritätisch zusammengesetzte Kommission einsetzen.
 1
 
-XI. Ausführungs-, Übergangs- und Schlussbestimmungen 80)
+XI. Ausführungs-, Übergangs- und Schlussbestimmungen 104)
 § 66
 
-Ergänzende Richtlinien und Weisungen 81)
+Ergänzende Richtlinien und Weisungen 105)
 
-Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Leitung des Fachbereichs Personal ergänzende Weisungen oder Richtlinien. 82)
+Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Leitung des Fachbereichs Personal ergänzende Weisungen oder Richtlinien. 106)
 2
-Diese regeln insbesondere 83)
+Diese regeln insbesondere 107)
 a)
 die Jahresarbeitszeit
 b)
@@ -1479,7 +1646,7 @@ f)
 die Dienstwohnungen
 1
 
-§ 66a 84)
+§ 66a 108)
 
 Saldierung allfälliger positiver Mehrleistungsguthaben per 31.12.2015
 
@@ -1493,30 +1660,38 @@ Vorbehalten bleiben die besonderen Regelungen für einzelne Funktionen oder Funk
 besonders starken saisonalen Schwankungen.
 1
 
-§ 66b 85)
+§ 66b 109)
 
-Beschäftigung im Pensionierungsalter
+…
 
-§ 67 86)
+§ 67 110)
 
-Probezeit
+…
 
-§ 68 87)
-§ 69 88)
-§ 70 89)
-§ 71 90)
-79)
-80)
-81)
-82)
-83)
-84)
-85)
-86)
-87)
-88)
-89)
-90)
+§ 68 111)
+
+…
+
+§ 69 112)
+
+…
+
+§ 70 113)
+§ 71 114)
+103)
+104)
+105)
+106)
+107)
+108)
+109)
+110)
+111)
+112)
+113)
+114)
+
+…
 
 Fassung vom 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
 Abschnittstitel XI in der Fassung des GB vom 23. 12. 2014 (wirksam seit 1. 1. 2015, publiziert am 17. 1. 2015).
@@ -1531,15 +1706,22 @@ Aufgehoben am 19. April 2016, wirksam seit 1. Juli 2016 (KB 30.04.2016)
 § 70 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
 § 71 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
 
-18
+20
 
 Personalreglement
 
-RiE 162.110
+§ 72 115)
 
-§ 72 91)
-§ 73 92)
+…
+
+§ 73 116)
+
+…
+
 § 74
+
+Aufhebung bisherigen Rechts
+
 1
 
 Folgende Erlasse werden aufgehoben:
@@ -1562,18 +1744,18 @@ Ordnung betreffend die Abgabe von Dienst- und Arbeitskleidern vom 17. März 1982
 § 75
 1
 
-Aufhebung bisherigen Rechts
+RiE 162.110
 
 Publikation und Wirksamkeit
 
-Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam. 93)
+Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam. 117)
 
-91)
-92)
-93)
+115)
+116)
+117)
 
 § 72 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
 § 73 aufgehoben durch § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
 Publiziert am 24. 7. 2002.
 
-19
+21
