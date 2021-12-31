@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/312"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2020-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20200115/it/xml/fedlex-data-admin-ch-eli-cc-2017-312-20200115-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/312/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-312-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente la costituzione di scorte obbligatorie<br>di medicamenti
 
-del 10 maggio 2017 (Stato 15 gennaio 2020)
+del 10 maggio 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -58,7 +58,7 @@ Dopo aver consultato le cerchie economiche interessate, il Dipartimento federale
 
 ###### Art. 5 Collaborazione tra le autorità
 
-L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici trasmettono all’UFAE, su richiesta, le informazioni di cui dispongono sull’importazione di merci di cui all’articolo 1.
+L’Ufficio federale della dogana e della sicurezza dei confini[^2] e l’Istituto svizzero per gli agenti terapeutici trasmettono all’UFAE, su richiesta, le informazioni di cui dispongono sull’importazione di merci di cui all’articolo 1.
 
 ###### Art. 6 Controlli
 
@@ -82,7 +82,7 @@ In caso di controversie l’UFAE stabilisce mediante decisione, fondandosi sulle
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 luglio 1983[^2] concernente la costituzione di scorte obbligatorie di medicamenti è abrogata.
+L’ordinanza del 6 luglio 1983[^3] concernente la costituzione di scorte obbligatorie di medicamenti è abrogata.
 
 ###### Art. 10 Entrata in vigore
 
@@ -96,7 +96,7 @@ Allegato
 
 ## 1 Antinfettivi
 
-| Codice ATC<sup>[^3]2</sup> | Designazione della merce |
+| Codice ATC<sup>[^4]2</sup> | Designazione della merce |
 |---|---|
 | A07A | antinfettivi intestinali |
 | J01 | antibiotici per uso sistemico |
@@ -108,7 +108,7 @@ Allegato
 | J06BB04 | immunoglobulina antiepatite B |
 | J06BB05 | immunoglobulina antirabica |
 
-| Codice ATCvet<sup>[^4]3</sup> | Designazione della merce |
+| Codice ATCvet<sup>[^5]3</sup> | Designazione della merce |
 |---|---|
 | QA07A | antinfettivi intestinali |
 | QG51 | antinfettivi e antisettici per uso intrauterino |
@@ -171,6 +171,7 @@ Allegato
 | V08DA | mezzi di contrasto per ultrasonologia |  |
 
 [^1]: RS 531
-[^2]: [RU 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
-[^3]: 2 Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
-[^4]: 3 Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no/ATCvet > ATCvet Index.
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^3]: [RU 1983 1004, 2004 1361, 2013 1633, 2014 2305, 2016 1671]
+[^4]: 2 Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no > ATC/DDD Index.
+[^5]: 3 Il codice ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) può essere consultato in inglese (versione ufficiale) sul sito dell’OMS (WHO Collaborating Centre for Drug Statistics Methodology), all’indirizzo: www.whocc.no/ATCvet > ATCvet Index.
