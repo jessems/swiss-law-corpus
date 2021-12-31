@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20200101/de/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die internationale Entwicklungszusammenarbeit <br>und humanitäre Hilfe
 
-vom 12. Dezember 1977 (Stand am 1. Januar 2020)
+vom 12. Dezember 1977 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -41,12 +41,12 @@ Folgende Bundesämter sind mit dem Vollzug des Gesetzes beauftragt:
 In die Zuständigkeit fallen namentlich:
 
 - a. die Vorbereitung der Bundesrats- und Parlamentsgeschäfte;
-- b. die Verwaltung der Rahmenkredite;
-- c. die Vorbereitung und Verhandlung einzelner Massnahmen, die autonom <br> oder mit Partnern und Vermittlern durchgeführt werden;
+- b.[^5] die Verwaltung der Verpflichtungskredite;
+- c. die Vorbereitung und Verhandlung einzelner Massnahmen, die autonom oder mit Partnern und Vermittlern durchgeführt werden;
 - d. die Pflege der Beziehungen zu Partnern oder Vermittlern;
 - e. die Durchführung und Bewertung der einzelnen Massnahmen.
 
-<sup>2</sup> Im Falle der Mitsprache ist das zuständige Bundesamt durch die Meinung des Mitspracheberechtigten nicht gebunden.[^5]
+<sup>2</sup> Im Falle der Mitsprache ist das zuständige Bundesamt durch die Meinung des Mitspracheberechtigten nicht gebunden.[^6]
 
 <sup>3</sup> Im Falle der Mitwirkung kann das zuständige Bundesamt Entscheidungen nur mit Zustimmung des mitwirkenden Bundesamtes treffen.
 
@@ -69,7 +69,7 @@ Als bilaterale Massnahmen gelten insbesondere:
 
 ###### Art. 4 Gesamtkonzeption
 
-Die DEZA[^6] und das SECO sowie die Eidgenössische Finanzverwaltung erarbeiten gemeinsam die Gesamtkonzeption des schweizerischen Beitrages an die internationale Entwicklungszusammenarbeit. Die Koordination obliegt der DEZA.
+Die DEZA[^7] und das SECO sowie die Eidgenössische Finanzverwaltung erarbeiten gemeinsam die Gesamtkonzeption des schweizerischen Beitrages an die internationale Entwicklungszusammenarbeit. Die Koordination obliegt der DEZA.
 
 ###### Art. 5 Mitgestaltung der internationalen Entwicklungspolitik
 
@@ -79,7 +79,7 @@ Die DEZA[^6] und das SECO sowie die Eidgenössische Finanzverwaltung erarbeiten 
 
 ###### Art. 6 Technische Zusammenarbeit
 
-<sup>1</sup> Die DEZA ist für die technische Zusammenarbeit zuständig. Das SECO hat Mitspracherecht.[^7]
+<sup>1</sup> Die DEZA ist für die technische Zusammenarbeit zuständig. Das SECO hat Mitspracherecht.[^8]
 
 <sup>2</sup> Stipendien für die Ausbildung in der Schweiz von Angehörigen der Entwicklungsländer können auch aufgrund des jeweiligen Bundesbeschlusses über die Ausrichtung von Stipendien an ausländische Studierende in der Schweiz gewährt werden. In diesem Fall sind das Eidgenössische Departement des Innern und die Eidgenössische Stipendienkommission, in welcher die DEZA vertreten ist, zuständig.
 
@@ -101,7 +101,7 @@ Die DEZA[^6] und das SECO sowie die Eidgenössische Finanzverwaltung erarbeiten 
 
 <sup>2</sup> Die DEZA und das SECO bestimmen gemeinsam für alle Massnahmen der multilateralen Finanzhilfe die begünstigten Institutionen, die auf sie entfallenden Beträge und die Bedingungen, unter denen die Massnahme durchgeführt wird. Sie legen gemeinsam die schweizerische Haltung in den leitenden Gremien der internationalen und regionalen Institutionen der Entwicklungsfinanzierung fest.
 
-<sup>3</sup> Die DEZA koordiniert den Gesamtbereich der multilateralen Finanzhilfe, namentlich die Vorbereitung der Bundesrats- und Parlamentsgeschäfte. Sie verwaltet die Rahmenkredite.
+<sup>3</sup> Die DEZA koordiniert den Gesamtbereich der multilateralen Finanzhilfe, namentlich die Vorbereitung der Bundesrats- und Parlamentsgeschäfte. Sie verwaltet die Verpflichtungskredite.[^9]
 
 <sup>4</sup> Der Bundesrat bestimmt, welches der beiden Bundesämter für jede einzelne internationale oder regionale Institution der Entwicklungsfinanzierung die Koordination wahrnimmt und ihr gegenüber als zuständiges Bundesamt auftritt.
 
@@ -119,7 +119,7 @@ Neue Formen und Mischformen fallen je nach ihrem Charakter in die Zuständigkeit
 
 # 3. Abschnitt: Humanitäre Hilfe
 
-###### Art. 12[^8] Gesamtkonzeption
+###### Art. 12[^10] Gesamtkonzeption
 
 Die DEZA und die Eidgenössische Finanzverwaltung erarbeiten gemeinsam die Gesamtkonzeption des schweizerischen Beitrages an die internationale humanitäre Hilfe. Die Koordination obliegt der DEZA.
 
@@ -131,33 +131,33 @@ Die DEZA und die Eidgenössische Finanzverwaltung erarbeiten gemeinsam die Gesam
 
 ###### Art. 14 Massnahmen
 
-<sup>1</sup> Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.[^9]
+<sup>1</sup> Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.[^11]
 
-<sup>2</sup> Für die operationelle humanitäre Hilfe verfügt die DEZA über das Schweizerische Korps für Katastrophenhilfe im Ausland (SKH). Dieses wird von Delegierten für Katastrophenhilfe im Ausland geführt.[^10]
+<sup>2</sup> Für die operationelle humanitäre Hilfe verfügt die DEZA über das Schweizerische Korps für Katastrophenhilfe im Ausland (SKH). Dieses wird von Delegierten für Katastrophenhilfe im Ausland geführt.[^12]
 
-<sup>3</sup> Die Zuständigkeiten nach dem Bundesratsbeschluss vom 26. Januar 1972[^11] über die Durchführung des internationalen Weizenabkommens von 1971 (Übereinkommen betreffend Nahrungsmittelhilfe) bleiben vorbehalten.
+<sup>3</sup> Die Zuständigkeiten nach dem Bundesratsbeschluss vom 26. Januar 1972[^13] über die Durchführung des internationalen Weizenabkommens von 1971 (Übereinkommen betreffend Nahrungsmittelhilfe) bleiben vorbehalten.
 
-<sup>4</sup> Die DEZA und das Bundesamt für Landwirtschaft[^12] des WBF führen die Massnahmen nach dem jeweiligen Bundesbeschluss über die Lieferung von Milchprodukten im Rahmen der Lebensmittelhilfe durch.
+<sup>4</sup> Die DEZA und das Bundesamt für Landwirtschaft[^14] des WBF führen die Massnahmen nach dem jeweiligen Bundesbeschluss über die Lieferung von Milchprodukten im Rahmen der Lebensmittelhilfe durch.
 
 # 4. Abschnitt: Finanzkompetenzen, Kontrolle der Verwendung der Mittel
 
 ###### Art. 15 Finanzkompetenzen im Bereich der Entwicklungszusammenarbeit
 
-<sup>1</sup> Der Bundesrat beschliesst Massnahmen, die voraussichtlich mehr als 20 Millionen Franken kosten.[^13]
+<sup>1</sup> Der Bundesrat beschliesst Massnahmen, die voraussichtlich mehr als 20 Millionen Franken kosten.[^15]
 
 <sup>2</sup> Die Finanzkompetenzen der einzelnen Departemente und Bundesämter werden durch Anhang 1 bestimmt.
 
 ###### Art. 16 Finanzkompetenzen im Bereich der humanitären Hilfe
 
-<sup>1</sup> Der Bundesrat beschliesst Massnahmen, die voraussichtlich mehr als 20 Millionen Franken kosten.[^14]
+<sup>1</sup> Der Bundesrat beschliesst Massnahmen, die voraussichtlich mehr als 20 Millionen Franken kosten.[^16]
 
-<sup>2</sup> Die Finanzkompetenzen der einzelnen Departemente und der DEZA werden durch Anhang 2 bestimmt.[^15]
+<sup>2</sup> Die Finanzkompetenzen der einzelnen Departemente und der DEZA werden durch Anhang 2 bestimmt.[^17]
 
-###### Art. 17[^16] Mehrkosten
+###### Art. 17[^18] Mehrkosten
 
 Übersteigen die Kosten von beschlossenen Massnahmen den bewilligten Kredit um nicht mehr als einen Viertel, so können die zuständigen Departemente oder Bundesämter im Rahmen ihrer Finanzkompetenzen die Mehrkosten beschliessen.
 
-###### Art. 18[^17] Änderungen
+###### Art. 18[^19] Änderungen
 
 Die zuständigen Bundesämter können nötigenfalls beschliessen, eine Massnahme zu ändern, wenn dadurch keine Mehrkosten entstehen.
 
@@ -173,7 +173,7 @@ Massnahmen, Mehrkosten und Änderungen werden schriftlich begründet und beschlo
 
 # 5. Abschnitt: Vollzug
 
-###### Art. 21[^18] Vertragliche Regelung
+###### Art. 21[^20] Vertragliche Regelung
 
 <sup>1</sup> Mit den Partnern und Vermittlern werden über die Durchführung der Massnahmen, soweit es deren Art erlaubt, Vereinbarungen getroffen.
 
@@ -185,13 +185,13 @@ Die zuständigen Bundesstellen können für die Durchführung von Massnahmen der
 
 ###### Art. 23 Materialbeschaffung
 
-Für die Materialbeschaffung gilt die Einkaufsverordnung vom 8. Dezember 1975[^19]. Dabei sind die Verhältnisse im Partnerland und der allgemeine Entwicklungseffekt zu berücksichtigen.
+Für die Materialbeschaffung gilt die Einkaufsverordnung vom 8. Dezember 1975[^21]. Dabei sind die Verhältnisse im Partnerland und der allgemeine Entwicklungseffekt zu berücksichtigen.
 
 # 6. Abschnitt: Besondere Organe
 
-###### Art. 24 Interdepartementales Komitee <br>für internationale Entwicklung und Zusammenarbeit[^20]
+###### Art. 24 Interdepartementales Komitee <br>für internationale Entwicklung und Zusammenarbeit[^22]
 
-<sup>1</sup> Das Interdepartementale Komitee für internationale Entwicklung und Zusammenarbeit (IKEZ) setzt sich aus Vertretern der DEZA, des SECO und der Eidgenössischen Finanzverwaltung zusammen. Vertreter weiterer Bundesstellen, namentlich der Politischen Direktion des EDA, des Bundesamtes für Kultur und des Bundesamtes für Gesundheit des Eidgenössischen Departementes des Innern, des Staatssekretariats für Bildung, Forschung und Innovation[^21] und des Bundesamtes für Landwirtschaft des WBF, des Bundesamtes für Umwelt, Wald und Landschaft des Eidgenössischen Departementes für Umwelt, Verkehr, Energie und Kommunikation und des Generalsekretariates des Eidgenössischen Justiz- und Polizeidepartementes können an den Sitzungen des IKEZ teilnehmen, wenn Fragen behandelt werden, die ihre Zuständigkeiten berühren.[^22]
+<sup>1</sup> Das Interdepartementale Komitee für internationale Entwicklung und Zusammenarbeit (IKEZ) setzt sich aus Vertretern der DEZA, des SECO und der Eidgenössischen Finanzverwaltung zusammen. Vertreter weiterer Bundesstellen, namentlich der Politischen Direktion des EDA, des Bundesamtes für Kultur und des Bundesamtes für Gesundheit des Eidgenössischen Departementes des Innern, des Staatssekretariats für Bildung, Forschung und Innovation[^23] und des Bundesamtes für Landwirtschaft des WBF, des Bundesamtes für Umwelt, Wald und Landschaft des Eidgenössischen Departementes für Umwelt, Verkehr, Energie und Kommunikation und des Generalsekretariates des Eidgenössischen Justiz- und Polizeidepartementes können an den Sitzungen des IKEZ teilnehmen, wenn Fragen behandelt werden, die ihre Zuständigkeiten berühren.[^24]
 
 <sup>2</sup>
 
@@ -204,27 +204,27 @@ Dem IKEZ obliegen insbesondere:
 
 <sup>3</sup> Die DEZA stellt den Präsidenten, koordiniert die Arbeiten und führt das Sekretariat. Jede Stelle, die im IKEZ vertreten ist, kann die Einberufung einer Sitzung verlangen.
 
-###### Art. 25 Beratende Kommission für internationale Zusammenarbeit[^23]
+###### Art. 25 Beratende Kommission für internationale Zusammenarbeit[^25]
 
-<sup>1</sup> Die Beratende Kommission für internationale Zusammenarbeit (beratende Kommission) setzt sich aus höchstens 15 Mitgliedern zusammen. Diese dürfen nicht der Bundesverwaltung angehören.[^24]
+<sup>1</sup> Die Beratende Kommission für internationale Zusammenarbeit (beratende Kommission) setzt sich aus höchstens 15 Mitgliedern zusammen. Diese dürfen nicht der Bundesverwaltung angehören.[^26]
 
 <sup>2</sup> Die beratende Kommission
 
 - a. berät den Bundesrat in Fragen der internationalen Entwicklungszusammenarbeit, der humanitären Hilfe und der Zusammenarbeit mit den Staaten Osteuropas;
 - b. prüft namentlich Ziele, Prioritäten und Gesamtkonzeption der Zusammenarbeit;
-- c. kann eigene Vorschläge unterbreiten.[^25]
+- c. kann eigene Vorschläge unterbreiten.[^27]
 
 <sup>3</sup> Die gemeinsamen Sitzungen mit der konsultativen Kommission für Handelspolitik werden von den Präsidenten der beiden Kommissionen geleitet. Die Sitzungen werden nach Bedarf, auf Initiative der beiden Präsidenten oder wenn es eine der beiden Kommissionen verlangt, einberufen.
 
 <sup>4</sup> Die DEZA führt das Sekretariat der beratenden Kommission und der gemeinsamen Sitzungen.
 
-###### Art. 26[^26]
+###### Art. 26[^28]
 
 # 7. Abschnitt: Besondere Aufgaben
 
 ###### Art. 27 Information und Pflege der Beziehungen im Inland
 
-<sup>1</sup> Die zuständigen Bundesämter informieren die Öffentlichkeit über die internationale Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie über den schweizerischen Beitrag.[^27]
+<sup>1</sup> Die zuständigen Bundesämter informieren die Öffentlichkeit über die internationale Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie über den schweizerischen Beitrag.[^29]
 
 <sup>2</sup> Sie pflegen die Beziehungen zu den Kantonen, Gemeinden und Hochschulen sowie zu den schweizerischen Organisationen und privaten Kreisen, soweit es der Förderung der Entwicklungszusammenarbeit und humanitären Hilfe dient.
 
@@ -246,9 +246,9 @@ Dem IKEZ obliegen insbesondere:
 
 # 8. Abschnitt: ...
 
-###### Art. 30[^28]
+###### Art. 30[^30]
 
-# 8a. Abschnitt:[^29] Gesellschaft zur Unterstützung des Bundes bei der wirtschaftlichen Zusammenarbeit in Entwicklungs- und Transitionsländern
+# 8a. Abschnitt:[^31] Gesellschaft zur Unterstützung des Bundes bei der wirtschaftlichen Zusammenarbeit in Entwicklungs- und Transitionsländern
 
 ###### Art. 30a Zweck und Aufgaben
 
@@ -276,13 +276,13 @@ Die Gesellschaft finanziert sich durch eigene Geschäftstätigkeit.
 
 ###### Art. 31 Aufhebung bisherigen Rechts
 
-Es wird insbesondere die Verordnung vom 13. September 1972[^30] über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
+Es wird insbesondere die Verordnung vom 13. September 1972[^32] über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
 
 ###### Art. 32 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
-# Übergangsbestimmungen zur Änderung vom 5. März 2010[^31]
+# Übergangsbestimmungen zur Änderung vom 5. März 2010[^33]
 
 <sup>1</sup> Das WBF:
 
@@ -302,7 +302,7 @@ Anhang 1
 | Verpflichtungsbetrag | Finanzkompetenz für Massnahmen <br>der technischen Zusammenarbeit (Art. 6) | Finanzkompetenz <br>für Massnahmen der bilateralen Finanzhilfe, für die die DEZA <br>zuständig ist <br>(Art. 7 Abs. 1) | Finanzkompetenz <br>für Massnahmen der bilateralen Finanzhilfe, für die das SECO <br>zuständig ist <br>(Art. 7 Abs. 2) | Finanzkompetenz <br>für Massnahmen der multilateralen Finanzhilfe, für welche die DEZA die Koordination hat <br>(Art. 8 Abs. 4) | Finanzkompetenz <br>für Massnahmen der multilateralen Finanzhilfe, für welche das SECO die Koordination hat <br>(Art. 8 Abs. 4) | Finanzkompetenz für handelspolitische Massnahmen und Massnahmen zur Förderung des Einsatzes privatwirtschaftlicher Mittel <br>(Art. 9 und 10) |
 |---|---|---|---|---|---|---|
 | über<br>20 Mio. Fr. | Bundesrat | Bundesrat | Bundesrat | Bundesrat | Bundesrat | Bundesrat |
-| über<br>10 Mio. Fr.<br>bis<br>20 Mio. Fr. | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung mit Zustimmung des Eidgenössischen Departementes für auswärtige Angelegenheiten und des <br>Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung<br>mit Zustimmung des Eidgenössischen Departementes für auswärtige Angelegenheiten und des <br>Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung<br>mit Zustimmung des Eidgenössischen Finanzdepartementes |
+| über<br>10 Mio. Fr.<br>bis<br>20 Mio. Fr. | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung mit Zustimmung des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für auswärtige Angelegenheiten <br>mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung und des Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung<br>mit Zustimmung des Eidgenössischen Departementes für auswärtige Angelegenheiten und des <br>Eidgenössischen Finanzdepartementes | Eidgenössisches Departement für Wirtschaft, Bildung und Forschung<br>mit Zustimmung des Eidgenössischen Finanzdepartementes |
 | bis<br>10 Mio. Fr. | DEZA | DEZA | SECO | DEZA mit <br>Zustimmung des <br>SECO | SECO mit <br>Zustimmung der <br>DEZA | SECO |
 
 Anhang 2
@@ -311,42 +311,42 @@ Anhang 2
 
 # Finanzkompetenzen im Bereich der humanitären Hilfe
 
-Verpflichtungsbetrag Finanzkompetenz für Massnahmen der humanitären Hilfe <br>(inkl. Massnahmen der Katastrophenhilfe im Ausland)
-
-über 20 Mio. Fr. Bundesrat
-
-über 10 Mio. Fr. Eidgenössisches Departement für auswärtige Angelegenheiten mit <br>bis 20 Mio. Fr. Zustimmung des Eidgenössischen Finanzdepartementes
-
-bis 10 Mio. Fr. DEZA
+| Verpflichtungsbetrag | Finanzkompetenz für Massnahmen der humanitären Hilfe <br>(inkl. Massnahmen der Katastrophenhilfe im Ausland) |
+|---|---|
+| über 20 Mio. Fr. | Bundesrat |
+| über 10 Mio. Fr.<br>bis 20 Mio. Fr. | Eidgenössisches Departement für auswärtige Angelegenheiten mit <br>Zustimmung des Eidgenössischen Finanzdepartementes |
+| bis 10 Mio. Fr. | DEZA |
 
 [^1]: SR 974.0
 [^2]: Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
 [^3]: Ausdruck gemäss Art. 21 Ziff. 23 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^5]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
-[^6]: Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^7]: Fassung gemäss Ziff. I der V vom 15. Febr. 2012, in Kraft seit 1. April 2012 (AS 2012 931).
-[^8]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
-[^9]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^5]: Fassung gemäss Anhang Ziff. 8 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^6]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^7]: Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^8]: Fassung gemäss Ziff. I der V vom 15. Febr. 2012, in Kraft seit 1. April 2012 (AS 2012 931).
+[^9]: Fassung gemäss Anhang Ziff. 8 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
 [^10]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
-[^11]: [AS 1972 239; AS 1983 1055 Art. 14. AS 1989 72 Art. 6 Abs. 1]. Heute: nach der V vom 21. Dez. 1988 über die Anwendung des Übereink. betreffend Nahrungsmittelhilfe des Internationalen Weizenabk. von 1986 (SR 916.111.311.2).
-[^12]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
-[^13]: Fassung gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-[^14]: Fassung gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-[^15]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
-[^16]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^11]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^12]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^13]: [AS 1972 239; AS 1983 1055 Art. 14. AS 1989 72 Art. 6 Abs. 1]. Heute: nach der V vom 21. Dez. 1988 über die Anwendung des Übereink. betreffend Nahrungsmittelhilfe des Internationalen Weizenabk. von 1986 (SR 916.111.311.2).
+[^14]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^15]: Fassung gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+[^16]: Fassung gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
 [^17]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
-[^18]: Fassung gemäss Ziff. I der V vom 27. Mai 2015, in Kraft seit 15. Juni 2015 (AS 2015 1683).
-[^19]: [AS 1975 2373, 1988 1206, 1993 2525. AS 1996 518 Art. 71 Bst. b]. Siehe heute die V vom 11. Dez. 1995 über das öffentliche Beschaffungswesen (SR 172.056.11).
-[^20]: Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
-[^21]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^22]: Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
-[^23]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^24]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4723).
-[^25]: Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
-[^26]: Aufgehoben durch Ziff. II 14 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
-[^27]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
-[^28]: Aufgehoben durch Ziff. II 111 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^29]: Eingefügt gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. April 2010 (AS 2010 933).
-[^30]: [AS 1972 2427]
-[^31]: AS 2010 933
+[^18]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^19]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^20]: Fassung gemäss Ziff. I der V vom 27. Mai 2015, in Kraft seit 15. Juni 2015 (AS 2015 1683).
+[^21]: [AS 1975 2373; 1988 1206; 1993 2525. AS 1996 518 Art. 71 Bst. b]. Siehe heute die V vom 11. Dez. 1995 über das öffentliche Beschaffungswesen (SR 172.056.11).
+[^22]: Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
+[^23]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^24]: Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
+[^25]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^26]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4723).
+[^27]: Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998 (AS 1998 873).
+[^28]: Aufgehoben durch Ziff. II 14 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
+[^29]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
+[^30]: Aufgehoben durch Ziff. II 111 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^31]: Eingefügt gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. April 2010 (AS 2010 933).
+[^32]: [AS 1972 2427]
+[^33]: AS 2010 933
