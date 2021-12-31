@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Ordinanza del 26 aprile 2017 sulla radioprotezione (ORaP)"
 short: "ORaP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-502-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-502-20220101-it-xml-14.xml"
 format: "akn"
 ---
 
 814.501
 
-Ordinanza<br>sulla radioprotezione
+Ordinanza <br>sulla radioprotezione
 
 (ORaP)
 
-del 26 aprile 2017 (Stato 1° gennaio 2021)
+del 26 aprile 2017 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -989,7 +989,7 @@ I seguenti dati relativi a persone professionalmente esposte a radiazioni sono m
 
 - a. cognomi, nomi, cognomi precedenti;
 - b. data di nascita;
-- c. numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^31] su l’assicurazione per la vecchiaia e per i superstiti;
+- c.[^31] numero AVS;
 - d. sesso;
 - e. nome, indirizzo e IDI dell’azienda;
 - f. valori di dose accertati in Svizzera e all’estero;
@@ -1647,7 +1647,7 @@ Il prima possibile, devono:
 
 ###### Art. 127 Obbligo di notifica dei titolari delle licenze
 
-I titolari delle licenze devono notificare
+I titolari delle licenze devono notificare:
 
 - a. ogni incidente: all’autorità di vigilanza;
 - b. gli incidenti di cui all’articolo 122 lettera b: anche alla Centrale nazionale d’allarme (CENAL);
@@ -2370,7 +2370,7 @@ L’UFSP può incaricare terzi di eseguire i controlli, in particolare:
 
 <sup>6</sup> D’intesa con le autorità preposte al rilascio delle licenze, la Direzione generale delle dogane emana istruzioni interne per il controllo dell’importazione, dell’esportazione e del transito di materiale radioattivo.
 
-<sup>7</sup> Se richiesto, la Direzione generale delle dogane può trasmettere alle autorità preposte al rilascio delle licenze e alle autorità di vigilanza i dati dalle dichiarazioni doganali.
+<sup>7</sup> Se richiesto, l’Ufficio federale della dogana e della sicurezza dei confini[^59] può trasmettere alle autorità preposte al rilascio delle licenze e alle autorità di vigilanza i dati dalle dichiarazioni doganali.
 
 ### Sezione 2: Sorveglianza delle radiazioni ionizzanti e della radioattività nell’ambiente
 
@@ -2410,7 +2410,7 @@ L’UFSP può incaricare terzi di eseguire i controlli, in particolare:
 
 <sup>1</sup> L’IFSN, l’INSAI, la CENAL, i Cantoni e i laboratori coinvolti mettono a disposizione dell’UFSP i dati raccolti nel quadro della sorveglianza, dopo averli interpretati.
 
-<sup>2</sup> L’UFSP valuta la situazione radiologica sulla base dei risultati del programma di prelievo di campioni e di misurazioni di cui all’articolo 193. Calcola e verifica le dosi accumulate dalla popolazione. Sono fatte salve le disposizioni dell’OSMFP[^59] nelle situazioni di esposizione di emergenza.
+<sup>2</sup> L’UFSP valuta la situazione radiologica sulla base dei risultati del programma di prelievo di campioni e di misurazioni di cui all’articolo 193. Calcola e verifica le dosi accumulate dalla popolazione. Sono fatte salve le disposizioni dell’OSMFP[^60] nelle situazioni di esposizione di emergenza.
 
 <sup>3</sup> L’UFSP accerta l’esposizione a radiazioni della popolazione secondo gli allegati 3–6.
 
@@ -2438,7 +2438,7 @@ L’UFAC sorveglia gli operatori di aeromobili per quanto concerne la sorveglian
 
 ###### Art. 198
 
-<sup>1</sup> La CPR è una commissione consultiva permanente ai sensi dell’articolo 8*a* capoverso 2 OLOGA[^60].
+<sup>1</sup> La CPR è una commissione consultiva permanente ai sensi dell’articolo 8*a* capoverso 2 OLOGA[^61].
 
 <sup>2</sup>
 
@@ -2450,7 +2450,7 @@ Presta consulenza al Consiglio federale, al DFI, al DATEC, al DDPS, all’IFSN, 
   - 1. all’interpretazione e alla valutazione di raccomandazioni internazionali concernenti la radioprotezione in vista di una loro applicazione in Svizzera,
   - 2. all’elaborazione e allo sviluppo di principi unitari per l’applicazione delle prescrizioni relative alla radioprotezione,
   - 3. alla radioattività ambientale, ai risultati della sorveglianza, all’interpretazione dei risultati e alle dosi di radiazione che ne risultano per la popolazione;
-- c. nell’elaborare e pubblicare[^61], in collaborazione con le associazioni professionali e di categoria interessate, raccomandazioni a giustificazione delle procedure diagnostiche o terapeutiche di cui all’articolo 28 capoversi 1 e 2;
+- c. nell’elaborare e pubblicare[^62], in collaborazione con le associazioni professionali e di categoria interessate, raccomandazioni a giustificazione delle procedure diagnostiche o terapeutiche di cui all’articolo 28 capoversi 1 e 2;
 - d. nell’elaborare rapporti e pareri su incarico del Consiglio federale o delle autorità di vigilanza.
 
 <sup>3</sup> La CPR si compone di specialisti in campo scientifico e industriale.
@@ -2479,7 +2479,7 @@ Presta consulenza al Consiglio federale, al DFI, al DATEC, al DDPS, all’IFSN, 
 
 ###### Art. 200 Abrogazione di un altro atto normativo
 
-L’ordinanza del 22 giugno 1994[^62] sulla radioprotezione è abrogata.
+L’ordinanza del 22 giugno 1994[^63] sulla radioprotezione è abrogata.
 
 ###### Art. 201 Modifica di altri atti normativi
 
@@ -2592,7 +2592,6 @@ Livelli di allontanamento NORM per radionuclidi presenti in natura in sostanze s
 - – Radionuclidi naturali della serie U-238 1 000 Bq/kg
 - – Radionuclidi naturali della serie Th-232 1 000 Bq/kg
 - – K-40 10 000 Bq/kg
-- [tab]
 
 Allegato 3
 
@@ -2602,9 +2601,9 @@ Allegato 3
 
 Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce alla tabella.
 
-|  |  |  | Grandezze di apprezzamento |  |  |  |  | Livello di allontanamento |  | Livello di licenza | Vincoli |  |  |  |
+|  |  |  | Grandezze di apprezzamento | Livello di <br>allontanamento | Livello <br>di licenza | Vincoli |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Radionuclide | Tempo di dimezzamento | Tipo di decadimento e di radiazione | ***e*****<sub>inh</sub>**<br>Sv/Bq | ***e*****<sub>ing</sub>**<br>Sv/Bq | ***h*****<sub>10</sub>**<br>(mSv/h)/ GBq a 1 m di distanza | ***h*****<sub>0,07</sub>**<br>(mSv/h)/ GBq a 10 cm di distanza | ***h*****<sub>c,0,07</sub>**<br>(mSv/h)/ (kBq/ cm<sup>2</sup>) | **LL** <br>Bq/g |  | **LA** <br>Bq | **CA** <br>Bq/m<sup>3</sup> |  | **CS** <br>Bq/ cm<sup>2</sup> | Nuclide figlio instabile |
+| Radionuclide | Tempo <br>di dimezzamento | Tipo <br>di decadimento <br>e di radiazione | ***e*****<sub>inh</sub>**<br>Sv/Bq | ***e*****<sub>ing</sub>**<br>Sv/Bq | ***h*****<sub>10</sub>**<br>(mSv/h)/ <br>GBq a <br>1 m di <br>distanza | ***h*****<sub>0,07</sub>**<br>(mSv/h)/ <br>GBq a <br>10 cm di <br>distanza | ***h*****<sub>c,0,07</sub>**<br>(mSv/h)/ <br>(kBq/ <br>cm<sup>2</sup>) | **LL** <br>Bq/g |  | **LA** <br>Bq | **CA** <br>Bq/m<sup>3</sup> |  | **CS** <br>Bq/ <br>cm<sup>2</sup> | Nuclide figlio <br>instabile |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |  | 10 | 11 |  | 12 | 13 |
 | H-3, OBT | 12.32 a | β<sup>–</sup> | 4.10 E-11 | 4.20 E-11 | <0.001 | <1 | <0.1 | 1.E+02 |  | 1.00 E+08 | 2.00 E+05 |  | 1000 |  |
 | H-3, HTO |  | β<sup>–</sup> | 1.80 E-11 | 1.80 E-11 | <0.001 | <1 | <0.1 | 1.E+02 |  | 3.00 E+08 | 5.00 E+05 |  | 1000 |  |
@@ -2667,7 +2666,7 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Mn-53 | 3.7 E6 a | ec / ph | 3.60E-11 | 3.00E-11 | <0.001 | 20 | <0.1 | 1.E+02 |  | 1.00E+08 | 2.00E+05 |  | 1000 |  |
 | Mn-54 | 312.12 d | ec, β<sup>+</sup>, β<sup>–</sup> / ph | 1.20E-09 | 7.10E-10 | 0.126 | 10 | 0.1 | 1.E-01 |  | 4.00E+06 | 7.00E+03 |  | 100 |  |
 | Mn-56 | 2.5789 h | β<sup>–</sup> / ph | 2.00E-10 | 2.50E-10 | 0.275 | 1000 | 1.7 | 1.E+01 | [1] | 3.00E+07 | 4.00E+04 |  | 3 |  |
-| Fe-52 | 8.275 h | ec, β<sup>+</sup> / ph | 9.50E-10 | 1.40E-09 | 0.116 | 900 | 1 | 1.E+01 | [2] | 5.00E+06 | 9.00E+03 |  | 10 | → Mn-52m [6] |
+| Fe-52 | 8.275 h | ec, β<sup>+</sup>/ ph | 9.50E-10 | 1.40E-09 | 0.116 | 900 | 1 | 1.E+01 | [2] | 5.00E+06 | 9.00E+03 |  | 10 | → Mn-52m [6] |
 | Fe-55 | 2.737 a | ec / ph | 9.20E-10 | 3.30E-10 | <0.001 | 20 | <0.1 | 1.E+03 |  | 5.00E+06 | 9.00E+03 |  | 1000 |  |
 | Fe-59 | 44.495 d | β<sup>–</sup> / ph | 3.20E-09 | 1.80E-09 | 0.175 | 1000 | 1.1 | 1.E+00 |  | 2.00E+06 | 3.00E+03 |  | 3 |  |
 | Fe-60 | 1.5 E6 a | β<sup>–</sup> | 3.30E-07 | 1.10E-07 | <0.001 | 90 | 0.3 | 1.E+01 | [2] | 2.00E+04 | 3.00E+01 |  | 3 | → Co-60m |
@@ -2766,7 +2765,7 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Sr-87m | 2.815 h | it, ec / ph | 3.50E-11 | 3.30E-11 | 0.053 | 300 | 0.3 | 1.E+02 | [1] | 1.00E+08 | 2.00E+05 |  | 30 | → Rb-87 |
 | Sr-89 | 50.53 d | β<sup>–</sup> | 5.60E-09 | 2.60E-09 | <0.001 | 1000 | 1.6 | 1.E+03 | [2] | 9.00E+05 | 1.00E+03 |  | 3 |  |
 | Sr-90 | 28.79 a | β<sup>–</sup> | 7.70E-08 | 2.80E-08 | <0.001 | 1000 | 1.4 | 1.E+00 | [2] | 6.00E+04 | 1.00E+02 |  | 3 | → Y-90 [6] |
-| Sr-91 | 9.63 h | β<sup>–</sup> / ph | 5.70E-10 | 7.60E-10 | 0.117 | 1000 | 1.6 | 1.E+01 | [2] | 9.00E+06 | 1.00E+04 |  | 3 | → Y-91m, Y-91 |
+| Sr-91 | 9.63 h | β<sup>–</sup> / ph | 5.70E-10 | 7.60E-10 | 0.117 | 1000 | 1.6 | 1.E+01 | [2] | 9.00E+06 | 1.00E+04 |  | 3 | → Y-91m, <br>Y-91 |
 | Sr-92 | 2.66 h | β<sup>–</sup> / ph | 3.40E-10 | 4.90E-10 | 0.194 | 1000 | 1.4 | 1.E+01 | [1] | 1.00E+07 | 2.00E+04 |  | 3 | → Y-92 [6] |
 | Y-86 | 14.74 h | ec, β<sup>+</sup> / ph | 8.10E-10 | 9.60E-10 | 0.515 | 500 | 0.8 | 1.E+00 |  | 6.00E+06 | 1.00E+04 |  | 10 |  |
 | Y-86m | 48 min | it, ec, β<sup>+</sup> / ph | 4.90E-11 | 5.60E-11 | 0.034 | 200 | 0.1 | 1.E+02 | [1] | 1.00E+08 | 2.00E+05 |  | 100 | → Y-86 [6] |
@@ -2803,10 +2802,10 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Mo-90 | 5.56 h | ec, β<sup>+</sup> / ph | 5.60E-10 | 6.20E-10 | 0.147 | 1000 | 1.4 | 1.E+01 | [1] | 9.00E+06 | 1.00E+04 |  | 3 | → Nb-90 [6] |
 | Mo-93 | 4.0 E3 a | ec / ph | 1.40E-09 | 2.60E-09 | 0.016 | 4 | <0.1 | 1.E+01 |  | 4.00E+06 | 6.00E+03 |  | 100 |  |
 | Mo-93m | 6.85 h | it, ec / ph | 3.00E-10 | 2.80E-10 | 0.330 | 800 | 0.8 | 1.E+01 |  | 2.00E+07 | 3.00E+04 |  | 10 | → Mo-93 |
-| Mo-99 | 65.94 h | β<sup>–</sup> / ph | 1.10E-09 | 1.20E-09 | 0.024 | 1000 | 1.6 | 1.E+01 | [2] | 5.00E+06 | 8.00E+03 |  | 3 | → Tc-99m, Tc-99 |
+| Mo-99 | 65.94 h | β<sup>–</sup> / ph | 1.10E-09 | 1.20E-09 | 0.024 | 1000 | 1.6 | 1.E+01 | [2] | 5.00E+06 | 8.00E+03 |  | 3 | → Tc-99m, <br>Tc-99 |
 | Mo-101 | 14.61 min | β<sup>–</sup> / ph | 4.50E-11 | 4.20E-11 | 0.196 | 1000 | 1.7 | 1.E+01 | [1] | 1.00E+08 | 2.00E+05 |  | 3 | → Tc-101 |
 | Tc-93 | 2.75 h | ec, β<sup>+</sup> / ph | 6.50E-11 | 4.90E-11 | 0.222 | 20 | 0.1 | 1.E+01 | [1] | 8.00E+07 | 1.00E+05 |  | 100 | → Mo-93 |
-| Tc-93m | 43.5 min | it, ec, β<sup>+</sup> / ph | 3.10E-11 | 2.40E-11 | 0.098 | 300 | 0.4 | 1.E+01 | [1] | 2.00E+08 | 3.00E+05 |  | 10 | → Tc-93, Mo-93 |
+| Tc-93m | 43.5 min | it, ec, β<sup>+</sup> / ph | 3.10E-11 | 2.40E-11 | 0.098 | 300 | 0.4 | 1.E+01 | [1] | 2.00E+08 | 3.00E+05 |  | 10 | → Tc-93, <br>Mo-93 |
 | Tc-94 | 293 min | ec, β<sup>+</sup> / ph | 2.20E-10 | 1.80E-10 | 0.414 | 200 | 0.4 | 1.E+01 | [1] | 2.00E+07 | 4.00E+04 |  | 10 |  |
 | Tc-94m | 52.0 min | ec, β<sup>+</sup> / ph | 8.00E-11 | 1.10E-10 | 0.285 | 700 | 1.3 | 1.E+01 | [1] | 6.00E+07 | 1.00E+05 |  | 3 |  |
 | Tc-95 | 20.0 h | ec / ph | 1.80E-10 | 1.60E-10 | 0.135 | 20 | 0.1 | 1.E+01 |  | 3.00E+07 | 5.00E+04 |  | 100 |  |
@@ -2852,7 +2851,7 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Ag-110m / Ag-110 | 249.76 d | β<sup>–</sup>, it / ph | 7.30E-09 | 2.80E-09 | 0.409 | 500 | 0.6 | 1.E-01 | [2] | 7.00E+05 | 1.00E+03 |  | 10 |  |
 | Ag-111 | 7.45 d | β<sup>–</sup> / ph | 1.60E-09 | 1.30E-09 | 0.004 | 1000 | 1.6 | 1.E+02 |  | 3.00E+06 | 5.00E+03 |  | 3 |  |
 | Ag-112 | 3.130 h | β<sup>–</sup> / ph | 2.60E-10 | 4.30E-10 | 0.640 | 1000 | 1.7 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 3 |  |
-| Ag-115 | 20.0 min | β<sup>–</sup> / ph | 4.40E-11 | 6.00E-11 | 0.181 | 1000 | 1.7 | 1.E+01 | [1] | 1.00E+08 | 2.00E+05 |  | 3 | → Cd-115, Cd-115m |
+| Ag-115 | 20.0 min | β<sup>–</sup> / ph | 4.40E-11 | 6.00E-11 | 0.181 | 1000 | 1.7 | 1.E+01 | [1] | 1.00E+08 | 2.00E+05 |  | 3 | → Cd-115, <br>Cd-115m |
 | Cd-104 | 57.7 min | ec / ph | 6.30E-11 | 5.80E-11 | 0.062 | 20 | 0.1 | 1.E+02 | [1] | 8.00E+07 | 1.00E+05 |  | 100 | → Ag-104 [6] |
 | Cd-107 | 6.50 h | ec, β<sup>+</sup> / ph | 1.10E-10 | 6.20E-11 | 0.030 | 20 | 0.6 | 1.E+03 | [1] | 5.00E+07 | 8.00E+04 |  | 10 |  |
 | Cd-109 | 461.4 d | ec / ph | 9.60E-09 | 2.00E-09 | 0.027 | 5 | 0.4 | 1.E+00 | [2] | 5.00E+05 | 9.00E+02 |  | 10 |  |
@@ -2860,8 +2859,8 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Cd-113m | 14.1 a | β<sup>–</sup>, it | 1.30E-07 | 2.30E-08 | <0.001 | 1000 | 1.4 | 1.E-01 | [2] | 4.00E+04 | 6.00E+01 |  | 3 |  |
 | Cd-115 | 53.46 h | β<sup>–</sup> / ph | 1.30E-09 | 1.40E-09 | 0.037 | 1000 | 1.5 | 1.E+01 | [2] | 4.00E+06 | 6.00E+03 |  | 3 | → In-115 |
 | Cd-115m | 44.6 d | β<sup>–</sup> / ph | 6.40E-09 | 3.30E-09 | 0.003 | 1000 | 1.6 | 1.E+02 | [2] | 8.00E+05 | 1.00E+03 |  | 3 | → In-115 |
-| Cd-117 | 2.49 h | β<sup>–</sup> / ph | 2.50E-10 | 2.80E-10 | 0.158 | 1000 | 1.5 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 3 | → In-117m, In-117 |
-| Cd-117m | 3.36 h | β<sup>–</sup> / ph | 3.20E-10 | 2.80E-10 | 0.282 | 1000 | 1.5 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 3 | → In-117, In-117m |
+| Cd-117 | 2.49 h | β<sup>–</sup> / ph | 2.50E-10 | 2.80E-10 | 0.158 | 1000 | 1.5 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 3 | → In-117m, <br>In-117 |
+| Cd-117m | 3.36 h | β<sup>–</sup> / ph | 3.20E-10 | 2.80E-10 | 0.282 | 1000 | 1.5 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 3 | → In-117, <br>In-117m |
 | In-109 | 4.2 h | ec, β<sup>+</sup> / ph | 7.30E-11 | 6.60E-11 | 0.117 | 300 | 0.3 | 1.E+01 | [1] | 7.00E+07 | 1.00E+05 |  | 30 | → Cd-109 |
 | In-110 | 4.9 h | ec, β<sup>+</sup> / ph | 2.50E-10 | 2.40E-10 | 0.468 | 60 | 0.2 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 30 |  |
 | In-110m | 69.1 min | ec, β<sup>+</sup> / ph | 8.10E-11 | 1.00E-10 | 0.238 | 700 | 1.1 | 1.E+01 | [1] | 6.00E+07 | 1.00E+05 |  | 3 |  |
@@ -2902,12 +2901,12 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Sb-125 | 2.75856 a | β<sup>–</sup> / ph | 3.30E-09 | 1.10E-09 | 0.076 | 700 | 0.7 | 1.E-01 | [2] | 2.00E+06 | 3.00E+03 |  | 10 | → Te-125m |
 | Sb-126 | 12.35 j | β<sup>–</sup> / ph | 3.20E-09 | 2.40E-09 | 0.434 | 1000 | 1.5 | 1.E+00 |  | 2.00E+06 | 3.00E+03 |  | 3 |  |
 | Sb-126m | 19.15 min | β<sup>–</sup>, it / ph | 3.30E-11 | 3.60E-11 | 0.239 | 1000 | 1.5 | 1.E+01 | [1] | 2.00E+08 | 3.00E+05 |  | 3 | → Sb-126 [6] |
-| Sb-127 | 3.85 d | β<sup>–</sup> / ph | 1.70E-09 | 1.70E-09 | 0.106 | 1000 | 1.6 | 1.E+01 | [2] | 3.00E+06 | 5.00E+03 |  | 3 | → Te-127, Te-127m |
+| Sb-127 | 3.85 d | β<sup>–</sup> / ph | 1.70E-09 | 1.70E-09 | 0.106 | 1000 | 1.6 | 1.E+01 | [2] | 3.00E+06 | 5.00E+03 |  | 3 | → Te-127, <br>Te-127m |
 | Sb-128 | 9.01 h | β<sup>–</sup> / ph | 6.70E-10 | 7.60E-10 | 0.472 | 1000 | 1.8 | 1.E+01 |  | 7.00E+06 | 1.00E+04 |  | 3 |  |
 | Sb-128m | 10.4 min | β<sup>–</sup>, it / ph | 2.60E-11 | 3.30E-11 | 0.313 | 1000 | 1.8 | 1.E+01 | [1] | 2.00E+08 | 3.00E+05 |  | 3 |  |
-| Sb-129 | 4.40 h | β<sup>–</sup> / ph | 3.50E-10 | 4.20E-10 | 0.212 | 1000 | 1.6 | 1.E+01 | [1] | 1.00E+07 | 2.00E+04 |  | 3 | → Te-129, Te-129m |
+| Sb-129 | 4.40 h | β<sup>–</sup> / ph | 3.50E-10 | 4.20E-10 | 0.212 | 1000 | 1.6 | 1.E+01 | [1] | 1.00E+07 | 2.00E+04 |  | 3 | → Te-129, <br>Te-129m |
 | Sb-130 | 39.5 min | β<sup>–</sup> / ph | 9.10E-11 | 9.10E-11 | 0.505 | 2000 | 2.1 | 1.E+01 | [1] | 5.00E+07 | 9.00E+04 |  | 3 |  |
-| Sb-131 | 23.03 min | β<sup>–</sup> / ph | 8.30E-11 | 1.00E-10 | 0.278 | 1000 | 1.7 | 1.E+01 | [1] | 6.00E+07 | 1.00E+05 |  | 3 | → Te-131, Te-131m |
+| Sb-131 | 23.03 min | β<sup>–</sup> / ph | 8.30E-11 | 1.00E-10 | 0.278 | 1000 | 1.7 | 1.E+01 | [1] | 6.00E+07 | 1.00E+05 |  | 3 | → Te-131, <br>Te-131m |
 | Te-116 | 2.49 h | ec, β<sup>+</sup> / ph | 1.70E-10 | 1.70E-10 | 0.033 | 8 | 0.2 | 1.E+02 | [1] | 3.00E+07 | 5.00E+04 |  | 30 | → Sb-116 [6] |
 | Te-119m | 4.70 d | ec, β<sup>+</sup> / ph |  |  |  |  |  | 1.E+00 |  | 8.00E+06 | 1.00E+04 |  | 300 |  |
 | Te-121 | 19.16 d | ec / ph | 4.40E-10 | 4.30E-10 | 0.104 | 20 | 0.1 | 1.E+01 |  | 1.00E+07 | 2.00E+04 |  | 100 |  |
@@ -2923,7 +2922,7 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Te-131m | 30 h | β<sup>–</sup>, it / ph | 1.60E-09 | 1.90E-09 | 0.208 | 2000 | 1.5 | 1.E+01 | [2] | 3.00E+06 | 5.00E+03 |  | 3 | → I-131, Te-131 |
 | Te-132 | 3.204 d | β<sup>–</sup> / ph | 3.00E-09 | 3.70E-09 | 0.050 | 700 | 0.7 | 1.E+00 | [2] | 2.00E+06 | 3.00E+03 |  | 10 | → I-132 [6] |
 | Te-133 | 12.5 min | β<sup>–</sup> / ph | 4.40E-11 | 7.20E-11 | 0.151 | 1000 | 1.7 | 1.E+01 | [1] | 1.00E+08 | 2.00E+05 |  | 3 | → I-133 |
-| Te-133m | 55.4 min | β<sup>–</sup>, it / ph | 1.90E-10 | 2.80E-10 | 0.344 | 1000 | 1.8 | 1.E+01 | [1] | 3.00E+07 | 4.00E+04 |  | 3 | → I-133, Te-133 |
+| Te-133m | 55.4 min | β<sup>–</sup>, it / ph | 1.90E-10 | 2.80E-10 | 0.344 | 1000 | 1.8 | 1.E+01 | [1] | 3.00E+07 | 4.00E+04 |  | 3 | → I-133, <br>Te-133 |
 | Te-134 | 41.8 min | β<sup>–</sup> / ph | 1.10E-10 | 1.10E-10 | 0.142 | 2000 | 1.7 | 1.E+01 | [1] | 5.00E+07 | 8.00E+04 |  | 3 | → I-134 [6] |
 | I-120 | 81.6 min | ec, β<sup>+</sup> / ph | 1.90E-10 | 3.40E-10 | 1.155 | 800 | 1.5 | 1.E+01 | [1] | 3.00E+07 | 4.00E+04 |  | 3 |  |
 | I-120m | 53 min | ec, β<sup>+</sup> / ph | 1.40E-10 | 2.10E-10 | 1.108 | 800 | 1.7 | 1.E+01 | [1] | 4.00E+07 | 6.00E+04 |  | 3 |  |
@@ -2938,9 +2937,9 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | I-131 | 8.02070 d | β<sup>–</sup> / ph | 1.10E-08 | 2.20E-08 | 0.062 | 1000 | 1.4 | 1.E+01 |  | 5.00E+05 | 8.00E+02 |  | 3 | → Xe-131m |
 | I-132 | 2.295 h | β<sup>–</sup> / ph | 2.00E-10 | 2.90E-10 | 0.338 | 1000 | 1.7 | 1.E+01 | [1] | 3.00E+07 | 4.00E+04 |  | 3 |  |
 | I-132m | 1.387 h | it, β<sup>–</sup> / ph | 1.10E-10 | 2.20E-10 | 0.055 | 300 | 1 | 1.E+02 |  | 5.00E+07 | 8.00E+04 |  | 10 | → I-132 [6] |
-| I-133 | 20.8 h | β<sup>–</sup> / ph | 2.10E-09 | 4.30E-09 | 0.093 | 1000 | 1.6 | 1.E+01 |  | 2.00E+06 | 4.00E+03 |  | 3 | → Xe-133, Xe-133m |
+| I-133 | 20.8 h | β<sup>–</sup> / ph | 2.10E-09 | 4.30E-09 | 0.093 | 1000 | 1.6 | 1.E+01 |  | 2.00E+06 | 4.00E+03 |  | 3 | → Xe-133, <br>Xe-133m |
 | I-134 | 52.5 min | β<sup>–</sup> / ph | 7.90E-11 | 1.10E-10 | 0.385 | 1000 | 1.8 | 1.E+01 | [1] | 6.00E+07 | 1.00E+05 |  | 3 |  |
-| I-135 | 6.57 h | β<sup>–</sup> / ph | 4.60E-10 | 9.30E-10 | 0.223 | 1000 | 1.6 | 1.E+01 | [2] | 1.00E+07 | 2.00E+04 |  | 3 | → Xe-135, Xe-135m |
+| I-135 | 6.57 h | β<sup>–</sup> / ph | 4.60E-10 | 9.30E-10 | 0.223 | 1000 | 1.6 | 1.E+01 | [2] | 1.00E+07 | 2.00E+04 |  | 3 | → Xe-135, <br>Xe-135m |
 | Xe-122 / I-122 | 20.1 h | ec, β<sup>+</sup> / ph |  |  | 0.284 | 800 | 1.3 |  |  | 7.00E+07 | 7.00E+04 |  |  |  |
 | Xe-123 | 2.08 h | ec, β<sup>+</sup> / ph |  |  | 0.107 | 800 | 0.9 |  |  | 1.00E+08 | 1.00E+05 |  |  | → I-123 |
 | Xe-125 | 16.9 h | ec, β<sup>+</sup> / ph |  |  | 0.060 | 300 | 0.2 |  |  | 3.00E+08 | 3.00E+05 |  |  | → I-125 |
@@ -2989,7 +2988,7 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Ce-134 / La -134 | 3.16 d | ec, β<sup>+</sup> / ph | 1.60E-09 | 2.50E-09 | 0.149 | 600 | 1 | 1.E+03 | [2] | 3.00E+06 | 5.00E+03 |  | 10 |  |
 | Ce-135 | 17.7 h | ec, β<sup>+</sup> / ph | 7.60E-10 | 7.90E-10 | 0.271 | 2000 | 1.8 | 1.E+01 |  | 7.00E+06 | 1.00E+04 |  | 3 | → La-135 |
 | Ce-137 | 9.0 h | ec, β<sup>+</sup> / ph | 1.90E-11 | 2.50E-11 | 0.016 | 10 | <0.1 | 1.E+03 |  | 3.00E+08 | 4.00E+05 |  | 1000 | → La-137 |
-| Ce-137m | 34.4 h | it, ec / ph | 5.90E-10 | 5.40E-10 | 0.016 | 2000 | 1.6 | 1.E+02 | [2] | 8.00E+06 | 1.00E+04 |  | 3 | → Ce-137, La-137 |
+| Ce-137m | 34.4 h | it, ec / ph | 5.90E-10 | 5.40E-10 | 0.016 | 2000 | 1.6 | 1.E+02 | [2] | 8.00E+06 | 1.00E+04 |  | 3 | → Ce-137, <br>La-137 |
 | Ce-139 | 137.641 d | ec / ph | 1.40E-09 | 2.60E-10 | 0.036 | 500 | 0.5 | 1.E+00 |  | 4.00E+06 | 6.00E+03 |  | 10 |  |
 | Ce-141 | 32.508 d | β<sup>–</sup> / ph | 3.10E-09 | 7.10E-10 | 0.014 | 2000 | 1.6 | 1.E+02 |  | 2.00E+06 | 3.00E+03 |  | 3 |  |
 | Ce-143 | 33.039 h | β<sup>–</sup> / ph | 1.00E-09 | 1.10E-09 | 0.053 | 1000 | 1.6 | 1.E+01 |  | 5.00E+06 | 8.00E+03 |  | 3 | → Pr-143 |
@@ -3007,13 +3006,13 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Nd-136 | 50.65 min | ec, β<sup>+</sup> / ph | 8.90E-11 | 9.90E-11 | 0.061 | 200 | 0.3 | 1.E+02 | [1] | 6.00E+07 | 9.00E+04 |  | 30 | → Pr-136 [6] |
 | Nd-138 / Pr-138 | 5.04 h | ec / ph | 3.80E-10 | 6.40E-10 | 0.398 | 700 | 1.3 | 1.E+03 | [2] | 1.00E+07 | 2.00E+04 |  | 3 |  |
 | Nd-139 | 29.7 min | ec, β<sup>+</sup> / ph | 1.70E-11 | 2.00E-11 | 0.070 | 300 | 0.4 | 1.E+02 | [1] | 3.00E+08 | 5.00E+05 |  | 10 | → Pr-139 |
-| Nd-139m | 5.50 h | ec, β<sup>+</sup>, it / ph | 2.50E-10 | 2.50E-10 | 0.246 | 500 | 0.6 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 10 | → Pr-139, Nd-139 |
+| Nd-139m | 5.50 h | ec, β<sup>+</sup>, it / ph | 2.50E-10 | 2.50E-10 | 0.246 | 500 | 0.6 | 1.E+01 | [1] | 2.00E+07 | 3.00E+04 |  | 10 | → Pr-139, <br>Nd-139 |
 | Nd-140 | 3.37 d | ec / ph |  |  |  |  |  | 1.E+04 | [2] | 3.00E+06 | 4.00E+03 |  | 100 |  |
 | Nd-141 | 2.49 h | ec, β<sup>+</sup> / ph | 8.80E-12 | 8.30E-12 | 0.021 | 50 | 0.1 | 1.E+02 | [1] | 6.00E+08 | 9.00E+05 |  | 100 |  |
 | Nd-147 | 10.98 d | β<sup>–</sup> / ph | 2.10E-09 | 1.10E-09 | 0.027 | 1000 | 1.5 | 1.E+02 |  | 2.00E+06 | 4.00E+03 |  | 3 | → Pm-147 |
 | Nd-149 | 1.728 h | β<sup>–</sup> / ph | 1.30E-10 | 1.20E-10 | 0.063 | 2000 | 1.8 | 1.E+02 | [1] | 4.00E+07 | 6.00E+04 |  | 3 | → Pm-149 |
 | Nd-151 | 12.44 min | β<sup>–</sup> / ph | 2.90E-11 | 3.00E-11 | 0.137 | 1000 | 1.7 | 1.E+01 | [1] | 2.00E+08 | 3.00E+05 |  | 3 | → Pm-151 |
-| Pm-141 | 20.90 min | ec, β<sup>+</sup> / ph | 2.50E-11 | 3.60E-11 | 0.137 | 500 | 0.9 | 1.E+01 | [1] | 2.00E+08 | 3.00E+05 |  | 10 | → Nd-141, Nd-141m |
+| Pm-141 | 20.90 min | ec, β<sup>+</sup> / ph | 2.50E-11 | 3.60E-11 | 0.137 | 500 | 0.9 | 1.E+01 | [1] | 2.00E+08 | 3.00E+05 |  | 10 | → Nd-141, <br>Nd-141m |
 | Pm-143 | 265 d | ec / ph | 9.60E-10 | 2.30E-10 | 0.057 | 7 | <0.1 | 1.E+00 |  | 5.00E+06 | 9.00E+03 |  | 1000 |  |
 | Pm-144 | 363 d | ec / ph | 5.40E-09 | 9.70E-10 | 0.248 | 40 | 0.1 | 1.E-01 |  | 9.00E+05 | 2.00E+03 |  | 100 |  |
 | Pm-145 | 17.7 a | ec, α / ph | 2.40E-09 | 1.10E-10 | 0.013 | 10 | <0.1 | 1.E+01 |  | 2.00E+06 | 3.00E+03 |  | 1000 |  |
@@ -3036,7 +3035,7 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Sm-156 | 9.4 h | β<sup>–</sup> / ph | 2.80E-10 | 2.50E-10 | 0.022 | 1000 | 1.4 | 1.E+02 |  | 2.00E+07 | 3.00E+04 |  | 3 | → Eu-156 [6] |
 | Eu-145 | 5.93 d | ec, β<sup>+</sup> / ph | 7.30E-10 | 7.50E-10 | 0.217 | 60 | 0.2 | 1.E+00 |  | 7.00E+06 | 1.00E+04 |  | 30 | → Sm-145 |
 | Eu-146 | 4.61 d | ec, β<sup>+</sup> / ph | 1.20E-09 | 1.30E-09 | 0.375 | 100 | 0.3 | 1.E+00 |  | 4.00E+06 | 7.00E+03 |  | 30 | → Sm-146 |
-| Eu-147 | 24.1 d | ec, β<sup>+</sup>, α / ph | 1.00E-09 | 4.40E-10 | 0.085 | 300 | 0.3 | 1.E+01 |  | 5.00E+06 | 8.00E+03 |  | 30 | → Sm-147, Pm-143 |
+| Eu-147 | 24.1 d | ec, β<sup>+</sup>, α / ph | 1.00E-09 | 4.40E-10 | 0.085 | 300 | 0.3 | 1.E+01 |  | 5.00E+06 | 8.00E+03 |  | 30 | → Sm-147, <br>Pm-143 |
 | Eu-148 | 54.5 d | ec, β<sup>+</sup>, α / ph | 2.30E-09 | 1.30E-09 | 0.327 | 70 | 0.2 | 1.E+00 |  | 2.00E+06 | 4.00E+03 |  | 30 | → Pm-144 |
 | Eu-149 | 93.1 d | ec / ph | 2.30E-10 | 1.00E-10 | 0.018 | 20 | <0.1 | 1.E+01 |  | 2.00E+07 | 4.00E+04 |  | 1000 |  |
 | Eu-150 | 36.9 a | ec, β<sup>+</sup> / ph | 3.40E-08 | 1.30E-09 | 0.238 | 100 | 0.2 | 1.E-01 |  | 1.00E+05 | 2.00E+02 |  | 30 |  |
@@ -3058,9 +3057,9 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Gd-153 | 240.4 d | ec / ph | 2.50E-09 | 2.70E-10 | 0.029 | 30 | 0.1 | 1.E+01 |  | 2.00E+06 | 3.00E+03 |  | 100 |  |
 | Gd-159 | 18.479 h | β<sup>–</sup> / ph | 3.90E-10 | 4.90E-10 | 0.010 | 1000 | 1.5 | 1.E+02 |  | 1.00E+07 | 2.00E+04 |  | 3 |  |
 | Tb-147 | 1.64 h | ec, β<sup>+</sup> / ph | 1.20E-10 | 1.60E-10 | 0.356 | 400 | 0.8 | 1.E+01 | [1] | 4.00E+07 | 7.00E+04 |  | 10 | → Gd-147 [6] |
-| Tb-149 | 4.118 h | ec, β<sup>+</sup>, α / ph | 3.10E-09 | 2.50E-10 | 0.241 | 400 | 0.6 | 1.E-01 |  | 2.00E+06 | 3.00E+03 |  | 10 | → Gd-149, Eu-145 |
+| Tb-149 | 4.118 h | ec, β<sup>+</sup>, α / ph | 3.10E-09 | 2.50E-10 | 0.241 | 400 | 0.6 | 1.E-01 |  | 2.00E+06 | 3.00E+03 |  | 10 | → Gd-149, <br>Eu-145 |
 | Tb-150 | 3.48 h | ec, β<sup>+</sup>, α / ph | 1.80E-10 | 2.50E-10 | 0.346 | 400 | 0.8 | 1.E+01 | [1] | 3.00E+07 | 5.00E+04 |  | 10 |  |
-| Tb-151 | 17.609 h | ec, β<sup>+</sup>, α / ph | 3.30E-10 | 3.40E-10 | 0.147 | 400 | 0.6 | 1.E+01 |  | 2.00E+07 | 3.00E+04 |  | 10 | → Gd-151, Eu-147 |
+| Tb-151 | 17.609 h | ec, β<sup>+</sup>, α / ph | 3.30E-10 | 3.40E-10 | 0.147 | 400 | 0.6 | 1.E+01 |  | 2.00E+07 | 3.00E+04 |  | 10 | → Gd-151, <br>Eu-147 |
 | Tb-153 | 2.34 d | ec, β<sup>+</sup> / ph | 2.40E-10 | 2.50E-10 | 0.045 | 100 | 0.1 | 1.E+01 |  | 2.00E+07 | 3.00E+04 |  | 100 | → Gd-153 |
 | Tb-154 | 21.5 h | ec, β<sup>+</sup> / ph | 6.00E-10 | 6.50E-10 | 0.313 | 400 | 0.6 | 1.E+01 | [1] | 8.00E+06 | 1.00E+04 |  | 10 |  |
 | Tb-155 | 5.32 d | ec / ph | 2.50E-10 | 2.10E-10 | 0.031 | 200 | 0.2 | 1.E+02 |  | 2.00E+07 | 3.00E+04 |  | 30 |  |
@@ -3278,22 +3277,22 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Po-209 | 102 a | α, ec / ph |  |  |  |  |  | 1.E+00 |  | 2.00E+03 | 3.00E+00 |  | 0.3 | → Pb-205 |
 | Po-210 | 138.376 d | α | 2.20E-06 | 2.40E-07 | <0.001 | <1 | <0.1 | 1.E+00 |  | 2.00E+03 | 4.00E+00 |  | 1 |  |
 | At-207 | 1.80 h | ec, β<sup>+</sup>, α / ph | 1.90E-09 | 2.30E-10 | 0.198 | 500 | 0.5 | 1.E+01 | [1] | 3.00E+06 | 4.00E+03 |  | 10 | → Po-207 [6], Bi-203 |
-| At-211 | 7.214 h | ec, α / ph | 1.10E-07 | 1.10E-08 | 0.008 | 3 | <0.1 | 1.E+03 | [2] | 5.00E+04 | 8.00E+01 |  | 30 | → Po-211, Bi-207 [6] |
-| Rn-220 | 55.6 s | α / ph |  |  | <0.001 | <1 | <0.1 |  |  |  |  |  |  | → Po-216→ Pb-212 |
-| Rn-222 | 3.8235 d | α / ph |  |  | <0.001 | <1 | <0.1 |  |  |  |  |  |  | → Po-218→ Pb-214 |
+| At-211 | 7.214 h | ec, α / ph | 1.10E-07 | 1.10E-08 | 0.008 | 3 | <0.1 | 1.E+03 | [2] | 5.00E+04 | 8.00E+01 |  | 30 | → Po-211, <br>Bi-207 [6] |
+| Rn-220 | 55.6 s | α / ph |  |  | <0.001 | <1 | <0.1 |  |  |  |  |  |  | → Po-216<br>→ Pb-212 |
+| Rn-222 | 3.8235 d | α / ph |  |  | <0.001 | <1 | <0.1 |  |  |  |  |  |  | → Po-218<br>→ Pb-214 |
 | Fr-222 | 14.2 min | β<sup>–</sup> / ph | 2.10E-08 | 7.10E-10 | 0.001 | 1000 | 1.6 | 1.E+03 | [2] | 2.00E+05 | 4.00E+02 |  | 3 | → Ra-222 etc. |
 | Fr-223 | 22.00 min | β<sup>–</sup>, α / ph | 1.30E-09 | 2.30E-09 | 0.017 | 2000 | 1.8 | 1.E+02 | [1] | 4.00E+06 | 6.00E+03 |  | 3 | → Ra-223 |
-| Ra-223 | 11.43 d | α / ph | 5.70E-06 | 1.00E-07 | 0.024 | 600 | 0.5 | 1.E+01 | [2] | 9.00E+02 | 1.00E+00 |  | 3 | → Rn-219→ Po-215→ Pb-211 |
+| Ra-223 | 11.43 d | α / ph | 5.70E-06 | 1.00E-07 | 0.024 | 600 | 0.5 | 1.E+01 | [2] | 9.00E+02 | 1.00E+00 |  | 3 | → Rn-219<br>→ Po-215<br>→ Pb-211 |
 | Ra-224 | 3.66 d | α / ph | 2.40E-06 | 6.50E-08 | 0.002 | 30 | <0.1 | 1.E+00 | [2] | 2.00E+03 | 3.00E+00 |  | 3 | → Rn-220 etc. |
 | Ra-225 | 14.9 d | β<sup>–</sup> / ph | 4.80E-06 | 9.50E-08 | 0.007 | 1000 | 0.9 | 1.E+01 |  | 1.00E+03 | 2.00E+00 |  | 3 | → Ac-225 |
 | Ra-226 | 1600 a | α / ph | 2.20E-06 | 2.80E-07 | 0.001 | 50 | <0.1 | 1.E-02 | [2] | 2.00E+03 | 4.00E+00 |  | 1 | → Rn-222 |
 | Ra-226 (+ figli) |  |  |  |  | 0.283 | 5000 | 5.2 | 1.E-02 |  | 2.00E+03 | 4.00E+00 |  | 1 |  |
 | Ra-227 | 42.2 min | β<sup>–</sup> / ph | 2.10E-10 | 8.40E-11 | 0.038 | 2000 | 1.8 | 1.E+02 | [1] | 2.00E+07 | 4.00E+04 |  | 3 | → Ac-227 |
 | Ra-228 | 5.75 a | β<sup>–</sup> / ph | 1.70E-06 | 6.70E-07 | <0.001 | <1 | <0.1 | 1.E-01 | [2] | 3.00E+03 | 5.00E+00 |  | 0.3 | → Ac-228 |
-| Ac-224 | 2.78 h | ec, α / ph | 9.90E-08 | 7.00E-10 | 0.038 | 100 | 0.2 | 1.E+02 | [1] | 5.00E+04 | 8.00E+01 |  | 30 | → Ra-224, Fr-220 etc. |
+| Ac-224 | 2.78 h | ec, α / ph | 9.90E-08 | 7.00E-10 | 0.038 | 100 | 0.2 | 1.E+02 | [1] | 5.00E+04 | 8.00E+01 |  | 30 | → Ra-224, <br>Fr-220 etc. |
 | Ac-225 | 10.0 d | α / ph | 6.50E-06 | 2.40E-08 | 0.005 | 20 | 0.1 | 1.E+01 | [2] | 8.00E+02 | 1.00E+00 |  | 10 | → Fr-221 etc. |
-| Ac-226 | 29.37 h | β<sup>–</sup>, ec, α / ph | 1.00E-06 | 1.00E-08 | 0.024 | 1000 | 1.3 | 1.E+02 | [2] | 5.00E+03 | 8.00E+00 |  | 3 | → Th-226, Ra-226, Fr-222 |
-| Ac-227 | 21.772 a | β<sup>–</sup>, α / ph | 6.30E-04 | 1.10E-06 | <0.001 | <1 | <0.1 | 1.E-02 | [2] | 8.00E+00 | 1.00E-02 |  | 0.1 | → Th-227, Fr-223 |
+| Ac-226 | 29.37 h | β<sup>–</sup>, ec, α / ph | 1.00E-06 | 1.00E-08 | 0.024 | 1000 | 1.3 | 1.E+02 | [2] | 5.00E+03 | 8.00E+00 |  | 3 | → Th-226, <br>Ra-226, Fr-222 |
+| Ac-227 | 21.772 a | β<sup>–</sup>, α / ph | 6.30E-04 | 1.10E-06 | <0.001 | <1 | <0.1 | 1.E-02 | [2] | 8.00E+00 | 1.00E-02 |  | 0.1 | → Th-227, <br>Fr-223 |
 | Ac-228 | 6.15 h | β<sup>–</sup> / ph | 2.90E-08 | 4.30E-10 | 0.145 | 2000 | 1.8 | 1.E+01 | [1] | 2.00E+05 | 3.00E+02 |  | 3 | → Th-228 |
 | Th-226 | 30.57 min | α / ph | 7.80E-08 | 3.60E-10 | 0.002 | 100 | 0.3 | 1.E+03 | [1] | 6.00E+04 | 1.00E+02 |  | 30 | → Ra-222 etc. |
 | Th-227 | 18.68 d | α / ph | 7.60E-06 | 8.90E-09 | 0.023 | 200 | 0.2 | 1.E+01 |  | 7.00E+02 | 1.00E+00 |  | 10 | → Ra-223 |
@@ -3305,8 +3304,8 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Th-234 / Pa-234m | 24.10 d | β<sup>–</sup> / ph | 5.80E-09 | 3.40E-09 | 0.008 | 1000 | 1.9 | 1.E+02 | [2] | 9.00E+05 | 1.00E+03 |  | 3 | → Pa-234 |
 | Th (+ figli) |  |  |  |  | 0.355 | 6000 | 5.4 |  |  | 2.00E+02 [11] |  |  |  |  |
 | Pa-227 | 38.3 min | α, ec / ph | 9.70E-08 | 4.50E-10 | 0.007 | 5 | <0.1 | 1.E+01 | [1] | 5.00E+04 | 9.00E+01 |  | 300 | → Ac-223 |
-| Pa-228 | 22 h | ec, β<sup>+</sup>, α / ph | 5.10E-08 | 7.80E-10 | 0.168 | 400 | 0.9 | 1.E+01 |  | 1.00E+05 | 2.00E+02 |  | 10 | → Th-228, Ac-224 |
-| Pa-230 | 17.4 d | ec, β<sup>–</sup>, α / ph | 5.70E-07 | 9.20E-10 | 0.108 | 200 | 0.3 | 1.E+01 |  | 9.00E+03 | 1.00E+01 |  | 30 | → Th-230, U-230, Ac-226 |
+| Pa-228 | 22 h | ec, β<sup>+</sup>, α / ph | 5.10E-08 | 7.80E-10 | 0.168 | 400 | 0.9 | 1.E+01 |  | 1.00E+05 | 2.00E+02 |  | 10 | → Th-228, <br>Ac-224 |
+| Pa-230 | 17.4 d | ec, β<sup>–</sup>, α / ph | 5.70E-07 | 9.20E-10 | 0.108 | 200 | 0.3 | 1.E+01 |  | 9.00E+03 | 1.00E+01 |  | 30 | → Th-230, <br>U-230, Ac-226 |
 | Pa-231 | 3.276 E4 a | α / ph | 8.90E-05 | 7.10E-07 | 0.020 | 40 | 0.1 | 1.E-02 |  | 6.00E+01 | 9.00E-02 |  | 0.3 | → Ac-227 |
 | Pa-232 | 1.31 d | β<sup>–</sup>, ec / ph | 6.80E-09 | 7.20E-10 | 0.151 | 1000 | 1.3 | 1.E+01 |  | 7.00E+05 | 1.00E+03 |  | 3 | → U-232 |
 | Pa-233 | 26.967 d | β<sup>–</sup> / ph | 3.20E-09 | 8.70E-10 | 0.041 | 2000 | 1.4 | 1.E+01 |  | 2.00E+06 | 3.00E+03 |  | 3 | → U-233 |
@@ -3326,33 +3325,33 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Np-232 | 14.7 min | ec, β<sup>+</sup> / ph | 3.50E-11 | 9.70E-12 | 0.199 | 400 | 0.6 | 1.E+01 | [1] | 1.00E+08 | 2.00E+05 |  | 10 | → U-232 |
 | Np-233 | 36.2 min | ec, α / ph | 3.00E-12 | 2.20E-12 | 0.022 | 40 | <0.1 | 1.E+02 | [1] | 2.00E+09 | 3.00E+06 |  | 1000 | → U-233 |
 | Np-234 | 4.4 d | ec, β<sup>+</sup> / ph | 7.30E-10 | 8.10E-10 | 0.219 | 80 | 0.2 | 1.E+01 |  | 7.00E+06 | 1.00E+04 |  | 30 | → U-234 |
-| Np-235 | 396.1 d | ec, α / ph | 2.70E-10 | 5.30E-11 | 0.008 | 3 | <0.1 | 1.E+03 |  | 2.00E+07 | 3.00E+04 |  | 1000 | → U-235, Pa-231 |
-| Np-236 | 1.54 E5 a | ec, β<sup>–</sup>, α / ph | 2.00E-06 | 1.70E-08 | 0.046 | 1000 | 1.8 | 1.E+00 |  | 3.00E+03 | 4.00E+00 |  | 3 | → U-236, Pu-236 |
-| Np-236m | 22.5 h | ec, β<sup>–</sup> / ph | 3.60E-09 | 1.90E-10 | 0.013 | 600 | 0.6 | 1.E+02 |  | 1.00E+06 | 2.00E+03 |  | 10 | → U-236, Pu-236 |
+| Np-235 | 396.1 d | ec, α / ph | 2.70E-10 | 5.30E-11 | 0.008 | 3 | <0.1 | 1.E+03 |  | 2.00E+07 | 3.00E+04 |  | 1000 | → U-235, <br>Pa-231 |
+| Np-236 | 1.54 E5 a | ec, β<sup>–</sup>, α / ph | 2.00E-06 | 1.70E-08 | 0.046 | 1000 | 1.8 | 1.E+00 |  | 3.00E+03 | 4.00E+00 |  | 3 | → U-236, <br>Pu-236 |
+| Np-236m | 22.5 h | ec, β<sup>–</sup> / ph | 3.60E-09 | 1.90E-10 | 0.013 | 600 | 0.6 | 1.E+02 |  | 1.00E+06 | 2.00E+03 |  | 10 | → U-236, <br>Pu-236 |
 | Np-237 | 2.144 E6 a | α / ph | 1.50E-05 | 1.10E-07 | 0.018 | 30 | 0.1 | 1.E+00 | [2] | 3.00E+02 | 6.00E-01 |  | 3 | → Pa-233 |
 | Np-238 | 2.117 d | β<sup>–</sup> / ph | 1.70E-09 | 9.10E-10 | 0.089 | 1000 | 1.1 | 1.E+01 |  | 3.00E+06 | 5.00E+03 |  | 3 | → Pu-238 |
 | Np-239 | 2.3565 d | β<sup>–</sup> / ph | 1.10E-09 | 8.00E-10 | 0.039 | 2000 | 2.3 | 1.E+02 |  | 5.00E+06 | 8.00E+03 |  | 3 | → Pu-239 |
 | Np-240 | 61.9 min | β<sup>–</sup> / ph | 1.30E-10 | 8.20E-11 | 0.225 | 3000 | 3.4 | 1.E+01 | [1] | 4.00E+07 | 6.00E+04 |  | 1 | → Pu-240 |
 | Np-240m | 7.22 min | β<sup>–</sup>, it / ph |  |  | 0.060 | 1000 | 1.6 | 1.E+03 |  |  |  |  | 3 | → Pu-240 |
-| Pu-234 | 8.8 h | ec, α / ph | 1.80E-08 | 1.60E-10 | 0.018 | 6 | <0.1 | 1.E+02 | [1] | 3.00E+05 | 5.00E+02 |  | 1000 | → Np-234, U-230 |
-| Pu-235 | 25.3 min | ec, α / ph | 2.60E-12 | 2.10E-12 | 0.026 | 8 | <0.1 | 1.E+02 | [1] | 2.00E+09 | 3.00E+06 |  | 1000 | → Np-235, U-231 |
+| Pu-234 | 8.8 h | ec, α / ph | 1.80E-08 | 1.60E-10 | 0.018 | 6 | <0.1 | 1.E+02 | [1] | 3.00E+05 | 5.00E+02 |  | 1000 | → Np-234, <br>U-230 |
+| Pu-235 | 25.3 min | ec, α / ph | 2.60E-12 | 2.10E-12 | 0.026 | 8 | <0.1 | 1.E+02 | [1] | 2.00E+09 | 3.00E+06 |  | 1000 | → Np-235, <br>U-231 |
 | Pu-236 | 2.858 a | α, fs / ph | 1.30E-05 | 8.60E-08 | 0.003 | 1 | <0.1 | 1.E+00 |  | 4.00E+02 | 6.00E-01 |  | 3 | → U-232 |
-| Pu-237 | 45.2 d | ec, α / ph | 3.00E-10 | 1.00E-10 | 0.018 | 6 | <0.1 | 1.E+02 |  | 2.00E+07 | 3.00E+04 |  | 1000 | → Np-237, U-233 |
+| Pu-237 | 45.2 d | ec, α / ph | 3.00E-10 | 1.00E-10 | 0.018 | 6 | <0.1 | 1.E+02 |  | 2.00E+07 | 3.00E+04 |  | 1000 | → Np-237, <br>U-233 |
 | Pu-238 | 87.7 a | α, fs / ph | 3.00E-05 | 2.30E-07 | 0.002 | <1 | <0.1 | 1.E-01 |  | 2.00E+02 | 3.00E-01 |  | 1 | → U-234 |
 | Pu-239 | 2.411 E4 a | α / ph | 3.20E-05 | 2.50E-07 | 0.001 | <1 | <0.1 | 1.E-01 | [2] | 2.00E+02 | 3.00E-01 |  | 1 | → U-235 |
 | Pu-240 | 6564 a | α, fs / ph | 3.20E-05 | 2.50E-07 | 0.002 | <1 | <0.1 | 1.E-01 |  | 2.00E+02 | 3.00E-01 |  | 1 | → U-236 |
-| Pu-241 | 14.35 a | β<sup>–</sup>, a | 5.80E-07 | 4.70E-09 | <0.001 | <1 | <0.1 | 1.E+01 |  | 9.00E+03 | 1.00E+01 |  | 30 | → Am-241, U-237 |
+| Pu-241 | 14.35 a | β<sup>–</sup>, a | 5.80E-07 | 4.70E-09 | <0.001 | <1 | <0.1 | 1.E+01 |  | 9.00E+03 | 1.00E+01 |  | 30 | → Am-241, <br>U-237 |
 | Pu-242 | 3.75 E5 a | α, fs / ph | 3.10E-05 | 2.40E-07 | 0.002 | <1 | <0.1 | 1.E-01 |  | 2.00E+02 | 3.00E-01 |  | 1 | → U-238 |
 | Pu-243 | 4.956 h | β<sup>–</sup> / ph | 1.10E-10 | 8.50E-11 | 0.007 | 1000 | 1.3 | 1.E+03 |  | 5.00E+07 | 8.00E+04 |  | 3 | → Am-243 |
 | Pu-244 [9] | 8.00 E7 a | α, fs / ph | 3.00E-05 | 2.40E-07 | 0.053 | 1 | 0.1 | 1.E-01 | [2] | 2.00E+02 | 3.00E-01 |  | 1 | → U-240 |
 | Pu-245 | 10.5 h | β<sup>–</sup> / ph | 6.50E-10 | 7.20E-10 | 0.070 | 2000 | 2 | 1.E+02 | [2] | 8.00E+06 | 1.00E+04 |  | 3 | → Am-245 |
 | Pu-246 | 10.84 d | β<sup>–</sup> / ph | 7.00E-09 | 3.30E-09 | 0.034 | 700 | 0.7 | 1.E+01 | [2] | 7.00E+05 | 1.00E+03 |  | 10 | → Am-246 |
-| Am-237 | 73.0 min | ec, α / ph | 3.60E-11 | 1.80E-11 | 0.073 | 800 | 0.7 | 1.E+02 | [1] | 1.00E+08 | 2.00E+05 |  | 10 | → Pu-237, Np-233 |
-| Am-238 | 98 min | ec, β<sup>+</sup>, α / ph | 6.60E-11 | 3.20E-11 | 0.145 | 60 | 0.1 | 1.E+01 | [1] | 8.00E+07 | 1.00E+05 |  | 100 | → Pu-238, Np-234 |
-| Am-239 | 11.9 h | ec, α / ph | 2.90E-10 | 2.40E-10 | 0.059 | 1000 | 1.4 | 1.E+02 | [1] | 2.00E+07 | 3.00E+04 |  | 3 | → Pu-239, Np-235 |
-| Am-240 | 50.8 h | ec, α / ph | 5.90E-10 | 5.80E-10 | 0.171 | 50 | 0.3 | 1.E+01 |  | 8.00E+06 | 1.00E+04 |  | 30 | → Pu-240, Np-236 |
+| Am-237 | 73.0 min | ec, α / ph | 3.60E-11 | 1.80E-11 | 0.073 | 800 | 0.7 | 1.E+02 | [1] | 1.00E+08 | 2.00E+05 |  | 10 | → Pu-237, <br>Np-233 |
+| Am-238 | 98 min | ec, β<sup>+</sup>, α / ph | 6.60E-11 | 3.20E-11 | 0.145 | 60 | 0.1 | 1.E+01 | [1] | 8.00E+07 | 1.00E+05 |  | 100 | → Pu-238, <br>Np-234 |
+| Am-239 | 11.9 h | ec, α / ph | 2.90E-10 | 2.40E-10 | 0.059 | 1000 | 1.4 | 1.E+02 | [1] | 2.00E+07 | 3.00E+04 |  | 3 | → Pu-239, <br>Np-235 |
+| Am-240 | 50.8 h | ec, α / ph | 5.90E-10 | 5.80E-10 | 0.171 | 50 | 0.3 | 1.E+01 |  | 8.00E+06 | 1.00E+04 |  | 30 | → Pu-240, <br>Np-236 |
 | Am-241 | 432.2 a | α / ph | 2.70E-05 | 2.00E-07 | 0.019 | 6 | <0.1 | 1.E-01 |  | 2.00E+02 | 3.00E-01 |  | 1 | → Np-237 |
-| Am-242 | 16.02 h | β<sup>–</sup>, ec / ph | 1.20E-08 | 3.00E-10 | 0.009 | 1000 | 1.1 | 1.E+03 |  | 4.00E+05 | 7.00E+02 |  | 3 | → Cm-242, Pu-242 |
+| Am-242 | 16.02 h | β<sup>–</sup>, ec / ph | 1.20E-08 | 3.00E-10 | 0.009 | 1000 | 1.1 | 1.E+03 |  | 4.00E+05 | 7.00E+02 |  | 3 | → Cm-242, <br>Pu-242 |
 | Am-242m | 141 a | it, α / ph | 2.40E-05 | 1.90E-07 | 0.006 | 2 | <0.1 | 1.E-01 | [2] | 2.00E+02 | 3.00E-01 |  | 1 | → Am-242, Np-238 |
 | Am-243 | 7.37 E3 a | α / ph | 2.70E-05 | 2.00E-07 | 0.014 | 2 | <0.1 | 1.E-01 | [2] | 2.00E+02 | 3.00E-01 |  | 1 | → Np-239 |
 | Am-244 | 10.1 h | β<sup>–</sup> / ph | 1.50E-09 | 4.60E-10 | 0.145 | 3000 | 2.9 | 1.E+01 |  | 3.00E+06 | 6.00E+03 |  | 3 | → Cm-244 |
@@ -3360,22 +3359,22 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Am-245 | 2.05 h | β<sup>–</sup> / ph | 7.60E-11 | 6.20E-11 | 0.007 | 2000 | 1.8 | 1.E+03 |  | 7.00E+07 | 1.00E+05 |  | 3 | → Cm-245 |
 | Am-246 | 39 min | β<sup>–</sup> / ph | 1.10E-10 | 5.80E-11 | 0.135 | 4000 | 4.5 | 1.E+01 | [1] | 5.00E+07 | 8.00E+04 |  | 1 | → Cm-246 |
 | Am-246m | 25.0 min | β<sup>–</sup> / ph | 3.80E-11 | 3.40E-11 | 0.154 | 1000 | 1.7 | 1.E+01 | [1] | 1.00E+08 | 2.00E+05 |  | 3 | → Cm-246 |
-| Cm-238 | 2.4 h | ec, α / ph | 4.80E-09 | 8.00E-11 | 0.021 | 7 | <0.1 | 1.E+02 | [1] | 1.00E+06 | 2.00E+03 |  | 1000 | → Am-238, Pu-234 |
+| Cm-238 | 2.4 h | ec, α / ph | 4.80E-09 | 8.00E-11 | 0.021 | 7 | <0.1 | 1.E+02 | [1] | 1.00E+06 | 2.00E+03 |  | 1000 | → Am-238, <br>Pu-234 |
 | Cm-240 | 27 d | α, fs / ph | 2.30E-06 | 7.60E-09 | 0.003 | <1 | <0.1 | 1.E+02 |  | 2.00E+03 | 4.00E+00 |  | 30 | → Pu-236 |
-| Cm-241 | 32.8 d | ec, α / ph | 2.60E-08 | 9.10E-10 | 0.100 | 600 | 0.7 | 1.E+01 |  | 2.00E+05 | 3.00E+02 |  | 10 | → Am-241, Pu-237 |
+| Cm-241 | 32.8 d | ec, α / ph | 2.60E-08 | 9.10E-10 | 0.100 | 600 | 0.7 | 1.E+01 |  | 2.00E+05 | 3.00E+02 |  | 10 | → Am-241, <br>Pu-237 |
 | Cm-242 | 162.8 d | α, fs / ph | 3.70E-06 | 1.20E-08 | 0.002 | <1 | <0.1 | 1.E+01 |  | 1.00E+03 | 2.00E+00 |  | 10 | → Pu-238 |
-| Cm-243 | 29.1 a | ec / ph | 2.00E-05 | 1.50E-07 | 0.033 | 1000 | 1.1 | 1.E+00 |  | 3.00E+02 | 4.00E-01 |  | 1 | → Pu-239, Am-243 |
+| Cm-243 | 29.1 a | ec / ph | 2.00E-05 | 1.50E-07 | 0.033 | 1000 | 1.1 | 1.E+00 |  | 3.00E+02 | 4.00E-01 |  | 1 | → Pu-239, <br>Am-243 |
 | Cm-244 | 18.10 a | α, fs / ph | 1.70E-05 | 1.20E-07 | 0.002 | <1 | <0.1 | 1.E+00 |  | 3.00E+02 | 5.00E-01 |  | 3 | → Pu-240 |
 | Cm-245 | 8.5 E3 a | α, fs / ph | 2.70E-05 | 2.10E-07 | 0.028 | 400 | 0.4 | 1.E-01 |  | 2.00E+02 | 3.00E-01 |  | 1 | → Pu-241 |
 | Cm-246 [9] | 4.76 E3 a | α, fs / ph | 2.70E-05 | 2.10E-07 | 0.013 | <1 | <0.1 | 1.E-01 |  | 2.00E+02 | 3.00E-01 |  | 1 | → Pu-242 |
 | Cm-247 | 1.56 E7 a | α / ph | 2.50E-05 | 1.90E-07 | 0.053 | 100 | 0.1 | 1.E-01 | [2] | 2.00E+02 | 3.00E-01 |  | 1 | → Pu-243 |
 | Cm-248 [9] | 3.48 E5 a | α, fs / ph | 9.50E-05 | 7.70E-07 | 3.8 | <1 | <0.1 | 1.E-01 |  | 5.00E+01 | 9.00E-02 |  | 0.3 | → Pu-244 |
 | Cm-249 | 64.15 min | β<sup>–</sup> / ph | 5.10E-11 | 3.10E-11 | 0.003 | 1000 | 1.5 | 1.E+03 |  | 1.00E+08 | 2.00E+05 |  | 3 | → Bk-249 |
-| Cm-250 [9] | 8300 a | α, β<sup>–</sup>, fs / ph | 5.40E-04 | 4.40E-06 | 36 | <1 | <0.1 | 1.E-02 | [2] | 9.00E+00 | 2.00E-02 |  | 0.1 | → Pu-246, Bk-250 |
+| Cm-250 [9] | 8300 a | α, β<sup>–</sup>, fs / ph | 5.40E-04 | 4.40E-06 | 36 | <1 | <0.1 | 1.E-02 | [2] | 9.00E+00 | 2.00E-02 |  | 0.1 | → Pu-246, <br>Bk-250 |
 | Bk-245 | 4.94 d | ec, α / ph | 1.80E-09 | 5.70E-10 | 0.054 | 2000 | 1.6 | 1.E+02 |  | 3.00E+06 | 5.00E+03 |  | 3 | → Cm-245, Am-241 |
 | Bk-246 | 1.80 d | ec / ph | 4.60E-10 | 4.80E-10 | 0.161 | 30 | 0.1 | 1.E+01 | [1] | 1.00E+07 | 2.00E+04 |  | 100 | → Cm-246 |
 | Bk-247 | 1.38 E3 a | α / ph | 4.50E-05 | 3.50E-07 | 0.021 | 800 | 0.7 | 1.E-01 |  | 1.00E+02 | 2.00E-01 |  | 1 | → Am-243 |
-| Bk-249 | 330 d | β<sup>–</sup>, α | 1.00E-07 | 9.70E-10 | <0.001 | 20 | <0.1 | 1.E+02 |  | 5.00E+04 | 8.00E+01 |  | 300 | → Cf-249, Am-245 |
+| Bk-249 | 330 d | β<sup>–</sup>, α | 1.00E-07 | 9.70E-10 | <0.001 | 20 | <0.1 | 1.E+02 |  | 5.00E+04 | 8.00E+01 |  | 300 | → Cf-249, <br>Am-245 |
 | Bk-250 | 3.212 h | β<sup>–</sup> / ph | 7.10E-10 | 1.40E-10 | 0.137 | 1000 | 1.5 | 1.E+01 | [1] | 7.00E+06 | 1.00E+04 |  | 3 | → Cf-250 |
 | Cf-244 | 19.4 min | α / ph | 1.80E-08 | 7.00E-11 | 0.003 | <1 | <0.1 | 1.E+04 | [1] | 3.00E+05 | 5.00E+02 |  | 1000 | → Cm-240 |
 | Cf-246 | 35.7 h | α, fs / ph | 3.50E-07 | 3.30E-09 | 0.002 | <1 | <0.1 | 1.E+03 |  | 1.00E+04 | 2.00E+01 |  | 100 | → Cm-242 |
@@ -3384,19 +3383,19 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 | Cf-250 [9] | 13.08 a | α, fs / ph | 2.20E-05 | 1.60E-07 | 0.035 | <1 | <0.1 | 1.E+00 |  | 2.00E+02 | 4.00E-01 |  | 1 | → Cm-246 |
 | Cf-251 | 900 a | α / ph | 4.60E-05 | 3.60E-07 | 0.037 | 1000 | 1.8 | 1.E-01 |  | 1.00E+02 | 2.00E-01 |  | 1 | → Cm-247 |
 | Cf-252 [9] | 2.645 a | α, fs / ph | 1.30E-05 | 9.00E-08 | 1.3 | <1 | <0.1 | 1.E+00 |  | 4.00E+02 | 6.00E-01 |  | 3 | → Cm-248 |
-| Cf-253 | 17.81 d | β<sup>–</sup>, α / ph | 1.00E-06 | 1.40E-09 | <0.001 | 800 | 0.8 | 1.E+02 | [2] | 5.00E+03 | 8.00E+00 |  | 10 | → Es-253, Cm-249 |
+| Cf-253 | 17.81 d | β<sup>–</sup>, α / ph | 1.00E-06 | 1.40E-09 | <0.001 | 800 | 0.8 | 1.E+02 | [2] | 5.00E+03 | 8.00E+00 |  | 10 | → Es-253, <br>Cm-249 |
 | Cf-254 [9] | 60.5 d | α, fs / ph | 2.20E-05 | 4.00E-07 | 42 | <1 | <0.1 | 1.E+00 |  | 2.00E+02 | 4.00E-01 |  | 1 | → Cm-250 |
 | Es-250 | 8.6 h | ec / ph | 4.20E-10 | 2.10E-11 | 0.071 | 20 | 0.1 | 1.E+02 | [1] | 1.00E+07 | 2.00E+04 |  | 100 | → Cf-250 |
-| Es-251 | 33 h | ec, α / ph | 1.70E-09 | 1.70E-10 | 0.028 | 200 | 0.2 | 1.E+02 | [1] | 3.00E+06 | 5.00E+03 |  | 30 | → Cf-251, Bk-247 |
+| Es-251 | 33 h | ec, α / ph | 1.70E-09 | 1.70E-10 | 0.028 | 200 | 0.2 | 1.E+02 | [1] | 3.00E+06 | 5.00E+03 |  | 30 | → Cf-251, <br>Bk-247 |
 | Es-253 | 20.47 d | α, fs / ph | 2.10E-06 | 6.10E-09 | 0.001 | 1 | <0.1 | 1.E+02 |  | 2.00E+03 | 4.00E+00 |  | 30 | → Bk-249 |
 | Es-254 | 275.7 d | α, β<sup>–</sup>, fs / ph | 6.00E-06 | 2.80E-08 | 0.021 | 6 | <0.1 | 1.E-01 | [2] | 8.00E+02 | 1.00E+00 |  | 10 | → Bk-250 |
-| Es-254m | 39.3 h | β<sup>–</sup>, α, ec, fs / ph | 3.70E-07 | 4.20E-09 | 0.077 | 1000 | 1.4 | 1.E+01 | [2] | 1.00E+04 | 2.00E+01 |  | 3 | → Fm-254, Bk-250 |
+| Es-254m | 39.3 h | β<sup>–</sup>, α, ec, fs / ph | 3.70E-07 | 4.20E-09 | 0.077 | 1000 | 1.4 | 1.E+01 | [2] | 1.00E+04 | 2.00E+01 |  | 3 | → Fm-254, <br>Bk-250 |
 | Fm-252 | 25.39 h | α, fs / ph | 2.60E-07 | 2.70E-09 | 0.002 | <1 | <0.1 | 1.E+03 |  | 2.00E+04 | 3.00E+01 |  | 100 | → Cf-248 |
-| Fm-253 | 3.00 d | ec, α / ph | 3.00E-07 | 9.10E-10 | 0.023 | 200 | 0.2 | 1.E+02 |  | 2.00E+04 | 3.00E+01 |  | 30 | → Es-253, Cf-249 |
+| Fm-253 | 3.00 d | ec, α / ph | 3.00E-07 | 9.10E-10 | 0.023 | 200 | 0.2 | 1.E+02 |  | 2.00E+04 | 3.00E+01 |  | 30 | → Es-253, <br>Cf-249 |
 | Fm-254 | 3.240 h | α, fs / ph | 7.70E-08 | 4.40E-10 | 0.002 | <1 | <0.1 | 1.E+04 | [1] | 6.00E+04 | 1.00E+02 |  | 1000 | → Cf-250 |
 | Fm-255 | 20.07 h | α, fs / ph | 2.60E-07 | 2.50E-09 | 0.016 | 5 | 0.1 | 1.E+02 |  | 2.00E+04 | 3.00E+01 |  | 100 | → Cf-251 |
 | Fm-257 | 100.5 d | α, fs / ph | 5.20E-06 | 1.50E-08 | 0.032 | 600 | 0.8 | 1.E+01 |  | 1.00E+03 | 2.00E+00 |  | 10 | → Cf-253 |
-| Md-257 | 5.2 h |  | 2.00E-08 | 1.20E-10 | 0.027 | 30 | <0.1 | 1.E+02 | [1] | 3.00E+05 | 4.00E+02 |  | 1000 | → Fm-257, Es-253 |
+| Md-257 | 5.2 h |  | 2.00E-08 | 1.20E-10 | 0.027 | 30 | <0.1 | 1.E+02 | [1] | 3.00E+05 | 4.00E+02 |  | 1000 | → Fm-257, <br>Es-253 |
 | Md-258 | 55 d |  | 4.40E-06 | 1.30E-08 | 0.007 | 2 | <0.1 | 1.E+01 |  | 1.00E+03 | 2.00E+00 |  | 10 | → Es-254 |
 
 ## Spiegazioni delle singole colonne
@@ -3407,7 +3406,7 @@ Le spiegazioni delle singole colonne e una tavola delle note si trovano in calce
 - 3 Tipo di decadimento e radiazione: α = raggi alfa; β<sup>+</sup>, β<sup>–</sup> = raggi beta; ε = cattura di elettroni; ti: transizione isomerica; fs: fissione spontanea. Per ogni radionuclide, la «/radiazione» è indicata con «/ph» se il decadimento è accompagnato dall’emissione di una radiazione fotonica (γ o X) con energia superiore a 10<sup>–4</sup> MeV per decadimento.
 - **4, 5** **Coefficiente di dose per la dose efficace impegnata in seguito a inala****zione (respirazione) o a ingestione (cibi, bevande) di un radionuclide per adulti [Fonte: IAEA, Safety Requirements: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series N°115, GOV2011/42, 15 agosto 2011; tabella III-2A colonna****e(g)5 µm****per inalazione e colonna e(g) per ingestione]. Singoli nuclidi che non vi figurano: International Commission on Radiological Protection, «ICRP Database of Dose Coefficients: Workers and Members of the Public», accessibile nella rubrica «Free Educational CD Downloads» del sito www.icrp.org/.**
 - 4 Coefficiente di dose per la dose efficace impegnata in seguito a inalazione di un radionuclide. L’inalazione di 1 Bq conduce al massimo alla dose efficace impegnata indicata in Sv. Il valore indicato corrisponde al valore massimo ottenuto per i vari tipi (o velocità) di assorbimento dei polmoni nel sangue (F, M o S), con un AMAD di 5 µm.
-- N.B.: Per 12 radionuclidi [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209], i valori di *e*<sub>inh</sub> non sono dati né nelle BSS dell’AIEA né nel CD1 ICRP. Nell’ORaP del 22 giugno 1994[^63], i valori per questi radionuclidi erano stati ricavati dal rapporto NRPB-R245 del 1991. Vista l’anzianità della fonte e poiché questi radionuclidi sono di esigua importanza, nella presente ordinanza è stato deciso di rinunciare ad indicare coefficienti di dose per questi dodici radionuclidi nella versione rivista dell’ORaP.
+- N.B.: Per 12 radionuclidi [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209], i valori di *e*<sub>inh</sub> non sono dati né nelle BSS dell’AIEA né nel CD1 ICRP. Nell’ORaP del 22 giugno 1994[^64], i valori per questi radionuclidi erano stati ricavati dal rapporto NRPB-R245 del 1991. Vista l’anzianità della fonte e poiché questi radionuclidi sono di esigua importanza, nella presente ordinanza è stato deciso di rinunciare ad indicare coefficienti di dose per questi dodici radionuclidi nella versione rivista dell’ORaP.
 - 5 Coefficiente di dose per la dose efficace impegnata in seguito a un’ingestione di un radionuclide. L’ingestione di 1 Bq conduce al massimo alla dose efficace impegnata indicata in Sv.
 - N.B.: Per 12 radionuclidi (come per *e*<sub>inh</sub>), i valori di *e*<sub>ing</sub> non sono dati né nelle BSS dell’AIEA né nel CD1 ICRP. Nell’ORaP del 22 giugno 1994, i valori per questi radionuclidi erano stati ricavati dal rapporto NRPB-R245 del 1991. Vista l’anzianità della fonte e poiché questi radionuclidi sono di esigua importanza, nella presente ordinanza è stato deciso di rinunciare ad indicare coefficienti di dose per questi dodici radionuclidi nella versione rivista dell’ORaP.
 - **6–8** **Coefficiente di dose per l’irradiazione esterna [Fonte: Petoussi et al., GSF-Bericht 7/93, Forschungszentrum für Umwelt und Gesundheit GmbH, Neuherberg]. Qualora il nuclide figlio avesse un tempo di dimezzamento inferiore a 10 minuti, è indicata la somma dei coefficienti di dose del nuclide padre e del nuclide figlio.**
@@ -3526,7 +3525,7 @@ dove *D*<sub>T.R</sub> è la dose assorbita media dovuta alla radiazione R in un
 
 ### 1.4 Fattore di ponderazione della radiazione
 
-| **Tipo di radiazione e intervallo di energia** |  | **Fattori di ponderazione della radiazione*****w*****<sub>R</sub>** |
+| **Tipo di radiazione e intervallo di energia** |  | **Fattori di ponderazione****<br>della radiazione*****w*****<sub>R</sub>** |
 |---|---|---|
 | Fotoni, tutte le energie |  | 1 |
 | Elettroni e muoni, tutte le energie |  | 1 |
@@ -3573,7 +3572,6 @@ Somma dei prodotti delle dosi impegnate negli organi e dei relativi fattori di p
 ### 1.9 Equivalente di dose H (dose equivalent)
 
 - 1.9.1 Prodotto tra *D* e *Q* in un punto del tessuto, dove *D* è la dose assorbita nel tessuto molle ICRU e *Q* il fattore di qualità per la radiazione osservata in quel punto, quindi:
-- [tab] [Bild]
 - 1.9.2 L’unità dell’equivalente di dose è il joule per chilogrammo (J/kg) e il suo nome specifico è il sievert (Sv). Riguardo alle relative grandezze di misura, si veda l’equivalente di dose individuale e l’equivalente di dose ambientale.
 
 ### 1.10 Dose ambientale
@@ -3656,7 +3654,7 @@ Allegato 5
 
 ## 1. Inalazione
 
-| Nuclide | Classe di assorbimento | Prima infanzia (1a) |  |  | Bambini (10 a) |  |  | Adulti |  |  |
+| Nuclide | Classe di assorbimento | Prima infanzia (1a) | Bambini (10 a) | Adulti |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | **Tipo** | ***e*****<sub>inh</sub>**Sv/Bq | ***h*****<sub>inh, organe</sub>**<sub><br></sub>Sv/Bq | **Organo** | ***e*****<sub>inh</sub>**<sub><br></sub>Sv/Bq | ***h*****<sub>inh, organe</sub>**<sub><br></sub>Sv/Bq | **Organo** | ***e*****<sub>inh</sub>**<sub><br></sub>Sv/Bq | ***h*****<sub>inh, organe</sub>**<sub><br></sub>Sv/Bq | **Organo** |
 | H-3, HTO [1] | V | 4.8 E-11 | 4.8 E-11 | GK | 2.3 E-11 | 2.3 E-11 | GK | 1.8 E-11 | 1.8 E-11 | GK |
@@ -3749,7 +3747,7 @@ Allegato 5
 
 ## 2. Ingestione
 
-| Nuclide | Prima infanzia (1a) |  |  | Bambini (10a) |  |  | Adulti |  |  |
+| Nuclide | Prima infanzia (1a) | Bambini (10a) | Adulti |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|
 |  | ***e*****<sub>ing</sub>**<sub><br></sub>Sv/Bq | ***h*****<sub>ing, organo</sub>**<sub><br></sub>Sv/Bq | **Organo** | ***e*****<sub>ing</sub>**<sub><br></sub>Sv/Bq | ***h*****<sub>ing, organo</sub>**<sub><br></sub>Sv/Bq | **Organo** | ***e*****<sub>ing</sub>****<sub><br></sub>**Sv/Bq | ***h*****<sub>ing</sub>****<sub>,</sub>****<sub>organo</sub>**<sub><br></sub>Sv/Bq | **Organo** |
 | H-3, HTO | 4.8E-11 | 4.8E-11 | GK | 2.3E-11 | 2.3E-11 | GK | 1.8E-11 | 1.8E-11 | GK |
@@ -3834,7 +3832,7 @@ Allegato 6
 
 # Fattori di dose per radiazione da nube e dal suolo
 
-| Nuclide | Irradiazione esterna da nube radioattiva | Irradiazione esterna dal suolo |
+| Nuclide | Irradiazione esterna <br>da nube radioattiva | Irradiazione esterna dal suolo |
 |---|---|---|
 |  | ***e*****<sub>imm</sub>**<br>(mSv/h)/(Bq/m<sup>3</sup>) | ***e*****<sub>sol</sub>**<br>(mSv/h)/(Bq/m<sup>2</sup>) |
 | H-3 | 0.0E+00 | 0.0E+00 |
@@ -3963,7 +3961,7 @@ Limiti di immissione per l’aria (*LI*<sub>aria</sub>):
 |---|---|---|---|---|
 |  | Ad. | 10 A | PI | **Minimo** |
 | HTO | 2,2E+03 | 2,3E+03 | 3,1E+03 | 2,2E+03 |
-| C-14 (org[^64]) | 6,8E+01 | 6.7E+01 | 9,3E+01 | 6,7E+01 |
+| C-14 (org[^65]) | 6,8E+01 | 6.7E+01 | 9,3E+01 | 6,7E+01 |
 | Na-22 | 2,7E+01 | 2,0E+01 | 1,9E+01 | 1,9E+01 |
 | Na-24 | 6,4E+01 | 5,1E+01 | 4,8E+01 | 4,8E+01 |
 | Mn-54 | 2,5E+01 | 2,1E+01 | 2,3E+01 | 2,1E+01 |
@@ -3972,7 +3970,7 @@ Limiti di immissione per l’aria (*LI*<sub>aria</sub>):
 | Br-82 | 4,7E+01 | 3,8E+01 | 3,9E+01 | 3,8E+01 |
 | Sr-90/Y-90 | 1,1E+00 | 1,0E+00 | 1,3E+00 | 1,0E+00 |
 | Tc-99m | 1,4E+03 | 1,2E+03 | 1,1E+03 | 1,1E+03 |
-| I-131 (el[^65]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
+| I-131 (el[^66]) | 2,0E+00 | 1,1E+00 | 9,3E-01 | 9,3E-01 |
 | Cs-137/Ba-137m | 8,5E+00 | 1,4E+01 | 2,7E+01 | 8,5E+00 |
 | Pu-239 | 7,9E-04 | 1,2E-03 | 1,9E-03 | 7,9E-04 |
 
@@ -4074,7 +4072,7 @@ Impianti (p. es. impianti a raggi X, acceleratori):
 
 ## 4. Segnale di pericolo:
 
-[Bild] Rapporto tra i raggi: 1 : 1,5 : 5
+[Bild] Rapporto tra i raggi: 1: 1,5: 5
 
 Allegato 9
 
@@ -4082,7 +4080,7 @@ Allegato 9
 
 # Valori di attività per la definizione di sorgenti sigillate ad alta attività
 
-Per i radionuclidi che non figurano nella tabella sottostante, il valore di attività corrisponde al valore D della pubblicazione dell’AIEA «Dangerous quantities of radioactive material (D-values)» (EPR-D-VALUES 2006)[^66].
+Per i radionuclidi che non figurano nella tabella sottostante, il valore di attività corrisponde al valore D della pubblicazione dell’AIEA «Dangerous quantities of radioactive material (D-values)» (EPR-D-VALUES 2006)[^67].
 
 | Radionuclide | Valore di attività (TBq) |
 |---|---|
@@ -4096,7 +4094,7 @@ Per i radionuclidi che non figurano nella tabella sottostante, il valore di atti
 | Ir-192 | 8×10<sup>-2</sup> |
 | Pm-147 | 4×10<sup>1</sup> |
 | Pu-238 | 6×10<sup>-2</sup> |
-| Pu-239/Be[^67] | 6×10<sup>-2</sup> |
+| Pu-239/Be[^68] | 6×10<sup>-2</sup> |
 | Ra-226 | 4×10<sup>-2</sup> |
 | Se-75 | 2×10<sup>-1</sup> |
 | Sr-90 (Y-90) | 1×10<sup>0</sup> |
@@ -4113,7 +4111,7 @@ Allegato 10
 
 | Tipo di zona | Contaminazione superficiale *K*<sub>O</sub> | Contaminazione dell’aria *K*<sub>L</sub> |
 |---|---|---|
-| 0 | *K*<sub>O</sub> < 1.CS[^68] | *K*<sub>L</sub> < 0,05.CA[^69] |
+| 0 | *K*<sub>O</sub> < 1.CS[^69] | *K*<sub>L</sub> < 0,05.CA[^70] |
 | I | *K*<sub>O</sub> < 1.CS | 0,05.CA ≤ *K*<sub>L</sub> < 0,1.CA |
 | II | 1<sup>.</sup>CS ≤ *K*<sub>O</sub> < 10<sup>.</sup>CS | 0,05<sup>.</sup>CA ≤ *K*<sub>L</sub> < 0,1<sup>.</sup>CA |
 | III | 10<sup>.</sup>CS ≤ *K*<sub>O</sub> < 100<sup>.</sup>CS | 0,1<sup>.</sup>CA ≤ *K*<sub>L</sub> < 10<sup>.</sup>CA |
@@ -4139,7 +4137,7 @@ Allegato 11
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^70]
+...[^71]
 
 [^1]: RS 814.50
 [^2]: RS 832.20
@@ -4171,43 +4169,44 @@ Le ordinanze qui appresso sono modificate come segue:
 [^28]: RS 812.212.21
 [^29]: Nuovo testo giusta il n. II 4 dell’all. 6 all’O del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
 [^30]: RS 832.30
-[^31]: RS 831.10
+[^31]: Nuovo testo giusta l’all. n. II 31 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^32]: RS 810.30
 [^33]: RS 941.210
 [^34]: ISO 2919, versione 2012-02-15, Protezione dalle radiazioni – Sorgenti radioattive sigillate – requisiti generali e classificazione. Le norme tecniche ISO menzionate nella presente ordinanza possono essere consultate gratuitamente presso l’UFSP, 3003 Berna. Possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^35]: ISO 2919, versione 2012-02-15, Protezione dalle radiazioni – Sorgenti radioattive sigillate – requisiti generali e classificazione. Le norme tecniche ISO menzionate nella presente ordinanza possono essere consultate gratuitamente presso l’UFSP, 3003 Berna. Possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch..
 [^36]: Bq = becquerel
-[^37]: [RU 1994 1947, 1995 4959 n. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 n. II 7, 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2 5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065 n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
+[^37]: [RU 1994 1947; 1995 4959 n. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 n. II 7, 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2 5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065 n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
 [^38]: RS 814.600
 [^39]: Introdotto dal n. II dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
 [^40]: La scala di valutazione può essere consultata sul sito dell’Ispettorato federale della sicurezza nucleare (IFSN) all’indirizzo: www.ensi.ch > Protezione d’emergenza Livello INES.
 [^41]: RS 520.17
 [^42]: Nuovo testo giusta il n. II 4 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093).
 [^43]: Nuova espr. giusta il n. II 4 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093). Di detta mod. é tenuto conto in tutto il presente testo.
-[^44]: [RU 2007 4953, 2010 5395 all. 2 n. II 2, 2018 1093 all. 3 n. II 2 4953 all. 5 n. II 2. RU 2021 5087 all. 3 n. I 3]
+[^44]: [RU 2007 4953; 2010 5395 all. 2 n. II 2, 2018 1093 all. 3 n. II 2 4953 all. 5 n. II 2. RU 2021 5087 all. 3 n. I 3]
 [^45]: RS 520.17.Nuova espr. giusta il n. II 4 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093). Di detta mod. é tenuto conto in tutto il presente testo.
-[^46]: [RU 2010 5191, 2018 4335. RU 2018 4953 all. 5 n. I]. Vedi ora l’O del 14 nov. 2018 (RS 732.33).
-[^47]: [RU 2010 5179 5191 art. 20 n. 2, 2013 4475, 2017 605, 2018 4953 all. 5 n. II 1. RU 2020 5087 all. 3 n. I 1]. Vedi ora l’O dell’11 nov. 2020 sulla protezione della popolazione ( RS 520.12).
+[^46]: [RU 2010 5191; 2018 4335. RU 2018 4953 all. 5 n. I]. Vedi ora l’O del 14 nov. 2018 (RS 732.33).
+[^47]: [RU 2010 5179, 5191 art. 20 n. 2, 2013 4475; 2017 605; 2018 4953 all. 5 n. II 1. RU 2020 5087 all. 3 n. I 1]. Vedi ora l’O dell’11 nov. 2020 sulla protezione della popolazione ( RS 520.12).
 [^48]: RS 0.818.103
 [^49]: RS 520.12
 [^50]: Nuovo testo giusta l’all. 3 n. II 8 dell’O dell’11 nov. 2020 sulla protezione della popolazione, in vigore dal 1° gen. 2021 (RU 2020 5087).
 [^51]: RS 520.17
-[^52]: [RU 2007 4953, 2010 5395 all. 2 n. II 2, 2018 1093 all. 3 n. II 2 4953 all. 5 n. II 2. RU 2021 5087 all. 3 n. I 3]
+[^52]: [RU 2007 4953; 2010 5395 all. 2 n. II 2, 2018 1093 all. 3 n. II 2 4953 all. 5 n. II 2. RU 2021 5087 all. 3 n. I 3]
 [^53]: RS 833.1
 [^54]: La lista può essere consultata gratuitamente sul sito Internet dell’UFSP www.ch-radon.ch > Consulenza da parte di specialisti in materia di radon.
-[^55]: [RU 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 all. n. 7, 2012 4707. RU 2017 3459 all. 2 n. I]. Vedo ora l’O del 9 giu. 2017 (RS 431.841).
+[^55]: [RU 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 all. n. 7, 2012 4707; RU 2017 3459 all. 2 n. I]. Vedo ora l’O del 9 giu. 2017 (RS 431.841).
 [^56]: RS 732.1
 [^57]: Introdotta dal n. II dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 183).
 [^58]: RS 152.1
-[^59]: RS 520.17
-[^60]: RS 172.010.1
-[^61]: www.ksr-cpr.ch
-[^62]: [RU 1994 1947, 1995 4959 n. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 n. II 7, 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2 5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065 n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
-[^63]: [RU 1994 1947, 1995 4959 n. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 n. II 7, 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2 5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065 n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
-[^64]: org. = organico
-[^65]: el = elementare
-[^66]: Le pubblicazioni dell’AIEA menzionate nella presente O possono essere consultate gratuitamente in inglese sul sito Internet dell’AIEA www.iaea.org > Publications.
-[^67]: È indicata l’attività del radionuclide che emette raggi alfa.
-[^68]: Valore indicativo (Bq/cm2) per la contaminazione superficiale secondo l’all. 3 colonna 12, media su 100 cm2.
-[^69]: Valore indicativo (Bq/cm2) per l’attività continua nell’aria secondo l’all. 3 colonna 11.
-[^70]: Le mod. possono essere consultate alla RU 2017 4261.
+[^59]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^60]: RS 520.17
+[^61]: RS 172.010.1
+[^62]: www.ksr-cpr.ch
+[^63]: [RU 1994 1947; 1995 4959 n. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 n. II 7, 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2 5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065 n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
+[^64]: [RU 1994 1947; 1995 4959 n. II 2, 1996 2129; 2000 107, 934, 2894; 2001 3294 n. II 7, 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2 5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065 n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3]
+[^65]: org. = organico
+[^66]: el = elementare
+[^67]: Le pubblicazioni dell’AIEA menzionate nella presente O possono essere consultate gratuitamente in inglese sul sito Internet dell’AIEA www.iaea.org > Publications.
+[^68]: È indicata l’attività del radionuclide che emette raggi alfa.
+[^69]: Valore indicativo (Bq/cm2) per la contaminazione superficiale secondo l’all. 3 colonna 12, media su 100 cm2.
+[^70]: Valore indicativo (Bq/cm2) per l’attività continua nell’aria secondo l’all. 3 colonna 11.
+[^71]: Le mod. possono essere consultate alla RU 2017 4261.
