@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207899/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/232768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium (Maturitätsschule und
 Fachmittelschule) *
-Vom 13. Mai 2003 (Stand 1. August 2021)
-
+Vom 13. Mai 2003 (Stand 1. Januar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -62,9 +61,9 @@ GS 34.0985
 
 643.11
 
+Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Schulen des Kantons und der Einwohnergemeinden für schulfrei erklären.
 3
 
-Die Bildungs-, Kultur- und Sportdirektion kann vor oder nach öffentlichen Ruhetagen einzelne Tage für die Schulen des Kantons und der Einwohnergemeinden für schulfrei erklären.
 § 4
 Schuleinstellungen
 1
@@ -168,8 +167,6 @@ GS 34.0985
 
 643.11
 
-2
-
 Mit der Anmeldung geben sie das gewünschte Maturitätsprofil (Maturitätsschule) bzw. Berufsfeld (Fachmittelschule) an. *
 2bis
 Sie können ein weiteres Maturitätsprofil bzw. Berufsfeld ihres Interesses
@@ -178,16 +175,16 @@ angeben. *
 …*
 4
 …*
+2
+
 § 9
 Klassenbildung
 1
-Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien
-und genehmigt deren Klassenbildungspläne. *
+Die Hauptabteilung Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) koordiniert die Klassenbildung der
+Gymnasien und genehmigt deren Klassenbildungspläne. *
 2
-Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20081), des Vertrags vom 27. November 20012) über das
-Regionale Gymnasium Laufental-Thierstein und des Vertrags vom
-2. Juni 19983) über die Aufnahme von Schülerinnen und Schülern des Kantons
-Aargau an basellandschaftlichen Gymnasien. *
+Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20082), des Vertrags über das Regionale Gymnasium
+Laufental-Thierstein vom 27. November 20013) und des Vertrags über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien vom 2. Juni 19984). *
 a. * …
 b. * …
 3
@@ -205,18 +202,12 @@ gewünschten Maturitätsprofil (Maturitätsschule) bzw. Berufsfeld (Fachmittelsc
 Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird
 nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. *
 4
-Die Dienststelle Gymnasien teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung schriftlich mit. *
-§ 11
-Kurse der Maturitätsschule *
-1
-Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses
-folgende Kursgrössen einzuhalten (( )* gilt für das Regionale Gymnasium Lau fen-Thierstein): *
-a.
-Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)*,
-max. 12;
-1) SGS 649.2
-2) SGS 643.12
-3) SGS 649.212
+Die Hauptabteilung Mittelschulen der Dienststelle BMH teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung
+schriftlich mit. *
+
+2) SGS 649.2
+3) SGS 643.12
+4) SGS 649.212
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -225,8 +216,16 @@ GS 34.0985
 643.11
 
 5
-b.
 
+§ 11
+Kurse der Maturitätsschule *
+1
+Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses
+folgende Kursgrössen einzuhalten (( )* gilt für das Regionale Gymnasium Lau fen-Thierstein): *
+a.
+Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)*,
+max. 12;
+b.
 Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden:
 min. 8 (6)*, max. 24;
 c.
@@ -264,12 +263,7 @@ Berufsfeld anmelden.
 b. * Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Plus-Kursen, die
 nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24
 Schülerinnen und Schüler.
-*
-c.
-Gleiche Berufsfeldfächer verschiedener Berufsfelder können nicht zusammengelegt werden. Davon abweichend können im Berufsfeldfach Informatik maximal 2 Berufsfelder gemeinsam unterrichtet werden.
-d. * Folgende Berufsfeld-Fächer und Berufsfeld-Plus-Kurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
-1. * Werken (Berufsfeld Pädagogik, Soziale Arbeit, Gestaltung und
-Kunst);
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -277,14 +271,25 @@ GS 34.0985
 643.11
 
 6
-2. *
+c. *
+d. *
 
 e. *
 
+Gleiche Berufsfeldfächer verschiedener Berufsfelder können nicht zusammengelegt werden. Davon abweichend können im Berufsfeldfach Informatik maximal 2 Berufsfelder gemeinsam unterrichtet werden.
+Folgende Berufsfeld-Fächer und Berufsfeld-Plus-Kurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
+1. * Werken (Berufsfeld Pädagogik, Soziale Arbeit, Gestaltung und
+Kunst);
+*
+2.
 Chemie-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften,
 Pädagogik);
-3. * Physik-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften, Pädagogik);
-4. * Gestalten am Computer (Berufsfeld Gestaltung und Kunst);
+*
+3.
+Physik-Praktikum (Berufsfeld Gesundheit/Naturwissenschaften, Pädagogik);
+*
+4.
+Gestalten am Computer (Berufsfeld Gestaltung und Kunst);
 5. * Ernährungslehre (Berufsfeld-Plus-Kurs);
 6. * Textiles Gestalten (Berufsfeld-Plus-Kurs);
 7. * Einführung Laborarbeit (Berufsfeld-Plus-Kurs);
@@ -323,16 +328,16 @@ f.
 Fort- und Weiterbildungskurse für Erwachsene
 1
 Die von den Gymnasien angebotenen Fort- und Weiterbildungskurse für Erwachsene sind selbsttragend.
-2
-Die Räumlichkeiten werden unentgeltlich zur Verfügung gestellt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
-7
-
 643.11
+
+7
+2
+
+Die Räumlichkeiten werden unentgeltlich zur Verfügung gestellt.
 
 3 Aufgaben der Schulen
 3.1 Schulprogramm
@@ -364,9 +369,13 @@ i.
 das Vorgehen in Konfliktfällen;
 j.
 den Einsatz der finanziellen Mittel;
-k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+*
+k.
+die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
 und der Gleichstellung der Geschlechter;
-l. * das Medienkonzept.
+*
+l.
+das Medienkonzept.
 3.2 Interne Evaluation
 § 15
 Zielsetzung
@@ -382,16 +391,16 @@ b.
 den Unterricht der Lehrerinnen und Lehrer;
 c.
 die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
-d.
-die Arbeit der Schulleitung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
-8
-
 643.11
+
+8
+d.
+
+die Arbeit der Schulleitung.
 
 § 17
 Durchführung
@@ -441,7 +450,6 @@ f.
 die Verwendung der finanziellen Mittel;
 g.
 die Integration der Genderthematik als Querschnittsaufgabe.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -530,7 +538,7 @@ die Lehr- und Lernmittel in analoger und digitaler Form, Unterrichtshilfen
 und Schulmaterialien, inklusive elektronische Geräte wie Laptops oder
 Mobile Devices;
 b.
-die Schulveranstaltungen in- und ausserhalb des Unterrichts.
+die Schulveranstaltungen inner- und ausserhalb des Unterrichts.
 2
 Die Schulleitungskonferenz Gymnasien legt ein Kostendach für diese Beiträge sowie die Mindestanforderungen an die elektronischen Geräte fest.
 4.3 Lehrerinnen und Lehrer
@@ -751,15 +759,12 @@ die Festlegung des Kostendachs für Kostenbeiträge der Erziehungsberechtigten f
 
 g.
 h.
-
 i.
 j.
 k.
 l.
-
 m.
 n.
-
 o. *
 p. *
 
@@ -794,7 +799,8 @@ Aufgaben
 1
 Der Schulrat hat insbesondere folgende Aufgaben:
 a. * Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet
-die Budgetanträge zuhanden der Dienststelle Gymnasien.
+die Budgetanträge zuhanden der Hauptabteilung Mittelschulen der
+Dienststelle BMH.
 b.
 Er legt auf Antrag der Schulleitung deren Organisation fest.
 c.
@@ -918,16 +924,16 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Schulordnung vom 19. März 19851) für die Gymnasien;
+Schulordnung für die Gymnasien vom 19. März 19855);
 b.
-Reglement vom 20. August 2002 2) über die Bildung von Klassen und
-Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien);
+Reglement über die Bildung von Klassen und Kursen an den Gymnasien
+(Klassenbildungsreglement Gymnasien) vom 20. August 20026);
 c.
-Verordnung vom 5. Januar 1988 3) über die Typenverteilung an den Gymnasien.
+Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 19887).
 
-1) GS 29.29
-2) GS 34.617
-3) GS 29.567
+5) GS 29.29
+6) GS 34.617
+7) GS 29.567
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -940,7 +946,7 @@ GS 34.0985
 § 44a * Übergangsbestimmung zur Änderung vom 17. Mai 2010
 1
 Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der
-FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 20044).
+FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 20048).
 § 44b * Übergangsbestimmungen zur Änderung vom 29. Juni 2021
 1
 Für Schülerinnen und Schüler, die bis und mit Schuljahr 2020/21 in die FMS
@@ -952,7 +958,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-4) GS 35.145
+8) GS 35.145
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2137,6 +2143,36 @@ eingefügt
 
 GS 2021.064
 
+14.12.2021
+
+01.01.2022
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 10 Abs. 4
+
+geändert
+
+GS 2021.118
+
+14.12.2021
+
+01.01.2022
+
+§ 37 Abs. 1, lit. a.
+
+geändert
+
+GS 2021.118
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -2516,6 +2552,16 @@ geändert
 
 GS 2015.098
 
+§ 9 Abs. 1
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
+
 § 9 Abs. 2
 
 28.01.2014
@@ -2523,16 +2569,6 @@ GS 2015.098
 01.01.2015
 
 geändert
-
-GS 2014.010
-
-§ 9 Abs. 2, lit. a.
-
-28.01.2014
-
-01.01.2015
-
-aufgehoben
 
 GS 2014.010
 
@@ -2552,6 +2588,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 9 Abs. 2, lit. a.
+
+28.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.010
 
 § 9 Abs. 2, lit. b.
 
@@ -2682,6 +2728,16 @@ GS 2014.010
 eingefügt
 
 GS 2014.010
+
+§ 10 Abs. 4
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 11
 
@@ -2943,6 +2999,23 @@ geändert
 
 GS 2021.064
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+24
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12a Abs. 3, lit. d., 8.
 
 29.06.2021
@@ -2962,23 +3035,6 @@ GS 2021.064
 eingefügt
 
 GS 2021.064
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-24
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 12a Abs. 3, lit. e.
 
@@ -3179,6 +3235,16 @@ GS 2018.026
 geändert
 
 GS 37.69
+
+§ 37 Abs. 1, lit. a.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.118
 
 § 38
 
